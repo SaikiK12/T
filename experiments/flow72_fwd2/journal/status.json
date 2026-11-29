@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-11-29T15:00:00+00:00",
+ "last_hour": "2026-11-29T16:00:00+00:00",
  "days_scored": 59,
  "short_now": {
   "tvc": [
@@ -19,12 +19,12 @@
    "ZECUSDT"
   ],
   "t4": [
-   "ANTUSDT",
+   "DRAMUSDT",
    "INITUSDT",
-   "LINKUSDT",
-   "MSTRUSDT",
+   "JCTUSDT",
    "NVDAUSDT",
-   "SOXSUSDT"
+   "SOXSUSDT",
+   "SPCXUSDT"
   ]
  },
  "A": {
