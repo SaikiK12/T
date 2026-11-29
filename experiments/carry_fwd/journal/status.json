@@ -1,22 +1,22 @@
 {
- "last_scored_hour": "2026-11-28T20:00:00+00:00",
- "days_ticketed": 58,
+ "last_scored_hour": "2026-11-29T00:00:00+00:00",
+ "days_ticketed": 59,
  "BIN": {
   "coverage": {
    "symbols": 78,
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.12158371463589977,
+  "market_mean_apr_now": -0.1318798779590338,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.3972343633480099,
+    "apr": 0.3880108125182839,
     "spot": false
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.17232988148559042,
+    "apr": 0.18488344751555513,
     "spot": false
    },
    {
@@ -25,12 +25,12 @@
     "spot": false
    },
    {
-    "symbol": "EWYUSDT",
-    "apr": 0.1470998628550054,
+    "symbol": "IDOLUSDT",
+    "apr": 0.10949999723379733,
     "spot": false
    },
    {
-    "symbol": "IDOLUSDT",
+    "symbol": "AKEUSDT",
     "apr": 0.10949999723379733,
     "spot": false
    }
@@ -50,7 +50,7 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 39,
+   "days": 40,
    "days_invested": 0,
    "total": 0.0,
    "total_2x": 0.0,
@@ -74,23 +74,23 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.39006332861390547
+    "apr": 0.38093832995097426
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.1743483339305385
+    "apr": 0.1863933340246149
    }
   ],
-  "market_mean_apr_now": -0.21579031398313683,
+  "market_mean_apr_now": -0.22581912379844238,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.39006332861390547,
+    "apr": 0.38093832995097426,
     "spot": true
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.1743483339305385,
+    "apr": 0.1863933340246149,
     "spot": true
    },
    {
@@ -99,13 +99,13 @@
     "spot": true
    },
    {
-    "symbol": "HYPEUSDT",
-    "apr": 0.09611666440453823,
+    "symbol": "AKEUSDT",
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
-    "symbol": "AKEUSDT",
-    "apr": 0.09100666427912074,
+    "symbol": "HYPEUSDT",
+    "apr": 0.09575166472359342,
     "spot": true
    }
   ],
@@ -139,25 +139,25 @@
    }
   },
   "ontime": {
-   "days": 39,
-   "days_invested": 31,
-   "total": 0.003242020853729929,
-   "total_2x": 0.0010820208779820056,
-   "total_3x": -0.0010779790977663104,
-   "total_spot5": 0.00384202085372989,
-   "total_r191_timing": 0.005786704078644377,
-   "funding": 0.005531499999322866,
-   "basis": -0.00012947916984601735,
+   "days": 40,
+   "days_invested": 32,
+   "total": 0.003096281455662729,
+   "total_2x": 0.000936281479914806,
+   "total_3x": -0.0012237184958335098,
+   "total_spot5": 0.003696281455662689,
+   "total_r191_timing": 0.005640964680577178,
+   "funding": 0.005771199997160166,
+   "basis": -0.0005149185657505175,
    "cost": 0.002159999975748,
-   "avg_open": 1.5438034188034186,
-   "ann": 0.030341990041318566,
-   "sharpe": 2.7655218714400167,
-   "t_nw": 0.779555369156731,
+   "avg_open": 1.5552083333333333,
+   "ann": 0.0282535682829224,
+   "sharpe": 2.603536810378242,
+   "t_nw": 0.7442707416737933,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 31,
-    "mean": 0.00010458131786225581,
-    "hit": 0.6129032258064516,
+    "n": 32,
+    "mean": 9.67587954894603e-05,
+    "hit": 0.59375,
     "worst": -0.001506209626657,
     "invalid_n": 0,
     "n_clusters": null,
