@@ -1,10 +1,10 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-11-29T01:00:10.088305+00:00",
+ "updated": "2026-11-29T02:42:23.073756+00:00",
  "waiting": true,
  "ready": {
-  "mexc": 0.974,
+  "mexc": 0.983,
   "lighter": 0.884
  },
  "data": {
@@ -13,8 +13,8 @@
    "failed": 3,
    "changed_on_overlap": 0,
    "failed_some": [
+    "FOLKS_USDT",
     "GRAM_USDT",
-    "HBAR_USDT",
     "LDO_USDT"
    ]
   },
