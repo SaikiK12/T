@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-11-29T12:00:00+00:00",
+ "last_scored_hour": "2026-11-29T13:00:00+00:00",
  "days_ticketed": 59,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.15899599532853395,
+  "market_mean_apr_now": -0.1578409406341431,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
@@ -81,7 +81,7 @@
     "apr": 0.18736666768745636
    }
   ],
-  "market_mean_apr_now": -0.292115870909652,
+  "market_mean_apr_now": -0.28929436290320426,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
