@@ -1,15 +1,15 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-11-28T01:19:13.666705+00:00",
+ "updated": "2026-11-29T01:19:12.359484+00:00",
  "waiting": false,
  "ready": {
-  "kraken": 1.0,
+  "kraken": 0.992,
   "hyperliquid": 0.98,
-  "aster": 1.008
+  "aster": 1.0
  },
  "data": {
-  "aster": {
+  "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -20,11 +20,11 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "INJ",
-    "JTO"
+    "KAITO",
+    "LDO"
    ]
   },
-  "kraken": {
+  "aster": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -85,12 +85,6 @@
     "long": "kraken",
     "short": "aster",
     "spread_in": 0.5245
-   },
-   {
-    "coin": "WLFI",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.4621
    },
    {
     "coin": "ARC",
@@ -157,18 +151,24 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.8162
+   },
+   {
+    "coin": "ENS",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 0.7235
    }
   ],
-  "scored_days": 8,
+  "scored_days": 9,
   "late_days": 1,
-  "total": 0.0036213045000000003,
-  "total_2x": 0.0025013045,
-  "total_3x": 0.0013813044999999996,
-  "total_close": 0.004231261300000001,
-  "nw_t": 1.8193302611600342,
+  "total": 0.004519055,
+  "total_2x": 0.003399055,
+  "total_3x": 0.0022790549999999994,
+  "total_close": 0.0051290118,
+  "nw_t": 2.3691850838096307,
   "max_drawdown": -0.0015399559,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-11-28"
+ "last_day": "2026-11-29"
 }
