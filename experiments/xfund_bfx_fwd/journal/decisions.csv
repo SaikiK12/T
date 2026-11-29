@@ -37,3 +37,4 @@ run,day,book,kind,exits,entries,held,ready
 2026-11-26T08:40:46Z,2026-11-26,A,late,0,0,9,"{""binance"": 1.0, ""bitfinex"": 0.75}"
 2026-11-27T01:22:16Z,2026-11-27,A,ontime,0,0,9,"{""binance"": 1.0, ""bitfinex"": 1.556}"
 2026-11-28T08:10:25Z,2026-11-28,A,late,0,0,9,"{""binance"": 1.0, ""bitfinex"": 0.821}"
+2026-11-29T07:56:01Z,2026-11-29,A,late,0,0,9,"{""binance"": 1.0, ""bitfinex"": 0.87}"

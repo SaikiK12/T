@@ -175,3 +175,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-28T02:31:52Z,2026-11-28,A,exit,GRAMUSDT,mexc,lighter,0.065544,false,ontime,0.977,0.97842,0.9785,0.978745
 2026-11-28T02:31:52Z,2026-11-28,A,enter,CRVUSDT,lighter,mexc,0.125482,false,ontime,0.17826,0.1783,0.175345,0.17545
 2026-11-28T02:31:52Z,2026-11-28,A,enter,BCHUSDT,mexc,lighter,0.106789,false,ontime,207.01,207.076,209.065,209.086
+2026-11-29T07:45:11Z,2026-11-29,A,exit,XAUUSDT,lighter,mexc,0.078710,false,late,3662.51,3666.26,,
+2026-11-29T07:45:11Z,2026-11-29,A,enter,JUPUSDT,lighter,mexc,0.104573,false,late,0.23785,0.2383,,
