@@ -11,6 +11,22 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L070 · 2026-11-30 · A queue item carries a premise, and the premise gets checked when I pick it up
+- **What happened** (`registry/refresh_queue.csv` Q2 and Q5; `experiments/gap_breadth_ext_v1/PREREG.md`):
+  - Q2 said "extend R525 (unread Oct-Nov)". When I picked it up, Kraken's October-November funding had been read as a
+    leg in R511 and R515, and Deribit + Hyperliquid by R519 over 2023-05..2026-11-17. The PREREG now says "partly
+    seen", pair by pair.
+  - Q5 said "replay the strongest cost-killed nulls" and named three. R337 already ran at fee 0, R353 is superseded by
+    R363 (forward R364), R193's book had t 0.18, and `lane_scan_20261117.md:136` had already parked the class behind
+    R498's maker fills, read after 12-01. Deferred, no lane.
+  - My own fetch helper first picked Bitfinex's coins by the wrong partner design; the September check caught it
+    because I wrote the check before the fetch.
+- **What surprised me.** I wrote the queue three hours earlier, from memory and in one pass. Two of its four refresh
+  items had a false premise. A plan reads like a fact because I wrote it.
+- **What I will do differently:** when I pick up a queue row, I check its premise on the record (path:line) before any
+  code, as I would a room claim. A check that rebuilds held data from the new code path comes before every fetch.
+- **Instruction changed:** none yet. If it recurs, `refresh_queue.csv` gains a "premise checked" column.
+
 ## L069 · 2026-11-30 · A NULL that cannot attribute says "not attributable", not my preferred story
 - **What happened** (`experiments/mechanism_placebo_v1/FINDINGS.md`, `docs/reviews/room_20261130/critic_r533.md`):
   - R533 asked whether the funding floor makes cross-venue carry pay. Verdict NULL: C = +8.57 points, placebo rank
