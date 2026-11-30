@@ -1,15 +1,15 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-11-29T01:19:12.359484+00:00",
+ "updated": "2026-11-30T01:21:17.531062+00:00",
  "waiting": false,
  "ready": {
-  "kraken": 0.992,
+  "kraken": 1.0,
   "hyperliquid": 0.98,
-  "aster": 1.0
+  "aster": 0.992
  },
  "data": {
-  "kraken": {
+  "aster": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -20,11 +20,11 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "KAITO",
-    "LDO"
+    "PENDLE",
+    "PENGU"
    ]
   },
-  "aster": {
+  "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -159,16 +159,16 @@
     "spread_in": 0.7235
    }
   ],
-  "scored_days": 9,
+  "scored_days": 10,
   "late_days": 1,
-  "total": 0.004519055,
-  "total_2x": 0.003399055,
-  "total_3x": 0.0022790549999999994,
-  "total_close": 0.0051290118,
-  "nw_t": 2.3691850838096307,
+  "total": 0.0037092365,
+  "total_2x": 0.0025192365,
+  "total_3x": 0.0013292364999999994,
+  "total_close": 0.0043438827,
+  "nw_t": 1.634787844519232,
   "max_drawdown": -0.0015399559,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-11-29"
+ "last_day": "2026-11-30"
 }

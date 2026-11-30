@@ -306,3 +306,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-27T00:40:58Z,2026-11-27,A,enter,MOVEUSDT,kucoin,gate,0.773391,false,ontime,0.00567,0.00566,0.0055165,0.005495
 2026-11-27T00:40:58Z,2026-11-27,B,exit,ACEUSDT,binance,kucoin,0.977902,false,ontime,0.07275,0.07338,0.073645,0.074025
 2026-11-27T00:40:58Z,2026-11-27,B,enter,ARCUSDT,binance,kucoin,0.460844,false,ontime,0.02646,0.026386,0.026375,0.0263355
+2026-11-30T00:41:06Z,2026-11-30,A,exit,BWETUSDT,gate,kucoin,0.333349,false,ontime,825.07,826.24,822.715,822.75
+2026-11-30T00:41:06Z,2026-11-30,A,enter,ARCUSDT,gate,kucoin,0.673295,false,ontime,0.02694,0.027084,0.026955,0.0270765
+2026-11-30T00:41:06Z,2026-11-30,B,exit,KAVAUSDT,kucoin,binance,1.025140,false,ontime,0.02707,0.02706,0.027065,0.027025
+2026-11-30T00:41:06Z,2026-11-30,B,enter,ACEUSDT,kucoin,binance,0.915014,false,ontime,0.08186,0.08111,0.081465,0.080685

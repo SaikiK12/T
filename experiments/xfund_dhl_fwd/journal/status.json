@@ -1,10 +1,10 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-11-29T01:20:11.090090+00:00",
+ "updated": "2026-11-30T01:22:14.933217+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.969,
+  "deribit": 1.206,
   "hyperliquid": 0.989
  },
  "data": {
@@ -19,7 +19,7 @@
    "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "CRV"
+    "GRASS"
    ]
   }
  },
@@ -85,12 +85,6 @@
     "spread_in": 0.0626
    },
    {
-    "coin": "1000SHIB",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.153
-   },
-   {
     "coin": "PONS",
     "long": "hyperliquid",
     "short": "deribit",
@@ -149,18 +143,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.3269
+   },
+   {
+    "coin": "CASHCAT",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3643
    }
   ],
-  "scored_days": 7,
+  "scored_days": 8,
   "late_days": 2,
-  "total": -0.0015104128000000003,
-  "total_2x": -0.0025604128,
-  "total_3x": -0.0036104128000000006,
-  "total_close": 1.663000000000028e-06,
-  "nw_t": -1.995216261420785,
-  "max_drawdown": -0.0021088399000000002,
+  "total": -0.0025351173000000005,
+  "total_2x": -0.0035851173,
+  "total_3x": -0.0046351173,
+  "total_close": -0.0010230414999999999,
+  "nw_t": -2.3805048949847176,
+  "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-11-29"
+ "last_day": "2026-11-30"
 }
