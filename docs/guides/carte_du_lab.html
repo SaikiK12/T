@@ -99,7 +99,7 @@ a { color: var(--run); }
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Lab · état au 30 novembre 2026, soir</div>
+    <div class="eyebrow">Lab · état au 30 novembre 2026, nuit</div>
     <h1>Carte du lab</h1>
     <p class="lede">Où l'argent peut venir, ce qui est prouvé, et à quelles dates l'argent se décide. Chaque chiffre renvoie à son fichier dans le dépôt. Aucune lecture intermédiaire d'une piste papier n'est montrée ici.</p>
   </header>
@@ -136,9 +136,9 @@ a { color: var(--run); }
       <article class="card">
         <div class="top"><span class="tag">A1</span><span class="chip run">papier</span></div>
         <h3>Kraken + Hyperliquid</h3>
-        <div class="num">+24,28 %/an · t 7,39</div>
-        <p class="note">À 1x, 343 jours (déc. 2025 à nov. 2026), chaque mois positif. Les coûts réels sont 2 à 3 fois l'hypothèse ; 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour.</p>
-        <div class="src">STRATEGY_BOOK.md A1 · xfund_eea_v1/FINDINGS.md:19-23</div>
+        <div class="num">+21,96 %/an · t 7,05</div>
+        <p class="note">À 1x sur le moteur v2, 304 jours (déc. 2025 à sept. 2026) ; +24,28 % sur l'ancien moteur. Coûts réels mesurés : 15 à 20 bp par côté. La paire reste au-dessus du livret (4,13 %) jusqu'à environ 79 bp par côté. 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour.</p>
+        <div class="src">STRATEGY_BOOK.md A1 · recost_20261130.md</div>
       </article>
       <article class="card">
         <div class="top"><span class="tag">A2</span><span class="chip run">papier</span></div>
@@ -151,8 +151,8 @@ a { color: var(--run); }
         <div class="top"><span class="tag">A3</span><span class="chip run">papier</span></div>
         <h3>Bitfinex + Binance</h3>
         <div class="num">+3,5 %/an · t 2,95</div>
-        <p class="note">2021 à 2026. Juste sous le repère t &gt; 3,0 de Harvey, Liu et Zhu (2016) pour une découverte faite parmi beaucoup de tests. Données Bitfinex les moins fiables.</p>
-        <div class="src">STRATEGY_BOOK.md:67 · NBER w20592</div>
+        <p class="note">2021 à 2026. Sous le livret (4,13 %) dès 7 bp par côté : elle ne bat le livret qu'avec moins de 3,5 bp de coût. Sous le repère t &gt; 3,0 de Harvey, Liu et Zhu (2016). Données Bitfinex les moins fiables.</p>
+        <div class="src">STRATEGY_BOOK.md A3 · recost_20261130.md · NBER w20592</div>
       </article>
       <article class="card">
         <div class="top"><span class="tag">A4</span><span class="chip small">historique</span></div>
@@ -182,6 +182,13 @@ a { color: var(--run); }
         <p class="note">Méta-labeling, walk-forward trimestriel purgé, à 2x les coûts. Le modèle classe à peine les trades (AUC 0,53 à 0,59).</p>
         <div class="src">carry_meta_v1/FINDINGS.md</div>
       </article>
+      <article class="card">
+        <div class="top"><span class="tag">D</span><span class="chip bad">fermé</span></div>
+        <h3>HFT à la seconde (BTC, ETH)</h3>
+        <div class="num">0,13 à 0,47 bp contre 5 bp</div>
+        <p class="note">Le déséquilibre du carnet prédit bien la seconde suivante (t 17 à 61), mais le mouvement après le décile le plus fort est 10 à 40 fois plus petit que les frais d'un preneur. Fermé pour un particulier (R534, 7 jours de carnets à 100 ms).</p>
+        <div class="src">hft_ofi_v1/FINDINGS.md · family_ledger.md</div>
+      </article>
     </div>
   </section>
 
@@ -190,6 +197,8 @@ a { color: var(--run); }
     <p class="sub">Dates approximatives des lectures fixées d'avance. Rien ne s'ouvre avant sa date.</p>
     <ol class="cal">
       <li><span class="date">29-11 ✓</span><span><b>Q01, lu le 30-11</b> : Variational ne gèle pas ses prix le week-end (mouvement médian de 63 bp depuis vendredi, écart médian de 9,7 bp avec trade.xyz). Pas d'écart à exploiter.</span></li>
+      <li><span class="date">≈ 01-12</span><span><b>R498</b> : lecture finale des ordres passifs sur Gate (fills maker mesurés). Elle dit si les nuls tués par les coûts méritent d'être rejoués.</span></li>
+      <li><span class="date">≈ 02-12</span><span><b>R535</b> : les 12 paires ont-elles continué de payer du 1er octobre au 16 novembre ? Gelé le 30-11, lancé dès la publication des archives de novembre de Binance et de Gate. Fenêtre en partie déjà vue (Kraken via R511 et R515). Une baisse sous zéro diviserait par deux la mise proposée en décembre.</span></li>
       <li><span class="date">04-12</span><span><b>B3</b> commence (R530) : arrêt pour futilité à 15 week-ends, réussite possible à 20 (fin avril 2027).</span></li>
       <li><span class="date">≈ 13-12</span><span><b>R523</b> : Kraken + HL et Deribit + HL ensemble. Seconde lecture vers le 23-12.</span></li>
       <li><span class="date">≈ 15-12</span><span><b>R527</b> : les trois plateformes sans plancher. Seconde lecture vers le 25-12.</span></li>

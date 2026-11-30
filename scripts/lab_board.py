@@ -96,10 +96,12 @@ def main():
     cav = ROOT / "docs" / "reviews" / "room_20261125" / "label_caveats.md"
     stale = stale_labels(rounds, cav.read_text() if cav.exists() else "")
     missing = [r["id"] for r in rounds if r["path"] and not (ROOT / r["path"]).exists()]
+    noted = [m for m in missing if re.search(rf"\b{m}\b", cav.read_text() if cav.exists() else "")]
     print("## 2. Registry truth")
     print(f"- open-status rows with a FINDINGS, not in label_caveats (candidates to close; a forward lane may run on): "
           f"{len(stale)}: {' '.join(stale[:50])}")
-    print(f"- rows pointing at missing folders: {len(missing)}: {' '.join(missing)}\n")
+    print(f"- rows pointing at missing folders, not in label_caveats: {len(missing) - len(noted)}: "
+          f"{' '.join(m for m in missing if m not in noted)} (noted there: {len(noted)})\n")
 
     print("## 3. Data freshness (latest date; oldest first)")
     found = []
