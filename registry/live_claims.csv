@@ -1,0 +1,8 @@
+claim,card,family,t,days,source
+R508 kraken+hyperliquid (v2 engine),A1,carry,7.05,304,experiments/mechanism_placebo_v1/results/report.json
+R525 deribit+hyperliquid,A2,carry,6.69,1225,experiments/gap_breadth_v1/results/report.json
+R525 bitfinex+binance,A3,carry,2.95,2078,experiments/gap_breadth_v1/results/report.json
+R525 portfolio of 12 pairs,A4,carry,11.96,2078,experiments/gap_breadth_v1/FINDINGS.md:14-15
+R533 gate+kucoin (floor x floor),-,carry,9.79,2078,experiments/mechanism_placebo_v1/results/report.json
+R533 binance+gate (floor x floor),-,carry,3.40,2078,experiments/mechanism_placebo_v1/results/report.json
+R475 HIP-3 stock-perp funding carry,-,carry_tradfi,2.03,189,experiments/hip3stock_v1/FINDINGS.md:4-5

@@ -470,7 +470,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (129)
+## Tools and everything else (130)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -572,6 +572,7 @@ line is the first line of the script's own docstring.
 - [`read_xfund_eea_fwd.py`](read_xfund_eea_fwd.py): Read of xfund_eea_fwd (R509), as its PREREG decides: the daily net with measured book costs.
 - [`rebalance_sim.py`](rebalance_sim.py): Two margin accounts, not one pool: how often a levered design-gap book must move collateral between its venues, how much, and how close an account comes to liquidation between daily checks.
 - [`recording_segments.py`](recording_segments.py): Segment, verify or restore one explicit RECORDED file; never uploads or deletes originals.
+- [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
 - [`repair_equation_funding.py`](repair_equation_funding.py): Recover only missing Lighter page seams into a new copy; never edit R310 inputs.
 - [`repository_index.py`](repository_index.py): Query tracked repository metadata without importing runners or reading outcomes.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).

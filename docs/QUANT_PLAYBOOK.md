@@ -15,7 +15,7 @@
 | 3 | Reads the field's best paper in full before designing (L038, L049) | approach item 0; `scripts/verify_citations.py` |
 | 4 | Pre-registers forecast, supply per year, break-even, power and pre-mortem, then freezes | `lab/prereg.py`; `python -m lab integrity` |
 | 5 | Designs the placebo together with the test: same pipeline, the mechanism removed | not built as a check (R533 is the first carry placebo) |
-| 6 | Counts every trial against the program and haircuts the winners (deflated Sharpe, Harvey-Liu-Zhu t > 3) | `lab/registry.py` `program_trials`; `lab/inference.py` `dsr`; registry-wide report not built (plan step 5) |
+| 6 | Counts every trial against the program and haircuts the winners (deflated Sharpe, Harvey-Liu-Zhu t > 3) | `lab/registry.py` `program_trials`; `lab/inference.py` `dsr`; `scripts/registry_haircut.py` over `registry/live_claims.csv` (HLZ t > 3 and a family Bonferroni bar); `lab/formulas.py` (Romano-Wolf, CPCV) |
 
 ## B. Right after a discovery (the part I skipped; L068)
 | # | What a quant does | Enforced by |
@@ -51,7 +51,6 @@
 
 ## What is not built yet (the gaps this playbook exposes)
 - **Item 5:** a placebo as a standard part of every carry or flow PREREG template.
-- **Item 6:** a registry-wide haircut report (`scripts/registry_haircut.py`, plan step 5).
 - **Item 13:** a model of what drives the carry edge over time.
 - **Item 14:** a decay monitor with a stop.
 - **Item 15:** a watcher on the venues' funding and fee pages.
