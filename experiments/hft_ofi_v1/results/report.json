@@ -1,0 +1,111 @@
+{
+ "files": [
+  "2026-10-28.parquet",
+  "2026-10-29.parquet",
+  "2026-10-30.parquet",
+  "2026-11-02.parquet",
+  "2026-11-03.parquet",
+  "2026-11-04.parquet",
+  "2026-11-05.parquet"
+ ],
+ "series": {
+  "binance:BTCUSDC": {
+   "seconds": 333049,
+   "next_slope_bp_per_sd": 0.04863702615907137,
+   "next_t": 19.49937066851797,
+   "next_r2": 0.0035046825853638497,
+   "now_slope_bp_per_sd": 0.31777050778901295,
+   "now_t": 30.544671116108237,
+   "now_r2": 0.14959896452932375,
+   "top_decile_next_bp": 0.12700628884405063,
+   "bottom_decile_next_bp": -0.14135624266403382,
+   "decile_spread_bp": 0.2683625315080844
+  },
+  "binance:BTCUSDT": {
+   "seconds": 333050,
+   "next_slope_bp_per_sd": 0.07290931085355863,
+   "next_t": 30.277631468120735,
+   "next_r2": 0.008438968432760263,
+   "now_slope_bp_per_sd": 0.38086436095419257,
+   "now_t": 42.59149247191376,
+   "now_r2": 0.2302769496781556,
+   "top_decile_next_bp": 0.18128964924964178,
+   "bottom_decile_next_bp": -0.19157345311908416,
+   "decile_spread_bp": 0.37286310236872594
+  },
+  "binance:ETHUSDC": {
+   "seconds": 333051,
+   "next_slope_bp_per_sd": 0.05610223991868157,
+   "next_t": 16.973704098197437,
+   "next_r2": 0.0019740689612088858,
+   "now_slope_bp_per_sd": 0.4348712872003541,
+   "now_t": 24.83901075727684,
+   "now_r2": 0.11860745537692674,
+   "top_decile_next_bp": 0.13983147594465,
+   "bottom_decile_next_bp": -0.15401177809331168,
+   "decile_spread_bp": 0.2938432540379617
+  },
+  "binance:ETHUSDT": {
+   "seconds": 333051,
+   "next_slope_bp_per_sd": 0.09065111475891034,
+   "next_t": 37.03379326497573,
+   "next_r2": 0.0053518255531522785,
+   "now_slope_bp_per_sd": 0.5249905435094269,
+   "now_t": 73.53055063271334,
+   "now_r2": 0.1794940896704751,
+   "top_decile_next_bp": 0.21191985121264664,
+   "bottom_decile_next_bp": -0.23636193626755864,
+   "decile_spread_bp": 0.4482817874802053
+  },
+  "bybit:BTCUSDT": {
+   "seconds": 333047,
+   "next_slope_bp_per_sd": 0.07287549435798352,
+   "next_t": 34.4926567205966,
+   "next_r2": 0.007813780738216147,
+   "now_slope_bp_per_sd": 0.37341414110191856,
+   "now_t": 78.73663899661061,
+   "now_r2": 0.20515308715370273,
+   "top_decile_next_bp": 0.1657266978398629,
+   "bottom_decile_next_bp": -0.1772761856226028,
+   "decile_spread_bp": 0.3430028834624657
+  },
+  "bybit:ETHUSDT": {
+   "seconds": 333046,
+   "next_slope_bp_per_sd": 0.07890506996419684,
+   "next_t": 32.865760195081066,
+   "next_r2": 0.0038164716625453954,
+   "now_slope_bp_per_sd": 0.5160983425236296,
+   "now_t": 73.78552630531294,
+   "now_r2": 0.16327224476530477,
+   "top_decile_next_bp": 0.1744345836452812,
+   "bottom_decile_next_bp": -0.18785507158508216,
+   "decile_spread_bp": 0.3622896552303634
+  },
+  "hyperliquid:BTC": {
+   "seconds": 333047,
+   "next_slope_bp_per_sd": 0.14446628352630628,
+   "next_t": 60.790788577970694,
+   "next_r2": 0.03779768717536469,
+   "now_slope_bp_per_sd": 0.2612044582910462,
+   "now_t": 71.14946796365875,
+   "now_r2": 0.1235572794923544,
+   "top_decile_next_bp": 0.33256823887879783,
+   "bottom_decile_next_bp": -0.3463189091329305,
+   "decile_spread_bp": 0.6788871480117283
+  },
+  "hyperliquid:ETH": {
+   "seconds": 333049,
+   "next_slope_bp_per_sd": 0.18961893455221718,
+   "next_t": 56.68610913194731,
+   "next_r2": 0.026414900741848157,
+   "now_slope_bp_per_sd": 0.3780606113199015,
+   "now_t": 71.10348153849601,
+   "now_r2": 0.10500411714326896,
+   "top_decile_next_bp": 0.43455192019850963,
+   "bottom_decile_next_bp": -0.4701041966887786,
+   "decile_spread_bp": 0.9046561168872882
+  }
+ },
+ "taker_bp": 5.0,
+ "verdict": "BELOW_TAKER_COST"
+}

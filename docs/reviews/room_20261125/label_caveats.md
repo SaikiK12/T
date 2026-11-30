@@ -17,6 +17,7 @@ it is listed here.
 | R531 carry_meta_v1 | REGISTERED / PENDING | **done: FAIL (NULL)**, run once 2026-11-26 | `experiments/carry_meta_v1/FINDINGS.md:1-3` |
 | R532 closeclock_v2 | REGISTERED / PENDING | **done: NULL**, run once 2026-11-30 | `experiments/closeclock_v2/FINDINGS.md:1-3` |
 | R533 mechanism_placebo_v1 | REGISTERED / PENDING | **done: NULL**, run once 2026-11-30 | `experiments/mechanism_placebo_v1/FINDINGS.md:1-3` |
+| R534 hft_ofi_v1 | REGISTERED / PENDING | **done: BELOW_TAKER_COST**, run once 2026-11-30 | `experiments/hft_ofi_v1/FINDINGS.md:1-3` |
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.
