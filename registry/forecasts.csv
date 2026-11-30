@@ -47,3 +47,4 @@ F045,resolve,S1-th10,2026-11-26,,,docs/reviews/open_questions.md (row S1 result)
 F046,forecast,L2-conversion,2026-11-26,"trade.xyz pre-IPO conversion hour move follows sign(mark - first external print) on >= 7 of 8 conversions",0.20,docs/reviews/open_questions.md (row L2),,
 F047,resolve,Q01-frozen,2026-11-30,,,docs/reviews/q01_read_20261129.md,0,"median frozen deviation 63.2 bp over 63 matched listings (event: below 25 bp); median gap to xyz 9.7 bp, 3 of 63 above 100 bp; Friday 11-27 was a 13:00 half day"
 F048,forecast,R532-pass,2026-11-30,R532 closeclock_v2 frozen verdict is PASS,0.07,experiments/closeclock_v2/PREREG.md,,
+F049,resolve,R532-pass,2026-11-30,,,experiments/closeclock_v2/FINDINGS.md,0,"NULL: BTC post close-hour slope -0.003, t -0.30"

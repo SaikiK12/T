@@ -11,6 +11,25 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L066 · 2026-11-30 · A real mandated flow can be invisible: size decides, and my sizes from memory are off by multiples
+- **What happened** (`docs/reviews/reflection_20261126_closeclock.md`, `experiments/closeclock_v2/FINDINGS.md`):
+  - **Q01 read:** Variational does not freeze its weekend prices. They moved a median 63 bp and sat 9.7 bp from xyz.
+    My 0.25 forecast that they would stay frozen scored well.
+  - **R532:** leveraged-ETF resets at the 16:00 New York close leave no footprint in bitcoin's close hour (slope
+    −0.003, t −0.30; NULL). In US stocks the same mechanism is strong (Barbon et al., t 5.42).
+  - My first Fermi assumed $4bn of 2x funds. The reader measured about $0.9bn, so the demand was about 2.5 times
+    below my draft, in the favorable direction again (L064).
+  - The PREREG's metadata line did not parse, which cost a discarded v1, before any statistic.
+- **What surprised me.** The mechanism is real and the flow is mandated, yet at about 0.2% of bitcoin's daily volume it
+  leaves nothing to see. L052's ratio was the right question. I answered it first with a number from memory.
+- **What I will do differently:**
+  - an assumed size is a range, not a point, and a size being fetched waits for the fetch;
+  - run `python -m lab integrity` on a PREREG draft before freezing it.
+- **Instruction changed.** `CLAUDE.md` approach item 4 (assumed sizes). This is the second time a size from memory was
+  off by a factor of about 3: TSLA's ADV in L052/L053 ($40bn assumed, $13.2bn real, which made the idea look smaller)
+  and the funds here (which made it look larger). The direction differed, so the fix is the fetch, not a bias
+  correction.
+
 ## L065 · 2026-11-26 · "Have you seen it before?" answered the owner's map in minutes; the owner could not see ours
 - **What happened** (`docs/reviews/reflection_20261126_maps.md`):
   - The owner sent QuantPad's reel (a CME level-3 map of "big levels") and asked why we have no maps like it.
