@@ -29,6 +29,15 @@ class Seen(unittest.TestCase):
             self.assertEqual(out["R2"]["overlap"], [])      # an end on the start day is exclusive
             self.assertNotIn("R3", out)                     # registered before the window began
 
+    def test_pages_need_every_term(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "docs" / "reviews").mkdir(parents=True)
+            (root / "docs" / "reviews" / "a.md").write_text("Kraken and Hyperliquid dispersion; Kraken again")
+            (root / "docs" / "reviews" / "b.md").write_text("Kraken only")
+            out = s.pages(["kraken", "dispersion"], root=root)
+            self.assertEqual(out, [("docs/reviews/a.md", 3)])
+
 
 if __name__ == "__main__":
     unittest.main()

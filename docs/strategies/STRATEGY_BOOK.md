@@ -55,7 +55,7 @@
 | Capacité | 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour sur Kraken ; 20 cases ≈ 40-100 k$ de capital |
 | Décision | R510 vers le 19-12 (30 jours) et le 03-01 ; R523 vers le 13-12 / 23-12 ; R527 vers le 15-12 / 25-12 ; R509 vers le 17-02 et le 18-05-2027 |
 | Si réussite | mise 1 : 2 000 € (Kraken + Hyperliquid), levier ≤ 1,5, euros en collatéral sur Kraken |
-| Maillon faible | un an de données Kraken ; formule de financement Kraken non vérifiée ; l'usure : environ −30 % du niveau par an (cycle 8) |
+| Maillon faible | un an de données Kraken ; formule de financement Kraken non vérifiée ; l'usure : environ −30 % du niveau par an (cycle 8). Ce qui fait le rendement mois par mois : la dispersion entre plateformes, dans les deux sens (corrélation 0,91 avec le \|écart\| des 20 plus grands, divisé par environ 3 en 2026 ; `docs/reviews/reflection_20261125_decay.md` §4) |
 
 ### A2. Deribit + Hyperliquid (R520 papier ; R521 rapide)
 | Champ | Valeur |

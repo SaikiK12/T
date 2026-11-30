@@ -143,3 +143,15 @@
 
 > https://vm.tiktok.com/ZN8H4bp1r/
 
+## 2026-11-30 18:21 UTC
+
+> Je tes mis en mode plan car ya quelques choses qui me chiffonne un peu tu es incapable de rester globale dans le sens où pour toi la MTN ya rien a faire alors que justement je sens que ya des trucs qu'on a du mal faire un problème de structure dans notre repo du bloat des temporary files etc et autre problèmes genre on doit créer nos formule ou autre via les tiktoks que je tes envoyer et autres problèmes on essaye de trouver des réponses sur n'importe quel de nos plan micro hft etc et quand ta un breaktrough tu te pose pas la question sur des anciennes runs si elles ont besoin d'un refresh ou autre tu dois te faire un .md mentale que tu détiens déjà mais plus axés sur la façon dont un Quant réfléchi a faire ses trucs et strat et a la suite de ses découvertes ta pas que sa il doit y avoir bien 20 autre chose mais c a toi de les découvrir mes idées sont primordiales a ta souveraineté mais toi tu te reposé un peu tu ne reste pas assez global et autres réfléchis a plusieurs sur mes dires ou autre voit si ça t'aide
+
+## 2026-11-30 20:38 UTC
+
+> Vasy fait tout sa
+
+## 2026-11-30 22:23 UTC
+
+> Vasy
+

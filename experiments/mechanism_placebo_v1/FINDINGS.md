@@ -97,3 +97,17 @@ commit 092ba4cf. Results: `results/report.json`. Trials: 1 decided. Attribution 
 - The R525 quote is now complete.
 - Direction: the main errors pushed toward the new story, again (L064).
 
+
+## Addendum, 2026-11-30 night (self-review 5): evidence the design did not use
+- **The lab had a time-series decomposition five days before this round** (`docs/reviews/reflection_20261125_decay.md`
+  §4, R508's seen Kraken + Hyperliquid window; the book traded from 2025-12-08). In January-March 2026 the
+  design-signed gap (long Kraken, short Hyperliquid) was negative on average (−22.1, −10.4, −11.1%/yr), while the
+  book earned 4.51, 2.80 and 2.41% a month: it earned from the reverse side. In December (+2.9) and April-July
+  (+5.8 to +17.9) the gap was in the design direction. The monthly return tracked
+  the top-20 |gap| at 0.91.
+- **What it adds to this NULL, and what it does not.** On one pair, the profit followed realized dispersion in either
+  sign, so on that pair the floor's direction was not the source of the winter profit. It does not attribute the
+  cross-section, and it is not a test (seen data, descriptive). This round's verdict stands: across venues, the
+  floor cannot be told apart from Kraken.
+- **Why it was missed:** the page is a reflection, not a round, and no index page linked it. Linked now from the
+  approach map, card A1 and the family ledger; `scripts/seen_rounds.py --pages` finds such pages.

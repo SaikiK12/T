@@ -6,7 +6,12 @@ it), the title, notes and PREREG.md are searched for the venue names. A round is
 venue; it is marked OVERLAP when its PREREG names a date range `YYYY-MM-DD..YYYY-MM-DD` that meets the window. The
 list is a set of candidates to check on each round's page, not a verdict. Reads PREREGs only, never a journal.
 
+With `--pages a,b,c` it also lists the lab's written pages (`docs/reviews/**`, `docs/strategies/**`, `docs/*.md`)
+that name every one of those terms, ranked by how often: reflections and decompositions are not rounds, and the
+R533 design missed `reflection_20261125_decay.md` that way (self-review 5).
+
 usage: python scripts/seen_rounds.py --venues kraken,hyperliquid --start 2026-10-01 --end 2026-11-17 [--all]
+       python scripts/seen_rounds.py --pages kraken,hyperliquid,dispersion [--top 15]
 """
 import argparse
 import csv
@@ -44,13 +49,32 @@ def scan(rows, venues, start, end, root=ROOT):
     return sorted(out, key=lambda x: (not x["overlap"], -len(x["venues"]), x["id"]))
 
 
+def pages(terms, root=ROOT, top=15):
+    """Written pages naming every term, ranked by total mentions: [(path, count)]."""
+    files = [f for pat in ("docs/reviews/**/*.md", "docs/strategies/**/*.md", "docs/*.md") for f in root.glob(pat)]
+    out = []
+    for f in sorted(set(files)):
+        text = f.read_text(errors="ignore")
+        counts = [len(venue_re(t).findall(text)) for t in terms]
+        if all(counts):
+            out.append((str(f.relative_to(root)), sum(counts)))
+    return sorted(out, key=lambda x: -x[1])[:top]
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--venues", required=True)
-    ap.add_argument("--start", required=True)
-    ap.add_argument("--end", required=True)
+    ap.add_argument("--venues")
+    ap.add_argument("--start")
+    ap.add_argument("--end")
+    ap.add_argument("--pages", help="comma-separated terms a written page must all name")
+    ap.add_argument("--top", type=int, default=15)
     ap.add_argument("--all", action="store_true", help="also list rounds with no overlapping date range")
     a = ap.parse_args()
+    if a.pages:
+        for path, n in pages(a.pages.split(","), top=a.top):
+            print(f"{n:4d}  {path}")
+        if not a.venues:
+            return
     with open(ROOT / "registry" / "rounds.csv", newline="") as f:
         rows = list(csv.DictReader(f))
     for x in scan(rows, a.venues.split(","), a.start, a.end):
