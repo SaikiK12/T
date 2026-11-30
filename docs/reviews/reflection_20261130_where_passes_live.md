@@ -16,8 +16,8 @@
 | R507 | design-gap carry, Binance + Bitfinex | thin (alts) | rule | pass (in sample) |
 | R508 | design-gap carry, Kraken + Hyperliquid | thin ("mostly on Kraken's thin perps") | rule | pass (in sample) |
 | R516 | listing-phase carry | thin | rule | pays per trade, "dried up" |
-| R519 | static design gap, Deribit + HL | thin | rule | **FAIL** ("locked the wrong sign") |
-| R525 | 12 design-gap pairs | thin | rule | pass (in sample) |
+| R519 | static design gap, Deribit + HL | mixed (Deribit leg on liquid coins) | rule | **FAIL** ("locked the wrong sign") |
+| R525 | 12 design-gap pairs (R508 and R519's pair are inside it) | mixed (Kraken thin; Deribit and Bitfinex pairs on more liquid coins) | rule | pass (in sample) |
 | R462 | weekend fade, trade.xyz stock perps | thin | rule (closed oracle) | PARTIAL |
 | R465 | weekend fade, Lighter | thin | rule | PARTIAL |
 | R468 | Asian stock perps across the home close | thin | rule | PARTIAL |
@@ -48,7 +48,8 @@
 
 - **Weakest links:**
   - The thin passes are mostly in sample (gate 0 or 1). Their forward reads are due in December and later.
-  - Costs on thin venues are 2-3 times the 1x assumption (STRATEGY_BOOK A1).
+  - On Kraken + Hyperliquid (card A1), measured costs are 2-3 times the 1x assumption; other thin venues are not
+    measured on this page.
   - R516 counts as a pass, but its supply had dried up.
 
 ## 2. What it says, after the room's critic (`room_20261130/critic_where_passes.md`; checked by me)
@@ -87,3 +88,9 @@
 - **The tags are mine.** The critic regrouped by family: 4 of 5 thin rule families have a pass. Families were chosen
   after their first results, so the family rate is no more independent than the round rate.
 - **In-sample flattery:** most thin passes are gate-0/1 reads on seen data. The December reads decide.
+
+## Second correction, 2026-11-30 night (self-review 5; `room_20261130/audit_critics_since_1126.md`)
+- Three of the critic's accepted points had reached the prose but not the table: R519 and R525 are now tagged
+  "mixed", R508 and R519 are marked as parts of R525, and the cost line names Kraken + Hyperliquid.
+- With R519 and R525 out of the thin + rule cell, it holds 10 passes of 15 decided rounds instead of 11 of 17. The
+  conclusion (the split is the payer rule on thin venues) does not change.
