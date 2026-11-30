@@ -54,6 +54,8 @@ not to add process.
   5. what we see or reach that others do not;
   6. the cheapest decisive observation.
 - **Solve the class:** the map of venue design mechanisms in the reflection. Its rows come from primary sources.
+- **After a discovery, work `docs/QUANT_PLAYBOOK.md` section B** (placebo, refresh of old runs, capacity, decay,
+  rule watch) before building on it (owner 2026-11-30; L068).
 - **Most of my time goes to this reflection,** not to production. A test or a tool comes only when the reflection names
   it as the cheapest decisive observation.
 
@@ -152,6 +154,7 @@ not to add process.
 
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
+   - Run `python scripts/lab_board.py` and act on any STOP line first; its queue is the lab, not only my subject (L068).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).

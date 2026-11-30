@@ -97,7 +97,8 @@ def main():
     stale = stale_labels(rounds, cav.read_text() if cav.exists() else "")
     missing = [r["id"] for r in rounds if r["path"] and not (ROOT / r["path"]).exists()]
     print("## 2. Registry truth")
-    print(f"- open-status rows already decided and not in label_caveats: {len(stale)}: {' '.join(stale[:40])}")
+    print(f"- open-status rows with a FINDINGS, not in label_caveats (candidates to close; a forward lane may run on): "
+          f"{len(stale)}: {' '.join(stale[:50])}")
     print(f"- rows pointing at missing folders: {len(missing)}: {' '.join(missing)}\n")
 
     print("## 3. Data freshness (latest date; oldest first)")
