@@ -1,10 +1,11 @@
-# FINDINGS: mechanism_placebo_v1 (R533). The funding floor is not what separates paying carry pairs: NULL
+# FINDINGS: mechanism_placebo_v1 (R533). The funding floor cannot be told apart from venue identity: NULL
 
 **Verdict: NULL** by the frozen rule. Run once on 2026-11-30 after the PREREG (sha 084647c2…) was frozen and pushed in
 commit 092ba4cf. Results: `results/report.json`. Trials: 1 decided. Attribution on seen data; no money rides on it.
 
-- **Reproduction:** R525's twelve full-window annual nets match its report within 0.01 point (the run's check
-  passed), under the pinned pandas 2.2.3 stack.
+- **Reproduction:** R525's twelve full-window annual nets match its report within 0.01 point. The run stops
+  before writing otherwise (`scripts/run_mechanism_placebo.py`, `reproduction_gaps`), and the table below shows
+  the same values as R525's report. Environment: the pinned pandas 2.2.3 stack.
 
 ## The decided test (common window 2025-12-01..2026-09-30, 304 days for every pair)
 | Statistic | Value | Rule |
@@ -44,35 +45,55 @@ commit 092ba4cf. Results: `results/report.json`. Trials: 1 decided. Attribution 
 | floor × floor | 6 | **+13.71%** |
 | floorless × floorless | 3 | +0.50% |
 
-## What it means
-- **The contrast comes from Kraken alone** (arithmetic on the table, common window):
-  - Kraken's floor pairs average +29.2% and its two same-design pairs −0.7%: a contrast of about +29.9 points;
-  - Bitfinex's floor pairs average −4.7% and its same-design pairs −1.3%: about −3.4;
-  - Deribit's floor pairs average +2.7% and its same-design pairs +3.5%: about −0.8.
+## What it means (rewritten after the room's critic, `docs/reviews/room_20261130/critic_r533.md`; checked by me)
+- **The floor contrast has the predicted size, but the placebo cannot attribute it.**
+  - C = +8.57 falls inside the design-gap range the PREREG wrote (+5 to +15), not near 0.
+  - But three labelings beat it, and all of them combine Bitfinex with two floored venues: {bitfinex, binance,
+    gate} 12.51, {bitfinex, gate, hyperliquid} 10.81, {bitfinex, binance, hyperliquid} 9.22 (recomputed by me from
+    the report).
+  - With seven venues, venue-specific levels (Kraken's gains, Bitfinex's recent losses) are as large as the effect
+    being tested. The floor is neither confirmed nor refuted. "Dispersion" was the PREREG's alternative, and this
+    test did not establish it either.
+- **The contrast is Kraken's** (arithmetic on the table, common window; checked by the critic and by me):
+  - Kraken: floor pairs +29.2% against same-design pairs −0.7%, a contrast of +29.9;
+  - Bitfinex: −4.7% against −1.3%, so −3.4;
+  - Deribit: +2.7% against +3.5%, so −0.8.
 
-  Kraken is special; the floor is not.
-- **Venues without a design gap pay at Kraken's level.** gate+kucoin +32.40% and binance+kucoin +22.52% on the same
-  ten months, both between two floored venues. What the paying pairs share is a venue whose alt coins carry extreme
-  funding (Kraken, KuCoin), not a missing interest term.
-- **The lab's story needs rewording.**
-  - "The faille is a property of venue design" (`gap_breadth_v1/FINDINGS.md:47`) is not supported against its
-    placebo.
-  - The edge is cross-venue funding dispersion. It is largest where one leg sits on a venue with thin alt coins.
-  - The floor may add something on Kraken, but this test cannot separate that from Kraken itself.
-- **Bitfinex has lost money in every floor pairing over the last ten months** (−1.7% to −6.7%), while its full
-  windows are positive. R524 (Bitfinex + Binance forward) and the Bitfinex leg of R527 start from that.
-- **What it does not change:**
-  - the December mapping (`docs/reviews/december_decision_20261125.md`): it reads forward funding on fixed books;
-  - the forecasts.
-- **What it does change:**
-  - how the edge is described to the owner and on the cards;
-  - what drives its decay: leverage demand on thin venues, not a formula;
-  - where to widen next: other venues with thin, retail-heavy alt books, with any partner.
+  On Bitfinex and Deribit, mixing designs adds nothing.
+- **Two floor × floor pairs pay at Kraken's level on these ten months:** gate+kucoin +32.40% and binance+kucoin
+  +22.52%. The other four floor × floor pairs earn +5.3% to +9.8%, and KuCoin's pairs with Bitfinex and Deribit do
+  not pay (−1.70, +2.32). So no simple "thin venue" rule explains the table either. The funding behind it is not
+  in this report.
+- **Bitfinex's floor pairings have negative point estimates over the last ten months** (−1.7% to −6.7%), while
+  their full windows are positive. R524 (Bitfinex + Binance forward) and the Bitfinex leg of R527 start from there.
+  This is a description of seen data, not a test.
+- **Costs are flattering here.** The book charges 7 bp a leg. KuCoin's measured cost is 26-30 bp a side even at $1k,
+  and 79-104 bp at $5k (`book_costs_v1/FINDINGS.md:52-53`). Kraken's thin books cost about 15-20 bp
+  (`xfund_eea_v1/FINDINGS.md:85`). The KuCoin and Kraken levels above are upper bounds. Q3 in
+  `registry/refresh_queue.csv` re-costs them.
+- **What changes:**
+  - the cards and the owner's map no longer say the floor is the proven mechanism (`gap_breadth_v1/FINDINGS.md:47`
+    said "The faille is a property of venue design, not of a pair"). It is a candidate that this test could not
+    separate from Kraken;
+  - widening should test Kraken-like venues and real costs, not "any floorless venue".
+- **What does not change:**
+  - the December mapping (it reads forward funding on fixed books);
+  - the forecasts already written. This round's own forecast (P(PASS) 0.28) resolved 0 in F052.
 
 ## What could invalidate this
 - **Ten months, seen data.** The common window is short, and every pair here was read before in some form.
 - **Thirty-five labelings are coarse.** Rank 4 is not far from rank 2. A larger venue set would sharpen the
   placebo.
-- **Costs are 7 bp a leg.** KuCoin costs 79-104 bp a side at $5k (`book_costs_v1/FINDINGS.md:53`). The KuCoin pairs'
-  lead may not survive real costs; Q3 in `registry/refresh_queue.csv` measures it.
+- **Costs are 7 bp a leg,** below every measured KuCoin band (26-30 bp at $1k). See above.
 - **Few same-design pairs per venue:** two for each floorless venue. Kraken+Deribit traded 143 times.
+
+## Corrections after the room's critic (`docs/reviews/room_20261130/critic_r533.md`)
+- My first version read the NULL as "the edge is dispersion". The critic showed that C sits in the design-gap range,
+  and that dispersion was never tested. Rewritten: the test cannot attribute.
+- "Venues without a design gap pay at Kraken's level" rested on 2 of 6 floor × floor pairs; corrected.
+- "The paying pairs share a venue whose alt coins carry extreme funding" was an inference with no funding data in
+  the report; withdrawn.
+- The cost caveat understated KuCoin's costs (26-30 bp even at $1k); corrected.
+- The R525 quote is now complete.
+- Direction: the main errors pushed toward the new story, again (L064).
+

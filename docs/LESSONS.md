@@ -11,6 +11,24 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L069 · 2026-11-30 · A NULL that cannot attribute says "not attributable", not my preferred story
+- **What happened** (`experiments/mechanism_placebo_v1/FINDINGS.md`, `docs/reviews/room_20261130/critic_r533.md`):
+  - R533 asked whether the funding floor makes cross-venue carry pay. Verdict NULL: C = +8.57 points, placebo rank
+    4 of 35.
+  - My first FINDINGS read the NULL as "the edge is dispersion, largest on thin-coin venues". The critic pointed out:
+    - C fell inside the design-gap range the PREREG wrote (+5 to +15), not near 0;
+    - dispersion was the untested alternative;
+    - two floor × floor pairs carried the "thin venue" claim at a cost below KuCoin's measured 26-30 bp.
+  - Corrected to: the floor cannot be told apart from Kraken with seven venues. The labelings that beat it all
+    combine Bitfinex with two floored venues.
+  - The same day, L067 was the same error: a table read as the new story.
+- **What surprised me.** After catching myself defending the old story (the floor), I swung to a new one just as
+  fast. The bias is toward any clean story, not toward a particular one.
+- **What I will do differently:** a NULL's FINDINGS states first what the test could and could not distinguish,
+  using the PREREG's own predictions for each alternative, before any "what it means".
+- **Instruction changed:** none yet. If it recurs, the FINDINGS template gains a first line, "the predictions
+  against what happened, alternative by alternative".
+
 ## L068 · 2026-11-30 · A "read-only" agent with a shell is not read-only, and I was not global
 - **What happened** (owner, plan mode: "tu es incapable de rester globale… quand ta un breakthrough tu te poses pas
   la question sur des anciennes runs"; plan `/root/.claude/plans/snug-hugging-kurzweil.md`):
