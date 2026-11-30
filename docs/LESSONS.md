@@ -11,6 +11,21 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L067 · 2026-11-30 · I re-derived my own lesson and dressed it as a discovery
+- **What happened** (`docs/reviews/reflection_20261130_where_passes_live.md`, `room_20261130/critic_where_passes.md`):
+  - I tabulated every decided strategy round since R430 and wrote that the record "splits on depth": thin markets pass,
+    deep ones do not, because "smallness is the barrier".
+  - The critic recounted. Thin + pattern passes 0 of 8 and deep passes 1 of 15, the same rate (Fisher p = 1.0). The
+    split is the payer rule: rule payers on thin venues 11 of 17, everything else 1 of 23.
+  - That is L031. My count was also off (12 of 18), and I omitted seven decided rounds. Every slip leaned toward the
+    new story.
+- **What surprised me.** "Have you seen it before?" is a habit I apply to the registry and the literature, not to my
+  own lessons. A finding about my record is the case where I am most likely to have seen it before.
+- **What I will do differently:** before writing a pattern about the lab's record, search `docs/LESSONS.md` for it;
+  and a page's count comes from code, not from my tally.
+- **Instruction changed:** none. Approach item 0 already says "what the lab already knows". This lesson reads my
+  lessons as part of it. If it recurs, item 0 names `docs/LESSONS.md` explicitly.
+
 ## L066 · 2026-11-30 · A real mandated flow can be invisible: size decides, and my sizes from memory are off by multiples
 - **What happened** (`docs/reviews/reflection_20261126_closeclock.md`, `experiments/closeclock_v2/FINDINGS.md`):
   - **Q01 read:** Variational does not freeze its weekend prices. They moved a median 63 bp and sat 9.7 bp from xyz.
