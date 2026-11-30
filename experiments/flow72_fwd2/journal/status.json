@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-11-30T06:00:00+00:00",
+ "last_hour": "2026-11-30T07:00:00+00:00",
  "days_scored": 60,
  "short_now": {
   "tvc": [
@@ -11,20 +11,20 @@
    "XAGUSDT"
   ],
   "t24": [
-   "AKEUSDT",
-   "DRAMUSDT",
+   "1000PEPEUSDT",
    "INITUSDT",
    "JCTUSDT",
    "LINKUSDT",
+   "MUUSDT",
    "NVDAUSDT"
   ],
   "t4": [
+   "1000PEPEUSDT",
    "BTCUSDT",
-   "ETHUSDT",
    "JCTUSDT",
    "MUUSDT",
-   "NVDAUSDT",
-   "SKHYNIXUSDT"
+   "SOLUSDT",
+   "SOXSUSDT"
   ]
  },
  "A": {
