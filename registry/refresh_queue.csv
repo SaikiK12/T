@@ -1,8 +1,8 @@
 id,item,why,source,status,opened
 Q1,Attribute the carry edge: floor vs dispersion (R533),floor x floor books survive in R437; the design-gap story has no placebo,experiments/carry_v2_audit_v1/FINDINGS.md:33-39,done,2026-11-30
 Q2,Extend R525 to 2026-11-18 (unread Oct-Nov) as a new id; nothing after 11-18 (sealed forward lanes),histories end 2026-09-30,docs/provenance/klines_1h.json,open,2026-11-30
-Q3,Cost-at-size replay of KuCoin and Kraken books from saved trades_v2.csv and book_costs snapshots,KuCoin 79-104 bp a side at $5k vs 7 bp assumed,experiments/book_costs_v1/FINDINGS.md:53,open,2026-11-30
-Q4,Strategy cards to v2 numbers with R526's agree filter,A1 shows v1 +24.28 (v2 +22.0); filters on no card,docs/strategies/STRATEGY_BOOK.md:47,open,2026-11-30
+Q3,Cost-at-size replay of KuCoin and Kraken books from saved trades_v2.csv and book_costs snapshots,KuCoin 79-104 bp a side at $5k vs 7 bp assumed,experiments/book_costs_v1/FINDINGS.md:53,done (full windows; docs/reviews/recost_20261130.md),2026-11-30
+Q4,Strategy cards to v2 numbers with R526's agree filter,A1 shows v1 +24.28 (v2 +22.0); filters on no card,docs/strategies/STRATEGY_BOOK.md:47,done,2026-11-30
 Q5,Maker and zero-fee replays of the strongest cost-killed nulls (R337 Lighter levels; R353 settle hop with Lighter legs; R193 maker with measured fills),17 nulls had gross > 0,refresh audit 2026-11-30,open,2026-11-30
 Q6,v2 shadow lanes for the v1 forward carry lanes (new ids; frozen v1 lanes untouched),forward lanes run lab/carrylane.py (v1) at flat 7 bp,.github/workflows/claude-carry-paper.yml,open,2026-11-30
 Q7,Gate-1 passes R507/R508/R511/R515 rerun on v2 (new ids),their runners import only lab.xfund (v1),scripts/run_xfund_eea.py,open,2026-11-30

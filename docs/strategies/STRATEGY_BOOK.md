@@ -50,8 +50,8 @@
 | Position | long sur la plateforme qui paie le moins, court sur l'autre, 1x par jambe ; une case = 5 % du capital |
 | Sortie | écart < 2,5 %/an, jambe sans cotation 3 jours, ou contrat retiré |
 | Coûts | historique : 7/14/21 bp par jambe et par côté ; papier : coût mesuré du carnet à 1 000 $ + frais preneur (Kraken 5 bp, HL 4,5 bp) |
-| Preuve (en échantillon, 2025-12..2026-11, 343 jours) | **+24,28 %/an à 1x, t 7,39** ; chaque mois positif (`experiments/xfund_eea_v1/FINDINGS.md:19-23`) |
-| Coûts réels | 2 à 3 fois l'hypothèse 1x (carnets fins à 13,5-16,5 bp par côté) |
+| Preuve (en échantillon, 2025-12..2026-11, 343 jours) | **+24,28 %/an à 1x, t 7,39** ; chaque mois positif (`experiments/xfund_eea_v1/FINDINGS.md:19-23`) ; sur le moteur v2 (R525, R533) : +21,96 %/an, t 7,05 |
+| Coûts réels | 2 à 3 fois l'hypothèse 1x (carnets fins à 13,5-16,5 bp par côté, environ 15-20 bp avec les frais). Tient jusqu'à environ 79 bp par côté avant de passer sous le livret à 4,13 % (`docs/reviews/recost_20261130.md`) |
 | Capacité | 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour sur Kraken ; 20 cases ≈ 40-100 k$ de capital |
 | Décision | R510 vers le 19-12 (30 jours) et le 03-01 ; R523 vers le 13-12 / 23-12 ; R527 vers le 15-12 / 25-12 ; R509 vers le 17-02 et le 18-05-2027 |
 | Si réussite | mise 1 : 2 000 € (Kraken + Hyperliquid), levier ≤ 1,5, euros en collatéral sur Kraken |
@@ -70,7 +70,7 @@
 | Champ | Valeur |
 |---|---|
 | Règle | celle de A1 ; 69 pièces ; Binance 5 bp, Bitfinex 6,5 bp + carnets mesurés |
-| Preuve (historique) | **+3,5 %/an à 1x, t 2,95** (2021-01..2026-09, moteur actuel, R525). R507 donnait +5,2 % sur l'ancien moteur, et le t 11,94 que j'avais écrit d'abord ne correspond à aucune paire : erreur corrigée. Environ +3,1 %/an en 2025-26 |
+| Preuve (historique) | **+3,5 %/an à 1x, t 2,95** (2021-01..2026-09, moteur actuel, R525). R507 donnait +5,2 % sur l'ancien moteur, et le t 11,94 que j'avais écrit d'abord ne correspond à aucune paire : erreur corrigée. Environ +3,1 %/an en 2025-26 **Sous le placement sans risque (4,13 %/an) dès 7 bp de coût** : ce livre ne bat pas le cash (`docs/reviews/recost_20261130.md`) ; sur les dix derniers mois, −5,5 %/an (R533) |
 | Décision | 90 et 180 jours notés, à partir du 25-11-2026 |
 | Maillon faible | les données Bitfinex sont les moins fiables des trois plateformes sans plancher ; t 2,95 est sous le seuil t > 3,0 de Harvey, Liu et Zhu (2016) pour une découverte faite parmi beaucoup de tests (NBER w20592 ; `docs/reviews/reflection_20261126_maps.md` §6). Repère seulement. Aucune règle ne change : la piste R524 est déjà bloquée à sa première lecture par le plancher de Harvey (54 %, addendum b de la décision de décembre) |
 
@@ -86,6 +86,7 @@
 | Preuve (en échantillon, 2021-01..2026-09) | **+7,77 %/an à 1x, Sharpe 5,5, t 11,96, perte max −0,73 %** (`experiments/gap_breadth_v1/FINDINGS.md:14-15`) |
 | Par année (1x) | 2021 +13,7 · 2022 +4,1 · 2023 +9,4 · 2024 +8,6 · 2025 +2,2 · 2026 (à sept.) +9,5 |
 | Risque | avec un jour de retard de décision, Bitfinex+Gate tombe à −11,4 %/an ; LUNA (mai 2022) : −85,9 % du capital du livre en un jour, sans les filtres R526 |
+| Filtres d'entrée R526 (adoptés) | avec le filtre « agree » : +7,80 %/an (sans retard), +7,17 %/an avec un jour de retard, pire jour −0,41 %, contre +4,57 % et −14,33 % sans filtre avec retard (`experiments/risk_limits_v1/FINDINGS.md:20-24`) |
 | Statut | historique uniquement ; seules les pistes papier A1-A3 confirmeront |
 
 ## B. Retour du week-end sur les perps d'actions 24 h/24
