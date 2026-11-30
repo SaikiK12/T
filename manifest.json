@@ -3008,12 +3008,12 @@
       "sha256": "8787ffb565b794159a7ba49e356c6b6430e1d3b789200b29d045a6baedfbfa48"
     },
     "data/operations/quant_quote_scope_v1/dispatch.jsonl": {
-      "mtime_ns": 1795999718969188339,
-      "sha256": "15e58e3134378f9815e34eaa3a393f00ea32c0c5cab0abef3673a0ecb22890a4"
+      "mtime_ns": 1795999724468682644,
+      "sha256": "ebb696561886f87e7c0c2b9cfed3952cc49eeec8f473286025accfc11dd6bfd4"
     },
     "data/operations/quant_quote_scope_v1/latest.json": {
-      "mtime_ns": 1795976313822553966,
-      "sha256": "bc6edb2d828bf3af9e96144f22506e9adb8d0c757a40c1ffd78b20f185ce8d6d"
+      "mtime_ns": 1795999724468682644,
+      "sha256": "f3ce254fddaec5d9b96e29a252ce5e73090cdff52f693ec86389293cb8bcdf0b"
     },
     "data/operations/quant_quote_scope_v1/migrations/gha_42495486811_1.json": {
       "mtime_ns": 1794152086005433044,
@@ -8327,6 +8327,10 @@
       "mtime_ns": 1795976309831228155,
       "sha256": "b86090667778d8d408fc771b30f33a09c3dc15f48d5c924dec8fc7fc9e6e7feb"
     },
+    "data/operations/quant_quote_scope_v1/runs/20261130T00/report.json": {
+      "mtime_ns": 1795999724468456987,
+      "sha256": "f3ce254fddaec5d9b96e29a252ce5e73090cdff52f693ec86389293cb8bcdf0b"
+    },
     "data/operations/quant_quote_scope_v1/runs/20261130T00/reservation.json": {
       "mtime_ns": 1795999718969188339,
       "sha256": "e052920f10757b8d641bedd0dc6ddc6e1d6b04c5773bf835e751c48cceebcc79"
@@ -13108,7 +13112,7 @@
       "sha256": "6b69b291234f2c13d3a7e528b1586ae150270fedc8cf058c8105f2cbbe0001f2"
     }
   },
-  "last_report": "data/operations/quant_quote_scope_v1/runs/20261130T00/reservation.json",
+  "last_report": "data/operations/quant_quote_scope_v1/latest.json",
   "meaning": "R429 selected; same native paper rules, scoped DTB3 data and all original limits",
   "owner": "github-actions",
   "participant_prereg_sha256": "634cc63e3fac021a2dc142304021789c127ab916718a0c6da70e78a3e36067b5",
@@ -13119,5 +13123,5 @@
   "schema": 1,
   "seed_commit": "8af66710ae3d7cb4a4a04aac32dfeb3b00b46456",
   "source_code_commit": "878fddbb65159616014f3b9bbd6ca5076259cd70",
-  "updated_utc": "2026-11-30T00:48:39.795338+00:00"
+  "updated_utc": "2026-11-30T00:48:46.341280+00:00"
 }
