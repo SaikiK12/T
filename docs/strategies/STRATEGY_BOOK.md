@@ -35,6 +35,12 @@
 
 ## A. Portage « design gap »
 
+> **Correction du 30-11 (R533, `experiments/mechanism_placebo_v1/FINDINGS.md`).** Le plancher de financement n'explique
+> pas pourquoi ce portage paie : face à un placebo, l'avantage des paires « sans plancher × plancher » vient de Kraken
+> seul. Des paires entre deux plateformes à plancher paient autant (Gate+KuCoin +32 %/an, Binance+KuCoin +23 % sur les
+> dix derniers mois). Ce qui paie est l'écart de financement entre plateformes, surtout là où une jambe porte des
+> altcoins fines (Kraken, KuCoin). Les règles et les lectures de décembre ne changent pas ; l'explication, oui.
+
 ### A1. Kraken + Hyperliquid (R508 historique ; R509 papier ; lectures rapides R510, R523, R527)
 | Champ | Valeur |
 |---|---|
