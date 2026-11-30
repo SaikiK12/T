@@ -21,3 +21,66 @@ it is listed here.
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.
+
+## Candidates from `scripts/lab_board.py`, 2026-11-30 (plan Q9; heuristic)
+
+- **Method.** Rows still RUNNING, REGISTERED, ARMED or PLANNED whose folder has a FINDINGS.md. The headline is quoted as it
+  stands. The "workflow" column is a substring match on `.github/workflows`, so it is a hint, not proof: R404's
+  workflow, for example, still exists but its window closed on 11-18.
+- **A row is closed for reading only when its FINDINGS says so.** The registry rows stay as they are (append-only).
+
+| Round | Registry | Workflow hint | FINDINGS headline |
+|---|---|---|---|
+| R199 flow72_fwd | REGISTERED / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: flow72_fwd (R199) |
+| R286 reserved_batch1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: reserved_batch1 (R286), the first read of the reserved samples |
+| R372 orb_index_v1 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: R372 ORB index pilot — NULL within the frozen cost model |
+| R374 m090_content_v2 | REGISTERED / PENDING | no workflow names it: decided | R374: signed content captured and replayed; forecast qualification remains blocked |
+| R400 path_response_v1 | REGISTERED / PENDING | no workflow names it: decided | R400 — path_response_v1 |
+| R404 book_costs_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: book_costs_v1 (R404). Taker cost from public order books on dYdX, KuCoin and MEXC perps |
+| R417 carry_execution_v1 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: carry_execution_v1 (R417) |
+| R418 kraken_carry_v1 | REGISTERED / PENDING | no workflow names it: decided | R418 findings: reachable Kraken EEA carry does not clear the capital hurdle |
+| R419 eea_pair_capture_v1 | REGISTERED / PENDING | no workflow names it: decided | R419 status: bounded raw collection active; no economic result |
+| R420 ops_takeover_v1 | REGISTERED / PENDING | no workflow names it: decided | R420: first durable operational cycle verified; research blockers remain |
+| R421 eea_execution_v1 | REGISTERED / PENDING | no workflow names it: decided | R421: displayed depth covers the tested sizes; real carry remains unproved |
+| R422 paper_priority_v1 | REGISTERED / PENDING | no workflow names it: decided | R422: priority transport activated; paper receipts verified |
+| R423 cde_rate_contract_v1 | REGISTERED / PENDING | no workflow names it: decided | R423: exact sampled CDE rate-field mapping passes |
+| R424 cde_carry_screen_v1 | REGISTERED / PENDING | no workflow names it: decided | R424: static CDE/Kraken carry fails this conditional cost screen |
+| R425 atomic_v2_routes_v1 | REGISTERED / PENDING | no workflow names it: decided | R425: public atomic-route source blocked; economics untested |
+| R426 maker_pilot_v1 | REGISTERED / PENDING | no workflow names it: decided | R426: negative conditional pilot; recorded trade roles supported by R427 |
+| R427 lighter_trade_contract_v1 | REGISTERED / PENDING | no workflow names it: decided | R427: recorded position identities support the existing Lighter maker-side convention |
+| R428 participant_capture_v1 | REGISTERED / PENDING | no workflow names it: decided | R428: native papers deployed; participant stream blocked by jurisdiction |
+| R429 paper_quote_scope_v1 | REGISTERED / PENDING | no workflow names it: decided | R429 — source view passed; actual native paper updates resumed |
+| R441 xperp_carry_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: xperp_carry_v1 (R441), gate 0 |
+| R443 xperp_hl_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: xperp_hl_v1 (R443), gate 0 |
+| R445 hlspot_pm_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: hlspot_pm_v1 (R445), gate 0 |
+| R446 dexvault_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: dexvault_v1 (R446), gate 0 |
+| R447 llpstake_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: llpstake_v1 (R447), gate 0 |
+| R448 flow_hl_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: flow_hl_v1 (R448), gate 0 |
+| R449 jlphedge_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: jlphedge_v1 (R449), gate 0 |
+| R451 flow_hlstock_v1 | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: flow_hlstock_v1 (R451), gate 0 |
+| R474 tltcarry_fwd | RUNNING / PENDING | a workflow still names this lane: likely running, FINDINGS is an earlier phase | FINDINGS: tltcarry_fwd (R474). Hedged carry on trade.xyz's TLT perp |
+| R500 carrycost_hist_v2 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: carrycost_hist_v2 (R500). C14 at recorded book cost, 2021-07..2026-09 |
+| R502 cmecarry_v2 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: cmecarry_v2 (R502). CME bitcoin future against the Binance perp, 2021-05..2026-09 |
+| R505 cmeterm_v3 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: cmeterm_v3 (R505). Commodity carry on 13 CME roots, 2010-09..2026-10 |
+| R506 cmeterm_grid_v1 | REGISTERED / PENDING | no workflow names it: decided | FINDINGS: cmeterm_grid_v1 (R506). 432 cost- and confidence-aware variants of CME commodity carry, walk-forward |
+| R507 xfund_bfx_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: xfund_bfx_v1 (R507). R275's carry book passes on Binance + Bitfinex, a venue never read for carry |
+| R508 xfund_eea_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: xfund_eea_v1 (R508). R275's carry book passes on Kraken + Hyperliquid, mostly on Kraken's thin perps |
+| R511 xfund_kaster_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: xfund_kaster_v1 (R511). R508's mechanism replicates on 31 Kraken coins nobody here had read, against Aster |
+| R513 passive_kraken_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: passive_kraken_v1 (R513). A resting order costs less than a taker order on Kraken's thin perps, most with a short wait |
+| R515 xfund_kokx_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: xfund_kokx_v1 (R515). The design gap carries on the regulated pair Kraken + OKX Europe, but thinly |
+| R516 xfund_listing_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: xfund_listing_v1 (R516). Listing-phase carry pays per trade, but its opportunities have dried up on Binance + Hyperliquid |
+| R517 hip3list_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: hip3list_v1 (R517). Listing-phase carry between HIP-3 dexes does not pay: few entries, and the spreads turn |
+| R518 hip3gap_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: hip3gap_v1 (R518). The HIP-3 funding-design gap is real but costs take it all: about zero net |
+| R519 deribitgap_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: deribitgap_v1 (R519). The decided static book FAILS: it locked the wrong sign at entry. R275's book on the same pair earns +4.5%/y |
+| R522 dmake_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: dmake_v1 (R522). Quoting around the index on Deribit's thin new perps is picked off: −27 bp a fill |
+| R525 gap_breadth_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: gap_breadth_v1 (R525). Every floorless × floor pair pays; their portfolio earned +7.8%/yr at Sharpe 5.5 over 5.7 years |
+| R526 risk_limits_v1 | RUNNING / PENDING | no workflow names it: decided | FINDINGS: risk_limits_v1 (R526). Two entry filters remove the design gap's tail for free; the hourly stop does not earn its place |
+
+## Rows whose folder never reached the repository (plan Q9, 2026-11-30)
+- **Rows:** R143 `funded`, R144 `challengeoption`, R180 `unlocks_sf`, R181 `unlocks_deep`, R182 `hypermine`,
+  R183 `hypermine_expand`.
+- **Checked:** `git log --all -- experiments/<name>` returns nothing for each, so no commit ever held these folders.
+  `reports/Project direction from quant evidence.md:112` already recorded them as absent.
+- **What it means:** their verdicts exist only as registry one-liners. R181 (the unlock short, "CONFIRMED") and R180's
+  364 tickets cannot be verified from the repository. Read them as unverified claims; the verifiable unlock evidence
+  is R265 and the forward lane R266 (`docs/reviews/family_ledger.md`, events row).

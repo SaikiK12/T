@@ -14,9 +14,8 @@ name: R404 book-cost recorder (Claude)
 # run, provided no local data/recorders/book_costs tree exists (it would digest those files too).
 # experiments/book_costs_v1/DEVIATIONS.md records the writer change. Public endpoints, no key, no order.
 on:
-  schedule:
-    - cron: '11,47 0,3,6,9,12,15,18,21 * * *'
-    - cron: '29 1,4,7,10,13,16,19,22 * * *'
+  # Schedule removed 2026-11-30: R404's window ended 2026-11-18 00:00 UTC, after which every run does nothing
+  # (header above), yet the two crons fired 24 times a day. Run it by hand if a new cost lane needs it.
   workflow_dispatch:
 permissions:
   contents: write

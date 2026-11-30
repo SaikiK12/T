@@ -19,6 +19,10 @@ A pre-registered strategy-discovery lab for crypto perpetual futures.
 |---|---|
 | Understand the project and the identifiers | [Human reading guide](docs/guides/START_HERE.fr.md) |
 | See what is true now and what is next | [Status](docs/STATUS.md), then the [live methods queue](registry/methods.csv); [direction](docs/DIRECTION.md) keeps dated owner decisions |
+| See the whole lab in one screen | `python scripts/lab_board.py` (repo health, stale labels, data end dates, recorders, open forecasts, refresh queue) and the [refresh queue](registry/refresh_queue.csv) |
+| See the strategies, their evidence and the money calendar | [Strategy book](docs/strategies/STRATEGY_BOOK.md) (French), the [December decision](docs/reviews/december_decision_20261125.md), and the owner's lab map ([source](docs/guides/carte_du_lab.html)) |
+| See every research plan's answer and next step | [Family ledger](docs/reviews/family_ledger.md) |
+| See how the work is done after a discovery | [Quant playbook](docs/QUANT_PLAYBOOK.md) |
 | Read an experiment's actual scope and result | [Experiment catalog](experiments/README.md), then its PREREG and FINDINGS |
 | Find a source, a reel or a research design | [Research folder guide](research/README.md) and the [intake guide](research/intake/README.md) |
 | Set up, inspect or run the software | [Operator guide](docs/guides/OPERATIONS.md) |
@@ -105,6 +109,9 @@ Read by task, not the whole list.
 
 ### 1. Live: status, rules and operations
 - [`STATUS.md`](docs/STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
+- [`QUANT_PLAYBOOK.md`](docs/QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
+- [`strategies/STRATEGY_BOOK.md`](docs/strategies/STRATEGY_BOOK.md) **live**: every strategy card, in French.
+- [`reviews/family_ledger.md`](docs/reviews/family_ledger.md) **live**: each research family's answer and next step.
 - [`guides/START_HERE.fr.md`](docs/guides/START_HERE.fr.md) **live**: the owner's reading guide, in French.
 - [`guides/CARTE.fr.md`](docs/guides/CARTE.fr.md) **generated**: every registered experiment by family, in French.
 - [`guides/OPERATIONS.md`](docs/guides/OPERATIONS.md) **live**: operator guide: setup, tests, explicit runs.
