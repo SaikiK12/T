@@ -11,6 +11,33 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L068 · 2026-11-30 · A "read-only" agent with a shell is not read-only, and I was not global
+- **What happened** (owner, plan mode: "tu es incapable de rester globale… quand ta un breakthrough tu te poses pas
+  la question sur des anciennes runs"; plan `/root/.claude/plans/snug-hugging-kurzweil.md`):
+  - **Damage.** An Explore agent, read-only by type, counted script references with a shell redirect. It wrote 568
+    two-byte files at the repo root and overwrote `README.md` with "2".
+    - The Stop hook then asked me to commit. A `git add -u` would have committed the truncated README.
+    - Repaired: the files were moved to the scratchpad quarantine with a manifest, and README was restored from HEAD.
+  - **Not global.** Three read-only audits showed what one-subject cycles had left alone:
+    - the breakthrough had no placebo: floor × floor carry books pay +12-18%/yr (`carry_v2_audit_v1/FINDINGS.md:33-39`);
+    - the forward lanes still run the v1 engine at a flat 7 bp;
+    - histories end 2026-09-30;
+    - about 20 registry labels are false;
+    - recorders stopped on 11-06;
+    - 55 root docs are uncited;
+    - about fifteen standard formulas are missing.
+  - **Environment drift.** `.venv` had drifted to pandas 3. Installing `requirements-test.lock` restored the pinned
+    pandas 2.2.3 stack, and all checks pass.
+- **What surprised me.** The mechanism doubt sat in my own lab's FINDINGS for two weeks while I built the money
+  decision on the floor story. I read the registry for a new subject and never for the subject I already held.
+- **What I will do differently:**
+  - after any discovery, attribution with a placebo, and a refresh of every old run in the family;
+  - a global board at every open step;
+  - agents write nothing in the repo except their report;
+  - `scripts/precommit_guard.py` before every commit.
+- **Instruction changed:** `CLAUDE.md` rule 3 (agent writes and the guard). The board and the playbook come in the
+  plan's steps 2 and 3.
+
 ## L067 · 2026-11-30 · I re-derived my own lesson and dressed it as a discovery
 - **What happened** (`docs/reviews/reflection_20261130_where_passes_live.md`, `room_20261130/critic_where_passes.md`):
   - I tabulated every decided strategy round since R430 and wrote that the record "splits on depth": thin markets pass,

@@ -69,6 +69,8 @@ not to add process.
    claim that moves money or a rule against the page, and decide. "Rien ne dépend de moi": the judgment stays mine.
    A Haiku critic reads every reflection page before it reaches the owner. Twice it found errors I had missed, all
    in the direction of a cleaner story (L051, L053).
+   Every room prompt says: write nothing under the repo except your one report, no shell redirects into it, scratch
+   goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
 4. **Data first.** "Il nous faut de la data à analyser." Name the data a question needs, check `data/`, and fetch
    what is missing.
 5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch")
