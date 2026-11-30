@@ -1,17 +1,17 @@
 {
- "last_scored_hour": "2026-11-30T03:00:00+00:00",
+ "last_scored_hour": "2026-11-30T04:00:00+00:00",
  "days_ticketed": 60,
  "BIN": {
   "coverage": {
-   "symbols": 78,
+   "symbols": 79,
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.11541112401422238,
+  "market_mean_apr_now": -0.11160025635834737,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.5372617485045339,
+    "apr": 0.7626163978056866,
     "spot": false
    },
    {
@@ -66,26 +66,26 @@
  },
  "MEXC": {
   "coverage": {
-   "symbols": 78,
-   "with_spot_pair": 46,
-   "mapped": 47,
-   "spot_taker_mean": 0.0006
+   "symbols": 79,
+   "with_spot_pair": 47,
+   "mapped": 48,
+   "spot_taker_mean": 0.0006042553191489362
   },
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.5337516579190076
+    "apr": 0.7627283180045197
    },
    {
     "symbol": "JCTUSDT",
     "apr": 0.18736666768745636
    }
   ],
-  "market_mean_apr_now": -0.2922549193128149,
+  "market_mean_apr_now": -0.2782806338735638,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.5337516579190076,
+    "apr": 0.7627283180045197,
     "spot": true
    },
    {

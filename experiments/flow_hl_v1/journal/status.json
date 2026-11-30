@@ -1,5 +1,5 @@
 {
- "last_r200_hour": "2026-11-30T04:00:00+00:00",
+ "last_r200_hour": "2026-11-30T05:00:00+00:00",
  "complete_days": 18,
  "hl_coins": [
   "ADA",
@@ -47,6 +47,7 @@
   "MUUUSDT",
   "NBISUSDT",
   "NVDAUSDT",
+  "PIEVERSEUSDT",
   "QQQUSDT",
   "QUSDT",
   "SAMSUNGUSDT",
