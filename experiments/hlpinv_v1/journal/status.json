@@ -1,11 +1,11 @@
 {
- "data_commit": "ca98eeac31a42ac7224c634c6c489ac2ee7687d7",
- "last_snapshot": "2026-11-23T05:08:30.387000+00:00",
- "runs": 270,
- "rows": 268,
- "rows_opened": 154,
- "complete_days": 11,
- "coins_ever_eligible": 34,
+ "data_commit": "b0f6a0df9846b4b50de7d63e0f240a65a5c612a8",
+ "last_snapshot": "2026-11-30T15:08:30.052000+00:00",
+ "runs": 447,
+ "rows": 446,
+ "rows_opened": 195,
+ "complete_days": 18,
+ "coins_ever_eligible": 38,
  "F": {
   "days": 3,
   "total": 0.0125366010798757,
@@ -22,15 +22,15 @@
   "decision": "pending (3 counted days of 90)",
   "stop_rule_hit": false,
   "all_days": {
-   "days": 11,
-   "total": 0.023201729062237823,
-   "mean_bp_day": 21.09248096567075,
-   "ann_pct": 76.98755552469824,
-   "t_nw10": 2.178434444122244,
-   "hit": 0.7272727272727273,
-   "worst_day": -0.002816072793173,
-   "max_dd": 0.003933667569943598,
-   "trimmed_mean_bp_day": 21.092480965670752
+   "days": 18,
+   "total": 0.013660667516428025,
+   "mean_bp_day": 7.589259731348903,
+   "ann_pct": 27.700798019423495,
+   "t_nw10": 0.6039753679315474,
+   "hit": 0.6666666666666666,
+   "worst_day": -0.0117750717344248,
+   "max_dd": 0.016331560617557674,
+   "trimmed_mean_bp_day": 7.589259731348903
   }
  },
  "R": {
@@ -49,15 +49,15 @@
   "decision": "pending (3 counted days of 90)",
   "stop_rule_hit": false,
   "all_days": {
-   "days": 11,
-   "total": 0.028679695502173898,
-   "mean_bp_day": 26.072450456521725,
-   "ann_pct": 95.16444416630429,
-   "t_nw10": 4.606217172440299,
-   "hit": 0.7272727272727273,
-   "worst_day": -0.0012973927859576,
-   "max_dd": 0.001980292059214,
-   "trimmed_mean_bp_day": 26.072450456521725
+   "days": 18,
+   "total": 0.0201901418297601,
+   "mean_bp_day": 11.216745460977833,
+   "ann_pct": 40.94112093256909,
+   "t_nw10": 1.316619579532361,
+   "hit": 0.6666666666666666,
+   "worst_day": -0.0103142449263626,
+   "max_dd": 0.018691878472556496,
+   "trimmed_mean_bp_day": 11.216745460977833
   }
  }
 }

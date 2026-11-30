@@ -1,2 +1,4 @@
 day,perp,pair,action,forced,signal_ann,entered
 2026-11-11,BTC,@142,enter,False,0.10158957921428573,2026-11-11
+2026-11-23,BTC,@142,exit,False,0.04913205557142857,2026-11-11
+2026-11-23,HYPE,@107,enter,False,0.1016694307857143,2026-11-23
