@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 16 | 0 | 0 | 14 | 0 | 2 |
-| [Très court terme (secondes, minutes)](#micro) | 13 | 0 | 1 | 7 | 1 | 4 |
+| [Très court terme (secondes, minutes)](#micro) | 14 | 0 | 1 | 7 | 1 | 5 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 11 | 0 | 1 | 4 | 6 | 0 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **312** | **13** | **47** | **126** | **71** | **55** |
+| **Total** | **313** | **13** | **47** | **126** | **71** | **56** |
 
 <a id="carry"></a>
 
@@ -371,6 +371,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R433 | [`lighter_flow_v1`](../../experiments/lighter_flow_v1) | M441 gate 1 on unread tape: do Lighter commodity-perp taker accounts' signed markouts persist from train days… | nul |
 | R434 | [`wti_residual_v1`](../../experiments/wti_residual_v1) | M443 gate 0: cross-venue residual on 24/7 commodity perps (WTI/Brent/natgas/gold on Lighter, Hyperliquid xyz,… | nul |
 | R522 | [`dmake_v1`](../../experiments/dmake_v1) | M561 gate 0: make on Deribit's thin new linear perps (67 coins created 2026-08..10, also on Hyperliquid), hed… | en cours |
+| R534 | [`hft_ofi_v1`](../../experiments/hft_ofi_v1) | M567 HFT feasibility: per-second top-of-book OFI (Cont-Kukanov-Stoikov) against the next second's mid return… | enregistré |
 
 <a id="vaults"></a>
 

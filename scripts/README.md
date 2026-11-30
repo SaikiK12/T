@@ -157,7 +157,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (242)
+## Run: one lane's frozen measurement (243)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -250,6 +250,7 @@ line is the first line of the script's own docstring.
 - [`run_gate_lanes.py`](run_gate_lanes.py): Lanes on Gate.io contract stats, traded on Binance returns: xvenue_v1 (R205, top traders vs the crowd measured on Gate) and liq_v1 (R206, liquidation cascades), as set out in their PREREGs.
 - [`run_gatemaker.py`](run_gatemaker.py): gatemaker_v1 (R497, M546): what a resting (maker) order earns or loses on Gate's USDT perps, measured from Gate's public trade tape, as set out in experiments/gatemaker_v1/PREREG.md.
 - [`run_gexfilter.py`](run_gexfilter.py): R416 gexfilter_v1: does the S&P 500 dealer gamma exposure (SqueezeMetrics' free daily GEX) known after the US close predict BTC and ETH volatility over the next US session, beyond VIX and the ...
+- [`run_hft_ofi.py`](run_hft_ofi.py): R534 hft_ofi_v1: does top-of-book order-flow imbalance predict the next second's move by more than a taker pays?.
 - [`run_hftlead.py`](run_hftlead.py): R367 hftlead_v1 runner, frozen in experiments/hftlead_v1/PREREG.md: does the Binance USDT or Bybit mid, when it has moved away from the Binance USDC mid, make a one-second passive quote on the ...
 - [`run_hip3carry.py`](run_hip3carry.py): R479 hip3carry_fwd, frozen in experiments/hip3carry_fwd/PREREG.md: R475-R477's funding carry, forward from 2026-11-16, read twice (futility after 13 weeks, final after 26).
 - [`run_hip3gap.py`](run_hip3gap.py): R518 hip3gap_v1: R275's cross-venue carry book between HIP-3 dexes that list the same ticker, where the dexes' funding designs differ.

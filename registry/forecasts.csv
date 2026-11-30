@@ -51,3 +51,4 @@ F049,resolve,R532-pass,2026-11-30,,,experiments/closeclock_v2/FINDINGS.md,0,"NUL
 F050,forecast,W1-mintgate,2026-11-30,mint-gated stock tokens' Friday-to-Monday gap exceeds 24/7-mint tokens' by more than 1x cost over 10 weekends,0.20,docs/reviews/open_questions.md (row W1),,
 F051,forecast,R533-pass,2026-11-30,R533 mechanism_placebo_v1 frozen verdict is PASS (the floor drives the carry),0.28,experiments/mechanism_placebo_v1/PREREG.md,,
 F052,resolve,R533-pass,2026-11-30,,,experiments/mechanism_placebo_v1/FINDINGS.md,0,NULL: C +8.57 points but placebo rank 4 of 35 (p 0.114); the contrast is Kraken's alone
+F053,forecast,R534-above,2026-11-30,R534 hft_ofi_v1 frozen verdict is ABOVE_TAKER_COST,0.02,experiments/hft_ofi_v1/PREREG.md,,
