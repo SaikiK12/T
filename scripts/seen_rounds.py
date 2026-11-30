@@ -1,0 +1,63 @@
+"""Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not
+remembered.)
+
+For every round in `registry/rounds.csv` registered on or after the window's start (an earlier round cannot have read
+it), the title, notes and PREREG.md are searched for the venue names. A round is listed when it names at least one
+venue; it is marked OVERLAP when its PREREG names a date range `YYYY-MM-DD..YYYY-MM-DD` that meets the window. The
+list is a set of candidates to check on each round's page, not a verdict. Reads PREREGs only, never a journal.
+
+usage: python scripts/seen_rounds.py --venues kraken,hyperliquid --start 2026-10-01 --end 2026-11-17 [--all]
+"""
+import argparse
+import csv
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RANGE = re.compile(r"(20\d\d-\d\d-\d\d)\s*(?:\.\.|to|→|–|-)\s*(20\d\d-\d\d-\d\d)")
+VENUE = {  # names that are also lab words get a stricter pattern ("gate 0", "gate 1" are not Gate.io)
+    "gate": r"gate\.io|gateio|gate_hist|gate_usdt|_usdt\b|\bgate\s*\+|\+\s*gate\b|\bgate\s+(?:perp|leg|book|funding|contract)",
+}
+
+
+def venue_re(v):
+    return re.compile(VENUE.get(v.lower(), rf"\b{re.escape(v)}\b"), re.I)
+
+
+def ranges(text):
+    return [(a, b) for a, b in RANGE.findall(text) if a <= b]
+
+
+def scan(rows, venues, start, end, root=ROOT):
+    out = []
+    for r in rows:
+        if r["date"] and r["date"] < start:
+            continue
+        p = root / r["path"] / "PREREG.md" if r["path"] else None
+        text = r["title"] + " " + r["notes"] + " " + (p.read_text(errors="ignore") if p and p.exists() else "")
+        hit = [v for v in venues if venue_re(v).search(text)]
+        if not hit:
+            continue
+        over = [f"{a}..{b}" for a, b in ranges(text) if a <= end and b > start]  # an end on the start day is usually exclusive
+        out.append({"id": r["id"], "date": r["date"], "lane": r["lane"], "verdict": r["verdict"], "venues": hit,
+                    "overlap": sorted(set(over))})
+    return sorted(out, key=lambda x: (not x["overlap"], -len(x["venues"]), x["id"]))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--venues", required=True)
+    ap.add_argument("--start", required=True)
+    ap.add_argument("--end", required=True)
+    ap.add_argument("--all", action="store_true", help="also list rounds with no overlapping date range")
+    a = ap.parse_args()
+    with open(ROOT / "registry" / "rounds.csv", newline="") as f:
+        rows = list(csv.DictReader(f))
+    for x in scan(rows, a.venues.split(","), a.start, a.end):
+        if x["overlap"] or a.all:
+            print(f"{x['id']} {x['date']} {x['lane']} [{x['verdict']}] venues={','.join(x['venues'])} "
+                  f"{'OVERLAP ' + ' '.join(x['overlap'][:4]) if x['overlap'] else ''}")
+
+
+if __name__ == "__main__":
+    main()

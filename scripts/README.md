@@ -405,7 +405,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd.py`](run_xyzwknd.py): R462 xyzwknd_v1 runner, frozen in experiments/xyzwknd_v1/PREREG.md: fade the weekend move of trade.xyz US-equity perps (Hyperliquid HIP-3) from Sunday 19:00 New York to Sunday 22:00 (X1) or Monday ...
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 
-## Check: parity, audits and integrity (44)
+## Check: parity, audits and integrity (45)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -428,6 +428,7 @@ line is the first line of the script's own docstring.
 - [`check_fred_quote_scope.py`](check_fred_quote_scope.py): R429 independent source identity check using csv.reader and exact Fractions; offline only.
 - [`check_funding_prefix.py`](check_funding_prefix.py): Literal rational audit of R322 saved component fixtures; no market validation.
 - [`check_gap_decay.py`](check_gap_decay.py): Why did the design gap's return fall through 2026? Decompose R508's seen window by leg (descriptive).
+- [`check_gap_ext_post.py`](check_gap_ext_post.py): R535 post-run checks written before the run (experiments/gap_breadth_ext_v1/DEVIATIONS.md, items 2 and 3).
 - [`check_gap_trend.py`](check_gap_trend.py): Is the design-gap family decaying, or does it follow the market? (descriptive, R525's seen in-sample nets).
 - [`check_intraday_wicks.py`](check_intraday_wicks.py): Descriptive (2026-11-24): intraday vs daily adverse moves of an equal-weight basket of the forward lanes' coins, from Binance hourly closes (lower bound) and each coin's hourly low on the worst ...
 - [`check_kraken_carry.py`](check_kraken_carry.py): Independently check saved R418 cash, funding ranges and displayed depth with rational arithmetic.
@@ -473,7 +474,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (130)
+## Tools and everything else (131)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -582,6 +583,7 @@ line is the first line of the script's own docstring.
 - [`reserved_venue_table.py`](reserved_venue_table.py): qx spread symbol table for reserved batch 2 (R391): the long-tail contracts in the KuCoin, dYdX and Lighter `reserved/` folders (docs/GATES.md), matched with each other and with MEXC by base name.
 - [`score_forecasts.py`](score_forecasts.py): Score the lab's written probability forecasts (register Q25; docs/reviews/reflection_20261125_calibration.md).
 - [`score_lighter_roll.py`](score_lighter_roll.py): R389 lighter_roll_fwd: does Lighter's BRENTOIL book lag the documented index roll steps? (M462, SRC1103-014).
+- [`seen_rounds.py`](seen_rounds.py): Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not remembered.).
 - [`settlehop_rule.py`](settlehop_rule.py): R355 settlehop_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`settlelit_fwd_rule.py`](settlelit_fwd_rule.py): R364 settlelit_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`snapshot_eea_books.py`](snapshot_eea_books.py): R508 diagnostic (after the frozen read): one snapshot of Kraken Futures and Hyperliquid order books for R508's 111 coins.

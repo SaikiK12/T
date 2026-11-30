@@ -11,6 +11,22 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L071 · 2026-11-30 · The "seen" section is searched, not remembered (second time a lab fact from memory was wrong)
+- **What happened** (`docs/reviews/room_20261130/critic_r535.md`; `experiments/gap_breadth_ext_v1/DEVIATIONS.md`):
+  - R535's PREREG listed what I had seen in its window from memory: R511 and R515 for Kraken, R519 for Deribit + HL.
+  - The critic found R508 missing: it ran Kraken + Hyperliquid, the money pair, through 2026-11-15, and I knew its
+    October month (+0.9%). The same hour I had put R508's 343-day number on the owner's map.
+  - It also found R519's decided book had FAILED, and R511/R515 held 2026 blocks, not only verdicts.
+  - All three omissions made the window look fresher than it was.
+- **What surprised me.** It is the same failure as L066 (sizes from memory, off by 2.5-3x): a fact about the lab's own
+  record, written without looking. L070 an hour earlier said to check premises; I checked the premise and then
+  wrote its details from memory.
+- **What I will do differently:** the seen section and approach item 0's "rounds that touched this" come from
+  `scripts/seen_rounds.py` (rounds registered after the window began, naming a venue, with an overlapping range), and
+  each candidate is checked on its page.
+- **Instruction changed:** this is the second "from memory" lesson (L066, L071), so it is promoted: `CLAUDE.md` "How I
+  approach a subject", item 0, now names the tool.
+
 ## L070 · 2026-11-30 · A queue item carries a premise, and the premise gets checked when I pick it up
 - **What happened** (`registry/refresh_queue.csv` Q2 and Q5; `experiments/gap_breadth_ext_v1/PREREG.md`):
   - Q2 said "extend R525 (unread Oct-Nov)". When I picked it up, Kraken's October-November funding had been read as a
