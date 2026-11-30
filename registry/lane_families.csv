@@ -309,3 +309,4 @@ closing_momentum_v1,calendar
 roll_frontrun_v1,carry_tradfi
 xyzbal_fwd,calendar
 carry_meta_v1,carry
+closeclock_v2,calendar

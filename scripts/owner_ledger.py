@@ -30,11 +30,17 @@ HEADER = [
     "- **The open step reads the newest entries every cycle.** The standing instructions they produced are in "
     "`CLAUDE.md`.", ""]
 SKIP_START = ("<task-notification", "This session is being continued", "This session's worker process was restarted",
-              "<system-reminder", "<command-", "Caveat:", "Stop hook feedback", "Another Claude session sent")
+              "<system-reminder", "<command-", "Caveat:", "Stop hook feedback", "Another Claude session sent",
+              "The built-in GitHub MCP server has been retired")
+
+
+IMAGE_NOTE = re.compile(r"\[Image: original \d+x\d+, displayed at \d+x\d+\.[^\]]*\]")
 
 
 def is_owner(s):
     if not s or s.startswith(SKIP_START):
+        return False
+    if IMAGE_NOTE.fullmatch(s.strip()):  # the harness's scale note after an image I read, not owner text
         return False
     if "SYSTEM NOTIFICATION" in s[:300] or "agent-message" in s[:200] or "Subagent hand-back" in s[:400]:
         return False
