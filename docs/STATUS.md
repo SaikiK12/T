@@ -9,10 +9,13 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
-- **Où on en est (23-11-2026).**
-  - **La faille :** les plateformes sans plancher de financement (Kraken, Deribit, Bitfinex) contre celles qui
-    font payer un plancher (Binance, Gate, Hyperliquid, KuCoin). Les 12 paires paient sur 2021-2026, dans
-    l'échantillon (R525).
+- **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
+  - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
+    l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
+    dispersion des financements entre plateformes, dans les deux sens, et cette dispersion a été divisée par environ 3
+    en 2026 ([détail](reviews/reflection_20261125_decay.md)). Le gain attendu de la mise 1 est petit : environ
+    40-50 € par an au-dessus du cash ([détail](reviews/december_decision_20261125.md)). C'est une mise de
+    calibration, pas un revenu. Bilan de la semaine : [auto-évaluation 5](reviews/self_review_20261130.md).
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
     2022) sans rien coûter :
     - les deux jambes doivent afficher le même prix à l'entrée ;

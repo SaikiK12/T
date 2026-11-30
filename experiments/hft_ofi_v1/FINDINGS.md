@@ -38,3 +38,14 @@ and pushed in commit cafd6f96. Results: `results/report.json`. Data: `data/hft/b
 - **The 5 bp taker fee is assumed.** A VIP fee tier would not close a 10-40× gap.
 - **Quiet seconds carry the mid forward.** That lowers per-second moves on average, but not after top-decile OFI
   seconds, which are active by construction.
+
+## Correction, 2026-11-30 night (room critic of self-review 5, `docs/reviews/room_20261130/critic_self_review5.md`; checked by me)
+- **"Closed for a retail account, taker or maker" overclaimed.** This round measured a taker's question: the
+  next-second move after the top and bottom OFI deciles, against a 5 bp taker fee. A maker earns the spread and any
+  rebate, and pays adverse selection; none of that was measured here. The maker half rested on Hyperliquid's maker fee
+  (1.5 bp, assumed) set against the same next-second move, which is not a maker's P&L.
+- **Rewritten:** leaning closed for a retail **taker** at one second on BTC and ETH, from 7 days (2026-10-28..11-05).
+  A maker design stays open; it needs fills, queue position and adverse selection measured (`lab/maker.py`).
+- **The numbers quoted elsewhere:** the decided Binance rows give +0.181 and +0.212 bp after the top decile. The range
+  "0.13-0.47 bp" in my commit message and owner notes mixed all eight series and a bottom-decile Hyperliquid value;
+  across all series the top decile spans +0.127 to +0.435 bp.

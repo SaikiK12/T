@@ -38,8 +38,11 @@ not to add process.
   testing. Testing was the cheap last step.
 - **Before any test, I write one page:**
   0. what the lab already knows: the rounds that touched this mechanism, and the recorded data no question has used
-     yet (Pólya: "Have you seen it before?", "Did you use all the data?"; L040). The rounds that read the same venues
-     and window come from `scripts/seen_rounds.py`, each checked on its page, never from memory (L066, L071). And what the field knows: the best
+     yet (Pólya: "Have you seen it before?", "Did you use all the data?"; L040). **Presume the lab has met the idea
+     before; it enters a register, a PREREG or a message only after a search shows it has not, written beside it**
+     (L070-L072: after a compression my memory is a summary, so everything in it feels new). The rounds that read the
+     same venues and window come from `scripts/seen_rounds.py`, and the pages on the idea from its `--pages` option;
+     each hit is checked on its page, never from memory (L066, L071). And what the field knows: the best
      paper on the mechanism, read in full before designing anything (L038, L049);
   1. the economic question;
   2. the mechanism (who must trade, under which constraint, at a price set by which rule);

@@ -18,7 +18,7 @@
 | **flow** | 12 (17%) | Flow slices pass rarely, and taker costs kill most | Does signed aggressor flow forecast 15-minute returns (C11)? | 7 days in `data/hft/trades`: a feasibility sample only | descriptive only until a longer tape |
 | **events** | 14 (14%) | The unlock short paid +3.24% an event once (R265); listings and earnings fail | Does R266's forward unlock short confirm? | forward running | wait |
 | **options** | 11 (0%) | The variance premium is real (R411) but does not survive the hedge at taker costs (R409, R410). The weekend option rent closed in 2026 (O3b) | Is BTC's Sunday one-day straddle still rich out of sample (O7d)? | forward only | O7d's monthly tripwire |
-| **micro** | 7 (0%) | **HFT at one second on BTC/ETH: closed for a retail taker or maker** (R534: next-second move 0.2-0.5 bp against 5 bp). Lighter quote lags and levels fail | Does a zero-fee venue change it (Lighter), or a cross-venue lead (Binance OFI into Hyperliquid)? | `data/lighter_trades`; `data/hft` | one feasibility read of the cross-venue lead, if a cycle is free |
+| **micro** | 7 (0%) | **HFT at one second on BTC/ETH: leaning closed for a retail taker** (R534, 7 days: the next-second move after the top OFI decile is 0.18-0.21 bp on the decided Binance series, against a 5 bp taker fee; a maker design was not measured). Lighter quote lags and levels fail | Does a zero-fee venue change it (Lighter), or a cross-venue lead (Binance OFI into Hyperliquid)? | `data/lighter_trades`; `data/hft` | one feasibility read of the cross-venue lead, if a cycle is free |
 | **charts** | 15 (0%) | Price patterns fail after costs (rounds R243-R249 and others) | none worth a cycle (L031) | yes | closed unless a payer appears |
 | **portfolio** | 8 (0%) | Rule-switching and sleeve selection fail | Does an equal-risk sleeve of the forward lanes beat its parts (M281, R285)? | forward journals | wait for R285 |
 | **vaults** | 2 (0%) | Picking vaults by past record fails | Does passive HLP/LLP deposit beat cash net of risk (M505)? | branch data | wait for R446 |
@@ -27,8 +27,8 @@
 ## What this says
 - **Three plans give the owner money questions now:** carry (December), the weekend fade (R530 from 12-04) and
   settlement hops. All are forward lanes waiting on their dates.
-- **Two plans are closed for a retail account by measurement, not by opinion:**
-  - **micro/HFT at one second** (R534);
+- **Two plans are closed or leaning closed for a retail account by measurement, not by opinion:**
+  - **micro/HFT at one second, for a taker** (R534, 7 days; a maker design is open);
   - **charts.**
 - **Two plans have a question the held data answers in one cycle:**
   - **xsec** (liquidity tiers with the new spread estimators);

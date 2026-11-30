@@ -11,6 +11,23 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L072 · 2026-11-30 · Inside the self-review about not reading the lab's pages, I wrote two answered questions as new
+- **What happened** (`docs/reviews/self_review_20261130.md`; `docs/reviews/open_questions.md` D1-D3):
+  - Self-review 5 named three "unasked" items worth more than the plan. Two were already answered.
+    - **D3** asked which other venues set funding from the premium alone. The 11-25 census
+      (`reflection_20261125_census.md` §1) found that every new venue copies the floor, and that floorless designs
+      survive only at Kraken, Deribit, Bitfinex and dYdX v4's cross markets.
+    - **D1** asked whether the entry spread predicts a trade's return. R531's meta-label had the spread among its seven
+      entry features, and it ranked trades barely (AUC 0.53-0.59). Only a size question is left, with a low prior.
+  - `scripts/seen_rounds.py --pages "interest term,floorless"` puts the census second. I had built that option one
+    hour earlier and did not run it.
+- **What surprised me.** The failure is not a missing tool. After a compression, my working memory is a summary, so
+  everything in it feels new. And I generate ideas from that memory.
+- **What I will do differently:** presume the lab has met an idea before. A question enters the register, a PREREG or
+  a message to the owner only after the search shows it has not, with the search written beside it.
+- **Instruction changed:** this is the third instance in one day (L070, L071, L072), so the way of thinking changes,
+  not only a check: CLAUDE.md approach item 0 now starts from "presume it was met before".
+
 ## L071 · 2026-11-30 · The "seen" section is searched, not remembered (second time a lab fact from memory was wrong)
 - **What happened** (`docs/reviews/room_20261130/critic_r535.md`; `experiments/gap_breadth_ext_v1/DEVIATIONS.md`):
   - R535's PREREG listed what I had seen in its window from memory: R511 and R515 for Kraken, R519 for Deribit + HL.
