@@ -51,36 +51,39 @@
   - Costs on thin venues are 2-3 times the 1x assumption (STRATEGY_BOOK A1).
   - R516 counts as a pass, but its supply had dried up.
 
-## 2. What it says (interpretation of rows that exist)
-- **The record splits on depth before it splits on idea.** In deep markets, 1 of 15 decided tests passed (partially),
-  whatever the payer. On thin venues with a rule payer, 11 of 17 did.
-- **The barrier that protects these rents is smallness, not knowledge.**
-  - The design gap's 97% comes from coins under $100k a day on Kraken (STRATEGY_BOOK A1).
-  - The weekend fade holds about $5k a trade (approach page, closed-market row).
-  - A professional fund cannot deploy there; a €2-10k account can. The owner's size is the edge's condition.
-- **Why R532 was a poor pick, beyond its result.**
-  - Its approach page said "barrier: none for knowing". The record says a deep-market test passes about 1 time in 15.
-  - The cheap-test argument (one run, under an hour) was true but incomplete: each such test also costs a cycle of
-    reflection and a slot in the owner's attention.
-- **What I was missing:** I scored subjects by mechanism (who must trade) and size (net flow ÷ window). Both are
-  necessary. The record adds a third gate: **is the market thin enough that the people who could take this rent
-  don't bother?**
+## 2. What it says, after the room's critic (`room_20261130/critic_where_passes.md`; checked by me)
+- **Row fixes:**
+  - R462 is "PASS gate 0" (recorded PARTIAL);
+  - R516 is "PASS gate 0, supply dried up";
+  - R485 is INSUFFICIENT (4 events against a floor of 20) and leaves the denominator;
+  - R519 and R525 are "mixed" depth: Deribit's leg is on liquid coins, and R525 says the Deribit pairs earn "+6-7%/yr".
+- **Rounds I omitted:** R437, R438, R439 and R483 (carry audits and hurdle, all pass), R531 (FAIL) and R466
+  (inconclusive). With them, thin + rule is about 15 of 22 (68%). No share moves by more than 5 points. The omissions
+  favoured my story.
+- **The depth split is not in the table.** Thin + pattern/event passes 0 of 8, and deep passes 1 of 15: the same rate
+  (the critic's one-sided Fisher p = 1.0). The split the table shows is the payer:
+  - rule payers in thin markets pass 11 of 17 (65%);
+  - everything else passes 1 of 23.
+  - Deep + rule is only three rounds (R430, R432, R444), too few to say anything about depth.
+- **This is L031 again** ("payer families pass 43-64% of decided tests, pattern families 0-23%"). I re-derived a known
+  result and dressed it as a new one (smallness). "Have you seen it before?" applied to my own lessons would have
+  caught it.
+- **"Smallness is the barrier" is not supported.** Two explanations fit the record equally well:
+  - a smallness barrier;
+  - discovery and testing on the same noisy thin data. The design gap came from R275's best-of-560 pick on these
+    venues, and R525's twelve pairs move with three floorless venues.
+  - Against the second: R475-R478 were frozen before their fetch and passed, though on one window.
+  - The December-May forward reads are what separates them.
 
 ## 3. The change (a way of thinking, rule 11)
-- **Approach item 3 gains a test:**
-  - write the market's depth in the window, and who could take the rent if it were larger;
-  - in a deep market, the prior starts at the deep base rate (about 7% here), not the family's;
-  - a thin market with a rule payer starts at the thin-rule rate (about 65% in sample, lower after confirmation).
-- **Triage of today's sweep uses it:**
-  - funding caps on small venues, tokenized stocks and European ETPs are thin-market candidates;
-  - cross-venue BTC/ETH option settlement is deep, so its prior starts low.
+- **No new prior and no new test in the approach.** The payer rule (L031) already orders the triage. The depth idea
+  waits for the forward reads, and for a pre-registered deep rule-payer test with its power written first.
+- **What I change in how I think:** before writing a "new" pattern about my own record, search `docs/LESSONS.md` for
+  it, as I search the registry before a test. My own lessons are part of "what the lab already knows".
+- **Triage of today's sweep:** rule payers first (funding caps, tokenized stocks' redemption gates, settlement-rule
+  gaps), patterns last. Depth is noted, not weighted.
 
 ## 4. What could invalidate this
-- **Selection:** I chose which thin ideas to test after earlier thin passes, so later thin tests may be better
-  designed, not better markets.
-- **In-sample flattery:** thin passes are gate-0/1 reads on seen data. If the December forward reads fail, the 65%
-  is an artefact of in-sample testing on noisy thin data.
-- **My first count was wrong** (12 of 18 and 1 of 16); I recounted before the critic read it. The arithmetic slip
-  flattered the thin group.
-- **My tagging:** "thin" vs "deep" is a judgment. R444 (Hyperliquid majors) and R432 (Binance TradFi perps) are
-  borderline.
+- **The tags are mine.** The critic regrouped by family: 4 of 5 thin rule families have a pass. Families were chosen
+  after their first results, so the family rate is no more independent than the round rate.
+- **In-sample flattery:** most thin passes are gate-0/1 reads on seen data. The December reads decide.

@@ -2,15 +2,14 @@
 
 Scope: issuer and venue pages fetched on 2026-11-30. Quotes are from the fetched page unless marked [S] (secondary:
 news, aggregator, third-party analysis, not verified on a primary page). "not found" means not on the page I fetched.
-No orders, accounts or logins were used. No bot-check was bypassed.
+No orders, accounts or logins; no bot-check bypassed.
 
 ## 0. What the lab already knows (grep for xstock / tokenized / Backed / Ondo)
 
-- registry/methods.csv and registry/rounds.csv: no row names xStocks, Backed, Ondo or Robinhood tokens.
+- registry/methods.csv and rounds.csv: no row names xStocks, Backed, Ondo or Robinhood tokens.
 - registry/methods.csv:400 (M493): "tokenized-stock perps" as a payer (MEXC stock perp funding). Tested in R436 (NULL):
   funding 55%/yr at entry, 15%/yr while held, costs take 45%. Not the same family, but the same payer story.
-- research/intake/idea_wave6_20261111.md:17: the off-hours pricing question (weekend overshoot or under-reaction). Same
-  question as Q1 below. Lines 59-63 quote IMF, Binance and Cong et al. (secondary; Cong deck not read).
+- research/intake/idea_wave6_20261111.md:17 and :59-63: the off-hours pricing question (same as Q1), with secondary quotes.
 - research/intake/idea_wave6_20261111.md:111: "Kraken xStocks are not available in the EEA [V]". Kraken's own page
   says the same (section 1), but the Kraken FAQ does not (conflict).
 - research/intake/idea_wave4_20261111.md:109 and idea_wave5_20261111.md:112: Backed primary docs and Cong et al. slides
@@ -21,12 +20,11 @@ No orders, accounts or logins were used. No bot-check was bypassed.
 ## 1. Primary-source facts by product
 
 ### Backed xStocks (issuer docs.xstocks.fi, FAQ)
-- Mint and redeem hours: "Issuance and redemption by minters and redeemers are limited to business days when the US
-  market is open, normally 24/5." No cutoff time on the page (not found).
+- Mint and redeem hours: "limited to business days when the US market is open, normally 24/5." No cutoff (not found).
 - Who: "Retail users are legally permitted to redeem directly with the issuer, subject to KYC requirements and the
   $5,000 minimum transaction size." Secondary-market trades have no issuer minimum.
 - Fees: not found. Redemption "up to T+5": [S] only.
-- Dividends: "Dividends received on the underlying equity are reinvested into additional units of the same asset."
+- Dividends: "reinvested into additional units of the same asset."
 - Splits: "token balances adjust proportionally."
 - EU or France: not addressed. Only "not marketed, offered, or solicited ... where such activity is prohibited."
 
@@ -35,7 +33,7 @@ No orders, accounts or logins were used. No bot-check was bypassed.
   Explained). "Select US-listed xStocks are available for trading on Kraken 24 hours a day, seven days a week."
 - The 24/7 list (xStocks FAQ): TSLAx, QQQx, SPYx, NVDAx, CRCLx, AAPLx, HOODx, MSTRx, GLDx, GOOGLx. "All other US-listed
   xStocks trade 24/5 and are not available on weekends."
-- Holidays: no trading on market holidays for most US-listed names. UK and EU-listed names follow their exchange hours.
+- Holidays: no trading on most US-listed names; UK and EU names follow their exchange.
 - Fees: "No trading fees when purchasing xStocks with USDG or USD." "A fixed 1% trading fee applies when converting
   xStocks."
 - Dividends: "Dividend payouts are automatically reinvested into more of the underlying asset" (via an issuer multiplier).
@@ -60,8 +58,7 @@ No orders, accounts or logins were used. No bot-check was bypassed.
 ### Robinhood Stock Tokens, EU (docs.robinhood.com/chain/stock-tokens)
 - Mint window: "Monday 02:00 CET/CEST - Saturday 02:00 CET/CEST" (DST applies); "not supported outside this window."
   My arithmetic, not on the page: late November this is Sunday 20:00 ET to Friday 20:00 ET.
-- Trading outside the window: "End users may still buy and sell Stock Tokens on-chain outside the tokenization window."
-- Who mints: market makers place orders; only Authorised Participants subscribe directly from RHJ. "at issuance, the only
+- Outside the window: "End users may still buy and sell Stock Tokens on-chain." Who mints: market makers place orders; only Authorised Participants subscribe directly from RHJ. "at issuance, the only
   Authorised Participant is BBVI."
 - What the token is: "tokenised debt securities issued by Robinhood Assets (Jersey) Limited." Holders get no legal or
   beneficial right in the underlying shares.
@@ -75,8 +72,7 @@ No orders, accounts or logins were used. No bot-check was bypassed.
 
 ## 2. Candidate questions
 
-Each question names the rule that forces a payer. None is sized, because I have no token volume per name from a primary
-or public feed.
+Each names the rule that forces a payer. None is sized: no per-name token volume from a primary or public feed.
 
 ### Q1. Weekend token price against the weekday mint (Robinhood EU tokens, Ondo)
 - Rule: minting stops Saturday 02:00 CET, but on-chain trading goes on. The price that ties the token to the share is
@@ -85,7 +81,7 @@ or public feed.
 - Hypothesis: the token's Friday-to-Monday gap exceeds the trade.xyz perp's gap on the same name. Opposite: equal.
 - Data: token pool prices from a Robinhood Chain RPC or explorer (endpoint not fetched; SQD dataset is private). Perp
   side: data/xyz_wknd/klines_1h/<TICKER>.parquet, already held, ends 2026-11-10.
-- Size: not sized. The only figure is the SQD chain-wide weekend volume (section 1), which gives no per-name split.
+- Size: not sized (only the SQD chain-wide weekend volume, no per-name split).
 - Cheapest observation: for 10 weekends, pool price at Friday 16:00 ET and at Monday 09:30 ET on five names, against the
   perp over the same hours.
 - Kill: the token gap minus the perp gap is zero after 1x cost, or within 10 bp on every weekend.
@@ -97,9 +93,7 @@ or public feed.
   than in the 24/5 names. Opposite: no difference.
 - Data: Kraken's weekend trade or OHLC feed for xStock pairs. The public REST route does not show these pairs (section 1).
   Not found: a public feed that works. The lab has no Kraken xStock data.
-- Size: not sized.
-- Cheapest observation: check whether any public Kraken feed carries the 24/7 names over one weekend, before any
-  analysis. If none, this question is blocked on data.
+- Size: not sized. Cheapest observation: find a public Kraken feed for the 24/7 names over one weekend. If none, blocked.
 - Kill: no lead or reversion difference between the two groups over 8 weekends.
 
 ### Q3. Dividend timing: the multiplier against the ex-date
