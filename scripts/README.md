@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (64)
+## Fetch: download archives and public history (65)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
@@ -32,6 +32,7 @@ line is the first line of the script's own docstring.
 - [`fetch_equation_history.py`](fetch_equation_history.py): Bounded public input restoration for equations_v1.
 - [`fetch_extra.py`](fetch_extra.py): Small public histories for lanes outside the Binance archive: Deribit's hourly implied-volatility index (DVOL, BTC and ETH, from 2021-03), Coinbase hourly spot candles (BTC-USD, ETH-USD, USDT-USD) ...
 - [`fetch_fundamentals.py`](fetch_fundamentals.py): Protocol fundamentals from DefiLlama's free API for every token that has a Binance perp: daily TVL, fees and revenue.
+- [`fetch_gap_ext.py`](fetch_gap_ext.py): Extend R525's Binance, Gate and Bitfinex inputs from 2026-09-30 to 2026-11-17 in a new folder (R535, plan Q2).
 - [`fetch_gate.py`](fetch_gate.py): Gate.io USDT-perp hourly contract stats (top-trader and all-account long/short ratios, taker sizes, liquidations, open interest) for the coins of the Binance research universe.
 - [`fetch_gate_history.py`](fetch_gate_history.py): Gate.io's public bulk archive (gateio-public-data on S3, no keys): hourly candles and settled funding for every USDT perp, delisted ones included, from 2020-01 to the last complete month.
 - [`fetch_hip3carry.py`](fetch_hip3carry.py): Inputs for R479 hip3carry_fwd (forward reads of R475-R477's funding carry).
@@ -157,7 +158,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (243)
+## Run: one lane's frozen measurement (244)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -247,6 +248,7 @@ line is the first line of the script's own docstring.
 - [`run_futroll.py`](run_futroll.py): R480 futroll_fwd: M532 forward.
 - [`run_fxindex.py`](run_fxindex.py): fxindex_v1 (R239): G10 forex momentum, dollar trend, VIX reversal, Halloween, pre-holiday and the variance risk premium, as set out in experiments/fxindex_v1/PREREG.md.
 - [`run_gap_breadth.py`](run_gap_breadth.py): R525 gap_breadth_v1: R275's carry book on every floorless x floor venue pair the lab holds, and the equal-weight portfolio of all of them, as set out in experiments/gap_breadth_v1/PREREG.md.
+- [`run_gap_breadth_ext.py`](run_gap_breadth_ext.py): R535 gap_breadth_ext_v1: R525's twelve floorless x floor carry books, unchanged, run on to 2026-11-17 (plan Q2).
 - [`run_gate_lanes.py`](run_gate_lanes.py): Lanes on Gate.io contract stats, traded on Binance returns: xvenue_v1 (R205, top traders vs the crowd measured on Gate) and liq_v1 (R206, liquidation cascades), as set out in their PREREGs.
 - [`run_gatemaker.py`](run_gatemaker.py): gatemaker_v1 (R497, M546): what a resting (maker) order earns or loses on Gate's USDT perps, measured from Gate's public trade tape, as set out in experiments/gatemaker_v1/PREREG.md.
 - [`run_gexfilter.py`](run_gexfilter.py): R416 gexfilter_v1: does the S&P 500 dealer gamma exposure (SqueezeMetrics' free daily GEX) known after the US close predict BTC and ETH volatility over the next US session, beyond VIX and the ...

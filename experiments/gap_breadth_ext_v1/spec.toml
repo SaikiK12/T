@@ -1,0 +1,18 @@
+# R535 gap_breadth_ext_v1: R525's spec run on to 2026-11-17. Binance, Gate and Bitfinex read the extended copies
+# written by scripts/fetch_gap_ext.py (held rows + 2026-10-01..11-17); the other venues read the held folders.
+name = "gap_breadth_ext_v1"
+start = "2021-01-01"
+end = "2026-11-17"
+symbols = "experiments/gap_breadth_ext_v1/symbols.csv"
+venues = [
+  { name = "binance", prices = "gap_ext_20261117/binance/klines_1h", vol = "volume", funding = "gap_ext_20261117/binance/fundingRate", bar_h = 1 },
+  { name = "gate", prices = "gap_ext_20261117/gate/candlesticks_1h", vol = "vol_contracts", funding = "gap_ext_20261117/gate/funding_applies", bar_h = 1 },
+  { name = "hyperliquid", prices = "hyperliquid/candles_1d", vol = "volume", funding = "hyperliquid/funding", bar_h = 24 },
+  { name = "kucoin", prices = "kucoin_hist/open/candles_1d", vol = "volume", funding = "kucoin_hist/open/funding", bar_h = 24 },
+  { name = "kraken", prices = "kraken_hist/open/candles_1d", vol = "volume", funding = "kraken_hist/open/funding", bar_h = 24 },
+  { name = "bitfinex", prices = "gap_ext_20261117/bitfinex/candles_1h", vol = "volume", funding = "gap_ext_20261117/bitfinex/funding", bar_h = 1 },
+  { name = "deribit", prices = "deribit_perps/prices_1h", vol = "volume", funding = "deribit_perps/funding", bar_h = 1 },
+]
+corr_days = 30
+corr_min = 0.9
+corr_obs = 20
