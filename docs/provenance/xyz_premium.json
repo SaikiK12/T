@@ -1,0 +1,75 @@
+{
+"folder": "data/xyz_premium",
+"source": "https://api.hyperliquid.xyz/info (public: fundingHistory with premium, dex xyz)",
+"script": "scripts/fetch_xyz_premium.py",
+"recorded_utc": "2026-12-01T17:33:12Z",
+"excluded": [],
+"files": 11,
+"bytes": 804549,
+"combined_sha256": "89b774e0b7f81712473a37ea335484f1e4a4ece304c919eb1c850a8361a35540",
+"subfolders": {
+".": {
+"files": 11,
+"bytes": 804549
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "AAPL.parquet",
+"bytes": 103412,
+"sha256": "021b09eb19dae640f27595c31dbb548fa5ce59b8903e168f85ebb4d839891322"
+},
+{
+"path": "AVGO.parquet",
+"bytes": 70359,
+"sha256": "c515310cc35a45094fa82120aac9459ba29cda5b5ef221e3633b05558bc40ad5"
+},
+{
+"path": "BABA.parquet",
+"bytes": 107658,
+"sha256": "641e24193772e54c4ebb942537bf2b70bbd9ec3d54135214cc7b50ac3570afbb"
+},
+{
+"path": "GLW.parquet",
+"bytes": 1821,
+"sha256": "d779da9cc92ea6d0f9d64d66c30e2083d37ee3634b209c69312d67eb581f94bc"
+},
+{
+"path": "GOOGL.parquet",
+"bytes": 103094,
+"sha256": "b998ded0aad564d4d742a4635c4cdb65d420b9bc97c34dfb4b720b1438996f24"
+},
+{
+"path": "LRCX.parquet",
+"bytes": 1821,
+"sha256": "d779da9cc92ea6d0f9d64d66c30e2083d37ee3634b209c69312d67eb581f94bc"
+},
+{
+"path": "META.parquet",
+"bytes": 102760,
+"sha256": "2dc35a77a2ff566c19872d5b980fc4cdbd0aa66de26828d50dac3e5b19a02126"
+},
+{
+"path": "MSFT.parquet",
+"bytes": 102477,
+"sha256": "6fd3fb520153a5b7ce74f1533893c692620b1edd251086f412ceea0f626305f4"
+},
+{
+"path": "MU.parquet",
+"bytes": 108502,
+"sha256": "5ea9400bdddd0e40d747a92c85c71de44970ad82fcf39fde8356a10000244967"
+},
+{
+"path": "NVDA.parquet",
+"bytes": 101424,
+"sha256": "5e9af5df635b3e4f3908e09dc9bbcca3588fda1c51086e3953707b73449f0e51"
+},
+{
+"path": "manifest.json",
+"bytes": 1221,
+"sha256": "e03718924e0e93efe7683b28aed2abf6742dc730023d59b912ca878805e639e0"
+}
+]
+}

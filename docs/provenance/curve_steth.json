@@ -1,0 +1,40 @@
+{
+"folder": "data/curve_steth",
+"source": "https://prices.curve.finance/v1/ohlc/ethereum/0xDC24316b9AE028F1497c275EB9192a3Ea0f67022 (public; stETH in ETH, daily, 300-day pages from 2023-05-01)",
+"script": "curl (four 300-day pages, 2026-12-01; no repo script)",
+"recorded_utc": "2026-12-01T17:33:09Z",
+"excluded": [],
+"files": 4,
+"bytes": 147463,
+"combined_sha256": "9c602b3748c62c2ec1a99eee4c92e4844a650511491ee1ed439ced9244393883",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 147463
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "part_0.json",
+"bytes": 36869,
+"sha256": "b11fc16bfc003a274573c38363a9bbced2e034c56d48b1e50da61b4970245cac"
+},
+{
+"path": "part_1.json",
+"bytes": 36879,
+"sha256": "cc146825ac4fb5709a4987471105d8e73d6dfe703046549389b4e1918d10c75e"
+},
+{
+"path": "part_2.json",
+"bytes": 36870,
+"sha256": "9eae4e842d9e409896ef3ba2923499a43ff62f57dc383244d84fd134f3f93d06"
+},
+{
+"path": "part_3.json",
+"bytes": 36845,
+"sha256": "9af0b3d4842a3950d9bd0b744914be5b33e7ea90dda7bc980ccd4227fcb702ca"
+}
+]
+}
