@@ -171,3 +171,7 @@
 
 > Moi jveux juste rien rater si on rate qqch alors on rate peut être un break through
 
+## 2026-12-01 17:24 UTC
+
+> Mais fait tout les trucs en parallèle
+
