@@ -11,6 +11,30 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L077 · 2026-12-01 · Twice today the cheap decisive look was a page or a share, and I reached for something else first
+- **What happened.**
+  - **R536's critic found 11 errors.** All but the process ones ran toward a cleaner story
+    ([critic](reviews/room_20261201/critic_r536.md); corrected in `experiments/locked_carry_alts_v1/FINDINGS.md`):
+    - "no lock below the T-bill" held only at 1x and 2x;
+    - half of BNB's and XRP's gain came from one calendar year;
+    - my post-hoc check for "nearly closed in 2026" dropped the two thin-bar 2026 locks and did not name the two
+      thick-bar ones.
+  - **MA-D1, dividends on equity perps.** I audited 71 Binance dividend atoms against HIP-3 funding (0 of 28 look like a credit) before reading
+    trade.xyz's own rule. Its corporate-actions page says the dividend is "reflected in pricing and funding through
+    arbitrage". That one read said more about whether a net gap exists than the audit did
+    ([note](reviews/d1_dividend_audit_20261201.md)).
+- **What surprised me.**
+  - R536's pre-mortem named the risk ("one bull year"). The check I froze, ahead in half the years, counts years and
+    cannot see their size. The best year's share of the total was the measure, and it was one line of arithmetic.
+  - Data work feels like progress and a rule page feels like a delay. That is why I did data first again, after L052.
+- **What I do differently.**
+  - Every by-year table carries the best year's share of the total.
+  - For a rule that differs across venues, I read each venue's rule page before touching data.
+- **Instructions changed.** `CLAUDE.md`:
+  - step 3 of "How I approach a subject" gains the rule-page order. This is the second time after L052, so it is
+    promoted;
+  - chain step 4 gains the best year's share.
+
 ## L076 · 2026-12-01 · "Miss nothing": the open misses were in my own queue, not among my nulls
 - **What happened.** The owner said: "jveux juste rien rater". A room of seven Haiku agents went through every
   source of a possible miss ([page](reviews/miss_audit_20261201.md)):

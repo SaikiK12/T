@@ -27,8 +27,9 @@
       crypto. Sur 18 « ratés » vérifiés : 11 déjà suivis ou réglés, 3 en partie ouverts, 4 ouverts. Les 4 ouverts
       venaient de notre propre file d'attente, pas des échecs (`reviews/miss_audit_20261201.md`).
     - Le premier, testé le jour même (R536) : le portage verrouillé sur BNB, XRP et SOL bat le T-bill de +2 à +5 %/an
-      à 2x les frais sur leur historique. Mais l'offre n'existe que par épisodes (2021, 2024) : en 2026, moins de 1 %
-      des heures. C'est une alerte à construire, pas une position à tenir.
+      à 2x les frais sur leur historique. Mais la moitié du gain vient d'une seule année par pièce (BNB 2021, XRP 2024),
+      et en 2026 l'offre est rare : moins de 1 % des heures. C'est une alerte à construire, pas une position à tenir
+      (corrigé après la critique : `experiments/locked_carry_alts_v1/FINDINGS.md`).
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai

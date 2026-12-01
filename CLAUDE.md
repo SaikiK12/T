@@ -47,7 +47,8 @@ not to add process.
   1. the economic question;
   2. the mechanism (who must trade, under which constraint, at a price set by which rule);
   3. the barrier that keeps others out (none means someone faster is paid first). Read the incumbents' own quotes
-     first: a gap they already price is no gap (L052);
+     first: a gap they already price is no gap (L052). For a rule that differs across venues, each venue's own rule
+     page comes before any data (L077);
   4. a Fermi size and the capacity: the smaller of the market's and the owner's (capital under the venue's margin
      rule), net of the measured decay (L042, L044; self-review 3). For a forced flow, the size is the net forced trade
      (after the positions that offset, not the gross open interest) divided by the liquidity in the window where it
@@ -214,7 +215,8 @@ not to add process.
        leans overconfident (L056, L057).
    - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
      Four of my five FAILs in R507-R525 were foreseeable this way.
-   - Then freeze, run once, and read the by-year table before the headline.
+   - Then freeze, run once, and read the by-year table before the headline, with the best year's share of the total:
+     a count of years ahead cannot see one year carrying the result (L077).
    - Report costs at 1x/2x/3x, and compare with cash.
    - A null goes in with the same care as a hit.
 5. **Close: one lesson.** Add an entry to [docs/LESSONS.md](docs/LESSONS.md):

@@ -119,7 +119,8 @@
     power or design stays open, with the route that could flip it written beside it.
   - A large edge rarely hides for long, so "rien rater" is mostly coverage work: the queue, the blocked rows and the
     untested refinements first.
-- **Register** (`open_questions.md`): rows L1, D1, S1 and E1.
+- **Register** (`open_questions.md`): rows MA-L1, MA-D1, MA-S1 and MA-E1. They were first written as L1, D1, S1 and E1, ids that older
+  rows already held; renamed the same day.
 - **Room hygiene.** Two room agents tried a remote tool against their prompt: `send_message` in the R535 critic, and
   `archive_session` in reader B. The permission classifier denied both, and nothing was sent or archived. The room
   prompt now names those tools.
