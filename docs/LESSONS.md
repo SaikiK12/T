@@ -19,7 +19,7 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     - half of BNB's and XRP's gain came from one calendar year;
     - my post-hoc check for "nearly closed in 2026" dropped the two thin-bar 2026 locks and did not name the two
       thick-bar ones.
-  - **MA-D1, dividends on equity perps.** I audited 71 Binance dividend atoms against HIP-3 funding (0 of 28 look like a credit) before reading
+  - **MA-D1, dividends on equity perps.** I audited 71 Binance dividend atoms against HIP-3 funding (0 of 27 windows show a one-hour credit) before reading
     trade.xyz's own rule. Its corporate-actions page says the dividend is "reflected in pricing and funding through
     arbitrage". That one read said more about whether a net gap exists than the audit did
     ([note](reviews/d1_dividend_audit_20261201.md)).
@@ -27,6 +27,9 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - R536's pre-mortem named the risk ("one bull year"). The check I froze, ahead in half the years, counts years and
     cannot see their size. The best year's share of the total was the measure, and it was one line of arithmetic.
   - Data work feels like progress and a rule page feels like a delay. That is why I did data first again, after L052.
+  - The critic of the dividend note found I had hand-set a probability (0.1) where the family base rate belongs. That is
+    the same error the miss-audit critic caught on N1 the same morning, so the rule in CLAUDE.md step 2 ("P from the
+    family's base rate, never my own feel") was already there and I broke it twice in one day.
 - **What I do differently.**
   - Every by-year table carries the best year's share of the total.
   - For a rule that differs across venues, I read each venue's rule page before touching data.
