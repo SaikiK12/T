@@ -33,8 +33,9 @@
     - En parallèle, le soir :
       - N1 est reporté : 15 mois ne suffisent pas à trancher.
       - Le staking liquide est fermé pour le stETH : sur le pool Curve, jamais de décote au-delà des frais depuis 2023.
-      - Dividendes (R537) : le perp de trade.xyz n'intègre pas le dividende la veille du détachement (13 % en
-        médiane). Mais le gain par événement est petit face aux frais.
+      - Dividendes (R537) : dans les dernières heures de séance avant le détachement, le perp de trade.xyz ne montre
+        qu'environ un huitième du dividende. Mais même au mieux, le gain ferait environ 24 € par an sur une mise de
+        2 000 €.
       - Une surveillance quotidienne des offres de portage verrouillé est construite (`scripts/offer_monitor.py`).
 
     ([détail](reviews/reflection_20261201_quants.md))
