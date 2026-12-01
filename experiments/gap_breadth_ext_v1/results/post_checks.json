@@ -1,0 +1,85 @@
+{
+ "day_sets_match": true,
+ "day_set_gaps": {
+  "kraken+binance": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "kraken+gate": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "kraken+hyperliquid": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "kraken+kucoin": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "bitfinex+binance": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "bitfinex+gate": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "bitfinex+hyperliquid": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "bitfinex+kucoin": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "deribit+binance": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "deribit+gate": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "deribit+hyperliquid": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  },
+  "deribit+kucoin": {
+   "only_r525": 0,
+   "only_run": 0,
+   "nan_on_r525_days": 0
+  }
+ },
+ "ten_pair_portfolio": {
+  "days": 47,
+  "mean_daily_pct": -0.0012733263756272938,
+  "ann_pct": -0.4647641271039622,
+  "nw_t": -0.1211103473036804,
+  "share_pos_days": 0.5319148936170213,
+  "verdict_if_decided": "FADED",
+  "pairs": [
+   "kraken+binance",
+   "kraken+gate",
+   "kraken+kucoin",
+   "bitfinex+binance",
+   "bitfinex+gate",
+   "bitfinex+hyperliquid",
+   "bitfinex+kucoin",
+   "deribit+binance",
+   "deribit+gate",
+   "deribit+kucoin"
+  ]
+ }
+}

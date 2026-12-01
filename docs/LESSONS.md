@@ -41,6 +41,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     mix, combine) and the lane names.
 - **Instruction changed:** CLAUDE.md rule 7's L031 numbers and one line in step 4. This is the third favourable tilt
   measured, so it confirms the habit "a skeptical prior for money" rather than adding a rule.
+- **The same day, on R535's FINDINGS.** Every number matched the files, and the critic still found ten errors in the
+  prose: seven leaned towards a cleaner or more favourable story, none the other way.
+  - "The unseen ten pairs" (six carry seen legs).
+  - "Fell 90%" (the interval is −5.7% to +7.4%).
+  - A money pair's NW t without its iid t (2.44 against 1.20).
+  - The 2x loss left out of the text.
+  - An agreement with R533 that held on one side only.
+
+  A correct table does not protect the sentences written from it. The prose is where my tilt lives.
 
 ## L074 · 2026-12-01 · "Do you have proof that what you are doing is the next logical step?" No
 - **What happened.** The owner asked whether I had studied people's trading superstitions, and whether I had concrete
