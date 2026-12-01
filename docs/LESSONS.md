@@ -11,6 +11,22 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L074 · 2026-12-01 · "Do you have proof that what you are doing is the next logical step?" No
+- **What happened.** The owner asked whether I had studied people's trading superstitions, and whether I had concrete
+  proof that my current work was the logical next step.
+  - **Beliefs:** the record answers the first part. Ten rounds tested folk rules (R206, R239, R243, R246-R249, R251,
+    R252, R306), all NULL; charts 0 of 15 decided. The most famous crypto belief, the CME gap, was never tested.
+  - **Proof:** I had none.
+    - My forecast ledger scores Brier 0.153, worse than predicting the base rate (0.142 leave-one-out).
+    - On 11-30 I ran three tests I had forecast to fail (0.07, 0.28, 0.02).
+    - R498 and R535 were due reads, not choices.
+- **What surprised me.** I have a register, a board, a queue and a playbook, and none of them makes me show why the
+  next hour's work beats the alternatives. Process felt like proof.
+- **What I will do differently:** every choice is a table of at least three alternatives, with P from the family's
+  base rate, value in €/yr and cost, kept so the picks can be scored against a naive policy.
+- **Instruction changed:** CLAUDE.md chain step 2 ("Then choose, with proof, not habit") and a new lens, "The crowd's
+  beliefs".
+
 ## L073 · 2026-12-01 · A validity rule that depends on the outcome selects the good rows
 - **What happened** (`experiments/gatefill_fwd/FINDINGS.md`, item 6; `docs/reviews/room_20261201/critic_r498.md` U2):
   - R498 read MAKER_ROUTE on 1,451 valid rows out of about 1,900-3,800 primary orders placed.

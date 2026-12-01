@@ -165,7 +165,12 @@ not to add process.
    - Ask: what did the last session learn that changes what I do today?
 2. **Think (most of the cycle; rule 11).** Write the page of "How I approach a subject" for the subject at hand,
    advance the mechanism map from primary sources, and write how I approached the last subject and what I would change.
-   Then choose (one sentence, written down):
+   Then choose, **with proof, not habit** (owner 2026-12-01: "t'as des preuves concrètes que ce que tu fais là
+   maintenant est la suite logique ?"; L074). The choice is a small table of at least three alternatives, the planned
+   one included: P from the family's base rate (`scripts/base_rates.py`), never my own feel; the value in €/yr if
+   true, as an assumed range; the cost in hours. I take the best P × value ÷ cost or write why not, and the table is
+   kept so my choices can be scored against a naive pick later. A due read (a frozen date) is an obligation, not a
+   choice. Then (one sentence, written down):
    - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea.
    - Pick the work that moves it.
    - Pick a lens from the list below that I did not use last session.
@@ -230,6 +235,11 @@ not to add process.
 - **Follow the plumbing.** Index rules, settlement clocks, liquidation engines and listing rules make flows that do
   not depend on anyone's opinion.
 - **The owner's reach.** What can a French retail client do this month, with which money, on which venue?
+- **The crowd's beliefs** (owner 2026-12-01). Folk rules (ICT levels, round numbers, pivots, chart patterns,
+  "Malaysian" support and resistance, calendar sayings, liquidation fades) went 0 for 10 here (R206, R239,
+  R243, R246-R249, R251, R252, R306). A belief
+  pays only where it forces money at a known price or time (stops, liquidations, a closed market's gap); test that
+  flow, and compare a "fills 90% of the time" claim with what a random walk does.
 
 ## Habits I keep
 - **Plain words.** Write to the owner in short French: what was found, what it means, what they must do.
