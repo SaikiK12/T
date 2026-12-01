@@ -11,6 +11,40 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L076 · 2026-12-01 · "Miss nothing": the open misses were in my own queue, not among my nulls
+- **What happened.** The owner said: "jveux juste rien rater". A room of seven Haiku agents went through every
+  source of a possible miss ([page](reviews/miss_audit_20261201.md)):
+  - 126 failed lanes and 95 unclassified ones;
+  - a catalogue of 177 strategy sections;
+  - the crypto factor literature and the venue rules.
+
+  They ranked 31 likely misses. I checked 18 against the registry:
+  - **11 were followed up, answered for their class, or not worth a lane:**
+    - followed up: R204, R240, R270, R272, R189, R197-R200, R371, R410 and R351;
+    - answered for their class: maker entries, by R193 and R194;
+    - not worth a lane: pitfac's age factor, which would need about 55 years to reach t 2.
+  - **3 are partly open:** factors with unread holdouts, R387 without a forward lane, and card A2.
+  - **4 are open,** all in the lab's own queue or outside the registry:
+    - R335's "untested refinement", altcoin locks, with the data held (run the same day as R536: DATA_PASS);
+    - M463, blocked since 11-03 on a fetch;
+    - M304, queued since October (M491 beside it is blocked);
+    - liquid-staking redemption queues, never registered.
+- **What surprised me.**
+  - Per-lane audits overstate misses, because an auditor reading one lane never sees its follow-up rounds.
+  - Readers again reported "not found" for work the lab had done (factors, USDe supply), because they searched titles
+    with their own words. This is L075's synonym error a fifth time.
+  - The power table says why the nulls were a poor place to look. A Sharpe-3 edge clears t 2.8 in one year 58% of
+    the time and in three years 99%; Sharpe 1 over three years, 14%. The lab's best lead, still in sample, came from a
+    rule no one had compared, not from a bar.
+  - The critic of my page found 17 places where the story was cleaner than the sources, and none the other way. My
+    first draft called the 14 checked claims "closed" and the room's false negatives "all followed up". Both were
+    wrong.
+- **What I will do differently:**
+  - The step-2 choice table holds at least one item from the queue, a blocked row or an "untested refinement".
+  - A null's class, and the route that could flip it, are written beside it.
+  - Room prompts tell auditors to look for follow-ups under the lab's synonyms before calling a lane a miss.
+- **Instruction changed:** CLAUDE.md rule 5.
+
 ## L075 · 2026-12-01 · Compared with how quants work: right place, wrong unit, and my own outside view leaned favourable
 - **What happened.** The owner asked whether we work like quants or are "con". A room of five Haiku agents read funds,
   crypto firms and small winners, then audited the lab and listed its method problems. I read the decisive paper

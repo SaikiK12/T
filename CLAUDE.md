@@ -79,7 +79,14 @@ not to add process.
    goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
 4. **Data first.** "Il nous faut de la data à analyser." Name the data a question needs, check `data/`, and fetch
    what is missing.
-5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch")
+5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch"; "jveux
+   juste rien rater", 2026-12-01)
+   - A null closes only what it measured. "No gross" and "mechanism disproven" close an idea; a null killed by cost,
+     power or design stays open, with the route that could flip it written beside it.
+   - A large edge rarely hides for long: Sharpe 3 clears t 2.8 in one year 58% of the time, in three years 99%. A
+     short test of a large effect earns a re-run on more data. The misses that matter most are mechanisms never tested
+     and designs that could not see an effect. So "miss nothing" is mostly coverage work: the lab's own queue, blocked
+     rows and "untested refinements" first, then outside catalogues checked with the lab's own words (L076).
 6. **Read deeply.** A paper that bears on the work is read in full, appendices and data sections included, from a
    legal copy (arXiv, SSRN, authors' pages), with its equations and tables checked against my own data where I can.
    Whole chapters when a book is the answer. No page cap for a source that matters (2026-11-24).
