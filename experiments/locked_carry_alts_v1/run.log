@@ -1,0 +1,47 @@
+13:09:40 PREREG verified; 170 inputs match
+13:09:41 BNB start 2021-01-01 00:00:00 contracts 24 spot hours 50360 years 6
+13:09:42 {"coin": "BNB", "spot": "binance_spot_1h", "hurdle": 0.0, "locks": 14, "share_locked": 0.562, "tbill_ann": 3.39, "ann_1x": 8.77, "excess_1x": 5.39, "years_pos_1x": 6, "locks_below_tbill_1x": 0, "ann_2x": 8.18, "excess_2x": 4.79, "years_pos_2x": 6, "locks_below_tbill_2x": 6, "ann_3x": 7.58, "excess_3x": 4.19, "years_pos_3x": 5, "locks_below_tbill_3x": 7, "entry_excess_mean": 5.82, "entry_excess_max": 23.27, "tau_mean": 90.4, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 922, "entries_under_50_trades": 1}
+13:09:43 {"coin": "BNB", "spot": "binance_spot_1h", "hurdle": 0.03, "locks": 10, "share_locked": 0.492, "tbill_ann": 3.39, "ann_1x": 9.17, "excess_1x": 5.78, "years_pos_1x": 6, "locks_below_tbill_1x": 0, "ann_2x": 8.71, "excess_2x": 5.32, "years_pos_2x": 6, "locks_below_tbill_2x": 0, "ann_3x": 8.25, "excess_3x": 4.86, "years_pos_3x": 5, "locks_below_tbill_3x": 4, "entry_excess_mean": 9.05, "entry_excess_max": 23.27, "tau_mean": 103.2, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 819, "entries_under_50_trades": 1}
+13:09:43 {"coin": "BNB", "spot": "binance_spot_1h", "hurdle": 0.06, "locks": 10, "share_locked": 0.484, "tbill_ann": 3.39, "ann_1x": 9.3, "excess_1x": 5.91, "years_pos_1x": 6, "locks_below_tbill_1x": 0, "ann_2x": 8.84, "excess_2x": 5.45, "years_pos_2x": 6, "locks_below_tbill_2x": 0, "ann_3x": 8.39, "excess_3x": 5.0, "years_pos_3x": 5, "locks_below_tbill_3x": 3, "entry_excess_mean": 10.01, "entry_excess_max": 23.27, "tau_mean": 101.6, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 1208, "entries_under_50_trades": 1}
+13:09:43 XRP start 2021-01-01 00:00:00 contracts 24 spot hours 50360 years 6
+13:09:44 {"coin": "XRP", "spot": "binance_spot_1h", "hurdle": 0.0, "locks": 17, "share_locked": 0.941, "tbill_ann": 3.39, "ann_1x": 7.01, "excess_1x": 3.62, "years_pos_1x": 6, "locks_below_tbill_1x": 1, "ann_2x": 6.26, "excess_2x": 2.87, "years_pos_2x": 4, "locks_below_tbill_2x": 8, "ann_3x": 5.51, "excess_3x": 2.12, "years_pos_3x": 4, "locks_below_tbill_3x": 9, "entry_excess_mean": 3.9, "entry_excess_max": 21.16, "tau_mean": 121.2, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 155, "entries_under_50_trades": 4}
+13:09:44 {"coin": "XRP", "spot": "binance_spot_1h", "hurdle": 0.03, "locks": 16, "share_locked": 0.696, "tbill_ann": 3.39, "ann_1x": 7.87, "excess_1x": 4.48, "years_pos_1x": 6, "locks_below_tbill_1x": 0, "ann_2x": 7.17, "excess_2x": 3.78, "years_pos_2x": 6, "locks_below_tbill_2x": 0, "ann_3x": 6.47, "excess_3x": 3.08, "years_pos_3x": 5, "locks_below_tbill_3x": 3, "entry_excess_mean": 6.2, "entry_excess_max": 21.16, "tau_mean": 96.7, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 198, "entries_under_50_trades": 5}
+13:09:44 {"coin": "XRP", "spot": "binance_spot_1h", "hurdle": 0.06, "locks": 11, "share_locked": 0.47, "tbill_ann": 3.39, "ann_1x": 8.17, "excess_1x": 4.78, "years_pos_1x": 6, "locks_below_tbill_1x": 0, "ann_2x": 7.67, "excess_2x": 4.28, "years_pos_2x": 6, "locks_below_tbill_2x": 0, "ann_3x": 7.17, "excess_3x": 3.78, "years_pos_3x": 6, "locks_below_tbill_3x": 0, "entry_excess_mean": 9.69, "entry_excess_max": 21.16, "tau_mean": 89.6, "start_utc": "2021-01-01 00:00:00", "n_years": 6, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 3, "entry_trades_median": 306, "entries_under_50_trades": 1}
+13:09:44 SOL start 2024-08-14 12:00:00 contracts 10 spot hours 18660 years 3
+13:09:44 {"coin": "SOL", "spot": "binance_spot_1h", "hurdle": 0.0, "locks": 5, "share_locked": 0.923, "tbill_ann": 4.16, "ann_1x": 6.1, "excess_1x": 1.95, "years_pos_1x": 3, "locks_below_tbill_1x": 0, "ann_2x": 5.58, "excess_2x": 1.42, "years_pos_2x": 2, "locks_below_tbill_2x": 2, "ann_3x": 5.06, "excess_3x": 0.9, "years_pos_3x": 2, "locks_below_tbill_3x": 2, "entry_excess_mean": 1.6, "entry_excess_max": 4.2, "tau_mean": 160.7, "start_utc": "2024-08-14 12:00:00", "n_years": 3, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 2, "entry_trades_median": 37, "entries_under_50_trades": 3}
+13:09:44 {"coin": "SOL", "spot": "binance_spot_1h", "hurdle": 0.03, "locks": 4, "share_locked": 0.472, "tbill_ann": 4.16, "ann_1x": 6.65, "excess_1x": 2.49, "years_pos_1x": 3, "locks_below_tbill_1x": 0, "ann_2x": 6.16, "excess_2x": 2.0, "years_pos_2x": 3, "locks_below_tbill_2x": 0, "ann_3x": 5.67, "excess_3x": 1.51, "years_pos_3x": 2, "locks_below_tbill_3x": 2, "entry_excess_mean": 5.04, "entry_excess_max": 7.08, "tau_mean": 91.7, "start_utc": "2024-08-14 12:00:00", "n_years": 3, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 2, "entry_trades_median": 46, "entries_under_50_trades": 2}
+13:09:44 {"coin": "SOL", "spot": "binance_spot_1h", "hurdle": 0.06, "locks": 3, "share_locked": 0.316, "tbill_ann": 4.16, "ann_1x": 6.69, "excess_1x": 2.54, "years_pos_1x": 3, "locks_below_tbill_1x": 0, "ann_2x": 6.33, "excess_2x": 2.17, "years_pos_2x": 3, "locks_below_tbill_2x": 0, "ann_3x": 5.96, "excess_3x": 1.8, "years_pos_3x": 2, "locks_below_tbill_3x": 1, "entry_excess_mean": 7.29, "entry_excess_max": 8.1, "tau_mean": 81.8, "start_utc": "2024-08-14 12:00:00", "n_years": 3, "listed_2026": true, "check": "USEFUL", "years_needed_2x": 2, "entry_trades_median": 177, "entries_under_50_trades": 1}
+13:09:45 ADA start 2021-01-01 00:00:00 contracts 19 spot hours 50360 years 6
+/home/user/T/scripts/run_locked_carry.py:176: RuntimeWarning: Mean of empty slice
+  gross_ann_mean=round(float(np.nanmean(gross[sel])) * 100, 2),
+Traceback (most recent call last):
+  File "/home/user/T/scripts/run_locked_carry_alts.py", line 148, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/T/scripts/run_locked_carry_alts.py", line 116, in main
+    cal, rules = L.summarize(coin, "binance_spot_1h", grid, fut, spot, r)
+                 ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/T/scripts/run_locked_carry.py", line 177, in summarize
+    excess_p10=round(float(np.percentile(e, 10)) * 100, 2),
+                           ~~~~~~~~~~~~~^^^^^^^
+  File "/home/user/T/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 4292, in percentile
+    return _quantile_unchecked(
+        a, q, axis, out, overwrite_input, method, keepdims, weights)
+  File "/home/user/T/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 4569, in _quantile_unchecked
+    return _ureduce(a,
+                    func=_quantile_ureduce_func,
+    ...<5 lines>...
+                    overwrite_input=overwrite_input,
+                    method=method)
+  File "/home/user/T/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 3914, in _ureduce
+    r = func(a, **kwargs)
+  File "/home/user/T/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 4744, in _quantile_ureduce_func
+    result = _quantile(arr,
+                       quantiles=q,
+    ...<2 lines>...
+                       out=out,
+                       weights=wgt)
+  File "/home/user/T/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 4866, in _quantile
+    slices_having_nans = np.isnan(arr[-1, ...])
+                                  ~~~^^^^^^^^^
+IndexError: index -1 is out of bounds for axis 0 with size 0
