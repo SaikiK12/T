@@ -87,8 +87,8 @@ not to add process.
    matched its paper exactly (L065).
 7. **Wide, not stuck.** No tunnel on one venue or family. Look across all markets and axes, and above single
    strategies: frameworks, portfolios, breadth.
-   - Wide means new structural payers in other markets, not new price patterns (L031: payer families pass 43-64%
-     of decided tests, pattern families 0-23%).
+   - Wide means new structural payers in other markets, not new price patterns (L031; reader corrected 2026-12-01,
+     L075: carry passes 55% and settle 43% of decided tests, pattern families 0-15%, all families 19%).
    - **Vary, with a portfolio of research** (owner 2026-11-25: "efficace mais extensive… savoir se varier").
      - Every day, one breadth sweep: Haiku scouts in at least four different families, each returning candidate
        questions with a primary source, the data held or its API, and the cheapest observation.
@@ -187,6 +187,9 @@ not to add process.
    - When a book is the answer, read the whole chapter, from a legal copy only.
 4. **Make.** Turn the reading into a test, a tool or a measurement in the same session.
    - Before the freeze, count the supply of chances per year, not only in total.
+   - Save each book's daily position by coin, not only its summary, so its trades can be netted with other signals
+     later. A signal is judged alone, but the field trades signals together, and their trades cancel: a mix trades
+     about 1/√K as much (DeMiguel et al. 2020). The lab netted signals only twice, in R186 and R187 (L075).
    - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last

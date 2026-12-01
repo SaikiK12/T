@@ -14,6 +14,19 @@ class BaseRates(unittest.TestCase):
         self.assertEqual(br.classify("# T\n**Verdict: PASS by one rule, FAIL by the other.**"), "other")
         self.assertEqual(br.classify("# FINDINGS: a measurement\nno verdict here"), "other")
 
+    def test_classify_reads_the_capitalised_token(self):
+        # room finding M4 (2026-12-01): prose words used to move the verdict
+        self.assertEqual(br.classify("# T\n**Verdict: NULL.** None of the 14 books passed discovery."), "fail")
+        self.assertEqual(br.classify("# T\n**Verdict: NOT CONFIRMED.** On the untouched holdout it weakened."), "fail")
+        self.assertEqual(br.classify("# T\n**Verdict: PARTIAL (gate 0).** By the rule, two factors pass."), "other")
+        self.assertEqual(br.classify("# T\n**Verdict: PARTIAL (gate 0). This is the first family to pass**"), "other")
+        self.assertEqual(br.classify("# T\n**Verdict: DATA_PASS.** A measurement."), "other")
+        self.assertEqual(br.classify("# T\n**Verdict: CARRY_NULL.**"), "fail")
+        self.assertEqual(br.classify("# T\n**Verdict: GLT PASS, but tiny; C17 and M319 FAIL.**"), "other")
+        self.assertEqual(br.classify("# R311 — INCONCLUSIVE: the models run, but gains do not pass"), "other")
+        self.assertEqual(br.classify("# R424: static CDE carry fails this conditional cost screen"), "fail")
+        self.assertEqual(br.classify("# R321 - the screen does not pass"), "fail")
+
     def test_ioannidis(self):
         # Ioannidis's condition: a finding is more likely true than false iff (1 - beta) R > alpha
         R, power, alpha = 0.1, 0.8, 0.05

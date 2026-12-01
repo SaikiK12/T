@@ -25,21 +25,49 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PASS = re.compile(r"\b(PASS(ES|ED)?|SURVIVES?|REPLICATES|CONFIRMED)\b", re.I)
-FAIL = re.compile(r"\b(FAIL(S|ED)?|NULL|REJECT(ED)?|DOES NOT)\b", re.I)
+FAIL = re.compile(r"\b(FAIL(S|ED)?|NULL|REJECT(ED)?|DOES NOT|DO NOT|NOT CONFIRMED)\b", re.I)
+# The verdict token, in capitals (2026-12-01, room finding M4): prose words such as "passed discovery" or
+# "two factors pass" no longer move a verdict, and "NOT CONFIRMED" is a fail, not a pass.
+TOKEN = re.compile(r"\bNOT CONFIRMED\b|\b[A-Z]{3,}(?:_[A-Z]+)+\b|\b(?:PASS(?:ES|ED)?|SURVIVES?|REPLICATES|CONFIRMED|"
+                   r"FAIL(?:S|ED)?|NULL|REJECT(?:ED)?|PARTIAL|INCONCLUSIVE|INSUFFICIENT|ABANDONED|PENDING)\b")
+CAP_PASS = {"PASS", "PASSES", "PASSED", "SURVIVE", "SURVIVES", "REPLICATES", "CONFIRMED"}
+CAP_FAIL = {"FAIL", "FAILS", "FAILED", "NULL", "REJECT", "REJECTED", "NOT CONFIRMED"}
+
+
+def _token_class(tok):
+    if tok in CAP_PASS:
+        return "pass"
+    if tok in CAP_FAIL or (("_" in tok) and re.search(r"(^|_)(NULL|FAIL)(_|$)", tok)):
+        return "fail"
+    return "other"                  # PARTIAL, INCONCLUSIVE, a measurement's own word (DATA_PASS, MAKER_ROUTE)...
 
 
 def classify(text):
-    """'pass', 'fail' or 'other' from a FINDINGS text."""
+    """'pass', 'fail' or 'other' from a FINDINGS text.
+
+    The verdict line (or the title when there is none) is read for its verdict words in capitals. The first one decides,
+    unless it is neutral (PARTIAL, INCONCLUSIVE, a measurement's own word), which makes the lane 'other', or unless the
+    line also holds a capitalised word of the opposite sign, which also makes it 'other'. A line with no capitalised
+    verdict word falls back to the keywords in any case, as before 2026-12-01.
+    """
     lines = text.splitlines()
     head = [ln for ln in lines if re.match(r"\s*\**\s*verdict", ln, re.I)]
     line = head[0] if head else (lines[0] if lines else "")
+    toks = [m.group(0) for m in TOKEN.finditer(line)]
+    if toks:
+        classes = [_token_class(t) for t in toks]
+        first = classes[0]
+        if first == "other":
+            return "other"
+        opposite = "fail" if first == "pass" else "pass"
+        return "other" if opposite in classes else first
+    if re.search(r"\b(does|do) not (pass|survive|replicate|clear)", line, re.I):
+        return "fail"
     p, f = bool(PASS.search(line)), bool(FAIL.search(line))
     if p and not f:
         return "pass"
     if f and not p:
         return "fail"
-    if not head and lines:                      # no verdict line: the title alone, if it is clear
-        return "other"
     return "other"
 
 

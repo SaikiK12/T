@@ -16,6 +16,14 @@
     en 2026 ([détail](reviews/reflection_20261125_decay.md)). Le gain attendu de la mise 1 est petit : environ
     40-50 € par an au-dessus du cash ([détail](reviews/december_decision_20261125.md)). C'est une mise de
     calibration, pas un revenu. Bilan de la semaine : [auto-évaluation 5](reviews/self_review_20261130.md).
+  - **Méthode, comparée aux quants (01-12) :**
+    - Le lab cherche au bon endroit : le portage, là où les articles disent qu'un petit compte peut gagner.
+    - Il juge presque chaque signal seul. Les pros les combinent, car leurs ordres s'annulent entre eux. Le lab l'a
+      fait deux fois, en octobre (R186, R187) : le gain brut n'était pas significatif et changeait d'une version à
+      l'autre, puis les frais tuaient le reste.
+    - Mon propre taux de base surestimait les réussites : 19 %, pas 25 %. Il est corrigé.
+
+    ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
     2022) sans rien coûter :
     - les deux jambes doivent afficher le même prix à l'entrée ;

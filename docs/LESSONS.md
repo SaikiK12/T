@@ -11,6 +11,37 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L075 · 2026-12-01 · Compared with how quants work: right place, wrong unit, and my own outside view leaned favourable
+- **What happened.** The owner asked whether we work like quants or are "con". A room of five Haiku agents read funds,
+  crypto firms and small winners, then audited the lab and listed its method problems. I read the decisive paper
+  myself (DeMiguel et al., RFS 2020) and checked the money quotes on the PDFs
+  ([page](reviews/reflection_20261201_quants.md)).
+  - **Right place.** Funding carry is where the papers say a small account can win, and the lab's only passing
+    family is carry.
+  - **Mostly the wrong unit, but not never.** The lab judges almost every signal alone against its own costs, as
+    Novy-Marx and Velikov did. DeMiguel et al. show the trades of different signals cancel: a mix trades about 1/√K
+    as much, and costs raise the number of signals that matter from 6 to 15.
+    - My first draft said the lab had never netted signals. It had, twice:
+      - R186's frozen primary: gross t 1.27; two variants +50%, the best with a deflated Sharpe of 0.00003;
+      - R187's primary lost the gross.
+
+      They failed first on the gross, then on costs.
+    - My second draft then said "execution cost is the binding constraint". The critic showed that R187 failed on the
+      gross, and that 12 of my 12 directional errors on the page leaned favourable.
+    - My search used my words ("combin", "ensemble"), not the lab's ("composite", "merge"), and all five room agents
+      missed it too. This is L070-L072 a fourth time.
+  - **My own tool leaned favourable.** `scripts/base_rates.py` read prose as verdicts ("NOT CONFIRMED" was a pass).
+    Corrected, the lab's pass share is 19%, not 25%. Every probability I took from it since 11-23 was too high.
+- **What surprised me.** The bias was in the instrument I had just made the basis of every choice (L074), and it
+  leaned the same way as the critics' findings in self-reviews 4 and 5.
+- **What I will do differently:**
+  - read a verdict by its capitalised token;
+  - save positions by coin in every new lane;
+  - before writing "never tested", search the registry with the lab's own synonyms (composite, merge, blend, pool,
+    mix, combine) and the lane names.
+- **Instruction changed:** CLAUDE.md rule 7's L031 numbers and one line in step 4. This is the third favourable tilt
+  measured, so it confirms the habit "a skeptical prior for money" rather than adding a rule.
+
 ## L074 · 2026-12-01 · "Do you have proof that what you are doing is the next logical step?" No
 - **What happened.** The owner asked whether I had studied people's trading superstitions, and whether I had concrete
   proof that my current work was the logical next step.

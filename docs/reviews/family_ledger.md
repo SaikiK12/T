@@ -1,5 +1,10 @@
 # Family ledger: an answer for every plan (plan step 6), 2026-11-30
 
+> **Correction, 2026-12-01.** The pass shares below came from `scripts/base_rates.py` before its reader was fixed
+> (L075). Corrected decided shares: carry 16 of 29 (55%), settle 43%, carry_tradfi 29%, calendar 15%, xsec 14%,
+> events 8%, flow 7%, infra 67%; charts 0 of 20, options 0 of 14, micro, portfolio and vaults 0%; all 19%
+> (`reflection_20261201_quants.md` §4). The rest of the table is unchanged.
+
 - **Why.** The owner, 2026-11-30: "on essaye de trouver des réponses sur n'importe quel de nos plans micro hft etc."
 - **Sources:**
   - pass shares from `scripts/base_rates.py` (run this hour);
