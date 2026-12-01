@@ -20,6 +20,7 @@ it is listed here.
 | R534 hft_ofi_v1 | REGISTERED / PENDING | **done: BELOW_TAKER_COST**, run once 2026-11-30 | `experiments/hft_ofi_v1/FINDINGS.md:1-3` |
 | R535 gap_breadth_ext_v1 | REGISTERED / PENDING | **done: WEAK** (carried by the seen pairs), run once 2026-12-01 | `experiments/gap_breadth_ext_v1/FINDINGS.md:1-8` |
 | R536 locked_carry_alts_v1 | REGISTERED / PENDING | **done: DATA_PASS** (BNB, XRP, SOL USEFUL at h 3%), run once 2026-12-01; stopped on a history coin, post run per DEVIATIONS | `experiments/locked_carry_alts_v1/FINDINGS.md:1-12` |
+| R537 xyz_div_premium_v1 | REGISTERED / PENDING | **done: NOT_PRICED** (median r 0.13 over 13 events), run once 2026-12-01; no P&L computed | `experiments/xyz_div_premium_v1/FINDINGS.md:1-10` |
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.

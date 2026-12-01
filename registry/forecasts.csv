@@ -60,3 +60,4 @@ F058,resolve,R535-faded,2026-12-01,,,experiments/gap_breadth_ext_v1/FINDINGS.md,
 F059,forecast,R536-pass,2026-12-01,"R536 locked_carry_alts_v1 frozen verdict is DATA_PASS (BNB, XRP or SOL USEFUL at h 3%)",0.55,experiments/locked_carry_alts_v1/PREREG.md,,
 F060,resolve,R536-pass,2026-12-01,,,experiments/locked_carry_alts_v1/FINDINGS.md,1,"DATA_PASS: BNB, XRP and SOL USEFUL at h 3% (2x excess +5.32 / +3.78 / +2.00 %/yr)"
 F061,forecast,R537-notpriced,2026-12-01,"R537 xyz_div_premium_v1 frozen verdict is NOT_PRICED (median r <= 0.25)",0.29,experiments/xyz_div_premium_v1/PREREG.md,,"carry_tradfi base rate 2/7 times power about 0.95, plus 0.71 times about 0.02; own lean lower"
+F062,resolve,R537-notpriced,2026-12-01,,,experiments/xyz_div_premium_v1/FINDINGS.md,1,"NOT_PRICED: median r 0.127 (80% 0.035-0.291) over 13 events; placebo -0.089"
