@@ -22,6 +22,13 @@
       fait deux fois, en octobre (R186, R187) : le gain brut n'était pas significatif et changeait d'une version à
       l'autre, puis les frais tuaient le reste.
     - Mon propre taux de base surestimait les réussites : 19 %, pas 25 %. Il est corrigé.
+  - **« Rien rater » (01-12) :**
+    - Sept agents ont repassé les 126 échecs, les 95 cas flous, un catalogue de 177 stratégies et la littérature
+      crypto. Sur 18 « ratés » vérifiés : 11 déjà suivis ou réglés, 3 en partie ouverts, 4 ouverts. Les 4 ouverts
+      venaient de notre propre file d'attente, pas des échecs (`reviews/miss_audit_20261201.md`).
+    - Le premier, testé le jour même (R536) : le portage verrouillé sur BNB, XRP et SOL bat le T-bill de +2 à +5 %/an
+      à 2x les frais sur leur historique. Mais l'offre n'existe que par épisodes (2021, 2024) : en 2026, moins de 1 %
+      des heures. C'est une alerte à construire, pas une position à tenir.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
