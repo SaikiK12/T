@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-01T16:00:00+00:00",
+ "last_scored_hour": "2026-12-01T17:00:00+00:00",
  "days_ticketed": 61,
  "BIN": {
   "coverage": {
@@ -7,16 +7,11 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.013250983432899958,
+  "market_mean_apr_now": -0.028540492669957517,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
     "apr": 1.7593997643234616,
-    "spot": false
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.42055299506804056,
     "spot": false
    },
    {
@@ -32,6 +27,11 @@
    {
     "symbol": "JCTUSDT",
     "apr": 0.20227569849036325,
+    "spot": false
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "apr": 0.1986597640037265,
     "spot": false
    }
   ],
@@ -79,22 +79,13 @@
    {
     "symbol": "JCTUSDT",
     "apr": 0.2048866638809462
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.4202366646374382
    }
   ],
-  "market_mean_apr_now": -0.04768754417738372,
+  "market_mean_apr_now": -0.0840427029244337,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
     "apr": 1.75832662056564,
-    "spot": true
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.4202366646374382,
     "spot": true
    },
    {
@@ -110,6 +101,11 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.08431499850075852,
+    "spot": true
+   },
+   {
+    "symbol": "ETHUSDT",
+    "apr": 0.07360833258038232,
     "spot": true
    }
   ],
