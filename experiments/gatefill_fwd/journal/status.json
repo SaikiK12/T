@@ -1,10 +1,10 @@
 {
  "registry": "R498",
- "updated": "2026-12-01T03:22:07Z",
+ "updated": "2026-12-01T07:19:20Z",
  "orders": 7596,
  "settled_rows": 15192,
  "placed_now": 0,
- "settled_now": 280,
+ "settled_now": 0,
  "errors_now": 0,
  "end": "2026-12-01T00:00:00+00:00",
  "verdict": "MAKER_ROUTE",
