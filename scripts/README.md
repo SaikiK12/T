@@ -158,7 +158,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (244)
+## Run: one lane's frozen measurement (245)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -288,6 +288,7 @@ line is the first line of the script's own docstring.
 - [`run_llpstake.py`](run_llpstake.py): llpstake_v1 (R447, M506): Lighter's LLP pool as a depositor must hold it.
 - [`run_lmw.py`](run_lmw.py): lmw_v1 (R251): Lo-Mamaysky-Wang kernel chart patterns (head-and-shoulders, broadening, triangle and rectangle tops and bottoms) on daily bars of the top-50 perps, 11 forex pairs and 10 world ...
 - [`run_locked_carry.py`](run_locked_carry.py): R335 locked_carry_v1: the guarantee engine, a coin-margined cash-and-carry locked to expiry (measurement).
+- [`run_locked_carry_alts.py`](run_locked_carry_alts.py): R536 locked_carry_alts_v1: R335's locked cash-and-carry rule, unchanged, on the eight altcoin COIN-M quarterlies held in data/coinm_1h (BNB, XRP, SOL, ADA, LINK, LTC, DOT, BCH).
 - [`run_lotcap.py`](run_lotcap.py): lotcap_v1 (R298): harvest R282's lottery-cluster median while capping the squeezes.
 - [`run_ltroll.py`](run_ltroll.py): ltroll_v1 (R481, M532 on Lighter): did Lighter's funding on its futures-priced commodity perps exceed the roll-up the oracle passed to longs, before Lighter moved WTI, NATGAS and XCU to RedStone ...
 - [`run_ltwknd.py`](run_ltwknd.py): R465 ltwknd_v1 runner, frozen in experiments/ltwknd_v1/PREREG.md: R462's frozen trade.xyz weekend fade (M515), run unchanged on Lighter's prices, funding and fees for the 50 of R462's US-stock ...

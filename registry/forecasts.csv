@@ -57,3 +57,4 @@ F055,forecast,R535-holds,2026-11-30,R535 gap_breadth_ext_v1 frozen verdict is HO
 F056,forecast,R535-faded,2026-11-30,R535 gap_breadth_ext_v1 frozen verdict is FADED (portfolio mean <= 0 over 2026-10-01..11-16),0.22,experiments/gap_breadth_ext_v1/PREREG.md,,
 F057,resolve,R535-holds,2026-12-01,,,experiments/gap_breadth_ext_v1/FINDINGS.md,0,"WEAK: portfolio +0.82%/yr at 1x, NW t 0.25 over 2026-10-01..11-16"
 F058,resolve,R535-faded,2026-12-01,,,experiments/gap_breadth_ext_v1/FINDINGS.md,0,"WEAK, not FADED: the decided 12-pair mean was +0.82%/yr > 0"
+F059,forecast,R536-pass,2026-12-01,"R536 locked_carry_alts_v1 frozen verdict is DATA_PASS (BNB, XRP or SOL USEFUL at h 3%)",0.55,experiments/locked_carry_alts_v1/PREREG.md,,
