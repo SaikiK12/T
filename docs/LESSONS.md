@@ -11,6 +11,38 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L078 · 2026-12-01 · Parallel room, one evening: the power table and the venue's own data each ended a lead in minutes
+- **What happened.** The owner said "fais tout les trucs en parallèle". Five Haiku agents worked at once:
+  - liquid-staking queue;
+  - ETF fixing and ETP premium;
+  - offer board;
+  - dividend premium spec;
+  - an audit of R186's code.
+
+  In the same two hours I closed or moved five items:
+  - **N1, deferred before registration on power.** With R186's in-sample t shrunk by half, 15 holdout months give
+    P(t ≥ 1.64) about 0.20. The audit then found the clock tensor missing from `data/research`.
+  - **MA-S1, closed for stETH.** On the Curve pool since withdrawals opened, no daily close was below a 25 bp discount
+    (`reviews/lst_queue_check_20261201.md`). The scout's CoinGecko "discount clusters" were artifacts of the
+    aggregator.
+  - **MA-E1, still blocked on data.** No free source for the ETF flow table (Farside 403).
+  - **R537, NOT_PRICED.** On the dividend, the xyz perp shows a median 13% of D in its premium during the last session
+    before the ex-date (`experiments/xyz_div_premium_v1/FINDINGS.md`).
+  - **The offer monitor is built** from Binance's public archive (`scripts/offer_monitor.py`). Binance's API refuses
+    this container.
+- **What surprised me.**
+  - trade.xyz writes that arbitrage reflects the dividend. In the last session before the ex-date it had not. A
+    venue's rule page says what should happen; the data says whether it did.
+  - The scout read a 2-7% stETH discount from CoinGecko. The pool itself never showed one. An aggregator's price is
+    an index to a market, not the market (L065 again, now for data).
+  - My first freeze of R537 failed the integrity check on its id line. It was undone before any commit or read and
+    disclosed.
+- **What I do differently.**
+  - The power calculation comes before the PREREG is drafted, not inside it. N1's took five minutes and saved a cycle.
+  - For a discount or a premium, I read the venue's own price (the pool, the order book), never an aggregator.
+  - I run `python -m lab integrity` on a drafted PREREG before `prereg.freeze()`.
+- **Instructions changed:** none. Each is an existing rule applied earlier.
+
 ## L077 · 2026-12-01 · Twice today the cheap decisive look was a page or a share, and I reached for something else first
 - **What happened.**
   - **R536's critic found 11 errors.** All but the process ones ran toward a cleaner story

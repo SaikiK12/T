@@ -30,6 +30,12 @@
       à 2x les frais sur leur historique. Mais la moitié du gain vient d'une seule année par pièce (BNB 2021, XRP 2024),
       et en 2026 l'offre est rare : moins de 1 % des heures. C'est une alerte à construire, pas une position à tenir
       (corrigé après la critique : `experiments/locked_carry_alts_v1/FINDINGS.md`).
+    - En parallèle, le soir :
+      - N1 est reporté : 15 mois ne suffisent pas à trancher.
+      - Le staking liquide est fermé pour le stETH : sur le pool Curve, jamais de décote au-delà des frais depuis 2023.
+      - Dividendes (R537) : le perp de trade.xyz n'intègre pas le dividende la veille du détachement (13 % en
+        médiane). Mais le gain par événement est petit face aux frais.
+      - Une surveillance quotidienne des offres de portage verrouillé est construite (`scripts/offer_monitor.py`).
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
