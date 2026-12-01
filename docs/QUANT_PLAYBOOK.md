@@ -48,6 +48,7 @@
 | 28 | Stops a family after N trials with no pass that survives the deflated-Sharpe bar | `scripts/base_rates.py` (rates only; a stop rule is not built) |
 | 29 | Proves the freeze came before the read (commit order, sidecar) | `lab/prereg.py`; integrity check |
 | 30 | Keeps the room's roles separate: critic, auditor, reader, each writing only its own report | CLAUDE.md rule 3; `scripts/precommit_guard.py` |
+| 31 | Lists every validity condition of a sample and asks whether it depends on the outcome (an unfilled order dropped for a missing mid; a delisted coin dropped for a missing price) | not built (L073, R498) |
 
 ## What is not built yet (the gaps this playbook exposes)
 - **Item 5:** a placebo as a standard part of every carry or flow PREREG template.
@@ -56,3 +57,4 @@
 - **Item 15:** a watcher on the venues' funding and fee pages.
 - **Item 16:** crowding indicators.
 - **Item 28:** a family stop rule.
+- **Item 31:** a validity-selection check.

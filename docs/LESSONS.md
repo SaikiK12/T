@@ -11,6 +11,22 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L073 · 2026-12-01 · A validity rule that depends on the outcome selects the good rows
+- **What happened** (`experiments/gatefill_fwd/FINDINGS.md`, item 6; `docs/reviews/room_20261201/critic_r498.md` U2):
+  - R498 read MAKER_ROUTE on 1,451 valid rows out of about 1,900-3,800 primary orders placed.
+  - An unfilled order needs a Gate mid at t0 + 60 minutes for its chase. On quiet contracts that mid is missing, so
+    the row turns invalid. The unfilled orders are the costly ones, so validity raises the mean saving. The fill
+    fraction of 0.9986 was the visible trace, and I first explained it "by construction".
+  - The same wake, a key filter on a sealed status printed an interim statistic (`gatefill_fwd/DEVIATIONS.md`).
+- **What surprised me.** I checked the rule, the arithmetic and the code's cost formula, and missed the plainest
+  question: which rows does the sample drop, and does dropping depend on the result?
+- **What I will do differently:**
+  - before reading a result, list each validity condition and ask whether it correlates with the outcome;
+  - a too-good descriptive number (a fill rate near 1, a win rate near 100%) is first a selection question;
+  - read a sealed file by its named key only.
+- **Instruction changed:** `docs/QUANT_PLAYBOOK.md` gains item 31 (validity that depends on the outcome), with no
+  check built yet.
+
 ## L072 · 2026-11-30 · Inside the self-review about not reading the lab's pages, I wrote two answered questions as new
 - **What happened** (`docs/reviews/self_review_20261130.md`; `docs/reviews/open_questions.md` D1-D3):
   - Self-review 5 named three "unasked" items worth more than the plan. Two were already answered.
