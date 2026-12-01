@@ -31,3 +31,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-25T01:20:09Z,2026-11-25,A,inherit,INJ,bitfinex,binance,0.068586,false,ontime,5.8404,5.855,5.8184,5.8205
 2026-11-25T01:20:09Z,2026-11-25,A,inherit,BTC,binance,bitfinex,0.168305,false,ontime,59801.3,59865,59428.15,59472
 2026-11-25T01:20:09Z,2026-11-25,A,inherit,ETH,binance,bitfinex,0.067696,false,ontime,1679.4,1680.5,1666.995,1668.05
+2026-12-01T16:19:40Z,2026-12-01,A,exit,ETC,bitfinex,binance,0.074635,false,late,5.7799,5.76,,
+2026-12-01T16:19:40Z,2026-12-01,A,enter,DOT,binance,bitfinex,0.051315,false,late,0.6603,0.6616,,
