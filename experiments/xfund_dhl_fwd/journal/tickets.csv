@@ -79,3 +79,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-28T01:19:15Z,2026-11-28,A,enter,DYDX,deribit,hyperliquid,0.326896,false,ontime,0.07115,0.07142,0.071675,0.07174
 2026-11-30T01:21:18Z,2026-11-30,A,exit,1000SHIB,deribit,hyperliquid,0.152971,false,ontime,0.003572,0.003589,0.0035995,0.003603
 2026-11-30T01:21:18Z,2026-11-30,A,enter,CASHCAT,deribit,hyperliquid,0.364337,false,ontime,0.04902,0.049044,0.04935,0.049389
+2026-12-01T01:19:59Z,2026-12-01,A,exit,TAO,deribit,hyperliquid,0.062627,false,ontime,183.06,183.31,180.86,181.045
+2026-12-01T01:19:59Z,2026-12-01,A,exit,BOME,deribit,hyperliquid,0.174774,true,ontime,0.000473,0.000483,0.000476,0.000476
+2026-12-01T01:19:59Z,2026-12-01,A,enter,BERA,deribit,hyperliquid,0.338065,false,ontime,0.07364,0.0735,0.073275,0.07333
+2026-12-01T01:19:59Z,2026-12-01,A,enter,PNUT,deribit,hyperliquid,0.221044,false,ontime,0.02689,0.02689,0.02688,0.02687

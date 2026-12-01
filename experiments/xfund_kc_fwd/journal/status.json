@@ -1,11 +1,11 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-11-30T00:50:10.365734+00:00",
+ "updated": "2026-12-01T00:49:26.148377+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.001,
-  "gate": 1.11,
+  "binance": 1.0,
+  "gate": 0.986,
   "kucoin": 1.0
  },
  "data": {
@@ -160,13 +160,13 @@
     "spread_in": 0.6733
    }
   ],
-  "scored_days": 39,
+  "scored_days": 40,
   "late_days": 16,
-  "total": 0.007126804000000002,
-  "total_2x": 0.004396804000000001,
-  "total_3x": 0.001666804,
-  "total_close": 0.0070802768,
-  "nw_t": 2.337086883815545,
+  "total": 0.0088857863,
+  "total_2x": 0.0060857863,
+  "total_3x": 0.0032857863000000003,
+  "total_close": 0.0088258547,
+  "nw_t": 2.7889198817666534,
   "max_drawdown": -0.0017469192000000003,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -239,12 +239,6 @@
     "spread_in": 0.4611
    },
    {
-    "coin": "INITUSDT",
-    "long": "binance",
-    "short": "kucoin",
-    "spread_in": 1.6356
-   },
-   {
     "coin": "HUMAUSDT",
     "long": "binance",
     "short": "kucoin",
@@ -297,18 +291,24 @@
     "long": "kucoin",
     "short": "binance",
     "spread_in": 0.915
+   },
+   {
+    "coin": "ALPINEUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.5265
    }
   ],
-  "scored_days": 39,
+  "scored_days": 40,
   "late_days": 16,
-  "total": 0.0043460090000000005,
-  "total_2x": 0.001896009,
-  "total_3x": -0.0005539910000000002,
-  "total_close": 0.0046711982000000015,
-  "nw_t": 1.8680822024050807,
+  "total": 0.005390288500000001,
+  "total_2x": 0.0028702885000000005,
+  "total_3x": 0.00035028849999999933,
+  "total_close": 0.0056982271,
+  "nw_t": 2.1392716843986315,
   "max_drawdown": -0.0031965692,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-11-30"
+ "last_day": "2026-12-01"
 }

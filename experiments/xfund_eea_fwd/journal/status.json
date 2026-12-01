@@ -1,7 +1,7 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-11-30T01:20:07.579404+00:00",
+ "updated": "2026-12-01T01:18:33.524662+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
@@ -19,8 +19,8 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "SUI",
-    "SUSHI"
+    "SEI",
+    "SNX"
    ]
   }
  },
@@ -152,16 +152,16 @@
     "spread_in": 0.6936
    }
   ],
-  "scored_days": 11,
+  "scored_days": 12,
   "late_days": 1,
-  "total": 0.0020556338000000006,
-  "total_2x": 0.0009356338000000002,
-  "total_3x": -0.00018436619999999968,
-  "total_close": 0.0040312787999999995,
-  "nw_t": 0.896132270443106,
+  "total": 0.0048674844,
+  "total_2x": 0.0037474844000000003,
+  "total_3x": 0.0026274844000000004,
+  "total_close": 0.0068431294,
+  "nw_t": 3.8942586126239185,
   "max_drawdown": -0.002372038,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-11-30"
+ "last_day": "2026-12-01"
 }
