@@ -84,3 +84,8 @@ it is listed here.
 - **What it means:** their verdicts exist only as registry one-liners. R181 (the unlock short, "CONFIRMED") and R180's
   364 tickets cannot be verified from the repository. Read them as unverified claims; the verifiable unlock evidence
   is R265 and the forward lane R266 (`docs/reviews/family_ledger.md`, events row).
+
+## R498 gatefill_fwd read on its date (2026-12-01)
+- **R498:** final status read 2026-12-01 03:22 UTC; verdict MAKER_ROUTE by the frozen rule
+  (`experiments/gatefill_fwd/FINDINGS.md`). The registry row stays as written (append-only); this line records that
+  the lane is decided and its writer only settles from now on.
