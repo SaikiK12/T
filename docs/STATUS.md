@@ -69,6 +69,16 @@
         à 5 minutes, 1 heure et sur l'autocorrélation horaire du lendemain ; 15 et 30 minutes restent ouverts.
       - Restent ouverts : la volatilité (où un article sur Deribit trouve un effet) et le lieu de couverture (les
         futures de Deribit, pas détenus).
+  - **Dossier du portage (02-12, règle 16)** ([dossier](methods/carry.md)) : la règle de financement de chaque
+    plateforme, les trois meilleurs articles (He-Manela-Ross-von Wachter, Ackerer-Hugonnier-Jermann, BIS), les 93
+    tests du labo et une échelle de 14 barreaux.
+    - Le trade de convergence de He et al. (M047) était « bloqué faute de données » que le labo détient depuis le
+      20-10. Découverte 2021-2023, version simplifiée : sur dix pièces liquides, plus aucune entrée après 2021, et le
+      gain de 2021 venait du financement, pas de la convergence.
+    - Les 119 méthodes « bloquées » ont été revues ; 27 dossiers de données cités comme détenus sont absents de ce
+      poste. Le tableau de bord les affiche désormais.
+    - Rappel : les décisions des pistes papier tombent en 2027 (R278 en janvier, R390 en février, R509 en février) ;
+      les lectures de décembre sont des premiers regards.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai

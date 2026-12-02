@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L083 · 2026-12-02 · I named the mechanism of a net before splitting it by source (corrects L082's last line)
+- **What happened.** I read the M047 discovery as "the convergence trade lived in 2021" and wrote it in L082. The
+  critic split the same 338 trades: the basis leg gives +16.1 bp, below the 19 bp cost; funding gives +57.3 bp. The
+  2021 gain was perp-spot carry entered when the premium was high, not convergence
+  (`docs/reviews/room_20261202/m047_discovery/README.md`, `split.py`).
+- **What surprised me.** CLAUDE.md already holds the rule (López de Prado: "explain why an edge pays… decompose by
+  source… before running another backtest"). I broke it on a Fermi, because the paper's name for the trade told me
+  what I expected to find.
+- **What I do differently.** Every net I report is split by source (each leg, funding, cost) before I name what
+  earns it. No new rule; the old one, kept.
+
 ## L082 · 2026-12-02 · Two methods were "blocked for data" the lab already held, and 27 "held" folders were absent
 - **What happened.**
   - M451 waited for SqueezeMetrics' GEX, which the lab had held since 2026-11-06. It became R539.
