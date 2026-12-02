@@ -1,10 +1,10 @@
 {
- "last_hour": "2026-12-01T23:00:00+00:00",
- "days_scored": 61,
+ "last_hour": "2026-12-02T00:00:00+00:00",
+ "days_scored": 62,
  "short_now": {
   "tvc": [
    "BNBUSDT",
-   "INTCUSDT",
+   "SNXXUSDT",
    "SOXSUSDT",
    "SPCXUSDT",
    "TQQQUSDT",
@@ -12,7 +12,7 @@
   ],
   "t24": [
    "AKEUSDT",
-   "BTCUSDT",
+   "INTCUSDT",
    "JCTUSDT",
    "NVDAUSDT",
    "SKHYUSDT",
@@ -20,22 +20,22 @@
   ],
   "t4": [
    "DRAMUSDT",
-   "JCTUSDT",
    "KORUUSDT",
-   "NVDAUSDT",
-   "SKHYUSDT",
-   "SOXLUSDT"
+   "MUUSDT",
+   "QQQUSDT",
+   "SKHYNIXUSDT",
+   "SUIUSDT"
   ]
  },
  "A": {
-  "days": 61,
-  "total": 0.2319391107057444,
-  "total_2x": 0.19340546476277704,
-  "total_3x": 0.15487181881980955,
+  "days": 62,
+  "total": 0.23096811764486092,
+  "total_2x": 0.19190014604693542,
+  "total_3x": 0.15283217444900984,
   "go_real": {
-   "n": 61,
-   "mean": 0.0038022805033728594,
-   "hit": 0.5573770491803278,
+   "n": 62,
+   "mean": 0.003725292220078402,
+   "hit": 0.5483870967741935,
    "worst": -0.1072537748171812,
    "invalid_n": 0,
    "n_clusters": null,
@@ -43,14 +43,14 @@
     "finite_returns": true,
     "enough_scored": true,
     "mean_positive": true,
-    "hit_rate": true,
+    "hit_rate": false,
     "no_tail_event": true
    },
-   "pass": true
+   "pass": false
   },
-  "ann": 1.3878323837310937,
-  "sharpe": 1.7292507561667476,
-  "t_nw": 0.8858999983440458,
+  "ann": 1.3597316603286167,
+  "sharpe": 1.7081165106531842,
+  "t_nw": 0.8743616311874065,
   "max_dd": 0.1818745574396799,
   "prereg": {
    "pass_now": false,
@@ -60,14 +60,14 @@
   }
  },
  "B": {
-  "days": 61,
-  "total": 0.1869954054913368,
-  "total_2x": 0.1803383399332462,
-  "total_3x": 0.1736812743751565,
+  "days": 62,
+  "total": 0.2012403333281783,
+  "total_2x": 0.1945641847115554,
+  "total_3x": 0.1878880360949335,
   "go_real": {
-   "n": 61,
-   "mean": 0.0030654984506776526,
-   "hit": 0.5737704918032787,
+   "n": 62,
+   "mean": 0.0032458118278738436,
+   "hit": 0.5806451612903226,
    "worst": -0.03223418510261,
    "invalid_n": 0,
    "n_clusters": null,
@@ -80,9 +80,9 @@
    },
    "pass": true
   },
-  "ann": 1.1189069344973432,
-  "sharpe": 3.4193826348506056,
-  "t_nw": 1.670611179184415,
+  "ann": 1.184721317173953,
+  "sharpe": 3.637872907812628,
+  "t_nw": 1.7578439326925785,
   "max_dd": 0.058476987739244035,
   "prereg": {
    "pass_now": false,
