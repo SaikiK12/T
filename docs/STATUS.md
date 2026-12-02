@@ -64,8 +64,9 @@
       5 minutes, là où leur effet est le plus fort sur les actions.
       - 2023 penchait dans le sens publié (t 1,9) ; 2024-2026 donne zéro (t 0,17, sans les blocs 0,40)
         ([résultat](../experiments/gex_autocorr_v1/FINDINGS.md)).
-      - La couverture mécanique des dealers est exclue au-delà d'environ 2 % de sa taille prédite. Le GEX ne fait
-        pas bouger la direction de BTC ou ETH sur Binance, à 5 minutes, 1 heure ou 1 jour.
+      - Le modèle mécanique du labo (construit sur notre gamma mesuré) est exclu au-delà d'environ 2 % de sa taille.
+        Cela borne notre modèle, pas la couverture réelle des dealers. Tests décidés de direction sur Binance : nuls
+        à 5 minutes, 1 heure et sur l'autocorrélation horaire du lendemain ; 15 et 30 minutes restent ouverts.
       - Restent ouverts : la volatilité (où un article sur Deribit trouve un effet) et le lieu de couverture (les
         futures de Deribit, pas détenus).
 

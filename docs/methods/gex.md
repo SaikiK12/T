@@ -53,7 +53,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 ## 4. Every lab test (`room_20261202/audit_gex_choices.md`, with my checks)
 | Test | Rung | Target and horizon | Hedging venue read | Verdict |
 |---|---|---|---|---|
-| R292 | Total flow GEX, Black-76 at the last IV, makers = dealers, /daily volume | next-day RV, day-level autocorrelation | Binance perp | NULL (DM t −1.23) |
+| R292 | Total flow GEX, Black-76 at the last IV, makers = dealers, /daily volume | next-day RV; lag-1 autocorrelation of the next day's 24 hourly returns | Binance perp | NULL (DM t −1.23) |
 | R295 | Signed flow alone (M311, M313) | returns 1/4/24 h | Binance perp | NULL |
 | R296 | Expiry positions (M303, M309, M317) | Friday 07:30-10:00 | Binance perp | NULL |
 | R416 | SqueezeMetrics GEX (S&P 500) applied to crypto | BTC/ETH RV, next US session | Binance | NULL |
@@ -69,7 +69,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 | b | Signed flow alone, returns | held | climbed (R295). The literature agrees: no return effect |
 | c | Linear hourly multiplier | held | climbed (R538) |
 | d | The original quantity on its own market, conditioning as in Baltussen: ES last hour on the day's move, split by the previous day's SqueezeMetrics GEX < 0 (M451; "blocked for data" until the lab held SqueezeMetrics' GEX) | held (`data/squeezemetrics`, `data/databento/es_1h`) | **climbed (R539):** replication flag met through 25 crash days of Feb-Apr 2020 only (without them slope 1.25, t 0.35); post-publication no significant continuation (+2.9, t 0.6), 2022's 97 scored negative days a null (−2.3, t −0.6). Next on this rung: the true last half hour (minute bars, $9.7-21, the owner's call) |
-| e | Barbon-Buraschi on crypto: 5-60 minute autocorrelation by dealer gamma | `data/klines_5m` (2023-01..2026-09) | **climbed (R540):** NULL at 5, 15 and 30 minutes in 2024-26 (2023 discovery t 1.9 did not hold); the square-root mechanical size is excluded above about 2%. The 60-minute version was R292's (NULL) |
+| e | Barbon-Buraschi on crypto: 5-60 minute autocorrelation by dealer gamma | `data/klines_5m` (2023-01..2026-09) | **climbed at 5 minutes (R540):** NULL in 2024-26 (T1 t 0.17, T1x 0.40); a slope above about 2% of the lab's square-root mech is excluded. 15 and 30 minutes were reported only (t −0.31, +1.13) and stay open. The 60-minute version was R292's (NULL) |
 | f | Square-root impact instead of linear: the feedback at the real hedge size | held plus 5-minute bars | partly climbed in R540 (the square-root size at 5 minutes, rejected); the hourly square-root version is open |
 | g | The hedging venue: Deribit futures and perp prices and flow | Deribit public trades for BTC/ETH futures (not held) | open |
 | h | Signed flow → implied and realized volatility (Alexander et al.'s own target), mixed with gamma | held (hourly IV per instrument) | open |
@@ -96,17 +96,20 @@ I checked the quotes marked ✓ on the downloaded texts myself.
   hedge is about 3-6% (the auditor's inference from R292's own numbers), above the 0.5% stop.
 - Negative-GEX days on the S&P 500 were 41% of 2022 and 0.4% of 2024 (`data/squeezemetrics`, computed 2026-12-02).
   The conditioning has supply only in some years.
-- M308 specified a 1-4 h autocorrelation. R292 tested only the day-level one, yet the row reads TESTED
+- M308 specified a 1-4 h autocorrelation. R292 tested only the lag-1 autocorrelation of the next day's 24 hourly
+  returns (`experiments/dealerflow_v1/PREREG.md:104-105`), yet the row reads TESTED
   (`room_20261202/audit_gex_choices.md:74-76`).
 - R539: on the S&P 500, the GEX split of the close appears in 25 crash days of Feb-Apr 2020 (slope 25, t 3.2) and
   not on the other scored negative days (2011-2019: 140 days, slope 1.25; 2022: 97 days, slope −2.3).
 - A hypothesis to test, not a retained fact: GEX matters only in crashes, where 1/(1 − κ) can be large. One episode
   cannot test it; rung e on crypto has many more large-move days.
-- R540: at 5 minutes on Binance, Deribit dealer gamma leaves no trace in BTC or ETH autocorrelation (2024-26, 2,008
-  coin-days). The square-root model's predicted shift (about +0.2 at the median) is excluded above about 2% of its
-  size. With R538 (hourly, linear), the mechanical feedback has now failed at its own size at two horizons.
-- The field's own equity effect is small next to the mechanics too (Barbon Table VI: −1.5 to −2 points of
-  autocorrelation per SD of a gamma imbalance whose 10-90% range is −15% to +37% of ADV). A mechanical Fermi is an
-  upper bound; the field's measured elasticity is the size to plan power on (L081).
+- R540: at 5 minutes on Binance, the frozen test of Deribit dealer gamma on BTC and ETH autocorrelation is NULL
+  (2024-26, 2,008 coin-days). A slope above about 2% of the lab's square-root mech (about +0.2 at the median; Y 0.9
+  assumed from metaorders) is excluded. That bounds the lab's model, not the dealers' true hedging. With R538
+  (hourly, linear), the lab's mechanical model has failed at its own size at two horizons.
+- Barbon gives the equity effect per standard deviation ("a decrease in autocorrelation between 1.5% and 2%", PDF
+  p.22); Table VI's caption does not say the regressor is standardized. Read with Table I's spread (10-90%: −15% to
+  +37% of ADV), it is far below the mechanics, by my own assumed conversion (L081). A mechanical Fermi is an upper
+  bound; the field's measured elasticity is the size to plan power on.
 - What is left for direction in crypto is the hedging venue (g). Volatility (h) is where a crypto paper found an
   effect, and it is the next rung with held data.
