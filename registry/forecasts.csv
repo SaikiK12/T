@@ -75,3 +75,7 @@ F073,resolve,R539-T1,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,T1 NULL
 F074,resolve,R539-repl,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,1,reproduced by the flag (t 2.50) but carried by 2020: without it slope +1.25 (t 0.35)
 F075,resolve,R539-T2,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,FAIL: -2.31 bp at 1 bp (t -0.50)
 F076,resolve,R539-T1m,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,"UNDECIDED: corr +0.069 [-0.088, +0.222] against 0.5 x 0.320"
+F077,forecast,R540-T1,2026-12-02,R540 gex_autocorr_v1 T1 verdict is CONFIRMED,0.17,experiments/gex_autocorr_v1/PREREG.md,,"pi 0.3 x power 0.53; lifted above options 0/14 by the 2023 discovery (both coins positive, above all shuffles) and Barbon t -4.8"
+F078,forecast,R540-T1x,2026-12-02,R540 gex_autocorr_v1 T1x verdict is CONFIRMED,0.26,experiments/gex_autocorr_v1/PREREG.md,,"pi 0.3 x power 0.84; variant added after discovery (t 3.26), bar 2.24"
+F079,forecast,R540-T1m,2026-12-02,R540 gex_autocorr_v1 T1m verdict is REJECTED,0.95,experiments/gex_autocorr_v1/PREREG.md,,discovery interval upper end 0.08 against 0.3
+F080,forecast,R540-rev,2026-12-02,R540 gex_autocorr_v1 T1 or T1x is REVERSED,0.03,experiments/gex_autocorr_v1/PREREG.md,,R292 and R538 post hoc leaned that way; discovery did not

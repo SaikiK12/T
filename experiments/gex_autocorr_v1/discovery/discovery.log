@@ -1,0 +1,10 @@
+built in 68 s
+BTC days 365 gib median -0.109 sd 0.131 share short 0.84 mech5 median +0.203 ac5 mean -0.0612
+ETH days 365 gib median -0.126 sd 0.483 share short 0.69 mech5 median +0.256 ac5 mean -0.0461
+DISC h5: pooled +0.0397 (se 0.0211, t +1.88) | BTC +0.0666 (se 0.0380, t +1.75) | ETH +0.0341 (se 0.0208, t +1.64)
+DISC h15: pooled +0.0270 (se 0.0243, t +1.11) | BTC +0.0177 (se 0.0508, t +0.35) | ETH +0.0290 (se 0.0239, t +1.21)
+DISC h30: pooled +0.0372 (se 0.0353, t +1.05) | BTC +0.0447 (se 0.0962, t +0.46) | ETH +0.0355 (se 0.0356, t +1.00)
+DISC gib linear h5: pooled -0.0262 (t -1.76) {'BTC': -1.78, 'ETH': -1.57}
+DISC ex-blocks h5: pooled +0.1074 (t +3.26) {'BTC': 3.71, 'ETH': 1.81}
+DISC placebo h5: pct below 1.000, p05 -0.0290 p95 +0.0188
+DISC decide (for the record, decides nothing): {'T1': 'NULL', 'T1m': 'REJECTED', 'ci': [-0.0017233581556794011, 0.08106373230631891]}
