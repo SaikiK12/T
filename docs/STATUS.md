@@ -37,6 +37,15 @@
         qu'environ un huitième du dividende. Mais même au mieux, le gain ferait environ 24 € par an sur une mise de
         2 000 €.
       - Une surveillance quotidienne des offres de portage verrouillé est construite (`scripts/offer_monitor.py`).
+  - **Ma propre formule, GEX × net premium (02-12, R538) :**
+    - Dérivée du flux de couverture des dealers : le GEX est un multiplicateur sans direction, 1/(1 − κ) ; le net
+      premium (le flux d'options signé, en delta) donne le sens. Le bon mélange est un produit, pas une somme
+      ([page](reviews/feedback_number_20261202.md)).
+    - Testée une fois sur 2024-2026 : le mélange ne prédit rien (nul). L'amplification que la formule exige est
+      rejetée à sa propre taille sur BTC et ETH : moins de 5 % de ce qu'elle prédit
+      ([résultat](../experiments/kappa_amplify_v1/FINDINGS.md)).
+    - Le GEX crypto est donc testé de trois façons (seul, avec le premium, comme multiplicateur) : nul partout. Une
+      piste à rebours (sur 2026 seulement) attend environ six mois de nouvelles données.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai

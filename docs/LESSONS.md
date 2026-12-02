@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L079 · 2026-12-02 · A model that fixes its own size is tested against that size, not against zero
+- **What happened.** The owner asked for a quantity of my own that mixes GEX with the net premium. I derived the
+  feedback number κ = 100 λ (−GEX per 1%) from market clearing with dealer re-hedging (r = λ(F + D)/(1 − κ)), with
+  one identity on the way: the clock's hedge flow is σ² × GEX (`reviews/feedback_number_20261202.md`). R538 tested
+  it once on 2024-26 (`experiments/kappa_amplify_v1/FINDINGS.md`):
+  - the sign tests against zero were NULL (T1 t −1.56; the mix T2 and T3 near 0);
+  - the size test was decisive: the amplification the model needs is below 30% of its own prediction in both coins.
+- **What surprised me.**
+  - My assumed λ was 0.15 bp per $1M; measured, it is 0.69 (BTC) and 1.68 (ETH). That is a factor of 5, after
+    L066's factor of 2.5-3. Sizes from memory stay wrong.
+  - The net premium co-moves with the price at t 7-10, and all of it goes once the perp's own flow is in the
+    regression. Common flow, not hedging, is what the folklore sees.
+  - In discovery, the interaction's sign flipped with the scaling. λ sat on both sides (in Z = λD and in κ), so the
+    product carried a λ² term. An interaction is not identified when the test variable and a control share a
+    generated factor.
+  - Two room agents called the session tool their prompt forbade. The classifier refused both.
+- **What I do differently.**
+  - When the mechanism gives its size (a Fermi with measured inputs), the frozen decision includes a trial against
+    that size. It has more power than a sign test, and it can reject a story that zero cannot.
+  - An interaction is scaled by an observable that appears nowhere else in the regression.
+- **Instruction changed.** CLAUDE.md chain step 4 gains: "When the mechanism fixes its own size, one trial tests that
+  size, not zero (L079)."
+
 ## L078 · 2026-12-01 · Parallel room, one evening: the power table and the venue's own data each ended a lead in minutes
 - **What happened.** The owner said "fais tout les trucs en parallèle". Five Haiku agents worked at once:
   - liquid-staking queue;

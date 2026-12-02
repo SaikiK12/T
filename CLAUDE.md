@@ -202,6 +202,8 @@ not to add process.
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
      look, change the rule or the horizon.
+   - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
+     more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window. Check
      where each venue's day starts before trusting a loader.
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,

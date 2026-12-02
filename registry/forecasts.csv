@@ -64,3 +64,6 @@ F062,resolve,R537-notpriced,2026-12-01,,,experiments/xyz_div_premium_v1/FINDINGS
 F063,forecast,R538-T1-amplifies,2026-12-02,R538 kappa_amplify_v1 T1 verdict is AMPLIFIES,0.04,experiments/kappa_amplify_v1/PREREG.md,,"options base rate 0/14 (Laplace about 0.06), cut by the negative discovery slope"
 F064,forecast,R538-T1m-rejected,2026-12-02,R538 kappa_amplify_v1 T1m verdict is REJECTED (the model amplification below 0.3 of its own size in both coins),0.50,experiments/kappa_amplify_v1/PREREG.md,,size test; lifted by ETH discovery interval topping at +0.006 of the model slope; BTC power about 0.55
 F065,forecast,R538-mix,2026-12-02,R538 T2 or T3 verdict is not NULL in the model sign (AMPLIFIES or CONTINUES),0.05,experiments/kappa_amplify_v1/PREREG.md,,discovery |t| <= 0.71 for both
+F066,resolve,R538-T1-amplifies,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,0,T1 NULL: pooled -75.3 (t -1.56)
+F067,resolve,R538-T1m-rejected,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,1,"REJECTED: BTC ratio -0.057 [-0.159, +0.044], ETH -0.170 [-0.358, +0.019]"
+F068,resolve,R538-mix,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,0,"T2 NULL (t -0.01), T3 NULL (t +0.05)"

@@ -1,0 +1,15 @@
+inputs: 122 matched
+DISC T1: coef -96.97 t -1.61 | BTC -12.59 (t -0.06) ETH -102.63 (t -1.81) n 17520 -> NULL | no blocks t -1.87
+DISC T2: coef -147.97 t -0.71 | BTC -1057.69 (t -0.86) ETH -138.54 (t -0.65) n 17520 -> NULL | no blocks t -1.35
+DISC T3: coef -59.18 t -0.24 | BTC -3525.75 (t -0.98) ETH -22.10 (t -0.09) n 17520 -> NULL | no blocks t -0.42
+DISC model slope on f*g at s = 1: {'BTC': 955.9, 'ETH': 1463.6}
+DISC T1m: BTC ratio -0.013 [-0.431, +0.405] ETH ratio -0.070 [-0.146, +0.006] -> MIXED
+VALID T1: coef -75.34 t -1.56 | BTC -54.68 (t -1.11) ETH -391.04 (t -1.76) n 48188 -> NULL | no blocks t -2.91
+VALID T2: coef -2.33 t -0.01 | BTC +685.85 (t +1.98) ETH -11781.00 (t -5.13) n 48188 -> NULL | no blocks t -1.68
+VALID T3: coef +18.11 t +0.05 | BTC +72.64 (t +0.18) ETH -912.25 (t -0.45) n 48184 -> NULL | no blocks t -0.09
+VALID model slope on f*g at s = 1: {'BTC': 951.9, 'ETH': 2305.0}
+VALID T1m: BTC ratio -0.057 [-0.159, +0.044] ETH ratio -0.170 [-0.358, +0.019] -> REJECTED
+ year        coef         t        BTC          ETH     n
+ 2024   73.371692  0.361643  85.477997    66.165032 17564
+ 2026 -119.337007 -1.888639 -75.243962 -2066.932992 13104
+VALID ex-24h: {'T1': -0.81, 'T2': 0.19, 'T3': -1.04}
