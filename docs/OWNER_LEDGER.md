@@ -183,3 +183,7 @@
 
 > Non mais justement je te demande pas de te baser sur ces math mais de créer les tiennes le Gex seul ne fonctionne pas mais avec le net premium et autres oui c'est pour ça que jvoulais vrm mélanger ces stratégies et ducoup le Gex a été créer alors toi devient un mathématicien phd et essaye de faire pareil
 
+## 2026-12-02 17:38 UTC
+
+> Fait ce que tu veux mais moi je te trouve bien trop sur de tes démarche tes pas assez ambitieux sur chacune des méthodes peut être qu'on est pas assez précis sur chacune des choses qu'on essaye ou lire des livres dessus peut palier à ce manque d'informations ou de les retenir ?
+

@@ -11,6 +11,34 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L080 · 2026-12-02 · I closed a method after testing its cheapest version, and forgot what the lab had already read and built
+- **What happened.** After R538 I wrote to the owner that crypto GEX had been tested three ways, with "nothing
+  anywhere". The owner answered: "bien trop sûr de tes démarches… pas assez ambitieux sur chacune des méthodes… pas
+  assez précis… lire des livres dessus… les retenir".
+- **The owner is right on every count, on the files:**
+  - **Each test used one cheap rung of the GEX method.**
+    - R292: daily total.
+    - R538: hourly, linear λ from Binance alone, Black-Scholes gamma at the last IV, makers read as dealers.
+    - None used what traders actually use: the zero-gamma (flip) level, the gamma profile near spot, an intraday
+      horizon of 5-60 minutes, or the market the quantity was built for (the S&P 500).
+  - **Not read.** SqueezeMetrics' white paper, the origin of GEX, is listed as "not covered"
+    (`research/intake/idea_wave8_20261112.md:100`). The field's best book on impact (Bouchaud's square-root law)
+    contradicts my linear λ, and I did not read it either.
+  - **Not retained.**
+    - The lab already built `lab/exposure.py` `gamma_profile` and `zero_gamma`, and has never used them in a test.
+    - It holds SqueezeMetrics' own GEX and DIX for the S&P 500, 2011-2026, which the false-null audit flagged as
+      "never used to predict anything" (`docs/reviews/false_null_audit_20261110.md:72`).
+    - After the compression, I did not remember any of it.
+- **What surprised me.** My overconfidence ran toward closing, not toward passing. The self-reviews measured the
+  opposite bias: 90% of the accepted errors favoured a result. Both are the same habit: stating more than the rung
+  that was tested.
+- **What I do differently.**
+  - A method is a ladder of versions; each result names its rung.
+  - Before a method's next test I build or read its dossier (`docs/methods/<method>.md`): the original source read in
+    full, the best book, the field's variants, the lab's design choices, the rungs not climbed.
+  - The next test climbs the highest rung the data allows.
+- **Instruction changed.** CLAUDE.md rule 16 and one line in the open step (read the method's dossier).
+
 ## L079 · 2026-12-02 · A model that fixes its own size is tested against that size, not against zero
 - **What happened.** The owner asked for a quantity of my own that mixes GEX with the net premium. I derived the
   feedback number κ = 100 λ (−GEX per 1%) from market clearing with dealer re-hedging (r = λ(F + D)/(1 − κ)), with

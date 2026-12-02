@@ -81,7 +81,9 @@ Both are REJECTED.
     the folklore.
   - It is a variant, read after the fact, and it is not a result. It goes to the register with its test: a forward
     read on hours after 2026-10-01 that no round has used. Binance klines from October 2026 are needed first.
-- **GEX for crypto, three ways now:**
+- **GEX for crypto, three cheap versions now** (each on one rung of the method's ladder: hourly or daily horizon,
+  Binance λ, Black-Scholes gamma at the last IV, makers read as dealers; the rungs not climbed are in
+  `docs/methods/gex.md`, owner's remark of 2026-12-02):
   - alone (R292): NULL;
   - with the net premium (R295 alone, R538 mixed): NULL;
   - as a multiplier of flow (R538 T1m): rejected at its own size.

@@ -138,6 +138,23 @@ not to add process.
     - I read myself only what fails, and what moves money or a rule.
 15. **Remember the owner's words.** At the open step, `scripts/owner_ledger.py` refreshes `docs/OWNER_LEDGER.md`, and I
     read its newest entries. A summary of my context is not a memory of what the owner said.
+16. **Precise and ambitious on each method; read it before closing it** (owner 2026-12-02: "bien trop sûr de tes
+    démarches… pas assez ambitieux sur chacune des méthodes… pas assez précis… lire des livres dessus… les retenir").
+    I tested GEX three times in its cheapest form and wrote "nothing anywhere". I had never read the original white
+    paper, and the lab already held a zero-gamma tool and the S&P 500 GEX series, never used in a test (L080).
+    - **A method is a ladder of versions,** from the cheapest that runs to the most precise the field knows. Each
+      result names its rung, and a null closes that rung only.
+    - **Before a method's next test, its dossier `docs/methods/<method>.md` holds:**
+      - the original source's exact definition, read in full;
+      - the best book or paper on its mechanism;
+      - the field's precise variants;
+      - every lab test with its design choices;
+      - the rungs not yet climbed.
+    - **The open step reads the dossier of the method at hand.** That is how what was read survives a compression.
+    - **The next test climbs the highest rung the data allows,** not the cheapest one. A cheap version is labelled a
+      pilot.
+    - **No method is "closed" in a message to the owner** until its dossier shows the field's best version tested, or
+      says why it cannot be.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
@@ -170,6 +187,7 @@ not to add process.
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).
+   - Read the dossier of the method at hand in `docs/methods/` (rule 16), and start one if it has none.
    - Ask: what did the last session learn that changes what I do today?
 2. **Think (most of the cycle; rule 11).** Write the page of "How I approach a subject" for the subject at hand,
    advance the mechanism map from primary sources, and write how I approached the last subject and what I would change.

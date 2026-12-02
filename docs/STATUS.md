@@ -44,9 +44,12 @@
     - Testée une fois sur 2024-2026 : le mélange ne prédit rien (nul). L'amplification que la formule exige est
       rejetée à sa propre taille sur BTC et ETH : moins de 5 % de ce qu'elle prédit
       ([résultat](../experiments/kappa_amplify_v1/FINDINGS.md)).
-    - Le GEX crypto est donc testé de trois façons (seul, avec le premium, comme multiplicateur) : nul partout. Une
-      variante lue après coup (sens inverse, portée par 2026 et un peu 2023) attend environ six mois de nouvelles
-      données.
+    - Correction (02-12, après la remarque du propriétaire) : ce sont trois versions grossières du GEX (horizon d'une
+      heure ou d'un jour, impact mesuré sur Binance seul, gamma au dernier IV, teneurs de marché lus comme dealers).
+      La méthode n'est pas fermée. Son dossier liste les versions précises jamais essayées : niveau de bascule du
+      gamma, horizon de 5 à 60 minutes, impact en racine carrée, S&P 500 où les options pèsent lourd
+      ([dossier](methods/gex.md)). Une variante lue après coup (sens inverse, portée par 2026 et un peu 2023)
+      attend environ six mois de nouvelles données.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
