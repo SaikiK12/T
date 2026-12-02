@@ -61,3 +61,6 @@ F059,forecast,R536-pass,2026-12-01,"R536 locked_carry_alts_v1 frozen verdict is 
 F060,resolve,R536-pass,2026-12-01,,,experiments/locked_carry_alts_v1/FINDINGS.md,1,"DATA_PASS: BNB, XRP and SOL USEFUL at h 3% (2x excess +5.32 / +3.78 / +2.00 %/yr)"
 F061,forecast,R537-notpriced,2026-12-01,"R537 xyz_div_premium_v1 frozen verdict is NOT_PRICED (median r <= 0.25)",0.29,experiments/xyz_div_premium_v1/PREREG.md,,"carry_tradfi base rate 2/7 times power about 0.95, plus 0.71 times about 0.02; own lean lower"
 F062,resolve,R537-notpriced,2026-12-01,,,experiments/xyz_div_premium_v1/FINDINGS.md,1,"NOT_PRICED: median r 0.127 (80% 0.035-0.291) over 13 events; placebo -0.089"
+F063,forecast,R538-T1-amplifies,2026-12-02,R538 kappa_amplify_v1 T1 verdict is AMPLIFIES,0.04,experiments/kappa_amplify_v1/PREREG.md,,"options base rate 0/14 (Laplace about 0.06), cut by the negative discovery slope"
+F064,forecast,R538-T1m-rejected,2026-12-02,R538 kappa_amplify_v1 T1m verdict is REJECTED (the model amplification below 0.3 of its own size in both coins),0.50,experiments/kappa_amplify_v1/PREREG.md,,size test; lifted by ETH discovery interval topping at +0.006 of the model slope; BTC power about 0.55
+F065,forecast,R538-mix,2026-12-02,R538 T2 or T3 verdict is not NULL in the model sign (AMPLIFIES or CONTINUES),0.05,experiments/kappa_amplify_v1/PREREG.md,,discovery |t| <= 0.71 for both

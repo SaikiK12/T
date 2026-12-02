@@ -159,7 +159,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (247)
+## Run: one lane's frozen measurement (248)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -271,6 +271,7 @@ line is the first line of the script's own docstring.
 - [`run_invcost.py`](run_invcost.py): invcost_v1 (R456): R454's and R455's inventory books re-priced at measured costs, as set out in experiments/invcost_v1/PREREG.md.
 - [`run_itsm.py`](run_itsm.py): itsm_v1 (R203): intraday time-series momentum, as set out in experiments/itsm_v1/PREREG.md.
 - [`run_jlphedge.py`](run_jlphedge.py): R449 jlphedge_v1: two perp-DEX liquidity-pool tokens held against perp shorts on Hyperliquid.
+- [`run_kappa_amplify.py`](run_kappa_amplify.py): kappa_amplify_v1 (R538): does dealer gamma, estimated from Deribit taker-signed option flow, change the price impact of order flow, and does it turn the option flow itself ("net premium" in delta ...
 - [`run_kraken_carry.py`](run_kraken_carry.py): R418: sole offline Kraken EEA funding/capital/cost screen, with public-source gaps explicit.
 - [`run_levcarry.py`](run_levcarry.py): levcarry_v1 (R280): leverage and liquidation on the forward carry books, as set out in experiments/levcarry_v1/PREREG.md.
 - [`run_level_probability.py`](run_level_probability.py): R330 two-stage, offline close-level probability and net-cost diagnostic.
@@ -478,7 +479,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (132)
+## Tools and everything else (133)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -521,6 +522,7 @@ line is the first line of the script's own docstring.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
+- [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
 - [`lane_scan.py`](lane_scan.py): Cross-lane scan: every committed lane summary table normalized into one table of cells, to choose what to refine.

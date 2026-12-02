@@ -175,3 +175,11 @@
 
 > Mais fait tout les trucs en parallèle
 
+## 2026-12-02 07:41 UTC
+
+> Non la fait pas tourner mais fait tourner en parallèle tous mais vient on se concentre sur un truc précis la tu zéro ton cerveau exemple on a d'accord que une solution en math donne principalement tout ? Le vamma le gex et autre sont des solutions mathématiques qui ont des preuves ?
+
+## 2026-12-02 07:46 UTC
+
+> Non mais justement je te demande pas de te baser sur ces math mais de créer les tiennes le Gex seul ne fonctionne pas mais avec le net premium et autres oui c'est pour ça que jvoulais vrm mélanger ces stratégies et ducoup le Gex a été créer alors toi devient un mathématicien phd et essaye de faire pareil
+

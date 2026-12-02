@@ -30,13 +30,13 @@
 | [Classements de cryptos et chasse aux signaux](#xsec) | 29 | 3 | 4 | 22 | 0 | 0 |
 | [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 16 | 0 | 0 | 14 | 0 | 2 |
+| [Options, volatilité et signaux de marché](#options) | 17 | 0 | 0 | 14 | 0 | 3 |
 | [Très court terme (secondes, minutes)](#micro) | 14 | 0 | 1 | 7 | 1 | 5 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 11 | 0 | 1 | 4 | 6 | 0 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **316** | **13** | **47** | **126** | **71** | **59** |
+| **Total** | **317** | **13** | **47** | **126** | **71** | **60** |
 
 <a id="carry"></a>
 
@@ -352,6 +352,7 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R411 | [`dvolvrp_v1`](../../experiments/dvolvrp_v1) | M477 item 41: Deribit DVOL at day start vs realized volatility of the next 30 days (Binance perp hourly), BTC… | mesure faite |
 | R410 | [`vrpexec_v1`](../../experiments/vrpexec_v1) | M477 cost levers on R409 weekly short straddle: maker sale at the ask (trade-through replay on raw Deribit le… | nul |
 | R416 | [`gexfilter_v1`](../../experiments/gexfilter_v1) | M486: S&P 500 dealer gamma (SqueezeMetrics' free daily GEX, rank over 252 days) as a predictor of BTC/ETH log… | nul |
+| R538 | [`kappa_amplify_v1`](../../experiments/kappa_amplify_v1) | Owner's GEX x net-premium mix as the lab's own quantity: feedback number kappa = 100*lambda*(-GEX per 1%) fro… | enregistré |
 
 <a id="micro"></a>
 
