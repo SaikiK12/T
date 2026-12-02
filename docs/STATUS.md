@@ -50,6 +50,16 @@
       gamma, horizon de 5 à 60 minutes, impact en racine carrée, S&P 500 où les options pèsent lourd
       ([dossier](methods/gex.md)). Une variante lue après coup (sens inverse, portée par 2026 et un peu 2023)
       attend environ six mois de nouvelles données.
+  - **Remarque du propriétaire (02-12) : « trop sûr, pas assez ambitieux, pas assez précis ».**
+    - Chaque méthode a désormais un dossier (`methods/`). Il contient la source d'origine lue en entier, les
+      meilleurs articles, les tests du labo avec leurs choix, et l'échelle des versions, de la plus grossière à la
+      plus précise ([dossier GEX](methods/gex.md), 14 barreaux).
+    - Premier barreau précis grimpé (R539) : le GEX d'origine (SqueezeMetrics) sur son marché (S&P 500), avec la
+      méthode du meilleur article (Baltussen, JFE 2021).
+      - Sur 2011-2020, l'effet publié apparaît, mais seulement sur 25 jours du krach (février-avril 2020).
+      - Hors de ces jours, et après publication (dont les 97 jours de GEX négatif de 2022), aucune prolongation
+        significative ([résultat](../experiments/gex_close_v1/FINDINGS.md)).
+      - Hypothèse à tester, pas un acquis : le GEX ne compterait que dans les krachs. Un seul épisode ne le prouve pas.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai

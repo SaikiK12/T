@@ -33,7 +33,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 | Tóth et al. 2011; Bouchaud-Farmer-Lillo 2008; Patzelt-Bouchaud 2018 | Impact is a square root, I = Yσ√(Q/V), not linear. It is transient: the kernel decays as l^(−β), β ≈ 0.25. The slope of a regression on aggregated flow falls with the bin size (∝ N^(−0.25)), so an hourly λ is the smallest one could measure | `room_20261202/reader_impact_law.md` |
 | Donier-Bonart 2015, on Bitcoin | δ ≈ 0.5 ✓ and Y ≈ 0.9 ✓ ("Y-ratio … of Y ≈ 0.9"). About a third of peak impact decays afterwards | same report; `arXiv:1412.4503` p.8 |
 | Alexander, Deng, Feng, Wan (arXiv 2109.02776, Deribit 2019-2021) | Signed, delta-weighted option imbalance has "no predictive power for returns over the next interval" ✓ (1 h, 1 d, 5 d). It does predict implied and realized volatility at 1 h and 1 d (Table 5). Takers sell out-of-the-money options and buy at-the-money ones | `room_20261202/reader_crypto_optflow.md` |
-| Alexander-Imeraj (Quant. Finance 2023) | Deribit's option market makers say they "only use the Deribit futures platform" ✓ for delta hedging (private correspondence) | same report |
+| Alexander-Imeraj (Quant. Finance 2023) | Deribit's option market makers say they "only use the Deribit futures platform" for delta hedging. The quote is in the paper (room reader); its source is private correspondence that no one can check | same report |
 | Glassnode, "Gamma exposure" (vendor) | Assumes the maker is the dealer, as a stated modelling choice. Says the equity convention (OI with fixed signs) fails in crypto | same report |
 
 ## 3. The field's precise variants
@@ -59,6 +59,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 | R416 | SqueezeMetrics GEX (S&P 500) applied to crypto | BTC/ETH RV, next US session | Binance | NULL |
 | R528 | No gamma: unconditional closing momentum | ES 15:00-16:00 | CME | NULL (B +0.78 bp, t 0.76) |
 | R538 | Linear hourly κ, Binance λ, mix with D | hourly impact, next hour | Binance perp | T1-T3 NULL; T1m REJECTED at its own linear size |
+| R539 | SqueezeMetrics' GEX < 0 the day before, Baltussen's conditioning | ES 15:00-16:00 on the move to 15:00 | CME | T1 NULL, T2 FAIL, T1m UNDECIDED; replication flag met through 25 crash days of 2020 only |
 
 ## 5. The ladder
 | Rung | What it fixes | Data | Status |
@@ -66,7 +67,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 | a | GEX total, daily | held | climbed (R292) |
 | b | Signed flow alone, returns | held | climbed (R295). The literature agrees: no return effect |
 | c | Linear hourly multiplier | held | climbed (R538) |
-| **d** | **The original quantity on its own market, conditioning as in Baltussen: ES last hour on the day's move, split by the previous day's SqueezeMetrics GEX < 0. M451, "blocked for data", but SqueezeMetrics GEX has been held since 2026-11-06** | **held (`data/squeezemetrics`, `data/databento/es_1h`)** | **next (R539)** |
+| d | The original quantity on its own market, conditioning as in Baltussen: ES last hour on the day's move, split by the previous day's SqueezeMetrics GEX < 0 (M451; "blocked for data" until the lab held SqueezeMetrics' GEX) | held (`data/squeezemetrics`, `data/databento/es_1h`) | **climbed (R539):** replication flag met through 25 crash days of Feb-Apr 2020 only (without them slope 1.25, t 0.35); post-publication no significant continuation (+2.9, t 0.6), 2022's 97 scored negative days a null (−2.3, t −0.6). Next on this rung: the true last half hour (minute bars, $9.7-21, the owner's call) |
 | e | Barbon-Buraschi on crypto: 5-60 minute autocorrelation by dealer gamma, normalized by the hour where the hedge trades | Binance 5-minute klines, public (about 45 MB) | open |
 | f | Square-root impact instead of linear: the feedback at the real hedge size | held plus 5-minute bars | open |
 | g | The hedging venue: Deribit futures and perp prices and flow | Deribit public trades for BTC/ETH futures (not held) | open |
@@ -84,11 +85,19 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 - No original paper multiplies GEX with flow. The owner's mix is the traders' version, closest to Baltussen's
   conditioning.
 - Signed option flow predicts volatility, not returns (Alexander et al.; R295 and R538 agree).
-- Deribit's makers hedge on Deribit futures, so every lab test so far read the wrong venue for the hedge.
-- Impact follows a square root and is transient. A linear hourly λ misstates the feedback: by about ×2 too large at
-  large hedges, and too small at short re-hedge intervals.
+- Deribit's makers say they hedge on Deribit futures (one private remark, quoted by Alexander-Imeraj). If so, the
+  crypto tests (R292, R295, R296, R416, R538) read Binance, which is not the venue where the hedge trades. The
+  remark says nothing about CME (R528, R539).
+- Impact follows a square root and is transient. A linear hourly λ misstates the feedback: too large at large
+  hedges (the law is concave), and too small at short re-hedge intervals (the slope falls as N^(−0.25) with the
+  bin, Patzelt-Bouchaud p.5). The size of the error has not been measured here.
 - R292's "0.13% of volume" used the daily volume. Measured against the hour in which a hedge must trade, the same
   hedge is about 3-6% (the auditor's inference from R292's own numbers), above the 0.5% stop.
 - Negative-GEX days on the S&P 500 were 41% of 2022 and 0.4% of 2024 (`data/squeezemetrics`, computed 2026-12-02).
   The conditioning has supply only in some years.
-- M308 specified a 1-4 h autocorrelation. R292 tested only the day-level one, yet the row reads TESTED.
+- M308 specified a 1-4 h autocorrelation. R292 tested only the day-level one, yet the row reads TESTED
+  (`room_20261202/audit_gex_choices.md:74-76`).
+- R539: on the S&P 500, the GEX split of the close appears in 25 crash days of Feb-Apr 2020 (slope 25, t 3.2) and
+  not on the other scored negative days (2011-2019: 140 days, slope 1.25; 2022: 97 days, slope −2.3).
+- A hypothesis to test, not a retained fact: GEX matters only in crashes, where 1/(1 − κ) can be large. One episode
+  cannot test it; rung e on crypto has many more large-move days.

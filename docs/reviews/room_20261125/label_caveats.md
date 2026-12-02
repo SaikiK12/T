@@ -22,6 +22,7 @@ it is listed here.
 | R536 locked_carry_alts_v1 | REGISTERED / PENDING | **done: DATA_PASS** (BNB, XRP, SOL USEFUL at h 3%), run once 2026-12-01; stopped on a history coin, post run per DEVIATIONS | `experiments/locked_carry_alts_v1/FINDINGS.md:1-12` |
 | R537 xyz_div_premium_v1 | REGISTERED / PENDING | **done: NOT_PRICED** (median r 0.13 over 13 events), run once 2026-12-01; no P&L computed | `experiments/xyz_div_premium_v1/FINDINGS.md:1-10` |
 | R538 kappa_amplify_v1 | REGISTERED / PENDING | **done: T1/T2/T3 NULL, T1m REJECTED**, run once 2026-12-02; no P&L computed; by-year table recomputed after a reporting bug (`by_year_fix.py`) | `experiments/kappa_amplify_v1/FINDINGS.md:1-20` |
+| R539 gex_close_v1 | REGISTERED / PENDING | **done: T1 NULL, T2 FAIL, T1m UNDECIDED; replication flag met through 25 crash days of 2020 only**, run once 2026-12-02; post-run slices disclosed (`post_run_slices.py`) | `experiments/gex_close_v1/FINDINGS.md:1-20` |
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.

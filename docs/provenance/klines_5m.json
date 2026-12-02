@@ -1,0 +1,30 @@
+{
+"folder": "data/klines_5m",
+"source": "https://data.binance.vision USD-M 5m klines, monthly zips 2023-01..2026-09 (public, zip CRC checked)",
+"script": ".venv/bin/python scripts/build_klines_window.py 5m 2023-01 2026-09 BTCUSDT ETHUSDT",
+"recorded_utc": "2026-12-02T17:52:44Z",
+"excluded": [],
+"files": 2,
+"bytes": 45620641,
+"combined_sha256": "404eff1fb3707aa01ab557d90fd3d3035dd84aa04e593516a4ace9e1d853be43",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 45620641
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "BTCUSDT.parquet",
+"bytes": 22900537,
+"sha256": "3ad036fc3e455776387203589b6ac2f054a878cf8119fa7111fe558352e84d94"
+},
+{
+"path": "ETHUSDT.parquet",
+"bytes": 22720104,
+"sha256": "38853046dbbccfe01f3da0dd5140ebafc097002355c78b138392d05d18b1b5fb"
+}
+]
+}

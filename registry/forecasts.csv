@@ -71,3 +71,7 @@ F069,forecast,R539-T1,2026-12-02,R539 gex_close_v1 T1 verdict is CONFIRMED,0.10,
 F070,forecast,R539-repl,2026-12-02,R539 replication window reproduces Baltussen (neg-day slope t >= 2 and above other days),0.55,experiments/gex_close_v1/PREREG.md,,inside their sample; diluted by the last hour
 F071,forecast,R539-T2,2026-12-02,R539 T2 money rule PASS,0.03,experiments/gex_close_v1/PREREG.md,,power about 0.1 at full size
 F072,forecast,R539-T1m,2026-12-02,R539 T1m verdict is DECAYED,0.30,experiments/gex_close_v1/PREREG.md,,post-publication decay common; n 167
+F073,resolve,R539-T1,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,T1 NULL: post neg-day slope +2.93 (t +0.61)
+F074,resolve,R539-repl,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,1,reproduced by the flag (t 2.50) but carried by 2020: without it slope +1.25 (t 0.35)
+F075,resolve,R539-T2,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,FAIL: -2.31 bp at 1 bp (t -0.50)
+F076,resolve,R539-T1m,2026-12-02,,,experiments/gex_close_v1/FINDINGS.md,0,"UNDECIDED: corr +0.069 [-0.088, +0.222] against 0.5 x 0.320"
