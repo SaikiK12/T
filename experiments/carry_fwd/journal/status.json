@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-02T06:00:00+00:00",
+ "last_scored_hour": "2026-12-02T07:00:00+00:00",
  "days_ticketed": 62,
  "BIN": {
   "coverage": {
@@ -7,11 +7,16 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.016052748327614563,
+  "market_mean_apr_now": -0.010061760049975969,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
     "apr": 2.0235636492786098,
+    "spot": false
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.34645799609885825,
     "spot": false
    },
    {
@@ -27,11 +32,6 @@
    {
     "symbol": "SOXLUSDT",
     "apr": 0.21449711349608455,
-    "spot": false
-   },
-   {
-    "symbol": "KORUUSDT",
-    "apr": 0.1993690881075357,
     "spot": false
    }
   ],
@@ -81,11 +81,16 @@
     "apr": 0.21899999756593996
    }
   ],
-  "market_mean_apr_now": -0.04072936917089191,
+  "market_mean_apr_now": -0.02642484538760361,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
     "apr": 2.0252632864200377,
+    "spot": true
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.3469933317380007,
     "spot": true
    },
    {
@@ -101,11 +106,6 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.08017833154023417,
-    "spot": true
-   },
-   {
-    "symbol": "ENAUSDT",
-    "apr": 0.08005666490153848,
     "spot": true
    }
   ],
