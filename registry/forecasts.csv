@@ -67,3 +67,7 @@ F065,forecast,R538-mix,2026-12-02,R538 T2 or T3 verdict is not NULL in the model
 F066,resolve,R538-T1-amplifies,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,0,T1 NULL: pooled -75.3 (t -1.56)
 F067,resolve,R538-T1m-rejected,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,1,"REJECTED: BTC ratio -0.057 [-0.159, +0.044], ETH -0.170 [-0.358, +0.019]"
 F068,resolve,R538-mix,2026-12-02,,,experiments/kappa_amplify_v1/FINDINGS.md,0,"T2 NULL (t -0.01), T3 NULL (t +0.05)"
+F069,forecast,R539-T1,2026-12-02,R539 gex_close_v1 T1 verdict is CONFIRMED,0.10,experiments/gex_close_v1/PREREG.md,,"options base 0/14 (about 0.06), lifted by Baltussen Table 7 on the same GEX source; power about 0.25"
+F070,forecast,R539-repl,2026-12-02,R539 replication window reproduces Baltussen (neg-day slope t >= 2 and above other days),0.55,experiments/gex_close_v1/PREREG.md,,inside their sample; diluted by the last hour
+F071,forecast,R539-T2,2026-12-02,R539 T2 money rule PASS,0.03,experiments/gex_close_v1/PREREG.md,,power about 0.1 at full size
+F072,forecast,R539-T1m,2026-12-02,R539 T1m verdict is DECAYED,0.30,experiments/gex_close_v1/PREREG.md,,post-publication decay common; n 167
