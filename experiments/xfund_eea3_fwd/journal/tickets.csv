@@ -90,3 +90,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-26T01:19:06Z,2026-11-26,A,enter,SYRUP,kraken,hyperliquid,0.816219,false,ontime,0.06705,0.066602,0.067595,0.067538
 2026-11-29T01:18:13Z,2026-11-29,A,exit,WLFI,kraken,aster,0.462137,false,ontime,0.01693,0.01691,0.016445,0.01646
 2026-11-29T01:18:13Z,2026-11-29,A,enter,ENS,kraken,aster,0.723524,false,ontime,3.353,3.348,3.3305,3.329
+2026-12-02T01:19:08Z,2026-12-02,A,exit,JASMY,kraken,aster,0.634022,false,ontime,0.003064,0.00306,0.0030465,0.0030425
+2026-12-02T01:19:08Z,2026-12-02,A,enter,RIVER,kraken,aster,1.166200,false,ontime,0.783,0.784,0.7795,0.77955

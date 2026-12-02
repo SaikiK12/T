@@ -1,10 +1,10 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-01T01:21:03.434029+00:00",
+ "updated": "2026-12-02T01:21:16.500853+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.026,
+  "deribit": 1.013,
   "hyperliquid": 0.978
  },
  "data": {
@@ -19,8 +19,8 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "ZRO",
-    "kBONK"
+    "FARTCOIN",
+    "GRASS"
    ]
   }
  },
@@ -152,16 +152,16 @@
     "spread_in": 0.221
    }
   ],
-  "scored_days": 9,
+  "scored_days": 10,
   "late_days": 2,
-  "total": -0.0009940334000000004,
-  "total_2x": -0.0021140334,
-  "total_3x": -0.0032340334,
-  "total_close": 0.0004156326000000002,
-  "nw_t": -0.9756354144072927,
+  "total": -4.400200000000392e-06,
+  "total_2x": -0.0012644002000000002,
+  "total_3x": -0.0025244002,
+  "total_close": 0.0008186634000000002,
+  "nw_t": -0.0028075625727258966,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-01"
+ "last_day": "2026-12-02"
 }
