@@ -21,3 +21,4 @@ its dossier shows the field's best version tested, or says why it cannot be.
 | Method | Dossier | Rungs climbed / known | Next rung |
 |---|---|---|---|
 | Dealer gamma (GEX) and signed option flow | [gex.md](gex.md) | 5 of 14 (a-e), f in part | h: signed flow to implied and realized volatility (Alexander et al.'s target), mixed with gamma; g: the hedging venue (Deribit futures, not held) |
+| Funding carry on perpetual futures (and dated futures, settlement hops) | [carry.md](carry.md) | 6 of 14 (a-f); g in discovery | g: HMRW's exact convergence rule on 2024-26 at maker cost; i: re-select the rule out of sample; j: the interest-term fair value |

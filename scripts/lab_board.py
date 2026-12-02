@@ -5,7 +5,8 @@ recorders and registry to drift. This prints, in seconds:
 1. repo health: modified, untracked and root-level files; tracked logs; tracked files over 1 MB; loose git objects;
 2. registry truth: rows still RUNNING/REGISTERED/ARMED/PLANNED whose folder has a FINDINGS.md and that
    `docs/reviews/room_20261125/label_caveats.md` does not already close; rows pointing at missing folders;
-3. data freshness: the latest date in each `docs/provenance/*.json` and `data/*/manifest.json`, oldest first;
+3. data freshness: the latest date in each `docs/provenance/*.json` and `data/*/manifest.json`, oldest first, and the
+   provenance records whose folder is absent in this checkout;
 4. recorders: the newest file under each `data/recorders/*`, and each `origin/claude/*-data` branch's last commit;
 5. forecasts still open in `registry/forecasts.csv`;
 6. the refresh queue, `registry/refresh_queue.csv` rows not done.
@@ -119,6 +120,16 @@ def main():
         found.append((d or "unknown", str(p.relative_to(ROOT))))
     for d, p in sorted(found)[:25]:
         print(f"- {d}  {p}")
+    absent = []
+    for p in sorted((ROOT / "docs" / "provenance").glob("*.json")):
+        try:
+            folder = json.loads(p.read_text()).get("folder", "")
+        except (json.JSONDecodeError, OSError, AttributeError):
+            continue
+        if folder and not (ROOT / folder).exists():
+            absent.append(folder)
+    print(f"- provenance records whose folder is absent in this checkout (data a method may think is held): "
+          f"{len(absent)}: {' '.join(absent)}")
     print()
 
     print("## 4. Recorders and data branches")

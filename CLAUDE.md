@@ -155,6 +155,9 @@ not to add process.
       pilot.
     - **No method is "closed" in a message to the owner** until its dossier shows the field's best version tested, or
       says why it cannot be.
+    - **"Blocked for data" is a claim dated when it was written.** Before citing a BLOCKED row, check its data in
+      `data/` today; the lab board lists the provenance records whose folder is absent (L082: M451 and M047 were
+      blocked for data the lab already held).
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

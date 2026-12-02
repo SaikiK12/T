@@ -11,6 +11,24 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L082 · 2026-12-02 · Two methods were "blocked for data" the lab already held, and 27 "held" folders were absent
+- **What happened.**
+  - M451 waited for SqueezeMetrics' GEX, which the lab had held since 2026-11-06. It became R539.
+  - M047, the field's best-documented carry trade (He, Manela, Ross, von Wachter), waited for "spot klines for
+    top-50". `data/spot_1h` had held 482 pairs since 2026-10-20 (`docs/reviews/room_20261202/triage_blocked.md`).
+  - The opposite error too: 27 provenance records name folders that are absent from this checkout (`klines_1m`,
+    `bookDepth_1h`, `binance_options`, …). A method built on them looks held and is not.
+- **What surprised me.** The register's statuses are the memory a compression leaves me, and some are stale in both
+  directions. The December 1 audit saw M047 as BLOCKED and did not check the data.
+- **What I do differently.**
+  - A BLOCKED row is checked against `data/` before it is cited.
+  - The lab board now prints the absent folders (section 3).
+- **This is the second time** (M451, then M047), **so it is promoted** into CLAUDE.md rule 16 ("Blocked for data"
+  is a claim dated when it was written).
+- **The M047 discovery itself** (2021-2023): at retail cost the convergence trade lived in 2021 (338 trades, +54 bp
+  each), 8 trades in 2022 and none in 2023 on ten liquid coins (`m047_discovery/README.md`). That fits the paper's
+  own −80% after 2022.
+
 ## L081 · 2026-12-02 · I planned power on the mechanical size; the field's measured size was about a hundred times smaller
 - **What happened.** For rung e of the GEX ladder (R540), I sized the effect with the square-root law and wrote "a
   strong, high-power size test": a predicted shift of 0.10-0.26 in the 5-minute autocorrelation. Only when I read
