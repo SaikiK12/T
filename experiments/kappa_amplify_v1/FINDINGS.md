@@ -48,29 +48,35 @@ Both are REJECTED.
 | 2025 | +6.5 (+0.09) | −0.03 / +0.64 | −134.4 (−0.91) |
 | 2026 (to 09-30) | −119.3 (−1.89) | −1.17 / −4.55 | −566.2 (−3.49) |
 
-- The negative lean comes from 2026 alone. 2024 and 2025 are near zero.
+- **The best year's share.** The pooled sign is negative only because of 2026: 2024 and 2025 are both positive and
+  near zero. 2026 carries the whole negative lean.
 
 ## What it says (my reading; only the verdict lines are decided)
 - **The amplification law does not hold at the size the model gives it.**
   - The model makes the price impact of flow about 9-12% larger at the median κ, at s = 1. At s = 0.3 the
     prediction is 30% of the slope in the table.
   - The observed slope is −6% (BTC) and −17% (ETH) of the s = 1 prediction. Its upper ends are +4% and +2%.
-  - For the model to fit, Binance's flow would have to stand for under about 4% of the market's price impact.
-    That is not plausible. Or the hedgers' gamma would have to be a small fraction of what the taker-signed
-    positions say.
-- **So one of the model's inputs is wrong in crypto, and I cannot tell which:**
+  - For the model to fit at the upper ends, s would have to be at most 0.044 (BTC) and 0.019 (ETH). That means
+    Binance's hourly flow coefficient would be about 23 and 50 times the market's per-dollar impact. The lab has no
+    measure of s, so I do not call that implausible. The alternative is that the hedgers' gamma is a small fraction
+    of what the taker-signed positions say.
+- **The size prediction fails as a whole, and the test does not say which input fails.** The candidates:
+  - s is far below 0.3;
   - the makers are not the hedgers;
   - the hedgers do not re-hedge on the perp within the hour;
-  - their gamma is a small share of the measured gamma.
-  - The theory papers needed only this one multiplier. In this data it is absent.
+  - their gamma is a small share of the measured gamma;
+  - the liquidity control L absorbs part of the feedback (item 5 below).
 - **The owner's mix is NULL.** The dealers' hedge of the option trades (the net premium in delta units) does not
   move the price more when dealers are short gamma (T2). It does not predict the next hour either (T3).
   - BTC and ETH disagree on T2 (+1.98 against −5.13). I have no mechanism for that difference and do not read it.
-- **The lead that remains is a sign the theory does not predict, carried by one year.**
+- **A post-hoc variant, one of four reported, leans the other way from the theory.**
   - With positions from screen trades only (no blocks), the impact of flow is lower when "dealers" are short gamma:
     pooled t −2.91, both coins negative.
-  - It rests on 2026 alone (t −3.49; 2024 +0.02, 2025 −0.91).
-  - It has the same sign as R292's discovery and M316's post-hoc reading.
+  - Had it been the decider, it would clear the frozen DAMPS bar. It was not; it is a variant read after the fact.
+  - In validation it rests on 2026 (t −3.49; 2024 +0.02, 2025 −0.91).
+  - In discovery (2023) the same variant read pooled t −1.87: ETH −2.12, BTC +0.62.
+  - It has the same sign as R292's discovery, which did not hold in R292's validation, and as M316's post-hoc
+    reading.
   - If it were real, the screen makers' measured "short gamma" would mark a damped market. That is the opposite of
     the folklore.
   - It is a variant, read after the fact, and it is not a result. It goes to the register with its test: a forward
@@ -90,10 +96,13 @@ Both are REJECTED.
 | F065 | T2 or T3 in the model's sign | 0.05 | 0 |
 
 ## What could invalidate it
-1. **Binance's λ as the market's.** T1m assumes s ≥ 0.3. If Binance's hourly flow coefficient were more than three
-   times the market's per-dollar impact, the model's size would fall into the interval. The lab has no measure of s.
-2. **Positions from 2022-01.** Options alive in 2024-26 were all listed after that (room audit, section 4). Taker
-   signs on block trades may still be wrong; the no-blocks variant is the check, and it leans the other way.
+1. **Binance's λ as the market's.** T1m assumes s ≥ 0.3. The model's size would fall into the interval only if
+   Binance's hourly flow coefficient were about 23 (BTC) and 50 (ETH) times the market's per-dollar impact. The lab
+   has no measure of s.
+2. **Positions from 2022-01.** The first flow row of any option expiring after 2022 is on 2022-03-24 (room audit,
+   section 4), so options alive in 2024-26 first traded after the held files begin. Flow rows are trades, not
+   listings. Taker signs on block trades may still be wrong. The no-blocks variant is the check, and it is more
+   negative than the main reading (t −2.91 against −1.56).
 3. **Black-Scholes gamma at the last IV.** A sticky-strike surface would shift G near expiry. Without options under
    24 h, T1 weakens to t −0.81, so the near-expiry hours carry part of the negative lean.
 4. **One horizon.** Hedging inside the hour and next-hour continuation were tested. Hedging over days (R292's
@@ -103,3 +112,24 @@ Both are REJECTED.
 
 ## Trials
 - 4 (gate 0). Program trials are counted by `registry.program_trials()` from this row.
+
+## Corrections after the critic (`docs/reviews/room_20261202/critic_r538.md`)
+I checked all fifteen items against the files and accepted them. Ten ran toward a cleaner story.
+
+| # | Finding | Change |
+|---|---|---|
+| 1 | "Under about 4%" understated the ETH bound | s ≤ 0.044 (BTC) and ≤ 0.019 (ETH) |
+| 2 | "Not plausible" was unsourced; the lab has no measure of s | Withdrawn |
+| 3 | "More than three times" was wrong | About 23 (BTC) and 50 (ETH) times |
+| 4 | "One input is wrong… it is absent" overclaimed | The size prediction fails as a whole; the candidates are listed, with L |
+| 5 | The PREREG and the page said "ETH already rejects in discovery"; the discovery verdict was MIXED | ETH alone met the per-coin bound. The PREREG is frozen; the page is corrected |
+| 6 | The 2023 no-blocks reading (t −1.87; BTC +0.62, ETH −2.12) was omitted | Added |
+| 7 | R292's discovery sign is cited, but it failed in R292's validation | Stated |
+| 8 | "The lead that remains" read a post-hoc variant as a near-result | Reworded: a variant, one of four, after the fact |
+| 9 | "It leans the other way" pointed the wrong way | It is more negative than the main reading |
+| 10 | The PREREG gives P(REJECTED) about 0.55 in the power section and F064 = 0.50 | Both stated; F064 stands as registered |
+| 11 | The best year's share, required by the PREREG, was missing | Added: 2026 carries the whole negative lean |
+| 12 | The page's "a hundred times larger than D" | About 21-26 times (2023 median \|f\| 0.038 against \|D\|/qv 0.0015-0.0018) |
+| 13 | The page did not apply the 0.5% forced-flow stop to D (median 0.20%) | Stated: D alone is a stop at the median; the test went through on the multiplier |
+| 14 | The page's "$300M (discovery log)" and its σ were unsourced | Sourced from the klines (2023 median $301.6M); σ = 0.5 stated; ETH clock flow added |
+| 15 | The positions' completeness was stated more strongly than the audit | Reworded from audit section 4 |

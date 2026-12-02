@@ -46,8 +46,9 @@ price this gives E[dΔ] = −σ² S Γ dt.
   per year. G is the dealers' net gamma.
 - Monte Carlo checks it to a ratio of 0.996-1.002 on four strikes and expiries
   (`experiments/kappa_amplify_v1/discovery/pde_check.py`, log line 1-5).
-- In BTC in 2023 that flow is a median of −$0.03M per hour, against about $300M of hourly Binance volume
-  (discovery log). The clock term (charm plus speed) is closed at Fermi, consistent with R296.
+- At σ = 0.5, the median of that flow over 2023 is −$0.03M per hour in BTC and −$0.02M in ETH (discovery log). The
+  median hourly Binance quote volume over 2023 is $301.6M (BTC) and $151.7M (ETH), from `data/klines_1h`. The clock
+  term (charm plus speed) is about 0.01% of an hour's volume, so it is closed at Fermi, consistent with R296.
 
 **Result 2, the multiplier.** Let λ be the price impact of flow, F the outside flow, and D = S Σ Δ dq the hedge of
 new trades. Market clearing with dP/P = λ(F + D − G S² dP/P) gives
@@ -58,8 +59,9 @@ new trades. Market clearing with dP/P = λ(F + D − G S² dP/P) gives
 - **D carries the direction.** Its sign is known by construction, because every Deribit trade is signed.
 - **The mix is a product.** The quantity the model asks for is the impulse λD/(1 − κ), not a sum such as
   "GEX + premium". That is why each test alone (R292 and R295) could miss it.
-- **The same multiplier applies to all flow,** including the perp's own taker flow, which is a hundred times larger
-  than D. So the multiplier is easiest to see in the impact of perp flow.
+- **The same multiplier applies to all flow,** including the perp's own taker flow. In 2023 that flow was about
+  21-26 times D: the median |f| is 0.038 of an hour's volume, and the median |D| is 0.0015-0.0018. So the multiplier
+  is easiest to see in the impact of perp flow.
 
 **The predictions** (to first order, r = β f (1 + κ)):
 - **P1, the amplification law:** the slope of r on flow rises with κ. The model's own size is
@@ -85,8 +87,9 @@ new trades. Market clearing with dP/P = λ(F + D − G S² dP/P) gives
 - **κ is an upper bound.** λ uses Binance's flow alone, so the true κ is s times this.
 - **So P1 on perp flow is the cheapest decisive observation.** That flow has the power, and the model fixes the
   size in advance.
-- **D is near the forced-flow line.** At the median it is below 0.5% of hourly volume; at the 90th percentile it is
-  above.
+- **D alone is below the forced-flow stop.** At the median it is 0.20-0.24% of hourly volume, under the 0.5% line
+  of CLAUDE.md step 4; at the 90th percentile it is above. The test goes on because of the multiplier: at s = 1 it
+  would move every flow by 9-12% at the median.
 
 ## 5. Discovery (2023, read before the freeze; the same log)
 - **Contemporaneous, r on λD alone:** slope +7.1 (BTC, t 7.7) and +4.1 (ETH, t 9.6). That is 4-7 times the model's
@@ -99,7 +102,8 @@ new trades. Market clearing with dP/P = λ(F + D − G S² dP/P) gives
     (t −1.61).
   - The model at s = 1 asks for +956 (BTC) and +1,464 (ETH).
   - Observed over predicted: BTC −0.01 [−0.43, +0.41]; ETH −0.07 [−0.15, +0.01].
-  - ETH rejects the model at its own size even at s = 0.3. BTC is too noisy to reject.
+  - ETH alone meets the per-coin rejection bound (its upper end is below 0.3 of the model). BTC is too noisy.
+    The discovery verdict under the two-coin rule is MIXED.
 - **P3, the owner's mix:** NULL in both forms (t −0.71 contemporaneous; t −0.24 next hour).
 - **Specifications tried in discovery: about 20** (each coin counted once; every one is in the log). Their t on the
   interaction ranged from −4.5 to +2.3, and the sign changed with the scaling (λ-based against λ-free). That is why the frozen rule uses the
@@ -124,3 +128,9 @@ new trades. Market clearing with dP/P = λ(F + D − G S² dP/P) gives
 3. **Black-Scholes gamma** is taken at the last traded IV. A sticky-strike surface would change G near expiry; the
    variant without options under 24 h is reported.
 4. **The identity in Result 1** assumes a constant σ and a driftless price. With a skew, vanna adds a term.
+
+## Corrections after the critic (2026-12-02; `docs/reviews/room_20261202/critic_r538.md`, items 5, 12, 13, 14)
+- "ETH rejects … even at s = 0.3" is now the per-coin bound; the discovery verdict was MIXED.
+- "A hundred times" was about 21-26 times.
+- The 0.5% forced-flow stop is applied to D.
+- The volume and σ behind the clock flow are sourced.

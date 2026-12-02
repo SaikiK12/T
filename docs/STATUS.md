@@ -45,7 +45,8 @@
       rejetée à sa propre taille sur BTC et ETH : moins de 5 % de ce qu'elle prédit
       ([résultat](../experiments/kappa_amplify_v1/FINDINGS.md)).
     - Le GEX crypto est donc testé de trois façons (seul, avec le premium, comme multiplicateur) : nul partout. Une
-      piste à rebours (sur 2026 seulement) attend environ six mois de nouvelles données.
+      variante lue après coup (sens inverse, portée par 2026 et un peu 2023) attend environ six mois de nouvelles
+      données.
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
