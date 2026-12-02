@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-02T07:00:00+00:00",
+ "last_scored_hour": "2026-12-02T08:00:00+00:00",
  "days_ticketed": 62,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.010061760049975969,
+  "market_mean_apr_now": -0.0035006417740258188,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 2.0235636492786098,
+    "apr": 2.015915682713967,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.34645799609885825,
-    "spot": false
-   },
-   {
-    "symbol": "SNXXUSDT",
-    "apr": 0.2607961425322477,
+    "apr": 0.3284403795381271,
     "spot": false
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.21730396557056036,
+    "apr": 0.22603963280441047,
     "spot": false
    },
    {
     "symbol": "SOXLUSDT",
-    "apr": 0.21449711349608455,
+    "apr": 0.20745748002809705,
+    "spot": false
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "apr": 0.20704503538581776,
     "spot": false
    }
   ],
@@ -74,28 +74,32 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 2.0252632864200377
+    "apr": 2.017719953188741
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.21899999756593996
+    "apr": 0.22836833185768532
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.3291083314373585
    }
   ],
-  "market_mean_apr_now": -0.02642484538760361,
+  "market_mean_apr_now": -0.00532436848832925,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 2.0252632864200377,
+    "apr": 2.017719953188741,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.3469933317380007,
+    "apr": 0.3291083314373585,
     "spot": true
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.21899999756593996,
+    "apr": 0.22836833185768532,
     "spot": true
    },
    {
@@ -104,8 +108,8 @@
     "spot": true
    },
    {
-    "symbol": "HYPEUSDT",
-    "apr": 0.08017833154023417,
+    "symbol": "ENAUSDT",
+    "apr": 0.09064166494397341,
     "spot": true
    }
   ],
