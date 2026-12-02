@@ -79,3 +79,7 @@ F077,forecast,R540-T1,2026-12-02,R540 gex_autocorr_v1 T1 verdict is CONFIRMED,0.
 F078,forecast,R540-T1x,2026-12-02,R540 gex_autocorr_v1 T1x verdict is CONFIRMED,0.26,experiments/gex_autocorr_v1/PREREG.md,,"pi 0.3 x power 0.84; variant added after discovery (t 3.26), bar 2.24"
 F079,forecast,R540-T1m,2026-12-02,R540 gex_autocorr_v1 T1m verdict is REJECTED,0.95,experiments/gex_autocorr_v1/PREREG.md,,discovery interval upper end 0.08 against 0.3
 F080,forecast,R540-rev,2026-12-02,R540 gex_autocorr_v1 T1 or T1x is REVERSED,0.03,experiments/gex_autocorr_v1/PREREG.md,,R292 and R538 post hoc leaned that way; discovery did not
+F081,resolve,R540-T1,2026-12-02,,,experiments/gex_autocorr_v1/FINDINGS.md,0,T1 NULL: pooled +0.0018 (t +0.17)
+F082,resolve,R540-T1x,2026-12-02,,,experiments/gex_autocorr_v1/FINDINGS.md,0,T1x NULL: pooled +0.0062 (t +0.40)
+F083,resolve,R540-T1m,2026-12-02,,,experiments/gex_autocorr_v1/FINDINGS.md,1,"REJECTED: interval [-0.019, +0.023] below 0.3"
+F084,resolve,R540-rev,2026-12-02,,,experiments/gex_autocorr_v1/FINDINGS.md,0,neither reversed

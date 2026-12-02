@@ -60,6 +60,14 @@
       - Hors de ces jours, et après publication (dont les 97 jours de GEX négatif de 2022), aucune prolongation
         significative ([résultat](../experiments/gex_close_v1/FINDINGS.md)).
       - Hypothèse à tester, pas un acquis : le GEX ne compterait que dans les krachs. Un seul épisode ne le prouve pas.
+    - Barreau suivant grimpé (R540) : la méthode exacte de Barbon-Buraschi (« Gamma Fragility ») sur BTC et ETH, à
+      5 minutes, là où leur effet est le plus fort sur les actions.
+      - 2023 penchait dans le sens publié (t 1,9) ; 2024-2026 donne zéro (t 0,17, sans les blocs 0,40)
+        ([résultat](../experiments/gex_autocorr_v1/FINDINGS.md)).
+      - La couverture mécanique des dealers est exclue au-delà d'environ 2 % de sa taille prédite. Le GEX ne fait
+        pas bouger la direction de BTC ou ETH sur Binance, à 5 minutes, 1 heure ou 1 jour.
+      - Restent ouverts : la volatilité (où un article sur Deribit trouve un effet) et le lieu de couverture (les
+        futures de Deribit, pas détenus).
 
     ([détail](reviews/reflection_20261201_quants.md))
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai

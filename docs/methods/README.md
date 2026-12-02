@@ -20,4 +20,4 @@ its dossier shows the field's best version tested, or says why it cannot be.
 
 | Method | Dossier | Rungs climbed / known | Next rung |
 |---|---|---|---|
-| Dealer gamma (GEX) and signed option flow | [gex.md](gex.md) | 4 of 14 (a-d) | e: 5-60 minute autocorrelation by dealer gamma on crypto (Barbon-Buraschi), with the hedge's own window; h: signed flow to volatility |
+| Dealer gamma (GEX) and signed option flow | [gex.md](gex.md) | 5 of 14 (a-e), f in part | h: signed flow to implied and realized volatility (Alexander et al.'s target), mixed with gamma; g: the hedging venue (Deribit futures, not held) |

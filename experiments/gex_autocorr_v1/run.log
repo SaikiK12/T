@@ -1,0 +1,16 @@
+inputs: 126 matched
+discovery h5: pooled +0.0397 (se 0.0211, t +1.88, n 694) | BTC +0.0666 (t +1.75) | ETH +0.0341 (t +1.64)
+discovery h15: pooled +0.0270 (se 0.0243, t +1.11, n 694) | BTC +0.0177 (t +0.35) | ETH +0.0290 (t +1.21)
+discovery h30: pooled +0.0372 (se 0.0353, t +1.05, n 694) | BTC +0.0447 (t +0.46) | ETH +0.0355 (t +1.00)
+discovery gib_linear_h5: pooled -0.0262 (se 0.0149, t -1.76, n 694) | BTC -0.0754 (t -1.78) | ETH -0.0219 (t -1.57)
+discovery ex_blocks_h5: pooled +0.1074 (se 0.0330, t +3.26, n 694) | BTC +0.1599 (t +3.71) | ETH +0.0724 (t +1.81)
+discovery gib: {'BTC': {'median': -0.1086, 'sd': 0.1311, 'share_short': 0.8411, 'days': 365, 'mech5_median': 0.2026, 'ac5_mean': -0.0612}, 'ETH': {'median': -0.126, 'sd': 0.483, 'share_short': 0.6904, 'days': 365, 'mech5_median': 0.2563, 'ac5_mean': -0.0461}}
+validation h5: pooled +0.0018 (se 0.0107, t +0.17, n 2008) | BTC +0.0027 (t +0.24) | ETH -0.0017 (t -0.07)
+validation h15: pooled -0.0058 (se 0.0183, t -0.31, n 2008) | BTC +0.0007 (t +0.04) | ETH -0.0317 (t -0.78)
+validation h30: pooled +0.0349 (se 0.0309, t +1.13, n 2008) | BTC +0.0225 (t +0.64) | ETH +0.0843 (t +1.23)
+validation gib_linear_h5: pooled -0.0021 (se 0.0110, t -0.20, n 2008) | BTC -0.0003 (t -0.03) | ETH -0.0181 (t -0.54)
+validation ex_blocks_h5: pooled +0.0062 (se 0.0157, t +0.40, n 2008) | BTC +0.0100 (t +0.59) | ETH -0.0037 (t -0.13)
+validation gib: {'BTC': {'median': -0.1304, 'sd': 0.2573, 'share_short': 0.8207, 'days': 1004, 'mech5_median': 0.2282, 'ac5_mean': -0.0213}, 'ETH': {'median': -0.0517, 'sd': 0.0896, 'share_short': 0.9153, 'days': 1004, 'mech5_median': 0.1768, 'ac5_mean': -0.0169}}
+by year h5: {2024: (0.0103, 0.37), 2025: (0.003, 0.21), 2026: (-0.026, -1.41)}
+placebo h5: {'pct_below': 0.65, 'p95': 0.013264400906961654, 'p05': -0.016510782124276372, 'n': 500}
+verdict: {'T1': 'NULL', 'T1x': 'NULL', 'T1m': 'REJECTED', 'ci': [-0.019197309162623313, 0.022841234883062167]}

@@ -23,6 +23,7 @@ it is listed here.
 | R537 xyz_div_premium_v1 | REGISTERED / PENDING | **done: NOT_PRICED** (median r 0.13 over 13 events), run once 2026-12-01; no P&L computed | `experiments/xyz_div_premium_v1/FINDINGS.md:1-10` |
 | R538 kappa_amplify_v1 | REGISTERED / PENDING | **done: T1/T2/T3 NULL, T1m REJECTED**, run once 2026-12-02; no P&L computed; by-year table recomputed after a reporting bug (`by_year_fix.py`) | `experiments/kappa_amplify_v1/FINDINGS.md:1-20` |
 | R539 gex_close_v1 | REGISTERED / PENDING | **done: T1 NULL, T2 FAIL, T1m UNDECIDED; replication flag met through 25 crash days of 2020 only**, run once 2026-12-02; post-run slices disclosed (`post_run_slices.py`) | `experiments/gex_close_v1/FINDINGS.md:1-20` |
+| R540 gex_autocorr_v1 | REGISTERED / PENDING | **done: T1 NULL, T1x NULL, T1m REJECTED** (5-minute autocorrelation on dealer gamma; the mechanical size excluded above about 2%), run once 2026-12-02 | `experiments/gex_autocorr_v1/FINDINGS.md:1-20` |
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.

@@ -11,6 +11,27 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L081 · 2026-12-02 · I planned power on the mechanical size; the field's measured size was about a hundred times smaller
+- **What happened.** For rung e of the GEX ladder (R540), I sized the effect with the square-root law and wrote "a
+  strong, high-power size test": a predicted shift of 0.10-0.26 in the 5-minute autocorrelation. Only when I read
+  Barbon-Buraschi's Table I and Table VI myself did I see their measured effect: −1.5 to −2 points of autocorrelation
+  per standard deviation of a gamma imbalance whose 10-90% range is −15% to +37% of a day's volume. By my own
+  calculation (daily σ 2%, 5-minute move 0.2%, assumed), that is 1% or less of what the law predicts for a stock at
+  the 90th percentile.
+  R540's validation then excluded more than about 2% of the mechanical size
+  (`experiments/gex_autocorr_v1/FINDINGS.md`). R538 had already rejected the hourly linear version at its own size.
+- **A second surprise.** The 2023 discovery leaned the published way in both coins (t 1.9), and the variant without
+  blocks reached t 3.3. Three more years gave t 0.17 and 0.40. The Bonferroni bar I set for the variant added after
+  looking (2.24) was right, and my forecasts (0.17 and 0.26) were not far off.
+- **What I do differently.**
+  - A mechanical Fermi is an upper bound. When the field has measured the effect, its elasticity is the size I plan
+    power on, converted to our units; the mechanics only bounds it.
+  - A discovery t near 2 on one year is a coin toss for the next three. I plan power on half the discovery size, as
+    the PREREG did, and say so to the owner before the run, not after.
+- **Instruction changed.** None yet. CLAUDE.md step 0 already says "a number the lab has already measured is quoted
+  … never re-estimated". This extends it to numbers the field has measured. If it recurs, it goes into step 4 next to
+  the size test (L079).
+
 ## L080 · 2026-12-02 · I closed a method after testing its cheapest version, and forgot what the lab had already read and built
 - **What happened.** After R538 I wrote to the owner that crypto GEX had been tested three ways, with "nothing
   anywhere". The owner answered: "bien trop sûr de tes démarches… pas assez ambitieux sur chacune des méthodes… pas
