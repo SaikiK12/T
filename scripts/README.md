@@ -459,13 +459,14 @@ line is the first line of the script's own docstring.
 - [`verify_citations.py`](verify_citations.py): Mechanical check of a report's citations: does each cited file and line exist, and does the quoted text appear there? It turns verification of a Haiku room report from reading into a table, so the ...
 - [`xfund_parity.py`](xfund_parity.py): lab.xfund (the Python twin of qx spread) against a frozen engine run's output on the archive.
 
-## Build: tables, views and symbol maps (10)
+## Build: tables, views and symbol maps (11)
 
 - [`build_daily.py`](build_daily.py): Build the daily point-in-time panel (lab/daily.py): one row per (day, Binance perp) from every source the lab holds, plus the market-wide series, into data/daily/.
 - [`build_daily_v2.py`](build_daily_v2.py): Build the daily panel again with the complete Binance metrics (data/metrics_full/metrics_1h, from scripts/fetch_metrics_full.py) in place of data/metrics_1h, into data/daily_v2/. Same code ...
 - [`build_dashboard_standalone.py`](build_dashboard_standalone.py): Verify an explicit immutable export and optionally build a new static dashboard.
 - [`build_engine.py`](build_engine.py): Build qx from the locked dependency graph and bind binary/source/toolchain.
 - [`build_extra_views.py`](build_extra_views.py): Extra feature tensors next to data/research/bins.npy, same [V, T, S] int8 layout and binning conventions.
+- [`build_klines_window.py`](build_klines_window.py): Assemble Binance USD-M klines for a fixed window of months into data/klines_<interval>/<SYMBOL>.parquet.
 - [`build_views.py`](build_views.py): Build the point-in-time research universe and the int8 feature-bin tensor, and save them under data/research/.
 - [`make_spot_pairs.py`](make_spot_pairs.py): Rebuild data/spot_pairs.json, the perp -> Binance spot USDT pair map read by scripts/fetch_spot.py, lab/daily.py and scripts/run_carry.py: {perp: {"spot": SPOT, "months": [first YYYY-MM, last ...
 - [`venue_symbols.py`](venue_symbols.py): Cross-venue symbol table: one row per Binance USD-M perp, with the file stem of the same coin on Gate, Hyperliquid and MEXC (empty where it is not listed or has no history file).
