@@ -108,3 +108,6 @@ F106,forecast,R544-stale-gt-0.2,2026-12-03,R544 stale share of the drop > 0.20,0
 F107,resolve,R544-kept-gt-half,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,0,kept part at 5 s 1.42 bp (0.97-1.93); INCOMPLETE
 F108,resolve,R544-main-kept,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,0,no main part; no through print 0.46 of the drop
 F109,resolve,R544-stale-gt-0.2,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,1,stale share 0.2008 (0.13-0.28); a P of 0.00 was too sure
+F110,forecast,R545-artifact,2026-12-03,R545 reads ARTIFACT (corrected H6 lat0 mean <= 0),0.87,experiments/maker_exec_v1/PREREG.md,,
+F111,forecast,R545-confirmed,2026-12-03,"R545 reads CONFIRMED (corrected mean > 0, NW t >= 2)",0.01,experiments/maker_exec_v1/PREREG.md,,
+F112,forecast,R545-incomplete,2026-12-03,R545 reads INCOMPLETE (>5% of decided flags in bad windows),0.02,experiments/maker_exec_v1/PREREG.md,,
