@@ -21,4 +21,4 @@ its dossier shows the field's best version tested, or says why it cannot be.
 | Method | Dossier | Rungs climbed / known | Next rung |
 |---|---|---|---|
 | Dealer gamma (GEX) and signed option flow | [gex.md](gex.md) | 5 of 14 (a-e), f in part | h: signed flow to implied and realized volatility (Alexander et al.'s target), mixed with gamma; g: the hedging venue (Deribit futures, not held) |
-| Funding carry on perpetual futures (and dated futures, settlement hops) | [carry.md](carry.md) | 7 of 14 (a-f, i); g in discovery; h in doubt (R513's fills read a candle artifact, R544; R545 and R546 re-measure) | the picks' costs at size (R542); g: HMRW's exact convergence rule on 2024-26 at maker cost; j: the interest-term fair value |
+| Funding carry on perpetual futures (and dated futures, settlement hops) | [carry.md](carry.md) | 7 of 14 (a-f, i); g in discovery; h measured on Kraken: the paper maker saving is a candle artifact (R545 ARTIFACT; R546 re-reads R514) | a forward paper lane of the NW re-choice at taker cost (R542 CLEARS_CASH at $250); g: HMRW's exact convergence rule on 2024-26 at maker cost; j: the interest-term fair value |

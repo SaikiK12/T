@@ -1,0 +1,245 @@
+{
+ "passes": [
+  {
+   "pass": 1,
+   "started_utc": "2026-12-03T12:26:16.321032+00:00",
+   "gate": 156,
+   "hyperliquid": 142,
+   "missing": 57,
+   "errors": 0
+  },
+  {
+   "pass": 2,
+   "started_utc": "2026-12-03T14:01:10.208718+00:00",
+   "gate": 156,
+   "hyperliquid": 142,
+   "missing": 57,
+   "errors": 0
+  },
+  {
+   "pass": 3,
+   "started_utc": "2026-12-03T15:35:04.172280+00:00",
+   "gate": 156,
+   "hyperliquid": 142,
+   "missing": 57,
+   "errors": 0
+  }
+ ],
+ "books": {
+  "NW_GH": {
+   "250": {
+    "survivors_bp": 14.559159537601195,
+    "imputed_bp": 16.3641992191054,
+    "imputed_ci90": [
+     15.1559762522919,
+     17.71239490542003
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 28.13021954338162,
+     "hyperliquid": 14.518608842138567
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 15.1141992191054,
+    "unfilled_share_legs": 0.0
+   },
+   "by_year": {
+    "2024": 14.525867885732282,
+    "2025": 18.68399828264767
+   },
+   "1000": {
+    "survivors_bp": 17.120296547528223,
+    "imputed_bp": 19.9572167953678,
+    "imputed_ci90": [
+     18.151618549898323,
+     21.958610567332162
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 36.32998821975402,
+     "hyperliquid": 18.080481954292846
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 18.7072167953678,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 33.88118282734265,
+    "imputed_bp": 43.921949867475504,
+    "imputed_ci90": [
+     35.13517429928027,
+     54.82245765700848
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 87.87835837484519,
+     "hyperliquid": 31.620892930270703
+    },
+    "verdict_as_measured": "FAILS",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 42.671949867475504,
+    "unfilled_share_legs": 0.003355704697986628
+   },
+   "thresholds": {
+    "as_measured": {
+     "breakeven_bp": 30.9,
+     "cash_bp": 23.0
+    },
+    "shrunk": {
+     "breakeven_bp": 17.2,
+     "cash_bp": 9.2
+    },
+    "shrink": 0.556,
+    "primary": "as_measured"
+   },
+   "verdict": "CLEARS_CASH"
+  },
+  "R275_BEST": {
+   "250": {
+    "survivors_bp": 15.934579556272512,
+    "imputed_bp": 16.91649784027243,
+    "imputed_ci90": [
+     16.00614976359758,
+     17.894710086411614
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 28.13021954338162,
+     "hyperliquid": 14.518608842138567
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 15.666497840272429,
+    "unfilled_share_legs": 0.0
+   },
+   "by_year": {
+    "2024": 14.542072971087697,
+    "2025": 17.52416150871671,
+    "2026": 18.421857891769253
+   },
+   "1000": {
+    "survivors_bp": 19.29314113856859,
+    "imputed_bp": 20.830670651902754,
+    "imputed_ci90": [
+     19.47073513202595,
+     22.287690452095855
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 36.32998821975402,
+     "hyperliquid": 18.080481954292846
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 19.580670651902754,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 39.90460702717616,
+    "imputed_bp": 48.303966985180935,
+    "imputed_ci90": [
+     39.44295506224833,
+     59.43624025610805
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 87.87835837484519,
+     "hyperliquid": 31.620892930270703
+    },
+    "verdict_as_measured": "FAILS",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 47.053966985180935,
+    "unfilled_share_legs": 0.003355704697986628
+   },
+   "thresholds": {
+    "as_measured": {
+     "breakeven_bp": 47.9,
+     "cash_bp": 26.2
+    },
+    "shrunk": {
+     "breakeven_bp": 23.0,
+     "cash_bp": 1.3
+    },
+    "shrink": 0.48,
+    "primary": "shrunk"
+   },
+   "verdict": "CLEARS_ZERO"
+  },
+  "NW_2026_HL": {
+   "250": {
+    "survivors_bp": 11.290504188127796,
+    "imputed_bp": 11.730700277311085,
+    "imputed_ci90": [
+     10.645657753461677,
+     12.827008250236213
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 28.13021954338162,
+     "hyperliquid": 14.518608842138567
+    },
+    "gate_fee_5bp": 11.730700277311085,
+    "unfilled_share_legs": 0.0
+   },
+   "1000": {
+    "survivors_bp": 13.951262132438165,
+    "imputed_bp": 14.51433756269108,
+    "imputed_ci90": [
+     13.228285999523365,
+     15.760748140206607
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 36.32998821975402,
+     "hyperliquid": 18.080481954292846
+    },
+    "gate_fee_5bp": 14.51433756269108,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 25.392446554553523,
+    "imputed_bp": 26.241780151242224,
+    "imputed_ci90": [
+     23.0775917543285,
+     29.586245243652527
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 87.87835837484519,
+     "hyperliquid": 31.620892930270703
+    },
+    "gate_fee_5bp": 26.241780151242224,
+    "unfilled_share_legs": 0.003355704697986628
+   }
+  }
+ },
+ "by_venue_primary": {
+  "gate": {
+   "median_cost_bp": 17.722268025016913,
+   "median_half_spread_bp": 7.43941411389042,
+   "coins": 156
+  },
+  "hyperliquid": {
+   "median_cost_bp": 10.357547704510026,
+   "median_half_spread_bp": 5.3155012712775545,
+   "coins": 142
+  }
+ },
+ "pass_hours_utc": [
+  "12:26",
+  "14:01",
+  "15:35"
+ ],
+ "mid_mismatch_over_5pct": []
+}

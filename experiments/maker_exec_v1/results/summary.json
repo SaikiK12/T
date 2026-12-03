@@ -1,0 +1,172 @@
+{
+ "reproduces": {
+  "ok": true,
+  "levels": {
+   "H1 lat0": 8.23,
+   "H1 lat5": 2.8,
+   "H6 lat0": 4.91,
+   "H6 lat5": 0.3
+  }
+ },
+ "windows": 1921,
+ "bad_windows": 0,
+ "bad_windows_empty": 0,
+ "bad_share_of_flags_all_cells": 0.0,
+ "bad_share_of_flags": 0.0,
+ "cells": {
+  "H1 lat0": {
+   "orders": 12376,
+   "fill_candles": 0.6357466063348416,
+   "fill_executions": 0.5440368455074337,
+   "open_only": 1207,
+   "open_only_confirmed": 72,
+   "open_only_false": 1135,
+   "open_only_bad_window": 0,
+   "as_run": {
+    "days": 91,
+    "mean_bp": 8.226884087964326,
+    "nw_t": 9.48619245355339,
+    "share_days_positive": 0.9010989010989011
+   },
+   "corrected": {
+    "days": 91,
+    "mean_bp": -0.020825642223997257,
+    "nw_t": -0.015106347316707241,
+    "share_days_positive": 0.6483516483516484
+   },
+   "corrected_stale_as_taker": {
+    "days": 91,
+    "mean_bp": 0.9843214777429719,
+    "nw_t": 0.7217657211008365,
+    "share_days_positive": 0.6813186813186813
+   }
+  },
+  "H1 lat5": {
+   "orders": 12376,
+   "fill_candles": 0.5695701357466063,
+   "fill_executions": 0.4836780866192631,
+   "open_only": 1104,
+   "open_only_confirmed": 41,
+   "open_only_false": 1063,
+   "open_only_bad_window": 0,
+   "as_run": {
+    "days": 91,
+    "mean_bp": 2.7982178156750583,
+    "nw_t": 2.7634869339748724,
+    "share_days_positive": 0.7802197802197802
+   },
+   "corrected": {
+    "days": 91,
+    "mean_bp": -5.662079207804796,
+    "nw_t": -3.3245503613505587,
+    "share_days_positive": 0.45054945054945056
+   },
+   "corrected_stale_as_taker": {
+    "days": 91,
+    "mean_bp": -3.3795390843892292,
+    "nw_t": -2.3420232835324,
+    "share_days_positive": 0.5604395604395604
+   }
+  },
+  "H6 lat0": {
+   "orders": 12376,
+   "fill_candles": 0.8519715578539108,
+   "fill_executions": 0.7887847446670976,
+   "open_only": 806,
+   "open_only_confirmed": 24,
+   "open_only_false": 782,
+   "open_only_bad_window": 0,
+   "as_run": {
+    "days": 91,
+    "mean_bp": 4.913674300575312,
+    "nw_t": 3.0261644358380946,
+    "share_days_positive": 0.7362637362637363
+   },
+   "corrected": {
+    "days": 91,
+    "mean_bp": -7.7829377015260075,
+    "nw_t": -3.463988020544667,
+    "share_days_positive": 0.4945054945054945
+   },
+   "corrected_stale_as_taker": {
+    "days": 91,
+    "mean_bp": -6.587844140830754,
+    "nw_t": -3.1061601946848723,
+    "share_days_positive": 0.5054945054945055
+   }
+  },
+  "H6 lat5": {
+   "orders": 12376,
+   "fill_candles": 0.8310439560439561,
+   "fill_executions": 0.7657563025210085,
+   "open_only": 822,
+   "open_only_confirmed": 14,
+   "open_only_false": 808,
+   "open_only_bad_window": 0,
+   "as_run": {
+    "days": 91,
+    "mean_bp": 0.29787416803033945,
+    "nw_t": 0.1649919799518103,
+    "share_days_positive": 0.6483516483516484
+   },
+   "corrected": {
+    "days": 91,
+    "mean_bp": -13.56523157215703,
+    "nw_t": -5.910258937659034,
+    "share_days_positive": 0.37362637362637363
+   },
+   "corrected_stale_as_taker": {
+    "days": 91,
+    "mean_bp": -9.953698113129807,
+    "nw_t": -4.449323988216148,
+    "share_days_positive": 0.43956043956043955
+   }
+  }
+ },
+ "decided": {
+  "cell": {
+   "h": 6,
+   "lat": 0
+  },
+  "test": {
+   "days": 91,
+   "mean_bp": -7.7829377015260075,
+   "nw_t": -3.463988020544667,
+   "share_days_positive": 0.4945054945054945
+  },
+  "verdict": "ARTIFACT"
+ },
+ "reported_h1": {
+  "cell": {
+   "h": 1,
+   "lat": 0
+  },
+  "verdict_if_decided": "ARTIFACT"
+ },
+ "r543_drop": {
+  "as_run": {
+   "days": 91,
+   "mean_bp": 4.6158001325449725,
+   "nw_t": 9.605856718930005
+  },
+  "corrected": {
+   "days": 91,
+   "mean_bp": 5.782293870631022,
+   "nw_t": 8.381172737833532
+  }
+ },
+ "by_side_decided": {
+  "buy": {
+   "days": 91,
+   "mean_bp": -7.191159733540725,
+   "nw_t": -1.47803169118781,
+   "share_days_positive": 0.5934065934065934
+  },
+  "sell": {
+   "days": 91,
+   "mean_bp": -8.374715669511293,
+   "nw_t": -1.9469903526830699,
+   "share_days_positive": 0.5714285714285714
+  }
+ }
+}
