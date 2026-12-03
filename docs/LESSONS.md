@@ -25,6 +25,9 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     reading of R543. There I called the carried open "the first print after 00:00" and built a decision-price story
     on it.
   - It came out only because a narrower question needed the raw trades.
+  - **The warning was on the page.** R513's saving at H 1 h (+8.2 bp, t 9.5) was far better than the field says
+    resting orders do: touch-based fills "vastly underestimate" execution times (Lo-MacKinlay-Zhang, read today). A
+    result that beats the field's consensus by that much calls for Feynman's bug hunt first; I read it as a find.
   - My forecast F106 said P 0.00 and happened.
 - **What I do differently.**
   - Before a rule reads a field of a venue's data (a candle's open, high, low or time; a funding timestamp), compare
