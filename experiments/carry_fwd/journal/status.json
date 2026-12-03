@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-03T15:00:00+00:00",
+ "last_scored_hour": "2026-12-03T16:00:00+00:00",
  "days_ticketed": 63,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.0065100918186933145,
+  "market_mean_apr_now": -0.007561778483576146,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.930445817961451,
+    "apr": 0.7692362712721964,
     "spot": false
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.29598823268922086,
+    "apr": 0.31783469936878345,
     "spot": false
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.11434841408117791,
+    "apr": 0.16200403146892012,
     "spot": false
    },
    {
-    "symbol": "CRCLUSDT",
-    "apr": 0.09054311774283028,
+    "symbol": "SKHYNIXUSDT",
+    "apr": 0.11605175114482336,
     "spot": false
    },
    {
-    "symbol": "XAUUSDT",
-    "apr": 0.08043018346900985,
+    "symbol": "SAMSUNGUSDT",
+    "apr": 0.10926883301181078,
     "spot": false
    }
   ],
@@ -74,38 +74,38 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.5646549643127704
+    "apr": 0.4052716354484195
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.29856999883122626
+    "apr": 0.32095666555202723
    }
   ],
-  "market_mean_apr_now": -0.038284446554961334,
+  "market_mean_apr_now": -0.046117462186890355,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.5646549643127704,
+    "apr": 0.4052716354484195,
     "spot": true
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.29856999883122626,
+    "apr": 0.32095666555202723,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.11424499751228723,
+    "apr": 0.16230333250859985,
     "spot": true
    },
    {
     "symbol": "INITUSDT",
-    "apr": 0.07616333193766422,
+    "apr": 0.07810999837810566,
     "spot": true
    },
    {
-    "symbol": "ETHUSDT",
-    "apr": 0.07080999896364423,
+    "symbol": "LINKUSDT",
+    "apr": 0.07506833218940301,
     "spot": true
    }
   ],
