@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 68 | 8 | 5 | 5 | 31 | 19 |
+| [Portage de financement crypto entre plateformes](#carry) | 69 | 8 | 5 | 5 | 31 | 20 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 15 | 0 | 4 | 4 | 5 | 2 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **319** | **13** | **47** | **126** | **71** | **62** |
+| **Total** | **320** | **13** | **47** | **126** | **71** | **63** |
 
 <a id="carry"></a>
 
@@ -114,6 +114,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R533 | [`mechanism_placebo_v1`](../../experiments/mechanism_placebo_v1) | M566 attribution: R275's book on all 21 pairs of R525's 7 venues (12 floorless x floor, 6 floor x floor, 3 fl… | enregistré |
 | R535 | [`gap_breadth_ext_v1`](../../experiments/gap_breadth_ext_v1) | M552 refresh (plan Q2): R525's twelve floorless x floor carry books unchanged, run on to 2026-11-17; decided:… | enregistré |
 | R536 | [`locked_carry_alts_v1`](../../experiments/locked_carry_alts_v1) | R335's locked cash-and-carry rule (M244), unchanged, on the eight altcoin COIN-M quarterlies in data/coinm_1h… | enregistré |
+| R541 | [`carry_reselect_v1`](../../experiments/carry_reselect_v1) | Rung i of docs/methods/carry.md: R275's carry books re-chosen from past data only. At 2023-2026 year starts,… | enregistré |
 
 <a id="carry-tradfi"></a>
 

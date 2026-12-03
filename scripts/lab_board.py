@@ -5,8 +5,9 @@ recorders and registry to drift. This prints, in seconds:
 1. repo health: modified, untracked and root-level files; tracked logs; tracked files over 1 MB; loose git objects;
 2. registry truth: rows still RUNNING/REGISTERED/ARMED/PLANNED whose folder has a FINDINGS.md and that
    `docs/reviews/room_20261125/label_caveats.md` does not already close; rows pointing at missing folders;
-3. data freshness: the latest date in each `docs/provenance/*.json` and `data/*/manifest.json`, oldest first, and the
-   provenance records whose folder is absent in this checkout;
+3. data freshness: the latest date in each `docs/provenance/*.json` and `data/*/manifest.json`, oldest first, the
+   provenance records whose folder is absent in this checkout, and those whose folder is present but whose sampled
+   files are missing or have another size than recorded (refetched or extended: a rerun may not reproduce; L084);
 4. recorders: the newest file under each `data/recorders/*`, and each `origin/claude/*-data` branch's last commit;
 5. forecasts still open in `registry/forecasts.csv`;
 6. the refresh queue, `registry/refresh_queue.csv` rows not done.
@@ -54,6 +55,26 @@ def latest_date(obj):
                 best = d
     walk(obj)
     return best
+
+
+def drift(record, root=ROOT, n=40):
+    """Sample up to n of a provenance record's file_hashes (evenly spaced) and count the files now missing or of
+    another size. Sizes, not hashes: a rebuilt parquet can hold the same rows in other bytes (R541's pre-check found
+    rebuilt folders whose every hash differs and whose content reproduces exactly). Returns (checked, missing, resized)."""
+    fh = record.get("file_hashes") or []
+    folder = record.get("folder", "")
+    if not fh or not folder or not (root / folder).exists():
+        return 0, 0, 0
+    step = max(1, len(fh) // n)
+    sample = fh[::step][:n]
+    missing = resized = 0
+    for e in sample:
+        f = root / folder / e.get("path", "")
+        if not f.exists():
+            missing += 1
+        elif "bytes" in e and f.stat().st_size != int(e["bytes"]):
+            resized += 1
+    return len(sample), missing, resized
 
 
 def stale_labels(rows, caveats_text, root=ROOT):
@@ -130,6 +151,19 @@ def main():
             absent.append(folder)
     print(f"- provenance records whose folder is absent in this checkout (data a method may think is held): "
           f"{len(absent)}: {' '.join(absent)}")
+    drifted = []
+    for p in sorted((ROOT / "docs" / "provenance").glob("*.json")):
+        try:
+            rec = json.loads(p.read_text())
+        except (json.JSONDecodeError, OSError):
+            continue
+        if not isinstance(rec, dict):
+            continue
+        k, miss, size = drift(rec)
+        if miss or size:
+            drifted.append(f"{rec.get('folder')} ({miss} missing, {size} resized of {k})")
+    print(f"- provenance records whose present folder differs from the record (a rerun may not reproduce): "
+          f"{len(drifted)}: {'; '.join(drifted)}")
     print()
 
     print("## 4. Recorders and data branches")

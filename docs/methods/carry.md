@@ -89,6 +89,11 @@ I checked myself on the PDF.
   | R439, five venues (gate 0, seen rows) | +18.46%/yr, NW t 8.71 | — | — |
 
   - The floor mechanism is not attributable (R533). The only ML test, a meta-label filter (R531), FAILED.
+  - **MEXC legs cannot be rerun from held data (found 2026-12-03, R541's pre-check).** `data/mexc_hist` was refetched
+    after R275, and MEXC's API no longer serves the early months: BTC funding now starts 2025-05-27, none of the 1,823
+    recorded file hashes match, and R275's MEXC sets replay with windows 29 days later and annual nets off by up to
+    8.97 points. R275's sets without MEXC reproduce to 0.000. Any MEXC number above (R439's five venues among them)
+    stands as recorded, but cannot be reproduced from `data/` today.
   - The December reads are early looks (R510 about 12-19, R523, R527, R521). The decisions are in 2027: R278 on
     2027-01-20 and 04-20, R390 on 02-02 and 05-03, R509 on 02-17 and 05-18 (`registry/rounds.csv`).
   - Rounds R531, R533, R535 and R536 read REGISTERED/PENDING in the registry; their verdicts are in

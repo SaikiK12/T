@@ -45,7 +45,9 @@ Read 2026-11-23, in full (14,458 words), from the transcript at https://www.cs.v
 
 ### Marcos López de Prado, "The 10 Reasons Most Machine Learning Funds Fail" (2018)
 Read 2026-11-23, pp. 4-5 (pitfalls 1-2 and their solutions) and the summary table on p. 18. Source: GARP's hosted PDF,
-https://www.garp.org/hubfs/Whitepapers/a1Z1W0000054x6lUAA.pdf. Pitfalls 3-10 are not read.
+https://www.garp.org/hubfs/Whitepapers/a1Z1W0000054x6lUAA.pdf. Pitfalls 3-10 read 2026-12-03 by the room
+(`docs/reviews/room_20261203/reader_lopez_pitfalls.md`, 75 quotes found in the PDF's text); pitfall 9 read by me on the
+page. Pitfall 1's heading is on p. 3, not p. 4.
 - **The Sisyphus paradigm.** "It takes almost as much effort to produce one true investment strategy as to produce a
   hundred."
 - **The meta-strategy paradigm.** "Tasks of the assembly line are clearly divided into subtasks. Quality is
@@ -56,11 +58,17 @@ https://www.garp.org/hubfs/Whitepapers/a1Z1W0000054x6lUAA.pdf. Pitfalls 3-10 are
 - **Rules it gave:**
   - explain why an edge pays (decompose its PnL by source, coin, venue and regime) before running another backtest;
   - run the lab as stations (data, mechanism, test, costs, portfolio, money), each with a measured quality.
+- **Pitfall 9, walk-forward (p. 13), read 2026-12-03.** A walk-forward tests "a single scenario (the historical path),
+  which can be easily overfit", and "the initial decisions are made on a smaller portion of the total sample". The
+  remedy is many train/test paths: combinatorial purged cross-validation.
+- **Rule it gave (2026-12-03):** a walk-forward choice of rule is reported with the probability of backtest
+  overfitting over many paths (CSCV), not as one path alone (R541).
 
 ### Edward O. Thorp, "The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market" (2006)
 - **Read 2026-11-24:** section 7 (7.1-7.4, pp. 405-415 of the *Handbook of Asset and Liability Management*,
   chapter 9). Source: the copy at https://www.gwern.net/doc/statistics/decision/2006-thorp.pdf. The 1997 conference
-  version is also posted at https://sites.oxy.edu/lengyel/M330/thorp/paper.htm. Sections 1-6 and 8-10 are not read.
+  version is also posted at https://sites.oxy.edu/lengyel/M330/thorp/paper.htm. Sections 1-6 and 8-10 read 2026-12-03
+  by the room (`docs/reviews/room_20261203/reader_thorp_rest.md`); the passages below on pp. 404-405 and 417-418 read by me.
 - **Taken ahead of the queue order.** The next decision is the stake's size, and Thorp bears on it directly.
 - **The formulas** (checked against the page):
   - f* = (m − r)/s², and g(f*) = S²/2 + r: the best growth depends only on the Sharpe ratio;
@@ -78,6 +86,13 @@ https://www.garp.org/hubfs/Whitepapers/a1Z1W0000054x6lUAA.pdf. Pitfalls 3-10 are
   - For the design gap the jump is a venue failing. `scripts/stake_kelly.py` gives the break-even failure rate,
     (L m − r)/(1 − recovery).
   - Stake at most half the growth-optimal fraction.
+- **Sections 6 and 8, read 2026-12-03.** Several books are sized together: F* = C⁻¹[M − R] (eq. 8.2, p. 418), and the
+  best fraction per bet rises as their correlation falls (Example 6.2, Table 5, pp. 404-405). On estimates:
+  "We would expect returns in the future to regress towards the mean", so "“fractional Kelly” is prudent to the
+  extent the results of the Kelly calculations reflect uncertainties" (p. 417). Section 4: one size's lead over a
+  neighbour grows like √n, so a size can take years to prove itself.
+- **Rule it gave (2026-12-03):** the carry books are sized jointly from their covariance, with the crash-month case,
+  and the edge's shrink is measured (R541) before it is assumed (chain step 4, `docs/reviews/reading_chain_20261203.md`).
 
 ### John P. A. Ioannidis, "Why Most Published Research Findings Are False" (PLoS Medicine, 2005)
 - **Read 2026-11-24:** pp. 1-3 of 6 (the framework, the bias model, the corollaries, Tables 1-3, Figure 1). Open
