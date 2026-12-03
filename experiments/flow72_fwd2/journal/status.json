@@ -1,30 +1,30 @@
 {
- "last_hour": "2026-12-03T11:00:00+00:00",
+ "last_hour": "2026-12-03T12:00:00+00:00",
  "days_scored": 63,
  "short_now": {
   "tvc": [
    "BNBUSDT",
-   "BTCUSDT",
    "SOLUSDT",
+   "SOXSUSDT",
    "SPCXUSDT",
    "TQQQUSDT",
    "XAGUSDT"
   ],
   "t24": [
+   "AKEUSDT",
    "CRCLUSDT",
-   "MUUSDT",
    "NVDAUSDT",
    "PIEVERSEUSDT",
    "SKHYUSDT",
    "SOXLUSDT"
   ],
   "t4": [
+   "1000PEPEUSDT",
    "BTCUSDT",
    "GOOGLUSDT",
    "NVDAUSDT",
    "SKHYUSDT",
-   "TQQQUSDT",
-   "XRPUSDT"
+   "SPYUSDT"
   ]
  },
  "A": {
