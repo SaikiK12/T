@@ -78,6 +78,11 @@ not to add process.
    in the direction of a cleaner story (L051, L053).
    Every room prompt says: write nothing under the repo except your one report, no shell redirects into it, scratch
    goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
+   A reader's or scout's prompt also says: first list what the lab already has on the subject
+   (`scripts/seen_rounds.py --pages`), and read it before going outside. I launched a reader on venue ADL rules
+   that the lab had read three days before (L085, repeating L070-L072).
+   A critic reads the PREREG before the freeze as well as the FINDINGS after the run (L084: 29 and 22 findings
+   before two freezes).
 4. **Data first.** "Il nous faut de la data à analyser." Name the data a question needs, check `data/`, and fetch
    what is missing.
 5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch"; "jveux
@@ -222,7 +227,8 @@ not to add process.
    - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
-     look, change the rule or the horizon.
+     look, change the rule or the horizon. The same holds for any money threshold a read will be compared with: write
+     the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window. Check

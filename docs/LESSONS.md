@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L086 · 2026-12-03 · A reader had answered my question before I asked it; a bar I wrote had no error bar
+- **What happened.**
+  - From the Lo-MacKinlay-Zhang reader I took one number: R513's maker saving breaks even at a fill rate of 0.822
+    against 0.852 observed. I registered MK1 ("do real fills fall short by more than 3 points?") and designed R543 as
+    a margin ladder (a fill needs δ bp more trade-through). The pre-freeze critic showed it measured nothing
+    (`docs/reviews/room_20261203/critic_r543_prereg.md`, rows 1-2). Under price-time priority, a print strictly
+    through the limit fills every order at the limit, so queue position does not enter R513's strict rule. The
+    same reader's report said so in its section B2, which I had not read. R543 became a latency test
+    (`experiments/maker_latency_v1/PREREG.md`).
+  - I wrote a December bar (Kraken + HL must net 5.55% a year at 1x) without the standard error of the read it would
+    be compared with. A 30-day read's SE is about 9.5 points a year; the bar itself spans 3.8-7.9% over the closure
+    model's inputs (the critic's report, `room_20261203/critic_chain_s7s8.md`; the December page's addendum 12-03b).
+    A December read cannot place the level on either side of it.
+- **What surprised me.** Both errors came from taking one number out of its context: a reader's figure without
+  its own conclusion, a model's break-even without the noise of the data it would be compared with.
+- **What I do differently.**
+  - When I take a number from a room report, I read that report's conclusion on the premise first.
+  - A money threshold that a read will be compared with carries the read's standard error beside it. When the SE
+    exceeds the distance between the expected level and the threshold, the threshold is written as a statement
+    about the belief after the read (the posterior), not about the read.
+- **Instruction it changes:** CLAUDE.md step 4 ("write the power") now also covers any money threshold a read will
+  be compared with. Power was missing once before (L079, a sign test where the mechanism fixed the size).
+
 ## L085 · 2026-12-03 · Two models I nearly built did not bind; one aggregate misled me about the units
 - **What happened.**
   - The owner asked for parallel work done well (12:07 UTC). Four readers (Kan-Zhou, MacLean-Thorp-Ziemba,
@@ -33,8 +56,13 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     their averages.
   - Before building a model for an input, I run the existing tool with that input at its extremes. If the output does
     not move, the model is not the next step.
-- **Instruction it changes:** none yet. The second habit is close to "Small before big"; if it recurs, it becomes a
-  line under chain step 2 ("name the binding constraint").
+- **A third one, found the same afternoon.** The ADL reader re-read what `room_20261126/hl_incidents.md` and
+  `stake_dhl_20261123.md:186-221` already held: Hyperliquid's ADL rule and a replay of the 10 Oct 2025 crash. The
+  scouts' prompts told them to search the lab first; the readers' prompts did not. This repeats L070-L072.
+- **Instruction it changes:** CLAUDE.md rule 3 now requires every reader's and scout's prompt to list what the lab
+  already has (`scripts/seen_rounds.py --pages`) first, and records the critic-before-freeze habit (L084), which
+  paid twice today. The binding-input habit is close to "Small before big"; if it recurs, it becomes a line under
+  chain step 2 ("name the binding constraint").
 
 ## L084 · 2026-12-03 · "Held" data had changed under a frozen round, and a critic before the freeze found more than one after it
 - **What happened.**
@@ -65,8 +93,8 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     already says. Here that is what found the drift.
   - The board now prints present folders that differ from their record.
   - The room's critic reads the PREREG before the freeze, not only the FINDINGS after the run.
-- **Instruction it changes:** none yet. The critic-before-freeze habit is new; if it pays again, it goes into
-  CLAUDE.md's chain step 4.
+- **Instruction it changes:** none at first. The critic-before-freeze habit paid again on R542 the same day (22 rows,
+  four blockers), and L085 records its promotion into CLAUDE.md rule 3.
 
 ## L083 · 2026-12-02 · I named the mechanism of a net before splitting it by source (corrects L082's last line)
 - **What happened.** I read the M047 discovery as "the convergence trade lived in 2021" and wrote it in L082. The

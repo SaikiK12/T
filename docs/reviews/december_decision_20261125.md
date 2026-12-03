@@ -183,3 +183,41 @@ The mapping above is unchanged. This adds one number to read beside each pass, f
 - **The Kan-Zhou scaling** (estimation error in the level, `stake_kelly.kz_scale`) does not bind here. Kraken + HL's
   daily-return SD is 3.4% a year at 1x, so the uncorrected fraction is far above 1 at any level SD up to 5 points. The
   venue-failure jump binds first.
+
+## Addendum 2026-12-03b (written before any December read): the 12-03 bar corrected after the room's critic
+The critic's report is `docs/reviews/room_20261203/critic_chain_s7s8.md`. The mapping in §2 is unchanged. Four
+corrections to the addendum above, each recomputed (numbers first):
+
+| Quantity | Value | Source |
+|---|---|---|
+| Kraken + HL, in-sample level at 1x (R525, 2025-12..2026-09) | +22.0%/yr | `experiments/gap_breadth_v1/FINDINGS.md:31` |
+| The same, monthly at 1x: Aug, Sep, Oct, Nov (17 days) | +18.7, +18.7, +8.4, +2.5 %/yr | `gap_breadth_ext_v1/results/pair_daily_net_1x.csv`, my recomputation |
+| SE of a 30-day mean, %/yr | 9.3-9.8 (NW lag 5-20); SD of the eleven 30-day blocks 9.7 | the same file, 352 days |
+| SE of a 60-day mean, %/yr | 6.6-6.9 | the same |
+| The bar (zero stake below it) across the closure model's inputs | 3.8% (Kraken at 350 coins, 63% recovery) to 7.9% (100 coins, no recovery) | `scripts/stake_kelly.py`, L 1.5, my grid |
+
+1. **A 30-day net cannot be compared with the bar.** Its standard error, about 9.5 points a year, is larger than
+   the distance between any plausible level (3-8%) and the bar. In the model, expected log growth is linear in the
+   true level for a fixed stake, so the level that enters the stake is the belief after the read (the posterior
+   mean), not the read's own net.
+   - With a prior near 5% and a prior SD of about 5 points (both assumed), a 30-day read moves the belief by about
+     0.2 times its surprise, and a 60-day read by about 0.35.
+   - So the December reads cannot settle the level. They can show a large failure, and the live costs.
+   - This is what §1 and the 11-26c addendum already concluded on other grounds: stake 1 is a calibration.
+2. **The bar is itself uncertain:** 3.8-7.9% across the closure rate (Kraken's coin count is a rough count, and
+   the model extrapolates a per-coin hazard ratio) and the recovery (16 known cases; 31-63%). "5.55%" was one point
+   of that range.
+3. **A venue failure goes through the 25% stop.** The stop in §3 acts on market losses. A failure of Kraken or
+   Hyperliquid takes that venue's deposit at once, about half of the €2,000 split by `stake_ticket.py`.
+   - The drawdown-constrained rule (Grossman-Zhou, read through Cherny-Obłój 2013, p.22; the room's reader:
+     `docs/reviews/room_20261203/reader_drawdown.md`) scales the stake by the cushion above the floor. It assumes
+     wealth moves without jumps, and is silent when a jump goes through the floor.
+   - With a jump, a loss cap D holds only if each venue's deposit × (1 − recovery) ≤ D of the money set aside.
+   - **For the owner:** set aside for stake 1 only money of which losing half at once is acceptable.
+4. **The costs line stands.** The critic read "Kraken 5 bp, HL 4.5 bp" in the strategy card as the measured cost.
+   Those are the taker fees. The card's measured cost on thin Kraken books is 13.5-16.5 bp a side before fees
+   (`experiments/xfund_eea_v1/FINDINGS.md:84-85`, `docs/reviews/recost_20261130.md:9`).
+
+The Kan-Zhou line above is corrected too. It does not bind until a level SD of about 27 points, well above a 30-day
+read's 9.5, because the pair's daily variance is small. Its "simulation test" checks the quadratic approximation of
+growth, not exact log growth.

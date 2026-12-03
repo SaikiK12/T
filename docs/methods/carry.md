@@ -131,7 +131,12 @@ I checked myself on the PDF.
   the lab's own.
 - The rule that pays was chosen from 560 books under a reality check (212 pass every gate). Its threshold looked
   insensitive in one 2024-26 check (A0: 10% against 5% changes +0.06%/yr at 3x; the run behind it, S1, is not in
-  the repo). No round has re-chosen the rule out of sample (rung i).
+  the repo). R541 re-chose it out of sample once (rung i): about half of the past level survived the choice (shrink
+  0.37-0.56 over four decisions), on seen data and before the picks' coins were costed (R542 measures them).
+- The stake is bound by the forward level at real cost and by venue-failure jumps, not by covariance or estimation
+  formulas. Kraken+HL's believed level must clear a bar of 3.8-7.9%/yr at 1x real cost (5.55% at the central
+  inputs) for any stake above 0. A 30-day read has an SE of about 9.5 points a year, so the December reads cannot
+  settle it (`docs/reviews/reading_chain_20261203.md` §8; the December page's addenda of 12-03 and 12-03b).
 - Carry is a common factor (SST: time effects 88%, exchanges 1%), and high carry precedes crashes and sell
   liquidations. Size for that, not for the in-sample variance (Thorp, CLAUDE.md).
 - 91 of 93 lab carry rounds assume taker fills; the field assumes maker fills. Cost is the lever the lab has used
