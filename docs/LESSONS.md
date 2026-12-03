@@ -11,6 +11,27 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L087 · 2026-12-03 · A mean saving was fragile because its misses were fat-tailed, and I first wrote it backwards
+- **What happened.** R543 (`experiments/maker_latency_v1/FINDINGS.md`) found R513's Kraken maker saving gone at a
+  five-minute lag (+4.91 to +0.30 bp). I wrote that 259 orders "carry the whole saving". The critic showed the
+  opposite: 98% of orders save +4.3 bp at any latency; the 259 subtract 4.0 bp when they become misses at about
+  212 bp each (`docs/reviews/room_20261203/critic_r543_findings.md`, row 1). And 196 of them had the first print
+  after 00:00 already past the limit, which points to the decision price, not to resting.
+  - Designing the follow-up (R544), my first rule would have read a level that gives those stale orders a 192 bp
+    miss, when a real order would have executed at once. Its own forecast gave UNSETTLED 0.86, so I turned it into
+    a measurement of the split before the freeze.
+- **What surprised me.** All three of my priors for R543 fell outside their ranges in the same direction
+  (first-candle share 34% against 10-30%; miss cost 212 bp against 20-155). The verdict I forecast held for reasons
+  my ranges did not contain.
+- **What I do differently.**
+  - Before writing what a mean is "made of", decompose it on the units: the part that moves and the part that does
+    not, with both shown.
+  - A cost measured against a benchmark is checked for the benchmark's own error first (here the hourly mark,
+    35 bp from the traded price on these coins).
+  - When a forecast's derived probability of an undecided reading exceeds one half, the rule changes before the
+    freeze (CLAUDE.md step 4 already says so; this is the first time I applied it from a derived number).
+- **Instruction it changes:** none new; L086's rule and CLAUDE.md step 4 cover it.
+
 ## L086 · 2026-12-03 · A reader had answered my question before I asked it; a bar I wrote had no error bar
 - **What happened.**
   - From the Lo-MacKinlay-Zhang reader I took one number: R513's maker saving breaks even at a fill rate of 0.822

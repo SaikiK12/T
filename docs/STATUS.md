@@ -105,6 +105,26 @@
       - les pièces que tiennent ces règles, et leur coût mesuré à la taille de la mise ;
       - le modèle de frais en ordres posés (étape 2) ;
       - la mise conjointe des livres, avec la faillite d'une plateforme (étape 4).
+  - **Lectures en parallèle, suite (03-12 après-midi)** ([chaîne](reviews/reading_chain_20261203.md), §7-8).
+    Sept lectures de plus, en parallèle, vérifiées sur la page là où elles changent une décision : Kan-Zhou,
+    MacLean-Thorp-Ziemba, Lo-MacKinlay-Zhang, les règles d'ADL des plateformes, Grossman-Zhou (via Cherny-Obłój), les
+    faillites des grandes plateformes (surtout des sources de presse), Moallemi-Sağlam (le coût du retard).
+    - **Ce qui limite la mise sur Kraken + HL :** ni la covariance ni l'erreur d'estimation, mais la faillite d'une
+      plateforme. Une mise ne bat le cash que si le niveau qu'on croit dépasse environ 3 à 8 %/an à 1x et au coût
+      réel (5,55 % au centre), selon le taux de faillite supposé et ce que les clients récupèrent.
+    - **Une lecture de 30 jours ne peut pas trancher :** son erreur type est d'environ 9,5 points par an. Les
+      lectures de décembre montreront un échec net et les coûts réels, pas le niveau. Or le niveau baisse : 22 % en
+      échantillon, 8,4 % en octobre, 2,5 % sur la première moitié de novembre. La mise 1 reste une calibration.
+    - **Une faillite passe à travers le stop de 25 % :** elle emporte d'un coup le dépôt sur la plateforme, environ
+      la moitié des 2 000 €. N'y mettre que de l'argent dont on accepte de perdre la moitié d'un coup.
+    - **Les ordres posés sur Kraken (R543) : fragiles.** J'avais d'abord conçu ce test contre un risque de file
+      d'attente que la lecture elle-même écartait ; deux critiques l'ont fait refaire avant le gel. Résultat : avec
+      cinq minutes de retard après la décision, le gain de R513 tombe de +4,9 à +0,3 pb par jambe. 98 % des ordres
+      gagnent toujours environ 4,3 pb, mais 2 % (259 ordres), remplis dans les cinq premières minutes juste avant un
+      grand mouvement, coûtent environ 210 pb chacun s'ils sont manqués. Pour 196 d'entre eux, le marché avait déjà
+      dépassé la limite dès le premier échange après minuit : cela désigne surtout le prix de décision (la marque
+      horaire), pas l'ordre posé ; R544 le mesure sur les échanges à la milliseconde. Les coûts des livres restent au prix preneur
+      ([résultat](../experiments/maker_latency_v1/FINDINGS.md)).
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
     2022) sans rien coûter :
     - les deux jambes doivent afficher le même prix à l'entrée ;
