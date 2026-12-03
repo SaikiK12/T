@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-03T20:00:00+00:00",
+ "last_scored_hour": "2026-12-03T21:00:00+00:00",
  "days_ticketed": 63,
  "BIN": {
   "coverage": {
@@ -72,10 +72,6 @@
    "spot_taker_mean": 0.0006042553191489362
   },
   "held_now": [
-   {
-    "symbol": "EVAAUSDT",
-    "apr": -1.8359501003487821
-   },
    {
     "symbol": "JCTUSDT",
     "apr": 0.3370166661200832
