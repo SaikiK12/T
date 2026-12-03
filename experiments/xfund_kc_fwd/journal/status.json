@@ -1,22 +1,16 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-02T00:49:37.862015+00:00",
+ "updated": "2026-12-03T00:50:15.017133+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.944,
+  "gate": 1.095,
   "kucoin": 1.0
  },
  "data": {
   "gate": {
    "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "kucoin": {
-   "files": 642,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -30,6 +24,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "kucoin": {
+   "files": 642,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -160,13 +160,13 @@
     "spread_in": 0.6733
    }
   ],
-  "scored_days": 41,
+  "scored_days": 42,
   "late_days": 16,
-  "total": 0.0085471555,
-  "total_2x": 0.0057471555,
-  "total_3x": 0.0029471555000000005,
-  "total_close": 0.0084872239,
-  "nw_t": 2.7847196009298094,
+  "total": 0.009219846600000001,
+  "total_2x": 0.0064198466,
+  "total_3x": 0.0036198466000000006,
+  "total_close": 0.009159915000000001,
+  "nw_t": 2.9278812005322186,
   "max_drawdown": -0.0017469192000000003,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -299,16 +299,16 @@
     "spread_in": 0.5265
    }
   ],
-  "scored_days": 41,
+  "scored_days": 42,
   "late_days": 16,
-  "total": 0.005912715400000001,
-  "total_2x": 0.0033227154000000005,
-  "total_3x": 0.0007327153999999994,
-  "total_close": 0.0062197045,
-  "nw_t": 2.1905962069724896,
+  "total": 0.007152914100000001,
+  "total_2x": 0.004562914100000001,
+  "total_3x": 0.0019729140999999997,
+  "total_close": 0.0074599032000000004,
+  "nw_t": 2.132720571759664,
   "max_drawdown": -0.0031965692,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-02"
+ "last_day": "2026-12-03"
 }

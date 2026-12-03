@@ -1,11 +1,11 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-02T01:00:21.951228+00:00",
+ "updated": "2026-12-03T01:01:04.798559+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 0.993
+  "lighter": 1.035
  },
  "data": {
   "mexc": {
@@ -89,12 +89,6 @@
     "spread_in": 0.0847
    },
    {
-    "coin": "VIRTUALUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0789
-   },
-   {
     "coin": "VVVUSDT",
     "long": "mexc",
     "short": "lighter",
@@ -147,18 +141,24 @@
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.1046
+   },
+   {
+    "coin": "ZROUSDT",
+    "long": "mexc",
+    "short": "lighter",
+    "spread_in": 0.106
    }
   ],
-  "scored_days": 40,
+  "scored_days": 41,
   "late_days": 17,
-  "total": -0.0014831705,
-  "total_2x": -0.0041781705,
-  "total_3x": -0.006873170499999999,
-  "total_close": -0.0008381533999999998,
-  "nw_t": -0.9366241797922655,
+  "total": -0.0015933609,
+  "total_2x": -0.0042883609,
+  "total_3x": -0.006983360899999999,
+  "total_close": -0.0009483437999999998,
+  "nw_t": -1.0261112616334271,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-02"
+ "last_day": "2026-12-03"
 }
