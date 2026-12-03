@@ -187,3 +187,7 @@
 
 > Fait ce que tu veux mais moi je te trouve bien trop sur de tes démarche tes pas assez ambitieux sur chacune des méthodes peut être qu'on est pas assez précis sur chacune des choses qu'on essaye ou lire des livres dessus peut palier à ce manque d'informations ou de les retenir ?
 
+## 2026-12-03 08:07 UTC
+
+> So what's left like on books sides and the knowledge on what we can leverage mostly youve discover ways that could help to find an edge or pnl constant etc
+
