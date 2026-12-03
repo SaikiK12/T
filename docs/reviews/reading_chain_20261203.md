@@ -98,6 +98,8 @@ data, and the menu of 240 books was chosen with hindsight.
   help (CASI §7.4: "Which others?"). A covariance of daily returns does not hold that. In the joint sizing, the edge's
   uncertainty should enter as one shared draw of the level per year, not as independent errors per book, so
   diversifying across books does not diversify the decay (Thorp eq. 8.2 assumes the means are known).
+  **Corrected in section 7:** the next-year errors of the 240 books are mostly each book's own; the shared draw is not
+  established.
 - **Step 2, E.** Costs decide whether this is money: the pick's t falls from 3.08 at 2x to 1.89 at 3x, and the NW picks
   are the concentrated K = 3-5 books, which hold the thin coins where taker costs are highest (R498, 33 thin Gate
   contracts hedged on Binance at $5k: 141.8 bp a pair by taker, 34.9 bp by resting the Gate leg,
@@ -114,3 +116,31 @@ data, and the menu of 240 books was chosen with hindsight.
   ranking statistic (NW: ADDS; iid: NEUTRAL). CPCV over the selection itself (many train/test paths, with the
   choice made inside each) is the higher rung. The CSCV PBO reported (0.009) ranks by in-sample Sharpe and says the
   ranking is stable, not the level.
+
+## 7. Second round of readings (2026-12-03 afternoon) and what I checked myself
+Owner, 12:07 UTC: "Continue tes lecture ou autre et fait tes suite si nécessaire tes obliger de taffer en parallèle et
+de faire ça bien". Four readers (steps 2-4) and four scouts (the daily breadth sweep) ran in parallel while I measured
+R541's picks. Reports are in `docs/reviews/room_20261203/`. Two room agents called a tool their rules forbid (a session
+archive call, refused; a documentation index read); neither changed anything.
+
+| Source (report) | What I checked myself | The passage that matters | What it changes |
+|---|---|---|---|
+| Kan-Zhou, JFQA 2007, Zhou's own copy (`reader_kan_zhou.md`) | Eq. 42 on the page image of p. 635 | c* = [(T−N−1)(T−N−4)/(T(T−2))] · [θ²/(θ² + N/T)]; "If Σ is known, then c* will consist only of the second term, which thus accounts for the estimation error in μ̂" | For one book the second term is t²/(t² + 1), the lab's formula (`docs/SIZING_EVIDENCE.md:73`). For K books sized together the penalty is K/T against the combined Sharpe. Their μ̂ ~ N(μ, Σ/T) is sampling error around a fixed mean; the decline R541 measured is the mean moving in time. **Step 4:** the edge to stake is s (time) × c (sampling), two factors, not one |
+| My measurement on R541's 240 books, 2024-01..2026-09 at 2x (seen data, descriptive; scratch `picks/common.py`, `picks/omega.py`) | — | Deviations of each book from its own mean: mean pairwise correlation across books 0.19 by year (3 periods), 0.51 by quarter (12), 0.32 by month (34). But the errors that matter for sizing, a book's next-year net minus s × its past net, are mostly the book's own: the part shared by all books in a year is 0-29% of their variance (0.00 for K = 10-20, 0.29 for K = 3), and for the K = 20 books the year × venue-set cells explain 12%. In 2025 the venue sets moved apart: binance+gate K = 20 books went from −1.05% in sample to +8.83% out of sample while gate+hyperliquid went from +8.52% to −4.37% | **Step 4, not what I first wrote.** I first read R541 as a level error shared by all books. The next-year errors say otherwise: they are large (SD about 11-17 points a year on a 2x net of about 5%) and mostly specific to each book's parameters and venue set. Three years cannot fix the shared part. The joint sizing should carry the measured error covariance (a venue-set block, not one common draw), and K_eff stays an open question (KE1) |
+| MacLean-Thorp-Ziemba 2010 (Berkeley draft); Chopra-Ziemba 1993 through MTZ's Table 1 (`reader_kelly_errors.md`) | Table 1's rows in the draft's text | Errors in means cost 5.4, 22.5 and 56.8 times errors in covariances at risk tolerance 25, 50 and 75 ("about 20:2:1"); fractional Kelly α = 1/(1 − δ) holds for lognormal assets only | The reader's arithmetic, which I checked: if the true mean is s × the in-sample mean, half Kelly on the in-sample mean is 0.5/s = 0.89-1.35 times true Kelly at s 0.37-0.56. **Half Kelly alone is no margin.** The lab's rule (halve the edge, then half Kelly) is 0.25/s = 0.45-0.68 of true Kelly, which is where the margin is. Chopra-Ziemba itself has no legal copy found |
+| Lo-MacKinlay-Zhang, NBER w6257 (`reader_limit_fills.md`) | R513's rows (`experiments/passive_kraken_v1/results/rows.parquet`), thin coins at H = 6 h, 12,376 orders | Touch-based fills "vastly underestimate" execution times; filled orders cost −9.29 bp, unfilled +155.44, taker 20.01, fill rate 0.852 | **Step 2:** the maker saving breaks even at a fill rate of 0.822. A shortfall of 3 points (queue, latency, cancels) erases it, and each point costs at most 1.65 bp (the marginal misses are milder than the average miss). The decisive observation is real fills (open question N2, the owner's act); the desk analogue is a fill-by-distance ladder on R513's candles |
+| Venue rule pages, 10 Oct 2025 (`reader_squeeze_adl.md`) | Hyperliquid's ADL page, fetched and read verbatim. Binance's and Gate's pages refused my fetch; their quotes came through a summarising fetch | Hyperliquid ranks winners by "(mark_price / entry_price) * (notional_position / account_value)" and closes them "at the previous mark price". Binance ranks by PnL% × effective leverage and closes at the bankruptcy price; Gate ranks by Return % / MMR (not byte-checked) | **Step 3 (my inference):** the venues that rank by leverage put a leg held at leverage 1-2 at the back of the queue. So for the stake (leverage ≤ 1.5) the jump is the losing leg's liquidation and the venue's failure, not ADL. The 10 Oct 2025 cascade (Chitra, arXiv 2512.01112, as the reader quotes it, not checked by me: about $2.1bn liquidated in 12 minutes; 34,983 ADL executions on Hyperliquid) is the stress case to replay on held highs and lows |
+
+**The breadth sweep (four families).** Every candidate came back with a prior of 0.03-0.3 and either no data held or a
+cost of the same size as the gross:
+- **Rates:** Treasury auction concessions (NY Fed SR 299, abstract only), TLT held, P 0.10. Euro index extension: rule
+  text unread, no data. €STR reporting-day turns: a cost, not income.
+- **DeFi rates:** most of the family is already done (R412, R413, R483, R488). Left: a Boros floor-band split on
+  Hyperliquid, data held, about an hour, small value.
+- **Plumbing:** ETF creation mode at the 16:00 New York NAV (extends M304), no flow data held. The R529 "conflict" it
+  flagged is already settled in `label_caveats.md` (FAIL).
+- **Options:** covered-call ETP funds' weekly sales (Amplify BAGY prospectus); AUM not found; US-listed.
+
+None beats finishing the carry chain, whose base rate is 0.55. The register gains the three rows that change a
+decision: MK1 (maker fragility), J1 (stress replay on 10 Oct 2025) and KE1 (the structure of level errors in the
+joint sizing).

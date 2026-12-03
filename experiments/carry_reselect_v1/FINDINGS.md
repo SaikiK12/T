@@ -97,6 +97,9 @@
     are the book's own later years, not its neighbours.
   - So, as a lead, the sizing shrink is a time haircut, measured at 0.37-0.56 on this seen window, and not an
     empirical-Bayes pull toward the mean book.
+  - **Checked later the same day** (`docs/reviews/reading_chain_20261203.md` §7): the shared move is in the averages.
+    Book by book, the next-year errors are mostly each book's own (the part shared by all books in a year is 0-29% of
+    their variance), and in 2025 the binance+gate books rose while the Hyperliquid books fell.
 - **The ranking statistic decides the verdict.** By NW t the picks were K = 20 in 2023, then concentrated books (K = 3
   or 5) with higher nets, and the selection adds. By iid t the picks were K = 3, 10, 20 and 20, with lower nets, and
   the selection is neutral. The NW ranking was fixed before the run (the pre-freeze critic's row 15), but a rule change

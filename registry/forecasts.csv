@@ -93,3 +93,6 @@ F091,resolve,R541-adds,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,1,
 F092,resolve,R541-hurts,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,0,no difference below -2.24
 F093,resolve,R541-s,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,0,s = 0.556
 F094,resolve,R541-pbo,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,1,PBO 0.009 on the 240 books
+F095,forecast,R542-nw-cash,2026-12-03,R542 NW_GH reads CLEARS_CASH at $250 (as measured),0.55,experiments/pick_costs_v1/PREREG.md,,
+F096,forecast,R542-nw-fails,2026-12-03,R542 NW_GH reads FAILS at $250 (as measured),0.15,experiments/pick_costs_v1/PREREG.md,,
+F097,forecast,R542-r275-zero,2026-12-03,R542 R275_BEST reads CLEARS_ZERO at $250 (shrunk),0.75,experiments/pick_costs_v1/PREREG.md,,

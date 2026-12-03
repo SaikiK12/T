@@ -191,3 +191,11 @@
 
 > So what's left like on books sides and the knowledge on what we can leverage mostly youve discover ways that could help to find an edge or pnl constant etc
 
+## 2026-12-03 08:55 UTC
+
+> Essaye de corréler tes suite et essaies avc des livres à lire
+
+## 2026-12-03 12:07 UTC
+
+> Continue tes lecture ou autre et fait tes suite si nécessaire tes obliger de taffer en parallèle et de faire ça bien
+
