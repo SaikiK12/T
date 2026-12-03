@@ -129,6 +129,29 @@ a { color: var(--run); }
     <div class="src">docs/reviews/approach_20261124.md §4 ; scripts/base_rates.py</div>
   </section>
 
+  <section aria-labelledby="h-yield">
+    <h2 id="h-yield">Ce que rapporte chaque edge, par jour</h2>
+    <p class="sub">Net de frais, en points de base du capital (1 pb = 0,01 %) et en euros sur 2 000 € sans levier. Au levier 1,5 de la mise 1, gains et pertes sont multipliés par 1,5. La barre est le cash (1,13 pb, 0,23 € par jour) ; le point mort de la mise est 1,52 pb. Dernière mesure d'A1 : 15-11-2026.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Edge</th><th>Période</th><th>Par jour</th><th>€ par jour</th><th>Par mois</th></tr></thead>
+        <tbody>
+          <tr><td>Cash (T-bill 4,13 %/an)</td><td>—</td><td class="n">1,13 pb</td><td class="n">0,23 €</td><td class="n">+0,34 %</td></tr>
+          <tr><td>Point mort de la mise (faillite de plateforme comptée)</td><td>—</td><td class="n">1,52 pb</td><td class="n">0,30 €</td><td class="n">+0,46 %</td></tr>
+          <tr><td>Portage Kraken + Hyperliquid (A1), frais 3x (proche du coût réel)</td><td>déc. 2025 → 15 nov. 2026 ; règle choisie sur cette période</td><td class="n">5,68 pb</td><td class="n">1,14 €</td><td class="n">+1,7 % (11 mois pleins sur 11 positifs)</td></tr>
+          <tr><td>A1, pire jour au levier 1,5 de la mise</td><td>même période</td><td class="n">−71 pb</td><td class="n">−14,2 €</td><td>une faillite de plateforme emporte le dépôt d'un coup</td></tr>
+          <tr><td>A1 mois par mois, frais 3x</td><td>janv. / juil. / sept. / oct. / 1-15 nov.</td><td class="n">14,0 / 3,1 / 3,1 / 1,8 / −1,3 pb</td><td class="n">2,80 / 0,62 / 0,62 / 0,36 / −0,26 €</td><td>baisse de 0,9 pb par jour chaque mois (erreur type 0,2)</td></tr>
+          <tr><td>Les 12 paires de portage, poids égaux, frais 1x</td><td>2021 → sept. 2026, dans l'échantillon</td><td class="n">2,13 pb</td><td class="n">0,43 €</td><td class="n">+0,65 % (63 mois sur 69 positifs)</td></tr>
+          <tr><td>Les mêmes, hors échantillon</td><td>1er oct. → 16 nov. 2026</td><td class="n">0,22 pb (t 0,25)</td><td class="n">0,04 €</td><td>à 3x : −0,52 pb</td></tr>
+          <tr><td>Choix annuel de la règle (R541)</td><td>2023-2026, menu choisi après coup</td><td class="n">2,27 pb à 2x · 1,43 pb à 3x (t 1,89)</td><td class="n">0,45 € · 0,29 €</td><td class="n">+0,69 % · +0,43 %</td></tr>
+          <tr><td>Retour du week-end sur actions (B3), 3 h par semaine</td><td>dans l'échantillon (18 + 6 week-ends) ; en papier dès le 04-12</td><td class="n">+22 à +52 pb par week-end, sur le montant tradé ; ≈ 1,6 à 3,7 pb par jour si l'argent ne fait rien d'autre (estimation)</td><td class="n">≈ 0,31 à 0,74 €</td><td></td></tr>
+          <tr><td>Le reel @ayaantrades (options)</td><td>« un mois », sans dates</td><td class="n">≈ +7 % par jour</td><td></td><td class="n">+312 %</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="src">docs/reviews/yields_20261203.md · experiments/xfund_eea_v1/results/daily.csv · gap_breadth_v1 · gap_breadth_ext_v1 · carry_reselect_v1 · xyzbal_fwd/PREREG.md</div>
+  </section>
+
   <section aria-labelledby="h-strat">
     <h2 id="h-strat">Les stratégies</h2>
     <p class="sub">Chiffres en échantillon sauf mention. Un chiffre en échantillon ne suffit pas pour l'argent : seules les lectures papier de décembre décident.</p>
