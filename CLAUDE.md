@@ -233,6 +233,10 @@ not to add process.
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window. Check
      where each venue's day starts before trusting a loader.
+   - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
+     loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
+     or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
+     candles with the venue's raw trades before a rule uses them.
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the

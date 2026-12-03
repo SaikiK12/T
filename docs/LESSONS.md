@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L088 · 2026-12-03 · A fill rule in three lanes counted trades from before the order; one window of raw trades showed it
+- **What happened.** R544 (`experiments/maker_seconds_v1/FINDINGS.md`) fetched Kraken's raw executions around
+  00:00 to split R543's first-candle drop. For 136 of 259 "fills", no trade in the first five minutes reached the limit, nor any later candle.
+  - Kraken's five-minute candle opens at the previous candle's close: 477,848 of 477,848 consecutive pairs of candles. MEXC's hourly
+    candles do too: 258,336 of 258,336 pairs (the room's audit, which I re-measured).
+  - R513's PASS (+4.91 bp), R543's diagnostics and R514's sealed forward rule all read high and low against a limit.
+    So they credit the last trade before the order.
+  - A candle-only bound turns R513's decided cell to −8.29 bp; 91% of the flags checked were false (a selected set; the room's critic corrected six of my sentences, `room_20261203/critic_r544_findings.md`). R545 measures
+    it on executions. R546, frozen before R514's read, re-evaluates R514 the same way.
+- **What surprised me.**
+  - The flaw sat in a PASS for two weeks, through two lanes built on it and a forward lane, and through my own
+    reading of R543. There I called the carried open "the first print after 00:00" and built a decision-price story
+    on it.
+  - It came out only because a narrower question needed the raw trades.
+  - My forecast F106 said P 0.00 and happened.
+- **What I do differently.**
+  - Before a rule reads a field of a venue's data (a candle's open, high, low or time; a funding timestamp), compare
+    one window with the venue's raw records.
+  - A fill or touch rule on candles is suspect at the first candle after the decision, by construction.
+  - No forecast is written at 0 or 1.
+- **Instruction it changes:** `CLAUDE.md` step 4 gains the rule on data fields, promoted at once. This is the second
+  loader convention (the venue's day start was the first), so it is promoted, not only noted.
+
 ## L087 · 2026-12-03 · A mean saving was fragile because its misses were fat-tailed, and I first wrote it backwards
 - **What happened.** R543 (`experiments/maker_latency_v1/FINDINGS.md`) found R513's Kraken maker saving gone at a
   five-minute lag (+4.91 to +0.30 bp). I wrote that 259 orders "carry the whole saving". The critic showed the
