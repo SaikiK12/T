@@ -11,6 +11,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L085 · 2026-12-03 · Two models I nearly built did not bind; one aggregate misled me about the units
+- **What happened.**
+  - The owner asked for parallel work done well (12:07 UTC). Four readers (Kan-Zhou, MacLean-Thorp-Ziemba,
+    Lo-MacKinlay-Zhang, the venues' ADL rules) and four scouts ran while I measured R541's picks and froze R542.
+  - From R541's averages (the pick and the equal-weight book fell together in 4 of 4 years), I wrote that the books
+    share one level error a year and that diversifying cannot shrink it. Within the hour, the books' own next-year
+    errors said otherwise:
+    - the part shared by all books in a year is 0-29% of the variance;
+    - in 2025, the binance+gate books rose while the Hyperliquid books fell (`reading_chain_20261203.md` §7).
+  - I then set out to build a joint sizing with that error structure. Running the stake tool first showed that
+    neither the covariance nor the Kan-Zhou estimation factor binds for Kraken + Hyperliquid: the venue-failure jump
+    does. The stake question reduced to one number, a forward level of 5.55% a year at 1x and real cost (§8, and the
+    December page's addendum).
+- **What surprised me.**
+  - A same-sign move of two averages says nothing about how errors are shared among the units inside them. The
+    critic of R541 did not catch it, because I wrote it after the critic.
+  - The most-read sizing formulas (Thorp's eq. 8.2, Kan-Zhou's c*) were the ones that mattered least here.
+- **What I do differently.**
+  - A claim about structure (shared, common, diversifiable) is checked on the units it will be used on, not on
+    their averages.
+  - Before building a model for an input, I run the existing tool with that input at its extremes. If the output does
+    not move, the model is not the next step.
+- **Instruction it changes:** none yet. The second habit is close to "Small before big"; if it recurs, it becomes a
+  line under chain step 2 ("name the binding constraint").
+
 ## L084 · 2026-12-03 · "Held" data had changed under a frozen round, and a critic before the freeze found more than one after it
 - **What happened.**
   - The owner asked me to tie each next step to a book to read (`docs/reviews/reading_chain_20261203.md`). Step 1,

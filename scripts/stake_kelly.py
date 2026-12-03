@@ -72,6 +72,24 @@ LAM_VENUE = {v: venue_hazard(*x) for v, x in VENUES.items()}
 LAM_ADJUSTED = {**LAM_VENUE, "deribit": LAM_VENUE["kraken"]}
 
 
+def kz_scale(L, m, s, sd_level, r=R_CASH):
+    """Kan-Zhou (2007, JFQA, eq. 42, its second term) with a general error in the mean: the plug-in fraction
+    (L m - r) / (L s)^2, computed from an estimate of m whose error has standard deviation sd_level (a year, at 1x),
+    should be scaled by c* = theta^2 / (theta^2 + (sd_level / s)^2), theta = (L m - r) / (L s).
+    With sd_level = s / sqrt(T) this is their theta^2 / (theta^2 + N / T) at N = 1. Derivation (mine): with
+    w = c * mu_hat / Sigma, E[g] = c theta^2 - c^2 (theta^2 + tr(Sigma^-1 Omega)) / 2. Returns 0 when L m <= r."""
+    ex = L * m - r
+    if ex <= 0:
+        return 0.0
+    th2 = (ex / (L * s)) ** 2
+    return th2 / (th2 + (sd_level / s) ** 2)
+
+
+def plug_in(L, m, s, r=R_CASH):
+    """Thorp's fraction of wealth (L m - r) / (L s)^2 without jumps, uncapped."""
+    return (L * m - r) / (L * s) ** 2
+
+
 def break_even_lam(L, m, rec=0.0, r=R_CASH):
     """The venue failure rate a year at which a small stake stops adding growth (negative: never worth it)."""
     return (L * m - r) / (1.0 - rec)
@@ -102,6 +120,8 @@ def main(argv=None):
     ap.add_argument("--L", type=float, default=2.0)
     ap.add_argument("--lam", default="0.03", help="failures a year per venue, or 'models' / 'adjusted' for the per-venue rates")
     ap.add_argument("--rec", type=float, default=0.0, help="share of a failed venue's deposit recovered")
+    ap.add_argument("--level-sd", type=float, help="standard deviation of the estimate of m (a year, at 1x): adds "
+                                                   "Kan-Zhou's scaling of the plug-in fraction")
     a = ap.parse_args(argv)
     lam = {"models": LAM_VENUE, "adjusted": LAM_ADJUSTED}.get(a.lam) or float(a.lam)
     if a.m is not None:
@@ -112,6 +132,10 @@ def main(argv=None):
             "break_even_lam_pct": 100 * break_even_lam(a.L, a.m, a.rec),
             "expected_loss_pct_a_year_at_phi_1": 100 * sum((lam.get(v, 0) if isinstance(lam, dict) else lam) * d
                                                           for v, d in SHARES.items()) * (1 - a.rec)}
+        if a.level_sd is not None:
+            c = kz_scale(a.L, a.m, s, a.level_sd)
+            out.update({"kz_c": c, "plug_in": plug_in(a.L, a.m, s), "phi_kz": min(1.0, c * max(0.0, plug_in(a.L, a.m, s))),
+                        "phi_final": min(phi, min(1.0, c * max(0.0, plug_in(a.L, a.m, s))))})
         print(out)
         return out
     rows = table(a.base)

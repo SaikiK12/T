@@ -144,3 +144,30 @@ cost of the same size as the gross:
 None beats finishing the carry chain, whose base rate is 0.55. The register gains the three rows that change a
 decision: MK1 (maker fragility), J1 (stress replay on 10 Oct 2025) and KE1 (the structure of level errors in the
 joint sizing).
+
+## 8. Step 4 restated by the readings (my arithmetic, `scripts/stake_kelly.py`, 11 tests)
+- **What the readings say together.** For a stake fixed in advance, log growth is linear in the true level. So
+  year-to-year swings of the level do not lower expected growth by themselves. Three things do:
+  - the error in the estimate of the level (Kan-Zhou's c*, now `stake_kelly.kz_scale`, with a simulation test that it
+    maximises expected growth);
+  - the jumps (a venue failing, a leg liquidated);
+  - the variance term at leverage.
+  Thorp's eq. 8.2 on the daily covariance belongs to the third, and is the smallest of the three here.
+- **For Kraken + Hyperliquid** (the only pair the December mapping would stake), at leverage 1.5:
+
+  | Level at 1x | Recovery after a failure | Stake (share of the money set aside) | Gain over the 4.13% bill |
+  |---|---|---|---|
+  | 7.5% (R535, Oct-Nov at 1x) | 0 / 47% | 0.79 / 1.00 | +1.3 / +4.4 %/yr |
+  | 6.0% (the December page's halved autumn level) | 0 / 47% | 0.26 / 1.00 | +0.1 / +2.2 %/yr |
+  | 3.5% (R535 at 3x) | either | 0 | 0 |
+
+  The Kan-Zhou factor does not bind (c* × the plug-in fraction stays above 1 at level errors up to 5 points), because
+  the pair's daily SD is only 3.4% a year at 1x. **The venue failure binds.**
+- **The break-even:** 5.55% a year at 1x and real cost (4.23% with recovery). It is now written into the December page
+  as an addendum, before any read.
+- **For the three forward pairs as one basket** (`BASES["3 forward pairs"]`, in-sample 6.67% at 1x), any haircut of
+  0.37-0.56 leaves the stake at 0 under the venue model, except at leverage 2 with 47% recovery and a haircut of 0.5 or more. The basket's Deribit and Bitfinex pairs dilute it, and the
+  December mapping already stakes Kraken + Hyperliquid only.
+- **So step 4 needs no new covariance model yet.** Its decisive input is the forward level at real cost, which the
+  December reads deliver, together with the recovery assumption. KE1 stays open but drops in value: a joint sizing
+  matters only once a second book clears the bar.

@@ -57,6 +57,27 @@ class Kelly(unittest.TestCase):
         self.assertAlmostEqual(out["break_even_lam_pct"], 100 * (0.08 - sk.R_CASH))
         self.assertGreater(out["phi_star"], 0)
 
+    def test_kz_scale_reduces_to_kan_zhou(self):
+        L, m, s, T = 2.0, 0.06, 0.03, 3.0
+        th2 = ((L * m - sk.R_CASH) / (L * s)) ** 2
+        self.assertAlmostEqual(sk.kz_scale(L, m, s, s / math.sqrt(T)), th2 / (th2 + 1 / T))
+        self.assertEqual(sk.kz_scale(1.0, 0.03, s, 0.01), 0.0)          # no excess over cash
+
+    def test_kz_scale_maximises_expected_growth(self):
+        import numpy as np
+        L, m, s, sd = 2.0, 0.05, 0.02, 0.03
+        rng = np.random.default_rng(0)
+        mhat = m + sd * rng.standard_normal(200_000)
+        mu, S = L * m - sk.R_CASH, (L * s) ** 2
+        grid = np.linspace(0.0, 0.5, 501)
+        eg = [np.mean(c * (L * mhat - sk.R_CASH) / S * mu - 0.5 * (c * (L * mhat - sk.R_CASH) / S) ** 2 * S) for c in grid]
+        self.assertAlmostEqual(grid[int(np.argmax(eg))], sk.kz_scale(L, m, s, sd), delta=0.005)
+
+    def test_one_scenario_with_level_sd(self):
+        out = sk.main(["--m", "0.0333", "--s", "0.0199", "--L", "2", "--lam", "0.02", "--level-sd", "0.05"])
+        self.assertLessEqual(out["phi_final"], out["phi_star"])
+        self.assertGreater(out["kz_c"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

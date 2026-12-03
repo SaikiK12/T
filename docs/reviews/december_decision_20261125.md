@@ -163,3 +163,23 @@ From `docs/reviews/reflection_20261126_tail.md`, as corrected by the room's crit
     there).
   - It buys live fills, live funding and the tax paperwork, which any scaling decision needs and paper cannot give.
   - The exception is for that measurement, not for the edge. It does not extend to any larger amount.
+
+## Addendum 2026-12-03 (written before any December read): the level at real cost that a stake must clear
+The mapping above is unchanged. This adds one number to read beside each pass, from the reading chain's step 4
+(`docs/reviews/reading_chain_20261203.md` §8).
+- **The break-even level.** In `scripts/stake_kelly.py`, a stake adds expected growth only if
+  L × m − r > λ × (1 − recovery). Here L = 1.5 and r = 4.13%. λ is Kraken's and Hyperliquid's adjusted closure rates
+  averaged (2.85% and 5.53% a year).
+  - **The Kraken + Hyperliquid book must net at least 5.55% a year at 1x, at real cost** with no recovery after a
+    failure, or 4.23% with the 47% average recovery.
+  - Below that, the optimal stake is zero whatever the pass's t.
+- **What R535 already showed** (October-November, seen through R508): +7.5% a year at 1x and +3.5% at 3x
+  (`docs/strategies/STRATEGY_BOOK.md`, A1). Real costs are 2-3x the 1x assumption, so the measured autumn level sits
+  near the bar, not above it.
+- **What changes in the reading.** A pass of R523, R527 or R510 says the funding spread is still paid. The stake
+  needs the pass's net at measured costs (the journals record them) against 5.55% (4.23% with recovery). If the net
+  is below, the €2,000 calibration stake is still possible as a measurement of fills and costs, but not as an
+  expected gain over cash.
+- **The Kan-Zhou scaling** (estimation error in the level, `stake_kelly.kz_scale`) does not bind here. Kraken + HL's
+  daily-return SD is 3.4% a year at 1x, so the uncorrected fraction is far above 1 at any level SD up to 5 points. The
+  venue-failure jump binds first.
