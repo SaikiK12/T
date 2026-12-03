@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-03T00:00:00+00:00",
+ "last_scored_hour": "2026-12-03T01:00:00+00:00",
  "days_ticketed": 63,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.01432006900421072,
+  "market_mean_apr_now": 0.014494855442034316,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
