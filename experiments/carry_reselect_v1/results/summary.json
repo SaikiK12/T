@@ -1,0 +1,386 @@
+{
+  "reproduction": {
+    "ok": true,
+    "max_diffs": {
+      "ann_1x_pct": 0.0,
+      "ann_2x_pct": 0.0,
+      "t_1x": 0.0,
+      "t_nw_1x": 0.0,
+      "half1_bp": 0.0,
+      "half2_bp": 0.0,
+      "recent_bp": 0.0,
+      "trades": 0.0
+    },
+    "pass_flags_differing": 3
+  },
+  "verdict": "PICK_PAYS / SELECTION_ADDS",
+  "t1": "PICK_PAYS",
+  "selection": "SELECTION_ADDS",
+  "tests": {
+    "t_pick1": 3.080074695123386,
+    "mean_pick1": 0.00022700846669101537,
+    "t_pick1_minus_ew": 2.7421683987437553,
+    "t_top10_minus_ew": 2.584473082863967,
+    "days_t1": 1369,
+    "days_selection": 1004
+  },
+  "pooled_2x": {
+    "pick1": {
+      "n": 1369,
+      "ann_pct": 8.28580903422206,
+      "t_nw": 3.080074695123386,
+      "t_nw_lag10": 3.268372758940871,
+      "t_nw_lag40": 2.9305063165563197
+    },
+    "top10": {
+      "n": 1369,
+      "ann_pct": 7.6265114738677875,
+      "t_nw": 2.918929388650801,
+      "t_nw_lag10": 3.333812577749199,
+      "t_nw_lag40": 2.6716514988729236
+    },
+    "ew": {
+      "n": 1369,
+      "ann_pct": 1.7643887233417008,
+      "t_nw": 1.0251362077798516,
+      "t_nw_lag10": 1.0658198709798508,
+      "t_nw_lag40": 0.9631541677333655
+    }
+  },
+  "pooled_3x": {
+    "pick1": {
+      "n": 1369,
+      "ann_pct": 5.20450519211103,
+      "t_nw": 1.8851415281261348,
+      "t_nw_lag10": 2.0114594846013754,
+      "t_nw_lag40": 1.786860432135194
+    },
+    "top10": {
+      "n": 1369,
+      "ann_pct": 5.289747166800585,
+      "t_nw": 2.0088666120681524,
+      "t_nw_lag10": 2.2980759686910743,
+      "t_nw_lag40": 1.8381283221676539
+    },
+    "ew": {
+      "n": 1369,
+      "ann_pct": -3.541824324414263,
+      "t_nw": -2.0431813823681764,
+      "t_nw_lag10": -2.121831110697224,
+      "t_nw_lag40": -1.9334972913015531
+    }
+  },
+  "selection_window_2x": {
+    "pick1": {
+      "n": 1004,
+      "ann_pct": 11.293340292878487,
+      "t_nw": 3.1785268386119645,
+      "t_nw_lag10": 3.333200642401341,
+      "t_nw_lag40": 3.091912160279369
+    },
+    "top10": {
+      "n": 1004,
+      "ann_pct": 10.18725028556773,
+      "t_nw": 2.9392603429599498,
+      "t_nw_lag10": 3.335227991836568,
+      "t_nw_lag40": 2.7276708040960447
+    },
+    "ew": {
+      "n": 1004,
+      "ann_pct": 3.869103469032409,
+      "t_nw": 1.7374542477471053,
+      "t_nw_lag10": 1.7814405013303805,
+      "t_nw_lag40": 1.6754502458598315
+    }
+  },
+  "decisions": [
+    {
+      "date": "2023-01-01",
+      "hold_to": "2024-01-01",
+      "hold_days": 365,
+      "eligible": 80,
+      "pick1": "binance+gate L14d th5% K20",
+      "top10": [
+        "binance+gate L14d th5% K20",
+        "binance+gate L14d th5% K10",
+        "binance+gate L14d th10% K20",
+        "binance+gate L14d th5% K5",
+        "binance+gate L14d th10% K5",
+        "binance+gate L14d th10% K10",
+        "binance+gate L7d th5% K10",
+        "binance+gate L7d th10% K5",
+        "binance+gate L14d th20% K20",
+        "binance+gate L14d th20% K10"
+      ],
+      "pick1_trailing_t": 6.710219672387393,
+      "is_ann_pick1_pct": 8.277980243229901,
+      "oos_ann_pick1_pct": 0.013038119999999806,
+      "oos_ann_top10_pct": 0.5827258109999998,
+      "oos_ann_ew_pct": -4.02501841275,
+      "is_ann_top10_pct": 10.527080321466856,
+      "is_ann_ew_pct": 5.746886848233428,
+      "eb_pred_ann_pick1_pct": 8.168579779239613,
+      "eb_mu0_ann_pct": 3.8241011508803315,
+      "eb_tau_ann_pct": 7.774042280067278,
+      "pick1_oos_rank_pct": 55.00000000000001,
+      "pick1_oos_t_nw": 0.015490126785099175
+    },
+    {
+      "date": "2024-01-01",
+      "hold_to": "2025-01-01",
+      "hold_days": 366,
+      "eligible": 240,
+      "pick1": "gate+hyperliquid L3d th20% K3",
+      "top10": [
+        "gate+hyperliquid L3d th20% K3",
+        "binance+hyperliquid L7d th5% K10",
+        "gate+hyperliquid L14d th10% K5",
+        "gate+hyperliquid L7d th20% K3",
+        "gate+hyperliquid L14d th20% K5",
+        "gate+hyperliquid L14d th20% K3",
+        "binance+hyperliquid L14d th20% K5",
+        "binance+hyperliquid L3d th5% K3",
+        "binance+hyperliquid L7d th5% K5",
+        "gate+hyperliquid L3d th10% K5"
+      ],
+      "pick1_trailing_t": 9.994696760872612,
+      "is_ann_pick1_pct": 24.17670892801724,
+      "oos_ann_pick1_pct": 9.137132988934429,
+      "oos_ann_top10_pct": 9.364570151420764,
+      "oos_ann_ew_pct": 2.1866718080840157,
+      "is_ann_top10_pct": 22.119612505648302,
+      "is_ann_ew_pct": 12.92808212959338,
+      "eb_pred_ann_pick1_pct": 22.956460393066717,
+      "eb_mu0_ann_pct": 6.25724804602368,
+      "eb_tau_ann_pct": 8.948523972965008,
+      "pick1_oos_rank_pct": 88.75,
+      "pick1_oos_t_nw": 2.922271746105077
+    },
+    {
+      "date": "2025-01-01",
+      "hold_to": "2026-01-01",
+      "hold_days": 365,
+      "eligible": 240,
+      "pick1": "gate+hyperliquid L14d th20% K5",
+      "top10": [
+        "gate+hyperliquid L14d th20% K5",
+        "gate+hyperliquid L7d th5% K5",
+        "binance+hyperliquid L14d th5% K5",
+        "gate+hyperliquid L14d th10% K5",
+        "binance+hyperliquid L14d th20% K5",
+        "binance+hyperliquid L14d th5% K3",
+        "gate+hyperliquid L14d th20% K3",
+        "gate+hyperliquid L14d th10% K10",
+        "gate+hyperliquid L14d th5% K10",
+        "gate+hyperliquid L3d th5% K3"
+      ],
+      "pick1_trailing_t": 7.9787241275717475,
+      "is_ann_pick1_pct": 16.119744101618398,
+      "oos_ann_pick1_pct": 8.445807579999999,
+      "oos_ann_top10_pct": 3.5159214579999984,
+      "oos_ann_ew_pct": 2.585280336333329,
+      "is_ann_top10_pct": 14.74327096181344,
+      "is_ann_ew_pct": 6.946591666388661,
+      "eb_pred_ann_pick1_pct": 15.03341752397882,
+      "eb_mu0_ann_pct": 4.1706693632236975,
+      "eb_tau_ann_pct": 6.388727244267497,
+      "pick1_oos_rank_pct": 79.16666666666666,
+      "pick1_oos_t_nw": 2.3165039783246058
+    },
+    {
+      "date": "2026-01-01",
+      "hold_to": "2026-10-01",
+      "hold_days": 273,
+      "eligible": 240,
+      "pick1": "binance+hyperliquid L7d th5% K3",
+      "top10": [
+        "binance+hyperliquid L7d th5% K3",
+        "binance+hyperliquid L14d th5% K3",
+        "binance+hyperliquid L14d th10% K3",
+        "gate+hyperliquid L14d th20% K5",
+        "gate+hyperliquid L14d th5% K5",
+        "binance+hyperliquid L14d th20% K3",
+        "gate+hyperliquid L14d th20% K3",
+        "gate+hyperliquid L14d th10% K5",
+        "binance+hyperliquid L7d th10% K3",
+        "binance+hyperliquid L14d th5% K10"
+      ],
+      "pick1_trailing_t": 7.336459782938125,
+      "is_ann_pick1_pct": 9.650781327737226,
+      "oos_ann_pick1_pct": 17.991220561904765,
+      "oos_ann_top10_pct": 20.209726297142854,
+      "oos_ann_ew_pct": 7.84113801607371,
+      "is_ann_top10_pct": 10.646298549158436,
+      "is_ann_ew_pct": 4.522527307122741,
+      "eb_pred_ann_pick1_pct": 9.398413359718075,
+      "eb_mu0_ann_pct": 4.68220684334963,
+      "eb_tau_ann_pct": 5.686633323207989,
+      "pick1_oos_rank_pct": 80.0,
+      "pick1_oos_t_nw": 1.615277767258588
+    }
+  ],
+  "realized_shrink_pick1": 0.5563561826623385,
+  "predictor_mae_ann_pct": {
+    "in_sample": 9.933612425129056,
+    "half": 4.617427005686722,
+    "eb_posterior": 9.338904697797014
+  },
+  "by_year": {
+    "2023": {
+      "pick1": {
+        "ann_pct": 0.024479446978021718,
+        "t_nw": 0.028787490758904292
+      },
+      "top10": {
+        "ann_pct": 0.6013246648351648,
+        "t_nw": 0.5983817333792218
+      },
+      "ew": {
+        "ann_pct": -3.974018473094093,
+        "t_nw": -3.3641380079827266
+      },
+      "pick1_minus_ew": {
+        "ann_pct": 3.998497920072116,
+        "t_nw": 5.603252987836292
+      },
+      "top10_minus_ew": {
+        "ann_pct": 4.575343137929258,
+        "t_nw": 7.684428848058016
+      }
+    },
+    "2024": {
+      "pick1": {
+        "ann_pct": 9.095653770628417,
+        "t_nw": 2.91295170702591
+      },
+      "top10": {
+        "ann_pct": 9.323128030478141,
+        "t_nw": 4.227390667844272
+      },
+      "ew": {
+        "ann_pct": 2.0931165816063286,
+        "t_nw": 0.9755041336104491
+      },
+      "pick1_minus_ew": {
+        "ann_pct": 7.002537189022087,
+        "t_nw": 4.598733504491402
+      },
+      "top10_minus_ew": {
+        "ann_pct": 7.230011448871814,
+        "t_nw": 7.419758771685416
+      }
+    },
+    "2025": {
+      "pick1": {
+        "ann_pct": 8.44864016,
+        "t_nw": 2.3171736293637353
+      },
+      "top10": {
+        "ann_pct": 3.498540590999999,
+        "t_nw": 1.4739049407423732
+      },
+      "ew": {
+        "ann_pct": 2.577376565333329,
+        "t_nw": 0.8606610924831485
+      },
+      "pick1_minus_ew": {
+        "ann_pct": 5.87126359466667,
+        "t_nw": 1.4053542031214559
+      },
+      "top10_minus_ew": {
+        "ann_pct": 0.9211640256666715,
+        "t_nw": 0.28590917264011784
+      }
+    },
+    "2026": {
+      "pick1": {
+        "ann_pct": 17.962040549999998,
+        "t_nw": 1.6182653625398549
+      },
+      "top10": {
+        "ann_pct": 20.1918972804927,
+        "t_nw": 1.773661507243334
+      },
+      "ew": {
+        "ann_pct": 7.86557580746882,
+        "t_nw": 1.2345208312223834
+      },
+      "pick1_minus_ew": {
+        "ann_pct": 10.09646474253118,
+        "t_nw": 1.275927892013466
+      },
+      "top10_minus_ew": {
+        "ann_pct": 12.326321473023881,
+        "t_nw": 1.6736753474484494
+      }
+    }
+  },
+  "placebo": {
+    "all_years": {
+      "random_mean_ann_pct_p5_p50_p95": [
+        -7.847667203193938,
+        0.6656403191928411,
+        13.02616927100072
+      ],
+      "share_random_ge_pick1": 0.118,
+      "share_random_ge_top10": 0.132
+    },
+    "selection_window": {
+      "random_mean_ann_pct_p5_p50_p95": [
+        -8.03898600789093,
+        2.7523215484561754,
+        18.874680673281887
+      ],
+      "share_random_ge_pick1": 0.128,
+      "share_random_ge_top10": 0.154
+    }
+  },
+  "iid_ranking": {
+    "picks": [
+      "binance+gate L14d th5% K3",
+      "binance+hyperliquid L7d th5% K10",
+      "gate+hyperliquid L14d th5% K20",
+      "binance+hyperliquid L14d th5% K20"
+    ],
+    "verdict": "PICK_PAYS / SELECTION_NEUTRAL",
+    "pooled_2x": {
+      "pick1": {
+        "n": 1369,
+        "ann_pct": 4.8803736955441925,
+        "t_nw": 4.3539532449208584,
+        "t_nw_lag10": 4.924861409544223,
+        "t_nw_lag40": 3.901427750613425
+      },
+      "top10": {
+        "n": 1369,
+        "ann_pct": 5.168142675266618,
+        "t_nw": 3.5586477846362925,
+        "t_nw_lag10": 4.112941095796186,
+        "t_nw_lag40": 3.138722444579326
+      },
+      "ew": {
+        "n": 1369,
+        "ann_pct": 1.7643887233417008,
+        "t_nw": 1.0251362077798516,
+        "t_nw_lag10": 1.0658198709798508,
+        "t_nw_lag40": 0.9631541677333655
+      }
+    },
+    "realized_shrink_pick1": 0.37223421546400387
+  },
+  "cscv": {
+    "pbo": 0.009324009324009324,
+    "days": 1225,
+    "books": 240,
+    "from": "2023-05-26",
+    "to": "2026-10-01"
+  },
+  "cscv_bg_2021": {
+    "pbo": 7.77000777000777e-05,
+    "days": 2078,
+    "books": 80,
+    "from": "2021-01-23",
+    "to": "2026-10-01"
+  },
+  "books": 240
+}

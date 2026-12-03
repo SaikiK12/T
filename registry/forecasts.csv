@@ -88,3 +88,8 @@ F086,forecast,R541-adds,2026-12-03,R541 carry_reselect_v1 selection verdict is S
 F087,forecast,R541-hurts,2026-12-03,R541 carry_reselect_v1 selection verdict is SELECTION_HURTS,0.10,experiments/carry_reselect_v1/PREREG.md,,assumed
 F088,forecast,R541-s,2026-12-03,R541 realized shrink of pick1 (pooled OOS over in-sample annual net) is below 0.5,0.50,experiments/carry_reselect_v1/PREREG.md,,assumed; seen top-ten second-half ratio 0.47
 F089,forecast,R541-pbo,2026-12-03,R541 CSCV PBO on the 240 books is below 0.5,0.60,experiments/carry_reselect_v1/PREREG.md,,assumed
+F090,resolve,R541-T1,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,1,"PICK_PAYS: pick1 +8.29%/yr at 2x, NW t 3.08"
+F091,resolve,R541-adds,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,1,"SELECTION_ADDS: pick1-ew t 2.74, top10-ew t 2.58 (2024-2026)"
+F092,resolve,R541-hurts,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,0,no difference below -2.24
+F093,resolve,R541-s,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,0,s = 0.556
+F094,resolve,R541-pbo,2026-12-03,,,experiments/carry_reselect_v1/FINDINGS.md,1,PBO 0.009 on the 240 books

@@ -81,6 +81,30 @@
       les lectures de décembre sont des premiers regards.
 
     ([détail](reviews/reflection_20261201_quants.md))
+  - **Les étapes reliées aux lectures (03-12, demande du propriétaire)** ([chaîne](reviews/reading_chain_20261203.md)).
+    Chaque étape suivante sert une entrée de la mise : gain net, décote, saut, corrélation. Elle a sa source, lue avant
+    le test. Cinq lectures faites : López de Prado, Thorp, Brunnermeier-Pedersen, Albers et Guéant, Hastie-Tibshirani-
+    Friedman et Efron-Hastie.
+    - **Étape 1 testée (R541).** Chaque année, on choisit la meilleure règle de portage sur le passé seul et on la tient
+      l'année suivante.
+      - Sur 2023-2026, à 2x les frais : +8,3 %/an (t 3,1), contre +1,8 % pour toutes les règles à poids égal.
+      - Environ la moitié du niveau passé survit au choix : 0,37 à 0,56 selon le classement. La règle « moitié » de
+        Thorp tient, sans marge.
+      - Limites :
+        - à 3x les frais, t 1,9, sous la barre ;
+        - 2026 (neuf mois) fait 43 % du total ;
+        - le menu des règles a été choisi après coup ;
+        - données déjà vues, donc aucune mise n'en dépend.
+      - Les règles choisies tiennent 3 à 5 paires, et leurs pièces n'ont pas été mesurées. Or sur les pièces fines de
+        Gate, R498 a mesuré environ 71 pb par côté en ordre au marché, contre 21 pb supposés à 3x. Le coût décidera
+        ([résultat](../experiments/carry_reselect_v1/FINDINGS.md)).
+    - **Trouvé en route :** l'historique de MEXC a changé depuis R275, car l'API ne garde qu'une fenêtre glissante. Les
+      résultats R275 sur MEXC ne se reproduisent plus. Le tableau de bord signale désormais les 17 dossiers de données
+      modifiés depuis leur enregistrement.
+    - **Suite :**
+      - les pièces que tiennent ces règles, et leur coût mesuré à la taille de la mise ;
+      - le modèle de frais en ordres posés (étape 2) ;
+      - la mise conjointe des livres, avec la faillite d'une plateforme (étape 4).
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
     2022) sans rien coûter :
     - les deux jambes doivent afficher le même prix à l'entrée ;

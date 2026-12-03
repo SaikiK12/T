@@ -11,6 +11,38 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L084 · 2026-12-03 · "Held" data had changed under a frozen round, and a critic before the freeze found more than one after it
+- **What happened.**
+  - The owner asked me to tie each next step to a book to read (`docs/reviews/reading_chain_20261203.md`). Step 1,
+    re-choosing R275's carry rule from past data only (R541), began with a replay of R275.
+  - The replay matched R275 to 0.000 on its three sets without MEXC, and missed by up to 8.97 points on the four with
+    MEXC. `data/mexc_hist` had been refetched after R275: none of the 1,823 recorded file hashes match, and MEXC's API
+    no longer serves the early months (BTC funding now starts 2025-05-27). Seventeen present folders differ from their
+    provenance records, mostly extended or rebuilt (`scripts/lab_board.py`, section 3).
+  - A Haiku critic read the PREREG before the freeze (`docs/reviews/room_20261203/critic_chain_r541.md`). It found
+    29 problems, most toward a cleaner story. They included:
+    - an empty inputs block, which would have blocked the run;
+    - a ranking by iid t, which favours autocorrelated books;
+    - a HURTS verdict that the code could never reach;
+    - a test that pooled two universes of books;
+    - a power figure of "about 1" that holds only if half the edge survives.
+- **What surprised me.**
+  - L082 checked whether a folder exists. A folder that exists can still be another dataset: same name, other
+    months. "Held" is a claim about content, not about a path.
+  - The critic's harvest before the freeze was larger than the post-run harvests of R539 and R540 (15-16 items).
+    Before the freeze, every one of its findings can still change the design.
+  - After the run, a second critic still found 18 items on the FINDINGS (`critic_r541_findings.md`). No number was
+    wrong, but 9 sentences made the story cleaner. For example, the title called four stitched picks "R275's best
+    book", the K's were misdescribed, and "0.37 is nearer for the cards" was claimed while their own fixed rule gives
+    0.48. A good design does not protect the prose written after it.
+- **What I do differently.**
+  - Before any test on old data, I replay the baseline round and compare its saved statistics, as Feynman's rule
+    already says. Here that is what found the drift.
+  - The board now prints present folders that differ from their record.
+  - The room's critic reads the PREREG before the freeze, not only the FINDINGS after the run.
+- **Instruction it changes:** none yet. The critic-before-freeze habit is new; if it pays again, it goes into
+  CLAUDE.md's chain step 4.
+
 ## L083 · 2026-12-02 · I named the mechanism of a net before splitting it by source (corrects L082's last line)
 - **What happened.** I read the M047 discovery as "the convergence trade lived in 2021" and wrote it in L082. The
   critic split the same 338 trades: the basis leg gives +16.1 bp, below the 19 bp cost; funding gives +57.3 bp. The
