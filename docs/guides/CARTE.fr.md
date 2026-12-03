@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 70 | 8 | 5 | 5 | 31 | 21 |
+| [Portage de financement crypto entre plateformes](#carry) | 71 | 8 | 5 | 5 | 31 | 22 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 15 | 0 | 4 | 4 | 5 | 2 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **321** | **13** | **47** | **126** | **71** | **64** |
+| **Total** | **322** | **13** | **47** | **126** | **71** | **65** |
 
 <a id="carry"></a>
 
@@ -116,6 +116,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R536 | [`locked_carry_alts_v1`](../../experiments/locked_carry_alts_v1) | R335's locked cash-and-carry rule (M244), unchanged, on the eight altcoin COIN-M quarterlies in data/coinm_1h… | enregistré |
 | R541 | [`carry_reselect_v1`](../../experiments/carry_reselect_v1) | Rung i of docs/methods/carry.md: R275's carry books re-chosen from past data only. At 2023-2026 year starts,… | enregistré |
 | R542 | [`pick_costs_v1`](../../experiments/pick_costs_v1) | Taker cost today, per leg-side at $250, on the Gate and Hyperliquid coins of R541's NW picks (2024-25) and R2… | enregistré |
+| R543 | [`maker_latency_v1`](../../experiments/maker_latency_v1) | Does R513's resting-order saving on Kraken's thin perps rest on the first five minutes? Paired daily drop, R5… | enregistré |
 
 <a id="carry-tradfi"></a>
 
