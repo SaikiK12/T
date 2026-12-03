@@ -105,3 +105,6 @@ F103,resolve,R543-fragile,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,
 F104,forecast,R544-kept-gt-half,2026-12-03,R544 kept part at 5 s > 2.31 bp per order (half of R543's drop),0.76,experiments/maker_seconds_v1/PREREG.md,,
 F105,forecast,R544-main-kept,2026-12-03,R544 main part at 5 s is kept (share 95% CI lower bound > 0.5),0.54,experiments/maker_seconds_v1/PREREG.md,,
 F106,forecast,R544-stale-gt-0.2,2026-12-03,R544 stale share of the drop > 0.20,0.0,experiments/maker_seconds_v1/PREREG.md,,0.00 under the stated priors; above 0.24 would mean the volume count missed prints
+F107,resolve,R544-kept-gt-half,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,0,kept part at 5 s 1.42 bp (0.97-1.93); INCOMPLETE
+F108,resolve,R544-main-kept,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,0,no main part; no through print 0.46 of the drop
+F109,resolve,R544-stale-gt-0.2,2026-12-03,,,experiments/maker_seconds_v1/FINDINGS.md,1,stale share 0.2008 (0.13-0.28); a P of 0.00 was too sure

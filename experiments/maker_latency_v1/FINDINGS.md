@@ -87,3 +87,15 @@ The drop's decomposition checks: 0.0209 × (211.5 + 9.29) = 4.6 bp.
    order already marketable at t0 as a maker fill at its limit on the first candle (`scripts/run_maker_latency.py:67-70`).
    That is the case the 196 orders above raise.
 5. **No real fills.** Neither cell is a real order (N2 is the owner's act).
+
+## Correction (2026-12-03, after R544; the verdict and the numbers above are unchanged)
+- **"The first print of the t0 candle" is not a print after 00:00.** A Kraken trade candle opens at the previous
+  non-empty candle's close (477,848 of 477,848 candles on the 68 thin coins). The "first trade (open of the t0
+  candle)" row and the 196 of 259 describe **the last trade before 00:00**, a median of 5-40 minutes old, not the
+  market at the decision (`experiments/maker_seconds_v1/FINDINGS.md`).
+- **So R513's rule, and this lane's lat-0 cell, count fills that never happened.** For 136 of the 259 newly missed
+  orders, no execution after 00:00 reached the limit; the only through price was the carried open. FRAGILE stands as
+  measured on R513's rule, but the rule itself is in doubt. R545 re-measures R513 on executions.
+- **Item 7 above** (an order already marketable at t0) is mostly this: the order was not marketable at 00:00. The
+  last trade, tens of minutes old, was past the limit, while the live mark (index plus a 30-second average of the
+  book's premium) sat near the book.
