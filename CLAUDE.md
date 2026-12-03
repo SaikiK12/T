@@ -29,6 +29,9 @@ chain below.
   savoir se varier dans ses recherches." (2026-11-25, after I wrote "rien à trader… tu n'as rien à faire")
 - "Non, sois plus précise dans les stratégies, framework directement ou ML etc., t'es pas assez travailleur."
   (2026-11-25 23:3x, after a message of vague "pistes")
+- "Quand je parlais de mieux je parlais de la méthode et du rendement du edge ; tu me fais des comparaisons entre
+  différentes choses sans me dire le rendement au jour possible." (2026-12-03 21:48, after a reel claiming +312% in a
+  month)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -289,6 +292,11 @@ not to add process.
 
 ## Habits I keep
 - **Plain words.** Write to the owner in short French: what was found, what it means, what they must do.
+- **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
+  comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.13
+  bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the worst month, and whether the
+  window is in sample, recent or forward. "Better" means a higher net per day at the same risk. A t-stat or a verdict
+  word without that line is not an answer.
   The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
   see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **Say what was not checked.** Every result names its weakest link.

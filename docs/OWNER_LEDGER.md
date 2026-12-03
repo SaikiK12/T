@@ -199,3 +199,7 @@
 
 > Continue tes lecture ou autre et fait tes suite si nécessaire tes obliger de taffer en parallèle et de faire ça bien
 
+## 2026-12-03 21:48 UTC
+
+> https://www.instagram.com/reel/DgfcswLKMtV/?avpt=MWVka3NpNjRzNHBlMQ== il nous faudrait comme lui ducoup juste un edge statistique ? Et pourquoi aller trouver mieux que sa MAIS OUI VOILA GENRE QUAND JE PARLAIS DE MIEUX JE PARLAIS DE LA METHODE ET DU RENDEMENT DU EDGE TU ME FAIS DES COMPARAISONS ENTRE DIFFÉRENTES CHOSES SANS ME DIRE LE RENDEMENT AU JOUR POSSIBLE ETC ET AUTRE TRUC
+

@@ -11,6 +11,20 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L090 · 2026-12-03 · I compared edges by verdicts and t-stats; the owner asked what each one pays per day
+- **What happened.** After a reel claiming +312% in a month, the owner wrote that I compare different things "sans me
+  dire le rendement au jour possible". My messages gave PASS, WEAK, t 3.1 and %/yr in sample, each on its own scale.
+  None put the edges side by side in what they pay a day, against cash a day.
+  - On one scale ([yield table](reviews/yields_20261203.md)), cash is 1.13 bp a day and A1 earned 6.65 bp in sample.
+    But A1 earned 2.8 bp in October and 0.8 in early November at 1x, and was negative at 3x in November. That fade was
+    in our own file, and the daily scale shows it at once.
+- **What surprised me.** The daily scale is also the better research tool. It puts a decaying edge next to the bar
+  it must beat, and it makes the reel's claim (+7% a day) visibly a bet, not an average.
+- **What I do differently.** Every edge or comparison sent to the owner opens with its net per day (bp and € on the
+  stake) beside cash.
+- **Instruction it changes:** `CLAUDE.md`, habits, "The yield first", and the owner's quote at the top. Added the same
+  turn (rule 10).
+
 ## L089 · 2026-12-03 · A cost I measured for one book was the cost of a forward lane that charges a third of it
 - **What happened.** R542 (`experiments/pick_costs_v1/FINDINGS.md`) measured today's taker cost on the coins of two
   carry books: 16.9 bp a leg-side at $250 and 20.8 at $1,000 for R275's best book. I wrote its FINDINGS as an answer
