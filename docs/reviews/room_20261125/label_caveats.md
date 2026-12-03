@@ -25,6 +25,7 @@ it is listed here.
 | R539 gex_close_v1 | REGISTERED / PENDING | **done: T1 NULL, T2 FAIL, T1m UNDECIDED; replication flag met through 25 crash days of 2020 only**, run once 2026-12-02; post-run slices disclosed (`post_run_slices.py`) | `experiments/gex_close_v1/FINDINGS.md:1-20` |
 | R540 gex_autocorr_v1 | REGISTERED / PENDING | **done: T1 NULL, T1x NULL, T1m REJECTED** (5-minute autocorrelation on dealer gamma; the mechanical size excluded above about 2%), run once 2026-12-02 | `experiments/gex_autocorr_v1/FINDINGS.md:1-20` |
 | R541 carry_reselect_v1 | REGISTERED / PENDING | **done: PICK_PAYS / SELECTION_ADDS** (R275's carry book re-chosen each year from past data, from a menu of 240 books chosen with hindsight, gate 0 on seen data; at 3x cost the pick's t is 1.89, below the 2.0 bar), run once 2026-12-03 | `experiments/carry_reselect_v1/FINDINGS.md:1-20` |
+| R543 maker_latency_v1 | REGISTERED / PENDING | **done: FRAGILE** (R513's maker saving without the first five-minute candle: +0.30 bp against +4.91; paired drop +4.62 bp, SE 0.48), run once 2026-12-03 | `experiments/maker_latency_v1/FINDINGS.md:1-12` |
 
 - **From now on, every FINDINGS states which of these it is:** in sample, out of sample (with the holdout id),
   measurement, or null.

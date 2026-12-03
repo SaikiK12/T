@@ -99,3 +99,6 @@ F097,forecast,R542-r275-zero,2026-12-03,R542 R275_BEST reads CLEARS_ZERO at $250
 F098,forecast,R543-robust,2026-12-03,R543 reads ROBUST (paired drop upper bound < 2.46 bp),0.14,experiments/maker_latency_v1/PREREG.md,,
 F099,forecast,R543-unsettled,2026-12-03,R543 reads UNSETTLED,0.35,experiments/maker_latency_v1/PREREG.md,,
 F100,forecast,R543-fragile,2026-12-03,R543 reads FRAGILE (paired drop lower bound > 2.46 bp or lat-5 mean <= 0),0.51,experiments/maker_latency_v1/PREREG.md,,
+F101,resolve,R543-robust,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,0,"FRAGILE: drop +4.62 bp, SE 0.48"
+F102,resolve,R543-unsettled,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,0,"FRAGILE: drop lower bound 3.67 > 2.46 bp"
+F103,resolve,R543-fragile,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,1,"FRAGILE: lat-5 saving +0.30 bp (t 0.16)"
