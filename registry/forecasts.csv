@@ -121,3 +121,7 @@ F119,resolve,R545-confirmed,2026-12-03,,,experiments/maker_exec_v1/FINDINGS.md,0
 F120,resolve,R545-incomplete,2026-12-03,,,experiments/maker_exec_v1/FINDINGS.md,0,"0 bad windows of 1,921"
 F121,forecast,R546-pass-after-R545,2026-12-03,"R546 reads PASS at R514's read (executions, H 1 h); update of F113 after R545",0.15,experiments/maker_exec_v1/FINDINGS.md,,assumed; R545 H1 lat0 corrected -0.02 bp
 F122,forecast,R514-pass-R546-not-after-R545,2026-12-03,R514 reads PASS and R546 does not; update of F114 after R545,0.45,experiments/maker_exec_v1/FINDINGS.md,,assumed; R545 H1 as run +8.23 vs corrected -0.02
+F123,forecast,R545-weak,2026-12-03,"R545 reads WEAK (corrected H6 lat0 mean > 0, NW t < 2)",0.1,experiments/maker_exec_v1/PREREG.md,,"from the frozen PREREG (sha 8691e715, line 95); added after the run, the registry row was missed at the freeze"
+F124,forecast,R545-h1-le0,2026-12-03,R545 corrected H1 lat0 mean <= 0 (reported),0.12,experiments/maker_exec_v1/PREREG.md,,"from the frozen PREREG (line 98); added after the run, the registry row was missed at the freeze"
+F125,resolve,R545-weak,2026-12-03,,,experiments/maker_exec_v1/FINDINGS.md,0,ARTIFACT
+F126,resolve,R545-h1-le0,2026-12-03,,,experiments/maker_exec_v1/FINDINGS.md,1,H1 lat0 corrected -0.02 bp (t -0.02); +5.51 if every false fill was marketable (post hoc)

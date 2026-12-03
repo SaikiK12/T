@@ -11,6 +11,24 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L089 · 2026-12-03 · A cost I measured for one book was the cost of a forward lane that charges a third of it
+- **What happened.** R542 (`experiments/pick_costs_v1/FINDINGS.md`) measured today's taker cost on the coins of two
+  carry books: 16.9 bp a leg-side at $250 and 20.8 at $1,000 for R275's best book. I wrote its FINDINGS as an answer
+  to R541's question. Only afterwards, choosing the next work, did I see that R278 (forward since 2026-10-22, read
+  2027-01-20) holds that same book and decides at 7 bp a leg-side (`experiments/xfund_fwd/PREREG.md:86`).
+  - At 19.0 leg-sides a year, the gap is 1.9-2.6%/yr of cost that R278's decided series does not charge.
+  - Q12 in `registry/refresh_queue.csv` now says, before the read and with the journal unopened, that R278's
+    reported 3x series (21 bp) is the one that counts for money.
+- **What surprised me.** The refresh after a discovery is written in the playbook, and I applied it to discoveries
+  only. A measurement that replaces an assumed number is a discovery for every lane that assumed it. The registry
+  search that found R278 took one minute.
+- **What I do differently.** Before writing a measurement's FINDINGS, I search the registry for every lane that holds
+  the measured book, coin set or rule, and name in "What it changes" what each one assumed.
+- **Also this cycle: a sensitivity that covered 7% of what it claimed.** R545's FINDINGS said the result "holds under the stated doubts"; its stale-as-taker check covered 57 of 782 false fills. The critic read all 782 as taker orders and the decided cell went from −7.78 to +2.93 bp (t 1.79); at 1 h, from −0.02 to +5.51. The verdict stands under the frozen rule, but "zero at 1 h" was the cleaner story again. A sensitivity names its coverage, and the extreme of the doubt goes in the table beside the decided cell.
+- **Instruction it changes:** `CLAUDE.md` ("After a discovery, work section B") now also applies after a measurement
+  that replaces an assumed number. This is the second miss of section B's refresh (L068's plan found the forward
+  lanes on a flat 7 bp on 11-30, and R278 stayed unmarked), so it is promoted.
+
 ## L088 · 2026-12-03 · A fill rule in three lanes counted trades from before the order; one window of raw trades showed it
 - **What happened.** R544 (`experiments/maker_seconds_v1/FINDINGS.md`) fetched Kraken's raw executions around
   00:00 to split R543's first-candle drop. For 136 of 259 "fills", no trade in the first five minutes reached the limit, nor any later candle.

@@ -121,10 +121,37 @@
       d'attente que la lecture elle-même écartait ; deux critiques l'ont fait refaire avant le gel. Résultat : avec
       cinq minutes de retard après la décision, le gain de R513 tombe de +4,9 à +0,3 pb par jambe. 98 % des ordres
       gagnent toujours environ 4,3 pb, mais 2 % (259 ordres), remplis dans les cinq premières minutes juste avant un
-      grand mouvement, coûtent environ 210 pb chacun s'ils sont manqués. Pour 196 d'entre eux, le marché avait déjà
-      dépassé la limite dès le premier échange après minuit : cela désigne surtout le prix de décision (la marque
-      horaire), pas l'ordre posé ; R544 le mesure sur les échanges à la milliseconde. Les coûts des livres restent au prix preneur
+      grand mouvement, coûtent environ 210 pb chacun s'ils sont manqués. Correction (03-12, après R544) : le « premier
+      échange » que je lisais pour 196 d'entre eux était l'ouverture de la bougie, c'est-à-dire le dernier échange
+      d'avant minuit, pas un échange après l'ordre. Les coûts des livres restent au prix preneur
       ([résultat](../experiments/maker_latency_v1/FINDINGS.md)).
+    - **Une erreur dans notre outil de remplissage (R544, R545, R546).**
+      - Chez Kraken, une bougie de 5 minutes s'ouvre au dernier prix de la bougie précédente (477 848 paires sur
+        477 848). MEXC fait pareil ; Binance et Hyperliquid non. La règle « l'ordre posé est rempli si la bougie
+        dépasse la limite » comptait donc des échanges d'avant l'ordre.
+      - Mesuré sur les vrais échanges de Kraken (R545, 1 921 fenêtres) : 94 à 98 % de ces remplissages n'en étaient
+        pas. Le gain des ordres posés de R513 (+4,9 pb par jambe, t 3,0) n'est retrouvé dans aucune lecture : −7,8 pb
+        à 6 heures si ces ordres ont été manqués, au mieux +2,9 pb (t 1,8) s'ils traversaient le carnet dès minuit.
+        Le PASS de R513 est remplacé ([résultat](../experiments/maker_exec_v1/FINDINGS.md)).
+      - À 1 heure, la question reste ouverte : de 0 à +5,5 pb selon le carnet à minuit, que nous n'avons pas. Il
+        peut se reconstruire depuis l'historique public des ordres de Kraken.
+      - Le test en direct R514, scellé, a le même défaut. Sa réévaluation sur les vrais échanges (R546) est gelée
+        avant sa lecture, vers le 21-12 ; R514 ne comptera que si R546 confirme. R514 pose ses ordres au meilleur prix
+        affiché, donc la lecture « manqué » s'applique à lui.
+      - Pour l'argent, rien ne change : les coûts restent au prix preneur. Le test Gate (R498) lit les vrais échanges
+        et n'est pas touché. Leçon L088 : comparer une fois un champ d'une plateforme à ses échanges bruts avant
+        qu'une règle le lise.
+    - **Le coût réel des pièces choisies par R541 (R542).** Trois relevés de carnets d'ordres Gate et Hyperliquid,
+      le 03-12 après-midi.
+      - À 250 $ par ordre, un côté de jambe coûte 16,4 pb, frais compris, pour les choix annuels sur Gate +
+        Hyperliquid (2024-2025). C'est sous les 23 pb où ils cessent de battre le cash. À 1 000 $, encore sous ce
+        niveau ; à 5 000 $, 44 à 48 pb : échec.
+      - Si le gain baisse de moitié en direct, comme mesuré par R541, il reste environ 0,4 %/an : moins que le cash.
+      - Le meilleur livre de R275 ne bat le cash dans aucune année une fois réduit, et 2025 échoue.
+      - Le choix actuel de R541 (2026) est sur Binance + Hyperliquid, dont la jambe Binance n'est pas mesurée.
+      - La piste papier R278 (lue le 20-01-2027) tient ce meilleur livre, mais ne compte que 7 pb par côté. Écrit
+        avant sa lecture : seule sa série « 3x » (21 pb) compte pour l'argent
+        ([résultat](../experiments/pick_costs_v1/FINDINGS.md)).
   - **Le risque est maîtrisé à l'entrée (R526).** Deux filtres suppriment la seule grosse perte trouvée (LUNA, mai
     2022) sans rien coûter :
     - les deux jambes doivent afficher le même prix à l'entrée ;

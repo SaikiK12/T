@@ -59,8 +59,9 @@ not to add process.
   5. what we see or reach that others do not;
   6. the cheapest decisive observation.
 - **Solve the class:** the map of venue design mechanisms in the reflection. Its rows come from primary sources.
-- **After a discovery, work `docs/QUANT_PLAYBOOK.md` section B** (placebo, refresh of old runs, capacity, decay,
-  rule watch) before building on it (owner 2026-11-30; L068).
+- **After a discovery, or a measurement that replaces an assumed number** (a cost, a fill rate), work
+  `docs/QUANT_PLAYBOOK.md` section B (placebo, refresh of old runs, capacity, decay, rule watch) before building on it.
+  The FINDINGS names every lane that assumed the old number (owner 2026-11-30; L068, L089).
 - **Most of my time goes to this reflection,** not to production. A test or a tool comes only when the reflection names
   it as the cheapest decisive observation.
 
