@@ -159,7 +159,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (253)
+## Run: one lane's frozen measurement (254)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -302,6 +302,7 @@ line is the first line of the script's own docstring.
 - [`run_maker.py`](run_maker.py): maker_v1 (R193): limit-order entries on the replicated gross edges, as set out in experiments/maker_v1/PREREG.md.
 - [`run_maker_latency.py`](run_maker_latency.py): R543 maker_latency_v1: does R513's resting-order saving on Kraken's thin perps rest on fills in the first minutes after the decision, where a stale decision price or latency would act? And is the ...
 - [`run_maker_pilot.py`](run_maker_pilot.py): R426 sole registered partial-fill/inventory diagnostic on fixed archived Lighter fragments.
+- [`run_maker_seconds.py`](run_maker_seconds.py): R544 maker_seconds_v1: R543 found that R513's resting-order saving on Kraken's thin perps rests on fills in the first five-minute candle.
 - [`run_mechanism_placebo.py`](run_mechanism_placebo.py): R533 mechanism_placebo_v1: is the funding floor what makes cross-venue carry pay? (plan step 1, L068).
 - [`run_merge.py`](run_merge.py): merge_v1 (R186): walk-forward merge of many signals into one forecast, traded only where it clears costs, as set out in experiments/merge_v1/PREREG.md.
 - [`run_merge_v2.py`](run_merge_v2.py): merge_v2 (R187): trade-consistent, faster, session-aware merge, as set out in experiments/merge_v2/PREREG.md.

@@ -102,3 +102,6 @@ F100,forecast,R543-fragile,2026-12-03,R543 reads FRAGILE (paired drop lower boun
 F101,resolve,R543-robust,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,0,"FRAGILE: drop +4.62 bp, SE 0.48"
 F102,resolve,R543-unsettled,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,0,"FRAGILE: drop lower bound 3.67 > 2.46 bp"
 F103,resolve,R543-fragile,2026-12-03,,,experiments/maker_latency_v1/FINDINGS.md,1,"FRAGILE: lat-5 saving +0.30 bp (t 0.16)"
+F104,forecast,R544-kept-gt-half,2026-12-03,R544 kept part at 5 s > 2.31 bp per order (half of R543's drop),0.76,experiments/maker_seconds_v1/PREREG.md,,
+F105,forecast,R544-main-kept,2026-12-03,R544 main part at 5 s is kept (share 95% CI lower bound > 0.5),0.54,experiments/maker_seconds_v1/PREREG.md,,
+F106,forecast,R544-stale-gt-0.2,2026-12-03,R544 stale share of the drop > 0.20,0.0,experiments/maker_seconds_v1/PREREG.md,,0.00 under the stated priors; above 0.24 would mean the volume count missed prints

@@ -321,3 +321,4 @@ gex_autocorr_v1,options
 carry_reselect_v1,carry
 pick_costs_v1,carry
 maker_latency_v1,carry
+maker_seconds_v1,carry
