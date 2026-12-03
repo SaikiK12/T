@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 73 | 8 | 5 | 5 | 31 | 24 |
+| [Portage de financement crypto entre plateformes](#carry) | 74 | 8 | 5 | 5 | 31 | 25 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 15 | 0 | 4 | 4 | 5 | 2 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **324** | **13** | **47** | **126** | **71** | **67** |
+| **Total** | **325** | **13** | **47** | **126** | **71** | **68** |
 
 <a id="carry"></a>
 
@@ -119,6 +119,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R543 | [`maker_latency_v1`](../../experiments/maker_latency_v1) | Does R513's resting-order saving on Kraken's thin perps rest on the first five minutes? Paired daily drop, R5… | enregistré |
 | R544 | [`maker_seconds_v1`](../../experiments/maker_seconds_v1) | Split of R543's first-candle drop (259 targets, 254 Kraken windows) by Kraken public executions in [t0-5min,… | enregistré |
 | R545 | [`maker_exec_v1`](../../experiments/maker_exec_v1) | R513's Kraken thin-coin maker saving with fills only from executions after the order: the open-only fills (1,… | enregistré |
+| R546 | [`maker_fwd_exec_v1`](../../experiments/maker_fwd_exec_v1) | R514's forward Kraken maker saving re-evaluated on executions: fill when an execution strictly through the li… | enregistré |
 
 <a id="carry-tradfi"></a>
 

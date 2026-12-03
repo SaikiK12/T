@@ -159,7 +159,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (255)
+## Run: one lane's frozen measurement (256)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -301,6 +301,7 @@ line is the first line of the script's own docstring.
 - [`run_ltwknd_fwd.py`](run_ltwknd_fwd.py): ltwknd_fwd (R467): R465's weekend fade of Lighter's US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/ltwknd_fwd/PREREG.md.
 - [`run_maker.py`](run_maker.py): maker_v1 (R193): limit-order entries on the replicated gross edges, as set out in experiments/maker_v1/PREREG.md.
 - [`run_maker_exec.py`](run_maker_exec.py): R545 maker_exec_v1: does R513's resting-order saving on Kraken's thin perps survive once fills come only from executions after the order arrived?.
+- [`run_maker_fwd_exec.py`](run_maker_fwd_exec.py): R546 maker_fwd_exec_v1: R514's forward maker saving, re-evaluated on Kraken's executions instead of 5-minute candles.
 - [`run_maker_latency.py`](run_maker_latency.py): R543 maker_latency_v1: does R513's resting-order saving on Kraken's thin perps rest on fills in the first minutes after the decision, where a stale decision price or latency would act? And is the ...
 - [`run_maker_pilot.py`](run_maker_pilot.py): R426 sole registered partial-fill/inventory diagnostic on fixed archived Lighter fragments.
 - [`run_maker_seconds.py`](run_maker_seconds.py): R544 maker_seconds_v1: R543 found that R513's resting-order saving on Kraken's thin perps rests on fills in the first five-minute candle.

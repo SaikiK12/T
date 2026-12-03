@@ -111,3 +111,5 @@ F109,resolve,R544-stale-gt-0.2,2026-12-03,,,experiments/maker_seconds_v1/FINDING
 F110,forecast,R545-artifact,2026-12-03,R545 reads ARTIFACT (corrected H6 lat0 mean <= 0),0.87,experiments/maker_exec_v1/PREREG.md,,
 F111,forecast,R545-confirmed,2026-12-03,"R545 reads CONFIRMED (corrected mean > 0, NW t >= 2)",0.01,experiments/maker_exec_v1/PREREG.md,,
 F112,forecast,R545-incomplete,2026-12-03,R545 reads INCOMPLETE (>5% of decided flags in bad windows),0.02,experiments/maker_exec_v1/PREREG.md,,
+F113,forecast,R546-pass,2026-12-03,"R546 reads PASS at R514's read (executions, H 1 h)",0.3,experiments/maker_fwd_exec_v1/PREREG.md,,assumed
+F114,forecast,R514-pass-R546-not,2026-12-03,R514 reads PASS and R546 does not,0.25,experiments/maker_fwd_exec_v1/PREREG.md,,assumed
