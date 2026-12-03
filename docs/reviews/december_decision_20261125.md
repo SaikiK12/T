@@ -207,6 +207,12 @@ corrections to the addendum above, each recomputed (numbers first):
 2. **The bar is itself uncertain:** 3.8-7.9% across the closure rate (Kraken's coin count is a rough count, and
    the model extrapolates a per-coin hazard ratio) and the recovery (16 known cases; 31-63%). "5.55%" was one point
    of that range.
+   - A count of top-20 venues (the room's reader, `room_20261203/reader_venue_failures.md`, mostly from news
+     reports): four failures with customer loss since 2013 (Mt. Gox, Bitfinex 2016, BTC-e, FTX), about 1.5% a
+     venue-year (0.8-2.7%), nominal recovery near 75% (0-118%). At Kraken 1.5% and 75% recovery the bar is 3.3% with
+     Hyperliquid at its model rate, 3.0% with Hyperliquid at 1.5%. With no failure at all it is 2.75% (the bill at
+     L 1.5). So the full range is about 2.9-7.9%. The model's rates stay in `stake_kelly.py` until a primary count
+     replaces them.
 3. **A venue failure goes through the 25% stop.** The stop in §3 acts on market losses. A failure of Kraken or
    Hyperliquid takes that venue's deposit at once, about half of the €2,000 split by `stake_ticket.py`.
    - The drawdown-constrained rule (Grossman-Zhou, read through Cherny-Obłój 2013, p.22; the room's reader:

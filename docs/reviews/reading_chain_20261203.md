@@ -170,7 +170,9 @@ joint sizing).
 - **The break-even:** 5.55% a year at 1x and real cost (4.23% with recovery), written into the December page before
   any read. **Corrected after the critic** (`room_20261203/critic_chain_s7s8.md`; the December page's addendum
   12-03b):
-  - the bar ranges over 3.8-7.9% across the closure model's inputs (Kraken's coin count, recovery 31-63%);
+  - the bar ranges over 3.8-7.9% across the closure model's inputs (Kraken's coin count, recovery 31-63%), and down
+    to about 3.0% at a top-tier count (four failures in about 260 venue-years, recovery near 75%; mostly news,
+    `room_20261203/reader_venue_failures.md`);
   - a 30-day read's standard error is about 9.5 points a year (NW lag 5-20: 9.3-9.8; the SD of eleven 30-day blocks:
     9.7), 6.6-6.9 at 60 days. A December read cannot place the level on either side of the bar. Expected log growth
     is linear in the level, so the stake follows the posterior mean, which a 30-day read moves by about 0.2 of its
