@@ -292,13 +292,13 @@ not to add process.
 
 ## Habits I keep
 - **Plain words.** Write to the owner in short French: what was found, what it means, what they must do.
+  The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
+  see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
   comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.13
   bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the worst month, and whether the
   window is in sample, recent or forward. "Better" means a higher net per day at the same risk. A t-stat or a verdict
   word without that line is not an answer.
-  The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
-  see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **Say what was not checked.** Every result names its weakest link.
 - **Describe a book by what it holds and earns, measured,** not by the mechanism that found it: its daily positions
   (net share, legs, largest leg) for risk, and the quantity it harvests for return (L043, L047).
