@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-04T14:00:00+00:00",
+ "last_scored_hour": "2026-12-04T15:00:00+00:00",
  "days_ticketed": 64,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.47956673434338115,
+  "market_mean_apr_now": -0.4879014847180875,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -20,6 +20,11 @@
     "spot": false
    },
    {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.22859828396273468,
+    "spot": false
+   },
+   {
     "symbol": "INITUSDT",
     "apr": 0.08823874822804594,
     "spot": true
@@ -27,11 +32,6 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.07629594815625751,
-    "spot": true
-   },
-   {
-    "symbol": "LINKUSDT",
-    "apr": 0.07519851536320252,
     "spot": true
    }
   ],
@@ -81,7 +81,7 @@
     "apr": 0.4578316689548956
    }
   ],
-  "market_mean_apr_now": -1.1104632429333068,
+  "market_mean_apr_now": -1.130468719067346,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -94,6 +94,11 @@
     "spot": true
    },
    {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.22775999920365092,
+    "spot": true
+   },
+   {
     "symbol": "INITUSDT",
     "apr": 0.08796499825640089,
     "spot": true
@@ -101,11 +106,6 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.0768933315346961,
-    "spot": true
-   },
-   {
-    "symbol": "LINKUSDT",
-    "apr": 0.07506833218940301,
     "spot": true
    }
   ],
