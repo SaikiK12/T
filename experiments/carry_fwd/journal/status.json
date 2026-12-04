@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-04T13:00:00+00:00",
+ "last_scored_hour": "2026-12-04T14:00:00+00:00",
  "days_ticketed": 64,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.44764539121052765,
+  "market_mean_apr_now": -0.47956673434338115,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -81,7 +81,7 @@
     "apr": 0.4578316689548956
    }
   ],
-  "market_mean_apr_now": -1.0323880038680409,
+  "market_mean_apr_now": -1.1104632429333068,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
