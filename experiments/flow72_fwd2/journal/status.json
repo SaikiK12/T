@@ -1,11 +1,11 @@
 {
- "last_hour": "2026-12-04T17:00:00+00:00",
+ "last_hour": "2026-12-04T18:00:00+00:00",
  "days_scored": 64,
  "short_now": {
   "tvc": [
    "BNBUSDT",
-   "EVAAUSDT",
    "SNXXUSDT",
+   "SOLUSDT",
    "SPCXUSDT",
    "TQQQUSDT",
    "XAGUSDT"
@@ -15,16 +15,16 @@
    "BTCUSDT",
    "GOOGLUSDT",
    "PIEVERSEUSDT",
-   "SKHYUSDT",
+   "SOLUSDT",
    "XRPUSDT"
   ],
   "t4": [
+   "AKEUSDT",
    "BZUSDT",
-   "KORUUSDT",
    "QQQUSDT",
-   "SKHYUSDT",
    "SOLUSDT",
-   "SOXSUSDT"
+   "SOXSUSDT",
+   "XRPUSDT"
   ]
  },
  "A": {
@@ -82,7 +82,7 @@
   },
   "ann": 1.1368846101701542,
   "sharpe": 3.498966491528076,
-  "t_nw": 1.7694034804470575,
+  "t_nw": 1.769403480447057,
   "max_dd": 0.058476987739244035,
   "prereg": {
    "pass_now": false,
