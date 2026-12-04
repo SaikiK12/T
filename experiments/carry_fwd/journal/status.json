@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-04T07:00:00+00:00",
+ "last_scored_hour": "2026-12-04T08:00:00+00:00",
  "days_ticketed": 64,
  "BIN": {
   "coverage": {
@@ -7,16 +7,16 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.26032705094107017,
+  "market_mean_apr_now": -0.2967580420492482,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
-    "apr": 0.40158881985917105,
+    "apr": 0.42614845394685597,
     "spot": false
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.19409239717181967,
+    "apr": 0.23904944788228022,
     "spot": false
    },
    {
@@ -26,7 +26,7 @@
    },
    {
     "symbol": "INITUSDT",
-    "apr": 0.0816942982752759,
+    "apr": 0.0847225815626492,
     "spot": true
    },
    {
@@ -74,24 +74,24 @@
   "held_now": [
    {
     "symbol": "JCTUSDT",
-    "apr": 0.40575833392722416
+    "apr": 0.42936166816919774
    }
   ],
-  "market_mean_apr_now": -0.6354128549352597,
+  "market_mean_apr_now": -0.6890446801775766,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
-    "apr": 0.40575833392722416,
+    "apr": 0.42936166816919774,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.19417999801589758,
+    "apr": 0.23822333076774765,
     "spot": true
    },
    {
     "symbol": "INITUSDT",
-    "apr": 0.08139499838364372,
+    "apr": 0.08443666497347144,
     "spot": true
    },
    {
@@ -100,8 +100,8 @@
     "spot": true
    },
    {
-    "symbol": "ETHUSDT",
-    "apr": 0.07336499894336157,
+    "symbol": "HYPEUSDT",
+    "apr": 0.06764666505735781,
     "spot": true
    }
   ],
