@@ -2,8 +2,8 @@
 
 - **Asked by the owner (2026-12-03):** work, but mostly read books and many sources, learn how to act, and use the
   Databento access and other data to find the best edge. Objective: the best reproducible edge, not more idea volume.
-- **Protocol:** `reading_protocol.md`. Seven bounded, non-overlapping readers: four futures/portfolio readers, one
-  repo/data mapper, then three book-focused readers (expected returns, ML workflow, causal event design). Legal
+- **Protocol:** `reading_protocol.md`. Eight bounded, non-overlapping agents: four futures/portfolio readers,
+  one repo/data mapper, then three book-focused readers (expected returns, ML workflow, causal event design). Legal
   sources only: author-hosted, arXiv, publisher-free, official code and official docs. No piracy, paywall or login
   bypass, no credential file opened, no market download, no market statistic computed, no repository file edited by
   a reader. No whole book or corpus is claimed read; every scope below is a targeted read.
