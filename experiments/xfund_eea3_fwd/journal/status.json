@@ -1,28 +1,28 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-03T01:21:21.531511+00:00",
+ "updated": "2026-12-04T01:19:19.696606+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
   "hyperliquid": 0.98,
-  "aster": 0.992
+  "aster": 1.016
  },
  "data": {
-  "hyperliquid": {
-   "files": 101,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "GALA",
-    "GRASS"
-   ]
-  },
   "aster": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 101,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "JTO",
+    "JUP"
+   ]
   },
   "kraken": {
    "files": 132,
@@ -123,12 +123,6 @@
     "spread_in": 0.9356
    },
    {
-    "coin": "MORPHO",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.7365
-   },
-   {
     "coin": "SPX",
     "long": "kraken",
     "short": "hyperliquid",
@@ -157,18 +151,24 @@
     "long": "kraken",
     "short": "aster",
     "spread_in": 1.1662
+   },
+   {
+    "coin": "ZEN",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.5111
    }
   ],
-  "scored_days": 13,
+  "scored_days": 14,
   "late_days": 1,
-  "total": 0.0061977494999999995,
-  "total_2x": 0.0049377495,
-  "total_3x": 0.0036777494999999994,
-  "total_close": 0.0068626681,
-  "nw_t": 2.782592729132064,
+  "total": 0.0081288926,
+  "total_2x": 0.0068688926,
+  "total_3x": 0.005608892599999999,
+  "total_close": 0.0087938112,
+  "nw_t": 3.824194847149561,
   "max_drawdown": -0.0028868228,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

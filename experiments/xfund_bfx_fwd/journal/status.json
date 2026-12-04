@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-03T01:25:00.757881+00:00",
+ "updated": "2026-12-04T01:23:08.335614+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "bitfinex": 2.438
+  "bitfinex": 1.103
  },
  "data": {
   "binance": {
@@ -81,18 +81,24 @@
     "long": "binance",
     "short": "bitfinex",
     "spread_in": 0.0513
+   },
+   {
+    "coin": "ETC",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.0668
    }
   ],
-  "scored_days": 8,
+  "scored_days": 9,
   "late_days": 5,
-  "total": 0.00010246599999999998,
-  "total_2x": -0.000282534,
-  "total_3x": -0.0006675340000000001,
-  "total_close": 0.00036300030000000004,
-  "nw_t": 0.19934666213016153,
+  "total": 0.0002760316,
+  "total_2x": -0.00010896839999999998,
+  "total_3x": -0.0004939684000000001,
+  "total_close": 0.0005365659,
+  "nw_t": 0.48151671073159324,
   "max_drawdown": -0.0007005855,
   "replay_days": 34,
   "replay_total": 0.0004750859999999998
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

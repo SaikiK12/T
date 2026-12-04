@@ -1,26 +1,26 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-03T01:22:23.195918+00:00",
+ "updated": "2026-12-04T01:20:13.201078+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.089,
+  "deribit": 0.965,
   "hyperliquid": 0.989
  },
  "data": {
-  "hyperliquid": {
-   "files": 89,
-   "failed": 1,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "CASHCAT"
-   ]
-  },
   "deribit": {
    "files": 89,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 89,
+   "failed": 1,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "BNB"
+   ]
   }
  },
  "A": {
@@ -151,16 +151,16 @@
     "spread_in": 0.221
    }
   ],
-  "scored_days": 11,
+  "scored_days": 12,
   "late_days": 2,
-  "total": 0.0020900116999999995,
-  "total_2x": 0.0008300116999999997,
-  "total_3x": -0.0004299883000000002,
-  "total_close": 0.0029130753,
-  "nw_t": 0.7153596301846648,
+  "total": 0.0026577925999999993,
+  "total_2x": 0.0013977925999999997,
+  "total_3x": 0.00013779259999999985,
+  "total_close": 0.0034808562,
+  "nw_t": 0.8383014686657965,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

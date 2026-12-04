@@ -520,3 +520,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-03T00:31:40Z,2026-12-03,C,enter,CTSIUSDT,gate,mexc,0.628274,false,ontime,0.0196,0.01956,0.01976,0.01973
 2026-12-03T00:31:40Z,2026-12-03,C,enter,ESPORTSUSDT,gate,mexc,0.520709,false,ontime,0.01005,0.010042,0.010115,0.0100975
 2026-12-03T00:31:40Z,2026-12-03,C,enter,SAHARAUSDT,mexc,gate,0.458946,false,ontime,0.005093,0.00509,0.005098,0.0051
+2026-12-04T00:31:53Z,2026-12-04,C,exit,MOVEUSDT,mexc,gate,1.814029,false,ontime,0.004203,0.00421,0.0042045,0.004205
+2026-12-04T00:31:53Z,2026-12-04,C,enter,APEUSDT,mexc,gate,1.105053,false,ontime,0.0525,0.05113,0.05165,0.0506

@@ -167,3 +167,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-27T01:00:58Z,2026-11-27,A,enter,MOVEUSDT,binance,gate,0.915620,false,ontime,0.005674,0.00566,0.0054755,0.005455
 2026-11-30T01:00:56Z,2026-11-30,A,exit,KAVAUSDT,gate,binance,0.815813,false,ontime,0.02708,0.02706,0.027205,0.027175
 2026-11-30T01:00:56Z,2026-11-30,A,enter,MEUSDT,binance,gate,0.870551,false,ontime,0.0324,0.0324,0.032265,0.03215
+2026-12-04T00:59:42Z,2026-12-04,A,exit,INXUSDT,binance,gate,0.379794,false,ontime,0.004537,0.004524,0.0045425,0.0045245
+2026-12-04T00:59:42Z,2026-12-04,A,enter,SKHYNIXUSDT,binance,gate,0.695516,false,ontime,1056.62,1056.09,1087.405,1087.215

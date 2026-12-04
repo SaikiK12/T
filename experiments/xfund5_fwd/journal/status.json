@@ -1,21 +1,46 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-03T01:19:30.114616+00:00",
+ "updated": "2026-12-04T01:17:10.570233+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.095,
+  "gate": 0.966,
   "hyperliquid": 0.989,
-  "mexc": 1.0,
+  "mexc": 0.984,
   "kucoin": 1.0
  },
  "data": {
+  "hyperliquid": {
+   "files": 216,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "POL",
+    "RENDER"
+   ]
+  },
   "kucoin": {
    "files": 633,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 9,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "B3_USDT",
+    "CC_USDT",
+    "COTI_USDT",
+    "USELESS_USDT",
+    "VET_USDT",
+    "WAXP_USDT",
+    "WLFI_USDT",
+    "ZEREBRO_USDT",
+    "ZEST_USDT"
+   ]
   },
   "binance": {
    "files": 867,
@@ -26,22 +51,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "IMX",
-    "INIT",
-    "STRAX"
-   ]
-  },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   },
   "gate": {
    "files": 860,
@@ -178,16 +187,16 @@
     "spread_in": 0.8732
    }
   ],
-  "scored_days": 22,
+  "scored_days": 23,
   "late_days": 1,
-  "total": 0.014979179399999997,
-  "total_2x": 0.013229179399999999,
-  "total_3x": 0.0114791794,
-  "total_close": 0.0124728152,
-  "nw_t": 2.7169481877416892,
+  "total": 0.014343195799999996,
+  "total_2x": 0.012593195799999998,
+  "total_3x": 0.010843195799999998,
+  "total_close": 0.011836831599999998,
+  "nw_t": 3.0032610436838647,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

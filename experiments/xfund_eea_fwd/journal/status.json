@@ -1,7 +1,7 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-03T01:20:10.724581+00:00",
+ "updated": "2026-12-04T01:18:08.574252+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
@@ -119,12 +119,6 @@
     "spread_in": 0.7921
    },
    {
-    "coin": "MORPHO",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.7365
-   },
-   {
     "coin": "SYRUP",
     "long": "kraken",
     "short": "hyperliquid",
@@ -147,18 +141,24 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.6936
+   },
+   {
+    "coin": "ZEN",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.5111
    }
   ],
-  "scored_days": 14,
+  "scored_days": 15,
   "late_days": 1,
-  "total": 0.0059614601000000005,
-  "total_2x": 0.004841460100000001,
-  "total_3x": 0.0037214601000000003,
-  "total_close": 0.0079371051,
-  "nw_t": 4.636072314544171,
+  "total": 0.0077976868,
+  "total_2x": 0.006677686800000001,
+  "total_3x": 0.0055576868,
+  "total_close": 0.0097733318,
+  "nw_t": 4.072856260221287,
   "max_drawdown": -0.002372038,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

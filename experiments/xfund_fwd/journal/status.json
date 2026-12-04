@@ -1,30 +1,15 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-03T00:41:01.538804+00:00",
+ "updated": "2026-12-04T00:40:37.924777+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.095,
-  "hyperliquid": 0.994,
-  "mexc": 1.0
+  "gate": 0.966,
+  "hyperliquid": 0.983,
+  "mexc": 0.974
  },
  "data": {
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "SKR",
-    "STABLE"
-   ]
-  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -33,6 +18,33 @@
     "AERGOUSDT",
     "BDXNUSDT",
     "SXPUSDT"
+   ]
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 13,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "G_USDT",
+    "HMSTR_USDT",
+    "MANA_USDT",
+    "MANTRA_USDT",
+    "MEW_USDT",
+    "MORPHO_USDT",
+    "OP_USDT",
+    "PARTI_USDT",
+    "PEOPLE_USDT",
+    "RE_USDT"
+   ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 3,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "MON",
+    "YGG",
+    "ZETA"
    ]
   },
   "gate": {
@@ -170,13 +182,13 @@
     "spread_in": 1.3522
    }
   ],
-  "scored_days": 42,
+  "scored_days": 43,
   "late_days": 16,
-  "total": 0.010115998399999998,
-  "total_2x": 0.0073859984,
-  "total_3x": 0.004655998400000001,
-  "total_close": 0.014162937899999999,
-  "nw_t": 1.0883195843356648,
+  "total": 0.009493631099999999,
+  "total_2x": 0.0066936311,
+  "total_3x": 0.0038936311000000007,
+  "total_close": 0.0138250424,
+  "nw_t": 1.0191806593624175,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -249,13 +261,13 @@
     "spread_in": 0.1098
    }
   ],
-  "scored_days": 42,
+  "scored_days": 43,
   "late_days": 16,
-  "total": 0.0077811086,
-  "total_2x": 0.0067661086,
-  "total_3x": 0.0057511086,
-  "total_close": 0.008185261199999998,
-  "nw_t": 1.3759982441200407,
+  "total": 0.007930093800000001,
+  "total_2x": 0.0068800938,
+  "total_3x": 0.0058300938,
+  "total_close": 0.008317542499999999,
+  "nw_t": 1.401726172879704,
   "max_drawdown": -0.0008921547000000016,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -340,12 +352,6 @@
     "spread_in": 0.4327
    },
    {
-    "coin": "MOVEUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 1.814
-   },
-   {
     "coin": "MEUSDT",
     "long": "mexc",
     "short": "gate",
@@ -386,18 +392,24 @@
     "long": "mexc",
     "short": "gate",
     "spread_in": 0.4589
+   },
+   {
+    "coin": "APEUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 1.1051
    }
   ],
-  "scored_days": 42,
+  "scored_days": 43,
   "late_days": 16,
-  "total": 0.0143674942,
-  "total_2x": 0.0101674942,
-  "total_3x": 0.0059674941999999995,
-  "total_close": 0.018998759999999996,
-  "nw_t": 1.5012975564321847,
+  "total": 0.0142031525,
+  "total_2x": 0.0097231525,
+  "total_3x": 0.0052431525,
+  "total_close": 0.018872786699999998,
+  "nw_t": 1.4865874906759071,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

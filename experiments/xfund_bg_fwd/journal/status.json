@@ -1,13 +1,19 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-03T01:10:11.268400+00:00",
+ "updated": "2026-12-04T01:08:22.975796+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.095
+  "gate": 0.966
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -17,12 +23,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -61,12 +61,6 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.3407
-   },
-   {
-    "coin": "INXUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.3798
    },
    {
     "coin": "BLURUSDT",
@@ -151,18 +145,24 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.8706
+   },
+   {
+    "coin": "SKHYNIXUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.6955
    }
   ],
-  "scored_days": 29,
+  "scored_days": 30,
   "late_days": 7,
-  "total": 0.0053261275,
-  "total_2x": 0.0033661274999999997,
-  "total_3x": 0.0014061275000000002,
-  "total_close": 0.0060075363,
-  "nw_t": 2.4268569666444804,
+  "total": 0.0049140369,
+  "total_2x": 0.0029540368999999996,
+  "total_3x": 0.0009940369000000003,
+  "total_close": 0.0055954457,
+  "nw_t": 2.1317372011054925,
   "max_drawdown": -0.0008269819999999995,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

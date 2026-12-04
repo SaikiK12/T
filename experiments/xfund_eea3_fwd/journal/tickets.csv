@@ -92,3 +92,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-29T01:18:13Z,2026-11-29,A,enter,ENS,kraken,aster,0.723524,false,ontime,3.353,3.348,3.3305,3.329
 2026-12-02T01:19:08Z,2026-12-02,A,exit,JASMY,kraken,aster,0.634022,false,ontime,0.003064,0.00306,0.0030465,0.0030425
 2026-12-02T01:19:08Z,2026-12-02,A,enter,RIVER,kraken,aster,1.166200,false,ontime,0.783,0.784,0.7795,0.77955
+2026-12-04T01:18:09Z,2026-12-04,A,exit,MORPHO,kraken,hyperliquid,0.736498,false,ontime,1.6176,1.6136,1.61985,1.6195
+2026-12-04T01:18:09Z,2026-12-04,A,enter,ZEN,kraken,hyperliquid,0.511144,false,ontime,3.723,3.7328,3.768,3.7655
