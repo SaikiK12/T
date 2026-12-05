@@ -1,13 +1,13 @@
 {
- "last_scored_hour": "2026-12-05T16:00:00+00:00",
+ "last_scored_hour": "2026-12-05T17:00:00+00:00",
  "days_ticketed": 65,
  "BIN": {
   "coverage": {
-   "symbols": 79,
+   "symbols": 80,
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.516390683463296,
+  "market_mean_apr_now": -0.5142191281097346,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -66,10 +66,10 @@
  },
  "MEXC": {
   "coverage": {
-   "symbols": 79,
-   "with_spot_pair": 47,
-   "mapped": 48,
-   "spot_taker_mean": 0.0006042553191489362
+   "symbols": 80,
+   "with_spot_pair": 48,
+   "mapped": 49,
+   "spot_taker_mean": 0.0006083333333333333
   },
   "held_now": [
    {
@@ -85,7 +85,7 @@
     "apr": 0.41366667082305264
    }
   ],
-  "market_mean_apr_now": -1.1892337182049892,
+  "market_mean_apr_now": -1.1841468928565746,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",

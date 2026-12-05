@@ -1,14 +1,14 @@
 {
- "last_hour": "2026-12-05T17:00:00+00:00",
+ "last_hour": "2026-12-05T18:00:00+00:00",
  "days_scored": 65,
  "short_now": {
   "tvc": [
    "EVAAUSDT",
    "MSTRUSDT",
    "SNXXUSDT",
+   "SOLUSDT",
    "SPCXUSDT",
-   "TQQQUSDT",
-   "TSLAUSDT"
+   "TQQQUSDT"
   ],
   "t24": [
    "BNBUSDT",
@@ -19,8 +19,8 @@
    "SOLUSDT"
   ],
   "t4": [
-   "EVAAUSDT",
-   "INITUSDT",
+   "BTCUSDT",
+   "INTCUSDT",
    "JCTUSDT",
    "MUUUSDT",
    "NBISUSDT",
