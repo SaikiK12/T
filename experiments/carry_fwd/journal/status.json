@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-05T17:00:00+00:00",
+ "last_scored_hour": "2026-12-05T18:00:00+00:00",
  "days_ticketed": 65,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.5142191281097346,
+  "market_mean_apr_now": -0.5083404138663866,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -25,14 +25,14 @@
     "spot": false
    },
    {
+    "symbol": "BLESSUSDT",
+    "apr": 0.10949999723379733,
+    "spot": false
+   },
+   {
     "symbol": "INITUSDT",
     "apr": 0.09791246428340136,
     "spot": true
-   },
-   {
-    "symbol": "GOOGLUSDT",
-    "apr": 0.08083046655277334,
-    "spot": false
    }
   ],
   "replay": {
@@ -85,7 +85,7 @@
     "apr": 0.41366667082305264
    }
   ],
-  "market_mean_apr_now": -1.1841468928565746,
+  "market_mean_apr_now": -1.1166953673575084,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -103,13 +103,13 @@
     "spot": true
    },
    {
-    "symbol": "INITUSDT",
-    "apr": 0.0972116644709331,
+    "symbol": "BLESSUSDT",
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
-    "symbol": "LINKUSDT",
-    "apr": 0.08005666521967214,
+    "symbol": "INITUSDT",
+    "apr": 0.0972116644709331,
     "spot": true
    }
   ],
