@@ -713,3 +713,5 @@
 {"event": "RUNNING", "hour": "20261205T08", "run_id": "gha_47499180757_1"}
 {"event": "FINISHED", "hour": "20261205T08", "run_id": "gha_47499180757_1"}
 {"event": "PREPARED", "hour": "20261205T17", "prepared_utc": "2026-12-05T17:30:26.465575+00:00", "run_id": "gha_47548171981_1", "unknown_crash_spend": "up to all remaining campaign ceilings; no automatic retry"}
+{"event": "RUNNING", "hour": "20261205T17", "run_id": "gha_47548171981_1"}
+{"event": "FINISHED", "hour": "20261205T17", "run_id": "gha_47548171981_1"}
