@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-05T20:00:00+00:00",
+ "last_hour": "2026-12-05T21:00:00+00:00",
  "days_scored": 65,
  "short_now": {
   "tvc": [
@@ -16,13 +16,13 @@
    "ETHUSDT",
    "INITUSDT",
    "JCTUSDT",
-   "SOLUSDT"
+   "LINKUSDT"
   ],
   "t4": [
    "ADAUSDT",
    "BTCUSDT",
    "ETHUSDT",
-   "NEARUSDT",
+   "LINKUSDT",
    "NVDAUSDT",
    "TQQQUSDT"
   ]
