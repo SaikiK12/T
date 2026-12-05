@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-05T00:00:00+00:00",
+ "last_scored_hour": "2026-12-05T01:00:00+00:00",
  "days_ticketed": 65,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.5442272388679519,
+  "market_mean_apr_now": -0.5390169855199987,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
@@ -30,9 +30,9 @@
     "spot": false
    },
    {
-    "symbol": "LINKUSDT",
-    "apr": 0.08266398186606239,
-    "spot": true
+    "symbol": "NVDAUSDT",
+    "apr": 0.08485641790684895,
+    "spot": false
    }
   ],
   "replay": {
@@ -81,7 +81,7 @@
     "apr": 0.45454667049853015
    }
   ],
-  "market_mean_apr_now": -1.2546208600203665,
+  "market_mean_apr_now": -1.2513242725723166,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
