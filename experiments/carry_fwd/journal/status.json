@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-05T03:00:00+00:00",
+ "last_scored_hour": "2026-12-05T04:00:00+00:00",
  "days_ticketed": 65,
  "BIN": {
   "coverage": {
@@ -7,11 +7,11 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.530198877284668,
+  "market_mean_apr_now": -0.5237863138709505,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
-    "apr": 0.4513529191960212,
+    "apr": 0.43444976858154405,
     "spot": false
    },
    {
@@ -78,14 +78,14 @@
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.45454667049853015
+    "apr": 0.4380000030990535
    }
   ],
-  "market_mean_apr_now": -1.2330221303060955,
+  "market_mean_apr_now": -1.2220431619790713,
   "top_apr_now": [
    {
     "symbol": "JCTUSDT",
-    "apr": 0.45454667049853015,
+    "apr": 0.4380000030990535,
     "spot": true
    },
    {
@@ -105,7 +105,7 @@
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.0731216646424097,
+    "apr": 0.07591999781652703,
     "spot": true
    }
   ],
