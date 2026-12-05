@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-04T01:08:22.975796+00:00",
+ "updated": "2026-12-05T01:08:38.351090+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.966
+  "gate": 1.096
  },
  "data": {
   "gate": {
@@ -93,12 +93,6 @@
     "spread_in": 0.4779
    },
    {
-    "coin": "BMTUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.4753
-   },
-   {
     "coin": "CYBERUSDT",
     "long": "binance",
     "short": "gate",
@@ -115,18 +109,6 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 0.4655
-   },
-   {
-    "coin": "ZILUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.4348
-   },
-   {
-    "coin": "EVAAUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 0.4039
    },
    {
     "coin": "UVXYUSDT",
@@ -151,18 +133,36 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.6955
+   },
+   {
+    "coin": "EVAAUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 2.1377
+   },
+   {
+    "coin": "BWETUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.9619
+   },
+   {
+    "coin": "APEUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.7188
    }
   ],
-  "scored_days": 30,
+  "scored_days": 31,
   "late_days": 7,
-  "total": 0.0049140369,
-  "total_2x": 0.0029540368999999996,
-  "total_3x": 0.0009940369000000003,
-  "total_close": 0.0055954457,
-  "nw_t": 2.1317372011054925,
-  "max_drawdown": -0.0008269819999999995,
+  "total": 0.0025730181,
+  "total_2x": 0.0005430180999999997,
+  "total_3x": -0.0014869818999999997,
+  "total_close": 0.0032189417999999997,
+  "nw_t": 0.6837533279922146,
+  "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-04"
+ "last_day": "2026-12-05"
 }

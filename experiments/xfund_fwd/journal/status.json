@@ -1,15 +1,49 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-04T00:40:37.924777+00:00",
+ "updated": "2026-12-05T00:40:49.987688+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.966,
-  "hyperliquid": 0.983,
+  "gate": 1.096,
+  "hyperliquid": 0.977,
   "mexc": 0.974
  },
  "data": {
+  "mexc": {
+   "files": 520,
+   "failed": 15,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "BREV_USDT",
+    "CAT_USDT",
+    "KAITO_USDT",
+    "LINEA_USDT",
+    "LRC_USDT",
+    "LSK_USDT",
+    "LUMIA_USDT",
+    "MASK_USDT",
+    "MIRA_USDT",
+    "MOODENG_USDT"
+   ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 4,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "GRIFFAIN",
+    "HMSTR",
+    "PENGU",
+    "POLYX"
+   ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -19,39 +53,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "mexc": {
-   "files": 520,
-   "failed": 13,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "G_USDT",
-    "HMSTR_USDT",
-    "MANA_USDT",
-    "MANTRA_USDT",
-    "MEW_USDT",
-    "MORPHO_USDT",
-    "OP_USDT",
-    "PARTI_USDT",
-    "PEOPLE_USDT",
-    "RE_USDT"
-   ]
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "MON",
-    "YGG",
-    "ZETA"
-   ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -182,13 +183,13 @@
     "spread_in": 1.3522
    }
   ],
-  "scored_days": 43,
+  "scored_days": 44,
   "late_days": 16,
-  "total": 0.009493631099999999,
-  "total_2x": 0.0066936311,
-  "total_3x": 0.0038936311000000007,
-  "total_close": 0.0138250424,
-  "nw_t": 1.0191806593624175,
+  "total": 0.009555004099999998,
+  "total_2x": 0.0067550041,
+  "total_3x": 0.003955004100000001,
+  "total_close": 0.0138864154,
+  "nw_t": 1.023293744378479,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -261,13 +262,13 @@
     "spread_in": 0.1098
    }
   ],
-  "scored_days": 43,
+  "scored_days": 44,
   "late_days": 16,
-  "total": 0.007930093800000001,
-  "total_2x": 0.0068800938,
-  "total_3x": 0.0058300938,
-  "total_close": 0.008317542499999999,
-  "nw_t": 1.401726172879704,
+  "total": 0.0080183574,
+  "total_2x": 0.0069683574,
+  "total_3x": 0.0059183574,
+  "total_close": 0.008405806099999998,
+  "nw_t": 1.4162808918917629,
   "max_drawdown": -0.0008921547000000016,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -326,12 +327,6 @@
     "long": "gate",
     "short": "mexc",
     "spread_in": 0.429
-   },
-   {
-    "coin": "EVAAUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.4186
    },
    {
     "coin": "SENTUSDT",
@@ -398,18 +393,24 @@
     "long": "mexc",
     "short": "gate",
     "spread_in": 1.1051
+   },
+   {
+    "coin": "EVAAUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 4.7035
    }
   ],
-  "scored_days": 43,
+  "scored_days": 44,
   "late_days": 16,
-  "total": 0.0142031525,
-  "total_2x": 0.0097231525,
-  "total_3x": 0.0052431525,
-  "total_close": 0.018872786699999998,
-  "nw_t": 1.4865874906759071,
+  "total": 0.0116371619,
+  "total_2x": 0.0070871619,
+  "total_3x": 0.0025371619,
+  "total_close": 0.0161186173,
+  "nw_t": 1.1479228988310317,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-04"
+ "last_day": "2026-12-05"
 }

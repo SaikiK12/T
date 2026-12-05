@@ -1,10 +1,10 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-04T01:20:13.201078+00:00",
+ "updated": "2026-12-05T01:20:16.663948+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.965,
+  "deribit": 1.072,
   "hyperliquid": 0.989
  },
  "data": {
@@ -19,7 +19,7 @@
    "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "BNB"
+    "BOME"
    ]
   }
  },
@@ -71,12 +71,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.3435
-   },
-   {
-    "coin": "VVV",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.0664
    },
    {
     "coin": "PONS",
@@ -149,18 +143,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.221
+   },
+   {
+    "coin": "ICP",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1957
    }
   ],
-  "scored_days": 12,
+  "scored_days": 13,
   "late_days": 2,
-  "total": 0.0026577925999999993,
-  "total_2x": 0.0013977925999999997,
-  "total_3x": 0.00013779259999999985,
-  "total_close": 0.0034808562,
-  "nw_t": 0.8383014686657965,
+  "total": 0.0021025562999999995,
+  "total_2x": 0.0008425562999999997,
+  "total_3x": -0.0004174437000000001,
+  "total_close": 0.0029256199000000003,
+  "nw_t": 0.7686793291252426,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-04"
+ "last_day": "2026-12-05"
 }

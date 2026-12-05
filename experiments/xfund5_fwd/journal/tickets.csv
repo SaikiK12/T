@@ -157,3 +157,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-27T01:10:06Z,2026-11-27,A,enter,MOVEUSDT,mexc,hyperliquid,1.265565,false,ontime,0.005674,0.005636,0.0054675,0.005435
 2026-11-30T01:09:56Z,2026-11-30,A,exit,KAVAUSDT,kucoin,binance,1.025140,false,ontime,0.02707,0.02706,0.02721,0.027195
 2026-11-30T01:09:56Z,2026-11-30,A,enter,MEUSDT,mexc,gate,0.873231,false,ontime,0.03239,0.0324,0.032315,0.03225
+2026-12-05T01:08:38Z,2026-12-05,A,exit,EVAAUSDT,gate,kucoin,0.693396,false,ontime,0.4662,0.4526,0.68575,0.66115
+2026-12-05T01:08:38Z,2026-12-05,A,enter,EVAAUSDT,mexc,gate,2.180784,false,ontime,0.4654,0.4662,0.70505,0.68575
