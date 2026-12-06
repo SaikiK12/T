@@ -1,0 +1,175 @@
+name: Global research tests
+on:
+  pull_request:
+    paths:
+      - "lab/**"
+      - "scripts/**"
+      - "research/**"
+      - "tests/**"
+      - "registry/**"
+      - "docs/provenance/**"
+      - "engine/**"
+      - "experiments/**/PREREG.md"
+      - ".python-version"
+      - "requirements-test.lock"
+      - ".github/workflows/research-tests.yml"
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "Manifest profile"
+        type: choice
+        options: [synthetic, fast, full, real]
+        default: synthetic
+      max_parallel:
+        description: "Maximum concurrent shards"
+        type: string
+        default: "4"
+      # A free-text label would let any dispatched ref pick the machine that runs
+      # manifest commands. Add a data-bearing self-hosted label here only in a
+      # reviewed change on main; real data also runs only from main (see the
+      # job-level `if` on plan and shard).
+      runner:
+        description: "Runner label"
+        type: choice
+        options: [ubuntu-24.04]
+        default: ubuntu-24.04
+      allow_real_data:
+        description: "Permit declared real/mixed data entries"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: research-tests-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  NUMBA_NUM_THREADS: "1"
+jobs:
+  plan:
+    # Real data (profile real, or allow_real_data) runs only from main.
+    if: github.ref == 'refs/heads/main' || (inputs.profile != 'real' && inputs.allow_real_data != true)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+      needs_engine: ${{ steps.plan.outputs.needs_engine }}
+      max_parallel: ${{ steps.plan.outputs.max_parallel }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - id: plan
+        env:
+          PROFILE: ${{ inputs.profile || 'synthetic' }}
+          MAX_PARALLEL: ${{ inputs.max_parallel || '4' }}
+          ALLOW_REAL_DATA: ${{ inputs.allow_real_data || 'false' }}
+        run: |
+          args=(--profile "$PROFILE" --max-parallel "$MAX_PARALLEL" --out "$RUNNER_TEMP/plan.json" --github-output "$GITHUB_OUTPUT")
+          if [ "$ALLOW_REAL_DATA" = "true" ]; then args+=(--allow-real-data); fi
+          python scripts/research_tests.py plan "${args[@]}"
+      - name: Preserve the plan
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: research-test-plan
+          path: ${{ runner.temp }}/plan.json
+          retention-days: 14
+          if-no-files-found: ignore
+
+  shard:
+    needs: plan
+    if: >-
+      needs.plan.outputs.count != '0' &&
+      (github.ref == 'refs/heads/main' || (inputs.profile != 'real' && inputs.allow_real_data != true))
+    runs-on: ${{ inputs.runner || 'ubuntu-24.04' }}
+    timeout-minutes: ${{ matrix.timeout_minutes }}
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(needs.plan.outputs.max_parallel) }}
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      # Real profile on a self-hosted data-bearing runner must preserve the
+      # ignored data/ tree; hosted and synthetic runs start clean.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          clean: ${{ inputs.profile != 'real' }}
+          persist-credentials: false
+      - name: Remove untracked and ignored files except data/
+        # A persistent runner must not carry stale results or scratch files into
+        # this run. The anchored pattern keeps only the top-level data/ tree.
+        run: git clean -ffdx -e /data/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Install locked test environment
+        run: |
+          python -m pip install uv==0.12.23
+          uv venv --python 3.12.14 .venv
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+      - name: Build qx once for this shard
+        if: matrix.needs_engine
+        env:
+          SHARD: ${{ matrix.shard }}
+        run: |
+          rustup toolchain install 1.90.0 --profile minimal
+          .venv/bin/python -m lab engine --execute --state-dir "$RUNNER_TEMP/quant-builds" --run-id "build_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}_${SHARD}"
+      - name: Run shard
+        env:
+          PROFILE: ${{ inputs.profile || 'synthetic' }}
+          ALLOW_REAL_DATA: ${{ inputs.allow_real_data || 'false' }}
+          SHARD: ${{ matrix.shard }}
+          SHARD_ENTRIES: ${{ join(matrix.entries, ',') }}
+        run: |
+          args=(--profile "$PROFILE" --receipts-dir "$RUNNER_TEMP/research-receipts" --run-id "${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}_${SHARD}")
+          if [ "$ALLOW_REAL_DATA" = "true" ]; then args+=(--allow-real-data); fi
+          IFS=',' read -ra entries <<< "$SHARD_ENTRIES"
+          for entry in "${entries[@]}"; do args+=(--entry "$entry"); done
+          .venv/bin/python scripts/research_tests.py run "${args[@]}"
+      - name: Preserve shard receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: research-tests-${{ matrix.shard }}
+          path: ${{ runner.temp }}/research-receipts
+          retention-days: 14
+          if-no-files-found: ignore
+
+  reduce:
+    needs: [plan, shard]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      # No continue-on-error: `report --strict` below fails the job when any
+      # receipt is missing, so a failed download must not be hidden.
+      - name: Download shard receipts
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          pattern: research-tests-*
+          path: ${{ runner.temp }}/receipts
+          merge-multiple: true
+      - name: Build global report
+        env:
+          PROFILE: ${{ inputs.profile || 'synthetic' }}
+        run: |
+          python scripts/research_tests.py report --strict --profile "$PROFILE" --receipts-dir "$RUNNER_TEMP/receipts" --out-dir "$RUNNER_TEMP/research-report"
+      - name: Preserve global report
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: research-test-report
+          path: ${{ runner.temp }}/research-report
+          retention-days: 14
+          if-no-files-found: ignore

@@ -18,6 +18,8 @@ experiments/atlas_mtf/results/*.csv
 .forward.lock
 .forward_loop.pid
 dashboard/data/
+# Global research test receipts and generated reports are run artifacts, not source.
+/reports/research-tests/
 .notices.lock
 .notice_loop.pid
 # R275's daily rows and trades (61 MB, 19 MB) are rebuilt by its frozen run; their sha256 is in results/hashes.json

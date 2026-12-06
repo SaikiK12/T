@@ -26,7 +26,7 @@ A pre-registered strategy-discovery lab for crypto perpetual futures.
 | Read an experiment's actual scope and result | [Experiment catalog](experiments/README.md), then its PREREG and FINDINGS |
 | Find a source, a reel or a research design | [Research folder guide](research/README.md) and the [intake guide](research/intake/README.md) |
 | Set up, inspect or run the software | [Operator guide](docs/guides/OPERATIONS.md) |
-| Make a change | [AGENTS.md](AGENTS.md), then fresh writer claims in [issue #7](https://github.com/SaikiK12/T/issues/7) |
+| Make a change | fresh writer claims in [issue #7](https://github.com/SaikiK12/T/issues/7) |
 | See how Claude chooses, reads and improves | [CLAUDE.md](CLAUDE.md) (its working chain) and [docs/LESSONS.md](docs/LESSONS.md) (one lesson per session); [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md) (method passages from Feynman, Hamming, López de Prado and the queue) |
 
 ## Current status
@@ -82,7 +82,7 @@ these commands inspect existing metadata without starting a research run:
 
 - **The operator guide** holds environment installation, the complete test commands, explicit execution,
   paper-account examples and dashboard publication.
-- **Before writing:** read [AGENTS.md](AGENTS.md). Run the relevant checks, and the full suite before a code commit.
+- **Before writing:** run the relevant checks, and the full suite before a code commit.
 - **Generated catalogs** come from `scripts/catalog.py`. Stage intended registry and source changes before
   regenerating; `python scripts/catalog.py --check` reports stale views without rewriting them.
 
@@ -119,6 +119,8 @@ Read by task, not the whole list.
 - [`FOUNDATION.md`](docs/FOUNDATION.md) **live**: conventions carried over from project S.
 - [`DIRECTION.md`](docs/DIRECTION.md) **live**: the owner-approved direction and their dated decisions.
 - [`ROOM.md`](docs/ROOM.md) **live**: how Claude and the other agents coordinate on issue #7.
+- [`OWNER_LEDGER.md`](docs/OWNER_LEDGER.md): the owner's messages verbatim from 2026-11-17, extracted with
+  `scripts/owner_ledger.py`, so they survive context summaries.
 - [`OPERATIONS.md`](docs/OPERATIONS.md): the durable paper runtime and Codex's R420 runtime, which ends its dispatch on
   2026-11-19.
 - [`HANDOVER.md`](docs/HANDOVER.md) and [`handover/SCHEDULED_CHECKS.md`](docs/handover/SCHEDULED_CHECKS.md): how to get
@@ -183,6 +185,10 @@ Read by task, not the whole list.
   - [`ADAPTIVE_SELECTION_AND_DRIFT.md`](docs/ADAPTIVE_SELECTION_AND_DRIFT.md);
   - [`CONFIDENCE_AND_SIZING_AUDIT.md`](docs/CONFIDENCE_AND_SIZING_AUDIT.md): forecast confidence and sizing are
     different questions.
+- **Method dossiers** (one file per method, read before its next test; started 2026-12-02):
+  - [`docs/methods/README.md`](docs/methods/README.md): what a dossier holds;
+  - [`docs/methods/carry.md`](docs/methods/carry.md): funding carry on perpetual futures and its cousins;
+  - [`docs/methods/gex.md`](docs/methods/gex.md): dealer gamma (GEX) and signed option flow.
 - **Topic briefs:**
   - [`ALTCOIN_LEADS.md`](docs/ALTCOIN_LEADS.md);
   - [`CRYPTO_CROSS_SECTION_EVIDENCE.md`](docs/CRYPTO_CROSS_SECTION_EVIDENCE.md);
@@ -209,6 +215,59 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [The chain: each next step tied to what it must read first, 2026-12-03](docs/reviews/reading_chain_20261203.md):
+    the owner's request to link the next steps to books to read, as one chain toward a single decision.
+  - [The feedback number κ, 2026-12-02](docs/reviews/feedback_number_20261202.md): an equation for mixing GEX with the
+    net premium; its test is R538 (`experiments/kappa_amplify_v1/`).
+  - [M047 discovery, 2026-12-02](docs/reviews/room_20261202/m047_discovery/README.md): a simplified Binance perp-spot
+    convergence trade read on 2021-2023 only.
+  - [Do we work like quants? 2026-12-01](docs/reviews/reflection_20261201_quants.md): the lab's practice against what
+    quants do.
+  - [What the lab may have missed, 2026-12-01](docs/reviews/miss_audit_20261201.md): an audit of the lanes counted as
+    failed, and of the "other" lanes.
+  - [MA-D1 / M463, dividend credits on HIP-3, 2026-12-01](docs/reviews/d1_dividend_audit_20261201.md): a zero-trial
+    audit of whether each reachable equity-perp venue credits the dividend through funding.
+  - [MA-S1, stETH against the Lido queue, 2026-12-01](docs/reviews/lst_queue_check_20261201.md): zero trials.
+  - [N2, a real-fill calibration, 2026-12-01](docs/reviews/n2_real_fill_protocol.md): a protocol to measure the lab's
+    execution models against real orders, the owner's choice.
+  - [December blocker check, 2026-11-30](docs/reviews/december_blocker_check_20261130.md): whether the lanes the
+    December money reads still get their inputs (read-only, no journal opened).
+  - [Haircut of the live claims, 2026-11-30](docs/reviews/haircut_20261130.md): each claim's t against its family's
+    Bonferroni bar (`scripts/registry_haircut.py`).
+  - [Re-cost of the carry pairs, 2026-11-30](docs/reviews/recost_20261130.md): R533's nets at 7, 14 and 21 bp a
+    leg-side, with the break-even costs.
+  - [Q01 read, weekend of 2026-11-27](docs/reviews/q01_read_20261129.md): Variational US-equity listings against xyz
+    marks.
+  - [Where the lab's passes live, 2026-11-30](docs/reviews/reflection_20261130_where_passes_live.md): decided rounds
+    since R430 by market depth.
+  - [Self-review 5, 2026-11-30](docs/reviews/self_review_20261130.md).
+  - [Self-review 4, 2026-11-26](docs/reviews/self_review_20261126.md).
+  - Reflections, 2026-11-26: [the US close as a clock for bitcoin](docs/reviews/reflection_20261126_closeclock.md),
+    [the owner's "maps"](docs/reviews/reflection_20261126_maps.md), and
+    [how stake 1 loses its money](docs/reviews/reflection_20261126_tail.md).
+  - [Self-review 3, 2026-11-25](docs/reviews/self_review_20261125.md).
+  - [How to become a hundred times better, 2026-11-25](docs/reviews/x100_20261125.md): my own answer, written before
+    reading the room's.
+  - Reflections, 2026-11-25: [calibration](docs/reviews/reflection_20261125_calibration.md),
+    [census of funding designs](docs/reviews/reflection_20261125_census.md),
+    [decay of the design gap](docs/reviews/reflection_20261125_decay.md),
+    [the Greeks](docs/reviews/reflection_20261125_greeks.md),
+    [O7, the weekend option rent](docs/reviews/reflection_20261125_o7.md),
+    [power of the closed-market family](docs/reviews/reflection_20261125_power.md),
+    [short legs under the Kraken 1.5x rule](docs/reviews/reflection_20261125_shortleg.md),
+    [trend or regime](docs/reviews/reflection_20261125_trend.md).
+  - Daily option premium against the next day's move, by weekday, 2022-01..2026-10:
+    [BTC (O3b)](docs/reviews/o3b_daily_vrp.md) and [ETH (O7)](docs/reviews/o7_eth_daily_vrp.md).
+  - [Map of venue design mechanisms](docs/reviews/mechanism_map.md): living, revised in place.
+  - [My own questions, answered, 2026-11-24](docs/reviews/answers_20261124.md).
+  - [How I approach a subject, 2026-11-24](docs/reviews/approach_20261124.md): a global reflection, not a result.
+  - [Self-review 2, 2026-11-24](docs/reviews/self_review_20261124.md).
+  - Reflections, 2026-11-24: [the closed-market class](docs/reviews/reflection_20261124_closed.md),
+    [a convergence trade](docs/reviews/reflection_20261124_convergence.md),
+    [why the design gap exists](docs/reviews/reflection_20261124_gap.md),
+    [what HMRW changes](docs/reviews/reflection_20261124_hmrw.md).
+  - [Open questions that only an experiment can settle](docs/reviews/open_questions.md): the register, with status,
+    prediction and result per question.
   - [Is dYdX a fourth floorless venue? 2026-11-24](docs/reviews/dydx_premise_20261124.md): no. Cross markets are
     floorless but premium-driven, isolated markets have a floor, and the venue trades $42M a day.
   - [Self-review of my research choices, 2026-11-23](docs/reviews/self_review_20261123.md): outcomes by lens for R507-R525,

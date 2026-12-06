@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "description": "Global research test manifest. Synthetic entries are CI-safe; real entries are opt-in and require frozen PREREGs, registry rows and verified data manifests.",
+  "defaults": {
+    "timeout_seconds": 900,
+    "resource_class": "cpu_light",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "PYTHONHASHSEED": "0"
+    }
+  },
+  "entries": [
+    {
+      "id": "synthetic-lab",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_lab"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-engine",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_engine"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-inference",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_inference"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-research-integrity",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_research_integrity"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-method-intake",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_method_intake"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-lane-census",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_lane_census"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-forecast",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_forecast"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-test-manifest",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_test_manifest"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-research-tests",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_research_tests"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 600
+    },
+    {
+      "id": "synthetic-qx-run",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_qx_run"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 900
+    },
+    {
+      "id": "synthetic-qx-verified",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_qx_run_verified"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 900
+    },
+    {
+      "id": "synthetic-forward-orchestrator",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_forward_orchestrator"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 900
+    },
+    {
+      "id": "synthetic-catalog",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_catalog"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 600
+    },
+    {
+      "id": "R271",
+      "path": "experiments/announce_v1",
+      "registry_id": "R271",
+      "profiles": ["full", "real"],
+      "runner": {"kind": "qx_legacy", "register": false},
+      "inputs": {
+        "prereg": "experiments/announce_v1/PREREG.md",
+        "require_committed": true
+      },
+      "data": {
+        "mode": "real",
+        "needs": [
+          {"path": "data/recorders/notices", "class": "RECORDED"},
+          {"path": "data/klines_1h", "class": "REFETCH", "provenance": "docs/provenance/klines_1h.json"},
+          {"path": "data/fundingRate", "class": "REFETCH", "provenance": "docs/provenance/fundingRate.json"},
+          {"path": "data/mexc_hist", "class": "REFETCH", "provenance": "docs/provenance/mexc_hist.json"},
+          {"path": "data/spot_1h", "class": "REFETCH", "provenance": "docs/provenance/spot_1h.json"}
+        ],
+        "read_window": {"start": "2021-01-01", "end": "2026-09-30"},
+        "holdout": {"read": true, "one_shot": false},
+        "reserved_tokens": []
+      },
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 1800,
+      "result": {"adapter": "qx_report", "path": "experiments/announce_v1/results/report.json"},
+      "expected_trials": 64,
+      "notes": "Example real lane. Requires the recorded notices and all four price/funding folders; never run in synthetic CI."
+    },
+    {
+      "id": "R275",
+      "path": "experiments/xfund_v1",
+      "registry_id": "R275",
+      "profiles": ["full", "real"],
+      "runner": {"kind": "qx_legacy", "register": false},
+      "inputs": {
+        "prereg": "experiments/xfund_v1/PREREG.md",
+        "require_committed": true
+      },
+      "data": {
+        "mode": "real",
+        "needs": [
+          {"path": "data/klines_1h", "class": "REFETCH", "provenance": "docs/provenance/klines_1h.json"},
+          {"path": "data/fundingRate", "class": "REFETCH", "provenance": "docs/provenance/fundingRate.json"},
+          {"path": "data/gate_hist", "class": "REFETCH", "provenance": "docs/provenance/gate_hist.json"},
+          {"path": "data/hyperliquid", "class": "REFETCH", "provenance": "docs/provenance/hyperliquid.json"},
+          {"path": "data/mexc_hist", "class": "REFETCH", "provenance": "docs/provenance/mexc_hist.json"}
+        ],
+        "read_window": {"start": "2021-01-01", "end": "2026-10-01"},
+        "holdout": {"read": true, "one_shot": false},
+        "reserved_tokens": []
+      },
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 3600,
+      "result": {"adapter": "qx_report", "path": "experiments/xfund_v1/results/report.json"},
+      "expected_trials": 560,
+      "notes": "Example real spread lane. Requires the qx binary and every declared venue folder; never run in synthetic CI."
+    }
+  ]
+}

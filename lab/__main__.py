@@ -7,7 +7,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = {"status": "project_status.py", "check": "check.py", "find": "repository_index.py", "forward": "orchestrate_forward.py",
          "export": "dashboard_data.py", "panel": "panel.py", "engine": "build_engine.py",
-         "benchmark": "benchmark_evaluation.py", "account": "paper_account.py", "websearch": "web_search_ledger.py"}
+         "benchmark": "benchmark_evaluation.py", "account": "paper_account.py", "websearch": "web_search_ledger.py",
+         "research": "research_tests.py"}
 
 
 def main(argv=None):

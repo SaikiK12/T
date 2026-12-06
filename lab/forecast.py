@@ -12,7 +12,8 @@ future frozen PREREG, not an alpha result. In particular:
   reference implementation defaults to ``backfill=True``, which would leak future information in a backtest.
 - ``combine_forecasts`` gives no diversification credit unless the caller supplies a correlation matrix.
   With a matrix, the multiplier is min(1 / sqrt(w' H w), cap), with off-diagonal correlations floored at 0
-  by default. Weights must be nonnegative and sum to one.
+  by default. When w' H w is zero (or at most 1e-12) the multiplier is the cap. A matrix whose floored H is
+  not positive semidefinite is rejected with ValueError. Weights must be nonnegative and sum to one.
 - ``volatility_target_position`` returns unrounded contracts. It does not round, check margin, or decide
   whether the account can afford the position; that is a separate capacity gate.
 - ``buffer_position`` trades to the nearest buffer edge when the current position is outside the band, and
@@ -61,12 +62,16 @@ def causal_forecast_scalar(values, target_abs=10.0, window=252, min_periods=20):
 
     No backfill and no current-row information. Rows with fewer than `min_periods` usable prior
     observations get scalar 0.0, so their scaled forecast is flat. `window=None` uses all prior rows.
+    `window` and `min_periods` must be integers (bool is rejected), and `min_periods` may not exceed
+    `window`, since that would make every row flat.
     """
     x = _finite_1d(values, "values")
-    if not isinstance(min_periods, int) or min_periods < 1:
+    if isinstance(min_periods, bool) or not isinstance(min_periods, int) or min_periods < 1:
         raise ValueError("min_periods must be a positive integer")
-    if window is not None and (not isinstance(window, int) or window < 1):
+    if window is not None and (isinstance(window, bool) or not isinstance(window, int) or window < 1):
         raise ValueError("window must be None or a positive integer")
+    if window is not None and min_periods > window:
+        raise ValueError("min_periods must not exceed window")
     if not np.isfinite(target_abs) or target_abs <= 0:
         raise ValueError("target_abs must be positive and finite")
     valid = x != 0
@@ -97,8 +102,12 @@ def diversification_multiplier(weights, corr, cap=2.5, floor=0.0):
     """Forecast diversification multiplier min(1/sqrt(w' H w), cap).
 
     H is the correlation matrix with off-diagonal entries floored at `floor` (0 by default) and diagonal
-    set to one. This is the Carver/pysystemtrade construction. It is a risk-budgeting device, not a
-    guarantee of future diversification.
+    set to one (`floor=None` skips the flooring). This is the Carver/pysystemtrade construction. It is a
+    risk-budgeting device, not a guarantee of future diversification.
+
+    When w' H w is zero or at most 1e-12 (for example two equal weights with correlation -1 and
+    `floor=-1`), 1/sqrt diverges and the result is `cap`, not 1.0. Raises ValueError when the floored H is
+    not positive semidefinite (smallest `eigvalsh` eigenvalue below -1e-10) or when w' H w < -1e-12.
     """
     w = _weights(weights, len(weights))
     if not np.isfinite(cap) or cap <= 0:
@@ -118,9 +127,13 @@ def diversification_multiplier(weights, corr, cap=2.5, floor=0.0):
         off = ~np.eye(n, dtype=bool)
         H[off] = np.maximum(H[off], floor)
     np.fill_diagonal(H, 1.0)
+    if np.linalg.eigvalsh(H).min() < -1e-10:
+        raise ValueError("corr is not positive semidefinite after flooring")
     variance = float(w @ H @ w)
+    if variance < -1e-12:
+        raise ValueError("w' H w is negative: corr is not positive semidefinite")
     if variance <= 1e-12:
-        return 1.0
+        return float(cap)
     return float(min(1.0 / np.sqrt(variance), cap))
 
 
@@ -184,10 +197,17 @@ def volatility_target_position(forecast, capital, daily_vol, price, point_value,
 
 
 def position_buffer(average_position, fraction=0.1):
-    """Buffer width as a fraction of the average position at the average absolute forecast."""
+    """Buffer width as a fraction of the average position at the average absolute forecast.
+
+    `average_position` must be finite; the caller computes it (for example with
+    `volatility_target_position` at `forecast=avg_abs_forecast`).
+    """
     if not np.isfinite(fraction) or fraction < 0:
         raise ValueError("fraction must be nonnegative and finite")
-    return np.abs(np.asarray(average_position, dtype=float)) * fraction
+    a = np.asarray(average_position, dtype=float)
+    if not np.isfinite(a).all():
+        raise ValueError("average_position must be finite")
+    return np.abs(a) * fraction
 
 
 def buffer_position(current, target, buffer):

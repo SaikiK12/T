@@ -8,6 +8,8 @@ scikit-learn==1.8.0
 pyarrow==26.0.0
 websockets==16.0
 playwright==1.62.0
+# Imported at module top level by scripts/run_carrycost_hist.py and run_carrycost_hist_v2.py.
+requests==2.34.2
 # Transitive pins captured from the previously passing environment.
 llvmlite==0.50.0
 joblib==1.5.3
