@@ -1,7 +1,7 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-06T01:18:57.167756+00:00",
+ "updated": "2026-12-06T03:16:57.167905+00:00",
  "waiting": true,
  "ready": {
   "binance": 1.0,
@@ -11,16 +11,36 @@
   "kucoin": 1.0
  },
  "data": {
-  "hyperliquid": {
-   "files": 216,
-   "failed": 1,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "RENDER"
-   ]
-  },
   "mexc": {
    "files": 520,
+   "failed": 25,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "AXL_USDT",
+    "AXS_USDT",
+    "AZTEC_USDT",
+    "A_USDT",
+    "B3_USDT",
+    "BANANAS31_USDT",
+    "BAND_USDT",
+    "BANK_USDT",
+    "BARD_USDT",
+    "BAS_USDT"
+   ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 4,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "GOAT",
+    "GRASS",
+    "RENDER",
+    "SKR"
+   ]
+  },
+  "gate": {
+   "files": 860,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -37,12 +57,6 @@
   },
   "kucoin": {
    "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "gate": {
-   "files": 860,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []

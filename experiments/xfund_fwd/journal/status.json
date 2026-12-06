@@ -1,12 +1,12 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-06T00:40:48.812669+00:00",
+ "updated": "2026-12-06T02:40:30.419990+00:00",
  "waiting": true,
  "ready": {
   "binance": 1.0,
   "gate": 0.87,
-  "hyperliquid": 0.994,
+  "hyperliquid": 1.0,
   "mexc": 0.996
  },
  "data": {
@@ -20,19 +20,26 @@
     "SXPUSDT"
    ]
   },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "hyperliquid": {
    "files": 216,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "STBL",
-    "STRAX"
+    "RNDR"
+   ]
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 7,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "QTUM_USDT",
+    "ROBO_USDT",
+    "VIRTUAL_USDT",
+    "XAI_USDT",
+    "XAU_USDT",
+    "XCN_USDT",
+    "XPD_USDT"
    ]
   },
   "gate": {

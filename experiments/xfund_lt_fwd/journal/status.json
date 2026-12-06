@@ -1,24 +1,29 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-06T01:00:39.014080+00:00",
+ "updated": "2026-12-06T02:59:34.425677+00:00",
  "waiting": true,
  "ready": {
   "mexc": 1.0,
   "lighter": 0.86
  },
  "data": {
-  "mexc": {
-   "files": 117,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "lighter": {
    "files": 195,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "mexc": {
+   "files": 117,
+   "failed": 4,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "LDO_USDT",
+    "LINK_USDT",
+    "PAXG_USDT",
+    "PENGU_USDT"
+   ]
   }
  }
 }
