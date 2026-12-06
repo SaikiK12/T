@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-06T18:00:00+00:00",
+ "last_scored_hour": "2026-12-06T19:00:00+00:00",
  "days_ticketed": 66,
  "BIN": {
   "coverage": {
@@ -7,8 +7,13 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.4355873245519566,
+  "market_mean_apr_now": -0.37559558375873886,
   "top_apr_now": [
+   {
+    "symbol": "FIGHTUSDT",
+    "apr": 3.0533016536113187,
+    "spot": false
+   },
    {
     "symbol": "PIEVERSEUSDT",
     "apr": 0.6277610720220158,
@@ -27,11 +32,6 @@
    {
     "symbol": "NVDAUSDT",
     "apr": 0.19548913830779688,
-    "spot": false
-   },
-   {
-    "symbol": "SOXLUSDT",
-    "apr": 0.11422674781594348,
     "spot": false
    }
   ],
@@ -85,8 +85,13 @@
     "apr": 0.6259750025553028
    }
   ],
-  "market_mean_apr_now": -0.9621731699115628,
+  "market_mean_apr_now": -0.825878850032392,
   "top_apr_now": [
+   {
+    "symbol": "FIGHTUSDT",
+    "apr": 3.053225034188169,
+    "spot": true
+   },
    {
     "symbol": "PIEVERSEUSDT",
     "apr": 0.6259750025553028,
@@ -100,11 +105,6 @@
    {
     "symbol": "AKEUSDT",
     "apr": 0.2918783307844327,
-    "spot": true
-   },
-   {
-    "symbol": "BLESSUSDT",
-    "apr": 0.11339333055730094,
     "spot": true
    },
    {
