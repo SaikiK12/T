@@ -316,3 +316,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-05T00:40:50Z,2026-12-05,A,exit,ESPORTSUSDT,kucoin,gate,0.901354,false,ontime,0.00683,0.00685,0.00668,0.006685
 2026-12-05T00:40:50Z,2026-12-05,A,enter,EVAAUSDT,kucoin,gate,1.282232,false,ontime,0.4526,0.4662,0.6003,0.62415
 2026-12-05T00:40:50Z,2026-12-05,A,enter,MEUSDT,kucoin,gate,0.660384,false,ontime,0.02565,0.0255,0.02536,0.02525
+2026-12-06T08:02:49Z,2026-12-06,A,exit,INXUSDT,kucoin,gate,0.464697,false,late,0.002581,0.002558,,
+2026-12-06T08:02:49Z,2026-12-06,A,enter,BWETUSDT,kucoin,gate,0.530762,false,late,796.71,791.91,,

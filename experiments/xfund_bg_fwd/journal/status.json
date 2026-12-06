@@ -1,8 +1,8 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-06T03:08:12.850517+00:00",
- "waiting": true,
+ "updated": "2026-12-06T08:31:18.632513+00:00",
+ "waiting": false,
  "ready": {
   "binance": 1.0,
   "gate": 0.87
@@ -24,5 +24,145 @@
    "changed_on_overlap": 0,
    "failed_some": []
   }
- }
+ },
+ "A": {
+  "set": "binance+gate",
+  "lookback": 14,
+  "threshold": 0.1,
+  "slots": 20,
+  "why": "R286 C14: R275's binance+gate book, gate-1 PASS on 2020 (NW t 4.03)",
+  "held_now": [
+   {
+    "coin": "SWARMSUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.3839
+   },
+   {
+    "coin": "HANMIUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.7868
+   },
+   {
+    "coin": "AINUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.5632
+   },
+   {
+    "coin": "TAKEUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.3752
+   },
+   {
+    "coin": "SKDDUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.3407
+   },
+   {
+    "coin": "BLURUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.2989
+   },
+   {
+    "coin": "INITUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 5.4387
+   },
+   {
+    "coin": "PLAYUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.5299
+   },
+   {
+    "coin": "CYBERUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.9493
+   },
+   {
+    "coin": "1000LUNCUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.4772
+   },
+   {
+    "coin": "GMTUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.4655
+   },
+   {
+    "coin": "UVXYUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.6271
+   },
+   {
+    "coin": "MOVEUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.9156
+   },
+   {
+    "coin": "MEUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.8706
+   },
+   {
+    "coin": "SKHYNIXUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.6955
+   },
+   {
+    "coin": "EVAAUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 2.1377
+   },
+   {
+    "coin": "BWETUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.9619
+   },
+   {
+    "coin": "APEUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.7188
+   },
+   {
+    "coin": "FIGHTUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.7529
+   },
+   {
+    "coin": "RPLUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.6746
+   }
+  ],
+  "scored_days": 32,
+  "late_days": 7,
+  "total": 0.0038826143999999996,
+  "total_2x": 0.0016426144000000003,
+  "total_3x": -0.0005973855999999999,
+  "total_close": 0.004616756,
+  "nw_t": 1.2895504926940013,
+  "max_drawdown": -0.0027531094,
+  "replay_days": 74,
+  "replay_total": 0.012552786799999998
+ },
+ "last_day": "2026-12-06"
 }

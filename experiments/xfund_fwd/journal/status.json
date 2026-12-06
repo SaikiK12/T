@@ -1,8 +1,8 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-06T02:40:30.419990+00:00",
- "waiting": true,
+ "updated": "2026-12-06T08:02:48.694020+00:00",
+ "waiting": false,
  "ready": {
   "binance": 1.0,
   "gate": 0.87,
@@ -10,6 +10,27 @@
   "mexc": 0.996
  },
  "data": {
+  "hyperliquid": {
+   "files": 216,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "PROMPT",
+    "PROVE"
+   ]
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -19,34 +40,364 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 1,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "RNDR"
-   ]
-  },
-  "mexc": {
-   "files": 520,
-   "failed": 7,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "QTUM_USDT",
-    "ROBO_USDT",
-    "VIRTUAL_USDT",
-    "XAI_USDT",
-    "XAU_USDT",
-    "XCN_USDT",
-    "XPD_USDT"
-   ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
- }
+ },
+ "A": {
+  "set": "gate+hyperliquid",
+  "lookback": 14,
+  "threshold": 0.05,
+  "slots": 20,
+  "why": "R275's best passing book by 1x t",
+  "held_now": [
+   {
+    "coin": "GMTUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.1673
+   },
+   {
+    "coin": "STRKUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.1654
+   },
+   {
+    "coin": "BERAUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.1778
+   },
+   {
+    "coin": "PONSUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.1505
+   },
+   {
+    "coin": "POLUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.1457
+   },
+   {
+    "coin": "INITUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.1339
+   },
+   {
+    "coin": "MELANIAUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.209
+   },
+   {
+    "coin": "SOPHUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.7822
+   },
+   {
+    "coin": "SAGAUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.9985
+   },
+   {
+    "coin": "RESOLVUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.2903
+   },
+   {
+    "coin": "RUNEUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.3199
+   },
+   {
+    "coin": "CCUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.2862
+   },
+   {
+    "coin": "YGGUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.2585
+   },
+   {
+    "coin": "IMXUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.25
+   },
+   {
+    "coin": "GMXUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.2222
+   },
+   {
+    "coin": "PROVEUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.237
+   },
+   {
+    "coin": "BIGTIMEUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.7944
+   },
+   {
+    "coin": "MEUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.3764
+   },
+   {
+    "coin": "BLURUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.9168
+   },
+   {
+    "coin": "MEMEUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 1.3522
+   }
+  ],
+  "scored_days": 45,
+  "late_days": 16,
+  "total": 0.010084323399999998,
+  "total_2x": 0.0072843234,
+  "total_3x": 0.004484323400000001,
+  "total_close": 0.014415734699999998,
+  "nw_t": 1.0848743524433722,
+  "max_drawdown": -0.005410314100000001,
+  "replay_days": 61,
+  "replay_total": 0.0053871618999999996
+ },
+ "B": {
+  "set": "binance+mexc",
+  "lookback": 14,
+  "threshold": 0.1,
+  "slots": 20,
+  "why": "R275's best passing book with a MEXC leg",
+  "held_now": [
+   {
+    "coin": "INJUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1576
+   },
+   {
+    "coin": "GIGGLEUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1511
+   },
+   {
+    "coin": "TRIAUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1509
+   },
+   {
+    "coin": "NIGHTUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1435
+   },
+   {
+    "coin": "HOMEUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1393
+   },
+   {
+    "coin": "1000LUNCUSDT",
+    "long": "mexc",
+    "short": "binance",
+    "spread_in": 0.1758
+   },
+   {
+    "coin": "GRVTUSDT",
+    "long": "mexc",
+    "short": "binance",
+    "spread_in": 0.1032
+   },
+   {
+    "coin": "REDUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1128
+   },
+   {
+    "coin": "OUSDT",
+    "long": "mexc",
+    "short": "binance",
+    "spread_in": 0.1195
+   },
+   {
+    "coin": "CCUSDT",
+    "long": "mexc",
+    "short": "binance",
+    "spread_in": 0.1098
+   }
+  ],
+  "scored_days": 45,
+  "late_days": 16,
+  "total": 0.008237733700000001,
+  "total_2x": 0.0071877337,
+  "total_3x": 0.0061377337,
+  "total_close": 0.008625182399999999,
+  "nw_t": 1.455164603237231,
+  "max_drawdown": -0.0008921547000000016,
+  "replay_days": 61,
+  "replay_total": 0.0087474903
+ },
+ "C": {
+  "set": "gate+mexc",
+  "lookback": 7,
+  "threshold": 0.1,
+  "slots": 20,
+  "why": "post hoc: R275's best MEXC book by annual net",
+  "held_now": [
+   {
+    "coin": "KOMAUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.7018
+   },
+   {
+    "coin": "BLURUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.5318
+   },
+   {
+    "coin": "NIGHTUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.2895
+   },
+   {
+    "coin": "AINUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.7664
+   },
+   {
+    "coin": "INITUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 10.7864
+   },
+   {
+    "coin": "TRUSTUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.6213
+   },
+   {
+    "coin": "TUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.4261
+   },
+   {
+    "coin": "GMTUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.429
+   },
+   {
+    "coin": "SENTUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.5664
+   },
+   {
+    "coin": "YBUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.5167
+   },
+   {
+    "coin": "SAFEUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.4327
+   },
+   {
+    "coin": "MEUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 1.4274
+   },
+   {
+    "coin": "LAYERUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.8641
+   },
+   {
+    "coin": "1000LUNCUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.5594
+   },
+   {
+    "coin": "FIGHTUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.8808
+   },
+   {
+    "coin": "CTSIUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.6283
+   },
+   {
+    "coin": "ESPORTSUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.5207
+   },
+   {
+    "coin": "SAHARAUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.4589
+   },
+   {
+    "coin": "APEUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 1.1051
+   },
+   {
+    "coin": "EVAAUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 4.7035
+   }
+  ],
+  "scored_days": 45,
+  "late_days": 16,
+  "total": 0.0138136568,
+  "total_2x": 0.0091936568,
+  "total_3x": 0.0045736568,
+  "total_close": 0.0185487611,
+  "nw_t": 1.4216374075682356,
+  "max_drawdown": -0.0059386307,
+  "replay_days": 61,
+  "replay_total": 0.014154120300000003
+ },
+ "last_day": "2026-12-06"
 }
