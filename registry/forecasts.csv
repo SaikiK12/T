@@ -113,3 +113,11 @@ F111,forecast,R545-confirmed,2026-12-03,"R545 reads CONFIRMED (corrected mean > 
 F112,forecast,R545-incomplete,2026-12-03,R545 reads INCOMPLETE (>5% of decided flags in bad windows),0.02,experiments/maker_exec_v1/PREREG.md,,
 F113,forecast,R546-pass,2026-12-03,"R546 reads PASS at R514's read (executions, H 1 h)",0.3,experiments/maker_fwd_exec_v1/PREREG.md,,assumed
 F114,forecast,R514-pass-R546-not,2026-12-03,R514 reads PASS and R546 does not,0.25,experiments/maker_fwd_exec_v1/PREREG.md,,assumed
+F115,resolve,R542-nw-cash,2026-12-04,,,experiments/pick_costs_v1/FINDINGS.md,1,CLEARS_CASH at $250: imputed 16.67bp < cash 23.0bp (two valid passes; pass 3 empty)
+F116,resolve,R542-nw-fails,2026-12-04,,,experiments/pick_costs_v1/FINDINGS.md,0,not FAILS: 16.67bp < break-even 30.9bp
+F117,resolve,R542-r275-zero,2026-12-04,,,experiments/pick_costs_v1/FINDINGS.md,1,CLEARS_ZERO at $250: imputed 17.17bp between cash 1.3 and break-even 23.0bp
+F118,forecast,R549-pass,2026-12-06,R549 bitstamp_gap_v1 reads DATA_PASS,0.20,experiments/bitstamp_gap_v1/PREREG.md,,pi 0.30 x power 0.65 + 0.70 x 0.02; revised from 0.15 after the unit check
+F119,forecast,R550-pass,2026-12-06,R550 bitstamp_px_v1 reads DATA_PASS,0.14,experiments/bitstamp_px_v1/PREREG.md,,pi 0.25 x power 0.52 + 0.75 x 0.015 after conservative missing-price rule
+F120,resolve,R549-pass,2026-12-06,,,experiments/bitstamp_gap_v1/results/summary.json,1,
+F121,resolve,R550-pass,2026-12-06,,,experiments/bitstamp_px_v1/FINDINGS.md,0,"PARTIAL: top-10-day share 0.521 vs bar 0.5; 2x +8.64%, NW t 4.58 (lag 20), both halves positive"
+F122,forecast,R551-pass,2026-12-06,R551 bitstamp_px_fwd reads PASS at look 2 or look 3,0.20,experiments/bitstamp_px_fwd/PREREG.md,,pi 0.35 x power 0.52 + 0.65 x 0.03; look-2 alone 0.11

@@ -1,0 +1,2095 @@
+{
+ "lane": "bitstamp_px_v1",
+ "registry_id": "R550",
+ "method": "M574",
+ "trials": 1,
+ "mode": "mechanism-screen",
+ "question": "Does R549's funding-gap trade (same signal, coins, slots, costs) still pay at 2x cost once the price legs of the two venues are included?",
+ "prereg_sha256": "3da52e8f932e15424695aa20f21beb8abbb4c49ba41cb00c479a0c6cb7eeaac4",
+ "rule": {
+  "window": [
+   "2025-12-05",
+   "2026-11-30"
+  ],
+  "seen_excluded": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "trail_days": 14,
+  "min_obs": 10,
+  "threshold_ann": 0.05,
+  "ann_days": 365,
+  "cost_bp_per_leg_side": {
+   "bitstamp": 2.0,
+   "hyperliquid": 4.5
+  },
+  "cost_multipliers": [
+   1,
+   2,
+   3
+  ],
+  "slots": 10,
+  "weight": "1 / max(slots, n_active)",
+  "nw_lag": 20,
+  "t_min": 2.0,
+  "top10_share_max": 0.5,
+  "mismatch_tolerance": 0.02,
+  "thin_volume_usd": 50000.0,
+  "bootstrap": {
+   "block_days": 30,
+   "reps": 2000,
+   "seed": 550,
+   "pct": [
+    5.0,
+    95.0
+   ]
+  },
+  "bill_ann": 0.0413,
+  "capital_lev": 1.0,
+  "stake_lev": 2.0,
+  "price": "close of the daily bar opened on d-1 (closes at d 00:00 UTC)",
+  "missing_price": "coin-day with any of P_B(d), P_B(d-1), P_H(d), P_H(d-1) missing earns nothing (funding and price 0); position and costs unchanged"
+ },
+ "coins_used": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "XRP",
+  "DOGE",
+  "SUI",
+  "ADA",
+  "AVAX",
+  "LINK",
+  "ENA",
+  "HYPE",
+  "TAO",
+  "ASTER"
+ ],
+ "coins_skipped_no_hl_funding": [],
+ "primary": {
+  "portfolio": {
+   "n_days": 361,
+   "coins_in_overlap": 13,
+   "mean_n_active": 8.739612188365651,
+   "max_n_active": 13,
+   "costs": {
+    "1x": {
+     "n_days": 361,
+     "net_ann": 0.10244956942628348,
+     "nw_lag": 20,
+     "nw_t": 5.606245901093294,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.10507263515401258,
+      "second_ann": 0.09981193111117811
+     },
+     "top10_day_share": 0.4422010587969882,
+     "views": {
+      "one_leg_notional": 0.10244956942628348,
+      "two_leg_capital_1x_margin": 0.05122478471314174,
+      "stake_2x_leverage": 0.10244956942628348,
+      "minus_bill": {
+       "one_leg_notional": 0.06114956942628348,
+       "two_leg_capital_1x_margin": 0.009924784713141739,
+       "stake_2x_leverage": 0.06114956942628348
+      }
+     }
+    },
+    "2x": {
+     "n_days": 361,
+     "net_ann": 0.08640035428316255,
+     "nw_lag": 20,
+     "nw_t": 4.576233611385114,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.09280177880042144,
+      "second_ann": 0.07996336629636332
+     },
+     "top10_day_share": 0.5205646743762887,
+     "views": {
+      "one_leg_notional": 0.08640035428316255,
+      "two_leg_capital_1x_margin": 0.043200177141581274,
+      "stake_2x_leverage": 0.08640035428316255,
+      "minus_bill": {
+       "one_leg_notional": 0.045100354283162544,
+       "two_leg_capital_1x_margin": 0.0019001771415812704,
+       "stake_2x_leverage": 0.045100354283162544
+      }
+     }
+    },
+    "3x": {
+     "n_days": 361,
+     "net_ann": 0.07035113914004157,
+     "nw_lag": 20,
+     "nw_t": 3.586299941724816,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.08053092244683026,
+      "second_ann": 0.0601148014815485
+     },
+     "top10_day_share": 0.6348201445278269,
+     "views": {
+      "one_leg_notional": 0.07035113914004157,
+      "two_leg_capital_1x_margin": 0.035175569570020784,
+      "stake_2x_leverage": 0.07035113914004157,
+      "minus_bill": {
+       "one_leg_notional": 0.029051139140041565,
+       "two_leg_capital_1x_margin": -0.006124430429979219,
+       "stake_2x_leverage": 0.029051139140041565
+      }
+     }
+    }
+   },
+   "components": {
+    "funding_gross_ann": 0.10881554185081568,
+    "price_gross_ann": 0.009683242718588765,
+    "funding_gross_ann_if_kept_on_missing_price": 0.11557893579186732,
+    "cost_drag_ann": {
+     "1x": 0.016049215143120958,
+     "2x": 0.032098430286241916,
+     "3x": 0.04814764542936289
+    },
+    "funding_only_net_ann": {
+     "1x": 0.09952972064874638,
+     "2x": 0.0834805055056254,
+     "3x": 0.06743129036250443
+    },
+    "funding_only_net_nw_t_lag20": {
+     "1x": 7.147997333731345,
+     "2x": 5.723928309207575,
+     "3x": 4.376771985495766
+    },
+    "price_gross_nw_t_lag20": 0.7218805711144916,
+    "funding_only_views_2x": {
+     "one_leg_notional": 0.0834805055056254,
+     "two_leg_capital_1x_margin": 0.0417402527528127,
+     "stake_2x_leverage": 0.0834805055056254,
+     "minus_bill": {
+      "one_leg_notional": 0.042180505505625396,
+      "two_leg_capital_1x_margin": 0.0004402527528126962,
+      "stake_2x_leverage": 0.042180505505625396
+     }
+    }
+   },
+   "price_gap_vs_funding_gap": {
+    "pairs": "overlap coin-days with G observed and a complete price leg",
+    "pooled_G_vs_pricegap_return": {
+     "n": 3772,
+     "corr": -0.009161410658974693,
+     "slope_y_on_x": -0.07927758407179848
+    },
+    "pooled_trailing_mean_vs_pricegap_return": {
+     "n": 3762,
+     "corr": 0.00759607067181793,
+     "slope_y_on_x": 0.06677261598289551
+    },
+    "mean_of_per_coin_corr": 0.058240881903483505,
+    "position_days": 2821,
+    "position_days_funding_ann": 0.15173245124264445,
+    "position_days_price_ann": 0.014287116443329417,
+    "price_to_funding_ratio": 0.09415992641206353
+   },
+   "missing_price_variants": {
+    "primary_rule": "a coin-day whose price leg is missing (any of P_B(d), P_B(d-1), P_H(d), P_H(d-1)) earns nothing (funding and price are both 0); the position and the costs are unchanged",
+    "keep_funding_on_missing_price": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.10921296336733513,
+      "nw_lag": 20,
+      "nw_t": 6.017643072818445,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.10970718547653285,
+       "second_ann": 0.10871599557975296
+      },
+      "top10_day_share": 0.4149833020804803,
+      "views": {
+       "one_leg_notional": 0.10921296336733513,
+       "two_leg_capital_1x_margin": 0.054606481683667565,
+       "stake_2x_leverage": 0.10921296336733513,
+       "minus_bill": {
+        "one_leg_notional": 0.06791296336733513,
+        "two_leg_capital_1x_margin": 0.013306481683667562,
+        "stake_2x_leverage": 0.06791296336733513
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.0931637482242142,
+      "nw_lag": 20,
+      "nw_t": 4.975355553057918,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.09743632912294169,
+       "second_ann": 0.08886743076493817
+      },
+      "top10_day_share": 0.4829691939797774,
+      "views": {
+       "one_leg_notional": 0.0931637482242142,
+       "two_leg_capital_1x_margin": 0.0465818741121071,
+       "stake_2x_leverage": 0.0931637482242142,
+       "minus_bill": {
+        "one_leg_notional": 0.05186374822421419,
+        "two_leg_capital_1x_margin": 0.005281874112107093,
+        "stake_2x_leverage": 0.05186374822421419
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.0771145330810932,
+      "nw_lag": 20,
+      "nw_t": 3.9678784608579303,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.08516547276935053,
+       "second_ann": 0.06901886595012334
+      },
+      "top10_day_share": 0.5793793546563768,
+      "views": {
+       "one_leg_notional": 0.0771145330810932,
+       "two_leg_capital_1x_margin": 0.0385572665405466,
+       "stake_2x_leverage": 0.0771145330810932,
+       "minus_bill": {
+        "one_leg_notional": 0.0358145330810932,
+        "two_leg_capital_1x_margin": -0.002742733459453403,
+        "stake_2x_leverage": 0.0358145330810932
+       }
+      }
+     }
+    },
+    "rule_keep_funding_on_missing_price": "reported only: the price leg of a missing-price coin-day is 0 but its funding is still earned (the rule used before this change)"
+   },
+   "mismatch_flag_variants": {
+    "with_flagged_coin_days": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.10244956942628348,
+      "nw_lag": 20,
+      "nw_t": 5.606245901093294,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.10507263515401258,
+       "second_ann": 0.09981193111117811
+      },
+      "top10_day_share": 0.4422010587969882,
+      "views": {
+       "one_leg_notional": 0.10244956942628348,
+       "two_leg_capital_1x_margin": 0.05122478471314174,
+       "stake_2x_leverage": 0.10244956942628348,
+       "minus_bill": {
+        "one_leg_notional": 0.06114956942628348,
+        "two_leg_capital_1x_margin": 0.009924784713141739,
+        "stake_2x_leverage": 0.06114956942628348
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.08640035428316255,
+      "nw_lag": 20,
+      "nw_t": 4.576233611385114,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.09280177880042144,
+       "second_ann": 0.07996336629636332
+      },
+      "top10_day_share": 0.5205646743762887,
+      "views": {
+       "one_leg_notional": 0.08640035428316255,
+       "two_leg_capital_1x_margin": 0.043200177141581274,
+       "stake_2x_leverage": 0.08640035428316255,
+       "minus_bill": {
+        "one_leg_notional": 0.045100354283162544,
+        "two_leg_capital_1x_margin": 0.0019001771415812704,
+        "stake_2x_leverage": 0.045100354283162544
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.07035113914004157,
+      "nw_lag": 20,
+      "nw_t": 3.586299941724816,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.08053092244683026,
+       "second_ann": 0.0601148014815485
+      },
+      "top10_day_share": 0.6348201445278269,
+      "views": {
+       "one_leg_notional": 0.07035113914004157,
+       "two_leg_capital_1x_margin": 0.035175569570020784,
+       "stake_2x_leverage": 0.07035113914004157,
+       "minus_bill": {
+        "one_leg_notional": 0.029051139140041565,
+        "two_leg_capital_1x_margin": -0.006124430429979219,
+        "stake_2x_leverage": 0.029051139140041565
+       }
+      }
+     }
+    },
+    "without_flagged_coin_days": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.08890465455567731,
+      "nw_lag": 20,
+      "nw_t": 5.725291367784055,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.08182994713107462,
+       "second_ann": 0.09601866591041665
+      },
+      "top10_day_share": 0.34696157218015616,
+      "views": {
+       "one_leg_notional": 0.08890465455567731,
+       "two_leg_capital_1x_margin": 0.044452327277838655,
+       "stake_2x_leverage": 0.08890465455567731,
+       "minus_bill": {
+        "one_leg_notional": 0.047604654555677306,
+        "two_leg_capital_1x_margin": 0.0031523272778386513,
+        "stake_2x_leverage": 0.047604654555677306
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.07285543941255634,
+      "nw_lag": 20,
+      "nw_t": 4.489860138161332,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.06955909077748347,
+       "second_ann": 0.07617010109560184
+      },
+      "top10_day_share": 0.4190565423328427,
+      "views": {
+       "one_leg_notional": 0.07285543941255634,
+       "two_leg_capital_1x_margin": 0.03642771970627817,
+       "stake_2x_leverage": 0.07285543941255634,
+       "minus_bill": {
+        "one_leg_notional": 0.03155543941255634,
+        "two_leg_capital_1x_margin": -0.004872280293721831,
+        "stake_2x_leverage": 0.03155543941255634
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.05680622426943539,
+      "nw_lag": 20,
+      "nw_t": 3.328270458855996,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.05728823442389231,
+       "second_ann": 0.056321536280787045
+      },
+      "top10_day_share": 0.5330334336519589,
+      "views": {
+       "one_leg_notional": 0.05680622426943539,
+       "two_leg_capital_1x_margin": 0.028403112134717697,
+       "stake_2x_leverage": 0.05680622426943539,
+       "minus_bill": {
+        "one_leg_notional": 0.01550622426943539,
+        "two_leg_capital_1x_margin": -0.012896887865282307,
+        "stake_2x_leverage": 0.01550622426943539
+       }
+      }
+     }
+    },
+    "rule_without": "a coin-day earns nothing (funding and price) when its axis day or the day before is flagged; the position and the costs are unchanged",
+    "coin_days_dropped_in_without": 23
+   },
+   "bootstrap_2x": {
+    "n_days": 361,
+    "block_days": 30,
+    "reps": 2000,
+    "seed": 550,
+    "pct": [
+     5.0,
+     95.0
+    ],
+    "lo": 0.062242543342189385,
+    "hi": 0.12652575480380196
+   },
+   "weekday_2x": [
+    {
+     "weekday": "Mon",
+     "n_days": 52,
+     "net_2x_ann": -0.006991077305960335,
+     "funding_gross_ann": 0.10940825167527458,
+     "price_gross_ann": -0.07620678818869411
+    },
+    {
+     "weekday": "Tue",
+     "n_days": 51,
+     "net_2x_ann": 0.1411546285455081,
+     "funding_gross_ann": 0.10932888089026578,
+     "price_gross_ann": 0.07270878390004328
+    },
+    {
+     "weekday": "Wed",
+     "n_days": 51,
+     "net_2x_ann": 0.016226818059428688,
+     "funding_gross_ann": 0.11129076108074296,
+     "price_gross_ann": -0.06722808443545567
+    },
+    {
+     "weekday": "Thu",
+     "n_days": 51,
+     "net_2x_ann": 0.13177806031830264,
+     "funding_gross_ann": 0.1066977687411799,
+     "price_gross_ann": 0.05596757618793678
+    },
+    {
+     "weekday": "Fri",
+     "n_days": 52,
+     "net_2x_ann": 0.006454503672645071,
+     "funding_gross_ann": 0.10514046136210442,
+     "price_gross_ann": -0.05887415699015864
+    },
+    {
+     "weekday": "Sat",
+     "n_days": 52,
+     "net_2x_ann": 0.1493250048871936,
+     "funding_gross_ann": 0.10754914602569818,
+     "price_gross_ann": 0.05810514207827865
+    },
+    {
+     "weekday": "Sun",
+     "n_days": 52,
+     "net_2x_ann": 0.1674306657295152,
+     "funding_gross_ann": 0.11231026904890064,
+     "price_gross_ann": 0.08393327546849337
+    }
+   ],
+   "bitstamp_notional": {
+    "coin_days": 3817,
+    "median_usd": 1262439.0121600002,
+    "p10_usd": 108546.93488400003,
+    "share_below_50k": 0.04532355252816348
+   },
+   "mismatch": {
+    "tolerance": 0.02,
+    "coin_days_with_both_prices": 3817,
+    "flagged_coin_days": 14,
+    "share_flagged": 0.0036678019386953103,
+    "flagged_coin_days_with_position": 6
+   },
+   "price_leg_missing": {
+    "coin_days_in_overlap": 549,
+    "coin_days_with_position": 306,
+    "funding_gross_ann_on_missing_price_days": 0.006763393941051632,
+    "share_of_funding_gross_from_missing_price_days": 0.05851753085208399,
+    "share_definition": "sum over days of the funding that the missing-price coin-days would earn if kept, over the sum of the funding gross of the keep_funding_on_missing_price variant; undefined if 0"
+   }
+  },
+  "per_coin": {
+   "BTC": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.04245954528531857,
+    "price_gross_ann": 0.0002422741621973651,
+    "cost_drag_ann": {
+     "1x": 0.014458448753462605,
+     "2x": 0.02891689750692521,
+     "3x": 0.043375346260387804
+    },
+    "funding_only_net_ann": {
+     "1x": 0.028001096531855958,
+     "2x": 0.013542647778393355,
+     "3x": -0.0009158009750692523
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 361,
+      "corr": 0.03366782424288041,
+      "slope_y_on_x": 0.0844509457559519
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": -0.0086562979423906,
+      "slope_y_on_x": -0.0267887246788507
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 7403913.77287,
+     "p10_usd": 2286125.5807499997,
+     "share_below_50k": 0.0
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.003254634463866868,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.028243370694053322,
+      "nw_lag": 20,
+      "nw_t": 1.5768798180391388,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.005007905464783862,
+       "second_ann": 0.05160792184126317
+      },
+      "top10_day_share": 0.7159270878465843,
+      "views": {
+       "one_leg_notional": 0.028243370694053322,
+       "two_leg_capital_1x_margin": 0.014121685347026661,
+       "stake_2x_leverage": 0.028243370694053322,
+       "minus_bill": {
+        "one_leg_notional": -0.013056629305946681,
+        "two_leg_capital_1x_margin": -0.027178314652973344,
+        "stake_2x_leverage": -0.013056629305946681
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.013784921940590717,
+      "nw_lag": 20,
+      "nw_t": 0.6932935940252306,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.008099829341845971,
+       "second_ann": 0.035791255174596505
+      },
+      "top10_day_share": 1.4668341408902223,
+      "views": {
+       "one_leg_notional": 0.013784921940590717,
+       "two_leg_capital_1x_margin": 0.006892460970295358,
+       "stake_2x_leverage": 0.013784921940590717,
+       "minus_bill": {
+        "one_leg_notional": -0.02751507805940929,
+        "two_leg_capital_1x_margin": -0.03440753902970464,
+        "stake_2x_leverage": -0.02751507805940929
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": -0.0006735268128718871,
+      "nw_lag": 20,
+      "nw_t": -0.030401143116982277,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.021207564148475806,
+       "second_ann": 0.01997458850792983
+      },
+      "top10_day_share": null,
+      "views": {
+       "one_leg_notional": -0.0006735268128718871,
+       "two_leg_capital_1x_margin": -0.00033676340643594356,
+       "stake_2x_leverage": -0.0006735268128718871,
+       "minus_bill": {
+        "one_leg_notional": -0.04197352681287189,
+        "two_leg_capital_1x_margin": -0.04163676340643595,
+        "stake_2x_leverage": -0.04197352681287189
+       }
+      }
+     }
+    }
+   },
+   "ETH": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.09175617249584489,
+    "price_gross_ann": -0.0021609234658047038,
+    "cost_drag_ann": {
+     "1x": 0.007886426592797783,
+     "2x": 0.015772853185595567,
+     "3x": 0.02365927977839335
+    },
+    "funding_only_net_ann": {
+     "1x": 0.08386974590304709,
+     "2x": 0.0759833193102493,
+     "3x": 0.06809689271745153
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 359,
+      "corr": -0.026561544624423138,
+      "slope_y_on_x": -0.06503494080191777
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": -0.004573945567457822,
+      "slope_y_on_x": -0.013406943886535445
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 5117934.1268,
+     "p10_usd": 1766285.3332,
+     "share_below_50k": 0.0
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.0032763169091991617,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.0817088224372424,
+      "nw_lag": 20,
+      "nw_t": 4.29120766968268,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.11323877220077076,
+       "second_ann": 0.050003706286138885
+      },
+      "top10_day_share": 0.3516905820427559,
+      "views": {
+       "one_leg_notional": 0.0817088224372424,
+       "two_leg_capital_1x_margin": 0.0408544112186212,
+       "stake_2x_leverage": 0.0817088224372424,
+       "minus_bill": {
+        "one_leg_notional": 0.04040882243724239,
+        "two_leg_capital_1x_margin": -0.00044558878137880564,
+        "stake_2x_leverage": 0.04040882243724239
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.07382239584444461,
+      "nw_lag": 20,
+      "nw_t": 3.5255126168752486,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.11061722523944478,
+       "second_ann": 0.036823150730583336
+      },
+      "top10_day_share": 0.38926159185531867,
+      "views": {
+       "one_leg_notional": 0.07382239584444461,
+       "two_leg_capital_1x_margin": 0.036911197922222305,
+       "stake_2x_leverage": 0.07382239584444461,
+       "minus_bill": {
+        "one_leg_notional": 0.03252239584444461,
+        "two_leg_capital_1x_margin": -0.004388802077777698,
+        "stake_2x_leverage": 0.03252239584444461
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.06593596925164683,
+      "nw_lag": 20,
+      "nw_t": 2.8746332341385212,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.10799567827811882,
+       "second_ann": 0.02364259517502777
+      },
+      "top10_day_share": 0.4358201395555317,
+      "views": {
+       "one_leg_notional": 0.06593596925164683,
+       "two_leg_capital_1x_margin": 0.03296798462582341,
+       "stake_2x_leverage": 0.06593596925164683,
+       "minus_bill": {
+        "one_leg_notional": 0.024635969251646822,
+        "two_leg_capital_1x_margin": -0.00833201537417659,
+        "stake_2x_leverage": 0.024635969251646822
+       }
+      }
+     }
+    }
+   },
+   "SOL": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.1329842840166205,
+    "price_gross_ann": -0.0013336336192650638,
+    "cost_drag_ann": {
+     "1x": 0.01314404432132964,
+     "2x": 0.02628808864265928,
+     "3x": 0.03943213296398892
+    },
+    "funding_only_net_ann": {
+     "1x": 0.11984023969529084,
+     "2x": 0.1066961953739612,
+     "3x": 0.0935521510526316
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 357,
+      "corr": 0.014547468256135235,
+      "slope_y_on_x": 0.023607544381569968
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": -0.0016301300773902394,
+      "slope_y_on_x": -0.002890915538109432
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 3433493.3348640003,
+     "p10_usd": 944095.8040560001,
+     "share_below_50k": 0.0
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.004298409852060869,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.11850660607602578,
+      "nw_lag": 20,
+      "nw_t": 2.5352326272646724,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.0037449806383149115,
+       "second_ann": 0.23390579609950177
+      },
+      "top10_day_share": 0.29772200779405383,
+      "views": {
+       "one_leg_notional": 0.11850660607602578,
+       "two_leg_capital_1x_margin": 0.05925330303801289,
+       "stake_2x_leverage": 0.11850660607602578,
+       "minus_bill": {
+        "one_leg_notional": 0.07720660607602578,
+        "two_leg_capital_1x_margin": 0.01795330303801289,
+        "stake_2x_leverage": 0.07720660607602578
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.10536256175469615,
+      "nw_lag": 20,
+      "nw_t": 2.1744007624145314,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.013295074610303872,
+       "second_ann": 0.22467940721061286
+      },
+      "top10_day_share": 0.3348630112084462,
+      "views": {
+       "one_leg_notional": 0.10536256175469615,
+       "two_leg_capital_1x_margin": 0.05268128087734807,
+       "stake_2x_leverage": 0.10536256175469615,
+       "minus_bill": {
+        "one_leg_notional": 0.06406256175469614,
+        "two_leg_capital_1x_margin": 0.01138128087734807,
+        "stake_2x_leverage": 0.06406256175469614
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.09221851743336652,
+      "nw_lag": 20,
+      "nw_t": 1.8357321383375989,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.03033512985892265,
+       "second_ann": 0.21545301832172395
+      },
+      "top10_day_share": 0.38259154104604665,
+      "views": {
+       "one_leg_notional": 0.09221851743336652,
+       "two_leg_capital_1x_margin": 0.04610925871668326,
+       "stake_2x_leverage": 0.09221851743336652,
+       "minus_bill": {
+        "one_leg_notional": 0.05091851743336652,
+        "two_leg_capital_1x_margin": 0.004809258716683258,
+        "stake_2x_leverage": 0.05091851743336652
+       }
+      }
+     }
+    }
+   },
+   "XRP": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.06555943435457065,
+    "price_gross_ann": -0.005755189381316483,
+    "cost_drag_ann": {
+     "1x": 0.010515235457063711,
+     "2x": 0.021030470914127422,
+     "3x": 0.03154570637119113
+    },
+    "funding_only_net_ann": {
+     "1x": 0.055044198897506925,
+     "2x": 0.04452896344044322,
+     "3x": 0.0340137279833795
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 357,
+      "corr": 0.053409091493826485,
+      "slope_y_on_x": 0.2332955870463061
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": -0.014078346255274288,
+      "slope_y_on_x": -0.0819756286420762
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 2202375.62601,
+     "p10_usd": 475760.944945,
+     "share_below_50k": 0.0
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.006236338797814156,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.04928900951619044,
+      "nw_lag": 20,
+      "nw_t": 3.4457575328174275,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.06625863148819132,
+       "second_ann": 0.03222511186656733
+      },
+      "top10_day_share": 0.7440921902501257,
+      "views": {
+       "one_leg_notional": 0.04928900951619044,
+       "two_leg_capital_1x_margin": 0.02464450475809522,
+       "stake_2x_leverage": 0.04928900951619044,
+       "minus_bill": {
+        "one_leg_notional": 0.007989009516190436,
+        "two_leg_capital_1x_margin": -0.016655495241904784,
+        "stake_2x_leverage": 0.007989009516190436
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.038773774059126735,
+      "nw_lag": 20,
+      "nw_t": 2.396756471565163,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.061015537565539395,
+       "second_ann": 0.01640844519990067
+      },
+      "top10_day_share": 0.945885922537081,
+      "views": {
+       "one_leg_notional": 0.038773774059126735,
+       "two_leg_capital_1x_margin": 0.019386887029563368,
+       "stake_2x_leverage": 0.038773774059126735,
+       "minus_bill": {
+        "one_leg_notional": -0.002526225940873268,
+        "two_leg_capital_1x_margin": -0.021913112970436636,
+        "stake_2x_leverage": -0.002526225940873268
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.028258538602063024,
+      "nw_lag": 20,
+      "nw_t": 1.543637395325273,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.055772443642887456,
+       "second_ann": 0.0005917785332340031
+      },
+      "top10_day_share": 1.2978578815637665,
+      "views": {
+       "one_leg_notional": 0.028258538602063024,
+       "two_leg_capital_1x_margin": 0.014129269301031512,
+       "stake_2x_leverage": 0.028258538602063024,
+       "minus_bill": {
+        "one_leg_notional": -0.01304146139793698,
+        "two_leg_capital_1x_margin": -0.02717073069896849,
+        "stake_2x_leverage": -0.01304146139793698
+       }
+      }
+     }
+    }
+   },
+   "DOGE": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.09024219162465374,
+    "price_gross_ann": -0.00986802638729124,
+    "cost_drag_ann": {
+     "1x": 0.00657202216066482,
+     "2x": 0.01314404432132964,
+     "3x": 0.01971606648199446
+    },
+    "funding_only_net_ann": {
+     "1x": 0.08367016946398892,
+     "2x": 0.07709814730332411,
+     "3x": 0.0705261251426593
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 358,
+      "corr": -0.011934306977465016,
+      "slope_y_on_x": -0.0830290469206779
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": -0.019280973188572043,
+      "slope_y_on_x": -0.20100487709606293
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 1300833.6624,
+     "p10_usd": 227048.92205,
+     "share_below_50k": 0.002770083102493075
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.0075449003581095075,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.07380214307669769,
+      "nw_lag": 20,
+      "nw_t": 4.402294995736984,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.10212828353329105,
+       "second_ann": 0.045318635173123255
+      },
+      "top10_day_share": 0.639768003716783,
+      "views": {
+       "one_leg_notional": 0.07380214307669769,
+       "two_leg_capital_1x_margin": 0.036901071538348845,
+       "stake_2x_leverage": 0.07380214307669769,
+       "minus_bill": {
+        "one_leg_notional": 0.03250214307669769,
+        "two_leg_capital_1x_margin": -0.004398928461651158,
+        "stake_2x_leverage": 0.03250214307669769
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.06723012091603286,
+      "nw_lag": 20,
+      "nw_t": 3.7645329186584653,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.0981959630913021,
+       "second_ann": 0.03609224628423437
+      },
+      "top10_day_share": 0.7023079700417326,
+      "views": {
+       "one_leg_notional": 0.06723012091603286,
+       "two_leg_capital_1x_margin": 0.03361506045801643,
+       "stake_2x_leverage": 0.06723012091603286,
+       "minus_bill": {
+        "one_leg_notional": 0.02593012091603286,
+        "two_leg_capital_1x_margin": -0.007684939541983571,
+        "stake_2x_leverage": 0.02593012091603286
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.06065809875536804,
+      "nw_lag": 20,
+      "nw_t": 3.1770273327611402,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.09426364264931315,
+       "second_ann": 0.02686585739534548
+      },
+      "top10_day_share": 0.7783997638406165,
+      "views": {
+       "one_leg_notional": 0.06065809875536804,
+       "two_leg_capital_1x_margin": 0.03032904937768402,
+       "stake_2x_leverage": 0.06065809875536804,
+       "minus_bill": {
+        "one_leg_notional": 0.019358098755368036,
+        "two_leg_capital_1x_margin": -0.010970950622315984,
+        "stake_2x_leverage": 0.019358098755368036
+       }
+      }
+     }
+    }
+   },
+   "SUI": {
+    "overlap_days": 361,
+    "funding_gross_ann": 0.07360964888365651,
+    "price_gross_ann": 0.013379957433598462,
+    "cost_drag_ann": {
+     "1x": 0.013144044321329637,
+     "2x": 0.026288088642659274,
+     "3x": 0.03943213296398892
+    },
+    "funding_only_net_ann": {
+     "1x": 0.06046560456232687,
+     "2x": 0.04732156024099722,
+     "3x": 0.03417751591966759
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 357,
+      "corr": 0.0008243764851414326,
+      "slope_y_on_x": 0.004975912304248068
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 361,
+      "corr": 0.005400544648419486,
+      "slope_y_on_x": 0.04060905177525774
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 361,
+     "median_usd": 785457.43584,
+     "p10_usd": 160563.75078,
+     "share_below_50k": 0.008310249307479225
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 361,
+     "flagged_coin_days": 0,
+     "share_flagged": 0.0,
+     "max_abs_mismatch": 0.011206524489158154,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 0,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.07384556199592533,
+      "nw_lag": 20,
+      "nw_t": 2.613042119863907,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.037466166256592624,
+       "second_ann": 0.11042706548936543
+      },
+      "top10_day_share": 1.011447408467055,
+      "views": {
+       "one_leg_notional": 0.07384556199592533,
+       "two_leg_capital_1x_margin": 0.036922780997962666,
+       "stake_2x_leverage": 0.07384556199592533,
+       "minus_bill": {
+        "one_leg_notional": 0.03254556199592533,
+        "two_leg_capital_1x_margin": -0.004377219002037337,
+        "stake_2x_leverage": 0.03254556199592533
+       }
+      }
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.06070151767459568,
+      "nw_lag": 20,
+      "nw_t": 2.045773678464398,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.02304765796929979,
+       "second_ann": 0.09856456548936543
+      },
+      "top10_day_share": 1.2304618594212013,
+      "views": {
+       "one_leg_notional": 0.06070151767459568,
+       "two_leg_capital_1x_margin": 0.03035075883729784,
+       "stake_2x_leverage": 0.06070151767459568,
+       "minus_bill": {
+        "one_leg_notional": 0.019401517674595678,
+        "two_leg_capital_1x_margin": -0.010949241162702163,
+        "stake_2x_leverage": 0.019401517674595678
+       }
+      }
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.04755747335326605,
+      "nw_lag": 20,
+      "nw_t": 1.5206480347797176,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.008629149682006983,
+       "second_ann": 0.08670206548936542
+      },
+      "top10_day_share": 1.5705397499306484,
+      "views": {
+       "one_leg_notional": 0.04755747335326605,
+       "two_leg_capital_1x_margin": 0.023778736676633026,
+       "stake_2x_leverage": 0.04755747335326605,
+       "minus_bill": {
+        "one_leg_notional": 0.006257473353266048,
+        "two_leg_capital_1x_margin": -0.017521263323366978,
+        "stake_2x_leverage": 0.006257473353266048
+       }
+      }
+     }
+    }
+   },
+   "ADA": {
+    "overlap_days": 360,
+    "funding_gross_ann": 0.09108216793055557,
+    "price_gross_ann": 0.001024979754069407,
+    "cost_drag_ann": {
+     "1x": 0.014498611111111111,
+     "2x": 0.028997222222222223,
+     "3x": 0.043495833333333324
+    },
+    "funding_only_net_ann": {
+     "1x": 0.07912188443055555,
+     "2x": 0.06462327331944445,
+     "3x": 0.05012466220833334
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 294,
+      "corr": 0.029465479445506468,
+      "slope_y_on_x": 0.5526370950772233
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 297,
+      "corr": 0.05960597653316113,
+      "slope_y_on_x": 1.6023205606291693
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 298,
+     "median_usd": 383827.6440696,
+     "p10_usd": 53635.15795032001,
+     "share_below_50k": 0.09731543624161074
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 298,
+     "flagged_coin_days": 2,
+     "share_flagged": 0.006711409395973154,
+     "max_abs_mismatch": 0.10544564552314917,
+     "flagged_coin_days_with_position": 2
+    },
+    "price_leg_missing_days": 63,
+    "price_leg_missing_days_with_position": 20,
+    "funding_gross_ann_on_missing_price_days": 0.0025383276111111113,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.002190101695732255,
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.07760853657351384,
+      "nw_lag": 20,
+      "nw_t": 2.4410055689422965,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.1215987605856447,
+       "second_ann": 0.03361831256138299
+      },
+      "top10_day_share": 1.4654465346839507,
+      "views": {
+       "one_leg_notional": 0.07760853657351384,
+       "two_leg_capital_1x_margin": 0.03880426828675692,
+       "stake_2x_leverage": 0.07760853657351384,
+       "minus_bill": {
+        "one_leg_notional": 0.036308536573513836,
+        "two_leg_capital_1x_margin": -0.0024957317132430837,
+        "stake_2x_leverage": 0.036308536573513836
+       }
+      }
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.06310992546240274,
+      "nw_lag": 20,
+      "nw_t": 1.9001793291498048,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.11237237169675583,
+       "second_ann": 0.013847479228049657
+      },
+      "top10_day_share": 1.7916695730076975,
+      "views": {
+       "one_leg_notional": 0.06310992546240274,
+       "two_leg_capital_1x_margin": 0.03155496273120137,
+       "stake_2x_leverage": 0.06310992546240274,
+       "minus_bill": {
+        "one_leg_notional": 0.021809925462402735,
+        "two_leg_capital_1x_margin": -0.009745037268798634,
+        "stake_2x_leverage": 0.021809925462402735
+       }
+      }
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.04861131435129164,
+      "nw_lag": 20,
+      "nw_t": 1.387275211007914,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.10314598280786695,
+       "second_ann": -0.00592335410528367
+      },
+      "top10_day_share": 2.318446904738534,
+      "views": {
+       "one_leg_notional": 0.04861131435129164,
+       "two_leg_capital_1x_margin": 0.02430565717564582,
+       "stake_2x_leverage": 0.04861131435129164,
+       "minus_bill": {
+        "one_leg_notional": 0.007311314351291634,
+        "two_leg_capital_1x_margin": -0.016994342824354185,
+        "stake_2x_leverage": 0.007311314351291634
+       }
+      }
+     }
+    }
+   },
+   "AVAX": {
+    "overlap_days": 360,
+    "funding_gross_ann": 0.08990232236250001,
+    "price_gross_ann": 0.1037826366393745,
+    "cost_drag_ann": {
+     "1x": 0.014498611111111111,
+     "2x": 0.028997222222222223,
+     "3x": 0.043495833333333324
+    },
+    "funding_only_net_ann": {
+     "1x": 0.07869276234583333,
+     "2x": 0.06419415123472222,
+     "3x": 0.04969554012361111
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 292,
+      "corr": -0.024673441807524347,
+      "slope_y_on_x": -0.42714478550192037
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 288,
+      "corr": 0.08516649502480807,
+      "slope_y_on_x": 2.1111989051321425
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 298,
+     "median_usd": 291648.3539125,
+     "p10_usd": 34069.0200838,
+     "share_below_50k": 0.15436241610738255
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 298,
+     "flagged_coin_days": 3,
+     "share_flagged": 0.010067114093959731,
+     "max_abs_mismatch": 0.113921306499982,
+     "flagged_coin_days_with_position": 3
+    },
+    "price_leg_missing_days": 63,
+    "price_leg_missing_days_with_position": 23,
+    "funding_gross_ann_on_missing_price_days": 0.003289051094444444,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.002837835568490569,
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.17918634789076338,
+      "nw_lag": 20,
+      "nw_t": 1.5872373119688312,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.32940455964228915,
+       "second_ann": 0.02896813613923761
+      },
+      "top10_day_share": 1.413210329247503,
+      "views": {
+       "one_leg_notional": 0.17918634789076338,
+       "two_leg_capital_1x_margin": 0.08959317394538169,
+       "stake_2x_leverage": 0.17918634789076338,
+       "minus_bill": {
+        "one_leg_notional": 0.13788634789076337,
+        "two_leg_capital_1x_margin": 0.048293173945381684,
+        "stake_2x_leverage": 0.13788634789076337
+       }
+      }
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.16468773677965226,
+      "nw_lag": 20,
+      "nw_t": 1.4645979472921513,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.31490594853117804,
+       "second_ann": 0.0144695250281265
+      },
+      "top10_day_share": 1.5376250997861216,
+      "views": {
+       "one_leg_notional": 0.16468773677965226,
+       "two_leg_capital_1x_margin": 0.08234386838982613,
+       "stake_2x_leverage": 0.16468773677965226,
+       "minus_bill": {
+        "one_leg_notional": 0.12338773677965226,
+        "two_leg_capital_1x_margin": 0.04104386838982613,
+        "stake_2x_leverage": 0.12338773677965226
+       }
+      }
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.15018912566854115,
+      "nw_lag": 20,
+      "nw_t": 1.3391598422008728,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.3004073374200669,
+       "second_ann": -2.908608298460195e-05
+      },
+      "top10_day_share": 1.686060802153034,
+      "views": {
+       "one_leg_notional": 0.15018912566854115,
+       "two_leg_capital_1x_margin": 0.07509456283427057,
+       "stake_2x_leverage": 0.15018912566854115,
+       "minus_bill": {
+        "one_leg_notional": 0.10888912566854114,
+        "two_leg_capital_1x_margin": 0.03379456283427057,
+        "stake_2x_leverage": 0.10888912566854114
+       }
+      }
+     }
+    }
+   },
+   "LINK": {
+    "overlap_days": 360,
+    "funding_gross_ann": 0.12801954053611111,
+    "price_gross_ann": -0.0027661300651050423,
+    "cost_drag_ann": {
+     "1x": 0.0118625,
+     "2x": 0.023725,
+     "3x": 0.0355875
+    },
+    "funding_only_net_ann": {
+     "1x": 0.12212597212222223,
+     "2x": 0.11026347212222222,
+     "3x": 0.09840097212222224
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 294,
+      "corr": -0.012623846304942118,
+      "slope_y_on_x": -0.15780132891970416
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 297,
+      "corr": 0.019082425268974808,
+      "slope_y_on_x": 0.3277578552197485
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 298,
+     "median_usd": 296076.795198,
+     "p10_usd": 33874.371414,
+     "share_below_50k": 0.16778523489932887
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 298,
+     "flagged_coin_days": 1,
+     "share_flagged": 0.003355704697986577,
+     "max_abs_mismatch": 0.11834289614033322,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 63,
+    "price_leg_missing_days_with_position": 28,
+    "funding_gross_ann_on_missing_price_days": 0.005968931586111111,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.005150070909377006,
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.11339091047100607,
+      "nw_lag": 20,
+      "nw_t": 3.6116594615007083,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.13996413875772803,
+       "second_ann": 0.0868176821842841
+      },
+      "top10_day_share": 1.2288744787832218,
+      "views": {
+       "one_leg_notional": 0.11339091047100607,
+       "two_leg_capital_1x_margin": 0.05669545523550303,
+       "stake_2x_leverage": 0.11339091047100607,
+       "minus_bill": {
+        "one_leg_notional": 0.07209091047100606,
+        "two_leg_capital_1x_margin": 0.01539545523550303,
+        "stake_2x_leverage": 0.07209091047100606
+       }
+      }
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.10152841047100607,
+      "nw_lag": 20,
+      "nw_t": 3.0706201037979617,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.13337386097995024,
+       "second_ann": 0.06968295996206186
+      },
+      "top10_day_share": 1.3724552108850894,
+      "views": {
+       "one_leg_notional": 0.10152841047100607,
+       "two_leg_capital_1x_margin": 0.050764205235503033,
+       "stake_2x_leverage": 0.10152841047100607,
+       "minus_bill": {
+        "one_leg_notional": 0.060228410471006064,
+        "two_leg_capital_1x_margin": 0.00946420523550303,
+        "stake_2x_leverage": 0.060228410471006064
+       }
+      }
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.08966591047100606,
+      "nw_lag": 20,
+      "nw_t": 2.5673776930852656,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.12678358320217248,
+       "second_ann": 0.05254823773983966
+      },
+      "top10_day_share": 1.5540264440728553,
+      "views": {
+       "one_leg_notional": 0.08966591047100606,
+       "two_leg_capital_1x_margin": 0.04483295523550303,
+       "stake_2x_leverage": 0.08966591047100606,
+       "minus_bill": {
+        "one_leg_notional": 0.04836591047100605,
+        "two_leg_capital_1x_margin": 0.003532955235503024,
+        "stake_2x_leverage": 0.04836591047100605
+       }
+      }
+     }
+    }
+   },
+   "ENA": {
+    "overlap_days": 360,
+    "funding_gross_ann": 0.0003333572375,
+    "price_gross_ann": 0.00594370253599189,
+    "cost_drag_ann": {
+     "1x": 0.00922638888888889,
+     "2x": 0.01845277777777778,
+     "3x": 0.027679166666666664
+    },
+    "funding_only_net_ann": {
+     "1x": 0.05148021360555555,
+     "2x": 0.042253824716666666,
+     "3x": 0.03302743582777777
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 3,
+      "corr": 0.7556148699577665,
+      "slope_y_on_x": 242.02912917020885
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 3,
+      "corr": -0.1321870491598885,
+      "slope_y_on_x": -357.3255038618474
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 4,
+     "median_usd": 0.0,
+     "p10_usd": 0.0,
+     "share_below_50k": 1.0
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 4,
+     "flagged_coin_days": 1,
+     "share_flagged": 0.25,
+     "max_abs_mismatch": 0.026576237126350044,
+     "flagged_coin_days_with_position": 1
+    },
+    "price_leg_missing_days": 357,
+    "price_leg_missing_days_with_position": 235,
+    "funding_gross_ann_on_missing_price_days": 0.060373245256944444,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.04833952267848416,
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": -0.0029493291153969993,
+      "nw_lag": 20,
+      "nw_t": -0.19950332640555665,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": -0.014498611111111111,
+       "second_ann": 0.008599952880317114
+      },
+      "top10_day_share": null,
+      "views": {
+       "one_leg_notional": -0.0029493291153969993,
+       "two_leg_capital_1x_margin": -0.0014746645576984997,
+       "stake_2x_leverage": -0.0029493291153969993,
+       "minus_bill": {
+        "one_leg_notional": -0.044249329115397,
+        "two_leg_capital_1x_margin": -0.0427746645576985,
+        "stake_2x_leverage": -0.044249329115397
+       }
+      }
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": -0.012175718004285886,
+      "nw_lag": 20,
+      "nw_t": -0.8133857535917425,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": -0.028997222222222223,
+       "second_ann": 0.0046457862136504435
+      },
+      "top10_day_share": null,
+      "views": {
+       "one_leg_notional": -0.012175718004285886,
+       "two_leg_capital_1x_margin": -0.006087859002142943,
+       "stake_2x_leverage": -0.012175718004285886,
+       "minus_bill": {
+        "one_leg_notional": -0.05347571800428589,
+        "two_leg_capital_1x_margin": -0.04738785900214294,
+        "stake_2x_leverage": -0.05347571800428589
+       }
+      }
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": -0.021402106893174774,
+      "nw_lag": 20,
+      "nw_t": -1.3812962042756176,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": -0.043495833333333324,
+       "second_ann": 0.000691619546983778
+      },
+      "top10_day_share": null,
+      "views": {
+       "one_leg_notional": -0.021402106893174774,
+       "two_leg_capital_1x_margin": -0.010701053446587387,
+       "stake_2x_leverage": -0.021402106893174774,
+       "minus_bill": {
+        "one_leg_notional": -0.06270210689317478,
+        "two_leg_capital_1x_margin": -0.05200105344658739,
+        "stake_2x_leverage": -0.06270210689317478
+       }
+      }
+     }
+    }
+   },
+   "HYPE": {
+    "overlap_days": 271,
+    "funding_gross_ann": 0.1769433702416974,
+    "price_gross_ann": 0.007573114803699418,
+    "cost_drag_ann": {
+     "1x": 0.010505535055350554,
+     "2x": 0.021011070110701108,
+     "3x": 0.03151660516605166
+    },
+    "funding_only_net_ann": {
+     "1x": 0.16643783518634686,
+     "2x": 0.1559323001309963,
+     "3x": 0.14542676507564578
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 267,
+      "corr": -0.027488122887760057,
+      "slope_y_on_x": -0.1764607464323772
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 261,
+      "corr": -0.0015960360842976274,
+      "slope_y_on_x": -0.005746882115542212
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 271,
+     "median_usd": 1746623.0370239997,
+     "p10_usd": 158763.21875,
+     "share_below_50k": 0.033210332103321034
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 271,
+     "flagged_coin_days": 5,
+     "share_flagged": 0.01845018450184502,
+     "max_abs_mismatch": 0.0872104533755691,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 1,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 271,
+      "net_ann": 0.1740109499900463,
+      "nw_lag": 20,
+      "nw_t": 4.135139748602958,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.2778401831628675,
+       "second_ann": 0.06941261138631524
+      },
+      "top10_day_share": 0.5761015059258284,
+      "views": {
+       "one_leg_notional": 0.1740109499900463,
+       "two_leg_capital_1x_margin": 0.08700547499502315,
+       "stake_2x_leverage": 0.1740109499900463,
+       "minus_bill": {
+        "one_leg_notional": 0.1327109499900463,
+        "two_leg_capital_1x_margin": 0.04570547499502314,
+        "stake_2x_leverage": 0.1327109499900463
+       }
+      }
+     },
+     "2x": {
+      "n_days": 271,
+      "net_ann": 0.16350541493469573,
+      "nw_lag": 20,
+      "nw_t": 3.6962599199392603,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.2760956978687499,
+       "second_ann": 0.050081129904833765
+      },
+      "top10_day_share": 0.6077628017514078,
+      "views": {
+       "one_leg_notional": 0.16350541493469573,
+       "two_leg_capital_1x_margin": 0.08175270746734786,
+       "stake_2x_leverage": 0.16350541493469573,
+       "minus_bill": {
+        "one_leg_notional": 0.12220541493469572,
+        "two_leg_capital_1x_margin": 0.04045270746734786,
+        "stake_2x_leverage": 0.12220541493469572
+       }
+      }
+     },
+     "3x": {
+      "n_days": 271,
+      "net_ann": 0.15299987987934516,
+      "nw_lag": 20,
+      "nw_t": 3.2827872728217953,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.2743512125746322,
+       "second_ann": 0.0307496484233523
+      },
+      "top10_day_share": 0.6471072500715891,
+      "views": {
+       "one_leg_notional": 0.15299987987934516,
+       "two_leg_capital_1x_margin": 0.07649993993967258,
+       "stake_2x_leverage": 0.15299987987934516,
+       "minus_bill": {
+        "one_leg_notional": 0.11169987987934515,
+        "two_leg_capital_1x_margin": 0.035199939939672575,
+        "stake_2x_leverage": 0.11169987987934515
+       }
+      }
+     }
+    }
+   },
+   "TAO": {
+    "overlap_days": 241,
+    "funding_gross_ann": 0.2687397020975104,
+    "price_gross_ann": -0.0097427787534306,
+    "cost_drag_ann": {
+     "1x": 0.009844398340248963,
+     "2x": 0.019688796680497927,
+     "3x": 0.029533195020746885
+    },
+    "funding_only_net_ann": {
+     "1x": 0.25889530375726144,
+     "2x": 0.2490509054170124,
+     "3x": 0.2392065070767635
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 240,
+      "corr": 0.004651767357647668,
+      "slope_y_on_x": 0.039835573771397625
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 231,
+      "corr": 0.0008421028619968618,
+      "slope_y_on_x": 0.0031063876177267994
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 241,
+     "median_usd": 762887.4893600001,
+     "p10_usd": 124593.43759999999,
+     "share_below_50k": 0.04979253112033195
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 241,
+     "flagged_coin_days": 1,
+     "share_flagged": 0.004149377593360996,
+     "max_abs_mismatch": 0.10543416698959673,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 1,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 241,
+      "net_ann": 0.24915252500383078,
+      "nw_lag": 20,
+      "nw_t": 2.7814044564706992,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.09550392479778018,
+       "second_ann": 0.40408153021159854
+      },
+      "top10_day_share": 0.6976981289155432,
+      "views": {
+       "one_leg_notional": 0.24915252500383078,
+       "two_leg_capital_1x_margin": 0.12457626250191539,
+       "stake_2x_leverage": 0.24915252500383078,
+       "minus_bill": {
+        "one_leg_notional": 0.20785252500383078,
+        "two_leg_capital_1x_margin": 0.08327626250191539,
+        "stake_2x_leverage": 0.20785252500383078
+       }
+      }
+     },
+     "2x": {
+      "n_days": 241,
+      "net_ann": 0.23930812666358184,
+      "nw_lag": 20,
+      "nw_t": 2.6177293782030135,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.08177871818620994,
+       "second_ann": 0.39815028021159854
+      },
+      "top10_day_share": 0.7263992783418081,
+      "views": {
+       "one_leg_notional": 0.23930812666358184,
+       "two_leg_capital_1x_margin": 0.11965406333179092,
+       "stake_2x_leverage": 0.23930812666358184,
+       "minus_bill": {
+        "one_leg_notional": 0.19800812666358183,
+        "two_leg_capital_1x_margin": 0.07835406333179092,
+        "stake_2x_leverage": 0.19800812666358183
+       }
+      }
+     },
+     "3x": {
+      "n_days": 241,
+      "net_ann": 0.22946372832333284,
+      "nw_lag": 20,
+      "nw_t": 2.4584494451302903,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.0680535115746397,
+       "second_ann": 0.39221903021159854
+      },
+      "top10_day_share": 0.7575630875517319,
+      "views": {
+       "one_leg_notional": 0.22946372832333284,
+       "two_leg_capital_1x_margin": 0.11473186416166642,
+       "stake_2x_leverage": 0.22946372832333284,
+       "minus_bill": {
+        "one_leg_notional": 0.18816372832333284,
+        "two_leg_capital_1x_margin": 0.07343186416166642,
+        "stake_2x_leverage": 0.18816372832333284
+       }
+      }
+     }
+    }
+   },
+   "ASTER": {
+    "overlap_days": 241,
+    "funding_gross_ann": 0.10241158853112034,
+    "price_gross_ann": -0.005268445962700062,
+    "cost_drag_ann": {
+     "1x": 0.013782157676348548,
+     "2x": 0.027564315352697096,
+     "3x": 0.04134647302904564
+    },
+    "funding_only_net_ann": {
+     "1x": 0.0886294308547718,
+     "2x": 0.07484727317842324,
+     "3x": 0.06106511550207469
+    },
+    "price_gap_vs_funding_gap": {
+     "G_vs_pricegap_return": {
+      "n": 233,
+      "corr": -0.031768149891503984,
+      "slope_y_on_x": -0.25823159509077315
+     },
+     "trailing_mean_vs_pricegap_return": {
+      "n": 219,
+      "corr": -0.010826234570632632,
+      "slope_y_on_x": -0.07514944874418027
+     }
+    },
+    "bitstamp_notional": {
+     "coin_days": 241,
+     "median_usd": 441230.65217,
+     "p10_usd": 60290.4024,
+     "share_below_50k": 0.07883817427385892
+    },
+    "mismatch": {
+     "coin_days_with_both_prices": 241,
+     "flagged_coin_days": 1,
+     "share_flagged": 0.004149377593360996,
+     "max_abs_mismatch": 0.022363447434603945,
+     "flagged_coin_days_with_position": 0
+    },
+    "price_leg_missing_days": 1,
+    "price_leg_missing_days_with_position": 0,
+    "funding_gross_ann_on_missing_price_days": 0.0,
+    "share_of_portfolio_funding_gross_from_missing_price_days": 0.0,
+    "costs": {
+     "1x": {
+      "n_days": 241,
+      "net_ann": 0.08336098489207172,
+      "nw_lag": 20,
+      "nw_t": 2.2983525131423828,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.07922003060058376,
+       "second_ann": 0.08753644713598874
+      },
+      "top10_day_share": 1.2714764559215954,
+      "views": {
+       "one_leg_notional": 0.08336098489207172,
+       "two_leg_capital_1x_margin": 0.04168049244603586,
+       "stake_2x_leverage": 0.08336098489207172,
+       "minus_bill": {
+        "one_leg_notional": 0.04206098489207172,
+        "two_leg_capital_1x_margin": 0.0003804924460358572,
+        "stake_2x_leverage": 0.04206098489207172
+       }
+      }
+     },
+     "2x": {
+      "n_days": 241,
+      "net_ann": 0.06957882721572317,
+      "nw_lag": 20,
+      "nw_t": 1.8337461006493947,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.0733377991956251,
+       "second_ann": 0.06578853046932209
+      },
+      "top10_day_share": 1.5233302122797698,
+      "views": {
+       "one_leg_notional": 0.06957882721572317,
+       "two_leg_capital_1x_margin": 0.034789413607861586,
+       "stake_2x_leverage": 0.06957882721572317,
+       "minus_bill": {
+        "one_leg_notional": 0.028278827215723168,
+        "two_leg_capital_1x_margin": -0.006510586392138418,
+        "stake_2x_leverage": 0.028278827215723168
+       }
+      }
+     },
+     "3x": {
+      "n_days": 241,
+      "net_ann": 0.055796669539374635,
+      "nw_lag": 20,
+      "nw_t": 1.3979511382370733,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.0674555677906664,
+       "second_ann": 0.044040613802655414
+      },
+      "top10_day_share": 1.8996031574592251,
+      "views": {
+       "one_leg_notional": 0.055796669539374635,
+       "two_leg_capital_1x_margin": 0.027898334769687318,
+       "stake_2x_leverage": 0.055796669539374635,
+       "minus_bill": {
+        "one_leg_notional": 0.014496669539374632,
+        "two_leg_capital_1x_margin": -0.013401665230312686,
+        "stake_2x_leverage": 0.014496669539374632
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "decision": {
+  "rule": "DATA_PASS: portfolio 2x net (funding + price) > 0 AND Newey-West t (lag 20) >= 2 AND both 2x halves > 0 AND top-10-day share of the 2x net < 0.5; PARTIAL: not DATA_PASS and 1x net > 0; else NULL",
+  "net_ann_1x": 0.10244956942628348,
+  "net_ann_2x": 0.08640035428316255,
+  "net_ann_3x": 0.07035113914004157,
+  "nw_t_2x": 4.576233611385114,
+  "half_first_2x": 0.09280177880042144,
+  "half_second_2x": 0.07996336629636332,
+  "top10_day_share_2x": 0.5205646743762887,
+  "outcome": "PARTIAL"
+ },
+ "inputs": {
+  "scripts/fetch_hl_funding_bitstamp.py": "5b47345d6d9311a0bfef60de7015b03bfc5aaf872aee5a422861c30c39cae9b6",
+  "scripts/run_bitstamp_gap.py": "2139cd6504941c34162ca34ff1d3c698c5eb84385b9adc65aa430ed480309416",
+  "lab/stats.py": "bc323ae56d57077dcace41ea9e0af02dfc03c0d954cf7eb736979350a537ca34",
+  "lab/prereg.py": "3574d23d3218e86f32305e670c492091bc2d6aa65d2e8a72675be3971b66c508",
+  "data/bitstamp_perps/manifest.json": "0645601daa8abf0a8285c7dea703b3fa557f247f1c84c48f82a9c6b8e6f6b7d8",
+  "data/bitstamp_gap/hl_funding/manifest.json": "10e7c0b0959b0a33987ca9008fc44d6c89ca4577850f2b564d174958ea5aa7e8",
+  "scripts/fetch_bitstamp_hl_prices.py": "2786d05e28a8e7e24f77222a6ece3b245db3d9f2335f42bde7a827a17d2ba6bb",
+  "scripts/run_bitstamp_px.py": "e9a7be83b6b7897fa9d32b9d17a78334790acbf17b8cc3f591e22df51a31686f",
+  "data/bitstamp_px/manifest.json": "d5adb5eabc8acdf02a697ff54841f9734ea3affd7041193063a700653920e9e5",
+  "data/bitstamp_perps/funding/adausd-perp.csv": "f447d064dadf90a51170a7da3422392c4fdd88a82263af4aeaa02d4c0cd98884",
+  "data/bitstamp_perps/funding/asterusd-perp.csv": "2a29bd6545f8f326d99803b59b2f20095cae322b2e12c6ad02715dc13c22d77c",
+  "data/bitstamp_perps/funding/avaxusd-perp.csv": "6fde14c5bbaf225d4a49bb1a2664294b00df45c2121af52366cd17e22476c490",
+  "data/bitstamp_perps/funding/brentusd-perp.csv": "f3e52c8bb1733fe89614d5f5425b7b6a77b4dd0395c8678957fcdf94ac90ed8c",
+  "data/bitstamp_perps/funding/btcusd-perp.csv": "e5b569e74859b14b7721ea5337f1180f856a929ac3bae27606be22c9f2eb4add",
+  "data/bitstamp_perps/funding/dogeusd-perp.csv": "ab08913b07c4f2e59a78b43e81e68ed1f871b78c6323429cf32d96ee951cf418",
+  "data/bitstamp_perps/funding/enausd-perp.csv": "383ba05e7373f394787ea911e9821c7af2f7ea4388828387ee50196ccda9a580",
+  "data/bitstamp_perps/funding/ethusd-perp.csv": "b3f5e49279025621d5e3d28912633dbd3838d904310a1d00722495b39b62e531",
+  "data/bitstamp_perps/funding/eurusd-perp.csv": "127d2cedc4ebef3d9f6cf0138672539ac890e0236cc70373f3c58441fc5ae29b",
+  "data/bitstamp_perps/funding/ewyusd-perp.csv": "67abb3b56223c92aa6ad2e560fd91581597c3bc6f61376c4d393f67b8e983ffc",
+  "data/bitstamp_perps/funding/goldusd-perp.csv": "201f2e5e8469a12c2fe1e4b3563b5e8870df829de5520348518ee68eb50eee6a",
+  "data/bitstamp_perps/funding/hypeusd-perp.csv": "6bc00bf5388bf5bf6580c246bb57f057778076fcf2eeb098f54a2fc877a70521",
+  "data/bitstamp_perps/funding/linkusd-perp.csv": "d65be17767257d490d1e24bbe0f427c31a0a75b486d0358699a7185aabfa0037",
+  "data/bitstamp_perps/funding/litusd-perp.csv": "da9fd593a26297e0a803155486799785e787dd9e2c24f801abd4e2108d927d9b",
+  "data/bitstamp_perps/funding/nearusd-perp.csv": "9ed8277d8318eb1aba2aa074b9d6bfd17a743687dfdc7adaa99a785a67a9a652",
+  "data/bitstamp_perps/funding/paxgusd-perp.csv": "b94c30317386bec2118497829d224f34eb359ea6959794a08219bda8ad32129e",
+  "data/bitstamp_perps/funding/qqqusd-perp.csv": "23ebc3c49be8fc1e72ebf8b2948607e1a055a17c401cc365513156ac1ea6649f",
+  "data/bitstamp_perps/funding/silverusd-perp.csv": "393ce1bd2668d9846f8e8c27b64d89f6a04cf100f59ed5710880f06b8c47abf6",
+  "data/bitstamp_perps/funding/solusd-perp.csv": "728c0a600f8e64ff1c1f7b1e23683c4b4aaca540dfaac4721b0b310657779061",
+  "data/bitstamp_perps/funding/suiusd-perp.csv": "ea4ef05a79f65422046a928bbc9bb40a01f34bcf1d032625a0af9dc3a19261f4",
+  "data/bitstamp_perps/funding/taousd-perp.csv": "d361e7276cc3bb691da47ba5c0d89f33e402dda06dde126e518839d4754ab439",
+  "data/bitstamp_perps/funding/wtiusd-perp.csv": "6fbe5df643711a849a0c70bcd54bbca9f6727ea4c6e1bece2b68003ec0b02055",
+  "data/bitstamp_perps/funding/xrpusd-perp.csv": "213952a3fcc98da43258d2bf51b851120fdc5295be4102d860e4e2a4df02c06c",
+  "data/bitstamp_perps/funding/zecusd-perp.csv": "1f589fddd5865c20d8ef7440ed3cee599805802089efa96f6f02b00f65c910b4",
+  "data/bitstamp_gap/hl_funding/ADA.csv": "104648159e6ed2f24025277f2fa818b055cbc2b928816d1b37d7b0e01878ed6e",
+  "data/bitstamp_gap/hl_funding/ASTER.csv": "c00929a8182a11beeb088f33c66e615f1ad44d95dab585bcb0260e779c8adc84",
+  "data/bitstamp_gap/hl_funding/AVAX.csv": "aba4e0fe63f13d0952ef68fdf7671eb711e984bf86d4ca04ccf3e7e2951fd634",
+  "data/bitstamp_gap/hl_funding/BTC.csv": "2adfb6e77d6561a9bfc34a2c01f7586fea7cbad5c51c1c0cb03b89ae736e808f",
+  "data/bitstamp_gap/hl_funding/DOGE.csv": "6cdbc3e17a0d416eca2c7fc01629d10b88e41818933c94a8304f79bfcd8ae8ed",
+  "data/bitstamp_gap/hl_funding/ENA.csv": "ace0fef949679ac7e0d1479779c331df4f71d4d52b3d0d8172692d555cbda867",
+  "data/bitstamp_gap/hl_funding/ETH.csv": "6155449515ebca80bf46dd7991c9f512762cd9f7fa3a0444c826133862dc1bdd",
+  "data/bitstamp_gap/hl_funding/HYPE.csv": "549aa28802eb0d788fc11d99d7f8e67d4c7c709d720cb1b6f8050964dc580e4c",
+  "data/bitstamp_gap/hl_funding/LINK.csv": "b165a59cc5a80e06aedbb89805e0730c676d10499a2269c01c3d2a58cb5778d8",
+  "data/bitstamp_gap/hl_funding/SOL.csv": "a9a2ff4e4f483f00c732eae082291f1e2004bd0bcdf76d60db2a2a1ea4374e73",
+  "data/bitstamp_gap/hl_funding/SUI.csv": "9636a516bd94cf57f8a85e8da7d41e168c945693a1509be091b47e88e083b2cb",
+  "data/bitstamp_gap/hl_funding/TAO.csv": "5275ab4eeeead008fedb946e9b33b16428b206d67c699e75b30b82af29b480bd",
+  "data/bitstamp_gap/hl_funding/XRP.csv": "8dbf6db6194de77f88acf50f40600bc4204c24fca764b4b4cd2c71b77a0ce053",
+  "data/bitstamp_px/bitstamp/ADA.csv": "805e5d4d407810b8daa6f3768cee5fec99d731e48a1a5311d0733650f5b67d34",
+  "data/bitstamp_px/bitstamp/ASTER.csv": "bb350c70c8b1ccd3f0893b43a039e153274a83e898e61b2f891646cbfa22e189",
+  "data/bitstamp_px/bitstamp/AVAX.csv": "edfb34417467b10710d1724f8d5a0bef99fc01d331c60ef2ebe7bd27cfdb70e1",
+  "data/bitstamp_px/bitstamp/BTC.csv": "33042d2cbcde34ce4118d5ab20f34cb8d5f9a1c1bbdcce2f5d8843060ca36d58",
+  "data/bitstamp_px/bitstamp/DOGE.csv": "e7944f4321f868a23bdea6f941698d3d2345cc13a20ea6b63efd9d5411417dc1",
+  "data/bitstamp_px/bitstamp/ENA.csv": "30be1d429c7ebd357972c71b0d56bfa39ee513d44b48e98ae4721df2ac030356",
+  "data/bitstamp_px/bitstamp/ETH.csv": "a6243c8307268ad4370297778bc81e222517783a4e638893c0c036f29144cc4a",
+  "data/bitstamp_px/bitstamp/HYPE.csv": "07e704e68307470b9a2591dde0fd89f8f4e345ede0a6f5101779a6f5697bb01b",
+  "data/bitstamp_px/bitstamp/LINK.csv": "e88537ee4a8ca27a21117ff6bffc026d5571c01cd1890bf308a7a28f0a4a8c59",
+  "data/bitstamp_px/bitstamp/SOL.csv": "784f5beb5ed8a0604c60da7e6d5fb9eca947785af0b4d7a1f49ead99a0364cce",
+  "data/bitstamp_px/bitstamp/SUI.csv": "fcf25e070a48c737e4bb50494a5ee957ae9a05a33c6a1a8d1ddb2e00134e19b3",
+  "data/bitstamp_px/bitstamp/TAO.csv": "ad4e97ac774689f2566b6ba5266bc2d3b98a85bd4d977d35052bc22e780ecf2a",
+  "data/bitstamp_px/bitstamp/XRP.csv": "b04a1f602ad4d9dfc140ac7b44a5de02423048dee333fc0ef78e5fc2d1c0a548",
+  "data/bitstamp_px/hyperliquid/ADA.csv": "61e1e646e6197587ec179fe4a7de60bb3db31e504f9c311374cf70ec2889c804",
+  "data/bitstamp_px/hyperliquid/ASTER.csv": "ad6ed1f947b4667a6dc48e27ef279e14c313618d95c1d2c912f360ab0f69e1bc",
+  "data/bitstamp_px/hyperliquid/AVAX.csv": "6a7d2e3437bde6693701898fbfd523f876e042b25d39854c793917dd1400d263",
+  "data/bitstamp_px/hyperliquid/BTC.csv": "76299ada8c5df50e7b7c847b17f74be9af2fa45adad6a48ae1441fa8283af80a",
+  "data/bitstamp_px/hyperliquid/DOGE.csv": "cd1b20a0fd853d4f1c30e0d8cd0cf965b2406da938c27f74b2b90172a9f1ff3a",
+  "data/bitstamp_px/hyperliquid/ENA.csv": "81b95a14239995077f8c54f285bd33e6df22d6289fa6742213bb672731ce2ae0",
+  "data/bitstamp_px/hyperliquid/ETH.csv": "522a58dbad2387885d82fc7005c6b647b8181ed080893fb6dc9d6850f10083c2",
+  "data/bitstamp_px/hyperliquid/HYPE.csv": "f2aca413bdd1880eb5ccee89a1643bc69b2c2bb7cbe12516cc113b1aeaade0eb",
+  "data/bitstamp_px/hyperliquid/LINK.csv": "5ccab7afd8547cc31190f6af11a434c788c614a9b1c5d25932591c45d1508f2a",
+  "data/bitstamp_px/hyperliquid/SOL.csv": "64e15857fc0364c93f094437b6b84a85d85e9730301f628b1bf5cf14fe39a6ef",
+  "data/bitstamp_px/hyperliquid/SUI.csv": "cf05fded8230198218196d426164d31a45e2834bc0d09e9714ff7446adcbaa47",
+  "data/bitstamp_px/hyperliquid/TAO.csv": "49045e19933cfc1c4b29a676ac3e7d86785464b3e35081a9289c6b6266dad33c",
+  "data/bitstamp_px/hyperliquid/XRP.csv": "9f72443d930efd3fccf53f6b9fb363d5802d64bd35722f271a1e713e5bf506dc"
+ },
+ "notes": [
+  "Mechanism screen: price legs are daily closes at 00:00 UTC; no fill model, no intraday path, no margin call or liquidation, no basis between the two venues' funding clocks, no transfer or borrow cost.",
+  "Equal one-leg notional on each leg, rebalanced to the same notional daily; the drift of the two notionals and the cost of that daily rebalancing are not modelled. Costs are R549's: 6.5 bp per unit of position change at 1x.",
+  "Net values are fractions of one-leg notional per year (mean daily net x 365); the capital and 2x-leverage stake views are in `views`.",
+  "PRIMARY missing-price rule: a coin-day whose price leg is missing (any of P_B(d), P_B(d-1), P_H(d), P_H(d-1); a Bitstamp day with no bar is one) earns nothing, neither funding nor price; the position and the costs are unchanged, and the day is counted. The earlier rule (zero price leg, funding kept) is reported only, as missing_price_variants.keep_funding_on_missing_price at 1x, 2x and 3x.",
+  "The Bitstamp funding formula and unit stay unverified (bitstamp_verify.md section 1.4).",
+  "2026-12-01 .. 2026-12-06 are excluded as already looked at; the bar opened 2026-11-30 is not read."
+ ]
+}

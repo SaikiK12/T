@@ -1,0 +1,270 @@
+{
+ "passes": [
+  {
+   "pass": 1,
+   "started_utc": "2026-12-03T12:26:16.321032+00:00",
+   "gate": 156,
+   "hyperliquid": 142,
+   "missing": 57,
+   "errors": 0
+  },
+  {
+   "pass": 2,
+   "started_utc": "2026-12-03T14:01:10.208718+00:00",
+   "gate": 156,
+   "hyperliquid": 142,
+   "missing": 57,
+   "errors": 0
+  },
+  {
+   "pass": 3,
+   "started_utc": "2026-12-04T12:56:08.020683+00:00",
+   "gate": 0,
+   "hyperliquid": 0,
+   "missing": 355,
+   "errors": 0
+  }
+ ],
+ "books": {
+  "NW_GH": {
+   "250": {
+    "survivors_bp": 14.726278377172378,
+    "imputed_bp": 16.674722921134826,
+    "imputed_ci90": [
+     15.455279284644188,
+     18.022160036924937
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 27.14116368047636,
+     "hyperliquid": 16.162388910910874
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 15.424722921134828,
+    "unfilled_share_legs": 0.0
+   },
+   "by_year": {
+    "2024": 14.829348235580532,
+    "2025": 19.003410024334293
+   },
+   "1000": {
+    "survivors_bp": 17.27990628857178,
+    "imputed_bp": 20.1285491015017,
+    "imputed_ci90": [
+     18.304349611882774,
+     22.128661988957795
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 35.31339217942255,
+     "hyperliquid": 19.061630466559066
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 18.8785491015017,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 34.314644744797754,
+    "imputed_bp": 43.59233438266134,
+    "imputed_ci90": [
+     35.396787623242766,
+     53.634090563198264
+    ],
+    "entries_used": 139,
+    "entries_dropped": 51,
+    "impute_bp_by_venue": {
+     "gate": 90.41515528492097,
+     "hyperliquid": 33.02345563948249
+    },
+    "verdict_as_measured": "FAILS",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 42.34233438266134,
+    "unfilled_share_legs": 0.003355704697986628
+   },
+   "thresholds": {
+    "as_measured": {
+     "breakeven_bp": 30.9,
+     "cash_bp": 23.0
+    },
+    "shrunk": {
+     "breakeven_bp": 17.2,
+     "cash_bp": 9.2
+    },
+    "shrink": 0.556,
+    "primary": "as_measured"
+   },
+   "verdict": "CLEARS_CASH"
+  },
+  "R275_BEST": {
+   "250": {
+    "survivors_bp": 16.07740327504971,
+    "imputed_bp": 17.171607615177017,
+    "imputed_ci90": [
+     16.334698377725104,
+     18.08900359917586
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 27.14116368047636,
+     "hyperliquid": 16.162388910910874
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 15.921607615177015,
+    "unfilled_share_legs": 0.0
+   },
+   "by_year": {
+    "2024": 14.896555953939627,
+    "2025": 17.767031518176097,
+    "2026": 18.596741069911225
+   },
+   "1000": {
+    "survivors_bp": 19.50949976558746,
+    "imputed_bp": 21.068319216609627,
+    "imputed_ci90": [
+     19.721936454615086,
+     22.502361800763374
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 35.31339217942255,
+     "hyperliquid": 19.061630466559066
+    },
+    "verdict_as_measured": "CLEARS_CASH",
+    "verdict_shrunk": "CLEARS_ZERO",
+    "gate_fee_5bp": 19.818319216609627,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 40.39155329579917,
+    "imputed_bp": 47.536035319079396,
+    "imputed_ci90": [
+     39.97419501005099,
+     56.669018550996284
+    ],
+    "entries_used": 419,
+    "entries_dropped": 95,
+    "impute_bp_by_venue": {
+     "gate": 90.41515528492097,
+     "hyperliquid": 33.02345563948249
+    },
+    "verdict_as_measured": "CLEARS_ZERO",
+    "verdict_shrunk": "FAILS",
+    "gate_fee_5bp": 46.286035319079396,
+    "unfilled_share_legs": 0.003355704697986628
+   },
+   "thresholds": {
+    "as_measured": {
+     "breakeven_bp": 47.9,
+     "cash_bp": 26.2
+    },
+    "shrunk": {
+     "breakeven_bp": 23.0,
+     "cash_bp": 1.3
+    },
+    "shrink": 0.48,
+    "primary": "shrunk"
+   },
+   "verdict": "CLEARS_ZERO"
+  },
+  "NW_2026_HL": {
+   "250": {
+    "survivors_bp": 12.419808236742478,
+    "imputed_bp": 12.930160146856355,
+    "imputed_ci90": [
+     11.85550817064594,
+     14.095485457962662
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 27.14116368047636,
+     "hyperliquid": 16.162388910910874
+    },
+    "gate_fee_5bp": 12.930160146856355,
+    "unfilled_share_legs": 0.0
+   },
+   "1000": {
+    "survivors_bp": 15.194355548294482,
+    "imputed_bp": 15.721711218966925,
+    "imputed_ci90": [
+     14.50587777428764,
+     17.015119127672445
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 35.31339217942255,
+     "hyperliquid": 19.061630466559066
+    },
+    "gate_fee_5bp": 15.721711218966925,
+    "unfilled_share_legs": 0.0
+   },
+   "5000": {
+    "survivors_bp": 26.56192692871116,
+    "imputed_bp": 27.443044480179978,
+    "imputed_ci90": [
+     24.364794521589012,
+     30.901831314667586
+    ],
+    "entries_used": 38,
+    "entries_dropped": 6,
+    "impute_bp_by_venue": {
+     "gate": 90.41515528492097,
+     "hyperliquid": 33.02345563948249
+    },
+    "gate_fee_5bp": 27.443044480179978,
+    "unfilled_share_legs": 0.003355704697986628
+   }
+  }
+ },
+ "by_venue_primary": {
+  "gate": {
+   "median_cost_bp": 17.71654192881319,
+   "median_half_spread_bp": 7.732643482494517,
+   "coins": 156
+  },
+  "hyperliquid": {
+   "median_cost_bp": 10.517990635682064,
+   "median_half_spread_bp": 5.667092716851426,
+   "coins": 142
+  }
+ },
+ "pass_hours_utc": [
+  "12:26",
+  "14:01"
+ ],
+ "mid_mismatch_over_5pct": [
+  {
+   "coin": "1000BONKUSDT",
+   "gate_binance_units": 2.02225e-06,
+   "hl_binance_units": 0.0020205
+  },
+  {
+   "coin": "1000FLOKIUSDT",
+   "gate_binance_units": 1.5075e-05,
+   "hl_binance_units": 0.01507325
+  },
+  {
+   "coin": "1000LUNCUSDT",
+   "gate_binance_units": 4.1232499999999995e-05,
+   "hl_binance_units": 0.0409925
+  },
+  {
+   "coin": "1000PEPEUSDT",
+   "gate_binance_units": 3.2079999999999996e-06,
+   "hl_binance_units": 0.0032135
+  },
+  {
+   "coin": "1000SHIBUSDT",
+   "gate_binance_units": 3.4162499999999997e-06,
+   "hl_binance_units": 0.00341875
+  }
+ ]
+}

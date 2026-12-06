@@ -1,0 +1,1291 @@
+{
+ "lane": "bitstamp_gap_v1",
+ "registry_id": "R549",
+ "method": "M573",
+ "trials": 1,
+ "mode": "mechanism-screen",
+ "question": "Is the Hyperliquid-minus-Bitstamp daily funding gap persistent and large enough to cover costs under R275's trailing sign rule, on funding only?",
+ "prereg_sha256": "bb70a0791847a89eede363a05570b6fc37e53e57bdb8816bd775a6276e21c782",
+ "rule": {
+  "window": [
+   "2025-12-05",
+   "2026-11-30"
+  ],
+  "sample_a": [
+   "2025-02-22",
+   "2025-12-04",
+   [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ]
+  ],
+  "seen_excluded": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "trail_days": 14,
+  "min_obs": 10,
+  "threshold_ann": 0.05,
+  "ann_days": 365,
+  "hl_prints_per_day": 24,
+  "bs_prints_per_day": 3,
+  "cost_bp_per_leg_side": {
+   "bitstamp": 2.0,
+   "hyperliquid": 4.5
+  },
+  "cost_multipliers": [
+   1,
+   2,
+   3
+  ],
+  "round_trip_bp_1x": 13.0,
+  "slots": 10,
+  "weight": "1 / max(slots, n_active)",
+  "nw_lag": 10,
+  "top_n": 10,
+  "t_min": 2.0
+ },
+ "coins_used": [
+  "BTC",
+  "ETH",
+  "SOL",
+  "XRP",
+  "DOGE",
+  "SUI",
+  "ADA",
+  "AVAX",
+  "LINK",
+  "ENA",
+  "HYPE",
+  "TAO",
+  "ASTER"
+ ],
+ "coins_skipped_no_hl_data": [],
+ "primary": {
+  "portfolio": {
+   "n_days": 361,
+   "coins_in_overlap": 13,
+   "fraction_days_with_signal": 1.0,
+   "mean_n_active": 8.739612188365651,
+   "max_n_active": 13,
+   "mean_abs_G_ann_pooled": 0.14736266878965193,
+   "sign_persistence": {
+    "days": 3116,
+    "share": 0.8706675224646984
+   },
+   "bitstamp_zero_print_share": {
+    "prints": 12930,
+    "share": 0.34926527455529777
+   },
+   "costs": {
+    "1x": {
+     "n_days": 361,
+     "net_ann": 0.09952972064874638,
+     "nw_lag": 10,
+     "nw_t": 9.125035067789499,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.09314573509753346,
+      "second_ann": 0.10594917278635488
+     },
+     "top10_day_share": 0.09469561533229584
+    },
+    "2x": {
+     "n_days": 361,
+     "net_ann": 0.0834805055056254,
+     "nw_lag": 10,
+     "nw_t": 7.26171868589092,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.08087487874394231,
+      "second_ann": 0.08610060797154008
+     },
+     "top10_day_share": 0.10643106730710172
+    },
+    "3x": {
+     "n_days": 361,
+     "net_ann": 0.06743129036250443,
+     "nw_lag": 10,
+     "nw_t": 5.507514744480715,
+     "halves": {
+      "n_first": 181,
+      "n_second": 180,
+      "first_ann": 0.06860402239035115,
+      "second_ann": 0.06625204315672528
+     },
+     "top10_day_share": 0.12429043286768832
+    }
+   }
+  },
+  "per_coin": {
+   "BTC": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 361,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.44598337950138506,
+    "mean_abs_G_ann": 0.08901662212603878,
+    "mean_G_ann": -0.015655185577562323,
+    "mean_H_ann": 0.05654302771883657,
+    "mean_B_ann": 0.0721982132963989,
+    "sign_persistence": {
+     "days": 161,
+     "share": 0.8198757763975155
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1083,
+     "share": 0.2788550323176362
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.028001096531855958,
+      "nw_lag": 10,
+      "nw_t": 2.0065663138004166,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.007054935370165745,
+       "second_ann": 0.049063625255555555
+      },
+      "top10_day_share": 0.2766354782745544
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.013542647778393355,
+      "nw_lag": 10,
+      "nw_t": 0.8566392078555499,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.006052799436464086,
+       "second_ann": 0.033246958588888896
+      },
+      "top10_day_share": 0.5719780103607557
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": -0.0009158009750692523,
+      "nw_lag": 10,
+      "nw_t": -0.050971952976343014,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.019160534243093923,
+       "second_ann": 0.01743029192222222
+      },
+      "top10_day_share": null
+     }
+    }
+   },
+   "ETH": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 359,
+    "unobserved_days_in_overlap": 2,
+    "fraction_days_with_signal": 0.7950138504155124,
+    "mean_abs_G_ann": 0.1154745078885794,
+    "mean_G_ann": 0.034617681986072436,
+    "mean_H_ann": 0.05997755285041551,
+    "mean_B_ann": 0.02517279944289694,
+    "sign_persistence": {
+     "days": 285,
+     "share": 0.8771929824561403
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1081,
+     "share": 0.23311748381128586
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.08386974590304709,
+      "nw_lag": 10,
+      "nw_t": 5.535421831514876,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.12290906247237574,
+       "second_ann": 0.044613544241666664
+      },
+      "top10_day_share": 0.1313602187741914
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.0759833193102493,
+      "nw_lag": 10,
+      "nw_t": 4.5451445273391045,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.12028751551104974,
+       "second_ann": 0.031432988686111114
+      },
+      "top10_day_share": 0.14499429967485006
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.06809689271745153,
+      "nw_lag": 10,
+      "nw_t": 3.6966264531027053,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.11766596854972378,
+       "second_ann": 0.018252433130555558
+      },
+      "top10_day_share": 0.16178635662676413
+     }
+    }
+   },
+   "SOL": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 357,
+    "unobserved_days_in_overlap": 4,
+    "fraction_days_with_signal": 0.667590027700831,
+    "mean_abs_G_ann": 0.1712180298417367,
+    "mean_G_ann": -0.09568965500700281,
+    "mean_H_ann": 0.011494236637119116,
+    "mean_B_ann": 0.10684275910364147,
+    "sign_persistence": {
+     "days": 237,
+     "share": 0.8565400843881856
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1078,
+     "share": 0.2541743970315399
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.11984023969529084,
+      "nw_lag": 10,
+      "nw_t": 3.403468717631552,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.004445338428176798,
+       "second_ann": 0.23587622374722222
+      },
+      "top10_day_share": 0.1789250707109394
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.1066961953739612,
+      "nw_lag": 10,
+      "nw_t": 2.919378165534292,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.01259471682044199,
+       "second_ann": 0.22664983485833337
+      },
+      "top10_day_share": 0.20096708496813734
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.0935521510526316,
+      "nw_lag": 10,
+      "nw_t": 2.4619563604070485,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": -0.029634772069060768,
+       "second_ann": 0.21742344596944446
+      },
+      "top10_day_share": 0.22920288972759728
+     }
+    }
+   },
+   "XRP": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 357,
+    "unobserved_days_in_overlap": 4,
+    "fraction_days_with_signal": 0.7174515235457064,
+    "mean_abs_G_ann": 0.09458926578711487,
+    "mean_G_ann": 0.03300147172829131,
+    "mean_H_ann": 0.02780877257202216,
+    "mean_B_ann": -0.005041498599439781,
+    "sign_persistence": {
+     "days": 255,
+     "share": 0.8745098039215686
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1078,
+     "share": 0.300556586270872
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.055044198897506925,
+      "nw_lag": 10,
+      "nw_t": 4.977671464405016,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.07194526393646408,
+       "second_ann": 0.03804923905277778
+      },
+      "top10_day_share": 0.2412020954481513
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.04452896344044322,
+      "nw_lag": 10,
+      "nw_t": 3.565291317459244,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.06670217001381215,
+       "second_ann": 0.022232572386111118
+      },
+      "top10_day_share": 0.29816045761094273
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.0340137279833795,
+      "nw_lag": 10,
+      "nw_t": 2.3798945729344445,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.06145907609116022,
+       "second_ann": 0.006415905719444447
+      },
+      "top10_day_share": 0.39033581155323716
+     }
+    }
+   },
+   "DOGE": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 358,
+    "unobserved_days_in_overlap": 3,
+    "fraction_days_with_signal": 0.8614958448753463,
+    "mean_abs_G_ann": 0.11016682013128493,
+    "mean_G_ann": 0.07797066257541901,
+    "mean_H_ann": 0.05617276565235458,
+    "mean_B_ann": -0.02168997206703911,
+    "sign_persistence": {
+     "days": 308,
+     "share": 0.9285714285714286
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1078,
+     "share": 0.32189239332096475
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.08367016946398892,
+      "nw_lag": 10,
+      "nw_t": 7.918876594602193,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.1177353272209945,
+       "second_ann": 0.04941576083055556
+      },
+      "top10_day_share": 0.09913974228253777
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.07709814730332411,
+      "nw_lag": 10,
+      "nw_t": 6.601701913334897,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.11380300677900554,
+       "second_ann": 0.04018937194166667
+      },
+      "top10_day_share": 0.10759064034004978
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.0705261251426593,
+      "nw_lag": 10,
+      "nw_t": 5.43251798953984,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.10987068633701659,
+       "second_ann": 0.030962983052777785
+      },
+      "top10_day_share": 0.11761654309827786
+     }
+    }
+   },
+   "SUI": {
+    "overlap_days": 361,
+    "overlap_first": "2025-12-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 357,
+    "unobserved_days_in_overlap": 4,
+    "fraction_days_with_signal": 0.6703601108033241,
+    "mean_abs_G_ann": 0.1241434205840336,
+    "mean_G_ann": -0.0107886643767507,
+    "mean_H_ann": 0.04995821468421053,
+    "mean_B_ann": 0.0617136274509804,
+    "sign_persistence": {
+     "days": 239,
+     "share": 0.7824267782426778
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1079,
+     "share": 0.3410565338276182
+    },
+    "costs": {
+     "1x": {
+      "n_days": 361,
+      "net_ann": 0.06046560456232687,
+      "nw_lag": 10,
+      "nw_t": 2.8082641036581193,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.04455570547790055,
+       "second_ann": 0.07646389197500002
+      },
+      "top10_day_share": 0.2886044779202413
+     },
+     "2x": {
+      "n_days": 361,
+      "net_ann": 0.04732156024099722,
+      "nw_lag": 10,
+      "nw_t": 2.055844841867284,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.03013719719060774,
+       "second_ann": 0.064601391975
+      },
+      "top10_day_share": 0.368767304965648
+     },
+     "3x": {
+      "n_days": 361,
+      "net_ann": 0.03417751591966759,
+      "nw_lag": 10,
+      "nw_t": 1.3817433248953332,
+      "halves": {
+       "n_first": 181,
+       "n_second": 180,
+       "first_ann": 0.015718688903314914,
+       "second_ann": 0.052738891975
+      },
+      "top10_day_share": 0.5105884312323608
+     }
+    }
+   },
+   "ADA": {
+    "overlap_days": 360,
+    "overlap_first": "2025-12-06",
+    "overlap_last": "2026-11-30",
+    "observed_days": 343,
+    "unobserved_days_in_overlap": 17,
+    "fraction_days_with_signal": 0.7111111111111111,
+    "mean_abs_G_ann": 0.1408475597580175,
+    "mean_G_ann": 0.07980861699416911,
+    "mean_H_ann": -0.02437895630555555,
+    "mean_B_ann": -0.10316943148688049,
+    "sign_persistence": {
+     "days": 256,
+     "share": 0.86328125
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1036,
+     "share": 0.3079150579150579
+    },
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.07912188443055555,
+      "nw_lag": 10,
+      "nw_t": 4.465496835926462,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.10493493121111111,
+       "second_ann": 0.05330883765
+      },
+      "top10_day_share": 0.16440007328222553
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.06462327331944445,
+      "nw_lag": 10,
+      "nw_t": 3.2609521266591917,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.09570854232222223,
+       "second_ann": 0.03353800431666666
+      },
+      "top10_day_share": 0.2012841957774561
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.05012466220833334,
+      "nw_lag": 10,
+      "nw_t": 2.2421038403389253,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.08648215343333333,
+       "second_ann": 0.013767170983333337
+      },
+      "top10_day_share": 0.2595058604993165
+     }
+    }
+   },
+   "AVAX": {
+    "overlap_days": 360,
+    "overlap_first": "2025-12-06",
+    "overlap_last": "2026-11-30",
+    "observed_days": 355,
+    "unobserved_days_in_overlap": 5,
+    "fraction_days_with_signal": 0.6944444444444444,
+    "mean_abs_G_ann": 0.1403182271915493,
+    "mean_G_ann": 0.07944963616056337,
+    "mean_H_ann": 0.035767316540277774,
+    "mean_B_ann": -0.04228139436619718,
+    "sign_persistence": {
+     "days": 249,
+     "share": 0.8714859437751004
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1074,
+     "share": 0.4143389199255121
+    },
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.07869276234583333,
+      "nw_lag": 10,
+      "nw_t": 4.584267216806339,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.11181352715277777,
+       "second_ann": 0.04557199753888889
+      },
+      "top10_day_share": 0.18544441187375763
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.06419415123472222,
+      "nw_lag": 10,
+      "nw_t": 3.2747192014407096,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.09731491604166667,
+       "second_ann": 0.031073386427777776
+      },
+      "top10_day_share": 0.21176546373904837
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.04969554012361111,
+      "nw_lag": 10,
+      "nw_t": 2.214253559471249,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.08281630493055556,
+       "second_ann": 0.01657477531666667
+      },
+      "top10_day_share": 0.27106212023686493
+     }
+    }
+   },
+   "LINK": {
+    "overlap_days": 360,
+    "overlap_first": "2025-12-06",
+    "overlap_last": "2026-11-30",
+    "observed_days": 343,
+    "unobserved_days_in_overlap": 17,
+    "fraction_days_with_signal": 0.8388888888888889,
+    "mean_abs_G_ann": 0.1931650969620991,
+    "mean_G_ann": 0.0911851193877551,
+    "mean_H_ann": 0.09254467720416668,
+    "mean_B_ann": 0.0009524052478134257,
+    "sign_persistence": {
+     "days": 294,
+     "share": 0.8945578231292517
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1037,
+     "share": 0.32497589199614274
+    },
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.12212597212222223,
+      "nw_lag": 10,
+      "nw_t": 5.788212376739214,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.16188507050555556,
+       "second_ann": 0.0823668737388889
+      },
+      "top10_day_share": 0.1403845565554202
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.11026347212222222,
+      "nw_lag": 10,
+      "nw_t": 4.840898513093826,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.15529479272777774,
+       "second_ann": 0.06523215151666666
+      },
+      "top10_day_share": 0.15376496104747941
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.09840097212222224,
+      "nw_lag": 10,
+      "nw_t": 3.9791633482874182,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.14870451495,
+       "second_ann": 0.048097429294444445
+      },
+      "top10_day_share": 0.1723017377793202
+     }
+    }
+   },
+   "ENA": {
+    "overlap_days": 360,
+    "overlap_first": "2025-12-06",
+    "overlap_last": "2026-11-30",
+    "observed_days": 348,
+    "unobserved_days_in_overlap": 12,
+    "fraction_days_with_signal": 0.6611111111111111,
+    "mean_abs_G_ann": 0.09937302140373563,
+    "mean_G_ann": 0.06643067115948277,
+    "mean_H_ann": 0.0665651239125,
+    "mean_B_ann": 0.0,
+    "sign_persistence": {
+     "days": 232,
+     "share": 0.8922413793103449
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 1058,
+     "share": 1.0
+    },
+    "costs": {
+     "1x": {
+      "n_days": 360,
+      "net_ann": 0.05148021360555555,
+      "nw_lag": 10,
+      "nw_t": 4.346306140510596,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": 0.010340449188888892,
+       "second_ann": 0.09261997802222223
+      },
+      "top10_day_share": 0.2272172864297413
+     },
+     "2x": {
+      "n_days": 360,
+      "net_ann": 0.042253824716666666,
+      "nw_lag": 10,
+      "nw_t": 3.18802019261663,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": -0.00415816192222222,
+       "second_ann": 0.08866581135555555
+      },
+      "top10_day_share": 0.276831612728869
+     },
+     "3x": {
+      "n_days": 360,
+      "net_ann": 0.03302743582777777,
+      "nw_lag": 10,
+      "nw_t": 2.2242107500669848,
+      "halves": {
+       "n_first": 180,
+       "n_second": 180,
+       "first_ann": -0.01865677303333333,
+       "second_ann": 0.08471164468888889
+      },
+      "top10_day_share": 0.35416598797657306
+     }
+    }
+   },
+   "HYPE": {
+    "overlap_days": 271,
+    "overlap_first": "2026-03-05",
+    "overlap_last": "2026-11-30",
+    "observed_days": 268,
+    "unobserved_days_in_overlap": 3,
+    "fraction_days_with_signal": 0.8228782287822878,
+    "mean_abs_G_ann": 0.2504028119085821,
+    "mean_G_ann": 0.1195862148339552,
+    "mean_H_ann": 0.0944373084907749,
+    "mean_B_ann": -0.025837369402985075,
+    "sign_persistence": {
+     "days": 220,
+     "share": 0.8863636363636364
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 810,
+     "share": 0.22469135802469137
+    },
+    "costs": {
+     "1x": {
+      "n_days": 271,
+      "net_ann": 0.16643783518634686,
+      "nw_lag": 10,
+      "nw_t": 4.66874710812212,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.27345395520955884,
+       "second_ann": 0.05862900316296296
+      },
+      "top10_day_share": 0.22446177961269476
+     },
+     "2x": {
+      "n_days": 271,
+      "net_ann": 0.1559323001309963,
+      "nw_lag": 10,
+      "nw_t": 4.165277098807444,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.27170946991544115,
+       "second_ann": 0.039297521681481484
+      },
+      "top10_day_share": 0.23958431094409013
+     },
+     "3x": {
+      "n_days": 271,
+      "net_ann": 0.14542676507564578,
+      "nw_lag": 10,
+      "nw_t": 3.6875880760052606,
+      "halves": {
+       "n_first": 136,
+       "n_second": 135,
+       "first_ann": 0.2699649846213235,
+       "second_ann": 0.019966040200000004
+      },
+      "top10_day_share": 0.25689172595827897
+     }
+    }
+   },
+   "TAO": {
+    "overlap_days": 241,
+    "overlap_first": "2026-04-04",
+    "overlap_last": "2026-11-30",
+    "observed_days": 241,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.8423236514522822,
+    "mean_abs_G_ann": 0.31307972459543576,
+    "mean_G_ann": -0.1354095742219917,
+    "mean_H_ann": 0.10670052951244813,
+    "mean_B_ann": 0.24211010373443978,
+    "sign_persistence": {
+     "days": 203,
+     "share": 0.8719211822660099
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 723,
+     "share": 0.16874135546334718
+    },
+    "costs": {
+     "1x": {
+      "n_days": 241,
+      "net_ann": 0.25889530375726144,
+      "nw_lag": 10,
+      "nw_t": 3.9125931880594096,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.12878225378512398,
+       "second_ann": 0.3900926291458333
+      },
+      "top10_day_share": 0.24325490448839562
+     },
+     "2x": {
+      "n_days": 241,
+      "net_ann": 0.2490509054170124,
+      "nw_lag": 10,
+      "nw_t": 3.68055614664858,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.11505704717355372,
+       "second_ann": 0.38416137914583337
+      },
+      "top10_day_share": 0.2528702005018484
+     },
+     "3x": {
+      "n_days": 241,
+      "net_ann": 0.2392065070767635,
+      "nw_lag": 10,
+      "nw_t": 3.4528338891619232,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.10133184056198348,
+       "second_ann": 0.37823012914583337
+      },
+      "top10_day_share": 0.26327691983628504
+     }
+    }
+   },
+   "ASTER": {
+    "overlap_days": 241,
+    "overlap_first": "2026-04-04",
+    "overlap_last": "2026-11-30",
+    "observed_days": 234,
+    "unobserved_days_in_overlap": 7,
+    "fraction_days_with_signal": 0.7551867219917012,
+    "mean_abs_G_ann": 0.1585291380277778,
+    "mean_G_ann": 0.047927567715811976,
+    "mean_H_ann": 0.10883743534024896,
+    "mean_B_ann": 0.0591455982905983,
+    "sign_persistence": {
+     "days": 177,
+     "share": 0.8587570621468926
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 715,
+     "share": 0.2601398601398601
+    },
+    "costs": {
+     "1x": {
+      "n_days": 241,
+      "net_ann": 0.0886294308547718,
+      "nw_lag": 10,
+      "nw_t": 4.016491712753759,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.10728574680578515,
+       "second_ann": 0.06981764560416666
+      },
+      "top10_day_share": 0.22273519813831463
+     },
+     "2x": {
+      "n_days": 241,
+      "net_ann": 0.07484727317842324,
+      "nw_lag": 10,
+      "nw_t": 3.085853357000671,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.10140351540082647,
+       "second_ann": 0.04806972893750001
+      },
+      "top10_day_share": 0.26245824681791313
+     },
+     "3x": {
+      "n_days": 241,
+      "net_ann": 0.06106511550207469,
+      "nw_lag": 10,
+      "nw_t": 2.281863677290749,
+      "halves": {
+       "n_first": 121,
+       "n_second": 120,
+       "first_ann": 0.09552128399586778,
+       "second_ann": 0.02632181227083334
+      },
+      "top10_day_share": 0.32169404636339316
+     }
+    }
+   }
+  }
+ },
+ "decision": {
+  "rule": "DATA_PASS: portfolio 2x net > 0 AND Newey-West t (lag 10) >= 2 AND both 2x halves > 0; PARTIAL: not DATA_PASS and 1x net > 0; else NULL",
+  "net_ann_1x": 0.09952972064874638,
+  "net_ann_2x": 0.0834805055056254,
+  "net_ann_3x": 0.06743129036250443,
+  "nw_t_2x": 7.26171868589092,
+  "half_first_2x": 0.08087487874394231,
+  "half_second_2x": 0.08610060797154008,
+  "outcome": "DATA_PASS"
+ },
+ "sample_a": {
+  "role": "reported only, not part of the decision",
+  "portfolio": {
+   "n_days": 285,
+   "coins_in_overlap": 4,
+   "fraction_days_with_signal": 0.9614035087719298,
+   "mean_n_active": 3.1403508771929824,
+   "max_n_active": 4,
+   "mean_abs_G_ann_pooled": 0.6285203869885966,
+   "sign_persistence": {
+    "days": 895,
+    "share": 0.8636871508379889
+   },
+   "bitstamp_zero_print_share": {
+    "prints": 3420,
+    "share": 0.6921052631578948
+   },
+   "costs": {
+    "1x": {
+     "n_days": 285,
+     "net_ann": 0.18439972168578944,
+     "nw_lag": 10,
+     "nw_t": 2.040567834397007,
+     "halves": {
+      "n_first": 143,
+      "n_second": 142,
+      "first_ann": 0.3213639341346154,
+      "second_ann": 0.04647097252957747
+     },
+     "top10_day_share": 0.8561277689694292
+    },
+    "2x": {
+     "n_days": 285,
+     "net_ann": 0.17957147607175442,
+     "nw_lag": 10,
+     "nw_t": 1.9897562037873415,
+     "halves": {
+      "n_first": 143,
+      "n_second": 142,
+      "first_ann": 0.3147275704982518,
+      "second_ann": 0.043463578163380284
+     },
+     "top10_day_share": 0.8772926709493027
+    },
+    "3x": {
+     "n_days": 285,
+     "net_ann": 0.17474323045771928,
+     "nw_lag": 10,
+     "nw_t": 1.938637532219394,
+     "halves": {
+      "n_first": 143,
+      "n_second": 142,
+      "first_ann": 0.3080912068618881,
+      "second_ann": 0.0404561837971831
+     },
+     "top10_day_share": 0.8996271672520944
+    }
+   }
+  },
+  "per_coin": {
+   "BTC": {
+    "overlap_days": 285,
+    "overlap_first": "2025-02-23",
+    "overlap_last": "2025-12-04",
+    "observed_days": 285,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.8421052631578947,
+    "mean_abs_G_ann": 2.07569717644386,
+    "mean_G_ann": -0.5138455706087719,
+    "mean_H_ann": 0.1032119030754386,
+    "mean_B_ann": 0.6170574736842106,
+    "sign_persistence": {
+     "days": 240,
+     "share": 0.7916666666666666
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 855,
+     "share": 0.45497076023391814
+    },
+    "costs": {
+     "1x": {
+      "n_days": 285,
+      "net_ann": 1.559631573250877,
+      "nw_lag": 10,
+      "nw_t": 1.7147571142616203,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 3.0364238396783216,
+       "second_ann": 0.07243936128521127
+      },
+      "top10_day_share": 1.0070235578227038
+     },
+     "2x": {
+      "n_days": 285,
+      "net_ann": 1.5446473627245614,
+      "nw_lag": 10,
+      "nw_t": 1.699543040566349,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 3.0181738396783215,
+       "second_ann": 0.06074393874999999
+      },
+      "top10_day_share": 1.0157145646108126
+     },
+     "3x": {
+      "n_days": 285,
+      "net_ann": 1.5296631521982458,
+      "nw_lag": 10,
+      "nw_t": 1.6842808409936492,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 2.999923839678322,
+       "second_ann": 0.04904851621478872
+      },
+      "top10_day_share": 1.02457584140276
+     }
+    }
+   },
+   "ETH": {
+    "overlap_days": 285,
+    "overlap_first": "2025-02-23",
+    "overlap_last": "2025-12-04",
+    "observed_days": 285,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.6105263157894737,
+    "mean_abs_G_ann": 0.1302975194210526,
+    "mean_G_ann": 0.07134262592982457,
+    "mean_H_ann": 0.08193018733333333,
+    "mean_B_ann": 0.01058756140350877,
+    "sign_persistence": {
+     "days": 174,
+     "share": 0.9137931034482759
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 855,
+     "share": 0.6853801169590643
+    },
+    "costs": {
+     "1x": {
+      "n_days": 285,
+      "net_ann": 0.06265032420877192,
+      "nw_lag": 10,
+      "nw_t": 3.478623694961791,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.07305330123076921,
+       "second_ann": 0.052174086785211266
+      },
+      "top10_day_share": 0.4405883496650445
+     },
+     "2x": {
+      "n_days": 285,
+      "net_ann": 0.054325762805263154,
+      "nw_lag": 10,
+      "nw_t": 2.8031905671175212,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.06807602850349649,
+       "second_ann": 0.04047866425
+      },
+      "top10_day_share": 0.5081015253861947
+     },
+     "3x": {
+      "n_days": 285,
+      "net_ann": 0.046001201401754385,
+      "nw_lag": 10,
+      "nw_t": 2.1917270392611288,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.06309875577622377,
+       "second_ann": 0.028783241714788736
+      },
+      "top10_day_share": 0.6000496097493248
+     }
+    }
+   },
+   "SOL": {
+    "overlap_days": 285,
+    "overlap_first": "2025-02-23",
+    "overlap_last": "2025-12-04",
+    "observed_days": 285,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.7649122807017544,
+    "mean_abs_G_ann": 0.1334140433614035,
+    "mean_G_ann": 0.09567979342807016,
+    "mean_H_ann": 0.05014700395438596,
+    "mean_B_ann": -0.04553278947368423,
+    "sign_persistence": {
+     "days": 218,
+     "share": 0.8532110091743119
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 855,
+     "share": 0.8046783625730994
+    },
+    "costs": {
+     "1x": {
+      "n_days": 285,
+      "net_ann": 0.07973435130350878,
+      "nw_lag": 10,
+      "nw_t": 3.6915561537616086,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.007554304944055947,
+       "second_ann": 0.15242270784859155
+      },
+      "top10_day_share": 0.27230111288033265
+     },
+     "2x": {
+      "n_days": 285,
+      "net_ann": 0.06142031621578948,
+      "nw_lag": 10,
+      "nw_t": 2.4244227675578602,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": -0.023968422328671326,
+       "second_ann": 0.14741038390492958
+      },
+      "top10_day_share": 0.3534946404127328
+     },
+     "3x": {
+      "n_days": 285,
+      "net_ann": 0.043106281128070176,
+      "nw_lag": 10,
+      "nw_t": 1.4622302189284686,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": -0.055491149601398594,
+       "second_ann": 0.14239805996126761
+      },
+      "top10_day_share": 0.5036795572837869
+     }
+    }
+   },
+   "XRP": {
+    "overlap_days": 285,
+    "overlap_first": "2025-02-23",
+    "overlap_last": "2025-12-04",
+    "observed_days": 285,
+    "unobserved_days_in_overlap": 0,
+    "fraction_days_with_signal": 0.9228070175438596,
+    "mean_abs_G_ann": 0.1746728087280702,
+    "mean_G_ann": 0.11341603927894739,
+    "mean_H_ann": 0.07510256559473684,
+    "mean_B_ann": -0.03831347368421053,
+    "sign_persistence": {
+     "days": 263,
+     "share": 0.9049429657794676
+    },
+    "bitstamp_zero_print_share": {
+     "prints": 855,
+     "share": 0.8233918128654971
+    },
+    "costs": {
+     "1x": {
+      "n_days": 285,
+      "net_ann": 0.14198096809473681,
+      "nw_lag": 10,
+      "nw_t": 5.65113110702982,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.096607895493007,
+       "second_ann": 0.18767356937676058
+      },
+      "top10_day_share": 0.2136983237727227
+     },
+     "2x": {
+      "n_days": 285,
+      "net_ann": 0.13532131897192984,
+      "nw_lag": 10,
+      "nw_t": 5.09572962874001,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.08499425912937064,
+       "second_ann": 0.1860027947288732
+      },
+      "top10_day_share": 0.2242151873775886
+     },
+     "3x": {
+      "n_days": 285,
+      "net_ann": 0.1286616698491228,
+      "nw_lag": 10,
+      "nw_t": 4.562400023469741,
+      "halves": {
+       "n_first": 143,
+       "n_second": 142,
+       "first_ann": 0.07338062276573427,
+       "second_ann": 0.18433202008098595
+      },
+      "top10_day_share": 0.23582077649896555
+     }
+    }
+   }
+  }
+ },
+ "inputs": {
+  "scripts/fetch_hl_funding_bitstamp.py": "5b47345d6d9311a0bfef60de7015b03bfc5aaf872aee5a422861c30c39cae9b6",
+  "scripts/run_bitstamp_gap.py": "2139cd6504941c34162ca34ff1d3c698c5eb84385b9adc65aa430ed480309416",
+  "lab/stats.py": "bc323ae56d57077dcace41ea9e0af02dfc03c0d954cf7eb736979350a537ca34",
+  "lab/prereg.py": "3574d23d3218e86f32305e670c492091bc2d6aa65d2e8a72675be3971b66c508",
+  "data/bitstamp_perps/manifest.json": "0645601daa8abf0a8285c7dea703b3fa557f247f1c84c48f82a9c6b8e6f6b7d8",
+  "data/bitstamp_gap/hl_funding/manifest.json": "10e7c0b0959b0a33987ca9008fc44d6c89ca4577850f2b564d174958ea5aa7e8",
+  "data/bitstamp_perps/funding/adausd-perp.csv": "f447d064dadf90a51170a7da3422392c4fdd88a82263af4aeaa02d4c0cd98884",
+  "data/bitstamp_perps/funding/asterusd-perp.csv": "2a29bd6545f8f326d99803b59b2f20095cae322b2e12c6ad02715dc13c22d77c",
+  "data/bitstamp_perps/funding/avaxusd-perp.csv": "6fde14c5bbaf225d4a49bb1a2664294b00df45c2121af52366cd17e22476c490",
+  "data/bitstamp_perps/funding/brentusd-perp.csv": "f3e52c8bb1733fe89614d5f5425b7b6a77b4dd0395c8678957fcdf94ac90ed8c",
+  "data/bitstamp_perps/funding/btcusd-perp.csv": "e5b569e74859b14b7721ea5337f1180f856a929ac3bae27606be22c9f2eb4add",
+  "data/bitstamp_perps/funding/dogeusd-perp.csv": "ab08913b07c4f2e59a78b43e81e68ed1f871b78c6323429cf32d96ee951cf418",
+  "data/bitstamp_perps/funding/enausd-perp.csv": "383ba05e7373f394787ea911e9821c7af2f7ea4388828387ee50196ccda9a580",
+  "data/bitstamp_perps/funding/ethusd-perp.csv": "b3f5e49279025621d5e3d28912633dbd3838d904310a1d00722495b39b62e531",
+  "data/bitstamp_perps/funding/eurusd-perp.csv": "127d2cedc4ebef3d9f6cf0138672539ac890e0236cc70373f3c58441fc5ae29b",
+  "data/bitstamp_perps/funding/ewyusd-perp.csv": "67abb3b56223c92aa6ad2e560fd91581597c3bc6f61376c4d393f67b8e983ffc",
+  "data/bitstamp_perps/funding/goldusd-perp.csv": "201f2e5e8469a12c2fe1e4b3563b5e8870df829de5520348518ee68eb50eee6a",
+  "data/bitstamp_perps/funding/hypeusd-perp.csv": "6bc00bf5388bf5bf6580c246bb57f057778076fcf2eeb098f54a2fc877a70521",
+  "data/bitstamp_perps/funding/linkusd-perp.csv": "d65be17767257d490d1e24bbe0f427c31a0a75b486d0358699a7185aabfa0037",
+  "data/bitstamp_perps/funding/litusd-perp.csv": "da9fd593a26297e0a803155486799785e787dd9e2c24f801abd4e2108d927d9b",
+  "data/bitstamp_perps/funding/nearusd-perp.csv": "9ed8277d8318eb1aba2aa074b9d6bfd17a743687dfdc7adaa99a785a67a9a652",
+  "data/bitstamp_perps/funding/paxgusd-perp.csv": "b94c30317386bec2118497829d224f34eb359ea6959794a08219bda8ad32129e",
+  "data/bitstamp_perps/funding/qqqusd-perp.csv": "23ebc3c49be8fc1e72ebf8b2948607e1a055a17c401cc365513156ac1ea6649f",
+  "data/bitstamp_perps/funding/silverusd-perp.csv": "393ce1bd2668d9846f8e8c27b64d89f6a04cf100f59ed5710880f06b8c47abf6",
+  "data/bitstamp_perps/funding/solusd-perp.csv": "728c0a600f8e64ff1c1f7b1e23683c4b4aaca540dfaac4721b0b310657779061",
+  "data/bitstamp_perps/funding/suiusd-perp.csv": "ea4ef05a79f65422046a928bbc9bb40a01f34bcf1d032625a0af9dc3a19261f4",
+  "data/bitstamp_perps/funding/taousd-perp.csv": "d361e7276cc3bb691da47ba5c0d89f33e402dda06dde126e518839d4754ab439",
+  "data/bitstamp_perps/funding/wtiusd-perp.csv": "6fbe5df643711a849a0c70bcd54bbca9f6727ea4c6e1bece2b68003ec0b02055",
+  "data/bitstamp_perps/funding/xrpusd-perp.csv": "213952a3fcc98da43258d2bf51b851120fdc5295be4102d860e4e2a4df02c06c",
+  "data/bitstamp_perps/funding/zecusd-perp.csv": "1f589fddd5865c20d8ef7440ed3cee599805802089efa96f6f02b00f65c910b4",
+  "data/bitstamp_gap/hl_funding/ADA.csv": "104648159e6ed2f24025277f2fa818b055cbc2b928816d1b37d7b0e01878ed6e",
+  "data/bitstamp_gap/hl_funding/ASTER.csv": "c00929a8182a11beeb088f33c66e615f1ad44d95dab585bcb0260e779c8adc84",
+  "data/bitstamp_gap/hl_funding/AVAX.csv": "aba4e0fe63f13d0952ef68fdf7671eb711e984bf86d4ca04ccf3e7e2951fd634",
+  "data/bitstamp_gap/hl_funding/BTC.csv": "2adfb6e77d6561a9bfc34a2c01f7586fea7cbad5c51c1c0cb03b89ae736e808f",
+  "data/bitstamp_gap/hl_funding/DOGE.csv": "6cdbc3e17a0d416eca2c7fc01629d10b88e41818933c94a8304f79bfcd8ae8ed",
+  "data/bitstamp_gap/hl_funding/ENA.csv": "ace0fef949679ac7e0d1479779c331df4f71d4d52b3d0d8172692d555cbda867",
+  "data/bitstamp_gap/hl_funding/ETH.csv": "6155449515ebca80bf46dd7991c9f512762cd9f7fa3a0444c826133862dc1bdd",
+  "data/bitstamp_gap/hl_funding/HYPE.csv": "549aa28802eb0d788fc11d99d7f8e67d4c7c709d720cb1b6f8050964dc580e4c",
+  "data/bitstamp_gap/hl_funding/LINK.csv": "b165a59cc5a80e06aedbb89805e0730c676d10499a2269c01c3d2a58cb5778d8",
+  "data/bitstamp_gap/hl_funding/SOL.csv": "a9a2ff4e4f483f00c732eae082291f1e2004bd0bcdf76d60db2a2a1ea4374e73",
+  "data/bitstamp_gap/hl_funding/SUI.csv": "9636a516bd94cf57f8a85e8da7d41e168c945693a1509be091b47e88e083b2cb",
+  "data/bitstamp_gap/hl_funding/TAO.csv": "5275ab4eeeead008fedb946e9b33b16428b206d67c699e75b30b82af29b480bd",
+  "data/bitstamp_gap/hl_funding/XRP.csv": "8dbf6db6194de77f88acf50f40600bc4204c24fca764b4b4cd2c71b77a0ce053"
+ },
+ "notes": [
+  "Mechanism screen on funding only: no price leg, no basis risk, no margin, no borrow and no capacity.",
+  "Bitstamp funding formula and the unit of funding_rate (fraction per 8 h) are unverified (bitstamp_verify.md section 1.4).",
+  "Net values are fractions of one-leg notional per year (mean daily net x 365), not returns on capital.",
+  "2026-12-01 .. 2026-12-06 are excluded as already looked at; no later day is read."
+ ]
+}

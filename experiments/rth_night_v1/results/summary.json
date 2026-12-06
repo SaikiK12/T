@@ -1,0 +1,1694 @@
+{
+ "lane": "rth_night_v1",
+ "registry_id": "R548",
+ "method": "M572",
+ "trials": 0,
+ "mode": "mechanism-only",
+ "question": "After a Mon-Thu regular session, does a name's overnight move relative to the control median revert by 11:00 the next full session?",
+ "window": {
+  "start": "2026-10-26",
+  "end": "2026-11-27",
+  "mornings_only": true,
+  "P": "Monday-Thursday full session, price R at 16:00 ET",
+  "D": "next full session, Tuesday-Friday, prices S at 09:00 ET and X at 11:00 ET",
+  "seen_excluded": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04"
+  ],
+  "early_close_excluded": [
+   "2026-11-27"
+  ]
+ },
+ "calendar": {
+  "holidays": "lab.sessions.NYSEHolidays",
+  "early_close": [
+   "2026-11-27"
+  ],
+  "p_weekdays": "Mon-Thu",
+  "d_weekdays": "Tue-Fri",
+  "full_session": "weekday, not NYSE holiday, not early close"
+ },
+ "rule": {
+  "min_priced_controls": 10,
+  "threshold_bp": 50.0,
+  "side": "-sign(relW)",
+  "reversion": "side * R",
+  "nw_lag": 5,
+  "hit": "sign(R) == -sign(relW)",
+  "halves": "median-eligible nights chronological; first ceil(n/2) vs rest"
+ },
+ "counts": {
+  "p_mon_thu_in_window": 20,
+  "skipped_p_holiday": 1,
+  "skipped_p_early_close": 0,
+  "skipped_d_not_tue_fri": 1,
+  "skipped_d_outside_window_or_seen": 0,
+  "nights_eligible": 18,
+  "earnings_excluded_treated": 3,
+  "earnings_excluded_control": 57,
+  "missing_price_treated": 3,
+  "missing_price_control": 6,
+  "nights_with_median": 18,
+  "nights_dropped_lt10_priced_controls": 0,
+  "nights_with_selected_treated": 18,
+  "nights_with_selected_control": 18,
+  "nights_with_both_groups": 18,
+  "priced_controls_per_night_min": 63,
+  "priced_controls_per_night_median": 74.0,
+  "priced_controls_per_night_max": 76,
+  "nights_used": 18,
+  "selected_treated_name_nights": 165,
+  "selected_control_name_nights": 1057,
+  "selected_name_nights_total": 1222
+ },
+ "groups": {
+  "treated": {
+   "n": 165,
+   "mean_R": -92.56564344997322,
+   "sd_R": 379.58728032637504,
+   "mean_reversion": -14.682459441901042,
+   "sd_reversion": 390.50001148481823,
+   "hit_rate": 0.503030303030303
+  },
+  "control": {
+   "n": 1057,
+   "mean_R": -114.66995626315983,
+   "sd_R": 393.6083258916275,
+   "mean_reversion": -29.759300767046664,
+   "sd_reversion": 408.9042801681483,
+   "hit_rate": 0.489120151371807
+  }
+ },
+ "differential": {
+  "n_nights": 18,
+  "mean": 16.23353215375765,
+  "sd": 118.85573139473576,
+  "newey_west_lag5": {
+   "n": 18,
+   "mean": 16.23353215375765,
+   "t": 0.5943027810543933
+  }
+ },
+ "mechanism": {
+  "rule": "treated mean reversion > 0 AND differential mean > 0 AND treated hit rate > control hit rate",
+  "treated_mean_reversion": -14.682459441901042,
+  "control_mean_reversion": -29.759300767046664,
+  "differential_mean": 16.23353215375765,
+  "treated_hit_rate": 0.503030303030303,
+  "control_hit_rate": 0.489120151371807,
+  "outcome": "NULL"
+ },
+ "per_name": {
+  "URNM": {
+   "group": "treated",
+   "ticker": "URNM",
+   "n": 15,
+   "mean_R": -135.01068226010446,
+   "sd_R": 180.94027821269597,
+   "mean_reversion": 108.95188117622483,
+   "sd_reversion": 198.87396558106477,
+   "hit_rate": 0.6666666666666666
+  },
+  "DKNG": {
+   "group": "treated",
+   "ticker": "DKNG",
+   "n": 15,
+   "mean_R": 42.66343653694765,
+   "sd_R": 295.1548395604442,
+   "mean_reversion": -58.12014192955123,
+   "sd_reversion": 292.31374768655024,
+   "hit_rate": 0.5333333333333333
+  },
+  "BIRD": {
+   "group": "treated",
+   "ticker": "BIRD",
+   "n": 14,
+   "mean_R": -242.16779851918952,
+   "sd_R": 475.1869987957234,
+   "mean_reversion": 212.40729745058164,
+   "sd_reversion": 490.2771780039344,
+   "hit_rate": 0.6428571428571429
+  },
+  "BX": {
+   "group": "treated",
+   "ticker": "BX",
+   "n": 17,
+   "mean_R": -20.63556599565416,
+   "sd_R": 190.2037339505124,
+   "mean_reversion": 29.94993949886384,
+   "sd_reversion": 188.8831380733631,
+   "hit_rate": 0.5882352941176471
+  },
+  "ZM": {
+   "group": "treated",
+   "ticker": "ZM",
+   "n": 17,
+   "mean_R": 15.573348351449427,
+   "sd_R": 263.08520715530534,
+   "mean_reversion": -35.85560522905977,
+   "sd_reversion": 260.9703767164325,
+   "hit_rate": 0.5294117647058824
+  },
+  "EBAY": {
+   "group": "treated",
+   "ticker": "EBAY",
+   "n": 15,
+   "mean_R": 14.150006702160384,
+   "sd_R": 179.98332914783998,
+   "mean_reversion": -47.12413274655111,
+   "sd_reversion": 173.8655196315131,
+   "hit_rate": 0.4
+  },
+  "BB": {
+   "group": "treated",
+   "ticker": "BB",
+   "n": 10,
+   "mean_R": -132.45970110526522,
+   "sd_R": 274.4790769788797,
+   "mean_reversion": 14.829402482110543,
+   "sd_reversion": 307.5540577022008,
+   "hit_rate": 0.5
+  },
+  "BOT": {
+   "group": "treated",
+   "ticker": "BOT",
+   "n": 14,
+   "mean_R": -306.51075502361107,
+   "sd_R": 490.5335597010902,
+   "mean_reversion": 63.17006749536574,
+   "sd_reversion": 580.9487365679158,
+   "hit_rate": 0.5714285714285714
+  },
+  "SHAZ": {
+   "group": "treated",
+   "ticker": "SHAZ",
+   "n": 17,
+   "mean_R": -160.17940107897462,
+   "sd_R": 649.7426296274791,
+   "mean_reversion": -253.4073702543807,
+   "sd_reversion": 617.4121508870177,
+   "hit_rate": 0.35294117647058826
+  },
+  "NCLD": {
+   "group": "treated",
+   "ticker": "NCLD",
+   "n": 17,
+   "mean_R": -165.53806156530132,
+   "sd_R": 502.7809228502637,
+   "mean_reversion": -98.35541480798408,
+   "sd_reversion": 521.1773066574431,
+   "hit_rate": 0.47058823529411764
+  },
+  "ICE": {
+   "group": "treated",
+   "ticker": "ICE",
+   "n": 14,
+   "mean_R": 37.784195830385485,
+   "sd_R": 102.46675646385042,
+   "mean_reversion": -28.87381257188191,
+   "sd_reversion": 105.54180650793714,
+   "hit_rate": 0.2857142857142857
+  },
+  "TSLA": {
+   "group": "control",
+   "ticker": "TSLA",
+   "n": 12,
+   "mean_R": 12.397624629661657,
+   "sd_R": 202.10006658297758,
+   "mean_reversion": 26.173332252384355,
+   "sd_reversion": 200.6608852006188,
+   "hit_rate": 0.5
+  },
+  "NVDA": {
+   "group": "control",
+   "ticker": "NVDA",
+   "n": 12,
+   "mean_R": -187.4167160306425,
+   "sd_R": 339.80064957187227,
+   "mean_reversion": 215.52526995396195,
+   "sd_reversion": 321.10546234870304,
+   "hit_rate": 0.75
+  },
+  "GOOGL": {
+   "group": "control",
+   "ticker": "GOOGL",
+   "n": 14,
+   "mean_R": -2.363474377467217,
+   "sd_R": 197.59908655412008,
+   "mean_reversion": 27.212483788997183,
+   "sd_reversion": 195.58612531639068,
+   "hit_rate": 0.5
+  },
+  "INTC": {
+   "group": "control",
+   "ticker": "INTC",
+   "n": 14,
+   "mean_R": -27.144811504496282,
+   "sd_R": 238.7788955267816,
+   "mean_reversion": -67.92743113116826,
+   "sd_reversion": 229.86912008932995,
+   "hit_rate": 0.35714285714285715
+  },
+  "MU": {
+   "group": "control",
+   "ticker": "MU",
+   "n": 17,
+   "mean_R": -215.11064079745236,
+   "sd_R": 426.6564093350929,
+   "mean_reversion": -121.52530473817166,
+   "sd_reversion": 464.2293522334472,
+   "hit_rate": 0.4117647058823529
+  },
+  "PLTR": {
+   "group": "control",
+   "ticker": "PLTR",
+   "n": 12,
+   "mean_R": -35.26765496504023,
+   "sd_R": 212.85274403565947,
+   "mean_reversion": 73.88597101261026,
+   "sd_reversion": 201.76161594805882,
+   "hit_rate": 0.5833333333333334
+  },
+  "ORCL": {
+   "group": "control",
+   "ticker": "ORCL",
+   "n": 10,
+   "mean_R": -20.009766350431825,
+   "sd_R": 417.53130060155536,
+   "mean_reversion": 139.03347917935247,
+   "sd_reversion": 391.53434743683187,
+   "hit_rate": 0.6
+  },
+  "MSTR": {
+   "group": "control",
+   "ticker": "MSTR",
+   "n": 12,
+   "mean_R": -198.30673881134615,
+   "sd_R": 371.9555748537782,
+   "mean_reversion": 87.40938139267622,
+   "sd_reversion": 415.83239616934657,
+   "hit_rate": 0.5
+  },
+  "MSFT": {
+   "group": "control",
+   "ticker": "MSFT",
+   "n": 16,
+   "mean_R": 8.050987624072718,
+   "sd_R": 179.35412380606647,
+   "mean_reversion": -2.4727286928414394,
+   "sd_reversion": 179.5286031298226,
+   "hit_rate": 0.625
+  },
+  "META": {
+   "group": "control",
+   "ticker": "META",
+   "n": 16,
+   "mean_R": -2.701419182996002,
+   "sd_R": 220.57629437555448,
+   "mean_reversion": 19.511502596946134,
+   "sd_reversion": 219.67158935085422,
+   "hit_rate": 0.375
+  },
+  "AMZN": {
+   "group": "control",
+   "ticker": "AMZN",
+   "n": 11,
+   "mean_R": -69.12709049521571,
+   "sd_R": 244.00959759342211,
+   "mean_reversion": 17.671390327177377,
+   "sd_reversion": 253.87711197027176,
+   "hit_rate": 0.36363636363636365
+  },
+  "AMD": {
+   "group": "control",
+   "ticker": "AMD",
+   "n": 14,
+   "mean_R": -284.04532684405564,
+   "sd_R": 454.1655491662455,
+   "mean_reversion": -291.04888858833357,
+   "sd_reversion": 449.3649013022881,
+   "hit_rate": 0.35714285714285715
+  },
+  "AAPL": {
+   "group": "control",
+   "ticker": "AAPL",
+   "n": 17,
+   "mean_R": 32.909675361297644,
+   "sd_R": 143.48000905647868,
+   "mean_reversion": 5.207139791926596,
+   "sd_reversion": 147.33784715117795,
+   "hit_rate": 0.5294117647058824
+  },
+  "COIN": {
+   "group": "control",
+   "ticker": "COIN",
+   "n": 11,
+   "mean_R": -135.88423130211763,
+   "sd_R": 298.22112261283434,
+   "mean_reversion": 87.67276290444418,
+   "sd_reversion": 317.4770070884734,
+   "hit_rate": 0.5454545454545454
+  },
+  "HOOD": {
+   "group": "control",
+   "ticker": "HOOD",
+   "n": 10,
+   "mean_R": -125.79382690206266,
+   "sd_R": 408.4770240291039,
+   "mean_reversion": 175.84979110907153,
+   "sd_reversion": 387.3973973085115,
+   "hit_rate": 0.8
+  },
+  "NFLX": {
+   "group": "control",
+   "ticker": "NFLX",
+   "n": 18,
+   "mean_R": -28.817983558471017,
+   "sd_R": 125.34945360148679,
+   "mean_reversion": 13.983926710351996,
+   "sd_reversion": 128.00296900777604,
+   "hit_rate": 0.6111111111111112
+  },
+  "CRCL": {
+   "group": "control",
+   "ticker": "CRCL",
+   "n": 14,
+   "mean_R": -100.16533599502067,
+   "sd_R": 258.93829328328746,
+   "mean_reversion": 0.47445668391770823,
+   "sd_reversion": 279.02270219628394,
+   "hit_rate": 0.5
+  },
+  "SNDK": {
+   "group": "control",
+   "ticker": "SNDK",
+   "n": 16,
+   "mean_R": -313.21906997549314,
+   "sd_R": 562.4049942129757,
+   "mean_reversion": -223.8616760031837,
+   "sd_reversion": 606.2103504972067,
+   "hit_rate": 0.3125
+  },
+  "RIVN": {
+   "group": "control",
+   "ticker": "RIVN",
+   "n": 14,
+   "mean_R": -149.10810546661114,
+   "sd_R": 272.5753341754334,
+   "mean_reversion": -2.819285221424263,
+   "sd_reversion": 313.4202105388217,
+   "hit_rate": 0.2857142857142857
+  },
+  "USAR": {
+   "group": "control",
+   "ticker": "USAR",
+   "n": 12,
+   "mean_R": -119.78916404849485,
+   "sd_R": 614.1789041707735,
+   "mean_reversion": 134.85784681561904,
+   "sd_reversion": 610.7615700032246,
+   "hit_rate": 0.5
+  },
+  "TSM": {
+   "group": "control",
+   "ticker": "TSM",
+   "n": 10,
+   "mean_R": -73.68492278877818,
+   "sd_R": 169.8532555409155,
+   "mean_reversion": 30.87893960801449,
+   "sd_reversion": 183.91143554299168,
+   "hit_rate": 0.6
+  },
+  "EWY": {
+   "group": "control",
+   "ticker": "EWY",
+   "n": 10,
+   "mean_R": -100.10361067539701,
+   "sd_R": 199.6492983358049,
+   "mean_reversion": -101.07713737971008,
+   "sd_reversion": 199.10355558730402,
+   "hit_rate": 0.4
+  },
+  "EWJ": {
+   "group": "control",
+   "ticker": "EWJ",
+   "n": 18,
+   "mean_R": -35.95199575488763,
+   "sd_R": 77.23793359275197,
+   "mean_reversion": 5.883227608430587,
+   "sd_reversion": 85.42615590863036,
+   "hit_rate": 0.5
+  },
+  "EWT": {
+   "group": "control",
+   "ticker": "EWT",
+   "n": 16,
+   "mean_R": -107.88457498062675,
+   "sd_R": 177.87221578136325,
+   "mean_reversion": -22.572461805892605,
+   "sd_reversion": 208.59065574995276,
+   "hit_rate": 0.5
+  },
+  "BABA": {
+   "group": "control",
+   "ticker": "BABA",
+   "n": 16,
+   "mean_R": -14.941593503644272,
+   "sd_R": 226.80709874735047,
+   "mean_reversion": 45.582539625776015,
+   "sd_reversion": 222.40348219635098,
+   "hit_rate": 0.4375
+  },
+  "CRWV": {
+   "group": "control",
+   "ticker": "CRWV",
+   "n": 15,
+   "mean_R": -265.5276391991469,
+   "sd_R": 546.485472732099,
+   "mean_reversion": -97.93422149913248,
+   "sd_reversion": 603.2505069722355,
+   "hit_rate": 0.4
+  },
+  "HIMS": {
+   "group": "control",
+   "ticker": "HIMS",
+   "n": 11,
+   "mean_R": -215.4292938192907,
+   "sd_R": 456.1745561178474,
+   "mean_reversion": 117.60938371423131,
+   "sd_reversion": 493.8935315398813,
+   "hit_rate": 0.7272727272727273
+  },
+  "COST": {
+   "group": "control",
+   "ticker": "COST",
+   "n": 17,
+   "mean_R": 12.959946422633562,
+   "sd_R": 88.95586993517409,
+   "mean_reversion": -17.65334874087975,
+   "sd_reversion": 88.09362209336396,
+   "hit_rate": 0.35294117647058826
+  },
+  "LLY": {
+   "group": "control",
+   "ticker": "LLY",
+   "n": 15,
+   "mean_R": 5.720646740815459,
+   "sd_R": 138.70088784922225,
+   "mean_reversion": 38.453969723082544,
+   "sd_reversion": 132.9987589193752,
+   "hit_rate": 0.6666666666666666
+  },
+  "DRAM": {
+   "group": "control",
+   "ticker": "DRAM",
+   "n": 17,
+   "mean_R": -144.02041287215928,
+   "sd_R": 314.1501787859886,
+   "mean_reversion": -121.13815676464101,
+   "sd_reversion": 324.2483234721837,
+   "hit_rate": 0.4117647058823529
+  },
+  "XLE": {
+   "group": "control",
+   "ticker": "XLE",
+   "n": 15,
+   "mean_R": -10.287032500622466,
+   "sd_R": 90.518794332157,
+   "mean_reversion": -17.665070669391618,
+   "sd_reversion": 89.2899188524889,
+   "hit_rate": 0.5333333333333333
+  },
+  "LITE": {
+   "group": "control",
+   "ticker": "LITE",
+   "n": 16,
+   "mean_R": -225.5134456074939,
+   "sd_R": 492.9258413504999,
+   "mean_reversion": -76.57642833727395,
+   "sd_reversion": 539.4142571612533,
+   "hit_rate": 0.4375
+  },
+  "GME": {
+   "group": "control",
+   "ticker": "GME",
+   "n": 17,
+   "mean_R": 12.790059516260087,
+   "sd_R": 152.54356671922278,
+   "mean_reversion": 44.77113953378057,
+   "sd_reversion": 145.99183573971854,
+   "hit_rate": 0.7058823529411765
+  },
+  "RKLB": {
+   "group": "control",
+   "ticker": "RKLB",
+   "n": 10,
+   "mean_R": -22.024703220056978,
+   "sd_R": 445.6840922201878,
+   "mean_reversion": 182.20028984116078,
+   "sd_reversion": 402.8496010865706,
+   "hit_rate": 0.6
+  },
+  "MRVL": {
+   "group": "control",
+   "ticker": "MRVL",
+   "n": 16,
+   "mean_R": -195.2239684467831,
+   "sd_R": 400.89241999720065,
+   "mean_reversion": -55.95129398140451,
+   "sd_reversion": 445.00416440709483,
+   "hit_rate": 0.375
+  },
+  "EWZ": {
+   "group": "control",
+   "ticker": "EWZ",
+   "n": 17,
+   "mean_R": -40.69155299392656,
+   "sd_R": 112.03587054914681,
+   "mean_reversion": 21.757079581833676,
+   "sd_reversion": 117.50902204151359,
+   "hit_rate": 0.5882352941176471
+  },
+  "CBRS": {
+   "group": "control",
+   "ticker": "CBRS",
+   "n": 12,
+   "mean_R": -13.277120494301522,
+   "sd_R": 458.7447858688516,
+   "mean_reversion": -61.884912430862904,
+   "sd_reversion": 454.38000102887236,
+   "hit_rate": 0.3333333333333333
+  },
+  "PURRDAT": {
+   "group": "control",
+   "ticker": "PURR",
+   "n": 14,
+   "mean_R": -80.28778453897816,
+   "sd_R": 253.34456288115123,
+   "mean_reversion": -32.93894672218504,
+   "sd_reversion": 264.4938905690941,
+   "hit_rate": 0.42857142857142855
+  },
+  "ARM": {
+   "group": "control",
+   "ticker": "ARM",
+   "n": 16,
+   "mean_R": -146.45670317974063,
+   "sd_R": 363.8656183024329,
+   "mean_reversion": -109.87759476562938,
+   "sd_reversion": 377.358936463765,
+   "hit_rate": 0.3125
+  },
+  "ASML": {
+   "group": "control",
+   "ticker": "ASML",
+   "n": 9,
+   "mean_R": -69.04512684436449,
+   "sd_R": 233.20850995329374,
+   "mean_reversion": -95.01401816541338,
+   "sd_reversion": 222.69535411471762,
+   "hit_rate": 0.4444444444444444
+  },
+  "IBM": {
+   "group": "control",
+   "ticker": "IBM",
+   "n": 17,
+   "mean_R": 17.966576880888685,
+   "sd_R": 156.26626715607694,
+   "mean_reversion": -48.31902747345613,
+   "sd_reversion": 149.26978951392996,
+   "hit_rate": 0.47058823529411764
+  },
+  "DELL": {
+   "group": "control",
+   "ticker": "DELL",
+   "n": 16,
+   "mean_R": -101.24162118844845,
+   "sd_R": 411.4418955376364,
+   "mean_reversion": -70.84679708137108,
+   "sd_reversion": 418.1671162203672,
+   "hit_rate": 0.5
+  },
+  "AVGO": {
+   "group": "control",
+   "ticker": "AVGO",
+   "n": 13,
+   "mean_R": -77.96694901220891,
+   "sd_R": 287.5674419907084,
+   "mean_reversion": 13.787227988355966,
+   "sd_reversion": 298.453549092604,
+   "hit_rate": 0.5384615384615384
+  },
+  "QNT": {
+   "group": "control",
+   "ticker": "QNT",
+   "n": 8,
+   "mean_R": 12.368606546575421,
+   "sd_R": 369.74000515742114,
+   "mean_reversion": -180.151913387295,
+   "sd_reversion": 315.8977827767966,
+   "hit_rate": 0.125
+  },
+  "NOW": {
+   "group": "control",
+   "ticker": "NOW",
+   "n": 14,
+   "mean_R": -64.87397840015599,
+   "sd_R": 224.04328215601828,
+   "mean_reversion": 57.3485350198262,
+   "sd_reversion": 226.2430619580066,
+   "hit_rate": 0.6428571428571429
+  },
+  "WDC": {
+   "group": "control",
+   "ticker": "WDC",
+   "n": 17,
+   "mean_R": -189.29612210312217,
+   "sd_R": 460.5258963237518,
+   "mean_reversion": -82.8116312748532,
+   "sd_reversion": 492.8187397276282,
+   "hit_rate": 0.4117647058823529
+  },
+  "NBIS": {
+   "group": "control",
+   "ticker": "NBIS",
+   "n": 18,
+   "mean_R": -243.83068968306284,
+   "sd_R": 548.3257039006139,
+   "mean_reversion": -195.05494919384495,
+   "sd_reversion": 568.6187503354199,
+   "hit_rate": 0.5
+  },
+  "SPCX": {
+   "group": "control",
+   "ticker": "SPCX",
+   "n": 13,
+   "mean_R": 56.53939136949982,
+   "sd_R": 254.82548005975627,
+   "mean_reversion": 73.89450585244633,
+   "sd_reversion": 249.96737547270612,
+   "hit_rate": 0.6153846153846154
+  },
+  "BE": {
+   "group": "control",
+   "ticker": "BE",
+   "n": 18,
+   "mean_R": -219.9465238543058,
+   "sd_R": 603.5724865068867,
+   "mean_reversion": -97.19742255914983,
+   "sd_reversion": 636.8036039110589,
+   "hit_rate": 0.5555555555555556
+  },
+  "SMH": {
+   "group": "control",
+   "ticker": "SMH",
+   "n": 9,
+   "mean_R": -201.0886511600986,
+   "sd_R": 240.83793679624114,
+   "mean_reversion": -65.76999677333626,
+   "sd_reversion": 314.0505279311297,
+   "hit_rate": 0.5555555555555556
+  },
+  "NOK": {
+   "group": "control",
+   "ticker": "NOK",
+   "n": 9,
+   "mean_R": -81.10537052171664,
+   "sd_R": 253.02693531276887,
+   "mean_reversion": -106.98485240278893,
+   "sd_reversion": 241.96382537079344,
+   "hit_rate": 0.4444444444444444
+  },
+  "QCOM": {
+   "group": "control",
+   "ticker": "QCOM",
+   "n": 7,
+   "mean_R": 13.987810932232408,
+   "sd_R": 317.99063854227927,
+   "mean_reversion": 26.540818936274086,
+   "sd_reversion": 317.0559844615336,
+   "hit_rate": 0.7142857142857143
+  },
+  "STRC": {
+   "group": "control",
+   "ticker": "STRC",
+   "n": 13,
+   "mean_R": -29.176042398051358,
+   "sd_R": 73.33203951159473,
+   "mean_reversion": -11.484621907131437,
+   "sd_reversion": 78.46577813118157,
+   "hit_rate": 0.5384615384615384
+  },
+  "AMAT": {
+   "group": "control",
+   "ticker": "AMAT",
+   "n": 15,
+   "mean_R": -189.38468690326766,
+   "sd_R": 286.4388706518279,
+   "mean_reversion": -37.750166867547996,
+   "sd_reversion": 344.88957246258434,
+   "hit_rate": 0.4666666666666667
+  },
+  "SKHY": {
+   "group": "control",
+   "ticker": "SKHY",
+   "n": 17,
+   "mean_R": -148.12037318981922,
+   "sd_R": 294.14574315230993,
+   "mean_reversion": -17.811470594566824,
+   "sd_reversion": 330.90106446352934,
+   "hit_rate": 0.5294117647058824
+  },
+  "KORU": {
+   "group": "control",
+   "ticker": "KORU",
+   "n": 17,
+   "mean_R": -277.65705085042026,
+   "sd_R": 566.2371358726797,
+   "mean_reversion": -207.43755191000324,
+   "sd_reversion": 597.3412238682064,
+   "hit_rate": 0.47058823529411764
+  },
+  "GEV": {
+   "group": "control",
+   "ticker": "GEV",
+   "n": 10,
+   "mean_R": -237.56859349460896,
+   "sd_R": 237.70693394712188,
+   "mean_reversion": -51.33237433565084,
+   "sd_reversion": 341.0082302069011,
+   "hit_rate": 0.5
+  },
+  "LYTE": {
+   "group": "control",
+   "ticker": "LYTE",
+   "n": 18,
+   "mean_R": -197.34912311159187,
+   "sd_R": 357.57146776305177,
+   "mean_reversion": -50.44715630406838,
+   "sd_reversion": 407.9220457634495,
+   "hit_rate": 0.6111111111111112
+  },
+  "SOXL": {
+   "group": "control",
+   "ticker": "SOXL",
+   "n": 18,
+   "mean_R": -523.0651525696934,
+   "sd_R": 946.4898746476553,
+   "mean_reversion": -281.5283505713846,
+   "sd_reversion": 1049.5778803491794,
+   "hit_rate": 0.4444444444444444
+  },
+  "IREN": {
+   "group": "control",
+   "ticker": "IREN",
+   "n": 15,
+   "mean_R": -248.1801095096727,
+   "sd_R": 493.8666713554965,
+   "mean_reversion": -117.57868811160851,
+   "sd_reversion": 543.2172237126695,
+   "hit_rate": 0.4
+  },
+  "AAOI": {
+   "group": "control",
+   "ticker": "AAOI",
+   "n": 14,
+   "mean_R": -174.64680210024397,
+   "sd_R": 498.9830599030947,
+   "mean_reversion": -96.72930343185853,
+   "sd_reversion": 521.3018087658663,
+   "hit_rate": 0.35714285714285715
+  },
+  "RDDT": {
+   "group": "control",
+   "ticker": "RDDT",
+   "n": 11,
+   "mean_R": 37.38325252411112,
+   "sd_R": 417.86649090150115,
+   "mean_reversion": 31.562034644873314,
+   "sd_reversion": 418.3944123796677,
+   "hit_rate": 0.6363636363636364
+  },
+  "NET": {
+   "group": "control",
+   "ticker": "NET",
+   "n": 10,
+   "mean_R": -139.30353466585058,
+   "sd_R": 321.8094925842572,
+   "mean_reversion": 1.80268773627092,
+   "sd_reversion": 353.72217543171223,
+   "hit_rate": 0.3
+  },
+  "CRWD": {
+   "group": "control",
+   "ticker": "CRWD",
+   "n": 10,
+   "mean_R": -75.23197057447074,
+   "sd_R": 282.0679853339786,
+   "mean_reversion": 174.56575063163265,
+   "sd_reversion": 228.0174496691603,
+   "hit_rate": 0.7
+  },
+  "MAGS": {
+   "group": "control",
+   "ticker": "MAGS",
+   "n": 15,
+   "mean_R": -15.795899906353002,
+   "sd_R": 178.08824382117797,
+   "mean_reversion": 10.468189867162227,
+   "sd_reversion": 178.5086688658699,
+   "hit_rate": 0.4
+  },
+  "MRNA": {
+   "group": "control",
+   "ticker": "MRNA",
+   "n": 17,
+   "mean_R": 11.592892559548606,
+   "sd_R": 361.8267759409218,
+   "mean_reversion": 30.985525853030126,
+   "sd_reversion": 360.61239774154285,
+   "hit_rate": 0.47058823529411764
+  },
+  "XBI": {
+   "group": "control",
+   "ticker": "XBI",
+   "n": 16,
+   "mean_R": -4.061264235885664,
+   "sd_R": 179.95851871046278,
+   "mean_reversion": 58.84417253673327,
+   "sd_reversion": 169.43784356070583,
+   "hit_rate": 0.625
+  },
+  "BMNR": {
+   "group": "control",
+   "ticker": "BMNR",
+   "n": 11,
+   "mean_R": -66.33049945801514,
+   "sd_R": 528.9791579703538,
+   "mean_reversion": 140.7017767934255,
+   "sd_reversion": 512.7201666105005,
+   "hit_rate": 0.5454545454545454
+  },
+  "KSTR": {
+   "group": "control",
+   "ticker": "KSTR",
+   "n": 10,
+   "mean_R": -72.16354683588206,
+   "sd_R": 121.89472912202825,
+   "mean_reversion": -5.112710425384295,
+   "sd_reversion": 143.58091088302828,
+   "hit_rate": 0.2
+  },
+  "SNXX": {
+   "group": "control",
+   "ticker": "SNXX",
+   "n": 18,
+   "mean_R": -633.674184652511,
+   "sd_R": 1149.5288575430482,
+   "mean_reversion": -461.7747213870428,
+   "sd_reversion": 1233.2074279318,
+   "hit_rate": 0.2777777777777778
+  },
+  "CVX": {
+   "group": "control",
+   "ticker": "CVX",
+   "n": 15,
+   "mean_R": -13.206415766362051,
+   "sd_R": 138.30478888820974,
+   "mean_reversion": -17.727582527355946,
+   "sd_reversion": 137.7619941209991,
+   "hit_rate": 0.4666666666666667
+  },
+  "TLT": {
+   "group": "control",
+   "ticker": "TLT",
+   "n": 17,
+   "mean_R": 3.0407515302429733,
+   "sd_R": 37.076063586754515,
+   "mean_reversion": -3.190906000801684,
+   "sd_reversion": 37.062653681292936,
+   "hit_rate": 0.47058823529411764
+  },
+  "UMC": {
+   "group": "control",
+   "ticker": "UMC",
+   "n": 12,
+   "mean_R": 5.37522050751836,
+   "sd_R": 229.21775508157342,
+   "mean_reversion": 63.18095937305387,
+   "sd_reversion": 219.58499785431144,
+   "hit_rate": 0.6666666666666666
+  },
+  "LRCX": {
+   "group": "control",
+   "ticker": "LRCX",
+   "n": 14,
+   "mean_R": -214.76893196638102,
+   "sd_R": 335.6178497816022,
+   "mean_reversion": -20.109485165348882,
+   "sd_reversion": 402.3402380130762,
+   "hit_rate": 0.5714285714285714
+  },
+  "GLW": {
+   "group": "control",
+   "ticker": "GLW",
+   "n": 14,
+   "mean_R": -151.19696589142285,
+   "sd_R": 308.28892695925936,
+   "mean_reversion": 89.72711728470337,
+   "sd_reversion": 333.152858098972,
+   "hit_rate": 0.5714285714285714
+  },
+  "TWST": {
+   "group": "control",
+   "ticker": "TWST",
+   "n": 12,
+   "mean_R": -147.9836044988669,
+   "sd_R": 572.9397018717049,
+   "mean_reversion": -146.7409289971291,
+   "sd_reversion": 573.2882731369381,
+   "hit_rate": 0.3333333333333333
+  }
+ },
+ "halves": {
+  "first": {
+   "n_nights": 9,
+   "n_nights_with_both_groups": 9,
+   "treated_mean_reversion": -31.413872132404553,
+   "control_mean_reversion": -21.986873645871302,
+   "mean_differential": -9.255439071324234,
+   "treated_mean_R": -88.44539326768059,
+   "control_mean_R": -95.08998721308981,
+   "treated_hit_rate": 0.5185185185185185,
+   "control_hit_rate": 0.5213178294573644
+  },
+  "second": {
+   "n_nights": 9,
+   "n_nights_with_both_groups": 9,
+   "treated_mean_reversion": 1.4514027953702004,
+   "control_mean_reversion": -37.17255842790893,
+   "mean_differential": 41.72250337883953,
+   "treated_mean_R": -96.53874184004114,
+   "control_mean_R": -133.34512082847615,
+   "treated_hit_rate": 0.4880952380952381,
+   "control_hit_rate": 0.4584103512014787
+  }
+ },
+ "exclusions": {
+  "seen_dates": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04"
+  ],
+  "early_close": [
+   "2026-11-27"
+  ],
+  "calendar_skips": {
+   "p_mon_thu_in_window": 20,
+   "skipped_p_holiday": 1,
+   "skipped_p_early_close": 0,
+   "skipped_d_not_tue_fri": 1,
+   "skipped_d_outside_window_or_seen": 0,
+   "nights_eligible": 18
+  },
+  "earnings_name_nights": [
+   {
+    "night": "2026-10-26",
+    "coin": "HOOD",
+    "group": "control",
+    "ticker": "HOOD",
+    "matched": "D",
+    "filing_date": "2026-10-27"
+   },
+   {
+    "night": "2026-10-26",
+    "coin": "GLW",
+    "group": "control",
+    "ticker": "GLW",
+    "matched": "D",
+    "filing_date": "2026-10-27"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "EBAY",
+    "group": "treated",
+    "ticker": "EBAY",
+    "matched": "D",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "GOOGL",
+    "group": "control",
+    "ticker": "GOOGL",
+    "matched": "D",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "MSFT",
+    "group": "control",
+    "ticker": "MSFT",
+    "matched": "D",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "HOOD",
+    "group": "control",
+    "ticker": "HOOD",
+    "matched": "P",
+    "filing_date": "2026-10-27"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "NOW",
+    "group": "control",
+    "ticker": "NOW",
+    "matched": "D",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "GEV",
+    "group": "control",
+    "ticker": "GEV",
+    "matched": "D",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-27",
+    "coin": "GLW",
+    "group": "control",
+    "ticker": "GLW",
+    "matched": "P",
+    "filing_date": "2026-10-27"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "EBAY",
+    "group": "treated",
+    "ticker": "EBAY",
+    "matched": "P",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "GOOGL",
+    "group": "control",
+    "ticker": "GOOGL",
+    "matched": "P",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "INTC",
+    "group": "control",
+    "ticker": "INTC",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "MSTR",
+    "group": "control",
+    "ticker": "MSTR",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "MSFT",
+    "group": "control",
+    "ticker": "MSFT",
+    "matched": "P",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "AMZN",
+    "group": "control",
+    "ticker": "AMZN",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "COIN",
+    "group": "control",
+    "ticker": "COIN",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "SNDK",
+    "group": "control",
+    "ticker": "SNDK",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "RIVN",
+    "group": "control",
+    "ticker": "RIVN",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "LLY",
+    "group": "control",
+    "ticker": "LLY",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "NOW",
+    "group": "control",
+    "ticker": "NOW",
+    "matched": "P",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "STRC",
+    "group": "control",
+    "ticker": "STRC",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "GEV",
+    "group": "control",
+    "ticker": "GEV",
+    "matched": "P",
+    "filing_date": "2026-10-28"
+   },
+   {
+    "night": "2026-10-28",
+    "coin": "RDDT",
+    "group": "control",
+    "ticker": "RDDT",
+    "matched": "D",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "INTC",
+    "group": "control",
+    "ticker": "INTC",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "MSTR",
+    "group": "control",
+    "ticker": "MSTR",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "AMZN",
+    "group": "control",
+    "ticker": "AMZN",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "COIN",
+    "group": "control",
+    "ticker": "COIN",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "SNDK",
+    "group": "control",
+    "ticker": "SNDK",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "RIVN",
+    "group": "control",
+    "ticker": "RIVN",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "LLY",
+    "group": "control",
+    "ticker": "LLY",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "STRC",
+    "group": "control",
+    "ticker": "STRC",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "RDDT",
+    "group": "control",
+    "ticker": "RDDT",
+    "matched": "P",
+    "filing_date": "2026-10-29"
+   },
+   {
+    "night": "2026-10-29",
+    "coin": "CVX",
+    "group": "control",
+    "ticker": "CVX",
+    "matched": "D",
+    "filing_date": "2026-10-30"
+   },
+   {
+    "night": "2026-11-02",
+    "coin": "PLTR",
+    "group": "control",
+    "ticker": "PLTR",
+    "matched": "P",
+    "filing_date": "2026-11-02"
+   },
+   {
+    "night": "2026-11-02",
+    "coin": "AMD",
+    "group": "control",
+    "ticker": "AMD",
+    "matched": "D",
+    "filing_date": "2026-11-03"
+   },
+   {
+    "night": "2026-11-02",
+    "coin": "AAPL",
+    "group": "control",
+    "ticker": "AAPL",
+    "matched": "P",
+    "filing_date": "2026-11-02"
+   },
+   {
+    "night": "2026-11-02",
+    "coin": "LITE",
+    "group": "control",
+    "ticker": "LITE",
+    "matched": "P",
+    "filing_date": "2026-11-02"
+   },
+   {
+    "night": "2026-11-02",
+    "coin": "MRVL",
+    "group": "control",
+    "ticker": "MRVL",
+    "matched": "P",
+    "filing_date": "2026-11-02"
+   },
+   {
+    "night": "2026-11-03",
+    "coin": "AMD",
+    "group": "control",
+    "ticker": "AMD",
+    "matched": "P",
+    "filing_date": "2026-11-03"
+   },
+   {
+    "night": "2026-11-03",
+    "coin": "CRCL",
+    "group": "control",
+    "ticker": "CRCL",
+    "matched": "D",
+    "filing_date": "2026-11-04"
+   },
+   {
+    "night": "2026-11-03",
+    "coin": "QCOM",
+    "group": "control",
+    "ticker": "QCOM",
+    "matched": "D",
+    "filing_date": "2026-11-04"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "CRCL",
+    "group": "control",
+    "ticker": "CRCL",
+    "matched": "P",
+    "filing_date": "2026-11-04"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "PURRDAT",
+    "group": "control",
+    "ticker": "PURR",
+    "matched": "D",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "QNT",
+    "group": "control",
+    "ticker": "QNT",
+    "matched": "D",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "QCOM",
+    "group": "control",
+    "ticker": "QCOM",
+    "matched": "P",
+    "filing_date": "2026-11-04"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "IREN",
+    "group": "control",
+    "ticker": "IREN",
+    "matched": "D",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "AAOI",
+    "group": "control",
+    "ticker": "AAOI",
+    "matched": "D",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-04",
+    "coin": "NET",
+    "group": "control",
+    "ticker": "NET",
+    "matched": "D",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "DKNG",
+    "group": "treated",
+    "ticker": "DKNG",
+    "matched": "D",
+    "filing_date": "2026-11-06"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "PURRDAT",
+    "group": "control",
+    "ticker": "PURR",
+    "matched": "P",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "QNT",
+    "group": "control",
+    "ticker": "QNT",
+    "matched": "P",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "IREN",
+    "group": "control",
+    "ticker": "IREN",
+    "matched": "P",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "AAOI",
+    "group": "control",
+    "ticker": "AAOI",
+    "matched": "P",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "NET",
+    "group": "control",
+    "ticker": "NET",
+    "matched": "P",
+    "filing_date": "2026-11-05"
+   },
+   {
+    "night": "2026-11-05",
+    "coin": "MRNA",
+    "group": "control",
+    "ticker": "MRNA",
+    "matched": "D",
+    "filing_date": "2026-11-06"
+   },
+   {
+    "night": "2026-11-09",
+    "coin": "USAR",
+    "group": "control",
+    "ticker": "USAR",
+    "matched": "P",
+    "filing_date": "2026-11-09"
+   },
+   {
+    "night": "2026-11-09",
+    "coin": "CRWV",
+    "group": "control",
+    "ticker": "CRWV",
+    "matched": "D",
+    "filing_date": "2026-11-10"
+   },
+   {
+    "night": "2026-11-09",
+    "coin": "HIMS",
+    "group": "control",
+    "ticker": "HIMS",
+    "matched": "P",
+    "filing_date": "2026-11-09"
+   },
+   {
+    "night": "2026-11-09",
+    "coin": "RKLB",
+    "group": "control",
+    "ticker": "RKLB",
+    "matched": "P",
+    "filing_date": "2026-11-09"
+   },
+   {
+    "night": "2026-11-10",
+    "coin": "CRWV",
+    "group": "control",
+    "ticker": "CRWV",
+    "matched": "P",
+    "filing_date": "2026-11-10"
+   }
+  ],
+  "missing_price_by_coin": {
+   "MAGS": 2,
+   "UMC": 3,
+   "TWST": 1,
+   "ICE": 3
+  },
+  "nights_dropped_lt10_priced_controls": 0
+ },
+ "data_hashes": {
+  "data/rth_night/manifest.json": "b00ce7d2e72ca64c28304a199e538430805e94c6a2721c93efc9623e55dbba7a",
+  "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+  "experiments/earnperp_v1/events.csv": "4b235017a007d9f263b2e7402e49b8463c0c7f0b02ba76610b72bbcd79b8fbcd",
+  "data/rth_night/candles/TSLA.csv": "574490027df73bb0b980b288fdaebc1ab7a6924b2e210df7286da7f0417ef6f1",
+  "data/rth_night/funding/TSLA.csv": "b27de38f35da7bf7eca998abbb80b529646b2447328059c8483b504c46ee46c1",
+  "data/rth_night/candles/NVDA.csv": "04d674cba0610c61074d266a4ecb3a923493a84654e27cef013b13bfca2e5fc9",
+  "data/rth_night/funding/NVDA.csv": "5e43a8eed3feb7cbd9a832546ef61568b00914cc3e68b530c6a7d059c4e118e3",
+  "data/rth_night/candles/GOOGL.csv": "d725fabafba40d5391f819dc22a86ff26f68cd923f6de69550eba04d00741c22",
+  "data/rth_night/funding/GOOGL.csv": "6088a288e11518e763787f76f2da2153e33b082cc518338c352e3ce7d84c78d2",
+  "data/rth_night/candles/INTC.csv": "d049980f4a29609845fff495b5ab8d09b216650ab3d3047170211fe6b6663bd0",
+  "data/rth_night/funding/INTC.csv": "4217c24ddd5570728312932bd035d241f27763b38ae5ece56a38b558cf358300",
+  "data/rth_night/candles/MU.csv": "7eea51f9a3f01d5126d24ecf942147dec8af78707a824d23fb776bf4e572a502",
+  "data/rth_night/funding/MU.csv": "f9a4080c67d8278e07ea4986950ef35d704c1dd0af123dc9b5a8092ad9e176c3",
+  "data/rth_night/candles/PLTR.csv": "e8ca8b3aa3e379bf2e883c91533eee89c52ad5639d44ccfb05aa37a2631762f1",
+  "data/rth_night/funding/PLTR.csv": "d45dbffa5039015214ff87161ec4f53a13cb6319c4a4d8767e1cd091abbe30f6",
+  "data/rth_night/candles/ORCL.csv": "6d18b62cabc403b807ab614da40233b1248e9a22f71d16c453cdc1ff0b067878",
+  "data/rth_night/funding/ORCL.csv": "878755c2190af4353447881c3779e454b6ecd1d98dad97c2af57f5a8173c3e7d",
+  "data/rth_night/candles/MSTR.csv": "2fb71373aaf0370e8619a580478e436950dc2243958e6202c2e6ae36b2086e95",
+  "data/rth_night/funding/MSTR.csv": "daeaf6c52d90131af272d924d62cc3c9b32b7ad2d9088081d6c097c22dbdb7eb",
+  "data/rth_night/candles/MSFT.csv": "54bd26f912953ed29bdda70e2ac69d491b8ee6577da6fe45729766e9e579bdeb",
+  "data/rth_night/funding/MSFT.csv": "6ff2b7f4515f894ab0fdab6c87c1ac20c708ae600bec03e686f4d058fb633e6e",
+  "data/rth_night/candles/META.csv": "a0024ec8e358584bbad4d82bc5e23268404b1156b00db6b35a6128bf4542f6bf",
+  "data/rth_night/funding/META.csv": "31e93a64e5ad52d1a3cb9490cbc271fcec957636641e2b4374e7575a89b9b2e7",
+  "data/rth_night/candles/AMZN.csv": "b96467fec914297345f6e73009a26fd55d6609ae2c0feab576c1b530c4ae54ab",
+  "data/rth_night/funding/AMZN.csv": "7e47bab99464a35246964a3e4a71a99aab2063e170befe04af6f1aacc98c2f1b",
+  "data/rth_night/candles/AMD.csv": "731bada9d461303a8afb954c58090d79c9fdbe93ce8364136b867bed3c06c726",
+  "data/rth_night/funding/AMD.csv": "9e18fe823e8378603bef6196823f767a1adf45b5bf8ef0e87579cbfc9a3a1e71",
+  "data/rth_night/candles/AAPL.csv": "13f7cd87276ff36fb182edafb71ea5c766d61c19cab0f6bc0290cd708ef5be75",
+  "data/rth_night/funding/AAPL.csv": "9c65520a5ed231b773fac7d8db7d289a975ca315bae5f677a1a2ac941742f37b",
+  "data/rth_night/candles/COIN.csv": "75d1bcabe8b3bfcebbe11a3ba7c79e6985ef4f475fe0ecbc59300ab40827cfc5",
+  "data/rth_night/funding/COIN.csv": "a0b0bce3ddfd955eb25f54646bffb172991edc81b2b1af6c77f828ecf9c44fa4",
+  "data/rth_night/candles/HOOD.csv": "393a0784e26deead8aa81c8b53ab0f4b67d97051063d08611c7fa23cedbf7350",
+  "data/rth_night/funding/HOOD.csv": "2b1ae4c6fc00c65ed51d3b4a16e507bbe6ad5fc41520170c5b59e2dc96708025",
+  "data/rth_night/candles/NFLX.csv": "7e5419ec190e3a3143d8ea8f5786f394c79088b5dec8756842deb5fe7b35bceb",
+  "data/rth_night/funding/NFLX.csv": "d5779a993a94d0bc774d3de31ca91b1c23dd133fe1ac7b683f469f03e7cdf312",
+  "data/rth_night/candles/CRCL.csv": "212a8b52a7caf50e39eacee698a08a1877cfe7f7479ea149f00738c1976e5eb0",
+  "data/rth_night/funding/CRCL.csv": "41c28e09919de212fa452edb667602552da6f289ca8b05da4ea7e085a71a1b43",
+  "data/rth_night/candles/SNDK.csv": "3795eac413f4bd16e55c12ce1a13c1b0af96855649adc34c00dc1640faff374f",
+  "data/rth_night/funding/SNDK.csv": "45cbe42357126117bce87c96d7f517f197aaf8f997363d274f315cbc0cf31a7e",
+  "data/rth_night/candles/RIVN.csv": "a23e3fbe54a3fce5bb654a2dd9975fc0fc19aa9d8480d2083e24aa3b0870b05f",
+  "data/rth_night/funding/RIVN.csv": "314ed8e36b07959528d82a4981fb20841d39d6fc3803b7f13376819737427608",
+  "data/rth_night/candles/USAR.csv": "8d9729340b57af6ec64a8197237dd294f88bd393c9fa962812180ebffd64c903",
+  "data/rth_night/funding/USAR.csv": "eb20dd34fc1330f66de3240898d23e1e66c30f77544f0f02a8ddf3d7e0740a1c",
+  "data/rth_night/candles/TSM.csv": "99f05287d91bdbd43fbe28fbf8cf4ad68d3ea22bc44b292d51ab4b1fd9c4a944",
+  "data/rth_night/funding/TSM.csv": "47489c7d9592375001d6cba3957466c6225b3ef6ff19f3549e138d049ffdbc2b",
+  "data/rth_night/candles/EWY.csv": "2204e24a11a361b81fe2b711017f887b608c869c7e36287c5a316ee17b3f04b8",
+  "data/rth_night/funding/EWY.csv": "cd63b1bb56ee648bf0a1fc2f7666c5d60d220aaa045f89a91f8f7bbe34ebed42",
+  "data/rth_night/candles/EWJ.csv": "9a890f42f6ceef55075009c3335ddefb11189a5f73e542e27ae0d170e0d8e723",
+  "data/rth_night/funding/EWJ.csv": "198dc55503bd3240dae3ed75462a882a62b54ce40d900b4bf488502dc1aa8c9e",
+  "data/rth_night/candles/EWT.csv": "7923b17eebd8895e68726dc8f290d9e315e219633efcf511a509d7f54446c240",
+  "data/rth_night/funding/EWT.csv": "d810ca76400dfa95d9207853a258451750eda3df7a8eaa8dbf516ea0ebed57b5",
+  "data/rth_night/candles/BABA.csv": "b020692bf2ca81df3a5a777f0683f206ab60004216279db5e8de6b8c1d7088bc",
+  "data/rth_night/funding/BABA.csv": "f966cf89c5864b0cc2c946487630e534aecea21f600c11b3c3b981e482e123eb",
+  "data/rth_night/candles/CRWV.csv": "0ad83fb81eb71d09197566f71fd1607b50aede55c3d1f360a7a93467dbfded0f",
+  "data/rth_night/funding/CRWV.csv": "5eff3733acce7eb31f1388cdd4669bde7fa351c7b33e7002c96475b62db67586",
+  "data/rth_night/candles/HIMS.csv": "9b82c443923e609fb20a4cfa14a0d2147ba28f4500ff1e4a0f90c8241104de0d",
+  "data/rth_night/funding/HIMS.csv": "990e0b3ad396c77bd937461986a397237ec8e445b2f4574403ca1070d56ce0e0",
+  "data/rth_night/candles/COST.csv": "10e9c5f37a5e788dff2881bea7b6c75131742cafd63fc86c5b5a7aa724211eec",
+  "data/rth_night/funding/COST.csv": "2cde8f1d6363f1717320bd23261c552465617b933c9adf485a6cf3a5a7ec893d",
+  "data/rth_night/candles/LLY.csv": "3a4e9272a70fb4c2f84ca0bbbc3161ab0b3819f4d820d85b24208e49752758b4",
+  "data/rth_night/funding/LLY.csv": "772f165677b1df05631901cd1455c943e611e14246f66424eb65b3ed6c1386f9",
+  "data/rth_night/candles/DRAM.csv": "a82eafb637511544d87c9f4204abc8d2a7b1c72e639a29e7b62d43b0d2abd60d",
+  "data/rth_night/funding/DRAM.csv": "b59b03fef79b01346392bcda05a2a6733ee72b1e9ad1a152d708c3696746f1d8",
+  "data/rth_night/candles/XLE.csv": "e40fd7d35a9b7660c41cfcdb47d197d69767559cf0a55b00cd11ade725c8b3e0",
+  "data/rth_night/funding/XLE.csv": "f94c470c464d80eb0033f2024002dbaad5a289e5ff1d401d95cde40824bc0544",
+  "data/rth_night/candles/LITE.csv": "b13a2df33eb40c033c9a83ddda8cdcc1406fb8421a83c3464e85dc0ed4b807e6",
+  "data/rth_night/funding/LITE.csv": "d1312a48bc5a3d18f206cb1e119f294c72eb13b4b9969c1536959ebebc967856",
+  "data/rth_night/candles/GME.csv": "40f3f7aebfe5d5be194b583834f68babc31920b2fa4fe64fe4da096f87eebad5",
+  "data/rth_night/funding/GME.csv": "aec0c94fb5c57b0ddcc663fa515fd7a22228e8f8c69afc4b56b24279c3d62212",
+  "data/rth_night/candles/RKLB.csv": "a314282d5132d24f2459404bec7a147dea88fa54af00b7037c58dd28041fea06",
+  "data/rth_night/funding/RKLB.csv": "43ab08f38672481406a0a38d35797243d31b6fb8d86e19d549b86847d801b720",
+  "data/rth_night/candles/MRVL.csv": "d6b1ec33c21be85de0b5a1371951af1a9be2dbe68ddc4cd2e8d817f2fb38858e",
+  "data/rth_night/funding/MRVL.csv": "c80f11daf0209955747cfff805374a8f0b4fe6fb70edab86430c5a941a4fd15d",
+  "data/rth_night/candles/EWZ.csv": "0e6cfcaf71c39513725368a5a81fd8fa5932117f4c8aedbf72da2fe48598c841",
+  "data/rth_night/funding/EWZ.csv": "eea667b9586590451df55e2a0e3266d53de4ceca08197bd97dfe8c423a938e03",
+  "data/rth_night/candles/CBRS.csv": "e038a1b1527c6ce37e7b09ad80799c5c78846857c6771c8143737a3a6cd0a3f9",
+  "data/rth_night/funding/CBRS.csv": "4aa4ae2ef821ebf6ac091ecaa635d0487e011641ae402272bee118e75cfe57e7",
+  "data/rth_night/candles/PURRDAT.csv": "459a5c12611a630922124ec2ed746a7d6bb4b89cb2d3faae018e1cd588f59158",
+  "data/rth_night/funding/PURRDAT.csv": "9c3165cd8708a4e02699b919c0d827ae5e3ab80ddeec4ed4158af4615b54946a",
+  "data/rth_night/candles/ARM.csv": "0f7267cabe5bb8786836f17b7699ad53b3c542554decf0d500ed64b6a7ee813b",
+  "data/rth_night/funding/ARM.csv": "47423699eea7f1079b58e362be41726e6d7762b3b1bd48446f817464cd86d901",
+  "data/rth_night/candles/ASML.csv": "87d41f964a873027cb967780ea28a1ff4d078cd3989d5b07ea443a85aef2fa6d",
+  "data/rth_night/funding/ASML.csv": "d621243e0697eaece6c64dc9b8f034595f3f92e2c68eb41b6774d928ce442db7",
+  "data/rth_night/candles/IBM.csv": "7e9387f5fe56446ebb3714d18ea2bfbc6ec9f935729194d6edddec90b30dfe54",
+  "data/rth_night/funding/IBM.csv": "56167b8b8fcd3beef154bc21ca3e192f6522ca60cf46f31d5d3188fd8614471f",
+  "data/rth_night/candles/DELL.csv": "8319c47506bdbcd5de02914df39a35bbe01d665736eb8180f469cc42972e3a7c",
+  "data/rth_night/funding/DELL.csv": "02788351165ef47fe404bac98a367a4b976bc6aa4262c81b8c9b78e1ae2674ab",
+  "data/rth_night/candles/AVGO.csv": "bda4516c6bfdc3afe6b9ad248a1c3974bf696e92e1fbeb617c4ee16cb70c119d",
+  "data/rth_night/funding/AVGO.csv": "503a613be52d5063b6ff206d62c16e860f1040162c9a9d2975df721565724da7",
+  "data/rth_night/candles/QNT.csv": "4c5c30597c02d3f5a2a06a3975b6eba97fb6891daa73ddac7e36f4907a10dc86",
+  "data/rth_night/funding/QNT.csv": "3313fa430ebec0a47b03fb4924a65f38c9ec455ea01b5977ce40f71d868d6195",
+  "data/rth_night/candles/NOW.csv": "7e69344fb660f6bbcb3d8f1ea13366f0cf3b459d1273e4daa63bb2982c38d6cf",
+  "data/rth_night/funding/NOW.csv": "290ad76db0da2c5ead5f29c6ed49c309fe19645b2462dbebbe48442944a1cf9a",
+  "data/rth_night/candles/WDC.csv": "4afed8fa021a94a901d385d82ae1ab52332cc3f902326efe19b88b35ac800049",
+  "data/rth_night/funding/WDC.csv": "edcc564fc62cd420974ad332a9d5099720e025fbb057316274941d224ffe9f50",
+  "data/rth_night/candles/NBIS.csv": "5994311502dcf037335ebf2ecc73b0eb12d34a65b92ca995e8de15c09ed2525a",
+  "data/rth_night/funding/NBIS.csv": "1197da21bf07e6e9583542685f7519eaa355c5faedea8fb92e078e2da0f2f991",
+  "data/rth_night/candles/SPCX.csv": "69adc8639f42e753a8b8271013173d502af8686086ee3e89502d7f46012eec7a",
+  "data/rth_night/funding/SPCX.csv": "4af35b41e92cfa1e8ab095c78a57b0e144f4bc77187d9d48b2e14195c13a8da5",
+  "data/rth_night/candles/BE.csv": "f4b91c8c6a0cdb5842e132c43c7e88db389cf6dfb4a86a25d33f5cf959169b44",
+  "data/rth_night/funding/BE.csv": "787c440c34a812838a4f5a1eaeb3bb3941920933766765316a3ee94a166a3bfe",
+  "data/rth_night/candles/SMH.csv": "6dfdf11e323e4b7261e30af86d60de8f5ca06dcecac717bcef969be6cb3b32f3",
+  "data/rth_night/funding/SMH.csv": "36c213eef8c0714cd7408517a7016ff71ab93587b5033f2430e54d450782b657",
+  "data/rth_night/candles/NOK.csv": "9947c0aad182f565155be521334e5a6704ccde4ba026937d7f4f4342f98416f5",
+  "data/rth_night/funding/NOK.csv": "0c8d61c78588a3b65c1b04d9ed623717674e300c66247ba8bdd91821284e84f6",
+  "data/rth_night/candles/QCOM.csv": "b5b152ec9b25abf40041ccac7bd3a6fafcd17f76b2db416cc3837f9799f8c2dd",
+  "data/rth_night/funding/QCOM.csv": "4baa1cd7ce5f0d1c98a8de9771d52b3e4c41fd60e10ee6eb49a07834790ee9c9",
+  "data/rth_night/candles/STRC.csv": "74265d89667658357bde20f141463e45f2704a8a3675ed6111f353b6a0730eec",
+  "data/rth_night/funding/STRC.csv": "b377526bd8248ba56d75764ab168faf800d79d55e8cb2c0636f0f0a5da8c057b",
+  "data/rth_night/candles/AMAT.csv": "70b86e31b67dda98b5ab3cb46bc75e81ba560822dbe3f31160b225f61f939b9e",
+  "data/rth_night/funding/AMAT.csv": "edd0c5dda63f07299bb367f0abd92b395a478ef26be829ef24e38ab6e8a47182",
+  "data/rth_night/candles/SKHY.csv": "16bd0cdc7e4f0141359abd7d02ec738778cfb27d488c13c383079e9f224c9396",
+  "data/rth_night/funding/SKHY.csv": "5d77702ecb05eab0d6f34a12746477e21d3057d43ff748cf9b70ed37eb3597b2",
+  "data/rth_night/candles/KORU.csv": "363752c71053b150499844ff4fd2d2c9c66d308c164af01b6e20bd4f25dbbaac",
+  "data/rth_night/funding/KORU.csv": "85815f0fa4a1fe03f936995cbc1f4662c89834d0d4a507b7eae8cb8d6ea11a95",
+  "data/rth_night/candles/GEV.csv": "f0d72db45172bf5c3f4b10b6ad34bc0013efd72fb573a94a44e1d623937f6ca7",
+  "data/rth_night/funding/GEV.csv": "90e82b448c72b7a2df641a3a3d52e466052d5e0d007ca58510cfe7825291269a",
+  "data/rth_night/candles/LYTE.csv": "159c86da5afa6aea33c890db1ad710b251a4661f38cb8693a5c97a2119436a8d",
+  "data/rth_night/funding/LYTE.csv": "038445c2d9d2423f8622ddec30e0c9d77e184557d3c6941369c13016f1ec9212",
+  "data/rth_night/candles/SOXL.csv": "5004269970d4a11f696d328d398bc42b24177f7a913471b838aa67695a1eeb6e",
+  "data/rth_night/funding/SOXL.csv": "c01c0c7473029055ef59b2b700076bb41dc25043dee02c84dbc64a32a0e22c61",
+  "data/rth_night/candles/IREN.csv": "70ed967dbef0d175eca86f19c2d522e76f6d2d119fab1275efd1428b9802491e",
+  "data/rth_night/funding/IREN.csv": "99353447d1278f656bde0a6abfe089bcacdbda6b9c02181f96f15ac4d2604f57",
+  "data/rth_night/candles/AAOI.csv": "144c200c7551eaebc8c30f954f8637eb40958405b327332cee1cf20aac40f763",
+  "data/rth_night/funding/AAOI.csv": "6e7fa03e8523acccb7e5ec7c8268f51010cc3fcbe86f44972bfeffa6cd323211",
+  "data/rth_night/candles/RDDT.csv": "bdc5c03df2ca4c05c6dbcc43284ffd9ba1b478953925c2a25e7f0696f67dc8d9",
+  "data/rth_night/funding/RDDT.csv": "705902340d790dae19dc97c594363324639a6ae8c7fcd1419b0d3eccf44c4b15",
+  "data/rth_night/candles/NET.csv": "e02034976bdb8a99cf8121a0726713b73e9feeef2760a33b0c429171e62d8929",
+  "data/rth_night/funding/NET.csv": "46f297c1fc77a0b3de032206a121de8c1cdeffa967c311dbf1504ce998316b53",
+  "data/rth_night/candles/CRWD.csv": "5212da928a14a59c37d38b70ab6b3fc77149a5b7fcad16fd9c7d0dd55f606520",
+  "data/rth_night/funding/CRWD.csv": "737c4c2926552643d3c4d06cab10be82834973546045ef323a8fac70ab4430f3",
+  "data/rth_night/candles/MAGS.csv": "17086b51422a48d60f2b93a235848b4a4bf6dc3bb74b432fce5fabd6becab2d6",
+  "data/rth_night/funding/MAGS.csv": "e8e090f5e420a6b60fad036f0c93b7ac419d123120a65551e330aa644c868de7",
+  "data/rth_night/candles/MRNA.csv": "9c6937f43afa91e7cbb6d5db102403a52d95f07befccd5df446a58a25b91ffc4",
+  "data/rth_night/funding/MRNA.csv": "52b284bc42048f3570ecb60b678ef0789659c7e0f3fb57596c182f31a7f5d394",
+  "data/rth_night/candles/XBI.csv": "e8f0e1b4ac61821896bf38133d8df7375ea4af8493726e0cf8570b48889d56cd",
+  "data/rth_night/funding/XBI.csv": "ac56176bb504ad8f208f94be7bd2f5b6c92cf04871f65af202285981504ae027",
+  "data/rth_night/candles/BMNR.csv": "9316efcd10ce0ceef95352e27ebad6c9dae4e39b7b04bf62d351f1913d1ee921",
+  "data/rth_night/funding/BMNR.csv": "013733093e3a0b2fc01195ae849ac67cfe7cc5e99c890475c2edcafaa850fb7c",
+  "data/rth_night/candles/KSTR.csv": "22be7f875dd721ec8a4eec5e3bf5144887cd8745db994580d90f8ca32f978737",
+  "data/rth_night/funding/KSTR.csv": "dd3c0424a450070478f33512e6ccad6f9f252e77585c2e0e9a0a2e46239350e6",
+  "data/rth_night/candles/SNXX.csv": "b7a01514098670aeaa0b35aa13fac6865e978817562f498f91abb06f22c32319",
+  "data/rth_night/funding/SNXX.csv": "2e99eb6ae72381e972593f87f71733a52d1453d9631fe97b1fe73f797a7109ff",
+  "data/rth_night/candles/CVX.csv": "7e3c5a1780a53e702726cd99df95db59dc604e37c59e553a88ce4a1b3b8674c5",
+  "data/rth_night/funding/CVX.csv": "8e2cd3b2c77e1993cae4524abea20757919fea54006a5568cab04607fcb03c72",
+  "data/rth_night/candles/TLT.csv": "59d21fb6f7fb5839e396bd59cff0f2d6ca4f2def1c9fcac363a21298845c6cb2",
+  "data/rth_night/funding/TLT.csv": "be959b1c33aed53c91e94087078e42a4b313dc92c9df32a174ad37e4b699c498",
+  "data/rth_night/candles/UMC.csv": "9fbc86c3654f51ebf9629352526cd6718e425ca232288b2c1d400aa2f832a378",
+  "data/rth_night/funding/UMC.csv": "b1613c405afdc3d7ab52f348d548ef576b61d59b7cac9625d28d5250a4676145",
+  "data/rth_night/candles/LRCX.csv": "cac8fe318ac0d0a696da3bfc6170f098b9f65efd1ff13a13a306592fa8be53dc",
+  "data/rth_night/funding/LRCX.csv": "55573b105c0516c0595ddab75251fe3d2624ccd25b563a28785c8900d04e6cd4",
+  "data/rth_night/candles/GLW.csv": "4063229df1efc57456d99c43ab55b5d1d3c8d444ff925e45dcb4fec802f0c509",
+  "data/rth_night/funding/GLW.csv": "a5173c0d44084c42082c6c3b56cb193faef00fcae4bf0f789f5bf338963d7327",
+  "data/rth_night/candles/TWST.csv": "cc7ccf24d8ee3edbc6a975cd71a94e356f4294fc4579d4d9e6823b4ca38e63de",
+  "data/rth_night/funding/TWST.csv": "314d67567fa8479cc3f365eac4c6d2ecc795210feeb0a32f5a8d029723ce4f26",
+  "data/rth_night/candles/URNM.csv": "605cb4af3f1dde2bd8c46a881f977f8fbaa4ab687c388cf366d467ddcb43379d",
+  "data/rth_night/funding/URNM.csv": "3d87bfb466d2c9153edeebcd828809a8cf861423f27a126fc411c6b05189ec51",
+  "data/rth_night/candles/DKNG.csv": "656d162617628d979d7df8a7fb6cb719ae84dbd54e820daf450972ca389d4a40",
+  "data/rth_night/funding/DKNG.csv": "fb92f641afd064fee25b7558e87b1e28096113a1322172e888fda0080175ffc4",
+  "data/rth_night/candles/BIRD.csv": "4778ebcfcc5a17e92fff16a7d27f2f8e59f03c9d5ae866298612bd4f6d78eab8",
+  "data/rth_night/funding/BIRD.csv": "bf7c3c71f24cd0e6efdd14228233d87281b0f9e2c03cf0054942749de198a564",
+  "data/rth_night/candles/BX.csv": "ce7486908b3117a8cca4e3f44dafaec5aa2c73532f128b67e7edba85e50aea08",
+  "data/rth_night/funding/BX.csv": "9a9e8389993be1a5afc0636069c18cc2fba9cb7eaf54ea8ff12df64dcc2f4e1d",
+  "data/rth_night/candles/ZM.csv": "bade2fd8ac618711fa4b63eb678ce65d6c990f9514a3ca9b99578496a2dc3ea0",
+  "data/rth_night/funding/ZM.csv": "80edb7d7f8e7b67e553e9c3874d9cbb9ac073044d0b1667d9059bf6fd430c537",
+  "data/rth_night/candles/EBAY.csv": "36b302cccc6a23f9c4de9fa445b5025112c21f7f2c546aec913ffc2f94fea77b",
+  "data/rth_night/funding/EBAY.csv": "a8463f33f91346a2024058bb8f7dade0b72e9494ade2a5b534b3f1a31c7d1738",
+  "data/rth_night/candles/BB.csv": "070f06e7e90eda11c517c279678d7aa074365d562fc13e93a582abb62eb53b86",
+  "data/rth_night/funding/BB.csv": "85a6e64208af4e003dc4a4f623926ef2c6396ebebba5c6ad43c15a394d9b1f31",
+  "data/rth_night/candles/BOT.csv": "23326c1c8fe4e9305f626f592439f2fcf932d217dc18bd3be43ca9dbbea6fa9d",
+  "data/rth_night/funding/BOT.csv": "04f963d809e83dbae4e32af6222cf31a42ab128f30a7ee272f201a3b9d5ef666",
+  "data/rth_night/candles/SHAZ.csv": "aafb9222e6d08727f2cfcdcc5ac7d96b36715293adf9631289745945280a29ca",
+  "data/rth_night/funding/SHAZ.csv": "29a6c2010d0f4ebf6b3fb145713958716e9f2c2779c72723afb4721408c5d48e",
+  "data/rth_night/candles/NCLD.csv": "a60fdaf4203124e5a725951e80b21b15308e7c1d4aae78623f216ac984fcdde5",
+  "data/rth_night/funding/NCLD.csv": "659844aa17b8dd256e896c58d6e2fb1928ec257ab134f0bf57350698771932ee",
+  "data/rth_night/candles/ICE.csv": "34b7d567fcf9d9d75d63ba088e3ea5526c0a106ee599c9e795fa1f0df4c14f6a",
+  "data/rth_night/funding/ICE.csv": "fa8aa5d801d0f15c82c6e61db8893eb8c4687d292c1bf19863c76272add6dc34"
+ },
+ "notes": [
+  "0-trial mechanism measurement; no P&L, costs, funding, spread, Sharpe or trading verdict.",
+  "Funding CSVs are hashed as provenance-only inputs and are never used in a calculation.",
+  "Raw R is the 09:00->11:00 D return before any cost; reversion is side * R, not a net return.",
+  "Any trading lane needs a new registry id and an explicit cost model."
+ ]
+}

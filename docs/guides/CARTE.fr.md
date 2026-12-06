@@ -22,21 +22,21 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 74 | 8 | 5 | 5 | 31 | 25 |
+| [Portage de financement crypto entre plateformes](#carry) | 77 | 8 | 5 | 5 | 31 | 28 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 15 | 0 | 4 | 4 | 5 | 2 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
 | [Flux d'ordres et positionnement des traders](#flow) | 26 | 1 | 0 | 14 | 8 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 29 | 3 | 4 | 22 | 0 | 0 |
 | [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
-| [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
+| [Week-ends, sessions et calendrier](#calendar) | 25 | 0 | 4 | 11 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
 | [Très court terme (secondes, minutes)](#micro) | 14 | 0 | 1 | 7 | 1 | 5 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 11 | 0 | 1 | 4 | 6 | 0 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **325** | **13** | **47** | **126** | **71** | **68** |
+| **Total** | **330** | **13** | **47** | **128** | **71** | **71** |
 
 <a id="carry"></a>
 
@@ -120,6 +120,9 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R544 | [`maker_seconds_v1`](../../experiments/maker_seconds_v1) | Split of R543's first-candle drop (259 targets, 254 Kraken windows) by Kraken public executions in [t0-5min,… | enregistré |
 | R545 | [`maker_exec_v1`](../../experiments/maker_exec_v1) | R513's Kraken thin-coin maker saving with fills only from executions after the order: the open-only fills (1,… | enregistré |
 | R546 | [`maker_fwd_exec_v1`](../../experiments/maker_fwd_exec_v1) | R514's forward Kraken maker saving re-evaluated on executions: fill when an execution strictly through the li… | enregistré |
+| R549 | [`bitstamp_gap_v1`](../../experiments/bitstamp_gap_v1) | Bitstamp (Robinhood) perps vs Hyperliquid: is there a funding-only gap that survives 2x costs? Mechanism scre… | enregistré |
+| R550 | [`bitstamp_px_v1`](../../experiments/bitstamp_px_v1) | R549 funding gap WITH price legs: Bitstamp vs Hyperliquid daily, same 14d sign rule, missing-price coin-days… | enregistré |
+| R551 | [`bitstamp_px_fwd`](../../experiments/bitstamp_px_fwd) | Forward (gate 1) R550: Bitstamp vs Hyperliquid funding gap with price legs, 13 coins, fresh axis days from 20… | enregistré |
 
 <a id="carry-tradfi"></a>
 
@@ -333,6 +336,8 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R528 | [`closing_momentum_v1`](../../experiments/closing_momentum_v1) | M523 on CME: intraday momentum into the cash close on ES.v.0 hourly bars (Databento), A = sign(prev close->10… | en cours |
 | R530 | [`xyzbal_fwd`](../../experiments/xyzbal_fwd) | M563 forward: the balanced weekend fade of trade.xyz US-stock perps (R462's 76 markets): rel W = Fri 20:00->S… | en cours |
 | R532 | [`closeclock_v2`](../../experiments/closeclock_v2) | M565: leveraged-ETF reset at the 16:00 New York close in bitcoin's close hour: slope of the 15:00->16:00 retu… | enregistré |
+| R547 | [`oracle_echo_v1`](../../experiments/oracle_echo_v1) | Oracle echo: xyz weekend move vs OKX X-Perp mark, mechanism only | nul |
+| R548 | [`rth_night_v1`](../../experiments/rth_night_v1) | RTH-only weeknight overnight relative reversion, mechanism only | nul |
 
 <a id="options"></a>
 
