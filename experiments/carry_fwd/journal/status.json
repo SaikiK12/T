@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-06T16:00:00+00:00",
+ "last_scored_hour": "2026-12-06T17:00:00+00:00",
  "days_ticketed": 66,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.4382161031794093,
+  "market_mean_apr_now": -0.43680601090180177,
   "top_apr_now": [
    {
     "symbol": "PIEVERSEUSDT",
@@ -85,7 +85,7 @@
     "apr": 0.6259750025553028
    }
   ],
-  "market_mean_apr_now": -0.9681569576432111,
+  "market_mean_apr_now": -0.9649549122715679,
   "top_apr_now": [
    {
     "symbol": "PIEVERSEUSDT",
