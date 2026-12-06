@@ -1,28 +1,28 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-05T01:19:32.210999+00:00",
+ "updated": "2026-12-06T01:21:11.563682+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.99,
-  "aster": 1.0
+  "hyperliquid": 0.98,
+  "aster": 1.008
  },
  "data": {
-  "hyperliquid": {
-   "files": 101,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "JUP",
-    "KAITO"
-   ]
-  },
   "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 101,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "PENDLE",
+    "PNUT"
+   ]
   },
   "aster": {
    "files": 132,
@@ -123,12 +123,6 @@
     "spread_in": 0.9356
    },
    {
-    "coin": "SPX",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.7212
-   },
-   {
     "coin": "BICO",
     "long": "kraken",
     "short": "aster",
@@ -157,18 +151,24 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.5111
+   },
+   {
+    "coin": "TLM",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 0.6013
    }
   ],
-  "scored_days": 15,
+  "scored_days": 16,
   "late_days": 1,
-  "total": 0.008741156699999999,
-  "total_2x": 0.0074111567,
-  "total_3x": 0.006081156699999999,
-  "total_close": 0.0095441763,
-  "nw_t": 4.106496908725553,
+  "total": 0.0102291935,
+  "total_2x": 0.0088991935,
+  "total_3x": 0.007569193499999999,
+  "total_close": 0.0110322131,
+  "nw_t": 4.386700699865496,
   "max_drawdown": -0.0028868228,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-05"
+ "last_day": "2026-12-06"
 }

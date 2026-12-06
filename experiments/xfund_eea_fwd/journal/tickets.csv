@@ -100,3 +100,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-28T01:17:08Z,2026-11-28,A,enter,KAS,kraken,hyperliquid,0.693607,false,ontime,0.02681,0.026814,0.026835,0.026773
 2026-12-04T01:17:10Z,2026-12-04,A,exit,MORPHO,kraken,hyperliquid,0.736498,false,ontime,1.6176,1.6136,1.6214,1.6214
 2026-12-04T01:17:10Z,2026-12-04,A,enter,ZEN,kraken,hyperliquid,0.511144,false,ontime,3.723,3.7328,3.7715,3.7703
+2026-12-06T01:18:57Z,2026-12-06,A,exit,SPX,kraken,hyperliquid,0.535998,false,ontime,0.2278,0.22808,0.2311,0.23044
+2026-12-06T01:18:57Z,2026-12-06,A,enter,CFX,kraken,hyperliquid,0.387305,false,ontime,0.02389,0.024109,0.024285,0.024262
