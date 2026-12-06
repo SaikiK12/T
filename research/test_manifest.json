@@ -117,6 +117,78 @@
       "timeout_seconds": 600
     },
     {
+      "id": "synthetic-switching",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_switching"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-evidence",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_evidence"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 600
+    },
+    {
+      "id": "synthetic-rent",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_rent"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-fetch-research-data",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_fetch_research_data"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-bitstamp-recorders",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_record_bitstamp_perps"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-bitstamp-ticks",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_record_bitstamp_ticks"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-bitstamp-gap",
+      "profiles": ["synthetic", "fast", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_run_bitstamp_gap"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_light",
+      "timeout_seconds": 300
+    },
+    {
+      "id": "synthetic-bitstamp-px",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_run_bitstamp_px"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 900
+    },
+    {
+      "id": "synthetic-bitstamp-px-fwd",
+      "profiles": ["synthetic", "full"],
+      "runner": {"kind": "unittest", "target": "tests.test_run_bitstamp_px_fwd"},
+      "data": {"mode": "synthetic"},
+      "resource_class": "cpu_heavy",
+      "timeout_seconds": 900
+    },
+    {
       "id": "R271",
       "path": "experiments/announce_v1",
       "registry_id": "R271",
