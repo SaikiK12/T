@@ -215,6 +215,10 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [The swarm of 2026-12-06: six research axes, audits, and the Bitstamp lead](docs/reviews/swarm_20261206.md): what ten
+    agents found, what was fixed, and the ranked next steps. Reports are in `docs/reviews/room_20261204/`.
+  - [Axis reports of 2026-12-06](docs/reviews/room_20261206/): switching-band mathematics, order flow and ICT, evidence speed,
+    rent theory, the API atlas, funding-print forecasting and the Bitstamp gap regime.
   - [The chain: each next step tied to what it must read first, 2026-12-03](docs/reviews/reading_chain_20261203.md):
     the owner's request to link the next steps to books to read, as one chain toward a single decision.
   - [The feedback number κ, 2026-12-02](docs/reviews/feedback_number_20261202.md): an equation for mixing GEX with the

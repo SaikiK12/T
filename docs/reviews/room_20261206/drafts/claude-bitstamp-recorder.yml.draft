@@ -1,0 +1,79 @@
+name: Bitstamp ticker recorder (Claude)
+# Single writer of the data branch claude/bitstamp-ticks-data: every 5 minutes, the public Bitstamp perp ticker (mark,
+# index, bid, ask, last, open interest) and the current funding rate of the 13 R549 coins (scripts/record_bitstamp_ticks.py,
+# under ticks/), and, at the end of each run, the realised funding prints and an order-book snapshot of the same 13
+# contracts (scripts/record_bitstamp_perps.py, under perps/). Why: Bitstamp's 8-hourly print is probably a function of the
+# premium path over the settlement window, and that path exists only in real time (axis F, room_20261206/print_forecast.md,
+# lane draft experiments/bitstamp_print_v1). Public data only: no key, no order, no deposit.
+# Cadence: GitHub starts this repository's crons 40 to 90 minutes late and drops some (claude-clock.yml), so a cron cannot
+# sample every 5 minutes. One run therefore stays up for 340 minutes and samples every 5 minutes itself; the cron fires
+# every 3 hours, and the concurrency group keeps exactly one run waiting behind the running one, so the next run starts
+# the moment this one ends (a run still pending when a newer cron arrives is cancelled: that is expected). Expected
+# coverage is about 95 percent of the clock, with a gap after any dropped cron. The first run creates the data branch.
+# Scheduled runs and manual dispatches exist only once this file is on the DEFAULT branch: nothing runs until the pull
+# request that adds it (with scripts/record_bitstamp_ticks.py, which the run checks out from the default branch) is merged.
+# A manual dispatch may shorten the run (duration_min, 1 to 345), for example 10 for a smoke test that checks the
+# runner's address is not bot-challenged. Request rate is at most 1 per second across all coins.
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      duration_min:
+        description: 'Minutes to record (1-345; default 340). Use 10 for a smoke test.'
+        type: string
+        default: '340'
+permissions:
+  contents: write
+concurrency:
+  group: claude-bitstamp-recorder-single-writer
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    env:
+      DURATION_MIN: ${{ inputs.duration_min || '340' }}
+    steps:
+      - name: Checkout the default branch (code)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check out the data branch, or start it
+        run: |
+          set -eu
+          if git fetch -q --depth 1 origin claude/bitstamp-ticks-data; then
+            git worktree add -q -B claude/bitstamp-ticks-data .bitstamp-data FETCH_HEAD
+          else
+            git worktree add -q --orphan -b claude/bitstamp-ticks-data .bitstamp-data
+          fi
+      - name: Check the duration
+        run: |
+          set -eu
+          case "$DURATION_MIN" in ''|*[!0-9]*) echo "duration_min must match ^[0-9]+$"; exit 1;; esac
+          if [ "$DURATION_MIN" -lt 1 ] || [ "$DURATION_MIN" -gt 345 ]; then echo "duration_min must be 1 to 345"; exit 1; fi
+      - name: Record ticker and current funding rate
+        id: rec
+        run: python3 scripts/record_bitstamp_ticks.py --out .bitstamp-data/ticks --duration-min "$DURATION_MIN"
+      - name: Record realised funding prints and book snapshot
+        id: prints
+        if: always() && steps.rec.outcome != 'skipped'
+        run: python3 scripts/record_bitstamp_perps.py --out .bitstamp-data/perps --only btcusd-perp,ethusd-perp,solusd-perp,xrpusd-perp,dogeusd-perp,suiusd-perp,adausd-perp,avaxusd-perp,linkusd-perp,enausd-perp,hypeusd-perp,taousd-perp,asterusd-perp
+      - name: Commit recordings
+        if: always() && steps.rec.outcome != 'skipped'
+        run: |
+          set -eu
+          cd .bitstamp-data
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          find . -not -path './.git/*' \( -name '*.tmp*' -o -name '.lock' \) -type f -delete
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Bitstamp ticker recordings ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:claude/bitstamp-ticks-data; then echo "pushed"; exit 0; fi
+            git pull -q --rebase origin claude/bitstamp-ticks-data || true
+            sleep $((i * 10))
+          done
+          echo "push failed"; exit 1

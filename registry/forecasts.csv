@@ -121,3 +121,4 @@ F119,forecast,R550-pass,2026-12-06,R550 bitstamp_px_v1 reads DATA_PASS,0.14,expe
 F120,resolve,R549-pass,2026-12-06,,,experiments/bitstamp_gap_v1/results/summary.json,1,
 F121,resolve,R550-pass,2026-12-06,,,experiments/bitstamp_px_v1/FINDINGS.md,0,"PARTIAL: top-10-day share 0.521 vs bar 0.5; 2x +8.64%, NW t 4.58 (lag 20), both halves positive"
 F122,forecast,R551-pass,2026-12-06,R551 bitstamp_px_fwd reads PASS at look 2 or look 3,0.20,experiments/bitstamp_px_fwd/PREREG.md,,pi 0.35 x power 0.52 + 0.65 x 0.03; look-2 alone 0.11
+F123,forecast,R551-pass-revised,2026-12-06,R551 bitstamp_px_fwd reads PASS at look 2 or look 3 (revised after the monthly decomposition of R550),0.11,docs/reviews/room_20261206/gap_regime.md,,Supersedes F122 (0.20) as the better forecast; F122 is what the frozen PREREG states. Oct-Nov 2026 net was +0.2-0.8%/yr against +10.35% Dec-Sep: the gap level returned to its December size. Range 0.05-0.20.
