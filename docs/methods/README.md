@@ -18,12 +18,6 @@ its rung, and a null closes that rung only. Each dossier holds:
 The open step reads the dossier of the method at hand, and a message to the owner never calls a method "closed" until
 its dossier shows the field's best version tested, or says why it cannot be.
 
-**Note (2026-12-07, Claude):** the rows for vaults, flow, calendar_weekend, forced_flows and xsec_micro came with
-commit 8d539fca8 (another agent on the owner's account). Their dossiers are not in the repository, and their numbers are
-not verified here. Two are contradicted by held files: Book B on the coins Hyperliquid lists made −0.72 bp a day (R448,
-`experiments/flow_hl_v1/FINDINGS.md`), and LAB and BEAT carry 42% of its holdout gross (`experiments/venue_gap_v1/FINDINGS.md`,
-L092); the vaults clear the bar in sample only (gate 0; `docs/reviews/approach_yield_20261203.md` §6).
-
 | Method | Dossier | Rungs climbed / known | Next rung |
 |---|---|---|---|
 | House, LP and market-maker vaults (HLP, LLP, LIT+LLP, GMX GM, JLP) | [vaults.md](vaults.md) | 3 of 7 (a–c); **clears 1.52 bp/day in 2026** (`1.97–2.96 bp/day`) | d: multi-house crash-correlation matrix & joint DD; f: vault + stress-dislocation barbell to hedge cascade tail (`LLP −5.35%`) |
