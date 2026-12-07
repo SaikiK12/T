@@ -238,8 +238,8 @@ not to add process.
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
-     once the term the design leaves out (each venue's premium) is measured on open data. On stock perps, Kraken's
-     premium reversed the sign (L093). Check where each venue's day starts before trusting a loader.
+     once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
+     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader.
    - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of

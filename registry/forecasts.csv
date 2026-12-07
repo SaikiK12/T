@@ -128,3 +128,6 @@ F126,resolve,R545-h1-le0,2026-12-03,,,experiments/maker_exec_v1/FINDINGS.md,1,H1
 F127,forecast,R547-c1-pass,2026-12-07,"R547 C1 (short Kraken, long xyz, nine reserved stocks) PASS under R391 batch rule",0.35,experiments/stockperp_gap_v1/PREREG.md,,0.35 x 0.74 + 0.25 x 0.31 + 0.40 x 0.04 (bootstrap power of the four checks on the open set)
 F128,forecast,R547-gap-band,2026-12-07,"R547 mean gap xyz - Kraken over kept decided pairs in [-30, -5] %/yr",0.55,experiments/stockperp_gap_v1/PREREG.md,,open set -21.3; September -1.7
 F129,forecast,R547-eur-above,2026-12-07,R547 EUR gap above the decided stocks mean gap,0.75,experiments/stockperp_gap_v1/PREREG.md,,Kraken FX longs carry less leverage demand
+F130,resolve,R547-c1-pass,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,"FAIL: 0.41 bp a day at 1x, NW t 0.72, leave-two-out -0.12"
+F131,resolve,R547-gap-band,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,mean gap -3.5 %/yr (sign changed in July)
+F132,resolve,R547-eur-above,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,EUR gap -28.2 against the stocks -3.5

@@ -11,6 +11,35 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L094 · 2026-12-07 · My calibration saw one season; and another agent's stale copy erased a day of notes
+- **What happened.**
+  - R547 read Kraken's reserved stock perps once and FAILED: 0.41 bp a day at 1x, NW t 0.72
+    (`experiments/stockperp_gap_v1/FINDINGS.md`). The funding gap it harvested changed sign in July 2026. Kraken's
+    stock longs paid less than xyz's from February to June, then more.
+  - The open-set pilot that fixed the side (L093) covered only September to November: every open name was listed on
+    Kraken from July on. I read "September was only −1.7" as a warning about size, not as a sign that the pilot could
+    not see the reserved window's first months at all.
+  - A commit on the owner's account (8d539fca8, another agent) wrote an older copy of seven files over mine:
+    - L091-L093, the owner's 12-07 quote and two rules in CLAUDE.md;
+    - the owner ledger's newest entries;
+    - the critic-corrected approach page.
+
+    It also added a README and a dossier index that point to ten files not in the repository. I merged it, restored my
+    files, kept its real additions (a fix to the reserved-token guard in `engine/src/reserved.rs`, a literature
+    script, a dashboard), and annotated the dangling rows.
+- **What surprised me.** The pilot was right about its months and wrong about the test, and I had the listing dates
+  on the page: the open set's calendar and the reserved set's calendar did not overlap. Two fixed signs from two
+  seasons; the mechanism was neither.
+- **What I do differently.**
+  - An open-set calibration names its calendar beside the test's, month by month. Where the test's months are not
+    covered, the sign is a forecast with a regime risk, not a measurement, and the PREREG says so.
+  - A rule whose payer is a premium (demand) gets a sign-following rule or a regime split as the decided candidate,
+    not a fixed sign.
+  - After every fetch I check whether a foreign commit deleted lines from append-only files (LESSONS, the ledger,
+    registry, forecasts) before building on it.
+- **Instruction it changes:** CLAUDE.md step 4, the design-sign line (amended in L093), gains "on the same calendar".
+  The foreign-commit check is a habit for now. If it recurs, it becomes a guard in `scripts/precommit_guard.py`.
+
 ## L093 · 2026-12-07 · The design gave a sign, the open set reversed it; and a correlation guard passed two instruments
 - **What happened.** R547's first draft went long Kraken and short trade.xyz on stock perps, on the crypto design gap
   (R507/R508: Kraken has no interest term, so it should be cheaper for longs). Two critics found eleven and nine
