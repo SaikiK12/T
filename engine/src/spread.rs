@@ -99,6 +99,13 @@ pub struct Spec {
     /// a strategy's 1x annual net must reach this (percent; a T-bill pays it without risk)
     #[serde(default)]
     pub hurdle_ann_pct: f64,
+    /// maximum |close_a / close_b - 1| allowed at entry (0 = off; R526 same-price guard)
+    #[serde(default)]
+    pub max_entry_div: f64,
+    /// causal staleness exit: force-close when either leg has been non-fresh for at least this many consecutive days
+    /// (None = legacy archive-end `last_fresh` parity for historical specs)
+    #[serde(default)]
+    pub max_stale_days: Option<usize>,
 }
 
 /// One coin on one venue, on the daily axis (instants 0..nd).
@@ -348,8 +355,29 @@ pub struct Trade {
     pub forced: bool,
 }
 
-/// Run one book. Both returns are per unit of one leg's notional; divide by 2K for the book.
+#[derive(Clone, Copy, Debug, Default)]
+pub struct SimOpts {
+    pub max_entry_div: f64,
+    pub max_stale_days: Option<usize>,
+}
+
+fn stale_run(fresh: &[bool], d: usize) -> usize {
+    let mut run = 0usize;
+    let mut i = d as isize;
+    while i >= 0 && !fresh[i as usize] {
+        run += 1;
+        i -= 1;
+    }
+    run
+}
+
+/// Run one book with legacy defaults (archive-end delisting parity, no entry-divergence cap).
 pub fn simulate(u: &Universe, cand: &[Vec<Option<Cand>>], w0: usize, l: usize, th: f64, k: usize, names: &[String]) -> Book {
+    simulate_with(u, cand, w0, l, th, k, names, SimOpts::default())
+}
+
+/// Run one book. Both returns are per unit of one leg's notional; divide by 2K for the book.
+pub fn simulate_with(u: &Universe, cand: &[Vec<Option<Cand>>], w0: usize, l: usize, th: f64, k: usize, names: &[String], opts: SimOpts) -> Book {
     let nd = u.nd;
     let mut b = Book { w0, gross: vec![0.0; nd], funding: vec![0.0; nd], legs: vec![0.0; nd], held: vec![0.0; nd], trades: vec![] };
     // open: (coin, lo, hi, trade index)
@@ -360,7 +388,10 @@ pub fn simulate(u: &Universe, cand: &[Vec<Option<Cand>>], w0: usize, l: usize, t
         let mut keep = Vec::with_capacity(open.len());
         for &(c, lo, hi, ti) in &open {
             let (a, h) = (s[c][lo].as_ref().unwrap(), s[c][hi].as_ref().unwrap());
-            let forced = a.last_fresh < d as i64 || h.last_fresh < d as i64;
+            let forced = match opts.max_stale_days {
+                Some(max_s) if max_s > 0 => stale_run(&a.fresh, d) >= max_s || stale_run(&h.fresh, d) >= max_s,
+                _ => a.last_fresh < d as i64 || h.last_fresh < d as i64,
+            };
             let mut exit = forced;
             if !forced && a.fresh[d] && h.fresh[d] {
                 let w = match (a.window(d, l), h.window(d, l)) {
@@ -382,8 +413,19 @@ pub fn simulate(u: &Universe, cand: &[Vec<Option<Cand>>], w0: usize, l: usize, t
         if open.len() < k {
             let held: BTreeSet<usize> = open.iter().map(|x| x.0).collect();
             let mut cs: Vec<(usize, Cand)> = cand[d].iter().enumerate()
-                .filter_map(|(c, x)| x.filter(|x| x.spread >= th && !held.contains(&c)).map(|x| (c, x))).collect();
-            cs.sort_by(|x, y| y.1.spread.partial_cmp(&x.1.spread).unwrap().then(x.0.cmp(&y.0)));
+                .filter_map(|(c, x)| x.filter(|x| {
+                    if x.spread < th || held.contains(&c) {
+                        return false;
+                    }
+                    if opts.max_entry_div > 0.0 {
+                        let (pa, pb) = (s[c][x.lo].as_ref().unwrap().close[d], s[c][x.hi].as_ref().unwrap().close[d]);
+                        if !(pa.is_finite() && pb.is_finite() && pb > 0.0) || (pa / pb - 1.0).abs() > opts.max_entry_div {
+                            return false;
+                        }
+                    }
+                    true
+                }).map(|x| (c, x))).collect();
+            cs.sort_by(|x, y| y.1.spread.total_cmp(&x.1.spread).then(x.0.cmp(&y.0)));
             for (c, x) in cs.into_iter().take(k - open.len()) {
                 b.legs[d] += 2.0;
                 b.trades.push(Trade { coin: u.keys[c].clone(), long: names[x.lo].clone(), short: names[x.hi].clone(),
@@ -459,7 +501,7 @@ pub fn day_stats(x: &[f64], first_day: usize, recent_day: usize, trim: f64, lags
     let half = n / 2;
     let rec: Vec<f64> = x.iter().enumerate().filter(|(i, _)| first_day + i >= recent_day).map(|(_, v)| *v).collect();
     let mut s = x.to_vec();
-    s.sort_by(|a, b| a.partial_cmp(b).unwrap());
+    s.sort_by(|a, b| a.total_cmp(b));
     let cut = (trim * n as f64).floor() as usize;
     let trimmed = if n > 2 * cut { stats::mean(&s[cut..n - cut]) } else { f64::NAN };
     let (mut eq, mut peak, mut dd) = (1.0f64, 1.0f64, 0.0f64);
@@ -620,7 +662,8 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
             let ever = (0..u.series.len()).filter(|&c| (w0..u.nd).any(|d| cand[d][c].is_some())).count();
             infos.push(SetInfo { set: sname.clone(), lookback: l, window_from: day_str(u.t0, w0), coins_ever: ever, mean_candidates: mc });
             let grid: Vec<(f64, usize)> = spec.thresholds.iter().flat_map(|&th| spec.slots.iter().map(move |&k| (th, k))).collect();
-            let bs: Vec<Book> = grid.par_iter().map(|&(th, k)| simulate(&u, &cand, w0, l, th, k, &names)).collect();
+            let opts = SimOpts { max_entry_div: spec.max_entry_div, max_stale_days: spec.max_stale_days };
+            let bs: Vec<Book> = grid.par_iter().map(|&(th, k)| simulate_with(&u, &cand, w0, l, th, k, &names, opts)).collect();
             for ((th, k), b) in grid.into_iter().zip(bs) {
                 strats.push(Strat { set: sname.clone(), lookback: l, threshold: th, slots: k });
                 books.push(b);
@@ -632,7 +675,7 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
     let w0s: Vec<usize> = books.iter().map(|b| b.w0).collect();
     let tmax = block_rc(&x1, &w0s, u.nd - 1, spec.block_days, spec.reps, spec.seed);
     let mut sorted = tmax.clone();
-    sorted.sort_by(|a, b| a.partial_cmp(b).unwrap());
+    sorted.sort_by(|a, b| a.total_cmp(b));
     let rc95 = percentile(&sorted, 95.0);
     let mut results: Vec<StratResult> = strats.iter().zip(&books).map(|(s, b)| {
         let st: Vec<DayStats> = spec.costs.iter().map(|&c| day_stats(&net(b, s.slots, c), b.w0, recent, spec.trim, spec.nw_lags)).collect();
@@ -862,9 +905,31 @@ mod tests {
         let strong: Vec<f64> = noise.iter().map(|v| v * 0.01 + 0.002).collect();
         let tmax = block_rc(&[noise.clone(), strong.clone()], &[0, 0], 500, 10, 300, 7);
         let mut s = tmax.clone();
-        s.sort_by(|a, b| a.partial_cmp(b).unwrap());
+        s.sort_by(|a, b| a.total_cmp(b));
         assert!(stats::tstat(&strong) > percentile(&s, 95.0));
         assert!(stats::tstat(&noise).abs() < percentile(&s, 95.0));
+    }
+
+    #[test]
+    fn causal_staleness_and_entry_div_guard() {
+        let nd = 12;
+        // C0 has a 10% price gap at entry (blocked by 2% max_entry_div); C1 trades at parity then goes stale on days 5..6
+        let mut stale = flat(nd, 50.0, 0.002);
+        stale.fresh[5] = false;
+        stale.fresh[6] = false;
+        let u = uni(vec![
+            vec![Some(flat(nd, 100.0, 0.0)), Some(flat(nd, 110.0, 0.002))],
+            vec![Some(flat(nd, 50.0, 0.0)), Some(stale)],
+        ]);
+        let yes = |_: usize, _: usize, _: usize, _: usize| true;
+        let cand = candidates(&u, &[0, 1], 2, &yes);
+        let names = vec!["a".to_string(), "b".to_string()];
+        let opts = SimOpts { max_entry_div: 0.02, max_stale_days: Some(2) };
+        let b = simulate_with(&u, &cand, 2, 2, 0.1, 2, &names, opts);
+        assert!(b.trades.iter().all(|t| t.coin == "C1"));        // C0 rejected by entry-divergence guard
+        let t1 = &b.trades[0];
+        assert_eq!(t1.exit_day, Some(6));                         // causal exit on 2nd consecutive stale day (day 6), without using last_fresh
+        assert!(t1.forced);
     }
 
     #[test]

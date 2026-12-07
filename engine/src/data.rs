@@ -195,7 +195,7 @@ fn load_one(root: &Path, klines: &str, vol: &str, funding: Option<&str>, sym: &s
             for i in 0..g[0].len() {
                 let r = ax.row(g[0][i] as i64);
                 if r >= 0 && (r as usize) < n && g[1][i].is_finite() {
-                    fe[r as usize] = f32r(g[1][i]);
+                    fe[r as usize] = f32r(fe[r as usize] + g[1][i]);
                 }
             }
         }
