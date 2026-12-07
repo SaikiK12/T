@@ -11,6 +11,32 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L091 · 2026-12-07 · I chose a route on a premise I could have tested in ten minutes, and sent the owner numbers before the critic
+- **What happened.**
+  - To find an edge above 1.5 bp a day, I chose "widen the house vaults" because their payer "does not depend on
+    leverage demand" (`reviews/approach_yield_20261203.md` §2, §4, first version).
+  - The premise was untested. On held gate-0 outputs it took ten minutes to measure (§6). The steady houses (LLP,
+    hedged GM and JLP) move with the market's funding month by month (rank correlation 0.50-0.57). Only HLP does
+    not, because it earns in crashes.
+  - The owner's Gemini paste arrived the same evening, and I answered it with §6's numbers before their critic had
+    read them. Three were wrong, all in the direction of a cleaner story:
+    - "HLP's 2026 is two crash fortnights, 0.33 bp a day otherwise": it was one fortnight and an unchecked 2-day stub,
+      0.80 otherwise;
+    - the drain hazard counted Drift, a venue failure, and its range was miscomputed;
+    - "the only payer above the bar over 12 months": hedged GM is one too.
+    This is L051 and L053 again.
+- **What surprised me.** The scouts and the critic were the expensive part, while the decisive check was a correlation
+  on files the lab already held. I had written "hypothesis" over §4 and still built the choice table on it.
+- **What I do differently.**
+  - A choice table's row rests on a premise. Before the table, I write that premise and test it on held data if a
+    test takes under an hour.
+  - When the owner is waiting, the message carries only numbers a critic has read. The rest is named as pending,
+    without its figures. Saying "being reviewed" next to a figure does not make it right.
+- **Instruction it changes:** none new. Both are `CLAUDE.md` rule 3 ("A Haiku critic reads every reflection page
+  before it reaches the owner") and Pólya's "Did you use all the data?" in "How I approach a subject", item 0. I
+  broke them under time pressure. This is the second time for the critic rule (L051, L053), and it is already
+  promoted.
+
 ## L090 · 2026-12-03 · I compared edges by verdicts and t-stats; the owner asked what each one pays per day
 - **What happened.** After a reel claiming +312% in a month, the owner wrote that I compare different things "sans me
   dire le rendement au jour possible". My messages gave PASS, WEAK, t 3.1 and %/yr in sample, each on its own scale.

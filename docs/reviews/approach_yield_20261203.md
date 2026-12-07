@@ -96,53 +96,59 @@ with leverage demand, and that their bad nights differ. Both are measurable on h
 ## 6. Measured tonight (post hoc on gate-0 outputs already read; no money decision rests on it)
 Script: `docs/reviews/room_20261203/house_mix.py`, on `experiments/jlphedge_v1/results/gate0/daily.csv`
 (J, G), `experiments/dexvault_v1/results/gate0/llp_periods.csv` (LLP, daily) and `hlp_periods.csv` (HLP, fortnights
-dated by their end, spread evenly over their days), and Binance funding (BTC, ETH, SOL mean).
+dated by their end, spread evenly over the days before the end point, so a return lands up to 14 days before the
+point that realised it; R446 books it on the end day), and Binance funding (BTC, ETH, SOL mean). Corrected after its
+critic (`docs/reviews/room_20261203/critic_approach_yield_s6.md`): rows HLP and dYdX, items 1, 2, 4 and 5, and §7.
 
 | Book | 2026 to 11-09, bp a day | € a day on 2,000 € | 12 months to 2026-09-30 (the crash inside) | Crash fortnight 2025-10-01..14 | Worst day since 2025-04 | Monthly rank correlation with funding, 2025-04..2026-09 (n 18) |
 |---|---|---|---|---|---|---|
 | LLP | **2.99** (70% of days positive; 10 of 11 months positive, March −0.06) | 0.60 | 2.19 | **−378 bp** | −535 bp (2025-10-11) | 0.57 |
-| HLP | 2.94, of which two fortnights make 839 of 944 bp; **without them about 0.33** | 0.59 | 4.50 | **+929 bp** | not visible at fortnight resolution | 0.15 |
+| HLP | 2.94 (945 bp over 24 periods ending in 2026). One fortnight (to 02-04, +7.00%) makes 700 bp: **without it 0.80**. A 2.1-day stub to 11-10 adds +139.5 bp (not checked); without both 0.33 | 0.59 | 4.50 | **+929 bp** | worst booked period −80 bp (14 days to 2025-11-12); the spread's −6 bp a day is an artefact | 0.15 |
 | HLP + LLP, half each | **2.97** | 0.59 | 3.34 | +276 bp | −234 bp | — |
 | G (GM hedged) | 1.97 | 0.39 | 1.78 | +88 bp | −107 bp | 0.56 |
 | J (JLP hedged) | 1.51 | 0.30 | 1.40 | +41 bp | −41 bp | 0.50 |
 | All four, equal | 2.35 | 0.47 | 2.47 | — | −130 bp | — |
-| dYdX MegaVault (new, from its indexer) | 1.95 over 2026-09-05..12-03 (88 days; sd 1.37 bp; no day below +0.2 bp); equity $1.77M | 0.39 | — | — | — | — |
+| dYdX MegaVault (new, from its indexer) | **not usable yet:** the PnL series gives 1.92 bp a day over 83 days to 12-03 (lowest day +0.16), but its equity does not reconcile with it (equity-based −361 bp against PnL-based +170 bp over the window, the critic's computation); equity $1.77M | — | — | — | — | — |
 
 What it says:
-1. **The steady houses move with leverage demand.** LLP, GM and JLP have rank correlations of 0.50-0.57 with the
-   market's funding month by month, and all fell from 2024-25 to 2026 (JLP 43.9 → 5.6%/yr; GM 19.4 → 7.2; LLP 129
-   → 10.8; HLP 17.5 → 10.7). The premise "a payer that does not depend on leverage demand" is wrong for them.
+1. **The steady houses move with the market's funding.** LLP, GM and JLP have rank correlations of 0.50-0.57 with
+   it month by month (n 18; funding is a proxy for leverage demand, not a measure of it), and all fell from 2024-25 to 2026 (JLP 43.9 → 5.6%/yr; GM 19.4 → 7.2; LLP 129
+   → 10.8; HLP 17.5 → 10.7). The premise "a payer that does not move with funding" is wrong for them.
 2. **HLP is different: a crash earner.** Its month is not tied to funding (0.15). It earns in liquidation cascades:
-   +9.70% in the fortnight to 2025-10-15 (the 10-10 crash), +7.00% in the fortnight to 2026-02-04, and about 0.33 bp a day otherwise in
-   2026, below cash. LLP loses on the same crash (−5.35% on 2025-10-11) and gained through the 2026-02 one (+41 bp on 02-03).
+   +9.70% in the fortnight to 2025-10-15 (the 10-10 crash), +7.00% in the fortnight to 2026-02-04, and 0.80 bp a
+   day over the rest of 2026, below cash (0.33 without the unchecked 2-day stub to 11-10). LLP loses on the same crash (−5.35% on 2025-10-11) and gained through the 2026-02 one (+41 bp on 02-03).
 3. **So the two vaults are complements, not duplicates:** on the one crash both saw, half each gained +2.8% in the
    fortnight. Their monthly correlation is −0.25. That is one event; it is a reading, not a law.
-4. **The 2026 level is a calm year's level.** LLP's 12 months with the crash inside give 2.19 bp a day, against 2.99
+4. **The 2026 level is LLP's level in a year without a crash day for it.** LLP's 12 months with the crash inside give 2.19 bp a day, against 2.99
    in 2026 alone.
 5. **The tail that matters for a deposit is the drain, not the bad night.** Verified tonight:
    - Drift, 2026-04-01: about $285-295M of user assets drained (Drift's recovery page; The Block, Decrypt), attributed
      to a DPRK-linked group after a six-month social-engineering campaign.
-   - Ostium, 2026-07-15: 23.75M USDC drained from its OLP vault through a compromised oracle signer key (Ostium's
-     post-mortem as reported by The Block, 2026-07-30), out of about $63M of TVL before the attack (reported).
+   - Ostium, 2026-07-15: 23.75M USDC drained from its OLP vault, 38% of the about $63M of TVL reported before the
+     attack. Early reports named a compromised oracle signer key; the post-mortem, as The Block reported it
+     (2026-07-30), blamed an off-chain infrastructure compromise. The full post-mortem was not read.
+   - Drift is a venue's user funds lost, a venue failure, not a house pool drained; it is not in the count below.
    - Room, secondary, not checked: GMX v1's GLP exploit (2025-07, about $42M); Adrena in maintenance mode
      (2025-11); Zeta folded; Flash Trade wound down.
-   - **Assumed hazard:** two severe drains in roughly 30 house-pool-years (an assumed count of about 15 pools above
-     $10M over 2025-26), with 40-100% lost when it happens: about 2.5-6%/yr expected, **0.7-1.6 bp a day**. That
-     is the size of the houses' excess over cash (LLP 2026: 1.86 bp a day). The yield is largely the price of that
-     hazard. For HLP and LLP the venue's own failure is already in the 1.52 bar; a counterparty pool's drain (Ostium)
-     comes on top.
+   - **Assumed hazard of a pool drain:** one (Ostium) in roughly 30 house-pool-years (an assumed count of about 15
+     pools above $10M over 2025-26, no source), with 38-100% lost when it happens: about 1.3-3.3%/yr expected,
+     **0.35-0.9 bp a day**. Against the excess over cash (LLP 2026: 1.86 bp a day), that is a fifth to a half of it,
+     at an unmeasured rate.
+   - **Venue failure is on top**, and the 1.52 bar does not cover it here: that bar is the stake's break-even on A1's
+     venues (Kraken, Hyperliquid), not on Lighter. With Drift counted as a venue failure, the 2026 record holds one
+     large perp-DEX failure.
 
 ## 7. The choice, after the measurement (P from base rates, never my feel; value assumed; hours)
 | Option | P (base rate) | Value if true, €/yr over cash on 10k€ (assumed) | Cost | P × value ÷ cost |
 |---|---|---|---|---|
-| **Register now, before R446's read, a half-HLP half-LLP book on the same sealed forward data** (one decision for the money question; complements on a crash) | 0.25 (vaults 0 of 2 decided; (0+1)/(2+2)) | 2.97 − 1.13 = 1.84 bp a day in 2026: 670; through the crash year 3.34 − 1.13: 800 | 3 h | 56-67 €/h |
-| dYdX MegaVault as a third steady house: France access, longer history, then a gate-0 | 0.25 | 1.95 − 1.13 = 0.82 bp a day: 300 | 3 h | 25 €/h |
-| Hedged staking (JitoSOL against a short SOL perp) | Fermi first | 2026: JitoSOL 5.38%/yr (DefiLlama, room) − 1.1%/yr paid by the short (SOL funding Jan-Sep) ≈ 4.3% on the notional, below cash 4.13% once the short's margin is counted: about 0 | — | closed at the Fermi rung for 2026; reopens if SOL funding turns positive |
-| Kraken stock perps (TSLAX, NVDAX… listed 2026) against trade.xyz's: a cross-venue carry on a new asset class | carry 0.55 | unknown until the funding of both is read | 4 h (Kraken's stock-perp funding is not held) | to the register, next breadth sweep |
+| **Register now, before R446's read, a half-HLP half-LLP book on the same sealed forward data** (one decision for the money question; complements on a crash) | 0.25 (a Laplace prior: vaults 0 of 2 decided, (0+1)/(2+2); `scripts/base_rates.py` has no vault rate) | 2.97 − 1.13 = 1.84 bp a day in 2026: 670; through the crash year 3.34 − 1.13: 800 | 3 h | 56-67 €/h |
+| dYdX MegaVault as a third steady house: reconcile its equity and PnL first, then France access and a gate-0 | 0.25 | not valued until its series reconciles | 3 h | — |
+| Hedged staking (JitoSOL against a short SOL perp) | Fermi first | 2026: JitoSOL 5.38%/yr (DefiLlama, room) − 1.1%/yr paid by the short (SOL funding Jan-Sep) ≈ 4.28% on the notional, 0.15 point over cash before margin; with the short's margin at 20-33% of notional (assumed) idle, 3.2-3.6% on capital, below cash | — | closed at the Fermi rung for 2026; reopens if SOL funding turns positive |
+| Kraken stock perps (TSLAX, NVDAX… listed 2026) against trade.xyz's: a cross-venue carry on a new asset class | carry 0.55 (`CLAUDE.md` rule 7, from `scripts/base_rates.py`) | unknown until the funding of both is read | 4 h (Kraken's stock-perp funding is not held) | to the register, next breadth sweep |
 
 - **Binding constraint:** an idea that pays above the bar in a low-leverage-demand year. **Work:** the HLP+LLP book,
-  pre-registered before its data are read; it is the only measured payer above the bar over the last 12 months with
-  a crash inside. **Lens:** who pays, and when (crash earner against calm earner).
+  pre-registered before its data are read; it is one of two measured payers above the bar over the last 12 months with
+  a crash inside (the other: hedged GM, 1.78 bp a day, +88 bp in the crash fortnight). **Lens:** who pays, and when (crash earner against calm earner).
 - **Not allowed:** HLP and LLP data after 2026-11-10 are R446's and R447's forward windows. They are not fetched or
   read before those reads (2027-02-08 and 2027-05-09).
 - **What could invalidate §6:** HLP's returns are fortnightly, so its daily path and intraday losses are invisible;
