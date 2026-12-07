@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-07T19:00:00+00:00",
+ "last_scored_hour": "2026-12-07T20:00:00+00:00",
  "days_ticketed": 67,
  "BIN": {
   "coverage": {
@@ -7,16 +7,21 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": 0.06401189926330536,
+  "market_mean_apr_now": 0.06061061017741263,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 4.504544078496717,
+    "apr": 4.43314642899774,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.765942760942077,
+    "apr": 0.7569649774995924,
+    "spot": false
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "apr": 0.26274646236439975,
     "spot": false
    },
    {
@@ -25,13 +30,8 @@
     "spot": false
    },
    {
-    "symbol": "BLESSUSDT",
-    "apr": 0.17205856470051611,
-    "spot": false
-   },
-   {
     "symbol": "AKEUSDT",
-    "apr": 0.1475293483963469,
+    "apr": 0.1286588476735536,
     "spot": false
    }
   ],
@@ -74,46 +74,46 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.14855499806193015
+    "apr": 0.1296966640984465
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 4.464801673693728
+    "apr": 4.393870003817332
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.12896666429393616
+    "apr": 0.11314999714159057
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.7622416697631706
+    "apr": 0.753603336603798
    }
   ],
-  "market_mean_apr_now": 0.19411626993738237,
+  "market_mean_apr_now": 0.19622515847580807,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 4.464801673693728,
+    "apr": 4.393870003817332,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.7622416697631706,
+    "apr": 0.753603336603798,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.17179333306557965,
+    "apr": 0.26304333076041075,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.14855499806193015,
+    "apr": 0.1296966640984465,
     "spot": true
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.12896666429393616,
+    "apr": 0.11314999714159057,
     "spot": true
    }
   ],
