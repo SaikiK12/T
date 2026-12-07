@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-07T07:00:00+00:00",
+ "last_scored_hour": "2026-12-07T08:00:00+00:00",
  "days_ticketed": 67,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.13346319943284665,
+  "market_mean_apr_now": -0.11113116049421973,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 2.984328812065845,
+    "apr": 2.9465805135744936,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6692116846534191,
+    "apr": 0.6705317674156202,
     "spot": false
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.26602781716671114,
-    "spot": false
-   },
-   {
-    "symbol": "JCTUSDT",
-    "apr": 0.24547831472470233,
+    "apr": 0.22107076645625057,
     "spot": false
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.1891843717021402,
+    "apr": 0.2152465881711881,
+    "spot": false
+   },
+   {
+    "symbol": "JCTUSDT",
+    "apr": 0.20486354712678198,
     "spot": false
    }
   ],
@@ -74,41 +74,41 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.26839666502079734
+    "apr": 0.22435333226894727
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 2.9825366937438957
+    "apr": 2.944698355568107
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.24527999938072753
+    "apr": 0.20525166533237402
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6662466700193667
+    "apr": 0.6679500039293392
    }
   ],
-  "market_mean_apr_now": -0.2675671106203652,
+  "market_mean_apr_now": -0.2303426413311109,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 2.9825366937438957,
+    "apr": 2.944698355568107,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6662466700193667,
+    "apr": 0.6679500039293392,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.26839666502079734,
+    "apr": 0.22435333226894727,
     "spot": true
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.24527999938072753,
+    "apr": 0.20525166533237402,
     "spot": true
    },
    {
