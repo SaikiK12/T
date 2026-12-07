@@ -1,32 +1,17 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-06T08:02:48.694020+00:00",
+ "updated": "2026-12-07T00:36:42.306797+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.87,
-  "hyperliquid": 1.0,
-  "mexc": 0.996
+  "gate": 0.973,
+  "hyperliquid": 0.994,
+  "mexc": 1.0
  },
  "data": {
-  "hyperliquid": {
-   "files": 216,
-   "failed": 2,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "PROMPT",
-    "PROVE"
-   ]
-  },
   "mexc": {
    "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "gate": {
-   "files": 860,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -40,6 +25,20 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 1,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "RSR"
+   ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -170,13 +169,13 @@
     "spread_in": 1.3522
    }
   ],
-  "scored_days": 45,
-  "late_days": 16,
-  "total": 0.010084323399999998,
-  "total_2x": 0.0072843234,
-  "total_3x": 0.004484323400000001,
-  "total_close": 0.014415734699999998,
-  "nw_t": 1.0848743524433722,
+  "scored_days": 46,
+  "late_days": 17,
+  "total": 0.009656776799999997,
+  "total_2x": 0.0068567768,
+  "total_3x": 0.004056776800000001,
+  "total_close": 0.013988188099999998,
+  "nw_t": 1.0282395840715863,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -249,13 +248,13 @@
     "spread_in": 0.1098
    }
   ],
-  "scored_days": 45,
-  "late_days": 16,
-  "total": 0.008237733700000001,
-  "total_2x": 0.0071877337,
-  "total_3x": 0.0061377337,
-  "total_close": 0.008625182399999999,
-  "nw_t": 1.455164603237231,
+  "scored_days": 46,
+  "late_days": 17,
+  "total": 0.0081832328,
+  "total_2x": 0.0071332328,
+  "total_3x": 0.0060832328,
+  "total_close": 0.008570681499999998,
+  "nw_t": 1.4446451339007504,
   "max_drawdown": -0.0008921547000000016,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -388,16 +387,16 @@
     "spread_in": 4.7035
    }
   ],
-  "scored_days": 45,
-  "late_days": 16,
-  "total": 0.0138136568,
-  "total_2x": 0.0091936568,
-  "total_3x": 0.0045736568,
-  "total_close": 0.0185487611,
-  "nw_t": 1.4216374075682356,
+  "scored_days": 46,
+  "late_days": 17,
+  "total": 0.013804918000000001,
+  "total_2x": 0.009184918,
+  "total_3x": 0.004564918,
+  "total_close": 0.018540022299999997,
+  "nw_t": 1.4147487024066947,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-06"
+ "last_day": "2026-12-07"
 }
