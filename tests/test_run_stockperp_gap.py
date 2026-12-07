@@ -137,6 +137,47 @@ class ChecksTest(unittest.TestCase):
         with self.assertRaises(R.Unreadable):
             R.check_files(sym)
 
+    def test_check_hashes_splits_reserved_rows(self):
+        import hashlib
+        with tempfile.TemporaryDirectory(dir=R.ROOT) as d:
+            rel = Path(d).relative_to(R.ROOT)
+            (Path(d) / "reserved").mkdir()
+            a, b = Path(d) / "a.txt", Path(d) / "reserved" / "b.txt"
+            a.write_text("a")
+            b.write_text("b")
+            h = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+            pre = Path(d) / "PREREG.md"
+            pre.write_text(f"| `{rel}/a.txt` | {h(a)} |\n| `{rel}/reserved/b.txt` | {'0' * 64} |\n")
+            self.assertEqual([p for p, _ in R.check_hashes(pre, reserved=False)], [f"{rel}/a.txt"])
+            with self.assertRaises(SystemExit):
+                R.check_hashes(pre, reserved=True)
+
+    def test_start_read_is_exclusive(self):
+        with tempfile.TemporaryDirectory() as d:
+            res = Path(d) / "results"
+            R.start_read(res)
+            self.assertTrue((res / ".read_started").exists())
+            with self.assertRaises(SystemExit):
+                R.start_read(res)
+
+    def test_drop_spikes(self):
+        with tempfile.TemporaryDirectory() as d:
+            t = R.CUTOFF_MS - np.arange(48, 0, -1) * 3600_000
+            pd.DataFrame({"t": t, "close": 100.0, "volume": 1.0}).to_parquet(Path(d) / "p.parquet", index=False)
+            rate = np.full(48, 1e-5)
+            rate[10] = -1e-2                      # an ex-date: shorts pay longs
+            pd.DataFrame({"t": t, "rate": rate}).to_parquet(Path(d) / "f.parquet", index=False)
+            t0, nd = int(t[0] // v1.DAY * v1.DAY), 3
+            kept = R.load_daily(Path(d) / "p.parquet", Path(d) / "f.parquet", "volume", 1, t0, nd)
+            gone = R.load_daily(Path(d) / "p.parquet", Path(d) / "f.parquet", "volume", 1, t0, nd, drop_spikes=True)
+            self.assertAlmostEqual(float(kept.cumf[-1] - gone.cumf[-1]), -1e-2, places=12)
+
+    def test_gap_by_month_and_t5(self):
+        g = R.gap_by_month(universe())
+        self.assertTrue(all(abs(v["mean_gap_pct"] + 15.0) < 1e-6 for v in g.values()))
+        self.assertTrue(math.isnan(R.t5(np.ones(9))))
+        self.assertGreater(R.t5(np.r_[np.ones(50), np.ones(50) * 1.1]), 10)
+
     def test_run_refuses_unfrozen_or_second_read(self):
         with tempfile.TemporaryDirectory() as d:
             lane = Path(d)

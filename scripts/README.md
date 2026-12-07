@@ -419,7 +419,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd.py`](run_xyzwknd.py): R462 xyzwknd_v1 runner, frozen in experiments/xyzwknd_v1/PREREG.md: fade the weekend move of trade.xyz US-equity perps (Hyperliquid HIP-3) from Sunday 19:00 New York to Sunday 22:00 (X1) or Monday ...
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 
-## Check: parity, audits and integrity (45)
+## Check: parity, audits and integrity (46)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -465,6 +465,7 @@ line is the first line of the script's own docstring.
 - [`check_wknd_depth.py`](check_wknd_depth.py): Weekend book depth of 24/7 stock perps: capacity of the closed-market fade class (descriptive, costs only).
 - [`check_wknd_power.py`](check_wknd_power.py): Power of the weekend fade, raw against a balanced (market-neutral) book, on R462's own weekends (descriptive).
 - [`verify_citations.py`](verify_citations.py): Mechanical check of a report's citations: does each cited file and line exist, and does the quoted text appear there? It turns verification of a Haiku room report from reading into a table, so the ...
+- [`verify_literature_edges.py`](verify_literature_edges.py): Independent mathematical & empirical verification suite for literature-sourced edges.
 - [`xfund_parity.py`](xfund_parity.py): lab.xfund (the Python twin of qx spread) against a frozen engine run's output on the archive.
 
 ## Build: tables, views and symbol maps (11)

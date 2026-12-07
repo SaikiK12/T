@@ -82,6 +82,8 @@ these commands inspect existing metadata without starting a research run:
 ```
 
 Zero-dependency stdlib structural and empirical checks (run in any Python 3.11+ checkout, including partial snapshots):
+(Note 2026-12-07: `repo_audit.py`, `edge_scan.py`, `basis_dislocation_audit.py`, `docs/ARCHIVE_INDEX.md` and
+`docs/reviews/axes_and_structure_audit_20261207.md`, added to this README by commit 8d539fca8, are not in the repository.)
 
 ```sh
 python3 scripts/repo_audit.py
