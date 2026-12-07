@@ -1,0 +1,5 @@
+{
+  "name": "Quant Lab Control Room",
+  "description": "Repository-backed control room for the quant research registry, registered experiments, provenance records, and verified literature edges.",
+  "requestFramePermissions": []
+}

@@ -32,8 +32,6 @@ chain below.
 - "Quand je parlais de mieux je parlais de la méthode et du rendement du edge ; tu me fais des comparaisons entre
   différentes choses sans me dire le rendement au jour possible." (2026-12-03 21:48, after a reel claiming +312% in a
   month)
-- "Continue tes recherches intensives de la meilleure des façons ; pose-toi toujours la question : est-ce que tu fais
-  ton truc le mieux possible, chaque action ou réflexion ?" (2026-12-07, after L091)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -237,9 +235,8 @@ not to add process.
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
-   - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
-     once the term the design leaves out (each venue's premium) is measured on open data. On stock perps, Kraken's
-     premium reversed the sign (L093). Check where each venue's day starts before trusting a loader.
+   - For a design gap, the sign comes from the design (long the floorless venue), never from a short window. Check
+     where each venue's day starts before trusting a loader.
    - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
@@ -302,11 +299,6 @@ not to add process.
   bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the worst month, and whether the
   window is in sample, recent or forward. "Better" means a higher net per day at the same risk. A t-stat or a verdict
   word without that line is not an answer.
-- **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
-  - Does a file the lab holds already answer it, in under an hour of my own work?
-  - What premise does it rest on, and has that premise been tested?
-  - Who reads it before the owner does? Only numbers a critic has read go into a message; the rest is named as
-    pending, without its figures.
 - **Say what was not checked.** Every result names its weakest link.
 - **Describe a book by what it holds and earns, measured,** not by the mechanism that found it: its daily positions
   (net share, legs, largest leg) for risk, and the quantity it harvests for return (L043, L047).

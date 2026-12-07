@@ -21,7 +21,8 @@ A pre-registered strategy-discovery lab for crypto perpetual futures.
 | See what is true now and what is next | [Status](docs/STATUS.md), then the [live methods queue](registry/methods.csv); [direction](docs/DIRECTION.md) keeps dated owner decisions |
 | See the whole lab in one screen | `python scripts/lab_board.py` (repo health, stale labels, data end dates, recorders, open forecasts, refresh queue) and the [refresh queue](registry/refresh_queue.csv) |
 | See the strategies, their evidence and the money calendar | [Strategy book](docs/strategies/STRATEGY_BOOK.md) (French), the [December decision](docs/reviews/december_decision_20261125.md), and the owner's lab map ([source](docs/guides/carte_du_lab.html)) |
-| See every research plan's answer and next step | [Family ledger](docs/reviews/family_ledger.md) |
+| See every research plan's answer and next step | [Family ledger](docs/reviews/family_ledger.md) and [Method dossiers (all 13 families)](docs/methods/README.md) |
+| See live authorities vs archived docs | [Authority & Archive Index](docs/ARCHIVE_INDEX.md) and [2026-12-07 Multi-Axis & Structure Audit](docs/reviews/axes_and_structure_audit_20261207.md) |
 | See how the work is done after a discovery | [Quant playbook](docs/QUANT_PLAYBOOK.md) |
 | Read an experiment's actual scope and result | [Experiment catalog](experiments/README.md), then its PREREG and FINDINGS |
 | Find a source, a reel or a research design | [Research folder guide](research/README.md) and the [intake guide](research/intake/README.md) |
@@ -80,6 +81,15 @@ these commands inspect existing metadata without starting a research run:
 .venv/bin/python -m lab integrity
 ```
 
+Zero-dependency stdlib structural and empirical checks (run in any Python 3.11+ checkout, including partial snapshots):
+
+```sh
+python3 scripts/repo_audit.py
+python3 scripts/edge_scan.py
+python3 scripts/basis_dislocation_audit.py
+python3 -m unittest discover -s tests -t . -v
+```
+
 - **The operator guide** holds environment installation, the complete test commands, explicit execution,
   paper-account examples and dashboard publication.
 - **Before writing:** read [AGENTS.md](AGENTS.md). Run the relevant checks, and the full suite before a code commit.
@@ -109,6 +119,8 @@ Read by task, not the whole list.
 
 ### 1. Live: status, rules and operations
 - [`STATUS.md`](docs/STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
+- [`ARCHIVE_INDEX.md`](docs/ARCHIVE_INDEX.md) **live**: strict boundary between live authorities and dated/historical `docs/*.md` files.
+- [`methods/README.md`](docs/methods/README.md) **live**: ladder dossiers covering all 13 research families (`vaults`, `flow`, `calendar_weekend`, `forced_flows`, `carry`, `gex`, `xsec_micro`).
 - [`QUANT_PLAYBOOK.md`](docs/QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
 - [`strategies/STRATEGY_BOOK.md`](docs/strategies/STRATEGY_BOOK.md) **live**: every strategy card, in French.
 - [`reviews/family_ledger.md`](docs/reviews/family_ledger.md) **live**: each research family's answer and next step.
@@ -209,6 +221,9 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Multi-axis edge audit, engine fixes & structure review, 2026-12-07](docs/reviews/axes_and_structure_audit_20261207.md):
+    yield-first ranking across all 13 families, L088 5-venue open-convention audit, Book B `top_vs_crowd` neglect,
+    crash-day cross-venue convexity barbell, Rust `qx` engine fixes, and workflow/checkout remediation.
   - [Is dYdX a fourth floorless venue? 2026-11-24](docs/reviews/dydx_premise_20261124.md): no. Cross markets are
     floorless but premium-driven, isolated markets have a floor, and the venue trades $42M a day.
   - [Self-review of my research choices, 2026-11-23](docs/reviews/self_review_20261123.md): outcomes by lens for R507-R525,
