@@ -11,6 +11,49 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L093 · 2026-12-07 · The design gave a sign, the open set reversed it; and a correlation guard passed two instruments
+- **What happened.** R547's first draft went long Kraken and short trade.xyz on stock perps, on the crypto design gap
+  (R507/R508: Kraken has no interest term, so it should be cheaper for longs). Two critics found eleven and nine
+  must-fix items (`docs/reviews/room_20261207/critic_r547_prereg.md`, `critic_r548_prereg.md`). Before spending
+  Kraken's never-read reserved sample, I measured the same quantities on the open set, which R525 had already read
+  (`experiments/stockperp_gap_v1/pilot_open/pilot.json`):
+  - Kraken's stock-perp longs paid 13.8-44.6%/yr (mean 28.4) and xyz's 2.0-9.5 (mean 7.1). The design formula holds,
+    but its premise (Kraken's premium near zero) does not: retail leverage demand passes straight through Kraken's
+    premium, while xyz caps its longs near the half floor. The side reversed: short Kraken, long xyz.
+  - SKHY (Kraken) against SKHX (xyz) passed R275's identity guard (return correlation ≥ 0.9) at a price ratio of 0.14.
+    It is another instrument, and its price legs lost 2.97% of a slot in 52 days.
+  - I also withdrew R548 (HLP+LLP pair): its power was about 0.14, not the 0.4 I had asserted, and its level was
+    LLP's.
+- **What surprised me.** "The sign comes from the design" (CLAUDE.md step 4) assumed that the term the design leaves
+  out is small. Here it was the whole effect. Ten minutes on open data would have shown it before the draft, the
+  critic and the hashing.
+- **What I do differently.**
+  - Before a reserved or forward read, measure the mechanism's terms (each venue's level, the premium, the cadence,
+    the units) on the open part of the same venues. The open set designs the test, and the reserved set decides it.
+  - A design sign is a prediction of the formula's terms, so each term is checked on open data first.
+  - Identity is a level and a currency, not only a correlation: the level check now sits beside the guard in R547.
+- **Instruction it changes:** CLAUDE.md step 4, "For a design gap, the sign comes from the design": the design's
+  sign holds only after its omitted term (the premium) has been measured on open data. That sentence is amended. The
+  correlation guard's blind spot goes to `registry/refresh_queue.csv` for the lab's other carry lanes.
+
+## L092 · 2026-12-07 · I checked the claim's own lane, not the lanes that consume it
+- **What happened.** The owner pasted Gemini's claim that Book B (top traders short against the crowd) was a "buried"
+  +17.6 bp a day. I checked R198's holdout and R200's forward rule, and answered that the number was right and that
+  R200 would decide it on 12-29.
+  - The decisive facts were in two other held files, which I opened only later:
+    - `experiments/venue_gap_v1/FINDINGS.md:46-49`: LAB and BEAT carry 42% of B's holdout gross;
+    - `experiments/flow_hl_v1/FINDINGS.md:3,48-52`: on the coins Hyperliquid lists, B made −0.72 bp a day (t −0.22)
+      and R448 stopped it. LAB and BEAT are on neither Hyperliquid nor Lighter.
+  - So the reachable crypto version of Book B is already NULL; R200 reads it on Binance prices only. Its stock-perp
+    version on trade.xyz (R451) made +7.6% in 41 days (t 1.26) with a trimmed mean near 0, and runs forward.
+- **What surprised me.** It is L091's first question ("does a held file already answer it?"), broken the same day it
+  was written. The registry note of R200 did not mention R448; R448's own row names R200 ("Feeds R200's decision
+  group").
+- **What I do differently.** Before answering about a lane, I grep the registry for its id in other rows'
+  notes (`grep -n "R200" registry/rounds.csv`). The lanes that consume a result hold what it is worth to the owner.
+- **Instruction it changes:** none new; it is the "Each action, the best way?" habit added today, first question.
+  The grep is the concrete form.
+
 ## L091 · 2026-12-07 · I chose a route on a premise I could have tested in ten minutes, and sent the owner numbers before the critic
 - **What happened.**
   - To find an edge above 1.5 bp a day, I chose "widen the house vaults" because their payer "does not depend on

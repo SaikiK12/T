@@ -231,3 +231,7 @@
 > House / LP Vaults + Stress-Dislocation Barbell: In 2026, non-carry LP vaults (HLP 2.92, LLP 2.96, LIT+LLP 2.68 at 3x, GMX GM ETH 1.97 bp/day) beat decaying BTC carry (0.80 bp/day), but suffer cascade-day drawdowns (LLP −5.35% on 2025-10-11). Our strictly causal audit of experiments/adlstress_v1/raw/ shows naive normal-day basis reversion is half stale-close illusion and cost-killed at taker fees, but on the 2025-10-10 crash day (|basis| >= 100 bp, n = 106), honest open[+1h] → close[+1h] earned +508.5 bp mean (+176.7 bp median; +424.5 bp net at 3x taker) and still +78.2 bp entering a full hour late — a direct positive-convexity stress hedge for vaults (needs a multi-crash 2021–2026 PREREG in the full repo before money).
 > Closed-Market Weekend Fades & L088 Venue Cleanliness: Balanced weekend oracle fades (trade.xyz B3 +22–52 bp/wknd, Lighter B2 +33.3 bp/wknd at 3x) remain strong non-carry payers. Our 5-venue candle-open audit confirmed MEXC is 100.0% L088-contaminated (open[t] == close[t-1] on every 1d/1h bar) while KuCoin (10.5%), Gate (10.8%), and Hyperliquid (1.5%–9.1%) are clean — unblocking KuCoin resting-order carry testing (C1).
 
+## 2026-12-07 18:26 UTC
+
+> Okay donc continue tes recherches intensive de la meilleure des façons pose toi tjr la question est ce que tu fais ton truc le mieux possible chaque actions ou réflexion
+
