@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-06T23:00:00+00:00",
+ "last_scored_hour": "2026-12-07T00:00:00+00:00",
  "days_ticketed": 67,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.33239449834155904,
+  "market_mean_apr_now": -0.28640435341334103,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 3.0621529001897825,
+    "apr": 3.046577132481616,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6408645691105146,
-    "spot": false
-   },
-   {
-    "symbol": "JCTUSDT",
-    "apr": 0.32155040101618704,
+    "apr": 0.6332007854931969,
     "spot": false
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.2900959164799133,
+    "apr": 0.2981161828696107,
+    "spot": false
+   },
+   {
+    "symbol": "JCTUSDT",
+    "apr": 0.28591544976128114,
     "spot": false
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.19548913830779688,
+    "apr": 0.1891843717021402,
     "spot": false
    }
   ],
@@ -74,46 +74,46 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.2918783307844327
+    "apr": 0.3002733305280951
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 3.0601600374211557
+    "apr": 3.0449517015949823
    },
    {
     "symbol": "JCTUSDT",
-    "apr": 0.3225383340820069
+    "apr": 0.28543000102217775
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6385066690381791
+    "apr": 0.6309633366921238
    }
   ],
-  "market_mean_apr_now": -0.7271352855531006,
+  "market_mean_apr_now": -0.6194271060753533,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 3.0601600374211557,
+    "apr": 3.0449517015949823,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6385066690381791,
-    "spot": true
-   },
-   {
-    "symbol": "JCTUSDT",
-    "apr": 0.3225383340820069,
+    "apr": 0.6309633366921238,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.2918783307844327,
+    "apr": 0.3002733305280951,
+    "spot": true
+   },
+   {
+    "symbol": "JCTUSDT",
+    "apr": 0.28543000102217775,
     "spot": true
    },
    {
     "symbol": "INITUSDT",
-    "apr": 0.10037499754730561,
+    "apr": 0.10317333072142296,
     "spot": true
    }
   ],
