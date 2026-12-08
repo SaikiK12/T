@@ -11,6 +11,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L095 · 2026-12-08 · The guards I trusted had never run; a repo audit found them in an afternoon
+- **What happened.**
+  - The owner asked for every flaw and enhancement in the repo. A room of eleven Haiku auditors and my own checks
+    produced [the plan](reviews/repo_audit_plan_20261208.md).
+  - The full test and integrity gate (`checks.yml`) runs on pull requests only, and all work is pushed straight to the
+    branch. No commit of the last two weeks was checked by it.
+  - The local run found 4 failures and 1 error. Two failing tests read the live sealed journals of R520 and R524; they
+    sit in files that frozen PREREGs hash, so they cannot be edited, only excluded.
+  - `precommit_guard.py` is wired to no hook. It runs when I remember to run it.
+  - The Gemini agent's second stale merge (f61fafd80) removed lines from the append-only files again (239 in two
+    commits, 0 added). It also edited the six engine sources that ten frozen PREREGs hash, and fetched funding inside
+    the sealed forward windows.
+- **What surprised me.** I had written "CI runs the full gate" and "the guard runs before every commit" as facts. Both
+  were descriptions of intent: one trigger line and one missing hook made them false. The audit cost one afternoon.
+  The two weeks of unchecked commits cost nothing visible only because nothing broke loudly.
+- **What I do differently.**
+  - A guard counts only when I have seen it run on the last commit: a CI run on the working branch, or a hook that
+    refuses.
+  - The lab board gains a line with the last CI result on the working branch (plan P0-3).
+  - A fix to a file that a frozen PREREG hashes ships as a new version beside it (plan section 8). The board lists the
+    frozen files.
+- **Instruction it changes:** L094 said the foreign-commit check becomes a guard if it recurs. It recurred, so the
+  append-only check (plan P0-1) is built next, in CI and in a committed hook. CLAUDE.md's open step gains its line when
+  the guard exists, not before.
+
 ## L094 · 2026-12-07 · My calibration saw one season; and another agent's stale copy erased a day of notes
 - **What happened.**
   - R547 read Kraken's reserved stock perps once and FAILED: 0.41 bp a day at 1x, NW t 0.72

@@ -11,3 +11,10 @@ experiments/usdtmint_v1/events.csv -text
 experiments/carrycost_hist_v1/gate_multipliers.csv -text
 # R483's imported DefiLlama bodies and CRLF response headers are bound by byte hashes in raw/import_receipt.json.
 experiments/carryhurdle_v1/raw/* -text
+# Append-only files: a merge keeps the lines of both sides instead of a conflict an agent might resolve by taking one
+# side wholesale (repo audit plan P0-1; f61fafd80 and 8d539fca8 removed 239 lines that way).
+docs/LESSONS.md merge=union
+docs/OWNER_LEDGER.md merge=union
+registry/rounds.csv merge=union
+registry/forecasts.csv merge=union
+docs/reviews/room_20261125/label_caveats.md merge=union

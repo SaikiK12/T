@@ -1,0 +1,7 @@
+#!/bin/sh
+# Lab pre-commit hook (repo audit plan P0-1, L095). Enable once per clone: git config core.hooksPath .githooks
+# It refuses accidental damage (precommit_guard.py) and removed lines in append-only files (append_only_check.py).
+root="$(git rev-parse --show-toplevel)"
+py="$root/.venv/bin/python"; [ -x "$py" ] || py=python3
+"$py" "$root/scripts/precommit_guard.py" || exit 1
+"$py" "$root/scripts/append_only_check.py" || exit 1

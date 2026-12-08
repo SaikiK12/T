@@ -1,6 +1,6 @@
 # Status: what is true now
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; the summary's head updated 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-08, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -13,12 +13,18 @@
   - Les coffres « maison » sont les seuls payeurs mesurés au-dessus de la barre en 2026 : LLP 2,99 pb par jour,
     HLP + LLP moitié-moitié 2,97 (3,34 sur 12 mois crash compris), GM couvert 1,78 sur 12 mois. Tout est dans
     l'échantillon. La plupart suivent le funding du marché ; HLP gagne pendant les crashs, LLP y perd
-    ([page](reviews/approach_yield_20261203.md) §6). R548 enregistre la paire avant sa lecture du 08-02-2027.
+    ([page](reviews/approach_yield_20261203.md) §6). R548, qui devait tester la paire, a été retiré faute de
+    puissance (aucune ligne au registre) ; la paire HLP + LLP sera décrite, sans verdict, à la lecture de R446 le 08-02-2027.
   - Le « Book B » cité par Gemini : 17,6 pb par jour à 3x sur les pièces de Binance (fenêtre de test), mais LAB et
     BEAT en portent 42 %, et sur les pièces d'Hyperliquid il fait −0,72 pb (R448, arrêté). Sa version sur les perps
     d'actions de trade.xyz (R451) tourne en papier.
-  - R547 teste l'écart de conception sur les perps d'actions (Kraken sans terme d'intérêt contre trade.xyz) sur
-    l'échantillon réservé de Kraken, jamais lu. L'accès EEE aux perps xStocks de Kraken n'est pas tranché.
+  - R547 (écart de conception sur les perps d'actions, Kraken contre trade.xyz, échantillon réservé de Kraken lu une
+    fois le 07-12) : **ÉCHEC**, 0,41 pb par jour à 1x (0,08 € par jour sur 2 000 €), sous le cash ; TSLA en porte
+    0,38. L'écart a changé de signe en juillet 2026 ([FINDINGS](../experiments/stockperp_gap_v1/FINDINGS.md)).
+- **08-12-2026, audit complet du dépôt :** [plan](reviews/repo_audit_plan_20261208.md). Les urgences avant la
+  lecture du 13-12 : deux agents sur une branche (239 lignes effacées des fichiers en ajout seul), des fenêtres
+  scellées téléchargées par les scripts de Gemini, une CI qui ne tourne jamais sur la branche de travail, le
+  moteur gelé modifié, et des lectures de décembre sans exécution planifiée.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

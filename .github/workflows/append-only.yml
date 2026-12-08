@@ -1,0 +1,46 @@
+name: Append-only files
+# Refuses a push or pull request that removes lines from the lab's append-only files (repo audit plan P0-1, L095).
+# It runs only when one of them changes, so the bot's journal ticks do not trigger it.
+on:
+  push:
+    paths:
+      - docs/LESSONS.md
+      - docs/OWNER_LEDGER.md
+      - docs/GATES.md
+      - registry/rounds.csv
+      - registry/forecasts.csv
+      - docs/reviews/room_20261125/label_caveats.md
+  pull_request:
+    paths:
+      - docs/LESSONS.md
+      - docs/OWNER_LEDGER.md
+      - docs/GATES.md
+      - registry/rounds.csv
+      - registry/forecasts.csv
+      - docs/reviews/room_20261125/label_caveats.md
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: append-only-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          fetch-depth: 0
+      - name: No protected line removed
+        env:
+          EVENT: ${{ github.event_name }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          # a pull request is checked out as its merge with the base, so base..HEAD is exactly the PR's change
+          if [ "$EVENT" = "pull_request" ]; then base="$PR_BASE"; head="HEAD";
+          elif [ "$EVENT" = "push" ]; then base="$PUSH_BEFORE"; head="$HEAD_SHA";
+          else base="$(git rev-parse HEAD~1)"; head="HEAD"; fi
+          python3 scripts/append_only_check.py "$base" "$head"

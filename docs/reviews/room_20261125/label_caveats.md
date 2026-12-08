@@ -104,3 +104,13 @@ it is listed here.
 - **R498:** final status read 2026-12-01 03:22 UTC; verdict MAKER_ROUTE by the frozen rule
   (`experiments/gatefill_fwd/FINDINGS.md`). The registry row stays as written (append-only); this line records that
   the lane is decided and its writer only settles from now on.
+
+## R391 reserved_batch2: CONFIRMED in the registry, "PASS, but small" in its FINDINGS (added 2026-12-08, repo audit T1-3)
+- **Row:** `registry/rounds.csv` R391 says `DONE,CONFIRMED`. Its FINDINGS opens "**Verdict: PASS, but small.**"
+  (`experiments/reserved_batch2/FINDINGS.md:3`): +2.48 %/yr at 1x, top 10 days 95% of the sum, costs not measured on
+  those coins.
+- **Audit note in the same FINDINGS (H1, 2026-11-04):** the engine counted a dYdX or Lighter day as fresh only when the
+  coin traded in the 23:00 hour, so the book read KuCoin and few dYdX or Lighter days.
+- **What it means:** read R391 as a small gate-1 pass on mostly KuCoin pairs, not as a confirmation of R275 on the three
+  long tails. `docs/STATUS.md` cites it as evidence; the caveat applies there too. The reads table in `docs/GATES.md`
+  now lists the batch (KuCoin, dYdX and Lighter 1/4).

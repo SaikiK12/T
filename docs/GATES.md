@@ -85,9 +85,13 @@ waiting for forward days. Each is spent in scheduled batches, never by a single 
 | Batch | Round | Frozen | Reads | Candidates | Read on |
 |---|---|---|---|---|---|
 | 1 | R286 `experiments/reserved_batch1` | 2026-10-21 | 2020 1/4, Gate 1/4, MEXC-only 1/4 (KuCoin and dYdX 0/4) | 10 | on or after 2026-11-03 |
+| 2 | R391 `experiments/reserved_batch2` | 2026-11-03 | KuCoin 1/4, dYdX 1/4, Lighter 1/4 long tail, paired with MEXC (the engine's freshness rule kept dYdX out of every trade: audit 2026-11-04 in its row) | 1 | 2026-11-03 22:22 UTC |
+| 3 | R392 `experiments/reserved_batch3` | 2026-11-10 | 2020 2/4, Gate 2/4 | 3 | 2026-11-10 03:15 UTC |
 | Kraken 1 | R547 `experiments/stockperp_gap_v1` | 2026-12-07 | Kraken 1/4 (twelve contracts: nine stocks decide; gold, copper, EUR reported) | 1 (C1; R275's book and a spike sensitivity reported, not candidates) | one run, after the freeze |
 
 Batches 2 (R391) and 3 (R392) are in `registry/rounds.csv`; this table was not updated for them (noted 2026-12-07).
+Their rows were added on 2026-12-08 from `registry/rounds.csv` (R391, R392) and `experiments/reserved_batch2/FINDINGS.md:8`
+(repo audit T1-4). Reads so far: 2020 2/4, Gate 2/4, MEXC-only 1/4, KuCoin 1/4, dYdX 1/4, Lighter 1/4, Kraken 1/4.
 
 ## Rules for gate 2
 - `go_real()` at the PREREG's day count, never earlier. It leaves NaNs unscored, blocks on infinite returns, and
