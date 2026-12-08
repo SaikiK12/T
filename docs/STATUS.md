@@ -28,8 +28,10 @@
 - **08-12-2026 (soir), les deux pistes tirées du travail de Gemini et la sauvegarde des lectures :**
   - Décote des LST sur Binance (GE1, pilote non enregistré, historique jusqu'au 18-11) : en complément d'un capital
     au repos, +0,16 à +0,48 pb par jour avant frais (0,03-0,10 € par jour sur 2 000 €), entre −0,78 et +0,11 pb aux
-    frais normaux de Binance. **Ouvert, limité par les frais** ; aucun papier avant le vrai barème et un rejeu en
-    ordres passifs. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
+    frais normaux de Binance. **Plutôt fermé aux frais de détail** : le barème lu sur Binance (0,075-0,10 % par
+    côté, sans promotion) laisse au mieux +0,27 pb même en ordres passifs, sous les 0,39 nécessaires. Depuis le
+    11-10-2025, Binance Margin évalue WBETH et BNSOL au taux de conversion, ce qui supprime les ventes forcées du
+    10-10 sur Margin. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
     ([page](reviews/lst_discount_count_20261208.md)). Le seul gros gain, le 10-10-2025 (−80 % dans l'heure), relève de M073.
   - PT Pendle tenus à l'échéance (GE2) : un relevé quotidien de tous les marchés tourne depuis le 08-12 (branche
     `claude/pendle-data`). L'historique de l'API efface les marchés en faillite, donc seul ce relevé est sans biais.

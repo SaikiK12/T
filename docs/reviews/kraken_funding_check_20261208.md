@@ -60,8 +60,14 @@ small coins (PF_MOGUSD 2,497, PF_NEIROUSD 2,017, PF_OPENUSD 716).
   ±0.25% an hour is a payment of more than 6% a day, so the books' small-coin legs could pay or receive twice as much
   in a squeeze. That is a tail to size, not a mean to re-estimate.
 
+## The page, read the same day
+The room's reader (`docs/reviews/room_20261208/reader_funding_formulas.md`) fetched Kraken's linear perpetual
+specification (support.kraken.com/gb/articles/4844359082772): the rate is the averaged premium times a multiplier,
+with "Permissible range per 1 hours: [-0.5%, +0.5%]" and "no 'dampening' of rates", paid "Every 1 hour at the
+end of the hour". No interest term in the formula paragraph. The page and the prints agree, and the page's range
+is the post-June cap.
+
 ## Not checked
-- Kraken's own announcement of the change (the room's reader of funding formulas is asked for the formula page; an
-  announcement of the cap is the next fetch).
+- Kraken's announcement of the cap change (its date is measured above, its wording is not read).
 - Whether the "relative" rate in the held files is per hour for every contract (the step between prints is one hour).
 - The premium itself: without the premium series, the check shows the absence of a pin, not the formula's exact form.

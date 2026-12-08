@@ -139,3 +139,23 @@ hour's close. The week of 2025-10-09..16 is left out here and shown in Table 3.
 - **The window.** WBETH 2023-2026 and BNSOL 2024-2026 are short and in sample; episodes thinned from 37 in 2023 to 8 in
   2026 on WBETH -15/-3 (Table 1).
 - **The tail figures rest on one event and on M073's secondary source.**
+
+## Addendum, same day: the fee and the collateral rule, read on Binance's pages
+Room reader `docs/reviews/room_20261208/reader_binance_lst_fees.md`; the two decisive pages re-fetched and checked by
+me on 2026-12-08.
+- **The fee.** Binance's spot fee page, regular user: "0.100% / 0.100%" (maker / taker), and "0.07500% / 0.07500%"
+  with the BNB discount (https://www.binance.com/en/fee/trading; column labels inferred from the header order). The
+  reader found no current promotion on WBETH/ETH or BNSOL/SOL; the only one, zero maker fee on WBETH/ETH, ran
+  2023-11-23 to 2023-12-22. So a retail round trip is 15 bp (BNB) or 20 bp, maker or taker alike, as assumed above.
+- **At that fee, no rung clears the bar.** The best taker row adds +0.11 bp a day at 15 bp (Table 2). The maker upper
+  bound, every fill at the bid and the ask, is (1,460.5 − 15 × 74) / 1,285 days = +0.27 bp a day on WBETH -15/-3.
+  Both are below the 0.39 the overlay needs.
+- **The collateral rule changed the day after the crash.** "Binance Margin will update the price source of WBETH/ETH
+  and BNSOL/SOL from Binance spot price to conversion ratio", "Effective from 2025-10-11 14:00 (UTC) onwards"
+  (announcement published 2025-10-06, https://www.binance.com/en/support/announcement/detail/d6deec042d784b6ba5d8710a8c69d79d).
+  The spot WBETHUSDT and BNSOLUSDT components went from 20% and 30% of the price index to 0%. A depeg on the spot pair
+  no longer marks Margin collateral down, which removes the forced selling of 2025-10-10 on Margin. The reader found
+  no page for Futures, Portfolio Margin or Loans.
+- **Status: leaning closed at retail fees** for the regular capture, with the route written beside it: a fee tier near
+  zero (a VIP tier this stake will not reach, or a new promotion on the pair). The tail stays M073's, with its supply
+  now lower on Margin. F133 (P 0.10) stands; it resolves only if a registered test is ever run.
