@@ -1,0 +1,3013 @@
+{
+  "mode": "PARALLEL_PAPER_ARENA_ONLY",
+  "real_orders_enabled": false,
+  "owner_approval_required": true,
+  "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+  "last_tick_utc": "2026-12-08T15:13:32.590103+00:00",
+  "tick_count": 3,
+  "scored_utc_dates": [
+    "2026-12-08"
+  ],
+  "capital_eur_per_lane": 2000.0,
+  "lanes_map": {
+    "L01_MASTER_DEEP_D8": {
+      "id": "L01_MASTER_DEEP_D8",
+      "name": "Master Deep Portfolio (Total w/ Cash)",
+      "category": "proven_core",
+      "description": "92% Deepened 12C HL/KF/LT Carry (2.4x SafeCap + $100k M006 impact) + 8% Omega^{DSV-CONV} + 45% unpledged cash @ 3.80%",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9496,
+      "historical_oos_1x_bp_day": 4.79,
+      "historical_ann_pct": 16.47,
+      "historical_mdd_pct": 0.91,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8173,
+      "nav_2x_eur": 1996.6469,
+      "nav_3x_eur": 1995.4765,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1677,
+      "cumulative_net_1x_pct": -0.1091,
+      "cumulative_net_2x_pct": -0.1677,
+      "cumulative_net_3x_pct": -0.2262,
+      "accrued_gross_yield_eur": 0.002904,
+      "mtm_pnl_eur": -1.0152,
+      "cumulative_cost_1x_eur": 1.1704,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2227
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.6647
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1053
+        },
+        {
+          "id": "SLEEVE_B_OMEGA_DSV",
+          "instrument": "Omega^{DSV-CONV} BTC/ETH (11% exp)",
+          "capital_eur": 160.0,
+          "live_yield_apr_pct": 1.45,
+          "raw_spread_bp_day": 0.397,
+          "mtm_eur": -0.0225
+        },
+        {
+          "id": "UNPLEDGED_TBILL_CASH",
+          "instrument": "Unpledged Collateral Cash (45% @ 3.80%)",
+          "capital_eur": 900.0,
+          "live_yield_apr_pct": 3.8,
+          "raw_spread_bp_day": 0.468,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.6596,
+          "rr_2x_bp": 5.67
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.6002,
+          "rr_2x_bp": 5.573
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.6469,
+          "rr_2x_bp": 5.247
+        }
+      ],
+      "_dsv_meta": {
+        "entry_btc": 46852.0,
+        "entry_eth": 1422.0
+      },
+      "live_run_rate": {
+        "gross_apr_pct": 27.06,
+        "gross_bp_day": 7.414,
+        "est_cost_1x_bp_day": 1.084,
+        "net_1x_bp_day": 6.33,
+        "net_2x_bp_day": 5.247,
+        "net_3x_bp_day": 4.163,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.1677,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L02_MASTER_DEEP_EXCESS_D7": {
+      "id": "L02_MASTER_DEEP_EXCESS_D7",
+      "name": "Master Deep Portfolio (Pure Excess)",
+      "category": "proven_core",
+      "description": "92% Deepened 12C HL/KF/LT Carry (2.4x SafeCap) + 8% Omega^{DSV-CONV}, 0% cash yield (pure alpha)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.8866,
+      "historical_oos_1x_bp_day": 4.32,
+      "historical_ann_pct": 14.76,
+      "historical_mdd_pct": 0.93,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8171,
+      "nav_2x_eur": 1996.6467,
+      "nav_3x_eur": 1995.4763,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1677,
+      "cumulative_net_1x_pct": -0.1091,
+      "cumulative_net_2x_pct": -0.1677,
+      "cumulative_net_3x_pct": -0.2262,
+      "accrued_gross_yield_eur": 0.002721,
+      "mtm_pnl_eur": -1.0152,
+      "cumulative_cost_1x_eur": 1.1704,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2227
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.6647
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1053
+        },
+        {
+          "id": "SLEEVE_B_OMEGA_DSV",
+          "instrument": "Omega^{DSV-CONV} BTC/ETH (11% exp)",
+          "capital_eur": 160.0,
+          "live_yield_apr_pct": 1.45,
+          "raw_spread_bp_day": 0.397,
+          "mtm_eur": -0.0225
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.6596,
+          "rr_2x_bp": 5.202
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.6001,
+          "rr_2x_bp": 5.105
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.6467,
+          "rr_2x_bp": 4.778
+        }
+      ],
+      "_dsv_meta": {
+        "entry_btc": 46852.0,
+        "entry_eth": 1422.0
+      },
+      "live_run_rate": {
+        "gross_apr_pct": 25.35,
+        "gross_bp_day": 6.945,
+        "est_cost_1x_bp_day": 1.084,
+        "net_1x_bp_day": 5.862,
+        "net_2x_bp_day": 4.778,
+        "net_3x_bp_day": 3.695,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.1677,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L03_CROWN_CARRY_12C_24X_D5": {
+      "id": "L03_CROWN_CARRY_12C_24X_D5",
+      "name": "Crown Carry 12C (3-Slot, 2.4x SafeCap)",
+      "category": "deepened_carry",
+      "description": "Standalone Phi^{PERSIST-12C} on R526-admitted HL/KF/LT, 3 slots, Carver 1/3 hysteresis, M031 2.4x cap, M006 impact",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9053,
+      "historical_oos_1x_bp_day": 3.45,
+      "historical_ann_pct": 15.03,
+      "historical_mdd_pct": 0.81,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.6518,
+      "nav_2x_eur": 1996.3796,
+      "nav_3x_eur": 1995.1074,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.181,
+      "cumulative_net_1x_pct": -0.1174,
+      "cumulative_net_2x_pct": -0.181,
+      "cumulative_net_3x_pct": -0.2446,
+      "accrued_gross_yield_eur": 0.002957,
+      "mtm_pnl_eur": -1.079,
+      "cumulative_cost_1x_eur": 1.2722,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2421
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.7225
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1145
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.456,
+          "rr_2x_bp": 5.619
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.4003,
+          "rr_2x_bp": 5.514
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.3796,
+          "rr_2x_bp": 5.159
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 27.43,
+        "gross_bp_day": 7.515,
+        "est_cost_1x_bp_day": 1.178,
+        "net_1x_bp_day": 6.337,
+        "net_2x_bp_day": 5.159,
+        "net_3x_bp_day": 3.981,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.181,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L04_CARRY_12C_4SLOTS_1X_D4": {
+      "id": "L04_CARRY_12C_4SLOTS_1X_D4",
+      "name": "Deep Carry 12C (4-Slot, 1.0x Unlevered)",
+      "category": "deepened_carry",
+      "description": "Highest DSR(92)=0.9903 unlevered 4-slot 12C HL/KF/LT carry; zero liquidation risk",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9903,
+      "historical_oos_1x_bp_day": 1.63,
+      "historical_ann_pct": 6.82,
+      "historical_mdd_pct": 0.25,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0684,
+      "nav_2x_eur": 1998.5384,
+      "nav_3x_eur": 1998.0084,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.0731,
+      "cumulative_net_1x_pct": -0.0466,
+      "cumulative_net_2x_pct": -0.0731,
+      "cumulative_net_3x_pct": -0.0996,
+      "accrued_gross_yield_eur": 0.001173,
+      "mtm_pnl_eur": -0.4028,
+      "cumulative_cost_1x_eur": 0.53,
+      "turnover_events_total": 4,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 9.12,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.0756
+        },
+        {
+          "id": "UNI_SHL_LKF",
+          "instrument": "UNI SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 9.27,
+          "raw_spread_bp_day": 5.078,
+          "mtm_eur": -0.0657
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 12.16,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.2258
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 13.01,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.0358
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "UNI",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 3.9088,
+          "entry_long_px": 3.90983694099,
+          "current_short_px": 3.9012,
+          "current_long_px": 3.90120807628,
+          "live_spread_bp_day": 5.078,
+          "live_spread_apr_pct": 18.54,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.94,
+          "rr_2x_bp": 2.396
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.9075,
+          "rr_2x_bp": 2.363
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.5384,
+          "rr_2x_bp": 2.253
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 10.89,
+        "gross_bp_day": 2.983,
+        "est_cost_1x_bp_day": 0.365,
+        "net_1x_bp_day": 2.618,
+        "net_2x_bp_day": 2.253,
+        "net_3x_bp_day": 1.887,
+        "m006_impact_bp_day": 0.071,
+        "active_slots": 4,
+        "target_slots": 4
+      },
+      "current_drawdown_2x_pct": 0.0731,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L05_CARRY_12C_3SLOTS_1X_D3": {
+      "id": "L05_CARRY_12C_3SLOTS_1X_D3",
+      "name": "Deep Carry 12C (3-Slot, 1.0x Unlevered)",
+      "category": "deepened_carry",
+      "description": "Unlevered 3-slot 12C HL/KF/LT carry with AR(1) persistence + Carver 1/3 hysteresis",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.968,
+      "historical_oos_1x_bp_day": 1.68,
+      "historical_ann_pct": 7.11,
+      "historical_mdd_pct": 0.34,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0216,
+      "nav_2x_eur": 1998.4916,
+      "nav_3x_eur": 1997.9616,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.0754,
+      "cumulative_net_1x_pct": -0.0489,
+      "cumulative_net_2x_pct": -0.0754,
+      "cumulative_net_3x_pct": -0.1019,
+      "accrued_gross_yield_eur": 0.001232,
+      "mtm_pnl_eur": -0.4496,
+      "cumulative_cost_1x_eur": 0.53,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 9.12,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.1009
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 12.16,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.301
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 13.01,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.0477
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.94,
+          "rr_2x_bp": 2.57
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.9168,
+          "rr_2x_bp": 2.527
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.4916,
+          "rr_2x_bp": 2.379
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 11.43,
+        "gross_bp_day": 3.131,
+        "est_cost_1x_bp_day": 0.376,
+        "net_1x_bp_day": 2.755,
+        "net_2x_bp_day": 2.379,
+        "net_3x_bp_day": 2.002,
+        "m006_impact_bp_day": 0.082,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.0754,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L06_ALL_WEATHER_4PAYER": {
+      "id": "L06_ALL_WEATHER_4PAYER",
+      "name": "All-Weather 4-Payer Core",
+      "category": "proven_core",
+      "description": "35% Gains/Hedged GMX + 30% Hedged SOL LST + 20% Pendle PT + 15% Opportunistic Carry (>=20% APR)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.912,
+      "historical_oos_1x_bp_day": 2.75,
+      "historical_ann_pct": 10.1,
+      "historical_mdd_pct": 1.4,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.2223,
+      "nav_2x_eur": 1994.4429,
+      "nav_3x_eur": 1991.6635,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2779,
+      "cumulative_net_1x_pct": -0.1389,
+      "cumulative_net_2x_pct": -0.2779,
+      "cumulative_net_3x_pct": -0.4168,
+      "accrued_gross_yield_eur": 0.001684,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.7794,
+      "turnover_events_total": 6,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "4P_GAINS",
+          "instrument": "Gains Arbitrum gUSDC",
+          "capital_eur": 350.0,
+          "notional_eur": 350.0,
+          "entry_cost_1x_bp": 15.0,
+          "live_yield_apr_pct": 18.45,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_GMX_ETH",
+          "instrument": "GMX ETH-USDC + 0.5x Short HL ETH",
+          "capital_eur": 175.0,
+          "notional_eur": 131.25,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 12.02,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_GMX_BTC",
+          "instrument": "GMX WBTC-USDC + 0.5x Short HL BTC",
+          "capital_eur": 175.0,
+          "notional_eur": 131.25,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 19.92,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_SOL_LST",
+          "instrument": "JitoSOL+mSOL + Short SOL (HL)",
+          "capital_eur": 600.0,
+          "notional_eur": 450.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.73,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_PENDLE",
+          "instrument": "Pendle Ethereum PT-sUSDfr",
+          "capital_eur": 400.0,
+          "notional_eur": 400.0,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 23.74,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_OPP_CARRY",
+          "instrument": "Opportunistic Carry (ETH)",
+          "capital_eur": 300.0,
+          "notional_eur": 150.0,
+          "entry_cost_1x_bp": 9.5,
+          "live_yield_apr_pct": 13.01,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1994.4412,
+          "rr_2x_bp": 2.616
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1994.4414,
+          "rr_2x_bp": 2.574
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1994.4429,
+          "rr_2x_bp": 2.433
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 15.64,
+        "gross_bp_day": 4.285,
+        "est_cost_1x_bp_day": 0.926,
+        "net_1x_bp_day": 3.359,
+        "net_2x_bp_day": 2.433,
+        "net_3x_bp_day": 1.506
+      },
+      "current_drawdown_2x_pct": 0.2779,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L07_DEFI_VAULTS_HOUSE_EDGE": {
+      "id": "L07_DEFI_VAULTS_HOUSE_EDGE",
+      "name": "DeFi House Vaults (Gains + Hedged GMX)",
+      "category": "defi_vaults",
+      "description": "50% Gains Arbitrum gUSDC + 25% Hedged GMX ETH-USDC + 25% Hedged GMX WBTC-USDC (excludes sealed HLP/LLP)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.87,
+      "historical_oos_1x_bp_day": 2.4,
+      "historical_ann_pct": 8.9,
+      "historical_mdd_pct": 2.1,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.1893,
+      "nav_2x_eur": 1994.3768,
+      "nav_3x_eur": 1991.5643,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2812,
+      "cumulative_net_1x_pct": -0.1405,
+      "cumulative_net_2x_pct": -0.2812,
+      "cumulative_net_3x_pct": -0.4218,
+      "accrued_gross_yield_eur": 0.001847,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.8125,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "V_GAINS",
+          "instrument": "Gains Network Arbitrum gUSDC Vault",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 15.0,
+          "live_yield_apr_pct": 18.45,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "V_GMX_ETH",
+          "instrument": "GMX v2 ETH-USDC + 0.5x Short HL ETH",
+          "capital_eur": 500.0,
+          "notional_eur": 375.0,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 12.02,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "V_GMX_BTC",
+          "instrument": "GMX v2 WBTC-USDC + 0.5x Short HL BTC",
+          "capital_eur": 500.0,
+          "notional_eur": 375.0,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 19.92,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1994.375,
+          "rr_2x_bp": 3.465
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1994.3752,
+          "rr_2x_bp": 3.465
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1994.3768,
+          "rr_2x_bp": 3.465
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 17.21,
+        "gross_bp_day": 4.715,
+        "est_cost_1x_bp_day": 0.625,
+        "net_1x_bp_day": 4.09,
+        "net_2x_bp_day": 3.465,
+        "net_3x_bp_day": 2.84
+      },
+      "current_drawdown_2x_pct": 0.2812,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L08_HEDGED_SOL_LST_CARRY": {
+      "id": "L08_HEDGED_SOL_LST_CARRY",
+      "name": "Hedged SOL LST (Jito + mSOL / Short Perp)",
+      "category": "defi_vaults",
+      "description": "50% JitoSOL + 50% mSOL delta-hedged 1:1 with highest-funding short SOL perp (HL/KF/BN)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.84,
+      "historical_oos_1x_bp_day": 2.15,
+      "historical_ann_pct": 7.95,
+      "historical_mdd_pct": 1.85,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8261,
+      "nav_2x_eur": 1995.6511,
+      "nav_3x_eur": 1993.4761,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2175,
+      "cumulative_net_1x_pct": -0.1087,
+      "cumulative_net_2x_pct": -0.2174,
+      "cumulative_net_3x_pct": -0.3262,
+      "accrued_gross_yield_eur": 0.001058,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.175,
+      "turnover_events_total": 2,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LST_JITO_SOL",
+          "instrument": "JitoSOL + Short SOL Perp (HL)",
+          "capital_eur": 1000.0,
+          "notional_eur": 750.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.83,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "LST_MSOL_SOL",
+          "instrument": "Marinade mSOL + Short SOL Perp (HL)",
+          "capital_eur": 1000.0,
+          "notional_eur": 750.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.62,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1995.65,
+          "rr_2x_bp": 1.721
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1995.6501,
+          "rr_2x_bp": 1.62
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1995.6511,
+          "rr_2x_bp": 1.214
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 9.72,
+        "gross_bp_day": 2.664,
+        "est_cost_1x_bp_day": 0.725,
+        "net_1x_bp_day": 1.939,
+        "net_2x_bp_day": 1.214,
+        "net_3x_bp_day": 0.489
+      },
+      "current_drawdown_2x_pct": 0.2174,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L09_PENDLE_FIXED_PT_LADDER": {
+      "id": "L09_PENDLE_FIXED_PT_LADDER",
+      "name": "Pendle V2 Fixed-Yield PT Ladder",
+      "category": "defi_vaults",
+      "description": "Equal-weight top-3 liquid (>=$2.5M, >=30d) Pendle V2 Arbitrum/Ethereum stablecoin Principal Tokens",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9,
+      "historical_oos_1x_bp_day": 2.3,
+      "historical_ann_pct": 8.4,
+      "historical_mdd_pct": 0.4,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1995.8351,
+      "nav_2x_eur": 1991.6684,
+      "nav_3x_eur": 1987.5017,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.4167,
+      "cumulative_net_1x_pct": -0.2082,
+      "cumulative_net_2x_pct": -0.4166,
+      "cumulative_net_3x_pct": -0.6249,
+      "accrued_gross_yield_eur": 0.001846,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 4.1667,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "PT_1_SUSDFR",
+          "instrument": "Pendle Ethereum PT-sUSDfr (51d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 23.74,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "PT_2_APYUSD",
+          "instrument": "Pendle Ethereum PT-apyUSD (65d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 15.93,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "PT_3_SUSDAI",
+          "instrument": "Pendle Arbitrum PT-sUSDai (79d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 12.5,
+          "live_yield_apr_pct": 11.93,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1991.6666,
+          "rr_2x_bp": 3.43
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1991.6668,
+          "rr_2x_bp": 3.43
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1991.6684,
+          "rr_2x_bp": 3.43
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 17.2,
+        "gross_bp_day": 4.712,
+        "est_cost_1x_bp_day": 0.641,
+        "net_1x_bp_day": 4.071,
+        "net_2x_bp_day": 3.43,
+        "net_3x_bp_day": 2.789
+      },
+      "current_drawdown_2x_pct": 0.4166,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L10_OMEGA_DSV_CONV_SOLO": {
+      "id": "L10_OMEGA_DSV_CONV_SOLO",
+      "name": "Omega^{DSV-CONV} Crash-Protected Majors",
+      "category": "proven_core",
+      "description": "Standalone BTC/ETH downside-semivariance + basis-inversion dynamic exposure controller (0x in crashes)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.865,
+      "historical_oos_1x_bp_day": 3.75,
+      "historical_ann_pct": 13.69,
+      "historical_mdd_pct": 15.11,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1998.8188,
+      "nav_2x_eur": 1997.9188,
+      "nav_3x_eur": 1997.0188,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1041,
+      "cumulative_net_1x_pct": -0.0591,
+      "cumulative_net_2x_pct": -0.1041,
+      "cumulative_net_3x_pct": -0.1491,
+      "accrued_gross_yield_eur": 0.000397,
+      "mtm_pnl_eur": -0.2816,
+      "cumulative_cost_1x_eur": 0.9,
+      "turnover_events_total": 2,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "DSV_BTC",
+          "instrument": "Omega^{DSV-CONV} BTC (DEFENSIVE_THROTTLED, 11%)",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 4.5,
+          "live_yield_apr_pct": 5.14,
+          "accrue_apr_pct": 3.69,
+          "current_px": 46800.0,
+          "directional_beta": 0.106,
+          "entry_px": 46852.0,
+          "mtm_eur": -0.1176
+        },
+        {
+          "id": "DSV_ETH",
+          "instrument": "Omega^{DSV-CONV} ETH (DEFENSIVE_THROTTLED, 11%)",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 4.5,
+          "live_yield_apr_pct": 5.14,
+          "accrue_apr_pct": 3.69,
+          "current_px": 1419.8,
+          "directional_beta": 0.106,
+          "entry_px": 1422.0,
+          "mtm_eur": -0.164
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.2,
+          "rr_2x_bp": 0.551
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.0974,
+          "rr_2x_bp": 0.551
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1997.9188,
+          "rr_2x_bp": 0.551
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 5.14,
+        "gross_bp_day": 1.408,
+        "est_cost_1x_bp_day": 0.429,
+        "net_1x_bp_day": 0.98,
+        "net_2x_bp_day": 0.551,
+        "net_3x_bp_day": 0.123
+      },
+      "current_drawdown_2x_pct": 0.1041,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L11_ETHENA_SUSDE_BENCHMARK": {
+      "id": "L11_ETHENA_SUSDE_BENCHMARK",
+      "name": "Benchmark: Ethena sUSDe Staked Yield",
+      "category": "benchmark",
+      "description": "Passive crypto-native delta-neutral yield hurdle (live DefiLlama sUSDe APY)",
+      "historical_verdict": "BENCHMARK",
+      "historical_dsr_m92": null,
+      "historical_oos_1x_bp_day": 1.65,
+      "historical_ann_pct": 6.0,
+      "historical_mdd_pct": 0.5,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0006,
+      "nav_2x_eur": 1998.0006,
+      "nav_3x_eur": 1997.0006,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1,
+      "cumulative_net_1x_pct": -0.05,
+      "cumulative_net_2x_pct": -0.1,
+      "cumulative_net_3x_pct": -0.15,
+      "accrued_gross_yield_eur": 0.000569,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 1.0,
+      "turnover_events_total": 1,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "BENCH_SUSDE",
+          "instrument": "Ethena sUSDe Staked USDe Benchmark",
+          "capital_eur": 2000.0,
+          "notional_eur": 2000.0,
+          "entry_cost_1x_bp": 5.0,
+          "live_yield_apr_pct": 5.3,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.0,
+          "rr_2x_bp": 1.119
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.0001,
+          "rr_2x_bp": 1.119
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.0006,
+          "rr_2x_bp": 1.119
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 5.3,
+        "gross_bp_day": 1.452,
+        "est_cost_1x_bp_day": 0.167,
+        "net_1x_bp_day": 1.285,
+        "net_2x_bp_day": 1.119,
+        "net_3x_bp_day": 0.952
+      },
+      "current_drawdown_2x_pct": 0.1,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    },
+    "L12_TBILL_CASH_HURDLE": {
+      "id": "L12_TBILL_CASH_HURDLE",
+      "name": "Benchmark: Risk-Free Cash (4.13% T-Bill)",
+      "category": "benchmark",
+      "description": "Zero-risk cash hurdle (1.13 bp/day) used to measure live excess alpha of every lane",
+      "historical_verdict": "BENCHMARK",
+      "historical_dsr_m92": null,
+      "historical_oos_1x_bp_day": 1.13,
+      "historical_ann_pct": 4.13,
+      "historical_mdd_pct": 0.0,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 2000.0004,
+      "nav_2x_eur": 2000.0004,
+      "nav_3x_eur": 2000.0004,
+      "peak_nav_2x_eur": 2000.0004,
+      "max_drawdown_2x_pct": 0.0,
+      "cumulative_net_1x_pct": 0.0,
+      "cumulative_net_2x_pct": 0.0,
+      "cumulative_net_3x_pct": 0.0,
+      "accrued_gross_yield_eur": 0.000444,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 0.0,
+      "turnover_events_total": 1,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "BENCH_TBILL",
+          "instrument": "Risk-Free Cash Hurdle (4.13% APR / 1.13 bp/d)",
+          "capital_eur": 2000.0,
+          "notional_eur": 2000.0,
+          "entry_cost_1x_bp": 0.0,
+          "live_yield_apr_pct": 4.13,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 2000.0,
+          "rr_2x_bp": 1.132
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 2000.0,
+          "rr_2x_bp": 1.132
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 2000.0004,
+          "rr_2x_bp": 1.132
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 4.13,
+        "gross_bp_day": 1.132,
+        "est_cost_1x_bp_day": 0.0,
+        "net_1x_bp_day": 1.132,
+        "net_2x_bp_day": 1.132,
+        "net_3x_bp_day": 1.132
+      },
+      "current_drawdown_2x_pct": 0.0,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      }
+    }
+  },
+  "leaderboard": [
+    {
+      "id": "L01_MASTER_DEEP_D8",
+      "name": "Master Deep Portfolio (Total w/ Cash)",
+      "category": "proven_core",
+      "description": "92% Deepened 12C HL/KF/LT Carry (2.4x SafeCap + $100k M006 impact) + 8% Omega^{DSV-CONV} + 45% unpledged cash @ 3.80%",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9496,
+      "historical_oos_1x_bp_day": 4.79,
+      "historical_ann_pct": 16.47,
+      "historical_mdd_pct": 0.91,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8173,
+      "nav_2x_eur": 1996.6469,
+      "nav_3x_eur": 1995.4765,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1677,
+      "cumulative_net_1x_pct": -0.1091,
+      "cumulative_net_2x_pct": -0.1677,
+      "cumulative_net_3x_pct": -0.2262,
+      "accrued_gross_yield_eur": 0.002904,
+      "mtm_pnl_eur": -1.0152,
+      "cumulative_cost_1x_eur": 1.1704,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2227
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.6647
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1053
+        },
+        {
+          "id": "SLEEVE_B_OMEGA_DSV",
+          "instrument": "Omega^{DSV-CONV} BTC/ETH (11% exp)",
+          "capital_eur": 160.0,
+          "live_yield_apr_pct": 1.45,
+          "raw_spread_bp_day": 0.397,
+          "mtm_eur": -0.0225
+        },
+        {
+          "id": "UNPLEDGED_TBILL_CASH",
+          "instrument": "Unpledged Collateral Cash (45% @ 3.80%)",
+          "capital_eur": 900.0,
+          "live_yield_apr_pct": 3.8,
+          "raw_spread_bp_day": 0.468,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.6596,
+          "rr_2x_bp": 5.67
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.6002,
+          "rr_2x_bp": 5.573
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.6469,
+          "rr_2x_bp": 5.247
+        }
+      ],
+      "_dsv_meta": {
+        "entry_btc": 46852.0,
+        "entry_eth": 1422.0
+      },
+      "live_run_rate": {
+        "gross_apr_pct": 27.06,
+        "gross_bp_day": 7.414,
+        "est_cost_1x_bp_day": 1.084,
+        "net_1x_bp_day": 6.33,
+        "net_2x_bp_day": 5.247,
+        "net_3x_bp_day": 4.163,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.1677,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 5.246,
+      "excess_over_cash_2x_bp_day": 4.116,
+      "excess_over_venue_bar_2x_bp_day": 3.726,
+      "composite_score": 5.1617,
+      "rank": 1
+    },
+    {
+      "id": "L03_CROWN_CARRY_12C_24X_D5",
+      "name": "Crown Carry 12C (3-Slot, 2.4x SafeCap)",
+      "category": "deepened_carry",
+      "description": "Standalone Phi^{PERSIST-12C} on R526-admitted HL/KF/LT, 3 slots, Carver 1/3 hysteresis, M031 2.4x cap, M006 impact",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9053,
+      "historical_oos_1x_bp_day": 3.45,
+      "historical_ann_pct": 15.03,
+      "historical_mdd_pct": 0.81,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.6518,
+      "nav_2x_eur": 1996.3796,
+      "nav_3x_eur": 1995.1074,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.181,
+      "cumulative_net_1x_pct": -0.1174,
+      "cumulative_net_2x_pct": -0.181,
+      "cumulative_net_3x_pct": -0.2446,
+      "accrued_gross_yield_eur": 0.002957,
+      "mtm_pnl_eur": -1.079,
+      "cumulative_cost_1x_eur": 1.2722,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2421
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.7225
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1145
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.456,
+          "rr_2x_bp": 5.619
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.4003,
+          "rr_2x_bp": 5.514
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.3796,
+          "rr_2x_bp": 5.159
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 27.43,
+        "gross_bp_day": 7.515,
+        "est_cost_1x_bp_day": 1.178,
+        "net_1x_bp_day": 6.337,
+        "net_2x_bp_day": 5.159,
+        "net_3x_bp_day": 3.981,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.181,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 5.158,
+      "excess_over_cash_2x_bp_day": 4.028,
+      "excess_over_venue_bar_2x_bp_day": 3.638,
+      "composite_score": 5.0671,
+      "rank": 2
+    },
+    {
+      "id": "L02_MASTER_DEEP_EXCESS_D7",
+      "name": "Master Deep Portfolio (Pure Excess)",
+      "category": "proven_core",
+      "description": "92% Deepened 12C HL/KF/LT Carry (2.4x SafeCap) + 8% Omega^{DSV-CONV}, 0% cash yield (pure alpha)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.8866,
+      "historical_oos_1x_bp_day": 4.32,
+      "historical_ann_pct": 14.76,
+      "historical_mdd_pct": 0.93,
+      "leverage": 2.4,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8171,
+      "nav_2x_eur": 1996.6467,
+      "nav_3x_eur": 1995.4763,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1677,
+      "cumulative_net_1x_pct": -0.1091,
+      "cumulative_net_2x_pct": -0.1677,
+      "cumulative_net_3x_pct": -0.2262,
+      "accrued_gross_yield_eur": 0.002721,
+      "mtm_pnl_eur": -1.0152,
+      "cumulative_cost_1x_eur": 1.1704,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 21.88,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.2227
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 29.2,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.6647
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (2.4x)",
+          "capital_eur": 613.33,
+          "live_yield_apr_pct": 31.21,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.1053
+        },
+        {
+          "id": "SLEEVE_B_OMEGA_DSV",
+          "instrument": "Omega^{DSV-CONV} BTC/ETH (11% exp)",
+          "capital_eur": 160.0,
+          "live_yield_apr_pct": 1.45,
+          "raw_spread_bp_day": 0.397,
+          "mtm_eur": -0.0225
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1997.6596,
+          "rr_2x_bp": 5.202
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1997.6001,
+          "rr_2x_bp": 5.105
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1996.6467,
+          "rr_2x_bp": 4.778
+        }
+      ],
+      "_dsv_meta": {
+        "entry_btc": 46852.0,
+        "entry_eth": 1422.0
+      },
+      "live_run_rate": {
+        "gross_apr_pct": 25.35,
+        "gross_bp_day": 6.945,
+        "est_cost_1x_bp_day": 1.084,
+        "net_1x_bp_day": 5.862,
+        "net_2x_bp_day": 4.778,
+        "net_3x_bp_day": 3.695,
+        "m006_impact_bp_day": 0.471,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.1677,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 4.777,
+      "excess_over_cash_2x_bp_day": 3.647,
+      "excess_over_venue_bar_2x_bp_day": 3.257,
+      "composite_score": 4.6928,
+      "rank": 3
+    },
+    {
+      "id": "L07_DEFI_VAULTS_HOUSE_EDGE",
+      "name": "DeFi House Vaults (Gains + Hedged GMX)",
+      "category": "defi_vaults",
+      "description": "50% Gains Arbitrum gUSDC + 25% Hedged GMX ETH-USDC + 25% Hedged GMX WBTC-USDC (excludes sealed HLP/LLP)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.87,
+      "historical_oos_1x_bp_day": 2.4,
+      "historical_ann_pct": 8.9,
+      "historical_mdd_pct": 2.1,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.1893,
+      "nav_2x_eur": 1994.3768,
+      "nav_3x_eur": 1991.5643,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2812,
+      "cumulative_net_1x_pct": -0.1405,
+      "cumulative_net_2x_pct": -0.2812,
+      "cumulative_net_3x_pct": -0.4218,
+      "accrued_gross_yield_eur": 0.001847,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.8125,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "V_GAINS",
+          "instrument": "Gains Network Arbitrum gUSDC Vault",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 15.0,
+          "live_yield_apr_pct": 18.45,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "V_GMX_ETH",
+          "instrument": "GMX v2 ETH-USDC + 0.5x Short HL ETH",
+          "capital_eur": 500.0,
+          "notional_eur": 375.0,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 12.02,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "V_GMX_BTC",
+          "instrument": "GMX v2 WBTC-USDC + 0.5x Short HL BTC",
+          "capital_eur": 500.0,
+          "notional_eur": 375.0,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 19.92,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1994.375,
+          "rr_2x_bp": 3.465
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1994.3752,
+          "rr_2x_bp": 3.465
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1994.3768,
+          "rr_2x_bp": 3.465
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 17.21,
+        "gross_bp_day": 4.715,
+        "est_cost_1x_bp_day": 0.625,
+        "net_1x_bp_day": 4.09,
+        "net_2x_bp_day": 3.465,
+        "net_3x_bp_day": 2.84
+      },
+      "current_drawdown_2x_pct": 0.2812,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 3.464,
+      "excess_over_cash_2x_bp_day": 2.334,
+      "excess_over_venue_bar_2x_bp_day": 1.944,
+      "composite_score": 3.3234,
+      "rank": 4
+    },
+    {
+      "id": "L09_PENDLE_FIXED_PT_LADDER",
+      "name": "Pendle V2 Fixed-Yield PT Ladder",
+      "category": "defi_vaults",
+      "description": "Equal-weight top-3 liquid (>=$2.5M, >=30d) Pendle V2 Arbitrum/Ethereum stablecoin Principal Tokens",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9,
+      "historical_oos_1x_bp_day": 2.3,
+      "historical_ann_pct": 8.4,
+      "historical_mdd_pct": 0.4,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1995.8351,
+      "nav_2x_eur": 1991.6684,
+      "nav_3x_eur": 1987.5017,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.4167,
+      "cumulative_net_1x_pct": -0.2082,
+      "cumulative_net_2x_pct": -0.4166,
+      "cumulative_net_3x_pct": -0.6249,
+      "accrued_gross_yield_eur": 0.001846,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 4.1667,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "PT_1_SUSDFR",
+          "instrument": "Pendle Ethereum PT-sUSDfr (51d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 23.74,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "PT_2_APYUSD",
+          "instrument": "Pendle Ethereum PT-apyUSD (65d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 15.93,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "PT_3_SUSDAI",
+          "instrument": "Pendle Arbitrum PT-sUSDai (79d)",
+          "capital_eur": 666.67,
+          "notional_eur": 666.67,
+          "entry_cost_1x_bp": 12.5,
+          "live_yield_apr_pct": 11.93,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1991.6666,
+          "rr_2x_bp": 3.43
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1991.6668,
+          "rr_2x_bp": 3.43
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1991.6684,
+          "rr_2x_bp": 3.43
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 17.2,
+        "gross_bp_day": 4.712,
+        "est_cost_1x_bp_day": 0.641,
+        "net_1x_bp_day": 4.071,
+        "net_2x_bp_day": 3.43,
+        "net_3x_bp_day": 2.789
+      },
+      "current_drawdown_2x_pct": 0.4166,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 3.429,
+      "excess_over_cash_2x_bp_day": 2.299,
+      "excess_over_venue_bar_2x_bp_day": 1.909,
+      "composite_score": 3.2207,
+      "rank": 5
+    },
+    {
+      "id": "L05_CARRY_12C_3SLOTS_1X_D3",
+      "name": "Deep Carry 12C (3-Slot, 1.0x Unlevered)",
+      "category": "deepened_carry",
+      "description": "Unlevered 3-slot 12C HL/KF/LT carry with AR(1) persistence + Carver 1/3 hysteresis",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.968,
+      "historical_oos_1x_bp_day": 1.68,
+      "historical_ann_pct": 7.11,
+      "historical_mdd_pct": 0.34,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0216,
+      "nav_2x_eur": 1998.4916,
+      "nav_3x_eur": 1997.9616,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.0754,
+      "cumulative_net_1x_pct": -0.0489,
+      "cumulative_net_2x_pct": -0.0754,
+      "cumulative_net_3x_pct": -0.1019,
+      "accrued_gross_yield_eur": 0.001232,
+      "mtm_pnl_eur": -0.4496,
+      "cumulative_cost_1x_eur": 0.53,
+      "turnover_events_total": 3,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 9.12,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.1009
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 12.16,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.301
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 666.67,
+          "live_yield_apr_pct": 13.01,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.0477
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.94,
+          "rr_2x_bp": 2.57
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.9168,
+          "rr_2x_bp": 2.527
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.4916,
+          "rr_2x_bp": 2.379
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 11.43,
+        "gross_bp_day": 3.131,
+        "est_cost_1x_bp_day": 0.376,
+        "net_1x_bp_day": 2.755,
+        "net_2x_bp_day": 2.379,
+        "net_3x_bp_day": 2.002,
+        "m006_impact_bp_day": 0.082,
+        "active_slots": 3,
+        "target_slots": 3
+      },
+      "current_drawdown_2x_pct": 0.0754,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 2.378,
+      "excess_over_cash_2x_bp_day": 1.248,
+      "excess_over_venue_bar_2x_bp_day": 0.858,
+      "composite_score": 2.3406,
+      "rank": 6
+    },
+    {
+      "id": "L06_ALL_WEATHER_4PAYER",
+      "name": "All-Weather 4-Payer Core",
+      "category": "proven_core",
+      "description": "35% Gains/Hedged GMX + 30% Hedged SOL LST + 20% Pendle PT + 15% Opportunistic Carry (>=20% APR)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.912,
+      "historical_oos_1x_bp_day": 2.75,
+      "historical_ann_pct": 10.1,
+      "historical_mdd_pct": 1.4,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.2223,
+      "nav_2x_eur": 1994.4429,
+      "nav_3x_eur": 1991.6635,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2779,
+      "cumulative_net_1x_pct": -0.1389,
+      "cumulative_net_2x_pct": -0.2779,
+      "cumulative_net_3x_pct": -0.4168,
+      "accrued_gross_yield_eur": 0.001684,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.7794,
+      "turnover_events_total": 6,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "4P_GAINS",
+          "instrument": "Gains Arbitrum gUSDC",
+          "capital_eur": 350.0,
+          "notional_eur": 350.0,
+          "entry_cost_1x_bp": 15.0,
+          "live_yield_apr_pct": 18.45,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_GMX_ETH",
+          "instrument": "GMX ETH-USDC + 0.5x Short HL ETH",
+          "capital_eur": 175.0,
+          "notional_eur": 131.25,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 12.02,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_GMX_BTC",
+          "instrument": "GMX WBTC-USDC + 0.5x Short HL BTC",
+          "capital_eur": 175.0,
+          "notional_eur": 131.25,
+          "entry_cost_1x_bp": 17.5,
+          "live_yield_apr_pct": 19.92,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_SOL_LST",
+          "instrument": "JitoSOL+mSOL + Short SOL (HL)",
+          "capital_eur": 600.0,
+          "notional_eur": 450.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.73,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_PENDLE",
+          "instrument": "Pendle Ethereum PT-sUSDfr",
+          "capital_eur": 400.0,
+          "notional_eur": 400.0,
+          "entry_cost_1x_bp": 25.0,
+          "live_yield_apr_pct": 23.74,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "4P_OPP_CARRY",
+          "instrument": "Opportunistic Carry (ETH)",
+          "capital_eur": 300.0,
+          "notional_eur": 150.0,
+          "entry_cost_1x_bp": 9.5,
+          "live_yield_apr_pct": 13.01,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1994.4412,
+          "rr_2x_bp": 2.616
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1994.4414,
+          "rr_2x_bp": 2.574
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1994.4429,
+          "rr_2x_bp": 2.433
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 15.64,
+        "gross_bp_day": 4.285,
+        "est_cost_1x_bp_day": 0.926,
+        "net_1x_bp_day": 3.359,
+        "net_2x_bp_day": 2.433,
+        "net_3x_bp_day": 1.506
+      },
+      "current_drawdown_2x_pct": 0.2779,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 2.432,
+      "excess_over_cash_2x_bp_day": 1.302,
+      "excess_over_venue_bar_2x_bp_day": 0.912,
+      "composite_score": 2.2934,
+      "rank": 7
+    },
+    {
+      "id": "L04_CARRY_12C_4SLOTS_1X_D4",
+      "name": "Deep Carry 12C (4-Slot, 1.0x Unlevered)",
+      "category": "deepened_carry",
+      "description": "Highest DSR(92)=0.9903 unlevered 4-slot 12C HL/KF/LT carry; zero liquidation risk",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.9903,
+      "historical_oos_1x_bp_day": 1.63,
+      "historical_ann_pct": 6.82,
+      "historical_mdd_pct": 0.25,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0684,
+      "nav_2x_eur": 1998.5384,
+      "nav_3x_eur": 1998.0084,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.0731,
+      "cumulative_net_1x_pct": -0.0466,
+      "cumulative_net_2x_pct": -0.0731,
+      "cumulative_net_3x_pct": -0.0996,
+      "accrued_gross_yield_eur": 0.001173,
+      "mtm_pnl_eur": -0.4028,
+      "cumulative_cost_1x_eur": 0.53,
+      "turnover_events_total": 4,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LINK_SHL_LKF",
+          "instrument": "LINK SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 9.12,
+          "raw_spread_bp_day": 4.996,
+          "mtm_eur": -0.0756
+        },
+        {
+          "id": "UNI_SHL_LKF",
+          "instrument": "UNI SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 9.27,
+          "raw_spread_bp_day": 5.078,
+          "mtm_eur": -0.0657
+        },
+        {
+          "id": "AAVE_SHL_LKF",
+          "instrument": "AAVE SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 12.16,
+          "raw_spread_bp_day": 6.667,
+          "mtm_eur": -0.2258
+        },
+        {
+          "id": "ETH_SHL_LKF",
+          "instrument": "ETH SHORT HL / LONG KF (1.0x)",
+          "capital_eur": 500.0,
+          "live_yield_apr_pct": 13.01,
+          "raw_spread_bp_day": 7.127,
+          "mtm_eur": -0.0358
+        }
+      ],
+      "slots": [
+        {
+          "symbol": "LINK",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 7.3403,
+          "entry_long_px": 7.34401655194,
+          "current_short_px": 7.3238,
+          "current_long_px": 7.32528616788,
+          "live_spread_bp_day": 4.996,
+          "live_spread_apr_pct": 18.23,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "UNI",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 3.9088,
+          "entry_long_px": 3.90983694099,
+          "current_short_px": 3.9012,
+          "current_long_px": 3.90120807628,
+          "live_spread_bp_day": 5.078,
+          "live_spread_apr_pct": 18.54,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "AAVE",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 92.084,
+          "entry_long_px": 92.17030120719,
+          "current_short_px": 92.0,
+          "current_long_px": 92.00298576061,
+          "live_spread_bp_day": 6.667,
+          "live_spread_apr_pct": 24.33,
+          "rt_fee_bp": 10.6
+        },
+        {
+          "symbol": "ETH",
+          "short_venue": "HL",
+          "long_venue": "KF",
+          "entry_short_px": 1422.0,
+          "entry_long_px": 1421.57493553207,
+          "current_short_px": 1419.8,
+          "current_long_px": 1419.17212762479,
+          "live_spread_bp_day": 7.127,
+          "live_spread_apr_pct": 26.01,
+          "rt_fee_bp": 10.6
+        }
+      ],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.94,
+          "rr_2x_bp": 2.396
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.9075,
+          "rr_2x_bp": 2.363
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.5384,
+          "rr_2x_bp": 2.253
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 10.89,
+        "gross_bp_day": 2.983,
+        "est_cost_1x_bp_day": 0.365,
+        "net_1x_bp_day": 2.618,
+        "net_2x_bp_day": 2.253,
+        "net_3x_bp_day": 1.887,
+        "m006_impact_bp_day": 0.071,
+        "active_slots": 4,
+        "target_slots": 4
+      },
+      "current_drawdown_2x_pct": 0.0731,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 2.252,
+      "excess_over_cash_2x_bp_day": 1.122,
+      "excess_over_venue_bar_2x_bp_day": 0.732,
+      "composite_score": 2.2158,
+      "rank": 8
+    },
+    {
+      "id": "L12_TBILL_CASH_HURDLE",
+      "name": "Benchmark: Risk-Free Cash (4.13% T-Bill)",
+      "category": "benchmark",
+      "description": "Zero-risk cash hurdle (1.13 bp/day) used to measure live excess alpha of every lane",
+      "historical_verdict": "BENCHMARK",
+      "historical_dsr_m92": null,
+      "historical_oos_1x_bp_day": 1.13,
+      "historical_ann_pct": 4.13,
+      "historical_mdd_pct": 0.0,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 2000.0004,
+      "nav_2x_eur": 2000.0004,
+      "nav_3x_eur": 2000.0004,
+      "peak_nav_2x_eur": 2000.0004,
+      "max_drawdown_2x_pct": 0.0,
+      "cumulative_net_1x_pct": 0.0,
+      "cumulative_net_2x_pct": 0.0,
+      "cumulative_net_3x_pct": 0.0,
+      "accrued_gross_yield_eur": 0.000444,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 0.0,
+      "turnover_events_total": 1,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "BENCH_TBILL",
+          "instrument": "Risk-Free Cash Hurdle (4.13% APR / 1.13 bp/d)",
+          "capital_eur": 2000.0,
+          "notional_eur": 2000.0,
+          "entry_cost_1x_bp": 0.0,
+          "live_yield_apr_pct": 4.13,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 2000.0,
+          "rr_2x_bp": 1.132
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 2000.0,
+          "rr_2x_bp": 1.132
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 2000.0004,
+          "rr_2x_bp": 1.132
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 4.13,
+        "gross_bp_day": 1.132,
+        "est_cost_1x_bp_day": 0.0,
+        "net_1x_bp_day": 1.132,
+        "net_2x_bp_day": 1.132,
+        "net_3x_bp_day": 1.132
+      },
+      "current_drawdown_2x_pct": 0.0,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 1.132,
+      "excess_over_cash_2x_bp_day": 0.002,
+      "excess_over_venue_bar_2x_bp_day": -0.388,
+      "composite_score": 1.1317,
+      "rank": 9
+    },
+    {
+      "id": "L08_HEDGED_SOL_LST_CARRY",
+      "name": "Hedged SOL LST (Jito + mSOL / Short Perp)",
+      "category": "defi_vaults",
+      "description": "50% JitoSOL + 50% mSOL delta-hedged 1:1 with highest-funding short SOL perp (HL/KF/BN)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.84,
+      "historical_oos_1x_bp_day": 2.15,
+      "historical_ann_pct": 7.95,
+      "historical_mdd_pct": 1.85,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1997.8261,
+      "nav_2x_eur": 1995.6511,
+      "nav_3x_eur": 1993.4761,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.2175,
+      "cumulative_net_1x_pct": -0.1087,
+      "cumulative_net_2x_pct": -0.2174,
+      "cumulative_net_3x_pct": -0.3262,
+      "accrued_gross_yield_eur": 0.001058,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 2.175,
+      "turnover_events_total": 2,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "LST_JITO_SOL",
+          "instrument": "JitoSOL + Short SOL Perp (HL)",
+          "capital_eur": 1000.0,
+          "notional_eur": 750.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.83,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        },
+        {
+          "id": "LST_MSOL_SOL",
+          "instrument": "Marinade mSOL + Short SOL Perp (HL)",
+          "capital_eur": 1000.0,
+          "notional_eur": 750.0,
+          "entry_cost_1x_bp": 14.5,
+          "live_yield_apr_pct": 9.62,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1995.65,
+          "rr_2x_bp": 1.721
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1995.6501,
+          "rr_2x_bp": 1.62
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1995.6511,
+          "rr_2x_bp": 1.214
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 9.72,
+        "gross_bp_day": 2.664,
+        "est_cost_1x_bp_day": 0.725,
+        "net_1x_bp_day": 1.939,
+        "net_2x_bp_day": 1.214,
+        "net_3x_bp_day": 0.489
+      },
+      "current_drawdown_2x_pct": 0.2174,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 1.214,
+      "excess_over_cash_2x_bp_day": 0.084,
+      "excess_over_venue_bar_2x_bp_day": -0.306,
+      "composite_score": 1.1049,
+      "rank": 10
+    },
+    {
+      "id": "L11_ETHENA_SUSDE_BENCHMARK",
+      "name": "Benchmark: Ethena sUSDe Staked Yield",
+      "category": "benchmark",
+      "description": "Passive crypto-native delta-neutral yield hurdle (live DefiLlama sUSDe APY)",
+      "historical_verdict": "BENCHMARK",
+      "historical_dsr_m92": null,
+      "historical_oos_1x_bp_day": 1.65,
+      "historical_ann_pct": 6.0,
+      "historical_mdd_pct": 0.5,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1999.0006,
+      "nav_2x_eur": 1998.0006,
+      "nav_3x_eur": 1997.0006,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1,
+      "cumulative_net_1x_pct": -0.05,
+      "cumulative_net_2x_pct": -0.1,
+      "cumulative_net_3x_pct": -0.15,
+      "accrued_gross_yield_eur": 0.000569,
+      "mtm_pnl_eur": 0.0,
+      "cumulative_cost_1x_eur": 1.0,
+      "turnover_events_total": 1,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "BENCH_SUSDE",
+          "instrument": "Ethena sUSDe Staked USDe Benchmark",
+          "capital_eur": 2000.0,
+          "notional_eur": 2000.0,
+          "entry_cost_1x_bp": 5.0,
+          "live_yield_apr_pct": 5.3,
+          "current_px": 1.0,
+          "entry_px": 1.0,
+          "mtm_eur": 0.0
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.0,
+          "rr_2x_bp": 1.119
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.0001,
+          "rr_2x_bp": 1.119
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1998.0006,
+          "rr_2x_bp": 1.119
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 5.3,
+        "gross_bp_day": 1.452,
+        "est_cost_1x_bp_day": 0.167,
+        "net_1x_bp_day": 1.285,
+        "net_2x_bp_day": 1.119,
+        "net_3x_bp_day": 0.952
+      },
+      "current_drawdown_2x_pct": 0.1,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 1.119,
+      "excess_over_cash_2x_bp_day": -0.011,
+      "excess_over_venue_bar_2x_bp_day": -0.401,
+      "composite_score": 1.0687,
+      "rank": 11
+    },
+    {
+      "id": "L10_OMEGA_DSV_CONV_SOLO",
+      "name": "Omega^{DSV-CONV} Crash-Protected Majors",
+      "category": "proven_core",
+      "description": "Standalone BTC/ETH downside-semivariance + basis-inversion dynamic exposure controller (0x in crashes)",
+      "historical_verdict": "PROVEN_OOS",
+      "historical_dsr_m92": 0.865,
+      "historical_oos_1x_bp_day": 3.75,
+      "historical_ann_pct": 13.69,
+      "historical_mdd_pct": 15.11,
+      "leverage": 1.0,
+      "created_at_utc": "2026-12-08T15:10:43.310927+00:00",
+      "initial_capital_eur": 2000.0,
+      "nav_1x_eur": 1998.8188,
+      "nav_2x_eur": 1997.9188,
+      "nav_3x_eur": 1997.0188,
+      "peak_nav_2x_eur": 2000.0,
+      "max_drawdown_2x_pct": 0.1041,
+      "cumulative_net_1x_pct": -0.0591,
+      "cumulative_net_2x_pct": -0.1041,
+      "cumulative_net_3x_pct": -0.1491,
+      "accrued_gross_yield_eur": 0.000397,
+      "mtm_pnl_eur": -0.2816,
+      "cumulative_cost_1x_eur": 0.9,
+      "turnover_events_total": 2,
+      "cdar_throttle": 1.0,
+      "kill_switch_status": "OK",
+      "kill_switch_alerts": [],
+      "positions": [
+        {
+          "id": "DSV_BTC",
+          "instrument": "Omega^{DSV-CONV} BTC (DEFENSIVE_THROTTLED, 11%)",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 4.5,
+          "live_yield_apr_pct": 5.14,
+          "accrue_apr_pct": 3.69,
+          "current_px": 46800.0,
+          "directional_beta": 0.106,
+          "entry_px": 46852.0,
+          "mtm_eur": -0.1176
+        },
+        {
+          "id": "DSV_ETH",
+          "instrument": "Omega^{DSV-CONV} ETH (DEFENSIVE_THROTTLED, 11%)",
+          "capital_eur": 1000.0,
+          "notional_eur": 1000.0,
+          "entry_cost_1x_bp": 4.5,
+          "live_yield_apr_pct": 5.14,
+          "accrue_apr_pct": 3.69,
+          "current_px": 1419.8,
+          "directional_beta": 0.106,
+          "entry_px": 1422.0,
+          "mtm_eur": -0.164
+        }
+      ],
+      "slots": [],
+      "equity_history": [
+        {
+          "t": "2026-12-08T15:10:43.310927+00:00",
+          "nav_2x": 1998.2,
+          "rr_2x_bp": 0.551
+        },
+        {
+          "t": "2026-12-08T15:10:58.080423+00:00",
+          "nav_2x": 1998.0974,
+          "rr_2x_bp": 0.551
+        },
+        {
+          "t": "2026-12-08T15:13:32.590103+00:00",
+          "nav_2x": 1997.9188,
+          "rr_2x_bp": 0.551
+        }
+      ],
+      "live_run_rate": {
+        "gross_apr_pct": 5.14,
+        "gross_bp_day": 1.408,
+        "est_cost_1x_bp_day": 0.429,
+        "net_1x_bp_day": 0.98,
+        "net_2x_bp_day": 0.551,
+        "net_3x_bp_day": 0.123
+      },
+      "current_drawdown_2x_pct": 0.1041,
+      "elapsed_paper_days": 0.00196,
+      "realized_net_2x_bp_day": 0.0,
+      "go_real_gate": {
+        "unique_utc_days_scored": 1,
+        "fast_target_days": 30,
+        "full_target_days": 90,
+        "fast_eligible": false,
+        "full_eligible": false,
+        "real_orders_enabled": false
+      },
+      "effective_live_2x_bp_day": 0.551,
+      "excess_over_cash_2x_bp_day": -0.579,
+      "excess_over_venue_bar_2x_bp_day": -0.969,
+      "composite_score": 0.4988,
+      "rank": 12
+    }
+  ],
+  "summary": {
+    "lanes_total": 12,
+    "lanes_beating_cash_2x": 10,
+    "lanes_beating_venue_bar_2x": 8,
+    "current_leader_id": "L01_MASTER_DEEP_D8",
+    "current_leader_name": "Master Deep Portfolio (Total w/ Cash)",
+    "current_leader_net_2x_bp_day": 5.247,
+    "current_leader_gross_apr_pct": 27.06,
+    "elapsed_paper_days": 0.00196,
+    "unique_utc_days_scored": 1,
+    "dsv_regime": "DEFENSIVE_THROTTLED",
+    "dsv_target_exposure": 0.106,
+    "lighter_live_feed_coins": 217,
+    "r526_admitted_venues": [
+      "HL",
+      "KF",
+      "LT"
+    ],
+    "r526_rejected_venues": [
+      "DX"
+    ],
+    "hurdle_cash_bp_day": 1.13,
+    "hurdle_venue_bp_day": 1.52,
+    "last_tick_duration_sec": 13.0,
+    "real_orders_enabled": false
+  },
+  "live_spread_board_top8": [
+    {
+      "symbol": "ETH",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": 10.95,
+      "long_apr_pct": -15.06,
+      "short_mark": 1419.8,
+      "long_mark": 1419.17212762479,
+      "spread_apr_pct": 26.01,
+      "spread_bp_day": 7.127,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 4.42,
+      "r526_ok": true
+    },
+    {
+      "symbol": "AAVE",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": -5.63,
+      "long_apr_pct": -29.96,
+      "short_mark": 92.0,
+      "long_mark": 92.00298576061,
+      "spread_apr_pct": 24.33,
+      "spread_bp_day": 6.667,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 0.32,
+      "r526_ok": true
+    },
+    {
+      "symbol": "UNI",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": 10.95,
+      "long_apr_pct": -7.59,
+      "short_mark": 3.9012,
+      "long_mark": 3.90120807628,
+      "spread_apr_pct": 18.54,
+      "spread_bp_day": 5.078,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 0.02,
+      "r526_ok": true
+    },
+    {
+      "symbol": "LINK",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": -7.73,
+      "long_apr_pct": -25.96,
+      "short_mark": 7.3238,
+      "long_mark": 7.32528616788,
+      "spread_apr_pct": 18.23,
+      "spread_bp_day": 4.996,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 2.03,
+      "r526_ok": true
+    },
+    {
+      "symbol": "SUI",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": 10.95,
+      "long_apr_pct": -6.47,
+      "short_mark": 0.58564,
+      "long_mark": 0.58559542587,
+      "spread_apr_pct": 17.42,
+      "spread_bp_day": 4.772,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 0.76,
+      "r526_ok": true
+    },
+    {
+      "symbol": "ADA",
+      "short_venue": "KF",
+      "long_venue": "HL",
+      "short_apr_pct": -11.27,
+      "long_apr_pct": -27.83,
+      "short_mark": 0.12870485631,
+      "long_mark": 0.12864,
+      "spread_apr_pct": 16.55,
+      "spread_bp_day": 4.535,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 5.04,
+      "r526_ok": true
+    },
+    {
+      "symbol": "DOGE",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": 5.52,
+      "long_apr_pct": -8.73,
+      "short_mark": 0.048202,
+      "long_mark": 0.04819466441,
+      "spread_apr_pct": 14.26,
+      "spread_bp_day": 3.906,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 1.52,
+      "r526_ok": true
+    },
+    {
+      "symbol": "LTC",
+      "short_venue": "HL",
+      "long_venue": "KF",
+      "short_apr_pct": 10.95,
+      "long_apr_pct": -1.98,
+      "short_mark": 35.187,
+      "long_mark": 35.20018938027,
+      "spread_apr_pct": 12.93,
+      "spread_bp_day": 3.544,
+      "rt_fee_bp": 10.6,
+      "r526_px_gap_bp": 3.75,
+      "r526_ok": true
+    }
+  ],
+  "live_market_reference": {
+    "btc_mark": 46800.0,
+    "eth_mark": 1419.8,
+    "sol_mark": 58.976,
+    "gains_gusdc_apy": 18.45,
+    "gmx_eth_apy": 10.55,
+    "jito_sol_apy": 5.0,
+    "ethena_susde_apy": 5.3,
+    "top_pendle_pt": "Ethereum sUSDfr (23.74%)"
+  },
+  "last_journal_hash": "62c0c92455e43701",
+  "journal_integrity": {
+    "exists": true,
+    "entries": 3,
+    "valid": true,
+    "head_hash": "62c0c92455e43701"
+  }
+}

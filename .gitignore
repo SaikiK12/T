@@ -54,3 +54,10 @@ experiments/msnr_v1/results/trades.csv.gz
 # their sha256 is in experiments/stock_carry_v1/PREREG.md (inputs block) and inputs/cash_receipts.json
 experiments/stock_carry_v1/inputs/cash_daily.parquet
 experiments/stock_carry_v1/inputs/cash_events.parquet
+
+# Node/Vite runtime & build outputs and regenerable bulk public-API market caches
+node_modules/
+dist/
+paper_ledger/*_cache.json
+paper_ledger/*.tmp
+

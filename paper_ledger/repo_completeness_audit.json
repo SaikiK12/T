@@ -1,0 +1,1516 @@
+{
+  "generated_utc": "2026-12-08T13:12:52.204078+00:00",
+  "non_destructive": true,
+  "real_orders_enabled": false,
+  "summary": {
+    "domains_audited": 10,
+    "methods_total": 169,
+    "methods_open": 50,
+    "methods_blocked": 59,
+    "workflows_total": 32,
+    "workflows_missing_legacy_target": 29,
+    "provenance_manifests": 64,
+    "provenance_unmaterialized": 64,
+    "materialized_experiment_lanes": 2,
+    "open_questions_total": 48,
+    "gaps_identified": 7
+  },
+  "domain_scorecard": [
+    {
+      "domain": "Core Research Documentation",
+      "path": "docs",
+      "files": 363,
+      "size_kb": 8574.9,
+      "completeness_grade": "PARTIAL_NEEDS_INDEX",
+      "summary": "363 docs/reviews/manifests; rich institutional memory but fragmented across 215+ review notes and dated snapshots.",
+      "next_action": "Maintain non-destructive Master Catalog & cross-reference active formulas against legacy open questions."
+    },
+    {
+      "domain": "Methods Queue & Open Questions",
+      "path": "docs/METHODS_QUEUE.md",
+      "files": 0,
+      "size_kb": 0.0,
+      "completeness_grade": "PARTIAL_ACTIVE_FRONTIER",
+      "summary": "169 methods (49 TESTED, 24 PARTIAL, 26 UNTESTED, 59 BLOCKED); 48 open questions tracked.",
+      "next_action": "Push all 5 unfinished families to split-sample OOS empirical proof with live REST data & update reconciliation matrix."
+    },
+    {
+      "domain": "Data Provenance Manifests",
+      "path": "docs/provenance",
+      "files": 64,
+      "size_kb": 4054.5,
+      "completeness_grade": "UNMATERIALIZED_ARCHIVE",
+      "summary": "64 manifests declaring 7064.25 MB; 0 materialized locally in this snapshot.",
+      "next_action": "Keep provenance manifests immutable; use bounded live public REST fetchers with local paper_ledger caching for reproducible proof."
+    },
+    {
+      "domain": "GitHub Automation Workflows",
+      "path": ".github/workflows",
+      "files": 32,
+      "size_kb": 123.0,
+      "completeness_grade": "STALE_BROKEN_LEGACY_REFS",
+      "summary": "32 workflows total; 29 reference legacy scripts or module:lab absent from this checkout.",
+      "next_action": "Document legacy drift non-destructively; run active paper & research cycles through verified scripts/ and Express API endpoints."
+    },
+    {
+      "domain": "Materialized Experiment Lanes",
+      "path": "experiments",
+      "files": 590,
+      "size_kb": 1864.6,
+      "completeness_grade": "DONE_FROZEN",
+      "summary": "2 materialized frozen lanes (accounting_v1, adlstress_v1), both with PREREG.md + sha256 + FINDINGS.md.",
+      "next_action": "Preserve untouched per AGENTS.md Rule 2; route all new empirical tests into dedicated non-destructive extension reports."
+    },
+    {
+      "domain": "Rust Simulation Engine",
+      "path": "engine",
+      "files": 11,
+      "size_kb": 121.4,
+      "completeness_grade": "PARTIAL_LIBRARY_READY",
+      "summary": "7 Rust modules (2757 LOC) + 1 spec.",
+      "next_action": "Keep intact as fast backtest reference; mirror exact base-quantity accounting in Python research pipelines."
+    },
+    {
+      "domain": "Python Research & Live Paper Scripts",
+      "path": "scripts",
+      "files": 11,
+      "size_kb": 551.7,
+      "completeness_grade": "ACTIVE_EXTENDING",
+      "summary": "11 active Python pipelines covering literature verification, 100 enhancements, best edge proof, proprietary lab, and live paper trading.",
+      "next_action": "Extend with repo_completeness_audit.py and five_family_extension_lab.py, then wire multi-sleeve allocator into live_paper_trader.py."
+    },
+    {
+      "domain": "Paper Ledger & Cached Evidence",
+      "path": "paper_ledger",
+      "files": 14,
+      "size_kb": 47790.9,
+      "completeness_grade": "ACTIVE_VERIFIED",
+      "summary": "14 JSON/JSONL artifacts including SHA-256 hash-chained append-only live paper journal.",
+      "next_action": "Append audit ledger and 5-family extension proof while preserving backward-compatible journal hash chain."
+    },
+    {
+      "domain": "Control Room API & Data Layer",
+      "path": "lib",
+      "files": 1,
+      "size_kb": 16.3,
+      "completeness_grade": "ACTIVE_EXTENDING",
+      "summary": "TypeScript Express server (port 3000) + dashboardData reader serving registry datasets, enhancements, best-edge, proprietary-edge, and live paper endpoints.",
+      "next_action": "Expose GET /api/repo-audit and GET /api/research-extensions alongside enriched /api/health."
+    },
+    {
+      "domain": "Automated Unit & Integrity Tests",
+      "path": "tests",
+      "files": 8,
+      "size_kb": 41.4,
+      "completeness_grade": "DONE_PASSING",
+      "summary": "8 unittest modules validating math, accounting, safety invariants, and empirical artifacts.",
+      "next_action": "Add test suites for repo completeness audit, all 5 family primitives, and Family 5 multi-sleeve allocator."
+    }
+  ],
+  "gap_backlog": [
+    {
+      "id": "GAP-01",
+      "priority": "P0",
+      "category": "Family 1 \u2014 Cross-Venue EEA Carry",
+      "gap": "Unlevered 2-venue EEA Phi^{PERSIST-FBC} (+0.61 bp/d, d=1) sits below 1.52 bp/d venue hurdle and lacks maker fill-probability model + squeeze jump cap (Reading Chain Steps 2-3).",
+      "action": "Extend Phi^{PERSIST-FBC} across Lighter (0% fee) x Hyperliquid x Kraken EEA x dYdX + Deribit perp; fit Gu\u00e9ant-Lehalle maker cost model and Brunnermeier-Pedersen squeeze cap."
+    },
+    {
+      "id": "GAP-02",
+      "priority": "P0",
+      "category": "Family 5 \u2014 Unified Multi-Sleeve Allocator",
+      "gap": "Reading Chain inputs (E_maker, s_oos, J_squeeze, rho_stress) remain uncalibrated together; no unified multi-sleeve allocator runs in live_paper_trader.py.",
+      "action": "Implement Garleanu-Pedersen friction-aware multi-sleeve optimizer + Thorp fractional Kelly shrinkage s=t^2/(t^2+1) + stress correlation + CDaR drawdown brake."
+    },
+    {
+      "id": "GAP-03",
+      "priority": "P0",
+      "category": "Family 2 \u2014 Options VRP & 2026 Break",
+      "gap": "O3b/O7 daily straddle VRP inverted in 2026 (+14.6 bp BTC Sat vs -47.8 bp in 2022-25); DVOL vs realized vol conditional on skew/term structure untested across 2024-2026.",
+      "action": "Fetch Deribit Public API v2 DVOL (BTC & ETH) + live option surface; audit pre- vs post-May 29, 2026 VRP regime break and test conditional VRP & DVOL crash filter."
+    },
+    {
+      "id": "GAP-04",
+      "priority": "P1",
+      "category": "Family 3 \u2014 Calendar & Session Clock (CME 24/7 Break)",
+      "gap": "CME launched 24/7 crypto futures/options on 2026-05-29, invalidating legacy weekend-gap assumptions; Asia-close / US-open (9:30 ET) / 8h funding-clock edges not split-tested across that boundary.",
+      "action": "Fetch 3-year hourly BTC/ETH/SOL candles; run pre- vs post-2026-05-29 event study across weekend gaps, Asia/EU/US session clocks, 8h funding pre-drift, and month-end flows."
+    },
+    {
+      "id": "GAP-05",
+      "priority": "P1",
+      "category": "Family 4 \u2014 Thinner LST Pegs & Pendle Boros",
+      "gap": "Curve stETH/ETH is CLOSED-NULL post-Shapella, but lst_queue_check_20261201 explicitly left thinner/gated LSTs (WBETH/ETH, BNSOL/SOL) and Pendle Boros fixed-rate funding hedges open.",
+      "action": "Fetch multi-year hourly WBETH/ETH & BNSOL/SOL klines + live Pendle PT/YT fixed rates; test mean-reversion/redemption-hurdle carry and Boros rate-lock economics (zero touch on sealed R446/R447 HLP/LLP windows)."
+    },
+    {
+      "id": "GAP-06",
+      "priority": "P1",
+      "category": "Repo Organization \u2014 Broken Workflow & Archive Drift",
+      "gap": "29/32 workflows reference absent legacy scripts; 64/64 provenance archives are unmaterialized in this workspace snapshot.",
+      "action": "Maintain non-destructive audit ledger flagging every legacy reference; rely exclusively on verified scripts/ + cached paper_ledger/ + live REST APIs."
+    },
+    {
+      "id": "GAP-07",
+      "priority": "P2",
+      "category": "Methods Queue Reconciliation",
+      "gap": "50 open (UNTESTED/PARTIAL) and 59 BLOCKED methods in docs/METHODS_QUEUE.md lack linkage to 2026 proprietary & 5-family proofs.",
+      "action": "Reconcile all 169 methods by family in MASTER_REPO_CATALOG_20261208.md and expose via GET /api/repo-audit."
+    }
+  ],
+  "methods_queue": {
+    "present": true,
+    "total": 169,
+    "by_status": {
+      "UNTESTED": 26,
+      "PARTIAL": 24,
+      "BLOCKED": 59,
+      "TESTED": 49,
+      "N/A": 11
+    },
+    "by_family": {
+      "F0_General_Micro_Other": 85,
+      "F2_Options_VRP_VolSurface": 21,
+      "F1_CrossVenue_Carry": 28,
+      "F5_Regime_Portfolio_Overlay": 18,
+      "F3_Calendar_Session_Clock": 12,
+      "F4_Vaults_LST_ForcedFlow": 5
+    },
+    "open_count": 50,
+    "blocked_count": 59,
+    "open_by_family": {
+      "F0_General_Micro_Other": 26,
+      "F2_Options_VRP_VolSurface": 8,
+      "F1_CrossVenue_Carry": 6,
+      "F5_Regime_Portfolio_Overlay": 5,
+      "F3_Calendar_Session_Clock": 5
+    },
+    "blocked_by_family": {
+      "F1_CrossVenue_Carry": 12,
+      "F0_General_Micro_Other": 30,
+      "F3_Calendar_Session_Clock": 3,
+      "F2_Options_VRP_VolSurface": 5,
+      "F4_Vaults_LST_ForcedFlow": 4,
+      "F5_Regime_Portfolio_Overlay": 5
+    }
+  },
+  "methods_open_sample": [
+    {
+      "id": "M001",
+      "method": "Positioning impulse: 24 h change in top_vs_crowd (log top_ls_sum - log ls_count), top vs bottom quintile, 72 h hold, dollar-neutral; test increment over the frozen level book",
+      "data_held": "Y metrics_1h (99% coverage from 2023)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "NEXT's ranked #1. Control: R197 level book. 2023-25H1 is exploratory; holdout spent.",
+      "source": "NEXT #1; POS; COV",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M002",
+      "method": "Amihud illiquidity sort: abs(daily return) / quote volume, long illiquid vs liquid, 7-30 d hold, universe-hedged",
+      "data_held": "Y klines_1h (quote_volume)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Literature puts alpha in small, illiquid coins. Not in R185 or R222.",
+      "source": "XS (Cakici 2024; Zaremba 2021; Yadav); FRO",
+      "rid": "-",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M003",
+      "method": "Dispersion or breadth gate on flow books: gate A/B/X2 when 30 d dispersion is in top tercile and alt index 90 d return < 0",
+      "data_held": "Y klines_1h (dispersion views in R185)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "R233 tested trend x vol only. Few crash episodes: low power.",
+      "source": "SIZ #7; MAP \u00a76",
+      "rid": "-",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M004",
+      "method": "TradFi commodity/equity perps (CL, XAU, NVDA...) 1 h return leads the crypto cross-section, next 1-24 h",
+      "data_held": "Y klines_1h (TradFi perps present)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Transfer test of R216's TradFi gross. A proxy for the news claim, not the claim.",
+      "source": "rDbW (World Monitor proxy); R216",
+      "rid": "-",
+      "family": "F1_CrossVenue_Carry"
+    },
+    {
+      "id": "M005",
+      "method": "Supertrend(10,3) plus RSI14 on 4 h bars (old combo)",
+      "data_held": "Y klines_1h (resample to 4 h)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Old discovery looked good, holdout did not. A re-run needs a frozen spec.",
+      "source": "OLD X25 (R178)",
+      "rid": "old R178 NULL (discovery +238 bp, holdout -5.5 bp); no registry row",
+      "family": "F5_Regime_Portfolio_Overlay"
+    },
+    {
+      "id": "M006",
+      "method": "Square-root impact cost at target size (Donier & Bonart) to size books against the tier cost",
+      "data_held": "Y klines_1h (quote_volume)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Cost realism, not an edge. MEXC book-walk version is R224 (running).",
+      "source": "SOURCES \u00a74.1; FRO",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M007",
+      "method": "Conviction-weighted sleeves: score weights clip(z,-2,2) vs equal weights at the same gross",
+      "data_held": "Y flow bins (data/research); daily nets",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "1/N is hard to beat (DeMiguel et al.). Low prior.",
+      "source": "SIZ #4",
+      "rid": "-",
+      "family": "F5_Regime_Portfolio_Overlay"
+    },
+    {
+      "id": "M008",
+      "method": "Daily reversal in illiquid coins (xsrev) and its maker-limit version (xsrevmaker)",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Old excerpt has no numbers. Re-run from a frozen spec.",
+      "source": "OLD X19, X20 (R169, R170)",
+      "rid": "old R169 NULL, R170 NULL (adverse selection); no registry row; similar R185/R193",
+      "family": "F1_CrossVenue_Carry"
+    },
+    {
+      "id": "M009",
+      "method": "ETH/BTC 60 d log change sets alts vs BTC (alt-season regime)",
+      "data_held": "Y klines_1h (BTC, ETH)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Practitioner source (D). Proxy problem. Low prior.",
+      "source": "ALT #7",
+      "rid": "-",
+      "family": "F3_Calendar_Session_Clock"
+    },
+    {
+      "id": "M010",
+      "method": "8 AM ET one-hour range fade (owner's Edgeful claim), on the hourly bar",
+      "data_held": "P klines_1h (old used 1-min data)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Base rate: both sides hit 58.9%. Hourly bars cannot match 1-min fills. Low prior.",
+      "source": "OLD X01 (R152)",
+      "rid": "old R152 NULL (net -0.168 R, t -9.0); no registry row",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M011",
+      "method": "Round-number levels as stop-run magnets: distance to .00 levels, fade or follow",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "FX evidence only (one bank, 1999-2000). Low prior.",
+      "source": "CON \u00a71",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M012",
+      "method": "SMT divergence: a coin makes a new high or low that BTC or ETH does not; trade reversal or continuation",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "ICT, no independent study. Low prior.",
+      "source": "CON \u00a71 (planned)",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M013",
+      "method": "Week-open bias: close vs Monday 00:00 UTC open",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Low prior.",
+      "source": "CON \u00a71",
+      "rid": "R185 CONFIRMED (gross) day-open 79% replicate; week version not run",
+      "family": "F3_Calendar_Session_Clock"
+    },
+    {
+      "id": "M014",
+      "method": "Chan half-life and ADF filter to select mean-reverting coins before a reversal book",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Selection filter. Weak prior. Count its trials.",
+      "source": "SOURCES \u00a74.7 (Chan)",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M015",
+      "method": "Listing short with a 14-day stop (MEXC rule 3)",
+      "data_held": "Y klines_1h (listing history)",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Stop variant untested. Early-drift literature (B) points the other way. Low prior.",
+      "source": "MEXC #3",
+      "rid": "R188 NULL (14 d drift negative every year); R189 NULL (7 d holdout)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M016",
+      "method": "Abnormal volume x short constraint (Garfinkel): abnormal volume predicts lower returns where shorting is constrained",
+      "data_held": "P klines_1h; no borrow data (funding/OI as proxy)",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Volume-alone part is dead. The constraint interaction is open; the constraint is a proxy.",
+      "source": "SOURCES \u00a74.1",
+      "rid": "R185 CONFIRMED (gross): volz 3% replicate, no constraint term",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M017",
+      "method": "Residual momentum split by liquidity tier (ranks 1-10 vs 11-50), 365 d window, 30 d hold",
+      "data_held": "Y klines_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Tier split and 365 d window not run.",
+      "source": "ALT #3; XS (Zaremba)",
+      "rid": "R222 NULL (RESMOM, 180 d window, no tiers, -3.3 bp/d)",
+      "family": "F5_Regime_Portfolio_Overlay"
+    },
+    {
+      "id": "M018",
+      "method": "Realized-variance forecast race: trailing mean vs EWMA vs HAR-RV vs GARCH, QLIKE on next-24 h RV",
+      "data_held": "Y klines_1h (RV from hourly returns)",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Risk skill, not direction. A win supports sizing, not alpha.",
+      "source": "VOL; CSZ; SIZ #2",
+      "rid": "R217 NULL: vol-target overlay tested, forecasts not",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M019",
+      "method": "MACD signal-line cross and histogram sign (TradingAgents technical analyst)",
+      "data_held": "Y klines_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Classic TA. Low prior.",
+      "source": "TAREADME",
+      "rid": "R185 CONFIRMED (gross): MACD line ~ ema_cross(12,26) only",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M020",
+      "method": "Crowd extreme rule: short coins whose global account L/S is above its 95th pct of 90 d, 72 h hold, hedged",
+      "data_held": "Y metrics_1h (global ratio)",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "CLAIMS: crowd ratio is weaker than top vs crowd.",
+      "source": "CLAIMS C19; OLD X11",
+      "rid": "R185 CONFIRMED (gross) crowd views; R192 crowd lift 85%; exact rule not run",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M021",
+      "method": "OI change as a crash/risk-state variable (P of -20% in 30 d), not a direction call",
+      "data_held": "Y metrics_1h OI; klines_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Claimed OOS AUC 0.677 in one 10-asset study. Risk use only.",
+      "source": "VOL (Tran et al.); POS",
+      "rid": "R185 CONFIRMED (gross) OI views on direction only; R207 crash rule NULL",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M022",
+      "method": "Multi-timeframe sign agreement (1 h, 4 h, 24 h same sign) as entry or size filter",
+      "data_held": "Y klines_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Agreement count never run. Low prior.",
+      "source": "COV; MAP \u00a76",
+      "rid": "R195 CONFIRMED (gross): 1 h under 4 h/24 h state; R201/R204 books NULL",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M023",
+      "method": "BTC clock rules: long BTC 21-23 UTC; month-of-year effects",
+      "data_held": "Y klines_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Clock family null. Low prior.",
+      "source": "CLAIMS C12; SOURCES \u00a74.4",
+      "rid": "R185 CONFIRMED (gross): hour/dow/session views; BTC-only rule and months not run",
+      "family": "F3_Calendar_Session_Clock"
+    },
+    {
+      "id": "M024",
+      "method": "OI quadrant model, L/S ratio and top-trader positioning (old F1-F3)",
+      "data_held": "Y metrics_1h",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Folk quadrant model killed (old). Similar to R196-R198.",
+      "source": "OLD X27",
+      "rid": "R185 CONFIRMED (gross) OI quadrant; old F1-F3 NO SIGNAL, no registry row",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M025",
+      "method": "Copy-leader ROI vs PnL description: rank corr, share of top-100 ROI with AUM < $10k, copier PnL by ROI decile",
+      "data_held": "P one snapshot (2026-10-19, Binance)",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Descriptive, one date. Not a trading rule.",
+      "source": "CLAIMS C22; SOURCES \u00a72.1",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M026",
+      "method": "Expert weighting over sleeves (Hedge, dynamic model averaging, OLMAR-type) with switching cost charged",
+      "data_held": "Y daily nets (A/B/X2)",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Turnover is the usual failure (Li & Hoi). Online learners not run.",
+      "source": "ADP; SOURCES \u00a74.8",
+      "rid": "R228 NULL (static convex mix); R233 NULL (fixed-rule regime mix)",
+      "family": "F5_Regime_Portfolio_Overlay"
+    },
+    {
+      "id": "M027",
+      "method": "Portfolio optimizers over flow sleeves: HRP, minimum variance, risk parity (skfolio)",
+      "data_held": "Y daily nets",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Sleeves overlap. Low prior.",
+      "source": "REELS_T (skfolio, inferred)",
+      "rid": "R228 NULL (convex grid A/B/X2)",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M028",
+      "method": "Propfirm challenge economics: pass probability, payouts, zero-edge baseline; challenge as a call option",
+      "data_held": "Y klines_1h streams",
+      "status": "PARTIAL",
+      "cheap": "1",
+      "note": "Sizing question for prop accounts, not alpha.",
+      "source": "CLAIMS C15, C16; SOURCES \u00a73; OLD E05, E06",
+      "rid": "R143 PARTIAL; R144 PARTIAL (random start -$80 per challenge); R202 PARTIAL (descriptive)",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M029",
+      "method": "Engine cross-check: push one fixed signal through vectorbt and lab/engine at equal costs; compare net PnL",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "1",
+      "note": "Accounting check of the lab's engine, not an edge.",
+      "source": "rDcX (VectorBT)",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M030",
+      "method": "Candlestick patterns and multi-timeframe RSI (old 'candles', 'mtf_rsi')",
+      "data_held": "Y klines_1h (pattern rules not in repo)",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Fib and SMC are in R185 (struct pd, ICT). Low prior.",
+      "source": "OLD X32",
+      "rid": "old NULL (per summaries, not re-read); no registry row",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M031",
+      "method": "Tail-breach probability: historical simulation vs first-passage for fixed hypothetical isolated margins",
+      "data_held": "Y klines_1h prices; MEXC margin docs",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Risk description, not alpha. Needs venue tier rules.",
+      "source": "VOL (Pindza & Mashele)",
+      "rid": "-",
+      "family": "F2_Options_VRP_VolSurface"
+    },
+    {
+      "id": "M032",
+      "method": "Regime-switched signal set: choose atlas cells per BTC regime, walk-forward, net of cost",
+      "data_held": "Y klines_1h; data/research bins",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Session-specific means overfit (MAP \u00a72).",
+      "source": "PASTE 3A; COV",
+      "rid": "R185 CONFIRMED (gross) regime cells; R186 NULL (merges, no regime)",
+      "family": "F3_Calendar_Session_Clock"
+    },
+    {
+      "id": "M033",
+      "method": "Lead-lag as entry-timing overlay on flow slices: big coins' last hour scores each alt",
+      "data_held": "Y klines_1h; flow slices rebuildable",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Only the overlay is open. Needs a timing placebo.",
+      "source": "COV; MAP \u00a77; ALT",
+      "rid": "R219 NULL (standalone; gross 35 vs cost 370 bp/d)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M034",
+      "method": "Full C14 weekly momentum (7 d rank, 7 d hold) and reversal (28 d, 28 d) on top-50 perps, long-short",
+      "data_held": "Y klines_1h (901 files)",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Atlas targets stop at 72 h. Needs a weekly panel.",
+      "source": "CLAIMS C14; COV; FRO; SOURCES \u00a74.6",
+      "rid": "R230 NULL; R232 NULL (six-coin spot, long-only); R222 MOM 150 d",
+      "family": "F1_CrossVenue_Carry"
+    },
+    {
+      "id": "M035",
+      "method": "Futures version of the stateful daily trend (nine horizons, vol-scaled) on top-50 perps, with funding and entry delay",
+      "data_held": "Y klines_1h to daily; fundingRate",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Fixed-coin spot version failed. Futures and rotating universe not run.",
+      "source": "QP \u00a71; SOURCES \u00a74.4",
+      "rid": "R229 NULL (six-coin spot: Sharpe 1.261 vs 1.227)",
+      "family": "F1_CrossVenue_Carry"
+    },
+    {
+      "id": "M036",
+      "method": "Partial adjustment of flow target holdings: new = 0.75 drifted old + 0.25 target",
+      "data_held": "P flow holdings not stored; rebuild from bins",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Forgone gross exceeds cost saving (R231).",
+      "source": "QP \u00a72",
+      "rid": "R231 NULL (spot trend target; paired -0.090 bp/d)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M037",
+      "method": "Full long-short rebalancing premium: monthly reset of equal-weight basket vs drifting basket, dollar-neutral",
+      "data_held": "Y klines_1h; fundingRate",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Source's long-short construction not run.",
+      "source": "QP \u00a73",
+      "rid": "R232 NULL (long-only spot; Sharpe gain 0.088 < 0.15)",
+      "family": "F5_Regime_Portfolio_Overlay"
+    },
+    {
+      "id": "M038",
+      "method": "Own-outcome memory per coin: condition the next entry on the coin's last realized trades (memory log)",
+      "data_held": "P flow trades rebuildable",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Per-coin version untested.",
+      "source": "rDZs; TAREADME (memory log)",
+      "rid": "R217 NULL (book-level own-performance scaling hurt)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M039",
+      "method": "Position-aware risk scaling: tighten exposure when a large position meets a collapse-type state (MacroHFT conditional adapter)",
+      "data_held": "P flow positions rebuildable",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Stop-style overlays already hurt (R208). Low prior.",
+      "source": "PASTE 3C",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M040",
+      "method": "Analog memory: retrieve nearest past states and their outcomes (MacroHFT key-value memory)",
+      "data_held": "Y data/research feature bins",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Nearest-neighbour analog; many choices. Low prior.",
+      "source": "PASTE 3D",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M041",
+      "method": "ADWIN-style drift alarm that switches a flow book off (forecast-loss alarm on daily net)",
+      "data_held": "Y daily nets",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Daily stops were harmful (R208). Feature drift cannot show skill loss.",
+      "source": "ADP; SOURCES \u00a74.8",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M042",
+      "method": "ML cross-sectional rankers (ridge, GBM, HGB + isotonic) on 13-50 features; old 390-cell megascan",
+      "data_held": "Y klines_1h, metrics_1h, fundingRate",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Alpha sits in small illiquid coins (Cakici). High trial count. The leverage part of R142 is in the B group.",
+      "source": "OLD X12, X13, X29 (R161, R162, R142); XS (Cakici 2024); FRO",
+      "rid": "old R161 NULL (0 of 390); R162 NULL (rank IC 0.01-0.04); R142 NULL (holdout t -1.63); no registry row",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M043",
+      "method": "Walk-forward per-coin ML classifier retrained on rolling windows (FreqAI-style)",
+      "data_held": "Y klines_1h, metrics_1h",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Trial-heavy. Needs a frozen grammar first.",
+      "source": "REELS_T (inferred)",
+      "rid": "-",
+      "family": "F3_Calendar_Session_Clock"
+    },
+    {
+      "id": "M044",
+      "method": "Meta-labelling: triple-barrier labels, purged, to filter flow-book entries",
+      "data_held": "Y klines_1h; flow book",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "SIZ: not recommended yet. Preprint evidence only.",
+      "source": "SIZ #3; ADP; SOURCES \u00a74.8",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M045",
+      "method": "Pairs trading within clusters: Engle-Granger, z-score entry 2, exit 0",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "Crypto pairs lose after costs in recent work. Low prior.",
+      "source": "ALT #8",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M046",
+      "method": "Correlation-cluster rotation: long best, short worst cluster by 30 d return, hold 30 d",
+      "data_held": "Y klines_1h",
+      "status": "UNTESTED",
+      "cheap": "2",
+      "note": "No crypto evidence. Low prior.",
+      "source": "ALT #6",
+      "rid": "-",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M048",
+      "method": "OKX leg of C06: top-trader position vs account ratio (Rubik, ~55-60 d hourly), top_vs_crowd, 72 h slices",
+      "data_held": "N OKX Rubik not held (small scrape)",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Blocker: scrape. Window overlaps spent holdout.",
+      "source": "CLAIMS C06; SOURCES \u00a72.2",
+      "rid": "R205 NULL (Gate leg only)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M049",
+      "method": "Maker dip on zero-maker MEXC contracts: buy limit at close x (1 - sigma_24h), fill on trade-through, exit after 4 h",
+      "data_held": "N MEXC history (fetch script written, not run)",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Blocker: owner's yes for the MEXC history download.",
+      "source": "MEXC #1",
+      "rid": "R193 NULL; R194 NULL (Binance version, long-alt beta)",
+      "family": "F1_CrossVenue_Carry"
+    },
+    {
+      "id": "M050",
+      "method": "Gate forward tests: top-vs-crowd and cascade/squeeze rules on Gate data after 2026-10-19",
+      "data_held": "P gate_1h ends ~2026-10-19; refetch needed",
+      "status": "PARTIAL",
+      "cheap": "2",
+      "note": "Only new dates count. Gate adds nothing so far.",
+      "source": "MAP (routes); CLAIMS C06, C07",
+      "rid": "R205 NULL; R206 NULL (archive, overlaps spent holdout)",
+      "family": "F0_General_Micro_Other"
+    },
+    {
+      "id": "M052",
+      "method": "MEXC shadow-fill cost: side-specific book-walk cost at fixed notional around paper trades",
+      "data_held": "N timestamped MEXC depth (forward)",
+      "status": "PARTIAL",
+      "cheap": "3",
+      "note": "Shadow fill, not an executed fill.",
+      "source": "NEXT #3; PERP",
+      "rid": "R224 RUNNING (measurement; report 2026-11-03)",
+      "family": "F1_CrossVenue_Carry"
+    }
+  ],
+  "workflows": {
+    "total": 32,
+    "clean": 3,
+    "missing_legacy_target": 29,
+    "items": [
+      {
+        "workflow": "checks.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "catalog.py"
+        ],
+        "missing_targets": [
+          "catalog.py",
+          "module:lab"
+        ]
+      },
+      {
+        "workflow": "claude-asiaclose-c.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_asiaclose_c.py"
+        ],
+        "missing_targets": [
+          "run_asiaclose_c.py"
+        ]
+      },
+      {
+        "workflow": "claude-book-costs-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_book_costs.py",
+          "record_digest.py"
+        ],
+        "missing_targets": [
+          "record_book_costs.py",
+          "record_digest.py"
+        ]
+      },
+      {
+        "workflow": "claude-carry-paper.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "forward_paperacct.py",
+          "forward_passive_kraken.py",
+          "forward_xbook.py",
+          "forward_xfund.py",
+          "forward_xfund5.py",
+          "forward_xfund_bfx.py",
+          "forward_xfund_bg.py",
+          "forward_xfund_dhl.py",
+          "forward_xfund_eea.py",
+          "forward_xfund_eea3.py",
+          "forward_xfund_kc.py",
+          "forward_xfund_lt.py",
+          "prefetch_carry_data.py"
+        ],
+        "missing_targets": [
+          "forward_paperacct.py",
+          "forward_passive_kraken.py",
+          "forward_xbook.py",
+          "forward_xfund.py",
+          "forward_xfund5.py",
+          "forward_xfund_bfx.py",
+          "forward_xfund_bg.py",
+          "forward_xfund_dhl.py",
+          "forward_xfund_eea.py",
+          "forward_xfund_eea3.py",
+          "forward_xfund_kc.py",
+          "forward_xfund_lt.py",
+          "prefetch_carry_data.py"
+        ]
+      },
+      {
+        "workflow": "claude-cboe-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_cboe_chain.py"
+        ],
+        "missing_targets": [
+          "record_cboe_chain.py"
+        ]
+      },
+      {
+        "workflow": "claude-clock.yml",
+        "status": "OK",
+        "referenced_scripts": [],
+        "missing_targets": []
+      },
+      {
+        "workflow": "claude-cuho-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_cuho.py"
+        ],
+        "missing_targets": [
+          "record_cuho.py"
+        ]
+      },
+      {
+        "workflow": "claude-flow-paper.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "forward_carry.py",
+          "forward_delayed.py",
+          "forward_mexc.py",
+          "forward_mexc_sq.py",
+          "forward_seq.py",
+          "forward_tick.py",
+          "forward_vt.py",
+          "run_flow_hl.py",
+          "run_flow_hlstock.py",
+          "run_jlphedge.py",
+          "run_paced_mexc.py"
+        ],
+        "missing_targets": [
+          "forward_carry.py",
+          "forward_delayed.py",
+          "forward_mexc.py",
+          "forward_mexc_sq.py",
+          "forward_seq.py",
+          "forward_tick.py",
+          "forward_vt.py",
+          "run_flow_hl.py",
+          "run_flow_hlstock.py",
+          "run_jlphedge.py",
+          "run_paced_mexc.py"
+        ]
+      },
+      {
+        "workflow": "claude-futroll-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_futroll.py"
+        ],
+        "missing_targets": [
+          "record_futroll.py"
+        ]
+      },
+      {
+        "workflow": "claude-futroll.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_futroll.py"
+        ],
+        "missing_targets": [
+          "run_futroll.py"
+        ]
+      },
+      {
+        "workflow": "claude-gatefill.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "forward_gatefill.py"
+        ],
+        "missing_targets": [
+          "forward_gatefill.py"
+        ]
+      },
+      {
+        "workflow": "claude-hip3carry.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_hip3carry.py"
+        ],
+        "missing_targets": [
+          "run_hip3carry.py"
+        ]
+      },
+      {
+        "workflow": "claude-hlvaults-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_hl_vaults.py"
+        ],
+        "missing_targets": [
+          "record_hl_vaults.py"
+        ]
+      },
+      {
+        "workflow": "claude-ltwknd-tick.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_ltwknd_fwd.py"
+        ],
+        "missing_targets": [
+          "run_ltwknd_fwd.py"
+        ]
+      },
+      {
+        "workflow": "claude-ltwknd.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_ltwknd_fwd.py"
+        ],
+        "missing_targets": [
+          "run_ltwknd_fwd.py"
+        ]
+      },
+      {
+        "workflow": "claude-oilwknd.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_oilwknd.py"
+        ],
+        "missing_targets": [
+          "run_oilwknd.py"
+        ]
+      },
+      {
+        "workflow": "claude-okx-recorder.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_dex_vaults.py",
+          "record_hl_daily.py",
+          "record_hl_spot.py",
+          "record_lit_hedge.py",
+          "record_okx_xperp.py"
+        ],
+        "missing_targets": [
+          "record_dex_vaults.py",
+          "record_hl_daily.py",
+          "record_hl_spot.py",
+          "record_lit_hedge.py",
+          "record_okx_xperp.py"
+        ]
+      },
+      {
+        "workflow": "claude-tltcarry.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_tltcarry.py"
+        ],
+        "missing_targets": [
+          "run_tltcarry.py"
+        ]
+      },
+      {
+        "workflow": "claude-usopen-dex.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_usopen_dex.py"
+        ],
+        "missing_targets": [
+          "run_usopen_dex.py"
+        ]
+      },
+      {
+        "workflow": "claude-usopen.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "forward_usopen.py"
+        ],
+        "missing_targets": [
+          "forward_usopen.py"
+        ]
+      },
+      {
+        "workflow": "claude-venue-probe.yml",
+        "status": "OK",
+        "referenced_scripts": [],
+        "missing_targets": []
+      },
+      {
+        "workflow": "claude-xperp-reads.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_dexvault.py",
+          "run_flow_hl_mc.py",
+          "run_flow_hlstock_mc.py",
+          "run_hlpinv.py",
+          "run_hlspot_carry.py",
+          "run_hlspot_pm.py",
+          "run_invcost.py",
+          "run_llpinv.py",
+          "run_llpstake.py",
+          "run_xperp_carry.py",
+          "run_xperp_hl.py",
+          "run_xperp_stock_carry.py"
+        ],
+        "missing_targets": [
+          "run_dexvault.py",
+          "run_flow_hl_mc.py",
+          "run_flow_hlstock_mc.py",
+          "run_hlpinv.py",
+          "run_hlspot_carry.py",
+          "run_hlspot_pm.py",
+          "run_invcost.py",
+          "run_llpinv.py",
+          "run_llpstake.py",
+          "run_xperp_carry.py",
+          "run_xperp_hl.py",
+          "run_xperp_stock_carry.py"
+        ]
+      },
+      {
+        "workflow": "claude-xvroll.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_xvroll.py"
+        ],
+        "missing_targets": [
+          "run_xvroll.py"
+        ]
+      },
+      {
+        "workflow": "claude-xyz-books.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "record_hlp_positions.py",
+          "record_lighter_costs.py",
+          "record_llp_positions.py",
+          "record_variational.py",
+          "record_xyz_books.py"
+        ],
+        "missing_targets": [
+          "record_hlp_positions.py",
+          "record_lighter_costs.py",
+          "record_llp_positions.py",
+          "record_variational.py",
+          "record_xyz_books.py"
+        ]
+      },
+      {
+        "workflow": "claude-xyzbal.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_xyzbal_fwd.py"
+        ],
+        "missing_targets": [
+          "run_xyzbal_fwd.py"
+        ]
+      },
+      {
+        "workflow": "claude-xyzwknd-tick.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_xyzwknd_fwd.py"
+        ],
+        "missing_targets": [
+          "run_xyzwknd_fwd.py"
+        ]
+      },
+      {
+        "workflow": "claude-xyzwknd.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "run_xyzwknd_fwd.py"
+        ],
+        "missing_targets": [
+          "run_xyzwknd_fwd.py"
+        ]
+      },
+      {
+        "workflow": "free-ai-agent.yml",
+        "status": "OK",
+        "referenced_scripts": [],
+        "missing_targets": []
+      },
+      {
+        "workflow": "quant-paper-priority.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "quant_runtime_v2.py"
+        ],
+        "missing_targets": [
+          "quant_runtime_v2.py"
+        ]
+      },
+      {
+        "workflow": "quant-participant-runtime.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "quant_runtime_v3.py"
+        ],
+        "missing_targets": [
+          "quant_runtime_v3.py"
+        ]
+      },
+      {
+        "workflow": "quant-quote-runtime.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "quant_runtime_v4.py"
+        ],
+        "missing_targets": [
+          "quant_runtime_v4.py"
+        ]
+      },
+      {
+        "workflow": "quant-runtime.yml",
+        "status": "MISSING_LEGACY_TARGET",
+        "referenced_scripts": [
+          "quant_runtime.py"
+        ],
+        "missing_targets": [
+          "quant_runtime.py"
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "total_manifests": 64,
+    "materialized_locally": 0,
+    "unmaterialized_in_snapshot": 64,
+    "total_declared_mb": 7064.25
+  },
+  "experiments": {
+    "total_materialized_lanes": 2,
+    "lanes": [
+      {
+        "lane": "accounting_v1",
+        "has_prereg": true,
+        "has_sha256": true,
+        "has_findings": true,
+        "files": 6,
+        "bytes": 22174,
+        "status": "COMPLETE_FROZEN"
+      },
+      {
+        "lane": "adlstress_v1",
+        "has_prereg": true,
+        "has_sha256": true,
+        "has_findings": true,
+        "files": 583,
+        "bytes": 1777270,
+        "status": "COMPLETE_FROZEN"
+      }
+    ]
+  },
+  "engine": {
+    "present": true,
+    "cargo_toml": true,
+    "modules": [
+      {
+        "file": "data.rs",
+        "lines": 303,
+        "has_unit_tests": true
+      },
+      {
+        "file": "events.rs",
+        "lines": 729,
+        "has_unit_tests": true
+      },
+      {
+        "file": "factors.rs",
+        "lines": 448,
+        "has_unit_tests": true
+      },
+      {
+        "file": "main.rs",
+        "lines": 78,
+        "has_unit_tests": false
+      },
+      {
+        "file": "reserved.rs",
+        "lines": 153,
+        "has_unit_tests": true
+      },
+      {
+        "file": "spread.rs",
+        "lines": 947,
+        "has_unit_tests": true
+      },
+      {
+        "file": "stats.rs",
+        "lines": 99,
+        "has_unit_tests": true
+      }
+    ],
+    "specs": [
+      "parity_r269.toml"
+    ]
+  },
+  "open_questions": {
+    "present": true,
+    "total": 48,
+    "items": [
+      {
+        "id": "Id",
+        "question": "Question (short)",
+        "source": "Source",
+        "status": "Status"
+      },
+      {
+        "id": "Q26",
+        "question": "Do the gap books become correlated in crash months?",
+        "source": "room Q26",
+        "status": "**answered 2026-11-25**"
+      },
+      {
+        "id": "Q19",
+        "question": "Does the euro P&L of the dollar legs move with EUR/USD?",
+        "source": "room Q19",
+        "status": "**answered by reasoning**"
+      },
+      {
+        "id": "Q16",
+        "question": "Does lot rounding leave hedges more than 2% off on R509's coins at \u20ac1-5k?",
+        "source": "room Q16",
+        "status": "**answered 2026-11-25**"
+      },
+      {
+        "id": "Q20",
+        "question": "Do venue deposit and withdrawal halts precede 10%+ gaps?",
+        "source": "room Q20",
+        "status": "open"
+      },
+      {
+        "id": "Q01",
+        "question": "Variational's frozen weekend index: is the gap to xyz above 100 bp on at least 20% of weekends, and closed by the open?",
+        "source": "room Q01; `room_20261125/synthesis.md`",
+        "status": "**read 2026-11-30, one weekend: the premise fails** (F034 resolved in F047); the recorder keeps running at no cost"
+      },
+      {
+        "id": "Q25",
+        "question": "Are my written forecasts calibrated?",
+        "source": "room Q25; `reflection_20261125_calibration.md`",
+        "status": "**ledger started 2026-11-25** (`registry/forecasts.csv`, 19 forecasts, 7 resolved)"
+      },
+      {
+        "id": "L1",
+        "question": "Does a floor venue's perp funding (about 10.95%/yr in calm markets) exceed the same coin's dated-futures or options-implied rate by more than costs, with convergence forced at expiry?",
+        "source": "lead researcher, 2026-11-25 (cf. M170, M244: neighbours, not this pair)",
+        "status": "**read 2026-11-25 23:35** (held data; 0 trials)"
+      },
+      {
+        "id": "S1",
+        "question": "Cost-aware thresholds: at 3x costs (R508's real costs are 2-3\u00d7 its 1x), does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs, 2024-26?",
+        "source": "R531 FINDINGS (the filter won only at 3x, by trading less); R508's secondary th10% +24.84 vs +24.28 ",
+        "status": "**read 2026-11-26** (`scripts/measure_threshold_s1.py`, held data, 1 trial)"
+      },
+      {
+        "id": "S2",
+        "question": "ML on the exit, not the entry: among open trades, can past-only features predict which will keep paying over the next 14 days (the fat right tail: the best 10% of trades earn 123% of R531's net)?",
+        "source": "R531 FINDINGS",
+        "status": "open: needs a holding-period label design first"
+      },
+      {
+        "id": "T1",
+        "question": "Tool before stake 1: a watch script that, every hour, reads the stake's Hyperliquid fills (public, by address; flags ADL and liquidations) and Kraken's futures instrument list (flags a held PF_ contra",
+        "source": "`reflection_20261126_tail.md`",
+        "status": "**built 2026-11-26** (`scripts/stake_watch.py`, 3 offline tests). A live run flagged JELLY (delisted on Hyperliquid) and PF_ACEUSD (named on"
+      },
+      {
+        "id": "L2",
+        "question": "Pre-IPO conversion on trade.xyz: does the move in the conversion hour follow the sign of (the pre-IPO mark minus the stock's first external print), and revert within hours?",
+        "source": "sweep 11-26 `scout_listing.md`",
+        "status": "open: 10 pre-IPO markets in 2026 (8 converted); data: Hyperliquid candles (public) and each IPO's first print (public)"
+      },
+      {
+        "id": "P1",
+        "question": "Predatory trading where the forced seller is public: on Hyperliquid every position and its liquidation price are on-chain. Do large known liquidation clusters attract the price and then revert (Brunne",
+        "source": "`reflection_20261126_maps.md` \u00a74; `room_20261126/vince_quant_papers.md` \u00a73.1",
+        "status": "open: size first (net forced trade near a level \u00f7 book depth there; stop below 0.5%, L052). **Data route (2026-12-03, `room_20261203/scout_h"
+      },
+      {
+        "id": "W1",
+        "question": "Mint gate as the weekend fade's cause: do stock tokens whose creation is shut on weekends (Robinhood EU tokens; Ondo's 24/5-mint names) gap more from Friday 16:00 to Monday 09:30 New York than Ondo's ",
+        "source": "sweep 11-30 `room_20261130/scout_tokenized_stocks.md` Q1, Q4; `triage.md`",
+        "status": "open: a token price source first (Robinhood Chain or Ondo pools; none fetched); French retail eligibility not found on any primary page"
+      },
+      {
+        "id": "D1",
+        "question": "Does the decision-time top-20 cross-venue spread predict the next 14 days' return of R275's book (daily, R525's seen pairs to 2026-09-30)? If dispersion persists over one to two weeks, a sizing rule (",
+        "source": "`self_review_20261130.md`",
+        "status": "candidate, **prior low**: R531's meta-label had the 14-day spread among its entry features and ranked trades at AUC 0.531 (`carry_meta_v1/FI"
+      },
+      {
+        "id": "D2",
+        "question": "A cross-venue dispersion monitor (trailing 30-day top-20 \\",
+        "source": "gap\\",
+        "status": "per reachable venue pair, from public funding histories): the decay monitor of playbook item 14 and a venue chooser. Never run on Kraken, Hy"
+      },
+      {
+        "id": "D3",
+        "question": "Which other venues set funding from the premium alone (no interest term) on thin alt perps, as Kraken does?",
+        "source": "`self_review_20261130.md`",
+        "status": "**answered 2026-11-25 before it was asked** (L072)"
+      },
+      {
+        "id": "C1",
+        "question": "Does a resting order on KuCoin's thin legs cut the $5k pair cost as R498 found on Gate (taker 141.8 bp, maker 34.9) and R513 on Kraken (+4.9 to +8.2 bp a leg-side at $1k)? KuCoin pairs clear cash up t",
+        "source": "R498 FINDINGS (2026-12-01)",
+        "status": "candidate. Searched first: `seen_rounds.py --pages kucoin,maker` and methods.csv find no KuCoin maker or passive measurement (Gate: R497/R49"
+      },
+      {
+        "id": "G1",
+        "question": "The \"CME gap\" belief on BTC: after a weekend move between CME's Friday close and Sunday open, does fading the gap pay after costs, compared with how often a random walk revisits its start?",
+        "source": "owner 2026-12-01 (\"les superstitions\u2026 des gens\")",
+        "status": "candidate. Searched first: no round, method or page names a CME gap or gap fill on BTC (`registry/rounds.csv`, `methods.csv`, `seen_rounds.p"
+      },
+      {
+        "id": "N1",
+        "question": "Netting, narrowed after R186 and R187 (two netted composites, October; both failed first on the gross, then on costs): does R186's frozen primary (M1, gross t 1.27 in 2022-01..2025-06) keep a positive",
+        "source": "`reflection_20261201_quants.md` \u00a73.1, \u00a77",
+        "status": "**deferred 2026-12-01 on power, before any registration.** Data held: the atlas tensors run to 2026-09-30 (`data/research/meta.json`). But t"
+      },
+      {
+        "id": "N2",
+        "question": "Real fills: does a small calibration with real orders (resting and crossing, on the stake's venues) match the paper fill and cost models of R498, R508 and R513?",
+        "source": "`reflection_20261201_quants.md` \u00a73.2",
+        "status": "**the owner's act** (AGENTS.md rules 5-6); protocol written (`n2_real_fill_protocol.md`). Stake 1 already includes it after a December pass;"
+      },
+      {
+        "id": "M3",
+        "question": "Time to evidence: how long from registration to a decided read, for the 41 forward lanes (4 have a FINDINGS), and how many could have decided on held data at their measured power?",
+        "source": "`room_20261201/meta_problems.md` M3",
+        "status": "open (3 h, desk)"
+      },
+      {
+        "id": "M8",
+        "question": "The break-even stake: research hours a year \u00d7 the value of an hour, divided by the net yield over cash. Below which stake is the research not worth its money?",
+        "source": "`meta_problems.md` M8",
+        "status": "open (2 h; hours are not logged, so the input is assumed; the scarce inputs are the owner's attention and capital, not the AI's hours, whose"
+      },
+      {
+        "id": "M11",
+        "question": "Payers against variations: what share of the decided rounds share a payer with an earlier round?",
+        "source": "`meta_problems.md` M11",
+        "status": "open (3-4 h, desk)"
+      },
+      {
+        "id": "MA-L1",
+        "question": "Locked carry on altcoins: does R335's frozen lock rule (coin-margined cash-and-carry held to expiry, entered when the locked yield beats the 3-month T-bill by 3%/yr) find locks on the eight altcoin CO",
+        "source": "`miss_audit_20261201.md` \u00a73, \u00a75; `experiments/locked_carry_v1/FINDINGS.md:123`",
+        "status": "**answered 2026-12-01 (R536, DATA_PASS)**"
+      },
+      {
+        "id": "MA-D1",
+        "question": "Ex-dividend mismatch across equity-perp venues (M463): does every France-reachable venue credit the dividend through funding, as Binance does? If one does not, long the crediting venue and short the o",
+        "source": "`registry/methods.csv:370`; `miss_audit_20261201.md` \u00a73",
+        "status": "audited 2026-12-01 (0 trials, `docs/reviews/d1_dividend_audit_20261201.md`): HIP-3 posts no single-hour credit near D on any of 27 venue-win"
+      },
+      {
+        "id": "MA-S1",
+        "question": "Liquid-staking redemption queues: do stETH and its peers trade below the ETH they redeem for by more than the queue's time value, so a buyer who redeems earns a locked excess over the T-bill?",
+        "source": "`miss_audit_20261201.md` \u00a73, `room_20261201/miss_crypto.md`",
+        "status": "checked 2026-12-01, 0 trials (`docs/reviews/lst_queue_check_20261201.md`): on the Curve stETH/ETH pool since withdrawals opened (2023-05..20"
+      },
+      {
+        "id": "MA-E1",
+        "question": "Spot-ETF fixing hour (M304) and EEA ETP premium to NAV (M491), queued since October",
+        "source": "`registry/methods.csv` M304, M491",
+        "status": "read 2026-12-01 (`docs/reviews/room_20261201/reader_etf_e1.md`): M304 stays blocked on a daily ETF flow table (Farside 403 here; M514 BLOCKE"
+      },
+      {
+        "id": "MA-G1",
+        "question": "Gamma feedback in crypto, the owner's GEX \u00d7 net-premium mix (2026-12-02): does dealer gamma from Deribit taker-signed positions raise the price impact of order flow, as the feedback model 1/(1 \u2212 \u03ba) sa",
+        "source": "`docs/reviews/feedback_number_20261202.md`; owner 2026-12-02 07:46",
+        "status": "**answered 2026-12-02 (R538)**: T1, T2 and T3 NULL; T1m REJECTED, the amplification is below 30% of the model's own size in both coins (obse"
+      },
+      {
+        "id": "M4",
+        "question": "Does `scripts/base_rates.py` misread verdicts?",
+        "source": "`meta_problems.md` M4",
+        "status": "**answered and fixed 2026-12-01**"
+      },
+      {
+        "id": "K1",
+        "question": "Upbit/Bithumb delisting clock: after an end-of-support notice (30-day clearing, then 30 days of withdrawals), does the coin's global perp drift down over the 30 days, against a matched control?",
+        "source": "sweep `room_20261125d/scout_korea.md`, `triage.md`",
+        "status": "open: needs a notice history (aggregator, terms first)"
+      },
+      {
+        "id": "K2",
+        "question": "Korea's amended FX act (overseas crypto transfers must register, effective about 2026-12-03, from a secondary source): does the USDT/KRW premium over the official rate leave its 2026 band in the 4 wee",
+        "source": "`triage.md` (USDT premium measured: median +1.4% in 2024-25, \u22120.04% in 2026)",
+        "status": "open, forward: knowledge only (no KRW account)"
+      },
+      {
+        "id": "O1",
+        "question": "SPX charm: is ES up from Thursday 16:00 to Friday 09:00 New York before 3rd-Friday SOQ expiries in 2022-26, after the paper's sample?",
+        "source": "`reflection_20261125_greeks.md` \u00a72; Baltussen-Terstegge-Whelan 2024",
+        "status": "**parked** (2026-11-25; first written \"closed at Fermi\", corrected after the critic: the spike sits in the a.m. auction, whose volume I did "
+      },
+      {
+        "id": "O2",
+        "question": "Single-stock gamma (TSLA, NVDA weekly and 0DTE call OI): is dealer gamma per 1% above 2% of the stock's daily volume, where pinning or squeezes can move the price xyz perps follow?",
+        "source": "\u00a72",
+        "status": "**undecided** (2026-11-25, one day; first written \"alive at Fermi\", corrected)"
+      },
+      {
+        "id": "O3a",
+        "question": "Weekend clock: does Deribit price Saturday like a weekday?",
+        "source": "\u00a73",
+        "status": "**superseded by O3b's read** (rich over 2022-25, about fair on BTC in 2026; this row's snapshot text stands as history) (2 snapshots + 2023-"
+      },
+      {
+        "id": "O3b",
+        "question": "Is the Sunday 08:00 \u2192 Monday 08:00 UTC day underpriced? (one-day BTC option IV on Sunday 08:00-10:00, trade-flow IV nearest the money, against that window's realized move, 2022-26)",
+        "source": "\u00a73",
+        "status": "**data fetching** (`data/deribit_trades` BTC from 2022-01, started 2026-11-25)"
+      },
+      {
+        "id": "O7b",
+        "question": "ETH on Deribit: did its Saturday rent close when BTC's did? (O3b rule, `--coin ETH --min-amount 100`)",
+        "source": "`reflection_20261125_o7.md` \u00a76",
+        "status": "**read 2026-11-25 22:24**"
+      },
+      {
+        "id": "O7",
+        "question": "Is the weekend gap Deribit closed in 2026 still open on younger option books (Deribit's SOL/XRP/HYPE dailies; OKX, Bybit, Binance, Derive)?",
+        "source": "O3b read",
+        "status": "**answered: no independent younger book** (2026-11-25)"
+      },
+      {
+        "id": "O7c",
+        "question": "Tripwire: does the weekend gap reopen? (O3b and O7b reads extended monthly with new public trades)",
+        "source": "`reflection_20261125_o7.md`",
+        "status": "**monitoring, redesigned** (critic: the 3-month rule had about 20% power and about 61% false-trip odds over two years)"
+      },
+      {
+        "id": "O7d",
+        "question": "Is BTC's Sunday one-day straddle still rich after 2026? (2026 in-sample: \u221235 to \u221249 bp in every robust statistic, n 38-39; makers' Sunday weight 0.91)",
+        "source": "`reflection_20261125_o7.md` corrections \u00a75",
+        "status": "open: forward only; the 2026 figure is post hoc"
+      },
+      {
+        "id": "O4",
+        "question": "Crypto vanna (M310): does an IV fall after FOMC push perps up?",
+        "source": "\u00a74",
+        "status": "**closed at Fermi**"
+      },
+      {
+        "id": "O5",
+        "question": "Vomma: does DVOL's own variance forecast realized vol beyond HAR?",
+        "source": "room Q10",
+        "status": "open, low priority (a sizing input, not a payer)"
+      },
+      {
+        "id": "O6",
+        "question": "Mix: do single stocks pinned at a strike on Friday move away from it on xyz over the weekend?",
+        "source": "\u00a74",
+        "status": "idea; waits for O2's ratio"
+      },
+      {
+        "id": "MK1",
+        "question": "Maker fragility: R513's resting-order saving on Kraken's thin legs breaks even at a fill rate of 0.822 against 0.852 measured (12,376 orders, H = 6 h). Do real fills fall short of the paper fills by m",
+        "source": "`reading_chain_20261203.md` \u00a77; Lo-MacKinlay-Zhang",
+        "status": "**the queue part answered by reasoning (2026-12-03):** under price-time priority a print strictly through the limit fills every order at it,"
+      },
+      {
+        "id": "J1",
+        "question": "Stress replay of 10 Oct 2025 on the stake's pairs: at leverage 1-2, would the losing leg have been liquidated (adverse move against 1/L \u2212 MM(L)) on Kraken, Hyperliquid, Deribit or Bitfinex, given each",
+        "source": "`reader_squeeze_adl.md`; `reading_chain_20261203.md` \u00a77",
+        "status": "**answered in part before it was asked** (L085): `stake_dhl_20261123.md:186-221` replayed the crash (Kraken's own mark low \u221243.8% over 126 c"
+      },
+      {
+        "id": "KE1",
+        "question": "The structure of level errors in the joint sizing: R541's 240 books' daily deviations correlate (0.19 yearly, 0.51 quarterly, 0.32 monthly), but their next-year prediction errors are mostly each book'",
+        "source": "`reading_chain_20261203.md` \u00a77; Kan-Zhou eq. 42",
+        "status": "open: chain step 4"
+      },
+      {
+        "id": "MK2",
+        "question": "Is R513's first-candle saving a real early fill a bot can take, or the decision price? (R543: 2% of orders, filled in the first five minutes and missed afterwards at about 212 bp each, carry the whole",
+        "source": "`experiments/maker_latency_v1/FINDINGS.md`; Moallemi-Sa\u011flam (reader running)",
+        "status": "open. Hypothesis: the saving is earned in the first seconds (a bot keeps it). Opposite: it is the mark gap (a limit placed from the mark was"
+      },
+      {
+        "id": "MK3",
+        "question": "Does R513's maker saving survive once fills come only from executions after the order? Its candle rule credits the last trade before each order's first candle.",
+        "source": "`experiments/maker_seconds_v1/FINDINGS.md` (bound table)",
+        "status": "open. Hypothesis: a real saving remains (the 98% R543 called stable). Opposite: it is the candle artifact. Bound: with the 806 open-only fil"
+      }
+    ]
+  }
+}

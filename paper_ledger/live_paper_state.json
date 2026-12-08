@@ -1,0 +1,599 @@
+{
+  "mode": "PAPER_ONLY",
+  "real_orders_enabled": false,
+  "created_at_utc": "2026-12-07T20:35:23.495414+00:00",
+  "last_tick_utc": "2026-12-08T13:13:27.299941+00:00",
+  "tick_count": 7,
+  "scored_utc_dates": [
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "initial_capital_eur": 2000.0,
+  "nav_1x_eur": 1998.1885,
+  "nav_2x_eur": 1995.8001,
+  "nav_3x_eur": 1993.4117,
+  "accrued_gross_yield_eur": 0.562398,
+  "realized_basis_pnl_eur": 0.0145,
+  "entry_cost_1x_eur": 2.3884,
+  "positions": [
+    {
+      "id": "C1_GAINS_GUSDC",
+      "sleeve": "C_house_vaults",
+      "instrument": "Gains Network Arbitrum gUSDC Vault",
+      "capital_eur": 350.0,
+      "notional_eur": 350.0,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 15.0,
+      "live_yield_apr_pct": 18.59,
+      "entry_short_px": 1.0,
+      "current_short_px": 1.0,
+      "hedge_venue": "NONE_PURE_USDC",
+      "accrued_yield_eur": 0.123812,
+      "mtm_basis_pnl_eur": 0.0
+    },
+    {
+      "id": "C2_GMX_ETH_HEDGED",
+      "sleeve": "C_house_vaults",
+      "instrument": "GMX v2 Arbitrum ETH-USDC + 0.5x Short HL ETH Perp",
+      "capital_eur": 175.0,
+      "notional_eur": 131.25,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 17.42,
+      "live_yield_apr_pct": 9.95,
+      "entry_short_px": 1453.9,
+      "current_short_px": 1448.1,
+      "entry_l2_fill": {
+        "mid": 1453.95,
+        "fill_px": 1453.9,
+        "best_bid": 1453.9,
+        "best_ask": 1454.0,
+        "spread_bp": 0.688,
+        "book_cost_bp": 0.344,
+        "taker_fee_bp": 4.5,
+        "total_side_cost_bp": 4.844
+      },
+      "hedge_venue": "HL",
+      "hedge_symbol": "ETH",
+      "accrued_yield_eur": 0.038501,
+      "mtm_basis_pnl_eur": 0.0
+    },
+    {
+      "id": "C3_GMX_BTC_HEDGED",
+      "sleeve": "C_house_vaults",
+      "instrument": "GMX v2 Arbitrum WBTC-USDC + 0.5x Short HL BTC Perp",
+      "capital_eur": 175.0,
+      "notional_eur": 131.25,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 17.3,
+      "live_yield_apr_pct": 19.97,
+      "entry_short_px": 47536.0,
+      "current_short_px": 47507.5,
+      "entry_l2_fill": {
+        "mid": 47536.5,
+        "fill_px": 47536.0,
+        "best_bid": 47536.0,
+        "best_ask": 47537.0,
+        "spread_bp": 0.21,
+        "book_cost_bp": 0.105,
+        "taker_fee_bp": 4.5,
+        "total_side_cost_bp": 4.605
+      },
+      "hedge_venue": "HL",
+      "hedge_symbol": "BTC",
+      "accrued_yield_eur": 0.065886,
+      "mtm_basis_pnl_eur": 0.0
+    },
+    {
+      "id": "B1_SOL_LST_SHORT_HL",
+      "sleeve": "B_hedged_lst",
+      "instrument": "50% JitoSOL + 50% mSOL + Short SOL Perp (HL)",
+      "capital_eur": 600.0,
+      "notional_eur": 450.0,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 14.75,
+      "live_yield_apr_pct": 1.82,
+      "entry_short_px": 59.25,
+      "current_short_px": 60.03,
+      "entry_l2_fill": {
+        "mid": 59.2515,
+        "fill_px": 59.25,
+        "best_bid": 59.25,
+        "best_ask": 59.253,
+        "spread_bp": 0.506,
+        "book_cost_bp": 0.253,
+        "taker_fee_bp": 4.5,
+        "total_side_cost_bp": 4.753
+      },
+      "hedge_venue": "HL",
+      "hedge_symbol": "SOL",
+      "accrued_yield_eur": 0.118607,
+      "mtm_basis_pnl_eur": 0.0
+    },
+    {
+      "id": "D1_PENDLE_PT_SUSDAI",
+      "sleeve": "D_pendle_fixed_pt",
+      "instrument": "Pendle V2 Arbitrum PT-sUSDai (exp 2027-02-25)",
+      "capital_eur": 400.0,
+      "notional_eur": 400.0,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 12.5,
+      "live_yield_apr_pct": 11.97,
+      "expiry": "2027-02-25",
+      "days_to_maturity": 80,
+      "entry_short_px": 1.0,
+      "current_short_px": 1.0,
+      "hedge_venue": "FIXED_TO_MATURITY",
+      "accrued_yield_eur": 0.09092,
+      "mtm_basis_pnl_eur": 0.0
+    },
+    {
+      "id": "A3_1_ALGO_SKF_LBN",
+      "sleeve": "A3_opportunistic_carry",
+      "instrument": "ALGO SHORT KF / LONG BN (R526+Carver)",
+      "symbol": "ALGO",
+      "short_venue": "KF",
+      "long_venue": "BN",
+      "capital_eur": 150.0,
+      "notional_eur": 75.0,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 17.98,
+      "live_yield_apr_pct": 3.83,
+      "raw_spread_apr_pct": 7.67,
+      "entry_short_px": 0.11265,
+      "entry_long_px": 0.11254,
+      "current_short_px": 0.10491810986,
+      "current_long_px": 0.10485533,
+      "entry_gate": {
+        "passed": true,
+        "reason": "PASS",
+        "px_diff_bp": 11.76,
+        "expected_14d_gross_bp": 414.95,
+        "rt_cost_1x_bp": 35.97,
+        "cost_share_14d": 0.087,
+        "breakeven_days_1x": 1.21,
+        "expected_net_2x_bp_day": 24.501,
+        "expected_net_3x_bp_day": 21.932
+      },
+      "accrued_yield_eur": 0.072538,
+      "mtm_basis_pnl_eur": 0.0264
+    },
+    {
+      "id": "A3_2_CRV_SBN_LHL",
+      "sleeve": "A3_opportunistic_carry",
+      "instrument": "CRV SHORT BN / LONG HL (R526+Carver)",
+      "symbol": "CRV",
+      "short_venue": "BN",
+      "long_venue": "HL",
+      "capital_eur": 150.0,
+      "notional_eur": 75.0,
+      "entry_time_utc": "2026-12-07T20:35:23.495414+00:00",
+      "entry_cost_1x_bp": 14.55,
+      "live_yield_apr_pct": 24.67,
+      "raw_spread_apr_pct": 49.34,
+      "entry_short_px": 0.1287,
+      "entry_long_px": 0.12871,
+      "current_short_px": 0.1332,
+      "current_long_px": 0.13319,
+      "entry_gate": {
+        "passed": true,
+        "reason": "PASS",
+        "px_diff_bp": 6.99,
+        "expected_14d_gross_bp": 351.29,
+        "rt_cost_1x_bp": 29.1,
+        "cost_share_14d": 0.083,
+        "breakeven_days_1x": 1.16,
+        "expected_net_2x_bp_day": 20.936,
+        "expected_net_3x_bp_day": 18.857
+      },
+      "accrued_yield_eur": 0.052134,
+      "mtm_basis_pnl_eur": -0.0119
+    }
+  ],
+  "live_run_rate": {
+    "gross_apr_pct": 10.95,
+    "gross_bp_day": 3.0,
+    "amortized_30d_cost_1x_bp_day": 0.796,
+    "net_1x_bp_day": 2.204,
+    "net_2x_bp_day": 1.407,
+    "net_3x_bp_day": 0.611,
+    "beats_cash_1_13_at_2x": true,
+    "beats_venue_bar_1_52_at_2x": false
+  },
+  "elapsed_paper_days": 0.6931,
+  "realized_net_2x_bp_day": 0.0,
+  "kill_switches": {
+    "status": "OK",
+    "cumulative_net_2x_pct": -0.21,
+    "alerts": []
+  },
+  "go_real_gate": {
+    "real_orders_enabled": false,
+    "owner_approval_required": true,
+    "unique_utc_days_scored": 2,
+    "ticks_recorded": 7,
+    "fast_look_target_days": 30,
+    "full_look_target_days": 90,
+    "realized_net_2x_bp_day": 0.0,
+    "hurdle_venue_bp_day": 1.52,
+    "kill_switch": "OK",
+    "fast_look_eligible": false,
+    "full_look_eligible": false,
+    "verdict": "PROSPECTIVE_PAPER_RUNNING"
+  },
+  "live_market_reference": {
+    "btc_hl_mark": 47507.5,
+    "btc_hl_apr_pct": 10.95,
+    "btc_kf_apr_pct": 1.4,
+    "btc_bn_apr_pct": -0.94,
+    "eth_hl_apr_pct": 5.6,
+    "eth_kf_apr_pct": -4.15,
+    "sol_hl_apr_pct": -2.47,
+    "sol_kf_apr_pct": -10.59,
+    "ethena_susde_apy_pct": 5.3
+  },
+  "last_journal_hash": "ebd651b0aa349739",
+  "proprietary_edge_signals": {
+    "timestamp_utc": "2026-12-08T13:13:37.728551+00:00",
+    "formula_persist_fbc_eea": [
+      {
+        "coin": "BTC",
+        "hl_mark": 47496.0,
+        "kf_mark": 47496.495,
+        "bn_mark": 47592.0,
+        "hl_kf_basis_bp": -0.1,
+        "ema13_hl_kf_fdiff_8h_bp": 0.412,
+        "implied_spread_apr_pct": 4.51,
+        "non_adverse_basis_gate_ok": false,
+        "action": "FLAT_BELOW_THRESHOLD"
+      },
+      {
+        "coin": "ETH",
+        "hl_mark": 1448.1,
+        "kf_mark": 1448.1342,
+        "bn_mark": 1441.12,
+        "hl_kf_basis_bp": -0.24,
+        "ema13_hl_kf_fdiff_8h_bp": 0.766,
+        "implied_spread_apr_pct": 8.39,
+        "non_adverse_basis_gate_ok": false,
+        "action": "FLAT_BELOW_THRESHOLD"
+      },
+      {
+        "coin": "SOL",
+        "hl_mark": 60.019,
+        "kf_mark": 60.0383,
+        "bn_mark": 59.46,
+        "hl_kf_basis_bp": -3.22,
+        "ema13_hl_kf_fdiff_8h_bp": 1.071,
+        "implied_spread_apr_pct": 11.73,
+        "non_adverse_basis_gate_ok": false,
+        "action": "FLAT_BELOW_THRESHOLD"
+      },
+      {
+        "coin": "XRP",
+        "hl_mark": 0.8004,
+        "kf_mark": 0.8009,
+        "bn_mark": 0.7906,
+        "hl_kf_basis_bp": -5.96,
+        "ema13_hl_kf_fdiff_8h_bp": -0.195,
+        "implied_spread_apr_pct": -2.14,
+        "non_adverse_basis_gate_ok": true,
+        "action": "FLAT_BELOW_THRESHOLD"
+      },
+      {
+        "coin": "DOGE",
+        "hl_mark": 0.049,
+        "kf_mark": 0.049,
+        "bn_mark": 0.0487,
+        "hl_kf_basis_bp": -3.67,
+        "ema13_hl_kf_fdiff_8h_bp": -0.387,
+        "implied_spread_apr_pct": -4.24,
+        "non_adverse_basis_gate_ok": true,
+        "action": "FLAT_BELOW_THRESHOLD"
+      },
+      {
+        "coin": "LINK",
+        "hl_mark": 7.4814,
+        "kf_mark": 7.4847,
+        "bn_mark": 7.407,
+        "hl_kf_basis_bp": -4.39,
+        "ema13_hl_kf_fdiff_8h_bp": 1.34,
+        "implied_spread_apr_pct": 14.67,
+        "non_adverse_basis_gate_ok": false,
+        "action": "WAIT_FOR_NON_ADVERSE_BASIS_GATE"
+      }
+    ],
+    "formula_dsv_basis_controller": {
+      "median_perp_basis_bp": -5.82,
+      "downside_to_upside_sv_ratio": 1.581,
+      "annualized_dsv_pct": 109.48,
+      "target_exposure": 0.106,
+      "idle_cash_fraction": 0.894,
+      "regime": "DEFENSIVE_THROTTLED"
+    },
+    "formula_rma_hysteresis_bull_carry": [
+      {
+        "symbol": "BTCUSDT",
+        "perp_close": 47592.0,
+        "spot_close": 47614.38,
+        "basis_bp": -4.7,
+        "pred_fund_8h_bp": 0.476,
+        "ema3_fund_8h_bp": -1.087,
+        "phi_rma_bp": -3.61,
+        "action": "FLAT"
+      },
+      {
+        "symbol": "ETHUSDT",
+        "perp_close": 1441.12,
+        "spot_close": 1442.07,
+        "basis_bp": -6.59,
+        "pred_fund_8h_bp": -2.625,
+        "ema3_fund_8h_bp": -2.411,
+        "phi_rma_bp": -8.53,
+        "action": "FLAT"
+      },
+      {
+        "symbol": "SOLUSDT",
+        "perp_close": 59.46,
+        "spot_close": 59.49,
+        "basis_bp": -5.04,
+        "pred_fund_8h_bp": -3.635,
+        "ema3_fund_8h_bp": -1.759,
+        "phi_rma_bp": -5.8,
+        "action": "FLAT"
+      },
+      {
+        "symbol": "XRPUSDT",
+        "perp_close": 0.7906,
+        "spot_close": 0.791,
+        "basis_bp": -5.06,
+        "pred_fund_8h_bp": -4.919,
+        "ema3_fund_8h_bp": -2.948,
+        "phi_rma_bp": -9.37,
+        "action": "FLAT"
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "perp_close": 0.0487,
+        "spot_close": 0.0488,
+        "basis_bp": -8.21,
+        "pred_fund_8h_bp": -3.988,
+        "ema3_fund_8h_bp": -2.437,
+        "phi_rma_bp": -9.41,
+        "action": "FLAT"
+      },
+      {
+        "symbol": "LINKUSDT",
+        "perp_close": 7.407,
+        "spot_close": 7.413,
+        "basis_bp": -8.1,
+        "pred_fund_8h_bp": -4.512,
+        "ema3_fund_8h_bp": -3.158,
+        "phi_rma_bp": -11.52,
+        "action": "FLAT"
+      }
+    ]
+  },
+  "peak_nav_2x_eur": 2000.0,
+  "five_family_live_overlay": {
+    "timestamp_utc": "2026-12-08T13:13:37.730969+00:00",
+    "real_orders_enabled": false,
+    "lighter_live_funding_bp": {
+      "ETH": 0.24,
+      "DOGE": 0.96,
+      "LINK": -0.16,
+      "BTC": 0.96,
+      "XRP": -0.24,
+      "SOL": -0.08
+    },
+    "deribit_live_surface": {
+      "timestamp_utc": "2026-12-08T13:13:38.022861+00:00",
+      "BTC": {
+        "instruments_scanned": 1074,
+        "total_oi_contracts": 321707.1,
+        "atm_iv_7d_pct": 83.33,
+        "atm_iv_30d_pct": 70.35,
+        "term_slope_30d_minus_7d_volpts": -12.98,
+        "otm_put_minus_call_skew_volpts": 14.42,
+        "median_atm_option_spread_bp_of_spot": 10.0
+      },
+      "ETH": {
+        "instruments_scanned": 770,
+        "total_oi_contracts": 1239670.0,
+        "atm_iv_7d_pct": 85.86,
+        "atm_iv_30d_pct": 74.66,
+        "term_slope_30d_minus_7d_volpts": -11.2,
+        "otm_put_minus_call_skew_volpts": 12.77,
+        "median_atm_option_spread_bp_of_spot": 15.0
+      }
+    },
+    "lst_live_peg_monitor": {
+      "WBETHETH": {
+        "last_close": 1.1111,
+        "discount_vs_7d_fair_bp": 1.8,
+        "entry_threshold_bp": -15.0,
+        "action": "FLAT_NEAR_FAIR"
+      },
+      "BNSOLSOL": {
+        "last_close": 1.1422,
+        "discount_vs_7d_fair_bp": 2.63,
+        "entry_threshold_bp": -25.0,
+        "action": "FLAT_NEAR_FAIR"
+      }
+    },
+    "pendle_live_fixed_yields": {
+      "timestamp_utc": "2026-12-08T13:13:39.382460+00:00",
+      "active_markets_total": 47,
+      "top_liquid_markets": [
+        {
+          "name": "siUSD",
+          "expiry": "2027-01-07",
+          "liquidity_usd_m": 16.99,
+          "implied_fixed_apy_pct": 8.32,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 8.32
+        },
+        {
+          "name": "reUSD",
+          "expiry": "2026-12-10",
+          "liquidity_usd_m": 9.14,
+          "implied_fixed_apy_pct": 15.1,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 15.1
+        },
+        {
+          "name": "sUSDfr",
+          "expiry": "2027-01-28",
+          "liquidity_usd_m": 6.48,
+          "implied_fixed_apy_pct": 23.74,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 23.74
+        },
+        {
+          "name": "USD3",
+          "expiry": "2026-12-17",
+          "liquidity_usd_m": 5.57,
+          "implied_fixed_apy_pct": 15.0,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 15.0
+        },
+        {
+          "name": "reUSDe",
+          "expiry": "2026-12-10",
+          "liquidity_usd_m": 4.04,
+          "implied_fixed_apy_pct": 19.89,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 19.89
+        },
+        {
+          "name": "sUSDe",
+          "expiry": "2027-02-25",
+          "liquidity_usd_m": 3.74,
+          "implied_fixed_apy_pct": 4.4,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 4.4
+        },
+        {
+          "name": "strUSD",
+          "expiry": "2027-02-25",
+          "liquidity_usd_m": 3.21,
+          "implied_fixed_apy_pct": 10.66,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 10.66
+        },
+        {
+          "name": "wstETH",
+          "expiry": "2027-12-30",
+          "liquidity_usd_m": 3.12,
+          "implied_fixed_apy_pct": 2.5,
+          "underlying_floating_apy_pct": 0.0,
+          "fixed_minus_floating_apy_pct": 2.5
+        }
+      ]
+    },
+    "family5_allocator_state": {
+      "current_drawdown_pct": 0.21,
+      "cdar_throttle_multiplier": 1.0,
+      "target_weight_sleeve_A_eea3_safecap": 0.92,
+      "target_weight_sleeve_B_omega_dsv_conv": 0.08,
+      "safe_leverage_cap_J": 2.4,
+      "m031_calibrated": true,
+      "real_orders_enabled": false
+    }
+  },
+  "deepened_12coin_carry_monitor": {
+    "model_id": "D5_DEEP_3V_SAFECAP_100K",
+    "r526_admitted_venues": [
+      "HL",
+      "KF",
+      "LT"
+    ],
+    "r526_rejected_venues": [
+      "DX"
+    ],
+    "universe_size": 12,
+    "m031_safe_leverage_cap_J": 2.4,
+    "m006_aum_capacity_100k_impact_bp_day": 0.304,
+    "eligible_slots_now": 8,
+    "top_spreads": [
+      {
+        "symbol": "UNI",
+        "short_venue": "HL",
+        "long_venue": "KF",
+        "spread_apr_pct": 36.18,
+        "spread_bp_day": 9.911,
+        "safecap_2_4x_gross_bp_day": 11.894,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 0.62,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      },
+      {
+        "symbol": "AAVE",
+        "short_venue": "KF",
+        "long_venue": "HL",
+        "spread_apr_pct": 20.78,
+        "spread_bp_day": 5.694,
+        "safecap_2_4x_gross_bp_day": 6.833,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 7.13,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      },
+      {
+        "symbol": "LTC",
+        "short_venue": "HL",
+        "long_venue": "KF",
+        "spread_apr_pct": 19.44,
+        "spread_bp_day": 5.325,
+        "safecap_2_4x_gross_bp_day": 6.39,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 1.87,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      },
+      {
+        "symbol": "SUI",
+        "short_venue": "HL",
+        "long_venue": "KF",
+        "spread_apr_pct": 17.83,
+        "spread_bp_day": 4.885,
+        "safecap_2_4x_gross_bp_day": 5.862,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 1.76,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      },
+      {
+        "symbol": "ETH",
+        "short_venue": "HL",
+        "long_venue": "KF",
+        "spread_apr_pct": 9.75,
+        "spread_bp_day": 2.671,
+        "safecap_2_4x_gross_bp_day": 3.205,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 2.65,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      },
+      {
+        "symbol": "BTC",
+        "short_venue": "HL",
+        "long_venue": "KF",
+        "spread_apr_pct": 9.55,
+        "spread_bp_day": 2.616,
+        "safecap_2_4x_gross_bp_day": 3.139,
+        "rt_fee_bp": 19.0,
+        "m006_100k_impact_bp_day": 0.304,
+        "r526_px_gap_bp": 4.49,
+        "r526_ok": true,
+        "action": "ELIGIBLE_SLOT"
+      }
+    ],
+    "real_orders_enabled": false
+  }
+}

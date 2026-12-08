@@ -1,11 +1,50 @@
+import { execFile } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import express from "express";
-import { getDashboardDatasets } from "./lib/dashboardData.js";
+import {
+  getBestEdgeProof,
+  getDashboardDatasets,
+  getDeepenedEdgesReport,
+  getEnhancementsCatalog,
+  getFiveFamilyExtensions,
+  getLivePaperState,
+  getParallelArenaState,
+  getProprietaryEdgeReport,
+  getRepoCompletenessAudit,
+  getUntested26Report,
+} from "./lib/dashboardData.js";
+import { getPaperArenaClientScript, getPaperArenaStyles } from "./lib/paperArenaUi.js";
 
 const REPO_ROOT = process.cwd();
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = "0.0.0.0";
+const ARENA_INTERVAL_MIN = Math.max(5, Number(process.env.PAPER_ARENA_INTERVAL_MIN) || 15);
+let arenaTickInFlight = false;
+let lastSchedulerError: string | null = null;
+
+function executeArenaTick(callback?: (err: Error | null, state: Record<string, unknown> | null) => void): void {
+  if (arenaTickInFlight) {
+    callback?.(null, getParallelArenaState(REPO_ROOT));
+    return;
+  }
+  arenaTickInFlight = true;
+  execFile(
+    "python3",
+    [path.join(REPO_ROOT, "scripts", "parallel_paper_arena.py"), "--tick"],
+    { cwd: REPO_ROOT, timeout: 60000 },
+    (err, _stdout, stderr) => {
+      arenaTickInFlight = false;
+      if (err) {
+        lastSchedulerError = stderr || err.message;
+        callback?.(new Error(lastSchedulerError), null);
+        return;
+      }
+      lastSchedulerError = null;
+      callback?.(null, getParallelArenaState(REPO_ROOT));
+    },
+  );
+}
 
 const app = express();
 app.disable("x-powered-by");
@@ -20,12 +59,175 @@ app.use(
 
 app.get("/api/health", (_req, res) => {
   const datasets = getDashboardDatasets(REPO_ROOT);
+  const enhancements = getEnhancementsCatalog(REPO_ROOT);
+  const proof = getBestEdgeProof(REPO_ROOT);
+  const paper = getLivePaperState(REPO_ROOT);
+  const prop = getProprietaryEdgeReport(REPO_ROOT);
+  const audit = getRepoCompletenessAudit(REPO_ROOT);
+  const ext = getFiveFamilyExtensions(REPO_ROOT);
+  const u26 = getUntested26Report(REPO_ROOT);
+  const deep = getDeepenedEdgesReport(REPO_ROOT);
+  const arena = getParallelArenaState(REPO_ROOT);
+  const arenaSummary = arena?.summary as Record<string, unknown> | undefined;
+  const verdicts = prop?.verdicts as Record<string, Record<string, unknown>> | undefined;
+  const crown = verdicts?.crown_jewel_proprietary_formula as Record<string, unknown> | undefined;
+  const auditSummary = audit?.summary as Record<string, unknown> | undefined;
+  const extBoard = Array.isArray(ext?.verdict_board)
+    ? (ext.verdict_board as Array<Record<string, unknown>>)
+    : [];
+  const deepBoard = Array.isArray(deep?.verdict_board)
+    ? (deep.verdict_board as Array<Record<string, unknown>>)
+    : [];
+  const deepLift = deep?.deepening_lift_summary as Record<string, unknown> | undefined;
   res.json({
     status: "ok",
     port: PORT,
+    enhancements: enhancements.length,
+    best_edge_eval_days: typeof proof?.eval_days === "number" ? proof.eval_days : 0,
+    live_paper_ticks: typeof paper?.tick_count === "number" ? paper.tick_count : 0,
+    proprietary_edge_trials: typeof prop?.total_trials_M === "number" ? prop.total_trials_M : 0,
+    proprietary_crown_jewel: typeof crown?.id === "string" ? crown.id : null,
+    audit_methods_total: typeof auditSummary?.methods_total === "number" ? auditSummary.methods_total : 0,
+    audit_open_gaps: typeof auditSummary?.gaps_identified === "number" ? auditSummary.gaps_identified : 0,
+    extension_cumulative_trials_M:
+      typeof ext?.cumulative_trials_M === "number" ? ext.cumulative_trials_M : 0,
+    extension_proven_count: extBoard.filter((r) => r.verdict === "PROVEN_OOS").length,
+    untested_26_completed: typeof u26?.methods_tested_count === "number" ? u26.methods_tested_count : 0,
+    untested_26_cumulative_trials_M:
+      typeof u26?.cumulative_trials_M === "number" ? u26.cumulative_trials_M : 0,
+    untested_26_verdicts: u26?.verdict_counts ?? null,
+    deepened_cumulative_trials_M:
+      typeof deep?.cumulative_trials_M === "number" ? deep.cumulative_trials_M : 0,
+    deepened_crown_jewel:
+      typeof deepLift?.crown_jewel_id === "string" ? deepLift.crown_jewel_id : null,
+    deepened_master_portfolio:
+      typeof deepLift?.master_portfolio_id === "string" ? deepLift.master_portfolio_id : null,
+    deepened_proven_count: deepBoard.filter((r) => r.verdict === "PROVEN_OOS").length,
+    deepened_m031_safe_cap_J:
+      typeof deep?.m031_safe_leverage_cap_J === "number" ? deep.m031_safe_leverage_cap_J : null,
+    parallel_arena_lanes:
+      typeof arenaSummary?.lanes_total === "number" ? arenaSummary.lanes_total : 0,
+    parallel_arena_ticks:
+      typeof arena?.tick_count === "number" ? arena.tick_count : 0,
+    parallel_arena_leader:
+      typeof arenaSummary?.current_leader_id === "string" ? arenaSummary.current_leader_id : null,
+    parallel_arena_scheduler_interval_min: ARENA_INTERVAL_MIN,
+    parallel_arena_last_error: lastSchedulerError,
+    real_orders_enabled: false,
     datasets: Object.fromEntries(
       Object.entries(datasets).map(([k, v]) => [k, v.length]),
     ),
+  });
+});
+
+app.get("/api/enhancements", (_req, res) => {
+  const items = getEnhancementsCatalog(REPO_ROOT);
+  res.json({ total: items.length, items });
+});
+
+app.get("/api/best-edge", (_req, res) => {
+  const proof = getBestEdgeProof(REPO_ROOT);
+  if (!proof) {
+    res.status(404).json({ error: "best_edge_proof_not_found" });
+    return;
+  }
+  res.json(proof);
+});
+
+app.get("/api/proprietary-edge", (_req, res) => {
+  const report = getProprietaryEdgeReport(REPO_ROOT);
+  if (!report) {
+    res.status(404).json({ error: "proprietary_edge_report_not_found" });
+    return;
+  }
+  res.json(report);
+});
+
+app.get("/api/repo-audit", (_req, res) => {
+  const audit = getRepoCompletenessAudit(REPO_ROOT);
+  if (!audit) {
+    res.status(404).json({ error: "repo_completeness_audit_not_found" });
+    return;
+  }
+  res.json(audit);
+});
+
+app.get("/api/research-extensions", (_req, res) => {
+  const ext = getFiveFamilyExtensions(REPO_ROOT);
+  if (!ext) {
+    res.status(404).json({ error: "five_family_extension_report_not_found" });
+    return;
+  }
+  res.json(ext);
+});
+
+app.get("/api/untested-26", (_req, res) => {
+  const report = getUntested26Report(REPO_ROOT);
+  if (!report) {
+    res.status(404).json({ error: "untested_26_empirical_report_not_found" });
+    return;
+  }
+  res.json(report);
+});
+
+app.get("/api/deepened-edges", (_req, res) => {
+  const report = getDeepenedEdgesReport(REPO_ROOT);
+  if (!report) {
+    res.status(404).json({ error: "deepened_edges_report_not_found" });
+    return;
+  }
+  res.json(report);
+});
+
+app.get("/api/paper-live", (_req, res) => {
+  const state = getLivePaperState(REPO_ROOT);
+  if (!state) {
+    res.status(404).json({ error: "live_paper_state_not_found" });
+    return;
+  }
+  res.json(state);
+});
+
+app.post("/api/paper-live/tick", (_req, res) => {
+  execFile(
+    "python3",
+    [path.join(REPO_ROOT, "scripts", "live_paper_trader.py"), "--tick"],
+    { cwd: REPO_ROOT, timeout: 60000 },
+    (err, _stdout, stderr) => {
+      if (err) {
+        res.status(500).json({ error: "paper_tick_failed", detail: stderr || err.message });
+        return;
+      }
+      const state = getLivePaperState(REPO_ROOT);
+      res.json(state ?? { status: "ok" });
+    },
+  );
+});
+
+app.get("/api/paper-arena", (_req, res) => {
+  const state = getParallelArenaState(REPO_ROOT);
+  if (!state) {
+    res.status(404).json({ error: "parallel_arena_state_not_found" });
+    return;
+  }
+  res.json({
+    ...state,
+    scheduler_interval_min: ARENA_INTERVAL_MIN,
+    tick_in_flight: arenaTickInFlight,
+  });
+});
+
+app.post("/api/paper-arena/tick", (_req, res) => {
+  executeArenaTick((err, state) => {
+    if (err) {
+      res.status(500).json({ error: "parallel_arena_tick_failed", detail: err.message });
+      return;
+    }
+    res.json({
+      ...(state ?? { status: "ok" }),
+      scheduler_interval_min: ARENA_INTERVAL_MIN,
+      tick_in_flight: arenaTickInFlight,
+    });
   });
 });
 
@@ -102,6 +304,7 @@ function buildDashboardPage(): string {
       line-height: 1.45;
     }
     .qx { max-width: 1360px; margin: 0 auto; }
+    ${getPaperArenaStyles()}
   </style>
   <script src="/vendor/d3.v7.9.0.min.js"></script>
   <script>
@@ -176,6 +379,7 @@ function buildDashboardPage(): string {
 </head>
 <body>
 ${fragment}
+${getPaperArenaClientScript(true)}
 </body>
 </html>`;
 }
@@ -184,6 +388,14 @@ app.get("/", (_req, res) => {
   res.type("html").send(buildDashboardPage());
 });
 
+app.get("/arena", (_req, res) => {
+  res.type("html").send(buildDashboardPage());
+});
+
 app.listen(PORT, HOST, () => {
   console.log(`Quant Lab Control Room running on http://${HOST}:${PORT}`);
+  // Continuous non-overlapping background paper arena scheduler (PAPER ONLY — real_orders_enabled = false)
+  setInterval(() => {
+    executeArenaTick();
+  }, ARENA_INTERVAL_MIN * 60 * 1000).unref();
 });

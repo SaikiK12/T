@@ -418,3 +418,158 @@ export function getDashboardDatasets(repoRoot: string, forceReload = false): Das
 
   return cachedDatasets;
 }
+
+export interface EnhancementItem {
+  id: string;
+  axis: string;
+  priority: string;
+  target: string;
+  enhancement: string;
+  kill_test: string;
+}
+
+export function getEnhancementsCatalog(repoRoot: string): EnhancementItem[] {
+  const text = safeReadText(
+    path.join(repoRoot, "docs", "reviews", "enhancements_100_all_axes_20261207.md"),
+  );
+  if (!text) return [];
+  const items: EnhancementItem[] = [];
+  let currentAxis = "";
+  for (const line of text.split(/\r?\n/)) {
+    const axisMatch = line.match(/^## (Axis \d+: .+)$/);
+    if (axisMatch) {
+      currentAxis = axisMatch[1].trim();
+      continue;
+    }
+    const rowMatch = line.match(/^\|\s*\*\*(E\d{3})\*\*\s*\|\s*(P[012])\s*\|\s*([^|]+)\|\s*([^|]+)\|\s*([^|]+)\|/);
+    if (rowMatch) {
+      items.push({
+        id: rowMatch[1],
+        axis: currentAxis,
+        priority: rowMatch[2],
+        target: rowMatch[3].trim(),
+        enhancement: rowMatch[4].trim(),
+        kill_test: rowMatch[5].trim(),
+      });
+    }
+  }
+  return items;
+}
+
+export function getBestEdgeProof(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "best_edge_proof.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getLivePaperState(repoRoot: string): Record<string, unknown> | null {
+  const stateText = safeReadText(path.join(repoRoot, "paper_ledger", "live_paper_state.json"));
+  if (!stateText) return null;
+  try {
+    const state = JSON.parse(stateText) as Record<string, unknown>;
+    const journalText = safeReadText(path.join(repoRoot, "paper_ledger", "live_paper_journal.jsonl")) ?? "";
+    const lines = journalText
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const recentJournal = lines.slice(-10).map((l) => {
+      try {
+        return JSON.parse(l);
+      } catch {
+        return null;
+      }
+    }).filter(Boolean);
+    return {
+      ...state,
+      journal_entries: lines.length,
+      recent_journal: recentJournal,
+    };
+  } catch {
+    return null;
+  }
+}
+
+export function getProprietaryEdgeReport(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "proprietary_edge_report.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getRepoCompletenessAudit(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "repo_completeness_audit.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getFiveFamilyExtensions(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "five_family_extension_report.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getUntested26Report(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "untested_26_empirical_report.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getDeepenedEdgesReport(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "deepened_edges_report.json"));
+  if (!text) return null;
+  try {
+    return JSON.parse(text) as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+export function getParallelArenaState(repoRoot: string): Record<string, unknown> | null {
+  const text = safeReadText(path.join(repoRoot, "paper_ledger", "parallel_arena_state.json"));
+  if (!text) return null;
+  try {
+    const state = JSON.parse(text) as Record<string, unknown>;
+    const journalText = safeReadText(path.join(repoRoot, "paper_ledger", "parallel_arena_journal.jsonl")) ?? "";
+    const lines = journalText
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const recentJournal = lines
+      .slice(-10)
+      .map((l) => {
+        try {
+          return JSON.parse(l);
+        } catch {
+          return null;
+        }
+      })
+      .filter(Boolean);
+    return {
+      ...state,
+      journal_entries: lines.length,
+      recent_journal: recentJournal,
+    };
+  } catch {
+    return null;
+  }
+}
+
