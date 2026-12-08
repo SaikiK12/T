@@ -17,8 +17,9 @@ them, make the work of both agents add up.
    workflow refuse a removed line.
 4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
    `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
-   experiment folder with a frozen PREREG. Gemini's files: its own scripts, `server.ts`, `lib/*.ts`, `dashboard/`,
-   `paper_ledger/` and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
+   experiment folder with a frozen PREREG, and `docs/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
+   `lib/*.ts`, `dashboard/`, `paper_ledger/`, `docs/gemini/`, `README.md`, `docs/methods/README.md`, draft
+   (unfrozen) `experiments/<lane>/` folders and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
    other agent's file goes through a pull request or a message in issue #7.
 5. **Frozen means frozen.** A file whose content a frozen `experiments/*/PREREG.md` hashes is never edited: 660 files,
    among them `docs/GATES.md` (65 PREREGs), the engine sources, `lab/xfund.py` (30), `lab/carrylane.py` (22) and
@@ -41,6 +42,10 @@ them, make the work of both agents add up.
    - a row in `registry/rounds.csv` through `lab.registry.append`;
    - a `PREREG.md` frozen with `lab.prereg.freeze()` before the first statistic;
    - one run, then a FINDINGS with costs at 1x/2x/3x and a by-year table.
+
+   Since `registry/*` has one writer (rule 4), the Gemini agent drafts the lane on its branch: an
+   `experiments/<lane>/PREREG.md` under a draft id `G-NNN`, not frozen and not run. Claude assigns the R id, appends
+   the row, freezes the PREREG at merge, and only then does either agent run it.
 
    "Proved", "proven" and "verified" are used only for a frozen rule that passed out of sample; everything else is a
    "candidate" (in sample). Trial counts come from the registry, not from typed constants. Missing data is NaN and
