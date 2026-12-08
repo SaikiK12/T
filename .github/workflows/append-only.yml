@@ -6,18 +6,18 @@ on:
     paths:
       - docs/LESSONS.md
       - docs/OWNER_LEDGER.md
-      - docs/GATES.md
       - registry/rounds.csv
       - registry/forecasts.csv
       - docs/reviews/room_20261125/label_caveats.md
+      - docs/GATES_ADDENDA.md
   pull_request:
     paths:
       - docs/LESSONS.md
       - docs/OWNER_LEDGER.md
-      - docs/GATES.md
       - registry/rounds.csv
       - registry/forecasts.csv
       - docs/reviews/room_20261125/label_caveats.md
+      - docs/GATES_ADDENDA.md
   workflow_dispatch:
 permissions:
   contents: read

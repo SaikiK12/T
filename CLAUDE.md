@@ -198,6 +198,8 @@ not to add process.
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
    - Run `python scripts/lab_board.py` and act on any STOP line first; its queue is the lab, not only my subject (L068).
+   - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
+     frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).

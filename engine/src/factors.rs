@@ -231,9 +231,8 @@ pub struct Report {
     pub spec: Spec,
 }
 
-/// Block bootstrap of the max |t_NW| over series that share one date axis (NaN = no value that date).
-/// Each series j uses `lags[j]` Bartlett lags so the bootstrap null matches the observed Newey-West `rank_ic_t`.
-pub fn max_abs_t_null(x: &[Vec<f64>], lags: &[usize], block: usize, reps: usize, seed: u64) -> Vec<f64> {
+/// Block bootstrap of the max |t| over series that share one date axis (NaN = no value that date).
+pub fn max_abs_t_null(x: &[Vec<f64>], block: usize, reps: usize, seed: u64) -> Vec<f64> {
     let n = x.first().map(|v| v.len()).unwrap_or(0);
     if n == 0 {
         return vec![];
@@ -248,19 +247,21 @@ pub fn max_abs_t_null(x: &[Vec<f64>], lags: &[usize], block: usize, reps: usize,
         }
         idx.truncate(n);
         let mut best = 0.0f64;
-        let mut vals = Vec::with_capacity(n);
         for (j, v) in x.iter().enumerate() {
-            vals.clear();
+            let (mut k, mut s1, mut s2) = (0usize, 0.0, 0.0);
             for &i in &idx {
                 if v[i].is_finite() {
-                    vals.push(v[i] - mu[j]);
+                    let z = v[i] - mu[j];
+                    k += 1;
+                    s1 += z;
+                    s2 += z * z;
                 }
             }
-            if vals.len() > 2 {
-                let lag = lags.get(j).copied().unwrap_or(1);
-                let t = newey_west_t(&vals, lag);
-                if t.is_finite() {
-                    best = best.max(t.abs());
+            if k > 2 {
+                let m = s1 / k as f64;
+                let var = (s2 - k as f64 * m * m) / (k - 1) as f64;
+                if var > 0.0 {
+                    best = best.max((m / (var / k as f64).sqrt()).abs());
                 }
             }
         }
@@ -325,8 +326,7 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
     let block = spec.horizons.iter().map(|&h| ((h + spec.step_h - 1) / spec.step_h) as usize).max().unwrap_or(1).max(spec.min_block);
     let series: Vec<Vec<f64>> = (0..nf).flat_map(|k| (0..nh).map(move |hi| (k, hi)))
         .map(|(k, hi)| cs[k][hi].iter().map(|c| c.as_ref().map(|x| x.rank_ic).unwrap_or(f64::NAN)).collect()).collect();
-    let series_lags: Vec<usize> = (0..nf).flat_map(|_| spec.horizons.iter().map(|&h| ((h + spec.step_h - 1) / spec.step_h).max(1) as usize)).collect();
-    let null = max_abs_t_null(&series, &series_lags, block, spec.reps, spec.seed);
+    let null = max_abs_t_null(&series, block, spec.reps, spec.seed);
     let mut sorted = null.clone();
     sorted.sort_by(|a, b| a.total_cmp(b));
     let p95 = percentile(&sorted, 95.0);
@@ -357,7 +357,7 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
                     (Some(x), None) => net.push(x.ls - 2.0 * spec.cost * 2.0),
                     _ => {}
                 }
-                prev = x.as_ref();
+                prev = x.as_ref().or(prev);
             }
             let sd = stats::sd1(&ric);
             let t_ric = newey_west_t(&ric, lags);
@@ -439,10 +439,10 @@ mod tests {
     fn null_bootstrap() {
         let noise: Vec<f64> = (0..400).map(|i| ((i * 7919) % 97) as f64 / 97.0 - 0.5).collect();
         let strong: Vec<f64> = noise.iter().map(|v| v * 0.1 + 0.05).collect();
-        let null = max_abs_t_null(&[noise.clone(), strong.clone()], &[1, 1], 5, 300, 3);
+        let null = max_abs_t_null(&[noise.clone(), strong.clone()], 5, 300, 3);
         let mut s = null.clone();
         s.sort_by(|a, b| a.total_cmp(b));
-        assert!(newey_west_t(&strong, 1) > percentile(&s, 95.0));
-        assert!(newey_west_t(&noise, 1).abs() < percentile(&s, 95.0));
+        assert!(stats::tstat(&strong) > percentile(&s, 95.0));
+        assert!(stats::tstat(&noise).abs() < percentile(&s, 95.0));
     }
 }

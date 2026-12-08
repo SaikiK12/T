@@ -45,7 +45,7 @@ pub fn median(x: &[f64]) -> f64 {
         return f64::NAN;
     }
     let mut v = x.to_vec();
-    v.sort_by(|a, b| a.total_cmp(b));
+    v.sort_by(|a, b| a.partial_cmp(b).unwrap());
     let n = v.len();
     if n % 2 == 1 { v[n / 2] } else { 0.5 * (v[n / 2 - 1] + v[n / 2]) }
 }

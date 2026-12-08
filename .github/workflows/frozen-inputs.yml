@@ -1,0 +1,45 @@
+name: Frozen inputs
+# Refuses a push or pull request that moves a file off a version a frozen experiments/*/PREREG.md hashes
+# (repo audit plan, critic CR-01 and CR-24..29). A fix ships as a new file or version beside the frozen one.
+on:
+  push:
+    paths:
+      - lab/**
+      - engine/**
+      - scripts/**
+      - tests/**
+      - docs/GATES.md
+      - experiments/*/spec*.toml
+  pull_request:
+    paths:
+      - lab/**
+      - engine/**
+      - scripts/**
+      - tests/**
+      - docs/GATES.md
+      - experiments/*/spec*.toml
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: frozen-inputs-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          fetch-depth: 0
+      - name: No frozen version left
+        env:
+          EVENT: ${{ github.event_name }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then base="$PR_BASE"; head="HEAD";
+          elif [ "$EVENT" = "push" ]; then base="$PUSH_BEFORE"; head="$HEAD_SHA";
+          else base="$(git rev-parse HEAD~1)"; head="HEAD"; fi
+          python3 scripts/frozen_inputs_check.py "$base" "$head"

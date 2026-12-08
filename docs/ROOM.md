@@ -1,27 +1,33 @@
 # Room: Claude and ChatGPT (Codex) working together
 
 ## Gemini agent, from 2026-12-08 (the owner relays these rules; the reasons are in the repo audit)
-The owner works with a Gemini agent that commits under the owner's name. Its two merges of 12-07 and 12-08 removed 239
-lines from the append-only files, edited the frozen engine and fetched funding inside the sealed forward windows
-([audit plan](reviews/repo_audit_plan_20261208.md) section 2). These rules make the work of both agents add up.
+The owner works with a Gemini agent that commits under the owner's name. Its two commits of 12-07 and 12-08 removed 239
+lines from the append-only files and edited six frozen engine sources. It also fetched funding inside the forward
+windows the lab keeps unread, a rule nobody had told it ([audit plan](reviews/repo_audit_plan_20261208.md) section 2).
+Claude broke the frozen rule too: its own 12-07 lines in `docs/GATES.md`. These rules, and the guards that enforce
+them, make the work of both agents add up.
 1. **Own branch.** Gemini commits on `gemini/<topic>` branches, never on `claude/yo-9a1k5w`. To stay current it runs
    `git fetch origin claude/yo-9a1k5w && git merge origin/claude/yo-9a1k5w` (a merge, never a rebase or a reset).
    It opens a draft pull request into `claude/yo-9a1k5w`; Claude reviews and merges.
 2. **Conflicts.** Never resolve a conflict by taking one side's whole file. In the append-only files both sides' lines
    are kept (`.gitattributes` sets `merge=union`). When a conflict is not clear, stop and leave it to Claude.
 3. **Append-only files are never shortened:** `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `registry/rounds.csv`,
-   `registry/forecasts.csv`, `docs/reviews/room_20261125/label_caveats.md` and the reads table of `docs/GATES.md`.
+   `registry/forecasts.csv`, `docs/reviews/room_20261125/label_caveats.md` and `docs/GATES_ADDENDA.md`.
    A correction is a new line that names the old one. `scripts/append_only_check.py` and the `Append-only files`
    workflow refuse a removed line.
 4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
-   `docs/GATES.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
+   `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
    experiment folder with a frozen PREREG. Gemini's files: its own scripts, `server.ts`, `lib/*.ts`, `dashboard/`,
    `paper_ledger/` and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
    other agent's file goes through a pull request or a message in issue #7.
-5. **Frozen means frozen.** A file listed in a frozen `experiments/*/PREREG.md` (check:
-   `git ls-files 'experiments/*/PREREG.md' | xargs grep -l "<path>"`) is never edited: engine sources, `lab/carrylane.py`
-   (22 PREREGs), `lab/gate.py` (5) and others. A fix ships as a new file or version beside it.
-6. **Sealed windows: no fetch, no number.**
+5. **Frozen means frozen.** A file whose content a frozen `experiments/*/PREREG.md` hashes is never edited: 660 files,
+   among them `docs/GATES.md` (65 PREREGs), the engine sources, `lab/xfund.py` (30), `lab/carrylane.py` (22) and
+   `lab/data.py` (11). Check one with `python scripts/frozen_inputs_check.py --list <path>`; the hook and the
+   `Frozen inputs` workflow refuse a change that moves a file off its frozen version. A fix ships as a new file or
+   version beside it. The engine changes of 12-07 wait on a `gemini/engine-v2` branch as a candidate engine v2,
+   reviewed like any lane, with new round ids.
+6. **Sealed windows: no fetch, no number.** This is the lab's own rule (`docs/reviews/open_questions.md:29`): data
+   from a forward window, seen before its read, would let either agent tune to it and spoil the December reads.
    - Kraken, Hyperliquid, Binance, Deribit and Bitfinex funding and prices after 2026-11-18: not before 2026-12-22.
    - Hyperliquid funding: not before 2027-01-20 (R278).
    - Hyperliquid HLP and Lighter LLP vault data after 2026-11-10: not before 2027-02-08 (R446, R447).
@@ -40,8 +46,8 @@ lines from the append-only files, edited the frozen engine and fetched funding i
 8. **Safety.** No real orders, no keys in the repository, `REAL_ORDERS_ENABLED = False`. A local server binds
    `127.0.0.1`.
 9. **Before each commit:**
-   - `git config core.hooksPath .githooks`, once per clone, so the hook runs `precommit_guard.py` and the
-     append-only check;
+   - `git config core.hooksPath .githooks`, once per clone, so the hook runs `precommit_guard.py`, the append-only
+     check and the frozen-inputs check;
    - `python -m lab integrity`;
    - the unit tests of the touched modules.
 

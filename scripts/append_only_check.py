@@ -3,14 +3,13 @@
 Twice in two days (8d539fca8 on 2026-12-07, f61fafd80 on 2026-12-08) a merge by another agent kept its stale copy of
 docs/LESSONS.md, docs/OWNER_LEDGER.md and the GATES reads table: 239 lines removed, none added. Nothing refused it.
 
-Protected:
-- whole files: docs/LESSONS.md, docs/OWNER_LEDGER.md, registry/rounds.csv, registry/forecasts.csv and
-  docs/reviews/room_20261125/label_caveats.md: no line may be removed or changed;
-- docs/GATES.md: the rows of the reserved-sample reads table (a line that starts "| <batch> | R<id> "), which count
-  how often each reserved sample has been read.
+Protected (no line may be removed or changed): docs/LESSONS.md, docs/OWNER_LEDGER.md, registry/rounds.csv,
+registry/forecasts.csv, docs/reviews/room_20261125/label_caveats.md and docs/GATES_ADDENDA.md, which holds the
+reserved-sample reads table since docs/GATES.md is a frozen input (scripts/frozen_inputs_check.py guards that one).
+ROWS can protect only some lines of a file (a regex per path); it is empty today.
 
 A correction is a new line that names the old one, never an edit. A deliberate, owner-approved removal passes with
---allow PATH, and the commit message should say why.
+--allow PATH or APPEND_ONLY_ALLOW="path ...", and the commit message should say why.
 
 usage:
   python scripts/append_only_check.py                 # the working tree and the index against HEAD
@@ -19,6 +18,7 @@ usage:
 exit 0 when no protected line was removed, 1 with the removed lines listed.
 """
 import argparse
+import os
 import re
 import subprocess
 import sys
@@ -26,8 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WHOLE = ["docs/LESSONS.md", "docs/OWNER_LEDGER.md", "registry/rounds.csv", "registry/forecasts.csv",
-         "docs/reviews/room_20261125/label_caveats.md"]
-ROWS = {"docs/GATES.md": re.compile(r"^\| *(\d+|[A-Za-z]+ \d+) *\| *R\d+ ")}
+         "docs/reviews/room_20261125/label_caveats.md", "docs/GATES_ADDENDA.md"]
+ROWS = {}
 NULL_SHA = "0" * 40
 
 
@@ -82,7 +82,8 @@ def main(argv=None):
     ap.add_argument("head", nargs="?")
     ap.add_argument("--allow", action="append", default=[])
     a = ap.parse_args(argv)
-    bad = violations(removed_lines(diff_text(a.base, a.head)), set(a.allow))
+    allow = set(a.allow) | set(os.environ.get("APPEND_ONLY_ALLOW", "").split())
+    bad = violations(removed_lines(diff_text(a.base, a.head)), allow)
     if not bad:
         print("append-only check: no protected line removed")
         return 0

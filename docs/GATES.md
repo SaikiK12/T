@@ -66,11 +66,6 @@ waiting for forward days. Each is spent in scheduled batches, never by a single 
   Gate's, per venue. The build writes them to `data/kucoin_hist/reserved/` and `data/dydx_hist/reserved/`. Only a
   frozen batch PREREG that declares `RESERVED-VENUE-READ` reads them, and it names its overlap with the Gate and
   MEXC-only sets.
-- **Kraken, Lighter, Upbit and Bithumb** (same script and rule, `docs/DATA_SOURCES.md`; written here 2026-12-07): each
-  venue's contracts with no Binance perp, in `data/<venue>_hist/reserved/`. Kraken's holds 31 contracts, among them its
-  stock, commodity and FX perps (`data/kraken_hist/contracts.csv`, `route`). Read only by a frozen batch PREREG that
-  declares `RESERVED-VENUE-READ`, under the rules below. (Written by Claude under the existing per-venue rule; the
-  owner is told in the message of 2026-12-07.)
 
 **Rules**
 - **Batch reads only.** One frozen batch PREREG lists every candidate, with Bonferroni over the batch, 1x/2x/3x costs,
@@ -85,13 +80,6 @@ waiting for forward days. Each is spent in scheduled batches, never by a single 
 | Batch | Round | Frozen | Reads | Candidates | Read on |
 |---|---|---|---|---|---|
 | 1 | R286 `experiments/reserved_batch1` | 2026-10-21 | 2020 1/4, Gate 1/4, MEXC-only 1/4 (KuCoin and dYdX 0/4) | 10 | on or after 2026-11-03 |
-| 2 | R391 `experiments/reserved_batch2` | 2026-11-03 | KuCoin 1/4, dYdX 1/4, Lighter 1/4 long tail, paired with MEXC (the engine's freshness rule kept dYdX out of every trade: audit 2026-11-04 in its row) | 1 | 2026-11-03 22:22 UTC |
-| 3 | R392 `experiments/reserved_batch3` | 2026-11-10 | 2020 2/4, Gate 2/4 | 3 | 2026-11-10 03:15 UTC |
-| Kraken 1 | R547 `experiments/stockperp_gap_v1` | 2026-12-07 | Kraken 1/4 (twelve contracts: nine stocks decide; gold, copper, EUR reported) | 1 (C1; R275's book and a spike sensitivity reported, not candidates) | one run, after the freeze |
-
-Batches 2 (R391) and 3 (R392) are in `registry/rounds.csv`; this table was not updated for them (noted 2026-12-07).
-Their rows were added on 2026-12-08 from `registry/rounds.csv` (R391, R392) and `experiments/reserved_batch2/FINDINGS.md:8`
-(repo audit T1-4). Reads so far: 2020 2/4, Gate 2/4, MEXC-only 1/4, KuCoin 1/4, dYdX 1/4, Lighter 1/4, Kraken 1/4.
 
 ## Rules for gate 2
 - `go_real()` at the PREREG's day count, never earlier. It leaves NaNs unscored, blocks on infinite returns, and

@@ -1,4 +1,5 @@
 import unittest
+from unittest import mock
 
 from scripts import append_only_check as a
 
@@ -33,10 +34,16 @@ class AppendOnly(unittest.TestCase):
         self.assertEqual(len(r["docs/GATES.md"]), 3)
         self.assertNotIn("registry/rounds.csv", r)            # an appended row removes nothing
 
-    def test_whole_files_and_gates_rows_are_protected_prose_is_not(self):
+    def test_whole_files_are_protected(self):
         bad = a.violations(a.removed_lines(DIFF))
         self.assertEqual(sum(p == "docs/LESSONS.md" for p, _ in bad), 2)
-        gates = [ln for p, ln in bad if p == "docs/GATES.md"]
+        self.assertNotIn("docs/GATES.md", {p for p, _ in bad})   # frozen input: frozen_inputs_check guards it
+        self.assertIn("docs/GATES_ADDENDA.md", a.WHOLE)
+
+    def test_rows_protect_matching_lines_only(self):
+        rows = {"docs/GATES.md": __import__("re").compile(r"^\| *(\d+|[A-Za-z]+ \d+) *\| *R\d+ ")}
+        with mock.patch.object(a, "ROWS", rows):
+            gates = [ln for p, ln in a.violations(a.removed_lines(DIFF)) if p == "docs/GATES.md"]
         self.assertEqual(len(gates), 2)                        # the two reads rows, not the prose line
         self.assertTrue(all(ln.startswith("| ") for ln in gates))
 

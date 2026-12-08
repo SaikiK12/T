@@ -21,7 +21,7 @@ pub fn needed(start: &str, paths: &[&str]) -> Result<Vec<&'static str>> {
     }
     for p in paths {
         if p.split(['/', '\\']).any(|seg| seg == "reserved") {
-            let t = if p.split(['/', '\\']).any(|seg| seg == "gate_hist") { TOKEN_GATE } else { TOKEN_VENUE };
+            let t = if p.trim_start_matches("./").starts_with("gate_hist") { TOKEN_GATE } else { TOKEN_VENUE };
             if !need.contains(&t) {
                 need.push(t);
             }
@@ -127,7 +127,6 @@ mod tests {
         assert!(needed("2021-01-01", &["klines_1h", "gate_hist/open/candlesticks_1h"]).unwrap().is_empty());
         assert_eq!(needed("2020-06-01", &["klines_1h"]).unwrap(), vec![TOKEN_2020]);
         assert_eq!(needed("2021-01-01", &["gate_hist/reserved/candlesticks_1h"]).unwrap(), vec![TOKEN_GATE]);
-        assert_eq!(needed("2021-01-01", &["data/gate_hist/reserved/candlesticks_1h"]).unwrap(), vec![TOKEN_GATE]);
         assert_eq!(needed("2020-01-01", &["kucoin_hist/reserved/funding", "dydx_hist/reserved/x"]).unwrap(),
                    vec![TOKEN_2020, TOKEN_VENUE]);
         assert!(check("2021-03-01", &["klines_1h"], None).is_ok());

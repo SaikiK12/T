@@ -11,6 +11,28 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L096 · 2026-12-08 · I audited the other agent and found my own fingerprints
+- **What happened.**
+  - The room critic read the audit plan ([critic](reviews/room_20261208/critic_plan.md), 35 findings).
+  - Three faults I had put on the Gemini agent were mine:
+    - the 8 GATES lines its commit removed were my 12-07 additions, and they had moved `docs/GATES.md` off the
+      version 61 frozen PREREGs hash;
+    - my own merge (3e23b892f) brought its engine commit into the lab branch;
+    - the failing tests and 188 of 204 unindexed docs were mine.
+  - The sealed-window rule it "broke" is my register's (`docs/reviews/open_questions.md:29`), never given to it.
+  - Several of my planned fixes would have edited frozen files in place. L095 also said ten engine PREREGs; there
+    are twelve.
+- **What surprised me.** The story with a villain was the cleaner story, and I wrote it as fact. It is the same bias
+  self-review 4 measured in numbers: the errors I accept lean towards the story I prefer.
+- **What I do differently.**
+  - When another agent breaks a rule, I first run the same check on my own commits (`git log --author`), and I check
+    that the rule was ever written where it could read it.
+  - The class fix catches both agents: `scripts/frozen_inputs_check.py` refuses a change that moves a file off its
+    frozen version. It runs in the committed hook and in CI, beside the append-only check. `docs/GATES.md` and the
+    engine are back at their frozen versions; the amendments live in `docs/GATES_ADDENDA.md`.
+- **Instruction it changes:** the guards now exist, so CLAUDE.md's open step gains one line:
+  `git config core.hooksPath .githooks` in every new container (L095's promise).
+
 ## L095 · 2026-12-08 · The guards I trusted had never run; a repo audit found them in an afternoon
 - **What happened.**
   - The owner asked for every flaw and enhancement in the repo. A room of eleven Haiku auditors and my own checks

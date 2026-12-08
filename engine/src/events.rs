@@ -386,7 +386,7 @@ impl Family {
             if self.spec.winsor > 0.0 {
                 for j in 0..cols.len() {
                     let mut v: Vec<f64> = x.iter().map(|r| r[j]).filter(|v| v.is_finite()).collect();
-                    v.sort_by(|a, b| a.total_cmp(b));
+                    v.sort_by(|a, b| a.partial_cmp(b).unwrap());
                     let (lo, hi) = (percentile(&v, 100.0 * self.spec.winsor), percentile(&v, 100.0 * (1.0 - self.spec.winsor)));
                     for r in x.iter_mut() {
                         if r[j].is_finite() {
@@ -475,7 +475,7 @@ impl Family {
             stats::mean(&cand.iter().map(|c| c[rng.gen_range(0..c.len())]).collect::<Vec<_>>())
         }).collect();
         let mut sorted = null.clone();
-        sorted.sort_by(|a, b| a.total_cmp(b));
+        sorted.sort_by(|a, b| a.partial_cmp(b).unwrap());
         let p95 = percentile(&sorted, 95.0);
         NullResult {
             clusters: cand.len(), of: obs.len(), observed_pct: o * 100.0, null_mean_pct: stats::mean(&null) * 100.0,
@@ -494,7 +494,7 @@ impl Family {
         let net = |l: &PLeg| self.leg_net(l, s, 1);
         let mut nets: Vec<(f64, usize)> = self.legs.iter().enumerate().filter(|(_, l)| l.kind == s.kind)
             .map(|(k, l)| (net(l), k)).filter(|x| x.0.is_finite()).collect();
-        nets.sort_by(|a, b| b.0.total_cmp(&a.0));
+        nets.sort_by(|a, b| b.0.partial_cmp(&a.0).unwrap());
         let top: BTreeSet<usize> = nets.iter().take(3).map(|x| x.1).collect();
         let idx: HashMap<*const PLeg, usize> = self.legs.iter().enumerate().map(|(k, l)| (l as *const PLeg, k)).collect();
         let drop = self.obs_with(s, &net, &|l| !top.contains(&idx[&(l as *const PLeg)]));
@@ -610,7 +610,7 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
         fam.events_in, fam.legs.len(), fam.no_market, fam.suspect.len(), fam.clusters_by_kind(), strats.len()));
     let (tobs, tmax) = fam.reality_check(&strats);
     let mut sorted = tmax.clone();
-    sorted.sort_by(|a, b| a.total_cmp(b));
+    sorted.sort_by(|a, b| a.partial_cmp(b).unwrap());
     let reps = fam.spec.reps;
     let mut results: Vec<StratResult> = strats.par_iter().enumerate().map(|(j, s)| {
         let st: Vec<Stats> = (1..=fam.spec.costs.len()).map(|m| {
@@ -638,8 +638,7 @@ pub fn run(spec: Spec, log: &dyn Fn(String)) -> Result<Report> {
         }
         r.pass = r.gates.get("G4").is_some() && r.gates.values().all(|&g| g);
     });
-    let key = |r: &StratResult| { let t = r.stats[0].t; if t.is_finite() { t } else { f64::NEG_INFINITY } };
-    results.sort_by(|a, b| key(b).total_cmp(&key(a)));
+    results.sort_by(|a, b| b.stats[0].t.partial_cmp(&a.stats[0].t).unwrap_or(std::cmp::Ordering::Equal));
     let survivors: Vec<String> = results.iter().filter(|r| r.pass).map(|r| r.label.clone()).collect();
     let mut lv = BTreeMap::new();
     for l in &fam.legs {
