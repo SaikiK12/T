@@ -26,6 +26,18 @@ SIMULATIONS = (
 )
 
 
+# Tests a frozen PREREG hashes, written when their lane's journal was empty: they read the live journal and can never
+# pass again, and a frozen file is never edited. They leave every suite by name, and each run prints them
+# (docs/reviews/repo_audit_plan_20261208.md, 2.0). A test that reads a live lane is not written again: tests use a
+# temporary lane.
+FROZEN_LIVE_LANE = {
+    "tests.test_forward_xfund_dhl.DeribitClient.test_read_on_an_empty_journal":
+        "frozen by experiments/xfund_dhl_fwd/PREREG.md; reads R520's live journal (no longer empty)",
+    "tests.test_forward_xfund_bfx.Bfx.test_read_on_an_empty_journal":
+        "frozen by experiments/xfund_bfx_fwd/PREREG.md; reads R524's live journal (no longer empty)",
+}
+
+
 def flatten(suite):
     for test in suite:
         if isinstance(test, unittest.TestSuite):
@@ -35,8 +47,8 @@ def flatten(suite):
 
 
 def select(tests, mode):
-    return [test for test in tests if mode == "full" or
-            (test.id().startswith(SIMULATIONS)) == (mode == "simulation")]
+    return [test for test in tests if test.id() not in FROZEN_LIVE_LANE and (mode == "full" or
+            (test.id().startswith(SIMULATIONS)) == (mode == "simulation"))]
 
 
 def _class_fixture_id(test):
@@ -122,6 +134,8 @@ def main(argv=None):
         print("\n".join(test.id() for test in chosen))
         return 0
     print(f"{args.suite}: selected {len(chosen)}/{len(tests)} tests; full suite remains the commit gate", flush=True)
+    for ident, why in FROZEN_LIVE_LANE.items():
+        print(f"  left out by name: {ident} ({why})", flush=True)
     started = time.perf_counter()
     result = unittest.TextTestRunner(verbosity=1, resultclass=Result).run(unittest.TestSuite(chosen))
     counts = summarize_counts(chosen, result, args.suite, len(tests))
@@ -135,6 +149,7 @@ def main(argv=None):
               "wall_seconds": time.perf_counter() - started,
               "successful": result.wasSuccessful(), "skipped": [(t.id(), why) for t, why in result.skipped],
               "failures": [t.id() for t, _ in result.failures], "errors": [t.id() for t, _ in result.errors],
+              "left_out_by_name": FROZEN_LIVE_LANE,
               "timings": sorted(result.timings, key=lambda x: x["seconds"], reverse=True)}
     from lab import runtime
     from scripts.orchestrate_forward import code_version

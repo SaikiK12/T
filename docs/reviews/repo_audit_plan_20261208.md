@@ -130,6 +130,11 @@ skipped.** These are the first failures on record. No push ran the suite for two
   - the two journal-reading tests are excluded by name until 12-22;
   - the ERROR is traced and skipped when its file is absent;
   - the expiry test injects its disk figure.
+- **Done 2026-12-09.** All three fixes landed, with `push` and `paths-ignore` added to `checks.yml`. The local full gate
+  ran (`python -m lab check --suite full`). Its only red was 12 recorder tests whose disk guard
+  (`scripts/event_journal.py:46`, 2.0 GB) saw 1.6 GB free in this container. Once caches were cleared they pass, 28 of
+  28. A CI runner has far more free disk; whether those tests should inject the disk figure is left as a note,
+  not a fix.
 
 ### P0-4. Frozen files were edited, by both agents (V)
 - **What happened.**

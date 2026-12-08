@@ -2,6 +2,14 @@ name: Offline lab checks
 on:
   pull_request:
   workflow_dispatch:
+  # Every push to the working branch, except the bots' journal and result ticks (audit plan P0-3).
+  push:
+    branches: [claude/yo-9a1k5w]
+    paths-ignore:
+      - 'experiments/**/journal/**'
+      - 'experiments/*/results/**'
+      - 'docs/reviews/december_reads/**'
+      - 'data/**'
 permissions:
   contents: read
 concurrency:

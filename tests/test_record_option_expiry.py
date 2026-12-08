@@ -4,6 +4,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest import mock
 from pathlib import Path
 
 import pandas as pd
@@ -90,7 +91,9 @@ class DaemonTests(unittest.TestCase):
 
             stop_wait = stop.wait
             stop.wait = lambda timeout=None: stop_wait(0)
-            oe.run(stop, out=out, get=get, every=60, status=status, clock=clock)
+            free = mock.Mock(free=int(9e9))                      # the loop's disk guard, not this disk
+            with mock.patch.object(oe.shutil, "disk_usage", return_value=free):
+                oe.run(stop, out=out, get=get, every=60, status=status, clock=clock)
             self.assertEqual(calls, ["BTC", "BTC"])                       # two in-window turns, none at 05:00 or 11:00
             self.assertEqual(len(list(out.rglob("*.parquet"))), 1)       # the second one failed
             self.assertIn('"failed": 1', status.read_text())

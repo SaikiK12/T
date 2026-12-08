@@ -141,6 +141,15 @@ Read by task, not the whole list.
 - [`loop/PROMPT.md`](docs/loop/PROMPT.md) and [`loop/STATE.md`](docs/loop/STATE.md): the edge loop's instructions and
   memory. The loop has been paused since 2026-11-13.
 
+- **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
+  - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
+  - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
+  - [The owner's messages, verbatim (the ledger that survives my context compressions)](docs/OWNER_LEDGER.md)
+  - [Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08)](docs/MASTER_REPO_CATALOG_20261208.md)
+  - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
+  - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/GEMINI_BRIEF.md)
+  - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
+
 ### 2. Venues, costs and execution
 - [Fee map and cost method, 2026-11-16](research/intake/fee_map_20261116.md):
   - fees from official pages, and the taker cost of each zero-fee route;
@@ -269,6 +278,60 @@ Read by task, not the whole list.
   - [`CONTRACT_LIFECYCLE_INTEGRITY.md`](docs/CONTRACT_LIFECYCLE_INTEGRITY.md).
 - **Preserved reports:** [`reports/`](reports/README.md), with their supporting notes in
   [`research_notes/`](research_notes/README.md). These are snapshots from 2026-10-20 to 11-06.
+
+- **Reviews not yet sorted (added 2026-12-09, newest name first, titles from each page):**
+  - [What each edge yields per day (2026-12-03, at the owner's request; corrected after the critic)](docs/reviews/yields_20261203.md)
+  - [How to become a hundred times better: my own answer, written before reading the room's (2026-11-25)](docs/reviews/x100_20261125.md)
+  - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](docs/reviews/untested_26_empirical_proof_20261208.md)
+  - [Self-review 5, 2026-11-30 night: thirteen cycles, three NULLs, and a lab that does not read its own pages](docs/reviews/self_review_20261130.md)
+  - [Self-review 4, 2026-11-26: nine cycles, 102 accepted errors, and which way they leaned](docs/reviews/self_review_20261126.md)
+  - [Self-review 3, 2026-11-25: the first ten cycles under rule 11 ("reflect more than I produce")](docs/reviews/self_review_20261125.md)
+  - [Self-review 2, 2026-11-24: ten cycles of my own choices as data (L025-L033)](docs/reviews/self_review_20261124.md)
+  - [M047 discovery: a simplified perp-spot convergence trade on Binance, 2021-2023 only (2026-12-02)](docs/reviews/room_20261202/m047_discovery/README.md)
+  - [Repo audit and master plan, 2026-12-08](docs/reviews/repo_audit_plan_20261208.md)
+  - [Do we work like quants, or are we dumb? (2026-12-01)](docs/reviews/reflection_20261201_quants.md)
+  - [Reflection 2026-11-30: where the lab's passes live, and what that says about how I pick subjects](docs/reviews/reflection_20261130_where_passes_live.md)
+  - [Reflection 2026-11-26: how stake 1 loses its money, and what would warn early enough to exit (register Q20)](docs/reviews/reflection_20261126_tail.md)
+  - [Reflection 2026-11-26: the owner's "maps", and @vince.quant as a paper index](docs/reviews/reflection_20261126_maps.md)
+  - [Reflection 2026-11-26 (cycle 2): the US close as a forced clock for bitcoin](docs/reviews/reflection_20261126_closeclock.md)
+  - [Reflection, 2026-11-25 (cycle 8 of rule 11): is the design-gap family decaying, or does it follow the market?](docs/reviews/reflection_20261125_trend.md)
+  - [Reflection, 2026-11-25 (cycle 11): does the Kraken 1.5x rule survive the book's short legs?](docs/reviews/reflection_20261125_shortleg.md)
+  - [Reflection, 2026-11-25 (cycle 5 of rule 11): how fast can the closed-market family be decided?](docs/reviews/reflection_20261125_power.md)
+  - [Reflection 2026-11-25 (cycle 2 of the day): where is the weekend option rent still young? (register O7)](docs/reviews/reflection_20261125_o7.md)
+  - [Reflection 2026-11-25: what I can create with the Greeks (gamma, charm, vanna, vomma) and what decides it](docs/reviews/reflection_20261125_greeks.md)
+  - [Reflection, 2026-11-25 (cycle 7 of rule 11): why did the design gap's return fall through 2026?](docs/reviews/reflection_20261125_decay.md)
+  - [Reflection, 2026-11-25 (cycle 9 of rule 11): can the design-gap class grow? A census of funding designs](docs/reviews/reflection_20261125_census.md)
+  - [Reflection 2026-11-25 (cycle 3 of the day): how good are my own probabilities, and why do my first drafts lean clean?](docs/reviews/reflection_20261125_calibration.md)
+  - [Reflection, 2026-11-24 (cycle 2 of rule 11): what "Fundamentals of Perpetual Futures" changes in how I see our edge](docs/reviews/reflection_20261124_hmrw.md)
+  - [Reflection, 2026-11-24 (cycle 1 of rule 11): why the design gap exists, who takes it, and what that says](docs/reviews/reflection_20261124_gap.md)
+  - [Reflection, 2026-11-24 (cycle 3 of rule 11): our book is on the wrong side of a convergence trade](docs/reviews/reflection_20261124_convergence.md)
+  - [Reflection, 2026-11-24 (cycle 4 of rule 11): the closed-market class my map left out](docs/reviews/reflection_20261124_closed.md)
+  - [Re-cost of the carry pairs (plan step 4, Q3), 2026-11-30](docs/reviews/recost_20261130.md)
+  - [The chain: each next step tied to what it must read first (2026-12-03)](docs/reviews/reading_chain_20261203.md)
+  - [Q01 read, weekend of 2026-11-27](docs/reviews/q01_read_20261129.md)
+  - [Proprietary Quantitative Edge Discovery Monograph (2026-12-07)](docs/reviews/proprietary_edge_discovery_20261207.md)
+  - [Open questions that only an experiment can settle (the register; `CLAUDE.md` rule 13)](docs/reviews/open_questions.md)
+  - [O3b read: one-day ETH option premium against the next day's move, by weekday (2022-01..2026-10)](docs/reviews/o7_eth_daily_vrp.md)
+  - [O3b read: one-day BTC option premium against the next day's move, by weekday (2022-01..2026-10)](docs/reviews/o3b_daily_vrp.md)
+  - [N2: a real-fill calibration, the owner's choice (2026-12-01)](docs/reviews/n2_real_fill_protocol.md)
+  - [What the lab may have missed (2026-12-01)](docs/reviews/miss_audit_20261201.md)
+  - [Map of venue design mechanisms (living; revised in place)](docs/reviews/mechanism_map.md)
+  - [MA-S1: does stETH trade below the ETH it redeems for by more than the queue's time value? (2026-12-01, 0 trials)](docs/reviews/lst_queue_check_20261201.md)
+  - [GE1: the LST discount on Binance, counted and re-priced at taker fills (2026-12-08, pilot, 0 registered trials)](docs/reviews/lst_discount_count_20261208.md)
+  - [Verified Literature & Quant-Book Edge Dossier (2026-12-07)](docs/reviews/literature_edges_verified_20261207.md)
+  - [Kraken's funding rule, read from its own prints (2026-12-08, descriptive, 0 trials)](docs/reviews/kraken_funding_check_20261208.md)
+  - [Haircut of the live claims, 2026-11-30 (plan step 5; `scripts/registry_haircut.py`)](docs/reviews/haircut_20261130.md)
+  - [What the Gemini agent's work is for: its candidate rules, sorted (2026-12-08)](docs/reviews/gemini_candidates_triage_20261208.md)
+  - [Five-Family Quantitative Research Extensions & Unified Multi-Sleeve Proof (2026-12-08)](docs/reviews/five_family_research_extensions_20261208.md)
+  - [The feedback number κ: my own quantity for mixing GEX with the net premium (2026-12-02)](docs/reviews/feedback_number_20261202.md)
+  - [100 Enhancements Across All 10 Lab Axes (2026-12-07)](docs/reviews/enhancements_100_all_axes_20261207.md)
+  - [Deepened Edges Master Empirical Proof (2026-12-08)](docs/reviews/deepened_edges_master_proof_20261208.md)
+  - [December blocker check, 2026-11-30 (plan step 1b; read-only, no journal opened)](docs/reviews/december_blocker_check_20261130.md)
+  - [MA-D1 / M463: zero-trial audit of dividend credits on Hyperliquid HIP-3 (2026-12-01)](docs/reviews/d1_dividend_audit_20261201.md)
+  - [Best Edge Proved & Live Paper-Trading Deployment (2026-12-07)](docs/reviews/best_edge_proved_and_live_paper_20261207.md)
+  - [Approach page: an edge whose net per day stays above 1.5 bp live (2026-12-03, owner: "Okay bah go")](docs/reviews/approach_yield_20261203.md)
+  - [How I approach a subject: a global reflection, 2026-11-24](docs/reviews/approach_20261124.md)
+  - [My own questions, answered by me (owner, 2026-11-24: "Toutes tes questions, réponds-les toi-même")](docs/reviews/answers_20261124.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

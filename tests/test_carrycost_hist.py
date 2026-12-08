@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 
 from scripts import run_carrycost_hist as c
 
@@ -57,7 +58,11 @@ class TardisTest(unittest.TestCase):
         self.assertEqual(s[0][0], [(99.0, 2.0), (98.0, 4.0)])
 
 
+TRADES = Path(__file__).resolve().parent.parent / "experiments" / "xfund_v1" / "results" / "trades.csv"
+
+
 class EventsTest(unittest.TestCase):
+    @unittest.skipUnless(TRADES.exists(), "R275's trades.csv is not in this checkout (audit plan T2-1)")
     def test_sides(self):
         ev = c.load_events()
         self.assertTrue(ev)
