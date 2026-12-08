@@ -41,12 +41,18 @@ The lab's base rates say what that is usually worth: outside carry, in-sample pa
      (`five_family_extension_lab.py:131-145`, `:1316-1321`).
    - Data: public Binance hourly klines. History to 2026-11-18 for a gate-0 test, and paper from now on.
    - Against it: the 12-01 lens, "count the chances": stETH gave one touch in 3.3 years.
+   - **Update, same day:** a count and a taker-fill pilot leave it open but fee-limited: as an overlay it adds
+     +0.16 to +0.48 bp a day before fees, and the code's close fills book the bid as a buy price
+     (`docs/reviews/lst_discount_count_20261208.md`).
 2. **Pendle PT held to maturity** (family fixed yield).
    - The filter is `liq >= 2_500_000 and imp >= 8.0 and dtm >= 30` (`live_paper_trader.py:371`).
    - Held to maturity, the yield is fixed at purchase in the underlying's units. What a test measures is the marks,
      the exit liquidity and the tail (depeg, hack). The mean is not in question.
    - The lab was blocked here for want of PT price history: "112 of 668 Ethereum factory markets return 404"
      (`docs/reviews/room_20261203/scout_defi_rates.md:23`). A forward paper lane on the live API needs no history.
+   - **Update, same day:** the API does keep daily history for listed markets, expired ones included; what it
+     drops is the failed ones (M508). The daily recorder `claude-pendle-recorder.yml` starts the
+     survivorship-free forward record on 2026-12-09.
 3. **Gains gUSDC deposit.** It is a vault: the lab's vault family is 0 of 2 decided, and the code has no counterparty
    term (GC10). It enters as a forward lane only, beside R446/R447.
 4. **AHJ residual filter on carry** (lit 3). A refinement of the lab's confirmed family. It waits for the December

@@ -250,7 +250,8 @@ not to add process.
    - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
-     candles with the venue's raw trades before a rule uses them.
+     candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
+     during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
@@ -309,6 +310,8 @@ not to add process.
   bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the worst month, and whether the
   window is in sample, recent or forward. "Better" means a higher net per day at the same risk. A t-stat or a verdict
   word without that line is not an answer.
+  An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
+  (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
   - Does a file the lab holds already answer it, in under an hour of my own work?
   - What premise does it rest on, and has that premise been tested?

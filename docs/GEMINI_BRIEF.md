@@ -176,17 +176,28 @@ Each dossier holds:
 - the cheapest decisive observation.
 
 Topics:
-1. **GE1, LST discounts on Binance.** WBETH/ETH and BNSOL/SOL, then rETH, cbETH and weETH where a venue lists them:
-   - mint and redeem rules, fees and delays (Binance's own pages);
-   - why a discount opens (unstaking queues, bunker mode);
-   - how often in history (count events a year on klines up to 2026-11-18 only);
+1. **GE1, LST discounts on Binance.** Claude already did the count and a taker-fill pilot (2026-12-08,
+   `docs/reviews/lst_discount_count_20261208.md`, `scripts/pilot_lst_discount.py`): as an overlay the regular
+   discount adds +0.16 to +0.48 bp a day before fees at taker fills, the fee decides its sign, and the hourly closes
+   overstate it by the spread. Do not repeat it. What is left:
+   - Binance's own pages: the spot maker and taker fee on WBETH/ETH and BNSOL/SOL (any zero-fee promotion, with its
+     dates), and whether, since when and in what words Binance prices WBETH and BNSOL collateral on redemption;
+   - the same discount on venues Claude did not read (rETH, cbETH, weETH on DEX pools; Bybit's or OKX's LST pairs):
+     count only, on data to 2026-11-18, with the bid-ask bounce in mind (fill at the next opposite-side trade, never at
+     a close);
    - what the lab found on stETH (`docs/reviews/lst_queue_check_20261201.md`).
 2. **GE2, Pendle PT held to maturity:**
    - the Pendle V2 AMM and PT/YT mechanics, and how redemption at maturity works;
    - every historical incident: depegs of underlyings, exploits, paused markets;
    - which front-ends and contracts a French retail client can use;
-   - the lab is blocked on PT price history (`docs/reviews/room_20261203/scout_defi_rates.md:23`, "112 of 668
-     Ethereum factory markets return 404"). Find a working source: Pendle's API, a subgraph, on-chain events.
+   - Claude runs the forward record: `.github/workflows/claude-pendle-recorder.yml` writes a daily snapshot of every
+     active market (implied APY, liquidity, PT and asset USD marks, PT discount) and the full listing to the data
+     branch `claude/pendle-data`, from 2026-12-09. Do not build a second recorder; read that branch.
+   - The history gap is survivorship, not absence: Pendle's API keeps daily history for listed markets, expired ones
+     included (`/core/v2/{chain}/markets/{address}/historical-data?time_frame=day`), but drops failed ones
+     (`registry/methods.csv` M508: of 668 Ethereum factory markets, 160 are unlisted and 112 return 404). The task is
+     M508's unblock: rebuild the unlisted markets' implied rate, TVL and terminal value from on-chain events or archive
+     calls, so that a history test includes the failures (xUSD, deUSD, USD0++ and the others).
 3. **O8, short out-of-the-money puts.** Read the CBOE PUT index white paper and the best academic paper on why puts
    are expensive, in full. Then Deribit's fee, margin and settlement rules. Then why the lab's R409 (weekly delta-hedged
    straddles) died on costs (`registry/rounds.csv` R409, R410, R411).
@@ -202,12 +213,14 @@ Topics:
      MiCA and each venue's terms.
 
 ### E4. Data the lab lacks (public sources only, seals respected, a provenance record for each set)
-- Binance hourly klines for WBETHETH and BNSOLSOL (and any other LST pair Binance lists), from first listing to
-  2026-11-18, from data.binance.vision. Record the source, hashes, first and last bar, and holes.
-- Pendle PT price history for the markets your filter would have bought (E3.2's source).
+- Done by Claude: Binance hourly klines for WBETHETH and BNSOLSOL to 2026-11-18 (`docs/provenance/lst_1h.json`).
+  Other LST pairs Binance lists are still open, on the same terms.
+- Pendle: the unlisted and failed markets' history (E3.2, M508's unblock). The listed ones come from the API.
 - Write each dataset's provenance in your PR description. Claude adds it to `registry/data_manifest.csv`.
 
-### E5. Draft PREREGs (not frozen, not run): G-001 GE1, G-002 GE2, G-003 Gains gUSDC deposit, G-004 O8, G-005 the AHJ filter
+### E5. Draft PREREGs (not frozen, not run): G-002 GE2, G-003 Gains gUSDC deposit, G-004 O8, G-005 the AHJ filter
+(G-001 GE1 waits: the 2026-12-08 pilot finds it fee-limited. Draft it only if E3.1's fee page leaves the WBETH
+-15/-3 overlay above about 0.4 bp a day in that page's Table 2.)
 - Follow `templates/lane/PREREG.md` to the letter:
   - the forecast with the family's pass share from `python scripts/base_rates.py`;
   - the power at each look;

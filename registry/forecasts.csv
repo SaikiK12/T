@@ -131,3 +131,4 @@ F129,forecast,R547-eur-above,2026-12-07,R547 EUR gap above the decided stocks me
 F130,resolve,R547-c1-pass,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,"FAIL: 0.41 bp a day at 1x, NW t 0.72, leave-two-out -0.12"
 F131,resolve,R547-gap-band,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,mean gap -3.5 %/yr (sign changed in July)
 F132,resolve,R547-eur-above,2026-12-07,,,experiments/stockperp_gap_v1/FINDINGS.md,0,EUR gap -28.2 against the stocks -3.5
+F133,forecast,GE1-overlay-clears-breakeven,2026-12-08,"A registered GE1 test (maker or taker rung, Binance's measured fee, tail week reported apart) shows the WBETH/ETH or BNSOL/SOL discount overlay adding at least 0.39 bp/day net over the idle capital's return, so that cash plus the overlay clears the stake's 1.52 bp/day break-even",0.10,docs/reviews/lst_discount_count_20261208.md,,after the 12-08 pilot: taker adds 0.16-0.48 bp/day before fees; close-basis upper bound 1.14

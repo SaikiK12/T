@@ -11,6 +11,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L098 · 2026-12-08 · A thin pair's close is a trade at the bid, and I judged an episodic trade against cash
+- **What happened.**
+  - The Gemini agent's LST rule (WBETH/ETH, BNSOL/SOL) fills at hourly closes. Re-priced at the next opposite-side
+    trade from Binance's aggTrades, the gross fell by a median 8.4 bp per episode on WBETH and 10.5 bp on BNSOL, 48-60%
+    of the close-basis gross. During a discount, a thin pair's last trade is mostly a sale at the bid, so a rule that
+    buys at the close books the spread as profit (`docs/reviews/lst_discount_count_20261208.md`).
+  - I then wrote "does not beat cash even at zero fees" and "leaning closed". The trade is in place 1.7-5.9% of hours,
+    and I had compared its gross per day with cash as if the stake were in it every day. The critic caught it: as an
+    overlay on idle capital it adds +0.16 to +0.48 bp a day before fees, and the fee decides its sign. My draft also
+    mis-added the maker route (0.6-0.9 where the close basis gives 1.14). Both errors pointed to a cleaner "closed".
+  - In the same hour I wrote in the register that Pendle had "no PT price history" (M508). M508's own row says the API
+    keeps daily history for listed markets and drops the failed ones. I had taken the blocker from a scout's line
+    quoted in my triage page, not from the method row.
+- **What surprised me.** After L088 warned me about the candle's open, I trusted its close. The warning named a field,
+  and I checked that field rather than the class. And the yield-first habit, written to stop me hiding behind a t-stat,
+  became a way to close a lead too early: its baseline assumes a book that is always invested.
+- **What I do differently.**
+  - On a pair whose median wait for a trade is minutes, a signal and its fill never share a price: the fill is the next
+    opposite-side trade, from the raw trades.
+  - An episodic trade's yield is its gross per day over the idle capital, with the idle capital's own return named
+    (cash, or the hedge it needs), never the trade against cash as if fully allocated.
+  - A blocker enters a page only after I read the method row that states it, the day I write it (rule 16).
+- **CLAUDE.md:** step 4's data-field bullet gains the close (the second time for the class, after L088); the yield
+  habit gains the overlay baseline.
+
 ## L097 · 2026-12-08 · I read a reel's caption and called the video unreadable; the owner: "t'es obligé de le faire"
 - **What happened.**
   - The owner sent a reel. I sent a page fetcher, which read the logged-out HTML: a one-line caption. I answered
