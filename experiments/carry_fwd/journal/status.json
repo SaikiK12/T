@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-08T15:00:00+00:00",
+ "last_scored_hour": "2026-12-08T16:00:00+00:00",
  "days_ticketed": 68,
  "BIN": {
   "coverage": {
@@ -7,16 +7,16 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": 0.06636600253860933,
+  "market_mean_apr_now": 0.07294279148833216,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 3.7726898594488985,
+    "apr": 3.7646172748433555,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.7035289756095153,
+    "apr": 0.6899619253454148,
     "spot": false
    },
    {
@@ -26,12 +26,12 @@
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.2264447870402364,
+    "apr": 0.259165820243652,
     "spot": false
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.13540039775155796,
+    "apr": 0.12623646395392524,
     "spot": false
    }
   ],
@@ -74,7 +74,7 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.13675333094094339
+    "apr": 0.12726333082658434
    },
    {
     "symbol": "BLESSUSDT",
@@ -82,7 +82,7 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 3.7670433504627
+    "apr": 3.761690018858038
    },
    {
     "symbol": "JCTUSDT",
@@ -90,19 +90,19 @@
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6978799981273672
+    "apr": 0.6854699992375876
    }
   ],
-  "market_mean_apr_now": 0.20252865104899748,
+  "market_mean_apr_now": 0.20873365115913578,
   "top_apr_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 3.7670433504627,
+    "apr": 3.761690018858038,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6978799981273672,
+    "apr": 0.6854699992375876,
     "spot": true
    },
    {
@@ -112,7 +112,7 @@
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.13675333094094339,
+    "apr": 0.12726333082658434,
     "spot": true
    },
    {
