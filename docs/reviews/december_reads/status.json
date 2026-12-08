@@ -1,0 +1,31 @@
+{
+ "utc": "2026-12-08T23:27:02Z",
+ "today": "2026-12-08",
+ "reads": {
+  "R523": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R527": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R510": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R512": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R514": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R521": {
+   "state": "before start",
+   "scored_days": null
+  }
+ },
+ "written": []
+}
