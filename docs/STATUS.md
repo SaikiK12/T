@@ -1,6 +1,6 @@
 # Status: what is true now
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-08, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-08 (evening), "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -25,6 +25,17 @@
   lecture du 13-12 : deux agents sur une branche (239 lignes effacées des fichiers en ajout seul), des fenêtres
   scellées téléchargées par les scripts de Gemini, une CI qui ne tourne jamais sur la branche de travail, le
   moteur gelé modifié, et des lectures de décembre sans exécution planifiée.
+- **08-12-2026 (soir), les deux pistes tirées du travail de Gemini et la sauvegarde des lectures :**
+  - Décote des LST sur Binance (GE1, pilote non enregistré, historique jusqu'au 18-11) : en complément d'un capital
+    au repos, +0,16 à +0,48 pb par jour avant frais (0,03-0,10 € par jour sur 2 000 €), entre −0,78 et +0,11 pb aux
+    frais normaux de Binance. **Ouvert, limité par les frais** ; aucun papier avant le vrai barème et un rejeu en
+    ordres passifs. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
+    ([page](reviews/lst_discount_count_20261208.md)). Le seul gros gain, le 10-10-2025 (−80 % dans l'heure), relève de M073.
+  - PT Pendle tenus à l'échéance (GE2) : un relevé quotidien de tous les marchés tourne depuis le 08-12 (branche
+    `claude/pendle-data`). L'historique de l'API efface les marchés en faillite, donc seul ce relevé est sans biais.
+    La règle papier sera gelée après le dossier de Gemini.
+  - Lectures de décembre : une sauvegarde sur GitHub les lance à leur date si cette session tombe. R514 n'a que
+    8 jours sur 30 : sa lecture glisse en janvier.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
