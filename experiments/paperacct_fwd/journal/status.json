@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:23Z",
+ "updated": "2026-12-08T02:31Z",
  "prereg_sha256": "55309b37fca3085fb905b8e78371d7158a2240be42522c1251bdde573a3813ad",
  "open": "2026-11-07",
  "capital": 10000.0,
@@ -23,16 +23,16 @@
  "provisional": {
   "days": 31,
   "last": "2026-12-07",
-  "balance": 9654.48,
-  "return_pct": -3.455,
-  "balance_2x": 9626.5,
-  "balance_3x": 9598.72,
+  "balance": 9703.69,
+  "return_pct": -2.963,
+  "balance_2x": 9674.61,
+  "balance_3x": 9645.74,
   "max_dd_pct": -4.778,
   "best_day": 152.88,
   "worst_day": -234.81,
   "pots": {
    "carry": 3353.83,
-   "flow": 2967.32,
+   "flow": 3016.53,
    "events": 3333.33
   },
   "hit_days_pct": 51.6
