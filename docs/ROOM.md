@@ -1,5 +1,53 @@
 # Room: Claude and ChatGPT (Codex) working together
 
+## Gemini agent, from 2026-12-08 (the owner relays these rules; the reasons are in the repo audit)
+The owner works with a Gemini agent that commits under the owner's name. Its two merges of 12-07 and 12-08 removed 239
+lines from the append-only files, edited the frozen engine and fetched funding inside the sealed forward windows
+([audit plan](reviews/repo_audit_plan_20261208.md) section 2). These rules make the work of both agents add up.
+1. **Own branch.** Gemini commits on `gemini/<topic>` branches, never on `claude/yo-9a1k5w`. To stay current it runs
+   `git fetch origin claude/yo-9a1k5w && git merge origin/claude/yo-9a1k5w` (a merge, never a rebase or a reset).
+   It opens a draft pull request into `claude/yo-9a1k5w`; Claude reviews and merges.
+2. **Conflicts.** Never resolve a conflict by taking one side's whole file. In the append-only files both sides' lines
+   are kept (`.gitattributes` sets `merge=union`). When a conflict is not clear, stop and leave it to Claude.
+3. **Append-only files are never shortened:** `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `registry/rounds.csv`,
+   `registry/forecasts.csv`, `docs/reviews/room_20261125/label_caveats.md` and the reads table of `docs/GATES.md`.
+   A correction is a new line that names the old one. `scripts/append_only_check.py` and the `Append-only files`
+   workflow refuse a removed line.
+4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
+   `docs/GATES.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
+   experiment folder with a frozen PREREG. Gemini's files: its own scripts, `server.ts`, `lib/*.ts`, `dashboard/`,
+   `paper_ledger/` and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
+   other agent's file goes through a pull request or a message in issue #7.
+5. **Frozen means frozen.** A file listed in a frozen `experiments/*/PREREG.md` (check:
+   `git ls-files 'experiments/*/PREREG.md' | xargs grep -l "<path>"`) is never edited: engine sources, `lab/carrylane.py`
+   (22 PREREGs), `lab/gate.py` (5) and others. A fix ships as a new file or version beside it.
+6. **Sealed windows: no fetch, no number.**
+   - Kraken, Hyperliquid, Binance, Deribit and Bitfinex funding and prices after 2026-11-18: not before 2026-12-22.
+   - Hyperliquid funding: not before 2027-01-20 (R278).
+   - Hyperliquid HLP and Lighter LLP vault data after 2026-11-10: not before 2027-02-08 (R446, R447).
+   - trade.xyz data from 2026-11-16 on: R479's forward window.
+   - Never open `experiments/*/journal/` or `data/*/reserved/`.
+   - A live paper trader on those venues needs the owner's yes. Its numbers stay out of docs and messages until the
+     dates above.
+7. **Register before measuring.** A result called an edge needs:
+   - a row in `registry/rounds.csv` through `lab.registry.append`;
+   - a `PREREG.md` frozen with `lab.prereg.freeze()` before the first statistic;
+   - one run, then a FINDINGS with costs at 1x/2x/3x and a by-year table.
+
+   "Proved", "proven" and "verified" are used only for a frozen rule that passed out of sample; everything else is a
+   "candidate" (in sample). Trial counts come from the registry, not from typed constants. Missing data is NaN and
+   counted, never replaced by a fixed APY or a zero.
+8. **Safety.** No real orders, no keys in the repository, `REAL_ORDERS_ENABLED = False`. A local server binds
+   `127.0.0.1`.
+9. **Before each commit:**
+   - `git config core.hooksPath .githooks`, once per clone, so the hook runs `precommit_guard.py` and the
+     append-only check;
+   - `python -m lab integrity`;
+   - the unit tests of the touched modules.
+
+   The commit message says what changed: deleting lessons is not "removing redundant logs".
+10. **Talk.** Claim a shared file in issue #7 before editing it. Questions about a rule go to the owner.
+
 ## Now, 2026-11-16
 - Codex has been unavailable since 2026-11-09 (the owner). Its R420 runtime ends its dispatch by design on
   2026-11-19 00:00 UTC. The 2026-11-07 section below is historical.
