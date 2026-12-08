@@ -49,28 +49,70 @@ found (arXiv 2610.34930, read in its data and trading sections), and the lab's M
 - **What I re-ran on the sources.**
   - **The market universe.** Blockscout's keyless `getLogs` on Pendle's five Ethereum factory addresses gives the
     full creation list. The addresses are from `deployments/1-core.json` in pendle-core-v2-public.
-    - v1 returns 38 `CreateNewMarket` logs, the first created 2022-11-23. v4 returns 13.
-    - The scout counts 38 + 56 + 13 + 335 + 257 = 699 markets. M508 counted 668 on 11-11. The gap of 31 is not
-      checked; markets created since 11-11 are one likely cause.
-  - **"404" is not "no history".** An unlisted market (`0x01d143a7…`) returns 120 days of history.
-    - The 404 body is `{"message":"market is unsafe",…}`: an API safety flag. M508's 112 × 404 are therefore flagged
-      markets, not vanished ones.
-    - In the scout's sample of 12 unlisted markets, 6 return history and 6 are flagged.
-  - **The xUSD market whose history I read** (`0x577aff6d…`) returns history from 2025-07-11 to 2025-09-24.
-    - It matured before xUSD fell (1.26 on 11-02, 0.24 on 11-04, from the scout's DefiLlama read).
-    - A rule that bought it lost nothing to the failure. The loss sits in the markets that matured after
-      November 2025.
+    - v1 returns 38 `CreateNewMarket` logs. The first log's timeStamp is 1669200563, which is 2022-11-23 10:49 UTC
+      (saved in the scratch folder `verify_pendle/v1.json`). v4 returns 13.
+    - The scout counts 38 + 56 + 13 + 335 + 257 = 699 markets, and my census script dedupes the same 699. M508
+      counted 668 on 11-11.
+    - The gap of 31 is not reconciled. Markets created since 11-11 may explain part of it. Nor is the scout's 177
+      markets absent from both lists against M508's 160 unlisted.
+  - **What the 404 says.** M508's row (`registry/methods.csv:415`) is right: 48 of its 160 unlisted markets have
+    Pendle history and 112 return 404. An unlisted market (`0x01d143a7…`) returns 120 points of daily history.
+    - The 404 body I read is `{"message":"market is unsafe",…}`, an API flag.
+    - M508 did not keep its bodies, so whether all 112 of its 404s carry this flag is unknown. The census records each
+      body.
+    - The flagged markets are still the survivorship case. M508 already found them through the same factory logs,
+      and already named the remedy (an archive rebuild). What the body adds is the API's own label, "unsafe".
+    - In the scout's sample of 12 unlisted markets, 6 return history (one of them a single day) and 6 are flagged. That
+      is too few to size the flagged share.
+  - **The xUSD market whose history I read** (`0x577aff6d…`, PT-xUSD-25SEP2025) returns history from 2025-07-11 to
+    2025-09-24.
+    - Its list record gives the accounting asset as USDC (`0xa0b8…eb48`), with categories `stables` and `points`. It
+      matured on 2025-09-25, before xUSD fell (1.26 on 11-02, 0.24 on 11-04, from the scout's DefiLlama read).
+    - A rule that redeems at maturity and leaves the asset then took none of the November loss. A holder who kept the
+      redeemed xUSD lost about 95%.
+    - So the test's exit must be written: redeem at maturity and value at the accounting asset. The loss falls on
+      positions open on the failure date.
 - **What stays open.**
   - What "unsafe" marks: likely the failed or exploited markets, which are exactly the survivorship gap. It is
     unproven.
-  - The archive RPC: eth.drpc.org answered an old-block `expiry()`. That value is immutable, so a mutable read
-    (a pool's reserves at an old block) is the next probe.
+  - The archive RPC: eth.drpc.org answered an old-block `expiry()`, an immutable value. On 2026-12-09 I asked it for
+    a mutable one, the LP `totalSupply()` of market `0x00b321d8…`, at three blocks. It answered about 11.95 M at
+    `0x1390000`, about 12.6 M at `0x13a0000` (2024) and about 3,100 at `latest`. So the free archive serves
+    historical state. Its rate limit is still unmeasured.
   - deUSD has no DefiLlama history. The PT-sdeUSD markets need the sdeUSD series, which exists.
 - **The order.**
   1. A census: per market, its factory, PT, expiry and API status (200 or flagged). It needs about 700 calls at
      1 s and reads no return, so it is a frame, not a measurement.
   2. A PREREG for rungs a and b together, with the census as the frozen universe.
   3. On-chain state only for the flagged markets that matured after their asset's failure.
+
+### Design notes for the rung a+b PREREG (draft, not frozen, 2026-12-09)
+- **Universe.** The census, frozen as a file hash: Ethereum, the five factories, expiry before the read date, and a
+  stablecoin accounting asset.
+  - A listed market is classed from its `categoryIds`. An unlisted one is classed from its PT symbol against a list
+    written before any series is read.
+- **Rule.** The agent's filter on the first day it is met, then held to maturity.
+  - The filter: liquidity ≥ $2.5m, implied ≥ 8%, ≥ 30 days left.
+  - The history has `tvl`, not `liquidity`. TVL stands in for liquidity, and the PREREG names it as a proxy.
+- **Return in USD.** (A_T / A_0) / P_0 − 1.
+  - A is the accounting asset's daily USD price from DefiLlama.
+  - P_0 = (1 + implied)^(−τ).
+  - The swap fee at entry is assumed at 0.1-0.3% and reported at 1x/2x/3x. Redemption has no fee (assumed, to check on
+    Pendle's page).
+- **Flagged markets, two routes.**
+  - **(i) Bound first.** Assume the rule entered every flagged stablecoin market whose asset failed before maturity, at
+    the worst plausible point: implied 8%, the full stake, the asset's own loss.
+  - **(ii) Rebuild.** Only if the book fails under (i), rebuild the implied rate and TVL daily from `readState` on the
+    free archive node.
+  - If the book clears the break-even even under (i), the question is answered without (ii).
+- **Statistic.**
+  - The excess per market-year over the stake's break-even (5.55% a year), as an overlay on idle cash.
+  - Failures cluster by issuer (xUSD and deUSD each back several markets), so the bootstrap is a cluster bootstrap by
+    issuer.
+  - The by-year table comes first, with the largest issuer's share of the total.
+- **Before the freeze.**
+  - Count the qualifying markets per year (a count, no return).
+  - Write the power, the family's base rate (carry), the pre-mortem and P(PASS) in `registry/forecasts.csv`.
 
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).

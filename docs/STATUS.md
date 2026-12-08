@@ -1,6 +1,6 @@
 # Status: what is true now
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-08 (evening), "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-09, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -34,8 +34,14 @@
     10-10 sur Margin. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
     ([page](reviews/lst_discount_count_20261208.md)). Le seul gros gain, le 10-10-2025 (−80 % dans l'heure), relève de M073.
   - PT Pendle tenus à l'échéance (GE2) : un relevé quotidien de tous les marchés tourne depuis le 08-12 (branche
-    `claude/pendle-data`). L'historique de l'API efface les marchés en faillite, donc seul ce relevé est sans biais.
-    La règle papier sera gelée après le dossier de Gemini.
+    `claude/pendle-data`). L'API ne sert pas l'historique des marchés marqués « market is unsafe ». Les journaux des
+    usines de Pendle les listent tous (699 marchés sur Ethereum), et un nœud d'archive gratuit sert leur état passé :
+    on peut donc les reconstruire ([dossier](methods/pendle_pt.md)). Un recensement tourne le 09-12, puis vient un
+    gel avec une borne de pire cas pour les marchés marqués.
+- **09-12-2026, Kraken relu par un critique :** aucun blocage au niveau d'intérêt de Binance (1,25e-5 par heure),
+  mais d'autres concentrations ne sont pas examinées (OPN). Les plafonds sont propres à chaque contrat : la plupart
+  passent de ±0,25 % à ±0,5 % par heure à partir du 02-06, et DEXE atteint 2 % par heure en juillet
+  ([page](reviews/kraken_funding_check_20261208.md)).
   - Lectures de décembre : une sauvegarde sur GitHub les lance à leur date si cette session tombe. R514 n'a que
     8 jours sur 30 : sa lecture glisse en janvier.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**

@@ -47,7 +47,8 @@ not to add process.
      before; it enters a register, a PREREG or a message only after a search shows it has not, written beside it**
      (L070-L072: after a compression my memory is a summary, so everything in it feels new). The rounds that read the
      same venues and window come from `scripts/seen_rounds.py`, and the pages on the idea from its `--pages` option;
-     each hit is checked on its page, never from memory (L066, L071). And what the field knows: the best
+     each hit is checked on its page, never from memory or from a scout's or summary's paraphrase of it (L066,
+     L071; L098 and L099, twice M508 quoted for what it does not say). And what the field knows: the best
      paper on the mechanism, read in full before designing anything (L038, L049);
   1. the economic question;
   2. the mechanism (who must trade, under which constraint, at a price set by which rule);

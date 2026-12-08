@@ -11,6 +11,39 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L099 · 2026-12-09 · Twice in two days I quoted M508 for what it does not say; and the critic found three overclaims on Kraken
+- **What happened.**
+  - **M508, twice.**
+    - The scout wrote that M508 read its 112 × 404 as "failed and gone". I took it up in the dossier ("therefore
+      flagged markets, not vanished ones"), in this lesson's first draft, and in a CLAUDE.md clause.
+    - M508's row says only that the 112 return 404. It found them through the same factory logs, and names the remedy,
+      an archive rebuild (`registry/methods.csv:415`). That is all still true.
+    - The new facts are smaller:
+      - the 404 body reads "market is unsafe";
+      - the free archive node (eth.drpc.org) serves a pool's changing LP supply at 2024 blocks.
+    - Re-reading the row before the commit caught it. The day before, L098 had recorded the same slip on the same row.
+  - **Kraken.** The critic found three claims stronger than my page's test, all confirmed on the prints
+    (`docs/reviews/kraken_funding_check_20261208.md`):
+    - "No interest floor": the test sees one value, 1.25e-5. OPN prints −7.79e-5 in 13.6% of its hours.
+    - "The cap doubled on 06-02 on every capped contract": 10 of 90 switch that day, 86 by October.
+    - "The page and the prints agree": 70 prints exceed ±0.5%, and DEXE reaches 2% an hour.
+    - All three made the design-gap story cleaner.
+  - **The Pendle dossier.** "A rule that bought it lost nothing" left out that a holder who kept the redeemed xUSD lost
+    95%.
+  - **Plumbing.**
+    - The local gate went red on 12 recorder tests: the lab's own 2 GB disk guard, with 1.6 GB free.
+    - The census stalled for seven minutes on one hung call under a 90 s timeout.
+- **What surprised me.**
+  - I "found an error" in a lab row by reading a paraphrase of the row. A discovery that flatters the present against
+    the past needs the past re-read first.
+  - Five of the critic's findings leaned toward a cleaner story. That is self-review 4's pattern again.
+- **What I do differently.**
+  - Before I write that a row, round or page "said" something, I open it, the same day.
+  - A probe stores the body of each error. A long fetch prints progress I can check within a minute, with a short
+    timeout.
+- **CLAUDE.md:** item 0's "checked on its page, never from memory" now also says "or from a scout's or summary's
+  paraphrase". This is the second time (L098), so it is promoted into the existing rule, not added as a new one.
+
 ## L098 · 2026-12-08 · A thin pair's close is a trade at the bid, and I judged an episodic trade against cash
 - **What happened.**
   - The Gemini agent's LST rule (WBETH/ETH, BNSOL/SOL) fills at hourly closes. Re-priced at the next opposite-side

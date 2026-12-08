@@ -42,32 +42,56 @@ interest rate whenever the premium is small. At 0.01% per 8 hours, an hourly pri
 | 2026-10 | 130,226 | 0 | 240 |
 | 2026-11 (to 18th) | 73,158 | 0 | 78 |
 
-The last ±0.25% print is at 2026-06-02 06:00 UTC; ±0.5% prints follow that day on every capped contract. Before it,
-the 47 earlier ±0.5% prints are all PF_MELANIAUSD, which had its own wider cap. The prints at a cap are concentrated in
-small coins (PF_MOGUSD 2,497, PF_NEIROUSD 2,017, PF_OPENUSD 716).
+The last ±0.25% print is at 2026-06-02 06:00 UTC. The first ±0.5% print on another contract follows at 07:00 (NEIRO,
+SYN and ZBT switch in that hour). This is a regime change for the 90 contracts that had printed at ±0.25%, not a
+switch on each one that day:
+- 86 of the 90 print at ±0.5% after June, but only 10 do so first on 06-02. The latest first print is 2026-10-29.
+- AXS, JASMY, SAND and XPL never print at ±0.5% after June.
+
+Before 06-02, the 47 earlier ±0.5% prints are all PF_MELANIAUSD. MELANIA also has 42 prints strictly between 0.25% and
+0.5% (2025-12-18 to 2026-05-16), so its cap was wider. Caps are per contract.
+
+**70 prints exceed ±0.5%** (critic, 2026-12-09; re-run by me on the same files):
+- PF_DEXEUSD 59, up to 2.00% an hour, in a run from 2026-07-21 to 08-03;
+- PF_ACEUSD 6, up to 1.22%;
+- KAIA 2, KAITO 2, LPT 1 (0.71% in 2025-11).
+
+So ±0.5% is not every contract's cap. The prints at a cap concentrate in small coins: PF_MOGUSD 2,497, PF_NEIROUSD 2,017,
+PF_OPENUSD 716 (each total adds the ±0.25% and ±0.5% counts). 116 contracts printed at ±0.5%, some of them not meme
+coins (AGLD, SOON, KAVA, RAY).
 
 ## Reading
-- **Kraken has no interest floor, now measured, not inferred.** The density of prints passes through the interest
-  level without a step, for all contracts and for BTC and ETH alone. Binance's prints pin at 0.01% per 8 hours for a
-  large share of hours (the clamp binds in 36-45% of hours in He et al.'s sample, `carry.md:16`). The asymmetry the
-  design-gap books trade is real on Kraken's side. R533 still holds: it does not prove that the asymmetry is why the
-  books pay.
+- **No pin at Binance's interest level (1.25e-5 an hour) on Kraken.** The density of prints passes through that level
+  without a step, for all contracts and for BTC and ETH alone. Binance's prints pin there for a large share of hours
+  (the clamp binds in 36-45% of hours in He et al.'s sample, `carry.md:16`).
+  - The test sees an exact pin at that one value. It cannot see a pin at another value, or a partial pin with spread.
+  - The critic found two such concentrations:
+    - PF_OPNUSD prints −7.79e-5 838 times, 13.6% of its 6,160 hours, all in 2026-03 and 04;
+    - PF_SOONUSD prints near −9.46e-6 449 times in January and February 2026.
+  - They are not examined: a stale feed is as likely as a formula.
+  - So the asymmetry the design-gap books trade holds at the level where Binance pins. This is leaning, not
+    established, for Kraken's formula as a whole. R533 still holds: it does not prove that the asymmetry is why the
+    books pay.
 - **A rule change the lab had not recorded.** The cap doubled on 2026-06-02. The lab's only note on Kraken's cap is a
   secondary ±0.25% from a Kraken page for another product (`room_20261130/scout_funding_caps.md:34`). Every carry
   history that spans June 2026 (R525's window to 2026-09-30, R535's to 11-18) mixes two regimes on the capped coins.
   The forward lanes (R509 and after) are all in the ±0.5% regime.
-- **What the cap change can move.** A cap binds only in squeezes, and only on small coins here. Funding beyond
-  ±0.25% an hour is a payment of more than 6% a day, so the books' small-coin legs could pay or receive twice as much
-  in a squeeze. That is a tail to size, not a mean to re-estimate.
+- **What the cap change can move.** A cap binds only in squeezes, mostly on small coins here. At ±0.25% an hour a
+  capped leg pays 6% a day; at ±0.5% it pays 12%. DEXE's 2% an hour is 48% a day, 8 times the old cap. So a small-coin
+  leg can pay or receive far more than the June change alone suggests. That is a tail to size per contract, not a
+  mean to re-estimate.
 
 ## The page, read the same day
 The room's reader (`docs/reviews/room_20261208/reader_funding_formulas.md`) fetched Kraken's linear perpetual
 specification (support.kraken.com/gb/articles/4844359082772): the rate is the averaged premium times a multiplier,
 with "Permissible range per 1 hours: [-0.5%, +0.5%]" and "no 'dampening' of rates", paid "Every 1 hour at the
-end of the hour". No interest term in the formula paragraph. The page and the prints agree, and the page's range
-is the post-June cap.
+end of the hour". There is no interest term in the formula paragraph. The page's range matches the regime most
+capped contracts moved to after June. It is not every contract's cap: MELANIA was wider earlier, and DEXE and ACE
+printed above 0.5%.
 
 ## Not checked
 - Kraken's announcement of the cap change (its date is measured above, its wording is not read).
 - Whether the "relative" rate in the held files is per hour for every contract (the step between prints is one hour).
-- The premium itself: without the premium series, the check shows the absence of a pin, not the formula's exact form.
+- The premium itself: without the premium series, the check shows no pin at 1.25e-5, not the formula's exact form.
+- The OPN and SOON concentrations, and DEXE's 2% prints (a per-contract cap, or a data error in the held files).
+- Critic: `docs/reviews/room_20261208/critic_kraken_pendle.md`. Its BLOCKING findings 1-3 are applied above.

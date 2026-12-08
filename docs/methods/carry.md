@@ -19,9 +19,13 @@ I checked myself on the PDF.
   design-gap books are built on that difference (Kraken has no interest term; `docs/reviews/approach_20261124.md`
   §4). Each venue's rule page is read before its data (CLAUDE.md step 0, L077).
   - **Measured 2026-12-08** (`docs/reviews/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
-    (178 contracts, 2025-11 .. 2026-11-18) show no pin at an interest level; the density passes through 1.25e-5
-    an hour without a step, BTC and ETH included. Kraken's cap moved from ±0.25% to ±0.5% an hour on 2026-06-02,
-    a rule change no lab page had recorded: histories that span June 2026 mix two cap regimes on small coins.
+    (178 contracts, 2025-11 .. 2026-11-18) show no pin at Binance's interest level: the density passes through
+    1.25e-5 an hour without a step, BTC and ETH included.
+    - The test sees only that one value. OPN prints −7.79e-5 in 13.6% of its hours, and it is not examined.
+    - The cap regime changed from ±0.25% to ±0.5% an hour from 2026-06-02 (10 contracts switch that day, 86 of 90
+      by October). No lab page had recorded the change.
+    - Caps are per contract: DEXE printed up to 2% an hour in July 2026.
+    - So histories that span June 2026 mix cap regimes on small coins (critic applied 2026-12-09).
 
 ## 2. The best papers on the mechanism
 | Source | The result that matters | Where |
