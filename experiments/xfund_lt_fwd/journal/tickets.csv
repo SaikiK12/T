@@ -179,3 +179,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-11-29T07:45:11Z,2026-11-29,A,enter,JUPUSDT,lighter,mexc,0.104573,false,late,0.23785,0.2383,,
 2026-12-03T00:50:15Z,2026-12-03,A,exit,VIRTUALUSDT,mexc,lighter,0.078944,false,ontime,0.3539,0.35543,0.35795,0.35825
 2026-12-03T00:50:15Z,2026-12-03,A,enter,ZROUSDT,mexc,lighter,0.106006,false,ontime,1.0634,1.06645,1.0669,1.06921
+2026-12-08T00:49:39Z,2026-12-08,A,exit,AAVEUSDT,lighter,mexc,0.094483,false,ontime,85.02,84.95,84.864,84.845
+2026-12-08T00:49:39Z,2026-12-08,A,enter,STRKUSDT,lighter,mexc,0.113906,false,ontime,0.05334,0.05335,0.052245,0.052225

@@ -215,3 +215,5 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-06T08:02:49Z,2026-12-06,B,late,0,0,20,"{""binance"": 1.0, ""gate"": 0.87, ""kucoin"": 1.0}"
 2026-12-07T00:36:42Z,2026-12-07,A,ontime,1,1,20,"{""binance"": 1.0, ""gate"": 0.973, ""kucoin"": 1.0}"
 2026-12-07T00:36:42Z,2026-12-07,B,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 0.973, ""kucoin"": 1.0}"
+2026-12-08T00:40:40Z,2026-12-08,A,ontime,1,1,20,"{""binance"": 1.0, ""gate"": 1.028, ""kucoin"": 1.0}"
+2026-12-08T00:40:40Z,2026-12-08,B,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 1.028, ""kucoin"": 1.0}"

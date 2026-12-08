@@ -1,10 +1,10 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-07T01:17:22.811595+00:00",
+ "updated": "2026-12-08T01:21:17.846547+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.938,
+  "deribit": 0.934,
   "hyperliquid": 0.978
  },
  "data": {
@@ -13,8 +13,8 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "AVNT",
-    "BCH"
+    "FIL",
+    "ICP"
    ]
   },
   "deribit": {
@@ -152,16 +152,16 @@
     "spread_in": 0.1957
    }
   ],
-  "scored_days": 15,
+  "scored_days": 16,
   "late_days": 2,
-  "total": 0.0035699223999999994,
-  "total_2x": 0.0022399224,
-  "total_3x": 0.0009099223999999998,
-  "total_close": 0.004371711,
-  "nw_t": 1.0855141679455793,
+  "total": 0.004842395,
+  "total_2x": 0.003512395,
+  "total_3x": 0.0021823949999999997,
+  "total_close": 0.0056441836,
+  "nw_t": 1.254118663198876,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-07"
+ "last_day": "2026-12-08"
 }

@@ -320,3 +320,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-06T08:02:49Z,2026-12-06,A,enter,BWETUSDT,kucoin,gate,0.530762,false,late,796.71,791.91,,
 2026-12-07T00:36:42Z,2026-12-07,A,exit,COLLECTUSDT,kucoin,gate,0.559224,false,ontime,0.02741,0.02733,0.02742,0.027365
 2026-12-07T00:36:42Z,2026-12-07,A,enter,ANIMEUSDT,gate,kucoin,0.526074,false,ontime,0.001948,0.00195,0.0019505,0.0019485
+2026-12-08T00:40:40Z,2026-12-08,A,exit,RAREUSDT,gate,kucoin,0.537418,false,ontime,0.01035,0.01034,0.01024,0.01024
+2026-12-08T00:40:40Z,2026-12-08,A,enter,TUSDT,gate,kucoin,0.536378,false,ontime,0.003089,0.003062,0.003059,0.0030575
