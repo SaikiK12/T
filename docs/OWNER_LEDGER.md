@@ -251,3 +251,19 @@
 
 > https://www.instagram.com/reel/DgsK7acNyrf/?lqvp=em12aW5tdDJlZWEz donc faut faire comme lui avoir plusieurs strat et ducoup bot en parallèle et fait les trucs que je dois faire sauf transmettre
 
+## 2026-12-08 19:09 UTC
+
+> Donc quand je t'envoie un réels insta tu le regarde plus ? T SRX tes obliger de le faire prend les tools nécessaires
+
+## 2026-12-08 19:25 UTC
+
+> Donc la ya réellement rien a faire tout ce que gemini a fait sert a quoi
+
+## 2026-12-08 19:36 UTC
+
+> Bah fait tout sa et la jvais le lancer ducoup toi aussi fait lui un prompt parfait pour qu'il taffe pendant des heures et finissent tout les point où tu peux pas où ta des doutes et où il doit faire des recherches intensives etc et hésite pas à le surmener faut qu'il taffe durant des heures et heures et il se met des tâches donc essaye d'aller outre sa en lui en faisant créer plein ou des tâches récursive
+
+## 2026-12-08 23:30 UTC
+
+> So continue and work instead of gemini because i cant make it fully work rn or like i can give you my logins for ai studio and so you fix the conversation or like find how to make it good sync with a repo that is T but dont conflicts because rn its too much of a mess
+

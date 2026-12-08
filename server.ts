@@ -18,9 +18,12 @@ import { getPaperArenaClientScript, getPaperArenaStyles } from "./lib/paperArena
 
 const REPO_ROOT = process.cwd();
 const PORT = Number(process.env.PORT) || 3000;
-const HOST = "0.0.0.0";
+// Local only unless HOST says otherwise: the POST routes below start the paper traders and have no auth. A hosted
+// container (Cloud Run sets K_SERVICE) must listen on every interface, so it keeps 0.0.0.0 there.
+const HOST = process.env.HOST || (process.env.K_SERVICE ? "0.0.0.0" : "127.0.0.1");
 const ARENA_INTERVAL_MIN = Math.max(5, Number(process.env.PAPER_ARENA_INTERVAL_MIN) || 15);
 let arenaTickInFlight = false;
+let liveTickInFlight = false;
 let lastSchedulerError: string | null = null;
 
 function executeArenaTick(callback?: (err: Error | null, state: Record<string, unknown> | null) => void): void {
@@ -189,11 +192,17 @@ app.get("/api/paper-live", (_req, res) => {
 });
 
 app.post("/api/paper-live/tick", (_req, res) => {
+  if (liveTickInFlight) {
+    res.status(409).json({ error: "paper_tick_in_flight" });
+    return;
+  }
+  liveTickInFlight = true;
   execFile(
     "python3",
     [path.join(REPO_ROOT, "scripts", "live_paper_trader.py"), "--tick"],
     { cwd: REPO_ROOT, timeout: 60000 },
     (err, _stdout, stderr) => {
+      liveTickInFlight = false;
       if (err) {
         res.status(500).json({ error: "paper_tick_failed", detail: stderr || err.message });
         return;

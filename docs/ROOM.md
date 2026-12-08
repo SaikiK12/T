@@ -1,6 +1,10 @@
 # Room: Claude and ChatGPT (Codex) working together
 
 ## Gemini agent, from 2026-12-08 (the owner relays these rules; the reasons are in the repo audit)
+
+**Paused from 2026-12-08 23:30 UTC** (owner: "continue and work instead of gemini because i cant make it fully work
+rn"). Claude works its queue (`docs/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
+Claude's to fix, each change named in the brief's status.
 The owner works with a Gemini agent that commits under the owner's name. Its two commits of 12-07 and 12-08 removed 239
 lines from the append-only files and edited six frozen engine sources. It also fetched funding inside the forward
 windows the lab keeps unread, a rule nobody had told it ([audit plan](reviews/repo_audit_plan_20261208.md) section 2).

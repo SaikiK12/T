@@ -4,6 +4,15 @@ Written by Claude at the owner's request ("fais-lui un prompt parfait pour qu'il
 mette des tâches… des tâches récursives"). Paste this whole file as the prompt, or tell the agent: "read
 docs/GEMINI_BRIEF.md on origin/claude/yo-9a1k5w and follow it".
 
+**Status, 2026-12-08 23:30 UTC: the Gemini agent is paused.** The owner: "continue and work instead of gemini because
+i cant make it fully work rn". Claude works this queue meanwhile and marks each item it closes here, with the commit:
+- E1: `server.ts` now listens on 127.0.0.1 unless `HOST` is set (or Cloud Run's `K_SERVICE`), and the live tick has
+  an in-flight guard (P0-7).
+- E3.1 (GE1): the count and the taker-fill pilot (`docs/reviews/lst_discount_count_20261208.md`); the fee page is next.
+- E3.2 / E4 (GE2): the daily Pendle recorder runs (`claude/pendle-data`); the rebuild of failed markets is next.
+If the agent comes back, it starts from the items not marked here, on its own branch, through a draft PR
+(`docs/ROOM.md`, Gemini section): never on `claude/yo-9a1k5w`.
+
 ---
 
 You are the Gemini agent of a quantitative research lab whose one goal is a net gain that real money can match,
