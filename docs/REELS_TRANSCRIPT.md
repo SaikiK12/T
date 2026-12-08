@@ -524,3 +524,95 @@ keeps parent, single filters and combined filters on common tickets and dates. I
     every cell counts as a trial (`registry.program_trials()`).
   - **What the reel does not cover.** It omits costs at 1x/2x/3x, the number of trials, a placebo or shifted-signal
     null, and survivorship. Most of our nulls failed on those points, which these three tests do not check.
+
+## Reels of 2026-11-23 to 2026-12-08, watched on 2026-12-08
+After the owner's correction ("quand je t'envoie un reel insta tu le regardes plus ? … t'es obligé de le faire, prends
+les tools nécessaires"; L097), every reel the owner sent since 11-23 was run through `scripts/watch_reel.py`: yt-dlp
+2026.11.23 with no login, faster-whisper "small" on CPU, one frame a second and a contact sheet. The media stay in the
+session scratchpad and are not committed. A Haiku critic checked every quote and number against the transcripts and
+frames before the commit; quotes keep whisper's spelling, marked [sic].
+
+| Sent | Reel | Account | Before 12-08 | 12-08 |
+|---|---|---|---|---|
+| 11-23 | Df-njzUqrZn | @trademello | caption only (embed) | watched (Reel 19) |
+| 11-23 | DgApQfVO-dy | not shown | nothing (page 429, embed "may be broken or removed") | not obtained: yt-dlp "empty media response", then 429; the embed still says "may be broken, or the post may have been removed" |
+| 11-26 | DgL5rhoJnDF | @deltatrendtrading | downloaded and three frames viewed on 11-26; "The speech was not transcribed" (`docs/reviews/reflection_20261126_maps.md:9-10`) | transcribed (Reel 20) |
+| 12-03 | DgfcswLKMtV | @ayaantrades | caption only (`docs/reviews/yields_20261203.md`, the reel's row) | watched, statements read on screen (Reel 21) |
+| 12-04 | Dej18LmTLGY | @wearelossdog | no trace in the repo | watched (Reel 22) |
+| 12-04 | DghqrhhBP0B | not known | no trace in the repo | not obtained: HTTP 429 three times (yt-dlp twice, page fetch once); to retry |
+| 12-08 | DgsK7acNyrf | @bobby_trading_ | caption only | watched (Reel 23) |
+
+### Reel 19: Df-njzUqrZn (@trademello, 2026-11-20, 65.9 s)
+- **Speech** (English): a live commentary over an NQ order-flow chart: "large whale buyer right here", "green box
+  gotta hold", "trap sellers over here", "we out of there boys", then "comment well below [sic; the caption says
+  WHALE] and I'll send you that exact checklist for free", for "the 5 000 members in my free discord".
+- **What changed:** nothing. The speech adds no rule, threshold or sample to the 11-23 caption read
+  (`research/intake/reels_20261123.md`, grade D: absorption R349, whale versus crowd R211, print size R226, all NULL).
+
+### Reel 20: DgL5rhoJnDF (@deltatrendtrading, QuantPad, 2026-11-26, 94.3 s)
+- **Speech:** an announcement. QuantPad serves "low-latency CME data" from "just 30 miles away from the exchange
+  matching engine", "down to level 3", with tools described "in natural language", a "liquidity heatmap", alerts on
+  "a level with significant resting liquidity", and backtests that ask "how many times has this exact trade setup
+  played out in my favor over the past five years on S&P Futures?", from December 1st.
+- **What changed:** nothing new. It is the product the owner asked about on 11-26 ("why dont we have maps like
+  those ?"), answered in `docs/reviews/reflection_20261126_maps.md`. It claims no return.
+
+### Reel 21: DgfcswLKMtV (@ayaantrades, 2026-12-03, 56.9 s)
+- **Speech** (English): "I made $65,000 in November alone as a 20-year-old quant trader"; "I am constantly losing
+  thousands and making thousands, but I have an edge … because I have a statistical edge"; then the free Discord.
+- **On screen** (frames at 1.5, 17 and 21 s, read at full size):
+  - "options account · nov 4 to dec 3", Account P&L% "+312.62%". The curve is flat, then one step up, then flat.
+  - "P&L Details, Range: 11/04/2026 - 12/03/2026": NVDA cumulative +$28,690.96 (options +$29,868.44, stock
+    −$1,177.48); TQQQ +$18,644.82 (options +$19,490.09, stock −$845.27); CRWV −$159.51; QQQ −$667.75.
+  - Futures "ALL TRADES": gross P/L $11,427.00, 37 trades, 98 contracts, average trade 1 h 23 min 21 s, 75.68%
+    profitable, expectancy $308.84 (37 × 308.84 = 11,427). The headline says "+$11,333": the $94 gap is not
+    explained on screen (fees, perhaps).
+- **What changed:** on 12-03 I read the caption only, and the statements were on screen. Two names, NVDA and TQQQ,
+  make the month, and the account curve is one step. That does not contradict the commenter's single NVDA option
+  trade, but the screen gives no trade count per name. It is what a bet looks like, not a daily average.
+  - The caption's "+$46,333 realized" is the whole Realized column, stock included
+    (18,644.82 + 28,690.96 − 159.51 − 842.80 = 46,333.47); the options alone made 29,868.44 + 19,490.09 = 49,358.53.
+  - The speech's "$65,000" does not match the screen: 46,333 realized plus the futures' 11,333 is 57,666.
+  - The yield table's reading stands, now backed by the statements: a month of +312% is about +7% a day over 21
+    trading days (assumed there), a leveraged bet.
+
+### Reel 22: Dej18LmTLGY (@wearelossdog, Tom Sosnoff, 2026-10-16, 149.9 s)
+- **Who:** the caption names @thetomsosnoff; whisper heard "I'm Tom Salsa" [sic].
+- **Speech** (English): "nearly two thirds of my returns have come from just three strategies". Number one, "the
+  simple naked short put": "A naked out-of-the-money short put is a pure long delta position. It has limited
+  profitability and unlimited risk";
+  "We generally aim to sell around the 25 delta put, which is just outside the expected move and has over a 75%
+  chance of success"; "The buying power requirement is approximately 20% of the underlying short strike price, and
+  the ideal duration is 45 DTE"; "the market's positive drift also works in my favor"; best "when you believe a stock
+  is cheap and its implied volatility is high … measured by IVR". The other two strategies are not in the clip.
+- **What changed:** a lead. The payer is insurance: put buyers pay a premium over the losses they insure. The lab
+  sold crypto volatility once, as weekly at-the-money straddles hedged in delta (R409, R410). The gross was +44.0 and
+  +40.8 bp a week, and costs killed it. Sosnoff's form is 45 days to expiry and out of the money, held as a long-delta
+  position: at one position at a time that is about 8 cycles a year against 52, so about six times fewer trades, and
+  no hedge if the design keeps none. It is a rung R409 never climbed, registered as O8 in
+  `docs/reviews/open_questions.md`. Against it: the premium itself shrank (R411: BTC's DVOL over the next 30 days'
+  realized vol fell to +0.7 points in 2026), and the options family has passed 0 of 14 decided tests here
+  (`scripts/base_rates.py`). The reel is an index; the sources come first.
+
+### Reel 23: DgsK7acNyrf (@bobby_trading_, Bobby Carottes, 2026-12-08, 66.9 s; French)
+- **Setting:** an interview at a trading fair, before a booth whose banner reads "CFD/Forex", "Futures/Options",
+  "Actions" (contact sheet, frames from 8 s on). Title card: "La réalité des gains en trading pro avec un bot de
+  trading". The guest's name card is half hidden: "GILLES SANTAC…", "CONCEPTEU…". An inset speaker reacts
+  ("Parfait", "Excellent", "C'est un 20 sur 20").
+- **Speech** (French, language probability 1.00):
+  - question (0-5 s): "Un beau bot de trading ça prend combien ? C'est 1 % ? C'est 0,5 % ? 0,2 % par jour ?";
+  - 6.5-11 s: "vous n'avez aucun bot de trading qui peut vous garantir une performance par jour";
+  - 13-25 s: "un bot de trading unique ne peut pas être suffisant lui-même … une stratégie de trading qui peut être
+    adaptée à une phase de marché. Volatile peut [sic] volatile, la hausse, la baisse";
+  - 29-41 s: "avoir plusieurs bots de trading … Pour pouvoir cacter [sic] plusieurs types de marché. Marché baissier,
+    marché volatile, peu volatile, du breakout, du contrariant, de la tendance";
+  - 42-55 s: "quand vous avez plusieurs bots de trading qui sont équilibrés en termes de risques, vous pouvez espérer
+    développer une performance globale";
+  - 56.5-62.5 s: "Faire 10-15% tous les ans … vous faites partie des 10% des meilleurs traders".
+- **On the lab's scale:** 10-15% a year is 2.7-4.1 bp a day (0.55-0.82 € a day on 2,000 €), against cash at 1.13 bp
+  and the stake's break-even at 1.52 bp (`docs/reviews/yields_20261203.md`).
+- **What changed:** the owner's reading ("plusieurs strat et ducoup bot en parallèle") matches the speech. The lab's
+  answer is in `docs/strategies/STRATEGY_BOOK.md` §0. The guest diversifies across price regimes (breakout,
+  contrarian, trend). Rules of that kind sit in the lab's charts family, which passed 0 of 20 decided tests, against
+  carry's 16 of 29 (`scripts/base_rates.py`, 2026-12-08). So the parallel books worth running are different payers
+  on different venues, balanced by risk: the guest's rule, applied to payers rather than to chart regimes.

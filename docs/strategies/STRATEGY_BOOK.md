@@ -40,6 +40,8 @@
     sur Hyperliquid) et HLP. Une faillite « prend tout le dépôt sur cette plateforme d'un coup » (`yields_20261203.md`,
     ligne A1 à 1,5x) : des bots en parallèle sur une même plateforme ne réduisent pas ce saut.
   - **À trancher avant une deuxième mise :** un plafond par plateforme sur la somme des livres, et non par livre.
+    La salle l'avait déjà proposé à 50 %, et Q26 le confirme : « The risk that binds is a shared venue, not a shared
+    crash » (`docs/reviews/open_questions.md`, Q26).
     Une mise conjointe ne compte qu'une fois qu'un deuxième livre passe la barre (`reading_chain_20261203.md:187-188`).
 - **Filtres de risque à l'entrée (R526, adoptés) :**
   - **agree** : pas d'entrée si les deux jambes diffèrent de plus de 2 % en prix ;

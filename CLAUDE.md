@@ -104,6 +104,11 @@ not to add process.
    Whole chapters when a book is the answer. No page cap for a source that matters (2026-11-24).
    A video, a post or a summary is an index to a paper, never a source: of six @vince.quant numbers checked, one
    matched its paper exactly (L065).
+   **A reel or video the owner sends is watched, not read** (owner 2026-12-08: "quand je t'envoie un reel insta tu le
+   regardes plus ? … t'es obligé de le faire, prends les tools nécessaires"). `scripts/watch_reel.py` downloads it
+   with no login, transcribes the speech and lays out the frames; a login wall on the page is not one on the
+   media. I stopped at the caption on 11-23, 12-03 and 12-08, although the lab had watched reels this way on
+   10-19 (L097).
 7. **Wide, not stuck.** No tunnel on one venue or family. Look across all markets and axes, and above single
    strategies: frameworks, portfolios, breadth.
    - Wide means new structural payers in other markets, not new price patterns (L031; reader corrected 2026-12-01,

@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L097 · 2026-12-08 · I read a reel's caption and called the video unreadable; the owner: "t'es obligé de le faire"
+- **What happened.**
+  - The owner sent a reel. I sent a page fetcher, which read the logged-out HTML: a one-line caption. I answered
+    from it and wrote that the video was "behind the Instagram login".
+  - The owner: "quand je t'envoie un reel insta tu le regardes plus ? … t'es obligé de le faire, prends les tools
+    nécessaires".
+  - `yt-dlp` then downloaded the video in seconds with no login, and faster-whisper transcribed 67 s of French. The
+    speech held every claim, and the caption held none of them: no bot guarantees a daily return; one bot fits one
+    market phase; run several, balanced by risk; 10-15% a year puts you among the top 10% of traders.
+  - The same failure happened on 11-23 (page HTTP 429, caption only) and on 12-03 (@ayaantrades: "the video and the
+    statements were not readable"). Yet the lab had watched two reels this way on 10-19
+    (`docs/REELS_TRANSCRIPT.md`: yt-dlp, faster-whisper, frames).
+- **What surprised me.** "Login wall" described the HTML page, and I wrote it as a fact about the media. The tool I
+  picked first decided what I could see, and I did not ask whether another tool could see more.
+- **What I do differently.**
+  - A reel or video the owner sends is watched: `scripts/watch_reel.py URL --out <scratch>` downloads it, transcribes
+    the speech and lays out the frames.
+  - The answer quotes the speech with its timestamps.
+  - The reels since 11-23 were watched the same day (`docs/REELS_TRANSCRIPT.md`): five of seven. Two are out of
+    reach for now: one 11-23 reel whose embed says it "may have been removed", and one 12-04 reel behind HTTP 429,
+    to retry. The 12-03 statements were readable on screen all along: two names made the +312% month.
+- **Instruction it changes:** this is the third time, so it is promoted into CLAUDE.md rule 6.
+
 ## L096 · 2026-12-08 · I audited the other agent and found my own fingerprints
 - **What happened.**
   - The room critic read the audit plan ([critic](reviews/room_20261208/critic_plan.md), 35 findings).
