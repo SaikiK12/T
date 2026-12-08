@@ -24,6 +24,23 @@
 - **Taille (Thorp) :** au plus la moitié du Kelly, calculée sur l'avantage rétréci (la moitié du niveau mesuré) et sur
   le saut possible, c'est-à-dire la faillite d'une plateforme (`scripts/stake_kelly.py`). Marge croisée par compte,
   jamais isolée par jambe (R280).
+- **Bots en parallèle : ce qu'ils diversifient, et ce qu'ils ne diversifient pas** (propriétaire, 2026-12-08, après
+  un reel : « faut faire comme lui avoir plusieurs strat et ducoup bot en parallèle » ; critique :
+  `docs/reviews/room_20261208/critic_parallel_bots.md`).
+  - Le labo fait déjà tourner environ 35 voies papier en parallèle : 16 voies de flux, 12 de portage et 7 autres,
+    d'après les commits des bots du 06 au 08-12.
+  - Arithmétique : le net moyen d'un ensemble de livres est la moyenne pondérée de leurs nets. Le parallèle lisse la
+    courbe et permet plus de levier à risque égal si chaque livre a son propre avantage ; il n'élève pas la moyenne
+    à levier égal. Les 12 paires à poids égal (A4) gagnaient 2,13 bp/jour en échantillon, et 0,22 bp/jour hors
+    échantillon sur 47 jours (oct.-nov. 2026, deux des 12 paires déjà vues via R508 et R519), sous le cash à
+    1,13 bp/jour (`docs/reviews/yields_20261203.md`, lignes A4).
+  - Pour Kraken + Hyperliquid, ce qui fixe la taille de la mise est le saut : la faillite d'une plateforme, ni la
+    covariance ni l'erreur d'estimation (« The venue failure binds », `docs/reviews/reading_chain_20261203.md` §8).
+    Or six livres candidats ont au moins une jambe sur Hyperliquid : A1, A2, A4 (en partie), B1, B3 (trade.xyz est
+    sur Hyperliquid) et HLP. Une faillite « prend tout le dépôt sur cette plateforme d'un coup » (`yields_20261203.md`,
+    ligne A1 à 1,5x) : des bots en parallèle sur une même plateforme ne réduisent pas ce saut.
+  - **À trancher avant une deuxième mise :** un plafond par plateforme sur la somme des livres, et non par livre.
+    Une mise conjointe ne compte qu'une fois qu'un deuxième livre passe la barre (`reading_chain_20261203.md:187-188`).
 - **Filtres de risque à l'entrée (R526, adoptés) :**
   - **agree** : pas d'entrée si les deux jambes diffèrent de plus de 2 % en prix ;
   - **active** : chaque jambe a coté dans au moins 20 des 24 dernières heures.

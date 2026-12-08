@@ -33,8 +33,10 @@ them, make the work of both agents add up.
    - Hyperliquid HLP and Lighter LLP vault data after 2026-11-10: not before 2027-02-08 (R446, R447).
    - trade.xyz data from 2026-11-16 on: R479's forward window.
    - Never open `experiments/*/journal/` or `data/*/reserved/`.
-   - A live paper trader on those venues needs the owner's yes. Its numbers stay out of docs and messages until the
-     dates above.
+   - The live paper trader may run, as a test of the plumbing (the owner's decision, delegated to Claude on
+     2026-12-08). Its numbers are not evidence: they stay out of docs and messages until the dates above and until
+     its four defects are fixed (audit plan P0-2 step 4). No `ELIGIBLE_*` verdict; the lab's gate decides.
+   - `paper_ledger/`: reports stay in git; live state moves to a data branch on the next change. No history rewrite.
 7. **Register before measuring.** A result called an edge needs:
    - a row in `registry/rounds.csv` through `lab.registry.append`;
    - a `PREREG.md` frozen with `lab.prereg.freeze()` before the first statistic;

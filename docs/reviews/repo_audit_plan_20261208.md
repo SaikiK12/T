@@ -86,7 +86,10 @@ skipped.** These are the first failures on record. No push ran the suite for two
      check (P0-4). `git config core.hooksPath .githooks` is set in this clone; the open step sets it in a new container.
   4. **Done.** `.gitattributes` sets `merge=union` on the five append-only files (not on GATES.md, which is frozen), so
      a merge keeps both sides' lines.
-  5. Branch protection on `claude/yo-9a1k5w` requiring the checks. Owner action, in the GitHub settings.
+  5. Branch protection on `claude/yo-9a1k5w` that blocks force pushes and deletion only (corrected 2026-12-08, §7).
+     Required status checks would refuse every direct push that has not passed them, and the bots push about 35
+     paper lanes' journals straight to this branch: the December reads would stop. Owner action, in the GitHub
+     settings (the session's proxy refuses this API write).
 
 ### P0-2. Data from the forward windows I keep unread (V for the code lines)
 - **The rule, and whose it is.** The lab's own register says: never run a dispersion monitor "on Kraken, Hyperliquid,
@@ -300,11 +303,11 @@ Every fix in this table that touches a file with a frozen version ships beside i
 | Action | Why | Time |
 |---|---|---|
 | Relay the Gemini section of `docs/ROOM.md` to the Gemini agent | P0-1, P0-2, P0-4 | 5 min |
-| Branch protection on `claude/yo-9a1k5w` requiring `Append-only files`, `Frozen inputs` and, once green, `checks` | P0-1, P0-3 | 10 min |
-| Decide whether the live paper trader may poll Kraken, Hyperliquid and Binance funding before 12-22 (conditions in P0-2) | P0-2 | 2 min |
+| Branch protection on `claude/yo-9a1k5w`: block force pushes and deletion, **no required status checks** (they would refuse the bots' direct journal pushes). The proxy refused Claude's API write (HTTP 403) | P0-1 | 5 min |
+| **Decided 2026-12-08** (the owner delegated it): the live paper trader may run as a test of the plumbing. Its numbers are not evidence and stay out of docs and messages until 12-22 and until its four defects are fixed (P0-2 step 4) | P0-2 | done |
 | Ask the Gemini agent for "candidate" titles and the `server.ts` bind fix | P0-5, P0-7 | 5 min |
-| Pin `free-ai-agent.yml` to a SHA and add a concurrency group | P0-7 | 10 min |
-| Decide on `paper_ledger/` tracking and on any history rewrite (none advised before T3-1) | T3-2, T3-5 | 5 min |
+| `free-ai-agent.yml`: the concurrency group is **done** (one run per issue or PR). Pinning `anomalyco/opencode/github@latest` to a commit SHA stays the owner's: this session may not read that repository | P0-7 | 5 min |
+| **Decided 2026-12-08** (delegated): no history rewrite. `paper_ledger/` stays tracked for now; the Gemini agent moves its live state to a data branch on its next change, and keeps its reports in git | T3-2, T3-5 | done |
 
 ## 8. Order of work (mine)
 

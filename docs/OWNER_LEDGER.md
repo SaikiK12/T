@@ -235,3 +235,19 @@
 
 > Okay donc continue tes recherches intensive de la meilleure des façons pose toi tjr la question est ce que tu fais ton truc le mieux possible chaque actions ou réflexion
 
+## 2026-12-07 19:09 UTC
+
+> Your creating conflicts for gemini idk how to fix
+
+## 2026-12-08 17:14 UTC
+
+> Gemini 4 finally merged and pushed so yea continue and Now we need to seek all flaws or enhancements that need to be done in this repo do thé biggest plan or .md
+
+## 2026-12-08 17:35 UTC
+
+> Quand t'aura fini tout et que t'aura un truc a lui dire tu m'envoie le msg et jlui dirais tout sur tout genre comment il doit se comporter et autre truc pour le futur et que votre collab soit parfait
+
+## 2026-12-08 19:01 UTC
+
+> https://www.instagram.com/reel/DgsK7acNyrf/?lqvp=em12aW5tdDJlZWEz donc faut faire comme lui avoir plusieurs strat et ducoup bot en parallèle et fait les trucs que je dois faire sauf transmettre
+
