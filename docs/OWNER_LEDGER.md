@@ -203,3 +203,35 @@
 
 > https://www.instagram.com/reel/DgfcswLKMtV/?avpt=MWVka3NpNjRzNHBlMQ== il nous faudrait comme lui ducoup juste un edge statistique ? Et pourquoi aller trouver mieux que sa MAIS OUI VOILA GENRE QUAND JE PARLAIS DE MIEUX JE PARLAIS DE LA METHODE ET DU RENDEMENT DU EDGE TU ME FAIS DES COMPARAISONS ENTRE DIFFÉRENTES CHOSES SANS ME DIRE LE RENDEMENT AU JOUR POSSIBLE ETC ET AUTRE TRUC
 
+## 2026-12-03 23:40 UTC
+
+> Okay bah go
+
+## 2026-12-04 16:05 UTC
+
+> https://www.instagram.com/reel/Dej18LmTLGY/?fqnt=MTN0NDR6bGd0N293
+
+## 2026-12-04 16:05 UTC
+
+> https://www.instagram.com/reel/DghqrhhBP0B/?gwpx=MXQzZTA1cmJ1NDkzdg==
+
+## 2026-12-07 18:14 UTC
+
+> Hello do you think this is real too ? And yea some instagram réels etc T
+> Gemini
+> Gemini 4 Neon
+> Ran for 1h 4m 54s
+>
+> Action history
+> Here are key actions taken for the app:
+>
+> I removed the unused web scaffolding, audited the held market and lane data, fixed bugs across the Rust qx engine, completed the missing method dossiers for all research axes, and added zero-dependency audit/edge scripts with unit tests.
+> Real Edges Found (vs Cash 1.13 bp/day & Venue-Risk Hurdle 1.52 bp/day)
+> Neglected OOS Survivor — Positioning Book B (top_vs_crowd/xs8): Buried because R198 decided on combined Book A+B (NULL), standalone Book B cleared 1x / 2x / 3x costs across every era in cells.csv and accounting_v1, delivering +16.54 to +17.60 bp/day at 3x over the 457-day holdout (t = 2.66–2.74, cost drag only ~0.86 bp/day), and still +19.20 bp/day (+17.27 at 3x) with a +1h execution delay. Deciding Book B standalone on the existing forward lanes (R200/R215/R451/R458) and routing execution to Hyperliquid/Lighter is the highest-EV immediate move.
+> House / LP Vaults + Stress-Dislocation Barbell: In 2026, non-carry LP vaults (HLP 2.92, LLP 2.96, LIT+LLP 2.68 at 3x, GMX GM ETH 1.97 bp/day) beat decaying BTC carry (0.80 bp/day), but suffer cascade-day drawdowns (LLP −5.35% on 2025-10-11). Our strictly causal audit of experiments/adlstress_v1/raw/ shows naive normal-day basis reversion is half stale-close illusion and cost-killed at taker fees, but on the 2025-10-10 crash day (|basis| >= 100 bp, n = 106), honest open[+1h] → close[+1h] earned +508.5 bp mean (+176.7 bp median; +424.5 bp net at 3x taker) and still +78.2 bp entering a full hour late — a direct positive-convexity stress hedge for vaults (needs a multi-crash 2021–2026 PREREG in the full repo before money).
+> Closed-Market Weekend Fades & L088 Venue Cleanliness: Balanced weekend oracle fades (trade.xyz B3 +22–52 bp/wknd, Lighter B2 +33.3 bp/wknd at 3x) remain strong non-carry payers. Our 5-venue candle-open audit confirmed MEXC is 100.0% L088-contaminated (open[t] == close[t-1] on every 1d/1h bar) while KuCoin (10.5%), Gate (10.8%), and Hyperliquid (1.5%–9.1%) are clean — unblocking KuCoin resting-order carry testing (C1).
+
+## 2026-12-07 18:26 UTC
+
+> Okay donc continue tes recherches intensive de la meilleure des façons pose toi tjr la question est ce que tu fais ton truc le mieux possible chaque actions ou réflexion
+

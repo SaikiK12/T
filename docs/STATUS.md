@@ -9,6 +9,16 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
+- **07-12-2026, la recherche d'un edge au-dessus de 1,5 pb par jour :**
+  - Les coffres « maison » sont les seuls payeurs mesurés au-dessus de la barre en 2026 : LLP 2,99 pb par jour,
+    HLP + LLP moitié-moitié 2,97 (3,34 sur 12 mois crash compris), GM couvert 1,78 sur 12 mois. Tout est dans
+    l'échantillon. La plupart suivent le funding du marché ; HLP gagne pendant les crashs, LLP y perd
+    ([page](reviews/approach_yield_20261203.md) §6). R548 enregistre la paire avant sa lecture du 08-02-2027.
+  - Le « Book B » cité par Gemini : 17,6 pb par jour à 3x sur les pièces de Binance (fenêtre de test), mais LAB et
+    BEAT en portent 42 %, et sur les pièces d'Hyperliquid il fait −0,72 pb (R448, arrêté). Sa version sur les perps
+    d'actions de trade.xyz (R451) tourne en papier.
+  - R547 teste l'écart de conception sur les perps d'actions (Kraken sans terme d'intérêt contre trade.xyz) sur
+    l'échantillon réservé de Kraken, jamais lu. L'accès EEE aux perps xStocks de Kraken n'est pas tranché.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
