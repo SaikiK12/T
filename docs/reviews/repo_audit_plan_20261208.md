@@ -199,6 +199,13 @@ skipped.** These are the first failures on record. No push ran the suite for two
   script keeps its refusal before its date. Mine, 3 h, written and dry-run before 12-13. The R510 date is the frozen
   PREREG's, quoted in STATUS (`docs/STATUS.md:557` says about 12-20) and in the decision page (`:38`, about 12-19).
 
+- **Done 2026-12-08:** `scripts/december_reads_backup.py` and `.github/workflows/claude-december-reads.yml` (daily at
+  09:47 UTC, 12-13 to 01-31, after the journal ticks). It counts each lane's scored days first and runs a read only
+  once its first look is reached, because the R510, R512, R514 and R521 scripts print interim statistics whenever
+  they run. It writes a read's JSON to `docs/reviews/december_reads/` only when the verdict is new, with a status of
+  dates, counts and verdict words. R546 stays manual. Dry run on 12-08 with the date set to 12-22: R510 19 scored
+  days, R512 18, R514 8, R521 16, so R514's 30-day read is likely in January, not on 12-20. Tests: 5 of 5.
+
 ### P0-7. A local server open to the network (V)
 - **The code.** `server.ts:21` binds `0.0.0.0`, and `server.ts:191` and `:220` are unauthenticated POST routes that
   start the paper traders. The dataset route is an allow-list (`:239-246`), so there is no path traversal.
