@@ -18,6 +18,10 @@ I checked myself on the PDF.
 - **Venues differ in this rule:** the floor (ι), the clamp, the interval (1, 4 or 8 hours), the outer cap. The lab's
   design-gap books are built on that difference (Kraken has no interest term; `docs/reviews/approach_20261124.md`
   §4). Each venue's rule page is read before its data (CLAUDE.md step 0, L077).
+  - **Measured 2026-12-08** (`docs/reviews/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
+    (178 contracts, 2025-11 .. 2026-11-18) show no pin at an interest level; the density passes through 1.25e-5
+    an hour without a step, BTC and ETH included. Kraken's cap moved from ±0.25% to ±0.5% an hour on 2026-06-02,
+    a rule change no lab page had recorded: histories that span June 2026 mix two cap regimes on small coins.
 
 ## 2. The best papers on the mechanism
 | Source | The result that matters | Where |
