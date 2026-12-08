@@ -496,7 +496,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (145)
+## Tools and everything else (146)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -541,6 +541,7 @@ line is the first line of the script's own docstring.
 - [`five_family_extension_lab.py`](five_family_extension_lab.py): Five-Family Quantitative Research Extension Lab & Unified Multi-Sleeve Allocator.
 - [`frozen_inputs_check.py`](frozen_inputs_check.py): Refuse a change that moves a file off a version that a frozen PREREG hashes (repo audit plan, critic CR-01, CR-24..29).
 - [`funding_events.py`](funding_events.py): Extreme-funding events on every Binance USD-M perp, as event legs for the qx engine (R273 fundext_v1).
+- [`gemini_intake.py`](gemini_intake.py): Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.

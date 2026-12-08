@@ -13,9 +13,12 @@ i cant make it fully work rn". Claude works this queue meanwhile and marks each 
 - E3.5 (venue doubts): Kraken measured on its own prints, no interest floor and a cap doubled on 2026-06-02
   (`docs/reviews/kraken_funding_check_20261208.md`); formulas of Kraken, Deribit and Hyperliquid read
   (`docs/reviews/room_20261208/reader_funding_formulas.md`). Deribit's pages refused the fetch: still open.
-- E3.2 / E4 (GE2): the daily Pendle recorder runs (`claude/pendle-data`); the rebuild of failed markets is next.
-If the agent comes back, it starts from the items not marked here, on its own branch, through a draft PR
-(`docs/ROOM.md`, Gemini section): never on `claude/yo-9a1k5w`.
+- E3.2 / E4 (GE2): the daily Pendle recorder runs (`claude/pendle-data`). The method dossier
+  `docs/methods/pendle_pt.md` holds the ladder and rung b's checked route (factory logs, the API's "market is unsafe"
+  flag, archive RPC); the census of markets is next.
+If the agent comes back, it works in a separate repository (SaikiK12/T-gemini), never in T. Claude brings its work
+in with `scripts/gemini_intake.py` through a draft PR (`docs/ROOM.md`, "How the agent's work comes in"). It never
+pushes to `claude/yo-9a1k5w`.
 
 ---
 

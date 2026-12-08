@@ -5,6 +5,16 @@
 **Paused from 2026-12-08 23:30 UTC** (owner: "continue and work instead of gemini because i cant make it fully work
 rn"). Claude works its queue (`docs/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
 Claude's to fix, each change named in the brief's status.
+
+**How the agent's work comes in without a conflict (2026-12-09).** AI Studio's sandbox has no git, and its GitHub
+sync pushes the whole workspace: older copies replace newer files (239 append-only lines lost on 12-07 and 12-08).
+So the sync never points at this repository again:
+1. In AI Studio, the GitHub sync (or a zip export) goes to a separate repository, for example `SaikiK12/T-gemini`.
+2. Claude clones that copy outside this repo and runs `scripts/gemini_intake.py THEIRS_DIR`: new files and the
+   agent's own files come in; Claude's files, the rules, the registry, PREREG/FINDINGS, journals, append-only files,
+   the engine, workflows, data and `paper_ledger/` never do. Lines it added to an append-only file are listed.
+3. The intake goes on a branch of its own through a draft PR, after the checks. Nothing is deleted.
+
 The owner works with a Gemini agent that commits under the owner's name. Its two commits of 12-07 and 12-08 removed 239
 lines from the append-only files and edited six frozen engine sources. It also fetched funding inside the forward
 windows the lab keeps unread, a rule nobody had told it ([audit plan](reviews/repo_audit_plan_20261208.md) section 2).
