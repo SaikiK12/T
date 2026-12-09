@@ -216,6 +216,28 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
   the decimals k as a fallback where the entry cannot be priced. On 148 measured book positions the two agree;
   R551 (`experiments/pendle_pt_fix_v1/`) re-runs R549 with that one change.
 
+### R551's rule as frozen, and its result (2026-12-09; supersedes the "rule kept" line above)
+- **The rule as frozen** (`experiments/pendle_pt_fix_v1/PREREG.md`): k is one of two candidates, {0, kd} with kd = SY
+  decimals − PT decimals. It is chosen by two entry reads, the value (log10 of W_entry / A₀) and the index (I × 10^k
+  nearest 1). When the two disagree or tie, the market takes the bound. Draft 3's round(log10) with a decimals fallback
+  was withdrawn after the first critic: on a normalised contract with no entry price it reproduced the rejected fix.
+- **Guards, each with its blind zone written** (L104):
+  - an E gate for gaps of 7 or more;
+  - a sensitivity re-decision for gaps of 1 to 6;
+  - a diff against R549's own statuses.
+- **Result: OPEN** (`experiments/pendle_pt_fix_v1/FINDINGS.md`).
+  - Promised 2.76 bp a day; reading 2 kept +0.84 (1x), reading 1 −14.36.
+  - Reading 1 is mostly 29 exits with no price, valued at 0, whose accounting value is 0.97-1.00.
+  - Priced losses: 6 positions on 4 issuers, all in the November 2025 wave.
+  - No forward lane is earned (R552 not opened).
+- **Rung status:**
+  - a+b answered at this filter for 2024-2026 Ethereum: below cash on the generous reading.
+  - c (forward) not earned.
+  - d (R550, the population failure rate) is next.
+  - e is new: select issuers by a hazard fitted on R550's population, then replay. Register row PT1.
+- **What R549's null could not do:** with a small fitted failure rate, more than 5% of null draws have no failure, so
+  the q95 is the promise itself. A next rung's null needs an upper tail that is not that point mass.
+
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).
 - Which accounting assets have a USD price series that covers their failure (DefiLlama or an on-chain oracle).
