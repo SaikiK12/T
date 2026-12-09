@@ -204,6 +204,18 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
 - **Next rung (d; first called c), named by the power table:** the issuer failure rate on a population of hundreds
   (DefiLlama's stablecoin series), which a book of 40-100 issuers cannot give.
 
+### R549 and R551: the unit of the exit (2026-12-09)
+- **R549 is an ARTIFACT** (`experiments/pendle_pt_v1/FINDINGS.md`). The exit value W = ratio / (index / 10¹⁸) ×
+  price assumed the SY's index is "asset per SY" in whole tokens. Standard SYs give it in asset base units ("exchangeRate
+  * syBalance / 1e18 must return the asset balance", `IStandardizedYield.sol`), so on 34 book markets W was 10², 10⁹
+  or 10¹² too large.
+- **No decimals field says which convention a contract follows.** xSolvBTC and RLP normalise their index although
+  their PT declares 8 and 6 decimals (L103). Pendle's raw arithmetic stays consistent either way: on twelve markets
+  the SY each YT holds covers the PT it owes (`experiments/pendle_pt_fix_v1/prefreeze/conservation_20261209.txt`).
+- **The rule kept for this method:** measure the unit per market at the entry, k = round(log10(W_entry / A₀)), with
+  the decimals k as a fallback where the entry cannot be priced. On 148 measured book positions the two agree;
+  R551 (`experiments/pendle_pt_fix_v1/`) re-runs R549 with that one change.
+
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).
 - Which accounting assets have a USD price series that covers their failure (DefiLlama or an on-chain oracle).
