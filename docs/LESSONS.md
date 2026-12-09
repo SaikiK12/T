@@ -11,6 +11,37 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L106 · 2026-12-09 · My own re-implementation of a guard missed what the guard sees; a draft written from memory needed six critics
+- **What happened.**
+  - **R550's drafts** ([critics 1-6](reviews/room_20261209/), [FINDINGS](../experiments/stable_failure_v1/FINDINGS.md)).
+    Six critics each found blocking items before the freeze, almost all of one kind: a rule sentence in the draft
+    that the code did not do, or did differently ("per issuer-year" against per coin; unquoted days; a hash row the
+    run never required).
+  - **R550's first FINDINGS** was kinder than the data in about ten places, again in the direction of a cleaner
+    story. A failing book coin (YU) sat outside the class through a chain prefix. A real depeg (eUSD v2, quotes at
+    0.41-0.69) was the main reading's miss, not the carry reading's false alarm; there the critic, too, was kinder
+    to the simpler reading. A second critic found five more blocking items: a money section the PREREG keeps off the
+    page, the eUSD quotes cited from a look no committed script printed, and "carry is the better reading" chosen
+    after the run (one coin makes the whole gap).
+  - **The population.** Set beside R551's positions, R550's book class holds one of the four issuers that cost the PT
+    book money (deUSD, through sdeUSD). The others are a wrapper, a prefixed address and two coins DefiLlama's
+    stablecoin list does not hold. The rate is right for the list and wrong for the book.
+  - **The repository move** ([page](reviews/repo_structure_20261209.md)). The Haiku architect marked 33 moves safe.
+    My planner found 4 blocked by pinned or append-only referrers and a name collision. The pre-commit frozen-inputs
+    check then refused a 5th: my pin list read only hash tables, and the check reads any line naming one path
+    beside a hash.
+- **What surprised me.** Each layer (architect, my planner, the hook) caught what the one before it could not. The
+  last word belonged to the guard the lab already had, not to the one I rebuilt for the job.
+- **What I do differently.**
+  - A bulk edit calls the repository's own guard functions (`frozen_inputs_check.frozen_map`,
+    `scripts/check_doc_links.py`), never a copy of their logic.
+  - Before a FINDINGS names a class's failures, I list the coins (or markets) that fail just outside the class and
+    just outside the rule (a prefix, a gap, a threshold), and read their raw series once.
+  - Before a measured rate is carried to a book, I check that the book's own losers are in the measured population.
+    The PREREG of a population measurement names the book's realized failures and says which of them it can see.
+- **CLAUDE.md:** the open step now points at the README tree and the link checker. The rest is L104's rule (a guard
+  states its blind zone) applied to my own tools.
+
 ## L105 · 2026-12-09 · The command test L102 asked for went stale on one lane and would have run the measurement on the next
 - **What happened.**
   - L102 made every runner's tests call the command itself from a shell. The test ran `run` on the real lane and

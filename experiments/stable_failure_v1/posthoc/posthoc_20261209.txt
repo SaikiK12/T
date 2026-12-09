@@ -1,0 +1,22 @@
+1. Book with the two prefixed addresses (YU 268 ethereum:, USDG 286 ink:):
+   main: 3/75.65 = 3.97% (Poisson 0.8%-11.6%, 35 coins)   (frozen: 2/74.22 = 2.69% (Poisson 0.3%-9.7%, 33 coins))
+   carry: 4/76.70 = 5.22% (Poisson 1.4%-13.4%, 35 coins)   (frozen: 3/75.27 = 3.99% (Poisson 0.8%-11.6%, 33 coins))
+   YU alone added: {'main': '3/74.30 = 4.04% (Poisson 0.8%-11.8%, 34 coins)', 'carry': '4/75.34 = 5.31% (Poisson 1.4%-13.6%, 34 coins)'}
+2. By first quote (book):
+   main: before 2024 0/47.66 = 0.00% (Poisson 0.0%-7.7%, 10 coins); 2024 on 2/26.56 = 7.53% (Poisson 0.9%-27.2%, 23 coins)
+   carry: before 2024 0/47.85 = 0.00% (Poisson 0.0%-7.7%, 10 coins); 2024 on 3/27.42 = 10.94% (Poisson 2.3%-32.0%, 23 coins)
+   all coins by first quote:
+   main: before 2024 24/185.76 = 12.92% (Poisson 8.3%-19.2%, 60 coins); 2024 on 14/115.19 = 12.15% (Poisson 6.6%-20.4%, 110 coins)
+   carry: before 2024 26/181.92 = 14.29% (Poisson 9.3%-20.9%, 60 coins); 2024 on 15/117.36 = 12.78% (Poisson 7.2%-21.1%, 110 coins)
+3. All coins without UST (id 3): 37/299.60 = 12.35% (Poisson 8.7%-17.0%, 169 coins)
+4. Single-print quote-stop failures (main): [('GYD', '185', '2026-01-31'), ('R', '115', '2023-11-16'), ('PUSD', '341', '2026-04-24')]
+   all coins, main, without them as failures: 35/300.95 = 11.63% (Poisson 8.1%-16.2%, 170 coins)
+5. All coins, main, leave one year out: {'2021': '12.4%', '2022': '12.1%', '2023': '11.9%', '2024': '14.3%', '2025': '12.5%', '2026': '12.8%'}
+6. Unquoted coin-years of measured coins 63.7: before the first price row (2020-12-30) 14.2, gaps 49.4
+7. Measured coins with a bare 0x address: 92 of 170, 184.5 of 301.0 coin-years, 18 of 38 failures; no address at all: 8
+8. Book coins failing at 0.95 only (main): [('GHO', '118', '2024-12-17'), ('DOLA', '15', '2021-09-16'), ('eUSD(v2)', '125', '2026-10-23')]
+9. eUSD(v2) id 125: 88 quoted days in all, first 2025-10-21 last 2026-12-09; from 2026-08-21 36 quoted days, min 0.415 max 0.995
+   quotes 2026-08-14..2026-09-15: [('2026-08-17', 1.024), ('2026-08-18', 1.025), ('2026-08-20', 0.861), ('2026-08-21', 0.415), ('2026-08-22', 0.527), ('2026-08-26', 0.532), ('2026-08-27', 0.534), ('2026-08-28', 0.528), ('2026-08-29', 0.493), ('2026-08-31', 0.609), ('2026-09-02', 0.686), ('2026-09-03', 0.686)]
+   book carry without eUSD: 2/74.61 = 2.68% (Poisson 0.3%-9.7%, 32 coins)
+   entry (supply >= $10m) of GHO 118 and DOLA 15: [('GHO', '2023-08-02'), ('DOLA', '2021-03-10')]
+   first quote back at or above 0.90 after 2026-08-21: 2026-10-27; quoted days below 0.90 from 2026-08-20 to then: 24
