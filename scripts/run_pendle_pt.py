@@ -27,7 +27,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -49,18 +49,20 @@ TVL_MIN, IMP_MIN, DTM_MIN = 2_500_000.0, 0.08, 30.0   # scripts/live_paper_trade
 COST_1X = 0.005                    # 50 bp a position: the agent's Ethereum round trip, live_paper_trader.py:372
 FLAG_IMPLIED, FLAG_DAYS = 0.08, 90
 LOSS_EVENT = 0.9
-BAR, CASH = 1.52, 1.13             # bp per capital-day: venue-risk break-even and cash (prove_best_edge.py:45-46)
+BAR, CASH = 1.52, 1.13             # bp per capital-day: venue-risk break-even and cash (prove_best_edge.py:44-45)
 EXP_LO = int(datetime(2023, 1, 1, tzinfo=timezone.utc).timestamp())
 EXP_HI = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp())   # expiry < 2026-12-01
 REDEEM_WAITS = (3600, 7 * 86400, 30 * 86400)   # first unpaused of these after expiry
 B_BOOT, SEED, TRIM = 10_000, 549, 10
-KNOWN = {"xusd", "deusd", "sdeusd", "usd0++", "usdx", "susdx"}   # outcomes known in kind before the freeze
+KNOWN = {"xusd", "deusd", "sdeusd", "usd0++", "usdx", "susdx", "usr", "wstusr"}   # outcomes known in kind before the freeze
 # One company under two labels, merged before the run from the labels and the yield tokens' own name() (2026-12-09):
 # merging only makes clusters larger, which widens the null.
 ALIASES = {"ethena (ethereal)": "ethena", "asymmetry": "asymmetry finance", "sky": "sky protocol",
            "frax finance": "frax", "token:sdeusd": "elixir", "token:stkwaethusdc.v1": "aave",
            "token:stkgho.v1": "aave", "token:aethusdg": "aave", "token:coreusdc": "upshift finance",
-           "token:roy-jt-apyusd": "royco apyusd", "token:roy-st-apyusd": "royco apyusd"}
+           "token:roy-jt-apyusd": "royco apyusd", "token:roy-st-apyusd": "royco apyusd",
+           # after critic 2 (2026-12-09), from the yield tokens' name(): Concrete's "ct" vaults, MEV Capital's two
+           "token:ctdefiusdt": "stable", "morpho (mev capital pt vault)": "midas"}
 DAY = 86400.0
 
 
@@ -93,7 +95,8 @@ def get_json(url, tries=4, pause=0.5, data=None):
 
 
 def cached(get, raw):
-    """A get that keeps every final response (not 0, 429 or 5xx) in `raw`, so a resumed run re-reads, never re-asks."""
+    """A get that keeps every 200 response in `raw`, so a resumed run re-reads it; anything else is asked again
+    (critic 2: a transient 403 or 404 must not be frozen into the run)."""
     raw.mkdir(parents=True, exist_ok=True)
 
     def g(url, data=None, **kw):
@@ -103,7 +106,7 @@ def cached(get, raw):
             d = json.loads(f.read_text())
             return d["status"], d["body"]
         status, body = get(url, data=data, **kw)
-        if status and status != 429 and status < 500:
+        if status == 200:
             f.write_text(json.dumps({"url": url, "data": text, "status": status, "body": body}))
         return status, body
     return g
@@ -239,6 +242,7 @@ def build_universe(census, lists, accounting, out, get=get_json):
             "expiry_utc": datetime.fromtimestamp(exp, timezone.utc).strftime("%Y-%m-%d"),
             "created_utc": r["created_utc"],
             "dup_key": f"{r['asset'].lower()}|{datetime.fromtimestamp(exp, timezone.utc):%Y-%m-%d}"})
+    merge_shared(keep)
     n = defaultdict(int)
     for k in keep:
         n[k["dup_key"]] += 1
@@ -251,19 +255,59 @@ def build_universe(census, lists, accounting, out, get=get_json):
     return keep
 
 
+def merge_shared(keep):
+    """One cluster for labels that share a yield token or a case-folded asset name (critic 2, B3): the label with the
+    most markets names it. Mechanical, and it only makes clusters larger, which widens the null."""
+    parent = {}
+
+    def find(x):
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+    first = {}
+    for k in keep:
+        find(k["issuer"])
+        for key in ("tok:" + k["yield_token"].lower() if k["yield_token"] else None, "asset:" + k["asset"].lower()):
+            if key is None:
+                continue
+            if key in first:
+                parent[find(k["issuer"])] = find(first[key])
+            else:
+                first[key] = k["issuer"]
+    size = defaultdict(int)
+    for k in keep:
+        size[k["issuer"]] += 1
+    groups = defaultdict(list)
+    for lab in size:
+        groups[find(lab)].append(lab)
+    name = {lab: max(g, key=lambda x: (size[x], x)) for g in groups.values() for lab in g}
+    for k in keep:
+        if name[k["issuer"]] != k["issuer"]:
+            k["issuer"], k["issuer_source"] = name[k["issuer"]], k["issuer_source"] + " (merged: shared token or asset)"
+    return keep
+
+
 # ---------------------------------------------------------------- one market
-def book_entry(u, rows):
-    """The book's entry (ts, implied, tvl, how) or None. One position per market: the first day the filter holds."""
+def book_entry(u, rows, unread=False):
+    """The book's entry (ts, implied, tvl, how) or None. One position per market: the first day the filter holds.
+
+    A market flagged in the census, or whose history does not come back whole now (`unread`: not 200, or fewer rows
+    than `total`), takes the bound instead (critic 2, B2): failing markets are the ones that error, so they must not
+    leave the book silently.
+    """
     exp = int(u["expiry_ts"])
-    for x in sorted(rows, key=lambda x: x["timestamp"]):
-        t = iso_ts(x["timestamp"])
-        imp, tvl = float(x.get("impliedApy") or 0.0), float(x.get("tvl") or 0.0)
-        if tvl >= TVL_MIN and imp >= IMP_MIN and (exp - t) / DAY >= DTM_MIN:
-            return t, imp, tvl, "filter"
-    if int(u["flagged"]):
+    if not unread:
+        for x in sorted(rows, key=lambda x: x["timestamp"]):
+            t = iso_ts(x["timestamp"])
+            imp, tvl = float(x.get("impliedApy") or 0.0), float(x.get("tvl") or 0.0)
+            if tvl >= TVL_MIN and imp >= IMP_MIN and (exp - t) / DAY >= DTM_MIN:
+                return t, imp, tvl, "filter"
+    if int(u["flagged"]) or unread:
         t = max(exp - FLAG_DAYS * DAY, iso_ts(u["created_utc"]))
         if (exp - t) / DAY >= DTM_MIN:
-            return int(t), FLAG_IMPLIED, None, "flag bound"
+            return int(t), FLAG_IMPLIED, None, "flag bound" if int(u["flagged"]) else "bound (history unread)"
     return None
 
 
@@ -288,11 +332,12 @@ def exit_value(u, get=get_json):
             out["exit_status"] = "no block"
             return out
         er, st = exchange_rate_at(sy, b, get), py_index_stored_at(yt, b, get)
-        idx = max(x for x in (er, st) if x is not None) if (er or st) else None
+        # both reads, or no index (critic 2, B1): one alone is the rule draft 1 rejected, or a lower bound on I
+        idx = max(er, st) if er is not None and st is not None else None
         a_t = price_at(u["asset_addr"], t, get)
         out.update(exit_ts=t, block=b, exchange_rate=er, py_stored=st, index=idx, a_exit=a_t)
-        if idx and er is not None:
-            out["v2"] = (a_t if a_t is not None else 1.0) * er / idx
+        if er is not None:   # generous: with no stored index, I = exchangeRate, its lowest value
+            out["v2"] = (a_t if a_t is not None else 1.0) * er / (idx or er)
         if is_paused(sy, b, get):
             out["exit_status"] = f"paused at +{wait // 3600}h"
             continue
@@ -312,10 +357,14 @@ def exit_value(u, get=get_json):
 
 
 def position(u, entry, a0, v, k=1):
-    """Return R, promised return R0 and face recovered E for one PT bought at `entry` and worth `v` USD at exit."""
+    """Return R, promised return R0 and face recovered E for one PT bought at `entry` and worth `v` USD at exit.
+
+    The price uses the days to expiry; the capital is held to the exit read (+1 h, or +7 d or +30 d after a pause).
+    """
     t, imp = entry[0], entry[1]
-    days = (int(u["expiry_ts"]) - t) / DAY
-    p0 = (1.0 + imp) ** (-days / 365.0)
+    tau = (int(u["expiry_ts"]) - t) / DAY
+    days = (int(u["exit_ts"]) - t) / DAY if str(u.get("exit_ts", "")) not in ("", "None") else tau
+    p0 = (1.0 + imp) ** (-tau / 365.0)
     c = 1.0 + k * COST_1X
     a = a0 if a0 else 1.0
     e = v / a
@@ -387,7 +436,8 @@ def null_draws(ps, b=B_BOOT, seed=SEED, target=BAR):
     simulation under a dependent null). The book's own positions, issuers, prices and days are kept; each issuer
     fails independently with probability q0, a failed issuer's positions are hit with probability s, and a hit loses
     a severity drawn from those seen (or U(0.5, 0.99)). q0 makes the expected yield equal `target`.
-    Returns (draws, q0, model); draws is None when q0 falls outside [0, 1].
+    When q0 > 1 (hits too sparse), s is set to 1 and q0 fitted again. Returns (draws, q0, model); draws is None
+    when q0 still falls outside [0, 1], as when the promised yield is below `target`.
     """
     import numpy as np
     m = null_model(ps)
@@ -401,20 +451,24 @@ def null_draws(ps, b=B_BOOT, seed=SEED, target=BAR):
     r0 = sum(p["r0"] for p in ps)
     sev = np.array(m["severities"]) if m["severities"] else None
     mean_l = float(sev.mean()) if sev is not None else 0.745
+    m["s_null"] = m["s"]
     q0 = (1e4 * r0 / d - target) / (1e4 * m["s"] * mean_l * w.sum() / d)
+    if q0 > 1.0:   # hits too sparse to reach the bar even if every issuer failed (critic 2, B4): a failed issuer
+        m["s_null"] = 1.0   # loses every position, the widest null of this family, and q0 is fitted again
+        q0 = (1e4 * r0 / d - target) / (1e4 * mean_l * w.sum() / d)
     if not 0.0 <= q0 <= 1.0:
         return None, q0, m
     fail = rng.random((b, len(iss))) < q0
-    hit = fail[:, idx] & (rng.random((b, len(ps))) < m["s"])
+    hit = fail[:, idx] & (rng.random((b, len(ps))) < m["s_null"])
     lv = sev[rng.integers(0, len(sev), (b, len(ps)))] if sev is not None else rng.uniform(0.5, 0.99, (b, len(ps)))
     draws = 1e4 * (r0 - (hit * lv * w).sum(axis=1)) / d
     return [float(x) for x in draws], q0, m
 
 
-def decide(y1, null1, y2, null2, top1, l2o1):
+def decide(y1, null1, y2, null2, top1, l2o1, y_prom):
     """The truth table in the PREREG. PROMISING on the bound reading (v1): above the null's 95th percentile, and the
     top-trimmed and leave-two-issuers-out yields at the bar. CLOSED on the generous reading (v2): below the null's
-    5th percentile. OPEN otherwise. A null that cannot be built (q0 outside [0, 1]) is named in the verdict.
+    5th percentile, or a promised yield (the book with no loss) below the bar. OPEN otherwise.
     """
     thr1 = quantile(null1, 0.95) if null1 else None
     low2 = quantile(null2, 0.05) if null2 else None
@@ -422,7 +476,7 @@ def decide(y1, null1, y2, null2, top1, l2o1):
         return "PROMISING", thr1, low2
     if low2 is not None and y2 < low2:
         return "CLOSED", thr1, low2
-    if null2 is None and y2 < BAR:
+    if y_prom < BAR:
         return "CLOSED (promised yield below the bar)", thr1, low2
     return "OPEN", thr1, low2
 
@@ -436,15 +490,22 @@ def face_stats(fs):
             "shortfall": sum(max(0.0, 1 - f) for f in fs) / len(fs)}
 
 
+def in_book(r):
+    """A book position: an entry, on a token accounting asset (type 0). The 6 LP accounting assets (type 1) are out by
+    rule (critic 2, B5): their value rides an AMM pool, not an issuer's peg. They stay in markets.csv."""
+    return r["entry_ts"] != "" and str(r["asset_type"]) == "0"
+
+
 def summarise(recs):
     """Everything the PREREG reports, from the per-market records."""
     s = {}
+    book = [r for r in recs if in_book(r)]
     for reading in ("v1", "v2"):
         for k in (1, 2, 3):
             ps = [dict(position(r, (r["entry_ts"], r["implied"]), r["a0"], r[reading], k), issuer=r["issuer"],
                        market=r["market"], year=r["expiry_utc"][:4], known=int(r["known_failure"] or 0),
                        flag=r["entry_how"])
-                  for r in recs if r["entry_ts"] != ""]
+                  for r in book]
             s[f"{reading}_{k}x"] = ps
     ps1, ps2 = s["v1_1x"], s["v2_1x"]
     d1, d2 = boot(ps1), boot(ps2)
@@ -452,29 +513,38 @@ def summarise(recs):
     n2, q2, m2 = null_draws(ps2)
     l2o, top_issuers = leave_out(ps1)
     y1, y2 = y_bp(ps1), y_bp(ps2)
-    verdict, thr1, low2 = decide(y1, n1, y2, n2, top_trim(ps1), l2o)
+    verdict, thr1, low2 = decide(y1, n1, y2, n2, top_trim(ps1), l2o, y_bp(ps1, "r0"))
     ev = [p for p in ps1 if p["e"] < LOSS_EVENT]
     out = {
         "verdict": verdict, "n_positions": len(ps1), "n_issuers": len(by_issuer(ps1)),
         "n_flag_bound": sum(p["flag"] == "flag bound" for p in ps1),
+        "n_history_unread": sum(p["flag"] == "bound (history unread)" for p in ps1),
+        "n_lp_or_untyped_with_entry": sum(1 for r in recs if r["entry_ts"] != "" and not in_book(r)),
+        "exit_status_counts": dict(sorted(Counter(r.get("exit_status", "") for r in book).items())),
+        "n_a0_missing": sum(1 for r in book if r["a0"] is None),
+        "n_index_above_rate": sum(1 for r in book if r.get("py_stored") not in ("", None) and
+                                  r.get("exchange_rate") not in ("", None) and r["py_stored"] > r["exchange_rate"]),
+        "stale_mark_check": [{"market": r["market"], "p_yield": r.get("p_yield"), "p_yield_7d": r["p_yield_7d"]}
+                             for r in book if r.get("p_yield_7d") not in ("", None)],
         "y_book_1x": {"v1": y1, "v2": y2}, "threshold_v1": thr1, "null_low_v2": low2,
-        "null_v1": {"q0": q1, "s": m1["s"], "failed_issuers": m1["failed_issuers"], "issuers": m1["issuers"],
-                    "n_severities": len(m1["severities"])},
-        "null_v2": {"q0": q2, "s": m2["s"], "failed_issuers": m2["failed_issuers"], "issuers": m2["issuers"],
-                    "n_severities": len(m2["severities"])},
+        "null_v1": {"q0": q1, "s": m1["s"], "s_null": m1.get("s_null"), "failed_issuers": m1["failed_issuers"],
+                    "issuers": m1["issuers"], "n_severities": len(m1["severities"])},
+        "null_v2": {"q0": q2, "s": m2["s"], "s_null": m2.get("s_null"), "failed_issuers": m2["failed_issuers"],
+                    "issuers": m2["issuers"], "n_severities": len(m2["severities"])},
         "boot_v1": {q: quantile(d1, q) for q in (0.025, 0.05, 0.5, 0.95, 0.975)},
         "boot_v2": {q: quantile(d2, q) for q in (0.025, 0.05, 0.5, 0.95, 0.975)},
         "y_book_by_cost": {f"{r}_{k}x": y_bp(s[f"{r}_{k}x"]) for r in ("v1", "v2") for k in (1, 2, 3)},
         "y_promised_1x": y_bp(ps1, "r0"), "y_loss_1x_v1": y_bp(ps1, "loss"), "y_loss_1x_v2": y_bp(ps2, "loss"),
         "top_trim_v1": top_trim(ps1), "trim_both_v1": two_sided_trim(ps1), "leave_two_out_v1": l2o,
         "leave_two_out_issuers": top_issuers,
-        "y_without_flag_bound_v1": y_bp([p for p in ps1 if p["flag"] != "flag bound"]),
+        "y_without_flag_bound_v1": y_bp([p for p in ps1 if p["flag"] == "filter"]),
         "y_without_known_v1": y_bp([p for p in ps1 if not p["known"]]),
-        "i_bar": (sum(r["implied"] for r in recs if r["entry_ts"] != "") / len(ps1)) if ps1 else None,
+        "i_bar": (sum(r["implied"] for r in book) / len(ps1)) if ps1 else None,
         "tau_bar_years": (sum(p["days"] for p in ps1) / len(ps1) / 365.0) if ps1 else None,
         "h_book_v1": (len(ev) / len(ps1)) if ps1 else None,
         "L_book_v1": (sum(1 - p["e"] for p in ev) / len(ev)) if ev else 0.0,
-        "positions_without_exit_price": sum(1 for r in recs if r["entry_ts"] != "" and r["v1"] != r["v2"]),
+        "positions_readings_differ": sum(1 for r in book if r["v1"] != r["v2"]),
+        "positions_v2_at_par": sum(1 for r in book if r.get("v2_par")),
         "universe": {"v1": face_stats([r["v1"] for r in recs if r["asset_type"] == "0"]),
                      "v2": face_stats([r["v2"] for r in recs if r["asset_type"] == "0" and r["v2"] is not None])},
         "cash_bp_day": CASH, "bar_bp_day": BAR,
@@ -501,12 +571,12 @@ def summarise(recs):
 MCOLS = ["market", "issuer", "asset", "known_failure", "listed", "flagged", "asset_type", "expiry_utc", "expiry_ts",
          "hist_status",
          "hist_rows", "hist_total", "entry_how", "entry_ts", "implied", "tvl", "a0", "exit_status", "exit_ts", "block",
-         "exchange_rate", "py_stored", "index", "ratio", "p_yield", "a_exit", "v1", "v2"]
+         "exchange_rate", "py_stored", "index", "ratio", "p_yield", "a_exit", "v1", "v2", "v2_par", "p_yield_7d"]
 
 
 def market_record(u, get):
     status, msg, rows, total = history(u["market"], get)
-    entry = book_entry(u, rows)
+    entry = book_entry(u, rows, unread=status != 200 or len(rows) < total)
     rec = {k: u.get(k, "") for k in ("market", "issuer", "asset", "known_failure", "listed", "flagged", "asset_type",
                                      "expiry_utc", "expiry_ts")}
     rec.update(hist_status=status, hist_rows=len(rows), hist_total=total, entry_how="", entry_ts="", implied="",
@@ -515,6 +585,10 @@ def market_record(u, get):
         rec.update(entry_ts=entry[0], implied=entry[1], tvl=entry[2] if entry[2] is not None else "",
                    entry_how=entry[3], a0=price_at(u["asset_addr"], entry[0], get))
     rec.update(exit_value(u, get))
+    rec["p_yield_7d"] = ""
+    a0 = rec["a0"] if rec["a0"] not in ("", None) else 1.0
+    if entry and rec["exit_status"] == "ok" and rec["v1"] / a0 < LOSS_EVENT:   # a hit: is the +1 h mark stale?
+        rec["p_yield_7d"] = price_at(u["yield_token"], int(rec["exit_ts"]) + 7 * 86400, get)
     return rec
 
 
@@ -547,14 +621,15 @@ def compute(lane, get):
         recs.append(market_record(u, get))
         if i % 25 == 0:
             print(f"{i}/{len(uni)} {u['market']} {u['asset']}", flush=True)
+    for r in recs:
+        r["a0"] = r["a0"] if r["a0"] not in ("", None) else None
+        r["v2_par"] = int(r["v2"] is None)
+        if r["v2"] is None:   # nothing on chain could be read: the generous reading keeps the promise, par
+            r["v2"] = 1.0
     with open(res / "markets.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=MCOLS, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(recs)
-    for r in recs:
-        r["a0"] = r["a0"] if r["a0"] not in ("", None) else None
-        if r["v2"] is None:   # nothing on chain could be read: the generous reading keeps the promise, par
-            r["v2"], r["exit_status"] = 1.0, r["exit_status"] + "; v2 at par"
     out, rows = summarise(recs)
     with open(res / "by_year.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")

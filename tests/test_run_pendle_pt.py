@@ -84,6 +84,14 @@ class FetchTests(unittest.TestCase):
             self.assertEqual(rp.price_at("0xabc", 7, get=g), 2.0)
             self.assertEqual(c.calls, 1)
 
+    def test_cache_keeps_only_200(self):
+        c = Chain()
+        with tempfile.TemporaryDirectory() as d:
+            g = rp.cached(c, Path(d))
+            self.assertEqual(rp.history("0xgone", get=g)[0], 404)
+            self.assertEqual(rp.history("0xgone", get=g)[0], 404)
+            self.assertEqual(c.calls, 2)                          # a 404 is asked again on resume
+
     def test_run_refuses_before_the_freeze(self):
         with tempfile.TemporaryDirectory() as d:
             lane = Path(d)
@@ -100,6 +108,13 @@ class ExitTests(unittest.TestCase):
         self.assertAlmostEqual(out["index"], 1.1)
         self.assertAlmostEqual(out["v1"], 1 / 1.1)     # 1/exchangeRate alone would show 1.25 and hide the loss
         self.assertEqual(out["exit_status"], "ok")
+
+    def test_index_needs_both_reads(self):
+        c = chain_for(er=0.8, stored=1.2, price=1.0)
+        del c.state[("0xyt", rp.SEL_PY_STORED)]                # pyIndexStored reverts
+        out = rp.exit_value(market(), get=c)
+        self.assertEqual((out["exit_status"], out["v1"]), ("no index", 0.0))   # not 1/0.8 = 1.25 above par
+        self.assertAlmostEqual(out["v2"], 1.0)                 # generous: I = exchangeRate
 
     def test_frozen_rate_failure_is_seen_through_the_price(self):
         out = rp.exit_value(market(), get=chain_for(er=1.266, stored=1.266, price=0.05))
@@ -139,6 +154,22 @@ class RuleTests(unittest.TestCase):
         self.assertIsNone(rp.book_entry(market(expiry_ts=exp), rows[3:]))
         f = rp.book_entry(market(expiry_ts=exp, flagged=1, created_utc="2020-01-01T00:00:00Z"), [])
         self.assertEqual((round((exp - f[0]) / 86400), f[1], f[3]), (90, 0.08, "flag bound"))
+        g = rp.book_entry(market(expiry_ts=exp, created_utc="2020-01-01T00:00:00Z"), rows, unread=True)
+        self.assertEqual((round((exp - g[0]) / 86400), g[1], g[3]), (90, 0.08, "bound (history unread)"))
+
+    def test_history_that_errors_keeps_the_market_in_the_book(self):
+        exp = 1_750_000_000
+        c = chain_for(er=1.0, stored=1.0, price=0.1)
+        rec = rp.market_record(market(expiry_ts=exp, created_utc="2020-01-01T00:00:00Z"), c)   # history 404
+        self.assertEqual((rec["entry_how"], rec["implied"]), ("bound (history unread)", 0.08))
+        self.assertNotEqual(rec["p_yield_7d"], "")             # a hit: the +7 d mark is read
+        day = lambda k: __import__("datetime").datetime.fromtimestamp(exp - k * 86400,  # noqa: E731
+                                                                       rp.timezone.utc).isoformat()
+        c.hist["0xm"] = [{"timestamp": day(99), "impliedApy": 0.12, "tvl": 3e6}]
+        short = lambda url, data=None, **kw: ((200, {"total": 5, "results": c.hist["0xm"]})  # noqa: E731
+                                              if "historical-data" in url else c(url, data=data))
+        rec = rp.market_record(market(expiry_ts=exp, created_utc="2020-01-01T00:00:00Z"), short)
+        self.assertEqual(rec["entry_how"], "bound (history unread)")   # 1 row of 5
 
     def test_decomposition_is_exact(self):
         ps = [dict(rp.position(market(), (1_750_000_000 - 200 * 86400, 0.12), 1.0, v), issuer="a")
@@ -148,12 +179,13 @@ class RuleTests(unittest.TestCase):
 
     def test_truth_table(self):
         null = [1.0 + i / 100 for i in range(101)]          # q05 1.05, q95 1.95
-        self.assertEqual(rp.decide(3.0, null, 3.0, null, 3.0, 3.0)[0], "PROMISING")
-        self.assertEqual(rp.decide(0.5, null, 0.6, null, 0.5, 0.5)[0], "CLOSED")
-        self.assertEqual(rp.decide(1.5, null, 1.5, null, 1.5, 1.5)[0], "OPEN")
-        self.assertEqual(rp.decide(3.0, null, 3.0, null, 1.0, 3.0)[0], "OPEN")      # carried by its winners
-        self.assertEqual(rp.decide(3.0, null, 3.0, null, 3.0, 1.0)[0], "OPEN")      # carried by two issuers
-        self.assertTrue(rp.decide(1.0, None, 1.0, None, 1.0, 1.0)[0].startswith("CLOSED (promised"))
+        self.assertEqual(rp.decide(3.0, null, 3.0, null, 3.0, 3.0, 4.0)[0], "PROMISING")
+        self.assertEqual(rp.decide(0.5, null, 0.6, null, 0.5, 0.5, 3.0)[0], "CLOSED")
+        self.assertEqual(rp.decide(1.5, null, 1.5, null, 1.5, 1.5, 3.0)[0], "OPEN")
+        self.assertEqual(rp.decide(3.0, null, 3.0, null, 1.0, 3.0, 4.0)[0], "OPEN")      # carried by its winners
+        self.assertEqual(rp.decide(3.0, null, 3.0, null, 3.0, 1.0, 4.0)[0], "OPEN")      # carried by two issuers
+        self.assertTrue(rp.decide(1.0, None, 1.0, None, 1.0, 1.0, 1.4)[0].startswith("CLOSED (promised"))
+        self.assertEqual(rp.decide(1.0, None, 1.0, None, 1.0, 1.0, 2.0)[0], "OPEN")      # no null, promise above
 
     def test_null_is_centred_on_the_bar(self):
         exp = 1_750_000_000
@@ -166,6 +198,16 @@ class RuleTests(unittest.TestCase):
         self.assertGreater(rp.quantile(draws, 0.95), rp.BAR)
         low = [dict(rp.position(market(), (exp - 150 * 86400, 0.02), 1.0, 1.0), issuer="a")]
         self.assertIsNone(rp.null_draws(low)[0])            # promised below the bar: no null to build
+
+    def test_sparse_hits_widen_the_null(self):
+        exp = 1_750_000_000
+        ps = [dict(rp.position(market(), (exp - 150 * 86400, 0.12), 1.0, 0.3 if k == 0 else 1.0),
+                   issuer="big" if k < 60 else f"i{k}") for k in range(120)]   # one hit among 60 positions
+        draws, q0, m = rp.null_draws(ps, b=4000)
+        self.assertAlmostEqual(m["s"], 1 / 60)
+        self.assertEqual(m["s_null"], 1.0)                     # s = 1/60 could not reach the bar: q0 would be > 1
+        self.assertTrue(0 < q0 <= 1)
+        self.assertAlmostEqual(sum(draws) / len(draws), rp.BAR, delta=0.2)
 
     def test_bootstrap_is_paired_and_fixed(self):
         ps = [dict(rp.position(market(), (1_750_000_000 - 100 * 86400, 0.1), 1.0, v), issuer=i)
@@ -185,9 +227,11 @@ class SummaryTests(unittest.TestCase):
                          "entry_ts": exp - 120 * 86400, "implied": 0.12, "a0": None, "v1": v,
                          "v2": v if k != 5 else 1.0})
         recs[5]["v1"] = 0.0                                   # a missing price: 0 in reading 1, par in reading 2
+        recs.append(dict(recs[0], market="0xlp", issuer="lp", asset_type="1", v1=0.0, v2=0.0))   # LP: out
         out, rows = rp.summarise(recs)
         self.assertEqual(out["n_positions"], 40)
-        self.assertEqual(out["positions_without_exit_price"], 1)
+        self.assertEqual(out["n_lp_or_untyped_with_entry"], 1)
+        self.assertEqual(out["positions_readings_differ"], 1)
         self.assertAlmostEqual(out["y_book_1x"]["v1"], out["y_promised_1x"] - out["y_loss_1x_v1"])
         self.assertGreater(out["y_without_known_v1"], out["y_book_1x"]["v1"])   # one known failure removed
         self.assertEqual(out["null_v1"]["failed_issuers"], 2)                    # i1 (missing price), i2
@@ -196,6 +240,18 @@ class SummaryTests(unittest.TestCase):
 
 
 class UniverseTests(unittest.TestCase):
+    def test_labels_sharing_a_token_or_asset_merge(self):
+        keep = [{"issuer": "maple", "asset": "syrupUSDC", "yield_token": "0x1", "issuer_source": "list protocol"},
+                {"issuer": "maple", "asset": "syrupUSDC", "yield_token": "0x1", "issuer_source": "list protocol"},
+                {"issuer": "syrup.fi", "asset": "syrupUSDC", "yield_token": "0x2", "issuer_source": "list protocol"},
+                {"issuer": "fluid", "asset": "fGHO", "yield_token": "0x3", "issuer_source": "list protocol"},
+                {"issuer": "flux", "asset": "fUSDC", "yield_token": "0x4", "issuer_source": "list protocol"},
+                {"issuer": "fluid", "asset": "fUSDC2", "yield_token": "0x4", "issuer_source": "list protocol"},
+                {"issuer": "solo", "asset": "x", "yield_token": "", "issuer_source": "yield token"}]
+        got = [k["issuer"] for k in rp.merge_shared(keep)]
+        self.assertEqual(got, ["maple", "maple", "maple", "fluid", "fluid", "fluid", "solo"])
+        self.assertTrue(keep[2]["issuer_source"].endswith("(merged: shared token or asset)"))
+
     def test_universe_rule(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
