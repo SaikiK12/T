@@ -47,6 +47,8 @@ not a blind test. Everything is R549's frozen rule (`experiments/pendle_pt_v1/PR
     k = SY decimals − PT decimals (the PT's decimals are the SY's `assetInfo` decimals). Every measured book market
     followed it (148 of 148, 27 of them non-zero; table below). The measured k wins where both exist, and the run
     counts where they differ (`n_measured_differs_from_decimals_book`).
+  - **A market with no entry** is outside the book. Only the universe's context statistics (`universe`, and the
+    by-year `h_universe_v1`, `L_universe_v1`) read its value, so it takes the decimals k ("no entry; decimals").
   - **With neither** (no W at entry and a decimals read missing): the unit is unknown. Reading 1 is 0 (status "units
     unread"); reading 2 is the accounting value, or par if nothing was read.
   - **Why not the bound for every unmeasured market.** 55 of the 203 book positions have no W at the entry, mostly
@@ -82,6 +84,10 @@ Made on 2026-12-09 by `prefreeze/entry_units.py` with the runner's `entry_units`
 
 ## Unchanged from R549 (its PREREG, cited by section)
 - **Universe:** `universe.csv`, a byte copy of R549's (same sha256 d5ad4111…).
+- **End to end before the freeze** (L102, L103): `run_pendle_pt_fix.run` on a scratch lane holding only the two
+  outside markets (xSolvBTC, RLP), through the extraction, the patched record, `compute` and `summarise`. Both units
+  were measured at k = 0 where the decimals said 10 and 12, and both PTs came out at par against their asset at exit
+  (V / A_exit 1.002 and 0.997). No universe market was valued.
 - **Data, history, the exit reads, the pause waits, the two readings, the marks:** R549's "Data" and "The exit"
   sections. Every R549 response is re-read from its cache (`experiments/pendle_pt_v1/results/raw.tar.gz`, extracted
   into `results/raw/`), never asked again; only reads R549 lacks go to the network: the entry reads above and the

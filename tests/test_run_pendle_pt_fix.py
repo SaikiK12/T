@@ -97,8 +97,15 @@ class FixTests(unittest.TestCase):
         c = chain_units(int(1.0 * E18), price=1.0)
         c.hist = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.01, "tvl": 5e6}]}
         rec = fix.market_record(market(), c)
-        self.assertEqual((rec["entry_ts"], rec["units_how"]), ("", "no entry"))
+        self.assertEqual((rec["entry_ts"], rec["units_how"]), ("", "no entry; units unread"))
         self.assertFalse(rp.in_book(rec))
+
+    def test_no_entry_takes_the_decimals_for_the_universe_context(self):
+        c = chain_units(1_084_000, price=1.084, pt_dec=6)
+        c.hist = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.01, "tvl": 5e6}]}
+        rec = fix.market_record(market(), c)
+        self.assertEqual((rec["units_k"], rec["units_how"]), (12, "no entry; decimals"))
+        self.assertAlmostEqual(rec["v1"], 1.0)
 
     def test_a_failed_entry_read_stops_the_run(self):
         c = chain_units(1_084_000, price=1.084)

@@ -10,14 +10,16 @@ The change (R549's FINDINGS, then the contract code; experiments/pendle_pt_fix_v
 - So the unit is measured, at the entry, from the same formula: k = round(log10(W_entry / a0)), with W_entry read
   at the entry block exactly as R549 reads the exit, and a0 R549's asset price at the entry. Every exit value that
   goes through W is divided by 10^k. The unitless reading (A x exchangeRate / I) is unchanged.
+- A market with no entry is outside the book; only the universe's context statistics read its value, with the
+  decimals rule below.
 - No W at the entry (a read missing, previewRedeem reverting, no price at entry): k falls back to the decimals rule,
   k = SY decimals - PT decimals, which every measured market of this universe followed (148 of 148 before the
   freeze, 27 of them non-zero). With neither, the unit is unknown: reading 1 takes the bound (0, "units unread")
   and reading 2 the unitless value, or par when nothing was read.
 
 Everything else is R549's code, called as it is: the universe, the entry, the readings, the null, the decision.
-The run re-reads R549's cached responses (results/raw.tar.gz of pendle_pt_v1, hashed in the PREREG) and asks the
-network only for what they lack (the entry reads).
+The run re-reads R549's cached responses (results/raw.tar.gz of pendle_pt_v1) and the entry reads made before the
+freeze (prefreeze/entry_cache.tar.gz), both hashed in the PREREG, and asks the network only for what they lack.
 
 usage (from the repo root): python scripts/run_pendle_pt_fix.py run | resume
 """
@@ -35,6 +37,7 @@ import run_pendle_pt as rp  # noqa: E402
 
 LANE = ROOT / "experiments" / "pendle_pt_fix_v1"
 R549_RAW = ROOT / "experiments" / "pendle_pt_v1" / "results" / "raw.tar.gz"
+ENTRY_CACHE = LANE / "prefreeze" / "entry_cache.tar.gz"   # the entry reads made before the freeze, disclosed there
 AMBIGUOUS = 0.3   # |log10(W_entry / a0) - k| above this is reported (a factor of 2 from a power of ten)
 UCOLS = ["units_k", "units_kdec", "units_log10", "units_how", "w_entry", "entry_block"]
 LLAMA_BLOCK = "https://coins.llama.fi/block/ethereum/{ts}"
@@ -113,26 +116,27 @@ def market_record(u, get):
         rec.update(entry_ts=entry[0], implied=entry[1], tvl=entry[2] if entry[2] is not None else "",
                    entry_how=entry[3], a0=rp.price_at(u["asset_addr"], entry[0], get))
     rec.update(rp.exit_value(u, get))
+    sg = strict(get)
+    kd = decimals_k(u, sg)
     if entry:
-        sg = strict(get)
         k, lg, how, w, b = entry_units(u, entry[0], rec["a0"], sg)
-        kd = decimals_k(u, sg)
         if k is None and kd is not None:
             k, how = kd, "decimals" + how[len("units unread"):]
-        rec.update(units_k="" if k is None else k, units_kdec="" if kd is None else kd,
-                   units_log10="" if lg is None else lg, units_how=how,
-                   w_entry="" if w is None else w, entry_block="" if b is None else b)
-        if str(rec["exit_status"]).startswith("ok"):          # the value went through W: rescale it
-            if k is None:
-                rec["v1"] = 0.0                                  # the bound: a unit unknown is a value unknown
-                er, idx = rec["exchange_rate"], rec["index"]
-                rec["v2"] = ((rec["a_exit"] if rec["a_exit"] is not None else 1.0) * er / idx
-                             if er not in ("", None) and idx else None)
-                rec["exit_status"] = "units unread"
-            else:
-                rec["v1"] = rec["v2"] = rec["v1"] / 10.0 ** k
-    else:
-        rec["units_how"] = "no entry"
+    else:   # outside the book: only the universe's context statistics read it, so the decimals rule alone
+        k, lg, w, b = kd, None, None, None
+        how = "no entry; decimals" if kd is not None else "no entry; units unread"
+    rec.update(units_k="" if k is None else k, units_kdec="" if kd is None else kd,
+               units_log10="" if lg is None else lg, units_how=how,
+               w_entry="" if w is None else w, entry_block="" if b is None else b)
+    if str(rec["exit_status"]).startswith("ok"):          # the value went through W: rescale it
+        if k is None:
+            rec["v1"] = 0.0                                  # the bound: a unit unknown is a value unknown
+            er, idx = rec["exchange_rate"], rec["index"]
+            rec["v2"] = ((rec["a_exit"] if rec["a_exit"] is not None else 1.0) * er / idx
+                         if er not in ("", None) and idx else None)
+            rec["exit_status"] = "units unread"
+        else:
+            rec["v1"] = rec["v2"] = rec["v1"] / 10.0 ** k
     rec["p_yield_7d"] = ""
     a0 = rec["a0"] if rec["a0"] not in ("", None) else 1.0
     if entry and str(rec["exit_status"]).startswith("ok") and rec["v1"] / a0 < rp.LOSS_EVENT:   # a hit: stale mark?
@@ -173,8 +177,10 @@ def run(lane=LANE, resume=False, get=rp.get_json):
             raise SystemExit("resume continues a started run that has no summary yet")
     else:
         rp.start_read(res)
-        with tarfile.open(R549_RAW) as t:          # R549's cached responses, re-read, never re-asked
-            t.extractall(res, filter="data")
+        for cache in (R549_RAW, lane / "prefreeze" / ENTRY_CACHE.name):   # re-read, never re-asked
+            if cache.exists():
+                with tarfile.open(cache) as t:
+                    t.extractall(res, filter="data")
     recs = []
     orig = rp.market_record
 
