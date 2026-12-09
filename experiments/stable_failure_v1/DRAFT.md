@@ -292,7 +292,7 @@ a book with no match), plus the refusal before the freeze.
 | missing blind zones (gap inside a run, repricing, constant feed, halts, quotes ending before entry, failures before the price rows) | Added |
 | window end, chain not compared | Written |
 
-21 tests: those above, plus the unquoted days of a fresh and a stale coin, a non-finite price, the first non-empty
+Then 21 tests: those above, plus the unquoted days of a fresh and a stale coin, a non-finite price, the first non-empty
 history, and a changed base map.
 
 ## Answers to the fifth critic (the draft-4 fix)
@@ -308,7 +308,8 @@ history, and a changed base map.
 | no test of the base-address refusal | Test added |
 | the commit trailer | No change: the trailer follows this session's attribution instruction |
 
-23 tests.
+23 tests. The sixth read (`docs/reviews/room_20261209/critic6_r550_draft.md`) found no blocking item; its
+minors are applied (the test count, the refusal message pinned, the room pages listed one by one in the Inputs table).
 
 ## Open before the freeze
 - The fifth critic's report, saved (`docs/reviews/room_20261209/critic5_r550_draft.md`).

@@ -260,8 +260,9 @@ class EndToEndTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             bm = Path(d) / "base_map.csv"
             bm.write_text("asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,ethereum:0xabc,B,e,1\n")
-            with self.assertRaises(SystemExit):
+            with self.assertRaises(SystemExit) as e:
                 sf.load_book_addresses(bm)
+            self.assertIn("base addresses not in the form", str(e.exception))
 
     def test_run_refuses_a_changed_base_map(self):
         with tempfile.TemporaryDirectory() as d:
