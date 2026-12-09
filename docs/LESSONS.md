@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L107 · 2026-12-09 · The bounce the taker pays is the maker's income; a maker rule's t measures nothing
+- **What happened.** R553 ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)) replayed GE1's LST discount at
+  maker fills on Binance's 1-minute candles. The 12-08 taker pilot had left it "leaning closed at retail fees". The
+  frozen rule read PASS on three of four rows: BNSOL/SOL -30/0 nets +0.92 bp a day at 7.5 bp a side, and every row is
+  at or below zero at 2x.
+- **What surprised me.**
+  - The pilot found 48-60% of the close-basis gross was the bid-ask bounce and read it as an artifact. A resting
+    quote earns that bounce instead of paying it. The same fact closed one rung and opened the next.
+  - Each maker trip's gross is fixed at X − E, so trips barely differ and the frozen t came out at 26 to 68. The t
+    measured how little trips differ, not how sure the yield is. The real uncertainty is how many fills come and
+    whether they are full: a Poisson SE on the count gives t 1.6 against the bar on WBETH, and only half to
+    two-thirds of fills had a stake's worth traded through in their minute.
+  - Two seal breaks were caught before the freeze, one by a test and one by the critic. My window-end constant was
+    six days into the sealed window, caught by a unit test that printed the date. The data check hashed the sealed
+    files' bytes, caught by the critic.
+- **What I do differently.**
+  - A maker or fixed-margin rule gates on the count of fills (Poisson SE against the bar) and on the size traded
+    through, never on the per-trip t.
+  - Every time constant gets a test that prints it as a date.
+  - A check of the data obeys the same seal as the loader.
+- **CLAUDE.md:** none new. "A method is a ladder; a null closes its rung only" (rule 16) is what kept the lane open.
+  The seal-break items are L104's blind-zone rule applied to my own guard.
+
 ## L105 · 2026-12-09 · The command test L102 asked for went stale on one lane and would have run the measurement on the next
 - **What happened.**
   - L102 made every runner's tests call the command itself from a shell. The test ran `run` on the real lane and
