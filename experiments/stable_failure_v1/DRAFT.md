@@ -1,9 +1,10 @@
 # DRAFT PREREG (not frozen; becomes PREREG.md at the freeze): stable_failure_v1 (R550). The loss rate of dollar stablecoins per coin-year, against a PT book's break-even
 
-**Status: draft 4, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`.
+**Status: draft 5, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`.
 - Draft 1 was read by a critic (`docs/reviews/room_20261209/critic_r550_draft.md`, 7 blocking items), draft 2 by a
-  second (`docs/reviews/room_20261209/critic2_r550_draft.md`, about 20 blocking items) and draft 3 by a third
-  (`docs/reviews/room_20261209/critic3_r550_draft.md`, 3 blocking items). This draft answers all three (tables at the
+  second (`docs/reviews/room_20261209/critic2_r550_draft.md`, about 20 blocking items), draft 3 by a third
+  (`docs/reviews/room_20261209/critic3_r550_draft.md`, 3 blocking items) and draft 4 by a fourth
+  (`docs/reviews/room_20261209/critic4_r550_draft.md`, 3 blocking items). This draft answers all four (tables at the
   end).
 - It is read only after R549's and R551's runs, because it shares their outcomes.
 - **What has been read before the freeze, and only this:**
@@ -39,7 +40,10 @@ carry, with an honest interval.
 ## The break-even it is compared with (critic B1)
 - A failure at rate h per issuer-year hits every open position of that issuer (s = 1, R549's mechanism) and loses L
   of face. The loss per capital-day is h·L/365 to first order, whatever the holding time.
-- So the break-even rate is **h* = 365 × (Y_promised − 1.52) / (10⁴ × L)** per issuer-year.
+- So the break-even rate is **h* = 365 × (Y_promised − 1.52) / (10⁴ × L)** per coin-year: a failure hits every
+  open position on that coin (s = 1 per coin). R549 wrote it per issuer; this round's unit is the coin (below), and
+  a book holding two coins of one issuer is exposed to each, so the comparison is per coin-year on both sides
+  (fourth critic, B2).
 - It is fixed now, before any read, as a range, not from R549's outcomes: Y_promised 2.2-3.5 bp a day (R549's
   prediction), L 0.5-0.97.
 
@@ -52,7 +56,8 @@ carry, with an honest interval.
 - The bar 1.52 holds a venue-risk allowance of 0.39 bp a day over cash (`scripts/prove_best_edge.py:44-45`). Using
   cash (1.13) instead raises each h* by 365 × 0.39 / (10⁴ × L), which is 1.5-2.9 points. Both are reported.
 - **The band:** "inside the h* range" means between the table's smallest and largest cells at the bar, 2.6% and
-  14.5% a year (`h_star_band` in the summary). "Below" and "above" are outside it. The Y range is R549's prediction
+  14.5% a year (`h_star_band` in the summary). "Below" and "above" are outside it. The word is given for the point
+  estimate; each interval's two ends are placed with the same three words beside it (fourth critic, B2). The Y range is R549's prediction
   (`experiments/pendle_pt_v1/PREREG.md`, "Predictions and forecast"), not R551's measured 2.76.
 
 ## Data (fetched by `probe` before the freeze, sealed, and hashed at the freeze)
@@ -68,11 +73,17 @@ carry, with an honest interval.
 - `run` refuses (each would otherwise drop a coin or the book silently):
   - a listed dollar coin without its coin file;
   - two dollar coins that share a gecko_id;
-  - a coin body with none of the history keys (`tokens`, `chainBalances`…): a format error;
+  - a coin body with none of the history keys (`tokens`, `totalCirculating`, `history`): a format error. The first
+    non-empty list among them is used;
+  - a base address of the book not in the form "0x" and 40 hex characters;
   - a book that matches no coin's address: a format error, not a result.
 
   A coin body that has the key but no dollar supply rows cannot enter. It is listed in `no_supply_history`, not
   refused (third critic, 2).
+- **Frozen inputs:** the PREREG's Inputs table hashes the runner, its tests, `scripts/run_pendle_pt.py` (whose
+  `check_hashes` the runner calls), `base_map.csv`, this draft and its sources. `run` refuses if any of them differs
+  (test with a changed base map; fourth critic, B3).
+- A price that is not a finite number is not a quote; such prices are counted (`n_nonfinite_prices`).
 - `run` is deterministic on the hashed probe: a second run writes the same files. Its outputs are
   `results/by_year.csv`, `results/coins.csv` (one row per dollar coin) and `results/summary.json` (strict JSON).
 - `stablecoins.llama.fi/stablecoins` (the list), `/stablecoin/{id}` (each coin's supply history) and
@@ -94,7 +105,9 @@ carry, with an honest interval.
   A coin priced from long after its entry adds exposure only from its first quote.
 - **Measured:** at least two quoted days in the window (from entry to the end) and a series that is not constant in
   that window (third critic, 1). An unmeasured coin adds neither failures nor exposure; its coin-years are reported.
-  UST's set zero is constant, so UST is unmeasured.
+  UST's set zero is constant, so UST is unmeasured. Had its window held a non-zero print, it would be measured and
+  fail under the ordinary rule, dated to its zero run's start.
+- **The window** runs from entry to 2026-11-30; 2026-12-01 itself is not counted.
 - **Failure:** the daily price below $0.90 for at least 7 consecutive days, counted across year ends and dated to the
   run's start. In the carry reading a carried day counts toward the run like a quoted one. Exposure is the days
   strictly before the run's first day; each reading stops at its own failure (second critic, 6).
@@ -102,8 +115,11 @@ carry, with an honest interval.
   - If that last quote is below 0.90, it is a failure dated there. This is the one exception to the 7-day rule: a
     single print can make it.
   - Otherwise the coin is censored there, and its last quote is its last day of exposure.
-- **Unquoted coin-years:** the days from entry to a coin's exit with no quote. A censored coin's days after its last
-  quote are outside its window and are counted nowhere.
+- **Unquoted coin-years:** the days from entry to a coin's exit with no quote (fourth critic, B1; tests). A coin's
+  exit is its failure, its quote stop, or the end:
+  - a coin censored at its quote stop exits at its last quote, so its later days are counted nowhere;
+  - a coin still quoted within 30 days of the end exits at the end, so its trailing days without a quote count as
+    unquoted.
 - **Readings** (critic B6): main and carry. Each has its own estimate and its own two intervals; no envelope is formed
   (second critic, 7).
 - **Unit: the coin** (DefiLlama's id), for both classes. DefiLlama names no issuer, and R549's issuer labels name the
@@ -120,7 +136,8 @@ carry, with an honest interval.
     (49 distinct symbols);
   - the unmapped base addresses and their share are reported.
 
-  DefiLlama gives one address per coin, so a coin whose listed address is on another chain stays unmapped.
+  DefiLlama gives one address per coin, so a coin whose listed address is on another chain stays unmapped. The match
+  is by address alone, with no chain compared (`base_map.csv`'s `chain` column holds asset names, not chains).
 - **Known failures, matched by DefiLlama id from the list's metadata:**
 
   | Coin | Id |
@@ -134,8 +151,10 @@ carry, with an honest interval.
 
   Stream's xUSD, Elixir's sdeUSD and USD0++ are not in DefiLlama's stablecoin list, and are named as absent.
 - **Coverage, reported before any rate** (critic B3, B4):
-  - each known failure's entry, measured status, first and last quote, and failure day under both readings;
-  - the number of entered coins whose last quote is more than 30 days before the end (`n_stale_quote_entered`);
+  - each known failure's entry, measured status, first and last quote, and failure day under both readings; a known
+    id listed under another peg says so;
+  - the number of entered coins whose last quote, over all their prices, is more than 30 days before the end
+    (`n_stale_quote_entered`; a coin whose quotes end before its entry is counted);
   - coins with no gecko_id, coins with no dollar supply rows (`no_supply_history`), addresses in another form;
   - unmeasured and unquoted coin-years.
 - **Estimates:** failures ÷ coin-years for the book class and for all dollar coins. Each has two intervals:
@@ -143,15 +162,16 @@ carry, with an honest interval.
     failing coins is reported beside it);
   - an exact Poisson (Garwood) interval over the coin-years, the narrower reference.
 - **Sensitivities, each a trial:** $1m entry, the 0.95 threshold, and the UST bound.
-  - The UST bound counts UST as a failure on 2022-05-11, with its exposure from entry assumed, since the API cannot
-    price it. 2022-05-11 is the latest start the reader allows, so it adds at most about 2 days of exposure.
-  - `ust_bound_applied` says whether the bound fired. It cannot fire if UST entered after that date or never
-    entered.
+  - The UST bound counts UST as a failure on 2022-05-11, with its exposure from entry to that day assumed, since the
+    API cannot price it. It adds one failure and all those assumed coin-years. The date's own uncertainty is about
+    2 days (2022-05-11 is the latest start the reader allows).
+  - `sensitivity.ust_bound.ust_bound_applied` says whether the bound fired (the top-level flag is always false). It
+    cannot fire if UST entered after that date or never entered.
   - Draft 2's "second event class" (published floors and halts) is withdrawn: no primary dates were frozen for it.
 
 ## What is reported (no verdict)
 1. The by-year table first: quoted coin-years, failures and the failing coins by name. It is the main reading's
-   only; a carry-only failure appears in the coverage and the estimates, not in this table.
+   only; a carry-only failure appears in `coins.csv` and the estimates, not in this table.
 2. The coverage table.
 3. The loss rate per coin-year with both intervals, set against the h* table above, in words: "inside", "above" or
    "below" the h* range, with no money consequence.
@@ -184,6 +204,13 @@ carry, with an honest interval.
   - a coin whose quotes stop during its fall less than 30 days before the end, after fewer than 7 days below 0.90:
     the main reading counts those days as survival (the carry reading can bridge them and fail);
   - a coin with no dollar supply rows (it cannot enter; listed);
+  - in the main reading, a run with one missing day inside it: the count restarts after the gap (the carry reading
+    bridges it);
+  - a repricing that hovers near 0.90: one print at or above 0.90 resets the run in both readings;
+  - a feed constant at any value: the coin is unmeasured, never a failure;
+  - a halt of redemptions or supply while the price stays near par: the rule reads the price only;
+  - a coin whose quotes end before its entry: unmeasured (and counted as a quote stop);
+  - a failure before the first price row (about 2020-12).
   - a wrapper priced near par while its base coin depegs. The book class is keyed on base coins, which limits this.
 - **False alarms it can raise:**
   - a single bad print below 0.90 as a coin's last quote counts as a quote-stop failure;
@@ -204,7 +231,7 @@ carry, with an honest interval.
 | 14-16 issuer and class by symbol | Book class by base address from the coin files; no wrapper symbols; Mock-USDG out |
 | 17 renamed coins | Known failures by DefiLlama id (USDN is id 12 whatever its symbol) |
 | 18-20 ALIASES, issuer dedupe, cluster unit | Withdrawn: the unit is the coin, said so |
-| 21-22 base-map counts, mock | 53 distinct base addresses, 52 without the mock; 50 distinct symbols |
+| 21-22 base-map counts, mock | 53 distinct base addresses, 52 without the mock; 49 distinct symbols without it |
 | 24-25 bootstrap guard, NaN | All-NaN guard; failing-coin count reported; strict JSON |
 | 27 `tokens` key unverified | Checked on three coin files' keys before this draft (metadata); `parse_supply` now raises without it (test) |
 | 29 second probe | One clean probe (no failed request), so no second probe |
@@ -242,7 +269,29 @@ end, quoted exposure, the UST bound, window constancy, no-history and other-chai
 key, the Poisson interval, the command, and four refusals (a changed probe, a missing coin file, a shared gecko_id,
 a book with no match), plus the refusal before the freeze.
 
+## Answers to the fourth critic (draft 4)
+| Item | Answer |
+|---|---|
+| B1 unquoted days, draft and code differ | Defined as entry to exit; the fresh and stale cases are tested |
+| B2 issuer-year against coin-year; point or interval | Both sides per coin-year (s = 1 per coin); the word is for the point estimate, each interval end placed beside it |
+| B3 base map not hashed | The Inputs table hashes it with the runner and its sources; a changed base map refuses (test) |
+| book address format | `load_book_addresses` refuses any base address not "0x" + 40 hex |
+| first non-empty history key | Used (test) |
+| stale count misses quotes that end before entry | Counted over all prices |
+| UST bound "2 days" | Rewritten: one failure plus the assumed coin-years; 2 days is the date's uncertainty |
+| UST with a non-zero print | Branch written |
+| NaN price resets a run | Not a quote; counted (test) |
+| top-level `ust_bound_applied` | Read in the sensitivity; said so |
+| known id under another peg | Shown with its peg |
+| carry-only failures "in the coverage" | Corrected: in `coins.csv` and the estimates |
+| 50 against 49 symbols, `chainBalances` key | Fixed |
+| missing blind zones (gap inside a run, repricing, constant feed, halts, quotes ending before entry, failures before the price rows) | Added |
+| window end, chain not compared | Written |
+
+21 tests: those above, plus the unquoted days of a fresh and a stale coin, a non-finite price, the first non-empty
+history, and a changed base map.
+
 ## Open before the freeze
-- The third critic's report, saved with my checks (`docs/reviews/room_20261209/critic3_r550_draft.md`).
-- A fourth read of this draft and the runner, then the program-trials count, the freeze with "Probe sha256", and a
-  REGISTERED row R550 (lane family vaults, as R549's and R551's).
+- The fourth critic's report, saved with my checks (`docs/reviews/room_20261209/critic4_r550_draft.md`).
+- A fifth read, scoped to the changes since draft 4, then the program-trials count, the freeze with "Probe sha256",
+  and a REGISTERED row R550 (lane family vaults, as R549's and R551's).

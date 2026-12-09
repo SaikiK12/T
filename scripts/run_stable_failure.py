@@ -39,12 +39,14 @@ KNOWN_ABSENT = ["xUSD (Stream)", "sdeUSD (Elixir)", "USD0++ (Usual)"]
 # below 0.90 for 7 days starts by 2022-05-11 (docs/reviews/room_20261209/reader_ust_usdn.md: paper p.29 and a chart).
 FAILURE_DATES = {"3": date(2022, 5, 11)}
 EVM = re.compile(r"0x[0-9a-f]{40}")
+HISTORY_KEYS = ("tokens", "totalCirculating", "history")
 BAR, CASH = 1.52, 1.13
 Y_RANGE, L_RANGE = (2.2, 2.8, 3.5), (0.5, 0.75, 0.97)
 
 
 def h_star(y, l, bar=BAR):
-    """Break-even failure rate per issuer-year for a PT book promising y bp/day, losing l of face (s = 1)."""
+    """Break-even failure rate per coin-year for a PT book promising y bp/day, losing l of face when the coin under a
+    position fails (s = 1 per coin: a failure hits every open position on that coin)."""
     return 365.0 * (y - bar) / (1e4 * l)
 
 
@@ -64,13 +66,14 @@ def parse_list(body):
 
 
 def parse_supply(body, peg="peggedUSD"):
-    """{day: USD supply} from /stablecoin/{id}: the first list of dated rows that carries circulating[peg]. A body with
-    none of the known keys raises: a silent {} would drop the coin (second critic, 12 and 27)."""
+    """{day: USD supply} from /stablecoin/{id}: the first non-empty list of dated rows among the known keys. A body
+    with none of the known keys raises: a silent {} would drop the coin (second critic, 12 and 27). A body whose keys
+    hold only empty lists gives {}, and `compute` lists the coin in `no_supply_history` (fourth critic, a11)."""
     rows = None
-    for key in ("tokens", "totalCirculating", "history"):
+    for key in HISTORY_KEYS:
         if isinstance(body, dict) and isinstance(body.get(key), list):
-            rows = body[key]
-            break
+            if rows is None or (not rows and body[key]):
+                rows = body[key]
     if rows is None:   # a body in another shape: a format error, the run stops
         raise ValueError(f"no supply history in the coin body (keys {sorted(body)[:20] if isinstance(body, dict) else type(body)})")
     out = {}
@@ -83,13 +86,20 @@ def parse_supply(body, peg="peggedUSD"):
 
 
 def parse_prices(body):
-    """{gecko_id: {day: price}} from /stablecoinprices ([{date, prices: {gecko_id: price}}])."""
+    """{gecko_id: {day: price}} from /stablecoinprices ([{date, prices: {gecko_id: price}}]). A price that is not a
+    finite number is not a quote (fourth critic: NaN < 0.90 is False and would reset a run); they are counted."""
     out = defaultdict(dict)
+    parse_prices.nonfinite = 0
     for r in body:
         d = _day(r["date"])
         for k, v in (r.get("prices") or {}).items():
-            if v is not None:
-                out[k][d] = float(v)
+            if v is None:
+                continue
+            v = float(v)
+            if math.isfinite(v):
+                out[k][d] = v
+            else:
+                parse_prices.nonfinite += 1
     return out
 
 
@@ -109,7 +119,7 @@ def coin_record(coin, supply, px, entry=ENTRY_USD, thr=FAIL_PX, end=END, bound=F
     rec = {"id": coin["id"], "symbol": coin["symbol"], "gecko_id": coin["gecko_id"], "entry": "", "exit_main": "",
            "years_main": 0.0, "years_carry": 0.0, "unquoted_years": 0.0, "fail_main": 0, "fail_carry": 0,
            "fail_day_main": "", "fail_day_carry": "", "censor": "", "measured": 0, "first_quote": "",
-           "last_quote": "", "_days_main": []}
+           "last_quote": "", "last_any_quote": max((d for d in px if d < end), default=""), "_days_main": []}
     start = next((d for d in sorted(supply) if supply[d] >= entry and d < end), None)
     if start is None:
         return rec
@@ -235,13 +245,18 @@ def load_book_addresses(path=LANE / "base_map.csv"):
     among DefiLlama's dollar coins). The row whose token calls itself Mock-USDG is a test token and is left out."""
     with open(path) as f:
         rows = list(csv.DictReader(f))
-    return {r["base_addr"].lower() for r in rows
-            if r["base_addr"] and "mock" not in (r["asset"] + r["base_symbol"]).lower()}
+    out = {r["base_addr"].lower() for r in rows
+           if r["base_addr"] and "mock" not in (r["asset"] + r["base_symbol"]).lower()}
+    bad = sorted(a for a in out if not EVM.fullmatch(a))
+    if bad:   # the book side in the same form as the coin side (fourth critic, a10)
+        raise SystemExit(f"base addresses not in the form 0x + 40 hex: {bad[:5]}")
+    return out
 
 
-def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=FAIL_PX, bound=False):
-    """`book` is a set of base addresses; `addresses` maps a coin id to its address (from its coin file)."""
-    addresses = addresses or {}
+def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=FAIL_PX, bound=False, pegs=None):
+    """`book` is a set of base addresses; `addresses` maps a coin id to its address (from its coin file); `pegs` maps
+    every listed id to its peg, so a known failure listed under another peg says so."""
+    addresses, pegs = addresses or {}, pegs or {}
     recs = []
     no_history = [c["id"] for c in coins if c["peg"] == "peggedUSD" and not supplies[c["id"]]]
     for c in coins:
@@ -258,11 +273,12 @@ def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=
     by_id = {r["id"]: r for r in recs}
     cover = {name: ({k: str(by_id[i][k]) for k in ("id", "symbol", "gecko_id", "entry", "measured", "first_quote",
                                                      "last_quote", "fail_main", "fail_day_main", "fail_carry",
-                                                     "fail_day_carry", "censor")} if i in by_id else "not listed")
+                                                     "fail_day_carry", "censor")} if i in by_id
+                   else (f"listed as {pegs[i]}, not peggedUSD" if i in pegs else "not listed"))
              for name, i in KNOWN.items()}
     cover.update({name: "not in DefiLlama's stablecoin list" for name in KNOWN_ABSENT})
     found = {r["address"] for r in recs if r["address"]}
-    stale = sum(1 for r in entered if r["last_quote"] and (END - r["last_quote"]).days > STALE_DAYS)
+    stale = sum(1 for r in entered if r["last_any_quote"] and (END - r["last_any_quote"]).days > STALE_DAYS)
     return recs, {
         "n_coins_peggedUSD": len(recs), "n_entered": len(entered),
         "no_supply_history": no_history, "n_address_not_evm": sum(1 for r in recs if r["address_other"]),
@@ -296,7 +312,9 @@ def run(lane=LANE):
     m = re.search(r"Probe sha256: `([0-9a-f]{64})`", prereg.read_text(encoding="utf-8"))
     if not m or probe_digest(probe) != m.group(1):
         raise SystemExit("the probe differs from the one hashed at the freeze (or the PREREG names none)")
-    coins = [c for c in parse_list(json.loads((probe / "list.json").read_text())) if c["peg"] == "peggedUSD"]
+    listed = parse_list(json.loads((probe / "list.json").read_text()))
+    pegs = {c["id"]: c["peg"] for c in listed}
+    coins = [c for c in listed if c["peg"] == "peggedUSD"]
     missing = [c["id"] for c in coins if not (probe / f"coin_{c['id']}.json").exists()]
     if missing:   # a dropped coin would vanish from the rate (second critic, 12)
         raise SystemExit(f"{len(missing)} peggedUSD coins have no coin file: {missing[:20]}")
@@ -308,12 +326,13 @@ def run(lane=LANE):
     addresses = {i: (b.get("address") or "") if isinstance(b.get("address"), str) else "" for i, b in bodies.items()}
     prices = parse_prices(json.loads((probe / "prices.json").read_text()))
     book = load_book_addresses(lane / "base_map.csv")
-    recs, s = compute(coins, supplies, prices, book, addresses)
+    recs, s = compute(coins, supplies, prices, book, addresses, pegs=pegs)
+    s["n_nonfinite_prices"] = parse_prices.nonfinite
     if s["book"]["n"] == 0 and not any(r["book"] for r in recs):
         raise SystemExit("no base address of the book matched a coin file's address: a format problem, not a result")
     s["sensitivity"] = {k: compute(coins, supplies, prices, book, addresses, v.get("entry", ENTRY_USD),
-                                   v.get("px", FAIL_PX))[1] for k, v in SENS.items()}
-    s["sensitivity"]["ust_bound"] = compute(coins, supplies, prices, book, addresses, bound=True)[1]
+                                   v.get("px", FAIL_PX), pegs=pegs)[1] for k, v in SENS.items()}
+    s["sensitivity"]["ust_bound"] = compute(coins, supplies, prices, book, addresses, bound=True, pegs=pegs)[1]
     s["h_star_bar"], s["h_star_cash"] = h_table(BAR), h_table(CASH)
     s["h_star_band"] = [min(s["h_star_bar"].values()), max(s["h_star_bar"].values())]
     res = lane / "results"

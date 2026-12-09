@@ -54,6 +54,27 @@ class CoinTests(unittest.TestCase):
                          "quote stop at or above the threshold")
 
 
+    def test_unquoted_days_run_from_entry_to_the_exit(self):
+        end = sf.END
+        start = end - timedelta(days=200)
+        supply = series(200, lambda i: 50e6, start=start)
+        fresh = series(189, lambda i: 1.0 + (i % 2) * 1e-4, start=start)        # last quote 12 days before the end
+        r = sf.coin_record(coin(11, "F", "f"), supply, fresh)
+        self.assertEqual((r["exit_main"], round(r["unquoted_years"] * 365)), (end, 11))   # trailing days count
+        stale = series(169, lambda i: 1.0 + (i % 2) * 1e-4, start=start)        # last quote 32 days before the end
+        r = sf.coin_record(coin(12, "S", "s"), supply, stale)
+        self.assertEqual((r["exit_main"], round(r["unquoted_years"] * 365)), (start + timedelta(days=168), 0))
+
+    def test_a_price_that_is_not_finite_is_not_a_quote(self):
+        p = sf.parse_prices([{"date": "2024-01-01", "prices": {"a": 1.0}}, {"date": "2024-01-02", "prices": {"a": float("nan")}}])
+        self.assertEqual((list(p["a"]), sf.parse_prices.nonfinite), ([D0], 1))
+
+    def test_supply_takes_the_first_non_empty_history(self):
+        body = {"tokens": [], "totalCirculating": [{"date": 1704067200, "circulating": {"peggedUSD": 5.0}}]}
+        self.assertEqual(sf.parse_supply(body), {D0: 5.0})
+        self.assertEqual(sf.parse_supply({"tokens": []}), {})
+
+
 class EndToEndTests(unittest.TestCase):
     def test_probe_then_compute_on_fake_responses(self):
         days = [D0 + timedelta(days=i) for i in range(800)]
@@ -195,7 +216,10 @@ class EndToEndTests(unittest.TestCase):
         (probe / "prices.json").write_text("[]")
         with open(lane / "base_map.csv", "w") as f:
             f.write(f"asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,{base},B,ethereum,1\n")
-        (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+        bm = lane / "base_map.csv"
+        bdig = hashlib.sha256(bm.read_bytes()).hexdigest()
+        (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n| `{bm}` | {bdig} |\n\n"
+                                        f"Probe sha256: `{sf.probe_digest(probe)}`\n")
         freeze(lane / "PREREG.md")
         return lane
 
@@ -205,6 +229,15 @@ class EndToEndTests(unittest.TestCase):
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
             self.assertIn("share a gecko_id", str(e.exception))
+
+    def test_run_refuses_a_changed_base_map(self):
+        with tempfile.TemporaryDirectory() as d:
+            lane = self._frozen_lane(d, ("z", "y"), {"tokens": []})
+            with open(lane / "base_map.csv", "a") as f:
+                f.write("0x2,V,v,0x" + "d" * 40 + ",C,ethereum,1\n")
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("changed since the freeze", str(e.exception))
 
     def test_run_refuses_a_book_that_matches_no_coin(self):
         with tempfile.TemporaryDirectory() as d:
