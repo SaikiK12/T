@@ -38,6 +38,7 @@ KNOWN_ABSENT = ["xUSD (Stream)", "sdeUSD (Elixir)", "USD0++ (Usual)"]
 # The bound for a known failure the API cannot price: UST's price is a set zero (`finalRes["terrausd"] = 0`). Its run
 # below 0.90 for 7 days starts by 2022-05-11 (docs/reviews/room_20261209/reader_ust_usdn.md: paper p.29 and a chart).
 FAILURE_DATES = {"3": date(2022, 5, 11)}
+EVM = re.compile(r"0x[0-9a-f]{40}")
 BAR, CASH = 1.52, 1.13
 Y_RANGE, L_RANGE = (2.2, 2.8, 3.5), (0.5, 0.75, 0.97)
 
@@ -70,7 +71,7 @@ def parse_supply(body, peg="peggedUSD"):
         if isinstance(body, dict) and isinstance(body.get(key), list):
             rows = body[key]
             break
-    if rows is None:
+    if rows is None:   # a body in another shape: a format error, the run stops
         raise ValueError(f"no supply history in the coin body (keys {sorted(body)[:20] if isinstance(body, dict) else type(body)})")
     out = {}
     for r in rows or []:
@@ -114,7 +115,7 @@ def coin_record(coin, supply, px, entry=ENTRY_USD, thr=FAIL_PX, end=END, bound=F
         return rec
     rec["entry"] = start
     window = sorted(d for d in px if start <= d < end)
-    rec["measured"] = int(len(window) >= 2 and not constant(px))
+    rec["measured"] = int(len(window) >= 2 and not constant({d: px[d] for d in window}))   # constancy in the window
     if window:
         rec["first_quote"], rec["last_quote"] = window[0], window[-1]
     if not rec["measured"]:
@@ -242,12 +243,15 @@ def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=
     """`book` is a set of base addresses; `addresses` maps a coin id to its address (from its coin file)."""
     addresses = addresses or {}
     recs = []
+    no_history = [c["id"] for c in coins if c["peg"] == "peggedUSD" and not supplies[c["id"]]]
     for c in coins:
         if c["peg"] != "peggedUSD":
             continue
         r = coin_record(c, supplies[c["id"]], prices.get(c["gecko_id"], {}) if c["gecko_id"] else {},
                         entry, thr, bound=bound)
-        r["address"] = (addresses.get(c["id"]) or "").lower()
+        a = (addresses.get(c["id"]) or "").lower()
+        r["address"] = a if EVM.fullmatch(a) else ""      # DefiLlama's field: '0x' + 40 hex, or another chain's form
+        r["address_other"] = a if a and not r["address"] else ""
         r["book"] = int(bool(r["address"]) and r["address"] in book)
         recs.append(r)
     entered = [r for r in recs if r["entry"]]
@@ -258,14 +262,16 @@ def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=
              for name, i in KNOWN.items()}
     cover.update({name: "not in DefiLlama's stablecoin list" for name in KNOWN_ABSENT})
     found = {r["address"] for r in recs if r["address"]}
-    stale = sum(1 for r in recs if r["last_quote"] and (END - r["last_quote"]).days > STALE_DAYS)
+    stale = sum(1 for r in entered if r["last_quote"] and (END - r["last_quote"]).days > STALE_DAYS)
     return recs, {
         "n_coins_peggedUSD": len(recs), "n_entered": len(entered),
+        "no_supply_history": no_history, "n_address_not_evm": sum(1 for r in recs if r["address_other"]),
+        "ust_bound_applied": any(r["censor"].startswith("bound") for r in recs),
         "n_no_gecko_id": sum(1 for r in recs if not r["gecko_id"]),
         "n_unmeasured": sum(1 for r in entered if not r["measured"]),
         "unmeasured_coin_years": sum(r["unquoted_years"] for r in entered if not r["measured"]),
         "unquoted_coin_years_measured_coins": sum(r["unquoted_years"] for r in entered if r["measured"]),
-        "n_stale_quote_listed": stale, "known_failures": cover,
+        "n_stale_quote_entered": stale, "known_failures": cover,
         "book_base_coins": len(book), "book_unmapped": sorted(book - found),
         "book_unmapped_share": (len(book - found) / len(book)) if book else None,
         "book": {"n": sum(1 for r in entered if r["book"]), **estimate([r for r in entered if r["book"]])},
@@ -303,6 +309,8 @@ def run(lane=LANE):
     prices = parse_prices(json.loads((probe / "prices.json").read_text()))
     book = load_book_addresses(lane / "base_map.csv")
     recs, s = compute(coins, supplies, prices, book, addresses)
+    if s["book"]["n"] == 0 and not any(r["book"] for r in recs):
+        raise SystemExit("no base address of the book matched a coin file's address: a format problem, not a result")
     s["sensitivity"] = {k: compute(coins, supplies, prices, book, addresses, v.get("entry", ENTRY_USD),
                                    v.get("px", FAIL_PX))[1] for k, v in SENS.items()}
     s["sensitivity"]["ust_bound"] = compute(coins, supplies, prices, book, addresses, bound=True)[1]
@@ -320,7 +328,7 @@ def run(lane=LANE):
         w.writeheader()
         w.writerows(recs)
     (res / "summary.json").write_text(json.dumps(clean(s), indent=1, default=str, allow_nan=False))
-    print(json.dumps({k: s[k] for k in ("n_entered", "n_unmeasured", "n_stale_quote_listed")}, default=str))
+    print(json.dumps({k: s[k] for k in ("n_entered", "n_unmeasured", "n_stale_quote_entered")}, default=str))
     return s
 
 

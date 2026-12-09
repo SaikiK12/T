@@ -81,12 +81,13 @@ class EndToEndTests(unittest.TestCase):
             coins = sf.parse_list(json.loads((probe / "list.json").read_text()))
             sup = {p.stem.split("_", 1)[1]: sf.parse_supply(json.loads(p.read_text())) for p in probe.glob("coin_*")}
             px = sf.parse_prices(json.loads((probe / "prices.json").read_text()))
-            recs, s = sf.compute(coins, sup, px, {"0xaaa", "0xbbb", "0xccc"}, {"1": "0xAAA", "210": "0xbbb"})
+            A, B, C = "0x" + "a" * 40, "0x" + "b" * 40, "0x" + "c" * 40
+            recs, s = sf.compute(coins, sup, px, {A, B, C}, {"1": A.upper().replace("0X", "0x"), "210": B})
         self.assertEqual((s["n_coins_peggedUSD"], s["n_entered"]), (2, 2))
         self.assertEqual(s["all"]["main"]["failures"], 1)
         self.assertEqual(s["known_failures"]["deUSD (Elixir)"]["fail_main"], "1")
         self.assertEqual(s["known_failures"]["UST (Terra)"], "not listed")
-        self.assertEqual((s["book"]["n"], s["book_unmapped"]), (2, ["0xccc"]))
+        self.assertEqual((s["book"]["n"], s["book_unmapped"]), (2, ["0x" + "c" * 40]))
         rows = sf.by_year([r for r in recs if r["entry"]])
         self.assertEqual([r["year"] for r in rows], [2024, 2025, 2026])
         self.assertEqual(sum(r["failures_main"] for r in rows), 1)
@@ -107,6 +108,19 @@ class EndToEndTests(unittest.TestCase):
         b = sf.coin_record(coin(3, "USTC", "terrausd"), supply, zero, bound=True)
         self.assertEqual((b["measured"], b["fail_main"], b["fail_day_main"]), (1, 1, date(2022, 5, 11)))
         self.assertAlmostEqual(b["years_main"], (date(2022, 5, 11) - date(2021, 1, 1)).days / 365)
+
+    def test_constancy_is_judged_in_the_window(self):
+        supply = series(400, lambda i: 5e6 if i < 200 else 50e6)
+        px = series(400, lambda i: 1.0 if i < 200 else 0.0)              # varies overall, constant after entry
+        r = sf.coin_record(coin(6, "D", "d"), supply, px)
+        self.assertEqual((r["measured"], r["fail_main"]), (0, 0))
+
+    def test_no_history_and_other_chain_addresses_are_reported(self):
+        coins = [coin(7, "E", "e"), coin(8, "F", "f")]
+        sup = {"7": {}, "8": series(400, lambda i: 50e6)}
+        px = {"f": series(400, lambda i: 1.0 + (i % 2) * 1e-4)}
+        recs, s = sf.compute(coins, sup, px, {"0x" + "f" * 40}, {"8": "TXYZsomeTronAddress"})
+        self.assertEqual((s["no_supply_history"], s["n_address_not_evm"], s["book"]["n"]), (["7"], 1, 0))
 
     def test_a_coin_body_with_no_history_raises(self):
         with self.assertRaises(ValueError):
@@ -164,6 +178,40 @@ class EndToEndTests(unittest.TestCase):
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
             self.assertIn("no coin file", str(e.exception))
+
+    def _frozen_lane(self, d, gecko, body, base="0x" + "e" * 40):
+        import hashlib
+        from lab.prereg import freeze
+        script = "scripts/run_stable_failure.py"
+        digest = hashlib.sha256((sf.ROOT / script).read_bytes()).hexdigest()
+        lane = Path(d)
+        probe = lane / "results" / "probe"
+        probe.mkdir(parents=True)
+        (probe / "list.json").write_text(json.dumps({"peggedAssets": [
+            dict(id=9, symbol="Z", name="Z", gecko_id=gecko[0], pegType="peggedUSD"),
+            dict(id=10, symbol="Y", name="Y", gecko_id=gecko[1], pegType="peggedUSD")]}))
+        for i in (9, 10):
+            (probe / f"coin_{i}.json").write_text(json.dumps(body))
+        (probe / "prices.json").write_text("[]")
+        with open(lane / "base_map.csv", "w") as f:
+            f.write(f"asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,{base},B,ethereum,1\n")
+        (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+        freeze(lane / "PREREG.md")
+        return lane
+
+    def test_run_refuses_a_shared_gecko_id(self):
+        with tempfile.TemporaryDirectory() as d:
+            lane = self._frozen_lane(d, ("z", "z"), {"tokens": []})
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("share a gecko_id", str(e.exception))
+
+    def test_run_refuses_a_book_that_matches_no_coin(self):
+        with tempfile.TemporaryDirectory() as d:
+            lane = self._frozen_lane(d, ("z", "y"), {"tokens": [], "address": "ethereum:0x" + "e" * 40})
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("no base address of the book matched", str(e.exception))
 
     def test_run_refuses_before_the_freeze(self):
         with tempfile.TemporaryDirectory() as d:
