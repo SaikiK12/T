@@ -1,6 +1,7 @@
 dex,coin,day,growthMode,deployerFeeScale,lastFeeScaleChangeTime,maxLeverage
 xyz,xyz:AAOI,2026-12-09,enabled,1.0,2026-08-17T15:18:14.151578971,10
 xyz,xyz:AAPL,2026-12-09,enabled,1.0,2025-11-23T17:37:10.033211662,20
+xyz,xyz:ACN,2026-12-09,enabled,1.0,2026-10-28T10:38:09.763842595,10
 xyz,xyz:AMAT,2026-12-09,enabled,1.0,2026-06-26T17:58:24.444075483,10
 xyz,xyz:AMD,2026-12-09,enabled,1.0,2025-11-23T17:37:10.033211662,10
 xyz,xyz:AMZN,2026-12-09,enabled,1.0,2025-11-23T17:37:10.033211662,20
