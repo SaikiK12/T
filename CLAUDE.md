@@ -247,7 +247,9 @@ not to add process.
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
      simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6). For a
      payoff with rare large losses, a resampling test cannot see losses its sample lacks (L101: a bootstrap passed
-     41% at the bar).
+     41% at the bar). Every guard and every threshold states its blind zone before the freeze: the errors it cannot
+     see, the false alarms it can raise, and the results it can never return (L104: a unit gate blind below 10⁷, and
+     a null whose q95 sat on the promise, so PROMISING was out of reach).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only

@@ -50,3 +50,9 @@ Schoar (NBER w31160) is the source to read in full (the reader's fetch timed out
   no new robot (R552, next).
 - **The next sweep** should go deeper in one family a day rather than four shallow ones: read the venue rule pages in
   full (OKX settlement, Binance HODLer), which the scouts could only quote from search snippets.
+
+**Correction (2026-12-09, later):** the USDN line above dates a 2-day dip (2022-04-04), not a failure under R550's
+rule. USDN's run below $0.90 for 7 days or more starts 2022-12-01, and UST's by 2022-05-11
+(`docs/reviews/room_20261209/reader_ust_usdn.md`, with the paper's quote checked on the PDF).
+**R552 not opened:** R551 read OPEN, and R549's PREREG gives a forward lane to PROMISING only. The recorder keeps
+running as a survivorship-free record, with no lane attached (`experiments/pendle_pt_fix_v1/FINDINGS.md`).

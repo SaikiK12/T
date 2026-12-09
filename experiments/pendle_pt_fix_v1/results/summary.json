@@ -1,0 +1,155 @@
+{
+ "verdict": "OPEN",
+ "n_positions": 203,
+ "n_issuers": 52,
+ "n_flag_bound": 60,
+ "n_history_unread": 0,
+ "n_lp_or_untyped_with_entry": 3,
+ "exit_status_counts": {
+  "no price": 29,
+  "ok": 174
+ },
+ "n_a0_missing": 18,
+ "n_index_above_rate": 6,
+ "stale_mark_check": [
+  {
+   "market": "0x03c938b574df34477257aff30a7940a23a1064db",
+   "p_yield": 0.001989449833446113,
+   "p_yield_7d": 0.004335645132433944
+  },
+  {
+   "market": "0x446c8ab198c848871c767add10a8938a259e9ff6",
+   "p_yield": 0.001989449833446113,
+   "p_yield_7d": 0.004335645132433944
+  },
+  {
+   "market": "0x8af9872eee05c7ca1c24295426e4d71b4af5b559",
+   "p_yield": 0.9092129058890124,
+   "p_yield_7d": 0.9117410383115382
+  },
+  {
+   "market": "0x4708e55da780a953fded696cecb0e19164ba72f4",
+   "p_yield": 0.984233,
+   "p_yield_7d": 0.985959
+  },
+  {
+   "market": "0x8585177b041cd3c3fbec607fb620230259cd70db",
+   "p_yield": 0.29736514074788284,
+   "p_yield_7d": 0.15551843960707093
+  },
+  {
+   "market": "0xa549ea12e9bef89c604183404a929d78a4941eb8",
+   "p_yield": 0.10117744572926758,
+   "p_yield_7d": 0.05440250263703813
+  }
+ ],
+ "y_book_1x": {
+  "v1": -14.358867354949322,
+  "v2": 0.8382423063487114
+ },
+ "threshold_v1": 2.7552938803075397,
+ "null_low_v2": -1.6480648919640675,
+ "null_v1": {
+  "q0": 0.01889301417728611,
+  "s": 0.6510931899641577,
+  "s_null": 0.6510931899641577,
+  "failed_issuers": 25,
+  "issuers": 52,
+  "n_severities": 35
+ },
+ "null_v2": {
+  "q0": 0.026765032189504524,
+  "s": 0.6666666666666666,
+  "s_null": 0.6666666666666666,
+  "failed_issuers": 4,
+  "issuers": 52,
+  "n_severities": 6
+ },
+ "boot_v1": {
+  "0.025": -23.076588183032534,
+  "0.05": -21.633570151015746,
+  "0.5": -14.300412956847728,
+  "0.95": -9.30318737974823,
+  "0.975": -8.515078070326613
+ },
+ "boot_v2": {
+  "0.025": -2.5478118543858295,
+  "0.05": -1.8848401951176939,
+  "0.5": 0.9475560262669559,
+  "0.95": 2.7070851566164245,
+  "0.975": 2.925661464629116
+ },
+ "y_book_by_cost": {
+  "v1_1x": -14.358867354949322,
+  "v1_2x": -14.803226476784001,
+  "v1_3x": -15.243207676236052,
+  "v2_1x": 0.8382423063487114,
+  "v2_2x": 0.3186499683689901,
+  "v2_3x": -0.19582323327593115
+ },
+ "y_promised_1x": 2.7552938803075397,
+ "y_loss_1x_v1": 17.114161235256862,
+ "y_loss_1x_v2": 1.9170515739588283,
+ "top_trim_v1": -15.903975872612016,
+ "trim_both_v1": -11.002504908912647,
+ "leave_two_out_v1": -15.650051922695766,
+ "leave_two_out_issuers": [
+  "terminal",
+  "infinifi"
+ ],
+ "y_without_flag_bound_v1": -9.3975656227931,
+ "y_without_known_v1": -13.199545534255273,
+ "i_bar": 0.13121396387016704,
+ "tau_bar_years": 0.26313307271945674,
+ "h_book_v1": 0.1724137931034483,
+ "L_book_v1": 0.9396172090036192,
+ "positions_readings_differ": 29,
+ "positions_v2_at_par": 0,
+ "universe": {
+  "v1": {
+   "n": 343,
+   "h": 0.1924198250728863,
+   "L": 0.9654657941384862,
+   "shortfall": 0.18738649703073218
+  },
+  "v2": {
+   "n": 343,
+   "h": 0.02040816326530612,
+   "L": 0.6743917733057262,
+   "shortfall": 0.01558487415892326
+  }
+ },
+ "cash_bp_day": 1.13,
+ "bar_bp_day": 1.52,
+ "units_k_counts": {
+  "2": 1,
+  "0": 172,
+  "9": 2,
+  "12": 31
+ },
+ "units_how_counts": {
+  "index (no yield-token price at entry)": 7,
+  "no decimal gap": 172,
+  "value and index": 27
+ },
+ "units_k_counts_book": {
+  "2": 1,
+  "0": 169,
+  "9": 2,
+  "12": 31
+ },
+ "units_how_counts_book": {
+  "index (no yield-token price at entry)": 7,
+  "no decimal gap": 169,
+  "value and index": 27
+ },
+ "n_units_rescaled_book": 28,
+ "units_suspect_book": [],
+ "n_dead_anchored_book": 0,
+ "n_bound_units_book": 0,
+ "diff_vs_r549": [],
+ "n_diff_vs_r549_book": 0,
+ "n_new_reads": 243,
+ "verdict_rule": "OPEN",
+ "small_gap_flipped": []
+}

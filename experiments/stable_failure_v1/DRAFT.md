@@ -10,7 +10,15 @@ read only after R549's run, because it shares R549's outcomes. No stablecoin pri
 - M535 (`registry/methods.csv:442`, R488) used DefiLlama's per-coin supply (coin 146, USDe). M192 (`:193`) is a
   different question. The lab holds no stablecoin price series.
 - The reader's incident table (`docs/reviews/room_20261208/reader_pendle_pt.md:120-130`): xUSD, deUSD/sdeUSD, USD0++,
-  USDe's Binance print, USR. UST (2022) and USDN are general knowledge, to be checked on a primary record.
+  USDe's Binance print, USR.
+- **UST and USDN, dated** (`docs/reviews/room_20261209/reader_ust_usdn.md`):
+  - UST first fell below $0.90 on 2022-05-09 (Liu, Makarov and Schoar, PDF p.29: "dropped precipitously to $0.75. It
+    hovered between $0.2 and $0.9 for a few days"). Its 7-day run starts by 2022-05-11.
+  - USDN's April 2022 dip lasted 2 days; its durable run below 0.90 starts 2022-12-01.
+  - **Disclosed:** to date them, the reader opened DefiLlama's price charts (`coins.llama.fi/chart`) of these two
+    coins, before the freeze. Both are in the KNOWN list, their failure was general knowledge, and the rule does not
+    move. UST's stablecoin-API price is a set zero, so it is reported as unmeasured whatever its chart says. No other
+    coin's price has been read.
 
 ## Label and why
 **Gate 0, a measurement.** The critic's power calculation (binomial, 350 coin-years assumed) shows that a decision
@@ -36,8 +44,11 @@ carry, with an honest interval.
 
 ## Data (fetched by `probe` before the freeze, sealed, and hashed at the freeze)
 - `python scripts/run_stable_failure.py probe` fetches every response the run needs into `results/probe/` and prints
-  only their structure (keys, types, lengths), never a value. It runs only after R549's run. The freeze hashes the
-  probe files, so the data is fixed before the rule is frozen, and nothing in them is read until `run`.
+  only their structure (keys, types, lengths), never a value. It runs only after R549's run (and after R551's,
+  which shares R549's outcomes). The probe is too large to commit (`results/probe/` is ignored by git), so the freeze
+  writes one digest over its files (`probe_digest`: name and bytes, sorted) as "Probe sha256" below, and `run`
+  refuses a probe that differs. The data is fixed before the rule is frozen, and nothing in it is read until `run`.
+  A coin request that fails is listed by the probe and asked again by a second probe before the freeze.
 - `stablecoins.llama.fi/stablecoins` (the list), `/stablecoin/{id}` (each coin's supply history) and
   `/stablecoinprices` (daily prices), per the reader's report from the docs and source
   (`docs/reviews/room_20261209/reader_defillama_stablecoins.md`). The free API publishes no rate limit: a 429 waits
@@ -63,7 +74,10 @@ carry, with an honest interval.
   a series on its failure dates (xUSD, deUSD, sdeUSD, USD0, USR, USDX, UST, USDN); the number of listed coins whose last
   quote is more than 30 days old; the population share with no price series.
 - **Estimates:** failures ÷ coin-years for the book class and for all peggedUSD coins, each with a cluster bootstrap
-  by issuer (10,000 draws, seed 550) and an exact Clopper-Pearson interval as the narrower reference.
+  by issuer (10,000 draws, seed 550) and an exact Poisson (Garwood) interval over the coin-years as the narrower
+  reference. Draft 2 named Clopper-Pearson on the rounded coin-years, which treats an exposure as coin flips.
+- **Exposure under the carry reading** ends where the main reading's does. A coin that fails earlier under the carry
+  reading keeps a little exposure after its failure, so the carry rate is very slightly low. Named, not corrected.
 - **Second event class, a sensitivity** (critic B6): a published redemption floor or halt below 0.90, dated from the
   primary record (USD0++'s 0.87 floor; Stream's halt). Counted as a trial.
 
@@ -84,7 +98,7 @@ carry, with an honest interval.
 2. UST and the 2022 cohort are unmeasured (a set zero, no series). Named, not counted as non-failures.
 3. Wrappers did not map to base coins, so the book class is small. The unmapped share is reported.
 4. A repricing like USD0++ sits at 0.87-0.92, near the threshold. The second event class covers it.
-5. Failures cluster (the 2025-11 wave), so Clopper-Pearson is too narrow. The cluster bootstrap is the main interval.
+5. Failures cluster (the 2025-11 wave), so the Poisson interval is too narrow. The cluster bootstrap is the main interval.
 
 ## Open before the freeze
 - The runner (`scripts/run_stable_failure.py`) and its tests: written 2026-12-09, 7 tests including the probe and the
@@ -94,6 +108,6 @@ carry, with an honest interval.
   `symbol()` at the latest block, followed up to three levels; no price). 62 type-0 accounting assets of R549 map to
   53 base coins; 52 are already a base coin, 10 are wrappers. The base symbols are matched to DefiLlama's list by a
   case-folded symbol rule at run time, so the list is not read before the freeze. Its hash goes into the inputs.
-- Primary records for UST and USDN dates.
+- Primary records for UST and USDN dates: done (above).
 - A second critic on this draft and the runner (L102).
 - The program-trials count at the freeze.

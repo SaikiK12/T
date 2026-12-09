@@ -88,12 +88,38 @@ class EndToEndTests(unittest.TestCase):
         self.assertEqual([r["year"] for r in rows], [2024, 2025, 2026])
         self.assertEqual(sum(r["failures_main"] for r in rows), 1)
 
+    def test_poisson_interval(self):
+        lo, hi = sf.poisson_exact(0, 100.0)
+        self.assertEqual(lo, 0.0)
+        self.assertAlmostEqual(hi, 0.036889, places=5)          # -ln(0.025) / 100
+        lo, hi = sf.poisson_exact(5, 100.0)
+        self.assertAlmostEqual(lo, 0.016235, places=5)          # Garwood, 5 events
+        self.assertAlmostEqual(hi, 0.116683, places=5)
+
     def test_the_command_itself_runs(self):
         import subprocess
         import sys
         r = subprocess.run([sys.executable, "scripts/run_stable_failure.py", "run"], cwd=sf.ROOT,
                            capture_output=True, text=True, env={"PATH": "/usr/bin:/bin"})
         self.assertIn("not frozen", r.stderr + r.stdout)          # not an import error (L102)
+
+    def test_run_refuses_a_probe_that_differs_from_the_frozen_one(self):
+        import hashlib
+        from lab.prereg import freeze
+        script = "scripts/run_stable_failure.py"
+        digest = hashlib.sha256((sf.ROOT / script).read_bytes()).hexdigest()
+        with tempfile.TemporaryDirectory() as d:
+            lane = Path(d)
+            probe = lane / "results" / "probe"
+            probe.mkdir(parents=True)
+            (probe / "list.json").write_text("{}")
+            good = sf.probe_digest(probe)
+            (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{good}`\n")
+            freeze(lane / "PREREG.md")
+            (probe / "prices.json").write_text("[]")              # a file added after the freeze
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("probe differs", str(e.exception))
 
     def test_run_refuses_before_the_freeze(self):
         with tempfile.TemporaryDirectory() as d:

@@ -12,6 +12,7 @@ import csv
 import hashlib
 import json
 import math
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
@@ -132,11 +133,14 @@ def coin_record(coin, supply, px, entry=ENTRY_USD, thr=FAIL_PX, end=END):
 
 
 # ---------------------------------------------------------------- statistics
-def clopper_pearson(k, n, a=0.05):
-    from scipy.stats import beta
-    lo = 0.0 if k == 0 else beta.ppf(a / 2, k, n - k + 1)
-    hi = 1.0 if k == n else beta.ppf(1 - a / 2, k + 1, n - k)
-    return lo, hi
+def poisson_exact(k, t, a=0.05):
+    """Exact (Garwood) interval for a rate of k events over t coin-years: an exposure, not k successes in n trials."""
+    from scipy.stats import chi2
+    if not t:
+        return None
+    lo = 0.0 if k == 0 else chi2.ppf(a / 2, 2 * k) / 2 / t
+    hi = chi2.ppf(1 - a / 2, 2 * k + 2) / 2 / t
+    return float(lo), float(hi)
 
 
 def rate(recs, reading="main"):
@@ -166,8 +170,7 @@ def estimate(recs):
     out = {}
     for reading in ("main", "carry"):
         k, yrs, r = rate(recs, reading)
-        n = max(1, round(yrs))
-        out[reading] = {"failures": k, "coin_years": yrs, "rate": r, "cp95": clopper_pearson(min(k, n), n),
+        out[reading] = {"failures": k, "coin_years": yrs, "rate": r, "poisson95": poisson_exact(k, yrs),
                         "cluster95": cluster_boot(recs, reading=reading)}
     return out
 
@@ -243,6 +246,9 @@ def run(lane=LANE):
     from run_pendle_pt import check_hashes
     check_hashes(prereg)
     probe = lane / "results" / "probe"
+    m = re.search(r"Probe sha256: `([0-9a-f]{64})`", prereg.read_text(encoding="utf-8"))
+    if not m or probe_digest(probe) != m.group(1):
+        raise SystemExit("the probe differs from the one hashed at the freeze (or the PREREG names none)")
     coins = parse_list(json.loads((probe / "list.json").read_text()))
     supplies = {p.stem.split("_", 1)[1]: parse_supply(json.loads(p.read_text())) for p in probe.glob("coin_*.json")}
     prices = parse_prices(json.loads((probe / "prices.json").read_text()))
@@ -266,6 +272,15 @@ def run(lane=LANE):
     return s
 
 
+def probe_digest(probe_dir):
+    """One sha256 over the probe's files (name and bytes, sorted): the probe is too large to commit, so the PREREG
+    records this digest and `run` refuses a probe that differs."""
+    h = hashlib.sha256()
+    for p in sorted(Path(probe_dir).glob("*.json")):
+        h.update(p.name.encode() + p.read_bytes())
+    return h.hexdigest()
+
+
 def shape(x, depth=0):
     """The structure of a JSON value, never a value."""
     if isinstance(x, dict):
@@ -287,6 +302,7 @@ def probe(lane=LANE, get=None):
     (out / "list.json").write_text(json.dumps(body))
     print("list:", json.dumps(shape(body))[:1500])
     coins = [c for c in parse_list(body) if c["peg"] == "peggedUSD"]
+    failed = []
     for i, c in enumerate(coins):
         f = out / f"coin_{c['id']}.json"
         if f.exists():
@@ -294,16 +310,17 @@ def probe(lane=LANE, get=None):
         st, b = get(COIN.format(id=c["id"]))
         if st == 200:
             f.write_text(json.dumps(b))
+        else:
+            failed.append((c["id"], st))
         if i == 0:
             print("coin:", json.dumps(shape(b))[:1500])
+    if failed:   # a 429 is never cached: run probe again until this is empty, before the freeze
+        print(f"{len(failed)} coin requests failed (run probe again): {failed[:20]}")
     st, body = get(PRICES)
     assert st == 200, f"prices: {st}"
     (out / "prices.json").write_text(json.dumps(body))
     print("prices:", json.dumps(shape(body))[:800])
-    h = hashlib.sha256()
-    for p in sorted(out.glob("*.json")):
-        h.update(p.name.encode() + p.read_bytes())
-    print(f"{len(coins)} peggedUSD coins; probe sha256 {h.hexdigest()}")
+    print(f"{len(coins)} peggedUSD coins; probe sha256 {probe_digest(out)}")
 
 
 if __name__ == "__main__":

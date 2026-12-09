@@ -11,6 +11,28 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L104 · 2026-12-09 · Two checks I trusted could not see what I said they saw; a guard states its blind zone
+- **What happened** ([second critic](reviews/room_20261209/critic_r551_draft4.md), [R551 FINDINGS](../experiments/pendle_pt_fix_v1/FINDINGS.md)).
+  - **The unit gate.** Draft 4 of R551 said a wrong unit would be caught by the gate on E outside [10⁻⁶, 10]. The
+    second critic ran `choose_k(2, 1.5, 0.05)`: a normalised share at a decimal gap of 2 picks k 2 by both reads,
+    and E is then 0.01, inside the window. The gate saw errors of 10⁷ and more, nothing smaller. One book market
+    (Flux fUSDC, gap 2) sat in the blind zone.
+  - **The same pass found two false alarms.** The diff gate would have fired on every unread unit whose R549 exit
+    was "ok at +168h", and the gate's low side would have withheld the whole run for one real dead token.
+  - **R549's null** (found on R551's run). The fitted failure rate was small, so 37% of null draws had no failure.
+    The null's q95 was then the promise itself (2.755 bp a day), and PROMISING needed an average exit above par:
+    out of reach by construction. R549's power table had used assumed inputs, not the fitted rate.
+- **What surprised me.** I wrote each check's purpose as its reach. Two of the three gate faults were false alarms
+  (a result hidden), not misses, so a guard can bury a result as easily as pass a wrong one.
+- **What I do differently.**
+  - Each guard and threshold in a PREREG states its blind zone in numbers: the error sizes it cannot see, the false
+    alarms it can raise, and the verdicts it can never return.
+  - The zone is covered by a second check (here, a sensitivity re-decision for gaps of 1 to 6) or named as a
+    weakness.
+  - For a simulated null, the power check includes the fitted case where most draws have no event.
+- **CLAUDE.md:** the second time a check's reach was assumed rather than computed (L101: a bootstrap cannot see
+  losses its sample lacks), so it is promoted. Step 4's power line gains the blind-zone sentence.
+
 ## L103 · 2026-12-09 · A unit is a property of each contract; my first fix of the unit bug was itself wrong
 - **What happened** ([R549 FINDINGS](../experiments/pendle_pt_v1/FINDINGS.md), [R551 PREREG](../experiments/pendle_pt_fix_v1/PREREG.md)).
   - R549 printed PROMISING at 1.45 × 10¹³ bp a day: on 53 markets the Pendle index was read in base units. I wrote a
