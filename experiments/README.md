@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (249)
+## Other registered rounds (done, registered or planned) (250)
 
+- **[pendle_pt_v1](pendle_pt_v1/)** R549, REGISTERED PENDING, 1 trial. Ethereum stablecoin Pendle PTs on the agent's filter (TVL >= $2.5m, implied >= 8%, >= 30 days), held to maturity through the failures: 343 type-0 markets of 2023-2026, exit at the YT's max index and the yield token's price; PROMISING on reading 1 above a simulated issuer-failure null's q95 at 1.52 bp/day with top-trim and leave-two-out at the bar, CLOSED on reading 2 below its q05 or a promise below the bar ([PREREG](pendle_pt_v1/PREREG.md))
 - **[stockperp_gap_v1](stockperp_gap_v1/)** R547, REGISTERED PENDING, 1 trial. Kraken's reserved sample, batch 1 of 4: stock perps short Kraken (premium-only funding; open-set longs paid 28.4%/yr) and long trade.xyz (half floor; 7.1%/yr), fixed book on the nine reserved single stocks; R391's batch rule at alpha 0.05 (one candidate), NW lag 10; one run ([PREREG](stockperp_gap_v1/PREREG.md), [FINDINGS](stockperp_gap_v1/FINDINGS.md))
 - **[maker_fwd_exec_v1](maker_fwd_exec_v1/)** R546, REGISTERED PENDING, 1 trial. R514's forward Kraken maker saving re-evaluated on executions: fill when an execution strictly through the live best quote happens in (snap, snap + H]; R514's own rule at H 1 h (PASS mean > 0 and NW t >= 2 at 30+ days); run once at R514's read, refuses before 30 on-time snapshot days ([PREREG](maker_fwd_exec_v1/PREREG.md))
 - **[maker_exec_v1](maker_exec_v1/)** R545, REGISTERED PENDING, 1 trial. R513's Kraken thin-coin maker saving with fills only from executions after the order: the open-only fills (1,921 windows; Kraken candles open at the previous close, R544) checked trade by trade; R513's PASS rule on the corrected H 6 h lat-0 cell: CONFIRMED / WEAK / ARTIFACT (mean <= 0) / INCOMPLETE (>5% of the decided cell's flags in bad windows) ([PREREG](maker_exec_v1/PREREG.md), [FINDINGS](maker_exec_v1/FINDINGS.md))
@@ -359,9 +360,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (1)
+## Unregistered folders (0)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
-
-- **[pendle_pt_v1](pendle_pt_v1/)** No registry row; scope unclassified.

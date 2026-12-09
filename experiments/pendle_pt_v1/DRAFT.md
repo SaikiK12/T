@@ -65,7 +65,7 @@
 ## Gate and label
 - **Gate 1 window.** Pendle's archive, never read by the lab for this question, with the partial reads above
   disclosed. Ethereum only: the census covers Ethereum's five factories, so other chains are out.
-- **Label: futility screen** (GATES.md, "Power"), by the power table below. On this universe's 78 issuers, 80% power
+- **Label: futility screen** (GATES.md, "Power"), by the power table below. On this universe's 70 book issuers, 80% power
   needs a true yield near 3 bp a day, a book with almost no failures. The round measures more than it can decide:
   - the yield the filter actually earned;
   - its exact split into promised yield and failure loss;
@@ -99,7 +99,8 @@ file and `PT.expiry()` on chain. These are fixed fields, except the census flag:
     label is "Flux USDC" by its own `name()`.
   - Left apart: `tmvUSDC` ("USDC Meta Vault") and the TermMax vault, since nothing on chain ties them.
 - **Duplicates.** Same case-folded asset and expiry day. Kept and counted (`dup_n`).
-- **Counts** (`universe.csv`, built 2026-12-09):
+- **Counts** (`universe.csv`, rebuilt 2026-12-09 for draft 3; the market list is unchanged, 14 issuer labels and
+  7 known-failure marks changed):
 
   | Count | Value |
   |---|---|
@@ -108,12 +109,13 @@ file and `PT.expiry()` on chain. These are fixed fields, except the census flag:
   | Flagged | 63 |
   | Expiring in 2024 / 2025 / 2026 | 32 / 157 / 160 |
   | Flagged by expiry year | 3 / 34 / 26 |
-  | Issuers after aliases | 78 |
-  | Largest issuers | Ethena 42, Midas 25, Strata 17, infiniFi 15, Aave 14 |
-  | Single-market issuers | 16 |
-  | Issuer rule | list protocol 260; a listed market of the same asset 74; yield token 15 (some by alias) |
-  | LP accounting assets (type 1) | 6: two GHO-USR gauges, two Balancer GHO-USDf yVaults, two Royco apyUSD tranches |
-  | Known failures | 8: USD0++ 4 (expiries 2024-10-31 ×2, 2025-01-30, 2025-03-27), sdeUSD 2 (2025-12-11), xUSD 2 (2025-09-25, 2025-12-18) |
+  | Issuers after aliases and merges | 72 (70 among the 343 type-0 markets, the book's population) |
+  | Largest issuers (type 0) | Ethena 44, Midas 26, Strata 17, Sky protocol 15, infiniFi 15, Aave 14 |
+  | Single-market issuers (type 0) | 14 |
+  | Issuer rule | list protocol 260 (10 of them merged, 7 by alias); a listed market of the same asset 74 (2 merged, 2 by alias); yield token 15 (9 by alias) |
+  | LP accounting assets (type 1) | 6, out of the book: two GHO-USR gauges, two Balancer GHO-USDf yVaults, two Royco apyUSD tranches |
+  | Type-0 markets by expiry year / flagged | 2024: 32 / 3; 2025: 154 / 33; 2026: 157 / 26 |
+  | Known failures | 15: USD0++ 4 (expiries 2024-10-31 ×2, 2025-01-30, 2025-03-27), sdeUSD 2 (2025-12-11), xUSD 2 (2025-09-25, 2025-12-18), USR 3 and wstUSR 4 (Resolv, added in draft 3). The mark is by asset, so it includes markets that expired before the incident |
   | Classed by on-chain symbols | none: the 6 markets without a PT symbol are 2 Balancer ETH pools and 4 USDe markets expiring after the window |
 
   - The 4 "not found" markets are "What????" test markets of 2024-09-03, outside the stablecoin class.
@@ -267,21 +269,26 @@ file and `PT.expiry()` on chain. These are fixed fields, except the census flag:
   | 0.00 | 0.00 / 0.21 |
 
   The s = 1 null is wider than such a world, so its size at the bar is below α.
-- **On the universe's own issuers** (`power_sim.py universe FRAC`: the 349 markets' real issuer labels, 78 issuers;
-  each market bought with probability FRAC, assumed):
+- **On the universe's own issuers** (`power_sim.py universe FRAC 400 0.5 3,2.5,2,1.76,1.52,1,0.76,0`, on the
+  draft-3 universe: the 343 type-0 markets' issuer labels, 70 issuers; each market bought with probability FRAC,
+  assumed):
 
-  | True Y (bp/day) | FRAC 0.6 (N about 209): PROMISING / CLOSED | FRAC 0.9 (N about 314) |
+  | True Y (bp/day) | FRAC 0.6 (N 206): PROMISING / CLOSED | FRAC 0.9 (N 309) |
   |---|---|---|
-  | 3.00 | 0.70 / 0.00 | 0.81 / 0.00 |
-  | 2.00 | 0.12 / 0.02 | 0.14 / 0.02 |
-  | 1.52 | 0.05 / 0.04 | 0.04 / 0.05 |
-  | 1.00 | 0.02 / 0.09 | 0.01 / 0.06 |
-  | 0.00 | 0.00 / 0.19 | 0.00 / 0.21 |
+  | 3.00 | 0.43 / 0.00 | 0.81 / 0.00 |
+  | 2.50 | 0.22 / 0.00 | 0.33 / 0.01 |
+  | 2.00 | 0.09 / 0.03 | 0.15 / 0.03 |
+  | 1.76 | 0.05 / 0.03 | 0.09 / 0.02 |
+  | 1.52 | 0.06 / 0.05 | 0.05 / 0.04 |
+  | 1.00 | 0.01 / 0.07 | 0.02 / 0.07 |
+  | 0.76 | 0.01 / 0.10 | 0.02 / 0.12 |
+  | 0.00 | 0.00 / 0.17 | 0.00 / 0.21 |
 
+  The merged clusters (Ethena 44, Sky 15) cost power: at FRAC 0.6 and 3 bp/day it fell from draft 2's 0.70 to 0.43.
 - **Size holds:** PROMISING at the bar is 0.01-0.06.
-- **Power is low except far above the bar.** On this universe, 80% power comes only near a true 3 bp/day, which
-  is a book with almost no failures. At 2 bp/day it is 0.12-0.14. CLOSED reaches about 0.2 when the truth is 0.
-  Hence the futility label.
+- **Power is low except far above the bar.** On this universe, 80% power comes only near a true 3 bp/day with
+  most markets bought, which is a book with almost no failures. At 2 bp/day it is 0.09-0.15. CLOSED reaches about
+  0.2 when the truth is 0. Hence the futility label.
 - **Independence is the weak point.** Failures came in a wave in 2025-11, and Stream's loss touched Elixir. A
   correlated world has wider tails than this null, so the true size of PROMISING is larger than shown.
 
@@ -295,16 +302,17 @@ file and `PT.expiry()` on chain. These are fixed fields, except the census flag:
   |---|---|---|---|---|
   | Prior | 0.10 | 0.15 | 0.10 | 0.65 |
 
-- **Forecast on the universe's issuers** (the mean of the two FRAC columns):
-  - P(PROMISING) = 0.10 × 0.75 + 0.15 × 0.13 + 0.10 × 0.045 + 0.65 × 0.015 ≈ 0.11;
-  - P(CLOSED) ≈ 0.65 × 0.12 + 0.10 × 0.045 ≈ 0.08;
-  - P(OPEN) ≈ 0.81.
+- **Forecast on the universe's issuers** (the mean of the two FRAC columns, each bin at its midpoint: 3.0 for
+  "≥ 3", since the simulated book with no failure yields 3.12; then 2.5, 1.76 and 0.76; critic 2, M6):
+  - P(PROMISING) = 0.10 × 0.62 + 0.15 × 0.275 + 0.10 × 0.07 + 0.65 × 0.015 ≈ 0.12;
+  - P(CLOSED) = 0.15 × 0.005 + 0.10 × 0.025 + 0.65 × 0.11 ≈ 0.08;
+  - P(OPEN) ≈ 0.80.
 - **Point predictions:**
   - Y_promised between 2.2 and 3.5 bp/day;
   - h_book between 2% and 10%;
   - L_book between 0.5 and 0.97;
   - Y_book between −2 and 3 bp/day.
-- **Why a cycle at P(PROMISING) ≈ 0.11** (near CLAUDE.md's 10% line, so say why). The agent trades this filter on paper
+- **Why a cycle at P(PROMISING) ≈ 0.12** (near CLAUDE.md's 10% line, so say why). The agent trades this filter on paper
   today. This replays it, for the first time, through the failures that API survivors hide. The decomposition and
   the failure rate are the inputs the next rung needs: the issuer failure rate on a population of hundreds, from
   DefiLlama's stablecoin series.
@@ -332,8 +340,8 @@ file and `PT.expiry()` on chain. These are fixed fields, except the census flag:
 - The power simulation's world is the null's own model, so its size column is nominal by construction.
 
 ## Order (at the freeze)
-1. Build `universe.csv`, and fill its counts and the power row at its N and K.
-2. A second critic reads this draft and the runner.
+1. Build `universe.csv`, and fill its counts and the power row at its N and K (done; rebuilt for draft 3).
+2. A second critic reads this draft and the runner (done; answered above).
 3. Freeze with `lab.prereg.freeze`. Then a REGISTERED row R549 and the forecasts.
 4. One run: `python scripts/run_pendle_pt.py run` (`resume` after a stop).
 5. FINDINGS with the by-year table first. A critic reads it before the owner.

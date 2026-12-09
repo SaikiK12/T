@@ -70,7 +70,8 @@ def main():
     rng = np.random.default_rng(549)
     y0, y1 = true_y(0.0, rng), true_y(1.0, rng)
     slope = y0 - y1
-    print(f"{'universe issuers, ' if UNIVERSE else ''}assumed N={N} K={K} hit share {HIT}; true Y with no failure {y0:.2f} bp/day, with every issuer failed {y1:.2f}")
+    print(f"{'universe issuers, ' if UNIVERSE else ''}assumed N={N} K={K} hit share {HIT}; "
+          f"true Y with no failure {y0:.2f} bp/day, with every issuer failed {y1:.2f}")
     print("| true Y (bp/day) | q (issuers failing) | P(PROMISING) | P(CLOSED) | P(OPEN) |")
     print("|---|---|---|---|---|")
     for target in TARGETS:

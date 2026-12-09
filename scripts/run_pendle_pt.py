@@ -54,7 +54,8 @@ EXP_LO = int(datetime(2023, 1, 1, tzinfo=timezone.utc).timestamp())
 EXP_HI = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp())   # expiry < 2026-12-01
 REDEEM_WAITS = (3600, 7 * 86400, 30 * 86400)   # first unpaused of these after expiry
 B_BOOT, SEED, TRIM = 10_000, 549, 10
-KNOWN = {"xusd", "deusd", "sdeusd", "usd0++", "usdx", "susdx", "usr", "wstusr"}   # outcomes known in kind before the freeze
+# outcomes known in kind before the freeze (Resolv's USR and wstUSR added in draft 3)
+KNOWN = {"xusd", "deusd", "sdeusd", "usd0++", "usdx", "susdx", "usr", "wstusr"}
 # One company under two labels, merged before the run from the labels and the yield tokens' own name() (2026-12-09):
 # merging only makes clusters larger, which widens the null.
 ALIASES = {"ethena (ethereal)": "ethena", "asymmetry": "asymmetry finance", "sky": "sky protocol",
@@ -576,7 +577,7 @@ MCOLS = ["market", "issuer", "asset", "known_failure", "listed", "flagged", "ass
 
 def market_record(u, get):
     status, msg, rows, total = history(u["market"], get)
-    entry = book_entry(u, rows, unread=status != 200 or len(rows) < total)
+    entry = book_entry(u, rows, unread=status != 200 or len(rows) < max(total, 1))   # an empty history too
     rec = {k: u.get(k, "") for k in ("market", "issuer", "asset", "known_failure", "listed", "flagged", "asset_type",
                                      "expiry_utc", "expiry_ts")}
     rec.update(hist_status=status, hist_rows=len(rows), hist_total=total, entry_how="", entry_ts="", implied="",
