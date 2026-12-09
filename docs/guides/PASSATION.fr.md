@@ -14,7 +14,7 @@ arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment r
 
 | Robot (fichier dans `.github/workflows/`) | Ce qu'il fait | Quand |
 |---|---|---|
-| `claude-december-reads.yml` | Les lectures de décembre (R523, R527, R510, R512, R514, R521). Il compte d'abord les jours, ne lit qu'à la date prévue, et réécrit la page en français [LISEZMOI](../reviews/december_reads/LISEZMOI.md) | chaque jour à 09:47 UTC, du 13-12 au 31-01 |
+| `claude-december-reads.yml` | Les lectures de décembre (R523, R527, R510, R512, R514, R521), puis les regards complets de R509, R520 et R524 (90 et 180 jours). Il compte d'abord les jours, ne lit qu'à la date prévue, et réécrit la page en français [LISEZMOI](../reviews/december_reads/LISEZMOI.md). Si une lecture plante, les autres continuent et le passage finit en rouge dans « Actions » | chaque jour à 09:47 UTC, du 13-12-2026 à fin juillet 2027 |
 | `claude-carry-paper.yml` | Les lanes papier de carry, dont R509, R512, R514, R520 et R524, qui nourrissent les lectures de décembre | chaque heure de 00:29 à 07:29 UTC |
 | `claude-flow-paper.yml` | Les lanes papier de flux (R200, R214-R225, R448, R449, R451) | toutes les 15 minutes |
 | `claude-gatefill.yml`, `claude-usopen.yml`, `claude-usopen-dex.yml` | R498, R371 et R457 (papier) | plusieurs fois par jour |
@@ -43,9 +43,13 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
 | 13-12 | R523 (Kraken+HL et Deribit+HL) | Mise sur Kraken + Hyperliquid seulement | Pas de mise ; R510 décide |
 | 15-12 | R527 (trois plateformes) | Comme R523 | Comme R523 |
 | 19-12 / 03-01 | R510 (Kraken+HL rapide) | Mise 1 : 2 000 € sur Kraken + Hyperliquid | Pas de mise Kraken avant le regard de février |
-| 19-12 | R512, R514 | Pas de mise sur ces seules lectures | Rien ne change |
+| 19-12 | R512, R514 | Pas de mise sur ces seules lectures. R514 n'est pas une preuve d'économie (sa règle de bougies compte des échanges d'avant l'ordre) : R546, lancé à la main, décide | R512 : pas de plan à trois plateformes. R514 : on reste au coût taker |
 | 21-12 / 06-01 | R521 (Deribit+HL) | Pas de mise sur ce seul résultat | Rien ne change |
-| février-mai 2027 | Regards complets de R509, R512, R520, R524 (90 et 180 jours) | Décisions d'échelle | Un échec de R509 arrête toute mise Kraken |
+| février-juillet 2027 | Regards complets de R509, R520, R524 (90 et 180 jours), lus par le même robot ; R512 se décide seul jusqu'au jour 180 | Décisions d'échelle, jamais une mise à elles seules : au-delà de 2 000 €, il faut un gain mesuré d'au moins environ 5 % par an | Un échec de R509 arrête toute mise Kraken |
+
+- **Ajout du 09-12** (`december_decision_20261125.md`, addendum 12-09, écrit avant toute lecture) :
+  - un FAIL qui suit un PASS l'emporte (le coupe-circuit d'une jambe arrête la mise) ;
+  - le PASS de R510 suppose d'abord que tu confirmes ton accès aux dérivés Kraken EEA.
 
 ## 4. Ce que tu dois faire, et ne pas faire
 - **Les ordres et l'argent sont à toi** (`AGENTS.md`). Aucun robot ne passe d'ordre.
