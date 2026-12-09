@@ -307,7 +307,12 @@ def run(lane=LANE):
     verify(prereg)
     sys.path.insert(0, str(ROOT / "scripts"))
     from run_pendle_pt import check_hashes
-    check_hashes(prereg)
+    pairs = check_hashes(prereg)
+    hashed = {(ROOT / path).resolve() for path, _ in pairs}
+    unhashed = [str(x) for x in (ROOT / "scripts" / "run_stable_failure.py", lane / "base_map.csv")
+                if x.resolve() not in hashed]
+    if unhashed:   # a frozen input the table forgot could change unseen (fifth critic, B3)
+        raise SystemExit(f"the PREREG's Inputs table does not hash {unhashed}")
     probe = lane / "results" / "probe"
     m = re.search(r"Probe sha256: `([0-9a-f]{64})`", prereg.read_text(encoding="utf-8"))
     if not m or probe_digest(probe) != m.group(1):

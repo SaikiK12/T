@@ -13,6 +13,19 @@ def series(n, f, start=D0):
     return {start + timedelta(days=i): f(i) for i in range(n)}
 
 
+def inputs(lane, base="0x" + "e" * 40, with_map=True):
+    """The PREREG's Inputs rows for a temporary lane: the runner and, unless left out, the lane's base map."""
+    import hashlib
+    bm = lane / "base_map.csv"
+    if not bm.exists():
+        bm.write_text(f"asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,{base},B,ethereum,1\n")
+    script = "scripts/run_stable_failure.py"
+    rows = f"| `{script}` | {hashlib.sha256((sf.ROOT / script).read_bytes()).hexdigest()} |\n"
+    if with_map:
+        rows += f"| `{bm}` | {hashlib.sha256(bm.read_bytes()).hexdigest()} |\n"
+    return rows
+
+
 def coin(i, sym, gecko):
     return {"id": str(i), "symbol": sym, "name": sym, "gecko_id": gecko, "peg": "peggedUSD", "mech": ""}
 
@@ -175,7 +188,7 @@ class EndToEndTests(unittest.TestCase):
             probe.mkdir(parents=True)
             (probe / "list.json").write_text("{}")
             good = sf.probe_digest(probe)
-            (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{good}`\n")
+            (lane / "PREREG.md").write_text(inputs(lane) + f"\nProbe sha256: `{good}`\n")
             freeze(lane / "PREREG.md")
             (probe / "prices.json").write_text("[]")              # a file added after the freeze
             with self.assertRaises(SystemExit) as e:
@@ -194,7 +207,7 @@ class EndToEndTests(unittest.TestCase):
             (probe / "list.json").write_text(json.dumps({"peggedAssets": [
                 dict(id=9, symbol="Z", name="Z", gecko_id="z", pegType="peggedUSD")]}))
             (probe / "prices.json").write_text("[]")
-            (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+            (lane / "PREREG.md").write_text(inputs(lane) + f"\nProbe sha256: `{sf.probe_digest(probe)}`\n")
             freeze(lane / "PREREG.md")
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
@@ -229,6 +242,26 @@ class EndToEndTests(unittest.TestCase):
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
             self.assertIn("share a gecko_id", str(e.exception))
+
+    def test_run_refuses_a_prereg_that_does_not_hash_the_base_map(self):
+        from lab.prereg import freeze
+        with tempfile.TemporaryDirectory() as d:
+            lane = Path(d)
+            probe = lane / "results" / "probe"
+            probe.mkdir(parents=True)
+            (probe / "list.json").write_text("{}")
+            (lane / "PREREG.md").write_text(inputs(lane, with_map=False) + f"\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+            freeze(lane / "PREREG.md")
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("does not hash", str(e.exception))
+
+    def test_a_base_address_in_another_form_refuses(self):
+        with tempfile.TemporaryDirectory() as d:
+            bm = Path(d) / "base_map.csv"
+            bm.write_text("asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,ethereum:0xabc,B,e,1\n")
+            with self.assertRaises(SystemExit):
+                sf.load_book_addresses(bm)
 
     def test_run_refuses_a_changed_base_map(self):
         with tempfile.TemporaryDirectory() as d:
