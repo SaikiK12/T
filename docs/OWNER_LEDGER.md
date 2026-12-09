@@ -279,3 +279,7 @@
 
 > So continue but try to have thé same mind as gemini if it indeed gave you more ideas for lanes and more etc other problems that he solved etc
 
+## 2026-12-09 22:15 UTC
+
+> Continue but really try to finish or use code Space in the T repo to have more power to finish more lanes and have good réponses please have a haïku that structurize better the repo the Root folder is messy many files many folders no good trees etc really you cant remember all of the files easily so tou surely miss things continue on those quests and other the things to continue
+
