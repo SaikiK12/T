@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-09T14:00:00+00:00",
+ "last_scored_hour": "2026-12-09T19:00:00+00:00",
  "days_ticketed": 69,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": 0.02965354861273302,
+  "market_mean_apr_now": 0.002171457780859032,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.244371384382248,
+    "apr": 1.1851793354920424,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 1.067048301038085,
-    "spot": false
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.6401102207382792,
+    "apr": 0.7471233667608128,
     "spot": false
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.3416314779133245,
+    "apr": 0.33853506112791365,
     "spot": false
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.32382191966462415,
+    "apr": 0.18256204993425248,
+    "spot": false
+   },
+   {
+    "symbol": "AKEUSDT",
+    "apr": 0.1275820969992007,
     "spot": false
    }
   ],
@@ -74,50 +74,46 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.12543833065137733
+    "apr": 0.12847999790513617
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.3432216629092485
+    "apr": 0.3393283295857449
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 1.0660433319420313
+    "apr": 0.7460600000528455
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.2374716704168047
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.6389933345417376
+    "apr": 1.1778550030430779
    }
   ],
-  "market_mean_apr_now": 0.12265659064468082,
+  "market_mean_apr_now": 0.08318523787797029,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.2374716704168047,
+    "apr": 1.1778550030430779,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 1.0660433319420313,
-    "spot": true
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.6389933345417376,
+    "apr": 0.7460600000528455,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.3432216629092485,
+    "apr": 0.3393283295857449,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.12543833065137733,
+    "apr": 0.12847999790513617,
+    "spot": true
+   },
+   {
+    "symbol": "INITUSDT",
+    "apr": 0.07470333129125115,
     "spot": true
    }
   ],
