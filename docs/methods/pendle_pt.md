@@ -44,6 +44,11 @@ found (arXiv 2610.34930, read in its data and trading sections), and the lab's M
    (`docs/reviews/room_20261208/scout_pendle_onchain.md`).
 3. **Rung c, forward.** The recorder's markets, bought on the filter and marked daily to maturity, with the exit cost
    read from the pool. It cannot see a tail in months; it checks the marks and the execution.
+4. **Rung d, the issuer failure rate** (named 2026-12-09 by R549's power table; called "rung c" in a first note
+   below and in self-review 6, renamed here so the two do not collide). The rate of durable depegs per issuer-year on
+   the population of USD stablecoins that DefiLlama tracks, by mechanism. A book of 40-100 issuers cannot estimate
+   it; hundreds can. It shares R549's outcomes, so it is read only after R549's run. The lab does not hold the data
+   (`data/defillama/manifest.json` has only `perps`).
 
 ### Rung b's route, checked 2026-12-09 (scout's report, key claims re-run by me)
 - **What I re-ran on the sources.**
@@ -196,8 +201,8 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
   - Power is low: 80% needs a true yield near 3 bp a day and about 100 issuers. The round is labelled a futility
     screen. It is still run because it replays the agent's own filter through the failures, which no source has
     done.
-- **Next rung (c), named by the power table:** the issuer failure rate on a population of hundreds (DefiLlama's
-  stablecoin series), which a book of 40-100 issuers cannot give.
+- **Next rung (d; first called c), named by the power table:** the issuer failure rate on a population of hundreds
+  (DefiLlama's stablecoin series), which a book of 40-100 issuers cannot give.
 
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).

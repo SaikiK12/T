@@ -66,7 +66,7 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
 
 ## 5. Ce qui reste ouvert (où reprendre)
 - **R549, les PT Pendle tenus à l'échéance** : gelé et lancé le 09-12 si le temps le permet. Le résultat est dans
-  `experiments/pendle_pt_v1/`, avec son FINDINGS. L'étape suivante (rung c) est le taux de faillite des émetteurs de
+  `experiments/pendle_pt_v1/`, avec son FINDINGS. L'étape suivante (rung d) est le taux de faillite des émetteurs de
   stablecoins à rendement, sur des centaines d'émetteurs (DefiLlama). Elle n'est lue qu'après R549.
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
