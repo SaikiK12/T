@@ -1,6 +1,6 @@
 {
- "last_hour": "2026-12-08T23:00:00+00:00",
- "days_scored": 68,
+ "last_hour": "2026-12-09T01:00:00+00:00",
+ "days_scored": 69,
  "short_now": {
   "tvc": [
    "AMDUSDT",
@@ -19,39 +19,39 @@
    "XRPUSDT"
   ],
   "t4": [
+   "EVAAUSDT",
    "INITUSDT",
+   "KORUUSDT",
    "MMTUSDT",
    "PIEVERSEUSDT",
-   "SKHYNIXUSDT",
-   "SPCXUSDT",
-   "UNIUSDT"
+   "SKHYNIXUSDT"
   ]
  },
  "A": {
-  "days": 68,
-  "total": 0.17052544593041113,
-  "total_2x": 0.127771760365818,
-  "total_3x": 0.08501807480122478,
+  "days": 69,
+  "total": -0.8126630187350783,
+  "total_2x": -0.8560738771487038,
+  "total_3x": -0.8994847355623296,
   "go_real": {
-   "n": 68,
-   "mean": 0.002507727146035458,
-   "hit": 0.5294117647058824,
-   "worst": -0.1072537748171812,
+   "n": 69,
+   "mean": -0.011777724909204033,
+   "hit": 0.5217391304347826,
+   "worst": -0.9831884646654894,
    "invalid_n": 0,
    "n_clusters": null,
    "checks": {
     "finite_returns": true,
     "enough_scored": true,
-    "mean_positive": true,
+    "mean_positive": false,
     "hit_rate": false,
-    "no_tail_event": true
+    "no_tail_event": false
    },
    "pass": false
   },
-  "ann": 0.9153204083029421,
-  "sharpe": 1.1774007633848942,
-  "t_nw": 0.5811542811399726,
-  "max_dd": 0.2063089069166285,
+  "ann": -4.298869591859472,
+  "sharpe": -1.7950826326971252,
+  "t_nw": -0.7421125916535313,
+  "max_dd": 1.1894973715821178,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,
@@ -60,30 +60,30 @@
   }
  },
  "B": {
-  "days": 68,
-  "total": 0.15105441425569338,
-  "total_2x": 0.14364833862678034,
-  "total_3x": 0.136242262997868,
+  "days": 69,
+  "total": -0.5602831826061736,
+  "total_2x": -0.5677849717022079,
+  "total_3x": -0.5752867607982417,
   "go_real": {
-   "n": 68,
-   "mean": 0.0022213884449366673,
-   "hit": 0.5882352941176471,
-   "worst": -0.0729977061488306,
+   "n": 69,
+   "mean": -0.008120046124727155,
+   "hit": 0.5797101449275363,
+   "worst": -0.7113375968618669,
    "invalid_n": 0,
    "n_clusters": null,
    "checks": {
     "finite_returns": true,
     "enough_scored": true,
-    "mean_positive": true,
+    "mean_positive": false,
     "hit_rate": true,
-    "no_tail_event": true
+    "no_tail_event": false
    },
-   "pass": true
+   "pass": false
   },
-  "ann": 0.8108067824018835,
-  "sharpe": 2.2364936901447656,
-  "t_nw": 1.2911988963550212,
-  "max_dd": 0.07489388865265312,
+  "ann": -2.9638168355254115,
+  "sharpe": -1.7640156747433948,
+  "t_nw": -0.7618363027708366,
+  "max_dd": 0.7615235159343519,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,

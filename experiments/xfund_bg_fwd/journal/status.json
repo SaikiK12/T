@@ -1,13 +1,19 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-08T01:09:16.335811+00:00",
+ "updated": "2026-12-09T01:09:57.035952+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.028
+  "gate": 1.039
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -17,12 +23,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -93,12 +93,6 @@
     "spread_in": 0.4655
    },
    {
-    "coin": "UVXYUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.6271
-   },
-   {
     "coin": "MOVEUSDT",
     "long": "binance",
     "short": "gate",
@@ -151,18 +145,24 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.4969
+   },
+   {
+    "coin": "NAVERUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.5401
    }
   ],
-  "scored_days": 34,
+  "scored_days": 35,
   "late_days": 8,
-  "total": 0.0048904539,
-  "total_2x": 0.0024404539000000003,
-  "total_3x": -9.546099999999851e-06,
-  "total_close": 0.0055343162,
-  "nw_t": 1.748298656789353,
+  "total": 0.0046947936,
+  "total_2x": 0.0022447936000000003,
+  "total_3x": -0.00020520639999999985,
+  "total_close": 0.0053386559,
+  "nw_t": 1.6446613431127848,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-08"
+ "last_day": "2026-12-09"
 }

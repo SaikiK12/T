@@ -326,3 +326,6 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-08T00:31:39Z,2026-12-08,A,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 1.028, ""hyperliquid"": 0.989, ""mexc"": 1.0}"
 2026-12-08T00:31:39Z,2026-12-08,B,ontime,0,1,11,"{""binance"": 1.0, ""gate"": 1.028, ""hyperliquid"": 0.989, ""mexc"": 1.0}"
 2026-12-08T00:31:39Z,2026-12-08,C,ontime,1,1,20,"{""binance"": 1.0, ""gate"": 1.028, ""hyperliquid"": 0.989, ""mexc"": 1.0}"
+2026-12-09T00:31:44Z,2026-12-09,A,ontime,1,1,20,"{""binance"": 1.0, ""gate"": 1.039, ""hyperliquid"": 0.994, ""mexc"": 1.0}"
+2026-12-09T00:31:44Z,2026-12-09,B,ontime,0,0,11,"{""binance"": 1.0, ""gate"": 1.039, ""hyperliquid"": 0.994, ""mexc"": 1.0}"
+2026-12-09T00:31:44Z,2026-12-09,C,ontime,0,0,20,"{""binance"": 1.0, ""gate"": 1.039, ""hyperliquid"": 0.994, ""mexc"": 1.0}"
