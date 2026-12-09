@@ -11,6 +11,33 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L102 · 2026-12-09 · A second critic found five more bugs, all toward the edge; the tests never ran the command
+- **What happened** ([critic 2](reviews/room_20261209/critic2_r549_draft.md), [PREREG](../experiments/pendle_pt_v1/PREREG.md)).
+  - After draft 2 had answered 15 blocking items, a second Haiku critic found five more in the runner. Each one
+    favoured the edge:
+    - the exit index fell back to one read;
+    - a market whose history errored left the book silently, and a transient 4xx was cached for good;
+    - one issuer sat under two labels (syrupUSDC, USDS, USDe, and Flux USDC under "fluid");
+    - a sparse-hit book had no null, so PROMISING could not fire and CLOSED tested the wrong number;
+    - LP tokens entered a stablecoin book.
+  - Twenty unit tests passed on the frozen runner. Its first run as a command failed at once: `lab` was not on the
+    import path, because every test imported the module, and none ran `python scripts/run_pendle_pt.py run`. Nothing
+    had been read yet, so the run was started again with `PYTHONPATH` set, a setting of the shell, not of the frozen
+    code.
+  - I had also missed Resolv's March 2026 failure in the known-failure list, although the reader's table holds it.
+- **What surprised me.** The second critic found as many edge-favouring bugs as a careful draft could hide. The
+  direction is the same as self-review 4's: errors I do not see lean my way. And a suite of unit tests had made me
+  believe the program worked, while the program is the command a person types.
+- **What I do differently.**
+  - A runner with a decision is read by two critics before the freeze, the second on the draft that answers the
+    first. The second pass is where the quieter bugs are.
+  - Before a freeze, the frozen command runs once end to end on a fake lane or a market outside the universe, up to
+    the point where it would read an outcome.
+  - A list of "outcomes known before the freeze" is copied from the lab's incident table, row by row, not written
+    from memory.
+- **CLAUDE.md:** none. The first two points are the existing rules (rule 3's critic before the freeze; "Never claim
+  something works without running it") applied fully. If a third case comes, step 4 gains the end-to-end run.
+
 ## L101 · 2026-12-09 · The payoff is the contract's code, and a resampling test cannot see losses its sample lacks
 - **What happened** ([R549 draft 2](../experiments/pendle_pt_v1/DRAFT.md),
   [critic](reviews/room_20261209/critic_r549_draft.md)).
