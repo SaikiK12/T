@@ -1,6 +1,9 @@
+import csv
 import subprocess
 import sys
+import tempfile
 import unittest
+from pathlib import Path
 
 from scripts import run_pendle_pt as rp
 from scripts import run_pendle_pt_fix as fix
@@ -13,109 +16,161 @@ HIST = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.12, "tvl": 5e6}]}
 
 class Chain2(Chain):
     """R549's fake chain plus DefiLlama's block endpoint, which R551 uses for the entry block."""
+    lag = 0
 
     def __call__(self, url, data=None, **kw):
         if "coins.llama.fi/block/" in url:
             self.calls += 1
             ts = int(url.rsplit("/", 1)[1])
-            return 200, {"height": ts // 12, "timestamp": ts - ts % 12}
+            return 200, {"height": ts // 12, "timestamp": ts - ts % 12 - self.lag}
         return super().__call__(url, data=data, **kw)
 
 
-def chain_units(er_raw, price, sy_dec=18, tok_dec=18, ratio=1.0, after=None, pt_dec=None):
+def chain_units(er_raw, price, sy_dec=18, tok_dec=18, ratio=1.0, after=None, pt_dec=None, paused=None):
     """A fake chain whose SY index reads `er_raw` (the on-chain integer), the same at entry and exit.
 
-    `price` is the yield token's USD price; `after` (a price) replaces it after the entry, for a failure.
+    `price` is the yield token's USD price (a number or a function of time); `after` replaces it after the entry.
+    `pt_dec` None makes PT.decimals() revert.
     """
     p = price if after is None else (lambda ts: price if ts <= ENTRY_TS + 86400 else after)
-    return Chain2({("0xsy", rp.SEL_DECIMALS): sy_dec, ("0xpt", rp.SEL_DECIMALS): pt_dec, ("0xtok", rp.SEL_DECIMALS): tok_dec,
-                  ("0xsy", rp.SEL_EXCHANGE_RATE): er_raw, ("0xyt", rp.SEL_PY_STORED): er_raw,
-                  ("0xsy", rp.SEL_PREVIEW_REDEEM): int(ratio * 10 ** tok_dec), ("0xsy", rp.SEL_PAUSED): None},
-                 prices={"0xtok": p, "0xusdc": 1.0}, hist=HIST)
+    return Chain2({("0xsy", rp.SEL_DECIMALS): sy_dec, ("0xpt", rp.SEL_DECIMALS): pt_dec,
+                   ("0xtok", rp.SEL_DECIMALS): tok_dec,
+                   ("0xsy", rp.SEL_EXCHANGE_RATE): er_raw, ("0xyt", rp.SEL_PY_STORED): er_raw,
+                   ("0xsy", rp.SEL_PREVIEW_REDEEM): int(ratio * 10 ** tok_dec), ("0xsy", rp.SEL_PAUSED): paused},
+                  prices={"0xtok": p, "0xusdc": 1.0}, hist=HIST)
+
+
+def no_entry_price(v):
+    return lambda ts: None if ts <= ENTRY_TS + 86400 else v
+
+
+class ChooseK(unittest.TestCase):
+    def test_candidates(self):
+        self.assertEqual(fix.choose_k(None, 0.0, 1.0)[3], "units unread (decimals)")
+        self.assertEqual(fix.choose_k(0, 5.0, 1e-9)[:1], (0,))                 # no gap: 0 whatever the reads say
+        self.assertEqual(fix.choose_k(12, 11.9, 1.1e-12)[0], 12)              # standard SY
+        self.assertEqual(fix.choose_k(12, 0.01, 1.2)[0], 0)                   # normalised SY
+        self.assertEqual(fix.choose_k(12, None, 1.2)[:2], (0, None))          # index only
+        self.assertEqual(fix.choose_k(2, None, 2.357e-4)[0], 2)               # Flux fUSDC: 0.0236 USDC a share
+        self.assertIsNone(fix.choose_k(12, 12.0, 1.2)[0])                     # value and index disagree: bound
+        self.assertEqual(fix.choose_k(12, 11.5, None)[0], 12)                 # a price 3x off cannot flip it
 
 
 class FixTests(unittest.TestCase):
     def test_base_unit_index_is_rescaled(self):
-        # Midas-like: an 18-decimal SY over USDC whose index reads 1.084e6 raw (1.084 USDC a share, in base units)
-        c = chain_units(1_084_000, price=1.084)
-        rec = fix.market_record(market(), c)
-        self.assertEqual((rec["units_k"], rec["units_how"]), (12, "measured"))
+        # Midas-like: SY 18, PT 6, index 1.084e6 raw (1.084 USDC a share in base units): k = 12
+        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084, pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_how"]), (12, "value and index"))
         self.assertAlmostEqual(rec["v1"], 1.0)
-        self.assertGreater(rp.exit_value(market(), get=chain_units(1_084_000, price=1.084))["v1"], 1e11)  # R549
+        self.assertGreater(rp.exit_value(market(), get=chain_units(1_084_000, price=1.084, pt_dec=6))["v1"], 1e11)
 
-    def test_normalised_index_is_left_alone(self):
-        # RLP- or xSolvBTC-like: the index is normalised although the PT declares fewer decimals: k = 0
-        rec = fix.market_record(market(), chain_units(int(1.2 * E18), price=1.2, tok_dec=18))
-        self.assertEqual(rec["units_k"], 0)
+    def test_normalised_index_with_a_decimal_gap_is_left_alone(self):
+        # RLP-like: SY 18, PT 6, index normalised to 1e18: k = 0 by the value and by the index
+        rec = fix.market_record(market(), chain_units(int(1.2 * E18), price=1.2, pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_kdec"], rec["units_how"]), (0, 12, "value and index"))
         self.assertAlmostEqual(rec["v1"], 1.0)
 
-    def test_a_failure_after_entry_is_kept(self):
-        # the unit is set at the entry, so a 70% loss at the exit stays a 70% loss (no rounding at the exit)
-        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084, after=1.084 * 0.3))
+    def test_normalised_index_with_no_price_at_entry_takes_the_index(self):
+        # the case the decimals fallback of draft 3 valued at 1e-12 (critic a2): the index gives 0
+        rec = fix.market_record(market(), chain_units(int(1.2 * E18), price=no_entry_price(1.2), pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_how"]), (0, "index (no yield-token price at entry)"))
+        self.assertAlmostEqual(rec["v1"], 1.0)
+
+    def test_base_unit_index_with_no_price_at_entry_takes_the_index(self):
+        rec = fix.market_record(market(), chain_units(1_084_000, price=no_entry_price(1.084), pt_dec=6))
         self.assertEqual(rec["units_k"], 12)
-        self.assertAlmostEqual(rec["v1"], 0.3)
-        self.assertNotEqual(rec["p_yield_7d"], "")               # a hit: the stale-mark check ran
-
-    def test_unread_unit_falls_back_to_the_decimals(self):
-        # no yield-token price at the entry, an 18-decimal SY over a 6-decimal PT: k = 12 from the decimals
-        c = chain_units(1_084_000, price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.084, pt_dec=6)
-        rec = fix.market_record(market(), c)
-        self.assertEqual((rec["units_k"], rec["units_kdec"]), (12, 12))
-        self.assertEqual(rec["units_how"], "decimals (no yield-token price at entry)")
         self.assertAlmostEqual(rec["v1"], 1.0)
 
-    def test_unit_unread_and_no_decimals_takes_the_bound(self):
-        # no price at the entry and no PT decimals: reading 1 is 0, reading 2 the unitless A x exchangeRate / I
-        c = chain_units(1_084_000, price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.084)
+    def test_previewredeem_reverting_at_entry_takes_the_index(self):
+        def get(url, data=None, **kw):
+            c = chain_units(1_084_000, price=1.084, pt_dec=6)
+            if data and rp.SEL_PREVIEW_REDEEM[2:] in data.decode() and hex(ENTRY_TS // 12) in data.decode():
+                return 200, {"error": {"code": 3, "message": "execution reverted"}}
+            return c(url, data=data, **kw)
+        rec = fix.market_record(market(), get)
+        self.assertEqual(rec["units_k"], 12)
+        self.assertTrue(rec["units_how"].startswith("index (previewRedeem reverts at entry)"))
+
+    def test_value_and_index_disagree_takes_the_bound(self):
+        # index normalised (1.2) but the yield token priced 1e12 times its asset at entry: ambiguous, bound
+        c = chain_units(int(1.2 * E18), price=lambda ts: 1.2e12 if ts <= ENTRY_TS + 86400 else 1.2, pt_dec=6)
         rec = fix.market_record(market(), c)
         self.assertEqual(rec["units_k"], "")
-        self.assertTrue(rec["units_how"].startswith("units unread"))
+        self.assertTrue(rec["units_how"].startswith("ambiguous"))
         self.assertEqual((rec["exit_status"], rec["v1"]), ("units unread", 0.0))
         self.assertAlmostEqual(rec["v2"], 1.0)
 
-    def test_measured_unit_wins_over_the_decimals(self):
-        # RLP-like: SY 18, PT 6, but the index is normalised: measured k = 0 although the decimals say 12
-        rec = fix.market_record(market(), chain_units(int(1.2 * E18), price=1.2, pt_dec=6))
-        self.assertEqual((rec["units_k"], rec["units_kdec"], rec["units_how"]), (0, 12, "measured"))
-        self.assertAlmostEqual(rec["v1"], 1.0)
-        self.assertEqual(fix.units_summary([rec])["n_measured_differs_from_decimals_book"], 1)
+    def test_a_failure_after_entry_is_kept(self):
+        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084, after=1.084 * 0.3, pt_dec=6))
+        self.assertEqual(rec["units_k"], 12)
+        self.assertAlmostEqual(rec["v1"], 0.3)
+        self.assertNotEqual(rec["p_yield_7d"], "")               # R549's hit test ran
+
+    def test_ok_after_a_pause_is_rescaled_without_the_hit_check(self):
+        # paused at +1 h, open at +7 d: "ok at +168h", rescaled; R549 ran the stale-mark check on "ok" only
+        exp = 1_750_000_000
+        c = chain_units(1_084_000, price=1.084, after=1.084 * 0.3, pt_dec=6, paused=lambda b: 1 if b and b * 12 < exp + 2 * 86400 else 0)
+        rec = fix.market_record(market(), c)
+        self.assertTrue(str(rec["exit_status"]).startswith("ok at"))
+        self.assertAlmostEqual(rec["v1"], 0.3)
+        self.assertEqual(rec["p_yield_7d"], "")
+
+    def test_decimals_unread_takes_the_bound(self):
+        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084))      # PT.decimals() reverts
+        self.assertEqual((rec["units_how"], rec["exit_status"], rec["v1"]), ("units unread (decimals)", "units unread", 0.0))
 
     def test_a_unit_sized_exit_is_listed(self):
-        # an RLP-like contract left to the decimals (no price at entry) reads E near 1e-12: listed as suspect
-        c = chain_units(int(1.2 * E18), price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.2, pt_dec=6)
-        rec = fix.market_record(market(), c)
-        self.assertEqual(rec["units_k"], 12)
+        # equal decimals but a ray-scaled index (1e27): k = 0 by rule, E near 1e-9, listed as suspect
+        rec = fix.market_record(market(), chain_units(int(1.2e27), price=1.2, pt_dec=18))
+        self.assertEqual(rec["units_k"], 0)
         sus = fix.units_summary([rec])["units_suspect_book"]
         self.assertEqual(len(sus), 1)
         self.assertLess(sus[0][-1], 1e-6)
 
-    def test_factor_two_is_reported_ambiguous(self):
-        rec = fix.market_record(market(), chain_units(int(1.0 * E18), price=2.5))
-        self.assertEqual((rec["units_k"], rec["units_how"]), (0, "ambiguous"))
-
-    def test_no_entry_leaves_the_book(self):
-        c = chain_units(int(1.0 * E18), price=1.0)
-        c.hist = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.01, "tvl": 5e6}]}
-        rec = fix.market_record(market(), c)
-        self.assertEqual((rec["entry_ts"], rec["units_how"]), ("", "no entry; units unread"))
-        self.assertFalse(rp.in_book(rec))
-
-    def test_no_entry_takes_the_decimals_for_the_universe_context(self):
+    def test_no_entry_uses_the_exit_index(self):
         c = chain_units(1_084_000, price=1.084, pt_dec=6)
         c.hist = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.01, "tvl": 5e6}]}
         rec = fix.market_record(market(), c)
-        self.assertEqual((rec["units_k"], rec["units_how"]), (12, "no entry; decimals"))
-        self.assertAlmostEqual(rec["v1"], 1.0)
+        self.assertEqual((rec["entry_ts"], rec["units_k"], rec["units_how"]), ("", 12, "no entry; index"))
+        self.assertFalse(rp.in_book(rec))
 
-    def test_a_failed_entry_read_stops_the_run(self):
-        c = chain_units(1_084_000, price=1.084)
+    def test_a_failed_entry_block_stops_the_run(self):
+        c = chain_units(1_084_000, price=1.084, pt_dec=6)
 
         def limited(url, data=None, **kw):
-            if "coins.llama.fi/block/" in url:
+            return (429, None) if "coins.llama.fi/block/" in url else c(url, data=data, **kw)
+        with self.assertRaises(SystemExit):
+            fix.market_record(market(), limited)
+
+    def test_a_failed_asset_price_at_entry_stops_the_run(self):
+        c = chain_units(1_084_000, price=1.084, pt_dec=6)
+
+        def limited(url, data=None, **kw):
+            if "prices/historical" in url and "0xusdc" in url and f"/{ENTRY_TS}/" in url:
                 return 429, None
             return c(url, data=data, **kw)
         with self.assertRaises(SystemExit):
             fix.market_record(market(), limited)
+
+    def test_a_late_defillama_block_is_refused(self):
+        c = chain_units(1_084_000, price=1.084, pt_dec=6)
+        c.lag = 120
+        self.assertIsNone(fix.block_at(ENTRY_TS, c))
+
+    def test_diff_against_r549(self):
+        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084, pt_dec=6))
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "m.csv"
+            with open(p, "w", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=["market", "hist_status", "entry_ts", "entry_how", "exit_status",
+                                                  "asset_type"], lineterminator="\n")
+                w.writeheader()
+                w.writerow({"market": "0xm", "hist_status": 200, "entry_ts": ENTRY_TS, "entry_how": "filter",
+                            "exit_status": "ok", "asset_type": "0"})
+            self.assertEqual(fix.diff_vs_r549([rec], p), [])
+            rec2 = dict(rec, entry_ts=ENTRY_TS + 86400)
+            self.assertEqual(fix.diff_vs_r549([rec2], p)[0][1], "entry_ts")
+            self.assertEqual(fix.r549_book(p), {"0xm"})
 
     def test_the_command_itself_runs(self):
         r = subprocess.run([sys.executable, "scripts/run_pendle_pt_fix.py", "run"], cwd=fix.ROOT,
