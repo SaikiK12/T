@@ -4,11 +4,13 @@ name: December reads backup (Claude)
 # only once its first look is reached, so no interim statistic is ever printed early. It writes a read's JSON to
 # docs/reviews/december_reads/ only when its verdict is new, plus a status.json of dates, counts and verdict words.
 # It runs after the carry paper lanes' journal ticks (claude-carry-paper.yml, 00:29-07:29 UTC). Paper only: no key, no
-# order. R546 is not run here: it runs by hand after R514's read.
+# order. R546 is not run here: it runs by hand after R514's read. From 2026-12-09 it also runs the full looks of R509,
+# R520 and R524 (90 and 180 scored days, February to July 2027), so they happen without a session.
 on:
   schedule:
     - cron: '47 9 13-31 12 *'
     - cron: '47 9 1-31 1 *'
+    - cron: '47 9 * 2-7 *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -35,7 +37,8 @@ jobs:
           uv venv --python 3.12.14 .venv
           uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
       - name: Run the reads that are due
-        run: .venv/bin/python scripts/december_reads_backup.py
+        # A failed read is recorded in status.json and the page; the job still commits them, then fails at the end.
+        run: .venv/bin/python scripts/december_reads_backup.py || echo "READ_FAILED=1" >> "$GITHUB_ENV"
       - name: Commit the read outputs
         run: |
           set -eu
@@ -50,3 +53,8 @@ jobs:
             sleep $((i * 15))
           done
           echo "push failed"; exit 1
+      - name: Fail if a read failed
+        if: env.READ_FAILED == '1'
+        run: |
+          echo "A read failed: see docs/reviews/december_reads/status.json"
+          exit 1

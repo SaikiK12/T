@@ -15,7 +15,12 @@ Reads covered (dates from the scheduled check-ins and docs/reviews/repo_audit_pl
 - R512 scripts/read_xfund_eea3_fwd.py      (its daily monitor decides from day 30)     from 2026-12-19, 30
 - R514 scripts/forward_passive_kraken.py --read  (days of H = 1 h evaluations)        from 2026-12-19, 30
 - R521 scripts/read_xfund_dhl_fast.py      (R520's scored days)                        from 2026-12-21, 30
+- R509 scripts/read_xfund_eea_fwd.py --look 1|2  (its scored days)                     from 2027-02-01, 90 then 180
+- R520 scripts/read_xfund_dhl_fwd.py       (its scored days; looks 90 and 180 inside)  from 2027-02-01, 90
+- R524 scripts/read_xfund_bfx_fwd.py       (its scored days; looks 90 and 180 inside)  from 2027-02-01, 90
 R546 (frozen 117df815) is not run here: it runs by hand right after R514's read, by its own runner.
+The full looks (R509, R520, R524) were added on 2026-12-09, after a room audit, so that they run without a session;
+the workflow runs daily to the end of July 2027.
 
 usage: python scripts/december_reads_backup.py [--dry-run] [--today YYYY-MM-DD]
        --dry-run prints the status (dates and counts only) and writes nothing.
@@ -59,6 +64,16 @@ def _count_r521():
     return len(m.r512.series(m.LANE, "A"))
 
 
+def _count_r509():
+    from scripts import read_xfund_eea_fwd as m
+    return len(m.series())
+
+
+def _count_r524():
+    from scripts import read_xfund_bfx_fwd as m
+    return len(m.r520.r512.series(m.LANE, "A"))
+
+
 # rid, start date, counter (None: no gate), looks [(need, argv)], final verdict words
 READS = [
     ("R523", date(2026, 12, 13), _count_r523, [(0, ["scripts/read_combined_gap_fast.py"])]),
@@ -68,8 +83,14 @@ READS = [
     ("R512", date(2026, 12, 19), _count_r512, [(30, ["scripts/read_xfund_eea3_fwd.py"])]),
     ("R514", date(2026, 12, 19), _count_r514, [(30, ["scripts/forward_passive_kraken.py", "--read"])]),
     ("R521", date(2026, 12, 21), _count_r521, [(30, ["scripts/read_xfund_dhl_fast.py"])]),
+    ("R509", date(2027, 2, 1), _count_r509, [(90, ["scripts/read_xfund_eea_fwd.py", "--look", "1"]),
+                                             (180, ["scripts/read_xfund_eea_fwd.py", "--look", "2"])]),
+    ("R520", date(2027, 2, 1), _count_r521, [(90, ["scripts/read_xfund_dhl_fwd.py"])]),
+    ("R524", date(2027, 2, 1), _count_r524, [(90, ["scripts/read_xfund_bfx_fwd.py"])]),
 ]
 SILENT = ("RUNNING", "NOT DUE")      # verdicts that mean "no look reached yet": never written
+SCALE = ("Décision d'échelle au seuil du §1 : aller au-delà de 2 000 € demande un gain mesuré d'au moins environ "
+         "5 % par an après décroissance. Un PASS seul ne suffit pas.")
 
 # What each verdict means, in French for the owner, copied from the fixed mapping of
 # docs/reviews/december_decision_20261125.md §2 (written before any read). Keys: the rule, then PASS, FAIL, other.
@@ -77,23 +98,26 @@ MAPPING_FR = {
     "R523": ("Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0",
              "Proposer une mise sur Kraken + Hyperliquid seulement (pas de jambe Deribit).",
              "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
-             "Pas encore décidé : attendre la lecture suivante."),
+             "Pas encore décidé : attendre le regard à 30 jours communs."),
     "R527": ("Trois plateformes sans plancher combinées ; règle : NW t ≥ 3,0 et net cumulé > 0",
              "Comme R523 : Kraken + Hyperliquid seulement, sans Bitfinex ni Deribit.",
              "Comme R523 : pas de mise sur cette lecture.",
-             "Pas encore décidé : attendre la lecture suivante."),
+             "Pas encore décidé : attendre le regard à 30 jours communs."),
     "R510": ("Kraken+HL rapide ; règle : NW t ≥ 2,5 et net cumulé > 0 ; échec si moyenne ≤ 0 ou coupe-circuit de R509",
              "Mise 1 : 2 000 € sur Kraken + Hyperliquid (levier ≤ 1,5x, marge croisée, stop à −25 % de la mise ; "
-             "§3 de la page de décision).",
+             "§3 de la page de décision), une fois que tu as confirmé ton accès aux dérivés Kraken EEA (PREREG de "
+             "R510, l. 49).",
              "Pas de mise Kraken. Le cas d'argent attend le regard à 90 jours de R509 (vers février 2027).",
              "Pas encore : attendre le second regard (45 jours)."),
-    "R512": ("Kraken + Hyperliquid + Aster (trois plateformes) ; son moniteur décide à partir de 30 jours",
-             "Aucune mise sur cette lecture seule ; les décisions d'échelle viennent aux regards complets (février-mai "
-             "2027).",
-             "Un échec de R509 ou de son coupe-circuit met fin à toute mise Kraken ; sinon rien ne change.",
+    "R512": ("Kraken + Hyperliquid + Aster (trois plateformes) ; son moniteur décide chaque jour, du jour 30 au jour 180",
+             "Son PREREG (l. 68) prévoit un plan de petite mise gelé, après confirmation de tes accès Kraken EEA et "
+             "Aster. La table du 25-11 ne prévoyait de décision d'échelle qu'aux regards complets ; la règle la plus "
+             "stricte s'applique : pas de mise sur ce seul verdict, la mise 1 reste celle de R510.",
+             "R512 échoue : pas de mise à trois plateformes. La mise Kraken + Hyperliquid dépend de R510 et de R509.",
              "Rien ne change."),
-    "R514": ("Ordres passifs (maker) sur Kraken : mesure d'exécution",
-             "Le coût d'exécution baisse ; la décision de mise ne change pas. R546 se lance à la main après.",
+    "R514": ("Ordres passifs (maker) sur Kraken : mesure d'exécution (verdict à H = 1 h)",
+             "Pas une preuve d'économie : la règle de R514 compte des bougies qui commencent avant l'ordre (R544), et "
+             "elle est relue chaque jour de 30 à 60. R546 (à la main, juste après) décide ; la mise ne change pas.",
              "Le maker n'économise rien : on reste au coût taker mesuré.",
              "Rien ne change."),
     "R521": ("Deribit+HL rapide, financement seul ; règle : NW t ≥ 2,5 et net cumulé > 0",
@@ -101,12 +125,33 @@ MAPPING_FR = {
              "2026 vers 0. Attendre le regard à 90 jours de R520.",
              "Rien ne change.",
              "Rien ne change."),
+    "R509": ("Kraken + Hyperliquid, regards complets (90 puis 180 jours) ; règle : NW t ≥ 2,5 et net cumulé > 0",
+             SCALE, "Fin de toute mise Kraken (règle fixe de la page de décision).",
+             "Pas encore : le regard à 180 jours décide."),
+    "R520": ("Deribit + Hyperliquid, regards complets (90 puis 180 jours) ; règle : NW t ≥ 2,5 au premier, ≥ 2,0 au "
+             "second", SCALE + " Pas de mise Deribit automatique.", "Pas de mise Deribit.",
+             "Pas encore : le regard à 180 jours décide."),
+    "R524": ("Binance + Bitfinex, regards complets (90 puis 180 jours) ; règle : NW t ≥ 2,5 et net cumulé > 0",
+             SCALE + " Pas de mise Bitfinex automatique.", "Pas de mise Bitfinex.",
+             "Pas encore : le regard à 180 jours décide."),
+}
+# Verdict words with their own text (the audit of 2026-12-09): a word that is neither PASS nor FAIL.
+OTHER_FR = {
+    ("R510", "NO EARLY PASS"): "Pas de mise rapide : les regards de R509 (90 jours, vers février 2027) décident.",
+    ("R523", "NO EARLY PASS"): "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
+    ("R527", "NO EARLY PASS"): "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
 }
 
 
 def action_fr(rid, verdict):
+    """The fixed action for a verdict word. R514's JSON nests two horizons: H = 1 h decides (its PREREG)."""
     rule, ok, ko, other = MAPPING_FR[rid]
     v = (verdict or "").upper()
+    if rid == "R514" and "H1:" in v:
+        v = v.split("H1:", 1)[1].split("|", 1)[0]
+    for (r, word), text in OTHER_FR.items():
+        if r == rid and v.startswith(word):
+            return text
     return ok if v.startswith("PASS") else ko if v.startswith("FAIL") else other
 
 
@@ -115,20 +160,27 @@ def lisezmoi(status, out=OUT):
     starts = {rid: start for rid, start, _, _ in READS}
     lines = ["# Lectures de décembre : où en est chaque lecture (page écrite par le robot, en français)", "",
              f"Mise à jour : {status['utc']} (UTC). Cette page est réécrite à chaque passage du robot "
-             "(`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12 à fin janvier).", "",
+             "(`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12-2026 à fin juillet "
+             "2027 ; les regards complets de R509, R520 et R524 commencent en février).", "",
              "- **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 "
              "(`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent "
              "restent à toi.",
              "- **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son "
              "erreur type est d'environ 9,5 points par an (addendum 12-03b).",
              "- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une "
-             "plateforme prend son dépôt, environ la moitié des 2 000 €.", "",
+             "plateforme prend son dépôt, environ la moitié des 2 000 €.",
+             "- **Un FAIL qui suit un PASS l'emporte.** Les lecteurs de R523 et R527 appliquent le coupe-circuit "
+             "d'une jambe même après un PASS, alors que leur PREREG dit qu'un verdict est final. Le plus prudent "
+             "s'applique : la page montre le dernier verdict, et un coupe-circuit arrête la mise (décidé le 09-12, "
+             "avant toute lecture).",
+             "- **Si une lecture plante,** son état est « erreur » ici, les autres lectures continuent, et le robot "
+             "finit en échec pour que l'erreur se voie dans GitHub Actions.", "",
              "| Lecture | Début | État | Jours comptés | Dernier verdict | Règle | Ce que dit la table |",
              "|---|---|---|---|---|---|---|"]
     for rid, rd in status["reads"].items():
         v = rd.get("verdict") or last_written(rid, out) or ""
-        state = {"before start": "pas commencée", "gated": "en attente de jours", "run": "lue"}.get(rd["state"],
-                                                                                                  rd["state"])
+        state = {"before start": "pas commencée", "gated": "en attente de jours", "run": "lue",
+                 "error": "erreur"}.get(rd["state"], rd["state"])
         act = action_fr(rid, v) if v else "Pas encore de verdict."
         lines.append(f"| {rid} | {starts[rid]:%d-%m} | {state} | {rd.get('scored_days') if rd.get('scored_days') is not None else '—'} "
                      f"| {v or '—'} | {MAPPING_FR[rid][0]} | {act} |")
@@ -179,13 +231,18 @@ def main(argv=None, runner=run_read, out=OUT, counters=None):
     ap.add_argument("--today")
     a = ap.parse_args(argv)
     today = date.fromisoformat(a.today) if a.today else datetime.now(timezone.utc).date()
-    status, written = {"utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "today": str(today),
-                       "reads": {}}, []
+    status, written, errors = {"utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "today": str(today),
+                               "reads": {}}, [], []
     for rid, state, n, cmd in plan(today, counters):
         status["reads"][rid] = {"state": state, "scored_days": n}
         if a.dry_run or state != "run":
             continue
-        rep = runner(cmd)
+        try:
+            rep = runner(cmd)
+        except Exception as e:          # one read's failure must not stop the others (audit 2026-12-09, M8)
+            status["reads"][rid].update(state="error", error=str(e)[-300:])
+            errors.append(rid)
+            continue
         v = verdict_of(rep)
         status["reads"][rid]["verdict"] = v          # a verdict word, never a statistic
         if any(v.startswith(s) for s in SILENT) or v == last_written(rid, out):
@@ -201,6 +258,9 @@ def main(argv=None, runner=run_read, out=OUT, counters=None):
         out.mkdir(parents=True, exist_ok=True)
         (out / "status.json").write_text(json.dumps(status, indent=1) + "\n")
         lisezmoi(status, out)
+    if errors:
+        print(f"reads that failed: {', '.join(errors)}", file=sys.stderr)
+        return 1
     return 0
 
 

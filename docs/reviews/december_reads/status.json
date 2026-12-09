@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-09T09:00:19Z",
+ "utc": "2026-12-09T09:25:24Z",
  "today": "2026-12-09",
  "reads": {
   "R523": {
@@ -23,6 +23,18 @@
    "scored_days": null
   },
   "R521": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R509": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R520": {
+   "state": "before start",
+   "scored_days": null
+  },
+  "R524": {
    "state": "before start",
    "scored_days": null
   }

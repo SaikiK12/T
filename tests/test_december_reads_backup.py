@@ -11,7 +11,7 @@ db = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(db)
 
 ZERO = {"R523": lambda: None, "R527": lambda: None, "R510": lambda: 0, "R512": lambda: 0, "R514": lambda: 0,
-        "R521": lambda: 0}
+        "R521": lambda: 0, "R509": lambda: 0, "R520": lambda: 0, "R524": lambda: 0}
 
 
 class DecemberReadsBackupTest(unittest.TestCase):
@@ -69,6 +69,38 @@ class DecemberReadsBackupTest(unittest.TestCase):
             db.main(["--dry-run", "--today", "2026-12-30"], runner=lambda cmd: self.fail("ran a read"),
                     out=Path(d), counters=ZERO | {"R523": lambda: None})
             self.assertEqual(list(Path(d).iterdir()), [])
+
+    def test_actions_for_the_words_the_audit_named(self):
+        self.assertIn("R546", db.action_fr("R514", "H1:PASS|H6 (reported):RUNNING"))     # H = 1 h decides
+        self.assertIn("coût taker", db.action_fr("R514", "H1:FAIL|H6 (reported):PASS"))
+        self.assertIn("regards de R509", db.action_fr("R510", "NO EARLY PASS (R509's looks decide)"))
+        self.assertIn("second regard", db.action_fr("R510", "NOT YET"))
+        self.assertIn("accès aux dérivés Kraken EEA", db.action_fr("R510", "PASS"))
+        self.assertIn("R512 échoue", db.action_fr("R512", "FAIL (kill switch, day 40)"))
+        self.assertIn("pas de mise sur ce seul verdict", db.action_fr("R512", "PASS (day 41)"))
+        self.assertIn("5 % par an", db.action_fr("R509", "PASS (degraded timing)"))
+        self.assertIn("180 jours", db.action_fr("R520", "CONTINUE (after look 1)"))
+
+    def test_full_looks_gate_at_90_then_180(self):
+        c = dict(ZERO, R509=lambda: 89)
+        self.assertEqual({r: s for r, s, _, _ in db.plan(date(2027, 2, 10), c)}["R509"], "gated")
+        c = dict(ZERO, R509=lambda: 180)
+        row = [x for x in db.plan(date(2027, 5, 20), c) if x[0] == "R509"][0]
+        self.assertEqual((row[1], row[3][-1]), ("run", "2"))
+        self.assertEqual({r: s for r, s, _, _ in db.plan(date(2027, 1, 31), dict(ZERO))}["R520"], "before start")
+
+    def test_a_failed_read_does_not_stop_the_others(self):
+        def runner(cmd):
+            if "read_combined_gap_fast.py" in cmd[0]:
+                raise RuntimeError("boom")
+            return {"verdict": "PASS"}
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            code = db.main(["--today", "2026-12-15"], runner=runner, out=out, counters=dict(ZERO))
+            st = json.loads((out / "status.json").read_text())
+            self.assertEqual((code, st["reads"]["R523"]["state"]), (1, "error"))
+            self.assertEqual(st["reads"]["R527"]["verdict"], "PASS")          # the next read still ran
+            self.assertIn("| R523 | 13-12 | erreur |", (out / "LISEZMOI.md").read_text())
 
     def test_verdict_of_nested(self):
         self.assertEqual(db.verdict_of({"H1": {"verdict": "PASS"}, "H6 (reported)": {"verdict": "RUNNING"}}),

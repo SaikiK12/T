@@ -227,3 +227,23 @@ corrections to the addendum above, each recomputed (numbers first):
 The Kan-Zhou line above is corrected too. It does not bind until a level SD of about 27 points, well above a 30-day
 read's 9.5, because the pair's daily variance is small. Its "simulation test" checks the quadratic approximation of
 growth, not exact log growth.
+
+## Addendum 12-09: the mapping after a room audit of the readers (before any read)
+A Haiku auditor compared each December reader with its frozen PREREG and with the backup's French page
+(`docs/reviews/room_20261209/audit_december_reads.md`). The rules in the readers match the PREREGs. Four rows of the
+mapping needed a dated decision, written here before the first read (12-13):
+1. **R512's PASS.** Its PREREG earns "a frozen small-stake plan through `lab.gate.go_real()`, placed by the owner"
+   (`experiments/xfund_eea3_fwd/PREREG.md:68`). Its monitor can pass on any scored day from 30 to 180, so the §2 row
+   that groups it with the February-May full looks misdescribes it. The stricter rule holds: no stake on R512's PASS
+   alone; stake 1 stays R510's. R512's FAIL ends any three-venue plan, not the Kraken + Hyperliquid stake.
+2. **R514's PASS is not evidence of a maker saving.** Its frozen rule credits five-minute candles that start before
+   the order (R544, L088), and it looks daily from day 30 to day 60. R546 re-evaluates it on executions and decides.
+3. **A FAIL after a PASS prevails.** R523's and R527's readers apply a lane's kill switch over the whole series, even
+   after a PASS, while their PREREGs say "A verdict is final." The page shows the latest verdict, and a kill switch
+   stops the stake. This is the more prudent of the two.
+4. **R510's PASS needs the owner's access first** (its PREREG, line 49), and its "NO EARLY PASS" at the second look
+   hands the decision to R509's looks.
+
+The full looks of R509, R520 and R524 (90 and 180 scored days) are now run by the same workflow from February to July
+2027, with the §2 last row: a PASS is a scale decision at the §1 bar, never a stake by itself; a FAIL of R509 ends any
+Kraken stake.
