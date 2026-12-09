@@ -181,3 +181,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-06T08:22:24Z,2026-12-06,A,enter,RPLUSDT,gate,binance,0.674635,false,late,0.975,0.974,,
 2026-12-07T00:56:47Z,2026-12-07,A,exit,SWARMSUSDT,gate,binance,0.383862,false,ontime,0.005858,0.00588,0.00575,0.005766
 2026-12-07T00:56:47Z,2026-12-07,A,enter,LAYERUSDT,binance,gate,0.496914,false,ontime,0.03219,0.03212,0.03198,0.031995
+2026-12-09T01:00:54Z,2026-12-09,A,exit,UVXYUSDT,binance,gate,0.627110,false,ontime,20.58,20.54,20.545,20.52
+2026-12-09T01:00:54Z,2026-12-09,A,enter,NAVERUSDT,binance,gate,0.540126,false,ontime,122.09,122.32,122.265,121.905

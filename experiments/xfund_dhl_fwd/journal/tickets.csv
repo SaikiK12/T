@@ -85,3 +85,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-01T01:19:59Z,2026-12-01,A,enter,PNUT,deribit,hyperliquid,0.221044,false,ontime,0.02689,0.02689,0.02688,0.02687
 2026-12-05T01:19:33Z,2026-12-05,A,exit,VVV,deribit,hyperliquid,0.066426,false,ontime,21.5849,21.616,21.2129,21.253
 2026-12-05T01:19:33Z,2026-12-05,A,enter,ICP,deribit,hyperliquid,0.195703,false,ontime,1.507,1.506,1.4815,1.4824
+2026-12-09T01:21:19Z,2026-12-09,A,exit,PAXG,hyperliquid,deribit,0.148454,false,ontime,3732.5,3729.92,3739.75,3736.325
+2026-12-09T01:21:19Z,2026-12-09,A,enter,W,deribit,hyperliquid,0.156775,false,ontime,0.007064,0.00706,0.0069925,0.00699

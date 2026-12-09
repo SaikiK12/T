@@ -181,3 +181,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-03T00:50:15Z,2026-12-03,A,enter,ZROUSDT,mexc,lighter,0.106006,false,ontime,1.0634,1.06645,1.0669,1.06921
 2026-12-08T00:49:39Z,2026-12-08,A,exit,AAVEUSDT,lighter,mexc,0.094483,false,ontime,85.02,84.95,84.864,84.845
 2026-12-08T00:49:39Z,2026-12-08,A,enter,STRKUSDT,lighter,mexc,0.113906,false,ontime,0.05334,0.05335,0.052245,0.052225
+2026-12-09T00:49:57Z,2026-12-09,A,exit,LTCUSDT,lighter,mexc,0.090442,false,ontime,34.912,34.94,34.9485,34.945
+2026-12-09T00:49:57Z,2026-12-09,A,exit,PYTHUSDT,mexc,lighter,0.100584,false,ontime,0.04082,0.041,0.04091,0.040895
+2026-12-09T00:49:57Z,2026-12-09,A,enter,APTUSDT,mexc,lighter,0.111247,false,ontime,0.3555,0.3558,0.35635,0.3559
+2026-12-09T00:49:57Z,2026-12-09,A,enter,HBARUSDT,mexc,lighter,0.108379,false,ontime,0.0476,0.04787,0.047535,0.04753

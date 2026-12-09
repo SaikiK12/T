@@ -1,20 +1,19 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-08T01:21:17.846547+00:00",
+ "updated": "2026-12-09T01:22:19.005240+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.934,
-  "hyperliquid": 0.978
+  "deribit": 0.972,
+  "hyperliquid": 0.989
  },
  "data": {
   "hyperliquid": {
    "files": 89,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "FIL",
-    "ICP"
+    "HYPE"
    ]
   },
   "deribit": {
@@ -110,12 +109,6 @@
     "spread_in": 0.1648
    },
    {
-    "coin": "PAXG",
-    "long": "hyperliquid",
-    "short": "deribit",
-    "spread_in": 0.1485
-   },
-   {
     "coin": "TIA",
     "long": "deribit",
     "short": "hyperliquid",
@@ -150,18 +143,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1957
+   },
+   {
+    "coin": "W",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1568
    }
   ],
-  "scored_days": 16,
+  "scored_days": 17,
   "late_days": 2,
-  "total": 0.004842395,
-  "total_2x": 0.003512395,
-  "total_3x": 0.0021823949999999997,
-  "total_close": 0.0056441836,
-  "nw_t": 1.254118663198876,
+  "total": 0.0047821245,
+  "total_2x": 0.0034521245,
+  "total_3x": 0.0021221244999999997,
+  "total_close": 0.0055839131,
+  "nw_t": 1.3042496144397022,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-08"
+ "last_day": "2026-12-09"
 }
