@@ -31,6 +31,23 @@ def load():
     return d
 
 
+def mass_points(d, min_share=2.0, min_n=50, skip=(0.0, 0.0025, -0.0025, 0.005, -0.005)):
+    """Values (rounded to 1e-9) that hold >= min_share% of one contract's prints, other than 0 and the caps, with the
+    longest run of consecutive hours at that value. A formula pin recurs in many runs; a frozen feed is one long run."""
+    d = d.assign(v=d.rate.round(9))
+    g = d[~d.v.isin(skip)].groupby(["c", "v"]).size().rename("n").reset_index()
+    g = g.join(d.groupby("c").size().rename("N"), on="c")
+    g["share"] = g.n / g.N * 100
+    g = g[(g.share >= min_share) & (g.n >= min_n)].sort_values("share", ascending=False).reset_index(drop=True)
+    longest = []
+    for c, v in zip(g.c, g.v):
+        hit = (d[d.c == c].sort_values("t").v == v).to_numpy()
+        runs = (hit != np.r_[False, hit[:-1]]).cumsum()[hit]
+        longest.append(int(np.bincount(runs).max()) if hit.any() else 0)
+    g["longest_run_h"] = longest
+    return g
+
+
 def main():
     d = load()
     r = d.rate.to_numpy(float)
@@ -52,6 +69,12 @@ def main():
     a, c = d[d.cap25], d[d.cap50]
     print(f"last +-0.25% print {a.ts.max()}; first +-0.5% print {c.ts.min()}; "
           f"+-0.5% prints before 2026-06-01: {int((c.ts < '2026-06-01').sum())} on {sorted(c[c.ts < '2026-06-01'].c.unique())}")
+    mp = mass_points(d)
+    print(f"repeated values >= 2% of a contract's prints (not 0, not a cap): {len(mp)} on {mp.c.nunique()} contracts; "
+          f"near +-1.25e-5: {int((mp.v.abs().sub(lvl).abs() < 2e-6).sum())}")
+    print(mp.to_string(index=False))
+    big = d.rate.abs() > 0.005 + 1e-9
+    print(f"prints above +-0.5%: {int(big.sum())}; by contract: {d[big].groupby('c').size().to_dict()}")
 
 
 if __name__ == "__main__":

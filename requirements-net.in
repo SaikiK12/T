@@ -1,0 +1,7 @@
+# Network client used by fetch scripts that tests import (run_carrycost_hist*.py import requests at module level).
+# Kept apart from requirements-test.lock, which a frozen PREREG hashes. Versions match the working .venv of 2026-12-09.
+requests==2.34.2
+urllib3==2.8.0
+idna==3.20
+certifi==2026.10.23
+charset-normalizer==3.5.2

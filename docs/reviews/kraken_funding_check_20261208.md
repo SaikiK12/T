@@ -65,13 +65,16 @@ coins (AGLD, SOON, KAVA, RAY).
   without a step, for all contracts and for BTC and ETH alone. Binance's prints pin there for a large share of hours
   (the clamp binds in 36-45% of hours in He et al.'s sample, `carry.md:16`).
   - The test sees an exact pin at that one value. It cannot see a pin at another value, or a partial pin with spread.
-  - The critic found two such concentrations:
-    - PF_OPNUSD prints −7.79e-5 838 times, 13.6% of its 6,160 hours, all in 2026-03 and 04;
-    - PF_SOONUSD prints near −9.46e-6 449 times in January and February 2026.
-  - They are not examined: a stale feed is as likely as a formula.
-  - So the asymmetry the design-gap books trade holds at the level where Binance pins. This is leaning, not
-    established, for Kraken's formula as a whole. R533 still holds: it does not prove that the asymmetry is why the
-    books pay.
+  - The critic found two such concentrations (OPN, SOON). So on 2026-12-09 I searched every value, not one: any
+    value other than 0 and the caps that holds ≥ 2% of a contract's prints (`mass_points` in the script).
+  - There are 15 such values, on 7 small contracts (MON, OPN, ZBT, CFG, OPEN, SOON, XPL). None is within 2e-6 of
+    ±1.25e-5, and most are negative.
+  - **Each one is a single run of consecutive hours,** never a value that recurs. MON holds −1.33e-4 for 1,118 hours
+    in a row, OPN −7.8e-5 for 838. That is a frozen feed or a halted contract, not a formula's floor, which would come
+    back each time the premium falls below it.
+  - So no contract shows a recurring pin at any level. The asymmetry the design-gap books trade holds on Kraken's
+    side, as far as hourly prints can show it. The formula itself is still read only on the spec page. R533 still
+    holds: it does not prove that the asymmetry is why the books pay.
 - **A rule change the lab had not recorded.** The cap doubled on 2026-06-02. The lab's only note on Kraken's cap is a
   secondary ±0.25% from a Kraken page for another product (`room_20261130/scout_funding_caps.md:34`). Every carry
   history that spans June 2026 (R525's window to 2026-09-30, R535's to 11-18) mixes two regimes on the capped coins.
@@ -93,5 +96,6 @@ printed above 0.5%.
 - Kraken's announcement of the cap change (its date is measured above, its wording is not read).
 - Whether the "relative" rate in the held files is per hour for every contract (the step between prints is one hour).
 - The premium itself: without the premium series, the check shows no pin at 1.25e-5, not the formula's exact form.
-- The OPN and SOON concentrations, and DEXE's 2% prints (a per-contract cap, or a data error in the held files).
+- Why the 15 frozen runs froze (no trades, a halt, or the feed), and DEXE's 2% prints (a per-contract cap, or a data
+  error in the held files).
 - Critic: `docs/reviews/room_20261208/critic_kraken_pendle.md`. Its BLOCKING findings 1-3 are applied above.

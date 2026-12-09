@@ -134,7 +134,10 @@ skipped.** These are the first failures on record. No push ran the suite for two
   ran (`python -m lab check --suite full`). Its only red was 12 recorder tests whose disk guard
   (`scripts/event_journal.py:46`, 2.0 GB) saw 1.6 GB free in this container. Once caches were cleared they pass, 28 of
   28. A CI runner has far more free disk; whether those tests should inject the disk figure is left as a note,
-  not a fix.
+  not a fix. The first CI run on a push (00:06 UTC) ran 3,658 tests with 2 import errors. `requests` was missing from
+  CI's locked environment, and two frozen fetch scripts import it at module level. A frozen PREREG hashes
+  `requirements-test.lock`, so `requests` and its four dependencies get their own hashed lock (`requirements-net.lock`),
+  which `checks.yml` installs after the first.
 
 ### P0-4. Frozen files were edited, by both agents (V)
 - **What happened.**

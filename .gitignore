@@ -33,6 +33,7 @@ experiments/msnr_v1/results/trades.csv.gz
 
 # Reproducible test dependency lock is source, unlike runtime lock files.
 !requirements-test.lock
+!requirements-net.lock
 
 # Compact frozen equation forecasts/attribution are audit evidence, not bulk input caches.
 !experiments/equations_v1/results/forecasts.npz

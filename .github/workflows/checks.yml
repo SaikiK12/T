@@ -34,6 +34,8 @@ jobs:
           python -m pip install uv==0.12.23
           uv venv --python 3.12.14 .venv
           uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+          # requests for the fetch scripts that tests import; its own lock, since a frozen PREREG hashes the one above
+          uv pip install --require-hashes --python .venv/bin/python -r requirements-net.lock
       - name: Build and bind qx
         run: |
           rustup toolchain install 1.90.0 --profile minimal

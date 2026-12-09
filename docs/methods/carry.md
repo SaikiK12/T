@@ -21,11 +21,23 @@ I checked myself on the PDF.
   - **Measured 2026-12-08** (`docs/reviews/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
     (178 contracts, 2025-11 .. 2026-11-18) show no pin at Binance's interest level: the density passes through
     1.25e-5 an hour without a step, BTC and ETH included.
-    - The test sees only that one value. OPN prints −7.79e-5 in 13.6% of its hours, and it is not examined.
+    - A search over every value finds 15 repeated values on 7 small contracts, none near the interest level. Each
+      is one unbroken run of consecutive hours (MON 1,118 h): frozen feeds, not a recurring pin.
     - The cap regime changed from ±0.25% to ±0.5% an hour from 2026-06-02 (10 contracts switch that day, 86 of 90
       by October). No lab page had recorded the change.
     - Caps are per contract: DEXE printed up to 2% an hour in July 2026.
     - So histories that span June 2026 mix cap regimes on small coins (critic applied 2026-12-09).
+  - **Measured 2026-12-09, Deribit** (`scripts/check_deribit_funding_rule.py`, prints to 2026-11-18 only; not yet read
+    by a critic):
+    - 848,888 hourly prints on 151 contracts (2022-03 .. 2026-11-18) show no pin at 1.25e-5: 0.001% within 1e-9, and
+      the density passes through it without a step. No other value holds ≥ 2% of any contract's prints.
+    - They pin at **zero** instead: 7.09% of all prints are exactly 0, 23.07% on BTC and 14.65% on ETH. By year:
+      3.6% (2022), 1.5%, 6.2%, 12.5%, 8.2% (2026).
+    - That fits a dead zone around zero. A search summary quotes the formula as "Maximum (0.025%, Premium Rate) +
+      Minimum (-0.025%, Premium Rate)"; Deribit's own pages refuse the fetch (403), so the formula is unread at the
+      source.
+    - For the design gap, Deribit's resting level is 0, not +1.25e-5. Against a floored venue that sits at its floor,
+      the long-Deribit leg pays nothing while the short floored leg receives the floor.
 
 ## 2. The best papers on the mechanism
 | Source | The result that matters | Where |

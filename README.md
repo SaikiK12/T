@@ -281,6 +281,7 @@ Read by task, not the whole list.
   [`research_notes/`](research_notes/README.md). These are snapshots from 2026-10-20 to 11-06.
 
 - **Reviews not yet sorted (added 2026-12-09, newest name first, titles from each page):**
+  - [Choice of the next work, 2026-12-09, with the day's breadth sweep](docs/reviews/choice_20261209.md)
   - [What each edge yields per day (2026-12-03, at the owner's request; corrected after the critic)](docs/reviews/yields_20261203.md)
   - [How to become a hundred times better: my own answer, written before reading the room's (2026-11-25)](docs/reviews/x100_20261125.md)
   - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](docs/reviews/untested_26_empirical_proof_20261208.md)

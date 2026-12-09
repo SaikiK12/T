@@ -12,7 +12,9 @@ i cant make it fully work rn". Claude works this queue meanwhile and marks each 
   (`docs/reviews/lst_discount_count_20261208.md`): leaning closed at retail fees.
 - E3.5 (venue doubts): Kraken measured on its own prints, no interest floor and a cap doubled on 2026-06-02
   (`docs/reviews/kraken_funding_check_20261208.md`); formulas of Kraken, Deribit and Hyperliquid read
-  (`docs/reviews/room_20261208/reader_funding_formulas.md`). Deribit's pages refused the fetch: still open.
+  (`docs/reviews/room_20261208/reader_funding_formulas.md`). Deribit's pages refuse the fetch (403, twice); its prints
+  measured instead (`scripts/check_deribit_funding_rule.py`): no pin at the interest level, a pin at exactly zero
+  (`docs/methods/carry.md`, 2026-12-09).
 - E3.2 / E4 (GE2): the daily Pendle recorder runs (`claude/pendle-data`). The method dossier
   `docs/methods/pendle_pt.md` holds the ladder and rung b's checked route (factory logs, the API's "market is unsafe"
   flag, archive RPC); the census of markets is next.

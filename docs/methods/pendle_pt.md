@@ -91,6 +91,15 @@ found (arXiv 2610.34930, read in its data and trading sections), and the lab's M
   stablecoin accounting asset.
   - A listed market is classed from its `categoryIds`. An unlisted one is classed from its PT symbol against a list
     written before any series is read.
+  - **The rule, written 2026-12-09 before any series is read.**
+    - A listed Ethereum market is a stablecoin market when its `categoryIds` contain `stables`. In the lists saved in
+      `data/pendle_census/lists_20261209.json`, 301 of the 522 listed Ethereum markets do.
+    - An unlisted market is one when the asset in its PT symbol (the text between `PT-` and the date) meets either
+      test:
+      - it equals the name of a listed `stables` market;
+      - or it matches `USD|DAI|GHO|FRAX` in any case.
+    - Euro and other non-dollar stables are out, because the stake's yardstick is cash in a dollar-pegged asset.
+    - Markets left unclassed by both tests are listed by hand in the PREREG, each with its reason, before the freeze.
 - **Rule.** The agent's filter on the first day it is met, then held to maturity.
   - The filter: liquidity ≥ $2.5m, implied ≥ 8%, ≥ 30 days left.
   - The history has `tvl`, not `liquidity`. TVL stands in for liquidity, and the PREREG names it as a proxy.
