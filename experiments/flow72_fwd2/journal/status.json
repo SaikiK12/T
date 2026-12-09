@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-08T22:00:00+00:00",
+ "last_hour": "2026-12-08T23:00:00+00:00",
  "days_scored": 68,
  "short_now": {
   "tvc": [
@@ -19,12 +19,12 @@
    "XRPUSDT"
   ],
   "t4": [
-   "ENAUSDT",
-   "ETHUSDT",
    "INITUSDT",
+   "MMTUSDT",
    "PIEVERSEUSDT",
-   "UNIUSDT",
-   "ZECUSDT"
+   "SKHYNIXUSDT",
+   "SPCXUSDT",
+   "UNIUSDT"
   ]
  },
  "A": {
