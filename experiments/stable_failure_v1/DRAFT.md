@@ -1,67 +1,91 @@
-# DRAFT PREREG (not frozen; becomes PREREG.md at the freeze): stable_failure_v1 (R550). How often a USD stablecoin issuer fails, per issuer-year
+# DRAFT PREREG (not frozen; becomes PREREG.md at the freeze): stable_failure_v1 (R550). The loss rate of dollar stablecoins per coin-year, against a PT book's break-even
 
-**Status: draft 1, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`. It is read
-only after R549's run, because it shares R549's outcomes (the 2025-11 wave). No stablecoin price has been read for
-this design.
+**Status: draft 2, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`. Draft 1 was
+read by a critic (`docs/reviews/room_20261209/critic_r550_draft.md`, 7 blocking items); this draft answers it. It is
+read only after R549's run, because it shares R549's outcomes. No stablecoin price has been read for this design.
 
 ## What the lab knows (approach item 0)
-- R549 (`experiments/pendle_pt_v1/`) replays the agent's PT filter through the failures on 70 issuers. Its power
-  table says a book of that size cannot estimate the issuer failure rate: that is why this rung exists.
-- M192 (`registry/methods.csv`) names DefiLlama's stablecoin series and is BLOCKED for data. The lab holds no
-  stablecoin price series (`data/defillama/manifest.json` has only `perps`).
-- The reader's incident table (`docs/reviews/room_20261208/reader_pendle_pt.md:120-130`) lists xUSD, deUSD, USD0++,
-  USDe's Binance print and USR, mostly from secondary sources.
+- R549 (`experiments/pendle_pt_v1/`) replays the agent's PT filter through the failures on 70 issuers. Its power table
+  says a book of that size cannot estimate the issuer failure rate.
+- M535 (`registry/methods.csv:442`, R488) used DefiLlama's per-coin supply (coin 146, USDe). M192 (`:193`) is a
+  different question. The lab holds no stablecoin price series.
+- The reader's incident table (`docs/reviews/room_20261208/reader_pendle_pt.md:120-130`): xUSD, deUSD/sdeUSD, USD0++,
+  USDe's Binance print, USR. UST (2022) and USDN are general knowledge, to be checked on a primary record.
 
-## Question
-Per issuer-year, how often does a dollar stablecoin of meaningful size fail durably, and is that rate above the
-break-even rate at which a PT book at the agent's filter stops clearing the stake's bar (1.52 bp a day)?
+## Label and why
+**Gate 0, a measurement.** The critic's power calculation (binomial, 350 coin-years assumed) shows that a decision
+against the break-even would read UNDECIDED most of the time (0.86-0.96 for true rates near h*). So this round
+measures and reports; it decides nothing about money. Its use: the hazard input of R549's null and of any credit-like
+carry, with an honest interval.
 
-## Mechanism (assumed until the API's own docs and code are copied here)
-- A stablecoin's issuer promises redemption at $1. A failure is a run the issuer cannot meet, so the market price
-  stays below $1.
-- A PT on a yield-bearing dollar is a claim on that issuer at maturity (R549's exit rule). So the issuer's failure
-  hazard is the PT book's loss rate, times the share of positions alive at the failure and the loss severity.
+## The break-even it is compared with (critic B1)
+- A failure at rate h per issuer-year hits every open position of that issuer (s = 1, R549's mechanism) and loses L
+  of face. The loss per capital-day is h·L/365 to first order, whatever the holding time.
+- So the break-even rate is **h* = 365 × (Y_promised − 1.52) / (10⁴ × L)** per issuer-year.
+- It is fixed now, before any read, as a range, not from R549's outcomes: Y_promised 2.2-3.5 bp a day (R549's
+  prediction), L 0.5-0.97.
 
-## Break-even (from R549's own numbers, filled after its run)
-- A PT book's expected yield is Y_promised − h × s × L × (per-position scaling), in bp per capital-day.
-- The break-even hazard per issuer-year is h* = (Y_promised − 1.52) / (s × L) in the same units, with Y_promised, s
-  and L taken from R549's FINDINGS. They are written here before any stablecoin price is read.
+  | Y_promised \ L | 0.5 | 0.75 | 0.97 |
+  |---|---|---|---|
+  | 2.2 | 5.0% | 3.3% | 2.6% |
+  | 2.8 | 9.3% | 6.2% | 4.8% |
+  | 3.5 | 14.5% | 9.6% | 7.5% |
 
-## Data (fetched after the freeze)
-- DefiLlama's free stablecoin API: the coin list (`/stablecoins`) and the historical prices (`/stablecoinprices`,
-  "array of {date, prices}"), per the reader's report from the docs and source
-  (`docs/reviews/room_20261209/reader_defillama_stablecoins.md`).
-- Not established before the freeze: whether dead coins stay in the list and the prices, the series' start and
-  resolution, and how a missing day appears. Prices are keyed by CoinGecko id, and "Assets without a gecko_id never
-  have a price entry".
-- A hard-coded price (`finalRes["terrausd"] = 0`) is a set value, not an observation: a constant 0 counts as missing.
+- The bar 1.52 holds a venue-risk allowance of 0.39 bp a day over cash (`scripts/prove_best_edge.py:44-45`). Using
+  cash (1.13) instead raises each h* by 365 × 0.39 / (10⁴ × L), which is 1.5-2.8 points. Both are reported.
 
-## Rule (draft)
-- **Unit:** an issuer-year. A coin enters year y if its pegType is peggedUSD and its circulating supply on 1 January
-  of y is at least $10m. Years 2020-2025 are whole; 2026 runs to 2026-12-01.
-- **Failure:** the daily price is below $0.90 for at least 7 consecutive days within the year. The first such run
-  counts once; the coin leaves the population after it.
-- **Missing prices:** a missing day breaks a run in the main reading; a second reading carries the last price over
-  gaps of up to 7 days.
-- **Classes:** the coins of R549's universe (by name, a list frozen with this file), and all other peggedUSD coins.
-  DefiLlama's `pegMechanism` is used only if the field exists in the response: the reader did not find it in the
-  docs or source.
-- **Coverage, measured before any rate is read:** how many of R549's known failures (xUSD, deUSD, USD0, USR, USDX)
-  are in the list, and how many have a price on their failure dates.
-- **Estimate:** failures ÷ issuer-years per class, with an exact (Clopper-Pearson) 95% interval.
+## Data (fetched after the freeze; every response cached)
+- `stablecoins.llama.fi/stablecoins` (the list), `/stablecoin/{id}` (each coin's supply history) and
+  `/stablecoinprices` (daily prices), per the reader's report from the docs and source
+  (`docs/reviews/room_20261209/reader_defillama_stablecoins.md`). The free API publishes no rate limit: a 429 waits
+  and retries, and is never cached.
+- Known before the freeze from the source: "Assets without a gecko_id never have a price entry", and
+  `finalRes["terrausd"] = 0` is a set value. A constant series counts as unmeasured, never as a price.
 
-## Decision (draft)
-| Condition | Verdict |
-|---|---|
-| The lower 95% bound of the deciding class's rate is above h* | **BAR_UNREACHABLE**: on the issuer rate alone, a PT book at this filter cannot clear the bar |
-| The upper 95% bound is below h* | **BAR_REACHABLE**: the rate leaves room; R549's book question stays with R549 |
-| Otherwise | **UNDECIDED**, with both bounds written |
+## Rule
+- **Population: exposure, not a 1 January census** (critic B2). A peggedUSD coin enters on the first day its supply is
+  at least $10m in its own history. Exposure runs to its failure, to a sunset at par or a quote stop at or above 0.90
+  (censored), or to 2026-12-01. Failures are counted per coin-year of exposure.
+- **Failure:** the daily price below $0.90 for at least 7 consecutive days, counted on continuous days across year
+  ends and dated to the run's start. A quote stop whose last quote is below 0.90 is a failure.
+- **Readings** (critic B6): main, a missing day breaks a run; second, the last price carries over gaps of up to 7
+  days. Both are reported. The lower and upper ends of the interval use the reading that gives fewer and more
+  failures respectively.
+- **Unit and issuer** (critic m9): coins are mapped to R549's issuers with R549's `ALIASES` and `merge_shared`. An
+  issuer that fails through two coins fails once.
+- **The book class** (critic B5): R549's type-0 accounting assets, mapped to their base coin by ERC-4626 `asset()` at
+  the latest block (or the SY's underlying), then to a DefiLlama id by address or gecko_id. The map is frozen as a file
+  with its hash before any price is read. The unmapped share is reported.
+- **Coverage, reported before any rate** (critic B3, B4): every known failure with its DefiLlama id and whether it has
+  a series on its failure dates (xUSD, deUSD, sdeUSD, USD0, USR, USDX, UST, USDN); the number of listed coins whose last
+  quote is more than 30 days old; the population share with no price series.
+- **Estimates:** failures ÷ coin-years for the book class and for all peggedUSD coins, each with a cluster bootstrap
+  by issuer (10,000 draws, seed 550) and an exact Clopper-Pearson interval as the narrower reference.
+- **Second event class, a sensitivity** (critic B6): a published redemption floor or halt below 0.90, dated from the
+  primary record (USD0++'s 0.87 floor; Stream's halt). Counted as a trial.
 
-The deciding class is the coins of R549's universe when they give at least 100 issuer-years, else all peggedUSD
-coins (named in the verdict). If fewer than all five known failures are in the list with prices, the measured rate is a lower bound
-(survivorship). Then BAR_REACHABLE cannot be given: the verdict is BAR_UNREACHABLE or UNDECIDED.
+## What is reported (no verdict)
+1. The by-year table first: coins, coin-years, failures, the largest issuer's share of the failures.
+2. The coverage table.
+3. The loss rate per coin-year with both intervals, set against the h* table above, in words: "inside", "above" or
+   "below" the h* range, with no money consequence.
+4. The sensitivities: $1m entry, 0.95 threshold, the second event class, cash instead of 1.52. Each is a trial.
+
+## Forecast (to `registry/forecasts.csv` at the freeze)
+- The lab's prior on the book class's durable-failure rate, assumed: 2-6% a year, from 5-10 known events over an
+  assumed 150-400 coin-years. That overlaps the h* range, which is why no verdict is set.
+- Point forecast, assumed: the main-reading rate for the book class lies inside the h* range with probability 0.6.
+
+## Pre-mortem: it failed because…
+1. The list dropped the dead coins, so the rate is survivorship-biased low. The coverage table shows it first.
+2. UST and the 2022 cohort are unmeasured (a set zero, no series). Named, not counted as non-failures.
+3. Wrappers did not map to base coins, so the book class is small. The unmapped share is reported.
+4. A repricing like USD0++ sits at 0.87-0.92, near the threshold. The second event class covers it.
+5. Failures cluster (the 2025-11 wave), so Clopper-Pearson is too narrow. The cluster bootstrap is the main interval.
 
 ## Open before the freeze
-- The reader's report on the endpoints and whether dead coins stay in the list.
-- The size cut ($10m) and the threshold (0.90 for 7 days), set before any read; sensitivity at $1m and 0.95.
-- A critic on this draft (rule 3).
+- The runner (`scripts/run_stable_failure.py`) and its tests, run end to end on a fake response set (L102).
+- The base-coin map (an on-chain `asset()` read, no price) and its hash.
+- Primary records for UST and USDN dates.
+- A second critic on this draft and the runner (L102).
+- The program-trials count at the freeze.
