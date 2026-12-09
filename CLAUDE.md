@@ -54,7 +54,7 @@ not to add process.
   2. the mechanism (who must trade, under which constraint, at a price set by which rule);
   3. the barrier that keeps others out (none means someone faster is paid first). Read the incumbents' own quotes
      first: a gap they already price is no gap (L052). For a rule that differs across venues, each venue's own rule
-     page comes before any data (L077);
+     page comes before any data (L077), and for an on-chain payoff the contract's source (L101);
   4. a Fermi size and the capacity: the smaller of the market's and the owner's (capital under the venue's margin
      rule), net of the measured decay (L042, L044; self-review 3). For a forced flow, the size is the net forced trade
      (after the positions that offset, not the gross open interest) divided by the liquidity in the window where it
@@ -242,7 +242,9 @@ not to add process.
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
      look, change the rule or the horizon. The same holds for any money threshold a read will be compared with: write
-     the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points).
+     the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). For a
+     payoff with rare large losses, simulate the decision as written: a resampling test cannot see losses its sample
+     lacks (L101: a bootstrap passed 41% at the bar).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only

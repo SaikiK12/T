@@ -178,6 +178,27 @@ read date) is a subset of it.
   - Count the qualifying markets per year (a count, no return).
   - Write the power, the family's base rate (carry), the pre-mortem and P(PASS) in `registry/forecasts.csv`.
 
+### Draft 2, after the critic (2026-12-09; it supersedes the notes above where they differ)
+The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I verified is
+`docs/reviews/room_20261209/critic_r549_draft.md`. Three changes would each have moved the verdict.
+- **The exit is Pendle's code, not the SY's rate.**
+  - `PendleYieldToken.sol` (main, read 2026-12-09) redeems a PT at the index max(SY.exchangeRate(), pyIndexStored),
+    which never falls (lines 403-406). It takes no fee from the holder (lines 353-362).
+  - So V = previewRedeem ratio / index × yield-token price. The notes' 1/exchangeRate_T would have hidden any fall
+    in an SY's rate (L101).
+  - Paused SYs are tried again at +7 and +30 days.
+  - Two readings: a missing price is 0 in the bound and the protocol's value in the generous reading.
+- **An exact decomposition on the book's own markets:** Y_book = Y_promised − Y_loss. It replaces Y ≈ ī − h·L/τ̄,
+  which mixed two populations, left out the fee and mixed compounding conventions.
+- **A simulated null for the decision.** The cluster bootstrap passed 41% at a true yield on the bar (the peso
+  problem). The null keeps the book's positions and draws issuer failures with the severity seen. At the bar its
+  size is 0.01-0.06.
+  - Power is low: 80% needs a true yield near 3 bp a day and about 100 issuers. The round is labelled a futility
+    screen. It is still run because it replays the agent's own filter through the failures, which no source has
+    done.
+- **Next rung (c), named by the power table:** the issuer failure rate on a population of hundreds (DefiLlama's
+  stablecoin series), which a book of 40-100 issuers cannot give.
+
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).
 - Which accounting assets have a USD price series that covers their failure (DefiLlama or an on-chain oracle).

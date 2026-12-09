@@ -11,6 +11,32 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L101 · 2026-12-09 · The payoff is the contract's code, and a resampling test cannot see losses its sample lacks
+- **What happened** ([R549 draft 2](../experiments/pendle_pt_v1/DRAFT.md),
+  [critic](reviews/room_20261209/critic_r549_draft.md)).
+  - **The exit.** Draft 1 valued a matured PT at 1/exchangeRate. Pendle's YT pays at
+    max(exchangeRate, pyIndexStored), an index that never falls (`PendleYieldToken.sol`, line 406).
+    - The draft hid every fall of an SY's rate, which is the favourable direction.
+    - I found it by reading the code. The critic flagged it at the same time, from memory.
+  - **The test.** The power simulation ran the decision as written. A cluster bootstrap said PROMISING 41% of the
+    time at a true yield exactly on the bar.
+    - With rare, large losses, a sample that happens to hold none looks tight: the peso problem.
+    - A null simulated from a failure model fitted on the book holds it to 0.01-0.06. It also shows the honest
+      power: 80% only near 3 bp a day and with about 100 issuers. The round is now labelled a futility screen.
+  - **The rest.** The critic found 15 blocking items in draft 1. Among them, the forecast used the wrong null branch:
+    0.19, where the old gate gave about 0.42.
+- **What surprised me.** The bootstrap was my default for dependent data, and it failed exactly where money is lost.
+  My first exit was the protocol's own value per share, which a failure freezes.
+- **What I do differently.**
+  - For an on-chain payoff, the contract's source is the rule page, read before the payoff is written. This is the
+    same rule as L077 for venue rules and L088 for data fields.
+  - For a payoff with rare large losses (credit, depegs, a venue failing), a resampling test is trusted only after a
+    simulation of the decision as written shows its size at the bar.
+- **CLAUDE.md:** two additions.
+  - Item 3 of "How I approach a subject" gains the contract's source. This is the third time for "the primary rule
+    before the data" (L077, L088), so it is promoted.
+  - Step 4's power bullet gains the rare-loss sentence.
+
 ## L100 · 2026-12-09 · A frame step nearly carried the outcome in; one error code had two meanings
 - **What happened.**
   - **The near-peek.** After the Pendle census I wrote, in the dossier and in STATUS, that the PREREG would "name each
