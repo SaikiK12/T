@@ -62,3 +62,6 @@ dist/
 paper_ledger/*_cache.json
 paper_ledger/*.tmp
 
+# R549 caches every API and RPC response it reads (thousands of small files); after the run they are kept as one
+# compressed archive, results/raw.tar.gz, with its sha256 in the FINDINGS
+experiments/pendle_pt_v1/results/raw/
