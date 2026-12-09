@@ -118,6 +118,11 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
       remplissage. Pas d'argent.
   - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser (ce qui trancherait R551),
     branche `claude/pendle-exit2-r554`.
+- **Deux autres lanes lancées le 09-12 à 22:49 UTC**, de la même façon :
+  - **R555**, la lane papier à venir de BNSOL (la règle de R553, gelée sur des données futures ; elle se lit seule à sa
+    date par un workflow), branche `claude/bnsol-fwd-r555`, identifiants F151-F155 et L109 ;
+  - **R556**, le taux de faillite des actifs dans lesquels les PT de Pendle sont libellés (la population que R550 ne
+    couvre pas ; résout F150), branche `claude/pendle-hazard-r556`, identifiants F156-F160 et L110.
   - Lis d'abord le corps de chaque PR : la ligne de rendement, la table par année, le verdict, le maillon faible.
     Ne fusionne une PR qu'après qu'un critique a lu ses chiffres (c'est écrit dans la PR).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
