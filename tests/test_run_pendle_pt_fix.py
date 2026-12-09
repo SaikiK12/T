@@ -54,6 +54,7 @@ class ChooseK(unittest.TestCase):
         self.assertEqual(fix.choose_k(2, None, 2.357e-4)[0], 2)               # Flux fUSDC: 0.0236 USDC a share
         self.assertIsNone(fix.choose_k(12, 12.0, 1.2)[0])                     # value and index disagree: bound
         self.assertEqual(fix.choose_k(12, 11.5, None)[0], 12)                 # a price 3x off cannot flip it
+        self.assertEqual(fix.choose_k(2, 1.0, 1.0)[:2], (None, "tie"))        # midway: ambiguous, the bound
 
 
 class FixTests(unittest.TestCase):
@@ -127,6 +128,24 @@ class FixTests(unittest.TestCase):
         self.assertEqual(len(sus), 1)
         self.assertLess(sus[0][-1], 1e-6)
 
+    def test_a_dead_token_whose_unit_was_confirmed_at_entry_is_a_loss_not_a_unit(self):
+        rec = fix.market_record(market(), chain_units(1_084_000, price=1.084, after=1e-9, pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_how"]), (12, "value and index"))
+        u = fix.units_summary([rec])
+        self.assertEqual((u["units_suspect_book"], u["n_dead_anchored_book"]), ([], 1))
+
+    def test_a_small_gap_is_flipped_for_the_sensitivity_verdict(self):
+        # a Compound-style share (SY 8, PT 6, 0.0215 asset a share): k 2, which the E gate could not check
+        rec = fix.market_record(market(), chain_units(int(2.15e14), price=0.0215, sy_dec=8, tok_dec=8, pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_how"]), (2, "value and index"))
+        self.assertAlmostEqual(rec["v1"], 1.0)
+        alt, flipped = fix.flip_small_gaps([rec])
+        self.assertEqual(flipped, [("0xm", rec["asset"], 2, 0)])
+        self.assertAlmostEqual(alt[0]["v1"], 100.0)
+        self.assertAlmostEqual(rec["v1"], 1.0)                     # the records themselves are not touched
+        big = fix.market_record(market(), chain_units(1_084_000, price=1.084, pt_dec=6))   # gap 12: the gate's
+        self.assertEqual(fix.flip_small_gaps([big])[1], [])
+
     def test_no_entry_uses_the_exit_index(self):
         c = chain_units(1_084_000, price=1.084, pt_dec=6)
         c.hist = {"0xm": [{"timestamp": ENTRY, "impliedApy": 0.01, "tvl": 5e6}]}
@@ -171,6 +190,11 @@ class FixTests(unittest.TestCase):
             rec2 = dict(rec, entry_ts=ENTRY_TS + 86400)
             self.assertEqual(fix.diff_vs_r549([rec2], p)[0][1], "entry_ts")
             self.assertEqual(fix.r549_book(p), {"0xm"})
+            # a unit unread is compared by the status R549's code gave, so it is no difference (critic 2, item 2)
+            unread = fix.market_record(market(), chain_units(1_084_000, price=1.084))
+            self.assertEqual((unread["exit_status"], unread["exit_status_r549"]), ("units unread", "ok"))
+            self.assertEqual(fix.diff_vs_r549([unread], p), [])
+            self.assertEqual(fix.diff_vs_r549([dict(unread, exit_status_r549="ok at +168h")], p)[0][1], "exit_status")
 
     def test_the_command_itself_runs(self):
         r = subprocess.run([sys.executable, "scripts/run_pendle_pt_fix.py", "run"], cwd=fix.ROOT,

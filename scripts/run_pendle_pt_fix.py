@@ -17,9 +17,13 @@ The change (R549's FINDINGS, the contract code, and the critic of draft 3; exper
   The bound is reading 1 = 0 and reading 2 = the unitless accounting value A_exit x exchangeRate / I (or par).
 - A market with no entry is outside the book; the universe context statistics read it with the exit index in place of
   the entry's.
-- The verdict is withheld (the frozen rule's verdict is kept beside it) when any book exit that went through W reads
-  E outside [1e-6, 10] (a unit, not a default), or when the book (markets and entry times) or the exit statuses differ
-  from R549's markets.csv other than by the units.
+- The verdict is withheld (the frozen rule's verdict is kept beside it) when:
+  - a book exit that went through W reads E above 10, or below 1e-6 without the entry reads confirming its unit (a
+    wrong k with a gap of 7 or more moves E by 10^7 or more, out of that window; a dead token whose unit was
+    confirmed at entry is a real loss, counted);
+  - with the k of every book exit through W whose gap is 1 to 6 flipped to the other candidate (a wrong k there
+    stays inside the window), the verdict differs;
+  - the book (markets and entry times) or the exit statuses as R549's code gives them differ from R549's markets.csv.
 - Every request that reaches the network is listed in results/new_reads.csv. A failed entry read (not 200 after the
   retries) stops the run for `resume`: a transient error must not become a loss. A revert answers 200 (checked
   2026-12-09 on eth.drpc.org) and passes.
@@ -50,7 +54,8 @@ R549_MARKETS = ROOT / "experiments" / "pendle_pt_v1" / "results" / "markets.csv"
 E_SANE = (1e-6, 10.0)   # a book exit through W outside this is a unit, not a default: the verdict is withheld
 MAX_LAG = 60            # seconds between a timestamp and the DefiLlama block before it
 UCOLS = ["units_k", "units_kdec", "units_k_value", "units_k_index", "units_log10", "units_index_entry", "units_how",
-         "w_entry", "entry_block"]
+         "w_entry", "entry_block", "exit_status_r549", "w_exit"]
+SMALL_GAP = 6           # |kd| up to this: a wrong k moves E by 10^6 or less, inside E_SANE, so a flip is re-decided
 LLAMA_BLOCK = "https://coins.llama.fi/block/ethereum/{ts}"
 
 
@@ -117,9 +122,13 @@ def choose_k(kd, lg, idx):
         return None, None, None, "units unread (decimals)"
     if kd == 0:
         return 0, None, None, "no decimal gap"
-    cands = (0, kd)
-    kv = min(cands, key=lambda k: abs(lg - k)) if lg is not None else None
-    ki = min(cands, key=lambda k: abs(math.log10(idx) + k)) if idx else None
+    def pick(dist):          # the nearer candidate, or "tie" when both are as near
+        d0, dk = dist(0), dist(kd)
+        return 0 if d0 < dk else kd if dk < d0 else "tie"
+    kv = pick(lambda k: abs(lg - k)) if lg is not None else None
+    ki = pick(lambda k: abs(math.log10(idx) + k)) if idx else None
+    if "tie" in (kv, ki):
+        return None, kv, ki, "ambiguous (a read is midway between the candidates)"
     if kv is not None and ki is not None:
         return (kv, kv, ki, "value and index") if kv == ki else (None, kv, ki, "ambiguous (value and index differ)")
     if kv is not None:
@@ -166,7 +175,9 @@ def market_record(u, get):
                units_log10="" if e["log10"] is None else e["log10"],
                units_index_entry="" if e["index"] is None else e["index"], units_how=how,
                w_entry="" if e["w"] is None else e["w"], entry_block="" if e["block"] is None else e["block"])
+    rec["exit_status_r549"] = rec["exit_status"]          # R549's code, R549's reads: compared with its csv
     if str(rec["exit_status"]).startswith("ok"):          # the value went through W: rescale it
+        rec["w_exit"] = rec["v1"]
         if k is None:
             rec["v1"] = 0.0                                  # the bound: a unit unknown is a value unknown
             er, idx = rec["exchange_rate"], rec["index"]
@@ -186,6 +197,43 @@ def e_of(r):
     return r["v1"] / (r["a0"] if r["a0"] not in ("", None) else 1.0)
 
 
+def anchored(r):
+    """True when the entry reads confirm the unit k: W_entry / A0 within 10x of 10^k, or, with no value read, the
+    entry index x 10^k within 10^3 of 1 (a dollar wrapper's share is 0.02 to a few hundred)."""
+    k, lg, idx = r["units_k"], r["units_log10"], r["units_index_entry"]
+    if k in ("", None):
+        return False
+    if lg not in ("", None):
+        return abs(lg - k) <= 1
+    return idx not in ("", None) and idx > 0 and abs(math.log10(idx) + k) <= 3
+
+
+def unit_suspect(r):
+    """A book exit through W whose E is a unit, not a default: above 10 (nothing real pays 10x the asset), or below
+    1e-6 when the entry reads do not confirm the unit. Below 1e-6 with the unit confirmed at entry is a dead token,
+    a real loss, and is counted, not withheld (critic 2, item 4a)."""
+    if not str(r["exit_status"]).startswith("ok"):
+        return False
+    e = e_of(r)
+    return e > E_SANE[1] or (e < E_SANE[0] and not anchored(r))
+
+
+def flip_small_gaps(recs):
+    """Copies of the records with k flipped to the other candidate on every book exit through W whose decimal gap is
+    1 to SMALL_GAP: there a wrong k leaves E inside E_SANE, so the gate cannot see it and the verdict is re-decided."""
+    out, flipped = [], []
+    for r in recs:
+        r = dict(r)
+        kd, k = r["units_kdec"], r["units_k"]
+        if (rp.in_book(r) and str(r["exit_status"]).startswith("ok") and kd not in ("", None, 0)
+                and abs(kd) <= SMALL_GAP and k not in ("", None)):
+            alt = kd if k == 0 else 0
+            r["v1"] = r["v2"] = r["w_exit"] / 10.0 ** alt
+            flipped.append((r["market"], r["asset"], k, alt))
+        out.append(r)
+    return out, flipped
+
+
 def units_summary(recs):
     """Counts of the unit choices, over the markets with an entry and over the book, and the unit-sized exits."""
     with_entry = [r for r in recs if r["entry_ts"] not in ("", None)]
@@ -197,8 +245,10 @@ def units_summary(recs):
             "n_units_rescaled_book": sum(1 for r in book if r["units_k"] not in ("", None, 0)
                                          and str(r["exit_status"]).startswith("ok")),
             "units_suspect_book": [(r["market"], r["asset"], r["issuer"], r["units_how"], r["units_k"], e_of(r))
-                                   for r in book if str(r["exit_status"]).startswith("ok")
-                                   and not E_SANE[0] <= e_of(r) <= E_SANE[1]]}
+                                   for r in book if unit_suspect(r)],
+            "n_dead_anchored_book": sum(1 for r in book if str(r["exit_status"]).startswith("ok")
+                                        and e_of(r) < E_SANE[0] and anchored(r)),
+            "n_bound_units_book": sum(1 for r in book if r["exit_status"] == "units unread")}
 
 
 def r549_book(path=R549_MARKETS):
@@ -210,7 +260,8 @@ def r549_book(path=R549_MARKETS):
 
 
 def diff_vs_r549(recs, path=R549_MARKETS):
-    """Rows whose history status, entry or exit status differ from R549's markets.csv ("units unread" counts as ok)."""
+    """Rows whose history status, entry or exit status (as R549's code gave it, before the unit) differ from R549's
+    markets.csv."""
     if not Path(path).exists():
         return [("R549 markets.csv", "missing", "", "")]
     with open(path) as f:
@@ -221,7 +272,7 @@ def diff_vs_r549(recs, path=R549_MARKETS):
         if o is None:
             out.append((r["market"], "absent from R549", "", ""))
             continue
-        new_exit = "ok" if r["exit_status"] == "units unread" else str(r["exit_status"])
+        new_exit = str(r.get("exit_status_r549") or r["exit_status"])
         for field, new in (("hist_status", str(r["hist_status"])), ("entry_ts", str(r["entry_ts"])),
                            ("entry_how", str(r["entry_how"])), ("exit_status", new_exit)):
             if str(o.get(field, "")) != new:
@@ -277,7 +328,15 @@ def run(lane=LANE, resume=False, get=rp.get_json):
     out["n_diff_vs_r549_book"] = sum(1 for d in diff if d[0] in book)
     out["n_new_reads"] = len(asked)
     out["verdict_rule"] = out["verdict"]
+    alt, flipped = flip_small_gaps(recs)
+    out["small_gap_flipped"] = flipped
+    if flipped:
+        s_alt = rp.summarise(alt)[0]
+        out["small_gap_verdict"], out["small_gap_y_book_1x"] = s_alt["verdict"], s_alt["y_book_1x"]
     why = []
+    if flipped and out["small_gap_verdict"] != out["verdict_rule"]:
+        why.append(f"the verdict moves when the unit of {len(flipped)} book exits with a decimal gap of "
+                   f"{SMALL_GAP} or less is flipped")
     if out["units_suspect_book"]:
         why.append(f"{len(out['units_suspect_book'])} book exits read a unit-sized E")
     if out["n_diff_vs_r549_book"]:
@@ -285,8 +344,8 @@ def run(lane=LANE, resume=False, get=rp.get_json):
     if why:
         out["verdict"] = "WITHHELD (" + "; ".join(why) + ")"
     (res / "summary.json").write_text(json.dumps(out, indent=1, default=str))
-    print(json.dumps({k: out[k] for k in ("verdict", "verdict_rule", "units_how_counts_book", "n_units_rescaled_book",
-                                          "n_diff_vs_r549_book", "n_new_reads")}, default=str))
+    print(json.dumps({k: out.get(k) for k in ("verdict", "verdict_rule", "units_how_counts_book", "n_units_rescaled_book",
+                                              "n_diff_vs_r549_book", "n_new_reads", "small_gap_verdict")}, default=str))
     return out
 
 

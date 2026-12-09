@@ -1,0 +1,4 @@
+request: {"jsonrpc": "2.0", "id": 1, "method": "eth_call", "params": [{"to": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48", "data": "0xdeadbeef"}, "latest"]}
+http status: 200
+body: {"id": 1, "jsonrpc": "2.0", "error": {"code": 3, "message": "execution reverted", "data": "0x"}}
+R549 eth_call reads: None

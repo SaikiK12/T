@@ -326,3 +326,4 @@ maker_exec_v1,carry
 maker_fwd_exec_v1,carry
 stockperp_gap_v1,carry_tradfi
 pendle_pt_v1,vaults
+pendle_pt_fix_v1,vaults

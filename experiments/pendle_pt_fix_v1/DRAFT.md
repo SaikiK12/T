@@ -1,10 +1,11 @@
 # PREREG: pendle_pt_fix_v1 (R551). R549's frozen rule with the exit valued in each market's unit
 
-**Status: draft 4, not frozen (DRAFT.md; the freeze copies it to PREREG.md).** **Not a test:** a seen-data
+**Status: draft 5, not frozen (DRAFT.md; the freeze copies it to PREREG.md).** **Not a test:** a seen-data
 correction of R549 (ARTIFACT, `experiments/pendle_pt_v1/FINDINGS.md`). Everything is R549's frozen rule
 (`experiments/pendle_pt_v1/PREREG.md`, sha256 09bbd60d…, and `scripts/run_pendle_pt.py`) except one step: the unit
 in which the exit value is read. Draft 3 was read by a critic (`docs/reviews/room_20261209/critic_r551_draft.md`, 5
-blocking items); this draft answers it (table at the end).
+blocking items), and draft 4 by a second pass (`docs/reviews/room_20261209/critic_r551_draft4.md`, 4 blocking
+items); this draft answers both (tables at the end).
 
 ## What was seen before this freeze (all of it)
 - **R549's run** (FINDINGS, "What was seen"): the printed headline (PROMISING, n 203, Y_book 1.45 × 10¹³, the null's
@@ -62,7 +63,8 @@ blocking items); this draft answers it (table at the end).
     - the index: the candidate that puts the entry index I × 10^k nearest to 1 in log. An exchange rate of a dollar
       wrapper is of order 1 (0.02 for a Compound-style share, 100 for a $100 share), and the two candidates are at
       least 10² apart.
-  - Both agree: that k. They disagree: **"ambiguous", the bound.** One only: that one. Neither (or decimals unread):
+  - Both agree: that k. They disagree, or a read sits exactly midway between the candidates: **"ambiguous", the
+    bound.** One only: that one. Neither (or decimals unread):
     **"units unread", the bound.** The bound is reading 1 = 0 (status "units unread") and reading 2 = the unitless
     accounting value A_exit × exchangeRate / I, or par when nothing was read.
   - **V = W_exit / 10^k** for every exit that went through W ("ok", "ok at +168h", "ok at +720h"). Reading 2's
@@ -70,19 +72,34 @@ blocking items); this draft answers it (table at the end).
   - **Price errors cannot flip k.** The candidates are 10² to 10¹² apart, so A₀ or a yield-token price must be off by
     10× or more to move the value's choice, and the index must then agree with it (critic a4, a7).
   - **A market with no entry** is outside the book. Only the universe's context statistics (`universe`, by-year
-    `h_universe_v1`, `L_universe_v1`) read its value; it takes `choose_k` with the exit index in place of the entry's.
+    `h_universe_v1`, `L_universe_v1`) read its value; it takes `choose_k` with the exit index in place of the entry's,
+    so those context values change from R549's wherever the index is far from 1 (declared; the decision does not
+    read them).
 - **Draft 3's decimals fallback is withdrawn** (critic a2). For a normalised contract with a decimal gap and no price
   at entry, it gave E ≈ 10⁻¹², the rejected first fix. The index now decides that case
   (`test_normalised_index_with_no_price_at_entry_takes_the_index`).
 - **Guards against a second error** (critic a4, b):
-  - **The verdict is withheld** ("WITHHELD", with the frozen rule's verdict kept as `verdict_rule`) if any book exit
-    that went through W reads E outside [10⁻⁶, 10], a unit and not a default; or if the book (markets, entry times,
-    entry how) or the exit statuses differ from R549's `markets.csv` beyond "units unread" (`diff_vs_r549`).
+  - **The verdict is withheld** ("WITHHELD", with the frozen rule's verdict kept as `verdict_rule`) when one of
+    three gates fires:
+    - **E gate** (`unit_suspect`): a book exit that went through W reads E above 10 (nothing real pays ten times its
+      asset), or below 10⁻⁶ without the entry reads confirming its unit. Confirmed means W_entry / A₀ within 10× of
+      10^k or, with no value read, the entry index × 10^k within 10³ of 1 (`anchored`). A wrong k with a gap of 7
+      or more moves E by at least 10⁷, out of the window. A dead token whose unit was confirmed at entry is a real
+      loss: it is counted (`n_dead_anchored_book`) and kept, not withheld (second critic, 4a).
+    - **Small-gap sensitivity** (`flip_small_gaps`): with a gap of 1 to 6, a wrong k leaves E inside the window, so
+      the E gate cannot see it (second critic, 1b and 4b: `choose_k(2, 1.5, 0.05)` agrees on a wrong 2). Every book
+      exit through W with such a gap gets the other candidate, and R549's `summarise` decides again. A different
+      verdict withholds. Before the freeze one book market has such a gap (Flux fUSDC, 8/6, k 2 by the index).
+    - **Diff gate** (`diff_vs_r549`): the history status, entry time, entry how, or the exit status as R549's code
+      gives it (before the unit, kept as `exit_status_r549`) differs from R549's `markets.csv` on a book row.
+      Draft 4 mapped "units unread" to "ok", which would have flagged every unread unit whose R549 exit was "ok at
+      +168h" (second critic, 2).
   - **Every request that reaches the network** is listed in `results/new_reads.csv` (the cache stores only 200s, so
     any of R549's non-200 reads would be asked again; each is visible there and in the diff).
   - **A failed entry read** (not 200 after the retries), the asset price at entry included, stops the run, and
-    `resume` asks again: a transient error is not a loss. A revert answers HTTP 200 with an error body (checked on
-    eth.drpc.org on 2026-12-09) and passes.
+    `resume` asks again: a transient error is not a loss. A revert answers HTTP 200 with an error body, and R549's
+    `eth_call` reads it as None: `prefreeze/revert_check.py` (USDC's proxy, selector 0xdeadbeef) and its output
+    `prefreeze/revert_check_20261209.txt` ("execution reverted", code 3).
   - **The entry block** comes from DefiLlama's `block/ethereum/{ts}` (Blockscout answered 429 under load), refused if
     its timestamp is more than 60 s before the entry time.
   - R549's stale-mark check runs on "ok" exits only, as in R549 (draft 3 had widened it).
@@ -125,24 +142,27 @@ The 203 book positions (type 0, with an entry):
 None. This is not a test (above), so no probability is written or scored.
 
 ## Pre-mortem: it failed because…
-1. **A unit chosen wrong.** Both entry reads agreed on a wrong candidate. Check: the withheld gate on E outside
-   [10⁻⁶, 10], and the index-only positions' E listed one by one in FINDINGS.
+1. **A unit chosen wrong.** Both entry reads agreed on a wrong candidate. Check: the E gate (gaps of 7 or more), the
+   small-gap sensitivity verdict (gaps of 1 to 6), and the index-only positions' E listed one by one in FINDINGS.
 2. **A second unit error** in the ratio or the prices. The ratio is previewRedeem(10^SY decimals) / 10^token decimals,
    whole tokens per whole SY: 1.0 for sDAI and ctUSDe, and 1.185 aEthUSDT per SY on the conservation file. The
    index is the other quantity (sDAI 1.184). Prices are DefiLlama's per whole token.
 3. **R551 differs from R549 in more than the unit:** a read asked again. Check: `new_reads.csv` and the diff gate.
 4. **A transient failure absorbed as a value:** every entry read is strict; the exit reads are R549's own.
-5. **An SY whose convention changed** between entry and exit (an upgrade). Not checkable from these reads; the gate
-   on E catches a change of a power of ten.
+5. **An SY whose convention changed** between entry and exit (an upgrade). Not checkable from these reads; the E
+   gate catches a change of 10⁷ or more, not a smaller one.
 
 ## What could invalidate it
 - Everything under R549's "What could invalidate it".
 - An SY whose unit changes during the market's life.
-- A dollar wrapper whose share price is far from 1 and from its candidates' midpoint (a $10⁶ share would sit between
-  candidates 10¹² apart only above 10⁶): none in the book.
+- A wrapper whose share price misleads the index: for a standard SY the index picks kd only while the share is
+  worth less than 10^(kd/2) asset units (10⁶ at kd 12, 10 at kd 2), and for a normalised SY it picks 0 only while
+  the share is above 10^(−kd/2). Outside those, the index disagrees with the value and the market takes the bound;
+  with no value read, it takes the wrong k. Before the freeze the index-only shares are 0.0215, 101.6 and 1.00-1.02
+  (table above), inside both limits.
 
 ## Order (at the freeze)
-1. The critic re-reads this draft and the runner (done before the freeze; answers below).
+1. The critic re-reads the draft and the runner (two passes before the freeze; answers below).
 2. Freeze with `lab.prereg.freeze`; a REGISTERED row R551; lane family vaults.
 3. One run: `python scripts/run_pendle_pt_fix.py run` (`resume` after a stop).
 4. FINDINGS with the by-year table first, the unit counts, the index-only positions, `new_reads.csv` and the diff. A
@@ -162,6 +182,25 @@ None. This is not a test (above), so no probability is written or scored.
 | f disclosure, forecast | Conservation values, decimals source and block check disclosed; "not a test", no forecast |
 | g tests | 17 tests: index without price, previewRedeem revert, disagreement, ok after a pause, A₀ 429, lag, diff |
 | h inputs, sDAI | Inputs table filled at the freeze; sDAI's 1.184 is the index, named so |
+
+## Answers to the second critic (draft 4; `docs/reviews/room_20261209/critic_r551_draft4.md`)
+| Item | Answer |
+|---|---|
+| 1a agree cases | No change |
+| 1b wrong k at gaps 2-6 survives both reads and the E gate | Small-gap sensitivity verdict (above); the claim that the E gate catches every wrong k is withdrawn; test added |
+| 1c an exact tie picks 0 | A tie is "ambiguous", the bound (test) |
+| 2 diff maps "units unread" to "ok" | The diff compares `exit_status_r549`, the status R549's code gave before the unit (test with "ok at +168h") |
+| 2b R549 column types | Checked on R549's `markets.csv` before the freeze: `entry_ts` is an integer string on all 206 filled rows (143 empty); `hist_status` is "200" or "404" |
+| 3 no-entry context values change | Declared above |
+| 4a a dead token withholds the whole run | Below 10⁻⁶ withholds only when the entry reads do not confirm the unit; a confirmed dead token is counted and kept (test) |
+| 4b the gate cannot see k off by 10²-10⁶ | The small-gap sensitivity verdict is that gate |
+| 5 Inputs | Filled at the freeze, with R549's `markets.csv` and PREREG added |
+| 6 revert check not archived | `prefreeze/revert_check.py` and its output |
+| garbled wrapper sentence | Rewritten under "What could invalidate it" with the 10^(kd/2) limits |
+
+Tests: 19 (`tests/test_run_pendle_pt_fix.py`), R549's 20 unchanged. End to end on the two outside markets with
+draft 5's runner: k 0 by value and index on both (gaps 10 and 12), no unit suspect, and the diff gate fires as it
+should, since neither market is in R549's `markets.csv`.
 
 ## Trials
 One decided. Program trials before: PENDING.

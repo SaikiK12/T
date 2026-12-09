@@ -32,11 +32,11 @@
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
 | [Très court terme (secondes, minutes)](#micro) | 14 | 0 | 1 | 7 | 1 | 5 |
-| [Coffres et pools des plateformes décentralisées](#vaults) | 12 | 0 | 1 | 4 | 6 | 1 |
+| [Coffres et pools des plateformes décentralisées](#vaults) | 13 | 0 | 1 | 4 | 6 | 2 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **327** | **13** | **47** | **126** | **71** | **70** |
+| **Total** | **328** | **13** | **47** | **126** | **71** | **71** |
 
 <a id="carry"></a>
 
@@ -406,6 +406,7 @@ Déposer dans les coffres HLP, LLP ou JLP, ou suivre leurs positions. Tests sur 
 | R486 | [`litbuyback_v1`](../../experiments/litbuyback_v1) | M537 gate 0: does Lighter's daily LIT buyback USDC as a share of LIT's perp plus spot quote volume rank-corre… | nul |
 | R487 | [`adlstress_v1`](../../experiments/adlstress_v1) | M534 gate 0: worst-case ADL stress bound on 2025-10-10 for the nine audited carry books (six forward decide):… | partiel |
 | R549 | [`pendle_pt_v1`](../../experiments/pendle_pt_v1) | Ethereum stablecoin Pendle PTs on the agent's filter (TVL >= $2.5m, implied >= 8%, >= 30 days), held to matur… | enregistré |
+| R551 | [`pendle_pt_fix_v1`](../../experiments/pendle_pt_fix_v1) | R549's frozen rule with the exit valued in each market's unit: k from {0, SY-PT decimals} by the entry value… | enregistré |
 
 <a id="portfolio"></a>
 
