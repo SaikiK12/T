@@ -126,3 +126,6 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R550 stable_failure_v1:** a measurement, run once 2026-12-09, with no verdict. The book class is at 2.69% per
   coin-year, inside the h* band at its floor; all dollar coins are at 12.6%. F138 resolves yes (F139)
   (`experiments/stable_failure_v1/FINDINGS.md`).
+- **R553 lst_discount_v1** (a sibling session, merged 2026-12-09): PASS on the frozen rule, in sample, seen data to
+  2026-11-18. Under partial fills only BNSOL/SOL -30/0 stays above the 0.39 bar (+0.47 bp a day, Poisson t 0.83). It
+  earns a forward paper lane, not money (`experiments/lst_discount_v1/FINDINGS.md:3`).
