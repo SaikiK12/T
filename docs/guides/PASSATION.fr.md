@@ -1,0 +1,87 @@
+# Passation : ce qui continue sans Claude après le 10-12-2026
+
+[Accueil](../../README.md) · [Statut](../STATUS.md) · [Lectures de décembre](../reviews/december_reads/LISEZMOI.md)
+
+Écrite le 09-12-2026, la veille de la fin de l'abonnement. Elle dit ce qui tourne seul, quand les résultats
+arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment reprendre.
+
+## 1. Ce qui tourne seul (GitHub Actions)
+- **Où ça tourne.** Le dépôt est public, donc les GitHub Actions sont gratuites. Chaque robot écrit ses résultats
+  dans le dépôt.
+- **Ce qui le garde en vie.** GitHub coupe les tâches planifiées d'un dépôt sans activité pendant 60 jours. Les
+  commits horaires des robots suffisent à le garder actif.
+- **Où regarder.** Rien ne dépend de Claude. L'onglet « Actions » du dépôt montre chaque passage.
+
+| Robot (fichier dans `.github/workflows/`) | Ce qu'il fait | Quand |
+|---|---|---|
+| `claude-december-reads.yml` | Les lectures de décembre (R523, R527, R510, R512, R514, R521). Il compte d'abord les jours, ne lit qu'à la date prévue, et réécrit la page en français [LISEZMOI](../reviews/december_reads/LISEZMOI.md) | chaque jour à 09:47 UTC, du 13-12 au 31-01 |
+| `claude-carry-paper.yml` | Les lanes papier de carry, dont R509, R512, R514, R520 et R524, qui nourrissent les lectures de décembre | chaque heure de 00:29 à 07:29 UTC |
+| `claude-flow-paper.yml` | Les lanes papier de flux (R200, R214-R225, R448, R449, R451) | toutes les 15 minutes |
+| `claude-gatefill.yml`, `claude-usopen.yml`, `claude-usopen-dex.yml` | R498, R371 et R457 (papier) | plusieurs fois par jour |
+| `claude-xyzwknd*.yml`, `claude-ltwknd*.yml`, `claude-oilwknd.yml`, `claude-xyzbal.yml` | Les paris du week-end (R463, R467, R459, R530) : tickets le dimanche soir, score chaque matin | week-ends et matins |
+| `claude-pendle-recorder.yml` | Le relevé quotidien de tous les marchés Pendle (branche `claude/pendle-data`) | chaque jour à 00:41 UTC |
+| `claude-cboe-recorder.yml`, `claude-okx-recorder.yml`, `claude-xyz-books.yml`, `claude-cuho-recorder.yml`, `claude-futroll-recorder.yml`, `claude-hlvaults-recorder.yml` | Les enregistreurs de données (options Cboe, OKX, carnets xyz, contrats, coffres Hyperliquid) | de chaque 20 min à chaque semaine |
+| `claude-asiaclose-c.yml`, `claude-tltcarry.yml`, `claude-hip3carry.yml`, `claude-futroll.yml`, `claude-xvroll.yml` | Des lectures datées de 2027 (R469, R474, R479, R480, R482) | février, mai et novembre 2027 |
+| `quant-*.yml` | Le runtime papier du lab (lanes `quant`) | chaque heure |
+
+## 2. Ce qui s'arrête avec l'abonnement
+- **Mes rappels planifiés** : R523 le 13-12, R527 le 15-12, R510/R512/R514 le 20-12 et R521 le 22-12. Le robot de
+  décembre fait les lectures à leur place, mais il ne fait pas quatre choses :
+  - écrire le FINDINGS de chaque lane ;
+  - faire relire un résultat par un critique ;
+  - préparer un plan de mise ;
+  - lancer R546. C'est une mesure de coût, à lancer à la main après la lecture de R514 :
+    `python scripts/run_maker_fwd_exec.py run --asof AAAA-MM-JJ`.
+- **La recherche elle-même** : les idées nouvelles, les tests et la carte du lab.
+
+## 3. Le calendrier et ce que dit chaque verdict
+La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). La page
+[LISEZMOI](../reviews/december_reads/LISEZMOI.md) la redit à chaque passage, avec le dernier verdict.
+
+| Date (environ) | Lecture | Si PASS | Sinon |
+|---|---|---|---|
+| 13-12 | R523 (Kraken+HL et Deribit+HL) | Mise sur Kraken + Hyperliquid seulement | Pas de mise ; R510 décide |
+| 15-12 | R527 (trois plateformes) | Comme R523 | Comme R523 |
+| 19-12 / 03-01 | R510 (Kraken+HL rapide) | Mise 1 : 2 000 € sur Kraken + Hyperliquid | Pas de mise Kraken avant le regard de février |
+| 19-12 | R512, R514 | Pas de mise sur ces seules lectures | Rien ne change |
+| 21-12 / 06-01 | R521 (Deribit+HL) | Pas de mise sur ce seul résultat | Rien ne change |
+| février-mai 2027 | Regards complets de R509, R512, R520, R524 (90 et 180 jours) | Décisions d'échelle | Un échec de R509 arrête toute mise Kraken |
+
+## 4. Ce que tu dois faire, et ne pas faire
+- **Les ordres et l'argent sont à toi** (`AGENTS.md`). Aucun robot ne passe d'ordre.
+- **La mise 1 est une calibration, pas un revenu.** Elle mesure les vrais remplissages, le vrai financement, les
+  transferts et la fiscalité.
+  - Le gain attendu est d'environ 40-50 € par an au-dessus du cash, après impôt et vrais coûts
+    (`december_decision_20261125.md:22-24`).
+  - Un regard de 30 jours ne fixe pas le niveau : son erreur type est d'environ 9,5 points par an.
+- **Le détail de la mise 1** (§3 de la page de décision) :
+  - 2 000 € en tout, partagés entre Kraken (EEA) et Hyperliquid ;
+  - levier 1,5x au plus, marge croisée sur les deux comptes, jamais isolée ;
+  - arrêt à −25 % de la mise, ou au coupe-circuit de R509 (net cumulé sous −3 %).
+- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup.** Une faillite de plateforme prend son
+  dépôt d'un coup, et le stop ne la voit pas.
+- **Un PASS seul ne suffit pas pour aller au-delà de 2 000 €.** Passer à 10 000 € demande un gain mesuré sur des
+  jours nouveaux d'au moins environ 5 % par an après décroissance. Avec la tendance actuelle, ce seuil pourrait ne
+  jamais être atteint.
+
+## 5. Ce qui reste ouvert (où reprendre)
+- **R549, les PT Pendle tenus à l'échéance** : gelé et lancé le 09-12 si le temps le permet. Le résultat est dans
+  `experiments/pendle_pt_v1/`, avec son FINDINGS. L'étape suivante (rung c) est le taux de faillite des émetteurs de
+  stablecoins à rendement, sur des centaines d'émetteurs (DefiLlama). Elle n'est lue qu'après R549.
+- **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
+- **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
+  `docs/reviews/self_review_20261209.md`.
+
+## 6. Reprendre avec un autre agent
+- **Les règles valent pour tout agent :**
+  - `AGENTS.md` (l'argent, les fichiers gelés, les journaux en ajout seul) ;
+  - `CLAUDE.md` (la méthode) ;
+  - `docs/GEMINI_BRIEF.md` (une file de tâches prête) ;
+  - `docs/ROOM.md` (comment un autre agent livre son travail sans conflit, par un dépôt séparé et une PR brouillon).
+- **L'agent gratuit déjà branché** (`.github/workflows/free-ai-agent.yml`). Écris un commentaire sur une issue du
+  dépôt avec `/gemini` (ou `/cohere`) suivi de ta demande. Il faut que la clé `GEMINI_API_KEY` (ou `COHERE_API_KEY`)
+  soit enregistrée dans les secrets du dépôt (Settings → Secrets and variables → Actions). Je ne peux pas voir si
+  elle l'est.
+  - Commence par lui demander de lire `AGENTS.md`, `CLAUDE.md` et `docs/GEMINI_BRIEF.md`.
+- **Si Claude revient,** la première chose à faire est `python scripts/lab_board.py`, puis la page LISEZMOI des
+  lectures de décembre.

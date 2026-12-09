@@ -52,6 +52,18 @@ class DecemberReadsBackupTest(unittest.TestCase):
             st = json.loads((out / "status.json").read_text())
             self.assertEqual(st["reads"]["R510"], {"state": "before start", "scored_days": None})
 
+    def test_french_page_says_what_the_table_says(self):
+        verdicts = iter(["PASS", "FAIL"])
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            db.main(["--today", "2026-12-15"], runner=lambda cmd: {"verdict": next(verdicts)}, out=out,
+                    counters=dict(ZERO))
+            page = (out / "LISEZMOI.md").read_text()
+            self.assertIn("| R523 | 13-12 | lue |", page)
+            self.assertIn("Kraken + Hyperliquid seulement", page)          # R523 PASS
+            self.assertIn("Comme R523 : pas de mise", page)                 # R527 FAIL
+            self.assertIn("| R510 | 19-12 | pas commencée |", page)
+
     def test_dry_run_runs_and_writes_nothing(self):
         with tempfile.TemporaryDirectory() as d:
             db.main(["--dry-run", "--today", "2026-12-30"], runner=lambda cmd: self.fail("ran a read"),

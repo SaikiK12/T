@@ -57,9 +57,8 @@ A second critic reads this draft before the freeze (CLAUDE.md rule 3, L084).
 ## Gate and label
 - **Gate 1 window.** Pendle's archive, never read by the lab for this question, with the partial reads above
   disclosed. Ethereum only: the census covers Ethereum's five factories, so other chains are out.
-- **Label: futility screen** (GATES.md, "Power"), by the power table below. At the issuer count this universe can
-  give, 80% power needs a true yield near 3 bp a day *and* about 100 issuers. The round measures more than it can
-  decide:
+- **Label: futility screen** (GATES.md, "Power"), by the power table below. On this universe's 78 issuers, 80% power
+  needs a true yield near 3 bp a day, a book with almost no failures. The round measures more than it can decide:
   - the yield the filter actually earned;
   - its exact split into promised yield and failure loss;
   - the failure rate and severity, which feed the next rung.
@@ -215,10 +214,22 @@ file and `PT.expiry()` on chain: fixed fields only.
 | 1.00 | 0.00 / 0.06 | 0.01 / 0.07 | 0.01 / 0.07 |
 | 0.00 | 0.00 / 0.15 | 0.00 / 0.17 | 0.00 / 0.21 |
 
-- 400 repetitions each, MC error about ±0.025. [The row for the universe's own N and K is added at the freeze.]
+- 400 repetitions each, MC error about ±0.025.
+- **On the universe's own issuers** (`power_sim.py universe FRAC`: the 349 markets' real issuer labels, 78 issuers;
+  each market bought with probability FRAC, assumed):
+
+  | True Y (bp/day) | FRAC 0.6 (N about 209): PROMISING / CLOSED | FRAC 0.9 (N about 314) |
+  |---|---|---|
+  | 3.00 | 0.70 / 0.00 | 0.81 / 0.00 |
+  | 2.00 | 0.12 / 0.02 | 0.14 / 0.02 |
+  | 1.52 | 0.05 / 0.04 | 0.04 / 0.05 |
+  | 1.00 | 0.02 / 0.09 | 0.01 / 0.06 |
+  | 0.00 | 0.00 / 0.19 | 0.00 / 0.21 |
+
 - **Size holds:** PROMISING at the bar is 0.01-0.06.
-- **Power is low.** 80% needs a true yield near 3 bp/day and about 100 issuers. CLOSED reaches 0.15-0.21 when the
-  truth is 0. Hence the futility label.
+- **Power is low except far above the bar.** On this universe, 80% power comes only near a true 3 bp/day, which
+  is a book with almost no failures. At 2 bp/day it is 0.12-0.14. CLOSED reaches about 0.2 when the truth is 0.
+  Hence the futility label.
 - **Independence is the weak point.** Failures came in a wave in 2025-11, and Stream's loss touched Elixir. A
   correlated world has wider tails than this null, so the true size of PROMISING is larger than shown.
 
@@ -232,16 +243,16 @@ file and `PT.expiry()` on chain: fixed fields only.
   |---|---|---|---|---|
   | Prior | 0.10 | 0.15 | 0.10 | 0.65 |
 
-- **Forecast at N 250, K 60:**
-  - P(PROMISING) = 0.10 × 0.24 + 0.15 × 0.07 + 0.10 × 0.02 + 0.65 × 0.01 ≈ 0.04;
-  - P(CLOSED) ≈ 0.65 × 0.10 ≈ 0.07;
-  - P(OPEN) ≈ 0.89.
+- **Forecast on the universe's issuers** (the mean of the two FRAC columns):
+  - P(PROMISING) = 0.10 × 0.75 + 0.15 × 0.13 + 0.10 × 0.045 + 0.65 × 0.015 ≈ 0.11;
+  - P(CLOSED) ≈ 0.65 × 0.12 + 0.10 × 0.045 ≈ 0.08;
+  - P(OPEN) ≈ 0.81.
 - **Point predictions:**
   - Y_promised between 2.2 and 3.5 bp/day;
   - h_book between 2% and 10%;
   - L_book between 0.5 and 0.97;
   - Y_book between −2 and 3 bp/day.
-- **Why a cycle at P(PROMISING) ≈ 0.04** (CLAUDE.md: under 10%, say why). The agent trades this filter on paper
+- **Why a cycle at P(PROMISING) ≈ 0.11** (near CLAUDE.md's 10% line, so say why). The agent trades this filter on paper
   today. This replays it, for the first time, through the failures that API survivors hide. The decomposition and
   the failure rate are the inputs the next rung needs: the issuer failure rate on a population of hundreds, from
   DefiLlama's stablecoin series.

@@ -125,6 +125,7 @@ Read by task, not the whole list.
 - [`strategies/STRATEGY_BOOK.md`](docs/strategies/STRATEGY_BOOK.md) **live**: every strategy card, in French.
 - [`reviews/family_ledger.md`](docs/reviews/family_ledger.md) **live**: each research family's answer and next step.
 - [`guides/START_HERE.fr.md`](docs/guides/START_HERE.fr.md) **live**: the owner's reading guide, in French.
+- [`guides/PASSATION.fr.md`](docs/guides/PASSATION.fr.md) **live**: the handover of 2026-12-09, in French: what runs without Claude after 12-10, the calendar, how to read and restart.
 - [`guides/CARTE.fr.md`](docs/guides/CARTE.fr.md) **generated**: every registered experiment by family, in French.
 - [`guides/OPERATIONS.md`](docs/guides/OPERATIONS.md) **live**: operator guide: setup, tests, explicit runs.
 - [`GATES.md`](docs/GATES.md) **live**: the gates from an idea to the owner's money, and the reserved samples.

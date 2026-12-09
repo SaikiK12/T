@@ -71,6 +71,71 @@ READS = [
 ]
 SILENT = ("RUNNING", "NOT DUE")      # verdicts that mean "no look reached yet": never written
 
+# What each verdict means, in French for the owner, copied from the fixed mapping of
+# docs/reviews/december_decision_20261125.md §2 (written before any read). Keys: the rule, then PASS, FAIL, other.
+MAPPING_FR = {
+    "R523": ("Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0",
+             "Proposer une mise sur Kraken + Hyperliquid seulement (pas de jambe Deribit).",
+             "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
+             "Pas encore décidé : attendre la lecture suivante."),
+    "R527": ("Trois plateformes sans plancher combinées ; règle : NW t ≥ 3,0 et net cumulé > 0",
+             "Comme R523 : Kraken + Hyperliquid seulement, sans Bitfinex ni Deribit.",
+             "Comme R523 : pas de mise sur cette lecture.",
+             "Pas encore décidé : attendre la lecture suivante."),
+    "R510": ("Kraken+HL rapide ; règle : NW t ≥ 2,5 et net cumulé > 0 ; échec si moyenne ≤ 0 ou coupe-circuit de R509",
+             "Mise 1 : 2 000 € sur Kraken + Hyperliquid (levier ≤ 1,5x, marge croisée, stop à −25 % de la mise ; "
+             "§3 de la page de décision).",
+             "Pas de mise Kraken. Le cas d'argent attend le regard à 90 jours de R509 (vers février 2027).",
+             "Pas encore : attendre le second regard (45 jours)."),
+    "R512": ("Kraken + Hyperliquid + Aster (trois plateformes) ; son moniteur décide à partir de 30 jours",
+             "Aucune mise sur cette lecture seule ; les décisions d'échelle viennent aux regards complets (février-mai "
+             "2027).",
+             "Un échec de R509 ou de son coupe-circuit met fin à toute mise Kraken ; sinon rien ne change.",
+             "Rien ne change."),
+    "R514": ("Ordres passifs (maker) sur Kraken : mesure d'exécution",
+             "Le coût d'exécution baisse ; la décision de mise ne change pas. R546 se lance à la main après.",
+             "Le maker n'économise rien : on reste au coût taker mesuré.",
+             "Rien ne change."),
+    "R521": ("Deribit+HL rapide, financement seul ; règle : NW t ≥ 2,5 et net cumulé > 0",
+             "Pas de mise sur ce seul résultat : le financement seul exclut les jambes de prix, qui ont ramené le net "
+             "2026 vers 0. Attendre le regard à 90 jours de R520.",
+             "Rien ne change.",
+             "Rien ne change."),
+}
+
+
+def action_fr(rid, verdict):
+    rule, ok, ko, other = MAPPING_FR[rid]
+    v = (verdict or "").upper()
+    return ok if v.startswith("PASS") else ko if v.startswith("FAIL") else other
+
+
+def lisezmoi(status, out=OUT):
+    """A French page for the owner: each read's state, its last verdict word and what the fixed mapping says."""
+    starts = {rid: start for rid, start, _, _ in READS}
+    lines = ["# Lectures de décembre : où en est chaque lecture (page écrite par le robot, en français)", "",
+             f"Mise à jour : {status['utc']} (UTC). Cette page est réécrite à chaque passage du robot "
+             "(`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12 à fin janvier).", "",
+             "- **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 "
+             "(`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent "
+             "restent à toi.",
+             "- **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son "
+             "erreur type est d'environ 9,5 points par an (addendum 12-03b).",
+             "- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une "
+             "plateforme prend son dépôt, environ la moitié des 2 000 €.", "",
+             "| Lecture | Début | État | Jours comptés | Dernier verdict | Règle | Ce que dit la table |",
+             "|---|---|---|---|---|---|---|"]
+    for rid, rd in status["reads"].items():
+        v = rd.get("verdict") or last_written(rid, out) or ""
+        state = {"before start": "pas commencée", "gated": "en attente de jours", "run": "lue"}.get(rd["state"],
+                                                                                                  rd["state"])
+        act = action_fr(rid, v) if v else "Pas encore de verdict."
+        lines.append(f"| {rid} | {starts[rid]:%d-%m} | {state} | {rd.get('scored_days') if rd.get('scored_days') is not None else '—'} "
+                     f"| {v or '—'} | {MAPPING_FR[rid][0]} | {act} |")
+    lines += ["", "Le détail de chaque verdict est dans le fichier `<lecture>_<date>.json` de ce dossier.", ""]
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "LISEZMOI.md").write_text("\n".join(lines))
+
 
 def verdict_of(rep):
     """The verdict string(s) of a read's JSON, for change detection (R514 nests two)."""
@@ -135,6 +200,7 @@ def main(argv=None, runner=run_read, out=OUT, counters=None):
     if not a.dry_run:
         out.mkdir(parents=True, exist_ok=True)
         (out / "status.json").write_text(json.dumps(status, indent=1) + "\n")
+        lisezmoi(status, out)
     return 0
 
 
