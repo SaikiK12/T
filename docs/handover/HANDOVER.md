@@ -5,10 +5,10 @@ access to Claude. This page is that way. It says what is in git, what is not, an
 Nothing here needs a key except the two marked in section 6, and nothing here places an order.
 
 **Operational takeover, 2026-11-07.** Claude is no longer the designated
-operator. Start with [current operations](OPERATIONS.md): one serialized GitHub
+operator. Start with [current operations](../OPERATIONS.md): one serialized GitHub
 workflow owns the admitted live paper/source writes, with durable state on
 `codex/quant-runtime-state`. Its first observed cycle and exact blockers are
-in [R420 FINDINGS](../experiments/ops_takeover_v1/FINDINGS.md). The old archive,
+in [R420 FINDINGS](../../experiments/ops_takeover_v1/FINDINGS.md). The old archive,
 private-host inventory and recovery commands below retain their dated scope;
 do not start a second local loop from them. Missing original private data is
 not restored merely by this takeover.
@@ -77,7 +77,7 @@ github-actions[bot]. None needs a key, and none can place an order.
 **Recovery review, 2026-11-04 (code/metadata only, at `99e9ba1`).** Sizes, host
 observations, test failures and scheduler dates below retain their original dated
 scope. They are not a current inventory or proof that a daemon, archive or
-scheduler is healthy. Start with the [current recovery checks](handover/SCHEDULED_CHECKS.md)
+scheduler is healthy. Start with the [current recovery checks](SCHEDULED_CHECKS.md)
 and fresh [writer claims](https://github.com/SaikiK12/T/issues/7). No capture-host
 restart, archive pack, full restore or new market read was performed for this review.
 
@@ -88,7 +88,7 @@ as original public captures. Their 54 files were appended to
 The new chunk was retrieved from GitHub and restored into a separate empty
 directory; all file hashes matched. No observation row was decoded. This verifies
 that subset, not the capture host's full inventory or a complete machine rebuild.
-The [receipt and current limits](reviews/project_execution_20261104.md) distinguish
+The [receipt and current limits](../reviews/project_execution_20261104.md) distinguish
 this check from the older recovery exercise below.
 
 ## 1. Where the work is
@@ -186,7 +186,7 @@ and launches a full tick. Coordinate with the current owner and inspect existing
 processes/state before using it; executing it is more than an inspection.
 The historical claim that it was "safe to run twice" is not a general guarantee
 against concurrent invocations. The wrapper's loop checks and the five-minute
-notice loop require the [compatibility review](../dashboard/README.md) before
+notice loop require the [compatibility review](../../dashboard/README.md) before
 adopting a different scheduler. Never replace a live writer's worktree or assume
 newly merged code is already loaded; confirm the executed revision and receipts
 after a controlled reload. Do not run the launch commands in a development copy
@@ -210,7 +210,7 @@ R369 EIA-release lag, R371 US-open leaders, the carry books, ...) are paper only
 
 ## 5. What was scheduled in Claude's account
 The reminders copied on 2026-10-29 are preserved as inactive evidence in
-[SCHEDULED_CHECKS](handover/SCHEDULED_CHECKS.md), below its current recovery
+[SCHEDULED_CHECKS](SCHEDULED_CHECKS.md), below its current recovery
 procedure and one-read guards. They describe R369's first event, the raw-tape
 window, R367's originally planned date, R286 and the old hourly housekeeping.
 R286 and R391 have already published their one reads; do not rerun them from an

@@ -1,4 +1,4 @@
-"""The control room's performance and coverage datasets (docs/BENCHMARK.md build items 2-3), used by dashboard_data.py.
+"""The control room's performance and coverage datasets (docs/topics/BENCHMARK.md build items 2-3), used by dashboard_data.py.
 
 - tearsheets / equity / monthly: lab.tearsheet for every forward paper series (1x net, replay and on-time days,
   labelled) and for the research streams saved on disk (backtests, labelled with their round). The deflated Sharpe

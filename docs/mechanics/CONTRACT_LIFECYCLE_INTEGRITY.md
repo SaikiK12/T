@@ -27,6 +27,6 @@ A hypothetical one-unit long entered at 100 and forcibly settled at fair price 8
 - Binance, [RNDRUSDT perpetual settlement/delisting](https://www.binance.com/en/support/announcement/detail/d1f2ae8d99b24439a7a900caa9bb6b3b) and [RENDERUSDT perpetual launch](https://www.binance.com/en/support/announcement/detail/3e0b3e47a09c4e7ea6963d467c1eec28).
 - MEXC, [FTM-to-S token swap/rebrand](https://www.mexc.com/announcements/article/mexc-will-support-the-fantom-ftm-token-swap-and-rebranding-to-sonic-s-17827791520794) and [FTMUSDT-M delisting](https://www.mexc.com/announcements/article/mexc-will-delist-ftm-usdt-m-perpetual-futures-january-10-17827791520897).
 - MEXC, [contract information](https://www.mexc.io/api-docs/futures/market-endpoints/get-contract-info) and [contract-data WebSocket](https://www.mexc.co/api-docs/futures/websocket-api/contract-data).
-- Related code paths: [`lab/data.py`](../lab/data.py), [`scripts/build_views.py`](../scripts/build_views.py), and [`lab/pack.py`](../lab/pack.py).
+- Related code paths: [`lab/data.py`](../../lab/data.py), [`scripts/build_views.py`](../../scripts/build_views.py), and [`lab/pack.py`](../../lab/pack.py).
 
 This is a code review and a venue-source review, not a historical lifecycle audit: the checkout has no raw data archive, and no missing-return prevalence or portfolio impact was calculated. It does not modify the frozen portfolio lane.

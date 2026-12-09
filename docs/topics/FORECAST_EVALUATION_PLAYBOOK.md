@@ -1,6 +1,6 @@
 # Forecast evaluation: probability skill, ranking and executable returns
 
-This playbook is for the separate question raised by the project’s broad goal: does the model know what is likely to happen to a coin, or does a portfolio sort merely earn a relative return? It supplements the [confidence review](CONFIDENCE_REVIEW.md) and [research frontier](RESEARCH_FRONTIER.md). It does not amend an active preregistration or define a live gate.
+This playbook is for the separate question raised by the project’s broad goal: does the model know what is likely to happen to a coin, or does a portfolio sort merely earn a relative return? It supplements the [confidence review](../CONFIDENCE_REVIEW.md) and [research frontier](RESEARCH_FRONTIER.md). It does not amend an active preregistration or define a live gate.
 
 ## Freeze the question first
 

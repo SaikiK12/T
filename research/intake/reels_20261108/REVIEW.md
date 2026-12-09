@@ -28,7 +28,7 @@ allocation limits and actual enforceable payment terms. Reinvestment requires
 cash that was paid; it cannot make an unqualified payout assumption reliable.
 
 The exact cross-account mechanism is outside the project's existing
-[never-do list](../../../docs/PROP_FIRMS.md). FTMO Futures also expressly prohibits
+[never-do list](../../../docs/mechanics/PROP_FIRMS.md). FTMO Futures also expressly prohibits
 opposing positions across its products and other operators/platforms. The
 separate CFD policy uses manipulative-purpose wording; these are not identical
 policies, and no universal conclusion about every firm follows. No admitted

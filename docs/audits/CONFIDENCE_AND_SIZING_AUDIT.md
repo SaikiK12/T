@@ -37,7 +37,7 @@ Only a later risk-only application should use $m_t=\min(1,\sigma_0/\sqrt{\hat v_
 
 ## References
 
-- The repository's [forecast evaluation playbook](FORECAST_EVALUATION_PLAYBOOK.md) covers proper scores, baselines, CORP reliability diagrams, coverage, and date-block inference.
+- The repository's [forecast evaluation playbook](../topics/FORECAST_EVALUATION_PLAYBOOK.md) covers proper scores, baselines, CORP reliability diagrams, coverage, and date-block inference.
 - Baker and McHale, [Optimal Betting Under Parameter Uncertainty](https://doi.org/10.1287/deca.2013.0271).
 - MacLean, Thorp and Ziemba, [Long-term capital growth: the good and bad properties of Kelly and fractional Kelly](https://doi.org/10.1080/14697688.2010.506108).
 - Busseti, Ryu and Boyd, [Risk-Constrained Kelly Gambling](https://doi.org/10.3905/joi.2016.25.3.118).

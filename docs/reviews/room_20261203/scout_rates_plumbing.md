@@ -31,7 +31,7 @@ Rates-family rounds and methods already tested (do not propose again as new):
   Its Ethena supply test R488 (`registry/rounds.csv:275`) is NULL.
 - Auction hits are crypto auction-market theory (`docs/AUCTION_AND_FLOW.md`, R290 `auction_v1` NULL at
   `registry/rounds.csv:108`), not Treasury or Bund auctions. Nothing tested a sovereign-debt auction.
-- Month-end hits in `docs/EDGE_MAP.md:322` and `docs/FOREX_AND_INDICES.md:61` refer to M221 (blocked).
+- Month-end hits in `docs/topics/EDGE_MAP.md:322` and `docs/FOREX_AND_INDICES.md:61` refer to M221 (blocked).
 - "T-bill" hits in `docs/reviews/room_20261201/*` (scout_lst_queue, spec_offer_board, miss_*) were not opened in this
   scout; they concern LST and offer-board topics per their filenames. Unchecked.
 - Data held, rates-relevant (`data/macro/manifest.json`): `rrp` (RRPONTSYD, 2003-02-07 to 2026-11-30),

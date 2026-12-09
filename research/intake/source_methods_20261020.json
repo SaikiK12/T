@@ -237,7 +237,7 @@
       "CONCEPTS and SOURCES full received notes are mapped; referenced full books/papers,endpoint current availability and all repository documents are not claimed fully reviewed."
     ],
     "received_note_units": {
-      "docs/CONCEPTS.md": {
+      "docs/topics/CONCEPTS.md": {
         "1.ICT_table": {
           "Fair-value-gap zone": [
             "CPT-FVG"
@@ -732,7 +732,7 @@
           "label": "docs"
         },
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         }
       ]
@@ -770,7 +770,7 @@
           "label": "docs"
         },
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         }
       ]
@@ -844,7 +844,7 @@
           "label": "docs"
         },
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         }
       ]
@@ -882,7 +882,7 @@
           "label": "docs"
         },
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         }
       ]
@@ -948,7 +948,7 @@
           "label": "section4.7 book-note alias"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 order-flow/funding/queue concepts"
         }
       ],
@@ -1047,7 +1047,7 @@
           "label": "C07"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 order-flow/funding/queue concepts"
         }
       ],
@@ -1188,7 +1188,7 @@
           "label": "C09"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 order-flow/funding/queue concepts"
         },
         {
@@ -1198,11 +1198,11 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
-          "path": "docs/PERP_CARRY_ACCOUNTING.md",
+          "path": "docs/mechanics/PERP_CARRY_ACCOUNTING.md",
           "label": "docs"
         }
       ],
@@ -1266,7 +1266,7 @@
           "label": "C11"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 quarter-hour effect"
         },
         {
@@ -1304,7 +1304,7 @@
           "label": "C11"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 quarter-hour effect"
         },
         {
@@ -1342,7 +1342,7 @@
           "label": "C11"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 quarter-hour effect"
         },
         {
@@ -1727,7 +1727,7 @@
           "label": "C15"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section3 evaluation mechanics"
         },
         {
@@ -1772,7 +1772,7 @@
           "label": "C15"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section3 evaluation mechanics"
         },
         {
@@ -1811,7 +1811,7 @@
           "label": "C16"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section3 evaluation mechanics"
         },
         {
@@ -2596,7 +2596,7 @@
           "label": "docs"
         },
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         }
       ],
@@ -2844,13 +2844,13 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -2882,13 +2882,13 @@
       "next_action": "Do not repeat the R233 gate-selection policy unchanged. Reconcile remaining exact context/timing/cost scope before freezing a new prospective test; retain missing raw-input blockers.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -2931,13 +2931,13 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -2965,17 +2965,17 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 order-flow/funding/queue concepts"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -3003,17 +3003,17 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
-          "path": "docs/PERP_CARRY_ACCOUNTING.md",
+          "path": "docs/mechanics/PERP_CARRY_ACCOUNTING.md",
           "label": "docs"
         }
       ]
@@ -3037,13 +3037,13 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -3075,13 +3075,13 @@
       "next_action": "Specify timing, comparator, costs and finite decision rule; freeze before measuring this remaining scope.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "COV"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "docs"
         },
         {
@@ -3142,7 +3142,7 @@
       "next_action": "Preserve this exact null; a changed mechanism needs a new finite preregistration.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "R228"
         }
       ],
@@ -3200,7 +3200,7 @@
       "next_action": "Preserve this exact null; a changed mechanism needs a new finite preregistration.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "R230"
         }
       ],
@@ -3263,7 +3263,7 @@
       "next_action": "Preserve original evidence; continue existing paper monitor and separate accounting/venue checks; no live-capital promotion.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "CARRY"
         },
         {
@@ -3275,7 +3275,7 @@
           "label": "section4.7 Narang trend/reversion/yield archetype"
         },
         {
-          "path": "docs/CONCEPTS.md",
+          "path": "docs/topics/CONCEPTS.md",
           "label": "section2 order-flow/funding/queue concepts"
         },
         {
@@ -3313,7 +3313,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-CARRY"
         }
       ],
@@ -3342,7 +3342,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-FLOW-A"
         }
       ],
@@ -3372,7 +3372,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-FLOW-X2"
         }
       ],
@@ -3402,7 +3402,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-FLOW-B"
         }
       ],
@@ -3431,7 +3431,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-VOLSIZE"
         }
       ],
@@ -3460,7 +3460,7 @@
       "next_action": "Keep existing writer ownership and append-only journals; audit current on-time coverage and frozen checkpoint without retuning.",
       "source_refs": [
         {
-          "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+          "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
           "label": "FORWARD-COSTS"
         }
       ],
@@ -3641,14 +3641,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3671,14 +3671,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3701,14 +3701,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3731,14 +3731,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3761,14 +3761,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3791,14 +3791,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3821,14 +3821,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3851,14 +3851,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3881,14 +3881,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3911,14 +3911,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3941,14 +3941,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -3971,14 +3971,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -4001,14 +4001,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Received note labels features/code; this does not prove a costed strategy was tested. Existing daily OHLC archive may support a separately frozen selected-six daily pilot; intraday scope needs original hourly input.",
@@ -4031,14 +4031,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Osler evidence quoted in the note is one bank FX1999–2000, not crypto validation."
@@ -4060,14 +4060,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Keep separate from break-through stop continuation; foreign-exchange evidence is only source context."
@@ -4089,14 +4089,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "experiments/atlas_v1/FINDINGS.md",
@@ -4126,14 +4126,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "implementation_state": "source defines CVD; coarse imbalance does not establish every cumulative rule"
@@ -4155,14 +4155,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "Weak100ms predictive evidence and fees are reasons to measure, not automatic exclusion."
@@ -4184,14 +4184,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The source explicitly reports mechanical-intensity criticism; retain it as a disputed candidate."
@@ -4213,14 +4213,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "experiments/atlas_v1/FINDINGS.md",
@@ -4245,8 +4245,8 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "docs/SOURCES.md",
@@ -4259,8 +4259,8 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "experiments/settle_v1/FINDINGS.md",
@@ -4291,14 +4291,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The old note says out of scope; retained as blocked under the owner request rather than excluded."
@@ -4322,14 +4322,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The old note says out of scope; retained as blocked under the owner request rather than excluded."
@@ -4353,14 +4353,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The old note says out of scope; retained as blocked under the owner request rather than excluded."
@@ -4382,14 +4382,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "docs/SOURCES.md",
@@ -4418,14 +4418,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4448,8 +4448,8 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         },
         {
           "path": "docs/SOURCES.md",
@@ -4458,8 +4458,8 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4482,14 +4482,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4512,14 +4512,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4542,14 +4542,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4572,14 +4572,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4602,14 +4602,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4632,14 +4632,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -4662,14 +4662,14 @@
       "next_action": "Formalize missing observables and parameters, check exact prior study scope, then freeze a finite test; do not exclude a weak prior.",
       "source_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "evidence_refs": [
         {
-          "path": "docs/CONCEPTS.md",
-          "label": "docs/CONCEPTS.md"
+          "path": "docs/topics/CONCEPTS.md",
+          "label": "docs/topics/CONCEPTS.md"
         }
       ],
       "limitations": "The received note names code locations; this intake does not audit their implementation or establish live alpha.",
@@ -11154,7 +11154,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11199,7 +11199,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11244,7 +11244,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11289,7 +11289,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11329,7 +11329,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11378,7 +11378,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11427,7 +11427,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11467,7 +11467,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11512,7 +11512,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11559,7 +11559,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11599,7 +11599,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11644,7 +11644,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11692,7 +11692,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11732,7 +11732,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11772,7 +11772,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11818,7 +11818,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11858,7 +11858,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11898,7 +11898,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11942,7 +11942,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -11987,7 +11987,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "docs/PRIMARY_EQUATIONS.md",
+          "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
           "label": "Bounded primary-reading synthesis and limitations"
         }
       ],
@@ -15191,7 +15191,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15226,7 +15226,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15261,7 +15261,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15296,7 +15296,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15331,7 +15331,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15366,7 +15366,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15401,7 +15401,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15436,7 +15436,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep batch decisions and project comparisons"
         }
       ]
@@ -15470,7 +15470,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Deep source batch decisions"
         }
       ]
@@ -15504,7 +15504,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -15538,7 +15538,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -15572,7 +15572,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -15606,7 +15606,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -15640,7 +15640,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -15674,7 +15674,7 @@
       ],
       "evidence_refs": [
         {
-          "path": "research/HYBRID_REVIEW_20261029.md",
+          "path": "research/reviews/HYBRID_REVIEW_20261029.md",
           "label": "Reels and TradingView community follow-up"
         }
       ]
@@ -17761,7 +17761,7 @@
       "current_source_review_required": false
     },
     {
-      "path": "docs/CONCEPTS.md",
+      "path": "docs/topics/CONCEPTS.md",
       "sha256": "e1edbdd2ff63f62096d65fd9bfe425939fba7a66ab1aa49d71f1e0ccdacc4032",
       "review_status": "ingested_enumerated",
       "scope": "full received note; all distinct mechanisms/concepts mapped,with aliases for repeated ideas; external full texts not ingested",
@@ -17856,7 +17856,7 @@
       ]
     },
     {
-      "path": "docs/RESEARCH_COVERAGE_LEDGER.md",
+      "path": "docs/topics/RESEARCH_COVERAGE_LEDGER.md",
       "sha256": "2558904735c70d05370520ebd4d69c2e1d22fa45e104ed43051314620d44a10c",
       "review_status": "ingested_enumerated",
       "scope": "nine open-question rows and selected exact-study/forward references",
@@ -18210,7 +18210,7 @@
       }
     },
     {
-      "path": "docs/PRIMARY_EQUATIONS.md",
+      "path": "docs/mechanics/PRIMARY_EQUATIONS.md",
       "sha256": "1a99149369efed8bced8c19c54acaffb460fb6287947ca80584b1c62d5485ae8",
       "current_sha256": "1a99149369efed8bced8c19c54acaffb460fb6287947ca80584b1c62d5485ae8",
       "review_status": "ingested_enumerated",
@@ -18551,23 +18551,23 @@
   "unreviewed_source_paths": [
     "docs/AUDIT.md",
     "docs/CONFIDENCE_REVIEW.md",
-    "docs/CONTRACT_LIFECYCLE_INTEGRITY.md",
-    "docs/CRYPTO_CROSS_SECTION_EVIDENCE.md",
+    "docs/mechanics/CONTRACT_LIFECYCLE_INTEGRITY.md",
+    "docs/topics/CRYPTO_CROSS_SECTION_EVIDENCE.md",
     "docs/EDGE_SCOREBOARD.md",
     "docs/FEATURE_VINTAGE_INTEGRITY.md",
-    "docs/FORECAST_EVALUATION_PLAYBOOK.md",
+    "docs/topics/FORECAST_EVALUATION_PLAYBOOK.md",
     "docs/FOUNDATION.md",
     "docs/IMPLEMENTATION_INTEGRITY_REVIEW.md",
     "docs/MAP.md",
-    "docs/MARKET_DIRECTION_AND_REGIME.md",
+    "docs/topics/MARKET_DIRECTION_AND_REGIME.md",
     "docs/MEXC_EDGES.md",
     "docs/NEXT_SEARCH_SPACE.md",
     "docs/PAPER_REFINEMENT.md",
-    "docs/PERP_CARRY_ACCOUNTING.md",
-    "docs/PERP_EXECUTION_AND_RISK.md",
-    "docs/POSITIONING_AND_ORDERFLOW_VALIDITY.md",
-    "docs/RESEARCH_FRONTIER.md",
-    "docs/RESEARCH_HANDOFF.md",
+    "docs/mechanics/PERP_CARRY_ACCOUNTING.md",
+    "docs/mechanics/PERP_EXECUTION_AND_RISK.md",
+    "docs/mechanics/POSITIONING_AND_ORDERFLOW_VALIDITY.md",
+    "docs/topics/RESEARCH_FRONTIER.md",
+    "docs/topics/RESEARCH_HANDOFF.md",
     "docs/ROOM.md",
     "docs/SIZING_EVIDENCE.md",
     "docs/VOLATILITY_AND_TAIL_RISK_FORECASTS.md"
@@ -21061,7 +21061,7 @@
       ],
       "source_digests": {
         "docs/QUANTPEDIA_RESEARCH_REVIEW.md": "069fcff34f3c8e9ea2e2aabcfb14c04f657647a3e713b6c5d437ae11fc525e1c",
-        "docs/RESEARCH_COVERAGE_LEDGER.md": "c781c36de260d5a18da4043b026656a1ca141296229f8b8f53b7d3c3e6e5e2e2",
+        "docs/topics/RESEARCH_COVERAGE_LEDGER.md": "c781c36de260d5a18da4043b026656a1ca141296229f8b8f53b7d3c3e6e5e2e2",
         "docs/SOURCES.md": "fc4a46ca0a92430c11e56aba0b2cc6e041cedf722eaafbbce0f200e8ae05a998",
         "docs/REELS_TRANSCRIPT.md": "28689fa20a1dcaa2367452a032ac487c19035a6c92adb44c55ca6de65bc2a492"
       },

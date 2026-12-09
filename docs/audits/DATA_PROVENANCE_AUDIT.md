@@ -30,7 +30,7 @@ MEXC kline data are cached as Parquet and refreshed from the latest cached bar (
 
 ### 4. Funding event time is reduced to an hourly bucket
 
-Both MEXC and Binance paths floor funding settlement timestamps to an hour and deduplicate within that bucket (`lab/mexc.py:115`, `lab/live.py:239`). The MEXC carry note records that settlement can occur up to 15 seconds after the nominal time (`docs/PERP_CARRY_ACCOUNTING.md:19`). The hourly representation cannot determine precisely which virtual position was open when a delayed or boundary-time settlement occurred.
+Both MEXC and Binance paths floor funding settlement timestamps to an hour and deduplicate within that bucket (`lab/mexc.py:115`, `lab/live.py:239`). The MEXC carry note records that settlement can occur up to 15 seconds after the nominal time (`docs/mechanics/PERP_CARRY_ACCOUNTING.md:19`). The hourly representation cannot determine precisely which virtual position was open when a delayed or boundary-time settlement occurred.
 
 **Risk:** rates may be charged to the wrong side of a rebalance, or a missing event can be mistaken for a true zero because `lab.engine.forward_returns` maps NaN funding to zero.
 
@@ -50,5 +50,5 @@ The Kronos R227 draft now requires a source manifest, exact lifecycle outcomes, 
 - Binance live cache: `lab/live.py:181-245`.
 - MEXC cache and funding history: `lab/mexc.py:97-130`.
 - Missing-value PnL behavior: `lab/engine.py:30-39,90-96`.
-- Settlement precision: `docs/PERP_CARRY_ACCOUNTING.md:17-21`.
-- Related identity and delisting risks: `docs/CONTRACT_LIFECYCLE_INTEGRITY.md` and `docs/IMPLEMENTATION_INTEGRITY_REVIEW.md`.
+- Settlement precision: `docs/mechanics/PERP_CARRY_ACCOUNTING.md:17-21`.
+- Related identity and delisting risks: `docs/mechanics/CONTRACT_LIFECYCLE_INTEGRITY.md` and `docs/IMPLEMENTATION_INTEGRITY_REVIEW.md`.

@@ -22,7 +22,7 @@ R225's volatility-target sizing is a risk overlay, not evidence that the underly
 
 ## Evidence still missing for the intended venue and size
 
-The repository's MEXC price/funding replay does not model the full trading path. The execution review lists unresolved signal-to-order delay, partial/rejected orders, contract sizing, point-in-time fees, fair-price margin, tiered maintenance, liquidation, collateral currency and hedge failure (`docs/PERP_EXECUTION_AND_RISK.md`). R215 prices costs using Binance liquidity ranks rather than measured MEXC fills; R224 has only two depth snapshots per coin in its current journal. Neither result is a fill/capacity study at an owner-specified notional.
+The repository's MEXC price/funding replay does not model the full trading path. The execution review lists unresolved signal-to-order delay, partial/rejected orders, contract sizing, point-in-time fees, fair-price margin, tiered maintenance, liquidation, collateral currency and hedge failure (`docs/mechanics/PERP_EXECUTION_AND_RISK.md`). R215 prices costs using Binance liquidity ranks rather than measured MEXC fills; R224 has only two depth snapshots per coin in its current journal. Neither result is a fill/capacity study at an owner-specified notional.
 
 Prop-challenge expected payouts are not a substitute. R202 uses selected, not-confirmed strategy streams, chooses size from the same historical results, and the simulator evaluates one daily step rather than intraday rule breaches. Its estimates are scenario illustrations only, not a signal or capital gate.
 
@@ -40,5 +40,5 @@ No threshold is assigned here to an owner's loss budget or leverage because thos
 - `lab/gate.py`, `lab/config.py`, `docs/FOUNDATION.md` — current return screen.
 - `experiments/mexc_fwd/PREREG.md`, `experiments/mexc_seq/PREREG.md` — 90-day operational and longer statistical decisions.
 - `experiments/vt_fwd/PREREG.md`, `scripts/forward_vt.py` — sizing diagnostic.
-- `docs/CONFIDENCE_REVIEW.md`, `docs/PERP_EXECUTION_AND_RISK.md`, `docs/IMPLEMENTATION_INTEGRITY_REVIEW.md` — existing uncertainty, execution and risk reviews.
+- `docs/CONFIDENCE_REVIEW.md`, `docs/mechanics/PERP_EXECUTION_AND_RISK.md`, `docs/IMPLEMENTATION_INTEGRITY_REVIEW.md` — existing uncertainty, execution and risk reviews.
 - `AGENTS.md` — owner-only real-order rule and versioning rules.

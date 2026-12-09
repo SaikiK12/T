@@ -736,7 +736,7 @@ Every number in this table assumes a stream that is not confirmed; R200 is the g
 - Confidence-scaled sizing (`docs/SIZING_EVIDENCE.md`): R217 already tested the specified Kelly/own-performance
   overlays without meeting its bar. Do not repeat them unchanged. A volatility overlay needs a training-fixed
   constant-risk/exposure comparator before attributing lower drawdown to timing skill or confidence.
-- The old 93k-cell grammar is not a current run plan. Use the [coverage ledger](RESEARCH_COVERAGE_LEDGER.md) to
+- The old 93k-cell grammar is not a current run plan. Use the [coverage ledger](topics/RESEARCH_COVERAGE_LEDGER.md) to
   distinguish tested cells from open mechanisms. R226 closes six unsigned activity variants; R228 closes its fixed
   allocation grid; R229/R230 close their registered six-coin spot adaptations. Positioning changes, a flow context
   gate, partial execution on flow targets and the broader weekly C14 remain separate questions with specific input requirements. R231

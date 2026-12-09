@@ -17,7 +17,7 @@ for breakthroughs at 100% of compute".
 - The scheduled task is an hourly safety net only.
 
 **State on 2026-11-12 08:15 UTC** (the 11-09 wave tables are in the tick log below and in `registry/rounds.csv`):
-- **Forward on GitHub Actions** (`docs/HANDOVER.md`): R441-R459 books, R463 and R467 (weekend fades, from 11-13).
+- **Forward on GitHub Actions** (`docs/handover/HANDOVER.md`): R441-R459 books, R463 and R467 (weekend fades, from 11-13).
 - **Dated reads:** R469 (Asian closure fade on unseen openings) on 2027-02-01; R446's EARNED look on 2027-02-08;
   R474 (hedged TLT carry) futility on 2027-02-13 and final on 2027-05-15, by `claude-tltcarry.yml`; R479 (HIP-3
   funding carry) on the same two dates, by `claude-hip3carry.yml`; R480 (NATGAS roll carry) futility on 2027-05-15

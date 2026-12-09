@@ -24,11 +24,11 @@ To guarantee conflict-free merging against upstream `main`:
      - `scripts/five_family_extension_lab.py`
      - `scripts/fetch_untested_26_data.py` & `scripts/untested_26_empirical_lab.py`
      - `scripts/fetch_deepened_4venue_data.py` & `scripts/deepened_edges_lab.py`
-     - `docs/MASTER_REPO_CATALOG_20261208.md`
+     - `docs/audits/MASTER_REPO_CATALOG_20261208.md`
      - `docs/reviews/five_family_research_extensions_20261208.md`
      - `docs/reviews/untested_26_empirical_proof_20261208.md`
      - `docs/reviews/deepened_edges_master_proof_20261208.md`
-     - `docs/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`
+     - `docs/audits/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`
      - `tests/test_repo_audit_and_five_families.py`, `tests/test_untested_26_empirical.py`, `tests/test_deepened_edges.py`
    - Compact verified JSON reports (`paper_ledger/*_report.json`, `paper_ledger/live_paper_state.json`, append-only `paper_ledger/live_paper_journal.jsonl`) remain tracked and lightweight (`< 50 KB` each).
 3. **`.gitignore` Hardened Against Large-File Push Rejections:**
@@ -37,7 +37,7 @@ To guarantee conflict-free merging against upstream `main`:
      - `dist/`
      - `paper_ledger/*_cache.json` (excludes the `28.28 MB` `untested_26_cache.json` and `1.42 MB` `deepened_4venue_cache.json`, which are 100% regenerable via `scripts/fetch_untested_26_data.py` and `scripts/fetch_deepened_4venue_data.py`)
      - `paper_ledger/*.tmp`
-4. **Shared Runtime Files (`server.ts`, `lib/dashboardData.ts`, `scripts/live_paper_trader.py`):**
+4. **Shared Runtime Files (`server.ts`, `dashboard/lib/dashboardData.ts`, `scripts/live_paper_trader.py`):**
    - Strictly additive changes (new route handlers & report readers appended cleanly at file ends), passing `tsc --noEmit` (`npm run lint`) and `npm run build` with zero errors.
 
 ---

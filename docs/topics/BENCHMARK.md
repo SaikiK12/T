@@ -2,9 +2,9 @@
 
 ## Consolidated runtime and measured checks (2026-10-23)
 
-Current entry point: `python -m lab` ([commands](../README.md#use)). The existing dashboard, canonical queue and
-frozen lane paths remain in place. [`lab/operations.py`](../lab/operations.py) owns task/lane descriptors and paper
-projections; [`lab/runtime.py`](../lab/runtime.py) supplies process lifetime handling, observation checks and receipts.
+Current entry point: `python -m lab` ([commands](../../README.md#use)). The existing dashboard, canonical queue and
+frozen lane paths remain in place. [`lab/operations.py`](../../lab/operations.py) owns task/lane descriptors and paper
+projections; [`lab/runtime.py`](../../lab/runtime.py) supplies process lifetime handling, observation checks and receipts.
 The shell wrappers delegate to the same graph. No scheduler was installed or restarted by this consolidation.
 
 - Python 3.12.14 plus a hashed dependency lock were installed in a separate environment. Full check: **870 tests,
@@ -19,7 +19,7 @@ The shell wrappers delegate to the same graph. No scheduler was installed or res
   checked exact output equality. Window output shrank from **25,165,824 to1,572,864 bytes (16x)**; these are array
   bytes, not resident process memory. Median time was0.03543s versus0.03512s: no material CPU speedup established.
   Reusing fixed-book positions for1x/2x/3x cost kernels took0.00200s versus0.00157s; this sub-millisecond difference
-  does not establish a market-workload improvement. [`lab/evaluation.py`](../lab/evaluation.py) is opt-in for future
+  does not establish a market-workload improvement. [`lab/evaluation.py`](../../lab/evaluation.py) is opt-in for future
   registered lanes; the legacy engine/screen/research functions and historical results remain unchanged.
 - Signal/tick cardinality checks validate all520 hours in this checkout. Interrupted/orphan batches block before
   retry, and a process exit0 with failed declared checks blocks mandatory descendants. These are structural checks,

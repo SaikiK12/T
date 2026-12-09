@@ -1,6 +1,6 @@
 # C11 quarter-hour signed flow: a data gate, not a new claim
 
-Reviewed 2026-10-19. This is a scoped follow-up to the existing C11 in `docs/CLAIMS.md` and the candidate already listed in `docs/CONCEPTS.md`. It is not a new claim or preregistration, does not authorize a large historical download, and contains no project return test. The remaining gap is data feasibility and a clean project replication, not discovering that the paper exists.
+Reviewed 2026-10-19. This is a scoped follow-up to the existing C11 in `docs/CLAIMS.md` and the candidate already listed in `docs/topics/CONCEPTS.md`. It is not a new claim or preregistration, does not authorize a large historical download, and contains no project return test. The remaining gap is data feasibility and a clean project replication, not discovering that the paper exists.
 
 ## What is still untested
 
@@ -46,4 +46,4 @@ Do not proceed if the event feed cannot establish complete 10-second windows or 
 
 - Kim and Hansen (2026), [The Quarter-Hour Effect: Periodic Algorithmic Trading and Return Predictability in Cryptocurrency Futures](https://arxiv.org/abs/2607.09426), v2, posted 2026-07-16. The reported 16.9 bp figure is from the 12-hour interquartile effect of the decomposed public-signal component; it must not be read as a net trade return.
 - Binance, [Compressed Aggregate Trades List](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Compressed-Aggregate-Trades-List).
-- Project-specific cost/execution limits: [MEXC execution and account risk](PERP_EXECUTION_AND_RISK.md) and [R224 preregistration](../experiments/mexc_costs/PREREG.md).
+- Project-specific cost/execution limits: [MEXC execution and account risk](../mechanics/PERP_EXECUTION_AND_RISK.md) and [R224 preregistration](../../experiments/mexc_costs/PREREG.md).

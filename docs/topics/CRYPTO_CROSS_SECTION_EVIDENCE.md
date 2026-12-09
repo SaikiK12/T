@@ -25,7 +25,7 @@ Before exploring these features in a new lane:
 3. Test one primary feature family against a frozen baseline. Keep exploratory variants in the recorded trial family; do not count correlated features as separate confirmations. Evaluate a fresh forward period after the specification is frozen.
 4. Attribute any result across market, size, momentum, liquidity, volatility and funding exposures using definitions fixed before seeing the outcome. Measure tradability on the actual contract venue at planned notional; spot-factor papers do not supply perpetual fills, fees or margin behavior.
 
-The repository already has an in-sample token-unlock finding and an audit warning that its flat cost assumption is liquidity-blind ([AUDIT.md](AUDIT.md)). New supply or liquidity measures are therefore hypotheses to distinguish and stress, not independent replications of that result. Leave existing frozen lanes and live forward specifications untouched; register any future measurement under a new lane before running it.
+The repository already has an in-sample token-unlock finding and an audit warning that its flat cost assumption is liquidity-blind ([AUDIT.md](../AUDIT.md)). New supply or liquidity measures are therefore hypotheses to distinguish and stress, not independent replications of that result. Leave existing frozen lanes and live forward specifications untouched; register any future measurement under a new lane before running it.
 
 ## Synthetic check
 

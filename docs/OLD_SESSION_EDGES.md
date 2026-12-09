@@ -196,4 +196,4 @@ Standing rules visible in the old session: no subagents; no real orders or money
 
 - `scratchpad/oldsession/chunk_results.json` and `notes_000.md` to `notes_014.md`.
 - Pages read in this job: `scratchpad/oldsession/c14/page42.txt` to `page49.txt`. Raw tool results are under `/root/.claude/projects/-home-user-T/a4c99094-0eba-54d5-9f6a-3abc85cabed2/tool-results/`.
-- Lab files: `registry/rounds.csv`, `docs/EDGE_SCOREBOARD.md`, `docs/MAP.md`, `docs/CLAIMS.md`, `docs/RESEARCH_COVERAGE_LEDGER.md`, `lab/data.py`, `lab/engine.py` (`cost_matrix`), `lab/prereg.py`, `lab/registry.py`.
+- Lab files: `registry/rounds.csv`, `docs/EDGE_SCOREBOARD.md`, `docs/MAP.md`, `docs/CLAIMS.md`, `docs/topics/RESEARCH_COVERAGE_LEDGER.md`, `lab/data.py`, `lab/engine.py` (`cost_matrix`), `lab/prereg.py`, `lab/registry.py`.

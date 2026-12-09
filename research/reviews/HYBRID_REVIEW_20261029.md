@@ -1,6 +1,6 @@
 # Leading-strategy combinations: research decision, 2026-10-29
 
-**Implementation update:** [R372](../experiments/orb_index_v1/FINDINGS.md) has now implemented and run the fixed index OR30/VWAP/volume adaptation below. It is economically NULL within its declared bar-cost model; all four accounts lose, VWAP adds no decisions, and the exact family is parked. The earlier source/design text is retained as history, not an unrun recommendation. No profitable or prospective result is implied.
+**Implementation update:** [R372](../../experiments/orb_index_v1/FINDINGS.md) has now implemented and run the fixed index OR30/VWAP/volume adaptation below. It is economically NULL within its declared bar-cost model; all four accounts lose, VWAP adds no decisions, and the exact family is parked. The earlier source/design text is retained as history, not an unrun recommendation. No profitable or prospective result is implied.
 
 Six parallel reviews examined mechanisms, primary literature, existing nulls, portfolio accounting and available inputs. These are candidate designs, not frozen PREREGs or measured new returns. No new market outcomes, parameter searches or trial statistics were computed.
 
@@ -34,12 +34,12 @@ The checkout has no restored `data/` tree, but it does contain the validated `re
 
 ## Detailed reviews and source access
 
-- [Factor mechanisms and exact small variants](reviews/hybrid_20261029/hybrid_factor_review_20261029.md): full-text and abstract-only scopes, momentum/residual-flow, state gate and funding guard.
-- [Intraday momentum and flow](reviews/hybrid_20261029/hybrid_intraday_review_20261029.md): causal timing, breadth coverage, activity controls and power.
-- [Funding forecast and settlement cash](reviews/hybrid_20261029/hybrid_funding_review_20261029.md): two-arm design and per-venue accounting prerequisites.
-- [Portfolio feasibility](reviews/hybrid_20261029/hybrid_portfolio_review_20261029.md): archive schemas and capital controls.
-- [Adversarial validation](reviews/hybrid_20261029/hybrid_validation_review_20261029.md): dependence, paired comparisons and multiple selection.
-- [Overlap with existing queue and results](reviews/hybrid_20261029/hybrid_overlap_review_20261029.md): tested/closed variants and existing identifiers.
+- [Factor mechanisms and exact small variants](hybrid_20261029/hybrid_factor_review_20261029.md): full-text and abstract-only scopes, momentum/residual-flow, state gate and funding guard.
+- [Intraday momentum and flow](hybrid_20261029/hybrid_intraday_review_20261029.md): causal timing, breadth coverage, activity controls and power.
+- [Funding forecast and settlement cash](hybrid_20261029/hybrid_funding_review_20261029.md): two-arm design and per-venue accounting prerequisites.
+- [Portfolio feasibility](hybrid_20261029/hybrid_portfolio_review_20261029.md): archive schemas and capital controls.
+- [Adversarial validation](hybrid_20261029/hybrid_validation_review_20261029.md): dependence, paired comparisons and multiple selection.
+- [Overlap with existing queue and results](hybrid_20261029/hybrid_overlap_review_20261029.md): tested/closed variants and existing identifiers.
 
 Primary mechanisms include [order flow incremental to lagged returns](https://doi.org/10.1016/j.finmar.2026.101047), [quarter-hour crypto flow](https://arxiv.org/abs/2607.09426), and [cost-aware combination of predictors with different persistence](https://www.nber.org/papers/w15205). Market/sample differences and accessible versions are recorded in the detailed reviews; none supplies a proven MEXC hybrid.
 
@@ -77,14 +77,14 @@ The best empirical evidence is for **how** to validate a combination (rolling, m
 
 ## Deep batch decision after primary-source reconciliation
 
-Nine source refinements are now in the [canonical intake manifest](intake/deep_leads_batch_20261029.json),
+Nine source refinements are now in the [canonical intake manifest](../intake/deep_leads_batch_20261029.json),
 source cards SRC26-032–040 and the existing queue. Full bodies and indexed excerpts are distinguished there.
 No new strategy rows, market statistics, reserved reads or prospective days were added.
 
 | Work order | Existing lead | Decision and next concrete deliverable | What would disconfirm or block it |
 |---|---|---|---|
 | 1: finish the input question | M090, displayed funding versus last settled | Complete the exact-event, on-time input adapter and paired-loss specification in the [implementation handoff](PROSPECTIVE_LEADS_DRAFT_20261029.md). Keep a fitted DAR challenger outside this first comparison. | No reliable publication/clock evidence, no exact settlement match, or no incremental forecast value. A forecast pass still earns no cash-return claim. |
-| 2: fresh return evidence | M042/R304, using the R305 follow-ups already chosen | Prioritize the long-leg/equal-weight hedge and protected-short variants named in [R305](../experiments/mlaudit_v1/FINDINGS.md). Finish the missing-metrics and MEXC execution audit before registering or scoring them. | Missingness drives the ranking, executable constituents fail coverage, or funding/fees/margin erase the result. Keep the original model and all variants separately identified. |
+| 2: fresh return evidence | M042/R304, using the R305 follow-ups already chosen | Prioritize the long-leg/equal-weight hedge and protected-short variants named in [R305](../../experiments/mlaudit_v1/FINDINGS.md). Finish the missing-metrics and MEXC execution audit before registering or scoring them. | Missingness drives the ranking, executable constituents fail coverage, or funding/fees/margin erase the result. Keep the original model and all variants separately identified. |
 | 3: complete the newly identified event source | M440, expiry OI and reversal | Reconcile the final Weiss et al. paper's state and cost definitions against the recorded chain schema. Draft one primary post-expiry question with time-of-day controls. | Full mechanics remain unavailable, the pre-event state cannot be authenticated, or the apparent effect reduces to a clock effect/already-tested expiry rule. |
 | Later, one explicit proxy family | Weekly momentum × residual local flow | Retain the existing three-book parent/flow/joint comparison from the factor review. It is an adaptation requiring fresh data and a short-risk model. | Too few eligible corner names, no paired improvement over momentum, or losses under actual execution and squeeze costs. No percentile or benchmark switch. |
 | Execution only | M082 quarter-hour timing | Consider a bounded timing comparison on fixed parent tickets. Park standalone taker trading; a long-horizon regression is not an OOS trading system. | No improvement in total execution shortfall after delays, skipped trades and opportunity cost; no authenticated parent tickets or books. |
@@ -92,21 +92,21 @@ No new strategy rows, market statistics, reserved reads or prospective days were
 
 ### What changed in the evidence
 
-The final [funding-forecast record](intake/cards/SRC26-032.md) is now identified, but its full economic-cost
+The final [funding-forecast record](../intake/cards/SRC26-032.md) is now identified, but its full economic-cost
 implementation remains unread. That improves attribution without qualifying a MEXC model.
-The [expiry paper](intake/cards/SRC26-033.md) resolves the first unnamed M440 reference.
-The [Hoang–Phan activity paper](intake/cards/SRC26-040.md) resolves the second and supplies a clock/activity
+The [expiry paper](../intake/cards/SRC26-033.md) resolves the first unnamed M440 reference.
+The [Hoang–Phan activity paper](../intake/cards/SRC26-040.md) resolves the second and supplies a clock/activity
 control, not a directional-profit result. The quoted expiry counts and a net trading rule remain unverified.
 
-The [quarter-hour review](intake/cards/SRC26-037.md) separates the short OOS forecast from the full-sample
-medium-horizon association. The [world-flow version check](intake/cards/SRC26-038.md) also prevents mixing the
+The [quarter-hour review](../intake/cards/SRC26-037.md) separates the short OOS forecast from the full-sample
+medium-horizon association. The [world-flow version check](../intake/cards/SRC26-038.md) also prevents mixing the
 conference and final samples or calling local taker flow a replication.
-The [selection-paper card](intake/cards/SRC26-036.md) supports a prior-only comparison protocol, without
+The [selection-paper card](../intake/cards/SRC26-036.md) supports a prior-only comparison protocol, without
 establishing a new absolute-return edge here.
 
-The [cross-venue accrual review](intake/cards/SRC26-034.md) and
-[guarantee/timing review](intake/cards/SRC26-035.md) make settlement cash a prerequisite to carry claims.
-The [protocol-version card](intake/cards/SRC26-039.md) records the Drift-to-Velocity documentation redirect;
+The [cross-venue accrual review](../intake/cards/SRC26-034.md) and
+[guarantee/timing review](../intake/cards/SRC26-035.md) make settlement cash a prerequisite to carry claims.
+The [protocol-version card](../intake/cards/SRC26-039.md) records the Drift-to-Velocity documentation redirect;
 current help text cannot authenticate the older paper's deployed rules.
 
 ### Own experiment contracts to finish before freeze
@@ -136,19 +136,19 @@ strategies or permission to activate an unfrozen lane.
 ## Reels and TradingView community follow-up
 
 The owner supplied two reels, then requested community strategies and systematic combinations. The
-[source manifest](intake/reels_tradingview_batch_20261029.json) retains six source refinements, exact versions,
+[source manifest](../intake/reels_tradingview_batch_20261029.json) retains six source refinements, exact versions,
 access failures and receipt hashes. Public Pine access was confirmed as `open_no_auth` for all three retrieved
 scripts. No closed/invite-only source was requested, login bypass attempted, paid access purchased or
 third-party code republished. Full source reading is separate from compilation and market validation.
 
 | Lead | Research judgment | Evidence still needed |
 |---|---|---|
-| [ATrain IV Walls](intake/cards/SRC26-041.md) | A potentially useful level hypothesis; weakest reproducibility of this group. The cover's win-rate label is insufficient to rank profitability. | Exact generator and publication timestamps, full rules, all losing trades, conversion/cost model. Video/audio remain unavailable. Related vendor descriptions do not authenticate the reel. |
-| [Benny / TradeX ORB](intake/cards/SRC26-042.md) | More concrete than the wall claim, but the current publication is not a frozen reproduction of the reel. | Exact revision, settings, trade export and fill/cost assumptions. Keep simulated reports separate from live-account evidence. |
-| [QQQ paper parent](intake/cards/SRC26-043.md) | A precisely described but different entry; useful as a replication reference. | Validated ETF/minute inputs and realistic execution. Its first-candle-direction entry is not a close-confirmed range break. |
-| [Community ORB/VWAP/ATR strategy](intake/cards/SRC26-044.md) | Inspectable components with material implementation choices. | Correct and name any adaptation; chart defaults do not prove fills or returns. |
-| [Community ORB/VWAP/volume signal](intake/cards/SRC26-045.md) | Best specified component candidate in this small intake, as a research judgment. | It lacks an account/exit model; close-time signal and VWAP anchoring need a causal contract. |
-| [Manual-IV rails](intake/cards/SRC26-046.md) | Transparent volatility-band proxy, not ATrain's model or verified gamma. | Historical IV known then, causal anchor, physical calibration, comparator and economics. |
+| [ATrain IV Walls](../intake/cards/SRC26-041.md) | A potentially useful level hypothesis; weakest reproducibility of this group. The cover's win-rate label is insufficient to rank profitability. | Exact generator and publication timestamps, full rules, all losing trades, conversion/cost model. Video/audio remain unavailable. Related vendor descriptions do not authenticate the reel. |
+| [Benny / TradeX ORB](../intake/cards/SRC26-042.md) | More concrete than the wall claim, but the current publication is not a frozen reproduction of the reel. | Exact revision, settings, trade export and fill/cost assumptions. Keep simulated reports separate from live-account evidence. |
+| [QQQ paper parent](../intake/cards/SRC26-043.md) | A precisely described but different entry; useful as a replication reference. | Validated ETF/minute inputs and realistic execution. Its first-candle-direction entry is not a close-confirmed range break. |
+| [Community ORB/VWAP/ATR strategy](../intake/cards/SRC26-044.md) | Inspectable components with material implementation choices. | Correct and name any adaptation; chart defaults do not prove fills or returns. |
+| [Community ORB/VWAP/volume signal](../intake/cards/SRC26-045.md) | Best specified component candidate in this small intake, as a research judgment. | It lacks an account/exit model; close-time signal and VWAP anchoring need a causal contract. |
+| [Manual-IV rails](../intake/cards/SRC26-046.md) | Transparent volatility-band proxy, not ATrain's model or verified gamma. | Historical IV known then, causal anchor, physical calibration, comparator and economics. |
 
 ### A finite combination family, not an open-ended profitable-curve search
 

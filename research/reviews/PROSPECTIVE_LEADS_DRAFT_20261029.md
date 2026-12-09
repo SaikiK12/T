@@ -3,10 +3,10 @@
 This is an implementation handoff, not a forecast PREREG or authority to score
 an outcome. The original rule modules below remain pure prototypes with
 caller-supplied hashes/clock bounds. Subsequent
-[R374 content engineering](../experiments/m090_content_v2/PREREG.md) implements
+[R374 content engineering](../../experiments/m090_content_v2/PREREG.md) implements
 a bounded public adapter and signed local archive, without UTC/forecast
 qualification. R373's uncommitted implementation was lost at restart; its
-[original frozen text and interruption](../experiments/m090_publication_v1/FINDINGS.md)
+[original frozen text and interruption](../../experiments/m090_publication_v1/FINDINGS.md)
 are preserved exactly. The original prototype work read no market outcomes.
 
 ## M090: displayed funding versus last settled rate
@@ -46,7 +46,7 @@ power/selection disclosure; exact runner/input hashes, registry id and frozen
 forecast PREREG. Until those exist, do not score the primitive on market records
 or count an engineering packet as an eligible prospective forecast.
 
-The [deep source batch](intake/deep_leads_batch_20261029.json) identifies Inan's final
+The [deep source batch](../intake/deep_leads_batch_20261029.json) identifies Inan's final
 funding-predictability paper (SRC26-032), but does not supply its full costed
 implementation or validate MEXC transfer. Keep this first lane to the displayed
 and previous-settled forecasts. Proposed primary paired loss is

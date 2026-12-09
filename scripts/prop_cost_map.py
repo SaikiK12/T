@@ -1,6 +1,6 @@
 """How much trading can a book afford inside a prop firm? Synthetic map for queue M211, next to prop_edge_map.py.
 
-A firm charges a commission per side and often a daily swap (docs/PROP_FIRMS.md: Breakout 4 bp per side and 3.3 bp a
+A firm charges a commission per side and often a daily swap (docs/mechanics/PROP_FIRMS.md: Breakout 4 bp per side and 3.3 bp a
 day). For a gross synthetic daily stream (normal, daily volatility 1% at scale 1) at a few annual Sharpe ratios, each
 firm preset is evaluated with lab.propfirm.optimize after charging a cost per side and a swap for a range of daily
 turnovers (sides traded per day per unit of book: 0.1 is a slow carry book, 2 a book that opens and closes every

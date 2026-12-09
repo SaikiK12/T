@@ -23,7 +23,7 @@
 | 8 | Liquidation cascades on Gate (R206) | net −36 bp/day, t −1.96 (gross +4, cost 40); long cascades continue, short squeezes revert +10 to +26 bp gross, below cost | `registry/rounds.csv` row R206 (notes) |
 | 9 | Liquidation proxy: OI drop with a wick (R252) | ALL/24 +2.0 bp/day, t 1.93; NULL; the long bounce is mostly market-wide | `registry/rounds.csv` row R252 (notes) |
 | 10 | Base rates of the families these tests belong to | charts (R243, R246, R249): 0 of 15 decided; flow (R206, R252): 2 of 12 (17%) | `registry/lane_families.csv`; `scripts/base_rates.py`, run this hour |
-| 11 | The lab's maps | `docs/EDGE_MAP.md` (generated from the registry), `docs/MAP.md` (793 lines), the control room (Performance, Leaderboard, Funding board, Coverage; `docs/BENCHMARK.md:120`) | files |
+| 11 | The lab's maps | `docs/topics/EDGE_MAP.md` (generated from the registry), `docs/MAP.md` (793 lines), the control room (Performance, Leaderboard, Funding board, Coverage; `docs/topics/BENCHMARK.md:120`) | files |
 | 12 | Funding board recorder | last snapshot folder 2026-11-06; it ran in a container, never as a GitHub workflow | `ls data/recorders/funding_board`; `.github/workflows/` |
 | 13 | @vince.quant | 87 videos, 84 paper entries; about 12 rated High, none for the carry family (A) | `room_20261126/vince_quant_papers.md` §2 |
 | 14 | Video numbers checked against the paper | 6 checked: 1 matches exactly (Brunnermeier-Pedersen's 116 → 100 → 110); 2 partly match (van der Beck's $500M and 0.78/0.33 match, "1,868 ETFs" and "2 to 3%" not found; Baltussen's 1.73 is the top of a 0.87-1.73 range); 1 not found (Khandani-Lo's daily losses and 9:1); 2 not confirmable from the abstract read | same file §4 |

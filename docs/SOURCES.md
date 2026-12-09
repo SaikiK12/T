@@ -185,7 +185,7 @@ Rules from each firm's own site where it loaded; **third-party** marks figures I
   after two years of frozen operations.
 
 The lab's earlier lanes R143 (`funded`) and R144 (`challengeoption`) found a random start loses about USD 80 per
-challenge; `docs/CONCEPTS.md` plans `lab/propfirm.py`. CLAIMS C15/C16 give exact rule sets for it.
+challenge; `docs/topics/CONCEPTS.md` plans `lab/propfirm.py`. CLAIMS C15/C16 give exact rule sets for it.
 
 ## 4. Science
 
@@ -206,7 +206,7 @@ challenge; `docs/CONCEPTS.md` plans `lab/propfirm.py`. CLAIMS C15/C16 give exact
 - **Binance USDⓈ-M Compressed/Aggregate Trades List**, [official REST documentation](https://developers.binance.com/docs/derivatives/usds-margined-futures/market-data/rest-api/Compressed-Aggregate-Trades-List).
   The current API aggregates same-price/same-side fills within 100 ms, caps responses at 1,000 rows, and only serves
   trade history from the previous 48 hours. Its `q` and `nq` fields differ on retail-price-improvement volume. See the
-  [quarter-hour flow data gate](QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md#current-binance-capture-and-repair-limits); this
+  [quarter-hour flow data gate](topics/QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md#current-binance-capture-and-repair-limits); this
   documents capture constraints, not new predictive evidence.
 - **Kitron and Wengrowicz, "Short-horizon mean reversion in cryptocurrency markets" (2026)**,
   [arXiv:2608.21888](https://arxiv.org/abs/2608.21888). 183 Binance pairs vs 187 US stocks, strictly out of sample with a
@@ -239,7 +239,7 @@ challenge; `docs/CONCEPTS.md` plans `lab/propfirm.py`. CLAIMS C15/C16 give exact
   in FX, co-move across coins and shrink as markets mature; a simple arbitrage has high Sharpe.
 - **Ackerer, Hugonnier, Jermann, "Perpetual Futures Pricing" (2023-24, *Mathematical Finance*)**,
   [arXiv:2310.11771](https://arxiv.org/abs/2310.11771). Perp price = expected spot at a random time set by the funding
-  anchor. Note: `docs/CONCEPTS.md` cites "Ackerer et al." with the link 2212.06888, which is He et al.; not edited here.
+  anchor. Note: `docs/topics/CONCEPTS.md` cites "Ackerer et al." with the link 2212.06888, which is He et al.; not edited here.
 
 ### 4.4 Intraday and weekly seasonality
 - **Baur, Cahill, Godfrey, Liu, "Bitcoin time-of-day, day-of-week and month-of-year effects" (FRL 2019)**,

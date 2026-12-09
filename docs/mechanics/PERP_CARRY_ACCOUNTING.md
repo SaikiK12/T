@@ -19,7 +19,7 @@ Use the rate known at entry only for an entry-time forecast. For realized PnL, a
 
 MEXC documents that positive funding is paid by longs to shorts and exposes `collectCycle` per contract; the public endpoint supplies the current rate, next funding time and current fair price, while the history endpoint records settled rates and `settleTime`. Do not assume every instrument settles every eight hours. The official guide says settlement may be delayed by up to 15 seconds, and a position opened shortly after the scheduled time can still be included. See the official [funding guide](https://www.mexc.com/support/article/mexc-futures-funding-rate-305432020820705280), [current rate endpoint](https://www.mexc.io/api-docs/futures/market-endpoints/get-funding-rate), [funding history](https://www.mexc.io/api-docs/futures/market-endpoints/get-funding-rate-history), and [contract metadata](https://www.mexc.io/api-docs/futures/market-endpoints/get-contract-info).
 
-There is a second accounting distinction in the current repo: the R190 implementation uses `−Δ(perp/index − 1)` as a basis component, a small-move proxy rather than a leg-by-leg account ledger ([`lab/carry.py`](../lab/carry.py)). In a synthetic example with spot 100→110 and premium 1%→5%, the proxy is −4% of initial spot notional, while buying one spot unit at 100 and shorting one perp at 101, then closing at 110 and 115.5, yields exact paired price PnL of −4.5% of initial notional. This does not show that R190’s finding changes; it identifies the approximation and motivates exact contract-level quantities for a future account-PnL test. Leave the frozen lane untouched.
+There is a second accounting distinction in the current repo: the R190 implementation uses `−Δ(perp/index − 1)` as a basis component, a small-move proxy rather than a leg-by-leg account ledger ([`lab/carry.py`](../../lab/carry.py)). In a synthetic example with spot 100→110 and premium 1%→5%, the proxy is −4% of initial spot notional, while buying one spot unit at 100 and shorting one perp at 101, then closing at 110 and 115.5, yields exact paired price PnL of −4.5% of initial notional. This does not show that R190’s finding changes; it identifies the approximation and motivates exact contract-level quantities for a future account-PnL test. Leave the frozen lane untouched.
 
 ## Settlement-price scaling and missing settlement records
 
@@ -48,12 +48,12 @@ and verdict rule intact; any corrected accounting is a new, pre-registered lane.
 
 ## M090: prospective MEXC rate-forecast validation
 
-The existing queue item [M090](../registry/methods.csv) is already the relevant project lane: “MEXC next-funding-rate
+The existing queue item [M090](../../registry/methods.csv) is already the relevant project lane: “MEXC next-funding-rate
 revision vs no-change forecast of the settled rate.” Do not add a duplicate method. The paper above forecasts next
 period rates from settled BTC histories; M090 instead needs a point-in-time archive of MEXC's displayed rate and a
 settled-rate label for the same contract and settlement event. That is a related hypothesis, not a direct replication.
 
-The repo's [`record_mexc_ticker.py`](../scripts/record_mexc_ticker.py) writes a MEXC snapshot when invoked, at most
+The repo's [`record_mexc_ticker.py`](../../scripts/record_mexc_ticker.py) writes a MEXC snapshot when invoked, at most
 once per UTC hour. It stores the displayed `fundingRate`, minimum and maximum rates, `collectCycle`,
 `nextSettleTime`, exchange timestamps, `recv_ms`, and ticker fair/index prices and top bid/ask. The script does not
 schedule itself, and an hourly snapshot cannot establish the fair price at every settlement event. The official MEXC

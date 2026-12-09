@@ -4,7 +4,7 @@
 
 Run the commands below from the repository root. Reading the repository or its
 status does not require starting a collector. For machine restoration, data
-classes and scheduled-check history, see [HANDOVER](../HANDOVER.md).
+classes and scheduled-check history, see [HANDOVER](../handover/HANDOVER.md).
 
 ## Setup, inspection and explicit execution
 
@@ -226,7 +226,7 @@ matches contract lots but establishes no account fee, future exit cost, actual
 fill or pair PnL. See the native R402 protocol and findings in the experiment
 catalog; a consumed attempt is not a recurring operational task.
 
-The [M090/M322 implementation handoff](../../research/PROSPECTIVE_LEADS_DRAFT_20261029.md) describes
+The [M090/M322 implementation handoff](../../research/reviews/PROSPECTIVE_LEADS_DRAFT_20261029.md) describes
 the prototypes and remaining admission requirements. The
 [R374 signed-content capture](../../experiments/m090_content_v2/FINDINGS.md) adds a tested public adapter and replayable signed archive; UTC and forecast scoring remain disabled.
 The [R372 ORB implementation and pilot](../../experiments/orb_index_v1/FINDINGS.md) contains the runnable four-account engine, frozen input contract, independently checked result and exact execution limits.

@@ -10,7 +10,7 @@ plus real cross-venue Hyperliquid x Kraken Futures EEA x Binance data.
 Strict scientific protocol (AGENTS.md compliant):
   - Discovery split: 2024-01-01 .. 2025-06-30 (547 UTC days)
   - Strictly unseen OOS split: 2025-07-01 .. 2026-12-06 (~524 UTC days)
-  - Exact leg-by-leg base-quantity accounting (docs/PERP_CARRY_ACCOUNTING.md):
+  - Exact leg-by-leg base-quantity accounting (docs/mechanics/PERP_CARRY_ACCOUNTING.md):
     settled funding = -q_perp * P_settle * r_settle; separate basis/price,
     funding, borrow, and 1x/2x/3x fee decomposition.
   - Zero lookahead: signal computed strictly from bar <= t closes; execution

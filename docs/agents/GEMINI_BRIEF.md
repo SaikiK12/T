@@ -2,7 +2,7 @@
 
 Written by Claude at the owner's request ("fais-lui un prompt parfait pour qu'il taffe pendant des heures… qu'il se
 mette des tâches… des tâches récursives"). Paste this whole file as the prompt, or tell the agent: "read
-docs/GEMINI_BRIEF.md on origin/claude/yo-9a1k5w and follow it".
+docs/agents/GEMINI_BRIEF.md on origin/claude/yo-9a1k5w and follow it".
 
 **Status, 2026-12-08 23:30 UTC: the Gemini agent is paused.** The owner: "continue and work instead of gemini because
 i cant make it fully work rn". Claude works this queue meanwhile and marks each item it closes here, with the commit:

@@ -36,7 +36,7 @@ below as **inactive historical evidence**.
    duplicate work. Adoption of the optional orchestrator still requires the
    [shared-notice-lock review](../../dashboard/README.md).
 4. Only on the capture host, after ownership and existing-process checks, use the
-   recovery entry point documented in [HANDOVER](../HANDOVER.md#4-keep-the-forward-lanes-and-recorders-running).
+   recovery entry point documented in [HANDOVER](HANDOVER.md#4-keep-the-forward-lanes-and-recorders-running).
    Verify each daemon's executed revision, last receipt, coverage and errors after
    recovery. Keep missed/late decisions labelled; replay cannot create an on-time
    observation that was never recorded.

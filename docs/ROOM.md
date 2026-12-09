@@ -3,7 +3,7 @@
 ## Gemini agent, from 2026-12-08 (the owner relays these rules; the reasons are in the repo audit)
 
 **Paused from 2026-12-08 23:30 UTC** (owner: "continue and work instead of gemini because i cant make it fully work
-rn"). Claude works its queue (`docs/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
+rn"). Claude works its queue (`docs/agents/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
 Claude's to fix, each change named in the brief's status.
 
 **How the agent's work comes in without a conflict (2026-12-09).** AI Studio's sandbox has no git, and its GitHub
@@ -31,7 +31,7 @@ them, make the work of both agents add up.
    workflow refuse a removed line.
 4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
    `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
-   experiment folder with a frozen PREREG, and `docs/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
+   experiment folder with a frozen PREREG, and `docs/agents/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
    `lib/*.ts`, `dashboard/`, `paper_ledger/`, `docs/gemini/`, `README.md`, `docs/methods/README.md`, draft
    (unfrozen) `experiments/<lane>/` folders and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
    other agent's file goes through a pull request or a message in issue #7.

@@ -45,8 +45,8 @@ Everything else is reference, not reading.
 
 No frozen file changes. Check inbound links with grep before any move, because `README.md:281` says docs stay at their paths because frozen PREREGs link to them. "Archive" therefore means a banner plus removal from the index, not a move.
 
-- **Merge** the operator docs (`docs/OPERATIONS.md`, `docs/guides/OPERATIONS.md`, `docs/HANDOVER.md`, `docs/handover/SCHEDULED_CHECKS.md`, `docs/loop/STATE.md`) into one page. Leave the old ones as short stubs.
-- **Merge or banner** the seven proposal and coverage documents that AGENTS.md says must not be competing task lists: NEXT_SEARCH_SPACE, RESEARCH_FRONTIER, RESEARCH_HANDOFF, RESEARCH_COVERAGE_LEDGER, LEADS, IMPROVEMENTS_20261105, and `research/HYBRID_REVIEW_20261029.md`. Their open items should live in `registry/methods.csv`.
+- **Merge** the operator docs (`docs/OPERATIONS.md`, `docs/guides/OPERATIONS.md`, `docs/handover/HANDOVER.md`, `docs/handover/SCHEDULED_CHECKS.md`, `docs/loop/STATE.md`) into one page. Leave the old ones as short stubs.
+- **Merge or banner** the seven proposal and coverage documents that AGENTS.md says must not be competing task lists: NEXT_SEARCH_SPACE, RESEARCH_FRONTIER, RESEARCH_HANDOFF, RESEARCH_COVERAGE_LEDGER, LEADS, IMPROVEMENTS_20261105, and `research/reviews/HYBRID_REVIEW_20261029.md`. Their open items should live in `registry/methods.csv`.
 - **Archive** `docs/METHODS_QUEUE.md` (a historical snapshot) and `docs/EDGE_SCOREBOARD.md` (current only through R363) with banners.
 - **Move** the R441 to R481 narrative out of `README.md:118-278` into a dated digest under `docs/reviews/`. Keep one line in the README.
 - **Trim** DIRECTION.md to its top section and keep the 900 lines below as an archive with a banner.

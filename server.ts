@@ -13,8 +13,8 @@ import {
   getProprietaryEdgeReport,
   getRepoCompletenessAudit,
   getUntested26Report,
-} from "./lib/dashboardData.js";
-import { getPaperArenaClientScript, getPaperArenaStyles } from "./lib/paperArenaUi.js";
+} from "./dashboard/lib/dashboardData.js";
+import { getPaperArenaClientScript, getPaperArenaStyles } from "./dashboard/lib/paperArenaUi.js";
 
 const REPO_ROOT = process.cwd();
 const PORT = Number(process.env.PORT) || 3000;

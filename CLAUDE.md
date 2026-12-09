@@ -213,6 +213,8 @@ not to add process.
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
    - Run `python scripts/lab_board.py` and act on any STOP line first; its queue is the lab, not only my subject (L068).
+   - Look at the tree at the top of README.md (`scripts/repo_tree.py`; owner 2026-12-09: "you can't remember all of
+     the files"). A moved file keeps its links only through `scripts/check_doc_links.py`, run after every move.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
      frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).

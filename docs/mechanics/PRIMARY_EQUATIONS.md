@@ -1,8 +1,8 @@
 # Primary equations and execution prerequisites — 2026-10-24
 
 Bounded reading by five specialist researchers and an independent verifier. This
-note compacts the received sections into the existing [source intake](../research/intake/source_methods_20261020.json)
-and [canonical queue](../registry/methods.csv). It is source evidence, not another
+note compacts the received sections into the existing [source intake](../../research/intake/source_methods_20261020.json)
+and [canonical queue](../../registry/methods.csv). It is source evidence, not another
 queue, a claim to have read whole books, a strategy result or permission to trade.
 Twelve mathematical sources plus official Lighter documentation/code were
 examined at the scopes below; empirical studies, proofs and inaccessible pages
@@ -141,13 +141,13 @@ in the structured intake; no market outcome, large dataset or model was acquired
 
 ## Concrete engineering consequence
 
-[The new book assembler](../lab/lighter_depth_state.py) maintains absolute depth,
+[The new book assembler](../../lab/lighter_depth_state.py) maintains absolute depth,
 nonce linkage and increasing nonadjacent offsets atomically. The pinned official
 [SDK example](https://github.com/elliottech/lighter-python/blob/a7a9ba88514d38a863a33642acd41f8adf442e5c/lighter/ws_client.py)
 updates levels but leaves nonce/offset/timestamp state stale. Reset epochs, malformed
 frames, gaps, shutdown and disconnect handling therefore need explicit guards.
 
-Its [tests](../tests/test_lighter_depth_state.py) cover an independent level-map
+Its [tests](../../tests/test_lighter_depth_state.py) cover an independent level-map
 oracle, deletions/replacements, stale epoch frames, sticky faults and the existing
 1x/2x/3x cost interface. Pong, repeated or ineffective batches cannot renew the
 selected event-age clock. This is deterministic consistency validation with

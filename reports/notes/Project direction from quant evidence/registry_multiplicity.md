@@ -1,6 +1,6 @@
 # Registry multiplicity: how much the search has done and what survived
 
-> **Historical review — 2026-10-20.** This document describes an earlier checkout. Its counts, data coverage, calculations and recommendations have not been refreshed or revalidated. The [original revision](https://github.com/SaikiK12/T/blob/fac49bea9788451e6b605dfee22e91faa94eb777/research_notes/Project%20direction%20from%20quant%20evidence/registry_multiplicity.md) retains the received text. Use the [current panel](../../docs/PANEL.md), [live queue](../../registry/methods.csv) and linked lane evidence for present decisions. Local links below have been made portable; unavailable source paths are labelled.
+> **Historical review — 2026-10-20.** This document describes an earlier checkout. Its counts, data coverage, calculations and recommendations have not been refreshed or revalidated. The [original revision](https://github.com/SaikiK12/T/blob/fac49bea9788451e6b605dfee22e91faa94eb777/research_notes/Project%20direction%20from%20quant%20evidence/registry_multiplicity.md) retains the received text. Use the [current panel](../../../docs/PANEL.md), [live queue](../../../registry/methods.csv) and linked lane evidence for present decisions. Local links below have been made portable; unavailable source paths are labelled.
 
 Repo: /home/user/T (branch ccr-23562535-bd0mr3), audited 2026-10-20, read-only. No market data read; no statistic recomputed. Paths are repo-relative.
 
@@ -12,14 +12,14 @@ Probably noise: the one full-pipeline null in the registry (R182) returned NOISE
 
 ### Counts and status
 - registry/rounds.csv: 77 rows, R143 to R256, 77 unique IDs. Verdicts: NULL 54, PENDING 11, CONFIRMED 7, PARTIAL 3, DATA_PASS 2. Status: DONE 66, RUNNING 7, REGISTERED 2, ARMED 1, PLANNED 1.
-- lab/registry.py `program_trials()` over rounds.csv = 9,472,034 (recomputed). docs/EDGE_SCOREBOARD.md line 3 states 9,472,031; docs/RESEARCH_COVERAGE_LEDGER.md (search accounting section) states 9,471,756 after R226. Both are older snapshots. The 3-trial gap to the scoreboard is unexplained.
+- lab/registry.py `program_trials()` over rounds.csv = 9,472,034 (recomputed). docs/EDGE_SCOREBOARD.md line 3 states 9,472,031; docs/topics/RESEARCH_COVERAGE_LEDGER.md (search accounting section) states 9,471,756 after R226. Both are older snapshots. The 3-trial gap to the scoreboard is unexplained.
 - registry/methods.csv: 233 methods. TESTED 83, BLOCKED 74, UNTESTED 33, PARTIAL 31, N/A 12. Twenty-two R-numbers cited there have no rounds row: R142, R152-R162, R165-R170, R174, R176-R179, R227.
 
 ### Trial concentration
 - Three atlas rounds hold 9,302,782 trials (98.2%): R185 338,240 (line 14), R192 8,320,806 (line 23), R195 643,736 (line 24).
 - R182 hypermine adds 139,377 (1.5%, line 6). Maker R193 and R194 add 24,800 (lines 12-13). Merges R186 and R187 add 4,572 (lines 18-19).
 - The other roughly 70 rounds total 503 trials. Excluding atlas and hypermine gives N = 29,875.
-- docs/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md ("The registry total is not an effective trial count") says the total is not an effective N.
+- docs/audits/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md ("The registry total is not an effective trial count") says the total is not an effective N.
 
 ### Stage tallies
 - The shared gates and null in lab/config.py (discovery n>=120, t>=3.5; validation t>=2; holdout t>=2; N_NULL=60; FW p<0.05) and lab/nulls.py are not called by any run script. Only tests/test_lab.py imports them.
@@ -71,7 +71,7 @@ None reaches 3.02 at 20 reads. A t of 2.74 clears a 5% two-sided bar only if the
 - Repetition: top_vs_crowd underlies R197, R198, R211, R212 (headcount book "mostly top_vs_crowd" per the scoreboard), R213, R215, R216, R234 and R240. The flow-book holdout window was read by at least seven rounds: R198, R202, R208, R213, R216, R217 and R228.
 
 ## Open questions
-1. Should the atlas count (9.3M, 98%) enter any correction? Atlas winners fed R192, R195 and later books. A per-candidate ledger with every filter stage would settle it; none is in the repo (docs/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md, minimum ledger).
+1. Should the atlas count (9.3M, 98%) enter any correction? Atlas winners fed R192, R195 and later books. A per-candidate ledger with every filter stage would settle it; none is in the repo (docs/audits/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md, minimum ledger).
 2. Can R182's null be reproduced? experiments/hypermine is absent, and it is the only frozen full-pipeline null result.
 3. Which gate set governs? lab/config.py (t>=3.5, 60 replicas) is unused. Lane PREREGs use t>=2 and t>=1.5. The choice changes every stage count above.
 4. Is R205's Binance top-vs-crowd (t 2.08) a holdout result? If yes, passes = 2.

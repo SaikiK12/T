@@ -68,7 +68,7 @@ fixed without breaking a freeze).
 - docs/DIRECTION.md: 900 lines, last changed 2026-11-02, "Now" section dated 2026-10-28.
 - README.md "Current status": says the 2026-11-07 transfer to Codex made Codex the single scheduled writer.
 - docs/PANEL.md: generated, last rebuilt 2026-11-14 05:02 UTC (by a tick that has since stopped rebuilding it?).
-- docs/HANDOVER.md (2026-11-12), docs/OPERATIONS.md (2026-11-12), docs/guides/OPERATIONS.md, docs/handover/
+- docs/handover/HANDOVER.md (2026-11-12), docs/OPERATIONS.md (2026-11-12), docs/guides/OPERATIONS.md, docs/handover/
   SCHEDULED_CHECKS.md, docs/loop/STATE.md, docs/EDGE_SCOREBOARD.md (current through R363; OpenHands added a stale
   banner on its unmerged branch), docs/GATES.md (2026-11-10).
 - AGENTS.md itself says: one authority per fact (methods.csv = queue, rounds.csv = rounds, PREREG/FINDINGS = scope).
