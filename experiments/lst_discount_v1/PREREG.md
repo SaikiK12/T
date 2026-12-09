@@ -50,8 +50,9 @@ idle capital's own return? With that much, cash (1.13 bp a day) plus the overlay
   (`docs/provenance/lst_1h.json`). Refetched on 2026-12-09; all 103 files match that record's sha256.
 - `data/lst_1m/raw/`: Binance spot 1m klines for the same pairs: monthly zips to 2026-10, daily zips
   2026-11-01..17 (`docs/provenance/lst_1m.json`, combined sha256 730f7790…).
-- **Window: every candle before 2026-11-18 00:00 UTC.** The runner never opens a file dated 2026-11-18 or later. The
-  1h folder holds the pilot's 2026-11-18 daily file; it is skipped.
+- **Window: every candle before 2026-11-18 00:00 UTC.** The runner never reads the bytes of a file dated 2026-11-18 or
+  later. The 1h folder holds the pilot's two 2026-11-18 daily files. The loader skips them, and the data check matches
+  them by name only (`sealed`, tested). Rows at or after 2026-11-18 00:00 are also dropped by time.
 - **The fields, checked against raw trades before this freeze** (L088). On WBETHETH 2024-08-05 and BNSOLSOL
   2025-04-07, the 1m open, high, low and close equal the first, highest, lowest and last aggTrade of the minute on
   every minute with a trade: 1,123 and 662 minutes, 0 mismatches. Minutes with no trade (317 and 778) are flat at the
@@ -76,6 +77,9 @@ All inputs are point-in-time. This is a single-venue lane, the venue's own pair,
   `five_family_extension_lab.py:1341-1342`). WBETH/ETH -30/0 and BNSOL/SOL -30/0 (**fee-fitted**: X − E = 30 bp, twice
   the 15 bp round trip). The fitted level comes from the fee arithmetic, not from data. The pilot had seen episode
   counts at -30/-5 on closes, so it is not blind.
+- **Fair window: full 168 hours only.** The Gemini code and the pilot used partial windows from hour 24
+  (`five_family_extension_lab.py:137-139`). Here, no quote is placed before hour 168. This is a deviation: it drops
+  the first week of each pair's history.
 - **Quotes.** Each quote is re-priced at every hour open. A quote fills only at its own price. A new quote placed
   after a fill goes live in the next minute. There is one position at a time and no stop and no maximum hold, as in
   the Gemini rule. A position still open at the window's end is closed at the last trade and charged the exit fee.
@@ -103,7 +107,8 @@ construction**. Kept as the register's question: F133 names these levels. Gemini
 ## Gates (written as numbers)
 - A row **passes** at 1x if all four hold:
   - net per day ≥ **0.39 bp** of the stake;
-  - one-sided t of the per-trip net (sum / (sd·√n)) ≥ **2.50** (Bonferroni over 4 rows at α 0.05);
+  - one-sided t of the per-trip net (sum / (sd·√n)) ≥ **2.50**. This is a choice, stricter than a Bonferroni over 4
+    rows at one-sided α 0.05 (z 2.24);
   - the best calendar year's share of the net sum ≤ **0.60** (L077);
   - at least **10 trips**.
 - **Verdict:** **PASS** if any row passes, else **FAIL**. There is no holdout. The data is in-sample and was seen by
@@ -111,8 +116,10 @@ construction**. Kept as the register's question: F133 names these levels. Gemini
 - Net per day = sum of trip nets / window days (UTC days from the day of the first fair hour to 2026-11-17, tail week out).
   SE = sd·√n / days.
 
-## Power (the runner's own decision code, `run_lst_discount.py power`, normal trips over 3 years, sd 13 bp)
-The sd comes from the pilot's taker SE: 0.09 × 1,285 / √74 = 13.4 bp a trip.
+## Power (the runner's own decision code, `run_lst_discount.py power`, normal trips over 3 years, sd 13 bp unless
+noted)
+The sd comes from the pilot's taker SE: 0.09 × 1,285 / √74 = 13.4 bp a trip, on taker trips at -15/-3. Maker trips
+at -30/0 may spread differently (assumed).
 
 | Trips (3 y) | Mean net/trip | bp/day | P(PASS) |
 |---|---|---|---|
@@ -147,8 +154,8 @@ At the bar the power is about 60%. The 0.39 level binds, not the t. A true 0.27 
 ## Pre-mortem: "it failed because…"
 1. The fee: 15 bp a round trip eats the margin; Gemini WBETH is negative by arithmetic. (Expected; that row is the
    register's question, kept.)
-2. Too few trips at -30: the discount thinned from 2023 to 2026 (pilot Table 1: 37 → 8 episodes a year on WBETH
-   -15/-3).
+2. Too few trips at -30: the discount thinned from 2023 to 2026 (pilot Table 1: 37 episodes in 7.5 months of 2023, 8 in
+   10.5 months of 2026, on WBETH -15/-3).
 3. Fair falls after entry: a lasting shift down leaves the ask at the old envelope for days, then exits near the entry
    price, at -15 bp net.
 4. Adverse selection: the bid fills when the price runs through it, in the episodes that go deepest and last longest.
@@ -158,8 +165,8 @@ None changes the design. Reason 3 is part of the strategy's real risk and is mea
 
 ## Multiplicity
 4 rows, one decision family (GE1). Program trials before this round: 9,785,841; after: 9,785,845. The pilot looked at
-8 taker rows (unregistered). Read against `registry.program_trials()`. The result is exploratory beyond its Bonferroni
-over 4.
+8 taker rows (unregistered). Read against `registry.program_trials()`. The result is exploratory beyond its four-row
+threshold.
 
 ## Forecast (outside view, before the freeze)
 - **Family: micro** (`registry/lane_families.csv`). Base rate 0 of 6 decided passes (`scripts/base_rates.py`,
@@ -179,9 +186,29 @@ over 4.
   - a VIP or rebate fee;
   - a deep resting ladder for the tail (M073).
 
+## Critic before the freeze
+A Haiku critic read this draft, the runner and the tests (`docs/reviews/room_20261210/critic_r553_prereg.md`). It
+raised 2 blocking findings and 12 minor ones.
+- **Blocking, both fixed:**
+  - the data check hashed the sealed 2026-11-18 files; it now matches them by name;
+  - the Inputs table was empty; it is filled below.
+- **Minor, fixed:**
+  - the fair-window deviation is now named;
+  - "37 → 8 a year" now counts partial years;
+  - the 2.50 is labelled a choice;
+  - an empty trip list no longer burns the run;
+  - tests now cover sealed names, microseconds and the data check;
+  - the first fair day is now in the denominator and the daily marks.
+- **No look-ahead found.**
+
 ## Inputs
 The runner refuses to run if any of these changed (`check_hashes`). Each data folder is also checked file by file
 against its provenance record before and after the run (`check_data`).
 
 | File | sha256 |
 |---|---|
+| `scripts/run_lst_discount.py` | 533002e87632d888bb4b3ee8f30e107976f132ce643a80d6e7cdc147ae5afbb7 |
+| `tests/test_run_lst_discount.py` | 6217bc8df943839418df53e6fc346f5ae9660e6496d82a47161ccf583efc2d39 |
+| `lab/prereg.py` | 3574d23d3218e86f32305e670c492091bc2d6aa65d2e8a72675be3971b66c508 |
+| `docs/provenance/lst_1h.json` | 69af6d3aadff30df0848b87f72b803e859f9d561bc2dc4340b6ea39bb4e1c7e8 |
+| `docs/provenance/lst_1m.json` | b102d55e34a2d6dd2c442b93eb91870c39430a20c6a7c269bf0e9385bb385e3c |

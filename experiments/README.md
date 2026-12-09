@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (251)
+## Other registered rounds (done, registered or planned) (252)
 
+- **[lst_discount_v1](lst_discount_v1/)** R553, REGISTERED PENDING, 4 trials. GE1: the LST discount on Binance (WBETH/ETH, BNSOL/SOL) as a resting-quote overlay: post-only bid at the causal 168 h 90th-percentile fair x e^(E), ask at e^(X), fills only strictly through on 1m candles with volume; four rows (Gemini -15/-3 and -25/-5, fee-fitted -30/0 on each pair) at Binance's retail BNB fee 7.5 bp a side; PASS if a row adds >= 0.39 bp/day net with t >= 2.5, best year <= 60%, >= 10 trips; tail week 2025-10-09..16 apart; one run ([PREREG](lst_discount_v1/PREREG.md))
 - **[pendle_pt_fix_v1](pendle_pt_fix_v1/)** R551, REGISTERED PENDING, 1 trial. R549's frozen rule with the exit valued in each market's unit: k from {0, SY-PT decimals} by the entry value and index, the bound when they disagree; withheld on a unit-sized E, a small-gap flip that moves the verdict, or a diff from R549's markets.csv; one run ([PREREG](pendle_pt_fix_v1/PREREG.md), [FINDINGS](pendle_pt_fix_v1/FINDINGS.md))
 - **[pendle_pt_v1](pendle_pt_v1/)** R549, REGISTERED PENDING, 1 trial. Ethereum stablecoin Pendle PTs on the agent's filter (TVL >= $2.5m, implied >= 8%, >= 30 days), held to maturity through the failures: 343 type-0 markets of 2023-2026, exit at the YT's max index and the yield token's price; PROMISING on reading 1 above a simulated issuer-failure null's q95 at 1.52 bp/day with top-trim and leave-two-out at the bar, CLOSED on reading 2 below its q05 or a promise below the bar ([PREREG](pendle_pt_v1/PREREG.md), [FINDINGS](pendle_pt_v1/FINDINGS.md))
 - **[stockperp_gap_v1](stockperp_gap_v1/)** R547, REGISTERED PENDING, 1 trial. Kraken's reserved sample, batch 1 of 4: stock perps short Kraken (premium-only funding; open-set longs paid 28.4%/yr) and long trade.xyz (half floor; 7.1%/yr), fixed book on the nine reserved single stocks; R391's batch rule at alpha 0.05 (one candidate), NW lag 10; one run ([PREREG](stockperp_gap_v1/PREREG.md), [FINDINGS](stockperp_gap_v1/FINDINGS.md))
@@ -361,10 +362,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
-- **[lst_discount_v1](lst_discount_v1/)** No registry row; scope unclassified.
 - **[stable_failure_v1](stable_failure_v1/)** No registry row; scope unclassified.

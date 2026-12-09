@@ -108,6 +108,45 @@ class Decision(unittest.TestCase):
         self.assertEqual(r.power(30, 0, 13, nsim=200), 0.0)
 
 
+class Loader(unittest.TestCase):
+    def test_sealed_names(self):
+        self.assertFalse(r.sealed("WBETHETH-1h-2026-11-17.zip"))
+        self.assertTrue(r.sealed("WBETHETH-1h-2026-11-18.zip"))
+        self.assertTrue(r.sealed("raw/BNSOLSOL-1m-2026-11.zip"))      # a month that holds sealed days
+        self.assertFalse(r.sealed("BNSOLSOL-1m-2026-10.zip"))
+        self.assertFalse(r.sealed("WBETHETH-1h-2023-05.zip"))
+
+    def test_microseconds(self):
+        self.assertEqual(list(r._ms([1793491200000000, 1700000000000])), [1793491200000, 1700000000000])
+
+    def test_check_data_never_reads_a_sealed_file(self):
+        import hashlib, json, tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            raw = Path(d) / "raw"
+            raw.mkdir()
+            (raw / "X-1h-2026-11-17.zip").write_bytes(b"a")
+            (raw / "X-1h-2026-11-18.zip").write_bytes(b"b")
+            prov = Path(d).parent / (Path(d).name + "_p.json")
+            prov.write_text(json.dumps({"file_hashes": [
+                {"path": "raw/X-1h-2026-11-17.zip", "sha256": hashlib.sha256(b"a").hexdigest()},
+                {"path": "raw/X-1h-2026-11-18.zip", "sha256": "0" * 64}]}))
+            real = Path.read_bytes
+            def guard(self):
+                if r.sealed(self.name):
+                    raise AssertionError("sealed file read")
+                return real(self)
+            with mock.patch.object(Path, "read_bytes", guard):
+                r.check_data(Path(d), prov)
+            (raw / "X-1h-2026-11-17.zip").write_bytes(b"changed")
+            try:
+                with self.assertRaises(SystemExit):
+                    r.check_data(Path(d), prov)
+            finally:
+                prov.unlink()
+
+
 class Constants(unittest.TestCase):
     def test_window_end_and_tail(self):
         self.assertEqual(str(np.datetime64(r.END_MS, "ms")), "2026-11-18T00:00:00.000")

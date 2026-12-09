@@ -31,7 +31,7 @@ D = 86_400_000
 END_MS = 1_794_960_000_000            # 2026-11-18 00:00 UTC: nothing at or after this time is read
 SEALED_FROM = "2026-11-18"
 TAIL = (1_759_968_000_000, 1_760_659_200_000)   # 2025-10-09 00:00 .. 2025-10-17 00:00 UTC, reported apart
-LOOKBACK, PCT_IDX = 168, int(0.90 * 168)        # sorted window index 151, as in the Gemini code
+LOOKBACK, PCT_IDX = 168, int(0.90 * 168)        # index 151 of a full window (Gemini also used partial ones)
 OFFSET = 1e-4                         # post-only guard: 1 bp inside the last trade
 FEES = {"1x": 7.5, "2x": 15.0, "3x": 22.5, "noBNB": 10.0}   # bp per side
 BAR = 0.39                            # bp a day of the stake, net at 1x
@@ -54,7 +54,7 @@ def load_klines(folder, sym, interval):
     """Open time (ms), high, low, close, volume, quote volume; sorted, deduplicated, before END_MS."""
     parts = []
     for f in sorted(Path(folder).glob(f"{sym}-{interval}-*.zip")):
-        if f.stem[len(sym) + len(interval) + 2:] >= SEALED_FROM[:len(f.stem) - len(sym) - len(interval) - 2]:
+        if sealed(f.name):
             continue                                  # a file dated in the sealed window is never opened
         with zipfile.ZipFile(f) as z:
             for n in z.namelist():
@@ -208,10 +208,21 @@ def check_hashes(prereg):
     return pairs
 
 
+def sealed(name):
+    """True for a kline file dated on or after SEALED_FROM (its bytes are never read)."""
+    stem = Path(name).stem
+    parts = stem.split("-", 2)
+    if len(parts) < 3:
+        return False
+    date = parts[2]
+    return date >= SEALED_FROM[:len(date)]
+
+
 def check_data(folder, provenance):
+    """Every file's sha256 against the provenance record; a sealed-window file is checked by name only."""
     p = json.loads(Path(provenance).read_text())
-    want = {f["path"]: f["sha256"] for f in p["file_hashes"]}
-    have = {str(x.relative_to(folder)): hashlib.sha256(x.read_bytes()).hexdigest()
+    want = {f["path"]: ("sealed" if sealed(f["path"]) else f["sha256"]) for f in p["file_hashes"]}
+    have = {str(x.relative_to(folder)): ("sealed" if sealed(x.name) else hashlib.sha256(x.read_bytes()).hexdigest())
             for x in sorted(Path(folder).rglob("*")) if x.is_file()}
     if have != want:
         raise SystemExit(f"{folder} differs from {provenance}: {sorted(set(have.items()) ^ set(want.items()))[:4]}")
@@ -270,7 +281,8 @@ def compute(data1h, data1m):
 def write(res, rows, trips, daily):
     verdict = decide([r for r in rows if r["cost"] == "1x"])
     with open(res / "trips.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, list(trips[0]), lineterminator="\n")
+        cols = list(trips[0]) if trips else ["pair", "rule", "tail_week"]
+        w = csv.DictWriter(f, cols, lineterminator="\n")
         w.writeheader()
         w.writerows(trips)
     with open(res / "daily.csv", "w", newline="") as f:

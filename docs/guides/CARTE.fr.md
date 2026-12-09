@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
-| [Très court terme (secondes, minutes)](#micro) | 14 | 0 | 1 | 7 | 1 | 5 |
+| [Très court terme (secondes, minutes)](#micro) | 15 | 0 | 1 | 7 | 1 | 6 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 13 | 0 | 1 | 4 | 6 | 2 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **328** | **13** | **47** | **126** | **71** | **71** |
+| **Total** | **329** | **13** | **47** | **126** | **71** | **72** |
 
 <a id="carry"></a>
 
@@ -385,6 +385,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R434 | [`wti_residual_v1`](../../experiments/wti_residual_v1) | M443 gate 0: cross-venue residual on 24/7 commodity perps (WTI/Brent/natgas/gold on Lighter, Hyperliquid xyz,… | nul |
 | R522 | [`dmake_v1`](../../experiments/dmake_v1) | M561 gate 0: make on Deribit's thin new linear perps (67 coins created 2026-08..10, also on Hyperliquid), hed… | en cours |
 | R534 | [`hft_ofi_v1`](../../experiments/hft_ofi_v1) | M567 HFT feasibility: per-second top-of-book OFI (Cont-Kukanov-Stoikov) against the next second's mid return… | enregistré |
+| R553 | [`lst_discount_v1`](../../experiments/lst_discount_v1) | GE1: the LST discount on Binance (WBETH/ETH, BNSOL/SOL) as a resting-quote overlay: post-only bid at the caus… | enregistré |
 
 <a id="vaults"></a>
 
