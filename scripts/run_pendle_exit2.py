@@ -58,6 +58,7 @@ DEX_CURVE = {"curve"}
 SIZE_USD = 1000.0
 MAX_COINS = 8
 E_SANE = (1e-6, 10.0)
+ANCHOR_INDEX_ONLY = (0.1, 10.0)   # p_dex / accounting price for a unit R551 chose by the index alone (critic 3)
 CAL_TOL, CAL_MIN = 0.02, 10
 FLOATS = ("implied", "tvl", "a0", "index", "ratio", "p_yield", "a_exit", "v1", "v2", "exchange_rate", "py_stored")
 
@@ -135,7 +136,8 @@ def quote_v2(pool, tok, amt, block, get):
     r_in, r_out, out_tok = (r0, r1, t1) if tok == t0 else (r1, r0, t0)
     if r_in == 0 or r_out == 0:
         return []
-    return [(out_tok, amt * 997 * r_out // (r_in * 1000 + amt * 997))]
+    v = amt * 997 * r_out // (r_in * 1000 + amt * 997)
+    return [(out_tok, v)] if v else []
 
 
 def quote_curve(pool, tok, amt, block, get):
@@ -143,7 +145,7 @@ def quote_curve(pool, tok, amt, block, get):
     for i in range(MAX_COINS):
         c = as_addr(call(pool, SEL_COINS_U + word(i), block, get)) or as_addr(call(pool, SEL_COINS_I + word(i),
                                                                                     block, get))
-        if not c:
+        if not c or int(c, 16) == 0:
             break
         coins.append(c)
     if tok not in coins:
@@ -174,7 +176,8 @@ def size_tokens(r):
 def second_price(r, u, get):
     """{p_dex, pool, dex, out_token, n_pools, n_quoted, how}: the best executable USD price of one whole yield token
     at R551's exit block, over the quoted pools."""
-    out = {"p_dex": None, "pool": "", "dex": "", "out_token": "", "n_pools": 0, "n_quoted": 0, "how": ""}
+    out = {"p_dex": None, "pool": "", "dex": "", "out_token": "", "n_pools": 0, "n_quoted": 0, "how": "",
+           "p_median": None, "dexes": [], "acct": None, "anchor": None}
     tok = (u.get("yield_token") or "").lower()
     if not tok or r.get("index") in (None, 0.0) or r.get("ratio") in (None, 0.0) or r.get("block") in ("", None):
         out["how"] = "no yield token, index, ratio or block in R551"
@@ -186,28 +189,37 @@ def second_price(r, u, get):
         out["how"] = "no decimals or size"
         return out
     amt = int(q * 10 ** dec)
+    out["acct"] = SIZE_USD / q
     ps = pools(tok, get)
     if ps is None:
         out["how"] = "pool list did not answer"
         return out
     out["n_pools"] = len(ps)
-    best = None
+    out["dexes"] = [d for _, d in ps]
+    best, allp = None, []
     for addr, dex in ps:
         fn = next((f for types, f in QUOTERS if dex in types), None)
         if fn is None or len(addr) != 42:
             continue
         for out_tok, raw_out in fn(addr, tok, amt, block, get):
             d_out, p_out = rp.decimals(out_tok, get), rp.price_at(out_tok, ts, get)
-            if d_out is None or p_out is None:
+            if d_out is None or p_out is None or raw_out <= 0:
                 continue
             out["n_quoted"] += 1
             p = raw_out / 10 ** d_out * p_out / (amt / 10 ** dec)
+            allp.append(p)
             if best is None or p > best[0]:
                 best = (p, addr, dex, out_tok)
     if best is None:
         out["how"] = "no quoted pool" if out["n_pools"] else "no pool listed"
         return out
-    out.update(p_dex=best[0], pool=best[1], dex=best[2], out_token=best[3], how="dex quote")
+    out["anchor"] = best[0] / out["acct"]
+    if str(r.get("units_how", "")).startswith("index") and not (ANCHOR_INDEX_ONLY[0] <= out["anchor"]
+                                                                 <= ANCHOR_INDEX_ONLY[1]):
+        out["how"] = "unit unresolved (index-only unit, quote off its accounting price)"
+        return out
+    out.update(p_dex=best[0], pool=best[1], dex=best[2], out_token=best[3], how="dex quote",
+               p_median=statistics.median(allp))
     return out
 
 
@@ -276,8 +288,11 @@ def get_paced(get):
         if url.startswith("https://api.geckoterminal.com") and status == 404:
             return status, body
         bad = status != 200
-        if url == rp.RPC and isinstance(body, dict) and "error" in body:
-            bad = bad or "revert" not in str((body.get("error") or {}).get("message", "")).lower()
+        if url == rp.RPC:
+            if not isinstance(body, dict) or ("error" not in body and "result" not in body):
+                bad = True
+            elif "error" in body:
+                bad = bad or "revert" not in str((body.get("error") or {}).get("message", "")).lower()
         if bad:
             raise SystemExit(f"request failed ({status}) on {url[:70]}: run `resume` later")
         return status, body
@@ -313,18 +328,24 @@ def compute(lane, get):
         "calibration_share_within_1pct": (sum(abs(c[3]) <= 0.01 for c in cal) / len(cal)) if cal else None,
         "calibration_worst": sorted(cal, key=lambda c: -abs(c[3]))[:8],
         "y_r551_1x": {"v1": -14.358867354949322, "v2": 0.8382423063487114},
+        "dex_census_book": dict(Counter(d for s in second.values() for d in s["dexes"])),
+        "dex_census_29": dict(Counter(d for x in nb for d in second[x["market"]]["dexes"])),
+        "n_pool_list_404": sum(1 for s in second.values() if s["how"] == "pool list did not answer"),
+        "y_median_pool_v2": median_sensitivity(recs, second),
         "y_filter_v2": rp.y_bp([p for p in out_positions(new) if p["flag"] == "filter"]),
         "y_flag_bound_v2": rp.y_bp([p for p in out_positions(new) if p["flag"] == "flag bound"]),
     }
     cols = ["market", "asset", "issuer", "expiry_utc", "flagged", "entry_how", "a0", "a_exit", "index", "units_k",
-            "v1_r551", "v2_r551", "exit2_how", "p_dex", "v_dex", "v1", "v2"]
+            "units_how", "v1_r551", "v2_r551", "exit2_how", "p_dex", "v_dex", "v1", "v2"]
     with open(res / "exit2.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=cols + ["pool", "dex", "out_token", "n_pools", "n_quoted"],
+        w = csv.DictWriter(f, fieldnames=cols + ["pool", "dex", "out_token", "n_pools", "n_quoted",
+                                                "acct", "anchor", "p_median"],
                            extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         for x in nb:
             w.writerow({**x, **{k: second[x["market"]][k] for k in ("pool", "dex", "out_token", "n_pools",
-                                                                      "n_quoted")}})
+                                                                      "n_quoted", "acct", "anchor",
+                                                                      "p_median")}})
     with open(res / "calibration.csv", "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["market", "p_llama", "p_dex", "rel"])
@@ -339,6 +360,13 @@ def compute(lane, get):
     print(json.dumps({k: out["exit2"][k] for k in ("n_priced_now", "n_still_unpriced", "calibration_n",
                                                    "calibration_median_abs")}, default=str))
     return out
+
+
+def median_sensitivity(recs, second):
+    """Reading 2' with the median quoted pool in place of the best (a sensitivity; it does not decide)."""
+    med = {m: dict(s, p_dex=s["p_median"]) for m, s in second.items()}
+    return rp.y_bp([rp.position(r, (r["entry_ts"], r["implied"]), r["a0"], r["v2"], 1)
+                    for r in readings(recs, med) if rp.in_book(r)])
 
 
 def out_positions(new):

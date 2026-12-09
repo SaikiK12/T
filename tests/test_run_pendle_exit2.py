@@ -25,10 +25,11 @@ class Fake:
 
     def __init__(self, pools, prices, calls, decimals, gt_status=200):
         self.pools, self.prices, self.calls, self.dec, self.gt_status = pools, prices, calls, decimals, gt_status
-        self.asked = []
+        self.asked, self.data = [], []
 
     def __call__(self, url, data=None, **kw):
         self.asked.append(url)
+        self.data.append(data.decode() if isinstance(data, bytes) else (data or ""))
         if url.startswith("https://api.geckoterminal.com"):
             if self.gt_status != 200:
                 return self.gt_status, {"errors": []}
@@ -112,6 +113,46 @@ class TestQuotes(unittest.TestCase):
         r = rec(index=1.02e-12, units_k="12", ratio=1.0)
         self.assertAlmostEqual(x.v_of(r, 1.02), 1.0)
 
+    def test_zero_output_is_no_quote(self):
+        g = chain(p_v2=0.0, pools=[(V2, "uniswap_v2")])
+        g.calls[(V2, x.SEL_RESERVES)] = "0x" + f"{1:064x}" + f"{10 ** 40:064x}" + "0" * 64
+        s = x.second_price(rec(), {"yield_token": TOK}, g)
+        self.assertIsNone(s["p_dex"])
+        out = x.readings([rec()], {"0xm": s})[0]
+        self.assertEqual((out["v1"], out["v2"]), (0.0, 1.0))
+
+    def test_v3_calldata(self):
+        g = chain(pools=[(V3, "uniswap_v3")])
+        x.second_price(rec(), {"yield_token": TOK}, g)
+        q = [json.loads(d)["params"][0]["data"] for d in g.data if x.QUOTER_V2 in d][0]
+        self.assertEqual(q[:10], x.SEL_QUOTE_V3)
+        self.assertEqual(len(q), 10 + 5 * 64)
+        self.assertEqual(q[10:74], TOK[2:].rjust(64, "0"))
+        self.assertEqual(q[74:138], USDC[2:].rjust(64, "0"))
+        self.assertEqual(int(q[138:202], 16), 1000 * 10 ** 18)
+        self.assertEqual(int(q[202:266], 16), 500)
+
+    def test_curve_stops_at_zero_coin(self):
+        g = chain(pools=[(CRV, "curve")])
+        g.calls[(CRV, x.SEL_COINS_U, f"{2:064x}")] = w(0)
+        s = x.second_price(rec(), {"yield_token": TOK}, g)
+        self.assertAlmostEqual(s["p_dex"], 0.97, places=6)
+
+    def test_index_only_unit_needs_its_anchor(self):
+        s = x.second_price(rec(index=1.0e-12, units_k="12", units_how="index (no price)"), {"yield_token": TOK},
+                           chain(p_v3=50.0, pools=[(V3, "uniswap_v3")]))
+        self.assertIsNone(s["p_dex"])
+        self.assertTrue(s["how"].startswith("unit unresolved"))
+        s = x.second_price(rec(units_how="no decimal gap"), {"yield_token": TOK},
+                           chain(p_v3=0.05, pools=[(V3, "uniswap_v3")]))
+        self.assertAlmostEqual(s["p_dex"], 0.05, places=6)     # a failure on a measured unit counts
+        self.assertAlmostEqual(s["anchor"], 0.05, places=6)
+
+    def test_median_is_a_sensitivity(self):
+        s = x.second_price(rec(), {"yield_token": TOK}, chain())
+        self.assertAlmostEqual(s["p_median"], 0.95, places=5)
+        self.assertEqual(sorted(s["dexes"]), sorted(["uniswap_v3", "uniswap_v2", "curve", "uniswap-v4-ethereum"]))
+
 
 class TestReadings(unittest.TestCase):
     def test_readings_replace_only_unpriced_book_exits(self):
@@ -165,6 +206,8 @@ class TestStrict(unittest.TestCase):
             self.assertEqual(x.get_paced(lambda u, data=None, **k: (404, None))(x.GT.format(a=TOK))[0], 404)
             with self.assertRaises(SystemExit):
                 x.get_paced(lambda u, data=None, **k: (429, None))(x.GT.format(a=TOK))
+            with self.assertRaises(SystemExit):
+                x.get_paced(lambda u, data=None, **k: (200, {"jsonrpc": "2.0"}))(rp.RPC, data=b"{}")
             with self.assertRaises(SystemExit):
                 x.get_paced(lambda u, data=None, **k: (500, None))("https://coins.llama.fi/prices/historical/1/x")
         finally:

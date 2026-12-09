@@ -2,7 +2,8 @@
 
 Registry: R554
 
-**Status: draft 1, to be frozen with `lab.prereg.freeze` after a Haiku critic reads it and the runner.**
+**Status: frozen 2026-12-09 from draft 2, registered as R554.** Draft 1 was read by a Haiku critic
+(`docs/reviews/room_20261210/critic_r554_draft.md`, 5 blocking items); answers at the end.
 R551 (`experiments/pendle_pt_fix_v1`, OPEN) named the decisive missing observation: "A second exit price for the 29
 unpriced exits … It replaces both the zeros of reading 1 and the par defaults of reading 2" (its FINDINGS, "What
 would decide it"). This round reads that price and applies R549's frozen decision to it. Nothing else changes.
@@ -28,7 +29,8 @@ would decide it"). This round reads that price and applies R549's frozen decisio
   with `{"code": 3, "message": "execution reverted"}`.
 - **One position, disclosed** (`prefreeze/format_check_20261209.txt`): sUSDe expiring 2024-12-26 (market
   `0xa0ab94de…`), a **priced** book exit, not among the 29. GeckoTerminal lists 20 pools, 4 quotes are read, the best
-  is Curve's sUSDe/sDAI pool: 1.1323 USD per sUSDe against DefiLlama's 1.1403 (−0.70%). 39 s for the position.
+  is Curve's sUSDe/sDAI pool: 1.1323 USD per sUSDe against DefiLlama's 1.1403 (−0.70%). 39 s for the position
+  (draft 1's `second_price`; draft 2 adds the zero guard, the anchor and the median, none of which binds there).
 - **Power, from R551's data only** (`prefreeze/power_sim.py`, output beside it): with m of the 29 at E = 0.1 and the
   rest at R551's reading 2, R549's rule reads OPEN at m = 0, 2 and 4 and CLOSED at m = 6, 8, 10, 14 and 29 (six draws
   each, all agree). One severe loss costs about 0.47 bp a day of reading 2.
@@ -66,7 +68,14 @@ would decide it"). This round reads that price and applies R549's frozen decisio
   4. **Value of a quote:** tokens out × DefiLlama's price of the token out at the exit time (R549's `price_at`,
      `searchWidth=12h`); a token out without a price gives no quote. p_pool = value / q, in USD per whole yield token.
   5. **The second price** p_dex is the best p_pool over the quoted pools (what a holder selling $1,000 through an
-     aggregator could get at that block). V_dex = ratio / I × p_dex / 10^k: R551's formula with p replaced.
+     aggregator could get at that block). V_dex = ratio / I × p_dex / 10^k: R551's formula with p replaced. A quote
+     of 0 tokens out is no quote.
+  6. **Unit anchor (L103):** the best quote is divided by the accounting price I × 10^k / ratio (`anchor`, listed per
+     position). Where R551 chose the unit by the index alone (fUSDC k 2, atvUSDC k 12, DUSD k 12 among the 29), the
+     new price counts only with the anchor in [0.1, 10]; otherwise "unit unresolved" and R551's readings are kept.
+     Elsewhere the unit is R551's measured one (or the only candidate, with no decimal gap) and any anchor counts.
+  7. **Sensitivity, not deciding:** reading 2′ with the median quoted pool in place of the best
+     (`y_median_pool_v2`); the census of GeckoTerminal dex ids over the listed pools (`dex_census_book`, `_29`).
 - **The readings with the second price** (R549's names, so its `summarise` reads them unchanged):
   - **reading 1′** (`v1`): DefiLlama's price where R551 had one (174 exits, unchanged), else V_dex, else 0;
   - **reading 2′** (`v2`): DefiLlama's where R551 had one, else V_dex, else R551's reading 2 (accounting value or par).
@@ -86,8 +95,12 @@ would decide it"). This round reads that price and applies R549's frozen decisio
   quoted), `results/calibration.csv`, `results/by_year.csv`.
 
 ## Blind zones (L104), written before the freeze
-- **Pools the source cannot see:** GeckoTerminal's first page only (20 pools); pools it no longer lists; Uniswap v4,
-  Fluid, Balancer, Ekubo and every other type are not quoted. A yield token traded only there stays unpriced.
+- **Pools the source cannot see:** GeckoTerminal's first page only (20 pools); pools it no longer lists; every type
+  but `uniswap_v3`, `uniswap_v2`, `sushiswap` and `curve` (ids checked on GeckoTerminal's `/networks/eth/dexes`,
+  2026-12-09): Uniswap v4, Fluid, Balancer, Ekubo, Maverick, PancakeSwap v3, Sushiswap v3 and the rest. A yield token
+  traded only there stays unpriced. Curve pools are scanned to 8 coins; a metapool's underlying coins are not quoted.
+- **The index-only anchor** cannot count a real loss below 10% of accounting on fUSDC, atvUSDC or DUSD: such a quote
+  reads "unit unresolved" and keeps R551's readings (0 and the accounting value).
 - **The best-of-pools choice can read high:** a thin or abandoned pool that no arbitrageur corrected after a failure
   quotes the old price, and the maximum picks it. Every new price is listed with its pool and dex in FINDINGS, and E
   with it. A small-size quote ($1,000) also overstates what a large holder gets.
@@ -99,11 +112,13 @@ would decide it"). This round reads that price and applies R549's frozen decisio
   failing tokens have (their DefiLlama price is the one missing). It can raise a false alarm when many pools are thin
   and $1,000 moves them more than 2%. It is partly circular: DefiLlama may price from the same pools.
 - **The clock:** R551's exit block (+1 h). A failure after it, or a price that recovered after it, is not seen.
-- **What the verdict can practically never return:** PROMISING. Reading 1′ is at most reading 2′ position by
-  position. The null's draws never exceed the promise (2.76), and its q95 sat at the promise in R551 and in every
-  draw of the power simulation. Reading 2′ starts from 0.84 with the 29 at their accounting value; to pass 2.76 the
-  29 would have to sell about 13% above their accounting value on average (1.92 bp / 0.52 bp per position at full
-  weight / 29). The round can move R551 to CLOSED, or leave it OPEN.
+- **What the verdict can practically never return: PROMISING** (not in any scenario computed). Reading 1′ is at most
+  reading 2′ position by position (`readings`). The null's draws never exceed the promise (2.76), and its q95 sat at
+  the promise in R551, in every draw of the power simulation, and in the critic's three recomputations (R551's
+  reading 1, the 29 at accounting, the 29 at 0.5). The q95 falls below the promise only when (1 − q0)^52 < 0.05, i.e.
+  q0 above about 0.055. And to lift reading 2′ from 0.84 to 2.76 (1.92 bp) the 29 would have to sell about 12.6% above
+  their accounting value on average (15.2 bp a day per unit of E on all 29, the critic's figure). The round can move
+  R551 to CLOSED, or leave it OPEN.
 
 ## Forecast (Ioannidis), written to `registry/forecasts.csv` in the same hour
 - Family base rate (vaults): 0 passes of 2 decided (`scripts/base_rates.py`, 2026-12-09); all families 19%.
@@ -136,10 +151,23 @@ would decide it"). This round reads that price and applies R549's frozen decisio
   but a pool that existed and was later delisted by GeckoTerminal is missed.
 
 ## Order
-1. A Haiku critic reads this draft and the runner; answers below; the Inputs table is filled.
+1. A Haiku critic reads this draft and the runner; answers below; the Inputs table is filled. (Done.)
 2. Freeze with `lab.prereg.freeze`; registry row R554 (family vaults); forecasts F145 and F146.
 3. One run: `python scripts/run_pendle_exit2.py run` (`resume` after a stop).
 4. FINDINGS, numbers table first, by-year table before the headline; a second critic reads the numbers.
+
+## Answers to the critic of draft 1 (`docs/reviews/room_20261210/critic_r554_draft.md`)
+| Item | Answer |
+|---|---|
+| 1 zero output becomes a price | Guard in `quote_v2`; `second_price` skips raw_out ≤ 0 (test) |
+| 2 dex ids unverified | Checked on GeckoTerminal's dex list; census in summary.json; blind zone widened |
+| 3 units of fUSDC, eACRED | Anchor rule for index-only units; `acct` and `anchor` per position; eACRED has no decimal gap, so k 0 is its only candidate |
+| 4 Inputs empty | Filled below |
+| 5 wording, arithmetic | Rewritten with the recomputed figures |
+| 6 best-of-pools bias toward OPEN | Median-pool sensitivity reported |
+| 7 silent no-quote paths | An RPC body without result or error stops the run; GT 404s counted and re-asked by `resume` (not cached) |
+| 8 Curve coins | Zero address stops the scan; 8-coin cap in blind zones |
+| 9 tests | 5 added (18); `compute` is untested offline, the format check ran `second_price` end to end |
 
 ## Trials
 One decided. Program trials before: 9,785,841 (`lab.registry.program_trials`, 2026-12-09).
@@ -149,3 +177,12 @@ The runner refuses to run if any of these changed (`check_hashes`).
 
 | File | sha256 |
 |---|---|
+| `scripts/run_pendle_exit2.py` | d9913e8c50469b0269b2292f43f9880aeacdcb3f2c9c0b27cfb645800660cf9d |
+| `tests/test_run_pendle_exit2.py` | 47875cdcc9ad0f359b41dc67c52c9c63b65e5ef7aa4cf0836fc8da6005bbd5eb |
+| `scripts/run_pendle_pt.py` | 8677b625f0021bf97d362fc6cb45c76e59f8b4aa50fadda12bd63f3ab26b18a0 |
+| `experiments/pendle_pt_fix_v1/results/markets.csv` | e70845a99b7b9e48078b9c8fc865f19fe3e4e34c1d9fddf49b4e9f543db2f0a4 |
+| `experiments/pendle_pt_fix_v1/universe.csv` | d5ad4111e32a656f9d960aa5cea9818150dee95999609ffebe1e02c1d83b557f |
+| `experiments/pendle_pt_fix_v1/PREREG.md` | 3c38c6c8a00119d53c947648a25f619b43b0eaa823ef6402bc57b6a47861834d |
+| `experiments/pendle_exit2_v1/prefreeze/format_check_20261209.txt` | 238e4d2a0cfd99996218bc32d5502a590f4e7ff8f0a5b28125a27e1da8bf1708 |
+| `experiments/pendle_exit2_v1/prefreeze/power_sim.py` | cc9a1e7aabcc98852270342dffc97fc05433646b01bc2d5c4a0ff5790d4137db |
+| `experiments/pendle_exit2_v1/prefreeze/power_sim_20261209.txt` | f238960aee6265bd8d1cb02b0789bc41a945eab7737c4eeb9898c6951913438f |
