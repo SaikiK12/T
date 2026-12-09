@@ -97,20 +97,27 @@ summary is `scripts/pendle_census_summary.py`, which applies the class rule belo
 | Unlisted, with history | 55 |
 | Unlisted, 404 "market is unsafe" | 118 |
 | Unlisted, 404 "Market with id … not found" (a second 404 meaning) | 4 |
-| Stablecoin class (listed 301, unlisted 102); 6 unclassed (no PT symbol came back) | 403 |
-| Stablecoin markets by expiry year: 2024 / 2025 / 2026 / 2027 | 32 / 158 / 168 / 45 |
-| … of which flagged (404) | 3 / 34 / 26 / 9 |
+| Stablecoin class (listed 300, unlisted 105), rule as revised after the second critic | 405 |
+| Unclassed: no PT symbol came back, all 6 flagged "unsafe" | 6 |
+| Stablecoin markets by expiry year: 2024 / 2025 / 2026 / 2027 | 32 / 157 / 171 / 45 |
+| … of which flagged (404) | 3 / 34 / 28 / 9 |
+
+The table counts every market the factories created, 2027 expiries included. The frozen universe (matured before the
+read date) is a subset of it.
 
 - **Against M508 (11-11):** 668 markets, 160 unlisted, 48 with history, 112 × 404. Today: 699, 177, 55, 122. Every
   count grew, which fits new markets. Whether the 112 are a subset of today's 122 is not checked: M508 kept no list.
-- **"Unsafe" is not "failed".**
-  - The 72 flagged stablecoin markets include sdeUSD and USD0++. sdeUSD fell to 0.0027 on 2025-11-15 (the scout's
+- **The flag is not a verdict.**
+  - The 74 flagged stablecoin markets include sdeUSD and USD0++. sdeUSD fell to 0.0027 on 2025-11-15 (the scout's
     DefiLlama read; M508: "paused and compensated"). USD0++ is in the reader's incident list for 2025-01, which
     has not been checked on a primary source.
-  - They also include healthy assets: sUSDS 3, sUSDe 3, USDe 1, USDS 1.
+  - They also include assets that are live today: sUSDe 5, sUSDS 3, USDe 2, USDS 1. sUSDe, USDe and sUSDS have
+    active listed markets in the same lists file. What the census cannot tell is why those markets were flagged.
+    Duplicates are visible: PT-sUSDE-29MAY2025 twice and PT-sUSDS-14AUG2025 twice, each pair created the same day.
+    Wrong-SY markets are possible, and the CSV has no SY, TVL or reason to separate them.
   - Among the others are test or spam markets ("What????" 4, "PTEST" 3).
-  - So the flag mixes failures with markets Pendle never vetted. The bound in route (i) cannot treat every flagged
-    market as a failure.
+  - So the flag mixes failed assets with duplicates, test markets and markets Pendle never vetted. The bound in
+    route (i) cannot treat every flagged market as a failure.
   - Nor can the PREREG look each asset up before the freeze: an asset's state at expiry is the outcome. The bound
     enters every flagged stablecoin market at the filter's floor (implied 8%, full stake). It values each one at run
     time with its accounting asset's USD price at expiry, so a healthy asset costs nothing and a failed one costs its
@@ -130,7 +137,13 @@ summary is `scripts/pendle_census_summary.py`, which applies the class rule belo
       test:
       - it equals the name of a listed `stables` market;
       - or it matches `USD|DAI|GHO|FRAX` in any case.
-    - Euro and other non-dollar stables are out, because the stake's yardstick is cash in a dollar-pegged asset.
+    - Euro and other non-dollar stables are out, because the stake's yardstick is cash in a dollar-pegged asset. This
+      applies to listed markets too: stEUR carries `stables` and is out.
+    - A `SY-` or `SY ` prefix in the PT symbol is stripped before matching, and names are compared without case.
+      Before this fix (second critic, 2026-12-09), PT-SY-mMEV, PT-SY-mEDGE and PT-SY wstUSR were missed.
+    - 76 listed stables carry no USD, DAI, GHO or FRAX in their name, so their peg rests on Pendle's label alone.
+      Before the freeze, the 52 distinct accounting assets of the listed stables are named from their token records.
+      That reads no price.
     - Markets left unclassed by both tests are listed by hand in the PREREG, each with its reason, before the freeze.
 - **Rule.** The agent's filter on the first day it is met, then held to maturity.
   - The filter: liquidity ≥ $2.5m, implied ≥ 8%, ≥ 30 days left.

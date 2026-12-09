@@ -69,12 +69,17 @@ coins (AGLD, SOON, KAVA, RAY).
     value other than 0 and the caps that holds ≥ 2% of a contract's prints (`mass_points` in the script).
   - There are 15 such values, on 7 small contracts (MON, OPN, ZBT, CFG, OPEN, SOON, XPL). None is within 2e-6 of
     ±1.25e-5, and most are negative.
-  - **Each one is a single run of consecutive hours,** never a value that recurs. MON holds −1.33e-4 for 1,118 hours
-    in a row, OPN −7.8e-5 for 838. That is a frozen feed or a halted contract, not a formula's floor, which would come
-    back each time the premium falls below it.
-  - So no contract shows a recurring pin at any level. The asymmetry the design-gap books trade holds on Kraken's
-    side, as far as hourly prints can show it. The formula itself is still read only on the spec page. R533 still
-    holds: it does not prove that the asymmetry is why the books pay.
+  - **Each one sits in 1 to 3 long spells of consecutive hours** (a missing hour breaks a spell; second critic,
+    2026-12-09). MON holds −1.33e-4 in 2 spells, the longest 977 h; OPN holds −7.8e-5 in one spell of 838 h. That
+    looks like a frozen feed or a halted contract. A formula's floor would come back in many short spells, each time
+    the premium fell below it.
+  - **The threshold decides what is seen.** At 0.5% of a contract's prints and 20 prints, 43 values on 13 contracts
+    qualify, and none is within 2e-6 of ±1.25e-5. Two of them do recur: PF_USDCUSD at −4e-6 (37 spells, longest 4 h)
+    and −3e-6 (34 spells, longest 8 h). On a dollar stablecoin's perp the premium sits near zero, so small values
+    repeat. That is not an interest level.
+  - So no contract recurs at Binance's interest level at either threshold. The asymmetry the design-gap books trade
+    holds on Kraken's side, as far as hourly prints can show it. The formula itself is still read only on the spec
+    page. R533 still holds: it does not prove that the asymmetry is why the books pay.
 - **A rule change the lab had not recorded.** The cap doubled on 2026-06-02. The lab's only note on Kraken's cap is a
   secondary ±0.25% from a Kraken page for another product (`room_20261130/scout_funding_caps.md:34`). Every carry
   history that spans June 2026 (R525's window to 2026-09-30, R535's to 11-18) mixes two regimes on the capped coins.

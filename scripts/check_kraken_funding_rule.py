@@ -33,18 +33,26 @@ def load():
 
 def mass_points(d, min_share=2.0, min_n=50, skip=(0.0, 0.0025, -0.0025, 0.005, -0.005)):
     """Values (rounded to 1e-9) that hold >= min_share% of one contract's prints, other than 0 and the caps, with the
-    longest run of consecutive hours at that value. A formula pin recurs in many runs; a frozen feed is one long run."""
+    number of runs and the longest run, both in consecutive hours (a missing hour breaks a run). A formula pin recurs
+    in many runs; a frozen feed is one or a few long runs. The thresholds decide what is seen: a pin below min_share
+    of a contract's prints is not listed."""
     d = d.assign(v=d.rate.round(9))
     g = d[~d.v.isin(skip)].groupby(["c", "v"]).size().rename("n").reset_index()
     g = g.join(d.groupby("c").size().rename("N"), on="c")
     g["share"] = g.n / g.N * 100
     g = g[(g.share >= min_share) & (g.n >= min_n)].sort_values("share", ascending=False).reset_index(drop=True)
-    longest = []
+    nruns, longest = [], []
     for c, v in zip(g.c, g.v):
-        hit = (d[d.c == c].sort_values("t").v == v).to_numpy()
-        runs = (hit != np.r_[False, hit[:-1]]).cumsum()[hit]
-        longest.append(int(np.bincount(runs).max()) if hit.any() else 0)
-    g["longest_run_h"] = longest
+        t = np.sort(d[(d.c == c) & (d.v == v)].t.to_numpy())
+        if len(t) == 0:
+            nruns.append(0)
+            longest.append(0)
+            continue
+        brk = np.r_[True, np.diff(t) != 3_600_000]
+        run_id = np.cumsum(brk)
+        nruns.append(int(run_id[-1]))
+        longest.append(int(np.bincount(run_id).max()))
+    g["runs"], g["longest_run_h"] = nruns, longest
     return g
 
 

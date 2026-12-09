@@ -21,8 +21,9 @@ I checked myself on the PDF.
   - **Measured 2026-12-08** (`docs/reviews/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
     (178 contracts, 2025-11 .. 2026-11-18) show no pin at Binance's interest level: the density passes through
     1.25e-5 an hour without a step, BTC and ETH included.
-    - A search over every value finds 15 repeated values on 7 small contracts, none near the interest level. Each
-      is one unbroken run of consecutive hours (MON 1,118 h): frozen feeds, not a recurring pin.
+    - A search over every value finds 15 repeated values on 7 small contracts (≥ 2% of a contract's prints), none
+      near the interest level. Each sits in 1-3 long spells (MON's longest 977 h): frozen feeds, not a recurring pin.
+      At 0.5% the only recurring values are USDC's −3e-6 and −4e-6, a stablecoin perp near zero.
     - The cap regime changed from ±0.25% to ±0.5% an hour from 2026-06-02 (10 contracts switch that day, 86 of 90
       by October). No lab page had recorded the change.
     - Caps are per contract: DEXE printed up to 2% an hour in July 2026.
@@ -30,14 +31,22 @@ I checked myself on the PDF.
   - **Measured 2026-12-09, Deribit** (`scripts/check_deribit_funding_rule.py`, prints to 2026-11-18 only; not yet read
     by a critic):
     - 848,888 hourly prints on 151 contracts (2022-03 .. 2026-11-18) show no pin at 1.25e-5: 0.001% within 1e-9, and
-      the density passes through it without a step. No other value holds ≥ 2% of any contract's prints.
-    - They pin at **zero** instead: 7.09% of all prints are exactly 0, 23.07% on BTC and 14.65% on ETH. By year:
-      3.6% (2022), 1.5%, 6.2%, 12.5%, 8.2% (2026).
-    - That fits a dead zone around zero. A search summary quotes the formula as "Maximum (0.025%, Premium Rate) +
-      Minimum (-0.025%, Premium Rate)"; Deribit's own pages refuse the fetch (403), so the formula is unread at the
-      source.
-    - For the design gap, Deribit's resting level is 0, not +1.25e-5. Against a floored venue that sits at its floor,
-      the long-Deribit leg pays nothing while the short floored leg receives the floor.
+      the density passes through it without a step. No other value holds ≥ 2% of any contract's prints with ≥ 50
+      prints (`mass_points`' defaults).
+    - Many prints are exactly **zero**: 7.09% of all, 23.07% on BTC and 14.65% on ETH. By year: 3.6% (2022), 1.5%,
+      6.2%, 12.5%, 8.2% (2026).
+    - The zeros vary with the regime, so they are not a constant floor. BTC's monthly share runs from 8% (2026-10)
+      to 52% (2026-04). 54% of zero spells last one hour. A listing artifact is ruled out: 2.8% are zeros in a
+      contract's first 30 days against 7.7% after (second critic).
+    - Seven BTC days are zero in all 24 hours: 2022-09-17, 10-17, 10-19, 10-24 and 11-03, then 2026-05-09 and 07-04.
+      ETH has no zero on the five 2022 days, and is zero 58% and 29% of the hours on the two 2026 days. So the 2022
+      days look like stale spells on one contract, not a market-wide dead zone.
+    - A dead zone around zero would fit the calm-hour zeros. A search summary quotes the formula as "Maximum
+      (0.025%, Premium Rate) + Minimum (-0.025%, Premium Rate)", but Deribit's own pages refuse the fetch (403). So
+      the formula is unread at the source, and the zeros are not tested against it.
+    - For the design gap, Deribit has no interest floor in its prints, and in calm hours it often pays exactly
+      nothing. Its typical level is not zero (77% of BTC prints are not), so the floor's share of a Deribit pair is
+      to be measured, not assumed.
 
 ## 2. The best papers on the mechanism
 | Source | The result that matters | Where |
