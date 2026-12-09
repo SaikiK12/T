@@ -1,8 +1,16 @@
 # DRAFT PREREG (not frozen; becomes PREREG.md at the freeze): stable_failure_v1 (R550). The loss rate of dollar stablecoins per coin-year, against a PT book's break-even
 
-**Status: draft 2, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`. Draft 1 was
-read by a critic (`docs/reviews/room_20261209/critic_r550_draft.md`, 7 blocking items); this draft answers it. It is
-read only after R549's run, because it shares R549's outcomes. No stablecoin price has been read for this design.
+**Status: draft 3, 2026-12-09.** Not frozen and not registered. Rung d of `docs/methods/pendle_pt.md`.
+- Draft 1 was read by a critic (`docs/reviews/room_20261209/critic_r550_draft.md`, 7 blocking items) and draft 2 by a
+  second (`docs/reviews/room_20261209/critic2_r550_draft.md`, about 20 blocking items). This draft answers both
+  (table at the end).
+- It is read only after R549's and R551's runs, because it shares their outcomes.
+- **What has been read before the freeze, and only this:**
+  - two coins' price charts, UST and USDN (below);
+  - the list's metadata (ids, symbols, names, gecko ids, mechanisms), to build the known-failure map by id;
+  - three coin files' `address` field, to check its format.
+
+  No supply or price value of the probe has been read.
 
 ## What the lab knows (approach item 0)
 - R549 (`experiments/pendle_pt_v1/`) replays the agent's PT filter through the failures on 70 issuers. Its power table
@@ -12,8 +20,9 @@ read only after R549's run, because it shares R549's outcomes. No stablecoin pri
 - The reader's incident table (`docs/reviews/room_20261208/reader_pendle_pt.md:120-130`): xUSD, deUSD/sdeUSD, USD0++,
   USDe's Binance print, USR.
 - **UST and USDN, dated** (`docs/reviews/room_20261209/reader_ust_usdn.md`):
-  - UST first fell below $0.90 on 2022-05-09 (Liu, Makarov and Schoar, PDF p.29: "dropped precipitously to $0.75. It
-    hovered between $0.2 and $0.9 for a few days"). Its 7-day run starts by 2022-05-11.
+  - UST first printed below $0.90 on 2022-05-09 on a secondary chart (DefiLlama's `coingecko:terrausd`). The paper
+    says only "Late on May 9 … the UST price dropped precipitously to $0.75. It hovered between $0.2 and $0.9 for a
+    few days" (Liu, Makarov and Schoar, PDF p.29). On the chart, its 7-day run below 0.90 starts by 2022-05-11.
   - USDN's April 2022 dip lasted 2 days; its durable run below 0.90 starts 2022-12-01.
   - **Disclosed:** to date them, the reader opened DefiLlama's price charts (`coins.llama.fi/chart`) of these two
     coins, before the freeze. Both are in the KNOWN list, their failure was general knowledge, and the rule does not
@@ -40,7 +49,10 @@ carry, with an honest interval.
   | 3.5 | 14.5% | 9.6% | 7.5% |
 
 - The bar 1.52 holds a venue-risk allowance of 0.39 bp a day over cash (`scripts/prove_best_edge.py:44-45`). Using
-  cash (1.13) instead raises each h* by 365 × 0.39 / (10⁴ × L), which is 1.5-2.8 points. Both are reported.
+  cash (1.13) instead raises each h* by 365 × 0.39 / (10⁴ × L), which is 1.5-2.9 points. Both are reported.
+- **The band:** "inside the h* range" means between the table's smallest and largest cells at the bar, 2.6% and
+  14.5% a year (`h_star_band` in the summary). "Below" and "above" are outside it. The Y range is R549's prediction
+  (`experiments/pendle_pt_v1/PREREG.md`, "Predictions and forecast"), not R551's measured 2.76.
 
 ## Data (fetched by `probe` before the freeze, sealed, and hashed at the freeze)
 - `python scripts/run_stable_failure.py probe` fetches every response the run needs into `results/probe/` and prints
@@ -48,7 +60,12 @@ carry, with an honest interval.
   which shares R549's outcomes). The probe is too large to commit (`results/probe/` is ignored by git), so the freeze
   writes one digest over its files (`probe_digest`: name and bytes, sorted) as "Probe sha256" below, and `run`
   refuses a probe that differs. The data is fixed before the rule is frozen, and nothing in it is read until `run`.
-  A coin request that fails is listed by the probe and asked again by a second probe before the freeze.
+  A coin request that fails after `get_json`'s four tries is listed by the probe, and a second probe asks again before
+  the freeze. **The probe of 2026-12-09:** 365 dollar coins, every coin file present, no failed request, 174 MB,
+  prices as 2,166 daily rows of {date, prices: {gecko_id: price}}, coin files with a `tokens` history of {date,
+  circulating: {peggedUSD}} (`docs/reviews/room_20261209/critic2_r550_draft.md` has the printed structure).
+- `run` refuses if any listed dollar coin lacks its coin file, if two dollar coins share a gecko_id, or if a coin body
+  has no supply history (each would otherwise drop a coin silently).
 - `stablecoins.llama.fi/stablecoins` (the list), `/stablecoin/{id}` (each coin's supply history) and
   `/stablecoinprices` (daily prices), per the reader's report from the docs and source
   (`docs/reviews/room_20261209/reader_defillama_stablecoins.md`). The free API publishes no rate limit: a 429 waits
@@ -58,56 +75,121 @@ carry, with an honest interval.
 
 ## Rule
 - **Population: exposure, not a 1 January census** (critic B2). A peggedUSD coin enters on the first day its supply is
-  at least $10m in its own history. Exposure runs to its failure, to a sunset at par or a quote stop at or above 0.90
-  (censored), or to 2026-12-01. Failures are counted per coin-year of exposure.
-- **Failure:** the daily price below $0.90 for at least 7 consecutive days, counted on continuous days across year
-  ends and dated to the run's start. A quote stop whose last quote is below 0.90 is a failure.
-- **Readings** (critic B6): main, a missing day breaks a run; second, the last price carries over gaps of up to 7
-  days. Both are reported. The lower and upper ends of the interval use the reading that gives fewer and more
-  failures respectively.
-- **Unit and issuer** (critic m9): coins are mapped to R549's issuers with R549's `ALIASES` and `merge_shared`. An
-  issuer that fails through two coins fails once.
-- **The book class** (critic B5): R549's type-0 accounting assets, mapped to their base coin by ERC-4626 `asset()` at
-  the latest block (or the SY's underlying), then to a DefiLlama id by address or gecko_id. The map is frozen as a file
-  with its hash before any price is read. The unmapped share is reported.
-- **Coverage, reported before any rate** (critic B3, B4): every known failure with its DefiLlama id and whether it has
-  a series on its failure dates (xUSD, deUSD, sdeUSD, USD0, USR, USDX, UST, USDN); the number of listed coins whose last
-  quote is more than 30 days old; the population share with no price series.
-- **Estimates:** failures ÷ coin-years for the book class and for all peggedUSD coins, each with a cluster bootstrap
-  by issuer (10,000 draws, seed 550) and an exact Poisson (Garwood) interval over the coin-years as the narrower
-  reference. Draft 2 named Clopper-Pearson on the rounded coin-years, which treats an exposure as coin flips.
-- **Exposure under the carry reading** ends where the main reading's does. A coin that fails earlier under the carry
-  reading keeps a little exposure after its failure, so the carry rate is very slightly low. Named, not corrected.
-- **Second event class, a sensitivity** (critic B6): a published redemption floor or halt below 0.90, dated from the
-  primary record (USD0++'s 0.87 floor; Stream's halt). Counted as a trial.
+  at least $10m in its own history.
+- **Exposure counts quoted days only** (second critic, 10-11). A day is exposure in the main reading if the coin has a
+  price that day; in the carry reading, also if the last price is carried (up to 7 days in a row). A day with no
+  quote is not survival:
+  - it is reported as unquoted coin-years;
+  - it breaks a run in the main reading.
+
+  A coin priced from long after its entry adds exposure only from its first quote.
+- **Measured:** at least two quoted days in the window and a series that is not constant. An unmeasured coin adds
+  neither failures nor exposure; its coin-years are reported. UST's set zero is constant, so UST is unmeasured.
+- **Failure:** the daily price below $0.90 for at least 7 consecutive days (quoted, or carried in the carry reading),
+  counted across year ends and dated to the run's start. Each reading's exposure ends at its own failure, on the run's
+  first day (second critic, 6).
+- **Quote stop:** a last quote more than 30 days before 2026-12-01. If that last quote is below 0.90, it is a failure
+  dated there; otherwise the coin is censored there. The days between the last quote and the 30-day mark are
+  unquoted, hence not exposure.
+- **Readings** (critic B6): main and carry. Each has its own estimate and its own two intervals; no envelope is formed
+  (second critic, 7).
+- **Unit: the coin** (DefiLlama's id), for both classes. DefiLlama names no issuer, and R549's issuer labels name the
+  wrappers' protocols, not the base coins' issuers (second critic, 14-20). So draft 2's "an issuer that fails through
+  two coins fails once" is withdrawn. Two coins of one issuer count twice. Named in the pre-mortem.
+- **The book class** (critic B5): the base coins of R549's type-0 accounting assets. The map is frozen:
+  - assets are mapped to their base coin by ERC-4626 `asset()` (`base_map.csv`);
+  - base coins are matched to DefiLlama coins by the `address` field of their coin file, never by symbol (20 symbols
+    repeat among DefiLlama's dollar coins);
+  - the row whose token calls itself Mock-USDG is a test token and is left out, which leaves 52 base addresses;
+  - the unmapped base addresses and their share are reported.
+
+  DefiLlama gives one address per coin, so a coin whose listed address is on another chain stays unmapped.
+- **Known failures, matched by DefiLlama id from the list's metadata:**
+
+  | Coin | Id |
+  |---|---|
+  | UST (Terra) | 3 |
+  | USDN (Neutrino) | 12 |
+  | deUSD (Elixir) | 210 |
+  | USD0 (Usual) | 195 |
+  | USR (Resolv) | 197 |
+  | USDX (Stables Labs) | 214 |
+
+  Stream's xUSD, Elixir's sdeUSD and USD0++ are not in DefiLlama's stablecoin list, and are named as absent.
+- **Coverage, reported before any rate** (critic B3, B4):
+  - each known failure's entry, measured status, first and last quote, and failure day under both readings;
+  - the number of listed coins whose last quote is more than 30 days before the end;
+  - coins with no gecko_id;
+  - unmeasured and unquoted coin-years.
+- **Estimates:** failures ÷ coin-years for the book class and for all dollar coins. Each has two intervals:
+  - a percentile bootstrap over coins (10,000 draws, seed 550), which undercovers when few coins fail (the count of
+    failing coins is reported beside it);
+  - an exact Poisson (Garwood) interval over the coin-years, the narrower reference.
+- **Sensitivities, each a trial:** $1m entry, the 0.95 threshold, and the UST bound. The UST bound counts UST as a
+  failure on 2022-05-11, with its exposure from entry assumed, since the API cannot price it. Draft 2's "second event
+  class" (published floors and halts) is withdrawn: no primary dates were frozen for it.
 
 ## What is reported (no verdict)
-1. The by-year table first: coins, coin-years, failures, the largest issuer's share of the failures.
+1. The by-year table first: quoted coin-years, failures and the failing coins by name.
 2. The coverage table.
 3. The loss rate per coin-year with both intervals, set against the h* table above, in words: "inside", "above" or
    "below" the h* range, with no money consequence.
-4. The sensitivities: $1m entry, 0.95 threshold, the second event class, cash instead of 1.52. Each is a trial.
+4. The sensitivities: $1m entry, 0.95 threshold, the UST bound, cash instead of 1.52. Each is a trial.
 
 ## Forecast (to `registry/forecasts.csv` at the freeze)
-- The lab's prior on the book class's durable-failure rate, assumed: 2-6% a year, from 5-10 known events over an
-  assumed 150-400 coin-years. That overlaps the h* range, which is why no verdict is set.
+- The lab's prior on the book class's durable-failure rate, assumed: 1.3-6.7% a year, from 5-10 known events over
+  an assumed 150-400 coin-years. That overlaps the h* band (2.6-14.5%), which is why no verdict is set.
 - Point forecast, assumed: the main-reading rate for the book class lies inside the h* range with probability 0.6.
 
 ## Pre-mortem: it failed because…
 1. The list dropped the dead coins, so the rate is survivorship-biased low. The coverage table shows it first.
-2. UST and the 2022 cohort are unmeasured (a set zero, no series). Named, not counted as non-failures.
+2. UST and the 2022 cohort are unmeasured (a set zero, no series). Named, not counted as non-failures; the UST
+   bound shows the rate with UST in.
 3. Wrappers did not map to base coins, so the book class is small. The unmapped share is reported.
-4. A repricing like USD0++ sits at 0.87-0.92, near the threshold. The second event class covers it.
-5. Failures cluster (the 2025-11 wave), so the Poisson interval is too narrow. The cluster bootstrap is the main interval.
+4. A repricing like USD0++ sits at 0.87-0.92, near the threshold, and USD0++ is not in the list. The 0.95
+   sensitivity shows the threshold's weight; floors and halts are not counted.
+5. Failures cluster (the 2025-11 wave), and two coins of one issuer count twice. Both intervals are too narrow
+   then; the bootstrap over coins does not model a wave.
+
+## Blind zones (L104)
+- **Failures it cannot see:**
+  - a coin that left DefiLlama's list before the probe (survivorship: the rate is a lower bound);
+  - a coin with no gecko_id (no price);
+  - a coin that failed before reaching $10m supply;
+  - a run shorter than 7 days;
+  - a coin whose quotes stop during its fall, and whose last quote is still at or above 0.90;
+  - a wrapper priced near par while its base coin depegs. The book class is keyed on base coins, which limits this.
+- **False alarms it can raise:** a single bad print below 0.90 as a coin's last quote counts as a quote-stop failure.
+- **Results it cannot return:** a rate per issuer, and a rate before about 2021, since the price rows cover 2,166
+  days (about 5.9 years) to the probe.
+
+## Answers to the second critic (draft 2)
+| Item | Answer |
+|---|---|
+| 5 quote-stop trigger | Written: 30 days before the end, below 0.90 a failure, else censored |
+| 6 carry-only failure | Each reading's exposure ends at its own failure (test) |
+| 7 interval envelope | Withdrawn: each reading has its own intervals |
+| 8 one quote is measured | Measured needs two quoted days and a non-constant series |
+| 10-11 exposure without quotes | Quoted days only; unquoted coin-years reported (test) |
+| 12 missing coin file | `run` refuses (test) |
+| 13 UST unbounded | The UST bound sensitivity (test) |
+| 14-16 issuer and class by symbol | Book class by base address from the coin files; no wrapper symbols; Mock-USDG out |
+| 17 renamed coins | Known failures by DefiLlama id (USDN is id 12 whatever its symbol) |
+| 18-20 ALIASES, issuer dedupe, cluster unit | Withdrawn: the unit is the coin, said so |
+| 21-22 base-map counts, mock | 53 distinct base addresses, 52 without the mock; 50 distinct symbols |
+| 24-25 bootstrap guard, NaN | All-NaN guard; failing-coin count reported; strict JSON |
+| 27 `tokens` key unverified | Checked on three coin files' keys before this draft (metadata); `parse_supply` now raises without it (test) |
+| 29 second probe | One clean probe (no failed request), so no second probe |
+| 30-35 blind zones | Written above |
+| 36 coverage on failure dates | Coverage reports first and last quote and the failure day per reading, not a price on a date |
+| 37 unmapped share | Reported |
+| 38 second event class | Withdrawn |
+| 39 "inside the h* range" | Defined: 2.6-14.5% at the bar |
+| 40 "no price read" | Rewritten: what was read is listed at the top |
+| 41-46 attribution, prior, test count, Y source, rounding | Fixed |
+| 47 tests | 13 tests: quoted exposure, carry exit, UST bound, missing coin file, no history, the probe digest |
 
 ## Open before the freeze
-- The runner (`scripts/run_stable_failure.py`) and its tests: written 2026-12-09, 7 tests including the probe and the
-  computation end to end on fake responses, and the command itself run from a shell (L102). The parsers follow the
-  documented shapes; the probe's structure print checks them before the freeze.
-- The base-coin map: built 2026-12-09 (`experiments/stable_failure_v1/base_map.csv`, ERC-4626 `asset()` and
-  `symbol()` at the latest block, followed up to three levels; no price). 62 type-0 accounting assets of R549 map to
-  53 base coins; 52 are already a base coin, 10 are wrappers. The base symbols are matched to DefiLlama's list by a
-  case-folded symbol rule at run time, so the list is not read before the freeze. Its hash goes into the inputs.
-- Primary records for UST and USDN dates: done (above).
-- A second critic on this draft and the runner (L102).
-- The program-trials count at the freeze.
+- The second critic's report, saved with my checks (`docs/reviews/room_20261209/critic2_r550_draft.md`).
+- A third read of this draft and the runner, then the program-trials count, the freeze with "Probe sha256", and a
+  REGISTERED row R550 (lane family carry_tradfi or vaults, as R549's).

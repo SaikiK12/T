@@ -30,7 +30,14 @@ END = date(2026, 12, 1)
 STALE_DAYS = 30
 B_BOOT, SEED = 10_000, 550
 SENS = {"entry_1m": {"entry": 1e6}, "threshold_095": {"px": 0.95}}
-KNOWN = ["xusd", "deusd", "sdeusd", "usd0", "usr", "usdx", "ust", "ustc", "usdn"]   # symbols, case-folded
+# Known failures, by DefiLlama id (list metadata read 2026-12-09; no supply or price). Stream's xUSD, Elixir's sdeUSD
+# and USD0++ are not in DefiLlama's stablecoin list: named in the coverage table as absent.
+KNOWN = {"UST (Terra)": "3", "USDN (Neutrino)": "12", "deUSD (Elixir)": "210", "USD0 (Usual)": "195",
+         "USR (Resolv)": "197", "USDX (Stables Labs)": "214"}
+KNOWN_ABSENT = ["xUSD (Stream)", "sdeUSD (Elixir)", "USD0++ (Usual)"]
+# The bound for a known failure the API cannot price: UST's price is a set zero (`finalRes["terrausd"] = 0`). Its run
+# below 0.90 for 7 days starts by 2022-05-11 (docs/reviews/room_20261209/reader_ust_usdn.md: paper p.29 and a chart).
+FAILURE_DATES = {"3": date(2022, 5, 11)}
 BAR, CASH = 1.52, 1.13
 Y_RANGE, L_RANGE = (2.2, 2.8, 3.5), (0.5, 0.75, 0.97)
 
@@ -56,12 +63,15 @@ def parse_list(body):
 
 
 def parse_supply(body, peg="peggedUSD"):
-    """{day: USD supply} from /stablecoin/{id}: the first list of dated rows that carries circulating[peg]."""
+    """{day: USD supply} from /stablecoin/{id}: the first list of dated rows that carries circulating[peg]. A body with
+    none of the known keys raises: a silent {} would drop the coin (second critic, 12 and 27)."""
     rows = None
     for key in ("tokens", "totalCirculating", "history"):
         if isinstance(body, dict) and isinstance(body.get(key), list):
             rows = body[key]
             break
+    if rows is None:
+        raise ValueError(f"no supply history in the coin body (keys {sorted(body)[:20] if isinstance(body, dict) else type(body)})")
     out = {}
     for r in rows or []:
         c = r.get("circulating") or r.get("totalCirculating") or {}
@@ -87,48 +97,73 @@ def constant(px):
     return len(px) > 1 and len(set(px.values())) == 1
 
 
-def coin_record(coin, supply, px, entry=ENTRY_USD, thr=FAIL_PX, end=END):
-    """Exposure, failure and censoring of one coin under both readings. px is {day: price} or {}."""
-    rec = {"id": coin["id"], "symbol": coin["symbol"], "gecko_id": coin["gecko_id"], "entry": "", "exit": "",
-           "years": 0.0, "fail_main": 0, "fail_carry": 0, "fail_day_main": "", "fail_day_carry": "",
-           "censor": "", "measured": int(bool(px) and not constant(px)), "last_quote": ""}
+def coin_record(coin, supply, px, entry=ENTRY_USD, thr=FAIL_PX, end=END, bound=False):
+    """Exposure, failure and censoring of one coin under both readings. px is {day: price} or {}.
+
+    Exposure counts only days with a quote (main reading) or a quote or a carried day (carry reading): a day with no
+    quote is not survival (second critic, 10-11). Each reading stops at its own failure, dated to the run's start.
+    A quote stop is a last quote more than STALE_DAYS before END: a failure if that quote is below the threshold,
+    otherwise a censoring. `bound` counts a known failure the API cannot price (FAILURE_DATES) at its primary date.
+    """
+    rec = {"id": coin["id"], "symbol": coin["symbol"], "gecko_id": coin["gecko_id"], "entry": "", "exit_main": "",
+           "years_main": 0.0, "years_carry": 0.0, "unquoted_years": 0.0, "fail_main": 0, "fail_carry": 0,
+           "fail_day_main": "", "fail_day_carry": "", "censor": "", "measured": 0, "first_quote": "",
+           "last_quote": "", "_days_main": []}
     start = next((d for d in sorted(supply) if supply[d] >= entry and d < end), None)
     if start is None:
         return rec
     rec["entry"] = start
+    window = sorted(d for d in px if start <= d < end)
+    rec["measured"] = int(len(window) >= 2 and not constant(px))
+    if window:
+        rec["first_quote"], rec["last_quote"] = window[0], window[-1]
     if not rec["measured"]:
-        rec.update(exit=end, years=(end - start).days / 365.0, censor="unmeasured")
+        fd = FAILURE_DATES.get(coin["id"]) if bound else None
+        if fd and start <= fd < end:      # the bound: a known failure counted at its primary date, exposure assumed
+            yrs = (fd - start).days / 365.0
+            rec.update(measured=1, fail_main=1, fail_carry=1, fail_day_main=fd, fail_day_carry=fd, exit_main=fd,
+                       years_main=yrs, years_carry=yrs, censor="bound (primary date, assumed exposure)",
+                       _days_main=[start + timedelta(days=i) for i in range((fd - start).days)])
+        else:
+            rec.update(exit_main=end, censor="unmeasured", unquoted_years=(end - start).days / 365.0)
         return rec
-    days = [d for d in sorted(px) if start <= d < end]
-    last = max(days) if days else None
-    rec["last_quote"] = last or ""
+    last = window[-1]
+    stop_quote = last if (end - last).days > STALE_DAYS else None
     for reading in ("main", "carry"):
-        run, run_start, prev = 0, None, None
+        run, run_start, prev, carried, days = 0, None, None, 0, []
         d = start
         while d < end:
             p = px.get(d)
-            if p is None and reading == "carry" and prev is not None and prev[1] <= CARRY_DAYS:
-                p, prev = prev[0], (prev[0], prev[1] + 1)
-            elif p is not None:
-                prev = (p, 1)
-            if p is not None and p < thr:
-                run, run_start = run + 1, run_start or d
-                if run >= FAIL_DAYS:
-                    rec[f"fail_{reading}"], rec[f"fail_day_{reading}"] = 1, run_start
-                    break
-            else:
+            if p is not None:
+                prev, carried = p, 0
+            elif reading == "carry" and prev is not None and carried < CARRY_DAYS:
+                p, carried = prev, carried + 1
+            if p is None:                       # no quote: not exposure, and the run breaks
                 run, run_start = 0, None
+            else:
+                days.append(d)
+                if p < thr:
+                    run, run_start = run + 1, run_start or d
+                    if run >= FAIL_DAYS:
+                        rec[f"fail_{reading}"], rec[f"fail_day_{reading}"] = 1, run_start
+                        break
+                else:
+                    run, run_start = 0, None
             d += timedelta(days=1)
-    stop = rec["fail_day_main"] or end
-    if not rec["fail_main"] and last is not None and (end - last).days > STALE_DAYS:
-        if px[last] < thr:   # a quote stop below the threshold is a failure
-            rec.update(fail_main=1, fail_day_main=last)
-            rec.update(fail_carry=1, fail_day_carry=rec["fail_day_carry"] or last)
-        else:
-            rec["censor"] = "quote stop at or above the threshold"
-        stop = last
-    rec["exit"] = stop
-    rec["years"] = max(0, (stop - start).days) / 365.0
+        stop = rec[f"fail_day_{reading}"] or end
+        if not rec[f"fail_{reading}"] and stop_quote is not None:
+            stop = stop_quote
+            if px[stop_quote] < thr:            # a quote stop below the threshold is a failure
+                rec[f"fail_{reading}"], rec[f"fail_day_{reading}"] = 1, stop_quote
+        keep_stop = not rec[f"fail_{reading}"] and stop == stop_quote   # a censoring quote stop is a survived day
+        days = [x for x in days if x < stop or (x == stop and keep_stop)]
+        rec[f"years_{reading}"] = len(days) / 365.0
+        if reading == "main":
+            rec["_days_main"], rec["exit_main"] = days, stop
+            span = (stop - start).days + (1 if keep_stop else 0)
+            rec["unquoted_years"] = max(0, span - len(days)) / 365.0
+    if not rec["fail_main"] and stop_quote is not None:
+        rec["censor"] = "quote stop at or above the threshold"
     return rec
 
 
@@ -144,17 +179,18 @@ def poisson_exact(k, t, a=0.05):
 
 
 def rate(recs, reading="main"):
-    yrs = sum(r["years"] for r in recs if r["measured"])
+    yrs = sum(r[f"years_{reading}"] for r in recs if r["measured"])
     k = sum(r[f"fail_{reading}"] for r in recs if r["measured"])
     return k, yrs, (k / yrs if yrs else float("nan"))
 
 
-def cluster_boot(recs, key="issuer", reading="main", b=B_BOOT, seed=SEED):
+def cluster_boot(recs, key="id", reading="main", b=B_BOOT, seed=SEED):
+    """Percentile bootstrap over coins (the unit: DefiLlama names no issuer). With few failing coins it undercovers."""
     import numpy as np
     g = defaultdict(lambda: [0.0, 0])
     for r in recs:
         if r["measured"]:
-            g[r[key]][0] += r["years"]
+            g[r[key]][0] += r[f"years_{reading}"]
             g[r[key]][1] += r[f"fail_{reading}"]
     if not g:
         return None
@@ -163,6 +199,8 @@ def cluster_boot(recs, key="issuer", reading="main", b=B_BOOT, seed=SEED):
     idx = rng.integers(0, len(a), (b, len(a)))
     yrs, k = a[idx, 0].sum(axis=1), a[idx, 1].sum(axis=1)
     draws = k / np.where(yrs > 0, yrs, np.nan)
+    if np.isnan(draws).all():
+        return None
     return float(np.nanquantile(draws, 0.025)), float(np.nanquantile(draws, 0.975))
 
 
@@ -171,62 +209,65 @@ def estimate(recs):
     for reading in ("main", "carry"):
         k, yrs, r = rate(recs, reading)
         out[reading] = {"failures": k, "coin_years": yrs, "rate": r, "poisson95": poisson_exact(k, yrs),
+                        "n_failing_coins": k,
                         "cluster95": cluster_boot(recs, reading=reading)}
     return out
 
 
 def by_year(recs):
+    """Coin-years (quoted days, main reading) and failures by calendar year."""
     rows = []
-    years = sorted({y for r in recs if r["entry"] for y in range(r["entry"].year, (r["exit"] or END).year + 1)})
+    years = sorted({d.year for r in recs if r["measured"] for d in r["_days_main"]} |
+                   {r["fail_day_main"].year for r in recs if r["fail_main"]})
     for y in years:
-        a, z = date(y, 1, 1), date(y + 1, 1, 1)
-        cy, fails, iss = 0.0, 0, Counter()
-        for r in recs:
-            if not (r["entry"] and r["measured"]):
-                continue
-            lo, hi = max(r["entry"], a), min(r["exit"] or END, z)
-            cy += max(0, (hi - lo).days) / 365.0
-            if r["fail_main"] and a <= r["fail_day_main"] < z:
-                fails += 1
-                iss[r["issuer"]] += 1
-        rows.append({"year": y, "coin_years": round(cy, 2), "failures_main": fails,
-                     "rate_main": (fails / cy) if cy else "",
-                     "largest_issuer_share": (max(iss.values()) / fails) if fails else 0.0,
-                     "largest_issuer": iss.most_common(1)[0][0] if fails else ""})
+        cy = sum(sum(1 for d in r["_days_main"] if d.year == y) for r in recs if r["measured"]) / 365.0
+        fails = [r for r in recs if r["measured"] and r["fail_main"] and r["fail_day_main"].year == y]
+        rows.append({"year": y, "coin_years": round(cy, 2), "failures_main": len(fails),
+                     "rate_main": (len(fails) / cy) if cy else "",
+                     "failed": ";".join(sorted(f"{r['symbol']}:{r['id']}" for r in fails))})
     return rows
 
 
 # ---------------------------------------------------------------- the run
-def load_book_symbols(path=LANE / "base_map.csv"):
+def load_book_addresses(path=LANE / "base_map.csv"):
+    """The book class: the base coins of R549's type-0 accounting assets, by address (not symbol: 20 symbols repeat
+    among DefiLlama's dollar coins). The row whose token calls itself Mock-USDG is a test token and is left out."""
     with open(path) as f:
         rows = list(csv.DictReader(f))
-    return {r["base_symbol"].lower(): r["issuer"] for r in rows} | {r["asset"].lower(): r["issuer"] for r in rows}
+    return {r["base_addr"].lower() for r in rows
+            if r["base_addr"] and "mock" not in (r["asset"] + r["base_symbol"]).lower()}
 
 
-def compute(coins, supplies, prices, book, entry=ENTRY_USD, thr=FAIL_PX):
+def compute(coins, supplies, prices, book, addresses=None, entry=ENTRY_USD, thr=FAIL_PX, bound=False):
+    """`book` is a set of base addresses; `addresses` maps a coin id to its address (from its coin file)."""
+    addresses = addresses or {}
     recs = []
     for c in coins:
         if c["peg"] != "peggedUSD":
             continue
-        r = coin_record(c, supplies.get(c["id"], {}), prices.get(c["gecko_id"], {}) if c["gecko_id"] else {},
-                        entry, thr)
-        sym = c["symbol"].lower()
-        r["book"] = int(sym in book)
-        r["issuer"] = book.get(sym, "llama:" + c["id"])
+        r = coin_record(c, supplies[c["id"]], prices.get(c["gecko_id"], {}) if c["gecko_id"] else {},
+                        entry, thr, bound=bound)
+        r["address"] = (addresses.get(c["id"]) or "").lower()
+        r["book"] = int(bool(r["address"]) and r["address"] in book)
         recs.append(r)
     entered = [r for r in recs if r["entry"]]
-    syms = defaultdict(list)
-    for r in recs:
-        syms[r["symbol"].lower()].append(r)
-    cover = {k: [{"id": r["id"], "entered": bool(r["entry"]), "measured": r["measured"], "fail_main": r["fail_main"],
-                  "fail_day": str(r["fail_day_main"])} for r in syms.get(k, [])] for k in KNOWN}
-    stale = sum(1 for r in entered if r["last_quote"] and (END - r["last_quote"]).days > STALE_DAYS)
+    by_id = {r["id"]: r for r in recs}
+    cover = {name: ({k: str(by_id[i][k]) for k in ("id", "symbol", "gecko_id", "entry", "measured", "first_quote",
+                                                     "last_quote", "fail_main", "fail_day_main", "fail_carry",
+                                                     "fail_day_carry", "censor")} if i in by_id else "not listed")
+             for name, i in KNOWN.items()}
+    cover.update({name: "not in DefiLlama's stablecoin list" for name in KNOWN_ABSENT})
+    found = {r["address"] for r in recs if r["address"]}
+    stale = sum(1 for r in recs if r["last_quote"] and (END - r["last_quote"]).days > STALE_DAYS)
     return recs, {
         "n_coins_peggedUSD": len(recs), "n_entered": len(entered),
+        "n_no_gecko_id": sum(1 for r in recs if not r["gecko_id"]),
         "n_unmeasured": sum(1 for r in entered if not r["measured"]),
-        "unmeasured_share_of_coin_years": (sum(r["years"] for r in entered if not r["measured"]) /
-                                           sum(r["years"] for r in entered)) if entered else None,
-        "n_stale_quote": stale, "known_failures": cover,
+        "unmeasured_coin_years": sum(r["unquoted_years"] for r in entered if not r["measured"]),
+        "unquoted_coin_years_measured_coins": sum(r["unquoted_years"] for r in entered if r["measured"]),
+        "n_stale_quote_listed": stale, "known_failures": cover,
+        "book_base_coins": len(book), "book_unmapped": sorted(book - found),
+        "book_unmapped_share": (len(book - found) / len(book)) if book else None,
         "book": {"n": sum(1 for r in entered if r["book"]), **estimate([r for r in entered if r["book"]])},
         "all": {"n": len(entered), **estimate(entered)},
     }
@@ -249,27 +290,49 @@ def run(lane=LANE):
     m = re.search(r"Probe sha256: `([0-9a-f]{64})`", prereg.read_text(encoding="utf-8"))
     if not m or probe_digest(probe) != m.group(1):
         raise SystemExit("the probe differs from the one hashed at the freeze (or the PREREG names none)")
-    coins = parse_list(json.loads((probe / "list.json").read_text()))
-    supplies = {p.stem.split("_", 1)[1]: parse_supply(json.loads(p.read_text())) for p in probe.glob("coin_*.json")}
+    coins = [c for c in parse_list(json.loads((probe / "list.json").read_text())) if c["peg"] == "peggedUSD"]
+    missing = [c["id"] for c in coins if not (probe / f"coin_{c['id']}.json").exists()]
+    if missing:   # a dropped coin would vanish from the rate (second critic, 12)
+        raise SystemExit(f"{len(missing)} peggedUSD coins have no coin file: {missing[:20]}")
+    gecko = [c["gecko_id"] for c in coins if c["gecko_id"]]
+    if len(gecko) != len(set(gecko)):
+        raise SystemExit("two dollar coins share a gecko_id: their prices cannot be told apart")
+    bodies = {c["id"]: json.loads((probe / f"coin_{c['id']}.json").read_text()) for c in coins}
+    supplies = {i: parse_supply(b) for i, b in bodies.items()}
+    addresses = {i: (b.get("address") or "") if isinstance(b.get("address"), str) else "" for i, b in bodies.items()}
     prices = parse_prices(json.loads((probe / "prices.json").read_text()))
-    book = load_book_symbols(lane / "base_map.csv")
-    recs, s = compute(coins, supplies, prices, book)
-    s["sensitivity"] = {k: compute(coins, supplies, prices, book, v.get("entry", ENTRY_USD), v.get("px", FAIL_PX))[1]
-                        for k, v in SENS.items()}
+    book = load_book_addresses(lane / "base_map.csv")
+    recs, s = compute(coins, supplies, prices, book, addresses)
+    s["sensitivity"] = {k: compute(coins, supplies, prices, book, addresses, v.get("entry", ENTRY_USD),
+                                   v.get("px", FAIL_PX))[1] for k, v in SENS.items()}
+    s["sensitivity"]["ust_bound"] = compute(coins, supplies, prices, book, addresses, bound=True)[1]
     s["h_star_bar"], s["h_star_cash"] = h_table(BAR), h_table(CASH)
+    s["h_star_band"] = [min(s["h_star_bar"].values()), max(s["h_star_bar"].values())]
     res = lane / "results"
     rows = by_year([r for r in recs if r["entry"]])
     with open(res / "by_year.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]) if rows else ["year"], lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+    cols = [k for k in recs[0] if not k.startswith("_")]
     with open(res / "coins.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(recs[0]), lineterminator="\n")
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(recs)
-    (res / "summary.json").write_text(json.dumps(s, indent=1, default=str))
-    print(json.dumps({k: s[k] for k in ("n_entered", "n_unmeasured", "n_stale_quote")}, default=str))
+    (res / "summary.json").write_text(json.dumps(clean(s), indent=1, default=str, allow_nan=False))
+    print(json.dumps({k: s[k] for k in ("n_entered", "n_unmeasured", "n_stale_quote_listed")}, default=str))
     return s
+
+
+def clean(x):
+    """NaN and infinities become null, so summary.json is strict JSON (second critic, 25)."""
+    if isinstance(x, dict):
+        return {k: clean(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)):
+        return [clean(v) for v in x]
+    if isinstance(x, float) and not math.isfinite(x):
+        return None
+    return x
 
 
 def probe_digest(probe_dir):
