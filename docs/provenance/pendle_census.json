@@ -1,0 +1,35 @@
+{
+"folder": "data/pendle_census",
+"source": "Blockscout getLogs (5 Pendle factories, CreateNewMarket) and /api/v2/tokens; api-v2.pendle.finance markets/all (Ethereum) and historical-data status only (no series kept); keyless",
+"script": "scripts/pendle_census.py --out data/pendle_census --pause 1.0 (2026-12-09); lists_20261209.json saved in the session",
+"recorded_utc": "2026-12-09T00:19:38Z",
+"excluded": [],
+"files": 3,
+"bytes": 914085,
+"combined_sha256": "e65d5a7c413d4da3340a7dc15c35da6d5e87548ac36ad33eae5bbcad3ee46448",
+"subfolders": {
+".": {
+"files": 3,
+"bytes": 914085
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "census_20261209.csv",
+"bytes": 184716,
+"sha256": "f7feb6cb34cdabd40d81803a3c3c8f85467a0c1c8f258f7e57476e98c6b078a8"
+},
+{
+"path": "factory_logs_20261209.json",
+"bytes": 510635,
+"sha256": "77d28acc61bce0ef3004799c6bda49ba27348f83c896efd025edbdb475887e21"
+},
+{
+"path": "lists_20261209.json",
+"bytes": 218734,
+"sha256": "b14434c62881e20e34011ccf7f56a04127a35470e053231629f1f0866dd3f9a7"
+}
+]
+}

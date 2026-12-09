@@ -11,6 +11,30 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L100 · 2026-12-09 · A frame step nearly carried the outcome in; one error code had two meanings
+- **What happened.**
+  - **The near-peek.** After the Pendle census I wrote, in the dossier and in STATUS, that the PREREG would "name each
+    flagged stablecoin asset's state at its expiry, from a primary source, before any series is read". An asset's
+    state at expiry is the test's outcome.
+    - I caught it while choosing the next reading task, before anything was read.
+    - The fixed design enters every flagged market at the filter's floor. It prices each one at run time with its
+      asset's USD price at expiry, so a healthy asset costs nothing and a failed one costs its loss
+      (`docs/methods/pendle_pt.md`, census section).
+  - **Two meanings behind one code.** Of the 122 unlisted markets that answer 404:
+    - 118 say "market is unsafe";
+    - 4 say "Market with id … not found".
+    - "Unsafe" itself is not "failed": it covers sUSDe, USDS and test markets ("What????", "PTEST") as well as sdeUSD.
+  - **CI's first push run.** It found the one gap the local gate could not: `requests` was absent from CI's lock. That
+    lock is frozen, so the fix was a second lock, not an edit.
+- **What surprised me.** The near-peek came dressed as rigour: "from a primary source, before any series" sounded like
+  care. The test of a frame step is whether it reads any quantity the result depends on, not where the reading comes
+  from.
+- **What I do differently.**
+  - Before the freeze, each step names what it reads. Anything dated at or after the event the test measures (an
+    expiry, a failure, a maturity) waits for the run.
+- **CLAUDE.md:** none. This is the first time for this class. "Register before measuring" already covers it; I had
+  not seen that a reading plan was a measurement.
+
 ## L099 · 2026-12-09 · Twice in two days I quoted M508 for what it does not say; and the critic found three overclaims on Kraken
 - **What happened.**
   - **M508, twice.**

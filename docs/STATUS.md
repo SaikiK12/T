@@ -36,8 +36,10 @@
   - PT Pendle tenus à l'échéance (GE2) : un relevé quotidien de tous les marchés tourne depuis le 08-12 (branche
     `claude/pendle-data`). L'API ne sert pas l'historique des marchés marqués « market is unsafe ». Les journaux des
     usines de Pendle les listent tous (699 marchés sur Ethereum), et un nœud d'archive gratuit sert leur état passé :
-    on peut donc les reconstruire ([dossier](methods/pendle_pt.md)). Un recensement tourne le 09-12, puis vient un
-    gel avec une borne de pire cas pour les marchés marqués.
+    on peut donc les reconstruire ([dossier](methods/pendle_pt.md)). Le recensement du 09-12 compte 403 marchés de
+    stablecoins, dont 72 marqués. La marque « unsafe » ne veut pas dire « en faillite » : elle couvre aussi sUSDe,
+    USDS et des marchés de test. Le test gelé valorisera chaque marché marqué au prix de son actif à l'échéance, sans
+    supposer de faillite.
 - **09-12-2026, Kraken relu par un critique :** aucun blocage au niveau d'intérêt de Binance (1,25e-5 par heure),
   mais d'autres concentrations ne sont pas examinées (OPN). Les plafonds sont propres à chaque contrat : la plupart
   passent de ±0,25 % à ±0,5 % par heure à partir du 02-06, et DEXE atteint 2 % par heure en juillet

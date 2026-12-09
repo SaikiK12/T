@@ -137,7 +137,7 @@ skipped.** These are the first failures on record. No push ran the suite for two
   not a fix. The first CI run on a push (00:06 UTC) ran 3,658 tests with 2 import errors. `requests` was missing from
   CI's locked environment, and two frozen fetch scripts import it at module level. A frozen PREREG hashes
   `requirements-test.lock`, so `requests` and its four dependencies get their own hashed lock (`requirements-net.lock`),
-  which `checks.yml` installs after the first.
+  which `checks.yml` installs after the first. The next push (61ab02538) ran green: run 48194455493.
 
 ### P0-4. Frozen files were edited, by both agents (V)
 - **What happened.**

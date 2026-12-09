@@ -86,6 +86,38 @@ found (arXiv 2610.34930, read in its data and trading sections), and the lab's M
   2. A PREREG for rungs a and b together, with the census as the frozen universe.
   3. On-chain state only for the flagged markets that matured after their asset's failure.
 
+### The census, 2026-12-09 (a frame: no price, rate or return read)
+`data/pendle_census/census_20261209.csv` (`docs/provenance/pendle_census.json`), from `scripts/pendle_census.py`. The
+summary is `scripts/pendle_census_summary.py`, which applies the class rule below.
+
+| | Markets |
+|---|---|
+| Created by the five Ethereum factories | 699 (none in two factories) |
+| Listed by Pendle (`isActive` true or false), all with history | 522 |
+| Unlisted, with history | 55 |
+| Unlisted, 404 "market is unsafe" | 118 |
+| Unlisted, 404 "Market with id … not found" (a second 404 meaning) | 4 |
+| Stablecoin class (listed 301, unlisted 102); 6 unclassed (no PT symbol came back) | 403 |
+| Stablecoin markets by expiry year: 2024 / 2025 / 2026 / 2027 | 32 / 158 / 168 / 45 |
+| … of which flagged (404) | 3 / 34 / 26 / 9 |
+
+- **Against M508 (11-11):** 668 markets, 160 unlisted, 48 with history, 112 × 404. Today: 699, 177, 55, 122. Every
+  count grew, which fits new markets. Whether the 112 are a subset of today's 122 is not checked: M508 kept no list.
+- **"Unsafe" is not "failed".**
+  - The 72 flagged stablecoin markets include sdeUSD and USD0++. sdeUSD fell to 0.0027 on 2025-11-15 (the scout's
+    DefiLlama read; M508: "paused and compensated"). USD0++ is in the reader's incident list for 2025-01, which
+    has not been checked on a primary source.
+  - They also include healthy assets: sUSDS 3, sUSDe 3, USDe 1, USDS 1.
+  - Among the others are test or spam markets ("What????" 4, "PTEST" 3).
+  - So the flag mixes failures with markets Pendle never vetted. The bound in route (i) cannot treat every flagged
+    market as a failure.
+  - Nor can the PREREG look each asset up before the freeze: an asset's state at expiry is the outcome. The bound
+    enters every flagged stablecoin market at the filter's floor (implied 8%, full stake). It values each one at run
+    time with its accounting asset's USD price at expiry, so a healthy asset costs nothing and a failed one costs its
+    loss.
+  - An unlisted market's accounting asset is not in the API's lists. The PREREG fixes how it is read (the SY
+    contract's asset info on the archive node, or the PT symbol) before any price is read.
+
 ### Design notes for the rung a+b PREREG (draft, not frozen, 2026-12-09)
 - **Universe.** The census, frozen as a file hash: Ethereum, the five factories, expiry before the read date, and a
   stablecoin accounting asset.
