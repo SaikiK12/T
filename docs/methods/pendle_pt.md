@@ -225,13 +225,17 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
   - an E gate for gaps of 7 or more;
   - a sensitivity re-decision for gaps of 1 to 6;
   - a diff against R549's own statuses.
-- **Result: OPEN** (`experiments/pendle_pt_fix_v1/FINDINGS.md`).
-  - Promised 2.76 bp a day; reading 2 kept +0.84 (1x), reading 1 −14.36.
-  - Reading 1 is mostly 29 exits with no price, valued at 0, whose accounting value is 0.97-1.00.
+- **Result: OPEN** (`experiments/pendle_pt_fix_v1/FINDINGS.md`, after its critic).
+  - Promised 2.76 bp a day. Reading 2 kept +0.84 at 1x; its bootstrap by issuer gives 90% −1.88 to +2.71, so it
+    cannot be told from cash or the bar.
+  - Filter-entered markets (143) kept +2.03 and flag-bound ones (60, delisted from the API) −2.55, so the sign turns
+    on the delisted markets.
+  - Reading 1 (−14.36) is mostly 29 exits with no price, valued at 0. Reading 2 puts 11 of them at par by default.
   - Priced losses: 6 positions on 4 issuers, all in the November 2025 wave.
   - No forward lane is earned (R552 not opened).
+  - The deciding observation is a second exit price (an on-chain DEX quote) for the unpriced and flagged markets.
 - **Rung status:**
-  - a+b answered at this filter for 2024-2026 Ethereum: below cash on the generous reading.
+  - a+b: OPEN at this filter for 2024-2026 Ethereum, the point under cash and the bar but inside the noise.
   - c (forward) not earned.
   - d (R550, the population failure rate) is next.
   - e is new: select issuers by a hazard fitted on R550's population, then replay. Register row PT1.

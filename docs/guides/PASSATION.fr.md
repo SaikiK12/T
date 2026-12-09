@@ -69,18 +69,28 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
   jamais être atteint.
 
 ## 5. Ce qui reste ouvert (où reprendre)
-- **R549, les PT Pendle tenus à l'échéance** : gelé le 09-12 (`PREREG.md`, sha 09bbd60d) et lancé le même jour.
-  Verdict **ARTEFACT** (`experiments/pendle_pt_v1/FINDINGS.md`) : sur 53 marchés, l'indice de Pendle était lu dans
-  une autre unité, et le rendement affiché (10¹³ pb par jour) ne veut rien dire. Ne jamais le relancer.
-  - **R551 le refait avec la seule correction d'unité** (`experiments/pendle_pt_fix_v1/`). Ma première correction,
-    par les décimales, était fausse sur deux contrats (L103) : l'unité est maintenant mesurée à l'entrée de chaque
-    position.
-  - Si `PREREG.md` manque dans ce dossier, R551 n'est pas encore gelé : il reste `DRAFT.md`, un critique, le gel
-    (`lab.prereg.freeze`), une ligne R551 au registre, puis `python scripts/run_pendle_pt_fix.py run`.
-  - Si `PREREG.md` existe mais pas `results/summary.json`, la lecture s'est arrêtée en route (souvent une limite de
-    débit d'une API) : `python scripts/run_pendle_pt_fix.py resume`, depuis la racine du dépôt.
-  - L'étape suivante (rung d) est le taux de faillite des émetteurs de stablecoins à rendement, sur des centaines
-    d'émetteurs (DefiLlama). Son brouillon est `experiments/stable_failure_v1/DRAFT.md`. Il n'est lu qu'après R549.
+- **Les PT Pendle tenus à l'échéance (R549, puis R551) : verdict OUVERT.**
+  - R549 est un ARTEFACT (unités ; ne jamais le relancer). R551 le refait avec la seule correction d'unité. Il a été
+    gelé le 09-12 après deux critiques et a tourné une fois ([FINDINGS](../../experiments/pendle_pt_fix_v1/FINDINGS.md),
+    relu par un troisième critique).
+  - Le filtre de l'agent (PT de stablecoins sur Ethereum, taux ≥ 8 %) promettait 2,76 pb par jour.
+  - La lecture 2 en garde 0,84 (0,17 € par jour sur 2 000 €). Son intervalle à 90 % (−1,88 à +2,71) contient le
+    cash et la barre : on ne peut pas trancher.
+  - Les marchés qui ont un historique gardent +2,03 pb, ceux que l'API ne liste plus −2,55 : le signe dépend d'eux.
+    Les faillites de novembre 2025 (Stream, Elixir, Yala, YieldFi) font les pertes visibles.
+  - La lecture stricte (−14,4) compte à zéro 29 sorties sans prix. La lecture 2 en met 11 au pair, par défaut.
+  - **Pas de lane papier R552** : le PREREG de R549 la réservait à un « prometteur ». Le relevé Pendle quotidien
+    continue seul (branche `claude/pendle-data`).
+  - Ce qui trancherait : un second prix de sortie (une cotation DEX à l'échéance) pour les 29 sorties sans prix et
+    les marchés retirés de l'API.
+  - La suite : le taux de faillite mesuré par R550, puis un choix des émetteurs selon ce risque (ligne PT1 du
+    registre).
+- **R550, le taux de faillite des stablecoins** (`experiments/stable_failure_v1/`) : une mesure, sans verdict d'argent.
+  - La sonde est faite (365 stablecoins en dollars, 174 Mo, hors du dépôt).
+  - Si `PREREG.md` manque, il reste : le second critique, le gel avec la ligne « Probe sha256 », une ligne R550 au
+    registre, puis `python scripts/run_stable_failure.py run`.
+  - `run` refuse une sonde différente de celle gelée. Sur un nouveau conteneur, la sonde doit être refaite, et son
+    empreinte changera : il faut alors un nouveau gel.
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
   `docs/reviews/self_review_20261209.md`.

@@ -44,8 +44,13 @@
     supposer de faillite.
     - **R549 est un ARTEFACT** ([FINDINGS](../experiments/pendle_pt_v1/FINDINGS.md)) : sur 53 marchés l'indice
       de Pendle était lu dans une autre unité, et le rendement affiché ne veut rien dire. R551 le refait avec la
-      seule correction d'unité, mesurée à l'entrée de chaque position ([dossier](../experiments/pendle_pt_fix_v1/)) ;
-      ma première correction, par les décimales, était fausse sur deux contrats (L103).
+      seule correction d'unité, mesurée à l'entrée de chaque position. Ma première correction, par les décimales,
+      était fausse sur deux contrats (L103).
+    - **R551 (09-12) : OUVERT** ([FINDINGS](../experiments/pendle_pt_fix_v1/FINDINGS.md), relu par un critique).
+      - Promis 2,76 pb par jour ; la lecture 2 garde 0,84 pb (0,17 € par jour sur 2 000 €). Son intervalle à 90 %
+        va de −1,88 à +2,71, ce qui ne se distingue ni du cash (1,13) ni de la barre (1,52).
+      - Les marchés avec historique gardent +2,03, ceux que l'API ne liste plus −2,55 : le signe dépend d'eux.
+      - Pas de lane papier R552 (réservée à un « prometteur »).
     - Le test R549 est gelé le 09-12 après deux critiques (PREREG, sha 09bbd60d) et tourne le même jour
       ([PREREG](../experiments/pendle_pt_v1/PREREG.md)). Le second critique a trouvé cinq erreurs de plus, toutes en
       faveur de l'edge (L102). Le remboursement suit le code de Pendle : un PT se
