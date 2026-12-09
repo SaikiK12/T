@@ -1,0 +1,15 @@
+# conservation_check.py, run 2026-12-09 ~15:30 UTC at the latest block (all markets matured).
+# SYheld/SYowed = SY.balanceOf(YT) / (PT.totalSupply() * 1e18 / index), raw units (SYUtils.assetToSy).
+# "1 PT -> x SY -> y token" = 10^PTdecimals raw PT units through assetToSy, then SY.previewRedeem.
+    S*USDT sy/pt/tok dec 6/6/6 idx_raw 1.001e+18 PTsupply 6599 SYheld/SYowed 1 | 1 PT -> 0.9987 SY -> 0.998701 S*USDT
+  aEthUSDT sy/pt/tok dec 6/6/6 idx_raw 1.185e+18 PTsupply 337.1 SYheld/SYowed 1.099 | 1 PT -> 0.8435 SY -> 0.999999 aEthUSDT
+      sDAI sy/pt/tok dec 18/18/18 idx_raw 1.184e+18 PTsupply 3515 SYheld/SYowed 1.088 | 1 PT -> 0.8446 SY -> 0.8446065422046726 sDAI
+      sDAI sy/pt/tok dec 18/18/18 idx_raw 1.184e+18 PTsupply 190.8 SYheld/SYowed 1.413 | 1 PT -> 0.8446 SY -> 0.844606538212229 sDAI
+     fUSDC sy/pt/tok dec 8/6/8 idx_raw 2.357e+14 PTsupply 5 SYheld/SYowed 1.153 | 1 PT -> 42.42 SY -> 42.42423495 fUSDC
+     fUSDC sy/pt/tok dec 8/6/8 idx_raw 2.357e+14 PTsupply 646.2 SYheld/SYowed 1.106 | 1 PT -> 42.42 SY -> 42.42423427 fUSDC
+   ctsUSDe sy/pt/tok dec 27/18/27 idx_raw 1.188e+09 PTsupply 2.659e+04 SYheld/SYowed 1.153 | 1 PT -> 0.8414 SY -> 0.8414499483154515 ctsUSDe
+    ctUSDe sy/pt/tok dec 27/18/27 idx_raw 1e+09 PTsupply 50.21 SYheld/SYowed 1 | 1 PT -> 1 SY -> 1.0 ctUSDe
+      mMEV sy/pt/tok dec 18/6/18 idx_raw 1.168e+06 PTsupply 0.02136 SYheld/SYowed 1.143 | 1 PT -> 0.8563 SY -> 0.8563022130274394 mMEV
+     mEDGE sy/pt/tok dec 18/6/18 idx_raw 1.161e+06 PTsupply 0.01635 SYheld/SYowed 1.149 | 1 PT -> 0.8615 SY -> 0.8614792977909947 mEDGE
+  xSolvBTC sy/pt/tok dec 18/8/18 idx_raw 1e+18 PTsupply 1.5e+05 SYheld/SYowed 1 | 1 PT -> 1e-10 SY -> 1e-10 xSolvBTC
+       RLP sy/pt/tok dec 18/6/18 idx_raw 1.287e+18 PTsupply 4.093e+10 SYheld/SYowed 1.084 | 1 PT -> 7.769e-13 SY -> 7.7689e-13 RLP

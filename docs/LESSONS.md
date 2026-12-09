@@ -11,6 +11,30 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L103 · 2026-12-09 · A unit is a property of each contract; my first fix of the unit bug was itself wrong
+- **What happened** ([R549 FINDINGS](../experiments/pendle_pt_v1/FINDINGS.md), [R551 PREREG](../experiments/pendle_pt_fix_v1/PREREG.md)).
+  - R549 printed PROMISING at 1.45 × 10¹³ bp a day: on 53 markets the Pendle index was read in base units. I wrote a
+    fix from the decimals, I = raw / 10¹⁸ × 10^(SY decimals − asset decimals), and four unit tests passed.
+  - Before freezing the re-run, I ran the fix end to end on two matured markets outside the universe. Both broke:
+    xSolvBTC (SY 18, PT 8) and RLP (SY 18, PT 6) return a normalised index, so the fix valued their PTs at 0, where
+    R549's code had been right.
+  - The verified YT source (`SYUtils.assetToSy`: amountPY × 10¹⁸ / index) and a conservation check (the SY each YT
+    holds against the PT it owes, in raw units, = 1 on every type) showed why: Pendle's arithmetic is consistent in
+    raw units, but what a raw unit of "asset" is worth depends on each SY's convention. The PT supply of the RLP market
+    is 4 × 10¹⁰ "whole" PTs. No decimals field says which convention a contract uses.
+  - The rule now measures the unit at the entry of each position, from the same formula against the asset's price:
+    k = round(log10(W_entry / A₀)).
+- **What surprised me.** I treated a field as the unit's definition, the error L088 named for candles, and the tests
+  were built from my own model of the contract, so they agreed with it.
+- **What I do differently.**
+  - A unit or scale is measured on the data, per instrument, with a known anchor (here the asset's price at entry),
+    never derived from a metadata field alone.
+  - The end-to-end check before a freeze covers one instrument of every type the metadata shows, and at least one
+    outside the type I fixed.
+- **CLAUDE.md:** this is the third loader convention (L088 candle opens, L093 day starts, now token units). Step 4's
+  line "a data field means what the venue's raw records say" gains "a unit too: measure it per instrument against
+  an anchor".
+
 ## L102 · 2026-12-09 · A second critic found five more bugs, all toward the edge; the tests never ran the command
 - **What happened** ([critic 2](reviews/room_20261209/critic2_r549_draft.md), [PREREG](../experiments/pendle_pt_v1/PREREG.md)).
   - After draft 2 had answered 15 blocking items, a second Haiku critic found five more in the runner. Each one

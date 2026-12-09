@@ -258,6 +258,9 @@ not to add process.
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
+     A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
+     decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
+     fix of R549 valued two normalised contracts at zero).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the

@@ -54,3 +54,14 @@ event, the frozen rule's verdict, is undefined on a broken valuation.
 ## What could invalidate this reading
 - A second unit error of the same kind elsewhere in the valuation (the previewRedeem ratio and the prices are in
   display units by construction; R551's critic re-checks them).
+
+## Correction (2026-12-09, later the same day): the decimals rule above is not general
+- "The cause" above says the index is off by 10^(SY decimals − asset decimals) wherever the decimals differ. That
+  holds for the Midas, YieldFi, Flux and Concrete SYs of this universe, which follow the SY standard ("exchangeRate *
+  syBalance / 1e18 must return the asset balance", `experiments/pendle_pt_fix_v1/source/IStandardizedYield.sol:96`).
+- It fails on contracts that normalise their index to 10¹⁸ although their PT declares fewer decimals: xSolvBTC (SY
+  18, PT 8) and RLP (SY 18, PT 6), two matured markets outside this universe, where the rule valued the PT at 0 and
+  R549's code was right (L103).
+- So no decimals field says which convention a contract follows. R551 measures the unit per market at its entry
+  instead (`experiments/pendle_pt_fix_v1/`). The 53 count and the decimals table above stay as a description of the
+  universe, not as the rule.
