@@ -91,6 +91,12 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
     registre, puis `python scripts/run_stable_failure.py run`.
   - `run` refuse une sonde différente de celle gelée. Sur un nouveau conteneur, la sonde doit être refaite, et son
     empreinte changera : il faut alors un nouveau gel.
+- **Deux pistes de faible priorité, lues le 09-12** (`docs/reviews/room_20261209/reader_okx_hodler.md`) :
+  - l'échéance trimestrielle d'OKX et de Binance (moyenne de l'indice de 07:30 à 08:00 UTC ; OKX montre aussi une
+    page à une heure). La vérification la moins chère est une donnée : l'historique public des prix de livraison
+    d'OKX contre la moyenne de l'indice sur 30 minutes et sur une heure, échéances avant le 18-11 ;
+  - les airdrops HODLer de Binance (jetons versés une heure avant l'ouverture). La même famille que M297, dont le
+    short de cotation était nul (R188, R189).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
   `docs/reviews/self_review_20261209.md`.
