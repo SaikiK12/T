@@ -173,6 +173,28 @@ class RuleTests(unittest.TestCase):
         self.assertEqual(rp.boot(ps, b=50), rp.boot(ps, b=50))
 
 
+class SummaryTests(unittest.TestCase):
+    def test_summary_end_to_end(self):
+        exp = 1_750_000_000
+        recs = []
+        for k in range(40):
+            v = 0.05 if k in (3, 4) else 1.0                  # issuer i3 fails on two positions
+            recs.append({"market": f"0x{k}", "issuer": f"i{k // 2}", "asset": "a", "known_failure": "1" if k == 3
+                         else "0", "listed": "active=true", "flagged": "0", "asset_type": "0",
+                         "expiry_utc": "2025-06-15", "expiry_ts": str(exp), "entry_how": "filter",
+                         "entry_ts": exp - 120 * 86400, "implied": 0.12, "a0": None, "v1": v,
+                         "v2": v if k != 5 else 1.0})
+        recs[5]["v1"] = 0.0                                   # a missing price: 0 in reading 1, par in reading 2
+        out, rows = rp.summarise(recs)
+        self.assertEqual(out["n_positions"], 40)
+        self.assertEqual(out["positions_without_exit_price"], 1)
+        self.assertAlmostEqual(out["y_book_1x"]["v1"], out["y_promised_1x"] - out["y_loss_1x_v1"])
+        self.assertGreater(out["y_without_known_v1"], out["y_book_1x"]["v1"])   # one known failure removed
+        self.assertEqual(out["null_v1"]["failed_issuers"], 2)                    # i1 (missing price), i2
+        self.assertIn(out["verdict"].split()[0], ("PROMISING", "CLOSED", "OPEN"))
+        self.assertEqual([r["year"] for r in rows], ["2025"])
+
+
 class UniverseTests(unittest.TestCase):
     def test_universe_rule(self):
         with tempfile.TemporaryDirectory() as d:

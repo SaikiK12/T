@@ -55,6 +55,12 @@ EXP_HI = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp())   # expiry 
 REDEEM_WAITS = (3600, 7 * 86400, 30 * 86400)   # first unpaused of these after expiry
 B_BOOT, SEED, TRIM = 10_000, 549, 10
 KNOWN = {"xusd", "deusd", "sdeusd", "usd0++", "usdx", "susdx"}   # outcomes known in kind before the freeze
+# One company under two labels, merged before the run from the labels and the yield tokens' own name() (2026-12-09):
+# merging only makes clusters larger, which widens the null.
+ALIASES = {"ethena (ethereal)": "ethena", "asymmetry": "asymmetry finance", "sky": "sky protocol",
+           "frax finance": "frax", "token:sdeusd": "elixir", "token:stkwaethusdc.v1": "aave",
+           "token:stkgho.v1": "aave", "token:aethusdg": "aave", "token:coreusdc": "upshift finance",
+           "token:roy-jt-apyusd": "royco apyusd", "token:roy-st-apyusd": "royco apyusd"}
 DAY = 86400.0
 
 
@@ -225,7 +231,8 @@ def build_universe(census, lists, accounting, out, get=get_json):
         keep.append({
             "market": r["market"], "listed": r["listed"], "hist_status": r["hist_status"],
             "hist_message": r["hist_message"][:60], "flagged": int(r["hist_status"] != "200"), "asset": r["asset"],
-            "class_source": source, "issuer": issuer.strip().lower(), "issuer_source": isrc,
+            "class_source": source, "issuer": ALIASES.get(issuer.strip().lower(), issuer.strip().lower()),
+            "issuer_source": isrc + (" (alias)" if issuer.strip().lower() in ALIASES else ""),
             "known_failure": int(r["asset"].lower() in KNOWN), "sy": a.get("sy", ""), "pt": pt, "yt": a.get("yt", ""),
             "asset_type": a.get("asset_type", ""), "asset_addr": a.get("asset", ""),
             "yield_token": a.get("yield_token", ""), "yield_symbol": a.get("yield_symbol", ""), "expiry_ts": exp,
@@ -297,7 +304,8 @@ def exit_value(u, get=get_json):
             out["v1"] = out["v2"] = ratio / idx * p
             out["exit_status"] = "ok" if wait == REDEEM_WAITS[0] else f"ok at +{wait // 3600}h"
         else:
-            out["exit_status"] = "no price" if ratio is not None else "previewRedeem reverts"
+            out["exit_status"] = ("no yield token" if not tok else "no index" if not idx else
+                                  "previewRedeem reverts" if ratio is None else "no price")
         return out
     out["exit_status"] = "paused 30 days"
     return out
@@ -434,7 +442,8 @@ def summarise(recs):
     for reading in ("v1", "v2"):
         for k in (1, 2, 3):
             ps = [dict(position(r, (r["entry_ts"], r["implied"]), r["a0"], r[reading], k), issuer=r["issuer"],
-                       market=r["market"], year=r["expiry_utc"][:4], known=r["known_failure"], flag=r["entry_how"])
+                       market=r["market"], year=r["expiry_utc"][:4], known=int(r["known_failure"] or 0),
+                       flag=r["entry_how"])
                   for r in recs if r["entry_ts"] != ""]
             s[f"{reading}_{k}x"] = ps
     ps1, ps2 = s["v1_1x"], s["v2_1x"]

@@ -40,6 +40,15 @@
     stablecoins, dont 74 marqués. La marque « unsafe » n'est pas un verdict de faillite : elle couvre aussi des
     marchés sur sUSDe ou USDS, actifs encore vivants (doublons ou marchés jamais validés), et des marchés de test. Le test gelé valorisera chaque marché marqué au prix de son actif à l'échéance, sans
     supposer de faillite.
+    - Le test R549 est en brouillon 2 après un critique, pas encore gelé
+      ([brouillon](../experiments/pendle_pt_v1/DRAFT.md)). Le remboursement suit le code de Pendle : un PT se
+      rembourse à l'indice le plus haut jamais atteint, donc une baisse du taux du SY est une perte pour le détenteur.
+      Le premier brouillon l'aurait cachée.
+    - Le test bootstrap habituel disait « prometteur » 41 % du temps quand le vrai rendement est juste au seuil : les
+      faillites rares ne se voient pas dans un échantillon qui n'en a pas. La règle utilise donc un nul simulé.
+    - C'est un tri de futilité : il faudrait environ 100 émetteurs et un rendement proche de 3 pb par jour pour 80 %
+      de puissance. Le test mesure quand même, pour la première fois, ce que le filtre de l'agent aurait gagné à
+      travers les faillites.
 - **09-12-2026, Kraken relu par un critique :** aucun blocage au niveau d'intérêt de Binance (1,25e-5 par heure),
   mais d'autres concentrations ne sont pas examinées (OPN). Les plafonds sont propres à chaque contrat : la plupart
   passent de ±0,25 % à ±0,5 % par heure à partir du 02-06, et DEXE atteint 2 % par heure en juillet

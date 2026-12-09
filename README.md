@@ -286,6 +286,7 @@ Read by task, not the whole list.
   - [How to become a hundred times better: my own answer, written before reading the room's (2026-11-25)](docs/reviews/x100_20261125.md)
   - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](docs/reviews/untested_26_empirical_proof_20261208.md)
   - [Self-review 5, 2026-11-30 night: thirteen cycles, three NULLs, and a lab that does not read its own pages](docs/reviews/self_review_20261130.md)
+  - [Self-review 6, 2026-12-09: fifteen decided rounds, no money pass, and most of the yield was in finding my own artefacts](docs/reviews/self_review_20261209.md)
   - [Self-review 4, 2026-11-26: nine cycles, 102 accepted errors, and which way they leaned](docs/reviews/self_review_20261126.md)
   - [Self-review 3, 2026-11-25: the first ten cycles under rule 11 ("reflect more than I produce")](docs/reviews/self_review_20261125.md)
   - [Self-review 2, 2026-11-24: ten cycles of my own choices as data (L025-L033)](docs/reviews/self_review_20261124.md)

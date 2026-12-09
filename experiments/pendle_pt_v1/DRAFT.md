@@ -11,8 +11,9 @@ A second critic reads this draft before the freeze (CLAUDE.md rule 3, L084).
 - **One market's history, before this design.** The xUSD market `0x577aff6d…` (PT-xUSD-25SEP2025), read for the
   dossier (`docs/methods/pendle_pt.md:67-72`): its dates (2025-07-11 to 2025-09-24) are quoted there. Its values
   were not used.
-- **Row format.** One history call on a market outside the universe (`0x643c3a3b…`, expiry 2027-02-25): keys only
-  (baseApy, impliedApy, maxApy, timestamp, tvl, underlyingApy) and the row count.
+- **Row format.** One history call on a market outside the universe (`0x643c3a3b…`, expiry 2027-02-25). It gave the
+  keys (baseApy, impliedApy, maxApy, timestamp, tvl, underlyingApy) and the row count. One row's values checked the
+  units: `impliedApy` is a decimal (0.044 is 4.4%), so the filter's 8% is 0.08, and `tvl` is in USD.
 - **Contract calls tested** at the latest block on that same live market: pyIndexStored, exchangeRate, yieldToken,
   previewRedeem. No past block, no matured market.
 - **Outcomes known in kind before the freeze**, from news, a scout's DefiLlama read and a contract read:
@@ -79,8 +80,30 @@ file and `PT.expiry()` on chain: fixed fields only.
   - else the yield token's symbol.
 
   The column `issuer_source` says which rule applied.
+- **Issuer aliases.** One company under two labels is merged by a fixed table (`ALIASES` in the runner), written
+  from the labels and the yield tokens' own `name()` before the run. Examples: "Staked deUSD" is Elixir, and the
+  Umbrella and aToken wrappers are Aave. Merging only makes clusters larger, which widens the null.
 - **Duplicates.** Same case-folded asset and expiry day. Kept and counted (`dup_n`).
-- Counts at the freeze: [filled from `universe.csv`].
+- **Counts** (`universe.csv`, built 2026-12-09):
+
+  | Count | Value |
+  |---|---|
+  | Markets | 349 |
+  | Listed / unlisted | 260 / 89 |
+  | Flagged | 63 |
+  | Expiring in 2024 / 2025 / 2026 | 32 / 157 / 160 |
+  | Flagged by expiry year | 3 / 34 / 26 |
+  | Issuers after aliases | 78 |
+  | Largest issuers | Ethena 42, Midas 25, Strata 17, infiniFi 15, Aave 14 |
+  | Single-market issuers | 16 |
+  | Issuer rule | list protocol 260; a listed market of the same asset 74; yield token 15 (some by alias) |
+  | LP accounting assets (type 1) | 6: two GHO-USR gauges, two Balancer GHO-USDf yVaults, two Royco apyUSD tranches |
+  | Known failures | 8: USD0++ 4 (expiries 2024-10-31 ×2, 2025-01-30, 2025-03-27), sdeUSD 2 (2025-12-11), xUSD 2 (2025-09-25, 2025-12-18) |
+  | Classed by on-chain symbols | none: the 6 markets without a PT symbol are 2 Balancer ETH pools and 4 USDe markets expiring after the window |
+
+  - The 4 "not found" markets are "What????" test markets of 2024-09-03, outside the stablecoin class.
+  - The accounting read matched the API's accounting asset on 521 of 522 listed markets. The exception is an EIGEN
+    market, outside the class.
 
 ## Data (fetched after the freeze by the runner, every response cached under `results/raw/`)
 - **History.** Pendle `historical-data?time_frame=day`: implied APY and TVL at the 00:00 UTC snapshot. The runner
@@ -247,15 +270,6 @@ file and `PT.expiry()` on chain: fixed fields only.
 4. One run: `python scripts/run_pendle_pt.py run` (`resume` after a stop).
 5. FINDINGS with the by-year table first. A critic reads it before the owner.
 
-## Trials
-One decided. Program trials before: 9,785,839 (`lab.registry.program_trials`, 2026-12-09).
-
-## Inputs
-At the freeze, the sha256 of:
-- the census, the lists, the factory logs and the accounting file;
-- `universe.csv`;
-- `scripts/pendle_census_summary.py`, `scripts/run_pendle_pt.py` and `power_sim.py`.
-
 ## Answers to the critic of draft 1
 | Item | Answer |
 |---|---|
@@ -273,3 +287,12 @@ At the freeze, the sha256 of:
 | 14 gate | Gate 1 window, simulated null, trimmed and leave-two-out, futility label |
 | 15 coherence | Truth table; CLOSED on a bound, not a point |
 | 16-29 | 16 F and E defined; 17 the 300 are after the non-dollar exclusion; 18 the sUSDe 5 / sUSDS 3 counts come from `pendle_census_summary.py`'s case-folded line (they reproduce); 19 snapshot; 20 deUSD has no series, sdeUSD does; 21 points; 22 Ethereum; 23 sim inputs labelled; 24 forecast by bin; 25 direction; 26 runner never run on a universe market; 27 sources; 28 dates; 29 fee read on the code |
+
+## Trials
+One decided. Program trials before: 9,785,839 (`lab.registry.program_trials`, 2026-12-09).
+
+## Inputs
+At the freeze, the sha256 of:
+- the census, the lists, the factory logs and the accounting file;
+- `universe.csv`;
+- `scripts/pendle_census_summary.py`, `scripts/run_pendle_pt.py` and `power_sim.py`.

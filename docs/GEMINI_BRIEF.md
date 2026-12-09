@@ -17,7 +17,8 @@ i cant make it fully work rn". Claude works this queue meanwhile and marks each 
   (`docs/methods/carry.md`, 2026-12-09).
 - E3.2 / E4 (GE2): the daily Pendle recorder runs (`claude/pendle-data`). The method dossier
   `docs/methods/pendle_pt.md` holds the ladder and rung b's checked route (factory logs, the API's "market is unsafe"
-  flag, archive RPC); the census of markets is next.
+  flag, archive RPC). The census is done (699 markets, 405 stablecoin). R549 (rungs a+b) is in draft 2 after a critic
+  (`experiments/pendle_pt_v1/DRAFT.md`), with its runner `scripts/run_pendle_pt.py`.
 If the agent comes back, it works in a separate repository (SaikiK12/T-gemini), never in T. Claude brings its work
 in with `scripts/gemini_intake.py` through a draft PR (`docs/ROOM.md`, "How the agent's work comes in"). It never
 pushes to `claude/yo-9a1k5w`.
