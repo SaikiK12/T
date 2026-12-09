@@ -138,3 +138,6 @@ F136,void,R549-promising,2026-12-09,,,experiments/pendle_pt_v1/FINDINGS.md,,"R54
 F137,void,R549-closed,2026-12-09,,,experiments/pendle_pt_v1/FINDINGS.md,,as F136
 F140,forecast,R553-pass,2026-12-09,"R553 lst_discount_v1 reads PASS: a maker row adds >= 0.39 bp/day net at 1x (7.5 bp a side) with t >= 2.5, best year <= 60%, >= 10 trips",0.19,experiments/lst_discount_v1/PREREG.md,,"pi 0.25 (fitted margin +15 bp/trip, 9.5 trips/yr needed vs 5.4-8.1 close episodes/yr in the pilot) x power 0.6 + 0.75 x 0.05; micro base rate 0/6"
 F141,forecast,R553-gemini-wbeth-negative,2026-12-09,R553's Gemini-level WBETH/ETH row (-15/-3) nets below zero bp/day at 1x,0.85,experiments/lst_discount_v1/PREREG.md,,margin 12 bp a trip against a 15 bp round trip
+F142,resolve,R553-pass,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md:3,1,PASS on the frozen rule (in sample); under partial fills only BNSOL -30/0 holds
+F143,resolve,R553-gemini-wbeth-negative,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,-0.527 bp/day at 1x
+F144,resolve,GE1-overlay-clears-breakeven,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,"R553 maker rung, in sample; forward period still needed"

@@ -1,15 +1,20 @@
 # FINDINGS: lst_discount_v1 (R553). The LST discount on Binance as a resting-quote overlay
 
 **Verdict: PASS (frozen rule, in-sample, seen data to 2026-11-18).** Three of four rows clear 0.39 bp a day net at
-Binance's BNB retail fee. Every row is at or below zero at 2x cost. On WBETH the capture is fading under the bar. Per
-the lab's block rule this buys a forward paper lane, not money.
+Binance's BNB retail fee. Every row is at or below zero at 2x cost. The post-run fill check leaves the frozen verdict
+as it is, but not its reading:
+- under partial fills, only **BNSOL/SOL -30/0** stays above the bar, at +0.47 bp a day, with weak count evidence
+  (Poisson t 0.83 against the bar);
+- WBETH -30/0 falls to 0.28-0.36, under the bar, and is fading.
+
+Per the lab's block rule this buys a forward paper lane on BNSOL, not money.
 
 - **Registry row:** R553 (trials: 4; program trials 9,785,841 → 9,785,845).
 - **Reproduce:** prereg sha 812da37b…912a (`PREREG.sha256`); frozen at commit 230f63c; run
   `python scripts/run_lst_discount.py run` (about 6 s). Data manifests: `docs/provenance/lst_1h.json` (combined sha
   417da34c…) and `docs/provenance/lst_1m.json` (730f7790…), checked file by file before and after the run.
 - **Post-run fill check:** `fill_check.py` against raw aggTrades (results/fill_check.csv). It does not change the
-  verdict.
+  frozen verdict. It does change which rows hold up (section "The fills").
 
 ## Yield first (1x = 7.5 bp a side, Binance regular tier paying in BNB; stake 2,000 €)
 
@@ -18,7 +23,7 @@ the lab's block rule this buys a forward paper lane, not money.
 | BNSOL/SOL -30/0 (fitted) | **+0.92** | +0.18 | +0.80 | +0.47 | 6.8% / 80% | -7.4 bp (2026-10) |
 | BNSOL/SOL -25/-5 (Gemini) | +0.87 | +0.17 | +0.69 | n/c | 8.5% / 86% | -12.4 bp (2026-10) |
 | WBETH/ETH -30/0 (fitted) | +0.52 | +0.10 | **+0.21** | +0.32 | 4.9% / 77% | 0.0 (no losing month) |
-| WBETH/ETH -15/-3 (Gemini) | -0.53 | -0.11 | -0.32 | n/c | 3.4% / 27% | -84 bp (2023-07) |
+| WBETH/ETH -15/-3 (Gemini) | -0.53 | -0.11 | -0.33 | n/c | 3.4% / 27% | -84 bp (2023-07) |
 | Cash, USD T-bill | 1.13 | 0.23 | | | | |
 | Cash, Livret A | 0.47 | 0.09 | | | | |
 
@@ -27,11 +32,14 @@ the lab's block rule this buys a forward paper lane, not money.
   - **2025-26** is the recent part of the same sample, from `results/by_year.csv`.
   - The **lower bound** keeps only the trips where volume traded strictly through both quotes, inside the fill
     minute, was at least a 2,000 € stake: 24 of 47 trips on BNSOL and 28 of 45 on WBETH. The stake was taken as 0.7
-    WBETH and 15 BNSOL (assumed prices). The bound assumes the other trips' net scales the same way.
+    WBETH and 15 BNSOL (assumed prices). The other trips count as zero.
+  - Over a stake range of 0.5-1.0 WBETH and 10-20 BNSOL, the bound is **0.28-0.36 on WBETH (under the bar) and
+    0.47-0.55 on BNSOL.**
   - n/c: not computed.
 - **Overlay accounting.** The overlay is the net per day over all window days, added to the idle capital's own return.
-  Cash plus the BNSOL fitted overlay is 1.13 + 0.92 = 2.05 bp a day, above the stake's 1.52 break-even. With the
-  lower bound it is 1.60, and with WBETH's recent rate it is 1.34.
+  The question was framed as cash plus the overlay against the stake's 1.52 break-even (`yields_20261203.md:10`).
+  - On BNSOL fitted, that is 2.05 (in sample) or 1.60 (the lower bound).
+  - On WBETH fitted it is 1.34 (recent) or 1.45 (the lower bound), so it misses.
 - **But the idle capital cannot be cash.** To swap SOL for BNSOL at a discount, the stake must hold SOL, hedged with
   a short perp to stay neutral. Its idle return is that hedge's carry, not the T-bill. This lane does not measure it.
 
@@ -90,20 +98,33 @@ credited.
   | BNSOL Gemini | 57% | 55% |
 
   A quote that is not full in its first minute keeps resting, so these shares are floors, not fill rates.
+- **The frozen gates on the full-fill subset** (stake 0.7 WBETH and 15 BNSOL; post-run):
+
+  | Row | Trips | bp/day | t (frozen) | Best year | Poisson t vs 0.39 |
+  |---|---|---|---|---|---|
+  | BNSOL -30/0 | 24 | 0.47 | 49.5 | 0.59 | 0.83 |
+  | WBETH -30/0 | 28 | 0.32 | 25.8 | 0.52 | -1.26 |
+
+  At 10 BNSOL the BNSOL row is at 0.55 bp a day, with a best-year share of 0.54. WBETH is under the bar at every
+  stake from 0.5 to 1.0 (0.28-0.36).
 
 ## Forecasts
 - F140 (PASS, p 0.19): happened.
 - F141 (Gemini WBETH below zero, p 0.85): happened.
 - F133 (a registered GE1 test adds ≥ 0.39, p 0.10): happened, on the frozen rule.
 
-The resolve rows are F142-F144. These forecasts were low on a mechanism whose sign the fee arithmetic fixed. My Fermi
-of 5-20 trips a year was right (13-22 a year on the fitted rows). My doubt that the bounce would leave a maker
-anything was wrong: the maker is paid the bounce that the taker pays (pilot: 48-60% of the close gross).
+The resolve rows are F142-F144.
+- **F133 resolves on an in-sample read** of the frozen rule. A forward period is still needed before money.
+- **These forecasts were low on a mechanism whose sign the fee arithmetic fixed.** My doubt that the bounce would leave
+  a maker anything was wrong: the maker is paid the bounce that the taker pays (pilot: 48-60% of the close gross).
+- **My Fermi of 5-20 trips a year held on average but not recently:** 12.9 a year on WBETH and 22.8 on BNSOL over the
+  window, but WBETH fell to 7 in 2025 and 3 in 2026.
 
 ## What could invalidate this (weakest link first)
 1. **The fill size and the queue.** A trade strictly through a level proves the level emptied, but our order would
    have taken some of that seller's volume. Only half to two-thirds of fitted trips had a full stake's worth through
-   in the fill minute. The lower bounds are +0.47 (BNSOL) and +0.32 (WBETH).
+   in the fill minute. On that subset, WBETH -30/0 fails the bar (0.32) and BNSOL -30/0 holds at 0.47, with a best
+   year of 0.59 against the 0.60 limit.
 2. **In sample, and seen.** The pilot had read these pairs' closes and taker fills. The fitted level, -30/0, came from
    the fee arithmetic, but after the pilot's counts at -30/-5.
 3. **Decay on WBETH.** Its fitted trips went 15, 20, 7, 3 a year. The 2025-26 rate, 0.21 bp a day, is under the bar.
