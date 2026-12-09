@@ -1,0 +1,350 @@
+market,asset,issuer,type,entry_how,a0,k,log10,how,W,block
+0x30e0dc9a1d33eac83211a1113de238b3ce826950,S*USDT,stargate,0,,,,,no entry,,
+0xcf89d9e82a021167945d3af67b2343111d1d3eb9,sDAI,sky protocol,0,,,,,no entry,,
+0x565e5283385b64aa1883cbde44fd35e14752742e,fUSDC,fluid,0,flag bound,1.001,,,units unread (no yield-token price at entry),,20838231
+0xcb71c2a73fd7588e1599df90b88de2316585a860,fUSDC,fluid,0,,,,,no entry,,
+0xd16cb4138a0f09885defdbc1fe4a65a8f2fb3950,sDAI,sky protocol,0,,,,,no entry,,
+0x23aefced9255ad3560cdaa4a10cbfe9ec230dc5a,eUSD,lybra,0,,,,,no entry,,
+0xc9becdbc62efb867cb52222b34c187fb170379c6,scrvUSD-CRV,silo,0,filter,0.998255,0,0.00017903709889004394,measured,0.9986666136196148,18380671
+0x1806855b73881ed4e435c97c6da58b01be5d7390,sFRAX,frax,0,,,,,no entry,,
+0xbbd395d4820da5c89a3bca4fa28af97254a0fcbe,scrvUSD-CRV,silo,0,filter,1.0,0,-5.139447674047624e-06,measured,0.9999881660544212,19015723
+0x4bafdf5932c3f39288fe8ff5e6e40641debdb3ca,USDe,ethena,0,flag bound,1.001,0,0.0,measured,1.001,19317482
+0xe02c61247185883f499bd834250093d6bca0db77,USDe,ethena,0,,,,,no entry,,
+0xb4460e76d99ecad95030204d3c25fb33c4833997,USDe,ethena,0,filter,1.001,0,0.0,measured,1.001,19322319
+0x8f7627bd46b30e296aa3aabe1df9bfac10920b6e,sUSDe,ethena,0,filter,1.001,,,units unread (no index at entry),,19365246
+0xb8fbf5cc2826c1c9909f59dd11633b494f46fbfe,aUSDT,aave,0,filter,1.0010214113446634,0,-3.27988468584125e-08,measured,1.0010213357453912,19657200
+0x93a82f3873e5b4ff81902663c43286d662f6721c,sDAI,sky protocol,0,,,,,no entry,,
+0x19588f29f9402bb508007feadd415c875ee3f19f,USDe,ethena,0,filter,1.0001904855158519,,,units unread (no index at entry),,19564408
+0x90c98ab215498b72abfec04c651e2e496ba364c0,USDe,ethena,0,filter,1.002,0,0.0,measured,1.002,19628668
+0x107a2e3cd2bb9a32b9ee2e4d51143149f8367eba,sUSDe,ethena,0,filter,0.999602,0,5.801924379465556e-07,measured,0.9996033354116457,19721527
+0xd1d7d99764f8a52aff007b7831cc02748b2013b5,sUSDe,ethena,0,filter,1.0018370610254441,,,units unread (no index at entry),,19907419
+0x1bcbdb8c8652345a5acf04e6e74f70086c68fefc,KUSDe,karak,0,filter,0.9999485205341736,,,units unread (no yield-token price at entry),,19978946
+0xb1f587b354a4a363f5332e88effbbc2e4961250a,KsUSDe,karak,0,filter,1.0,,,units unread (no yield-token price at entry),,19993249
+0x386f90eb964a477498b528a39d9405e73ed4032b,scrvUSD-CRV,silo,0,,,,,no entry,,
+0xf148a0b15712f5bfeefadb4e6ef9739239f88b07,USDe,ethena,0,filter,0.999277,0,0.0,measured,0.999277,20164976
+0x4803a036c4352bd53906b1c70040fa271d3afe65,rsUSDe,mellow,0,,,,,no entry,,
+0x077dffdadf5fa9037254e4e30b138e67ed4e156a,sUSDE,ethena,0,,,,,no entry,,
+0xa0ab94debb3cc9a7ea77f3205ba4ab23276fed08,sUSDe,ethena,0,filter,0.998221,0,0.0004510680657654009,measured,0.9992583134899143,20329689
+0xa183754f09af59fa1e0b5b9e32b9dea91b6dc0a3,USDe,ethena,0,,,,,no entry,,
+0x8a49f2ac2730ba15ab7ea832edac7f6ba22289f8,USDe,ethena,0,filter,0.999795,0,0.0,measured,0.999795,20372675
+0xbbf399db59a845066aafce9ae55e68c505fa97b7,sUSDe,ethena,0,filter,0.998221,0,0.0004510680657654009,measured,0.9992583134899143,20329689
+0x3d1e7312de9b8fc246dded971ee7547b0a80592a,USDe,ethena,0,filter,0.998221,0,0.0,measured,0.998221,20329689
+0x51f8c81ab9709e90cc4830c6f4ab9830f7462dd6,USD0++,usual,0,flag bound,0.997301,0,0.0,measured,0.997301,20468354
+0x00b321d89a8c36b3929f20b7955080baed706d1b,USD0++,usual,0,filter,0.99798,0,0.0,measured,0.99798,20480141
+0xcdd26eb5eb2ce0f203a84553853667ae69ca29ce,sUSDe,ethena,0,filter,0.999265,0,3.381907050666099e-07,measured,0.9992657781408251,20809562
+0xb451a36c8b6b2eac77ad0737ba732818143a0e25,USDe,ethena,0,filter,1.001,0,0.0,measured,1.001,21117728
+0x6c06bbfa3b63ed344ceb3312df795edc8d29bdd5,KUSDe,karak,0,,,,,no entry,,
+0xdbe4d359d4e48087586ec04b93809ba647343548,KsUSDe,karak,0,,,,,no entry,,
+0x890b6afc834c2a2cc6cb9b6627272ab4ecfd8271,rsUSDe,mellow,0,filter,0.999247,0,-0.004339146085408718,measured,0.9893129796155462,20831060
+0x977ebf77581f94de969349549ab2108a681e8f4c,USDS,sky protocol,0,filter,0.999027,0,0.0,measured,0.999027,21110559
+0x373dc7be84fadebc2e879c98289fc662c6985946,syrupUSDC,syrup.fi,0,filter,1.0,,,units unread (no yield-token price at entry),,20974401
+0xd3719a10991b6ca2cd32de536d6e81ccd46e9c02,sUSDS,sky protocol,0,,,,,no entry,,
+0xff81180a7f949ba1f940eae6aa3b3ceb890b1912,sGHO,aave,0,filter,0.999235,0,0.00033236242349811955,measured,1.0,21132050
+0xb162b764044697cf03617c2efbcb1f42e31e4766,sUSDe,ethena,0,filter,1.001,0,0.001732539363369741,measured,1.0050012845246517,21189371
+0xa0d9e9a4b8c472583d761241cadc6cb7f8960c70,sUSDS,sky protocol,0,flag bound,0.99883,0,1.0121503681695614e-06,measured,0.9988323278383042,21490077
+0x21d85ff3bedff031ef466c7d5295240c8ab2a2b8,sUSDS,sky protocol,0,,,,,no entry,,
+0x2bf616c236d1abd31ff105247a774e6e738b5f4e,scrvUSD,curve,0,,,,,no entry,,
+0x88437746bfd045b5dfbf15075437aa37e9715f68,USD0++,usual,0,flag bound,1.002,0,0.0,measured,1.002,21365214
+0xdd24e2308f0d8f25ce23fa917b43b1eec5a8df0f,USD0++,usual,0,flag bound,1.001,0,0.0,measured,1.001,21490077
+0xd3c29550d12a5234e6aeb5aea7c841134cd6ddd5,sUSDe,ethena,0,filter,1.002,0,-0.00043247959505180757,measured,1.0010026839458583,21382702
+0x8539b41ca14148d1f7400d399723827a80579414,aUSDC,aave,0,,,,,no entry,,
+0x12f6139a5dc6d80990d30a4d45bb86449ff804d8,aUSDT,aave,0,,,,,no entry,,
+0x925cd38a68993819eef0138a463308c840080f17,fUSDC,fluid,0,,,,,no entry,,
+0x8e1c2be682b0d3d8f8ee32024455a34cc724cf08,fUSDT,fluid,0,,,,,no entry,,
+0x353d0b2efb5b3a7987fb06d30ad6160522d08426,wstUSR,resolv,0,filter,1.001,0,-0.0006615710951293384,measured,0.9994763137630123,21468617
+0xad016c9565a4aeec6d4cfc8a01c648ecbea1a602,sUSDe (Bera Concrete),ethena,0,filter,0.998843,9,9.000306126254573,measured,999547314.4021933,21626161
+0xe6df8d8879595100e4b6b359e6d0712e107c7472,USDe (Bera Concrete),ethena,0,filter,0.999718,9,9.000211509559986,measured,1000205000.0,21640491
+0x580e40c15261f7baf18ea50f562118ae99361096,syrupUSDC,syrup.fi,0,filter,0.999981,0,-2.3972481076783766e-06,measured,0.9999754802523547,21690636
+0xd75fc2b1ca52e72163787d1c370650f952e75dd7,sUSDa,avalon finance,0,filter,,,,units unread (no asset price at entry),,
+0x82d810ededb09614144900f914e75dd76700f19d,GHOUSR-gauge,curve,1,filter,1.001974325122767,0,-0.00022812432417570994,measured,1.0014481505950592,21840991
+0x1bd1ae9d7a377e63cd0c584a2c42b8c614937e81,ysUSDC,superform,0,filter,0.999919,0,-8.433934122796591e-06,measured,0.9998995819105703,21855250
+0xf6906f99e2ce8cf2d7098216da87e261b13554c8,USDe,ethena,0,,,,,no entry,,
+0xa745ece257fe98a97c2b52e63788d4908cb20c03,sUSDE,ethena,0,flag bound,0.999845,0,-0.00025340675312385616,measured,0.99926177,21941120
+0x3c46d1264fe5a25ba2dc082d89ca3e91b2b8681a,sUSDE,ethena,0,flag bound,0.999845,0,-0.00025340675312385616,measured,0.99926177,21941120
+0x887f62e4189c6b04cc6db1478fb71976fd1e84bf,eUSDE,ethena,0,flag bound,0.999845,0,-0.00025340675312385616,measured,0.99926177,21941120
+0x85667e484a32d884010cf16427d90049ccf46e97,eUSDe,ethena,0,filter,0.999119,0,-7.589696443963378e-05,measured,0.99894441,21883855
+0x35a18cd59a214c9e797e14b1191b700eea251f6a,USR,resolv,0,filter,0.999579,0,0.0,measured,0.999579,21933948
+0xe45d2ce15abba3c67b9ff1e7a69225c855d3da82,lvlUSD,level,0,filter,0.993821,0,0.0,measured,0.993821,21969800
+0x6612117db3ce1e604baba304bdf33e52b83a6b1c,slvlUSD,level,0,flag bound,1.001,0,-0.006943819600738091,measured,0.9851225442246563,21941120
+0x1c71752a6c10d66375702aafad4b6d20393702cf,slvlUSD,level,0,filter,0.999934,0,0.00010850153875969851,measured,1.0001838487457286,22220455
+0x9df192d13d61609d1852461c4850595e1f56e714,USDe,ethena,0,filter,0.998987,0,0.0,measured,0.998987,21933948
+0x09fa04aac9c6d1c6131352ee950cd67ecc6d4fb9,wstUSR,resolv,0,filter,0.999462,0,-1.653821605138919e-14,measured,0.9994619999999619,22105862
+0x4339ffe2b7592dc783ed13cce310531ab366deac,sUSDe,ethena,0,filter,0.99984,0,-2.3904612007561612e-08,measured,0.9998399449664049,22134526
+0x6c34d5d1643407a400dc125d861a7067fba7ffa8,cUSDO,openeden,0,flag bound,,,,units unread (no asset price at entry),,
+0xa77c0de4d26b7c97d1d42abd6733201206122e25,cUSDO,openeden,0,filter,1.001,0,-0.0005692291097025318,measured,0.9996888502876994,22227624
+0x06e705bdcbd4a9f9bc8d5fccb7841edada77d8a1,upUSDC,upshift finance,0,filter,0.999931,,,units unread (no yield-token price at entry),,22206150
+0x0271a803f0d3dec9ccd105a4a4d41e6ee1458765,sUSDe (Bera Concrete),ethena,0,,,,,no entry,,
+0xe4af6375f4424b61b91a1e96b9de6ff8e842aa3a,USDe (Bera Concrete),ethena,0,,,,,no entry,,
+0x9b5418ef165e86490edbfbae865e0791b225f037,ysUSDC,superform,0,filter,0.999948,0,-2.2335681006388172e-05,measured,0.9998965741906437,22292157
+0x8f661231f737c2f704362fdf64b8d847ba511f81,lvlUSD,level,0,flag bound,1.0,0,0.0,measured,1.0,22792055
+0x5bb8f0e1ddb85881658d31a2440629dfab466936,slvlUSD,level,0,flag bound,1.0,0,-0.0016885138392526914,measured,0.9961196014839602,22792055
+0x9a63fa80b5ddfd3cab23803fdb93ad2c18f3d5aa,syrupUSDC,syrup.fi,0,filter,0.999935,,,units unread (no yield-token price at entry),,22241970
+0x461bc2ac3f80801bc11b0f20d63b73fef60c8076,lvlUSD,level,0,filter,0.999725,0,0.0,measured,0.999725,22463509
+0xc88ff954d42d3e11d43b62523b3357847c29377c,slvlUSD,level,0,filter,0.999908,0,0.00022637799550112722,measured,1.0004293425066848,22385293
+0xab39fb8e28def89e5df77c2788a811d881d7fc8e,sUSDa,avalon finance,0,,,,,no entry,,
+0x9bc2fb257e00468fe921635fe5a73271f385d0eb,fxSAVE,f(x) protocol,0,filter,1.0012894065923605,0,-8.128471070212824e-05,measured,1.0011020178343242,22449297
+0x88c4f34b86907b7221c0061f7a0bbec9391ea727,rUSD,reservoir,0,filter,0.999064,0,0.0,measured,0.999064,22491938
+0x45f163e583d34b8e276445dd3da9ae077d137d72,sUSDf,falcon finance,0,filter,1.0,,,units unread (no yield-token price at entry),,22335153
+0x08bf93c8f85977c64069dd34c5da7b1c636e104f,csUSDL,coinshift,0,filter,1.0,,,units unread (no yield-token price at entry),,22370998
+0xdcbc2e70ab9bfdd873a3f92f264d9fcd730680c7,sUSN,noon capital,0,filter,1.001,0,-0.00013872108410040645,measured,1.000680314541785,22634703
+0x11f7f8aa7bb5abf819544d502d0f365c4cb0dfeb,USN,noon capital,0,,,,,no entry,,
+0xe6723992ec43aa6011457bbbed7d6cd7db1407b6,sDOLA,inverse finance,0,,,,,no entry,,
+0x78de15c0e9b0cac8c0dbe8bb017877939b377493,mMEV,midas,0,flag bound,0.999926,12,11.999979551817324,measured,999878920911.9209,22392426
+0x714c33527b5ab2f7d9c6ef45e41219815b2712cf,mMEV,midas,0,flag bound,0.999926,12,12.000127419565318,measured,1000219415721.6306,22392426
+0xcbeed3364912bcee868cfa9cff6fe865c85ea094,mEDGE,midas,0,filter,0.999961,12,11.999856738046212,measured,999631194425.7953,22342307
+0x266728b30c98b24de810e3325adc615486988cb2,mMEV,midas,0,filter,0.999906,12,11.999853166193382,measured,999567991589.9761,22420967
+0x53a10f17d941d62ef7c65f7c0ffbc91be2613408,sYUSD,aegis,0,filter,1.001,,,units unread (no yield-token price at entry),,22484823
+0xd7a432f7962123561a63e60e7396b6ba622651b1,wsrUSD,reservoir,0,filter,0.999708,,,units unread (no yield-token price at entry),,22663305
+0x1047a4d2dc60e6652b51e7c63ba276b501ad6bc8,yUSD,yieldfi,0,filter,0.99987,12,11.999383065220174,measured,998450648208.5564,22513304
+0x1d7d382ea7ceabb8d7c14ef066124d2e575698f8,USDS,sky protocol,0,flag bound,0.999932,0,0.0,measured,0.999932,22415958
+0xc64d59eb11c869012c686349d24e1d7c91c86ee2,fGHO,fluid,0,,,,,no entry,,
+0x33bda865c6815c906e63878357335b28f063936c,USR,resolv,0,filter,0.999826,0,0.0,measured,0.999826,22670450
+0xdace1121e10500e9e29d071f01593fd76b000f08,USDS,sky protocol,0,filter,0.999868,0,0.0,measured,0.999868,22491938
+0xe93b4a93e80bd3065b290394264af5d82422ee70,eUSDe,ethena,0,filter,1.0,0,0.0,measured,1.0,22477719
+0x6d98a2b6cdbf44939362a3e99793339ba2016af4,USDe,ethena,0,filter,1.001,0,0.0,measured,1.001,22541848
+0xa36b60a14a1a5247912584768c6e53e1a269a9f7,sUSDe,ethena,0,filter,1.001,0,5.805292552092449e-08,measured,1.0010001338054815,22584692
+0x80c229544530c2ba693bf7e8a5aa76ff98705c6e,USDC-Euler Yield,euler,0,,,,,no entry,,
+0x12622997fc312b41a6eb27447994e820b4739e36,sUSDS,sky protocol,0,flag bound,0.999927,0,-5.2164791621389836e-05,measured,0.9998069021096018,22515969
+0x510980ef3df6a2b7261b76fd1029c611d63516dc,sUSDS,sky protocol,0,flag bound,0.999927,0,-5.2179339787608447e-05,measured,0.9998068686176801,22515971
+0x23f0decc26eceeafa5cc900f8b47d99ff94ddd2b,YU,yala,0,filter,1.0,0,0.0,measured,1.0,22699074
+0x3f53eb4c57c7e7118be8566bcd503ea502639581,cUSDO,openeden,0,filter,0.999819,0,0.00189999922381146,measured,1.0042027001854656,22584692
+0xfaa442d3babf60633c191c6a932a811893275c12,cUSDO,openeden,0,flag bound,0.998683,0,0.0006501461438758447,measured,1.0001791648605693,23192892
+0xbaa5aed0afd90390f00b1915744ad7e3296fb880,AIDaUSDT,gaib,0,filter,1.0,,,units unread (no yield-token price at entry),,22634703
+0x47306e3cb4e325042556864b38aa0cbe8d928be5,AIDaUSDC,gaib,0,filter,0.999798,,,units unread (no yield-token price at entry),,22691920
+0x2353193fa14a6477a4523e2c078e4063022fcf66,iUSD,infinifi,0,filter,,,,units unread (no asset price at entry),,
+0xd4f6592de90024e541187527d7f1de83f6cb6a52,sGHO,aave,0,filter,0.99873,0,3.956925042767617e-05,measured,0.998821,22713369
+0x4d2a10cc91f70c21a7c90c3b1a09498cd88e1435,USDf,falcon finance,0,flag bound,0.99933,0,0.0,measured,0.99933,22792055
+0x715055da20bdec5c70e344aab8debd80d682dc1f,yvBalancer-GHO-USDf,token:yvbal-gho-usdf,1,flag bound,1.0014501805510247,,,units unread (no yield-token price at entry),,22792055
+0x03c938b574df34477257aff30a7940a23a1064db,sdeUSD,elixir,0,flag bound,1.0588748586124033,0,0.0,measured,1.0588748586124033,23343259
+0x446c8ab198c848871c767add10a8938a259e9ff6,sdeUSD,elixir,0,flag bound,,,,units unread (no asset price at entry),,
+0x7e82d80ff011adbf528df3f2ccfba67f6367331e,sYUSD,aegis,0,flag bound,,,,units unread (no asset price at entry),,
+0x701c3efda4e90be78dd63cc0493d2e9b7d2245a6,sYUSD,aegis,0,filter,0.998991,,,units unread (no yield-token price at entry),,22763413
+0x411de9f73478a9396394dde861757f46ec148df9,upUSDC,upshift finance,0,flag bound,0.9999,,,units unread (no yield-token price at entry),,22842131
+0x992d1e72b9c6b7b80747c56770c660e5ef7d5ec9,upUSDC,upshift finance,0,,,,,no entry,,
+0x1bd78377dfbca2043e38b692d2e0b32396b4772d,ysyBOLD,yearn,0,filter,,,,units unread (no asset price at entry),,
+0x3b548078063221e6f9c3eeb9de5894b4e5551fcb,slpUSDC,token:slpusdc,0,flag bound,,,,units unread (no asset price at entry),,
+0x4f76c940fc4f11a621cc0f04b51bd5f61d50984d,sUSP,pareto,0,,,,,no entry,,
+0xac316382b026ed66b612c4f66e6d371c46ca1b74,slpUSDC,token:slpusdc,0,,,,,no entry,,
+0xe467c5c54748f0125d729280f90ded77c4e720a4,sBOLD,liquity,0,filter,1.001,0,5.861068698382394e-07,measured,1.0010013509114137,22741966
+0x28f2c72361f6b7430c5ac30d289265309392901c,sUSDa,avalon finance,0,,,,,no entry,,
+0xb8d8d70b813ef60dd47c6ebb320df4acf691361a,sUSDaf,asymmetry finance,0,flag bound,,,,units unread (no asset price at entry),,
+0xd0c0b7e5cc8defc971963b225dfa2b0a17eac5b2,USDaf,asymmetry finance,0,flag bound,,,,units unread (no asset price at entry),,
+0xcb6f35008f4de72733db10d1f24200fa2ec44eb3,reUSDe,re.xyz,0,,,,,no entry,,
+0xa8f21c9d0afb46382ead7c33e79f00ef9666e122,reUSD,re.xyz,0,filter,0.9998009327548079,12,11.999575215621725,measured,998823503376.5883,23543615
+0xc772361d5cb4db58f2bb58d0af5c59aa087ee560,stkwaEthUSDC.v1,aave,0,flag bound,0.999809,0,-8.680613824688205e-07,measured,0.9998070015985661,23042513
+0x14cfb8b051f0b35045afa79c70f7e4b0b1f32442,stkaUSDC,aave,0,,,,,no entry,,
+0xbb28865ffde901c705fb2fddb351424883a6a441,stkaUSDT,aave,0,,,,,no entry,,
+0x51026ab8b54767e67f7f5543c86bf718cf00cb4c,yvBalancer-GHO-USDf,token:yvbal-gho-usdf,1,filter,1.0070107038042964,,,units unread (no yield-token price at entry),,22971002
+0xc65b7a0f8fc97e1d548860d866f4304e039ef016,USDf,falcon finance,0,filter,0.999697,0,0.0,measured,0.999697,22978149
+0x11471cf2d6cb9a4a248a080bd4764dcf4380d4a9,stkGHO.v1,aave,0,flag bound,0.998714,0,0.0,measured,0.998714,23042513
+0x28cef9526f3af7a96a10823f79dd7bce1940791f,stkGHO,aave,0,,,,,no entry,,
+0xff43e751f2f07bbf84da1fc1fa12ce116bf447e5,USDS,sky protocol,0,filter,1.0,0,0.0,measured,1.0,22971002
+0x07b1711d4af74af661dde3b774741993b79fc59c,tUSDe,terminal,0,filter,1.0,0,0.07188200730612536,measured,1.18,22885056
+0x688b8eea04b9756da290c962bfba988b11fc66df,mMEV,midas,0,filter,0.999811,12,11.999954472002267,measured,999706193218.0237,22992450
+0x8322b96f7aff9bf405a5a321c7ca5aac748716e0,mEDGE,midas,0,filter,0.999809,12,11.999955268146127,measured,999706026076.071,23013926
+0x577aff6ddad1d25ee18fee16de7037de44f2f5e8,xUSD,stream,0,filter,0.999898,0,-0.0015424588126224078,measured,0.9963530185791017,22928027
+0x8af9872eee05c7ca1c24295426e4d71b4af5b559,vyUSD,yieldfi,0,filter,0.999811,12,12.000041585095088,measured,999906739706.3018,22992450
+0x1a249b03362c1bfffea062f3bd7096c58ca07279,GHOUSR-gauge,curve,1,,,,,no entry,,
+0xb8091eaa116dd111faf072f4eb94b1e6a14076e1,ysUSDC,superform,0,filter,0.999809,0,-3.309661675897756e-06,measured,0.9998013807069632,23042513
+0x56c4200915d74a7cae45dfa57ab33725b0439193,csUSDL,coinshift,0,filter,0.999465,,,units unread (no yield-token price at entry),,22985302
+0xbdeb620f52799856a203ca0b5de90769c83e3b90,USN,noon capital,0,,,,,no entry,,
+0x04eeb15a3a96b679eed0a5f490ef89ec5477f045,rUSD,reservoir,0,filter,1.001,0,0.0,measured,1.001,23035372
+0x358e4ced73861514bc4918eec59c0ba729b8ccf5,wsrUSD,reservoir,0,filter,0.999093,0,2.625645975150808e-07,measured,0.9990936040291593,22985302
+0xbdf3ea4673116698219c08a9ad6b51e4e68d22ab,sUSN,noon capital,0,,,,,no entry,,
+0x50700eedde7850b4bf83733c66b272c6ca46c663,siUSD,infinifi,0,filter,0.999881,12,11.999874345501242,measured,999591746101.5414,22978149
+0x4708e55da780a953fded696cecb0e19164ba72f4,yUSD,yieldfi,0,filter,0.999711,12,12.001770744203633,measured,1003795431916.8967,23071145
+0xb6ac3d5da138918ac4e84441e924a20daa60dbdd,sUSDe,ethena,0,filter,1.0,0,1.54143212382619e-08,measured,1.000000035492787,23028226
+0xf4c449d6a2d1840625211769779ada42857d04dd,pUSDe,strata,0,filter,1.001,,,units unread (no index at entry),,23013926
+0x1821ec9c2d2c13f6b89d21301b93bd8d6667712b,fGHO,fluid,0,filter,0.99935,0,-1.614716849085096e-06,measured,0.9993462844006761,23171390
+0x8bf03acbf1c2ac2e487c80678de7873c954525d2,USDaf,asymmetry finance,0,,,,,no entry,,
+0xe52e4d0f21e810fb81ef0fde1bf6d18805f51bec,sUSDaf,asymmetry finance,0,flag bound,1.0008903800260296,0,0.0,measured,1.0008903800260296,23142716
+0x233f5adf236cab22c5dbdd3333a7efd8267d7aee,sUSDaf,asymmetry finance,0,,,,,no entry,,
+0xa8eea676ba075a9b1630bd9c2468df6d804c4344,WOUSD,origin,0,,,,,no entry,,
+0x7057c9e6f213bbb9b845fc57010034e9e4a69e8a,MC_PTs,midas,0,,,,,no entry,,
+0xd614fe385663110d3d4fcae270e88d4d76c58b8e,AIDaUSDT,gaib,0,filter,1.0,0,0.0,measured,1.0,23135570
+0x2877efcb13fd7639dc826276012736d02645e60d,AIDaUSDC,gaib,0,filter,0.999795,0,7.818833165795208e-06,measured,0.999813,23135570
+0x8f7eddfa1a03d872da73d9588b040b608238f863,syrupUSDC,syrup.fi,0,filter,0.999795,,,units unread (no yield-token price at entry),,23135570
+0x4eaa571eafcd96f51728756bd7f396459bb9b869,USDe,ethena,0,filter,1.001,0,0.0,measured,1.001,23128405
+0xe3ce880cbde82a343b424c105e98164672851a8d,atvUSDC,aarna protocol,0,flag bound,101.52,,,units unread (no yield-token price at entry),,23123746
+0x4e2c49b518f4763e84f3ece94ce2bfbd6c3b84d9,atvUSDC,aarna protocol,0,flag bound,0.999805,,,units unread (no yield-token price at entry),,23165495
+0x6524421041a33a559831a6d305936361b6e4d217,iUSD,infinifi,0,filter,0.999877,0,0.0,measured,0.999877,23192892
+0x10e3e052bdee38c468ad092c87d330b59af6bbeb,USR,resolv,0,filter,0.998553,0,0.0,measured,0.998553,23443482
+0x2b0c826bb68fb3ff9d29db368af6210b302ab31b,sUSP,pareto,0,,,,,no entry,,
+0x9799a74f62cfab92294459787e3072546760abdc,atvUSDC,aarna protocol,0,,,,,no entry,,
+0xcc781b043933c10a04409b22aada3a3d1a7f29d4,stcUSD,cap,0,filter,,,,units unread (no asset price at entry),,
+0x3a4204255257698e379245ef94274ef3b2907296,mHYPER,midas,0,filter,0.999785,,,units unread (no yield-token price at entry),,23214395
+0x8585177b041cd3c3fbec607fb620230259cd70db,YU,yala,0,filter,0.999079,0,0.0,measured,0.999079,23286025
+0x6d60ee6217a2a76859861962a6fb8a28f9dac2a3,sGHO,aave,0,,,,,no entry,,
+0x8268d9d5d3e938812cd7d0b1d3fca478fb202d1a,sYUSD,aegis,0,filter,1.0,0,0.0,measured,1.0,23271730
+0x307c15f808914df5a5dbe17e5608f84953ffa023,cUSD,cap,0,filter,1.001,0,0.0,measured,1.001,23264565
+0x71d857c437c56562a27aa087bc3fe529b35b6948,mAPOLLO,midas,0,filter,0.999748,,,units unread (no yield-token price at entry),,23286025
+0xf342d4bde4ec5b4bba94c17ab4c92ee3792abd5e,tUSDe,terminal,0,filter,1.001,0,0.0787471685683062,measured,1.2,23328981
+0x40b7380796751d15005197fb488b0449bd691e46,USDS,sky protocol,0,,,,,no entry,,
+0xaf9d76938e66d0e52c80fbaa35bed623d9a57eaa,slvlUSD,level,0,flag bound,0.9986759781520983,,,units unread (no yield-token price at entry),,24093082
+0xeb5819b31a0378407f43aba2f3e9d16b40aa5ec7,sUSDf,falcon finance,0,filter,1.001,0,-0.0005525963346436678,measured,0.9997271374842392,23336103
+0xa4cca69ca1a2daace3d69881dce3147fa71dffd3,alUSD,almanak,0,flag bound,0.999806,12,11.99969450048645,measured,999102945148.2356,23294458
+0x361a152430be7980daad61ebf3471a8171b011e7,wstUSDN,smardex,0,flag bound,,,,units unread (no asset price at entry),,
+0x39c3f8e0e7c6f44dc8f0397feb124517ba82e26e,wstUSR,resolv,0,,,,,no entry,,
+0x79f06a8dc564717a9ad418049d0be9a60f2646c0,alUSD,almanak,0,filter,0.999806,,,units unread (no yield-token price at entry),,23336103
+0xe8cfd40995720f69dc5ae941c1166f9d4b5e40e2,sreUSD,resupply,0,,,,,no entry,,
+0xa549ea12e9bef89c604183404a929d78a4941eb8,xUSD,stream,0,filter,0.999705,,,units unread (no yield-token price at entry),,23464929
+0x634dc4b08818021fa55a16044495b02ad45ec430,upUSDC,upshift finance,0,,,,,no entry,,
+0x126b8f10b8a6f3d3dbe5dc991ceb14aba6345e04,siUSD,infinifi,0,filter,0.9998431108231781,0,-8.888703277682755e-07,measured,0.999841064446811,23515011
+0x56649da435f9a9a57ee9c4c06b728e4ba84fcc6b,mFARM,midas,0,filter,0.9996945758742807,12,12.000132736451445,measured,1000000166197.241,23536460
+0x5491f502e9eb4b8813aa7f57895a4a6d0055a25b,DUSD,makina,0,flag bound,0.9998011589726798,,,units unread (no yield-token price at entry),,23524576
+0x41264f35ef7ef8c4905ca98052e8d7480f12859e,jrUSDe,strata,0,filter,1.0005088999947946,,,units unread (no yield-token price at entry),,23557920
+0xa83174f1dd8475378abca9d676dad3ce97409e0a,srUSDe,strata,0,filter,1.0005088999947946,,,units unread (no yield-token price at entry),,23557920
+0xc35ec9d0d39bfa41af786e3ce91f904dd5fb2eac,syrupUSDC,syrup.fi,0,,,,,no entry,,
+0x0e3735d5ee96d21426ee40e7dcb623513e0b6876,fxSAVE,f(x) protocol,0,filter,1.0019444047199606,0,-9.592751971115106e-05,measured,1.0017231184003705,23693628
+0x233062c1de76a38a4f41ab7c32e7bdb80a1dfc02,alUSD,almanak,0,filter,0.9998037880662387,12,12.000320163402545,measured,1000541118644.0801,23593662
+0xa00f596e9d03fe90c5d22c15b468e8dce4d24de0,rUSD,reservoir,0,,,,,no entry,,
+0x41b5236df40c4718a76d4342e83153556373c072,wsrUSD,reservoir,0,,,,,no entry,,
+0x3d0ef4b41975c52a004c401ee736428620c3ba71,sfrxUSD,frax,0,,,,,no entry,,
+0x1b35ba95514ab28dd16253be92f58e0748261abb,mEDGE,midas,0,flag bound,1.0614878,0,0.0,measured,1.0614878,23693628
+0xdd4ffa11c7042852c37b81ec884c6f6e32d12f59,mMEV,midas,0,flag bound,1.0828246,0,0.0,measured,1.0828246,23693628
+0xfe8acf962f9a67d67b858819acee296dfda878dd,mMEV,midas,0,filter,0.9998760899008605,12,12.000054057452003,measured,1000000554106.6692,23686487
+0xaf5669e4ed9a999667cd2b810878022cf54866d1,mEDGE,midas,0,,,,,no entry,,
+0x261b252546c7b54cc82bee9b69615ebefcc22ed9,ynUSDx,yieldnest,0,,,,,no entry,,
+0xaadbc004dacf10e1fdbd87ca1a40ecaf77cc5b02,USDe,ethena,0,,,,,no entry,,
+0xed81f8ba2941c3979de2265c295748a6b6956567,sUSDe,ethena,0,,,,,no entry,,
+0xa444ff5ad4ca1f234c95a6214849ac550722b6dc,coreUSDC,upshift finance,0,filter,0.9998074039962176,,,units unread (no yield-token price at entry),,23679339
+0xe6f6fc985e74ea85d7d3ce5e2301c50bb54763ef,ctStableUSDT,stable,0,,,,,no entry,,
+0x0f998fa5ecaf0f08d877d73773f76e227a5e517b,DUSD,makina,0,filter,0.9998760899008605,,,units unread (no yield-token price at entry),,23686487
+0xcfed4068161991b1fcb8c189509a9fa9078f09a8,USN,noon capital,0,,,,,no entry,,
+0x97af38b0f96df80c29bf2e7b4ae6c70dcbcb6eba,sUSN,noon capital,0,filter,0.9999691963065404,0,-0.00011779938874596419,measured,0.9996979983272952,24014285
+0x9c0f10226f335054fa024e49631fda3f56faa148,ctStablefrxUSD,stable,0,,,,,no entry,,
+0xc4fb3b527965334fd9db7da0ee5cd6174ae6d6eb,ysUSDC,superform,0,,,,,no entry,,
+0x68e0dc97d053edcc6fcdbf7aeb551258357882df,mRe7YIELD,midas,0,,,,,no entry,,
+0xe4daf4354a2028442946356dd6a49977d89646cd,ctStableUSDT,stable,0,,,,,no entry,,
+0xeaac9b0b4f25cc63255198a3920fcf7752509586,USD3,3jane,0,filter,,,,units unread (no asset price at entry),,
+0x43137fc40f8bb704ae6e1e912d85d90556167d69,AID,gaib,0,filter,,,,units unread (no asset price at entry),,
+0x83fbf88733474f8d6b27a6c7df24f83c07846301,sAID,gaib,0,filter,,,,units unread (no asset price at entry),,
+0x31c99d52a1a186870e38682584999dd1eefbbd2e,nBASIS,nest,0,flag bound,0.9997108540901443,0,0.00012559263128824355,measured,1.0,23727865
+0x520dc4a08e55f6bcc241e0fb780a683a425e8956,nBASIS,nest,0,,,,,no entry,,
+0x34a62b3cfd9cec81749a0a2214baac13507c6a4e,cUSDO,openeden,0,flag bound,0.9986733265030681,0,4.347059717184397e-05,measured,0.9987732934620491,24544538
+0xcd9573442af27a2d050dc6ee199a6b2f98354907,cUSDO,openeden,0,,,,,no entry,,
+0x40bcb355623ad5b82709a3fd0d49af2207eb19e5,sThUSD,tharwa,0,,,,,no entry,,
+0x6d520a943a4da0784917a2e71defe95248a1daa1,NUSD,neutrl,0,filter,0.9992850315081164,0,0.0,measured,0.9992850315081164,23829427
+0x5123f4ebd006807e990c28750be248f2e3173793,mHYPER,midas,0,filter,0.9997032271515947,12,12.000129058191458,measured,1000000350573.6616,23836544
+0x07b97f4733c0d5d8ad3a59b10726c44f2abaefbe,mAPOLLO,midas,0,filter,0.9997032271515947,12,12.000129249841237,measured,1000000791863.8375,23836544
+0xca6e93df62f12e6cc6f4caf1bd6dbd6d40d2bc8a,msyrupUSDp,midas,0,filter,0.9999774464397552,12,12.000010163370296,measured,1000000848210.7192,23893472
+0x13333e7caf39a9f9203852e0817d923a3c2f549a,USDaf,asymmetry finance,0,,,,,no entry,,
+0x3d39e4d42b3f6b493ee52ad5a0d8cb222f03f152,iUSD,infinifi,0,filter,0.9991921426219835,0,0.0,measured,0.9991921426219835,23936303
+0xdae3af415a6eb060bbfa34ac7e805880f9b632f4,sNUSD,neutrl,0,flag bound,0.9994961513952988,,,units unread (no yield-token price at entry),,23943068
+0x83b2c0b470ff5f2a60d2bf2ae109766e8bb3e862,ysyBOLD,yearn,0,,,,,no entry,,
+0xf5cacfd722bffd141ef8f1d1e4270b8fb2db5136,sNUSD,neutrl,0,flag bound,1.0002994460934713,,,units unread (no yield-token price at entry),,23894733
+0x6d8c4de7071d5aee27fc3a810764e62a4a00ceb9,sNUSD,neutrl,0,filter,0.9999329150504601,,,units unread (no index at entry),,23893472
+0xb327ead785574789bf4f7ef32bcdeae9513983d1,syrupUSDC,syrup.fi,0,,,,,no entry,,
+0x4cec667cd34e55d8e6f3c492a8bb95da83481345,reUSD,re.xyz,0,flag bound,0.9997542390167579,12,11.999883566527735,measured,999486242853.4384,24745175
+0x99a4e4cef2cce7b894f84b9ed72b6aad988e8b1a,sYUSD,aegis,0,,,,,no entry,,
+0xf5929a1c332ceab7918a4593a43db2b9ac20095f,reUSD,re.xyz,0,filter,1.000116021926474,12,11.999105249501488,measured,998057664815.7694,24014285
+0x6cb9a013604a567a5834fadd411165b1ca616783,reUSDe,re.xyz,0,filter,1.0000522989286198,0,0.00040178197038934037,measured,1.0009779125817377,24186241
+0x1b246be57145a6baf0f987a3e22274da0f539df2,sUSP,pareto,0,,,,,no entry,,
+0xadf479af2e305a7a885c43a3fb86c05836fb982f,sUSDa,avalon finance,0,,,,,no entry,,
+0xfabeefc5369aa5270b401f4ee062d17fb5f1ec2a,jrUSDe,strata,0,filter,1.0000522989286198,0,0.00031611783810716763,measured,1.0007804902068254,24186241
+0xafb7d6d1e9bca5b675adc9b4f52f0cdfddec9654,srUSDe,strata,0,,,,,no entry,,
+0xaec73502e11084e324eb919fd9c140389d801951,siUSD,infinifi,0,flag bound,0.9954609906394648,0,-7.203061217147501e-06,measured,0.9954444803974716,24166055
+0x564f279b0226f60a40f1e4b8c596feb87c383bfa,siUSD,infinifi,0,filter,1.000213625789463,0,3.436719106088123e-08,measured,1.0002137049397528,24179079
+0x371807623e6d32acfad255046211c3f12f803f98,siUSD,infinifi,0,flag bound,0.9954419403382601,0,0.0,measured,0.9954419403382601,24166165
+0x6e3c46b462dea960b714916c2c58a199b29a642c,siUSD,infinifi,0,flag bound,1.000605448130519,0,0.0,measured,1.000605448130519,24166604
+0x62ee7fc080f4dc0dae80ee7b93ce397c509ed8fd,sUSDe,ethena,0,flag bound,1.2264163408379778,0,0.0,measured,1.2264163408379778,24845605
+0xae77b169530c407f298ebbe28ecfc768f63a296f,siUSD,infinifi,0,flag bound,1.0022541466653445,0,-0.0010547842133638143,measured,0.9998228951671092,24166974
+0x31eb50c206644d735274e8900d67afa00e38c729,siUSD,infinifi,0,flag bound,1.0000450152451346,0,7.305149155788007e-07,measured,1.000046697395023,24845605
+0xb8834e252ddc6a54103fa29ebc2005423869e49d,jrUSDe,strata,0,flag bound,0.9998765486473552,0,-0.00017586330820673735,measured,0.9994717403730029,24179948
+0xa3336f04f7afbf26714331e395054f33b77c9b8d,USDe,ethena,0,,,,,no entry,,
+0x8dae8ece668cf80d348873f23d456448e8694883,sUSDe,ethena,0,,,,,no entry,,
+0xfb6a09634a3c1ac05318f85321980d1208372793,savUSD,avant protocol,0,filter,0.9983288328057853,0,9.988392448682978e-06,measured,0.9983517937579998,24229220
+0x8435f33dcbcf77641261f5ae9273a8de6dec8cfe,mHYPER,midas,0,filter,0.9997003113669836,12,12.000130403643984,measured,1000000531938.2244,24272265
+0xb1aa024da92e80f6d684a80429882874455da011,msUSD,main street finance,0,,,,,no entry,,
+0xe2aef2a77a2db2757455d799fb1ceb2a3ea7a04c,msY,main street finance,0,filter,1.0033353147440172,0,-0.0012262886390396073,measured,1.000506259084584,24286607
+0xac24a6f0068d9701eaea76ab0b418021017f8d59,stcUSD,cap,0,,,,,no entry,,
+0x9eaaeda23177b7168c55a3a0f937f67919733449,cUSD,cap,0,,,,,no entry,,
+0x1f22d0e30c1d56937e12ee0bf946547698175ee8,mAPOLLO,midas,0,filter,0.999516714895178,12,12.000210304338255,measured,1000000841709.9055,24336785
+0xd72c8c4af3fc310c86b294afd62b1608d49ee6ec,sAID,gaib,0,,,,,no entry,,
+0x30cc6a97930fae5881f46c24b9ac8f7a244ee224,AID,gaib,0,,,,,no entry,,
+0x696a9d9d4b0ba471ac309da8e168a2962af6ab22,USD3,3jane,0,filter,0.9996279672931525,,,units unread (no yield-token price at entry),,24322443
+0xed3d7095fe3ab6bb1bd2b7c801a2ecc46d0f7a32,mMEV,midas,0,,,,,no entry,,
+0x272de61d685e3be818a7ec9445746acbcb78f023,sUSN,noon capital,0,,,,,no entry,,
+0xa915b432f71167050d947e658f873ecc5a9bf10d,jrUSDe,strata,0,flag bound,0.9997471362575426,0,-0.00010287199166914576,measured,0.9995103526840052,24290571
+0x42826337a249b3162d133f65d8f79b4a22e82f45,sUSDf,falcon finance,0,,,,,no entry,,
+0x2693b8cb85940e550d55a408e406f7c4e6e34b62,USDf,falcon finance,0,,,,,no entry,,
+0xf1e214162b6f716beff02295110677b45dc394cd,DUSD,makina,0,flag bound,0.9995982823100185,12,12.000033153148188,measured,999674592501.1625,24316459
+0x46f09f5c6a8936caa8ff5ea1f12829e3dd553fc6,mEDGE,midas,0,,,,,no entry,,
+0x926fac5b12544c2e7bfa8ce3dd83a4c8ed988da8,sBOLD,liquity,0,,,,,no entry,,
+0x70d87838387bd8876c9e9ecf509d1130d4ac7530,wstUSR,resolv,0,,,,,no entry,,
+0x3d83a85e0b0fe9cc116a4efc61bb29cb29c3cb9a,superUSDC,superform,0,,,,,no entry,,
+0xf968b785b4bfd5a6c0fc197b42264beeecf58d85,avUSD,avant protocol,0,filter,0.9985348741102287,0,0.0,measured,0.9985348741102287,24415493
+0x9c7e9376229e280375b642176bead7d88f9493c4,DUSD,makina,0,flag bound,0.999613464175102,12,11.99939287002423,measured,998217012433.4166,24340304
+0x110c61a7ddc9737fadb40e167a78b1310a798b62,DUSD,makina,0,,,,,no entry,,
+0xd8fdddf9ea5a3b703f6ffdf8e4329d0d4083f1f5,stUSDS,sky protocol,0,,,,,no entry,,
+0x3bdeb7eb5de337a56b4156db5036782eab188919,TermMax-USDC-Vault-V2,token:termmax-usdc-vault-v2,0,,,,,no entry,,
+0x6354b7dd06050da44a21d680436838a08e7dcec4,USP,piku,0,,,,,no entry,,
+0x723fcaa9830f6b6f68ebf7e30c097532a4cbbd26,srNUSD,strata,0,filter,0.9987051314652662,0,-1.1384910213433006e-05,measured,0.9986789510285036,24781026
+0x9f56fbe66110f4a0bc9a6ced9c35c4cfdfefb92f,jrNUSD,strata,0,filter,0.9985976289676963,0,0.0004260212130571336,measured,0.9995776840201432,24487167
+0x517e54f58b5c587726c577abbcab3e74aa51161e,iUSD,infinifi,0,,,,,no entry,,
+0xed29a86ac1d85199232da55043f6307448973c91,NUSD,neutrl,0,,,,,no entry,,
+0x4bba42da555f3d8c2b441ca6d8ef9bd1ebf3bff8,sNUSD,neutrl,0,filter,0.9986423256954063,0,0.00028726760825832675,measured,0.9993031042777838,24501511
+0x403b2cfd3e82e614ae170eb81d5d012ffc46be4e,SIERRA,sierra,0,,,,,no entry,,
+0xc5b32dba5f29f8395fb9591e1a15f23a75214f33,USDG,global dollar,0,,,,,no entry,,
+0xf706690d4049b0a0f4cff7ff6f736f9a1ce0566a,aRLUSD,aave,0,,,,,no entry,,
+0x5d88790d68c45d2cec4b7b1ad842587e1c51188a,aPYUSD,aave,0,,,,,no entry,,
+0x11aa6742bc3afd713e7fd3f0d3b1f7507cf2ad12,USD3,3jane,0,,,,,no entry,,
+0xe1924a8fe484aef486b7bed5c08dd47b5bd81372,syrupUSDC,syrup.fi,0,,,,,no entry,,
+0x4bc9b3bb7c494e8d90854dfb87dda47312856254,siUSD,infinifi,0,,,,,no entry,,
+0x03ff495bd00447a6b823b5805950517b28e6d994,ctDefiUSDT,stable,0,,,,,no entry,,
+0xfc82267a9e065aaf407f64dadd49bfbdc9511fb1,srUSDe,strata,0,,,,,no entry,,
+0x36159b0539b019f1896800b40e52150471799668,jrUSDe,strata,0,,,,,no entry,,
+0x72b4032a479fca1fb8ca31a4f62365a9faddfee5,mTBILL,midas,0,,,,,no entry,,
+0x440a67f76f569b67a993aeaff58d198705ec5fe4,sYUSD,aegis,0,,,,,no entry,,
+0xa556b5327372ab8aaefda2b756eed0608afd6ca5,SIERRA,sierra,0,filter,0.999768582886562,0,2.5537814185620927e-05,measured,0.9998273739973248,24788192
+0x145a00b3e996aa1692d22f9e49499394e6cea981,eEARN,ember protocol,0,,,,,no entry,,
+0x12c325296da0fcf326e9677473d81377b5424024,eTHIRD,ember protocol,0,,,,,no entry,,
+0x1dd42eba56ff13b998aecd5216468fbb6dad1897,eACRED,ember protocol,0,flag bound,1.0000191835587113,,,units unread (no yield-token price at entry),,24796914
+0xfcdc9a156fbea62beb4975fb023d5ecb6c1a733c,eACRED,ember protocol,0,,,,,no entry,,
+0x2d13ce96167f37bcc2be16171b9f6ab30d0a54ce,srmHYPER,strata,0,,,,,no entry,,
+0xc653dec003b80593ff56dec9f94095da360a9aa7,jrmHYPER,strata,0,,,,,no entry,,
+0x9afe7a057a09cf5da748d952078c9c99938b4329,USDat,saturn,0,filter,0.9982006978397724,0,0.0,measured,0.9982006978397724,24867119
+0xa100708967f5ff02fd1d088dbfad6e07a11d6ed9,aEthUSDG,aave,0,,,,,no entry,,
+0xdf014ab15b68e3b8db53e8d307d01b81cce98739,mHYPER,midas,0,,,,,no entry,,
+0xa268168e73791e2a0ab48ded41ecf6dc923cd17f,mAPOLLO,midas,0,filter,0.9996511310136054,12,12.000151671293894,measured,1000000306205.0657,25728039
+0x43c97094da0e894d3af2fda6f507d59a29888251,USDe,ethena,0,,,,,no entry,,
+0x177768caf9d0e036725a51d3f60d7e20f2d4d194,sUSDe,ethena,0,,,,,no entry,,
+0x06ef6feeb07a6ea87d3e5523991a20bf86c8ddaa,loAZND,mudigital,0,flag bound,,,,units unread (no asset price at entry),,
+0x58cfd9fe39bf91a1fd36497cbe74e997f4d5d7c7,loAZND,mudigital,0,,,,,no entry,,
+0x61703e1ea2887fffd4b5f777bafd6abd7122bcf9,superUSDC,superform,0,,,,,no entry,,
+0x05b5a8bd55d17a7cc8133d8ccd285f83be01a062,savUSD,avant protocol,0,,,,,no entry,,
+0xb9891c75bccef3c55a4566efdb1cdc1e337087b6,mROX,midas,0,,,,,no entry,,
+0x30935c233f6f45fa9beaae92a5e497b88d90ed69,sUSDD,usdd,0,flag bound,0.9997523462468187,0,-2.7102875761065455e-05,measured,0.9996899569711359,25096819
+0x45252f9a932910abc436644f0b29f5531f0eb4cc,sUSDD,usdd,0,,,,,no entry,,
+0x649325d40afa8448a9161a6cd9da27dedc2a9115,PRIME,hastra,0,,,,,no entry,,
+0x8308e53f584a7e5f0c581059d9ba971c0bec9454,fxSAVE,f(x) protocol,0,,,,,no entry,,
+0x9c560ebaf78e596cbcc27411d633a74d628dd7dc,sUSDS,sky protocol,0,,,,,no entry,,
+0x9dbb0d00f965e22f51434c0ea2c2e09dfbcffb62,tmvUSDC,token:tmvusdc,0,,,,,no entry,,
+0xf80b67a32df07960c731794769309e3d30e9717f,USDG,global dollar,0,,,,,no entry,,
+0x4af2e5411636b5bc460ebf44b83fd1f4e8c7b783,nOPAL,nest,0,filter,0.9998275926950985,0,7.488199644565879e-05,measured,1.0,25326350
+0x0fad2688313ec6883420118b6fcc74c6a5c86419,jrNUSD,strata,0,,,,,no entry,,
+0xdb3b421176215ad746ecba51a10e1c522e02c261,srNUSD,strata,0,,,,,no entry,,
+0xb1edcea8f9be0b97a9c4065a16cfa3cd362c3bde,sNUSD,neutrl,0,filter,0.9990854846661532,0,5.518970369318349e-07,measured,0.9990867542946933,25462598
+0x01d143a7665bb5ae93fbb3120f1f679bb5ad6164,NUSD,neutrl,0,,,,,no entry,,
+0x75d2d1974a63974d82b734b8532ea7faba6cf1eb,ROY-JT-apyUSD,royco apyusd,1,,,,,no entry,,
+0x8159812b1d8da62bd071869341183a19f2d5d89b,ROY-ST-apyUSD,royco apyusd,1,,,,,no entry,,
+0x78f6927ab0600c445178645f3c64afec85f6dd8a,jrUSDe,strata,0,,,,,no entry,,
+0x66ec657c59cdcaf171ab43b83da3942758bf8a97,srUSDe,strata,0,,,,,no entry,,
+0xcb975d7694295532b82529b175e14e233a36b22d,siUSD,infinifi,0,,,,,no entry,,
+0x3ffdf143cbe1e594fba183e2b9035eb027a732ec,USP,piku,0,,,,,no entry,,
+0x1f40b9a1d21afedbe3c49776e7790ed2139ec075,SIERRA,sierra,0,filter,0.9997320621667334,0,-7.45221910189306e-05,measured,0.9995605291744465,25441105
+0x932a3432ee6a2556b5de0020845f62081c637a2c,eEARN,ember protocol,0,,,,,no entry,,
+0xf4499bdb0141bfb9f637670e7fe2e678289b1da7,sthUSD,tharwa,0,,,,,no entry,,
+0x51006d8e8ad2846e3b5976fafb3f2304ff6d2544,mixUSDC,alchemix,0,,,,,no entry,,
+0x4b912476356c914b154524c59b5a438a88e99429,mixUSDC,alchemix,0,,,,,no entry,,
+0x7e60781d56c06813b6800252fb736388d3703690,trUSD,tori,0,flag bound,0.9997536201904272,0,0.0,measured,0.9997536201904272,25850009
+0x7bc3830afa3e5f5b6357f0539ac5fcc2a651eb87,strUSD,tori,0,flag bound,0.9997536201904272,0,-0.0009942958775085967,measured,0.9974673515478194,25850009
+0xac028348c46d3455899a2b9b50077c11960eaddb,strUSD,tori,0,filter,,,,units unread (no asset price at entry),,
+0xfcf009cb3135da12a6eb1f73f3ee05392a7bc947,trUSD,tori,0,filter,0.9996792978640683,0,0.0,measured,0.9996792978640683,25706531
+0x22fcdf7be34a72bddbf4a6eeeb489b1f29062f0b,SIERRA,sierra,0,filter,0.999623192295781,0,-0.00019701730170179103,measured,0.9991698169767257,25735200
+0x47ad2cd1dd15739a7a035b9d3b7828d916fef77e,sUSDe,ethena,0,,,,,no entry,,
+0x1f34887b270bfaf56cf7973572654874c8ed740e,siUSD,infinifi,0,filter,0.9985422728600883,0,-5.202213297658629e-07,measured,0.9985410767530698,25893051
+0xbeab098b510f758cd35122ee345957b8eccbb322,sUSDD,usdd,0,,,,,no entry,,
+0xe10afe8c8563a5a028ce217eba000c63f077bde3,USDe,ethena,0,flag bound,,,,units unread (no asset price at entry),,
+0x6289a469287d9ff7e7016c07d9700b32774f88f9,USDG,global dollar,0,flag bound,,,,units unread (no asset price at entry),,
+0x68b647308f86f8669eaced155a9168769ce72265,sUSG,tangent finance,0,,,,,no entry,,

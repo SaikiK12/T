@@ -69,11 +69,16 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
   jamais être atteint.
 
 ## 5. Ce qui reste ouvert (où reprendre)
-- **R549, les PT Pendle tenus à l'échéance** : gelé le 09-12 (`PREREG.md`, sha 09bbd60d) et lancé le même jour. Le
-  résultat est dans `experiments/pendle_pt_v1/`, avec son FINDINGS.
-  - Si le FINDINGS manque, c'est que la lecture s'est arrêtée en route. On la reprend depuis la racine du dépôt avec
-    `PYTHONPATH=. python scripts/run_pendle_pt.py resume`. Les réponses déjà lues sont en cache dans
-    `results/raw/` ; ne jamais relancer `run`, qui refuse de toute façon.
+- **R549, les PT Pendle tenus à l'échéance** : gelé le 09-12 (`PREREG.md`, sha 09bbd60d) et lancé le même jour.
+  Verdict **ARTEFACT** (`experiments/pendle_pt_v1/FINDINGS.md`) : sur 53 marchés, l'indice de Pendle était lu dans
+  une autre unité, et le rendement affiché (10¹³ pb par jour) ne veut rien dire. Ne jamais le relancer.
+  - **R551 le refait avec la seule correction d'unité** (`experiments/pendle_pt_fix_v1/`). Ma première correction,
+    par les décimales, était fausse sur deux contrats (L103) : l'unité est maintenant mesurée à l'entrée de chaque
+    position.
+  - Si `PREREG.md` manque dans ce dossier, R551 n'est pas encore gelé : il reste `DRAFT.md`, un critique, le gel
+    (`lab.prereg.freeze`), une ligne R551 au registre, puis `python scripts/run_pendle_pt_fix.py run`.
+  - Si `PREREG.md` existe mais pas `results/summary.json`, la lecture s'est arrêtée en route (souvent une limite de
+    débit d'une API) : `python scripts/run_pendle_pt_fix.py resume`, depuis la racine du dépôt.
   - L'étape suivante (rung d) est le taux de faillite des émetteurs de stablecoins à rendement, sur des centaines
     d'émetteurs (DefiLlama). Son brouillon est `experiments/stable_failure_v1/DRAFT.md`. Il n'est lu qu'après R549.
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.

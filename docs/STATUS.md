@@ -42,6 +42,10 @@
     stablecoins, dont 74 marqués. La marque « unsafe » n'est pas un verdict de faillite : elle couvre aussi des
     marchés sur sUSDe ou USDS, actifs encore vivants (doublons ou marchés jamais validés), et des marchés de test. Le test gelé valorisera chaque marché marqué au prix de son actif à l'échéance, sans
     supposer de faillite.
+    - **R549 est un ARTEFACT** ([FINDINGS](../experiments/pendle_pt_v1/FINDINGS.md)) : sur 53 marchés l'indice
+      de Pendle était lu dans une autre unité, et le rendement affiché ne veut rien dire. R551 le refait avec la
+      seule correction d'unité, mesurée à l'entrée de chaque position ([dossier](../experiments/pendle_pt_fix_v1/)) ;
+      ma première correction, par les décimales, était fausse sur deux contrats (L103).
     - Le test R549 est gelé le 09-12 après deux critiques (PREREG, sha 09bbd60d) et tourne le même jour
       ([PREREG](../experiments/pendle_pt_v1/PREREG.md)). Le second critique a trouvé cinq erreurs de plus, toutes en
       faveur de l'edge (L102). Le remboursement suit le code de Pendle : un PT se

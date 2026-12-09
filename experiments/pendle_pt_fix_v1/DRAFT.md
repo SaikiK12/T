@@ -43,8 +43,15 @@ not a blind test. Everything is R549's frozen rule (`experiments/pendle_pt_v1/PR
     |log10(W_entry / A₀) − k| ≤ 0.3, "ambiguous" otherwise (still used, and counted).
   - **V = W_exit / 10^k** for every exit that went through W (status "ok", "ok at +7d/+30d"). The exit's other
     values do not move: reading 2's accounting value A_exit × exchangeRate / I is a ratio of two reads on one scale.
-  - **No W at the entry** (a read reverts or is missing, or no yield-token price at entry): the unit is unknown.
-    Reading 1 is 0 (status "units unread"); reading 2 is the accounting value, or par if nothing was read.
+  - **No W at the entry** (a read reverts or is missing, or no price at entry): k falls back to the decimals rule,
+    k = SY decimals − PT decimals (the PT's decimals are the SY's `assetInfo` decimals). Every measured book market
+    followed it (148 of 148, 27 of them non-zero; table below). The measured k wins where both exist, and the run
+    counts where they differ (`n_measured_differs_from_decimals_book`).
+  - **With neither** (no W at entry and a decimals read missing): the unit is unknown. Reading 1 is 0 (status "units
+    unread"); reading 2 is the accounting value, or par if nothing was read.
+  - **Why not the bound for every unmeasured market.** 55 of the 203 book positions have no W at the entry, mostly
+    because DefiLlama has no yield-token price that day (32) or no asset price (18). The bound would set 55 exits to
+    0 for a missing price, not for a missing unit, and decide the verdict by data coverage.
   - **A request that fails at the entry** (not 200 after the retries) stops the run, and `resume` asks again. A
     transient error is not a loss. Blockscout answered 429 under load on 2026-12-09, so the entry block comes from
     DefiLlama's `block/ethereum/{ts}`, which gave Blockscout's block on all three times checked.
@@ -54,8 +61,24 @@ not a blind test. Everything is R549's frozen rule (`experiments/pendle_pt_v1/PR
   need the SY worth over 3.16 times, or under a third of, its asset on a day its market traded normally. The unit is
   fixed at the entry, so a loss at the exit stays whole (`test_a_failure_after_entry_is_kept`).
 
-## Units seen before the freeze (entry reads only; filled from `prefreeze/entry_units.csv`)
-PENDING
+## Units seen before the freeze (entry reads only; `prefreeze/entry_units.csv`)
+Made on 2026-12-09 by `prefreeze/entry_units.py` with the runner's `entry_units` before the fallback existed, so its
+"units unread" rows are the ones that now take the decimals. The 203 book positions (type 0, with an entry):
+
+| SY / PT decimals | Measured at entry | k measured | Not measurable at entry | Decimals k |
+|---|---|---|---|---|
+| 18 / 18 | 106 | 0 (all) | 34 | 0 |
+| 6 / 6 | 15 | 0 (all) | 14 | 0 |
+| 18 / 6 | 25 | 12 (all) | 6 | 12 |
+| 27 / 18 | 2 | 9 (all) | 0 | 9 |
+| 8 / 6 | 0 | none | 1 | 2 |
+
+- Measured and decimals k agree on all 148 measured positions. None is "ambiguous": |log10(W_entry / A₀) − k| has
+  median 0.000, 99th percentile 0.007 and maximum 0.079 (a factor of 1.2).
+- Why the 55 are unmeasurable: no yield-token price at entry 32, no asset price at entry 18, no index at entry 5.
+- The 7 non-zero fallbacks (Midas mHYPER and mAPOLLO, Almanak alUSD, Makina DUSD ×2, Aarna atvUSDC, Flux fUSDC):
+  their issuers' other markets were measured at the decimals k where they exist (Midas 12). An RLP-like contract
+  among them would get k too large and read as a near-total loss; FINDINGS lists their E one by one.
 
 ## Unchanged from R549 (its PREREG, cited by section)
 - **Universe:** `universe.csv`, a byte copy of R549's (same sha256 d5ad4111…).
@@ -75,9 +98,9 @@ scored (CLAUDE.md step 4 asks forecasts of tests, and this is a correction).
 
 ## Pre-mortem: it failed because…
 1. **A unit set wrong at the entry** erased or invented a loss: an SY already 3.16 times off its asset on its entry
-   day. Check: the "ambiguous" count, and each such market by name in FINDINGS.
-2. **Many entries lack a yield-token price** at the entry, so reading 1 takes the bound on markets that redeemed
-   well. Check: the "units unread" count against R549's "ok" exits; reading 2 is unaffected.
+   day. Check: the "ambiguous" count (none before the freeze), and each such market by name in FINDINGS.
+2. **A decimals fallback on an RLP-like contract** turned a sound exit into a near-total loss (E near 10⁻¹²).
+   Check: the 7 non-zero fallbacks' E listed one by one; an E below 10⁻⁶ is a unit, not a default.
 3. **A second unit error** in the ratio or the prices. The ratio is previewRedeem(10^SY decimals) / 10^token
    decimals (whole tokens per whole SY), checked on the conservation markets (aEthUSDT 1.185, sDAI 1.184); prices
    are DefiLlama's per whole token.

@@ -22,13 +22,13 @@ class Chain2(Chain):
         return super().__call__(url, data=data, **kw)
 
 
-def chain_units(er_raw, price, sy_dec=18, tok_dec=18, ratio=1.0, after=None):
+def chain_units(er_raw, price, sy_dec=18, tok_dec=18, ratio=1.0, after=None, pt_dec=None):
     """A fake chain whose SY index reads `er_raw` (the on-chain integer), the same at entry and exit.
 
     `price` is the yield token's USD price; `after` (a price) replaces it after the entry, for a failure.
     """
     p = price if after is None else (lambda ts: price if ts <= ENTRY_TS + 86400 else after)
-    return Chain2({("0xsy", rp.SEL_DECIMALS): sy_dec, ("0xtok", rp.SEL_DECIMALS): tok_dec,
+    return Chain2({("0xsy", rp.SEL_DECIMALS): sy_dec, ("0xpt", rp.SEL_DECIMALS): pt_dec, ("0xtok", rp.SEL_DECIMALS): tok_dec,
                   ("0xsy", rp.SEL_EXCHANGE_RATE): er_raw, ("0xyt", rp.SEL_PY_STORED): er_raw,
                   ("0xsy", rp.SEL_PREVIEW_REDEEM): int(ratio * 10 ** tok_dec), ("0xsy", rp.SEL_PAUSED): None},
                  prices={"0xtok": p, "0xusdc": 1.0}, hist=HIST)
@@ -56,14 +56,38 @@ class FixTests(unittest.TestCase):
         self.assertAlmostEqual(rec["v1"], 0.3)
         self.assertNotEqual(rec["p_yield_7d"], "")               # a hit: the stale-mark check ran
 
-    def test_unread_unit_takes_the_bound(self):
-        # no yield-token price at the entry: reading 1 is 0, reading 2 the unitless A x exchangeRate / I
+    def test_unread_unit_falls_back_to_the_decimals(self):
+        # no yield-token price at the entry, an 18-decimal SY over a 6-decimal PT: k = 12 from the decimals
+        c = chain_units(1_084_000, price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.084, pt_dec=6)
+        rec = fix.market_record(market(), c)
+        self.assertEqual((rec["units_k"], rec["units_kdec"]), (12, 12))
+        self.assertEqual(rec["units_how"], "decimals (no yield-token price at entry)")
+        self.assertAlmostEqual(rec["v1"], 1.0)
+
+    def test_unit_unread_and_no_decimals_takes_the_bound(self):
+        # no price at the entry and no PT decimals: reading 1 is 0, reading 2 the unitless A x exchangeRate / I
         c = chain_units(1_084_000, price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.084)
         rec = fix.market_record(market(), c)
         self.assertEqual(rec["units_k"], "")
         self.assertTrue(rec["units_how"].startswith("units unread"))
         self.assertEqual((rec["exit_status"], rec["v1"]), ("units unread", 0.0))
         self.assertAlmostEqual(rec["v2"], 1.0)
+
+    def test_measured_unit_wins_over_the_decimals(self):
+        # RLP-like: SY 18, PT 6, but the index is normalised: measured k = 0 although the decimals say 12
+        rec = fix.market_record(market(), chain_units(int(1.2 * E18), price=1.2, pt_dec=6))
+        self.assertEqual((rec["units_k"], rec["units_kdec"], rec["units_how"]), (0, 12, "measured"))
+        self.assertAlmostEqual(rec["v1"], 1.0)
+        self.assertEqual(fix.units_summary([rec])["n_measured_differs_from_decimals_book"], 1)
+
+    def test_a_unit_sized_exit_is_listed(self):
+        # an RLP-like contract left to the decimals (no price at entry) reads E near 1e-12: listed as suspect
+        c = chain_units(int(1.2 * E18), price=lambda ts: None if ts <= ENTRY_TS + 86400 else 1.2, pt_dec=6)
+        rec = fix.market_record(market(), c)
+        self.assertEqual(rec["units_k"], 12)
+        sus = fix.units_summary([rec])["units_suspect_book"]
+        self.assertEqual(len(sus), 1)
+        self.assertLess(sus[0][-1], 1e-6)
 
     def test_factor_two_is_reported_ambiguous(self):
         rec = fix.market_record(market(), chain_units(int(1.0 * E18), price=2.5))
