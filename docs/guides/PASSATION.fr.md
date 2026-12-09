@@ -65,9 +65,13 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
   jamais être atteint.
 
 ## 5. Ce qui reste ouvert (où reprendre)
-- **R549, les PT Pendle tenus à l'échéance** : gelé et lancé le 09-12 si le temps le permet. Le résultat est dans
-  `experiments/pendle_pt_v1/`, avec son FINDINGS. L'étape suivante (rung d) est le taux de faillite des émetteurs de
-  stablecoins à rendement, sur des centaines d'émetteurs (DefiLlama). Elle n'est lue qu'après R549.
+- **R549, les PT Pendle tenus à l'échéance** : gelé le 09-12 (`PREREG.md`, sha 09bbd60d) et lancé le même jour. Le
+  résultat est dans `experiments/pendle_pt_v1/`, avec son FINDINGS.
+  - Si le FINDINGS manque, c'est que la lecture s'est arrêtée en route. On la reprend depuis la racine du dépôt avec
+    `PYTHONPATH=. python scripts/run_pendle_pt.py resume`. Les réponses déjà lues sont en cache dans
+    `results/raw/` ; ne jamais relancer `run`, qui refuse de toute façon.
+  - L'étape suivante (rung d) est le taux de faillite des émetteurs de stablecoins à rendement, sur des centaines
+    d'émetteurs (DefiLlama). Son brouillon est `experiments/stable_failure_v1/DRAFT.md`. Il n'est lu qu'après R549.
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
   `docs/reviews/self_review_20261209.md`.
