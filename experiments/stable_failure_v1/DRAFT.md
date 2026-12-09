@@ -85,7 +85,10 @@ carry, with an honest interval.
 
 ## Open before the freeze
 - The runner (`scripts/run_stable_failure.py`) and its tests, run end to end on a fake response set (L102).
-- The base-coin map (an on-chain `asset()` read, no price) and its hash.
+- The base-coin map: built 2026-12-09 (`experiments/stable_failure_v1/base_map.csv`, ERC-4626 `asset()` and
+  `symbol()` at the latest block, followed up to three levels; no price). 62 type-0 accounting assets of R549 map to
+  53 base coins; 52 are already a base coin, 10 are wrappers. The base symbols are matched to DefiLlama's list by a
+  case-folded symbol rule at run time, so the list is not read before the freeze. Its hash goes into the inputs.
 - Primary records for UST and USDN dates.
 - A second critic on this draft and the runner (L102).
 - The program-trials count at the freeze.
