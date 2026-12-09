@@ -123,9 +123,11 @@ class EndToEndTests(unittest.TestCase):
     def test_the_command_itself_runs(self):
         import subprocess
         import sys
-        r = subprocess.run([sys.executable, "scripts/run_stable_failure.py", "run"], cwd=sf.ROOT,
+        # The usage, never `run`: after the freeze, `run` on the real lane would be the measurement itself
+        r = subprocess.run([sys.executable, "scripts/run_stable_failure.py", "usage"], cwd=sf.ROOT,
                            capture_output=True, text=True, env={"PATH": "/usr/bin:/bin"})
-        self.assertIn("not frozen", r.stderr + r.stdout)          # not an import error (L102)
+        self.assertEqual(r.returncode, 0, r.stderr)                 # not an import error (L102)
+        self.assertIn("usage (from the repo root)", r.stdout)
 
     def test_run_refuses_a_probe_that_differs_from_the_frozen_one(self):
         import hashlib

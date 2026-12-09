@@ -11,6 +11,21 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L105 · 2026-12-09 · The command test L102 asked for went stale on one lane and would have run the measurement on the next
+- **What happened.**
+  - L102 made every runner's tests call the command itself from a shell. The test ran `run` on the real lane and
+    expected "not frozen".
+  - After R551's freeze and run, that frozen test fails for good: the lane now answers "runs once".
+  - R550's test was written the same way. Once R550 was frozen, any run of the test suite would have launched the real
+    measurement on the real probe.
+  - Found when the suite went red after R551's run.
+- **What I do differently.**
+  - A command test calls the usage or a temporary lane, never `run` on the real one.
+  - A spent frozen test leaves the suites through `scripts/check.py`'s `FROZEN_LIVE_LANE`, with its reason, as the
+    lab already does for two forward lanes.
+- **CLAUDE.md:** none. It is L104's rule applied to a test: the check had a blind zone, here the state after the
+  freeze.
+
 ## L104 · 2026-12-09 · Two checks I trusted could not see what I said they saw; a guard states its blind zone
 - **What happened** ([second critic](reviews/room_20261209/critic_r551_draft4.md), [R551 FINDINGS](../experiments/pendle_pt_fix_v1/FINDINGS.md)).
   - **The unit gate.** Draft 4 of R551 said a wrong unit would be caught by the gate on E outside [10⁻⁶, 10]. The

@@ -35,6 +35,9 @@ FROZEN_LIVE_LANE = {
         "frozen by experiments/xfund_dhl_fwd/PREREG.md; reads R520's live journal (no longer empty)",
     "tests.test_forward_xfund_bfx.Bfx.test_read_on_an_empty_journal":
         "frozen by experiments/xfund_bfx_fwd/PREREG.md; reads R524's live journal (no longer empty)",
+    "tests.test_run_pendle_pt_fix.FixTests.test_the_command_itself_runs":
+        "frozen by experiments/pendle_pt_fix_v1/PREREG.md; expects the pre-freeze refusal, and R551 has run once "
+        "(results/.read_started), so the command now refuses as a finished lane",
 }
 
 
