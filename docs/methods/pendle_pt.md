@@ -148,8 +148,18 @@ read date) is a subset of it.
 - **Rule.** The agent's filter on the first day it is met, then held to maturity.
   - The filter: liquidity ≥ $2.5m, implied ≥ 8%, ≥ 30 days left.
   - The history has `tvl`, not `liquidity`. TVL stands in for liquidity, and the PREREG names it as a proxy.
-- **Return in USD.** (A_T / A_0) / P_0 − 1.
-  - A is the accounting asset's daily USD price from DefiLlama.
+- **Return in USD, valued at what the holder receives** (corrected 2026-12-09, before any price was read).
+  - At maturity one PT is worth one accounting unit, but only by the SY's own `exchangeRate`. Redeemed, it pays
+    1 / exchangeRate_T yield tokens.
+  - When an issuer fails, that rate can stay frozen. The xUSD SY (`0x9843…1b5e`) still reported 1.266 USDC per xUSD
+    on 2026-12-09, while xUSD traded near 0.05 (the scout's DefiLlama read for 2025-12-01).
+  - A value in accounting units, (A_T / A_0) / P_0 − 1, would show every such market intact: the failures the test
+    exists to count would vanish from it.
+  - So the exit value is V_T = (1 / exchangeRate_T) × Y_T, with Y_T the yield token's USD market price on the
+    maturity day (DefiLlama). exchangeRate_T is read on the archive node at the maturity block. The return is
+    V_T / (P_0 × A_0) − 1, with A_0 the accounting asset's USD price at entry.
+  - When the yield token has no market price at maturity (deUSD has none on DefiLlama), its loss is total in the
+    bound, and the market is listed by name.
   - P_0 = (1 + implied)^(−τ).
   - The swap fee at entry is assumed at 0.1-0.3% and reported at 1x/2x/3x. Redemption has no fee (assumed, to check on
     Pendle's page).
