@@ -1,0 +1,105 @@
+import json
+import tempfile
+import unittest
+from datetime import date, timedelta
+from pathlib import Path
+
+from scripts import run_stable_failure as sf
+
+D0 = date(2024, 1, 1)
+
+
+def series(n, f, start=D0):
+    return {start + timedelta(days=i): f(i) for i in range(n)}
+
+
+def coin(i, sym, gecko):
+    return {"id": str(i), "symbol": sym, "name": sym, "gecko_id": gecko, "peg": "peggedUSD", "mech": ""}
+
+
+class CoinTests(unittest.TestCase):
+    def test_break_even_formula(self):
+        self.assertAlmostEqual(sf.h_star(2.8, 0.75), 365 * 1.28 / 7500)
+        self.assertAlmostEqual(sf.h_star(2.2, 0.5), 0.0496, places=4)
+
+    def test_failure_needs_seven_days_and_a_gap_breaks_the_main_reading(self):
+        supply = series(400, lambda i: 50e6)
+        px = series(400, lambda i: 0.5 if 100 <= i < 108 else 1.0)
+        r = sf.coin_record(coin(1, "A", "a"), supply, px)
+        self.assertEqual((r["fail_main"], r["fail_day_main"]), (1, D0 + timedelta(days=100)))
+        self.assertAlmostEqual(r["years"], 100 / 365)                     # exposure stops at the failure
+        gap = dict(px)
+        del gap[D0 + timedelta(days=104)]
+        r = sf.coin_record(coin(1, "A", "a"), supply, gap)
+        self.assertEqual((r["fail_main"], r["fail_carry"]), (0, 1))       # carry bridges the missing day
+        short = series(400, lambda i: 0.5 if 100 <= i < 106 else 1.0)
+        self.assertEqual(sf.coin_record(coin(1, "A", "a"), supply, short)["fail_main"], 0)   # six days
+
+    def test_entry_on_its_own_history_and_constants_are_unmeasured(self):
+        supply = series(400, lambda i: 5e6 if i < 200 else 20e6)
+        r = sf.coin_record(coin(2, "B", "b"), supply, series(400, lambda i: 1.0))
+        self.assertEqual(r["entry"], D0 + timedelta(days=200))           # born mid-year: still counted
+        z = sf.coin_record(coin(3, "UST", "terrausd"), supply, series(400, lambda i: 0.0))
+        self.assertEqual((z["measured"], z["fail_main"], z["censor"]), (0, 0, "unmeasured"))
+
+    def test_quote_stop_below_the_threshold_is_a_failure(self):
+        supply = series(1200, lambda i: 30e6, start=date(2023, 1, 1))
+        px = series(300, lambda i: 1.0 if i < 299 else 0.6, start=date(2023, 1, 1))
+        r = sf.coin_record(coin(4, "X", "x"), supply, px)
+        self.assertEqual((r["fail_main"], r["fail_day_main"]), (1, date(2023, 1, 1) + timedelta(days=299)))
+        px = series(300, lambda i: 1.0 + (i % 3) * 1e-4, start=date(2023, 1, 1))   # a constant would be unmeasured
+        self.assertEqual(sf.coin_record(coin(4, "X", "x"), supply, px)["censor"],
+                         "quote stop at or above the threshold")
+
+
+class EndToEndTests(unittest.TestCase):
+    def test_probe_then_compute_on_fake_responses(self):
+        days = [D0 + timedelta(days=i) for i in range(800)]
+        ts = lambda d: int(__import__("datetime").datetime(d.year, d.month, d.day,  # noqa: E731
+                                                            tzinfo=__import__("datetime").timezone.utc).timestamp())
+        lst = {"peggedAssets": [dict(id=1, symbol="USDe", name="USDe", gecko_id="ethena-usde", pegType="peggedUSD"),
+                                dict(id=2, symbol="xUSD", name="xUSD", gecko_id="xusd", pegType="peggedUSD"),
+                                dict(id=3, symbol="EURC", name="EURC", gecko_id="eurc", pegType="peggedEUR")]}
+        coin_body = {"tokens": [{"date": ts(d), "circulating": {"peggedUSD": 40e6}} for d in days]}
+        prices = [{"date": ts(d), "prices": {"ethena-usde": 1.0, "xusd": 0.2 if i > 500 else 1.0}}
+                  for i, d in enumerate(days)]
+
+        def get(url, **kw):
+            if url == sf.LIST:
+                return 200, lst
+            if url == sf.PRICES:
+                return 200, prices
+            return 200, coin_body
+        with tempfile.TemporaryDirectory() as d:
+            lane = Path(d)
+            sf.probe(lane, get=get)
+            probe = lane / "results" / "probe"
+            self.assertEqual(sorted(p.name for p in probe.iterdir()),
+                             ["coin_1.json", "coin_2.json", "list.json", "prices.json"])
+            coins = sf.parse_list(json.loads((probe / "list.json").read_text()))
+            sup = {p.stem.split("_", 1)[1]: sf.parse_supply(json.loads(p.read_text())) for p in probe.glob("coin_*")}
+            px = sf.parse_prices(json.loads((probe / "prices.json").read_text()))
+            recs, s = sf.compute(coins, sup, px, {"usde": "ethena", "xusd": "stream"})
+        self.assertEqual((s["n_coins_peggedUSD"], s["n_entered"]), (2, 2))
+        self.assertEqual(s["all"]["main"]["failures"], 1)
+        self.assertEqual(s["known_failures"]["xusd"][0]["fail_main"], 1)
+        self.assertEqual(s["book"]["n"], 2)
+        rows = sf.by_year([r for r in recs if r["entry"]])
+        self.assertEqual([r["year"] for r in rows], [2024, 2025, 2026])
+        self.assertEqual(sum(r["failures_main"] for r in rows), 1)
+
+    def test_the_command_itself_runs(self):
+        import subprocess
+        import sys
+        r = subprocess.run([sys.executable, "scripts/run_stable_failure.py", "run"], cwd=sf.ROOT,
+                           capture_output=True, text=True, env={"PATH": "/usr/bin:/bin"})
+        self.assertIn("not frozen", r.stderr + r.stdout)          # not an import error (L102)
+
+    def test_run_refuses_before_the_freeze(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(SystemExit):
+                sf.run(Path(d))
+
+
+if __name__ == "__main__":
+    unittest.main()

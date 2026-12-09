@@ -34,7 +34,10 @@ carry, with an honest interval.
 - The bar 1.52 holds a venue-risk allowance of 0.39 bp a day over cash (`scripts/prove_best_edge.py:44-45`). Using
   cash (1.13) instead raises each h* by 365 × 0.39 / (10⁴ × L), which is 1.5-2.8 points. Both are reported.
 
-## Data (fetched after the freeze; every response cached)
+## Data (fetched by `probe` before the freeze, sealed, and hashed at the freeze)
+- `python scripts/run_stable_failure.py probe` fetches every response the run needs into `results/probe/` and prints
+  only their structure (keys, types, lengths), never a value. It runs only after R549's run. The freeze hashes the
+  probe files, so the data is fixed before the rule is frozen, and nothing in them is read until `run`.
 - `stablecoins.llama.fi/stablecoins` (the list), `/stablecoin/{id}` (each coin's supply history) and
   `/stablecoinprices` (daily prices), per the reader's report from the docs and source
   (`docs/reviews/room_20261209/reader_defillama_stablecoins.md`). The free API publishes no rate limit: a 429 waits
@@ -84,7 +87,9 @@ carry, with an honest interval.
 5. Failures cluster (the 2025-11 wave), so Clopper-Pearson is too narrow. The cluster bootstrap is the main interval.
 
 ## Open before the freeze
-- The runner (`scripts/run_stable_failure.py`) and its tests, run end to end on a fake response set (L102).
+- The runner (`scripts/run_stable_failure.py`) and its tests: written 2026-12-09, 7 tests including the probe and the
+  computation end to end on fake responses, and the command itself run from a shell (L102). The parsers follow the
+  documented shapes; the probe's structure print checks them before the freeze.
 - The base-coin map: built 2026-12-09 (`experiments/stable_failure_v1/base_map.csv`, ERC-4626 `asset()` and
   `symbol()` at the latest block, followed up to three levels; no price). 62 type-0 accounting assets of R549 map to
   53 base coins; 52 are already a base coin, 10 are wrappers. The base symbols are matched to DefiLlama's list by a

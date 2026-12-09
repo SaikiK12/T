@@ -163,7 +163,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (258)
+## Run: one lane's frozen measurement (259)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -373,6 +373,7 @@ line is the first line of the script's own docstring.
 - [`run_spot_costs.py`](run_spot_costs.py): R325 fixed source-aware spot/perp cost controls; no market PnL inference.
 - [`run_spot_costs_v2.py`](run_spot_costs_v2.py): R326 same-data mechanical input repair; frozen R325 failures remain untouched.
 - [`run_spot_perp_account.py`](run_spot_perp_account.py): R324 finite spot/principal, futures/collateral and raw-wire compatibility audit.
+- [`run_stable_failure.py`](run_stable_failure.py): R550 stable_failure_v1: the loss rate of dollar stablecoins per coin-year, from DefiLlama's free stablecoin API.
 - [`run_stock_carry.py`](run_stock_carry.py): R436 stock_carry_v1 (M493, gate 0): stock-perp funding carry across the crypto/TradFi barrier, as set out in experiments/stock_carry_v1/PREREG.md.
 - [`run_stock_tugofwar.py`](run_stock_tugofwar.py): R435 stock_tugofwar_v1: the overnight-versus-intraday tug of war across MEXC's US-stock perps (M492).
 - [`run_stockperp_gap.py`](run_stockperp_gap.py): R547 stockperp_gap_v1: the funding gap on stock perps between Kraken (premium only, no interest term) and trade.xyz on Hyperliquid HIP-3 (0.5 x [premium + clamp(0.01%/8 h - premium)]), as set out ...
