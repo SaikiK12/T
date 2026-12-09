@@ -97,6 +97,14 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
     d'OKX contre la moyenne de l'indice sur 30 minutes et sur une heure, échéances avant le 18-11 ;
   - les airdrops HODLer de Binance (jetons versés une heure avant l'ouverture). La même famille que M297, dont le
     short de cotation était nul (R188, R189).
+- **Deux lanes lancées en parallèle le 09-12 à 22:18 UTC** (deux sessions Claude Code sur le dépôt, chacune sur sa
+  branche, avec une PR brouillon vers `claude/yo-9a1k5w`) :
+  - **R553**, la décote des LST sur Binance (WBETH/ETH, BNSOL/SOL ; la piste GE1 tirée de Gemini), branche
+    `claude/ge1-lst-r553` ;
+  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser (ce qui trancherait R551),
+    branche `claude/pendle-exit2-r554`.
+  - Lis d'abord le corps de chaque PR : la ligne de rendement, la table par année, le verdict, le maillon faible.
+    Ne fusionne une PR qu'après qu'un critique a lu ses chiffres (c'est écrit dans la PR).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
   `docs/reviews/self_review_20261209.md`.
