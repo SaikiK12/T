@@ -16,3 +16,5 @@ eUSD lybra pop E fail 2024-01-17 listed 2023-09-11 last_expiry 2024-12-26: price
 xUSD stream pop E fail 2025-11-04 listed 2025-07-10 last_expiry 2025-12-18: price day-3 1.2641233145601722, at fail 0.9533776361160697, +30d 0.05789697806007674, min after 0.0009, last 0.0092; norm min 0.039; days >= 0.90 of peak after the failure 0 of 134
 YU yala pop E fail 2025-11-18 listed 2025-05-23 last_expiry 2025-12-04: price day-3 0.998826128801372, at fail 0.18647852960171615, +30d 0.7000780868662383, min after 0.0082, last 0.3699; norm min 0.125; days >= 0.90 of peak after the failure 2 of 158
 GHOUSR curve pop A fail 2026-07-30 listed 2025-02-12 last_expiry 2025-09-25: price day-3 None, at fail 0.16948445488415143, +30d 0.13029132961705142, min after 0.0350, last 0.0405; norm min 0.125; days >= 0.90 of peak after the failure 0 of 128
+yUSD: peak median 1.1348 set 2025-11-19; quotes before failure 137, of which >= 0.98 of peak 56; price 30d before failure 1.125332989918957
+vyUSD: peak median 1.0500 set 2025-11-19; quotes before failure 96, of which >= 0.98 of peak 63; price 30d before failure 1.0428521426395307

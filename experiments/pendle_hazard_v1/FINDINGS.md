@@ -1,18 +1,21 @@
-# FINDINGS: pendle_hazard_v1 (R556). The tokens Pendle's stablecoin PTs pay in failed at 12.3% per coin-year
+# FINDINGS: pendle_hazard_v1 (R556). The tokens Pendle's stablecoin PTs pay in failed at 12.3% per coin-year, 15.0% while their markets were open
 
 **Status:** run once on 2026-12-10 from the frozen PREREG (sha256 57965572…) and the hashed probe (85fa3620…). A
-measurement (gate 0): no money verdict was set. Every number in sections 1-4 comes from `results/summary.json`,
-`results/by_year.csv` and `results/tokens.csv`. Rows marked "post hoc" come from `posthoc/posthoc_20261210.py`
+measurement (gate 0): no money verdict was set, and none is drawn here. The numbers of sections 1-3 come from
+`results/summary.json`, `results/by_year.csv` and `results/tokens.csv`; R550's constants (2.69%, 12.6%, the h* band)
+from `experiments/stable_failure_v1/FINDINGS.md` section 3; R551's from `experiments/pendle_pt_fix_v1/FINDINGS.md`
+with line numbers where cited. Rows marked "post hoc" come from `posthoc/posthoc_20261210.py`
 (output beside it), written after the run; they are descriptive. A Haiku critic read the PREREG and runner before the
 freeze (`docs/reviews/room_20261210/critic_r556_prereg.md`, 1 blocking item answered) and another read this page
-(`docs/reviews/room_20261210/critic_r556_findings.md`).
+(`docs/reviews/room_20261210/critic_r556_findings.md`): it reproduced every number of sections 1-3 and found six
+blocking items, answered in this version.
 
 ## 1. By year (population E, the yield tokens, peak reference, main reading; quoted coin-years)
 | Year | Coin-years | Failures | Rate | Tokens that failed (day) |
 |---|---|---|---|---|
 | 2023 | 0.71 | 0 | 0% | |
 | 2024 | 5.99 | 1 | 16.7% | eUSD (Lybra, 01-17) |
-| 2025 | 33.20 | 6 | 18.1% | sUSDaf (08-04), xUSD (11-04), sdeUSD (11-07), YU (11-18), yUSD (11-20), vyUSD (11-20) |
+| 2025 | 33.20 | 6 | 18.1% | sUSDaf `0x0abd…` (08-04), xUSD (11-04), sdeUSD (11-07), YU (11-18), yUSD (11-20), vyUSD (11-20) |
 | 2026 (to 11-30) | 49.57 | 4 | 8.1% | USR (03-23), msUSD (06-21), wstUSR (07-30), GHOUSR-gauge (07-30) |
 | **All** | **89.5** | **11** | **12.3%** | |
 
@@ -30,7 +33,7 @@ freeze (`docs/reviews/room_20261210/critic_r556_prereg.md`, 1 blocking item answ
 | Unjudged: no price / one quote / constant | 22 / 2 / 0 | 9 / 1 / 1 |
 | Not dollar-scaled at entry (left out of par only) | 3 (fUSDC, atvUSDC ×2) | 3 (deUSD, atv111, USP) |
 
-- **Unjudged E tokens** (`summary.json` coverage): eACRED ×2, ctDefiUSDT, sUSDa, ctStablefrxUSD, ctStableUSDT ×2,
+- **Unjudged E tokens** (`summary.json` coverage): eACRED and eACRED-scaled18 (two addresses), ctDefiUSDT, sUSDa, ctStablefrxUSD, ctStableUSDT ×2,
   mROX, atvUSDC, a token named USDe at `0x98e5…` (not Ethena's main USDe address), mixUSDC, eEARN, ROY-JT/ST-apyUSD,
   csUSDL, slpUSDC, yvBal-GHO-USDf, Mock-USDG, coreUSDC, eTHIRD, TermMax-USDC-Vault-V2, sThUSD; one quote: wstUSDN,
   loAZND. Most are vault and curator wrappers. R551 left 29 exits unpriced; these are largely the same tokens, so the
@@ -62,38 +65,49 @@ band (2.56-14.45%).
 - **Against R550:** the primary 12.3% is 4.6 times R550's book class (2.69%) and just below R550's all dollar coins
   (12.6%). Its Poisson interval's lower end, 6.1%, is above 2.69%.
 - **Peak against par on E:** the peak reference adds three failures par cannot see, all yield-bearing tokens that fell
-  10% from their own level while staying above $0.90: yUSD (1.135 to 0.983), vyUSD (1.050 to 0.907) and sUSDaf (post
-  hoc). R551's two YieldFi exits read 0.87 of entry, so the peak rule matches their realized loss.
+  10% from their own level while staying above $0.90: yUSD (1.135 to 0.983), vyUSD (1.050 to 0.907) and sUSDaf
+  `0x0abd…` (post hoc). R551's two YieldFi exits read E 0.867 and 0.865 (`experiments/pendle_pt_fix_v1/FINDINGS.md:85-86`),
+  so the peak rule's 10% fall matches a loss R551 realized.
+- **Are the yUSD and vyUSD peaks held highs (the PREREG's blind zone)?** No, post hoc: each peak median (1.1348 and
+  1.0500) is the level reached on 2025-11-19, the day before the failure, by a steady rise; 56 of yUSD's 137 and 63
+  of vyUSD's 96 quotes before the failure are within 2% of it. Only sUSDaf `0x0abd…` rests on a single print.
 - **Live (the exposure a PT holder bore, E):** 7 failures in 46.8 coin-years, 15.0%, all of them before the token's
   last expiry: eUSD, sUSDaf and the five November 2025 failures.
 - **Carry-only failures:** lvlUSD (2026-07-05, one print at 0.8988 after a gap, back to 0.999 within 30 days, 59 of
   60 later days at or above 0.90 of peak; post hoc: a false alarm of the carry reading) and msY (2026-07-30, Main
-  Street, 0.33; real, msUSD's sibling).
+  Street, 0.33; real, msUSD's sibling). Without lvlUSD the E carry rate is 12 / 106.2 = 11.3%.
 
-## 4. Translation to a PT book (outside the measurement; h × L / 365 × 10⁴ bp a day)
+## 4. Translation to a PT book (outside the measurement; h × L / 365 × 10⁴ bp a day; no verdict)
 | Rate | L 0.5 | L 0.75 | L 0.97 |
 |---|---|---|---|
-| E primary 12.3% | 1.68 | 2.53 | 3.27 |
-| E live 15.0% | 2.05 | 3.07 | 3.97 |
-| R550 book class 2.69% (for reference) | 0.37 | 0.55 | 0.72 |
+| E primary 12.3% (all exposure to 2026-11-30) | 1.68 | 2.53 | 3.27 |
+| **E live 15.0%** (exposure up to each token's last expiry, what a PT held to expiry bore) | 2.05 | 3.07 | 3.97 |
+| R550 book class 2.69% (for reference) | 0.37 | 0.55 | 0.71 |
 
-- R551's realized loss on reading 2 was 2.23 bp a day (`experiments/pendle_pt_fix_v1/FINDINGS.md`). The primary
-  rate predicts 1.68-3.27, which contains it. R550's book class predicted 0.37-0.72, which does not.
-- Against R551's promise (2.76 bp a day), a loss of 2.5-3.1 bp a day at L 0.75 leaves 0 to 0.3: under the 1.52 bar.
-  This is a translation, not a test: equal weight per token, capital-days not weighted, and the same November 2025
-  wave is in both R551's book and this rate.
+- **The live cell is the PT holder's.** The primary counts four 2026 failures that came after the tokens' markets
+  expired; the live cell does not, and its rate is higher (15.0%) because its exposure is shorter.
+- **Against R551's realized loss** (gross, the same basis: 2.23 bp a day of losses on reading 2,
+  `experiments/pendle_pt_fix_v1/FINDINGS.md:53`; net of gains above par 1.92): the primary predicts 1.68-3.27 and the
+  live cell 2.05-3.97, both containing 2.23. R550's book class predicted 0.37-0.71, which does not.
+- **Against the h* table at R551's own promise** (Y 2.8 bp a day, the table's middle row; h* 9.3 / 6.2 / 4.8% at
+  L 0.5 / 0.75 / 0.97): both the primary (12.3%) and the live rate (15.0%) are above h* at every L. The pooled band
+  (2.56-14.45%) the PREREG froze spans promises 2.2-3.5; "inside" it is the frozen word, not a pass.
+- **Gross loss set against the promise** (2.76 bp a day, `experiments/pendle_pt_fix_v1/FINDINGS.md:19`): at L 0.75
+  the primary leaves +0.23 and the live cell −0.31 bp a day, before gains above par. This is arithmetic on a
+  translation, equal weight per token and not capital-weighted, over the same November 2025 wave that is in R551's
+  book; it is not a test and sets no money verdict.
 
 ## 5. Forecasts
 | Id | Event | p | Outcome |
 |---|---|---|---|
 | F150 | The rate on Pendle's own underlyings is above 2.69% | 0.7 | yes (12.3%) |
 | F156 | Primary above 2.69% | 0.75 | yes |
-| F157 | Primary inside the h* band | 0.7 | yes (12.3% in 2.56-14.45%) |
+| F157 | Primary inside the h* band | 0.7 | yes (12.3% in 2.56-14.45%); above h* at R551's own promise at every L (section 4), so not a pass |
 
 ## What could invalidate it
 1. **Seen data.** R551's six losses were known before the freeze, and five of the eleven failures are those tokens.
-   Without them, the primary is 6 / 89.5 = 6.7% (post hoc arithmetic), still above 2.69%.
-2. **sUSDaf is a single-print failure** (post hoc). Its last quote, 1.0797 on 2025-08-04, is 0.861 of a peak near
+   Without them (and their 1.35 coin-years), the primary is 6 / 88.1 = 6.8% (post hoc arithmetic), still above 2.69%.
+2. **sUSDaf `0x0abd…` is a single-print failure** (post hoc; the other sUSDaf address, `0x89e9…`, did not fail). Its last quote, 1.0797 on 2025-08-04, is 0.861 of a peak near
    1.254 set by the 7-day median, and it has no later quote: R550's quote-stop exception made it a failure. The
    peak may be a held high print (the critic's item 3). Without it, the primary is 10 / 89.5 = 11.2%.
 3. **Unpriced tokens.** 22 E tokens have no DefiLlama price, mostly vault wrappers; their failures are invisible.
