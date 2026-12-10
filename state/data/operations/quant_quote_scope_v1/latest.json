@@ -1,10 +1,10 @@
 {
   "state": "FINISHED_WITH_RESEARCH_BLOCKERS",
-  "run_id": "gha_48360831897_1",
-  "hour": "20261209T17",
-  "started_utc": "2026-12-09T17:23:04.065735+00:00",
+  "run_id": "gha_48492924510_1",
+  "hour": "20261210T07",
+  "started_utc": "2026-12-10T07:07:43.914474+00:00",
   "prereg_sha256": "91dcb412605b89b45ab62c8468dfd0f10b118f5259976d9fa03d32398be2013a",
-  "code_commit": "83d16d8bcabc158ec010c12a1287c5a6d758a9e6",
+  "code_commit": "23285067fa3682207f74998c38b02e2d0e70e88c",
   "inventory": [
     {
       "id": "R200",
@@ -283,55 +283,55 @@
     "2x": "N/A",
     "3x": "N/A"
   },
-  "finished_utc": "2026-12-09T17:23:04.075327+00:00",
+  "finished_utc": "2026-12-10T07:07:43.922915+00:00",
   "health": [
     {
       "rid": "R415",
       "path": "experiments/paperacct_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 5.63,
-      "source_updated": "2026-12-09T11:45Z"
+      "hours_old": 4.56,
+      "source_updated": "2026-12-10T02:34Z"
     },
     {
       "rid": "R285",
       "path": "experiments/xbook_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 5.63,
-      "source_updated": "2026-12-09T11:45:33Z"
+      "hours_old": 4.55,
+      "source_updated": "2026-12-10T02:34:36Z"
     },
     {
       "rid": "R278",
       "path": "experiments/xfund_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 16.7,
-      "source_updated": "2026-12-09T00:40:50.862694+00:00"
+      "hours_old": 6.45,
+      "source_updated": "2026-12-10T00:40:48.575641+00:00"
     },
     {
       "rid": "R279",
       "path": "experiments/xfund_kc_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 16.55,
-      "source_updated": "2026-12-09T00:49:56.607927+00:00"
+      "hours_old": 6.3,
+      "source_updated": "2026-12-10T00:49:46.019625+00:00"
     },
     {
       "rid": "R390",
       "path": "experiments/xfund_bg_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 16.22,
-      "source_updated": "2026-12-09T01:09:57.035952+00:00"
+      "hours_old": 5.97,
+      "source_updated": "2026-12-10T01:09:24.576034+00:00"
     },
     {
       "rid": "R413",
       "path": "experiments/boroslock_fwd/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 739.11,
+      "hours_old": 752.85,
       "source_updated": "2026-11-08T22:16:32Z"
     },
     {
       "rid": "R406",
       "path": "experiments/lockcarry_fwd2/journal/status.json",
       "status": "STALE_OR_CLOCK",
-      "hours_old": 738.12,
+      "hours_old": 751.86,
       "source_updated": "2026-11-08T23:16:03Z"
     }
   ],
