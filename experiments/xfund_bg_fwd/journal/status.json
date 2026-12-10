@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-09T01:09:57.035952+00:00",
+ "updated": "2026-12-10T01:09:24.576034+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.039
+  "gate": 0.981
  },
  "data": {
   "gate": {
@@ -49,12 +49,6 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 0.3752
-   },
-   {
-    "coin": "SKDDUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.3407
    },
    {
     "coin": "BLURUSDT",
@@ -151,18 +145,24 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.5401
+   },
+   {
+    "coin": "ZETAUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.5381
    }
   ],
-  "scored_days": 35,
+  "scored_days": 36,
   "late_days": 8,
-  "total": 0.0046947936,
-  "total_2x": 0.0022447936000000003,
-  "total_3x": -0.00020520639999999985,
-  "total_close": 0.0053386559,
-  "nw_t": 1.6446613431127848,
+  "total": 0.0055036958000000006,
+  "total_2x": 0.0029836958000000005,
+  "total_3x": 0.0004636958000000002,
+  "total_close": 0.0062866225,
+  "nw_t": 1.962023576948516,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-09"
+ "last_day": "2026-12-10"
 }

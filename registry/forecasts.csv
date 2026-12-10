@@ -149,3 +149,7 @@ F157,forecast,R556-primary-inside-hstar,2026-12-10,"R556: the primary point esti
 F158,resolve,PT1-pendle-population-rate,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,"R556 primary (yield tokens, peak reference, main) 12.3% per coin-year (11/89.5), above 2.69%; par reading 8.9%"
 F159,resolve,R556-primary-above-2.69,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,12.3%
 F160,resolve,R556-primary-inside-hstar,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,12.3% inside 2.56-14.45%
+F145,forecast,R554-closed,2026-12-09,R554 pendle_exit2_v1 reads CLOSED: R549's rule on reading 2 with the second exit price falls below the null's q05 (or a promise below the bar),0.12,experiments/pendle_exit2_v1/PREREG.md,,"about 5-6 severe losses among the 29 close it (power sim); 3-4 failures expected, partial pool coverage"
+F146,forecast,R554-coverage15,2026-12-09,R554 prices at least 15 of R551's 29 unpriced exits with the DEX quote,0.45,experiments/pendle_exit2_v1/PREREG.md,,v4/Fluid pools unquoted; thin new tokens
+F147,resolve,R554-closed,2026-12-10,,,experiments/pendle_exit2_v1/FINDINGS.md,0,OPEN: reading 2 with the second price -0.12 against the null q05 -1.59
+F148,resolve,R554-coverage15,2026-12-10,,,experiments/pendle_exit2_v1/FINDINGS.md,0,"7 of 29 priced; 16 have only unquoted pool types, mostly Uniswap v4"

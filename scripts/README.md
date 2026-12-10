@@ -163,7 +163,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (262)
+## Run: one lane's frozen measurement (263)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -340,6 +340,7 @@ line is the first line of the script's own docstring.
 - [`run_passive_kraken.py`](run_passive_kraken.py): passive_kraken_v1 (R513): what a passive entry costs on Kraken's perps, against a taker entry, at the carry book's decision time.
 - [`run_path_response.py`](run_path_response.py): R400 frozen raw-tape equation discovery, then one delayed forward evaluation.
 - [`run_pcares.py`](run_pcares.py): pcares_v1 (R287): Avellaneda-Lee PCA residual reversion on the top-50 Binance perps at hourly scale, as set out in experiments/pcares_v1/PREREG.md (M298).
+- [`run_pendle_exit2.py`](run_pendle_exit2.py): R554 pendle_exit2_v1: a second exit price for R551's PT positions whose exit had no price (experiments/pendle_exit2_v1).
 - [`run_pendle_hazard.py`](run_pendle_hazard.py): R556 pendle_hazard_v1: the durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in.
 - [`run_pendle_pt.py`](run_pendle_pt.py): R549 pendle_pt_v1: Ethereum stablecoin Pendle PTs held to maturity, failures included (experiments/pendle_pt_v1).
 - [`run_pendle_pt_fix.py`](run_pendle_pt_fix.py): R551 pendle_pt_fix_v1: R549's frozen rule (scripts/run_pendle_pt.py, PREREG sha 09bbd60d) with one change, the units.

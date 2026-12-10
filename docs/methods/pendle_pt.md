@@ -243,6 +243,17 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
 - **What R549's null could not do:** with a small fitted failure rate, more than 5% of null draws have no failure, so
   the q95 is the promise itself. A next rung's null needs an upper tail that is not that point mass.
 
+### R554: a second exit price for R551's unpriced exits (2026-12-10; a sibling session)
+- **OPEN, R551 unchanged** (`experiments/pendle_exit2_v1/FINDINGS.md`, read by a critic before the freeze and after
+  the run). On-chain DEX quotes priced 7 of the 29 exits; 22 stay unpriced.
+- Reading 2 goes from +0.84 to −0.12 bp a day (90% −2.80 to +1.80). 98% of the drop is three quotes, each on one thin
+  pool: fUSDC (E 0.118, its unit unchecked: the frozen anchor equals V), and Concrete's ctsUSDe and ctUSDe (0.51,
+  0.60, probably one market). Keeping R551's values for those three gives +0.81 (post hoc).
+- The source read a false near-total loss on 1 of 96 healthy calibration exits: it errs in the tail, toward a loss
+  (L108).
+- **Next rung:** Uniswap v4 quotes (174 of the 213 pools listed for the 29 are v4, unquoted), and an independent
+  second quote for the three single-pool losses.
+
 ### Rung d: R550's population rate, set beside R551 (2026-12-09; outside R550's PREREG, which sets no money consequence)
 | Quantity | Value | Source |
 |---|---|---|
