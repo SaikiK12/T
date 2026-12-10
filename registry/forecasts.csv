@@ -146,3 +146,6 @@ F143,resolve,R553-gemini-wbeth-negative,2026-12-09,,,experiments/lst_discount_v1
 F144,resolve,GE1-overlay-clears-breakeven,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,"R553 maker rung, in sample; forward period still needed"
 F156,forecast,R556-primary-above-2.69,2026-12-10,"R556 pendle_hazard_v1: the primary rate (yield tokens, peak reference, main reading) per coin-year is above R550's book-class 2.69%",0.75,experiments/pendle_hazard_v1/PREREG.md,,"five E tokens with known failures over an assumed 150-250 token-years"
 F157,forecast,R556-primary-inside-hstar,2026-12-10,"R556: the primary point estimate lies inside the h* band 2.56-14.45% per coin-year",0.7,experiments/pendle_hazard_v1/PREREG.md,,assumed
+F158,resolve,PT1-pendle-population-rate,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,"R556 primary (yield tokens, peak reference, main) 12.3% per coin-year (11/89.5), above 2.69%; par reading 8.9%"
+F159,resolve,R556-primary-above-2.69,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,12.3%
+F160,resolve,R556-primary-inside-hstar,2026-12-10,,,experiments/pendle_hazard_v1/FINDINGS.md,1,12.3% inside 2.56-14.45%
