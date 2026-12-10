@@ -68,3 +68,5 @@ experiments/pendle_pt_v1/results/raw/
 experiments/stable_failure_v1/results/probe/
 # R551 re-reads R549's cache and its own entry reads into results/raw/ (kept as raw.tar.gz after the run)
 experiments/pendle_pt_fix_v1/results/raw/
+# R554 caches its DEX reads in results/raw/ (kept as raw.tar.gz after the run)
+experiments/pendle_exit2_v1/results/raw/

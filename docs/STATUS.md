@@ -77,6 +77,11 @@
     BNSOL tient ; cela gagne une lane papier, pas d'argent ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)).
     Le « plutôt fermé » du 08-12 est corrigé.
   - Le dépôt : un arbre en tête du README, 39 fichiers rangés, un vérificateur de liens (12 liens cassés → 3).
+- **10-12-2026, R554 (une session parallèle) :** un second prix de sortie, par des cotations sur les DEX, pour les 29
+  sorties de PT Pendle que R551 n'avait pas pu valoriser. Il en valorise 7. **R551 reste OUVERT** : la lecture 2
+  passe de +0,84 à −0,12 pb par jour (−0,02 € sur 2 000 €), mais 98 % de la baisse vient de trois cotations sur un
+  seul pool mince ; avec les anciennes valeurs pour ces trois, +0,81 (calcul après coup)
+  ([FINDINGS](../experiments/pendle_exit2_v1/FINDINGS.md)).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

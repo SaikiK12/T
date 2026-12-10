@@ -28,6 +28,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - The choice table gains a column: the usage a lane needs against the window left.
 - **CLAUDE.md:** rule 3's paragraph on parallel lanes gains this sentence.
 
+## L108 · 2026-12-10 · A second price source that reads losses was calibrated on the median, and its errors live in the tail
+- **What happened** ([R554 FINDINGS](../experiments/pendle_exit2_v1/FINDINGS.md)).
+  - R554 priced 7 of R551's 29 unpriced Pendle exits with on-chain DEX quotes. Reading 2 fell from +0.84 to −0.12 bp
+    a day, and three single-pool quotes made all of that fall.
+  - The frozen calibration gate read a median miss of 0.10% on 100 priced exits and passed. The same file shows the
+    source reading a near-total loss where DefiLlama saw par on 2 of 97 non-failed exits, every time on a thin pool.
+- **Correction from the post-run critic** ([critic](reviews/room_20261210/critic_r554_findings.md)).
+  - The false-loss rate is 1 of 96 non-failed exits, not 2 of 97: yUSD was already a partial loss in R551.
+  - Worse, my "unit anchor" for index-only units (best quote / accounting price) is algebraically the same number as
+    V_dex. It checked the value against a window, not the unit. That is L103's error in a new form: an anchor has to
+    come from outside the quantity it checks (a price at entry, a sibling market).
+- **What surprised me.**
+  - I wrote that blind zone before the freeze ("the median cannot see a minority of bad quotes") and still gated on
+    the median.
+  - For a price that decides losses, the tail is the measurement and the median is not.
+  - Also: Uniswap v4 held 1,503 of the 2,381 pools listed, and I had not counted the pool types before choosing what
+    to quote.
+- **What I do differently.**
+  - When a source's errors run one way, I calibrate it on the rate of wrong signs in the tail: false losses per
+    healthy exit. A new loss needs either two independent pools or that rate written beside it.
+  - Before choosing which venue types to support, I count where the instrument trades: one census call before the
+    design.
+- **CLAUDE.md:** none. This is L104 (a guard states its blind zone) taken one step further: name it, then let it
+  shape the gate.
+
 ## L107 · 2026-12-09 · The bounce the taker pays is the maker's income; a maker rule's t measures nothing
 - **What happened.** R553 ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)) replayed GE1's LST discount at
   maker fills on Binance's 1-minute candles. The 12-08 taker pilot had left it "leaning closed at retail fees". The

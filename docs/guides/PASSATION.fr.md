@@ -116,8 +116,10 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
       encaisse.
     - Ce que cela gagne : une lane papier sur BNSOL après la fenêtre scellée, qui mesure la taille de chaque
       remplissage. Pas d'argent.
-  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser (ce qui trancherait R551),
-    branche `claude/pendle-exit2-r554`.
+  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser : **fait et fusionné le
+    10-12** ([FINDINGS](../../experiments/pendle_exit2_v1/FINDINGS.md), relu par deux critiques). Il valorise 7 des 29
+    sorties. R551 reste OUVERT : la lecture 2 passe de +0,84 à −0,12 pb par jour, mais presque toute la baisse vient
+    de trois cotations sur un seul pool mince. La suite : les pools Uniswap v4 (174 des 213 listés), non cotés ici.
 - **Deux autres lanes lancées le 09-12 à 22:49 UTC**, de la même façon :
   - **R555**, la lane papier à venir de BNSOL (la règle de R553, gelée sur des données futures ; elle se lit seule à sa
     date par un workflow), branche `claude/bnsol-fwd-r555`, identifiants F151-F155 et L109 ;

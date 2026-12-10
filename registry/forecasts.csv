@@ -144,3 +144,7 @@ F141,forecast,R553-gemini-wbeth-negative,2026-12-09,R553's Gemini-level WBETH/ET
 F142,resolve,R553-pass,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md:3,1,PASS on the frozen rule (in sample); under partial fills only BNSOL -30/0 holds
 F143,resolve,R553-gemini-wbeth-negative,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,-0.527 bp/day at 1x
 F144,resolve,GE1-overlay-clears-breakeven,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,"R553 maker rung, in sample; forward period still needed"
+F145,forecast,R554-closed,2026-12-09,R554 pendle_exit2_v1 reads CLOSED: R549's rule on reading 2 with the second exit price falls below the null's q05 (or a promise below the bar),0.12,experiments/pendle_exit2_v1/PREREG.md,,"about 5-6 severe losses among the 29 close it (power sim); 3-4 failures expected, partial pool coverage"
+F146,forecast,R554-coverage15,2026-12-09,R554 prices at least 15 of R551's 29 unpriced exits with the DEX quote,0.45,experiments/pendle_exit2_v1/PREREG.md,,v4/Fluid pools unquoted; thin new tokens
+F147,resolve,R554-closed,2026-12-10,,,experiments/pendle_exit2_v1/FINDINGS.md,0,OPEN: reading 2 with the second price -0.12 against the null q05 -1.59
+F148,resolve,R554-coverage15,2026-12-10,,,experiments/pendle_exit2_v1/FINDINGS.md,0,"7 of 29 priced; 16 have only unquoted pool types, mostly Uniswap v4"
