@@ -11,6 +11,26 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L108 · 2026-12-10 · A second price source that reads losses was calibrated on the median, and its errors live in the tail
+- **What happened** ([R554 FINDINGS](../experiments/pendle_exit2_v1/FINDINGS.md)).
+  - R554 priced 7 of R551's 29 unpriced Pendle exits with on-chain DEX quotes. Reading 2 fell from +0.84 to −0.12 bp
+    a day, and three single-pool quotes made all of that fall.
+  - The frozen calibration gate read a median miss of 0.10% on 100 priced exits and passed. The same file shows the
+    source reading a near-total loss where DefiLlama saw par on 2 of 97 non-failed exits, every time on a thin pool.
+- **What surprised me.**
+  - I wrote that blind zone before the freeze ("the median cannot see a minority of bad quotes") and still gated on
+    the median.
+  - For a price that decides losses, the tail is the measurement and the median is not.
+  - Also: Uniswap v4 held 1,503 of the 2,381 pools listed, and I had not counted the pool types before choosing what
+    to quote.
+- **What I do differently.**
+  - When a source's errors run one way, I calibrate it on the rate of wrong signs in the tail: false losses per
+    healthy exit. A new loss needs either two independent pools or that rate written beside it.
+  - Before choosing which venue types to support, I count where the instrument trades: one census call before the
+    design.
+- **CLAUDE.md:** none. This is L104 (a guard states its blind zone) taken one step further: name it, then let it
+  shape the gate.
+
 ## L105 · 2026-12-09 · The command test L102 asked for went stale on one lane and would have run the measurement on the next
 - **What happened.**
   - L102 made every runner's tests call the command itself from a shell. The test ran `run` on the real lane and
