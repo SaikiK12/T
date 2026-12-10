@@ -163,7 +163,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (262)
+## Run: one lane's frozen measurement (263)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -301,6 +301,7 @@ line is the first line of the script's own docstring.
 - [`run_locked_carry_alts_post.py`](run_locked_carry_alts_post.py): R536 post run (DEVIATIONS.md item 1): the frozen runner, re-run with one change to R335's calendar summary.
 - [`run_lotcap.py`](run_lotcap.py): lotcap_v1 (R298): harvest R282's lottery-cluster median while capping the squeezes.
 - [`run_lst_discount.py`](run_lst_discount.py): R553 lst_discount_v1: the LST discount on Binance (WBETH/ETH, BNSOL/SOL) as a resting-quote (maker) overlay.
+- [`run_lst_fwd.py`](run_lst_fwd.py): R555 lst_fwd_v1: R553's BNSOL/SOL -30/0 resting-quote rule, read forward on data that did not exist at the freeze.
 - [`run_ltroll.py`](run_ltroll.py): ltroll_v1 (R481, M532 on Lighter): did Lighter's funding on its futures-priced commodity perps exceed the roll-up the oracle passed to longs, before Lighter moved WTI, NATGAS and XCU to RedStone ...
 - [`run_ltwknd.py`](run_ltwknd.py): R465 ltwknd_v1 runner, frozen in experiments/ltwknd_v1/PREREG.md: R462's frozen trade.xyz weekend fade (M515), run unchanged on Lighter's prices, funding and fees for the 50 of R462's US-stock ...
 - [`run_ltwknd_fwd.py`](run_ltwknd_fwd.py): ltwknd_fwd (R467): R465's weekend fade of Lighter's US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/ltwknd_fwd/PREREG.md.
