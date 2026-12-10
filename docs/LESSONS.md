@@ -17,6 +17,11 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     a day, and three single-pool quotes made all of that fall.
   - The frozen calibration gate read a median miss of 0.10% on 100 priced exits and passed. The same file shows the
     source reading a near-total loss where DefiLlama saw par on 2 of 97 non-failed exits, every time on a thin pool.
+- **Correction from the post-run critic** ([critic](reviews/room_20261210/critic_r554_findings.md)).
+  - The false-loss rate is 1 of 96 non-failed exits, not 2 of 97: yUSD was already a partial loss in R551.
+  - Worse, my "unit anchor" for index-only units (best quote / accounting price) is algebraically the same number as
+    V_dex. It checked the value against a window, not the unit. That is L103's error in a new form: an anchor has to
+    come from outside the quantity it checks (a price at entry, a sibling market).
 - **What surprised me.**
   - I wrote that blind zone before the freeze ("the median cannot see a minority of bad quotes") and still gated on
     the median.
