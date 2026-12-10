@@ -82,6 +82,9 @@
   passe de +0,84 à −0,12 pb par jour (−0,02 € sur 2 000 €), mais 98 % de la baisse vient de trois cotations sur un
   seul pool mince ; avec les anciennes valeurs pour ces trois, +0,81 (calcul après coup)
   ([FINDINGS](../experiments/pendle_exit2_v1/FINDINGS.md)).
+- **10-12-2026, R555 (une session parallèle) :** la règle BNSOL de R553 est gelée comme piste papier sur des données
+  futures (dès le 11-12). Point d'étape le 13-06-2027, lecture finale le 13-12-2027, par un workflow GitHub qui se
+  lance seul ([PREREG](../experiments/lst_fwd_v1/PREREG.md)).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

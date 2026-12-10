@@ -28,6 +28,28 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - The choice table gains a column: the usage a lane needs against the window left.
 - **CLAUDE.md:** rule 3's paragraph on parallel lanes gains this sentence.
 
+## L109 · 2026-12-10 · A forward lane's error table must be computed on the decision's own fill rule, and a yearly split showed the edge I was confirming already under the bar
+- **What happened.** R555 ([PREREG](../experiments/lst_fwd_v1/PREREG.md)) freezes R553's BNSOL/SOL -30/0 rule as a
+  one-year forward read that runs alone by workflow. The Haiku critic found 4 blocking items before the freeze
+  ([critic](reviews/room_20261210/critic_r555_prereg.md)).
+- **What surprised me.**
+  - My power table used R553's in-minute fill flags. The decision uses a wider window (entry to exit). I wrote "the
+    power is a floor" and stopped there. But α and the kill rates were never computed for the rule as frozen. With
+    every trip full, the same truth scenarios move a lot, from 0.64 to 0.93 PROMISING.
+  - I quoted the upper model by year (0.71, 0.89) as "BNSOL held". The full-fill yield by year, which is the quantity
+    the lane decides on, was 0.59 in 2025 and 0.36 in 2026, under the bar. I had the files and never split them that
+    way.
+  - Two scheduling faults came from treating "due" as a point, not an interval. A late interim could have stopped the
+    lane on stale data, and a crash after the start would have spent a stage silently.
+- **What I do differently.**
+  - The power of a lane is simulated on the decision's exact inputs, or on both ends of what they can be. The rates
+    are quoted at matching true yields, not by scenario name.
+  - Before quoting a by-year table as support, I split it on the quantity the decision reads.
+  - A scheduled read has a due interval: an earliest date, a latest date, and the state written on each side of the
+    start.
+- **CLAUDE.md:** none new. This is L104's blind-zone rule and L077's by-year rule, applied to a forward lane's
+  schedule and to the decision quantity.
+
 ## L108 · 2026-12-10 · A second price source that reads losses was calibrated on the median, and its errors live in the tail
 - **What happened** ([R554 FINDINGS](../experiments/pendle_exit2_v1/FINDINGS.md)).
   - R554 priced 7 of R551's 29 unpriced Pendle exits with on-chain DEX quotes. Reading 2 fell from +0.84 to −0.12 bp

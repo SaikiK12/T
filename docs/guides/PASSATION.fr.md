@@ -121,8 +121,17 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
     sorties. R551 reste OUVERT : la lecture 2 passe de +0,84 à −0,12 pb par jour, mais presque toute la baisse vient
     de trois cotations sur un seul pool mince. La suite : les pools Uniswap v4 (174 des 213 listés), non cotés ici.
 - **Deux autres lanes lancées le 09-12 à 22:49 UTC**, de la même façon :
-  - **R555**, la lane papier à venir de BNSOL (la règle de R553, gelée sur des données futures ; elle se lit seule à sa
-    date par un workflow), branche `claude/bnsol-fwd-r555`, identifiants F151-F155 et L109 ;
+  - **R555**, la lane papier de BNSOL : **gelée et fusionnée le 10-12** ([PREREG](../../experiments/lst_fwd_v1/PREREG.md),
+    relu par un critique, 4 points bloquants corrigés).
+    - La règle de R553 (BNSOL −30/0), inchangée, sur des données qui commencent le 11-12-2026. Un aller-retour ne
+      compte que si au moins 15 BNSOL ont traversé les deux prix.
+    - Point d'étape le 13-06-2027 (il ne peut qu'arrêter) ; lecture finale le 13-12-2027 : PROMETTEUR à 0,39 pb par
+      jour ou plus avec au moins 8 aller-retours complets, MORT sous 0,20. Puissance 0,56-0,64.
+    - Elle se lit seule : `.github/workflows/claude-lst-fwd-read.yml` télécharge les fichiers publics de Binance à la
+      date et écrit `experiments/lst_fwd_v1/results/`. **À surveiller :** GitHub coupe les tâches planifiées d'un dépôt
+      public après 60 jours sans activité. Si rien n'est écrit dans `results/` au 15-06-2027, lance le workflow à la
+      main (onglet Actions, « Run workflow ») ; il ne lit que l'étape due.
+    - Attention : sur 2026 seul, le rendement de R553 en remplissages complets était 0,36 pb par jour, sous la barre.
   - **R556**, le taux de faillite des actifs dans lesquels les PT de Pendle sont libellés (la population que R550 ne
     couvre pas ; résout F150), branche `claude/pendle-hazard-r556`, identifiants F156-F160 et L110.
   - **Le 09-12 à 22:52, la limite d'usage de 5 heures du compte a arrêté les quatre sessions** (L111). R554 et R555
