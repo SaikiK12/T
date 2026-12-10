@@ -1,11 +1,11 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-09T01:00:53.799041+00:00",
+ "updated": "2026-12-10T01:00:30.521376+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 1.051
+  "lighter": 0.972
  },
  "data": {
   "mexc": {
@@ -95,12 +95,6 @@
     "spread_in": 0.2178
    },
    {
-    "coin": "ICPUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1355
-   },
-   {
     "coin": "CCUSDT",
     "long": "mexc",
     "short": "lighter",
@@ -147,18 +141,24 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.1084
+   },
+   {
+    "coin": "PENDLEUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.1309
    }
   ],
-  "scored_days": 47,
+  "scored_days": 48,
   "late_days": 18,
-  "total": -0.0009583444999999998,
-  "total_2x": -0.003763344499999999,
-  "total_3x": -0.006568344499999999,
-  "total_close": -0.0003540615999999998,
-  "nw_t": -0.46866486489271036,
+  "total": -0.0004841473999999999,
+  "total_2x": -0.0033991473999999996,
+  "total_3x": -0.0063141474,
+  "total_close": 0.0001756885000000002,
+  "nw_t": -0.2201102378697776,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-09"
+ "last_day": "2026-12-10"
 }

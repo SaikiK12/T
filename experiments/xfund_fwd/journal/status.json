@@ -1,35 +1,15 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-09T00:40:50.862694+00:00",
+ "updated": "2026-12-10T00:40:48.575641+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.039,
-  "hyperliquid": 0.994,
+  "gate": 0.981,
+  "hyperliquid": 0.983,
   "mexc": 1.0
  },
  "data": {
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 1,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "RESOLV"
-   ]
-  },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -39,6 +19,28 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 3,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "OP",
+    "PENGU",
+    "kPEPE"
+   ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -169,13 +171,13 @@
     "spread_in": 0.3667
    }
   ],
-  "scored_days": 48,
+  "scored_days": 49,
   "late_days": 17,
-  "total": 0.011697231899999999,
-  "total_2x": 0.0088972319,
-  "total_3x": 0.0060972319,
-  "total_close": 0.016028643199999998,
-  "nw_t": 1.2590517661231222,
+  "total": 0.011625541,
+  "total_2x": 0.008755541,
+  "total_3x": 0.005885540999999999,
+  "total_close": 0.0160607407,
+  "nw_t": 1.2524633837821053,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -252,15 +254,21 @@
     "long": "mexc",
     "short": "binance",
     "spread_in": 0.117
+   },
+   {
+    "coin": "BATUSDT",
+    "long": "mexc",
+    "short": "binance",
+    "spread_in": 0.1031
    }
   ],
-  "scored_days": 48,
+  "scored_days": 49,
   "late_days": 17,
-  "total": 0.0084271511,
-  "total_2x": 0.0073421510999999995,
-  "total_3x": 0.0062571511,
-  "total_close": 0.0088340107,
-  "nw_t": 1.4873038878547293,
+  "total": 0.008489749100000001,
+  "total_2x": 0.007404749099999999,
+  "total_3x": 0.0063197491,
+  "total_close": 0.008896608700000001,
+  "nw_t": 1.4979603746177141,
   "max_drawdown": -0.0008921547000000016,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -393,16 +401,16 @@
     "spread_in": 1.1339
    }
   ],
-  "scored_days": 48,
+  "scored_days": 49,
   "late_days": 17,
-  "total": 0.0149243417,
-  "total_2x": 0.010234341699999998,
-  "total_3x": 0.0055443417,
-  "total_close": 0.019648480699999995,
-  "nw_t": 1.5380242859740445,
+  "total": 0.0151398023,
+  "total_2x": 0.010449802299999998,
+  "total_3x": 0.0057598023,
+  "total_close": 0.019863941299999993,
+  "nw_t": 1.5593887169628342,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-09"
+ "last_day": "2026-12-10"
 }

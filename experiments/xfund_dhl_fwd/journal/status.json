@@ -1,26 +1,27 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-09T01:22:19.005240+00:00",
+ "updated": "2026-12-10T01:21:20.149420+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.972,
+  "deribit": 1.087,
   "hyperliquid": 0.989
  },
  "data": {
-  "hyperliquid": {
-   "files": 89,
-   "failed": 1,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "HYPE"
-   ]
-  },
   "deribit": {
    "files": 89,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 89,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "HYPE",
+    "ICP"
+   ]
   }
  },
  "A": {
@@ -30,12 +31,6 @@
   "slots": 20,
   "why": "R519's reported R275 book (+4.52%/yr, NW t 7.02)",
   "held_now": [
-   {
-    "coin": "CRV",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.2194
-   },
    {
     "coin": "ZEC",
     "long": "deribit",
@@ -91,18 +86,6 @@
     "spread_in": 0.1937
    },
    {
-    "coin": "XLM",
-    "long": "hyperliquid",
-    "short": "deribit",
-    "spread_in": 0.1632
-   },
-   {
-    "coin": "FET",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1371
-   },
-   {
     "coin": "STRK",
     "long": "deribit",
     "short": "hyperliquid",
@@ -149,18 +132,36 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1568
+   },
+   {
+    "coin": "WLD",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1713
+   },
+   {
+    "coin": "JUP",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1521
+   },
+   {
+    "coin": "ATOM",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1405
    }
   ],
-  "scored_days": 17,
+  "scored_days": 18,
   "late_days": 2,
-  "total": 0.0047821245,
-  "total_2x": 0.0034521245,
-  "total_3x": 0.0021221244999999997,
-  "total_close": 0.0055839131,
-  "nw_t": 1.3042496144397022,
+  "total": 0.0031426274000000004,
+  "total_2x": 0.0017426274000000002,
+  "total_3x": 0.0003426273999999998,
+  "total_close": 0.0039335125,
+  "nw_t": 0.962793791250388,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-09"
+ "last_day": "2026-12-10"
 }

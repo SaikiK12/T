@@ -87,3 +87,9 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-05T01:19:33Z,2026-12-05,A,enter,ICP,deribit,hyperliquid,0.195703,false,ontime,1.507,1.506,1.4815,1.4824
 2026-12-09T01:21:19Z,2026-12-09,A,exit,PAXG,hyperliquid,deribit,0.148454,false,ontime,3732.5,3729.92,3739.75,3736.325
 2026-12-09T01:21:19Z,2026-12-09,A,enter,W,deribit,hyperliquid,0.156775,false,ontime,0.007064,0.00706,0.0069925,0.00699
+2026-12-10T01:20:16Z,2026-12-10,A,exit,CRV,deribit,hyperliquid,0.219409,false,ontime,0.1335,0.13314,0.1314,0.13132
+2026-12-10T01:20:16Z,2026-12-10,A,exit,XLM,hyperliquid,deribit,0.163245,false,ontime,0.12286,0.12307,0.122455,0.12249
+2026-12-10T01:20:16Z,2026-12-10,A,exit,FET,deribit,hyperliquid,0.137130,false,ontime,0.08716,0.08718,0.086015,0.08609
+2026-12-10T01:20:16Z,2026-12-10,A,enter,WLD,deribit,hyperliquid,0.171329,false,ontime,0.20915,0.2096,0.20605,0.20596
+2026-12-10T01:20:16Z,2026-12-10,A,enter,JUP,deribit,hyperliquid,0.152103,false,ontime,0.20378,0.20426,0.2029,0.202645
+2026-12-10T01:20:16Z,2026-12-10,A,enter,ATOM,deribit,hyperliquid,0.140507,false,ontime,1.014,1.0139,1.003,1.0029
