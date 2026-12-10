@@ -16,7 +16,7 @@ hashes, byte bounds and response states.
 | [ETF options](https://www.theocc.com/clearance-and-settlement/clearing/etf-options) | Options Clearing Corporation; undated | Full relevant specifications. Exact sentence: “Each standard contract represents 100 shares of the underlying ETF.” Adjusted contracts are separately qualified. No QQQ trade tape was acquired. |
 | [Protective collars](https://brokerage.ibkr.com/en/trading/protective-collar.php) | Interactive Brokers; undated | Partial, relevant strategy definition and portfolio-context explanation: long stock, long put, short call. No account or options permissions requested. |
 | [Instagram extractor](https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/extractor/instagram.py) | yt-dlp contributors; undated retrieved revision | Partial functional review of anonymous logged-out query/data fields and MPD handling. Software not installed or executed. Its account-cookie, impersonation and retry paths were not used. The actual queries used ordinary urllib and a nonce from each already-held anonymous page. |
-| [Project propfirm policy](../../../docs/PROP_FIRMS.md) | Lab; existing dated working document | Relevant never-do list and model limitations only. No frozen document changed. |
+| [Project propfirm policy](../../../docs/mechanics/PROP_FIRMS.md) | Lab; existing dated working document | Relevant never-do list and model limitations only. No frozen document changed. |
 | [R202](../../../experiments/propfirm_v1/FINDINGS.md) | Lab; registered 2026-10-19 | Full FINDINGS; optimistic-path, payout and unconfirmed-input limitations retained. No rerun. |
 
 Exact-ID and author/title public searches were attempted. They supplied no

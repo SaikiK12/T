@@ -140,7 +140,7 @@ venue,** if they trade coins with deep Lighter books.
    require recent pool volume.
 7. **Prop firms.** A firm's commission and swap decide the same question. `lab/propfirm.py` now charges a per-side
    cost and a daily swap when it is given a gross return stream and its turnover (Breakout: 4 bp per side plus 3.3 bp
-   a day). See `docs/PROP_FIRMS.md`.
+   a day). See `docs/mechanics/PROP_FIRMS.md`.
 
 ## What was not checked
 - Whether Lighter's shown book is the whole book. Hidden or RPI-style orders would make the real cost lower, and

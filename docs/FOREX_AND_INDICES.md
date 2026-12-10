@@ -64,7 +64,7 @@ the owner's forex and NASDAQ request (queue M193-M198, M212-M222).
 Prop-firm fit:
 - Rules on overnight holds and news trading kill rows 2 and 15.
 - Rows 6 and 7 fit them.
-- See `docs/PROP_FIRMS.md`.
+- See `docs/mechanics/PROP_FIRMS.md`.
 
 ## Data pull
 - **Phase 1:**

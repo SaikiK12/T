@@ -28,7 +28,7 @@ Discovery is 2021-01..2023-12, crypto contracts only, alts of liquidity rank 6-5
 - The lead is at minute scale in the literature (Guo et al. 2024). What survives an hour is a remnant.
 
 ## What could make it pay (each needs a new lane)
-- **Maker entries on MEXC.** MEXC lists maker fee 0 on most contracts (`docs/RESEARCH_FRONTIER.md`; the contract list
+- **Maker entries on MEXC.** MEXC lists maker fee 0 on most contracts (`docs/topics/RESEARCH_FRONTIER.md`; the contract list
   shows makerFeeRate 0 for BTC_USDT). A limit-order version of F1 pays no fee, but fills are adverse-selected: R193
   showed maker fills on directional cells turn into market exposure. It needs a paper test with queue-aware fills,
   not an OHLC trade-through.

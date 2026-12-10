@@ -28,7 +28,7 @@ Suppose a metric describes the 10:00 window, first arrives locally at 10:12, and
 
 ## Relation to the current review
 
-The [implementation integrity review](IMPLEMENTATION_INTEGRITY_REVIEW.md) finds that the frozen R200 reconstructed segment is tagged `late` and that historical API parity does not establish first local receipt of each feature. This note supplies a general data contract for future macro, on-chain and sentiment inputs; it does not claim that the existing Binance features were revised or quantify any resulting bias. For scheduled macro data and release timing, see [market direction and regime](MARKET_DIRECTION_AND_REGIME.md). For the related issue of when a signal becomes actionable, see the project's existing 12-minute timing review in the implementation note.
+The [implementation integrity review](IMPLEMENTATION_INTEGRITY_REVIEW.md) finds that the frozen R200 reconstructed segment is tagged `late` and that historical API parity does not establish first local receipt of each feature. This note supplies a general data contract for future macro, on-chain and sentiment inputs; it does not claim that the existing Binance features were revised or quantify any resulting bias. For scheduled macro data and release timing, see [market direction and regime](topics/MARKET_DIRECTION_AND_REGIME.md). For the related issue of when a signal becomes actionable, see the project's existing 12-minute timing review in the implementation note.
 
 ## Coverage survivorship in the daily panel (found 2026-10-22, R299 audit)
 A feature can have correct timing and still leak the future through **which coins have it at all**.

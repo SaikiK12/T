@@ -2,7 +2,7 @@
 
 - **Why.** `CLAUDE.md` step 2. The binding constraint: the carry books earn about the cash rate (R515, Q7), so whatever
   the posted margin earns is a P&L term of the same size class. V1 was the only edge family never measured
-  (`docs/EDGE_MAP.md`).
+  (`docs/topics/EDGE_MAP.md`).
 - **How.** Read by me from the venues' own docs (Markdown copies), with no subagent. The Hyperliquid rate was measured
   from its public info API the same day.
 

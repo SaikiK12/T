@@ -34,6 +34,9 @@ chain below.
   month)
 - "Continue tes recherches intensives de la meilleure des façons ; pose-toi toujours la question : est-ce que tu fais
   ton truc le mieux possible, chaque action ou réflexion ?" (2026-12-07, after L091)
+- "Really try to finish, or use [Claude Code sessions] in the T repo to have more power to finish more lanes… have a
+  Haiku that structures the repo better… you can't remember all of the files easily, so you surely miss things."
+  (2026-12-09 22:15)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -92,6 +95,12 @@ not to add process.
    that the lab had read three days before (L085, repeating L070-L072).
    A critic reads the PREREG before the freeze as well as the FINDINGS after the run (L084: 29 and 22 findings
    before two freezes).
+   **Lanes run in parallel, not one after another** (owner 2026-12-09). A lane that needs no judgment of mine
+   mid-way goes to a sibling Claude Code session (`create_session`) on its own branch, with its own reserved round,
+   forecast and lesson ids, the sealed-window list, and a draft PR into the working branch. The siblings do not edit
+   STATUS, the handover or CLAUDE.md; I integrate their FINDINGS after a critic has read them.
+   They share the account's usage window: at most two at once beside me, in order of value, each pushing after
+   every finished step (L111: four at once stopped all four).
 4. **Data first.** "Il nous faut de la data à analyser." Name the data a question needs, check `data/`, and fetch
    what is missing.
 5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch"; "jveux
@@ -206,6 +215,8 @@ not to add process.
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
    - Run `python scripts/lab_board.py` and act on any STOP line first; its queue is the lab, not only my subject (L068).
+   - Look at the tree at the top of README.md (`scripts/repo_tree.py`; owner 2026-12-09: "you can't remember all of
+     the files"). A moved file keeps its links only through `scripts/check_doc_links.py`, run after every move.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
      frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).

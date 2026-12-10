@@ -6,7 +6,7 @@ market experiment or another method queue.
 
 ## What remains discoverable
 
-The [canonical global edge map](../../docs/EDGE_MAP.md) places all methods and
+The [canonical global edge map](../../docs/topics/EDGE_MAP.md) places all methods and
 rounds in32families. The [data/equation lenses below](#global-mechanism-data-equation-map)
 complement that generated view with observation requirements; they are not
 a second family placement or queue.

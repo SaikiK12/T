@@ -1,4 +1,4 @@
-"""Provenance record for a downloaded data folder (docs/DATA_PROVENANCE_AUDIT.md): every file's size and sha256, a
+"""Provenance record for a downloaded data folder (docs/audits/DATA_PROVENANCE_AUDIT.md): every file's size and sha256, a
 combined digest, file counts per subfolder, and for hourly parquet folders the bar coverage per file (first and last
 open time, bars present, interior holes). Writes docs/provenance/<name>.json; data/ itself is gitignored.
 

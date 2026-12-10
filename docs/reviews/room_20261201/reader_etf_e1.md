@@ -7,7 +7,7 @@
 - `docs/reviews/open_questions.md:41` (MA-E1): "open, queued", choice P 0.15. `docs/reviews/miss_audit_20261201.md:106`: calendar 2/13.
 
 **EARLIER WORK**
-- Named, never tested: `docs/TRADER_TALKS.md:287` ("daily ETF flows need a fetch"); `docs/EDGE_MAP.md:322` ("Gaps: ETF fixing hour (M304)").
+- Named, never tested: `docs/TRADER_TALKS.md:287` ("daily ETF flows need a fetch"); `docs/topics/EDGE_MAP.md:322` ("Gaps: ETF fixing hour (M304)").
 - Flow data blocked: `registry/methods.csv:421` (M514, BLOCKED): "Farside returned 403; no free source reached".
 - Flow-as-direction killed only on secondary correlations: `research/intake/idea_wave4_20261111.md:212` ("secondary sources, UNVERIFIED").
 - Adjacent 16:00 NY close test: R532 (`registry/rounds.csv:312`) is still REGISTERED/PENDING in the registry, but `docs/LESSONS.md:260` reports it NULL (slope −0.003, t −0.30). The registry and the lesson disagree.

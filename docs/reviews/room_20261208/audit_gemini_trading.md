@@ -90,9 +90,9 @@ Notes on the ledger items: GT-06 is an owner decision, so it is not a violation 
 | scripts/fetch_untested_26_data.py | VIOLATES RULE (Binance funding to 2026-12-08) | 55, 122, 234 |
 | scripts/fetch_deepened_4venue_data.py | VIOLATES RULE (HL and Kraken funding past the cut-off) | 109, 134, 142 |
 | server.ts | NEEDS FIX (0.0.0.0 bind, unauthenticated spawn routes) | 21, 191, 220 |
-| lib/paperArenaUi.ts | NEEDS FIX (browser button POSTs an unauthenticated tick; read in part only) | 484 |
-| lib/paperArenaLogic.ts | SAFE (grep only: no writes, exec, fetch or secrets) | - |
-| lib/dashboardData.ts | SAFE for reads (journal parsing only; read in part) | 474, 551 |
+| dashboard/lib/paperArenaUi.ts | NEEDS FIX (browser button POSTs an unauthenticated tick; read in part only) | 484 |
+| dashboard/lib/paperArenaLogic.ts | SAFE (grep only: no writes, exec, fetch or secrets) | - |
+| dashboard/lib/dashboardData.ts | SAFE for reads (journal parsing only; read in part) | 474, 551 |
 | package.json | SAFE (express, tsx, typescript, types; no SDK with keys) | - |
 | .gitignore (f61fafd80) | SAFE (node_modules, dist, caches ignored; `.env` not checked) | 57-63 |
 

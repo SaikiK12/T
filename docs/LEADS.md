@@ -184,6 +184,6 @@ box, event timing, an auditor). Their claims about outside sources are unverifie
     limit) and `data/tape` (72 files, 119 MB), days 2026-10-29 to 11-05. No recorder has run since 2026-11-06. They
     are lost when that container is reclaimed unless the owner gives them a bigger home.
 - **Keep the machine up.** Forward evidence needs a continuous, restartable machine; see "Operational risk" above.
-- **Rotate the Databento key** pasted into a chat on 2026-10-29 (`docs/HANDOVER.md` section 6).
+- **Rotate the Databento key** pasted into a chat on 2026-10-29 (`docs/handover/HANDOVER.md` section 6).
 - **Whether to keep going after 2026-11-17.** The reads on 11-03, 11-05, 11-17 and the first 40 settlement hops will say
   whether any lane deserves another quarter.

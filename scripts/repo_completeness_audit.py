@@ -6,7 +6,7 @@ Strictly read-only with respect to every existing repository file (zero edits to
 frozen PREREG.md / FINDINGS.md / AGENTS.md / docs/reviews/* / workflows).
 Generates:
   1) paper_ledger/repo_completeness_audit.json  (machine-readable completeness ledger)
-  2) docs/MASTER_REPO_CATALOG_20261208.md       (human-readable master index & gap tracker)
+  2) docs/audits/MASTER_REPO_CATALOG_20261208.md       (human-readable master index & gap tracker)
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from typing import Any, Dict, List, Tuple
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 AUDIT_JSON_PATH = REPO_ROOT / "paper_ledger" / "repo_completeness_audit.json"
-MASTER_MD_PATH = REPO_ROOT / "docs" / "MASTER_REPO_CATALOG_20261208.md"
+MASTER_MD_PATH = REPO_ROOT / "docs" / "audits" / "MASTER_REPO_CATALOG_20261208.md"
 
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".playwright-cli", "dist", "target"}
 

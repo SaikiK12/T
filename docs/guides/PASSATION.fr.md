@@ -83,20 +83,51 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
     continue seul (branche `claude/pendle-data`).
   - Ce qui trancherait : un second prix de sortie (une cotation DEX à l'échéance) pour les 29 sorties sans prix et
     les marchés retirés de l'API.
-  - La suite : le taux de faillite mesuré par R550, puis un choix des émetteurs selon ce risque (ligne PT1 du
-    registre).
-- **R550, le taux de faillite des stablecoins** (`experiments/stable_failure_v1/`) : une mesure, sans verdict d'argent.
-  - La sonde est faite (365 stablecoins en dollars, 174 Mo, hors du dépôt).
-  - Si `PREREG.md` manque, il reste : le second critique, le gel avec la ligne « Probe sha256 », une ligne R550 au
-    registre, puis `python scripts/run_stable_failure.py run`.
-  - `run` refuse une sonde différente de celle gelée. Sur un nouveau conteneur, la sonde doit être refaite, et son
-    empreinte changera : il faut alors un nouveau gel.
+  - La suite : un choix des émetteurs selon leur risque de faillite (ligne PT1 du registre), mesuré sur ce que Pendle
+    liste vraiment (R550 ci-dessous mesure une autre population).
+- **R550, le taux de faillite des stablecoins : fait le 09-12** (une mesure, sans verdict d'argent ;
+  [FINDINGS](../../experiments/stable_failure_v1/FINDINGS.md), relu par deux critiques après le passage).
+  - Les pièces de base du livre PT : 2 faillites en 74 pièces-années, soit 2,7 % par an (intervalle 0,3-9,7 %).
+    Toutes les stablecoins en dollars : 12,6 % par an (8,9-17,3 %), et chaque année depuis 2021 en compte.
+  - **Ce n'est pas le risque du livre PT.** Sur les quatre émetteurs qui ont coûté de l'argent à R551 (Elixir, YieldFi,
+    Yala, Stream), la classe mesurée n'en contient qu'un. Les autres sont des jetons « enveloppes » ou absents de la
+    liste de DefiLlama. Le livre a perdu 3 à 6 fois ce que 2,7 % prédit ([dossier PT](../methods/pendle_pt.md),
+    « Rung d »).
+  - Ne jamais relancer R550 (la sonde est hors du dépôt, et son empreinte changerait).
 - **Deux pistes de faible priorité, lues le 09-12** (`docs/reviews/room_20261209/reader_okx_hodler.md`) :
   - l'échéance trimestrielle d'OKX et de Binance (moyenne de l'indice de 07:30 à 08:00 UTC ; OKX montre aussi une
     page à une heure). La vérification la moins chère est une donnée : l'historique public des prix de livraison
     d'OKX contre la moyenne de l'indice sur 30 minutes et sur une heure, échéances avant le 18-11 ;
   - les airdrops HODLer de Binance (jetons versés une heure avant l'ouverture). La même famille que M297, dont le
     short de cotation était nul (R188, R189).
+- **Deux lanes lancées en parallèle le 09-12 à 22:18 UTC** (deux sessions Claude Code sur le dépôt, chacune sur sa
+  branche, avec une PR brouillon vers `claude/yo-9a1k5w`) :
+  - **R553**, la décote des LST sur Binance (WBETH/ETH, BNSOL/SOL ; la piste GE1 tirée de Gemini) : **fait et
+    fusionné le 09-12** ([FINDINGS](../../experiments/lst_discount_v1/FINDINGS.md), relu par un critique avant le gel et
+    un après).
+    - Réussi sur la règle gelée, dans l'échantillon (données jusqu'au 17-11, déjà vues) : un ordre passif d'achat de
+      BNSOL 30 pb sous sa valeur, revendu à sa valeur, ajoute +0,92 pb par jour (0,18 € sur 2 000 €) au capital au
+      repos, aux frais Binance payés en BNB (0,075 % par côté).
+    - Si l'on ne compte que les remplissages sûrement complets : +0,47 pb par jour, avec peu de preuves. WBETH
+      tombe sous la barre et s'épuise (3 aller-retours en 2026).
+    - À 2x les frais, tout est à zéro. Le capital au repos doit être du SOL, couvert, et non du cash : son rendement
+      n'est pas mesuré.
+    - Cela corrige le pilote du 08-12 (« plutôt fermé ») : le pilote payait l'écart achat-vente qu'un ordre passif
+      encaisse.
+    - Ce que cela gagne : une lane papier sur BNSOL après la fenêtre scellée, qui mesure la taille de chaque
+      remplissage. Pas d'argent.
+  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser (ce qui trancherait R551),
+    branche `claude/pendle-exit2-r554`.
+- **Deux autres lanes lancées le 09-12 à 22:49 UTC**, de la même façon :
+  - **R555**, la lane papier à venir de BNSOL (la règle de R553, gelée sur des données futures ; elle se lit seule à sa
+    date par un workflow), branche `claude/bnsol-fwd-r555`, identifiants F151-F155 et L109 ;
+  - **R556**, le taux de faillite des actifs dans lesquels les PT de Pendle sont libellés (la population que R550 ne
+    couvre pas ; résout F150), branche `claude/pendle-hazard-r556`, identifiants F156-F160 et L110.
+  - **Le 09-12 à 22:52, la limite d'usage de 5 heures du compte a arrêté les quatre sessions** (L111). R554 et R555
+    ont été relancées le 10-12 à 08:15. R556 n'a pas commencé : elle attend que les deux autres finissent. Si sa
+    branche n'existe pas, elle reste à faire, avec le même texte de mission.
+  - Lis d'abord le corps de chaque PR : la ligne de rendement, la table par année, le verdict, le maillon faible.
+    Ne fusionne une PR qu'après qu'un critique a lu ses chiffres (c'est écrit dans la PR).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
 - **Les leçons** : `docs/LESSONS.md` (la plus récente en haut). La dernière revue de soi est
   `docs/reviews/self_review_20261209.md`.
@@ -105,12 +136,12 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
 - **Les règles valent pour tout agent :**
   - `AGENTS.md` (l'argent, les fichiers gelés, les journaux en ajout seul) ;
   - `CLAUDE.md` (la méthode) ;
-  - `docs/GEMINI_BRIEF.md` (une file de tâches prête) ;
+  - `docs/agents/GEMINI_BRIEF.md` (une file de tâches prête) ;
   - `docs/ROOM.md` (comment un autre agent livre son travail sans conflit, par un dépôt séparé et une PR brouillon).
 - **L'agent gratuit déjà branché** (`.github/workflows/free-ai-agent.yml`). Écris un commentaire sur une issue du
   dépôt avec `/gemini` (ou `/cohere`) suivi de ta demande. Il faut que la clé `GEMINI_API_KEY` (ou `COHERE_API_KEY`)
   soit enregistrée dans les secrets du dépôt (Settings → Secrets and variables → Actions). Je ne peux pas voir si
   elle l'est.
-  - Commence par lui demander de lire `AGENTS.md`, `CLAUDE.md` et `docs/GEMINI_BRIEF.md`.
+  - Commence par lui demander de lire `AGENTS.md`, `CLAUDE.md` et `docs/agents/GEMINI_BRIEF.md`.
 - **Si Claude revient,** la première chose à faire est `python scripts/lab_board.py`, puis la page LISEZMOI des
   lectures de décembre.

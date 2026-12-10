@@ -10,7 +10,7 @@
 | Understand the project without running code | [Guide en français](guides/START_HERE.fr.md) |
 | Install, inspect, test or run the software | [Operator guide](guides/OPERATIONS.md) |
 | The research rules | [GATES](GATES.md), [FOUNDATION](FOUNDATION.md) and [AGENTS.md](../AGENTS.md) |
-| Get everything back without Claude | [HANDOVER](HANDOVER.md) |
+| Get everything back without Claude | [HANDOVER](handover/HANDOVER.md) |
 | Any other note, audit or review | [The grouped index](../README.md#docs) |
 
 **How this folder is laid out:**

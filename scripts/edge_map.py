@@ -1,4 +1,4 @@
-"""Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
+"""Generate docs/topics/EDGE_MAP.md: every queued method and registered round placed in one edge family.
 
 Each family records who pays the edge, its net P&L equation, the binding constraint, the checks that catch a fake
 version of it, the gaps and the next refinement. The record (methods by status, rounds by verdict) is computed from
@@ -7,7 +7,7 @@ registry/methods.csv and registry/rounds.csv, so the map stays a view of the liv
 Inputs: registry/edge_families.csv (one row per family) and registry/edge_map_links.csv (item -> family; an item is
 a method id M### or a round id R### that no method links). A method's rounds come from its `rid` field.
 
-usage: python scripts/edge_map.py           write docs/EDGE_MAP.md
+usage: python scripts/edge_map.py           write docs/topics/EDGE_MAP.md
        python scripts/edge_map.py --check   exit 1 if the file differs from what the registry generates
 """
 import argparse
@@ -18,7 +18,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = Path("docs/EDGE_MAP.md")
+OUT = Path("docs/topics/EDGE_MAP.md")
 RID = re.compile(r"R\d{3}")
 OPEN = ("UNTESTED", "QUEUED", "BLOCKED")
 LIVE = ("RUNNING", "ARMED", "REGISTERED", "PLANNED")

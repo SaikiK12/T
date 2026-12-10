@@ -9,8 +9,8 @@ methods queue. A source claim or prototype is not a measured new trading edge.
 |---|---|
 | Received sources and exact read scope | [intake/README.md](intake/README.md): a dated index of every source read, and a [table of every reel and video the owner sent](intake/README.md#owner-sent-reels-and-videos) with its verdict |
 | Mechanisms, data and equation discovery | [discovery/README.md](discovery/README.md): fourteen cross-family lenses, source capabilities, bounded grammar and declaration checks |
-| Combination reviews | [Main hybrid review](HYBRID_REVIEW_20261029.md), which links the grouped detailed reviews in `reviews/hybrid_20261029/` |
-| Prospective implementation handoff | [Dated M090/M322 handoff](PROSPECTIVE_LEADS_DRAFT_20261029.md); check native findings for subsequent work |
+| Combination reviews | [Main hybrid review](reviews/HYBRID_REVIEW_20261029.md), which links the grouped detailed reviews in `reviews/hybrid_20261029/` |
+| Prospective implementation handoff | [Dated M090/M322 handoff](reviews/PROSPECTIVE_LEADS_DRAFT_20261029.md); check native findings for subsequent work |
 | Pinned dataset package | [Unlock-data package](datasets/unlock_market_data_v1/README.md); its declared scope and admission rules remain applicable |
 | Public funding captures | `mexc_funding_forecasts/`; source observations and fixtures retain their recorded identities |
 | Source-audit tools | Root-level `audit_*.py`, `queue_identifiability.py` and `r221_sequential_null.py`; their paths remain stable for imports and reproduction commands |

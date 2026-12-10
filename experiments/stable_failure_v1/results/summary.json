@@ -1,0 +1,761 @@
+{
+ "n_coins_peggedUSD": 365,
+ "n_entered": 195,
+ "no_supply_history": [],
+ "n_address_not_evm": 206,
+ "ust_bound_applied": false,
+ "n_no_gecko_id": 1,
+ "n_unmeasured": 25,
+ "unmeasured_coin_years": 39.03013698630137,
+ "unquoted_coin_years_measured_coins": 63.652054794520545,
+ "n_stale_quote_entered": 32,
+ "known_failures": {
+  "UST (Terra)": {
+   "id": "3",
+   "symbol": "USTC",
+   "gecko_id": "terrausd",
+   "entry": "2020-11-26",
+   "measured": "1",
+   "first_quote": "2020-12-30",
+   "last_quote": "2026-11-30",
+   "fail_main": "1",
+   "fail_day_main": "2022-05-09",
+   "fail_carry": "1",
+   "fail_day_carry": "2022-05-09",
+   "censor": ""
+  },
+  "USDN (Neutrino)": {
+   "id": "12",
+   "symbol": "USDN",
+   "gecko_id": "neutrino",
+   "entry": "2020-12-15",
+   "measured": "1",
+   "first_quote": "2020-12-30",
+   "last_quote": "2026-11-29",
+   "fail_main": "1",
+   "fail_day_main": "2022-12-02",
+   "fail_carry": "1",
+   "fail_day_carry": "2022-12-02",
+   "censor": ""
+  },
+  "deUSD (Elixir)": {
+   "id": "210",
+   "symbol": "DEUSD",
+   "gecko_id": "elixir-deusd",
+   "entry": "2024-07-25",
+   "measured": "1",
+   "first_quote": "2024-09-20",
+   "last_quote": "2026-11-30",
+   "fail_main": "1",
+   "fail_day_main": "2025-11-06",
+   "fail_carry": "1",
+   "fail_day_carry": "2025-11-06",
+   "censor": ""
+  },
+  "USD0 (Usual)": {
+   "id": "195",
+   "symbol": "USD0",
+   "gecko_id": "usual-usd",
+   "entry": "2024-05-25",
+   "measured": "1",
+   "first_quote": "2024-06-26",
+   "last_quote": "2026-11-30",
+   "fail_main": "0",
+   "fail_day_main": "",
+   "fail_carry": "0",
+   "fail_day_carry": "",
+   "censor": ""
+  },
+  "USR (Resolv)": {
+   "id": "197",
+   "symbol": "USR",
+   "gecko_id": "resolv-usr",
+   "entry": "2024-10-10",
+   "measured": "1",
+   "first_quote": "2024-10-10",
+   "last_quote": "2026-11-30",
+   "fail_main": "1",
+   "fail_day_main": "2026-03-22",
+   "fail_carry": "1",
+   "fail_day_carry": "2026-03-22",
+   "censor": ""
+  },
+  "USDX (Stables Labs)": {
+   "id": "214",
+   "symbol": "USDX",
+   "gecko_id": "usdx-money-usdx",
+   "entry": "2024-05-03",
+   "measured": "1",
+   "first_quote": "2024-10-15",
+   "last_quote": "2026-11-30",
+   "fail_main": "1",
+   "fail_day_main": "2025-11-06",
+   "fail_carry": "1",
+   "fail_day_carry": "2025-11-06",
+   "censor": ""
+  },
+  "xUSD (Stream)": "not in DefiLlama's stablecoin list",
+  "sdeUSD (Elixir)": "not in DefiLlama's stablecoin list",
+  "USD0++ (Usual)": "not in DefiLlama's stablecoin list"
+ },
+ "book_base_coins": 52,
+ "book_unmapped": [
+  "0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+  "0x4ba01f22827018b4772cd326c7627fb4956a7c00",
+  "0x4f8e5de400de08b164e7421b3ee387f461becd1a",
+  "0x52c66b5e7f8fde20843de900c5c8b4b0f23708a0",
+  "0x65c9a641afceb9c0e6034e558a319488fa0fa3be",
+  "0x72ec8447074dc0bfbedfb516cc250b525f3a4aba",
+  "0x76972f054ab43829064d31ff5f3acc5fabe57fe8",
+  "0x77891c7f756d4f49d91e6aabae7df5c1169f2aaa",
+  "0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d",
+  "0xa3fe5c7596024e6811e14f029937d5bd8ae485b3",
+  "0xae8fc9288685516d2eca717056ca69303b348752",
+  "0xb1c2db5d6ca03fce73dbd304d320bf76c55ae1b1",
+  "0xb5130e951e5d8d77ac2fd1ca40982d03b2483782",
+  "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+  "0xe868084cf08f3c3db11f4b73a95473762d9463f7",
+  "0xf4c13d631450de6b12a19829e37c8e2826891dc4"
+ ],
+ "book_unmapped_share": 0.3076923076923077,
+ "book": {
+  "n": 33,
+  "main": {
+   "failures": 2,
+   "coin_years": 74.22465753424657,
+   "rate": 0.02694522368226783,
+   "poisson95": [
+    0.003263191594143925,
+    0.09733541262067198
+   ],
+   "n_failing_coins": 2,
+   "cluster95": [
+    0.0,
+    0.07560855826955243
+   ]
+  },
+  "carry": {
+   "failures": 3,
+   "coin_years": 75.26849315068493,
+   "rate": 0.03985731445419139,
+   "poisson95": [
+    0.008219536448764041,
+    0.11647998654882787
+   ],
+   "n_failing_coins": 3,
+   "cluster95": [
+    0.0,
+    0.09923708047786527
+   ]
+  }
+ },
+ "all": {
+  "n": 195,
+  "main": {
+   "failures": 38,
+   "coin_years": 300.95342465753424,
+   "rate": 0.12626538489549197,
+   "poisson95": [
+    0.08935290128629192,
+    0.17330910581466896
+   ],
+   "n_failing_coins": 38,
+   "cluster95": [
+    0.08718073415415364,
+    0.1718226423434276
+   ]
+  },
+  "carry": {
+   "failures": 41,
+   "coin_years": 299.27671232876713,
+   "rate": 0.13699696070892378,
+   "poisson95": [
+    0.09831138426879579,
+    0.18585184638299868
+   ],
+   "n_failing_coins": 41,
+   "cluster95": [
+    0.09634120401865888,
+    0.18483533192724563
+   ]
+  }
+ },
+ "n_nonfinite_prices": 0,
+ "sensitivity": {
+  "entry_1m": {
+   "n_coins_peggedUSD": 365,
+   "n_entered": 284,
+   "no_supply_history": [],
+   "n_address_not_evm": 206,
+   "ust_bound_applied": false,
+   "n_no_gecko_id": 1,
+   "n_unmeasured": 53,
+   "unmeasured_coin_years": 90.08767123287672,
+   "unquoted_coin_years_measured_coins": 100.12054794520547,
+   "n_stale_quote_entered": 50,
+   "known_failures": {
+    "UST (Terra)": {
+     "id": "3",
+     "symbol": "USTC",
+     "gecko_id": "terrausd",
+     "entry": "2020-11-26",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2022-05-09",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-05-09",
+     "censor": ""
+    },
+    "USDN (Neutrino)": {
+     "id": "12",
+     "symbol": "USDN",
+     "gecko_id": "neutrino",
+     "entry": "2020-12-15",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-29",
+     "fail_main": "1",
+     "fail_day_main": "2022-12-02",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-12-02",
+     "censor": ""
+    },
+    "deUSD (Elixir)": {
+     "id": "210",
+     "symbol": "DEUSD",
+     "gecko_id": "elixir-deusd",
+     "entry": "2024-07-25",
+     "measured": "1",
+     "first_quote": "2024-09-20",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "USD0 (Usual)": {
+     "id": "195",
+     "symbol": "USD0",
+     "gecko_id": "usual-usd",
+     "entry": "2024-05-24",
+     "measured": "1",
+     "first_quote": "2024-06-26",
+     "last_quote": "2026-11-30",
+     "fail_main": "0",
+     "fail_day_main": "",
+     "fail_carry": "0",
+     "fail_day_carry": "",
+     "censor": ""
+    },
+    "USR (Resolv)": {
+     "id": "197",
+     "symbol": "USR",
+     "gecko_id": "resolv-usr",
+     "entry": "2024-06-05",
+     "measured": "1",
+     "first_quote": "2024-07-03",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2026-03-22",
+     "fail_carry": "1",
+     "fail_day_carry": "2026-03-22",
+     "censor": ""
+    },
+    "USDX (Stables Labs)": {
+     "id": "214",
+     "symbol": "USDX",
+     "gecko_id": "usdx-money-usdx",
+     "entry": "2024-05-03",
+     "measured": "1",
+     "first_quote": "2024-10-15",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "xUSD (Stream)": "not in DefiLlama's stablecoin list",
+    "sdeUSD (Elixir)": "not in DefiLlama's stablecoin list",
+    "USD0++ (Usual)": "not in DefiLlama's stablecoin list"
+   },
+   "book_base_coins": 52,
+   "book_unmapped": [
+    "0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+    "0x4ba01f22827018b4772cd326c7627fb4956a7c00",
+    "0x4f8e5de400de08b164e7421b3ee387f461becd1a",
+    "0x52c66b5e7f8fde20843de900c5c8b4b0f23708a0",
+    "0x65c9a641afceb9c0e6034e558a319488fa0fa3be",
+    "0x72ec8447074dc0bfbedfb516cc250b525f3a4aba",
+    "0x76972f054ab43829064d31ff5f3acc5fabe57fe8",
+    "0x77891c7f756d4f49d91e6aabae7df5c1169f2aaa",
+    "0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d",
+    "0xa3fe5c7596024e6811e14f029937d5bd8ae485b3",
+    "0xae8fc9288685516d2eca717056ca69303b348752",
+    "0xb1c2db5d6ca03fce73dbd304d320bf76c55ae1b1",
+    "0xb5130e951e5d8d77ac2fd1ca40982d03b2483782",
+    "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+    "0xe868084cf08f3c3db11f4b73a95473762d9463f7",
+    "0xf4c13d631450de6b12a19829e37c8e2826891dc4"
+   ],
+   "book_unmapped_share": 0.3076923076923077,
+   "book": {
+    "n": 36,
+    "main": {
+     "failures": 2,
+     "coin_years": 76.2931506849315,
+     "rate": 0.026214673034797287,
+     "poisson95": [
+      0.0031747185215120913,
+      0.0946964124939579
+     ],
+     "n_failing_coins": 2,
+     "cluster95": [
+      0.0,
+      0.07259627405354697
+     ]
+    },
+    "carry": {
+     "failures": 3,
+     "coin_years": 77.75616438356164,
+     "rate": 0.038582150029949615,
+     "poisson95": [
+      0.00795656688830184,
+      0.11275341497677842
+     ],
+     "n_failing_coins": 3,
+     "cluster95": [
+      0.0,
+      0.09509833232834107
+     ]
+    }
+   },
+   "all": {
+    "n": 284,
+    "main": {
+     "failures": 51,
+     "coin_years": 383.0931506849315,
+     "rate": 0.13312689070221484,
+     "poisson95": [
+      0.09912171431517158,
+      0.17503727554699225
+     ],
+     "n_failing_coins": 51,
+     "cluster95": [
+      0.09773070503537454,
+      0.1740988200511753
+     ]
+    },
+    "carry": {
+     "failures": 54,
+     "coin_years": 385.0794520547945,
+     "rate": 0.1402308009732914,
+     "poisson95": [
+      0.10534569361226884,
+      0.18297077659621505
+     ],
+     "n_failing_coins": 54,
+     "cluster95": [
+      0.10395135091202694,
+      0.1822143078124504
+     ]
+    }
+   }
+  },
+  "threshold_095": {
+   "n_coins_peggedUSD": 365,
+   "n_entered": 195,
+   "no_supply_history": [],
+   "n_address_not_evm": 206,
+   "ust_bound_applied": false,
+   "n_no_gecko_id": 1,
+   "n_unmeasured": 25,
+   "unmeasured_coin_years": 39.03013698630137,
+   "unquoted_coin_years_measured_coins": 63.33424657534247,
+   "n_stale_quote_entered": 32,
+   "known_failures": {
+    "UST (Terra)": {
+     "id": "3",
+     "symbol": "USTC",
+     "gecko_id": "terrausd",
+     "entry": "2020-11-26",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2022-05-09",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-05-09",
+     "censor": ""
+    },
+    "USDN (Neutrino)": {
+     "id": "12",
+     "symbol": "USDN",
+     "gecko_id": "neutrino",
+     "entry": "2020-12-15",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-29",
+     "fail_main": "1",
+     "fail_day_main": "2022-09-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-09-06",
+     "censor": ""
+    },
+    "deUSD (Elixir)": {
+     "id": "210",
+     "symbol": "DEUSD",
+     "gecko_id": "elixir-deusd",
+     "entry": "2024-07-25",
+     "measured": "1",
+     "first_quote": "2024-09-20",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "USD0 (Usual)": {
+     "id": "195",
+     "symbol": "USD0",
+     "gecko_id": "usual-usd",
+     "entry": "2024-05-25",
+     "measured": "1",
+     "first_quote": "2024-06-26",
+     "last_quote": "2026-11-30",
+     "fail_main": "0",
+     "fail_day_main": "",
+     "fail_carry": "0",
+     "fail_day_carry": "",
+     "censor": ""
+    },
+    "USR (Resolv)": {
+     "id": "197",
+     "symbol": "USR",
+     "gecko_id": "resolv-usr",
+     "entry": "2024-10-10",
+     "measured": "1",
+     "first_quote": "2024-10-10",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2026-03-22",
+     "fail_carry": "1",
+     "fail_day_carry": "2026-03-22",
+     "censor": ""
+    },
+    "USDX (Stables Labs)": {
+     "id": "214",
+     "symbol": "USDX",
+     "gecko_id": "usdx-money-usdx",
+     "entry": "2024-05-03",
+     "measured": "1",
+     "first_quote": "2024-10-15",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "xUSD (Stream)": "not in DefiLlama's stablecoin list",
+    "sdeUSD (Elixir)": "not in DefiLlama's stablecoin list",
+    "USD0++ (Usual)": "not in DefiLlama's stablecoin list"
+   },
+   "book_base_coins": 52,
+   "book_unmapped": [
+    "0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+    "0x4ba01f22827018b4772cd326c7627fb4956a7c00",
+    "0x4f8e5de400de08b164e7421b3ee387f461becd1a",
+    "0x52c66b5e7f8fde20843de900c5c8b4b0f23708a0",
+    "0x65c9a641afceb9c0e6034e558a319488fa0fa3be",
+    "0x72ec8447074dc0bfbedfb516cc250b525f3a4aba",
+    "0x76972f054ab43829064d31ff5f3acc5fabe57fe8",
+    "0x77891c7f756d4f49d91e6aabae7df5c1169f2aaa",
+    "0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d",
+    "0xa3fe5c7596024e6811e14f029937d5bd8ae485b3",
+    "0xae8fc9288685516d2eca717056ca69303b348752",
+    "0xb1c2db5d6ca03fce73dbd304d320bf76c55ae1b1",
+    "0xb5130e951e5d8d77ac2fd1ca40982d03b2483782",
+    "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+    "0xe868084cf08f3c3db11f4b73a95473762d9463f7",
+    "0xf4c13d631450de6b12a19829e37c8e2826891dc4"
+   ],
+   "book_unmapped_share": 0.3076923076923077,
+   "book": {
+    "n": 33,
+    "main": {
+     "failures": 5,
+     "coin_years": 67.03835616438356,
+     "rate": 0.0745841677224243,
+     "poisson95": [
+      0.02421727624313309,
+      0.1740545673690292
+     ],
+     "n_failing_coins": 5,
+     "cluster95": [
+      0.01578426351903271,
+      0.16626358264248328
+     ]
+    },
+    "carry": {
+     "failures": 5,
+     "coin_years": 68.1013698630137,
+     "rate": 0.0734199621836907,
+     "poisson95": [
+      0.023839261873646198,
+      0.17133770000212312
+     ],
+     "n_failing_coins": 5,
+     "cluster95": [
+      0.015629594194882343,
+      0.1620078488440687
+     ]
+    }
+   },
+   "all": {
+    "n": 195,
+    "main": {
+     "failures": 44,
+     "coin_years": 282.5369863013699,
+     "rate": 0.15573182320656284,
+     "poisson95": [
+      0.11315498114658457,
+      0.2090627038022644
+     ],
+     "n_failing_coins": 44,
+     "cluster95": [
+      0.11040057386741764,
+      0.2099705479605325
+     ]
+    },
+    "carry": {
+     "failures": 45,
+     "coin_years": 285.88493150684934,
+     "rate": 0.15740598765668723,
+     "poisson95": [
+      0.11481300751049928,
+      0.21062159582732742
+     ],
+     "n_failing_coins": 45,
+     "cluster95": [
+      0.11193453270134214,
+      0.21080375131163157
+     ]
+    }
+   }
+  },
+  "ust_bound": {
+   "n_coins_peggedUSD": 365,
+   "n_entered": 195,
+   "no_supply_history": [],
+   "n_address_not_evm": 206,
+   "ust_bound_applied": false,
+   "n_no_gecko_id": 1,
+   "n_unmeasured": 25,
+   "unmeasured_coin_years": 39.03013698630137,
+   "unquoted_coin_years_measured_coins": 63.652054794520545,
+   "n_stale_quote_entered": 32,
+   "known_failures": {
+    "UST (Terra)": {
+     "id": "3",
+     "symbol": "USTC",
+     "gecko_id": "terrausd",
+     "entry": "2020-11-26",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2022-05-09",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-05-09",
+     "censor": ""
+    },
+    "USDN (Neutrino)": {
+     "id": "12",
+     "symbol": "USDN",
+     "gecko_id": "neutrino",
+     "entry": "2020-12-15",
+     "measured": "1",
+     "first_quote": "2020-12-30",
+     "last_quote": "2026-11-29",
+     "fail_main": "1",
+     "fail_day_main": "2022-12-02",
+     "fail_carry": "1",
+     "fail_day_carry": "2022-12-02",
+     "censor": ""
+    },
+    "deUSD (Elixir)": {
+     "id": "210",
+     "symbol": "DEUSD",
+     "gecko_id": "elixir-deusd",
+     "entry": "2024-07-25",
+     "measured": "1",
+     "first_quote": "2024-09-20",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "USD0 (Usual)": {
+     "id": "195",
+     "symbol": "USD0",
+     "gecko_id": "usual-usd",
+     "entry": "2024-05-25",
+     "measured": "1",
+     "first_quote": "2024-06-26",
+     "last_quote": "2026-11-30",
+     "fail_main": "0",
+     "fail_day_main": "",
+     "fail_carry": "0",
+     "fail_day_carry": "",
+     "censor": ""
+    },
+    "USR (Resolv)": {
+     "id": "197",
+     "symbol": "USR",
+     "gecko_id": "resolv-usr",
+     "entry": "2024-10-10",
+     "measured": "1",
+     "first_quote": "2024-10-10",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2026-03-22",
+     "fail_carry": "1",
+     "fail_day_carry": "2026-03-22",
+     "censor": ""
+    },
+    "USDX (Stables Labs)": {
+     "id": "214",
+     "symbol": "USDX",
+     "gecko_id": "usdx-money-usdx",
+     "entry": "2024-05-03",
+     "measured": "1",
+     "first_quote": "2024-10-15",
+     "last_quote": "2026-11-30",
+     "fail_main": "1",
+     "fail_day_main": "2025-11-06",
+     "fail_carry": "1",
+     "fail_day_carry": "2025-11-06",
+     "censor": ""
+    },
+    "xUSD (Stream)": "not in DefiLlama's stablecoin list",
+    "sdeUSD (Elixir)": "not in DefiLlama's stablecoin list",
+    "USD0++ (Usual)": "not in DefiLlama's stablecoin list"
+   },
+   "book_base_coins": 52,
+   "book_unmapped": [
+    "0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+    "0x4ba01f22827018b4772cd326c7627fb4956a7c00",
+    "0x4f8e5de400de08b164e7421b3ee387f461becd1a",
+    "0x52c66b5e7f8fde20843de900c5c8b4b0f23708a0",
+    "0x65c9a641afceb9c0e6034e558a319488fa0fa3be",
+    "0x72ec8447074dc0bfbedfb516cc250b525f3a4aba",
+    "0x76972f054ab43829064d31ff5f3acc5fabe57fe8",
+    "0x77891c7f756d4f49d91e6aabae7df5c1169f2aaa",
+    "0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d",
+    "0xa3fe5c7596024e6811e14f029937d5bd8ae485b3",
+    "0xae8fc9288685516d2eca717056ca69303b348752",
+    "0xb1c2db5d6ca03fce73dbd304d320bf76c55ae1b1",
+    "0xb5130e951e5d8d77ac2fd1ca40982d03b2483782",
+    "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+    "0xe868084cf08f3c3db11f4b73a95473762d9463f7",
+    "0xf4c13d631450de6b12a19829e37c8e2826891dc4"
+   ],
+   "book_unmapped_share": 0.3076923076923077,
+   "book": {
+    "n": 33,
+    "main": {
+     "failures": 2,
+     "coin_years": 74.22465753424657,
+     "rate": 0.02694522368226783,
+     "poisson95": [
+      0.003263191594143925,
+      0.09733541262067198
+     ],
+     "n_failing_coins": 2,
+     "cluster95": [
+      0.0,
+      0.07560855826955243
+     ]
+    },
+    "carry": {
+     "failures": 3,
+     "coin_years": 75.26849315068493,
+     "rate": 0.03985731445419139,
+     "poisson95": [
+      0.008219536448764041,
+      0.11647998654882787
+     ],
+     "n_failing_coins": 3,
+     "cluster95": [
+      0.0,
+      0.09923708047786527
+     ]
+    }
+   },
+   "all": {
+    "n": 195,
+    "main": {
+     "failures": 38,
+     "coin_years": 300.95342465753424,
+     "rate": 0.12626538489549197,
+     "poisson95": [
+      0.08935290128629192,
+      0.17330910581466896
+     ],
+     "n_failing_coins": 38,
+     "cluster95": [
+      0.08718073415415364,
+      0.1718226423434276
+     ]
+    },
+    "carry": {
+     "failures": 41,
+     "coin_years": 299.27671232876713,
+     "rate": 0.13699696070892378,
+     "poisson95": [
+      0.09831138426879579,
+      0.18585184638299868
+     ],
+     "n_failing_coins": 41,
+     "cluster95": [
+      0.09634120401865888,
+      0.18483533192724563
+     ]
+    }
+   }
+  }
+ },
+ "h_star_bar": {
+  "Y2.2_L0.5": 0.04964000000000001,
+  "Y2.2_L0.75": 0.03309333333333334,
+  "Y2.2_L0.97": 0.025587628865979387,
+  "Y2.8_L0.5": 0.09343999999999998,
+  "Y2.8_L0.75": 0.062293333333333326,
+  "Y2.8_L0.97": 0.04816494845360824,
+  "Y3.5_L0.5": 0.14454,
+  "Y3.5_L0.75": 0.09636,
+  "Y3.5_L0.97": 0.07450515463917526
+ },
+ "h_star_cash": {
+  "Y2.2_L0.5": 0.07811000000000003,
+  "Y2.2_L0.75": 0.05207333333333335,
+  "Y2.2_L0.97": 0.040262886597938155,
+  "Y2.8_L0.5": 0.12190999999999999,
+  "Y2.8_L0.75": 0.08127333333333332,
+  "Y2.8_L0.97": 0.062840206185567,
+  "Y3.5_L0.5": 0.17301000000000002,
+  "Y3.5_L0.75": 0.11534000000000001,
+  "Y3.5_L0.97": 0.08918041237113403
+ },
+ "h_star_band": [
+  0.025587628865979387,
+  0.14454
+ ]
+}

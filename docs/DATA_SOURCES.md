@@ -1,6 +1,6 @@
 # Data sources: what was downloaded, from where, and how to check it
 
-`data/` is gitignored. The comparison with other projects' data is in `docs/BENCHMARK.md`. Each download has a provenance record in `docs/provenance/<folder>.json`, written by
+`data/` is gitignored. The comparison with other projects' data is in `docs/topics/BENCHMARK.md`. Each download has a provenance record in `docs/provenance/<folder>.json`, written by
 `scripts/data_provenance.py`. The record holds:
 - every file's size and sha256, plus a combined digest;
 - file counts per subfolder;

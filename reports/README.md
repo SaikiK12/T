@@ -1,6 +1,6 @@
 # Preserved reports
 
-[Repository home](../README.md) · [Complete topic index](../README.md#docs) · [Supporting notes](../research_notes/README.md)
+[Repository home](../README.md) · [Complete topic index](../README.md#docs) · [Supporting notes](notes/README.md)
 
 These narrative reports retain the evidence and judgments available when they
 were written. Consult their dates and linked revisions before applying a

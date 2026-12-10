@@ -35,6 +35,76 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     design.
 - **CLAUDE.md:** none. This is L104 (a guard states its blind zone) taken one step further: name it, then let it
   shape the gate.
+## L111 · 2026-12-10 · Parallel sessions share one usage window; four at once stopped all of them
+- **What happened.**
+  - At 22:49 I launched R555 and R556 beside R554, whose run was going, and beside myself.
+  - At 22:52 the account's 5-hour usage limit stopped all four sessions.
+    - R554's single run was at 160 of 203 positions, and its raw cache was in a gitignored folder.
+    - R555 and R556 had pushed nothing.
+    - The check-in I set for 23:35 reached me at 08:11.
+- **What surprised me.** I picked the lanes with a table of P × value ÷ cost, but the cost column counted only
+  hours. Every session draws on the same usage window, and at that hour the window bound, not parallelism. The
+  owner's "more power" is real only within it.
+- **What I do differently.**
+  - Siblings launch in order of value, at most two beside me.
+  - Each brief asks for a commit and push after every finished step.
+  - A long run writes its outputs to tracked paths, or pushes them, as it goes, not only to an ignored cache.
+  - The choice table gains a column: the usage a lane needs against the window left.
+- **CLAUDE.md:** rule 3's paragraph on parallel lanes gains this sentence.
+
+## L107 · 2026-12-09 · The bounce the taker pays is the maker's income; a maker rule's t measures nothing
+- **What happened.** R553 ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)) replayed GE1's LST discount at
+  maker fills on Binance's 1-minute candles. The 12-08 taker pilot had left it "leaning closed at retail fees". The
+  frozen rule read PASS on three of four rows: BNSOL/SOL -30/0 nets +0.92 bp a day at 7.5 bp a side, and every row is
+  at or below zero at 2x.
+- **What surprised me.**
+  - The pilot found 48-60% of the close-basis gross was the bid-ask bounce and read it as an artifact. A resting
+    quote earns that bounce instead of paying it. The same fact closed one rung and opened the next.
+  - Each maker trip's gross is fixed at X − E, so trips barely differ and the frozen t came out at 26 to 68. The t
+    measured how little trips differ, not how sure the yield is. The real uncertainty is how many fills come and
+    whether they are full: a Poisson SE on the count gives t 1.6 against the bar on WBETH, and only half to
+    two-thirds of fills had a stake's worth traded through in their minute.
+  - Two seal breaks were caught before the freeze, one by a test and one by the critic. My window-end constant was
+    six days into the sealed window, caught by a unit test that printed the date. The data check hashed the sealed
+    files' bytes, caught by the critic.
+- **What I do differently.**
+  - A maker or fixed-margin rule gates on the count of fills (Poisson SE against the bar) and on the size traded
+    through, never on the per-trip t.
+  - Every time constant gets a test that prints it as a date.
+  - A check of the data obeys the same seal as the loader.
+- **CLAUDE.md:** none new. "A method is a ladder; a null closes its rung only" (rule 16) is what kept the lane open.
+  The seal-break items are L104's blind-zone rule applied to my own guard.
+
+## L106 · 2026-12-09 · My own re-implementation of a guard missed what the guard sees; a draft written from memory needed six critics
+- **What happened.**
+  - **R550's drafts** ([critics 1-6](reviews/room_20261209/), [FINDINGS](../experiments/stable_failure_v1/FINDINGS.md)).
+    Six critics each found blocking items before the freeze, almost all of one kind: a rule sentence in the draft
+    that the code did not do, or did differently ("per issuer-year" against per coin; unquoted days; a hash row the
+    run never required).
+  - **R550's first FINDINGS** was kinder than the data in about ten places, again in the direction of a cleaner
+    story. A failing book coin (YU) sat outside the class through a chain prefix. A real depeg (eUSD v2, quotes at
+    0.41-0.69) was the main reading's miss, not the carry reading's false alarm; there the critic, too, was kinder
+    to the simpler reading. A second critic found five more blocking items: a money section the PREREG keeps off the
+    page, the eUSD quotes cited from a look no committed script printed, and "carry is the better reading" chosen
+    after the run (one coin makes the whole gap).
+  - **The population.** Set beside R551's positions, R550's book class holds one of the four issuers that cost the PT
+    book money (deUSD, through sdeUSD). The others are a wrapper, a prefixed address and two coins DefiLlama's
+    stablecoin list does not hold. The rate is right for the list and wrong for the book.
+  - **The repository move** ([page](reviews/repo_structure_20261209.md)). The Haiku architect marked 33 moves safe.
+    My planner found 4 blocked by pinned or append-only referrers and a name collision. The pre-commit frozen-inputs
+    check then refused a 5th: my pin list read only hash tables, and the check reads any line naming one path
+    beside a hash.
+- **What surprised me.** Each layer (architect, my planner, the hook) caught what the one before it could not. The
+  last word belonged to the guard the lab already had, not to the one I rebuilt for the job.
+- **What I do differently.**
+  - A bulk edit calls the repository's own guard functions (`frozen_inputs_check.frozen_map`,
+    `scripts/check_doc_links.py`), never a copy of their logic.
+  - Before a FINDINGS names a class's failures, I list the coins (or markets) that fail just outside the class and
+    just outside the rule (a prefix, a gap, a threshold), and read their raw series once.
+  - Before a measured rate is carried to a book, I check that the book's own losers are in the measured population.
+    The PREREG of a population measurement names the book's realized failures and says which of them it can see.
+- **CLAUDE.md:** the open step now points at the README tree and the link checker. The rest is L104's rule (a guard
+  states its blind zone) applied to my own tools.
 
 ## L105 · 2026-12-09 · The command test L102 asked for went stale on one lane and would have run the measurement on the next
 - **What happened.**

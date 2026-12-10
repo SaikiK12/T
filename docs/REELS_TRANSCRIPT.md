@@ -1,6 +1,6 @@
 # The owner's two reels: what the media actually says (2026-10-19)
 
-Latest additions: the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](../research/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
+Latest additions: the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](../research/reviews/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
 
 How it was obtained:
 - **Download:** `yt-dlp` 2026.08.19, with no login. The public page itself is a login shell.
@@ -157,7 +157,7 @@ media stayed in the scratchpad.
   - "WIN RATE ≠ SAFETY".
 - **Lab:**
   - Nothing new to test. The reel is its own test, and its lesson is already a lab rule:
-    - martingale and size escalation are on the prop "never do" list (`docs/PROP_FIRMS.md`);
+    - martingale and size escalation are on the prop "never do" list (`docs/mechanics/PROP_FIRMS.md`);
     - no lane is ranked by win rate;
     - gates read net PnL, the worst drawdown and cost sensitivity (`docs/GATES.md`).
   - Its fair point: even without doubling, a grid with no stop carries an open loss the win rate hides. Here the
@@ -497,7 +497,7 @@ outside Git. There is **no verified complete speech transcript for either reel**
 These refine existing M206/M213/M412 scopes. They do not establish a profitable system or revive prior nulls.
 The owner's subsequent community-strategy request led to complete reading of three public Pine sources,
 SRC26-044–046, and an exact distinction from the QQQ paper in SRC26-043. The
-[four-arm proposed comparison](../research/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up)
+[four-arm proposed comparison](../research/reviews/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up)
 keeps parent, single filters and combined filters on common tickets and dates. It has not been registered or run.
 
 ## Reel 18: instagram.com/reel/DfPJm5FB754 (rational_edge, 2026-11-02, 51 s, 853 likes, 219 comments)

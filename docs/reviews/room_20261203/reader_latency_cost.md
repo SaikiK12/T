@@ -6,7 +6,7 @@ Convention: "PDF p." is the page of the file I read; "journal p." is the printed
 
 ## What the lab already has
 
-- `scripts/seen_rounds.py --pages "latency" --all` lists hits in `docs/reviews/room_20261203/critic_r543_prereg*.md`, `reader_maker.md`, `docs/reviews/reading_chain_20261203.md`, `docs/EDGE_MAP.md`, `docs/DIRECTION.md`, `docs/VENUE_STRUCTURE.md`, `docs/reviews/room_20261202/audit_blocked_b.md` and others. I did not open the non-latency hits.
+- `scripts/seen_rounds.py --pages "latency" --all` lists hits in `docs/reviews/room_20261203/critic_r543_prereg*.md`, `reader_maker.md`, `docs/reviews/reading_chain_20261203.md`, `docs/topics/EDGE_MAP.md`, `docs/DIRECTION.md`, `docs/VENUE_STRUCTURE.md`, `docs/reviews/room_20261202/audit_blocked_b.md` and others. I did not open the non-latency hits.
 - `docs/reviews/open_questions.md` line 70 (MK2) already poses the question and names "Moallemi-Sağlam (reader running)". No file in `docs`, `research`, `scripts` or `registry` cites "Saglam" or "Cost of Latency" before this room. So the paper itself is new to the lab.
 - `research/intake/reading_round_20261120.md` lines 1-40 cite Moallemi & Yuan (pp. 9, 20: a resting order's value is P(fill) x (half-spread - adverse selection)) and Lehalle & Mounjid (pp. 12, 17). They do not cover latency cost.
 - `experiments/maker_latency_v1/FINDINGS.md` (R543): saving +4.91 bp at lat 0, +0.30 at 5 min, -5.68 at 15 min (NW t 3.03 / 0.16 / -2.82); paired drop lat0 minus lat5 +4.62 bp (SE 0.48). Its "What could invalidate it" item 1 already says five-minute candles are coarser than a bot's latency.

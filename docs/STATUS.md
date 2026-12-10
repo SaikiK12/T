@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-09, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-09 (evening), "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -30,7 +30,7 @@
 - **08-12-2026 (soir), les deux pistes tirées du travail de Gemini et la sauvegarde des lectures :**
   - Décote des LST sur Binance (GE1, pilote non enregistré, historique jusqu'au 18-11) : en complément d'un capital
     au repos, +0,16 à +0,48 pb par jour avant frais (0,03-0,10 € par jour sur 2 000 €), entre −0,78 et +0,11 pb aux
-    frais normaux de Binance. **Plutôt fermé aux frais de détail** : le barème lu sur Binance (0,075-0,10 % par
+    frais normaux de Binance. **Plutôt fermé aux frais de détail** (corrigé le 09-12 par R553, plus bas) : le barème lu sur Binance (0,075-0,10 % par
     côté, sans promotion) laisse au mieux +0,27 pb même en ordres passifs, sous les 0,39 nécessaires. Depuis le
     11-10-2025, Binance Margin évalue WBETH et BNSOL au taux de conversion, ce qui supprime les ventes forcées du
     10-10 sur Margin. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
@@ -67,6 +67,16 @@
   ([page](reviews/kraken_funding_check_20261208.md)).
   - Lectures de décembre : une sauvegarde sur GitHub les lance à leur date si cette session tombe. R514 n'a que
     8 jours sur 30 : sa lecture glisse en janvier.
+- **09-12-2026 (soir), R550, R553 et le rangement du dépôt :**
+  - R550, le taux de faillite des stablecoins en dollars (une mesure, sans verdict) : 2,7 % par an sur les pièces de
+    base du livre PT, 12,6 % sur toutes ([FINDINGS](../experiments/stable_failure_v1/FINDINGS.md)). La classe mesurée ne
+    contient qu'un des quatre émetteurs qui ont coûté de l'argent à R551 : le risque du livre PT reste à mesurer sur ce
+    que Pendle liste (PT1).
+  - R553, la décote des LST sur Binance en ordres passifs (une session parallèle) : réussi dans l'échantillon, +0,92 pb
+    par jour en complément (0,18 € sur 2 000 €) ; +0,47 si l'on ne compte que les remplissages sûrement complets. Seul
+    BNSOL tient ; cela gagne une lane papier, pas d'argent ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)).
+    Le « plutôt fermé » du 08-12 est corrigé.
+  - Le dépôt : un arbre en tête du README, 39 fichiers rangés, un vérificateur de liens (12 liens cassés → 3).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

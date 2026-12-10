@@ -20,7 +20,7 @@ from lab import propfirm  # noqa: E402
 
 OUT = ROOT / "experiments" / "propsim_v1"
 SHARPES = (-1.0, -0.5, 0.0, 0.5, 1.0, 1.5, 2.0, 3.0)
-# fees from docs/PROP_FIRMS.md where the preset has none: HyroTrader 2-step USD 579 (refunded at the first payout);
+# fees from docs/mechanics/PROP_FIRMS.md where the preset has none: HyroTrader 2-step USD 579 (refunded at the first payout);
 # HyroTrader 1-step USD 749; CFT and Breakout prices were not captured, so their break-even fee is reported instead
 FEES = {"hyro_2step": 579.0, "hyro_1step": 749.0}
 PRESETS = ("hyro_2step", "hyro_1step", "ftmo_2step", "breakout_pro", "cft_2phase", "topstep_50k")

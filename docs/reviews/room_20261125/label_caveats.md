@@ -114,3 +114,18 @@ it is listed here.
 - **What it means:** read R391 as a small gate-1 pass on mostly KuCoin pairs, not as a confirmation of R275 on the three
   long tails. `docs/STATUS.md` cites it as evidence; the caveat applies there too. The reads table in `docs/GATES.md`
   now lists the batch (KuCoin, dYdX and Lighter 1/4).
+
+## R547, R549, R551, R550: decided on 2026-12-07 to 2026-12-09 (added 2026-12-09)
+The registry rows stay as written (append-only). These lines record each verdict.
+- **R547 stockperp_gap_v1:** FAIL (gate 1, batch 1 of 4). The Kraken-xyz stock funding gap changed sign in July 2026
+  (`experiments/stockperp_gap_v1/FINDINGS.md:3`).
+- **R549 pendle_pt_v1:** ARTIFACT. The exit index was read in raw units on 53 markets, so the printed PROMISING is a
+  unit error. F134 and F135 are void (`experiments/pendle_pt_v1/FINDINGS.md:3`).
+- **R551 pendle_pt_fix_v1:** OPEN. Promised 2.76 bp a day, kept 0.84 on reading 2, inside the noise. No forward lane is
+  earned, so R552 is not opened (`experiments/pendle_pt_fix_v1/FINDINGS.md:1`).
+- **R550 stable_failure_v1:** a measurement, run once 2026-12-09, with no verdict. The book class is at 2.69% per
+  coin-year, inside the h* band at its floor; all dollar coins are at 12.6%. F138 resolves yes (F139)
+  (`experiments/stable_failure_v1/FINDINGS.md`).
+- **R553 lst_discount_v1** (a sibling session, merged 2026-12-09): PASS on the frozen rule, in sample, seen data to
+  2026-11-18. Under partial fills only BNSOL/SOL -30/0 stays above the 0.39 bar (+0.47 bp a day, Poisson t 0.83). It
+  earns a forward paper lane, not money (`experiments/lst_discount_v1/FINDINGS.md:3`).

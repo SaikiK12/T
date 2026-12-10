@@ -70,7 +70,7 @@ description.
   - He tells aspiring traders that a challenge is the test: "si tu n'es pas capable de passer un challenge à 200
     dollars… c'est que tu sais pas trader."
   - He promotes a prop firm. The revenue of that industry is mostly challenge fees from people who fail, which is why
-    he is tier C. `docs/PROP_FIRMS.md` has the lab's prop-firm numbers.
+    he is tier C. `docs/mechanics/PROP_FIRMS.md` has the lab's prop-firm numbers.
 - **For the lab:** M301 (US-open flush and reverse) and M304 (fixed-hour automated flows). Both need sub-hour
   bars; 1-minute klines for BTC/ETH/SOL are downloading.
 
@@ -252,7 +252,7 @@ lab has already run.
 | 4. Forced or rule-bound flow | Sellers who must trade at a set time or price | Elmarhri's US open; BNF; SEBI's expiry days; liquidations; unlocks; delistings | Yes, if the clock or rule is public | R206, R223, R265 PARTIAL, R267, R269, R271 (mostly NULL); M301, M303, M304 queued |
 | 5. Small edge at huge count | Everyone, by a sliver | Renaissance, XTX | No: costs are 6-8 bp per side | R287 (gross real, net killed by turnover) |
 | 6. Venue privilege or design | Retail, through the product's rules | Alameda's exemptions, Hayes on perps, Hasu on liquidations | Only as the counterparty to the design (carry) | as row 2 |
-| 7. Selling the dream | People who pay for courses and challenges | Prop-firm challenges | It is a business, not a trade | `docs/PROP_FIRMS.md` |
+| 7. Selling the dream | People who pay for courses and challenges | Prop-firm challenges | It is a business, not a trade | `docs/mechanics/PROP_FIRMS.md` |
 
 Rows 2-4 are where a small account has a chance. Each one has a payer with a reason to keep paying. The lab's best
 result so far, carry (row 2), is the one with the clearest payer.

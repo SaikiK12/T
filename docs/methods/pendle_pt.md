@@ -237,10 +237,38 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
 - **Rung status:**
   - a+b: OPEN at this filter for 2024-2026 Ethereum, the point under cash and the bar but inside the noise.
   - c (forward) not earned.
-  - d (R550, the population failure rate) is next.
-  - e is new: select issuers by a hazard fitted on R550's population, then replay. Register row PT1.
+  - d (R550, the population failure rate) is done: see "Rung d" below; it measures another population.
+  - e is new: select issuers by a hazard fitted on a population that holds what Pendle lists ("Rung d" below
+    says why R550's is not it), then replay. Register row PT1.
 - **What R549's null could not do:** with a small fitted failure rate, more than 5% of null draws have no failure, so
   the q95 is the promise itself. A next rung's null needs an upper tail that is not that point mass.
+
+### Rung d: R550's population rate, set beside R551 (2026-12-09; outside R550's PREREG, which sets no money consequence)
+| Quantity | Value | Source |
+|---|---|---|
+| Book class (R549's base coins, 33 measured), durable-failure rate per coin-year | main 2.69% (Poisson 0.3-9.7%); carry 3.99% | `experiments/stable_failure_v1/FINDINGS.md:78-79` |
+| All 195 entered dollar coins | main 12.6% (8.9-17.3%); carry 13.7% | same, :80-81 |
+| Loss a day at rate h and loss given failure L: h × L / 365 × 10⁴ bp | book main 0.37-0.72 (L 0.5-0.97); book carry 0.55-1.06; all coins 1.73-3.36 | computed here |
+| R551's promised yield at entry (the filter book) | 2.76 bp a day | `experiments/pendle_pt_fix_v1/FINDINGS.md:19` |
+| R551's realized shortfall on reading 2 | 1.92 net: 2.23 of losses less 0.31 of gains above par | `experiments/pendle_pt_fix_v1/FINDINGS.md:53` |
+
+- **The book lost 3-6 times what the book class's rate predicts** (2.23 against 0.37-0.72 bp a day). The two are not
+  like for like: R551's losses include partial ones (two YieldFi exits at 0.87) and weight by capital-days.
+- **Why, read from the positions** (`experiments/pendle_pt_fix_v1/results/markets.csv`, v2 < 0.9). The priced losses
+  are six positions on four issuers: Elixir sdeUSD (two, flag-bound), YieldFi yUSD and vyUSD, Yala YU, Stream xUSD.
+  R550's book class holds one of them, deUSD, the base of sdeUSD. YU is in DefiLlama's list under an `ethereum:` prefix
+  that the frozen mapping could not read. yUSD, vyUSD and xUSD are not in the list.
+- **So R550 measures the listed dollar coins, not what a PT book buys** (leaning, p 0.7). A PT book buys wrappers and
+  young yield-bearing dollars, and DefiLlama's stablecoin list mostly leaves them out. The book class's 2.7% is a rate
+  for another population. The all-coin 12.6% is nearer the book's realized loss: at L 0.75 it costs 2.6 bp a day.
+  The probability is in `registry/forecasts.csv` (F150).
+- **Does the implied rate price the hazard?** Post hoc, on the 145 filter-entered rows of `markets.csv` (R551's book
+  counts 143 such positions; the two-row gap is not traced here), by tercile of implied rate at entry (8.0-10.0%,
+  10.0-13.8%, 13.8% up): 0, 2 and 2 priced failures. Four events cannot say.
+- **What this changes for PT1 (rung e).** The hazard must be fitted on a population that holds what Pendle lists:
+  Pendle's own underlyings with a price history (the GE2 recorder and DefiLlama's coins API by address), not the
+  stablecoin list alone. The covariates to try first are the implied rate at entry, the issuer's age and wrapper
+  versus base coin.
 
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).

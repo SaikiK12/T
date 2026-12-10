@@ -328,3 +328,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-09T00:40:51Z,2026-12-09,B,exit,CLOUSDT,kucoin,binance,0.461099,false,ontime,0.03112,0.03109,0.031285,0.031345
 2026-12-09T00:40:51Z,2026-12-09,B,enter,FIGHTUSDT,kucoin,binance,0.767770,false,ontime,0.023821,0.023839,0.0240285,0.024003
 2026-12-09T00:40:51Z,2026-12-09,B,enter,KOMAUSDT,kucoin,binance,0.763552,false,ontime,0.00942,0.009333,0.00934,0.009325
+2026-12-10T00:40:48Z,2026-12-10,A,exit,SKDDUSDT,kucoin,gate,0.584970,false,ontime,6.849,6.844,7.039,7.0215
+2026-12-10T00:40:48Z,2026-12-10,A,enter,ZETAUSDT,kucoin,gate,5.244638,false,ontime,0.03365,0.03329,0.032745,0.03248
+2026-12-10T00:40:48Z,2026-12-10,B,exit,UVXYUSDT,binance,kucoin,0.418683,false,ontime,18.89,18.9,19.275,19.29
+2026-12-10T00:40:48Z,2026-12-10,B,enter,ZETAUSDT,kucoin,binance,4.706583,false,ontime,0.03365,0.03299,0.032745,0.031935

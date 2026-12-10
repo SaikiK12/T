@@ -13,6 +13,19 @@ def series(n, f, start=D0):
     return {start + timedelta(days=i): f(i) for i in range(n)}
 
 
+def inputs(lane, base="0x" + "e" * 40, with_map=True):
+    """The PREREG's Inputs rows for a temporary lane: the runner and, unless left out, the lane's base map."""
+    import hashlib
+    bm = lane / "base_map.csv"
+    if not bm.exists():
+        bm.write_text(f"asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,{base},B,ethereum,1\n")
+    script = "scripts/run_stable_failure.py"
+    rows = f"| `{script}` | {hashlib.sha256((sf.ROOT / script).read_bytes()).hexdigest()} |\n"
+    if with_map:
+        rows += f"| `{bm}` | {hashlib.sha256(bm.read_bytes()).hexdigest()} |\n"
+    return rows
+
+
 def coin(i, sym, gecko):
     return {"id": str(i), "symbol": sym, "name": sym, "gecko_id": gecko, "peg": "peggedUSD", "mech": ""}
 
@@ -52,6 +65,27 @@ class CoinTests(unittest.TestCase):
         px = series(300, lambda i: 1.0 + (i % 3) * 1e-4, start=date(2023, 1, 1))   # a constant would be unmeasured
         self.assertEqual(sf.coin_record(coin(4, "X", "x"), supply, px)["censor"],
                          "quote stop at or above the threshold")
+
+
+    def test_unquoted_days_run_from_entry_to_the_exit(self):
+        end = sf.END
+        start = end - timedelta(days=200)
+        supply = series(200, lambda i: 50e6, start=start)
+        fresh = series(189, lambda i: 1.0 + (i % 2) * 1e-4, start=start)        # last quote 12 days before the end
+        r = sf.coin_record(coin(11, "F", "f"), supply, fresh)
+        self.assertEqual((r["exit_main"], round(r["unquoted_years"] * 365)), (end, 11))   # trailing days count
+        stale = series(169, lambda i: 1.0 + (i % 2) * 1e-4, start=start)        # last quote 32 days before the end
+        r = sf.coin_record(coin(12, "S", "s"), supply, stale)
+        self.assertEqual((r["exit_main"], round(r["unquoted_years"] * 365)), (start + timedelta(days=168), 0))
+
+    def test_a_price_that_is_not_finite_is_not_a_quote(self):
+        p = sf.parse_prices([{"date": "2024-01-01", "prices": {"a": 1.0}}, {"date": "2024-01-02", "prices": {"a": float("nan")}}])
+        self.assertEqual((list(p["a"]), sf.parse_prices.nonfinite), ([D0], 1))
+
+    def test_supply_takes_the_first_non_empty_history(self):
+        body = {"tokens": [], "totalCirculating": [{"date": 1704067200, "circulating": {"peggedUSD": 5.0}}]}
+        self.assertEqual(sf.parse_supply(body), {D0: 5.0})
+        self.assertEqual(sf.parse_supply({"tokens": []}), {})
 
 
 class EndToEndTests(unittest.TestCase):
@@ -154,7 +188,7 @@ class EndToEndTests(unittest.TestCase):
             probe.mkdir(parents=True)
             (probe / "list.json").write_text("{}")
             good = sf.probe_digest(probe)
-            (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{good}`\n")
+            (lane / "PREREG.md").write_text(inputs(lane) + f"\nProbe sha256: `{good}`\n")
             freeze(lane / "PREREG.md")
             (probe / "prices.json").write_text("[]")              # a file added after the freeze
             with self.assertRaises(SystemExit) as e:
@@ -173,7 +207,7 @@ class EndToEndTests(unittest.TestCase):
             (probe / "list.json").write_text(json.dumps({"peggedAssets": [
                 dict(id=9, symbol="Z", name="Z", gecko_id="z", pegType="peggedUSD")]}))
             (probe / "prices.json").write_text("[]")
-            (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+            (lane / "PREREG.md").write_text(inputs(lane) + f"\nProbe sha256: `{sf.probe_digest(probe)}`\n")
             freeze(lane / "PREREG.md")
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
@@ -195,7 +229,10 @@ class EndToEndTests(unittest.TestCase):
         (probe / "prices.json").write_text("[]")
         with open(lane / "base_map.csv", "w") as f:
             f.write(f"asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,{base},B,ethereum,1\n")
-        (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+        bm = lane / "base_map.csv"
+        bdig = hashlib.sha256(bm.read_bytes()).hexdigest()
+        (lane / "PREREG.md").write_text(f"| `{script}` | {digest} |\n| `{bm}` | {bdig} |\n\n"
+                                        f"Probe sha256: `{sf.probe_digest(probe)}`\n")
         freeze(lane / "PREREG.md")
         return lane
 
@@ -205,6 +242,36 @@ class EndToEndTests(unittest.TestCase):
             with self.assertRaises(SystemExit) as e:
                 sf.run(lane)
             self.assertIn("share a gecko_id", str(e.exception))
+
+    def test_run_refuses_a_prereg_that_does_not_hash_the_base_map(self):
+        from lab.prereg import freeze
+        with tempfile.TemporaryDirectory() as d:
+            lane = Path(d)
+            probe = lane / "results" / "probe"
+            probe.mkdir(parents=True)
+            (probe / "list.json").write_text("{}")
+            (lane / "PREREG.md").write_text(inputs(lane, with_map=False) + f"\nProbe sha256: `{sf.probe_digest(probe)}`\n")
+            freeze(lane / "PREREG.md")
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("does not hash", str(e.exception))
+
+    def test_a_base_address_in_another_form_refuses(self):
+        with tempfile.TemporaryDirectory() as d:
+            bm = Path(d) / "base_map.csv"
+            bm.write_text("asset_addr,asset,issuer,base_addr,base_symbol,chain,depth\n0x1,W,w,ethereum:0xabc,B,e,1\n")
+            with self.assertRaises(SystemExit) as e:
+                sf.load_book_addresses(bm)
+            self.assertIn("base addresses not in the form", str(e.exception))
+
+    def test_run_refuses_a_changed_base_map(self):
+        with tempfile.TemporaryDirectory() as d:
+            lane = self._frozen_lane(d, ("z", "y"), {"tokens": []})
+            with open(lane / "base_map.csv", "a") as f:
+                f.write("0x2,V,v,0x" + "d" * 40 + ",C,ethereum,1\n")
+            with self.assertRaises(SystemExit) as e:
+                sf.run(lane)
+            self.assertIn("changed since the freeze", str(e.exception))
 
     def test_run_refuses_a_book_that_matches_no_coin(self):
         with tempfile.TemporaryDirectory() as d:
