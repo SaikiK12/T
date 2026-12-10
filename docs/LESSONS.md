@@ -11,6 +11,23 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L111 · 2026-12-10 · Parallel sessions share one usage window; four at once stopped all of them
+- **What happened.**
+  - At 22:49 I launched R555 and R556 beside R554, whose run was going, and beside myself.
+  - At 22:52 the account's 5-hour usage limit stopped all four sessions.
+    - R554's single run was at 160 of 203 positions, and its raw cache was in a gitignored folder.
+    - R555 and R556 had pushed nothing.
+    - The check-in I set for 23:35 reached me at 08:11.
+- **What surprised me.** I picked the lanes with a table of P × value ÷ cost, but the cost column counted only
+  hours. Every session draws on the same usage window, and at that hour the window bound, not parallelism. The
+  owner's "more power" is real only within it.
+- **What I do differently.**
+  - Siblings launch in order of value, at most two beside me.
+  - Each brief asks for a commit and push after every finished step.
+  - A long run writes its outputs to tracked paths, or pushes them, as it goes, not only to an ignored cache.
+  - The choice table gains a column: the usage a lane needs against the window left.
+- **CLAUDE.md:** rule 3's paragraph on parallel lanes gains this sentence.
+
 ## L107 · 2026-12-09 · The bounce the taker pays is the maker's income; a maker rule's t measures nothing
 - **What happened.** R553 ([FINDINGS](../experiments/lst_discount_v1/FINDINGS.md)) replayed GE1's LST discount at
   maker fills on Binance's 1-minute candles. The 12-08 taker pilot had left it "leaning closed at retail fees". The
