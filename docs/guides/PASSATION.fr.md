@@ -126,8 +126,9 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
   - **R556**, le taux de faillite des actifs dans lesquels les PT de Pendle sont libellés (la population que R550 ne
     couvre pas ; résout F150), branche `claude/pendle-hazard-r556`, identifiants F156-F160 et L110.
   - **Le 09-12 à 22:52, la limite d'usage de 5 heures du compte a arrêté les quatre sessions** (L111). R554 et R555
-    ont été relancées le 10-12 à 08:15. R556 n'a pas commencé : elle attend que les deux autres finissent. Si sa
-    branche n'existe pas, elle reste à faire, avec le même texte de mission.
+    ont été relancées le 10-12 à 08:15 ; R554 est fini et fusionné. R556 n'a pas commencé : le compte approchait
+    aussi de sa limite hebdomadaire, et R555 passait avant. Elle reste à faire, avec le même texte de mission (session
+    « T lab: failure rate of Pendle's own underlyings, R556 »).
   - Lis d'abord le corps de chaque PR : la ligne de rendement, la table par année, le verdict, le maillon faible.
     Ne fusionne une PR qu'après qu'un critique a lu ses chiffres (c'est écrit dans la PR).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.
