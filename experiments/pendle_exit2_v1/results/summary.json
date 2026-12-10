@@ -1,0 +1,232 @@
+{
+ "verdict": "OPEN",
+ "n_positions": 203,
+ "n_issuers": 52,
+ "n_flag_bound": 60,
+ "n_history_unread": 0,
+ "n_lp_or_untyped_with_entry": 3,
+ "exit_status_counts": {
+  "no price": 29,
+  "ok": 174
+ },
+ "n_a0_missing": 18,
+ "n_index_above_rate": 6,
+ "stale_mark_check": [
+  {
+   "market": "0x03c938b574df34477257aff30a7940a23a1064db",
+   "p_yield": 0.001989449833446113,
+   "p_yield_7d": "0.004335645132433944"
+  },
+  {
+   "market": "0x446c8ab198c848871c767add10a8938a259e9ff6",
+   "p_yield": 0.001989449833446113,
+   "p_yield_7d": "0.004335645132433944"
+  },
+  {
+   "market": "0x8af9872eee05c7ca1c24295426e4d71b4af5b559",
+   "p_yield": 0.9092129058890124,
+   "p_yield_7d": "0.9117410383115382"
+  },
+  {
+   "market": "0x4708e55da780a953fded696cecb0e19164ba72f4",
+   "p_yield": 0.984233,
+   "p_yield_7d": "0.985959"
+  },
+  {
+   "market": "0x8585177b041cd3c3fbec607fb620230259cd70db",
+   "p_yield": 0.29736514074788284,
+   "p_yield_7d": "0.15551843960707093"
+  },
+  {
+   "market": "0xa549ea12e9bef89c604183404a929d78a4941eb8",
+   "p_yield": 0.10117744572926758,
+   "p_yield_7d": "0.05440250263703813"
+  }
+ ],
+ "y_book_1x": {
+  "v1": -11.63338906827582,
+  "v2": -0.12434948147088636
+ },
+ "threshold_v1": 2.7552938803075397,
+ "null_low_v2": -1.5854334258111422,
+ "null_v1": {
+  "q0": 0.01860538694820557,
+  "s": 0.6963180188986641,
+  "s_null": 0.6963180188986641,
+  "failed_issuers": 22,
+  "issuers": 52,
+  "n_severities": 31
+ },
+ "null_v2": {
+  "q0": 0.034143953035547195,
+  "s": 0.5385304659498208,
+  "s_null": 0.5385304659498208,
+  "failed_issuers": 6,
+  "issuers": 52,
+  "n_severities": 9
+ },
+ "boot_v1": {
+  "0.025": -20.284444651621257,
+  "0.05": -18.74230894356905,
+  "0.5": -11.609831178798913,
+  "0.95": -6.709236132708846,
+  "0.975": -5.96342648986526
+ },
+ "boot_v2": {
+  "0.025": -3.3981273970649255,
+  "0.05": -2.798414808259696,
+  "0.5": 0.01688417949680996,
+  "0.95": 1.8007715708222902,
+  "0.975": 2.0469734845515903
+ },
+ "y_book_by_cost": {
+  "v1_1x": -11.63338906827582,
+  "v1_2x": -12.09124065687621,
+  "v1_3x": -12.544581392386918,
+  "v2_1x": -0.12434948147088636,
+  "v2_2x": -0.6391765135703125,
+  "v2_3x": -1.1489313581613456
+ },
+ "y_promised_1x": 2.7552938803075397,
+ "y_loss_1x_v1": 14.38868294858336,
+ "y_loss_1x_v2": 2.8796433617784265,
+ "top_trim_v1": -13.023921992965283,
+ "trim_both_v1": -7.979038160428142,
+ "leave_two_out_v1": -12.750319582675843,
+ "leave_two_out_issuers": [
+  "terminal",
+  "infinifi"
+ ],
+ "y_without_flag_bound_v1": -7.869955447379921,
+ "y_without_known_v1": -10.300445613393153,
+ "i_bar": 0.13121396387016704,
+ "tau_bar_years": 0.26313307271945674,
+ "h_book_v1": 0.15270935960591134,
+ "L_book_v1": 0.8921728955785179,
+ "positions_readings_differ": 22,
+ "positions_v2_at_par": 203,
+ "universe": {
+  "v1": {
+   "n": 343,
+   "h": 0.18075801749271136,
+   "L": 0.9434216734570217,
+   "shortfall": 0.17228789825234075
+  },
+  "v2": {
+   "n": 343,
+   "h": 0.029154518950437316,
+   "L": 0.6492143754335341,
+   "shortfall": 0.02088240035746789
+  }
+ },
+ "cash_bp_day": 1.13,
+ "bar_bp_day": 1.52,
+ "verdict_rule": "OPEN",
+ "exit2": {
+  "n_unpriced_r551": 29,
+  "n_priced_now": 7,
+  "n_still_unpriced": 22,
+  "how_counts": {
+   "dex quote": 7,
+   "no quoted pool": 16,
+   "no pool listed": 3,
+   "pool list did not answer": 3
+  },
+  "n_par_default_r551": 11,
+  "n_par_default_priced_now": 1,
+  "unit_suspect": [],
+  "calibration_n": 100,
+  "calibration_priced_book": 174,
+  "calibration_median_abs": 0.0009821499356330587,
+  "calibration_share_within_1pct": 0.86,
+  "calibration_worst": [
+   [
+    "0x4708e55da780a953fded696cecb0e19164ba72f4",
+    0.984233,
+    0.0008352980143811842,
+    -0.9991513208616444
+   ],
+   [
+    "0xbbd395d4820da5c89a3bca4fa28af97254a0fcbe",
+    1.0894336593795773,
+    0.0020062512911984496,
+    -0.9981584456530002
+   ],
+   [
+    "0x03c938b574df34477257aff30a7940a23a1064db",
+    0.001989449833446113,
+    1.0274902904003144e-05,
+    -0.9948353043483358
+   ],
+   [
+    "0x446c8ab198c848871c767add10a8938a259e9ff6",
+    0.001989449833446113,
+    1.0999968689982658e-05,
+    -0.9944708489226247
+   ],
+   [
+    "0x8585177b041cd3c3fbec607fb620230259cd70db",
+    0.29736514074788284,
+    0.10360174808915339,
+    -0.6516008977091542
+   ],
+   [
+    "0xa745ece257fe98a97c2b52e63788d4908cb20c03",
+    1.0,
+    0.980025656172495,
+    -0.01997434382750496
+   ],
+   [
+    "0x3c46d1264fe5a25ba2dc082d89ca3e91b2b8681a",
+    1.0,
+    0.980025656172495,
+    -0.01997434382750496
+   ],
+   [
+    "0x887f62e4189c6b04cc6db1478fb71976fd1e84bf",
+    1.0,
+    0.980025656172495,
+    -0.01997434382750496
+   ]
+  ],
+  "y_r551_1x": {
+   "v1": -14.358867354949322,
+   "v2": 0.8382423063487114
+  },
+  "dex_census_book": {
+   "uniswap_v3": 172,
+   "uniswap-v4-ethereum": 1503,
+   "curve": 393,
+   "ekubo-v3-ethereum": 26,
+   "fluid-ethereum": 71,
+   "aero-slipstream-ethereum": 15,
+   "metric-ethereum": 23,
+   "supernova-cl": 16,
+   "uniswap_v2": 45,
+   "dodo-pmm-ethereum": 17,
+   "bunni-ethereum": 9,
+   "maverick-v2-eth": 9,
+   "balancer_ethereum": 18,
+   "balancer-v3-ethereum": 48,
+   "pancakeswap-v3-ethereum": 2,
+   "pancakeswap_ethereum": 8,
+   "theorem": 6
+  },
+  "dex_census_29": {
+   "uniswap_v3": 8,
+   "uniswap-v4-ethereum": 174,
+   "curve": 13,
+   "dodo-pmm-ethereum": 3,
+   "fluid-ethereum": 3,
+   "balancer_ethereum": 2,
+   "balancer-v3-ethereum": 4,
+   "uniswap_v2": 1,
+   "pancakeswap_ethereum": 1,
+   "ekubo-v3-ethereum": 4
+  },
+  "n_pool_list_404": 3,
+  "y_median_pool_v2": -0.6188614243051717,
+  "y_filter_v2": 1.38038161430532,
+  "y_flag_bound_v2": -4.401676750291571
+ }
+}

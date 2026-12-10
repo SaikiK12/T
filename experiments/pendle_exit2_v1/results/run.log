@@ -1,0 +1,13 @@
+0/203 fUSDC
+20/203 sUSDe
+40/203 eUSDe
+60/203 csUSDL
+80/203 AIDaUSDT
+100/203 tUSDe
+120/203 atvUSDC
+140/203 srUSDe
+160/203 sNUSD
+180/203 DUSD
+200/203 siUSD
+{"verdict": "OPEN", "verdict_rule": "OPEN", "y_book_1x": {"v1": -11.63338906827582, "v2": -0.12434948147088636}, "threshold_v1": 2.7552938803075397, "null_low_v2": -1.5854334258111422}
+{"n_priced_now": 7, "n_still_unpriced": 22, "calibration_n": 100, "calibration_median_abs": 0.0009821499356330587}
