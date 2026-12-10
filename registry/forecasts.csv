@@ -144,3 +144,5 @@ F141,forecast,R553-gemini-wbeth-negative,2026-12-09,R553's Gemini-level WBETH/ET
 F142,resolve,R553-pass,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md:3,1,PASS on the frozen rule (in sample); under partial fills only BNSOL -30/0 holds
 F143,resolve,R553-gemini-wbeth-negative,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,-0.527 bp/day at 1x
 F144,resolve,GE1-overlay-clears-breakeven,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,"R553 maker rung, in sample; forward period still needed"
+F156,forecast,R556-primary-above-2.69,2026-12-10,"R556 pendle_hazard_v1: the primary rate (yield tokens, peak reference, main reading) per coin-year is above R550's book-class 2.69%",0.75,experiments/pendle_hazard_v1/PREREG.md,,"five E tokens with known failures over an assumed 150-250 token-years"
+F157,forecast,R556-primary-inside-hstar,2026-12-10,"R556: the primary point estimate lies inside the h* band 2.56-14.45% per coin-year",0.7,experiments/pendle_hazard_v1/PREREG.md,,assumed
