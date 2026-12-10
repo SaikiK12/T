@@ -1,0 +1,12 @@
+power_sim.py on R551's markets.csv only (no new source read). m of the 29 unpriced book exits set to E = 0.1 at
+random (seed 554, six draws each), the rest at R551's reading 2; R549's summarise decides.
+m  verdicts (6 draws)       Y reading 2 (bp/day)    null q05 reading 2
+0  OPEN                      0.84                    -1.65
+2  OPEN x6                  -0.09 to -0.11          -1.67 to -2.03
+4  OPEN x6                  -1.03 to -1.07          -1.53 to -2.11
+6  CLOSED x6                -1.97 to -1.99          -1.67 to -1.86
+8  CLOSED x6                -2.88 to -2.98
+10 CLOSED x6                -3.85 to -3.93
+14 CLOSED x6                -5.73 to -5.79
+29 CLOSED                  -12.84                   -1.95
+PROMISING's threshold (null q95 on reading 1) stays 2.76 = the promise in every draw.

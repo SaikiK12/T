@@ -99,6 +99,8 @@ not to add process.
    mid-way goes to a sibling Claude Code session (`create_session`) on its own branch, with its own reserved round,
    forecast and lesson ids, the sealed-window list, and a draft PR into the working branch. The siblings do not edit
    STATUS, the handover or CLAUDE.md; I integrate their FINDINGS after a critic has read them.
+   They share the account's usage window: at most two at once beside me, in order of value, each pushing after
+   every finished step (L111: four at once stopped all four).
 4. **Data first.** "Il nous faut de la data à analyser." Name the data a question needs, check `data/`, and fetch
    what is missing.
 5. **Do not drop an idea early without a search.** ("abandonne pas des trucs prématurément sans websearch"; "jveux

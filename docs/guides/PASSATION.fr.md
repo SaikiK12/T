@@ -116,8 +116,19 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
       encaisse.
     - Ce que cela gagne : une lane papier sur BNSOL après la fenêtre scellée, qui mesure la taille de chaque
       remplissage. Pas d'argent.
-  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser (ce qui trancherait R551),
-    branche `claude/pendle-exit2-r554`.
+  - **R554**, un second prix de sortie pour les PT Pendle que R551 n'a pas pu valoriser : **fait et fusionné le
+    10-12** ([FINDINGS](../../experiments/pendle_exit2_v1/FINDINGS.md), relu par deux critiques). Il valorise 7 des 29
+    sorties. R551 reste OUVERT : la lecture 2 passe de +0,84 à −0,12 pb par jour, mais presque toute la baisse vient
+    de trois cotations sur un seul pool mince. La suite : les pools Uniswap v4 (174 des 213 listés), non cotés ici.
+- **Deux autres lanes lancées le 09-12 à 22:49 UTC**, de la même façon :
+  - **R555**, la lane papier à venir de BNSOL (la règle de R553, gelée sur des données futures ; elle se lit seule à sa
+    date par un workflow), branche `claude/bnsol-fwd-r555`, identifiants F151-F155 et L109 ;
+  - **R556**, le taux de faillite des actifs dans lesquels les PT de Pendle sont libellés (la population que R550 ne
+    couvre pas ; résout F150), branche `claude/pendle-hazard-r556`, identifiants F156-F160 et L110.
+  - **Le 09-12 à 22:52, la limite d'usage de 5 heures du compte a arrêté les quatre sessions** (L111). R554 et R555
+    ont été relancées le 10-12 à 08:15 ; R554 est fini et fusionné. R556 n'a pas commencé : le compte approchait
+    aussi de sa limite hebdomadaire, et R555 passait avant. Elle reste à faire, avec le même texte de mission (session
+    « T lab: failure rate of Pendle's own underlyings, R556 »).
   - Lis d'abord le corps de chaque PR : la ligne de rendement, la table par année, le verdict, le maillon faible.
     Ne fusionne une PR qu'après qu'un critique a lu ses chiffres (c'est écrit dans la PR).
 - **Le registre des questions ouvertes** : `docs/reviews/open_questions.md`. Chaque ligne y a sa prochaine étape.

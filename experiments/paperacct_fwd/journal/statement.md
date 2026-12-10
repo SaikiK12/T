@@ -1,20 +1,20 @@
 # Relevé du compte papier (R415)
 
-Mis à jour : 2026-12-09T11:45Z. Capital de départ : 10 000 $ fictifs, ouvert le 2026-11-07.
+Mis à jour : 2026-12-10T02:34Z. Capital de départ : 10 000 $ fictifs, ouvert le 2026-11-07.
 Aucun ordre réel. Chaque poche reprend le résultat papier net des lanes, à leurs coûts mesurés.
 
 ## Solde officiel (jours définitifs)
 
-- Au 2026-11-30 : **9,680.03 $** (-3.20 %), sur 24 jours.
-- Avec des frais doublés : 9,657.57 $ ; triplés : 9,635.22 $.
-- Pire baisse depuis un sommet : -4.27 %. Meilleur jour +152.88 $, pire jour -234.81 $.
-- Poches : carry 3,348.98 $, flow 2,997.71 $, events 3,333.33 $.
+- Au 2026-12-01 : **9,630.91 $** (-3.69 %), sur 25 jours.
+- Avec des frais doublés : 9,607.81 $ ; triplés : 9,584.83 $.
+- Pire baisse depuis un sommet : -4.75 %. Meilleur jour +152.88 $, pire jour -234.81 $.
+- Poches : carry 3,351.74 $, flow 2,945.83 $, events 3,333.33 $.
 
 ## Solde provisoire (jours récents, peut changer)
 
-- Au 2026-12-08 : **9,601.42 $** (-3.99 %), sur 32 jours.
-- Avec des frais doublés : 9,572.06 $ ; triplés : 9,542.92 $.
+- Au 2026-12-09 : **9,669.56 $** (-3.30 %), sur 33 jours.
+- Avec des frais doublés : 9,638.75 $ ; triplés : 9,608.18 $.
 - Pire baisse depuis un sommet : -5.04 %. Meilleur jour +152.88 $, pire jour -234.81 $.
-- Poches : carry 3,354.60 $, flow 2,913.48 $, events 3,333.33 $.
+- Poches : carry 3,355.74 $, flow 2,980.49 $, events 3,333.33 $.
 
 Prochaine lecture : à 180 jours officiels.

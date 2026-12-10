@@ -129,3 +129,7 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R553 lst_discount_v1** (a sibling session, merged 2026-12-09): PASS on the frozen rule, in sample, seen data to
   2026-11-18. Under partial fills only BNSOL/SOL -30/0 stays above the 0.39 bar (+0.47 bp a day, Poisson t 0.83). It
   earns a forward paper lane, not money (`experiments/lst_discount_v1/FINDINGS.md:3`).
+- **R554 pendle_exit2_v1** (a sibling session, merged 2026-12-10): OPEN under R549's frozen rule, so R551 stays OPEN.
+  On-chain DEX quotes priced 7 of R551's 29 unpriced exits. Reading 2 moves from +0.84 to −0.12 bp a day, 98% of
+  it from three single-pool quotes; with R551's values kept for those three it is +0.81 (post hoc)
+  (`experiments/pendle_exit2_v1/FINDINGS.md:1`).
