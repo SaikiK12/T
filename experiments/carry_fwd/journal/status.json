@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-10T15:00:00+00:00",
+ "last_scored_hour": "2026-12-10T16:00:00+00:00",
  "days_ticketed": 70,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.043177845543626366,
+  "market_mean_apr_now": -0.04453688662943023,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.882248802081449,
+    "apr": 0.8621555513430698,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.40683386883301864,
+    "apr": 0.41393433565493376,
     "spot": false
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.33853506112791365,
-    "spot": false
-   },
-   {
-    "symbol": "SAMSUNGUSDT",
-    "apr": 0.16175461555879642,
+    "apr": 0.27907291044660576,
     "spot": false
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.15962180009106913,
+    "apr": 0.1526454321780572,
+    "spot": false
+   },
+   {
+    "symbol": "EWYUSDT",
+    "apr": 0.14838101800705772,
     "spot": false
    }
   ],
@@ -78,32 +78,32 @@
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.3393283295857449
+    "apr": 0.2809283270774662
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.405149999060086
+    "apr": 0.41257166558352765
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8751483348169131
+    "apr": 0.8554383369967885
    }
   ],
-  "market_mean_apr_now": 0.002108888147839182,
+  "market_mean_apr_now": -0.0034993658082312917,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8751483348169131,
+    "apr": 0.8554383369967885,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.405149999060086,
+    "apr": 0.41257166558352765,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.3393283295857449,
+    "apr": 0.2809283270774662,
     "spot": true
    },
    {
@@ -113,7 +113,7 @@
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.05560166557188495,
+    "apr": 0.05961666538193337,
     "spot": true
    }
   ],
@@ -160,7 +160,7 @@
    "avg_open": 1.8700980392156863,
    "ann": 0.06869567890647792,
    "sharpe": 4.015423318876091,
-   "t_nw": 1.5288566698037753,
+   "t_nw": 1.5288566698037747,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 43,
