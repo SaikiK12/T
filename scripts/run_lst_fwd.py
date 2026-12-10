@@ -47,10 +47,11 @@ FAIR_FROM_MS = START_MS - 7 * D                  # 2026-12-04 00:00 UTC: the 168
 STAGES = {"interim": START_MS + 182 * D,         # 2027-06-11 00:00 UTC (window end, exclusive)
           "final": START_MS + 365 * D}           # 2027-12-11 00:00 UTC
 READ_LAG_D = 2                                   # a stage is due 2 days after its window ends
+INTERIM_LATEST_D = 60                            # an interim not read within 60 days of its due date is skipped
 PUBLISH_GRACE_D = 5                              # a missing file this close to the end means "not published yet"
 STAKES = (10.0, 15.0, 20.0)                      # BNSOL; the decision uses 15 (R553's middle stake)
 DECISION_STAKE = 15.0
-BAR = 0.39                                       # bp a day of the stake, net at 1x (yields_20261203.md:10; F133)
+BAR = 0.39                                       # bp a day: 1.52 break-even - 1.13 cash (yields_20261203.md:10)
 DEAD = 0.20                                      # below this lower-bound yield the final reads DEAD
 MIN_FULL = 8                                     # full trips needed for PROMISING
 MIN_MEAN_FULL = 7.5                              # bp net per full trip (half R553's 14.7) needed for PROMISING
@@ -175,14 +176,13 @@ def build(outdir, end):
     n = len(t)
     o, h, l, c, v, qv = (np.full(n, np.nan) for _ in range(6))
     v[:], qv[:] = 0.0, 0.0
-    aggs, missing_days, traded, mismatched, agg_in_empty = [], [], 0, 0, 0
+    aggs, missing_days, fair_missing, traded, mismatched, agg_in_empty = [], [], [], 0, 0, 0
     for d in range(FAIR_FROM_MS, end, D):
         day = day_str(d)
         kf = outdir / url_for("klines", day).rsplit("/", 1)[1]
         af = outdir / url_for("aggTrades", day).rsplit("/", 1)[1]
         if not kf.exists() or not af.exists():
-            if d >= START_MS:
-                missing_days.append(day)
+            (missing_days if d >= START_MS else fair_missing).append(day)
             continue
         k = load_klines(kf)
         a = load_agg(af)
@@ -221,7 +221,8 @@ def build(outdir, end):
     agg = ({k_: np.concatenate([a[k_] for a in aggs]) for k_ in ("p", "q", "ts")} if aggs
            else {"p": np.zeros(0), "q": np.zeros(0), "ts": np.zeros(0, dtype=np.int64)})
     check = {"traded_minutes": traded, "mismatched_minutes": mismatched, "agg_in_untraded_minutes": agg_in_empty,
-             "mismatch_share": (mismatched + agg_in_empty) / max(1, traded), "missing_days": missing_days}
+             "mismatch_share": (mismatched + agg_in_empty) / max(1, traded), "missing_days": missing_days,
+             "fair_input_days_missing": fair_missing}
     return m, agg, check
 
 
@@ -280,9 +281,14 @@ def stats(trips, stake, fee, days, closes):
             "by_month_lb_bp": months}
 
 
+def data_trouble(r, check):
+    return (check["mismatch_share"] > MAX_MISMATCH or len(check["missing_days"]) > MAX_MISSING * r["days"]
+            or len(check.get("fair_input_days_missing", [])) > 0)
+
+
 def decide_final(r, check):
     """r: the decision row (stake 15 BNSOL, 1x)."""
-    if check["mismatch_share"] > MAX_MISMATCH or len(check["missing_days"]) > MAX_MISSING * r["days"]:
+    if data_trouble(r, check):
         return "VOID_DATA"
     if r["net_lb_bp_day"] >= BAR and r["full_trips"] >= MIN_FULL and r["mean_net_full_bp"] >= MIN_MEAN_FULL:
         return "PROMISING"
@@ -292,15 +298,15 @@ def decide_final(r, check):
 
 
 def decide_interim(r, check):
-    if check["mismatch_share"] > MAX_MISMATCH or len(check["missing_days"]) > MAX_MISSING * r["days"]:
+    if data_trouble(r, check):
         return "CONTINUE_DATA_FLAG"              # data trouble is not evidence against the rule: never stops
     if r["full_trips"] <= INTERIM_MAX_FULL_TO_STOP or r["net_all_bp_day"] * r["days"] <= 0:
         return "STOP"
     return "CONTINUE"
 
 
-def compute(outdir, end):
-    m, agg, check = build(outdir, end)
+def compute(outdir, end, built=None):
+    m, agg, check = built if built is not None else build(outdir, end)
     th, ch = hourly(m)
     fair = {k: v for k, v in fair_by_hour(th, ch).items() if k >= START_MS}
     trips = simulate(m, fair, E, X)
@@ -351,6 +357,8 @@ def read(stage, now_ms, workdir, lane=LANE, opener=_default_opener, verify_prere
         return f"{stage}: already read"
     if not due(stage, now_ms):
         return f"{stage}: not due before {day_str(STAGES[stage] + READ_LAG_D * D)}"
+    if stage == "interim" and now_ms >= STAGES[stage] + (READ_LAG_D + INTERIM_LATEST_D) * D:
+        return "interim: missed (not read by its latest date); the final runs alone"
     if stage == "final":
         ip = lane / "results" / "interim" / "summary.json"
         if ip.exists() and json.loads(ip.read_text()).get("verdict") == "STOP":
@@ -364,13 +372,19 @@ def read(stage, now_ms, workdir, lane=LANE, opener=_default_opener, verify_prere
         manifest = fetch(stage, workdir, now_ms, opener)
     except NotYet as e:
         return f"{stage}: deferred ({e})"
+    built = build(workdir, end)                  # loader and candle check: no trip, no statistic of the rule
     _start(res)
     with open(res / "inputs_manifest.csv", "w", newline="") as f:
         w = csv.DictWriter(f, ["day", "kind", "url", "status", "sha256", "checksum"], lineterminator="\n")
         w.writeheader()
         w.writerows(manifest)
-    trips, rows, check = compute(workdir, end)
-    r = decision_row(rows)
+    try:
+        trips, rows, check = compute(workdir, end, built)
+        r = decision_row(rows)
+    except Exception as e:                       # the stage is spent, and says why: never a silent half-read
+        (res / "summary.json").write_text(json.dumps({"stage": stage, "verdict": "VOID_ERROR",
+                                                      "error": type(e).__name__}, indent=1) + "\n")
+        raise
     if stage == "interim":
         verdict = decide_interim(r, check)
         if verdict != "STOP":                    # CONTINUE writes the word only: no statistic before the final
@@ -399,10 +413,10 @@ def read(stage, now_ms, workdir, lane=LANE, opener=_default_opener, verify_prere
     return f"{stage}: {verdict}"
 
 
-def scheduled(now_ms, workdir, lane=LANE, opener=_default_opener):
+def scheduled(now_ms, workdir, lane=LANE, opener=_default_opener, verify_prereg=True):
     out = []
     for stage in ("interim", "final"):
-        out.append(read(stage, now_ms, workdir, lane, opener))
+        out.append(read(stage, now_ms, workdir, lane, opener, verify_prereg))
     return out
 
 
@@ -422,12 +436,14 @@ def r553_trips():
     return t, 754                                 # R553's BNSOL window: 754 days, tail week out
 
 
-def power(nsim=4000, seed=555, thin=1.0, full_keep=1.0, shift_bp=0.0, block=30):
+def power(nsim=4000, seed=555, thin=1.0, full_keep=1.0, shift_bp=0.0, block=30, all_full=False):
     """Shares of simulated forward years reading each joint outcome (interim, then final). A year is 13 blocks of
     `block` days drawn with replacement from R553's BNSOL timeline, which keeps the clustering of trips; the interim
     reads the trips of its first 182 days, the final those of 365. thin keeps each trip with that probability,
     full_keep keeps each full flag, shift_bp moves every trip's net. A STOP at the interim ends the year."""
     t, days = r553_trips()
+    if all_full:                                 # the other end: every trip full (the read's wider window, at most)
+        t = t.assign(full=True)
     rng = np.random.default_rng(seed)
     nb = days // block
     by_block = [t[(t.day >= b * block) & (t.day < (b + 1) * block)] for b in range(nb)]
@@ -477,6 +493,9 @@ def main(argv):
                 ("trips x0.83 (truth at the bar)", {"thin": 0.83}), ("no trips", {"thin": 0.0})]
         for name, kw in scen:
             print(name, json.dumps(power(**kw)))
+        print("every trip full (the window's upper end):")
+        for name, kw in scen[:-1]:
+            print(name, json.dumps(power(all_full=True, **kw)))
     else:
         sys.exit(__doc__)
 

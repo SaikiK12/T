@@ -144,3 +144,6 @@ F141,forecast,R553-gemini-wbeth-negative,2026-12-09,R553's Gemini-level WBETH/ET
 F142,resolve,R553-pass,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md:3,1,PASS on the frozen rule (in sample); under partial fills only BNSOL -30/0 holds
 F143,resolve,R553-gemini-wbeth-negative,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,-0.527 bp/day at 1x
 F144,resolve,GE1-overlay-clears-breakeven,2026-12-09,,,experiments/lst_discount_v1/FINDINGS.md,1,"R553 maker rung, in sample; forward period still needed"
+F151,forecast,R555-promising,2026-12-10,"R555's final read is PROMISING (full-fill yield >= 0.39 bp/day, >= 8 full trips, mean >= 7.5 bp)",0.18,experiments/lst_fwd_v1/PREREG.md,,"pi 0.20, power 0.56-0.64, alpha 0.07"
+F152,forecast,R555-dead-or-stop,2026-12-10,R555 ends DEAD at the final or STOP at the interim,0.38,experiments/lst_fwd_v1/PREREG.md,,
+F153,forecast,R555-full-share,2026-12-10,R555's forward full-trip share at 15 BNSOL is >= 0.51,0.50,experiments/lst_fwd_v1/PREREG.md,,"R553 0.51 overall, 0.40 in 2026"

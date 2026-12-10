@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (253)
+## Other registered rounds (done, registered or planned) (254)
 
+- **[lst_fwd_v1](lst_fwd_v1/)** R555, REGISTERED PENDING, 1 trial. GE1 forward: R553's BNSOL/SOL -30/0 resting quote (imported unchanged) read forward on Binance public daily 1m klines and aggTrades from 2026-12-11; full trip = volume strictly through both quotes >= 15 BNSOL; interim 182 d (due 2027-06-13, STOP only), final 365 d (due 2027-12-13): PROMISING if full-fill yield >= 0.39 bp/day at 7.5 bp a side, >= 8 full trips, mean >= 7.5 bp; DEAD < 0.20; run by .github/workflows/claude-lst-fwd-read.yml ([PREREG](lst_fwd_v1/PREREG.md))
 - **[lst_discount_v1](lst_discount_v1/)** R553, REGISTERED PENDING, 4 trials. GE1: the LST discount on Binance (WBETH/ETH, BNSOL/SOL) as a resting-quote overlay: post-only bid at the causal 168 h 90th-percentile fair x e^(E), ask at e^(X), fills only strictly through on 1m candles with volume; four rows (Gemini -15/-3 and -25/-5, fee-fitted -30/0 on each pair) at Binance's retail BNB fee 7.5 bp a side; PASS if a row adds >= 0.39 bp/day net with t >= 2.5, best year <= 60%, >= 10 trips; tail week 2025-10-09..16 apart; one run ([PREREG](lst_discount_v1/PREREG.md), [FINDINGS](lst_discount_v1/FINDINGS.md))
 - **[pendle_pt_fix_v1](pendle_pt_fix_v1/)** R551, REGISTERED PENDING, 1 trial. R549's frozen rule with the exit valued in each market's unit: k from {0, SY-PT decimals} by the entry value and index, the bound when they disagree; withheld on a unit-sized E, a small-gap flip that moves the verdict, or a diff from R549's markets.csv; one run ([PREREG](pendle_pt_fix_v1/PREREG.md), [FINDINGS](pendle_pt_fix_v1/FINDINGS.md))
 - **[stable_failure_v1](stable_failure_v1/)** R550, REGISTERED PENDING, 4 trials. Dollar stablecoins' durable-failure rate per coin-year (7 days below $0.90, quoted days only, unit the DefiLlama coin), for R549's book class by base address and for all dollar coins, with Poisson and coin-bootstrap intervals, set against the PT break-even band h* 2.6-14.5%/yr; a measurement, no verdict ([PREREG](stable_failure_v1/PREREG.md), [FINDINGS](stable_failure_v1/FINDINGS.md))
@@ -363,9 +364,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (1)
+## Unregistered folders (0)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
-
-- **[lst_fwd_v1](lst_fwd_v1/)** No registry row; scope unclassified.

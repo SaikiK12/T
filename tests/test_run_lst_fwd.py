@@ -210,7 +210,7 @@ class Replay(Base):
     def test_interim_stop_ends_the_lane(self):
         mk = Market(F.STAGES["final"])
         self.assertIn("STOP", self.read("interim", mk))
-        out = F.scheduled(self.after("final"), self.work, lane=self.lane, opener=mk.opener)
+        out = F.scheduled(self.after("final"), self.work, lane=self.lane, opener=mk.opener, verify_prereg=False)
         self.assertIn("already read", out[0])
         self.assertIn("stopped at the interim", out[1])
         self.assertFalse((self.lane / "results" / "final" / ".read_started").exists())
@@ -221,6 +221,39 @@ class Replay(Base):
         s = json.loads((self.lane / "results" / "final" / "summary.json").read_text())
         self.assertEqual(s["data_check"]["missing_days"], [F.day_str(F.START_MS + 5 * D)])
         self.assertEqual(s["verdict"], "INCONCLUSIVE")   # 1 of 12 days missing is under 10%
+
+
+    def test_late_interim_is_skipped_and_the_final_runs_alone(self):
+        mk = Market(F.STAGES["final"], events=self.dip(30, 30))
+        late = F.STAGES["interim"] + (F.READ_LAG_D + F.INTERIM_LATEST_D) * D
+        self.assertIn("missed", self.read("interim", mk, now=late))
+        self.assertFalse((self.lane / "results" / "interim").exists())
+        out = F.scheduled(max(late, self.after("final")), self.work, lane=self.lane, opener=mk.opener,
+                          verify_prereg=False)
+        self.assertIn("missed", out[0])
+        self.assertIn("INCONCLUSIVE", out[1])
+
+    def test_a_loader_failure_starts_nothing(self):
+        mk = Market(F.STAGES["final"])
+        with mock.patch.object(F, "build", side_effect=ValueError("bad column")):
+            with self.assertRaises(ValueError):
+                self.read("final", mk)
+        self.assertFalse((self.lane / "results" / "final" / ".read_started").exists())
+
+    def test_a_crash_after_the_start_is_recorded(self):
+        mk = Market(F.STAGES["final"])
+        with mock.patch.object(F, "simulate", side_effect=RuntimeError("bug")):
+            with self.assertRaises(RuntimeError):
+                self.read("final", mk)
+        s = json.loads((self.lane / "results" / "final" / "summary.json").read_text())
+        self.assertEqual(s, {"stage": "final", "verdict": "VOID_ERROR", "error": "RuntimeError"})
+
+    def test_a_missing_fair_input_day_voids(self):
+        mk = Market(F.STAGES["final"], events=self.dip(30, 30), gaps=["2026-12-06"])
+        self.read("final", mk)
+        s = json.loads((self.lane / "results" / "final" / "summary.json").read_text())
+        self.assertEqual(s["data_check"]["fair_input_days_missing"], ["2026-12-06"])
+        self.assertEqual(s["verdict"], "VOID_DATA")
 
 
 class Decisions(unittest.TestCase):

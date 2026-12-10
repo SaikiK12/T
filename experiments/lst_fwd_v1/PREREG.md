@@ -11,15 +11,23 @@ Freeze with `lab.prereg.freeze()` before any statistic. After that, this file is
 R553 found, in sample to 2026-11-17, that the BNSOL/SOL -30/0 resting quote adds +0.92 bp a day over the idle capital
 at Binance's BNB retail fee, and +0.47 when only full fills count (`experiments/lst_discount_v1/FINDINGS.md`, "Yield
 first" and "The fills"). **On a year of data that did not exist at this freeze, does the same rule, counting only full
-fills, still add at least 0.39 bp a day of the stake, net at 7.5 bp a side?**
+fills, still add at least 0.39 bp a day of the stake, net at 7.5 bp a side?** The 0.39 is the stake's break-even,
+1.52 bp a day, less cash at 1.13 (`docs/reviews/yields_20261203.md:10`; R553 PREREG, "Question").
 
 ## The one-page approach (CLAUDE.md)
 0. **What the lab knows.**
    - R553 (frozen rule, PASS in sample) and its post-run fill check. On BNSOL fitted: 47 trips in 754 days. 24 had at
      least 15 BNSOL traded strictly through both quotes inside the fill minute. Their mean net is 14.7 bp a trip
      (recomputed from `results/trips.csv` and `fill_check.csv`, this lane's `power` reads the same files).
-   - The trips cluster. By quarter of exit: 10, 10, 6, 0, 1, 5, 12, 3 (2024Q4 to 2026Q4). A Poisson model understates
-     the spread, so the power below bootstraps 30-day blocks.
+   - The trips cluster. By quarter of exit: 10, 10, 6, 0, 1, 5, 12, 0, 3 (2024Q4 to 2026Q4; two empty quarters). A
+     Poisson model understates the spread, so the power below bootstraps 30-day blocks.
+   - **The full-fill yield is falling.** By exit year, full trips and their net per window day:
+     - 2024: 2 of 10, 0.39 (76 days);
+     - 2025: 14 of 17, 0.59;
+     - 2026: 8 of 20, **0.36, under the bar** (321 days to 11-17).
+
+     The 2026 full share is 40%. The upper model (all trips) gave 0.71 and 0.89 in 2025 and 2026: the fill, not the
+     discount, is what weakened.
    - The two critics of R553 (`docs/reviews/room_20261210/critic_r553_*.md`) and L107: a maker rule's per-trip t
      measures nothing; gate on the count of fills and their size.
    - No forward test of this pair exists. `scripts/seen_rounds.py --pages BNSOL` (2026-12-10) lists 15 pages: the
@@ -33,7 +41,8 @@ fills, still add at least 0.39 bp a day of the stake, net at 7.5 bp a side?**
 3. **Barrier.** The fee. At 2x (15 bp a side) the edge is zero by construction (X − E = 30 bp).
 4. **Fermi** (from R553's files, quoted above). 24 full trips in 754 days is 11.6 a year; at 14.7 bp, 0.47 bp a day.
    At the bar, 0.39 bp a day needs 9.7 full trips a year at 14.7 bp. **Capacity:** R553's median volume in a BNSOL
-   fill minute was 818 BNSOL, so a 15 BNSOL stake (about 2,000 €, assumed) is not capacity-bound; its fill is.
+   fill minute was 818 SOL of quote volume, about 755 BNSOL. So a 15 BNSOL stake (about 2,000 €, assumed) is not
+   capacity-bound; its fill is. (R553's FINDINGS calls the 818 "BNSOL"; it is the kline's quote column, in SOL.)
 5. **What we see that others do not.** Nothing. This is a forward check of a public-data replay.
 6. **Cheapest decisive observation.** A year of daily public files, read once by a scheduled job. No session, key or
    order is needed.
@@ -41,7 +50,8 @@ fills, still add at least 0.39 bp a day of the stake, net at 7.5 bp a side?**
 ## Data (fetched only at the read)
 - **Source:** `https://data.binance.vision/data/spot/daily/klines/BNSOLSOL/1m/BNSOLSOL-1m-{day}.zip` and
   `.../aggTrades/BNSOLSOL/BNSOLSOL-aggTrades-{day}.zip`, public, keyless. Each zip is checked against Binance's own
-  `.CHECKSUM` file. The URL, status and sha256 of each file are written to `results/<stage>/inputs_manifest.csv`.
+  `.CHECKSUM` file when one is published. A zip whose CHECKSUM is missing is kept and marked "none published" in the
+  manifest; the candle check is then its only check. The URL, status and sha256 of each file are written to `results/<stage>/inputs_manifest.csv`.
 - **Window:** quotes are live from **2026-12-11 00:00 UTC**, the day after this freeze. The first fair needs the 168
   hours before it, so the read also fetches 2026-12-04..10 (fair input only, no trip can start there).
   - **Interim:** window to 2027-06-11 00:00 UTC (182 days), due 2027-06-13.
@@ -55,8 +65,9 @@ fills, still add at least 0.39 bp a day of the stake, net at 7.5 bp a side?**
   42863150912, job log).
 - **Missing files.** A 404 for a day within 5 days of the window's end means "not published yet". The read then defers
   without starting and tries again on the next scheduled day. An earlier 404 is a missing day: its minutes are flat
-  at the previous close with no volume (no fill can happen), and the day is listed.
-- **The fields (L088), checked inside the read.** For every traded minute, the 1m open, high, low, close and volume
+  at the previous close with no volume (no fill can happen), and the day is listed. A missing day among the seven
+  fair-input days (2026-12-04..10) makes the read VOID_DATA, since the first week's fair would be wrong.
+- **The fields (L088), checked inside the read, before it starts.** For every traded minute, the 1m open, high, low, close and volume
   must equal the first, highest, lowest and last aggTrade price and the sum of quantities. Every untraded minute must
   hold no aggTrade. R553 found Binance's candles do not open at the previous close.
 
@@ -88,7 +99,10 @@ show as missing days. Past 10% of the window, the read says VOID_DATA (section "
     zones).
 - **Decision stake: 15 BNSOL** (R553's middle stake, about 2,000 € at the assumed price). Stakes of 10 and 20 BNSOL
   are reported.
-- **Net per trip** = gross − 2 × fee. **Lower bound (decided on)** = sum of the full trips' nets / window days.
+- **Net per trip** = gross − 2 × fee.
+- **Full-fill yield (decided on)** = sum of the full trips' nets / window days. It is not a lower bound on what a
+  bot would earn: the volume through is counted after the fill, with no queue position (see blind zones). R553 called
+  the same quantity a "lower bound"; here it is the full-fill yield.
   **Upper value** = all trips (R553's frozen model), reported.
 
 ## Cost
@@ -102,34 +116,51 @@ The edge per full trip is X − E = 30 bp, minus 15 bp of fees: **+15 bp at 1x**
 bar needs 9.7 full trips a year at that margin. The rule is thin by count, not by margin.
 
 ## Decision (written as numbers; `decide_interim`, `decide_final`)
-- **Interim** (182 days, due 2027-06-13): **STOP** if the decision row has ≤ 1 full trip, or the net sum over all
+- **Interim** (182 days, due 2027-06-13, read only until 2027-08-12): **STOP** if the decision row has ≤ 1 full trip, or the net sum over all
   trips is ≤ 0. Otherwise **CONTINUE**, and the interim writes the word only, no statistic.
   - Data trouble (below) gives CONTINUE_DATA_FLAG: it never stops the lane.
   - A STOP is final: the final read then does nothing.
-  - If the interim never ran (the workflow was off in June), the final runs alone.
+  - If the interim was not read by 2027-08-12 (60 days after its due date), it is skipped for good. The final then
+    runs alone. This stops a late run (the monthly fallback line) from reading the 182-day interim in, say, October,
+    and stopping the lane on stale data.
+  - The interim's STOP fires only on ≤ 1 full trip or a net loss. It is a stop for a pair that has gone quiet, not
+    for a weak edge (power table: 0.075 STOP under a half margin).
 - **Final** (365 days, due 2027-12-13), on the decision row (1x, 15 BNSOL):
-  - **VOID_DATA** if more than 0.5% of traded minutes fail the candle check, or more than 10% of the window's days
-    (36) are missing.
+  - **VOID_DATA** if any of these holds:
+    - more than 0.5% of traded minutes fail the candle check;
+    - more than 10% of the window's days (36) are missing;
+    - a fair-input day is missing.
   - **PROMISING** if all three hold:
-    - lower-bound yield ≥ **0.39 bp a day**;
+    - full-fill yield ≥ **0.39 bp a day**;
     - **≥ 8** full trips;
     - mean net per full trip ≥ **7.5 bp** (half R553's).
-  - **DEAD** if the lower-bound yield is < **0.20 bp a day**.
+  - **DEAD** if the full-fill yield is < **0.20 bp a day**.
   - **INCONCLUSIVE** otherwise.
 - **What each verdict buys.**
   - PROMISING buys a proposal to the owner of a small real stake through `lab.gate.go_real()`. That is the second
     period the Harvey block rule asks for (the first was in sample). It is not money by itself.
   - DEAD and STOP close this rung: the BNSOL -30/0 maker quote at retail fee with the envelope fair.
   - INCONCLUSIVE leaves it open, with the route written in the FINDINGS. A second forward year would be a new lane.
-- **One read per stage.** `results/<stage>/.read_started` is created after every file is fetched and checked, and
-  before any statistic. A second read of a stage refuses.
+- **One read per stage.** `results/<stage>/.read_started` is created after these steps, and before any trip is
+  simulated or any statistic computed:
+  - every file is fetched and its CHECKSUM matched;
+  - the files are loaded;
+  - the candle check is done.
+
+  A second read of a stage refuses.
+  - **A crash before the start** (a loader error, say from a new column) starts nothing. The job fails, and the next
+    scheduled day tries again.
+  - **A crash after the start** writes `summary.json` with verdict VOID_ERROR and the error's type, and the stage is
+    spent.
+  - **"One read" means one committed read.** If all four pushes of the results fail, the next scheduled run reads
+    again on the same frozen window.
 
 ## Power (the runner's own decision code, `python scripts/run_lst_fwd.py power`, 4,000 simulated years)
 Each forward year is 13 blocks of 30 days, drawn with replacement from R553's BNSOL timeline (754 days, tail week
 out). Full flags are R553's in-minute fill check at 15 BNSOL. The interim and the final read the same simulated year;
 a STOP ends it. The shares are of the joint outcome:
 
-| Truth (scenario) | Implied lower-bound yield | PROMISING | INCONCLUSIVE | DEAD | STOP at interim |
+| Truth (scenario) | Implied full-fill yield | PROMISING | INCONCLUSIVE | DEAD | STOP at interim |
 |---|---|---|---|---|---|
 | as in sample | 0.47 | **0.641** | 0.253 | 0.032 | 0.075 |
 | trips × 0.83 (at the bar) | 0.39 | 0.455 | 0.367 | 0.056 | 0.121 |
@@ -139,16 +170,26 @@ a STOP ends it. The shares are of the joint outcome:
 | trips × 0.25 | 0.12 | 0.003 | 0.137 | 0.277 | 0.583 |
 | no trips | 0 | 0 | 0 | 0 | 1.000 |
 
-- **Power** (PROMISING if R553's lower bound is the truth) is **0.64**, above 50%.
+- **Power** (PROMISING if R553's full-fill yield is the truth) is **0.64**, above 50%.
 - **False PROMISING** at half the edge is 0.04-0.10.
 - **Wrong kill** (DEAD or STOP) under the in-sample truth is 0.11.
-- The full flags come from the in-minute check, which is narrower than this lane's window, so the power is a floor
-  on that count.
+- **The fill definition moves the table.** The full flags above come from R553's in-minute check. This lane's window
+  (entry to exit, exit to next entry) counts at least as many. At its upper end every trip is full. The same code
+  with every trip full (`power`, second block) gives:
+
+  | Truth (every trip full) | Implied yield | PROMISING | INCONCLUSIVE | DEAD | STOP |
+  |---|---|---|---|---|---|
+  | as in sample | 0.92 | 0.928 | 0.045 | 0.003 | 0.024 |
+  | trips × 0.5 | 0.46 | 0.557 | 0.286 | 0.049 | 0.109 |
+  | trips × 0.25 | 0.23 | 0.081 | 0.406 | 0.195 | 0.318 |
+
+  So the false-PROMISING rate at a true yield near 0.23 is 0.04-0.10 under both fill definitions. The power at a true
+  yield near 0.46 is 0.56-0.64.
 - **Why one year and not less.** At the in-sample rate, half a year expects 5.8 full trips, under the 8 needed, so
   a 182-day final could rarely read PROMISING. The trips come in clusters, and a quarter with no trip (2025Q3)
   occurred in sample. Why not more: the stake's break-even question is the owner's this year, and the interim already
-  stops a dead pair at half-time.
-- **Standard error of the read.** The lower-bound yield has a Poisson SE of about 0.47/√11.6 = 0.14 bp a day at the
+  stops a pair that has gone quiet at half-time.
+- **Standard error of the read.** The full-fill yield has a Poisson SE of about 0.47/√11.6 = 0.14 bp a day at the
   in-sample rate, more with the clustering. So the 0.39 bar is a point gate, not a significance test. The power table
   is the error rate, and the FINDINGS must quote it.
 
@@ -161,6 +202,11 @@ a STOP ends it. The shares are of the joint outcome:
   - **Latency.** A quote is live at the hour open, and a new quote one minute after a fill.
   - Our own order's effect on later prices, and on the envelope fair.
   - A fee change inside the window, Binance's account rules, and BNB's own price risk.
+  - **The post-only guard** uses the last trade, not the book. After a fall, a bid at last × (1 − 1 bp) could cross a
+    lower ask and be rejected (LIMIT_MAKER) or fill as a taker. R553 called it "assumed sufficient" (FINDINGS); it is
+    unmeasured here too.
+  - **The exit leg's window** can run for days (exit to next entry), with the ask assumed to rest at its first fill
+    price. A real bot re-prices it each hour.
   - **The idle book.** The stake must hold SOL to buy BNSOL. Held as SOL hedged with a short perp, its return is that
     hedge's carry and the perp venue's risk. **This lane does not measure it.** The yield is the overlay only, in the
     pair's own units.
@@ -207,29 +253,62 @@ chosen after R553's run by its fill check. Read against `registry.program_trials
 - **Family: micro** (`registry/lane_families.csv`). Base rate: 1 pass of 7 decided (14%, `scripts/base_rates.py` on
   2026-12-10). The one pass is R553 itself. The lab's other in-sample passes outside carry rarely survived a forward
   period.
-- **π = 0.25** that the forward lower-bound yield is truly ≥ 0.39. The evidence that lifts it above the family's 14%:
-  - the margin is fixed by the fee arithmetic, not fitted;
-  - BNSOL held in 2025 and 2026 in sample (0.71 and 0.89 bp a day, upper model).
-
-  It stays well under a coin flip, for three reasons:
-  - the in-sample lower bound is only 0.47 (Poisson t 0.83 against the bar);
-  - Thorp's shrink halves it to about 0.24, under the bar;
-  - the fill model's own blind zone.
-- **Power** 0.64; **α** (PROMISING under a half edge) about 0.07.
-- **P(PROMISING) = 0.25 × 0.64 + 0.75 × 0.07 ≈ 0.21** (F151).
-- F152: the lane ends DEAD or STOP. 0.25 × 0.11 + 0.75 × 0.5 ≈ **0.40**.
-- F153: the forward full-trip share at 15 BNSOL is at least R553's 0.51 (24 of 47): **0.60**. The wider fill window
-  favours it, and more makers at the level would work against it.
+- **π = 0.20** that the forward full-fill yield is truly ≥ 0.39.
+  - The evidence that lifts it above the family's 14%: the margin, 30 bp, came from the fee arithmetic (twice the
+    round trip). It was chosen after the pilot's counts at -30/-5, so it is not blind (R553 FINDINGS).
+  - It stays well under a coin flip, for four reasons:
+    - the in-sample full-fill yield is only 0.47 (Poisson t 0.83 against the bar);
+    - 2026 alone was 0.36, under the bar, with a 40% full share;
+    - Thorp's shrink halves it to about 0.24;
+    - the fill model's own blind zone.
+- **Power** 0.56-0.64 at a true 0.46-0.47; **α** (PROMISING at a true 0.23) 0.04-0.10, taken as 0.07.
+- **P(PROMISING) = 0.20 × 0.60 + 0.80 × 0.07 ≈ 0.18** (F151).
+- **F152: the lane ends DEAD or STOP.** Under the in-sample truth, 0.11. Under the weak rows of the first table
+  (0.23), 0.39-0.45; under the second table's weak row, 0.51. Taken as 0.45 for the 80%: 0.20 × 0.11 + 0.80 × 0.45
+  ≈ **0.38**.
+- **F153: the forward full-trip share at 15 BNSOL is at least 0.51**, R553's share (24 of 47): **0.50**. The wider
+  fill window favours it. The most recent year, 2026, was 0.40.
 
 ## Stop rules
 - One read per stage. No new levels, stakes, fees or windows after the freeze; a changed idea is a new lane.
 - The idle book's carry is a separate question for a separate lane (the next step R553's FINDINGS names).
 
 ## Critic before the freeze
-(filled before the freeze; see `docs/reviews/room_20261210/critic_r555_prereg.md`)
+A Haiku critic read the draft, the runner, the tests and the workflow
+(`docs/reviews/room_20261210/critic_r555_prereg.md`). It raised 4 blocking findings and 12 minor ones, and found no
+look-ahead in the fair or the quote. It reproduced the power table exactly.
+- **Blocking, all fixed:**
+  - the empty Inputs table (filled below at the freeze);
+  - a crash after the start would spend a stage with no verdict. The loader and candle check now run before the
+    start, and a later crash writes VOID_ERROR;
+  - a late interim could read in, say, October and stop the lane. The interim is now skipped after 2027-08-12;
+  - the error rates were computed under narrower fill flags than the decision uses. A second table now gives them
+    with every trip full.
+- **Minor, fixed:**
+  - the quarters (two empty quarters, not one);
+  - 818 is SOL of quote volume, about 755 BNSOL;
+  - the CHECKSUM-404 case is stated;
+  - a missing fair-input day now voids;
+  - the source of the 0.39 bar is given;
+  - "one read" means one committed read.
+- **Kinder than the data, fixed:**
+  - "lower bound" is now "full-fill yield";
+  - the fee-fitted margin is noted as not blind;
+  - 2026's full-fill yield (0.36, under the bar) is stated;
+  - the interim is a stop for a quiet pair, not a dead edge;
+  - π lowered from 0.25 to 0.20 and F151-F153 recomputed;
+  - F152 now uses the table's rates.
+- **Left as is:** the power timeline drops the last 4 days and keeps the tail-week gap (small).
 
 ## Inputs
-The runner refuses to read if any of these changed (`check_hashes`).
+The runner refuses to read if any of these changed (`check_hashes`). R553's two result files are the power's inputs;
+R553 has run once, so they do not change.
 
 | File | sha256 |
 |---|---|
+| `scripts/run_lst_fwd.py` | 59db040d625ca98fce45c4afc2c099040ddacb78dc062ad8f2379adec9edc36c |
+| `scripts/run_lst_discount.py` | 533002e87632d888bb4b3ee8f30e107976f132ce643a80d6e7cdc147ae5afbb7 |
+| `tests/test_run_lst_fwd.py` | ce8f0a49f5ae7574578a2a59b28fc9c5de2f195aba138ad25c48af2bbc60cf7d |
+| `lab/prereg.py` | 3574d23d3218e86f32305e670c492091bc2d6aa65d2e8a72675be3971b66c508 |
+| `experiments/lst_discount_v1/results/trips.csv` | 747066c4c1cddbbe22a73c91beab953a62755a99b4fb2fdd3d6efaaab211607a |
+| `experiments/lst_discount_v1/results/fill_check.csv` | f05659ac7eff6fd630966020352855d58c35a17c986d470d1ed804c3cc94da0e |
