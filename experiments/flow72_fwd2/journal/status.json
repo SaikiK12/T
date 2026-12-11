@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-11T11:00:00+00:00",
+ "last_hour": "2026-12-11T12:00:00+00:00",
  "days_scored": 71,
  "short_now": {
   "tvc": [
@@ -15,15 +15,15 @@
    "HYPEUSDT",
    "KORUUSDT",
    "NVDAUSDT",
-   "SOXLUSDT",
+   "SNDKUSDT",
    "SOXSUSDT"
   ],
   "t4": [
    "AKEUSDT",
+   "BTWUSDT",
    "EVAAUSDT",
    "EWYUSDT",
    "MMTUSDT",
-   "NVDAUSDT",
    "SOXSUSDT"
   ]
  },
