@@ -1,20 +1,20 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-10T14:42:22.803667+00:00",
+ "updated": "2026-12-11T01:23:51.142643+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "bitfinex": 0.848
+  "bitfinex": 1.0
  },
  "data": {
-  "binance": {
+  "bitfinex": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "bitfinex": {
+  "binance": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -77,16 +77,16 @@
     "spread_in": 0.0668
    }
   ],
-  "scored_days": 15,
-  "late_days": 7,
-  "total": 0.0007121823,
-  "total_2x": 0.0002221823,
-  "total_3x": -0.0002678177000000002,
-  "total_close": 0.0008821888999999999,
-  "nw_t": 0.9067873270461072,
+  "scored_days": 16,
+  "late_days": 8,
+  "total": 0.0006856938999999997,
+  "total_2x": 0.0001956938999999999,
+  "total_3x": -0.00029430609999999996,
+  "total_close": 0.0008557004999999998,
+  "nw_t": 0.8669381555516154,
   "max_drawdown": -0.0007941316000000001,
   "replay_days": 34,
   "replay_total": 0.0004750859999999998
  },
- "last_day": "2026-12-10"
+ "last_day": "2026-12-11"
 }
