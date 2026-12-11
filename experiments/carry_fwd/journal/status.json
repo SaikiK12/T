@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-11T16:00:00+00:00",
+ "last_scored_hour": "2026-12-11T17:00:00+00:00",
  "days_ticketed": 71,
  "BIN": {
   "coverage": {
@@ -75,10 +75,6 @@
    {
     "symbol": "AKEUSDT",
     "apr": 0.11302833131897691
-   },
-   {
-    "symbol": "BLESSUSDT",
-    "apr": 0.09124999769483111
    },
    {
     "symbol": "EVAAUSDT",
