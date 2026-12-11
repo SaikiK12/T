@@ -1,5 +1,6 @@
 dex,coin,day,growthMode,deployerFeeScale,lastFeeScaleChangeTime,maxLeverage
 io,io:AAPL,2026-12-11,enabled,1.0,2026-11-02T17:46:36.348525968,25
+io,io:AMD,2026-12-11,enabled,1.0,2026-12-08T16:16:44.106864849,15
 io,io:ANTH,2026-12-11,enabled,1.0,2026-08-19T14:12:26.461176669,15
 io,io:CRCL,2026-12-11,enabled,1.0,2026-11-03T16:02:27.455791473,15
 io,io:DRAM,2026-12-11,enabled,1.0,2026-09-17T14:13:29.021347128,25
