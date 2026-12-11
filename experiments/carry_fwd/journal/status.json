@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-10T23:00:00+00:00",
+ "last_scored_hour": "2026-12-11T00:00:00+00:00",
  "days_ticketed": 71,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.04705402360814333,
+  "market_mean_apr_now": -0.047730782302657336,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8764903202245478,
+    "apr": 0.8712318865097284,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.4077402856516225,
-    "spot": false
-   },
-   {
-    "symbol": "BLESSUSDT",
-    "apr": 0.1883850127827221,
+    "apr": 0.435786885603496,
     "spot": false
    },
    {
     "symbol": "NVDAUSDT",
-    "apr": 0.1526454321780572,
+    "apr": 0.16209893157186647,
     "spot": false
    },
    {
-    "symbol": "EWYUSDT",
-    "apr": 0.14838101800705772,
+    "symbol": "BLESSUSDT",
+    "apr": 0.13971226352320326,
+    "spot": false
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "apr": 0.12329578239587136,
     "spot": false
    }
   ],
@@ -78,32 +78,32 @@
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.18967832938263504
+    "apr": 0.14088999590967433
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.40660999911172746
+    "apr": 0.4344716645876664
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8697950032122511
+    "apr": 0.8649283348980438
    }
   ],
-  "market_mean_apr_now": -0.012021826118006364,
+  "market_mean_apr_now": -0.011054286381923226,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8697950032122511,
+    "apr": 0.8649283348980438,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.40660999911172746,
+    "apr": 0.4344716645876664,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.18967832938263504,
+    "apr": 0.14088999590967433,
     "spot": true
    },
    {
@@ -113,7 +113,7 @@
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.062049999096416286,
+    "apr": 0.07737999897472037,
     "spot": true
    }
   ],
