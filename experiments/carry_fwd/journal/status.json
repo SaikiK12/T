@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-11T03:00:00+00:00",
+ "last_scored_hour": "2026-12-11T04:00:00+00:00",
  "days_ticketed": 71,
  "BIN": {
   "coverage": {
@@ -7,16 +7,21 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.047730782302657336,
+  "market_mean_apr_now": -0.047793173120066965,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8712318865097284,
+    "apr": 0.8543688855813041,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.435786885603496,
+    "apr": 0.44280461642604985,
+    "spot": false
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "apr": 0.1731693790255425,
     "spot": false
    },
    {
@@ -25,13 +30,8 @@
     "spot": false
    },
    {
-    "symbol": "BLESSUSDT",
-    "apr": 0.13971226352320326,
-    "spot": false
-   },
-   {
-    "symbol": "SAMSUNGUSDT",
-    "apr": 0.12329578239587136,
+    "symbol": "GOOGLUSDT",
+    "apr": 0.11547383179276949,
     "spot": false
    }
   ],
@@ -74,46 +74,46 @@
   "held_now": [
    {
     "symbol": "AKEUSDT",
-    "apr": 0.12008499816147378
+    "apr": 0.11302833131897691
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.14088999590967433
+    "apr": 0.10949999723379733
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.4344716645876664
+    "apr": 0.43994666378542513
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8649283348980438
+    "apr": 0.849111668188319
    }
   ],
-  "market_mean_apr_now": -0.011054286381923226,
+  "market_mean_apr_now": -0.017479445072806826,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.8649283348980438,
+    "apr": 0.849111668188319,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.4344716645876664,
-    "spot": true
-   },
-   {
-    "symbol": "BLESSUSDT",
-    "apr": 0.14088999590967433,
+    "apr": 0.43994666378542513,
     "spot": true
    },
    {
     "symbol": "AKEUSDT",
-    "apr": 0.12008499816147378,
+    "apr": 0.11302833131897691,
+    "spot": true
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.07737999897472037,
+    "apr": 0.06399666509423696,
     "spot": true
    }
   ],
