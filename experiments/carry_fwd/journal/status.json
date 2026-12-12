@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-11T21:00:00+00:00",
+ "last_scored_hour": "2026-12-11T22:00:00+00:00",
  "days_ticketed": 71,
  "BIN": {
   "coverage": {
@@ -69,7 +69,7 @@
    "symbols": 81,
    "with_spot_pair": 49,
    "mapped": 50,
-   "spot_taker_mean": 0.0006122448979591836
+   "spot_taker_mean": 0.0006224489795918367
   },
   "held_now": [
    {
