@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-12T03:00:00+00:00",
+ "last_scored_hour": "2026-12-12T04:00:00+00:00",
  "days_ticketed": 72,
  "BIN": {
   "coverage": {
@@ -7,21 +7,21 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.031248745407475555,
+  "market_mean_apr_now": -0.03738617125097884,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.3752701059759906,
+    "apr": 1.4396001390802364,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6446143352938332,
+    "apr": 0.7581719228558844,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.23572064413504754,
+    "apr": 0.21418442671953625,
     "spot": false
    },
    {
@@ -78,23 +78,23 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.643129991543295
+    "apr": 0.7578616607558313
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.3732516862849784
+    "apr": 1.4400466849959535
    }
   ],
-  "market_mean_apr_now": 0.006274523497284341,
+  "market_mean_apr_now": -0.007699762247585877,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.3732516862849784,
+    "apr": 1.4400466849959535,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.643129991543295,
+    "apr": 0.7578616607558313,
     "spot": true
    },
    {
@@ -104,12 +104,12 @@
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.09124999769483111,
+    "apr": 0.08516666451517571,
     "spot": true
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.05328999856525722,
+    "apr": 0.055844998323664186,
     "spot": true
    }
   ],
