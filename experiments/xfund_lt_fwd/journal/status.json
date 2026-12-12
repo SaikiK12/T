@@ -1,18 +1,22 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-11T00:59:59.259358+00:00",
+ "updated": "2026-12-12T01:00:17.545883+00:00",
  "waiting": false,
  "ready": {
-  "mexc": 1.0,
-  "lighter": 1.05
+  "mexc": 0.974,
+  "lighter": 0.939
  },
  "data": {
   "mexc": {
    "files": 117,
-   "failed": 0,
+   "failed": 3,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "ETH_USDT",
+    "FLOKI_USDT",
+    "ICP_USDT"
+   ]
   },
   "lighter": {
    "files": 195,
@@ -28,12 +32,6 @@
   "slots": 20,
   "why": "R288's Lighter set with the highest 1x net (6.20%/yr, NW t 6.77)",
   "held_now": [
-   {
-    "coin": "WLDUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0713
-   },
    {
     "coin": "1000BONKUSDT",
     "long": "mexc",
@@ -147,18 +145,24 @@
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.1309
+   },
+   {
+    "coin": "CHIPUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.112
    }
   ],
-  "scored_days": 49,
+  "scored_days": 50,
   "late_days": 18,
-  "total": -0.0003841726999999999,
-  "total_2x": -0.0033541726999999997,
-  "total_3x": -0.0063241727,
-  "total_close": 0.0005401297000000001,
-  "nw_t": -0.17159983360385678,
+  "total": -0.00046920229999999994,
+  "total_2x": -0.0034392023,
+  "total_3x": -0.0064092023,
+  "total_close": 0.0004551001000000001,
+  "nw_t": -0.21174104284669368,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-11"
+ "last_day": "2026-12-12"
 }

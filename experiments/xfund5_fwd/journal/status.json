@@ -1,16 +1,38 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-11T01:17:32.717275+00:00",
+ "updated": "2026-12-12T01:18:15.850190+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.028,
-  "hyperliquid": 0.977,
-  "mexc": 0.972,
-  "kucoin": 1.002
+  "gate": 0.901,
+  "hyperliquid": 0.989,
+  "mexc": 1.0,
+  "kucoin": 1.0
  },
  "data": {
+  "kucoin": {
+   "files": 633,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 3,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "HYPER",
+    "INJ",
+    "RNDR"
+   ]
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -21,45 +43,11 @@
     "SXPUSDT"
    ]
   },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "kucoin": {
-   "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 4,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "PONS",
-    "PROVE",
-    "PUMP",
-    "ZORA"
-   ]
-  },
   "mexc": {
    "files": 520,
-   "failed": 14,
+   "failed": 0,
    "changed_on_overlap": 0,
-   "failed_some": [
-    "BABY_USDT",
-    "BAND_USDT",
-    "BIO_USDT",
-    "BMT_USDT",
-    "ELSA_USDT",
-    "ENJ_USDT",
-    "ETC_USDT",
-    "FET_USDT",
-    "PENDLE_USDT",
-    "VET_USDT"
-   ]
+   "failed_some": []
   }
  },
  "A": {
@@ -190,16 +178,16 @@
     "spread_in": 1.1248
    }
   ],
-  "scored_days": 30,
+  "scored_days": 31,
   "late_days": 2,
-  "total": 0.014927758899999997,
-  "total_2x": 0.0129677589,
-  "total_3x": 0.0110077589,
-  "total_close": 0.0127036098,
-  "nw_t": 3.323802278934511,
+  "total": 0.0157377238,
+  "total_2x": 0.013707723799999998,
+  "total_3x": 0.0116777238,
+  "total_close": 0.0133743487,
+  "nw_t": 3.5763936904387608,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-11"
+ "last_day": "2026-12-12"
 }

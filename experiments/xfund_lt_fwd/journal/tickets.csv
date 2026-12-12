@@ -187,3 +187,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-09T00:49:57Z,2026-12-09,A,enter,HBARUSDT,mexc,lighter,0.108379,false,ontime,0.0476,0.04787,0.047535,0.04753
 2026-12-10T00:49:46Z,2026-12-10,A,exit,ICPUSDT,lighter,mexc,0.135545,false,ontime,1.586,1.583,1.57265,1.5725
 2026-12-10T00:49:46Z,2026-12-10,A,enter,PENDLEUSDT,lighter,mexc,0.130905,false,ontime,0.9812,0.9897,0.97805,0.97795
+2026-12-12T00:49:32Z,2026-12-12,A,exit,WLDUSDT,mexc,lighter,0.071305,false,ontime,0.2028,0.20266,0.20085,0.20066
+2026-12-12T00:49:32Z,2026-12-12,A,enter,CHIPUSDT,lighter,mexc,0.111951,false,ontime,0.01915,0.01915,0.019135,0.019145

@@ -93,3 +93,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-10T01:20:16Z,2026-12-10,A,enter,WLD,deribit,hyperliquid,0.171329,false,ontime,0.20915,0.2096,0.20605,0.20596
 2026-12-10T01:20:16Z,2026-12-10,A,enter,JUP,deribit,hyperliquid,0.152103,false,ontime,0.20378,0.20426,0.2029,0.202645
 2026-12-10T01:20:16Z,2026-12-10,A,enter,ATOM,deribit,hyperliquid,0.140507,false,ontime,1.014,1.0139,1.003,1.0029
+2026-12-12T01:20:20Z,2026-12-12,A,exit,MON,deribit,hyperliquid,0.343497,false,ontime,0.006491,0.006496,0.0064265,0.006419
+2026-12-12T01:20:20Z,2026-12-12,A,enter,XPL,deribit,hyperliquid,0.175439,false,ontime,0.02516,0.025272,0.025205,0.025217

@@ -1,22 +1,16 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-11T00:49:28.318973+00:00",
+ "updated": "2026-12-12T00:49:32.674321+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 1.028,
-  "kucoin": 1.002
+  "gate": 0.901,
+  "kucoin": 1.0
  },
  "data": {
   "gate": {
    "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "kucoin": {
-   "files": 642,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -30,6 +24,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "kucoin": {
+   "files": 642,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -160,13 +160,13 @@
     "spread_in": 0.5141
    }
   ],
-  "scored_days": 50,
+  "scored_days": 51,
   "late_days": 17,
-  "total": 0.0137903464,
-  "total_2x": 0.010500346399999999,
-  "total_3x": 0.0072103463999999996,
-  "total_close": 0.0128431442,
-  "nw_t": 3.0698719205612397,
+  "total": 0.0132795151,
+  "total_2x": 0.009779515099999999,
+  "total_3x": 0.0062795151,
+  "total_close": 0.0122869507,
+  "nw_t": 3.2548565115815844,
   "max_drawdown": -0.0032588007999999995,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -201,12 +201,6 @@
     "long": "binance",
     "short": "kucoin",
     "spread_in": 0.3144
-   },
-   {
-    "coin": "BRUSDT",
-    "long": "binance",
-    "short": "kucoin",
-    "spread_in": 0.4558
    },
    {
     "coin": "USUSDT",
@@ -297,18 +291,24 @@
     "long": "kucoin",
     "short": "binance",
     "spread_in": 4.7066
+   },
+   {
+    "coin": "NMRUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.5672
    }
   ],
-  "scored_days": 50,
+  "scored_days": 51,
   "late_days": 17,
-  "total": 0.006795990000000001,
-  "total_2x": 0.00399599,
-  "total_3x": 0.001195989999999999,
-  "total_close": 0.0071264462,
-  "nw_t": 2.4091833564333456,
+  "total": 0.007392394500000001,
+  "total_2x": 0.004592394499999999,
+  "total_3x": 0.001792394499999999,
+  "total_close": 0.0077228507,
+  "nw_t": 2.6590296228861297,
   "max_drawdown": -0.0031965692,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-11"
+ "last_day": "2026-12-12"
 }

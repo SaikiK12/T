@@ -1,20 +1,23 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-11T01:21:03.416859+00:00",
+ "updated": "2026-12-12T01:21:12.510504+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.04,
-  "hyperliquid": 1.0
+  "deribit": 0.923,
+  "hyperliquid": 0.978
  },
  "data": {
-  "deribit": {
-   "files": 89,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "hyperliquid": {
+   "files": 89,
+   "failed": 2,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "GRASS",
+    "INJ"
+   ]
+  },
+  "deribit": {
    "files": 89,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -57,12 +60,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.0763
-   },
-   {
-    "coin": "MON",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.3435
    },
    {
     "coin": "PONS",
@@ -147,18 +144,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1405
+   },
+   {
+    "coin": "XPL",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1754
    }
   ],
-  "scored_days": 19,
+  "scored_days": 20,
   "late_days": 2,
-  "total": 0.0047276284,
-  "total_2x": 0.0031176284,
-  "total_3x": 0.0015076283999999997,
-  "total_close": 0.0057070161,
-  "nw_t": 1.3948352184608899,
+  "total": 0.0042806374000000005,
+  "total_2x": 0.0026706374,
+  "total_3x": 0.0010606373999999998,
+  "total_close": 0.0052600251,
+  "nw_t": 1.2749556609867196,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-11"
+ "last_day": "2026-12-12"
 }

@@ -338,3 +338,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-11T00:40:44Z,2026-12-11,A,enter,NMRUSDT,gate,kucoin,0.625396,false,ontime,7.414,7.41,7.42,7.4155
 2026-12-11T00:40:44Z,2026-12-11,A,enter,CTSIUSDT,gate,kucoin,0.598099,false,ontime,0.01692,0.01696,0.016915,0.01692
 2026-12-11T00:40:44Z,2026-12-11,A,enter,1000CHEEMSUSDT,kucoin,gate,0.514076,false,ontime,0.0002687,2.68e-07,0.00027045,2.7045e-07
+2026-12-12T00:40:34Z,2026-12-12,B,exit,BRUSDT,binance,kucoin,0.455765,false,ontime,0.2591,0.25719,0.25935,0.25828
+2026-12-12T00:40:34Z,2026-12-12,B,enter,NMRUSDT,binance,kucoin,0.567161,false,ontime,8.085,8.083,7.912,7.9095
