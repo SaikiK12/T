@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-12T12:00:00+00:00",
+ "last_hour": "2026-12-12T13:00:00+00:00",
  "days_scored": 72,
  "short_now": {
   "tvc": [
@@ -19,12 +19,12 @@
    "XRPUSDT"
   ],
   "t4": [
+   "1000PEPEUSDT",
    "AKEUSDT",
    "BLESSUSDT",
    "EVAAUSDT",
    "EWYUSDT",
-   "SKHYUSDT",
-   "ZECUSDT"
+   "SKHYUSDT"
   ]
  },
  "A": {
@@ -82,7 +82,7 @@
   },
   "ann": -3.1202331459687183,
   "sharpe": -1.8912615705139724,
-  "t_nw": -0.8149307060691048,
+  "t_nw": -0.8149307060691047,
   "max_dd": 0.8167383785603639,
   "prereg": {
    "pass_now": false,
