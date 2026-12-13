@@ -36,3 +36,4 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-04T01:20:13Z,2026-12-04,A,enter,ETC,bitfinex,binance,0.066820,false,ontime,5.3518,5.325,5.3729,5.3655
 2026-12-07T08:40:55Z,2026-12-07,A,exit,AVAX,bitfinex,binance,0.052140,false,late,5.6883,5.668,,
 2026-12-07T08:40:55Z,2026-12-07,A,exit,INJ,bitfinex,binance,0.068586,false,late,5.3012,5.315,,
+2026-12-13T01:23:20Z,2026-12-13,A,exit,DOT,binance,bitfinex,0.051315,false,ontime,0.5382,0.53537,0.54445,0.545385

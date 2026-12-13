@@ -1,25 +1,21 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-12T01:00:17.545883+00:00",
+ "updated": "2026-12-13T01:01:35.999028+00:00",
  "waiting": false,
  "ready": {
-  "mexc": 0.974,
-  "lighter": 0.939
+  "mexc": 1.0,
+  "lighter": 0.942
  },
  "data": {
-  "mexc": {
-   "files": 117,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "ETH_USDT",
-    "FLOKI_USDT",
-    "ICP_USDT"
-   ]
-  },
   "lighter": {
    "files": 195,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "mexc": {
+   "files": 117,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -99,28 +95,10 @@
     "spread_in": 0.1553
    },
    {
-    "coin": "CRVUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1255
-   },
-   {
-    "coin": "BCHUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1068
-   },
-   {
     "coin": "JUPUSDT",
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.1046
-   },
-   {
-    "coin": "ZROUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.106
    },
    {
     "coin": "STRKUSDT",
@@ -151,18 +129,36 @@
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.112
+   },
+   {
+    "coin": "AAVEUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.0901
+   },
+   {
+    "coin": "POLUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.08
+   },
+   {
+    "coin": "ZECUSDT",
+    "long": "mexc",
+    "short": "lighter",
+    "spread_in": 0.0779
    }
   ],
-  "scored_days": 50,
+  "scored_days": 51,
   "late_days": 18,
-  "total": -0.00046920229999999994,
-  "total_2x": -0.0034392023,
-  "total_3x": -0.0064092023,
-  "total_close": 0.0004551001000000001,
-  "nw_t": -0.21174104284669368,
+  "total": -7.219369999999993e-05,
+  "total_2x": -0.0030971936999999996,
+  "total_3x": -0.0061221936999999995,
+  "total_close": 0.0008327062000000001,
+  "nw_t": -0.030784502139605853,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-12"
+ "last_day": "2026-12-13"
 }

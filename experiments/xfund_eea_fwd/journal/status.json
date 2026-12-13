@@ -1,11 +1,11 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-12T01:19:16.844151+00:00",
+ "updated": "2026-12-13T01:21:17.123563+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.981
+  "hyperliquid": 0.991
  },
  "data": {
   "kraken": {
@@ -16,11 +16,10 @@
   },
   "hyperliquid": {
    "files": 111,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "STX",
-    "SUSHI"
+    "SPX"
    ]
   }
  },
@@ -152,16 +151,16 @@
     "spread_in": 0.3873
    }
   ],
-  "scored_days": 23,
+  "scored_days": 24,
   "late_days": 1,
-  "total": 0.0117613489,
-  "total_2x": 0.0105013489,
-  "total_3x": 0.0092413489,
-  "total_close": 0.0140174458,
-  "nw_t": 4.754230533236497,
+  "total": 0.0126039669,
+  "total_2x": 0.011343966899999999,
+  "total_3x": 0.0100839669,
+  "total_close": 0.014860063799999998,
+  "nw_t": 4.910605190163968,
   "max_drawdown": -0.002372038,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-12"
+ "last_day": "2026-12-13"
 }
