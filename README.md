@@ -61,7 +61,7 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                449  reading guides, rules, method dossiers, reviews and provenance
+docs/                                450  reading guides, rules, method dossiers, reviews and provenance
   agents/                              2  briefs for other agents (Gemini, the free AI agent)
   audits/                              6  dated audits of the lab and the repository
   guides/                              5  reading guides (French and English), the handover, the operator guide
@@ -70,7 +70,7 @@ docs/                                449  reading guides, rules, method dossiers
   mechanics/                           7  how perps, carry accounting, execution and venue contracts work
   methods/                             4  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         67  one provenance record per data folder
-  reviews/                           297  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           298  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
   strategies/                          1  the strategy book (live cards)
   topics/                             11  topic notes: maps, benchmarks, frontiers, search
 engine/                               12  the Rust qx execution engine

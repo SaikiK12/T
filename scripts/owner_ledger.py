@@ -31,7 +31,7 @@ HEADER = [
     "`CLAUDE.md`.", ""]
 SKIP_START = ("<task-notification", "This session is being continued", "This session's worker process was restarted",
               "<system-reminder", "<command-", "Caveat:", "Stop hook feedback", "Another Claude session sent",
-              "The built-in GitHub MCP server has been retired")
+              "The built-in GitHub MCP server has been retired", "Base directory for this skill:")
 
 
 IMAGE_NOTE = re.compile(r"\[Image: original \d+x\d+, displayed at \d+x\d+\.[^\]]*\]")

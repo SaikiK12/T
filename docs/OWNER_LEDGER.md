@@ -425,3 +425,7 @@
 
 > Yo ça fait longtemps fini ce que tu dois finir et ducoup oe vérifie empiriquement tes trucs retiens bien sa et prouve tout sur chaque axe ta MTN patchright comme mcp
 
+## 2026-12-14 20:25 UTC
+
+> Tu dois tout faire toi même et surtout rester minilaste dans ton repo T gros j'ai vu ton repo T il est nested alors que tu pourrais vrm le trier mieux que ça rester empirique prouver tes thèses etc et tes pistes ouverte et tout d'ailleurs MTN tu peux websearch a l'infini avec patchright j'espère et aussi https://www.instagram.com/reel/Dg3BPTrIBK9/?cnvx=ZHpudmY3eWlmbjhs https://www.instagram.com/reel/Dg4REiGqt8T/?cnvx=OWE4a2xvMWZoYmRr
+

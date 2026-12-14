@@ -616,3 +616,38 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
   contrarian, trend). Rules of that kind sit in the lab's charts family, which passed 0 of 20 decided tests, against
   carry's 16 of 29 (`scripts/base_rates.py`, 2026-12-08). So the parallel books worth running are different payers
   on different venues, balanced by risk: the guest's rule, applied to payers rather than to chart regimes.
+
+## Reels of 2026-12-12 and 2026-12-13, watched on 2026-12-14 (`scripts/watch_reel.py`; frames and speech)
+
+### Reel 24: Dg3BPTrIBK9 (@blocks_tv, BlocksTV, 2026-12-12, 144.1 s; French)
+- **Speech** (French, language probability 0.99): long one BTC spot, short the same size on Hyperliquid's perp, "neutre
+  sur le marché" and paid hourly (24-41 s); then a loop on Aave: ETH as collateral, borrow USDC, buy ETH, redeposit,
+  stake the ETH to cover the borrow, for "entre 15 et 30 % de rendement … sans risque directionnel … le seul risque est
+  structurel, c'est si Aave se fait hacker ou Hyperliquid" (66-128 s). At 50-56 s he says the fee is "0,13 % par
+  heure"; Hyperliquid's base rate is 0.00125% an hour (its funding page, read 2026-12-14; the caption has it right).
+- **Measured** (held data, cut at 2026-11-18; one-off commands, outputs quoted here):
+  - Hyperliquid funding, %/yr: BTC 24.14 (2024), 10.63 (2025), 5.64 (2026); ETH 22.05, 8.53, 5.87. Negative hours in
+    2026: BTC 19.85%, ETH 18.21%. BTC's worst month −0.85%/yr (2026-04).
+  - The plain trade is R444/R445 (`experiments/hlspot_pm_v1/FINDINGS.md:36`): BTC and HYPE spot against the HL perp
+    earned +4.15%/yr in 2026, about cash (1.13 bp a day, 0.23 € on 2,000 €).
+  - Ethena's sUSDe, the professional unlevered version of the same trade (staked collateral, short perps): 17.47%
+    (2024), 6.52% (2025), 4.23% (2026, to 11-12) (`experiments/carryhurdle_v1/raw/`, DefiLlama apyBase by year).
+  - Aave v3 USDC supply rate: 7.17% (2024), 4.12% (2025), 3.45% (2026); the borrow rate is higher and not held.
+  - The loop's liquidation risk on held HL daily candles: days from which ETH rose 25% or more within 3 days (a 3x short
+    without a top-up): 2 in 2025, 2 in 2026; fell 20% or more within 3 days (the Aave side): 13 in 2025, 5 in 2026.
+- **Arithmetic, assumed inputs named:** at 2026's ETH funding (5.87%), staking 2.8% (assumed), a USDC borrow of 4.5%
+  (assumed, above the measured 3.45% supply), three times looped and the short at 3x, the gross is (3 × 8.67 − 2 × 4.5)
+  / 2 = 8.5%/yr on capital, about 2.3 bp a day, before fees, top-ups and liquidations. "15-30%" needs 2024-25 funding.
+  Leverage multiplies a spread of about 4 points between carry and borrow, and two liquidation edges at once.
+- **What changed:** an open question (`docs/reviews/open_questions.md`, AL1), not a lane: the decisive observation is a
+  daily replay with the borrow-rate history and a top-up rule.
+
+### Reel 25: Dg4REiGqt8T (@chatgpt_llm, 2026-12-13, 27.3 s; no speech, music only)
+- **Frames:** an LSTM (32 cells, 4,385 parameters) trained on 2011-2022 US market prices, tested on 961 days to
+  2026-10. R² 0.998 on the price level; "P_copy(t+1) = P(t) → R² = 0.998"; mean |P_AI(t+1) − P(t)| = 0.61 against
+  |P_AI(t+1) − P(t+1)| = 3.89; up/down correct "AI 54%, always ↑ 55%"; "R² of daily change = −1%"; the slide's last
+  line: P(t+1) = P(t) + ε.
+- **Measured on our data** (HL BTC daily closes, 2023-01-01..2026-11-17, 1,417 days): copying yesterday's close gives
+  R² 0.9965 on the price level; a zero-return forecast gives R² −0.0016 on daily returns; 50.4% of days are up.
+- **What changed:** nothing. The lab judges a forecast on returns, net of costs, out of sample (R531's ML overlay), and
+  the pattern families passed 0-15% of decided tests.
