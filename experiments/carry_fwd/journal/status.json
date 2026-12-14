@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-13T23:00:00+00:00",
+ "last_scored_hour": "2026-12-14T00:00:00+00:00",
  "days_ticketed": 74,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.21659496499271522,
+  "market_mean_apr_now": -0.21863877029085665,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4931176544511497,
-    "spot": false
-   },
-   {
-    "symbol": "EVAAUSDT",
-    "apr": 0.6925497890309392,
+    "apr": 1.5084257534545031,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.66124981277729,
+    "apr": 0.690101844847959,
+    "spot": false
+   },
+   {
+    "symbol": "EVAAUSDT",
+    "apr": 0.6636758556426988,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.10645589600850751,
+    "apr": 0.1165201629131237,
     "spot": false
    },
    {
-    "symbol": "BLESSUSDT",
-    "apr": 0.08138648092526068,
+    "symbol": "SKHYNIXUSDT",
+    "apr": 0.0929752324797543,
     "spot": false
    }
   ],
@@ -74,32 +74,32 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6941083279707527
+    "apr": 0.6650299958588828
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4939450206414526
+    "apr": 1.5090316888745292
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6613799990494348
+    "apr": 0.6904583342596501
    }
   ],
-  "market_mean_apr_now": -0.5129814198617187,
+  "market_mean_apr_now": -0.5163475310479813,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4939450206414526,
+    "apr": 1.5090316888745292,
+    "spot": true
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.6904583342596501,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6941083279707527,
-    "spot": true
-   },
-   {
-    "symbol": "PIEVERSEUSDT",
-    "apr": 0.6613799990494348,
+    "apr": 0.6650299958588828,
     "spot": true
    },
    {
@@ -108,8 +108,8 @@
     "spot": true
    },
    {
-    "symbol": "HYPEUSDT",
-    "apr": 0.050734998474884684,
+    "symbol": "ZECUSDT",
+    "apr": 0.061076666872092275,
     "spot": true
    }
   ],
