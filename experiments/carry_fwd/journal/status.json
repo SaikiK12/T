@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-14T07:00:00+00:00",
+ "last_scored_hour": "2026-12-14T08:00:00+00:00",
  "days_ticketed": 74,
  "BIN": {
   "coverage": {
@@ -7,32 +7,32 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.2401484393444747,
+  "market_mean_apr_now": -0.2403325453883052,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.5347641528812044,
+    "apr": 1.4929023070605278,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.621868756255329,
+    "apr": 0.49769088336688583,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.46329814947360626,
+    "apr": 0.4712770494127957,
     "spot": false
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.08138648092526068,
+    "apr": 0.0865232474896042,
     "spot": false
    },
    {
-    "symbol": "SAMSUNGUSDT",
-    "apr": 0.07306691488944732,
-    "spot": false
+    "symbol": "ZECUSDT",
+    "apr": 0.07729604930924931,
+    "spot": true
    }
   ],
   "replay": {
@@ -74,38 +74,42 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6246366625722052
+    "apr": 0.5013883357605664
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.535311690689317
+    "apr": 1.4947966867111973
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "apr": 0.4654966649104608
    }
   ],
-  "market_mean_apr_now": -0.5650721333829426,
+  "market_mean_apr_now": -0.5673084826034054,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.535311690689317,
+    "apr": 1.4947966867111973,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6246366625722052,
+    "apr": 0.5013883357605664,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.4589266648993847,
+    "apr": 0.4654966649104608,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.08115166470512729,
+    "apr": 0.08601833124885161,
     "spot": true
    },
    {
-    "symbol": "HYPEUSDT",
-    "apr": 0.06606499835318877,
+    "symbol": "ZECUSDT",
+    "apr": 0.07689333313919633,
     "spot": true
    }
   ],
