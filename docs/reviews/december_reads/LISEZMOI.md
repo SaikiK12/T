@@ -1,6 +1,6 @@
 # Lectures de décembre : où en est chaque lecture (page écrite par le robot, en français)
 
-Mise à jour : 2026-12-09T15:50:46Z (UTC). Cette page est réécrite à chaque passage du robot (`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12-2026 à fin juillet 2027 ; les regards complets de R509, R520 et R524 commencent en février).
+Mise à jour : 2026-12-14T01:22:41Z (UTC). Cette page est réécrite à chaque passage du robot (`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12-2026 à fin juillet 2027 ; les regards complets de R509, R520 et R524 commencent en février).
 
 - **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent restent à toi.
 - **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son erreur type est d'environ 9,5 points par an (addendum 12-03b).
@@ -10,7 +10,7 @@ Mise à jour : 2026-12-09T15:50:46Z (UTC). Cette page est réécrite à chaque p
 
 | Lecture | Début | État | Jours comptés | Dernier verdict | Règle | Ce que dit la table |
 |---|---|---|---|---|---|---|
-| R523 | 13-12 | pas commencée | — | — | Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0 | Pas encore de verdict. |
+| R523 | 13-12 | lue | — | NOT YET | Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0 | Pas encore décidé : attendre le regard à 30 jours communs. |
 | R527 | 15-12 | pas commencée | — | — | Trois plateformes sans plancher combinées ; règle : NW t ≥ 3,0 et net cumulé > 0 | Pas encore de verdict. |
 | R510 | 19-12 | pas commencée | — | — | Kraken+HL rapide ; règle : NW t ≥ 2,5 et net cumulé > 0 ; échec si moyenne ≤ 0 ou coupe-circuit de R509 | Pas encore de verdict. |
 | R512 | 19-12 | pas commencée | — | — | Kraken + Hyperliquid + Aster (trois plateformes) ; son moniteur décide chaque jour, du jour 30 au jour 180 | Pas encore de verdict. |
