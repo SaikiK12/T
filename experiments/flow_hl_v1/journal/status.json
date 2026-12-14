@@ -1,5 +1,5 @@
 {
- "last_r200_hour": "2026-12-14T14:00:00+00:00",
+ "last_r200_hour": "2026-12-14T15:00:00+00:00",
  "complete_days": 32,
  "hl_coins": [
   "ADA",
@@ -36,6 +36,7 @@
   "CLUSDT",
   "CRCLUSDT",
   "DRAMUSDT",
+  "EDENUSDT",
   "EVAAUSDT",
   "EWYUSDT",
   "FIGHTUSDT",
