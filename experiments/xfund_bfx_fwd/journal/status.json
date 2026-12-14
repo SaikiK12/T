@@ -1,24 +1,92 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-14T02:34:55.984987+00:00",
- "waiting": true,
+ "updated": "2026-12-14T14:39:14.480534+00:00",
+ "waiting": false,
  "ready": {
   "binance": 1.0,
   "bitfinex": 0.472
  },
  "data": {
-  "binance": {
-   "files": 69,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "bitfinex": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "binance": {
+   "files": 69,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
- }
+ },
+ "A": {
+  "set": "binance+bitfinex",
+  "lookback": 14,
+  "threshold": 0.05,
+  "slots": 20,
+  "why": "R507's book (+5.21%/yr, NW t 11.94, 2,078 days)",
+  "held_now": [
+   {
+    "coin": "NEAR",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.1531
+   },
+   {
+    "coin": "ZRO",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.1133
+   },
+   {
+    "coin": "HYPE",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.0757
+   },
+   {
+    "coin": "ZEC",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.3668
+   },
+   {
+    "coin": "BTC",
+    "long": "binance",
+    "short": "bitfinex",
+    "spread_in": 0.1683
+   },
+   {
+    "coin": "ETH",
+    "long": "binance",
+    "short": "bitfinex",
+    "spread_in": 0.0677
+   },
+   {
+    "coin": "ETC",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.0668
+   },
+   {
+    "coin": "AVAX",
+    "long": "bitfinex",
+    "short": "binance",
+    "spread_in": 0.0587
+   }
+  ],
+  "scored_days": 19,
+  "late_days": 9,
+  "total": 0.0007585808999999997,
+  "total_2x": 0.00023358089999999992,
+  "total_3x": -0.00029141909999999994,
+  "total_close": 0.0011059350999999995,
+  "nw_t": 0.9314225173746579,
+  "max_drawdown": -0.0007941316000000001,
+  "replay_days": 34,
+  "replay_total": 0.0004750859999999998
+ },
+ "last_day": "2026-12-14"
 }
