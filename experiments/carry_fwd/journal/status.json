@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-14T03:00:00+00:00",
+ "last_scored_hour": "2026-12-14T04:00:00+00:00",
  "days_ticketed": 74,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.22524697366059268,
+  "market_mean_apr_now": -0.22726140870694755,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.5084257534545031,
+    "apr": 1.5347641528812044,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.690101844847959,
+    "apr": 0.7184477418559254,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6636758556426988,
+    "apr": 0.621868756255329,
+    "spot": false
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "apr": 0.08138648092526068,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.1165201629131237,
-    "spot": false
-   },
-   {
-    "symbol": "SKHYNIXUSDT",
-    "apr": 0.0929752324797543,
+    "apr": 0.07306691488944732,
     "spot": false
    }
   ],
@@ -74,32 +74,32 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6650299958588828
+    "apr": 0.6246366625722052
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.5090316888745292
+    "apr": 1.535311690689317
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6904583342596501
+    "apr": 0.7184416682139272
    }
   ],
-  "market_mean_apr_now": -0.5320599119238072,
+  "market_mean_apr_now": -0.534186181400738,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.5090316888745292,
+    "apr": 1.535311690689317,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6904583342596501,
+    "apr": 0.7184416682139272,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.6650299958588828,
+    "apr": 0.6246366625722052,
     "spot": true
    },
    {
@@ -108,8 +108,8 @@
     "spot": true
    },
    {
-    "symbol": "ZECUSDT",
-    "apr": 0.061076666872092275,
+    "symbol": "HYPEUSDT",
+    "apr": 0.06606499835318877,
     "spot": true
    }
   ],
