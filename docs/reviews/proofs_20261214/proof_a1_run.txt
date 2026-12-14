@@ -1,0 +1,55 @@
+## 1. Kraken funding prints (data/kraken_hist/open/funding, before 2026-11-18)
+prints 1,430,533; max |rate| 0.0200; share at exactly +-0.005: 0.2383%
+share within 1e-9 of the floor 1.25e-05: 0.0015% (a floored venue prints it about half the time)
+
+## 2. Hyperliquid funding prints (data/hyperliquid/funding, before 2026-11-18)
+prints 4,997,466 in 235 coins; share at exactly the floor 1.25e-05: 51.84%
+prints above the documented 0.5%/h cap: 613 in 75 coins, last 2026-09-08 16:00:00.040000+00:00, max 0.0294
+prints of exactly 0: 651,136 (13.0%); with a non-zero premium: 4,431
+coins with the most zero prints: {'STRAX': 23468, 'FRIEND': 22309, 'OX': 20942, 'NFTI': 20942, 'SHIA': 20941}
+
+## 3. R508 trades against Hyperliquid zero-funding runs (signal window + holding)
+trades 238; no HL file under the Kraken key: 18; zero share > 0.5: 0; > 0.05: 1; max 0.073
+
+## 4. Kraken instruments endpoint, saved 2026-12-14 (sha256 8b64e2cf2e169816…, 215 instruments)
+countries banned on any instrument: ['GB']
+A1 contracts listed today: 106 of 111; absent: ['PF_PIXELUSD', 'PF_PEOPLEUSD', 'PF_ACEUSD', 'PF_PNUTUSD', 'PF_USUALUSD']
+with an explicit 'europa' retail margin schedule: 83; first-level maintenance margins: [0.05]
+'europa' in platformsPermitted: 106
+maxRelativeFundingRate values on A1 contracts: [0.005, 0.01]
+
+## 5. AMF blacklist export of 2026-12-14 (data.gouv.fr; sha256 941401f3a5b033c6…, 3,578 rows)
+hyperliquid: 0 rows; categories {}
+kraken: 2 rows; categories {'Usurpation': 1, 'Biens_divers/Crypto-actif': 1}
+payward: 0 rows; categories {}
+okx: 4 rows; categories {'Usurpation': 4}
+binance: 4 rows; categories {'Usurpation': 4}
+deribit: 0 rows; categories {}
+bitfinex: 0 rows; categories {}
+lighter: 0 rows; categories {}
+
+## 6. Decay by pair and year (R525 pair_daily_net_1x.csv, %/yr at 1x, years with >= 150 days)
+day                   2021  2022  2023  2024  2025  2026
+kraken+binance         NaN   NaN   NaN   NaN   NaN  33.1
+kraken+gate            NaN   NaN   NaN   NaN   NaN  33.4
+kraken+hyperliquid     NaN   NaN   NaN   NaN   NaN  23.1
+kraken+kucoin          NaN   NaN   NaN   NaN   NaN  32.3
+bitfinex+binance      13.2  -1.8   6.0   6.8   1.0  -5.9
+bitfinex+gate         11.0   9.2   5.8   5.1  -0.3  -7.6
+bitfinex+hyperliquid   NaN   NaN   8.4  14.3   2.4  -5.4
+bitfinex+kucoin       16.7   5.5   5.1   9.9   3.2  -1.8
+deribit+binance        NaN   3.3  14.7   9.6   1.6   2.9
+deribit+gate           NaN   3.4  15.2  10.1   1.5   2.9
+deribit+hyperliquid    NaN   NaN   6.8   5.2   2.5   4.0
+deribit+kucoin         NaN   3.7  13.9   7.4   1.2   2.7
+                pair  years  mean  slope_pts_yr  slope_pct_of_mean
+    bitfinex+binance      6  3.23         -2.48             -76.61
+       bitfinex+gate      6  3.89         -3.49             -89.73
+bitfinex+hyperliquid      4  4.90         -5.33            -108.63
+     bitfinex+kucoin      6  6.44         -2.69             -41.77
+     deribit+binance      5  6.44         -1.39             -21.59
+        deribit+gate      5  6.63         -1.46             -22.01
+ deribit+hyperliquid      4  4.64         -1.11             -23.93
+      deribit+kucoin      5  5.76         -1.46             -25.36
+median slope as % of the pair's mean level: -33.6%; pairs with >= 3 years: 8
+Kraken pairs: one year of data, so no slope.

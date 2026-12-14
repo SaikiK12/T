@@ -11,6 +11,30 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L112 · 2026-12-14 · A day in the browser proved two "weakest links" and found two risks the card never named
+- **What happened.** The owner: "vérifie empiriquement tes trucs… prouve tout sur chaque axe ; t'as maintenant
+  patchright comme MCP." I proved card A1 row by row ([proof table](reviews/proofs_20261214/card_A1_axes.md)):
+  - Kraken's EEA page now states the funding formula, with "no dampening", so the floorless reading no longer rests on
+    a missing word.
+  - The EEA page puts all 111 A1 contracts in margin classes A-E, so the 5% maintenance holds. Kraken's own API has no
+    EEA schedule for 23 of them, only a 50%/25% one.
+  - Kraken can terminate an unfilled liquidation, which can leave one leg of a hedge naked. 5 of the 111 contracts are
+    gone a year later.
+  - Hyperliquid's funding files keep hourly zeros after a delisting (13% of all prints). Its prints break the page's
+    "same cap for every asset" 613 times.
+  - The card's −30%/yr decay had no measurement. Measured today on the eight pairs with 4-6 years, it is a median of
+    −34% of the level a year. It cannot be measured on Kraken yet.
+- **What surprised me.** Twice the API and the page disagreed, and once the prints contradicted the page. A rule read
+  from one source alone, page or record, was wrong or incomplete in three of seventeen rows.
+- **What I do differently.**
+  - A claim that moves money gets one row per axis, with the kind of proof named. "Page" means the page read in full
+    in the browser, not a snippet.
+  - Where a page and a record can both be read, I read both. When they disagree, the disagreement is the finding.
+  - A bot wall is no longer a reason to write "assumed". A human check (Cloudflare on Légifrance) is the one exception:
+    I do not pass it, and the row stays assumed.
+- **CLAUDE.md:** rule 14 gains "Prove every axis empirically, and name the kind of proof". The owner's sentence joins
+  "The owner, in their words".
+
 ## L111 · 2026-12-10 · Parallel sessions share one usage window; four at once stopped all of them
 - **What happened.**
   - At 22:49 I launched R555 and R556 beside R554, whose run was going, and beside myself.

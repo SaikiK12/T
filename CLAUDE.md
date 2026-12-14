@@ -37,6 +37,8 @@ chain below.
 - "Really try to finish, or use [Claude Code sessions] in the T repo to have more power to finish more lanes… have a
   Haiku that structures the repo better… you can't remember all of the files easily, so you surely miss things."
   (2026-12-09 22:15)
+- "Fini ce que tu dois finir, et du coup vérifie empiriquement tes trucs, retiens bien ça, et prouve tout sur chaque
+  axe ; t'as maintenant patchright comme MCP." (2026-12-14 19:54)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -164,6 +166,13 @@ not to add process.
     - `scripts/verify_citations.py` checks them mechanically.
     - A Haiku verifier cross-checks the meaning of the rest.
     - I read myself only what fails, and what moves money or a rule.
+    - **Prove every axis empirically, and name the kind of proof** (owner 2026-12-14: "vérifie empiriquement… prouve
+      tout sur chaque axe"; L112). A claim that moves money is a row per axis: data, mechanism, cost, fill, unit,
+      capacity, access, margin, venue risk, tax. Each row is `run` (a command I ran, with its output's path),
+      `record` (raw trades or the contract's source, path:line), `page` (the venue's own page read in full in the
+      browser, URL, date and quote), or `assumed`. A row proven by a snippet, a search result or a small model's
+      extraction is `assumed`. The patchright browser (MCP) reads the pages that blocked plain fetching; a bot wall
+      is no longer a reason to leave a rule "assumed".
 15. **Remember the owner's words.** At the open step, `scripts/owner_ledger.py` refreshes `docs/OWNER_LEDGER.md`, and I
     read its newest entries. A summary of my context is not a memory of what the owner said.
 16. **Precise and ambitious on each method; read it before closing it** (owner 2026-12-02: "bien trop sûr de tes
