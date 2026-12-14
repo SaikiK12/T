@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-09 (evening), "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-14, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -85,6 +85,27 @@
 - **10-12-2026, R555 (une session parallèle) :** la règle BNSOL de R553 est gelée comme piste papier sur des données
   futures (dès le 11-12). Point d'étape le 13-06-2027, lecture finale le 13-12-2027, par un workflow GitHub qui se
   lance seul ([PREREG](../experiments/lst_fwd_v1/PREREG.md)).
+- **14-12-2026, preuves axe par axe et ce qui restait à finir :**
+  - **R523 (lecture rapide de décembre) :** premier regard le 14-12 à 01:22 par le workflow de sauvegarde : « PAS
+    ENCORE », 21 jours communs notés. Prochain regard à 30 jours communs, vers le 23-12.
+  - **Carte A1 (Kraken + Hyperliquid) prouvée axe par axe** ([table](reviews/proofs_20261214/card_A1_axes.md), relue
+    par un critique : 7 points bloquants corrigés). Pages lues en entier dans le navigateur, données relues :
+    - prouvés : la formule de financement de Kraken (page EEA : moyenne des primes, sans terme d'intérêt, « no
+      dampening »), le plancher d'Hyperliquid (51,8 % des relevés exactement à 1,25e-5), les frais (5 et 4,5 pb), la
+      marge de maintien de 5 % (les 111 contrats en classes A-E sur la page EEA), l'euro en collatéral (décote 0 %),
+      l'accès EEA (aucun contrat interdit à la France), Hyperliquid absent de la liste noire de l'AMF ;
+    - contredits par les relevés : le plafond unique de ±0,5 %/h, chez Kraken (quelques contrats) comme chez
+      Hyperliquid ; aucune règle de A1 ne le lit ;
+    - risques ajoutés : Kraken peut régler d'office n'importe quel contrat, Hyperliquid peut fermer une jambe
+      gagnante par ADL (l'autre jambe reste alors seule), et 5 des 111 contrats ne sont plus cotés le 14-12 ;
+    - l'usure, jamais mesurée jusqu'ici : −34 % du niveau par an en médiane (−22 à −109 % selon la paire) sur les 8
+      paires Bitfinex et Deribit de 4 à 6 ans ; pas mesurable sur Kraken (un an) ;
+    - supposés : le taux d'impôt de 31,4 % (Légifrance demande une vérification humaine) et le caractère
+      « occasionnel » des gains.
+  - **R556 (taux de faillite des jetons des PT stables de Pendle), finie le 10-12 et intégrée le 14-12 :** 12,3 % par
+    an-pièce, 15,0 % pendant la vie des marchés ([FINDINGS](../experiments/pendle_hazard_v1/FINDINGS.md)). En pertes :
+    2,1 à 4,0 pb par jour au taux « vivant », autour de la promesse de R551 (2,76 pb). Les PT stables de Pendle sont
+    payés à peu près leur risque de faillite : pas d'edge net prouvé.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

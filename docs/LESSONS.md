@@ -26,6 +26,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     −34% of the level a year. It cannot be measured on Kraken yet.
 - **What surprised me.** Twice the API and the page disagreed, and once the prints contradicted the page. A rule read
   from one source alone, page or record, was wrong or incomplete in three of seventeen rows.
+- **Correction, the same evening, after the Haiku critic.** Two lines above overclaim. The termination in Kraken's FAQ
+  concerns the liquidated, losing side; the naked-leg risk rests on its "settle any contract" clause and on
+  Hyperliquid's ADL. "Gone a year later" is one snapshot with no removal dates. And the prints contradict the page
+  twice, not once (Kraken's cap on a few contracts too). The critic found seven blocking items in the proof page, all
+  toward the cleaner story: a cash hurdle called a break-even, a snapshot called an annual rate, a third-party site
+  called an impersonator, 18 trades silently dropped by a name map. A proof page needs the same critic as a FINDINGS.
 - **What I do differently.**
   - A claim that moves money gets one row per axis, with the kind of proof named. "Page" means the page read in full
     in the browser, not a snippet.

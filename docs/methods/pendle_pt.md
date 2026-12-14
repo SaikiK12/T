@@ -281,6 +281,20 @@ The full text is `experiments/pendle_pt_v1/DRAFT.md`, and the critic with what I
   stablecoin list alone. The covariates to try first are the implied rate at entry, the issuer's age and wrapper
   versus base coin.
 
+### R556: the failure rate of what Pendle's stablecoin PTs pay in (2026-12-10, a sibling session; merged 2026-12-14)
+- **Result** (`experiments/pendle_hazard_v1/FINDINGS.md`, read by two critics): 11 failures in 89.5 coin-years of the
+  146 yield tokens of R551's 349 markets, **12.3% per coin-year** (Poisson 6.1-22.0%). While the markets were open (the
+  exposure a PT held to expiry bore): 7 in 46.8, **15.0%**. R550's book class gave 2.69%; DefiLlama's dollar coins at
+  large 12.6%. F150, F156 and F157 resolved yes.
+- **The four issuers that cost R551 money are all inside, priced and failing** (xUSD, sdeUSD, YU, yUSD and vyUSD), so
+  rung d's question is answered: the population was the wrong token (L110).
+- **Translated** (h × L / 365 × 10⁴, outside the measurement): 1.68-3.27 bp a day at the primary rate and 2.05-3.97
+  at the live rate, for loss given failure L 0.5-0.97. Both bands contain R551's realized 2.23 bp a day of losses; at
+  L 0.75 the live rate leaves −0.31 bp a day against R551's promise of 2.76, before gains above par.
+- **Reading for the method:** on the measured hazard, a Pendle stablecoin PT book is paid about its failure risk. Rung
+  e (choosing issuers by a fitted hazard) is the only rung left that could leave a margin, and its covariates have 11
+  events to learn from. Five of the 11 are the November 2025 wave already in R551.
+
 ## 5. Not yet known
 - The swap fee and price impact for a 2,000 € buy (pool liquidity is in the recorder).
 - Which accounting assets have a USD price series that covers their failure (DefiLlama or an on-chain oracle).

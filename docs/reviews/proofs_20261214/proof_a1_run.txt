@@ -1,22 +1,25 @@
 ## 1. Kraken funding prints (data/kraken_hist/open/funding, before 2026-11-18)
 prints 1,430,533; max |rate| 0.0200; share at exactly +-0.005: 0.2383%
-share within 1e-9 of the floor 1.25e-05: 0.0015% (a floored venue prints it about half the time)
+share within 1e-9 of the floor 1.25e-05: 0.0015% (Hyperliquid, floored, in section 2)
+prints above 0.5%/h: 70; above 1%/h: 18
 
 ## 2. Hyperliquid funding prints (data/hyperliquid/funding, before 2026-11-18)
 prints 4,997,466 in 235 coins; share at exactly the floor 1.25e-05: 51.84%
 prints above the documented 0.5%/h cap: 613 in 75 coins, last 2026-09-08 16:00:00.040000+00:00, max 0.0294
 prints of exactly 0: 651,136 (13.0%); with a non-zero premium: 4,431
 coins with the most zero prints: {'STRAX': 23468, 'FRIEND': 22309, 'OX': 20942, 'NFTI': 20942, 'SHIA': 20941}
+zero prints after the coin's last non-zero print (a dead market's tail): 651,118 (100.0% of zeros)
 
 ## 3. R508 trades against Hyperliquid zero-funding runs (signal window + holding)
-trades 238; no HL file under the Kraken key: 18; zero share > 0.5: 0; > 0.05: 1; max 0.073
+trades 238; no HL file (after the k-prefix map): 0; zero share > 0.5: 0; > 0.05: 1; max 0.073 (CHILLGUY)
 
 ## 4. Kraken instruments endpoint, saved 2026-12-14 (sha256 8b64e2cf2e169816…, 215 instruments)
 countries banned on any instrument: ['GB']
 A1 contracts listed today: 106 of 111; absent: ['PF_PIXELUSD', 'PF_PEOPLEUSD', 'PF_ACEUSD', 'PF_PNUTUSD', 'PF_USUALUSD']
 with an explicit 'europa' retail margin schedule: 83; first-level maintenance margins: [0.05]
+schedule keys of the listed A1 contracts: {'dlt,dlt_onboarding,europa,europa_crypto': 81, 'dlt,dlt_onboarding': 21, '(none)': 2, 'europa,europa_crypto': 2}
 'europa' in platformsPermitted: 106
-maxRelativeFundingRate values on A1 contracts: [0.005, 0.01]
+maxRelativeFundingRate counts on listed A1 contracts: {0.005: 105, 0.01: 1}; at 0.01: ['PF_KAITOUSD']
 
 ## 5. AMF blacklist export of 2026-12-14 (data.gouv.fr; sha256 941401f3a5b033c6…, 3,578 rows)
 hyperliquid: 0 rows; categories {}
@@ -51,5 +54,6 @@ bitfinex+hyperliquid      4  4.90         -5.33            -108.63
         deribit+gate      5  6.63         -1.46             -22.01
  deribit+hyperliquid      4  4.64         -1.11             -23.93
       deribit+kucoin      5  5.76         -1.46             -25.36
-median slope as % of the pair's mean level: -33.6%; pairs with >= 3 years: 8
+median slope as % of the pair's mean level: -33.6%; range -108.6 to -21.6; mean -51.2, SD across pairs 35.2, SE 12.4; pairs with >= 3 years: 8
+last day in the file: 2026-09-30 (2026 is a partial year)
 Kraken pairs: one year of data, so no slope.

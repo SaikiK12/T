@@ -28,7 +28,8 @@ def kraken_funding():
     r = k.rate.astype(float)
     print("## 1. Kraken funding prints (data/kraken_hist/open/funding, before 2026-11-18)")
     print(f"prints {len(r):,}; max |rate| {r.abs().max():.4f}; share at exactly +-0.005: {(abs(r.abs() - 0.005) < 1e-12).mean():.4%}")
-    print(f"share within 1e-9 of the floor {FLOOR}: {(abs(r - FLOOR) < 1e-9).mean():.4%} (a floored venue prints it about half the time)")
+    print(f"share within 1e-9 of the floor {FLOOR}: {(abs(r - FLOOR) < 1e-9).mean():.4%} (Hyperliquid, floored, in section 2)")
+    print(f"prints above 0.5%/h: {(r.abs() > 0.005 + 1e-12).sum()}; above 1%/h: {(r.abs() > 0.01 + 1e-12).sum()}")
 
 
 def hl_funding():
@@ -44,6 +45,9 @@ def hl_funding():
     z = h[r == 0]
     print(f"prints of exactly 0: {len(z):,} ({len(z) / len(h):.1%}); with a non-zero premium: {(z.premium != 0).sum():,}")
     print("coins with the most zero prints:", z.coin.value_counts().head(5).to_dict())
+    last_live = h[h.rate != 0].groupby("coin").ts.max()
+    trailing = z.ts > z.coin.map(last_live).fillna(pd.Timestamp("1970-01-01", tz="UTC"))
+    print(f"zero prints after the coin's last non-zero print (a dead market's tail): {trailing.sum():,} ({trailing.mean():.1%} of zeros)")
     return h
 
 
@@ -56,6 +60,8 @@ def r508_on_dead_markets(h):
     for r in tr.itertuples():
         g = by.get(r.coin)
         if g is None:
+            g = by.get("k" + r.coin)  # Hyperliquid lists BONK, FLOKI, NEIRO, PEPE, SHIB as kBONK etc.
+        if g is None:
             shares.append(None)
             continue
         a = d0 + pd.Timedelta(days=int(r.entry_day))
@@ -63,8 +69,9 @@ def r508_on_dead_markets(h):
         w = g[(g.ts >= a - pd.Timedelta(days=14)) & (g.ts < b)]
         shares.append((w.rate == 0).mean() if len(w) else None)
     s = pd.Series(shares, dtype=float)
+    top = s.idxmax()
     print("\n## 3. R508 trades against Hyperliquid zero-funding runs (signal window + holding)")
-    print(f"trades {len(s)}; no HL file under the Kraken key: {s.isna().sum()}; zero share > 0.5: {(s > 0.5).sum()}; > 0.05: {(s > 0.05).sum()}; max {s.max():.3f}")
+    print(f"trades {len(s)}; no HL file (after the k-prefix map): {s.isna().sum()}; zero share > 0.5: {(s > 0.5).sum()}; > 0.05: {(s > 0.05).sum()}; max {s.max():.3f} ({tr.coin.iloc[top]})")
 
 
 def kraken_instruments():
@@ -79,8 +86,11 @@ def kraken_instruments():
     print(f"A1 contracts listed today: {sum(x is not None for x in a1)} of {len(a1)}; absent: {[s for s, x in zip(sym.kraken, a1) if x is None]}")
     eu = [x for x in a1 if x and ((x.get('marginSchedules') or {}).get('europa') or {}).get('retail')]
     print(f"with an explicit 'europa' retail margin schedule: {len(eu)}; first-level maintenance margins: {sorted({x['marginSchedules']['europa']['retail'][0]['maintenanceMargin'] for x in eu})}")
+    keys = [tuple(sorted((x.get("marginSchedules") or {}).keys())) for x in a1 if x]
+    print(f"schedule keys of the listed A1 contracts: {pd.Series([','.join(k) or '(none)' for k in keys]).value_counts().to_dict()}")
     print(f"'europa' in platformsPermitted: {sum(1 for x in a1 if x and 'europa' in x['platformsPermitted'])}")
-    print(f"maxRelativeFundingRate values on A1 contracts: {sorted({x.get('maxRelativeFundingRate') for x in a1 if x})}")
+    caps = pd.Series([x.get("maxRelativeFundingRate") for x in a1 if x]).value_counts().to_dict()
+    print(f"maxRelativeFundingRate counts on listed A1 contracts: {caps}; at 0.01: {[x['symbol'] for x in a1 if x and x.get('maxRelativeFundingRate') == 0.01]}")
 
 
 def amf():
@@ -106,7 +116,9 @@ def decay():
             rows.append((p, len(s), s.mean(), b, b / s.mean() * 100))
     r = pd.DataFrame(rows, columns=["pair", "years", "mean", "slope_pts_yr", "slope_pct_of_mean"])
     print(r.round(2).to_string(index=False))
-    print(f"median slope as % of the pair's mean level: {r.slope_pct_of_mean.median():.1f}%; pairs with >= 3 years: {len(r)}")
+    print(f"median slope as % of the pair's mean level: {r.slope_pct_of_mean.median():.1f}%; range {r.slope_pct_of_mean.min():.1f} to {r.slope_pct_of_mean.max():.1f}; "
+          f"mean {r.slope_pct_of_mean.mean():.1f}, SD across pairs {r.slope_pct_of_mean.std():.1f}, SE {r.slope_pct_of_mean.std() / len(r) ** 0.5:.1f}; pairs with >= 3 years: {len(r)}")
+    print(f"last day in the file: {d.index.max().date()} (2026 is a partial year)")
     print("Kraken pairs: one year of data, so no slope.")
 
 

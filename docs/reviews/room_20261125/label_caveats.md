@@ -133,3 +133,6 @@ The registry rows stay as written (append-only). These lines record each verdict
   On-chain DEX quotes priced 7 of R551's 29 unpriced exits. Reading 2 moves from +0.84 to −0.12 bp a day, 98% of
   it from three single-pool quotes; with R551's values kept for those three it is +0.81 (post hoc)
   (`experiments/pendle_exit2_v1/FINDINGS.md:1`).
+- **R556 pendle_hazard_v1** (a sibling session, finished 2026-12-10, merged 2026-12-14): a measurement, gate 0, no
+  money verdict. 12.3% per coin-year on the yield tokens Pendle's stablecoin PTs pay in, 15.0% while their markets
+  were open (`experiments/pendle_hazard_v1/FINDINGS.md:1`).
