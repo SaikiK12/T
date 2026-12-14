@@ -1,0 +1,623 @@
+{
+ "cells": {
+  "E_peak": {
+   "n": 146,
+   "main": {
+    "failures": 11,
+    "coin_years": 89.47123287671234,
+    "rate": 0.12294454481428177,
+    "poisson95": [
+     0.0613734738047416,
+     0.2199817514577338
+    ],
+    "n_failing_coins": 11,
+    "cluster95": [
+     0.05575034537045379,
+     0.2086312030720386
+    ],
+    "issuer_boot95": [
+     0.04747663436406897,
+     0.23424893784814815
+    ],
+    "word": "inside"
+   },
+   "carry": {
+    "failures": 13,
+    "coin_years": 106.1972602739726,
+    "rate": 0.12241370414323306,
+    "poisson95": [
+     0.06518014187132727,
+     0.20933116222403356
+    ],
+    "n_failing_coins": 13,
+    "cluster95": [
+     0.0602974754938034,
+     0.19925670481998753
+    ],
+    "issuer_boot95": [
+     0.05056479621322927,
+     0.22662209420572219
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "GHOUSR-gauge:2026-07-30",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-17",
+    "msUSD:2026-06-21",
+    "sUSDaf:2025-08-04",
+    "sdeUSD:2025-11-07",
+    "vyUSD:2025-11-20",
+    "wstUSR:2026-07-30",
+    "xUSD:2025-11-04",
+    "yUSD:2025-11-20"
+   ],
+   "failed_carry": [
+    "GHOUSR-gauge:2026-05-08",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-12",
+    "lvlUSD:2026-07-05",
+    "msUSD:2026-06-21",
+    "msY:2026-07-30",
+    "sUSDaf:2025-07-24",
+    "sdeUSD:2025-11-07",
+    "vyUSD:2025-11-20",
+    "wstUSR:2026-07-30",
+    "xUSD:2025-11-04",
+    "yUSD:2025-11-20"
+   ]
+  },
+  "E_par": {
+   "n": 143,
+   "main": {
+    "failures": 8,
+    "coin_years": 89.76438356164384,
+    "rate": 0.08912220730069588,
+    "poisson95": [
+     0.038476643404749204,
+     0.1756062771752704
+    ],
+    "n_failing_coins": 8,
+    "cluster95": [
+     0.03282165031752077,
+     0.15855839092706284
+    ],
+    "issuer_boot95": [
+     0.0288699692498278,
+     0.1806228497424336
+    ],
+    "word": "inside"
+   },
+   "carry": {
+    "failures": 10,
+    "coin_years": 106.16164383561643,
+    "rate": 0.09419597925107745,
+    "poisson95": [
+     0.045170633412174206,
+     0.17322975961538337
+    ],
+    "n_failing_coins": 10,
+    "cluster95": [
+     0.04104785102747731,
+     0.15924978083858154
+    ],
+    "issuer_boot95": [
+     0.03314377906947627,
+     0.18317513381081948
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "GHOUSR-gauge:2026-07-30",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-24",
+    "msUSD:2026-06-21",
+    "sdeUSD:2025-11-07",
+    "wstUSR:2026-07-30",
+    "xUSD:2025-11-05"
+   ],
+   "failed_carry": [
+    "GHOUSR-gauge:2026-05-08",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-24",
+    "lvlUSD:2026-07-05",
+    "msUSD:2026-06-21",
+    "msY:2026-07-30",
+    "sdeUSD:2025-11-07",
+    "wstUSR:2026-07-30",
+    "xUSD:2025-11-05"
+   ]
+  },
+  "E_live": {
+   "n": 146,
+   "main": {
+    "failures": 7,
+    "coin_years": 46.81369863013698,
+    "rate": 0.14952888160589922,
+    "poisson95": [
+     0.06011836564667589,
+     0.30808664522861634
+    ],
+    "n_failing_coins": 7,
+    "cluster95": [
+     0.04738148536574891,
+     0.2780974798783909
+    ],
+    "issuer_boot95": [
+     0.043961735984971224,
+     0.31362409651568113
+    ],
+    "word": "above"
+   },
+   "carry": {
+    "failures": 7,
+    "coin_years": 57.15068493150685,
+    "rate": 0.12248322147651006,
+    "poisson95": [
+     0.04924460756494491,
+     0.2523622486587424
+    ],
+    "n_failing_coins": 7,
+    "cluster95": [
+     0.03807708471152793,
+     0.2259027409842841
+    ],
+    "issuer_boot95": [
+     0.035671877665738386,
+     0.25473471906860956
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "YU:2025-11-18",
+    "eUSD:2024-01-17",
+    "sUSDaf:2025-08-04",
+    "sdeUSD:2025-11-07",
+    "vyUSD:2025-11-20",
+    "xUSD:2025-11-04",
+    "yUSD:2025-11-20"
+   ],
+   "failed_carry": [
+    "YU:2025-11-18",
+    "eUSD:2024-01-12",
+    "sUSDaf:2025-07-24",
+    "sdeUSD:2025-11-07",
+    "vyUSD:2025-11-20",
+    "xUSD:2025-11-04",
+    "yUSD:2025-11-20"
+   ]
+  },
+  "A_peak": {
+   "n": 66,
+   "main": {
+    "failures": 6,
+    "coin_years": 57.98082191780822,
+    "rate": 0.10348249303028871,
+    "poisson95": [
+     0.037976251123383285,
+     0.2252378215857544
+    ],
+    "n_failing_coins": 6,
+    "cluster95": [
+     0.03118182314533424,
+     0.20679951786247128
+    ],
+    "issuer_boot95": [
+     0.029343843895133365,
+     0.22266005162842095
+    ],
+    "word": "inside"
+   },
+   "carry": {
+    "failures": 7,
+    "coin_years": 61.89041095890411,
+    "rate": 0.11310314298362106,
+    "poisson95": [
+     0.04547332951769592,
+     0.23303570194871037
+    ],
+    "n_failing_coins": 7,
+    "cluster95": [
+     0.03949739143369144,
+     0.21401927125435935
+    ],
+    "issuer_boot95": [
+     0.03767023682542784,
+     0.23158025527674367
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "GHOUSR:2026-07-30",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-17",
+    "msUSD:2026-06-21",
+    "sdeUSD:2025-11-07"
+   ],
+   "failed_carry": [
+    "GHOUSR:2026-05-08",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-12",
+    "lvlUSD:2026-07-05",
+    "msUSD:2026-06-21",
+    "sdeUSD:2025-11-07"
+   ]
+  },
+  "A_par": {
+   "n": 63,
+   "main": {
+    "failures": 6,
+    "coin_years": 57.54794520547945,
+    "rate": 0.1042608902642228,
+    "poisson95": [
+     0.03826190918943873,
+     0.22693206466171484
+    ],
+    "n_failing_coins": 6,
+    "cluster95": [
+     0.032070960296122254,
+     0.20700547555823764
+    ],
+    "issuer_boot95": [
+     0.03107420994504251,
+     0.2243767221924008
+    ],
+    "word": "inside"
+   },
+   "carry": {
+    "failures": 7,
+    "coin_years": 61.13972602739726,
+    "rate": 0.11449184441656211,
+    "poisson95": [
+     0.04603165951804763,
+     0.23589695765465887
+    ],
+    "n_failing_coins": 7,
+    "cluster95": [
+     0.04185264215148064,
+     0.2164694719177252
+    ],
+    "issuer_boot95": [
+     0.039757858407533465,
+     0.2339859207787673
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "GHOUSR:2026-07-30",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-24",
+    "msUSD:2026-06-21",
+    "sdeUSD:2025-11-07"
+   ],
+   "failed_carry": [
+    "GHOUSR:2026-05-08",
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-24",
+    "lvlUSD:2026-07-05",
+    "msUSD:2026-06-21",
+    "sdeUSD:2025-11-07"
+   ]
+  },
+  "A_live": {
+   "n": 66,
+   "main": {
+    "failures": 4,
+    "coin_years": 37.06301369863014,
+    "rate": 0.10792430514488469,
+    "poisson95": [
+     0.02940574078752281,
+     0.2763290853431659
+    ],
+    "n_failing_coins": 4,
+    "cluster95": [
+     0.022802452677968446,
+     0.23765977447216302
+    ],
+    "issuer_boot95": [
+     0.022400231494615983,
+     0.24933775644467598
+    ],
+    "word": "inside"
+   },
+   "carry": {
+    "failures": 4,
+    "coin_years": 39.68219178082192,
+    "rate": 0.1008008837337752,
+    "poisson95": [
+     0.02746484820309366,
+     0.2580902973296291
+    ],
+    "n_failing_coins": 4,
+    "cluster95": [
+     0.02164438061494272,
+     0.21951157717052644
+    ],
+    "issuer_boot95": [
+     0.021036888653357875,
+     0.2302162203921091
+    ],
+    "word": "inside"
+   },
+   "failed_main": [
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-17",
+    "sdeUSD:2025-11-07"
+   ],
+   "failed_carry": [
+    "USR:2026-03-23",
+    "YU:2025-11-18",
+    "eUSD:2024-01-12",
+    "sdeUSD:2025-11-07"
+   ]
+  }
+ },
+ "coverage": {
+  "E": {
+   "listed": 146,
+   "priced": 124,
+   "judged_peak": 122,
+   "unjudged": [
+    "eACRED-scaled18:0x0b2bb16dc89cb05d8e7ff73312fa3f103ba5cd9b:no price",
+    "ctDefiUSDT:0x0e609b710da5e0aa476224b6c0e5445ccc21251e:no price",
+    "eACRED:0x2b13311fd553e74b421d4ccc96e348f71e179dcf:no price",
+    "sUSDa:0x2b66aade1e9c062ff411bd47c44e0ad696d43bd9:no price",
+    "ctStablefrxUSD:0x4def5abcfba7babe04472ee4835f459daf4bd45f:no price",
+    "ctStableUSDT:0x6503de9fe77d256d9d823f2d335ce83ece9e153f:no price",
+    "mROX:0x67e1f506b148d0fc95a4e3ffb49068ceb6855c05:no price",
+    "ctStableUSDT:0x6cc8f7a07ad075c466e258392bfa9c2714883a91:no price",
+    "wstUSDN:0x74c3c43f2559d1801351faea563763a0c9d56445:one quote",
+    "atvUSDC:0x801d075eb20ee982ba83218210a9f72715c5f0e9:no price",
+    "USDe:0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d:no price",
+    "mixUSDC:0x9b44efca3e2a707b63dc00ce79d646e5e5d24ba5:no price",
+    "eEARN:0x9be9294722f8aad37b11a9792be2c782182cafa2:no price",
+    "loAZND:0xa6142276526724cfaee9151d280385bdf43e0503:one quote",
+    "ROY-JT-apyUSD:0xab2ab53e1e2e2c5d7202918ec8c873712bcc4a2d:no price",
+    "ROY-ST-apyUSD:0xbd373c9d3d8976a4fecc504a93c768bbe8c3227c:no price",
+    "csUSDL:0xbeefc011e94f43b8b7b455ebab290c7ab4e216f1:no price",
+    "slpUSDC:0xbfb53910c935e837c74e6c4ef584557352d20fde:no price",
+    "yvBal-GHO-USDf:0xc0c31393c0b406c9ccfdbfb772202ce3a7cb667e:no price",
+    "Mock-USDG:0xd4bb88fdd858c1714db2455caae12ee355cb1dca:no price",
+    "coreUSDC:0xe9b725010a9e419412ed67d0fa5f3a5f40159d32:no price",
+    "eTHIRD:0xf3190a3ecc109f88e7947b849b281918c798a0c4:no price",
+    "TermMax-USDC-Vault-V2:0xf488ccdf04079cc03183cdb6a147d12cf97f9317:no price",
+    "sThUSD:0xf7af0a8079f12f19533b0df69ce7ee6718b0c46f:no price"
+   ],
+   "not_dollar_scaled": [
+    "fUSDC:0x465a5a630482f3abd6d3b84b39b29b07214d19e5",
+    "atvUSDC:0xd018a9ba579d3882748c1f1e4dad7203926dc43b",
+    "atvUSDC:0xf30f62963cce132f32306d7f18a8587958b30ea9"
+   ],
+   "unjudged_by_reason": {
+    "no price": 22,
+    "one quote": 2
+   }
+  },
+  "A": {
+   "listed": 66,
+   "priced": 57,
+   "judged_peak": 55,
+   "unjudged": [
+    "0x0eecbdbf:0x0eecbdbf7331b8a50fcd0bf2c267bf47bd876054:no price",
+    "deUSD:0x15700b564ca08d9439c58ca5053166e8317aa138:constant",
+    "0x52c66b5e:0x52c66b5e7f8fde20843de900c5c8b4b0f23708a0:no price",
+    "wstUSDN:0x74c3c43f2559d1801351faea563763a0c9d56445:one quote",
+    "0x8a60e489:0x8a60e489004ca22d775c5f2c657598278d17d9c2:no price",
+    "USDe:0x98e5a6a9a07abfa1f6f1e6f0182563dc2597b89d:no price",
+    "ROY-JT-apyUSD:0xab2ab53e1e2e2c5d7202918ec8c873712bcc4a2d:no price",
+    "0xae8fc928:0xae8fc9288685516d2eca717056ca69303b348752:no price",
+    "ROY-ST-apyUSD:0xbd373c9d3d8976a4fecc504a93c768bbe8c3227c:no price",
+    "slpUSDC:0xbfb53910c935e837c74e6c4ef584557352d20fde:no price",
+    "USDG:0xd4bb88fdd858c1714db2455caae12ee355cb1dca:no price"
+   ],
+   "not_dollar_scaled": [
+    "deUSD:0x15700b564ca08d9439c58ca5053166e8317aa138",
+    "atv111:0x72ec8447074dc0bfbedfb516cc250b525f3a4aba",
+    "USP:0x97ccc1c046d067ab945d3cf3cc6920d3b1e54c88"
+   ],
+   "unjudged_by_reason": {
+    "no price": 9,
+    "constant": 1,
+    "one quote": 1
+   }
+  }
+ },
+ "losers": {
+  "yUSD (YieldFi)": {
+   "E": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-20",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-20",
+    "censor": ""
+   },
+   "A": "not in this population"
+  },
+  "vyUSD (YieldFi)": {
+   "E": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-20",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-20",
+    "censor": ""
+   },
+   "A": "not in this population"
+  },
+  "sdeUSD (Elixir)": {
+   "E": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-07",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-07",
+    "censor": ""
+   },
+   "A": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-07",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-07",
+    "censor": ""
+   }
+  },
+  "xUSD (Stream)": {
+   "E": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-04",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-04",
+    "censor": ""
+   },
+   "A": "not in this population"
+  },
+  "YU (Yala)": {
+   "E": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-18",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-18",
+    "censor": ""
+   },
+   "A": {
+    "priced": 1,
+    "measured": 1,
+    "fail_main": 1,
+    "fail_day_main": "2025-11-18",
+    "fail_carry": 1,
+    "fail_day_carry": "2025-11-18",
+    "censor": ""
+   }
+  },
+  "deUSD (Elixir)": {
+   "A": {
+    "priced": 1,
+    "measured": 0,
+    "fail_main": 0,
+    "fail_day_main": "",
+    "fail_carry": 0,
+    "fail_day_carry": "",
+    "censor": "unmeasured"
+   },
+   "E": "not in this population"
+  }
+ },
+ "by_year": {
+  "E": [
+   {
+    "year": 2023,
+    "coin_years": 0.71,
+    "failures_main": 0,
+    "rate_main": 0.0,
+    "failed": ""
+   },
+   {
+    "year": 2024,
+    "coin_years": 5.99,
+    "failures_main": 1,
+    "rate_main": 0.16697163769441903,
+    "failed": "eUSD:0xdf3ac4f479375802a821f7b7b46cd7eb5e4262cc"
+   },
+   {
+    "year": 2025,
+    "coin_years": 33.2,
+    "failures_main": 6,
+    "rate_main": 0.18070797920620513,
+    "failed": "YU:0xe868084cf08f3c3db11f4b73a95473762d9463f7;sUSDaf:0x0abd93da8387b5ef0511a2859d85d84fe4519e94;sdeUSD:0x5c5b196abe0d54485975d1ec29617d42d9198326;vyUSD:0x2e3c5e514eef46727de1fe44618027a9b70d92fc;xUSD:0xe2fc85bfb48c4cf147921fbe110cf92ef9f26f94;yUSD:0x19ebd191f7a24ece672ba13a302212b5ef7f35cb"
+   },
+   {
+    "year": 2026,
+    "coin_years": 49.57,
+    "failures_main": 4,
+    "rate_main": 0.08069419112363897,
+    "failed": "GHOUSR-gauge:0xc372ccdd24bb0753ceb78bbac4d24eb7de4abe4e;USR:0x66a1e37c9b0eaddca17d3662d6c05f4decf3e110;msUSD:0x4ba01f22827018b4772cd326c7627fb4956a7c00;wstUSR:0x1202f5c7b4b9e47a1a484e8b270be34dbbc75055"
+   }
+  ],
+  "A": [
+   {
+    "year": 2023,
+    "coin_years": 2.2,
+    "failures_main": 0,
+    "rate_main": 0.0,
+    "failed": ""
+   },
+   {
+    "year": 2024,
+    "coin_years": 6.62,
+    "failures_main": 1,
+    "rate_main": 0.15113871635610765,
+    "failed": "eUSD:0xdf3ac4f479375802a821f7b7b46cd7eb5e4262cc"
+   },
+   {
+    "year": 2025,
+    "coin_years": 20.63,
+    "failures_main": 2,
+    "rate_main": 0.0969584274139992,
+    "failed": "YU:0xe868084cf08f3c3db11f4b73a95473762d9463f7;sdeUSD:0x5c5b196abe0d54485975d1ec29617d42d9198326"
+   },
+   {
+    "year": 2026,
+    "coin_years": 28.53,
+    "failures_main": 3,
+    "rate_main": 0.10513682189150264,
+    "failed": "GHOUSR:0x4628f13651ead6793f8d838b34b8f8522fb0cc52;USR:0x66a1e37c9b0eaddca17d3662d6c05f4decf3e110;msUSD:0x4ba01f22827018b4772cd326c7627fb4956a7c00"
+   }
+  ]
+ },
+ "h_star_band": [
+  0.025587628865979387,
+  0.14454
+ ],
+ "h_star_bar": {
+  "Y2.2_L0.5": 0.04964000000000001,
+  "Y2.2_L0.75": 0.03309333333333334,
+  "Y2.2_L0.97": 0.025587628865979387,
+  "Y2.8_L0.5": 0.09343999999999998,
+  "Y2.8_L0.75": 0.062293333333333326,
+  "Y2.8_L0.97": 0.04816494845360824,
+  "Y3.5_L0.5": 0.14454,
+  "Y3.5_L0.75": 0.09636,
+  "Y3.5_L0.97": 0.07450515463917526
+ },
+ "h_star_cash": {
+  "Y2.2_L0.5": 0.07811000000000003,
+  "Y2.2_L0.75": 0.05207333333333335,
+  "Y2.2_L0.97": 0.040262886597938155,
+  "Y2.8_L0.5": 0.12190999999999999,
+  "Y2.8_L0.75": 0.08127333333333332,
+  "Y2.8_L0.97": 0.062840206185567,
+  "Y3.5_L0.5": 0.17301000000000002,
+  "Y3.5_L0.75": 0.11534000000000001,
+  "Y3.5_L0.97": 0.08918041237113403
+ },
+ "primary": {
+  "cell": "E_peak main",
+  "rate": 0.12294454481428177,
+  "above_r550_book_2.69pct": true,
+  "vs_r550_all_12.6pct": "below",
+  "translation_bp_day": {
+   "L0.5": 1.6841718467709832,
+   "L0.75": 2.526257770156475,
+   "L0.97": 3.267293382735707
+  }
+ }
+}

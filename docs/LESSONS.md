@@ -52,6 +52,21 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - The choice table gains a column: the usage a lane needs against the window left.
 - **CLAUDE.md:** rule 3's paragraph on parallel lanes gains this sentence.
 
+## L110 · 2026-12-10 · The asked population was the wrong token: three of four losers pay out in a token whose accounting asset never failed
+- **What happened.** R556 ([FINDINGS](../experiments/pendle_hazard_v1/FINDINGS.md)) was asked to measure the failure
+  rate of Pendle's stablecoin PTs' accounting assets. In R551's universe, xUSD, yUSD and vyUSD have USDC as their
+  accounting asset: a population of accounting assets cannot see three of the four issuers that cost R551 money. The
+  PREREG made the yield token (what the SY holds and pays out) primary and kept the asked population beside it. The
+  yield tokens failed at 12.3% per coin-year (11 in 89.5), 4.6 times R550's book class, and the rate's translation
+  (1.7-3.3 bp a day) contains R551's realized 2.23. A $1 reference would have missed yUSD and vyUSD, which fell 13-14%
+  from their own level while staying above $0.90.
+- **What surprised me.** The definition in the brief ("the unit a PT redeems into") was the protocol's word, and the
+  money flows through another token. The dossier already held the fact (the xUSD SY's accounting asset is USDC).
+- **What I do differently.** Before a population is frozen, I map each realized loss of the book it must explain to
+  the field the population is keyed on, and check it lands inside. A yield-bearing token is judged against its own
+  path, not against par.
+- **CLAUDE.md:** none new; it is L106's "check that the book's own losers are in the measured population", applied
+  before the freeze instead of after.
 ## L109 · 2026-12-10 · A forward lane's error table must be computed on the decision's own fill rule, and a yearly split showed the edge I was confirming already under the bar
 - **What happened.** R555 ([PREREG](../experiments/lst_fwd_v1/PREREG.md)) freezes R553's BNSOL/SOL -30/0 rule as a
   one-year forward read that runs alone by workflow. The Haiku critic found 4 blocking items before the freeze
