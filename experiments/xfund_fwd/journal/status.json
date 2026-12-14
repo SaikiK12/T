@@ -1,11 +1,11 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-13T00:41:06.303752+00:00",
+ "updated": "2026-12-14T00:40:48.247557+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 1.025,
+  "binance": 0.999,
+  "gate": 0.971,
   "hyperliquid": 0.989,
   "mexc": 1.0
  },
@@ -26,20 +26,20 @@
     "SXPUSDT"
    ]
   },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "hyperliquid": {
    "files": 216,
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "S",
-    "SKR"
+    "RESOLV",
+    "RSR"
    ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -78,12 +78,6 @@
     "long": "hyperliquid",
     "short": "gate",
     "spread_in": 0.1339
-   },
-   {
-    "coin": "MELANIAUSDT",
-    "long": "hyperliquid",
-    "short": "gate",
-    "spread_in": 0.209
    },
    {
     "coin": "SOPHUSDT",
@@ -168,15 +162,21 @@
     "long": "gate",
     "short": "hyperliquid",
     "spread_in": 0.371
+   },
+   {
+    "coin": "WLFIUSDT",
+    "long": "hyperliquid",
+    "short": "gate",
+    "spread_in": 0.3939
    }
   ],
-  "scored_days": 52,
+  "scored_days": 53,
   "late_days": 17,
-  "total": 0.0113818586,
-  "total_2x": 0.0083018586,
-  "total_3x": 0.0052218585999999996,
-  "total_close": 0.0157492202,
-  "nw_t": 1.222959383030233,
+  "total": 0.010961196199999999,
+  "total_2x": 0.0078811962,
+  "total_3x": 0.0048011962,
+  "total_close": 0.0153285578,
+  "nw_t": 1.1710080549580753,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -271,15 +271,21 @@
     "long": "mexc",
     "short": "binance",
     "spread_in": 0.159
+   },
+   {
+    "coin": "1000SHIBUSDT",
+    "long": "binance",
+    "short": "mexc",
+    "spread_in": 0.1025
    }
   ],
-  "scored_days": 52,
+  "scored_days": 53,
   "late_days": 17,
-  "total": 0.0139403528,
-  "total_2x": 0.012785352799999998,
-  "total_3x": 0.011630352799999999,
-  "total_close": 0.014303593299999999,
-  "nw_t": 1.902266855342868,
+  "total": 0.0143783608,
+  "total_2x": 0.013188360799999998,
+  "total_3x": 0.011998360799999998,
+  "total_close": 0.014755814099999999,
+  "nw_t": 1.9405573233694091,
   "max_drawdown": -0.0008921547000000016,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -291,12 +297,6 @@
   "slots": 20,
   "why": "post hoc: R275's best MEXC book by annual net",
   "held_now": [
-   {
-    "coin": "KOMAUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.7018
-   },
    {
     "coin": "BLURUSDT",
     "long": "mexc",
@@ -410,18 +410,24 @@
     "long": "gate",
     "short": "mexc",
     "spread_in": 0.8205
+   },
+   {
+    "coin": "BTWUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 2.4046
    }
   ],
-  "scored_days": 52,
+  "scored_days": 53,
   "late_days": 17,
-  "total": 0.0158595411,
-  "total_2x": 0.010889541099999997,
-  "total_3x": 0.0059195411,
-  "total_close": 0.020854435799999994,
-  "nw_t": 1.6302174350948875,
+  "total": 0.015807923499999998,
+  "total_2x": 0.010837923499999997,
+  "total_3x": 0.0058679235,
+  "total_close": 0.020802818199999993,
+  "nw_t": 1.62343876591511,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-13"
+ "last_day": "2026-12-14"
 }

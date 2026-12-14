@@ -195,3 +195,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-13T00:50:27Z,2026-12-13,A,enter,AAVEUSDT,lighter,mexc,0.090077,false,ontime,89.037,89.04,89.9795,89.955
 2026-12-13T00:50:27Z,2026-12-13,A,enter,POLUSDT,lighter,mexc,0.079961,false,ontime,0.061644,0.06185,0.0623315,0.062325
 2026-12-13T00:50:27Z,2026-12-13,A,enter,ZECUSDT,mexc,lighter,0.077875,false,ontime,714.5,714.631,722.39,722.986
+2026-12-14T00:49:48Z,2026-12-14,A,exit,XLMUSDT,mexc,lighter,0.105329,false,ontime,0.12333,0.12332,0.123135,0.123215
+2026-12-14T00:49:48Z,2026-12-14,A,exit,METUSDT,mexc,lighter,0.217775,false,ontime,0.1541,0.15398,0.15515,0.155485
+2026-12-14T00:49:48Z,2026-12-14,A,enter,AEROUSDT,lighter,mexc,0.077901,false,ontime,0.33955,0.3394,0.341145,0.34075
+2026-12-14T00:49:48Z,2026-12-14,A,enter,ENAUSDT,mexc,lighter,0.074799,false,ontime,0.10086,0.10088,0.101455,0.101545

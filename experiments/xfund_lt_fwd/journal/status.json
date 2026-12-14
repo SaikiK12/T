@@ -1,21 +1,21 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-13T01:01:35.999028+00:00",
+ "updated": "2026-12-14T01:00:35.983937+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 0.942
+  "lighter": 1.053
  },
  "data": {
-  "lighter": {
-   "files": 195,
+  "mexc": {
+   "files": 117,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "mexc": {
-   "files": 117,
+  "lighter": {
+   "files": 195,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -39,12 +39,6 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.1676
-   },
-   {
-    "coin": "XLMUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1053
    },
    {
     "coin": "OPUSDT",
@@ -81,12 +75,6 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.1976
-   },
-   {
-    "coin": "METUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.2178
    },
    {
     "coin": "CCUSDT",
@@ -147,18 +135,30 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.0779
+   },
+   {
+    "coin": "AEROUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.0779
+   },
+   {
+    "coin": "ENAUSDT",
+    "long": "mexc",
+    "short": "lighter",
+    "spread_in": 0.0748
    }
   ],
-  "scored_days": 51,
+  "scored_days": 52,
   "late_days": 18,
-  "total": -7.219369999999993e-05,
-  "total_2x": -0.0030971936999999996,
-  "total_3x": -0.0061221936999999995,
-  "total_close": 0.0008327062000000001,
-  "nw_t": -0.030784502139605853,
+  "total": -0.0006906327,
+  "total_2x": -0.0038806326999999995,
+  "total_3x": -0.007070632699999999,
+  "total_close": 0.0003310721000000001,
+  "nw_t": -0.3116943546751511,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-13"
+ "last_day": "2026-12-14"
 }

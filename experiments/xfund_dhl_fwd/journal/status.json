@@ -1,11 +1,11 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-13T01:23:19.725794+00:00",
+ "updated": "2026-12-14T01:21:12.065909+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.028,
-  "hyperliquid": 0.989
+  "deribit": 0.973,
+  "hyperliquid": 0.978
  },
  "data": {
   "deribit": {
@@ -16,10 +16,11 @@
   },
   "hyperliquid": {
    "files": 89,
-   "failed": 1,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "HBAR"
+    "FET",
+    "FIL"
    ]
   }
  },
@@ -59,12 +60,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.0763
-   },
-   {
-    "coin": "PONS",
-    "long": "hyperliquid",
-    "short": "deribit",
-    "spread_in": 0.5553
    },
    {
     "coin": "ETHFI",
@@ -149,18 +144,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1886
+   },
+   {
+    "coin": "APE",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.4018
    }
   ],
-  "scored_days": 21,
+  "scored_days": 22,
   "late_days": 2,
-  "total": 0.0044135403,
-  "total_2x": 0.0027335403,
-  "total_3x": 0.0010535402999999998,
-  "total_close": 0.0054441734,
-  "nw_t": 1.3105642281551082,
+  "total": 0.0042557891,
+  "total_2x": 0.0025057891,
+  "total_3x": 0.0007557890999999998,
+  "total_close": 0.005305018,
+  "nw_t": 1.2329291543617853,
   "max_drawdown": -0.0031335444000000004,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-13"
+ "last_day": "2026-12-14"
 }
