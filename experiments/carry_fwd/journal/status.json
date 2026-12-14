@@ -1,37 +1,37 @@
 {
- "last_scored_hour": "2026-12-13T19:00:00+00:00",
- "days_ticketed": 73,
+ "last_scored_hour": "2026-12-13T23:00:00+00:00",
+ "days_ticketed": 74,
  "BIN": {
   "coverage": {
    "symbols": 81,
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.21257239705216102,
+  "market_mean_apr_now": -0.21659496499271522,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4781782018811405,
+    "apr": 1.4931176544511497,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.700009172596765,
+    "apr": 0.6925497890309392,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.6491597968245818,
-    "spot": false
-   },
-   {
-    "symbol": "AKEUSDT",
-    "apr": 0.13275293119780449,
+    "apr": 0.66124981277729,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
     "apr": 0.10645589600850751,
+    "spot": false
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "apr": 0.08138648092526068,
     "spot": false
    }
   ],
@@ -50,7 +50,7 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 54,
+   "days": 55,
    "days_invested": 0,
    "total": 0.0,
    "total_2x": 0.0,
@@ -73,43 +73,43 @@
   },
   "held_now": [
    {
-    "symbol": "AKEUSDT",
-    "apr": 0.1321299969276879
-   },
-   {
     "symbol": "EVAAUSDT",
-    "apr": 0.7017733283525256
+    "apr": 0.6941083279707527
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4789800200014724
+    "apr": 1.4939450206414526
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.6613799990494348
    }
   ],
-  "market_mean_apr_now": -0.4699983251521621,
+  "market_mean_apr_now": -0.5129814198617187,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.4789800200014724,
+    "apr": 1.4939450206414526,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.7017733283525256,
+    "apr": 0.6941083279707527,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.648239998142041,
-    "spot": true
-   },
-   {
-    "symbol": "AKEUSDT",
-    "apr": 0.1321299969276879,
+    "apr": 0.6613799990494348,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
     "apr": 0.08115166470512729,
+    "spot": true
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "apr": 0.050734998474884684,
     "spot": true
    }
   ],
@@ -143,25 +143,25 @@
    }
   },
   "ontime": {
-   "days": 54,
-   "days_invested": 46,
-   "total": 0.011720073871396126,
-   "total_2x": 0.006180073924304965,
-   "total_3x": 0.0006400739772137574,
-   "total_spot5": 0.013270073871396088,
-   "total_r191_timing": 0.009996480942567013,
-   "funding": 0.00977139989308652,
-   "basis": 0.007488673925398924,
-   "cost": 0.0055399999470907,
-   "avg_open": 1.9645061728395061,
-   "ann": 0.07921901783443677,
-   "sharpe": 4.710694910437109,
-   "t_nw": 1.7670718041687217,
+   "days": 55,
+   "days_invested": 47,
+   "total": 0.011720573030869237,
+   "total_2x": 0.005820573087820065,
+   "total_3x": -7.942685522924263e-05,
+   "total_spot5": 0.013370573030869188,
+   "total_r191_timing": 0.00997216181643891,
+   "funding": 0.01011759989423602,
+   "basis": 0.0075029730796805395,
+   "cost": 0.005899999943048699,
+   "avg_open": 1.9856060606060606,
+   "ann": 0.07778198465940493,
+   "sharpe": 4.66605860267469,
+   "t_nw": 1.7777382812938842,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 46,
-    "mean": 0.00025478421459556796,
-    "hit": 0.6521739130434783,
+    "n": 47,
+    "mean": 0.0002493738942738136,
+    "hit": 0.6595744680851063,
     "worst": -0.001551788276204,
     "invalid_n": 0,
     "n_clusters": null,
