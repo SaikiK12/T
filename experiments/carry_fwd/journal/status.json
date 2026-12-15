@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-15T03:00:00+00:00",
+ "last_scored_hour": "2026-12-15T04:00:00+00:00",
  "days_ticketed": 75,
  "BIN": {
   "coverage": {
@@ -7,32 +7,32 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.5773869355818032,
+  "market_mean_apr_now": -0.5693470810748484,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.105822248973709,
+    "apr": 1.1009957352143829,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.31478816904079093,
+    "apr": 0.3205357026733206,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.2987987354996828,
+    "apr": 0.17390911427355604,
+    "spot": false
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "apr": 0.1071165504193535,
     "spot": false
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.09968514750146559,
+    "apr": 0.10580619734658589,
     "spot": false
-   },
-   {
-    "symbol": "HYPEUSDT",
-    "apr": 0.09301538111458285,
-    "spot": true
    }
   ],
   "replay": {
@@ -74,42 +74,42 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.30222000139474403
+    "apr": 0.17592999891955213
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1049766645131363
+    "apr": 1.0995016653153775
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.30951999943984754
+    "apr": 0.31475166654975817
    }
   ],
-  "market_mean_apr_now": -0.6714285530046458,
+  "market_mean_apr_now": -0.6615016592217178,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1049766645131363,
+    "apr": 1.0995016653153775,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.30951999943984754,
+    "apr": 0.31475166654975817,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.30222000139474403,
+    "apr": 0.17592999891955213,
     "spot": true
    },
    {
     "symbol": "BLESSUSDT",
-    "apr": 0.09940166424409351,
+    "apr": 0.10548499742374892,
     "spot": true
    },
    {
-    "symbol": "HYPEUSDT",
-    "apr": 0.09319666468854848,
+    "symbol": "MMTUSDT",
+    "apr": 0.0902766644746104,
     "spot": true
    }
   ],
