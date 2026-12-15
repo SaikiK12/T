@@ -300,3 +300,114 @@ Counts are from the scan above.
 9. **Docs with no inbound references.** None. All 75 root docs/reviews files have at least one referrer, and all 75 are linked from README.md. docs/reviews has no README of its own.
 
 Recommendation: do Phase 0 and Phase 1 first. Both are small, and they remove the two broken code guards. Phase 2 is the 33-file docs move. Phase 3 (57 reviews) needs an owner decision because it touches 106 files. Nothing in the NEVER list should move until its frozen PREREG or workflow changes, which the rules forbid.
+
+## 2026-12-15: measured (which tree makes facts fastest to find)
+
+The owner, 2026-12-15 (ledger, verbatim): "Continue and so have an agent or multiples that find the emprically best
+structure for the repo T". Plan, amendments and pre-mortem:
+[structure_bench_prereg.md](room_20261215/structure_bench_prereg.md). The tasks, answers, scorer, scores, every
+scoring variant (`structure_bench_score_out.txt`) and the critic's report with its full hand check
+([critic_structure_bench.md](room_20261215/critic_structure_bench.md)) are beside it.
+
+### Numbers first
+- **Design.** Each arm got 2 replicates of 3 batches × 13 tasks, one cold Haiku navigator per (arm, replicate, batch):
+  18 runs and 78 task runs per arm. After the voids and the two dropped tasks below, 59 task runs are paired across
+  the three arms.
+- **Metric.** "Calls" counts the tool calls between a navigator's task markers. Strict scoring counts 15 for an
+  answer that fails the key, and the key needs the cited file to be the key's file.
+
+| Arm | What it is | Mean calls, strict | Δ vs A0, Wilcoxon p | Raw calls per task | Answered in ≤ 2 calls (right or wrong / right) | Success: strict / hand check |
+|---|---|---|---|---|---|---|
+| A0 | the tree at HEAD | 3.29 | | 2.03 | 78% / 73% | 53 / 58 of 59 |
+| A1 | A0 + a generated root INDEX.md (486 pages, one line each) | 3.83 | +16%, p 0.82 | 2.05 | 71% / 63% | 51 / 58 |
+| A2 | A0 with 190 room reports and step-back notes moved into the flat `docs/archive/` | 3.20 | −3%, p 0.33 | 1.97 | 76% / 73% | 53 / 57 |
+
+- **By replicate (strict).**
+  - Replicate 1: A1 −1%, A2 −24% (p 0.095), on 24 pairs.
+  - Replicate 2: A1 +32%, A2 +17% (A0 2.94 calls), on 35 pairs.
+  - Replicate 2 is the only one run after every rule below was written.
+- **Run totals of search calls.** This is the check, fixed before replicate 2, that does not depend on the markers. Over
+  6 cells:
+  - A0 183;
+  - A1 184 (+1%, lower in 3 of 6);
+  - A2 163 (−11%, lower in 5 of 6).
+  - Replicate 2 alone: A0 79, A1 85, A2 82.
+  - Dropping the cell where A0's markers failed (replicate 1, batch 2), the five remaining cells sum to A0 139 and A2
+    129 (−7%).
+- **Power.** For a 15% effect at 80% power, about 700 paired tasks would be needed. The 90% t-intervals are −37% to
+  +32% of A0's mean for A2 and −19% to +52% for A1. They treat tasks as independent. The tasks of one run share a
+  navigator, so the true intervals are wider.
+- **What the navigators used.**
+  - 65 of the 530 counted calls listed folders or found files by name (ls, find, tree, Glob: 0-12 per run).
+  - A1's navigators opened INDEX.md 5 times in 6 runs.
+  - The rest is grep, and reads of the lines it found.
+  - The PREREG's amendment says "0-2 per run" for replicate 1. That count missed `cd … && ls` and piped `find`.
+- **Mechanism check (written before replicate 2's answers were read).** The raw-call difference was measured on the 55
+  paired tasks whose answer file no arm moved. It is +0.02 for A1 and −0.07 for A2, against A0's 2.04.
+
+### What changed after the first look, and what it does to the verdict
+- **The void rule came after the first scoring.** A0's replicate-1 batch-2 navigator stopped echoing task markers after
+  its second task. In replicate 1 the scorer counted a missing marker as 15 calls. With the original keys, that
+  printout gave A1 −39% (Wilcoxon p 0.006) and A2 −52% (p < 0.001). It is reproduced as the last block of
+  `structure_bench_score_out.txt` (`--orig-keys --keep-void --rep 1`). I then wrote amendment 2:
+  - an unmarked task is void;
+  - so is the marked task before it, which absorbed its calls;
+  - a void drops that task from every arm's pairing.
+- **Counterfactual without voids (both replicates).**
+  - A1 −24% (p 0.089) and A2 −35% (p 0.012), with success 66 for A0, 62 for A1 and 65 for A2 of 74.
+  - A2 would then pass the rule's first three conditions.
+  - That count is impossible. The failed run made 42 search calls for its 13 tasks, and no-void scoring charges its 11
+    unmarked tasks, and the task before them, 15 each. That is more than four times what the run spent.
+  - The run totals, which need no markers, give A2 −11%.
+- **Three runs lost markers:**
+  - A0 replicate 1 batch 1 (F11);
+  - A0 replicate 1 batch 2 (11 tasks);
+  - A2 replicate 2 batch 1 (B4).
+- **Key changes, also after the first look.**
+  - Dropped: A4 (two forward tests of passive limit orders exist) and D3 (two provenance files list an hourly Binance
+    klines folder).
+  - D1 is scored on the answer alone, because `.gitignore:9` is the primary record.
+  - G2 also accepts "tick".
+  - With the original keys the pooled result is the same: A1 +12%, A2 −2%.
+- **Not in the plan as written.** Amendment 1 says 36 tasks in batches of 12. I added G1-G3 (questions on three files
+  that A2 moves) after writing it and before the first navigator started. Batches became 13, and the PREREG never
+  said so. Replicate 2's prompt adds one sentence in every arm ("A question without its echo line is void, so never
+  skip it").
+- **Six answers came with 0 calls** (A0 2, A1 1, A2 3). Those navigators answered from what an earlier task in the
+  same batch had shown them.
+- **Strict scoring against the hand check.** The critic hand-checked all 177 answers.
+  - The strict rule fails correct answers that cite another page stating the same fact. A0 has five such false fails,
+    A1 seven and A2 four.
+  - The lenient score passes two of A2's misses (F13 on "no", B5 on a nearby line).
+  - The hand-corrected primary metric, as a sensitivity: A0 2.20, A1 2.25 (+2%), A2 2.32 (+5%).
+
+### Decision (the PREREG's rule)
+- **No arm qualifies, and the tree stays as it is.** None is 15% lower with p < 0.10 on the primary metric.
+- **The index is not kept.** On the strict metrics, A1 is worse in calls and in success. On the hand check it ties A0
+  in success and is 2% worse in calls. The rule keeps a free change only when it is no worse on both.
+- **A2 also fails the rule's fourth condition as built.** Its moves leave 9 new broken links: 7 in the append-only
+  LESSONS.md, which cannot be rewritten, and 2 folder links.
+- **Label: underpowered** (the PREREG's word, since the n needed is far above 90). No effect is resolved. The
+  intervals allow a third or more either way. The only replicate run under fixed rules shows no gain for either
+  candidate.
+
+### What the misses look like (not tested as a cause)
+- **Four hand-confirmed misses in the 177 non-void answers:**
+  - A1 replicate 2, A5: the 64-trial announcement test instead of the 26-trial drift test;
+  - A0 replicate 2, F3: "not found", because the "sixth dated reflection" is titled a self-review;
+  - A2 replicate 2, F13: "not found";
+  - A2 replicate 2, B5: "not found as stated", with the right number beside it.
+- **Two of the four come from a question whose words differ from the page's title.** That is a content question, and
+  no arm varied content. It is a hypothesis for a next benchmark, not a result.
+
+### Blind zones
+- **Haiku, cold, with grep.** I navigate warm, and after a compression somewhere in between. A human, or an agent
+  without grep, may depend on the tree more. Nothing here measured that.
+- **One author wrote all 39 tasks.**
+- **No .git in the copies,** so `git log --follow` could not find moved files.
+- **The usage mining** is in `structure_bench_usage_counts.txt`, section 3:
+  - 34 missing paths in 4,577 navigation-class Bash calls (0.7%);
+  - 8 no-match or read errors in 504 Read, Grep and Glob calls, across this session's transcripts;
+  - 9 of 48 failed-path events name a file whose name is in the repo today, moved or created since; a move causes the
+    first kind.
+  - A failure rate is not a search cost, and this mining did not measure search cost.

@@ -1,0 +1,245 @@
+## 1. Tool-call counts (all tool_use blocks)
+
+main: total tool calls 7150
+| Bash | 5686 |
+| Write | 328 |
+| Agent | 224 |
+| Edit | 170 |
+| TaskUpdate | 105 |
+| ToolSearch | 84 |
+| Read | 64 |
+| TaskCreate | 61 |
+| WebSearch | 58 |
+| ReadNotifications | 56 |
+| mcp__github__add_issue_comment | 40 |
+| Artifact | 33 |
+| mcp__plugin_patchright_patchright__browser_navigate | 23 |
+| mcp__github__actions_list | 21 |
+| mcp__claude-code-remote__send_later | 19 |
+| mcp__plugin_patchright_patchright__browser_evaluate | 19 |
+| Monitor | 16 |
+| SendMessage | 15 |
+| mcp__plugin_patchright_patchright__browser_get_text | 13 |
+| mcp__github__issue_read | 11 |
+| mcp__claude-code-remote__update_trigger | 10 |
+| Grep | 10 |
+| TaskStop | 8 |
+| WebFetch | 7 |
+| mcp__github__actions_run_trigger | 7 |
+
+sub: total tool calls 6133
+| Bash | 3900 |
+| WebFetch | 588 |
+| WebSearch | 475 |
+| Read | 361 |
+| SubagentHandback | 218 |
+| Edit | 210 |
+| Write | 170 |
+| ToolSearch | 82 |
+| Grep | 67 |
+| mcp__claude-code-remote__read_documentation | 15 |
+| mcp__claude-code-remote__SubagentHandback | 8 |
+| TaskStop | 8 |
+| mcp__claude-code-remote__create_session | 7 |
+| mcp__claude-code-remote__archive_session | 6 |
+| mcp__claude-code-remote__send_message | 6 |
+| mcp__claude-code-remote__interrupt_session | 3 |
+| mcp__Claude_Docs__batch | 2 |
+| mcp__claude-code-remote__list_events | 1 |
+| Mcp__claude-code-remote__fetch_placeholder | 1 |
+| mcp__claude-code-remote__subscribe_pr_activity | 1 |
+| bash | 1 |
+| Glob | 1 |
+| mcp__claude-code-remote__list_repos | 1 |
+| Mcp__Claude_Docs__read | 1 |
+
+### Bash command classes
+
+main Bash total 5686: {'nav': 2448, 'git': 399, 'python': 1584, 'other': 1255}
+top first-words: [('python', 1257), ('sed', 841), ('grep', 818), ('git', 399), ('python3', 327), ('cat', 310), ('ls', 302), ('timeout', 228), ('for', 211), ('test', 171), ('tail', 126), ('mkdir', 111), ('head', 78), ('date', 69), ('curl', 48)]
+
+sub Bash total 3900: {'nav': 2129, 'git': 70, 'python': 483, 'other': 1218}
+top first-words: [('sed', 642), ('grep', 624), ('cat', 475), ('for', 322), ('python3', 302), ('ls', 203), ('python', 181), ('mkdir', 172), ('test', 148), ('echo', 127), ('curl', 125), ('wc', 111), ('head', 79), ('git', 70), ('pdftotext', 43)]
+
+## 2. Read targets (Read tool, successful calls)
+successful Reads by group: {'main': 63, 'sub': 357} | excluded (restricted folders, count only): 0
+
+Top-level folder (group, folder, n):
+| main | OUTSIDE | 21 |
+| main | docs | 17 |
+| main | experiments | 12 |
+| main | scripts | 9 |
+| main | tests | 3 |
+| main | lab | 1 |
+| sub | OUTSIDE | 133 |
+| sub | experiments | 95 |
+| sub | docs | 60 |
+| sub | scripts | 34 |
+| sub | registry | 18 |
+| sub | tests | 8 |
+| sub | research | 2 |
+| sub | lab | 2 |
+| sub | engine | 2 |
+| sub | data | 1 |
+| sub | (repo root file) | 1 |
+| sub | .github | 1 |
+
+docs/ subfolder (group, sub, n):
+| main | reviews | 13 |
+| main | methods | 3 |
+| main | guides | 1 |
+| sub | reviews | 53 |
+| sub | methods | 4 |
+| sub | docs root | 2 |
+| sub | strategies | 1 |
+
+40 most-read files (all groups; excl. restricted):
+| 151 | OUTSIDE:tmp/claude-0 |
+| 10 | registry/methods.csv |
+| 7 | registry/rounds.csv |
+| 5 | experiments/stockperp_gap_v1/PREREG.md |
+| 5 | experiments/stable_failure_v1/DRAFT.md |
+| 4 | docs/methods/pendle_pt.md |
+| 4 | scripts/run_pendle_pt.py |
+| 4 | experiments/pendle_pt_v1/DRAFT.md |
+| 4 | scripts/live_paper_trader.py |
+| 3 | scripts/forward_gatefill.py |
+| 3 | experiments/carry_reselect_v1/PREREG.md |
+| 3 | docs/reviews/repo_audit_plan_20261208.md |
+| 3 | scripts/run_stable_failure.py |
+| 3 | tests/test_run_stable_failure.py |
+| 3 | docs/reviews/yields_20261203.md |
+| 3 | experiments/xfund_eea_v1/FINDINGS.md |
+| 2 | OUTSIDE:root/.claude |
+| 2 | docs/reviews/self_review_20261130.md |
+| 2 | docs/reviews/reflection_20261201_quants.md |
+| 2 | experiments/gap_breadth_ext_v1/FINDINGS.md |
+| 2 | docs/methods/carry.md |
+| 2 | scripts/run_carry_reselect.py |
+| 2 | tests/test_carry_reselect.py |
+| 2 | experiments/maker_exec_v1/PREREG.md |
+| 2 | scripts/run_stockperp_gap.py |
+| 2 | docs/reviews/lst_discount_count_20261208.md |
+| 2 | scripts/run_pendle_pt_fix.py |
+| 2 | tests/test_run_pendle_pt_fix.py |
+| 2 | experiments/pendle_pt_fix_v1/DRAFT.md |
+| 2 | docs/reviews/mechanism_map.md |
+| 2 | experiments/passive_kraken_v1/FINDINGS.md |
+| 2 | experiments/gatefill_fwd/FINDINGS.md |
+| 2 | experiments/maker_latency_v1/FINDINGS.md |
+| 2 | docs/reviews/room_20261202/reader_crypto_optflow.md |
+| 2 | experiments/pendle_pt_v1/power_sim.py |
+| 2 | docs/GATES.md |
+| 2 | experiments/gap_breadth_v1/FINDINGS.md |
+| 2 | experiments/gap_breadth_ext_v1/PREREG.md |
+| 2 | experiments/gap_breadth_v1/PREREG.md |
+| 2 | experiments/pendle_pt_v1/PREREG.md |
+
+### Bash read-like targets (cat/head/tail/sed -n first token resolving to a repo path)
+| main | docs | 348 |
+| main | scripts | 216 |
+| main | experiments | 169 |
+| main | registry | 72 |
+| main | lab | 69 |
+| main | tests | 35 |
+| main | .github | 18 |
+| main | research | 17 |
+| main | templates | 5 |
+| main | engine | 2 |
+| main | .githooks | 1 |
+| sub | docs | 210 |
+| sub | experiments | 128 |
+| sub | scripts | 110 |
+| sub | registry | 46 |
+| sub | lab | 37 |
+| sub | tests | 12 |
+| sub | research | 12 |
+| sub | .github | 3 |
+| sub | engine | 2 |
+| sub | dashboard | 1 |
+
+## 3. Failed lookups
+calls (denominator: Read, Grep, Glob, nav-class Bash), failures by kind:
+| main | Bash | calls 2448 |
+| main | Glob | calls 1 |
+| main | Grep | calls 10 |
+| main | Read | calls 64 |
+| sub | Bash | calls 2129 |
+| sub | Glob | calls 1 |
+| sub | Grep | calls 67 |
+| sub | Read | calls 361 |
+| main | Bash | missing-path | 15 | rate 0.006 |
+| main | Grep | no-match | 1 | rate 0.100 |
+| main | Read | read-error-other | 1 | rate 0.016 |
+| sub | Bash | missing-path | 19 | rate 0.009 |
+| sub | Grep | no-match | 2 | rate 0.030 |
+| sub | Read | read-error-other | 4 | rate 0.011 |
+
+Failed Grep no-match for path-only failures: Read tool missing-path errors total 0
+
+40 most frequent failed paths (rel. to repo where possible):
+| 4 | OUTSIDE:tmp/claude-0 |
+| 3 | lab/checks.py |
+| 3 | registry/rounds.csv |
+| 2 | data/binance_spot |
+| 2 | arxiv_0903.2428.txt |
+| 2 | data/binance_options |
+| 1 | OUTSIDE:root/.config |
+| 1 | engine/target/release/qx |
+| 1 | CLAUDE.md |
+| 1 | .claude |
+| 1 | scripts/check_data_provenance.py |
+| 1 | lab/provenance.py |
+| 1 | zerofees.html |
+| 1 | data/macro |
+| 1 | data/coinbase |
+| 1 | data/klines_1m/ |
+| 1 | engine/*.py |
+| 1 | corpus/*.txt |
+| 1 | mover.py |
+| 1 | mover2.py |
+| 1 | plan_moves.py |
+| 1 | docs/methods/ |
+| 1 | docs/methods/gex.md |
+| 1 | data/usdt_mints |
+| 1 | data/kraken_mk3 |
+| 1 | data/mexc_tradfi |
+| 1 | docs/reviews/december_reads/R527_2026-12-15.json |
+| 1 | scripts/__init__.py |
+| 1 | reading |
+| 1 | data/unlocks/2026-10-20 |
+| 1 | data/unlocks |
+| 1 | .scratch_none |
+| 1 | unlocks |
+| 1 | docs/reviews/label_caveats.md |
+| 1 | data/deribit_chain |
+| 1 | experiments/xfund_v2 |
+| 1 | docs/reviews/room_20261130/critic_r532.md |
+| 1 | data/hyperliquid/vaults |
+
+Wrong-folder check (failed path basename exists in repo today via git ls-files):
+{'no-same-basename': 39, 'exists-today': 9} of failed-path events 48
+
+## 4. Search effort per located file (subagents)
+subagents with >=1 successful Read: 78 | subagents with any nav call: 178 | of total subagents 223
+nav calls BEFORE first successful Read (per subagent with a Read): n=78 median=0.00 mean=0.79
+total nav calls per successful Read (per subagent with a Read): n=78 median=1.00 mean=3.02
+pooled subagents: nav calls 902 successful Reads 357 ratio 2.53
+main session: nav calls 1136 successful Reads 63 ratio 18.03
+
+## 5. Natural experiment (calls touching docs/)
+| W0 before 12-09 23:00 | docs-touching nav calls n=1674 | failed 9 rate 0.005 | successful docs Reads n=77 | nav per docs Read 9.92 |
+| W1 12-09 23:00 to 12-14 21:00 | docs-touching nav calls n=85 | failed 0 rate 0.000 | successful docs Reads n=0 | nav per docs Read None |
+| transition 12-14 21:00-23:00 (excluded) | no calls |
+| W2 after 12-14 23:00 | docs-touching nav calls n=50 | failed 1 rate 0.020 | successful docs Reads n=0 | nav per docs Read None |
+
+All-calls (not docs-restricted) failed rate by window, nav calls only:
+| W0 before 12-09 23:00 | nav-class calls 4811 | failed 39 | successful Reads 416 |
+| W1 12-09 23:00 to 12-14 21:00 | nav-class calls 171 | failed 1 | successful Reads 4 |
+| transition 12-14 21:00-23:00 (excluded) | nav-class calls 0 | failed 0 | successful Reads 0 |
+| W2 after 12-14 23:00 | nav-class calls 99 | failed 2 | successful Reads 0 |
+
+## 6. Root-level clutter (listing of repo root or docs/)
+listing calls by group and target: Counter({('sub', 'root'): 15, ('main', 'root'): 8, ('main', 'docs'): 3, ('sub', 'docs'): 2})
+next call after a listing (top 12): [('Bash nav', 15), ('Bash other', 7), ('Edit', 1), ('mcp__claude-code-remote__resolve_project_session', 1), ('Bash python', 1), ('Bash git', 1), ('Read data', 1), ('Read OUTSIDE', 1)]
+listing calls total 28

@@ -1,0 +1,524 @@
+[
+ {
+  "id": "A1",
+  "kind": "A",
+  "question": "In the test that picked the best of six family books by discovery t-stat, what did that pick earn per day in validation?",
+  "answer_path": "experiments/hvrev_v1/FINDINGS.md",
+  "answer_line": 3,
+  "answer_quote": "-58.6 bp/day in validation (t -2.37)",
+  "accept": [
+   "-58.6",
+   "58.6"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "A2",
+  "kind": "A",
+  "question": "On Binance perps 2021-2026, what did the test of whether top-decile days of the market-wide funding level predict next-period moves conclude?",
+  "answer_path": "experiments/carrycrash_v1/FINDINGS.md",
+  "answer_line": 3,
+  "answer_quote": "Verdict: NULL, with the sign reversed.",
+  "accept": [
+   "sign reversed",
+   "NULL"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "A3",
+  "kind": "A",
+  "question": "What verdict did the order-flow imbalance test on high-frequency data reach by its frozen rule, run on 2026-11-30?",
+  "answer_path": "experiments/hft_ofi_v1/FINDINGS.md",
+  "answer_line": 3,
+  "answer_quote": "**Verdict: BELOW_TAKER_COST** by the frozen rule.",
+  "accept": [
+   "BELOW_TAKER_COST",
+   "below taker cost"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "A4",
+  "kind": "A",
+  "question": "What verdict did the forward test of passive limit-order executions reach under its frozen reading rule?",
+  "answer_path": "experiments/gatefill_fwd/FINDINGS.md",
+  "answer_line": 3,
+  "answer_quote": "**Verdict: MAKER_ROUTE** by the frozen reading rule",
+  "accept": [
+   "MAKER_ROUTE",
+   "maker route"
+  ],
+  "difficulty": "easy",
+  "dropped": "two right answers (amendment 2)"
+ },
+ {
+  "id": "A5",
+  "kind": "A",
+  "question": "How many trials and decisions did the test of whether price keeps moving after scheduled news run, and was it powered?",
+  "answer_path": "experiments/eventdrift_v1/FINDINGS.md",
+  "answer_line": 3,
+  "answer_quote": "Verdict: NULL (gate 0), 26 trials, 2 decisions, underpowered.",
+  "accept": [
+   "26 trials",
+   "26",
+   "underpowered"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "B1",
+  "kind": "B",
+  "question": "Does a round that finds nothing still get a registry row, and what must that row carry?",
+  "answer_path": "AGENTS.md",
+  "answer_line": 37,
+  "answer_quote": "Every round gets a registry row with its trial count, even when it finds nothing.",
+  "accept": [
+   "trial count",
+   "yes"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "B2",
+  "kind": "B",
+  "question": "What is the largest share of the full Kelly stake the lab allows for a single trade?",
+  "answer_path": "CLAUDE.md",
+  "answer_line": 228,
+  "answer_quote": "Stake at most half Kelly",
+  "accept": [
+   "half",
+   "moiti\u00e9"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "B3",
+  "kind": "B",
+  "question": "How late can an hour be computed and still count as on time?",
+  "answer_path": "docs/GATES.md",
+  "answer_line": 26,
+  "answer_quote": "every hour computed within 60 minutes",
+  "accept": [
+   "60 minutes",
+   "60"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "D1",
+  "kind": "D",
+  "question": "Is the downloaded data folder tracked in the repository?",
+  "answer_path": "docs/DATA_SOURCES.md",
+  "answer_line": 3,
+  "answer_quote": "`data/` is gitignored. The comparison with other projects' data is in",
+  "accept": [
+   "gitignored",
+   "ignored",
+   "not tracked",
+   "no"
+  ],
+  "difficulty": "easy",
+  "any_path": true
+ },
+ {
+  "id": "D2",
+  "kind": "D",
+  "question": "How far back does the public funding history from Kraken's futures API go?",
+  "answer_path": "docs/DATA_SOURCES.md",
+  "answer_line": 28,
+  "answer_quote": "The public funding history goes back one year only.",
+  "accept": [
+   "one year",
+   "1 year",
+   "a year"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "B4",
+  "kind": "B",
+  "question": "What leverage ceiling do the frozen PREREG pass terms set for the stake the lab proposes at the end of 2026?",
+  "answer_path": "docs/reviews/december_decision_20261125.md",
+  "answer_line": 11,
+  "answer_quote": "leverage at most 2.5). This file chooses inside that ceiling and can only be stricter.",
+  "accept": [
+   "2.5"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "B5",
+  "kind": "B",
+  "question": "At what loss, as a share of the stake, is the first stake closed?",
+  "answer_path": "docs/reviews/december_decision_20261125.md",
+  "answer_line": 59,
+  "answer_quote": "the stake is closed at a 25% loss of the stake",
+  "accept": [
+   "25%",
+   "25 %",
+   "25 percent"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "F1",
+  "kind": "F",
+  "question": "For whether the gap books become correlated in crash months, what average pairwise correlation did the lab measure?",
+  "answer_path": "docs/reviews/open_questions.md",
+  "answer_line": 15,
+  "answer_quote": "0.35 on average; H1 (>0.6) not supported.",
+  "accept": [
+   "0.35"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "F2",
+  "kind": "F",
+  "question": "How many reviewers read the R527 look-1 result before it reached the owner, per the 2026-12-15 record?",
+  "answer_path": "docs/reviews/room_20261215/critic_r527.md",
+  "answer_line": 3,
+  "answer_quote": "Two Haiku critics read `experiments/gap_combo3_fast/FINDINGS.md` before it reached the owner.",
+  "accept": [
+   "two",
+   "2"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "B6",
+  "kind": "B",
+  "question": "Which addendum's method gives the lower bound on P(null) for a pass exactly at the bar, and which test distribution does it use?",
+  "answer_path": "docs/reviews/room_20261215/floor_check.txt",
+  "answer_line": 1,
+  "answer_quote": "Harvey SD-MBF floor on P(null) for a pass exactly at the bar (addendum 2026-11-26b method)",
+  "accept": [
+   "2026-11-26b",
+   "11-26b",
+   "Student t",
+   "Student-t"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F3",
+  "kind": "F",
+  "question": "How many rounds did the lab's sixth dated reflection of 2026-12-09 decide, and was any a money pass?",
+  "answer_path": "docs/reviews/self_review_20261209.md",
+  "answer_line": 1,
+  "answer_quote": "fifteen decided rounds, no money pass",
+  "accept": [
+   "fifteen",
+   "15",
+   "no money pass"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "F4",
+  "kind": "F",
+  "question": "How many family trials are counted for carry claims on the 2026-11-30 live-claim check?",
+  "answer_path": "docs/reviews/haircut_20261130.md",
+  "answer_line": 5,
+  "answer_quote": "carry | 7.05 | 1203 | 4.10 | yes | yes",
+  "accept": [
+   "1203",
+   "1,203"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F5",
+  "kind": "F",
+  "question": "After the 2026-12-01 correction of the pass shares by strategy group, how many chart-pattern decided tests passed, out of how many?",
+  "answer_path": "docs/reviews/family_ledger.md",
+  "answer_line": 5,
+  "answer_quote": "charts 0 of 20, options 0 of 14, micro, portfolio and vaults 0%",
+  "accept": [
+   "0 of 20",
+   "0/20"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F6",
+  "kind": "F",
+  "question": "According to the method dossier started on 2026-12-09, which register row and method id was it started for?",
+  "answer_path": "docs/methods/pendle_pt.md",
+  "answer_line": 3,
+  "answer_quote": "for register row GE2 and method M508",
+  "accept": [
+   "GE2",
+   "M508"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "F7",
+  "kind": "F",
+  "question": "On the perpetual-futures funding method dossier, how many of the decided tests passed their frozen rule, and out of how many?",
+  "answer_path": "docs/methods/carry.md",
+  "answer_line": 3,
+  "answer_quote": "16 of its 29 decided tests passed their",
+  "accept": [
+   "16 of 29",
+   "16 of its 29",
+   "16"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "F8",
+  "kind": "F",
+  "question": "In the page on getting everything back without the assistant, which section marks the commands that need a key?",
+  "answer_path": "docs/guides/HANDOVER.md",
+  "answer_line": 5,
+  "answer_quote": "except the two marked in section 6, and nothing here places an order.",
+  "accept": [
+   "section 6",
+   "6"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "F9",
+  "kind": "F",
+  "question": "Against which repository commit was the procedure for the lab's recurring jobs last reviewed, and on what date?",
+  "answer_path": "docs/guides/SCHEDULED_CHECKS.md",
+  "answer_line": 10,
+  "answer_quote": "Current procedure reviewed **2026-11-04**, against repository commit `99e9ba1`.",
+  "accept": [
+   "99e9ba1",
+   "2026-11-04"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "D3",
+  "kind": "D",
+  "question": "Which provenance file belongs to the hourly Binance klines folder?",
+  "answer_path": "registry/data_manifest.csv",
+  "answer_line": 3,
+  "answer_quote": "data/klines_1h,REFETCH,python -m lab.data build klines 1h,docs/provenance/klines_1h.json",
+  "accept": [
+   "docs/provenance/klines_1h.json",
+   "klines_1h.json"
+  ],
+  "difficulty": "medium",
+  "dropped": "two right answers (amendment 2)"
+ },
+ {
+  "id": "D4",
+  "kind": "D",
+  "question": "When was the provenance record for the futures-venue download holding about 418 files written?",
+  "answer_path": "docs/provenance/kraken_hist.json",
+  "answer_line": 5,
+  "answer_quote": "\"recorded_utc\": \"2026-10-21T02:44:17Z\",",
+  "accept": [
+   "2026-10-21"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "F10",
+  "kind": "F",
+  "question": "Which kinds of result does the 2026-11-03 equations workbench note say it contains none of?",
+  "answer_path": "research/discovery/README.md",
+  "answer_line": 3,
+  "answer_quote": "Engineering workbench, 2026-11-03. No market fit, forecast result, PnL or",
+  "accept": [
+   "market fit",
+   "forecast",
+   "PnL"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F11",
+  "kind": "F",
+  "question": "On what date was the note on why fast firms win written?",
+  "answer_path": "docs/archive/INFRA_GAP.md",
+  "answer_line": 3,
+  "answer_quote": "Written by Claude on 2026-11-09 for the edge loop",
+  "accept": [
+   "2026-11-09",
+   "11-09"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F12",
+  "kind": "F",
+  "question": "How many days of paper trading does a book with Sharpe 1.5 need for 80% power, per the archived note on what paper trading can prove?",
+  "answer_path": "docs/archive/EDGE_SCOREBOARD.md",
+  "answer_line": 23,
+  "answer_quote": "A Sharpe-1.5 book needs about 1,000 days for 80% power",
+  "accept": [
+   "1,000",
+   "1000"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "F13",
+  "kind": "F",
+  "question": "Does MEXC's futures interface offer a sandbox or test environment for orders?",
+  "answer_path": "docs/archive/OPERATIONAL_API_RISK.md",
+  "answer_line": 11,
+  "answer_quote": "it does not offer a sandbox or test environment",
+  "accept": [
+   "no",
+   "does not",
+   "not offer"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "D5",
+  "kind": "D",
+  "question": "What naming pattern must a new note follow when it is added to the index of received sources?",
+  "answer_path": "research/intake/README.md",
+  "answer_line": 10,
+  "answer_quote": "name them `<topic>_<yyyymmdd>.md` and add a row to the index below.",
+  "accept": [
+   "yyyymmdd",
+   "<topic>_<yyyymmdd>.md"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "D6",
+  "kind": "D",
+  "question": "What did the owner ask the lab to avoid concluding about trading costs on 2026-11-16?",
+  "answer_path": "research/intake/fee_map_20261116.md",
+  "answer_line": 3,
+  "answer_quote": "not to conclude that fees kill everything, but to find a method that beats them.",
+  "accept": [
+   "kill everything",
+   "beats them"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "C1",
+  "kind": "C",
+  "question": "Which script grades the probabilities the lab wrote down once outcomes are known?",
+  "answer_path": "scripts/score_forecasts.py",
+  "answer_line": 1,
+  "answer_quote": "Score the lab's written probability forecasts",
+  "accept": [
+   "scripts/score_forecasts.py",
+   "score_forecasts"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "C2",
+  "kind": "C",
+  "question": "Which script reports how late each hour's signal was computed after its bar closed?",
+  "answer_path": "scripts/forward_lag.py",
+  "answer_line": 1,
+  "answer_quote": "how long after each hour's bar closed R200 computed its signal",
+  "accept": [
+   "scripts/forward_lag.py",
+   "forward_lag"
+  ],
+  "difficulty": "easy"
+ },
+ {
+  "id": "C3",
+  "kind": "C",
+  "question": "Which script computes what share of investable money a growth-optimal rule would commit, allowing for a venue failure?",
+  "answer_path": "scripts/stake_kelly.py",
+  "answer_line": 1,
+  "answer_quote": "How much of the owner's investable money a design-gap stake should take",
+  "accept": [
+   "scripts/stake_kelly.py",
+   "stake_kelly"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "E1",
+  "kind": "E",
+  "question": "When the lab ran four sessions at once, what did the account's usage window do?",
+  "answer_path": "docs/LESSONS.md",
+  "answer_line": 85,
+  "answer_quote": "At 22:52 the account's 5-hour usage limit stopped all four sessions.",
+  "accept": [
+   "stopped all four",
+   "all four",
+   "usage limit",
+   "5-hour"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "E2",
+  "kind": "E",
+  "question": "What did the lab learn about a rule written as a table with addenda?",
+  "answer_path": "docs/LESSONS.md",
+  "answer_line": 21,
+  "answer_quote": "A rule written as a table plus addenda is read as its last state",
+  "accept": [
+   "last state",
+   "its last state"
+  ],
+  "difficulty": "medium"
+ },
+ {
+  "id": "E3",
+  "kind": "E",
+  "question": "On 2026-11-25 at 17:36, which Greeks besides gamma did the user name in that message?",
+  "answer_path": "docs/OWNER_LEDGER.md",
+  "answer_line": 120,
+  "answer_quote": "le gamma mais vamma ou vanna je crois",
+  "accept": [
+   "vanna",
+   "vamma",
+   "vomma"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "G1",
+  "kind": "F",
+  "question": "What status did the 2026-12-03 room report on money-market and bond-index flows reachable from a French account give itself, and how many candidate mechanisms did it bring?",
+  "answer_path": "docs/reviews/room_20261203/scout_rates_plumbing.md",
+  "answer_line": 3,
+  "answer_quote": "Status: PARTIAL. Three candidate mechanisms with a primary source each.",
+  "accept": [
+   "PARTIAL"
+  ],
+  "difficulty": "hard"
+ },
+ {
+  "id": "G2",
+  "kind": "E",
+  "question": "In the material gathered for the organisation review of 2026-11-16, what did the owner ask to stop because they went through their emails?",
+  "answer_path": "docs/reviews/stepback_20261116/FACTS.md",
+  "answer_line": 7,
+  "answer_quote": "Stop those ticks that went through my mails",
+  "accept": [
+   "ticks",
+   "tick"
+  ],
+  "difficulty": "hard",
+  "accept_orig": [
+   "ticks"
+  ]
+ },
+ {
+  "id": "G3",
+  "kind": "F",
+  "question": "When a reviewer checked the 2026-12-01 count of false negatives, how many unique lane names did it extract from the three class lists?",
+  "answer_path": "docs/reviews/room_20261201/critic_miss_audit.md",
+  "answer_line": 9,
+  "answer_quote": "126 unique, no overlap",
+  "accept": [
+   "126"
+  ],
+  "difficulty": "hard"
+ }
+]

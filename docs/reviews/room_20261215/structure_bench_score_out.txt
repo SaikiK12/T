@@ -1,0 +1,78 @@
+######## structure_bench_score.py structure_bench_runs.json 
+--- scoring: calls
+A0: tasks 59, success 53, mean calls 3.29, median 2.0
+A1: tasks 59, success 51, mean calls 3.83, median 2.0 | vs A0: mean diff +0.54 (+16%), sign p 0.939, Wilcoxon p 0.821, SD of diff 5.40, n for 15% at 80% power ~742
+A2: tasks 59, success 53, mean calls 3.20, median 2.0 | vs A0: mean diff -0.08 (-3%), sign p 0.434, Wilcoxon p 0.333, SD of diff 5.22, n for 15% at 80% power ~695
+--- scoring: calls_sup
+A0: tasks 59, success 57, mean calls 2.41, median 2.0
+A1: tasks 59, success 58, mean calls 2.25, median 2.0 | vs A0: mean diff -0.15 (-6%), sign p 0.797, Wilcoxon p 0.549, SD of diff 3.10, n for 15% at 80% power ~456
+A2: tasks 59, success 59, mean calls 1.97, median 2.0 | vs A0: mean diff -0.44 (-18%), sign p 0.566, Wilcoxon p 0.289, SD of diff 2.83, n for 15% at 80% power ~381
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r1b1=27 r1b2=44 r1b3=33 r2b1=23 r2b2=31 r2b3=25 | total 183
+A1: r1b1=24 r1b2=45 r1b3=30 r2b1=22 r2b2=34 r2b3=29 | total 184 | vs A0 +1%, lower in 3 of 6 cells
+A2: r1b1=24 r1b2=34 r1b3=23 r2b1=22 r2b2=36 r2b3=24 | total 163 | vs A0 -11%, lower in 5 of 6 cells
+######## structure_bench_score.py structure_bench_runs.json --rep 1
+--- scoring: calls
+A0: tasks 24, success 21, mean calls 3.79, median 2.0
+A1: tasks 24, success 21, mean calls 3.75, median 2.0 | vs A0: mean diff -0.04 (-1%), sign p 0.788, Wilcoxon p 0.525, SD of diff 5.36, n for 15% at 80% power ~551
+A2: tasks 24, success 22, mean calls 2.88, median 2.0 | vs A0: mean diff -0.92 (-24%), sign p 0.194, Wilcoxon p 0.095, SD of diff 4.92, n for 15% at 80% power ~463
+--- scoring: calls_sup
+A0: tasks 24, success 24, mean calls 2.21, median 2.0
+A1: tasks 24, success 24, mean calls 2.00, median 2.0 | vs A0: mean diff -0.21 (-9%), sign p 0.500, Wilcoxon p 0.256, SD of diff 1.28, n for 15% at 80% power ~93
+A2: tasks 24, success 24, mean calls 1.79, median 2.0 | vs A0: mean diff -0.42 (-19%), sign p 0.387, Wilcoxon p 0.090, SD of diff 1.38, n for 15% at 80% power ~108
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r1b1=27 r1b2=44 r1b3=33 | total 104
+A1: r1b1=24 r1b2=45 r1b3=30 | total 99 | vs A0 -5%, lower in 2 of 3 cells
+A2: r1b1=24 r1b2=34 r1b3=23 | total 81 | vs A0 -22%, lower in 3 of 3 cells
+######## structure_bench_score.py structure_bench_runs.json --rep 2
+--- scoring: calls
+A0: tasks 35, success 32, mean calls 2.94, median 2.0
+A1: tasks 35, success 30, mean calls 3.89, median 2.0 | vs A0: mean diff +0.94 (+32%), sign p 0.942, Wilcoxon p 0.872, SD of diff 5.46, n for 15% at 80% power ~949
+A2: tasks 35, success 31, mean calls 3.43, median 2.0 | vs A0: mean diff +0.49 (+17%), sign p 0.729, Wilcoxon p 0.679, SD of diff 5.42, n for 15% at 80% power ~935
+--- scoring: calls_sup
+A0: tasks 35, success 33, mean calls 2.54, median 2.0
+A1: tasks 35, success 34, mean calls 2.43, median 2.0 | vs A0: mean diff -0.11 (-4%), sign p 0.905, Wilcoxon p 0.722, SD of diff 3.90, n for 15% at 80% power ~649
+A2: tasks 35, success 35, mean calls 2.09, median 2.0 | vs A0: mean diff -0.46 (-18%), sign p 0.729, Wilcoxon p 0.575, SD of diff 3.52, n for 15% at 80% power ~527
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r2b1=23 r2b2=31 r2b3=25 | total 79
+A1: r2b1=22 r2b2=34 r2b3=29 | total 85 | vs A0 +8%, lower in 1 of 3 cells
+A2: r2b1=22 r2b2=36 r2b3=24 | total 82 | vs A0 +4%, lower in 2 of 3 cells
+######## structure_bench_score.py structure_bench_runs.json --keep-void
+--- scoring: calls
+A0: tasks 74, success 66, mean calls 5.49, median 2.0
+A1: tasks 74, success 62, mean calls 4.19, median 2.0 | vs A0: mean diff -1.30 (-24%), sign p 0.440, Wilcoxon p 0.089, SD of diff 6.65, n for 15% at 80% power ~405
+A2: tasks 74, success 65, mean calls 3.55, median 2.0 | vs A0: mean diff -1.93 (-35%), sign p 0.043, Wilcoxon p 0.012, SD of diff 6.83, n for 15% at 80% power ~426
+--- scoring: calls_sup
+A0: tasks 74, success 71, mean calls 4.61, median 2.0
+A1: tasks 74, success 72, mean calls 2.45, median 2.0 | vs A0: mean diff -2.16 (-47%), sign p 0.196, Wilcoxon p 0.008, SD of diff 5.46, n for 15% at 80% power ~387
+A2: tasks 74, success 73, mean calls 2.41, median 2.0 | vs A0: mean diff -2.20 (-48%), sign p 0.080, Wilcoxon p 0.004, SD of diff 5.88, n for 15% at 80% power ~449
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r1b1=27 r1b2=44 r1b3=33 r2b1=23 r2b2=31 r2b3=25 | total 183
+A1: r1b1=24 r1b2=45 r1b3=30 r2b1=22 r2b2=34 r2b3=29 | total 184 | vs A0 +1%, lower in 3 of 6 cells
+A2: r1b1=24 r1b2=34 r1b3=23 r2b1=22 r2b2=36 r2b3=24 | total 163 | vs A0 -11%, lower in 5 of 6 cells
+######## structure_bench_score.py structure_bench_runs.json --orig-keys
+--- scoring: calls
+A0: tasks 62, success 51, mean calls 4.29, median 2.0
+A1: tasks 62, success 49, mean calls 4.82, median 2.0 | vs A0: mean diff +0.53 (+12%), sign p 0.960, Wilcoxon p 0.841, SD of diff 5.26, n for 15% at 80% power ~414
+A2: tasks 62, success 51, mean calls 4.21, median 2.0 | vs A0: mean diff -0.08 (-2%), sign p 0.434, Wilcoxon p 0.333, SD of diff 5.09, n for 15% at 80% power ~388
+--- scoring: calls_sup
+A0: tasks 62, success 54, mean calls 3.63, median 2.0
+A1: tasks 62, success 57, mean calls 3.10, median 2.0 | vs A0: mean diff -0.53 (-15%), sign p 0.797, Wilcoxon p 0.389, SD of diff 3.79, n for 15% at 80% power ~301
+A2: tasks 62, success 57, mean calls 3.03, median 2.0 | vs A0: mean diff -0.60 (-16%), sign p 0.566, Wilcoxon p 0.265, SD of diff 3.19, n for 15% at 80% power ~212
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r1b1=27 r1b2=44 r1b3=33 r2b1=23 r2b2=31 r2b3=25 | total 183
+A1: r1b1=24 r1b2=45 r1b3=30 r2b1=22 r2b2=34 r2b3=29 | total 184 | vs A0 +1%, lower in 3 of 6 cells
+A2: r1b1=24 r1b2=34 r1b3=23 r2b1=22 r2b2=36 r2b3=24 | total 163 | vs A0 -11%, lower in 5 of 6 cells
+######## structure_bench_score.py structure_bench_runs.json --orig-keys --keep-void --rep 1
+--- scoring: calls
+A0: tasks 39, success 32, mean calls 8.46, median 6.0
+A1: tasks 39, success 30, mean calls 5.15, median 2.0 | vs A0: mean diff -3.31 (-39%), sign p 0.076, Wilcoxon p 0.006, SD of diff 7.04, n for 15% at 80% power ~191
+A2: tasks 39, success 33, mean calls 4.03, median 2.0 | vs A0: mean diff -4.44 (-52%), sign p 0.001, Wilcoxon p 0.000, SD of diff 6.75, n for 15% at 80% power ~176
+--- scoring: calls_sup
+A0: tasks 39, success 34, mean calls 7.77, median 4.0
+A1: tasks 39, success 35, mean calls 3.44, median 2.0 | vs A0: mean diff -4.33 (-56%), sign p 0.010, Wilcoxon p 0.000, SD of diff 6.09, n for 15% at 80% power ~169
+A2: tasks 39, success 36, mean calls 3.05, median 2.0 | vs A0: mean diff -4.72 (-61%), sign p 0.002, Wilcoxon p 0.000, SD of diff 6.10, n for 15% at 80% power ~170
+--- run totals of search calls (marker and handback excluded), by (rep, batch)
+A0: r1b1=27 r1b2=44 r1b3=33 | total 104
+A1: r1b1=24 r1b2=45 r1b3=30 | total 99 | vs A0 -5%, lower in 2 of 3 cells
+A2: r1b1=24 r1b2=34 r1b3=23 | total 81 | vs A0 -22%, lower in 3 of 3 cells

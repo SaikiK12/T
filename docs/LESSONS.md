@@ -11,6 +11,28 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L115 · 2026-12-15 · A broken instrument gave the day's biggest effect, on a path the subjects barely walk
+- **What happened.** The owner asked for the empirically best repo structure. Cold Haiku navigators searched the same
+  39 facts in three trees ([results](reviews/repo_structure_20261209.md), section of 12-15). One navigator stopped
+  echoing its task markers, and my scorer read a missing count as a 15-call failure (`per.get(tid, CAP)`). The first
+  printout said the flat archive cut calls by 52% (p < 0.001) and the index by 39%. I wrote the rule that voids an
+  unmarked task after seeing that printout. Rescored, replicate 1 still leaned to the archive (−24%, p 0.095).
+  Replicate 2, the only one run under fixed rules, reversed it (archive +17%, index +32%). Pooled, the raw calls per
+  fact are 2.03, 2.05 and 1.97, and no tree passes the rule. The critic's first pass was NOT READY on eleven items,
+  most of them sentences cleaner than the data.
+- **What surprised me.** The largest effect came from a default in my own scorer, not from the repo. The arms
+  changed folders, but about 12% of the navigators' calls looked at names (ls, find, Glob), and the index was opened
+  5 times in 6 runs. I found the bug because a 52% gain from moving files that grep does not care about was not
+  believable. That is the Feynman habit working, late: a mechanism line written before the first run would have
+  priced the ceiling.
+- **What I do differently.** A measurement tool gets the one-page approach too. First, the mechanism: does the
+  subject touch what the arms change? A pilot run counts it. Second, every measured quantity has a missing state
+  that voids, never a default that scores. Third, a pleasing result gets a marker-free cross-check (here, run totals)
+  before any p-value.
+- **What changed.** The scorer's void rule and the PREREG's amendment 2. No line of CLAUDE.md: step 4's "every guard
+  and every threshold states its blind zone before the freeze" (L104) covers a scoring default. This is that rule's
+  first recurrence in a tool rather than a test.
+
 ## L114 · 2026-12-15 · The owner's page translated the decision table and dropped the addendum that blocked it
 - **What happened.** R527 passed at 20 days on 12-15. The money mapping blocks that pass (addendum 11-26b, Harvey:
   "R527 at 20 days (10.9%): blocked"). But the robot's French page, written on 12-09 from §2's table, said for an

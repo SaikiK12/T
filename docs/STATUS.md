@@ -132,6 +132,14 @@
     à 20 jours : il achète une seconde période. La mise 1 (au plus le plus petit de 2 000 $, plafond des PREREG, et
     2 000 €) peut venir de R510 vers le 19-12 (je penche vers un PASS ; sa lecture n'est plus aveugle), ou du regard à 30 jours de R527 vers le 25-12, dont le code est
     écrit et figé aujourd'hui, avant le jour 21 (addendum du 15-12).
+  - **La meilleure structure du dépôt, mesurée (demande du 15-12) :** 18 navigateurs Haiku « à froid » ont cherché les
+    mêmes 39 faits dans trois arbres : l'arbre actuel, le même avec un index généré, et le même avec 190 rapports
+    déplacés dans l'archive plate. Un fait coûte environ 2 appels bruts dans les trois (2,03 ; 2,05 ; 1,97), aucun
+    arbre ne passe la règle fixée avant les runs, et la mesure est trop petite pour voir moins d'un tiers d'écart :
+    **l'arbre reste tel quel, sans index**. Un défaut de mesure a d'abord donné un faux −52 %, et la règle qui l'écarte
+    a été écrite après ce premier regard ; seule la seconde réplique a tourné sous des règles fixées, et aucun des deux
+    candidats n'y gagne (L115). Ce que la mesure ne voit pas : un humain, ou un agent sans grep
+    ([page](reviews/repo_structure_20261209.md), section du 15-12).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
