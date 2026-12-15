@@ -17,14 +17,19 @@ def days(*vals, start="2026-01-01", skip=()):
 
 class Events(unittest.TestCase):
     def test_run_must_beat_the_round_trip(self):
-        self.assertEqual(rbc.events(days(0.15, 0.10, -0.01, 0.1, 0.05)), [(pd.Timestamp("2026-01-01", tz="UTC"), 0.25)])
+        self.assertEqual(rbc.events(days(0.15, 0.10, -0.01, 0.1, 0.05)),
+                         [(pd.Timestamp("2026-01-01", tz="UTC"), 0.25, False)])
 
     def test_a_missing_day_ends_a_run(self):
         n = days(0.15, 0.15, skip=("01-02",))     # 01-01 and 01-03: not consecutive
         self.assertEqual(rbc.events(n), [])
 
-    def test_open_run_at_the_end_counts(self):
-        self.assertEqual(len(rbc.events(days(-1.0, 0.3))), 1)
+    def test_open_run_at_the_end_counts_and_is_censored(self):
+        self.assertEqual(rbc.events(days(-1.0, 0.3))[0][2], True)
+
+    def test_event_days_need_negative_funding(self):
+        n = days(0.15, 0.15)
+        self.assertEqual(rbc.events(n, pd.Series([True, False], index=n.index)), [])
 
 
 class Funding(unittest.TestCase):
@@ -32,7 +37,7 @@ class Funding(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             t0 = pd.Timestamp("2026-11-16", tz="UTC")
             ts = [t0 + pd.Timedelta(hours=h) for h in range(24)] + [t0 + pd.Timedelta(days=1, hours=h) for h in range(23)]
-            ts += [pd.Timestamp("2026-11-18 01:00", tz="UTC")]
+            ts += [pd.Timestamp("2026-11-18 01:00", tz="UTC"), t0]          # one after the cut, one duplicate
             p = Path(tmp) / "f.parquet"
             pd.DataFrame({"t": [x.value // 10**6 for x in ts], "rate": 1e-5, "premium": 0.0}).to_parquet(p)
             f, dropped = rbc.funding_days(str(p), "hl")

@@ -7,29 +7,31 @@ Freeze with `lab.prereg.freeze()` before running anything. After that this file 
 - **Date registered (UTC):** 2026-12-15
 - **Question row:** AL2 in `docs/reviews/open_questions.md` (owner 2026-12-14: "essaye de trouver des arbitrages grâce
   à des emprunts"). The borrow-rate download was approved by the owner on 2026-12-15 ("Vasy").
-- **Label: a measurement on seen data, not a test of money.** I have seen Hyperliquid funding by year
-  (`docs/reviews/proofs_20261214/reels_check.txt`). Before writing this file I also printed the yearly means of the
-  borrow series, to check their units. The decision below is therefore not blind. It decides only whether AL2 earns
-  a forward lane.
+- **Label: a measurement on seen data, not a test of money.**
+  - I have seen Hyperliquid funding by year (`docs/reviews/proofs_20261214/reels_check.txt`).
+  - Before writing this file, I printed the borrow series' yearly means to check their units.
+  - The decision below is therefore not blind. It decides only whether AL2 earns a forward lane.
+- **Read before the freeze by a room critic** (NOT READY, ten items). This version answers them.
 
 ## What the lab already knows
-- **R430** (OKX X-Perp short with spot long, 1x-3x): NULL. Net on capital was under the T-bill.
-- **R483** used Aave USDC supply as a hurdle. The lab never held a borrow series before today.
-- **AL2's bounds** (12-14) used the supply rate as a floor for the borrow rate. In 2026 they gave −0.39 to +0.95 points
+- **R430** (OKX X-Perp short, spot long, 1x-3x): NULL. Its net on capital was under the T-bill.
+- **R483** used Aave USDC supply as a hurdle. The lab held no borrow series before today.
+- **AL2's bounds** (12-14) used the supply rate as a floor for the borrow rate. In 2026 that gave −0.39 to +0.95 points
   a year per borrowed dollar.
-- **The scout's card 2** (`docs/reviews/room_20261203/scout_defi_rates.md`) is about the Aave rate kink.
+- **The scout's card 2** (`docs/reviews/room_20261203/scout_defi_rates.md`): the Aave rate kink.
 
 ## Mechanism (records)
 - **Perp funding.** Longs pay shorts when it is positive.
-  - Hyperliquid pays hourly. The rate is the premium plus a clamped interest term of 0.01% per 8 h, the source of the
-    1.25e-5 an hour floor (`docs/reviews/proofs_20261214/card_A1_axes.md`, page read 12-14).
-  - Binance pays every 8 h (`data/fundingRate`).
-- **Aave v3 variable borrow rate.** It is set by utilization. The supply rate equals the borrow rate × U × (1 − reserve
-  factor).
-  - This identity was checked on today's data. The implied reserve factor is 0.10 for USDC and USDT and 0.15 for WETH
-    in every year. For WBTC it is 0.20, then 0.50 from 2025.
-  - So the served APYs are in percent and mutually consistent.
-- **Bitfinex margin funding.** A daily candle of the 2-30 day USD offer book, per day. It is reported only.
+  - Hyperliquid pays hourly: the premium plus a clamped interest term of 0.01% per 8 h. That term is the 1.25e-5 an
+    hour floor (`docs/reviews/proofs_20261214/card_A1_axes.md`, page read 12-14).
+  - Binance pays every 8 h (`data/fundingRate`; every held row has `interval_h` 8).
+- **Aave v3 variable borrow rate.** Utilization sets it, and supply = borrow × U × (1 − reserve factor).
+  - The identity, checked on today's data, implies a reserve factor of 0.10 for USDC and USDT and 0.15 for WETH in every
+    year. For WBTC it implies 0.20, then 0.50 from 2025.
+  - Whether Aave set 0.50 for WBTC is not checked; it may be a break in the identity.
+  - The USDC, USDT and WETH values say the served APYs are in percent and mutually consistent.
+- **Bitfinex margin funding.** A daily candle of the 2-30 day USD offer book, per day, reported only. The fetch keeps
+  rows through 2026-11-18, which is later than the funding cut, so those rows are never joined.
 
 ## Data (sha256 pinned; the runner refuses on a mismatch)
 | file | sha256 |
@@ -44,85 +46,121 @@ Freeze with `lab.prereg.freeze()` before running anything. After that this file 
 | data/fundingRate/BTCUSDT.parquet | ae56a8dfb12478b0f7db470db87cc2c0d2752257043c9c062463ae6f592cdf9f |
 | data/fundingRate/ETHUSDT.parquet | 47ad2aedbbf65119099163ec8683bf6a8e9a843dea442d81fd5e712a058da6ab |
 
-- **Window.** The calendar UTC days with both a borrow row and a funding day.
-  - Funding is cut strictly before 2026-11-18 00:00 UTC (the December reads' seal).
-  - Binance's held funding ends 2026-09-30, and Hyperliquid's starts 2023-05-12.
-  - Aave's series start 2023-02-06 (USDT 2023-02-13).
-- **Funding day.** f = the sum of the day's rates × 365 × 100 (%/yr). A day needs every period present (24 hourly on
-  Hyperliquid, 3 on Binance at 8 h), or it is dropped and counted.
-- **Borrow day.** The DefiLlama row stamped that UTC date (a snapshot near 23:00 UTC, not a daily average).
+- **Window.** The calendar UTC days on which every series below has a value.
+  - Funding stops strictly before 2026-11-18 00:00 UTC, the December reads' seal.
+  - Binance's held funding ends 2026-09-30, so Binance's 2026 is January to September.
+  - Hyperliquid's file starts 2023-05-12, but its complete hourly days start 2023-06-08. A structural check before the
+    freeze printed only row counts and date ranges: 30 Hyperliquid days are dropped. Of these, 27 (2023-05-12 to
+    06-07) carry three 8-hourly rates, and 3 (2023-07-02, 2023-08-23, 2024-08-15) have 23 hours. None is in 2026.
+  - Aave starts 2023-02-06, with USDT from 2023-02-13. Aave rows after the cut are pinned but never used.
+- **Funding day.**
+  - Timestamps `t` are in ms (checked: 1.58e12-1.80e12); the runner asserts it.
+  - Rows are deduplicated on `t`.
+  - A Hyperliquid day needs 24 distinct hours. A Binance day needs its periods' `interval_h` to sum to 24.
+  - Otherwise the day is dropped and counted.
+  - f = the sum of the day's rates × 365 × 100, in %/yr.
+- **Borrow day.** The DefiLlama row stamped that UTC date (a snapshot near 23:00 UTC, not a daily average). A
+  duplicated date keeps its last row.
+- **One day set.** Per (coin, venue), a day enters only if the funding, Aave USDC, Aave USDT, the coin's own Aave
+  series (WETH or WBTC) and Bitfinex fUSD all have a value. Every variant of that series is then a mean over the same
+  days.
 
 ## Measures
 **(a) The loop: long spot held as Aave collateral, short perp at 3x, USDC borrowed on Aave.**
-- **Identity.** Own capital K and borrowed B fund the spot S and the perp margin mS, with m = 1/3. Return =
-  S(f + s) − rB, where s is the coin's Aave supply APY (the collateral earns it) and r the USDC variable borrow APY.
-- **Per borrowed dollar:** A = (f + s)/(1 + m) − r.
-- **Cost (assumed):** one round trip a year of spot and perp on the extra notional, 20 bp, so c = 0.20/(1 + m) =
-  0.15 points a year per borrowed dollar. Net per borrowed dollar: A − c.
-- **On own capital:**
-  - R(b) = (1 + b)(f + s − 0.20)/(1 + m) − b·r, with b = B/K;
-  - at b = 0, and at b = 0.82, which is LTV 0.60/(1 + m − 0.60) (assumed: a safe LTV of 0.60 under Aave's 0.805
-    WETH maximum, also assumed);
-  - reported in bp a day and € a day on 2,000 €, beside cash (4.13% = 1.13 bp, 0.23 €).
-- **Variants, reported only:** r = Aave USDT, and r = Bitfinex fUSD (close × 365 × 100); s = 0 (collateral idle).
+- **Setup.** Own capital K and borrowed B fund the spot S and the perp margin mS, with m = 1/3.
+- **Return.** Return = S(f + s) − rB.
+  - s is the coin's Aave supply APY, which the collateral earns.
+  - r is the USDC variable borrow APY.
+  - The perp margin earns nothing.
+- **Per borrowed dollar, gross:** A = (f + s)/(1 + m) − r.
+- **Cost (assumed).** One round trip a year of spot and perp, 20 bp of notional, charged on all notional. For a
+  borrowed dollar that is c = 0.20/(1 + m) = 0.15 points a year. Net per borrowed dollar: A − c.
+- **On own capital:** R(b) = (1 + b)(f + s − 0.20)/(1 + m) − b·r, with b = B/K.
+  - The increment R(b) − R(0) = b(A − c) is exact, so a per-dollar bar holds at any b.
+  - Reported at b = 0, and at b = 0.82. That is LTV 0.60/(1 + m − 0.60), with LTV 0.60 assumed as a safe use of
+    Aave's WETH maximum, also assumed at 0.805. WBTC's LTV differs and is not modelled: b = 0.82 is the same number on
+    both coins.
+  - Reported in %/yr, bp a day and € a day on 2,000 €. Beside them: cash at 4.13% (1.13 bp a day, 0.23 €) and the stake
+    bar at 5.55% (1.52 bp a day), both from `docs/reviews/yields_20261203.md:8-10`.
+- **Variants, reported only:**
+  - r = Aave USDT;
+  - r = Bitfinex fUSD (close × 365 × 100);
+  - s = 0 (collateral idle);
+  - A gross (no cost).
 
-**(b) The reverse: borrow the coin on Aave, sell it, hold the perp long while funding is negative.**
-- **Daily net per dollar of borrowed coin:** n = (−f − r_coin + s_usdc)/365, in %.
+**(b) The reverse: borrow the coin on Aave, sell it, hold the perp long, only on days with negative funding.**
+- **Daily net per dollar of borrowed coin:** n = (−f − r_coin + s_usdc)/365, in % a day.
   - r_coin is the coin's Aave variable borrow APY.
-  - s_usdc is the Aave USDC supply APY earned on the sale proceeds.
-- **An event** is a maximal run of consecutive days with n > 0 whose summed n exceeds a 20 bp round trip (assumed).
-  This uses perfect foresight, so it is an upper bound.
-- **Counted** per calendar year, per (coin, venue).
+  - s_usdc is the Aave USDC supply APY on the sale proceeds.
+- **An event day** has f < 0 and n > 0.
+- **An event** is a maximal run of event days on consecutive calendar days whose summed n exceeds a 20 bp round trip
+  (assumed). A day that is missing, has f ≥ 0, or has n ≤ 0 ends the run.
+  - This uses perfect foresight, so it is an upper bound.
+- **Counting.** Per calendar year by the run's start date, per (coin, venue). A run still open on the series' last
+  day is counted, and flagged censored.
 
 All figures are by year (2023 partial, 2024, 2025, 2026 to the window's end), per coin (BTC, ETH) and venue
-(Hyperliquid, Binance). Each also gets its share of negative-f days.
+(Hyperliquid, Binance). Each also gets its share of negative-f days and its count of dropped funding days.
 
-## Decision (fixed now; copied from the AL2 row's kill line, adapted as below)
-- **(a) ALIVE** if, in 2026, A − c with Aave USDC is at least 0.71 points a year on at least one of the four (coin,
-  venue) series. Otherwise **CLOSED for the 2026 regime**.
-  - Why 0.71: the AL2 row's kill line is "adds less than 0.39 bp a day on own capital at two borrowed dollars per own
-    dollar". That is a spread of 0.71 points a year per borrowed dollar.
-  - Adaptation: two borrowed dollars per own dollar is not reachable at 3x under Aave's assumed 0.805 LTV (the maximum
-    is about 1.5). So the threshold is kept as the per-dollar spread it implies.
-  - The AL2 row said "in every year since 2025". I decide on 2026 alone, because 2026 is the regime a stake would
-    meet. 2025 is reported.
+## Decision (fixed now)
+- **(a) ALIVE** if, in 2026, A − c with Aave USDC is at least 0.71 points a year on ETH or BTC on Hyperliquid.
+  Otherwise **CLOSED for the 2026 regime**. Binance is reported only.
 - **(b) CLOSED** if every (coin, venue) series has fewer than 50 events in 2025 and fewer than 50 in 2026. Otherwise
   **ALIVE (upper bound)**.
-- **Money.** None on this read. ALIVE buys a forward paper lane with its own PREREG. That lane would read
-  Hyperliquid funding and Aave rates after 2026-12-15, at executed costs.
+- **What this rule changed from the AL2 row's kill line,** "adds less than 0.39 bp a day on own capital at two borrowed
+  dollars per own dollar in every year since 2025". Each choice below was made after the yearly means were seen:
+  - **The bar.** 0.39 bp a day at b = 2 is 0.71 points a year per borrowed dollar. Since R(b) − R(0) = b(A − c), the
+    bar is the same at any b.
+  - **Net, not gross.** The AL2 row did not say which. Its cheapest experiment reads "at measured costs", so the bar is
+    applied net. This is the stricter reading. The gross A is reported.
+  - **2026 only for (a).** A carry level decays from year to year (L003; Borri et al.), and a stake would meet 2026.
+    2025 was the stronger year in the seen means, so dropping it can only lower the chance of ALIVE. (b) is a count of
+    rare events, so it keeps both years.
+  - **Hyperliquid only for (a).** It is the venue the lab proved reachable from France (`card_A1_axes.md`: not on the
+    AMF blacklist). Whether Binance's perps are open to a French retail client is not checked here. That leaves two
+    series, and either may decide, with no multiplicity correction. Both are printed.
+- **Money.** None on this read. ALIVE buys a forward paper lane with its own PREREG. That lane would read Hyperliquid
+  funding and Aave rates after 2026-12-15, at executed costs.
 
-## Forecast (written before the run; I have seen the inputs' yearly means, so this is not blind)
-- **(a)** My reckoning from the seen means is for ETH on Hyperliquid in 2026: A ≈ (5.87 + 1.6)/1.333 − 4.37 ≈ +1.2
-  points. For BTC, WBTC's supply is near 0, so A ≈ −0.1. P((a) ALIVE) = 0.75.
-- **(b)** P((b) CLOSED) = 0.85. Negative funding days are 18-20% of 2026 hours on Hyperliquid (seen), mostly short.
-- **Base rate.** The carry family's pass share is 0.55 (Laplace, 29 decided; `scripts/base_rates.py`). It is a poor
-  guide here, because the outcome is nearly arithmetic on seen means.
+## Forecast (written before the run; the inputs' yearly means were seen, so this is not blind)
+- **(a)** From the seen means, ETH on Hyperliquid in 2026 gives A ≈ (5.87 + 1.6)/1.333 − 4.37 ≈ +1.2 points gross,
+  about +1.1 net. BTC's WBTC supply is near 0, so A ≈ −0.1.
+  - P((a) ALIVE on at least one of the four series) = 0.75 (F162).
+  - P((a) ALIVE as decided, on Hyperliquid) = 0.72 (F164).
+- **(b)** Negative funding is 18-20% of 2026's hours on Hyperliquid (seen), mostly in short spells. P((b) CLOSED) =
+  0.85 (F163).
+- **Base rate.** The carry family's pass share is 0.55 (Laplace, 29 decided; `scripts/base_rates.py`). It guides
+  little here: the outcome is close to arithmetic on seen yearly means.
 
 ## Power, break-even, blind zones
-- **Power.** Not a sampling test: the decision compares yearly means of near-deterministic rates. The read's
-  uncertainty is the regime: 2026 has 10.5 months.
-- **Break-even.** At b = 0.82, the levered own-capital return beats cash only if A − c > (1.13 bp a day − R(0))/0.82,
-  and it beats the 1.52 bp a day stake bar only if A − c > (1.52 − R(0))/0.82, in bp a day.
-- **Blind zones.** None of these is modelled.
-  - Liquidation and cross-venue rebalancing: a fast ETH fall hurts the Aave leg while the perp gain sits on another
-    venue. Ten or more 3-day falls of 20% or more in 2024-26 (reels_check).
-  - Hyperliquid's venue risk, Aave's contract risk, gas.
+- **Power.** This is not a sampling test. Its uncertainty is the regime: 2026 is 10.5 months on Hyperliquid, and the
+  rates move daily while the decision reads yearly means.
+- **Break-even, in %/yr.**
+  - At b = 0.82, the levered own-capital return beats cash only if A − c > (4.13 − R(0))/0.82.
+  - It beats the stake bar only if A − c > (5.55 − R(0))/0.82.
+- **Blind zones (none modelled):**
+  - Liquidation and cross-venue rebalancing: a fast ETH fall hurts the Aave leg while the perp's gain sits on another
+    venue. There were ten or more 3-day falls of at least 20% in 2024-26 (reels_check).
+  - The 3x short's margin rebalancing grows with volatility, and the 20 bp a year is a fixed guess.
+  - Size: a larger borrow raises Aave's utilization and its rate; the series are for a price-taker.
+  - The margin earns nothing, although it could.
+  - The spot-perp basis, and the Aave oracle price against the perp mark.
+  - Hyperliquid's venue risk, Aave's contract risk, gas, tax.
   - Hourly borrow-rate spikes, because daily snapshots hide the kink hours.
   - Staking yield on ETH (wstETH), which would raise s.
-  - Tax.
-  - Perfect foresight in (b).
-  - Aave LTVs and the 20 bp round trip are assumed.
-  - The result can never say "a stake is due": the most it can return is "a forward lane is due".
+  - Dropped funding days may cluster on volatile days.
+  - Perfect foresight in (b). The Aave LTVs and the 20 bp round trip are assumed.
+  - The result can never say "a stake is due"; the most it can say is "a forward lane is due".
 
 ## Pre-mortem ("it failed because…")
-1. A Binance or Hyperliquid funding day has a missing hour and is averaged wrong. The runner drops incomplete days and
-   counts them.
-2. The DefiLlama snapshot near 23:00 UTC is joined to the wrong funding day. The join is on the UTC date of the
-   snapshot. A one-day shift changes yearly means by under 1%.
-3. APY is treated as APR. At 4-9% the difference is under 0.4 points a year, and it is written in FINDINGS.
-4. The decision is carried by WETH's supply yield (s). FINDINGS shows the s = 0 variant beside it.
-5. Binance's 2026 is only 9 months. It is labelled.
+1. A funding day with a missing or duplicated hour is summed wrong. The runner deduplicates on t, drops incomplete days
+   and counts them.
+2. The DefiLlama snapshot near 23:00 UTC is joined to the wrong funding day. The join is on the snapshot's UTC date. A
+   one-day shift would change yearly means little (assumed, not measured).
+3. APY is treated as APR. At 4-9% the difference is under 0.4 points a year, which FINDINGS states.
+4. The decision rests on WETH's supply yield (s). FINDINGS shows the s = 0 variant beside it.
+5. The (b) count picks up days the USDC supply spread pays without negative funding. The f < 0 condition excludes them.
 
 ## Runner
-`scripts/run_borrow_carry.py` verifies the hashes and this file's sidecar, writes `results/by_year.csv` and
-`results/events_b.csv`, and prints the decision. Run once.
+`scripts/run_borrow_carry.py`, under `.venv/bin/python`. It verifies the hashes and this file's sidecar, writes
+`results/by_year.csv` and `results/events_b.csv`, and prints the decision. Run once.
