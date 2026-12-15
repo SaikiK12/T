@@ -719,10 +719,11 @@ language=fr p=0.99
 - **Frames:**
   - The banner: "Key Levels + Absorption is all you need".
   - A liquidity heatmap marked "LIQUIDITY WALL", and a candle chart marked "ABSORPTION AT HVN", near 26,175-26,185.
-  - One short of one contract from about 26,154, with a stop and a target on the chart. The PnL label climbs 60,
-    775, 985, 1,145, 1,110, 1,545, 1,670 as price falls to about 26,063.
-  - 1,670 for about 83 points is $20 a point: one NQ E-mini contract. The instrument is not named on screen;
-    inferred from the price scale.
+  - A short of one contract (on-screen "-1") from 26,154.25, with a stop and a target on the chart. The PnL label
+    climbs 60, 775, 985, 1,145, 1,110, 1,545, 1,670. The last frame shows 26,063.50.
+  - The instrument is not named on screen: one NQ E-mini contract is my inference from the price scale.
+    - At $20 a point, 1,670 is 83.5 points.
+    - The visible gap to the last frame is about 91 points ($1,815), so the label was not read at the final price.
 - **The claim:** a fade at a high-volume node where a large resting order absorbs aggressive buying. One trade is
   shown, with no losers, no count and no costs.
 - **What the lab has measured (crypto only):**
@@ -730,17 +731,26 @@ language=fr p=0.99
     side, grosses +0.25 to +0.73 bp a trade in discovery and +0.04 to +0.29 in validation. In validation's second
     half it is −0.30 to +0.48. Winners are 49.95-51.4%, over 29-71 trades a day
     (`experiments/minflow_v1/results/variants.csv`, rows absorb_book_h5/h15/h60, every window). NULL.
-  - R290: high- and low-volume nodes, value area and session anchors against placebo clocks. NULL (anchor p 0.36).
-  - R386: 303,520 seconds-to-minutes tape cells. NULL.
-  - R534: per-second order-flow imbalance predicts the next second (t 17-61), but its top decile moves 0.13-0.47 bp,
-    against a 5 bp taker fee.
+  - R290: value-area re-entry, opening-range breaks, VWAP bands and the naked prior POC, from 3 real session anchors
+    against 8 placebo clocks. NULL (anchor p 0.36). HVN and LVN were in the owner's term list
+    (`experiments/auction_v1/PREREG.md`), not among the tested rules.
+  - R386: 303,520 seconds-to-minutes tape cells.
+    - 0 candidates (family-wise p 0.87).
+    - The count test read SIGNAL, not decisive: 1,218 cells against a placebo mean of 558. 83% of those cells fade
+      extreme taker flow or returns at 3-15 minutes, the area R349 read.
+  - R534: per-second order-flow imbalance predicts the next second (t 17-61). After the top decile, the decided
+    Binance rows move +0.18 and +0.21 bp (+0.13 to +0.44 over all eight series), against a 5 bp taker fee (assumed)
+    (`experiments/hft_ofi_v1/FINDINGS.md`, correction of 11-30).
+    - Its verdict: leaning closed for a retail taker at one second; a maker design is open.
+    - The registry row still reads REGISTERED/PENDING.
   - Reels 19 and 20 (NQ order flow, QuantPad) added nothing.
 - **The rung not climbed:** CME at CME cost.
   - A micro contract's round trip is about 0.4-0.8 bp of notional with commission and a tick, assumed and not read
     on a broker page. That is about a tenth of crypto's taker cost.
-  - A gross like crypto's 0.1-0.7 bp would still net about zero.
+  - A gross like crypto's (−0.3 to +0.7 bp) would net between about −1.1 and +0.3 bp at that assumed cost.
   - The book version (a wall plus refills at the level) needs top-of-book or depth data.
-  - Databento quotes, read 2026-12-15 with its free cost call (nothing fetched): NQ one week $5.05 trades, $8.41
+  - Databento quotes, read 2026-12-15 with its free cost call through `scripts/fetch_databento.py`'s `quote()`
+    (run, output not saved; nothing fetched): NQ one week $5.05 trades, $8.41
     top of book; four weeks $16.5 trades, $27.5 top of book, $128 ten levels.
   - The family base rates are flow 7% and micro 14% of decided tests (`scripts/base_rates.py`).
 - **What changed:** nothing in the lab's rules. The fetch is the owner's decision, because it spends money.
