@@ -133,8 +133,9 @@
     2 000 €) peut venir de R510 vers le 19-12 (je penche vers un PASS ; sa lecture n'est plus aveugle), ou du regard à 30 jours de R527 vers le 25-12, dont le code est
     écrit et figé aujourd'hui, avant le jour 21 (addendum du 15-12).
   - **La meilleure structure du dépôt, mesurée (demande du 15-12) :** 18 navigateurs Haiku « à froid » ont cherché les
-    mêmes 39 faits dans trois arbres : l'arbre actuel, le même avec un index généré, et le même avec 190 rapports
-    déplacés dans l'archive plate. Un fait coûte environ 2 appels bruts dans les trois (2,03 ; 2,05 ; 1,97), aucun
+    mêmes faits (39 posés, 37 notés) dans trois arbres : l'arbre actuel, le même avec un index généré, et le même avec
+    190 rapports déplacés dans l'archive plate. Un fait coûte environ 2 appels bruts dans les trois (2,03 ; 2,05 ; 1,97 ;
+    3,2 à 3,8 en comptant 15 par échec), aucun
     arbre ne passe la règle fixée avant les runs, et la mesure est trop petite pour voir moins d'un tiers d'écart :
     **l'arbre reste tel quel, sans index**. Un défaut de mesure a d'abord donné un faux −52 %, et la règle qui l'écarte
     a été écrite après ce premier regard ; seule la seconde réplique a tourné sous des règles fixées, et aucun des deux

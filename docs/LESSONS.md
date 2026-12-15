@@ -32,6 +32,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **What changed.** The scorer's void rule and the PREREG's amendment 2. No line of CLAUDE.md: step 4's "every guard
   and every threshold states its blind zone before the freeze" (L104) covers a scoring default. This is that rule's
   first recurrence in a tool rather than a test.
+- **Correction (critic's second pass, same day).**
+  - INDEX.md was not "opened 5 times in 6 runs": it appears in 2 tool calls and 3 answers, in 4 of the 6 runs.
+  - "Files that grep does not care about" was never measured: 12% of calls looked at names.
+  - Replicate 2 ran under fixed rules, but with one added prompt sentence.
+  - The marker-free run totals were also designed after replicate 1. On replicate 2 alone, the archive is +4% and the
+    index +8%.
 
 ## L114 · 2026-12-15 · The owner's page translated the decision table and dropped the addendum that blocked it
 - **What happened.** R527 passed at 20 days on 12-15. The money mapping blocks that pass (addendum 11-26b, Harvey:

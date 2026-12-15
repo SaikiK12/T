@@ -305,9 +305,13 @@ Recommendation: do Phase 0 and Phase 1 first. Both are small, and they remove th
 
 The owner, 2026-12-15 (ledger, verbatim): "Continue and so have an agent or multiples that find the emprically best
 structure for the repo T". Plan, amendments and pre-mortem:
-[structure_bench_prereg.md](room_20261215/structure_bench_prereg.md). The tasks, answers, scorer, scores, every
-scoring variant (`structure_bench_score_out.txt`) and the critic's report with its full hand check
-([critic_structure_bench.md](room_20261215/critic_structure_bench.md)) are beside it.
+[structure_bench_prereg.md](room_20261215/structure_bench_prereg.md). Beside it are:
+- the tasks, answers, scorer and scores;
+- every scoring variant (`structure_bench_score_out.txt`);
+- what builds the arms: `structure_bench_build_arm.sh` for the copy, `structure_bench_gen_index.py` for A1's index,
+  and `structure_bench_a2_moves.json` with `structure_bench_mover.py` for A2's moves;
+- the critic's two passes, with its full hand check
+  ([critic_structure_bench.md](room_20261215/critic_structure_bench.md)).
 
 ### Numbers first
 - **Design.** Each arm got 2 replicates of 3 batches × 13 tasks, one cold Haiku navigator per (arm, replicate, batch):
@@ -326,20 +330,20 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
   - Replicate 1: A1 −1%, A2 −24% (p 0.095), on 24 pairs.
   - Replicate 2: A1 +32%, A2 +17% (A0 2.94 calls), on 35 pairs.
   - Replicate 2 is the only one run after every rule below was written.
-- **Run totals of search calls.** This is the check, fixed before replicate 2, that does not depend on the markers. Over
-  6 cells:
+- **Run totals of search calls.** This check does not depend on the markers. I wrote it into amendment 2 after
+  replicate 1, with replicate 1's totals in view, so only replicate 2 is fresh evidence for it. Over 6 cells:
   - A0 183;
   - A1 184 (+1%, lower in 3 of 6);
   - A2 163 (−11%, lower in 5 of 6).
-  - Replicate 2 alone: A0 79, A1 85, A2 82.
-  - Dropping the cell where A0's markers failed (replicate 1, batch 2), the five remaining cells sum to A0 139 and A2
-    129 (−7%).
+  - Replicate 2 alone: A0 79, A1 85 (+8%), A2 82 (+4%, lower in 2 of 3).
+  - Dropping the cell where A0's markers failed (replicate 1, batch 2), the five remaining cells sum to A0 139, A1 139
+    (0%) and A2 129 (−7%).
 - **Power.** For a 15% effect at 80% power, about 700 paired tasks would be needed. The 90% t-intervals are −37% to
   +32% of A0's mean for A2 and −19% to +52% for A1. They treat tasks as independent. The tasks of one run share a
   navigator, so the true intervals are wider.
 - **What the navigators used.**
   - 65 of the 530 counted calls listed folders or found files by name (ls, find, tree, Glob: 0-12 per run).
-  - A1's navigators opened INDEX.md 5 times in 6 runs.
+  - INDEX.md appears in 2 of A1's tool calls and is cited in 3 of its answers, in 4 of its 6 runs.
   - The rest is grep, and reads of the lines it found.
   - The PREREG's amendment says "0-2 per run" for replicate 1. That count missed `cd … && ls` and piped `find`.
 - **Mechanism check (written before replicate 2's answers were read).** The raw-call difference was measured on the 55
@@ -356,8 +360,9 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
 - **Counterfactual without voids (both replicates).**
   - A1 −24% (p 0.089) and A2 −35% (p 0.012), with success 66 for A0, 62 for A1 and 65 for A2 of 74.
   - A2 would then pass the rule's first three conditions.
-  - That count is impossible. The failed run made 42 search calls for its 13 tasks, and no-void scoring charges its 11
-    unmarked tasks, and the task before them, 15 each. That is more than four times what the run spent.
+  - That count is impossible. The failed run made 44 search calls in all. No-void scoring charges 15 calls to each of
+    its 11 scored cells after the first task (10 unmarked tasks, and G3, which absorbed their calls): 165 calls,
+    about 3.8 times what the run spent.
   - The run totals, which need no markers, give A2 −11%.
 - **Three runs lost markers:**
   - A0 replicate 1 batch 1 (F11);
@@ -373,11 +378,14 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
   that A2 moves) after writing it and before the first navigator started. Batches became 13, and the PREREG never
   said so. Replicate 2's prompt adds one sentence in every arm ("A question without its echo line is void, so never
   skip it").
-- **Six answers came with 0 calls** (A0 2, A1 1, A2 3). Those navigators answered from what an earlier task in the
-  same batch had shown them.
-- **Strict scoring against the hand check.** The critic hand-checked all 177 answers.
-  - The strict rule fails correct answers that cite another page stating the same fact. A0 has five such false fails,
-    A1 seven and A2 four.
+- **Six answers came with 0 calls after their marker** (A0 2, A1 1, A2 3). For four of them, an earlier task's
+  output in the same batch may have held the answer. For two (A0 replicate 2 D5, A2 replicate 2 A1), no earlier
+  output shows it. The cause is not established.
+- **Strict scoring against the hand check.**
+  - The key corrections above came from my own hand check of replicate 1's answers, after the first look.
+  - The full hand check of all 177 answers is the critic's, done after both replicates (its report, beside the kit).
+  - The strict rule fails correct answers, mostly ones that cite another page stating the same fact (F5 in A0's
+    replicate 2 is an accept-string miss instead). A0 has five such false fails, A1 seven and A2 four.
   - The lenient score passes two of A2's misses (F13 on "no", B5 on a nearby line).
   - The hand-corrected primary metric, as a sensitivity: A0 2.20, A1 2.25 (+2%), A2 2.32 (+5%).
 
@@ -385,8 +393,9 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
 - **No arm qualifies, and the tree stays as it is.** None is 15% lower with p < 0.10 on the primary metric.
 - **The index is not kept.** On the strict metrics, A1 is worse in calls and in success. On the hand check it ties A0
   in success and is 2% worse in calls. The rule keeps a free change only when it is no worse on both.
-- **A2 also fails the rule's fourth condition as built.** Its moves leave 9 new broken links: 7 in the append-only
-  LESSONS.md, which cannot be rewritten, and 2 folder links.
+- **A2 also fails the rule's fourth condition as built.** Its moves leave 9 new broken links: 7 in LESSONS.md and 2
+  folder links. The link checker counts only PREREG-pinned files as frozen. LESSONS.md is append-only, so its 7 links
+  could be redirected through the archive table but never rewritten.
 - **Label: underpowered** (the PREREG's word, since the n needed is far above 90). No effect is resolved. The
   intervals allow a third or more either way. The only replicate run under fixed rules shows no gain for either
   candidate.
@@ -397,8 +406,8 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
   - A0 replicate 2, F3: "not found", because the "sixth dated reflection" is titled a self-review;
   - A2 replicate 2, F13: "not found";
   - A2 replicate 2, B5: "not found as stated", with the right number beside it.
-- **Two of the four come from a question whose words differ from the page's title.** That is a content question, and
-  no arm varied content. It is a hypothesis for a next benchmark, not a result.
+- **F3 comes from a question whose words differ from the page's title, and A5 from a similar test in another page.**
+  Both are content, and no arm varied content. They are a hypothesis for a next benchmark, not a result.
 
 ### Blind zones
 - **Haiku, cold, with grep.** I navigate warm, and after a compression somewhere in between. A human, or an agent
@@ -408,6 +417,6 @@ scoring variant (`structure_bench_score_out.txt`) and the critic's report with i
 - **The usage mining** is in `structure_bench_usage_counts.txt`, section 3:
   - 34 missing paths in 4,577 navigation-class Bash calls (0.7%);
   - 8 no-match or read errors in 504 Read, Grep and Glob calls, across this session's transcripts;
-  - 9 of 48 failed-path events name a file whose name is in the repo today, moved or created since; a move causes the
-    first kind.
+  - 9 of 48 failed-path events name a file whose basename is in the repo today. That is a name match only; the file's
+    history was not checked.
   - A failure rate is not a search cost, and this mining did not measure search cost.

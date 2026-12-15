@@ -109,3 +109,54 @@ did.
   11. the three marker failures, the six zero-call answers and the prompt change.
 - **Not changed: the critic's claim that the 9 of 48 paths "exist today under another path".** The usage file says only
   that the basename is in the repo today. The page says "moved or created since".
+
+## Pass 2 (NOT READY: five blocking items), as returned, with the scratch path shortened
+
+> 1. Pass-1 blocking items: 1 NOT FIXED (hand-check timing relative to the first look not disclosed; the
+> "impossible" arithmetic wrong). 2-11 FIXED, with caveats: "the PREREG never said so" is contradicted by the PREREG's
+> correction note; "cite another page stating the same fact" does not fit F5 (an accept-string miss); "Two of the
+> four come from a question whose words differ from the page's title" names no two (F3 fits, A5 plausible); the "9 of
+> 48" causal sentence is unsupported; the checker counts only PREREG files as frozen, so the "9 new broken links"
+> definition should be stated; the zero-call explanation is wrong for some.
+>
+> 2. Recomputed, all match: the table; 59 pairs, 15 void cells (13 in replicate 1); the per-replicate figures; the
+> run totals; replicate 2 alone A0 79, A1 85 (+8%), A2 82 (+4%, lower in 2 of 3); five cells without replicate 1
+> batch 2: A0 139, A2 129 (−7%), A1 139 (0%, omitted); the no-void counterfactual; original keys; the mechanism
+> check; the hand-corrected sensitivity; power; the four misses; the usage counts. 65 listing calls of 530, 0-12 per
+> run.
+>
+> 3. Failed-run arithmetic: the failed run has 44 counted calls, not 42 (42 is G3's own count; C1's 2 come before it).
+> With A4 dropped, 12 tasks are scored: 10 unmarked plus G3. The no-void charge on the 11 cells is 165 (167 with C1),
+> 3.75-3.8 times 44, not "more than four times".
+>
+> 4. Story checks: N1 the run-total check was designed in amendment 2 with replicate 1's totals in view; its only
+> fresh evidence is replicate 2 (A2 +4%, lower in 2 of 3). N3 INDEX.md: 2 tool calls and 3 answers citing it, in 4 of
+> 6 A1 runs, not "opened 5 times in 6 runs" (same in LESSONS L115). N4 of the six zero-call answers, two (A0 r2 D5,
+> A2 r2 A1) have no earlier tool output with their accept string. N5 the five-cell figure omits A1 (0%). N6 "moved or
+> created since; a move causes the first kind" is not measured. N7 the broken-link definition. N8 F5. STATUS: "2
+> appels bruts" without the strict 3.2-3.8, and "39 faits" while 37 are scored. LESSONS L115: "files that grep does
+> not care about" is not measured; "the only one run under fixed rules" omits the added prompt sentence.
+>
+> Verdict: NOT READY. Blocking: (1) hand-check timing; (2) the failed-run arithmetic, also in the PREREG's correction
+> note; (3) the run-total check described as fixed before replicate 2; (4) the INDEX.md claim in the page and L115;
+> (5) the zero-call explanation.
+
+## What I checked and did (after pass 2)
+- **All five blocking items, and N5-N8, applied in the page.**
+  1. Hand-check timing: the key corrections came from my own check of replicate 1 after the first look; the full check
+     is the critic's, after both replicates.
+  2. Arithmetic: 44 calls; 11 scored cells charged 15 each, 165 calls, about 3.8 times. The PREREG's correction note
+     says G3 had 42 calls without the hand-back. That is G3's count, not the run's, so the note is right as written.
+  3. The run totals are now labelled as designed after replicate 1, with replicate 2's own figures beside them.
+  4. INDEX.md: 2 calls and 3 answers in 4 of 6 runs.
+  5. Zero-call answers: the cause is not established, and two have no earlier output that shows the answer.
+- **STATUS:** 37 facts scored of 39 asked; the strict 3.2-3.8 is given beside the raw 2.
+- **L115:** the entry is append-only, so a correction line follows it. It covers INDEX.md, the unmeasured "grep does
+  not care", the prompt sentence, and replicate 2's run totals.
+- **Not changed: "the PREREG never said so" (G1-G3).** The PREREG said nothing until the correction note, which was
+  written after the critic. The page's sentence is about the plan as it stood before the runs.
+- **Tests (3,812, run twice):** 6 failures and 9 errors, none in a file this work touched.
+  - The recorder tests stop at their own disk guard ("not recording: free disk 1.7 GB < 2.0 GB").
+  - Two forward-lane tests expect an empty local journal and found rows (20 in one). They depend on the lane's state,
+    not on code; I did not open the journals.
+  - One Pendle test expects a lane that has already run once.
