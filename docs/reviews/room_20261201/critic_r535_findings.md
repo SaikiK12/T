@@ -2,7 +2,7 @@
 
 Page read: `experiments/gap_breadth_ext_v1/FINDINGS.md`. Checked against PREREG.md, DEVIATIONS.md,
 results/report.json, results/post_checks.json, results/pair_daily_net_1x.csv, the R535 rows of
-docs/strategies/STRATEGY_BOOK.md (A1-A4), and registry/forecasts.csv (F055-F058).
+docs/STRATEGY_BOOK.md (A1-A4), and registry/forecasts.csv (F055-F058).
 
 Recomputed from the csv (window 2026-10-01..2026-11-16, equal-weight mean of live pairs, 1x):
 47 days, 12 pairs live each day, mean 0.002257%/day, annualized (x365) 0.8238%, NW t (lag 10, Bartlett,
@@ -86,7 +86,7 @@ docs/LESSONS.md:134-135 (L069): "The labelings that beat it all combine Bitfinex
 Bitfinex sleeve lost here (−13.5%/yr, line 23). So R533's surviving labelings include the sleeve that lost, and
 the page cites R533 as agreement without saying so. Direction: cleaner story (venue-specific reading kept clean).
 
-**E9. Line 43: "(`docs/strategies/STRATEGY_BOOK.md:58`)."** Wrong line. The decay text ("l'usure : environ −30 % du
+**E9. Line 43: "(`docs/STRATEGY_BOOK.md:58`)."** Wrong line. The decay text ("l'usure : environ −30 % du
 niveau par an") is on line 59, in card A1's "Maillon faible" row. It describes card A1's Kraken + Hyperliquid
 book, not the twelve-pair portfolio. Direction: neutral.
 

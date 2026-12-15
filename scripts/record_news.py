@@ -1,7 +1,7 @@
 """Point-in-time headline recorder: every FEEDS source polled every POLL_S seconds, each new item kept once with the
 time we first saw it.
 
-Why: the owner wants the lab to trade news "like a Bloomberg" (docs/VIDEO_DIG.md). Headline history with honest
+Why: the owner wants the lab to trade news "like a Bloomberg" (docs/archive/VIDEO_DIG.md). Headline history with honest
 timestamps cannot be backfilled from RSS (feeds keep only their latest items, and publishers edit times), so the record
 has to start now. Every row has both the publisher's time (`pub_utc`, as the feed states it) and ours (`seen_utc`,
 when this recorder first fetched it): a study may act only after `seen_utc`, plus its own reaction delay.

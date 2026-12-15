@@ -117,7 +117,7 @@ later-delisted coins.
 - **R304 `mlrank_v2`:** the same 6 clean books and a leak-only diagnostic. PREREG frozen before its run.
 - **Data:**
   - The panel's venue columns are survivor-biased for the venues above.
-  - `docs/FEATURE_VINTAGE_INTEGRITY.md` records them.
+  - `docs/archive/FEATURE_VINTAGE_INTEGRITY.md` records them.
   - Any lane that ranks coins by venue presence or by a survivor-only venue's values must exclude them or use only
     Gate and dYdX.
 - **Fix at the source:**

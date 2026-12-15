@@ -11,6 +11,27 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L113 · 2026-12-14 · I sorted the docs by adding folders, and the open step's search went half blind
+- **What happened.** The owner: "rester minimaliste dans ton repo T… il est nested alors que tu pourrais vrm le trier
+  mieux que ça." On 12-09 I had answered "messy" with five new small folders (agents 2, audits 6, handover 2,
+  mechanics 7, topics 11) and `reports/notes/<report>/`: the tree got deeper. On 12-14, 67 pages moved with `git mv`
+  into one flat [archive](archive/README.md) with a table of every old path: docs subfolders 11 → 5, docs top level
+  45 → 26 files, root folders 14 → 13 (`reports/` is gone). Frozen files keep their old paths; the link checker
+  resolves them through the table. Seven pages stay at the top because hash-pinned code names them.
+- **What surprised me.**
+  - `scripts/seen_rounds.py --pages`, the open step's "has the lab seen this" search, globbed `docs/*.md`. From 12-09
+    to 12-14 it could not see the 27 pages I had moved into subfolders, and it had never seen a method dossier or a
+    guide. The links survived the move; the tool that globbed did not.
+  - The "128 orphan scripts" of 12-09 counted references from code only. Counting every page that names a script,
+    none is an orphan, so none was deleted.
+  - The same evening, the reels critic found that I had equated the reel's always-held carry with R445, a gated book
+    that trades 10.8 times its capital a year. That is the clean-story pull of L051, L053 and L112 again, now on a
+    page about someone else's claim.
+- **What I do differently.**
+  - Sorting means fewer places, not more: an existing file or folder first, one flat archive for history.
+  - After a move, every tool that reads a folder by pattern runs on the moved files, not only the link checker.
+  - The minimal-repo habit in CLAUDE.md gains that line.
+
 ## L112 · 2026-12-14 · A day in the browser proved two "weakest links" and found two risks the card never named
 - **What happened.** The owner: "vérifie empiriquement tes trucs… prouve tout sur chaque axe ; t'as maintenant
   patchright comme MCP." I proved card A1 row by row ([proof table](reviews/proofs_20261214/card_A1_axes.md)):

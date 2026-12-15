@@ -77,4 +77,4 @@ and 20 days.
   id and forward onsets only. Those come about twice a year, so expect a long wait.
 - **BTC rows of 2020 are reserved.** One BOTH onset (2020-01-27) and the March 2020 VVIX spike fall there. With about 2
   onsets the 2020 sample cannot test this, so it is not proposed for the batch.
-- `docs/VIDEO_DIG.md` and methods row M278 are updated with this result.
+- `docs/archive/VIDEO_DIG.md` and methods row M278 are updated with this result.

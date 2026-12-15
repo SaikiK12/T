@@ -20,6 +20,6 @@ first version: **NOT READY**, 7 blocking and 9 minor items. Its report, condense
 | 13 | Minor | Row 16: "occasional" is the author's reading | Confirmed at `answers_20261124.md:42-44` | Row 16: occasional status and the rate assumed |
 | 14 | Minor | Row 5: "No A1 rule reads the cap" had no path | grep finds only a docstring at `scripts/run_xfund_eea.py:4` | Rows 4 and 5 cite the grep |
 | 15 | Minor | Row 12b: the ADL trigger was not quoted | Agreed | Trigger quoted |
-| 16 | Minor | No sizing line for 100 € cases; no exit path for a delisted contract | The card's exit rule names a withdrawn contract (`docs/strategies/STRATEGY_BOOK.md:70`); how Kraken closes it was not read; minimum lots were not checked | Listed under "Not checked" |
+| 16 | Minor | No sizing line for 100 € cases; no exit path for a delisted contract | The card's exit rule names a withdrawn contract (`docs/STRATEGY_BOOK.md:70`); how Kraken closes it was not read; minimum lots were not checked | Listed under "Not checked" |
 
 Every item was accepted. As in L051 and L053, all seven blocking items leaned toward the cleaner story.

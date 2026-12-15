@@ -28,7 +28,7 @@ The PREREG and the scorer are frozen and are not changed by these notes.
 - **The index files stop on 2026-11-06.** `data/lighter_index` holds BRENTOIL and WTI files for 2026-11-03 to 11-06
   only, all before that first window.
 - **No remaining host can record a window.**
-  - The project's only paper writer since 2026-11-07 is Codex's GitHub Actions runtime (R420, `docs/OPERATIONS.md`).
+  - The project's only paper writer since 2026-11-07 is Codex's GitHub Actions runtime (R420, `docs/archive/OPERATIONS.md`).
   - That runtime is refused by Lighter's WebSocket as a "restricted jurisdiction" (R428).
   - It also runs hourly jobs, not a stream held open across 23:29-00:29 UTC.
 - **The decision cannot be reached.**

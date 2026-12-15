@@ -12,9 +12,9 @@ Thorp's growth rule needs four inputs, and today three of them are guesses:
 | Input | What it is | Today | Where today's value comes from |
 |---|---|---|---|
 | E | net edge per book at the cost we will really pay | taker cost from book walks; maker measured on two venues only | `docs/reviews/recost_20261130.md`; `experiments/passive_kraken_v1/FINDINGS.md:26`; `experiments/gatefill_fwd/FINDINGS.md:18-19` |
-| s | how much of the in-sample edge survives choosing the rule | fixed at one half, by Thorp's advice, not measured | `CLAUDE.md` (Thorp principle); `docs/SIZING_EVIDENCE.md:73-76` gives c* = t²/(t² + 1) but needs "the deflated, out-of-sample t", which the lab has never measured for the carry rule |
-| J | the jump: a venue failing or one leg squeezed | venue-failure hazard in `scripts/stake_kelly.py`; squeeze not modelled | LUNA day −85.9% of one book without filters (`docs/strategies/STRATEGY_BOOK.md:92`) |
-| ρ | how the books move together | −0.04 between two books' net funding (R508 and R519, 343 days); median 0.17 over the 12 pairs; about 0.35 in crash months | `docs/strategies/STRATEGY_BOOK.md:19-22` |
+| s | how much of the in-sample edge survives choosing the rule | fixed at one half, by Thorp's advice, not measured | `CLAUDE.md` (Thorp principle); `docs/archive/SIZING_EVIDENCE.md:73-76` gives c* = t²/(t² + 1) but needs "the deflated, out-of-sample t", which the lab has never measured for the carry rule |
+| J | the jump: a venue failing or one leg squeezed | venue-failure hazard in `scripts/stake_kelly.py`; squeeze not modelled | LUNA day −85.9% of one book without filters (`docs/STRATEGY_BOOK.md:92`) |
+| ρ | how the books move together | −0.04 between two books' net funding (R508 and R519, 343 days); median 0.17 over the 12 pairs; about 0.35 in crash months | `docs/STRATEGY_BOOK.md:19-22` |
 
 The December reads give E forward. Without s, J and ρ, the stake will still be a guess on the day they land.
 
@@ -36,7 +36,7 @@ are 0 of 14 here, and its only claim on time is breadth.
 ## 3. Choice table (CLAUDE.md step 2)
 P is the family's pass share from `scripts/base_rates.py` today (carry 16 of 29, 55%; flow 1 of 14, 7%; options 0 of
 14), or assumed where marked. Value is what the step adds a year at stake 1 to the capacity of the books (assumed
-ranges; card A1's capital at 20 slots is $40-100k, and 97% of its return comes from coins trading under $100k a day on Kraken, `docs/strategies/STRATEGY_BOOK.md`, card A1). Cost is my hours.
+ranges; card A1's capital at 20 slots is $40-100k, and 97% of its return comes from coins trading under $100k a day on Kraken, `docs/STRATEGY_BOOK.md`, card A1). Cost is my hours.
 
 | Step | P | Value if true, €/yr (assumed) | Cost, h | P × mid value ÷ cost |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ data, and the menu of 240 books was chosen with hindsight.
 | The card's fixed rule alone, same measure, three decisions (no selection in it) | 0.48 | same; the room's critic, rerun by me |
 | Error of "keep half" / empirical Bayes / "keep all", annual points | 4.62 / 9.34 / 9.93 | `FINDINGS.md:61` |
 | 2026's share of the pick's sum (nine months) | 43% | `FINDINGS.md:34` |
-| Positive-part James-Stein factor c = 1 − 1/t² on the out-of-sample t (`docs/SIZING_EVIDENCE.md:76`) | 0.90 at 2x (t 3.08); 0.72 at 3x (t 1.89) | my arithmetic |
+| Positive-part James-Stein factor c = 1 − 1/t² on the out-of-sample t (`docs/archive/SIZING_EVIDENCE.md:76`) | 0.90 at 2x (t 3.08); 0.72 at 3x (t 1.89) | my arithmetic |
 
 **What it changes, step by step (each a lead; the readings that set it in brackets):**
 - **Step 4, s.** The rule-choice haircut is measured at 0.37-0.56 on this window, not assumed at 0.5 (Thorp p. 417;
@@ -125,7 +125,7 @@ archive call, refused; a documentation index read); neither changed anything.
 
 | Source (report) | What I checked myself | The passage that matters | What it changes |
 |---|---|---|---|
-| Kan-Zhou, JFQA 2007, Zhou's own copy (`reader_kan_zhou.md`) | Eq. 42 on the page image of p. 635 | c* = [(T−N−1)(T−N−4)/(T(T−2))] · [θ²/(θ² + N/T)]; "If Σ is known, then c* will consist only of the second term, which thus accounts for the estimation error in μ̂" | For one book the second term is t²/(t² + 1), the lab's formula (`docs/SIZING_EVIDENCE.md:73`). For K books sized together the penalty is K/T against the combined Sharpe. Their μ̂ ~ N(μ, Σ/T) is sampling error around a fixed mean; the decline R541 measured is the mean moving in time. **Step 4:** the edge to stake is s (time) × c (sampling), two factors, not one |
+| Kan-Zhou, JFQA 2007, Zhou's own copy (`reader_kan_zhou.md`) | Eq. 42 on the page image of p. 635 | c* = [(T−N−1)(T−N−4)/(T(T−2))] · [θ²/(θ² + N/T)]; "If Σ is known, then c* will consist only of the second term, which thus accounts for the estimation error in μ̂" | For one book the second term is t²/(t² + 1), the lab's formula (`docs/archive/SIZING_EVIDENCE.md:73`). For K books sized together the penalty is K/T against the combined Sharpe. Their μ̂ ~ N(μ, Σ/T) is sampling error around a fixed mean; the decline R541 measured is the mean moving in time. **Step 4:** the edge to stake is s (time) × c (sampling), two factors, not one |
 | My measurement on R541's 240 books, 2024-01..2026-09 at 2x (seen data, descriptive; scratch `picks/common.py`, `picks/omega.py`) | — | Deviations of each book from its own mean: mean pairwise correlation across books 0.19 by year (3 periods), 0.51 by quarter (12), 0.32 by month (34). But the errors that matter for sizing, a book's next-year net minus s × its past net, are mostly the book's own: the part shared by all books in a year is 0-29% of their variance (0.00 for K = 10-20, 0.29 for K = 3), and for the K = 20 books the year × venue-set cells explain 12%. In 2025 the venue sets moved apart: binance+gate K = 20 books went from −1.05% in sample to +8.83% out of sample while gate+hyperliquid went from +8.52% to −4.37% | **Step 4, not what I first wrote.** I first read R541 as a level error shared by all books. The next-year errors say otherwise: they are large (SD about 11-17 points a year on a 2x net of about 5%) and mostly specific to each book's parameters and venue set. Three years cannot fix the shared part. The joint sizing should carry the measured error covariance (a venue-set block, not one common draw), and K_eff stays an open question (KE1) |
 | MacLean-Thorp-Ziemba 2010 (Berkeley draft); Chopra-Ziemba 1993 through MTZ's Table 1 (`reader_kelly_errors.md`) | Table 1's rows in the draft's text | Errors in means cost 5.4, 22.5 and 56.8 times errors in covariances at risk tolerance 25, 50 and 75 ("about 20:2:1"); fractional Kelly α = 1/(1 − δ) holds for lognormal assets only | The reader's arithmetic, which I checked: if the true mean is s × the in-sample mean, half Kelly on the in-sample mean is 0.5/s = 0.89-1.35 times true Kelly at s 0.37-0.56. **Half Kelly alone is no margin.** The lab's rule (halve the edge, then half Kelly) is 0.25/s = 0.45-0.68 of true Kelly, which is where the margin is. Chopra-Ziemba itself has no legal copy found |
 | Lo-MacKinlay-Zhang, NBER w6257 (`reader_limit_fills.md`) | R513's rows (`experiments/passive_kraken_v1/results/rows.parquet`), thin coins at H = 6 h, 12,376 orders | Touch-based fills "vastly underestimate" execution times; filled orders cost −9.29 bp, unfilled +155.44, taker 20.01, fill rate 0.852 | **Step 2:** the maker saving breaks even at a fill rate of 0.822. A shortfall of 3 points (queue, latency, cancels) erases it, and each point costs at most 1.65 bp (the marginal misses are milder than the average miss). The decisive observation is real fills (open question N2, the owner's act); the desk analogue is a fill-by-distance ladder on R513's candles. **Corrected the same day (L086):** the queue is not a risk for R513's decided rule. A print strictly through the limit fills every order at it, which the reader's own section B2 says; I had read only its number. What remains is latency and the decision price, tested by R543 (`experiments/maker_latency_v1/`): **FRAGILE**. Without the first five-minute candle the saving falls from +4.91 to +0.30 bp; 2% of orders, missed at about 212 bp each, carry it. Taker stays the cost model of the Kraken legs |
@@ -150,7 +150,7 @@ joint sizing).
   year-to-year swings of the level do not lower expected growth by themselves. Three things do:
   - the error in the estimate of the level (Kan-Zhou's c*, now `stake_kelly.kz_scale`; its simulation test checks the
     quadratic approximation of growth, not exact log growth). c* = t²/(t² + 1) in the true t, and 1 − 1/t̂² is its
-    estimate from the measured t̂ (`docs/SIZING_EVIDENCE.md:73-76`): one rule, not two;
+    estimate from the measured t̂ (`docs/archive/SIZING_EVIDENCE.md:73-76`): one rule, not two;
   - the jumps: a venue failing is modelled; a leg liquidated or deleveraged (ADL) is not, in `stake_kelly.py`;
   - the variance term at leverage.
   Thorp's eq. 8.2 on the daily covariance belongs to the third, and is the smallest of the three here.

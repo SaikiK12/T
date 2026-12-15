@@ -8,7 +8,7 @@ within 4-24 h gross, but by less than the cost of trading them.
 - **Reproduce:** prereg sha 7b5d0844; `python scripts/fetch_gate.py`, then `python scripts/run_gate_lanes.py liq`.
 - **Window:** 2026-05-09..2026-09-30 (145 days, after 360 hours of thresholds). Events: 7,730 long-cascade and 6,504
   short-squeeze coin-hours (q95/q05 of each coin's trailing 720 h).
-- **Source claim:** `docs/CLAIMS.md` C07 (folklore, grade D).
+- **Source claim:** `docs/archive/CLAIMS.md` C07 (folklore, grade D).
 
 ## Numbers (slices of h hours, size 1/(h x K_L), K_L = 4.09; universe hedge; bp per day; NW t lag 5)
 | h | book | net 1x | gross | cost 1x | t (net) | net 2x | net 3x | turnover/day |

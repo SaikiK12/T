@@ -1,0 +1,26 @@
+# AL2 (b), 2026-12-15: negative-funding supply on Hyperliquid (command: .venv/bin/python al2_reverse_supply.py; script below)
+
+BTC 2025: days 365, days < -10%/yr: 3 in 2 runs, mean on those days -17.3%/yr, sum over them -0.142% of notional
+BTC 2026: days 321, days < -10%/yr: 6 in 5 runs, mean on those days -12.9%/yr, sum over them -0.212% of notional
+ETH 2025: days 365, days < -10%/yr: 10 in 6 runs, mean on those days -12.6%/yr, sum over them -0.346% of notional
+ETH 2026: days 321, days < -10%/yr: 11 in 5 runs, mean on those days -15.2%/yr, sum over them -0.459% of notional
+SOL 2025: days 365, days < -10%/yr: 30 in 16 runs, mean on those days -26.9%/yr, sum over them -2.212% of notional
+SOL 2026: days 321, days < -10%/yr: 46 in 20 runs, mean on those days -20.1%/yr, sum over them -2.529% of notional
+HYPE 2025: days 365, days < -10%/yr: 3 in 2 runs, mean on those days -31.0%/yr, sum over them -0.255% of notional
+HYPE 2026: days 321, days < -10%/yr: 2 in 2 runs, mean on those days -14.8%/yr, sum over them -0.081% of notional
+
+# ---- al2_reverse_supply.py ----
+"""AL2 (b): supply of negative-funding days on Hyperliquid, 2025-26, held data cut before 2026-11-18. A count of
+chances, not a test: perfect foresight, no borrow cost, no switching cost."""
+import pandas as pd
+CUT = pd.Timestamp("2026-11-18", tz="UTC")
+for c in ("BTC", "ETH", "SOL", "HYPE"):
+    d = pd.read_parquet(f"data/hyperliquid/funding/{c}.parquet")
+    d["t"] = pd.to_datetime(d.t, unit="ms", utc=True); d = d[(d.t < CUT) & (d.t >= "2025-01-01")]
+    day = d.set_index("t").rate.resample("1D").mean() * 8760 * 100   # %/yr, hourly prints
+    for y in (2025, 2026):
+        x = day[day.index.year == y]
+        neg = x[x < -10]
+        runs = (neg.index.to_series().diff() != pd.Timedelta("1D")).cumsum()
+        print(f"{c} {y}: days {len(x)}, days < -10%/yr: {len(neg)} in {runs.nunique() if len(neg) else 0} runs, "
+              f"mean on those days {neg.mean() if len(neg) else 0:.1f}%/yr, sum over them {neg.sum()/365:.3f}% of notional")

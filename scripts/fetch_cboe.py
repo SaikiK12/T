@@ -3,7 +3,7 @@ VIX1Y), vol of vol (VVIX), tail pricing (SKEW) and the other asset classes' vol 
 
 Why: the VIX term structure and VVIX are the classic "panic" gauges. When VIX trades above VIX3M (backwardation) or VVIX
 spikes, hedgers are paying up for near-term protection, and practitioners read that as a sign of a short-term bottom
-(docs/VIDEO_DIG.md, method M277). The lab already holds FRED's VIX close; this adds the rest of the curve.
+(docs/archive/VIDEO_DIG.md, method M277). The lab already holds FRED's VIX close; this adds the rest of the curve.
 
 Each series goes to data/cboe/<NAME>.parquet with columns day (YYYY-MM-DD), t (ms at 00:00 UTC of that day), open,
 high, low, close (VVIX and SKEW have close only, in `close`). A day's close is the 16:15 ET settlement, so it is public

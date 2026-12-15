@@ -5,7 +5,7 @@ the holdout was not read.
 
 - **Registry row:** R203 (trials: 6)
 - **Reproduce:** prereg sha e72930e0; `python scripts/run_itsm.py`.
-- **Source claim:** `docs/CLAIMS.md` C13 (Shen, Urquhart, Wang 2022).
+- **Source claim:** `docs/archive/CLAIMS.md` C13 (Shen, Urquhart, Wang 2022).
 
 ## Numbers (gross and net per trade-day, bp; NW t lag 5)
 | clock | coin | discovery gross (t) | validation gross (t) | net 1x discovery | net 1x validation |

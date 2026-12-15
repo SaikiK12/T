@@ -4,7 +4,7 @@ The KuCoin, Kraken, MEXC, Hyperliquid, Upbit and Bithumb histories behind `data/
 the markets those venues listed at download time. A coin Binance later delisted therefore has almost none of their
 columns, and whether a row has them tells a model which coins will die. Binance, Gate and dYdX include delisted
 contracts. `lab/daily.py` labels every column `pit`, which is about timing only; that file is a frozen input of
-several lanes, so the coverage label lives here. See docs/FEATURE_VINTAGE_INTEGRITY.md.
+several lanes, so the coverage label lives here. See docs/archive/FEATURE_VINTAGE_INTEGRITY.md.
 """
 import pandas as pd
 

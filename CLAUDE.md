@@ -139,7 +139,7 @@ not to add process.
    - **Precise strategies, frameworks and ML directly** (owner 2026-11-25 late).
      - A lead is written as a **strategy card**: instrument and venue, entry and exit rule, size, cost, measured net
        by year, capacity, status and the next test.
-     - The live cards are in `docs/strategies/STRATEGY_BOOK.md`.
+     - The live cards are in `docs/STRATEGY_BOOK.md`.
      - Frameworks (how the books combine, size and stop) and ML (with purged walk-forward validation, on the payer
        families first) are worked on directly, not only mentioned.
      - Precision is the output of reflection, not its opposite.
@@ -377,6 +377,8 @@ not to add process.
 - **A minimal repo** (owner 2026-12-14: "rester minimaliste… il est nested"). A new file only when no existing file can
   hold the content; a new folder only when it removes more than it adds. Dead code and dead pages leave the tree (git
   keeps them); history pages go to one flat archive. Each session leaves the root and the `docs/` root no larger than
-  it found them, and `scripts/repo_tree.py` shows the counts.
+  it found them, and `scripts/repo_tree.py` shows the counts. After a move, every script that reads a folder by
+  pattern is run on the moved files, not only the link checker (L113: a glob of `docs/*.md` hid 27 moved pages
+  from the seen-before search for five days).
 - **Never write over a path I have not checked.** Before creating a file, test that the path is new (`git ls-files`,
   `test -e`). A shell heredoc overwrites silently (L019).

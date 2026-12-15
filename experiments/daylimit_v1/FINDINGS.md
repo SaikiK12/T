@@ -7,7 +7,7 @@ in-sample (t -8.3) and 57 bp a day on 2025-07..2026-09.
 
 - **Registry row:** R208 (trials: 30)
 - **Reproduce:** prereg sha 5c1cdac7; `python scripts/run_daylimit.py` (about 1 minute).
-- **Source claim:** `docs/CLAIMS.md` C17 (course material and prop-firm rules; grade D).
+- **Source claim:** `docs/archive/CLAIMS.md` C17 (course material and prop-firm rules; grade D).
 
 ## Numbers (1x costs; d = overlay minus unfiltered, bp per day, NW t lag 10)
 Book F, flow72 combined (unfiltered: +12.1 bp/day in-sample, Sharpe 1.59, max DD 26%; +23.1 bp/day on the second

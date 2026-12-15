@@ -40,7 +40,7 @@ absentes, l’hôte inaccessible et les dates prospectives restent des dépendan
 - [Disponibilité des archives](project_execution_20261104/archive_availability.json) :12dossiers indexés à distance, mais daily_v2/metrics_full/fundingRate absents de cet index. Aucun chunk supplémentaire récupéré. Les noms ne prouvent ni couverture complète ni admissibilité.
 - [Diagnostic qx](project_execution_20261104/qx_registration_diagnostic.json) :le seul reçu de calcul versionné indique que l’enregistrement n’était pas demandé. Aucune interruption de registre démontrée et aucune réparation silencieuse ; la reprise automatique reste ouverte.
 - [R402](../../experiments/carry_targeted_costs_v1/PREREG.md) :successeur distinct par contrat, avec sources officielles et tests de lots/unités ; les2MiB R401 restent dans le même budget5MiB. Tentative terminée PARTIAL :19requêtes,2paires avec calcul d’entrée conditionnel ; arrêt sur timeout/dépassement de temps, journal bloqué sans retry. [Résultat](../../experiments/carry_targeted_costs_v1/FINDINGS.md).
-- [Reprise courante](../handover/SCHEDULED_CHECKS.md) : aucun registre réécrit,
+- [Reprise courante](../guides/SCHEDULED_CHECKS.md) : aucun registre réécrit,
   aucun lot réservé terminé relancé, aucune manipulation d’un writer actif.
 
 ## Validation

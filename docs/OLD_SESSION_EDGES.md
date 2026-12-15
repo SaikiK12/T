@@ -33,7 +33,7 @@ Every number below is as the old session printed it. None was re-run here.
 
 **Lab check.** `registry/rounds.csv` already holds old-session rows R143, R144, R180, R181, R182 and R183, with the same content.
 Every other old round from R146 to R179 is absent. R180 and R181 have no code or data in this repo.
-`docs/EDGE_SCOREBOARD.md` says the unlock lane lives in the original project.
+`docs/archive/EDGE_SCOREBOARD.md` says the unlock lane lives in the original project.
 
 ## 3. Non-null and unclear edges, ranked by evidence
 
@@ -196,4 +196,4 @@ Standing rules visible in the old session: no subagents; no real orders or money
 
 - `scratchpad/oldsession/chunk_results.json` and `notes_000.md` to `notes_014.md`.
 - Pages read in this job: `scratchpad/oldsession/c14/page42.txt` to `page49.txt`. Raw tool results are under `/root/.claude/projects/-home-user-T/a4c99094-0eba-54d5-9f6a-3abc85cabed2/tool-results/`.
-- Lab files: `registry/rounds.csv`, `docs/EDGE_SCOREBOARD.md`, `docs/MAP.md`, `docs/CLAIMS.md`, `docs/topics/RESEARCH_COVERAGE_LEDGER.md`, `lab/data.py`, `lab/engine.py` (`cost_matrix`), `lab/prereg.py`, `lab/registry.py`.
+- Lab files: `registry/rounds.csv`, `docs/archive/EDGE_SCOREBOARD.md`, `docs/archive/MAP.md`, `docs/archive/CLAIMS.md`, `docs/archive/RESEARCH_COVERAGE_LEDGER.md`, `lab/data.py`, `lab/engine.py` (`cost_matrix`), `lab/prereg.py`, `lab/registry.py`.

@@ -10,7 +10,7 @@ READER REPORT: OKX and Binance settlement and airdrop rules (2026-12-09). Scratc
 CAVEAT ON QUOTES: WebFetch returns a small model's extraction, not raw page bytes. Quotes below are as extracted and should be checked by a critic against the page before any number moves money. Where I only saw a search snippet, I say so.
 
 ## 0. What the lab already has (seen_rounds.py --pages, and registry)
-- settlement: 14 pages, incl. docs/reviews/room_20261130/scout_settlement.md (OKX/Deribit/CF/Bybit settlement table, lines 23-30), docs/reviews/room_20261203/scout_crypto_plumbing.md (lines 1-40), docs/TRADER_TALKS.md.
+- settlement: 14 pages, incl. docs/reviews/room_20261130/scout_settlement.md (OKX/Deribit/CF/Bybit settlement table, lines 23-30), docs/reviews/room_20261203/scout_crypto_plumbing.md (lines 1-40), docs/archive/TRADER_TALKS.md.
 - HODLer: 2 pages, only docs/reviews/breadth_sweep_20261209.md (row 1, line 29; line 52 says these were quoted from snippets) and room_20261203/scout_crypto_plumbing.md.
 - launchpool: 1 page in the sweep, 2 in room_20261203/scout_crypto_plumbing.md. Its table (line ~14) lists "Pre-listing Launchpool/HODLer short | C09, R271/R272 (candidates.csv:10) | Forward paper. Family RC failed."
 - registry/methods.csv:275 M303 (Deribit 30-min TWAP, TESTED; R289 NULL, R296 NULL; SETTLE family rc_p 0.87). Note: M303 was not the cheap OKX test; it is Deribit only.

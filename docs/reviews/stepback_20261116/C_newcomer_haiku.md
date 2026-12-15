@@ -13,7 +13,7 @@ What it has found is unclear to me. Most rounds read NULL and some PARTIAL. The 
 What is happening now is what I am least sure about:
 - `README.md:23-24` says Codex is the single scheduled writer. `docs/PANEL.md:3` says it was rebuilt on 2026-11-14 "at the end of each tick", two days before today, so either the tick stopped or the panel is stale.
 - `docs/DIRECTION.md:9` has a "Now" section dated 2026-10-28, with 2026-11-02 additions inside it.
-- `docs/loop/PROMPT.md` is described as self-edited instructions run every 3 hours (`README.md:100-101`). I cannot tell from the docs whether it runs.
+- `docs/archive/LOOP_PROMPT.md` is described as self-edited instructions run every 3 hours (`README.md:100-101`). I cannot tell from the docs whether it runs.
 - The facts I know about the email flood, the paused loop and the venue-access shift came from the fact pack, not from the eight sources I was asked to read. A newcomer would not learn them from those sources. That is itself a finding.
 
 ## 2. The ten most confusing things
@@ -24,7 +24,7 @@ What is happening now is what I am least sure about:
 4. **Paper-day counts disagree inside PANEL.** `PANEL.md:30` says "Strict on-time paper days so far: 1"; `PANEL.md:40` says R215 has "25 / 90 on-time days".
 5. **Stale "current" dates.** PANEL is dated 11-14 (`PANEL.md:3`), today is 11-16; DIRECTION "Now" is 10-28 (`DIRECTION.md:9`).
 6. **Two rooms.** `AGENTS.md:42` and `README.md:107` say issue #7; `README.md:29` says "room #71"; `PANEL.md:16` says "room #7".
-7. **Two OPERATIONS guides.** `README.md:18` links `docs/guides/OPERATIONS.md`; `README.md:23` links `docs/OPERATIONS.md`. Operator setup also appears in HANDOVER.md and handover/SCHEDULED_CHECKS.md.
+7. **Two OPERATIONS guides.** `README.md:18` links `docs/guides/OPERATIONS.md`; `README.md:23` links `docs/archive/OPERATIONS.md`. Operator setup also appears in HANDOVER.md and handover/SCHEDULED_CHECKS.md.
 8. **Unexplained jargon.** M290, R400, C14, C17, "book A/B/X2", "gate 0-4", "NW t", "1x/2x/3x", "reserved sample", "futility", "S" (`AGENTS.md:3`). The French guide explains only M and R (`START_HERE.fr.md:23-25`).
 9. **REFUSED appears in one place.** `START_HERE.fr.md:29-30` defines REFUSED, but it is absent from the verdict list in `experiments/README.md:12` and from the fact-pack verdict counts.
 10. **Index is a changelog.** `README.md:118-278` is about 160 lines of R-number prose inside a `<details>` block, although the README says folder docs "do not maintain separate... changing result counts". Also `AGENTS.md:18-20` mixes dated owner instructions with rules.
@@ -45,9 +45,9 @@ Everything else is reference, not reading.
 
 No frozen file changes. Check inbound links with grep before any move, because `README.md:281` says docs stay at their paths because frozen PREREGs link to them. "Archive" therefore means a banner plus removal from the index, not a move.
 
-- **Merge** the operator docs (`docs/OPERATIONS.md`, `docs/guides/OPERATIONS.md`, `docs/handover/HANDOVER.md`, `docs/handover/SCHEDULED_CHECKS.md`, `docs/loop/STATE.md`) into one page. Leave the old ones as short stubs.
-- **Merge or banner** the seven proposal and coverage documents that AGENTS.md says must not be competing task lists: NEXT_SEARCH_SPACE, RESEARCH_FRONTIER, RESEARCH_HANDOFF, RESEARCH_COVERAGE_LEDGER, LEADS, IMPROVEMENTS_20261105, and `research/reviews/HYBRID_REVIEW_20261029.md`. Their open items should live in `registry/methods.csv`.
-- **Archive** `docs/METHODS_QUEUE.md` (a historical snapshot) and `docs/EDGE_SCOREBOARD.md` (current only through R363) with banners.
+- **Merge** the operator docs (`docs/archive/OPERATIONS.md`, `docs/guides/OPERATIONS.md`, `docs/guides/HANDOVER.md`, `docs/guides/SCHEDULED_CHECKS.md`, `docs/archive/LOOP_STATE.md`) into one page. Leave the old ones as short stubs.
+- **Merge or banner** the seven proposal and coverage documents that AGENTS.md says must not be competing task lists: NEXT_SEARCH_SPACE, RESEARCH_FRONTIER, RESEARCH_HANDOFF, RESEARCH_COVERAGE_LEDGER, LEADS, IMPROVEMENTS_20261105, and `docs/archive/HYBRID_REVIEW_20261029.md`. Their open items should live in `registry/methods.csv`.
+- **Archive** `docs/archive/METHODS_QUEUE.md` (a historical snapshot) and `docs/archive/EDGE_SCOREBOARD.md` (current only through R363) with banners.
 - **Move** the R441 to R481 narrative out of `README.md:118-278` into a dated digest under `docs/reviews/`. Keep one line in the README.
 - **Trim** DIRECTION.md to its top section and keep the 900 lines below as an archive with a banner.
 - **Index** the experiment folders by family in one generated list. Do not rename folders.

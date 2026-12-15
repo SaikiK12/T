@@ -6,7 +6,7 @@ High carry marked bull phases (2023-2024), not tops.
 
 - **Registry row:** R207 (trials: 4)
 - **Reproduce:** prereg sha 6875765c; `python scripts/run_carrycrash.py`.
-- **Source claim:** `docs/CLAIMS.md` C08 (Schmeling, Schrimpf, Todorov 2023).
+- **Source claim:** `docs/archive/CLAIMS.md` C08 (Schmeling, Schrimpf, Todorov 2023).
 
 ## Numbers (BTC short overlay, weight 1; NW t lag 10; days without a position count as 0)
 | signal | hold | window | days in position | episodes | total 1x | bp/day 1x | t | total 2x | total 3x | max DD |

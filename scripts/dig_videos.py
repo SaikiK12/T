@@ -12,7 +12,7 @@ read what they actually say about what to trade. Steps:
 4. `grep`: print caption passages around the mechanism words in GREP (or --words), per video or podcast episode
    (scripts/dig_podcasts.py writes those), so a reader sees what was said.
 
-Media is never downloaded; captions are text. data/ is gitignored, so docs/VIDEO_DIG.md holds the reading.
+Media is never downloaded; captions are text. data/ is gitignored, so docs/archive/VIDEO_DIG.md holds the reading.
 yt-dlp runs from a separate tool environment: --ytdlp PATH (default: yt-dlp on PATH).
 
 usage: python scripts/dig_videos.py search|pick|subs|grep [--ytdlp PATH] [--limit N] [--ids FILE]

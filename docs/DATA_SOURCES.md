@@ -1,6 +1,6 @@
 # Data sources: what was downloaded, from where, and how to check it
 
-`data/` is gitignored. The comparison with other projects' data is in `docs/topics/BENCHMARK.md`. Each download has a provenance record in `docs/provenance/<folder>.json`, written by
+`data/` is gitignored. The comparison with other projects' data is in `docs/archive/BENCHMARK.md`. Each download has a provenance record in `docs/provenance/<folder>.json`, written by
 `scripts/data_provenance.py`. The record holds:
 - every file's size and sha256, plus a combined digest;
 - file counts per subfolder;
@@ -137,7 +137,7 @@ digests are in `experiments/recorders/journal/digests.csv`.
     - Its terms forbid redistributing the data. Nothing from it is ever committed; `data/` is gitignored.
   - **What it would add:**
     - 1-minute US index and FX history for the blocked index lanes (M212);
-    - US option prints for a QuantData-style flow test on SPY/QQQ (`docs/QUANTDATA.md`);
+    - US option prints for a QuantData-style flow test on SPY/QQQ (`docs/archive/QUANTDATA.md`);
     - COT and macro series, partly held already in `data/macro`, as a cross-check.
   - **Code:** the client is read-only reference. Its code is not run here; a fetcher would call the REST API
     directly.

@@ -9,7 +9,7 @@ times the drawdown and t 1.43. The coins that Gate flags and Binance does not (G
   each hour ages out), then `python scripts/run_gate_lanes.py xvenue`.
 - **Window:** 2026-04-27..2026-09-30 (157 days), inside the spent flow72 holdout. **Cannot confirm anything**; as
   pre-registered, the question was whether a second venue tells the same story.
-- **Source claim:** `docs/CLAIMS.md` C06.
+- **Source claim:** `docs/archive/CLAIMS.md` C06.
 
 ## Numbers (72 h short slices, size 1/(72 x 9.316), universe hedge; daily, bp; NW t lag 10)
 | book | total 1x | net bp/day 1x | gross bp/day | cost bp/day 1x | t | Sharpe | max DD | net 2x | net 3x |

@@ -122,8 +122,8 @@ def document_group(path):
         return 'User guides'
     if parts[:2] == ('docs', 'reviews'):
         return 'Integrity reviews and fixes'
-    if parts[:2] == ('docs', 'handover'):
-        return 'Operating rules and decisions'
+    if parts[:2] == ('docs', 'archive') and not any(PurePosixPath(path).stem in n for n in DOC_GROUPS.values()):
+        return 'Historical reports and supporting notes'  # the old reports, their notes and the 10-29 reviews
     if parts[0] in {'reports', 'research_notes'}:
         return 'Historical reports and supporting notes'
     if parts[0] == 'research':

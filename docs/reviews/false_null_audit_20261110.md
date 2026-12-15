@@ -80,7 +80,7 @@ test is a new lane with its own id (AGENTS rules 1-2).
   and R413. Their journals are owned by Codex's hourly GitHub runtime (`quant-paper-priority.yml`), which then failed
   from 09:33 to 12:33 UTC with "journal/raw state diverged" (`lab/runtime_takeover.py:71`).
   - Fixed in 1ec28d2: the six journal files were restored to their canonical prefix.
-  - `docs/loop/PROMPT.md` now says never to run R406, R413 or R419 locally.
+  - `docs/archive/LOOP_PROMPT.md` now says never to run R406, R413 or R419 locally.
   - The cause was a wrong belief, not code: I thought every forward lane had stopped on 11-06.
 
 ## What was acted on

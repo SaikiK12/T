@@ -1,4 +1,4 @@
-"""Forward collector of on-chain trader data from Hyperliquid, for docs/CLAIMS.md C04 (do top on-chain traders keep
+"""Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep
 winning; does mirroring their positions pay). Data collection only: no statistic. The sources keep no history, so the
 outputs are small gzipped CSVs under experiments/copylead_data/hyperliquid/, meant to be committed.
 

@@ -4,7 +4,7 @@ name: Carry paper lanes (Claude)
 # and of R285/R415, which read only those journals. Paper only: public market data, no key, no order.
 # Each lane's data root (data/<lane>/, gitignored) lives in the Actions cache. If the cache is lost, the lane rebuilds
 # it from the public APIs from its warm day (2026-08-01), exactly as a lane without an archive does.
-# The local loop must not tick these lanes while this workflow owns them (docs/loop/STATE.md, 2026-11-10).
+# The local loop must not tick these lanes while this workflow owns them (docs/archive/LOOP_STATE.md, 2026-11-10).
 on:
   schedule:
     - cron: '29 0-7 * * *'      # the carry lanes book day D after 00:00 UTC and wait up to 6 h for every venue's closes

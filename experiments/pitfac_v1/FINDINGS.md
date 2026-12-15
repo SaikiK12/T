@@ -144,5 +144,5 @@ none of the three survives the reality check.
   survive. Its 24 h quintile book lost money at 1x, 2x and 3x, and none of the three passed, so no verdict
   changes.
 - **Do not reuse these three factors' ICs** as evidence for venue breadth or the Korean premium. `lab/coverage.py` lists
-  the leaking columns, and `docs/FEATURE_VINTAGE_INTEGRITY.md` has the coverage table. This note does not change any
+  the leaking columns, and `docs/archive/FEATURE_VINTAGE_INTEGRITY.md` has the coverage table. This note does not change any
   frozen file.

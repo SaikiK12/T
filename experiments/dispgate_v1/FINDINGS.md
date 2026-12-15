@@ -12,7 +12,7 @@
 - **Reproduce:** prereg sha 8d45ae97, frozen in commit 6298b06 before the run. Run `python scripts/run_dispgate.py`
   (about 1 minute).
 - **Parity:** books A, B and X2 equal R217's `daily.npz` exactly (max |diff| 0).
-- **Origin:** queue M003; rule #7 of `docs/SIZING_EVIDENCE.md` (the momentum-crash rule).
+- **Origin:** queue M003; rule #7 of `docs/archive/SIZING_EVIDENCE.md` (the momentum-crash rule).
 
 ## When the gate was on (m = 0.5)
 

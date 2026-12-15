@@ -141,7 +141,7 @@ def main(argv=None):
     L += ["## 4. Waiting on the owner", ""] + [f"- {w}" for w in WAITING] + [""]
     last = reg.tail(8)[["id", "lane", "status", "verdict", "trials"]]
     L += ["## 5. Latest rounds", "", table(last), "",
-          "Details: [MAP](MAP.md), [EDGE_SCOREBOARD](EDGE_SCOREBOARD.md), "
+          "Details: [MAP](archive/MAP.md), [EDGE_SCOREBOARD](archive/EDGE_SCOREBOARD.md), "
           "[canonical methods registry](../registry/methods.csv), "
           "[GATES](GATES.md), [CRITIQUE](CRITIQUE.md), "
           "[room #7](https://github.com/SaikiK12/T/issues/7).", ""]

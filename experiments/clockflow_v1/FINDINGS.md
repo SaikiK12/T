@@ -17,7 +17,7 @@
     last Friday, the input hash check, and that a planted open reversal is booked by the fade and lost by the follow.
 
 ## What was tested
-Two clock ideas from `docs/TRADER_TALKS.md`, on Binance BTC, ETH and SOL perps, 1-minute bars (new to the lab):
+Two clock ideas from `docs/archive/TRADER_TALKS.md`, on Binance BTC, ETH and SOL perps, 1-minute bars (new to the lab):
 - **OPEN (M301), 24 variants.** A French prop-room founder says his room buys the flush at the US cash open every
   day. On NYSE days, the move m over the first w minutes after 09:30 New York, scaled by its own 60-day σ. Trade when
   |m| ≥ kσ, fade or follow, enter one minute after the window and hold h minutes. w ∈ {5, 15, 30}, k ∈ {1, 2},

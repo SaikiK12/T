@@ -10,7 +10,7 @@ Read-only. No accounts, orders or credentials. No venue was accessed from France
 - registry/methods.csv:263 (M291): Polymarket No-bias and favourite-longshot rows, BLOCKED (venue, region and wallet need the owner's yes).
 - registry/methods.csv:59 (M058): Kalshi market making, BLOCKED (live recorder needs the owner's yes).
 - docs/reviews/literature_edges_verified_20261207.md:25 ("CRITIC KILL #2"): NegRisk multi-leg arbitrage named, status BLOCKED_FR_ACCESS. No registry row for NegRisk; no test.
-- docs/LEADS.md:104: "Prediction markets are not legal for the owner."
+- docs/archive/LEADS.md:104: "Prediction markets are not legal for the owner."
 - grep of registry/methods.csv and docs/reviews/open_questions.md for "negrisk", "neg.risk", "multi-outcome", "betfair", "exchange": no prediction-market test row. M164 and M165 are marketing and tool rows only.
 - Not searched in depth: ANJ promotional-strategy decisions (only met via search results, see candidate 2). I did not grep the registry for "promo" or "bonus".
 
@@ -40,7 +40,7 @@ Read-only. No accounts, orders or credentials. No venue was accessed from France
 
 - Question: do ANJ-approved promotional strategies of licensed operators (bookmaker, not exchange) create a fixed-value payment that a French client can collect net of wagering requirements?
 - Mechanism: the operator's own promotion, governed by an ANJ decision. Primary: the ANJ decisions for promotional strategy, e.g. https://anj.fr/sites/default/files/2025-12/Décision n°2025-187 stratégie promotionnelle BETCLIC.pdf and the BETSSON one (n°2025-188), both found by search and NOT yet read. Who must trade: the operator pays a promotional credit to win turnover; the client must meet a wagering rule. Constraint: the rollover and the odds floor set in the decision.
-- Lab coverage: M164 (docs/METHODS_QUEUE.md:228) covers "comment-gated guides, prop-firm promo, 'liquid prediction markets'" as marketing only; no row tests the ANJ promo rule. Not fully checked beyond that.
+- Lab coverage: M164 (docs/archive/METHODS_QUEUE.md:228) covers "comment-gated guides, prop-firm promo, 'liquid prediction markets'" as marketing only; no row tests the ANJ promo rule. Not fully checked beyond that.
 - Data needed: the two ANJ decisions (read them; PDF, not yet fetched), the operator's published odds for one week (public pages, not tested).
 - Cheapest decisive observation: read the wagering and odds rules in the two decisions; compute the expected cost of the rollover at the published odds for one reference bet. Desk work only.
 - Fermi size (assumed): a promotion of about 20-50 EUR per client, a few per year. For a 2,000 EUR stake the value is about 0.5-2% a year at best, assumed; not measured.

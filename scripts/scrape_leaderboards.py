@@ -1,4 +1,4 @@
-"""Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/CLAIMS.md
+"""Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md
 C02, C21, C22). Data collection only: no statistic. One file per venue per UTC day; a day already written is skipped,
 so running it every tick is harmless. Snapshots are small gzipped CSVs, committed, because the lists keep no history.
 

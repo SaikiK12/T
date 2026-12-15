@@ -56,7 +56,7 @@ Adding a ledger row needs no catalog regeneration. Changing code under `lab/` or
 `python scripts/catalog.py` after staging, and not while a forward orchestrator batch runs.
 
 ## Subagent brief template
-- Lens: one lens from `docs/loop/PROMPT.md`; the constraint table; the read-only rule.
+- Lens: one lens from `docs/archive/LOOP_PROMPT.md`; the constraint table; the read-only rule.
 - Spent families: the list of families already tested, so they are not rediscovered.
 - Output: at most 900 words, a URL for every fact, `UNVERIFIED` where unsure, the nearest Mxxx or `NEW`.
 - Ask for: mechanism, frequency, latency, fee and capital needed, public data, a falsifiable kill test.

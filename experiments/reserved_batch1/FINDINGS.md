@@ -112,7 +112,7 @@ are in bp of capital per day.
 - **Post-archive bars.** Refreshed first with `scripts/fetch_binance_recent.py --unlock-post-archive --end 2026-11-02`:
   16 symbols, 549 daily files, manifest sha `08d2a4ae11bd`. No 451 from data.binance.vision.
 - **The bins placeholder was used.** C11's dry parity loads `data/research/bins.npy`. A sparse placeholder with the
-  true header stood in (see `docs/handover/SCHEDULED_CHECKS.md`); C11 discards the bins. It was removed after the
+  true header stood in (see `docs/guides/SCHEDULED_CHECKS.md`); C11 discards the bins. It was removed after the
   read (`rm data/research/bins.npy data/research/bins.npy.PLACEHOLDER.txt`). The real data stays in `bins.npy.xz`.
 - **No re-run.** The runner refuses a second read because `results/batch.json` exists.
 - **Nothing else.** No key, order, money or download beyond the post-archive bars.

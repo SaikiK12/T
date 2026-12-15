@@ -22,7 +22,7 @@ either a search snippet (labelled) or "not verified". No number here is measured
   `docs/reviews/room_20261130/scout_eu_etps.md` (2026-11-30) read the Xetra rules and found no readable
   creation or redemption text.
 - Closing-auction and Xetra ETP rows: `docs/reviews/room_20261130/scout_eu_etps.md` section 2 (PARTIAL).
-- Livret: `docs/strategies/STRATEGY_BOOK.md:74` uses a 4.13% livret rate as the cost hurdle. I did not verify that rate
+- Livret: `docs/STRATEGY_BOOK.md:74` uses a 4.13% livret rate as the cost hurdle. I did not verify that rate
   on a primary page (the service-public fetch returned 404). The 5.55% bar comes from the task brief.
 
 ## 1. Candidate questions

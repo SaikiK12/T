@@ -8,7 +8,7 @@ extremes has the claimed sign in both windows, but it is noisy, and the signal i
 - **Reproduce:** prereg sha cf97c443; `python scripts/fetch_extra.py`, then `python scripts/run_cbprem.py`.
 - **Windows:** in-sample 2021-01-01..2025-06-30 (the premium exists from 2021-05-04, when Coinbase's USDT-USD starts),
   holdout 2025-07-01..2026-09-30 (this lane's own, now spent).
-- **Source claim:** `docs/CLAIMS.md` C18 (grade D).
+- **Source claim:** `docs/archive/CLAIMS.md` C18 (grade D).
 
 ## Numbers (slices of size 1/h, so the position is at most 1; daily net including idle days, bp; NW t lag 10)
 | coin | h | in-sample 1x (t) | holdout 1x (t) | in-sample 2x / 3x | holdout 2x / 3x | max DD in / out |

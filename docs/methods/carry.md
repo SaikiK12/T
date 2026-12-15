@@ -107,7 +107,7 @@ I checked myself on the PDF.
   - equal weight (88 of 93);
   - no price forecast;
   - liquidation modelled twice (R280, R478).
-- **Where the money question stands** (`docs/strategies/STRATEGY_BOOK.md`):
+- **Where the money question stands** (`docs/STRATEGY_BOOK.md`):
 
   | Book | In sample | Oct-Nov 2026 (R535) | Capacity and costs |
   |---|---|---|---|

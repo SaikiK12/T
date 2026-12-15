@@ -20,7 +20,7 @@ A pre-registered strategy-discovery lab for crypto perpetual futures.
 | Understand the project and the identifiers | [Human reading guide](docs/guides/START_HERE.fr.md) |
 | See what is true now and what is next | [Status](docs/STATUS.md), then the [live methods queue](registry/methods.csv); [direction](docs/DIRECTION.md) keeps dated owner decisions |
 | See the whole lab in one screen | `python scripts/lab_board.py` (repo health, stale labels, data end dates, recorders, open forecasts, refresh queue) and the [refresh queue](registry/refresh_queue.csv) |
-| See the strategies, their evidence and the money calendar | [Strategy book](docs/strategies/STRATEGY_BOOK.md) (French), the [December decision](docs/reviews/december_decision_20261125.md), and the owner's lab map ([source](docs/guides/carte_du_lab.html)) |
+| See the strategies, their evidence and the money calendar | [Strategy book](docs/STRATEGY_BOOK.md) (French), the [December decision](docs/reviews/december_decision_20261125.md), and the owner's lab map ([source](docs/guides/carte_du_lab.html)) |
 | See every research plan's answer and next step | [Family ledger](docs/reviews/family_ledger.md) and [Method dossiers (all 13 families)](docs/methods/README.md) |
 | See how the work is done after a discovery | [Quant playbook](docs/QUANT_PLAYBOOK.md) |
 | Read an experiment's actual scope and result | [Experiment catalog](experiments/README.md), then its PREREG and FINDINGS |
@@ -43,7 +43,7 @@ Coordination:
 - [Issue #7](https://github.com/SaikiK12/T/issues/7) holds writer claims and handoffs.
 - [Room #71](https://github.com/SaikiK12/T/issues/71) held Codex's subagent triage (historical).
 - Codex has been unavailable since 2026-11-09. Its R420 runtime ends its dispatch by design on 2026-11-19, and
-  [Operations](docs/OPERATIONS.md) keeps its details.
+  [Operations](docs/archive/OPERATIONS.md) keeps its details.
 
 Process success, complete on-time data, and admission through the [research gates](docs/GATES.md) are separate
 states. This page does not copy changing returns, observation counts or process-health claims.
@@ -61,32 +61,23 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                450  reading guides, rules, method dossiers, reviews and provenance
-  agents/                              2  briefs for other agents (Gemini, the free AI agent)
-  audits/                              6  dated audits of the lab and the repository
-  guides/                              5  reading guides (French and English), the handover, the operator guide
-  handover/                            2  the 2026-11 handover and scheduled checks
-  loop/                                2  the loop prompt and its state
-  mechanics/                           7  how perps, carry accounting, execution and venue contracts work
+docs/                                471  reading guides, rules, method dossiers, reviews and provenance
+  archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             4  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         67  one provenance record per data folder
-  reviews/                           298  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
-  strategies/                          1  the strategy book (live cards)
-  topics/                             11  topic notes: maps, benchmarks, frontiers, search
+  reviews/                           299  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4125  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 126  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-reports/                              13  narrative reports and owner briefings
-  notes/                               6  supporting notes for the narrative reports
-research/                            382  received sources, research designs and prototypes
+research/                            374  received sources, research designs and prototypes
   datasets/                           14  small tracked datasets
   discovery/                           2  discovery notes
   fixtures/                            6  test fixtures
   intake/                            309  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-  reviews/                             8  dated research reviews
 scripts/                             629  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               480  unittest suite, one module per script or lab module
@@ -111,7 +102,7 @@ Counts are tracked files; regenerate with `python scripts/repo_tree.py`.
 <!-- tree:end -->
 
 Folder guides: [docs](docs/README.md) · [registry](registry/README.md) · [experiments](experiments/README.md) ·
-[research](research/README.md) · [reports](reports/README.md) · [notes](reports/notes/README.md) ·
+[research](research/README.md) · [archive](docs/archive/README.md) ·
 [lab](lab/README.md) · [scripts](scripts/README.md) · [engine](engine/README.md) ·
 [dashboard](dashboard/README.md) · [templates](templates/README.md) · [tests](tests/README.md).
 
@@ -169,7 +160,7 @@ Read by task, not the whole list.
 - [`STATUS.md`](docs/STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
 - [`methods/README.md`](docs/methods/README.md) **live**: ladder dossiers covering all 13 research families (`vaults`, `flow`, `calendar_weekend`, `forced_flows`, `carry`, `gex`, `xsec_micro`).
 - [`QUANT_PLAYBOOK.md`](docs/QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
-- [`strategies/STRATEGY_BOOK.md`](docs/strategies/STRATEGY_BOOK.md) **live**: every strategy card, in French.
+- [`STRATEGY_BOOK.md`](docs/STRATEGY_BOOK.md) **live**: every strategy card, in French.
 - [`reviews/family_ledger.md`](docs/reviews/family_ledger.md) **live**: each research family's answer and next step.
 - [`guides/START_HERE.fr.md`](docs/guides/START_HERE.fr.md) **live**: the owner's reading guide, in French.
 - [`guides/PASSATION.fr.md`](docs/guides/PASSATION.fr.md) **live**: the handover of 2026-12-09, in French: what runs without Claude after 12-10, the calendar, how to read and restart.
@@ -179,14 +170,14 @@ Read by task, not the whole list.
 - [`FOUNDATION.md`](docs/FOUNDATION.md) **live**: conventions carried over from project S.
 - [`DIRECTION.md`](docs/DIRECTION.md) **live**: the owner-approved direction and their dated decisions.
 - [`ROOM.md`](docs/ROOM.md) **live**: how Claude and the other agents coordinate on issue #7.
-- [`OPERATIONS.md`](docs/OPERATIONS.md): the durable paper runtime and Codex's R420 runtime, which ends its dispatch on
+- [`OPERATIONS.md`](docs/archive/OPERATIONS.md): the durable paper runtime and Codex's R420 runtime, which ends its dispatch on
   2026-11-19.
-- [`HANDOVER.md`](docs/handover/HANDOVER.md) and [`handover/SCHEDULED_CHECKS.md`](docs/handover/SCHEDULED_CHECKS.md): how to get
+- [`HANDOVER.md`](docs/guides/HANDOVER.md) and [`handover/SCHEDULED_CHECKS.md`](docs/guides/SCHEDULED_CHECKS.md): how to get
   everything back without Claude: what is in git, the data manifest, key names, scheduled checks.
 - [`WEB_SEARCH.md`](docs/WEB_SEARCH.md) **live**: the web search protocol; searches go in
   [`registry/web_searches.csv`](registry/web_searches.csv).
 - [`PANEL.md`](docs/PANEL.md): a generated snapshot; check its build time.
-- [`loop/PROMPT.md`](docs/loop/PROMPT.md) and [`loop/STATE.md`](docs/loop/STATE.md): the edge loop's instructions and
+- [`loop/PROMPT.md`](docs/archive/LOOP_PROMPT.md) and [`loop/STATE.md`](docs/archive/LOOP_STATE.md): the edge loop's instructions and
   memory. The loop has been paused since 2026-11-13.
 
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
@@ -194,9 +185,9 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [The owner's messages, verbatim (the ledger that survives my context compressions)](docs/OWNER_LEDGER.md)
-  - [Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08)](docs/audits/MASTER_REPO_CATALOG_20261208.md)
-  - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/audits/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
-  - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/agents/GEMINI_BRIEF.md)
+  - [Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08)](docs/archive/MASTER_REPO_CATALOG_20261208.md)
+  - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
+  - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/archive/GEMINI_BRIEF.md)
   - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
 
 ### 2. Venues, costs and execution
@@ -215,65 +206,65 @@ Read by task, not the whole list.
 - [`VENUE_STRUCTURE.md`](docs/VENUE_STRUCTURE.md): venues and their fees (Lighter's zero-fee API, Paradex,
   Hyperliquid), and the prop trader's three edges.
 - [`MEXC_EDGES.md`](docs/MEXC_EDGES.md): what MEXC, the owner's first venue, changes.
-- [`PERP_EXECUTION_AND_RISK.md`](docs/mechanics/PERP_EXECUTION_AND_RISK.md): execution and account risk on perps.
-- [`PERP_CARRY_ACCOUNTING.md`](docs/mechanics/PERP_CARRY_ACCOUNTING.md): carry forecasts, settlements and exact PnL.
-- [`OPERATIONAL_API_RISK.md`](docs/mechanics/OPERATIONAL_API_RISK.md): how an edge can fail before the trade.
-- [`PAPER_REFINEMENT.md`](docs/PAPER_REFINEMENT.md): what forward paper trading can and cannot show.
-- [`SIZING_EVIDENCE.md`](docs/SIZING_EVIDENCE.md): what the evidence supports for confidence-scaled sizing.
+- [`PERP_EXECUTION_AND_RISK.md`](docs/archive/PERP_EXECUTION_AND_RISK.md): execution and account risk on perps.
+- [`PERP_CARRY_ACCOUNTING.md`](docs/archive/PERP_CARRY_ACCOUNTING.md): carry forecasts, settlements and exact PnL.
+- [`OPERATIONAL_API_RISK.md`](docs/archive/OPERATIONAL_API_RISK.md): how an edge can fail before the trade.
+- [`PAPER_REFINEMENT.md`](docs/archive/PAPER_REFINEMENT.md): what forward paper trading can and cannot show.
+- [`SIZING_EVIDENCE.md`](docs/archive/SIZING_EVIDENCE.md): what the evidence supports for confidence-scaled sizing.
 - [`CAPITAL_GATE_REVIEW.md`](docs/CAPITAL_GATE_REVIEW.md): the gap between paper evidence and an owner decision.
-- [`PROP_FIRMS.md`](docs/mechanics/PROP_FIRMS.md): prop firms' rules and economics, and their fit with the lab's books.
-- [`INFRA_GAP.md`](docs/INFRA_GAP.md): why fast firms win, and a ledger of edges only their scale would flip.
+- [`PROP_FIRMS.md`](docs/archive/PROP_FIRMS.md): prop firms' rules and economics, and their fit with the lab's books.
+- [`INFRA_GAP.md`](docs/archive/INFRA_GAP.md): why fast firms win, and a ledger of edges only their scale would flip.
 
 ### 3. Data
 - [`DATA_SOURCES.md`](docs/DATA_SOURCES.md) **live**: every data folder, its source and its digests.
   `docs/provenance/` holds the records.
-- [`DATA_PROVENANCE_AUDIT.md`](docs/audits/DATA_PROVENANCE_AUDIT.md): the provenance and gap-coverage audit.
-- [`BENCHMARK.md`](docs/topics/BENCHMARK.md): the lab against open-source quant projects and free data.
-- [`FREE_AI_AGENT.md`](docs/agents/FREE_AI_AGENT.md): running a coding agent from a phone through GitHub Actions.
+- [`DATA_PROVENANCE_AUDIT.md`](docs/archive/DATA_PROVENANCE_AUDIT.md): the provenance and gap-coverage audit.
+- [`BENCHMARK.md`](docs/archive/BENCHMARK.md): the lab against open-source quant projects and free data.
+- [`FREE_AI_AGENT.md`](docs/archive/FREE_AI_AGENT.md): running a coding agent from a phone through GitHub Actions.
 
 ### 4. Evidence summaries (dated)
 - [PnL ranking, 2026-11-11](docs/reviews/pnl_ranking_20261111.md): every method ranked by net return and evidence,
   with France access.
-- [`EDGE_MAP.md`](docs/topics/EDGE_MAP.md): every method and round in one of 32 edge families. It is generated by
+- [`EDGE_MAP.md`](docs/EDGE_MAP.md): every method and round in one of 32 edge families. It is generated by
   `scripts/edge_map.py`.
-- [`EDGE_SCOREBOARD.md`](docs/EDGE_SCOREBOARD.md): the evidence for each edge (2026-11-04).
-- [`MAP.md`](docs/MAP.md): what is known, lane by lane (2026-10-22).
-- [`LEADS.md`](docs/LEADS.md): the owner's digest of the best leads (2026-11-02).
+- [`EDGE_SCOREBOARD.md`](docs/archive/EDGE_SCOREBOARD.md): the evidence for each edge (2026-11-04).
+- [`MAP.md`](docs/archive/MAP.md): what is known, lane by lane (2026-10-22).
+- [`LEADS.md`](docs/archive/LEADS.md): the owner's digest of the best leads (2026-11-02).
 - [`OLD_SESSION_EDGES.md`](docs/OLD_SESSION_EDGES.md): the edges of the owner's old session, and their replications.
 
 ### 5. Methods, sources and topic notes
 - **Sources:**
-  - [`SOURCES.md`](docs/SOURCES.md) and [`CLAIMS.md`](docs/CLAIMS.md);
-  - [`PRIMARY_EQUATIONS.md`](docs/mechanics/PRIMARY_EQUATIONS.md): bounded primary reading and exact equations;
+  - [`SOURCES.md`](docs/archive/SOURCES.md) and [`CLAIMS.md`](docs/archive/CLAIMS.md);
+  - [`PRIMARY_EQUATIONS.md`](docs/archive/PRIMARY_EQUATIONS.md): bounded primary reading and exact equations;
   - [`QUANTPEDIA_RESEARCH_REVIEW.md`](docs/QUANTPEDIA_RESEARCH_REVIEW.md);
   - [HFT corpus intake](research/intake/hft_corpus_20261028.md): 46 indexed sources, exact read scope.
 - **Concepts and inference:**
-  - [`CONCEPTS.md`](docs/topics/CONCEPTS.md);
-  - [`FORECAST_EVALUATION_PLAYBOOK.md`](docs/topics/FORECAST_EVALUATION_PLAYBOOK.md);
-  - [`ADAPTIVE_SELECTION_AND_DRIFT.md`](docs/topics/ADAPTIVE_SELECTION_AND_DRIFT.md);
-  - [`CONFIDENCE_AND_SIZING_AUDIT.md`](docs/audits/CONFIDENCE_AND_SIZING_AUDIT.md): forecast confidence and sizing are
+  - [`CONCEPTS.md`](docs/archive/CONCEPTS.md);
+  - [`FORECAST_EVALUATION_PLAYBOOK.md`](docs/archive/FORECAST_EVALUATION_PLAYBOOK.md);
+  - [`ADAPTIVE_SELECTION_AND_DRIFT.md`](docs/archive/ADAPTIVE_SELECTION_AND_DRIFT.md);
+  - [`CONFIDENCE_AND_SIZING_AUDIT.md`](docs/archive/CONFIDENCE_AND_SIZING_AUDIT.md): forecast confidence and sizing are
     different questions.
 - **Topic briefs:**
-  - [`ALTCOIN_LEADS.md`](docs/ALTCOIN_LEADS.md);
-  - [`CRYPTO_CROSS_SECTION_EVIDENCE.md`](docs/topics/CRYPTO_CROSS_SECTION_EVIDENCE.md);
-  - [`FOREX_AND_INDICES.md`](docs/FOREX_AND_INDICES.md);
-  - [`MARKET_DIRECTION_AND_REGIME.md`](docs/topics/MARKET_DIRECTION_AND_REGIME.md);
-  - [`VOLATILITY_AND_TAIL_RISK_FORECASTS.md`](docs/VOLATILITY_AND_TAIL_RISK_FORECASTS.md);
-  - [`POSITIONING_AND_ORDERFLOW_VALIDITY.md`](docs/mechanics/POSITIONING_AND_ORDERFLOW_VALIDITY.md);
-  - [`QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md`](docs/topics/QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md);
+  - [`ALTCOIN_LEADS.md`](docs/archive/ALTCOIN_LEADS.md);
+  - [`CRYPTO_CROSS_SECTION_EVIDENCE.md`](docs/archive/CRYPTO_CROSS_SECTION_EVIDENCE.md);
+  - [`FOREX_AND_INDICES.md`](docs/archive/FOREX_AND_INDICES.md);
+  - [`MARKET_DIRECTION_AND_REGIME.md`](docs/archive/MARKET_DIRECTION_AND_REGIME.md);
+  - [`VOLATILITY_AND_TAIL_RISK_FORECASTS.md`](docs/archive/VOLATILITY_AND_TAIL_RISK_FORECASTS.md);
+  - [`POSITIONING_AND_ORDERFLOW_VALIDITY.md`](docs/archive/POSITIONING_AND_ORDERFLOW_VALIDITY.md);
+  - [`QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md`](docs/archive/QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md);
   - [`AUCTION_AND_FLOW.md`](docs/AUCTION_AND_FLOW.md): the owner's 21 terms on auction, order flow and dealer
     exposure;
-  - [`QUANTDATA.md`](docs/QUANTDATA.md): QuantData's options-flow metrics mapped to crypto data the lab holds.
+  - [`QUANTDATA.md`](docs/archive/QUANTDATA.md): QuantData's options-flow metrics mapped to crypto data the lab holds.
 - **Research designs:**
   - [discovery workbench](research/discovery/README.md): fourteen observation and equation lenses;
-  - [hybrid review, 2026-10-29](research/reviews/HYBRID_REVIEW_20261029.md): ranked combinations of leading strategies;
+  - [hybrid review, 2026-10-29](docs/archive/HYBRID_REVIEW_20261029.md): ranked combinations of leading strategies;
   - [the research folder guide](research/README.md).
 
 ### 6. What the owner sent: reels, videos and talks
 - [`REELS_TRANSCRIPT.md`](docs/REELS_TRANSCRIPT.md): the owner's Instagram reels, from 2026-10-19 to early November.
-- [`VIDEO_DIG.md`](docs/VIDEO_DIG.md): the owner's TikToks, and long practitioner shows.
+- [`VIDEO_DIG.md`](docs/archive/VIDEO_DIG.md): the owner's TikToks, and long practitioner shows.
 - [`COMMENT_DIG.md`](docs/COMMENT_DIG.md): comment sections and transcripts.
-- [`TRADER_TALKS.md`](docs/TRADER_TALKS.md): talks by traders who made money, and their extraction scope.
+- [`TRADER_TALKS.md`](docs/archive/TRADER_TALKS.md): talks by traders who made money, and their extraction scope.
 - Later reels have dated notes in `research/intake/reels_*.md`. The
   [intake guide](research/intake/README.md#owner-sent-reels-and-videos) lists every one with its verdict.
 
@@ -315,15 +306,19 @@ Read by task, not the whole list.
   - [Room actions, 2026-11-03](docs/reviews/room_actions_20261103.md).
   - [Event recorders, 2026-11-02](docs/reviews/event_recorders_20261102.md).
 - **Program level:** [`AUDIT.md`](docs/AUDIT.md), [`CRITIQUE.md`](docs/CRITIQUE.md),
-  [`CONFIDENCE_REVIEW.md`](docs/CONFIDENCE_REVIEW.md),
-  [`SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md`](docs/audits/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md).
+  [`CONFIDENCE_REVIEW.md`](docs/archive/CONFIDENCE_REVIEW.md),
+  [`SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md`](docs/archive/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md).
 - **Data and code integrity:**
-  - [`IMPLEMENTATION_INTEGRITY_REVIEW.md`](docs/IMPLEMENTATION_INTEGRITY_REVIEW.md);
-  - [`FEATURE_VINTAGE_INTEGRITY.md`](docs/FEATURE_VINTAGE_INTEGRITY.md);
-  - [`TARGET_INTEGRITY_FIX.md`](docs/audits/TARGET_INTEGRITY_FIX.md);
-  - [`CONTRACT_LIFECYCLE_INTEGRITY.md`](docs/mechanics/CONTRACT_LIFECYCLE_INTEGRITY.md).
-- **Preserved reports:** [`reports/`](reports/README.md), with their supporting notes in
-  [`research_notes/`](reports/notes/README.md). These are snapshots from 2026-10-20 to 11-06.
+  - [`IMPLEMENTATION_INTEGRITY_REVIEW.md`](docs/archive/IMPLEMENTATION_INTEGRITY_REVIEW.md);
+  - [`FEATURE_VINTAGE_INTEGRITY.md`](docs/archive/FEATURE_VINTAGE_INTEGRITY.md);
+  - [`TARGET_INTEGRITY_FIX.md`](docs/archive/TARGET_INTEGRITY_FIX.md);
+  - [`CONTRACT_LIFECYCLE_INTEGRITY.md`](docs/archive/CONTRACT_LIFECYCLE_INTEGRITY.md).
+- **Preserved reports:** the old narrative reports and their supporting notes are in
+  [`docs/archive/`](docs/archive/README.md). These are snapshots from 2026-10-20 to 11-06. The [archive's own index](docs/archive/README.md)
+  lists every page and every old path.
+  - Reports: [project direction from quant evidence](docs/archive/project_direction_from_quant_evidence.md), [repo hygiene plan](docs/archive/repo_hygiene_plan.md), [briefing for owner Claude](docs/archive/briefing_for_owner_claude.md), [edge leads after the registry map](docs/archive/edge_leads_after_registry_map.md), [alternatives to crypto perps](docs/archive/alternatives_to_crypto_perps.md), [crypto strategy evidence, 2026-11-06](docs/archive/crypto-strategy-evidence-2026-11-06.md).
+  - Notes behind the first report: [edge results and costs](docs/archive/edge_results_costs.md), [evidence integrity](docs/archive/evidence_integrity.md), [external literature](docs/archive/external_literature.md), [forward and economics](docs/archive/forward_and_economics.md), [registry multiplicity](docs/archive/registry_multiplicity.md).
+  - The 2026-10-29 hybrid reviews: [factor](docs/archive/hybrid_factor_review_20261029.md), [funding](docs/archive/hybrid_funding_review_20261029.md), [intraday](docs/archive/hybrid_intraday_review_20261029.md), [overlap](docs/archive/hybrid_overlap_review_20261029.md), [portfolio](docs/archive/hybrid_portfolio_review_20261029.md), [validation](docs/archive/hybrid_validation_review_20261029.md).
 
 - **Reviews not yet sorted (added 2026-12-09, newest name first, titles from each page):**
   - [Choice of the next work, 2026-12-09, with the day's breadth sweep](docs/reviews/choice_20261209.md)
@@ -386,13 +381,13 @@ Read by task, not the whole list.
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
 them.
-- [`METHODS_QUEUE.md`](docs/METHODS_QUEUE.md): a snapshot of the queue (2026-10-23). The live queue is
+- [`METHODS_QUEUE.md`](docs/archive/METHODS_QUEUE.md): a snapshot of the queue (2026-10-23). The live queue is
   `registry/methods.csv`.
-- [`NEXT_SEARCH_SPACE.md`](docs/NEXT_SEARCH_SPACE.md), [`RESEARCH_FRONTIER.md`](docs/topics/RESEARCH_FRONTIER.md),
-  [`RESEARCH_COVERAGE_LEDGER.md`](docs/topics/RESEARCH_COVERAGE_LEDGER.md) and
-  [`RESEARCH_HANDOFF.md`](docs/topics/RESEARCH_HANDOFF.md): plans and coverage as of 2026-10-23.
-- [`IMPROVEMENTS_20261105.md`](docs/IMPROVEMENTS_20261105.md): 100 improvements, ten picked (M477-M481).
-- [`research/reviews/PROSPECTIVE_LEADS_DRAFT_20261029.md`](research/reviews/PROSPECTIVE_LEADS_DRAFT_20261029.md): the M090 and M322
+- [`NEXT_SEARCH_SPACE.md`](docs/archive/NEXT_SEARCH_SPACE.md), [`RESEARCH_FRONTIER.md`](docs/archive/RESEARCH_FRONTIER.md),
+  [`RESEARCH_COVERAGE_LEDGER.md`](docs/archive/RESEARCH_COVERAGE_LEDGER.md) and
+  [`RESEARCH_HANDOFF.md`](docs/archive/RESEARCH_HANDOFF.md): plans and coverage as of 2026-10-23.
+- [`IMPROVEMENTS_20261105.md`](docs/archive/IMPROVEMENTS_20261105.md): 100 improvements, ten picked (M477-M481).
+- [`docs/archive/PROSPECTIVE_LEADS_DRAFT_20261029.md`](docs/archive/PROSPECTIVE_LEADS_DRAFT_20261029.md): the M090 and M322
   implementation review (not a PREREG).
 
 ### 9. Engineering pointers
@@ -400,7 +395,7 @@ them.
   - [`PaperSolvencyGuard`](lab/paper_solvency.py) and its read-only
     [snapshot check](scripts/check_paper_solvency.py);
   - [`PaperSession`](lab/paper_session.py) with an [`EntryLossPolicy`](lab/paper_entry_risk.py)
-    ([scope and formulas](docs/PAPER_REFINEMENT.md#7-loss-at-the-proposed-size-engineering-2026-11-05),
+    ([scope and formulas](docs/archive/PAPER_REFINEMENT.md#7-loss-at-the-proposed-size-engineering-2026-11-05),
     [invented demo](scripts/demo_paper_entry_risk.py)).
 - **Capital and carry mechanics:**
   - [R309](experiments/capital_mix_v1/FINDINGS.md): carry and spot at capital level, at three cost tiers;

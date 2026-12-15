@@ -20,7 +20,7 @@ et une preuve sur des jours nouveaux correspondent à des étapes différentes.
 | Voir l'activité et les blocages récents | [Room #7](https://github.com/SaikiK12/T/issues/7) ; le [panel](../PANEL.md) est un instantané daté |
 | Retrouver un reel ou une vidéo que j'ai envoyé, et ce qu'on en a conclu | [Tableau des reels et vidéos](../../research/intake/README.md#owner-sent-reels-and-videos) |
 | Trouver n'importe quel document | [Index des documents, classé par rôle](../../README.md#docs) |
-| Comprendre un ancien rapport | [Dossier reports](../../reports/README.md) et ses notes d'appui |
+| Comprendre un ancien rapport | [Archive](../archive/README.md) : les anciens rapports et leurs notes d'appui |
 | Installer ou lancer quelque chose | [Guide technique](OPERATIONS.md) |
 
 ## Comprendre les identifiants et les fichiers

@@ -1,5 +1,5 @@
 """dispgate_v1 (R260): flow books A, B and X2 at half size on days when 30-day cross-sectional dispersion is in its
-top tercile and the alt index's 90-day return is negative (docs/SIZING_EVIDENCE.md rule #7), against constant size, as
+top tercile and the alt index's 90-day return is negative (docs/archive/SIZING_EVIDENCE.md rule #7), against constant size, as
 set out in experiments/dispgate_v1/PREREG.md. Books are rebuilt with R233's build() and checked against R217 first.
 
 usage: python scripts/run_dispgate.py

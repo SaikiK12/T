@@ -1,6 +1,6 @@
 """TradFi event stamper: public schedules and halt feeds that move stock, index and rates perps, each key stamped with the
 time this recorder first saw it and every later revision. Schedules are revised in place and feeds roll over, so the
-as-of-then view exists only if recorded (docs/LEADS.md, "events with public timestamps and no recorder").
+as-of-then view exists only if recorded (docs/archive/LEADS.md, "events with public timestamps and no recorder").
 
 Sources (public GET, no key, no login; User-Agent `lab/1`, no contact data):
   nasdaq_halts      every 5 min  nasdaqtrader.com RSS "tradehalts": symbol, halt time (ET), reason code (LUDP/LUDS

@@ -50,7 +50,7 @@ Every pair's daily net has a lag-1 autocorrelation between −0.31 and −0.64 i
   - The prior year earned +7.47% (+9.33% on its days with all twelve pairs live). This window's 95% interval,
     −5.7% to +7.4%, just excludes +7.47 (z 2.0 against the window's own NW error).
   - Against the level a −30%-a-year decay would predict at this window's centre (about +6.0%), z is 1.55, not
-    significant. That decay estimate describes card A1's book, not this portfolio (`docs/strategies/STRATEGY_BOOK.md:59`).
+    significant. That decay estimate describes card A1's book, not this portfolio (`docs/STRATEGY_BOOK.md:59`).
   - So "lower" is likely and "gone" is not shown. Forty-seven days cannot tell a regime from a trend (pre-mortem 3, 5).
 - **The ten pairs without the two seen pairs earned −0.46% a year, against +6.86% for the same ten the year before.**
   Six of these ten still carry a leg I had seen: Kraken's funding was read as a leg in R511 and R515, and Deribit's
@@ -67,7 +67,7 @@ Every pair's daily net has a lag-1 autocorrelation between −0.31 and −0.64 i
 
 ## What follows
 - **Frozen in the PREREG (`PREREG.md:50-56`):**
-  - **WEAK:** "the cards gain the numbers; no rule changes". Cards A1-A4 in `docs/strategies/STRATEGY_BOOK.md` carry
+  - **WEAK:** "the cards gain the numbers; no rule changes". Cards A1-A4 in `docs/STRATEGY_BOOK.md` carry
     this window's rows.
   - **The December rule and dates do not change** (`docs/reviews/december_decision_20261125.md`). FADED would have
     halved the stake I propose after a December pass. The decided verdict is not FADED, so that halving does not

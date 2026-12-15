@@ -9,7 +9,7 @@ computed, so 2013-2026 stays unread by the lab.
   - prereg sha ac33a409, frozen in commit a4d43ca before the run;
   - `python scripts/run_tsmom.py` (a few seconds);
   - data sha256 of all 23 files in `results/verdict.json`.
-- **Origin:** queue M194; `docs/FOREX_AND_INDICES.md` row 1.
+- **Origin:** queue M194; `docs/archive/FOREX_AND_INDICES.md` row 1.
 
 ## Numbers (discovery 2001-01..2012-12, 3,131 union days)
 

@@ -1,6 +1,6 @@
 """Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
 
-The agent runs in AI Studio's sandbox, which has no git (`docs/audits/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`). Its
+The agent runs in AI Studio's sandbox, which has no git (`docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`). Its
 GitHub sync pushed the whole workspace, so older copies of files replaced newer ones: 239 lines left the append-only
 files on 12-07 and 12-08 (`docs/reviews/repo_audit_plan_20261208.md`, P0-1). The fix is to never let that sync touch
 this repo. The sync goes to a separate repository (or a zip export), and this script reads that copy and decides,
@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKIP_DIRS = {".git", "node_modules", ".venv", "__pycache__", "data", "paper_ledger", ".pytest_cache", "dist"}
 PROTECTED = [
     "AGENTS.md", "CLAUDE.md", "docs/LESSONS.md", "docs/OWNER_LEDGER.md", "docs/GATES.md", "docs/GATES_ADDENDA.md",
-    "docs/agents/GEMINI_BRIEF.md", "docs/ROOM.md", "docs/STATUS.md", "registry/*", "experiments/*/PREREG.md",
+    "docs/archive/GEMINI_BRIEF.md", "docs/ROOM.md", "docs/STATUS.md", "registry/*", "experiments/*/PREREG.md",
     "experiments/*/FINDINGS.md", "experiments/*/journal/*", "engine/*", ".github/*", ".githooks/*", "requirements*",
     ".gitignore", "lab/*",
 ]

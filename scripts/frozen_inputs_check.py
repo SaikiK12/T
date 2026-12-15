@@ -68,18 +68,20 @@ def sha_of_rev(rev, path):
 
 def sha_of_worktree(path):
     p = ROOT / path
-    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.is_file() else None
 
 
 def changes(base=None, head=None):
     """[(path, old_sha, new_sha)] for changed files."""
     if base is None:
-        names = set(git("diff", "--name-only", "HEAD").split())
+        # NUL-separated and without rename pairing: a path with spaces stays one name, and a moved file's old path is
+        # checked too (2026-12-14: a split on spaces made the pre-commit hook crash on a renamed report).
+        names = {n for n in git("diff", "--name-only", "--no-renames", "-z", "HEAD").split("\0") if n}
         return [(n, sha_of_rev("HEAD", n), sha_of_worktree(n)) for n in sorted(names)]
     if base == NULL_SHA:
         return []
     head = head or "HEAD"
-    names = git("diff", "--name-only", "--no-renames", base, head).split()
+    names = [n for n in git("diff", "--name-only", "--no-renames", "-z", base, head).split("\0") if n]
     return [(n, sha_of_rev(base, n), sha_of_rev(head, n)) for n in names]
 
 

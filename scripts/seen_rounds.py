@@ -6,7 +6,7 @@ it), the title, notes and PREREG.md are searched for the venue names. A round is
 venue; it is marked OVERLAP when its PREREG names a date range `YYYY-MM-DD..YYYY-MM-DD` that meets the window. The
 list is a set of candidates to check on each round's page, not a verdict. Reads PREREGs only, never a journal.
 
-With `--pages a,b,c` it also lists the lab's written pages (`docs/reviews/**`, `docs/strategies/**`, `docs/*.md`)
+With `--pages a,b,c` it also lists the lab's written pages (every `docs/**/*.md`)
 that name every one of those terms, ranked by how often: reflections and decompositions are not rounds, and the
 R533 design missed `reflection_20261125_decay.md` that way (self-review 5).
 
@@ -51,7 +51,7 @@ def scan(rows, venues, start, end, root=ROOT):
 
 def pages(terms, root=ROOT, top=15):
     """Written pages naming every term, ranked by total mentions: [(path, count)]."""
-    files = [f for pat in ("docs/reviews/**/*.md", "docs/strategies/**/*.md", "docs/*.md") for f in root.glob(pat)]
+    files = sorted(root.glob("docs/**/*.md"))  # every written page (docs subfolders other than reviews/strategies were missed until 2026-12-14)
     out = []
     for f in sorted(set(files)):
         text = f.read_text(errors="ignore")

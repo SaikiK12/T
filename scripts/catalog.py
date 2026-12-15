@@ -46,7 +46,7 @@ KINDS = [  # (heading, test on the script's file name)
     ("Check: parity, audits and integrity", lambda n: n.startswith(("audit_", "check_", "verify_", "validate_"))
      or "parity" in n),
     ("Build: tables, views and symbol maps", lambda n: n.startswith(("build_", "make_", "venue_"))),
-    ("Research: videos, podcasts and transcripts (docs/VIDEO_DIG.md)",
+    ("Research: videos, podcasts and transcripts (docs/archive/VIDEO_DIG.md)",
      lambda n: n.startswith(("dig_", "transcribe_"))),
 ]
 

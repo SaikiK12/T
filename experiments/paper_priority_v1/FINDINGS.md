@@ -35,7 +35,7 @@ composed synthetic migration/checkpoint/finish. Full suite: **2,542 tests OK,3sk
 and14legacy warnings; staged catalogs match. Exact code hashes are in
 [validation](validation.json). Latest-head CI42379465836 succeeded before merge dc45ea73. See the
 frozen [protocol](PREREG.md), [config](config.json) and current
-[operator runbook](../../docs/OPERATIONS.md). The finite remainder can still
+[operator runbook](../../docs/archive/OPERATIONS.md). The finite remainder can still
 exhaust before its calendar end; neither counters nor dates renew automatically.
 
 ## Observed deployment, 2026-11-07 14UTC

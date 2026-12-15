@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Bounded public-market data fetcher for all 26 UNTESTED methods (M001-M014, M025,
-M029-M031, M039-M046) from docs/METHODS_QUEUE.md.
+M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 
 Fetches ONLY public, unauthenticated market endpoints and caches deterministically
 to paper_ledger/untested_26_cache.json:

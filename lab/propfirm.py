@@ -50,7 +50,7 @@ class Rules:
 
 
 NAN = float("nan")
-# From docs/SOURCES.md section 3 (firms' own pages, 2026-10-19, unless marked third-party). Where a rule was not stated
+# From docs/archive/SOURCES.md section 3 (firms' own pages, 2026-10-19, unless marked third-party). Where a rule was not stated
 # the assumption is in the comment. Daily loss is measured from the day's starting equity in units of the initial
 # balance, as HyroTrader and FTMO describe it.
 PRESETS = {

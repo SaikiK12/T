@@ -4,8 +4,8 @@
   pareil et bien on est con ? Et ducoup plein d'autres problèmes où tu dois lancer des haïku pour mieux réfléchir avc
   toi".
 - **Have we met this before?** Yes, three times, each from another angle:
-  - `docs/TRADER_TALKS.md` (10-21) covers what proven traders let slip, and seven sources of money (lines 243-258).
-  - `docs/topics/BENCHMARK.md` (10-20) compares the lab with open-source tools.
+  - `docs/archive/TRADER_TALKS.md` (10-21) covers what proven traders let slip, and seven sources of money (lines 243-258).
+  - `docs/archive/BENCHMARK.md` (10-20) compares the lab with open-source tools.
   - `docs/reviews/stepback_20261116.md` reviews the organisation.
 
   None of them compared the research method itself with how funds and small winners work, from primary data. That

@@ -3,7 +3,7 @@
 ## Gemini agent, from 2026-12-08 (the owner relays these rules; the reasons are in the repo audit)
 
 **Paused from 2026-12-08 23:30 UTC** (owner: "continue and work instead of gemini because i cant make it fully work
-rn"). Claude works its queue (`docs/agents/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
+rn"). Claude works its queue (`docs/archive/GEMINI_BRIEF.md`, status at the top). Until the agent is back, its files are
 Claude's to fix, each change named in the brief's status.
 
 **How the agent's work comes in without a conflict (2026-12-09).** AI Studio's sandbox has no git, and its GitHub
@@ -30,8 +30,8 @@ them, make the work of both agents add up.
    A correction is a new line that names the old one. `scripts/append_only_check.py` and the `Append-only files`
    workflow refuse a removed line.
 4. **One writer per file.** Claude's files: `CLAUDE.md`, `docs/LESSONS.md`, `docs/OWNER_LEDGER.md`, `docs/STATUS.md`,
-   `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/strategies/STRATEGY_BOOK.md` and every
-   experiment folder with a frozen PREREG, and `docs/agents/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
+   `docs/GATES_ADDENDA.md`, `registry/*`, `docs/reviews/open_questions.md`, `docs/STRATEGY_BOOK.md` and every
+   experiment folder with a frozen PREREG, and `docs/archive/GEMINI_BRIEF.md`. Gemini's files: its own scripts, `server.ts`,
    `lib/*.ts`, `dashboard/`, `paper_ledger/`, `docs/gemini/`, `README.md`, `docs/methods/README.md`, draft
    (unfrozen) `experiments/<lane>/` folders and its own pages in `docs/reviews/`. `AGENTS.md` changes only with the owner. A change to the
    other agent's file goes through a pull request or a message in issue #7.
@@ -87,7 +87,7 @@ them, make the work of both agents add up.
 The owner explicitly retired Claude as operator and asked Codex to take over
 the whole project. This supersedes the historical Claude-only writer
 assignment below; it does not change any frozen scientific rule or authorize
-real stakes. See [operations](OPERATIONS.md) for the canonical writer/state.
+real stakes. See [operations](archive/OPERATIONS.md) for the canonical writer/state.
 Only the serialized GitHub Actions workflow selected by the canonical
 `active_contract` may write the admitted live journals: initially R420, with
 R422's priority successor activated on2026-11-07 at14UTC by an explicit

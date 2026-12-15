@@ -1,7 +1,7 @@
 """Perp contract-list watcher: the public contract list of eight venues diffed every few minutes, so the moment a contract
 appears, disappears or changes status, funding interval, tick, lot size, leverage or fee is stamped. Nobody publishes
 those histories (a venue lists today's contracts, with a listing time at best), so first-seen times exist only if
-recorded (docs/LEADS.md, "events with public timestamps and no recorder": new-instrument openings on Hyperliquid and
+recorded (docs/archive/LEADS.md, "events with public timestamps and no recorder": new-instrument openings on Hyperliquid and
 Lighter, TradFi perp launches, delistings). scripts/record_notices.py covers Binance announcements; Binance's own
 fapi list is HTTP 451 from this box and is not worked around. data/mexc/contracts holds one MEXC dump a day; this
 is the minute-resolution diff of the same list plus seven more venues.

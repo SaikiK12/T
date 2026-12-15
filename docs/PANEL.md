@@ -154,4 +154,4 @@ The canonical queue is [`registry/methods.csv`](../registry/methods.csv). This v
 | R488 | usdeflow_v1 | DONE | NULL | 2 |
 | R331 | confidence_v1 | REGISTERED | PENDING | 14 |
 
-Details: [MAP](MAP.md), [EDGE_SCOREBOARD](EDGE_SCOREBOARD.md), [canonical methods registry](../registry/methods.csv), [GATES](GATES.md), [CRITIQUE](CRITIQUE.md), [room #7](https://github.com/SaikiK12/T/issues/7).
+Details: [MAP](archive/MAP.md), [EDGE_SCOREBOARD](archive/EDGE_SCOREBOARD.md), [canonical methods registry](../registry/methods.csv), [GATES](GATES.md), [CRITIQUE](CRITIQUE.md), [room #7](https://github.com/SaikiK12/T/issues/7).

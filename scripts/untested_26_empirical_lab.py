@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Empirical Proof Engine for ALL 26 UNTESTED Methods (M001-M014, M025, M029-M031, M039-M046)
-from docs/METHODS_QUEUE.md.
+from docs/archive/METHODS_QUEUE.md.
 
 Design & Scientific Integrity Rules:
   1. Zero synthetic/mock data: reads exclusively from real cached public datasets:

@@ -1,7 +1,7 @@
 # Card A1 (Kraken + Hyperliquid carry), proved axis by axis (2026-12-14)
 
 **Why.** The owner, 2026-12-14 19:54: "vérifie empiriquement tes trucs… prouve tout sur chaque axe ; t'as maintenant
-patchright comme MCP." Card A1 is the only card with a stake attached (`docs/strategies/STRATEGY_BOOK.md:63-78`, stake 1:
+patchright comme MCP." Card A1 is the only card with a stake attached (`docs/STRATEGY_BOOK.md:63-78`, stake 1:
 2,000 €). Each row below names the kind of proof (CLAUDE.md rule 14):
 - `page`: the venue's own page, read in full in the patchright browser today;
 - `record`: raw data or an API record, with its file;

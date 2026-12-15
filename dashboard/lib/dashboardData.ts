@@ -59,7 +59,7 @@ function toNum(v: string | undefined): number | null {
 }
 
 function parseMethodsQueue(repoRoot: string): DatasetRow[] {
-  const text = safeReadText(path.join(repoRoot, "docs", "METHODS_QUEUE.md"));
+  const text = safeReadText(path.join(repoRoot, "docs", "archive", "METHODS_QUEUE.md"));
   if (!text) return [];
   const rows: DatasetRow[] = [];
   for (const line of text.split(/\r?\n/)) {

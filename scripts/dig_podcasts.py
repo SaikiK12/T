@@ -1,4 +1,4 @@
-"""Practitioner podcasts as searchable text: the people of docs/VIDEO_DIG.md through their shows' RSS feeds.
+"""Practitioner podcasts as searchable text: the people of docs/archive/VIDEO_DIG.md through their shows' RSS feeds.
 
 YouTube refuses caption downloads from this machine (HTTP 429, "confirm you're not a bot"). Most practitioner interview
 shows are also podcasts, and many publish full transcripts in their feeds (<podcast:transcript>): Odd Lots as SubRip,
@@ -15,7 +15,7 @@ Steps:
    audio is deleted.
 3. `python scripts/dig_videos.py grep` reads these files too.
 
-data/ is gitignored; docs/VIDEO_DIG.md holds the reading.
+data/ is gitignored; docs/archive/VIDEO_DIG.md holds the reading.
 
 usage: python scripts/dig_podcasts.py episodes
        python scripts/dig_podcasts.py pages --urls URL [URL ...]

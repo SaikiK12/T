@@ -18,7 +18,7 @@ for current recorded scope. Recheck actual inputs and authorization before any a
   money only after paper proves a net gain, through `lab.gate.go_real()`, placed by the owner.
 
 ## Now (2026-10-28, 20:15 UTC)
-- **Added 2026-11-02: the container was off from about 2026-10-30 15:45 to 2026-11-02 17:29 UTC (about 3.1 days).** Every recorder and forward lane has a gap for it (R371's 11-02 ticket is `missed`; R367 has only 2026-10-29 as a usable day, so its run moves to on or after 2026-11-05 00:30 UTC and ends INCONCLUSIVE if 3 usable days are not there by 11-08). `restart_all.sh` brought all 12 daemons back at 17:36. The owner asked to finish what is open and summarise the leads: see [LEADS](LEADS.md). Four lead rows from the owner's 2026-11-02 literature paste are queued as M455-M458 (none started). A second restart came at about 19:37 UTC the same day (last activity before it about 19:10, so up to 25 minutes of gaps); `restart_all.sh` and the three manual `ensure` runs brought the 11 daemons and both loops back, and the session's hourly cron was recreated.
+- **Added 2026-11-02: the container was off from about 2026-10-30 15:45 to 2026-11-02 17:29 UTC (about 3.1 days).** Every recorder and forward lane has a gap for it (R371's 11-02 ticket is `missed`; R367 has only 2026-10-29 as a usable day, so its run moves to on or after 2026-11-05 00:30 UTC and ends INCONCLUSIVE if 3 usable days are not there by 11-08). `restart_all.sh` brought all 12 daemons back at 17:36. The owner asked to finish what is open and summarise the leads: see [LEADS](archive/LEADS.md). Four lead rows from the owner's 2026-11-02 literature paste are queued as M455-M458 (none started). A second restart came at about 19:37 UTC the same day (last activity before it about 19:10, so up to 25 minutes of gaps); `restart_all.sh` and the three manual `ensure` runs brought the 11 daemons and both loops back, and the session's hourly cron was recreated.
 - **Added 2026-11-02: R332 `mlrank_v3` is NULL, and R304's +58.9 bp/day was a data leak.** With complete Binance metrics
   (`data/daily_v2`) the same GBM ranker nets -16.5 bp/day in validation (t -1.02); a rule that only asks whether a row has
   metrics earns +50.3 (t 4.47) on the old panel, so R304 is labelled `metrics-leak`, M042 closes on this panel and R304
@@ -76,7 +76,7 @@ for current recorded scope. Recheck actual inputs and authorization before any a
   - Done 2026-10-28 (fourth owner review): two more forward recorders, both public and paper only. `scripts/record_option_expiry.py` snapshots the BTC option chain every minute 06:45-10:15 UTC into `data/option_expiry` (M440; first window 2026-10-29, the monthly expiry is 2026-10-30 08:00 UTC). `scripts/record_lighter_trades.py` records WTI, NATGAS and BRENTOIL trades with both account ids into `data/lighter_trades` (M441, M443). M442 (weekend WTI as a direction signal) is downgraded to N/A; M444-M446 (EIA, wheat, 0DTE) wait on data not held.
   - Done 2026-10-29 (fifth owner review, "produce edges data pnl"): `scripts/record_commodity_perps.py` records Hyperliquid xyz, Kraken and Binance commodity, gold and index perps at tick level, 24/7, into `data/commodity_perps` (from 2026-10-28 23:56 UTC; first CME closure Fri 2026-10-30 21:00 to Sun 2026-11-01 23:00 UTC). `data/tradfi_perps` holds Binance's TradFi perp one-minute archive from 2026-04-01. R368 `eventdrift_v1` (M444's cheap form, 60 EIA releases) is NULL and underpowered: no cell paid a 12 bp taker round trip. Queue: M444 PARTIAL, new rows M447-M453. R369 `eventlag_fwd` (frozen 2026-10-29 before the first release) is the forward paper lane on the tick quotes: at each of 19 EIA releases to 2026-12-31 it scores whether Lighter still shows the old price a second after Binance or Hyperliquid jumped (`scripts/run_eventlag.py`, hourly, task R369; first read about 2026-12-23). Not PnL: no order is placed, and the next releases (gas 2026-10-29 14:30 UTC, crude 2026-11-04 15:30 UTC) and the first reopen are what the recorders are waiting for.
   - Done 2026-10-29 (the owner supplied a Databento key): R370 `cmelead_v1` read CME CL/NG front-month trade ticks (Databento, $0.6649 for 180 windows, a further $0.0107 for a probe) against Binance CLUSDT/NATGASUSDT aggregated trades at 60 EIA releases. INCONCLUSIVE by the frozen rule (0 of 24 gas and 1 of 21 crude releases pass the lag filter at 1 s), a negative in substance: Binance had covered about 0.9 of CME's move at CME's first threshold trade, so no lag of 0.5 s or more is left to harvest. It does not touch the R369 forward lane (Lighter as the follower). Two notes for R369's read are in `experiments/eventlag_fwd/NOTES.md`. New queue row M454 (does Binance lead CME?). The key lives in `/root/.config/databento/env`, outside the repo; every pull is quoted first and capped. No MBO or other purchase was made.
-  - Done 2026-10-29 (owner: "all the things need to be in the repo ... or a way to retrieve it"): `docs/handover/HANDOVER.md`, `registry/data_manifest.csv` (every `data/` entry classed REFETCH / RECORDED / DERIVED / LICENSED / SCRATCH, with its restore command) and `scripts/handover.py` (`status`, `commands`, `pack`, `restore`). `pack` copies the live recordings, the only copies, into sha256-checked chunks of at most 50 MB; a test restore reproduced all 2,222 files. Claude's scheduled reminders are copied into `docs/handover/SCHEDULED_CHECKS.md`. Where the archive is kept (a separate branch, or none) is the owner's call and is not decided yet.
+  - Done 2026-10-29 (owner: "all the things need to be in the repo ... or a way to retrieve it"): `docs/guides/HANDOVER.md`, `registry/data_manifest.csv` (every `data/` entry classed REFETCH / RECORDED / DERIVED / LICENSED / SCRATCH, with its restore command) and `scripts/handover.py` (`status`, `commands`, `pack`, `restore`). `pack` copies the live recordings, the only copies, into sha256-checked chunks of at most 50 MB; a test restore reproduced all 2,222 files. Claude's scheduled reminders are copied into `docs/guides/SCHEDULED_CHECKS.md`. Where the archive is kept (a separate branch, or none) is the owner's call and is not decided yet.
   - Next, in this order, each able to stop the next (new ids M430-M433; none reopens M427): the RPI check (does any
     trade ever carry q != nq on these four symbols), the touch-transition test on the raw tape (does the USDC book
     catch up to a Binance USDT BBO move before a reversal), the latency-decay curve of any signal that survives
@@ -201,7 +201,7 @@ and handed over through the gates.
   - Build `data/research_2020/` with the `scripts/build_views.py` code path. `load_universe(root=...)` already takes a
     root.
 - **Downloads in the background, smallest and most valuable first.** Each goes into its own `data/<source>/`, with a
-  provenance note (source URL, date, file hashes, expected shards, per `docs/audits/DATA_PROVENANCE_AUDIT.md`). Disk is
+  provenance note (source URL, date, file hashes, expected shards, per `docs/archive/DATA_PROVENANCE_AUDIT.md`). Disk is
   checked before each one.
   1. DefiLlama unlock calendar (emissions).
   2. MEXC history (`scripts/fetch_mexc_history.py`).
@@ -345,7 +345,7 @@ replication (gate 0).** R275's best book replicates on 5 of the 6 Lighter sets.
 
 ## What proven traders let slip (owner, 2026-10-21)
 The owner asked for the talks of people who made money trading, starting with Tarek Elmarhri, and for what they say
-by accident about how the money is made. The write-up is `docs/TRADER_TALKS.md`. It has cards per person with a
+by accident about how the money is made. The write-up is `docs/archive/TRADER_TALKS.md`. It has cards per person with a
 credibility tier, seven sources of trading money with who pays each, and a checklist for finding opportunities
 ourselves.
 
@@ -428,7 +428,7 @@ a critical eye, our own Bloomberg and an AI council. The write-up is `docs/AUCTI
 - real session anchors are no more structured than random clocks (p 0.36);
 - no auction rule trades: the discovery pick's validation t is −0.96.
 
-**R291 `vpin_v1` is NULL** (the owner's reel on toxic order flow, `docs/QUANTDATA.md`): VPIN from true trade
+**R291 `vpin_v1` is NULL** (the owner's reel on toxic order flow, `docs/archive/QUANTDATA.md`): VPIN from true trade
 sides adds no volatility forecast beyond volume, and plain volume flags crash hours better.
 
 **R293 `er_v1` is NULL** (the owner's reel on forecasting tomorrow's efficiency ratio):
@@ -519,7 +519,7 @@ paying the least funding, short the fifth paying the most, net of the funding ea
   - KuCoin, Kraken, MEXC, Hyperliquid, Upbit and Bithumb were fetched only for markets live at download time.
   - `n_venues`, `fund_gap7` and `kimchi7` therefore tell the model which coins will later be delisted.
   - KuCoin covers 53-95% of survivors' rows and 0-5% of later-delisted perps'.
-- The rule for every lane is in `docs/FEATURE_VINTAGE_INTEGRITY.md`.
+- The rule for every lane is in `docs/archive/FEATURE_VINTAGE_INTEGRITY.md`.
 - Registry rows R299-R302 are appended. Program trials: 9,478,673.
 
 **R303 `capit_v1` is NULL** (10 trials, M302 and M286). Frozen in 811283d before the run.
@@ -650,7 +650,7 @@ The owner: the methods so far do not make money. Try other ways, but measure the
 
 **Measured today**
 - **R333** (the owner's break-or-rebound model, M412) is frozen at `ac077d2` and running. It reports those three lines.
-- **Cost map:** `docs/EDGE_SCOREBOARD.md`, "Where cost alone decides".
+- **Cost map:** `docs/archive/EDGE_SCOREBOARD.md`, "Where cost alone decides".
   - Seven families failed only on cost; most others failed on gross.
   - The strongest lead is R300's US-open leaders book: 12 orders a day, and a break-even of 17-18 bp a side against
     about 3-5 bp on MEXC web.

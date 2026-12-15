@@ -6,7 +6,7 @@ Strictly read-only with respect to every existing repository file (zero edits to
 frozen PREREG.md / FINDINGS.md / AGENTS.md / docs/reviews/* / workflows).
 Generates:
   1) paper_ledger/repo_completeness_audit.json  (machine-readable completeness ledger)
-  2) docs/audits/MASTER_REPO_CATALOG_20261208.md       (human-readable master index & gap tracker)
+  2) docs/archive/MASTER_REPO_CATALOG_20261208.md       (human-readable master index & gap tracker)
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from typing import Any, Dict, List, Tuple
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 AUDIT_JSON_PATH = REPO_ROOT / "paper_ledger" / "repo_completeness_audit.json"
-MASTER_MD_PATH = REPO_ROOT / "docs" / "audits" / "MASTER_REPO_CATALOG_20261208.md"
+MASTER_MD_PATH = REPO_ROOT / "docs" / "archive" / "MASTER_REPO_CATALOG_20261208.md"
 
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".playwright-cli", "dist", "target"}
 
@@ -42,7 +42,7 @@ def _count_files(path: Path) -> Tuple[int, int]:
 
 
 def parse_methods_queue(md_path: Path) -> Dict[str, Any]:
-    """Parse docs/METHODS_QUEUE.md into structured method rows & status breakdown."""
+    """Parse docs/archive/METHODS_QUEUE.md into structured method rows & status breakdown."""
     if not md_path.exists():
         return {"present": False, "total": 0, "by_status": {}, "by_family": {}, "rows": []}
     text = md_path.read_text(encoding="utf-8", errors="replace")
@@ -298,7 +298,7 @@ def build_domain_scorecard(
     )
     add(
         "Methods Queue & Open Questions",
-        "docs/METHODS_QUEUE.md",
+        "docs/archive/METHODS_QUEUE.md",
         "PARTIAL_ACTIVE_FRONTIER",
         f"{methods['total']} methods ({methods['by_status'].get('TESTED', 0)} TESTED, {methods['by_status'].get('PARTIAL', 0)} PARTIAL, {methods['by_status'].get('UNTESTED', 0)} UNTESTED, {methods['by_status'].get('BLOCKED', 0)} BLOCKED); {open_qs['total']} open questions tracked.",
         "Push all 5 unfinished families to split-sample OOS empirical proof with live REST data & update reconciliation matrix.",
@@ -415,7 +415,7 @@ def build_gap_backlog(
             "id": "GAP-07",
             "priority": "P2",
             "category": "Methods Queue Reconciliation",
-            "gap": f"{methods['open_count']} open (UNTESTED/PARTIAL) and {methods['blocked_count']} BLOCKED methods in docs/METHODS_QUEUE.md lack linkage to 2026 proprietary & 5-family proofs.",
+            "gap": f"{methods['open_count']} open (UNTESTED/PARTIAL) and {methods['blocked_count']} BLOCKED methods in docs/archive/METHODS_QUEUE.md lack linkage to 2026 proprietary & 5-family proofs.",
             "action": "Reconcile all 169 methods by family in MASTER_REPO_CATALOG_20261208.md and expose via GET /api/repo-audit.",
         },
     ]
@@ -447,7 +447,7 @@ def render_master_markdown(report: Dict[str, Any]) -> str:
             "",
             "## 2. Quantitative Inventory Snapshot",
             "",
-            f"- **Methods Queue (`docs/METHODS_QUEUE.md`):** `{m['total']}` total rows — "
+            f"- **Methods Queue (`docs/archive/METHODS_QUEUE.md`):** `{m['total']}` total rows — "
             + ", ".join(f"`{k}: {v}`" for k, v in sorted(m["by_status"].items())),
             f"- **Open Frontier (`UNTESTED` + `PARTIAL`):** `{m['open_count']}` methods; **Blocked:** `{m['blocked_count']}` methods.",
             f"- **Automation Workflows (`.github/workflows/`):** `{wf['total']}` total (`{wf['clean']}` clean, `{wf['missing_legacy_target']}` referencing legacy scripts/modules not materialized in this snapshot).",
@@ -508,7 +508,7 @@ def render_master_markdown(report: Dict[str, Any]) -> str:
 
 
 def run_repo_completeness_audit(repo_root: Path = REPO_ROOT, write_outputs: bool = True) -> Dict[str, Any]:
-    methods = parse_methods_queue(repo_root / "docs" / "METHODS_QUEUE.md")
+    methods = parse_methods_queue(repo_root / "docs" / "archive" / "METHODS_QUEUE.md")
     workflows = audit_workflows(repo_root)
     provenance = audit_provenance(repo_root)
     experiments = audit_experiments(repo_root)

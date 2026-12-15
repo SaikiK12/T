@@ -132,7 +132,7 @@ carry rows: only the benchmark side is new, and the forward lanes still decide e
 - The realised sUSDe exchange rate (an on-chain archive read needs a keyed RPC; not done).
 - The drift and blowout adjustments on the sUSDe window (only full-window figures from R437/R438 exist).
 - R294 (mexc+lighter): no committed audited daily net.
-- `docs/EDGE_SCOREBOARD.md` was not updated: its rows are edges with holdout and forward columns, updated through
+- `docs/archive/EDGE_SCOREBOARD.md` was not updated: its rows are edges with holdout and forward columns, updated through
   R363; it carries no gate-0 audit or benchmark lane (R437 and R438 are not in it).
 
 Paper only. No order, no money, no key.

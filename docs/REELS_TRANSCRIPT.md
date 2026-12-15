@@ -1,6 +1,6 @@
 # The owner's two reels: what the media actually says (2026-10-19)
 
-Latest additions: the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](../research/reviews/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
+Latest additions: the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
 
 How it was obtained:
 - **Download:** `yt-dlp` 2026.08.19, with no login. The public page itself is a login shell.
@@ -131,7 +131,7 @@ media stayed in the scratchpad.
     volatility forecasts out of sample on BTC, ETH and SOL perps. The papers' bulk-classified VPIN is mostly volume.
     Plain volume flags crash hours far better (about 40x top against bottom decile, against 3x).
   - The reel shows the 2010 chart without the Andersen and Bondarenko rebuttal.
-  - Write-up: `experiments/vpin_v1/FINDINGS.md`, `docs/QUANTDATA.md` section 3.
+  - Write-up: `experiments/vpin_v1/FINDINGS.md`, `docs/archive/QUANTDATA.md` section 3.
 
 # The owner's four reels of 2026-10-22, sent with the `lse-data` repository
 
@@ -157,7 +157,7 @@ media stayed in the scratchpad.
   - "WIN RATE ≠ SAFETY".
 - **Lab:**
   - Nothing new to test. The reel is its own test, and its lesson is already a lab rule:
-    - martingale and size escalation are on the prop "never do" list (`docs/mechanics/PROP_FIRMS.md`);
+    - martingale and size escalation are on the prop "never do" list (`docs/archive/PROP_FIRMS.md`);
     - no lane is ranked by win rate;
     - gates read net PnL, the worst drawdown and cost sensitivity (`docs/GATES.md`).
   - Its fair point: even without doubling, a grid with no stop carries an open loss the win rate hides. Here the
@@ -314,7 +314,7 @@ the video address came from the public page's own data, with the page's cookies.
 | Option premium selling | A, "large funds overpay for protection" | M138 R209 NULL (DVOL timing), M214/M224 (short-vol timing) |
 | ICT unicorn | F, "I tested it… there was no edge" | M110: R185-R187 below cost |
 | Martingale | D | On the prop "never do" list |
-| Reverse martingale (size up winners, cut losers) | common practice | `docs/SIZING_EVIDENCE.md`; R281 confidence-sized carry |
+| Reverse martingale (size up winners, cut losers) | common practice | `docs/archive/SIZING_EVIDENCE.md`; R281 confidence-sized carry |
 | Trendline bounce | F, "completely discretionary" | No rule to test |
 
 - **Lab:** His A tier is the academic list, and the lab has tested most of it. Only the opening range on a liquid
@@ -336,7 +336,7 @@ the video address came from the public page's own data, with the page's cookies.
 
 ## TikTok: tiktok.com/@ojrenick/video/7699222826628238606 (2026-10-21, 119 s, 12.9k plays, 867 likes)
 - **Caption:** "upward and onward #stocks #optionstrading". He is the creator of one of the owner's TikToks of
-  2026-10-21 (`docs/VIDEO_DIG.md`).
+  2026-10-21 (`docs/archive/VIDEO_DIG.md`).
 - **Speech:**
   - "New rule number one of trading: ask not why the market is going up. Ask why should the market be down…
     Technicals… we're in an uptrend. Fundamentals, that's earnings… in an uptrend."
@@ -353,7 +353,7 @@ the video address came from the public page's own data, with the page's cookies.
     - The lab measured it (M215) and timed it on Deribit (M138, R209 NULL).
     - It is not new.
   - **Call buying above the ask before a report** is option flow. The lab tested it on Deribit (R295, M311/M313),
-    and QuantData-style tests on SPY are possible with LSE's option prints (`docs/QUANTDATA.md`). It is not a perp
+    and QuantData-style tests on SPY are possible with LSE's option prints (`docs/archive/QUANTDATA.md`). It is not a perp
     rule.
 
 ## What the five clips changed
@@ -497,7 +497,7 @@ outside Git. There is **no verified complete speech transcript for either reel**
 These refine existing M206/M213/M412 scopes. They do not establish a profitable system or revive prior nulls.
 The owner's subsequent community-strategy request led to complete reading of three public Pine sources,
 SRC26-044–046, and an exact distinction from the QQQ paper in SRC26-043. The
-[four-arm proposed comparison](../research/reviews/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up)
+[four-arm proposed comparison](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up)
 keeps parent, single filters and combined filters on common tickets and dates. It has not been registered or run.
 
 ## Reel 18: instagram.com/reel/DfPJm5FB754 (rational_edge, 2026-11-02, 51 s, 853 likes, 219 comments)
@@ -612,7 +612,7 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
 - **On the lab's scale:** 10-15% a year is 2.7-4.1 bp a day (0.55-0.82 € a day on 2,000 €), against cash at 1.13 bp
   and the stake's break-even at 1.52 bp (`docs/reviews/yields_20261203.md`).
 - **What changed:** the owner's reading ("plusieurs strat et ducoup bot en parallèle") matches the speech. The lab's
-  answer is in `docs/strategies/STRATEGY_BOOK.md` §0. The guest diversifies across price regimes (breakout,
+  answer is in `docs/STRATEGY_BOOK.md` §0. The guest diversifies across price regimes (breakout,
   contrarian, trend). Rules of that kind sit in the lab's charts family, which passed 0 of 20 decided tests, against
   carry's 16 of 29 (`scripts/base_rates.py`, 2026-12-08). So the parallel books worth running are different payers
   on different venues, balanced by risk: the guest's rule, applied to payers rather than to chart regimes.
@@ -620,29 +620,86 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
 ## Reels of 2026-12-12 and 2026-12-13, watched on 2026-12-14 (`scripts/watch_reel.py`; frames and speech)
 
 ### Reel 24: Dg3BPTrIBK9 (@blocks_tv, BlocksTV, 2026-12-12, 144.1 s; French)
-- **Speech** (French, language probability 0.99): long one BTC spot, short the same size on Hyperliquid's perp, "neutre
-  sur le marché" and paid hourly (24-41 s); then a loop on Aave: ETH as collateral, borrow USDC, buy ETH, redeposit,
-  stake the ETH to cover the borrow, for "entre 15 et 30 % de rendement … sans risque directionnel … le seul risque est
-  structurel, c'est si Aave se fait hacker ou Hyperliquid" (66-128 s). At 50-56 s he says the fee is "0,13 % par
-  heure"; Hyperliquid's base rate is 0.00125% an hour (its funding page, read 2026-12-14; the caption has it right).
-- **Measured** (held data, cut at 2026-11-18; one-off commands, outputs quoted here):
+- **Speech** (French, language probability 0.99; full transcript at the end of this reel's section): long one BTC
+  spot, short the same size on Hyperliquid's perp, "neutre sur le marché" and paid hourly (24.6-40.0 s); the fee "peut
+  même être négatif mais du coup 80% du temps ça c'est pour moi" (55.9-66.6 s); then a loop on Aave: ETH as
+  collateral, borrow USDC, buy ETH, redeposit, stake the ETH to cover the borrow, for "entre 15 et 30% de rendement
+  nul et du coup sans risque directionnel, sans risque de marché, le seul risque est structurel, c'est si AVE se fait
+  raquer ou hyper liquide" (118.5-133.3 s; whisper's spelling: "AVE" is Aave, "raquer" is hacker). At 50.7-61.0 s he
+  says the fee is "0,13% par heure"; Hyperliquid's base rate is 0.00125% an hour (its funding page, read 2026-12-14;
+  the caption has it right).
+- **Measured** (held data, cut before 2026-11-18; every number re-derived by one script, output and script in
+  `docs/reviews/proofs_20261214/reels_check.txt`):
   - Hyperliquid funding, %/yr: BTC 24.14 (2024), 10.63 (2025), 5.64 (2026); ETH 22.05, 8.53, 5.87. Negative hours in
-    2026: BTC 19.85%, ETH 18.21%. BTC's worst month −0.85%/yr (2026-04).
-  - The plain trade is R444/R445 (`experiments/hlspot_pm_v1/FINDINGS.md:36`): BTC and HYPE spot against the HL perp
-    earned +4.15%/yr in 2026, about cash (1.13 bp a day, 0.23 € on 2,000 €).
+    2026: BTC 19.85%, ETH 18.21%, so the short side collected in about 80% of hours, as he says. BTC's worst month
+    −0.85%/yr (2026-04).
+  - His plain trade, always held, was not measured as a book. Arithmetic on the funding above: with the spot and a 10%
+    margin on the short (assumed; capital 1.1 times the notional), BTC's 2026 funding gives 5.64/1.1 = 5.1%/yr on capital
+    before costs, about 1.4 bp a day, against cash at 4.13% (1.13 bp). The lab's nearest book, R445
+    (`experiments/hlspot_pm_v1/FINDINGS.md:36`), is not his trade: it enters at a trailing 7-day funding of 10%/yr and exits under 5% (`registry/rounds.csv:231`), trades 10.8
+    times its capital a year (costs −2.85%/yr) on two pairs chosen after R444 showed their returns, and earned
+    +4.15%/yr in 2026 against its 4.0% hurdle.
   - Ethena's sUSDe, the professional unlevered version of the same trade (staked collateral, short perps): 17.47%
     (2024), 6.52% (2025), 4.23% (2026, to 11-12) (`experiments/carryhurdle_v1/raw/`, DefiLlama apyBase by year).
   - Aave v3 USDC supply rate: 7.17% (2024), 4.12% (2025), 3.45% (2026); the borrow rate is higher and not held.
-  - The loop's liquidation risk on held HL daily candles: days from which ETH rose 25% or more within 3 days (a 3x short
-    without a top-up): 2 in 2025, 2 in 2026; fell 20% or more within 3 days (the Aave side): 13 in 2025, 5 in 2026.
+  - The loop's tails on held HL daily candles: days from which ETH rose 25% or more within 3 days, a warning level: 2
+    in 2025, 2 in 2026. Days with a rise of 33% or more, near where a 3x short with no top-up is liquidated: 2 in 2025,
+    1 in 2026. Days from
+    which it fell 20% or more within 3 days: 13 in 2025, 5 in 2026; that is near the Aave side's liquidation if the
+    loop runs at an LTV near 0.8 against a liquidation threshold near 0.83 (both assumed, not read on Aave's page).
 - **Arithmetic, assumed inputs named:** at 2026's ETH funding (5.87%), staking 2.8% (assumed), a USDC borrow of 4.5%
   (assumed, above the measured 3.45% supply), three times looped and the short at 3x, the gross is (3 × 8.67 − 2 × 4.5)
-  / 2 = 8.5%/yr on capital, about 2.3 bp a day, before fees, top-ups and liquidations. "15-30%" needs 2024-25 funding.
+  / 2 = 8.5%/yr on capital, about 2.3 bp a day, before fees, top-ups and liquidations. "15-30%" needs funding above
+  about 10.2% a year, between 2025's 8.53% (the formula gives 12.5%) and 2024's 22.05%.
   Leverage multiplies a spread of about 4 points between carry and borrow, and two liquidation edges at once.
-- **What changed:** an open question (`docs/reviews/open_questions.md`, AL1), not a lane: the decisive observation is a
-  daily replay with the borrow-rate history and a top-up rule.
+- **What changed:** two open questions (`docs/reviews/open_questions.md`): AL1, the loop as he runs it, and AL2, any
+  borrow-financed carry and its reverse (owner 2026-12-14). The decisive observation for both is a borrow-rate history.
+- **Transcript** (faster-whisper `small`, as returned; its spelling errors kept):
 
-### Reel 25: Dg4REiGqt8T (@chatgpt_llm, 2026-12-13, 27.3 s; no speech, music only)
+```text
+language=fr p=0.99
+[  0.0-  5.3] Donc en gros je ferme les funding rates, donc en gros c'est comme si t'as ton marché spot,
+[  5.3- 10.2] t'as ton marché futures, là ton BTC a 100K, là il est à 101 sur le marché futures parce
+[ 10.2- 12.9] que t'as plus de pression, enfin t'as plus de mecs qui longent, donc il y a l'écart
+[ 12.9- 16.4] de prix qui est mauvais pour les plateformes, donc les plateformes mettent en place un frais
+[ 16.4- 20.2] sur les marchés futures, les longues vont payer des frais aux gens qui shortent.
+[ 20.2- 23.6] Donc quand toi tu shortes, tu vas te toucher un frais, toutes les 6 ou 8 heures ça
+[ 23.6- 24.6] dépend des plateformes.
+[ 24.6- 28.6] Donc en gros moi c'est comme si je prenais un BTC ici à 100K en spot et que
+[ 28.6- 33.2] je shortais pour l'équivalent d'un BTC en size, donc en gros je suis neutre sur le marché
+[ 33.2- 37.5] mais vu que je maintiens ma position short, je gagne des frais, et ça je le fais du coup
+[ 37.5- 40.0] sur hyper liquide, ce qui me permet d'être payé toutes les heures, parce que sur les
+[ 40.0- 41.0] plateformes décentres et légers.
+[ 41.0- 45.0] Je shorte sur hyper liquide et t'achète sur un sexe à côté ou t'achète quand même
+[ 45.0- 46.0] dans le frais.
+[ 46.0- 50.7] En gros je vais plus loin que ça parce que quand tu vas faire ça, tu vas toucher
+[ 50.7- 55.9] juste l'arbitrage, donc il est très léger, parce que les frais ça va être du 0,13%
+[ 55.9- 61.0] par heure voire 0,030 quand le marché est très haussier, ou il peut même être négatif
+[ 61.0- 66.6] mais du coup 80% du temps ça c'est pour moi quoi, c'est pour les shortes, et du coup
+[ 66.6- 70.2] ce que je fais c'est que je peux me permettre de boucler mes positions, donc en gros je crée
+[ 70.2- 75.7] de la dette avec, par exemple j'ai un ETH que je vais poser sur AVE, un collatéral
+[ 75.7- 80.0] ce qui va me permettre d'avoir une capacité d'emprunt, je vais emprunter l'USDC que
+[ 80.0- 84.5] je retire, je l'envoie sur un échange centralisé, j'achète de l'Ethereum avec
+[ 84.6- 89.6] cet Ethereum là, je le redépose sur AVE, ce qui va agrocier ma capacité d'emprunt,
+[ 89.6- 93.9] ce qui me permet de réemprunter un peu l'USDC, de le retirer, de l'envoyer sur un sexe,
+[ 93.9- 97.6] de racheter de l'Ethereum et de le redéposer, donc en gros je crée une boule comme ça
+[ 97.6-102.2] où je vais gagner des intérêts sur de l'argent qui de base ne m'appartient pas
+[102.2-106.6] et ces Ethereum là, je vais les stacker aussi, ce qui me permet de neutraliser
+[106.6-110.2] mon coût d'emprunt, parce que quand tu empruntes des USDC ça va te coûter
+[110.2-115.2] entre 3 et 4% d'intérêts, sauf que si je stack mon Ethereum que je pose en collatéral,
+[115.2-118.5] en fait ça va se neutraliser, donc en gros je optimise comme ça et là je vais aller
+[118.5-124.1] chercher entre 15 et 30% de rendement nul et du coup sans risque directionnel,
+[124.1-128.0] sans risque de marché, le seul risque est structurel, c'est si AVE se fait raquer
+[128.0-133.3] ou hyper liquide, il y a un problème, donc quand tu commences à avoir un peu
+[133.3-137.0] de cash flow et faire ça, tu dis pourquoi prendre la peine de risquer
+[137.0-140.6] sur des altes, des trucs comme ça. Tu veux apprendre des nouvelles choses sur la crypto,
+[140.6-143.8] c'est sur blogs que ça se passe et c'est juste ici pour s'abonner.
+```
+
+- **Critic** (Haiku, 2026-12-14): 2 blocking items (R445 is a gated, churning book, not his trade; a 25% rise is not a
+  3x short's liquidation) and 8 minor ones, applied above; a second pass found 5 minor ones, applied.
+
+### Reel 25: Dg4REiGqt8T (@chatgpt_llm, 2026-12-13, 27.3 s; no speech: whisper returns noise, language "nn")
 - **Frames:** an LSTM (32 cells, 4,385 parameters) trained on 2011-2022 US market prices, tested on 961 days to
   2026-10. R² 0.998 on the price level; "P_copy(t+1) = P(t) → R² = 0.998"; mean |P_AI(t+1) − P(t)| = 0.61 against
   |P_AI(t+1) − P(t+1)| = 3.89; up/down correct "AI 54%, always ↑ 55%"; "R² of daily change = −1%"; the slide's last

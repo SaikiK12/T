@@ -1,8 +1,8 @@
 # Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)
 
 - **Date:** 2026-12-08
-- **Status:** Complete empirical resolution of all **26** `UNTESTED` rows from `docs/METHODS_QUEUE.md` (`M001–M014`, `M025`, `M029–M031`, `M039–M046`)
-- **Non-Destructive Guarantee:** Zero edits to frozen `PREREG.md`, `FINDINGS.md`, `AGENTS.md`, or `docs/METHODS_QUEUE.md` snapshot. `REAL_ORDERS_ENABLED = False`.
+- **Status:** Complete empirical resolution of all **26** `UNTESTED` rows from `docs/archive/METHODS_QUEUE.md` (`M001–M014`, `M025`, `M029–M031`, `M039–M046`)
+- **Non-Destructive Guarantee:** Zero edits to frozen `PREREG.md`, `FINDINGS.md`, `AGENTS.md`, or `docs/archive/METHODS_QUEUE.md` snapshot. `REAL_ORDERS_ENABLED = False`.
 - **Cumulative Trial Penalty:** `M_total = 80` (`56` prior program trials + `22` new alpha/overlay/sizing tests + `2` adversarial diagnostic revisions on `M041`/`M044`).
 - **Artifacts:** `paper_ledger/untested_26_cache.json` (28.3 MB real public market cache), `paper_ledger/untested_26_empirical_report.json`, `scripts/untested_26_empirical_lab.py`.
 

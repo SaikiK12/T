@@ -50,7 +50,7 @@ history is not certified continuous. Five monitored legacy lanes remain stale,
 including R415/R285 with missing upstream family inputs. No new account day,
 net gain, funding normalization, settled cash or real execution is admitted.
 
-See [operations](../../docs/OPERATIONS.md), frozen [scope](PREREG.md) and
+See [operations](../../docs/archive/OPERATIONS.md), frozen [scope](PREREG.md) and
 [config](config.json). Important remaining dependencies: missing warm panels;
 genuinely continuous tapes; inherited browser-UA notice transport; qualified
 whole-universe book scope; and native reserved/due-date rules. The indexed HFT

@@ -21,7 +21,7 @@ you can't remember all of the files easily, so you surely miss things."
   - `docs/AUDIT.md`: `lab/gate.py` links it, and `lab/gate.py` is hash-pinned by frozen PREREGs;
   - `docs/CAPITAL_GATE_REVIEW.md` and `docs/CRITIQUE.md`: `docs/GATES.md` links them, and GATES.md is pinned;
   - `docs/DATA_SOURCES.md`: the append-only `docs/GATES_ADDENDA.md` links it;
-  - `docs/OPERATIONS.md`: `docs/guides/OPERATIONS.md` already exists (a different page).
+  - `docs/archive/OPERATIONS.md`: `docs/guides/OPERATIONS.md` already exists (a different page).
   - `docs/WEB_SEARCH.md`: two research pages that frozen PREREGs hash link it. My first pin list read only hash
     tables; the pre-commit frozen-inputs check reads any line naming one path beside a hash, and refused the commit.
     The mover now uses that check's own `frozen_map`.
@@ -230,7 +230,7 @@ Rules: every move is `git mv` (history kept). No moved file has a PREREG Inputs 
 
 **Phase 1: root moves**
 1. `git mv lib dashboard/lib` | LINKS, 12 real refs. server.ts:16-17 (imports), tsconfig.json (include), scripts/gemini_intake.py:39 (AGENT_GLOBS), docs/BENCHMARK.md, docs/GEMINI_BRIEF.md, docs/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md, docs/ROOM.md, docs/reviews/enhancements_100_all_axes_20261207.md, docs/reviews/room_20261208/audit_code_tests.md, audit_gemini_trading.md, audit_scripts.md, scripts/README.md (regenerate).
-2. `git mv research_notes reports/notes` | LINKS, 5 refs. research_notes/README.md (its ../reports/ links), reports/Briefing for owner Claude.md, reports/Project direction from quant evidence.md, reports/README.md, scripts/repository_index.py:114,127 (set literal; drop research_notes from it).
+2. `git mv research_notes reports/notes` | LINKS, 5 refs. research_notes/README.md (its ../reports/ links), docs/archive/briefing_for_owner_claude.md, docs/archive/project_direction_from_quant_evidence.md, reports/README.md, scripts/repository_index.py:114,127 (set literal; drop research_notes from it).
 3. `git mv research/HYBRID_REVIEW_20261029.md research/reviews/` | LINKS, 5 refs. README.md, docs/REELS_TRANSCRIPT.md, docs/reviews/stepback_20261116/C_newcomer_haiku.md, registry/methods.csv, research/intake/source_methods_20261020.json (intake evidence: decide whether to rewrite the path).
 4. `git mv research/PROSPECTIVE_LEADS_DRAFT_20261029.md research/reviews/` | LINKS, 3 refs. README.md, docs/guides/OPERATIONS.md, registry/methods.csv.
 
@@ -258,7 +258,7 @@ Format: move | inbound refs | class | referrers (basenames). "SAFE" means only t
 - docs/MARKET_DIRECTION_AND_REGIME.md -> docs/topics/ | 2 | LINKS | source_methods_20261020.json
 - docs/MASTER_REPO_CATALOG_20261208.md -> docs/audits/ | 5 | LINKS, CODE | GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md, audit_docs.md, reader_pendle_pt.md, scripts/repo_completeness_audit.py:23, tests/test_repo_audit_and_five_families.py:13
 - docs/OPERATIONAL_API_RISK.md -> docs/mechanics/ | 2 | LINKS | enhancements_100_all_axes_20261207.md
-- docs/OPERATIONS.md -> docs/guides/ | 8 | LINKS | loop/PROMPT.md, loop/STATE.md, enhancements_100_all_axes_20261207.md, stepback_20261116.md, stepback_20261116 B_organisation_sonnet.md, C_newcomer_haiku.md, FACTS.md
+- docs/archive/OPERATIONS.md -> docs/guides/ | 8 | LINKS | loop/PROMPT.md, loop/STATE.md, enhancements_100_all_axes_20261207.md, stepback_20261116.md, stepback_20261116 B_organisation_sonnet.md, C_newcomer_haiku.md, FACTS.md
 - docs/PERP_CARRY_ACCOUNTING.md -> docs/mechanics/ | 9 | LINKS | DATA_PROVENANCE_AUDIT.md, NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, proprietary_edge_discovery_20261207.md, source_methods_20261020.json, hybrid_funding_review_20261029.md, hybrid_portfolio_review_20261029.md, scripts/proprietary_edge_lab.py (docstring)
 - docs/PERP_EXECUTION_AND_RISK.md -> docs/mechanics/ | 8 | LINKS | CAPITAL_GATE_REVIEW.md, NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, reports Project direction, source_methods_20261020.json, hybrid_funding_review_20261029.md, research_notes forward_and_economics.md
 - docs/POSITIONING_AND_ORDERFLOW_VALIDITY.md -> docs/mechanics/ | 3 | LINKS | NEXT_SEARCH_SPACE.md, source_methods_20261020.json

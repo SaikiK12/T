@@ -14,7 +14,7 @@ name: Flow paper lanes (Claude)
 # Each run computes every closed hour not yet journaled (Binance keeps 5-minute ratio history for 30 days), so a missed
 # run is caught up by the next one; the frozen scripts are run unchanged, in their task order (lab/operations.py).
 # Paper only: public market data, no key, no order. The local loop must not tick these lanes while this workflow owns
-# them (docs/loop/STATE.md, 2026-11-11). data/live and data/mexc (gitignored caches) live in the Actions cache; if it is
+# them (docs/archive/LOOP_STATE.md, 2026-11-11). data/live and data/mexc (gitignored caches) live in the Actions cache; if it is
 # lost, the scripts refetch from the public APIs.
 on:
   schedule:

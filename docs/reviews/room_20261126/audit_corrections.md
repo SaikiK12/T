@@ -27,7 +27,7 @@ L052-L063 (`docs/LESSONS.md`, the newest headings in that range), and the lines 
 | O7: `docs/reviews/reflection_20261125_o7.md` (critic `room_20261125c/critic_o7.md`) | 18 | 12 | 5 | 1 |
 | Calibration: `docs/reviews/reflection_20261125_calibration.md` (critic `room_20261125c/critic_calibration.md`) | 18 | 11 | 2 | 0 |
 | Triage: `docs/reviews/room_20261125d/triage.md` (critic `room_20261125d/critic_triage.md`) | 25 | 19 | 2 | 0 |
-| R531: `experiments/carry_meta_v1/FINDINGS.md` and `docs/strategies/STRATEGY_BOOK.md` (critic `room_20261126/critic_r531_book.md`) | 22 | 15 | 4 | 0 |
+| R531: `experiments/carry_meta_v1/FINDINGS.md` and `docs/STRATEGY_BOOK.md` (critic `room_20261126/critic_r531_book.md`) | 22 | 15 | 4 | 0 |
 | Tail: `docs/reviews/reflection_20261126_tail.md` (critic `room_20261126/critic_tail.md`) | 22 | 19 | 3 | 3 |
 | Harvey: `docs/METHOD_LIBRARY.md` and `docs/reviews/december_decision_20261125.md` addendum 2026-11-26b (critic `room_20261126/critic_harvey.md`) | 16 | 11 | 8 | 2 |
 | **Total** | **144** | **102** | **29** | **6** |

@@ -106,6 +106,24 @@
     an-pièce, 15,0 % pendant la vie des marchés ([FINDINGS](../experiments/pendle_hazard_v1/FINDINGS.md)). En pertes :
     2,1 à 4,0 pb par jour au taux « vivant », autour de la promesse de R551 (2,76 pb). Les PT stables de Pendle sont
     payés à peu près leur risque de faillite : pas d'edge net prouvé.
+  - **Repo trié (demande du 14-12 20:25, « il est nested ») :** 67 pages déplacées dans un seul dossier plat,
+    [docs/archive](archive/README.md), avec la table de chaque ancien chemin. Dossiers sous docs : 11 → 5 ; fichiers
+    au sommet de docs : 45 → 26 ; dossiers à la racine : 14 → 13 (`reports/` replié). Aucun script supprimé : les
+    « 128 orphelins » du 09-12 ne comptaient que le code ; chacun est cité par une page. La recherche « déjà vu »
+    du début de cycle ne voyait plus 27 pages depuis le 09-12 : corrigé (L113).
+  - **Reels du 12 et du 13-12, regardés (voix transcrite, images une par seconde), relus par un critique :**
+    - Dg3BPTrIBK9 (portage Hyperliquid + boucle Aave) : le financement d'Hyperliquid a fondu (ETH 22,05 → 8,53 →
+      5,87 %/an de 2024 à 2026). Le portage simple tenu tout le temps fait environ 1,4 pb par jour avant frais en
+      2026 (marge de 10 % supposée ; cash 1,13) ; la boucle à 3x environ 2,3 pb brut, avec des entrées supposées et deux bords de
+      liquidation. « 15-30 % » demande un financement au-dessus d'environ 10,2 % par an (2025 : 8,53 %). Questions AL1 et AL2 ouvertes.
+    - Dg4REiGqt8T (LSTM, R² 0,998) : sans voix ; son point se vérifie sur le BTC (copier la veille donne aussi
+      0,9965).
+  - **Arbitrages par emprunt (question du 14-12, AL2) :** jamais mesurés faute d'une série de taux d'emprunt. Avec
+    un short à 3x, chaque dollar emprunté finance spot et marge ; il ajoute au rendement des fonds propres le
+    financement/1,33 moins le taux d'emprunt. Le taux de dépôt Aave en donne une borne haute : 0,95 point par an sur
+    ETH en 2026 (9,37 en 2024). Au taux d'emprunt probable (4,3 à 4,8 %, selon l'utilisation supposée), de −0,39 à
+    +0,14 point en 2026 : presque rien. La série d'emprunt (API publique d'Aave) attend l'accord pour le
+    téléchargement.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

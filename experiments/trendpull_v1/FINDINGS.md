@@ -85,4 +85,4 @@ The median is negative every year. The positive years are carried by a few large
 - **No forward lane** (no pass, per the PREREG).
 - **No reserved read.** Only a CRYPTO pass would have earned one, and the rule needs a year of history before its
   first signal, so 2020 alone could not test it.
-- `docs/VIDEO_DIG.md` and methods row M277 are updated with this result.
+- `docs/archive/VIDEO_DIG.md` and methods row M277 are updated with this result.

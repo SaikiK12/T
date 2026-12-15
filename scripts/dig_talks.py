@@ -1,5 +1,5 @@
 """What traders with a proven record say about where their money came from (owner, 2026-10-21: "they can at a time make
-a mistake on words or phrasing that lets us infer how they proceed"). Reading notes in docs/TRADER_TALKS.md.
+a mistake on words or phrasing that lets us infer how they proceed"). Reading notes in docs/archive/TRADER_TALKS.md.
 
 The podcast index of scripts/dig_podcasts.py (data/videos/episodes.csv, 42 feeds) is searched for the people of ROSTER;
 their episodes are turned into text (the feed's transcript, else local faster-whisper on the audio, French with the

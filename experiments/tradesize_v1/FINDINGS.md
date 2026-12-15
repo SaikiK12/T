@@ -6,7 +6,7 @@
 - The holdout was not read for any of these books.
 
 - **Registry row:** R226 (trials: 6). Program trials after it: 9,471,756.
-- **Origin:** Codex's call on PR #8 (comment 6275953440), `docs/NEXT_SEARCH_SPACE.md` block C.
+- **Origin:** Codex's call on PR #8 (comment 6275953440), `docs/archive/NEXT_SEARCH_SPACE.md` block C.
 - **Reproduce:** prereg sha 1c1b0264, committed in 854fa66 before the run; `python scripts/run_tradesize.py` (about 2.5
   minutes).
 - **Window:** discovery 2021-01-01..2023-12-31, 1,095 days. The `_chg` features start on 2021-01-31.
