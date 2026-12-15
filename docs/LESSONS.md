@@ -11,6 +11,23 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L114 · 2026-12-15 · The owner's page translated the decision table and dropped the addendum that blocked it
+- **What happened.** R527 passed at 20 days on 12-15. The money mapping blocks that pass (addendum 11-26b, Harvey:
+  "R527 at 20 days (10.9%): blocked"). But the robot's French page, written on 12-09 from §2's table, said for an
+  R527 PASS: "Comme R523 : Kraken + Hyperliquid seulement", a stake. My FINDINGS was right; the page the owner reads
+  was not. The room's critic also found three gaps in the rules themselves: the 30-day look the block points to had no
+  code (the frozen reader returns its first pass forever), the mapping's "€2,000" and every PREREG's "$2,000" differ
+  while the mapping claims to be stricter, and R510's read on the same book is no longer blind.
+- **What I do differently.** A rule written as a table plus addenda is read as its last state: every text generated
+  from it (the robot's French page, the lab map) gets a test per row an addendum changed. A look a rule points to
+  ("at 30 days its own row decides") gets its code and hash before its data exists, not "computed at the time".
+  Both of the critic's NOT READY verdicts were right (four, then seven blocking items): the numbers were right,
+  the rules around them were not.
+- **What changed.** `scripts/read_gap3_fast_30d.py` and its test; the backup's French text for R527 (with a test);
+  the mapping's addendum 2026-12-15 (30-day code and hash, its floor of 9.0%, the dollar ceiling, one stake for
+  correlated reads). No line of CLAUDE.md: the habit "Numbers before narrative" already covers it, and this is its
+  first recurrence on a generated page.
+
 ## L113 · 2026-12-14 · I sorted the docs by adding folders, and the open step's search went half blind
 - **What happened.** The owner: "rester minimaliste dans ton repo T… il est nested alors que tu pourrais vrm le trier
   mieux que ça." On 12-09 I had answered "messy" with five new small folders (agents 2, audits 6, handover 2,

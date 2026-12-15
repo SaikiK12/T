@@ -4,14 +4,14 @@ Mise à jour : 2026-12-15T07:06:34Z (UTC). Cette page est réécrite à chaque p
 
 - **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent restent à toi.
 - **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son erreur type est d'environ 9,5 points par an (addendum 12-03b).
-- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une plateforme prend son dépôt, environ la moitié des 2 000 €.
+- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une plateforme prend son dépôt, environ la moitié de la mise.
 - **Un FAIL qui suit un PASS l'emporte.** Les lecteurs de R523 et R527 appliquent le coupe-circuit d'une jambe même après un PASS, alors que leur PREREG dit qu'un verdict est final. Le plus prudent s'applique : la page montre le dernier verdict, et un coupe-circuit arrête la mise (décidé le 09-12, avant toute lecture).
 - **Si une lecture plante,** son état est « erreur » ici, les autres lectures continuent, et le robot finit en échec pour que l'erreur se voie dans GitHub Actions.
 
 | Lecture | Début | État | Jours comptés | Dernier verdict | Règle | Ce que dit la table |
 |---|---|---|---|---|---|---|
 | R523 | 13-12 | lue | — | NOT YET | Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0 | Pas encore décidé : attendre le regard à 30 jours communs. |
-| R527 | 15-12 | lue | — | PASS | Trois plateformes sans plancher combinées ; règle : NW t ≥ 3,0 et net cumulé > 0 | Comme R523 : Kraken + Hyperliquid seulement, sans Bitfinex ni Deribit. |
+| R527 | 15-12 | lue | — | PASS | Trois plateformes sans plancher combinées ; règle : NW t ≥ 3,0 et net cumulé > 0 | Pas de mise sur ce regard à 20 jours : la règle du 26-11 (Harvey) en fait une seconde période. Le regard à 30 jours (R527-30, vers le 25-12) ou R510 décide la mise 1. |
 | R510 | 19-12 | pas commencée | — | — | Kraken+HL rapide ; règle : NW t ≥ 2,5 et net cumulé > 0 ; échec si moyenne ≤ 0 ou coupe-circuit de R509 | Pas encore de verdict. |
 | R512 | 19-12 | pas commencée | — | — | Kraken + Hyperliquid + Aster (trois plateformes) ; son moniteur décide chaque jour, du jour 30 au jour 180 | Pas encore de verdict. |
 | R514 | 19-12 | pas commencée | — | — | Ordres passifs (maker) sur Kraken : mesure d'exécution (verdict à H = 1 h) | Pas encore de verdict. |

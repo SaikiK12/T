@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-14, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-15, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -124,6 +124,14 @@
     ETH en 2026 (9,37 en 2024). Au taux d'emprunt probable (4,3 à 4,8 %, selon l'utilisation supposée), de −0,39 à
     +0,14 point en 2026 : presque rien. La série d'emprunt (API publique d'Aave) attend l'accord pour le
     téléchargement.
+  - **R527, premier regard le 15-12 : PASS à 20 jours, pas d'argent sur ce regard**
+    ([FINDINGS](../experiments/gap_combo3_fast/FINDINGS.md)). Les trois paires sans plancher combinées ont payé 1,71 pb
+    par jour en financement (t 5,18 ; 0,34 € par jour sur 2 000 €, cash 0,23 €), net +0,41 % en 20 jours. Le net
+    seul (2,03 pb par jour, t 1,66) ne se distingue pas encore de zéro. Tout vient de Kraken + Hyperliquid (4,64 pb
+    par jour) ; Deribit a payé 1,8 % par an en financement, Bitfinex rien. La règle du 26-11 (Harvey) bloque un PASS
+    à 20 jours : il achète une seconde période. La mise 1 (au plus le plus petit de 2 000 $, plafond des PREREG, et
+    2 000 €) peut venir de R510 vers le 19-12 (je penche vers un PASS ; sa lecture n'est plus aveugle), ou du regard à 30 jours de R527 vers le 25-12, dont le code est
+    écrit et figé aujourd'hui, avant le jour 21 (addendum du 15-12).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

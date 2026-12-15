@@ -174,7 +174,7 @@ The mapping above is unchanged. This adds one number to read beside each pass, f
     failure, or 4.23% with the 47% average recovery.
   - Below that, the optimal stake is zero whatever the pass's t.
 - **What R535 already showed** (October-November, seen through R508): +7.5% a year at 1x and +3.5% at 3x
-  (`docs/strategies/STRATEGY_BOOK.md`, A1). Real costs are 2-3x the 1x assumption, so the measured autumn level sits
+  (`docs/STRATEGY_BOOK.md`, A1). Real costs are 2-3x the 1x assumption, so the measured autumn level sits
   near the bar, not above it.
 - **What changes in the reading.** A pass of R523, R527 or R510 says the funding spread is still paid. The stake
   needs the pass's net at measured costs (the journals record them) against 5.55% (4.23% with recovery). If the net
@@ -247,3 +247,30 @@ mapping needed a dated decision, written here before the first read (12-13):
 The full looks of R509, R520 and R524 (90 and 180 scored days) are now run by the same workflow from February to July
 2027, with the §2 last row: a PASS is a scale decision at the §1 bar, never a stake by itself; a FAIL of R509 ends any
 Kraken stake.
+
+## Addendum 2026-12-15: R527's 30-day look, written after its 20-day PASS and before its day 21 existed
+R527 passed at 20 common days (`experiments/gap_combo3_fast/FINDINGS.md`), and the 11-26b block holds: no stake on
+that look. Four points the read showed were not written down before; the room's critic named them
+(two passes, NOT READY with four and then seven blocking items; `docs/reviews/room_20261215/critic_r527.md`).
+Decided here, before any day after 2026-12-15 is recorded:
+1. **The 30-day look has code.** The frozen reader stops at its first passing look, so it keeps returning the 20-day
+   PASS. `scripts/read_gap3_fast_30d.py` (sha256 `17802d7cc040…`) applies the §2 row to the first 30 common days,
+   with the frozen reader's own `combine`, lanes and thresholds (NW t ≥ 3.0 and cumulative net_book > 0; FAIL if the
+   mean is ≤ 0 or a lane's kill switch fires on any day so far). `scripts/december_reads_backup.py` runs it from
+   2026-12-25 as `R527-30`. Any later edit of that script is a change of rule and is written here first.
+2. **The block at 30 days.** With R527's prior (π 0.44, METHOD_LIBRARY's Harvey table), a pass exactly at t 3.0 on
+   30 days (Student's t, df 29, two-sided) leaves a floor of 9.0% (`docs/reviews/room_20261215/floor_check.txt`;
+   11.1% at 20 days, against the table's 10.9%, which needs π 0.445). Below 10%: not blocked, its §2 row decides.
+   The margin is thin: the floor is 9.7% at π 0.42 and 10.5% at π 0.40 (implied α 0.039). π was fixed on 11-26,
+   before any data, so the rule reads 9.0%.
+3. **The size is the PREREGs' ceiling, in dollars.** Every PREREG that earns stake 1 says "at most $2,000" (R510's
+   line 47, R523's line 45, R527's line 74). This file wrote "€2,000", and it "can only be stricter" (line 11). So
+   stake 1 is at most the smaller of $2,000 and €2,000 at the day's rate, in two-leg capital; every "€2,000" above
+   reads that way.
+4. **One stake for correlated reads.** R510 (about 12-19) and R527-30 (about 12-25) read the same Kraken +
+   Hyperliquid book. The first PASS releases stake 1 (R510's also needs the owner's access, 12-09 point 4); the
+   second adds nothing. R510's read is not blind: R527's per-lane split showed R509's level on 20 days, and the
+   room's critic then computed R510's rule on R509's first 26 days. Its rule is frozen and unchanged.
+5. **"A verdict is final" stays true.** R527's verdict is PASS, from look 1, and does not change. `R527-30` is not a
+   second verdict of R527: it is this mapping's second period, which the 11-26b block requires before money. Only
+   the money depends on it. A lane's kill switch still stops a stake (12-09, point 3).

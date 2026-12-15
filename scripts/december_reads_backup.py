@@ -11,6 +11,9 @@ statistic) goes to docs/reviews/december_reads/status.json.
 Reads covered (dates from the scheduled check-ins and docs/reviews/repo_audit_plan_20261208.md, P0-6):
 - R523 scripts/read_combined_gap_fast.py   (prints the count and the verdict only)    from 2026-12-13, 20 common days
 - R527 scripts/read_combined_gap3_fast.py  (prints the count and the verdict only)    from 2026-12-15, 20 common days
+- R527-30 scripts/read_gap3_fast_30d.py  (R527's 30-day look, addendum 2026-12-15)     from 2026-12-25, 30 common days
+R523, R527 and R527-30 have no count gate: their scripts print only the count and the verdict, and stay RUNNING
+(never written) until their look is reached.
 - R510 scripts/read_xfund_eea_fast.py --look 1|2  (R509's scored days)                 from 2026-12-19, 30 then 45
 - R512 scripts/read_xfund_eea3_fwd.py      (its daily monitor decides from day 30)     from 2026-12-19, 30
 - R514 scripts/forward_passive_kraken.py --read  (days of H = 1 h evaluations)        from 2026-12-19, 30
@@ -78,6 +81,7 @@ def _count_r524():
 READS = [
     ("R523", date(2026, 12, 13), _count_r523, [(0, ["scripts/read_combined_gap_fast.py"])]),
     ("R527", date(2026, 12, 15), _count_r523, [(0, ["scripts/read_combined_gap3_fast.py"])]),
+    ("R527-30", date(2026, 12, 25), _count_r523, [(0, ["scripts/read_gap3_fast_30d.py"])]),
     ("R510", date(2026, 12, 19), _count_r510, [(30, ["scripts/read_xfund_eea_fast.py", "--look", "1"]),
                                                (45, ["scripts/read_xfund_eea_fast.py", "--look", "2"])]),
     ("R512", date(2026, 12, 19), _count_r512, [(30, ["scripts/read_xfund_eea3_fwd.py"])]),
@@ -89,7 +93,7 @@ READS = [
     ("R524", date(2027, 2, 1), _count_r524, [(90, ["scripts/read_xfund_bfx_fwd.py"])]),
 ]
 SILENT = ("RUNNING", "NOT DUE")      # verdicts that mean "no look reached yet": never written
-SCALE = ("Décision d'échelle au seuil du §1 : aller au-delà de 2 000 € demande un gain mesuré d'au moins environ "
+SCALE = ("Décision d'échelle au seuil du §1 : aller au-delà de la mise 1 demande un gain mesuré d'au moins environ "
          "5 % par an après décroissance. Un PASS seul ne suffit pas.")
 
 # What each verdict means, in French for the owner, copied from the fixed mapping of
@@ -103,9 +107,19 @@ MAPPING_FR = {
              "Comme R523 : Kraken + Hyperliquid seulement, sans Bitfinex ni Deribit.",
              "Comme R523 : pas de mise sur cette lecture.",
              "Pas encore décidé : attendre le regard à 30 jours communs."),
+    "R527-30": ("R527, regard à 30 jours communs (addendum du 15-12) ; règle : NW t ≥ 3,0 et net cumulé > 0 sur les 30 "
+                "premiers jours ; coupe-circuit d'une jambe sur toute la série",
+                "Mise 1 sur Kraken + Hyperliquid seulement, comme R510, si R510 ne l'a pas déjà libérée : au plus "
+                "le plus petit de 2 000 $ (plafond des PREREG) et 2 000 € ; Kraken 1x (1,5x seulement à la "
+                "maintenance EEA de 5 %), Hyperliquid ≤ 1,5x, marge croisée ; arrêts du §3 (−25 % de la mise, "
+                "coupe-circuit de R509, net réalisé sous +0,5 % par mois deux mois de suite).",
+                "Pas de mise sur R527 ; un coupe-circuit arrête aussi une mise en cours.",
+                "Pas encore : le regard attend son 30e jour commun."),
     "R510": ("Kraken+HL rapide ; règle : NW t ≥ 2,5 et net cumulé > 0 ; échec si moyenne ≤ 0 ou coupe-circuit de R509",
-             "Mise 1 : 2 000 € sur Kraken + Hyperliquid (levier ≤ 1,5x, marge croisée, stop à −25 % de la mise ; "
-             "§3 de la page de décision), une fois que tu as confirmé ton accès aux dérivés Kraken EEA (PREREG de "
+             "Mise 1 : au plus le plus petit de 2 000 $ (plafond des PREREG) et 2 000 €, sur Kraken + Hyperliquid "
+             "(Kraken 1x, 1,5x seulement à la maintenance EEA de 5 % ; Hyperliquid ≤ 1,5x ; marge croisée ; arrêts "
+             "du §3 de la page de décision : −25 % de la mise, coupe-circuit de R509, net sous +0,5 % par mois deux "
+             "mois de suite), une fois que tu as confirmé ton accès aux dérivés Kraken EEA (PREREG de "
              "R510, l. 49).",
              "Pas de mise Kraken. Le cas d'argent attend le regard à 90 jours de R509 (vers février 2027).",
              "Pas encore : attendre le second regard (45 jours)."),
@@ -137,6 +151,9 @@ MAPPING_FR = {
 }
 # Verdict words with their own text (the audit of 2026-12-09): a word that is neither PASS nor FAIL.
 OTHER_FR = {
+    ("R527-30", "NOT CONFIRMED"): "Pas de mise sur R527 ; R510 et les regards de R509 décident la partie Kraken.",
+    ("R527", "PASS"): "Pas de mise sur ce regard à 20 jours : la règle du 26-11 (Harvey) en fait une seconde période. "
+                      "Le regard à 30 jours (R527-30, vers le 25-12) ou R510 décide la mise 1.",
     ("R510", "NO EARLY PASS"): "Pas de mise rapide : les regards de R509 (90 jours, vers février 2027) décident.",
     ("R523", "NO EARLY PASS"): "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
     ("R527", "NO EARLY PASS"): "Pas de mise sur cette lecture ; R510 décide encore la partie Kraken.",
@@ -168,7 +185,7 @@ def lisezmoi(status, out=OUT):
              "- **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son "
              "erreur type est d'environ 9,5 points par an (addendum 12-03b).",
              "- **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une "
-             "plateforme prend son dépôt, environ la moitié des 2 000 €.",
+             "plateforme prend son dépôt, environ la moitié de la mise.",
              "- **Un FAIL qui suit un PASS l'emporte.** Les lecteurs de R523 et R527 appliquent le coupe-circuit "
              "d'une jambe même après un PASS, alors que leur PREREG dit qu'un verdict est final. Le plus prudent "
              "s'applique : la page montre le dernier verdict, et un coupe-circuit arrête la mise (décidé le 09-12, "

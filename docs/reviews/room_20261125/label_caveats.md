@@ -136,3 +136,6 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R556 pendle_hazard_v1** (a sibling session, finished 2026-12-10, merged 2026-12-14): a measurement, gate 0, no
   money verdict. 12.3% per coin-year on the yield tokens Pendle's stablecoin PTs pay in, 15.0% while their markets
   were open (`experiments/pendle_hazard_v1/FINDINGS.md:1`).
+- **R527 gap_combo3_fast** (look 1, read 2026-12-15): PASS at 20 common scored days, combined fund_book NW t 5.18,
+  cumulative net +0.41%; no money on this look (Harvey block, addendum 2026-11-26b), and the 30-day look
+  (`scripts/read_gap3_fast_30d.py`, addendum 2026-12-15) runs from 12-25 (`experiments/gap_combo3_fast/FINDINGS.md:1`).

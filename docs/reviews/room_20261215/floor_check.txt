@@ -1,0 +1,16 @@
+# Harvey SD-MBF floor on P(null) for a pass exactly at the bar (addendum 2026-11-26b method), run 2026-12-15.
+# P(null) >= BF*PO/(1+BF*PO), BF = -e*p*ln(p), p two-sided Student t, PO = (1-pi)/pi. Script (run with .venv/bin/python):
+#   import math; from scipy import stats
+#   def floor(t, df, pi):
+#       p = 2*stats.t.sf(t, df); bf = -math.e*p*math.log(p); po = (1-pi)/pi
+#       return bf*po/(1+bf*po)
+#   alpha = (0.40 - 0.44*0.86)/(1 - 0.44)
+#   for pi in (0.40, 0.42, 0.44, 0.445, 0.50): floor(3.0, 19, pi), floor(3.0, 29, pi)
+# Output:
+pi = (P - alpha)/(power - alpha); P 0.40, power 0.86, pi 0.44 -> alpha = 0.039
+pi 0.400: 20 days (t 3.0, df 19) 12.85%; 30 days (t 3.0, df 29) 10.45%
+pi 0.420: 20 days (t 3.0, df 19) 11.95%; 30 days (t 3.0, df 29) 9.70%
+pi 0.440: 20 days (t 3.0, df 19) 11.12%; 30 days (t 3.0, df 29) 9.01%
+pi 0.445: 20 days (t 3.0, df 19) 10.92%; 30 days (t 3.0, df 29) 8.84%
+pi 0.500: 20 days (t 3.0, df 19) 8.95%; 30 days (t 3.0, df 29) 7.22%
+observed t 5.18 at 20 days, pi 0.44: 0.18%

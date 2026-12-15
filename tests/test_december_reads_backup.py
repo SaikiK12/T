@@ -32,6 +32,14 @@ class DecemberReadsBackupTest(unittest.TestCase):
         boom = dict(ZERO, R521=lambda: (_ for _ in ()).throw(AssertionError("counted early")))
         db.plan(date(2026, 12, 20), boom)
 
+    def test_r527_twenty_day_pass_is_blocked_and_the_thirty_day_look_runs(self):
+        self.assertIn("Pas de mise sur ce regard à 20 jours", db.action_fr("R527", "PASS"))
+        self.assertIn("Mise 1", db.action_fr("R527-30", "PASS"))
+        self.assertIn("R510", db.action_fr("R527-30", "NOT CONFIRMED"))
+        states = {r: (s, cmd) for r, s, _, cmd in db.plan(date(2026, 12, 25), ZERO)}
+        self.assertEqual(db.plan(date(2026, 12, 24), ZERO)[2][1], "before start")
+        self.assertEqual(states["R527-30"], ("run", ["scripts/read_gap3_fast_30d.py"]))
+
     def test_writes_only_a_new_verdict(self):
         verdicts = iter(["RUNNING", "NOT YET", "NOT YET", "PASS"])
         calls = []
