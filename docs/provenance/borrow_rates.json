@@ -1,0 +1,89 @@
+{
+"folder": "data/borrow_rates",
+"source": "https://yields.llama.fi/chartLendBorrow (Aave v3 Ethereum Core) and https://api-pub.bitfinex.com/v2/candles (public)",
+"script": "scripts/fetch_borrow_rates.py",
+"recorded_utc": "2026-12-15T16:54:32Z",
+"excluded": [],
+"files": 13,
+"bytes": 2313885,
+"combined_sha256": "fd29e2219670d963612739c16e24036caeeef0e8a539a0a555f03f390a86ce38",
+"subfolders": {
+".": {
+"files": 7,
+"bytes": 766367
+},
+"raw": {
+"files": 6,
+"bytes": 1547518
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "aave_usdc.csv",
+"bytes": 94702,
+"sha256": "49032caee9dcdf9d0b218c8f95a06f19b59259ec32784121cc2ad6e8c0d32abf"
+},
+{
+"path": "aave_usdt.csv",
+"bytes": 93876,
+"sha256": "ed088455dcabbf020f22e9ccb686b5b91175b960f3465b125af05c212f247167"
+},
+{
+"path": "aave_wbtc.csv",
+"bytes": 94391,
+"sha256": "9ec59e35245a3bf0c466bf5ff73486c84115b85c7226284393612475cda4966d"
+},
+{
+"path": "aave_weth.csv",
+"bytes": 94560,
+"sha256": "02929adb8d9390f7dcf9da2d3cf8272aceaecac873ec9002c57eb3988541dc06"
+},
+{
+"path": "bfx_fusd.csv",
+"bytes": 193714,
+"sha256": "b35127eb3b4cddcdceffa136755e7c4640d4f0bff0007f1238f5a6f6b7b47bee"
+},
+{
+"path": "bfx_fust.csv",
+"bytes": 193145,
+"sha256": "6263c339fdfc7a02cb48aac49b140036effd7dddfd1ea2f0cb94fd8773e46994"
+},
+{
+"path": "raw/aave_usdc.json",
+"bytes": 282217,
+"sha256": "97ae6cfdf4aa9ba6f13872f472a64ed87a92aa4205b061e30a1addea87be4785"
+},
+{
+"path": "raw/aave_usdt.json",
+"bytes": 280465,
+"sha256": "13d098447174181b1e82002a40d945f8195f340d0e48ebe41e977a8ee354c9c0"
+},
+{
+"path": "raw/aave_wbtc.json",
+"bytes": 280287,
+"sha256": "9661173ad7944c528b6351671cc5ffaaf189b6c66d96a0eaeff9f54c86e58a06"
+},
+{
+"path": "raw/aave_weth.json",
+"bytes": 281686,
+"sha256": "8051dac1b8a2a7c9963f572254b0f5441d4cb6220c9ee6ed0da0e00a685c7df8"
+},
+{
+"path": "raw/bfx_fusd.json",
+"bytes": 211741,
+"sha256": "2e91f98e672167c94d5ef45d62e1510d5ee89142f834d7d7f72ab4afbfe99d2b"
+},
+{
+"path": "raw/bfx_fust.json",
+"bytes": 211122,
+"sha256": "9548ba5129f78481afb266f19a102804b5dc9e35170a1fc50984890e7920e2a5"
+},
+{
+"path": "receipts.json",
+"bytes": 1979,
+"sha256": "61a25b386b16232f7858ebd3f7cbc9e9dccb81406ed819971719b4136a0b920a"
+}
+]
+}
