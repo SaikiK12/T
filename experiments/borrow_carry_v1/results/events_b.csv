@@ -1,0 +1,9 @@
+coin,venue,start,sum_pct,censored
+BTC,hl,2023-07-29,0.2138,False
+BTC,hl,2023-08-04,0.3349,False
+BTC,hl,2023-08-17,0.3207,False
+BTC,hl,2023-08-25,0.4523,False
+BTC,hl,2023-09-10,0.3055,False
+ETH,hl,2023-08-17,0.3512,False
+ETH,hl,2025-04-03,0.2869,False
+BTC,binance,2026-04-11,0.3010,False
