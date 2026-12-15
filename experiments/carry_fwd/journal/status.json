@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-14T21:00:00+00:00",
+ "last_scored_hour": "2026-12-14T22:00:00+00:00",
  "days_ticketed": 74,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.28824066847670243,
+  "market_mean_apr_now": -0.2856581230920056,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
@@ -20,6 +20,11 @@
     "spot": false
    },
    {
+    "symbol": "RIVERUSDT",
+    "apr": 0.31478816904079093,
+    "spot": false
+   },
+   {
     "symbol": "BLESSUSDT",
     "apr": 0.09968514750146559,
     "spot": false
@@ -27,11 +32,6 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.09301538111458285,
-    "spot": true
-   },
-   {
-    "symbol": "ZECUSDT",
-    "apr": 0.08054698190183748,
     "spot": true
    }
   ],
@@ -81,7 +81,7 @@
     "apr": 1.1355150037585797
    }
   ],
-  "market_mean_apr_now": -0.6945486422275448,
+  "market_mean_apr_now": -0.6526697645614721,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
@@ -94,6 +94,11 @@
     "spot": true
    },
    {
+    "symbol": "RIVERUSDT",
+    "apr": 0.30951999943984754,
+    "spot": true
+   },
+   {
     "symbol": "BLESSUSDT",
     "apr": 0.09940166424409351,
     "spot": true
@@ -101,11 +106,6 @@
    {
     "symbol": "HYPEUSDT",
     "apr": 0.09319666468854848,
-    "spot": true
-   },
-   {
-    "symbol": "ZECUSDT",
-    "apr": 0.0800566657729481,
     "spot": true
    }
   ],
