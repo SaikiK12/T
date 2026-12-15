@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (256)
+## Other registered rounds (done, registered or planned) (257)
 
+- **[borrow_carry_v1](borrow_carry_v1/)** R557, REGISTERED PENDING, 3 trials. Borrow-financed carry (AL2 a: long spot as Aave collateral, short perp at 3x, USDC borrowed on Aave) and its reverse (AL2 b: borrow the coin on Aave, sell, perp long on negative-funding runs), by year 2023-26 on held Hyperliquid and Binance BTC/ETH funding against Aave v3 Ethereum and Bitfinex fUSD borrow series; (a) ALIVE if 2026 A - c >= 0.71 pt/yr on HL ETH or BTC; (b) CLOSED if every series' yearly perfect-foresight value < 0.95% of notional in 2025 and 2026; a measurement on seen data ([PREREG](borrow_carry_v1/PREREG.md))
 - **[pendle_hazard_v1](pendle_hazard_v1/)** R556, REGISTERED PENDING, 12 trials. Durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in (R551's universe: 146 yield tokens primary, 66 accounting assets), R550's 7-day 0.90 rule imported, against each token's running 7-day-median peak and against $1, main and carry, live window; Poisson, coin and issuer bootstraps; a measurement, no verdict ([PREREG](pendle_hazard_v1/PREREG.md), [FINDINGS](pendle_hazard_v1/FINDINGS.md))
 - **[lst_fwd_v1](lst_fwd_v1/)** R555, REGISTERED PENDING, 1 trial. GE1 forward: R553's BNSOL/SOL -30/0 resting quote (imported unchanged) read forward on Binance public daily 1m klines and aggTrades from 2026-12-11; full trip = volume strictly through both quotes >= 15 BNSOL; interim 182 d (due 2027-06-13, STOP only), final 365 d (due 2027-12-13): PROMISING if full-fill yield >= 0.39 bp/day at 7.5 bp a side, >= 8 full trips, mean >= 7.5 bp; DEAD < 0.20; run by .github/workflows/claude-lst-fwd-read.yml ([PREREG](lst_fwd_v1/PREREG.md))
 - **[pendle_exit2_v1](pendle_exit2_v1/)** R554, REGISTERED PENDING, 1 trial. A second exit price for R551's 29 unpriced Pendle PT exits: an executable $1,000 sale quote of the yield token on Uniswap v3/v2, Sushiswap and Curve pools read on chain at R551's exit block (best pool), DefiLlama kept where R551 had it; R549's frozen truth table on the readings with the second price; withheld on a unit-sized E or a calibration miss above 2% median on the priced exits ([PREREG](pendle_exit2_v1/PREREG.md), [FINDINGS](pendle_exit2_v1/FINDINGS.md))
@@ -366,9 +367,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (1)
+## Unregistered folders (0)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
-
-- **[borrow_carry_v1](borrow_carry_v1/)** No registry row; scope unclassified.
