@@ -53,3 +53,4 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-12T01:19:17Z,2026-12-12,A,ontime,0,0,20,"{""aster"": 0.946, ""hyperliquid"": 0.98, ""kraken"": 1.0}"
 2026-12-13T01:21:17Z,2026-12-13,A,ontime,0,0,20,"{""aster"": 1.074, ""hyperliquid"": 1.0, ""kraken"": 1.0}"
 2026-12-14T01:19:08Z,2026-12-14,A,ontime,0,0,20,"{""aster"": 0.939, ""hyperliquid"": 0.98, ""kraken"": 1.0}"
+2026-12-15T01:20:17Z,2026-12-15,A,ontime,0,0,20,"{""aster"": 1.041, ""hyperliquid"": 0.99, ""kraken"": 1.0}"
