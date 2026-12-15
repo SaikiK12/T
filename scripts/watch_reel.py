@@ -14,6 +14,13 @@ OUT must be outside the repository (media are never committed). faster-whisper i
 a tool environment is created once under OUT/.whisper_env (`--whisper-python` names another interpreter).
 
 usage: python scripts/watch_reel.py URL [URL ...] --out SCRATCH_DIR [--model small] [--whisper-python PATH]
+
+When yt-dlp gets HTTP 429 (Instagram's rate limit), the media can still be reached without a login. Open the reel in
+the patchright browser, list `performance.getEntriesByType('resource')` for `.mp4` URLs, and drop their
+`bytestart` and `byteend` parameters: the m367 entries are the video qualities and the m78 entry is the audio.
+Fetch the best video and the audio with curl, join them with `ffmpeg -i video.mp4 -i audio.mp4 -c copy reel.mp4`, and
+transcribe as TRANSCRIBE does (an array, never a path: the tool env's PyAV rejects faster-whisper's path call).
+Reel 26 of `docs/REELS_TRANSCRIPT.md` was watched this way on 2026-12-15.
 """
 import argparse
 import json

@@ -31,6 +31,10 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - A comparison written after the run names its bar's scale: per dollar, or per own dollar at which b.
 - **What changed.** `CLAUDE.md` step 4, the line of L103, gains the mutation pass. Promoted because this is the second
   time a runner reached the freeze wrong, after L103's units.
+- **Same day, a recurrence of L070-L072.** In R557's FINDINGS I wrote "wstETH as collateral" as a new route. It has
+  been AL1 in the register since 12-14, and I found that only while reading the register for another question. The
+  open step's search (`seen_rounds.py --pages`) runs before a page, but not before a "next" line in a FINDINGS. It
+  should.
 
 ## L115 · 2026-12-15 · A broken instrument gave the day's biggest effect, on a path the subjects barely walk
 - **What happened.** The owner asked for the empirically best repo structure. Cold Haiku navigators searched the same

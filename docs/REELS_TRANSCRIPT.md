@@ -708,3 +708,42 @@ language=fr p=0.99
   R² 0.9965 on the price level; a zero-return forecast gives R² −0.0016 on daily returns; 50.4% of days are up.
 - **What changed:** nothing. The lab judges a forecast on returns, net of costs, out of sample (R531's ML overlay), and
   the pattern families passed 0-15% of decided tests.
+
+## Reel of 2026-12-15, watched the same day
+### Reel 26: Dg2dT7dAQem (@profitprotrading, ProfitPro, 2026-12-12, 16.8 s; no speech)
+- **How it was watched.** yt-dlp got HTTP 429, so I opened the reel in the patchright browser with no login. The
+  page's resource list held the DASH tracks: the q90 video, about 0.9 Mbit/s, and the m78 audio. I took both from
+  the CDN with curl, joined them with ffmpeg, and took one frame a second. The audio is music: whisper "small"
+  returns one Korean line asking to subscribe, a known hallucination on music.
+- **Caption:** "One of the strongest orderflow concepts! #orderflow #trading #trade" (11K likes, 98 comments).
+- **Frames:**
+  - The banner: "Key Levels + Absorption is all you need".
+  - A liquidity heatmap marked "LIQUIDITY WALL", and a candle chart marked "ABSORPTION AT HVN", near 26,175-26,185.
+  - One short of one contract from about 26,154, with a stop and a target on the chart. The PnL label climbs 60,
+    775, 985, 1,145, 1,110, 1,545, 1,670 as price falls to about 26,063.
+  - 1,670 for about 83 points is $20 a point: one NQ E-mini contract. The instrument is not named on screen;
+    inferred from the price scale.
+- **The claim:** a fade at a high-volume node where a large resting order absorbs aggressive buying. One trade is
+  shown, with no losers, no count and no costs.
+- **What the lab has measured (crypto only):**
+  - R349 (M306), absorption on 1-minute bars of BTC, ETH and SOL. The "book" read, trading against the absorbed
+    side, grosses +0.25 to +0.73 bp a trade in discovery and +0.04 to +0.29 in validation. In validation's second
+    half it is −0.30 to +0.48. Winners are 49.95-51.4%, over 29-71 trades a day
+    (`experiments/minflow_v1/results/variants.csv`, rows absorb_book_h5/h15/h60, every window). NULL.
+  - R290: high- and low-volume nodes, value area and session anchors against placebo clocks. NULL (anchor p 0.36).
+  - R386: 303,520 seconds-to-minutes tape cells. NULL.
+  - R534: per-second order-flow imbalance predicts the next second (t 17-61), but its top decile moves 0.13-0.47 bp,
+    against a 5 bp taker fee.
+  - Reels 19 and 20 (NQ order flow, QuantPad) added nothing.
+- **The rung not climbed:** CME at CME cost.
+  - A micro contract's round trip is about 0.4-0.8 bp of notional with commission and a tick, assumed and not read
+    on a broker page. That is about a tenth of crypto's taker cost.
+  - A gross like crypto's 0.1-0.7 bp would still net about zero.
+  - The book version (a wall plus refills at the level) needs top-of-book or depth data.
+  - Databento quotes, read 2026-12-15 with its free cost call (nothing fetched): NQ one week $5.05 trades, $8.41
+    top of book; four weeks $16.5 trades, $27.5 top of book, $128 ten levels.
+  - The family base rates are flow 7% and micro 14% of decided tests (`scripts/base_rates.py`).
+- **What changed:** nothing in the lab's rules. The fetch is the owner's decision, because it spends money.
+- **The older reel DghqrhhBP0B (12-04)** was tried once more in the same browser. It redirected to the login page
+  with `is_from_rle` (a rate limit), and the redirect names the account @titansoftomorrowpodcast. No login is used,
+  and it was not retried.

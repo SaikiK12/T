@@ -156,7 +156,10 @@ All rows are from `results/by_year.csv` (columns named).
   - The overlay bar needs LTV 0.69, which a 17% fall liquidates.
   - Its 2026 sign rests on s and on one quarter, and the spread is decaying.
 - **The route that could flip it:** wstETH as collateral, whose s includes the staking yield (about 2-3%/yr, assumed).
-  That needs Aave's wstETH series, its LTV and threshold from Aave's own page, and a premise check on wstETH's depeg
-  risk. It stays in the AL2 row.
+  - This is the register's AL1 (looped LST carry, from reel 24 on 12-14), not a new idea. I first wrote it as new
+    here and found AL1 afterwards.
+  - AL1 noted the Aave borrow history as "not held", which is no longer true since 12-15.
+  - It still needs the wstETH staking series, Aave's wstETH LTV and threshold from Aave's own page, and a premise
+    check on wstETH's depeg risk.
 - **(b) is closed for BTC and ETH on Hyperliquid and Binance.** SOL stays open in the AL2 row, through a venue that
   lends SOL.
