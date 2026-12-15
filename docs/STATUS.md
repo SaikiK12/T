@@ -141,6 +141,20 @@
     a été écrite après ce premier regard ; seule la seconde réplique a tourné sous des règles fixées, et aucun des deux
     candidats n'y gagne (L115). Ce que la mesure ne voit pas : un humain, ou un agent sans grep
     ([page](reviews/repo_structure_20261209.md), section du 15-12).
+  - **Emprunter pour porter (AL2, R557, données vues, demande du 14-12) :**
+    - **La boucle :** ETH acheté et déposé sur Aave, perp vendu à 3x sur Hyperliquid, USDC emprunté sur Aave. Sans
+      emprunt, 5,60 % par an en 2026, soit 1,53 pb par jour (0,31 € par jour sur 2 000 €), contre 1,13 pour le cash.
+      Avec 0,82 $ empruntés par euro, 6,68 %, soit 1,83 pb (0,37 €).
+    - **L'emprunt seul ajoute 0,30 pb par jour (0,06 €).** Il passe la barre gelée par dollar emprunté (1,32 point
+      par an contre 0,71) : **ALIVE sur ETH**.
+    - **Ce que la réussite cache :** tout vient du rendement de dépôt de WETH sur Aave (sans lui, 0,06). Elle vient
+      aussi de juillet-septembre : sans ces trois mois, 0,17, sous la barre. Et l'écart fond (8,80 en 2024, 1,82 en
+      2025, 1,32 en 2026).
+    - **BTC et Binance sont négatifs.** Pour atteindre 0,39 pb par jour, il faudrait un LTV de 0,69, qu'une baisse
+      d'ETH de 17 % fait liquider (seuil 0,83 supposé). **Voie papier classée basse.**
+    - **L'inverse** (emprunter le coin quand le funding est négatif) est **fermé** sur BTC et ETH sur ces deux
+      plateformes : 0 à 1 occasion par an.
+    - [FINDINGS](../experiments/borrow_carry_v1/FINDINGS.md), relu par un critique.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

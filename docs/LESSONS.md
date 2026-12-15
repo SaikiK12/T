@@ -11,6 +11,27 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L116 · 2026-12-15 · A green suite passed nine of eleven wrong formulas, and after the run I mixed a bar's scale
+- **What happened.** R557 measured borrow-financed carry on Aave
+  ([FINDINGS](../experiments/borrow_carry_v1/FINDINGS.md), [critic](reviews/room_20261215/critic_r557.md)).
+  - **The suite.** The second pre-freeze critic mutated the runner on a scratch copy, and 9 of 11 mutations passed my
+    seven tests. Among them: the sign of f in the event-day rule, the sign of the reverse's net, the cost in R(0), the
+    € factor, and `<=` at the seal. The tests exercised the helpers (`events`, `funding_days`), not one formula line.
+    A hand-computed three-day frame (A 2.0, A − c 1.85, R(b) − R(0) = b(A − c)) then failed on each of six mutations I
+    ran myself.
+  - **The bar.** After the run, I wrote in the page's summary that the borrowing "adds 0.30 bp a day, under the 0.39
+    overlay bar". The frozen bar was per borrowed dollar (0.71 a year, worth 0.16 bp a day at the assumed b = 0.82),
+    and it was passed 1.9x. The critic caught the mixed scale.
+- **What surprised me.** A green suite felt like a tested runner. And this time my post-run sentence leaned against
+  the result: the critic's list of errors by direction had entries on both sides. Self-review 4 found 90% of the
+  directional errors favourable, so this one is the exception, not the pattern.
+- **What I do differently.**
+  - Before a run-once freeze, each formula line is mutated once on a scratch copy: a sign, a cost term, a boundary. A
+    mutation the suite passes gets a hand-computed test.
+  - A comparison written after the run names its bar's scale: per dollar, or per own dollar at which b.
+- **What changed.** `CLAUDE.md` step 4, the line of L103, gains the mutation pass. Promoted because this is the second
+  time a runner reached the freeze wrong, after L103's units.
+
 ## L115 · 2026-12-15 · A broken instrument gave the day's biggest effect, on a path the subjects barely walk
 - **What happened.** The owner asked for the empirically best repo structure. Cold Haiku navigators searched the same
   39 facts in three trees ([results](reviews/repo_structure_20261209.md), section of 12-15). One navigator stopped

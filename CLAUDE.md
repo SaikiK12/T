@@ -288,7 +288,9 @@ not to add process.
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
-     fix of R549 valued two normalised contracts at zero).
+     fix of R549 valued two normalised contracts at zero). Before a run-once freeze, mutate each formula line of the runner once on a
+     scratch copy (a sign, a cost term, a boundary); a mutation the tests pass gets a hand-computed test (L116: 9 of 11
+     passed R557's first suite).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
