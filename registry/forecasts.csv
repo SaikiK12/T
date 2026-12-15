@@ -165,3 +165,5 @@ F166,resolve,R557-a-alive,2026-12-15,,,experiments/borrow_carry_v1/FINDINGS.md,1
 F167,resolve,R557-a-alive-hl,2026-12-15,,,experiments/borrow_carry_v1/FINDINGS.md,1,"ALIVE on ETH/Hyperliquid; rests on s and July-September (without them 0.17)"
 F168,resolve,R557-b-closed,2026-12-15,,,experiments/borrow_carry_v1/FINDINGS.md,1,"0-1 events a year in 2025-26 in every series"
 F169,resolve,R557-b-closed-value,2026-12-15,,,experiments/borrow_carry_v1/FINDINGS.md,1,"largest 2025-26 value 0.101% of notional against 0.95%"
+F170,forecast,R558-pass,2026-12-15,"R558: the primary cell (W 10 s, 99th percentile, all events, MNQ fees) passes at 1 or 15 minutes (PROMISING or FRAGILE)",0.04,experiments/nq_absorb_v1/PREREG.md,,"blind; pi 0.05 (below the micro base rate 14%: R349 M306 NULL, Frey-Sandas predicts continuation); power about 0.6 at 2 bp; alpha 0.009 simulated"
+F171,forecast,R558-reel-size-rejected,2026-12-15,"R558: the upper 95% bound of the mean gross at 15 minutes, all events of the primary cell, is below 5 bp",0.6,experiments/nq_absorb_v1/PREREG.md,,"about 0.5-0.7 under a zero effect (SE 2.0-2.6 bp); higher if the field's continuation holds"

@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
-| [Très court terme (secondes, minutes)](#micro) | 16 | 0 | 1 | 7 | 1 | 7 |
+| [Très court terme (secondes, minutes)](#micro) | 17 | 0 | 1 | 7 | 1 | 8 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **334** | **13** | **47** | **126** | **71** | **77** |
+| **Total** | **335** | **13** | **47** | **126** | **71** | **78** |
 
 <a id="carry"></a>
 
@@ -388,6 +388,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R534 | [`hft_ofi_v1`](../../experiments/hft_ofi_v1) | M567 HFT feasibility: per-second top-of-book OFI (Cont-Kukanov-Stoikov) against the next second's mid return… | enregistré |
 | R553 | [`lst_discount_v1`](../../experiments/lst_discount_v1) | GE1: the LST discount on Binance (WBETH/ETH, BNSOL/SOL) as a resting-quote overlay: post-only bid at the caus… | enregistré |
 | R555 | [`lst_fwd_v1`](../../experiments/lst_fwd_v1) | GE1 forward: R553's BNSOL/SOL -30/0 resting quote (imported unchanged) read forward on Binance public daily 1… | enregistré |
+| R558 | [`nq_absorb_v1`](../../experiments/nq_absorb_v1) | Reel 26's absorption at key levels on NQ: one week of CME NQZ6 tbbo (Databento, 2026-11-30..12-04, bought wit… | enregistré |
 
 <a id="vaults"></a>
 

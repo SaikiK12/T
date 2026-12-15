@@ -1,0 +1,35 @@
+{
+"folder": "data/databento/nq_tbbo",
+"source": "Databento GLBX.MDP3 historical API (paid, 5.969 USD tbbo + definition, owner approval 2026-12-15 21:50)",
+"script": "scripts/fetch_databento.py",
+"recorded_utc": "2026-12-15T22:03:53Z",
+"excluded": [],
+"files": 3,
+"bytes": 108150460,
+"combined_sha256": "c7777d3f4628066f845b580726a0d284bdde26aa013a294708f97bef5fdcf56e",
+"subfolders": {
+".": {
+"files": 3,
+"bytes": 108150460
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-11-30T000000Z_2026-12-05T000000Z.csv.zst",
+"bytes": 1074,
+"sha256": "b9ec550233a2d7dd319e8fc4aeefdef889ed0ebb5b8542d2b1db075d000298f5"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-11-30T000000Z_2026-12-05T000000Z.csv.zst",
+"bytes": 108148800,
+"sha256": "2b0ca19d4ae9af940fd42af14b9a98ae3cad45e26e51794faad33482cf16ea4c"
+},
+{
+"path": "manifest.csv",
+"bytes": 586,
+"sha256": "6e38458f642498d62ec3a4b86ce1935f5db8290f6124ec4cd80c1c5aef75ea72"
+}
+]
+}

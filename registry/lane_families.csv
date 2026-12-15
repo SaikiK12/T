@@ -333,3 +333,4 @@ pendle_hazard_v1,vaults
 pendle_exit2_v1,vaults
 lst_fwd_v1,micro
 borrow_carry_v1,carry
+nq_absorb_v1,micro
