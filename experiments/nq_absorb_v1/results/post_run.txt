@@ -1,0 +1,33 @@
+== 15 min by day (MNQ 1x)
+             n  gross    net  net_sum      usd
+day                                           
+2026-11-30  13   6.12   5.63    73.18   397.32
+2026-12-01  15  -2.45  -2.90   -43.56  -240.09
+2026-12-02  12  -0.47  -0.95   -11.42   -62.97
+2026-12-03  14   3.97   3.49    48.86   267.12
+2026-12-04  18  11.66  11.08   199.45  1078.29
+best day's share of the net sum: 0.748 | positive days: 3 of 5
+                 size   mean
+day        dirn             
+2026-11-30 -1       6 -11.97
+            1       7   1.10
+2026-12-01 -1      10   7.36
+            1       5   7.37
+2026-12-02 -1       8   0.23
+            1       4  -0.96
+2026-12-03 -1       7   2.83
+            1       7  10.78
+2026-12-04 -1       8  -8.74
+            1      10  14.00
+longs on 12-04: 10 of 33
+
+== gross 15 min: iid sign-flip (one-sided) from summary; day-blocked exact (one, two-sided): (np.float64(0.125), np.float64(0.25))
+day-clustered t: gross 1.7 net 1.51
+median 3.3 | 10% trimmed per tail ( 7 each ) 3.55 | without top 3 2.61 | top 3 [43.9 43.  35.9]
+spread paid per round trip, points: min 0.25 max 1.875 median 0.625 | count < 0.25: 0
+
+== raw tape: drift, open-to-close, trades per minute
+mean 15-min move by day (bp): {datetime.date(2026, 11, 30): 1.07, datetime.date(2026, 12, 1): 1.65, datetime.date(2026, 12, 2): -0.89, datetime.date(2026, 12, 3): 1.45, datetime.date(2026, 12, 4): -2.94} | week -0.02
+drift-adjusted gross: mean 4.34 iid t 2.48 day-clustered t 1.75
+NQ mid from 12:00 UTC on 11-30, first to last minute by day (points): {datetime.date(2026, 11, 30): 220.2, datetime.date(2026, 12, 1): 335.5, datetime.date(2026, 12, 2): -295.6, datetime.date(2026, 12, 3): 395.8, datetime.date(2026, 12, 4): -695.9}
+trades per minute in RTH: 1026.0 | 30 trades take about 1.8 s in RTH

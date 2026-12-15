@@ -754,6 +754,11 @@ language=fr p=0.99
     top of book; four weeks $16.5 trades, $27.5 top of book, $128 ten levels.
   - The family base rates are flow 7% and micro 14% of decided tests (`scripts/base_rates.py`).
 - **What changed:** nothing in the lab's rules. The fetch is the owner's decision, because it spends money.
+- **Tested the same day (R558, after the owner's yes at 21:50):** one week of NQ top of book (5.97 $), frozen rule,
+  run once ([FINDINGS](../experiments/nq_absorb_v1/FINDINGS.md)). WEAK: the 15-minute fade netted +3.70 bp a trade
+  at MNQ costs (t 2.12, under the 2.24 bar; 1.51 with errors clustered by day), 75% of it on one day (12-04),
+  carried by fading absorbed sellers; nothing at 1 minute. Only 7 of 72 events sat at a volume-profile node, so "at key levels" is not measured. The
+  reel's size is not rejected. A confirmation on unseen weeks is the next step and needs the owner's yes.
 - **The older reel DghqrhhBP0B (12-04)** was tried once more in the same browser. It redirected to the login page
   with `is_from_rle` (a rate limit), and the redirect names the account @titansoftomorrowpodcast. No login is used,
   and it was not retried.

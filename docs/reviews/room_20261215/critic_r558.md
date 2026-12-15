@@ -41,3 +41,42 @@ feature-only scratch check (candidate counts and quote gaps, no returns). Its re
    quotes dropped with a test, the break-even range, F171's derivation and the subset figure, 4.5 trading days, the
    bound's wording). 16 is written. 18 goes in the FINDINGS.
 - Mutation pass after the fixes: 12 new mutations of the new lines, all killed; 39 of 39 that still apply.
+
+## The FINDINGS critic (after the run, first pass)
+A second Haiku critic read `experiments/nq_absorb_v1/FINDINGS.md` against `results/summary.csv`, `events.csv` and
+`run.log`. It confirmed every table row, the by-day table, the decision line (`run.log:111`), the hashes, the forecast
+values and the Harvey arithmetic, and that WEAK follows from the frozen rule. NOT READY on six blocking items:
+1. The day-clustered t I wrote (1.70) was the gross; the net is 1.50.
+2. The sign-flip p (0.009) is one-sided and iid; the PREREG never says one-sided; a flip blocked by day gives p 0.25
+   two-sided. "Would have passed" overstated the gate.
+3. "Not the week's drift": the drift is estimated from the same five days; the residual's day-clustered t was missing.
+4. The yield line lacked bp of capital and € a day, positive days and the worst day, and the currency of each figure.
+5. The power ranges in "Next" overstated the low ends (0.81-0.99, 0.30-0.57, 0.52-0.85).
+6. "With this runner and rule unchanged, decided at t ≥ 1.96" is a new rule: it needs its own PREREG and id.
+Notes 7-18: the Bonferroni near-miss sentence; the trimmed mean (3.55 with 7 a tail, not 3.23); the spread claim had no
+cited check; the round-number remark was post-hoc with n 2; the by-day script lived in the scratchpad; the side split is
+a secondary cut; the reel's point estimate; leverage 27x in dollars without FX; "forward" Bayes floor was in-sample; the
+30-trade horizon had no trades-per-minute number; "key level" is an HVN proxy; one positive band vote has n 12.
+
+## What I checked and did (FINDINGS)
+- Moved every post-run number into `experiments/nq_absorb_v1/post_run.py` (output `results/post_run.txt`), run once:
+  day-clustered net t 1.51 (gross 1.70); exact day-blocked flip p 0.125 one-sided, 0.25 two-sided; drift residual
+  +4.34 bp, iid t 2.48, day-clustered t 1.75; trimmed mean 3.55 (7 a tail); spread paid 0.25-1.875 points; 1,026
+  trades a minute in RTH (30 trades in about 2 s); $ by day on one MNQ.
+- Rewrote the verdict, the yield line (FX 1.15 assumed), the power ranges, the next step (a new PREREG and id), and
+  labelled the side split and the diagnostics as post-hoc. Deleted the round-number remark. "Key level" now reads
+  "volume-profile node (HVN proxy)" with an invalidator line. My own trimmed mean used 7 and 8 trades a tail; the
+  critic's 3.55 is the symmetric rule.
+
+## The FINDINGS critic, second pass
+It verified every new number against `results/post_run.txt`, `summary.csv`, `events.csv` and `run.log`. NOT READY on
+one blocking item: "Next" lowered the confirmation's bar to t ≥ 1.96, exactly the bar at which this week would have
+passed, chosen after the result. Notes: −42% not −40%; 1.8 s not 2 s; 0.86 not 0.85; two overclaims ("the pattern a
+single regime makes", "no test can tell"); name the id; the script's path; the basis of −2.6%; cite cash; cite the
+Databento quotes.
+
+## What I did (second pass)
+- Kept t ≥ 2.24 for the confirmation and recomputed its power at that bar (four weeks 0.73-0.98 at the in-sample effect,
+  0.21-0.45 at half; eight weeks 0.96-1.00 and 0.41-0.79), so eight weeks is the purchase that can decide. The NQ1 row
+  and F174 (not yet committed) say the same.
+- Saved the free quotes in `results/quotes_20261215.txt`; applied every note.

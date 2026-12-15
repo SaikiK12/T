@@ -11,6 +11,34 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L117 · 2026-12-15 · One coefficient's sign told the fade story; the whole regression told the opposite
+- **What happened.** R558 tested reel 26's "absorption at key levels" on one week of NQ
+  ([PREREG](../experiments/nq_absorb_v1/PREREG.md), [FINDINGS](../experiments/nq_absorb_v1/FINDINGS.md),
+  [critic](reviews/room_20261215/critic_r558.md)).
+  - **The paper.** A room reader summarised Frey and Sandås as "the signed iceberg indicator moves the mid toward the
+    iceberg's side by +0.71 bp". My first PREREG draft read that as support for the reel's fade. Reading Table V
+    myself, the same regression holds the trade's own term (+1.80 bp) and an iceberg × size term (−0.16). For a
+    market buy that hits an ask iceberg, the model predicts about +0.94 + 0.26 s bp: a smaller continuation, not a
+    reversal. The authors also read it as liquidity, not information. I rewrote section 0 before the freeze.
+  - **The rule.** My first hold rule asked the touch to stay at L in the next second. That excluded the very
+    rejections a fade wants (the quote moving away). A count of 1 event in the week showed it, not my reading of
+    the rule.
+  - **The band.** The critic found my robustness band counted the primary cell, which always votes yes when it
+    passes: a check that voted for itself.
+  - **The result.** WEAK. At 15 minutes the net was +3.70 bp, t 2.12, under 2.24, with 75% from one day and the longs
+    carrying it. Pre-mortem line 6 had named that pattern, and the by-day table was read first.
+- **What surprised me.** The sign of one coefficient felt like evidence. It was one term of a model whose prediction
+  for the event I trade had the other sign.
+- **What I do differently.**
+  - When a paper's estimate supports a design, I compute the paper's full prediction for the event the test trades
+    (every term, at a typical size) and quote that, not the sign of one coefficient.
+  - A robustness band excludes the cell it is meant to check.
+  - A rule is written first in the trader's words ("the level holds", not "the touch is still at L"), then coded.
+  - After a near miss, the next test keeps the bar it missed. My first "next" line lowered it to t ≥ 1.96, exactly
+    where this week would have passed; the second critic caught it.
+- **What changed.** `CLAUDE.md` step 3, "Copy the one equation or table that matters", now adds "and evaluate it for
+  the event the test trades". The rest is a first occurrence.
+
 ## L116 · 2026-12-15 · A green suite passed nine of eleven wrong formulas, and after the run I mixed a bar's scale
 - **What happened.** R557 measured borrow-financed carry on Aave
   ([FINDINGS](../experiments/borrow_carry_v1/FINDINGS.md), [critic](reviews/room_20261215/critic_r557.md)).

@@ -155,6 +155,19 @@
     - **L'inverse** (emprunter le coin quand le funding est négatif) est **fermé** sur BTC et ETH sur ces deux
       plateformes : 0 à 1 occasion par an.
     - [FINDINGS](../experiments/borrow_carry_v1/FINDINGS.md), relu par un critique.
+  - **L'absorption sur le NQ (reel 26, R558, une semaine achetée 5,97 $ avec votre accord du 15-12) : FAIBLE.**
+    - **La règle :** gros volume agressif à un prix qui tient, puis on joue le retour (MNQ, 1 seconde de retard). Elle
+      a été gelée avant de regarder le moindre rendement.
+    - **À 1 minute : rien** (−0,22 pb).
+    - **À 15 minutes : +3,70 pb nets par trade, sous la barre** (t 2,12 contre 2,24).
+      - Tout le gain vient des achats après des vendeurs absorbés.
+      - Une seule journée (le 04-12, −2,6 %) fait 75 % du total.
+      - Groupé par jour, le t tombe à 1,51.
+    - **Les « niveaux clés » ne sont pas mesurés :** 7 événements sur 72 seulement.
+    - **Le chiffre de la semaine ne se trade pas :** environ +320 $ par jour sur 1 MNQ, avec un levier d'environ 24x
+      sur 2 000 € et des journées entre −240 $ et +1 078 $. Il demande une confirmation sur des semaines non vues,
+      avec la même barre (8 semaines : 47,22 $, la seule taille qui peut trancher ; à décider par vous).
+    - [FINDINGS](../experiments/nq_absorb_v1/FINDINGS.md), relu deux fois par un critique.
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

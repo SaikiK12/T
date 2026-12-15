@@ -1,0 +1,4 @@
+Databento metadata.get_cost (free), NQ.v.0 tbbo, GLBX.MDP3, run 2026-12-15T22:36:44Z via scripts/fetch_databento.py cost
+2026-11-02T00:00:00Z -> 2026-11-28T00:00:00Z: $27.524796
+2026-10-05T00:00:00Z -> 2026-11-28T00:00:00Z: $47.223448
+2026-12-07T00:00:00Z -> 2026-12-13T00:00:00Z: $5.667770

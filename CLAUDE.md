@@ -258,7 +258,9 @@ not to add process.
    2026-11-19); I read the passage that matters myself and check it on the page.
    - Question first, then the whole source when it bears on the work (rule 6); `scripts/read_source.py locate` for
      long books.
-   - Copy the one equation or table that matters in my own words, and check it against the page.
+   - Copy the one equation or table that matters in my own words, and check it against the page. Evaluate it for the
+     event the test trades, with every term, not the sign of one coefficient (L117: Frey-Sandås' +0.71 read as a
+     fade; the full regression predicts a continuation).
    - One mini-card per claim ([reading protocol](research/intake/reading_protocol.md)).
    - When a book is the answer, read the whole chapter, from a legal copy only.
 4. **Make.** Turn the reading into a test, a tool or a measurement in the same session.
