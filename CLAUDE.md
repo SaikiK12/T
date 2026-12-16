@@ -277,7 +277,10 @@ not to add process.
      payoff with rare large losses, a resampling test cannot see losses its sample lacks (L101: a bootstrap passed
      41% at the bar). Every guard and every threshold states its blind zone before the freeze: the errors it cannot
      see, the false alarms it can raise, and the results it can never return (L104: a unit gate blind below 10⁷, and
-     a null whose q95 sat on the promise, so PROMISING was out of reach).
+     a null whose q95 sat on the promise, so PROMISING was out of reach). A guard's false-alarm rate is simulated with
+     dependence one level above the level it blocks on (trades in days in weeks), and the forecast takes its α from
+     that simulation (L118: a day-blocked flip written at 1.25% ran at 8% under a weekly shock; third time, after L101
+     and L104).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
@@ -290,7 +293,8 @@ not to add process.
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
-     fix of R549 valued two normalised contracts at zero). Before a run-once freeze, mutate each formula line of the runner once on a
+     fix of R549 valued two normalised contracts at zero). A wrapper around a frozen runner first reproduces the
+     runner's published numbers (L118). Before a run-once freeze, mutate each formula line of the runner once on a
      scratch copy (a sign, a cost term, a boundary); a mutation the tests pass gets a hand-computed test (L116: 9 of 11
      passed R557's first suite).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,

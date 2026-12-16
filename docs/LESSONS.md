@@ -11,6 +11,42 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L118 · 2026-12-16 · The α I wrote was the one my gate blocked for, not the one the data could produce
+- **What happened.** R559 confirmed R558 on nine sampled NQ weeks
+  ([FINDINGS](../experiments/nq_absorb_conf_v1/FINDINGS.md), [PREREG](../experiments/nq_absorb_conf_v1/PREREG.md),
+  [critic](reviews/room_20261215/critic_r558.md), R559 sections).
+  - **Result: NULL.** At 15 minutes the net is −0.69 bp (n 698, day-clustered t −1.46) and the gross −0.22 bp. The
+    split-sample optimisation (54 configurations) failed on its four validation weeks. My forecasts were 0.06 and
+    0.09, and both resolved 0. R558's +3.70 bp was one week, one day and one side.
+  - **α.** I first wrote a day-blocked flip at 0.0125 as if its false-positive rate were 1.25%. R558's week had shown
+    clustering by day, so I blocked on days. The level above, weeks, was invisible, because one week cannot show it.
+    - The critic's simulation with a weekly shock gave 6.8-8.5%.
+    - Mine, through the wrapper's own `decide`, gave 0.8% → 8.2% for weekly shocks of 0 → 4 bp. An exact week flip at
+      0.05 brings the 4 bp case down to 5.8%.
+    - Nine weeks cannot buy 1.25% with useful power, so the forecast used the simulated α.
+  - **Disk.** My scratchpad held 2.7 GB of old caches. The per-session allowance filled during the last paid download,
+    cut it at 21%, and made its billing unknowable. The sample lost a week.
+  - **Pins.** The PREREG's pin rows held a path plus a description, which the parser never matched, so the frozen run
+    would have refused. A test now reads the real PREREG.
+  - **Margin.** CME's MNQ maintenance margin (4,152 $, read 12-16) exceeds the owner's 2,000 € stake. For two rounds I
+    had written "24x leverage on 2,000 €" without reading it.
+  - **Baseline.** I reproduced R558's numbers through the new wrapper only after the run (they match to the fourth
+    decimal). A wrapper bug found then would have spent the run-once data on an unreadable result.
+- **What surprised me.**
+  - Each guard I add covers the dependence the data has already shown me. The level above stays unguarded, and this
+    is the third time: L101 for resampling, L104 for a unit gate, now days below weeks.
+  - The forecast was right. The one-week WEAK that looked like a near miss was what a 6% prior predicts.
+- **What I do differently.**
+  - The power and α simulations add a shock one level above the level the test blocks on, and the forecast takes its
+    α from them.
+  - A wrapper around a frozen runner reproduces the runner's published numbers before its own freeze, as a design
+    check.
+  - Before a paid download: free disk ≥ 1.5 × its size, after cleaning the scratchpad.
+  - A money row (margin, fee) is read on the venue's page before a second round on the same instrument.
+- **What changed.** `CLAUDE.md` step 4, the power bullet: a guard's false-positive rate is simulated with dependence
+  one level above the level it blocks on, and a wrapper reproduces its runner's baseline before the freeze. Promoted,
+  as the third occurrence.
+
 ## L117 · 2026-12-15 · One coefficient's sign told the fade story; the whole regression told the opposite
 - **What happened.** R558 tested reel 26's "absorption at key levels" on one week of NQ
   ([PREREG](../experiments/nq_absorb_v1/PREREG.md), [FINDINGS](../experiments/nq_absorb_v1/FINDINGS.md),

@@ -163,3 +163,52 @@ Notes, all applied:
 - the special case is named;
 - the `day_se` artefact is in the blind zones;
 - the seed line heads `results/power_sim.txt`.
+
+## R559 FINDINGS critic (after the run, 2026-12-16)
+A Haiku critic read `experiments/nq_absorb_conf_v1/FINDINGS.md` against `summary.csv`, `run.log`, `by_week.csv`,
+`by_day.csv`, `post_run.txt`, the PREREG, the wrapper and R558's summary. It wrote nothing under the repo.
+- **Verdicts:** correct. NULL follows from net ≤ 0, and FAILS is "not VALIDATES" (wrapper line 309).
+- **Numbers:** about 190 checked, about 183 matched at the page's precision. Hashes, the optimisation choice, the
+  weekly and horizon tables, the band, the baseline and the yield arithmetic all check.
+- **Blocking (4):**
+  1. "The fade does not exist… at any of the six cells, on either side": three band cells are positive, and the
+     primary's 95% interval reaches +0.24 bp.
+  2. "No execution route (maker…) can lift" the gross: its 95% upper bound (+0.71) is above the 1x cost (0.47), and
+     the PREREG lists the maker route as untested.
+  3. The post-hoc lead was quoted by its passing week flip (0.029) only. Its day t (1.39) and day flip (0.085) fail.
+  4. The purchase cost "330 $ at 5.9 $ a week" used the October-November quotes. The nine weeks cost 4.26 $ each,
+     and 55 weeks exceed the 32 unused eligible 2026 weeks.
+- **Minor (17):**
+  - −0.6949 rounds to −0.69, not −0.70.
+  - The band range is +0.3 to +1.0.
+  - "gone" should be "not reproduced".
+  - The baseline covers one contract only.
+  - The percentile look-ahead's sign is unknown.
+  - R558's 12-04 had both sides winning.
+  - The worst day's date and dollars were not in a file.
+  - The fee's price basis was not stated.
+  - The 110% margin factor was not stated.
+  - 9-10 trades a week, not 9.
+  - The selected effect is inflated.
+  - FAILS was undefined.
+  - All four gates should be listed.
+  - Missing invalidators: the side convention, power (a minimum detectable net of about 1.06 bp), the Monday warm-up
+    and the cost model.
+  - "Pushed" was unchecked.
+  - The 0% claim had no source.
+
+## What I did (R559 FINDINGS)
+- **All four blocking items are fixed on the page:**
+  - the primary's 95% interval is stated, and "no cell passes the frozen gate" replaces "does not exist";
+  - the maker route is "not excluded by this sample, untested", with its net at the estimate (−0.44) and at the upper
+    bound (+0.49);
+  - the lead gets all four gate values;
+  - the purchase reads about 240 $ at 4.26 $ a week, and more than the unused 2026 weeks.
+- **All minor items are applied.**
+  - `post_run.py` now prints the worst and best days with their dates, $ per day, and the fee's basis (0.219 bp at
+    each trade's price, mean 27,770; spread 0.255 bp; total 0.473). The page cites these lines.
+  - The base rate is cited from `scripts/base_rates.py` (micro 1 of 8, 2026-12-16) and the 0% from CLAUDE.md step 4.
+  - "Pushed" was checked: d45503c78 is on `origin/claude/yo-9a1k5w`.
+- **The same corrections went to STATUS, the NQ1 register row, REELS_TRANSCRIPT and L118:**
+  - −0.69;
+  - the taker cell closed, the maker route open.

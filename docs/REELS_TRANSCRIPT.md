@@ -759,6 +759,7 @@ language=fr p=0.99
   at MNQ costs (t 2.12, under the 2.24 bar; 1.51 with errors clustered by day), 75% of it on one day (12-04),
   carried by fading absorbed sellers; nothing at 1 minute. Only 7 of 72 events sat at a volume-profile node, so "at key levels" is not measured. The
   reel's size is not rejected. A confirmation on unseen weeks is the next step and needs the owner's yes.
+- **Confirmed? No (R559, 2026-12-16, owner's yes; [FINDINGS](../experiments/nq_absorb_conf_v1/FINDINGS.md)):** on nine unseen 2026 weeks the same frozen rule nets −0.69 bp a trade at 15 minutes (n 698, day-clustered t −1.46), with a gross of −0.22 bp; at a volume-profile node +0.22 bp (n 76). NULL. The split-sample optimisation of 54 configurations fails on its validation weeks.
 - **The older reel DghqrhhBP0B (12-04)** was tried once more in the same browser. It redirected to the login page
   with `is_from_rle` (a rate limit), and the redirect names the account @titansoftomorrowpodcast. No login is used,
   and it was not retried.

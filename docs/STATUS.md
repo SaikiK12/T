@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-15, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-16, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -168,6 +168,17 @@
       sur 2 000 € et des journées entre −240 $ et +1 078 $. Il demande une confirmation sur des semaines non vues,
       avec la même barre (8 semaines : 47,22 $, la seule taille qui peut trancher ; à décider par vous).
     - [FINDINGS](../experiments/nq_absorb_v1/FINDINGS.md), relu deux fois par un critique.
+  - **La confirmation sur neuf semaines non vues de 2026 (R559, 38,34 $ avec votre accord du 16-12) : NUL.**
+    - **Le rendement :** −0,69 pb net par trade à 15 minutes (698 trades, t par jour −1,46), soit −60 $ par jour sur
+      1 MNQ (environ −131 pb par jour d'environ 4 600 $ de marge), contre +1,13 pb pour le cash. 44 % de jours
+      positifs ; pire jour −891 $.
+    - **Même le brut est nul** (−0,22 pb ; au plus +0,71 à 95 %) : en preneur, c'est fermé ; en ordres passifs, ce
+      n'est pas exclu par cet échantillon mais pas testé.
+      Les achats font −0,33 pb ; aux nœuds de volume, +0,22 pb (76 trades).
+    - **« Optimiser » :** le meilleur des 54 réglages choisi sur 5 semaines (fenêtre 60 s, 5 minutes, achats seuls,
+      t 1,38 à l'apprentissage) fait +1,73 pb sur les 4 semaines suivantes, t 0,68 : **échec**.
+    - Le code reproduit exactement R558 sur sa propre semaine : le NUL ne vient pas d'une erreur de programme.
+    - [FINDINGS](../experiments/nq_absorb_conf_v1/FINDINGS.md), relu par un critique (4 corrections bloquantes appliquées).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
