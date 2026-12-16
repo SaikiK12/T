@@ -187,3 +187,7 @@ F188,resolve,R560-holders,2026-12-16,,,experiments/hl_winners_v1/FINDINGS.md,1,"
 F189,resolve,R560-funding,2026-12-16,,,experiments/hl_winners_v1/FINDINGS.md,0,October funding received 2.9% of the winners' month PnL
 F190,resolve,R560-persistence,2026-12-16,,,experiments/hl_winners_v1/FINDINGS.md,1,"Spearman 0.393, gap 0.292 (0.281 with missing as loss); Part A flagged unreliable by its own pre-registered check"
 F191,resolve,R560-hft-wins,2026-12-16,,,experiments/hl_winners_v1/FINDINGS.md,1,"T>=100 won 0.552 against 0.390, 0.381, 0.262 (same with missing as loss); Part A flagged unreliable"
+F192,resolve,R561-persistence,2026-12-16,,,experiments/okx_leads_v1/FINDINGS.md,0,"Spearman(R_pre, dR) -0.395, gap -0.106: the opposite sign (past 90-day ratio ranked leads in reverse in a 50-day window with BTC -43%)"
+F193,resolve,R561-martingale,2026-12-16,,,experiments/okx_leads_v1/FINDINGS.md,0,mscore -0.033 (Holm p 1.00); win_rate -0.292 (Holm p 0.066)
+F194,resolve,R561-select,2026-12-16,,,experiments/okx_leads_v1/FINDINGS.md,0,set 3's median dR 51 to 67 points below set 1's under the gone bounds
+F195,resolve,R561-styles,2026-12-16,,,experiments/okx_leads_v1/FINDINGS.md,0,"fixed take-profit 5.2% (n 77), small wins big losses 5.3% (n 76); averaging down 93.6% (n 78)"

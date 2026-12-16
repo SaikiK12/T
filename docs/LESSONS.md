@@ -26,6 +26,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
     already saw the breakout side in gross terms: long liquidation cascades continue, squeezes revert below cost.
 - **What surprised me.** I never named the skew of what I kept. A filter on regular days is a prior on the payoff's
   shape, and I applied it without writing it down.
+- **Added the same evening.**
+  - The same hour I told the owner their ping-pong idea was untested. My seen-before search used their words
+    (absorption, iceberg) and not the mechanism's (round number). R246 and R249 had already replicated the reversal
+    at round numbers on crypto, killed only by taker cost, with the maker version M232 queued (L070 again).
+  - So the search runs on the mechanism's own words, from the paper that names it, before any message says
+    "never tested".
 - **What I do differently.**
   - Rank by net per day and risk of ruin; give the skew and the best month's share beside the worst month.
   - A convex trade is tested as a first passage: its hit rate against the driftless baseline s/(s+T) plus cost. A

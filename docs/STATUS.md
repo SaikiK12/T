@@ -190,6 +190,15 @@
   - Les comptes qui avaient gagné le mois d'avant ont plus souvent regagné, mais cette partie de l'étude porte son
     propre drapeau « peu fiable », et la direction commune du marché n'est pas retirée.
   - [FINDINGS](../experiments/hl_winners_v1/FINDINGS.md), relu par un critique (5 corrections bloquantes appliquées).
+- **16-12-2026, les lead traders OKX (R561, une description, pas une stratégie) :** sur les 50 jours du 26-10 au
+  15-12, le BTC perp a perdu 43 %.
+  - Ceux que le classement OKX mettait en tête (ratio sur 90 jours) ont **le plus perdu** : Spearman −0,395 (n 224),
+    top 20 au ratio à −0,70 de ratio en médiane contre −0,11 pour tous les vivants. Ce n'est pas le côté long ou court
+    qu'ils tenaient (vérifié après coup), mais une fenêtre unique de krach : un ratio élevé allait avec plus de risque.
+  - Aucun style mesuré (taux de gain, payoff, moyenne à la baisse, take-profit fixe, levier) ne prédit après
+    correction Holm. 94 % des leads actifs renforcent une position perdante ; 2 sur 76 ont un profil tendance.
+  - Les quatre prévisions (F184-F187) sont fausses ; Brier 0,179 sur 78.
+  - [FINDINGS](../experiments/okx_leads_v1/FINDINGS.md), relu par un critique (6 corrections bloquantes appliquées).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

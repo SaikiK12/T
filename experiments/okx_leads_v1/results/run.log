@@ -1,0 +1,26 @@
+PREREG sha256 309d90d593f8516c492f4ab56f37e6dbf4ccdfd6e225704279fcef4702686feb
+inputs verified: 7
+status codes: {'0': 258, '59269': 26}
+
+leads 247: alive 228, gone 19, error (excluded) 0; alive with an outcome 224; day C exact 224; with style features 80; with mscore 78; truncated 4
+post window days: median 50; last day 2026-12-14; first pre day (median) 2026-09-17
+self-check ok on 149920: dR 0.0002, win_rate 0.5379
+
+T1 persistence: Spearman(R_pre, dR) -0.395 (n 224, p 0.0000); P(win|R_pre>0) 0.141 (n 135), P(win|R_pre<=0) 0.247 (n 89), gap -0.106; Spearman(dR_pre, dR) 0.036 (n 224, p 0.5966); dR vs dpnl sign agreement 1.000; realized_post sign agreement with dpnl 0.567
+
+T2 style -> dR (Spearman, n, p, Holm p): mscore -0.033 (76, 0.7753, 1.0000); win_rate -0.292 (78, 0.0095, 0.0662); payoff -0.195 (76, 0.0912, 0.4562); avg_down -0.018 (78, 0.8730, 1.0000); tp_index 0.153 (77, 0.1851, 0.7403); hold_med 0.100 (78, 0.3814, 1.0000); lever_med -0.214 (78, 0.0600, 0.3601)
+
+T1/T2 without the 4 truncated leads: Spearman(R_pre, dR) -0.401 (n 220, p 0.0000); mscore -0.073 (72, 0.5432, 1.0000); win_rate -0.291 (74, 0.0119, 0.0836); payoff -0.160 (72, 0.1793, 0.7170); avg_down -0.077 (74, 0.5168, 1.0000); tp_index 0.183 (74, 0.1186, 0.5928); hold_med 0.088 (74, 0.4543, 1.0000); lever_med -0.223 (74, 0.0556, 0.3338)
+
+post-window drawdown (max fall of the accumulated pnlRatio after the cut), alive with an outcome: median 0.1986, 90th pct 0.9047; share with a drawdown > 0.5: 0.272
+
+T3 who is gone: winRatio_1026 >= 0.8: P(gone) 0.200 (n 5) vs 0.074 (n 242), diff 0.126, z 1.04; R_pre > median: P(gone) 0.106 (n 123) vs 0.048 (n 124), diff 0.057, z 1.69; leadDays >= 90: P(gone) 0.065 (n 216) vs 0.161 (n 31), diff -0.096, z -1.89
+
+T4 sets: set 1, all 247: n 247, gone 19, alive dR mean -0.1768 median -0.1116; gone at 0: mean -0.1629 median -0.0609; gone at -1: mean -0.2411 median -0.1519; alive dR mean without its largest |dR| lead -0.2314; share alive win 0.183; alive post drawdown median 0.1986; excluded (no outcome or error) 4 | set 2, top 20 by 10-26 pnl: n 20, gone 5, alive dR mean -0.5189 median -0.5058; gone at 0: mean -0.3748 median -0.2340; gone at -1: mean -0.6526 median -0.7784; alive dR mean without its largest |dR| lead -0.4406; share alive win 0.154; alive post drawdown median 0.5797; excluded (no outcome or error) 2 | set 3, top 20 by R_pre: n 20, gone 2, alive dR mean -0.8023 median -0.6997; gone at 0: mean -0.7132 median -0.5696; gone at -1: mean -0.8243 median -0.8194; alive dR mean without its largest |dR| lead -0.4267; share alive win 0.188; alive post drawdown median 1.1069; excluded (no outcome or error) 2
+
+T4 copiers who began at or after the cut: n 418 from 69 leads; share pnl > 0 0.773; median pnl 129.84 USDT; sum 107151; on leads listing < 100 copiers (complete lists): n 265, share pnl > 0 0.642, median 3.87
+
+D methods, among 78 alive leads with style features and an outcome (12 of them in the top 20 by R_pre); each share is over the leads where the feature is defined: fixed take-profit (tp_index >= 0.5): share 0.052 (n 77), median dR -0.1387 vs rest -0.2192, median post drawdown 0.1432 vs 0.3811, in top 20 0; fixed stop (sl_index >= 0.5): share 0.000 (n 66), median dR nan vs rest -0.2133, median post drawdown nan vs 0.3913, in top 20 0; averages down (avg_down >= 0.2): share 0.936 (n 78), median dR -0.2185 vs rest -0.1154, median post drawdown 0.3811 vs 0.1154, in top 20 12; small wins, big losses (win >= 0.8, payoff < 0.5): share 0.053 (n 76), median dR -0.1664 vs rest -0.2023, median post drawdown 0.2102 vs 0.3548, in top 20 1; trend-like (win < 0.45, payoff >= 2): share 0.026 (n 76), median dR -0.1285 vs rest -0.2133, median post drawdown 0.1332 vs 0.3688, in top 20 0; scalper (hold_med < 1 h): share 0.051 (n 78), median dR -0.2241 vs rest -0.2133, median post drawdown 0.2470 vs 0.3700, in top 20 0
+
+D medians (alive with features): win_rate 0.619, payoff 0.823, hold_med 22, lever_med 10, tp_index 0.158, sl_index 0.129, avg_down 0.602, up_day_share 0.526
+EXIT 0

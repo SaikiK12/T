@@ -45,3 +45,21 @@ Haiku critics, one report each; their claims checked by me before use. Reports s
    subPos".
 - Minor, applied: Holm ignores NaN, snapshot numerics, D shares over defined features, the multiplicity note on T3,
   a post-window drawdown added.
+
+## R561 FINDINGS critic (Haiku, 2026-12-16, after the run)
+Six blocking items, all verified on `results/leads.csv` and the pull, all applied:
+1. Set 3 against set 1 is 51 to 67 points, not 45 to 67; the "selection works" verdict is now written out.
+2. The realized outcome's 57% agreement is mechanical: 96 leads closed nothing after the cut (77% among the 128 that
+   did); its window starts 16 hours earlier than the primary's. Rewritten.
+3. The pull has no row starting 12-15 16:00Z, so the PREREG text's "last day" was not met; the frozen code used the
+   12-14 16:00Z row for all leads. Disclosed as a deviation.
+4. "Almost entirely high win rate… short-convexity shape" was not supported (median win rate 0.62; 4 of 76 small wins
+   big losses). Restated as a tilt.
+5. "Five" fixed take-profit leads is four. Fixed.
+6. "The 90-day ratio did predict" was a post-hoc verdict outside the reading rules. Labelled.
+- Overclaims removed: "gave back what it showed", "matches Dorfleitner", "worst choice measured", "a −43% month",
+  alive-only medians named as such.
+- Minor, applied: post-hoc labels on every table in that section; dormant leads (29) and the result without them;
+  leverage beside R_pre (t −2.34 and −1.47, n 78); the candle dates; T1 without the 5 largest leads (−0.402); medians
+  without each set's largest lead; T3's weak power; 38 days, not 39.
+- Not applied: "rule 17 does not exist". It was added the same day (CLAUDE.md rule 17).
