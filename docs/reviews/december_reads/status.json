@@ -1,6 +1,6 @@
 {
- "utc": "2026-12-15T07:06:34Z",
- "today": "2026-12-15",
+ "utc": "2026-12-16T04:33:33Z",
+ "today": "2026-12-16",
  "reads": {
   "R523": {
    "state": "run",
@@ -11,6 +11,10 @@
    "state": "run",
    "scored_days": null,
    "verdict": "PASS"
+  },
+  "R527-30": {
+   "state": "before start",
+   "scored_days": null
   },
   "R510": {
    "state": "before start",
@@ -41,7 +45,5 @@
    "scored_days": null
   }
  },
- "written": [
-  "R527_2026-12-15.json"
- ]
+ "written": []
 }
