@@ -79,6 +79,7 @@ I checked the quotes marked ✓ on the downloaded texts myself.
 | l | 0DTE and daily expiries (M440) | chain recorder from 2026-10-29 | open, forward only |
 | m | Block sides: maker ≠ dealer for blocks | no source records the block side | open, no data |
 | n | Single stocks with heavy short-dated OI (TSLA: gross gamma about 18% of daily volume) | OPRA via Databento: held for one day only; more is the owner's call | open |
+| o | Adams, Dim, Eraker, Fontaine, Ornthanalai and Vilkov (SSRN 5641974), market makers' net gamma from Cboe Open-Close volumes by trading capacity, every 10 minutes. Table 7, read on the page 2026-12-16: ES momentum returns in the top net-gamma quartile are −1.144 bp at 60 minutes and −2.158 at 120 (Q4−Q1 −1.777 at 60 minutes, t significant at 1%), 2018-2024, RTH. The paper's 10-minute effect is insignificant | Cboe Open-Close intraday (not held; not a live retail feed, assumed); the proxy is daily SqueezeMetrics GEX on ES hourly bars (held), register GX6 | open: the proxy rung is registered as GX6, the true rung needs the Cboe purchase |
 
 ## 6. Retained (one line each)
 - The original GEX fixes the dealers' signs by assumption (long calls, short puts). Crypto flow-GEX fixes them by

@@ -83,3 +83,61 @@ Nothing new that a French client can trade.
   - A CEX margin rate set by a fixed schedule would be such a rule. Reading it needs a key (Binance, Bybit), or a page
     of the venue's posted rates.
   - That is the next lending question, in the AL2 row.
+
+# Breadth sweep 2026-12-16: four Haiku scouts, my triage
+Four scouts, each in a family not swept on 12-15, each after `scripts/seen_rounds.py --pages`:
+- CME settlement and roll plumbing;
+- index-option dealer hedging;
+- scheduled macro events and auctions;
+- the owner's reach for Nasdaq-100 exposure.
+
+None wrote to the repo. Two process slips: the options scout made one empty `create_session` call, and the plumbing
+scout made patchright calls; the classifier denied both, and neither was retried.
+
+## Index-option dealer hedging (verified on the page)
+- **Adams, Dim, Eraker, Fontaine, Ornthanalai and Vilkov,** "Do S&P 500 Options Increase Market Volatility? Evidence
+  from 0DTEs" (SSRN 5641974). I fetched the PDF (jean-sebastienfontaine.com) and read Table 7 and section 6 myself.
+  - Momentum returns in ES by quartile of market makers' net gamma, 01/2018-12/2024, RTH, Newey-West t.
+  - Q4 at 60 min: −1.144 bp (\*\*). Q4 at 120 min: −2.158 (\*\*). Q4−Q1 at 60 min: −1.777 (\*\*\*).
+  - The text says "negative momentum returns (or positive reversal returns) of around 1-2 bps … for the higher level
+    of net gamma".
+  - Net gamma comes from Cboe Open-Close volumes by trading capacity at 10-minute frequency. The lab holds none of
+    it, and it is not a live retail feed (assumed).
+- **Triage:** a reversal of 1-2 bp over 1-2 hours against a MNQ round trip of about 0.5 bp, conditional on a signal
+  retail cannot see live. The cheap rung is the lab's own: SqueezeMetrics daily GEX (held) as the quartile proxy, on
+  ES hourly bars (held). That is GEX dossier rung f, from the paper's horizon. Register row GX6.
+
+## Scheduled macro events (scout read Lucca-Moench and Lou-Yan-Zhang via pdftotext; I have not)
+- **The pre-FOMC drift.** S&P +49 bp in the 24 hours before scheduled announcements, 1994-2011, the same in E-mini
+  futures (scout's quotes from NY Fed SR 512). The decay papers (Kurov-Wolfe-Gilbert 2021: "essentially disappeared
+  after 2015"; Boguth et al.) were read only as snippets.
+  - The lab has R242 (crypto, t 0.38) and nothing on ES.
+  - The ES hourly bars are held from 2010 (`docs/provenance/es_1h.json`). The FOMC dates are in `lab/sessions.py:29`
+    from 2021 only, so 2016-2020 must be read on federalreserve.gov.
+  - Cost about 0 $ and about 3 hours. Calendar family 15%; a published anomaly with reported decay, so π is low.
+  - It can reject a drift ≥ 20 bp (about 80 meetings, SE about 9 bp, scout's assumed SD). Register row FM1.
+- **The Treasury auction cycle on ZN/ZB.** Fleming-Liu-Nguyen (NY Fed SR 1188) find pre-auction pressure that "has
+  not increased". Fermi about 0.1 bp a day on the stake (scout, assumed): below the bar. Noted, not registered.
+- **Month-end rebalancing:** R472 NULL, R473 PARTIAL (funding ate it). Not re-proposed.
+
+## CME settlement and roll plumbing (secondary sources only; CME pages returned 503 to the scout)
+- **ES quarterly expiry to the SOQ, and the ES/NQ calendar spread over the roll.** Both rest on rules from search
+  snippets, and neither is sized. Noted, not registered. Read CME's SOQ and roll pages in the browser if either rises.
+- TAS rejected: no forced party.
+
+## The owner's reach (matters only if R559 passes)
+- CME's MNQ maintenance margin is 4,152 $, above the 2,000 € stake. I read it on the CME page on 12-16; it is in
+  R559's PREREG.
+- IBKR's intraday MNQ margin: not read (403 to the scout). Third-party figures of 100-185 $ are assumed.
+- Capital.com FR's US Tech 100 CFD page shows "Marge 1.00%" and a spread of "1.8" (scout's quote). That conflicts with
+  ESMA's 20:1 for major indices (5%); the current ESMA status was not read.
+- If R559 earns a paper lane, I read IBKR's and the CFD broker's pages myself before any yield line. The CFD's price is
+  the broker's quote, not the futures price.
+
+## Triage (value × probability ÷ cost; base rates from `scripts/base_rates.py`, 12-16)
+| row | P (family) | value if true (assumed) | cost | decision |
+|---|---|---|---|---|
+| FM1 pre-FOMC drift on ES, 2016-2026 | calendar 15%, lower for a decayed anomaly | 8 holds a year at ≥ 20 bp: ≥ 160 bp a year per notional | about 3 h, data held | register; next after R559 |
+| GX6 hourly momentum by daily GEX quartile (Adams rung) | options 0% (0 of 14) | about 1 bp per hour-trade on Q4 days | about 3 h, data held | register; behind FM1 |
+| Treasury auction ZN/ZB | events 8% | about 0.1 bp a day | data cheap | no |
+| SOQ expiry and roll spread | plumbing, unsized | unknown | rules unread | no, until a rule is read |
