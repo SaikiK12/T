@@ -1,20 +1,20 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-15T01:20:16.764893+00:00",
+ "updated": "2026-12-16T01:22:23.535587+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
   "hyperliquid": 1.0
  },
  "data": {
-  "kraken": {
+  "hyperliquid": {
    "files": 111,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "hyperliquid": {
+  "kraken": {
    "files": 111,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -149,16 +149,16 @@
     "spread_in": 0.3873
    }
   ],
-  "scored_days": 26,
+  "scored_days": 27,
   "late_days": 1,
-  "total": 0.0136023499,
-  "total_2x": 0.012342349899999999,
-  "total_3x": 0.0110823499,
-  "total_close": 0.0158584468,
-  "nw_t": 5.163568486368002,
+  "total": 0.0163023008,
+  "total_2x": 0.015042300799999998,
+  "total_3x": 0.0137823008,
+  "total_close": 0.0185583977,
+  "nw_t": 4.528124434527883,
   "max_drawdown": -0.002372038,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-15"
+ "last_day": "2026-12-16"
 }

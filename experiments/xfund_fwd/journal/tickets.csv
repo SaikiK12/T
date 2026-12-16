@@ -557,3 +557,6 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-15T00:31:53Z,2026-12-15,B,exit,MOVRUSDT,mexc,binance,0.158998,true,ontime,0.2108,0.2412,0.20755,
 2026-12-15T00:31:53Z,2026-12-15,C,exit,INITUSDT,mexc,gate,10.786376,false,ontime,0.16403,0.16372,0.16211,0.162035
 2026-12-15T00:31:53Z,2026-12-15,C,enter,ONGUSDT,gate,mexc,0.765441,false,ontime,0.04649,0.04645,0.046245,0.046225
+2026-12-16T00:31:42Z,2026-12-16,A,exit,BIGTIMEUSDT,gate,hyperliquid,0.794430,false,ontime,0.004011,0.004025,0.00401,0.00401
+2026-12-16T00:31:42Z,2026-12-16,A,enter,1000LUNCUSDT,hyperliquid,gate,0.333039,false,ontime,0.035307,3.526e-05,0.035464,3.553e-05
+2026-12-16T00:31:42Z,2026-12-16,B,enter,LYNUSDT,mexc,binance,0.333451,false,ontime,0.0081,0.00685,0.010255,0.00604
