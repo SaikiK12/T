@@ -1,0 +1,231 @@
+# R559 design checks before the freeze (2026-12-16). Outputs first, then the scripts that made them.
+# Scripts ran from the session scratchpad; the copies below are verbatim. None reads a return of the nine weeks.
+
+## 1. Day gates only, 400 draws per cell, 45 days, 14 a day, no weekly shock (r559_power.py 45 14 400 20, seed 5590)
+days 45, 14.0/day, val days 20, sigma 14.2, sims 400
+| net effect (bp) | tau 0 | tau 4 | tau 6 | validation (tau 4) |
+|---|---|---|---|---|
+| 0.0 | 0.007 | 0.028 | 0.010 | 0.028 |
+| 0.9 | 0.240 | 0.107 | 0.072 | 0.075 |
+| 1.85 | 0.860 | 0.435 | 0.233 | 0.320 |
+| 3.7 | 1.000 | 0.965 | 0.853 | 0.790 |
+
+## 2. Null check of the day gates, 2,000 draws, tau 4 and 0 (r559_null.py 2000 tau 77); Monte Carlo SE at 0.0125 is 0.0025
+tau 4.0 sims 2000: P(t_day>=2.24) 0.0170  P(flip<=0.0125) 0.0135  P(both) 0.0135
+tau 0.0 sims 2000: P(t_day>=2.24) 0.0185  P(flip<=0.0125) 0.0145  P(both) 0.0145
+
+## 3. Mutation pass on the wrapper (mut559.py, 65 mutations, tests as of the pass), then the three survivors rerun after new tests
+baseline OK
+SURVIVED if len(g) < MIN_SEG_TRADES:             continue -> if len(g) < 0:             continue
+killed   key=lambda x: x[1].ns.iloc[0]) -> key=lambda x: -x[1].ns.iloc[0])
+killed   pd.Timedelta(hours=12) -> pd.Timedelta(hours=0)
+killed   size=(flips, len(uniq))) -> size=(flips, len(uniq))); s = np.random.
+killed   (m >= obs - 1e-12) -> (m > obs + 1e-12)
+killed   (m >= obs - 1e-12) -> (m <= obs)
+killed   return float((1 + hit.sum()) / (flips + 1)) -> return float(hit.sum() / flips)
+killed   (np.abs(m) >= abs(obs) - 1e-12) if two_sided -> (m >= obs - 1e-12) if two_sided
+killed   "long": ev.dirn == 1, "short": ev.dirn == -1 -> "long": ev.dirn == -1, "short": ev.dirn 
+killed   "all": ev.dirn != 0 -> "all": ev.dirn == 1
+killed   net = (g[f"gross_{h}"].values - k * (g[f"gross_{h}"].values -> net = (g[f"gross_{h}"].values - (g[f"gro
+killed   - k * rna.FEE_PTS["MNQ"]) * bp -> - rna.FEE_PTS["MNQ"]) * bp
+killed   c["day_flip_p"] = day_flip_p(net, day) -> c["day_flip_p"] = day_flip_p(gross, day)
+killed   c["net_t_day"] = (net.mean() / se) -> c["net_t_day"] = (gross.mean() / se)
+killed   se = rna.day_se(net, day) -> se = rna.day_se(gross, day)
+killed   c["days"] = len(set(day)) -> c["days"] = len(day)
+killed   if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <=  -> if n > N_MIN and net >= BAR_NET_BP and t
+killed   if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <=  -> if n >= N_MIN and net > BAR_NET_BP and t
+killed   if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <=  -> if n >= N_MIN and net >= BAR_NET_BP and 
+killed   if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <=  -> if n >= N_MIN and net >= BAR_NET_BP and 
+killed   if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <=  -> if n >= N_MIN and net >= BAR_NET_BP and 
+killed   "PROMISING" if votes >= ROBUST_MIN -> "PROMISING" if votes > ROBUST_MIN
+killed   if net <= 0 or not t >= 1.0: -> if net <= 0 and not t >= 1.0:
+killed   if net <= 0 or not t >= 1.0: -> if net < 0 or not t >= 1.0:
+killed   if r["net_t_day"] > best["net_t_day"]: -> if r["net_t_day"] >= best["net_t_day"]:
+killed   r["n"] >= N_MIN and np.isfinite(r["net_t_day"]) -> r["n"] >= 0 and np.isfinite(r["net_t_day
+killed   c["n"] >= N_MIN and c["net_bp"] >= BAR_NET_BP and c["net_t_d -> c["n"] >= N_MIN and c["net_bp"] >= BAR_N
+killed   c["day_flip_p"] <= VAL_P) -> c["day_flip_p"] < VAL_P)
+killed   c["day_flip_p"] <= VAL_P) -> c["day_flip_p"] <= 0.05)
+killed   len(cells[-1]) == 64 -> len(cells[-1]) >= 2
+killed   ("validate", ~e.week.isin(TRAIN)) -> ("validate", e.week.notna())
+killed   ("train", e.week.isin(TRAIN)) -> ("train", e.week.notna())
+killed   if k > 1 and part != "all_weeks": -> if k > 1 and part == "all_weeks":
+killed   **measure(e[m.values], h, side, k)}) -> **measure(e[m.values], h, side)})
+killed   ("at_hvn", p.at_hvn.astype(bool)) -> ("at_hvn", ~p.at_hvn.astype(bool))
+killed   a1 = s[(s.part == "all_weeks") & (s.cost_x == 1) & (s.side = -> a1 = s[(s.part == "all_weeks") & (s.side
+killed   a1 = s[(s.part == "all_weeks") & (s.cost_x == 1) & (s.side = -> a1 = s[(s.part == "all_weeks") & (s.cost
+killed   votes = int((a1[~is_p].net_bp > 0).sum()) -> votes = int((a1.net_bp > 0).sum())
+killed   votes = int((a1[~is_p].net_bp > 0).sum()) -> votes = int((a1[~is_p].net_bp >= -100).s
+killed   float(pr.net_t_day), float(pr.day_flip_p), float(pr.week_fli -> float(pr.net_t), float(pr.day_flip_p), f
+killed   best = select(s[(s.part == "train") & (s.cost_x == 1)].to_di -> best = select(s[(s.part == "all_weeks") 
+killed   va = s[(s.part == "validate") & (s.cost_x == 1) -> va = s[(s.part == "train") & (s.cost_x =
+killed   & (s.horizon_min == best["horizon_min"]) & (s.side == best[" -> & (s.horizon_min == best["horizon_min"])
+killed   TRAIN = WEEKS[:5] -> TRAIN = WEEKS[:4]
+killed   H = 15 -> H = 5
+killed   BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0 -> BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_
+killed   BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0 -> BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_
+killed   BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0 -> BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_
+killed   VAL_T, VAL_P = 1.96, 0.025 -> VAL_T, VAL_P = 1.64, 0.025
+killed   and p <= P_DAY and pw <= P_WEEK: -> and p <= P_DAY and pw < P_WEEK:
+killed   and p <= P_DAY and pw <= P_WEEK: -> and p <= P_DAY:
+killed   P_WEEK = 0.05 -> P_WEEK = 0.1
+killed   return float(((signs @ sums) >= sums.sum() - 1e-9).mean()) -> return float(((signs @ sums) > sums.sum(
+killed   return float(((signs @ sums) >= sums.sum() - 1e-9).mean()) -> return float(((signs @ sums) >= sums.sum
+SURVIVED signs = 1.0 - 2.0 * ( -> signs = 1.0 - 1.0 * (
+SURVIVED c["week_flip_p"] = week_flip_p(net, g.week.values) -> c["week_flip_p"] = week_flip_p(gross, g.
+killed           if len(d) < MIN_SEG_TRADES:                       #  ->         if len(d) < 0:                  
+killed   d.ns.between(NS_LO, NS_HI) -> d.ns.between(0, NS_HI)
+killed   bw, bd = by_week.loc[by_week.net_sum.idxmax()], by_day.loc[b -> bw, bd = by_week.loc[by_week.net_sum.idx
+killed   bw, bd = by_week.loc[by_week.net_sum.idxmax()], by_day.loc[b -> bw, bd = by_week.loc[by_week.net_sum.idx
+killed   rest = measure(p[(p.week != bw.week).values], H) -> rest = measure(p[(p.week == bw.week).val
+killed   g["net"] = (g[f"touch_{H}"] - rna.FEE_PTS["MNQ"]) -> g["net"] = (g[f"gross_{H}"] - rna.FEE_PT
+SURVIVED "weeks_positive": int((by_week.net_bp > 0).sum()) -> "weeks_positive": int((by_week.net_bp > 
+killed   "best_week_share": float(bw.net_sum) / total if total > 0 -> "best_week_share": float(bw.net_sum) / l
+SURVIVED "scripts/run_nq_absorb.py", "tests/test_run_nq_absorb_weeks. -> "scripts/run_nq_absorb.py"]
+survived 5 of 65
+rerun after the tests for weeks_positive, needed() and the net week flip:
+killed "weeks_positive": int((by_week.net_bp > 0).sum())
+killed "scripts/run_nq_absorb.py", "tests/test_run_nq_absorb_weeks.py"]
+killed c["week_flip_p"] = week_flip_p(net, g.week.values)
+equivalent: the size filter before prep (the filter after prep repeats it); signs in {0,1} in week_flip_p (the +/- sum of a subset is 2 x its sum - the total, so the same patterns reach the observed sum)
+
+## script r559_power.py
+"""Power of R559's gate and of the walk-forward validation, through the wrapper's own measure/decide/validates.
+net_i = mu + u_day + e_i, u ~ N(0, tau), e ~ N(0, sigma); mid 1e4 so one point is one bp."""
+import importlib.util, sys
+import numpy as np, pandas as pd
+spec = importlib.util.spec_from_file_location("rnw", "/home/user/T/scripts/run_nq_absorb_weeks.py")
+rnw = importlib.util.module_from_spec(spec); spec.loader.exec_module(rnw)
+rnw.rna.signflip_p = lambda x, **k: np.nan          # iid flip is reported only; not used by decide
+days, per_day, sims = int(sys.argv[1]), float(sys.argv[2]), int(sys.argv[3])
+val_days = int(sys.argv[4])
+sigma, fee, spread = 14.2, rnw.rna.FEE_PTS["MNQ"], 0.27
+rng = np.random.default_rng(5590)
+
+def sim(mu, tau, nd):
+    k = rng.poisson(per_day, nd)
+    day = np.repeat(np.arange(nd), k)
+    net = mu + rng.normal(0, tau, nd)[day] + rng.normal(0, sigma, len(day))
+    touch = net + fee
+    return pd.DataFrame({"dirn": 1, "ok_15": True, "mid_in": 1e4, "gross_15": touch + spread, "touch_15": touch,
+                         "entry_ns": day * 86400 * 10**9})
+
+print(f"days {days}, {per_day}/day, val days {val_days}, sigma {sigma}, sims {sims}")
+print("| net effect (bp) | tau 0 | tau 4 | tau 6 | validation (tau 4) |")
+print("|---|---|---|---|---|")
+for mu in (0.0, 0.9, 1.85, 3.7):
+    row = []
+    for tau in (0.0, 4.0, 6.0):
+        ok = 0
+        for _ in range(sims):
+            c = rnw.measure(sim(mu, tau, days), 15)
+            ok += rnw.decide((c["n"], c["net_bp"], c["net_t_day"], c["day_flip_p"]), 5) in ("PROMISING", "FRAGILE")
+        row.append(ok / sims)
+    v = sum(rnw.validates(rnw.measure(sim(mu, 4.0, val_days), 15)) for _ in range(sims)) / sims
+    print(f"| {mu} | " + " | ".join(f"{r:.3f}" for r in row) + f" | {v:.3f} |", flush=True)
+
+## script r559_null.py
+import importlib.util, sys
+import numpy as np, pandas as pd
+spec = importlib.util.spec_from_file_location("rnw", "/home/user/T/scripts/run_nq_absorb_weeks.py")
+rnw = importlib.util.module_from_spec(spec); spec.loader.exec_module(rnw)
+rnw.rna.signflip_p = lambda x, **k: np.nan
+sims, tau, days, per_day = int(sys.argv[1]), float(sys.argv[2]), 45, 14
+rng = np.random.default_rng(int(sys.argv[3]))
+fee = rnw.rna.FEE_PTS["MNQ"]
+t_ok = f_ok = both = 0
+for _ in range(sims):
+    k = rng.poisson(per_day, days); day = np.repeat(np.arange(days), k)
+    net = rng.normal(0, tau, days)[day] + rng.normal(0, 14.2, len(day))
+    ev = pd.DataFrame({"dirn": 1, "ok_15": True, "mid_in": 1e4, "gross_15": net + fee + 0.27, "touch_15": net + fee,
+                       "entry_ns": day * 86400 * 10**9})
+    c = rnw.measure(ev, 15)
+    a, b = c["net_t_day"] >= 2.24, c["day_flip_p"] <= 0.0125
+    t_ok += a; f_ok += b; both += a and b
+print(f"tau {tau} sims {sims}: P(t_day>=2.24) {t_ok/sims:.4f}  P(flip<=0.0125) {f_ok/sims:.4f}  P(both) {both/sims:.4f}")
+
+## script mut559.py
+import subprocess, sys
+src = open("/home/user/T/scripts/run_nq_absorb_weeks.py").read()
+M = sys.argv[1]
+muts = [
+ ("if len(g) < MIN_SEG_TRADES:\n            continue", "if len(g) < 0:\n            continue"),
+ ("key=lambda x: x[1].ns.iloc[0])", "key=lambda x: -x[1].ns.iloc[0])"),
+ ("pd.Timedelta(hours=12)", "pd.Timedelta(hours=0)"),
+ ("size=(flips, len(uniq)))", "size=(flips, len(uniq))); s = np.random.default_rng(seed).choice((-1.0, 1.0), size=(flips, len(x))); codes = np.arange(len(x)); uniq = codes"),
+ ("(m >= obs - 1e-12)", "(m > obs + 1e-12)"),
+ ("(m >= obs - 1e-12)", "(m <= obs)"),
+ ("return float((1 + hit.sum()) / (flips + 1))", "return float(hit.sum() / flips)"),
+ ("(np.abs(m) >= abs(obs) - 1e-12) if two_sided", "(m >= obs - 1e-12) if two_sided"),
+ ('"long": ev.dirn == 1, "short": ev.dirn == -1', '"long": ev.dirn == -1, "short": ev.dirn == 1'),
+ ('"all": ev.dirn != 0', '"all": ev.dirn == 1'),
+ ("net = (g[f\"gross_{h}\"].values - k * (g[f\"gross_{h}\"].values", "net = (g[f\"gross_{h}\"].values - (g[f\"gross_{h}\"].values"),
+ ("- k * rna.FEE_PTS[\"MNQ\"]) * bp", "- rna.FEE_PTS[\"MNQ\"]) * bp"),
+ ('c["day_flip_p"] = day_flip_p(net, day)', 'c["day_flip_p"] = day_flip_p(gross, day)'),
+ ('c["net_t_day"] = (net.mean() / se)', 'c["net_t_day"] = (gross.mean() / se)'),
+ ("se = rna.day_se(net, day)", "se = rna.day_se(gross, day)"),
+ ('c["days"] = len(set(day))', 'c["days"] = len(day)'),
+ ("if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:", "if n > N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY:"),
+ ("if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:", "if n >= N_MIN and net > BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:"),
+ ("if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:", "if n >= N_MIN and net >= BAR_NET_BP and t > T_MIN and p <= P_DAY and pw <= P_WEEK:"),
+ ("if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:", "if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p < P_DAY and pw <= P_WEEK:"),
+ ("if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and p <= P_DAY and pw <= P_WEEK:", "if n >= N_MIN and net >= BAR_NET_BP and t >= T_MIN and pw <= P_WEEK:"),
+ ('"PROMISING" if votes >= ROBUST_MIN', '"PROMISING" if votes > ROBUST_MIN'),
+ ("if net <= 0 or not t >= 1.0:", "if net <= 0 and not t >= 1.0:"),
+ ("if net <= 0 or not t >= 1.0:", "if net < 0 or not t >= 1.0:"),
+ ('if r["net_t_day"] > best["net_t_day"]:', 'if r["net_t_day"] >= best["net_t_day"]:'),
+ ('r["n"] >= N_MIN and np.isfinite(r["net_t_day"])', 'r["n"] >= 0 and np.isfinite(r["net_t_day"])'),
+ ('c["n"] >= N_MIN and c["net_bp"] >= BAR_NET_BP and c["net_t_day"] >= VAL_T', 'c["n"] >= N_MIN and c["net_bp"] >= BAR_NET_BP and c["net_t_day"] > VAL_T'),
+ ('c["day_flip_p"] <= VAL_P)', 'c["day_flip_p"] < VAL_P)'),
+ ('c["day_flip_p"] <= VAL_P)', 'c["day_flip_p"] <= 0.05)'),
+ ("len(cells[-1]) == 64", "len(cells[-1]) >= 2"),
+ ('("validate", ~e.week.isin(TRAIN))', '("validate", e.week.notna())'),
+ ('("train", e.week.isin(TRAIN))', '("train", e.week.notna())'),
+ ("if k > 1 and part != \"all_weeks\":", "if k > 1 and part == \"all_weeks\":"),
+ ("**measure(e[m.values], h, side, k)})", "**measure(e[m.values], h, side)})"),
+ ('("at_hvn", p.at_hvn.astype(bool))', '("at_hvn", ~p.at_hvn.astype(bool))'),
+ ('a1 = s[(s.part == "all_weeks") & (s.cost_x == 1) & (s.side == "all") & (s.horizon_min == H)]', 'a1 = s[(s.part == "all_weeks") & (s.side == "all") & (s.horizon_min == H)]'),
+ ('a1 = s[(s.part == "all_weeks") & (s.cost_x == 1) & (s.side == "all") & (s.horizon_min == H)]', 'a1 = s[(s.part == "all_weeks") & (s.cost_x == 1) & (s.horizon_min == H)]'),
+ ("votes = int((a1[~is_p].net_bp > 0).sum())", "votes = int((a1.net_bp > 0).sum())"),
+ ("votes = int((a1[~is_p].net_bp > 0).sum())", "votes = int((a1[~is_p].net_bp >= -100).sum())"),
+ ("float(pr.net_t_day), float(pr.day_flip_p), float(pr.week_flip_p)), votes)", "float(pr.net_t), float(pr.day_flip_p), float(pr.week_flip_p)), votes)"),
+ ('best = select(s[(s.part == "train") & (s.cost_x == 1)].to_dict("records"))', 'best = select(s[(s.part == "all_weeks") & (s.cost_x == 1)].to_dict("records"))'),
+ ('va = s[(s.part == "validate") & (s.cost_x == 1)', 'va = s[(s.part == "train") & (s.cost_x == 1)'),
+ ('& (s.horizon_min == best["horizon_min"]) & (s.side == best["side"])].iloc[0]', '& (s.horizon_min == best["horizon_min"])].iloc[0]'),
+ ("TRAIN = WEEKS[:5]", "TRAIN = WEEKS[:4]"),
+ ("H = 15", "H = 5"),
+ ("BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0125, 20, 3", "BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 1.96, 0.0125, 20, 3"),
+ ("BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0125, 20, 3", "BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.025, 20, 3"),
+ ("BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.5, 2.24, 0.0125, 20, 3", "BAR_NET_BP, T_MIN, P_DAY, N_MIN, ROBUST_MIN = 0.0, 2.24, 0.0125, 20, 3"),
+ ("VAL_T, VAL_P = 1.96, 0.025", "VAL_T, VAL_P = 1.64, 0.025"),
+ ("and p <= P_DAY and pw <= P_WEEK:", "and p <= P_DAY and pw < P_WEEK:"),
+ ("and p <= P_DAY and pw <= P_WEEK:", "and p <= P_DAY:"),
+ ("P_WEEK = 0.05", "P_WEEK = 0.1"),
+ ("return float(((signs @ sums) >= sums.sum() - 1e-9).mean())", "return float(((signs @ sums) > sums.sum() + 1e-9).mean())"),
+ ("return float(((signs @ sums) >= sums.sum() - 1e-9).mean())", "return float(((signs @ sums) >= sums.sum() - 1e-9).sum() / (2 ** w + 1))"),
+ ("signs = 1.0 - 2.0 * (", "signs = 1.0 - 1.0 * ("),
+ ('c["week_flip_p"] = week_flip_p(net, g.week.values)', 'c["week_flip_p"] = week_flip_p(gross, g.week.values)'),
+ ("        if len(d) < MIN_SEG_TRADES:                       # prep", "        if len(d) < 0:                       # prep"),
+ ("d.ns.between(NS_LO, NS_HI)", "d.ns.between(0, NS_HI)"),
+ ("bw, bd = by_week.loc[by_week.net_sum.idxmax()], by_day.loc[by_day.net_sum.idxmax()]", "bw, bd = by_week.loc[by_week.net_sum.idxmin()], by_day.loc[by_day.net_sum.idxmax()]"),
+ ("bw, bd = by_week.loc[by_week.net_sum.idxmax()], by_day.loc[by_day.net_sum.idxmax()]", "bw, bd = by_week.loc[by_week.net_sum.idxmax()], by_day.loc[by_day.net_sum.idxmin()]"),
+ ("rest = measure(p[(p.week != bw.week).values], H)", "rest = measure(p[(p.week == bw.week).values], H)"),
+ ('g["net"] = (g[f"touch_{H}"] - rna.FEE_PTS["MNQ"])', 'g["net"] = (g[f"gross_{H}"] - rna.FEE_PTS["MNQ"])'),
+ ('"weeks_positive": int((by_week.net_bp > 0).sum())', '"weeks_positive": int((by_week.net_bp > -1).sum())'),
+ ('"best_week_share": float(bw.net_sum) / total if total > 0', '"best_week_share": float(bw.net_sum) / len(g) if total > 0'),
+ ('"scripts/run_nq_absorb.py", "tests/test_run_nq_absorb_weeks.py"]', '"scripts/run_nq_absorb.py"]'),
+]
+open(f"{M}/scripts/run_nq_absorb_weeks.py", "w").write(src)
+r = subprocess.run([sys.executable, "-m", "unittest", "tests.test_run_nq_absorb_weeks"], cwd=M, capture_output=True, text=True)
+assert r.stderr.strip().splitlines()[-1].startswith("OK"), "baseline fails: " + r.stderr[-800:]
+print("baseline OK", flush=True)
+surv = 0
+for old, new in muts:
+    if src.count(old) < 1:
+        print("MISSING", old[:70]); continue
+    open(f"{M}/scripts/run_nq_absorb_weeks.py", "w").write(src.replace(old, new, 1))
+    r = subprocess.run([sys.executable, "-m", "unittest", "tests.test_run_nq_absorb_weeks"], cwd=M, capture_output=True, text=True)
+    ok = r.stderr.strip().splitlines()[-1].startswith("OK") if r.stderr.strip() else False
+    surv += ok
+    print(("SURVIVED " if ok else "killed   ") + old[:60].replace("\n", " ") + " -> " + new[:40].replace("\n", " "), flush=True)
+#, surv, "of", len(muts))
+print("survived", surv, "of", len(muts))

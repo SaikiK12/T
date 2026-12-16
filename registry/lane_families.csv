@@ -334,3 +334,4 @@ pendle_exit2_v1,vaults
 lst_fwd_v1,micro
 borrow_carry_v1,carry
 nq_absorb_v1,micro
+nq_absorb_conf_v1,micro

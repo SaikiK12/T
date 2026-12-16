@@ -164,7 +164,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (266)
+## Run: one lane's frozen measurement (267)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -328,6 +328,7 @@ line is the first line of the script's own docstring.
 - [`run_nagel.py`](run_nagel.py): nagel_v1 (R308): the 1-day cross-sectional reversal only after market stress (M325), as set out in experiments/nagel_v1/PREREG.md.
 - [`run_negfundprior.py`](run_negfundprior.py): negfundprior_v1 (R381): R273's negative-funding onsets split by the coin's prior 30-day direction (M458), as set out in experiments/negfundprior_v1/PREREG.md.
 - [`run_nq_absorb.py`](run_nq_absorb.py): R558 nq_absorb_v1 (experiments/nq_absorb_v1/PREREG.md): "key levels + absorption" (reel 26) on one week of NQ top-of-book trades (Databento GLBX.MDP3 tbbo, NQ.v.0 = NQZ6, 2026-11-30..12-04).
+- [`run_nq_absorb_weeks.py`](run_nq_absorb_weeks.py): R559 nq_absorb_conf_v1 (experiments/nq_absorb_conf_v1/PREREG.md): R558's absorption fade on nine 2026 NQ weeks never read by the lab, and a walk-forward optimisation of its knobs.
 - [`run_oilwknd.py`](run_oilwknd.py): oilwknd_fwd (R459): R432's one lead, a fade of the oil perps' weekend move held through the CME Sunday reopen to the Monday cash open, tested forward on fresh weekends on Lighter (WTI and ...
 - [`run_oiwick.py`](run_oiwick.py): oiwick_v1 (R252): fade liquidation cascades proxied by a >= 3% hourly open-interest drop plus a >= 3 ATR wick, on the top-50 perps, as set out in experiments/oiwick_v1/PREREG.md.
 - [`run_okxcarry.py`](run_okxcarry.py): R430 okxcarry_v1 (M484, gate 0): a static cash-and-carry on OKX Europe X-Perps, as set out in experiments/okxcarry_v1/PREREG.md.

@@ -1,25 +1,120 @@
 {
 "folder": "data/databento/nq_tbbo",
-"source": "Databento GLBX.MDP3 historical API (paid, 5.969 USD tbbo + definition, owner approval 2026-12-15 21:50)",
+"source": "Databento GLBX.MDP3 historical API (paid: 5.969 USD for 2026-11-30..12-04, owner approval 2026-12-15 21:50; 38.34 USD for nine sampled 2026 weeks, R559, owner approval 2026-12-16 'Vasy mais essaye d'optimiser'; a tenth week 2026-10-26 was cut at 21% by a full disk and deleted, its billing unknown, at most 5.62 USD)",
 "script": "scripts/fetch_databento.py",
-"recorded_utc": "2026-12-15T22:03:53Z",
+"recorded_utc": "2026-12-16T09:02:56Z",
 "excluded": [],
-"files": 3,
-"bytes": 108150460,
-"combined_sha256": "c7777d3f4628066f845b580726a0d284bdde26aa013a294708f97bef5fdcf56e",
+"files": 22,
+"bytes": 796878723,
+"combined_sha256": "6addd28964470c622b2528a6c74c93285e55817cf7a5d4a7f019cbda76038095",
 "subfolders": {
 ".": {
-"files": 3,
-"bytes": 108150460
+"files": 22,
+"bytes": 796878723
 }
 },
 "hourly_coverage": {},
 "coverage": {},
 "file_hashes": [
 {
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-01-05T000000Z_2026-01-10T000000Z.csv.zst",
+"bytes": 1070,
+"sha256": "a9e3eb577b1b161c0028405e666daac7d77b5f8fb1e50466e74de1b86539e252"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-02-02T000000Z_2026-02-07T000000Z.csv.zst",
+"bytes": 1061,
+"sha256": "24ae536e01e26327d65fb82fdcedfc143e91f7f69db778be106bd73fa785c71f"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-03-02T000000Z_2026-03-07T000000Z.csv.zst",
+"bytes": 1064,
+"sha256": "1941257b5d77f22350738404967f846b0da858d2ae6b440a4da24ee1a45482f7"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-04-13T000000Z_2026-04-18T000000Z.csv.zst",
+"bytes": 1071,
+"sha256": "175747b13f9c221b0d5326d908a90ae1a7f8a2afa09d4547a762092a459719aa"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-05-11T000000Z_2026-05-16T000000Z.csv.zst",
+"bytes": 1076,
+"sha256": "9f65f2f857788d1ebee9ddf4946cb146fd0f195d9e46948b3c5dea553515e5a2"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-06-22T000000Z_2026-06-27T000000Z.csv.zst",
+"bytes": 1072,
+"sha256": "7899ad6bdac974809b87d677a2a27f2de6104e7a3048ba24eabe10c40a36cc32"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-07-20T000000Z_2026-07-25T000000Z.csv.zst",
+"bytes": 1074,
+"sha256": "067f0eb9573ec385e3875b9b0b83318049eb8cce26b52dd51be328ebb937173a"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-08-17T000000Z_2026-08-22T000000Z.csv.zst",
+"bytes": 1074,
+"sha256": "3498925808a8ccda4a8bce37b8e6b629c01f7774508a8b826ff27dea3d702760"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-09-28T000000Z_2026-10-03T000000Z.csv.zst",
+"bytes": 1075,
+"sha256": "1f392e7c520267477fd2cbaebb38f86ed9d7a9e3356710736ed30112518333a4"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_definition_2026-10-26T000000Z_2026-10-31T000000Z.csv.zst",
+"bytes": 1078,
+"sha256": "86d709ad419f045fd6367b5a6a431184570188082719ef2e1e22115030998cd0"
+},
+{
 "path": "GLBX.MDP3_NQ.v.0_definition_2026-11-30T000000Z_2026-12-05T000000Z.csv.zst",
 "bytes": 1074,
 "sha256": "b9ec550233a2d7dd319e8fc4aeefdef889ed0ebb5b8542d2b1db075d000298f5"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-01-05T000000Z_2026-01-10T000000Z.csv.zst",
+"bytes": 58067709,
+"sha256": "1f5c72c61c9fe0feaec1091cad6d00f45acdcadccf17bff18f84133518274add"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-02-02T000000Z_2026-02-07T000000Z.csv.zst",
+"bytes": 89110680,
+"sha256": "c2d8efa6c2b285f0e768d1d7ca88b81954ccec3c97fad79b2bd605f98d723693"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-03-02T000000Z_2026-03-07T000000Z.csv.zst",
+"bytes": 87086298,
+"sha256": "82e49a6d4383aac64ff19f4567d0a71044b90a120db9a8a94081d80cab1fc15c"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-04-13T000000Z_2026-04-18T000000Z.csv.zst",
+"bytes": 63759544,
+"sha256": "34663e99f486f752ea9c706326f3059b045188da3a419f660c5ad105e3b96693"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-05-11T000000Z_2026-05-16T000000Z.csv.zst",
+"bytes": 80809163,
+"sha256": "06da254dbb79fc3de67e61a46f32c04e89a01e9da5d9414a2fa513258a804a68"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-06-22T000000Z_2026-06-27T000000Z.csv.zst",
+"bytes": 84314950,
+"sha256": "e9d6c1aadceebc5d0809b9fd3ad18ecbd2520b418f470a81b706d52e078cc34f"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-07-20T000000Z_2026-07-25T000000Z.csv.zst",
+"bytes": 70578841,
+"sha256": "1a680af8e173863248a1a542408864684e8d42a7a78fdc4c7baf0bb95bb0d45d"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-08-17T000000Z_2026-08-22T000000Z.csv.zst",
+"bytes": 69640091,
+"sha256": "f6e63ae2530bfeac484ea569821c4af913a8e4fb00f1d6c59603905052e42a96"
+},
+{
+"path": "GLBX.MDP3_NQ.v.0_tbbo_2026-09-28T000000Z_2026-10-03T000000Z.csv.zst",
+"bytes": 85345499,
+"sha256": "8699eb227e69c01b25e741fdaa63d1e06201e345cc0b003be73493f03fe91f3f"
 },
 {
 "path": "GLBX.MDP3_NQ.v.0_tbbo_2026-11-30T000000Z_2026-12-05T000000Z.csv.zst",
@@ -28,8 +123,8 @@
 },
 {
 "path": "manifest.csv",
-"bytes": 586,
-"sha256": "6e38458f642498d62ec3a4b86ce1935f5db8290f6124ec4cd80c1c5aef75ea72"
+"bytes": 5359,
+"sha256": "e79c6fadce443f17006f4262d4eb02dbd5b509d9a5faca56b1afc853a0c28d45"
 }
 ]
 }

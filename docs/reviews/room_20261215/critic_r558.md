@@ -80,3 +80,86 @@ Databento quotes.
   0.21-0.45 at half; eight weeks 0.96-1.00 and 0.41-0.79), so eight weeks is the purchase that can decide. The NQ1 row
   and F174 (not yet committed) say the same.
 - Saved the free quotes in `results/quotes_20261215.txt`; applied every note.
+
+## R559 (nq_absorb_conf_v1): the PREREG critic, before the freeze (2026-12-16)
+A Haiku critic read the draft PREREG, the wrapper `scripts/run_nq_absorb_weeks.py`, its tests, R558's runner, PREREG
+and FINDINGS. It ran the tests with the system Python and a synthetic null in the scratchpad, and opened no data.
+Verdict: **NOT READY**, seven blocking items (condensed):
+1. The pinned rows did not parse: the first cell held the path plus a description, so `pinned()` never found the
+   runner or the wrapper, and the full run would have refused before any statistic.
+2. Under pandas 3.0.5 (system Python), ISO strings with six fractional digits parse to microseconds and one test
+   failed; the PREREG's "16 tests, OK" was stale.
+3. The 10-26 drop was not the written rule: the quoted total of ten weeks (43.97 $) is within 47.22 $; 49.59 $
+   counts a billed cut stream plus a re-buy. Write the branches; the sample covers January-September only.
+4. Weekly regimes inflate the day-level gates (its synthetic null: t AND day flip 1.4% without a weekly shock, 6.8%
+   and 8.5% with 3 and 6 bp; validation 2.9% and 9.7%). Add an exact week-level flip; state the validation's real
+   false-positive rate.
+5. "The gate cannot return PROMISING from one strong week" was not true of the code.
+6. The by-week and by-day tables and the best-week share were promised but not produced.
+7. The placeholders (counts, power, forecast, mutation line, wrapper hash, this line) had to be filled, with α from
+   the simulated false-positive rate.
+
+Notes: the warm-up removes Monday 00:00-12:00; the tie order was undefined; it is one split, not a walk-forward; the
+flip is Monte Carlo; "about 16 a day" against "about 14"; check the TBBO page; pin the test file; empty segments
+after `prep` would raise; a NaN t reads NULL.
+
+## What I checked and did (R559)
+- Item 1: confirmed by reading `pinned()`. The table now has bare paths in the first cell, a row for the tests, and
+  a test (`RealPrereg`) asserts every needed file is pinned in the real PREREG.
+- Item 2: the lab's `.venv` has pandas 2.2.3, where the 20 tests passed, and Databento's CSV carries nine fractional
+  digits (R558's seen week, `2026-11-30T00:00:00.026691375Z`), so the real run was not exposed. Still: fixtures now
+  use nine digits, the wrapper refuses timestamps outside 1.7e18-2.0e18 ns (tested), and the PREREG records pandas.
+- Item 3: right. The PREREG now gives the three billing branches. Nine weeks is a spending decision that stays under
+  the owner's cap in every branch, taken before any return; the coverage reads January-September.
+- Item 4: my own null check before the fix (2,000 draws, no weekly shock) gave the t AND day flip at 0.0135-0.0145, as
+  the critic found. With a weekly shock it rises. Added gate 4, an exact sign flip of the nine weekly sums at ≤ 0.05
+  (at 0.0125 its power would be too low with nine weeks). Simulated through the wrapper's own `decide`: at zero effect
+  0.008 / 0.022 / 0.058 for a weekly shock of 0 / 2 / 4 bp (the day gates alone: 0.008 / 0.022 / 0.082). The PREREG
+  states this α range and uses it in the forecast; the validation's rate (0.037-0.102) is stated, and VALIDATES never
+  upgrades the confirmation.
+- Item 5: the sentence is replaced; the week flip makes one strong week unlikely to pass (a test: one week of +20 bp
+  and eight mixed weeks give p > 0.3), and the gate's numbers without the best week are printed.
+- Item 6: `breakdown()` writes `results/by_week.csv` and `results/by_day.csv` and prints the best week's and best
+  day's shares, the weeks with a positive mean, and n, net and day t without the best week (hand-computed test).
+- Item 7: filled (counts from `--count-only`, power and α from simulations through the wrapper's code, forecasts).
+- Notes: empty segments after `prep` are dropped (tested); the tie order is written; the optimisation is called a
+  split; the flip is called Monte Carlo; the TBBO page was read in the browser (2026-12-16) and agrees with the
+  runner's side convention; the test file is pinned; a NaN t reading NULL is stated.
+
+## R559, second critic pass (before the freeze)
+The critic re-checked the files. It ran the 28 + 29 tests, matched every hash and every quoted price against the
+manifest, and ran an end-to-end smoke of `main()` on synthetic data in the scratchpad. **Its verdict: the code is
+sound**, but NOT READY on five text-and-record items:
+1. the owner's yes was not in the ledger;
+2. "fixed before any data was fetched" misstated the order of the purchases;
+3. the false-positive claim "0.8-5.8%, not the nominal 1.25%" was wrong in direction at zero shock;
+4. the mutation counts and two earlier simulation runs were not saved;
+5. the validation's α of "0.05" matched no simulated cell.
+
+Its notes:
+- the fee is 0.23 bp at 26,268;
+- "cannot reach 0.0125 with useful power" was not simulated;
+- the p > 0.3 test is a special case;
+- `day_se` gives a tiny SE for a constant net;
+- record the power seed.
+
+## What I did (R559, second pass)
+1. Refreshed `docs/OWNER_LEDGER.md`: "Vasy mais essaye d'optimiser" is the entry of 2026-12-16 08:16 UTC, and the
+   PREREG cites it.
+2. The PREREG now gives the real order, from file times and the manifest: quotes 08:19:42; the fetch script naming
+   the ten weeks, 08:20:21; purchases 08:21:12-08:23:54; the cut of 10-26 about 08:24; nine weeks chosen after it.
+   The quotes in `results/` are a later copy.
+3. False positives at zero effect, with no weekly shock: 0.8% (600 draws, SE 0.4 points) and 1.35-1.45% (2,000
+   draws, SE 0.25 points). Both are stated as "about nominal", with the range up to 5.8% as simulated in one Gaussian
+   model.
+4. `results/design_checks.txt` holds the outputs and scripts of the 400-draw run, the 2,000-draw null check and the
+   mutation pass, with the three later kills.
+5. The validation's α is now 0.053 (at a 2 bp weekly shock), so F176 stays 0.09; at the mean of the three cells it
+   would be 0.10. The F176 note in `registry/forecasts.csv` says so.
+
+Notes, all applied:
+- the fee reads 0.22-0.23 bp;
+- the 0.0125 power claim is replaced by what was simulated;
+- the special case is named;
+- the `day_se` artefact is in the blind zones;
+- the seed line heads `results/power_sim.txt`.
