@@ -11,6 +11,29 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L120 · 2026-12-16 · Every payer I kept is short convexity, and my yardstick chose that shape
+- **What happened.** The owner wrote that I had fixed on regular gains and dropped strategies with big gains for small
+  losses, which are less predictable, and that I must still try to predict. Then: predict absorptions and the
+  ping-pong inside a range until the price leaves it, "un pari mais avec un coup de boost de bonne info".
+  - The lab's kept payers are carry and the HLP and LLP vaults: small steady gains and a rare large loss. My yield
+    line gave the share of positive days and the worst month, so it ranked that shape first.
+  - The positive-skew families were tested three times, all NULL: R229 (a channel breakout with a ratcheting
+    trailing stop, long spot on six coins: +0.96 bp/day over a risk-matched passive, CI −2.1 to +4.7), R237
+    (time-series momentum on 23 ETF, FX, metal and bond series, 2001-2012 only; the 2013-2026 half never read) and
+    R284 (trend pullback). None conditioned the convex leg on a forced flow (stops or liquidations beyond a level). My
+    first draft of this lesson said none used a trailing exit; R229's PREREG line 32 does.
+  - The absorption work, R558 then R559, used a fixed 15-minute exit, not "until the price leaves the range". R206
+    already saw the breakout side in gross terms: long liquidation cascades continue, squeezes revert below cost.
+- **What surprised me.** I never named the skew of what I kept. A filter on regular days is a prior on the payoff's
+  shape, and I applied it without writing it down.
+- **What I do differently.**
+  - Rank by net per day and risk of ruin; give the skew and the best month's share beside the worst month.
+  - A convex trade is tested as a first passage: its hit rate against the driftless baseline s/(s+T) plus cost. A
+    stop and a target create no edge by themselves; the prediction must supply the excess.
+  - Each sweep and choice table carries a positive-skew candidate, with power computed for rare large wins.
+- **Instruction changed.** CLAUDE.md rule 17 (new), the owner's words section, and the yield habit (skew and best
+  month's share added).
+
 ## L119 · 2026-12-16 · Two accounts carried a "class" result, and I wrote the story before counting them
 - **What happened.** R560 described Hyperliquid's winners of 11-06
   ([FINDINGS](../experiments/hl_winners_v1/FINDINGS.md), [critic](reviews/room_20261215/critic_r560.md)).

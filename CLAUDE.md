@@ -42,6 +42,9 @@ chain below.
 - "Tu dois tout faire toi-même et surtout rester minimaliste dans ton repo T… il est nested alors que tu pourrais vraiment
   le trier mieux que ça ; rester empirique, prouver tes thèses et tes pistes ouvertes ; maintenant tu peux websearch à
   l'infini avec patchright." (2026-12-14 20:25, after I asked them to check a margin in the Kraken app)
+- "Tu t'es fixé dans la tête d'être régulier et pas d'avoir des gros gains pour des p'tites pertes… tu dois quand même
+  essayer de prédire." Then: "Prédire les absorptions et jeux de ping-pong jusqu'à quitter cette plage, c'est un pari
+  mais avec un coup de boost de bonne info." (2026-12-16; rule 17)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -201,6 +204,20 @@ not to add process.
     - **"Blocked for data" is a claim dated when it was written.** Before citing a BLOCKED row, check its data in
       `data/` today; the lab board lists the provenance records whose folder is absent (L082: M451 and M047 were
       blocked for data the lab already held).
+17. **Judge the payoff, not its regularity; predict, then shape the payoff** (owner 2026-12-16: "tu t'es fixé dans la
+    tête d'être régulier et pas d'avoir des gros gains pour des p'tites pertes… tu dois quand même essayer de
+    prédire"; then "prédire les absorptions et jeux de ping-pong jusqu'à quitter cette plage, c'est un pari mais avec
+    un coup de boost de bonne info"; L120). Every payer the lab kept is short convexity (carry, the HLP and LLP
+    vaults: small steady gains, a rare large loss), and my yield line counted positive days, which rewards that shape.
+    - A strategy is ranked by its net per day and its risk of ruin, never by its share of winners or of positive
+      days. The yield line gives the skew and the best month's share beside the worst month.
+    - Exits create no edge. On a driftless path, a target T above and a stop s below are hit first with probability
+      s/(s+T) and T/(s+T): small losses and big gains come out at zero before costs. A convex trade's edge is its
+      measured hit rate above (s + c)/(s + T), with c the round-trip cost, and that excess is what the prediction must
+      supply. Test it as a first passage against that baseline, not as a fixed-horizon return.
+    - Every breadth sweep and every choice table holds at least one positive-skew candidate (trend with trailing exits,
+      a break through clustered stops or liquidations, long options before a predicted move). Its power is computed
+      for rare large wins: fewer winners need more events.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
@@ -354,9 +371,9 @@ not to add process.
   see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
   comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.13
-  bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the worst month, and whether the
-  window is in sample, recent or forward. "Better" means a higher net per day at the same risk. A t-stat or a verdict
-  word without that line is not an answer.
+  bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the skew, the worst month and the
+  best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
+  per day at the same risk. A t-stat or a verdict word without that line is not an answer.
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
