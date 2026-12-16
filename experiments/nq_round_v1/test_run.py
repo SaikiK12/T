@@ -53,12 +53,12 @@ class Touches(unittest.TestCase):
 
 class Breaks(unittest.TestCase):
     def test_break_before_retreat(self):
-        px = np.array([1020, 1050, 1052, 1053, 1040.0])
+        px = np.array([1020, 1050, 1054, 1055, 1040.0])      # 1055 is BREAK_C = 5 beyond 1050
         ns = np.arange(5) * S
         self.assertEqual(R.break_events(px, ns, [(1, 1050.0, 1)]), [(3, 1050.0, 1)])
 
     def test_retreat_first_kills_break(self):
-        px = np.array([1020, 1050, 1030, 1053.0])
+        px = np.array([1020, 1050, 1030, 1055.0])
         ns = np.arange(4) * S
         self.assertEqual(R.break_events(px, ns, [(1, 1050.0, 1)]), [])
 
@@ -68,20 +68,20 @@ class Passage(unittest.TestCase):
         # short at bid 1049.75 (row 0); exit when ask <= 1030 (target) before ask >= 1070 (stop)
         ask = [1050, 1045, 1031, 1030, 1070]
         d = frame(ask, bid=[a - 0.25 for a in ask], ask=ask)
-        ok, kind, p_in, p_out, mid = R.first_passage(d, 0, 1050.0, -1, 1070.0, 1030.0)
+        ok, kind, p_in, p_out, mid, gap = R.first_passage(d, 0, 1050.0, -1, 1070.0, 1030.0)
         self.assertEqual((ok, kind, p_in, p_out), (True, "T", 1049.75, 1030.0))
 
     def test_long_hits_stop_on_jump(self):
         bid = [1050, 1052, 1030]                       # stop at 1040 is jumped: exit at 1030
         d = frame(bid, bid=bid, ask=[b + 0.25 for b in bid])
-        ok, kind, p_in, p_out, mid = R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)
+        ok, kind, p_in, p_out, mid, gap = R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)
         self.assertEqual((ok, kind, p_in, p_out), (True, "S", 1050.25, 1030.0))
 
     def test_time_cap(self):
         t = [k * 60 * S for k in range(62)]          # one print a minute
         bid = [1050.0] + [1055.0] * 59 + [1060.0, 1075.0]
         d = frame(bid, bid=bid, ask=[b + 0.25 for b in bid], t=t)
-        ok, kind, p_in, p_out, mid = R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)
+        ok, kind, p_in, p_out, mid, gap = R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)
         self.assertEqual((ok, kind, p_out), (True, "H", 1060.0))   # row 60 is at entry + 60 min; 1075 comes after
 
     def test_data_ends_before_cap_without_hit(self):
@@ -89,12 +89,12 @@ class Passage(unittest.TestCase):
         d = frame(bid, bid=bid, ask=[b + 0.25 for b in bid])
         self.assertFalse(R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)[0])
 
-    def test_halt_gap_drops(self):
+    def test_halt_gap_is_kept_and_flagged(self):
         t = [0, 400 * S, 401 * S, 3700 * S]
         bid = [1050, 1055, 1071, 1071]
         d = frame(bid, bid=bid, ask=[b + 0.25 for b in bid], t=t)
-        self.assertFalse(R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)[0])
-
+        ok, kind, p_in, p_out, mid, gap = R.first_passage(d, 0, 1050.0, 1, 1040.0, 1070.0)
+        self.assertEqual((ok, kind, p_out, gap), (True, "T", 1071, True))   # no selection on the path after entry
 
 class Decision(unittest.TestCase):
     def test_rules(self):
@@ -125,8 +125,12 @@ class MoreTouches(unittest.TestCase):
         self.assertEqual([x for x in R.fresh_touches(px, inst, 0.0) if x[1] == 1050], [])
 
     def test_partial_retreat_does_not_kill_break(self):
-        px = np.array([1020, 1050, 1035, 1053.0])          # back 15 points (< 20), then the break
+        px = np.array([1020, 1050, 1035, 1055.0])          # back 15 points (< 20), then the cross
         self.assertEqual(R.break_events(px, np.arange(4) * S, [(1, 1050.0, 1)]), [(3, 1050.0, 1)])
+
+    def test_touch_print_itself_does_not_make_fresh(self):
+        px = np.array([1045, 1049, 1075.0])      # the crossing print is 25 away, but nothing before it is
+        self.assertEqual([x for x in R.fresh_touches(px, np.ones(3), 0.0) if x[1] == 1050], [])
 
     def test_long_stop_at_exact_price(self):
         bid = [1050.0, 1040.0, 1075.0]
@@ -152,13 +156,28 @@ class Legs(unittest.TestCase):
         r = e[(e.grid == "round") & (e.cell == "fade_20_20") & (e.L == 1050)].iloc[0]
         self.assertEqual((r.trade_dir, r.kind, r.px_in, r.px_out), (-1, "T", 1049.75, 1030.0))
 
-    def test_break_stop_two_points_behind_level(self):
-        px = [1020.0, 1050, 1053, 1054, 1048, 1073.5, 1074]
+    def test_cross_stop_seven_points_behind_entry_level(self):
+        px = [1020.0, 1050, 1055, 1056, 1048, 1072.5, 1073]
         t = [0, 1 * S, 2 * S, 3 * S, 4 * S, 5 * S, 4000 * S]
         e = self.rows(px, t)
-        r = e[(e.grid == "round") & (e.cell == "break_5_20") & (e.L == 1050)].iloc[0]
-        # long entered at the ask 1054 (row 3: first trade >= break print + 1 s); bid 1047.75 <= L - 2 = 1048 -> stop
-        self.assertEqual((r.trade_dir, r.kind, r.px_in, r.px_out), (1, "S", 1054.0, 1047.75))
+        r = e[(e.grid == "round") & (e.cell == "cross_7_17") & (e.L == 1050)].iloc[0]
+        # cross print 1055 (row 2); long at the ask 1056 (row 3, the first trade >= 1 s later); stop at L - 2 = 1048:
+        # bid 1047.75 at row 4 -> stop (a mutant with the stop lower would ride on to the target 1072)
+        self.assertEqual((r.trade_dir, r.kind, r.px_in, r.px_out), (1, "S", 1056.0, 1047.75))
+
+    def test_cross_target_seventeen_beyond_cross_level(self):
+        px = [1020.0, 1050, 1055, 1056, 1060, 1072.25, 1073]
+        t = [0, 1 * S, 2 * S, 3 * S, 4 * S, 5 * S, 4000 * S]
+        e = self.rows(px, t)
+        r = e[(e.grid == "round") & (e.cell == "cross_7_17") & (e.L == 1050)].iloc[0]
+        self.assertEqual((r.kind, r.px_out), ("T", 1072.0))         # bid 1072.0 >= L + 22
+
+    def test_cross_target_not_met_at_seventeen_from_level(self):
+        px = [1020.0, 1050, 1055, 1056, 1068.25, 1047, 1047]
+        t = [0, 1 * S, 2 * S, 3 * S, 4 * S, 5 * S, 4000 * S]
+        e = self.rows(px, t)
+        r = e[(e.grid == "round") & (e.cell == "cross_7_17") & (e.L == 1050)].iloc[0]
+        self.assertEqual((r.kind, r.px_out), ("S", 1046.75))        # bid 1068 is short of L + 22 = 1072
 
     def test_returns_sign(self):
         ev = pd.DataFrame({"ok": [True], "trade_dir": [-1], "px_in": [100.0], "px_out": [99.0], "mid_in": [100.0],
@@ -166,6 +185,15 @@ class Legs(unittest.TestCase):
         out = R.add_returns(ev)
         self.assertAlmostEqual(out.gross_bp.iloc[0], 100.0)
         self.assertAlmostEqual(out.fee_bp.iloc[0], R.FEE_PTS * 100)
+
+    def test_control_grids_per_cell(self):
+        rows = []
+        for g, v in (("round", 2.0), ("half", 1.0), ("p12", -9.0)):
+            for day in (1, 2):
+                rows.append({"cell": "fade_20_20", "grid": g, "day": day, "gross_bp": v, "fee_bp": 0.1, "kind": "T",
+                             "gap": False, "spread_in": 0.25, "mid_in": 25000.0})
+        st = R.cell_stats(pd.DataFrame(rows), "fade_20_20")
+        self.assertEqual((st["n_placebo"], st["placebo_gross_bp"]), (2, 1.0))   # p12 is not fade_20_20's control
 
     def test_absorb_threshold_inclusive(self):
         ev = pd.DataFrame({"cell": ["absorb_10_10"] * 4, "grid": ["round", "round", "round", "p13"], "week": ["w"] * 4,

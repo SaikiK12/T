@@ -63,3 +63,20 @@ Six blocking items, all verified on `results/leads.csv` and the pull, all applie
   leverage beside R_pre (t −2.34 and −1.47, n 78); the candle dates; T1 without the 5 largest leads (−0.402); medians
   without each set's largest lead; T3's weak power; 38 days, not 39.
 - Not applied: "rule 17 does not exist". It was added the same day (CLAUDE.md rule 17).
+
+## R562 PREREG critic, first pass (Haiku, 2026-12-16, before the freeze)
+Three blocking items, all applied before the freeze:
+1. The six placebo grids (offsets 8-42) held a round level inside their ±20-point barriers, so a round effect could
+   move the placebo and make "round minus placebo" pass with nothing round-specific. Replaced by the half-step grid
+   (the lab's own R249/M230 control) for every cell and offsets 12, 13, 37, 38 for the 10-point cells only, each
+   checked to keep every barrier strictly between two round levels.
+2. A trade whose hold spanned a 5-minute gap was dropped after its exit: selection on the path. Now kept and flagged.
+3. Section 0 missed M011, M230, CPT-ROUND-TAKEPROFIT and M203. Added. My `seen_rounds.py --pages "round number"`
+   search had returned one page; "round" returns twelve (L120's lesson, the same day).
+- Minor, applied: freshness now ignores the touch print itself (2 of 6,757 touches); the fee is 0.24 bp at 25,000 and
+  the quoted spread is 0.5-1.16 points, so the cost is 0.44-0.71 bp; the "break" leg (3 points, firing on 88% of
+  touches) became cross_7_17 at 5 points with a stated baseline; the power sim states its sigmas, uses one control
+  grid and 1,000 draws; the count run's reading of prints after touches is disclosed with the two quantities it
+  printed; UTC day and the one-sided "beyond" are stated; forecasts recomputed (F196-F199 voided, F204-F207); R246's
+  "every year" is 2021-23; Osler's gap is an analogy for δ, not the bar's basis.
+- Checked myself: buys at the ask 89.7%, sells at the bid 89.6% on the 01-05 week.

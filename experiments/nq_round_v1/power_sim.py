@@ -1,10 +1,11 @@
 """R562 power: synthetic first passages through the runner's own day_t, diff_t and decide (written before the run).
 
-Each of 50 days holds 135 round and 6 x 135 placebo fades at (s, T) = (20, 20) points with NQ at 25,000 (1 point =
-0.4 bp). A trade wins +T (or loses -s) with probability 0.5 + delta (round) or 0.5 (placebo) plus a day shock u_d
+Each of 50 days holds 135 round and 135 control fades (one half-step grid, the primary's control) at (s, T) = (20, 20)
+points with NQ at 25,000 (1 point = 0.4 bp). A trade wins +T (or loses -s) with probability 0.5 + delta (round) or 0.5 (placebo) plus a day shock u_d
 shared by every trade of that day (a trend day hurts all fades), u_d ~ N(0, SIGMA_DAY), and a level shock shared by
 the fades of one grid that day, N(0, SIGMA_GRID), plus (third block) a grid shock shared by a whole week, N(0,
-SIGMA_WEEK): dependence one level above the day pairing the decision blocks on (CLAUDE.md step 4, L118). Cost: the MNQ fee 0.22 bp and the spread 0.27 bp per round trip, R558 PREREG:94-98.
+SIGMA_WEEK): dependence one level above the day pairing the decision blocks on (CLAUDE.md step 4, L118). Cost: the MNQ fee 0.603 points = 0.24 bp and one spread per round trip, 0.75 points = 0.30 bp (the mean quoted spread
+of the 11-30 week; 0.5 and 1.16 points in the 01-05 and 06-22 weeks).
 Prints P(PROMISING), P(MECHANISM or better) and the false-alarm rate (delta 0).
 """
 import sys
@@ -16,8 +17,8 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run as R  # noqa: E402
 
-PT_BP, FEE_BP, SPREAD_BP = 0.4, 0.22, 0.27
-DAYS, PER_DAY, NPLAC = 50, 135, 6
+PT_BP, FEE_BP, SPREAD_BP = 0.4, 0.24, 0.30
+DAYS, PER_DAY, NPLAC = 50, 135, 1
 
 
 def one(delta, sigma_day, sigma_grid, rng, s=20.0, T=20.0, sigma_week=0.0):
@@ -38,7 +39,7 @@ def one(delta, sigma_day, sigma_grid, rng, s=20.0, T=20.0, sigma_week=0.0):
     return R.decide({"net1_bp": m, "net1_t": t, "diff_bp": dm, "diff_t": dt})
 
 
-def main(n=400):
+def main(n=1000):
     rng = np.random.default_rng(562)
     print("delta  sigma_day sigma_grid  P(PROMISING)  P(MECHANISM or PROMISING)  P(NULL)")
     for sd, sg, sw in ((0.05, 0.02, 0.0), (0.10, 0.04, 0.0), (0.10, 0.04, 0.02)):
