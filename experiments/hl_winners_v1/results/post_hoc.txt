@@ -1,0 +1,5 @@
+idle accounts (no volume on either date) that moved by more than 1% of equity: 1037 of 1274
+  corr(change in equity, change in allTime PnL) 0.973; share with |dAV - dPnL| < 1% of equity 0.947
+  median dPnL / equity -0.0299; share with dPnL < 0 0.956
+picks: gross / leaderboard equity median 1.074 (p25 0.007, p75 2.362); gross / perp-account equity median 5.105
+picks with month PnL > 0: 66; share net short among those holding a position 0.768; month PnL / leaderboard equity median 0.3649

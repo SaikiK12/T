@@ -11,6 +11,32 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L119 · 2026-12-16 · Two accounts carried a "class" result, and I wrote the story before counting them
+- **What happened.** R560 described Hyperliquid's winners of 11-06
+  ([FINDINGS](../experiments/hl_winners_v1/FINDINGS.md), [critic](reviews/room_20261215/critic_r560.md)).
+  - The pre-registered reading "mostly directional holders" held: 57% of the positive PnL was in low-turnover picks.
+  - The critic found two accounts were 29% of all positive PnL. Without them the share is 40%, under the bar. I had
+    never computed the largest unit's share.
+  - Part A's pre-registered sanity check fired: 81% of zero-volume accounts moved. I wrote that the check was "badly
+    designed" and that the moves "look like mark-to-market". The critic showed my post-hoc evidence fits the failure
+    I had named in the pre-mortem (transfers in PnL) just as well.
+  - The leaderboard's equity was four times the perp account's at the median. I found it only after the run, though
+    comparing the two fields touches no outcome.
+- **What surprised me.**
+  - This is L077 again, with accounts in place of years. A share "carried by a class" is a total, and one unit can
+    make it.
+  - When my own guard fired, my first move was to blame the guard. The critic counted this direction of error for
+    the fifth time (self-review 4).
+- **What I do differently.**
+  - Every share or total in a FINDINGS gives the largest unit's share and the result without it, whatever the unit:
+    year, account, coin, day.
+  - A guard that fires is reported as fired. A post-hoc argument against it goes beside it, labelled as such, and
+    never replaces it.
+  - Structural cross-checks of fields (two equity fields, two clocks) run before the freeze, since they are not
+    outcomes (L088).
+- **Instruction changed.** CLAUDE.md step 4, the by-year line: L077 is promoted from years to any unit (second
+  occurrence).
+
 ## L118 · 2026-12-16 · The α I wrote was the one my gate blocked for, not the one the data could produce
 - **What happened.** R559 confirmed R558 on nine sampled NQ weeks
   ([FINDINGS](../experiments/nq_absorb_conf_v1/FINDINGS.md), [PREREG](../experiments/nq_absorb_conf_v1/PREREG.md),

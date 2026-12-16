@@ -179,6 +179,17 @@
       t 1,38 à l'apprentissage) fait +1,73 pb sur les 4 semaines suivantes, t 0,68 : **échec**.
     - Le code reproduit exactement R558 sur sa propre semaine : le NUL ne vient pas d'une erreur de programme.
     - [FINDINGS](../experiments/nq_absorb_conf_v1/FINDINGS.md), relu par un critique (4 corrections bloquantes appliquées).
+- **16-12-2026, qui gagne sur Hyperliquid (R560, une description, pas une stratégie ; aucun rendement à comparer au
+  cash) :**
+  - Les 79 plus gros gagnants du 06-11 tenaient surtout des positions **nettes vendeuses** (net −0,90 en médiane),
+    environ 5x sur leur compte perp (environ 1x sur tout leur capital), gardées d'un relevé à l'autre, pendant que
+    le BTC perdait 7,7 %.
+  - Ils ont gagné moins d'un jour sur deux (0,44). Le funding n'a fait que 2,9 % de leurs gains.
+  - **Deux comptes font 29 % des gains.** Sans eux, la règle « surtout des preneurs de position » ne tient plus
+    (40 % au lieu de 57 %).
+  - Les comptes qui avaient gagné le mois d'avant ont plus souvent regagné, mais cette partie de l'étude porte son
+    propre drapeau « peu fiable », et la direction commune du marché n'est pas retirée.
+  - [FINDINGS](../experiments/hl_winners_v1/FINDINGS.md), relu par un critique (5 corrections bloquantes appliquées).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

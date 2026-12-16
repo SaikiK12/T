@@ -309,7 +309,9 @@ not to add process.
    - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
      Four of my five FAILs in R507-R525 were foreseeable this way.
    - Then freeze, run once, and read the by-year table before the headline, with the best year's share of the total:
-     a count of years ahead cannot see one year carrying the result (L077).
+     a count of years ahead cannot see one year carrying the result (L077). The same holds for any unit: every share or
+     total gives its largest unit's share (account, coin, day) and the result without it (L119: two accounts made 29%
+     of a "class" result).
    - Report costs at 1x/2x/3x, and compare with cash.
    - A null goes in with the same care as a hit.
 5. **Close: one lesson.** Add an entry to [docs/LESSONS.md](docs/LESSONS.md):

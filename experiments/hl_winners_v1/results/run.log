@@ -1,0 +1,59 @@
+PREREG sha256 466d7c195dc869840e1779daac7abb1aa82a57037e347d0fea65a98c9261102f
+inputs verified: 14
+
+== Part A: equity >= 1 M$ on 10-19; style T = month_vlm/AV on 10-19; outcome = allTime_pnl(11-06) - (10-19)
+    class    n  missing  share_win  share_win_lb  share_zero  sum_dpnl_musd  share_of_pos_dpnl  roi_median  roi_mean  roi_p10  roi_p90  turnover_median  av_median_musd
+     idle 1398       56    0.05589       0.05365      0.1326         -497.4            0.03763    -0.02419  -0.02409  -0.0403        0                0           2.681
+      T<1  444       35     0.2616         0.241     0.02445         -30.29             0.1005    -0.02345  -0.02011 -0.07489  0.06626           0.2297           2.158
+  1<=T<10  479       28     0.3902        0.3674     0.02439          83.57             0.4354    -0.01438  -0.03692  -0.2751   0.2315            3.293           2.193
+10<=T<100  273        5     0.3806        0.3736    0.003731          38.31             0.2585    -0.02965  -0.06001   -0.394   0.2759            26.13           2.217
+   T>=100   87        0     0.5517        0.5517     0.01149          61.07              0.168     0.03295  -0.01142  -0.5543   0.4205            195.4            2.81
+      all 2681      124     0.1987        0.1895     0.07861         -344.8                  1    -0.02404  -0.02905  -0.1313  0.07601                0           2.408
+
+-- persistence (found, not idle): prior = month_pnl(10-19)/AV(10-19)
+    class    n  spearman  p_win_won  n_won  p_win_lost  n_lost  p_win_won_lb  p_win_lost_lb    gap  gap_lb
+      all 1215     0.393     0.5209    574      0.2289     485        0.4975         0.2168  0.292  0.2807
+      T<1  409     0.371     0.4837    153      0.1417     120        0.4431         0.1298  0.342  0.3133
+  1<=T<10  451    0.3392     0.4917    242      0.2684     190        0.4685         0.2525 0.2233   0.216
+10<=T<100  268    0.4027     0.5242    124      0.2517     143          0.52         0.2449 0.2724  0.2751
+   T>=100   87    0.6259     0.7455     55      0.2188      32        0.7455         0.2188 0.5267  0.5267
+
+-- sanity: idle on both dates n 1274; dpnl exactly 0: 0.1358; |roi| > 1%: 0.8140  PART A UNRELIABLE
+BTC mark 2026-10-19T10:00:00Z: 82367.0 (n rows 127)
+BTC mark 2026-11-06T01:00:00Z: 76052.0 (n rows 130)
+
+== Part B: the 79 picks of 11-06
+funding rows 183092, accounts with rows 285, picks with rows 77, coins with ':' (HIP-3) 57223, time range 2026-10-07 00:00:00 .. 2026-11-06 01:00:00.095000
+leaderboard 2026-10-19 sha256 f55488439629d9fde0156a245e704adefbedad9613196fa1272ecb954ae2dfbf
+leaderboard 2026-10-20 sha256 11b5c1cc66410c12e418cc9eb8e3309bb104510a656f42847d810ab1a8cf18ea
+leaderboard 2026-10-21 sha256 7faa77197198cad9a1b9d7e6c48b75fbcb13e8031e1db5e7bad7d107961db594
+leaderboard 2026-10-22 sha256 9bfc0d923f04df6c396633c69668948819310b2435c94abb506484c7483f03b2
+leaderboard 2026-10-26 sha256 9b81696a1d095a81b3e210ddd5999479724ef464ab39359c92fad1b7f90d6d41
+leaderboard 2026-11-03 sha256 ad9e69600edb18aa9aa0f7edaa6aae41e0e0cb3f057c6cad6db19b90763c1f67
+leaderboard 2026-11-04 sha256 28d2cc4534e3a631c295a31f51d11592e774bacb0ed916a14188e09ae7d431de
+leaderboard 2026-11-05 sha256 d88624e282372e701b2b65155de2326b8e4b6c5db028d359f1a06e2cd5273533
+leaderboard 2026-11-06 sha256 a57eceb9a0055802ed54ab52e4a1164ae93b71b3dd9438c2ac52c5313e010788
+self-check ok on 0x5b5d: G 5.71182e+08, net share -0.9999, F 5.17079e+06, kept 10-19->11-06 0.8357
+      group  n  flat  sum_month_pnl_musd  share_of_pos_month_pnl  lev_med  net_share_med  abs_net_share_med  coins_med  top_share_med  btceth_med  F_share_med  U_share_med  kept_1019_1106_med  kept_1103_1106_med  hit_rate_med
+       idle  0     0                   0                       0      NaN            NaN                NaN        NaN            NaN         NaN          NaN          NaN                 NaN                 NaN           NaN
+        T<1  5     3               22.48                 0.02513    5.405             -1                  1          0         0.7616      0.7637      0.03608      -0.3399              0.8113                   1        0.4444
+    1<=T<10 31     4               476.8                  0.5481    5.311             -1                  1          8         0.4556      0.3786      0.03233         0.13              0.8909               0.992        0.3333
+  10<=T<100 27     7               252.5                  0.2919    6.004        -0.6944              0.961          8         0.3594      0.3574      0.02549      0.05792              0.4948              0.8309        0.4444
+     T>=100 16     2                 107                   0.135    2.121        -0.3008             0.6776       61.5         0.3324      0.4161      0.02767      0.02905              0.5972              0.7071        0.5556
+       T<10 36     7               499.3                  0.5732    5.311             -1                  1        7.5         0.4982      0.4084      0.03291      0.01958              0.8851              0.9922        0.3333
+ maker_like  5     0               6.074                0.007021    1.524        0.06094            0.07397        175         0.0578      0.0208      0.03127      0.07246              0.6685              0.8752        0.7778
+flat_T>=100  2     2               4.656                0.005541      NaN            NaN                NaN          0            NaN         NaN      0.02767            0                   0                 NaN        0.6111
+        all 79    16               858.8                       1    5.105        -0.8955             0.9859          8         0.4001      0.3928       0.0295      0.03581              0.7529              0.9161        0.4444
+
+-- B7 totals over the picks
+sum month_pnl 858.80 M$; sum positive 895.16 M$; sum F (all picks) 25.038 M$ of which builder dexes 4.825 M$; sum F (picks with month_pnl > 0) 26.133 M$ = 0.0292 of their month_pnl; sum U 120.78 M$; fee band -4.95 .. 74.29 M$ against sum |month_pnl| 931.53 M$
+fee_high / |month_pnl| per pick: median 0.0242, share above 0.5: 0.165
+top 0x5b5d: month 142.81 M$, AV 218.0 M$, class 1<=T<10, T 1.5, lev 4.67, net -1, coins 23, top ETH sign -1 share 0.31, F 5.171 M$, U 31.36 M$, kept 10-19->11-06 0.836
+top 0xb83d: month 116.53 M$, AV 195.2 M$, class 1<=T<10, T 2.66, lev 4.21, net -0.999, coins 30, top BTC sign -1 share 0.335, F 4.454 M$, U 28.47 M$, kept 10-19->11-06 0.754
+top 0x0242: month 35.85 M$, AV 47.5 M$, class 10<=T<100, T 27, lev nan, net nan, coins 0, top  sign 0 share nan, F 0.883 M$, U 0.00 M$, kept 10-19->11-06 nan
+top 0x87f9: month 35.44 M$, AV 113.5 M$, class T>=100, T 209, lev 2.86, net -0.991, coins 45, top BTC sign -1 share 0.47, F 1.066 M$, U 2.85 M$, kept 10-19->11-06 0.956
+top 0x7fda: month 32.93 M$, AV 47.5 M$, class 10<=T<100, T 51.7, lev 3.54, net -0.96, coins 35, top BTC sign -1 share 0.267, F 1.164 M$, U 5.63 M$, kept 10-19->11-06 0.463
+
+-- cross-checks: E / leaderboard AV median 0.2396, min 0.0000, max 1.0047, missing E 0; picks with month_pnl > 0 and flat at 11-06 01:00: 10
+kept pairs present: kept_10-19_10-22 n 52, kept_11-03_11-06 n 63, kept_10-19_11-06 n 55
+EXIT 0
