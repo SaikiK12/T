@@ -27,16 +27,16 @@
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
 | [Flux d'ordres et positionnement des traders](#flow) | 26 | 1 | 0 | 14 | 8 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 29 | 3 | 4 | 22 | 0 | 0 |
-| [Graphiques, niveaux et tendances](#charts) | 24 | 0 | 2 | 21 | 0 | 1 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
+| [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
-| [Très court terme (secondes, minutes)](#micro) | 18 | 0 | 1 | 7 | 1 | 9 |
+| [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **336** | **13** | **47** | **126** | **71** | **79** |
+| **Total** | **340** | **13** | **47** | **126** | **71** | **83** |
 
 <a id="carry"></a>
 
@@ -270,6 +270,8 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R308 | [`nagel_v1`](../../experiments/nagel_v1) | Liquidity provision after stress (M325, Nagel 2012): 1-day top-50/150 reversal only after market abs-return,… | nul |
 | R332 | [`mlrank_v3`](../../experiments/mlrank_v3) | R304's ML rankers (ridge/IC/GBM x hold 1/7 d, 24 clean features, top 150 Binance perps, API costs) re-run on… | nul |
 | R380 | [`hvrev_v1`](../../experiments/hvrev_v1) | M457: weekly 8/9/10-week reversal inside the high-volatility tercile of the top-150 Binance perps, raw and re… | nul |
+| R560 | [`hl_winners_v1`](../../experiments/hl_winners_v1) | WIN1 description: what Hyperliquid's most profitable accounts hold and do. Part A: every account with equity… | enregistré |
+| R561 | [`okx_leads_v1`](../../experiments/okx_leads_v1) | WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fi… | enregistré |
 
 <a id="charts"></a>
 
@@ -303,6 +305,7 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R336 | [`levels_mexc0_v1`](../../experiments/levels_mexc0_v1) | R333's frozen level model (M412) re-priced on MEXC's zero-fee perps: 55 coins 0/0 on all five contract snapsh… | partiel |
 | R337 | [`levels_lighter_v1`](../../experiments/levels_lighter_v1) | R333's level model (M412) on Lighter's own hourly prices and funding at its measured $1k book cost (fee 0): 9… | nul |
 | R372 | [`orb_index_v1`](../../experiments/orb_index_v1) | M206 NAS100 common-parent OR30 with VWAP and volume: 4 fixed accounts x 1x/2x/3x conditional funded bar costs | enregistré |
+| R563 | [`llm_replay_v1`](../../experiments/llm_replay_v1) | Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07… | enregistré |
 
 <a id="calendar"></a>
 
@@ -390,6 +393,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R555 | [`lst_fwd_v1`](../../experiments/lst_fwd_v1) | GE1 forward: R553's BNSOL/SOL -30/0 resting quote (imported unchanged) read forward on Binance public daily 1… | enregistré |
 | R558 | [`nq_absorb_v1`](../../experiments/nq_absorb_v1) | Reel 26's absorption at key levels on NQ: one week of CME NQZ6 tbbo (Databento, 2026-11-30..12-04, bought wit… | enregistré |
 | R559 | [`nq_absorb_conf_v1`](../../experiments/nq_absorb_conf_v1) | R558's 15-minute absorption fade (W 10 s, 99th pct, 3x shown, MNQ 1 s taker) on nine unseen 2026 NQ weeks (Da… | enregistré |
+| R562 | [`nq_round_v1`](../../experiments/nq_round_v1) | RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls,… | enregistré |
 
 <a id="vaults"></a>
 

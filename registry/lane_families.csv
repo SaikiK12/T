@@ -335,3 +335,7 @@ lst_fwd_v1,micro
 borrow_carry_v1,carry
 nq_absorb_v1,micro
 nq_absorb_conf_v1,micro
+hl_winners_v1,xsec
+okx_leads_v1,xsec
+nq_round_v1,micro
+llm_replay_v1,charts

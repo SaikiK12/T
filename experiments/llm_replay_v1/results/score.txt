@@ -1,0 +1,16 @@
+R563 score: 72 trade orders (44 filled), 475 calls, 81 steps, 12 weeks
+H1 net R per filled trade at 1x: -0.011 (week SE 0.128, t -0.08, p 0.5320, Holm 1.0000)
+H2 mirror X per order (exits as set at entry): -0.021R (p up 0.6592, Holm 1.0000; p down 0.3411)
+H3 calls X (fixed exit, gross): +0.009R over 475 (p up 0.3945, Holm 1.0000; p down 0.6057)
+calls market-neutral (the day's mean move removed): +0.056R (p up 0.0085, descriptive)
+managed mirror X (descriptive): -0.018R; momentum's X on my orders +0.016R; my direction = momentum's 0.90
+net per day of capital: 1x -0.54 bp, 2x -1.57 bp, 3x -2.59 bp (EUR -0.11/day on 2,000; cash +1.13 bp, EUR 0.23)
+X without the best week (6): -0.053R; best trade share of winning R 0.24
+trade net R: hit 0.41, mean win +0.73, mean loss -0.52, skew +1.55, best +3.14, worst -1.04
+months (capital %): 2026-07: -1.71, 2026-08: +2.78, 2026-09: -1.53; best month share -6.00; max drawdown -4.75%
+always long +0.146R, always short -0.098R (gross); my longs 0.56 of orders
+selection (no management, against the step's other cards): -0.071R
+by style: revert n 1 net -0.19R X -0.25; trend n 71 net -0.00R X -0.02
+calls by confidence: 1 n 412 X +0.022; 2 n 63 X -0.079
+learning (descriptive): slope of X on step +0.0001R per step
+VERDICT (trading): NULL; calls: none

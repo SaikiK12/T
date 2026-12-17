@@ -208,6 +208,22 @@
     le taux d'un chemin sans dérive.
   - Restent ouverts : la version maker (M232, il faut la profondeur du carnet), d'autres barrières, d'autres places.
   - [FINDINGS](../experiments/nq_round_v1/FINDINGS.md), relu par un critique (6 corrections bloquantes appliquées).
+- **17-12-2026, je trade moi-même à l'aveugle (R563, NULL) :** 81 jours de juillet à septembre 2026 sur des perps
+  Binance masqués, une décision par jour, comme en direct.
+  - **Rendement :** −0,54 pb par jour à 1x (−0,11 € par jour sur 2 000 €), contre +1,13 pb pour le cash ; −0,46 % du
+    capital en 86 jours. Une semaine (+4,71 %) ou un seul trade (+3,14 %) pèse plus que le total ; sans l'un ou
+    l'autre, la perte va de 3,6 à 5,2 %.
+  - **Prédiction :** mes appels ne prédisent pas la direction (+0,009 R par appel, p 0,39), alors que « toujours
+    long » faisait +0,23 R.
+    - Une relecture après le score, sans valeur de test, retire le mouvement commun du jour : +0,056 R par appel.
+    - Un simple momentum 7 jours fait +0,034 R sur les mêmes cartes, et l'écart n'est pas significatif (p 0,19).
+    - La sélection de mes trades, elle, est négative (−0,071 R).
+  - **Le reste :**
+    - Mes appels confiants n'ont pas fait mieux.
+    - Les 16 shorts ont perdu (−0,20 R en moyenne).
+    - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
+  - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
+  - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

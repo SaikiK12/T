@@ -106,3 +106,28 @@ Three blocking items, all applied before the freeze:
   prices of October and December (deleting the line would hide a fact I hold), with a market-neutral calls measure and
   a reading rule added against it. Minor items applied (forecasts recomputed after a new power run, funding not
   scaled at 2x/3x, days per day conservative, post-look exclusion of MSTR and NVDA disclosed).
+
+## R563 FINDINGS critic (Haiku, 2026-12-17, after the score): 16 major, 21 minor; every number reproduced
+- Verdicts confirmed under PREREG.md:160-164: trading NULL, calls none (Holm 1.0 on H1-H3; H2 lower tail 0.34).
+- Checked myself before applying (`results/post_score.txt:59-69`, lines added after the critic):
+  - the market-neutral line's week-clustered t p, 0.026;
+  - confidence 2 at SE 0.077;
+  - the 123 calls against momentum carry the whole difference with momentum (p 0.195), identical on the 352 others;
+  - without the best trade, skew +0.90 and mean −0.084 R;
+  - mine +0.003 R against my orders' mirror +0.045 R;
+  - the time caps (71 at 120 h, 1 at 48 h, in orders.jsonl);
+  - H3 SE 0.033.
+- Applied:
+  - The descriptive line is renamed as a re-definition after the score, with always long +0.230 R beside it, both
+    p-values (exact flip 0.0085, t 0.026, neither multiplicity-corrected) and week 6's share of 46%.
+  - Selection −0.071 R is stated as disagreeing with it.
+  - "Momentum explains most" is replaced by the contrarian subset.
+  - The confidence gap is given with its SE.
+  - "A NULL bounds q at 0.60-0.65" is replaced by the estimate q ≈ 0.51 (0.43-0.58), flagged as approximate.
+  - Unmeasured regime and fill stories are removed. The crowding lesson rested on one revert trade.
+  - Omissions added: the trade count against the design (72 orders against about 200), the no-skill net (+0.023 R),
+    style, managed X, funding not multiplied, the 7% day-count caveat, the leak rule not triggered, 11 cards removed,
+    and the metrics on disk before the first step.
+  - LESSONS L121 and STATUS were re-worded the same way.
+- Process note: L121, STATUS and CLAUDE.md were edited before the critic read the page, against "the critic reads the
+  table before any conclusion is written". They were corrected the same hour, before any commit.

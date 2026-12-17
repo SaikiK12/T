@@ -11,6 +11,40 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L121 · 2026-12-17 · Trading as myself, my reading was momentum with noise, and I had dropped the test that would show it
+- **What happened.** The owner asked me to trade old data as if live ("c'est toi qui trade… vois ensuite si t'as été
+  positif"). R563: 81 daily steps on masked Binance perps, July-September 2026
+  ([FINDINGS](../experiments/llm_replay_v1/FINDINGS.md)).
+  - **Trading: NULL.** −0.54 bp a day at 1x against cash +1.13. One week made +4.71% of capital against a total of
+    −0.46%, and one trade made +3.14%.
+  - **Calls: none.** With the day's common move removed, my calls earned +0.056 R. That is descriptive, read after the
+    score. A plain 7-day momentum call earned +0.034 R on the same cards, and the difference has p 0.19.
+  - **Confidence and contrarian calls.** My confidence-2 calls were not better than my confidence-1 calls (−0.055 R
+    against +0.073 R market-neutral, a gap of 1.6 SE). The selection of the coins I traded was negative (−0.071 R).
+    My notes told a crowding or squeeze story at nearly every step.
+  - **Two engine faults, both found by running the engine.**
+    - The presence of open-interest data in the raw files marked which coins would later be listed. It was found and
+      refetched before the freeze.
+    - A halted contract printed flat zero-volume bars and passed `alive`. It was fixed by amendment 1 before step 4.
+- **What surprised me.**
+  - The judgment I added over the rule did not add anything measurable.
+    - Where I went with momentum (352 calls), my call was momentum's call.
+    - Where I went against it (123 calls), I gained +0.043 R a call over it, p 0.19.
+    - Where I felt sure, I did no better.
+    - The stories in my notes were fluent, and the score shows they did not predict.
+  - My first FINDINGS draft read the after-score line as a result ("my calls rank the cards"), and it read a 1.6 SE
+    confidence gap as "the market disagreed". The critic marked 16 items major, and most of them
+    made the story cleaner (L051, L053 again).
+  - Before the freeze I dropped the one test that could separate me from momentum. Its statistic was not symmetric
+    under a sign flip. I removed it instead of rebuilding it (a per-call difference of market-neutral X, flipped by
+    week, is symmetric). So the question the owner cares about, whether my reading beats a rule, has no test.
+- **What I do differently.**
+  - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in a
+    form that is valid under the null. A test dropped for a technical flaw is rebuilt, not removed.
+  - An "alive" or "listed" filter reads traded volume, not the presence of bars or of a data field.
+- **Instruction changed.** CLAUDE.md step 4, the data-field bullet (a bar is not a trade) and one sentence on judgment
+  tests. RPLAY2 goes in the register with the rebuilt contrast.
+
 ## L120 · 2026-12-16 · Every payer I kept is short convexity, and my yardstick chose that shape
 - **What happened.** The owner wrote that I had fixed on regular gains and dropped strategies with big gains for small
   losses, which are less predictable, and that I must still try to predict. Then: predict absorptions and the

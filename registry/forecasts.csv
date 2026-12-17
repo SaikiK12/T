@@ -217,3 +217,9 @@ F218,forecast,R563-predicts,2026-12-17,R563 calls verdict PREDICTS,0.09,experime
 F219,forecast,R563-x-positive,2026-12-17,R563 mean mirror X of my trade orders > 0 (any p),0.57,experiments/llm_replay_v1/PREREG.md,,"0.5 under no skill, ~0.85 with an edge"
 F220,forecast,R563-net-positive,2026-12-17,R563 net per day of capital at 1x > 0,0.5,experiments/llm_replay_v1/PREREG.md,,trailing exits on trends lift the net with no skill; revert trades and costs pull it down
 F221,forecast,R563-harm,2026-12-17,R563 trading verdict HARM,0.04,experiments/llm_replay_v1/PREREG.md,,false-alarm rate 3-5%
+F222,resolve,R563-pass,2026-12-17,,,experiments/llm_replay_v1/FINDINGS.md,0,"trading verdict NULL: H1 -0.011 R (t -0.08), H2 X -0.021 R (p up 0.66)"
+F223,resolve,R563-predicts,2026-12-17,,,experiments/llm_replay_v1/FINDINGS.md,0,"calls verdict none: H3 X +0.009 R (p up 0.39, Holm 1.0)"
+F224,resolve,R563-x-positive,2026-12-17,,,experiments/llm_replay_v1/FINDINGS.md,0,mean mirror X of trade orders -0.021 R
+F225,resolve,R563-net-positive,2026-12-17,,,experiments/llm_replay_v1/FINDINGS.md,0,net per day of capital at 1x -0.54 bp (cash +1.13)
+F226,resolve,R563-harm,2026-12-17,,,experiments/llm_replay_v1/FINDINGS.md,0,"H2 lower tail p 0.34, not HARM"
+F227,forecast,RPLAY2-contrast,2026-12-17,"RPLAY2, if run: my calls minus 7-day momentum (market-neutral mirror X) > 0 at one-sided p 0.05",0.1,docs/reviews/open_questions.md,,R563 descriptive +0.022 R (p 0.19); charts family 0 of 21; no named mechanism
