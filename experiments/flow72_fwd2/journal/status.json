@@ -1,12 +1,12 @@
 {
- "last_hour": "2026-12-17T21:00:00+00:00",
+ "last_hour": "2026-12-17T22:00:00+00:00",
  "days_scored": 77,
  "short_now": {
   "tvc": [
    "1000PEPEUSDT",
    "EVAAUSDT",
-   "MSTRUSDT",
    "QQQUSDT",
+   "SOXSUSDT",
    "TQQQUSDT",
    "TSLAUSDT"
   ],
@@ -14,16 +14,16 @@
    "BTCUSDT",
    "DRAMUSDT",
    "EDENUSDT",
+   "EVAAUSDT",
    "RIVERUSDT",
-   "STRKUSDT",
    "TQQQUSDT"
   ],
   "t4": [
    "BTCUSDT",
    "DRAMUSDT",
-   "HYPEUSDT",
+   "ETHUSDT",
    "NVDAUSDT",
-   "STRKUSDT",
+   "RIVERUSDT",
    "TQQQUSDT"
   ]
  },
