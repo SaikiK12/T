@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-17T18:00:00+00:00",
+ "last_scored_hour": "2026-12-17T19:00:00+00:00",
  "days_ticketed": 77,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.7024570578950013,
+  "market_mean_apr_now": -0.705830825891286,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
@@ -85,7 +85,7 @@
     "apr": 0.13492833120835712
    }
   ],
-  "market_mean_apr_now": -1.0453715823866012,
+  "market_mean_apr_now": -1.0532741218779367,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
