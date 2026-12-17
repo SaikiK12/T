@@ -70,3 +70,5 @@ experiments/stable_failure_v1/results/probe/
 experiments/pendle_pt_fix_v1/results/raw/
 # R554 caches its DEX reads in results/raw/ (kept as raw.tar.gz after the run)
 experiments/pendle_exit2_v1/results/raw/
+# R562: rebuilt by the frozen command from pinned inputs (FINDINGS.md:4-5); not committed
+experiments/nq_round_v1/results/events.csv.gz
