@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-16T23:00:00+00:00",
+ "last_scored_hour": "2026-12-17T00:00:00+00:00",
  "days_ticketed": 77,
  "BIN": {
   "coverage": {
@@ -7,21 +7,21 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6440774493732837,
+  "market_mean_apr_now": -0.6300732997915172,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1664962054298182,
+    "apr": 1.1164839056194373,
+    "spot": false
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.8676682582881767,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.24332116529573494,
-    "spot": false
-   },
-   {
-    "symbol": "RIVERUSDT",
-    "apr": 0.18744088279466573,
+    "apr": 0.24755881507492936,
     "spot": false
    },
    {
@@ -30,8 +30,8 @@
     "spot": false
    },
    {
-    "symbol": "NBISUSDT",
-    "apr": 0.12379826672258787,
+    "symbol": "RIVERUSDT",
+    "apr": 0.15542308146298942,
     "spot": false
    }
   ],
@@ -78,23 +78,28 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1677566600944072
+    "apr": 1.1173866589767083
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.18481166416677297
+    "apr": 0.15293499865947524
    }
   ],
-  "market_mean_apr_now": -0.903340233904404,
+  "market_mean_apr_now": -0.8734623767902162,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1677566600944072,
+    "apr": 1.1173866589767083,
+    "spot": true
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.8648066655344641,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.18481166416677297,
+    "apr": 0.15293499865947524,
     "spot": true
    },
    {
@@ -105,11 +110,6 @@
    {
     "symbol": "EVAAUSDT",
     "apr": 0.10949999723379733,
-    "spot": true
-   },
-   {
-    "symbol": "NEARUSDT",
-    "apr": 0.0947783315587003,
     "spot": true
    }
   ],
@@ -156,7 +156,7 @@
    "avg_open": 2.0316091954022992,
    "ann": 0.07656746107876833,
    "sharpe": 4.644659406168059,
-   "t_nw": 1.8473276202716087,
+   "t_nw": 1.847327620271609,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 50,

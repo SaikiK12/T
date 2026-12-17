@@ -1,12 +1,12 @@
 {
- "last_hour": "2026-12-17T00:00:00+00:00",
+ "last_hour": "2026-12-17T01:00:00+00:00",
  "days_scored": 77,
  "short_now": {
   "tvc": [
+   "BNBUSDT",
    "EVAAUSDT",
    "MSTRUSDT",
    "QQQUSDT",
-   "SOXLUSDT",
    "TQQQUSDT",
    "TSLAUSDT"
   ],
@@ -82,7 +82,7 @@
   },
   "ann": -3.0088132433701453,
   "sharpe": -1.8862074931449069,
-  "t_nw": -0.8546592270198664,
+  "t_nw": -0.8546592270198665,
   "max_dd": 0.8359762778199624,
   "prereg": {
    "pass_now": false,
