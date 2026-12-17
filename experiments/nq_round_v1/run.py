@@ -212,9 +212,11 @@ def trades_for_week(d, wk, count_only=False):
             if not beyond:
                 specs.append(("absorb_10_10", i, ns[i] + ABS_W_NS + LAT_NS, L, dirn, {"vol": vol}))
         counts[(g, "absorb_candidates")] = sum(1 for x in ab if not x[5])
+        counts[(g, "entry_after_data")] = 0
         for c, i, t_in, L, dirn, extra in specs:
             e = entry_row(ns, t_in)
             if e >= len(ns) - 1:
+                counts[(g, "entry_after_data")] += 1        # no row left to exit on: counted, not traded
                 continue
             leg, s, T = CELLS[c]
             if leg == "cross":
@@ -268,6 +270,13 @@ def diff_t(r, p):
         return np.nan, np.nan, np.nan, len(dd)
     se = dd.std(ddof=1) / np.sqrt(len(dd))
     return dd.mean(), se, dd.mean() / se, len(dd)
+
+
+def one_sided_p(t, days):
+    """One-sided p of a day-paired difference's t, Student t with days - 1 degrees of freedom."""
+    if not (np.isfinite(t) and days >= 2):
+        return np.nan
+    return float(sst.t.sf(t, days - 1))
 
 
 def add_returns(ev):
@@ -348,6 +357,11 @@ def main():
         rows += ev
         counts[wk] = cnt | {("all", "instruments"): ninst, ("all", "prints"): len(d)}
         print(wk, {f"{g}:{k}": v for (g, k), v in cnt.items() if g in ("round", "p13")}, "instruments", ninst, flush=True)
+    tot = pd.DataFrame({wk: pd.Series(c) for wk, c in counts.items()}).sum(axis=1).unstack()
+    tot = tot.drop(index="all", errors="ignore").dropna(axis=1, how="all")
+    tot["cross_firing_rate"] = tot.breaks / tot.touches
+    print("\ncounts over all weeks per grid (touches, cross events, absorb candidates, entries after the data end):\n"
+          + tot.to_string(), flush=True)
     ev = pd.DataFrame(rows)
     ev = absorb_filter(ev)
     cnt = ev.groupby(["cell", "grid"]).size().unstack()
@@ -360,7 +374,7 @@ def main():
     ev = add_returns(ev)
     ev.to_csv(OUT / "events.csv.gz", index=False)
     stats = pd.DataFrame([cell_stats(ev, c) for c in CELLS])
-    stats["diff_p_one_sided"] = [float(sst.norm.sf(t)) if np.isfinite(t) else np.nan for t in stats.diff_t]
+    stats["diff_p_one_sided"] = [one_sided_p(t, n) for t, n in zip(stats.diff_t, stats.diff_days)]
     sec = stats.cell.isin(SECONDARY)
     stats.loc[sec, "diff_p_holm"] = holm(stats.loc[sec, "diff_p_one_sided"].values)
     stats.to_csv(OUT / "summary.csv", index=False)

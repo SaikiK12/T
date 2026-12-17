@@ -112,6 +112,12 @@ class Decision(unittest.TestCase):
         self.assertAlmostEqual(se, 1 / np.sqrt(3))
         self.assertEqual(n, 3)
 
+    def test_one_sided_p_student(self):
+        # df 2: F(t) = 1/2 + t / (2 sqrt(2 + t^2)), so sf(2) = 1/2 - 1/sqrt(6)
+        self.assertAlmostEqual(R.one_sided_p(2.0, 3), 0.5 - 1 / np.sqrt(6))
+        self.assertTrue(np.isnan(R.one_sided_p(2.0, 1)))
+        self.assertTrue(np.isnan(R.one_sided_p(np.nan, 30)))
+
     def test_day_t(self):
         m, se, t = R.day_t([1.0, 3.0, 2.0], [1, 1, 2])   # resid -1, 1 (day 1 sum 0), 0 -> se 0 -> t nan
         self.assertAlmostEqual(m, 2.0)

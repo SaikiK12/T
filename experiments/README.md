@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (261)
+## Other registered rounds (done, registered or planned) (262)
 
+- **[nq_round_v1](nq_round_v1/)** R562, REGISTERED PENDING, 5 trials. RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls, as first passages net of an MNQ round trip? Primary fade_20_20 vs the half-step grid (day-paired diff and day-clustered net); secondaries fade_10_10, fade_5_20, cross_7_17, absorb_10_10 (Holm); ten held NQ tbbo weeks, a pilot ([PREREG](nq_round_v1/PREREG.md))
 - **[okx_leads_v1](okx_leads_v1/)** R561, REGISTERED PENDING, 14 trials. WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fixed take-profit bands, hold, leverage; mscore) predict its accumulated pnl ratio after it (to 2026-12-15, OKX UTC+8 day rows) or its being gone? The 247 leads of the 10-26 snapshot; T1 persistence, T2 seven features Holm, T3 gone, T4 three sets with gone bounds, D method shares ([PREREG](okx_leads_v1/PREREG.md), [FINDINGS](okx_leads_v1/FINDINGS.md))
 - **[hl_winners_v1](hl_winners_v1/)** R560, REGISTERED PENDING, 4 trials. WIN1 description: what Hyperliquid's most profitable accounts hold and do. Part A: every account with equity >= 1 M$ on 10-19, turnover class measured on 10-19, outcome allTime_pnl(11-06) - allTime_pnl(10-19), persistence against the prior month; Part B: the 79 picks of 11-06 (books at snapshot hours, leverage, direction, concentration, holding from 10-19/10-22/11-03/11-06 books, October userFunding, fee band, day hit rate). Held pre-seal data plus a userFunding pull ending 11-06 01:30Z ([PREREG](hl_winners_v1/PREREG.md), [FINDINGS](hl_winners_v1/FINDINGS.md))
 - **[nq_absorb_conf_v1](nq_absorb_conf_v1/)** R559, REGISTERED PENDING, 54 trials. R558's 15-minute absorption fade (W 10 s, 99th pct, 3x shown, MNQ 1 s taker) on nine unseen 2026 NQ weeks (Databento tbbo, Jan-Sep, systematic draw seed 559 within the owner's 47.22 USD cap); gate: n >= 20, net >= 0.5 bp, day-clustered t >= 2.24, day sign flip on the net <= 0.0125 and exact week sign flip <= 0.05; PROMISING if 3 of 5 band cells agree; split-sample optimisation of 54 configurations (5 weeks to choose, 4 to validate at day t >= 1.96, day flip <= 0.025) ([PREREG](nq_absorb_conf_v1/PREREG.md), [FINDINGS](nq_absorb_conf_v1/FINDINGS.md))
@@ -371,9 +372,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (1)
+## Unregistered folders (0)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
-
-- **[nq_round_v1](nq_round_v1/)** No registry row; scope unclassified.
