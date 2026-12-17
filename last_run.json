@@ -1,1 +1,1 @@
-{"utc": "2026-12-17T08:59:47.237904+00:00", "funding_rows": 672, "candle_rows": 1543, "book_rows": 362, "failed": ["XCU-USD_UM_XPERP-311219 funding", "XPD-USD_UM_XPERP-311219 funding", "XPT-USD_UM_XPERP-311219 funding"], "instruments": 274, "spot_pairs": 133}
+{"utc": "2026-12-17T19:28:13.600945+00:00", "funding_rows": 410, "candle_rows": 0, "book_rows": 362, "failed": [], "instruments": 274, "spot_pairs": 133}
