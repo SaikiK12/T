@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-17T00:00:00+00:00",
+ "last_scored_hour": "2026-12-17T01:00:00+00:00",
  "days_ticketed": 77,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6300732997915172,
+  "market_mean_apr_now": -0.6337104762147343,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
@@ -81,11 +81,15 @@
     "apr": 1.1173866589767083
    },
    {
+    "symbol": "PIEVERSEUSDT",
+    "apr": 0.8648066655344641
+   },
+   {
     "symbol": "RIVERUSDT",
     "apr": 0.15293499865947524
    }
   ],
-  "market_mean_apr_now": -0.8734623767902162,
+  "market_mean_apr_now": -0.882176027667253,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
@@ -156,7 +160,7 @@
    "avg_open": 2.0316091954022992,
    "ann": 0.07656746107876833,
    "sharpe": 4.644659406168059,
-   "t_nw": 1.847327620271609,
+   "t_nw": 1.8473276202716087,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 50,

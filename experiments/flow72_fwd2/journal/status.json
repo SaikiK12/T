@@ -1,5 +1,5 @@
 {
- "last_hour": "2026-12-17T01:00:00+00:00",
+ "last_hour": "2026-12-17T02:00:00+00:00",
  "days_scored": 77,
  "short_now": {
   "tvc": [
@@ -20,11 +20,11 @@
   ],
   "t4": [
    "BNBUSDT",
-   "BTCUSDT",
-   "DOGEUSDT",
+   "DRAMUSDT",
    "ETHUSDT",
-   "RIVERUSDT",
-   "XRPUSDT"
+   "KORUUSDT",
+   "STRKUSDT",
+   "XAGUSDT"
   ]
  },
  "A": {
@@ -82,7 +82,7 @@
   },
   "ann": -3.0088132433701453,
   "sharpe": -1.8862074931449069,
-  "t_nw": -0.8546592270198665,
+  "t_nw": -0.8546592270198664,
   "max_dd": 0.8359762778199624,
   "prereg": {
    "pass_now": false,
