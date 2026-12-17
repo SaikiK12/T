@@ -1,21 +1,21 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-16T01:02:32.667478+00:00",
+ "updated": "2026-12-17T01:01:15.962825+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 1.014
+  "lighter": 1.007
  },
  "data": {
-  "lighter": {
-   "files": 195,
+  "mexc": {
+   "files": 117,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "mexc": {
-   "files": 117,
+  "lighter": {
+   "files": 195,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -149,16 +149,16 @@
     "spread_in": 0.0748
    }
   ],
-  "scored_days": 54,
+  "scored_days": 55,
   "late_days": 18,
-  "total": 5.81952000000001e-05,
-  "total_2x": -0.003241804799999999,
-  "total_3x": -0.006541804799999999,
-  "total_close": 0.0011728838000000003,
-  "nw_t": 0.024906689592787926,
+  "total": -0.0006595221999999999,
+  "total_2x": -0.003959522199999999,
+  "total_3x": -0.007259522199999999,
+  "total_close": 0.00045516640000000026,
+  "nw_t": -0.29475612739965473,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-16"
+ "last_day": "2026-12-17"
 }

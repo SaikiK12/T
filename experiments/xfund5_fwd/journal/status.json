@@ -1,18 +1,18 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-16T01:21:40.871168+00:00",
+ "updated": "2026-12-17T01:19:44.073947+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 1.007,
+  "binance": 0.999,
+  "gate": 0.905,
   "hyperliquid": 0.989,
   "mexc": 1.0,
-  "kucoin": 0.997
+  "kucoin": 1.0
  },
  "data": {
-  "mexc": {
-   "files": 520,
+  "kucoin": {
+   "files": 633,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -23,18 +23,8 @@
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "FARTCOIN",
-    "RDNT",
-    "ZRO"
-   ]
-  },
-  "kucoin": {
-   "files": 633,
+  "mexc": {
+   "files": 520,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -47,6 +37,16 @@
     "AERGOUSDT",
     "BDXNUSDT",
     "SXPUSDT"
+   ]
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 3,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "ICP",
+    "STRAX",
+    "STRK"
    ]
   }
  },
@@ -142,12 +142,6 @@
     "spread_in": 2.1808
    },
    {
-    "coin": "MEMEUSDT",
-    "long": "mexc",
-    "short": "hyperliquid",
-    "spread_in": 1.5191
-   },
-   {
     "coin": "ZETAUSDT",
     "long": "kucoin",
     "short": "gate",
@@ -176,18 +170,24 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 1.7333
+   },
+   {
+    "coin": "LYNUSDT",
+    "long": "mexc",
+    "short": "kucoin",
+    "spread_in": 4.2042
    }
   ],
-  "scored_days": 35,
+  "scored_days": 36,
   "late_days": 2,
-  "total": 0.0164479969,
-  "total_2x": 0.0144179969,
-  "total_3x": 0.0123879969,
-  "total_close": 0.014084621799999999,
-  "nw_t": 3.5425482268054522,
+  "total": 0.0171664218,
+  "total_2x": 0.0149264218,
+  "total_3x": 0.0126864218,
+  "total_close": 0.0146705717,
+  "nw_t": 3.739780589710485,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-16"
+ "last_day": "2026-12-17"
 }

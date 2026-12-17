@@ -171,3 +171,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-16T01:12:00Z,2026-12-16,A,enter,EWYUSDT,binance,gate,2.878868,false,ontime,117.79,117.83,116.905,116.925
 2026-12-16T01:12:00Z,2026-12-16,A,enter,BTWUSDT,binance,gate,1.828179,false,ontime,3.2219,3.218046,3.2482,3.2427145
 2026-12-16T01:12:00Z,2026-12-16,A,enter,EDENUSDT,gate,binance,1.733297,false,ontime,0.0563,0.05639,0.054555,0.054635
+2026-12-17T01:10:24Z,2026-12-17,A,exit,MEMEUSDT,mexc,hyperliquid,1.519126,false,ontime,0.0003316,0.000332,0.00032705,0.000326
+2026-12-17T01:10:24Z,2026-12-17,A,enter,LYNUSDT,mexc,kucoin,4.204226,false,ontime,0.00145,0.00132,0.001395,0.00132
