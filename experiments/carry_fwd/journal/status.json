@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-17T03:00:00+00:00",
+ "last_scored_hour": "2026-12-17T04:00:00+00:00",
  "days_ticketed": 77,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6425675175133014,
+  "market_mean_apr_now": -0.6475305442572621,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1164839056194373,
+    "apr": 1.0578150220680982,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.8676682582881767,
+    "apr": 0.8195198946729458,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.24755881507492936,
+    "apr": 0.2714736144601678,
     "spot": false
    },
    {
     "symbol": "SKHYNIXUSDT",
-    "apr": 0.1630454968593161,
+    "apr": 0.17945954755608304,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.15542308146298942,
+    "apr": 0.14360438096749326,
     "spot": false
    }
   ],
@@ -74,36 +74,36 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.10949999723379733
+    "apr": 0.10390333071957988
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1173866589767083
+    "apr": 1.0584999900796297
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.8648066655344641
+    "apr": 0.8168699968033859
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.15293499865947524
+    "apr": 0.14149833121943328
    }
   ],
-  "market_mean_apr_now": -0.9030447572187013,
+  "market_mean_apr_now": -0.9168684085478518,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 1.1173866589767083,
+    "apr": 1.0584999900796297,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.8648066655344641,
+    "apr": 0.8168699968033859,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.15293499865947524,
+    "apr": 0.14149833121943328,
     "spot": true
    },
    {
@@ -113,7 +113,7 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.10949999723379733,
+    "apr": 0.10390333071957988,
     "spot": true
    }
   ],
