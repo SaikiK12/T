@@ -207,3 +207,8 @@ F208,void,R562-convex-v2,2026-12-17,,,experiments/nq_round_v1/PREREG.md,,second 
 F209,void,R562-cross-v2,2026-12-17,,,experiments/nq_round_v1/PREREG.md,,second critic before the freeze: the reason cited a path quantity of the superseded count run; replaced by F211
 F210,forecast,R562-convex-v3,2026-12-17,"R562 fade_5_20, round grid: mean net at 1x > 0",0.06,experiments/nq_round_v1/PREREG.md,,"grosses 10 delta bp; net >= 0 needs delta >= 0.054, pi about 0.06"
 F211,forecast,R562-cross-v3,2026-12-17,R562 cross_7_17: round minus half-step diff > 0 (any t),0.5,experiments/nq_round_v1/PREREG.md,,Osler FX runs (SR150:677-678) vs R246 crypto reversals; no NQ evidence either way
+F212,resolve,R562-mechanism-v2,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,0,"primary NULL: diff -0.12 bp (day t -0.72), net 1x -0.41 bp (t -5.38)"
+F213,resolve,R562-promising-v2,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,0,primary NULL
+F214,resolve,R562-convex-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,0,fade_5_20 net 1x -0.53 bp (t -12.8)
+F215,resolve,R562-cross-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,1,cross_7_17 diff +0.05 bp (t 0.10)
+F216,erratum,R562-cross-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,1,"F215's note: t is 0.57 (diff +0.054 bp, SE 0.096), not 0.10 (the SE was read as the t); outcome unchanged"

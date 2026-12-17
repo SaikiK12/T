@@ -199,6 +199,15 @@
     correction Holm. 94 % des leads actifs renforcent une position perdante ; 2 sur 76 ont un profil tendance.
   - Les quatre prévisions (F184-F187) sont fausses ; Brier 0,179 sur 78.
   - [FINDINGS](../experiments/okx_leads_v1/FINDINGS.md), relu par un critique (6 corrections bloquantes appliquées).
+- **17-12-2026, les chiffres ronds du NQ (R562, NULL) :** sur dix semaines de ticks NQ 2026 (déjà lues pour un autre
+  signal), un niveau multiple de 50 points ne se retourne pas plus qu'un niveau témoin décalé de 25.
+  - Fade ±20 points : −0,41 bp net par trade (t −5,4) ; écart rond − témoin −0,12 bp (t −0,71), soit un avantage de
+    probabilité δ entre −0,028 et +0,013 (l'analogie d'Osler en FX, 0,045, est exclue).
+  - Les touches d'un niveau rond le traversent de 5 points un peu plus souvent (0,810 contre 0,79-0,80), mais ni le
+    fade ni le suivi après la cassure ne paient ni ne battent le témoin ; les deux cellules convexes ne dépassent pas
+    le taux d'un chemin sans dérive.
+  - Restent ouverts : la version maker (M232, il faut la profondeur du carnet), d'autres barrières, d'autres places.
+  - [FINDINGS](../experiments/nq_round_v1/FINDINGS.md), relu par un critique (6 corrections bloquantes appliquées).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la

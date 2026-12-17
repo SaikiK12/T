@@ -80,3 +80,14 @@ Three blocking items, all applied before the freeze:
   printed; UTC day and the one-sided "beyond" are stated; forecasts recomputed (F196-F199 voided, F204-F207); R246's
   "every year" is 2021-23; Osler's gap is an analogy for δ, not the bar's basis.
 - Checked myself: buys at the ask 89.7%, sells at the bid 89.6% on the 01-05 week.
+
+## R562 FINDINGS critic (Haiku, 2026-12-17), after the run
+- Verified by the critic: the NULL follows the frozen rule; the paired diff (−0.1174, SE 0.1642) and the paired hit
+  difference (−0.0043, SE 0.0109) reproduced from `results/events.csv.gz`; the week table and the δ arithmetic hold.
+- Blocking, all applied: (1) cross_7_17's t is 0.57, not 0.10 (I read the SE as the t; erratum row F216);
+  (2) "closed" limited to ±20 points, 1 s taker entry, the ten seen weeks; (3) "no round effect at all" contradicted
+  the round firing rate 0.810 against 0.79-0.80, reworded; (4) the absorption diff is post hoc and Holm 1.0, not a
+  direction; (5) the pooled gross difference is +0.12 bp against the paired −0.12, both within about one SE, now
+  stated; (6) a per-trade net was set beside cash per day, now "not computed as a net per day" with the reason.
+- Minor, applied: t −0.71 not −0.72; the interval with t(49) 2.01; break-even hit rates written (0.24-0.27 and
+  0.34-0.37); "largest week" is by net loss; drops are data end, roll or no quote; Osler's FX measure named.
