@@ -342,3 +342,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-12T00:40:34Z,2026-12-12,B,enter,NMRUSDT,binance,kucoin,0.567161,false,ontime,8.085,8.083,7.912,7.9095
 2026-12-14T00:40:48Z,2026-12-14,B,exit,ACEUSDT,kucoin,binance,0.915014,false,ontime,0.07157,0.07187,0.07168,0.07182
 2026-12-14T00:40:48Z,2026-12-14,B,enter,EULUSDT,binance,kucoin,0.544947,false,ontime,0.7571,0.758,0.7736,0.773
+2026-12-17T00:41:09Z,2026-12-17,B,exit,EVAAUSDT,binance,kucoin,0.873217,false,ontime,0.4944,0.4955,0.48835,0.4894
+2026-12-17T00:41:09Z,2026-12-17,B,enter,LYNUSDT,binance,kucoin,1.840357,false,ontime,0.00139,0.00132,0.001335,0.001475

@@ -1,11 +1,11 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-16T01:24:29.376581+00:00",
+ "updated": "2026-12-17T01:22:22.128720+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.053,
-  "hyperliquid": 0.989
+  "deribit": 0.912,
+  "hyperliquid": 0.978
  },
  "data": {
   "deribit": {
@@ -16,10 +16,11 @@
   },
   "hyperliquid": {
    "files": 89,
-   "failed": 1,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "CHIP"
+    "DASH",
+    "DOGE"
    ]
   }
  },
@@ -151,16 +152,16 @@
     "spread_in": 0.4018
    }
   ],
-  "scored_days": 24,
+  "scored_days": 25,
   "late_days": 2,
-  "total": 0.0031731904000000003,
-  "total_2x": 0.0013531903999999997,
-  "total_3x": -0.00046680959999999966,
-  "total_close": 0.004013961900000001,
-  "nw_t": 0.7864896365759693,
-  "max_drawdown": -0.0031335444000000004,
+  "total": 0.0005075997000000003,
+  "total_2x": -0.0013124003000000003,
+  "total_3x": -0.0031324002999999997,
+  "total_close": 0.0013483712000000006,
+  "nw_t": 0.08779686885520917,
+  "max_drawdown": -0.0043347953,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-16"
+ "last_day": "2026-12-17"
 }
