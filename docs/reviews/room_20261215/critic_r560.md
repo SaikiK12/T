@@ -91,3 +91,18 @@ Three blocking items, all applied before the freeze:
   stated; (6) a per-trade net was set beside cash per day, now "not computed as a net per day" with the reason.
 - Minor, applied: t −0.71 not −0.72; the interval with t(49) 2.01; break-even hit rates written (0.24-0.27 and
   0.34-0.37); "largest week" is by net loss; drops are data end, roll or no quote; Osler's FX measure named.
+
+## R563 room and pre-freeze critic (Haiku, 2026-12-17)
+- Room of four on the replay's rules (execution, leakage, statistics, a trader's practice): what I took and left is in
+  `experiments/llm_replay_v1/PREREG.md`, section "Rules decided with the room". Checked myself: Binance taker 0.05% and
+  maker 0.02% on the FAQ page (a web reader, 2026-12-17); Binance hourly opens equal the previous close in about half
+  the hours (so not L088's carried open); the metrics coverage look-ahead (`scripts/fetch_metrics_full.py:4-8`), fixed
+  by a complete fetch.
+- Pre-freeze critic, eight blocking items. Applied: H2 on the orders as set at entry (the managed mirror copies a
+  timing chosen on my side; −0.016 R on driftless paths in the critic's run), the momentum test dropped from Holm (not
+  a sign-flip statistic), the reflected entry stated, H3 stated as gross, the mask's derivability and the window on
+  disk disclosed, the breadth count removed (it revealed delistings). Checked and tested, not a bug: pending entries
+  (an entry's 24 h life equals the step spacing, so none is pending at the next step). Kept as a disclosure: the BTC
+  prices of October and December (deleting the line would hide a fact I hold), with a market-neutral calls measure and
+  a reading rule added against it. Minor items applied (forecasts recomputed after a new power run, funding not
+  scaled at 2x/3x, days per day conservative, post-look exclusion of MSTR and NVDA disclosed).

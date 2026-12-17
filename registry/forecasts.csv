@@ -212,3 +212,8 @@ F213,resolve,R562-promising-v2,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,
 F214,resolve,R562-convex-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,0,fade_5_20 net 1x -0.53 bp (t -12.8)
 F215,resolve,R562-cross-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,1,cross_7_17 diff +0.05 bp (t 0.10)
 F216,erratum,R562-cross-v3,2026-12-17,,,experiments/nq_round_v1/FINDINGS.md,1,"F215's note: t is 0.57 (diff +0.054 bp, SE 0.096), not 0.10 (the SE was read as the t); outcome unchanged"
+F217,forecast,R563-pass,2026-12-17,R563 trading verdict PASS,0.06,experiments/llm_replay_v1/PREREG.md,,pi(q>=0.6) 0.05 x ~0.3 + pi(0.55-0.6) 0.15 x ~0.1 + 0.80 x ~0.035
+F218,forecast,R563-predicts,2026-12-17,R563 calls verdict PREDICTS,0.09,experiments/llm_replay_v1/PREREG.md,,0.05 x ~0.55 + 0.15 x ~0.25 + 0.80 x ~0.03
+F219,forecast,R563-x-positive,2026-12-17,R563 mean mirror X of my trade orders > 0 (any p),0.57,experiments/llm_replay_v1/PREREG.md,,"0.5 under no skill, ~0.85 with an edge"
+F220,forecast,R563-net-positive,2026-12-17,R563 net per day of capital at 1x > 0,0.5,experiments/llm_replay_v1/PREREG.md,,trailing exits on trends lift the net with no skill; revert trades and costs pull it down
+F221,forecast,R563-harm,2026-12-17,R563 trading verdict HARM,0.04,experiments/llm_replay_v1/PREREG.md,,false-alarm rate 3-5%

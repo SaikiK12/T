@@ -1,0 +1,10 @@
+{
+ "folder": "data/metrics_r563",
+ "source": "data.binance.vision USD-M daily metrics, every archived day 2026-03-01..2026-09-30, reduced to hours by lab.flow.reduce_metrics",
+ "script": "experiments/llm_replay_v1/fetch_metrics.py",
+ "recorded_utc": "2026-12-17T07:29:21Z",
+ "files": 39,
+ "bytes": 12346036,
+ "combined_sha256": "b45ca3a762dc7b8425bceeb6814c4724360b5257ef7d8943d3a0ead6ae8b9afa",
+ "why": "R563 cards: data/metrics_1h holds a coin's day only when the coin was among the most traded within 35 days (a look-ahead in coverage)"
+}
