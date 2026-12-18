@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-17T23:00:00+00:00",
+ "last_scored_hour": "2026-12-18T00:00:00+00:00",
  "days_ticketed": 78,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.7221073930754595,
+  "market_mean_apr_now": -0.7234214904962897,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.7506200696176772,
+    "apr": 0.6751380715953322,
     "spot": false
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.59499987895227,
+    "apr": 0.5432343654138094,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.2781458142756795,
-    "spot": false
-   },
-   {
-    "symbol": "SKHYNIXUSDT",
-    "apr": 0.17941453125483048,
+    "apr": 0.20903671635702875,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.14223563116805357,
+    "apr": 0.15253228105090483,
+    "spot": false
+   },
+   {
+    "symbol": "KORUUSDT",
+    "apr": 0.11137244945227091,
     "spot": false
    }
   ],
@@ -74,42 +74,42 @@
   "held_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.7514133274526102
+    "apr": 0.675979996467504
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.5923949982692042
+    "apr": 0.5399566675441747
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.14149833121943328
+    "apr": 0.15208333081924746
    }
   ],
-  "market_mean_apr_now": -1.0949884074658272,
+  "market_mean_apr_now": -1.0968018202143301,
   "top_apr_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.7514133274526102,
+    "apr": 0.675979996467504,
     "spot": true
    },
    {
     "symbol": "PIEVERSEUSDT",
-    "apr": 0.5923949982692042,
+    "apr": 0.5399566675441747,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.14149833121943328,
+    "apr": 0.15208333081924746,
+    "spot": true
+   },
+   {
+    "symbol": "NEARUSDT",
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
     "symbol": "MMTUSDT",
     "apr": 0.10949999723379733,
-    "spot": true
-   },
-   {
-    "symbol": "NEARUSDT",
-    "apr": 0.10086166429573495,
     "spot": true
    }
   ],
