@@ -224,6 +224,11 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **18-12-2026, l'arbitrage statistique NQ contre ES du reel 27 (R564, brouillon, pas encore lancé) :** la règle du
+  reel est codée et testée, et le premier critique (7 points bloquants) est appliqué. Il manque les données : des
+  barres d'une minute ES, NQ et ZN (Databento, 3,38 $ pour 2026, 18,59 $ pour 2022-2026). Le changement de machine
+  du 18-12 a effacé `data/` et la clé Databento : l'achat attend le oui du propriétaire. Un second critique relit la
+  simulation de puissance avant que ses chiffres soient cités ([PREREG](../experiments/idx_residual_v1/PREREG.md)).
 - **Où on en est (30-11-2026 ; ce paragraphe seul a été revu, le reste date du 23-11).**
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
