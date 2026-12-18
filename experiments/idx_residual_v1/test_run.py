@@ -77,9 +77,11 @@ def test_leg_cost_bp():
     assert r.leg_cost_bp(5000.0, "ES", "emini", 2) == pytest.approx(2 * (0.25 + 2 * 2.236 / 50) / 5000 * 1e4)
 
 
-def one_minute(times, nq, es, iid_nq=1.0, iid_es=1.0):
+def one_minute(times, nq, es, iid_nq=1.0, iid_es=1.0, zn=None):
     idx = pd.DatetimeIndex(pd.to_datetime(times, utc=True))
-    return pd.DataFrame({"NQ_close": nq, "NQ_iid": iid_nq, "ES_close": es, "ES_iid": iid_es}, index=idx)
+    zn = [110.0] * len(idx) if zn is None else zn
+    return pd.DataFrame({"NQ_close": nq, "NQ_iid": iid_nq, "ES_close": es, "ES_iid": iid_es, "ZN_close": zn,
+                         "ZN_iid": 1.0}, index=idx)
 
 
 def test_trades_sign_hedge_and_cost():
@@ -137,18 +139,19 @@ def test_trades_drop_roll_inside_hold():
     assert len(r.trades(S, P)) == 0
 
 
-def test_day_t_by_hand():
-    m, se, t, G = r.day_t([1.0, 3.0, -1.0, 5.0], ["a", "a", "b", "b"])
-    assert m == 2.0 and G == 2 and se == 0.0          # day sums 4 and 4 around a mean of 2 x 2
-    m, se, t, G = r.day_t([1.0, 2.0, 3.0], ["a", "b", "c"])
+def test_cluster_t_by_hand():
+    m, se, t, G = r.cluster_t([1.0, 3.0, -1.0, 5.0], ["a", "a", "b", "b"])
+    assert m == 2.0 and G == 2 and se == 0.0          # group sums 4 and 4 around a mean of 2 x 2
+    m, se, t, G = r.cluster_t([1.0, 2.0, 3.0], ["a", "b", "c"])
     assert se == pytest.approx(np.sqrt(2.0) / 3 * np.sqrt(1.5))
     assert t == pytest.approx(2.0 / se)
 
 
-def frame(gross, net1, net2, months):
+def frame(gross, net1, net2, months, gross3=None, week=None):
     n = len(gross)
     return pd.DataFrame({"gross": gross, "net1": net1, "net2": net2, "month": months,
-                         "day": [f"d{i}" for i in range(n)]})
+                         "gross3": gross if gross3 is None else gross3,
+                         "week": [f"w{i}" for i in range(n)] if week is None else week})
 
 
 def test_decide_verdicts():
@@ -230,3 +233,88 @@ def test_decide_moderate_continuation():
     g = rng.normal(-0.4, 2.0, n)                                  # gross t about -4
     months = [f"2026-{1 + i % 10:02d}" for i in range(n)]
     assert r.decide(frame(g, g - 1.4, g - 2.8, months)) == "CONTINUATION"
+
+
+def test_fit_rows_keep_regular_hours_only():
+    idx = pd.DatetimeIndex(pd.to_datetime(["2026-03-02 14:30", "2026-03-02 14:35", "2026-03-02 21:00",
+                                           "2026-03-02 21:05", "2026-03-07 15:00"], utc=True))  # 09:30, 09:35,
+    R = pd.DataFrame({"NQ": 1.0, "ES": 1.0, "ZN": 1.0}, index=idx)                         # 16:00, 16:05 ET, a Saturday
+    F = r.fit_rows(R)
+    assert list(F.NQ.notna()) == [False, True, True, False, False]
+
+
+def test_release_minutes_are_excluded():
+    ny = ["2026-03-03 10:00", "2026-03-03 10:05", "2026-03-03 10:15", "2026-03-03 10:20", "2026-03-03 14:30",
+          "2026-03-18 14:30", "2026-03-18 15:00", "2026-03-18 15:05"]   # 2026-03-18 is an FOMC statement day
+    idx = pd.DatetimeIndex(pd.to_datetime(ny)).tz_localize(r.TZ).tz_convert(UTC)
+    assert list(r.excluded(idx)) == [False, True, True, False, False, True, True, False]
+
+
+def test_three_leg_gross_and_cost():
+    T0 = pd.Timestamp("2026-03-02 15:30", tz=UTC)    # 10:30 ET
+    S = pd.DataFrame({"b_es": [1.5], "b_zn": [-0.2], "gap": [-6.0], "q": [5.0]}, index=pd.DatetimeIndex([T0]))
+    P = one_minute([T0 + pd.Timedelta(minutes=1), T0 + pd.Timedelta(minutes=6)], [25000.0, 25010.0],
+                   [5000.0, 4999.0], zn=[110.0, 110.1])
+    out = r.trades(S, P)
+    rn, re, rz = 1e4 * np.log(25010 / 25000), 1e4 * np.log(4999 / 5000), 1e4 * np.log(110.1 / 110.0)
+    assert out.gross3.iloc[0] == pytest.approx(rn - 1.5 * re + 0.2 * rz)      # d = +1, minus b_zn x ZN
+    c = (0.745 + 0.603) / 25000 * 1e4 + 1.5 * (0.25 + 1.206 / 5) / 5000 * 1e4
+    cz = 0.2 * (1 / 64 + 3.7 / 1000) / 110.0 * 1e4
+    assert out.net1_3.iloc[0] == pytest.approx(out.gross3.iloc[0] - c - cz)
+    assert out.week.iloc[0] == "2026-W10"
+
+
+def test_trades_need_zn_prices():
+    T0 = pd.Timestamp("2026-03-02 15:30", tz=UTC)
+    S = pd.DataFrame({"b_es": [1.0], "b_zn": [0.0], "gap": [7.0], "q": [5.0]}, index=pd.DatetimeIndex([T0]))
+    P = one_minute([T0 + pd.Timedelta(minutes=1), T0 + pd.Timedelta(minutes=6)], [25000.0, 24990.0],
+                   [5000.0, 5000.0], zn=[110.0, np.nan])
+    assert len(r.trades(S, P)) == 0
+
+
+def test_decide_zn_check_and_week_clustering():
+    rng = np.random.default_rng(6)
+    n = 400
+    months = [f"2026-{1 + i % 10:02d}" for i in range(n)]
+    g = rng.normal(3.0, 1.0, n)
+    z = rng.normal(0.0, 1.0, n)
+    assert r.decide(frame(g, g - 1.4, g - 2.8, months, gross3=z)) == "FRAGILE"     # the ZN check fails
+    weeks = ["w0"] * 200 + ["w1"] * 200
+    g2 = np.r_[np.full(200, 3.0), np.full(200, -1.5)] + rng.normal(0, 0.1, n)
+    m = [f"2026-{1 + i % 10:02d}" for i in range(n)]
+    assert r.cluster_t(g2, [f"w{i}" for i in range(n)])[2] > 5                    # per-row clusters: t large
+    assert r.decide(frame(g2, g2 - 0.1, g2 - 0.2, m, week=weeks)) == "NULL"       # two weeks: t about 1
+
+
+def test_trades_skip_release_minutes():
+    T0 = pd.Timestamp("2026-03-03 10:05").tz_localize(r.TZ).tz_convert(UTC)    # just after the 10:00 release
+    T1 = T0 + pd.Timedelta(minutes=15)                                          # 10:20: traded
+    S = pd.DataFrame({"b_es": [1.0, 1.0], "b_zn": [0.0, 0.0], "gap": [7.0, 7.0], "q": [5.0, 5.0]},
+                     index=pd.DatetimeIndex([T0, T1]))
+    times = [T0 + pd.Timedelta(minutes=1), T0 + pd.Timedelta(minutes=6), T1 + pd.Timedelta(minutes=1),
+             T1 + pd.Timedelta(minutes=6)]
+    P = one_minute(times, [25000.0, 24990.0, 25000.0, 24990.0], [5000.0] * 4)
+    out = r.trades(S, P)
+    assert len(out) == 1 and out["T"].iloc[0] == T1
+
+
+def test_month_flip_p_by_hand():
+    # monthly means 1, 2, 3: of the 8 sign patterns, only all + and all - reach |mean| 2
+    assert r.month_flip_p([1.0, 1.0, 2.0, 3.0], ["a", "a", "b", "c"]) == pytest.approx(2 / 8)
+    # means 3, -1: |(+-3 +-1)/2| >= 1 for all 4 patterns
+    assert r.month_flip_p([3.0, -1.0], ["a", "b"]) == pytest.approx(1.0)
+    # unequal months: means 3, -1, 2 (mean 4/3); |(+-3 +-1 +-2)/3| >= 4/3 for 6 and 4 and their negatives: 4 of 8
+    # (monthly sums 3, -4, 2 would give 1.0)
+    assert r.month_flip_p([3.0, -1.0, -1.0, -1.0, -1.0, 2.0], list("abbbbc")) == pytest.approx(0.5)
+    m = [f"m{i:02d}" for i in range(20)]                       # 20 months: random flips, seed 564
+    assert r.month_flip_p(np.ones(20), m) < 0.001
+
+
+def test_decide_gross_verdicts_need_the_months():
+    rng = np.random.default_rng(7)
+    n = 400
+    months = [f"2026-{1 + i % 10:02d}" for i in range(n)]
+    g = rng.normal(0.0, 1.0, n)
+    g[np.array(months) == "2026-01"] += 4.0                    # one month carries a gross week-t near 3
+    assert r.cluster_t(g, [f"w{i}" for i in range(n)])[2] > 2
+    assert r.decide(frame(g, g - 3.0, g - 6.0, months)) == "NULL"

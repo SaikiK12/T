@@ -5,6 +5,12 @@ every 5 minutes, regress the last 663 NQ 5-minute log returns on ES's and ZN's (
 return minus the fit; trade when |gap| is at or above the 90th percentile of the window's own |residuals|: buy NQ when
 it is below the fit (sell when above), hedged with b_es ES; hold 5 minutes.
 
+Choices the reel does not fix (after the pre-freeze critic, 2026-12-18): the primary fits on regular-hours returns
+only (5-minute returns ending 09:35-16:00 ET), so the fit, the threshold and the trades share one volatility regime;
+decisions just after the 08:30, 10:00 and 14:00 releases (and FOMC afternoons) are not traded; the t is clustered by
+ISO week; a three-leg check (ZN hedged with b_zn) must keep a gross t of at least 1 for a PASS, so that a pass is the
+residual's and not an unhedged ZN bet.
+
 Data: Databento GLBX.MDP3 ohlcv-1m for ES.v.0, NQ.v.0 and ZN.v.0 (data/databento/idx_1m), bars stamped at the start
 of their minute; the price at a time T is the close of the last 1-minute bar ending at or before T, at most 5 minutes
 stale.
@@ -22,6 +28,9 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+sys.path.insert(0, str(ROOT))
+from lab.sessions import FOMC  # noqa: E402  (scheduled statement days, federalreserve.gov)
+
 BP = 1e4
 STEP = pd.Timedelta(minutes=5)
 WINDOW = 663                     # returns in the regression window (the reel's number)
@@ -29,12 +38,17 @@ PCT = 0.90                       # the gap threshold: this quantile of the windo
 STALE = pd.Timedelta(minutes=5)  # a price older than this at T is missing
 TZ = "America/New_York"
 RTH = ("09:35", "15:50")         # decision times traded in the primary (exit by 15:56 at the latest)
-# Costs of one taker round trip, in index points (PREREG "Costs"): the NQ spread measured on its trades in R558, the
-# ES spread one tick (assumed), and IBKR fees for micros (MNQ and MES: 2 x (0.25 + 0.353) USD) and E-minis
-# (2 x (0.85 + 1.386) USD), divided by the multipliers (MNQ 2, MES 5, NQ 20, ES 50 USD a point).
-SPREAD_PT = {"NQ": 0.745, "ES": 0.25}
-FEE_PT = {"micro": {"NQ": 1.206 / 2, "ES": 1.206 / 5},
-          "emini": {"NQ": 2 * (0.85 + 1.386) / 20, "ES": 2 * (0.85 + 1.386) / 50}}
+FIT = ("09:35", "16:00")         # 5-minute returns ending in this span (ET, weekdays) are the primary fit's rows
+EXCL = [("08:35", "08:45"), ("10:05", "10:15"), ("14:05", "14:15")]   # decisions just after the releases: skipped
+EXCL_FOMC = ("14:05", "15:00")   # FOMC statement days: the statement (14:00) and the press conference (14:30)
+# Costs of one taker round trip, in index points (PREREG "Costs"): the NQ spread measured on its trades in R558
+# (experiments/nq_absorb_v1/PREREG.md:84-86; R559 found 0.71 on nine 2026 weeks), the ES spread one tick (assumed),
+# and IBKR fees for micros (MNQ and MES: 2 x (0.25 + 0.353) USD) and E-minis (2 x (0.85 + 1.386) USD), divided by the
+# multipliers (MNQ 2, MES 5, NQ 20, ES 50 USD a point). ZN, in the three-leg check only: one tick (1/64) and
+# 2 x (0.85 + 1.00) USD on 1,000 USD a point (both assumed; there is no micro ZN).
+SPREAD_PT = {"NQ": 0.745, "ES": 0.25, "ZN": 1 / 64}
+FEE_PT = {"micro": {"NQ": 1.206 / 2, "ES": 1.206 / 5, "ZN": 3.7 / 1000},
+          "emini": {"NQ": 2 * (0.85 + 1.386) / 20, "ES": 2 * (0.85 + 1.386) / 50, "ZN": 3.7 / 1000}}
 
 
 def read_bars(path):
@@ -67,6 +81,28 @@ def five_min_returns(px):
     return r
 
 
+def fit_rows(R, span=FIT):
+    """R with every row outside the span (ET clock, weekdays) set to NaN: the primary fits on regular-hours returns."""
+    loc = R.index.tz_convert(TZ)
+    hm = loc.strftime("%H:%M")
+    keep = (hm >= span[0]) & (hm <= span[1]) & (loc.dayofweek < 5)
+    out = R.copy()
+    out.loc[~keep] = np.nan
+    return out
+
+
+def excluded(idx):
+    """True for decision times just after a scheduled release (EXCL every weekday, EXCL_FOMC on FOMC days)."""
+    loc = idx.tz_convert(TZ)
+    hm = loc.strftime("%H:%M")
+    bad = np.zeros(len(idx), dtype=bool)
+    for a, b in EXCL:
+        bad |= (hm >= a) & (hm <= b)
+    fomc = np.isin(loc.strftime("%Y-%m-%d"), FOMC)
+    bad |= fomc & (hm >= EXCL_FOMC[0]) & (hm <= EXCL_FOMC[1])
+    return bad
+
+
 def signals(R, window=WINDOW, pct=PCT):
     """For each grid time T with a full window of complete returns before it: the OLS (no intercept) of NQ on ES and
     ZN over the previous `window` complete rows, the gap at T, and the window's |residual| quantile. R has columns
@@ -94,10 +130,12 @@ def leg_cost_bp(price, leg, tier, k=1.0):
 
 
 def trades(S, P, lag=1, hold=5, tier="micro", rth=True):
-    """Hedged trades on the signals S at or above the threshold. Entry `lag` minutes after T, exit `hold` minutes
-    later, at the 1-minute prices P (columns NQ_close, NQ_iid, ES_close, ES_iid on a 1-minute grid). Position:
-    d = -sign(gap) NQ and -d x b_es ES (bp of NQ notional). One row per trade, gross and net at 1x/2x/3x."""
+    """Hedged trades on the signals S at or above the threshold, release minutes excluded. Entry `lag` minutes after
+    T, exit `hold` minutes later, at the 1-minute prices P (columns NQ_, ES_, ZN_ close and iid on a 1-minute grid).
+    Position: d = -sign(gap) NQ and -d x b_es ES (bp of NQ notional). The three-leg check adds -d x b_zn ZN.
+    One row per trade: gross and net at 1x/2x/3x, gross3 and net1_3 for three legs, day, week and month (ET)."""
     sig = S[S.gap.abs() >= S.q].copy()
+    sig = sig[~excluded(sig.index)]
     if rth:
         loc = sig.index.tz_convert(TZ)
         hm = loc.strftime("%H:%M")
@@ -105,29 +143,35 @@ def trades(S, P, lag=1, hold=5, tier="micro", rth=True):
     t0 = sig.index + pd.Timedelta(minutes=lag)
     t1 = t0 + pd.Timedelta(minutes=hold)
     a, b = P.reindex(t0), P.reindex(t1)
-    ok = (a.NQ_iid.values == b.NQ_iid.values) & (a.ES_iid.values == b.ES_iid.values)
-    ok &= np.isfinite(a.NQ_close.values) & np.isfinite(b.NQ_close.values)
-    ok &= np.isfinite(a.ES_close.values) & np.isfinite(b.ES_close.values)
+    ok = np.ones(len(sig), dtype=bool)
+    r = {}
+    for leg in ("NQ", "ES", "ZN"):
+        ok &= a[f"{leg}_iid"].values == b[f"{leg}_iid"].values
+        ok &= np.isfinite(a[f"{leg}_close"].values) & np.isfinite(b[f"{leg}_close"].values)
+        r[leg] = BP * np.log(b[f"{leg}_close"].values / a[f"{leg}_close"].values)
     d = -np.sign(sig.gap.values)
-    rn = BP * np.log(b.NQ_close.values / a.NQ_close.values)
-    re = BP * np.log(b.ES_close.values / a.ES_close.values)
-    gross = d * (rn - sig.b_es.values * re)
+    gross = d * (r["NQ"] - sig.b_es.values * r["ES"])
+    gross3 = gross - d * sig.b_zn.values * r["ZN"]
     out = pd.DataFrame({"T": sig.index, "gap": sig.gap.values, "q": sig.q.values, "b_es": sig.b_es.values,
-                        "d": d, "r_nq": rn, "r_es": re, "gross": gross, "ok": ok})
+                        "b_zn": sig.b_zn.values, "d": d, "r_nq": r["NQ"], "r_es": r["ES"], "r_zn": r["ZN"],
+                        "gross": gross, "gross3": gross3, "ok": ok})
+    pn, pe, pz = a.NQ_close.values, a.ES_close.values, a.ZN_close.values
     for k in (1, 2, 3):
-        c = leg_cost_bp(a.NQ_close.values, "NQ", tier, k) + np.abs(sig.b_es.values) * leg_cost_bp(
-            a.ES_close.values, "ES", tier, k)
+        c = leg_cost_bp(pn, "NQ", tier, k) + np.abs(sig.b_es.values) * leg_cost_bp(pe, "ES", tier, k)
         out[f"net{k}"] = gross - c
+        if k == 1:
+            out["net1_3"] = gross3 - c - np.abs(sig.b_zn.values) * leg_cost_bp(pz, "ZN", tier, 1)
     out = out[out.ok].drop(columns="ok")
     loc = pd.DatetimeIndex(out["T"]).tz_convert(TZ)
     out["day"] = loc.date
+    out["week"] = loc.strftime("%G-W%V")
     out["month"] = loc.strftime("%Y-%m")
     return out.reset_index(drop=True)
 
 
-def day_t(x, day):
-    """Mean of x, its day-clustered SE and t (sums by day; df = days - 1), and the number of days."""
-    d = pd.DataFrame({"x": np.asarray(x, float), "g": list(day)})
+def cluster_t(x, group):
+    """Mean of x, its cluster-robust SE and t (sums by group; small-sample factor G / (G - 1)), and the groups G."""
+    d = pd.DataFrame({"x": np.asarray(x, float), "g": list(group)})
     n, m = len(d), d.x.mean()
     s = d.groupby("g").x.agg(["sum", "size"])
     G = len(s)
@@ -137,27 +181,44 @@ def day_t(x, day):
     return m, se, (m / se if se > 0 else np.inf * np.sign(m)), G
 
 
-def decide(T, t_bar=2.0):
-    """The frozen decision on the primary trades T (PREREG "Decision")."""
+def month_flip_p(x, month, cap=16, draws=20000):
+    """Two-sided exact sign-flip p of the mean of monthly means (all 2^J flips for J <= cap months, else `draws`
+    random flips, seed 564). Valid under any dependence inside a month, if months are independent and symmetric."""
+    m = pd.Series(np.asarray(x, float)).groupby(np.asarray(list(month))).mean().values
+    J = len(m)
+    if J == 0:
+        return 1.0
+    if J <= cap:
+        signs = 1 - 2 * ((np.arange(2 ** J)[:, None] >> np.arange(J)) & 1)
+    else:
+        signs = np.random.default_rng(564).choice([-1, 1], (draws, J))
+    stat = (signs * m).mean(axis=1)
+    return float(np.mean(np.abs(stat) >= abs(m.mean()) - 1e-12))
+
+
+def decide(T, t_bar=2.0, p_bar=0.05):
+    """The frozen decision on the primary trades T (PREREG "Decision"); t clustered by ISO week. The gross-only
+    verdicts also need the month sign-flip p <= p_bar (power_sim: week clustering alone gave 21% under monthly shocks)."""
     if len(T) == 0:
         return "NO-DATA"
-    _, _, tg, _ = day_t(T.gross, T.day)
-    m1, _, t1, _ = day_t(T.net1, T.day)
+    _, _, tg, _ = cluster_t(T.gross, T.week)
+    m1, _, t1, _ = cluster_t(T.net1, T.week)
+    _, _, t3, _ = cluster_t(T.gross3, T.week)
     m2 = T.net2.mean()
     by_m = T.groupby("month").net1.sum()
     pos = (by_m > 0).sum()
     best = by_m.max() / by_m.sum() if by_m.sum() > 0 else np.inf
-    if m1 > 0 and t1 >= t_bar and m2 > 0 and pos >= int(np.ceil(0.6 * len(by_m))) and best < 0.4:
+    if m1 > 0 and t1 >= t_bar and m2 > 0 and pos >= int(np.ceil(0.6 * len(by_m))) and best < 0.4 and t3 >= 1.0:
         return "PASS"
     if m1 > 0 and t1 >= t_bar:
-        return "FRAGILE"                 # net significant, but 2x, the months or one month fail
+        return "FRAGILE"                 # net significant, but 2x, the months, one month or the ZN check fail
+    if abs(tg) < t_bar or month_flip_p(T.gross, T.month) > p_bar:
+        return "NULL"
     if tg >= t_bar and m1 > 0:
         return "LEAN"                    # gross significant, net positive but not significant
     if tg >= t_bar:
         return "COST-DEAD"               # gross significant, net at or below 0 (a maker rung could flip it)
-    if tg <= -t_bar:
-        return "CONTINUATION"            # the gap widens: the reverse trade grosses -gross before its cost
-    return "NULL"
+    return "CONTINUATION"                # the gap widens: the reverse trade grosses -gross before its cost
 
 
 def check_frozen():
@@ -191,36 +252,46 @@ def main():
     end = min(b.index.max() for b in bars.values()).floor("5min")
     grid5 = pd.date_range(start, end, freq=STEP)
     R = pd.DataFrame({leg: five_min_returns(price_at(bars[leg], grid5)) for leg in ("ES", "NQ", "ZN")})
-    S = signals(R)
+    S = signals(fit_rows(R))
+    S_all = signals(R)
     grid1 = pd.date_range(start, end, freq="1min")
-    P = pd.concat({leg: price_at(bars[leg], grid1) for leg in ("NQ", "ES")}, axis=1)
+    P = pd.concat({leg: price_at(bars[leg], grid1) for leg in ("NQ", "ES", "ZN")}, axis=1)
     P.columns = [f"{leg}_{c}" for leg, c in P.columns]
     out = Path(a.out)
     out.mkdir(exist_ok=True)
-    lines = [f"R564 run: grid {start} .. {end}; {int(R.notna().all(axis=1).sum())} complete 5-min rows; {len(S)} "
-             f"signal times; median b_es {S.b_es.median():.3f}, b_zn {S.b_zn.median():.3f}, q {S.q.median():.2f} bp"]
-    cells = [("primary", "primary (RTH, entry T+1, micro)", dict(lag=1, tier="micro", rth=True)),
-             ("lag0", "RTH, entry at T (optimistic)", dict(lag=0, tier="micro", rth=True)),
-             ("emini", "RTH, entry T+1, E-mini fees", dict(lag=1, tier="emini", rth=True)),
-             ("allhours", "all hours, entry T+1, micro", dict(lag=1, tier="micro", rth=False))]
+    lines = [f"R564 run: grid {start} .. {end}; {int(fit_rows(R).notna().all(axis=1).sum())} complete RTH 5-min rows "
+             f"({int(R.notna().all(axis=1).sum())} all hours); {len(S)} signal times; median b_es "
+             f"{S.b_es.median():.3f}, b_zn {S.b_zn.median():.3f}, q {S.q.median():.2f} bp"]
+    cells = [("primary", "primary (RTH fit, entry T+1, micro)", S, dict(lag=1, tier="micro", rth=True)),
+             ("lag0", "entry at T (optimistic: bounce and asynchronous closes)", S, dict(lag=0, rth=True)),
+             ("lag2", "entry T+2 (decay)", S, dict(lag=2, rth=True)),
+             ("lag5", "entry T+5 (decay)", S, dict(lag=5, rth=True)),
+             ("emini", "entry T+1, E-mini fees", S, dict(lag=1, tier="emini", rth=True)),
+             ("allhours", "all-hours fit and decisions, entry T+1, micro", S_all, dict(lag=1, rth=False))]
     prim = None
-    for key, name, kw in cells:
-        T = trades(S, P, **kw)
+    for key, name, sig, kw in cells:
+        T = trades(sig, P, **kw)
         T.to_csv(out / f"trades_{key}.csv", index=False)
-        mg, sg, tg, G = day_t(T.gross, T.day)
-        m1, _, t1, _ = day_t(T.net1, T.day)
-        lines.append(f"{name}: n {len(T)} over {G} days; gross {mg:+.3f} bp (SE {sg:.3f}, t {tg:+.2f}); net 1x "
-                     f"{m1:+.3f} (t {t1:+.2f}), 2x {T.net2.mean():+.3f}, 3x {T.net3.mean():+.3f}; hit "
-                     f"{(T.net1 > 0).mean():.3f}; mean |gap| {T.gap.abs().mean():.2f} bp; verdict {decide(T)}")
+        mg, sg, tg, G = cluster_t(T.gross, T.week)
+        tgd = cluster_t(T.gross, T.day)[2]
+        m1, _, t1, _ = cluster_t(T.net1, T.week)
+        m3, _, t3, _ = cluster_t(T.gross3, T.week)
+        mes, _, tes, _ = cluster_t(T.d * T.r_es, T.week)
+        lines.append(f"{name}: n {len(T)} over {G} weeks; gross {mg:+.3f} bp (week SE {sg:.3f}, t {tg:+.2f}; "
+                     f"day t {tgd:+.2f}); net 1x {m1:+.3f} (t {t1:+.2f}), 2x {T.net2.mean():+.3f}, 3x "
+                     f"{T.net3.mean():+.3f}; three legs gross {m3:+.3f} (t {t3:+.2f}), net 1x {T.net1_3.mean():+.3f}; "
+                     f"ES move in the trade's direction {mes:+.3f} (t {tes:+.2f}); hit {(T.net1 > 0).mean():.3f}; "
+                     f"mean |gap| {T.gap.abs().mean():.2f} bp; verdict {decide(T)}")
         if key == "primary":
             prim = T
     by_m = prim.groupby("month").agg(n=("net1", "size"), gross=("gross", "mean"), net1=("net1", "mean"),
                                      net1_sum=("net1", "sum"))
     lines.append("primary by month:\n" + by_m.round(3).to_string())
     days = prim.groupby("day").net1.sum()
+    weeks = prim.groupby("week").net1.sum()
     lines.append(f"primary: best month share of the net sum {by_m.net1_sum.max() / by_m.net1_sum.sum():.2f} "
                  f"(undefined when the sum is <= 0); largest day's share of the summed |daily net| "
-                 f"{days.abs().max() / days.abs().sum():.3f}")
+                 f"{days.abs().max() / days.abs().sum():.3f}; largest week's {weeks.abs().max() / weeks.abs().sum():.3f}")
     lines.append(f"primary: mean gross / mean |gap| {prim.gross.mean() / prim.gap.abs().mean():+.3f} (closure)")
     lines.append(f"VERDICT (primary): {decide(prim)}")
     txt = "\n".join(lines)

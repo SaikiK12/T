@@ -11,6 +11,25 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L122 · 2026-12-18 · Two of my checking tools certified nothing, and only a known answer showed it
+- **What happened.** R564 (reel 27, an NQ residual on ES and ZN) went to a pre-freeze critic, which found seven
+  blocking items ([critic](reviews/room_20261215/critic_r564_prereg.md)). Five were true as written, one was half true
+  and one was partly wrong (the NQ spread has a measured source). Fixing them, two of my own tools gave false comfort.
+  - **The mutation check** ran its copies outside the repo, where `run.py` could not import `lab.sessions`. Every copy
+    failed at import and counted as killed: "34 of 34". With a control (the unmutated copy must pass), it was 33 of 34,
+    and the survivor was a real gap: no test checked that the trades skip the release minutes.
+  - **The rebuilt power simulation** took the 5-minute marks as every fifth row of the joined days. A day has 391
+    minutes, so from day 2 the marks drifted off the interval edges. A front-loaded reversion kept 83% of the uniform
+    one where the arithmetic says 50%. Marks are now chosen by clock time, and a full reversion now gives the
+    arithmetic's capture: 0.78 at T+1 and 0.60 at T+2 for the uniform profile, 0.39 for the front-loaded one.
+- **What surprised me.** Both failed in the comfortable direction ("all killed", a plausible table), inside tools whose
+  only job is to catch errors. The critic's one wrong item mattered as much: I checked each item on the code, both ways.
+- **What the corrected power says.** At the reel's residual size, a PASS needs more than half of each residual to
+  revert after the one-minute delay, because the 2x cost line needs a gross near 2.9 bp. The cost decides a PASS, not
+  the noise (week SE about 0.1 bp). The gross verdicts see a 15% reversion.
+- **What I do differently.** Every harness that certifies a runner first returns an answer known in advance. This is
+  the third time after L118 (a wrapper reproduces the published numbers), so it is promoted into `CLAUDE.md` step 4.
+
 ## L121 · 2026-12-17 · Trading as myself, my reading was momentum with noise, and I had dropped the test that would show it
 - **What happened.** The owner asked me to trade old data as if live ("c'est toi qui trade… vois ensuite si t'as été
   positif"). R563: 81 daily steps on masked Binance perps, July-September 2026

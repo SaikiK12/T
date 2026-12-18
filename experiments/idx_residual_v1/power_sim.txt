@@ -1,0 +1,13 @@
+R564 power: 150 draws a row; 225 days on a 1-minute path; entry T+1; t(4) innovations, U-shaped intraday volatility, weekly volatility multiplier (lognormal sd 0.35), bid-ask bounce; runner's micro costs; t clustered by week
+| scenario | mean gross (bp) | week SE of gross | mean net 1x (bp) | trades | P(PASS) | P(FRAGILE) | P(LEAN) | P(COST-DEAD) | P(CONTINUATION) | P(NULL) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| null, sd 2.7 | +0.00 | 0.09 | -1.46 | 1592 | 0.000 | 0.000 | 0.000 | 0.007 | 0.007 | 0.987 |
+| null with monthly rev shocks sd 0.15, sd 2.7 | +0.00 | 0.17 | -1.46 | 1592 | 0.000 | 0.000 | 0.000 | 0.007 | 0.027 | 0.967 |
+| rev 0.15 uniform, sd 2.7 | +0.76 | 0.10 | -0.70 | 1593 | 0.000 | 0.000 | 0.000 | 1.000 | 0.000 | 0.000 |
+| rev 0.25 uniform, sd 2.7 | +1.25 | 0.11 | -0.21 | 1592 | 0.000 | 0.000 | 0.147 | 0.853 | 0.000 | 0.000 |
+| rev 0.35 uniform, sd 2.7 | +1.71 | 0.12 | +0.25 | 1593 | 0.000 | 0.507 | 0.373 | 0.120 | 0.000 | 0.000 |
+| rev 0.50 uniform, sd 2.7 | +2.31 | 0.14 | +0.85 | 1595 | 0.027 | 0.973 | 0.000 | 0.000 | 0.000 | 0.000 |
+| rev 0.35 front-loaded, sd 2.7 | +0.85 | 0.09 | -0.61 | 1593 | 0.000 | 0.000 | 0.000 | 1.000 | 0.000 | 0.000 |
+| null, sd 5.5 | +0.00 | 0.19 | -1.46 | 1595 | 0.000 | 0.000 | 0.000 | 0.020 | 0.020 | 0.960 |
+| rev 0.25 uniform, sd 5.5 | +2.55 | 0.21 | +1.08 | 1594 | 0.173 | 0.820 | 0.007 | 0.000 | 0.000 | 0.000 |
+monthly-shock null, sd 2.7, 150 draws: gross |t| >= 2 (week clusters) 0.253; with the month sign-flip p <= 0.05 as well 0.033
