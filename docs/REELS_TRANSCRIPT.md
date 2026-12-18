@@ -763,3 +763,48 @@ language=fr p=0.99
 - **The older reel DghqrhhBP0B (12-04)** was tried once more in the same browser. It redirected to the login page
   with `is_from_rle` (a rate limit), and the redirect names the account @titansoftomorrowpodcast. No login is used,
   and it was not retried.
+
+## Video of 2026-12-17, watched the same day
+### Reel 27: TikTok vm.tiktok.com/ZGd4cbnRS (ThatOneQuant, @thatonequant, posted 2026-12-16, 96 s; English)
+- **How it was watched.** `scripts/watch_reel.py` (yt-dlp with no login, faster-whisper "small", one frame a second).
+  The media stayed in the session scratchpad, which a container change has since removed.
+- **Caption:** "How I Trade Statistical Arbitrage #trading #futures #quant #futurestrading #orderflow" (4,887 likes,
+  83 comments).
+- **Speech** (whisper, language en, p 1.00; "enqueue" and "yes" are whisper's NQ and ES):
+  > [0.0] So I'm going to be showing you a really powerful quantitative strategy that you've likely never seen before,
+  > which is backed by these papers… [11.5] this is my terminal specifically built for statistical arbitrage. And this
+  > one's the residual version variant… [20.5] I've got ES on the left, NQ on the right, and 10-year treasury futures
+  > down here… [28.4] every five minutes, my model takes the movement of ES and treasuries and estimates where NQ
+  > should be trading… [35.9] NQ just closed five basis points below my estimate. And if you look at the path, ES
+  > moved first… [44.8] looking at the previous 663 observations, this gap is actually larger than 93% of them…
+  > [54.4] depth Q's negative, meaning it agrees with the direction of the gap just barely… incorporating depth is
+  > actually reducing my model's error… [65.0] all three conditions are now met… [69.0] my calculated hedge ratio is
+  > 1.89 ES… [76.1] we got 265 before commissions… I lost $360 on NQ, yet I made 625 shorting ES… [91.5] It doesn't
+  > matter which one moves, as long as the gap closes.
+- **Frames:**
+  - **The papers (0:05):** price impact of order book events; cross-asset market order flow, liquidity and price
+    discovery; passive market impact; signature decomposition for pair trading; Treasury and order flow imbalance
+    with macroeconomic news; detecting lead-lag relationships in stock returns; calibration of passive impact with a
+    queue-reactive model.
+  - **The model:** "move = 10,000 × ln(price now ÷ price 5 min ago)"; "should be = 1.306 × ES − 0.085 × ZN"; "gap = NQ
+    − (1.306 ES − 0.085 ZN)"; "rank = 1 + 0.9 × (663 − 1) = 596.8; P90 = |gap| at that rank = 4.45 bp; 618 ÷ 663 =
+    93%".
+  - **The path:** a signed area "A = ½ Σ (x_i y_(i+1) − y_i x_(i+1))" = −0.07 bp² (Guo et al. 2025; Cartea, Cucuringu
+    and Jin, 2026).
+  - **Depth:** "H = Σ s v q + q0 − Σ s v"; "Q = (1.59 × 963 − 3.36 × 1,177) × 10⁻⁵ = −0.024 bp"; "gap × Q = −5.00 ×
+    −0.024 = +0.12" (Hafsi, Lillo and Szymanski, 2026); model error 4.012 without depth, 3.987 with it.
+  - **The trade:** checks "big enough 5.00 ≥ 4.45", "same direction", "smaller error"; hedge "β × NQ × $20 ÷ (ES ×
+    $50) = 1.306 × $500,613 ÷ $345,344" = 1.89; long 1 NQ, short 2 ES; "paper trade, before commissions";
+    NQ 1 × (25,013 − 25,031) × 20 = −360; ES −2 × (6,900.50 − 6,906.75) × 50 = +625; "closed 1 − 0.465 ÷ 5.003 = 90.7%".
+- **The claim:** one paper trade, with no count, no losers and no costs.
+- **What the lab had:**
+  - lead-lag 0 passes, all on crypto (`docs/EDGE_MAP.md:345`);
+  - PCA residual reversion NULL (R287);
+  - no residual test between CME index futures;
+  - the NQ spread measured in R558.
+- **What changed:**
+  - R564 drafted (`experiments/idx_residual_v1`): runner, 19 tests, mutation 21 of 21, PREREG draft, power run.
+  - The field read so far: on the E-mini, price-flow shocks "dissipate almost entirely within a second" (Takahashi
+    2025, arXiv 2508.06788, abstract and section 5.3).
+  - The data are one-minute bars of ES, NQ and ZN. 2026 is quoted at 3.38 USD and 2022-2026 at 18.59 USD (Databento,
+    2026-12-17). Buying either waits for the owner's yes, and their key, lost with the container.
