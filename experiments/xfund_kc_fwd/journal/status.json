@@ -1,20 +1,14 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-17T00:50:23.144279+00:00",
+ "updated": "2026-12-18T00:49:56.626189+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.999,
-  "gate": 0.905,
-  "kucoin": 1.0
+  "binance": 0.997,
+  "gate": 1.13,
+  "kucoin": 0.998
  },
  "data": {
-  "kucoin": {
-   "files": 642,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 873,
    "failed": 3,
@@ -24,6 +18,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "kucoin": {
+   "files": 642,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   },
   "gate": {
    "files": 860,
@@ -160,13 +160,13 @@
     "spread_in": 0.5141
    }
   ],
-  "scored_days": 56,
+  "scored_days": 57,
   "late_days": 17,
-  "total": 0.0163903793,
-  "total_2x": 0.012890379300000001,
-  "total_3x": 0.009390379300000001,
-  "total_close": 0.015397814899999999,
-  "nw_t": 3.4312466050150703,
+  "total": 0.015147645000000001,
+  "total_2x": 0.011647645000000002,
+  "total_3x": 0.008147645000000002,
+  "total_close": 0.0141550806,
+  "nw_t": 3.511887669809,
   "max_drawdown": -0.0032588007999999995,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -213,18 +213,6 @@
     "long": "binance",
     "short": "kucoin",
     "spread_in": 0.4746
-   },
-   {
-    "coin": "STARUSDT",
-    "long": "binance",
-    "short": "kucoin",
-    "spread_in": 0.4363
-   },
-   {
-    "coin": "HUMAUSDT",
-    "long": "binance",
-    "short": "kucoin",
-    "spread_in": 0.6248
    },
    {
     "coin": "CCUSDT",
@@ -293,22 +281,34 @@
     "spread_in": 0.5449
    },
    {
-    "coin": "LYNUSDT",
+    "coin": "EWYUSDT",
     "long": "binance",
     "short": "kucoin",
-    "spread_in": 1.8404
+    "spread_in": 1.5631
+   },
+   {
+    "coin": "EDENUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 1.4179
+   },
+   {
+    "coin": "BWETUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.6406
    }
   ],
-  "scored_days": 56,
+  "scored_days": 57,
   "late_days": 17,
-  "total": 0.0069325633,
-  "total_2x": 0.0039925633,
-  "total_3x": 0.0010525632999999995,
-  "total_close": 0.0073388854,
-  "nw_t": 2.334217795301148,
-  "max_drawdown": -0.0031965692,
+  "total": 0.0033878651,
+  "total_2x": 0.00037786509999999983,
+  "total_3x": -0.0026321349000000007,
+  "total_close": 0.00013526239999999985,
+  "nw_t": 0.6525069244700035,
+  "max_drawdown": -0.004004529399999999,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-17"
+ "last_day": "2026-12-18"
 }

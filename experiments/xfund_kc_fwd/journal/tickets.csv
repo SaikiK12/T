@@ -344,3 +344,9 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-14T00:40:48Z,2026-12-14,B,enter,EULUSDT,binance,kucoin,0.544947,false,ontime,0.7571,0.758,0.7736,0.773
 2026-12-17T00:41:09Z,2026-12-17,B,exit,EVAAUSDT,binance,kucoin,0.873217,false,ontime,0.4944,0.4955,0.48835,0.4894
 2026-12-17T00:41:09Z,2026-12-17,B,enter,LYNUSDT,binance,kucoin,1.840357,false,ontime,0.00139,0.00132,0.001335,0.001475
+2026-12-18T00:40:44Z,2026-12-18,B,exit,STARUSDT,binance,kucoin,0.436267,false,ontime,0.03188,0.03182,0.031915,0.03189
+2026-12-18T00:40:44Z,2026-12-18,B,exit,HUMAUSDT,binance,kucoin,0.624770,false,ontime,0.004951,0.004978,0.005048,0.005071
+2026-12-18T00:40:44Z,2026-12-18,B,exit,LYNUSDT,binance,kucoin,1.840357,true,ontime,0.00036,0.00067,,
+2026-12-18T00:40:44Z,2026-12-18,B,enter,EWYUSDT,binance,kucoin,1.563109,false,ontime,124.72,124.86,125.945,125.98
+2026-12-18T00:40:44Z,2026-12-18,B,enter,EDENUSDT,kucoin,binance,1.417929,false,ontime,0.05951,0.05956,0.0598,0.059835
+2026-12-18T00:40:44Z,2026-12-18,B,enter,BWETUSDT,binance,kucoin,0.640609,false,ontime,614.22,613.44,617.495,616.965

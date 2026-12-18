@@ -99,3 +99,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-13T01:22:21Z,2026-12-13,A,enter,FARTCOIN,deribit,hyperliquid,0.188552,false,ontime,0.05734,0.05753,0.05847,0.0584
 2026-12-14T01:20:17Z,2026-12-14,A,exit,PONS,hyperliquid,deribit,0.555306,false,ontime,0.14544,0.1464,0.14395,0.14375
 2026-12-14T01:20:17Z,2026-12-14,A,enter,APE,deribit,hyperliquid,0.401833,false,ontime,0.04812,0.04823,0.048655,0.04879
+2026-12-18T01:21:21Z,2026-12-18,A,exit,PNUT,deribit,hyperliquid,0.221044,true,ontime,0.01016,0.0114,,0.01114
+2026-12-18T01:21:21Z,2026-12-18,A,exit,JUP,deribit,hyperliquid,0.152103,false,ontime,0.19291,0.19277,0.195055,0.19517
+2026-12-18T01:21:21Z,2026-12-18,A,enter,S,deribit,hyperliquid,0.411186,false,ontime,0.0249,0.024852,0.025525,0.025541
+2026-12-18T01:21:21Z,2026-12-18,A,enter,WLFI,deribit,hyperliquid,0.375749,false,ontime,0.00644,0.00644,0.006455,0.00646

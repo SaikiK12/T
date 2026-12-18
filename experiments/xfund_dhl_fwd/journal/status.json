@@ -1,26 +1,27 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-17T01:22:22.128720+00:00",
+ "updated": "2026-12-18T01:22:20.915392+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.912,
-  "hyperliquid": 0.978
+  "deribit": 1.123,
+  "hyperliquid": 0.989
  },
  "data": {
   "deribit": {
    "files": 89,
-   "failed": 0,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "PNUT"
+   ]
   },
   "hyperliquid": {
    "files": 89,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "DASH",
-    "DOGE"
+    "ETH"
    ]
   }
  },
@@ -98,12 +99,6 @@
     "spread_in": 0.3643
    },
    {
-    "coin": "PNUT",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.221
-   },
-   {
     "coin": "ICP",
     "long": "deribit",
     "short": "hyperliquid",
@@ -120,12 +115,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1713
-   },
-   {
-    "coin": "JUP",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1521
    },
    {
     "coin": "ATOM",
@@ -150,18 +139,30 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.4018
+   },
+   {
+    "coin": "S",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.4112
+   },
+   {
+    "coin": "WLFI",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3757
    }
   ],
-  "scored_days": 25,
+  "scored_days": 26,
   "late_days": 2,
-  "total": 0.0005075997000000003,
-  "total_2x": -0.0013124003000000003,
-  "total_3x": -0.0031324002999999997,
-  "total_close": 0.0013483712000000006,
-  "nw_t": 0.08779686885520917,
+  "total": 0.0008435570000000003,
+  "total_2x": -0.0009764430000000003,
+  "total_3x": -0.0027964429999999996,
+  "total_close": 0.0016843285000000007,
+  "nw_t": 0.15144950213858183,
   "max_drawdown": -0.0043347953,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-17"
+ "last_day": "2026-12-18"
 }
