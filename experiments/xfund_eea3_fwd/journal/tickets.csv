@@ -96,3 +96,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-04T01:18:09Z,2026-12-04,A,enter,ZEN,kraken,hyperliquid,0.511144,false,ontime,3.723,3.7328,3.768,3.7655
 2026-12-06T01:20:11Z,2026-12-06,A,exit,SPX,kraken,hyperliquid,0.721161,false,ontime,0.2278,0.22808,0.23125,0.23071
 2026-12-06T01:20:11Z,2026-12-06,A,enter,TLM,kraken,aster,0.601345,false,ontime,0.000694,0.000722,0.0006995,0.000699
+2026-12-19T01:20:14Z,2026-12-19,A,exit,BICO,kraken,aster,0.849177,false,ontime,0.00763,0.0076,0.007665,0.00766
+2026-12-19T01:20:14Z,2026-12-19,A,enter,APE,kraken,aster,2.026654,false,ontime,0.0519,0.0516,0.05235,0.0519

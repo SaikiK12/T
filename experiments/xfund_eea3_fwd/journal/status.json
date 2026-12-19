@@ -1,15 +1,21 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-18T01:21:20.386743+00:00",
+ "updated": "2026-12-19T01:21:18.122680+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.99,
-  "aster": 1.0
+  "hyperliquid": 0.98,
+  "aster": 0.977
  },
  "data": {
   "aster": {
+   "files": 132,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -20,14 +26,8 @@
    "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "MELANIA"
+    "LINK"
    ]
-  },
-  "kraken": {
-   "files": 132,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -122,12 +122,6 @@
     "spread_in": 0.9356
    },
    {
-    "coin": "BICO",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.8492
-   },
-   {
     "coin": "SYRUP",
     "long": "kraken",
     "short": "hyperliquid",
@@ -156,18 +150,24 @@
     "long": "kraken",
     "short": "aster",
     "spread_in": 0.6013
+   },
+   {
+    "coin": "APE",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 2.0267
    }
   ],
-  "scored_days": 28,
+  "scored_days": 29,
   "late_days": 1,
-  "total": 0.017481184599999994,
-  "total_2x": 0.016081184599999996,
-  "total_3x": 0.0146811846,
-  "total_close": 0.0192130313,
-  "nw_t": 4.877350814259809,
+  "total": 0.018866611599999996,
+  "total_2x": 0.017466611599999998,
+  "total_3x": 0.0160666116,
+  "total_close": 0.0205984583,
+  "nw_t": 5.04826037138826,
   "max_drawdown": -0.004274743000000001,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-18"
+ "last_day": "2026-12-19"
 }

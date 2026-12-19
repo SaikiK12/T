@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-18T01:10:06.080920+00:00",
+ "updated": "2026-12-19T01:09:46.825664+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.997,
-  "gate": 1.13
+  "binance": 1.0,
+  "gate": 0.919
  },
  "data": {
   "binance": {
@@ -61,12 +61,6 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 5.4387
-   },
-   {
-    "coin": "PLAYUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 0.5299
    },
    {
     "coin": "CYBERUSDT",
@@ -151,18 +145,24 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 2.4828
+   },
+   {
+    "coin": "EDENUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 1.6098
    }
   ],
-  "scored_days": 44,
+  "scored_days": 45,
   "late_days": 8,
-  "total": 0.008838169499999998,
-  "total_2x": 0.006108169500000001,
-  "total_3x": 0.0033781695,
-  "total_close": 0.009623828999999999,
-  "nw_t": 2.577375353791515,
+  "total": 0.009798568999999998,
+  "total_2x": 0.006928569000000001,
+  "total_3x": 0.004058569,
+  "total_close": 0.0106891631,
+  "nw_t": 2.6107758258434832,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-18"
+ "last_day": "2026-12-19"
 }

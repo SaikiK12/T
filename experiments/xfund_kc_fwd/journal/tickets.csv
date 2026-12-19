@@ -350,3 +350,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T00:40:44Z,2026-12-18,B,enter,EWYUSDT,binance,kucoin,1.563109,false,ontime,124.72,124.86,125.945,125.98
 2026-12-18T00:40:44Z,2026-12-18,B,enter,EDENUSDT,kucoin,binance,1.417929,false,ontime,0.05951,0.05956,0.0598,0.059835
 2026-12-18T00:40:44Z,2026-12-18,B,enter,BWETUSDT,binance,kucoin,0.640609,false,ontime,614.22,613.44,617.495,616.965
+2026-12-19T00:41:02Z,2026-12-19,B,exit,ALPINEUSDT,binance,kucoin,0.526487,false,ontime,0.2103,0.2098,0.21255,0.21055
+2026-12-19T00:41:02Z,2026-12-19,B,enter,COLLECTUSDT,binance,kucoin,0.896050,false,ontime,0.03,0.02847,0.03022,0.03198

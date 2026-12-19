@@ -1,27 +1,27 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-18T01:20:20.450485+00:00",
+ "updated": "2026-12-19T01:20:14.479219+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.981
+  "hyperliquid": 0.972
  },
  "data": {
-  "kraken": {
-   "files": 111,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "hyperliquid": {
    "files": 111,
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "SOL",
-    "SPX"
+    "SEI",
+    "STX"
    ]
+  },
+  "kraken": {
+   "files": 111,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -152,16 +152,16 @@
     "spread_in": 0.3873
    }
   ],
-  "scored_days": 29,
+  "scored_days": 30,
   "late_days": 1,
-  "total": 0.0140314655,
-  "total_2x": 0.012771465499999999,
-  "total_3x": 0.0115114655,
-  "total_close": 0.016287562399999997,
-  "nw_t": 4.4333378625466215,
-  "max_drawdown": -0.002372038,
+  "total": 0.0138150214,
+  "total_2x": 0.0125550214,
+  "total_3x": 0.0112950214,
+  "total_close": 0.016071118299999996,
+  "nw_t": 3.941074032157417,
+  "max_drawdown": -0.0024872793999999986,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-18"
+ "last_day": "2026-12-19"
 }
