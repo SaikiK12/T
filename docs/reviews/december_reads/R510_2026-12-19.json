@@ -1,0 +1,26 @@
+{
+ "rid": "R510",
+ "utc": "2026-12-19T15:12:51Z",
+ "command": "scripts/read_xfund_eea_fast.py --look 1",
+ "scored_days": 30,
+ "verdict": "PASS",
+ "report": {
+  "scored_days": 30,
+  "fund_book_mean_bp": 3.6570280666666672,
+  "fund_book_ann_pct": 13.348152443333335,
+  "fund_book_nw_t": 4.540618535388115,
+  "net_book_cum": 0.011895155900000001,
+  "price_cum": 0.0009240717000000002,
+  "measured_cost_cum": 0.0031798654999999998,
+  "verdict": "PASS",
+  "at_look": {
+   "scored_days": 30,
+   "fund_book_mean_bp": 3.6570280666666672,
+   "fund_book_ann_pct": 13.348152443333335,
+   "fund_book_nw_t": 4.540618535388115,
+   "net_book_cum": 0.011895155900000001,
+   "price_cum": 0.0009240717000000002,
+   "measured_cost_cum": 0.0031798654999999998
+  }
+ }
+}
