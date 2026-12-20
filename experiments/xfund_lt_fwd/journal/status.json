@@ -1,18 +1,22 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-19T01:00:52.289933+00:00",
- "waiting": false,
+ "updated": "2026-12-20T01:01:13.839659+00:00",
+ "waiting": true,
  "ready": {
-  "mexc": 1.0,
-  "lighter": 0.948
+  "mexc": 0.974,
+  "lighter": 0.857
  },
  "data": {
   "mexc": {
    "files": 117,
-   "failed": 0,
+   "failed": 3,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "S_USDT",
+    "VIRTUAL_USDT",
+    "XAU_USDT"
+   ]
   },
   "lighter": {
    "files": 195,
@@ -20,145 +24,5 @@
    "changed_on_overlap": 0,
    "failed_some": []
   }
- },
- "A": {
-  "set": "mexc+lighter",
-  "lookback": 14,
-  "threshold": 0.05,
-  "slots": 20,
-  "why": "R288's Lighter set with the highest 1x net (6.20%/yr, NW t 6.77)",
-  "held_now": [
-   {
-    "coin": "1000BONKUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0899
-   },
-   {
-    "coin": "1000PEPEUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1676
-   },
-   {
-    "coin": "OPUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1268
-   },
-   {
-    "coin": "LINKUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0873
-   },
-   {
-    "coin": "SEIUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0722
-   },
-   {
-    "coin": "WLFIUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0796
-   },
-   {
-    "coin": "ETHFIUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0847
-   },
-   {
-    "coin": "CCUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1553
-   },
-   {
-    "coin": "JUPUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1046
-   },
-   {
-    "coin": "STRKUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1139
-   },
-   {
-    "coin": "APTUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1112
-   },
-   {
-    "coin": "HBARUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.1084
-   },
-   {
-    "coin": "PENDLEUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.1309
-   },
-   {
-    "coin": "CHIPUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.112
-   },
-   {
-    "coin": "AAVEUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0901
-   },
-   {
-    "coin": "POLUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.08
-   },
-   {
-    "coin": "ZECUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0779
-   },
-   {
-    "coin": "AEROUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0779
-   },
-   {
-    "coin": "ENAUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0748
-   },
-   {
-    "coin": "STABLEUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 1.0261
-   }
-  ],
-  "scored_days": 57,
-  "late_days": 18,
-  "total": -0.00023326900000000003,
-  "total_2x": -0.0035332690000000003,
-  "total_3x": -0.0068332689999999995,
-  "total_close": 0.0008814196000000002,
-  "nw_t": -0.10257902987399177,
-  "max_drawdown": -0.0045535545,
-  "replay_days": 62,
-  "replay_total": 0.0068659169
- },
- "last_day": "2026-12-19"
+ }
 }

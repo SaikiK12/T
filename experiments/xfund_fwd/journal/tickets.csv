@@ -568,3 +568,6 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T00:31:29Z,2026-12-18,B,exit,LYNUSDT,mexc,binance,0.333451,true,ontime,0.00145,0.00036,,
 2026-12-18T00:31:29Z,2026-12-18,C,exit,TUSDT,gate,mexc,0.426111,false,ontime,0.003316,0.003314,0.003353,0.00335
 2026-12-18T00:31:29Z,2026-12-18,C,enter,HEIUSDT,mexc,gate,3.345173,false,ontime,0.02058,0.02054,0.019765,0.01969
+2026-12-20T00:31:40Z,2026-12-20,B,enter,CCUSDT,mexc,binance,0.110065,false,ontime,0.0784,0.07841,0.077865,0.07786
+2026-12-20T00:31:40Z,2026-12-20,C,exit,CTSIUSDT,gate,mexc,0.628274,false,ontime,0.01729,0.01719,0.017315,0.017275
+2026-12-20T00:31:40Z,2026-12-20,C,enter,EDENUSDT,gate,mexc,2.882259,false,ontime,0.07516,0.07513,0.073795,0.073745

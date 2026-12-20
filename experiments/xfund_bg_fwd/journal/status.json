@@ -1,13 +1,19 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-19T01:09:46.825664+00:00",
+ "updated": "2026-12-20T01:10:22.760810+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.919
+  "gate": 0.934
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -17,12 +23,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -153,16 +153,16 @@
     "spread_in": 1.6098
    }
   ],
-  "scored_days": 45,
+  "scored_days": 46,
   "late_days": 8,
-  "total": 0.009798568999999998,
-  "total_2x": 0.006928569000000001,
-  "total_3x": 0.004058569,
-  "total_close": 0.0106891631,
-  "nw_t": 2.6107758258434832,
+  "total": 0.012900586699999998,
+  "total_2x": 0.009960586700000001,
+  "total_3x": 0.0070205866999999995,
+  "total_close": 0.013895230299999999,
+  "nw_t": 2.299453782839351,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-19"
+ "last_day": "2026-12-20"
 }

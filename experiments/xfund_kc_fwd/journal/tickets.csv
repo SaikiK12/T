@@ -352,3 +352,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T00:40:44Z,2026-12-18,B,enter,BWETUSDT,binance,kucoin,0.640609,false,ontime,614.22,613.44,617.495,616.965
 2026-12-19T00:41:02Z,2026-12-19,B,exit,ALPINEUSDT,binance,kucoin,0.526487,false,ontime,0.2103,0.2098,0.21255,0.21055
 2026-12-19T00:41:02Z,2026-12-19,B,enter,COLLECTUSDT,binance,kucoin,0.896050,false,ontime,0.03,0.02847,0.03022,0.03198
+2026-12-20T00:40:57Z,2026-12-20,A,exit,LIGHTUSDT,gate,kucoin,0.365078,false,ontime,0.2402,0.24,0.23955,0.23886
+2026-12-20T00:40:57Z,2026-12-20,A,enter,BTWUSDT,kucoin,gate,3.590312,false,ontime,3.071735,2.941315,3.0520365,2.9390055
+2026-12-20T00:40:57Z,2026-12-20,B,exit,AVAUSDT,binance,kucoin,0.473942,false,ontime,0.1876,0.1883,0.1873,0.1883
+2026-12-20T00:40:57Z,2026-12-20,B,enter,CAPUSDT,kucoin,binance,0.849824,false,ontime,0.09157,0.09164,0.091465,0.09164

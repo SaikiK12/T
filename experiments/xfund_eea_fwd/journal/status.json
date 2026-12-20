@@ -1,21 +1,18 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-19T01:20:14.479219+00:00",
+ "updated": "2026-12-20T01:20:16.019259+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.972
+  "hyperliquid": 1.0
  },
  "data": {
   "hyperliquid": {
    "files": 111,
-   "failed": 2,
+   "failed": 0,
    "changed_on_overlap": 0,
-   "failed_some": [
-    "SEI",
-    "STX"
-   ]
+   "failed_some": []
   },
   "kraken": {
    "files": 111,
@@ -42,12 +39,6 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.4968
-   },
-   {
-    "coin": "RENDER",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.3678
    },
    {
     "coin": "KAITO",
@@ -110,12 +101,6 @@
     "spread_in": 0.5339
    },
    {
-    "coin": "MON",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.7921
-   },
-   {
     "coin": "SYRUP",
     "long": "kraken",
     "short": "hyperliquid",
@@ -150,18 +135,30 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.3873
+   },
+   {
+    "coin": "XMR",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.6563
+   },
+   {
+    "coin": "NOT",
+    "long": "hyperliquid",
+    "short": "kraken",
+    "spread_in": 0.5615
    }
   ],
-  "scored_days": 30,
+  "scored_days": 31,
   "late_days": 1,
-  "total": 0.0138150214,
-  "total_2x": 0.0125550214,
-  "total_3x": 0.0112950214,
-  "total_close": 0.016071118299999996,
-  "nw_t": 3.941074032157417,
+  "total": 0.0145333097,
+  "total_2x": 0.0132733097,
+  "total_3x": 0.0120133097,
+  "total_close": 0.016789406599999997,
+  "nw_t": 4.295465060220814,
   "max_drawdown": -0.0024872793999999986,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-19"
+ "last_day": "2026-12-20"
 }
