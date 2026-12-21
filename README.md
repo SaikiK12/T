@@ -270,6 +270,9 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Track D campaign 1 prior-work map and data access, 2026-12-21](docs/reviews/edge_xasset_1_prior_20261221.md):
+    no round has read post-release minute windows or event-day option premia; Deribit history serves options from
+    2024-11-21 only.
   - [Is dYdX a fourth floorless venue? 2026-11-24](docs/reviews/dydx_premise_20261124.md): no. Cross markets are
     floorless but premium-driven, isolated markets have a floor, and the venue trades $42M a day.
   - [Self-review of my research choices, 2026-11-23](docs/reviews/self_review_20261123.md): outcomes by lens for R507-R525,
