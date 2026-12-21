@@ -139,3 +139,9 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R527 gap_combo3_fast** (look 1, read 2026-12-15): PASS at 20 common scored days, combined fund_book NW t 5.18,
   cumulative net +0.41%; no money on this look (Harvey block, addendum 2026-11-26b), and the 30-day look
   (`scripts/read_gap3_fast_30d.py`, addendum 2026-12-15) runs from 12-25 (`experiments/gap_combo3_fast/FINDINGS.md:1`).
+
+## R750 d_macro_release_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R750 d_macro_release_v1** (REGISTERED / PENDING in the registry): **done: T1 PARTIAL, T2 PARTIAL** by the frozen
+  rule, run once 2026-12-21. No PASS. Continuation after US CPI, payrolls and FOMC releases (16-minute delay, 4 h)
+  earns +27.4 bp gross per event in 2024-2026 (t 1.33) and +3.4 bp at 2x (t 0.17); -28.6 bp (t -1.04) in 2021-2023.
+  2024 holds 95% of the net sum, one FOMC 47% (`experiments/d_macro_release_v1/FINDINGS.md:1-7`).
