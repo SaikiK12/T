@@ -158,3 +158,12 @@ Forecasts: F234 (P(PASS of either) 0.02) resolves 0; F235 (P(both NULL) 0.55) re
   should price at these numbers, and at 2x for safety.
 - Open rungs with new data needs: an entry just before the release (needs 12:00-19:00 trades), an exit after the
   release spike (needs marks), SOL and USDC linear daily options.
+
+## Note 2026-12-21 (after review v1): the measured cost is a lower bound
+- The 8-10 bp a straddle (6 bp of taker fees plus a half-spread from the amount-weighted buy IV minus sell IV of
+  screen trades; the price-minus-mark check agrees) comes from trades that takers chose to make. They mix strikes
+  within ±2% of the money and two hours of IV drift. A rule that must buy or sell at 10:00 every day pays the quoted
+  spread at that time, which is probably wider.
+- Carry it forward as a **lower bound** on a fixed-clock taker's cost. Any later one-day option lane that reuses it
+  (including the summary's rank-1 next campaign, the weekday straddle) should decide at **2x and 3x** of this cost,
+  not 1x, until a quote recorder measures the 10:00 bid/ask.

@@ -2,7 +2,8 @@
 
 **Verdict: FAIL on both trials by the frozen rule (registry label FAIL).** Over 2025-12-01..2026-11-30, holding
 blue-chip USD lending earned less than the 3-month T-bill once the move costs and the 0.5%/yr loss haircut are paid:
-- **T1, the monthly equal-weight basket:** 1.94%/yr net at 1x (0.53 bp/day), 1.06 bp/day under cash, t -4.59.
+- **T1, the monthly equal-weight basket:** 1.94%/yr net at 1x (0.53 bp/day), 0.53 bp/day under cash (cash 1.06
+  bp/day), t -4.59.
 - **T2, the weekly rotation:** 2.45%/yr (0.67 bp/day), 0.39 under cash, t -2.54.
 - **The bar:** both nets are about a third of the 1.52 bp/day bar at 1x, and near zero at 3x.
 

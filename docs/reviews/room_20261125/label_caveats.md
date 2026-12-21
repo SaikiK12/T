@@ -160,3 +160,14 @@ The registry rows stay as written (append-only). These lines record each verdict
   over DGS3MO -0.53 bp/day, t -4.59), the weekly rotation 2.45%/yr (-0.39, t -2.54); both far under the 1.52 bp/day
   bar. Gross before costs: basket 3.47%/yr, rotation 4.64%/yr, cash 3.86%/yr. sUSDe (reference) equal to cash
   (`experiments/d_defi_yield_v1/FINDINGS.md:1-14`).
+
+## R753 d_macro_release_fwd: superseded by R754 on 2026-12-21 (added 2026-12-21)
+- **R753 d_macro_release_fwd** (REGISTERED / PENDING in the registry): **superseded by R754 d_macro_release_fwd_v2
+  before its first event**, with no ticket written and no forward price read. Review v1 found failure paths in its
+  frozen runner (one persistent download error stops every later event and the read; a missing Binance CHECKSUM is
+  accepted unchecked; an FOMC moved into another month is traded twice; the read marker is written before the read).
+  R754 keeps R753's rule, window, costs and read date (2027-12-20) with those paths fixed, and carries 0 trials.
+  F242/F243 are voided by F244/F245 and re-entered as F246/F247 (`experiments/d_macro_release_fwd/NOTES.md:1`).
+- **R750 d_macro_release_v1:** its FINDINGS lines "A PARTIAL here has no forward lane attached" and "This rung
+  closes" were overtaken by the campaign's forward step; see the note of 2026-12-21 at the end of
+  `experiments/d_macro_release_v1/FINDINGS.md`.

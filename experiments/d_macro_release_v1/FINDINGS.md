@@ -175,3 +175,16 @@ either) 0.03) resolves 0, and F231 (P(both NULL) 0.6) resolves 0 (both PARTIAL).
   unless the effect exceeds about 160 bp (event sd about 196 bp), so I do not propose it.
 - M290's open rungs are the ones the PREREG names: a surprise-signed rule (needs consensus data), a seconds clock in
   the first minutes (needs aggTrades), and maker entry. None is cheap.
+
+## Note 2026-12-21 (after review v1): a forward monitor was attached after all
+- Two lines above are no longer true: "A PARTIAL here has no forward lane attached" (section Program and gate) and
+  "This rung closes" (section Next). They were written before the campaign's forward step. That step's rule gives a
+  forward lane to any trial that PASSED or ended PARTIAL with a positive 2x net. T1 qualifies (+3.4 bp at 2x, t 0.17).
+- The forward lane is exploratory and cannot decide anything at its power. R753 (`experiments/d_macro_release_fwd`)
+  was registered first and superseded the same day, before its first event, by R754
+  ([`d_macro_release_fwd_v2`](../d_macro_release_fwd_v2/PREREG.md)), whose runner fixes failure paths found in
+  R753's. R754 records T1 unchanged on the 32 CPI, NFP and FOMC releases of 2027 (2027-01-08..2027-12-10) and reads
+  once on 2027-12-20 (expected gross t 0.79 at this lane's 27.4 bp).
+- What still holds: this lane earns nothing toward money, and the verdict is unchanged (PARTIAL, no edge on this
+  data). Re-cutting this lane by type, coin or year is still not allowed. R754 can show a large effect or the sign
+  in one year. A PASS there buys a confirmatory lane, not money.

@@ -1,11 +1,12 @@
 # Track D campaign 1 (cross-asset, macro and spot): summary, 2026-12-21
 
 Branch `kiro/edge-xasset-1` (from `claude/yo-9a1k5w` at dce427328). Prior-work map and data probes:
-[`edge_xasset_1_prior_20261221.md`](edge_xasset_1_prior_20261221.md). Ids used: rounds R750-R753, methods
-M1050-M1052, forecasts F230-F243, lane folders `experiments/d_*`.
+[`edge_xasset_1_prior_20261221.md`](edge_xasset_1_prior_20261221.md). Ids used: rounds R750-R754, methods
+M1050-M1052, forecasts F230-F247, lane folders `experiments/d_*`.
 
 **Result in one line.** No lane passed. R750's continuation rule after US releases is PARTIAL (+3.4 bp an event at
-2x, t 0.17), so it got one exploratory forward monitor (R753, read 2027-12-20). The event-day straddle premium
+2x, t 0.17), so it got one exploratory forward monitor (R754, which superseded R753
+before its first event; read 2027-12-20). The event-day straddle premium
 (R751) is NULL, and stablecoin lending (R752) pays about the T-bill gross and less than cash net (FAIL). Nothing here
 is a money question for the owner.
 
@@ -55,7 +56,8 @@ What the numbers say:
 - **R751.** The release-day premium is priced. Per coin and post hoc, BTC's event IV runs higher (46.0 against 38.5)
   with the same moves (T1 gross +32 bp, t 1.78), while ETH loses (-24.5). The two cancel. The useful fact is the
   **measured cost**: a taker one-day ATM straddle costs about 8 bp of spot on BTC and 10 bp on ETH (half-spread plus
-  6 bp fees), half the 16 bp that O3b assumed.
+  6 bp fees), half the 16 bp that O3b assumed. It comes from trades takers chose to make, so it is a **lower bound**
+  on what a fixed-clock taker pays at 10:00 (R751 FINDINGS, note of 2026-12-21).
 - **R752.** Before costs, lending paid about the bill (basket 3.47%/yr against 3.86%). Gas and the haircut put it
   under cash. sUSDe paid 3.79%/yr in the verdict year, the same as cash, against 10.45%/yr in 2024-02..2025-11. sUSDe
   is not offered to EU residents.
@@ -70,31 +72,44 @@ Forecasts F230-F241 were written before each freeze and resolved after each run:
 The campaign rule: a lane survives if a trial PASSED, or ended PARTIAL with a positive net at 2x. Only **R750 T1**
 qualifies (+3.4 bp at 2x). R750 T2 is negative at 2x (-51.4), and R751 and R752 have no survivor.
 
-- **R753 `experiments/d_macro_release_fwd/`**, labelled **exploratory**. PREREG sha d5ebfa71…, frozen 2026-12-21. It
-  copies R750's T1 rule by importing R750's frozen code (`scripts/run_d_macro_release.py`; parent PREREG sha
+- **R754 `experiments/d_macro_release_fwd_v2/`**, labelled **exploratory**. PREREG sha cd7f0e84…, frozen 2026-12-21.
+  It supersedes **R753** (`experiments/d_macro_release_fwd/`, sha d5ebfa71…), registered earlier the same day and
+  never run. Review v1 found failure paths in R753's frozen runner (see R753's [`NOTES.md`](../../experiments/d_macro_release_fwd/NOTES.md)), so R754 keeps R753's
+  question, rule, window, costs, read and forecasts, and only changes the failure handling (below). It copies R750's
+  T1 rule by importing R750's frozen code (`scripts/run_d_macro_release.py`; parent PREREG sha
   606247403e92…).
 - **Window:** start 2026-12-22, events with t0 up to 2027-12-10: 32 events (12 CPI, 12 NFP, 8 FOMC).
   - CPI and NFP 2027 dates come from the BLS schedule pages via the Wayback Machine. These are the only 2027 BLS dates
     reachable: the Wayback copy of `bls.ics` is the same file as the 2026-11-03 archive and ends 2026-12-30.
-  - Each run re-checks the BLS pages (live, else Wayback) and the Fed calendar, and logs any moved date.
+  - Each run re-checks the BLS pages (live, else Wayback) and the Fed calendar, and logs any moved or removed date.
+    A release absent from a later pre-release capture of its type and year is dropped and listed (this covers an
+    FOMC meeting moved into another month, which R753 would have traded twice).
 - **Prices:** data.binance.vision daily 1m zips, checked against Binance's CHECKSUM. Replaying R750's event of
-  2026-11-10 through the forward code reproduced R750's numbers exactly.
+  2026-11-10 through the forward code reproduced R750's numbers exactly (R753's code, and R754's row for row).
+- **Failure handling (R754):** a file that keeps failing (HTTP error other than 404, network error, checksum
+  mismatch) or a missing `.CHECKSUM` makes only its event wait; the run exits 1 so the job shows it. After the
+  file's 7-day grace the coin is ticketed `missing`, with the reason in `files.csv`. Files used without a published
+  checksum are counted in `status.json` and the read. The read is computed before `results/.read_started` is
+  written, so a read-time exception is retried the next day instead of losing the lane. The read code was dry-run on
+  a scratch lane holding the replayed 2026-11-10 event.
 - **Journal:** append-only `journal/tickets.csv` (one row per clock and coin, events and placebos), `files.csv` and
   `calendar_checks.csv`. `results/status.json` holds counts only.
-- **Runner:** `scripts/forward_d_macro_release.py`, 18 tests. Workflow
+- **Runner:** `scripts/forward_d_macro_release_v2.py`, 29 tests, seven mutations caught. Workflow
   `.github/workflows/claude-d-macro-release-fwd.yml`, daily at 09:23 UTC:
   - actions pinned by SHA (copied from `claude-lst-fwd-read.yml`), `permissions: contents: write` only;
   - uv sync from the hashed lock;
-  - commits only `experiments/d_macro_release_fwd`, with a pull --rebase retry loop;
+  - commits only `experiments/d_macro_release_fwd_v2`, with a pull --rebase retry loop;
   - actionlint clean.
-- **Local run 2026-12-21:** "before the start 2026-12-22T00:00:00Z: nothing fetched, nothing written". A scratch copy
-  of the lane, run with a clock one day later, read the live Fed page and the Wayback BLS captures (bls.gov 403). It
-  appended nothing because the captures agree, and wrote only `status.json` (32 events, 0 due).
+- **Local run 2026-12-21 (R754):** "before the start 2026-12-22T00:00:00Z: nothing fetched, nothing written". A
+  scratch copy of the lane, run with a clock one day later, read the live Fed page and the Wayback BLS captures
+  (bls.gov 403). It appended nothing because the captures agree, and wrote only `status.json` (32 events, 0 due, 0
+  dropped).
 - **Read date: 2027-12-20.** The read applies R750's `trial_stats`/`decide` and `lab.gate.go_real` at 2x.
 - **Power, stated honestly.** The event sd implied by R750 is 195.8 bp. With 32 events, the expected gross t is
   **0.43 at 15 bp** and **0.79 at 27 bp**, and the expected 2x net t is 0.10 at 27 bp. 80% power at 27 bp needs about
-  413 events, about 13 years of releases. **R753 is a monitor, not a decider.** A PASS there would buy a confirmatory
-  lane, not money. Forecasts F242 (PASS 0.02), F243 (forward gross mean > 0, 0.55).
+  413 events, about 13 years of releases. **R754 is a monitor, not a decider.** A PASS there would buy a confirmatory
+  lane, not money. Forecasts F246 (PASS 0.02), F247 (forward gross mean > 0, 0.55); R753's F242/F243 are voided by
+  F244/F245.
 
 ## 4. Checks run, against the FEAT-001 baseline
 
@@ -106,16 +121,16 @@ The baseline at 3777ba73a:
 
 | Check | Result at the final commit | Against the baseline |
 |---|---|---|
-| `python -m unittest discover -s tests -t .` | 3,981 tests, 4 failures + 2 errors, 7 skipped (422 s) | the same 6 names |
-| `python -m lab check --suite fast` | 3,941 tests, 1F + 2E (271 s) | the same 3 |
+| `python -m unittest discover -s tests -t .` | 4,010 tests, 4 failures + 2 errors, 7 skipped (410 s; after the review v1 fixes) | the same 6 names |
+| `python -m lab check --suite fast` | 3,970 tests, 1F + 2E (313 s) | the same 3 |
 | `python -m lab integrity` | 4 errors, 19 warnings | same 4 errors |
 | `scripts/catalog.py --check`, `scripts/carte.py --check` | 0, 0 | same |
 | `scripts/check_doc_links.py --max 3` | 0 (the 3 old links in `room_20261208/audit_docs.md`) | same |
 | `scripts/precommit_guard.py`, `append_only_check.py`, `frozen_inputs_check.py` | clean, 0, 0 | same |
-| actionlint on the new workflow | 0 | new |
+| actionlint on the new workflow (after repointing it to R754) | 0 | new |
 
 Each lane also has mutation checks: R750 4 mutations, R751 6, R752 7 (one more was not caught on its own; it is
-disclosed in R752's PREREG), R753 4. Every lane was hand-checked against raw data, and each run checked its data
+disclosed in R752's PREREG), R753 4, R754 7. Every lane was hand-checked against raw data, and each run checked its data
 files against their provenance hashes before and after.
 
 ## 5. What was not checked
@@ -134,19 +149,20 @@ files against their provenance hashes before and after.
   - Fluid's docs were not read in full;
   - the USDC print of 2026-01-18 (1.00828) is probably a coins.llama.fi artefact; it is the worst day of both
     trials and was kept.
-- **R753:** the workflow has not run on GitHub. It runs only on the default branch after a merge. A release removed
-  from the schedule (not moved) is not handled.
+- **R754:** the workflow has not run on GitHub. It runs only on the default branch after a merge. The removal rule
+  trusts the page parsers: a page that parses only part of a year would drop a release that still happens (it would
+  be listed in `status.json`).
 - The orchestrator pushes this branch. Nothing here was pushed.
 
 ## 6. Merge-collision risks with the other tracks
 
-- **Forecast ids F230-F243** are taken in `registry/forecasts.csv`. Other tracks pick the next free F id in their own
+- **Forecast ids F230-F247** are taken in `registry/forecasts.csv`. Other tracks pick the next free F id in their own
   checkouts, so the same ids may come back from them. `merge=union` keeps both lines, and the duplicate ids then need
   a renumbering row.
 - **Appends to `docs/reviews/room_20261125/label_caveats.md`** (R750, R751, R752 sections) and
   **`docs/GATES_ADDENDA.md`** (R750's disclosed 2020 power read). Both files are append-only. label_caveats has
   `merge=union`; GATES_ADDENDA does not, so a conflict there must keep both sides.
-- **`registry/lane_families.csv`** (4 rows `d_*`) and **`registry/methods.csv`** (M1050-M1052 appended; M290's rid
+- **`registry/lane_families.csv`** (5 rows `d_*`) and **`registry/methods.csv`** (M1050-M1052 appended; M290's rid
   edited). Both files end in rows that every track appends to.
 - Regenerated files: `docs/guides/CARTE.fr.md`, `experiments/README.md`, `scripts/README.md`, `lab/README.md`. After
   a merge, rerun `scripts/catalog.py` and `scripts/carte.py`; do not hand-merge them.
@@ -162,12 +178,12 @@ is the chance of a frozen PASS that survives forward, from the family pass share
 
 | Rank | Campaign | Value | P | Cost | Score | Why |
 |---|---|---|---|---|---|---|
-| 1 | **One-day Deribit straddle by weekday at the measured cost** (O3b's Saturday-rich, Sunday-cheap pattern, repriced at R751's 8-10 bp instead of 16, on the 760 days already on disk, then forward from the live API) | 2 | 0.05 | 0.5 | 0.20 | Cheapest: data held, cost model measured. O3b's Saturday row was -47.8 bp move minus premium over 2022-2026 but +14.6 in 2026, so the in-sample window is mostly seen and the read is gate 0. Its purpose is to decide whether a forward weekday-vol lane is worth a slot |
+| 1 | **One-day Deribit straddle by weekday at the measured cost** (O3b's Saturday-rich, Sunday-cheap pattern, repriced at R751's 8-10 bp instead of 16, on the 760 days already on disk, then forward from the live API) | 2 | 0.05 | 0.5 | 0.20 | Cheapest: data held, cost model measured, but R751's 8-10 bp is a lower bound for a fixed 10:00 taker, so the lane must decide at 2x and 3x of it. O3b's Saturday row was -47.8 bp move minus premium over 2022-2026 but +14.6 in 2026, so the in-sample window is mostly seen and the read is gate 0. Its purpose is to decide whether a forward weekday-vol lane is worth a slot |
 | 2 | **Stock and commodity perps against their underlying across closed-market gaps** (Hyperliquid xyz, MEXC TradFi, Kraken; underlying from Yahoo via `lab/markets.py`, CME settlements for commodities): weekend and holiday gaps, the reopen convergence, cross-venue spreads | 4 | 0.12 | 3 | 0.16 | Calendar (15-21%) and carry_tradfi (29%) are the lab's best non-carry families. R462's weekend fade holds in sample, and R530 is forward. R547's single-stock Kraken/xyz funding gap failed (0.41 bp/day), so the open rungs are commodities and indices, holiday closures, and the reopen leg on venues other than xyz. Cost is in fetching venue histories |
 | 3 | **Deribit skew and term structure with real bid/ask from a live chain recorder** (forward only) | 3 | 0.05 | 3 | 0.05 | Options are 0 of 14 decided. R751 shows half-spreads of 0.35-0.53 vol points on BTC, so quoted costs are low enough to test. But no history of quotes exists, so this needs months of recording first |
 | 4 | **LST discounts and Pendle PTs forward** | 3 | 0.15 | 0.2 | n/a | Already running (R555 reads 2027-06-13 and 2027-12-13; R551 open). Nothing to start: wait for the reads |
 | 5 | **Dealer gamma, next gex.md rung** (rung g: Deribit futures and perp flow as the hedging venue, possible for 2024-11-21+) | 2 | 0.03 | 1.5 | 0.04 | R292, R416, R539 and R540 are all NULL. Deribit history serves futures only from late 2024 too |
-| 6 | **R750 follow-ups** (FOMC-only, maker entry, seconds clock) | 2 | 0.03 | 1.5 | 0.04 | The FOMC subset is post hoc and flipped sign between samples. R753 already records the 2027 events, so the cheapest follow-up is to wait for its read and pool the 123 events |
+| 6 | **R750 follow-ups** (FOMC-only, maker entry, seconds clock) | 2 | 0.03 | 1.5 | 0.04 | The FOMC subset is post hoc and flipped sign between samples. R754 already records the 2027 events, so the cheapest follow-up is to wait for its read and pool the 123 events |
 
 **Recommendation.** Run rank 1 first as a single frozen gate-0 read (half a session, data on disk). Then make rank 2,
 the stock and commodity perps, the track's campaign 2: it has the most value if it works. Yield ideas from R752 are closed for blue-chip lending: it pays the bill. Only lanes with a
