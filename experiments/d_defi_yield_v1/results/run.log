@@ -1,0 +1,8 @@
+universe 26 pools; verdict ['2025-12-01', '2026-11-30'], discovery ['2023-01-01', '2025-11-30']
+T1 verdict: 1x net 0.5306 bp/day (1.937%/yr) excess -0.5256 (t -4.589); 2x net 0.2482 bp/day (0.906%/yr) excess -0.808 (t -4.005); 3x net -0.0341 bp/day (-0.124%/yr) excess -1.0903 (t -3.689); cash 1.0562; switches 8, cost 1x 20.61 USD; rule FAIL
+T1 discovery: 1x net -2.9879 bp/day (-10.906%/yr) excess -4.3363 (t -3.9); 2x net -7.2181 bp/day (-26.346%/yr) excess -8.5665 (t -3.91); 3x net -11.4483 bp/day (-41.786%/yr) excess -12.7967 (t -3.906); cash 1.3483; switches 24, cost 1x 901.03 USD; rule FAIL
+T2 verdict: 1x net 0.6708 bp/day (2.448%/yr) excess -0.3854 (t -2.538); 2x net 0.2076 bp/day (0.758%/yr) excess -0.8486 (t -3.818); 3x net -0.2555 bp/day (-0.933%/yr) excess -1.3118 (t -4.282); cash 1.0562; switches 36, cost 1x 33.81 USD; rule FAIL
+T2 discovery: 1x net -8.5162 bp/day (-31.084%/yr) excess -9.8645 (t -4.995); 2x net -18.4729 bp/day (-67.426%/yr) excess -19.8212 (t -5.079); 3x net -28.4295 bp/day (-103.768%/yr) excess -29.7778 (t -5.104); cash 1.3483; switches 66, cost 1x 2120.76 USD; rule FAIL
+sUSDe reference verdict: net 1.0384 bp/day, excess -0.0178 (t -0.065)
+sUSDe reference discovery: net 2.8631 bp/day, excess 1.5785 (t 5.301)
+VERDICT T1 FAIL T2 FAIL (registry {'T1': 'FAIL', 'T2': 'FAIL'})

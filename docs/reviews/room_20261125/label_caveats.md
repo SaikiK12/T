@@ -152,3 +152,11 @@ The registry rows stay as written (append-only). These lines record each verdict
   earns +3.8 bp gross per event short (t 0.18), -14.1 bp at 2x; contrast against same-weekday non-event days t 0.26.
   Event-day IV is marked up about 7 vol points and that is about fair. Measured taker cost of a one-day straddle:
   BTC about 8 bp, ETH about 10 bp (`experiments/d_event_vol_v1/FINDINGS.md:1-9`).
+
+## R752 d_defi_yield_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R752 d_defi_yield_v1** (REGISTERED / PENDING in the registry): **done: T1 FAIL, T2 FAIL** by the frozen rule, run
+  once 2026-12-21. Blue-chip USD stablecoin lending (26 DefiLlama pools on Ethereum, Arbitrum, Base) over
+  2025-12..2026-11, net of gas, swaps and a 0.5%/yr haircut on 2,000 USD: the monthly basket 1.94%/yr at 1x (excess
+  over DGS3MO -0.53 bp/day, t -4.59), the weekly rotation 2.45%/yr (-0.39, t -2.54); both far under the 1.52 bp/day
+  bar. Gross before costs: basket 3.47%/yr, rotation 4.64%/yr, cash 3.86%/yr. sUSDe (reference) equal to cash
+  (`experiments/d_defi_yield_v1/FINDINGS.md:1-14`).
