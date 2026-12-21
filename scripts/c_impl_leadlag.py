@@ -35,6 +35,7 @@ import os
 import subprocess
 import sys
 import time
+import types
 import zipfile
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timezone
@@ -773,9 +774,20 @@ def _null_job(args):
     return out
 
 
+def _register_module():
+    """The frozen runner loads this file with spec_from_file_location without adding it to sys.modules, so worker
+    processes could not unpickle its functions by name. Register a module object that holds this file's globals."""
+    m = sys.modules.get(__name__)
+    if m is None or getattr(m, "_day_job", None) is not _day_job:
+        mod = types.ModuleType(__name__)
+        mod.__dict__.update(globals())
+        sys.modules[__name__] = mod
+
+
 def _pool_map(fn, jobs):
     if len(jobs) <= 1:
         return [fn(j) for j in jobs]
+    _register_module()
     with ProcessPoolExecutor(max_workers=WORKERS) as ex:
         return list(ex.map(fn, jobs))
 
@@ -889,16 +901,23 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
     sel_path = out / "selection.json"
     usable = {k: [r for r in v if r["usable"]] for k, v in files.items()}
     meta = {"rid": cfg["rid"], "prereg_sha256": prereg_sha, "git_head": _git_head(),
-            "impl_lock": (ROOT / LANE / "IMPL.sha256").read_text().split("\n"),
+            "impl_lock": ((ROOT / LANE / "IMPL.sha256").read_text().split("\n")
+                          if (ROOT / LANE / "IMPL.sha256").exists() else None),
             "bybit_ob_sha256": BYBIT_OB_SHA, "started_utc": datetime.now(timezone.utc).isoformat()}
     cells = all_cells(cfg)
     assert len(cells) == 270
     if not sel_path.exists():
         return _phase1(cfg, usable, out, meta, cells)
+    return _phase2(cfg, usable, out, meta, cells, _phase2_selection(out))
+
+
+def _phase2_selection(out):
+    """The committed selection, or LaneError: validation is never read before selection.json is committed."""
+    sel_path = Path(out) / "selection.json"
     rel = str(sel_path.relative_to(ROOT)) if sel_path.is_relative_to(ROOT) else str(sel_path)
-    if not common.committed(rel, ROOT):
-        raise common.LaneError("results/selection.json is not committed: commit it before validation is read")
-    return _phase2(cfg, usable, out, meta, cells, json.loads(sel_path.read_text()))
+    if not sel_path.exists() or not common.committed(rel, ROOT):
+        raise common.LaneError("results/selection.json is absent or not committed: commit it before validation")
+    return json.loads(sel_path.read_text())
 
 
 def _phase1(cfg, usable, out, meta, cells):

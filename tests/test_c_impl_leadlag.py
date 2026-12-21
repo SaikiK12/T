@@ -25,14 +25,17 @@ DAY0 = im.day_ms("2023-07-13")
 HALF = 0.5e-4          # half spread, as a fraction
 
 
-def synthetic(delay_ms=2000.0, n_jumps=200, jump_bp=12.0, seed=1, okx_delay_ms=None):
+def synthetic(delay_ms=2000.0, n_jumps=200, jump_bp=12.0, seed=1, okx_delay_ms=None, day="2023-07-13",
+              jump_sd_bp=0.0):
     """Leader price X jumps by +-jump_bp every 60 s (random sign); a buyer print at X(1+h) and a seller print at
     X(1-h) every 100 ms, so the trade mid is X. The Bybit book quotes X(t - delay) +- h every 100 ms."""
     rng = np.random.default_rng(seed)
-    grid = DAY0 + np.arange(0, (n_jumps + 1) * 60_000, 100.0)
-    jt = DAY0 + 30_000 + 60_000 * np.arange(n_jumps)
+    day0 = im.day_ms(day)
+    grid = day0 + np.arange(0, (n_jumps + 1) * 60_000, 100.0)
+    jt = day0 + 30_000 + 60_000 * np.arange(n_jumps)
     signs = rng.choice([-1.0, 1.0], n_jumps)
-    logx = np.log(20.0) + np.cumsum(np.r_[0.0, signs * jump_bp * 1e-4])
+    size = jump_bp + jump_sd_bp * rng.standard_normal(n_jumps)
+    logx = np.log(20.0) + np.cumsum(np.r_[0.0, signs * size * 1e-4])
 
     def X(t):
         return np.exp(logx[np.searchsorted(jt, t, side="right")])
@@ -42,7 +45,7 @@ def synthetic(delay_ms=2000.0, n_jumps=200, jump_bp=12.0, seed=1, okx_delay_ms=N
     x = X(t_tr)
     p = np.where(buy, x * (1 + HALF), x * (1 - HALF))
     xb = X(grid - delay_ms)
-    D = {"day": "2023-07-13", "sym": "SYN", "day_start": DAY0,
+    D = {"day": day, "sym": "SYN", "day_start": day0,
          "agg": {"t": t_tr, "p": p, "buy": buy},
          "book": {"ts": grid, "bid": xb * (1 - HALF), "ask": xb * (1 + HALF), "bsz": np.full(len(grid), 1e6),
                   "asz": np.full(len(grid), 1e6)},
@@ -253,6 +256,53 @@ class StatsTest(unittest.TestCase):
     def test_270_cells(self):
         self.assertEqual(len(im.all_cells(CFG)), 270)
         self.assertEqual(len(set(im.all_cells(CFG))), 270)
+
+
+class EndToEndTest(unittest.TestCase):
+    """Both phases through run(), worker pool included, on synthetic symbol-days with a planted 2 s lag."""
+
+    def test_planted_lead_passes_and_phase_order_is_enforced(self):
+        days = {"discovery": ["2023-07-13", "2023-07-20", "2023-07-26"],
+                "validation": ["2024-01-01", "2024-01-12", "2024-01-21"],
+                "holdout": ["2025-07-01", "2025-09-01", "2025-11-01"]}
+        files = {k: [{"day": d, "sym": "SYN", "usable": True, "leader_book": None, "tardis_quotes": None,
+                      "okx_trades": None} for d in v] for k, v in days.items()}
+
+        def fake_load(r, want_bt=True, want_tardis=False):
+            D, _, _ = synthetic(delay_ms=2000.0, n_jumps=300, jump_bp=30.0, jump_sd_bp=5.0, day=r["day"],
+                                seed=hash(r["day"]) % 1000)
+            return D
+
+        cfg = dict(CFG, null_replicas=20, gates_val=[60, 2.0], gates_hold=[40, 2.0], decide_at_cost_multiple=2,
+                   theta_bp=[10], latency_s=[1.0], hold_s=[5], forms=[im.TAKER],
+                   year_buckets={"2023": ["2023-01-01", "2024-01-01"], "2024": ["2024-01-01", "2025-01-01"],
+                                 "2025H2-26": ["2025-07-01", "2027-01-01"]})
+        cells = [c for c in im.all_cells(cfg) if c[0] == im.SIG_TRADE and c[1] == "bybit"]
+        with tempfile.TemporaryDirectory() as d:
+            out, cache = Path(d) / "results", Path(d) / "cache"
+            out.mkdir()
+            committed = {"v": False}
+            with mock.patch.object(im, "check_pin"), mock.patch.object(im, "_git_head", return_value="x"), \
+                    mock.patch.object(im, "load_day", side_effect=fake_load), \
+                    mock.patch.object(im, "CACHE", cache), \
+                    mock.patch.object(im, "all_cells", return_value=cells), \
+                    mock.patch.object(im.common, "committed", side_effect=lambda *a, **k: committed["v"]):
+                self.assertEqual(im._phase1(cfg, files, out, {"rid": "R701"}, cells), 0)
+                sel = json.loads((out / "selection.json").read_text())
+                self.assertEqual(len(sel["selected"]), 1)
+                self.assertTrue(sel["below_cost_stat"]["holds"])
+                self.assertFalse((out / "validation_cells.csv").exists())
+                with self.assertRaises(im.common.LaneError):              # selection not committed yet
+                    im._phase2_selection(out)
+                committed["v"] = True
+                self.assertEqual(im._phase2_selection(out), sel)
+                self.assertEqual(im._phase2(cfg, files, out, {"rid": "R701"}, cells, sel), 0)
+                v = json.loads((out / "verdict.json").read_text())
+                self.assertEqual(v["verdict"], "PASS")
+                self.assertTrue(v["holdout_read"])
+                dc = (out / "decay_curve.csv").read_text()
+                for b in ("2023", "2024", "2025H2-26"):
+                    self.assertIn(b, dc)
 
 
 class PhaseGuardTest(unittest.TestCase):
