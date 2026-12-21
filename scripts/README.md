@@ -166,10 +166,11 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (268)
+## Run: one lane's frozen measurement (269)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
+- [`run_a_cashbasis.py`](run_a_cashbasis.py): R601 a_cashbasis_v1: walk-forward cash-and-carry (book A: long spot, short the same asset's perp on any venue) and dated-futures basis against the same venue's trailing perp funding (book B), ...
 - [`run_a_wfcarry.py`](run_a_wfcarry.py): R600 a_wfcarry_v1: walk-forward cross-venue perp-perp funding design-gap carry over every same-asset venue pair of the all-venue panel, scored once on the sealed window 2026-09-01..2026-11-30 ...
 - [`run_accounting.py`](run_accounting.py): accounting_v1 (R264): how much the legacy zero-fill of missing next returns moves flow books A, B and X2, as set out in experiments/accounting_v1/PREREG.md.
 - [`run_adlstress.py`](run_adlstress.py): adlstress_v1 (R487, M534, gate 0): a worst-case auto-deleveraging (ADL) stress bound on 2025-10-10 for the audited cross-venue carry books.
@@ -437,7 +438,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd.py`](run_xyzwknd.py): R462 xyzwknd_v1 runner, frozen in experiments/xyzwknd_v1/PREREG.md: fade the weekend move of trade.xyz US-equity perps (Hyperliquid HIP-3) from Sunday 19:00 New York to Sunday 22:00 (X1) or Monday ...
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 
-## Check: parity, audits and integrity (51)
+## Check: parity, audits and integrity (52)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -446,6 +447,7 @@ line is the first line of the script's own docstring.
 - [`audit_locked_carry_mechanics.py`](audit_locked_carry_mechanics.py): R407: frozen invented carry mechanics, fixed quantities and independent cash ledger.
 - [`audit_path_timing.py`](audit_path_timing.py): Read-only timing/ID diagnosis after R400 refusal; never loads price/size columns.
 - [`audit_xfund_lt.py`](audit_xfund_lt.py): R288 xfund_lt_v1 audit, as committed in its PREREG before the result: Lighter's funding sign and units against Binance's, funding recomputed from the raw files for 2 random trades per set, ...
+- [`check_a_cashbasis_post.py`](check_a_cashbasis_post.py): Post-run diagnostics of R601 a_cashbasis_v1 (written after the run; they decide nothing and change no verdict).
 - [`check_a_wfcarry_post.py`](check_a_wfcarry_post.py): Post-run diagnostics of R600 a_wfcarry_v1 (written after the run; they decide nothing and change no verdict).
 - [`check_atomic_source.py`](check_atomic_source.py): R425 single source-qualification record; prior plumbing status is disclosed, no network.
 - [`check_carry_execution.py`](check_carry_execution.py): Frozen R417 independent Fraction cash/depth checker; no kernel import.
