@@ -270,6 +270,9 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Track D campaign 1 summary, 2026-12-21](docs/reviews/edge_xasset_1_summary_20261221.md): R750 release
+    continuation PARTIAL (+3.4 bp/event at 2x), R751 event-day straddle NULL, R752 stablecoin lending FAIL (pays the
+    bill gross); one exploratory forward monitor R753 (read 2027-12-20); next: weekday straddles at measured cost.
   - [Track D campaign 1 prior-work map and data access, 2026-12-21](docs/reviews/edge_xasset_1_prior_20261221.md):
     no round has read post-release minute windows or event-day option premia; Deribit history serves options from
     2024-11-21 only.
