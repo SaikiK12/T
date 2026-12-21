@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (69)
+## Fetch: download archives and public history (72)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
@@ -24,7 +24,9 @@ line is the first line of the script's own docstring.
 - [`fetch_cryptomon.py`](fetch_cryptomon.py): Inputs for R471 cryptomon_v1 (does a Bitcoin-linked US stock keep moving after Monday's open in the direction of Bitcoin's weekend move?).
 - [`fetch_databento.py`](fetch_databento.py): Bounded Databento historical pulls (CME Globex futures ticks) into data/databento/<name>/.
 - [`fetch_deepened_4venue_data.py`](fetch_deepened_4venue_data.py): Bounded public-API data fetcher for the Deepened EEA 4-Venue x 12-Coin Perpetual Carry Lab: Venues (all 100% France/EEA-accessible): 1.
+- [`fetch_defi_yields.py`](fetch_defi_yields.py): DefiLlama daily yield history for a rule-defined set of blue-chip USD stablecoin lending pools, their peg prices, and the 3-month T-bill (lane d_defi_yield_v1, R752: stablecoin lending against ...
 - [`fetch_deribit_atm_windows.py`](fetch_deribit_atm_windows.py): Raw Deribit trades of the two at-the-money legs R410 (vrpexec_v1) trades each Friday: for every Friday D of 2021-01-01..2026-09-18 and BTC/ETH, the call and the put of the strike ...
+- [`fetch_deribit_daily_windows.py`](fetch_deribit_daily_windows.py): Every Deribit BTC and ETH option trade in a fixed daily window, 07:00-11:00 UTC, kept whole (one row per trade).
 - [`fetch_deribit_h1.py`](fetch_deribit_h1.py): R519 fix: Deribit hourly candles for the perps in data/deribit_perps, so that daily closes sit at 00:00 UTC like Hyperliquid's (Deribit's 1D bars run 08:00 to 08:00 UTC).
 - [`fetch_deribit_perp_trades.py`](fetch_deribit_perp_trades.py): Inputs for R522 dmake_v1: every trade of Deribit's linear USDC perps created 2026-08-01..10-31 whose base is on Hyperliquid, from each instrument's creation to --end.
 - [`fetch_deribit_perps.py`](fetch_deribit_perps.py): Inputs for R519 deribitgap_v1: Deribit's linear USDC perpetuals, funding history and daily candles.
@@ -59,6 +61,7 @@ line is the first line of the script's own docstring.
 - [`fetch_orb_pilot.py`](fetch_orb_pilot.py): Bounded, public, exclusive raw acquisition for the frozen ORB pilot.
 - [`fetch_rebalfront.py`](fetch_rebalfront.py): Inputs for R472 rebalfront_v1 (front-running balanced-fund rebalancing, Harvey, Mazzoleni and Melone).
 - [`fetch_rebalfront_h15.py`](fetch_rebalfront_h15.py): R472's frozen fetch (scripts/fetch_rebalfront.py) with DTB3 taken from its primary publisher, the Federal Reserve Board.
+- [`fetch_release_calendar.py`](fetch_release_calendar.py): US macro release calendar 2020-01..2026-12 from primary records: CPI, the Employment Situation (payrolls) and scheduled FOMC statements, one row per release with its source (lane ...
 - [`fetch_rollcarry.py`](fetch_rollcarry.py): Inputs for rollcarry_v1 (M532): trade.xyz's futures-priced perps and the US funds that hold the same front futures.
 - [`fetch_settle_ticks.py`](fetch_settle_ticks.py): R362's ticks around R354's settlement hops: Binance USD-M trades from T - 10 min to T + 15 min.
 - [`fetch_settlehop_1m.py`](fetch_settlehop_1m.py): R356's minute bars around R354's primary hops: Binance and Lighter 1-minute bars from T - 2 h to T + 1 h.

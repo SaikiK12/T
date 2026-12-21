@@ -1,0 +1,344 @@
+{
+"folder": "data/defi_yields",
+"source": "https://yields.llama.fi/pools and /chart/<pool>; https://coins.llama.fi/chart; ALFRED alfredgraph.csv DGS3MO vintage 2026-12-21",
+"script": "scripts/fetch_defi_yields.py",
+"recorded_utc": "2026-12-21T19:00:39Z",
+"excluded": [],
+"files": 64,
+"bytes": 16995111,
+"combined_sha256": "59144a90a07deb224f52aee96d8bf32d2d8bbecf9f4c868edc53243e02efa681",
+"subfolders": {
+".": {
+"files": 5,
+"bytes": 794855
+},
+"raw": {
+"files": 59,
+"bytes": 16200256
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "dgs3mo.csv",
+"bytes": 186524,
+"sha256": "93fc32b513c273b8a587fe71915fa484edcd6598c3da98dd7adb9256e59e1a2e"
+},
+{
+"path": "manifest.json",
+"bytes": 1200,
+"sha256": "79a5865aecd79bfb24827d9a5fc0bb6b2966cb2a1847921e5c11f74ed30a8363"
+},
+{
+"path": "panel.parquet",
+"bytes": 495176,
+"sha256": "34e3cc168dba194d237a095a94f7d0f54d3b601d8347d65ebf2ecc7a2a593ded"
+},
+{
+"path": "pools.csv",
+"bytes": 11742,
+"sha256": "60673ffd856bd9fd0c25d127f47b5692b21a8b265200f6745e860abf35281650"
+},
+{
+"path": "prices.parquet",
+"bytes": 100213,
+"sha256": "7dc88eb29c2d5008c85be9909077352c333b17a34abc330a95ae4ad1ea52f699"
+},
+{
+"path": "raw/chart_0ed981dc-b49d-426d-ade5-6014728b1ef9.json",
+"bytes": 103084,
+"sha256": "9b1c788d79ccdfe22e70e7c336a565fb3dad17b5beb30bda357dc5f69a2d7371"
+},
+{
+"path": "raw/chart_3637ce7b-529b-49c1-964c-710a50b2939c.json",
+"bytes": 47285,
+"sha256": "1be347e012fda8e716464ee5f9131fa7de92ee098a62b0a31c1b5c1ef29c6bc7"
+},
+{
+"path": "raw/chart_4438dabc-7f0c-430b-8136-2722711ae663.json",
+"bytes": 143896,
+"sha256": "791a167c7cee69f2b80ccb66293a3e36e42f4b2bcc4f81884278d3e58f46624a"
+},
+{
+"path": "raw/chart_4c45cc9e-e1a4-43c9-8a3d-687d96abb07c.json",
+"bytes": 121089,
+"sha256": "a41f5b8d7ddf8b499b6877c8290fa4d1bb4e8273ae5f07747d59257bbe2eb73a"
+},
+{
+"path": "raw/chart_4d87430b-688a-5ac5-a593-4e31ac715d02.json",
+"bytes": 26699,
+"sha256": "b8da9afd41086950676403b55f1c8f050b01c1dd143d3f4742f1a2ee75b791d6"
+},
+{
+"path": "raw/chart_4e8cc592-c8d5-4824-8155-128ba521e903.json",
+"bytes": 143810,
+"sha256": "669f44113f90983aa52723c78b62f44aadab42105ab440136a52385b17385fb9"
+},
+{
+"path": "raw/chart_54e9b138-3146-4c1f-8dce-1cb948f5ef96.json",
+"bytes": 46894,
+"sha256": "b50949dedddc4671ea38cfcbb00f8aa294940dd338c8acdeeb41c188be7cfb72"
+},
+{
+"path": "raw/chart_66985a81-9c51-46ca-9977-42b4fe7bc6df.json",
+"bytes": 166860,
+"sha256": "60c167928f82c5ffc7497876b5e667ca638ed2153395d1f353b700a86f73a5e7"
+},
+{
+"path": "raw/chart_71b34441-5a46-431b-a9b3-8c081cd0d74c.json",
+"bytes": 60480,
+"sha256": "709cfaa3d7196e0e2ed9a9655ec9f8a35ffbab534202b9ebd5e3c36d5ed03f56"
+},
+{
+"path": "raw/chart_7da72d09-56ca-4ec5-a45f-59114353e487.json",
+"bytes": 244564,
+"sha256": "e6d3069147de88bec4b1ebf14253363545b12796085e9fb78e3f75fc9dfa2dcb"
+},
+{
+"path": "raw/chart_81ae8812-f04f-4f6e-9d71-ee5778f3a178.json",
+"bytes": 143871,
+"sha256": "3b1e806c83434ead901b711a6aaba8492afb168aa1a0b5828656ed9cd6635753"
+},
+{
+"path": "raw/chart_8276be38-acc6-4005-ab0d-62680f49f4df.json",
+"bytes": 32756,
+"sha256": "81326ff0b59bc03e61a58f16c785caaa253a62a8f149fadb85c8d84772466429"
+},
+{
+"path": "raw/chart_931ea9be-5f4d-428e-beaf-205fc5b4e2b5.json",
+"bytes": 60165,
+"sha256": "2fb82e0012ecf64a4c4948c283b20067b37fb8e86cbac6fa7e0ee38b3d318549"
+},
+{
+"path": "raw/chart_9d499222-a01a-45bb-bbc9-f01c7923693b.json",
+"bytes": 33665,
+"sha256": "9dbc40f11cb6b479aec6830ea591ed9ee99261f212c18fb41a93e1871dab9823"
+},
+{
+"path": "raw/chart_a5d67f7e-5b51-4a9d-969d-caf051a7f5a4.json",
+"bytes": 53330,
+"sha256": "6747442bde62a13d4c9fabbce0a4d34154fb2d5d74ce7e8198bb078c38f69061"
+},
+{
+"path": "raw/chart_aa70268e-4b52-42bf-a116-608b370f9501.json",
+"bytes": 224591,
+"sha256": "46ca9c78ca8ab8064de569295fcb66f00e019003dedb6a02ff5a3118799ae324"
+},
+{
+"path": "raw/chart_b55f43a8-f444-4cd8-a3a4-0a4e786ba566.json",
+"bytes": 148573,
+"sha256": "5a54943b39defbba22eba25df5845f316952da0483c17d4643dd80e7cbbbf98f"
+},
+{
+"path": "raw/chart_ba68527f-8ec2-4c55-827a-8f4673ae047c.json",
+"bytes": 60042,
+"sha256": "37f168bc46eba36763be3f16696af6844b004b806754d88a8199504135e4e2a7"
+},
+{
+"path": "raw/chart_c5c74dd1-995c-4445-9d84-3e710bad7d52.json",
+"bytes": 53276,
+"sha256": "70aee046911f98e53a476f9298e0fb9962b92b1a00600f8297a4edb3e2ca6d04"
+},
+{
+"path": "raw/chart_c8a24fee-ec00-4f38-86c0-9f6daebc4225.json",
+"bytes": 222120,
+"sha256": "6f1023b096f5e65c642f28081539bd7cb3d2c940fdf87159a890a592ef0566e9"
+},
+{
+"path": "raw/chart_d8c4eff5-c8a9-46fc-a888-057c4c668e72.json",
+"bytes": 101835,
+"sha256": "c5958853cc1a7e1ec1ff572d3fe88b94b08c12875ead4217caa304e2a7abf9af"
+},
+{
+"path": "raw/chart_ded5a855-23c1-459d-8390-ba2707fac7c5.json",
+"bytes": 148106,
+"sha256": "bb9aec3b42eb7ecfcf791ddf06452efdbf16c3178e8fb2a356fee5fe212896bf"
+},
+{
+"path": "raw/chart_df7ccfd1-2642-4d79-851a-a5b07d9b8a97.json",
+"bytes": 59946,
+"sha256": "56a0c64ba6462704fdb03c6d4a4c211466b863c2306922e671075245d0727174"
+},
+{
+"path": "raw/chart_e0672197-9f3e-4414-bca5-e6b4c90aa469.json",
+"bytes": 144380,
+"sha256": "0e3123da1ff2fae80777a26abf9fb526c36ba9aab49eb0fd5dd524deb3fe5f52"
+},
+{
+"path": "raw/chart_e26ce7d9-db75-4aa4-b1db-cc21ae17bdfb.json",
+"bytes": 146593,
+"sha256": "5a7f8e658c89cd760c59c0f3bbdecc4145a992f0c3f382b4a717d144f4d3d541"
+},
+{
+"path": "raw/chart_ef5d3acb-b974-4db1-8076-e8db9f142493.json",
+"bytes": 60129,
+"sha256": "b21bf9ccf2c2333e3ff2ff457fa4e92c81546a0b085234a4f86cb75d3e566686"
+},
+{
+"path": "raw/chart_f981a304-bb6c-45b8-b0c5-fd2f515ad23a.json",
+"bytes": 223476,
+"sha256": "a68b2a4ca7ad1656557f81692847a8c4ed0e829356437ede932641cc80277fc4"
+},
+{
+"path": "raw/dgs3mo_2026-12-21.csv",
+"bytes": 187520,
+"sha256": "606f7db2046699c7915267136074f00082b9f470b8e04b0f054f26459db11f7a"
+},
+{
+"path": "raw/pools_2026-12-21.json",
+"bytes": 12540797,
+"sha256": "dc2ae82770ba82039ba35ff0ff8e7ec924ccc9806caa8410493ab6a292ed344e"
+},
+{
+"path": "raw/price_DAI_20200101.json",
+"bytes": 26024,
+"sha256": "765aeab90bc6af46b5428f3bb17e993580857c47cb3a27a411d60543b7b9a08f"
+},
+{
+"path": "raw/price_DAI_20210515.json",
+"bytes": 25919,
+"sha256": "b7dffda1f309b635d6b5f6d58f6e20e91566c1c6312135cb68e7b1964336dc1d"
+},
+{
+"path": "raw/price_DAI_20220927.json",
+"bytes": 20607,
+"sha256": "ed44bfb3f46176d995e66f054b473db4043ada1e43e17484ded00b18a373a93d"
+},
+{
+"path": "raw/price_DAI_20240209.json",
+"bytes": 20634,
+"sha256": "e7eea1ac672b39434e78e8615bdd7dfd5bb6f7b1dddc27caa605f536f258e003"
+},
+{
+"path": "raw/price_DAI_20250623.json",
+"bytes": 24888,
+"sha256": "4643f0232e08fbcee1f16c6340e7a2b7cf0b963434be3e4690911f5e68d40213"
+},
+{
+"path": "raw/price_DAI_20261105.json",
+"bytes": 2561,
+"sha256": "13c7982944f2fe015f7ab712784e77247d1ede2d676e158b61c838b90d4f5317"
+},
+{
+"path": "raw/price_USDC_20200101.json",
+"bytes": 26039,
+"sha256": "4fdf40c22b165fe3dd991a4d8e369f1c7544aa26c67b339655bb10dda89b2670"
+},
+{
+"path": "raw/price_USDC_20210515.json",
+"bytes": 25906,
+"sha256": "410d966bd0faadd3089adb37214a492abb8b2484e1d42090b55b2d05d65321fa"
+},
+{
+"path": "raw/price_USDC_20220927.json",
+"bytes": 21461,
+"sha256": "e6f100d61037d33a9edeb401f31081f49c7949c155868351a200ab8f8f3d860d"
+},
+{
+"path": "raw/price_USDC_20240209.json",
+"bytes": 20976,
+"sha256": "c305614e97dd7c48c47511c89bb7b1c13587f57edc2b9342d449a131d8b5e5ba"
+},
+{
+"path": "raw/price_USDC_20250623.json",
+"bytes": 25021,
+"sha256": "1e2654f1dc4a2dcfc8ff3c0c36317ee2ddd1949dacc7d993421a83fc0855080a"
+},
+{
+"path": "raw/price_USDC_20261105.json",
+"bytes": 2559,
+"sha256": "32b8d0a8e9c336bef58edb4c82bf2fcf6c0d5fd7b73d6ee7bbd0a4ef3be732a2"
+},
+{
+"path": "raw/price_USDS_20200101.json",
+"bytes": 12,
+"sha256": "1502993ba9216cef597f89ad89349018d3a751d37d6c1ef81ebf29460ce48785"
+},
+{
+"path": "raw/price_USDS_20210515.json",
+"bytes": 12,
+"sha256": "1502993ba9216cef597f89ad89349018d3a751d37d6c1ef81ebf29460ce48785"
+},
+{
+"path": "raw/price_USDS_20220927.json",
+"bytes": 12,
+"sha256": "1502993ba9216cef597f89ad89349018d3a751d37d6c1ef81ebf29460ce48785"
+},
+{
+"path": "raw/price_USDS_20240209.json",
+"bytes": 10955,
+"sha256": "077244612f58bb875fbbb790a7a7d3e1f1ee069b017f948df1272f4db9902156"
+},
+{
+"path": "raw/price_USDS_20250623.json",
+"bytes": 24999,
+"sha256": "315c419e8c251fd28683697fb84faa88f0a01008705f39a122095aae1e30a1b5"
+},
+{
+"path": "raw/price_USDS_20261105.json",
+"bytes": 2560,
+"sha256": "84bb2b88176da436ec88e2b80cddc4c2eb23a3ce559e3c630fd471991ec3aaed"
+},
+{
+"path": "raw/price_USDT_20200101.json",
+"bytes": 26025,
+"sha256": "9d668fe831496309a8e6eccedc21f386966d5c49a9f7119958fa3e078f73faa8"
+},
+{
+"path": "raw/price_USDT_20210515.json",
+"bytes": 25752,
+"sha256": "e6a0a1bc49acdeee379b19ce74fa219b38ad2dca64627d329baf1ce8f47c9348"
+},
+{
+"path": "raw/price_USDT_20220927.json",
+"bytes": 20144,
+"sha256": "3dc0e0af24800f398b68e2ccb858c644588a53624cd5ec23b1b2c62426e14b42"
+},
+{
+"path": "raw/price_USDT_20240209.json",
+"bytes": 20349,
+"sha256": "4e535562e10b6276e04eb2c7711cf120a9fd099fa400b1eb0bef97c1550c7178"
+},
+{
+"path": "raw/price_USDT_20250623.json",
+"bytes": 24485,
+"sha256": "5c222fc3ef0e42e7b1796abdc75b06274868473ef4b97d49f409e84674efa371"
+},
+{
+"path": "raw/price_USDT_20261105.json",
+"bytes": 2556,
+"sha256": "7ae6dea992f48c87186cac33b17e86e95ad1576d5f9e8b47948d0d5448608f0f"
+},
+{
+"path": "raw/price_USDe_20200101.json",
+"bytes": 12,
+"sha256": "1502993ba9216cef597f89ad89349018d3a751d37d6c1ef81ebf29460ce48785"
+},
+{
+"path": "raw/price_USDe_20210515.json",
+"bytes": 12,
+"sha256": "1502993ba9216cef597f89ad89349018d3a751d37d6c1ef81ebf29460ce48785"
+},
+{
+"path": "raw/price_USDe_20220927.json",
+"bytes": 2043,
+"sha256": "a92c5fa0254a3b3c1f07f124f95df5d77f6d17ce793e7b22197bd1e2d1569140"
+},
+{
+"path": "raw/price_USDe_20240209.json",
+"bytes": 20722,
+"sha256": "df7a548d46610fafa2a68ca63f530a3c940ce2b8a9f8f55212a0efdd61e50796"
+},
+{
+"path": "raw/price_USDe_20250623.json",
+"bytes": 24750,
+"sha256": "2e35eb69d9272da050abb2e4021dddd6d346439be586cfc4adc47d21bfaa906c"
+},
+{
+"path": "raw/price_USDe_20261105.json",
+"bytes": 2429,
+"sha256": "dd5688aaadd34e3088f4794a62c1c59fd2fbb77a9dfb3b4c213f607b035a15a7"
+}
+]
+}

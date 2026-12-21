@@ -62,6 +62,18 @@ and R555 lst_fwd_v1 (LST discount). The money bar is 1.52 bp/day of stake agains
   `research/intake/bls_schedule_20261103/receipt.json`).
 - **Federal Reserve** `fomccalendars.htm` returns 200. `lab/sessions.py` already holds FOMC statement days 2021-2026.
 
+Added during the data feature (FEAT-002, 2026-12-21 18:36-19:01 UTC):
+
+- **BLS failed a second time**: `https://www.bls.gov/schedule/news_release/bls.ics` with User-Agent 'lab/1' returned
+  HTTP 403 at 18:47 and 18:49 UTC. The release calendar uses the archived copy
+  `research/intake/bls_schedule_20261103/schedule.ics` for clock checks; 2027 CPI and payroll dates are left for the
+  forward lane to add.
+- **ALFRED with a browser User-Agent** (`Mozilla/5.0 ...`) or 'lab/1' timed out after 40 s at 18:45 UTC; curl's
+  agent (`curl/8.5.0`) gets the CSV in about 10 s. One request accepts up to 12 vintages
+  (`id=S,S,..&vintage_date=d1,d2,..`); more are cut to the first 12.
+- **coins.llama.fi/chart** refuses `span` above 500 points (HTTP 400, "exceeds the maximum of 500"); the fetcher
+  pages in 500-day steps.
+
 ## 3. Lanes planned for this campaign
 
 - **R750 d_macro_release_v1:** after US CPI, payrolls and FOMC releases, does the first 5-60 minute BTC/ETH perp move

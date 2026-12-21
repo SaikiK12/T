@@ -1,0 +1,844 @@
+{
+"folder": "data/macro_calendar",
+"source": "ALFRED alfredgraph.csv vintages CPIAUCSL and PAYEMS; federalreserve.gov fomccalendars.htm and fomchistorical2020.htm; BLS schedule.ics archived 2026-11-03 (live bls.gov 403 on 2026-12-21)",
+"script": "scripts/fetch_release_calendar.py",
+"recorded_utc": "2026-12-21T19:00:50Z",
+"excluded": [],
+"files": 164,
+"bytes": 14721720,
+"combined_sha256": "c5234c0c6a8ef32af8e1dd7c74dcead9cd8507603c21a77be3bce2bc872698ae",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 43924
+},
+"raw": {
+"files": 162,
+"bytes": 14677796
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "manifest.json",
+"bytes": 2149,
+"sha256": "00766eafa493a8138f306c507adf91493025a13e04d5d79c0cb8daddae6c8aef"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-01-01_2020-03-18_12.csv",
+"bytes": 88778,
+"sha256": "5f8308375b91c7cc14d6e37729b60764a90b52d089f11486a5cc3f997cc7791d"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-01-09_2020-02-17_12.csv",
+"bytes": 88720,
+"sha256": "7361d3d1cc6b430c193187b61701006990d363d0d586c4211df079bacd621b1b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-02-18_2020-04-11_12.csv",
+"bytes": 88892,
+"sha256": "c4a3cc39aa3e95470e8682f81314ca26c44f3dfde7b777ab1761a3c7c0d83fd0"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-03-25_2020-06-10_12.csv",
+"bytes": 89085,
+"sha256": "ce3318eaa5016a2e12ec1501bb40a2b5541abbdef1e1d8356225df6089317cea"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-04-12_2020-06-04_12.csv",
+"bytes": 89062,
+"sha256": "02175aec9fc9bdee69ac00a16917dcc6712a8fb090e61bc11026bf476ca73053"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-06-05_2020-07-14_12.csv",
+"bytes": 89227,
+"sha256": "390ca2e6e9f8e82ed4da1dd732d20ddae19842aa6885ecc99aefeeb2dab9476d"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-06-17_2020-09-02_12.csv",
+"bytes": 89362,
+"sha256": "c55c32011d5ead75eb3c0f40649f80870df64017cdc83629421efc0431ae0d16"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-07-15_2020-09-13_12.csv",
+"bytes": 89441,
+"sha256": "ef1c70354202b33574d3843b2aed04cba7d2c8339287262592fc22c7fdbc0fa1"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-09-09_2020-11-25_12.csv",
+"bytes": 89655,
+"sha256": "4294fa403c1ba6a5204f7028703447e3c19ed611fa54ccea5a193e89b464b344"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-09-14_2020-11-13_12.csv",
+"bytes": 89641,
+"sha256": "37caae8205c9f2e805b8d3f384e2a01edbf2dbaaa1d4853411ac7dc36f615a02"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-11-14_2020-12-16_12.csv",
+"bytes": 89839,
+"sha256": "2ac7e742b0997c9085133def627066c0c7b227f1a97a4c873ef67c55cf1325d2"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2020-12-02_2021-02-17_12.csv",
+"bytes": 89962,
+"sha256": "54ab8b78e4fa25a8aa720c51aa445bbb10c5fafc7efc9ba52080b24a327e7559"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-01-07_2021-02-08_12.csv",
+"bytes": 89939,
+"sha256": "2ecc06dfffba9621d3e7c614efcb54429cec856e1bee37f195e57fe6e6431e54"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-02-09_2021-04-10_12.csv",
+"bytes": 90132,
+"sha256": "93d137651f1dce52ca53f5626c839051b3a2e97225faa48e96b5c9070829130c"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-02-24_2021-05-12_12.csv",
+"bytes": 90269,
+"sha256": "86d7bde15f60f16d97c6b4e41884b8fe9d561a2aacec7ff46ce5968259b7bf28"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-04-11_2021-06-10_12.csv",
+"bytes": 90355,
+"sha256": "7bf9f688dfb3d811c8f2ad937904af3c2cc3adad8ed176f945cdb2ae7525f955"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-05-19_2021-08-04_12.csv",
+"bytes": 90539,
+"sha256": "e2de7bedde6a4d47770d953009fd0ecbc72f459b87097555d3aee6e8ec6b7f58"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-06-11_2021-07-13_12.csv",
+"bytes": 90546,
+"sha256": "54c260a431b16cd1e8cf716b10fe2f605f12d9e420a13b91b627f6e1420bb70d"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-07-14_2021-09-12_12.csv",
+"bytes": 90681,
+"sha256": "3b8238873938c489d0d19d3aa1bd9539541394ce898a23237c60a921a2211128"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-08-11_2021-10-27_12.csv",
+"bytes": 90846,
+"sha256": "6527cea1e32f17f84f0cb40197b2e1dae2fc7dca9905831b867424356baebad6"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-09-13_2021-11-05_12.csv",
+"bytes": 90874,
+"sha256": "9b9c245757547f97fafb572d7173e8473eaa90d34d9472d5a0a4a659b4999964"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-11-03_2022-01-19_12.csv",
+"bytes": 91146,
+"sha256": "ce0d3ff5b364440ec48a10c8e1f9b325657f6a2f0047277fee5679e86ed7e4fb"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2021-11-06_2021-12-15_12.csv",
+"bytes": 91088,
+"sha256": "0c0a12ca54f49e753016e295cf3775e6d9c1ab5ae9bea04de9ab8c2ca0d051f2"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-01-06_2022-02-14_12.csv",
+"bytes": 91281,
+"sha256": "7811aa44385b9fbeee08adead9917e24a2b260bcab4317bfbd3ef4752468f197"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-01-26_2022-04-13_12.csv",
+"bytes": 91439,
+"sha256": "3f87ee8c7666d38b91a960c8b965cc68e870c80a4fd553f4d6ba39603260b6d3"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-02-15_2022-04-09_12.csv",
+"bytes": 91465,
+"sha256": "6b4a263429a3a2c8e9a50ddff6928ec06604efbae45382fab44d5aa4c5627066"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-04-10_2022-06-09_12.csv",
+"bytes": 91609,
+"sha256": "6f5f389072c546ec512ceb8e8446acb6e21c66b83e0c93dc9ca2aa8715185acd"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-04-20_2022-07-06_12.csv",
+"bytes": 91723,
+"sha256": "2fee78deb7172d125e131e31a8cb16be2cda715f74dccb854bf1a06dbbf7a553"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-06-10_2022-07-12_12.csv",
+"bytes": 91800,
+"sha256": "ef011052500a1e43d87cf0a9184e4a8ec6babd78459fc4727453e26cb7172f57"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-07-13_2022-09-11_12.csv",
+"bytes": 91965,
+"sha256": "1b63b2ea1abd808f6125628f6497457c6f484b66804bdc2f3ca19492c9b900da"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-07-13_2022-09-28_12.csv",
+"bytes": 92030,
+"sha256": "b3ae698f27ce73c5e65cc54c6208dbbcd7a0877ff28e7589745f1b00a920e69b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-09-12_2022-11-11_12.csv",
+"bytes": 92237,
+"sha256": "5bea1c1e8e25c924a908236fa8199bc829ce754e1dca36167627db709e41c3ca"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-10-05_2022-12-21_12.csv",
+"bytes": 92316,
+"sha256": "2606a302fc7813b9200b4f5dedb27fae0a33dfe7dd7d91a021fcd57d433ecead"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-11-12_2022-12-14_12.csv",
+"bytes": 92372,
+"sha256": "2d040cb2c0fbae6c57404e86dbc688d4b345ca125ae3dbbacabce7f9c8c7a789"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2022-12-28_2023-03-15_12.csv",
+"bytes": 92616,
+"sha256": "a5dd2620adec0e79e0de9ad17d848b01ad41c6f6d6867d1f7a96be4280d4bfe4"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-01-12_2023-02-13_12.csv",
+"bytes": 92549,
+"sha256": "31c19548ff5f3208586329de6e7dba0dde3d9ba15bc4ccb23e099b4804d81c20"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-02-14_2023-04-08_12.csv",
+"bytes": 92714,
+"sha256": "0e61a4fcdd3167232386abebc5e8fe842157681ba6bbf6962e9ad0ab30bde153"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-03-22_2023-06-07_12.csv",
+"bytes": 92907,
+"sha256": "24291dc4c8d7d328428a279f48ec65cd9cef442066f69eb0b1ff9157ef829346"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-04-09_2023-06-08_12.csv",
+"bytes": 92886,
+"sha256": "b253bb747433a33c64c61ac26a1b2acb958dc4cfb6e84dde85c503760ef90bbe"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-06-09_2023-07-11_12.csv",
+"bytes": 93056,
+"sha256": "6fa8ba020834eac28734dc6dac1dc63dc1eb76de9f7af7d05fc272e0948daa3c"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-06-14_2023-08-30_12.csv",
+"bytes": 93207,
+"sha256": "16a4cab69896f3e86bdc343da65904f7abe768af1d51b3d52b0ddb9010170893"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-07-12_2023-09-10_12.csv",
+"bytes": 93291,
+"sha256": "3be84db54a74c86406c38142e3b067b3a3f02d7cfb0eaae33a7816545ad1cc60"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-09-06_2023-11-22_12.csv",
+"bytes": 93500,
+"sha256": "98f1d0ee4c02fc70303071f2d2cd50ee306205316bfd58b4857c514f2534af6b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-09-11_2023-11-10_12.csv",
+"bytes": 93477,
+"sha256": "05bc9d0ed6fa1f679d94acffdc31897c7a3e51e27d7dfc361fd21fde5478351f"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-11-11_2023-12-13_12.csv",
+"bytes": 93635,
+"sha256": "53270fc30c6545bc32311e999e48f84f7b453be0982e3b569af736130878283b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2023-11-29_2024-02-14_12.csv",
+"bytes": 93800,
+"sha256": "8a79574a9411a1865e86cb67fde065c11919055c5694195e0d1e9cb737e01240"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-01-11_2024-02-12_12.csv",
+"bytes": 93833,
+"sha256": "87ed8eadc54c47cffe24e899c1a567f32c469b7d682d6100df7cd5c2550b1468"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-02-13_2024-04-06_12.csv",
+"bytes": 93998,
+"sha256": "71ec80d741c1c9163cc7514293a87a6e57595e2c45f2331bd93cd4e891ccd3c5"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-02-21_2024-05-08_12.csv",
+"bytes": 94084,
+"sha256": "f7456b903c3540b46275f01cf716a7399c20b7f4c8796f9fadad4158c1b39173"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-04-07_2024-06-06_12.csv",
+"bytes": 94170,
+"sha256": "4245c22cc8eba8a369f88d15f946ac930a18b19e77b9390c2dc846aa67d44391"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-05-15_2024-07-31_12.csv",
+"bytes": 94384,
+"sha256": "e21e64a2d6be9f1d0c8e689547e908a040fdcdc47cc3bb63210da1b126b341c6"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-06-07_2024-07-16_12.csv",
+"bytes": 94398,
+"sha256": "a0087286a34f2b9c089f524d3a4aa64a08061060b033b704b6d1139fb3ddad62"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-07-17_2024-09-08_12.csv",
+"bytes": 94533,
+"sha256": "0d42bd95743e10b0e702bd0b735912dd7357312da5bb0f61fe113be1b9d5e6dd"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-08-07_2024-10-23_12.csv",
+"bytes": 94684,
+"sha256": "0be8caa87d5d35a58ec5b7e5d2a4985bd1f507f7fe81b74a77340488a93b2e09"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-09-09_2024-11-08_12.csv",
+"bytes": 94761,
+"sha256": "73072e4a62d92a4c02eb61b1ad02a6124a612a1a0c199a84830862ea965e5af5"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-10-30_2025-01-15_12.csv",
+"bytes": 94984,
+"sha256": "8add12a4b9a8a88773081b6ff1c3b8b9787d3ec265b2e5972dac626c911805d6"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2024-11-09_2024-12-11_12.csv",
+"bytes": 94905,
+"sha256": "894d207c8b8be79cfd005370ef86d411d9c760fb4c602859e88803a5e5e77c37"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-01-09_2025-02-10_12.csv",
+"bytes": 95075,
+"sha256": "75a13aa4177014b84f6758a388d52c2680c0ad73c42b44f82ac99435909d3a67"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-01-22_2025-04-09_12.csv",
+"bytes": 95261,
+"sha256": "faed11ca4f2d709d0ec999e7dcafb4fd9acdf6b74d0ea095ae42902785a8fb71"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-02-11_2025-04-12_12.csv",
+"bytes": 95312,
+"sha256": "d69719f9bd3dedd6f27abbe67d90d7713c557126986e227b104c5ab0e5a50c2b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-04-13_2025-06-05_12.csv",
+"bytes": 95482,
+"sha256": "a0fcfa672a925287cc1e0492ce0865246ed4156743790e7e181834e9b02b06bc"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-04-16_2025-07-02_12.csv",
+"bytes": 95568,
+"sha256": "ce1c983761acf6537378b4f75e03f2d32f4cf0ae125840ac157e815ce07e0c60"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-06-06_2025-07-15_12.csv",
+"bytes": 95647,
+"sha256": "4194718af33b8b13ca965a51181eece0661d6d3d32cbcd09c59e7c55c7d008aa"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-07-09_2025-09-24_12.csv",
+"bytes": 95861,
+"sha256": "e4713aab78d2e67fc106fc61845b492cb178dd981c42294d6e4b377c6b2dba8f"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-07-16_2025-09-14_12.csv",
+"bytes": 95875,
+"sha256": "d1b272311d6424cac46d999d41e71a658d33caefe68786dfcc8ae86f67f17dde"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-09-15_2025-12-19_12.csv",
+"bytes": 96112,
+"sha256": "ce8a0e327837e47b5587037d30284f0e76e8cee9767fb9a8006e3ea98599c672"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-10-01_2025-12-17_12.csv",
+"bytes": 96052,
+"sha256": "493074e824f7a2678c4aa5979f9c6e24b464d72fed266402d41a1b18577cab2d"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-12-20_2026-01-14_12.csv",
+"bytes": 96247,
+"sha256": "2574c7c895f9fc2e7bfae29de269024a164295ce1dbd1099af4f5f40c8c1bfa0"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2025-12-24_2026-03-11_12.csv",
+"bytes": 96377,
+"sha256": "0e5969f1d001ef1dc2da53d08a9ed56760458e6ee094f567b1f5681951ae2f93"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-02-12_2026-03-09_12.csv",
+"bytes": 96417,
+"sha256": "b91f47a867401e67e04b3238b0d2e934ce4c96800ecf6b87147e4dcb465df3a2"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-03-10_2026-05-09_12.csv",
+"bytes": 96610,
+"sha256": "aba4220b22714bc73b576ef3605501318ce434a8deaa7f34b96330dadfa53bcf"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-03-18_2026-06-03_12.csv",
+"bytes": 96661,
+"sha256": "d5285003fd37c259fb1465431c0b5fec6caca367488a2cf7386e13e9ae8a7b10"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-05-10_2026-07-09_12.csv",
+"bytes": 96768,
+"sha256": "f0f17f0fff92bc7ae5eef44213a0de8158f61794b6fae39505577bf1b7dcda1b"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-06-10_2026-08-26_12.csv",
+"bytes": 96968,
+"sha256": "30eb4fc975cf78a381ff3d5188e3879303004a216f09f90e5d4a48c678982024"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-07-10_2026-08-11_12.csv",
+"bytes": 96931,
+"sha256": "955d1600544dd5d99fd08e9a3f66a51720de91e35db9b378d23621fca8c094d9"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-08-12_2026-10-11_12.csv",
+"bytes": 97159,
+"sha256": "0a4a36362d86a1d544d44ec98f3f44ac27b64c3ae75908056da68cc078d29ae2"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-09-02_2026-11-18_12.csv",
+"bytes": 97261,
+"sha256": "265c56b97ddd385ad1f2a94d17341bfe975a60e02039f66c7ad00c42f5bb10c0"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-10-12_2026-12-11_12.csv",
+"bytes": 97354,
+"sha256": "beaf98025f541a100492c3ffbff5d93bbefd97085ff984f334599a87f030da5e"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-11-25_2026-12-16_4.csv",
+"bytes": 39521,
+"sha256": "73ec70296e290bf95b70dc084cba414206a53ff322533c21cc44c422ffbce7ef"
+},
+{
+"path": "raw/alfred_CPIAUCSL_2026-12-12_2026-12-16_5.csv",
+"bytes": 46786,
+"sha256": "cfe67f54f6497b2656effd6c381a730151bf0779f9eb76c249d5891faea82220"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-01-01_2020-03-18_12.csv",
+"bytes": 85755,
+"sha256": "55b45e9e2e5a5145ec155c06d4c12b6647d94e9361587e8375c07e71d20e504e"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-01-09_2020-02-10_12.csv",
+"bytes": 85714,
+"sha256": "137fefd18c9478bc939708aff700df76f2e6a1193c21a6d6a403ff0b97257d23"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-02-11_2020-04-04_12.csv",
+"bytes": 85880,
+"sha256": "08e864ea6e838d6afbfb30879e52d6d3c46cc9abc08670ae6046a717064ac6b4"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-03-25_2020-06-10_12.csv",
+"bytes": 86028,
+"sha256": "4ca1eeb0bec1069fb8dacf42a555bb80d6d1e0146a9d326ed0033ddbd047a9e8"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-04-05_2020-06-04_12.csv",
+"bytes": 86023,
+"sha256": "3f6049ec75d3130442378e02679e8439e61d24bc52957af9172e02f38831a07b"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-06-05_2020-07-07_12.csv",
+"bytes": 86207,
+"sha256": "7a9dd22fe0f79e08bca389d98f498eff826aaef006011da4541126cb3a16d870"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-06-17_2020-09-02_12.csv",
+"bytes": 86272,
+"sha256": "e4e539a82fb0f5412fa52ca6e0771338b153db65c0dfa111953f18f92cbf77f5"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-07-08_2020-09-06_12.csv",
+"bytes": 86367,
+"sha256": "1d8da07d58ce7acad858de3649308955d2b059b2fa5fb933300b6183f383c45d"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-09-07_2020-11-06_12.csv",
+"bytes": 86533,
+"sha256": "268cab61822f47ba2e9c07eac2fd95ac25096285a0e56341e25c3b216bc72ab2"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-09-09_2020-11-25_12.csv",
+"bytes": 86545,
+"sha256": "7c977dd765f934cf3836deb8a35a8995a5fdc6ff720289f8d26db7dd10d699ff"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-11-07_2020-12-09_12.csv",
+"bytes": 86682,
+"sha256": "9ace84a81724dcef0cf121c38d47bdd532ebb6637fca0a2224dcb3a926bdc9aa"
+},
+{
+"path": "raw/alfred_PAYEMS_2020-12-02_2021-02-17_12.csv",
+"bytes": 86806,
+"sha256": "ed368ed6a95ae614164b67cb6699cb3fa426fa2c802fba2f7bdcc52adabe9897"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-01-07_2021-02-08_12.csv",
+"bytes": 86854,
+"sha256": "b8cef6d1b938c185a039ab5dfc6a373a2853ed28cd4d3c0feb986fe0a9242897"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-02-09_2021-04-03_12.csv",
+"bytes": 87020,
+"sha256": "3cf879dd1aa8b9deb20c9a7f0d5ad8c0dbe3024f050875a45c29898049731083"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-02-24_2021-05-12_12.csv",
+"bytes": 87079,
+"sha256": "82e3ac718a5ccf28122cae253fde58cbe966d873adb914faf7f012b03dd16477"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-04-04_2021-06-03_12.csv",
+"bytes": 87163,
+"sha256": "1735afed940f97db1bac6a04b2d4d99a9970f27813e4f55f23955ac964af203c"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-05-19_2021-08-04_12.csv",
+"bytes": 87323,
+"sha256": "2dddfcd49011f067d8e5d2e1ae51283fb7e565548baea42256e908f9d1fac4eb"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-06-04_2021-07-06_12.csv",
+"bytes": 87341,
+"sha256": "d577811c10a0cdb8ec33f093a50876fd89a56b6450d92cc2a37b55c3ea8ffa03"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-07-07_2021-09-05_12.csv",
+"bytes": 87507,
+"sha256": "f807cdde3db0a10cb706db18189fad35aa4c3aad44bef756dca5f636d738a7d1"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-08-11_2021-10-27_12.csv",
+"bytes": 87590,
+"sha256": "75dca1b250bc7756cba36bd32cb3296ccff1ed0eee11775463a15f8e288a3a8e"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-09-06_2021-11-05_12.csv",
+"bytes": 87673,
+"sha256": "aa46ae8035bb2c6b0ed1e51b7f5f877621a8ecb9951441b785cfd3b459c2bbc7"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-11-03_2022-01-19_12.csv",
+"bytes": 87857,
+"sha256": "006d52f69fb13bb0bc8e2b038201df9a2b60379996ffa8657de9c86284f324b0"
+},
+{
+"path": "raw/alfred_PAYEMS_2021-11-06_2021-12-08_12.csv",
+"bytes": 87822,
+"sha256": "6e4590e02908cac38a71e1d69b76f6a621db51ca5d9abbcc0c3381acccea44c0"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-01-06_2022-02-07_12.csv",
+"bytes": 87994,
+"sha256": "f09d1da58c22f24b3418b0603b17ac082bcefdbb1927ee9e2153e708c1f36eec"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-01-26_2022-04-13_12.csv",
+"bytes": 88130,
+"sha256": "d5bd55c4d133a22b016162a9e9f0a8b5452ae666528298f49df94f8b4e6fd141"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-02-08_2022-04-02_12.csv",
+"bytes": 88160,
+"sha256": "86ba1ecdcea71700e57b0aefa05aef9e5beb91cc7f4bc81d3d10bc9fb92ac9d7"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-04-03_2022-06-02_12.csv",
+"bytes": 88303,
+"sha256": "23793810619e7207e60c7619ad4a85fa9b3da1987db4739b90f03d0c24effd08"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-04-20_2022-07-06_12.csv",
+"bytes": 88368,
+"sha256": "0ac40bc4885f4ccd8a88a7ed0847840ef409e5e7aa88b9f875e9c222b61380df"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-06-03_2022-07-12_12.csv",
+"bytes": 88481,
+"sha256": "3fcd35d090b6ae200deafa2c12504d3c7386908536a8e56470754d7a2cf4e0e5"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-07-13_2022-09-04_12.csv",
+"bytes": 88647,
+"sha256": "6cac15a876ec71c6840111b948748c8b290885cb256ac4a342bc0e2e0b01f869"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-07-13_2022-09-28_12.csv",
+"bytes": 88641,
+"sha256": "fee8f0bc6917f717d50584f891e860889c277db1ad37fce46f9f0ad3dd0241c1"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-09-05_2022-11-04_12.csv",
+"bytes": 88813,
+"sha256": "cfb234c2da39fec4a952a8dd9220e01a0a8867dd5f797fb80e91fdb3cd4455ab"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-10-05_2022-12-21_12.csv",
+"bytes": 88908,
+"sha256": "37898195e95e2182d0f106a6bf464e81498858afb87a77356b5be21c0274e57c"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-11-05_2022-12-07_12.csv",
+"bytes": 88962,
+"sha256": "e5774e03fedcce81e2bd26ad3d3329670ce8a10fc695bd16b02f9a525a54385b"
+},
+{
+"path": "raw/alfred_PAYEMS_2022-12-28_2023-03-15_12.csv",
+"bytes": 89169,
+"sha256": "edcfd163af2f523efa2f599c71426a3253f2df72cf127e2abc2ed72f870a2e3b"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-01-05_2023-02-06_12.csv",
+"bytes": 89134,
+"sha256": "aac01f3b1393d5dda8790a8d7b3f51bbf2d0199508a78503cf29d5877ca48462"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-02-07_2023-04-08_12.csv",
+"bytes": 89300,
+"sha256": "2385c50250267de9dc8d2f81196518f2a5ae3b45adb1f724cac23b6b9e5e736e"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-03-22_2023-06-07_12.csv",
+"bytes": 89442,
+"sha256": "bf7d0960187147716aee6934a0ecd1293416b6b29cd70f6b79b3a30779ee7334"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-04-09_2023-06-01_12.csv",
+"bytes": 89443,
+"sha256": "fd72a23554c894f0cca0b0a4c0768d5e62e4a761ece94abe4a7760de41624121"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-06-02_2023-07-11_12.csv",
+"bytes": 89621,
+"sha256": "021c9566d90fb884bbaafc31e4f2f0cd4a33a0babf47585fe9b8b796594e4fab"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-06-14_2023-08-30_12.csv",
+"bytes": 89686,
+"sha256": "53e3b7ef150027751c0471a181f61c645a4df75684f9872a860295fe0bfc60d6"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-07-12_2023-09-03_12.csv",
+"bytes": 89787,
+"sha256": "cef6518c0c80bc59076eb722d1d5b1c0db6e6ac32c844df2c9c940b6d882c225"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-09-04_2023-11-03_12.csv",
+"bytes": 89953,
+"sha256": "1bb596307732cc30281356fed378b776b6eec746a47b8388b0de913032f275d4"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-09-06_2023-11-22_12.csv",
+"bytes": 89959,
+"sha256": "99ae78f5b1aa41b6921f5984589916e58fdd62aed193df9bd5965806b2e52a53"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-11-04_2023-12-13_12.csv",
+"bytes": 90102,
+"sha256": "f9350825c663b419cdb1b3963a5e7d0f91ef26a36cab20f04eaee67c48cc8a06"
+},
+{
+"path": "raw/alfred_PAYEMS_2023-11-29_2024-02-14_12.csv",
+"bytes": 90220,
+"sha256": "6e3cab036f2bcc64cd0c8fbb2c1fb238b478279c650559352f725488109c58ba"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-01-04_2024-02-05_12.csv",
+"bytes": 90274,
+"sha256": "42ffa7d05a9626bede1756f0942a840a5e849ad53b9026ab2dc665a0ed9b32fd"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-02-06_2024-04-06_12.csv",
+"bytes": 90440,
+"sha256": "00b76ace153137a04683cf03a45f640a8346579745ce1abe2dc41dd2aa4916ea"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-02-21_2024-05-08_12.csv",
+"bytes": 90487,
+"sha256": "f0ea035d3f675c0639686f91c3d623ed8661a3a5f74ff76b1486155bb46dc54d"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-04-07_2024-06-06_12.csv",
+"bytes": 90583,
+"sha256": "7f9ff4b5994d8c5f2c73fade69a89160d380dcf2c5e6b10a0dc3d31735be17f8"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-05-15_2024-07-31_12.csv",
+"bytes": 90731,
+"sha256": "9fdfc60719aace76ad35934410280d0484bce1895fca4a6edf62dd71a0c49518"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-06-07_2024-07-09_12.csv",
+"bytes": 90761,
+"sha256": "8aacfc4042b745316ff545799601ba7de920bddb3b23119eaf7d8a71091f6102"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-07-10_2024-09-08_12.csv",
+"bytes": 90927,
+"sha256": "ec088eb6d95a953521210e8b90a8a90e90da439d39de4f13707c95f53af7b256"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-08-07_2024-10-23_12.csv",
+"bytes": 91004,
+"sha256": "7b79bf3555ed9370a3f7fdd0285737eb4f8b74540ebc7f7754ce643ca39cfab4"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-09-09_2024-11-01_12.csv",
+"bytes": 91093,
+"sha256": "3e3159c4d186a2e709132e41df22b12c257753040a073622cd29d23db34537ad"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-10-30_2025-01-15_12.csv",
+"bytes": 91265,
+"sha256": "c568ac9b60f0575dac2bab9c55777e8298065bebb78887b3e7ddd84a45b36662"
+},
+{
+"path": "raw/alfred_PAYEMS_2024-11-02_2024-12-11_12.csv",
+"bytes": 91242,
+"sha256": "f7d98131c992219a7415273818d23b0bb478244d38e114c81fa1cc9242264c00"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-01-09_2025-02-10_12.csv",
+"bytes": 91414,
+"sha256": "af4f9cae12c9bc1dc5ce20e75fc53eda3c3eaaf21c0115a86c0687cae1570ecd"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-01-22_2025-04-09_12.csv",
+"bytes": 91532,
+"sha256": "2d94c30c24756560ef6c15d4e274e67e7501f2429b21102af48e9879f1dc269d"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-02-11_2025-04-05_12.csv",
+"bytes": 91580,
+"sha256": "6c5e4b391df75343537043716bcde2607533c1d5686f99c194a20b142a503b01"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-04-06_2025-06-05_12.csv",
+"bytes": 91723,
+"sha256": "8e9d0928f96f242997d9b360008dff768929ee4eaec2febd383b63eed100b717"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-04-16_2025-07-02_12.csv",
+"bytes": 91782,
+"sha256": "3b610086f100b01f3881f6fa0fd94b0ec8c7a3ac636e1a309f713221fceafd26"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-06-06_2025-07-08_12.csv",
+"bytes": 91907,
+"sha256": "264984a7275f50c21982dfcc77539b0738e1324e7a87ae97ed47cdbfe7ad7aa2"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-07-09_2025-09-07_12.csv",
+"bytes": 92067,
+"sha256": "50963bd1af223391d1fc20be9fff769e9c3521df5d0c5f32d76e056c6ee25bbd"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-07-09_2025-09-24_12.csv",
+"bytes": 92055,
+"sha256": "dadb916d34a4f639953b564a958732dcffd2d699ac738c7a1619631a99dbaf27"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-09-08_2025-12-12_12.csv",
+"bytes": 92210,
+"sha256": "dfc583ca7d889e1d941e6d27af2bb80bdd405b37c911489aad61f88762352459"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-10-01_2025-12-17_12.csv",
+"bytes": 92238,
+"sha256": "4ffebf24c400525a07e6c8fd1030c0ff559eb7cedbb9c9455d788d5b94a03c1d"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-12-13_2026-01-14_12.csv",
+"bytes": 92441,
+"sha256": "335ef2fc97c86f7d79cfd324134747922b31a0003d81a458c35e8fd2612f9ad0"
+},
+{
+"path": "raw/alfred_PAYEMS_2025-12-24_2026-03-11_12.csv",
+"bytes": 92577,
+"sha256": "1d3a4804b9317da8d9e390d974d159267a046ff778943f2f7dfe5590e8500fee"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-02-05_2026-03-09_12.csv",
+"bytes": 92619,
+"sha256": "800b05cf98d5631bf45d1bb76a3fa517b76a66b26fcc36aeb9c99c118f2a075c"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-03-10_2026-05-09_12.csv",
+"bytes": 92815,
+"sha256": "60492f5e8807b5ecf08fa5031fbbafa41313058193cfe6525882d681e1824a1e"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-03-18_2026-06-03_12.csv",
+"bytes": 92827,
+"sha256": "4339359b3f4ef62f96baf863a6c9d0dd370dbc5cb3dc3ea1b43a6c8152cc1eea"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-05-10_2026-07-02_12.csv",
+"bytes": 92987,
+"sha256": "32925a14581d93fafbb489bcb8dd72ec6b747b17fae4d14dec9e358cce0ee25a"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-06-10_2026-08-26_12.csv",
+"bytes": 93100,
+"sha256": "95500a5ef7af646f33b2fedb5fc92cb02d104143304247d5892653ff029c646a"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-07-03_2026-08-11_12.csv",
+"bytes": 93136,
+"sha256": "5120dd1b92142faa23e0834ad17c9c12cb73af1ccdbfd3d13b7d588326eb7376"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-08-12_2026-10-04_12.csv",
+"bytes": 93302,
+"sha256": "e06673a2c82115901043e9f733df1d96be52fb897c0650c0c43ee9baa27fcef5"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-09-02_2026-11-18_12.csv",
+"bytes": 93367,
+"sha256": "d3694d553260d783de6ab49400b20a91c14f4818c855d31451f7848813ae86f3"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-10-05_2026-12-04_12.csv",
+"bytes": 93468,
+"sha256": "553f9f0ea06d9f7daab28cbed1b85cd95d77ef0ed69623a2e521a653f36ec6ba"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-11-25_2026-12-16_4.csv",
+"bytes": 38922,
+"sha256": "a899774259586cb79b3167ec3d2112a879e3d83e223e3d368edae457d224cf21"
+},
+{
+"path": "raw/alfred_PAYEMS_2026-12-05_2026-12-09_5.csv",
+"bytes": 45762,
+"sha256": "31a72dfe53a8fecd5e1f15764a5739e7ab158cebcf73c17e9ff62fa506541bd2"
+},
+{
+"path": "raw/fomccalendars.htm",
+"bytes": 167170,
+"sha256": "fd2f9f0ad736d540557eccf03739a39df7bd8bdd197e7fe36179dc6657c32242"
+},
+{
+"path": "raw/fomchistorical2020.htm",
+"bytes": 98731,
+"sha256": "2bedb614d68c7016b489ff1153ef43350bea06f72ca75d665b83c91779b15099"
+},
+{
+"path": "releases.csv",
+"bytes": 41775,
+"sha256": "57cc1ffcea3abb609e9edd1f164eb135bc7280812ae6050b5a3496e84019a4c5"
+}
+]
+}
