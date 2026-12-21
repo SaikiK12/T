@@ -270,6 +270,9 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](docs/reviews/track_a_carry_campaign_20261221.md):
+    R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
+    subset is below the T-bill everywhere; next is a forward paper lane on R600's never-tested L14 K10 book.
   - [Edge campaign 1: what the lab already knows, 2026-12-21](docs/reviews/edge_campaign_1_prior_20261221.md): rounds
     run and methods still open in cross-venue carry, forced flows and delay-tolerant microstructure, before the
     campaign's lanes are registered.
