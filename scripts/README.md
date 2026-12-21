@@ -509,7 +509,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (152)
+## Tools and everything else (153)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -631,6 +631,7 @@ line is the first line of the script's own docstring.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
 - [`repair_equation_funding.py`](repair_equation_funding.py): Recover only missing Lighter page seams into a new copy; never edit R310 inputs.
 - [`repo_completeness_audit.py`](repo_completeness_audit.py): Whole-Repository Completeness Auditor & Non-Destructive Master Catalog Generator.
+- [`repo_hygiene.py`](repo_hygiene.py): Inventory repository bloat, temp artifacts and deep nesting, and refuse newly added temp or bulk files.
 - [`repo_tree.py`](repo_tree.py): The repository's tree, two levels deep, written into README.md between two markers (owner 2026-12-09: "no good trees… you can't remember all of the files easily, so you surely miss things").
 - [`repository_index.py`](repository_index.py): Query tracked repository metadata without importing runners or reading outcomes.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).

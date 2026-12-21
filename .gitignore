@@ -31,9 +31,28 @@ experiments/vpin_v1/results/hourly.csv.gz
 # R306's trade list (12 MB) is rebuilt by its frozen run; its sha256 is in results/hashes.json
 experiments/msnr_v1/results/trades.csv.gz
 
+# OS, editor and shell leftovers are never evidence (scripts/repo_hygiene.py check refuses them in a diff).
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.bak
+*.orig
+*.rej
+*.tmp
+.ipynb_checkpoints/
+nohup.out
+
 # Reproducible test dependency lock is source, unlike runtime lock files.
 !requirements-test.lock
 !requirements-net.lock
+# The engine's lock is tracked: CI runs `cargo test --locked` and 11 frozen PREREGs hash it.
+!engine/Cargo.lock
+# Compact lane results named in their FINDINGS.md are tracked evidence, not bulk outputs.
+!experiments/maker_exec_v1/results/orders.parquet
+!experiments/maker_latency_v1/results/rows_h6.parquet
+!experiments/sizing_v1/results/daily.npz
+!experiments/weekly_rotation_v1/results/search_returns.npz
 
 # Compact frozen equation forecasts/attribution are audit evidence, not bulk input caches.
 !experiments/equations_v1/results/forecasts.npz
