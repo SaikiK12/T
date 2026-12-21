@@ -1,0 +1,50 @@
+{
+ "fetched_utc": "2026-12-21T21:15Z",
+ "script": "scripts/forward_d_macro_release.py intake",
+ "why": "bls.gov answers 403 to scripts (2026-12-21); the Wayback Machine serves its pages",
+ "pages": {
+  "CPI": {
+   "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "capture": "https://web.archive.org/web/20261213094158id_/https://www.bls.gov/schedule/news_release/cpi.htm",
+   "file": "cpi.htm",
+   "sha256": "03d8ae706002d30efe72ab92b71902a4a58d3f5b17a7fcc5b06eafc2a1ee752f",
+   "bytes": 55415,
+   "rows": 14
+  },
+  "NFP": {
+   "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "capture": "https://web.archive.org/web/20261214054011id_/https://www.bls.gov/schedule/news_release/empsit.htm",
+   "file": "empsit.htm",
+   "sha256": "6416c0c679f8fa99a1bf8ad0b701b98913a09dd7eee14ef3a927c6af37abadbb",
+   "bytes": 55421,
+   "rows": 14
+  }
+ },
+ "releases_2027.csv": {
+  "rows": 24,
+  "sha256": "8fd253bb881ed76cc4bf21eb3b20e70c43d974e8fa2a197748344720f62b226c",
+  "first": "2027-01-08T13:30:00Z",
+  "last": "2027-12-10T13:30:00Z"
+ },
+ "overlap_check": {
+  "rows_also_in_macro_calendar_20261221": 4,
+  "agree": 4,
+  "detail": [
+   "CPI 2026-10: 2026-11-10T13:30:00Z",
+   "CPI 2026-11: 2026-12-10T13:30:00Z",
+   "NFP 2026-10: 2026-11-06T13:30:00Z",
+   "NFP 2026-11: 2026-12-04T13:30:00Z"
+  ]
+ },
+ "bls_ics": {
+  "capture": "https://web.archive.org/web/20261205005949id_/https://www.bls.gov/schedule/news_release/bls.ics",
+  "sha256_decompressed": "92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501",
+  "note": "same bytes as research/intake/bls_schedule_20261103/schedule.ics; its last DTSTART is 2026-12-30, so it holds no 2027 date and is not copied here"
+ },
+ "live_bls": "https://www.bls.gov/schedule/news_release/cpi.htm and bls.ics answered HTTP 403 to curl on 2026-12-21 (FEAT-001/FEAT-002 of task-edge-xasset-1)",
+ "limits": [
+  "A schedule page is the announced schedule, not the actual first-public clock.",
+  "Rows dated before 2026-12-22 (Oct and Nov 2026 reference months) are dropped from releases_2027.csv; they are listed above as a check against the ALFRED calendar.",
+  "No market price was read."
+ ]
+}

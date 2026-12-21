@@ -1,0 +1,25 @@
+event_type,reference_period,release_ts_utc,release_local,source_url,source_detail,snapshot_utc
+NFP,2026-12,2027-01-08T13:30:00Z,2027-01-08T08:30-0500,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, December 2026 Jan. 08, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2026-12,2027-01-13T13:30:00Z,2027-01-13T08:30-0500,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, December 2026 Jan. 13, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-01,2027-02-05T13:30:00Z,2027-02-05T08:30-0500,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, January 2027 Feb. 05, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-01,2027-02-11T13:30:00Z,2027-02-11T08:30-0500,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, January 2027 Feb. 11, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-02,2027-03-05T13:30:00Z,2027-03-05T08:30-0500,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, February 2027 Mar. 05, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-02,2027-03-10T13:30:00Z,2027-03-10T08:30-0500,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, February 2027 Mar. 10, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-03,2027-04-02T12:30:00Z,2027-04-02T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, March 2027 Apr. 02, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-03,2027-04-13T12:30:00Z,2027-04-13T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, March 2027 Apr. 13, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-04,2027-05-07T12:30:00Z,2027-05-07T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, April 2027 May 07, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-04,2027-05-12T12:30:00Z,2027-05-12T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, April 2027 May 12, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-05,2027-06-04T12:30:00Z,2027-06-04T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, May 2027 Jun. 04, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-05,2027-06-10T12:30:00Z,2027-06-10T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, May 2027 Jun. 10, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-06,2027-07-02T12:30:00Z,2027-07-02T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, June 2027 Jul. 02, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-06,2027-07-14T12:30:00Z,2027-07-14T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, June 2027 Jul. 14, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-07,2027-08-06T12:30:00Z,2027-08-06T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, July 2027 Aug. 06, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-07,2027-08-11T12:30:00Z,2027-08-11T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, July 2027 Aug. 11, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-08,2027-09-03T12:30:00Z,2027-09-03T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, August 2027 Sep. 03, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-08,2027-09-14T12:30:00Z,2027-09-14T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, August 2027 Sep. 14, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-09,2027-10-08T12:30:00Z,2027-10-08T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, September 2027 Oct. 08, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-09,2027-10-14T12:30:00Z,2027-10-14T08:30-0400,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, September 2027 Oct. 14, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-10,2027-11-05T12:30:00Z,2027-11-05T08:30-0400,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, October 2027 Nov. 05, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-10,2027-11-10T13:30:00Z,2027-11-10T08:30-0500,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, October 2027 Nov. 10, 2027 08:30 AM",2026-12-13T09:41:58Z
+NFP,2027-11,2027-12-03T13:30:00Z,2027-12-03T08:30-0500,https://www.bls.gov/schedule/news_release/empsit.htm,"BLS schedule page, November 2027 Dec. 03, 2027 08:30 AM",2026-12-14T05:40:11Z
+CPI,2027-11,2027-12-10T13:30:00Z,2027-12-10T08:30-0500,https://www.bls.gov/schedule/news_release/cpi.htm,"BLS schedule page, November 2027 Dec. 10, 2027 08:30 AM",2026-12-13T09:41:58Z
