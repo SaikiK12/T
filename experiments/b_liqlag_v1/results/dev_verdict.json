@@ -1,0 +1,23 @@
+{
+ "gate0_checks": {
+  "n_ge_200": true,
+  "mean_gt_0": false,
+  "t_ge_2": false,
+  "trimmed_gt_0": false,
+  "l2o_gt_0": false,
+  "pairs_ge_4": false
+ },
+ "gate0_pass": false,
+ "verdict_after_dev": "NULL",
+ "holdout_allowed": false,
+ "primary_2x": {
+  "n": 1165,
+  "mean": -25.48319893908124,
+  "t_day": -15.126987052069106,
+  "trimmed5": -24.50378729287051,
+  "l2o_min": -26.700072818372828
+ },
+ "pairs_positive_2x": 0,
+ "program_trials_before": 9785982,
+ "written_utc": "2026-12-21T19:19:25+00:00"
+}
