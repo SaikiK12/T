@@ -89,8 +89,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (264)
+## Other registered rounds (done, registered or planned) (265)
 
+- **[b_liqlag_v1](b_liqlag_v1/)** R652, DONE NULL, 8 trials. M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files, Binance USDT-M, Bybit linear, OKX swaps; BTC, ETH, SOL, XRP, DOGE), a taker order on the same coin on each other venue B in the forced direction at received time + d, exit as a taker h later; K in {0.1, 1}, d in {1, 5} s, h in {10, 60} s; primary K=1 d=1 h=60 pooled over 6 ordered pairs at 2x VIP0 cost (2 taker fees + 2 half spreads); 54 dev days 2021-01..2025-06, 18 holdout days 2025-07..2026-12 sealed unless gate 0 passes ([PREREG](b_liqlag_v1/PREREG.md), [FINDINGS](b_liqlag_v1/FINDINGS.md))
 - **[b_etffix_v1](b_etffix_v1/)** R651, DONE NULL, 6 trials. M951 gate 0/1: US spot-ETF fixing hour on Binance USDT-M 1m closes, BTC and ETH: (a) long 15:00-16:00 New York, (b) side of the move from the previous day's 16:00 to 14:59 held 15:00-16:00, (c) against the 15:00-15:59 move held 16:00-17:00; primary BTC (b) at 2x VIP0 taker (11 bp round trip at 1x) with NW t >= 2, trimmed mean, both halves and placebo differences (weekends/holidays, 2023 pre-launch) t >= 1.65; dev NYSE full days 2024-01-11..2026-09-30, holdout 2026-10-01..2026-12-18 sealed unless gate 0 passes ([PREREG](b_etffix_v1/PREREG.md), [FINDINGS](b_etffix_v1/FINDINGS.md))
 - **[llm_replay_v1](llm_replay_v1/)** R563, REGISTERED PENDING, 3 trials. Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07-06 to 2026-09-24 (after my training data), six random cards a day, calls on every card, up to three trades a day with my own entries, exits and daily management; H1 net R, H2 mirror X of the orders as set at entry, H3 calls mirror X (fixed exit), Holm over three; trading verdict and calls verdict ([PREREG](llm_replay_v1/PREREG.md), [FINDINGS](llm_replay_v1/FINDINGS.md))
 - **[nq_round_v1](nq_round_v1/)** R562, REGISTERED PENDING, 5 trials. RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls, as first passages net of an MNQ round trip? Primary fade_20_20 vs the half-step grid (day-paired diff and day-clustered net); secondaries fade_10_10, fade_5_20, cross_7_17, absorb_10_10 (Holm); ten held NQ tbbo weeks, a pilot ([PREREG](nq_round_v1/PREREG.md), [FINDINGS](nq_round_v1/FINDINGS.md))
@@ -375,10 +376,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
-- **[b_liqlag_v1](b_liqlag_v1/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
