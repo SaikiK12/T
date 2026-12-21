@@ -25,7 +25,7 @@
 | [Portage de financement crypto entre plateformes](#carry) | 75 | 8 | 5 | 5 | 31 | 26 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
-| [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
+| [Événements et annonces](#events) | 24 | 1 | 3 | 12 | 4 | 4 |
 | [Flux d'ordres et positionnement des traders](#flow) | 26 | 1 | 0 | 14 | 8 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **340** | **13** | **47** | **126** | **71** | **83** |
+| **Total** | **341** | **13** | **47** | **126** | **71** | **84** |
 
 <a id="carry"></a>
 
@@ -197,6 +197,7 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R461 | [`earnperp_v1`](../../experiments/earnperp_v1) | M513 earnings on 24/7 stock perps: 8-K Item 2.02 filings (EDGAR acceptance) after the close (amc) or before t… | nul |
 | R485 | [`linstart_v1`](../../experiments/linstart_v1) | M538 gate 0: short a token's OKX USDT swap from the 1Dutc close of D-7 to the close of D+14 around an insider… | nul |
 | R488 | [`usdeflow_v1`](../../experiments/usdeflow_v1) | M535 gate 0: does the weekly log change in USDe circulating supply (DefiLlama id 146, end-of-ISO-week stamp)… | nul |
+| R750 | [`d_macro_release_v1`](../../experiments/d_macro_release_v1) | M1050 (child of M290): after each scheduled US CPI, NFP or FOMC release 2021-01..2026-11 (187 events, verdict… | enregistré |
 
 <a id="flow"></a>
 
