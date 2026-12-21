@@ -175,3 +175,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-17T01:10:24Z,2026-12-17,A,enter,LYNUSDT,mexc,kucoin,4.204226,false,ontime,0.00145,0.00132,0.001395,0.00132
 2026-12-18T01:10:06Z,2026-12-18,A,exit,LYNUSDT,mexc,kucoin,4.204226,true,ontime,0.0014,0.00067,,
 2026-12-18T01:10:06Z,2026-12-18,A,enter,HEIUSDT,mexc,gate,1.569805,false,ontime,0.02058,0.02054,0.020025,0.01997
+2026-12-21T01:10:36Z,2026-12-21,A,exit,ALPINEUSDT,gate,kucoin,0.697802,false,ontime,0.199,0.1977,0.1984,0.1961
+2026-12-21T01:10:36Z,2026-12-21,A,enter,COLLECTUSDT,mexc,kucoin,1.235447,false,ontime,0.03268,0.03268,0.03243,0.03298

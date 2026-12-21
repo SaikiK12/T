@@ -1,16 +1,36 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-20T01:19:43.300687+00:00",
+ "updated": "2026-12-21T01:19:52.393316+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.934,
-  "hyperliquid": 0.983,
+  "gate": 1.119,
+  "hyperliquid": 0.994,
   "mexc": 0.998,
-  "kucoin": 0.998
+  "kucoin": 1.002
  },
  "data": {
+  "mexc": {
+   "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "kucoin": {
+   "files": 633,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "hyperliquid": {
+   "files": 216,
+   "failed": 1,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "RUNE"
+   ]
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -20,28 +40,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "HYPE",
-    "SOPH",
-    "STABLE"
-   ]
-  },
-  "kucoin": {
-   "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   },
   "gate": {
    "files": 860,
@@ -92,12 +90,6 @@
     "long": "hyperliquid",
     "short": "kucoin",
     "spread_in": 0.7413
-   },
-   {
-    "coin": "ALPINEUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 0.6978
    },
    {
     "coin": "SAGAUSDT",
@@ -176,18 +168,24 @@
     "long": "mexc",
     "short": "gate",
     "spread_in": 1.5698
+   },
+   {
+    "coin": "COLLECTUSDT",
+    "long": "mexc",
+    "short": "kucoin",
+    "spread_in": 1.2354
    }
   ],
-  "scored_days": 39,
+  "scored_days": 40,
   "late_days": 2,
-  "total": 0.032095866,
-  "total_2x": 0.029715866000000004,
-  "total_3x": 0.027335866,
-  "total_close": 0.0285262658,
-  "nw_t": 2.590880333362221,
+  "total": 0.033542667899999996,
+  "total_2x": 0.031162667900000007,
+  "total_3x": 0.028782667900000003,
+  "total_close": 0.0299730677,
+  "nw_t": 2.612328921438022,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-20"
+ "last_day": "2026-12-21"
 }
