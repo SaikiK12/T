@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 75 | 8 | 5 | 5 | 31 | 26 |
+| [Portage de financement crypto entre plateformes](#carry) | 78 | 8 | 5 | 5 | 31 | 29 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **340** | **13** | **47** | **126** | **71** | **83** |
+| **Total** | **343** | **13** | **47** | **126** | **71** | **86** |
 
 <a id="carry"></a>
 
@@ -121,6 +121,9 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R545 | [`maker_exec_v1`](../../experiments/maker_exec_v1) | R513's Kraken thin-coin maker saving with fills only from executions after the order: the open-only fills (1,… | enregistré |
 | R546 | [`maker_fwd_exec_v1`](../../experiments/maker_fwd_exec_v1) | R514's forward Kraken maker saving re-evaluated on executions: fill when an execution strictly through the li… | enregistré |
 | R557 | [`borrow_carry_v1`](../../experiments/borrow_carry_v1) | Borrow-financed carry (AL2 a: long spot as Aave collateral, short perp at 3x, USDC borrowed on Aave) and its… | enregistré |
+| R600 | [`a_wfcarry_v1`](../../experiments/a_wfcarry_v1) | Track A lane 1 (M900): walk-forward cross-venue perp-perp funding design-gap carry over every same-asset venu… | enregistré |
+| R601 | [`a_cashbasis_v1`](../../experiments/a_cashbasis_v1) | Track A lane 2 (M901): book A walk-forward cash-and-carry (long Binance/OKX/Kraken spot, short same-asset per… | enregistré |
+| R602 | [`a_levbook_v1`](../../experiments/a_levbook_v1) | Track A lane 3 (M902): capacity ($10k-$1M per leg on 2026-12-21 walk-the-book costs), leverage 1/2/3/5x isola… | enregistré |
 
 <a id="carry-tradfi"></a>
 
