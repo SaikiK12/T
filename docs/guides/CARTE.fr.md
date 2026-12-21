@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 27 | 1 | 0 | 14 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
-| [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
+| [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
 | [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **341** | **13** | **47** | **126** | **72** | **83** |
+| **Total** | **342** | **13** | **47** | **127** | **72** | **83** |
 
 <a id="carry"></a>
 
@@ -339,6 +339,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R528 | [`closing_momentum_v1`](../../experiments/closing_momentum_v1) | M523 on CME: intraday momentum into the cash close on ES.v.0 hourly bars (Databento), A = sign(prev close->10… | en cours |
 | R530 | [`xyzbal_fwd`](../../experiments/xyzbal_fwd) | M563 forward: the balanced weekend fade of trade.xyz US-stock perps (R462's 76 markets): rel W = Fri 20:00->S… | en cours |
 | R532 | [`closeclock_v2`](../../experiments/closeclock_v2) | M565: leveraged-ETF reset at the 16:00 New York close in bitcoin's close hour: slope of the 15:00->16:00 retu… | enregistré |
+| R651 | [`b_etffix_v1`](../../experiments/b_etffix_v1) | M951 gate 0/1: US spot-ETF fixing hour on Binance USDT-M 1m closes, BTC and ETH: (a) long 15:00-16:00 New Yor… | nul |
 
 <a id="options"></a>
 
