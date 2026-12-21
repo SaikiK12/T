@@ -1,0 +1,60 @@
+{
+"folder": "data/allvenue_books",
+"source": "public keyless order books read 2026-12-21 19:59, 20:30, 20:58 and 21:29 UTC: www.okx.com, eea.okx.com, api.bitget.com, api.gateio.ws, contract.mexc.com, api-futures.kucoin.com, indexer.dydx.trade, futures.kraken.com, api.kraken.com, api.hyperliquid.xyz, mainnet.zklighter.elliot.ai, www.deribit.com, api-pub.bitfinex.com, data-api.binance.vision (spot); Binance USD-M perps (HTTP 451) and Bybit (HTTP 403) not obtainable. Current books (Dec 2026) used as the cost model for the 2021-2026 history",
+"script": "scripts/snapshot_allvenue_books.py",
+"recorded_utc": "2026-12-21T21:43:27Z",
+"excluded": [],
+"files": 8,
+"bytes": 3330816,
+"combined_sha256": "0fd3f6845e5f6a8f71bd2ab60bd60a6cffac008e8288f19fb1d0b676394edcf6",
+"subfolders": {
+"2026-12-21": {
+"files": 8,
+"bytes": 3330816
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "2026-12-21/1959.json",
+"bytes": 4293,
+"sha256": "c90ee53b3f73fd5f116543f40fb03d280ed35b10b3ac19349abe5c2ffee8d582"
+},
+{
+"path": "2026-12-21/1959.parquet",
+"bytes": 831119,
+"sha256": "78866b344b5d790d57a83f503c19c2755d5d8acc8a80284352f0cf3624fb5718"
+},
+{
+"path": "2026-12-21/2030.json",
+"bytes": 2362,
+"sha256": "7f72dc5be89b61fc77b48a793e369d49a7d7b99f056bbeeb782052c11ceddc91"
+},
+{
+"path": "2026-12-21/2030.parquet",
+"bytes": 832110,
+"sha256": "6ec61b34ba90b29f4785b2f94b05a067aee457217c5e5ddc51a1fb69618ce3ae"
+},
+{
+"path": "2026-12-21/2058.json",
+"bytes": 2362,
+"sha256": "fe64d1ad25a7a84c102322dc496364051ec89947ec5438c02da835b8d134fe10"
+},
+{
+"path": "2026-12-21/2058.parquet",
+"bytes": 830107,
+"sha256": "95d1c5fe8ec0475cc0d3106fd3acffa5ffead921418d9dfd7ea303c8f88147b6"
+},
+{
+"path": "2026-12-21/2129.json",
+"bytes": 2362,
+"sha256": "78346693c07b5865e2818fe97c86db06ac72a09de7acb629dee2934174f4fd2d"
+},
+{
+"path": "2026-12-21/2129.parquet",
+"bytes": 826101,
+"sha256": "54401810368cdb093e6018a96aba9c3c02a2896cac55b09b9dc9b413b7c94137"
+}
+]
+}
