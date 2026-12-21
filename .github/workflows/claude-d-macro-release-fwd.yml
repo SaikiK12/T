@@ -1,11 +1,13 @@
-name: R753 macro-release forward tickets (Claude)
-# R753 d_macro_release_fwd (experiments/d_macro_release_fwd/PREREG.md): R750's T1 rule (continuation after US CPI,
-# payrolls and FOMC releases on BTC/ETH/SOL perps) read forward as an exploratory paper monitor, from 2026-12-22.
-# scripts/forward_d_macro_release.py run writes a ticket once Binance has published the daily 1m files of an event's
+name: R754 macro-release forward tickets (Claude)
+# R754 d_macro_release_fwd_v2 (experiments/d_macro_release_fwd_v2/PREREG.md): R750's T1 rule (continuation after US
+# CPI, payrolls and FOMC releases on BTC/ETH/SOL perps) read forward as an exploratory paper monitor, from 2026-12-22.
+# R754 superseded R753 (experiments/d_macro_release_fwd) before its first event and before this job ever ran.
+# scripts/forward_d_macro_release_v2.py run writes a ticket once Binance has published the daily 1m files of an event's
 # clock times (the event day and the next one, plus its placebos), checks the BLS and Fed schedule pages, and runs
 # the one read on or after 2027-12-20. Before the start it prints that and fetches nothing. It fetches public files
 # only (data.binance.vision, bls.gov or the Wayback Machine, federalreserve.gov; no key, no order) into the runner's
-# temp folder and commits only experiments/d_macro_release_fwd.
+# temp folder and commits only experiments/d_macro_release_fwd_v2. A file error makes its event wait, the other
+# events go on, and the run exits 1 so this job fails visibly while the error lasts.
 on:
   schedule:
     - cron: '23 9 * * *'
@@ -37,15 +39,15 @@ jobs:
       - name: Write the tickets that are due
         env:
           D_MACRO_FWD_WORKDIR: ${{ runner.temp }}/d_macro_fwd_data
-        run: .venv/bin/python scripts/forward_d_macro_release.py run || echo "RUN_FAILED=1" >> "$GITHUB_ENV"
+        run: .venv/bin/python scripts/forward_d_macro_release_v2.py run || echo "RUN_FAILED=1" >> "$GITHUB_ENV"
       - name: Commit the lane outputs
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add experiments/d_macro_release_fwd
+          git add experiments/d_macro_release_fwd_v2
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
-          git commit -q -m "R753 d_macro_release_fwd: tickets ${GITHUB_RUN_ID}"
+          git commit -q -m "R754 d_macro_release_fwd_v2: tickets ${GITHUB_RUN_ID}"
           br="${{ github.event.repository.default_branch }}"
           for i in 1 2 3 4; do
             if git pull -q --rebase origin "$br" && git push -q origin "HEAD:$br"; then echo "pushed"; exit 0; fi
@@ -55,5 +57,5 @@ jobs:
       - name: Fail if the run failed
         if: env.RUN_FAILED == '1'
         run: |
-          echo "The R753 run failed: see the step log above. Tickets already written stay; the next run retries."
+          echo "The R754 run failed or an event waits on a file error: see the step log above. Tickets already written stay; the next run retries."
           exit 1
