@@ -233,3 +233,5 @@ F234,forecast,R751-pass,2026-12-21,R751 d_event_vol_v1: T1 or T2 PASSES its froz
 F235,forecast,R751-null,2026-12-21,R751 d_event_vol_v1: both T1 and T2 are NULL (gross |t| < 1),0.55,experiments/d_event_vol_v1/PREREG.md:254,,under no effect |t| < 1 has probability 0.68; weekday premium lowers it
 F236,resolve,R751-pass,2026-12-21,,,experiments/d_event_vol_v1/FINDINGS.md,0,"T1 NULL, T2 NULL"
 F237,resolve,R751-null,2026-12-21,,,experiments/d_event_vol_v1/FINDINGS.md,1,gross |t| 0.18 < 1.0 on both trials
+F238,forecast,R752-pass,2026-12-21,R752 d_defi_yield_v1: T1 or T2 PASSES its frozen rule (2x excess t >= 2 and net >= 1.52 bp/day),0.1,experiments/d_defi_yield_v1/PREREG.md:254,,"needs about 6.1%/yr gross in a low-leverage year; T1 0.03, T2 0.08; vaults Laplace 0.17"
+F239,forecast,R752-t1-above-cash,2026-12-21,R752 d_defi_yield_v1: T1 is ABOVE-CASH or PASS (2x excess > 0.2 bp/day with NW t >= 2),0.35,experiments/d_defi_yield_v1/PREREG.md:255,,Aave USDC 3.6-3.8%/yr from 2025 (R483) against a bill near 4%; savings rates partly pass the bill through

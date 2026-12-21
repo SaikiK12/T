@@ -18,6 +18,7 @@ Each file here records a source that was read: what it is, how it was retrieved,
 
 | Date | Note | What it is |
 |---|---|---|
+| 2026-12-21 | [defi_rates_20261221/](defi_rates_20261221/) | Rate-model pages of Aave V3 (two-slope utilization curve, suppliers paid by borrowers net of the reserve factor), Compound III (supply/borrow kink models, APR formula), Morpho (AdaptiveCurveIRM, 90% target, supply = borrow x utilization x (1 - fee)) and Spark Savings (Sky Savings Rate set by Sky Governance, funded by borrowing fees and T-bills), text with receipt; hashed by R752 |
 | 2026-12-21 | [deribit_fees_20261221/](deribit_fees_20261221/) | Deribit "Fees" (updated 2026-12-16), "Inverse Options" and "Standard Margin" articles read through the help-center API, with receipt: options 3 bp taker capped at 12.5% of the option, BTC/ETH daily options exempt from delivery, 0.015% delivery otherwise, short-option margin 0.15 + mark; hashed by R751 |
 | 2026-12-21 | [macro_calendar_20261221/](macro_calendar_20261221/) | US CPI, payrolls and FOMC release calendar 2020-2027 (ALFRED first vintages, federalreserve.gov) and its receipt; hashed by R750 |
 | 2026-11-25 | [oracle_frontiers_20261125.md](oracle_frontiers_20261125.md) | Seo et al., 24/7 equity-perpetual oracles (arXiv 2608.09188, read in full): closed-window marks are oracle-network fixed points; funding sets speed, not target; the reopen decomposition; OKX imports Hyperliquid's oracle (0.343); what it means for R530 and R466 |

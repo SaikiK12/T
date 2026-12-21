@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (72)
+## Fetch: download archives and public history (73)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
@@ -37,6 +37,7 @@ line is the first line of the script's own docstring.
 - [`fetch_extra.py`](fetch_extra.py): Small public histories for lanes outside the Binance archive: Deribit's hourly implied-volatility index (DVOL, BTC and ETH, from 2021-03), Coinbase hourly spot candles (BTC-USD, ETH-USD, USDT-USD) ...
 - [`fetch_fundamentals.py`](fetch_fundamentals.py): Protocol fundamentals from DefiLlama's free API for every token that has a Binance perp: daily TVL, fees and revenue.
 - [`fetch_gap_ext.py`](fetch_gap_ext.py): Extend R525's Binance, Gate and Bitfinex inputs from 2026-09-30 to 2026-11-17 in a new folder (R535, plan Q2).
+- [`fetch_gas_costs.py`](fetch_gas_costs.py): Daily median transaction cost in USD on Ethereum, Arbitrum and Base from growthepie (lane d_defi_yield_v1, R752: the gas paid when a stablecoin lending position is moved).
 - [`fetch_gate.py`](fetch_gate.py): Gate.io USDT-perp hourly contract stats (top-trader and all-account long/short ratios, taker sizes, liquidations, open interest) for the coins of the Binance research universe.
 - [`fetch_gate_history.py`](fetch_gate_history.py): Gate.io's public bulk archive (gateio-public-data on S3, no keys): hourly candles and settled funding for every USDT perp, delisted ones included, from 2020-01 to the last complete month.
 - [`fetch_hip3carry.py`](fetch_hip3carry.py): Inputs for R479 hip3carry_fwd (forward reads of R475-R477's funding carry).
@@ -167,7 +168,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (269)
+## Run: one lane's frozen measurement (270)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -220,6 +221,7 @@ line is the first line of the script's own docstring.
 - [`run_continuation_control.py`](run_continuation_control.py): R323 fixed conditional continuation policies and common-account replay.
 - [`run_cryptomon.py`](run_cryptomon.py): R471 cryptomon_v1, frozen in experiments/cryptomon_v1/PREREG.md: does a Bitcoin-linked US stock keep moving after Monday's open in the direction of Bitcoin's weekend move (or give it back)? Gate 0 ...
 - [`run_ctxslice.py`](run_ctxslice.py): ctxslice_v1 (R201): the replicated excess context edges of atlas_ctx (R192) and atlas_mtf (R195) as one slice book, as set out in experiments/ctxslice_v1/PREREG.md; ctxslice_v2 (R204): its 12-24 h ...
+- [`run_d_defi_yield.py`](run_d_defi_yield.py): R752 d_defi_yield_v1: does holding blue-chip USD stablecoin lending (Aave v3, Compound v3, Sky/Spark savings, Morpho vaults, Fluid on Ethereum, Arbitrum and Base), passively or by a weekly ...
 - [`run_d_event_vol.py`](run_d_event_vol.py): R751 d_event_vol_v1: is the Deribit one-day at-the-money straddle mispriced on days that hold a scheduled US CPI, payrolls or FOMC release, against its realized move and against matched non-event ...
 - [`run_d_macro_release.py`](run_d_macro_release.py): R750 d_macro_release_v1: after a scheduled US CPI, payrolls or FOMC release, does the first 15-minute move of BTC, ETH and SOL perps continue or reverse over the next 4 hours, net of Binance taker ...
 - [`run_dated_carry.py`](run_dated_carry.py): R327 finite current-quote dated carry diagnosis; no executable-profit claim.

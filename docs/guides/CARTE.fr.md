@@ -32,11 +32,11 @@
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 20 | 0 | 0 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
-| [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
+| [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **342** | **13** | **47** | **126** | **71** | **85** |
+| **Total** | **343** | **13** | **47** | **126** | **71** | **86** |
 
 <a id="carry"></a>
 
@@ -421,6 +421,7 @@ Déposer dans les coffres HLP, LLP ou JLP, ou suivre leurs positions. Tests sur 
 | R550 | [`stable_failure_v1`](../../experiments/stable_failure_v1) | Dollar stablecoins' durable-failure rate per coin-year (7 days below $0.90, quoted days only, unit the DefiLl… | enregistré |
 | R556 | [`pendle_hazard_v1`](../../experiments/pendle_hazard_v1) | Durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in (R551's universe: 14… | enregistré |
 | R554 | [`pendle_exit2_v1`](../../experiments/pendle_exit2_v1) | A second exit price for R551's 29 unpriced Pendle PT exits: an executable $1,000 sale quote of the yield toke… | enregistré |
+| R752 | [`d_defi_yield_v1`](../../experiments/d_defi_yield_v1) | M1052 (stablecoin lending as a book): 26 DefiLlama blue-chip USD lending pools (Aave v3, Compound v3, Sky/Spa… | enregistré |
 
 <a id="portfolio"></a>
 
