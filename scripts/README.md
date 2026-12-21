@@ -7,10 +7,11 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (69)
+## Fetch: download archives and public history (71)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
+- [`fetch_binance_klines_1m.py`](fetch_binance_klines_1m.py): Track B ETF fixing-hour data: Binance 1-minute klines for BTCUSDT and ETHUSDT, USD-M perp and spot.
 - [`fetch_binance_options.py`](fetch_binance_options.py): Binance European options history from data.binance.vision (docs/AUCTION_AND_FLOW.md): the only free archive of option positioning the lab has found, for gamma, delta, vanna and charm exposure ...
 - [`fetch_binance_recent.py`](fetch_binance_recent.py): Binance USD-M hourly klines past the archive's end (lab.data.END, 2026-09-30) for named perps.
 - [`fetch_bitfinex_history.py`](fetch_bitfinex_history.py): Bitfinex USDt-margined perpetuals (the `F0` pairs): hourly trade candles and the funding rate of every 8 h event.
@@ -64,6 +65,7 @@ line is the first line of the script's own docstring.
 - [`fetch_settlehop_1m.py`](fetch_settlehop_1m.py): R356's minute bars around R354's primary hops: Binance and Lighter 1-minute bars from T - 2 h to T + 1 h.
 - [`fetch_settlelit_1m.py`](fetch_settlelit_1m.py): R363's Lighter minutes around R354's settlement hops: Lighter 1-minute candles from T - 10 min to T + 10 min.
 - [`fetch_spot.py`](fetch_spot.py): Binance spot hourly klines from data.binance.vision for every perp with a USDT spot pair (data/spot_pairs.json, 481 pairs): the spot leg for carry and basis lanes (M047, C09).
+- [`fetch_tardis_free.py`](fetch_tardis_free.py): Track B forced-flow data: Tardis free first-of-month liquidation prints and 100 ms trade bars (no key).
 - [`fetch_tltcarry.py`](fetch_tltcarry.py): Inputs for R474 tltcarry_fwd (short xyz:TLT, long iShares $ Treasury Bond 20+yr UCITS ETF).
 - [`fetch_tlteom.py`](fetch_tlteom.py): Inputs for R473 tlteom_v1 (the end-of-month Treasury rally on TLT, Hartley and Schwarz).
 - [`fetch_tradfi_perps.py`](fetch_tradfi_perps.py): Binance USD-M TradFi perpetuals, 1-minute klines from the public archive (data.binance.vision), every file checked against its published SHA-256.
