@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-21T19:00:00+00:00",
+ "last_scored_hour": "2026-12-21T20:00:00+00:00",
  "days_ticketed": 81,
  "BIN": {
   "coverage": {
@@ -7,11 +7,11 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6820127696739329,
+  "market_mean_apr_now": -0.6826109073352636,
   "top_apr_now": [
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2924890965247566,
+    "apr": 0.29298428114998387,
     "spot": false
    },
    {
@@ -82,14 +82,14 @@
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2930949996334675
+    "apr": 0.2939466657032123
    }
   ],
-  "market_mean_apr_now": -1.5313298435585858,
+  "market_mean_apr_now": -1.532004540375686,
   "top_apr_now": [
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2930949996334675,
+    "apr": 0.2939466657032123,
     "spot": true
    },
    {
