@@ -1,0 +1,36 @@
+K=0.01: binance-futures 4161 (lag<=60s 4161, days 54) bybit 7528 (lag<=60s 7206, days 54) okex-swap 8662 (lag<=60s 7989, days 54) total 20351 lag<=60s 19356; calendar days with events 54; max day share 0.04
+     BTC 4348
+     ETH 4283
+     SOL 3178
+     XRP 3411
+     DOGE 4136
+K=0.03: binance-futures 1121 (lag<=60s 1121, days 54) bybit 4734 (lag<=60s 4463, days 54) okex-swap 5450 (lag<=60s 4958, days 54) total 11305 lag<=60s 10542; calendar days with events 54; max day share 0.05
+     BTC 2307
+     ETH 2358
+     SOL 1673
+     XRP 1812
+     DOGE 2392
+K=0.1: binance-futures 238 (lag<=60s 238, days 41) bybit 2473 (lag<=60s 2256, days 54) okex-swap 2704 (lag<=60s 2380, days 53) total 5415 lag<=60s 4874; calendar days with events 54; max day share 0.06
+     BTC 995
+     ETH 1147
+     SOL 713
+     XRP 888
+     DOGE 1131
+K=0.3: binance-futures 57 (lag<=60s 57, days 12) bybit 1125 (lag<=60s 979, days 54) okex-swap 1168 (lag<=60s 969, days 53) total 2350 lag<=60s 2005; calendar days with events 54; max day share 0.07
+     BTC 372
+     ETH 491
+     SOL 241
+     XRP 401
+     DOGE 500
+K=1.0: binance-futures 8 (lag<=60s 8, days 3) bybit 425 (lag<=60s 359, days 50) okex-swap 337 (lag<=60s 251, days 49) total 770 lag<=60s 618; calendar days with events 54; max day share 0.09
+     BTC 108
+     ETH 173
+     SOL 61
+     XRP 134
+     DOGE 142
+K=3.0: binance-futures 1 (lag<=60s 1, days 1) bybit 127 (lag<=60s 102, days 28) okex-swap 80 (lag<=60s 44, days 21) total 208 lag<=60s 147; calendar days with events 34; max day share 0.16
+     BTC 24
+     ETH 46
+     SOL 11
+     XRP 34
+     DOGE 32

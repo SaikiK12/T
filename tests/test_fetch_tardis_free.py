@@ -145,5 +145,25 @@ class ResumeAndJobs(unittest.TestCase):
             self.assertFalse((root / "liquidations" / "bybit" / "2021-02-01.csv.gz").exists())
 
 
+class OkxContractValues(unittest.TestCase):
+    def write(self, d, rows):
+        (Path(d) / "okx_instruments.json").write_text(json.dumps({"instruments": rows}))
+
+    def test_fetcher_and_frozen_runner_agree(self):
+        from scripts import run_b_liqflow as r
+        with tempfile.TemporaryDirectory() as d:
+            self.write(d, [{"instId": "BTC-USDT-SWAP", "ctVal": "0.01", "ctMult": "1"},
+                           {"instId": "DOGE-USDT-SWAP", "ctVal": "1000", "ctMult": None}])
+            self.assertEqual(f.okx_ct_vals(root=Path(d)), r.ctvals(Path(d) / "okx_instruments.json"))
+            self.assertEqual(f.okx_ct_vals(root=Path(d)), {"BTC-USDT-SWAP": 0.01, "DOGE-USDT-SWAP": 1000.0})
+
+    def test_ctmult_other_than_one_is_refused(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.write(d, [{"instId": "BTC-USDT-SWAP", "ctVal": "0.01", "ctMult": "1"},
+                           {"instId": "XYZ-USDT-SWAP", "ctVal": "1", "ctMult": "10"}])
+            with self.assertRaisesRegex(ValueError, "XYZ-USDT-SWAP"):
+                f.okx_ct_vals(root=Path(d))
+
+
 if __name__ == "__main__":
     unittest.main()

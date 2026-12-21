@@ -1,0 +1,27 @@
+binance-futures universe liq rows 345438 missing bar files 0
+  print lag ms p5/25/50/75/95 [5.0, 8.0, 11.0, 15.0, 145.0]
+    2021 lag p50/p95 [12.0, 172.0]
+    2022 lag p50/p95 [16.0, 329.0]
+    2023 lag p50/p95 [8.0, 141.0]
+    2024 lag p50/p95 [6.0, 11.0]
+    2025 lag p50/p95 [7.0, 12.0]
+  K=3: events 1, per exchange-day min/median/max 0/0/1, days with >=1 event 1, sides {'sell': 0, 'buy': 1}, actionable lag p50/p95 ms [11.0, 11.0]
+  K=10: events 0, per exchange-day min/median/max 0/0/0, days with >=1 event 0, sides {'sell': 0, 'buy': 0}, actionable lag p50/p95 ms None
+bybit universe liq rows 113109 missing bar files 17
+  print lag ms p5/25/50/75/95 [43.0, 228.0, 831.0, 15865.0, 39320409.0]
+    2021 lag p50/p95 [23083.0, 79557303.0]
+    2022 lag p50/p95 [517.0, 3361.0]
+    2023 lag p50/p95 [700.0, 5719.0]
+    2024 lag p50/p95 [342.0, 2188.0]
+    2025 lag p50/p95 [201.0, 508.0]
+  K=3: events 127, per exchange-day min/median/max 0/1/20, days with >=1 event 29, sides {'sell': 77, 'buy': 50}, actionable lag p50/p95 ms [18716.0, 39779511.0]
+  K=10: events 25, per exchange-day min/median/max 0/0/7, days with >=1 event 10, sides {'sell': 14, 'buy': 11}, actionable lag p50/p95 ms [19687.0, 25602821.0]
+okex-swap universe liq rows 163485 missing bar files 1
+  print lag ms p5/25/50/75/95 [388.0, 1017.0, 16147.0, 4645037.0, 45051750.0]
+    2021 lag p50/p95 [2815563.0, 62292618.0]
+    2022 lag p50/p95 [13724.0, 33796.0]
+    2023 lag p50/p95 [250.0, 51837.0]
+    2024 lag p50/p95 [746.0, 1643.0]
+    2025 lag p50/p95 [806.0, 1816.0]
+  K=3: events 80, per exchange-day min/median/max 0/0/24, days with >=1 event 24, sides {'sell': 33, 'buy': 47}, actionable lag p50/p95 ms [18697.0, 32991106.0]
+  K=10: events 17, per exchange-day min/median/max 0/0/11, days with >=1 event 4, sides {'sell': 5, 'buy': 12}, actionable lag p50/p95 ms [11220893.0, 37366711.0]

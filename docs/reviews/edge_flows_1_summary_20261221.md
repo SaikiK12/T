@@ -55,7 +55,9 @@ Diagnostics that matter for what comes next:
 - **R650 by side:** fading forced sells (buying after long liquidations) has gross +6.1 bp (n 224, net -1.6 bp at 1x,
   t about 1 on a per-trade sd of 87 bp). Fading forced buys has gross -7.7 bp (n 184). This is a post hoc read of 24
   unscored side cells.
-- **R652 by pair and side:** 0 of 6 venue pairs is positive. The other venues have already moved about +2.5 bp
+- **R652 by pair and side:** 0 of the 4 venue pairs with at least 20 legs is positive at 2x (the gate's minimum).
+  The two Binance-as-A pairs are too small to count: Binance > OKX is +9.5 bp at 2x (n 8) and Binance > Bybit +7.4
+  bp at 1x (n 2). The other venues have already moved about +2.5 bp
   (median +0.7) in the forced direction when the order arrives, then partly revert. Following forced sells loses 7.4
   bp gross (n 663); following forced buys makes +1.3 bp gross (n 502). The 84 legs where venue B had not yet moved
   lose 4.4 bp gross. The exchange-clock reading is -3.8 bp, so again latency is not the cause.
@@ -63,9 +65,11 @@ Diagnostics that matter for what comes next:
   was stronger in 2023, before the ETFs launched (+11.8 bp gross, t 2.30), which is the opposite of the mechanism. The
   weekend and holiday placebo difference is +5.48 bp (t 1.79). Every one of the 6 cells is negative at 1x maker.
 
-R650 and R652 point the same way on the side split: after long liquidations, prices revert up over 60 to 300 seconds
-on the burst venue and on the others. The size (+6 to +7 bp gross) is below the 1x cost of a taker exit and was found
-after the fact.
+On the side split, prices revert up after long liquidations: +6.1 bp gross at 300 s on the burst venue (R650) and
++7.4 bp at 60 s on the other venues (R652, the opposite of its follow rule). This is one post hoc observation on one
+event set, not two. R652 imports R650's detector, so both lanes read the same bursts, and the other venues' prices
+move almost one for one with the burst venue's. It was picked from 40 unscored side cells (24 in R650, 16 in R652).
+The size is below the 1x cost of a taker exit.
 
 ## Holdouts still sealed
 
@@ -88,7 +92,11 @@ None. No lane passed or read DEV_ONLY, so no forward PREREG, script or `.github/
   (scripts/append_only_check.py), `lab.registry.validate` and `lab.registry.append` both reject a second row with
   the same id, and the repo has no precedent for a status-only correction row: earlier corrections are new rounds
   with their own id that supersede the old one (R200, R500, R502, R504, R505). So the row was left as it is. The
-  verdict of R650 is NULL in its FINDINGS.md, in `registry/methods.csv` M950 and here.
+  verdict of R650 is NULL in its FINDINGS.md, in `registry/methods.csv` M950 and here. **Open owner question:** the
+  repo holds 72 RUNNING rows, mostly live forward lanes, so this stale row reads like a live one, and AGENTS.md makes
+  rounds.csv the authority for verdicts. The owner should choose between a status-close helper in `lab.registry`
+  (a closing row that names the round it closes) and a superseding round id (for example "R65x closes R650: NULL, 0
+  new trials"). Neither was added in this campaign, because either one sets a registry-wide rule.
 - `registry/methods.csv`: M950, M951, M952 TESTED (each NULL). Source methods updated: M435 (live Bybit liquidation
   tape, UNTESTED -> TESTED, rid R650 and R652; the live tape itself is not yet tested) and M304 (ETF fixing hour,
   QUEUED -> TESTED, rid R651; the flow-conditioned form stays untested).
@@ -120,21 +128,50 @@ Final run on this commit (logs /projects/sandbox/.uv/logs/flows_final_*.log):
 The new index line for this page leaves test_doc_indexes failing only on docs/methods/preannouncement.md, which was
 missing from the index before the campaign.
 
+## Review v1 fixes
+
+- The holdout power for the proposed forced-sell reversion rule is restated for that rule alone (next campaign, item
+  1), and the R650 and R652 side readings are described as one observation on one event set.
+- R652's pair condition reads "0 of the 4 pairs with at least 20 legs" here and in its FINDINGS.
+- The counts-only audits that the frozen PREREGs cite at `/projects/sandbox/.uv/` are now tracked in
+  `experiments/b_liqflow_v1/audit/`, `experiments/b_liqlag_v1/audit/` and `experiments/b_etffix_v1/audit/` with
+  their original logs and the as-run sha256s. Reruns from the repo copies reproduce the logs byte for byte, except
+  the K lines of the first R650 audit, which ran before K was set to (0.1, 1).
+- Both burst FINDINGS now state that the fill and entry model has no order-transit or market-data delay, and item 1
+  below makes an explicit delay part of the follow-up.
+- `okx_ct_vals` in `scripts/fetch_tardis_free.py` now returns ctVal alone, like the frozen runners, and raises on any
+  instrument with ctMult other than 1 (all five swaps have ctMult 1, so no stored bar changes). Two tests in
+  tests/test_fetch_tardis_free.py cover the agreement and the refusal.
+- The R650 RUNNING/PENDING row stays as it is, pending the owner question in the Registry section.
+
+Checks after these fixes (log /projects/sandbox/.uv/logs/flows_rv1_fast.log): lab check --suite fast 3915 run (+2
+new), 1 F, 2 E, the same three as the baseline; the 90 campaign tests pass; catalog.py --check, carte.py --check,
+frozen_inputs_check.py and append_only_check.py (working tree and dce427328..HEAD) exit 0.
+
 ## Next campaign for track B, ranked
 
-1. **Long-liquidation reversion at maker cost, with quotes.** The one consistent sign in this campaign is the
-   rebound after forced sells: +6.1 bp gross on the burst venue at 300 s (R650) and +7.4 bp gross on the other venues
-   at 60 s (R652, read as the opposite of the follow rule). A taker exit cannot pay it, so the rule must enter and exit
-   passively, and passive fills after a burst are exactly where trade bars mislead (queue position, adverse
-   selection). Fetch Tardis free quotes for BTC and ETH on the three venues for the 54 dev days (about 7 GB raw,
-   reduced to 100 ms top-of-book bars while streaming), build a queue-aware fill model on dev, freeze one rule (fade
-   forced sells only, maker in, maker or short-timeout taker out), then open the shared 18-day holdout once. Power is
-   thin: 18 days carry about 220 cross-venue legs, enough to see +7 bp gross at sd 35 bp (t near 3) but not to
-   separate a 1 to 2 bp net edge from zero. A maker-rebate tier (negative maker fee) is what would make the side pay;
-   VIP0 cannot. Quotes alone are not worth fetching for the other rules: their gross is near zero or negative, and
-   better fill modelling only makes passive fills worse.
+1. **Long-liquidation reversion at maker cost: build and freeze on dev, but keep the shared holdout sealed.** The
+   one sign worth following is the rebound after forced sells (one post hoc observation, see above). A taker exit
+   cannot pay it, so the rule must enter and exit passively, and passive fills after a burst are exactly where trade
+   bars mislead (queue position, adverse selection). Fetch Tardis free quotes for BTC and ETH on the three venues for
+   the 54 dev days (about 7 GB raw, reduced to 100 ms top-of-book bars while streaming), build a queue-aware fill
+   model on dev that adds an explicit delay to both the limit-price inputs and the fill start (at least the
+   per-venue print-lag floor, Bybit 37-58 ms and OKX 43-222 ms, plus an order round trip; R650 and R652 had none),
+   and freeze one rule (fade forced sells only, maker in, maker or short-timeout taker out).
+   **Power of the 18 holdout days for that rule** (dev parquet of R652, primary cell, forced-sell legs only): 2024
+   and 2025 gave 100 legs on 18 dev days (64 and 36), 2.0 legs per event, so 50 events. Their reversion is +4.9 bp
+   gross at sd 22 bp, smaller than the +7.4 bp pooled over 2021-2025, which 2021 (+10.1 bp, 362 legs) dominates. At
+   that rate 18 holdout days carry about 100 legs and 50 events, and the expected t is about 2.2 iid, 1.6 clustered
+   on events and 1.4 clustered on days, before any maker-fill haircut. With an expected t near 1.5, a one-sided t
+   >= 2 test has roughly a 30% chance of passing even if the rebound is real. Spending the only shared holdout on
+   this rule alone would most likely waste it. Instead, score the frozen rule on the holdout and on new first-of-month
+   Tardis free days (2027-01-01 onward) pooled, read once, when the pooled sample reaches about 80 events (event-level
+   t 2 at 4.9 bp and sd 22), which is about 29 days at 2.8 events a day: the 18 holdout days plus about 11 new
+   monthly days, so late 2027. A maker-rebate tier (negative maker fee) is what would make the side pay; VIP0 cannot.
+   Quotes alone are not worth fetching for the other rules: their gross is near zero or negative, and better fill
+   modelling only makes passive fills worse.
 2. **A live OKX liquidation-orders recorder, with the matching OKX daily trade zips.** It costs no trials, starts the
-   only fresh sample of liquidation prints at the event's own clock, and is the forward route for item 1. It grows by
+   only fresh sample of liquidation prints at the event's own clock, and adds forward events for item 1. It grows by
    one day a day: OKX gave about 3.6 filled fades a day at K=1 in R650, so reaching the roughly 840 fills that a +6 bp
    effect at sd 87 bp needs for t 2 would take more than a year on OKX alone. The OKX daily trade zips (about 1,600 to
    2,100 days, 20 times the 72 first-of-month days) give a far larger sample only for questions about trades, since

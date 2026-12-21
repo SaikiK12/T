@@ -12,6 +12,8 @@ stream, the same coin on the other venues has already moved about 2.5 bp in the 
   `/projects/sandbox/.uv/logs/flows_liqlag_dev.log`); events from the frozen `scripts/run_b_liqflow.py` (imported);
   data `docs/provenance/tardis_free.json`, every opened file checked against it; per-leg rows
   `results/dev_trades.parquet` (gitignored, sha256 b970dce4… in `results/dev_summary.json`).
+- **Pre-freeze audit:** the counts-only audit that the PREREG cites at `/projects/sandbox/.uv/flows_lag_audit.py` is
+  now in `audit/` with its original log (see `audit/README.md`); a rerun from the repo copy gives a byte-identical log.
 - **Window:** 54 dev first-of-month days 2021-01-01..2025-06-01. Holdout not read.
 
 ## Numbers (dev, scored clock: orders on B at the received time + d)
@@ -34,7 +36,9 @@ each); 26 without a half spread; 1 stale; 0 without an exit. Exchange-day cluste
 legs. Mean half spread on B: OKX 0.24 bp, Binance 0.42, Bybit 0.50.
 
 **Gate 0, primary at 2x:** legs 1,165 >= 200 (holds); mean -25.48 > 0 (fails); t -15.13 >= 2.0 (fails); trimmed
--24.50 > 0 (fails); leave-two-days-out min -26.70 > 0 (fails); positive pairs 0 of 6 (fails). **NULL.**
+-24.50 > 0 (fails); leave-two-days-out min -26.70 > 0 (fails); positive pairs 0 of the 4 pairs with at least 20
+legs, against 4 needed (fails). The two Binance-as-A pairs (n 2 and 8) cannot count under the 20-leg minimum; both
+are positive at 1x and Binance > OKX is +9.5 bp at 2x (see the splits). **NULL.**
 
 ## Cost sensitivity (primary)
 | | 1x | 2x | 3x |
@@ -80,7 +84,9 @@ the half spreads alone (about 0.7-1 bp a round trip) exceed every cell's gross.
   carried the move to B before the public stream shows the burst, and the move then partly reverts on B, as R650 saw on
   A for forced-sell bursts.
 - **Side.** Following forced sells (selling B) loses 7.4 bp gross; following forced buys makes +1.3 bp gross, far below
-  10.8 bp of cost. Over all 16 side cells, gross ranges from -7.4 to +1.3 bp.
+  10.8 bp of cost. Over all 16 side cells, gross ranges from -7.4 to +1.3 bp. The rebound after forced sells is
+  the same post hoc observation as R650's forced-sell side: this lane imports R650's detector, so both read the same
+  burst events, and B's price moves almost one for one with A's. It does not confirm R650 independently.
 - **"B had not yet moved"** (84 legs) is no better: -4.4 bp gross.
 - **Reception lag** (exchange-clock diagnostic: orders at A's exchange time + d, which no one can place): primary gross
   -3.8 bp (n 1,163, net 2x -25.6). Removing the stream's lag does not help: the follow has no gross at 1 s after the
@@ -105,6 +111,9 @@ the half spreads alone (about 0.7-1 bp a round trip) exceed every cell's gross.
 - **Maker entry on B.** Not tested; a passive order on B in the forced direction is filled only when B moves
   against it, the same adverse selection R650 met on A.
 - **Spread** comes from taker vwaps in 100 ms bars (0.2-0.5 bp), small next to 10-11 bp of fees.
+- **Order-transit latency** (added after review v1). The taker entry is priced at B's mid at exactly the receive time
+  plus d, with no order trip and no market-data delay on B's bars. That flatters the follow; it cannot rescue a gross
+  of -3.6 bp.
 
 ## Next
 - The lane stops here; the holdout stays sealed for a later lane on the same files.

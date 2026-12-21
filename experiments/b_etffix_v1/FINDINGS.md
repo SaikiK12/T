@@ -10,6 +10,8 @@ taker (NW t -9.03). The holdout (2026-10-01..2026-12-18) stays sealed for a late
   data `docs/provenance/binance_1m.json` (combined sha256 0fef5206…; every opened zip checked against it); per-day
   rows `results/dev_days.csv.gz`, cells `results/dev_cells.csv`, everything in `results/dev_summary.json`, the
   decision in `results/dev_verdict.json`. Tests `tests/test_run_b_etffix.py` (21).
+- **Pre-freeze audit:** the counts-only audit that the PREREG cites at `/projects/sandbox/.uv/flows_etf_audit.py` is
+  now in `audit/` with its original log (see `audit/README.md`); a rerun from the repo copy gives a byte-identical log.
 - **Window:** dev NYSE full trading days 2024-01-11..2026-09-30 (BTC 676, ETH 545 from 2024-07-23); placebos P1
   (weekends and NYSE holidays over the same span: BTC 312, ETH 250) and P2 (NYSE full trading days 2023-01-03 to the
   day before launch: BTC 255, ETH 386). Holdout not read.

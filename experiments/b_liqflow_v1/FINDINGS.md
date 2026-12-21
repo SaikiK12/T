@@ -9,6 +9,9 @@ seconds after the stream shows it earns about zero gross (-0.1 bp a trade on the
   `PYTHONPATH=. .venv/bin/python scripts/run_b_liqflow.py dev` (the script needs the repo root on the path; 8 s on 4
   workers); data `docs/provenance/tardis_free.json` (combined sha256 532bcf4d…; every opened file checked against
   it); per-trade rows `results/dev_trades.parquet` (gitignored, sha256 in `results/dev_summary.json`).
+- **Pre-freeze audits:** the counts-only audits that the PREREG cites at `/projects/sandbox/.uv/flows_b_audit*.py`
+  are now in `audit/` with their original logs (see `audit/README.md`). audit2 and audit3 rerun from the repo copy
+  give byte-identical logs; audit1 matches except its K lines, because it ran before KS was set to (0.1, 1).
 - **Window:** 54 dev first-of-month days 2021-01-01..2025-06-01. Holdout not read.
 
 ## Numbers (dev, scored clock: orders at the received time + d)
@@ -83,6 +86,11 @@ No cell is positive even at 1x, and no cell has a positive gross above 0.42 bp. 
 correction has nothing to correct: Romano-Wolf p is 1.00 in every cell.
 
 ## What this does not show
+- **Order-transit and market-data latency** (added after review v1). The decision time is on the receive clock but
+  the limit price and the fill test use exchange-clock bars with no delay: a trade stamped at or before T counts as
+  received by T, and the order rests from exchange time T. Both flatter the rule. A NULL stays NULL, but a later
+  maker lane must add an explicit delay (at least the per-venue print-lag floor plus an order round trip) to the
+  limit price inputs and to the fill start.
 - **Queue position.** A fill needs a strict trade-through, so fills that a front-of-queue maker would get at the
   touch are missed. Those are the less adversely selected fills. A queue-aware replay needs book data (Tardis
   `book_snapshot_25` or `incremental_book_L2` first-of-month days, not fetched).

@@ -232,8 +232,14 @@ def okx_ct_vals(root=OUT, fetch=False, symbols=SYMBOLS["okex-swap"]):
         p.write_text(json.dumps({"url": OKX_INSTRUMENTS, "fetched_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                                  "note": "current values; historical ctVal assumed unchanged",
                                  "instruments": [{k: x.get(k) for k in keep} for x in rows]}, indent=1) + "\n")
-    return {x["instId"]: float(x["ctVal"]) * float(x.get("ctMult") or 1)
-            for x in json.loads(p.read_text())["instruments"]}
+    rows = json.loads(p.read_text())["instruments"]
+    # The frozen runners (scripts/run_b_liqflow.py ctvals, imported by run_b_liqlag.py) read ctVal alone. Refuse any
+    # instrument with ctMult != 1 so bar notionals and runner prices can never use different contract sizes.
+    odd = [x["instId"] for x in rows if float(x.get("ctMult") or 1) != 1.0]
+    if odd:
+        raise ValueError(f"ctMult != 1 for {odd}: the frozen runners read ctVal alone; add a runner that uses "
+                         "ctVal * ctMult before fetching these")
+    return {x["instId"]: float(x["ctVal"]) for x in rows}
 
 
 def job(typ, exchange, symbol, day, man, root, keep_raw, ct_val, session):
