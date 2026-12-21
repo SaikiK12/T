@@ -339,3 +339,6 @@ hl_winners_v1,xsec
 okx_leads_v1,xsec
 nq_round_v1,micro
 llm_replay_v1,charts
+c_maker_lat_v1,micro
+c_leadlag_v1,micro
+c_zerofee_hedge_v1,micro

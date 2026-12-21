@@ -164,6 +164,40 @@ class FetchMicroTest(unittest.TestCase):
         doc = json.loads((self.dir / "t.json").read_text())
         self.assertEqual(doc["summary"]["skipped_budget"], 1)
 
+    def d3(self):
+        sample = {"d1_discovery_days": [f"2023-0{i}-01" for i in range(9, 0, -1)] + ["2023-12-31"],
+                  "d1_validation_days": [f"2024-0{i}-01" for i in range(1, 9)]}
+        return f.sample_d3(sample)
+
+    def test_d3_sample_rule(self):
+        s = self.d3()
+        self.assertEqual(s["discovery_days"], [f"2023-0{i}-01" for i in range(1, 7)])
+        self.assertEqual(s["validation_days"], [f"2024-0{i}-01" for i in range(1, 7)])
+        self.assertEqual(len(s["holdout_days"]), 8)
+        m = f.plan_d3(s)
+        self.assertEqual(len(m["items"]), 20 * 3 * 3)
+        okx = [i["url"] for i in m["items"] if i["group"].startswith("okx")][0]
+        self.assertIn("/daily/20230101/SOL-USDT-SWAP-trades-2023-01-01.zip", okx)
+
+    def test_d3_trim_order_and_ob200_fallback(self):
+        m = f.plan_d3(self.d3())
+        for i in m["items"]:
+            i["head"], i["size"] = "ok", int(0.01e9)
+        self.assertEqual(f.trim_d3(m), [])                     # 180 x 0.01 GB = 1.8 GB: under budget
+        m = f.plan_d3(self.d3())
+        for i in m["items"]:                                   # 14.4 GB -> 9.6 without LINK -> 8.64 at 6 holdout days
+            i["head"], i["size"] = "ok", int(0.08e9)
+        self.assertEqual(f.trim_d3(m), ["drop LINKUSDT", "holdout to 6 days"])
+        kept = [i for i in m["items"] if not i.get("skip")]
+        self.assertFalse(any(i["sym"] == "LINKUSDT" for i in kept))
+        self.assertEqual(len({i["day"] for i in kept if i["split"] == "holdout"}), 6)
+        m = f.plan_d3(self.d3())
+        ob = [i for i in m["items"] if i["group"].startswith("bybit_ob500")][0]
+        ob["head"] = "missing"
+        f.ob200_fallback(m, get_head=lambda u: ("ok", 5))
+        self.assertTrue(ob["url"].endswith("_ob200.data.zip") and ob["dest"].endswith("_ob200.data.zip"))
+        self.assertEqual((ob["head"], ob["size"]), ("ok", 5))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -10,7 +10,11 @@ Layout: <out>/<venue>/<stream>/<YYYY-MM-DD>/<HH>-<pid>.jsonl.gz, a new file ever
 (start, end, messages, why it ended) so gaps are known. SIGTERM or SIGINT closes every file cleanly. Reconnects back off
 from 1 s to 60 s. Stops when the output folder exceeds --max-gb or the disk has under --min-free-gb free.
 
+Each process appends a start and an end row to <out>/chunks.csv, so consecutive foreground chunks (rerun with the same
+--out) and the gaps between them are logged.
+
 usage: python scripts/c_record_live.py --out data/c_live_smoke --coins SOL [--venues binance,mexc,lighter,hyperliquid]
+       python scripts/c_record_live.py --out data/c_live --symbols SOLUSDT,1000PEPEUSDT --venues binance_um,mexc
        python scripts/c_record_live.py ages data/c_live_smoke      receive-age (recv - event) per venue and stream
 """
 import argparse
@@ -113,33 +117,87 @@ def lighter_markets(coins):
     return {x["symbol"]: int(x["market_id"]) for x in d if x["symbol"] in coins and x.get("status") == "active"}
 
 
+VENUE_ALIASES = {"binance_um": "binance"}
+HYPERLIQUID_INFO = "https://api.hyperliquid.xyz/info"
+
+
+def hyperliquid_coins():
+    """Names of the perps Hyperliquid lists (not delisted), from POST /info {"type": "meta"}."""
+    req = urllib.request.Request(HYPERLIQUID_INFO, data=json.dumps({"type": "meta"}).encode(), method="POST",
+                                 headers={"User-Agent": "lab/1", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        meta = json.loads(r.read())
+    return {u["name"] for u in meta["universe"] if not u.get("isDelisted")}
+
+
+def venue_names(symbols):
+    """Per-venue coin names for Binance USD-M symbols (e.g. SOLUSDT, 1000PEPEUSDT). Binance: the symbol; MEXC: the
+    base without a '1000' prefix (PEPE_USDT is MEXC's 1000PEPEUSDT); Lighter: the base as listed, tried with and
+    without the prefix against its market list at start; Hyperliquid: 'k' + base for a '1000' base (kPEPE).
+    A coin a venue does not list is left out of that venue's subscription (Lighter) or answered with an error that
+    is recorded (MEXC, Hyperliquid)."""
+    out = {"binance": [], "mexc": [], "lighter": [], "hyperliquid": []}
+    for s in symbols:
+        base = s[:-4] if s.endswith("USDT") else s
+        bare = base[4:] if base.startswith("1000") else base
+        out["binance"].append(base)
+        out["mexc"].append(bare)
+        out["lighter"].append(base)
+        out["hyperliquid"].append("k" + bare if base.startswith("1000") else base)
+    return out
+
+
 def streams(coins, venues):
-    """(venue, stream name, url, subscribe messages, ping message, ping seconds) per connection."""
+    """(venue, stream name, url, subscribe messages, ping message, ping seconds) per connection. `coins` is one list
+    for every venue, or a dict {venue: [coin names]} (venue_names)."""
+    per = coins if isinstance(coins, dict) else {v: list(coins) for v in ("binance", "mexc", "lighter",
+                                                                          "hyperliquid")}
     out = []
-    low = [c.lower() + "usdt" for c in coins]
-    if "binance" in venues:
+    low = [c.lower() + "usdt" for c in per.get("binance", [])]
+    if "binance" in venues and low:
         out.append(("binance", "bookTicker", BINANCE_BOOK + "/".join(f"{s}@bookTicker" for s in low), [], None, 0))
         out.append(("binance", "aggTrade", BINANCE_TRADE + "/".join(f"{s}@aggTrade" for s in low), [], None, 0))
     if "mexc" in venues:
         subs = []
-        for c in coins:
+        for c in per.get("mexc", []):
             subs += [{"method": "sub.depth.full", "param": {"symbol": f"{c}_USDT", "limit": 20}},
                      {"method": "sub.deal", "param": {"symbol": f"{c}_USDT"}}]
-        out.append(("mexc", "depth_deal", MEXC, subs, {"method": "ping"}, 15))
+        if subs:
+            out.append(("mexc", "depth_deal", MEXC, subs, {"method": "ping"}, 15))
     if "lighter" in venues:
+        want = per.get("lighter", [])
         try:
-            ids = lighter_markets(coins)
+            listed = lighter_markets(set(want) | {c[4:] for c in want if c.startswith("1000")})
         except Exception as e:                   # noqa: BLE001
             log(f"lighter markets unavailable ({type(e).__name__}: {e}); Lighter not recorded")
-            ids = {}
+            listed = {}
+        ids, missing = {}, []
+        for c in want:                           # the exact base first, then without the '1000' prefix
+            name = c if c in listed else (c[4:] if c.startswith("1000") and c[4:] in listed else None)
+            if name:
+                ids[name] = listed[name]
+            else:
+                missing.append(c)
+        if missing:
+            log(f"lighter does not list {missing}")
         subs = [{"type": "subscribe", "channel": f"{ch}/{mid}"} for mid in ids.values()
                 for ch in ("order_book", "ticker", "trade")]
         if subs:
             out.append(("lighter", "book_ticker_trade", LIGHTER_WS, subs, {"type": "ping"}, 15))
     if "hyperliquid" in venues:
+        want = per.get("hyperliquid", [])
+        try:                                      # an unlisted coin makes the server drop the whole connection
+            listed = hyperliquid_coins()
+            missing = [c for c in want if c not in listed]
+            want = [c for c in want if c in listed]
+            if missing:
+                log(f"hyperliquid does not list {missing}")
+        except Exception as e:                    # noqa: BLE001
+            log(f"hyperliquid meta unavailable ({type(e).__name__}: {e}); subscribing to all requested coins")
         subs = [{"method": "subscribe", "subscription": {"type": k, "coin": c}}
-                for c in coins for k in ("l2Book", "bbo", "trades")]
-        out.append(("hyperliquid", "l2Book_bbo_trades", HYPERLIQUID, subs, {"method": "ping"}, 20))
+                for c in want for k in ("l2Book", "bbo", "trades")]
+        if subs:
+            out.append(("hyperliquid", "l2Book_bbo_trades", HYPERLIQUID, subs, {"method": "ping"}, 20))
     return out
 
 
@@ -286,7 +344,9 @@ def main(argv=None):
         return 0
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
-    ap.add_argument("--coins", default="SOL")
+    ap.add_argument("--coins", default="SOL", help="one coin list for every venue (SOL,ETH)")
+    ap.add_argument("--symbols", default=None,
+                    help="Binance USD-M symbols (SOLUSDT,1000PEPEUSDT), mapped per venue by venue_names()")
     ap.add_argument("--venues", default="binance,mexc,lighter,hyperliquid")
     ap.add_argument("--max-gb", type=float, default=20.0)
     ap.add_argument("--min-free-gb", type=float, default=5.0)
@@ -294,10 +354,32 @@ def main(argv=None):
     out = Path(a.out)
     if not out.is_absolute():
         out = ROOT / out
-    rec = Recorder(out, [c.strip().upper() for c in a.coins.split(",") if c.strip()],
-                   {v.strip() for v in a.venues.split(",")}, a.max_gb, a.min_free_gb)
-    asyncio.run(rec.main())
+    if a.symbols:
+        coins = venue_names([s.strip().upper() for s in a.symbols.split(",") if s.strip()])
+    else:
+        coins = [c.strip().upper() for c in a.coins.split(",") if c.strip()]
+    venues = {VENUE_ALIASES.get(v.strip(), v.strip()) for v in a.venues.split(",") if v.strip()}
+    rec = Recorder(out, coins, venues, a.max_gb, a.min_free_gb)
+    chunk(out, "start", argv)
+    try:
+        asyncio.run(rec.main())
+    finally:
+        chunk(out, "end", argv, rec.counts)
     return 0
+
+
+def chunk(out, what, argv, counts=None):
+    """<out>/chunks.csv: one row at the start and one at the end of every recorder process, so the gaps between
+    consecutive foreground chunks are known (files are per pid, so a new chunk never overwrites an old one)."""
+    out.mkdir(parents=True, exist_ok=True)
+    p = out / "chunks.csv"
+    new = not p.exists()
+    with open(p, "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new:
+            w.writerow(["pid", "event", "utc", "unix_ns", "messages", "argv"])
+        w.writerow([os.getpid(), what, time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), time.time_ns(),
+                    sum((counts or {}).values()) if counts is not None else "", " ".join(argv)])
 
 
 if __name__ == "__main__":

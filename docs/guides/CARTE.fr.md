@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
-| [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
+| [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 7 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **340** | **13** | **47** | **126** | **71** | **83** |
+| **Total** | **343** | **13** | **47** | **126** | **71** | **86** |
 
 <a id="carry"></a>
 
@@ -394,6 +394,9 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R558 | [`nq_absorb_v1`](../../experiments/nq_absorb_v1) | Reel 26's absorption at key levels on NQ: one week of CME NQZ6 tbbo (Databento, 2026-11-30..12-04, bought wit… | enregistré |
 | R559 | [`nq_absorb_conf_v1`](../../experiments/nq_absorb_conf_v1) | R558's 15-minute absorption fade (W 10 s, 99th pct, 3x shown, MNQ 1 s taker) on nine unseen 2026 NQ weeks (Da… | enregistré |
 | R562 | [`nq_round_v1`](../../experiments/nq_round_v1) | RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls,… | enregistré |
+| R700 | [`c_maker_lat_v1`](../../experiments/c_maker_lat_v1) | Binance USD-M alt-perp passive touch order at latency L (0.25-5 s, decided 2 s), gated by L1 queue imbalance… | enregistré |
+| R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | enregistré |
+| R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
 
 <a id="vaults"></a>
 

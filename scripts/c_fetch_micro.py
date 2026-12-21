@@ -10,8 +10,12 @@ downloading, for budgeting. `plan d1|d1h|d2` writes the Track C manifests from d
 Integrity only: the provenance records bytes, sha256, the archive check and the number of data rows; no statistic of
 the market data is computed here.
 
-usage: python scripts/c_fetch_micro.py plan d1|d1h|d2
+`plan d3` also writes data/c_manifest/sample_d3.json (Bybit ob500 + Bybit/OKX trades days); `trim` applies the
+fixed D3 budget rule (drop LINKUSDT, then holdout to 6 days) to a HEADed manifest.
+
+usage: python scripts/c_fetch_micro.py plan d1|d1h|d2|d3
        python scripts/c_fetch_micro.py head MANIFEST [--workers 4]
+       python scripts/c_fetch_micro.py trim data/c_manifest/d3.json
        python scripts/c_fetch_micro.py fetch MANIFEST [--workers 2] [--timeout 1200] [--max-gb 25]
 """
 import argparse
@@ -380,9 +384,86 @@ def plan_d2(sample):
             "source": "datasets.tardis.dev free first-of-month CSV samples", "items": items}
 
 
+D3_SYMBOLS = ("SOLUSDT", "DOGEUSDT", "LINKUSDT")
+D3_HOLDOUT = ("2025-07-01", "2025-09-01", "2025-11-01", "2026-01-01", "2026-03-01", "2026-05-01", "2026-07-01",
+              "2026-09-01")
+D3_RULE = ("fixed before any D3 download (FEAT-002): discovery = the first 6 chronological seed-700 2023 days of "
+           "sample.json, validation = the first 6 of its 2024 days, holdout = the 8 listed first-of-month days; "
+           "after HEAD, if the total exceeds 9 GB drop LINKUSDT, then trim the holdout to its first 6 days, in that "
+           "order; nothing is substituted")
+
+
+def sample_d3(sample):
+    """The D3 day/symbol sample, a pure function of sample.json and the fixed rule above."""
+    return {"track": "C (microstructure)", "rule": D3_RULE, "symbols": list(D3_SYMBOLS),
+            "discovery_days": sorted(sample["d1_discovery_days"])[:6],
+            "validation_days": sorted(sample["d1_validation_days"])[:6],
+            "holdout_days": list(D3_HOLDOUT), "budget_gb": 9.0}
+
+
+def plan_d3(s3):
+    """Bybit linear ob500 deltas + Bybit trades + OKX swap trades on the D3 days (replaces the lost Tardis lead-lag
+    quotes and L2)."""
+    items = []
+    for split in ("discovery", "validation", "holdout"):
+        for day in s3[f"{split}_days"]:
+            for sym in s3["symbols"]:
+                base = sym[:-4]
+                items.append({"url": f"https://quote-saver.bycsi.com/orderbook/linear/{sym}/{day}_{sym}_ob500.data.zip",
+                              "group": f"bybit_ob500/{split}", "sym": sym, "day": day, "split": split,
+                              "dest": f"data/bybit_okx/bybit_ob500/{sym}/{day}_{sym}_ob500.data.zip"})
+                items.append({"url": f"https://public.bybit.com/trading/{sym}/{sym}{day}.csv.gz",
+                              "group": f"bybit_trades/{split}", "sym": sym, "day": day, "split": split,
+                              "dest": f"data/bybit_okx/bybit_trades/{sym}/{sym}{day}.csv.gz"})
+                d8 = day.replace("-", "")
+                items.append({"url": f"https://static.okx.com/cdn/okex/traderecords/trades/daily/{d8}/"
+                                     f"{base}-USDT-SWAP-trades-{day}.zip",
+                              "group": f"okx_trades/{split}", "sym": sym, "day": day, "split": split,
+                              "dest": f"data/bybit_okx/okx_trades/{base}-USDT-SWAP/{base}-USDT-SWAP-trades-{day}.zip"})
+    return {"dataset": "c_bybit_okx", "folder": "data/bybit_okx",
+            "source": "Bybit quote-saver ob500 + public.bybit.com trades + static.okx.com swap trades", "items": items}
+
+
+def ob200_fallback(m, get_head=head):
+    """Bybit's archive switched linear books from ob500 to ob200 files in late August 2025 (HEAD 2026-12-21:
+    2025-08-15 ob500 200, 2025-08-25 ob500 404 / ob200 200). For a D3 ob500 item that HEADs 404, point it at the
+    same day's and symbol's ob200 file (same venue, same day, 200 levels instead of 500; the top of book is
+    identical) and HEAD again. A format change only: the day/symbol sample is unchanged."""
+    for i in m["items"]:
+        if i["group"].startswith("bybit_ob500") and i.get("head") == "missing" and not i.get("format_fallback"):
+            url = i["url"].replace("_ob500.data.zip", "_ob200.data.zip")
+            s, n = get_head(url)[:2]
+            i.update(format_fallback={"from": i["url"], "head": s}, url=url, head=s, size=n,
+                     dest=i["dest"].replace("_ob500.data.zip", "_ob200.data.zip"))
+
+
+def trim_d3(m, budget_gb=9.0):
+    """Apply the fixed trim rule to a HEADed D3 manifest: over budget -> drop LINKUSDT, then holdout to 6 days.
+    Marks items with 'skip' (recorded as skipped_budget) and returns the list of steps applied."""
+    def total():
+        return sum(i.get("size") or 0 for i in m["items"] if not i.get("skip"))
+    steps = []
+    fell = [i for i in m["items"] if i.get("format_fallback")]
+    if fell:
+        steps.append(f"ob500 -> ob200 format fallback on {len(fell)} files")
+    if total() > budget_gb * 1e9:
+        for i in m["items"]:
+            if i["sym"] == "LINKUSDT":
+                i["skip"] = "D3 rule step 1: over 9 GB, LINKUSDT dropped"
+        steps.append("drop LINKUSDT")
+    if total() > budget_gb * 1e9:
+        keep = sorted({i["day"] for i in m["items"] if i["split"] == "holdout"})[:6]
+        for i in m["items"]:
+            if i["split"] == "holdout" and i["day"] not in keep and not i.get("skip"):
+                i["skip"] = "D3 rule step 2: still over 9 GB, holdout trimmed to 6 days"
+        steps.append("holdout to 6 days")
+    m["trim"] = {"steps": steps, "bytes_kept": total(), "budget_gb": budget_gb}
+    return steps
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=("plan", "head", "fetch"))
+    ap.add_argument("cmd", choices=("plan", "head", "fetch", "trim"))
     ap.add_argument("arg")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--timeout", type=int, default=1200)
@@ -390,12 +471,25 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.cmd == "plan":
         sample = json.loads((MANIFESTS / "sample.json").read_text())
-        m = {"d1": plan_d1, "d1h": plan_d1h, "d2": plan_d2}[a.arg](sample)
+        if a.arg == "d3":
+            s3 = sample_d3(sample)
+            s3["fixed_utc"] = utc()
+            for p in (MANIFESTS / "sample_d3.json", PROV / "c_micro_sample_d3.json"):
+                p.write_text(json.dumps(s3, indent=1) + "\n")
+            m = plan_d3(s3)
+        else:
+            m = {"d1": plan_d1, "d1h": plan_d1h, "d2": plan_d2}[a.arg](sample)
         p = MANIFESTS / f"{a.arg}.json"
         p.write_text(json.dumps(m, indent=1) + "\n")
         log(f"{p}: {len(m['items'])} items")
     elif a.cmd == "head":
         run_head(a.arg, workers=a.workers)
+    elif a.cmd == "trim":
+        m = json.loads(Path(a.arg).read_text())
+        ob200_fallback(m)
+        steps = trim_d3(m)
+        Path(a.arg).write_text(json.dumps(m, indent=1) + "\n")
+        log(f"trim: {steps or 'none'}; kept {m['trim']['bytes_kept'] / 1e9:.2f} GB")
     else:
         run_fetch(a.arg, workers=a.workers, timeout=a.timeout, max_gb=a.max_gb)
     return 0
