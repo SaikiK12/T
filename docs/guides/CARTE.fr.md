@@ -30,13 +30,13 @@
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
+| [Options, volatilité et signaux de marché](#options) | 20 | 0 | 0 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **341** | **13** | **47** | **126** | **71** | **84** |
+| **Total** | **342** | **13** | **47** | **126** | **71** | **85** |
 
 <a id="carry"></a>
 
@@ -367,6 +367,7 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R538 | [`kappa_amplify_v1`](../../experiments/kappa_amplify_v1) | Owner's GEX x net-premium mix as the lab's own quantity: feedback number kappa = 100*lambda*(-GEX per 1%) fro… | enregistré |
 | R539 | [`gex_close_v1`](../../experiments/gex_close_v1) | M451 with SqueezeMetrics' own GEX (rung d of docs/methods/gex.md): ES last hour (15:00-16:00 NY) on the day's… | enregistré |
 | R540 | [`gex_autocorr_v1`](../../experiments/gex_autocorr_v1) | Rung e of docs/methods/gex.md: Barbon-Buraschi on crypto. Daily lag-1 autocorrelation of 5-minute Binance per… | enregistré |
+| R751 | [`d_event_vol_v1`](../../experiments/d_event_vol_v1) | M1051 (event split of O3b): on UTC days D 2024-11-21..2026-11-29 whose option life (D 10:00, D+1 08:00] holds… | enregistré |
 
 <a id="micro"></a>
 

@@ -229,3 +229,5 @@ F230,forecast,R750-pass,2026-12-21,R750 d_macro_release_v1: T1 or T2 PASSES its 
 F231,forecast,R750-null,2026-12-21,R750 d_macro_release_v1: both T1 and T2 are NULL (gross |t| < 1 on the verdict sample),0.6,experiments/d_macro_release_v1/PREREG.md:219,,under no effect |t| < 1 has probability 0.68
 F232,resolve,R750-pass,2026-12-21,,,experiments/d_macro_release_v1/FINDINGS.md,0,"T1 PARTIAL, T2 PARTIAL"
 F233,resolve,R750-null,2026-12-21,,,experiments/d_macro_release_v1/FINDINGS.md,0,"gross |t| 1.33 >= 1.0: PARTIAL, not NULL"
+F234,forecast,R751-pass,2026-12-21,R751 d_event_vol_v1: T1 or T2 PASSES its frozen rule,0.02,experiments/d_event_vol_v1/PREREG.md:253,,"pi 0.08 at >= 60 bp per straddle, power about 0.25, alpha about 0.001"
+F235,forecast,R751-null,2026-12-21,R751 d_event_vol_v1: both T1 and T2 are NULL (gross |t| < 1),0.55,experiments/d_event_vol_v1/PREREG.md:254,,under no effect |t| < 1 has probability 0.68; weekday premium lowers it
