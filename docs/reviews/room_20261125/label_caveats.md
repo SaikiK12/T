@@ -145,3 +145,10 @@ The registry rows stay as written (append-only). These lines record each verdict
   rule, run once 2026-12-21. No PASS. Continuation after US CPI, payrolls and FOMC releases (16-minute delay, 4 h)
   earns +27.4 bp gross per event in 2024-2026 (t 1.33) and +3.4 bp at 2x (t 0.17); -28.6 bp (t -1.04) in 2021-2023.
   2024 holds 95% of the net sum, one FOMC 47% (`experiments/d_macro_release_v1/FINDINGS.md:1-7`).
+
+## R751 d_event_vol_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R751 d_event_vol_v1** (REGISTERED / PENDING in the registry): **done: T1 NULL, T2 NULL** by the frozen rule, run
+  once 2026-12-21. The Deribit BTC/ETH one-day ATM straddle on 62 US CPI, payrolls and FOMC days (2024-11..2026-11)
+  earns +3.8 bp gross per event short (t 0.18), -14.1 bp at 2x; contrast against same-weekday non-event days t 0.26.
+  Event-day IV is marked up about 7 vol points and that is about fair. Measured taker cost of a one-day straddle:
+  BTC about 8 bp, ETH about 10 bp (`experiments/d_event_vol_v1/FINDINGS.md:1-9`).
