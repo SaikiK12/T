@@ -355,6 +355,7 @@ Read by task, not the whole list.
   - [The chain: each next step tied to what it must read first (2026-12-03)](docs/reviews/reading_chain_20261203.md)
   - [Q01 read, weekend of 2026-11-27](docs/reviews/q01_read_20261129.md)
   - [Track B forced flows: data sources fetched and forward routes probed (2026-12-21, 0 trials)](docs/reviews/edge_flows_1_sources_20261221.md)
+  - [Track B forced flows, campaign 1 summary: R650-R652 all NULL, holdouts sealed, next campaign ranked (2026-12-21)](docs/reviews/edge_flows_1_summary_20261221.md)
   - [Proprietary Quantitative Edge Discovery Monograph (2026-12-07)](docs/reviews/proprietary_edge_discovery_20261207.md)
   - [Open questions that only an experiment can settle (the register; `CLAUDE.md` rule 13)](docs/reviews/open_questions.md)
   - [O3b read: one-day ETH option premium against the next day's move, by weekday (2022-01..2026-10)](docs/reviews/o7_eth_daily_vrp.md)
