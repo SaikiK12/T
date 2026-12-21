@@ -1,9 +1,9 @@
 {
- "traded_weekends": 2,
+ "traded_weekends": 3,
  "state": "PENDING",
- "weekends_rows": 2,
+ "weekends_rows": 3,
  "by_status": {
-  "ok": 2
+  "ok": 3
  },
- "updated": "2026-12-20T12:53:07Z"
+ "updated": "2026-12-21T16:19:30Z"
 }
