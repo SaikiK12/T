@@ -1,0 +1,90 @@
+name: Repo hygiene
+# The staged hygiene pipeline (docs/guides/REPO_HYGIENE.md): audit every tracked file, check what a change adds,
+# then review both stages in one summary. Read-only: it never commits, pushes or deletes anything.
+# No push trigger: the bots tick the default branch every hour and their journal growth is not a hygiene event.
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '53 3 * * 0'  # Sunday 03:53 UTC, a minute no hourly bot uses
+permissions:
+  contents: read
+concurrency:
+  group: repo-hygiene-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      actions: ${{ steps.audit.outputs.actions }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Stage 1, audit (inventory with protection reasons)
+        id: audit
+        run: |
+          python scripts/repo_hygiene.py audit --json "$RUNNER_TEMP/hygiene.json" --md "$RUNNER_TEMP/hygiene.md"
+          cat "$RUNNER_TEMP/hygiene.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "actions=$(grep -m1 '^Actions:' "$RUNNER_TEMP/hygiene.md" | tr -cd 'A-Za-z0-9 ,:-')" >> "$GITHUB_OUTPUT"
+      - name: Keep the audit report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: hygiene-audit
+          path: |
+            ${{ runner.temp }}/hygiene.json
+            ${{ runner.temp }}/hygiene.md
+          retention-days: 14
+  check:
+    needs: audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Stage 2, check what the change adds
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then base="$PR_BASE"; head="$PR_HEAD";
+          elif git rev-parse --verify --quiet HEAD~1 >/dev/null; then base="$(git rev-parse HEAD~1)"; head="$(git rev-parse HEAD)";
+          else echo "No parent commit to compare against; check skipped."; exit 0; fi
+          echo "Range: $base..$head"
+          python scripts/repo_hygiene.py check "$base" "$head"
+          python scripts/frozen_inputs_check.py "$base" "$head"
+  review:
+    needs: [audit, check]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Stage 6, review summary
+        env:
+          AUDIT_RESULT: ${{ needs.audit.result }}
+          AUDIT_ACTIONS: ${{ needs.audit.outputs.actions }}
+          CHECK_RESULT: ${{ needs.check.result }}
+        run: |
+          {
+            echo "## Repo hygiene review"
+            echo ""
+            echo "| stage | job | result |"
+            echo "|---|---|---|"
+            echo "| 1 Audit | audit | $AUDIT_RESULT |"
+            echo "| 2 Check | check | $CHECK_RESULT |"
+            echo ""
+            if [ -n "$AUDIT_ACTIONS" ]; then echo "Audit: $AUDIT_ACTIONS"; else echo "No audit headline was produced."; fi
+            echo "The full report is the hygiene-audit artifact of this run."
+            echo ""
+            echo "Stages 3 to 5 (plan, enhance, verify) need the owner and run locally; see docs/guides/REPO_HYGIENE.md."
+          } >> "$GITHUB_STEP_SUMMARY"
+          [ "$AUDIT_RESULT" = "success" ] && [ "$CHECK_RESULT" = "success" ]
