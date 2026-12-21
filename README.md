@@ -56,7 +56,7 @@ states. This page does not copy changing returns, observation counts or process-
 .claude/                               4  Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
-.github/                              39  GitHub workflows (forward lanes, recorders, December reads, CI) and the PR template
+.github/                              39  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts

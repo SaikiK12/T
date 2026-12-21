@@ -37,7 +37,9 @@ were all kept, and now have explicit `!` lines.
   nothing.
 - **The checker:** [`scripts/repo_hygiene.py`](../../scripts/repo_hygiene.py) with `audit` and `check`, its tests in
   `tests/test_repo_hygiene.py`, and a fourth line in [`.githooks/pre-commit`](../../.githooks/pre-commit) so every
-  commit refuses a newly added temp file, ignored file, oversized file or undescribed root file.
+  commit refuses a newly added temp file, ignored file, oversized file or undescribed root file or folder. The
+  hook judges the index only; a pull request is judged from the merge base, and a large lane file passes when the
+  PR lists it in [`.github/hygiene-allow.txt`](../../.github/hygiene-allow.txt) (changes after review v1).
 - **The workflow:** [`.github/workflows/repo-hygiene.yml`](../../.github/workflows/repo-hygiene.yml), jobs `audit`,
   `check` and `review`, on pull requests, by hand and weekly. Read-only.
 - **The subagents:** four stage subagents in [`.claude/agents/`](../../.claude/agents/), and the

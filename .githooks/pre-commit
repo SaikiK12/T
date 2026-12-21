@@ -2,7 +2,7 @@
 # Lab pre-commit hook (repo audit plan P0-1, L095). Enable once per clone: git config core.hooksPath .githooks
 # It refuses accidental damage (precommit_guard.py), removed lines in append-only files (append_only_check.py),
 # edits that move a file off a version a frozen PREREG hashes (frozen_inputs_check.py) and newly added temp, ignored,
-# oversized or undescribed root files (repo_hygiene.py check).
+# oversized or undescribed root files and folders in the index (repo_hygiene.py check).
 root="$(git rev-parse --show-toplevel)"
 py="$root/.venv/bin/python"; [ -x "$py" ] || py=python3
 "$py" "$root/scripts/precommit_guard.py" || exit 1

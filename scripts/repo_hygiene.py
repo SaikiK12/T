@@ -9,9 +9,12 @@ nested too deep, with an audit step and a checker step. This script has both:
   named in a workflow, lane evidence, generated view, hashed protocol) and gets an action: `keep (protected: ...)`,
   `review (owner)`, or `safe-fix` (only an unprotected temp file or ignored-but-tracked file). It deletes nothing.
 - `check` judges only files a change ADDS: a temp-named file, a file .gitignore ignores (unless a `!` line keeps it),
-  a file over --max-mib (unless it is lane evidence and listed with --allow or HYGIENE_ALLOW="path ..."), or a new
-  root file that scripts/repo_tree.py does not describe. A new path deeper than --depth only warns. Modified files are
-  never judged, so the hourly lane ticks that grow journals and results cannot trip it.
+  a file over --max-mib (unless it is lane evidence and listed in .github/hygiene-allow.txt, with --allow or in
+  HYGIENE_ALLOW="path ..."), or a new root file or root folder that scripts/repo_tree.py does not describe. A new
+  path deeper than --depth only warns. Modified files are never judged, so the hourly lane ticks that grow journals
+  and results cannot trip it. Without a range it reads the index only (the commit being made: untracked and unstaged
+  files are ignored, sizes are the staged blobs). With BASE it diffs from the merge base of BASE and HEAD, so a
+  branch that moved after the fork does not lend its own additions or deletions to the change.
 
 Blind zone (L104): the audit sees tracked files only (untracked data/, .venv/ and Git history size are out of view);
 "protected" is a conservative text match (a lane file counts as evidence when its lane has a PREREG.md or its name
@@ -20,8 +23,8 @@ fact unused, never the reverse; `check` trusts .gitignore and does not look insi
 
 usage:
   python scripts/repo_hygiene.py audit [--json PATH] [--md PATH] [--large-mib 5] [--depth 7]
-  python scripts/repo_hygiene.py check                  # working tree and index against HEAD
-  python scripts/repo_hygiene.py check BASE [HEAD]      # a commit range
+  python scripts/repo_hygiene.py check                  # the index against HEAD (the pre-commit hook)
+  python scripts/repo_hygiene.py check BASE [HEAD]      # merge-base(BASE, HEAD)..HEAD
   check options: --max-mib 10, --depth 7, --allow PATH (repeatable)
 audit exits 0 and writes only the paths given; check exits 0 when clean, 1 with the reasons printed.
 """
@@ -50,6 +53,7 @@ ARCHIVES = (".tar.gz", ".log", ".zip", ".gz")      # .tar.gz first so it is not 
 GENERATED = {"README.md", "scripts/README.md", "lab/README.md", "experiments/README.md",
              "docs/guides/CARTE.fr.md", "docs/PANEL.md"}
 HASHED_PROTOCOL = "research/mexc_funding_forecasts/"
+ALLOW_FILE = ".github/hygiene-allow.txt"
 WORKFLOW_TOKEN = re.compile(r"[A-Za-z0-9_.*/-]+")
 CATEGORIES = ["temp_artifact", "ignored_but_tracked", "large", "empty", "duplicate_blob", "deep_nesting",
               "logs_and_archives", "root_entries"]
@@ -310,35 +314,45 @@ def run_audit(a):
     return 0
 
 
+def fork_point(base, head="HEAD", root=ROOT):
+    """The merge base of BASE and HEAD, so files the base branch gained or lost after the fork are not counted as the
+    change's own; BASE itself when Git finds no merge base."""
+    r = subprocess.run(["git", "merge-base", base, head], cwd=root, capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 and r.stdout.strip() else base
+
+
 def added(base=None, head=None, root=ROOT):
-    """[(path, size)] for files a change adds: working tree and index against HEAD (plus untracked root files), or
-    BASE..HEAD."""
+    """[(path, size)] for files a change adds: the index (what the next commit holds) against HEAD, or the merge base
+    of BASE and HEAD against HEAD. Untracked and unstaged files are not part of a commit and are not judged."""
     if base is None:
         if subprocess.run(["git", "rev-parse", "-q", "--verify", "HEAD"], cwd=root, capture_output=True).returncode:
             ref = EMPTY_TREE
         else:
             ref = "HEAD"
-        recs = git("diff", "--name-status", "--no-renames", "-z", ref, root=root).split("\0")
-        recs += git("diff", "--cached", "--name-status", "--no-renames", "-z", ref, root=root).split("\0")
+        recs = git("diff", "--cached", "--name-status", "--no-renames", "-z", ref, root=root).split("\0")
     else:
-        recs = git("diff", "--name-status", "--no-renames", "-z", base, head or "HEAD", root=root).split("\0")
+        head = head or "HEAD"
+        recs = git("diff", "--name-status", "--no-renames", "-z", fork_point(base, head, root), head,
+                   root=root).split("\0")
     recs = [r for r in recs if r]
     paths = {recs[i + 1] for i in range(0, len(recs) - 1, 2) if recs[i] == "A"}
-    if base is None:
-        paths |= {p for p in git("ls-files", "--others", "--exclude-standard", "-z", root=root).split("\0")
-                  if p and "/" not in p}
 
     def size(p):
-        if base is None:
-            f = Path(root) / p
-            if f.is_file():
-                return f.stat().st_size
-            spec = f":{p}"
-        else:
-            spec = f"{head or 'HEAD'}:{p}"
+        spec = f":{p}" if base is None else f"{head}:{p}"      # the staged blob in hook mode, never the disk file
         out = subprocess.run(["git", "cat-file", "-s", spec], cwd=root, capture_output=True, text=True)
         return int(out.stdout) if out.returncode == 0 else None
     return [(p, size(p)) for p in sorted(paths)]
+
+
+def allow_file(base=None, head=None, root=ROOT):
+    """Paths listed in ALLOW_FILE as the change has it (the index in hook mode, HEAD of the range otherwise): one path
+    per line, `#` starts a comment. A pull request that adds a large lane file lists it here, so the owner sees the
+    exception in the diff."""
+    spec = f":{ALLOW_FILE}" if base is None else f"{head or 'HEAD'}:{ALLOW_FILE}"
+    r = subprocess.run(["git", "show", spec], cwd=root, capture_output=True, text=True)
+    if r.returncode:
+        return set()
+    return {line.split("#", 1)[0].strip() for line in r.stdout.splitlines()} - {""}
 
 
 def ignored(paths, root=ROOT):
@@ -355,16 +369,22 @@ def ignored(paths, root=ROOT):
 def judge(new, ignored_set, what, lane_ok, allow=(), max_bytes=10 * MIB, depth_limit=7):
     """(failures, warnings) for added files; pure."""
     fails, warns = [], []
+    new_tops = set()
     for path, size in new:
         if is_temp(path):
             fails.append(f"temp artifact added: {path}")
         if path in ignored_set:
             fails.append(f"ignored by .gitignore but added: {path} (if it is evidence to keep, add a `!{path}` line)")
         if size is not None and size > max_bytes and not (path in allow and lane_ok(path)):
-            fails.append(f"large file added: {path} {mib(size)} > {mib(max_bytes)} (lane evidence passes with "
-                         f"--allow {path})")
+            fails.append(f"large file added: {path} {mib(size)} > {mib(max_bytes)} (lane evidence passes when "
+                         f"{ALLOW_FILE} lists it)")
+        top = path.split("/")[0]
         if "/" not in path and path not in what:
             fails.append(f"new root file not described in scripts/repo_tree.py WHAT: {path}")
+        elif "/" in path and top not in what and top not in new_tops:
+            new_tops.add(top)
+            fails.append(f"new root folder not described in scripts/repo_tree.py WHAT: {top}/ (first added file: "
+                         f"{path})")
         if depth(path) >= depth_limit:
             warns.append(f"deep path added (depth {depth(path)}): {path}")
     return fails, warns
@@ -380,7 +400,7 @@ def run_check(base=None, head=None, root=ROOT, what=None, allow=(), max_mib=10.0
             lanes[lane] = lane_info(root, lane)
         return bool(lane_reasons(p, lanes))
     return judge(new, ignored([p for p, _ in new], root), repo_tree.WHAT if what is None else what, lane_ok,
-                 set(allow), int(max_mib * MIB), depth_limit)
+                 set(allow) | allow_file(base, head, root), int(max_mib * MIB), depth_limit)
 
 
 def main(argv=None):
@@ -407,7 +427,7 @@ def main(argv=None):
     for w in warns:
         print(f"warning: {w}")
     if not fails:
-        print("repo hygiene check: no new temp, ignored, oversized or undescribed root file")
+        print("repo hygiene check: no new temp, ignored, oversized or undescribed root file or folder")
         return 0
     print("repo hygiene check FAILED:")
     print("\n".join(f"  {f}" for f in fails))

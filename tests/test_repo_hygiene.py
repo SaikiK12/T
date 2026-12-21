@@ -1,8 +1,11 @@
+import contextlib
+import io
 import os
 import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from scripts import repo_hygiene as h
 
@@ -113,7 +116,7 @@ class Audit(unittest.TestCase):
 
 
 class Check(unittest.TestCase):
-    WHAT = {"README.md", ".gitignore"}
+    WHAT = {"README.md", ".gitignore", "big.bin", ".github", "src", "a", "experiments"}
 
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -176,14 +179,36 @@ class Check(unittest.TestCase):
         fails, _ = self.check()
         self.assertEqual(len(fails), 2)
 
-    def test_deep_path_only_warns_and_untracked_root_file_fails(self):
+    def test_deep_path_only_warns_and_only_a_staged_root_file_fails(self):
         self.write("a/b/c/d/e/f/g.txt", "x")
         self.git("add", "a")
         fails, warns = self.check()
         self.assertEqual((fails, warns), ([], ["deep path added (depth 7): a/b/c/d/e/f/g.txt"]))
-        self.write("notes.txt", "x")
+        self.write("notes.txt", "x")                  # untracked: not part of the commit, not judged
+        self.write("src/scratch.tmp", "x")
+        self.assertEqual(self.check()[0], [])
+        self.git("add", "notes.txt")                  # control: once staged it is judged
         fails, _ = self.check()
         self.assertEqual(fails, ["new root file not described in scripts/repo_tree.py WHAT: notes.txt"])
+
+    def test_new_root_folder_fails_once(self):
+        self.write("newstuff/a.txt", "x")
+        self.write("newstuff/b/c.txt", "x")
+        self.git("add", "newstuff")
+        fails, _ = self.check()
+        self.assertEqual(fails, ["new root folder not described in scripts/repo_tree.py WHAT: newstuff/ "
+                                 "(first added file: newstuff/a.txt)"])
+        self.commit()
+        base = self.git("rev-parse", "HEAD~1").strip()
+        self.assertEqual(self.check(base, "HEAD")[0], fails)
+
+    def test_hook_mode_judges_the_staged_blob_size(self):
+        self.write("src/grow.bin", "s")
+        self.git("add", "src/grow.bin")
+        self.write("src/grow.bin", "g" * 5000)        # grew on disk after staging; the commit holds 1 byte
+        self.assertEqual(self.check(), ([], []))
+        self.git("add", "src/grow.bin")               # control: the staged blob is now large
+        self.assertTrue(self.check()[0][0].startswith("large file added: src/grow.bin"))
 
     def test_commit_range(self):
         base = self.git("rev-parse", "HEAD").strip()
@@ -192,6 +217,58 @@ class Check(unittest.TestCase):
         head = self.commit()
         fails, _ = self.check(base, head)
         self.assertEqual(fails, ["temp artifact added: src/x.bak"])
+
+    def test_range_from_a_base_that_moved_after_the_fork(self):
+        self.write("src/old.bak", "t")
+        self.git("add", "-f", "src/old.bak")
+        fork = self.commit()
+        main = self.git("rev-parse", "--abbrev-ref", "HEAD").strip()
+        self.git("checkout", "-qb", "feature")
+        self.write("src/a.py", "print(1)\n")
+        feature = self.commit()
+        self.git("checkout", "-q", main)
+        self.git("rm", "-q", "src/old.bak")           # the base deletes a file the fork still has
+        self.write("src/later.tmp", "t")              # and adds one the feature never saw
+        self.git("add", "-f", "src/later.tmp")
+        tip = self.commit()
+        self.assertEqual(h.fork_point(tip, feature, self.root), fork)
+        two_dot = self.git("diff", "--name-status", "--no-renames", tip, feature)
+        self.assertIn("A\tsrc/old.bak", two_dot)      # control: a two-dot diff would blame the feature for it
+        self.assertEqual(self.check(tip, feature), ([], []))
+        self.git("checkout", "-q", "feature")
+        self.write("src/mine.tmp", "t")
+        self.git("add", "-f", "src/mine.tmp")
+        self.assertEqual(self.check(tip, self.commit())[0], ["temp artifact added: src/mine.tmp"])
+
+    def test_allow_file_in_the_change_lets_large_lane_evidence_pass(self):
+        base = self.git("rev-parse", "HEAD").strip()
+        self.write("experiments/l/PREREG.md", "# PREREG\n")
+        self.write("experiments/l/results/big.bin", "n" * 5000)
+        self.write("src/new.bin", "n" * 5000)
+        self.write(h.ALLOW_FILE, "# why: test\nexperiments/l/results/big.bin  # lane result\nsrc/new.bin\n")
+        self.git("add", "experiments", "src")
+        self.assertEqual(len(self.check()[0]), 2)     # control: the list is on disk but not staged, both fail
+        self.git("add", h.ALLOW_FILE)
+        fails, _ = self.check()
+        self.assertEqual(len(fails), 1)               # src/new.bin is listed but is not lane evidence
+        self.assertTrue(fails[0].startswith("large file added: src/new.bin"))
+        head = self.commit()
+        self.assertEqual(self.check(base, head)[0], fails)
+
+
+class Main(unittest.TestCase):
+    def test_null_base_skips_and_env_allow_is_split(self):
+        self.assertEqual(h.main(["check", h.frozen_inputs_check.NULL_SHA, "HEAD"]), 0)
+        seen = {}
+
+        def fake(base, head, allow, max_mib, depth_limit):
+            seen.update(base=base, head=head, allow=allow, max_mib=max_mib)
+            return ["large file added: x"], []
+        with mock.patch.object(h, "run_check", fake), mock.patch.dict(os.environ, {"HYGIENE_ALLOW": " a/b  c/d "}), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(h.main(["check", "B", "H", "--allow", "e/f", "--max-mib", "2"]), 1)
+        self.assertEqual(seen, {"base": "B", "head": "H", "allow": {"a/b", "c/d", "e/f"}, "max_mib": 2.0})
+        self.assertIn("FAILED", out.getvalue())
 
 
 if __name__ == "__main__":

@@ -20,7 +20,8 @@ with the approved rows named. Without both, do nothing and say so.
    [docs/archive/README.md](../../docs/archive/README.md).
 4. Never delete evidence. Never edit a file that `scripts/frozen_inputs_check.py --list` reports or that
    `scripts/append_only_check.py` guards. Never touch `experiments/*/journal`, `experiments/*/results` or
-   `docs/reviews/december_reads`, which the bots write every hour.
+   `docs/reviews/december_reads`, which the bots write every hour. Never add a line to `.github/hygiene-allow.txt`
+   unless an owner-approved row names that file.
 5. If a new root entry or folder appears, describe it in `WHAT` in `scripts/repo_tree.py` and run
    `.venv/bin/python scripts/repo_tree.py`. If scripts move or appear, `git add` them and run
    `.venv/bin/python scripts/catalog.py`.

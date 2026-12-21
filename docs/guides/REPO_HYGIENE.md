@@ -61,8 +61,16 @@ that does not meet its exit condition stops the pipeline.
   `frozen_inputs_check.py --list PATH`, `git grep -n -F PATH` and the `WHOLE` list in `append_only_check.py`.
 - **Subagent:** [repo-hygiene-checker](../../.claude/agents/repo-hygiene-checker.md) marks each proposed change
   `allowed`, `owner-decision` or `forbidden`, with evidence.
-- **CI job:** `check`. On a pull request it compares the PR's base and head. On a schedule or by hand it compares
-  `HEAD~1..HEAD`, and skips with a message when there is no parent.
+- **CI job:** `check`. On a pull request it compares the PR's base with the checked-out merge commit, as
+  `frozen-inputs.yml` does, so files the base branch gained or lost after the fork are not blamed on the PR.
+  `repo_hygiene.py check BASE HEAD` also diffs from the merge base of BASE and HEAD, so the local command gives the
+  same answer on a stale branch. On a schedule or by hand it compares `HEAD~1..HEAD`, and skips with a message when
+  there is no parent.
+- **What `check` refuses:** a newly added temp-named file, a file `.gitignore` ignores, a file over 10 MiB that is not
+  allowed lane evidence, and a new root file or root folder that `WHAT` in `scripts/repo_tree.py` does not describe.
+  A new path 7 or more components deep only warns. Without a range (the pre-commit hook) it reads the index only:
+  untracked and unstaged files are not part of the commit and are ignored, and sizes are the staged blobs.
+  (`precommit_guard.py` still refuses untracked files at the repo root, an older rule of its own.)
 - **Exit condition:** both commands exit 0 for the change, and every proposed item has a verdict.
 
 ### 3. Plan
@@ -128,8 +136,17 @@ default branch.
 ## Adding an allow entry
 
 `check` refuses an added file over `--max-mib` (10 MiB by default) unless the file is lane evidence and explicitly
-allowed. Allow it for one run with `--allow PATH` (repeatable), or with the environment variable
-`HYGIENE_ALLOW="path1 path2"` for the pre-commit hook. Record why the file is needed in the lane's FINDINGS.md.
+allowed. Lane evidence means its `experiments/<lane>/` folder has a PREREG.md, or the lane's FINDINGS.md, PREREG.md
+or hash list names the file.
+
+- **In a pull request (and in CI):** add the path, one per line, to
+  [`.github/hygiene-allow.txt`](../../.github/hygiene-allow.txt) in the same pull request, with a `#` comment saying
+  why. `check` reads the list as the change has it (HEAD of the range, or the index for the hook), so the owner sees
+  the exception in the diff.
+- **For one local run:** `--allow PATH` (repeatable), or the environment variable `HYGIENE_ALLOW="path1 path2"` for
+  the pre-commit hook.
+
+Record why the file is needed in the lane's FINDINGS.md.
 
 A file that `.gitignore` ignores but must be tracked gets a `!path` line in `.gitignore`, next to the other `!` keeps
 such as `!engine/Cargo.lock`, with a one-line comment that names what depends on it. A new temp pattern goes in the

@@ -54,9 +54,11 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
-          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        # On a pull request the checkout is the PR merge commit, so PR_BASE..HEAD holds only the PR's own changes
+        # even when the base branch moved after the fork (as in frozen-inputs.yml). repo_hygiene.py also diffs from
+        # the merge base. Large lane files pass when the PR lists them in .github/hygiene-allow.txt.
         run: |
-          if [ "$EVENT" = "pull_request" ]; then base="$PR_BASE"; head="$PR_HEAD";
+          if [ "$EVENT" = "pull_request" ]; then base="$PR_BASE"; head="$(git rev-parse HEAD)";
           elif git rev-parse --verify --quiet HEAD~1 >/dev/null; then base="$(git rev-parse HEAD~1)"; head="$(git rev-parse HEAD)";
           else echo "No parent commit to compare against; check skipped."; exit 0; fi
           echo "Range: $base..$head"

@@ -17,7 +17,9 @@ table and the owner-decision list the enhancer worked from.
 
 1. Read `git diff --stat BASE HEAD` and `git diff -M BASE HEAD`. Every change must match an `allowed` or
    owner-approved row. A deletion of tracked data, or a change under `experiments/`, `registry/` or a frozen path
-   that no approved row names, is an automatic NEEDS_CHANGES.
+   that no approved row names, is an automatic NEEDS_CHANGES. So is a new line in `.github/hygiene-allow.txt` without
+   a `#` reason or an owner-approved row. `repo_hygiene.py check BASE HEAD` diffs from the merge base of BASE and
+   HEAD, so a BASE that moved after the fork does not add false failures.
 2. Run each command and record its exit code and last lines:
    - `.venv/bin/python -m lab check --suite full`
    - `.venv/bin/python -m lab integrity`
