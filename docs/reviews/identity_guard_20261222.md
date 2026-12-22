@@ -106,7 +106,7 @@ caught: a 2-hour early `row_of` in lab.daily, a backward fill in lab.panel. **No
 1. Forward v1 readers: call `xfund_v1_guard.breaks(u, book, d)` before booking day d (report, then exit as
    `identity`); this is a new reader version, since `lab/carrylane.py` is pinned by frozen lanes.
 2. Historical v1 replays (R507/R508 family): rerun with `xfund_v1_guard.replay` as a registered rerun (ids
-   R890-R899, prefix x_) and compare trades; start with R508's PF_MONUSD window.
+   R890-R899, prefix x_) on rows before 2026-10-01 and compare trades; start with R508's PF_MONUSD window.
 3. Lanes reading Gate/Binance after 2026-10-01: drop or recheck NU, ANT, OXY, MDT; pair LIT only after a level check.
 4. Re-run `scripts/run_identity_guard.py` when the panel grows; it reads nothing after its cut.
 
