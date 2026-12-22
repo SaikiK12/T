@@ -118,6 +118,12 @@ class Costs(unittest.TestCase):
         self.assertAlmostEqual(c, (avg / 99.95 - 1) * 1e4)
         self.assertTrue(radar.walk_book([(100.0, 1.0)], 99.95, "buy") != radar.walk_book([(100.0, 1.0)], 99.95, "buy"))
 
+    def test_mechanism(self):
+        self.assertTrue(radar.mechanism(0.0, 1e-4).startswith("design gap"))
+        self.assertTrue(radar.mechanism(1e-4, 1e-4).startswith("level gap"))
+        self.assertEqual(radar.interest_of("okx", {"interest": "0.0000000000000000"}), 0.0)
+        self.assertEqual(radar.interest_of("bitget", {}), 1e-4)
+
     def test_same_asset(self):
         self.assertEqual(radar.same_asset(0.010, 10.0), (True, 0.001))
         self.assertFalse(radar.same_asset(1.0, 1.3)[0])
