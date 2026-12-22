@@ -61,12 +61,12 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                553  reading guides, rules, method dossiers, reviews and provenance
+docs/                                554  reading guides, rules, method dossiers, reviews and provenance
   archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                              8  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         93  one provenance record per data folder
-  reviews/                           352  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           353  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4356  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 138  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -396,6 +396,7 @@ Read by task, not the whole list.
   - [My own questions, answered by me (owner, 2026-11-24: "Toutes tes questions, réponds-les toi-même")](docs/reviews/answers_20261124.md)
   - [Research process v2: is the lab's way of finding edges wrong, and how to proceed, 2026-12-22](docs/reviews/process_v2_20261222.md)
   - [Funding math: each venue's formula, the design-gap map, why R510 pays, and collateral yield, 2026-12-22](docs/reviews/funding_math_20261222.md)
+  - [House vaults reproduced from raw public data (HLP, LLP, JLP, GM, MLP), tails, haircut and a small stake's net, 2026-12-22](docs/reviews/vaults_repro_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
