@@ -167,6 +167,36 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
         self.assertEqual(self.codes("Registry id:\nRegistry id: R233"), ["REGISTRY_ID_INVALID"])
 
 
+class DescriptiveRoundTests(unittest.TestCase):
+    def audit_row(self, path, status="DONE", sha="", make_file=True):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            if make_file:
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text("# a review\n", encoding="utf-8")
+            registry.append(root / "registry" / "rounds.csv", id="R860", lane="f_probe_v1", title="probe",
+                            status=status, verdict="DATA_PASS", trials=9, prereg_sha=sha, path=path)
+            return [(i["severity"], i["code"]) for i in audit(root)["issues"]]
+
+    def test_review_page_of_a_done_round_without_prereg_is_info(self):
+        codes = self.audit_row("docs/reviews/frontier_scan_20261222.md")
+        self.assertIn(("info", "DESCRIPTIVE_ROUND"), codes)
+        self.assertFalse([c for c in codes if c[0] == "error"])
+
+    def test_other_shapes_keep_their_errors(self):
+        for kwargs in ({"path": "docs/notes/scan.md"},                              # not a review page
+                       {"path": "docs/reviews/scan.md", "status": "RUNNING"},      # not done
+                       {"path": "docs/reviews/scan.md", "sha": "deadbeef"},        # claims a PREREG
+                       {"path": "docs/reviews/scan.md", "make_file": False}):      # page missing
+            with self.subTest(**kwargs):
+                codes = self.audit_row(**kwargs)
+                self.assertNotIn(("info", "DESCRIPTIVE_ROUND"), codes)
+                self.assertTrue(any(c[0] in ("error", "warning") and c[1].startswith(("LANE_PATH", "EXPERIMENT"))
+                                    for c in codes), codes)
+
+
 class ReassignmentTests(Fixture, unittest.TestCase):
     """The fixture's registry row is R233; these specs declare another id."""
 

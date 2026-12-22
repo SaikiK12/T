@@ -101,6 +101,14 @@ def audit(root: Path) -> dict:
             return None
         return safe(root / raw, round_id)
 
+    def descriptive_review(row, path):
+        """A DONE round with no PREREG digest whose path is a tracked review page (docs/reviews/*.md): a descriptive
+        study whose trials still count (R860 is one). Only that exact shape is exempt from the lane-directory checks;
+        any other non-directory path keeps its error."""
+        portable = row["path"].replace("\\", "/")
+        return (portable.startswith("docs/reviews/") and portable.endswith(".md") and not row["prereg_sha"]
+                and row["status"] == "DONE" and is_file(path, row["id"]) is True)
+
     def is_file(path, round_id=None):
         if safe(path, round_id) is None:
             return None
@@ -180,6 +188,11 @@ def audit(root: Path) -> dict:
             continue
         directory = registered_path(row["path"], round_id)
         if directory is None:
+            continue
+        if descriptive_review(row, directory):
+            add("info", "DESCRIPTIVE_ROUND",
+                "Descriptive round without a PREREG, recorded against its review document.",
+                root / row["path"], round_id)
             continue
         if Path(row["path"]).name != row["lane"]:
             add("error", "LANE_PATH_MISMATCH", "Registry lane differs from its path directory.",
