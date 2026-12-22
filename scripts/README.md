@@ -136,9 +136,10 @@ line is the first line of the script's own docstring.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
-## Forward: paper lanes and the loops that run them (40)
+## Forward: paper lanes and the loops that run them (41)
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
+- [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
 - [`forward_all.sh`](forward_all.sh): Compatibility entry point: task graph/locks/timeouts live in lab/operations.py.
 - [`forward_announce.py`](forward_announce.py): R272 announce_fwd: R271's two candidates forward on MEXC paper (experiments/announce_fwd/PREREG.md).
 - [`forward_boroslock.py`](forward_boroslock.py): boroslock_fwd (R413): Boros funding locks forward on paper, as set out in experiments/boroslock_fwd/PREREG.md.

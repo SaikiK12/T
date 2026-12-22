@@ -249,5 +249,39 @@ class Parsers(unittest.TestCase):
         self.assertTrue(all(r["extended_source"] == "orderbook" for r in rows))
 
 
+class RadarGuard(unittest.TestCase):
+    """The radar's denylist guard refuses the lane's series (R620 rows in research/discovery/radar/denylist.csv)."""
+
+    def test_guard_refuses_the_basket_series(self):
+        import radar
+        rows = radar.load_denylist()
+        basket = fw.load_basket()
+        n = 0
+        for r in basket:
+            for venue in ("orderly", "extended", "pacifica"):
+                if not r.get(venue):
+                    continue
+                for coin in (r["key"], r[venue]):
+                    for kind in ("funding", "gap", "pnl", "book"):
+                        with self.assertRaises(radar.Reserved) as cm:
+                            radar.guard(venue, coin, "2027-03-01", "2027-03-14", kind, rows)
+                        self.assertIn("R620", str(cm.exception))
+                        n += 1
+                lanes = {x["rid"] for x in radar.reserved_rows(venue, r["key"], "2026-12-09", "2026-12-22", "gap", rows)}
+                self.assertIn("R620", lanes)                                   # a 14-day window touching the freeze day
+                late = {x["rid"] for x in radar.reserved_rows(venue, r["key"], "2027-06-22", "2027-07-05", "gap", rows)}
+                self.assertNotIn("R620", late)                                 # free after the 180-day read date
+        self.assertEqual(n, (25 + 25 + 23) * 2 * 4)
+
+    def test_guard_leaves_other_coins_and_earlier_history(self):
+        import radar
+        rows = radar.load_denylist()
+        for venue in ("orderly", "extended", "pacifica"):
+            self.assertNotIn("R620", {x["rid"] for x in radar.reserved_rows(venue, "BTC", "2027-01-01", "2027-01-14",
+                                                                          "gap", rows)})
+            self.assertNotIn("R620", {x["rid"] for x in radar.reserved_rows(venue, "ZRO", "2026-06-01", "2026-12-21",
+                                                                          "gap", rows)})
+
+
 if __name__ == "__main__":
     unittest.main()
