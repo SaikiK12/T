@@ -85,3 +85,25 @@ a path at run time can still use a file that grep does not find.
 
 The `Repo hygiene` workflow runs every Sunday at 03:53 UTC and on every pull request. The next dated page is written
 when the counts change or the owner answers the table above.
+
+## Decisions on the owner-review items (2026-12-22)
+
+The owner asked for the bloat to go and gave full latitude. Each item was decided on evidence:
+- **`experiments/forward_lag/loop.log`: removed.**
+  - No reader or writer: `scripts/forward_loop.sh` now writes its `loop.log` under `FORWARD_STATE_DIR`, outside the
+    checkout (line 12).
+  - No PREREG pins it, and the folder has no PREREG.
+  - Git history keeps the file.
+- **`experiments/recorders/tick.log`: kept.**
+  - `scripts/dashboard_jobs.py:148` reads `experiments/<lane>/tick.log` as the legacy status source. The `recorders`
+    lane is named by the REC_TICKER and REC_FUNDING tasks (`lab/operations.py:191-192`).
+  - The first audit's full-path `git grep` missed this read because the path is built from a pattern. Pattern-built
+    reads like this one are the audit's known blind spot.
+- **`research/datasets/unlock_market_data_v1/market-data.tar.gz` (14.7 MiB): kept.** It is the dataset the
+  unlock-market-data work hashed, and replacing it with a download would make that evidence depend on a source that
+  can change.
+- **The deep `research/intake/maker_pilot_20261107/source/data/*` folders: kept.** They are received source evidence
+  under their intake bundle. Flattening them would break the bundle's own relative paths.
+
+Net effect: one 914-byte file removed. Nothing else in the tracked tree is both unreferenced and unprotected. The
+repository's size comes from evidence that frozen lanes and the forward bots need, not from temporary files.
