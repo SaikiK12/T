@@ -39,4 +39,7 @@ pooled hazard, losses at the event (no recovery) half and half, drains fully cor
   own record (vault's own drains and pool-years)                               HLP only                 4.056         17.087         100.000             4.938          14.351                 0.566               41.338              1273.452                        1.000
                         venue failure line alone                          any one venue                 2.533          0.000         100.000             2.598           2.598                -0.858              -62.665             -1326.636                        1.000
 severity bootstrap (single vault, pooled, final): {"one_in_20_boot90": [0.06259180412765775, 0.36218048682293813], "expected_loss_boot90": [0.02943265667726954, 0.04615882786382092]}
+    book      first       last  worst_7d                      episodes
+hedged_G 2023-11-07 2026-11-09 -0.016707                              
+hedged_J 2024-01-03 2026-11-10 -0.051207 2024-03-07..2024-03-13 -5.42%
 {"pool_years": {"10m": 58.207164391461966, "1m": 107.18184538748196}, "venue_years_max_per_parent": {"10m": 86.81793327122467, "1m": 158.74664118944406}, "pools": {"10m": 44, "1m": 62}, "events_pool_10m": 7, "events_venue_10m": 4, "tbill_bp_day_2026": 1.0422606590134034, "hlp_screen": {"none": 49, "withdrawal": 31}}

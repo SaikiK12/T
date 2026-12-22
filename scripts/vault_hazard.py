@@ -533,6 +533,24 @@ def hlp_withdrawal_screen():
                          "class": cls})
 
 
+def hedged_screen():
+    """7-day losses of the vaults review's hedged pool books (GM ETH-USDC hedged with ETH, JLP with SOL/ETH/BTC):
+    a loss there is the pool's own P&L after the market hedge (traders' wins, hedge error, or a drain)."""
+    rows = []
+    for name in ("hedged_G", "hedged_J"):
+        d = pd.read_csv(ROOT / "docs" / "reviews" / "vaults_repro_20261222" / f"{name}.csv", parse_dates=["day"])
+        d = d[d.day <= "2026-11-10"]
+        nav = (1.0 + d.net).cumprod()
+        ts = (d.day.astype("int64") // 10**9).values
+        eps = drain_episodes(ts, nav.values, 0.05, 7.0)
+        worst = float((nav.shift(-7) / nav - 1.0).min())
+        rows.append({"book": name, "first": d.day.min().strftime("%Y-%m-%d"), "last": d.day.max().strftime("%Y-%m-%d"),
+                     "worst_7d": worst, "episodes": "; ".join(
+                         f"{pd.Timestamp(a, unit='s'):%Y-%m-%d}..{pd.Timestamp(b, unit='s'):%Y-%m-%d} {100 * r:.2f}%"
+                         for a, b, r in eps)})
+    return pd.DataFrame(rows)
+
+
 def cause_group(cause):
     c = cause.lower()
     if "venue failure" in c:
@@ -688,6 +706,9 @@ def cmd_fit(args):
     unc = {"one_in_20_boot90": [float(np.quantile(qs, 0.05)), float(np.quantile(qs, 0.95))],
            "expected_loss_boot90": [float(np.quantile(els, 0.05)), float(np.quantile(els, 0.95))]}
     print("severity bootstrap (single vault, pooled, final):", json.dumps(unc))
+    hsc = hedged_screen()
+    hsc.to_csv(OUT / "hedged_screen.csv", index=False)
+    print(hsc.to_string(index=False))
     scr = hlp_withdrawal_screen()
     scr.to_csv(OUT / "hlp_withdrawal_screen.csv", index=False)
     summary = {"pool_years": py, "venue_years_max_per_parent": vy, "venue_years_sum": vy_sum, "pools": n_pools,

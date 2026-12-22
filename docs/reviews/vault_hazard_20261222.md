@@ -8,8 +8,8 @@ récupéré). Une fois ce risque payé, HLP ou LLP rapportent environ 0,7-0,9 pb
 1,9), soit environ 50-60 € par an sur 2 000 € et 1 500-1 700 € sur 50 000 €. Le signe n'est pas acquis : aux bornes
 hautes du risque, le gain devient négatif. Une perte d'au moins 20 % arrive environ 1 année sur 23 et la perte
 1-sur-100 est le dépôt entier. **Recommandation : au plus 20 % de la mise sur une seule plateforme, ou 40 % répartis
-moitié HLP, moitié LLP.** Un arrêt sur drawdown ne protège pas : les vidages prennent des minutes. Seule la taille du
-dépôt protège.
+moitié HLP, moitié LLP.** Un arrêt sur drawdown ne protège pas : les vidages prennent de quelques minutes à un jour.
+Seule la taille du dépôt protège.
 
 VAULTHAZARD unit, branch `kiro/w2-vaults`. A descriptive risk estimate: no lane is registered and ids R821-R839,
 M1121-M1139 and F360-F379 are unused. It answers the open question of `docs/reviews/vaults_repro_20261222.md` §4,
@@ -47,13 +47,14 @@ daily) and HLP's 14-day steps.
 
 **Drains and withdrawals are separated.** HLP has 80 steps at or above $10M; in 31 of them the account value fell
 by 5% or more (as much as −44.9%) while the share return stayed between −4.4% and +1.7%. All 31 are withdrawals, and HLP
-has no drain step (`hlp_withdrawal_screen.csv`). Unhedged pools (JLP, GM, MLP) lose value with their assets, which is
-a market move and not a drain.
+has no drain step (`hlp_withdrawal_screen.csv`). Unhedged pools (JLP, GM, MLP) lose value with their assets, a market
+move. Hedged (`hedged_screen.csv`), GM ETH-USDC never lost 5% in 7 days (worst −1.7%); JLP did once, −5.4% on
+2024-03-07..13: a hedge residual with no exploit or bad debt listed (cause not identified), so not counted.
 
 | Date | Pool | Cause | Loss at the event | After recoveries | Made whole? (source) |
 |---|---|---|---|---|---|
 | 2023-12-27 | Levana LP ($12.5M) | stale oracle, spread over 13 days | 8.8% | 8.8% | not known (hack list) |
-| 2025-02-26 | Lighter LLP | crash-day market-making loss | 6.3% | 6.3% | no; recovered from later earnings |
+| 2025-02-26 | Lighter LLP | loss in the late-February sell-off (market making, liquidations) | 6.3% | 6.3% | no; recovered from later earnings |
 | 2025-03-05 | Lighter LLP | crash days 03-03..05 | 8.9% | 8.9% | no; under water 82 days |
 | 2025-04-14 | KiloEx ($43M) | oracle manipulation | 17.4% | 1.7% | 90% returned (hack list) |
 | 2025-07-09 | GMX v1 GLP ($56M) | exploit (reentrancy) | 74.8% | 0 | yes: $44M distributed as GLV, $2M from the treasury ([The Block](https://www.theblock.co/news/ecosystems/2025-08-14-gmx-44-million-compensation-plan-366890), [GMX gov](https://gov.gmx.io/t/glp-distribution-plan-of-action/4703); snippets) |
@@ -92,8 +93,8 @@ a market move and not a drain.
 - **Drain severity after recoveries (7 drains):** mean 9.6% (bootstrap 90% of the mean 3.8-18.0%), median 6.3%,
   maximum 36.2%. At the event, before recoveries, the mean is 22.7% (9.3-39.1%) and the maximum 74.8%.
 - **Venue-failure severity after recoveries:** 0, 0, 0.95 and 1.0 (mean 0.49).
-- **Shape:** small crash-day losses of 5-9% that later earnings repaid, and rare exploits of 37-75% that were repaid
-  only when the attacker gave the money back.
+- **Shape:** small crash-day losses of 5-9% that later earnings repaid, and rarer exploits of 17-75% repaid only when
+  the attacker returned the funds (KiloEx, GMX v1); Ostium's 37% was not.
 
 ## 4. What a deposit keeps (`options.csv`; 200,000 simulated years, seed 20261222)
 - **Method.** Each year draws a hazard from Gamma(k + 0.5, exposure), a Poisson count and severities from the
@@ -132,8 +133,8 @@ a market move and not a drain.
     the operational risk.
   - 50,000 €: 10,000 € or 20,000 €, about 250-590 € a year over cash (by hand from `options.csv`:
     deposit × (excess − expected loss) bp × 365 / 1e4 − fixed cost).
-- **What an e-process or drawdown stop can do.** It can stop a slow decay: the kill rule (lab.anytime_v2, E ≥ 10 on
-  a mean at or below the T-bill) would catch a yield falling to HLP's 2026 ex-fortnight 0.73 bp/day. It cannot stop a
+- **What an e-process or drawdown stop can do.** It can stop a slow decay, slowly: the kill rule (lab.anytime_v2,
+  E ≥ 10) needs hundreds of calm days to decide at these sd (vaults review §6). It cannot stop a
   drain: Drift was emptied in about 12 minutes, Ostium in one batch call, GMX v1 on one day, and then contracts froze
   (Ostium at a block; GLP redemptions halted); HLP also has a 4-day lockup. A drawdown stop on LLP would have sold
   after the −5% to −9% crash days that earnings repaid within 82-118 days. The vaults review found the kill never
@@ -145,16 +146,15 @@ a market move and not a drain.
   review §5). R510 keeps margin on Hyperliquid, so HLP shares its venue line. **Next to R510, put the vault slice in
   LLP (Lighter)**, at most 20% of the stake, the rest in the carry book (once `lab.gate.go_real` allows it) and
   T-bills. LLP needs 1 LIT staked per 10 USDC (vaults review §4); R447 measured that unit hedged.
-- **Proposal, not registered:** a monthly descriptive monitor (`v_drainwatch`) that appends new hack-list events and
-  pool-years for the 44 pools and refits `hazard.csv`. A monitor, not a test: about 25 pool-years a year narrow the
-  interval slowly.
+- **Proposal, not registered:** a monthly monitor (`v_drainwatch`) that appends new hack-list events and pool-years
+  for the 44 pools and refits `hazard.csv`; not a test, since about 25 pool-years a year narrow the interval slowly.
 
 ## 6. What was not checked
 - LLP's TVL before 2026-10-21 (§1). The 125 excluded protocols (27 had 16.4 pool-years at ≥ $10M; designs not read).
 - Gains, Ostium and Synthetix TVL includes traders' collateral or the debt pool: pool-years overstated, hazard
   understated. The hack list is the only numerator for pools without a share price; GLP-style trading losses are not
-  in it. The JLP, GM and MLP hedged books were not screened for 7-day drops.
-- gDAI's −35% and −18% DefiLlama price drops are unresolved. Gains' TVL did not move on those days (26.4 → 27.2M on
-  2025-01-23/24; 23.3 → 23.7M on 2026-02-09/10), which points to a price artifact. They are not counted.
+  in it. MLP has no hedged book here.
+- gDAI's −35% and −18% DefiLlama price drops (not counted): Gains' TVL did not move (26.4 → 27.2M, 2025-01-23/24;
+  23.3 → 23.7M, 2026-02-09/10), which points to a price artifact; unresolved.
 - GMX, Mango and AFX outcomes come from search snippets (The Block returned 403); KiloEx's last 10% and Levana's
   outcome are not known. CEX failures have no denominator. HLP inside its 14-day steps; anything after 2026-11-10.
