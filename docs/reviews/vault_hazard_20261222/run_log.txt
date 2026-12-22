@@ -1,0 +1,42 @@
+denominator: 44 pools/vaults >= $10M, 58.2 pool-years; 62 >= $1M, 107.2 pool-years; venue-years (max per parent) 86.8 / 158.7 (sum 100.8 / 177.6)
+ year  pool_years_10m_measured
+ 2021                     1.60
+ 2022                     3.08
+ 2023                     7.29
+ 2024                    17.58
+ 2025                    17.42
+ 2026                     9.49
+threshold          line                                   set  events  exposure_years  rate_per_year  garwood90_lo  garwood90_hi
+      10m    pool drain                            all drains       7         58.2072         0.1203        0.0564        0.2259
+      10m    pool drain           large (>= 20% at the event)       2         58.2072         0.0344        0.0061        0.1082
+      10m    pool drain    large after returns (final >= 20%)       1         58.2072         0.0172        0.0009        0.0815
+      10m    pool drain cause: bad debt / liquidation cascade       3         58.2072         0.0515        0.0140        0.1332
+      10m    pool drain                        cause: exploit       2         58.2072         0.0344        0.0061        0.1082
+      10m    pool drain            cause: oracle manipulation       2         58.2072         0.0344        0.0061        0.1082
+      10m venue failure                                   all       4         86.8179         0.0461        0.0157        0.1054
+       1m    pool drain                            all drains      10        107.1818         0.0933        0.0506        0.1583
+       1m    pool drain           large (>= 20% at the event)       5        107.1818         0.0466        0.0184        0.0981
+       1m    pool drain    large after returns (final >= 20%)       4        107.1818         0.0373        0.0127        0.0854
+       1m    pool drain cause: bad debt / liquidation cascade       3        107.1818         0.0280        0.0076        0.0723
+       1m    pool drain                        cause: exploit       3        107.1818         0.0280        0.0076        0.0723
+       1m    pool drain                     cause: governance       1        107.1818         0.0093        0.0005        0.0443
+       1m    pool drain            cause: oracle manipulation       3        107.1818         0.0280        0.0076        0.0723
+       1m venue failure                                   all       5        158.7466         0.0315        0.0124        0.0662
+                     set  n  mean  median   max  boot90_mean_lo  boot90_mean_hi                                    values
+       pool drain, final  7 0.103   0.063 0.372           0.047           0.189 0.017 0.036 0.053 0.063 0.088 0.089 0.372
+pool drain, at the event  7 0.227   0.089 0.748           0.093           0.391 0.053 0.063 0.088 0.089 0.174 0.372 0.748
+    venue failure, final  4 0.740   0.980 1.000           0.480           1.000                   0.000 0.960 1.000 1.000
+                                            case                                 option  expected_loss_pct_yr  one_in_20_pct  one_in_100_pct  p_loss_ge_20_pct  p_any_loss_pct  net_excess_bp_day_2k  eur_yr_over_cash_2k  eur_yr_over_cash_50k  max_deposit_share_for_20pct
+                     pooled hazard, final losses                               HLP only                 4.997         37.237         100.000             5.533          15.440                 0.308               22.515               802.876                        0.537
+                     pooled hazard, final losses                               LLP only                 4.997         37.237         100.000             5.533          15.440                 0.438               31.962              1039.040                        0.537
+                     pooled hazard, final losses      half and half, drains independent                 5.049         50.000          50.000             8.082          28.424                 0.359               26.214               895.345                        0.400
+                     pooled hazard, final losses half and half, drains fully correlated                 4.997         37.237         100.000             5.533          15.440                 0.373               27.238               920.958                        0.537
+pooled hazard, losses at the event (no recovery)                               HLP only                 6.502         74.809         100.000             7.408          15.440                -0.104               -7.584                50.398                        0.267
+pooled hazard, losses at the event (no recovery)                               LLP only                 6.502         74.809         100.000             7.408          15.440                 0.026                1.863               286.563                        0.267
+pooled hazard, losses at the event (no recovery)      half and half, drains independent                 6.557         50.000          52.480            11.489          28.424                -0.054               -3.946               141.359                        0.400
+pooled hazard, losses at the event (no recovery) half and half, drains fully correlated                 6.502         74.809         100.000             7.408          15.440                -0.039               -2.861               168.481                        0.267
+  own record (vault's own drains and pool-years)                               LLP only                15.500         40.564         100.000            23.018          79.450                -2.440             -178.098             -4212.441                        0.493
+  own record (vault's own drains and pool-years)                               HLP only                 5.417         37.237         100.000             6.182          17.061                 0.194               14.126               593.145                        0.537
+                        venue failure line alone                          any one venue                 3.805          0.000         100.000             3.855           3.855                -1.207              -88.100             -1962.494                        1.000
+severity bootstrap (single vault, pooled, final): {"one_in_20_boot90": [0.08803500976268241, 0.3723699782811878], "expected_loss_boot90": [0.04280431320905336, 0.06025086425451517]}
+{"pool_years": {"10m": 58.207164391461966, "1m": 107.18184538748196}, "venue_years_max_per_parent": {"10m": 86.81793327122467, "1m": 158.74664118944406}, "pools": {"10m": 44, "1m": 62}, "events_pool_10m": 7, "events_venue_10m": 4, "tbill_bp_day_2026": 1.0422606590134034, "hlp_screen": {"none": 49, "withdrawal": 31}}
