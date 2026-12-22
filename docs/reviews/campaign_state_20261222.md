@@ -88,6 +88,14 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
 - **Data overlap disclosed** on issue #7: Kiro's R600/R601 sealed window and the FUNDMATH/CARRYPOOL studies read
   Kraken funding from 2026-10-01, which R569 (frozen later the same morning) treats as unopened.
 
+- **R702, a zero-fee maker quote hedged on Binance: NULL** ([micro results](micro_results_20261222.md)).
+  - All 12 cells lose before fees, in discovery and again in the holdout read once. Lighter's hedged L1 cell nets
+    −7.75 bp per fill at 1x.
+  - The markout at fill time is −1.9 bp (Lighter) and −2.6 bp (MEXC), against half-spreads of 1.26 and 0.86 bp. The
+    Lighter book had no desync and no crossed state in 939,692 updates.
+  - With R700 and R701, the lab's microstructure routes from a retail seat are closed: a resting quote at the touch
+    is filled when the price is about to move against it.
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
@@ -95,7 +103,7 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
 | 1 | ~~REAUDIT~~ **done**: no flips ([bug impact](bug_impact_20261222.md)). Was: do the bugs above flip any past CONFIRMED / DATA_PASS / PASS verdict? | The empirical truth of the lab's wins. The Newey-West overlap inflation applies to the FOUNDATION rule itself. | Worktree `wt-reaudit`, branch `kiro/w3-reaudit` (empty). Rounds R900–R909 are reserved for reruns. |
 | 2 | Owner account checks (no code) | Kraken EEA perps access and leverage. Do Kraken Earn balances and Hyperliquid USDC keep earning while posted as margin? That adds about +1.5 bp/day if so. | [funding math §4](funding_math_20261222.md) |
 | 3 | Passive entry on the Hyperliquid legs (R513's method) | Worth about 0.4 bp/day on the one paying edge. Kraken's legs are already covered: R513 PASS at gate 0 (+4.91 bp per leg-side), with R514 forward. *Corrected 2026-12-22: the first version of this row said no Kraken study existed.* | New unit, using R513's `scripts/run_passive_kraken.py` as the template |
-| 4 | R702 zero-fee maker, hedged | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
+| 4 | ~~R702 zero-fee maker, hedged~~ **done: NULL** | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
 | 5 | ~~Vault drain hazard~~ **done** ([vault hazard](vault_hazard_20261222.md)) | Counting pool-years from DefiLlama's derivatives TVL replaces the assumed hazards, which drive the stake result. | `wt-vaults` |
 | 6 | Identity guard (BUGDATA work in progress) | Ticker reuse across venues (the NU case). The draft `lab/identity_guard.py` is unverified. | `wt-bug-data`, branch `kiro/w2-bug-data` |
 | 7 | STATUS rewrite + generated findings ledger | So the owner reads the state in one page. | `wt-findings-docs` (not started) |
