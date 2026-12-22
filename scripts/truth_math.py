@@ -542,6 +542,12 @@ def main(argv=None):
                    "iid_normal_max": iid, "source": src})
     maxstat = pd.DataFrame(ms)
     maxstat["k_over_n"] = maxstat.k_maxstat / maxstat.n_tests
+    # the count a maximum needs against the PR, where both exist (R289's null covers its 24 OPEN cells of 40)
+    ck = series["R289"][0]
+    C_open, _ = corr_of(ck[[c for c in ck.columns if c.startswith("OPEN")]])
+    pr_of = {"R289": participation_ratio(C_open), "R349": float(within.set_index("rid").pr["R349"])}
+    maxstat["pr"] = maxstat.rid.map(pr_of)
+    maxstat["k_over_pr"] = maxstat.k_maxstat / maxstat.pr
     maxstat.to_csv(out / "maxstat.csv", index=False)
 
     # 1c. across rounds of one family: joint PR of all cells of the family's rounds vs the sum of round PRs
@@ -608,10 +614,20 @@ def main(argv=None):
     K["mines_trials"] = int(mines.trials.sum())
     K["mines_pr"], K["mines_pr_lo"], K["mines_pr_hi"] = (float(mines.pr.sum()), float(mines.pr_lo.sum()),
                                                         float(mines.pr_hi.sum()))
+    f_lo, f_hi = float(maxstat.k_over_pr.min()), float(maxstat.k_over_pr.max())
+    K["maxstat_over_pr"] = [f_lo, f_hi]
+    K["central_maxstat"] = [K["central"] * f_lo, min(K["central"] * f_hi, raw_K)]
+    T0 = 2078
+    need = lambda k: optimize.brentq(lambda t: dsr_at(t / math.sqrt(T0), T0, k) - 0.95, 0.1, 20.0)  # noqa: E731
+    K["thresholds"] = {name: {"K": v, "bonferroni_t": bonferroni_t(v), "dsr95_t_2078d": need(v)} for name, v in
+                       (("raw", raw_K), ("high", K["high"]), ("maxstat_hi", K["central_maxstat"][1]),
+                        ("maxstat_lo", K["central_maxstat"][0]), ("central", K["central"]),
+                        ("central_onc", K["central_onc"]), ("low", K["low"]))}
     summary["K_eff"] = K
 
     # 1e. thresholds and deflated Sharpe
-    Ks = {"raw": raw_K, "high": K["high"], "central": K["central"], "low": K["low"]}
+    Ks = {"raw": raw_K, "high": K["high"], "maxstat_hi": K["central_maxstat"][1], "maxstat_lo": K["central_maxstat"][0],
+          "central": K["central"], "low": K["low"]}
     best = []
     for rid, label, t, T, sr, src in BEST:
         s = sr if sr is not None else t / math.sqrt(T)
@@ -626,6 +642,8 @@ def main(argv=None):
     best["false_null_dsr"] = (best.dsr_raw < 0.95) & (best.dsr_central >= 0.95)
     best["candidate_false_null"] = best.false_null_bonf | best.false_null_dsr
     best["passes_low_only"] = (best.t < best.tstar_central) & (best.t >= best.tstar_low)
+    best["still_bonf_at_maxstat_hi"] = best.t >= best.tstar_maxstat_hi
+    best["still_dsr_at_maxstat_lo"] = best.dsr_maxstat_lo >= 0.95
     best.to_csv(out / "best_results.csv", index=False)
     sets = []
     for rid, label, n, p1, p0, src in SET_LEVEL:

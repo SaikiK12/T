@@ -2,7 +2,7 @@
 
 **Résumé pour le propriétaire.**
 - **Essais effectifs.** Les 9,79 M d'essais bruts valent 187 à 248 000 essais indépendants (13 000 au centre). Pour
-  un maximum, le compte utile est 4,8 à 13,5 fois plus grand (63 000-178 000) : la barre de Bonferroni d'un livre
+  un maximum, le compte utile est 4,8 à 13,5 fois plus grand (63 000-177 000) : la barre de Bonferroni d'un livre
   quotidien passe de t 5,73 à 4,8-5,0. Pour les grilles, la barre brute reste juste (placebo-max de R386).
 - **Faux nuls candidats :** R411 (BTC), R600, R601, R288 (binance+lighter), R276 (168 h). R600, R601 et R800 ont déjà
   échoué sur des données neuves ; pour les autres, il ne reste que des données forward.
@@ -56,7 +56,7 @@ PRs. Carry 0.49 (7 rounds, 76 series; the rounds re-test the same pairs, mean |�
 | R276 / R282 factor reports, max abs t | 18 / 27 | 4.94 / 5.49 | 2.98 / 3.11 | 3,648 / 47,265 | |
 
 - **The PR counts redundant variance, not the count a maximum needs:** it understates that 4.8-13.5x. Scaled, the
-  central is **K ≈ 63,000-178,000** (Bonferroni t 4.80-5.00; DSR t 5.94-6.17 at 2,078 days).
+  central is **K ≈ 63,000-177,000** (Bonferroni t 4.80-5.00; DSR t 5.94-6.17 at 2,078 days).
 - **R386, the one mine with a null maximum, gets no relief:** rare-trading cells are nearly independent, and t's on
   few clusters have heavy tails. R276/R282 overlap horizons, so their t's must be read against their own RC null.
 - **What it changes:** the raw count is too strict for daily HAC-t books by about 0.7-0.9 in t; for grid cells it
@@ -71,9 +71,9 @@ reproduces R800's 0.16.
 - **Set-level claims** (`set_level.csv`). R185's replication (47.6% vs 9.1%, 2,673 CGE) has iid z 69 and R195's has
   z 449. They fail at the raw count only if the replication events have a design effect above 146 and 6,143.
 
-**Candidate false nulls: fail at raw K, pass at the central (13,150)**, then checked at the corrected 63k-178k.
+**Candidate false nulls: fail at raw K, pass at the central (13,150)**, then checked at the corrected 63k-177k.
 
-| Result | Still passes at 63k-178k | Unseen data left |
+| Result | Still passes at 63k-177k | Unseen data left |
 |---|---|---|
 | R411 BTC DVOL−RV30, NW t 5.50 (4.56 Hansen-Hodrick) | t 5.50 yes, 4.56 no | Forward only. Each day needs 30 more days of RV |
 | R600 lead cell, history, t 5.05 | yes (DSR 0.70-0.78 no) | None: sealed quarter read (−7.0% excess, t −1.25) |
@@ -142,7 +142,7 @@ The lab scorer's own matching (`scripts/score_forecasts.py`, with renames and vo
 
 ## 4. Proposed amendments for the owner (I did not edit `lab/registry.py`, `docs/GATES.md` or `AGENTS.md`)
 1. **Report a Bonferroni-equivalent count next to raw program trials** (raw stays the conservative bound): a daily
-   book's HAC t at t 4.8-5.0 (K 63k-178k; DSR t about 6 at 2,000 days), a grid cell at its own placebo maximum.
+   book's HAC t at t 4.8-5.0 (K 63k-177k; DSR t about 6 at 2,000 days), a grid cell at its own placebo maximum.
 2. **Every grid commits its null maximum** (placebo or reality check, as R386 did) and a series per cell where
    feasible: the mines hold 99.6% of trials and commit no series.
 3. **Plan carry power at β = 0.18** (0.30 optimistic) instead of halving: a forward lane needs about (1/0.18)² ≈ 31
