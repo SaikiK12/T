@@ -4,6 +4,8 @@ usage: python scripts/learnability.py certify            the formula and the est
        python scripts/learnability.py panel --cache DIR  one file of closes, volumes and funding from data/ (about a minute)
        python scripts/learnability.py days --cache DIR   static against dynamic on the 100 most traded coins, 2022-01 to 2026-09
        python scripts/learnability.py hours --cache DIR  the same every hour on the 50 most traded coins
+       python scripts/learnability.py fees --cache DIR   written after the read: the hourly rule filled at the next hour's average price,
+                                                         slowed 1 to 72 hours, funding paid, net at fees of 0.5 to 5 bp
        (add --placebo SEED to deal each day's or hour's returns to the coins at random: every rule must then earn nothing)
 
 Formula. An edge m moves: mean mbar, standard deviation tau, half-life H days, dm = -k (m - mbar) dt + tau sqrt(2k) dW with
@@ -102,17 +104,20 @@ def funding_rows(name):
 def one(path):
     """Hourly closes and dollar volumes, and the funding paid in each hour (a settlement at 08:00 belongs to the hour that ends then)."""
     import pandas as pd
-    d = pd.read_parquet(path, columns=["t", "close", "quote_volume"])
+    d = pd.read_parquet(path, columns=["t", "close", "volume", "quote_volume"])
     h = ((d.t.to_numpy("int64") - T0) // 3_600_000).astype(int)
     ok = (h >= 0) & (h < N_DAYS * 24)
     c, v, fund = np.full(N_DAYS * 24, np.nan), np.zeros(N_DAYS * 24), np.full(N_DAYS * 24, np.nan)
     c[h[ok]], v[h[ok]] = d.close.to_numpy(float)[ok], d.quote_volume.to_numpy(float)[ok]
+    fill = np.full(N_DAYS * 24, np.nan)
+    q = d.volume.to_numpy(float)
+    fill[h[ok]] = np.where(q > 0, d.quote_volume.to_numpy(float) / np.where(q > 0, q, 1), np.nan)[ok]
     g = funding_rows(Path(path).stem)
     if g is not None:
         k = (g[0] + 60_000 - T0) // 3_600_000 - 1
         use = (k >= 0) & (k < N_DAYS * 24)
         fund = np.bincount(k[use].astype(int), g[1][use], N_DAYS * 24)
-    return Path(path).stem, c.astype("float32"), v.astype("float32"), fund.astype("float32")
+    return Path(path).stem, c.astype("float32"), v.astype("float32"), fund.astype("float32"), fill.astype("float32")
 
 
 def panel(cache):
@@ -120,7 +125,7 @@ def panel(cache):
     files = list({f.stem: f for f in files[::-1]}.values())
     with ProcessPoolExecutor(4) as ex:
         out = list(ex.map(one, map(str, files), chunksize=8))
-    for i, k in enumerate(("close", "volume", "funding"), 1):
+    for i, k in enumerate(("close", "volume", "funding", "fill"), 1):
         np.save(cache / f"dyn_{k}.npy", np.array([o[i] for o in out]))
     print(len(out), "coins;", sum(np.isfinite(o[3]).any() for o in out), "with funding")
 
@@ -248,7 +253,7 @@ def study(cache, step, placebo):
     held = take(np.isfinite(fund)) & here
     years = (np.datetime64("2020-01-01") + np.arange(T) // per).astype("datetime64[Y]").astype(int) + 1970
     out = {}
-    for name, y, ok in (("next return", take(ret), here), ("next funding", take(pay), held))[:1 if step == 1 else 2]:
+    for name, y, ok in (("next return", take(ret), here), ("next funding", take(pay), held), ("next return less funding", take(ret - pay), here))[:1 if step == 1 else 3]:
         y = np.where(ok, y, 0).astype(float)
         if placebo:
             o = np.random.default_rng(placebo).random(y.shape).argsort(0)
@@ -275,7 +280,7 @@ def study(cache, step, placebo):
             full = np.zeros((N, T))
             np.put_along_axis(full, who, y, 0)
             if not placebo:
-                full = ret if name == "next return" else pay                   # a slow book also holds coins that left the list
+                full = {"next return": ret, "next funding": pay}.get(name, ret - pay)                   # a slow book also holds coins that left the list
             res = []
             for z in (w, w7):
                 gross, turn = (z * full).sum(0), np.r_[0, np.abs(np.diff(z, axis=1)).sum(0)]
@@ -292,15 +297,72 @@ def study(cache, step, placebo):
             print(f"  dynamic minus static, {lab}: {1e4 * z.mean():+.2f} bp a day (t {nw(z):+.2f}); without its best year {1e4 * min(z[yr != a].mean() for a in range(2022, 2027)):+.2f}")
 
 
+def fees(cache, fill, total):
+    """Diagnosis after the read. The order leaves at the end of hour t and fills at the average price of hour t + 1; it is judged from that
+    price to the average price of the hour after. Slopes learn on the same returns, so a slope is known two hours later."""
+    import warnings
+    warnings.simplefilter("ignore")
+    np.seterr(all="ignore")
+    c, v, fund = load(cache, 1)
+    f = np.load(cache / "dyn_fill.npy")
+    odd = np.nanmedian(np.abs(f / c - 1), 1)
+    print(f"average price against the close, median gap by coin: middle {np.median(odd):.4f}, largest {odd.max():.4f}")
+    N, T = c.shape
+    liquid = roll(v, 672)
+    liquid[(np.cumsum(np.isfinite(c), 1) < 1440) | ~np.isfinite(c)] = -1
+    who = np.argpartition(-liquid, 49, 0)[:50]
+    here = np.take_along_axis(liquid, who, 0) > 0
+    start = int(np.flatnonzero(here.sum(0) >= 30)[0])
+    X = np.array([ranks(np.where(here, np.take_along_axis(x, who, 0), np.nan)) for x in signals(c, v, fund, 1).values()])
+    cut, days = CUT * 24, (T - 3 - CUT * 24) // 24
+    pay = np.nan_to_num(np.roll(fund, -2, 1))                                       # held through the settlement that ends hour t + 2
+    price = {"close": c, "skip": np.roll(c, -1, 1), "average": np.roll(f, -1, 1)}[fill]
+    lag = 0 if fill == "close" else 1
+    if not lag:
+        pay = np.nan_to_num(np.roll(fund, -1, 1))
+    for lab, y in ((fill, np.roll(price, -1, 1) / price),):
+        full = np.nan_to_num(np.clip(y - 1, -.9, 3))
+        z = np.where(here, np.take_along_axis(full - pay * total, who, 0), 0).astype(float)
+        b = slopes(X, z)
+        b[:, :start] = 0
+        pad = lambda e: np.hstack([np.zeros((len(b), start + lag)), e[:, :T - start - lag]])
+        m = {"static": np.repeat(b[:, start:cut - 1 - lag].mean(1)[:, None], T, 1), "dynamic": sum(pad(ewma(b[:, start:], h * 24)) for h in (7, 30, 90, 180)) / 4}
+        print(f"\nfilled at {lab}, slopes learned on {"price less funding" if total else "price"}: price gain (t), funding received (both bp a day), traded a day, the fee a side that eats both | net at 0.5, 1, 1.5, 2, 5 bp a side")
+        names = list(signals(c[:1], v[:1], fund[:1], 1))
+        print("  slopes before and after 2022, bp an hour from the lowest to the highest rank:", "; ".join(
+            f"{n} {1e4 * x:+.1f} {1e4 * z:+.1f}" for n, x, z in zip(names, b[:, start:cut - 1 - lag].mean(1), b[:, cut:T - 3].mean(1))))
+        kept = {}
+        for k in m:
+            w = spread(book(X, m[k]), who, N)
+            for n in (1, 4, 8, 24, 72):
+                u = np.nan_to_num(roll(w, n)) if n > 1 else w
+                g = (u * full).sum(0)[cut:cut + days * 24].reshape(-1, 24).sum(1)
+                q = np.r_[0, np.abs(np.diff(u, axis=1)).sum(0)][cut:cut + days * 24].reshape(-1, 24).sum(1)
+                e = -(u * pay).sum(0)[cut:cut + days * 24].reshape(-1, 24).sum(1)
+                a0, g = g, g + e
+                kept[k, n] = a0, g, g - 2e-4 * q
+                yr = (np.datetime64("2022-01-01") + np.arange(days)).astype("datetime64[Y]").astype(int) + 1970
+                print(f"  {k:8s} slowed {n:2d} h  {1e4 * a0.mean():+6.2f} ({nw(a0):+5.2f})  {1e4 * e.mean():+6.2f}  {q.mean():5.2f}  {1e4 * g.mean() / q.mean():+5.2f} | "
+                      + " ".join(f"{1e4 * (g - a * 1e-4 * q).mean():+7.2f}" for a in (.5, 1, 1.5, 2, 5)) + " | price gain by year "
+                      + " ".join(f"{1e4 * a0[yr == a].mean():+.1f}" for a in range(2022, 2027)))
+        for n in (1, 4, 8, 24, 72):
+            print(f"  dynamic minus static, slowed {n:2d} h, bp a day (t):", "; ".join(f"{lab} {1e4 * z.mean():+.2f} ({nw(z):+.2f})" for lab, z in zip(
+                ("price", "price and funding", "the same net of 2 bp a side"), (a - b for a, b in zip(kept["dynamic", n], kept["static", n])))))
+
+
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
-    a.add_argument("do", choices=("certify", "panel", "days", "hours"))
+    a.add_argument("do", choices=("certify", "panel", "days", "hours", "fees"))
     a.add_argument("--cache", type=Path)
     a.add_argument("--placebo", type=int, default=0, help="a seed; 0 reads the true returns")
+    a.add_argument("--fill", choices=("close", "skip", "average"), default="average", help="fees: at the close, at the next close, at the next hour's average")
+    a.add_argument("--total", action="store_true", help="fees: slopes learned on the price gain less the funding paid")
     a = a.parse_args()
     if a.do == "certify":
         certify()
     elif a.do == "panel":
         panel(a.cache)
+    elif a.do == "fees":
+        fees(a.cache, a.fill, a.total)
     else:
         study(a.cache, 24 if a.do == "days" else 1, a.placebo)
