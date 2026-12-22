@@ -27,8 +27,8 @@ economic, microstructure, behavioural and practitioner schools in parallel.
 | Rang | Méthode | Équation | Données | Pourquoi |
 |---|---|---|---|---|
 | 1 | M1201 : couche d'exécution consciente des frais pour la règle qui réapprend (DYN1) | viser `aim = f/(γσ²(1+φa/γ))`, n'avancer que de `a/λ` ; bande `±(3/(4γ)·π*²(1−π*)²·ε)^{1/3}` | klines 1h et funding des 862 perps, plus des pièces jamais lues par DYN1 | DYN1 gagne +24,7 pb/jour brut à l'heure mais traite 19,3 fois le capital par jour : −71,9 après 5 pb par côté. Le mur est le frais, et ces formules apprennent le frais au modèle |
-| 2 | M1202 : moyenne dynamique sur les facteurs d'oubli | `π_{t|t−1,k} ∝ π_{t−1|t−1,k}^α`, `R_t = Σ_{t−1}/λ`, fenêtre `1/(1−λ)` | les mêmes | DYN1 a choisi sa mémoire après lecture (7 jours à l'heure, 180 au jour) ; la DMA la choisit en ligne, sans regarder la fin |
-| 3 | M1200 : rupture bayésienne en ligne sur le payeur du carry | `P(r_t, x_{1:t}) = Σ P(r_t|r_{t−1}) P(x_t|r_{t−1}, x^{(r)}) P(r_{t−1}, x_{1:t−1})`, risque constant `H` | `data/allvenue_funding` 2021-2026 | le régime, pas la sélection, a cassé le carry ; la part Kraken est passée de 12,2 à 2,9 pb/jour en 2026. Sortir à la rupture vaut plus que deviner un prix. Décidable : effet minimal 0,44 pb/jour sur 1 734 jours |
+| 2 | M1202 : moyenne dynamique sur les facteurs d'oubli | `π_{t\|t−1,k} ∝ π_{t−1\|t−1,k}^α`, `R_t = Σ_{t−1}/λ`, fenêtre `1/(1−λ)` | les mêmes | DYN1 a choisi sa mémoire après lecture (7 jours à l'heure, 180 au jour) ; la DMA la choisit en ligne, sans regarder la fin |
+| 3 | M1200 : rupture bayésienne en ligne sur le payeur du carry | `P(r_t, x_{1:t}) = Σ P(r_t\|r_{t−1}) P(x_t\|r_{t−1}, x^{(r)}) P(r_{t−1}, x_{1:t−1})`, risque constant `H` | `data/allvenue_funding` 2021-2026 | le régime, pas la sélection, a cassé le carry ; la part Kraken est passée de 12,2 à 2,9 pb/jour en 2026. Sortir à la rupture vaut plus que deviner un prix. Décidable : effet minimal 0,44 pb/jour sur 1 734 jours |
 | 4 | M1203 : EVT conditionnelle et backtest comparatif de l'ES sur les jambes du carry | `z_q = u + β/ξ·(((1−q)n/k)^{−ξ} − 1)`, `ES_q = z_q/(1−ξ) + (β−ξu)/(1−ξ)` sur résidus GARCH | funding et klines par plateforme | tranche le désaccord de levier (allocateur 2x, barème 1x) avec une queue conditionnelle au lieu d'une Pareto fixe (α 2,99). Puissance 0,97 pour un taux de dépassement doublé |
 | 5 | M1204 : intervalles conformes adaptatifs sur le paiement à 7 jours | `α_{t+1} = α_t + γ(α − err_t)` | les mêmes | couverture garantie sur toute suite ; sert de règle de sortie et de contrôle de calibration de l'allocateur |
 
@@ -121,7 +121,7 @@ pp. 195-196).
 - Breaks: long-only, frictionless, reversion one period ahead. Perps add funding, and the survey itself names
   turnover and costs as the practical failure.
 - Lab: no OLMAR run; reversal books were null, e.g. M298 (reality check p 1.00). **Verdict: TEST NOW only as a cheap
-  benchmark with the fee charged (M1207), low prior** (pattern rounds pass 3.8%, `process_v2_20261222.md` §2.6).
+  benchmark with the fee charged (M1207), low prior** (pattern rounds pass 3.8%, `process_v2_20261222.md` §2.7).
 
 **2.3 Bandits that forget.** Russo et al., arXiv 1707.02038 (§6.3, pp. 46-47); Lattimore & Szepesvári, *Bandit
 Algorithms* (§31.3-31.4, pp. 384-385); Dekel et al., arXiv 1310.2997 (abstract).
