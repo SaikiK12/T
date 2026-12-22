@@ -72,6 +72,68 @@ class Filter(unittest.TestCase):
         self.assertAlmostEqual(k, 0.5, places=3)
         self.assertAlmostEqual(sd, 0.5 * 2.0, places=3)
 
+    def test_moments_about_zero_keep_the_lasting_mean(self):
+        from scipy.signal import lfilter
+        rng = np.random.default_rng(4)
+        x = lfilter([1.0], [1.0, -0.5], rng.normal(0, 1, (4000, 60)), axis=0) + rng.normal(0, 3, 60)
+        c, z = cb.moments(x), cb.moments(x, center=False)
+        self.assertAlmostEqual(c[0], 0.5, delta=0.03)
+        self.assertGreater(z[0], 0.9)
+
+
+class Rule(unittest.TestCase):
+    def test_filtered_by_hand(self):
+        m = cb.filtered(np.array([[1.0], [3.0], [np.nan], [5.0]]), 0.5, min_obs=2)[:, 0]
+        # weights 1/3, 2/3 after two values; the gap changes nothing; then 1/7, 2/7, 4/7
+        self.assertTrue(np.isnan(m[0]))
+        self.assertAlmostEqual(m[1], (1 + 2 * 3) / 3)
+        self.assertAlmostEqual(m[2], (1 + 2 * 3) / 3)
+        self.assertAlmostEqual(m[3], (1 + 2 * 3 + 4 * 5) / 7)
+
+    def test_ar1_by_hand_and_its_cap(self):
+        rng = np.random.default_rng(6)
+        x = np.zeros((5000, 4))
+        for i in range(1, 5000):
+            x[i] = 0.8 * x[i - 1] + rng.normal(0, 2, 4)
+        y = x.copy()
+        y[100] = 1e4                                        # one absurd day is left out, not averaged in
+        r, b = cb.ar1(y, 60)
+        self.assertAlmostEqual(r, 0.8, delta=0.02)
+        self.assertAlmostEqual(b, 2.0, delta=0.05)
+        self.assertTrue(np.isnan(cb.ar1(np.full((50, 3), 100.0), 60)[0]))
+
+    def panel(self, coins, seed=7, days=180, scale=1.0):
+        from scipy.signal import lfilter
+        rng = np.random.default_rng(seed)
+        x = lfilter([1.0], [1.0, -0.9], rng.normal(0, 3 * scale, (days + 200, coins)), axis=0)[200:]
+        return x + rng.normal(0, 5 * scale, x.shape)
+
+    def test_fit_prices_the_slots(self):
+        few, many = cb.fit(self.panel(15), 28.0, 20), cb.fit(self.panel(150), 28.0, 20)
+        self.assertEqual(few["h"], 0.0)                    # slots left empty have no price
+        self.assertGreater(many["h"], 0.0)
+        self.assertGreaterEqual(many["held"], 20)
+        self.assertAlmostEqual(few["a"], -few["b"], places=2)
+        self.assertGreater(many["b"], few["b"])
+        self.assertGreater(few["lam"], 2 / 31)
+
+    def test_solve_with_a_slot_price_beats_its_neighbours(self):
+        from scipy.signal import lfilter
+        rng = np.random.default_rng(8)
+        rho, beta, gam, h = 0.85, 4.0, 28.0, 6.0
+        s = lfilter([1.0], [1.0, -rho], rng.normal(0, beta, 2_000_000))
+        _, _, a, b = cb.solve(rho, beta, 0.0, h, gam, gam)
+
+        def net(lo, hi):
+            p = cb.hold_path(s, lo, hi)
+            return (p * (s - h)).mean() - gam * np.abs(np.diff(p, prepend=0)).mean()
+        for da, db in ((2, 0), (-2, 0), (0, 2), (0, -2), (2, 2), (-2, -2)):
+            self.assertGreater(net(a, b), net(a + da, b + db))
+
+    def test_fit_refuses_what_it_cannot_fit(self):
+        self.assertIsNone(cb.fit(np.full((180, 30), 100.0), 28.0, 20))
+        self.assertIsNone(cb.fit(np.full((180, 30), np.nan), 28.0, 20))
+
 
 if __name__ == "__main__":
     unittest.main()

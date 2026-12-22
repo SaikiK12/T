@@ -1,0 +1,8 @@
+kraken+binance: 75 days from 2026-02-15 to 2026-04-30
+  fixed  net 1x/2x/3x   7.70   7.12   6.54 bp/day | funding   9.19 price  -0.91 | trades 62 held 20.0
+  band   net 1x/2x/3x  11.28  10.40   9.52 bp/day | funding  13.24 price  -1.08 | trades 94 held 20.0
+  late   net 1x/2x/3x   9.84   8.97   8.10 bp/day | funding  11.73 price  -1.03 | trades 93 held 20.0
+ day  coins  lam  rho  beta   h      a     b  held book
+1871    118 0.39 0.76  6.10 0.0 -10.26 10.26 11.13 band
+1885    126 0.33 0.80  6.30 0.0  -9.91  9.91 17.61 band
+1916    110 0.42 0.81  5.27 1.0  -7.26 10.98 22.10 band

@@ -1,18 +1,40 @@
-"""False alarms and power of the frozen decision, on simulated paired differences run through decide()."""
-import sys; sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2]))
-import numpy as np, pandas as pd
-from scripts import run_carry_band as r
-rng=np.random.default_rng(11); N=int(sys.argv[1])
-d1=pd.date_range('2026-02-15','2026-09-29'); d2=pd.date_range('2022-07-01','2026-09-29')
-def sim(e1,e2,sd1=20.,sd2=5.,share=.15):
-    """bp a day; daily t(5) noise with ac -0.2 is ignored; `share` of the variance is a shock common to a calendar month"""
-    out={}
-    for ds,names,e,sd in ((d1,r.KRAKEN,e1,sd1),(d2,r.GENERAL,e2,sd2)):
-        mon=ds.year*12+ds.month; u=np.unique(mon); shock=pd.Series(rng.normal(0,1,len(u)),index=u).loc[mon].to_numpy()*np.sqrt(share)
-        com=rng.standard_t(5,len(ds))/np.sqrt(5/3)*np.sqrt(1-share); x=(e+sd*(shock*np.sqrt(1/15)+com))/1e4
-        z=np.zeros(len(ds)); one=pd.DataFrame({'date':ds,'fixed_net_2x':z,'band_net_2x':x})
-        for p in names: out['+'.join(p)]=one
+"""False alarms and power of R565's frozen decision, on simulated paired differences run through decide().
+usage: python experiments/carry_band_v1/power_sim.py RUNS SHARE   (SHARE: part of the daily variance common to a month,
+the same part again common to a quarter). T1: 20 bp a day, 5 months; T2: 5 bp a day, 51 months; t(5) daily noise.
+One series stands for the equal-weight mean of each set of pairs, so its noise is that of the mean, not of one pair."""
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from scripts import run_carry_band as r  # noqa: E402
+
+N, SHARE = int(sys.argv[1]), float(sys.argv[2])
+SETS = [("+".join(r.KRAKEN[0]), pd.date_range("2026-05-01", "2026-09-30"), 20.0),
+        ("+".join(r.GENERAL[0]), pd.date_range("2022-07-01", "2026-09-30"), 5.0)]
+rng = np.random.default_rng(int(1000 * SHARE) + 565)
+
+
+def common(key):
+    u, i = np.unique(key, return_inverse=True)
+    return rng.normal(0, 1, len(u))[i]
+
+
+def sim(effects):
+    out = {}
+    for (name, d, sd), e in zip(SETS, effects):
+        mon = (d.year * 12 + d.month - 1).to_numpy()
+        z = (np.sqrt(SHARE) * (common(mon) + common(mon // 3))
+             + np.sqrt(1 - 2 * SHARE) * rng.standard_t(5, len(d)) / np.sqrt(5 / 3))
+        out[name] = pd.DataFrame({"date": d, "fixed_net_2x": 0.0, "band_net_2x": (e + sd * z) / 1e4})
     return r.decide(out)
-for e1,e2 in ((0,0),(3.2,1.0),(3.2,.5),(1.6,.5),(1.6,.25),(3.2,0),(0,.5)):
-    v=[sim(e1,e2) for _ in range(N)]; vs=[x['verdict'] for x in v]
-    print(f"effect Kraken {e1} other {e2}: PASS {vs.count('PASS')/N:.2f} HARM {vs.count('HARM')/N:.2f} | T1 t>=2 {np.mean([x['T1_kraken']['nw_t']>=2 for x in v]):.2f} T2 t>=2 {np.mean([x['T2_general']['nw_t']>=2 for x in v]):.2f}",flush=True)
+
+
+print(f"share {SHARE}, {N} runs a case")
+for e in ((0, 0), (0, 0.5), (1.6, 0.25), (1.6, 0.5), (3.2, 0.5), (3.2, 1.0), (3.2, 0)):
+    v = [sim(e) for _ in range(N)]
+    w = [x["verdict"] for x in v]
+    print(f"T1 {e[0]} T2 {e[1]}: PASS {w.count('PASS') / N:.3f} HARM {w.count('HARM') / N:.3f} | T1 mean > 0 "
+          f"{np.mean([x['T1_kraken']['bp_day'] > 0 for x in v]):.2f}", flush=True)

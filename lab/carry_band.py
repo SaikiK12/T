@@ -72,10 +72,11 @@ def hold_path(s, a, b):
     return out
 
 
-def moments(y, max_lag=14):
-    """Pooled autocovariances of the columns of y (days x coins, NaN allowed), each about zero mean removed by coin,
-    then the fit of var_x * rho**k over lags 1..max_lag and the noise at lag 0. Returns rho, var_x, noise variance."""
-    d = y - np.nanmean(y, axis=0, keepdims=True)
+def moments(y, max_lag=14, center=True):
+    """Pooled autocovariances of the columns of y (days x coins, NaN allowed), then the fit of var_x * rho**k over lags
+    1..max_lag and the noise at lag 0. center: each column about its own mean; False: about zero, so that a column's
+    lasting mean counts as persistent state. Returns rho, var_x, noise variance, the autocovariances."""
+    d = y - np.nanmean(y, axis=0, keepdims=True) if center else np.asarray(y, dtype=float)
     acov = []
     for k in range(max_lag + 1):
         p = d[k:] * d[: len(d) - k]
@@ -122,24 +123,32 @@ def ar1(m, cap):
     a, b = m[1:], m[:-1]
     ok = np.isfinite(a) & np.isfinite(b) & (np.abs(a) < cap) & (np.abs(b) < cap)
     a, b = a[ok], b[ok]
+    if len(a) < 30 or not (b ** 2).sum() > 0:
+        return float("nan"), float("nan")
     rho = float(np.clip((a * b).sum() / (b ** 2).sum(), 0.0, 0.995))
     return rho, float((a - rho * b).std())
 
 
 def fit(y, gamma, slots, cap=60.0, h_grid=(0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40)):
     """Parameters of the book from a trailing window y (days x coins, bp a day of the signed funding gap).
-    lam: the steady Kalman gain of an AR(1) state seen through noise, from the window's autocovariances.
+    lam: the steady Kalman gain of an AR(1) state seen through noise, from the window's autocovariances about zero (a
+    coin's lasting mean is part of the state, since the book earns it). The filter is the plain exponential mean at that
+    gain, not the recursion with rho; the AR(1) that sets the thresholds is fitted on that mean itself.
     h: the price of a slot, the largest hurdle at which the thresholds still fill the slots on average over the window
     (its first 14 days, where no estimate exists, left out).
-    a, b: exit and entry thresholds of the fixed point at that hurdle. Returns a dict, or None if nothing can be fitted."""
+    a, b: exit and entry thresholds of the fixed point at that hurdle. When even h = 0 leaves slots empty, h is 0.
+    cap: moments and AR(1) see the gaps clipped or cut at this size; the signal itself is not clipped.
+    Returns a dict, or None if nothing can be fitted (a non-finite value included)."""
     w = np.where(np.isfinite(y), np.clip(y, -cap, cap), np.nan)
-    rho, vx, ve, _ = moments(w)
+    rho, vx, ve, _ = moments(w, center=False)
     if not np.isfinite(rho):
         return None
     lam, _ = steady_filter(rho, vx, ve)
     lam = float(np.clip(lam, 2 / 31, 1.0))
     m = filtered(y, lam)
     r, beta = ar1(m, cap)
+    if not (np.isfinite(r) and np.isfinite(beta) and beta > 0):
+        return None
     size = np.abs(m)
     best = None
     for h in h_grid:
@@ -152,4 +161,4 @@ def fit(y, gamma, slots, cap=60.0, h_grid=(0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 2
         best = {"lam": lam, "rho": r, "beta": beta, "h": float(h), "a": float(a), "b": float(b), "held": n}
         if n < slots:
             break
-    return best
+    return best if best is not None and not np.isnan(best["a"] + best["b"]) else None

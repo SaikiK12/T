@@ -149,15 +149,17 @@ class Fit(unittest.TestCase):
 
 
 class Decision(unittest.TestCase):
-    def tables(self, k, g):
+    def tables(self, k, g, end="2026-09-30"):
         rng = np.random.default_rng(5)
         out = {}
         for p, m in [(x, k) for x in r.KRAKEN] + [(x, g) for x in r.GENERAL]:
-            d = pd.date_range("2026-01-01", "2026-09-29")
-            t = pd.DataFrame({"date": d})
+            d = pd.date_range("2025-01-01", end)
+            t = pd.DataFrame({"date": d, "day": np.arange(len(d))})
             for b in ("fixed", "band", "late"):
                 for c in ("1x", "2x", "3x"):
                     t[f"{b}_net_{c}"] = 0.0
+                for c in ("funding", "gross", "legs", "held"):
+                    t[f"{b}_{c}"] = 0.0
             z = pd.Series(rng.normal(0, 1, len(d)), index=d)
             z -= z[z.index > "2026-04-30"].mean() if p in r.KRAKEN else z.mean()     # the noise has no mean of its own
             t["fixed_net_2x"] = 7.0 / 1e4
@@ -166,7 +168,7 @@ class Decision(unittest.TestCase):
         return out
 
     def test_verdicts(self):
-        for k, g, v in ((2, 0.02, "PASS"), (0.02, 2, "PASS"), (2, -2, "HARM"), (-2, 2, "HARM"), (0, 0, "NULL")):
+        for k, g, v in ((0.02, 2, "PASS"), (-0.02, 2, "NULL"), (2, 0, "NULL"), (2, -2, "HARM"), (0, 0, "NULL")):
             res = r.decide(self.tables(k, g))
             self.assertEqual(res["verdict"], v, (k, g, res))
 
@@ -176,8 +178,51 @@ class Decision(unittest.TestCase):
             x = t["+".join(p)]
             x.loc[x.date <= "2026-04-30", "band_net_2x"] = 1.0
         res = r.decide(t)
-        self.assertEqual(res["T1_kraken"]["days"], 152)
+        self.assertEqual((res["T1_kraken"]["days"], res["T1_kraken"]["months"]), (153, 5))
+        self.assertEqual(res["T2_general"]["months"], 21)
         self.assertLess(abs(res["T1_kraken"]["bp_day"]), 1.0)
+
+    def test_clustered_t_by_hand(self):
+        # two months of two days, 1 and 3 then 5 and 7 bp: mean 4, month sums of deviations -4 and +4,
+        # var = (16 + 16) / 16 * 2 = 4, t = 4 / 2
+        d = pd.Series([1e-4, 3e-4, 5e-4, 7e-4], index=pd.to_datetime(["2026-01-01", "2026-01-02", "2026-02-01", "2026-02-02"]))
+        x = r.read(d)
+        self.assertAlmostEqual(x["t"], 2.0)
+        self.assertAlmostEqual(x["crit"], 12.706, places=3)
+
+    def test_coin_parts_add_up_to_the_contrast(self):
+        gap = np.full((ND, 6), 1.0)
+        gap[70:80, 2], gap[72:, 3], gap[:, 4] = 20.0, -30.0, 3.0      # C4 only clears the fixed rule
+        u = universe(gap)
+        with mock.patch.object(r.cb, "fit", return_value=dict(PARAMS)):
+            band = r.BandBook(u, [0, 1], r.gaps(u, [0, 1]))
+            t, tr = {}, []
+            for name, b in (("fixed", v2.Book([0, 1], 14, 0.05, r.SLOTS)), ("band", band)):
+                rows, x = v2.replay(u, b, 65)
+                t[f"{name}_net_2x"] = v2.net(rows, r.SLOTS, r.COSTS[1])
+                tr += [{"pair": "A+B", "book": name, **y} for y in x]
+        t = pd.DataFrame(t).assign(day=rows.day, date=pd.date_range("2026-05-01", periods=len(rows)))
+        p = r.coin_parts({"A+B": t}, pd.DataFrame(tr), ["A+B"])
+        self.assertGreater(len(p), 1)
+        self.assertAlmostEqual(p.sum(), (t.band_net_2x - t.fixed_net_2x).mean() * 1e4, places=9)
+
+    def test_group_and_shape(self):
+        t = self.tables(1, 1)
+        tr = pd.DataFrame(columns=["pair", "book", "coin", "entry_day", "price_pnl", "funding_pnl"])
+        tr.loc[0] = ["binance+gate", "band", "X", 5, 0.02, 0.0]
+        tr.loc[1] = ["binance+gate", "band", "Y", 6, 0.0156, 0.0]
+        g = r.group(t, tr, ["+".join(p) for p in r.GENERAL], None)
+        self.assertEqual(g["coins"]["top"]["X"] > g["coins"]["without_top1"] > 0, True)
+        self.assertAlmostEqual(g["fixed_2x"]["bp_day"], 7.0)
+        self.assertAlmostEqual(r.shape(pd.Series([1e-4, 3e-4], index=pd.to_datetime(["2026-01-01", "2026-02-01"])))["best_month_share"], 0.75)
+
+
+class NoTrades(unittest.TestCase):
+    def test_show_with_an_empty_trade_table(self):
+        t = Decision().tables(0, 0)["binance+gate"]
+        with mock.patch("builtins.print"):
+            r.show("x", t, pd.DataFrame(columns=["book", "funding_pnl", "price_pnl"]),
+                   pd.DataFrame({"book": ["band"], "a": [1.0]}))
 
 
 if __name__ == "__main__":
