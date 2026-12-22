@@ -563,6 +563,7 @@ line is the first line of the script's own docstring.
 - [`announce_events.py`](announce_events.py): Legs for the announcement-family scan (R271) from Binance's three notice catalogs (data/recorders/notices/binance_{news,delisting,listing}.csv, scripts/record_notices.py).
 - [`append_only_check.py`](append_only_check.py): Refuse a change that removes lines from the lab's append-only files (L094, L095; repo audit plan P0-1).
 - [`asiaclose_rule.py`](asiaclose_rule.py): R468 asiaclose_v1 rule, frozen in experiments/asiaclose_v1/PREREG.md: Asian single-stock perps on trade.xyz and Lighter trade every hour, but their reference exchange (KRX, TSE, HKEX, SSE) is shut ...
+- [`atlas_checks.py`](atlas_checks.py): Method atlas, mathematical schools (2026-12-22): independent checks of the material equations read at the source.
 - [`atlas_replication.py`](atlas_replication.py): atlas_v1 (R185): score the frozen discovery lists on validation (same sign and |t| >= 2), as the PREREG says.
 - [`base_rates.py`](base_rates.py): The lab's outside view: how often a registered test in each family passed, from every experiment's FINDINGS, and the prior chance that the next one passes (Ioannidis 2005, "Why most published ...
 - [`benchmark_evaluation.py`](benchmark_evaluation.py): Bounded synthetic engineering benchmark, never an edge/outcome search.
