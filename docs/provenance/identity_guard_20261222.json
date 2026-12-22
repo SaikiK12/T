@@ -1,0 +1,95 @@
+{
+ "folder": "data/identity_guard_20261222",
+ "source": "derived, no network: lab.identity_guard over Track A's daily bars (data/allvenue_funding/panel_bars_daily.parquet, read-only) and its panel_identity_guard.csv; trade overlap from experiments/a_wfcarry_v1 and a_cashbasis_v1 results/pairs.csv",
+ "script": "scripts/run_identity_guard.py",
+ "module": "lab/identity_guard.py",
+ "module_sha256": "d3f1ed9c4ccb069082d664f3c6c0e7846074fcf04de5b66cb0aa589825bc3651",
+ "script_sha256": "48fc47692241ca3627687a8687ec1fbf2b3f6c8a634f51e3482d145d1684a39b",
+ "commit_at_run": "d1f2f5b1cc2ca4a3b6bbfa90dcbe249cdecd8b5e",
+ "recorded_utc": "2026-12-22T01:18:06Z",
+ "inputs": [
+  {
+   "path": "data/allvenue_funding/panel_bars_daily.parquet",
+   "sha256": "4c0c76f61c78d6b91bc8f0927af4441f7016ce723e728b87eec85083526c9540",
+   "bytes": 154488631
+  },
+  {
+   "path": "data/allvenue_funding/panel_identity_guard.csv",
+   "sha256": "3319cb2d307cadf2bec761d66a62e0fd5361108d83cf8475811d119db5f1c37c",
+   "bytes": 441340
+  },
+  {
+   "path": "experiments/a_wfcarry_v1/results/pairs.csv",
+   "sha256": "07e886dcfff388dc1d630d4a569649dec2e267cf2454f3691f4172ad145f049c",
+   "bytes": 2025772
+  },
+  {
+   "path": "experiments/a_cashbasis_v1/results/pairs.csv",
+   "sha256": "855e9bd82e9c8f69955671f61515f7d0bbbce41d57497e8ca76f2be1e1b2fcca",
+   "bytes": 502203
+  }
+ ],
+ "input_provenance": "docs/provenance/allvenue_funding.json (combined_sha256 7c16c793...)",
+ "params": {
+  "GAP_MIN": 5,
+  "GAP_LONG": 30,
+  "JUMP_GAP": 1.0986122886681098,
+  "JUMP_DAY": 1.3862943611198906,
+  "XV_STEP": 0.4054651081081644,
+  "XV_WIN": 7,
+  "XV_MIN": 3,
+  "MULT_TOL": 0.15,
+  "LEVEL_TOL": 0.04879016416943205,
+  "VOL_BREAK": 2.302585092994046,
+  "VOL_WIN": 30,
+  "ORPHAN_DAYS": 30,
+  "RENAME_DAYS": 7,
+  "RENAME_TOL": 0.02955880224154443,
+  "RENAME_CORR": 0.95,
+  "OVERLAP_MIN": 5,
+  "MATCH_TOL": 0.02955880224154443,
+  "MATCH_MIN": 10
+ },
+ "window": [
+  "2021-01-01",
+  "2026-12-01"
+ ],
+ "sealed": [
+  "2026-09-01",
+  "2026-12-01"
+ ],
+ "counts": {
+  "series": 7752,
+  "flags": 990,
+  "by_flag": {
+   "relist": 734,
+   "orphan": 82,
+   "xvenue_break": 48,
+   "jump": 38,
+   "level": 31,
+   "reuse": 30,
+   "redenom": 13,
+   "multiplier": 11,
+   "rename_candidate": 3
+  },
+  "in_track_a_identity_flags": 162
+ },
+ "files": [
+  {
+   "path": "data/identity_guard_20261222/flags.csv",
+   "bytes": 343831,
+   "sha256": "974d1c266fc438e2af84b0ebc9813a51de67f7a30473bbff847e9fce0efc6233"
+  },
+  {
+   "path": "data/identity_guard_20261222/known_cases.csv",
+   "bytes": 690,
+   "sha256": "bcc7f5000315d870bf6fb528d4bc3ce4b01cc185eb7a6245f43f9ebcfba0ef03"
+  },
+  {
+   "path": "data/identity_guard_20261222/series.csv",
+   "bytes": 504972,
+   "sha256": "a89c183151a151b5bd35835a7fefa5dbe5f07f1a75010988e39a9ec0436f73c0"
+  }
+ ],
+ "seconds": 105.7
+}
