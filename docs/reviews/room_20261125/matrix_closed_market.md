@@ -286,7 +286,7 @@ Local path shorthand: `S` = `/tmp/claude-0/-home-user-T/a4c99094-0eba-54d5-9f6a-
 
 ### 17. Venues with no equity perps in the local copies
 
-- dYdX (`docs.dydx.xyz.txt`), Drift (`docs.drift.trade.txt`), Backpack (`docs.backpack.exchange.txt`): zero hits on TSLA/NVDA/AAPL/SPY/NASDAQ/S&P in the local copies [local grep, 2026-11-25]. dYdX premise note on cross markets: `docs/reviews/dydx_premise_20261124.md` (funding only; no equity list).
+- dYdX (`docs.dydx.xyz.txt`), Drift (`docs.drift.trade.txt`), Backpack (`docs.backpack.exchange.txt`): zero hits on TSLA/NVDA/AAPL/SPY/NASDAQ/S&P in the local copies [local grep, 2026-11-25]. dYdX premise note on cross markets: `docs/archive/dydx_premise_20261124.md` (funding only; no equity list).
 
 ---
 

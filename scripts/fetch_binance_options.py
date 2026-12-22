@@ -1,4 +1,4 @@
-"""Binance European options history from data.binance.vision (docs/AUCTION_AND_FLOW.md): the only free archive of
+"""Binance European options history from data.binance.vision (docs/archive/AUCTION_AND_FLOW.md): the only free archive of
 option positioning the lab has found, for gamma, delta, vanna and charm exposure (M300 and the owner's term list).
 
 - EOHSummary: one row per option and hour with OHLC, volume, best bid and ask, implied vols, mark price, the greeks

@@ -23,7 +23,7 @@ Then:
   numbers and votes; write data/comments/top.csv and one reading file per source in data/comments/read/.
 - `stats`: rows per source.
 
-Everything goes to data/comments/ (gitignored); docs/COMMENT_DIG.md holds the reading. Each collector is resumable:
+Everything goes to data/comments/ (gitignored); docs/archive/COMMENT_DIG.md holds the reading. Each collector is resumable:
 threads already saved are skipped.
 
 usage: python scripts/dig_comments.py hn|reddit|se|yt|ytcaps|tiktok|substack|mine|stats [--limit N] [--ids FILE]

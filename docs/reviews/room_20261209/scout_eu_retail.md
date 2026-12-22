@@ -15,7 +15,7 @@ either a search snippet (labelled) or "not verified". No number here is measured
   flow. Lab verdict, `experiments/tlteom_v1/FINDINGS.md:1-9`: PARTIAL. U gross +24.7 bp (t 1.79), net 1x +13.0 bp
   (t 0.95) at the xyz:TLT perp cost. xyz:TLT longs paid about 20%/yr funding since listing. Its own text says:
   "Reopen only on a funded instrument (UCITS long-Treasury ETF) or with month-end xyz:TLT funding near base."
-- Dividends: `docs/reviews/d1_dividend_audit_20261201.md:24` finds no HIP-3 dex credits a dividend as a funding row
+- Dividends: `docs/archive/d1_dividend_audit_20261201.md:24` finds no HIP-3 dex credits a dividend as a funding row
   near ex-date. That is a perp audit. No cash-equity ex-date or withholding test was found.
 - Crypto ETP premium: `registry/methods.csv:398` (M491) is BLOCKED: "No free intraday ETP quote or iNAV source
   identified." The same row cites a Fed FEDS note: median absolute crypto-ETP premium 0.1% in 2024 (max 19%).

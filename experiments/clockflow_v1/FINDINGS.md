@@ -100,5 +100,5 @@ bp per calendar day on the whole book (one coin's trade is a third of it); gross
 - **M303 (SETTLE weekly k1 fade h120) does not earn a batch slot by its frozen rule.** If a later lane takes the
   settlement window up again, it should be one pre-registered variant, read on the reserved 2020 bars and on forward
   Fridays, with Deribit's index and with options open interest as a dose variable. That would be a new id.
-- **The two placebo patterns** (closed-market open fade, continuation after 10:30) go to `docs/DIRECTION.md` as
+- **The two placebo patterns** (closed-market open fade, continuation after 10:30) go to `docs/archive/DIRECTION.md` as
   seeds, not results.

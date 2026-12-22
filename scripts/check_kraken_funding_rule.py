@@ -1,6 +1,6 @@
 """Kraken perpetual funding rule, read from the held hourly prints (data/kraken_hist/open/funding, to 2026-11-18).
 
-Two checks of the rule behind the design-gap books (docs/reviews/kraken_funding_check_20261208.md):
+Two checks of the rule behind the design-gap books (docs/archive/kraken_funding_check_20261208.md):
 1. Interest term: a venue whose funding is premium + clamp(interest - premium) pins at the interest rate whenever the
    premium is small (Binance: 0.01% per 8 h). Kraken's prints are binned around 0.01%/8h per hour (1.25e-5); a pin
    shows as a spike, its absence as a smooth histogram.

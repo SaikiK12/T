@@ -64,7 +64,7 @@ The drop's decomposition checks: 0.0209 × (211.5 + 9.29) = 4.6 bp.
 - **The maker route is not adopted** in any cost model. For the carry books, the Kraken legs are read at the measured
   taker cost (R508 near its 3x line), not at the 2x line R513 suggested
   (`experiments/passive_kraken_v1/FINDINGS.md:55-58`). The December page already reads R508's real costs at 2-3x its
-  1x assumption (`docs/reviews/december_decision_20261125.md`, §1), so its mapping does not move.
+  1x assumption (`docs/archive/december_decision_20261125.md`, §1), so its mapping does not move.
 - **R514's read** (sealed; read on its date, not before) must report its own first-minute fills before its saving is
   used, as R543's frozen rule says.
 - **MK1** (`docs/reviews/open_questions.md`): the queue premise was answered by reasoning before the run (L086);

@@ -57,7 +57,7 @@
   - +1.9%/yr at 5%/yr;
   - +0.2%/yr at half the edge.
   So venue risk takes about as much as half the edge.
-- **Rule** (`docs/reviews/stake_dhl_20261123.md`): stake only if the passing read's forward fund_book supports at
+- **Rule** (`docs/archive/stake_dhl_20261123.md`): stake only if the passing read's forward fund_book supports at
   least about 5%/yr at 1x.
 
 ## Not read

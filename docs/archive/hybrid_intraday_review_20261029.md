@@ -62,4 +62,4 @@ R355 and R364 are also forward-only and presently show 0/80 scored on-time hops 
 
 ## Local evidence checked
 
-`registry/methods.csv`, `registry/rounds.csv`, `docs/PANEL.md`, `docs/DATA_SOURCES.md`, `experiments/usopen_fwd/PREREG.md`, `experiments/settlehop_fwd/PREREG.md`, `experiments/settlelit_fwd/PREREG.md`, `experiments/mlrank_v2/FINDINGS.md`, and `experiments/mlaudit_v1/FINDINGS.md`. The current writer owns R371 and its journal; do not edit its frozen spec, tickets, or findings.
+`registry/methods.csv`, `registry/rounds.csv`, `docs/PANEL.md`, `docs/guides/DATA_SOURCES.md`, `experiments/usopen_fwd/PREREG.md`, `experiments/settlehop_fwd/PREREG.md`, `experiments/settlelit_fwd/PREREG.md`, `experiments/mlrank_v2/FINDINGS.md`, and `experiments/mlaudit_v1/FINDINGS.md`. The current writer owns R371 and its journal; do not edit its frozen spec, tickets, or findings.

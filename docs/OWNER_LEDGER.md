@@ -453,3 +453,83 @@
 
 > Vasy mais essaye d'optimiser
 
+## 2026-12-16 and 12-17, from my context summary (the transcript is gone; "…" marks a shortened message)
+
+> Donc ducoup on doit aller ou enft pour essayer de savoir comment être profitable…
+>
+> Oe je pense MTN analyse les meilleurs compte pumpfun hyperliquid etc
+>
+> See hyperliquid and other trading platform to see what algorithmic programs they use…
+>
+> Mais justement moi je pense que tu t'es fixer dans la tête d'être régulier…
+>
+> Prédire les absorptions et jeux de ping pong jusqu'à quitter cette plage…
+>
+> Ok mais ducoup ça veut dire avant ma correction… va trader en live trading toi meme… prend les anciennes donnée… fait comme si c'était du trading live et voit ensuite si ta été positif…
+>
+> Donc réfléchis a plusieurs sur quoi changer dans les règles histoire d'avoir les meilleurs et les plus réaliste quoi
+
+## 2026-12-17 08:23 UTC
+
+> https://vm.tiktok.com/ZGd4cbnRS/
+
+## 2026-12-18 00:18 UTC
+
+> Just go on
+
+## 2026-12-18 07:31 UTC
+
+> Just go on
+
+## 2026-12-20 20:44 UTC
+
+> https://www.instagram.com/reel/DhK2q_KBr7y/?gwpx=MXgwbmdyemplbzJhNg== https://youtu.be/3V-3dNdPLD0?is=9DxR57U_BEO45Nkq
+
+## 2026-12-22 00:53 UTC
+
+> I have currently kiro ai running too on the T repo so be careful
+
+## 2026-12-22 01:17 UTC
+
+> Créer toi un nouveau cron job aussi
+
+## 2026-12-22 01:19 UTC
+
+> Non pas daily le cron job toute les 3h et demi
+
+## 2026-12-22 01:35 UTC
+
+> Gros t'es obliger de + bosser j'ai trop de tokens il faut les dépenser en recherche ou autre la il faut qu'on avance trouver des formules mathématiques des équations ou autre avoir + de data JSP mais la enft il faut que tu soit déborder tout tes next steps doivent être fait fis la structure du repo JSP tout tout
+
+## 2026-12-22 01:36 UTC
+
+> Ça doit être fait tout le temps ce que je viens de dire on a trop de tokens
+
+## 2026-12-22 09:35 UTC
+
+> Okay d'après toi après avoir passé autant de temps sur le trading sur quoi on doit se focaliser pour trouver plus de rendement via un juste de trouver un edge dans cette filière
+
+## 2026-12-22 09:46 UTC
+
+> Donc le sorte de lifestyle que les tiktokeur montre avec des petites perte mais des gros gains qui arrivent leurs règles ou autre strat etc c juste mensonge et mm sans se baser sur le fait que il gagnerait tout les jours a la fin tu penses qu'ils seront pas rentable même en changeant de steat sur les différentez Q1-Q4 car ils ont compris le marché nos théorie sur les chartiste et les quants nous aurait donc mené a rien
+
+## 2026-12-22 09:57 UTC
+
+> Okay trouve plus de marché ta token a l'infini et fait ton truc d'arriver tôt tes MTN un orchestrateur tu lances opus stv et peut être reprend les quants ou aussi les chartiste mais avec un meilleur mindset voit vrm si ya pas une strat ou autre qui serait intéressant genre comment sa se fait que toi t'arrive pas a discerner ou a trouver une faille directement quand tu vois le truc imaginons tu vois la courbe tu te poses pas de questions de si elle changeait sa donnerais quel formule est ce que sa passerait sur d'autres ? Et genre des logiques comme ça de debile mais que nous humain arrivont a avoir peut être lit des livres sur différentes pensée ou même la psyché humaine et voit quels influence sa aura
+
+## 2026-12-22 10:21 UTC
+
+> Okay ten a lancer trop j'imagine donc bon.. haiku ou sonnet ou JSP trop
+
+## 2026-12-22 11:21 UTC
+
+> https://www.instagram.com/ipsstrategiccapital?cnvx=NnN6b2F2emRqb2My here see all of his content and also as you said there is edges in propfirm but we didn't dug them or if we have the no fees things de didn't tried to find a free or less pricy way etc
+
+## 2026-12-22 11:30 UTC
+
+> Tu peux contourner si tu veux c'est pas du contenu privé exclusif a ses abonné moi j'ai juste trouve qu'il avait l'air d'être informé
+
+## 2026-12-22 16:37 UTC
+
+> Continue
+

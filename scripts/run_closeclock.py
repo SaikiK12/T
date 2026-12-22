@@ -1,6 +1,6 @@
 """R532 closeclock_v2: does the 16:00 New York reset of leveraged ETFs leave a footprint in bitcoin's close hour?
 
-Mechanism (docs/reviews/reflection_20261126_closeclock.md): a fund promising L times the daily return must trade
+Mechanism (docs/archive/reflection_20261126_closeclock.md): a fund promising L times the daily return must trade
 L(L-1) x AUM x r at the 16:00 New York NAV, in the direction of the day's move r, for leveraged and inverse funds alike
 (Barbon et al. 2021, sec. 2.3). US-listed bitcoin funds hold about $28-34M of demand per 1% move in 2026
 (`docs/reviews/room_20261126c/letf_aum.md`). Bitcoin keeps trading after 16:00, so the push can relax overnight.

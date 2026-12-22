@@ -1,8 +1,8 @@
 # Critic on the calibration page and its ledger (room 20261125c)
 
-Read: `docs/reviews/reflection_20261125_calibration.md`, `registry/forecasts.csv`, `scripts/score_forecasts.py`,
-`docs/reviews/room_20261125c/forecast_extract.md`, `docs/reviews/reflection_20261125_greeks.md`, `docs/reviews/open_questions.md`,
-`docs/reviews/december_decision_20261125.md`, the cited PREREG and FINDINGS files, `registry/rounds.csv`, and git history.
+Read: `docs/archive/reflection_20261125_calibration.md`, `registry/forecasts.csv`, `scripts/score_forecasts.py`,
+`docs/reviews/room_20261125c/forecast_extract.md`, `docs/archive/reflection_20261125_greeks.md`, `docs/reviews/open_questions.md`,
+`docs/archive/december_decision_20261125.md`, the cited PREREG and FINDINGS files, `registry/rounds.csv`, and git history.
 Not opened: `experiments/*/journal/`. Nothing written except this file.
 
 ## 0. Short verdict
@@ -13,10 +13,10 @@ Not opened: `experiments/*/journal/`. Nothing written except this file.
 - The proposed status-word rule would have stopped at most one or two of the seven corrections.
 
 ## 1. F023: which scoring is right
-- The t-threshold definition was committed in `428def4e` (2026-11-25 17:58:30 UTC): `docs/reviews/reflection_20261125_greeks.md:144` in that commit reads
+- The t-threshold definition was committed in `428def4e` (2026-11-25 17:58:30 UTC): `docs/archive/reflection_20261125_greeks.md:144` in that commit reads
   "**Underpriced** means the mean of (move − premium) is above 16 bp, with t ≥ 2."
   - In the current file the same sentence is at line 201.
-  - `git show 8e09c3d2 -- docs/reviews/reflection_20261125_greeks.md` has no +/- line touching it, so it did not change before the read.
+  - `git show 8e09c3d2 -- docs/archive/reflection_20261125_greeks.md` has no +/- line touching it, so it did not change before the read.
   - The O3b script followed in `cd8fa7cf` (18:03:52); the read is in `8e09c3d2` (18:38:22). So the definition predates the read.
 - Measured: "Sun +21.00 bp t 1.83" (`docs/reviews/o3b_daily_vrp.md`, Sunday row). Under the committed rule, the event did not happen: outcome 0 is correct.
 - The register row is weaker. `docs/reviews/open_questions.md:25` says only "P(underpriced by more than 16 bp) ≈ 0.2", with no t ≥ 2 clause.

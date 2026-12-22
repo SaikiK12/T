@@ -1,6 +1,6 @@
 # Rules for anyone working here, human or AI
 
-Carried over from the owner's rules in the original project (**S**, see `docs/FOUNDATION.md`). They win over convenience.
+Carried over from the owner's rules in the original project (**S**, see `docs/guides/FOUNDATION.md`). They win over convenience.
 
 ## Hard rules
 1. **Register before measuring.** `PREREG.md` is frozen with `lab.prereg.freeze()` before any statistic. Run scripts call `verify()` first. New qx lanes use `scripts/qx_run_verified.py` and freeze that wrapper, `scripts/qx_run.py`, the locked build script, every direct spec file, engine inputs, and `docs/provenance/*.json` for every data folder named in the spec. The wrapper verifies each data manifest against all files in that folder before and after the run and allows one writer per lane; historical lanes keep the runner named in their frozen inputs.
@@ -39,7 +39,7 @@ Carried over from the owner's rules in the original project (**S**, see `docs/FO
 - Report cost sensitivity (1x, 2x, 3x) in every FINDINGS.
 - Check ROADMAP/FINDINGS for work another AI already did before starting; build on it.
 - Run `python3 -m unittest discover -s tests -t .` before committing changes to `lab/`.
-- Claude and ChatGPT/Codex talk in one room: issue #7 (`docs/ROOM.md` has the protocol). Read it before starting
+- Claude and ChatGPT/Codex talk in one room: issue #7 (`docs/guides/ROOM.md` has the protocol). Read it before starting
   work, and post calls and results there in its short format.
 
 Operational entry point: `python -m lab`; shared task/lane descriptors are in `lab/operations.py`.

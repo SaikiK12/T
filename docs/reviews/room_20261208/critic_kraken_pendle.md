@@ -13,7 +13,7 @@ are `k.py`..`k6.py` in the session scratchpad (`critic_kp/`). It read only `data
   - PF_OPNUSD prints −7.79e-5 838 times out of 6,160.
 - **The xUSD market's list record**, read by Claude: accounting asset USDC (`0xa0b8…eb48`), categories `stables` and
   `points`, expiry 2025-09-25.
-- **Applied:** BLOCKING 1-3 to `docs/reviews/kraken_funding_check_20261208.md` and `docs/methods/carry.md`. BLOCKING 4-5
+- **Applied:** BLOCKING 1-3 to `docs/archive/kraken_funding_check_20261208.md` and `docs/methods/carry.md`. BLOCKING 4-5
   and MINOR 5-7 to `docs/methods/pendle_pt.md`.
 - **One correction to the critic and to the scout.** M508's row does not read its 404s as "failed and gone". It says
   they return 404 and names an archive rebuild as the remedy (`registry/methods.csv:415`). The dossier now says so

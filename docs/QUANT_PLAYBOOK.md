@@ -23,7 +23,7 @@
 | 7 | Attribution with a placebo: is the stated mechanism what pays, or something it travels with? | R533 `mechanism_placebo_v1` |
 | 8 | Refreshes every old run in the family with the new engine, measured costs, adopted filters and the latest data end | `registry/refresh_queue.csv`; board section 6 |
 | 9 | Widens: more venues, coins and pairs, and the same rule on markets nobody read | R525 pattern; breadth sweeps |
-| 10 | Stresses: tails, venue failure, ADL, delisting, a one-day decision delay | `docs/reviews/reflection_20261126_tail.md`; R526 |
+| 10 | Stresses: tails, venue failure, ADL, delisting, a one-day decision delay | `docs/archive/reflection_20261126_tail.md`; R526 |
 | 11 | Draws the capacity curve: edge against size, cost at size from book depth | `lab/executable_quotes.py`; `experiments/book_costs_v1`; Q3 in the queue |
 | 12 | Researches execution: maker vs taker, timing, fills measured on paper | `lab/maker.py`; R513/R514; Q5 in the queue |
 | 13 | Finds what drives the edge over time (leverage demand, volatility, BTC regime) and whether it can be forecast | not built for carry beyond cycle 8's regime note |
@@ -32,7 +32,7 @@
 | 16 | Asks who else harvests it (crowding) and what their arrival would look like in the data | not built |
 | 17 | Compares after tax (31.4%) and against euro cash, at 1x/2x/3x costs | every FINDINGS (step 4 of the chain) |
 | 18 | Measures how it combines with the other books, in stress months too | Q26 in `docs/reviews/open_questions.md`; R525 correlations |
-| 19 | Writes the kill rule before any money | `docs/reviews/december_decision_20261125.md`; `lab/gate.py` |
+| 19 | Writes the kill rule before any money | `docs/archive/december_decision_20261125.md`; `lab/gate.py` |
 
 ## C. While it lives
 | # | What a quant does | Enforced by |

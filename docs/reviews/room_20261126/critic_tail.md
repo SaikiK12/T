@@ -1,12 +1,12 @@
 # Critic report on the tail reflection (2026-11-26)
 
-Reviewed: `docs/reviews/reflection_20261126_tail.md`, the two reader reports beside it, and the addendum in
-`docs/reviews/december_decision_20261125.md` (lines 109-116). Scratch checks only; no other file edited. Verdict: the arithmetic holds, but the venue Fermi uses one venue where the stake has two, and "coin tail handled" rests on a paper rule that was never replayed.
+Reviewed: `docs/archive/reflection_20261126_tail.md`, the two reader reports beside it, and the addendum in
+`docs/archive/december_decision_20261125.md` (lines 109-116). Scratch checks only; no other file edited. Verdict: the arithmetic holds, but the venue Fermi uses one venue where the stake has two, and "coin tail handled" rests on a paper rule that was never replayed.
 
 ## 1. Venue-failure Fermi (lines 45-47)
 
 - **Arithmetic correct:** 1,000 × 1.5% × 0.5 = 7.5; 1,000 × 5.5% × 0.5 = 27.5.
-- **Source:** `docs/reviews/stake_dhl_20261123.md:170-171`: "Kraken 2.9%, Binance 1.5%, Bitfinex 4.0%, Deribit
+- **Source:** `docs/archive/stake_dhl_20261123.md:170-171`: "Kraken 2.9%, Binance 1.5%, Bitfinex 4.0%, Deribit
   2.9% and Hyperliquid 5.5% a year". Table: `research/intake/venue_failure_20261124.md:46-50`.
 - **Per venue, not overall.** The 1.5-5.5% is the min and max over five venues. Binance (1.5%) is not a stake venue.
 - **Two deposits:** `december_decision_20261125.md:46`, "split ... between Kraken ... and Hyperliquid". Kraken 14.5

@@ -16,7 +16,7 @@ files as they stood on 2026-11-25.
   R282, R392, R473, R202.
 - **Registry row only (no FINDINGS read):** R244, R181, R258, R259, R265, R143, R144, R216, R411. R289, R296 and R348
   appeared in the keyword list only and are not judged here.
-- **Read for context:** `docs/reviews/reflection_20261124_closed.md`, `research/intake/oracle_frontiers_20261125.md`,
+- **Read for context:** `docs/archive/reflection_20261124_closed.md`, `research/intake/oracle_frontiers_20261125.md`,
   `research/intake/nagel_evaporating_20261125.md`, `docs/reviews/mechanism_map.md`, `docs/reviews/approach_20261124.md`
   (not re-read in full; the mechanism-map row was read).
 - **Not opened, by rule:** any `experiments/*/journal/`; every forward lane (`*_fwd`, `*_fwd2`, `*_fwd3`, `xyzbal_fwd`,

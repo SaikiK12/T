@@ -30,7 +30,7 @@ by the underlying's market price × the SY's exchange-rate ratio, and by par whe
 | Priced exits only | 174 | +0.59 | +0.12 | 2.75 | +0.59 |
 
 - **Against the lines:** the bar is 1.52 bp a day. Cash is 1.13 bp (0.23 €) for the USD T-bill and 0.47 bp (0.09 €)
-  for the Livret A (both from `docs/reviews/breadth_sweep_20261209.md:17-21`).
+  for the Livret A (both from `docs/archive/breadth_sweep_20261209.md:17-21`).
 - **The whole book's 0.84 cannot be told from either.** Across the bootstrap's draws, 55% lie below cash and 67%
   below the bar.
 - **The sign rests on the 60 flag-bound markets.** The 143 entered on the filter keep +2.03, above the bar, on seen

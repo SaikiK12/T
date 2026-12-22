@@ -1,7 +1,7 @@
 # Scout report: MA-S1, liquid-staking redemption queues (2026-12-01)
 
 ## WHAT THE LAB KNOWS
-- Never tested. `docs/reviews/open_questions.md:40`: "open, never registered; needs stETH/ETH prices and queue lengths". `docs/reviews/miss_audit_20261201.md:79`: "no round and no method row on the queue".
+- Never tested. `docs/reviews/open_questions.md:40`: "open, never registered; needs stETH/ETH prices and queue lengths". `docs/archive/miss_audit_20261201.md:79`: "no round and no method row on the queue".
 - Nearest row: `registry/methods.csv:74` (M073, cascade bid ladder naming "wBETH and BNSOL" depegs, BLOCKED). No stETH, Lido, LST or withdrawal row in `registry/rounds.csv`.
 - Earlier sketch, not a test: `docs/reviews/room_20261125/inventions.md:44-64` (Candidate 1, "Unbonding-queue discount"). Its 0.5% discount at queue >3 days is "[I, not measured]".
 - `inventions.md:19` says "the stETH:ETH rate is fixed at finalization". The Lido page I read does not say that (see MECHANISM). Treat it as unverified.

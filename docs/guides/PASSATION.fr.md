@@ -34,10 +34,11 @@ arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment r
     `python scripts/run_maker_fwd_exec.py run --asof AAAA-MM-JJ`.
 - **La recherche elle-même** : les idées nouvelles, les tests et la carte du lab.
   La carte du lab (page privée, en français) a une nouvelle adresse depuis le 14-12 :
-  https://claude.ai/artifact/2vDFaZzg9Tn2iM9cnDox1L (l'ancienne a été supprimée).
+  https://claude.ai/artifact/2vDFaZzg9Tn2iM9cnDox1L (l'ancienne a été supprimée ; le 22-12 ce lien ne s'ouvre plus
+  non plus, et la copie du dépôt, `docs/guides/carte_du_lab.html`, date du 1er décembre).
 
 ## 3. Le calendrier et ce que dit chaque verdict
-La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). La page
+La table est fixée depuis le 25-11 (`docs/archive/december_decision_20261125.md`, §2). La page
 [LISEZMOI](../reviews/december_reads/LISEZMOI.md) la redit à chaque passage, avec le dernier verdict.
 
 | Date (environ) | Lecture | Si PASS | Sinon |
@@ -150,7 +151,7 @@ La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md
   - `AGENTS.md` (l'argent, les fichiers gelés, les journaux en ajout seul) ;
   - `CLAUDE.md` (la méthode) ;
   - `docs/archive/GEMINI_BRIEF.md` (une file de tâches prête) ;
-  - `docs/ROOM.md` (comment un autre agent livre son travail sans conflit, par un dépôt séparé et une PR brouillon).
+  - `docs/guides/ROOM.md` (comment un autre agent livre son travail sans conflit, par un dépôt séparé et une PR brouillon).
 - **L'agent gratuit déjà branché** (`.github/workflows/free-ai-agent.yml`). Écris un commentaire sur une issue du
   dépôt avec `/gemini` (ou `/cohere`) suivi de ta demande. Il faut que la clé `GEMINI_API_KEY` (ou `COHERE_API_KEY`)
   soit enregistrée dans les secrets du dépôt (Settings → Secrets and variables → Actions). Je ne peux pas voir si

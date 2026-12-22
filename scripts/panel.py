@@ -26,7 +26,7 @@ WAITING = [
     "Answered 2026-10-20: every public download approved (\"we need all data possible\"); execution mode both"
     " (manual-web and API, labelled per lane); tiny live calibration orders: not yet; R263 runs once offline.",
     "Install PyTorch CPU and the Kronos-small weights (about 300 MB): R227 Kronos lane (PR #9).",
-    "Rotate the two Coinalyze API keys pasted into the old session's chat (`docs/OLD_SESSION_EDGES.md`, security note).",
+    "Rotate the two Coinalyze API keys pasted into the old session's chat (`docs/archive/OLD_SESSION_EDGES.md`, security note).",
     "Set the stake and max loss for gate 4 (`docs/GATES.md`; the lab only proposes 2% of trading capital per book and a"
     " stop at 25% of the stake).",
     "Review and integration: [current open PRs](https://github.com/SaikiK12/T/pulls); check each dependency and blocker.",

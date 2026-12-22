@@ -38,7 +38,7 @@
 - **Cheapest experiment:** recompute R498's maker saving with each unfilled order priced at its worst available quote
   at t0 + 60 min (or the last trade before it), and keep the invalid rows. Compare the mean saving with the original.
 - **Kill result:** the mean saving stays positive at 2x costs and keeps at least 80% of its original size.
-- **Value if true (assumed):** protects the December stake's net of €40-50 a year (`docs/reviews/december_decision_20261125.md:24`,
+- **Value if true (assumed):** protects the December stake's net of €40-50 a year (`docs/archive/december_decision_20261125.md:24`,
   "about **€40-50 a year**"); at €10,000 the same bias is worth €200-400 a year. Range €40-400 a year.
 - **Cost:** 6-8 hours (the per-order data is the cost).
 - **Overlap:** C1 partly (the KuCoin passive question). Not a duplicate: C1 asks about the saving, M1 asks whether the
@@ -154,7 +154,7 @@
 - **Hypothesis:** the research hours spent on the stake's card exceed the value of its net by a factor of at least 3 at
   stake size, and the factor falls below 1 at €10,000. **Opposite:** the value of the research is mostly in later stakes
   and cards, so the spend is justified.
-- **Why not known:** `docs/reviews/december_decision_20261125.md` line 22: "**On €2,000 that is about €65 a year.**" Line 24:
+- **Why not known:** `docs/archive/december_decision_20261125.md` line 22: "**On €2,000 that is about €65 a year.**" Line 24:
   "the figure is about **€40-50 a year**." `docs/reviews/self_review_20261130.md` line 82: "The December stake is €2,000."
   The lab does not record hours. The only proxy is git commit time (not hours).
 - **Mechanism:** value is linear in capital; research is roughly fixed in hours. So the break-even stake is a fixed number.

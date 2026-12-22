@@ -27,7 +27,7 @@ Counts for this table: 7 scored, 0 pending, 0 unscoreable.
 
 | # | Id | Event forecast | p written | Where written | Date | Outcome | Status |
 |---|----|----------------|-----------|---------------|------|---------|--------|
-| 8 | R510 | Early read of R509 passes | 0.60 | `docs/reviews/december_decision_20261125.md:66` "R510 0.60" | 2026-11-25 | pending | `rounds.csv:290` RUNNING, reads about 2026-12-20 (`STATUS.md:369`) |
+| 8 | R510 | Early read of R509 passes | 0.60 | `docs/archive/december_decision_20261125.md:66` "R510 0.60" | 2026-11-25 | pending | `rounds.csv:290` RUNNING, reads about 2026-12-20 (`STATUS.md:369`) |
 | 9 | R509 | Kraken + Hyperliquid carry passes the 90/180-day looks | 0.45 | `december_decision_20261125.md:66` "R509 0.45" | 2026-11-25 | pending | `rounds.csv:289` RUNNING |
 | 10 | R512 | Three-venue carry book passes the sequential monitor | 0.40 | `december_decision_20261125.md:66` "R512 0.40" | 2026-11-25 | pending | `rounds.csv:292` RUNNING |
 | 11 | R523 | Combined fast read R509 + R520 passes | 0.45 | `december_decision_20261125.md:66` "R523 0.45" | 2026-11-25 | pending | `rounds.csv:303` RUNNING |

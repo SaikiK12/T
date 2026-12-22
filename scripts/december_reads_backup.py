@@ -8,7 +8,7 @@ docs/reviews/december_reads/<RID>_<UTC date>.json, and only when its verdict dif
 read, so a file marks a look reached or a verdict changed. A short status of every read (dates and counts, no
 statistic) goes to docs/reviews/december_reads/status.json.
 
-Reads covered (dates from the scheduled check-ins and docs/reviews/repo_audit_plan_20261208.md, P0-6):
+Reads covered (dates from the scheduled check-ins and docs/archive/repo_audit_plan_20261208.md, P0-6):
 - R523 scripts/read_combined_gap_fast.py   (prints the count and the verdict only)    from 2026-12-13, 20 common days
 - R527 scripts/read_combined_gap3_fast.py  (prints the count and the verdict only)    from 2026-12-15, 20 common days
 - R527-30 scripts/read_gap3_fast_30d.py  (R527's 30-day look, addendum 2026-12-15)     from 2026-12-25, 30 common days
@@ -97,7 +97,7 @@ SCALE = ("Décision d'échelle au seuil du §1 : aller au-delà de la mise 1 dem
          "5 % par an après décroissance. Un PASS seul ne suffit pas.")
 
 # What each verdict means, in French for the owner, copied from the fixed mapping of
-# docs/reviews/december_decision_20261125.md §2 (written before any read). Keys: the rule, then PASS, FAIL, other.
+# docs/archive/december_decision_20261125.md §2 (written before any read). Keys: the rule, then PASS, FAIL, other.
 MAPPING_FR = {
     "R523": ("Kraken+HL et Deribit+HL combinés ; règle : NW t ≥ 3,0 et net cumulé > 0",
              "Proposer une mise sur Kraken + Hyperliquid seulement (pas de jambe Deribit).",
@@ -180,7 +180,7 @@ def lisezmoi(status, out=OUT):
              "(`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12-2026 à fin juillet "
              "2027 ; les regards complets de R509, R520 et R524 commencent en février).", "",
              "- **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 "
-             "(`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent "
+             "(`docs/archive/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent "
              "restent à toi.",
              "- **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son "
              "erreur type est d'environ 9,5 points par an (addendum 12-03b).",

@@ -1,0 +1,66 @@
+{
+ "folder": "data/cftc_tff",
+ "source": "https://www.cftc.gov/files/dea/history/ (fin_fut_txt_2006_2016.zip, then fut_fin_txt_YYYY.zip; Traders in Financial Futures, futures only, weekly)",
+ "recorded_utc": "2026-12-22T02:30:25Z",
+ "note": "Positions of Tuesday, public on Friday 15:30 New York time: a rule may use them from Saturday 00:00 UTC. First used by CAP1 (scripts/measure_arb_capital.py). data/ is not in git: refetch from the source.",
+ "files": 11,
+ "bytes": 8304429,
+ "combined_sha256": "bf4b6583b39040807aae85a24e24014887433850fa4a8321056ade7789398d7e",
+ "items": [
+  {
+   "path": "tff_2006_2016.zip",
+   "bytes": 3166765,
+   "sha256": "c3a8d01765133a24ce9c082de88933816497d06f1b03eec8c53750bdd818f14b"
+  },
+  {
+   "path": "tff_2017.zip",
+   "bytes": 395830,
+   "sha256": "e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5"
+  },
+  {
+   "path": "tff_2018.zip",
+   "bytes": 458570,
+   "sha256": "6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40"
+  },
+  {
+   "path": "tff_2019.zip",
+   "bytes": 454803,
+   "sha256": "631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661"
+  },
+  {
+   "path": "tff_2020.zip",
+   "bytes": 430721,
+   "sha256": "c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b"
+  },
+  {
+   "path": "tff_2021.zip",
+   "bytes": 466549,
+   "sha256": "5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a"
+  },
+  {
+   "path": "tff_2022.zip",
+   "bytes": 494559,
+   "sha256": "94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601"
+  },
+  {
+   "path": "tff_2023.zip",
+   "bytes": 506931,
+   "sha256": "43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a"
+  },
+  {
+   "path": "tff_2024.zip",
+   "bytes": 563591,
+   "sha256": "3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637"
+  },
+  {
+   "path": "tff_2025.zip",
+   "bytes": 627068,
+   "sha256": "2ea0cda6395f7dd6501c27422be3763e1f2f5b41b768cfd36b871f092a07d438"
+  },
+  {
+   "path": "tff_2026.zip",
+   "bytes": 739042,
+   "sha256": "98b01ef9b105354f5b9392a5ed391665baaead24a47fbb9eaad97a641be87ae2"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ Rebuilt 2026-11-14 05:02 UTC by `scripts/panel.py` at the end of each tick. Do n
 
 **Objective.** Net executable MEXC altcoin-perpetual strategies, followed by genuinely new prospective paper evidence. Independent research axes share the canonical methods queue, provenance and gates. Real-money decisions remain with the owner.
 
-## How we proceed (owner-approved direction, 2026-10-20: [DIRECTION](DIRECTION.md))
+## How we proceed (owner-approved direction, 2026-10-20: [DIRECTION](archive/DIRECTION.md))
 
 Configured workflow (actual completion is reported separately):
 1. `scripts/forward_all.sh` delegates to `scripts/orchestrate_forward.py` with the shared catalog in `lab/operations.py`: point-in-time recorders (MEXC funding and ticker, notices, unlock calendar), every forward paper lane, the lag report, this panel and the recorder digests.
@@ -17,7 +17,7 @@ Writers: fresh claims in [room #7](https://github.com/SaikiK12/T/issues/7) deter
 
 ## 1. The funnel
 
-Screen (gate 0, exploratory) → research on unseen days (gate 1) → execution on MEXC (gate 2, `go_real` here) → account risk (gate 3) → the owner (gate 4). Rules and dates: [GATES](GATES.md); what the critics found: [CRITIQUE](CRITIQUE.md).
+Screen (gate 0, exploratory) → research on unseen days (gate 1) → execution on MEXC (gate 2, `go_real` here) → account risk (gate 3) → the owner (gate 4). Rules and dates: [GATES](GATES.md); what the critics found: [CRITIQUE](archive/CRITIQUE.md).
 
 | stage | now |
 |---|---|
@@ -137,7 +137,7 @@ The canonical queue is [`registry/methods.csv`](../registry/methods.csv). This v
 
 - Answered 2026-10-20: every public download approved ("we need all data possible"); execution mode both (manual-web and API, labelled per lane); tiny live calibration orders: not yet; R263 runs once offline.
 - Install PyTorch CPU and the Kronos-small weights (about 300 MB): R227 Kronos lane (PR #9).
-- Rotate the two Coinalyze API keys pasted into the old session's chat (`docs/OLD_SESSION_EDGES.md`, security note).
+- Rotate the two Coinalyze API keys pasted into the old session's chat (`docs/archive/OLD_SESSION_EDGES.md`, security note).
 - Set the stake and max loss for gate 4 (`docs/GATES.md`; the lab only proposes 2% of trading capital per book and a stop at 25% of the stake).
 - Review and integration: [current open PRs](https://github.com/SaikiK12/T/pulls); check each dependency and blocker.
 
@@ -154,4 +154,4 @@ The canonical queue is [`registry/methods.csv`](../registry/methods.csv). This v
 | R488 | usdeflow_v1 | DONE | NULL | 2 |
 | R331 | confidence_v1 | REGISTERED | PENDING | 14 |
 
-Details: [MAP](archive/MAP.md), [EDGE_SCOREBOARD](archive/EDGE_SCOREBOARD.md), [canonical methods registry](../registry/methods.csv), [GATES](GATES.md), [CRITIQUE](CRITIQUE.md), [room #7](https://github.com/SaikiK12/T/issues/7).
+Details: [MAP](archive/MAP.md), [EDGE_SCOREBOARD](archive/EDGE_SCOREBOARD.md), [canonical methods registry](../registry/methods.csv), [GATES](GATES.md), [CRITIQUE](archive/CRITIQUE.md), [room #7](https://github.com/SaikiK12/T/issues/7).

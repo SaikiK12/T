@@ -78,7 +78,7 @@ Verdict: OK on most points, ERROR on two.
 
 - ERROR Q4-E1: R508 (Kraken + Hyperliquid) is not named. Its report (experiments/xfund_eea_v1/results/report.json) has
   window ["2025-11-17","2026-11-15"] (lines 4-5), 1x ann 24.28% (line 14), verdict PASS (line 108). So the same Kraken and
-  Hyperliquid legs were run through October and November 2026. docs/reviews/breakthrough_20261121.md:26 says "R508's
+  Hyperliquid legs were run through October and November 2026. docs/archive/breakthrough_20261121.md:26 says "R508's
   monthly return fell from 4.5% (January) to 0.9% (October)", so October 2026 of this exact book was read in monthly form.
   This pair is R525's kraken+hyperliquid and the December card A1 stake ("mise 1 : 2 000 €", STRATEGY_BOOK.md:55-57).
   The seen section must name it.
@@ -142,7 +142,7 @@ the R275 secondary), the R515 verdict beyond its report, and the Bitfinex progre
 
 ## Verified by me (the session), 2026-11-30, before any fetch inside the window
 - **Q4-E1 confirmed.** `experiments/xfund_eea_v1/results/report.json`: window ['2025-11-17', '2026-11-15'], verdict
-  PASS, primary n 343, ann_1x_pct 24.28. `docs/reviews/breakthrough_20261121.md:26` reads "R508's monthly return fell
+  PASS, primary n 343, ann_1x_pct 24.28. `docs/archive/breakthrough_20261121.md:26` reads "R508's monthly return fell
   from 4.5% (January) to 0.9% (October)". The PREREG's seen section left R508 out.
 - **Q4-E2 confirmed.** Both `xfund_kaster_v1` and `xfund_kokx_v1` reports hold a "2026" block; windows end 2026-11-15.
 - **Q4-E3 confirmed.** `experiments/deribitgap_v1/results/report.json`: verdict FAIL; primary n 1256, 1x −2.39%,
