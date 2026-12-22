@@ -542,7 +542,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (184)
+## Tools and everything else (185)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -561,6 +561,7 @@ line is the first line of the script's own docstring.
 - [`c_fetch_micro.py`](c_fetch_micro.py): Track C (microstructure) bulk downloader with a provenance manifest per dataset.
 - [`c_impl_leadlag.py`](c_impl_leadlag.py): R701 c_leadlag_v1 implementation, called by the frozen entry point scripts/c_run_leadlag.py as run(CONFIG, files, out, prereg_sha=..., limit=None).
 - [`c_impl_maker_lat.py`](c_impl_maker_lat.py): R700 c_maker_lat_v1 implementation, called by the frozen runner scripts/c_run_maker_lat.py as run(CONFIG, files, out, prereg_sha=..., limit=...).
+- [`c_impl_zerofee.py`](c_impl_zerofee.py): R702 c_zerofee_hedge_v1 implementation, called by the frozen runner scripts/c_run_zerofee.py as run(CONFIG, files, out, prereg_sha=..., live_dir=...).
 - [`c_lane_common.py`](c_lane_common.py): Shared guard rails for the Track C lane runners (R700 c_maker_lat_v1, R701 c_leadlag_v1, R702 c_zerofee_hedge_v1).
 - [`c_live_manifest.py`](c_live_manifest.py): Bookkeeping for the R702 c_zerofee_hedge_v1 live recording (data/c_live): the usable recorded hours under the PREREG's coverage rule, and the provenance manifest docs/provenance/c_live.json.
 - [`c_record_live.py`](c_record_live.py): Track C raw live recorder: every public websocket message from Binance USD-M, MEXC futures, Lighter and Hyperliquid, kept whole, each with the local receive time in nanoseconds and the venue's own ...
