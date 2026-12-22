@@ -316,7 +316,9 @@ not to add process.
      more power and can reject a story that a sign test cannot (L079).
    - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in
      a form valid under the null. A test dropped for a technical flaw is rebuilt, not removed (L121: R563 dropped its
-     momentum contrast, and my calls could not be told from 7-day momentum).
+     momentum contrast, and my calls could not be told from 7-day momentum). The same for a fitted rule or a formula, before its
+     cause is named: R565's calculation and CEQ3's option added nothing over a plain threshold and a straight line. The cause read
+     after a verdict is a hypothesis: it goes to fresh data the same day where there is any (L124).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
      once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
      test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader.
@@ -326,6 +328,8 @@ not to add process.
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
      A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
+     A closed or replaced contract keeps a last print nobody could sell at: a small-coin book also gives its yield without the
+     trades whose legs parted by more than half (L124).
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
      fix of R549 valued two normalised contracts at zero). Every harness that certifies a runner first returns an

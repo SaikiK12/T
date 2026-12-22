@@ -49,6 +49,9 @@
   - Kraken account 1.5x only at the EEA 5% maintenance, otherwise 1x;
   - Hyperliquid account at most 1.5x.
   - Checked on the real mixed account (cycle 11): worst intraday loss 4.4% of notional, against 59% room.
+- **Tightened 2026-12-22 (SLOT2, `docs/reviews/open_questions.md`): 1x on both accounts, every leg brought back to its size once a
+  week.** The 4.4% above was one day on one mixed account; over three and a half years of Binance + Hyperliquid a 1.5x account would
+  have been liquidated.
 - **Margin mode:** cross on both accounts, never isolated per leg (R280: isolated legs are liquidated by single-coin
   pumps even at 1x). Checked 2026-11-25: none of R508/R509's coins is isolated-only on Hyperliquid.
 - **Daily checks:**

@@ -11,6 +11,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L124 · 2026-12-22 · The cause I named for a PASS did not survive its first fresh coins
+- **What happened.** One night, five reads.
+  - R565 passed: carry thresholds computed each month beat the fixed rule, +1.86 bp a day on Kraken's pairs and +0.23 elsewhere
+    ([FINDINGS](../experiments/carry_band_v1/FINDINGS.md)). Afterwards a hand-set rule did as well, so I wrote that two plain habits
+    carried the gain. R568 tested those habits on 659 other coins the same morning: −0.14, t −0.2
+    ([FINDINGS](../experiments/carry_habits_v1/FINDINGS.md)). What remains is Kraken alone, five months of one regime.
+  - R567 (prices parted between venues) read +68 bp a day of trades at t 0.35, needing 2.07: gaps that stay open are often two
+    different tokens, or a contract being closed.
+  - CEQ3 met its rule and its story was wrong: the option formula added nothing over a straight line in the premium. The critic saw
+    it from one fact, a fitted value on the grid's edge in all 27 months.
+  - Two reads lost money or gained it on days when a contract was closed or replaced (ALPACA, FUN), booked at a last print nobody
+    could have sold at.
+  - In R569's plan I wrote "the fast rule trades less here". It trades 75% more on Kraken. I had carried over the sentence from the
+    other pairs.
+- **What surprised me.** Every verdict was right and every story beside it was wrong or half wrong: the calculation, the habits, the
+  option. The rule was frozen; the sentence that explained it was not.
+- **What I do differently.**
+  - A cause read after a verdict is a hypothesis with a number, and it goes to fresh data the same day if there is any (R568 cost
+    an hour).
+  - A rule with a formula or a fit is compared, before its cause is named, with the plainest version of the same idea.
+  - A fitted value on the edge of its grid is a finding: the shape is not what is working.
+  - A book of small coins gives its yield a second time without the trades whose two legs parted by more than half.
+- **Changes.** `CLAUDE.md`, step 4: the plain-rule line now covers fitted rules and formulas (L121, promoted by L124), and the line on
+  what a bar means names the last print of a closed contract.
+
 ## L123 · 2026-12-22 · The first PASS that frees money, and what its headline left out
 - **What happened.**
   - R510 passed at 30 days ([FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md)): 3.97 bp a day net on the Kraken +

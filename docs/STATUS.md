@@ -224,6 +224,25 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **22-12-2026 (nuit et matin), cinq lectures et ce qu'elles changent.** Chacune relue par un critique. Le cash paie 1,21 pb par
+  jour, soit 0,24 € sur 2 000 €.
+  - **R565 : PASS** ([FINDINGS](../experiments/carry_band_v1/FINDINGS.md)). Lire l'écart de funding plus vite ajoute 1,86 pb par jour sur
+    les paires de Kraken (mai à septembre 2026), 0,23 ailleurs. Sur la seule paire que le propriétaire peut tenir
+    (Kraken + Hyperliquid) : +0,5 pb, soit 0,10 € par jour, non établi (t 1,5). Un jour de retard en enlève la moitié.
+  - **R568 : NUL** ([FINDINGS](../experiments/carry_habits_v1/FINDINGS.md)). La même idée, réglée à la main, sur 659 autres monnaies :
+    −0,14 pb. L'avantage ne se généralise donc pas ; reste Kraken, à relire sur des mois neufs (R569).
+  - **R566, One Trading contre Bitstamp : NUL** : 0,90 pb par jour, sous le cash. One Trading a divisé son funding par deux le
+    24 septembre.
+  - **R567, prix qui s'écartent entre deux plateformes : NUL.** Les écarts qui durent cachent souvent deux jetons différents ou
+    un contrat qu'on ferme. La pire perte vaut 38 % d'une jambe.
+  - **5 paires au lieu de 20 :** +1,56 pb par jour à frais triples, sur 14 paires de plateformes sur 15 ; sur Kraken + Hyperliquid 8,9
+    contre 4,4. Le risque quotidien double. C'est la forme d'une mise, pas un nouvel avantage.
+  - **Kraken + Hyperliquid, mois par mois (règle fixe, 2x) :** 9,7 en février, 7,2 / 2,5 / 5,1 / 5,1 de mars à juin, puis 3,8 / 4,2 / 3,7
+    de juillet à septembre. La baisse s'est arrêtée en juillet, sur ces données.
+  - **Intérêt sur la marge (Kraken, ouvert en Europe le 16 décembre) :** au plus 0,12 € par jour sur 2 000 €, et c'est un prêt à Kraken.
+  - **AMF, depuis le 3 décembre :** levier 10 pour les perpétuels crypto d'une plateforme européenne agréée, 2 ailleurs.
+  - Bitstamp contre Hyperliquid : rien. One Trading contre Hyperliquid : à la hauteur du cash, à surveiller.
+  - Rangement : `docs/reviews/` passe de 97 à 44 entrées, le reste est dans `docs/archive/`.
 - **22-12-2026, R510 : PASS, la première lecture qui libère la mise 1** (Kraken + Hyperliquid, 30 jours, du 20-11 au
   19-12 ; [FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md), relu par un critique).
   - **Rendement mesuré, à 1x :** 3,97 pb par jour net, soit 0,79 € par jour sur 2 000 € (cash : 1,13 pb, 0,23 €). Une fois la
@@ -789,6 +808,7 @@
 | 2027-04-20 / 04-21 | Second looks (PASS or FAIL) of R278, R279, R294 |
 | 2027-05-03 / 05-10 | Second looks of R390 and R440 |
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |
+| **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5) |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |
