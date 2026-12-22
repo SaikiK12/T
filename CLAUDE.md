@@ -147,8 +147,17 @@ not to add process.
        families first) are worked on directly, not only mentioned.
      - Precision is the output of reflection, not its opposite.
 8. **Access is the owner's.** Every venue is in scope for research. Money rules (AGENTS.md) are unchanged.
-9. **Work continuously.** The scheduled task (every 3 h 30, owner 2026-12-22) is one chain cycle per wake, and each cycle ends with a finished
-   increment. A written reflection that changes how I approach a subject is an increment, and it is the default.
+9. **Work continuously, at full load** (owner 2026-12-22: "t'es obligé de plus bosser, j'ai trop de tokens, il faut les
+   dépenser en recherche… trouver des formules mathématiques, des équations… avoir plus de data… tous tes next steps
+   doivent être faits"; then "ça doit être fait tout le temps"). The scheduled task (every 3 h 30) is one chain cycle
+   per wake, and a cycle runs several lanes at once, not one:
+   - two or three questions of the register taken to a decision;
+   - one **formula**: derived from the venue's rule or read in a paper, written with its units, then checked on data;
+   - one data set fetched or extended (free sources; a paid one waits for the owner);
+   - a room of Haiku readers, scouts and critics running beside them;
+   - one item of repo order.
+   It ends when nothing useful is left that does not wait for a date, a paid file or the owner. More tokens buy more
+   questions decided, never more tries at the same one: the frozen-test rules and the trial count do not loosen.
 10. **Self-improve for real.** When the owner corrects me, the correction becomes a rule here in the same turn.
 11. **Reflect more than I produce** (2026-11-24). Spend most of each cycle on global reflection about how I approach
     the subject: the mechanism, the barrier, what I am missing, how I approached the last subject. Busyness (tools,

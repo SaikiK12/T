@@ -18,6 +18,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`bitfinex`](bitfinex.py): Bitfinex public clients for forward carry lanes: USDt-margined perpetuals (`t<BASE>F0:USTF0`), no key.
 - [`capital`](capital.py): Capital accounting for segregated, unrebalanced spot and carry sleeves.
 - [`carry`](carry.py): Funding carry: short the perpetual and hold the same coin spot, so price moves cancel and the position collects the funding that longs pay shorts, minus changes in the perp-spot basis and the cost ...
+- [`carry_band`](carry_band.py): Entry and exit thresholds of a carry pair from its costs and the dynamics of its spread, instead of fixed rates.
 - [`carry_control`](carry_control.py): Finite-deadline conditional carry control; no forecast calibration or orders.
 - [`carry_execution`](carry_execution.py): Conditional depth sweeps and segregated linear-perp cash accounting.
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
