@@ -57,6 +57,31 @@ def walk(sharpe, vol, n=4000, years=30, D=0.10, targets=(0.10, 0.05), split=0.8,
     return float(passed.mean()), float(paid.mean()), float(t.mean() / 252)
 
 
+def replay(daily, scale=1.0, n=4000, years=6, D=0.10, stop=0.05, targets=(0.10, 0.05), split=0.8, cycle=10, block=5, seed=0):
+    """A ticket played with a book's own daily returns (a numpy array, drawn in blocks of `block` days), times `scale`: chance of passing, rewards in
+    total as a share of the account, count of rewards, years in the phases, share of accounts lost by the end. A day at or below -`stop` ends it."""
+    g = np.random.default_rng(seed)
+    k = 252 * years // block
+    r = scale * daily[(g.integers(0, len(daily) - block + 1, (n, k))[:, :, None] + np.arange(block)).reshape(n, -1)]
+    x, ph, paid, count, since, t = np.zeros(n), np.zeros(n, int), np.zeros(n), np.zeros(n, int), np.zeros(n, int), np.zeros(n)
+    T, passed = np.array([*targets, np.inf, np.inf]), np.zeros(n, bool)
+    for d in range(r.shape[1]):
+        on = ph < 3
+        t += ph < 2
+        x += np.where(on, r[:, d], 0)
+        ph[on & ((x <= -D) | (r[:, d] <= -stop))] = 3
+        up = (ph < 2) & (x >= T[ph])
+        passed |= up & (ph == 1)
+        ph[up] += 1
+        x[up], since[up] = 0, 0
+        since += ph == 2
+        pay = (ph == 2) & (since >= cycle) & (x >= 0.002)
+        paid[pay] += split * x[pay]
+        count[pay] += 1
+        x[pay], since[pay] = 0, 0
+    return float(passed.mean()), float(paid.mean()), float(count.mean()), float(t.mean() / 252), float((ph == 3).mean())
+
+
 def simulate(c, m=2.0, r=1.0, per_day=1, edge=0.0, n=20000, days=520, D=10.0, daily=5.0, targets=(10.0, 5.0),
              split=0.8, cycle=10, seed=0):
     """Per ticket: passed both phases, rewards (in % of the account, before refusal), count, trading days used.

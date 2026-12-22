@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (69)
+## Fetch: download archives and public history (70)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
@@ -41,6 +41,7 @@ line is the first line of the script's own docstring.
 - [`fetch_hip3list.py`](fetch_hip3list.py): Inputs for R517 hip3list_v1: funding and 4-hour candles of every HIP-3 market whose ticker is listed on two or more HIP-3 dexes.
 - [`fetch_hip3other.py`](fetch_hip3other.py): Inputs for R476 hip3other_v1: R475's frozen rule on the US-stock perps of every other HIP-3 deployer.
 - [`fetch_hip3stock.py`](fetch_hip3stock.py): Inputs for R475 hip3stock_v1 (short trade.xyz US-stock perps with high trailing funding, long the stock).
+- [`fetch_histdata.py`](fetch_histdata.py): Free one-minute bid quotes from HistData.com (currencies, metals, twelve indices; New York clock with daylight saving, no volume), through the site's own download form, one file at a time with a ...
 - [`fetch_hl_vaults.py`](fetch_hl_vaults.py): Hyperliquid user-vault histories for M466 (vault persistence; edge map family F4).
 - [`fetch_hlp.py`](fetch_hlp.py): Hyperliquid's HLP vault (the exchange's community liquidity vault: market making, liquidations, a share of fees), measured from its public history (POST api.hyperliquid.xyz/info, vaultDetails, no ...
 - [`fetch_hyperliquid_history.py`](fetch_hyperliquid_history.py): Hyperliquid public history for every listed perp (POST api.hyperliquid.xyz/info, no keys): hourly funding with premium since 2023-05 (500 rows per call, paged), daily candles over the full ...

@@ -140,3 +140,18 @@ Haiku; "page" is the venue's page as the scout read it, "press" anything else. N
 - **Rows of December 2026 came back** on calls without a bound (OKX, Backpack, Bitget, Gate, Crypto.com). Both scouts say they did not use or keep them.
 - **Next:** the X-Perps contract page and its history endpoint, and Coinbase's EU contract terms, on the venue's own page.
 
+## Settled on the venues' own pages (read by me in the browser, 2026-12-22, 12:30 UTC)
+
+| Venue | What its page says | Short's pay at zero premium |
+|---|---|---|
+| **Coinbase, Europe** | [Launch note](https://www.coinbase.com/blog/futures-contracts-europe), 9 March 2026: "26 European countries, including Germany, France, and Netherlands", through its MiFID entity, crypto and equity index futures, 10x at most. [Contract page](https://help.coinbase.com/en-gb/coinbase/derivatives/us-perpetual-futures-overview): the same contracts as in the US, expiry 20 December 2030, funding every hour = 0.75 × (average of 20 premiums ÷ 24) + 0.25 × the last rate. **No interest term.** Fees "as low as 0.02% per contract", clearing and exchange fees on top (0.12 $ a contract, M488) | **0** |
+| Coinbase, global (the old Deribit rule) | [Funding page](https://help.coinbase.com/en-gb/coinbase/derivatives/global-derivatives-funding): the premium, less a dead zone of ±0.025% per 8 hours, no interest term | 0 |
+| **OKX, Europe** | [X-Perps guide](https://www.okx.com/en-gb/help/x-perps-guide), 18 December 2026: "a funding fee mechanism identical to that used for perpetual futures", three times a day, five-year expiry. So the interest term applies | 3.00 bp a day |
+| OKX, Europe, shares and metals | [Page](https://www.okx.com/help/how-do-stock-and-commodity-x-perps-work): 13 markets (7 US shares, SPY, QQQ, gold, silver, two oils), up to 10x, sold by OKX Europe Markets Ltd (Malta). The text speaks of the premium only | not stated |
+
+- **Coinbase Europe is a venue without a floor that names France, like Kraken.** The lab had met it on 7 November (`registry/methods.csv` M488): fees 2 bp + 0.12 $ a
+  contract a side, and a carry against **Kraken** negative in all four arms over 28 days (R424). Two venues without a floor were compared with each other; it was never put
+  against a venue that pays the floor. Kraken already holds that place in the lab's book with lower fees and more coins, so a second one is worth little: a spare
+  if Kraken's access fails, not a new yield. No new row.
+- The conflict on OKX ("no funding" on a second page) was about another entity; the Europe guide is plain.
+- Still not read: D2X, and Robinhood's formula (none published).

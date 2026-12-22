@@ -22,7 +22,8 @@ lab has no confirmed edge that fits, so no ticket is recommended.** A critic red
 - **The firm amplifies an edge, it does not make one.** The 2-Step has no time limit and its floor is fixed, so for a slow book of Sharpe S after costs
   and yearly volatility v the ticket depends only on lambda = 2S ÷ v. One phase is passed with probability (1 − e^(−lambda D)) ÷ (1 − e^(−lambda (D+T))),
   and a funded account pays 80% × (e^(lambda D) − 1) ÷ lambda before it is lost, which it always ends up being. Daily steps
-  (`walk` in the script) give the same chances of passing and slightly higher rewards, in brackets:
+  (`walk` in the script) give the same chances of passing and slightly higher rewards, in brackets (profits waiting for the next reward serve as a
+  cushion, and a daily look misses some losses):
 
   | Sharpe, volatility | Passed | Years in the phases | Rewards of one ticket over its whole life, % of the account |
   |---|---|---|---|
@@ -81,7 +82,9 @@ limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
   costs) has a Sharpe of 0.41 since 2013 (t 1.5) and 1.28 before. **After FTMO's nights: −0.27 since 2013.**
 - So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 0.7 on EURUSD, 1.4 on gold, or 0.12 to 0.24 of Sharpe
   for one trade a day. That is where an edge would have to be, and the lab's same-day tests on indices are weak so far (R528: +0.78 bp a day after 1 bp of
-  cost, t 0.8). **Next (PROP3 in the register):** the published same-day trend on US indices, on minute bars the lab does not hold.
+  cost, t 0.8). **Next (PROP3, R572):** a published same-day trend on indices. Free minute
+  quotes exist (HistData.com), the published years reproduce (M587), and the months after the paper are read once, by a frozen test. `replay` in the script plays a
+  ticket with a book's own daily results.
 
 ## The page of 2026-10-20
 
