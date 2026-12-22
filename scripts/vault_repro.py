@@ -259,6 +259,68 @@ def ekill_table(daily, tb, delta_bp=0.62):
     return pd.DataFrame(rows)
 
 
+HL_POOL = ROOT / "data" / "allvenue_funding" / "hyperliquid"
+R449_DAILY = ROOT / "experiments" / "jlphedge_v1" / "results" / "gate0" / "daily.csv"
+
+
+def hl_daily(coin):
+    """Hyperliquid daily close (bar opened at D 00:00 UTC closes day D) and the funding a short receives on day D
+    (sum of hourly rates stamped in D), both cut at LAST."""
+    b = pd.read_parquet(HL_POOL / "bars" / f"{coin}.parquet")
+    close = pd.Series(b.close.values, index=pd.to_datetime(b.t, unit="ms").dt.normalize())
+    f = pd.read_parquet(HL_POOL / "funding" / f"{coin}.parquet")
+    fd = pd.Series(f.rate_per_hour.values * f.interval_h.values, index=pd.to_datetime(f.t, unit="ms").dt.normalize())
+    fd = fd.groupby(level=0).sum()
+    return close[close.index <= LAST], fd[fd.index <= LAST]
+
+
+def hedged_book(pool_r, coins, window=60, min_obs=40, hedge_cost=6e-4, pool_rt=0.003, cmult=1.0):
+    """Independent re-implementation of R449's idea (not its code): pool token short the perps on Hyperliquid with
+    rolling OLS slopes on the previous `window` days (clipped 0-1), margin 1:1, so capital = 1 + sum(beta)."""
+    px = pd.DataFrame({c: hl_daily(c)[0] for c in coins})
+    fu = pd.DataFrame({c: hl_daily(c)[1] for c in coins})
+    r = px.pct_change()
+    df = pd.concat([pool_r.rename("pool"), r], axis=1).dropna()
+    days, out, prev = df.index, [], np.zeros(len(coins))
+    for k in range(len(days)):
+        hist = df.iloc[max(0, k - window):k]
+        if len(hist) < min_obs:
+            continue
+        X, y = hist[coins].values, hist["pool"].values
+        X1 = np.column_stack([np.ones(len(X)), X])
+        beta = np.clip(np.linalg.lstsq(X1, y, rcond=None)[0][1:], 0.0, 1.0)
+        d = days[k]
+        row = df.iloc[k]
+        fund = np.array([fu[c].get(d, 0.0) for c in coins])
+        cost = cmult * (hedge_cost * np.abs(beta - prev).sum() + pool_rt / 365.0)
+        cap = 1.0 + beta.sum()
+        net = (row["pool"] - beta @ row[coins].values + beta @ fund - cost) / cap
+        out.append({"day": d, "net": net, "pool": row["pool"] / cap, "hedge": -(beta @ row[coins].values) / cap,
+                    "funding": (beta @ fund) / cap, "capital": cap})
+        prev = beta
+    return pd.DataFrame(out).set_index("day")
+
+
+def hedged_table(daily, tb):
+    lab = pd.read_csv(R449_DAILY, parse_dates=["day"])
+    rows = []
+    for book, name, coins in (("G", "GM ETH-USDC", ["ETH"]), ("J", "JLP", ["SOL", "ETH", "BTC"])):
+        mine = hedged_book(daily[name], coins)
+        mine.to_csv(OUT / f"hedged_{book}.csv")
+        theirs = lab[lab.book == book].set_index("day")
+        for wname, (lo, hi) in (("2026 to 11-10", ("2026-01-01", "2026-11-10")), ("12m to 2026-09-30", ("2025-10-01", "2026-09-30")),
+                                ("all", ("2000-01-01", "2026-11-10"))):
+            m = mine[(mine.index >= lo) & (mine.index <= hi)].net
+            t = theirs[(theirs.index >= lo) & (theirs.index <= hi)].net
+            j = pd.concat([m.rename("m"), t.rename("t")], axis=1).dropna()
+            rows.append({"book": f"{book} {name} hedged", "window": wname, "days_mine": len(m), "days_lab": len(t),
+                         "mine_bp_day": 1e4 * m.mean(), "lab_bp_day": 1e4 * t.mean(), "common_days": len(j),
+                         "daily_corr": j.m.corr(j.t), "mean_abs_diff_bp": 1e4 * (j.m - j.t).abs().mean(),
+                         "mine_excess_bp": 1e4 * (m - tb.reindex(m.index)).mean(),
+                         "mine_nw_t_excess": stats.newey_west_t((m - tb.reindex(m.index)).values, 10)[2]})
+    return pd.DataFrame(rows)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     q, tb = tbill()
@@ -462,6 +524,10 @@ def main():
     mix.to_csv(OUT / "mix_llp_carry.csv", index=False)
     with pd.option_context("display.width", 250, "display.float_format", "{:.2f}".format):
         print(mix.to_string(index=False))
+    hg = hedged_table(daily, tb)
+    hg.to_csv(OUT / "hedged_vs_r449.csv", index=False)
+    with pd.option_context("display.width", 250, "display.float_format", "{:.3f}".format):
+        print(hg.to_string(index=False))
     ek = ekill_table(daily, tb)
     ek.to_csv(OUT / "ekill_llp.csv", index=False)
     print(ek.to_string(index=False))

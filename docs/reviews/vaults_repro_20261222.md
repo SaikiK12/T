@@ -6,7 +6,8 @@ VAULTS unit, wave 2 of campaign 1. Branch `kiro/w2-vaults`. The lab's claim (`do
 ranks a tail-sized HLP/LLP deposit with an e-process kill rule as bet #2.
 
 **Verdict: CONFIRMED in sample.** From fresh API pulls, HLP earned 2.88 bp a day over 2026 to 11-10 (lab: 2.94).
-LLP earned 2.99 over 2026 to 11-09 (lab: 2.99; 3.01 to 11-10). Half of each earned 2.93 (lab: 2.97). The excess over the T-bill is about 1.9 bp a day, not 3.
+LLP earned 2.99 over 2026 to 11-09 (lab: 2.99; 3.01 to 11-10). Half of each earned 2.93 (lab: 2.97). R449's hedged
+pool books also reproduce: GM ETH-USDC earned 1.87 (lab 1.96) and JLP 1.52 (lab 1.53). The excess over the T-bill is about 1.9 bp a day, not 3.
 After a haircut for drains and venue failure, the expected excess is about 1.1-1.5 bp a day in the low and middle
 scenarios. That is about 158-183 € a year on 2,000 € and 4,190-4,820 € on 50,000 €, T-bill included. The 1-in-20-year
 loss is either about 0.5% (a bad market year) or 38-50% (a drain), depending on a hazard nobody has measured.
@@ -57,6 +58,22 @@ Code: `scripts/fetch_vault_nav.py` (fetch), `scripts/vault_repro.py` (every numb
 | LLP, 12 months to 2026-09-30 | 2.19 | 2.19 | none |
 | HLP, 12 months to 2026-09-30 | 4.50 (fortnights spread over days) | 4.65 (steps booked on their end day) | booking convention |
 
+**R449's hedged pool books, re-implemented independently** (`hedged_vs_r449.csv`). The pool token is short the perps on
+Hyperliquid, with rolling 60-day OLS slopes clipped to 0-1 and margin 1:1. Costs: 6 bp per unit of hedge traded and
+30 bp a year of pool round trip. Prices: DefiLlama pool prices and the pool's Hyperliquid daily bars and hourly
+funding (`data/allvenue_funding/hyperliquid`, cut at 11-10).
+
+| Book | Window | Lab (R449 `daily.csv`) | This unit | Daily corr with the lab's book | Excess over T-bill (NW t) |
+|---|---|---|---|---|---|
+| G: GM ETH-USDC hedged with ETH | 2026 to 11-10 | 1.96 bp/day | **1.87** | 0.998 | 0.82 (1.42) |
+| G | 12 m to 2026-09-30 | 1.78 | 1.69 | 0.998 | 0.66 (1.02) |
+| J: JLP hedged with SOL, ETH, BTC | 2026 to 11-10 | 1.53 | **1.52** | 0.995 | 0.48 (1.46) |
+| J | 12 m to 2026-09-30 | 1.40 | 1.41 | 0.996 | 0.38 (1.09) |
+
+Both are CONFIRMED within 0.1 bp a day. The small gap on G comes from R449's span and age rules for its regression
+(`scripts/run_jlphedge.py:51-53`), which this version does not copy. In 2026 the hedged pools beat cash by 0.5-0.8 bp a
+day, and neither excess is distinguishable from zero.
+
 The stub the lab left unchecked is real in HLP's own data: the `month` window shows the +$2.24M step between 11-08
 15:58 and 23:17 UTC (`hlp_steps.csv`, `run_log.txt`).
 
@@ -84,8 +101,7 @@ All windows, the per-year rows and gDAI are in `summary.csv`.
 - HLP's time under water is long even at 14-day resolution: 154 days from the 2026-04-15 dip. A 14-day step nets
   losses inside it against gains, so its drawdowns are lower bounds.
 - **The pool tokens are market books, not yields.** JLP, GM and MLP hold SOL, ETH and BTC, and lost 20-46% from peak in
-  2025-26. R449's hedged books (1.51 and 1.97 bp a day in 2026) were not reproduced here: that needs the Hyperliquid
-  hedge legs.
+  2025-26. Hedged, they earn 1.5-1.9 bp a day (§2).
 
 ### Tails on the named days (bp; HLP on the 14-day step that contains the day)
 | Vault | 2025-03-26 (JELLY) | 2025-10-10 | 2025-10-11 | 2026-02-03 | 2026-02-05 |
@@ -245,7 +261,6 @@ Mars, Aftermath, Wasabi, Ostium and Drift. Two took a large share of depositors'
   2026-10-11 is not public in the API.
 - GM, MLP and GLP against a second source. gDAI's two −35%/−18% level shifts: real or a DefiLlama artifact. An
   on-chain `convertToAssets` check failed: arb1.arbitrum.io keeps no historical state, and publicnode returned 403.
-- R449's hedged books.
 - GLV, ALP, OLP, Drift and MegaVault NAV histories.
 - Venue terms for France (HL terms 403; Jupiter and GMX not read). GMX fees (docs 404). HL's withdrawal fee.
 - The hazard of a drain: no pool-year denominator exists, so the scenarios are assumptions.
