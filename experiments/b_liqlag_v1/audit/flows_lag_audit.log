@@ -1,0 +1,52 @@
+== K 0.1
+binance-futures {'events': 238, 'late': 0, 'actionable': 238}
+  binance-futures->bybit d1: tradeable 124 stale 0 no_bars 114 days 40
+  binance-futures->bybit d5: tradeable 124 stale 0 no_bars 114 days 40
+  binance-futures->okex-swap d1: tradeable 234 stale 0 no_bars 4 days 41
+  binance-futures->okex-swap d5: tradeable 234 stale 0 no_bars 4 days 41
+bybit {'events': 2473, 'late': 217, 'actionable': 2256}
+  bybit->binance-futures d1: tradeable 2256 stale 0 no_bars 0 days 54
+  bybit->binance-futures d5: tradeable 2256 stale 0 no_bars 0 days 54
+  bybit->okex-swap d1: tradeable 2247 stale 9 no_bars 0 days 54
+  bybit->okex-swap d5: tradeable 2247 stale 9 no_bars 0 days 54
+okex-swap {'events': 2704, 'late': 324, 'actionable': 2380}
+  okex-swap->binance-futures d1: tradeable 2379 stale 1 no_bars 0 days 53
+  okex-swap->binance-futures d5: tradeable 2379 stale 1 no_bars 0 days 53
+  okex-swap->bybit d1: tradeable 2125 stale 1 no_bars 254 days 53
+  okex-swap->bybit d5: tradeable 2125 stale 1 no_bars 254 days 53
+  pooled tradeable d1: 9365
+  pooled tradeable d5: 9365
+== K 1.0
+binance-futures {'events': 8, 'late': 0, 'actionable': 8}
+  binance-futures->bybit d1: tradeable 2 stale 0 no_bars 6 days 2
+  binance-futures->bybit d5: tradeable 2 stale 0 no_bars 6 days 2
+  binance-futures->okex-swap d1: tradeable 8 stale 0 no_bars 0 days 3
+  binance-futures->okex-swap d5: tradeable 8 stale 0 no_bars 0 days 3
+bybit {'events': 425, 'late': 66, 'actionable': 359}
+  bybit->binance-futures d1: tradeable 359 stale 0 no_bars 0 days 50
+  bybit->binance-futures d5: tradeable 359 stale 0 no_bars 0 days 50
+  bybit->okex-swap d1: tradeable 358 stale 1 no_bars 0 days 50
+  bybit->okex-swap d5: tradeable 358 stale 1 no_bars 0 days 50
+okex-swap {'events': 337, 'late': 86, 'actionable': 251}
+  okex-swap->binance-futures d1: tradeable 251 stale 0 no_bars 0 days 49
+  okex-swap->binance-futures d5: tradeable 251 stale 0 no_bars 0 days 49
+  okex-swap->bybit d1: tradeable 213 stale 0 no_bars 38 days 49
+  okex-swap->bybit d5: tradeable 213 stale 0 no_bars 38 days 49
+  pooled tradeable d1: 1191
+  pooled tradeable d5: 1191
+== print lag local - exchange (ms) per venue-year: n, min, share<0, p1, p5, p50
+binance-futures 2021 193245 5 0.0 8 9 12
+binance-futures 2022 41633 2 0.0 5 7 16
+binance-futures 2023 28001 2 0.0 4 4 8
+binance-futures 2024 57246 2 0.0 3 4 6
+binance-futures 2025 25313 3 0.0 4 5 7
+bybit 2021 44321 58 0.0 190 572 23083
+bybit 2022 12612 50 0.0 64 92 517
+bybit 2023 9676 50 0.0 83 158 700
+bybit 2024 18773 39 0.0 41 42 342
+bybit 2025 27727 37 0.0 42 43 201
+okex-swap 2021 91111 222 0.0 1081 1834 2815563
+okex-swap 2022 20953 122 0.0 887 1837 13724
+okex-swap 2023 9580 43 0.0 76 101 250
+okex-swap 2024 28431 153 0.0 280 379 746
+okex-swap 2025 13410 138 0.0 272 402 806

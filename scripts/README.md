@@ -12,6 +12,7 @@ line is the first line of the script's own docstring.
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
+- [`fetch_binance_klines_1m.py`](fetch_binance_klines_1m.py): Track B ETF fixing-hour data: Binance 1-minute klines for BTCUSDT and ETHUSDT, USD-M perp and spot.
 - [`fetch_binance_options.py`](fetch_binance_options.py): Binance European options history from data.binance.vision (docs/AUCTION_AND_FLOW.md): the only free archive of option positioning the lab has found, for gamma, delta, vanna and charm exposure ...
 - [`fetch_binance_recent.py`](fetch_binance_recent.py): Binance USD-M hourly klines past the archive's end (lab.data.END, 2026-09-30) for named perps.
 - [`fetch_bitfinex_history.py`](fetch_bitfinex_history.py): Bitfinex USDt-margined perpetuals (the `F0` pairs): hourly trade candles and the funding rate of every 8 h event.
@@ -66,6 +67,7 @@ line is the first line of the script's own docstring.
 - [`fetch_settlehop_1m.py`](fetch_settlehop_1m.py): R356's minute bars around R354's primary hops: Binance and Lighter 1-minute bars from T - 2 h to T + 1 h.
 - [`fetch_settlelit_1m.py`](fetch_settlelit_1m.py): R363's Lighter minutes around R354's settlement hops: Lighter 1-minute candles from T - 10 min to T + 10 min.
 - [`fetch_spot.py`](fetch_spot.py): Binance spot hourly klines from data.binance.vision for every perp with a USDT spot pair (data/spot_pairs.json, 481 pairs): the spot leg for carry and basis lanes (M047, C09).
+- [`fetch_tardis_free.py`](fetch_tardis_free.py): Track B forced-flow data: Tardis free first-of-month liquidation prints and 100 ms trade bars (no key).
 - [`fetch_tltcarry.py`](fetch_tltcarry.py): Inputs for R474 tltcarry_fwd (short xyz:TLT, long iShares $ Treasury Bond 20+yr UCITS ETF).
 - [`fetch_tlteom.py`](fetch_tlteom.py): Inputs for R473 tlteom_v1 (the end-of-month Treasury rally on TLT, Hartley and Schwarz).
 - [`fetch_tradfi_perps.py`](fetch_tradfi_perps.py): Binance USD-M TradFi perpetuals, 1-minute klines from the public archive (data.binance.vision), every file checked against its published SHA-256.
@@ -182,6 +184,9 @@ line is the first line of the script's own docstring.
 - [`run_atlas.py`](run_atlas.py): atlas_v1 (R185): the gross-edge atlas, as set out in experiments/atlas_v1/PREREG.md.
 - [`run_atlas_tape.py`](run_atlas_tape.py): R386 atlas_tape_v1: one large gate-0 screen of short-horizon conditional forward returns on the recorded tape-scale data.
 - [`run_auction.py`](run_auction.py): auction_v1 (R290): auction-market levels on 1-minute bars of the BTC, ETH and SOL perps, from real session anchors and from placebo clocks, as set out in experiments/auction_v1/PREREG.md (M305, ...
+- [`run_b_etffix.py`](run_b_etffix.py): R651 b_etffix_v1: the US spot-ETF fixing hour (15:00-16:00 New York) on Binance USDT-M BTC and ETH perps.
+- [`run_b_liqflow.py`](run_b_liqflow.py): R650 b_liqflow_v1: fade a burst of forced-liquidation prints with a passive limit order posted 1-10 s after it.
+- [`run_b_liqlag.py`](run_b_liqlag.py): R652 b_liqlag_v1: follow a forced-liquidation burst on venue A with a taker order on the same coin on venue B.
 - [`run_battery.py`](run_battery.py): Run the battery_v1 lane for one walk-forward fold, as set out in experiments/battery_v1/PREREG.md.
 - [`run_boroslock.py`](run_boroslock.py): R412 boroslock_v1 (M480, item 97): does a Boros funding-rate lock deliver the APR it locked? A historical fidelity audit of matured BTC/ETH single-venue markets on Binance and Hyperliquid, as set ...
 - [`run_borrow_carry.py`](run_borrow_carry.py): R557 borrow_carry_v1 (experiments/borrow_carry_v1/PREREG.md): borrow-financed carry (AL2 a) and its reverse (AL2 b), measured by year on held funding and the Aave v3 / Bitfinex borrow series.

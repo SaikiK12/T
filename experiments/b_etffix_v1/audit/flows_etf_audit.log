@@ -1,0 +1,16 @@
+BTC um trade 676 2024-01-11 2026-09-30 {'fix_long': 676, 'fix_chase': 676, 'post_rev': 675}
+BTC um p1 312 2024-01-13 2026-09-27 {'fix_long': 312, 'fix_chase': 312, 'post_rev': 312}
+BTC um early 6 2024-07-03 2025-12-24 {'fix_long': 6, 'fix_chase': 6, 'post_rev': 6}
+BTC um p2 255 2023-01-03 2024-01-10 {'fix_long': 255, 'fix_chase': 255, 'post_rev': 255}
+BTC spot trade 676 2024-01-11 2026-09-30 {'fix_long': 676, 'fix_chase': 676, 'post_rev': 676}
+BTC spot p1 312 2024-01-13 2026-09-27 {'fix_long': 312, 'fix_chase': 312, 'post_rev': 312}
+BTC spot early 6 2024-07-03 2025-12-24 {'fix_long': 6, 'fix_chase': 6, 'post_rev': 6}
+BTC spot p2 255 2023-01-03 2024-01-10 {'fix_long': 255, 'fix_chase': 255, 'post_rev': 255}
+ETH um trade 545 2024-07-23 2026-09-30 {'fix_long': 545, 'fix_chase': 545, 'post_rev': 544}
+ETH um p1 250 2024-07-27 2026-09-27 {'fix_long': 250, 'fix_chase': 250, 'post_rev': 250}
+ETH um early 5 2024-11-29 2025-12-24 {'fix_long': 5, 'fix_chase': 5, 'post_rev': 5}
+ETH um p2 386 2023-01-03 2024-07-22 {'fix_long': 386, 'fix_chase': 386, 'post_rev': 386}
+ETH spot trade 545 2024-07-23 2026-09-30 {'fix_long': 545, 'fix_chase': 545, 'post_rev': 545}
+ETH spot p1 250 2024-07-27 2026-09-27 {'fix_long': 250, 'fix_chase': 250, 'post_rev': 250}
+ETH spot early 5 2024-11-29 2025-12-24 {'fix_long': 5, 'fix_chase': 5, 'post_rev': 5}
+ETH spot p2 386 2023-01-03 2024-07-22 {'fix_long': 386, 'fix_chase': 386, 'post_rev': 386}
