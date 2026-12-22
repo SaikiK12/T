@@ -45,6 +45,10 @@ chain below.
 - "Tu t'es fixé dans la tête d'être régulier et pas d'avoir des gros gains pour des p'tites pertes… tu dois quand même
   essayer de prédire." Then: "Prédire les absorptions et jeux de ping-pong jusqu'à quitter cette plage, c'est un pari
   mais avec un coup de boost de bonne info." (2026-12-16; rule 17)
+- "Trouve plus de marchés… t'es maintenant un orchestrateur, tu lances Opus… reprends les quants ou aussi les chartistes mais avec un
+  meilleur mindset… imaginons tu vois la courbe : tu te poses pas de questions, si elle changeait ça donnerait quoi, quelle formule,
+  est-ce que ça passerait sur d'autres ?… lis des livres sur différentes pensées ou même la psyché humaine et vois quelle influence
+  ça aura." (2026-12-22; rules 3 and 18)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -96,6 +100,10 @@ not to add process.
    claim that moves money or a rule against the page, and decide. "Rien ne dépend de moi": the judgment stays mine.
    A Haiku critic reads every reflection page before it reaches the owner. Twice it found errors I had missed, all
    in the direction of a cleaner story (L051, L053).
+   **Opus lanes for the work that needs judgment** (owner 2026-12-22: "t'es maintenant un orchestrateur, tu lances Opus"; this
+   supersedes "toujours Haiku" for them): whole books, looking at charts, inventing, transferring a formula to another market.
+   Haiku keeps the lookups and the critics. Each Opus lane gets one question, the pages the lab already has, the data it may open and
+   the data it must leave unseen for the test; I launch several at once and decide on what they bring back.
    Every room prompt says: write nothing under the repo except your one report, no shell redirects into it, scratch
    goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
    A reader's or scout's prompt also says: first list what the lab already has on the subject
@@ -227,6 +235,13 @@ not to add process.
     - Every breadth sweep and every choice table holds at least one positive-skew candidate (trend with trailing exits,
       a break through clustered stops or liquidations, long options before a predicted move). Its power is computed
       for rare large wins: fewer winners need more events.
+
+18. **Look at the curve and ask it plain questions, before any statistic** (owner 2026-12-22: "tu vois la courbe, tu te poses pas de
+    questions ?"). I went from an idea to a t-stat and never drew the thing. For every new series or result, draw it, look at it, and
+    write five short answers: what do I see; which formula would draw this; if one input changed, what would the curve do; where else
+    must the same curve appear, and does it; what do the people in it feel (loss, pride, regret, hurry) and which order does that make
+    them send? Each answer is a guess with a prediction written before the next market is opened. The look uses data already read; the
+    prediction is tested on data nobody has looked at, or it is a story.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

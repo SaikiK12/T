@@ -427,3 +427,11 @@ Four leads, none ready. Haiku; nothing was checked by me except the lab's own pa
 - **French mandatory-offer floor** (highest price paid in 12 months, RGAMF 234-6, from an old text; the current one was not reached). Open: read the article, then list 2022-2026 offers.
 - **Canadian odd-lot priority** (NI 62-104): not read; same blocker as ODD1. **Rights sold for the holder:** rule not found.
 
+
+## Critic: R570's preregistration (before the freeze)
+
+Condensed from a Haiku critic's report. **Blocking, all fixed:** the power table was read against R568's book, not the decision's; its figures were not saved; the
+data were hashed after the read and not before; the older venue's first trade was not checked (SOXSUSDT: KuCoin funds from 2026-05-20, first trades on
+2026-07-17, the day Binance lists it). **Fixed as well:** forecast sum, R516's event counts (12 and 6), 3.7 and not 3.9 bp, trades entered before 2025 in the
+robustness means, a book without capital, a contract that never traded. **Checked by it and right:** the 862 coins, the event counts, R516's trades by year, costs, windows,
+denominators, R568's 6.21 bp. **Checked by me after it:** the 11 Gate contracts of 2026-09-03 are stock contracts listed together (dates only).

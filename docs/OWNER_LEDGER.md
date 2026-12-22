@@ -513,3 +513,7 @@
 
 > Donc le sorte de lifestyle que les tiktokeur montre avec des petites perte mais des gros gains qui arrivent leurs règles ou autre strat etc c juste mensonge et mm sans se baser sur le fait que il gagnerait tout les jours a la fin tu penses qu'ils seront pas rentable même en changeant de steat sur les différentez Q1-Q4 car ils ont compris le marché nos théorie sur les chartiste et les quants nous aurait donc mené a rien
 
+## 2026-12-22 09:57 UTC
+
+> Okay trouve plus de marché ta token a l'infini et fait ton truc d'arriver tôt tes MTN un orchestrateur tu lances opus stv et peut être reprend les quants ou aussi les chartiste mais avec un meilleur mindset voit vrm si ya pas une strat ou autre qui serait intéressant genre comment sa se fait que toi t'arrive pas a discerner ou a trouver une faille directement quand tu vois le truc imaginons tu vois la courbe tu te poses pas de questions de si elle changeait sa donnerais quel formule est ce que sa passerait sur d'autres ? Et genre des logiques comme ça de debile mais que nous humain arrivont a avoir peut être lit des livres sur différentes pensée ou même la psyché humaine et voit quels influence sa aura
+
