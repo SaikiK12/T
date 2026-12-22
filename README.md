@@ -55,7 +55,7 @@ states. This page does not copy changing returns, observation counts or process-
 ```
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only and frozen-input guards run before every commit
-.github/                              39  GitHub workflows (forward lanes, recorders, December reads, CI) and the PR template
+.github/                              40  GitHub workflows (forward lanes, recorders, December reads, CI) and the PR template
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts
@@ -72,9 +72,9 @@ experiments/                        4463  one folder per lane: PREREG (frozen), 
 lab/                                 142  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            395  received sources, research designs and prototypes
+research/                            396  received sources, research designs and prototypes
   datasets/                           15  small tracked datasets
-  discovery/                           7  discovery notes
+  discovery/                           8  discovery notes
   fixtures/                            6  test fixtures
   intake/                            324  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
