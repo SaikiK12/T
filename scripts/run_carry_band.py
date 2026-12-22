@@ -1,0 +1,242 @@
+"""R565 carry_band_v1: the carry book with its signal speed, slot price and entry/exit thresholds computed from the
+pair's own past (lab/carry_band.py), against R275's fixed rule (14-day mean, enter 5%/yr, leave 2.5%/yr), on the lab's
+v2 engine, R525's universe and costs. Specification: experiments/carry_band_v1/PREREG.md.
+
+- Signal of coin c on day d: m = EWMA (gain lam) of the daily funding difference in bp, past and present days only.
+- Refit on the first day with MIN_DAYS of history and then on the first day of every calendar month, from the trailing
+  WINDOW days of the coins eligible on that day (fresh on both venues, identity guard passed): lam, h, a, b.
+- Enter when |m| >= b (long the venue that pays less, widest first, free slots only); leave when the held side's
+  m <= a; dead legs and blowouts leave as in the base book.
+- Both books start on the first fit day, so both pay their first entries.
+
+usage: python scripts/run_carry_band.py dev  A B [end]   (development: days before 2026-05-01 only)
+       python scripts/run_carry_band.py run              (after the freeze; once)
+"""
+import json
+import math
+import sys
+import tomllib
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from lab import carry_band as cb  # noqa: E402
+from lab import xfund as v1  # noqa: E402
+from lab import xfund_v2 as v2  # noqa: E402
+from lab.stats import newey_west_t  # noqa: E402
+from scripts import run_carry_v2_audit as loader  # noqa: E402
+
+LANE = ROOT / "experiments" / "carry_band_v1"
+SPEC = ROOT / "experiments" / "gap_breadth_v1" / "spec.toml"
+SLOTS, WINDOW, MIN_DAYS, MIN_COINS = 20, 180, 60, 5
+GAMMA = 28.0                     # bp to open or to close one pair at 2x costs: two legs at 14 bp
+COSTS = (0.0007, 0.0014, 0.0021)
+DEV_END = "2026-04-30"
+KRAKEN = [("kraken", b) for b in ("binance", "gate", "hyperliquid", "kucoin")]
+GENERAL = [("deribit", b) for b in ("binance", "gate", "hyperliquid", "kucoin")] + [
+    ("binance", "gate"), ("binance", "hyperliquid"), ("binance", "kucoin"), ("gate", "hyperliquid"),
+    ("gate", "kucoin"), ("hyperliquid", "kucoin")]
+NW_LAG, T_PASS = 20, 2.5
+
+
+def gaps(u, vset):
+    """days x coins: funding of vset[1] minus vset[0], bp a day; NaN when either venue did not settle that day."""
+    y = np.full((u.nd, len(u.keys)), np.nan)
+    for c in range(len(u.keys)):
+        p, q = u.series[c][vset[0]], u.series[c][vset[1]]
+        if p is None or q is None:
+            continue
+        for d in range(1, u.nd):
+            if p.cumn[d] > p.cumn[d - 1] and q.cumn[d] > q.cumn[d - 1]:
+                y[d, c] = (q.fund_on(d) - p.fund_on(d)) * 1e4
+    return y
+
+
+def month_start(u, d):
+    return pd.Timestamp(u.t0 + d * v1.DAY, unit="ms").day == 1
+
+
+class BandBook(v2.Book):
+    """R275's book with the fitted signal and thresholds. `fits` keeps the parameters by day."""
+
+    def __init__(self, u, vset, y, slots=SLOTS, gamma=GAMMA, late=0):
+        super().__init__(vset, 14, 0.0, slots)
+        self.y, self.gamma, self.late, self.p, self.m, self.fits = y, gamma, late, None, None, []
+
+    def refit(self, u, d):
+        if self.p is not None and not month_start(u, d):
+            return
+        cols = [c for c in range(len(u.keys)) if u.candidate(c, self.vset, d, 14) is not None]
+        if len(cols) < MIN_COINS:
+            return
+        w = self.y[max(d + 1 - WINDOW, 0): d + 1][:, cols]
+        if int(np.isfinite(w).any(axis=1).sum()) < MIN_DAYS:
+            return
+        p = cb.fit(w, self.gamma, self.slots)
+        if p is None:
+            return
+        m = cb.filtered(self.y, p["lam"])
+        if self.late:                                   # the order goes in `late` days after the signal
+            m = np.vstack([np.full((self.late, m.shape[1]), np.nan), m[:-self.late]])
+        self.p, self.m = p, m
+        self.fits.append({"day": d, "coins": len(cols), **p})
+
+    def exits(self, u, d, forced_fn=None):
+        self.refit(u, d)
+        out, keep = [], []
+        for p in self.open:
+            a, h = u.series[p.coin][p.lo], u.series[p.coin][p.hi]
+            why = None
+            if a.last_fresh < d or h.last_fresh < d:
+                why = "dead"
+            elif v2.ratio_move(a, h, p, d) > math.log1p(self.blowout):
+                why = "blowout"
+            elif a.fresh[d] and h.fresh[d]:
+                m = self.m[d, p.coin] * (1.0 if p.hi == self.vset[1] else -1.0)
+                if not m > self.p["a"]:
+                    why = "spread"
+            (out.append((p, why)) if why else keep.append(p))
+        self.open = keep
+        return out
+
+    def entries(self, u, d):
+        if self.p is None or len(self.open) >= self.slots:
+            return []
+        held, cs = {p.coin for p in self.open}, []
+        for c in np.flatnonzero(np.abs(self.m[d]) >= self.p["b"]):
+            if c in held or u.candidate(int(c), self.vset, d, 14) is None:
+                continue
+            lo, hi = (self.vset[0], self.vset[1]) if self.m[d, c] > 0 else (self.vset[1], self.vset[0])
+            a, h = u.series[c][lo], u.series[c][hi]
+            if a.val[d] > 0 and h.val[d] > 0:
+                cs.append((-abs(self.m[d, c]), int(c), lo, hi))
+        new = [v2.Position(c, lo, hi, d, -z * 365 / 1e4, pl_e=float(u.series[c][lo].val[d]),
+                           ph_e=float(u.series[c][hi].val[d])) for z, c, lo, hi in sorted(cs)[:self.slots - len(self.open)]]
+        self.open.extend(new)
+        return new
+
+
+def first_fit_day(u, vset, y):
+    """First day on which the band book can be fitted (the start of both books), or None."""
+    b = BandBook(u, vset, y)
+    for d in range(v2.window_start(u, vset, 14), u.nd - 1):
+        if int(np.isfinite(y[max(d + 1 - WINDOW, 0): d + 1]).any(axis=1).sum()) < MIN_DAYS:
+            continue
+        b.refit(u, d)
+        if b.p is not None:
+            return d
+    return None
+
+
+def pair(a, b, end=None):
+    """Daily table of the two books of one pair: day, and for each book gross, funding, legs, held; trades; fits."""
+    spec = tomllib.loads(SPEC.read_text())
+    if end:
+        spec["end"] = end
+    u = loader.load(spec, v2, {a, b})
+    vset = [u.names.index(a), u.names.index(b)]
+    y = gaps(u, vset)
+    d0 = first_fit_day(u, vset, y)
+    if d0 is None:
+        return None
+    band = BandBook(u, vset, y)
+    out, trades = [], []
+    for name, book in (("fixed", v2.Book(vset, 14, 0.05, SLOTS)), ("band", band),
+                       ("late", BandBook(u, vset, y, late=1))):
+        rows, tr = v2.replay(u, book, d0)
+        for k, c in zip(("1x", "2x", "3x"), COSTS):
+            rows[f"net_{k}"] = v2.net(rows, SLOTS, c)
+        out.append(rows.set_index("day").add_prefix(f"{name}_"))
+        trades += [{"pair": f"{a}+{b}", "book": name, **t} for t in tr]
+    t = pd.concat(out, axis=1)
+    t.insert(0, "date", pd.to_datetime(u.t0 + t.index.to_numpy() * v1.DAY, unit="ms"))
+    return t.reset_index(), pd.DataFrame(trades), pd.DataFrame(band.fits)
+
+
+def show(name, t, trades, fits):
+    n = len(t)
+    print(f"{name}: {n} days from {t.date.min().date()} to {t.date.max().date()}")
+    for k in ("fixed", "band", "late"):
+        x = trades[trades.book == k]
+        print(f"  {k:6} net 1x/2x/3x " + " ".join(f"{t[f'{k}_net_{c}'].mean() * 1e4:6.2f}" for c in ("1x", "2x", "3x"))
+              + f" bp/day | funding {x.funding_pnl.sum() / n / 2 / SLOTS * 1e4:6.2f} price "
+              f"{x.price_pnl.sum() / n / 2 / SLOTS * 1e4:6.2f} | trades {len(x)} held {t[f'{k}_held'].mean():.1f}")
+    print(fits.round(2).to_string(index=False))
+
+
+def contrast(tables, names, cost="2x", book="band", start=None):
+    """Equal-weight mean over pairs of (book minus fixed) net a day at a cost level, a Series by date."""
+    d = pd.concat({n: tables[n].set_index("date")[f"{book}_net_{cost}"] - tables[n].set_index("date")[f"fixed_net_{cost}"]
+                   for n in names if n in tables}, axis=1).mean(axis=1, skipna=True).dropna()
+    return d if start is None else d[d.index > pd.Timestamp(start)]
+
+
+def read(d):
+    """(days, mean in bp a day, Newey-West t with NW_LAG lags) of a daily series."""
+    return len(d), float(d.mean() * 1e4), float(newey_west_t(d.to_numpy(), NW_LAG)[2])
+
+
+def decide(tables):
+    """The frozen decision. T1: Kraken pairs after DEV_END. T2: the other pairs, whole window. Both at 2x costs.
+    PASS when one contrast has t >= T_PASS and the other a mean above 0; HARM when either has t <= -T_PASS; else NULL."""
+    t1 = read(contrast(tables, ["+".join(p) for p in KRAKEN], start=DEV_END))
+    t2 = read(contrast(tables, ["+".join(p) for p in GENERAL]))
+    if t1[2] <= -T_PASS or t2[2] <= -T_PASS:
+        v = "HARM"
+    elif (t1[2] >= T_PASS and t2[1] > 0) or (t2[2] >= T_PASS and t1[1] > 0):
+        v = "PASS"
+    else:
+        v = "NULL"
+    return {"verdict": v, "T1_kraken": dict(zip(("days", "bp_day", "nw_t"), t1)),
+            "T2_general": dict(zip(("days", "bp_day", "nw_t"), t2))}
+
+
+def run():
+    from concurrent.futures import ProcessPoolExecutor
+    out = LANE / "results"
+    if (out / "decision.json").exists():
+        sys.exit("already run")
+    out.mkdir(parents=True, exist_ok=True)
+    todo = KRAKEN + GENERAL
+    with ProcessPoolExecutor(3) as ex:
+        got = dict(zip(["+".join(p) for p in todo], ex.map(pair, *zip(*todo))))
+    missing = [k for k, v in got.items() if v is None]
+    if missing:
+        sys.exit(f"no fit for {missing}: nothing is decided")
+    tables = {k: v[0] for k, v in got.items()}
+    pd.concat([t.assign(pair=k) for k, t in tables.items()]).to_csv(out / "daily.csv", index=False,
+                                                                    float_format="%.8g", lineterminator="\n")
+    pd.concat([v[1] for v in got.values()]).to_csv(out / "trades.csv", index=False, float_format="%.8g",
+                                                   lineterminator="\n")
+    pd.concat([v[2].assign(pair=k) for k, v in got.items()]).to_csv(out / "fits.csv", index=False,
+                                                                    float_format="%.6g", lineterminator="\n")
+    res = decide(tables)
+    for k, v in got.items():
+        show(k, v[0], v[1], v[2].tail(2))
+    for g, names, st in (("kraken", KRAKEN, DEV_END), ("general", GENERAL, None)):
+        names = ["+".join(p) for p in names]
+        for c in ("1x", "2x", "3x"):
+            for b in ("band", "late"):
+                d = contrast(tables, names, c, b, st)
+                res[f"{g}_{b}_{c}"] = {**dict(zip(("days", "bp_day", "nw_t"), read(d))), "by_year": {
+                    int(y): round(float(x.mean() * 1e4), 3) for y, x in d.groupby(d.index.year)}}
+    (out / "decision.json").write_text(json.dumps(res, indent=1) + "\n")
+    print(json.dumps(res, indent=1))
+
+
+def main(argv):
+    if argv[0] == "dev":
+        end = argv[3] if len(argv) > 3 else DEV_END
+        if end > DEV_END:
+            sys.exit("development reads nothing after " + DEV_END)
+        r = pair(argv[1], argv[2], end)
+        print("no fit") if r is None else show("+".join(argv[1:3]), *r)
+    elif argv[0] == "run":
+        run()
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

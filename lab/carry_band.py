@@ -107,3 +107,49 @@ def steady_filter(rho, var_x, var_e):
     prior = rho ** 2 * p + w
     k = prior / (prior + var_e)
     return k, k * np.sqrt(prior + var_e)
+
+
+# ---- the rule fitted on a pair's own past, with no hand-set level ----
+
+def filtered(y, lam, min_obs=14):
+    """Exponentially weighted mean of each column (gain lam, missing days skipped), NaN before min_obs observations."""
+    import pandas as pd
+    return pd.DataFrame(y).ewm(alpha=lam, min_periods=min_obs, ignore_na=True).mean().to_numpy()
+
+
+def ar1(m, cap):
+    """Pooled (rho, innovation sd) of the columns of m, on day pairs where both values are below cap in size."""
+    a, b = m[1:], m[:-1]
+    ok = np.isfinite(a) & np.isfinite(b) & (np.abs(a) < cap) & (np.abs(b) < cap)
+    a, b = a[ok], b[ok]
+    rho = float(np.clip((a * b).sum() / (b ** 2).sum(), 0.0, 0.995))
+    return rho, float((a - rho * b).std())
+
+
+def fit(y, gamma, slots, cap=60.0, h_grid=(0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40)):
+    """Parameters of the book from a trailing window y (days x coins, bp a day of the signed funding gap).
+    lam: the steady Kalman gain of an AR(1) state seen through noise, from the window's autocovariances.
+    h: the price of a slot, the largest hurdle at which the thresholds still fill the slots on average over the window
+    (its first 14 days, where no estimate exists, left out).
+    a, b: exit and entry thresholds of the fixed point at that hurdle. Returns a dict, or None if nothing can be fitted."""
+    w = np.where(np.isfinite(y), np.clip(y, -cap, cap), np.nan)
+    rho, vx, ve, _ = moments(w)
+    if not np.isfinite(rho):
+        return None
+    lam, _ = steady_filter(rho, vx, ve)
+    lam = float(np.clip(lam, 2 / 31, 1.0))
+    m = filtered(y, lam)
+    r, beta = ar1(m, cap)
+    size = np.abs(m)
+    best = None
+    for h in h_grid:
+        _, _, a, b = solve(r, beta, 0.0, float(h), gamma, gamma, n=401, tol=1e-6)
+        held = sum(hold_path(np.nan_to_num(m[:, j], nan=-1e9), a, b) + hold_path(np.nan_to_num(-m[:, j], nan=-1e9), a, b)
+                   for j in range(m.shape[1]) if np.isfinite(size[:, j]).any())
+        n = float(np.mean(held[min(14, len(held) - 1):])) if not np.isscalar(held) else 0.0   # after the warm-up
+        if best is not None and n < slots:
+            break
+        best = {"lam": lam, "rho": r, "beta": beta, "h": float(h), "a": float(a), "b": float(b), "held": n}
+        if n < slots:
+            break
+    return best

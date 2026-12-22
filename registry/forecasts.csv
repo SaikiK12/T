@@ -231,3 +231,6 @@ F500,forecast,ODD1-gap,2026-12-22,"ODD1: among US issuer tenders for listed comm
 F501,forecast,CEQ1-sign,2026-12-22,"CEQ1, if run: paired difference (computed thresholds minus 5%/2.5%) of the equal-weight portfolio at 2x costs above 0",0.6,docs/reviews/open_questions.md (CEQ1),,flat optimum; S1 read no difference
 F502,forecast,CEQ1-pass,2026-12-22,"CEQ1, if run: the same difference with NW t at or above 2",0.15,docs/reviews/open_questions.md (CEQ1),,"carry family 55% on existence, but this is a refinement of a known payer"
 F503,forecast,CEQ2-split,2026-12-22,"CEQ2, if run: the two-part split beats the single trailing mean out of sample at 14 days",0.35,docs/reviews/open_questions.md (CEQ2),,R533 could not separate the floor from the venue
+F504,forecast,R565-pass,2026-12-22,R565 carry_band_v1 verdict PASS,0.36,experiments/carry_band_v1/PREREG.md,,carry 55% but refinements of the same book 0 for 2; power 0.74 at an assumed T2 effect of 0.5 bp a day
+F505,forecast,R565-harm,2026-12-22,R565 carry_band_v1 verdict HARM,0.08,experiments/carry_band_v1/PREREG.md,,negative exit levels on pairs with small gaps
+F506,forecast,R565-t1sign,2026-12-22,"R565 T1 (Kraken pairs, May to September 2026, 2x costs): mean difference above 0",0.68,experiments/carry_band_v1/PREREG.md,,"development +3.2 bp a day on one pair, NW t 1.1"
