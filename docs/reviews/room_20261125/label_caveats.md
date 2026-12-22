@@ -154,3 +154,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R566 eu_carry_v1** (2026-12-22): NULL (`experiments/eu_carry_v1/FINDINGS.md:1`).
 - **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).
 - **R565 carry_band_v1** (2026-12-22): PASS (`experiments/carry_band_v1/FINDINGS.md:1`).
+- **R568 carry_habits_v1** (2026-12-22): NULL and NO (`experiments/carry_habits_v1/FINDINGS.md:1`).

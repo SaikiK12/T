@@ -1,0 +1,159 @@
+# Room of the morning of 2026-12-22: two scouts, two critics
+
+Haiku reports, kept as written; what I checked myself comes first.
+
+- **Critic of R567, ONEX1, BSTP1:** every number reproduced; its corrections are in the FINDINGS and the register rows.
+- **Critic of R568's plan:** I refused its first point (the funding files hold settled rates, one per settlement, `lab/xfund.py:47`) and
+  took the others (PREREG section 11).
+- **Critic of R567's plan** (before its freeze): four blocking points and seven others, answered in `experiments/parting_v1/PREREG.md`.
+- **Scout B, trusts at a discount:** I read the announcement itself (BlackRock Latin American, investegate 9494485). The page's
+  summary is misleading: the tender follows if either condition holds, a return not above the index by 50 bp a year, or an average
+  discount above 12%. The first was met. Kept as TRUST1.
+- **Scout B, squeeze-outs in Paris:** no page read by the scout; kept as a line under TRUST1, not a question yet.
+- **Scout A, Bitwise 10 rebalance:** the quote is the scout's reading of the 10-K, not mine. The change is public a week ahead and the
+  flow small against the coins' volume: left.
+
+## Scout A: positive-skew forced flows
+
+Scout A report (2026-12-22). Scope: family A (options/vol) and family B (forced flows). Scratch: /tmp/claude-0/s/502728273239/scratchpad/scoutA/. Nothing written under the repo.
+
+Result: family A produced nothing new. Family B has one candidate with a verified primary rule. Two other candidates are only lab-scouted, not verified by me.
+
+CANDIDATE 1 (B). Monthly top-10 reconstitution of the Bitwise 10 index (crypto ETP forced rebalance).
+1) Question: does the Bitwise 10's monthly top-10 reconstitution produce a measurable pre-record or close-of-rebalance drift in the held constituents, net of cost?
+2) Who trades, when, by which rule: the trust rebalances to the index at 4:00 pm ET on the last business day of each month. Primary: SEC 10-K FY2023, https://www.sec.gov/Archives/edgar/data/1723788/000095017024023680/bitw-20231231.htm, quote: "The Index is reconstituted on a monthly basis at 4:00 pm Eastern Time on the last "business day" of each month." Also: "The Trust rebalances monthly alongside the rebalance of the Index." The record date moved to "one week prior to the rebalance date", so entrants and exits are public a week ahead. I read this page myself via WebFetch.
+3) Data: constituents from the lab's Binance klines (data/klines_1h, data/spot_1h cover Binance-listed names). The monthly index list is not held; it must be fetched from the sponsor's or SEC filings. Start date: unknown until the list is pulled. Not checked today.
+4) Events: 12 a year, one per month.
+5) Size: assumed, not measured. A top-10 entrant's close-window flow is a small share of its volume. Round trip on spot about 20-30 bp (assumed).
+6) Cheapest decisive observation: list the monthly top-10 changes from the 10-K and the notices, then compare the 5-day pre-record and rebalance-day returns of entrants and exits against a placebo window.
+7) Lab: scout_supply.md section 5 (room_20261125d) raised the same index; registry has no Bitwise row (grep of rounds.csv empty).
+8) Likely failure: the calendar is public a week ahead, so arbitrage front-runs it; the effect is small against cost.
+Correction: the scout's trigger ("approved share below 86% at 12 p.m. ET") is NOT in the 10-K (no 86% or 12 p.m. figure) and the sponsor's special-meeting URL returned 404. Drop that trigger until a primary page shows it.
+
+CANDIDATE 2 (B, lab-scouted, not verified by me). Russell June 2026 reconstitution close (small-cap migration into the 16:00 print). Source for the effective date: LSEG press release 2026-05-22, quoted in room_20261126b/scout_equity_events.md:58-60, not re-read by me. Held perp names are large caps, so the overlap is likely under 5 names (scout's own kill). Data: May 22 preliminary list needed (public). Probability in the scout: 3%. Keep as a count-kill check, about 1 hour.
+
+CANDIDATE 3 (B, lab-scouted). S&P 500 index additions and deletions taking effect after the close (Kasch and Sarkar, NY Fed SR484, read only as a snippet in scout_equity_events.md:50-52). Not tested by the lab (no registry row). Needs a primary-source read before use. Not verified by me.
+
+CANDIDATE 4 (A). None survived. Options and vol forced-flow ideas are all taken (see the drop list).
+
+DROPPED (the page that closed each):
+- Pre-FOMC drift (rule 17 candidate): docs/methods/preannouncement.md (Lucca-Moench +49 bp in 1994-2011; FOMC-only window fades to 3.96 bp, t 0.74, in 2012-2018; Kurov et al. and HPWZ). The next rung is the non-FOMC release test, rung b in that dossier.
+- VVIX low / tail-hedge timing: registry/rounds.csv:102 (R283 vixpanic_v1, VVIX top 5% onsets, NULL, 27 trials).
+- Token unlock shorts: R180, R181, R258, R265 (docs/reviews/room_20261201/miss_crypto.md:87; crypto-strategy-evidence-2026-11-06.md:58-62).
+- Short-vol ETP and contango: registry/rounds.csv:64 (SVXY-CONTANGO, holdout fail).
+- Leveraged-ETF close flow: R532 (registered, pending, closeclock_v2); docs/reviews/room_20261126c/letf_papers.md.
+- Liquidation cascades and ADL: docs/reviews/room_20261125/matrix_margin_liquidation.md; room_20261203/scout_hl_liquidations.md; reader_squeeze_adl.md.
+- Commodity index roll: R529 (roll_frontrun_v1).
+- Deribit fixed-clock and expiry flows: R289 clockflow_v1, R292, R296 charm_expiry_v1 (NULL).
+- Option pinning on S&P expiry: lab literature only (room_20261125b/options_literature.md S1, S8, S9); it is short-convex, so it fails the positive-skew rule.
+- Realised-minus-implied and other options VRP: options_archive.md; R408-R411.
+
+Key findings: the lab has covered nearly every positive-skew forced-flow family on these venues. The only open, rule-verified lead is Candidate 1, and its trigger is not supported by a primary source. My verification was limited: I read two pages, one returned 404, and I did not read Kelly-Jiang or Corradi et al. in full. Proxy refusals limited access to some sources.
+
+## Scout B: structural payers outside crypto carry
+
+SCOUT B REPORT (structural payers: European retail products and lending/staking design). Nothing written under the repo. Partial: 3 candidates with a primary page read, 1 with a snippet only.
+
+Cash hurdle used: 1.21 bp/day (about 0.24 EUR/day on 2,000 EUR), from the brief. Note that scout_small_capital.md uses 1.13 bp and its Livret A figure of 1.7% is stale (1.5% from 1 Feb 2026, search snippet only).
+
+**Candidate 1. UK investment-trust discount-control tender (buy at a wide discount, tender at NAV).**
+1) Question: when a trust's discount-control rule fires, does buying at the discount and tendering at NAV less costs beat 1.21 bp/day after proration?
+2) Who pays and by which rule: the trust, under its own tender trigger. BlackRock Latin American (BRLA) announcement, read as an AI summary on investegate: "to be priced at Net Asset Value less 2% and realization costs"; "up to 24.99% of its issued share capital"; triggered by "underperformance against the MSCI EM Latin America Index by 332 basis points annually" and "an average daily discount to Net Asset Value of 10.93%" (https://www.investegate.co.uk/announcement/prn/blackrock-latin-american-inv-trust--brla/tender-offer/9494485). PRIMARY RNS NOT READ: the quote above is a summary; the RNS must be read before use.
+3) Free data: none checked yet. Needed: daily prices and NAV per trust (source to find; the AIC discount series not checked).
+4) Events per year: assumed 5-15 UK trusts with such triggers (not counted).
+5) Size, assumed: at a 10% discount, full acceptance gives (0.98 - 0.90)/0.90 = +8.9% gross. Held about 120 days, that is about 7 bp/day of capital tied, before proration, costs and the trigger failing. Under a 25% cap with oversubscription, the fill fraction f sets the return: f x 8.9% plus the rest sold at the discount.
+6) Cheapest decisive observation: take the 2024-2026 tender votes of 20 trusts from RNS; record the trigger, whether it fired, the fill fraction and the price path from announcement to settlement.
+7) Lab: nothing on investment trusts. open_questions.md:151 leaves "closed-end tenders" open, dismissed for US funds only (access). UK trusts on a French CTO are a different access case, not covered.
+8) Likely failure: the trigger rarely fires, proration cuts the fill, and the discount closes before the vote (the gain is then the spread, not the tender).
+
+**Candidate 2. Euronext squeeze-out (OPR-RO): minorities receive the offer price.**
+1) Question: after a successful offer above 90% holding, does a share trading below the offer price for the retrait obligatoire converge before the buy-out?
+2) Who pays: the initiator, which must pay the offer price to minorities. Source: AMF document 226C0708 (OPR-RO, 2026), https://bdif.amf-france.org/back/api/v1/documents/2026/226C0708/273A7C614B6C250EEE4A104324AC0318E7D298D7A7690AA5E54C299AE18E9689.pdf. The PDF loads (HTTP 200) but WebFetch returned compressed bytes and I could not read a quote. Legal anchors from search snippets only: RGAMF 237-1 and L.433-4 II CMF; the independent expert (261-1) for the fairness of the price. NO QUOTE READ, so this is assumed.
+3) Free data: the AMF register is reachable (bdif API); the list endpoint and price history not checked.
+4) Events per year: assumed 5-15 on Euronext Paris (not counted).
+5) Size, assumed: a 2% gap to the offer over about 90 days is about 2.2 bp/day gross, before costs. Fails the hurdle unless the gap is wider or the window shorter.
+6) Cheapest decisive observation: list the OPR-RO filings of 2021-2026 from the AMF register; for each, the price against the offer price at 30, 60 and 90 days before the squeeze-out date.
+7) Lab: no hit for squeeze-out, retrait obligatoire or OPR-RO (seen_rounds, and grep of docs/).
+8) Likely failure: the gap is already priced at the offer price, the expert opinion is negative, or the 90% threshold is not reached.
+
+**Candidate 3. French promotional savings rate (scout_small_capital.md, Family D).** Who pays: the bank's acquisition budget. Assumed +2 pts for 12 months on 2,000 EUR gives 40 EUR/yr, about 5.5 bp/day, a rate above cash. Not read on a bank page: no quote, no cap or duration checked. Cheapest test: the rate sheets of five French online banks (cap, duration, one account per person). Lab: scout_small_capital.md only. Likely failure: caps, salary domiciliation, or a promo that ends in 3-12 months.
+
+**Dropped (lab closes or already covers it):**
+- Pendle PT maturity pull-to-par: already a live method (docs/methods/pendle_pt.md, M508, GE2; rungs a-d), the census and the recorder are running. Not a new idea. Its primary (docs.pendle.finance, chapter 3.1, read by me) matches the dossier.
+- Liquidation penalty open to anyone: covered by the rules matrix (docs/reviews/room_20261125/matrix_margin_liquidation.md, lines 1-58). No test there, but the matrix holds the mechanism.
+- US odd-lot tender (ODD1): open, leaning no, access through IBKR's Section 302 certificate (open_questions.md:91). Not a new candidate.
+- US closed-end and SPAC redemption: left by open_questions.md:151 (small excess or US-broker access). Not repeated.
+- Reverse-split rounding up: refuted in scout_small_capital.md section 4.
+- Euronext IPO retail tranche: blocked for data (scout_small_capital.md section 7).
+- Kraken Auto Earn and Hyperliquid margin yield: answered by COLLAT1.
+- Staking and redemption windows: no lab hit beyond scout_small_capital.md; no search done yet (time).
+
+**Not done:** rights issues (no hit in the lab, no search), bond calls, points formulas, staking unstake windows. Candidate 1 needs its RNS read before any number is used. Candidate 2 needs the PDF text read.
+
+## Critic: R567, ONEX1, BSTP1
+
+CRITIC REPORT (R567 parting, ONEX1, BSTP1). Scratch code: /tmp/claude-0/s/502728273239/scratchpad/crit2/. No run commands, no repo writes, no journal/reserved/paper_ledger paths, no recursive grep over experiments/.
+
+1. R567 parting_v1: REPRODUCED.
+- Own code on results/trades.csv (net = price_bp + fund_bp - 84): by-trade mean 244.5 at 3x (300.5 at 1x, 272.5 at 2x). Day means (UTC day of `when`, 24 days): mean +67.59, t 0.35, crit 2.069, without best day (2021-06-30) +26.96. Worst-price 1x day mean -281.67 (t -1.24). Without 2025-10-10 (23 days): +56.41, t 0.28. One trade a coin (first chronological trade per coin, 17 days): -80.5. Share above 0 0.805, median 226.99, worst -3838.06, best +1073.73.
+- Raw checks. TAGUSDT 2025-10-10 23:00: entry bar 23:05 (close 23:06), exit 02:04 (close 02:05). From minute files: price_bp 525.19, worst 426.23, hours 2.983, exactly as the CSV. REEFUSDT 2025-01-19 10:00: price -3715.7, worst -3746.8, funding -38.40 (Binance 6 settlements -35.4, Gate 3 settlements +3.0), net -3838.06. Hourly label = open time, verified against minute closes.
+- Conditions: the PREREG's five PASS tests are applied as written in run_parting.py:222-233. FINDINGS says "three of the five fail" and names them, but does not name the two that pass (without-best-day, halted-stress with zero halts).
+- "Why" sentences: REEF -3,838 and "twice Gate a day later" (2.08 at 2025-01-20 10:04) reproduce. ENJ -583 and -400 reproduce (CSV price + funding - 84). "Held twelve days" reproduces (18 Oct to 30 Oct hourly). Corrections below.
+
+2. ONEX1: REPRODUCED.
+- Command: `read onetrading hyperliquid 3.0`. Own code: gap +8.40 bp/day (10 coins, 250 days, 2026-01-20 to 09-29). t 11.17 without the small-sample factor; 10.53 with it (lab/events.py:50 uses G/(G-1)). Net at 2x over Apr-Sep 8.15. Split: One Trading long receives 7.24 on average, Hyperliquid short receives 1.15. Quarters match the script.
+- "Discount, not the 1.90 design" is supported: the design's long pays 1.07 (FLOOR), and One Trading's rate sat on the flat-zone value on 0.0% of days. Hyperliquid receipts are far below the design's 3.00.
+- "About 0.9 at today's rates" is arithmetic, not a measurement: Hyperliquid full-quarter receipts 1.60, 0.12, 0.90, 2.66 reproduce (mean 1.32), minus 0.40 at 2x = 0.92. It assumes One Trading's long receives 0. R566's FINDINGS table gives Oct-Dec long paid +0.6, +0.4, -1.5 (mean about -0.17, so it receives about 0.17). That gives about 1.1, still under the 1.21 bill. I did not open R566 results or any Oct-Dec data.
+
+3. BSTP1: REPRODUCED. Gap +0.03, t 0.01, net 0.06 at 2x Apr-Sep 2026, all quarters match.
+- The "61 bp a day" in 2025 Q1 is a 4-coin average. ETH, SOL and XRP are zero on every day, so BTC is about 246 bp a day on the 38 days (BTC/245.6 mean; 1,936 a day on 10-14 March 2025). Bitstamp's BTC daily volume on 10 March 2025 is 0.009 BTC, and closes read 90000/95000/91000: a near-empty book. Settlements of 759-1,360 bp are in the file; the rates elsewhere are 1.5-1.9 bp. I cannot tell a formula output on a thin book from a data error without Bitstamp's page (no network). Either way they are not tradeable.
+- Sensitivity (corrected t): without BTC 10-14 March 2025, gap +3.96, t 1.93 (needs 2.08), net 0.06. Without ENA and BTC, gap +2.03, t 3.41, but net 0.06. The verdict "does not count" survives on net in every case.
+
+FINDINGS (ranked)
+BLOCKING: none changes a verdict.
+
+SHOULD FIX
+- BSTP row: restate the Q1 2025 figure as BTC on a near-empty book (246 a day; 5 days at 1,936). Give the sensitivity above.
+- BSTP data: ENA has 877 of 877 settlements at zero (`bitstamp_perp/ENA.parquet`, zero share 1.0), so its gap is just Hyperliquid's receipts (mean +1.69). Without ENA, net at 2x is -0.08. Verify the feed or drop ENA.
+- Average over an unweighted coin set that grows from 4 to 17 coins. Quarterly numbers mix composition with the market. Report a fixed set.
+- ONEX row: the 0.9 assumes One Trading's long receives 0. Use R566's Oct-Dec mean (about 1.1 at the same costs) or label it as an assumption. The row's "COUNTS" rests on one regime (Jan-Sep 2026) that R566 says closed in October; keep it as "watch".
+- ENJ "jumped to 30% overnight" is not observed: Gate hourly and minute data are missing from 16 Oct 13:00 to 18 Oct 01:00 (26 h), and Binance minutes start 18 Oct. A 1,599 bp print on 16 Oct 12:00 was on 208 contracts. "Fell back to 0.5% in one step": the first post-fall hourly reading is 79 bp (30 Oct 06:00) after 2,657 at 00:00; the move was Gate (0.212 to 0.266) while Binance stayed near 0.27. The data cannot tell which index moved. Keep "assumed" and drop "one step".
+
+MINOR
+- REEF "38% dearer": the raw price ratio at the fill is 1.39 (39%); 38% is after the usual 64 bp.
+- REEF "stopped trading on 22 January" rests on hourly volume only (zero from 22 Jan 10:00). No 22 Jan minute file exists.
+- "Gap of two or more" uses the deviation from the usual median (run_parting.py:201, still_bp), not the raw log ratio as the PREREG says. Two events.
+- Address percent-encoding changed the script between the first stopped start and the run. Disclosed; it affects requests only, but say so in the PREREG deviation note.
+- Day assignment uses the decision hour's date. Harmless at hourly grid.
+
+Not checked: the power simulation and dev.txt; the "+225 on seen coins" figure; price legs of ONEX and BSTP; the seen_rounds hits (I did not read those pages beyond the register rows); minute-to-hourly mapping for Gate beyond REEF (OHLC order checked on REEF only); the Bitstamp and One Trading funding files were opened in full by the read command and by my code (Bitstamp last rows 2026-09-30, Hyperliquid last row 2026-09-30 23:00, One Trading last date not checked; output ends 2026-09-29). Any rows after 09-30 were not used in my numbers.
+
+## Critic: R568 before its freeze
+
+CRITIC REPORT, R568 carry_habits_v1 (about 6 minutes; partial). Nothing run, no stats on fresh coins, no files written under the repo.
+
+BLOCKING (fix before freeze)
+
+1. Funding interval is ignored by the engine. The fresh funding files carry interval_h with values 1, 2, 4 and 8 (sampled 400 files of data/fresh_funding/fundingRate; the dev files also show interval_h=4, e.g. data/fundingRate/1000000MOGUSDT.parquet). `grep interval_h` over lab/xfund_v2.py, lab/xfund.py, lab/carry_band.py and scripts/run_carry_band.py finds nothing. load_daily (lab/xfund_v2.py:78-88) reads only ["t","rate"], and v1.daily_funding(t, rate, ...) takes no interval. So a 1h or 2h contract's rate is either summed as one event a day or read as a per-8h rate. Either way the funding leg is mis-scaled for those coins, and nothing in the PREREG (section 5) or the tests (tests/test_run_carry_habits.py, 11 tests, none on interval) checks it. Unless the fetch step already normalised the rate to one unit, this must be shown on the page before the run: the rate unit per interval, with a path:line in v1.daily_funding. I could not confirm this in the time I had.
+
+2. The read is not guarded after the flag. run() touches .read_started (scripts/run_contrary... line 137) before pair() (line 141). The only checks before it are file presence and row counts in inputs(). Nothing checks that the loader accepts the fresh schema: Binance fresh prices have only t, close, volume, quote_volume (no open or count, the dev klines_1h has them), and KuCoin symbols with an empty kucoin field (for example 42USDT, 215 coins with no KuCoin file) are dropped in inputs() but must also be dropped in rb.loader.load. The dev run never touched a coin missing a venue or a fresh-schema file. A crash in pair() spends the single run. Required: a dry run on a scratch copy of the fresh coins that stops before the read, or a try block that writes a no-read marker. Also state which Binance price file the run reads (klines_1h_fresh, dev reads klines_1h), and that the two agree on the close and volume columns and on the day start (one coin present in both, checked on timestamps only).
+
+3. "Fresh coins" is not true for one coin. symbols.csv:563 is TONUSDT (Binance TONUSDT, Gate TON_USDT). experiments/carry_band_v1/symbols.csv:70 is GRAMUSDT, whose Bitfinex and Deribit legs are named "TON" (GRAM is the Telegram token's contract name). Whether GRAMUSDT and TONUSDT are the same asset must be checked on the venue pages; if so, the PREREG's "not in R565's 203" is wrong by one coin. The exact name overlap of the two lists is only the empty string. The 1000X-against-X check found no other pair.
+
+SHOULD FIX
+
+4. Forecast raised without its stated evidence. PREREG section 8: the sum of the branches is 0.2625 + 0.0875 + 0.0175 = 0.37, and it is "raised" to 0.42 because "most of the gain is legs saved, which does not depend on the coins". That is a claim about the fresh coins that nothing has measured. Ioannidis rule (CLAUDE.md, "Forecast before the freeze") needs the named evidence, or the forecast stays at 0.37. The half-gain branch uses 0.35 power, but power.txt gives 0.63 at x1.0, 0.29 at x1.6 and 0.14 at x2.5 for T1 at half the gain, so the branch's power is not the one the power file gives.
+
+5. Break-even arithmetic. PREREG section 7: "1.3 a day × 14 bp / 40" = 0.455 bp a day, quoted as 0.46. The 40 is 2 × 20 slots; the PREREG should say so, since T2 uses 5 slots and the 5-slot denominator (10) gives a different threshold.
+
+6. Mismatch check (PREREG against dev.txt and power.txt): all of these match: 0.34 bp/day, t 4.5, 69 months, +0.11 at 1x, +0.57 at 3x, the by-pair and by-year claims (five of six years positive), legs 1.1 against 2.4, funding 2.40 against 2.48, the T1 power 99/82/45% (0.995, 0.817, 0.445) and half 63/29/14% (0.626, 0.290, 0.140), no effect 2.5%, T2 99/71/21% (0.999, 0.714, 0.214), half 42/11/4% (0.418, 0.105, 0.037), no effect 0.5% (0.005). The symbol count (659) and KuCoin count (457) match the CSV. Not matched: "Hyperliquid lists 85 of them" (not checked).
+
+7. Disclosure. The PREREG (section 2) says the fixed rule's grid was read on R275's coins (strategies.csv), and that the dates are the same as R565's. It does not say the fixed rule's R275 results on these coins were read, so the "fresh" second trial is partly known, as the PREREG itself says. That is disclosed; OK.
+
+MINOR
+
+8. Tests lack a case for the fresh schema, a missing KuCoin symbol, or interval_h. The PREREG says "tests/test_run_carry_habits.py" covers the decision, not the input path.
+
+9. Spec in run(): the `held.min() < 450` gate counts files, not coins that have both price and funding for a pair. A coin with a price file and no funding file passes the count.
+
+NOT CHECKED: the body of tests/test_run_carry_habits.py beyond its names; rb.loader.load and v1.daily_funding (the interval question is the top item for the next check); the gate funding_applies schema; the Hyperliquid count; power_sim.py; the forecast registry rows F546 and F547; whether 0G and other new-listing coins have a full 2021 window (the window start logic was not read).
