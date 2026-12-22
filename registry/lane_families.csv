@@ -344,3 +344,4 @@ d_event_vol_v1,options
 d_defi_yield_v1,vaults
 d_macro_release_fwd,events
 d_macro_release_fwd_v2,events
+d_weekday_vol_v1,options
