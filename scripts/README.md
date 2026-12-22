@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (80)
+## Fetch: download archives and public history (81)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -83,6 +83,7 @@ line is the first line of the script's own docstring.
 - [`fetch_untested_26_data.py`](fetch_untested_26_data.py): Bounded public-market data fetcher for all 26 UNTESTED methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 - [`fetch_usdeflow.py`](fetch_usdeflow.py): Inputs for usdeflow_v1 (R488, M535): USDe's daily circulating supply from DefiLlama and Hyperliquid's hourly BTC and ETH funding, 2024-01-01 00:00 UTC to 2026-11-09 00:00 UTC (exclusive; the last ...
 - [`fetch_usdt_mints.py`](fetch_usdt_mints.py): Tether USDT mints (the token contract's Issue events) on Tron and Ethereum, from free public APIs, for R460.
+- [`fetch_vault_nav.py`](fetch_vault_nav.py): Public NAV and return history of house vaults and LP tokens, cut at the last unreserved date (VAULTS unit, 2026-12-22).
 - [`fetch_venue_history.py`](fetch_venue_history.py): Funding and candle history from two more perp venues, public APIs, no keys.
 - [`fetch_xvfund.py`](fetch_xvfund.py): Inputs for R470 xvfund_v1 (cross-venue funding carry on the same US stock perp, trade.xyz against Lighter).
 - [`fetch_xyz_ns.py`](fetch_xyz_ns.py): Inputs for R464 xyzns_wknd_v1 (trade.xyz index, commodity and FX perps over the weekend).
@@ -536,7 +537,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (164)
+## Tools and everything else (165)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -694,6 +695,7 @@ line is the first line of the script's own docstring.
 - [`untested_26_empirical_lab.py`](untested_26_empirical_lab.py): Empirical Proof Engine for ALL 26 UNTESTED Methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 - [`usdtmint_rule.py`](usdtmint_rule.py): R460 usdtmint_v1 rule, frozen in experiments/usdtmint_v1/PREREG.md: after Tether mints USDT on Tron or Ethereum (an Issue event of the token contract), does BTC rise over the next 4 or 24 hours by ...
 - [`usopen_rule.py`](usopen_rule.py): usopen_fwd (R371): R300's pick, forward.
+- [`vault_repro.py`](vault_repro.py): Reproduce the lab's house-vault yields (HLP, LLP about 3 bp a day in 2026) from the raw public series that scripts/fetch_vault_nav.py saved, and measure tails, drawdowns, the excess over the ...
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
