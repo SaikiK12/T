@@ -55,11 +55,33 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
   - `lab/tearsheet.py`: constant-stream Sharpe;
   - the integrity reader: four false errors, now zero.
 
+## 1b. Wave 3 (2026-12-22, later the same day)
+
+- **No past verdict flips** under the confirmed bugs ([bug impact](bug_impact_20261222.md)).
+  - Four verdicts are weaker but still hold: R411 (BTC gap NW t 5.50 → 4.56), R276, R282 and R185 (bound only).
+  - The carry books R509, R510 and R527, and R800, are unaffected. They use daily nets with lag 5 or 10.
+- **Never-tested edges** ([frontier scan](frontier_scan_20261222.md)).
+  - Binance HODLer + Launchpool, hedged short BNB on Hyperliquid: 2.9–3.8 bp/day on events before 2025-07. This is
+    the only payer above the bar, but it is reported closed to French residents since 2026-07-01 (secondary sources,
+    unverified). Its 46 later events stay unread.
+  - M297, a short after an airdrop: +11.7% per event at 30 days on 22 events, t 1.49, with a worst case of −72%.
+    Power is 0.23, so it is a proposal only.
+  - Prediction-market sums are not positive after fees, and both venues are closed from France.
+  - Buying depegged stablecoins earns about 0.5 bp/day over cash at best.
+- **Yield on margin for the owner** ([EEA yield](eea_yield_20261222.md)). Both items are PARTLY verified, and the
+  owner must confirm them on the accounts:
+  - Kraken EEA USDC Auto Earn at 4.25%: the funds stay in the Main wallet, but no page says they back futures while
+    earning;
+  - Hyperliquid portfolio margin supplies idle USDC at 2.7% now, for accounts above $10k.
+  - Together they add +0.95 bp/day of stake. R510's expected excess over cash would go from 0.67 to 1.62 bp/day.
+  - The AMF rule amended on 2026-11-19 caps French retail crypto perps at 10x on a PCCA trading platform, 2x
+    otherwise.
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
 |---|---|---|---|
-| 1 | REAUDIT: do the bugs above flip any past CONFIRMED / DATA_PASS / PASS verdict? | The empirical truth of the lab's wins. The Newey-West overlap inflation applies to the FOUNDATION rule itself. | Worktree `wt-reaudit`, branch `kiro/w3-reaudit` (empty). Rounds R900–R909 are reserved for reruns. |
+| 1 | ~~REAUDIT~~ **done**: no flips ([bug impact](bug_impact_20261222.md)). Was: do the bugs above flip any past CONFIRMED / DATA_PASS / PASS verdict? | The empirical truth of the lab's wins. The Newey-West overlap inflation applies to the FOUNDATION rule itself. | Worktree `wt-reaudit`, branch `kiro/w3-reaudit` (empty). Rounds R900–R909 are reserved for reruns. |
 | 2 | Owner account checks (no code) | Kraken EEA perps access and leverage. Do Kraken Earn balances and Hyperliquid USDC keep earning while posted as margin? That adds about +1.5 bp/day if so. | [funding math §4](funding_math_20261222.md) |
 | 3 | Passive entry on the Hyperliquid legs (R513's method) | Worth about 0.4 bp/day on the one paying edge. Kraken's legs are already covered: R513 PASS at gate 0 (+4.91 bp per leg-side), with R514 forward. *Corrected 2026-12-22: the first version of this row said no Kraken study existed.* | New unit, using R513's `scripts/run_passive_kraken.py` as the template |
 | 4 | R702 zero-fee maker, hedged | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
