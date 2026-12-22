@@ -1,0 +1,14 @@
+{
+ "rid": "R521",
+ "utc": "2026-12-22T17:15:53Z",
+ "command": "scripts/read_xfund_dhl_fast.py",
+ "scored_days": 30,
+ "verdict": "FAIL",
+ "report": {
+  "scored_days": 30,
+  "look": 30,
+  "verdict": "FAIL",
+  "fund_book_nw_t": -0.4424225688450461,
+  "cum_net_book": -0.0003255023999999998
+ }
+}
