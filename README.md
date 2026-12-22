@@ -72,6 +72,8 @@ engine/                               12  the Rust qx execution engine
 experiments/                        4347  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 133  the Python library (`python -m lab`): engines, gates, registry, statistics
   reviews/                           329  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                         89  one provenance record per data folder
+  reviews/                           330  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4347  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 129  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -87,6 +89,8 @@ scripts/                             666  runners, fetchers, recorders and check
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               517  unittest suite, one module per script or lab module
 scripts/                             668  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+scripts/                             665  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               509  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
@@ -402,6 +406,7 @@ Read by task, not the whole list.
   - [Approach page: an edge whose net per day stays above 1.5 bp live (2026-12-03, owner: "Okay bah go")](docs/reviews/approach_yield_20261203.md)
   - [How I approach a subject: a global reflection, 2026-11-24](docs/reviews/approach_20261124.md)
   - [My own questions, answered by me (owner, 2026-11-24: "Toutes tes questions, réponds-les toi-même")](docs/reviews/answers_20261124.md)
+  - [Research process v2: is the lab's way of finding edges wrong, and how to proceed, 2026-12-22](docs/reviews/process_v2_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

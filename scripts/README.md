@@ -636,6 +636,7 @@ line is the first line of the script's own docstring.
 - [`probe_spot_perp.py`](probe_spot_perp.py): R324 one-shot, public spot/perp wire compatibility capture; never trades.
 - [`probe_stream_quotes.py`](probe_stream_quotes.py): R313 bounded public WS quote-access measurement: capture -> seal -> report.
 - [`probe_warm_values.py`](probe_warm_values.py): R316 finite matched prestarted/cold fair requests on identical paired books.
+- [`process_v2_numbers.py`](process_v2_numbers.py): Numbers for the research-process review of 2026-12-22 (`docs/reviews/process_v2_20261222.md`).
 - [`project_status.py`](project_status.py): Read-only project status using the Control Room's existing execution receipts.
 - [`proof_a1_axes.py`](proof_a1_axes.py): Empirical checks behind card A1's proof table (docs/reviews/proofs_20261214/card_A1_axes.md).
 - [`prop_cost_map.py`](prop_cost_map.py): How much trading can a book afford inside a prop firm? Synthetic map for queue M211, next to prop_edge_map.py.
