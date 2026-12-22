@@ -252,6 +252,10 @@ not to add process.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
      frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
+   - **Another agent may be writing here** (owner 2026-12-22: "I have currently kiro ai running too on the T repo so be
+     careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*` with its own ids (R600-R799,
+     M900-M1099, F230-F299); mine are R565-R599 and F300 up. I never write to its branches, and I merge its work only
+     after reading it.
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).
    - Read the dossier of the method at hand in `docs/methods/` (rule 16), and start one if it has none.
@@ -380,6 +384,7 @@ not to add process.
   bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the skew, the worst month and the
   best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
   per day at the same risk. A t-stat or a verdict word without that line is not an answer.
+  The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:

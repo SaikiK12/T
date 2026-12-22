@@ -1,5 +1,8 @@
-"""Rebuild docs/OWNER_LEDGER.md: every message the owner typed in this session, verbatim, from the session transcript,
-with secrets redacted and notifications, hooks, summaries and subagent reports excluded.
+"""Append to docs/OWNER_LEDGER.md every message the owner typed that it does not hold yet, verbatim, from the session
+transcript, with secrets redacted and notifications, hooks, summaries and subagent reports excluded.
+
+It only appends: a new container's transcript is short, and rebuilding the file from it dropped 432 lines on
+2026-12-22 (restored from git; L123). Messages sent while a turn runs are read too (queued_command attachments).
 
 Why: the owner, 2026-11-25: "Tu connais pas tout, souviens-toi de tout ça et autre truc que j'ai déjà dit avant tes
 compressions." The context is summarized when it grows long; this file keeps the words. Run at the open step.
@@ -30,7 +33,7 @@ HEADER = [
     "- **The open step reads the newest entries every cycle.** The standing instructions they produced are in "
     "`CLAUDE.md`.", ""]
 SKIP_START = ("<task-notification", "This session is being continued", "This session's worker process was restarted",
-              "<system-reminder", "<command-", "Caveat:", "Stop hook feedback", "Another Claude session sent",
+              "<system-reminder", "<command-", "<local-command", "Tool loaded.", "Caveat:", "Stop hook feedback", "Another Claude session sent",
               "The built-in GitHub MCP server has been retired", "Base directory for this skill:")
 
 
@@ -61,9 +64,13 @@ def messages(path):
                 d = json.loads(line)
             except ValueError:
                 continue
-            if d.get("type") != "user":
+            att = d.get("attachment") or {}
+            if d.get("type") == "user":
+                c = d.get("message", {}).get("content")
+            elif att.get("type") == "queued_command" and (att.get("origin") or {}).get("kind") == "human":
+                c = att.get("prompt")
+            else:
                 continue
-            c = d.get("message", {}).get("content")
             texts = [c] if isinstance(c, str) else [it.get("text", "") for it in (c or [])
                                                      if isinstance(it, dict) and it.get("type") == "text"]
             for t in texts:
@@ -78,13 +85,19 @@ def messages(path):
     return out
 
 
-def render(msgs):
-    lines = list(HEADER)
+def entries(msgs):
+    lines = []
     for ts, s in msgs:
         lines += [f"## {ts} UTC", ""]
         lines += [("> " + p) if p.strip() else ">" for p in s.splitlines()]
         lines.append("")
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines) + "\n" if lines else ""
+
+
+def missing(old, msgs):
+    """The messages whose entry the ledger text does not hold. The time stamp is part of the match, so a repeated
+    "Continue" is kept each time."""
+    return [m for m in msgs if entries([m]).strip() not in old]
 
 
 def main():
@@ -97,8 +110,11 @@ def main():
     for p in paths:
         msgs += messages(p)
     msgs.sort()
-    Path(a.out).write_text(render(msgs))
-    print(len(msgs), "owner messages written to", a.out)
+    out = Path(a.out)
+    old = out.read_text() if out.exists() else "\n".join(HEADER) + "\n"
+    new = missing(old, msgs)
+    out.write_text(old.rstrip("\n") + "\n\n" + entries(new) if new else old)
+    print(len(new), "new owner messages appended to", a.out)
 
 
 if __name__ == "__main__":
