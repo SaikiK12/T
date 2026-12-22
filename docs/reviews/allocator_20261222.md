@@ -1,14 +1,14 @@
 # L'allocateur bayésien, brique 4 de la méta-stratégie adaptative (2026-12-22)
 
 Unité ALLOCATOR. Information, pas des ordres (`AGENTS.md`, règles 5 et 6). Code : `lab/allocator.py` (fonctions pures,
-sans réseau), `scripts/allocate.py`, `tests/test_allocator.py` (24 tests à réponse connue). `research/allocator/population.csv`
+sans réseau), `scripts/allocate.py`, `tests/test_allocator.py` (25 tests à réponse connue). `research/allocator/population.csv`
 cite chaque nombre en fichier:ligne. Sortie : `research/allocator/2026-12-22.md` et `allocation.json` (S = 20 000,
 graine 20261222). Aucun identifiant de round : un outil de décision, pas un test.
 
 ## Résumé pour le propriétaire
-- **Argent réel aujourd'hui : 100 % cash.** Seul le carry Kraken + Hyperliquid (CARRY_KHL) a passé
-  `lab.gate.go_real()` (R510, `experiments/xfund_eea_fast/FINDINGS.md:34`). Ses contrôles propriétaire sont en
-  attente : accès aux dérivés Kraken EEA, plafond de levier, argent dont la perte de moitié d'un coup est acceptable.
+- **Argent réel aujourd'hui : 100 % cash.** Seul CARRY_KHL a passé `lab.gate.go_real()` (R510 ; recalculé ici sur ses
+  30 nets publiés : PASS, 67 % de jours positifs, pire jour −0,24 %). Ses contrôles propriétaire sont en attente :
+  accès aux dérivés Kraken EEA, plafond de levier, argent dont la perte de moitié d'un coup est acceptable.
 - **Le carry vaut, a posteriori, 1,69 ± 0,70 pb/jour pour une vraie mise à 1x.** P(> T-bill 1,22) = 0,75 ;
   P(> barre 1,52) = 0,59.
 - **À 1x, la règle du barème, l'allocateur ne met rien dans le carry.** Les queues coûtent environ 0,47 pb/jour

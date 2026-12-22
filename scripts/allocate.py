@@ -35,7 +35,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from lab import allocator as al  # noqa: E402
-from lab import liquidation, tbill  # noqa: E402
+from lab import gate, liquidation, tbill  # noqa: E402
 
 OUT = ROOT / "research" / "allocator"
 POP = OUT / "population.csv"
@@ -118,6 +118,19 @@ def levbook_tail():
         xs.append(liquidation.flat_liq_move(1.0 / L, 0.01))
         fs.append(r.liquidations / (r.days * r.held_mean * 2))
     return al.tail_index(xs, fs), list(zip(xs, fs))
+
+
+def r510_gate():
+    """lab.gate.go_real() recomputed on R510's 30 published daily nets (fund - cost + price, bp of the book;
+    docs/reviews/december_reads/R510_look1_table.txt, window 2026-11-20..2026-12-19), not copied from FINDINGS."""
+    rows = []
+    for line in (ROOT / "docs/reviews/december_reads/R510_look1_table.txt").read_text().splitlines():
+        m = re.search(r"^(2026-\d\d-\d\d) .*fund\s+(-?[\d.]+) cost\s+(-?[\d.]+) price\s+(-?[\d.]+)", line)
+        if m and "2026-11-20" <= m.group(1) <= "2026-12-19":
+            rows.append((float(m.group(2)) - float(m.group(3)) + float(m.group(4))) * al.BP)
+    res = gate.go_real(rows)
+    return {"n": res["n"], "mean_bp": res["mean"] / al.BP, "hit": res["hit"], "worst_pct": 100 * res["worst"],
+            "pass": res["pass"]}
 
 
 def load_checks(path):
@@ -356,7 +369,7 @@ def run(args):
     today = dt.date.today().isoformat()
     js = {"generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "seed": SEED, "S": S,
           "cash_bp_day": cash_bp, "eur_cash_bp_day": eur_cash_bp, "stake_bar_bp_day": STAKE_BAR_BP,
-          "owner_checks": checks, "tail_index_levbook": alpha, "levbook_points": pts, "posterior": table,
+          "owner_checks": checks, "r510_go_real": r510_gate(), "tail_index_levbook": alpha, "levbook_points": pts, "posterior": table,
           "now": now, "calendar": cal,
           "sensitivity": {k: {"weights": {i: round(float(w), 4) for i, w in zip(b["ids"], b["w"])},
                               "leverage": b["leverage"], "exp_bp_day": b["info"]["mean"] / al.DAYS / al.BP,
@@ -376,7 +389,10 @@ def report(js, today, rates):
     L = [f"# Allocateur bayésien, sortie du {today} (information, pas des ordres)", "",
          "## Résumé en français",
          f"- **Argent réel maintenant : 100 % cash.** Seul CARRY_KHL a passé `lab.gate.go_real()` (R510), mais ses "
-         f"contrôles propriétaire sont en attente ({sum(js['owner_checks'].values())}/{len(js['owner_checks'])} faits).",
+         f"contrôles propriétaire sont en attente ({sum(js['owner_checks'].values())}/{len(js['owner_checks'])} faits). "
+         f"`go_real()` recalculé sur les 30 nets publiés : {'PASS' if js['r510_go_real']['pass'] else 'FAIL'} "
+         f"(moyenne {js['r510_go_real']['mean_bp']:.2f} pb, {100 * js['r510_go_real']['hit']:.0f} % de jours positifs, "
+         f"pire jour {js['r510_go_real']['worst_pct']:.2f} %).",
          f"- **A posteriori, le carry Kraken + Hyperliquid vaut {c['m']:.2f} ± {c['s']:.2f} pb/jour** pour une mise "
          f"réelle à 1x : P(> cash {js['cash_bp_day']:.2f}) = {c['p_gt_cash']:.2f}, P(> barre 1,52) = {c['p_gt_bar']:.2f}.",
          f"- **Portefeuille papier (Kelly sous CVaR 10 %) :** {fmt_w(pk['weights'], pk['leverage'])} ; "

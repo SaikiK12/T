@@ -214,6 +214,14 @@ class Population(unittest.TestCase):
         self.assertAlmostEqual(float(r["fwd_se"]), math.sqrt((3.97 / 2.96) ** 2 + (0.446 / 2.5) ** 2 +
                                                              (0.067 / 3.6) ** 2), places=3)
 
+    def test_r510_gate_recomputed_from_the_published_table(self):
+        g = allocate.r510_gate()          # FINDINGS.md:34: pass (n 30, hit 0.67, worst day -0.24%)
+        self.assertTrue(g["pass"])
+        self.assertEqual(g["n"], 30)
+        self.assertAlmostEqual(g["hit"], 20 / 30)
+        self.assertAlmostEqual(g["mean_bp"], 3.97, delta=0.01)
+        self.assertAlmostEqual(g["worst_pct"], -0.237, delta=0.001)
+
     def test_owner_checks_example_lists_every_check_false(self):
         import json
         ex = json.loads(allocate.CHECKS_EXAMPLE.read_text())
