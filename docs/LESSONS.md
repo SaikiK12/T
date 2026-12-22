@@ -11,6 +11,16 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L135 · 2026-12-22 · The lab tested four hundred strategies and never one of its own rules
+- **What happened.** The owner feared that our rules are too strict or too rigid and distort the results. I measured them (RULE1, [GATES addenda](GATES_ADDENDA.md)). Few effects large enough to
+  see were refused (3 of 78). What bends our results is the first look: of 9 rules picked at t 2 or more, 5 stay above zero on data that had no part in the choice, and 1 stays at t 2. The money gate of
+  55% winners judges the shape of the gains: it never opens for small losses and rare big gains, and opens for 44 to 68% of the empty books with rare big losses.
+- **What surprised me.** The gate's weakness was on a page since October: a review called it "a weak screen" on 10-19 and GATES asked gate 1 for "not a hit rate" on 10-20. Nobody carried it to the money rule.
+  Then I made the fault I was measuring, three times in one evening: a repair offered before being tried, eight "fresh" pairs that were not fresh (my own check had passed them; the critic opened the PREREGs), and a
+  five-input formula where a rule with one input does nearly as well. My two forecasts were wrong as well.
+- **What I will do differently.** A rule is tried on books of known edge before anyone hears of it, against the simplest rival. "Fresh" is checked on the PREREG's own words. A formula with more guesses must beat the one with fewer.
+- **What it changes.** CLAUDE.md, rule 19.
+
 ## L134 · 2026-12-22 · I ranked everything in basis points, and a fixed sum per person never appeared on the list
 - **What happened.** After a year of rates, one of the best net gains per day the lab has read for 2,000 € is not a rate: it is the welcome money of French online banks, life-insurance contracts and licensed crypto venues, a fixed sum per person (BONUS1 and BONUS2, card F of
   [the strategy book](STRATEGY_BOOK.md)). That same morning a scout had put the family at 40 € a year, from memory, counting only savings rates. Reading the banks' own conditions took an hour.

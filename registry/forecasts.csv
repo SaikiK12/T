@@ -350,3 +350,7 @@ F589,forecast,SEL1,2026-12-22,"SEL1: the formula's error is at least 10% under t
 F590,resolve,SEL1,2026-12-22,SEL1 read,,docs/reviews/open_questions.md,1,"20% and 32% under the better rival; simpler rivals written after the read do as well"
 F591,resolve,POINTS1-median,2026-12-22,POINTS1 read,,research/intake/points_value_20261121.md,0,"median 4.6 bp over 13 programmes; MYX not measured, 4.2 to 6.5 with it"
 F592,void,POINTS1-mean,2026-12-22,,,research/intake/points_value_20261121.md,,"the programmes two years old without a token were not counted"
+F593,forecast,RULE1-shrink,2026-12-22,"outside carry and settle, the expected true t of a lab test read at t 2.8 is below 1.4 (Tweedie or a fitted mixture on the lab's own headline t values)",0.65,docs/reviews/open_questions.md,,
+F594,forecast,RULE1-missed,2026-12-22,"at least 10% of the tests called NULL or FAIL have a chance above one half that their true effect is positive with a true t above 1",0.25,docs/reviews/open_questions.md,,
+F595,resolve,RULE1-shrink,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"2.64 by the fitted law, 2.55 by Tweedie, 2.35 on fresh rows, 77 tests"
+F596,resolve,RULE1-missed,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"3 of 78 refused tests that print a t"

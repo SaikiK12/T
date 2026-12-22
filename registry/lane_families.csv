@@ -357,3 +357,14 @@ d_weekday_vol_v1,options
 e_tsmom_long,charts
 f_frontier_probe_v1,events
 a_orderly_clamp_fwd,carry
+carry_band_v1,carry
+eu_carry_v1,carry
+parting_v1,carry
+carry_habits_v1,carry
+listing_young_v1,events
+squeeze_up_v1,events
+big_trend_v1,charts
+kraken_fast_v1,carry
+noise_area_v1,charts
+big_trend_fwd_v1,charts
+trend_age_v1,charts

@@ -533,3 +533,7 @@
 
 > Continue
 
+## 2026-12-22 18:58 UTC
+
+> En fait, il nous faut« les meilleures règles. En fait, le truc moi dont j'ai peur. C'est que tu es des règles qui soit trop strictes ou des règles qui ne soit pas assez pliable. Tu vois et qu'en fait tu te bases sur ça pour la plupart en fait des tests et qu'en fait ça fausse les résultats. Tu vois? Je sais pas si il y a un truc empirique. On va dire à trouver dans tout ça en mode. S'il y a une solution mathématique qui pourrait« nous donner une base flexible« par rapport à certains trucs qui feront qu'en fait nos données seraient« parfaite sur
+
