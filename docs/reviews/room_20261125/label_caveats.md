@@ -171,3 +171,7 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R750 d_macro_release_v1:** its FINDINGS lines "A PARTIAL here has no forward lane attached" and "This rung
   closes" were overtaken by the campaign's forward step; see the note of 2026-12-21 at the end of
   `experiments/d_macro_release_v1/FINDINGS.md`.
+- **R700 c_maker_lat_v1** (read 2026-12-22): NULL; the registry row still reads REGISTERED / PENDING from
+  registration. 0 of 30 decided cells eligible; all 240 cells lose before fees (best decided fee-0 mean −1.94 bp per
+  fill, day-clustered t −22.3, 79,632 fills; net at 1x/2x/3x −8.94 / −15.94 / −22.94 bp); holdout not read
+  (`experiments/c_maker_lat_v1/FINDINGS.md:1`).

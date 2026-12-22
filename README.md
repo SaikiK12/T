@@ -70,6 +70,15 @@ docs/                                559  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        4356  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 138  the Python library (`python -m lab`): engines, gates, registry, statistics
+docs/                                508  reading guides, rules, method dossiers, reviews and provenance
+  archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
+  methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                         78  one provenance record per data folder
+  reviews/                           323  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4251  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 127  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            389  received sources, research designs and prototypes
@@ -81,6 +90,9 @@ research/                            389  received sources, research designs and
 scripts/                             675  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               523  unittest suite, one module per script or lab module
+scripts/                             642  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+tests/                               491  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
