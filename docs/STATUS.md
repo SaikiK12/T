@@ -270,6 +270,13 @@
 - **22-12-2026, Kiro travaille aussi sur le dépôt** (branches `kiro/*`) : ses numéros sont séparés des miens, et rien de
   son travail n'est fusionné sans lecture. Un cycle du labo part toutes les 3 h 30 (00 h 07, 03 h 37,
   07 h 07, 10 h 37, 14 h 07, 17 h 37, 21 h 07, heure de Paris), à la demande du propriétaire.
+  - **Les deux lectures du 22-12 au matin :**
+    - **R521, Deribit + Hyperliquid : ÉCHEC** ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Net −0,11 pb par jour ; le
+      financement seul fait 0,99, sous le cash (1,21). L'échec lui-même tient aux 40 jambes d'ouverture, sans prix relevé, comptées
+      21 pb par défaut ; à leur coût moyen mesuré, la règle disait « pas encore ».
+    - **R523, Kraken et Deribit combinés : RÉUSSI** ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)), mais tout vient de Kraken, sur
+      27 jours déjà lus par R510. L'ouverture du livre Kraken tombe hors de sa fenêtre ; comptée, la règle ne passerait pas.
+    - **Rien ne change pour la mise 1,** déjà libérée par R510, sur Kraken + Hyperliquid seulement.
   - **Ce que Kiro a tranché au 22-12** (lu dans ses pages, non refait par moi) : portage sur toutes les paires de plateformes, nul sur
     septembre-novembre 2026 (R600) ; achat au comptant et vente du perpétuel, nul (R601) ; levier, aucun gain (R602) ; liquidations
     forcées, heure du fixing des ETF, avance d'une plateforme sur l'autre, ordres passifs : nuls (R650-R652, R700, R701) ; annonces
@@ -435,7 +442,7 @@
     - R523 (Kraken + Deribit) vers le 13-12 ;
     - R527 (les trois) vers le 15-12 puis le 25-12 ;
     - R510 vers le 20-12 ;
-    - R521 vers le 22-12.
+    - R521 vers le 22-12 (lu le 22-12 : échec).
   - **Une réussite permet une petite mise** : 2 000 $ au plus, **sans levier sur les comptes acheteurs d'altcoins** (24-11 : les chutes dans la journée, comme le 10-10-2025, auraient liquidé un compte à levier 1,5 ou 2), placée par toi via
     `lab.gate.go_real()`.
     - Le jour venu, `scripts/stake_ticket.py` donne la liste exacte des ordres par plateforme (quantités, dépôts,
@@ -808,9 +815,9 @@
 | 2026-11-18 00:00 UTC | R404 `book_costs_v1` closed: PARTIAL, 29 snapshots with all three venues out of the 40 required ([FINDINGS](../experiments/book_costs_v1/FINDINGS.md)) |
 | 2026-11-19 00:00 UTC | Codex's R420 dispatch ends by design. At the next session, confirm the four `quant-*` workflows only report health, then retire them by the runtime's `active_contract` route |
 | 2026-12-01..07 | R498 `gatefill_fwd`: read the queue and fills of a resting Gate order (it changes no lane) |
-| about 2026-12-13 / 12-23 | R523 combined fast read (R509 + R520), looks at 20 / 30 common scored days |
+| done 2026-12-22 | R523 combined fast read (R509 + R520): PASS at its last look, all from Kraken, no new stake |
 | about 2026-12-15 / 12-25 | R527 combined fast read of the three floorless lanes (R509 + R520 + R524), looks at 20 / 30 common days |
-| about 2026-12-20 / 12-22 | R510 (R509's fast read) and R521 (R520's fast read) |
+| done 2026-12-19 / 12-22 | R510 (R509's fast read): PASS. R521 (R520's fast read): FAIL |
 | owner, any time | Rule 6: keep it (A) or add a measurement-pilot exception (B) ([plan](reviews/plan_20261117.md) section 9). With B, the pilot's plan is frozen and registered before any order |
 | before 2027-01-15 | Owner: which venues you can hold, and the stake you would risk on a first real trial ([plan](reviews/plan_20261117.md) section 5); the small-stake plan is frozen with them before 2027-01-20 |
 | 2027-01-20 / 01-21 | First looks of carry books R278 (A, B, C) and R279 (A, B), then R294 |

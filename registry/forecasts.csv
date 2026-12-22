@@ -281,3 +281,5 @@ F550,forecast,SLOT2,2026-12-22,"SLOT2: 5 pairs run at 1.5x or more with no liqui
 F551,resolve,SLOT2,2026-12-22,SLOT2 read,,docs/reviews/open_questions.md,0,1.06 and 1.32 on Binance + Hyperliquid; 2.3 on Kraken + Hyperliquid
 F552,forecast,R569,2026-12-22,"R569 T1: PASS (R565 rule beats the fixed rule on Kraken pairs, 2026-10-01 to 2027-06-30, 2x)",0.3,experiments/kraken_fast_v1/PREREG.md,2027-07-01,0.30 x 0.74 + 0.35 x 0.21 + 0.35 x 0.02
 F553,forecast,R569-slots,2026-12-22,"R569 T2: PASS (5 slots beat 20 on Kraken pairs, 3x)",0.48,experiments/kraken_fast_v1/PREREG.md,2027-07-01,0.40 x 0.93 + 0.40 x 0.26 + 0.20 x 0.01
+F554,resolve,R521-pass,2026-12-22,,,experiments/xfund_dhl_fast/FINDINGS.md,0,"FAIL at look 1 (30 scored days): mean fund_book -0.33 bp/day; not blind (critic_r527)"
+F555,resolve,R523-pass,2026-12-22,,,experiments/gap_combo_fast/FINDINGS.md,1,"PASS at look 2 (30 common days): t 3.10 for 3.0; all from the Kraken lane, 27 days shared with R510"

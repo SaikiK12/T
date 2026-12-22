@@ -155,3 +155,5 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).
 - **R565 carry_band_v1** (2026-12-22): PASS (`experiments/carry_band_v1/FINDINGS.md:1`).
 - **R568 carry_habits_v1** (2026-12-22): NULL and NO (`experiments/carry_habits_v1/FINDINGS.md:1`).
+- **R521 xfund_dhl_fast** (look 1, read 2026-12-22): FAIL (`experiments/xfund_dhl_fast/FINDINGS.md:3`).
+- **R523 gap_combo_fast** (look 2, read 2026-12-22): PASS, all from the Kraken lane (`experiments/gap_combo_fast/FINDINGS.md:3`).

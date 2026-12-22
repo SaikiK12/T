@@ -19,6 +19,8 @@
   - entre les livres A : −0,04 entre les séries de financement net de R508 et R519 (343 jours, PREREG de R523) ;
     la médiane des corrélations des 12 paires sur les jours communs est de 0,17 (R525). Les paires qui partagent
     une plateforme sans plancher bougent ensemble ;
+  - en vrai papier, 30 jours au 22-12 (R523) : −0,05 sur le financement net, mais **0,59 sur le net complet** entre Kraken + HL et
+    Deribit + HL. Les prix d'Hyperliquid sont dans les deux : mélanger ces paires réduit peu le risque ;
   - en mois de crise, entre paires A : environ 0,35 en moyenne (Q26) ;
   - A et B n'ont aucun marché en commun.
 - **Taille (Thorp) :** au plus la moitié du Kelly, calculée sur l'avantage rétréci (la moitié du niveau mesuré) et sur
@@ -83,10 +85,11 @@
 |---|---|
 | Règle | celle de A1 (14 jours, 5 %, sortie sous la moitié, 20 cases) ; 89 pièces |
 | Coûts | carnets mesurés à 1 000 / 2 500 $ + Deribit 3,5 bp, HL 4,5 bp |
-| Preuve (historique) | **+4,4 %/an à 1x, t 6,69** (2023-05..2026-09, moteur actuel, R525) ; +4,52 %, t 7,02 sur R519 cité par le PREREG de R520. Le net de 2026 est d'environ 0 une fois les jambes de prix comptées |
+| Preuve (historique) | **+4,4 %/an à 1x, t 6,69** (2023-05..2026-09, moteur actuel, R525) ; +4,52 %, t 7,02 sur R519 cité par le PREREG de R520. Net de janvier à septembre 2026 : 1,10 pb par jour (R525), à peu près le cash ; la carte disait « environ 0 », corrigé le 22-12 |
 | Oct.-nov. 2026 (R535, déjà vu via R519) | Deribit + HL **+7,1 %/an à 1x (t NW 3,28 ; t iid 1,34)** ; manche Deribit +5,05 %/an, t NW 2,70 (iid 1,13) (`experiments/gap_breadth_ext_v1/FINDINGS.md`) |
-| Décision | R521 vers le 22-12 et le 06-01 ; R520 à 90 et 180 jours notés ; coupe-circuit à −3 % |
-| Si réussite | pas de mise sur R521 seul (décision de décembre) |
+| À l'aveugle (30 jours, au 22-12-2026) | **R521 : ÉCHEC.** Net −0,11 pb par jour ; financement seul 0,99, sous le cash (1,21). L'échec tient aux frais d'ouverture comptés par défaut (`experiments/xfund_dhl_fast/FINDINGS.md`) |
+| Décision | R520 à 90 et 180 jours notés ; coupe-circuit à −3 % |
+| Si réussite | pas de mise avant la lecture à 180 jours : au niveau historique, la paire paie à peu près le cash |
 
 ### A3. Bitfinex + Binance (R524 papier)
 | Champ | Valeur |

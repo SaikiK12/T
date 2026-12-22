@@ -11,6 +11,25 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L125 · 2026-12-22 · A fast read whose power forgot that a book must be opened
+- **What happened.** R521 (Deribit + Hyperliquid, 30 forward days) read FAIL: funding net of costs −0.33 bp a day
+  ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Half of the 30 days' costs is one number, 21.0 bp on day 1: the 40 opening
+  legs had no recorded price and took the code's default of 21 bp. At the measured average (9.95) the rule would have said NOT YET.
+- **What surprised me.** The plan promised a power of 0.67. It had slid 30-day windows over a book already open, so no window paid an
+  opening. With the charge the code really applied, the power is 0.03 and a false FAIL comes one time in three. I had checked the
+  code's decision and never the state in which it starts.
+- **The same omission passed its neighbour.** R523, read a minute later, combines this lane with Kraken + Hyperliquid and reads PASS at t
+  3.10 for a bar of 3.0 ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)). Kraken's opening (17.5 bp) fell three days before the
+  common window. Charged, t is 1.85 and the rule says NO EARLY PASS. One forgotten cost decided two verdicts, in opposite directions.
+- **Also.** The two lanes' correlation is −0.05 on funding, as planned, and 0.59 on the net: the price legs share Hyperliquid.
+- **Also.** Card A2 said the pair's 2026 net was "about 0". Both saved series say 1.10 to 1.18 bp a day, about cash. The sentence had
+  passed through four pages since 25 November, each quoting the last.
+- **What I do differently.**
+  - A power simulation starts where the read starts: the book opened on day 1, every charge the code makes, its defaults included.
+  - A FAIL is taken apart as carefully as a PASS (cost, funding, price, first day) before it is told. The verdict stays as frozen.
+  - The level is compared with cash before costs first: here 0.99 against 1.21 already said no.
+- **Changes.** `CLAUDE.md`, step 4: one clause in the line on power.
+
 ## L124 · 2026-12-22 · The cause I named for a PASS did not survive its first fresh coins
 - **What happened.** One night, five reads.
   - R565 passed: carry thresholds computed each month beat the fixed rule, +1.86 bp a day on Kraken's pairs and +0.23 elsewhere
