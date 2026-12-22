@@ -90,7 +90,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 ## Other registered rounds (done, registered or planned) (265)
 
-- **[eu_carry_v1](eu_carry_v1/)** R566, REGISTERED PENDING, 1 trial. BSTP1/ONEX1: a two-legged carry between One Trading and Bitstamp, both EU-regulated: long where the mean of the last 14 daily gaps says funding is lower (band 2 bp), nine coins, days 2026-10-01 to 2026-12-21 never opened before; mean whole net at 2x costs (28 bp a round trip), week-clustered t past the 97.5% point and the mean at or above the 3-month bill ([PREREG](eu_carry_v1/PREREG.md))
+- **[eu_carry_v1](eu_carry_v1/)** R566, REGISTERED PENDING, 1 trial. BSTP1/ONEX1: a two-legged carry between One Trading and Bitstamp, both EU-regulated: long where the mean of the last 14 daily gaps says funding is lower (band 2 bp), nine coins, days 2026-10-01 to 2026-12-21 never opened before; mean whole net at 2x costs (28 bp a round trip), week-clustered t past the 97.5% point and the mean at or above the 3-month bill ([PREREG](eu_carry_v1/PREREG.md), [FINDINGS](eu_carry_v1/FINDINGS.md))
 - **[carry_band_v1](carry_band_v1/)** R565, REGISTERED PENDING, 2 trials. CEQ1: the cross-venue funding book with its signal speed, slot price and entry/exit thresholds computed monthly from the gap's own dynamics and the cost (fixed point of arXiv 1203.5957) against R275's fixed 14-day 5%/2.5% rule, on 14 venue pairs, 203 coins, to 2026-09-30. T2 decides: ten pairs without Kraken, paired daily difference at 2x costs, month-clustered t past the 97.5% point; T1, Kraken pairs from 2026-05-01, must agree in sign ([PREREG](carry_band_v1/PREREG.md))
 - **[llm_replay_v1](llm_replay_v1/)** R563, REGISTERED PENDING, 3 trials. Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07-06 to 2026-09-24 (after my training data), six random cards a day, calls on every card, up to three trades a day with my own entries, exits and daily management; H1 net R, H2 mirror X of the orders as set at entry, H3 calls mirror X (fixed exit), Holm over three; trading verdict and calls verdict ([PREREG](llm_replay_v1/PREREG.md), [FINDINGS](llm_replay_v1/FINDINGS.md))
 - **[nq_round_v1](nq_round_v1/)** R562, REGISTERED PENDING, 5 trials. RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls, as first passages net of an MNQ round trip? Primary fade_20_20 vs the half-step grid (day-paired diff and day-clustered net); secondaries fade_10_10, fade_5_20, cross_7_17, absorb_10_10 (Holm); ten held NQ tbbo weeks, a pilot ([PREREG](nq_round_v1/PREREG.md), [FINDINGS](nq_round_v1/FINDINGS.md))
@@ -375,9 +375,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (1)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
+- **[parting_v1](parting_v1/)** No registry row; scope unclassified.

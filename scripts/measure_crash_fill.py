@@ -10,6 +10,7 @@ import gzip
 import io
 import json
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -46,34 +47,40 @@ def raw(url):
     raise RuntimeError(url)
 
 
-def minutes(venue, sym, day):
-    """{minute start (ms): close} of the minutes with a trade, one UTC day."""
+def bars(venue, sym, day):
+    """The minutes with a trade of one UTC day (of its month on Gate): t (ms, start), close, v, high, low."""
     month = venue == "gate"
     p = DIR / venue / f"{sym}-{day:%Y%m}.parquet" if month else DIR / venue / f"{sym}-{day:%Y%m%d}.parquet"
     if not p.exists():
         if venue == "binance":
             b = raw(f"https://data.binance.vision/data/futures/um/daily/klines/{sym}/1m/{sym}-1m-{day:%Y-%m-%d}.zip")
-            d = pd.DataFrame(columns=["t", "close", "v"])
+            d = pd.DataFrame(columns=range(5))
             if b:
                 z = zipfile.ZipFile(io.BytesIO(b))
                 d = pd.read_csv(z.open(z.namelist()[0]), header=None, low_memory=False)
-                d = d[pd.to_numeric(d[0], errors="coerce").notna()][[0, 4, 5]].astype(float)
+                d = d[pd.to_numeric(d[0], errors="coerce").notna()][[0, 4, 5, 2, 3]].astype(float)
         elif month:
             b = raw(f"https://download.gatedata.org/futures_usdt/candlesticks_1m/{day:%Y%m}/{sym}-{day:%Y%m}.csv.gz")
-            d = pd.read_csv(io.BytesIO(gzip.decompress(b)), header=None)[[0, 2, 1]] if b else pd.DataFrame(columns=[0, 1, 2])
+            d = pd.read_csv(io.BytesIO(gzip.decompress(b)), header=None)[[0, 2, 1, 3, 4]] if b else pd.DataFrame(columns=range(5))
             d = d.astype(float)
             d[0] *= 1000
         else:
             a = int(day.timestamp())
             b = json.loads(raw(f"https://futures.kraken.com/api/charts/v1/trade/{sym}/1m?from={a}&to={a + 86_399}"))
-            d = pd.DataFrame([(c["time"], c["close"], c["volume"]) for c in b["candles"]], columns=[0, 1, 2])
-        d.columns = ["t", "close", "v"]
+            d = pd.DataFrame([[c[k] for k in ("time", "close", "volume", "high", "low")] for c in b["candles"]], columns=range(5))
+        d.columns = ["t", "close", "v", "high", "low"]
         d = d.astype(float)
         p.parent.mkdir(parents=True, exist_ok=True)
-        d.to_parquet(p.with_suffix(".tmp"), index=False)
-        p.with_suffix(".tmp").rename(p)
+        own = p.with_suffix(f".{threading.get_ident()}")          # two events may ask for the same month at once
+        d.to_parquet(own, index=False)
+        own.rename(p)
     d = pd.read_parquet(p)
-    d = d[d.v > 0]
+    return d[d.v > 0]
+
+
+def minutes(venue, sym, day):
+    """{minute start (ms): close}."""
+    d = bars(venue, sym, day)
     return dict(zip(d.t.astype("int64"), d.close))
 
 

@@ -1,0 +1,95 @@
+{
+ "coins": 201,
+ "events": 77,
+ "dropped_not_the_same_price": 0,
+ "no_funding_record": 1,
+ "dropped_funding_not_calm": 38,
+ "verdict": "PASS",
+ "mean": 280.093,
+ "t": 2.82,
+ "crit": 2.16,
+ "without_best_day": 234.035,
+ "trades": 31,
+ "days": 14,
+ "mean_by_trade_1x": 335.132,
+ "mean_by_trade_2x": 307.132,
+ "mean_by_trade_3x": 279.132,
+ "price_only_3x": {
+  "verdict": "PASS",
+  "mean": 265.353,
+  "t": 2.752,
+  "crit": 2.16,
+  "without_best_day": 225.648,
+  "trades": 31,
+  "days": 14
+ },
+ "worst_prices_1x": {
+  "verdict": "NULL",
+  "mean": 224.073,
+  "t": 1.933,
+  "crit": 2.16,
+  "without_best_day": 172.78,
+  "trades": 31,
+  "days": 14
+ },
+ "funding_bp": 35.181,
+ "median": 340.081,
+ "share_above_0": 0.806,
+ "skew": 0.971,
+ "worst": -590.361,
+ "best": 1625.059,
+ "best_five_share": 0.513,
+ "hours": 3.017,
+ "minutes_to_fill": 6.0,
+ "by_year": {
+  "2021": [
+   19,
+   313.4
+  ],
+  "2025": [
+   12,
+   224.9
+  ]
+ },
+ "without_2025_10_10": {
+  "verdict": "PASS",
+  "mean": 284.341,
+  "t": 2.653,
+  "crit": 2.179,
+  "without_best_day": 234.799,
+  "trades": 19,
+  "days": 13
+ },
+ "cheap_leg_on_binance": 0.548,
+ "one_trade_a_coin": {
+  "verdict": "PASS",
+  "mean": 298.572,
+  "t": 2.398,
+  "crit": 2.228,
+  "without_best_day": 240.544,
+  "trades": 26,
+  "days": 11
+ },
+ "legs_losing_45pct": 0,
+ "legs_losing_90pct": 0,
+ "median_usd_minute_binance": 42415.761,
+ "book_of_5_at_1x": {
+  "trades": 24,
+  "bp_day_of_capital": 0.356,
+  "worst_day_bp": -59.036,
+  "best_day_bp": 168.876,
+  "best_day_share": 0.226
+ }
+}
+12 days, mean   279 bp: PASS 0.68 HARM 0.000
+12 days, mean   140 bp: PASS 0.28 HARM 0.000
+12 days, mean    92 bp: PASS 0.19 HARM 0.002
+12 days, mean     0 bp: PASS 0.04 HARM 0.012
+20 days, mean   279 bp: PASS 0.88 HARM 0.000
+20 days, mean   140 bp: PASS 0.39 HARM 0.000
+20 days, mean    92 bp: PASS 0.23 HARM 0.001
+20 days, mean     0 bp: PASS 0.03 HARM 0.014
+40 days, mean   279 bp: PASS 0.99 HARM 0.000
+40 days, mean   140 bp: PASS 0.65 HARM 0.000
+40 days, mean    92 bp: PASS 0.36 HARM 0.000
+40 days, mean     0 bp: PASS 0.03 HARM 0.019

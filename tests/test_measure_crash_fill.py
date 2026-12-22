@@ -39,6 +39,12 @@ class Events(unittest.TestCase):
         self.assertAlmostEqual(e.still_bp[0], 304.6, delta=1)
         self.assertEqual(len(m.events(self.series(0.015))), 0)
 
+    def test_one_position_a_coin(self):
+        s = self.series(0.1)
+        s["X"][0][0][302:304] = 90.0                              # the parting lasts four hours: one event, not four
+        e = m.events(s)
+        self.assertEqual((e.e.tolist(), e.q.tolist()), ([301], [305]))
+
     def test_pnl_by_hand(self):
         ev = pd.DataFrame([{"coin": "X", "e": 0, "q": 2, "sign": -1.0, "hourly_bp": 0.0}])
         t1, t3 = cb.START + cb.H, cb.START + 3 * cb.H
