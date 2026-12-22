@@ -1,0 +1,26 @@
+{
+ "rid": "R701",
+ "prereg_sha256": "c5a51c4bdc2789a5582fb3fd8b6e947d8af004e155206c07eb7c3d56a2fd87aa",
+ "git_head": "2ae0f348587688018aaea1c856dab11b7c4f2da7",
+ "impl_lock": [
+  "063e4d18e6e5fdf290d2428b2bfb63ce19c5ff109f9777e0039e1455e9c50f14  scripts/c_impl_leadlag.py",
+  "598404a6fa707ad4fd99f5da96076b8b4ec4b64a6f5b6548b7fe29d458a2bc59  tests/test_c_impl_leadlag.py",
+  ""
+ ],
+ "bybit_ob_sha256": "de722fc5a781273ac1137b6d6ad442f55d0a3cac4f6b6f670e54cd484c8f605b",
+ "started_utc": "2026-12-21T21:14:20.761650+00:00",
+ "verdict": "BELOW_COST",
+ "selected": [],
+ "validation_passes": [],
+ "holdout_passes": [],
+ "holdout_read": false,
+ "below_cost_stat": {
+  "theta": 5.0,
+  "H": 5.0,
+  "mean_catchup_bp": 0.48021418673447663,
+  "t_cr1": 8.344911815528073,
+  "n": 10733,
+  "holds": true
+ },
+ "seconds": 52.11814284324646
+}

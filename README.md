@@ -184,6 +184,7 @@ Read by task, not the whole list.
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
+  - [Dossier: passive (maker) execution at latency and cross-venue leads, Track C (M1000-M1002)](docs/methods/c_micro_maker.md)
   - [The owner's messages, verbatim (the ledger that survives my context compressions)](docs/OWNER_LEDGER.md)
   - [Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08)](docs/archive/MASTER_REPO_CATALOG_20261208.md)
   - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)

@@ -1,0 +1,84 @@
+{
+ "folder": "data/c_live_smoke",
+ "source": "public websockets: Binance USD-M (fstream /public bookTicker, /market aggTrade), MEXC contract edge (sub.depth.full limit 20, sub.deal), Lighter readonly stream (order_book, ticker, trade for market 2 = SOL), Hyperliquid (l2Book, bbo, trades)",
+ "script": "scripts/c_record_live.py --out data/c_live_smoke --coins SOL (timeout -s TERM 125)",
+ "recorded_utc": "2026-12-21T18:17:18Z..18:19:25Z",
+ "sessions": [
+  "venue,stream,start_utc,end_utc,seconds,messages,ended_by",
+  "lighter,book_ticker_trade,2026-12-21T18:17:18Z,2026-12-21T18:19:23Z,125,4928,stopped",
+  "mexc,depth_deal,2026-12-21T18:17:18Z,2026-12-21T18:19:23Z,125,192,stopped",
+  "hyperliquid,l2Book_bbo_trades,2026-12-21T18:17:18Z,2026-12-21T18:19:23Z,125,480,ConnectionClosedError: sent 1000 (OK); no close frame received",
+  "binance,aggTrade,2026-12-21T18:17:18Z,2026-12-21T18:19:25Z,127,221,stopped",
+  "binance,bookTicker,2026-12-21T18:17:18Z,2026-12-21T18:19:25Z,127,11562,stopped"
+ ],
+ "receive_age_ms": {
+  "binance/aggTrade": {
+   "messages": 221,
+   "with_event_ts": 221,
+   "p5": 76.4,
+   "p50": 76.7,
+   "p95": 77.6,
+   "p99": 78.1,
+   "max": 79.2
+  },
+  "binance/bookTicker": {
+   "messages": 11562,
+   "with_event_ts": 11562,
+   "p5": 73.3,
+   "p50": 74.0,
+   "p95": 78.7,
+   "p99": 81.1,
+   "max": 106.4
+  },
+  "hyperliquid/l2Book_bbo_trades": {
+   "messages": 480,
+   "with_event_ts": 471,
+   "p5": 265.5,
+   "p50": 328.2,
+   "p95": 474.6,
+   "p99": 603.8,
+   "max": 3176.0
+  },
+  "lighter/book_ticker_trade": {
+   "messages": 4928,
+   "with_event_ts": 4916,
+   "p5": 72.2,
+   "p50": 73.3,
+   "p95": 78.1,
+   "p99": 94.6,
+   "max": 293.6
+  },
+  "mexc/depth_deal": {
+   "messages": 192,
+   "with_event_ts": 182,
+   "p5": 76.5,
+   "p50": 81.1,
+   "p95": 215.5,
+   "p99": 279.2,
+   "max": 281.2
+  }
+ },
+ "receive_age_note": "local receive time (time.time_ns) minus the venue's event time in the message; includes any offset of this host's clock (not measured). Binance uses E, MEXC ts, Lighter ticker last_updated_at / order_book timestamp / max trade timestamp, Hyperliquid data.time (trades: latest print; the first trades message is a snapshot of older prints, hence the max).",
+ "files": {
+  "data/c_live_smoke/binance/aggTrade/2026-12-21/18-5.jsonl.gz": {
+   "bytes": 8077,
+   "sha256": "4fcf8d5b0c49444c3d31ad6a0d3284af701a07acb9e592056d0ff25fb5ff6410"
+  },
+  "data/c_live_smoke/binance/bookTicker/2026-12-21/18-5.jsonl.gz": {
+   "bytes": 259788,
+   "sha256": "f215bf7984c2fa7f107544fe5a09d6d2a5275d32bf0dab24c74b5d20bf2b06b4"
+  },
+  "data/c_live_smoke/hyperliquid/l2Book_bbo_trades/2026-12-21/18-5.jsonl.gz": {
+   "bytes": 20058,
+   "sha256": "6ffe47ef0fa59d4bd171a57ef1aa928706ce0dac35ade06a270ef5f16acc574e"
+  },
+  "data/c_live_smoke/lighter/book_ticker_trade/2026-12-21/18-5.jsonl.gz": {
+   "bytes": 301466,
+   "sha256": "2f4962fbf9f5003d01750f22cc97bd4210dc70c0f8725d2af841f5e95b8cd575"
+  },
+  "data/c_live_smoke/mexc/depth_deal/2026-12-21/18-5.jsonl.gz": {
+   "bytes": 10711,
+   "sha256": "bdbbc2c6defa4753bb8a16e95e8e52065b943d2d9187bca3fd4fb6bf7d4bb559"
+  }
+ }
+}

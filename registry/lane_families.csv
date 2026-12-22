@@ -345,3 +345,6 @@ a_levbook_v1,carry
 b_liqflow_v1,flow
 b_etffix_v1,calendar
 b_liqlag_v1,flow
+c_maker_lat_v1,micro
+c_leadlag_v1,micro
+c_zerofee_hedge_v1,micro

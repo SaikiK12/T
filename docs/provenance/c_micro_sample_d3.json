@@ -1,0 +1,42 @@
+{
+ "track": "C (microstructure)",
+ "rule": "fixed before any D3 download (FEAT-002): discovery = the first 6 chronological seed-700 2023 days of sample.json, validation = the first 6 of its 2024 days, holdout = the 8 listed first-of-month days; after HEAD, if the total exceeds 9 GB drop LINKUSDT, then trim the holdout to its first 6 days, in that order; nothing is substituted",
+ "symbols": [
+  "SOLUSDT",
+  "DOGEUSDT",
+  "LINKUSDT"
+ ],
+ "discovery_days": [
+  "2023-07-13",
+  "2023-07-20",
+  "2023-07-26",
+  "2023-08-22",
+  "2023-09-23",
+  "2023-10-14"
+ ],
+ "validation_days": [
+  "2024-01-01",
+  "2024-01-12",
+  "2024-01-21",
+  "2024-01-31",
+  "2024-02-12",
+  "2024-03-11"
+ ],
+ "holdout_days": [
+  "2025-07-01",
+  "2025-09-01",
+  "2025-11-01",
+  "2026-01-01",
+  "2026-03-01",
+  "2026-05-01",
+  "2026-07-01",
+  "2026-09-01"
+ ],
+ "budget_gb": 9.0,
+ "fixed_utc": "2026-12-21T19:46:09Z",
+ "head_2026_12_21": {
+  "total_gb": 6.07,
+  "trim_steps": [],
+  "format_fallback": "Bybit linear ob500 files 404 from late Aug 2025 (archive switched to ob200): the 21 holdout ob500 items for 2025-09-01..2026-09-01 use the same day's ob200 file (200 levels; top of book identical). 2025-07-01 holdout uses ob500. Under 9 GB, so LINKUSDT kept and all 8 holdout days kept."
+ }
+}
