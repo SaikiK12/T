@@ -1,0 +1,11 @@
+{
+ "rid": "R702",
+ "verdict": "NULL",
+ "prereg_sha256": "a45fdf29dedb9b8d987c9b445e9f6ebb0897e7dba8e0b8ed9b7c141a5b568cd2",
+ "impl": "f95305e4048c",
+ "selection_sha256_12": "35ce9bcc7926",
+ "selected": [],
+ "holdout_selected": {},
+ "usable_hours": 4.0481,
+ "written_utc": "2026-12-22T12:23:24Z"
+}

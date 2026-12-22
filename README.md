@@ -61,14 +61,14 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                509  reading guides, rules, method dossiers, reviews and provenance
+docs/                                510  reading guides, rules, method dossiers, reviews and provenance
   archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         79  one provenance record per data folder
-  reviews/                           323  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           324  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4253  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4260  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 127  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -378,6 +378,7 @@ Read by task, not the whole list.
   - [Approach page: an edge whose net per day stays above 1.5 bp live (2026-12-03, owner: "Okay bah go")](docs/reviews/approach_yield_20261203.md)
   - [How I approach a subject: a global reflection, 2026-11-24](docs/reviews/approach_20261124.md)
   - [My own questions, answered by me (owner, 2026-11-24: "Toutes tes questions, réponds-les toi-même")](docs/reviews/answers_20261124.md)
+  - [Track C micro results: R700, R701 and R702 (2026-12-22)](docs/reviews/micro_results_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
