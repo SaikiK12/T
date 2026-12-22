@@ -21,6 +21,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`c_bybit_ob`](c_bybit_ob.py): Bybit order-book archive (quote-saver.bycsi.com ob500 / ob200 `.data.zip`) to top of book.
 - [`capital`](capital.py): Capital accounting for segregated, unrebalanced spot and carry sleeves.
 - [`carry`](carry.py): Funding carry: short the perpetual and hold the same coin spot, so price moves cancel and the position collects the funding that longs pay shorts, minus changes in the perp-spot basis and the cost ...
+- [`carry_band`](carry_band.py): Entry and exit thresholds of a carry pair from its costs and the dynamics of its spread, instead of fixed rates.
 - [`carry_control`](carry_control.py): Finite-deadline conditional carry control; no forecast calibration or orders.
 - [`carry_execution`](carry_execution.py): Conditional depth sweeps and segregated linear-perp cash accounting.
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
@@ -44,6 +45,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`engine`](engine.py): Vectorized backtester.
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
+- [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
 - [`executable_quotes`](executable_quotes.py): First-seen REST book contract and conditional two-venue crossing costs.

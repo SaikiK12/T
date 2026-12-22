@@ -4,7 +4,7 @@
 
 **STATUS IN THE LAB**
 - `registry/methods.csv:276`: QUEUED, cheap 2. Data: "Y hourly klines; N daily US spot-ETF net flows (public tables, fetch needed)".
-- `docs/reviews/open_questions.md:41` (MA-E1): "open, queued", choice P 0.15. `docs/reviews/miss_audit_20261201.md:106`: calendar 2/13.
+- `docs/reviews/open_questions.md:41` (MA-E1): "open, queued", choice P 0.15. `docs/archive/miss_audit_20261201.md:106`: calendar 2/13.
 
 **EARLIER WORK**
 - Named, never tested: `docs/archive/TRADER_TALKS.md:287` ("daily ETF flows need a fetch"); `docs/EDGE_MAP.md:322` ("Gaps: ETF fixing hour (M304)").

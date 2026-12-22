@@ -1,7 +1,7 @@
 # FINDINGS: xfund_eea_fast (R510), look 1
 
 **PASS at 30 scored days, by the frozen rule.** The Kraken + Hyperliquid carry book still collects its funding out of
-sample, after measured book costs. By the money mapping (`docs/reviews/december_decision_20261125.md` §2) this read
+sample, after measured book costs. By the money mapping (`docs/archive/december_decision_20261125.md` §2) this read
 releases stake 1, a calibration, on two conditions that only the owner can meet: their Kraken account has EEA
 derivatives, and the money is money of which losing half at once is acceptable. **The read was not blind** (see "What
 could invalidate this"). It does not settle the level, and it does not show that the stake beats cash.
@@ -92,6 +92,8 @@ could invalidate this"). It does not settle the level, and it does not show that
 - **The level is probably falling.** The mapping uses a decay of about 30% a year. The pair's monthly level at 1x was
   +18.7, +18.7, +8.4 and +2.5% a year from August to November (12-03b). In this window the last ten days made 2.60 bp a day
   against 6.55 for the ten before.
+- **Cash refreshed on 2026-12-22:** the 3-month bill pays 4.42% a year (FRED DGS3MO, 12-18), 1.21 bp a day, not
+  1.13. The gain over cash above falls to about 0.05 bp a day: zero. The reasons to stake are the next line's.
 - **What stake 1 buys** is real fills, real funding and the tax paperwork. It is not an income.
 
 ## What could invalidate this

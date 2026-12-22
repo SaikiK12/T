@@ -79,7 +79,7 @@ eligible.
   `open/` only.
 
 ## Audit note, 2026-11-04 (after the read; the verdict is not changed)
-- **H1, verified in `engine/src/spread.rs:147-159` ([review](../../docs/reviews/hidden_edge_audit_20261104.md)).** The
+- **H1, verified in `engine/src/spread.rs:147-159` ([review](../../docs/archive/hidden_edge_audit_20261104.md)).** The
   engine counts a day as fresh only when a bar ends exactly at midnight. A daily KuCoin bar always does. An hourly
   dYdX or Lighter bar does only when the coin traded in the 23:00 hour.
   - The identity guard needs fresh days, so most thin dYdX coin-days fail it.

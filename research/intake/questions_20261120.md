@@ -30,7 +30,7 @@ to scout. A reader follows `reading_protocol.md`.
   - Christin et al., the crypto carry trade.
 
 ## Q3. How often do crypto venues fail or freeze, and what is lost when they do?
-- **Serves:** sizing (`docs/reviews/sizing_20261120.md` leaves venue failure out), and how much capital to keep on
+- **Serves:** sizing (`docs/archive/sizing_20261120.md` leaves venue failure out), and how much capital to keep on
   each venue.
 - **Now binding (2026-11-24).** It is the input that decides the stake's size in `scripts/stake_kelly.py`.
   - At leverage 2 with a halved edge, the stake beats cash only below about 2.5-5% venue failures a year.

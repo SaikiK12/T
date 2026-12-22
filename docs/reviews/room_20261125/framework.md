@@ -21,7 +21,7 @@
 
 ## 0. What the lab already knows (the inputs)
 - **Design gap, decay.** Regime-adjusted trend −0.184%/month per year on a mean of +0.62%/month: −30% of the level a
-  year (measured; `docs/reviews/reflection_20261125_trend.md` §4). Non-Kraken pairs about −0.08%/month in 2026
+  year (measured; `docs/archive/reflection_20261125_trend.md` §4). Non-Kraken pairs about −0.08%/month in 2026
   (measured; same section).
 - **Design gap, regime.** Pays after rallies: past-120-day BTC return +0.777 (t +4.91). Quartiles of the past-120-day
   return, %/month: fallen most +0.24, Q2 +0.22, Q3 +0.63, risen most +1.02 (measured; same section).

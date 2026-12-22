@@ -18,11 +18,11 @@ you can't remember all of the files easily, so you surely miss things."
   - `research_notes/` into `reports/notes/`;
   - two research drafts into `research/reviews/`.
 - **Not moved, with the reason I found and the architect did not:**
-  - `docs/AUDIT.md`: `lab/gate.py` links it, and `lab/gate.py` is hash-pinned by frozen PREREGs;
-  - `docs/CAPITAL_GATE_REVIEW.md` and `docs/CRITIQUE.md`: `docs/GATES.md` links them, and GATES.md is pinned;
-  - `docs/DATA_SOURCES.md`: the append-only `docs/GATES_ADDENDA.md` links it;
+  - `docs/archive/AUDIT.md`: `lab/gate.py` links it, and `lab/gate.py` is hash-pinned by frozen PREREGs;
+  - `docs/archive/CAPITAL_GATE_REVIEW.md` and `docs/archive/CRITIQUE.md`: `docs/GATES.md` links them, and GATES.md is pinned;
+  - `docs/guides/DATA_SOURCES.md`: the append-only `docs/GATES_ADDENDA.md` links it;
   - `docs/archive/OPERATIONS.md`: `docs/guides/OPERATIONS.md` already exists (a different page).
-  - `docs/WEB_SEARCH.md`: two research pages that frozen PREREGs hash link it. My first pin list read only hash
+  - `docs/guides/WEB_SEARCH.md`: two research pages that frozen PREREGs hash link it. My first pin list read only hash
     tables; the pre-commit frozen-inputs check reads any line naming one path beside a hash, and refused the commit.
     The mover now uses that check's own `frozen_map`.
 - **Not done (owner's call or later):** the 57 dated review pages at `docs/reviews/` root (phase 3: 195 links in 106
@@ -151,7 +151,7 @@ Result: docs/ top level drops from 72 to 39 files.
 - tests/test_doc_indexes.py uses `tracked("docs/*.md")`. After the move, it silently stops checking moved files. Change the glob to `docs/**/*.md` and keep the reviews exemption.
 - scripts/edge_map.py:21 writes `Path("docs/EDGE_MAP.md")`.
 - scripts/repo_completeness_audit.py:23 and tests/test_repo_audit_and_five_families.py:13 read `docs/MASTER_REPO_CATALOG_20261208.md`.
-- scripts/gemini_intake.py:33 lists docs/GEMINI_BRIEF.md, docs/ROOM.md and docs/STATUS.md. Its line 39 AGENT_GLOBS names `lib/*`.
+- scripts/gemini_intake.py:33 lists docs/GEMINI_BRIEF.md, docs/guides/ROOM.md and docs/STATUS.md. Its line 39 AGENT_GLOBS names `lib/*`.
 - scripts/panel.py:115 and :146 emit relative links to CRITIQUE.md and GATES.md.
 - README.md (33 docs links plus the "Where things are" table) and docs/README.md ("flat on purpose" text).
 
@@ -229,7 +229,7 @@ Rules: every move is `git mv` (history kept). No moved file has a PREREG Inputs 
 - repository_index.py:114, :127 (research_notes literal).
 
 **Phase 1: root moves**
-1. `git mv lib dashboard/lib` | LINKS, 12 real refs. server.ts:16-17 (imports), tsconfig.json (include), scripts/gemini_intake.py:39 (AGENT_GLOBS), docs/BENCHMARK.md, docs/GEMINI_BRIEF.md, docs/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md, docs/ROOM.md, docs/reviews/enhancements_100_all_axes_20261207.md, docs/reviews/room_20261208/audit_code_tests.md, audit_gemini_trading.md, audit_scripts.md, scripts/README.md (regenerate).
+1. `git mv lib dashboard/lib` | LINKS, 12 real refs. server.ts:16-17 (imports), tsconfig.json (include), scripts/gemini_intake.py:39 (AGENT_GLOBS), docs/BENCHMARK.md, docs/GEMINI_BRIEF.md, docs/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md, docs/guides/ROOM.md, docs/archive/enhancements_100_all_axes_20261207.md, docs/reviews/room_20261208/audit_code_tests.md, audit_gemini_trading.md, audit_scripts.md, scripts/README.md (regenerate).
 2. `git mv research_notes reports/notes` | LINKS, 5 refs. research_notes/README.md (its ../reports/ links), docs/archive/briefing_for_owner_claude.md, docs/archive/project_direction_from_quant_evidence.md, reports/README.md, scripts/repository_index.py:114,127 (set literal; drop research_notes from it).
 3. `git mv research/HYBRID_REVIEW_20261029.md research/reviews/` | LINKS, 5 refs. README.md, docs/REELS_TRANSCRIPT.md, docs/reviews/stepback_20261116/C_newcomer_haiku.md, registry/methods.csv, research/intake/source_methods_20261020.json (intake evidence: decide whether to rewrite the path).
 4. `git mv research/PROSPECTIVE_LEADS_DRAFT_20261029.md research/reviews/` | LINKS, 3 refs. README.md, docs/guides/OPERATIONS.md, registry/methods.csv.
@@ -239,16 +239,16 @@ Rules: every move is `git mv` (history kept). No moved file has a PREREG Inputs 
 Format: move | inbound refs | class | referrers (basenames). "SAFE" means only the README indexes refer. "CODE" means a Python literal must change too.
 
 - docs/ADAPTIVE_SELECTION_AND_DRIFT.md -> docs/topics/ | 1 | SAFE | README only
-- docs/AUDIT.md -> docs/audits/ | 6 | LINKS | IMPLEMENTATION_INTEGRITY_REVIEW.md, lab/config.py (comment), lab/gate.py (comment), source_methods_20261020.json, research_notes forward_and_economics.md
+- docs/archive/AUDIT.md -> docs/audits/ | 6 | LINKS | IMPLEMENTATION_INTEGRITY_REVIEW.md, lab/config.py (comment), lab/gate.py (comment), source_methods_20261020.json, research_notes forward_and_economics.md
 - docs/BENCHMARK.md -> docs/topics/ | 6 | LINKS | DATA_SOURCES.md, reflection_20261126_maps.md, reflection_20261201_quants.md, scripts/README.md, scripts/dashboard_perf.py (docstring)
-- docs/CAPITAL_GATE_REVIEW.md -> docs/audits/ | 5 | LINKS | GATES.md, NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, research_notes forward_and_economics.md
+- docs/archive/CAPITAL_GATE_REVIEW.md -> docs/audits/ | 5 | LINKS | GATES.md, NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, research_notes forward_and_economics.md
 - docs/CONCEPTS.md -> docs/topics/ | 5 | LINKS | QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md, SOURCES.md, source_methods_20261020.json, research_notes external_literature.md
 - docs/CONFIDENCE_AND_SIZING_AUDIT.md -> docs/audits/ | 2 | LINKS | NEXT_SEARCH_SPACE.md
 - docs/CONTRACT_LIFECYCLE_INTEGRITY.md -> docs/mechanics/ | 3 | LINKS | DATA_PROVENANCE_AUDIT.md, source_methods_20261020.json
-- docs/CRITIQUE.md -> docs/audits/ | 6 | LINKS, CODE | EDGE_SCOREBOARD.md, GATES.md, LEADS.md, proprietary_edge_discovery_20261207.md, reports Project direction; CODE scripts/panel.py:115,146 (generated relative links)
+- docs/archive/CRITIQUE.md -> docs/audits/ | 6 | LINKS, CODE | EDGE_SCOREBOARD.md, GATES.md, LEADS.md, proprietary_edge_discovery_20261207.md, reports Project direction; CODE scripts/panel.py:115,146 (generated relative links)
 - docs/CRYPTO_CROSS_SECTION_EVIDENCE.md -> docs/topics/ | 2 | LINKS | source_methods_20261020.json
 - docs/DATA_PROVENANCE_AUDIT.md -> docs/audits/ | 6 | LINKS | DIRECTION.md, NEXT_SEARCH_SPACE.md, audit_data_provenance.md, scripts/README.md, scripts/data_provenance.py (docstring)
-- docs/DATA_SOURCES.md -> docs/datasets/ | 16 | LINKS | GATES_ADDENDA.md, HANDOVER.md, REELS_TRANSCRIPT.md, false_null_audit_20261110.md, options_archive.md, scout_korea.md, scout_rates.md, scout_supply.md, scout_liquidation.md, scout_hl_liquidations.md, scout_rates_plumbing.md, registry/data_manifest.csv, reels_20261116.md, hybrid_intraday_review_20261029.md, scripts/handover.py (docstring)
+- docs/guides/DATA_SOURCES.md -> docs/datasets/ | 16 | LINKS | GATES_ADDENDA.md, HANDOVER.md, REELS_TRANSCRIPT.md, false_null_audit_20261110.md, options_archive.md, scout_korea.md, scout_rates.md, scout_supply.md, scout_liquidation.md, scout_hl_liquidations.md, scout_rates_plumbing.md, registry/data_manifest.csv, reels_20261116.md, hybrid_intraday_review_20261029.md, scripts/handover.py (docstring)
 - docs/EDGE_MAP.md -> docs/topics/ | 11 | LINKS, CODE | 10 docs/reviews files, registry/methods.csv, research/discovery/README.md, research/intake/venue_yield_20261120.md, scripts/README.md; CODE scripts/edge_map.py:21 literal
 - docs/FORECAST_EVALUATION_PLAYBOOK.md -> docs/topics/ | 4 | LINKS | NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, source_methods_20261020.json
 - docs/FREE_AI_AGENT.md -> docs/agents/ | 1 | SAFE | README only
@@ -270,7 +270,7 @@ Format: move | inbound refs | class | referrers (basenames). "SAFE" means only t
 - docs/RESEARCH_HANDOFF.md -> docs/topics/ | 3 | LINKS | audit_docs.md, source_methods_20261020.json
 - docs/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md -> docs/audits/ | 5 | LINKS | NEXT_SEARCH_SPACE.md, enhancements_100_all_axes_20261207.md, research_notes evidence_integrity.md, research_notes registry_multiplicity.md
 - docs/TARGET_INTEGRITY_FIX.md -> docs/audits/ | 2 | LINKS | research_notes evidence_integrity.md
-- docs/WEB_SEARCH.md -> docs/topics/ | 12 | LINKS, CODE(check) | loop/PROMPT.md, loop/STATE.md, enhancements_100_all_axes_20261207.md, literature_edges_verified_20261207.md, lab/websearch.py (docstring), registry/web_searches.csv, research/intake README, cards/SRC1113-001.md, hlp_llp_lit_20261113.md, source_methods_20261020.json, websearch_wave_20261112.md
+- docs/guides/WEB_SEARCH.md -> docs/topics/ | 12 | LINKS, CODE(check) | loop/PROMPT.md, loop/STATE.md, enhancements_100_all_axes_20261207.md, literature_edges_verified_20261207.md, lab/websearch.py (docstring), registry/web_searches.csv, research/intake README, cards/SRC1113-001.md, hlp_llp_lit_20261113.md, source_methods_20261020.json, websearch_wave_20261112.md
 
 Every referrer above is a non-frozen file. The README indexes (README.md, docs/README.md) are updated for all 33.
 

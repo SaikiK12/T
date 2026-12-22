@@ -1,6 +1,6 @@
 # Critic on the Greeks reflection (2026-11-25)
 
-Scope: `docs/reviews/reflection_20261125_greeks.md` and register rows O1-O6 in `docs/reviews/open_questions.md`.
+Scope: `docs/archive/reflection_20261125_greeks.md` and register rows O1-O6 in `docs/reviews/open_questions.md`.
 Not opened: `experiments/*/journal/`, `data/deribit_trades`, no recursive grep of `experiments/`. I read one
 experiment file directly: `experiments/dealerflow_v1/FINDINGS.md:50-58`. Web facts carry a URL. Where I only saw a
 search summary and not the page, I say so.

@@ -1,0 +1,190 @@
+{
+"folder": "data/bitstamp_perp",
+"source": "bitstamp.net public API: settled funding and daily candles of the perpetuals",
+"script": "scripts/measure_onex_gap.py",
+"recorded_utc": "2026-12-22T06:38:33Z",
+"excluded": [],
+"files": 34,
+"bytes": 311735,
+"combined_sha256": "b52368cb6a59c798dfa33c4a42f4e93be124ecc9a60b0d46ac1a4aff5c299c1b",
+"subfolders": {
+".": {
+"files": 34,
+"bytes": 311735
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "ADA.parquet",
+"bytes": 11705,
+"sha256": "4459bfc5aedb54768344380e4ac154f9c299b9fde6c107603bc350fa8b227f00"
+},
+{
+"path": "ADA_1d.parquet",
+"bytes": 7927,
+"sha256": "aa4737efd10252f7c421b30d84f8101fc941ed83cf2a859ecce33cc08f18ffc4"
+},
+{
+"path": "ASTER.parquet",
+"bytes": 8362,
+"sha256": "39d6cac7fc3b680e9afb855077fbe8864c8fd6f72179965256b73050874eb784"
+},
+{
+"path": "ASTER_1d.parquet",
+"bytes": 6319,
+"sha256": "551246586577fcd32bc5fbfbaa9eeea69a9ea073eaf1c3c5d0a4d4ac699255ce"
+},
+{
+"path": "AVAX.parquet",
+"bytes": 11156,
+"sha256": "0e71b5e6d159699ed0825b8cc52ee3aa6199a0867504b50b992cb6ec55735dc0"
+},
+{
+"path": "AVAX_1d.parquet",
+"bytes": 7711,
+"sha256": "0710fb00ba235ed9c491bef410262855eabb1b3f5587b1c655527ce24406ba30"
+},
+{
+"path": "BTC.parquet",
+"bytes": 21986,
+"sha256": "ad2c98e13893ad5f4bf6d786167843c5e2e9d99418486759a4eb2f61fcf88a51"
+},
+{
+"path": "BTC_1d.parquet",
+"bytes": 15385,
+"sha256": "f1a6313ae3f9075686e02b1e973e8f258bcaf7bcf98c2a8ccd2f2d2734a2e3a5"
+},
+{
+"path": "DOGE.parquet",
+"bytes": 12048,
+"sha256": "d3976de6e677907c93b5b9ce9bdf290dd57a05971a2754071efd8102b300e478"
+},
+{
+"path": "DOGE_1d.parquet",
+"bytes": 10044,
+"sha256": "64322ec828521d4441e41edf9df43bb0afd9586b6a98b160991c71f1f62adcda"
+},
+{
+"path": "ENA.parquet",
+"bytes": 8103,
+"sha256": "3c58b6ba1c5db013e9687aebd7fc02e4c73c50c71969d99e1d533ca7f12900b9"
+},
+{
+"path": "ENA_1d.parquet",
+"bytes": 1788,
+"sha256": "8aef56f80d0253194bef421bb0618bc719523310f9d8011f90eca6b2834db173"
+},
+{
+"path": "ETH.parquet",
+"bytes": 19786,
+"sha256": "2632db22326bf0510c4d8008de644dbce8254411f83611f95ab4f3b640a8dded"
+},
+{
+"path": "ETH_1d.parquet",
+"bytes": 11663,
+"sha256": "c64176befd505ee665b54ebc5e60732d50646c498f909e625f801539fca2fcfc"
+},
+{
+"path": "HYPE.parquet",
+"bytes": 9837,
+"sha256": "dc38183a17a15f8d54065d3fd7772f2915a1898b7afd86c622fc1d9194fbe6e7"
+},
+{
+"path": "HYPE_1d.parquet",
+"bytes": 7073,
+"sha256": "1295c92516fa47050a23ddff4d2b3aa4178f409792ffa6975c746bb6abd459f7"
+},
+{
+"path": "LINK.parquet",
+"bytes": 11265,
+"sha256": "4e19de306baf1bf18aa480053d2f4350f6b30612fb8839570d3541a788fa2370"
+},
+{
+"path": "LINK_1d.parquet",
+"bytes": 7696,
+"sha256": "e2b2f6dd27b7213b814396d05ff979bab277303744d77eafa8d2c8d452ea0e90"
+},
+{
+"path": "LIT.parquet",
+"bytes": 1382,
+"sha256": "270e1bccf3b1b3b463dfb87661e28b8126a9d797caafcd3104e9fcbc9a5c4165"
+},
+{
+"path": "LIT_1d.parquet",
+"bytes": 1788,
+"sha256": "8aef56f80d0253194bef421bb0618bc719523310f9d8011f90eca6b2834db173"
+},
+{
+"path": "NEAR.parquet",
+"bytes": 1382,
+"sha256": "270e1bccf3b1b3b463dfb87661e28b8126a9d797caafcd3104e9fcbc9a5c4165"
+},
+{
+"path": "NEAR_1d.parquet",
+"bytes": 1788,
+"sha256": "8aef56f80d0253194bef421bb0618bc719523310f9d8011f90eca6b2834db173"
+},
+{
+"path": "PAXG.parquet",
+"bytes": 7364,
+"sha256": "5396d4f092124fc9358235ba3ae9c69ca2334ffe5f8982d7af965cbf736398d9"
+},
+{
+"path": "PAXG_1d.parquet",
+"bytes": 5592,
+"sha256": "032a3a0e4b0bd4fdcfe2ec48ce3d214b2955b029d705c4291e76fabbc54a9457"
+},
+{
+"path": "SOL.parquet",
+"bytes": 20226,
+"sha256": "3557791284f27dd414e7af302a6d9b2cac3af98755f44e9362501f8a461a8064"
+},
+{
+"path": "SOL_1d.parquet",
+"bytes": 10684,
+"sha256": "35439f98d361aff00cb61f9da9e876017e0922aee30d301e09920d2ce2eb75f4"
+},
+{
+"path": "SUI.parquet",
+"bytes": 12639,
+"sha256": "be265fece6c86a20edd30978dd39ef63e3a181e6e6c58ea4dbf178d084b2ea20"
+},
+{
+"path": "SUI_1d.parquet",
+"bytes": 9989,
+"sha256": "8f68402811ced6b812c14fe4393e419b681d408ab91b8db91da7419232ada016"
+},
+{
+"path": "TAO.parquet",
+"bytes": 9144,
+"sha256": "2447ab024b686ccb901d8e9dbd9cfbf758392ea51088b70ed15463725b1ae371"
+},
+{
+"path": "TAO_1d.parquet",
+"bytes": 6151,
+"sha256": "b39034c8ec09eaba901eff6586c2dca2a611069446f20d0130b275a0579be66d"
+},
+{
+"path": "XRP.parquet",
+"bytes": 19308,
+"sha256": "adcdd2e58a88e1672660d8421cf5fb36b7d18b3551ab7c18beb46d142cd0c654"
+},
+{
+"path": "XRP_1d.parquet",
+"bytes": 11274,
+"sha256": "f28aa936489fbe19d3eedb5b6a514aeb92a792869f1f77e25d24580030148365"
+},
+{
+"path": "ZEC.parquet",
+"bytes": 1382,
+"sha256": "270e1bccf3b1b3b463dfb87661e28b8126a9d797caafcd3104e9fcbc9a5c4165"
+},
+{
+"path": "ZEC_1d.parquet",
+"bytes": 1788,
+"sha256": "8aef56f80d0253194bef421bb0618bc719523310f9d8011f90eca6b2834db173"
+}
+]
+}

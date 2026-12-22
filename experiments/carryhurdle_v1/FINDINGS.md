@@ -37,7 +37,7 @@ carry rows: only the benchmark side is new, and the forward lanes still decide e
     1369). So 07, 12, 17 and 18 h were missing from the note. Every stamp is still on its own UTC date, so the row
     dated D-1 is observed before D starts and the alignment stays causal; no result changes.
   - Verification labels. The note's "Verified claims (independent re-fetch)" and ledger rows WS0002 and WS0004
-    rest on the finder's own second fetch, which docs/WEB_SEARCH.md does not count. WS0009 records the
+    rest on the finder's own second fetch, which docs/guides/WEB_SEARCH.md does not count. WS0009 records the
     orchestrator's independent curl of DefiLlama's main-branch spec (2026-11-13 00:01 UTC, same shutdown sentence),
     so claim 1 is VERIFIED. WS0010 relabels WS0004's EU/EEA and aggregator-rate claims UNVERIFIED until the
     orchestrator or owner re-fetches them; neither claim enters the decision rule. Claims 3 and 4 of the note

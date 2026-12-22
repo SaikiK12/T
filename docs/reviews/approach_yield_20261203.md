@@ -8,7 +8,7 @@ critic (`docs/reviews/room_20261203/critic_approach_yield.md`, 24 rows, all appl
 - **A1 fades as a trend:** −0.88 bp a day per month at 3x (SE 0.19), from 14.0 in January 2026 to 1.8 in October and
   −1.3 in November 1-15 (`docs/reviews/yields_20261203.md`).
 - **The book follows same-month dispersion** (correlation 0.91), but last month's predicts this month's at only 0.27
-  (`docs/reviews/reflection_20261125_decay.md`, §4.2). Timing by a switch on that state loses; a continuous tilt would
+  (`docs/archive/reflection_20261125_decay.md`, §4.2). Timing by a switch on that state loses; a continuous tilt would
   need about 9 years of forward data (`docs/reviews/room_20261125/framework.md:13-14`). So regime timing is not new
   and not cheap.
 - **Lighter's carry sets shrink from 2025 to 2026:** 0.73-1.70 bp a day at 1x over 2025-26 (`experiments/xfund_lt_v1/FINDINGS.md:27-34`,

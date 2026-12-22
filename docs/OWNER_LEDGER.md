@@ -497,3 +497,11 @@
 
 > Non pas daily le cron job toute les 3h et demi
 
+## 2026-12-22 01:35 UTC
+
+> Gros t'es obliger de + bosser j'ai trop de tokens il faut les dépenser en recherche ou autre la il faut qu'on avance trouver des formules mathématiques des équations ou autre avoir + de data JSP mais la enft il faut que tu soit déborder tout tes next steps doivent être fait fis la structure du repo JSP tout tout
+
+## 2026-12-22 01:36 UTC
+
+> Ça doit être fait tout le temps ce que je viens de dire on a trop de tokens
+

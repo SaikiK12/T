@@ -173,7 +173,7 @@ Lift of every signal inside vs outside a context, discovery 2021-2023, replicati
 - **R223 (settle_v1)** held across a funding settlement when the last rate was beyond ±0.20%. The payment arrives,
   but the price moves against the holder by 1.5-2.3 times it (top 50: long -38.5 bp per event, short -43.4). Funding
   capture is closed on Binance, and on MEXC, whose rates match.
-- MEXC fees (`docs/MEXC_EDGES.md`):
+- MEXC fees (`docs/archive/MEXC_EDGES.md`):
   - Manual web orders pay 0-4 bp maker and 0-10 bp taker (2 bp on most contracts). 1,106 of 1,200 contracts have
     0 maker.
   - API orders pay 6 bp maker and 8 bp taker since 2026-06-01.
@@ -531,7 +531,7 @@ Lift of every signal inside vs outside a context, discovery 2021-2023, replicati
   - Placebos, post hoc: the 09:30 New York fade is cleaner on days the US market is shut, and moves after 10:30 New
     York continue. They are seeds for a lane on unread data.
   - [FINDINGS](../../experiments/clockflow_v1/FINDINGS.md).
-- **R290 (auction_v1), NULL** (60 variants, M305 from the owner's term list, 1-minute bars, `docs/AUCTION_AND_FLOW.md`).
+- **R290 (auction_v1), NULL** (60 variants, M305 from the owner's term list, 1-minute bars, `docs/archive/AUCTION_AND_FLOW.md`).
   - Five auction rules (value-area re-entry, IB and opening-range break, VWAP ±2 SD, naked POC) from 00:00 UTC, the
     New York open and the London open, against 8 random clocks.
   - Real session starts are no more structured than random clocks: rank-permutation p 0.36.
@@ -728,7 +728,7 @@ Every number in this table assumes a stream that is not confirmed; R200 is the g
   - Checkpoints are at 30, 60 and 90 days, with per-coin contributions reported (two coins carried the archive
     holdout).
   - R221 judges the MEXC books at 90/182/365 days. R220 runs carry forward.
-- MEXC-specific lanes to pre-register (`docs/MEXC_EDGES.md`):
+- MEXC-specific lanes to pre-register (`docs/archive/MEXC_EDGES.md`):
   - maker-dip entries on zero-maker contracts (paper fills only on trade-through);
   - a MEXC open-interest recorder (needs a process that runs continuously).
 - Altcoin leads (`docs/archive/ALTCOIN_LEADS.md`) 1-5 are run (R219, R222): all NULL. R222's 24 h spreads are not pursued:

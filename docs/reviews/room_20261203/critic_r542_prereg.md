@@ -95,7 +95,7 @@ The 2024 NW pick's 1x net is 14.07%/yr and 2x is 9.13%/yr, as the PREREG says (P
 
 - Live Gate and Hyperliquid APIs: contract multipliers, book depth (Hyperliquid's l2Book level count), the meta endpoints, Gate's fee. No network calls were made, per the room rules.
 - The FX rate (1.15 USD per EUR is assumed for row 9).
-- The reading chain page (`docs/reviews/reading_chain_20261203.md`) and the Kraken note (`recost_20261130.md`) were not opened, so the "Kraken 15-20 bp" and the "Step 2, the scale" citations are unverified.
+- The reading chain page (`docs/archive/reading_chain_20261203.md`) and the Kraken note (`recost_20261130.md`) were not opened, so the "Kraken 15-20 bp" and the "Step 2, the scale" citations are unverified.
 - Whether `lab/venues.table()` maps the coins correctly (the mid check is the only guard; I did not run it).
 - The 4.13% bill's source beyond the carry scripts' comments.
 - The top-coin list in PREREG:31 (1000PEPE, LDO, SEI, REZ, VVV, MAVIA) was not recomputed.

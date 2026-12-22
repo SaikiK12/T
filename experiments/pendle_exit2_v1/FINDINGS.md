@@ -43,7 +43,7 @@ responses). Log: `results/run.log`.
   - USD T-bill cash, 1.13 bp (0.23 €);
   - Livret A, 0.47 bp (0.09 €).
 
-  The cash lines come from `docs/reviews/breadth_sweep_20261209.md:17-21`.
+  The cash lines come from `docs/archive/breadth_sweep_20261209.md:17-21`.
 - The 90% bootstrap band (−2.80 to +1.80) holds zero and both cash lines. The point is below all three lines.
 - **Window:** entirely in sample (2024-2026 expiries, seen data). There are no daily marks: each position is held to
   expiry, so there is no share of positive days and no worst month.

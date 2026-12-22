@@ -98,7 +98,7 @@ K5 owner capacity, access and margin mode; K6 mechanism and control; K7 null-spe
    - Under isolated margin per leg, every R278/R279 book has legs liquidated at 1x on 155 days, mostly on short-leg pumps
      (experiments/levcarry_v1/FINDINGS.md:6-9, 48-51). Only cross margin keeps 1x intact (line 8-9).
    - The HIP-3 result R475 is half one isolated-margin liquidation day (experiments/hip3stock_v1/FINDINGS.md:35-43). Trade.xyz
-     books are mostly isolated (docs/reviews/reflection_20261125_power.md:177).
+     books are mostly isolated (docs/archive/reflection_20261125_power.md:177).
    - Inference: the owner's default margin mode on each venue decides which figure applies. Nothing in the lab records it.
    - Action: confirm the margin mode on each venue before using any 1x figure. Cross-only figures carry a label.
 
@@ -108,7 +108,7 @@ K5 owner capacity, access and margin mode; K6 mechanism and control; K7 null-spe
    - The v2 blowout exits add +3.4 pts/yr on the Binance+Gate books, closed on last prints (experiments/carry_v2_audit_v1/FINDINGS.md:67-71).
    - KuCoin's price leg moves from +1.29 to -2.14 on the five-venue book (experiments/carry5_v1/FINDINGS.md:34-39).
    - The convergence reflection found last-trade valuation on thin coins misstates price PnL by about 0.2-0.3% a trade
-     (docs/reviews/reflection_20261124_convergence.md:66-69, 74-75). Inference: the same bias applies here.
+     (docs/archive/reflection_20261124_convergence.md:66-69, 74-75). Inference: the same bias applies here.
    - Action: re-value the books on executable marks (Kraken or Hyperliquid hourly mark or mid, as the convergence reflection did)
      before any capital is set.
 

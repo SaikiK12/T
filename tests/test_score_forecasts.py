@@ -33,3 +33,12 @@ def test_erratum_and_void():
     assert sf.check(rows) == []
     assert [f for f, _, _ in sf.pairs(rows)] == ["a"]
     assert "no earlier forecast" in " ".join(sf.check([row("1", "void", "zz")]))
+
+
+def test_a_rename_gives_a_second_forecast_its_own_id(tmp_path):
+    f = tmp_path / "f.csv"
+    f.write_text(",".join(sf.COLS) + "\nF1,forecast,A,,,0.4,,,\nF2,forecast,A,,,0.7,,,\nF3,erratum,A-gap,,rename F2,,,,\n"
+                 "F4,resolve,A-gap,,,,,1,\n")
+    rows = sf.load(f)
+    assert sf.check(rows) == []
+    assert sf.pairs(rows) == [("A-gap", 0.7, 1)]

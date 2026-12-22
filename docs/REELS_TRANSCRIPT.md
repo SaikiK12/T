@@ -218,7 +218,7 @@ media stayed in the scratchpad.
   - the neural network.
 - **Lab:** nothing to test. It is a general lesson with no trading claim. All eight model types are standard:
   - the lab fitted a ridge logistic regression in R293;
-  - the old session fitted a ridge and GBM composite (R162, `docs/OLD_SESSION_EDGES.md`).
+  - the old session fitted a ridge and GBM composite (R162, `docs/archive/OLD_SESSION_EDGES.md`).
 
 ## Reel 10: instagram.com/reel/DeAhvMBI5ET (machinelearningtogo, 2026-10-02, 112 s, 5,964 likes, 33 comments)
 - **Caption:** "Machine Learning from Scratch, part 22: the idea behind XGBoost." Its example is 500 made-up bank
@@ -231,7 +231,7 @@ media stayed in the scratchpad.
 - **Lab:** nothing to test directly.
   - Boosted trees win on tabular data whose signal is stable, like credit and churn.
   - Market returns are mostly noise, with a signal that drifts between years.
-  - The old session's rankers found nothing (`docs/OLD_SESSION_EDGES.md`, M042):
+  - The old session's rankers found nothing (`docs/archive/OLD_SESSION_EDGES.md`, M042):
     - the 390-cell megascan, 0 of 390 (R161);
     - the ridge and GBM composite, rank IC 0.01-0.04 (R162).
   - A boosted model on the R293 features would be one more trial on the same weak target (AUC about 0.54). It
@@ -244,7 +244,7 @@ media stayed in the scratchpad.
 - **One new seed:** M315, the first-hour fade, for unseen data only.
 - **No new rule:** reel 7's lesson (win rate is not safety) is already in the gates and the prop "never do" list.
 - **The two ML lessons** say nothing about markets. The old session's GBM tests stand.
-- **The repository** sent with them (`lse-data`) is assessed in `docs/DATA_SOURCES.md`. It is a candidate source
+- **The repository** sent with them (`lse-data`) is assessed in `docs/guides/DATA_SOURCES.md`. It is a candidate source
   that needs the owner's key.
 
 # The owner's TikTok and four reels of 2026-10-22 (afternoon)
@@ -296,7 +296,7 @@ the video address came from the public page's own data, with the page's cookies.
     2026-01-29, with a 0 maker and 2 bp taker fee. The LSE vault holds NAS100, SPX500 and US30 ticks from 2023-02.
     Queued as **M320**, with the M206 opening-range break in the same family.
   - **Unseen days exist:** everything after the reel's date (2026-05-15) is unseen by its author. LSE's index bars
-    must first match an independent close (`docs/DATA_SOURCES.md`).
+    must first match an independent close (`docs/guides/DATA_SOURCES.md`).
   - **A second lead came from checking the instrument (M321).** These index perps trade through the weekend on a
     Hyperliquid-sourced price while the index and CME futures are closed. Does the perp's move in closed hours
     revert at the reopen? M051 (do TradFi perps track their underlying) can now be tested with LSE's reference ticks.
@@ -536,7 +536,7 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
 |---|---|---|---|---|
 | 11-23 | Df-njzUqrZn | @trademello | caption only (embed) | watched (Reel 19) |
 | 11-23 | DgApQfVO-dy | not shown | nothing (page 429, embed "may be broken or removed") | not obtained: yt-dlp "empty media response", then 429; the embed still says "may be broken, or the post may have been removed" |
-| 11-26 | DgL5rhoJnDF | @deltatrendtrading | downloaded and three frames viewed on 11-26; "The speech was not transcribed" (`docs/reviews/reflection_20261126_maps.md:9-10`) | transcribed (Reel 20) |
+| 11-26 | DgL5rhoJnDF | @deltatrendtrading | downloaded and three frames viewed on 11-26; "The speech was not transcribed" (`docs/archive/reflection_20261126_maps.md:9-10`) | transcribed (Reel 20) |
 | 12-03 | DgfcswLKMtV | @ayaantrades | caption only (`docs/reviews/yields_20261203.md`, the reel's row) | watched, statements read on screen (Reel 21) |
 | 12-04 | Dej18LmTLGY | @wearelossdog | no trace in the repo | watched (Reel 22) |
 | 12-04 | DghqrhhBP0B | not known | no trace in the repo | not obtained: HTTP 429 four times (yt-dlp three times, the last at 2026-12-09 03:05 UTC; page fetch once). No further retry: the owner is asked to re-send it or a screen recording |
@@ -555,7 +555,7 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
   "a level with significant resting liquidity", and backtests that ask "how many times has this exact trade setup
   played out in my favor over the past five years on S&P Futures?", from December 1st.
 - **What changed:** nothing new. It is the product the owner asked about on 11-26 ("why dont we have maps like
-  those ?"), answered in `docs/reviews/reflection_20261126_maps.md`. It claims no return.
+  those ?"), answered in `docs/archive/reflection_20261126_maps.md`. It claims no return.
 
 ### Reel 21: DgfcswLKMtV (@ayaantrades, 2026-12-03, 56.9 s)
 - **Speech** (English): "I made $65,000 in November alone as a 20-year-old quant trader"; "I am constantly losing

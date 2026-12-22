@@ -115,4 +115,4 @@ about 70%; VA80 on about 14% (300-400 trades per anchor and coin).
 - **M306** (absorption and exhaustion) is better tested on the 1 s tape than on bar delta, after a few weeks of
   recording.
 - **M308** (dealer positioning from Deribit taker flow) is next, once the trade-history download finishes. It is the
-  family with a forced-trading mechanism (`docs/AUCTION_AND_FLOW.md`, section 7).
+  family with a forced-trading mechanism (`docs/archive/AUCTION_AND_FLOW.md`, section 7).

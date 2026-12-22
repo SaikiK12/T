@@ -105,7 +105,7 @@ Every year is positive at all three cost levels. The last two years are about ha
   [Bitfinex blog](https://blog.bitfinex.com/education/why-choose-bitfinex-to-trade-crypto-derivatives-futures/)).
   This matches the sign used here. Booking at the period's end is the conservative choice in the PREREG.
 - **The Binance rebuild.** Its funding rows were not compared one by one with the original files
-  (`docs/reviews/data_rebuild_20261117.md`).
+  (`docs/archive/data_rebuild_20261117.md`).
 
 ## Next
 - C13 gains a venue whose funding has a dead zone, and the premium still carries (`registry/candidates.csv`).

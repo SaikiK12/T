@@ -1,0 +1,159 @@
+{
+"folder": "data/eu_carry_q4",
+"source": "same two APIs, 2026-09 to 2026-12-21, fetched after R566's freeze",
+"script": "scripts/run_eu_carry.py",
+"recorded_utc": "2026-12-22T06:38:33Z",
+"excluded": [],
+"files": 27,
+"bytes": 328334,
+"combined_sha256": "d03442f97537b0adf15c154563ecdef3d2b26634c2a23eb053b9aaf7eded31c7",
+"subfolders": {
+"bs": {
+"files": 18,
+"bytes": 167456
+},
+"ot": {
+"files": 9,
+"bytes": 160878
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "bs/ADA.parquet",
+"bytes": 6473,
+"sha256": "8e47076fecddc703d23ae64364d1bfaa79013ed7e12713b73b51e75dbfc45464"
+},
+{
+"path": "bs/ADA_1d.parquet",
+"bytes": 10020,
+"sha256": "153c7efeb5e1cd8c04cd63f90687da9f2dff2e46a8a4a96b43634adc3cfa3ac3"
+},
+{
+"path": "bs/BTC.parquet",
+"bytes": 6331,
+"sha256": "45a98740a0c9e02083c73177dbf8032bbf932fb0f8c0f0e90b2631de77fedd1d"
+},
+{
+"path": "bs/BTC_1d.parquet",
+"bytes": 17401,
+"sha256": "b322f6461e0804314ad1211afe702b1c7fffab20886383fa6dbcb36509f5708b"
+},
+{
+"path": "bs/DOGE.parquet",
+"bytes": 6214,
+"sha256": "53f7ae5bba63cacc7803adb244880b63070d25850f612e76b58460c12332e6ad"
+},
+{
+"path": "bs/DOGE_1d.parquet",
+"bytes": 11964,
+"sha256": "c0fc2146dae42116ac7f35c380a0078a4cf0ffabe8531d96689c586850681334"
+},
+{
+"path": "bs/ETH.parquet",
+"bytes": 6297,
+"sha256": "99d650d3ad0e9329c1cca37b6dbce4d41f9b62849655fb624449026adb78fbc3"
+},
+{
+"path": "bs/ETH_1d.parquet",
+"bytes": 13510,
+"sha256": "d816d42fe2b93b3f3ae6b0b90a2b22f8d7ac17fca6de1857d6b76b6139192edf"
+},
+{
+"path": "bs/LINK.parquet",
+"bytes": 6843,
+"sha256": "87bc3cc35b852f8d92533590dddc0a4ef1911aaf8db8ff482c563443a64de67f"
+},
+{
+"path": "bs/LINK_1d.parquet",
+"bytes": 9603,
+"sha256": "7ac215eb91cd1b7984a1e5b8ecd9e71c68f4b933a1af6b43d1166d30a5278508"
+},
+{
+"path": "bs/SOL.parquet",
+"bytes": 6857,
+"sha256": "9f68a8af70edcb00bcf8e62dceecb344c44f9e6bae22aba4099b9e500052a432"
+},
+{
+"path": "bs/SOL_1d.parquet",
+"bytes": 12436,
+"sha256": "8602d4b6cdead0038a14d2d42857f231fe0114c2194ac24af4c76f061ff71ae3"
+},
+{
+"path": "bs/SUI.parquet",
+"bytes": 6910,
+"sha256": "e2754e3ae424322f0206b45c3832686d7faf874f79d7cf615a38ea8e5cb37e83"
+},
+{
+"path": "bs/SUI_1d.parquet",
+"bytes": 11866,
+"sha256": "df47e9a78845361b9b9962099b77bad63e52f5c23294fdac7395aab490db5181"
+},
+{
+"path": "bs/TAO.parquet",
+"bytes": 7578,
+"sha256": "78d8ee3f8b923ed4b519eb630ebac4c7726b7e344d36e0149f79b14106318054"
+},
+{
+"path": "bs/TAO_1d.parquet",
+"bytes": 7872,
+"sha256": "415e601645cc0440bd14d701283de6aa5dad49b0707093664299ba66a88c9d07"
+},
+{
+"path": "bs/XRP.parquet",
+"bytes": 6046,
+"sha256": "e842dbea711a8471939835828c417ec63f7a81571eb591dce55440f726e4505e"
+},
+{
+"path": "bs/XRP_1d.parquet",
+"bytes": 13235,
+"sha256": "e7d6b8b8b0a453d9ab3f9979684645bde46211b56c68b614f403fbdfdfc4e9ee"
+},
+{
+"path": "ot/ADA.parquet",
+"bytes": 19270,
+"sha256": "3473630182d97b1c48f804603152515431c8a30d7fc5aceed6c5f4c2678ab700"
+},
+{
+"path": "ot/BTC.parquet",
+"bytes": 17780,
+"sha256": "a7fb5317e9508b22808b08315e8d31e2238c692034f43a60056c58c41a502ca2"
+},
+{
+"path": "ot/DOGE.parquet",
+"bytes": 18542,
+"sha256": "744387de0a3dfde188e4fb2a9e67f629dbe7f6f637125cd9003e2df8c9e70b86"
+},
+{
+"path": "ot/ETH.parquet",
+"bytes": 17339,
+"sha256": "eae026bb0acea06a83592cf0f6bdda0bf2b21d59973e6f7a3b08a63d707d685d"
+},
+{
+"path": "ot/LINK.parquet",
+"bytes": 17276,
+"sha256": "d52667a24f2f7e57a71c7fa1a189a9af811e589684b49a948d408dd71fc0a35b"
+},
+{
+"path": "ot/SOL.parquet",
+"bytes": 17713,
+"sha256": "8aec82b80920714b1ec3f04fb6d863f92c89f8689017e7b754dd4da8ec6aacc0"
+},
+{
+"path": "ot/SUI.parquet",
+"bytes": 17869,
+"sha256": "5d00429247f73aab521a79cb69f8c811cfcce86baa2af0a88dfc64cc21c184d4"
+},
+{
+"path": "ot/TAO.parquet",
+"bytes": 16995,
+"sha256": "6a22a62e711d0c3d94690a63eac3e5c896da8b86de937d3a3bf1a43e8974afa5"
+},
+{
+"path": "ot/XRP.parquet",
+"bytes": 18094,
+"sha256": "eb709960794c375fa5fb53f334d1111e8ee7fe84226f7434f7bbd56b573833bd"
+}
+]
+}

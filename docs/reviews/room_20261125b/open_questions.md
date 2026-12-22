@@ -315,7 +315,7 @@ after-tax hurdle; a legal question, not an experiment).
 
 - **Hypothesis H1:** the euro-denominated P&L of the USDC legs has a EUR/USD beta of at least 0.5 on a monthly basis,
   so a euro investor carries a dollar exposure that a hedge removes. **H0:** the beta is below 0.2.
-- **Why it is not known.** `docs/reviews/answers_20261124.md:54` raises the currency risk ("Collateral in USDC is a
+- **Why it is not known.** `docs/archive/answers_20261124.md:54` raises the currency risk ("Collateral in USDC is a
   dollar position. For a euro investor its EUR/USD swing…") and marks the hedge "a later refinement" (line 60). The
   synthesis lists it as open ("G2… Open as a measurement"). No round measures it. M216 (dollar cycle) is about USD
   strength, not a euro investor's P&L.

@@ -175,3 +175,19 @@ The registry rows stay as written (append-only). These lines record each verdict
   registration. 0 of 30 decided cells eligible; all 240 cells lose before fees (best decided fee-0 mean −1.94 bp per
   fill, day-clustered t −22.3, 79,632 fills; net at 1x/2x/3x −8.94 / −15.94 / −22.94 bp); holdout not read
   (`experiments/c_maker_lat_v1/FINDINGS.md:1`).
+- **R510 xfund_eea_fast** (look 1, read 2026-12-19): PASS at 30 scored days, fund_book NW t 4.54, cumulative net +1.19%;
+  not blind, no proof that the stake beats cash (`experiments/xfund_eea_fast/FINDINGS.md:3`). Later looks stay sealed.
+- **R557 borrow_carry_v1** (2026-12-15): (a) ALIVE on ETH on Hyperliquid only, resting on WETH's Aave supply yield and on
+  July to September; (b) CLOSED for BTC and ETH (`experiments/borrow_carry_v1/FINDINGS.md:11`).
+- **R558 nq_absorb_v1** (2026-12-15): WEAK, one week, t 2.12 against 2.24 (`experiments/nq_absorb_v1/FINDINGS.md:3`).
+- **R559 nq_absorb_conf_v1** (2026-12-16): NULL on nine unseen weeks; closes R558's lead at this rung
+  (`experiments/nq_absorb_conf_v1/FINDINGS.md:3`).
+- **R560 hl_winners_v1** (2026-12-16): a description, no verdict (`experiments/hl_winners_v1/FINDINGS.md:3`).
+- **R561 okx_leads_v1** (2026-12-16): a description of one crash window, no verdict
+  (`experiments/okx_leads_v1/FINDINGS.md:3`).
+- **R562 nq_round_v1** (2026-12-17): NULL (`experiments/nq_round_v1/FINDINGS.md:1`).
+- **R563 llm_replay_v1** (2026-12-17): NULL (`experiments/llm_replay_v1/FINDINGS.md:1`).
+- **R566 eu_carry_v1** (2026-12-22): NULL (`experiments/eu_carry_v1/FINDINGS.md:1`).
+- **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).
+- **R565 carry_band_v1** (2026-12-22): PASS (`experiments/carry_band_v1/FINDINGS.md:1`).
+- **R568 carry_habits_v1** (2026-12-22): NULL and NO (`experiments/carry_habits_v1/FINDINGS.md:1`).

@@ -1,0 +1,3322 @@
+{
+"folder": "data/fresh_funding",
+"source": "https://data.binance.vision, monthly fundingRate files of 659 USDT perpetuals, to 2026-09-30 (fetched in batches of 60; the folder's manifest.json covers the last batch only, this record covers every file)",
+"script": "lab/data.py build fundingRate",
+"recorded_utc": "2026-12-22T07:19:55Z",
+"excluded": [
+"raw"
+],
+"files": 660,
+"bytes": 21255234,
+"combined_sha256": "6867b673883b87f973611ef09a52d6d031084f43df9dcdca5e285a194799b272",
+"subfolders": {
+"fundingRate": {
+"files": 660,
+"bytes": 21255234
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "fundingRate/0GUSDT.parquet",
+"bytes": 59578,
+"sha256": "fb18d2321cf93886bf6128e9456c479e3a61f7bfe08c323069dce5558a1db674"
+},
+{
+"path": "fundingRate/1000CHEEMSUSDT.parquet",
+"bytes": 42417,
+"sha256": "ba65b3e2733dce19e8748abe9ebdc9d82ed48c7de7f1eeff1a55048566de33a6"
+},
+{
+"path": "fundingRate/1000LUNCUSDT.parquet",
+"bytes": 60659,
+"sha256": "598c249eab709acaa9ed52c0af7ad07a996e32196e04f3758429464100af5178"
+},
+{
+"path": "fundingRate/1000RATSUSDT.parquet",
+"bytes": 85342,
+"sha256": "a67ce5a4eda90f4fbe6ceea86620c9fe31d92bbdec4a6350042f445ddf6da771"
+},
+{
+"path": "fundingRate/1000SATSUSDT.parquet",
+"bytes": 68187,
+"sha256": "7dc6961d8738e11ed75ef8f8b1b5f66adf758e5e9401546cedf8148eb5e62ead"
+},
+{
+"path": "fundingRate/1000WHYUSDT.parquet",
+"bytes": 40080,
+"sha256": "3ef424bdd6ac72a3f5d1b8d53e6164be464be577c107b42953a2c0bf43a42e1c"
+},
+{
+"path": "fundingRate/1000XECUSDT.parquet",
+"bytes": 75531,
+"sha256": "af4306f26a38dfb2e00546d7ed195d38e089184c755907b96c0840867d45dbc9"
+},
+{
+"path": "fundingRate/1000XUSDT.parquet",
+"bytes": 23188,
+"sha256": "a63192a74d06ac041ac9f9b8beb7ef014527f7aa6e7b8a02421932db6d839af7"
+},
+{
+"path": "fundingRate/2ZUSDT.parquet",
+"bytes": 32129,
+"sha256": "595405c6396f54561ffdd81701defda18094618d50e8c99675dd9a1519a5496d"
+},
+{
+"path": "fundingRate/42USDT.parquet",
+"bytes": 9064,
+"sha256": "9c69fcbdbe3631d008c883ffe5f3dd609a7d6396dd21535b091091318b264aa9"
+},
+{
+"path": "fundingRate/4USDT.parquet",
+"bytes": 31386,
+"sha256": "da9e5a8e32215e843796ebc3581506c4da097d940ae34315f796cdacac27c166"
+},
+{
+"path": "fundingRate/A2ZUSDT.parquet",
+"bytes": 14274,
+"sha256": "bed4cb8075114c475aebde3e9bd91d846ce884af510ebd14538a7d3f50222628"
+},
+{
+"path": "fundingRate/AAOIUSDT.parquet",
+"bytes": 6529,
+"sha256": "7ad7ca4eba165e9c5bdbae0be88bfd0aa153aafeb0d3630b3fd1c9bffce93624"
+},
+{
+"path": "fundingRate/AAPLUSDT.parquet",
+"bytes": 7983,
+"sha256": "6ca1407e80440efd21a77141b11fdf62b094b3778b50441d529b50f4a14339fb"
+},
+{
+"path": "fundingRate/ACHUSDT.parquet",
+"bytes": 52819,
+"sha256": "7e7156b7b2da9eaf6953c4d283fb005cbc521bca0adcf146f2bff7594622a6fe"
+},
+{
+"path": "fundingRate/ACNUSDT.parquet",
+"bytes": 2326,
+"sha256": "891f7b32731b633a78231283b486c4c5fad8611eac7c79deace89dd8de91c122"
+},
+{
+"path": "fundingRate/ACTUSDT.parquet",
+"bytes": 47031,
+"sha256": "b26a59de179bd17704db7f081fae919f99edfe693deccac938e502aa44abc0e7"
+},
+{
+"path": "fundingRate/ACUUSDT.parquet",
+"bytes": 17147,
+"sha256": "c8583e17e489acf7308e475d3c16d28580f2b08ad7c22c6be171ae2ddb47174b"
+},
+{
+"path": "fundingRate/ACXUSDT.parquet",
+"bytes": 35450,
+"sha256": "41cc95aa243bbff9960ecf8c9571f8be08a7eb0517a932bff2983e0bc430f876"
+},
+{
+"path": "fundingRate/ADBEUSDT.parquet",
+"bytes": 5210,
+"sha256": "847b7320e4dc62c2bdba7b33338074aa329dc80d0ad2299ae8d172f3866c32ef"
+},
+{
+"path": "fundingRate/AERGOUSDT.parquet",
+"bytes": 50053,
+"sha256": "8a3d68efabd314f449c76d3c787f394c6a996d4aefa22662d5ee7135b5a80b74"
+},
+{
+"path": "fundingRate/AEVOUSDT.parquet",
+"bytes": 62027,
+"sha256": "f15da2979f7f59e0a4f2dded701b3ca184c5243d5947e619d9e896164533a00f"
+},
+{
+"path": "fundingRate/AGIXUSDT.parquet",
+"bytes": 28723,
+"sha256": "6bdd029f5f39bf579230ed4b7d110c5313b92f3b8bede78ac93e1596410675a2"
+},
+{
+"path": "fundingRate/AGPUUSDT.parquet",
+"bytes": 2683,
+"sha256": "83e6023f24dfcb3fb72f8603bac7a46d1b34f194265280329f4cb5006ce49a15"
+},
+{
+"path": "fundingRate/AGTUSDT.parquet",
+"bytes": 39900,
+"sha256": "b75631f45a9d1a8fa771b5a1217091312ee9ad14829e461c5f081597e18cad52"
+},
+{
+"path": "fundingRate/AI16ZUSDT.parquet",
+"bytes": 21206,
+"sha256": "63f6b076cb4eea58a8098674b92a4fb6ff18ff3f118950431a0690196552855f"
+},
+{
+"path": "fundingRate/AIAUSDT.parquet",
+"bytes": 45001,
+"sha256": "0c47887c7034295ad5e2d2ce80081687ead03f0814ad62be2183c00f5ae4860c"
+},
+{
+"path": "fundingRate/AIGENSYNUSDT.parquet",
+"bytes": 12913,
+"sha256": "46db1a5afdace2db3ad228f365a536ec525a461a33a6fcc90902ceaa3f6bdbd5"
+},
+{
+"path": "fundingRate/AINUSDT.parquet",
+"bytes": 35949,
+"sha256": "092a79a146c1b02a15086063e45cf2260449ba5eef9817d6c20e38d0b2216d69"
+},
+{
+"path": "fundingRate/AIOTUSDT.parquet",
+"bytes": 44847,
+"sha256": "9054a5755d40d989695f3c3b83b32a3ff7d9d02cecf6a154ffeded1449da644c"
+},
+{
+"path": "fundingRate/AIOUSDT.parquet",
+"bytes": 27430,
+"sha256": "a0680eb205573f5cacced3e69875bc1ccec5a3a0528b8d7ad07d6c5e383086b6"
+},
+{
+"path": "fundingRate/AIUSDT.parquet",
+"bytes": 56489,
+"sha256": "7cf310a10eb328e407f12ce2f3db30669af8c5a01714a80537b924d1d0891def"
+},
+{
+"path": "fundingRate/AIXBTUSDT.parquet",
+"bytes": 51369,
+"sha256": "230f022b07bac71be5d1c0880eac302b4cc323dfcdc7ddd264bfd8c2ddab48e7"
+},
+{
+"path": "fundingRate/AKEUSDT.parquet",
+"bytes": 32681,
+"sha256": "a1d84c072ce68d06596009a71e35ee537c52121823796d83f8360fba4b78d2a3"
+},
+{
+"path": "fundingRate/AKROUSDT.parquet",
+"bytes": 20865,
+"sha256": "9ce9541e64b088752ceed9bd98854468f01e164cb222e90377a4168ebfd6dd46"
+},
+{
+"path": "fundingRate/AKTUSDT.parquet",
+"bytes": 47059,
+"sha256": "5c037f9d644e7e35a4a67b19ece796738043774bd0410ed5638a1d081928478e"
+},
+{
+"path": "fundingRate/ALABUSDT.parquet",
+"bytes": 5137,
+"sha256": "d7ca901b0d369cf1b74a82afc46199483301771bab3fd9b946b69d2f33b360df"
+},
+{
+"path": "fundingRate/ALCHUSDT.parquet",
+"bytes": 47830,
+"sha256": "f28df64fa2e3da004d19d379b52024a8890369678eeec7792de841773b6d4e14"
+},
+{
+"path": "fundingRate/ALLUSDT.parquet",
+"bytes": 20648,
+"sha256": "70a1d417bf560d64620bfcf72ae142c666753b31875288eb19d1c09a981a46f7"
+},
+{
+"path": "fundingRate/ALPACAUSDT.parquet",
+"bytes": 27698,
+"sha256": "48b331f67a2543e0252670cec4a2ceae2809abb503d77a9ef75b705050f1e359"
+},
+{
+"path": "fundingRate/ALPHAUSDT.parquet",
+"bytes": 65916,
+"sha256": "0260cd6b24ead0f96875364b4533f6f56da62271a9378cb18ca40a57b70526db"
+},
+{
+"path": "fundingRate/ALPINEUSDT.parquet",
+"bytes": 33427,
+"sha256": "e2b7fbba0c5f86f4e2921ede32d4cc22de34285719a124cfde06437c75557973"
+},
+{
+"path": "fundingRate/AMATUSDT.parquet",
+"bytes": 5764,
+"sha256": "6af8ea819427c298f5a551c2521618abfc2accae59cfe9c5458f21766348f911"
+},
+{
+"path": "fundingRate/AMBUSDT.parquet",
+"bytes": 44220,
+"sha256": "b8769f6d55cf3f258927adb26c81784777fc17e00e2514b9f3400bd3c2d7b58c"
+},
+{
+"path": "fundingRate/AMZNUSDT.parquet",
+"bytes": 10042,
+"sha256": "50b0349603cd0153fcb13ed70e7028e0549787a94cd4975a072ab2b1b61c2734"
+},
+{
+"path": "fundingRate/ANETUSDT.parquet",
+"bytes": 2657,
+"sha256": "3840744e0a9589a8c25b3fc15d390d28e06df83261108ad6a2fa346cb7f95358"
+},
+{
+"path": "fundingRate/ANIMEUSDT.parquet",
+"bytes": 52622,
+"sha256": "603ee529d85dbb02f4407571cace67138cd34279b038ebf17894a3a84c451ce8"
+},
+{
+"path": "fundingRate/ANKRUSDT.parquet",
+"bytes": 88517,
+"sha256": "29a10e6be13c4c1a40bb6bca7a10313357127bf3cb8db0d6643313a78a8de379"
+},
+{
+"path": "fundingRate/ANTHROPICUSDT.parquet",
+"bytes": 5008,
+"sha256": "fcd7112eb3f87c18cca0c17370d96be6b01e1ec55117e1c080d4f911797a7a2f"
+},
+{
+"path": "fundingRate/ANTUSDT.parquet",
+"bytes": 36004,
+"sha256": "d7dbc81614628fc91f824aad2b424bd19cd7524aa853f38a6b440e0eeabc5815"
+},
+{
+"path": "fundingRate/API3USDT.parquet",
+"bytes": 112709,
+"sha256": "2abaf19c29836691cd03ea18c905db81ff0f1e99be146a823c24d53ccb2249af"
+},
+{
+"path": "fundingRate/APLDUSDT.parquet",
+"bytes": 2569,
+"sha256": "bc6c1526ef03a4c8a7730f1ad5fa4fae1c6591051704fc790cd632d3f82412be"
+},
+{
+"path": "fundingRate/APPUSDT.parquet",
+"bytes": 4901,
+"sha256": "fbd15a2fac9ec91f477640c1a6d1b5ac328c2f720d2ae343714763bcccf3400a"
+},
+{
+"path": "fundingRate/APRUSDT.parquet",
+"bytes": 25804,
+"sha256": "017c1a1a8a4d10a31319345615cd7b61b15b5745114904ad5b1476cb23eea3ca"
+},
+{
+"path": "fundingRate/ARIAUSDT.parquet",
+"bytes": 30580,
+"sha256": "d624976e56f33800a8761fb3aa1c9d037341dd8253c77de37a2ae9b266c15878"
+},
+{
+"path": "fundingRate/ARKMUSDT.parquet",
+"bytes": 46559,
+"sha256": "ecab3fec9c3b69101092263239424d86417ac77fa2cd124a2562ec8d0edf2e22"
+},
+{
+"path": "fundingRate/ARKUSDT.parquet",
+"bytes": 65474,
+"sha256": "ab70c23b9cdf9f2c2b89da5c63ba3ed85441e7f1fd67e016f3d8289850f126d1"
+},
+{
+"path": "fundingRate/ARMUSDT.parquet",
+"bytes": 6389,
+"sha256": "c3ea6cdeea14d5dd6a01fff12898a0e0245600f84f69d067368a96f39d948b6b"
+},
+{
+"path": "fundingRate/ARPAUSDT.parquet",
+"bytes": 67994,
+"sha256": "d3ea8c85f1be53b2816617c7d619c218b9a7ab1f08bf7a6cb0203a03a52e6915"
+},
+{
+"path": "fundingRate/ARUSDT.parquet",
+"bytes": 70951,
+"sha256": "a17ffd9b7951238120396bdca32e590868921faa257b9401275307415c5fbb4c"
+},
+{
+"path": "fundingRate/ARXUSDT.parquet",
+"bytes": 9239,
+"sha256": "3c9f4b23631cc26efdec8bef446e05386004a178a560b84d0f501dff733573e1"
+},
+{
+"path": "fundingRate/ASMLUSDT.parquet",
+"bytes": 5520,
+"sha256": "57958c6f4d16dcab6065edf64da1ef29c04d16e9dff7dd1f39384f773e2ddd80"
+},
+{
+"path": "fundingRate/ASRUSDT.parquet",
+"bytes": 30746,
+"sha256": "9a3880337593679ca1a7f62cb659207751723c9fa555aba4faa05513944cb85c"
+},
+{
+"path": "fundingRate/ASTRUSDT.parquet",
+"bytes": 51827,
+"sha256": "7e710d8e89ee1300a072e0d660fe5ad17bdd27cede400ffe57d1d997ffc9ce81"
+},
+{
+"path": "fundingRate/ASTSUSDT.parquet",
+"bytes": 5837,
+"sha256": "b592806779c1600df2f3ef1a2c2b41b71e8494736e2f313228f565068a76322f"
+},
+{
+"path": "fundingRate/ATAUSDT.parquet",
+"bytes": 61414,
+"sha256": "4d5c4f94c13544f33bf19d11418fec76906247ac2c32d1755cb15a2337c9777e"
+},
+{
+"path": "fundingRate/ATHUSDT.parquet",
+"bytes": 39402,
+"sha256": "ca993e03b713b26ff735a6b515b4e0551858e92ddd0c0ff7909af0b3f239aaf8"
+},
+{
+"path": "fundingRate/ATUSDT.parquet",
+"bytes": 20344,
+"sha256": "354c2f3e355d25b152a975ae2f51b571fc8ee0541e1574bda986f9f1954ab9e8"
+},
+{
+"path": "fundingRate/AUCTIONUSDT.parquet",
+"bytes": 76119,
+"sha256": "dae9d03cae7b72b404d7f50c9f268d5000231ab9fd0dac2090e1535507d1f410"
+},
+{
+"path": "fundingRate/AUDIOUSDT.parquet",
+"bytes": 40215,
+"sha256": "74ad720329196fcec9cc81e01035faf5f38364835fc968eea18cfde3dac4846e"
+},
+{
+"path": "fundingRate/AUSDT.parquet",
+"bytes": 33939,
+"sha256": "b0359c2eebc9978279940912e546aa33617c02160e868293c32333e3d03c70fb"
+},
+{
+"path": "fundingRate/AVAAIUSDT.parquet",
+"bytes": 47086,
+"sha256": "5e10edaaa57b34538fc00474170f04a805113465fe2a34ef88696ee59a18e8e5"
+},
+{
+"path": "fundingRate/AVAUSDT.parquet",
+"bytes": 40496,
+"sha256": "358ec133528761702b97e000c1dafb652d12b24afb6e78ba919fe178c1d8f68e"
+},
+{
+"path": "fundingRate/AVGOUSDT.parquet",
+"bytes": 7804,
+"sha256": "2f83057e4fc8fa81bb40cb7e3879d46c6339df9d45779ce4c821782773dc638c"
+},
+{
+"path": "fundingRate/AWEUSDT.parquet",
+"bytes": 35315,
+"sha256": "5ab43f9885d3c2154d0b0154fc94ea7bee1e72b070cf1bb638e66f40d17446fd"
+},
+{
+"path": "fundingRate/AXTIUSDT.parquet",
+"bytes": 5882,
+"sha256": "47f6a355759c00a7e0e6e73bbb64dbd681e1937c3d5a3c4b66bf03e07893551e"
+},
+{
+"path": "fundingRate/AZTECUSDT.parquet",
+"bytes": 17816,
+"sha256": "95d218ded06f9b43d063621080d98623f29660c69d59973c2baba3420c92a584"
+},
+{
+"path": "fundingRate/B2USDT.parquet",
+"bytes": 40697,
+"sha256": "fb568ad0ce27497e82746fac9b34a8b782b7c13027aaa0c8063288460c0a52d7"
+},
+{
+"path": "fundingRate/B3USDT.parquet",
+"bytes": 30794,
+"sha256": "4feac023a8d3f173eb0e788e79c57dc2e9d7bb48630ec027ef46c762edf79bc2"
+},
+{
+"path": "fundingRate/BABAUSDT.parquet",
+"bytes": 7975,
+"sha256": "6575d58527f9d38ce669eff3f300646efead572d5b2f20f5c209e0e5cfa7ddea"
+},
+{
+"path": "fundingRate/BABYUSDT.parquet",
+"bytes": 40923,
+"sha256": "6965ba488e79c8acd406ea76f6efcf1ecd844bef48f1683dca7888ab4712a549"
+},
+{
+"path": "fundingRate/BADGERUSDT.parquet",
+"bytes": 39203,
+"sha256": "1cfa5ef03ccade1afefb93c9af1c58a861b4cd71983c0fdf50dad35394bd4624"
+},
+{
+"path": "fundingRate/BAKEUSDT.parquet",
+"bytes": 58850,
+"sha256": "ed71814614d9696db9039ff8004e1c177fea7c9aef0f79d6dca4069caf691daa"
+},
+{
+"path": "fundingRate/BALUSDT.parquet",
+"bytes": 68518,
+"sha256": "8d88fd41659109f847e0afeaa224aca30fca46a678e5765370885c469c8417ac"
+},
+{
+"path": "fundingRate/BANANAS31USDT.parquet",
+"bytes": 34077,
+"sha256": "79780bb4827e520aedca786361309f7140da512a681adc47a5877ee874304711"
+},
+{
+"path": "fundingRate/BANANAUSDT.parquet",
+"bytes": 62011,
+"sha256": "f227ab4623ee47e3f9227c7cfc9f8a53e994a408133e2d924848c53acc264da2"
+},
+{
+"path": "fundingRate/BANDUSDT.parquet",
+"bytes": 86671,
+"sha256": "0b206582cedd983047fe60d0e4db9de16a9d7853c45c79d6aad249f44c9fcfbd"
+},
+{
+"path": "fundingRate/BANKUSDT.parquet",
+"bytes": 36589,
+"sha256": "4c6da1729e7db4224e7425fc37fc2cbad6cbac9ec944838f939efe2422d4d334"
+},
+{
+"path": "fundingRate/BANUSDT.parquet",
+"bytes": 53019,
+"sha256": "4e082f4b944563fb6d8756ecee9a250e3d165caa899bd567bd2171d59185b1b6"
+},
+{
+"path": "fundingRate/BARDUSDT.parquet",
+"bytes": 41907,
+"sha256": "7ebec289629179b410746423b96424ca866756974e355ae1bde90fea4a1b1dad"
+},
+{
+"path": "fundingRate/BASEDUSDT.parquet",
+"bytes": 13017,
+"sha256": "9fa2143deb276a368842ed9830b29c2ac652fa2373b3c970577697d49e49c7a3"
+},
+{
+"path": "fundingRate/BASUSDT.parquet",
+"bytes": 32963,
+"sha256": "6ea0e515262c74e7e5beecf8a83dc7f765c99bb852032d64d9eabd5a11a025cc"
+},
+{
+"path": "fundingRate/BDXNUSDT.parquet",
+"bytes": 20634,
+"sha256": "f3cbfb5b0a413a146bf12c1c3f3f9067446b36eaae07ec8277b6142a10137098"
+},
+{
+"path": "fundingRate/BEAMXUSDT.parquet",
+"bytes": 69180,
+"sha256": "4cb0567e934851a71f3aa7e72e0bb9446f11f0758fa9e024ae517459a29d3002"
+},
+{
+"path": "fundingRate/BEATUSDT.parquet",
+"bytes": 33888,
+"sha256": "020a9545af3f131649ebe97044dc809da83c39719f9da9bfb132072232a755a1"
+},
+{
+"path": "fundingRate/BELUSDT.parquet",
+"bytes": 80367,
+"sha256": "55247759a171dd4b584e7cb20129f1fbd973accd8807e85d31a0dd51cedbbdef"
+},
+{
+"path": "fundingRate/BEUSDT.parquet",
+"bytes": 6013,
+"sha256": "689fa9885cc941a3f5bb6aef57e3b3b889e4f3ea4312b0ff89e86f3e74660c73"
+},
+{
+"path": "fundingRate/BIDUSDT.parquet",
+"bytes": 25988,
+"sha256": "15ffdbe346fd6414533dda8a27af4a60f7eb28126f63e3f7568e03456df544b3"
+},
+{
+"path": "fundingRate/BIGTIMEUSDT.parquet",
+"bytes": 76675,
+"sha256": "63986bd14e51c92e3be44f76da40f06e4a857c1d88c4ec60460985634d5e53be"
+},
+{
+"path": "fundingRate/BILLUSDT.parquet",
+"bytes": 12013,
+"sha256": "cd1f9155dfdda24a0255547af9c5b25587831fc3bb6757d2594f3bf7118de63a"
+},
+{
+"path": "fundingRate/BIRBUSDT.parquet",
+"bytes": 18672,
+"sha256": "26e7a1ae1d95bd4f3a43c5e7c3ef37da29a6603f694631d662459ab208bb155a"
+},
+{
+"path": "fundingRate/BITOUSDT.parquet",
+"bytes": 4264,
+"sha256": "101e274bcb82d59afbb8c42333b677a256bffc1f51a27072726b099023eaf970"
+},
+{
+"path": "fundingRate/BLESSUSDT.parquet",
+"bytes": 28232,
+"sha256": "5425e241825d34130e0e11f5c560c5b7d9ed12859874f9a42ac32ea35fb77869"
+},
+{
+"path": "fundingRate/BLUAIUSDT.parquet",
+"bytes": 30637,
+"sha256": "fb9187dcc068188198c95d8dec55d4140fa190a231a1eb4fd4abadc23ec445c9"
+},
+{
+"path": "fundingRate/BLURUSDT.parquet",
+"bytes": 60042,
+"sha256": "693445d74c6ed5dc04e7a29d95e08a22ea1b111a63f6184a6559ee2e08cb35ab"
+},
+{
+"path": "fundingRate/BLZUSDT.parquet",
+"bytes": 83531,
+"sha256": "86ce04bc51f434db0a04f8786ead9ef337d723fae43900af8fe9d30732ba7a1f"
+},
+{
+"path": "fundingRate/BMNRUSDT.parquet",
+"bytes": 6061,
+"sha256": "76d518c9784135aa01412f6bb9bd2620491081d0e641c3e83b78669ec91b5d71"
+},
+{
+"path": "fundingRate/BMTUSDT.parquet",
+"bytes": 38690,
+"sha256": "050b47661a4a2656d9952e454c7d293289bc9e5769f8c55d1862f9e5257b0fda"
+},
+{
+"path": "fundingRate/BNTUSDT.parquet",
+"bytes": 48091,
+"sha256": "03cbcae3b8daf0d535182badba46c5da297f8e0dd49e2fe3a99554518ac82bac"
+},
+{
+"path": "fundingRate/BNXUSDT.parquet",
+"bytes": 34073,
+"sha256": "e7990bb4b4c6a5b8265c2e89c5ec16bce1ce37d77f378a1e53ee6b8ce6da6592"
+},
+{
+"path": "fundingRate/BOBUSDT.parquet",
+"bytes": 14085,
+"sha256": "88d5801ac765c79951b3b22867bf67a8f8fce407ccb7073c6e2babd9b77d4a51"
+},
+{
+"path": "fundingRate/BONDUSDT.parquet",
+"bytes": 42454,
+"sha256": "22d0df56df32265f5c8668e0ffdfd884d81cb10847af649d4b065913d0532671"
+},
+{
+"path": "fundingRate/BOTUSDT.parquet",
+"bytes": 5346,
+"sha256": "edcaccc9fd1df6851bc1ba880bed31f02ed33216efb55264c57dc9c80e281ee8"
+},
+{
+"path": "fundingRate/BREVUSDT.parquet",
+"bytes": 19429,
+"sha256": "dcad65acf7e36e2bec58493d68810c0302c2faf4a6bed286145933f0679108da"
+},
+{
+"path": "fundingRate/BRKBUSDT.parquet",
+"bytes": 6693,
+"sha256": "19caca89e2bdc4950bde3118cf6e9ec813dd41c5c1c7dd935ff97077cd18bed9"
+},
+{
+"path": "fundingRate/BROCCOLIF3BUSDT.parquet",
+"bytes": 64765,
+"sha256": "e979b42f698345e21a34fd2d86d024881c0faeae0574fcb44a3777f09eac2462"
+},
+{
+"path": "fundingRate/BRUSDT.parquet",
+"bytes": 39889,
+"sha256": "02d83ab25dc1e92dda1bbecae3ea5d4db8948c39fa041c2fd83137b396dc807e"
+},
+{
+"path": "fundingRate/BSBUSDT.parquet",
+"bytes": 16838,
+"sha256": "b84b38882d7d862c70e7f34f9387f4c2e1e4fb215a3ce274add8c51cc9849443"
+},
+{
+"path": "fundingRate/BSPUSDT.parquet",
+"bytes": 5273,
+"sha256": "abb364495863d0f107c52f049cf39c3303beaf97b177382c567988f1dff4e991"
+},
+{
+"path": "fundingRate/BSVUSDT.parquet",
+"bytes": 78390,
+"sha256": "3a922c9b7d272006d6944fa2f62c2cb6e4b68fac83ad9a93bafedaba1177296a"
+},
+{
+"path": "fundingRate/BSWUSDT.parquet",
+"bytes": 27745,
+"sha256": "80886902291b8ccbdaeb5b60f26c746a3a47f894a4649ddeae63dc9f7a8d6b6a"
+},
+{
+"path": "fundingRate/BTRUSDT.parquet",
+"bytes": 31127,
+"sha256": "beb3f90302047e909af15747fc1f3a79461a82e3571ddec0ab169a71dcce0ec5"
+},
+{
+"path": "fundingRate/BTSUSDT.parquet",
+"bytes": 39394,
+"sha256": "192e18b7fc5648a84a9058ac6f1c95a116de1d9b9449fc597a702d17b6398a4e"
+},
+{
+"path": "fundingRate/BTTUSDT.parquet",
+"bytes": 14228,
+"sha256": "5cb5e1e1407e15c4e44346feccd8d9cbe86637a4bd70b1cee0b26851c958eddf"
+},
+{
+"path": "fundingRate/BTWUSDT.parquet",
+"bytes": 13815,
+"sha256": "2eb82e337d8d828c1f92a6bdc950ac76a2a8bd460b0157d0b0e85f6633d5fb38"
+},
+{
+"path": "fundingRate/BULLAUSDT.parquet",
+"bytes": 43741,
+"sha256": "07ab29af43a439a10566323ae71f0a1d3aafb3163b2e925dd7e063ac356c3bf7"
+},
+{
+"path": "fundingRate/BUSDT.parquet",
+"bytes": 38690,
+"sha256": "7febfd3087d46f428ea697e4f10abe91b88f624209ab443548362ae9b111d380"
+},
+{
+"path": "fundingRate/BWETUSDT.parquet",
+"bytes": 2339,
+"sha256": "5f96560365e30053fcb5e72f546467872c63eb089bbe6c5adecd6b79ffab032a"
+},
+{
+"path": "fundingRate/BXUSDT.parquet",
+"bytes": 5984,
+"sha256": "86bef8d1d00e8bcda7f8a9afe48a99be1f5ac4edc3b81787396cc1b7221b5699"
+},
+{
+"path": "fundingRate/BYDUSDT.parquet",
+"bytes": 3866,
+"sha256": "2142dabc6c957f7f22607cf86044b8267caca9331837f3fd2eabeb0185b6177c"
+},
+{
+"path": "fundingRate/BZUSDT.parquet",
+"bytes": 16711,
+"sha256": "671e6b7c5934b2ee9bcbd65d33afd67bc6bb0c75058288d8f721a21856ddcd8d"
+},
+{
+"path": "fundingRate/CAPUSDT.parquet",
+"bytes": 9161,
+"sha256": "63004b299d392bcfe0748c5e8e3508674b2234c5204224afc7afc483581cee38"
+},
+{
+"path": "fundingRate/CARVUSDT.parquet",
+"bytes": 25724,
+"sha256": "0c3f8f7a5713df8c118754b55f8a9e3c4c6592fff613e77147b03660a0b063a7"
+},
+{
+"path": "fundingRate/CATUSDT.parquet",
+"bytes": 6235,
+"sha256": "5a321fa0b64a29e4c196f2a4bdb662990e2ccb014f8541b0f949986be0b18d9b"
+},
+{
+"path": "fundingRate/CBRSUSDT.parquet",
+"bytes": 6765,
+"sha256": "069ac8023256192bc5ad45cd265a9865ef2a20acc03ce0456c5ca490bf0ea8de"
+},
+{
+"path": "fundingRate/CCUSDT.parquet",
+"bytes": 25155,
+"sha256": "ed4bb5fc852d981119db35f8563d96ff78ed5dfde5053fc850da94071b5d8318"
+},
+{
+"path": "fundingRate/CELOUSDT.parquet",
+"bytes": 66538,
+"sha256": "6adf3e9fdcbd7e5a166cfed320c9399e0997b13733e1fc315aaf20780c03c85d"
+},
+{
+"path": "fundingRate/CELRUSDT.parquet",
+"bytes": 72737,
+"sha256": "a32291adf28918a0cc21b7ad9af33dafe1eeb97c28d85a3b9a49e629d98d23e4"
+},
+{
+"path": "fundingRate/CETUSUSDT.parquet",
+"bytes": 45764,
+"sha256": "fe566933d57fa98978125d6061d0af779eee1500794543601a94fdb00af4a5cd"
+},
+{
+"path": "fundingRate/CGPTUSDT.parquet",
+"bytes": 40536,
+"sha256": "44eeaf1490d3a251abc191866b52d3551d8f0ecdd495b4a48ce5ba6a2aef1786"
+},
+{
+"path": "fundingRate/CHESSUSDT.parquet",
+"bytes": 30867,
+"sha256": "c46cd01f36d21331c3eea7c734212d80627129ee699d3e5b8660e4b1af733a35"
+},
+{
+"path": "fundingRate/CHRUSDT.parquet",
+"bytes": 73316,
+"sha256": "5c0f8684e7b896415519751e8146e190f2041a931c1d2cfe433e650feabc67d8"
+},
+{
+"path": "fundingRate/CIENUSDT.parquet",
+"bytes": 4914,
+"sha256": "a829dbbf3e28a2b3297b65301f91d28a1b85a689edbcc690e087a25e7e0a409d"
+},
+{
+"path": "fundingRate/CKBUSDT.parquet",
+"bytes": 48489,
+"sha256": "651dcef2abf71ca9d0974d08ea4212a7bbf932b0b88ea60316214333c0fff278"
+},
+{
+"path": "fundingRate/CLANKERUSDT.parquet",
+"bytes": 25984,
+"sha256": "9cb8432ed8fdedc65ed9f0fa7bf3fa958c0f63c083b414032c2deb011be410d8"
+},
+{
+"path": "fundingRate/CLOUSDT.parquet",
+"bytes": 32282,
+"sha256": "93de706fb29beeac5b7cbe3c75bd121b8531f96b01663b03f7be0c436bca2eb0"
+},
+{
+"path": "fundingRate/CLUSDT.parquet",
+"bytes": 17001,
+"sha256": "28f4b0dfdf638537187f1462a00fb49c2d063dec9125e54fc351ccef69498d97"
+},
+{
+"path": "fundingRate/COAIUSDT.parquet",
+"bytes": 37301,
+"sha256": "a14ddb84c3961e4f40d6cca47e812c0aa08bb46eda861825ad1967a374b5472c"
+},
+{
+"path": "fundingRate/COCOSUSDT.parquet",
+"bytes": 15037,
+"sha256": "2cb8d14e4c04e6c67c1c62c361bc41b0090f9b2711363d5de9129e0b18ad3310"
+},
+{
+"path": "fundingRate/COHRUSDT.parquet",
+"bytes": 6318,
+"sha256": "b0ff6f685db34d49c43f76355429609d0b606f14a0b7c69651b825014918c009"
+},
+{
+"path": "fundingRate/COINUSDT.parquet",
+"bytes": 10238,
+"sha256": "5b6bf720b123b68c814e9e2f427bc50697bfb4545c1616a38d0090fa8fe6b740"
+},
+{
+"path": "fundingRate/COLLECTUSDT.parquet",
+"bytes": 23342,
+"sha256": "491b27f9dca540e83f06c020747758034bf96ca1cafd43550a87e2eeaa2ff26d"
+},
+{
+"path": "fundingRate/COMMONUSDT.parquet",
+"bytes": 8362,
+"sha256": "95cbdbe0bebf8f6501e157131cbd392fd0ae77f032e96a01dacf2da8bffadf4e"
+},
+{
+"path": "fundingRate/COSTUSDT.parquet",
+"bytes": 4971,
+"sha256": "973d8fd7b0b0907b90b1776a09284c1dda85840b8ea630bc97f14e1f9bf115f9"
+},
+{
+"path": "fundingRate/COSUSDT.parquet",
+"bytes": 42263,
+"sha256": "a759f46052888e0b9ae56362af1b23471267c96cdcd36df57781fb954ce1c0ea"
+},
+{
+"path": "fundingRate/COTIUSDT.parquet",
+"bytes": 91014,
+"sha256": "599bc338fbc5983580b9a58fc7775fb216ebf5e0bbd799788d581ec77726b52b"
+},
+{
+"path": "fundingRate/COWUSDT.parquet",
+"bytes": 47784,
+"sha256": "b259101016b160c24013056fb78ddd9913ce5b41016aaff5c3c9263e03ca8f6e"
+},
+{
+"path": "fundingRate/CRCLUSDT.parquet",
+"bytes": 11783,
+"sha256": "6c49d7df65554e2c46d5d67ae1f05995b0c78e1eb44e3937be3082ac25d8fd9f"
+},
+{
+"path": "fundingRate/CRDOUSDT.parquet",
+"bytes": 5568,
+"sha256": "64e2329083a43d60f1cb572ecc4f167778677b309fa15a2152cb3b7c7b51ca6b"
+},
+{
+"path": "fundingRate/CRMLUSDT.parquet",
+"bytes": 2326,
+"sha256": "f0f0d4c1f5c9f99baad908d786e124992298d1ee819457354eadbabd136603fc"
+},
+{
+"path": "fundingRate/CRMUSDT.parquet",
+"bytes": 5380,
+"sha256": "13c0ac704c134690fa681f04332b187ff38dbcc6d2e21689266cafd6324cb1f8"
+},
+{
+"path": "fundingRate/CROSSUSDT.parquet",
+"bytes": 27243,
+"sha256": "b047d3c487f2d65cc39a63cd0ce17a9ebd1bed5c332a3958b8f7c19bd857f738"
+},
+{
+"path": "fundingRate/CRWDUSDT.parquet",
+"bytes": 5350,
+"sha256": "d55a2447fc34c09cd407ad77990c15a346cb917832db6f58fdde742b73aa42a0"
+},
+{
+"path": "fundingRate/CRWVUSDT.parquet",
+"bytes": 6294,
+"sha256": "4c81b79ff0233320e518681066989dbd6907330bed5158022047ecd9f8ac852c"
+},
+{
+"path": "fundingRate/CSCOUSDT.parquet",
+"bytes": 5817,
+"sha256": "68d0e665518e7961817b06f3399f8457cd12596365449b845c7b58e9db190d06"
+},
+{
+"path": "fundingRate/CSOPSAMSUNG2LUSDT.parquet",
+"bytes": 5365,
+"sha256": "cbda36de06c11fa12bfb7bfea23e2f5d26bbd160c22453c5c24d88bff4e19b0b"
+},
+{
+"path": "fundingRate/CSOPSKHYNIX2LUSDT.parquet",
+"bytes": 5320,
+"sha256": "646afeab4b3f7c2dbb9370a2e4e15aee28bb57d81f0cf93a648d6047f7edcc94"
+},
+{
+"path": "fundingRate/CTKUSDT.parquet",
+"bytes": 93449,
+"sha256": "c8823eb944ecb8126df84f0a55e2e777ec1fe66b662d9c043bc70e47dac5ae9e"
+},
+{
+"path": "fundingRate/CTRUSDT.parquet",
+"bytes": 10992,
+"sha256": "2df80b289dfcbee5f9f12c536303481ff330595c3ad7c326736accd793ed3130"
+},
+{
+"path": "fundingRate/CUDISUSDT.parquet",
+"bytes": 12236,
+"sha256": "bb887572d3f3fafb6281f8e492f535175f3a1b0081ee6de5ab980bb6b9995d37"
+},
+{
+"path": "fundingRate/CUSDT.parquet",
+"bytes": 30852,
+"sha256": "debfccbaab814a3fef019f9845f19d22240bbb06255c489f5ed2ce04c7c87f2a"
+},
+{
+"path": "fundingRate/CVCUSDT.parquet",
+"bytes": 101478,
+"sha256": "0abb74f620bef7cc75f2f77cf31c08afb17e80141cde7c7c1bf1c00b8d0eede7"
+},
+{
+"path": "fundingRate/CVNAUSDT.parquet",
+"bytes": 2348,
+"sha256": "bb5d2578cf659839c808423f2fff212b7f40d0f101883d16c32c6a9767229ba4"
+},
+{
+"path": "fundingRate/CXMTUSDT.parquet",
+"bytes": 4760,
+"sha256": "47012289db780df861c509f755a3df18a684c7eb89309d979ece61abb6ab380b"
+},
+{
+"path": "fundingRate/CYBERUSDT.parquet",
+"bytes": 86409,
+"sha256": "3a74b36572c99f0a8fdb35b1b8c7465de9fd2e1cf4ef9dbc97c24d1eddc6c097"
+},
+{
+"path": "fundingRate/CYPHUSDT.parquet",
+"bytes": 2730,
+"sha256": "3984c49a42949195588355e997e604f7b0d99c44d1bf00d77f69c1e628fa413f"
+},
+{
+"path": "fundingRate/CYSUSDT.parquet",
+"bytes": 24047,
+"sha256": "ff6728a00017ab11e84ed931b43826da6236324b99a6e36b4370189173d0354d"
+},
+{
+"path": "fundingRate/DAMUSDT.parquet",
+"bytes": 21846,
+"sha256": "a0f73168a81ac0c76055ec362f33c386fd95cecc19572fb5abf56fd67d473078"
+},
+{
+"path": "fundingRate/DARUSDT.parquet",
+"bytes": 37627,
+"sha256": "a976721615b02095f620f0f7670436eabb2de2d362f4b5405c6dd4523dd45145"
+},
+{
+"path": "fundingRate/DDOGUSDT.parquet",
+"bytes": 3052,
+"sha256": "24168f0193bed71715afff775ff3347ae23b27809b937477dbacba443e36c830"
+},
+{
+"path": "fundingRate/DEEPUSDT.parquet",
+"bytes": 41412,
+"sha256": "1f810756d8461b953d1696ca4bf165c7eed6d56be997c1f8e7993df3f20eba8a"
+},
+{
+"path": "fundingRate/DEFIUSDT.parquet",
+"bytes": 69535,
+"sha256": "de374a00ec07e3f5724834e408f025db45f2dbd8c05a08ceb2d0b867afad642b"
+},
+{
+"path": "fundingRate/DEGENUSDT.parquet",
+"bytes": 33387,
+"sha256": "856099bd201089d73016348871b8213ee482c4f6c8b986991fedd936f359df03"
+},
+{
+"path": "fundingRate/DEGOUSDT.parquet",
+"bytes": 29304,
+"sha256": "c25e1e78d3e55cecda5cf1ed29f1441137dd855ebb013c0b12891201d9a8cae8"
+},
+{
+"path": "fundingRate/DELLUSDT.parquet",
+"bytes": 5796,
+"sha256": "c3cd5c114631ecdfcc88acac6f2b25a9cacab7f31abdbf1ab07a412059307791"
+},
+{
+"path": "fundingRate/DENTUSDT.parquet",
+"bytes": 67869,
+"sha256": "59bdd59a2ed0986d8bd1d17ffeca6ec5b644f9feae7ff73f31d0fcc62de6d773"
+},
+{
+"path": "fundingRate/DFUSDT.parquet",
+"bytes": 24321,
+"sha256": "868e78f20f5e5bb315331aec2b1532f5db37f236e252ae2285e95a19d12526cb"
+},
+{
+"path": "fundingRate/DGBUSDT.parquet",
+"bytes": 53406,
+"sha256": "83a97b07f55f206d52f05cc3de72c09269afe20ff5b77c9f2c00159c26e357e8"
+},
+{
+"path": "fundingRate/DIAUSDT.parquet",
+"bytes": 49209,
+"sha256": "cf230a1affd224302f5ce94fe42b88a8dfd534bc73c5acfea1500caf1b6f7a41"
+},
+{
+"path": "fundingRate/DISUSDT.parquet",
+"bytes": 5916,
+"sha256": "fc0629b76dfa27ae913980a713fb5876594e4d90b4c272a31ea66696aa94cd6a"
+},
+{
+"path": "fundingRate/DJTUSDT.parquet",
+"bytes": 3258,
+"sha256": "d09c8ba97f5640560db7f665ee1a0f130b4eba80bd06bd72fdd68c09d7cc0dfc"
+},
+{
+"path": "fundingRate/DKNGUSDT.parquet",
+"bytes": 5169,
+"sha256": "d2d5af456a95ef1614cb031b697600158e355831efecec81fb3f8e6b8ec6a374"
+},
+{
+"path": "fundingRate/DMCUSDT.parquet",
+"bytes": 14952,
+"sha256": "89480be40e3b0ed5dbe708c8bbf654e358e092d2bc7d4b8e2e0c598707d4a1db"
+},
+{
+"path": "fundingRate/DODOUSDT.parquet",
+"bytes": 20584,
+"sha256": "97b8b3a8e2238317e9db7376442dd837dc62fc574038eefde5904cb39e7f7614"
+},
+{
+"path": "fundingRate/DOGSUSDT.parquet",
+"bytes": 53038,
+"sha256": "e8ae5b1af6e12431e5257c76d2edb42e4aca4b582376c21cdd5de00ca358c031"
+},
+{
+"path": "fundingRate/DOLOUSDT.parquet",
+"bytes": 35987,
+"sha256": "650157e277d2effe66666fde8eaa0ee5bfde81ba63c4c193a63ec6af7e2896ac"
+},
+{
+"path": "fundingRate/DOODUSDT.parquet",
+"bytes": 54692,
+"sha256": "4782b410f4e6db9081b2a217b3b33462976f8be5835c45e777c94192b115d856"
+},
+{
+"path": "fundingRate/DOSUSDT.parquet",
+"bytes": 5963,
+"sha256": "5bc951d88f58a46a561e13678bd951c1efe86764f2c50cefc8c7eafcb7b53399"
+},
+{
+"path": "fundingRate/DRAMUSDT.parquet",
+"bytes": 7479,
+"sha256": "908fbcf4634a05f33b838bfe4008c8d445fcb39e478ed5186a8f43077f70b631"
+},
+{
+"path": "fundingRate/DRIFTUSDT.parquet",
+"bytes": 49535,
+"sha256": "2a9a24bc287b3e0883be922b61c3cb94e6ddbf74f8d0c78f30c430b4d61185a1"
+},
+{
+"path": "fundingRate/DUSDT.parquet",
+"bytes": 36781,
+"sha256": "9f41da23fe48c4cb9f169460beeea963f9780322ee258a8d87f33c27199b583d"
+},
+{
+"path": "fundingRate/DUSKUSDT.parquet",
+"bytes": 74437,
+"sha256": "b485ffe4a6f488cfb663c8177acad6e78d6d6100d17c7addd6a21ccbfa1cd297"
+},
+{
+"path": "fundingRate/DYMUSDT.parquet",
+"bytes": 71380,
+"sha256": "ea90177ec7dec7a586f140e348f027805d7672c3cc75bd75b255f3a280ebcd59"
+},
+{
+"path": "fundingRate/EBAYUSDT.parquet",
+"bytes": 5815,
+"sha256": "e38066f4d5d66ad04f4f1abdb7997f61d93e27dcff11e8cf700cfeca9dcb224b"
+},
+{
+"path": "fundingRate/EDENUSDT.parquet",
+"bytes": 23686,
+"sha256": "688d3cfd38b12343a9e3df0b6e05f753ea10aa8c67e4ff5cb868a142a224b05a"
+},
+{
+"path": "fundingRate/EDGEUSDT.parquet",
+"bytes": 17309,
+"sha256": "90f3e9419fdccd8bc6c945ee952f37cb85fd1cec46dd8fcb494ef5e5444c1a60"
+},
+{
+"path": "fundingRate/EDUUSDT.parquet",
+"bytes": 44950,
+"sha256": "6d62f387ca5e3e9c85ac453ddced4f117fe9e2917562f200ca33685c48497eaa"
+},
+{
+"path": "fundingRate/ELSAUSDT.parquet",
+"bytes": 19438,
+"sha256": "5a237f3dfe97a83f493417b6286eb5f7a51cde54924db1a5a945592538ca330e"
+},
+{
+"path": "fundingRate/ENJUSDT.parquet",
+"bytes": 100499,
+"sha256": "df916a5cfcc6aacb83c00010d43b05617d846d127c5ee33b1e3c73f689d9fa7e"
+},
+{
+"path": "fundingRate/ENSOUSDT.parquet",
+"bytes": 31155,
+"sha256": "0f085d28a3afc3335e02f0d05cca936fe6744df6b023aadd989f58c238f95035"
+},
+{
+"path": "fundingRate/EPICUSDT.parquet",
+"bytes": 38432,
+"sha256": "1b2cee35633056edb7491c4016c41051ac515b2c4bee267d4616e5168da15d85"
+},
+{
+"path": "fundingRate/EPTUSDT.parquet",
+"bytes": 19950,
+"sha256": "0bab09af32f653247ed40d2cc2594d9bdf8833582feb4bcf7318564d785a309e"
+},
+{
+"path": "fundingRate/ERAUSDT.parquet",
+"bytes": 40078,
+"sha256": "e7b9dfb2eeb544e932e36f72a3deb9b45cfec6415910e8367927bd7d30181f97"
+},
+{
+"path": "fundingRate/ESPORTSUSDT.parquet",
+"bytes": 40755,
+"sha256": "cd9b5469892fcc99df74dff88aa5614c3568a48606dbcbdd20ed654f4828c70b"
+},
+{
+"path": "fundingRate/ESPUSDT.parquet",
+"bytes": 23248,
+"sha256": "cf84363525269d46bb1b92b86841a54b8d4f43f1bd7bc91b55dc9d6b341af791"
+},
+{
+"path": "fundingRate/ETHWUSDT.parquet",
+"bytes": 63835,
+"sha256": "2208d5d54181e1e2ba8d0a6d48b5922e0716fb592b949a259a51e6fb5be60960"
+},
+{
+"path": "fundingRate/EULUSDT.parquet",
+"bytes": 22947,
+"sha256": "f5f5eabb364cc8df4c32a44fc45e59f0444e2ed910e23bd69a984e5d26cd0b30"
+},
+{
+"path": "fundingRate/EVAAUSDT.parquet",
+"bytes": 30843,
+"sha256": "355f427d42b08d28669c240a823581e19c0060bd65dd89845db20b3448332a6f"
+},
+{
+"path": "fundingRate/EWJUSDT.parquet",
+"bytes": 8230,
+"sha256": "72d26103dbe7827ee76eae77a39dab25b75defe5fcb96f4373703068d8d7457f"
+},
+{
+"path": "fundingRate/EWTUSDT.parquet",
+"bytes": 5739,
+"sha256": "f2b70ba3aee67723885823a206fb308a49799fe71e941e8ea48fd2d882dcf191"
+},
+{
+"path": "fundingRate/FFUSDT.parquet",
+"bytes": 25881,
+"sha256": "250af07429753f428810dc3b5e169b75d3a365b9741cd9210809fb76c847bb77"
+},
+{
+"path": "fundingRate/FHEUSDT.parquet",
+"bytes": 38307,
+"sha256": "f307f01425ab6a44e482bfe2fda1ffc9e5af2520fb60e6462fe10a0724481295"
+},
+{
+"path": "fundingRate/FIDAUSDT.parquet",
+"bytes": 56462,
+"sha256": "eb5fb2572122bab3e0ee6e11286f65f67c30042e8e13d3ef1909f2230a4cdf5f"
+},
+{
+"path": "fundingRate/FIGHTUSDT.parquet",
+"bytes": 20685,
+"sha256": "e71ef2b1e631dd8afced3e1f4e7d7b82ac23667b0e4bb38036dff3f7d46cf4dd"
+},
+{
+"path": "fundingRate/FIOUSDT.parquet",
+"bytes": 37347,
+"sha256": "01c25d823f6e78ef60001d12555dd701c2461ab030e17209fba7334cae0ae0ea"
+},
+{
+"path": "fundingRate/FISUSDT.parquet",
+"bytes": 14275,
+"sha256": "852bbe4277acac20979e94198ab0fa189c82d4ca2a3f56339ebf79300871c949"
+},
+{
+"path": "fundingRate/FLEXUSDT.parquet",
+"bytes": 5015,
+"sha256": "831c9331ac942b47bfa2a8249967131ac28d56ce2d55d95debee51dcd8b2d3d7"
+},
+{
+"path": "fundingRate/FLMUSDT.parquet",
+"bytes": 99142,
+"sha256": "742932a9c6bfc47c96cf1f52e93e6820465b257c86a759bb6ac4836f75a7abd2"
+},
+{
+"path": "fundingRate/FLNCUSDT.parquet",
+"bytes": 6330,
+"sha256": "467ed05f370596cb02431ccd8f8f198e3d9ccd8ed58491061e40122c3152dec0"
+},
+{
+"path": "fundingRate/FLOCKUSDT.parquet",
+"bytes": 26821,
+"sha256": "91016f99d3da80d50f0b295cd654fd9f75b581020044c4a713402a7b8edda620"
+},
+{
+"path": "fundingRate/FLUIDUSDT.parquet",
+"bytes": 26422,
+"sha256": "2e567b7e5f7a06eb1c1176c51bb70eb4ffea0c1d71077d91a2fc69968239d762"
+},
+{
+"path": "fundingRate/FLUXUSDT.parquet",
+"bytes": 51753,
+"sha256": "db4dbb1b7d0d28d3ed87ffae373c2def5b4102c7f0956e8a29a334a17f86aadc"
+},
+{
+"path": "fundingRate/FOGOUSDT.parquet",
+"bytes": 17921,
+"sha256": "4f80da9fc317f71e774ea67d9f21462459a01d503793116f9126d4369519aaa6"
+},
+{
+"path": "fundingRate/FOLKSUSDT.parquet",
+"bytes": 33888,
+"sha256": "30ef4b18498c6412031a271c894f625f66da8b3053b742b89d7d138f9411452b"
+},
+{
+"path": "fundingRate/FORMUSDT.parquet",
+"bytes": 34942,
+"sha256": "52c791212b1a516385cddd9e128cdef97878de208b533cada7375b48116d9fdb"
+},
+{
+"path": "fundingRate/FORTHUSDT.parquet",
+"bytes": 21395,
+"sha256": "cfc774d668d12fbd75c5406d1e579a3359106dd691f83c99cb02bfc8b8d56c80"
+},
+{
+"path": "fundingRate/FRAXUSDT.parquet",
+"bytes": 19370,
+"sha256": "dfc2ea085e7864dc0a6c59ca35e2b0fa0fc5ce105cfdf948b8827bd641fed893"
+},
+{
+"path": "fundingRate/FRONTUSDT.parquet",
+"bytes": 33155,
+"sha256": "c913084591573e7c3657e0aac79f2635d51af989ea7efe6df4f4a967455bc538"
+},
+{
+"path": "fundingRate/FTTUSDT.parquet",
+"bytes": 35056,
+"sha256": "c541f3001f6edba4af474dca3ab7e780212e6a872f2fd46ca4e5cec91170224c"
+},
+{
+"path": "fundingRate/FUNUSDT.parquet",
+"bytes": 34060,
+"sha256": "6d24e96e5dd317a1a86346ad7b44c55e84223aa009c0e96f9427b6477246d3a8"
+},
+{
+"path": "fundingRate/FUSDT.parquet",
+"bytes": 39858,
+"sha256": "f135d4c56fdc63cde8527b01d670bcda7b00a6f977fbcce17909cfdfe49aaed1"
+},
+{
+"path": "fundingRate/GALUSDT.parquet",
+"bytes": 32086,
+"sha256": "d562e88262eae88680e9d77cf66f0dea650a1090a9ac7ad65a3ed3b060f6b91e"
+},
+{
+"path": "fundingRate/GASUSDT.parquet",
+"bytes": 81547,
+"sha256": "a571e2cbc71c50ec422dfb99f73c7c806d014c5b190c86f1bc8c1200051bbf35"
+},
+{
+"path": "fundingRate/GDXUSDT.parquet",
+"bytes": 3531,
+"sha256": "8348d654a6f8ffeadf59ff05e4bafcc77fda1d0a8697e4a4829791977225d394"
+},
+{
+"path": "fundingRate/GENIUSUSDT.parquet",
+"bytes": 12995,
+"sha256": "5e616ea6dbd575a296245b2e319b5fda728494c5689b365c3c7c7152c2806c4a"
+},
+{
+"path": "fundingRate/GEVUSDT.parquet",
+"bytes": 4841,
+"sha256": "d4ed792372b68b7a4794a1278cbbe5ca2432087aa4f6de5ae4afc848d9f830df"
+},
+{
+"path": "fundingRate/GHSTUSDT.parquet",
+"bytes": 30569,
+"sha256": "65d6e1b13eeb7d31ac59084570a35ef6b293cdbf0ae47ee9afd951e4b1c59d4f"
+},
+{
+"path": "fundingRate/GIGADEVUSDT.parquet",
+"bytes": 4892,
+"sha256": "ecb7fa11035a1f77bb722524aa88bac82eaced0c34b9f18076e7585eb613b1de"
+},
+{
+"path": "fundingRate/GIGGLEUSDT.parquet",
+"bytes": 25857,
+"sha256": "997bfe14834178b02e980e3dbee16887e1e64c397d1d5a249e8b54be21058300"
+},
+{
+"path": "fundingRate/GLMRUSDT.parquet",
+"bytes": 19740,
+"sha256": "801308df43977d3aec4a2ec78f578c75efb0a1abc14530306fbfaafde4553a5d"
+},
+{
+"path": "fundingRate/GLMUSDT.parquet",
+"bytes": 78051,
+"sha256": "339dad6e6674554f6c0fdff7b2e094fc6ae6c8f65745b70f606e854b59e7be11"
+},
+{
+"path": "fundingRate/GLWUSDT.parquet",
+"bytes": 5973,
+"sha256": "c12c7b274d694c845f7347b6b3fb30ca73f0d3a45429be5a5e1958c339b4ac28"
+},
+{
+"path": "fundingRate/GMEUSDT.parquet",
+"bytes": 4906,
+"sha256": "119bb387464258724dcc00351ff4a92296164a2f7ff6d5516f6e7bb7f29e967d"
+},
+{
+"path": "fundingRate/GMTUSDT.parquet",
+"bytes": 79974,
+"sha256": "0c97ecf5784abc9c00be214137e0c5eb703262ca1b953dd2f6ade7adb98f91b1"
+},
+{
+"path": "fundingRate/GMXUSDT.parquet",
+"bytes": 52690,
+"sha256": "a26ad2fe05b6776fd0b059af17a01a20a90103a92a590abe798d7f2f27bb165a"
+},
+{
+"path": "fundingRate/GOOGLUSDT.parquet",
+"bytes": 9656,
+"sha256": "f72716b74e1bd60f50dc9ee07688add1a3fcc9ce0f2ca9d7490a32cc014a3ea4"
+},
+{
+"path": "fundingRate/GPROUSDT.parquet",
+"bytes": 3265,
+"sha256": "8c5f9949b87e5fc5059c8cd69179cbd886c581752ceb16fc1fa8bde5787bc966"
+},
+{
+"path": "fundingRate/GRIFFAINUSDT.parquet",
+"bytes": 44834,
+"sha256": "a965f460dc1009e7807cb88bbc1a8c9cfa694836aa4aaf0fbd4fe303df56effe"
+},
+{
+"path": "fundingRate/GRVTUSDT.parquet",
+"bytes": 7294,
+"sha256": "b8cce488e03035ca1fbe733208f3a7ab39f9f90f7c6c7f1d96ad888add8ff69f"
+},
+{
+"path": "fundingRate/GSUSDT.parquet",
+"bytes": 3958,
+"sha256": "840341fc6e68460cb667d6fb2fc085fb8661117db1d11ffffc3201c5c4a8870a"
+},
+{
+"path": "fundingRate/GTLBUSDT.parquet",
+"bytes": 3079,
+"sha256": "20628b2b9e4205534cb45ca2acf25145fa102bd6e9a93f5974245cde1fe04118"
+},
+{
+"path": "fundingRate/GUAUSDT.parquet",
+"bytes": 29480,
+"sha256": "43c649d40eab043417c59bbe06c71917f178cd526e47780a68e03f4fba1f4354"
+},
+{
+"path": "fundingRate/GUNUSDT.parquet",
+"bytes": 39763,
+"sha256": "3e333ad895c6fd8c8de25b3e28e7a3852e2136e7728f62d6fe089278f363553b"
+},
+{
+"path": "fundingRate/GUSDT.parquet",
+"bytes": 58657,
+"sha256": "52869f71bdbfe50751b402df21c1b1b7d926e3bf82eb3388607d91cc266e19ee"
+},
+{
+"path": "fundingRate/GWEIUSDT.parquet",
+"bytes": 24584,
+"sha256": "dbb9401875d1926e2ec7fa54e2cfbf4d294e3877e9b40a12293fd9a6df01ea15"
+},
+{
+"path": "fundingRate/HAEDALUSDT.parquet",
+"bytes": 36763,
+"sha256": "e6b4075ac0e3d25ec852e1879227406cd598fd49bcc131e01736df522aa51749"
+},
+{
+"path": "fundingRate/HANAUSDT.parquet",
+"bytes": 51670,
+"sha256": "ed45ec7df4293d389cb33657457824b0f4a68e0e58d34aee2adbeb1aeba8cf78"
+},
+{
+"path": "fundingRate/HANMIUSDT.parquet",
+"bytes": 4584,
+"sha256": "9ee44e7c33d62164e47a1c14f048a87af40479457cc444a11bd751c07749b191"
+},
+{
+"path": "fundingRate/HDUSDT.parquet",
+"bytes": 6227,
+"sha256": "e5a55107431da4d3dfb33ec1225c8e6f238f3ef1fcdd2d87a4ae89c781b56ccf"
+},
+{
+"path": "fundingRate/HEIUSDT.parquet",
+"bytes": 37393,
+"sha256": "da27d3f843ff858e3db317163c9b7fc96f65a7683219bc7de016237a491e5789"
+},
+{
+"path": "fundingRate/HEMIUSDT.parquet",
+"bytes": 27558,
+"sha256": "1c35719ff3e5e7627c9ceb5df66f5647bde2bc9ea3875ec33416564088037544"
+},
+{
+"path": "fundingRate/HFTUSDT.parquet",
+"bytes": 44929,
+"sha256": "64c27bcb7293c3a650a237c52dcbbbc5743cf31e7ced5ebea4d3eab153b26a86"
+},
+{
+"path": "fundingRate/HIFIUSDT.parquet",
+"bytes": 50012,
+"sha256": "a711d28591e3f38fc3251ac0db11aa67c96169dec62eaacc7da1a14b7ab5b495"
+},
+{
+"path": "fundingRate/HIGHUSDT.parquet",
+"bytes": 45430,
+"sha256": "4c1bad9e1418cd8c1ae68fb6a61dd8d62d76a24d4355d8275ca91a9dc8b87e21"
+},
+{
+"path": "fundingRate/HIMSUSDT.parquet",
+"bytes": 5011,
+"sha256": "9e1cdd01db83287cd37590c44eeb941010183092760a420c416659f8b5cd0233"
+},
+{
+"path": "fundingRate/HIPPOUSDT.parquet",
+"bytes": 55726,
+"sha256": "acd3d405fb5f6f746f1b6abce002ed7f6bbd051f5c7f6789a964b075a1e59f80"
+},
+{
+"path": "fundingRate/HIVEUSDT.parquet",
+"bytes": 51403,
+"sha256": "f8b4a6e185a7a49ac60e879cbefffecbab0f27f4fc2c3911b89a2b95def58a41"
+},
+{
+"path": "fundingRate/HMSTRUSDT.parquet",
+"bytes": 50149,
+"sha256": "2bf736e7955c75ff7a89ab59dd983800e8cc200c03cdb7d782b45f57e45d7a03"
+},
+{
+"path": "fundingRate/HNTUSDT.parquet",
+"bytes": 48983,
+"sha256": "0835f2951348961b650a6f024cbd8d49ccc01d4c29303a76b922693eeb2476ca"
+},
+{
+"path": "fundingRate/HOLOUSDT.parquet",
+"bytes": 30245,
+"sha256": "a34fab26a220195017e23bac344f307927afd2c4e339e1ca050f5597c64bc1bd"
+},
+{
+"path": "fundingRate/HOMEUSDT.parquet",
+"bytes": 41090,
+"sha256": "21d97b70bb1d47396948353f93ae0a6682570ed22695fce235cddeee9d29c752"
+},
+{
+"path": "fundingRate/HOODUSDT.parquet",
+"bytes": 10598,
+"sha256": "c17cf79345d318cf4739241fef82acb071e40c0885c98b3445d98cfbd9509369"
+},
+{
+"path": "fundingRate/HOOKUSDT.parquet",
+"bytes": 40478,
+"sha256": "159db719c05a6d0d1e0e6a582c92c3507ffa22c6d02340636fb1eed56cbdac26"
+},
+{
+"path": "fundingRate/HOTUSDT.parquet",
+"bytes": 72047,
+"sha256": "1560d35e76ae7405e05cbf981b6212043d10329e02db112fad8e97d3fb8580df"
+},
+{
+"path": "fundingRate/HPEUSDT.parquet",
+"bytes": 5349,
+"sha256": "ee64282be5cf313bf17fa2718064ec642b6bef1dbb557223a886ede44e628111"
+},
+{
+"path": "fundingRate/HUMAUSDT.parquet",
+"bytes": 33145,
+"sha256": "2e6d2fd0c484630753c63234449fd4d6b3ea6f3a483d353d230cfb7aede72938"
+},
+{
+"path": "fundingRate/HUSDT.parquet",
+"bytes": 44374,
+"sha256": "14e561d37c8456d5cada848eac329a69eaa343f4f5b0fd2dc389e2f597faeced"
+},
+{
+"path": "fundingRate/HUTUSDT.parquet",
+"bytes": 2646,
+"sha256": "58bab943c0d0ebc11b2e1da414ba672dfde92c6a16cea3c8e94147bfec65c4ca"
+},
+{
+"path": "fundingRate/HYPERUSDT.parquet",
+"bytes": 42762,
+"sha256": "f565f157db3b9d124053ebab1f2f7b02bcb6bf92332a9381248f7695d9a94041"
+},
+{
+"path": "fundingRate/HYUNDAIUSDT.parquet",
+"bytes": 8159,
+"sha256": "a1ae4aa94346b894e1f5fb1c06e4e4a867102a94e24bd5ae3274d95b6f34a9e8"
+},
+{
+"path": "fundingRate/IBMUSDT.parquet",
+"bytes": 5906,
+"sha256": "2542c7b7df36ddfa54b3aafcabcb52ef37e106b243f699f8b63a2b9d3dc68d24"
+},
+{
+"path": "fundingRate/ICNTUSDT.parquet",
+"bytes": 31896,
+"sha256": "05b110b37115d7ca202ad55cc6a85a4d1c684f05f23808cca8f4ac068a1ef250"
+},
+{
+"path": "fundingRate/ICXUSDT.parquet",
+"bytes": 86716,
+"sha256": "196446db702147f535379c64cb9df17cd7f9f672f234bcaabdd5e97dde8c96d0"
+},
+{
+"path": "fundingRate/IDEXUSDT.parquet",
+"bytes": 24633,
+"sha256": "92cd04b61ca476994b691db2aa680c107f76daef57f6ae7ce86d5b7f53f748b9"
+},
+{
+"path": "fundingRate/IDOLUSDT.parquet",
+"bytes": 30701,
+"sha256": "99984f910f3c902222cb98b8af5ca3b9f7a5648f04b6a8a446ce9580084f567d"
+},
+{
+"path": "fundingRate/IDUSDT.parquet",
+"bytes": 58254,
+"sha256": "d044e813e4b1cfba08722eb38cf84e30b6335580777f6dfc9e97c8224c66c1da"
+},
+{
+"path": "fundingRate/ILVUSDT.parquet",
+"bytes": 75222,
+"sha256": "f43740668913b820c51cdf200546d61239f07e022621184fc9682df635631ffa"
+},
+{
+"path": "fundingRate/INITUSDT.parquet",
+"bytes": 37795,
+"sha256": "b0f5c6c9cca24c79a0645171eff6628de0f45fd81ae3f1d7fd9ffc6117dff75d"
+},
+{
+"path": "fundingRate/INTWUSDT.parquet",
+"bytes": 4906,
+"sha256": "d579402068959c82f07f33e6c4d322813de7e06f4a53d9888ca0f2c99637b565"
+},
+{
+"path": "fundingRate/INUSDT.parquet",
+"bytes": 32397,
+"sha256": "cf5deb7bd5b7556a38fd977f5806288530a5322373b8d1bc3dbb5b7960162f59"
+},
+{
+"path": "fundingRate/INXUSDT.parquet",
+"bytes": 18775,
+"sha256": "301b951885af68c8e6cf373c7abff338ee2ae4b07f1a77635a086d3ad0584b33"
+},
+{
+"path": "fundingRate/IONQUSDT.parquet",
+"bytes": 3215,
+"sha256": "ae9f1e211bdb8389399717eefb4d787076dd0109ad652637b45520fec59b614a"
+},
+{
+"path": "fundingRate/IOSTUSDT.parquet",
+"bytes": 98444,
+"sha256": "679e561511aa26d7ca7db16e0577137ee3600d498ef7dca40d6cd570b162cbf7"
+},
+{
+"path": "fundingRate/IOUSDT.parquet",
+"bytes": 68203,
+"sha256": "f3e72d0dc5cdc6db593912734bcf4a08893033e27e473cfc48256006d4c85778"
+},
+{
+"path": "fundingRate/IPUSDT.parquet",
+"bytes": 53472,
+"sha256": "7060464847c6d963384d05e465454e59dec16e009f91bf1d346cad9ec676e936"
+},
+{
+"path": "fundingRate/IRENUSDT.parquet",
+"bytes": 5676,
+"sha256": "785b0522c13e265350a6355f894af84ffc5b70ecaded77cf4c78a0af09a11727"
+},
+{
+"path": "fundingRate/IRUSDT.parquet",
+"bytes": 11364,
+"sha256": "bb94f46bd21c94bdd890830e140b169f262eefc4fa72040494f2051fd4d13701"
+},
+{
+"path": "fundingRate/IRYSUSDT.parquet",
+"bytes": 23651,
+"sha256": "40788358b39712925990799fe1f97195edb199f214cc900750a07cb40f45a775"
+},
+{
+"path": "fundingRate/IWMUSDT.parquet",
+"bytes": 4943,
+"sha256": "b91ef7cf8b95636e363761e3608e35a4b6ac01c24063b449d7f610ac94c5c2d1"
+},
+{
+"path": "fundingRate/JCTUSDT.parquet",
+"bytes": 25675,
+"sha256": "bcaca4bc5b04be07ce6419ea797da53342cd356624fec32656e12964b23889f4"
+},
+{
+"path": "fundingRate/JELLYJELLYUSDT.parquet",
+"bytes": 46277,
+"sha256": "8be025b2e1a54fd7e7ddf547440f60c4a74a581b6af692de3fbe8558a23376a5"
+},
+{
+"path": "fundingRate/JOEUSDT.parquet",
+"bytes": 44786,
+"sha256": "f7ada8433f68401286918f908935d4ea64523c9ba999fd27afcd0264427491ec"
+},
+{
+"path": "fundingRate/JPMUSDT.parquet",
+"bytes": 5804,
+"sha256": "bb7aac107f0098ed47c50d7c52dfb7022c6aa9dfda2d20a98735660b7be8eac3"
+},
+{
+"path": "fundingRate/JSTUSDT.parquet",
+"bytes": 45153,
+"sha256": "760160593ef6a58435021c0b41c8a5cce8042281fef0aa7e15398ebaff8a991d"
+},
+{
+"path": "fundingRate/KATUSDT.parquet",
+"bytes": 16697,
+"sha256": "a01257eda008cb49926673a6932437fb041ab7be8451f7bba086bd8b85818a01"
+},
+{
+"path": "fundingRate/KDAUSDT.parquet",
+"bytes": 27088,
+"sha256": "71ee8fe1829bac3a3bcc3b532ece6c611c834226d85d0ad0f479b8bc7766efcf"
+},
+{
+"path": "fundingRate/KEEPUSDT.parquet",
+"bytes": 11109,
+"sha256": "97b8c038ae852e485042c211b25750c01ca509e30666de11b23b6ca635affac7"
+},
+{
+"path": "fundingRate/KERNELUSDT.parquet",
+"bytes": 46529,
+"sha256": "e9b11772256d4fa284f12df2ab3935e7f69da40b04d37595358984529dbdfee6"
+},
+{
+"path": "fundingRate/KEYUSDT.parquet",
+"bytes": 25593,
+"sha256": "998cbd36980b6021bfd39fd329f9743aec45bb10aa435dd063d2a263ba99736e"
+},
+{
+"path": "fundingRate/KGENUSDT.parquet",
+"bytes": 25871,
+"sha256": "78f9817fdc42c76319f940466e7c03059a6692bc4c865eb71b344e39afb910f8"
+},
+{
+"path": "fundingRate/KITEUSDT.parquet",
+"bytes": 24650,
+"sha256": "e8b3f5612d0e5091f5e5f7f4e63214a8d7c71bbdc48f56a0143f3a2065977d8d"
+},
+{
+"path": "fundingRate/KLACUSDT.parquet",
+"bytes": 4991,
+"sha256": "cc69386467a347dcb854d939ede6a08c906c8e99cacc7b27047218afc2b78670"
+},
+{
+"path": "fundingRate/KLAYUSDT.parquet",
+"bytes": 48598,
+"sha256": "aa0c7d07cd00233248fc17cb37178e2634971ec3ebf4175f15d1dc79ac09c356"
+},
+{
+"path": "fundingRate/KMNOUSDT.parquet",
+"bytes": 50703,
+"sha256": "c22732b8c5371aa3c63492a95cbcdfcd1bedc8ce8bb7206fce23ef9e9b4adea4"
+},
+{
+"path": "fundingRate/KODEX200USDT.parquet",
+"bytes": 4396,
+"sha256": "9d46c578df1ea442cb56af372ae6e5eda63cc2867b9789e5b84e12372649205d"
+},
+{
+"path": "fundingRate/KOMAUSDT.parquet",
+"bytes": 55454,
+"sha256": "032100e831e86a56a1f8734831e436ea4680721032fb420482278930b1e6c8e2"
+},
+{
+"path": "fundingRate/KORUUSDT.parquet",
+"bytes": 6124,
+"sha256": "47e96848a4d7351dc594b79f6e626408bc1a3ff32f3bae3e63f0461c381ac7aa"
+},
+{
+"path": "fundingRate/KOUSDT.parquet",
+"bytes": 3852,
+"sha256": "45b22c7e695685953b6810e2dd0b2709d7971ca254dc346afc32a2b006116c8d"
+},
+{
+"path": "fundingRate/KSMUSDT.parquet",
+"bytes": 87052,
+"sha256": "055e9b18b074942b0d15e54015658d6f46ca6f37645c8824bbebc1f39b4a4a3e"
+},
+{
+"path": "fundingRate/KSTRUSDT.parquet",
+"bytes": 5488,
+"sha256": "5f525c4c412aaeb7161432411f48e05b66c719e61427d4c0ca23f5357c04ae5c"
+},
+{
+"path": "fundingRate/KUAISHOUUSDT.parquet",
+"bytes": 4475,
+"sha256": "1bd6e64c02d6ea562c481963d2c06cf9e0649589e4bb51145bcfcf2b8536159a"
+},
+{
+"path": "fundingRate/LABUSDT.parquet",
+"bytes": 35563,
+"sha256": "ad7f1d58dd209c1fd1eb643c90a55d61da35385510399d3e33d6fc54c5766d85"
+},
+{
+"path": "fundingRate/LAUSDT.parquet",
+"bytes": 66157,
+"sha256": "06eb23fe21dba8f97dce2078bbb1ae03b7b5b881094d710db79872a0b8e49447"
+},
+{
+"path": "fundingRate/LAYERUSDT.parquet",
+"bytes": 79714,
+"sha256": "732ebd3c81bebb67c672151ca522ca1cc964bbe22cd00113d238e7e437e72199"
+},
+{
+"path": "fundingRate/LEVERUSDT.parquet",
+"bytes": 31947,
+"sha256": "edc594e09955b27dc64c7f59df4139bb2a4da86d214109f1d1d4f0dc56dda44f"
+},
+{
+"path": "fundingRate/LGELECTRONICSUSDT.parquet",
+"bytes": 4448,
+"sha256": "f7a637666c1ef749a24d62ea667ebe26de20f750d93cabb2b594c042a0929507"
+},
+{
+"path": "fundingRate/LIGHTUSDT.parquet",
+"bytes": 33488,
+"sha256": "b5aebaa4f418dbbcb26ee15d3e08634491ecc04e045a05b93b2d35e38a190fc2"
+},
+{
+"path": "fundingRate/LINAUSDT.parquet",
+"bytes": 58318,
+"sha256": "36e76dc8655d8721ae84bddfc3f69ea51dc85a2f04c46a6cd916e36eddab323d"
+},
+{
+"path": "fundingRate/LINEAUSDT.parquet",
+"bytes": 31196,
+"sha256": "43e593e0adeb2ea114660c399bcfa12800407735c38b4a068fb7ea520ed23007"
+},
+{
+"path": "fundingRate/LISTAUSDT.parquet",
+"bytes": 52957,
+"sha256": "11d0bd08f4f6c03db08296810a17d133aeffb2003522008a5487efa2005b18c1"
+},
+{
+"path": "fundingRate/LITEUSDT.parquet",
+"bytes": 6648,
+"sha256": "23d7246ca9a47770fbdf5ce045dc278c7ab86174c4f41dd72e2f10480aa8944d"
+},
+{
+"path": "fundingRate/LLYUSDT.parquet",
+"bytes": 5676,
+"sha256": "4fd7ef111373f26b8c17da10b390d7058337dbd521b520c0aba2a9b4f826fe2f"
+},
+{
+"path": "fundingRate/LOKAUSDT.parquet",
+"bytes": 21291,
+"sha256": "5ff4b6e949058216119fe7df758c2b9ee28a81e616669fbfb04ddd0e92cb86a1"
+},
+{
+"path": "fundingRate/LOOMUSDT.parquet",
+"bytes": 43791,
+"sha256": "c437ad130f1c1a760844d0c4986d057e9694443151ab8f647c448842a271b862"
+},
+{
+"path": "fundingRate/LRCUSDT.parquet",
+"bytes": 89451,
+"sha256": "32e451d91a6cffb421cd07bb4282691cd4094955c4e1504d620281fa7d32932d"
+},
+{
+"path": "fundingRate/LRCXUSDT.parquet",
+"bytes": 5218,
+"sha256": "8c7d999a6737a65cefb40939b91cd8075b13ec84eb33054b92e34515ab821170"
+},
+{
+"path": "fundingRate/LSKUSDT.parquet",
+"bytes": 92858,
+"sha256": "0d4ea7262a874a8faa09ca8f0b7b718fc3311c8d5dd660b25637f856b5e05645"
+},
+{
+"path": "fundingRate/LUMIAUSDT.parquet",
+"bytes": 39820,
+"sha256": "4ab7847cc4b752551839e078e4492f725d815c69f8aa435caffa3bd0121a1580"
+},
+{
+"path": "fundingRate/LYNUSDT.parquet",
+"bytes": 40604,
+"sha256": "6f5117731ad7b38aa74a17852bca138bb1d267b9cd46cd10e2da4fb638ee639f"
+},
+{
+"path": "fundingRate/MAGICUSDT.parquet",
+"bytes": 76405,
+"sha256": "13c6254a969f740942eb45763f8dfc486d12e637dc1e49a783629a1abed0e84b"
+},
+{
+"path": "fundingRate/MAGMAUSDT.parquet",
+"bytes": 21684,
+"sha256": "0cf1b8e11831bd18b6763da11feb86185aef9e4dff9e57eda611574402c73cb6"
+},
+{
+"path": "fundingRate/MANTAUSDT.parquet",
+"bytes": 73145,
+"sha256": "da2f0998c97179313b6b38cb6e27a9889de625726ba9d1ef212bafe5a49e67a8"
+},
+{
+"path": "fundingRate/MANTRAUSDT.parquet",
+"bytes": 18118,
+"sha256": "fcdcb24ab352067eacd20dc7124512c4c6915fd17390ecec0bb28c868f80dd22"
+},
+{
+"path": "fundingRate/MARAUSDT.parquet",
+"bytes": 3108,
+"sha256": "063dfeffd3929314e067ac2c39cac61c64327118170ec40567513fd6c83b983a"
+},
+{
+"path": "fundingRate/MARSCOINUSDT.parquet",
+"bytes": 4189,
+"sha256": "4aec2d3b0ed8d22ff3a6ce6b2f696d52c56efa936873d28410ec3811334f953a"
+},
+{
+"path": "fundingRate/MASKUSDT.parquet",
+"bytes": 99544,
+"sha256": "8c2d966b69cffb8eb1e207a6c4a003e5e038f2b9f63976abc3e38a08e0659e1f"
+},
+{
+"path": "fundingRate/MAVIAUSDT.parquet",
+"bytes": 62731,
+"sha256": "050f0d6d0992347fcb29b77b488fd286383d011bada61ea6412d404de38fc825"
+},
+{
+"path": "fundingRate/MAVUSDT.parquet",
+"bytes": 44791,
+"sha256": "51aef5f5a09cedece2211532c76d3675e31acb52c0fb91301a49a52d1723fb55"
+},
+{
+"path": "fundingRate/MBLUSDT.parquet",
+"bytes": 17251,
+"sha256": "29c5c821fe7821475d26effb61034b0cf708f7f7307147ee459b652b37ae7f9e"
+},
+{
+"path": "fundingRate/MBOXUSDT.parquet",
+"bytes": 43221,
+"sha256": "ef6d6261fcd301f0ac92b5c272115bea56fe44952de4dbac4280bef56e035642"
+},
+{
+"path": "fundingRate/MDBUSDT.parquet",
+"bytes": 3043,
+"sha256": "95e07500c5212b3fb64f702666a3587d1f5882752385f1f7a68e0d182cafd245"
+},
+{
+"path": "fundingRate/MDTUSDT.parquet",
+"bytes": 23417,
+"sha256": "8024eb5ac64f31cb8fb75a97e29b1dd35423b7dea7953cb66bfd15c9076935e1"
+},
+{
+"path": "fundingRate/MEITUANUSDT.parquet",
+"bytes": 4386,
+"sha256": "9554a9ee42ff56ecb8a69e71487e72570fbb965553e9ad50e6dbbf605b72f67c"
+},
+{
+"path": "fundingRate/MEMEFIUSDT.parquet",
+"bytes": 9137,
+"sha256": "1a390eeb369ed51aceff0dfb3a0bbf9e604d0e1c7ce62b353db9fbe6e390451b"
+},
+{
+"path": "fundingRate/MEMEUSDT.parquet",
+"bytes": 80107,
+"sha256": "524d04cd039fb58ecd8e2cc4198f2a66c10ff1daa1505af97a7c6c76828b7223"
+},
+{
+"path": "fundingRate/METAUSDT.parquet",
+"bytes": 8873,
+"sha256": "26fa19a9b9414f9dd4ec29f9a77f5d1b5e1a9fe8dcc228b9bdc9ef1ac1e5d3a5"
+},
+{
+"path": "fundingRate/METISUSDT.parquet",
+"bytes": 63260,
+"sha256": "93a7d190f77feed959fbbe29a18c7661226b572b9f14876f3d86c4d2997c33f6"
+},
+{
+"path": "fundingRate/METUSDT.parquet",
+"bytes": 25411,
+"sha256": "3fd5915ab6b0e46be3d28d902e18f48e3a3eed9453413645b60dd23d82244f6e"
+},
+{
+"path": "fundingRate/MEUSDT.parquet",
+"bytes": 77821,
+"sha256": "a399e521688d070c631eaa5cfbd9c585342e0b20b50a3ec6da9eeb857a52db06"
+},
+{
+"path": "fundingRate/MILKUSDT.parquet",
+"bytes": 17905,
+"sha256": "22f9241b083f92d3234ca94ee47c9924708d8413cd522ea98a402363219e588e"
+},
+{
+"path": "fundingRate/MINAUSDT.parquet",
+"bytes": 54215,
+"sha256": "49dd3cc6a48e23ae3909a999a5219ea908ff95bfaf01ec075c4e0459ba98d6aa"
+},
+{
+"path": "fundingRate/MINIMAXUSDT.parquet",
+"bytes": 5761,
+"sha256": "448365f39890dcd3898a1c0cc8bf5fcd5aa1fa7d8d9b14357d78e7bf29f289c8"
+},
+{
+"path": "fundingRate/MIRAUSDT.parquet",
+"bytes": 33890,
+"sha256": "ad97ee4a3cdb7cc70674a703900b4feac198a432e42edff9191ba8edf237d8de"
+},
+{
+"path": "fundingRate/MITOUSDT.parquet",
+"bytes": 24415,
+"sha256": "0710124309106bd4fac41111986cefd9546cb26d80b9ce3c58baa64aa1f62319"
+},
+{
+"path": "fundingRate/MLNUSDT.parquet",
+"bytes": 24826,
+"sha256": "c53fdeb95dfa49db42d013a7f89ddfb70e96140b24267f38b82c2bc6758243b1"
+},
+{
+"path": "fundingRate/MMTUSDT.parquet",
+"bytes": 27973,
+"sha256": "056553e96274ebf29fb64d499cb7a239bab0d0bcad0b570a18be762f11f5cc93"
+},
+{
+"path": "fundingRate/MOCAUSDT.parquet",
+"bytes": 43906,
+"sha256": "cb88ebde2227ea2a7e29dec3eb970ee24d551b24f585969a138fe299c6da0d9b"
+},
+{
+"path": "fundingRate/MOONSHOTUSDT.parquet",
+"bytes": 2473,
+"sha256": "ada6550958824c511980ae8ebefd8e433618d83ee7feeaab0409f7c9f3102374"
+},
+{
+"path": "fundingRate/MOVEUSDT.parquet",
+"bytes": 61464,
+"sha256": "8151d2983398141f25e2f77bf77cee852de0870186a2bdf4a215cd5dd56f5207"
+},
+{
+"path": "fundingRate/MRKUSDT.parquet",
+"bytes": 3291,
+"sha256": "8b4958c0a0cee12ea926c97f22d4c3554509bd9d664a72edd0fcd7f11811332b"
+},
+{
+"path": "fundingRate/MRNAUSDT.parquet",
+"bytes": 3335,
+"sha256": "b7ccf2de727bad91dfe834836e612b3028b2d66b072253445177c128669c27f7"
+},
+{
+"path": "fundingRate/MSFTUSDT.parquet",
+"bytes": 7936,
+"sha256": "e9a7c707c1c2f529b17c90131530b6d285d7b66893124108093e9995b61e99c6"
+},
+{
+"path": "fundingRate/MSTRUSDT.parquet",
+"bytes": 11082,
+"sha256": "86c8a97216a543315723979c20a5f58afd01d8b8f3776c9393b404beac740f29"
+},
+{
+"path": "fundingRate/MTLUSDT.parquet",
+"bytes": 84410,
+"sha256": "5c73f46546d866536e22712df4e9dd6742dc6b2463f86f62733792f9c722c450"
+},
+{
+"path": "fundingRate/MUSDT.parquet",
+"bytes": 49692,
+"sha256": "20f942ddf24b319f55a14e096646067bacc7b0eb17befab0cf988e226e2c5e2b"
+},
+{
+"path": "fundingRate/MUUUSDT.parquet",
+"bytes": 4624,
+"sha256": "eb7c79958dc4e376eddae844ef0533cef3dbf5939f80dac608a207ad1db7da50"
+},
+{
+"path": "fundingRate/MVLLUSDT.parquet",
+"bytes": 5349,
+"sha256": "863295bf65f69893788caa0607ce9cfac4db1276039d5ac751436845dac31e09"
+},
+{
+"path": "fundingRate/MYROUSDT.parquet",
+"bytes": 43473,
+"sha256": "5213b58e2f588c9cca43fee54d611f21557a7f3c36bddbbd7432393bb6955e48"
+},
+{
+"path": "fundingRate/MYXUSDT.parquet",
+"bytes": 55426,
+"sha256": "bec4bab6999fafa6a67173b86519a7ac4041d99f61ba56afd0dac04d1e4d98ab"
+},
+{
+"path": "fundingRate/NAORISUSDT.parquet",
+"bytes": 31015,
+"sha256": "980b0ec4291ac544ba3786d92ae6e60b6e600d0a81c9bca536fab4460aa50cbc"
+},
+{
+"path": "fundingRate/NAVERUSDT.parquet",
+"bytes": 4380,
+"sha256": "32363d2a5e79dc27b7ed0b283642519a66537b87a48b1a3556224b7797cdc264"
+},
+{
+"path": "fundingRate/NEIROETHUSDT.parquet",
+"bytes": 31185,
+"sha256": "9a73714394745bfb02c41c71862e5bedb4e1dd6cf5358fdfeefd0b6875b8c117"
+},
+{
+"path": "fundingRate/NETUSDT.parquet",
+"bytes": 3503,
+"sha256": "ea16a6fc6dd07dddf39aed705fba2fd19192d823fbfc8bc5fbcb9ce57b37a0e6"
+},
+{
+"path": "fundingRate/NEWTUSDT.parquet",
+"bytes": 39987,
+"sha256": "4624a172f4e650138fd6543b83d3a2a11f89e147f6a4d71c986c1a5b34c7c707"
+},
+{
+"path": "fundingRate/NFLXUSDT.parquet",
+"bytes": 5242,
+"sha256": "3510349b91efcbe586396a866ed6d6cb264c1e5c856474ceb02184a700225f1b"
+},
+{
+"path": "fundingRate/NFPUSDT.parquet",
+"bytes": 58159,
+"sha256": "7d9400ff7da1a7427930b9a30560ff28cea722e81dac808e002f75c3815acfe2"
+},
+{
+"path": "fundingRate/NILUSDT.parquet",
+"bytes": 34096,
+"sha256": "166640dd063b31f9ba59c7336f8cdea5234138b5265549895ed000448a8333f1"
+},
+{
+"path": "fundingRate/NKEUSDT.parquet",
+"bytes": 2331,
+"sha256": "4d46f15e3f40c644bd639ff6c56512de2cf5e91ebabc284bae1d9bfa79044dd5"
+},
+{
+"path": "fundingRate/NKNUSDT.parquet",
+"bytes": 75175,
+"sha256": "053561664dbc2fecc235fc8ff51c143f10848f6a7f081108a233d379257d151a"
+},
+{
+"path": "fundingRate/NMRUSDT.parquet",
+"bytes": 85734,
+"sha256": "78c840134366b1c0f733b5c35b99a6fccf03c412df24e51b0c78a26b6ee2a28b"
+},
+{
+"path": "fundingRate/NOKUSDT.parquet",
+"bytes": 6152,
+"sha256": "0232e888a0982bfbc2e21f82ae88748e08e8e3ce04724dcda4be2a1a873db0cd"
+},
+{
+"path": "fundingRate/NOMUSDT.parquet",
+"bytes": 33953,
+"sha256": "ece1af4c0ff6d2f045e2976f7cb2c66aa6c08a6b7422aeacf48890f698457e2d"
+},
+{
+"path": "fundingRate/NOWUSDT.parquet",
+"bytes": 5416,
+"sha256": "226a54a9547c7982f9a75288a3b4e25d6fafb4cf22076f2a3b96824a6b866735"
+},
+{
+"path": "fundingRate/NTRNUSDT.parquet",
+"bytes": 56229,
+"sha256": "09fc6339dd88d34730c67af35994f2a370303884bf74d0e4f3204eaae34a3dba"
+},
+{
+"path": "fundingRate/NULSUSDT.parquet",
+"bytes": 18632,
+"sha256": "d20d7924e48f5ffd3bf8de93aa512a265ca59bc95a73f4521e368785f2628760"
+},
+{
+"path": "fundingRate/NUUSDT.parquet",
+"bytes": 7647,
+"sha256": "f9d477dcb251423a0e1841b57ab1ecc5fe213190131d7becb4e3e97ce38d5a32"
+},
+{
+"path": "fundingRate/NVDAUSDT.parquet",
+"bytes": 9465,
+"sha256": "c648f660904b5e8bc621e6c97f26a0c854ae690e4861c7dce948c1e601343661"
+},
+{
+"path": "fundingRate/NVDLUSDT.parquet",
+"bytes": 3042,
+"sha256": "f576f6ebc196a56f00cc62d55d446c4a1bec11e11dbf9855084f7390d5b30019"
+},
+{
+"path": "fundingRate/NVOUSDT.parquet",
+"bytes": 5477,
+"sha256": "b385f72a49076e18e8048f58acabc5894f58c0bd886f167d09c27d50cb1220c5"
+},
+{
+"path": "fundingRate/NXPCUSDT.parquet",
+"bytes": 37448,
+"sha256": "51274ae77f02bc9d46eb18dff3da5b0e9bd8047318603c9602374f2d65e011e5"
+},
+{
+"path": "fundingRate/OBOLUSDT.parquet",
+"bytes": 13656,
+"sha256": "e1acaca35d5cf5a6291d12943a4d0a685a01cf3165ee20769750e5978d94daf6"
+},
+{
+"path": "fundingRate/OCEANUSDT.parquet",
+"bytes": 60454,
+"sha256": "b49483e6124578b95a3f7ed738bd16328ae203b76c35d2a4f2b94dfd51f7a1bb"
+},
+{
+"path": "fundingRate/OGNUSDT.parquet",
+"bytes": 84014,
+"sha256": "0c05afece5fdea8abef520be14eefa38812605cc95735aa4a5a9f639a8d6259e"
+},
+{
+"path": "fundingRate/OGUSDT.parquet",
+"bytes": 32682,
+"sha256": "c1e3c93128037f8d8b345abe8a31ed44e940f3c5ac23407bbec9a54261fd369a"
+},
+{
+"path": "fundingRate/OKLOUSDT.parquet",
+"bytes": 2386,
+"sha256": "dcbffd3c7dbd077fb1cc4b4b3fc5c452fe2818953fa789fe0fcdc7bb9501cdde"
+},
+{
+"path": "fundingRate/OLUSDT.parquet",
+"bytes": 17277,
+"sha256": "0a892d12bb1c6b780ed89104b9a1d2b32f3720a0658aa37bd08b110bd0ba6ae9"
+},
+{
+"path": "fundingRate/OMNIUSDT.parquet",
+"bytes": 40560,
+"sha256": "18c3411ae74ece24a3963a587f56b259ddc9c8e8ff091f25f02b7e8ed53092c4"
+},
+{
+"path": "fundingRate/OMUSDT.parquet",
+"bytes": 66385,
+"sha256": "875994609c62f6ef964f4bed1dde98b09745eb93b1314152c76bdf167cb3078f"
+},
+{
+"path": "fundingRate/ONDSUSDT.parquet",
+"bytes": 5258,
+"sha256": "103ee700828958c7fc53f84d286821dbf59ae08e375145048116f24673e821ad"
+},
+{
+"path": "fundingRate/ONEUSDT.parquet",
+"bytes": 77023,
+"sha256": "f621f99a5ca3f0e39ec3c68fbcad307223a497a181f762c74cdf65a50b642d00"
+},
+{
+"path": "fundingRate/ONGUSDT.parquet",
+"bytes": 83517,
+"sha256": "0eb546ec86f33a451b276e8603bca4c936090470a1b50715ca4e28c4083cf4b2"
+},
+{
+"path": "fundingRate/ONUSDT.parquet",
+"bytes": 24973,
+"sha256": "ab0a3c4e24a9bf92de2ba13bcb0ed175972b56b881925b9b776778b121c6b0eb"
+},
+{
+"path": "fundingRate/OPENAIUSDT.parquet",
+"bytes": 5146,
+"sha256": "5476ca9f0e3aad992105612a70166c770f84a4b510c08bbd9a2b5c714d1e6624"
+},
+{
+"path": "fundingRate/OPGUSDT.parquet",
+"bytes": 12288,
+"sha256": "02a6ae6088c61f7b1a40755cdecab48136dd092623ad66d4176326c35215cb58"
+},
+{
+"path": "fundingRate/ORBSUSDT.parquet",
+"bytes": 40993,
+"sha256": "c8ee7bc9be053c7892bdf6b301dde5a31aa03a562a02e4e1923b34c9692aaee6"
+},
+{
+"path": "fundingRate/ORCAUSDT.parquet",
+"bytes": 68474,
+"sha256": "0a8292d126cc24abe3011374a4d17f19fdc8af19aaf725ec94340b0464416193"
+},
+{
+"path": "fundingRate/ORCLUSDT.parquet",
+"bytes": 7030,
+"sha256": "38a14a827c02b0f66982f06e89cde377977b5624c1151ae550119018aa06f7c2"
+},
+{
+"path": "fundingRate/ORDERUSDT.parquet",
+"bytes": 19824,
+"sha256": "3ee8e1a6824afc3750378ab032e810fe43c5874d04124a2f1145673416e27002"
+},
+{
+"path": "fundingRate/OURAUSDT.parquet",
+"bytes": 2450,
+"sha256": "169f1618c6a12efc81374e07c16f402ad7482ba2385d7e10b403a3194cf2b447"
+},
+{
+"path": "fundingRate/OUSDT.parquet",
+"bytes": 10309,
+"sha256": "aa120a8c611e85d9101d285360c3fd15244ece34a6a52bf9a0d2f1136c0d3bbf"
+},
+{
+"path": "fundingRate/OXTUSDT.parquet",
+"bytes": 35845,
+"sha256": "b40608047e3e593cd5810fe019a5af754d88311abb54816b8bcbf8d9245f2e90"
+},
+{
+"path": "fundingRate/PANWUSDT.parquet",
+"bytes": 4042,
+"sha256": "e9fd5e36f8280690d8dcbe08f1b5f0085cd9f8f109672ac8da22e93f3ef3dab4"
+},
+{
+"path": "fundingRate/PARTIUSDT.parquet",
+"bytes": 40858,
+"sha256": "1b1126b2e326dfa6fd39cf60cd1130250e81f394f802d908d5de78a29221f5de"
+},
+{
+"path": "fundingRate/PATHUSDT.parquet",
+"bytes": 2636,
+"sha256": "fe796b1e1ee0800a79563ad0856209811a1d305f0b612ba3b419ea180da1a485"
+},
+{
+"path": "fundingRate/PAYPUSDT.parquet",
+"bytes": 8679,
+"sha256": "43fb73bc871376db641734e618a57c4228b7443b5bed6adb95d8c565a3698b23"
+},
+{
+"path": "fundingRate/PDDUSDT.parquet",
+"bytes": 3395,
+"sha256": "73ff3e4744ff26bdf59a4d97418f4a6af3450ba52a40142eee8e70e0b503ccaa"
+},
+{
+"path": "fundingRate/PENGUSDT.parquet",
+"bytes": 4338,
+"sha256": "87eb126c0a1aa645b0ca7be43afa0b5bc214a0e5cc8b3bd70d35b23da5802bc2"
+},
+{
+"path": "fundingRate/PERPUSDT.parquet",
+"bytes": 58994,
+"sha256": "4459d69d71de14d54fadedb3b1afe31039b988d40fdd165c02de191880302fad"
+},
+{
+"path": "fundingRate/PHAUSDT.parquet",
+"bytes": 47155,
+"sha256": "2cbcf74c0e6dd5e9b6c78e49d9968f14829fbfce2f7c0a04c85f0ff6848b8703"
+},
+{
+"path": "fundingRate/PHBUSDT.parquet",
+"bytes": 41924,
+"sha256": "fcfb4c4337f1d8461a93a1110b916afb06d19945e3093838787c4cc8ee033513"
+},
+{
+"path": "fundingRate/PIEVERSEUSDT.parquet",
+"bytes": 27667,
+"sha256": "b1a2cf6c67a057abf3f1d6b4bc99b76af4e62de175d495a3e28929cbb030b11e"
+},
+{
+"path": "fundingRate/PIPPINUSDT.parquet",
+"bytes": 75751,
+"sha256": "710483c46f79cac6566d4a2b1109b211cd6c56975cbb89280ff21bcfc680edbd"
+},
+{
+"path": "fundingRate/PLAYUSDT.parquet",
+"bytes": 37853,
+"sha256": "25d77e0bafb76f112096f894dfb8bfca1c5d729298b4e757fe544b004080c190"
+},
+{
+"path": "fundingRate/PLUMEUSDT.parquet",
+"bytes": 53518,
+"sha256": "5ac5d907c81f2b91f64b993a8fbdfa735588a7a356b2e12dc03b18d2e91051f5"
+},
+{
+"path": "fundingRate/POLYXUSDT.parquet",
+"bytes": 81371,
+"sha256": "32b5980e637430954f31ac9b40f927dc44c30e3dc6194721023828131f4e8ebc"
+},
+{
+"path": "fundingRate/PONKEUSDT.parquet",
+"bytes": 24448,
+"sha256": "fb173cae47f6eb8a17b0520ee785c4f08a53d2a333cdab576c97782644150342"
+},
+{
+"path": "fundingRate/POPMARTUSDT.parquet",
+"bytes": 4912,
+"sha256": "a0b5f627f9fcbc09872c6b57adcedb48347ec791990a1cb68eb07e551711572b"
+},
+{
+"path": "fundingRate/PORT3USDT.parquet",
+"bytes": 14234,
+"sha256": "8cd3b7bbe25e4adf3e82e146b52c4629b5debdc03032c02a34ddcea477ac9968"
+},
+{
+"path": "fundingRate/POWERUSDT.parquet",
+"bytes": 31655,
+"sha256": "f6286b51dd10e295319182aa18c0569090bce68fb3fa5a6a29111d7290cffae7"
+},
+{
+"path": "fundingRate/POWRUSDT.parquet",
+"bytes": 74413,
+"sha256": "97615f657230028941e3d9ecab45f151cf4bd7013528e489993e0f1c428eb5a8"
+},
+{
+"path": "fundingRate/PRLUSDT.parquet",
+"bytes": 16938,
+"sha256": "f1e602df81273d3bed356b678a53469ef1b20cad4681431bda74febf6832fa9f"
+},
+{
+"path": "fundingRate/PROMPTUSDT.parquet",
+"bytes": 33000,
+"sha256": "2d4a27ec7d56bef2ea9698205a7c835af781524bf3e155a5c2085384b4ba3265"
+},
+{
+"path": "fundingRate/PROMUSDT.parquet",
+"bytes": 41820,
+"sha256": "3c4cea05d0458ff23fa427b7f96c5f8ba7685aa345f7195a985638c16f3f6b38"
+},
+{
+"path": "fundingRate/PROVEUSDT.parquet",
+"bytes": 35071,
+"sha256": "9c12349b60c7f2b56a0538f0a6986ab5e1cda0c854e8a612ddb2880e6d725b1e"
+},
+{
+"path": "fundingRate/PTBUSDT.parquet",
+"bytes": 33808,
+"sha256": "1f1f9d660915542eff46d046dee591d436b55c166fd883bd4572205c06094d86"
+},
+{
+"path": "fundingRate/PUFFERUSDT.parquet",
+"bytes": 20472,
+"sha256": "b1bc51ea43759d821246ae47b80645d9a58de3c54eea38ad86edf58a2dd6b762"
+},
+{
+"path": "fundingRate/PUNDIXUSDT.parquet",
+"bytes": 35794,
+"sha256": "76381a1c68fa1e750fdb955aeb62959fd46e8684e997f7a2224eec70ac9ebea0"
+},
+{
+"path": "fundingRate/PYPLUSDT.parquet",
+"bytes": 3910,
+"sha256": "10adbc9a92281db12bd3f3a2bc0d9092982d265ccc5186a934bb8fc0f7d416fd"
+},
+{
+"path": "fundingRate/QCOMUSDT.parquet",
+"bytes": 7593,
+"sha256": "54792dcddf4c069f753229d41d0f09f5c947f2f43bd6d4333076c4ab25f220e8"
+},
+{
+"path": "fundingRate/QNTXUSDT.parquet",
+"bytes": 6741,
+"sha256": "37aee9c02ad809c61e92d88e303d72b8e9b7dbfd29b5344e82f2522ca1e4bdad"
+},
+{
+"path": "fundingRate/QQQUSDT.parquet",
+"bytes": 8513,
+"sha256": "8dfa56a75bd90cee22dcc51dbd163a4974c36f592441c9add4df51b28078f9da"
+},
+{
+"path": "fundingRate/QUICKUSDT.parquet",
+"bytes": 28043,
+"sha256": "565f13b12ed0f050468092fc8e08f03284cb91fd79529d5c9d212e2f542f6aa5"
+},
+{
+"path": "fundingRate/QUSDT.parquet",
+"bytes": 31550,
+"sha256": "27ad3174db6fa3e1cee2590152b799a46f565c2226eb57ee9170d9dcfc52a4a1"
+},
+{
+"path": "fundingRate/RADUSDT.parquet",
+"bytes": 23991,
+"sha256": "18df5112178697d97d9b381547969d6fc0d3f4e00024f2086b43e6abdd6cb1df"
+},
+{
+"path": "fundingRate/RAMUSDT.parquet",
+"bytes": 3486,
+"sha256": "5991f62c3738e3729f0ee8d790af43b1200ee767610ac2a7a1331297b556c8eb"
+},
+{
+"path": "fundingRate/RAREUSDT.parquet",
+"bytes": 56083,
+"sha256": "266391872b4c5f045fa7dc72140118772c40aad8c088092c25688876c75ddcc6"
+},
+{
+"path": "fundingRate/RAVEUSDT.parquet",
+"bytes": 29027,
+"sha256": "125d0362b719849225b2bb00461c37f71b34b40497607f50d3660288b9a2f4f5"
+},
+{
+"path": "fundingRate/RDDTUSDT.parquet",
+"bytes": 3918,
+"sha256": "f82f696f43e5dc79e320df1fe5596e77e979ee73d8adec919bb8691e36911188"
+},
+{
+"path": "fundingRate/RDNTUSDT.parquet",
+"bytes": 43905,
+"sha256": "c722fb3b98aff010842f7f9e12b480bb64a21a93b3277cba84ac43e0d149c713"
+},
+{
+"path": "fundingRate/RECALLUSDT.parquet",
+"bytes": 22114,
+"sha256": "30216217f738c39547d64030cfe83083e765a0c82dbbda34dda1344e2d6e7524"
+},
+{
+"path": "fundingRate/REDUSDT.parquet",
+"bytes": 54691,
+"sha256": "bf11c85303ad5d3b9368c6ccb8106ea6755ff1429d753ce644ef175b3a00c3a3"
+},
+{
+"path": "fundingRate/REEFUSDT.parquet",
+"bytes": 70359,
+"sha256": "e924079a0e0f67357e1827b5beb0233c7ef2e42a979a465d447626e6a487b517"
+},
+{
+"path": "fundingRate/REIUSDT.parquet",
+"bytes": 27726,
+"sha256": "0d82d56c03a9bab6c70ef8407a87266f173819a908e25170b36d272b6b6744fa"
+},
+{
+"path": "fundingRate/RENUSDT.parquet",
+"bytes": 62639,
+"sha256": "20b82cf501371e0da1d5e3de094230f76f036ecbad981b99a20ce8034cf0d9ae"
+},
+{
+"path": "fundingRate/REUSDT.parquet",
+"bytes": 10753,
+"sha256": "68234c0d652bb7f07d21563a962b76e79cc8dcb974e3634d7269c796538604fe"
+},
+{
+"path": "fundingRate/REZUSDT.parquet",
+"bytes": 67964,
+"sha256": "26213b3a05edcda54596ab965b7e7a280923b64eb742f7f8cb60e9a128a67efa"
+},
+{
+"path": "fundingRate/RIFUSDT.parquet",
+"bytes": 75038,
+"sha256": "76fc143f58ab7ec65d1dab30dcb9b72e9b4030333c98a026d350f159d6f59c39"
+},
+{
+"path": "fundingRate/RIVNUSDT.parquet",
+"bytes": 4899,
+"sha256": "7070c948fe88c9cfcfa94108b8341e4084291c75c5f014edd8db4f57776419ef"
+},
+{
+"path": "fundingRate/RKLBUSDT.parquet",
+"bytes": 6881,
+"sha256": "084cde57b1be2fcfde45b4f10a8936cd46a18b86a72c580ea9026133e1ee3279"
+},
+{
+"path": "fundingRate/RLCUSDT.parquet",
+"bytes": 87418,
+"sha256": "3870fc5fad56a1c5d95e71e4fc6fffe4f96f9ab08292c4031a3c05dc9219be9a"
+},
+{
+"path": "fundingRate/RLSUSDT.parquet",
+"bytes": 10271,
+"sha256": "72ba1fed0cd2a86dafd2421a2fc667e9f5ef88d6f9fa64eb364173f0b01d025c"
+},
+{
+"path": "fundingRate/RNDRUSDT.parquet",
+"bytes": 23718,
+"sha256": "e2eb5d5d657d80028d78eea921955e3875e456cbb6e36f82fc2a92f922f158cc"
+},
+{
+"path": "fundingRate/ROBOUSDT.parquet",
+"bytes": 16358,
+"sha256": "fe38373f1a4295fdf0e173be71f41f5e3d745dd162b5a2d4e01138edf39aba71"
+},
+{
+"path": "fundingRate/RPLUSDT.parquet",
+"bytes": 55456,
+"sha256": "8c3ea86743f0715e532a50b68df2cc58c52b670bd3a303720c0930ca4a235b37"
+},
+{
+"path": "fundingRate/RUMUSDT.parquet",
+"bytes": 2361,
+"sha256": "88b7faf1d16c4b13da3dafe1d8885711b0108652d34592accb47e4a9ce14b952"
+},
+{
+"path": "fundingRate/RVNUSDT.parquet",
+"bytes": 99609,
+"sha256": "339815ea7175dff9b5e494f1af85142186ea41c84ce181a53995d36c0347f4c2"
+},
+{
+"path": "fundingRate/RVVUSDT.parquet",
+"bytes": 11457,
+"sha256": "20f5329445a18b82ce5c595cd53c378683b700506d6e707737ef96c06740b239"
+},
+{
+"path": "fundingRate/SAFEUSDT.parquet",
+"bytes": 46011,
+"sha256": "aa9b38e5d798a9d3d1a2609a6dee8613fecab9dfaf3193a56d92dd8a427f9fe9"
+},
+{
+"path": "fundingRate/SAHARAUSDT.parquet",
+"bytes": 45933,
+"sha256": "c2557ca18ca05d6d36e152b9e69b80449f85a9836e69a0df96f2ad062579ba2e"
+},
+{
+"path": "fundingRate/SAMSUNGEMUSDT.parquet",
+"bytes": 4591,
+"sha256": "23512afc0e08a7ebe9f90183de7f3d43cf92d58d140820c328e7cfd813dce116"
+},
+{
+"path": "fundingRate/SANTOSUSDT.parquet",
+"bytes": 42391,
+"sha256": "bdd1f5ec983b48467cba1327d24895435dc52d8c497e819bfd0781bf8e4d9155"
+},
+{
+"path": "fundingRate/SAPIENUSDT.parquet",
+"bytes": 27325,
+"sha256": "096821c1b52dbc710cfd0095f7b0b9bc2fa36020126503223bb9ff05dbd13dc3"
+},
+{
+"path": "fundingRate/SCRTUSDT.parquet",
+"bytes": 43126,
+"sha256": "8452e6ae8ad37e45d49f6e47868bbcfdb83c09456466fd76486d518d77ea7ce2"
+},
+{
+"path": "fundingRate/SCRUSDT.parquet",
+"bytes": 48092,
+"sha256": "26798303e3d5fc72e9debd5a440b12a6a5e3e4873fd2c957eda41928aea0a60c"
+},
+{
+"path": "fundingRate/SCUSDT.parquet",
+"bytes": 47312,
+"sha256": "8c2e270b949aac474ef361373b54fa460e0c38aa2f34f59d7e1a16230ebbead7"
+},
+{
+"path": "fundingRate/SECZUSDT.parquet",
+"bytes": 2331,
+"sha256": "ed71595c70c02bc1039efe43d4835ea7129340e3e84d351fb94ccef0553643ff"
+},
+{
+"path": "fundingRate/SENTUSDT.parquet",
+"bytes": 32748,
+"sha256": "879f587491fe4bed36e56df31af29a0dabb5e6391e2d4093616689ef519dffd0"
+},
+{
+"path": "fundingRate/SFPUSDT.parquet",
+"bytes": 73674,
+"sha256": "435478fafdf0804a1509b232d6c7740bb6e4ad309e0d2ad01d36f6674fff3f14"
+},
+{
+"path": "fundingRate/SHAZUSDT.parquet",
+"bytes": 4837,
+"sha256": "b5c83e51bdaa1bdcc3690665a0cdfcf65ef67105d22a8d3288300455af841663"
+},
+{
+"path": "fundingRate/SHELLUSDT.parquet",
+"bytes": 41633,
+"sha256": "29cfbafc0c9d9b0e7f074d78d8c9b9e5faf6a9658c25bb4fac838b0c449a7f52"
+},
+{
+"path": "fundingRate/SHOPUSDT.parquet",
+"bytes": 3486,
+"sha256": "08b28562f641af3cdb143990250f4410706cd4b045bcccd5a320ab2725b1828a"
+},
+{
+"path": "fundingRate/SIGNUSDT.parquet",
+"bytes": 56329,
+"sha256": "72d1d6fc2c3a0d5adfa2aad7669d48dba8f6b34d5a07e11adaf55002f8626daf"
+},
+{
+"path": "fundingRate/SIRENUSDT.parquet",
+"bytes": 54649,
+"sha256": "d52bb1bd7871d12a9c5a54fda0c8200b7788b10d29b8e687a4bb3ab5c3cc2999"
+},
+{
+"path": "fundingRate/SKATEUSDT.parquet",
+"bytes": 14762,
+"sha256": "b05f0f1309b731c6fca700e3831be46bef56dde1ae9843afcb1f474b966e6330"
+},
+{
+"path": "fundingRate/SKDDUSDT.parquet",
+"bytes": 3443,
+"sha256": "2879aa321b9d36680d26a44136115ea9745315cb02b53169442fec460c8eb9e6"
+},
+{
+"path": "fundingRate/SKHYNIXUSDT.parquet",
+"bytes": 10158,
+"sha256": "d63db3262812e13c307f4f2deb8ea6a1a30303e47969cf655243902f23ea2fb3"
+},
+{
+"path": "fundingRate/SKLUSDT.parquet",
+"bytes": 91943,
+"sha256": "edbf6241c56cfe490669f147414ba9f6f0f6fc7f6e9f493205b72a04bbbc1258"
+},
+{
+"path": "fundingRate/SKRUSDT.parquet",
+"bytes": 24682,
+"sha256": "f0a383658860970711e5b4e544d04e7cc986a7809682a0e68a74f1b253941c3a"
+},
+{
+"path": "fundingRate/SKUUUSDT.parquet",
+"bytes": 3498,
+"sha256": "ee8fe1e610e1e25fc1cebb4e58975b4b3354910f6bb13fefc364d633e9bd9366"
+},
+{
+"path": "fundingRate/SKYAIUSDT.parquet",
+"bytes": 38599,
+"sha256": "d1d174f1636bf133f01b4dadff71a3cf2bcedfdc09406cda3c80847ef218cfe6"
+},
+{
+"path": "fundingRate/SKYUSDT.parquet",
+"bytes": 30161,
+"sha256": "eeace31827baff4e12a0fa74d1a9745df90cc2c1ca3dec835c8d3f4b7006b45a"
+},
+{
+"path": "fundingRate/SLERFUSDT.parquet",
+"bytes": 23769,
+"sha256": "41859ccda18c15f06bdbd18bd80e1455c2b408e10f0bd668f94ad7dce9f1a547"
+},
+{
+"path": "fundingRate/SLPUSDT.parquet",
+"bytes": 61920,
+"sha256": "513ef3a93c39c7e4b2e11de0e56c2c030e5cc94cb53b909296ea2b4877cc0373"
+},
+{
+"path": "fundingRate/SLXUSDT.parquet",
+"bytes": 14922,
+"sha256": "48205111f9d4a1a270f29298a860a9ee1f77b5a7290b0b877f1d7259384d8982"
+},
+{
+"path": "fundingRate/SMCIUSDT.parquet",
+"bytes": 4881,
+"sha256": "1a5f6905a68056b114f35fcf8687e9e16a28ad0728ecad3224b6584a57cbc349"
+},
+{
+"path": "fundingRate/SMHUSDT.parquet",
+"bytes": 3817,
+"sha256": "ccc57ccc90a5415ea1a03879eb0b5abc873449cf4069e4fd2a4ccf5c5391c169"
+},
+{
+"path": "fundingRate/SNOWUSDT.parquet",
+"bytes": 4680,
+"sha256": "97ba6e864c6dd225b7d6dd0b8e90d2516046f857e973f28055e1ddcba7745d5a"
+},
+{
+"path": "fundingRate/SNTUSDT.parquet",
+"bytes": 34616,
+"sha256": "dd5dda63f0481f38c3cbd7acf09a579a23975b860e6aae8c78068ab5ecb047f1"
+},
+{
+"path": "fundingRate/SNXXUSDT.parquet",
+"bytes": 5236,
+"sha256": "6d7dd0e263477cdbe95e66fbe21a33b2fb14bb82f11bce675a6dce31aae037a7"
+},
+{
+"path": "fundingRate/SOFIUSDT.parquet",
+"bytes": 4213,
+"sha256": "39b1d274c1eb8f1888df7400f8e3c91ca423c704b13d8f1e00b426bad28980a7"
+},
+{
+"path": "fundingRate/SOLVUSDT.parquet",
+"bytes": 37061,
+"sha256": "b50939ed2c412506e5099e732d15dbd803591a4b1d2b3d3688ccc6a0a296c197"
+},
+{
+"path": "fundingRate/SOMIUSDT.parquet",
+"bytes": 30131,
+"sha256": "080651e5f02bb862afdc191251bee4b6cc9f0276909d311beecd9f84e4f6376b"
+},
+{
+"path": "fundingRate/SONICUSDT.parquet",
+"bytes": 56811,
+"sha256": "de9a83b072085ace31f74646e2cb34b97dd5fc2d6396e68babf397db28b0bab6"
+},
+{
+"path": "fundingRate/SONYUSDT.parquet",
+"bytes": 5098,
+"sha256": "46506a53b8e0c204e91287d0ef9b049e4f9650b66ddfb40c6fc8cf0c4f1dfcdb"
+},
+{
+"path": "fundingRate/SOPHUSDT.parquet",
+"bytes": 55994,
+"sha256": "688721135c3670eaf0007ab20d0aad8efae6d0edfee9e694140bbddf89b60fb5"
+},
+{
+"path": "fundingRate/SPACEUSDT.parquet",
+"bytes": 17303,
+"sha256": "d20bc25effc724edeeb45f26114a6aebc361c51434926526c00dfc6c57c2e4d6"
+},
+{
+"path": "fundingRate/SPCXUSDT.parquet",
+"bytes": 6455,
+"sha256": "4c4ab04ec13d79f3b30b988df1cfb36b006e6d6cff4e915871adfe389d81c89f"
+},
+{
+"path": "fundingRate/SPELLUSDT.parquet",
+"bytes": 59129,
+"sha256": "a4f66052fb44c4095394811e7898b3a1c669c1e75f9087598774bb7a1a5f3547"
+},
+{
+"path": "fundingRate/SPYUSDT.parquet",
+"bytes": 7913,
+"sha256": "5e6e2c3d7b5c6b0a878dc5ddae08b56043ca886587def9e4dcd6fdd2e6a50121"
+},
+{
+"path": "fundingRate/SQDUSDT.parquet",
+"bytes": 37950,
+"sha256": "412ab05b1bcf2e219d55cc62e159912449c9b42fdb87880641e460fe7718c554"
+},
+{
+"path": "fundingRate/SQQQUSDT.parquet",
+"bytes": 5067,
+"sha256": "e43063c8e325fffa7a40c59ea906269a8ae7c406896523cae07e688b11df897e"
+},
+{
+"path": "fundingRate/SRMUSDT.parquet",
+"bytes": 49595,
+"sha256": "1ab5fe8fd2dbbcdb31af82d0f6393297217bbf340710ef61afe295ff6703d372"
+},
+{
+"path": "fundingRate/STABLEUSDT.parquet",
+"bytes": 28722,
+"sha256": "350797dfcd15f4ac57b6d7fdfcd93df7a2b034ed73b3c312311f8d965162018f"
+},
+{
+"path": "fundingRate/STARUSDT.parquet",
+"bytes": 14084,
+"sha256": "ba124f318c31a3294abeffb2e4bac3972acf481bbc08ec2f1363f260ca30a911"
+},
+{
+"path": "fundingRate/STBLUSDT.parquet",
+"bytes": 23246,
+"sha256": "c455a96feb9fb8d67fd3aad1e27784a7e8ac1485f587c6d000bba0fe5b49c807"
+},
+{
+"path": "fundingRate/STEEMUSDT.parquet",
+"bytes": 84927,
+"sha256": "1eaed6521adba11ad32a9aae0e18c4e67490dc1e1ca5c146176c01c61c487941"
+},
+{
+"path": "fundingRate/STMXUSDT.parquet",
+"bytes": 73710,
+"sha256": "e71e9a817ae45181fe0155ccc82b93f90ec94d90ff10e1b13c7c1aefb64f5ff1"
+},
+{
+"path": "fundingRate/STORJUSDT.parquet",
+"bytes": 96379,
+"sha256": "e4429e99d56ee6245ccd9462d79fd713790d2d8bc90aa8d846eb54f5f9530e2f"
+},
+{
+"path": "fundingRate/STOUSDT.parquet",
+"bytes": 36995,
+"sha256": "71e6f81aacc0522149774a427a2812bff02a219006d2c17ce9fea85a770c8391"
+},
+{
+"path": "fundingRate/STPTUSDT.parquet",
+"bytes": 36129,
+"sha256": "679b59b79f3cd01625196bd8a148abcc78d4b2223a52fc4cbd11ffbcafd8172e"
+},
+{
+"path": "fundingRate/STRAXUSDT.parquet",
+"bytes": 36575,
+"sha256": "452b0f5a560cbc0dea134c4fd3e4d132199c9565bef684a84b2777ab307fcab5"
+},
+{
+"path": "fundingRate/STRCUSDT.parquet",
+"bytes": 5384,
+"sha256": "4c81a19ae203073ed79fcfed8cab6f38deb1ee73fbed0e877e30f1a8832fc784"
+},
+{
+"path": "fundingRate/SUNUSDT.parquet",
+"bytes": 56098,
+"sha256": "c85bae8a1295baa2f64f2ad62b184c6b353190863812f296f0cc96945550c265"
+},
+{
+"path": "fundingRate/SWARMSUSDT.parquet",
+"bytes": 48851,
+"sha256": "0c3dfc9ddd7020e7ef5e88b38fc41351339a5b9ccd1d763a61153a68efb82bcb"
+},
+{
+"path": "fundingRate/SWELLUSDT.parquet",
+"bytes": 28071,
+"sha256": "802275d42d9b59f5d46794803cea39e748fdd242daa30849eff128e891003c06"
+},
+{
+"path": "fundingRate/SXPUSDT.parquet",
+"bytes": 76411,
+"sha256": "cb730e3ac91f1d52612f9e6d5e2801a57bb2cd96b55e07ca6e7a24158f86ed57"
+},
+{
+"path": "fundingRate/SXTUSDT.parquet",
+"bytes": 40147,
+"sha256": "8b2f56d9e5d3280a4d102c249b41c480fe2d5fdab849856e97aedf57ac85350f"
+},
+{
+"path": "fundingRate/SYSUSDT.parquet",
+"bytes": 39843,
+"sha256": "365be5498b112c868413816f1434f513c1bc62f7868a7c1cfe5e9e4b7c7f7e73"
+},
+{
+"path": "fundingRate/TACUSDT.parquet",
+"bytes": 34486,
+"sha256": "ef5f232c7d469c22db2a97022d9171f1f796b94b7f54f739972246b79cb10d98"
+},
+{
+"path": "fundingRate/TAGUSDT.parquet",
+"bytes": 31644,
+"sha256": "6217e86d50ff00bb6aeb9c4832897f685cea2e99636cee2f1a69866b86687858"
+},
+{
+"path": "fundingRate/TAIKOUSDT.parquet",
+"bytes": 30261,
+"sha256": "0f3f2eb3db7123bf51b530861870e202dc787d147e7a9f94181a1a3195a72b5c"
+},
+{
+"path": "fundingRate/TAKEUSDT.parquet",
+"bytes": 29719,
+"sha256": "9e6d729fe6c15ceb4c9888e02b8e5934a82482d070b8291fd4eb3e6a54b28f83"
+},
+{
+"path": "fundingRate/TANSSIUSDT.parquet",
+"bytes": 14302,
+"sha256": "b7c24886e0af815483e764de9c2b0e1c15def4164f3f5df8604f002e5144505f"
+},
+{
+"path": "fundingRate/TAUSDT.parquet",
+"bytes": 33648,
+"sha256": "ed3b277d937e883fd15ccb082d3dee549cef488539489b588780ea74e2052aac"
+},
+{
+"path": "fundingRate/TBTUSDT.parquet",
+"bytes": 4620,
+"sha256": "f2f238c0460adb2c5e4a4d6b405edc1599400b763666ad279041e72057efa48e"
+},
+{
+"path": "fundingRate/TEAMUSDT.parquet",
+"bytes": 3112,
+"sha256": "d22cbb64b906f5b619e7cfadd6a4e38503431cb84f43864dd962600807bf3113"
+},
+{
+"path": "fundingRate/TEMUSDT.parquet",
+"bytes": 3148,
+"sha256": "70796c471cc12679e8d8626b7e354ebeb731eb025b7acb8f459969a13e500c7f"
+},
+{
+"path": "fundingRate/TENCENTUSDT.parquet",
+"bytes": 5047,
+"sha256": "c5ec6a81f0c56921c21aaf46f6f598fd72bc6e37bf48b39c72776e6e07735ee8"
+},
+{
+"path": "fundingRate/TERUSDT.parquet",
+"bytes": 4626,
+"sha256": "3341fe7e0edc4a9296b2176dee39d2d3e80e09234376eac8e08359fd2468e4ed"
+},
+{
+"path": "fundingRate/THETAUSDT.parquet",
+"bytes": 90196,
+"sha256": "8ea19c9a5da8caf23eb5879844b710082454d8685c8c5542976e8433113a7afe"
+},
+{
+"path": "fundingRate/THEUSDT.parquet",
+"bytes": 46706,
+"sha256": "8b57e0fab481ba375817100959bb771fd3eb05c418a26e0ba8d31f98edbe0785"
+},
+{
+"path": "fundingRate/TMFUSDT.parquet",
+"bytes": 4198,
+"sha256": "fbeefd86b5432794aeeb9a3096ff60f003fcbd57ff9aee61c3b2535479bc61d4"
+},
+{
+"path": "fundingRate/TNSRUSDT.parquet",
+"bytes": 76777,
+"sha256": "584e81012628af3d5406393b24324a09e3d69e15ea6f67e98a51f2a40db47cff"
+},
+{
+"path": "fundingRate/TOKENUSDT.parquet",
+"bytes": 57416,
+"sha256": "3894fbef9e9972b10b95e1af082a8f32de679f8f764c4bf6ccd8ce068b114dd1"
+},
+{
+"path": "fundingRate/TOMOUSDT.parquet",
+"bytes": 50010,
+"sha256": "82e7ee3563a1cfda759196425cf1437710bcb3be97f834ebb56591c2b41b825f"
+},
+{
+"path": "fundingRate/TONUSDT.parquet",
+"bytes": 70260,
+"sha256": "184f726184b461fc0444a0828a1167a1d5a12065dd9daba3061e72a7b5c84303"
+},
+{
+"path": "fundingRate/TOSHIUSDT.parquet",
+"bytes": 30103,
+"sha256": "43517d53a68b1bb0332cd1a7ff4bb70e60f8a2444229500b834160e3da43b45e"
+},
+{
+"path": "fundingRate/TOWNSUSDT.parquet",
+"bytes": 27639,
+"sha256": "3d77e539097c0eee47fd8de383a035cf0719a887f1693ce0e39041e6ccade791"
+},
+{
+"path": "fundingRate/TRADOORUSDT.parquet",
+"bytes": 30134,
+"sha256": "c0ba826a42f19e0443ea36513709e7bffe9718417871e399ff5e09788eaaa95f"
+},
+{
+"path": "fundingRate/TREEUSDT.parquet",
+"bytes": 31649,
+"sha256": "74080e9923c6cf6df5f0680faf78ba8f7331061fadfcbc34c41e716a835c70e0"
+},
+{
+"path": "fundingRate/TRIAUSDT.parquet",
+"bytes": 16114,
+"sha256": "b0cbd6273660610db85a7d826fe3c2785fcee04e77da0f25c576a1def1b6ed88"
+},
+{
+"path": "fundingRate/TROYUSDT.parquet",
+"bytes": 18334,
+"sha256": "22adc8c00969dd7c3fc0526e607e93a82101fdc60047df53c7a39588fe7cf724"
+},
+{
+"path": "fundingRate/TRUSTUSDT.parquet",
+"bytes": 31664,
+"sha256": "926121d117eacff9bb6777c6b4577709f107d3750fb8f00b45491ac5667621d6"
+},
+{
+"path": "fundingRate/TRUTHUSDT.parquet",
+"bytes": 28936,
+"sha256": "80eb6440f90d501010c318c3aacc4b68df2fe4511c359e94475006bd62fed303"
+},
+{
+"path": "fundingRate/TRUUSDT.parquet",
+"bytes": 43879,
+"sha256": "2a9c20899e014891f525e02be261bea783abd34a37ac0f10269eb535188b76b5"
+},
+{
+"path": "fundingRate/TSLAUSDT.parquet",
+"bytes": 11099,
+"sha256": "4b926c08440c835dd9d7632636c50721a2095455d03b659addef611151b04093"
+},
+{
+"path": "fundingRate/TSLLUSDT.parquet",
+"bytes": 3022,
+"sha256": "91c398d53eb550835c2a667776911fc2f16daece995fef53516cf39457d1eec8"
+},
+{
+"path": "fundingRate/TSMUSDT.parquet",
+"bytes": 8468,
+"sha256": "f3acef78cd42e5f832582e6b08243e215976ccf565260bfa11cfa4fc7eaee227"
+},
+{
+"path": "fundingRate/TTWOUSDT.parquet",
+"bytes": 4836,
+"sha256": "2ab3a29ab1eb2dd238b80a9e8c80599ab07c5dc136d0c56da24205e9b4f67300"
+},
+{
+"path": "fundingRate/TURTLEUSDT.parquet",
+"bytes": 22139,
+"sha256": "a0df0b34fcfc5aa8d81e317c280ee00ce039bfff67b426b312a93633b6958e88"
+},
+{
+"path": "fundingRate/TUSDT.parquet",
+"bytes": 81918,
+"sha256": "1f1950b34b92b7c0f96948aaf82fce14731477b004b6f9d9e80d68f8727617b2"
+},
+{
+"path": "fundingRate/TUTUSDT.parquet",
+"bytes": 33718,
+"sha256": "53c8dc2a1ba528602a4afd734128790239008570153ab1d3310888e204190473"
+},
+{
+"path": "fundingRate/TWSTUSDT.parquet",
+"bytes": 2370,
+"sha256": "1caef476a35188b431331489975af174726a7ff4be6ad5a697778ed9f586f383"
+},
+{
+"path": "fundingRate/TWTUSDT.parquet",
+"bytes": 71117,
+"sha256": "81eacc61cdb2a81a28c062039dbbb77217dbebd7fae041eddeeccb264af8a237"
+},
+{
+"path": "fundingRate/TXNUSDT.parquet",
+"bytes": 4609,
+"sha256": "f0725e4bb89b96d67deba03edc56efcf132bafdecb2d745081a041499304f9eb"
+},
+{
+"path": "fundingRate/TZAUSDT.parquet",
+"bytes": 4074,
+"sha256": "37d611fcc3b4a81b855fd19e06a6e2b2ee66ebc33585782ebffe9e9f3e917b83"
+},
+{
+"path": "fundingRate/UAIUSDT.parquet",
+"bytes": 29026,
+"sha256": "52b0c0b57297e88a9a2c62bae6582bf07db1e2d956b2dfb78f80caddca5e7376"
+},
+{
+"path": "fundingRate/UBERUSDT.parquet",
+"bytes": 5685,
+"sha256": "6098265a03089e44ea40537e639f55920e20d3837a83d37a6b29c06ac928b5c4"
+},
+{
+"path": "fundingRate/UBUSDT.parquet",
+"bytes": 27786,
+"sha256": "6bc57ff704a11ad9d558b394fc54646ae5f24457239273e7de42b229dd19b22a"
+},
+{
+"path": "fundingRate/UMAUSDT.parquet",
+"bytes": 78770,
+"sha256": "c5c352e356eb680678c08f4859d5e8ee7752af1b5d59c3eb8e6b2a367fd64675"
+},
+{
+"path": "fundingRate/UNFIUSDT.parquet",
+"bytes": 75156,
+"sha256": "f8c48d0a084f52f448aa3a27fa89dfb69682b65e202b5282663874f7c2897fe3"
+},
+{
+"path": "fundingRate/UNHUSDT.parquet",
+"bytes": 2318,
+"sha256": "0908d394b2bded85db07edc2edcaa93d2feae0d3b69e1cac54672991c839ce1f"
+},
+{
+"path": "fundingRate/UNITREEUSDT.parquet",
+"bytes": 5181,
+"sha256": "3c3eade92159f6e2fc55f31022abfd36ab02cc24918dbc0488a5b00acc3eeb10"
+},
+{
+"path": "fundingRate/URNMUSDT.parquet",
+"bytes": 5945,
+"sha256": "5a72a123b37c45e06ea98674894f3afd5b4ed0d2c31ad62d94cf8a8e3b436598"
+},
+{
+"path": "fundingRate/USARUSDT.parquet",
+"bytes": 6583,
+"sha256": "f9db0a511a98963c7c7ede1487e2681357f5aa9561778157e3e7b6bc4d83b0e5"
+},
+{
+"path": "fundingRate/USDBRLUSDT.parquet",
+"bytes": 2652,
+"sha256": "f4f3ad98b2250db933cce67b688ee3507c6293d75508bebb5a99c5f0e634643f"
+},
+{
+"path": "fundingRate/USELESSUSDT.parquet",
+"bytes": 27876,
+"sha256": "ccd7a04035fe949a79bcc95461f768a32fc3c9675f348004ae0c9b2850630d2c"
+},
+{
+"path": "fundingRate/USTCUSDT.parquet",
+"bytes": 70616,
+"sha256": "42dde14cdadcd6f24a6a2b5c9f6b19317c236e4deba0992f93812c66798c8c71"
+},
+{
+"path": "fundingRate/USUSDT.parquet",
+"bytes": 24437,
+"sha256": "a4d1c9c16971b5b6f62daa88c797fb7ef86294af8396c8de058c5e838eb7ff13"
+},
+{
+"path": "fundingRate/UVXYUSDT.parquet",
+"bytes": 5649,
+"sha256": "4bfd540bab548f3e6cbac9b937b3a0369cd368166b25bf926bdda922c8ebffcf"
+},
+{
+"path": "fundingRate/UXLINKUSDT.parquet",
+"bytes": 29560,
+"sha256": "0f6554a2afad0db09f31485e79db6255b15f86da120af87b14b7761daa28e7af"
+},
+{
+"path": "fundingRate/VANAUSDT.parquet",
+"bytes": 52485,
+"sha256": "5d90aa4f491fe19b5d12ecf0c6d2753995e6ad2ef36f626c07a164681e332db5"
+},
+{
+"path": "fundingRate/VANRYUSDT.parquet",
+"bytes": 63278,
+"sha256": "3bada062ab00476df0c2c8827b897ae3c496ff83696466da397226cbd21a8a1a"
+},
+{
+"path": "fundingRate/VELODROMEUSDT.parquet",
+"bytes": 38228,
+"sha256": "ae7b23c6c0a79ca78a34274b99c1b5c97bb916ef79a130a4c0318999bf37ae57"
+},
+{
+"path": "fundingRate/VELVETUSDT.parquet",
+"bytes": 34113,
+"sha256": "2a47583eed33694c025aa6c8c2c10cb8de0f39fa338fd8db6673e6c146979691"
+},
+{
+"path": "fundingRate/VETUSDT.parquet",
+"bytes": 91980,
+"sha256": "5063df2c228b1874c1bb7b86ad18385360449ba33a78245f544c00611af3d0b1"
+},
+{
+"path": "fundingRate/VFYUSDT.parquet",
+"bytes": 12086,
+"sha256": "e08f84081a901673776f019dc3b9e6d7bcd6db69ee1a5feae9324fd48bc047d5"
+},
+{
+"path": "fundingRate/VICUSDT.parquet",
+"bytes": 33843,
+"sha256": "e67710fc457615fc29de36f7c18beab12eb7c31d98173db626fdf16d8261a31a"
+},
+{
+"path": "fundingRate/VINEUSDT.parquet",
+"bytes": 29825,
+"sha256": "93278e71bbacd7e1bc28d790c80772910cc4b07ef33b68abaab704524540f986"
+},
+{
+"path": "fundingRate/VOXELUSDT.parquet",
+"bytes": 45451,
+"sha256": "0d4299dae91cd699254c352ab192d42f35b60acf71a298cf04e2c46c799ed381"
+},
+{
+"path": "fundingRate/VRTUSDT.parquet",
+"bytes": 4781,
+"sha256": "900efef6dd1b0ec7765d395b4b9f14bddc58070463f60f1152eda1414de4ab3a"
+},
+{
+"path": "fundingRate/VSTUSDT.parquet",
+"bytes": 3643,
+"sha256": "99c3c890f7d0832f4ae0aac4b4d5f0cae7dd28ecdb76c2032e3ac7e73694f63b"
+},
+{
+"path": "fundingRate/VTHOUSDT.parquet",
+"bytes": 43517,
+"sha256": "f9cf641783b0e9be327ea6be3e14f604411e867bdc1471b53dabd7b349d11981"
+},
+{
+"path": "fundingRate/VUSDT.parquet",
+"bytes": 5866,
+"sha256": "cee6f432fad177f5916204dae7650308cabe68c801c0323affc10baf14d94131"
+},
+{
+"path": "fundingRate/WALUSDT.parquet",
+"bytes": 49009,
+"sha256": "ab9175827f000a109fcec05ada12f17bdac64941ca784e4e3aaf0ce3f526482a"
+},
+{
+"path": "fundingRate/WAXPUSDT.parquet",
+"bytes": 75805,
+"sha256": "e356886dd54de6f96e9e91d52eb49e730ddf3b35f605079985d5ed2b2de3855c"
+},
+{
+"path": "fundingRate/WCTUSDT.parquet",
+"bytes": 48958,
+"sha256": "73b06b4959d2b0b53dfa404438aa3a00e099ea5dc8e165a596f1e0a124ceb7c8"
+},
+{
+"path": "fundingRate/WDCUSDT.parquet",
+"bytes": 6264,
+"sha256": "f7a784b33e5f3e832fc9bcf0d8a1529558f09b57d7f2fa31e1acc729aba3bfc7"
+},
+{
+"path": "fundingRate/WENUSDT.parquet",
+"bytes": 4605,
+"sha256": "5b42bff20e344362627292fe1f3d7eb7b99784f3a30490c88981814f8ee6bc11"
+},
+{
+"path": "fundingRate/WETUSDT.parquet",
+"bytes": 27775,
+"sha256": "504e6a74e05c09dc78200aa2b03717b4a798620ea5f23ce2964064353765e33b"
+},
+{
+"path": "fundingRate/WMTUSDT.parquet",
+"bytes": 5849,
+"sha256": "f1bfee837d99192e679ee49c0f02bea0df438d9e5cc045953f9c0f73c5ee0dd8"
+},
+{
+"path": "fundingRate/WOOUSDT.parquet",
+"bytes": 61490,
+"sha256": "732493bb873d6d2e6f72bde9a367a1f9641872b9ce6ce87ebe3fbaf0d52757c3"
+},
+{
+"path": "fundingRate/XAIUSDT.parquet",
+"bytes": 73804,
+"sha256": "ff9e899971052da84458fac8a95478221206207a776e331bfb5b38f54f544c78"
+},
+{
+"path": "fundingRate/XANUSDT.parquet",
+"bytes": 26627,
+"sha256": "682f1fdb65c917382e0ed3d316df72868195187407f5ee6bcd61ae91fb838bf7"
+},
+{
+"path": "fundingRate/XBIUSDT.parquet",
+"bytes": 4642,
+"sha256": "87cae6e1f225580853f989cb95b862ad56842aeef4424900432c3119a0556f2c"
+},
+{
+"path": "fundingRate/XCNUSDT.parquet",
+"bytes": 18913,
+"sha256": "c017ebdf831430b7363cb303535cf26288602ffa6a6e4cac19d03d047d3c3237"
+},
+{
+"path": "fundingRate/XEMUSDT.parquet",
+"bytes": 56301,
+"sha256": "4fb79afe16685660bbb78e17893c4fc6d0bfdb6ac56e36938148147f8001ca89"
+},
+{
+"path": "fundingRate/XLEUSDT.parquet",
+"bytes": 5286,
+"sha256": "33a36c4c1b3a4e9b04af1e27a8d9d7d846cbf9ed0d84a4f6e45abb32c9302b41"
+},
+{
+"path": "fundingRate/XNYUSDT.parquet",
+"bytes": 30300,
+"sha256": "4b26dce5871b13fc3d9a0ff4441883dd98c1ba2d9a323af1212c0b95e26c9351"
+},
+{
+"path": "fundingRate/XOMUSDT.parquet",
+"bytes": 2340,
+"sha256": "a9aba53703f6be32de958ef846fa51a14b1b685de0798927c50819e96a7670a2"
+},
+{
+"path": "fundingRate/XPDUSDT.parquet",
+"bytes": 19324,
+"sha256": "0fd60298dde7e8fd8b002e2e84ca0a1325dec82d231c3b8008836040f599a494"
+},
+{
+"path": "fundingRate/XPINUSDT.parquet",
+"bytes": 30529,
+"sha256": "266df8602341988d44507b4fa13c5b3acab18395881f3fd7f2150db8bf7e51f7"
+},
+{
+"path": "fundingRate/XPTUSDT.parquet",
+"bytes": 19235,
+"sha256": "a637220bb15ffc4b01f697e384ecda9f17e6f3778b5d43401f40dbdeafbe4491"
+},
+{
+"path": "fundingRate/XVGUSDT.parquet",
+"bytes": 45333,
+"sha256": "e20f3a58bf83c8b2868f00a73dadf59222a85723c84565eb05815bdc789149a9"
+},
+{
+"path": "fundingRate/XVSUSDT.parquet",
+"bytes": 47172,
+"sha256": "740f4a515399963241f77ad3befaba6fbe14a0affe57d3d1783ea3c9c5be8033"
+},
+{
+"path": "fundingRate/YALAUSDT.parquet",
+"bytes": 12848,
+"sha256": "66fccd7bfc2fd5d3ec60218ac3ec11824edf73bdf92ec7f6bfd6ab8e0ca0ba67"
+},
+{
+"path": "fundingRate/YBUSDT.parquet",
+"bytes": 24480,
+"sha256": "09fa4c28369d4391d51ed50cf72cbb44e7479cc14ef22a304b02d36fc0a7d933"
+},
+{
+"path": "fundingRate/YFIIUSDT.parquet",
+"bytes": 24316,
+"sha256": "680a974a0e29afdb0eb6d9c03ec86ef787847934ba419819c95d3529648d1a29"
+},
+{
+"path": "fundingRate/YGGUSDT.parquet",
+"bytes": 79311,
+"sha256": "a26f51e81bab1e60ed4b86c19f7ae6a5ce7b852ed627553f66c43d68ed0fb6eb"
+},
+{
+"path": "fundingRate/ZAMAUSDT.parquet",
+"bytes": 21173,
+"sha256": "fb2cf4cc2e2c17fea39f17a94833f6be14fea98767c17f51300e290b4200ac94"
+},
+{
+"path": "fundingRate/ZEREBROUSDT.parquet",
+"bytes": 47153,
+"sha256": "cbaf5ce8b27841f2de5e3063646e34f7df75c160d4691325475941ce43d1c0b5"
+},
+{
+"path": "fundingRate/ZESTUSDT.parquet",
+"bytes": 12051,
+"sha256": "1a3b64fcde66f9b2503a42cb4ce97a01b3a3a1952bd3b094377bc6ddc06b9a9e"
+},
+{
+"path": "fundingRate/ZETAUSDT.parquet",
+"bytes": 70521,
+"sha256": "20bcb8c4d54b673b78300b47f599309817f415b9b422c8a94f2aee0e5adbada9"
+},
+{
+"path": "fundingRate/ZHIPUUSDT.parquet",
+"bytes": 5853,
+"sha256": "14a9cb65655b6d485a1908d8164260b9709e3872372451b3f30435221eb59b14"
+},
+{
+"path": "fundingRate/ZHONGJIUSDT.parquet",
+"bytes": 4854,
+"sha256": "1a0a8be83eae79353c6741056abac6b5a652698acc5504263af75a66e321b7bc"
+},
+{
+"path": "fundingRate/ZILUSDT.parquet",
+"bytes": 100643,
+"sha256": "530ad2b61be63c17dc44a6f0534bd672e5423a860ebca5099ac64b490bc104aa"
+},
+{
+"path": "fundingRate/ZKCUSDT.parquet",
+"bytes": 33936,
+"sha256": "4b16bef89f846db499aeec08c4108c115c71cc272552780b0090b90f75352f61"
+},
+{
+"path": "fundingRate/ZKJUSDT.parquet",
+"bytes": 23069,
+"sha256": "a99dab45c24a32f8f28c1a83cb1ed3fe1b8aa472b0c521f1c4be555caf805d32"
+},
+{
+"path": "fundingRate/ZKPUSDT.parquet",
+"bytes": 27264,
+"sha256": "266dcb38da37fe717648c3982f1a1078b2390b646ae64330c77fb4da507fc475"
+},
+{
+"path": "fundingRate/ZMUSDT.parquet",
+"bytes": 5572,
+"sha256": "59204f7740ab16225bd203a91273236775916baebc53f4cdd0dde0f8f821e810"
+},
+{
+"path": "fundingRate/ZORAUSDT.parquet",
+"bytes": 36623,
+"sha256": "124ce1d5b983320777f010d857b2498755d7e6605e5ddf384645739ad50c9b55"
+},
+{
+"path": "fundingRate/ZRCUSDT.parquet",
+"bytes": 11739,
+"sha256": "435a4436e0d698012ab9661bdcc249bdaf4e3bd75059a73d6b7d3a74083f72e0"
+},
+{
+"path": "fundingRate/ZRXUSDT.parquet",
+"bytes": 105050,
+"sha256": "0fefe53aab66cc5f3d53ad70f3a0188a3d5c00320b48715d4a833e7a94cdb06e"
+},
+{
+"path": "fundingRate/ZSUSDT.parquet",
+"bytes": 3062,
+"sha256": "dd52f1300c56caf4253bc16afad1f2efda6e64240f0a602a45bec56184a5afb0"
+},
+{
+"path": "fundingRate/manifest.json",
+"bytes": 10289,
+"sha256": "a009e96eb53165c7bcc723038b48f004820485c5526bc695656ef9a12d27c994"
+},
+{
+"path": "fundingRate/\u54c8\u57fa\u7c73USDT.parquet",
+"bytes": 4409,
+"sha256": "aaaa13538035a9293fbb186368cae352e4a0a8bfb4b7cf15a1638ff2126e2aaf"
+},
+{
+"path": "fundingRate/\u5e01\u5b89\u4eba\u751fUSDT.parquet",
+"bytes": 27085,
+"sha256": "ddc500cd0a3becd27c10a12567f776b00d8581b1a7cff761b32be70fa62e7006"
+},
+{
+"path": "fundingRate/\u6211\u8e0f\u9a6c\u6765\u4e86USDT.parquet",
+"bytes": 23243,
+"sha256": "e8305da5e101249988a4e5aedf4602460f769d5f0720b971d7a9bbba3f5466b0"
+},
+{
+"path": "fundingRate/\u725b\u6765USDT.parquet",
+"bytes": 4809,
+"sha256": "d008aac7a8f985f9bad4e8fcadf20b7aa55438e99cc01a28557f4065a1975110"
+},
+{
+"path": "fundingRate/\u9f99\u867eUSDT.parquet",
+"bytes": 20602,
+"sha256": "36c54f8f27c91c893945f90fc49234a9940258a05a28e3f41e056b384a380e9f"
+}
+]
+}

@@ -65,7 +65,7 @@ written. Fix the BLOCKING items, then the page can go to the owner.
 PREREG (line 47) and in the ticket ("Capital $2,000"), and the mapping releases "the smaller of $2,000 and 2,000 € at the
 day's rate" (12-15 addendum point 3, decision lines 266-269). At any EUR/USD above 1, the euro base is too high by that ratio
 (for example about 15% at 1.17). The rate is not on the page. FX is also not mentioned: collateral in USDC is a dollar
-position (docs/reviews/answers_20261124.md:54). Fix: state the dollar base, the rate used, and the FX exposure.
+position (docs/archive/answers_20261124.md:54). Fix: state the dollar base, the rate used, and the FX exposure.
 
 **S-2. The Kiro PR 107 null is listed but not checked.** FINDINGS.md:79-80: "the summary of Kiro's pull request 107 reports
 a different walk-forward cross-venue funding book as NULL on 2026-09..11... not checked by me." Rule 5 and rule 14 of CLAUDE.md

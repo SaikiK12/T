@@ -74,6 +74,6 @@
 7. **The equivalence check** (the unfiltered `FilterBook` equals `v2.Book` on Kraken+Hyperliquid: rows equal, 206
    trades) was run before the freeze from a scratch script. It is not in the tests.
 8. **The cash and tax inputs:**
-   - the 31.4% flat tax: `docs/reviews/answers_20261124.md` (CGI art. 150 ter);
+   - the 31.4% flat tax: `docs/archive/answers_20261124.md` (CGI art. 150 ter);
    - euro cash about 1.5% after tax: an assumption carried from that note.
 

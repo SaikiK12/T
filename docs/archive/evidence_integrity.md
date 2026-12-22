@@ -55,7 +55,7 @@
 ## Unverified
 
 - No number was recomputed; every figure comes from docs, registry, journals or code.
-- R179-R183 (unlock short, hypermine): no code, PREREG or data in this repo, and no git ref contains them (`docs/OLD_SESSION_EDGES.md:35`). The strongest old edge cannot be checked here, and its cost sensitivity is unknown.
+- R179-R183 (unlock short, hypermine): no code, PREREG or data in this repo, and no git ref contains them (`docs/archive/OLD_SESSION_EDGES.md:35`). The strongest old edge cannot be checked here, and its cost sensitivity is unknown.
 - Not measured: holdout-boundary effect size; funding zero-fills before the 10-19 fix; the "900 perps" count; MEXC coverage of 56%/33% (R215); zero-latency effect on non-flow books; the R196-vs-R197 sign question.
 - The "holdout read by more than ten lanes" figure is from CRITIQUE and was not re-derived.
 - Timeline support: `tick.log` prints the PREREG hash at 09:56:06 UTC and the first replay totals at 10:14:48 UTC on 2026-10-19. That supports "not looked at before freeze" but does not prove it.

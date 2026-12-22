@@ -252,7 +252,7 @@ function parseCellsCsv(repoRoot: string): {
     }
   }
 
-  // Add newly verified literature edge candidates from docs/reviews/literature_edges_verified_20261207.md
+  // Add newly verified literature edge candidates from docs/archive/literature_edges_verified_20261207.md
   const litCandidates: DatasetRow[] = [
     {
       id: "LIT-PDLP-LVR",

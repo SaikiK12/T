@@ -35,7 +35,7 @@ after, when the last settled rate is at or beyond ±0.20%. Units are bp per even
 - **Squeezes are rare and clustered:** positive rates at +0.20% occur in only 9 months, so SHORT_POS is a few
   episodes.
 - **For MEXC:** its settled rates match Binance's, so collecting an extreme rate on MEXC across settlement is not a
-  free payment either. Rule 2 in `docs/MEXC_EDGES.md` is closed.
+  free payment either. Rule 2 in `docs/archive/MEXC_EDGES.md` is closed.
 - The reverse trade (fade the payment) would have earned roughly 72 - 48 = +25 bp gross per LONG_NEG event, about
   +11 net, with t well under 1. It would be a new lane chosen after seeing this. Not worth registering.
 

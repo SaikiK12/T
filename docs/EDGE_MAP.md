@@ -34,7 +34,7 @@ Each family below names the term it lives in, who pays it, and the constraint th
 7. **Statistics:** test size (F11); clustering that does nothing (D3); missing trial counts (D4); short samples.
 8. **Execution:** capacity on thin coins; margin and liquidation per venue; venue access.
 
-The audit ids refer to `docs/reviews/hidden_edge_audit_20261104.md`. A null can be fake too: H1 hid dYdX's carry.
+The audit ids refer to `docs/archive/hidden_edge_audit_20261104.md`. A null can be fake too: H1 hid dYdX's carry.
 
 ## Refining order (2026-11-04)
 The map is refined one family at a time, cheapest informative test first, each as a registered lane:

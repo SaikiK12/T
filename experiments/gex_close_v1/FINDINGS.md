@@ -73,7 +73,7 @@ Slope of y (last hour, bp) on x (the day's move to 15:00, %), Newey-West lag 5; 
     nothing on the other 274 scored negative days.
   - A hypothesis, not a finding: the multiplier 1/(1 − κ) on the feedback page is large only when κ nears 1, and in
     2023 crypto κ at s = 1 was 0.09-0.12 at the median and reached 1 only at ETH's 99th percentile
-    (`docs/reviews/feedback_number_20261202.md`, section 4). If GEX matters only in such states, it would show in
+    (`docs/archive/feedback_number_20261202.md`, section 4). If GEX matters only in such states, it would show in
     crashes and not on ordinary negative-gamma days. One episode cannot test that.
   - A crash-only rule would have a supply problem: one episode in fifteen years.
 

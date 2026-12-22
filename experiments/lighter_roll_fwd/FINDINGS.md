@@ -19,7 +19,7 @@ The PREREG and the scorer are frozen and are not changed by these notes.
   - If fewer than 20 in-window steps are traded by the end of 2027-05, the lane is INCONCLUSIVE, as the PREREG says.
   - The scorer's own count is printed beside it, so the difference is visible.
   - A DST-aware successor lane (new id, M472) must be frozen before 2027-03-28 to cover summer steps.
-- **Found by:** the hidden-edge audit ([review](../../docs/reviews/hidden_edge_audit_20261104.md)).
+- **Found by:** the hidden-edge audit ([review](../../docs/archive/hidden_edge_audit_20261104.md)).
 
 ## 2026-11-09: lane ABANDONED with 0 traded steps (no host can record the windows)
 - **No step was ever scored.** The scorer's own summary reads `0 of 20 traded steps` (`results/summary.json`).

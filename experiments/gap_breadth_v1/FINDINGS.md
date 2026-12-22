@@ -48,7 +48,7 @@
   pays after 3x costs, over 1-6 years.
 - **The framework is the product.**
   - Across all pairs, the portfolio's drawdown is −0.73% in 5.7 years at 1x, so leverage is limited by venue margin
-    (`docs/reviews/stake_dhl_20261123.md`), not by market risk.
+    (`docs/archive/stake_dhl_20261123.md`), not by market risk.
   - At about 2.5x that is roughly +19%/yr in sample.
 - **The largest piece is Kraken's thin coins** (about +31%/yr against any floor venue), with small capacity (R508).
   The broadest piece is Deribit (liquid coins, +6-7%/yr).

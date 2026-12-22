@@ -49,12 +49,12 @@ PREREG and FINDINGS say exactly what was tested. Every number below is copied fr
     Forward lanes R278 / R279 / R294 have 2 to 3 on-time days, which cannot show a few percent a year yet.
   The single-venue carry (R191, the only holdout pass of the first program) is +1.45% over 457 days at 1x, t 1.14 at 2x.
   The flow books' holdout was chosen after the fact (book B t 2.72, MEXC replay about zero) and is spent
-  (`docs/CRITIQUE.md`).
+  (`docs/archive/CRITIQUE.md`).
 - **Evidence now accrues only on live days, and slowly.** A daily book with a true annual Sharpe of 1.5 needs about 650
   to 1,000 days to reach t 2 (`docs/archive/PAPER_REFINEMENT.md`). The event lanes below are faster, but each is a few events
   a week at most.
 - **Operational risk is the largest cost we measured.** This container was off from about 2026-10-30 15:45 to
-  2026-11-02 17:29 UTC, about 3.1 days (a 4-day outage on 10-26..29 is in `docs/DIRECTION.md`). Every recorder and forward lane has a gap for it: R371 missed its 11-02 ticket, R367
+  2026-11-02 17:29 UTC, about 3.1 days (a 4-day outage on 10-26..29 is in `docs/archive/DIRECTION.md`). Every recorder and forward lane has a gap for it: R371 missed its 11-02 ticket, R367
   lost 10-31 and 11-01, and any settlement or release inside the gap is gone. Nothing in the repository restarts a dead
   machine; `scripts/restart_all.sh` brings everything back once someone runs it.
 

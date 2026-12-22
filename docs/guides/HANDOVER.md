@@ -98,7 +98,7 @@ this check from the older recovery exercise below.
 - In git: code (`lab/`, `scripts/`, `engine/`, `tests/`), every frozen PREREG and FINDINGS, the registers
   (`registry/rounds.csv`, `registry/methods.csv`), the forward lanes' journals (`experiments/*/journal/`), the
   per-folder data receipts (`docs/provenance/*.json`: every file's size and sha256), and the notes
-  (`docs/DIRECTION.md` is the plan, `docs/DATA_SOURCES.md` the data, `AGENTS.md` the rules).
+  (`docs/archive/DIRECTION.md` is the plan, `docs/guides/DATA_SOURCES.md` the data, `AGENTS.md` the rules).
 - On the branch `data-archive` (same repository, no code): the packed subset of live recordings. Coverage depends on
   its manifests and packing receipts; the branch does not contain every capture (section 3). The owner chose this
   destination on 2026-10-29.
@@ -142,7 +142,7 @@ Read these limits before trusting a re-download:
 - **A later download is not always the same file.** MEXC and KuCoin history lists only contracts that existed on
   2026-10-20; Kraken funding goes back one year; Hyperliquid hourly candles only a recent window; FRED's high-yield series
   three years; Coin Metrics, DefiLlama and the unlock calendar are the latest vintage, not point-in-time.
-  `docs/DATA_SOURCES.md` has the note per folder. Frozen lanes verify their inputs by sha256 and will refuse a file
+  `docs/guides/DATA_SOURCES.md` has the note per folder. Frozen lanes verify their inputs by sha256 and will refuse a file
   that differs, by design. If the original files are lost, such a lane cannot be re-verified: it has to be re-run as a
   new lane with a new id (AGENTS.md rule 2).
 - **Unarchived RECORDED data may have only one copy.** What the recorders captured since 2026-10-21 cannot be fetched
@@ -223,7 +223,7 @@ or establish a durable scheduler on another host.
 - `/root/.config/databento/env`: `DATABENTO_API_KEY=...` (read by `scripts/fetch_databento.py`). The owner's key was
   pasted into a chat on 2026-10-29: **rotate it on Databento's site** and put the new one in this file. Spend so far:
   $0.6756; every pull is price-checked first and capped at 5 cents, the R370 lane at $2.
-- `/root/.config/lse/env`: `LSE_API_KEY=...`, the owner's LSE vault key (`docs/DATA_SOURCES.md` describes the service and
+- `/root/.config/lse/env`: `LSE_API_KEY=...`, the owner's LSE vault key (`docs/guides/DATA_SOURCES.md` describes the service and
   the one verification fetch made with it). LSE data is never committed.
 - Exchange API keys: none are stored or used in this project. No order has been placed.
 
@@ -232,7 +232,7 @@ Freeze a PREREG before measuring, never edit a frozen file, append to journals o
 writer per file, no real orders or money movement, a null is a result, report 1x/2x/3x costs and read every result
 against `registry.program_trials()` (9,479,189 on 2026-10-29). The honest state on 2026-10-29 (`docs/PANEL.md`): 168
 registered rounds (NULL 92, PARTIAL 34, PENDING 28, CONFIRMED 8, DATA_PASS 6), no strict on-time paper day yet, and no
-demonstrated net profit. Real money needs gates 1-3 and the owner. `docs/DIRECTION.md` "Now" is the live list of what
+demonstrated net profit. Real money needs gates 1-3 and the owner. `docs/archive/DIRECTION.md` "Now" is the live list of what
 could still produce one. Current method status comes from `registry/methods.csv`,
 recorded round history from `registry/rounds.csv`, and exact completed scope from
 the lane's native PREREG/FINDINGS. Existing round rows remain unchanged:

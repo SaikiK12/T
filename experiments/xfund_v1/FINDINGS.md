@@ -146,7 +146,7 @@ with t far above its reality-check null. Gate 0 cannot confirm it. Confirmation 
   - add venues as they arrive (KuCoin, dYdX, Kraken).
 
 ## Audit note, 2026-11-04 (outside the frozen record; the verdict is not changed)
-- **F4, verified on ALPACA ([review](../../docs/reviews/hidden_edge_audit_20261104.md)).** A delisted leg is valued at
+- **F4, verified on ALPACA ([review](../../docs/archive/hidden_edge_audit_20261104.md)).** A delisted leg is valued at
   its stale last trade. One ALPACA leg books price_pnl 3.26 leg units.
   - Such fake legs of ±100-500% add about +1.1%/yr to K20 books and inflate their variance (recomputed).
   - The same exit logic runs in the forward lanes R278, R279, R294 and R390.

@@ -187,7 +187,7 @@ The mean path of S against H in the hop's favour, in bp from the entry close (pr
   - R355 charges Gate its published fee plus its measured book.
 
 ## Audit note, 2026-11-04 (outside the frozen record; the verdict is not changed)
-This note comes from the hidden-edge audit ([review](../../docs/reviews/hidden_edge_audit_20261104.md)). The figures
+This note comes from the hidden-edge audit ([review](../../docs/archive/hidden_edge_audit_20261104.md)). The figures
 are diagnostics recomputed on held data, not registered results.
 - **F1, cost (verified).** The Lighter leg was charged a volume band keyed on the coin's 24 h volume, and that volume
   spikes before deep settlements. The band is about 1.1 bp a side. Each coin's measured Lighter snapshot cost is far

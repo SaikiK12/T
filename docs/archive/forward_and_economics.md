@@ -12,8 +12,8 @@ Method: read-only. I ran `lab.gate.go_real()` and summed the journals with stdli
 Six lanes hold tickets for the same 19 days, 2026-10-01 to 10-19. These are replays, not on-time observations. The PREREGs count on-time days from 2026-10-20, so the decision count is zero today.
 
 ### Cited Findings
-- **ZRO / unlock lane (R180).** The registry says 364 tickets were appended 2026-10-12, with the first ZRO entry dated 10-13 and scored 10-20 ([registry/rounds.csv:4](../../registry/rounds.csv)). The folder `experiments/unlocks_sf` does not exist. Nor do any result file, ticket file or `ledger.csv` (the file AGENTS.md names). The integrity audit warns `EXPERIMENT_MISSING` for R180 and R181. The 364 figure also appears in [docs/FOUNDATION.md:53](../FOUNDATION.md). Scored count, dates, returns and cost: **unverified**. The unlock data lives in the original project ([docs/OLD_SESSION_EDGES.md:60](../OLD_SESSION_EDGES.md)).
-- **Correlated tickets.** The 364 tickets share entry dates, so 20 "scored" tickets could be 2-3 market days ([docs/AUDIT.md:13](../AUDIT.md)).
+- **ZRO / unlock lane (R180).** The registry says 364 tickets were appended 2026-10-12, with the first ZRO entry dated 10-13 and scored 10-20 ([registry/rounds.csv:4](../../registry/rounds.csv)). The folder `experiments/unlocks_sf` does not exist. Nor do any result file, ticket file or `ledger.csv` (the file AGENTS.md names). The integrity audit warns `EXPERIMENT_MISSING` for R180 and R181. The 364 figure also appears in [docs/guides/FOUNDATION.md:53](../guides/FOUNDATION.md). Scored count, dates, returns and cost: **unverified**. The unlock data lives in the original project ([docs/archive/OLD_SESSION_EDGES.md:60](OLD_SESSION_EDGES.md)).
+- **Correlated tickets.** The 364 tickets share entry dates, so 20 "scored" tickets could be 2-3 market days ([docs/archive/AUDIT.md:13](AUDIT.md)).
 - **Lanes with tickets** (computed from each `journal/tickets.csv`; net = sum of daily unlevered returns; "x2/x3" = cost at 2x and 3x):
 
 | Lane (book) | Days | On-time | Net 1x / 2x / 3x | Mean bp/day (1x) | Hit (1x) |
@@ -33,14 +33,14 @@ Six lanes hold tickets for the same 19 days, 2026-10-01 to 10-19. These are repl
 - **Replay contamination.** Replay tickets for 10-01..18 traded XAUUSDT as crypto, a TradFi contract ([experiments/mexc_fwd/DEVIATIONS.md](../../experiments/mexc_fwd/DEVIATIONS.md)). Registry row R215 says "replay 10-01..18" but the journal runs to 10-19 (minor).
 
 ### Inferences
-- The replay numbers were computed after the freeze, from data already seen. They are not a contemporaneous paper record ([docs/CAPITAL_GATE_REVIEW.md](../CAPITAL_GATE_REVIEW.md), "weak screen" section).
+- The replay numbers were computed after the freeze, from data already seen. They are not a contemporaneous paper record ([docs/archive/CAPITAL_GATE_REVIEW.md](CAPITAL_GATE_REVIEW.md), "weak screen" section).
 
 ### Gaps
 - No file contains the 364 tickets, the ZRO return, or any unlock forward score.
 
 ## 2. Go-real gate
 
-Rules: at least 20 scored tickets, mean > 0, hit rate >= 55%, worst day >= -40% ([lab/config.py:21](../../lab/config.py), [lab/gate.py:7-29](../../lab/gate.py)). The gate does not test significance, clusters or capacity ([docs/CAPITAL_GATE_REVIEW.md](../CAPITAL_GATE_REVIEW.md)).
+Rules: at least 20 scored tickets, mean > 0, hit rate >= 55%, worst day >= -40% ([lab/config.py:21](../../lab/config.py), [lab/gate.py:7-29](../../lab/gate.py)). The gate does not test significance, clusters or capacity ([docs/archive/CAPITAL_GATE_REVIEW.md](CAPITAL_GATE_REVIEW.md)).
 
 - **R200 A, all 19 days:** n = 19 (one short). Mean +117 bp, hit 74%, worst -3.1%. Three of four checks pass. On-time only: n = 1.
 - **R215 A (replay):** n = 19, mean +24 bp, **hit 47% (fails)**, worst -2.7%.
@@ -77,6 +77,6 @@ Break-even gross per round trip (entry plus exit, bp of notional), before fundin
 2. Will the owner decide whether replay days count? R200's 90-day decision (2026-12-29) includes them, which GATES forbids for new lanes.
 3. Why did MEXC taker fees rise on about 17 coins between 10-19 and 10-20? R224 reports on 2026-11-03.
 4. Hedge: the basket hedge is idealized (R200 PREREG: "idealized, as R197/R198"). R215 A's net depends on it (-75 bp/day).
-5. The owner's own MEXC record (+$3,591 over 124 fills, "beta, not edge") is only an aggregate in [docs/OLD_SESSION_EDGES.md:149](../OLD_SESSION_EDGES.md). Not verified.
+5. The owner's own MEXC record (+$3,591 over 124 fills, "beta, not edge") is only an aggregate in [docs/archive/OLD_SESSION_EDGES.md:149](OLD_SESSION_EDGES.md). Not verified.
 
-**Not checked:** GitHub issue #7 (the AI room) was not read or posted to, because the brief limited me to the repo. [docs/ROOM.md](../ROOM.md) was read. The ROADMAP named in FOUNDATION is not in the checkout. The FOUNDATION listing of open items and the "364 in total" figure have no data behind them in this checkout.
+**Not checked:** GitHub issue #7 (the AI room) was not read or posted to, because the brief limited me to the repo. [docs/guides/ROOM.md](../guides/ROOM.md) was read. The ROADMAP named in FOUNDATION is not in the checkout. The FOUNDATION listing of open items and the "364 in total" figure have no data behind them in this checkout.
