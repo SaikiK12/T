@@ -542,7 +542,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (178)
+## Tools and everything else (182)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -597,6 +597,10 @@ line is the first line of the script's own docstring.
 - [`eventlag_gaps.py`](eventlag_gaps.py): Websocket-gap check for R369 eventlag_fwd (a diagnostic; not one of the frozen inputs, it decides nothing).
 - [`eventlag_rule.py`](eventlag_rule.py): R369 eventlag_fwd rule, frozen in experiments/eventlag_fwd/PREREG.md: when a scheduled EIA release moves a lead venue by a lot, does a lagging venue still show the old price for long enough that a ...
 - [`five_family_extension_lab.py`](five_family_extension_lab.py): Five-Family Quantitative Research Extension Lab & Unified Multi-Sleeve Allocator.
+- [`frontier_fetch_binance_airdrops.py`](frontier_fetch_binance_airdrops.py): Fetch Binance HODLer Airdrops / Launchpool / Megadrop announcements and listing prices (FRONTIER probe, wave 2).
+- [`frontier_fetch_stable_klines.py`](frontier_fetch_stable_klines.py): Fetch Binance spot daily klines of USD stablecoins against USDT, months before 2025-07-01 only (FRONTIER probe).
+- [`frontier_probe_prediction_sums.py`](frontier_probe_prediction_sums.py): Snapshot multi-outcome sums on Kalshi and Polymarket (FRONTIER probe, wave 2; descriptive, no trade).
+- [`frontier_scan.py`](frontier_scan.py): FRONTIER descriptive probes on seen data (docs/reviews/frontier_scan_20261222.md); no trade, no verdict.
 - [`frozen_inputs_check.py`](frozen_inputs_check.py): Refuse a change that moves a file off a version that a frozen PREREG hashes (repo audit plan, critic CR-01, CR-24..29).
 - [`funding_events.py`](funding_events.py): Extreme-funding events on every Binance USD-M perp, as event legs for the qx engine (R273 fundext_v1).
 - [`funding_gap_map.py`](funding_gap_map.py): Design-gap map on the 2021-2026 funding panel (FUNDMATH, 2026-12-22).

@@ -6,8 +6,11 @@ worked by hand in the comment beside it.
 import json
 import unittest
 
+import pandas as pd
+
 from scripts import frontier_fetch_binance_airdrops as A
 from scripts import frontier_probe_prediction_sums as P
+from scripts import frontier_scan as S
 
 
 class AirdropParsing(unittest.TestCase):
@@ -145,6 +148,45 @@ class PredictionRows(unittest.TestCase):
         self.assertEqual(r["book_yes_min_usd"], 6.8)                    # 0.34 * 20 shares on the thinnest leg
         self.assertNotIn("book_edge_no", r)                             # a NO leg without asks: no basket
         self.assertIsNone(P.poly_row({"markets": [ev["markets"][0]]}, self.TS))
+
+
+class ScanArithmetic(unittest.TestCase):
+    def test_ev_per_week(self):
+        # 20,000 x 3% x 0.15 x 1 / 1 week = 90 EUR/yr per week; 20,000 x 2% x 0.2 / 3 = 26.67
+        self.assertAlmostEqual(S.ev_per_week(3.0, 0.15, 1.0, 1), 90.0)
+        self.assertAlmostEqual(S.ev_per_week(2.0, 0.2, 1.0, 3), 26.6667, places=3)
+        self.assertEqual(S.ev_per_week(8.0, 0.6, 0.0, 1), 0.0)
+        self.assertEqual(S.ranking().iloc[0]["eur_yr_per_week"], 100.0)
+
+    def test_airdrop_value_and_yield(self):
+        # 800,000 BANANA x $64.17 / $593.10 = 86,555 BNB; over 15.135 m BNB = 57.2 bp of one BNB
+        v = S.bnb_value(800_000, 64.17, 593.10)
+        self.assertAlmostEqual(v, 86_555.4, places=0)
+        self.assertAlmostEqual(S.per_bnb_yield_bp(v, 15.135e6), 57.19, places=1)
+        # 1000CAT: 1.143e12 CAT quoted per 1,000 at $0.04568 -> $52.2 m, not $52 bn
+        self.assertEqual(S.pair_units("1000CAT"), 1e3)
+        self.assertEqual(S.pair_units("1MBABYDOGE"), 1e6)
+        self.assertEqual(S.pair_units("SPK"), 1.0)
+        self.assertAlmostEqual(1.143e12 / S.pair_units("1000CAT") * 0.04568, 52_212_240.0, places=0)
+
+    def test_short_net_and_cluster_t(self):
+        # the token falls 10% and the short pays 2% funding: +1000 - 200 - 2 x 14.5 = +771 bp at 1x; 3x costs: +713
+        self.assertAlmostEqual(S.short_net_bp(-0.10, -0.02, 14.5), 771.0)
+        self.assertAlmostEqual(S.short_net_bp(-0.10, -0.02, 14.5, mult=3), 713.0)
+        # two events on one day count once: day means 1, 3, 5 -> mean 3, sd 2, t = 3 / (2 / sqrt 3)
+        x = pd.Series([1.0, 1.0, 3.0, 5.0])
+        d = pd.Series(["a", "a", "b", "c"])
+        self.assertAlmostEqual(S.day_cluster_t(x, d), 3 / (2 / 3 ** 0.5))
+
+    def test_depeg_episodes(self):
+        c = pd.Series([1.0, 0.985, 0.99, 0.999, 1.0, 0.98] + [0.985] * 31,
+                      index=[f"d{i:02d}" for i in range(37)])
+        e = S.depeg_episodes(c)
+        # first: buy 0.985 on d01, sell 0.999 on d03 (+142.1 bp); second: buy 0.98 on d05, still below at day 30
+        self.assertEqual((e[0]["entry_day"], e[0]["exit_day"], e[0]["days"], e[0]["repegged"]), ("d01", "d03", 2, 1))
+        self.assertAlmostEqual(e[0]["ret_bp"], (0.999 / 0.985 - 1) * 1e4)
+        self.assertEqual((e[1]["entry_day"], e[1]["days"], e[1]["repegged"]), ("d05", 30, 0))
+        self.assertAlmostEqual(e[1]["ret_bp"], (0.985 / 0.98 - 1) * 1e4)
 
 
 if __name__ == "__main__":

@@ -355,3 +355,4 @@ d_macro_release_fwd,events
 d_macro_release_fwd_v2,events
 d_weekday_vol_v1,options
 e_tsmom_long,charts
+f_frontier_probe_v1,events
