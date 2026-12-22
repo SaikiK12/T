@@ -68,21 +68,30 @@ docs/                                688  reading guides, rules, method dossiers
   methods/                             9  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        109  one provenance record per data folder
   reviews/                           413  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+docs/                                699  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  methods/                             9  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                        110  one provenance record per data folder
+  reviews/                           423  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4518  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4521  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 143  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            404  received sources, research designs and prototypes
+research/                            462  received sources, research designs and prototypes
   allocator/                           5  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
   datasets/                           15  small tracked datasets
   discovery/                          11  discovery notes
   fixtures/                            6  test fixtures
-  intake/                            324  every received source, card and reel transcript
+  intake/                            382  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             730  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               565  unittest suite, one module per script or lab module
+scripts/                             733  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+tests/                               568  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -443,6 +452,10 @@ Read by task, not the whole list.
   - [Static vs dynamic strategy: the owner's idea restated in technical terms, with how market makers earn (2026-12-22, French)](docs/reviews/dynamic_strategy_20261222.md)
   - [Bayesian allocator: brick 4 of the adaptive meta-strategy, CVaR-constrained Kelly over the lab's published reads, decision calendar and e-process stop (2026-12-22, French)](docs/reviews/allocator_20261222.md)
   - [Edge survival: life cycle of cross-venue funding-gap episodes, Kaplan-Meier, Cox, Weibull and competing risks on the 2021-2026 panel (2026-12-22)](docs/reviews/edge_survival_20261222.md)
+  - [After a crash: is there a days-to-weeks limits-to-arbitrage premium in perp carry? R861, NULL0 (2026-12-22, French summary)](docs/reviews/post_stress_20261222.md)
+  - [Method atlas, economic schools: why edges exist, who pays, when they compress and reopen; 29 sources, 8 checks, M1230-M1240 (2026-12-22, French summary)](docs/reviews/method_atlas_econ_20261222.md)
+  - [Funding design changes as natural experiments: event-study DiD (2026-12-22)](docs/reviews/design_causal_20261222.md)
+  - [Method atlas, mathematical schools: adaptive methods for a market that changes, 25 sources, ten equations checked, M1200-M1208 (2026-12-22, French summary)](docs/reviews/method_atlas_math_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
