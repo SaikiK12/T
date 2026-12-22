@@ -23,13 +23,13 @@ treat as monitors, or stop, and what the two reads that already passed (R510, R5
 - **R527's verdict is final, and its 30-day read for the money mapping is already settled.** It passes with
   probability 0.98 even if the 10 new days have zero drift, because the t of 5.18 at 20 days carries it. It adds almost
   no evidence beyond what was read on 2026-12-15.
-- **The clearest kill candidate is the hourly `claude-flow-paper.yml`.** It costs 238 runner-min a day and ticks 11
-  lane-books. None can decide: at their in-sample Sharpe, power by the read is 0.07-0.50 (0.04-0.12 at half), except
+- **The clearest kill candidate is the hourly `claude-flow-paper.yml`.** It costs 238 runner-min a day and ticks 17
+  lane-books of 10 rounds. None can decide: at their in-sample Sharpe, power by the read is 0.07-0.50 (0.04-0.12 at half), except
   R451's 0.95/0.90 at the effect (0.46/0.37 at half). The 5 h 45 min `claude-clock.yml` (1,896 runner-min a day,
   63% success) exists mostly to keep that bot, R371 and the weekend tickets on time. It also dispatches the carry bot
   at 00:31 and 02:31 UTC for R509/R512, so it can be slimmed but not deleted outright.
 - **Dead bots.** 11 lanes have had no journal commit for more than 3 cadences, all local loops or daemons whose writer
-  was lost about 2026-11-06..10. They are R224, R266, R268, R270, R272, R355, R364, R369, R406 and R413, plus R404,
+  was lost about 2026-11-05..10. They are R224, R266, R268, R270, R272, R355, R364, R369, R406 and R413, plus R404,
   whose window ended by design. No GitHub workflow is dead by the rule (3 missed cron fires and more than 3 observed run
   intervals since the last live run). `claude-d-macro-release-fwd.yml` (R754) exists only on the campaign branch, and
   a schedule fires only from the default branch, so that monitor is not running.
@@ -71,7 +71,7 @@ These are recommendations; the owner decides. No workflow was edited and no bot 
   `python scripts/pending_power.py --now 2026-12-22T05:20:00+00:00`. Outputs are `table.csv` (165 rows), `bots.csv`
   (34 workflows) and `next_looks.csv` (15 rows).
 
-## 2. What the earlier draft got wrong (fixed here; `tests/test_pending_power.py`, 26 tests)
+## 2. What the earlier draft got wrong (fixed here; `tests/test_pending_power.py`, 27 tests)
 | Problem in the WIP commit 67a7f2c0c | Effect | Fix |
 |---|---|---|
 | It crashed on R555 (an effect and the PREREG's power, but no sd) | no table at all | the PREREG's own power is used and labelled |
@@ -310,12 +310,12 @@ Ranked by money and evidence at stake, times how soon and how cleanly the frozen
 |---|---|---|
 | 1 | **Treat R509's 180-day look (2027-05-18) as the carry decision, and look 1 (2027-02-17) as mostly a re-read.** Keep R509 and its carry bot running. | Conditional on R510's 30 days, look 1 passes at 0.99 even at half the level with the forward sd, and at 0.17 with zero future drift. With the pre-freeze sd it passes at 0.22 at half. |
 | 2 | **Do not count R527's 30-day mapping read as new evidence.** Decide stake 1 on R510, the owner's Kraken EEA access, and the mapping's other rows. | It passes with probability 0.98 at zero drift on its 10 new days. |
-| 3 | **Let R200 read on 2026-12-29, then stop or thin the hourly `claude-flow-paper.yml`.** It costs 238 runner-min/day for 11 lane-books. | R200 power 0.07/0.21 (books A/B) at the effect. R215/R218/R221: 0.19-0.50 by 2027-10, 0.05-0.12 at half. R448: 0.19. R220: 0.22. R214 and R225 are diagnostics. R451 needs R200's hourly on-time ticks: 0.95/0.90 at the effect, 0.37-0.46 at half. |
+| 3 | **Let R200 read on 2026-12-29, then stop or thin the hourly `claude-flow-paper.yml`.** It costs 238 runner-min/day for 17 lane-books of 10 rounds. | R200 power 0.07/0.21 (books A/B) at the effect. R215/R218/R221: 0.19-0.50 by 2027-10, 0.05-0.12 at half. R448: 0.19. R220: 0.22. R214 and R225 are diagnostics. R451 needs R200's hourly on-time ticks: 0.95/0.90 at the effect, 0.37-0.46 at half. |
 | 4 | **Slim `claude-clock.yml`** (1,896 runner-min/day, 63% success) to the carry dispatches at 00:31 and 02:31 UTC once 3, 5 and 6 are decided. | The other jobs it keeps on time are the flow bot, R371's daemon, the Sunday tickets and R404, whose window ended on 2026-11-18. R509/R512 need the carry dispatch for on-time days (its header, lines 15-17). |
 | 5 | **Stop R371 `usopen_fwd`** (KILL-CANDIDATE; about 215 runner-min/day with its share of the clock). | Power 0.54 at the in-sample +61 bp a day by day 500 (2028-10-29), 0.17 at half; 80% at the plan only in 2041. |
 | 6 | **Fold R463 `xyzwknd_fwd` and R467 `ltwknd_fwd` into R530 `xyzbal_fwd`, or stop them** (about 180 runner-min/day each, mostly the clock). | R463/R467: 0.92/0.75 at the effect and 0.43/0.30 at half by 30 traded weekends. R530 (KEEP): 0.98 at half, read about 2027-08-05, 3 traded weekends so far. |
 | 7 | **Open a pooled carry lane (new id) on more independent venue pairs** under R275's frozen rule (section 7). | R279 B/A, R278 B, R509 and R294 need 1.1x, 1.5x, 1.8x, 1.8x and 2.7x their units for 80% at half the effect by the read. |
-| 8 | **Close the dead local-loop lanes formally.** Record INCONCLUSIVE or underpowered at their PREREG deadlines, or re-home as new ids. R224, R266, R268, R270, R272, R364, R369, R406 and R413 have had no journal commit since 2026-11-06..10. | Even alive, the notice lanes had 0.12-0.76 power at the effect (0.05-0.26 at half). R266 wrote tickets on 5 days toward its 120 events. |
+| 8 | **Close the dead local-loop lanes formally.** Record INCONCLUSIVE or underpowered at their PREREG deadlines, or re-home as new ids. R224, R266, R268, R270, R272, R364, R369, R406 and R413 have had no journal commit since 2026-11-05..10. | Even alive, the notice lanes had 0.12-0.76 power at the effect (0.05-0.26 at half). R266 wrote tickets on 5 days toward its 120 events. |
 | 9 | **R512 `xfund_eea3_fwd`: plan the follow-up now** in case it does not cross by day 180 (2027-05-19). | Crossing share 0.95 at the in-sample 6.86 bp/day by day 180 (median day 64), 0.39 at half. 80% at half needs about 490 days (2028-03-24), a new id. |
 | 10 | **R754: merge `claude-d-macro-release-fwd.yml` to the default branch or record R754 as a monitor without a bot.** | The workflow cannot fire from the campaign branch. Power at its 2x net effect is 0.03 (MDE 98 bp against +3.5); the PREREG calls it a monitor. |
 
@@ -332,7 +332,7 @@ Also on time and cheap, so left alone:
 | `claude-usopen.yml` (42) | R371 | Weekday daemon. |
 | `claude-xyzwknd*.yml`, `claude-ltwknd*.yml` (14-16 each) | R463, R467 | Sunday-only tickets. R530 covers the same weekends with more power. |
 | `claude-xperp-reads.yml` (1, weekly) | R442, R444 (NULL at gate 0, still read) | Negligible cost. Drop the two reads from the list when the file is next edited. |
-| local `python -m lab` forward loop and daemons (no runner) | R224, R266, R268, R270, R272, R364, R369, R406, R413 (dead since 2026-11-06..10) | Close formally (decision 8). R355 (also dead) is in section 7 instead. |
+| local `python -m lab` forward loop and daemons (no runner) | R224, R266, R268, R270, R272, R364, R369, R406, R413 (dead since 2026-11-05..10) | Close formally (decision 8). R355 (also dead) is in section 7 instead. |
 
 Monitors that cost almost nothing are not kill candidates and can run for the record. These are:
 - the vault and spot lanes on the weekly `claude-xperp-reads.yml`: R441, R443, R445, R446 HLP/LLP, R447, R453-R456 and R458;
@@ -364,10 +364,10 @@ weight floorless-venue pairs, and its PREREG must compute power on the pooled se
 ## 8. Not checked, and limits
 - **Normal approximation.** The small-sample bias of a HAC variance and Student-t tails at 12 notices are ignored,
   both of which lower real power slightly. So are the extra PASS conditions: 2x > 0, drawdown, trimmed mean, excess
-  ≥ +3 points, ticket agreement.
+  ≥ +3 points, ticket agreement. Those can lower it a lot where the drawdown guard binds (R440, section 3).
 - **deff = 1 for most lanes.** Where a PREREG states window-based power, it is in `power_prereg` or the note, and it
-  can differ. R278 A: 62% of R275's 90-day windows reached t 2.5 (`experiments/xfund_fwd/PREREG.md:142-146`), while
-  this model gives 0.55 by 180 days at the full effect. Time-varying means raise window pass rates.
+  can differ. R278 A: 61% of R275's 180-day windows reached t 2.5 (`experiments/xfund_fwd/PREREG.md:142-147`); this
+  model gives 0.55 at the full effect. Time-varying means raise window pass rates.
 - **The R510 sensitivity uses the sd implied by look 1's own t.** The user's brief sanctions reading R510's FINDINGS.
   That sd is still a forward estimate on 30 days, so the pre-freeze row is the primary one.
 - **Workflow minutes** come from the last 100 runs of each workflow: about 2 days for the hourly ones and up to 6
@@ -378,7 +378,7 @@ weight floorless-venue pairs, and its PREREG must compute power on the pooled se
   they appear twice.
 - **R390's effect is R286's reserved read** (+0.78 bp/day, NW t 4.03 over 345 days). The PREREG uses that read for
   its expected t (`experiments/xfund_bg_fwd/PREREG.md:157`). The archive claims +2.75 bp/day over 2,078 days
-  (PREREG:22) with a long-run sd near 21 bp/day, because the delisting blowups inflate it. At that level the model
-  gives about 0.25. Either way R390 is a monitor.
+  (PREREG:22) with a long-run sd of 21.0 bp/day implied by its NW t 5.96, inflated by the delisting blowups. At that
+  level the model gives 0.26 (0.07 at half). Either way R390 is a monitor.
 - **R514's projected read is not computed by the script.** `status.json` shows 10 scored of 30 calendar days, so 60
   scored days arrive about 2027-05, not 2027-01-20.
