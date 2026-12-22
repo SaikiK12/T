@@ -1,0 +1,156 @@
+{
+ "cut": "2026-10-01",
+ "kyle": {
+  "beta": 2.5,
+  "lambda": 0.2,
+  "lambda_regression": 0.20038175360307095,
+  "lambda_rel_err": 0.0019087680153546671,
+  "beta_best_response": 2.499925666666667,
+  "beta_rel_err": 2.9733333333226142e-05,
+  "insider_profit_per_trade": 5.031659989618164,
+  "insider_profit_theory": 5.0
+ },
+ "gm": {
+  "ask_13_2": 102.34042553191489,
+  "ask_13_2_published": 102.34,
+  "ask_13_3": 102.55172413793103,
+  "ask_13_3_published": 102.55,
+  "spread_even_prior": 0.5,
+  "spread_theory_mu_dv": 0.5,
+  "dealer_mean_pnl_per_trade": 0.002698002810108456,
+  "dealer_pnl_se": 0.006307249363847202
+ },
+ "hmrw": {
+  "r_per_8h": 3.6529680365296805e-05,
+  "premium_root": -0.00046347031963470326,
+  "premium_corollary": -0.0004634703196347032,
+  "F_over_S_root": 0.999536744385593,
+  "F_over_S_corollary": 0.999536744385593,
+  "F_over_S_abs_err": 0.0,
+  "floor_band_premium_per_8h": [
+   -0.0004,
+   0.0006000000000000001
+  ],
+  "floor_bp_per_day": 3.0000000000000004,
+  "cash_bp_per_day_at_r": 1.095890410958904
+ },
+ "flaw": [
+  {
+   "ic": 0.05,
+   "n": 1,
+   "ic_sd": 0.0,
+   "ir_sim": 0.052236039655980115,
+   "ir_theory": 0.05,
+   "ir_grinold": 0.05
+  },
+  {
+   "ic": 0.05,
+   "n": 100,
+   "ic_sd": 0.0,
+   "ir_sim": 0.5027028712169285,
+   "ir_theory": 0.5,
+   "ir_grinold": 0.5
+  },
+  {
+   "ic": 0.02,
+   "n": 400,
+   "ic_sd": 0.0,
+   "ir_sim": 0.422794209406428,
+   "ir_theory": 0.4,
+   "ir_grinold": 0.4
+  },
+  {
+   "ic": 0.05,
+   "n": 100,
+   "ic_sd": 0.05,
+   "ir_sim": 0.4565598072467676,
+   "ir_theory": 0.4472135954999579,
+   "ir_grinold": 0.5
+  },
+  {
+   "ic": 0.02,
+   "n": 400,
+   "ic_sd": 0.03,
+   "ir_sim": 0.37101745777189066,
+   "ir_theory": 0.34299717028501775,
+   "ir_grinold": 0.4
+  }
+ ],
+ "lvr": {
+  "sigma_day": 0.05,
+  "lvr_bp_day_sim": 3.1290080696964777,
+  "se": 0.00629571491105123,
+  "lvr_bp_day_theory": 3.1250000000000004
+ },
+ "bcs": {
+  "spread_N": {
+   "2": 0.18255305432172453,
+   "5": 0.18255305432172453,
+   "50": 0.18255305432172453,
+   "500": 0.18255305432172453
+  },
+  "duffie_available_q0.8_k32": 0.22499999999999995
+ },
+ "hl_floor": {
+  "files": 235,
+  "by_year": [
+   {
+    "year": 2023,
+    "n": 281096,
+    "below": 0.4116565159233856,
+    "at_floor": 0.17926615818083502,
+    "above": 0.4090773258957794
+   },
+   {
+    "year": 2024,
+    "n": 1186405,
+    "below": 0.17211238995115496,
+    "at_floor": 0.5800869011846713,
+    "above": 0.2478007088641737
+   },
+   {
+    "year": 2025,
+    "n": 1752863,
+    "below": 0.4120727061955213,
+    "at_floor": 0.5314562518576751,
+    "above": 0.0564710419468036
+   },
+   {
+    "year": 2026,
+    "n": 1507012,
+    "below": 0.4666193766207568,
+    "at_floor": 0.5043755457819845,
+    "above": 0.02900507759725868
+   }
+  ]
+ },
+ "impact": {
+  "rows": 18,
+  "delta_median_1m": 0.5352931802732893,
+  "delta_median_5m": 0.7526801193968251,
+  "Y_median_1m": 1.2804728773679868
+ },
+ "carry_skew": {
+  "pairs": 28,
+  "spearman_mean_funding_vs_skew": 0.2627257799671593,
+  "pairs_negative_daily_skew": 13,
+  "kraken_hl": [
+   {
+    "pair": "kraken>hyperliquid",
+    "days": 273,
+    "first": "2026-01-01",
+    "last": "2026-09-30",
+    "mean_funding_bp": 7.273386274725275,
+    "mean_gross_bp": 6.840115043956043,
+    "skew_daily": 0.6587415598980952,
+    "exkurt_daily": 1.7618472210739444,
+    "skew_weekly": 0.890553085231334,
+    "worst_day_bp": -32.598,
+    "worst_day": "2026-04-09",
+    "worst5pct_days_sum_bp": -318.208,
+    "total_bp": 1867.3514069999999,
+    "worst5pct_share_of_total": 0.17040606219437734
+   }
+  ]
+ }
+}
