@@ -270,6 +270,12 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](docs/reviews/track_a_carry_campaign_20261221.md):
+    R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
+    subset is below the T-bill everywhere; next is a forward paper lane on R600's never-tested L14 K10 book.
+  - [Edge campaign 1: what the lab already knows, 2026-12-21](docs/reviews/edge_campaign_1_prior_20261221.md): rounds
+    run and methods still open in cross-venue carry, forced flows and delay-tolerant microstructure, before the
+    campaign's lanes are registered.
   - [Is dYdX a fourth floorless venue? 2026-11-24](docs/reviews/dydx_premise_20261124.md): no. Cross markets are
     floorless but premium-driven, isolated markets have a floor, and the venue trades $42M a day.
   - [Self-review of my research choices, 2026-11-23](docs/reviews/self_review_20261123.md): outcomes by lens for R507-R525,
