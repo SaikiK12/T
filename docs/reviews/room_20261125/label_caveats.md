@@ -191,3 +191,8 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).
 - **R565 carry_band_v1** (2026-12-22): PASS (`experiments/carry_band_v1/FINDINGS.md:1`).
 - **R568 carry_habits_v1** (2026-12-22): NULL and NO (`experiments/carry_habits_v1/FINDINGS.md:1`).
+- **R702 c_zerofee_hedge_v1** (read 2026-12-22): NULL; the registry row still reads REGISTERED / PENDING from
+  registration. 0 of 12 cells eligible; all 12 lose before fees in discovery and again in the holdout (read once,
+  descriptive): Lighter hedged L 1 s gross −2.75 / −2.41 bp (1,426 / 1,231 fills), net at 1x/2x/3x −7.75 / −13.25 /
+  −18.75 bp in discovery; MEXC hedged L 1 s net 1x −14.61; mid already −1.9 bp (Lighter) / −2.6 bp (MEXC) past the
+  limit at the fill (`experiments/c_zerofee_hedge_v1/FINDINGS.md:1`).

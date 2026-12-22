@@ -70,6 +70,15 @@ docs/                                618  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        4454  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 140  the Python library (`python -m lab`): engines, gates, registry, statistics
+docs/                                510  reading guides, rules, method dossiers, reviews and provenance
+  archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
+  methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                         79  one provenance record per data folder
+  reviews/                           324  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4260  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 127  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            390  received sources, research designs and prototypes
@@ -81,6 +90,9 @@ research/                            390  received sources, research designs and
 scripts/                             699  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               545  unittest suite, one module per script or lab module
+scripts/                             644  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+tests/                               492  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -428,6 +440,7 @@ Read by task, not the whole list.
   - [Frontier scan: never-tested edges ranked by EV per week, with three descriptive probes (2026-12-22)](docs/reviews/frontier_scan_20261222.md)
   - [Collateral yield and leverage caps for an EEA carry book: a desk check of official terms (2026-12-22)](docs/reviews/eea_yield_20261222.md)
   - [How often perp-DEX house vaults and LP pools drain, measured on pool-years (HLP/LLP deposit size, 2026-12-22)](docs/reviews/vault_hazard_20261222.md)
+  - [Track C micro results: R700, R701 and R702 (2026-12-22)](docs/reviews/micro_results_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
