@@ -115,9 +115,14 @@ exactly at the floor (1.25e-5 an hour equivalent).
 | Bitfinex | 0, with 64.6% exact zeros |
 | dYdX | 10.6% (the isolated markets), with 57.4% exact zeros |
 
-Lighter prints 0% at 1.25e-5 but 50.9% at exactly 1.2e-5. Every Lighter value sits on a 1e-6 grid. The stored Lighter
-series is truncated to 0.0001% an hour, so at the floor it shows 0.12 bp a day (4%) less than the documented
-0.01%/8 h. Whether the API or the fetcher truncates, and which value Lighter pays, is **not checked**.
+Lighter prints 0% at 1.25e-5 but 50.9% at exactly 1.2e-5, and every Lighter value sits on a 1e-6 grid.
+- **The venue pays the rounded rate.** The API's `fundings` rows give the rate as a 4-decimal percent string, plus a
+  `value` (the payment per unit of base) with 8 decimals.
+- On BTC at 2026-06-01 03:00 UTC, `value` 0.885474 over Kraken's BTC index 73,709 gives 1.2013e-5, at a published
+  0.0012%. The four neighbouring hours agree to about 0.13%.
+- So Lighter's floor pays 2.88 bp a day, not the documented 3.0, and the panel stores what is paid. This is not a lab
+  bug. `lab.funding_math.lighter_paid_rate` encodes the grid.
+- Truncation versus round-half-even is not determined: one floor observation cannot tell them apart.
 
 ## 3. The design-gap map
 ### 3a. The pure formula (`gap_curves.csv`)
@@ -147,7 +152,7 @@ the identity guard are used.
 | Pair (long → short) | Coin-days | Mean bp/day | Structural | Premium-driven | Median | Days > 0 |
 |---|---|---|---|---|---|---|
 | **Kraken → Hyperliquid** (2025-12-17 .. 2026-10-21) | 27,481 | **+0.35** | +3.00 | −2.65 | +2.60 | 65% |
-| Kraken → Lighter | 21,566 | +1.08 | +3.00 | −1.92 | +2.12 | 67% |
+| Kraken → Lighter | 21,566 | +1.08 | +3.00 (Lighter pays 2.88, §2) | −1.92 | +2.12 | 67% |
 | Kraken → Binance / OKX / Gate / MEXC | 35,645-45,215 | +0.50 / +0.51 / +0.97 / +0.95 | +3.00 | −2.0 to −2.5 | +1.7 to +1.9 | 61-64% |
 | Kraken → KuCoin | 43,238 | −0.06 | +3.00 | −3.06 | +1.39 | 58% |
 | **Deribit → Hyperliquid** (2023-2026) | 19,001 | +0.59 | +3.00 | −2.41 | +2.09 | 65% |

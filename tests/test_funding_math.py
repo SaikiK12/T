@@ -95,6 +95,11 @@ class HandComputed(unittest.TestCase):
         self.assertAlmostEqual(fm.lighter_rate(0.0), 0.0000125, places=15)
         self.assertAlmostEqual(fm.lighter_rate(0.0, interest_8h=0.0), 0.0, places=15)              # FX markets
         self.assertAlmostEqual(fm.okx_rate(0.0, interval_h=4), 0.00005, places=15)
+        # Lighter pays on a 1e-6 grid: its API's payment per BTC (0.885474 USDC) over the BTC index (73,709) on
+        # 2026-06-01 03:00 UTC is 1.2013e-5 at a published 0.0012%, not the documented 1.25e-5.
+        self.assertAlmostEqual(fm.lighter_paid_rate(fm.lighter_rate(0.0)), 0.000012, places=15)
+        self.assertAlmostEqual(0.885474 / 73_709.0, fm.lighter_paid_rate(fm.lighter_rate(0.0)), delta=2e-8)
+        self.assertAlmostEqual(fm.lighter_paid_rate(-0.0000037), -0.000003, places=15)
 
     def test_paradex_example(self):
         raw = fm.paradex_raw_rate_8h(0.0008)

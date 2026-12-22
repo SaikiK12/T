@@ -227,6 +227,14 @@ def lighter_rate(avg_premium: float, interest_8h: float = I8, multiplier: float 
     return clamp(p + clamp(interest_8h - p, -s, s), -big_clamp, big_clamp) / 8.0
 
 
+def lighter_paid_rate(rate_h: float, tick: float = 1e-6) -> float:
+    """Lighter publishes and pays the hourly rate on a 1e-6 grid (0.0001%): the floor 1.25e-5 is paid as 1.2e-5
+    (API `value` / BTC index = 1.2013e-5 on 2026-06-01 03:00 UTC, FUNDMATH). Truncation toward zero is assumed; the
+    one floor observation cannot tell it from round-half-even."""
+    n = int(abs(rate_h) / tick + 1e-9)
+    return (n * tick) if rate_h >= 0 else -(n * tick)
+
+
 def dydx_rate(avg_premium: float, interest_h: float = 0.0, imf: float = 0.05, mmf: float = 0.03) -> float:
     """dYdX v4, hourly: premium/8 + interest, no dead band. Interest 0 on cross markets, 0.125 bp/h on isolated
     markets (governance vote 220). The 8 h cap is 600% x (IMF - MMF), so the hourly cap is 75% x (IMF - MMF)."""
