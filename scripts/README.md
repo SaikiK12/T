@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (81)
+## Fetch: download archives and public history (82)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -54,6 +54,7 @@ line is the first line of the script's own docstring.
 - [`fetch_hlp.py`](fetch_hlp.py): Hyperliquid's HLP vault (the exchange's community liquidity vault: market making, liquidations, a share of fees), measured from its public history (POST api.hyperliquid.xyz/info, vaultDetails, no ...
 - [`fetch_hyperliquid_history.py`](fetch_hyperliquid_history.py): Hyperliquid public history for every listed perp (POST api.hyperliquid.xyz/info, no keys): hourly funding with premium since 2023-05 (500 rows per call, paged), daily candles over the full ...
 - [`fetch_klines_stream.py`](fetch_klines_stream.py): Stream Binance USD-M kline archives into one parquet per symbol without keeping the zips (a disk-bounded build).
+- [`fetch_kraken_analytics.py`](fetch_kraken_analytics.py): Kraken Futures public market analytics for every PF_ perp whose asset also trades on Hyperliquid's main dex, cut before 2026-10-01 00:00 UTC (KRAKENWHY unit, 2026-12-22).
 - [`fetch_lighter_wknd.py`](fetch_lighter_wknd.py): Inputs for R465 ltwknd_v1 (R462's trade.xyz weekend fade replicated on Lighter's US-stock perps).
 - [`fetch_linstart.py`](fetch_linstart.py): OKX public daily candles (bar 1Dutc) and funding-rate history for the swaps in experiments/linstart_v1/events.csv (R485).
 - [`fetch_llphouse.py`](fetch_llphouse.py): Inputs for llphouse_v1 (R484, M536): Hyperliquid's daily BTC and ETH perp candles and their hourly funding, 2025-01-01 to the end of 2026-11-10 UTC (the lane's seen-data cutoff).
@@ -543,7 +544,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (187)
+## Tools and everything else (188)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -614,6 +615,7 @@ line is the first line of the script's own docstring.
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
+- [`kraken_who_pays.py`](kraken_who_pays.py): Who pays Kraken's perp longs? Positioning against funding on seen history (KRAKENWHY unit, 2026-12-22).
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
 - [`lane_scan.py`](lane_scan.py): Cross-lane scan: every committed lane summary table normalized into one table of cells, to choose what to refine.

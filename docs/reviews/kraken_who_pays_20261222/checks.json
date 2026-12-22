@@ -1,0 +1,14 @@
+{
+ "coins": 109,
+ "coin_days": 29440,
+ "first_day": "2026-01-01",
+ "last_day": "2026-09-30",
+ "volume_ratio_analytics_over_bars_median": 1.0,
+ "volume_ratio_within_1pct_coins": 109,
+ "volume_coins": 109,
+ "daily_equals_last_hourly": [
+  29418,
+  29418
+ ],
+ "corr_net_short_daily_vs_hourly_mean": 0.9854386556456247
+}
