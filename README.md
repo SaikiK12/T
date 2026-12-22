@@ -425,6 +425,7 @@ Read by task, not the whole list.
   - [Edge campaign: state, findings and the ranked queue (2026-12-22)](docs/reviews/campaign_state_20261222.md)
   - [Do the wave-2 bugs flip past verdicts? No flips; R411, R276, R282 and R185 weaker (2026-12-22)](docs/reviews/bug_impact_20261222.md)
   - [My own questions, answered by me (owner, 2026-11-24: "Toutes tes questions, réponds-les toi-même")](docs/archive/answers_20261124.md)
+  - [Frontier scan: never-tested edges ranked by EV per week, with three descriptive probes (2026-12-22)](docs/reviews/frontier_scan_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
