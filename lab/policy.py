@@ -57,7 +57,9 @@ def episodes(t_roll, thresh=2.0, min_days=30):
 # ---- persistence ---------------------------------------------------------------------------------------------------
 
 def _row_ranks(A):
-    return A.argsort(axis=1).argsort(axis=1).astype(float)  # continuous data, so ties do not arise
+    # Average ranks (Spearman). Ties do arise: a strategy whose rule never fired has exactly zero return in both the
+    # trailing and the forward window, and argsort order would rank such ties identically in both, inflating the IC.
+    return sps.rankdata(A, axis=1) - 1.0
 
 
 def persistence_ic(R, L=60, H=20, gap=0, start=None):

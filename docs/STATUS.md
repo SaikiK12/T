@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-16, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-22, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -224,6 +224,25 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **22-12-2026, R510 : PASS, la première lecture qui libère la mise 1** (Kraken + Hyperliquid, 30 jours, du 20-11 au
+  19-12 ; [FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md), relu par un critique).
+  - **Rendement mesuré, à 1x :** 3,97 pb par jour net, soit 0,79 € par jour sur 2 000 € (cash : 1,13 pb, 0,23 €). Une fois la
+    fermeture des positions comptée : 3,38 pb, 0,68 €. 20 jours positifs sur 30, pire jour −23,7 pb, asymétrie −0,18.
+  - **À attendre pour la suite, bien moins :** environ 1,8 pb par jour (0,36 €), moins le risque qu'une plateforme fasse
+    faillite. **L'avance sur le cash n'est pas établie.** Le niveau baisse : 2,60 pb sur les dix derniers jours.
+  - **La mise 1 (au plus 2 000 $, soit 1 869 €) est une mesure, pas un revenu :** vrais prix d'exécution, vrai funding,
+    papiers d'impôt. Une faillite de plateforme prend environ la moitié d'un coup, et aucun stop ne la couvre.
+  - **Ce qui dépend du propriétaire :** confirmer que son compte Kraken a accès aux dérivés EEA.
+  - Les 20 pièces sont proposées aux clients de l'EEA et actives sur les deux plateformes. Pour 11 d'entre elles, l'API de
+    Kraken ne donne pas la marge EEA : la lire sur l'ordre avant le premier trade.
+- **22-12-2026, les deux vidéos du 20-12 :**
+  - Reel 28 (les « probabilités » cachées dans les options, 10 $ devenus 90 $) : au prix du milieu, le pari vaut 5 $ et
+    coûte 10 $. Un seul jour gagnant montré. Question OT1 au registre, probabilité 4 %.
+  - Vidéo 29 (un ancien de ShinyHunters) : de la sécurité. Le dépôt est public ; aucune clé trouvée dans les fichiers
+    suivis (l'historique complet n'a pas été vérifié).
+- **22-12-2026, Kiro travaille aussi sur le dépôt** (branches `kiro/*`) : ses numéros sont séparés des miens, et rien de
+  son travail n'est fusionné sans lecture. Un cycle du labo part toutes les 3 h 30 (00 h 07, 03 h 37,
+  07 h 07, 10 h 37, 14 h 07, 17 h 37, 21 h 07, heure de Paris), à la demande du propriétaire.
 - **18-12-2026, l'arbitrage statistique NQ contre ES du reel 27 (R564, brouillon, pas encore lancé) :** la règle du
   reel est codée et testée, et le premier critique (7 points bloquants) est appliqué. Il manque les données : des
   barres d'une minute ES, NQ et ZN (Databento, 3,38 $ pour 2026, 18,59 $ pour 2022-2026). Le changement de machine

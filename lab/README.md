@@ -11,6 +11,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`acquisition_budget`](acquisition_budget.py): Durable conservative acquisition reservations; no network or permission grant.
 - [`allvenue`](allvenue.py): All-venue funding panel (edge campaign 1): symbol identity across venues.
 - [`anytime`](anytime.py): Sequential monitoring of a daily P&L mean, checked every day without a fixed sample size.
+- [`anytime_v2`](anytime_v2.py): lab.anytime v2: identical to the frozen lab/anytime.py except that long_run_sd uses the exact integer bandwidth floor(n^(1/3)) its docstring states.
 - [`apsi`](apsi.py): A project-specific volatility/cost diagnostic for the MEXC alt-perp universe.
 - [`artifact_io`](artifact_io.py): Content-bound local table cache and verified immutable Parquet export.
 - [`aster`](aster.py): Aster (asterdex.com) public clients for forward carry lanes: USDT perpetuals, Binance-style API.
@@ -33,9 +34,11 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`daily`](daily.py): Daily point-in-time panel: one row per (day, Binance USD-M perp) with what every source the lab holds had said about that coin by 00:00 UTC of that day, plus one row per day of market-wide series.
 - [`data`](data.py): Binance public-archive fetcher (data.binance.vision).
 - [`dated_carry`](dated_carry.py): Source-bound inverse dated-future entry and conditional terminal conversion.
+- [`dated_symbols`](dated_symbols.py): Binance dated-futures names to (base, quote, expiry): the quote parse of scripts/fetch_dated_futures.py, fixed.
 - [`dependent_null`](dependent_null.py): Finite dependent-mean controls and Monte Carlo tolerance calibration.
 - [`depth_replay`](depth_replay.py): R314 paired-depth replay with a same-state top-level capacity control.
 - [`deribit`](deribit.py): Deribit public clients for forward carry lanes: linear USDC perpetuals (API v2, no key).
+- [`e_tsmom`](e_tsmom.py): Vol-targeted time-series momentum book on daily bars (lane e_tsmom_long, R800).
 - [`eea_execution`](eea_execution.py): Conditional CDE/Kraken displayed-depth costs; never fills, funding or a return.
 - [`eea_pair_capture`](eea_pair_capture.py): Bounded raw Coinbase CDE/Kraken observations; no rate normalization, signal or PnL.
 - [`engine`](engine.py): Vectorized backtester.
@@ -56,6 +59,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`formulas`](formulas.py): The lab's formula library (plan step 5; owner 2026-11-30: "on doit créer nos formules via les tiktoks").
 - [`fred_quote_scope`](fred_quote_scope.py): A dated view of the same public DTB3 series, keeping native 400-day paper rules and old budgets.
 - [`freshness`](freshness.py): Freshness of the lab's live streams: when each recorder, loop and forward lane last wrote, against its cadence.
+- [`funding_math`](funding_math.py): Venue funding formulas as pure functions, read from each venue's own documentation (FUNDMATH, 2026-12-22).
 - [`funding_notional`](funding_notional.py): Conditional funding-notional audit for one fixed-base-quantity linear position.
 - [`funding_prefix`](funding_prefix.py): Bounded model of pinned Lighter encoded funding, never an API cash decoder.
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
@@ -71,6 +75,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`level_probability`](level_probability.py): Causal close-level probabilities and common-capital research accounting.
 - [`lighter_depth_state`](lighter_depth_state.py): Fail-closed Lighter full-depth assembly, separate from executable freshness.
 - [`lighter_trade_contract`](lighter_trade_contract.py): Recorded Lighter maker/taker role qualification through signed base-position identities.
+- [`liquidation`](liquidation.py): Venue-documented liquidation arithmetic (Binance USD-M, Hyperliquid), for checking the lab's leverage code.
 - [`live`](live.py): Public live data from Binance USD-M futures, for paper trading only: no keys, no orders, nothing private.
 - [`locked_carry`](locked_carry.py): Fee-aware fixed-quantity inverse carry, with conditional terminal bounds.
 - [`m090_capture`](m090_capture.py): Bounded, durable M090 content capture; never qualifies a forecast clock.
@@ -104,6 +109,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`participant_capture`](participant_capture.py): Finite raw Lighter participant/BBO windows with conservative, nonrenewable reservations.
 - [`path_response`](path_response.py): R400: causal raw-tape features, bounded equation selection and quote replay.
 - [`policy`](policy.py): Judging the PROCESS of picking strategies, because strategies work for a time and not forever.
+- [`power`](power.py): Power, minimum detectable effect (MDE) and sample size for a day-clustered mean with autocorrelation.
 - [`prereg`](prereg.py): Pre-registration: the spec is hashed before any statistic runs, and every run re-checks the hash.
 - [`propfirm`](propfirm.py): Prop-firm economics: what a strategy's return stream is worth inside an evaluation and a funded account.
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
@@ -123,13 +129,17 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`spot_pair`](spot_pair.py): Join segregated simulated spot inventory and linear-futures capital once.
 - [`spot_quote_costs`](spot_quote_costs.py): Source-specific MEXC spot rules and conditional spot/perpetual quote costs.
 - [`stats`](stats.py): Reference statistics.
+- [`stats_v2`](stats_v2.py): Versioned successor of lab/stats.py (frozen: lanes that pinned it keep it).
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
 - [`tape`](tape.py): Top-of-book and trade tape, one row per (venue, coin, second), for order-flow research on 1-60 s horizons (M264).
+- [`tbill`](tbill.py): The 3-month T-bill hurdle on an investment basis: DTB3 is a bank-discount rate, not a 365-day yield.
 - [`tearsheet`](tearsheet.py): Performance tear sheet for a daily return stream: quantstats' core metrics, plus the lab's honesty terms.
+- [`vault_nav`](vault_nav.py): House-vault and LP-token return arithmetic (VAULTS unit, 2026-12-22): pure functions with known-answer tests in tests/test_vault_nav.py.
 - [`venues`](venues.py): One symbol map from each Binance USD-M perp to the same coin on every other venue and data source the lab holds.
 - [`volatility_validation`](volatility_validation.py): Finite causal RV forecast controls; risk skill, not direction or net alpha.
 - [`websearch`](websearch.py): Append-only web search ledger (registry/web_searches.csv): validate, append, and look up prior searches.
 - [`xfund`](xfund.py): Cross-venue funding carry books (R275's rule) one day at a time, for forward paper.
 - [`xfund_v2`](xfund_v2.py): Venue-neutral carry books (M468): R275's rule with the three accounting fixes of the 2026-11-04 audit.
+- [`xfund_v3`](xfund_v3.py): Venue-neutral carry books, v3: lab.xfund_v2 with the reused-ticker fix of the Track A review.

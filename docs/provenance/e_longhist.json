@@ -1,0 +1,743 @@
+{
+ "folder": "data/e_longhist",
+ "script": "scripts/fetch_e_longhist.py",
+ "recorded_utc": "2026-12-22T01:11:05Z",
+ "source": "www.bitstamp.net/api/v2/ohlc (btcusd, ethusd); api.exchange.coinbase.com candles (BTC-USD, ETH-USD); query1.finance.yahoo.com v8 chart (BTC-USD, ETH-USD); data-api.binance.vision /api/v3/klines 1d (spot USDT pairs). Daily UTC bars; raw responses kept in raw/.",
+ "coins_binance": [
+  "BTC",
+  "ETH",
+  "BNB",
+  "XRP",
+  "ADA",
+  "DOGE",
+  "TRX",
+  "LINK",
+  "BCH",
+  "XLM",
+  "LTC",
+  "HBAR",
+  "ETC",
+  "ATOM",
+  "ALGO",
+  "VET",
+  "XTZ",
+  "NEO",
+  "ZEC",
+  "DASH"
+ ],
+ "end_day": "2026-12-21",
+ "jobs": {
+  "bitstamp_BTCUSD": "5605 bars 2011-08-18..2026-12-21",
+  "bitstamp_ETHUSD": "3415 bars 2017-08-16..2026-12-21",
+  "coinbase_BTCUSD": "4173 bars 2015-07-20..2026-12-21",
+  "coinbase_ETHUSD": "3868 bars 2016-05-18..2026-12-21",
+  "yahoo_BTCUSD": "4478 bars 2014-09-17..2026-12-20",
+  "yahoo_ETHUSD": "3329 bars 2017-11-09..2026-12-20",
+  "binance_BTCUSDT": "3414 bars 2017-08-17..2026-12-21",
+  "binance_ETHUSDT": "3414 bars 2017-08-17..2026-12-21",
+  "binance_BNBUSDT": "3333 bars 2017-11-06..2026-12-21",
+  "binance_XRPUSDT": "3154 bars 2018-05-04..2026-12-21",
+  "binance_ADAUSDT": "3171 bars 2018-04-17..2026-12-21",
+  "binance_DOGEUSDT": "2727 bars 2019-07-05..2026-12-21",
+  "binance_TRXUSDT": "3116 bars 2018-06-11..2026-12-21",
+  "binance_LINKUSDT": "2897 bars 2019-01-16..2026-12-21",
+  "binance_BCHUSDT": "2581 bars 2019-11-28..2026-12-21",
+  "binance_XLMUSDT": "3127 bars 2018-05-31..2026-12-21",
+  "binance_LTCUSDT": "3296 bars 2017-12-13..2026-12-21",
+  "binance_HBARUSDT": "2641 bars 2019-09-29..2026-12-21",
+  "binance_ETCUSDT": "3115 bars 2018-06-12..2026-12-21",
+  "binance_ATOMUSDT": "2794 bars 2019-04-29..2026-12-21",
+  "binance_ALGOUSDT": "2740 bars 2019-06-22..2026-12-21",
+  "binance_VETUSDT": "3072 bars 2018-07-25..2026-12-21",
+  "binance_XTZUSDT": "2646 bars 2019-09-24..2026-12-21",
+  "binance_NEOUSDT": "3319 bars 2017-11-20..2026-12-21",
+  "binance_ZECUSDT": "2833 bars 2019-03-21..2026-12-21",
+  "binance_DASHUSDT": "2826 bars 2019-03-28..2026-12-21"
+ },
+ "reserved_note": "2020 rows are present in the files; the e_tsmom_long runner drops them before any statistic (docs/GATES.md reserved 2020 crypto sample).",
+ "files": 136,
+ "bytes": 17417266,
+ "combined_sha256": "f459589f4006b092c091f91846a5737e0e113e50f9a2b64131a27c74c7c07305",
+ "file_hashes": [
+  {
+   "path": "binance_ADAUSDT.parquet",
+   "bytes": 193524,
+   "sha256": "33b1868f8f738638a0abed250ca15c07588462b114d8a4453585c7b7686f434b"
+  },
+  {
+   "path": "binance_ALGOUSDT.parquet",
+   "bytes": 145666,
+   "sha256": "772320cfd71b38e4e3a70947f35f0e9a5d0888ebeb7aa322c4ec672d606e0b1d"
+  },
+  {
+   "path": "binance_ATOMUSDT.parquet",
+   "bytes": 151887,
+   "sha256": "1268ded43ca312663db58843871fb5d6ea47ff4cd715c17e36742eaa331df217"
+  },
+  {
+   "path": "binance_BCHUSDT.parquet",
+   "bytes": 137121,
+   "sha256": "b5a2a4cbbddd3965d2eeb29e025768c17d84f4e8addcceb3d5d7af6ec9f7c60e"
+  },
+  {
+   "path": "binance_BNBUSDT.parquet",
+   "bytes": 186663,
+   "sha256": "68f95fec5fe6ba1d5fc77f50a5a0dac1f32bb19badd44d928a28630edcc3204a"
+  },
+  {
+   "path": "binance_BTCUSDT.parquet",
+   "bytes": 203695,
+   "sha256": "a2bc4c2db6e4430b0dbd6ae3201a6eb44dbee45ed98a013e76b3a5419ff8ca89"
+  },
+  {
+   "path": "binance_DASHUSDT.parquet",
+   "bytes": 150552,
+   "sha256": "31726d9a241fd20141b42c2deeafd459195141fde54ef10535a9b1d018ce0cb5"
+  },
+  {
+   "path": "binance_DOGEUSDT.parquet",
+   "bytes": 181950,
+   "sha256": "cb635757d7fcc9e2b1fcee9eb946d81dc59811bc0b8fc0a3d5dfaed9f9a4a2ce"
+  },
+  {
+   "path": "binance_ETCUSDT.parquet",
+   "bytes": 167510,
+   "sha256": "0a06b6f295aae76824bfe7ad32360d7eda51f87e926a9af510c952f1ecdc8451"
+  },
+  {
+   "path": "binance_ETHUSDT.parquet",
+   "bytes": 195902,
+   "sha256": "82b3cb952a50cad9084ea29d322dbfa0e30f58e37d6397db470c666f219af977"
+  },
+  {
+   "path": "binance_HBARUSDT.parquet",
+   "bytes": 159855,
+   "sha256": "2369c14364138e110866ff252f141fa3fd8f0c3900bcdd85585dc9009aa2e862"
+  },
+  {
+   "path": "binance_LINKUSDT.parquet",
+   "bytes": 162237,
+   "sha256": "b7bd6c7372f80c21c67ebe66e84a60bc3b75cefc3a9de6cdfb9745a67ec6aba9"
+  },
+  {
+   "path": "binance_LTCUSDT.parquet",
+   "bytes": 176970,
+   "sha256": "6881173889afcd72a7ddd9aad2473f53b38d5c266e01bf04b5f366c908f29b8a"
+  },
+  {
+   "path": "binance_NEOUSDT.parquet",
+   "bytes": 171158,
+   "sha256": "721d0c436faab2cadbfc9fcf2aba46480cde703d1913874cfd6c1dd44b3d52e2"
+  },
+  {
+   "path": "binance_TRXUSDT.parquet",
+   "bytes": 198684,
+   "sha256": "27286e5f5da8f52fc9d0bfc32524ad9652a0a2398bc811406cb3b774f95c12a5"
+  },
+  {
+   "path": "binance_VETUSDT.parquet",
+   "bytes": 196472,
+   "sha256": "3f93ce714c5525948a0e90cf1cbfec109901d6490df41c4764e1d96697d70d33"
+  },
+  {
+   "path": "binance_XLMUSDT.parquet",
+   "bytes": 183664,
+   "sha256": "aa554ebc0a05382878092423ce5bebe456e9973e1be5c7fe1599457d53014d7f"
+  },
+  {
+   "path": "binance_XRPUSDT.parquet",
+   "bytes": 190762,
+   "sha256": "266fb9ed7cbdc578932b9a75714d13eb84cb29f0eca23517d5779a3af111eab7"
+  },
+  {
+   "path": "binance_XTZUSDT.parquet",
+   "bytes": 144586,
+   "sha256": "8de79c9d8d8f180e8f1affaab2d16d8011f2cc7bc6b2912f09cd9b1fea274aa5"
+  },
+  {
+   "path": "binance_ZECUSDT.parquet",
+   "bytes": 151765,
+   "sha256": "ca78cdbcc6c6a6b4f1862117bcbd22084d85e123b0a320819b0f26a39e7875d1"
+  },
+  {
+   "path": "bitstamp_BTCUSD.parquet",
+   "bytes": 230145,
+   "sha256": "bfb899e284101f6722fc1db8cabe99e44121910c7ed6db935f2f503d7bea2207"
+  },
+  {
+   "path": "bitstamp_ETHUSD.parquet",
+   "bytes": 137683,
+   "sha256": "24932242d21b01f8f2ccdc0c5ad7e5ba78d4346afb647ccf4ad8fd66ed702dfc"
+  },
+  {
+   "path": "coinbase_BTCUSD.parquet",
+   "bytes": 181406,
+   "sha256": "a91381ced93517b4fa3a25195e40357bda3b78530e086802aba9da4ec3c691b4"
+  },
+  {
+   "path": "coinbase_ETHUSD.parquet",
+   "bytes": 156791,
+   "sha256": "91127507df55dbb27a3bd170709d70abeb41ae58886d4d84b2f6393798bbec48"
+  },
+  {
+   "path": "raw/binance_ADAUSDT_1483228800000.json",
+   "bytes": 172232,
+   "sha256": "07f7474ccc1be6bd7b67605a339f60a314acb9b930615316492b7e7ee6c3899e"
+  },
+  {
+   "path": "raw/binance_ADAUSDT_1610323200000.json",
+   "bytes": 174801,
+   "sha256": "c5828d547c075222bcd590a6dc95e14a155a127b6ec2831bebc0db792dc64442"
+  },
+  {
+   "path": "raw/binance_ADAUSDT_1696723200000.json",
+   "bytes": 174020,
+   "sha256": "8f667d74b2dadbf2c13103521152f14e6d075377730b7b8d84761c48057fae39"
+  },
+  {
+   "path": "raw/binance_ADAUSDT_1783123200000.json",
+   "bytes": 29673,
+   "sha256": "1cd1b2e2b61a8ce484b785be0d43308676d7d43658e08ef72140a180a62e9434"
+  },
+  {
+   "path": "raw/binance_ALGOUSDT_1483228800000.json",
+   "bytes": 170177,
+   "sha256": "8a91e50946b07d246132e5d5b12d456c0d565e9068648edba5d76f1e4ce1f5c0"
+  },
+  {
+   "path": "raw/binance_ALGOUSDT_1647561600000.json",
+   "bytes": 170854,
+   "sha256": "27093c21687e4f8d3cfdf278676c32201d74387f90e75966f5c92da5a13405d3"
+  },
+  {
+   "path": "raw/binance_ALGOUSDT_1733961600000.json",
+   "bytes": 126087,
+   "sha256": "e200f9db3de6bc935bf18eed2151d01a27e028314885c43d666570234b2d19c4"
+  },
+  {
+   "path": "raw/binance_ATOMUSDT_1483228800000.json",
+   "bytes": 169789,
+   "sha256": "cb8efde8dcd3f59f8b9cc9eecf4b446d5969130299bc1b3c19c7ac431d3b3d50"
+  },
+  {
+   "path": "raw/binance_ATOMUSDT_1642896000000.json",
+   "bytes": 171199,
+   "sha256": "70f37c496701feea01aa847f43f95710783718ef619e0339ad2156e7df97a1a4"
+  },
+  {
+   "path": "raw/binance_ATOMUSDT_1729296000000.json",
+   "bytes": 133106,
+   "sha256": "7f41f9363cdf56eba9ba015c03f57dc791c4d9cf830cea5c8effcbd4eb169fc4"
+  },
+  {
+   "path": "raw/binance_BCHUSDT_1483228800000.json",
+   "bytes": 175339,
+   "sha256": "b21000967753bffabaae6e342eaca49725e8eedfb558f1206bb6b6df37a6fab1"
+  },
+  {
+   "path": "raw/binance_BCHUSDT_1661299200000.json",
+   "bytes": 173646,
+   "sha256": "a9045e82f38fbb761fe911d97de538776a2a81eefd693f466e205341cfb8a428"
+  },
+  {
+   "path": "raw/binance_BCHUSDT_1747699200000.json",
+   "bytes": 100900,
+   "sha256": "ef4be5642bd3ee0bfccbb5b77df4f1cea8d6e4fa97628ac2b51a8b621154f618"
+  },
+  {
+   "path": "raw/binance_BNBUSDT_1483228800000.json",
+   "bytes": 171946,
+   "sha256": "9fada788b6552585e828df358cff904df9edcbdf3c5f4012728bf32c80adce4a"
+  },
+  {
+   "path": "raw/binance_BNBUSDT_1596326400000.json",
+   "bytes": 178554,
+   "sha256": "38b0501b3b23218276541c13e77e95fa6cdce6c26301de9bcd3b634e8a9bfef7"
+  },
+  {
+   "path": "raw/binance_BNBUSDT_1682726400000.json",
+   "bytes": 178316,
+   "sha256": "921f57a0d1a8022f66b5392962ab248545f3b8d11935ec1ee106c780a9d0834d"
+  },
+  {
+   "path": "raw/binance_BNBUSDT_1769126400000.json",
+   "bytes": 58877,
+   "sha256": "54309fbfd4f3e7e5e785e89443f41c54218d5f0dfc394e878bb30cf29253291c"
+  },
+  {
+   "path": "raw/binance_BTCUSDT_1483228800000.json",
+   "bytes": 180357,
+   "sha256": "651049a55ad2f2d1e5e071f6f13941d38a11f0fdada805c2c6cf346d5b521bc7"
+  },
+  {
+   "path": "raw/binance_BTCUSDT_1589328000000.json",
+   "bytes": 187281,
+   "sha256": "8dd88eb5a74462712050d88ccda8d5599821975ac2453060a844234c41de5fd2"
+  },
+  {
+   "path": "raw/binance_BTCUSDT_1675728000000.json",
+   "bytes": 187535,
+   "sha256": "f30b9e364e83482a8ce3ecb25b3abbb8b1841b408eab8a97412d0700748b78cc"
+  },
+  {
+   "path": "raw/binance_BTCUSDT_1762128000000.json",
+   "bytes": 77235,
+   "sha256": "9781013036a89e84867fc80a0f552a7dd7863ed944070c20f1d4845a2ad7f1d5"
+  },
+  {
+   "path": "raw/binance_DASHUSDT_1483228800000.json",
+   "bytes": 170511,
+   "sha256": "fa3573ab8c96c722be0eefbd50e88201e0249910e9029c6ad91a1d79fcbf47a3"
+  },
+  {
+   "path": "raw/binance_DASHUSDT_1640131200000.json",
+   "bytes": 168640,
+   "sha256": "08ed520e58357ce9900de197a3414cbef08d20cb585eb144df9044629d3e388d"
+  },
+  {
+   "path": "raw/binance_DASHUSDT_1726531200000.json",
+   "bytes": 139799,
+   "sha256": "404bda098cdfe292852e7f91665120e58f2e0d8b291cd0ee8103850e95c65a8a"
+  },
+  {
+   "path": "raw/binance_DOGEUSDT_1483228800000.json",
+   "bytes": 172948,
+   "sha256": "ab0d905bb817696624f5088bbb33e90d7f0bad3f041134289eb33d7169fdc1eb"
+  },
+  {
+   "path": "raw/binance_DOGEUSDT_1648684800000.json",
+   "bytes": 176207,
+   "sha256": "6c7e8b73d718cd88628f0133a1e1ed2cc877a272440385db03a8d4c4f073ecac"
+  },
+  {
+   "path": "raw/binance_DOGEUSDT_1735084800000.json",
+   "bytes": 128577,
+   "sha256": "17dd25748efe4bab4a39533420baf0c04e014f8ab4b95c5e2ef54046af0309df"
+  },
+  {
+   "path": "raw/binance_ETCUSDT_1483228800000.json",
+   "bytes": 167944,
+   "sha256": "04caff046c10052f39ddd04859edd06b5d538cbeabcb85ab81c8f0e5527868ac"
+  },
+  {
+   "path": "raw/binance_ETCUSDT_1615161600000.json",
+   "bytes": 172930,
+   "sha256": "56c998aac7c9d06cbefbae8a5cd519c9ca029eb7e9a8cc5956b876bd14feb788"
+  },
+  {
+   "path": "raw/binance_ETCUSDT_1701561600000.json",
+   "bytes": 170301,
+   "sha256": "7851de75e4b8f9350024fa5a84557cf8eab8f665abc0c776f647153f43baba2e"
+  },
+  {
+   "path": "raw/binance_ETCUSDT_1787961600000.json",
+   "bytes": 19133,
+   "sha256": "323081dca264d65ee8678d88634985ddba21847a37db268d4746cbb0e51564f8"
+  },
+  {
+   "path": "raw/binance_ETHUSDT_1483228800000.json",
+   "bytes": 175912,
+   "sha256": "0f9619739f764fe34c8aeeeb0a050ff47d1156c102bc6009054d2791aaa86690"
+  },
+  {
+   "path": "raw/binance_ETHUSDT_1589328000000.json",
+   "bytes": 183342,
+   "sha256": "4bb4ecc3505b3efdfc5942b650ae08e598a0fc134fca1161a89049f75f39b903"
+  },
+  {
+   "path": "raw/binance_ETHUSDT_1675728000000.json",
+   "bytes": 184085,
+   "sha256": "d717029654e1948c00f64b736d6283b889df4911e0f6a79a77d01fc9a28a00b2"
+  },
+  {
+   "path": "raw/binance_ETHUSDT_1762128000000.json",
+   "bytes": 76353,
+   "sha256": "9d9608bdb744f592c9e90abf74d5be885f1845b5af9e6dfbba72a5de90045617"
+  },
+  {
+   "path": "raw/binance_HBARUSDT_1483228800000.json",
+   "bytes": 169907,
+   "sha256": "f71ff77c1f02860b50ae5eba0919e9f64872c4350d6cebfcca1438e440edb308"
+  },
+  {
+   "path": "raw/binance_HBARUSDT_1656115200000.json",
+   "bytes": 171779,
+   "sha256": "dbabde91f4f35a9fae335a5be66af7d69868645c4d093bd2d0bb1626784fae53"
+  },
+  {
+   "path": "raw/binance_HBARUSDT_1742515200000.json",
+   "bytes": 110753,
+   "sha256": "e1cc7b1c9e479aace16d8f14f882450a583be01ed532e4006ad10d0480194d0b"
+  },
+  {
+   "path": "raw/binance_LINKUSDT_1483228800000.json",
+   "bytes": 171824,
+   "sha256": "23e74b1f9aaa482ce3e460c7a4d593b8f4e945807916dad4dd7562b3a8efcbca"
+  },
+  {
+   "path": "raw/binance_LINKUSDT_1633996800000.json",
+   "bytes": 172571,
+   "sha256": "2fed44e33daeb919cd1cda33853f2d509d92299ad4c62dc0ebbd573d400cd5c3"
+  },
+  {
+   "path": "raw/binance_LINKUSDT_1720396800000.json",
+   "bytes": 155563,
+   "sha256": "ff079cae34521f8ac2c76ba461c8e50dbc5bbcd055452de31514c675e5f27052"
+  },
+  {
+   "path": "raw/binance_LTCUSDT_1483228800000.json",
+   "bytes": 171756,
+   "sha256": "4532946fe011bfa30784ba10b062a91455d9a7b68e62dd2cc619579c4ee6fb53"
+  },
+  {
+   "path": "raw/binance_LTCUSDT_1599523200000.json",
+   "bytes": 175547,
+   "sha256": "ebd31d07c8bbd7d1b7635d8e5cbb0ed109c9727ba74cfdafc9576011464d7664"
+  },
+  {
+   "path": "raw/binance_LTCUSDT_1685923200000.json",
+   "bytes": 173893,
+   "sha256": "a8ec19ee07fb55cd33d1994a42fb408ba5546f1f25a68bafb6ee8e8674d61628"
+  },
+  {
+   "path": "raw/binance_LTCUSDT_1772323200000.json",
+   "bytes": 50995,
+   "sha256": "9eb02c3260b77a2217c0d0339d8f242cfe8b3b981ed8e263b2641acfc6cd7727"
+  },
+  {
+   "path": "raw/binance_NEOUSDT_1483228800000.json",
+   "bytes": 168893,
+   "sha256": "5d871511cde10e703c9267ea19bf16bf8808cca0be29a56d7a22f87214f0cbb9"
+  },
+  {
+   "path": "raw/binance_NEOUSDT_1597536000000.json",
+   "bytes": 170432,
+   "sha256": "c4e89b7e3c140a28a62bd4528ad0227388bc4a8f462161f527a8c66aac79bf7d"
+  },
+  {
+   "path": "raw/binance_NEOUSDT_1683936000000.json",
+   "bytes": 167753,
+   "sha256": "e123837ed15d62b4079d19e649931d4cb12faf2dbe2b5324c44367264b85b402"
+  },
+  {
+   "path": "raw/binance_NEOUSDT_1770336000000.json",
+   "bytes": 52093,
+   "sha256": "166411f575bcc5529087aca2c47c0866ff52fbcb8ca6464d7180065af18b886f"
+  },
+  {
+   "path": "raw/binance_TRXUSDT_1483228800000.json",
+   "bytes": 173776,
+   "sha256": "1b653f4817b43d469ac6b675d0309a319c0e3789955681e4d105055086f098aa"
+  },
+  {
+   "path": "raw/binance_TRXUSDT_1615075200000.json",
+   "bytes": 175335,
+   "sha256": "3ed9b34d860ef8808528a361c0c646ed2b20cfc0a42149d5bbc75b7c92fa49f6"
+  },
+  {
+   "path": "raw/binance_TRXUSDT_1701475200000.json",
+   "bytes": 174485,
+   "sha256": "41741bff2beadcb0e855b522c8da10ade7a95b414adaddb6f04d936b6ef7b532"
+  },
+  {
+   "path": "raw/binance_TRXUSDT_1787875200000.json",
+   "bytes": 20139,
+   "sha256": "888ac8c3d1857179aa1bfa4967c47f1b287e528dbd4e3e9f126b0b7a5faa7151"
+  },
+  {
+   "path": "raw/binance_VETUSDT_1483228800000.json",
+   "bytes": 172720,
+   "sha256": "da4a12b9fd30ac04a1485a77f227967dd112a69d8ed0606ab6467ea4dbd380bf"
+  },
+  {
+   "path": "raw/binance_VETUSDT_1618876800000.json",
+   "bytes": 173804,
+   "sha256": "8c59b7622051685b9e65b251da7948db03d0b9c828b8d5be6d03a3d55303c075"
+  },
+  {
+   "path": "raw/binance_VETUSDT_1705276800000.json",
+   "bytes": 171871,
+   "sha256": "514d26ae07c6a521d193fca9a853160bd63c4d8d56e962b0b77897621c11ecfd"
+  },
+  {
+   "path": "raw/binance_VETUSDT_1791676800000.json",
+   "bytes": 12360,
+   "sha256": "dcc801211d5293d414ba2cfbd2147ba3db4db846e808abec081b3d94447554dd"
+  },
+  {
+   "path": "raw/binance_XLMUSDT_1483228800000.json",
+   "bytes": 170783,
+   "sha256": "b932c3941540d40c03dd4e0285b4499e4d9b6907f024906afa621ad4963a5fef"
+  },
+  {
+   "path": "raw/binance_XLMUSDT_1614124800000.json",
+   "bytes": 171749,
+   "sha256": "cc7129739408a61a25b504f37ca3d25a405ed50d41182b21e1517fac4dfb5e42"
+  },
+  {
+   "path": "raw/binance_XLMUSDT_1700524800000.json",
+   "bytes": 171655,
+   "sha256": "673656bf881a020e6ed5327b0255af0cd0521d0dc3b442ff7cb9b8d3b155a131"
+  },
+  {
+   "path": "raw/binance_XLMUSDT_1786924800000.json",
+   "bytes": 21912,
+   "sha256": "9fd5ffb178d7a7443c55266551348159e2a4637640a90fd5cc46bb9ff11e92b2"
+  },
+  {
+   "path": "raw/binance_XRPUSDT_1483228800000.json",
+   "bytes": 172885,
+   "sha256": "42a4ffd482768457a154292ee4ec4d46cbf69c8f995feceb7e4ca42ee2a19bfd"
+  },
+  {
+   "path": "raw/binance_XRPUSDT_1611792000000.json",
+   "bytes": 176420,
+   "sha256": "00b35eef6d28928871d32c9934f76183231e428a21a6932929fadf8b0cc3de04"
+  },
+  {
+   "path": "raw/binance_XRPUSDT_1698192000000.json",
+   "bytes": 176135,
+   "sha256": "355063d49a2cf58e86349e8ba66821eb7bbc87fcb7b728fd21b941833822e8d8"
+  },
+  {
+   "path": "raw/binance_XRPUSDT_1784592000000.json",
+   "bytes": 27045,
+   "sha256": "bf42afdb1691d6de4f0ecfd6152d1bade65452919df62bfde0e12df01d15ed2e"
+  },
+  {
+   "path": "raw/binance_XTZUSDT_1483228800000.json",
+   "bytes": 169356,
+   "sha256": "d9fa52661c273f6e8c67b173460e3e20befe1c793097852832d8951b6b5bfc71"
+  },
+  {
+   "path": "raw/binance_XTZUSDT_1655683200000.json",
+   "bytes": 167132,
+   "sha256": "f047b33142003026d3e3627fc9efb8cbda8aa5a4752b6e120c61e0d66c426e19"
+  },
+  {
+   "path": "raw/binance_XTZUSDT_1742083200000.json",
+   "bytes": 107286,
+   "sha256": "25870af5b0bd7ca211887ca58e7fabb3bd11067444007632e2b70c2091df729e"
+  },
+  {
+   "path": "raw/binance_ZECUSDT_1483228800000.json",
+   "bytes": 170649,
+   "sha256": "d7316ef890c7eb0365475e46d308665671eeee804eacce410404902ea3ec6b9d"
+  },
+  {
+   "path": "raw/binance_ZECUSDT_1639526400000.json",
+   "bytes": 169252,
+   "sha256": "6c2e8eb535c93edf29c617720b6991fd9d72fb51b8280400ed01f0c7c5275d06"
+  },
+  {
+   "path": "raw/binance_ZECUSDT_1725926400000.json",
+   "bytes": 144768,
+   "sha256": "f74380e745a3c34b5d8eb188cf3b3b1b6ae61b117b35f552fcff0033d369ccc2"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1312156800.json",
+   "bytes": 121595,
+   "sha256": "bce86eaa314082e37540541dc51747829e5bf5675fb878946db7e7640cd92d3a"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1398556800.json",
+   "bytes": 128399,
+   "sha256": "5d3360c84ded352bc7ecb91d9242d183c3ecf0d0dc524ba95e8115991eb62e54"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1484956800.json",
+   "bytes": 133010,
+   "sha256": "90f8c90eef66b6e9b43e5ca3966bf7452646a1e37fde9d9904809d569342ba8d"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1571356800.json",
+   "bytes": 135039,
+   "sha256": "150cccea8acf68d95b19795bc3c221e7f19a9d0753c3fbcf0380b1b6d28157f4"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1657756800.json",
+   "bytes": 135956,
+   "sha256": "4c21bfb9a1e7d05bda534b589304b9ea7db076ed88425b05773d382fdce57c9f"
+  },
+  {
+   "path": "raw/bitstamp_btcusd_1744156800.json",
+   "bytes": 85342,
+   "sha256": "754392dbccda1bd8ffb599dc5191e108c144214e106f173d00961e4c88c6f03d"
+  },
+  {
+   "path": "raw/bitstamp_ethusd_1501545600.json",
+   "bytes": 126998,
+   "sha256": "2a839954f1aa5ef63a6bb53d5dbc7312f2703deb3f483669039310e192039319"
+  },
+  {
+   "path": "raw/bitstamp_ethusd_1587945600.json",
+   "bytes": 131831,
+   "sha256": "8b2199e9533547e061f215107cee8dcc51f780955c43a7293b8b476751811748"
+  },
+  {
+   "path": "raw/bitstamp_ethusd_1674345600.json",
+   "bytes": 132197,
+   "sha256": "82cb8e827462d61f2e090f14e4c4b870526947b59597d9a337847914d72e186c"
+  },
+  {
+   "path": "raw/bitstamp_ethusd_1760745600.json",
+   "bytes": 56333,
+   "sha256": "64ec39481d512bce7e28bc3580c7e4a8013e76e5296c7fc4e00f9a6632336cf0"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1437350400.json",
+   "bytes": 16042,
+   "sha256": "2fac14447448112009fff3607f2a8567ff77119749a9f43b6695fb5bea9748ef"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1463270400.json",
+   "bytes": 16050,
+   "sha256": "738ff634e57a4dd42373b50a28d8947f87c243703da0c2415eb762e4426abdbd"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1489190400.json",
+   "bytes": 16951,
+   "sha256": "0d01d7681877d55b579ad9f953bd20f09172a47fd2e2c4bc518e2f24aaeebefa"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1515110400.json",
+   "bytes": 16762,
+   "sha256": "9c8e44beb882a4aed75016e0b837c8ac36444059bdf00f52cfdca1ae3dd5541a"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1541030400.json",
+   "bytes": 17233,
+   "sha256": "305847ff1a8029a9327b767e843902a5b0f7623d0295d442180c87df6aeb82fb"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1566950400.json",
+   "bytes": 17077,
+   "sha256": "b4eb5fa18d649ef2ec62995cb4ca3a9aae1e57b9c6c1079e38a8f38f9786c797"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1592870400.json",
+   "bytes": 18036,
+   "sha256": "000817c12f7b0383a22ea15322f9193e6fabeeae31c221a25103c9f81a61e1bc"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1618790400.json",
+   "bytes": 18380,
+   "sha256": "c140e3d14365478cdeb8cca92cd87069378eae944771f28485f2eb538f48f843"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1644710400.json",
+   "bytes": 18560,
+   "sha256": "93476ce50993ba90d37d716217c7ce1422cfe28dc02645fe0ae80ba722551155"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1670630400.json",
+   "bytes": 18618,
+   "sha256": "701b165616d1c5971776c1061e2a2ba1b233c4a1f3215156e94fec3ff420eb87"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1696550400.json",
+   "bytes": 18546,
+   "sha256": "42645e27d299fa4bc684373eea8f9fcdc26889e6e13799074abe01ce951c28e5"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1722470400.json",
+   "bytes": 18699,
+   "sha256": "71863e503dbaefd783a0429365062ba616887fc67820771e0d33469cfe6e0132"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1748390400.json",
+   "bytes": 18938,
+   "sha256": "7d7572afe91e5c2bda25036879295b95025d2ce916d331da63a31f21fc29bae0"
+  },
+  {
+   "path": "raw/coinbase_BTC-USD_1774310400.json",
+   "bytes": 16783,
+   "sha256": "767f96ac31356972b2c25b35800f1d52b05c09b7f388f30ce39fb7c54343a44c"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1463529600.json",
+   "bytes": 15032,
+   "sha256": "e080843d2ca3b5dfd11f34294f96c13d2fc9d9dab3c2c8770a3f95ec1c421205"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1489449600.json",
+   "bytes": 16060,
+   "sha256": "227e11a37f2981a92136460f050022eda5e07f0a75652cb32b5e2e29dd1d6bb0"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1515369600.json",
+   "bytes": 16233,
+   "sha256": "203cb993f3fea5c89185b8b95d62fcc32178618560182ad5aee063ce54858bce"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1541289600.json",
+   "bytes": 16499,
+   "sha256": "ce5f369e3f03ef99d4755a70926095d642f74125b4c3869df13985ecf4ea9b2b"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1567209600.json",
+   "bytes": 16542,
+   "sha256": "a5de68e8255875d7eaadd14c208e191d457384c690ddc33f969a173de1895a18"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1593129600.json",
+   "bytes": 16980,
+   "sha256": "12287c88c8b8047b06c7697f2f36ea2a0ea8a073d1d6b3025b17c4545310d8ba"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1619049600.json",
+   "bytes": 17685,
+   "sha256": "58354c6f0aa25d9c573ee966b510dde152962e1100a714e41a9f55eeb8800418"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1644969600.json",
+   "bytes": 17900,
+   "sha256": "180892f1cd27bf9ab8b6bb24a7ea9967c542fc1de428d41d3db2565702e731d9"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1670889600.json",
+   "bytes": 17834,
+   "sha256": "e032287fc1a3b46f726f55e951b7467774889ae733098c0bc0e43d5b5c9391b7"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1696809600.json",
+   "bytes": 17815,
+   "sha256": "bc269e9aaa4cf2251cd09d7c31dd14ffaf53485b6ccfc751fd6a6ce9ae6a0fa4"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1722729600.json",
+   "bytes": 17812,
+   "sha256": "dc2c047b225289c4968b51c6cd1d40123353a5bef3db0e51b13ac4916c54e17f"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1748649600.json",
+   "bytes": 17771,
+   "sha256": "9189f9f6b497bd1d31650017d5c365a77bba671b597be332e5fc45545e9e07ee"
+  },
+  {
+   "path": "raw/coinbase_ETH-USD_1774569600.json",
+   "bytes": 15983,
+   "sha256": "ac5dbf94ac89e86b266e8ae8be0ef07aa66eefff0c4067ad6e6bc0bb6473fae8"
+  },
+  {
+   "path": "raw/yahoo_BTC-USD.json",
+   "bytes": 445539,
+   "sha256": "162f798349f86e857e07330b18e2ec41e224d68e95c2024cf93d251ecb9c6c65"
+  },
+  {
+   "path": "raw/yahoo_ETH-USD.json",
+   "bytes": 369841,
+   "sha256": "d758d8564f4211d540be4a56d5f97d5431defa18b70929cb2912342c6eba4ead"
+  },
+  {
+   "path": "yahoo_BTCUSD.parquet",
+   "bytes": 199560,
+   "sha256": "f2e19fa161f1cde400131988c495337814777d9c7633e245355dd761349ad1ea"
+  },
+  {
+   "path": "yahoo_ETHUSD.parquet",
+   "bytes": 148275,
+   "sha256": "b83e16d3baf09660765b4168031a95b9ede1a36666e186d8964ee0079f912e76"
+  }
+ ]
+}

@@ -33,6 +33,9 @@ READING (the PREREG is silent or ambiguous on these; fixed before any statistic)
    60 sorted replica means is index 56 of the ascending sort.
 6. The flipped-side replica uses the gate of the other side at the real t (a buy when the sell condition holds).
 7. Decay curve: besides each cell's markouts, every placed entry's markouts (no busy rule, gate none) by L and rule.
+8. Order of work (wave 2 review, before the lock): the queue-calibration diagnostic is "reported, not gated", so it
+   runs in a third `run` call after verdict.json is written (phase 3). It reads only the Bybit D3 files and cannot
+   change or delay the decision. Phase 2 writes the verdict from validation and the holdout alone.
 
 Results go to experiments/c_maker_lat_v1/results/; per symbol-day caches to data/c_cache/r700/ (untracked), keyed by
 this file's sha256 so a changed implementation cannot reuse them. Long runs are resumable: each `run` call stops
@@ -79,7 +82,7 @@ AT_COLS = ["agg_trade_id", "price", "quantity", "first_trade_id", "last_trade_id
 
 
 # ----------------------------------------------------------------------------------------------------------- kernels
-@njit(cache=True)
+@njit(cache=False)
 def _last_le(a, x):
     """Index of the last element <= x in sorted a, -1 if none."""
     lo, hi = 0, a.shape[0]
@@ -92,7 +95,7 @@ def _last_le(a, x):
     return lo - 1
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _first_ge(a, x):
     lo, hi = 0, a.shape[0]
     while lo < hi:
@@ -104,7 +107,7 @@ def _first_ge(a, x):
     return lo
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _rest_fill(tts, tpx, tqty, tsgn, s, P, start, end, need):
     """First trade time in [start, end) that fills a resting order of side s (+1 bid, -1 ask) at P: a print strictly
     through P, or, when need >= 0, the cumulative volume of prints at exactly P against side s reaching need.
@@ -124,7 +127,7 @@ def _rest_fill(tts, tpx, tqty, tsgn, s, P, start, end, need):
     return -1
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _book_ok(bts, bid, bq, ask, aq, j, t, stale):
     if j < 0:
         return False
@@ -137,7 +140,7 @@ def _book_ok(bts, bid, bq, ask, aq, j, t, stale):
     return True
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _entries(bts, bid, bq, ask, aq, tts, tpx, tqty, tsgn, dts, s, L, rest, notional, stale):
     """Entry outcome for every decision time of side s at latency L.
     status 0 no decision (book missing or stale), 1 rejected (post-only would cross at t+L), 2 placed.
@@ -201,7 +204,7 @@ def _entries(bts, bid, bq, ask, aq, tts, tpx, tqty, tsgn, dts, s, L, rest, notio
     return status, P, own, tnot, ce, tfs, tfq, qdef
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _exits(bts, bid, bq, ask, aq, tts, tpx, tqty, tsgn, s, P, own, tf, L, H, passive, rule, stale):
     """Exit of every filled entry (tf >= 0). Returns valid, gross bp, passive-exit flag, busy end."""
     n = tf.shape[0]
@@ -251,7 +254,7 @@ def _exits(bts, bid, bq, ask, aq, tts, tpx, tqty, tsgn, s, P, own, tf, L, H, pas
     return valid, gross, pas, busy
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _markouts(bts, bid, ask, s, P, tf, hs, stale):
     n = tf.shape[0]
     out = np.full((n, hs.shape[0]), np.nan)
@@ -268,7 +271,7 @@ def _markouts(bts, bid, ask, s, P, tf, hs, stale):
     return out
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _sequence(dts, gate, status, ce, tf, xvalid, xbusy):
     """One live order or open position per (side, cell): returns the fill indices kept and counts
     [decisions with gate on, skipped busy, orders, rejected, unfilled, filled, excluded (exit missing)]."""
@@ -303,7 +306,7 @@ def _sequence(dts, gate, status, ce, tf, xvalid, xbusy):
     return out[:m], cnt
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _lvl_size(lpx, lsz, j, P, s):
     """(found, displayed size at P) for side s at book row j from its top-K levels (best first)."""
     K = lpx.shape[1]
@@ -324,7 +327,7 @@ def _lvl_size(lpx, lsz, j, P, s):
     return False, 0.0
 
 
-@njit(cache=True)
+@njit(cache=False)
 def _fifo(bts, lpx, lsz, tts, tpx, tqty, tsgn, dts, s, L, status, P, own, ce, tfs):
     """Queue-calibration rule (c): L2 FIFO with pro-rata cancels ahead. Queue ahead starts at the displayed size at P
     when the order is live (t+L); prints at P against side s consume it first, then the order; a size decrease at P
@@ -1193,7 +1196,10 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
     base = CACHE / _impl_sha()
     disc = _sd_binance(files["discovery"])
     val = _sd_binance(files["validation"])
-    _warmup()
+    # The runner loads this file under spec_from_file_location (not in sys.modules), which numba's disk cache cannot
+    # rebuild ("No module named '<dynamic>'"), so the kernels are compiled in memory (cache=False) on the imported
+    # module whose functions the forked workers run; they inherit the compiled code.
+    me._warmup()
 
     if limit is not None:  # plumbing: fill counts only, nothing written to results/
         items = list(disc.items())[:limit]
@@ -1250,7 +1256,7 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
     if not common.committed(rel_sel):
         raise common.LaneError(f"{rel_sel} is not committed: commit the selection before validation is read")
     if (out / "verdict.json").exists():
-        raise common.LaneError("verdict.json exists: one run per split")
+        return _phase3_queue_cal(cfg, files, out, base, deadline, workers, me)
     sel = json.loads(sel_path.read_text())
     chosen = [s["ci"] for s in sel["selected"]]
     gated = [ci for ci in chosen if cell_list[ci]["gate"] != "none"]
@@ -1262,11 +1268,8 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
     cdv = base / f"validation_{sel_sha}"
     tasks_v = [(cfg, d, s, b, t, all_idx, rep, str(cdv / f"{s}_{d}.npz")) for (d, s), (b, t) in val.items()
                if not (cdv / f"{s}_{d}.npz").exists()]
-    cdq = base / "queue_cal"
-    tasks_q = [(cfg, d, s, ob, tr, str(cdq / f"{s}_{d}.json")) for d, s, ob, tr in files["queue_cal"]
-               if not (cdq / f"{s}_{d}.json").exists()]
-    _log(f"phase 2: validation {len(val)} symbol-days ({len(tasks_v)} pending), queue_cal {len(files['queue_cal'])} "
-         f"({len(tasks_q)} pending); selected {len(chosen)}, gated {len(gated)}")
+    _log(f"phase 2: validation {len(val)} symbol-days ({len(tasks_v)} pending); selected {len(chosen)}, "
+         f"gated {len(gated)}")
     _pool(me.work_binance, tasks_v, deadline, workers)
     left_v = [k for k in val if not (cdv / f"{k[1]}_{k[0]}.npz").exists()]
     if left_v:
@@ -1295,11 +1298,9 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
     tasks_h = [(cfg, d, s, q, t, passed, {"cells": [passed.index(ci) for ci in hgated], "deltas_us": deltas},
                 str(cdh / f"{s}_{d}.npz")) for d, s, q, t in hold if passed and not (cdh / f"{s}_{d}.npz").exists()]
     _pool(me.work_tardis, tasks_h, deadline, workers)
-    _pool(me.work_queue_cal, tasks_q, deadline, workers)
     left_h = [x for x in hold if passed and not (cdh / f"{x[1]}_{x[0]}.npz").exists()]
-    left_q = [x for x in files["queue_cal"] if not (cdq / f"{x[1]}_{x[0]}.json").exists()]
-    if left_h or left_q:
-        _log(f"phase 2 incomplete: holdout {len(left_h)} pending, queue_cal {len(left_q)} pending; rerun `run`")
+    if left_h:
+        _log(f"phase 2 incomplete: holdout {len(left_h)} pending; rerun `run`")
         return 3
     # ---------------- write phase 2 results
     write_csv(out / "validation_cells.csv", vrows)
@@ -1323,25 +1324,6 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
                 hnull[r["name"]]["q57_1x"] = _f(q57)
                 hnull[r["name"]]["signal"] = sig
             hres[r["name"]] = {"pass": bool(ok)}
-    qc = {}
-    tot = {}
-    for d, s, ob, tr in files["queue_cal"]:
-        res = json.loads((cdq / f"{s}_{d}.json").read_text())
-        qc[f"{d} {s}"] = res
-        for v in ("excl_rpi", "incl_rpi"):
-            for rname, x in res.get(v, {}).items():
-                a = tot.setdefault(v, {}).setdefault(rname, {"orders": 0, "fills": 0, "mk30_sum": 0.0, "mk30_n": 0,
-                                                             "gross_sum": 0.0})
-                for k in a:
-                    a[k] += x[k]
-    qsum = {}
-    for v, rr in tot.items():
-        c = rr.get("c_fifo", {}).get("fills", 0)
-        qsum[v] = {rn: {"orders": x["orders"], "fills": x["fills"],
-                        "mk30_mean": _f(x["mk30_sum"] / x["mk30_n"]) if x["mk30_n"] else None,
-                        "gross_taker30_mean": _f(x["gross_sum"] / x["fills"]) if x["fills"] else None,
-                        "fills_ratio_to_fifo": _f(x["fills"] / c) if c else None} for rn, x in rr.items()}
-    (out / "queue_cal.json").write_text(json.dumps({"summary": qsum, "per_pair": qc}, indent=1))
     disc_best = sel.get("best_fee0_decided", {})
     if any(v["pass"] for v in hres.values()):
         verdict = "PASS"
@@ -1370,5 +1352,42 @@ def run(CONFIG, files, out, prereg_sha=None, limit=None):
                    "best_fee0_decided_discovery": disc_best,
                    "written_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     (out / "verdict.json").write_text(json.dumps(verdict_doc, indent=1))
-    _log(f"phase 2 done: verdict {verdict}")
+    _log(f"phase 2 done: verdict {verdict}; the queue-calibration diagnostic runs on the next `run` (phase 3)")
+    return 0
+
+
+def _phase3_queue_cal(cfg, files, out, base, deadline, workers, me):
+    """Phase 3 (READING 8): the Bybit queue-calibration diagnostic, after the verdict. Resumable; writes
+    results/queue_cal.json once every pair is done."""
+    if (out / "queue_cal.json").exists():
+        raise common.LaneError("verdict.json and queue_cal.json exist: the lane has run")
+    cdq = base / "queue_cal"
+    tasks_q = [(cfg, d, s, ob, tr, str(cdq / f"{s}_{d}.json")) for d, s, ob, tr in files["queue_cal"]
+               if not (cdq / f"{s}_{d}.json").exists()]
+    _log(f"phase 3 queue_cal: {len(files['queue_cal'])} pairs ({len(tasks_q)} pending)")
+    _pool(me.work_queue_cal, tasks_q, deadline, workers)
+    left_q = [x for x in files["queue_cal"] if not (cdq / f"{x[1]}_{x[0]}.json").exists()]
+    if left_q:
+        _log(f"phase 3 incomplete: queue_cal {len(left_q)} pending; rerun `run`")
+        return 3
+    qc = {}
+    tot = {}
+    for d, s, ob, tr in files["queue_cal"]:
+        res = json.loads((cdq / f"{s}_{d}.json").read_text())
+        qc[f"{d} {s}"] = res
+        for v in ("excl_rpi", "incl_rpi"):
+            for rname, x in res.get(v, {}).items():
+                a = tot.setdefault(v, {}).setdefault(rname, {"orders": 0, "fills": 0, "mk30_sum": 0.0, "mk30_n": 0,
+                                                             "gross_sum": 0.0})
+                for k in a:
+                    a[k] += x[k]
+    qsum = {}
+    for v, rr in tot.items():
+        c = rr.get("c_fifo", {}).get("fills", 0)
+        qsum[v] = {rn: {"orders": x["orders"], "fills": x["fills"],
+                        "mk30_mean": _f(x["mk30_sum"] / x["mk30_n"]) if x["mk30_n"] else None,
+                        "gross_taker30_mean": _f(x["gross_sum"] / x["fills"]) if x["fills"] else None,
+                        "fills_ratio_to_fifo": _f(x["fills"] / c) if c else None} for rn, x in rr.items()}
+    (out / "queue_cal.json").write_text(json.dumps({"summary": qsum, "per_pair": qc}, indent=1))
+    _log("phase 3 done: queue_cal.json written")
     return 0

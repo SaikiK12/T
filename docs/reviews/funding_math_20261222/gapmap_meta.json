@@ -1,0 +1,8 @@
+{
+ "panel": "data/allvenue_funding/panel_funding_hourly.parquet",
+ "cut_utc": "2026-10-22T00:00:00Z",
+ "daily_rows": 2674285,
+ "first_day": "2021-01-01",
+ "last_day": "2026-10-21",
+ "pairs": 269
+}
