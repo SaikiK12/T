@@ -1,10 +1,10 @@
 # Prop firms: rules, economics, and fit with the lab's books
 
 ## What a ticket is worth, 2026-12-22 (M583, `scripts/prop_ticket.py`; the pages below were read that day unless a line says otherwise)
-**Without an edge a ticket is at best a fair lottery ticket, and the average buyer loses about 35 to 55% of the fees. The lab has no confirmed
-edge that fits, so no ticket is recommended.**
+**Without an edge a ticket is at best a fair lottery ticket, and FTMO's buyers as a group get back at most 45 to 65 of every 100 they pay. The
+lab has no confirmed edge that fits, so no ticket is recommended.** A critic redid the simulation with its own code (figures in the list).
 
-| FTMO 2-Step, zero edge, 1% risk, 3:1 target, cost 3% of the risk | No reward refused | A quarter refused | Half refused |
+| FTMO 2-Step, zero edge, 1% risk, 3:1 target, cost 3% of the risk | No reward refused | Each reward refused with a chance of 1 in 4 | 1 in 2 |
 |---|---|---|---|
 | Net per ticket of 89 € (10K account) | +118 € | +12 € | −37 € |
 | Tickets that lose the whole fee | 80% | 85% | 90% |
@@ -12,15 +12,18 @@ edge that fits, so no ticket is recommended.**
 
 - **The formula.** With theta = 2 × cost ÷ (reward ratio × risk), D the loss room and T the target, one phase is passed with probability
   (e^(theta D) − 1) ÷ (e^(theta (D+T)) − 1), which is D ÷ (D+T) at zero cost: 1/3 for FTMO's two phases. Once funded, the withdrawn profits
-  add up to (1 − e^(−theta D)) ÷ theta, which is D at zero cost, **whatever the size of each withdrawal**. So the ticket is worth
-  P × split × D: at most 2.67% of the account, for a fee of 0.54 to 0.89%.
+  add up to (1 − e^(−theta D)) ÷ theta, which is D at zero cost, **whatever the size of each withdrawal**; with a cost
+  it is the best case, small and frequent withdrawals. So the ticket is worth P × split × D: at most 2.67% of the account, for a fee of 0.54 to 0.89%.
+- **Two simulations.** Mine shortens the last target to what is missing: 28% passed, 20% paid at least once, 1.9% of the account in rewards. The
+  critic's never shortens it: 25.5%, 18.6% and 1.8%.
 - **What moves it:** the cost of a trade against its stop (at 10% of the risk the value falls to 0.88%), then the refusals. The size of
   the trades moves it little between 1 and 3% of risk.
-- **An edge changes everything.** +0.10 R a trade (27.5% winners at 3:1 instead of 25%) gives 45% passed, 36% paid and 5.4% of the account.
+- **An edge changes everything.** +0.10 R a trade before costs (27.5% winners at 3:1 instead of 25%; +0.07 R after) gives 45% passed, 36% paid and 5.4% of the account.
 - **Against the world.** FTMO reports 7,100 to 7,500 rewards a month; its 2025 report counts 1.27 million paid orders a year (third party): about
-  0.07 reward an order, where the model gives 0.7. Its mean 2-Step reward is 6.0 to 6.8% of the account, against 2.7 in the model. So a real
-  order returns about a quarter of the model's value. From the filed Czech accounts, a third party finds about 45, 55 and 65 of rewards and
-  payout costs per 100 of fees in 2023, 2024 and 2025, as an upper limit.
+  0.07 reward an order, where the model gives 0.7. Its mean 2-Step reward is 5.6 to 6.8% of the account, against 2.7 in the model. So a real
+  order returns roughly a fifth to a quarter of the model's value (a rough figure: it mixes products and years). From the filed Czech accounts, a
+  [third party](https://propfirmpal.com/blogs/how-do-prop-firms-make-money) finds about 45, 55 and 65 of rewards and payout costs per 100 of fees in
+  2023, 2024 and 2025, as an upper limit. That is the group's loss, not one buyer's.
 - **The model leaves out:** gaps through the stop, the rule on trading like one's usual size, weekends, tax, the time spent.
 
 **FTMO's own pages** ([comparison](https://ftmo.com/en/comparison-table/), [forbidden practices](https://ftmo.com/en/forbidden-trading-practices/),
@@ -31,7 +34,7 @@ edge that fits, so no ticket is recommended.**
 | Fee, 10K account | 89 €, back with the first reward | from 79 €, kept | from 169 €, kept |
 | Target | 10% then 5% | 10% | none |
 | Loss limit | 5% a day, **10% fixed** | 3% a day, 10% trailing at the close | 3% a day, trailing intraday |
-| Share, consistency | 80 to 90%, none | 90%, best day at most 50% | 90%, 30% |
+| Share, consistency | 80% (90% after the scaling plan or the premium programme), none | 90%, best day at most 50% | 90%, 30% |
 
 - 2-Step fees and mean rewards by size: 10K 89 € and 680 €; 25K 250 and 1,431; 50K 345 and 2,805; 100K 540 (439 on offer) and 5,957; 200K 1,080
   and 12,234. Rewards from the 14th day after the first trade; France is not on the excluded list; robots are allowed.
@@ -39,18 +42,19 @@ edge that fits, so no ticket is recommended.**
 - **Forbidden:** "overleveraging, overexposure, one-sided bets, account rolling", gap trading, opposite trades across accounts, sizes far from one's
   usual ones. Buying tickets in series to gamble falls under these words, and the reward can be refused.
 - **Costs shown live:** EURUSD spread 0.2 pip + 5 USD a lot; US500 0.6 point; gold 0.39 USD + 0.0014%; bitcoin 0.065% + 30% a year of swap;
-  holding EURUSD long −8.5 points a day, gold long −75 points.
+  a night in EURUSD costs 0.79 bp long and pays 0.02 short; gold costs 2.1 long and 1.2 short; US500 2.5 long, about 0 short: a slow long book
+  pays about 9% a year of its size in index swaps.
 
 **Free or cheaper ways in:**
 - **FundedNext's free competition** ([rules](https://help.fundednext.com/en/articles/7971355-what-are-the-rules-for-the-fundednext-traders-competition)):
-  first 14 days of each month, 100K of play money, 5% a day and 10% in all, by hand only, 5 trading days at least, highest profit wins. 150 winners a
+  first 14 days of each month, 100K of play money, 5% a day and 10% in all, by hand only, 5 trades on 5 different days at least, highest profit wins. 150 winners a
   month: cash for three (5,000, 2,000, 1,000 USD), small Instant accounts for the others (third-party prize table). The top three of the month-long
   rounds of October and November 2025 made 165% to 254%. Entrants and the 100th score: not found.
 - **The5ers' weekly contest** ([page](https://the5ers.com/trading-competition/)): free, 10K, one position at a time, 5% and 10%, no robot. The prizes are
   challenge tickets (60K, 20K, 10K, seven of 5K), ten bootcamp entries and 5 USD credits; 3,565 were already in for 23 December, 20,000 at most.
   My estimate of the prizes is about 2,000 USD in all: well under 1 € an entrant.
 - FTMO's Free Trial: 14 days, as many as wanted, pays nothing. It is the free way to rehearse.
-- **Discounts:** FTMO referral, 20% for both sides until 31 January 2027 (10K to 100K, Standard type only); The5ers WINTER20 on 50K.
+- **Discounts:** FTMO referral, 20% for both sides until 31 January 2027 or 500,000 vouchers (10K to 100K, Standard type only); The5ers WINTER20 on 50K.
 - "Pay after you pass" is not free (Crypto Fund Trader's Break: 70 to 200 USD first, 138 to 328 after; scout, not re-read).
 
 **Corrections to the page below:** Lim's 29 of 31 contracts is measured against a benchmark with skill, not at zero edge, and his 30% is with a time

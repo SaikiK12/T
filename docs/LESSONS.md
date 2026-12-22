@@ -11,6 +11,25 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L126 · 2026-12-22 · Two examples became "arriving early pays", and the teacher's own fund answered faster than his posts
+- **What happened.** Four things in one day.
+  - At 09:35 I told the owner that arriving early pays, on two examples (a coin's first weeks in R516, Kraken's gap of January). R570 measured it
+    the same day on seven venues' listings: −0.38 bp a day, worse than an ordinary pair
+    ([FINDINGS](../experiments/listing_young_v1/FINDINGS.md)). The owner had already asked me to build on it.
+  - I derived the value of a prop-firm ticket (P = D ÷ (D+T), about a third) and was about to call it a find. The lab's own page had held it
+    since 20 October. What it lacked was the cost of a trade, the refusals and the firm's published totals, and those change the answer
+    ([page](archive/PROP_FIRMS.md)).
+  - Asked whether an Instagram adviser was "informed", I started with his posts and videos. His fund's yearly filings answered in one page:
+    5.99% a year over ten years against 15.37% ([account 30](REELS_TRANSCRIPT.md)).
+  - Four Opus readers at once emptied the shared window in half an hour (L111 again).
+- **What surprised me.** The gap of a new contract is really wide. It closes in about ten days, and its whole extra is worth one round trip. "Wide" is
+  not "paid": the time it stays open must be measured with it.
+- **What I do differently.**
+  - An idea not yet measured goes to the owner as a guess with its probability, never as a direction.
+  - A person who sells knowledge and runs public money is read from the filings first, then from the posts.
+  - Before a formula is derived, the lab's pages on the subject are opened (`seen_rounds.py --pages`), as the first page of CLAUDE.md asks.
+- **Changes.** `CLAUDE.md`, rule 3 (two agents at most, Sonnet or Haiku by default) and rule 6 (a manager's record first).
+
 ## L125 · 2026-12-22 · A fast read whose power forgot that a book must be opened
 - **What happened.** R521 (Deribit + Hyperliquid, 30 forward days) read FAIL: funding net of costs −0.33 bp a day
   ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Half of the 30 days' costs is one number, 21.0 bp on day 1: the 40 opening

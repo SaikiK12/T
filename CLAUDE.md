@@ -134,6 +134,7 @@ not to add process.
    Whole chapters when a book is the answer. No page cap for a source that matters (2026-11-24).
    A video, a post or a summary is an index to a paper, never a source: of six @vince.quant numbers checked, one
    matched its paper exactly (L065).
+   When the author runs public money, the fund's filings come before the posts: ten years against the index say more (L126).
    **A reel or video the owner sends is watched, not read** (owner 2026-12-08: "quand je t'envoie un reel insta tu le
    regardes plus ? … t'es obligé de le faire, prends les tools nécessaires"). `scripts/watch_reel.py` downloads it
    with no login, transcribes the speech and lays out the frames; a login wall on the page is not one on the
