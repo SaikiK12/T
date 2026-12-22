@@ -247,3 +247,9 @@ F516,forecast,ONEX1,2026-12-22,"ONEX1 counts: gap past its critical point, net a
 F517,forecast,ONEX1,2026-12-22,"ONEX1: One Trading long against Hyperliquid short, daily funding gap above 0 past the month-clustered 97.5% point",0.65,docs/reviews/open_questions.md,,carry and settle families: 43-55%; a gap written in the two formulas
 F518,forecast,BSTP1,2026-12-22,"BSTP1 counts: gap past its critical point, net at 2x costs and leverage 2 at or above the bill in April-September 2026, whole net above 0",0.35,docs/reviews/open_questions.md,,"design part 3.00 bp a day; four October rates seen show longs paying, so the premium can eat it"
 F519,forecast,BSTP1,2026-12-22,"BSTP1: Bitstamp long against Hyperliquid short, daily funding gap above 0 past the month-clustered 97.5% point",0.65,docs/reviews/open_questions.md,,carry and settle families: 43-55%; same class as R507 and R508
+F524,resolve,CB1,2026-12-22,CB1 Binance+Gate read,,docs/reviews/open_questions.md,0,"net at 2x -43.7 bp a trade, day-clustered t -9.9"
+F525,resolve,CB1-gross,2026-12-22,CB1 Binance+Gate gross,,docs/reviews/open_questions.md,1,"gross +12.3 bp, day-clustered t 2.8"
+F522,forecast,CB2-A,2026-12-22,"CB2 part A: at minute fills, Binance+Gate partings still at 200 bp an hour later net 100 bp or more at 3x, t of 2 or more, above 0 without the best day",0.5,docs/reviews/open_questions.md,,"+385 bp at hourly closes, seen after the fact; stale prints and the minutes lost are the doubt"
+F523,forecast,CB2-B,2026-12-22,"CB2 part B: same rule on Kraken+Binance, net at 3x above 0 with t of 2 or more on 15 trades or more",0.25,docs/reviews/open_questions.md,,too few events is the likely outcome
+F526,erratum,ONEX1-gap,2026-12-22,rename F517,,docs/reviews/open_questions.md,,F516 and F517 were written under one id
+F527,erratum,BSTP1-gap,2026-12-22,rename F519,,docs/reviews/open_questions.md,,F518 and F519 were written under one id

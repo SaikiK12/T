@@ -510,7 +510,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (159)
+## Tools and everything else (160)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -575,6 +575,7 @@ line is the first line of the script's own docstring.
 - [`measure_book_band.py`](measure_book_band.py): CEQ4 (docs/reviews/open_questions.md): open and close a whole carry book at thresholds computed from the persistence of its own yield over cash and the cost of opening it (lab/carry_band.py), ...
 - [`measure_capped_funding.py`](measure_capped_funding.py): CEQ3: a capped funding rate is a constant plus a call minus a put on the venue's premium.
 - [`measure_crash_basis.py`](measure_crash_basis.py): CB1: when a coin's perps on two venues part, does buying the cheaper and selling the dearer an hour later pay? Registered in docs/reviews/open_questions.md (CB1) before any run on data.
+- [`measure_crash_fill.py`](measure_crash_fill.py): CB2 (docs/reviews/open_questions.md): a cross-venue parting still at 200 bp an hour later, filled at minute prices.
 - [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/reviews/reflection_20261125_greeks.md section ...
 - [`measure_gap_split.py`](measure_gap_split.py): CEQ2 (docs/reviews/open_questions.md): which part of a Hyperliquid minus Kraken funding gap persists?.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...

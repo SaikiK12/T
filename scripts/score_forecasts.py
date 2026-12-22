@@ -8,7 +8,8 @@ Columns: row_id, kind (forecast|resolve), forecast_id, written_utc, event, p, so
   history dates it).
 - resolve: forecast_id of an earlier forecast, outcome 1 (the event happened) or 0, source = where the outcome is
   written.
-- erratum: a correction to an earlier row's source or event wording, in `note` (rows are never edited).
+- erratum: a correction to an earlier row's source or event wording, in `note` (rows are never edited). With the event
+  `rename F517`, row F517's forecast takes this row's forecast_id (two forecasts had been written under one id).
 - void: an earlier forecast that cannot be scored as written (its event is undefined); excluded from the score.
 
 Prints: counts, the Brier score of resolved forecasts, the Brier score of always forecasting their hit rate (the
@@ -32,7 +33,8 @@ def load(path=FILE):
         rows = list(csv.DictReader(f))
     if rows and list(rows[0].keys()) != COLS:
         raise SystemExit(f"{path}: columns must be {COLS}")
-    return rows
+    names = {r["event"][7:]: r["forecast_id"] for r in rows if r["kind"] == "erratum" and r["event"].startswith("rename ")}
+    return [r | {"forecast_id": names[r["row_id"]]} if r["row_id"] in names else r for r in rows]
 
 
 def check(rows):

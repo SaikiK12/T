@@ -6,7 +6,8 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from scripts import measure_onex_gap as m  # noqa: E402
+from lab import eu_perps as m  # noqa: E402
+from scripts.measure_onex_gap import END, FLOOR  # noqa: E402
 
 H = 3_600_000
 
@@ -50,7 +51,7 @@ class Days(unittest.TestCase):
         self.assertEqual(len(m.coin_days(ot, m.midnight(ot), oth, 24, pd.Series(dtype=float, index=pd.DatetimeIndex([])))), 0)
 
     def test_paging_back_keeps_every_rate_once_and_none_after_the_end(self):
-        end = int(m.END.timestamp())
+        end = int(END.timestamp())
         all_t = [end + 28_800 * k for k in range(-250, 5)]
 
         def fake(path, base, **q):
@@ -61,14 +62,14 @@ class Days(unittest.TestCase):
             return {"funding_rate_history": [{"timestamp": str(x), "funding_rate": "0.0001"} for x in t]}
         old, m.get = m.get, fake
         try:
-            f, c = m.stamp_history("BTC", pause=0)
+            f, c = m.stamp_history("BTC", END, pause=0)
         finally:
             m.get = old
         self.assertEqual(f.t.tolist(), [x * 1000 for x in all_t if x < end])
         self.assertEqual(c.close.tolist(), [2.0])
 
     def test_floor_is_four_percent_a_year(self):
-        self.assertAlmostEqual((1 + m.FLOOR / 6e4) ** 2190, 1.04)
+        self.assertAlmostEqual((1 + FLOOR / 6e4) ** 2190, 1.04)
 
 
 if __name__ == "__main__":
