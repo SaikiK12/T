@@ -6,3 +6,6 @@ kraken+binance: 75 days from 2026-02-15 to 2026-04-30
 1871    118 0.39 0.76  6.10 0.0 -10.26 10.26 11.13 band
 1885    126 0.33 0.80  6.30 0.0  -9.91  9.91 17.61 band
 1916    110 0.42 0.81  5.27 1.0  -7.26 10.98 22.10 band
+
+band minus fixed, 2x costs, 75 days: mean +3.28 bp a day, sd 22.3, Newey-West (20 days) t 1.13; 15-day block means +15.2 +4.7 -0.7 -1.5 -1.3; share of the variance common to a 15-day block 0.035
+late minus fixed, 2x costs, 75 days: mean +1.85 bp a day, sd 22.2, Newey-West (20 days) t 0.72; 15-day block means +14.1 +0.6 -0.6 -1.3 -3.6; share of the variance common to a 15-day block 0.034

@@ -38,6 +38,7 @@ SLOTS, WINDOW, MIN_DAYS, MIN_COINS = 20, 180, 60, 5
 GAMMA = 28.0                     # bp to open or to close one pair at 2x costs: two legs at 14 bp
 COSTS = (0.0007, 0.0014, 0.0021)
 DEV_END = "2026-04-30"
+END_MS = 1790812800000                # 2026-10-01 00:00 UTC: no input row at or after it
 KRAKEN = [("kraken", b) for b in ("binance", "gate", "hyperliquid", "kucoin")]
 GENERAL = [("deribit", b) for b in ("binance", "gate", "hyperliquid", "kucoin")] + [
     ("binance", "gate"), ("binance", "hyperliquid"), ("binance", "kucoin"), ("gate", "hyperliquid"),
@@ -240,59 +241,93 @@ def group(tables, trades, names, start):
             d = contrast(tables, names, c, b, start)
             out[f"{b}_minus_fixed_{c}"] = {**read(d), "by_year": {int(y): float(v.mean() * 1e4) for y, v in
                                                                  d.groupby(d.index.year)}}
-    out["by_pair_2x"] = {n: float((lambda d: d.mean() * 1e4)(contrast(tables, [n], start=start))) for n in names}
+    for c in ("1x", "2x", "3x"):
+        out[f"by_pair_{c}"] = {n: float(contrast(tables, [n], c, start=start).mean() * 1e4) for n in names}
+    d = contrast(tables, names, start=start)
+    full = d[d.index >= (d.index[0] + pd.offsets.MonthBegin(0))]
+    out["band_minus_fixed_2x_full_months"] = read(full)
     p = coin_parts(tables, trades, names, start=start)
-    out["coins"] = {"sum_bp_day": float(p.sum()), "top": {k: float(v) for k, v in p.head(3).items()},
+    # the difference that no trade entered in the window explains: positions carried in, and T1's days after an exit
+    whole = out["band_minus_fixed_2x"]["bp_day"]
+    out["coins"] = {"sum_bp_day": float(p.sum()), "carried_in_bp_day": float(whole - p.sum()), "top": {k: float(v) for k, v in p.head(3).items()},
                     "bottom": {k: float(v) for k, v in p.tail(3).items()}, "without_top1": float(p.iloc[1:].sum()),
                     "without_top3": float(p.iloc[3:].sum())}
     return out
 
 
-def input_hash():
-    """(files, sha256) over the price and funding files that the frozen coin list and venues name."""
+def inputs():
+    """One row per price and funding file that the frozen coin list and venues name: present or not, sha256, last time."""
     spec = tomllib.loads(SPEC.read_text())
     sym = pd.read_csv(ROOT / SYMBOLS, dtype=str).fillna("")
-    h, n = hashlib.sha256(), 0
+    rows, used = [], {x for p in KRAKEN + GENERAL for x in p}
     for v in spec["venues"]:
-        if v["name"] not in {x for p in KRAKEN + GENERAL for x in p}:
-            continue
-        for s in sorted(set(sym[v["name"]]) - {""}):
+        for s in sorted(set(sym[v["name"]]) - {""}) if v["name"] in used else []:
             for k in ("prices", "funding"):
                 f = ROOT / "data" / v[k] / f"{s}.parquet"
-                if f.exists():
-                    h.update(f"{v['name']}/{k}/{s}".encode() + hashlib.sha256(f.read_bytes()).digest())
-                    n += 1
-    return n, h.hexdigest()
+                r = {"venue": v["name"], "kind": k, "symbol": s, "present": f.exists()}
+                if r["present"]:
+                    t = pd.read_parquet(f, columns=["t"]).t
+                    r |= {"rows": len(t), "last_t": int(t.max()) if len(t) else None,
+                          "sha256": hashlib.sha256(f.read_bytes()).hexdigest()}
+                rows.append(r)
+    return pd.DataFrame(rows, columns=["venue", "kind", "symbol", "present", "rows", "last_t", "sha256"])
+
+
+def safe_pair(a, b):
+    """pair(), with an error returned as text: one bad pair must not lose the only run."""
+    try:
+        return pair(a, b)
+    except Exception as e:                                                          # noqa: BLE001
+        return f"{type(e).__name__}: {e}"
+
+
+def verdict(got):
+    """decision.json's content but for the inputs, from {pair: (daily, trades, fits), None or an error text}."""
+    left = {k: v or "no fit" for k, v in got.items() if not isinstance(v, tuple)}
+    ok = {k: v for k, v in got.items() if isinstance(v, tuple)}
+    tables = {k: v[0] for k, v in ok.items()}
+    sets = {"kraken": (["+".join(p) for p in KRAKEN], DEV_END), "general": (["+".join(p) for p in GENERAL], None)}
+    n1, n2 = (sum(n in tables for n in names) for names, _ in sets.values())
+    res = decide(tables) if n1 >= 3 and n2 >= 8 else {"verdict": "INCOMPLETE"}
+    res["left_out"] = left
+    sets["general_after_development"] = (sets["general"][0], DEV_END)
+    sets["general_without_binance"] = ([n for n in sets["general"][0] if "binance" not in n], None)
+    for k, (names, start) in sets.items():
+        if any(n in tables for n in names):
+            res[k] = group(tables, pd.concat([v[1] for v in ok.values()]), names, start)
+    return res
 
 
 def run():
     from concurrent.futures import ProcessPoolExecutor
+    files = inputs()                                             # checked before the one run is spent
+    late = files[files.last_t >= END_MS]
+    if len(late):
+        sys.exit(f"{len(late)} input files hold rows at or after 2026-10-01 00:00 UTC, the first {late.symbol.iloc[0]}")
     out = LANE / "results"
     out.mkdir(parents=True, exist_ok=True)
     try:
         (out / ".read_started").touch(exist_ok=False)
     except FileExistsError:
         sys.exit("already started once: this lane is read one time")
-    files, sha = input_hash()
+    files.to_csv(out / "inputs.csv", index=False, lineterminator="\n")
     todo = KRAKEN + GENERAL
     with ProcessPoolExecutor(3) as ex:
-        got = dict(zip(["+".join(p) for p in todo], ex.map(pair, *zip(*todo))))
-    left_out = [k for k, v in got.items() if v is None]
-    got = {k: v for k, v in got.items() if v is not None}
-    tables = {k: v[0] for k, v in got.items()}
-    trades, fits = pd.concat([v[1] for v in got.values()]), pd.concat([v[2].assign(pair=k) for k, v in got.items()])
-    for name, x in (("daily", pd.concat([t.assign(pair=k) for k, t in tables.items()])), ("trades", trades), ("fits", fits)):
-        x.to_csv(out / f"{name}.csv.gz", index=False, float_format="%.7g", lineterminator="\n",
-                 compression={"method": "gzip", "mtime": 0})
-    n1, n2 = (sum("+".join(p) in tables for p in g) for g in (KRAKEN, GENERAL))
-    res = decide(tables) if n1 >= 3 and n2 >= 8 else {"verdict": "INCOMPLETE"}
-    res |= {"left_out": left_out, "input_files": files, "input_sha256": sha,
-            "kraken": group(tables, trades, ["+".join(p) for p in KRAKEN], DEV_END),
-            "general": group(tables, trades, ["+".join(p) for p in GENERAL], None)}
+        got = dict(zip(["+".join(p) for p in todo], ex.map(safe_pair, *zip(*todo))))
+    ok = {k: v for k, v in got.items() if isinstance(v, tuple)}
+    if ok:
+        for name, i in (("daily", 0), ("trades", 1), ("fits", 2)):
+            x = pd.concat([v[i].assign(pair=k) for k, v in ok.items()])
+            x.to_csv(out / f"{name}.csv.gz", index=False, float_format="%.7g", lineterminator="\n",
+                     compression={"method": "gzip", "mtime": 0})
+    miss = files[~files.present]
+    res = verdict(got) | {"input_files": int(files.present.sum()),
+                          "missing_inputs": sorted(set(miss.venue + "/" + miss.symbol))}
     (out / "decision.json").write_text(json.dumps(res, indent=1, default=float) + "\n")
-    for k, v in got.items():
+    for k, v in ok.items():
         show(k, *v)
-    print(json.dumps({k: res[k] for k in res if k not in ("kraken", "general")}, indent=1, default=float))
+    print(json.dumps({k: v for k, v in res.items() if "kraken" not in k.lower()[:6] and not k.startswith("general")},
+                     indent=1, default=float))
 
 
 def main(argv):

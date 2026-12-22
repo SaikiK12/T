@@ -217,6 +217,56 @@ class Decision(unittest.TestCase):
         self.assertAlmostEqual(r.shape(pd.Series([1e-4, 3e-4], index=pd.to_datetime(["2026-01-01", "2026-02-01"])))["best_month_share"], 0.75)
 
 
+class Run(unittest.TestCase):
+    """The parts around the one run: a failing pair, no pair at all, late rows, a second start."""
+
+    def got(self, g=2):
+        cols = ["pair", "book", "coin", "entry_day", "price_pnl", "funding_pnl"]
+        out = {}
+        for k, t in Decision().tables(1, g).items():
+            tr = pd.DataFrame([[k, "band", "X", 5, 0.02, 0.0], [k, "fixed", "Y", 600, 0.01, 0.0]], columns=cols)
+            out[k] = (t, tr, pd.DataFrame({"book": ["band"], "a": [1.0]}))
+        return out
+
+    def test_a_failed_pair_is_named_and_the_rest_decides(self):
+        got = self.got()
+        got["deribit+gate"], got["kraken+gate"] = "ValueError: boom", None
+        res = r.verdict(got)
+        self.assertEqual(res["verdict"], "PASS")
+        self.assertEqual(res["left_out"], {"deribit+gate": "ValueError: boom", "kraken+gate": "no fit"})
+        self.assertEqual(len(res["general"]["pairs"]), 9)
+        self.assertEqual(sorted(res["general_without_binance"]["pairs"]),
+                         ["deribit+hyperliquid", "deribit+kucoin", "gate+hyperliquid", "gate+kucoin", "hyperliquid+kucoin"])
+        self.assertEqual(res["general_after_development"]["band_minus_fixed_2x"]["days"], 153)
+        c = res["general"]
+        self.assertAlmostEqual(c["coins"]["sum_bp_day"] + c["coins"]["carried_in_bp_day"], c["band_minus_fixed_2x"]["bp_day"])
+
+    def test_too_few_pairs_is_incomplete(self):
+        self.assertEqual(r.verdict({"kraken+binance": None})["verdict"], "INCOMPLETE")
+        got = self.got()
+        for k in ("kraken+gate", "kraken+kucoin"):
+            got[k] = None
+        self.assertEqual(r.verdict(got)["verdict"], "INCOMPLETE")
+
+    def test_safe_pair_returns_the_error(self):
+        with mock.patch.object(r, "pair", side_effect=ValueError("boom")):
+            self.assertEqual(r.safe_pair("a", "b"), "ValueError: boom")
+
+    def test_late_rows_stop_before_the_run_is_spent_and_a_second_start_is_refused(self):
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(r, "LANE", Path(d)):
+            row = {"venue": "deribit", "kind": "funding", "symbol": "X", "present": True, "rows": 1, "sha256": "0"}
+            with mock.patch.object(r, "inputs", return_value=pd.DataFrame([row | {"last_t": r.END_MS}])):
+                self.assertRaises(SystemExit, r.run)
+            self.assertFalse((Path(d) / "results").exists())
+            (Path(d) / "results").mkdir()
+            (Path(d) / "results/.read_started").touch()
+            with mock.patch.object(r, "inputs", return_value=pd.DataFrame([row | {"last_t": r.END_MS - 1}])):
+                self.assertRaises(SystemExit, r.run)
+            self.assertEqual([x.name for x in (Path(d) / "results").iterdir()], [".read_started"])
+
+
 class NoTrades(unittest.TestCase):
     def test_show_with_an_empty_trade_table(self):
         t = Decision().tables(0, 0)["binance+gate"]

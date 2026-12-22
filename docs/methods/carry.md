@@ -149,10 +149,19 @@ I checked myself on the PDF.
 | l2 | Machine learning on the payer family: a meta-label filter (R531) | held | climbed once: FAIL (2x −0.35%/yr, t −0.97) |
 | m | Reverse carry (short borrowed spot) | borrow rates partly (R412) | not tested; likely not open to a French retail client |
 | n | Decay model and capacity curve per book (about −30% of the level a year, measured on R508's one-year window, cycle 8; `docs/reviews/reflection_20261125_decay.md`) | held | partly |
+| o | Entry and exit thresholds computed from the cost and the gap's own dynamics (arXiv 1203.5957 eq. 4-5; `lab/carry_band.py`), pair by pair, monthly fit | held | R565, one run, after its freeze (`experiments/carry_band_v1/PREREG.md`) |
+| o2 | The same equation for the whole book against cash | held | measured once on seen books (CEQ4, `scripts/measure_book_band.py`): not established, t 1.84 at 7 bp and 2.07 at 14; switching on last month's yield alone loses (t −2.1) |
+| p | What the funding formula hides: the option value of a pinned rate (CEQ3, `scripts/measure_capped_funding.py`), and the gap split into the formula's part and the premium's part (CEQ2, `scripts/measure_gap_split.py`) | held | the formula is checked hour by hour; both reads wait for the full Hyperliquid set |
+| q | Slots chosen for a stake that venue failure limits, not variance (SLOT1, `scripts/measure_slots.py`) | held | open |
 
 ## 6. Retained (one line each)
 - The funding rate is the venue's formula. Read the rule page before the data; most of the field's numbers are
   Binance's rule.
+- Hyperliquid's rule, checked on 466,202 hours of 22 coins (2026-12-22): hourly rate = (P + clamp(0.01% − P, ±c)) / 8,
+  with c = 0.05% from 2023-12-11 23:00 UTC and 0.03% before; a dead contract posts zeros. An older rule before about June
+  2023 is not identified. Equivalent form: 0.01% plus a call minus a put on the premium.
+- The book's own last 28 days predict its next 28 (slope 0.47, t 4.9; out-of-sample R² 0.38 from 2024), and hedge funds'
+  short share of CME bitcoin futures adds nothing to it (CAP1, 2026-12-22).
 - In HMRW's full sample the convergence trade earns mostly from price convergence (BTC 37.6 of 52.6 points); in
   2024 mostly from funding. The mean absolute deviation fell about 80% after 2022. In our simplified variant
   (2021-23, retail cost), the 2021 gain was funding income, and liquid-coin entries at 30 bp stopped after 2021.

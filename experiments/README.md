@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (263)
+## Other registered rounds (done, registered or planned) (264)
 
+- **[carry_band_v1](carry_band_v1/)** R565, REGISTERED PENDING, 2 trials. CEQ1: the cross-venue funding book with its signal speed, slot price and entry/exit thresholds computed monthly from the gap's own dynamics and the cost (fixed point of arXiv 1203.5957) against R275's fixed 14-day 5%/2.5% rule, on 14 venue pairs, 203 coins, to 2026-09-30. T2 decides: ten pairs without Kraken, paired daily difference at 2x costs, month-clustered t past the 97.5% point; T1, Kraken pairs from 2026-05-01, must agree in sign ([PREREG](carry_band_v1/PREREG.md))
 - **[llm_replay_v1](llm_replay_v1/)** R563, REGISTERED PENDING, 3 trials. Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07-06 to 2026-09-24 (after my training data), six random cards a day, calls on every card, up to three trades a day with my own entries, exits and daily management; H1 net R, H2 mirror X of the orders as set at entry, H3 calls mirror X (fixed exit), Holm over three; trading verdict and calls verdict ([PREREG](llm_replay_v1/PREREG.md), [FINDINGS](llm_replay_v1/FINDINGS.md))
 - **[nq_round_v1](nq_round_v1/)** R562, REGISTERED PENDING, 5 trials. RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls, as first passages net of an MNQ round trip? Primary fade_20_20 vs the half-step grid (day-paired diff and day-clustered net); secondaries fade_10_10, fade_5_20, cross_7_17, absorb_10_10 (Holm); ten held NQ tbbo weeks, a pilot ([PREREG](nq_round_v1/PREREG.md), [FINDINGS](nq_round_v1/FINDINGS.md))
 - **[okx_leads_v1](okx_leads_v1/)** R561, REGISTERED PENDING, 14 trials. WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fixed take-profit bands, hold, leverage; mscore) predict its accumulated pnl ratio after it (to 2026-12-15, OKX UTC+8 day rows) or its being gone? The 247 leads of the 10-26 snapshot; T1 persistence, T2 seven features Holm, T3 gone, T4 three sets with gone bounds, D method shares ([PREREG](okx_leads_v1/PREREG.md), [FINDINGS](okx_leads_v1/FINDINGS.md))
@@ -373,10 +374,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
-- **[carry_band_v1](carry_band_v1/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
