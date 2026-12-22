@@ -21,16 +21,18 @@ lab has no confirmed edge that fits, so no ticket is recommended.** A critic red
 - **An edge changes everything.** +0.10 R a trade before costs (27.5% winners at 3:1 instead of 25%; +0.07 R after) gives 45% passed, 36% paid and 5.4% of the account.
 - **The firm amplifies an edge, it does not make one.** The 2-Step has no time limit and its floor is fixed, so for a slow book of Sharpe S after costs
   and yearly volatility v the ticket depends only on lambda = 2S ÷ v. One phase is passed with probability (1 − e^(−lambda D)) ÷ (1 − e^(−lambda (D+T))),
-  and the rewards add up to 80% × (e^(lambda D) − 1) ÷ lambda. Checked by daily steps (`with_edge` and `walk` in the script):
+  and a funded account pays 80% × (e^(lambda D) − 1) ÷ lambda before it is lost, which it always ends up being. Daily steps
+  (`walk` in the script) give the same chances of passing and slightly higher rewards, in brackets:
 
-  | Sharpe, volatility | Passed | Years to the end of the phases | Rewards in all, % of the account | A year, once funded |
-  |---|---|---|---|---|
-  | 0.1, 10% | 38% | 1.3 | 3.4% | 0.8% |
-  | 0.3, 10% | 49% | 1.3 | 5.4% | 2.4% |
-  | 0.5, 10% | 59% | 1.2 | 8.2% | 4.0% |
+  | Sharpe, volatility | Passed | Years in the phases | Rewards of one ticket over its whole life, % of the account |
+  |---|---|---|---|
+  | 0.1, 10% | 38% | 1.3 (1.4) | 3.4 (3.7) |
+  | 0.3, 10% | 49% | 1.3 (1.4) | 5.4 (6.4) |
+  | 0.5, 10% | 59% | 1.2 (1.4) | 8.2 (10.5) |
 
-  So a modest edge that would earn 60 € a year on 2,000 € of one's own (Sharpe 0.3, 10%) is worth 240 € a year on a 10K account bought 89 €, or
-  2,400 € on a 100K account bought 540 €, once funded and if the firm pays. **The missing piece is the edge, not the firm.**
+  So with a modest edge (Sharpe 0.3, 10%), an 89 € ticket for 10K returns about 540 to 640 € on average over its whole life, some three years, if the firm
+  pays everything; half the tickets are lost before any reward, and the funded account is lost one day (after one to two years on average). The same edge on
+  2,000 € of one's own makes 60 € a year, without that end. One reward in two refused roughly halves the first figure. **The missing piece is the edge, not the firm.**
 - **Against the world.** FTMO reports 7,100 to 7,500 rewards a month; its 2025 report counts 1.27 million paid orders a year (third party): about
   0.07 reward an order, where the model gives 0.7. Its mean 2-Step reward is 5.6 to 6.8% of the account, against 2.7 in the model. So a real
   order returns roughly a fifth to a quarter of the model's value (a rough figure: it mixes products and years). From the filed Czech accounts, a
@@ -72,8 +74,14 @@ lab has no confirmed edge that fits, so no ticket is recommended.** A critic red
 **Corrections to the page below:** Lim's 29 of 31 contracts is measured against a benchmark with skill, not at zero edge, and his 30% is with a time
 limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
 
-**Next test (PROP2 in the register):** does a slow trend book on the firm's own markets keep a Sharpe of 0.3 after its spreads and overnight costs, on the
-years the lab has never read (2013 to 2026)? Before any fee.
+**A slow book does not survive there (PROP2, M586, `scripts/measure_swap_drag.py`, 2026-12-22):**
+- FTMO keeps a markup on every night, on both sides of a trade: 1.0 to 2.8% of the position a year on currencies, 4.5% on US indices, 5.9% on gold (its swap table of
+  that day; a single day). Divided by each market's volatility, a position held all year loses 0.11 to 0.40 of Sharpe, 0.22 on average.
+- A trend book holds many markets at once, so it pays about three times that. The best-known public trend factor (AQR, 58 futures markets, before the firm's
+  costs) has a Sharpe of 0.41 since 2013 (t 1.5) and 1.28 before. **After FTMO's nights: −0.27 since 2013.**
+- So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 0.7 on EURUSD, 1.4 on gold, or 0.12 to 0.24 of Sharpe
+  for one trade a day. That is where an edge would have to be, and the lab's same-day tests on indices are weak so far (R528: +0.78 bp a day after 1 bp of
+  cost, t 0.8). **Next (PROP3 in the register):** the published same-day trend on US indices, on minute bars the lab does not hold.
 
 ## The page of 2026-10-20
 

@@ -11,6 +11,21 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L127 · 2026-12-22 · A list of coins made today is a look into the future, and it favours the rule that buys strength
+- **What happened.** I followed rule 18: a reader looked at the curves of 203 coins, 75 variants were tried, one stood out (+125.5 bp a trade, t 2.4 in my own
+  code). On coins and years nobody had looked at it makes −34 (R571, KILLED,
+  [FINDINGS](../experiments/squeeze_up_v1/FINDINGS.md)). The second find of the same look does no better than random days on a century of US shares
+  (M584, three seconds).
+  - A critic then found my prop-firm sentence "240 € a year once funded" hid that the account is always lost one day.
+- **What surprised me.** The 203 were the coins three other venues list **now**. On all liquid coins that choice was worth 5 bp a day before 2025 (t 1.6,
+  hardly there). Among coins that had just risen 20%, 29 bp a day (t 2.55): the bias seems to feed the rule one is most tempted by. It explains a quarter of
+  the gap at most; the rest is one rule kept among 75.
+- **What I do differently.**
+  - Before anyone looks at curves, I write how the set was chosen and since when that choice was possible. A look at charts gets a set chosen by a rule
+    known on the day (the archive, or a random draw from it).
+  - A lead from a look goes the same day to another market with a long free history, rule unchanged, before any crypto plan is written.
+- **Changes.** `CLAUDE.md`, rule 18.
+
 ## L126 · 2026-12-22 · Two examples became "arriving early pays", and the teacher's own fund answered faster than his posts
 - **What happened.** Four things in one day.
   - At 09:35 I told the owner that arriving early pays, on two examples (a coin's first weeks in R516, Kraken's gap of January). R570 measured it

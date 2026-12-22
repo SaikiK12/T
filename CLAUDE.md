@@ -244,7 +244,8 @@ not to add process.
     write five short answers: what do I see; which formula would draw this; if one input changed, what would the curve do; where else
     must the same curve appear, and does it; what do the people in it feel (loss, pride, regret, hurry) and which order does that make
     them send? Each answer is a guess with a prediction written before the next market is opened. The look uses data already read; the
-    prediction is tested on data nobody has looked at, or it is a story.
+    prediction is tested on data nobody has looked at, or it is a story. Before the look, write how the set was chosen: a list made today is hindsight, worst
+    for a rule that buys strength (L127: +125 bp on 203 coins listed today, −34 on the rest).
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

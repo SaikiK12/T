@@ -293,3 +293,7 @@ F562,forecast,R571-pass,2026-12-22,"R571: a coin rising while its shorts pay, bo
 F563,forecast,R571-killed,2026-12-22,R571: verdict KILLED (below the seen size of 125.5 bp by the critical value),0.38,experiments/squeeze_up_v1/PREREG.md,,"51% if the truth is zero, 22% at half the seen size"
 F564,forecast,M584-break-pays,2026-12-22,M584: on US shares 1926-2026 the short after a calm-week market break has a positive mean net of 4 bp with t above 2,0.05,registry/methods.csv M584,,shares are known to bounce after short falls; the crypto count is 36 cases
 F565,resolve,M584-break-pays,2026-12-22,M584 read,,docs/reviews/open_questions.md,0,"854 cases 1926-2026: -14 bp net a trade, t -1.5; same as random days"
+F566,resolve,R571-pass,2026-12-22,R571 read,,experiments/squeeze_up_v1/FINDINGS.md,0,"pooled -34 bp, t -0.7"
+F567,resolve,R571-killed,2026-12-22,R571 read,,experiments/squeeze_up_v1/FINDINGS.md,1,3.5 standard errors below the size seen
+F568,forecast,M586-trend-net-0.3,2026-12-22,"M586: AQR time-series momentum factor since 2013, minus the holding cost measured on FTMO table, keeps a Sharpe of 0.3 or more",0.08,registry/methods.csv M586,,"Fermi before the read: holding costs about 0.25 of Sharpe a market, times 2 to 3 for a spread book"
+F569,resolve,M586-trend-net-0.3,2026-12-22,M586 read,,docs/archive/PROP_FIRMS.md,0,"factor 0.41 before costs since 2013 (t 1.5), -0.27 after the holding cost"
