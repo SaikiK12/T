@@ -242,6 +242,8 @@
     ouvertes ici : 10,3 pb par jour, et 1,66 % par mois de plus que détenir les pièces au même risque. Première stratégie du labo à petites pertes et rares gros
     gains qui passe. **Mais le gain s'use : 2,6 pb par jour depuis 2022 (0,51 € sur 2 000 €), et juin 2026 fait 80 % du gain depuis 2025.** Sur papier dès le 24-12 (R574),
     [fiche E](STRATEGY_BOOK.md). Le critère « 55 % de jours gagnants » du passage à l'argent réel l'écarte d'office : au propriétaire de dire s'il le garde pour cette forme.
+  - **Cette tendance dans une prop firm (PROP4, [page](archive/PROP_FIRMS.md)) :** à demi-taille, et si la moitié de l'avantage reste, un ticket FTMO de 89 € vaut +280 € si tout est payé,
+    +109 € si un paiement sur deux est refusé, −37 € si un refus ferme le compte ; sans avantage, +121, +25 et −54. C'est la firme qui décide, plus que la stratégie. Pas de ticket avant le papier.
   - **Psychologie (PSY1) : fermée à demi.** Les porteurs en gain échangent plus, ceux en perte non : la vente « en V » du papier n'est pas là (M591).
   - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
     fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un

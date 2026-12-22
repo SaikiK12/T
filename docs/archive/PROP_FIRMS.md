@@ -104,7 +104,7 @@ September 2026, all seen, the full-size book keeps 2.7 bp a day there (1.4 since
 
 - **Even with no edge the ticket is worth something if everything is paid:** gains are taken out, losses stop at the floor. The edge adds 160 to 400 € to that. What decides is whether the firm pays: with refusals
   that close the account, no line is worth it.
-- **A larger ticket scales it:** 540 € for 100K, same odds, about ten times the sums, and one chance in two or three of seeing nothing back at best.
+- **A larger ticket scales it:** 540 € for 100K, same odds, about ten times the sums, and at best one chance in two of getting nothing back.
 - **What this is not:** a yield. At half the edge, half to two thirds of the tickets give nothing, those that pay take two years, and a tenth of the tickets makes half of the money. A cut to four years of life takes 40% off.
   The seen days never show the book long on a crash like 12 March 2020: at its largest size it would lose the account that day. The size was picked on these same days.
 - **Two orders a day, every day, by hand or by robot** (allowed there). No ticket before the paper lane (R574) and the owner's word on the money gate.
