@@ -1,0 +1,306 @@
+"""Does a strategy that keeps learning beat one learned once? (DYN1, M600, 2026-12-22; read in docs/methods/adaptive_policy.md)
+
+usage: python scripts/learnability.py certify            the formula and the estimator on made-up edges of known life
+       python scripts/learnability.py panel --cache DIR  one file of closes, volumes and funding from data/ (about a minute)
+       python scripts/learnability.py days --cache DIR   static against dynamic on the 100 most traded coins, 2022-01 to 2026-09
+       python scripts/learnability.py hours --cache DIR  the same every hour on the 50 most traded coins
+       (add --placebo SEED to deal each day's or hour's returns to the coins at random: every rule must then earn nothing)
+
+Formula. An edge m moves: mean mbar, standard deviation tau, half-life H days, dm = -k (m - mbar) dt + tau sqrt(2k) dW with
+k = ln 2 / H. It is only seen through B results a day of standard deviation s. The best linear tracker (Kalman-Bucy) then knows,
+at best, the share  c(L) = 1 - (sqrt(1 + 2L) - 1) / L  of tau^2, with one number without unit,  L = B H (tau / s)^2 / ln 2.
+L small: learning follows noise, only mbar pays (understanding who pays). L large: the tracker knows the edge of the day.
+
+Model on the coins: each day, next return on the ranks of K signals (Fama and MacBeth; Lewellen 2015); the K slopes are the edges.
+Static: the mean slope of the days before 2022, never changed. Dynamic: exponentially weighted means of all past slopes, half-lives
+30, 90, 180 and 365 days (hours: 7, 30, 90 and 180 days), averaged, so no choice and no hindsight. Same signals, coins, book and cost."""
+import argparse
+import io
+import sys
+import zipfile
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+DAY = 86_400_000
+T0 = 1_577_836_800_000                                          # 2020-01-01
+N_DAYS = 2465                                                   # to 2026-09-30 included
+CUT = 731                                                       # 2022-01-01
+LIVES = (30, 90, 180, 365)
+FEE = 5e-4                                                      # taker, one side, share of the amount traded
+
+
+def captured(L):
+    return 1 - (np.sqrt(1 + 2 * L) - 1) / L
+
+
+def fit_edge(b, lives=(5, 10, 20, 40, 80, 160, 320, 640), ratio=np.geomspace(.01, 1, 21)):
+    """Likelihood of b = m + noise on a grid of half-life and tau/s (sd of b fixed at its own, mean at its own). Rows: series.
+    Returns the summed log-likelihood grid, whose maximum gives the pooled half-life and tau/s."""
+    b = np.atleast_2d(b)
+    z = (b - b.mean(1, keepdims=True)) / b.std(1, keepdims=True)
+    phi = 2.0 ** (-1 / np.array(lives, float))[:, None]
+    q = ratio[None, :] ** 2
+    tau2, s2 = q / (1 + q), 1 / (1 + q)
+    ll = np.zeros((len(lives), len(ratio)))
+    for y in z:
+        m, P = np.zeros_like(ll), np.broadcast_to(tau2, ll.shape).copy()
+        for v in y:
+            F = P + s2
+            e = v - m
+            ll -= .5 * (np.log(F) + e * e / F)
+            K = P / F
+            m, P = phi * (m + K * e), phi ** 2 * P * (1 - K) + (1 - phi ** 2) * tau2
+    i, j = np.unravel_index(ll.argmax(), ll.shape)
+    flat = (z.size * -.5)                                       # the same likelihood with no moving edge
+    return lives[i], ratio[j], ll[i, j] - flat, ll
+
+
+def certify():
+    rng = np.random.default_rng(1)
+    print("share of the moving edge a tracker knows: formula, then simulation (exact filter, 200,000 days)")
+    for H, r in ((20, .05), (90, .05), (90, .2), (365, .2), (365, .6)):
+        phi, n = 2 ** (-1 / H), 200_000
+        e, z = rng.normal(size=n) * r * np.sqrt(1 - phi ** 2), rng.normal(size=n)
+        m, P, x, num, den = 0., r * r, 0., 0., 0.
+        for t in range(n):
+            x = phi * x + e[t]
+            m, P = phi * m, phi ** 2 * P + (1 - phi ** 2) * r * r
+            num += (x - m) ** 2
+            den += x * x
+            K = P / (P + 1)
+            m, P = m + K * (x + z[t] - m), P * (1 - K)
+        L = H * r * r / np.log(2)
+        print(f"  half-life {H:3d} days, tau/s {r:.2f}, L {L:6.2f}:  {captured(L):.2f}  {1 - num / den:.2f}")
+    print("estimator on 14 made-up series of 1,734 days: true half-life and tau/s, then found (gain in log-likelihood)")
+    for H, r in ((80, .2), (20, .1), (320, .1), (80, 0.)):
+        phi = 2 ** (-1 / H)
+        x = np.zeros((14, 1734))
+        x[:, 0] = r * rng.normal(size=14)
+        for t in range(1, 1734):
+            x[:, t] = phi * x[:, t - 1] + r * np.sqrt(1 - phi ** 2) * rng.normal(size=14)
+        h, q, g, _ = fit_edge(x + rng.normal(size=x.shape))
+        print(f"  {H:3d} {r:.2f}  ->  {h:3d} {q:.2f} ({g:.1f})")
+
+
+def funding_rows(name):
+    """(settlement time in ms, rate) of one coin, from the lab's table or from Binance's monthly files; None if neither is held."""
+    import pandas as pd
+    f = ROOT / "data/fundingRate" / f"{name}.parquet"
+    if f.exists():
+        g = pd.read_parquet(f)
+        return g.t.to_numpy("int64"), g.rate.to_numpy(float)
+    files = sorted((ROOT / "data/fresh_funding/raw/data/futures/um/monthly/fundingRate" / name).glob("*.zip"))
+    if not files:
+        return None
+    g = pd.concat([pd.read_csv(io.BytesIO(zipfile.ZipFile(z).read(zipfile.ZipFile(z).namelist()[0]))) for z in files])
+    return g.calc_time.to_numpy("int64"), g.last_funding_rate.to_numpy(float)
+
+
+def one(path):
+    """Hourly closes and dollar volumes, and the funding paid in each hour (a settlement at 08:00 belongs to the hour that ends then)."""
+    import pandas as pd
+    d = pd.read_parquet(path, columns=["t", "close", "quote_volume"])
+    h = ((d.t.to_numpy("int64") - T0) // 3_600_000).astype(int)
+    ok = (h >= 0) & (h < N_DAYS * 24)
+    c, v, fund = np.full(N_DAYS * 24, np.nan), np.zeros(N_DAYS * 24), np.full(N_DAYS * 24, np.nan)
+    c[h[ok]], v[h[ok]] = d.close.to_numpy(float)[ok], d.quote_volume.to_numpy(float)[ok]
+    g = funding_rows(Path(path).stem)
+    if g is not None:
+        k = (g[0] + 60_000 - T0) // 3_600_000 - 1
+        use = (k >= 0) & (k < N_DAYS * 24)
+        fund = np.bincount(k[use].astype(int), g[1][use], N_DAYS * 24)
+    return Path(path).stem, c.astype("float32"), v.astype("float32"), fund.astype("float32")
+
+
+def panel(cache):
+    files = sorted((ROOT / "data/klines_1h").glob("*.parquet")) + sorted((ROOT / "data/klines_1h_fresh").glob("*.parquet"))
+    files = list({f.stem: f for f in files[::-1]}.values())
+    with ProcessPoolExecutor(4) as ex:
+        out = list(ex.map(one, map(str, files), chunksize=8))
+    for i, k in enumerate(("close", "volume", "funding"), 1):
+        np.save(cache / f"dyn_{k}.npy", np.array([o[i] for o in out]))
+    print(len(out), "coins;", sum(np.isfinite(o[3]).any() for o in out), "with funding")
+
+
+def load(cache, step):
+    """Closes, volumes and funding by hour (step 1) or by day (step 24: the last hour traded, sums)."""
+    c, v, f = (np.load(cache / f"dyn_{k}.npy") for k in ("close", "volume", "funding"))
+    if step == 1:
+        return c, v, f
+    c, v, f = (x.reshape(len(x), -1, step) for x in (c, v, f))
+    last = np.where(np.isfinite(c), np.arange(step), -1).max(2)
+    close = np.where(last >= 0, np.take_along_axis(c, np.maximum(last, 0)[..., None], 2)[..., 0], np.nan)
+    return close.astype(float), v.sum(2).astype(float), f.sum(2).astype(float)
+
+
+def back(x, n):
+    y = np.full_like(x, np.nan)
+    y[:, n:] = x[:, :-n]
+    return y
+
+
+def roll(x, n):
+    """Mean of the last n values, missing ones left out."""
+    ok = np.isfinite(x)
+    s, k = (np.cumsum(np.pad(z, ((0, 0), (1, 0))), 1, dtype=float) for z in (np.where(ok, x, 0), ok))
+    y = np.full(x.shape, np.nan, "float32")
+    d = k[:, n:] - k[:, :-n]
+    y[:, n - 1:] = np.where(d > 0, (s[:, n:] - s[:, :-n]) / np.maximum(d, 1), np.nan)
+    return y
+
+
+def top(x, n):
+    y = np.full_like(x, np.nan)
+    y[:, n - 1:] = np.nanmax(np.lib.stride_tricks.sliding_window_view(x, n, axis=1), -1)
+    return y
+
+
+def signals(c, v, fund, step):
+    p = np.log(c)
+    r = p - back(p, 1)
+    if step == 1:
+        s = {f"past {n} h": p - back(p, n) for n in (1, 2, 6, 24, 72)}
+        s["volatility 24 h"] = np.sqrt(roll(r * r, 24))
+        s["volume 1 h / 24 h"] = np.log(v + 1) - np.log(roll(v, 24) + 1)
+        s["funding 24 h"] = roll(fund, 24)
+        return s
+    s = {f"past {n} d": p - back(p, n) for n in (1, 3, 7, 14, 28, 56)}
+    m, q = roll(r, 28), roll(r * r, 28)
+    sd = np.sqrt(np.maximum(q - m * m, 1e-12))
+    s["volatility 28 d"] = sd
+    s["best day of 7"] = top(r, 7)
+    s["fall from 28 d high"] = p - top(p, 28)
+    s["volume 3 d / 28 d"] = np.log(roll(v, 3) + 1) - np.log(roll(v, 28) + 1)
+    s["size (volume)"] = np.log(roll(v, 28) + 1)
+    s["skew 28 d"] = (roll(r ** 3, 28) - 3 * m * q + 2 * m ** 3) / sd ** 3
+    s["funding 7 d"] = roll(fund, 7)
+    s["funding 7 d / 28 d"] = roll(fund, 7) - roll(fund, 28)
+    return s
+
+
+def ranks(x):
+    """Centred ranks (-0.5 to 0.5) down each column; a missing value sits at 0."""
+    ok = np.isfinite(x)
+    n = ok.sum(0)
+    o = np.where(ok, x, np.inf).argsort(0).argsort(0)
+    return np.where(ok, (o + .5) / np.maximum(n, 1) - .5, 0.).astype("float32")
+
+
+def ewma(b, life):
+    """Mean of the slopes known before each step: the slope of step t needs the return of step t + 1, so step t uses slopes to t - 1."""
+    k, out, num, den = .5 ** (1 / life), np.zeros_like(b), np.zeros(b.shape[0]), 0.
+    for t in range(1, b.shape[1]):
+        num, den = k * num + b[:, t - 1], k * den + 1
+        out[:, t] = num / den
+    return out
+
+
+def nw(x, lag=10):
+    e, n = x - x.mean(), x.size
+    s = e @ e / n + 2 * sum((1 - j / (lag + 1)) * (e[j:] @ e[:-j]) / n for j in range(1, lag + 1))
+    return x.mean() / np.sqrt(s / n)
+
+
+def book(X, m):
+    """Forecast of each coin from the slopes m, as centred ranks: half long, half short, one of capital in all."""
+    w = ranks(np.einsum("kit,kt->it", X, m))
+    return w / np.maximum(np.abs(w).sum(0), 1e-12)
+
+
+def spread(w, who, n):
+    """The same book by coin, so that its trades can be counted."""
+    z = np.zeros((n, w.shape[1]), "float32")
+    np.put_along_axis(z, who, w, 0)
+    return z
+
+
+def slopes(X, y):
+    """One regression across the coins at each step: returns, trimmed at 1% and 99%, on the signals' ranks, with a slight ridge."""
+    K, M, T = X.shape
+    lo, hi = np.quantile(y, (.01, .99), axis=0)
+    z = np.clip(y, lo, hi)
+    z = z - z.mean(0)
+    A = np.einsum("kit,lit->tkl", X, X) + 1e-3 * M * np.eye(K)
+    return np.linalg.solve(A, np.einsum("kit,it->tk", X, z)[..., None])[..., 0].T.astype(float)
+
+
+def study(cache, step, placebo):
+    import warnings
+    warnings.simplefilter("ignore")
+    np.seterr(all="ignore")
+    per, M, slow = 24 // step, {24: 100, 1: 50}[step], {24: 7, 1: 24}[step]
+    lives = {24: LIVES, 1: tuple(24 * h for h in (7, 30, 90, 180))}[step]
+    c, v, fund = load(cache, step)
+    N, T = c.shape
+    liquid = roll(v, 28 * per)
+    liquid[(np.cumsum(np.isfinite(c), 1) < 60 * per) | ~np.isfinite(c)] = -1
+    who = np.argpartition(-liquid, M - 1, 0)[:M]                                 # the M most traded, 60 days old, trading now
+    take = lambda x: np.take_along_axis(x, who, 0)
+    start = int(np.flatnonzero((take(liquid) > 0).sum(0) >= 30)[0])                 # from the first step with 30 of them
+    here = take(liquid) > 0
+    cut, end = CUT * per, T - 1
+    ret = np.nan_to_num(np.clip(np.roll(c, -1, 1) / c - 1, -.9, 3))                # a coin that stops trading keeps its last price
+    pay = np.nan_to_num(np.roll(fund, -1, 1))
+    X = np.array([ranks(np.where(here, take(x), np.nan)) for x in signals(c, v, fund, step).values()])
+    held = take(np.isfinite(fund)) & here
+    years = (np.datetime64("2020-01-01") + np.arange(T) // per).astype("datetime64[Y]").astype(int) + 1970
+    out = {}
+    for name, y, ok in (("next return", take(ret), here), ("next funding", take(pay), held))[:1 if step == 1 else 2]:
+        y = np.where(ok, y, 0).astype(float)
+        if placebo:
+            o = np.random.default_rng(placebo).random(y.shape).argsort(0)
+            y = np.take_along_axis(y, o, 0)
+        Z = np.where(ok, X, 0)
+        b = slopes(Z, y)
+        b[:, :start] = 0
+        pad = lambda f: np.hstack([np.zeros((len(b), start)), f])
+        rules = {"static": np.repeat(b[:, start:cut - 1].mean(1)[:, None], T, 1), "all the past": pad(ewma(b[:, start:], 1e12))}
+        fast = [pad(ewma(b[:, start:], h)) for h in lives]
+        rules |= {f"half-life {h // per} d": f for h, f in zip(lives, fast)} | {"dynamic": sum(fast) / len(fast)}
+        print(f"\n{name}, every {step} h: {M} coins, learned from {np.datetime64('2020-01-01') + start // per}, read {years[cut]} to {years[end]}")
+        for lab, z in (("before 2022", b[:, start:cut - 1]), ("after", b[:, cut:end])):
+            z = z[:, :z.shape[1] // per * per].reshape(len(z), -1, per).mean(2)             # the edges of a day
+            h, q, g, _ = fit_edge(z)
+            print(f"  slopes {lab}: half-life {h} d, tau/s of a day {q:.2f}, L {h * q * q / np.log(2):.2f}, share known at best {captured(h * q * q / np.log(2)):.0%} (gain in likelihood {g:.1f})")
+        a, e = b[:, start:cut - 1].mean(1), b[:, cut:end].mean(1)
+        print(f"  slopes with the same sign before and after: {(np.sign(a) == np.sign(e)).sum()} of {len(b)}, correlation {np.corrcoef(a, e)[0, 1]:+.2f}")
+        day = lambda x: x[cut:cut + (end - cut) // per * per].reshape(-1, per).sum(1)
+        yr = years[cut:cut + (end - cut) // per * per:per]
+        for k, m in rules.items():
+            w = spread(book(Z, m), who, N)
+            w7 = np.nan_to_num(roll(w, slow))
+            full = np.zeros((N, T))
+            np.put_along_axis(full, who, y, 0)
+            if not placebo:
+                full = ret if name == "next return" else pay                   # a slow book also holds coins that left the list
+            res = []
+            for z in (w, w7):
+                gross, turn = (z * full).sum(0), np.r_[0, np.abs(np.diff(z, axis=1)).sum(0)]
+                res += [day(gross), day(gross - FEE * turn), day(turn)]
+            out[name, k] = res
+            g, n, u, g7, n7, u7 = res
+            print(f"  {k:15s} gross {1e4 * g.mean():+7.2f} bp a day (t {nw(g):+.2f}), traded {u.mean():.2f}, net {1e4 * n.mean():+8.2f} | slow book gross {1e4 * g7.mean():+6.2f} "
+                  f"({nw(g7):+.2f}), traded {u7.mean():.2f}, net {1e4 * n7.mean():+7.2f} ({nw(n7):+.2f}) | gross by year", " ".join(f"{1e4 * g[yr == a].mean():+.1f}" for a in range(2022, 2027)))
+        w = book(Z, rules["static"])
+        x = (w * y).sum(0)[start:start + (cut - 1 - start) // per * per].reshape(-1, per).sum(1)
+        print(f"  static on the days it was learned on: {1e4 * x.mean():+.2f} bp a day (t {nw(x):+.2f})")
+        for j, lab in ((0, "gross"), (4, "slow book, net")):
+            z = out[name, "dynamic"][j] - out[name, "static"][j]
+            print(f"  dynamic minus static, {lab}: {1e4 * z.mean():+.2f} bp a day (t {nw(z):+.2f}); without its best year {1e4 * min(z[yr != a].mean() for a in range(2022, 2027)):+.2f}")
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser()
+    a.add_argument("do", choices=("certify", "panel", "days", "hours"))
+    a.add_argument("--cache", type=Path)
+    a.add_argument("--placebo", type=int, default=0, help="a seed; 0 reads the true returns")
+    a = a.parse_args()
+    if a.do == "certify":
+        certify()
+    elif a.do == "panel":
+        panel(a.cache)
+    else:
+        study(a.cache, 24 if a.do == "days" else 1, a.placebo)
