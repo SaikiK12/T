@@ -1,0 +1,62 @@
+name: Kiro radar (weekly venues, listings and funding-design monitor)
+# scripts/radar.py scan + report: new perp venues (DefiLlama, CoinGecko), new listings, funding-design and fee changes,
+# and live funding gaps on series no frozen lane reserves (research/discovery/radar/denylist.csv). Public endpoints
+# only: no key, no secret, no order. A monitor, not a lane: no round id, no decision. Single writer of
+# research/discovery/radar/, the only path it commits. It can only run once the owner merges PR #107, which brings
+# scripts/radar.py and this file to the default branch.
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kiro-radar-single-writer
+  cancel-in-progress: false
+jobs:
+  radar:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Checkout the default branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 50
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Install locked test environment
+        run: |
+          python -m pip install uv==0.12.23
+          uv venv --python 3.12.14 .venv
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+          uv pip install --require-hashes --python .venv/bin/python -r requirements-net.lock
+      - name: Scan and report
+        id: radar
+        run: |
+          set -euo pipefail
+          timeout 1320 .venv/bin/python scripts/radar.py scan --budget 900
+          .venv/bin/python scripts/radar.py report
+      - name: Commit the radar folder only
+        if: steps.radar.outcome == 'success'
+        env:
+          BR: ${{ github.event.repository.default_branch }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- research/discovery/radar/
+          if git diff --cached --quiet; then echo "no radar change"; exit 0; fi
+          git commit -q -m "Kiro radar: weekly scan ${GITHUB_RUN_ID}"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase --autostash origin "$BR" && git push -q origin "HEAD:$BR"; then
+              echo "pushed"; exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1

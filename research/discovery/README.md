@@ -4,6 +4,13 @@ Engineering workbench, 2026-11-03. No market fit, forecast result, PnL or
 prospective observation. This note is a design and source receipt, not a frozen
 market experiment or another method queue.
 
+**Radar (added 2026-12-22):** [radar/](radar/README.md) is a weekly monitor
+(`scripts/radar.py`, `.github/workflows/kiro-radar.yml`) for new perp venues,
+new listings, funding-design and fee changes, and live funding gaps on series
+that no frozen forward lane reserves ([denylist](radar/denylist.csv)). It
+registers no lane. Its dated reports are `radar/<YYYY-MM-DD>.md`; the workflow
+runs only after the owner merges PR #107.
+
 ## What remains discoverable
 
 The [canonical global edge map](../../docs/EDGE_MAP.md) places all methods and
