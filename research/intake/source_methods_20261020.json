@@ -17663,6 +17663,267 @@
         }
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "AE-SQRT-IMPACT",
+      "parent_claim_id": "AE-20261222",
+      "title": "Square-root impact (Toth et al.; Donier-Bonart) at the owner's sizes on thin Kraken books",
+      "method_type": "source_refinement",
+      "hypothesis": "Square-root impact (Toth et al.; Donier-Bonart) at the owner's sizes on thin Kraken books (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M006; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "Same law as M006 (R262 on liquid books); the Kraken capacity version is M1240",
+      "status": "partial",
+      "required_inputs": [
+        "See live queue row M006."
+      ],
+      "blockers": [
+        "The queue row M006 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1240; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-16.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-CARRY-CRASH-BTC",
+      "parent_claim_id": "AE-20261222",
+      "title": "High carry predicts crashes and negative skew (Brunnermeier-Nagel-Pedersen)",
+      "method_type": "source_refinement",
+      "hypothesis": "High carry predicts crashes and negative skew (Brunnermeier-Nagel-Pedersen) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M136; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "R207 NULL for BTC; lab carry series skew positive in 2026 (no stress day in window)",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M136."
+      ],
+      "blockers": [
+        "The queue row M136 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1237; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-11.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-UPDAY-FUNDING",
+      "parent_claim_id": "AE-20261222",
+      "title": "Leverage demand after rallies widens funding gaps (Makarov-Schoar; HMRW)",
+      "method_type": "source_refinement",
+      "hypothesis": "Leverage demand after rallies widens funding gaps (Makarov-Schoar; HMRW) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M295; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "R297 NULL as a gate on up-day funding; gap level after rallies is M1234",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M295."
+      ],
+      "blockers": [
+        "The queue row M295 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1234; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-21.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-WASH-UNIVERSE",
+      "parent_claim_id": "AE-20261222",
+      "title": "Wash trading inflates reported volume on unregulated venues (Cong et al.)",
+      "method_type": "source_refinement",
+      "hypothesis": "Wash trading inflates reported volume on unregulated venues (Cong et al.) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M168; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "M168 is the universe rule; the screen is M1235",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M168."
+      ],
+      "blockers": [
+        "The queue row M168 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1235; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-23.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-HEDGER-PRESSURE",
+      "parent_claim_id": "AE-20261222",
+      "title": "Speculators profit at hedgers' expense (Moskowitz-Ooi-Pedersen)",
+      "method_type": "source_refinement",
+      "hypothesis": "Speculators profit at hedgers' expense (Moskowitz-Ooi-Pedersen) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M220; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "COT version blocked; KRAKENWHY tested the Kraken account version (few large shorts pay)",
+      "status": "blocked",
+      "required_inputs": [
+        "See live queue row M220."
+      ],
+      "blockers": [
+        "The queue row M220 states what is missing."
+      ],
+      "next_action": "Follow live queue row M220; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-12.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-SLOW-MAKER-SNIPED",
+      "parent_claim_id": "AE-20261222",
+      "title": "A slow maker is the stale quote (Budish-Cramton-Shim; Glosten-Milgrom)",
+      "method_type": "source_refinement",
+      "hypothesis": "A slow maker is the stale quote (Budish-Cramton-Shim; Glosten-Milgrom) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M1002; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "R700/R702 measured adverse markouts above the half-spread",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M1002."
+      ],
+      "blockers": [
+        "The queue row M1002 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1236; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-15.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-CLAMP-BAND",
+      "parent_claim_id": "AE-20261222",
+      "title": "HMRW clamp band: funding pinned at iota while the premium is inside [iota - gamma, iota + gamma]",
+      "method_type": "source_refinement",
+      "hypothesis": "HMRW clamp band: funding pinned at iota while the premium is inside [iota - gamma, iota + gamma] (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M920; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "R620 Orderly clamp gap is forward; the HL floor share is M1230",
+      "status": "forward",
+      "required_inputs": [
+        "See live queue row M920."
+      ],
+      "blockers": [
+        "The queue row M920 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1230; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-04.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-ADAPTIVE-DECAY",
+      "parent_claim_id": "AE-20261222",
+      "title": "Strategies wax and wane (Lo AMH); post-publication decay largest where arbitrage is cheap (McLean-Pontiff)",
+      "method_type": "source_refinement",
+      "hypothesis": "Strategies wax and wane (Lo AMH); post-publication decay largest where arbitrage is cheap (McLean-Pontiff) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M600; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "DYN1 measured relearning; cost-sorted decay is M1232",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M600."
+      ],
+      "blockers": [
+        "The queue row M600 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1232; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-07.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AE-SLOW-CAPITAL",
+      "parent_claim_id": "AE-20261222",
+      "title": "Slow-moving capital: gaps reopen after capital shocks and decay as capital returns (Duffie; Mitchell-Pedersen-Pulvino)",
+      "method_type": "source_refinement",
+      "hypothesis": "Slow-moving capital: gaps reopen after capital shocks and decay as capital returns (Duffie; Mitchell-Pedersen-Pulvino) (ATLAS-E method atlas 2026-12-22; read scopes in the card).",
+      "testable_rule": "See live queue row M578; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "No new project strategy test in this intake; descriptive checks only (scripts/atlas_econ_checks.py, docs/reviews/method_atlas_econ_20261222.md).",
+      "unrun_scope": "POSTSTRESS and EDGESURVIVAL (wave 5) test the post-stress version",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M578."
+      ],
+      "blockers": [
+        "The queue row M578 states what is missing."
+      ],
+      "next_action": "Follow live queue row M578; any test needs its own frozen PREREG, power and costs at 1x/2x/3x.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_econ_20261222/SRC1222E-01.md",
+          "label": "ATLAS-E intake card, 2026-12-22"
+        },
+        {
+          "path": "docs/reviews/method_atlas_econ_20261222.md",
+          "label": "Method atlas, economic schools, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
     }
   ],
   "sources": [

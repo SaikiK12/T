@@ -113,10 +113,10 @@ class CarrySkew(unittest.TestCase):
         rng = np.random.default_rng(7)
         dates = pd.date_range("2026-01-01", "2026-12-31").strftime("%Y-%m-%d")
         rows = []
-        for pair, crash in (("a>b", -200.0), ("c>d", 0.0)):
+        for pair, crash, fund in (("a>b", -200.0, 5.0), ("c>d", 0.0, 3.0)):
             g = rng.normal(5, 2, len(dates))
             g[100] += crash
-            rows.append(pd.DataFrame({"pair": pair, "date": dates, "held": 1, "funding_bp": 5.0, "gross_bp": g,
+            rows.append(pd.DataFrame({"pair": pair, "date": dates, "held": 1, "funding_bp": fund, "gross_bp": g,
                                       "net1_bp": g, "net2_bp": g, "net3_bp": g}))
         with tempfile.TemporaryDirectory() as td:
             p = Path(td) / "pd.csv"
