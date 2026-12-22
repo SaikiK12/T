@@ -338,3 +338,65 @@ Formula checks: day/hour alignment holds (t is an open time on the hour; a bar e
 - Transfer latency and ADL are not modelled.
 
 **Not checked:** venue maintenance tables, the raw Kraken trades behind the BIO print, the transfer process, and HL's ADL rules.
+
+## Critic: R521
+
+CRITIC 6 on R521 look 1 (scratch: /tmp/claude-0/s/502728273239/scratchpad/crit6/: recompute.py, stats.py, checks.py). Nothing written under /home/user/T.
+
+BLOCKING
+1. "The FAIL itself comes from an assumed charge ... the same rule would have said NOT YET (t 0.13)." My run with the 42 defaulted legs at 9.95 bp: fund mean +0.057, NW t 0.13; with only the 40 inherit legs: +0.039. This counterfactual is computed after the verdict, on the same window. The verdict is FAIL and the PREREG says it is final. (stats.py)
+2. "and it failed one time in three" / "The FAIL is weak evidence about the gap." The one-in-three comes from r521cal2's simulation in which all 236 windows pay a fresh 21 bp opening. The page's own best estimate is 9.95 bp, and at that cost the same simulation gives PASS 0.17, FAIL 0.14, NOT YET 0.69 at 30 days (checks.py). The page leaves that row out.
+3. "At its historical level the pair pays about what cash pays" and "Only leverage could lift it above cash." R519's book held 12.21 of 20 pairs on average (61% fill); the forward book holds 20 always. Scaling funding by 20/held (linear, assumed) gives 2.83 bp a day, against the page's 1.65; by year 4.91, 3.28, 1.66, 2.09 (2023 to 2026). Fill is never mentioned. The 1.21 cash figure is the 2026-12-18 bill, compared with 2023-2026 averages, not year-matched. (checks.py)
+4. "Not blind. ... The rule was frozen a month before." docs/reviews/room_20261215/critic_r527.md:41 reports fund at -0.49 bp a day on all 23 Deribit days, with 11-23 at -20.3 bp, the same first day as this read. A critic had seen 23 of these 30 days on 12-15. Freezing the rule does not blind the researcher. The page should say this window was partly seen, so it is not a clean forward test.
+
+SHOULD FIX
+5. "53% of all the costs of the 30 days." Defaulted legs are 42, not 40: the 40 inherit legs of the 11-22 late decision, plus 2 exit legs of 12-18 (charged in the 12-19 row, 2.45 bp). Their share is 22.05 / 39.46 = 56%. The page also omits the cause of the missing records: the late decision (DEVIATIONS.md, 2026-11-23). (recompute.py)
+6. "R520 goes on at no cost." The same 21 bp day-1 default sits inside R520's net_book: 21/90 = 0.23 bp a day in its mean. DEVIATIONS.md says the default biases R520 against the lane. This is not "no cost."
+7. "The Kraken lane (R510) recorded 38 of its 40 opening legs, so its PASS does not lean on this default." Not checked here, and unsupported in this page.
+8. "The plan's power was wrong, and I should have seen it." The 0.67 reproduces: my no-opening rows are 0.65 at 30 days and 0.77 at 45 days, against 0.73 for the PREREG (different sample: 1224 against 1272 days). The PREREG was right for its design. Its gap was not modelling an opening. Say that.
+9. "Two facts stand beside the word FAIL" and "The FAIL is weak evidence." These turn a final FAIL into a provisional one. Keep the verdict and the caveats apart.
+10. "What could invalidate this" omits the two defaulted exit legs, the critic overlap (point 4), and the late-day deviation.
+
+MINOR
+11. Skew does not reproduce. pandas skew gives fund -4.34 (page -4.12), cost 5.10 (4.84), funding -1.69 (-1.61), net -0.09 (-0.08).
+12. "bp of two-leg capital" is never defined. The code divides by 40 leg-sides, so each leg is 1/40 of capital. This is consistent with 21.0 bp on day 1, but the label is unexplained. Scale is checked only by magnitude (r519 funding/40 and journal funding both about 1-2 bp a day).
+
+Reproduced (recompute.py, stats.py): fund_book mean -0.330, NW t -0.442, cum -0.099%, 19/30 positive; net_book -0.109, t -0.055, cum -0.033%, 14/30; net with costs doubled -1.424, t -0.612; funding 0.986, t 4.40; cost 1.315, cum 0.395%; price+fill 0.221, t 0.133; worst and best days match. Day 1 cost = 840/40 = 21.00 bp exactly, which is 53.2% of 39.46 bp of costs. Recorded legs: Deribit 11.17 bp with fee (raw 7.67), n=35; Hyperliquid 8.72 with fee (raw 4.22), n=35; mean 9.946, n=70. The ten-day block means match the page. The five input hashes match the PREREG. Opening on day 1 is right in magnitude: net_book adds back 7 bp per leg and subtracts the measured or 21 bp cost, so nothing is double counted in the live series. In the simulation, the 21 bp is added on top of the window's day-0 flat cost (about 0.3 bp on average), a small double count.
+
+Not checked: the R510 journal; the Deribit 3.5 and Hyperliquid 4.5 fee values against their sources; how cost_bp_1000 is built; cash by year; the R520 90-day look itself; the exact overlap of critic_r527 beyond its first day; the F013 and F554 forecast rows (grep only). I re-implemented the frozen decision rule rather than importing it. I read no market data after 2026-09-30 and no paper_ledger or reserved files.
+
+## Critic: R523
+
+CRITIC 7 REPORT: R523 look 2 (scratch: /tmp/claude-0/s/502728273239/scratchpad/crit7/; scripts recompute.py, stats1-3.py). I rebuilt both lanes from the journal CSVs with my own code, NW Bartlett lag 5. My R509 net_book uses the R512 formula with fees Kraken 5, HL 4.5 bp (R509's own series file was not read). It reproduces the page to two decimals.
+
+BLOCKING
+1. Cash and euro figures. FINDINGS: "against 0.24 € for cash" and "The excess over cash is not established (t 0.66)". The 1.21 bp bar is FRED DGS3MO, a USD T-bill. docs/reviews/yields_20261203.md:6-11 says "It is a USD T-bill; the € columns assume parity". Euro bars: €STR 2.447% gives 0.67 bp/day (0.13 €), excess 1.47 bp, t 1.04. Livret A gives 0.47 bp (0.09 €), excess 1.67 bp, t 1.19. The conclusion "not established" survives, but the figure is the wrong currency. The archive 12-15 addendum point 3 caps stake 1 at min($2,000, €2,000 at the day's rate). "On 2,000 €" is above that cap whenever EUR/USD > 1. I could not check the FX rate. Command: crit7/stats3.py, nw_t(net_b − r/365).
+2. The asymmetric window. FINDINGS: "The window's start flatters it: … the page gives both." It does not give the variants that matter. Look 2 t (mean bp), recomputed:
+   - page (Kraken out, Deribit in at 21 assumed): 3.10 (1.72)
+   - both in, page's costs (Kraken 17.54 measured, Deribit 21): 1.85 (1.43)
+   - both in, Deribit at its recorded average 10.9 and Kraken at its own opening 17.5: 2.49 (1.60)
+   - both in, each at its recorded average (Kraken 22.0, Deribit 10.9): 2.18 (1.52)
+   - neither opening charged: 4.91 (2.07)
+   Charging both real openings is the fair treatment. Every version that does it gives t below 3.0, so NO EARLY PASS. The PASS exists only because the window excludes a measured cost and includes an assumed one. The 21 bp is assumed: all 40 Deribit opening legs are unrecorded (dhl book_fills). Recorded Deribit legs average 10.9 bp including the 3.5 fee. The page must say this, and must not say "It sits on its bar because one cost falls outside its window" without the table. Command: crit7/stats2.py.
+3. "R510 had already released it (stake 1)" (FINDINGS; archive §2). I verified R510's look 1 on its first 30 days (11-20 to 12-19): fund mean 3.66 bp, t 4.54, cum net 1.19%, PASS by its rule. The archive (12-09 point 4) says R510's PASS needs the owner's access first (PREREG line 49, not read by me). "Released" should read "passed; awaiting owner access".
+
+SHOULD FIX
+4. The Harvey floor is not stated. At look 2 (t 3.10, df 29, SD-MBF), the floor is 7.5% at π 0.44, 12.9% at π 0.30 and 20% at π 0.20. Archive 11-26c requires under 10% under all three priors, so R523 is blocked at π 0.3. Command: crit7/stats3.py floor snippet.
+5. archive december_decision §2 carries "- **Read on 2026-12-22: R523 PASS at look 2**" inside a document headed "decided before any read". Post-read lines must be dated as an addendum.
+
+MINOR
+6. "All of it is Kraken + Hyperliquid": the Kraken half alone is 1.89 (t 4.70), more than the combined 1.72, with Deribit at −0.16. Say "more than all of it". Kraken alone has a higher t than the combined.
+7. The −0.05 correlation is on fund_book (funding net of measured cost), not "funding only".
+8. Cash 1.21 bp is pre-tax, while the archive mapping is after tax. Say so.
+
+VERIFIED
+- Table: fund 1.72, t 3.10, cum +0.52%, 27 positive, worst −7.9, best +5.3, skew −2.12. Net 2.14, t 1.52, +0.64%, 18 positive, −23.7 / +21.5, skew −0.34. Doubled cost 1.24, t 0.79, +0.37%. Kraken half 1.89, t 4.70, 29 positive. Deribit half −0.16, t −0.44, 19 positive. Correlations −0.05 and 0.59. Decades 1.24, 4.96, 0.21.
+- Look 1 at 20 days (last 12-12): fund t 2.55, so NOT YET is correct.
+- Kill switch: Kraken cum min +0.04%, Deribit cum min −0.41% (11-30). Neither reached −3%.
+- Kraken opening 11-20, 17.54 bp of its capital, 20 tickets, 0 missing, outside the window.
+- "27 of the 30 days R510 had already read": true. R510's look 1 covers 11-20 to 12-19, sharing 11-23 to 12-19 (27 days). 12-20 to 12-22 were not read.
+- Euro arithmetic: 1 bp on 2,000 = 0.20; 2.14 bp gives 0.43 €; 1.84 gives 0.37 €; 1.21 gives 0.24 €. The arithmetic is right; only the currency is wrong (item 1).
+- Mapping: "a stake on Kraken + Hyperliquid only" and "no second stake" match §2 and the 12-15 addendum.
+
+NOT CHECKED
+R521 FAIL; R527 PASS; F011 resolution; R510 PREREG line 49; the FX rate; the 12-18 bill rate; the look-2 registry row; the JSON reproduce output; lab/stats.newey_west_t (I used my own NW); the test file; scripts/read_combined_gap_fast.py itself (I did not import it). Only the two permitted journals were opened, rows up to 12-22. paper_ledger and reserved data were not opened.

@@ -39,7 +39,8 @@
 | **R521** (about 12-22 / 01-06): Deribit+HL, fund_book, fast | NW t ≥ 2.5, cumulative net > 0 | **No stake on this pass alone.** Funding-only reads exclude the price legs, which took the 2026 net to about 0. Wait for R520's 90-day look | Nothing changes |
 | **R509, R512, R520, R524** full looks (90 and 180 scored days, February to May 2027) | per PREREG | Scale decisions, at the bar of §1 | A FAIL of R509 or its kill switch ends any Kraken stake |
 
-- **Read on 2026-12-22: R523 PASS at look 2** (`experiments/gap_combo_fast/FINDINGS.md`). R510 had already released stake 1; no second stake.
+- *(Added on 2026-12-22, after the read; the mapping above is unchanged.)* R523 PASS at look 2 (`experiments/gap_combo_fast/FINDINGS.md`).
+  R510 had already passed; no second stake.
 - **If R523 or R527 passes before R510 decides,** the stake is proposed then, at the same size. R510 is not waited
   for; the three are correlated reads of the same Kraken book.
 

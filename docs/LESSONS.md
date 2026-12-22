@@ -15,12 +15,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **What happened.** R521 (Deribit + Hyperliquid, 30 forward days) read FAIL: funding net of costs −0.33 bp a day
   ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Half of the 30 days' costs is one number, 21.0 bp on day 1: the 40 opening
   legs had no recorded price and took the code's default of 21 bp. At the measured average (9.95) the rule would have said NOT YET.
+- **It was written down.** The lane's own DEVIATIONS had noted that bias on 23 November; nobody had redone the power with it.
 - **What surprised me.** The plan promised a power of 0.67. It had slid 30-day windows over a book already open, so no window paid an
   opening. With the charge the code really applied, the power is 0.03 and a false FAIL comes one time in three. I had checked the
   code's decision and never the state in which it starts.
 - **The same omission passed its neighbour.** R523, read a minute later, combines this lane with Kraken + Hyperliquid and reads PASS at t
   3.10 for a bar of 3.0 ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)). Kraken's opening (17.5 bp) fell three days before the
   common window. Charged, t is 1.85 and the rule says NO EARLY PASS. One forgotten cost decided two verdicts, in opposite directions.
+- **What the critic saw and I had not.** I wrote "at its historical level the pair pays about cash". The historical book filled 12 of its
+  20 slots, the forward one all 20: per full slot, funding fell from 2.70 to 0.99 bp a day. A level is compared per unit of what is held.
 - **Also.** The two lanes' correlation is −0.05 on funding, as planned, and 0.59 on the net: the price legs share Hyperliquid.
 - **Also.** Card A2 said the pair's 2026 net was "about 0". Both saved series say 1.10 to 1.18 bp a day, about cash. The sentence had
   passed through four pages since 25 November, each quoting the last.

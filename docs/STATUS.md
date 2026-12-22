@@ -272,11 +272,12 @@
   07 h 07, 10 h 37, 14 h 07, 17 h 37, 21 h 07, heure de Paris), à la demande du propriétaire.
   - **Les deux lectures du 22-12 au matin :**
     - **R521, Deribit + Hyperliquid : ÉCHEC** ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Net −0,11 pb par jour ; le
-      financement seul fait 0,99, sous le cash (1,21). L'échec lui-même tient aux 40 jambes d'ouverture, sans prix relevé, comptées
-      21 pb par défaut ; à leur coût moyen mesuré, la règle disait « pas encore ».
+      financement seul fait 0,99, sous le cash (1,21). À cases égales, le financement vaut moins de la
+      moitié de son niveau de janvier à septembre 2026 (2,11). Avec des frais d'ouverture mesurés au lieu d'un défaut, la règle disait « pas encore », jamais
+      « réussi ».
     - **R523, Kraken et Deribit combinés : RÉUSSI** ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)), mais tout vient de Kraken, sur
       27 jours déjà lus par R510. L'ouverture du livre Kraken tombe hors de sa fenêtre ; comptée, la règle ne passerait pas.
-    - **Rien ne change pour la mise 1,** déjà libérée par R510, sur Kraken + Hyperliquid seulement.
+    - **Rien ne change pour la mise 1,** que R510 a ouverte, sur Kraken + Hyperliquid seulement : elle attend l'accès du propriétaire aux dérivés de Kraken.
   - **Ce que Kiro a tranché au 22-12** (lu dans ses pages, non refait par moi) : portage sur toutes les paires de plateformes, nul sur
     septembre-novembre 2026 (R600) ; achat au comptant et vente du perpétuel, nul (R601) ; levier, aucun gain (R602) ; liquidations
     forcées, heure du fixing des ETF, avance d'une plateforme sur l'autre, ordres passifs : nuls (R650-R652, R700, R701) ; annonces
