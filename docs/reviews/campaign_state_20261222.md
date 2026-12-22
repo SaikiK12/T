@@ -120,11 +120,24 @@ Every number is per day, in bp of the stake. Cash is 1.13 and the stake's bar is
 | Yield on margin | +0.58 on a 2k€ stake (Kraken 4.25% on the Kraken half); +0.95 above $10k (Hyperliquid portfolio margin 2.7% on the other half) | Terms PARTLY verified ([EEA yield](eea_yield_20261222.md)) | Counterparty; the yield stops counting as collateral | Does Kraken Auto Earn USDC back futures while earning? |
 | House vault (LLP or HLP) at most 20% of the stake per venue | about 1.9 on the vault part (0.7–0.9 over cash) | Repro + measured drain hazard ([vault hazard](vault_hazard_20261222.md)) | A drain: 1-in-20-year loss 8.9% (6–36%); 1-in-100-year loss the whole deposit | Access and lock terms. HLP shares venue risk with the carry's Hyperliquid leg; LLP does not |
 
-As a rough sum for a 2k€ stake (80% carry, 20% LLP): about 2.6 + 0.5 + 0.4 ≈ 3.5 bp/day, or about 12–13% a year
-(about 250 € a year, against about 80 € for cash).
-- This is in-sample and early-forward arithmetic, not a forecast.
-- The carry part rests on 30 forward days and a shrinking gap. R509's look 1 (about 2027-02-17) and the 180-day
-  looks decide.
+**Corrected 2026-12-22 evening, after [truth math](truth_math_20261222.md) and [who pays](kraken_who_pays_20261222.md).**
+
+The first version of this synthesis summed in-sample levels: about 3.5 bp/day, about 250 € a year on 2k€. That is
+too optimistic, for two measured reasons:
+- **Carry results keep about 18% of their in-sample effect on new data** (β 0.18, 95% CI 0.05–0.30, over 11 carry
+  pairs from the lab's own record). That is not the 50% the lab assumed. R510's look 1 did better (0.60).
+  - Combining the two gives R509 an expected **1.81 ± 0.68 bp/day**: +0.68 over cash, +0.29 over the stake's bar.
+  - Its frozen test passes with probability 0.08 at 90 days and 0.17 at 180 days.
+- **Kraken's share of the gap** on the coins the carry picks fell from 12.2 bp/day (January) to 2.9 (September),
+  close to the level where only Hyperliquid's floor is left.
+
+Honest sum for 2k€ (80% carry, 20% LLP), in bp/day of the stake:
+- carry 0.8 × 1.81 = 1.45;
+- yield on the Kraken margin about 0.46;
+- the LLP part about 0.39 after the drain hazard.
+
+That is **about 2.3 bp/day, about 8% a year, about 170 € a year against about 80 € for cash**. The range is wide
+(carry 0.4–2.0 bp/day), and there are tail risks: a vault drain, a liquidation, a venue failure.
 
 ## 2. Ranked queue for the next session
 
