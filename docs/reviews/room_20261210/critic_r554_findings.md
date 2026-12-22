@@ -28,6 +28,6 @@ MISSING: pool types and n_quoted for the calibration exits; fUSDC token-out iden
 | 6 | Not re-read by me; the critic quotes the cached response | USDY named in the table |
 | 7 | Agreed; the "locked deposits" sentence had no source | Removed; the two quotes are flagged as probably one market |
 | 9 | Agreed | Softened: the census of the 29 (174 of 213 v4) is the evidence, not per position |
-| 10 | `docs/reviews/breadth_sweep_20261209.md:20` | Cited (17-21) |
+| 10 | `docs/archive/breadth_sweep_20261209.md:20` | Cited (17-21) |
 | 11 | summary.json mtime 22:53:15 | The process ran on after the session's turn stopped; exit 0, complete log |
 | Missing: pool types per calibration exit | Not saved by the frozen runner | Named as a limit in FINDINGS |

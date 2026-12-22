@@ -1,4 +1,4 @@
-"""Legs for the delisting-notice short (E03, docs/OLD_SESSION_EDGES.md S2) from the Binance delisting catalog
+"""Legs for the delisting-notice short (E03, docs/archive/OLD_SESSION_EDGES.md S2) from the Binance delisting catalog
 (data/recorders/notices/binance_delisting.csv, scripts/record_notices.py) and the articles' plain text
 (data/recorders/notices/articles/<id>.txt, scripts/fetch_notice_bodies.py). No price is read.
 

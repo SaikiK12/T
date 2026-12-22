@@ -1,0 +1,17 @@
+{
+ "rid": "R700",
+ "verdict": "NULL",
+ "prereg_sha256": "55249c4a976529caf1d65d4e5236ace907cd97f56a1c00907aa0e252587b1907",
+ "impl": "e18dd31088ae",
+ "selection_sha256_12": "cd7f9fa38ab8",
+ "selected": [],
+ "validation": {},
+ "holdout": {},
+ "best_fee0_decided_discovery": {
+  "name": "L2.0_none_taker120_strict_through",
+  "mean_gross_fee0": -1.9386,
+  "t_fee0": -22.3403,
+  "fills": 79632
+ },
+ "written_utc": "2026-12-22T04:03:44Z"
+}

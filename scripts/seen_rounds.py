@@ -11,7 +11,7 @@ that name every one of those terms, ranked by how often: reflections and decompo
 R533 design missed `reflection_20261125_decay.md` that way (self-review 5).
 
 usage: python scripts/seen_rounds.py --venues kraken,hyperliquid --start 2026-10-01 --end 2026-11-17 [--all]
-       python scripts/seen_rounds.py --pages kraken,hyperliquid,dispersion [--top 15]
+       python scripts/seen_rounds.py --pages kraken hyperliquid dispersion [--top 15]
 """
 import argparse
 import csv
@@ -66,15 +66,21 @@ def main():
     ap.add_argument("--venues")
     ap.add_argument("--start")
     ap.add_argument("--end")
-    ap.add_argument("--pages", help="comma-separated terms a written page must all name")
+    ap.add_argument("--pages", nargs="+", help="terms a written page must all name, separated by commas or spaces")
     ap.add_argument("--top", type=int, default=15)
     ap.add_argument("--all", action="store_true", help="also list rounds with no overlapping date range")
     a = ap.parse_args()
     if a.pages:
-        for path, n in pages(a.pages.split(","), top=a.top):
+        terms = [w for x in a.pages for w in x.split(",") if w]
+        found = pages(terms, top=a.top)
+        if not found:
+            print(f"no page names all of {terms}: try fewer terms")
+        for path, n in found:
             print(f"{n:4d}  {path}")
         if not a.venues:
             return
+    elif not a.venues:
+        ap.error("give --venues, --pages or both")
     with open(ROOT / "registry" / "rounds.csv", newline="") as f:
         rows = list(csv.DictReader(f))
     for x in scan(rows, a.venues.split(","), a.start, a.end):

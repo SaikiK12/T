@@ -1,0 +1,70 @@
+{
+"folder": "data/onetrading",
+"source": "docs.onetrading.com public API: settled funding, mark; contracts listed 2026-01",
+"script": "scripts/measure_onex_gap.py",
+"recorded_utc": "2026-12-22T06:38:33Z",
+"excluded": [],
+"files": 10,
+"bytes": 362063,
+"combined_sha256": "c17ca9f5372f75471a6b0e8f42618ff8d71be441170c7489b0ce8859d3cc4efb",
+"subfolders": {
+"funding": {
+"files": 10,
+"bytes": 362063
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "funding/ADA.parquet",
+"bytes": 39129,
+"sha256": "8a76518f086e13eab1b30e0cf8ab8a3d2162a10ee130ab58e08e423a6969a6f8"
+},
+{
+"path": "funding/BTC.parquet",
+"bytes": 37440,
+"sha256": "256587c2a3b02d07e1f2cefb6373b081832be5c8341fbbaa75709770b3bf5eb6"
+},
+{
+"path": "funding/DOGE.parquet",
+"bytes": 36498,
+"sha256": "319da39306e0ef50ac645ef461a2c2a1908c5b1d765d23fd6877613be08c3226"
+},
+{
+"path": "funding/ETH.parquet",
+"bytes": 36483,
+"sha256": "589038c8e73ff114d662d883a7c3b58ff206b2c6f8a522e9ac07b535b8430b08"
+},
+{
+"path": "funding/LINK.parquet",
+"bytes": 34495,
+"sha256": "776d984f0a24a764c6855da98f025a36a021c07c8a775aabacec74bf71b073ac"
+},
+{
+"path": "funding/LTC.parquet",
+"bytes": 32268,
+"sha256": "45b046a6dee6c83f3242f578091825ddb4151f059477074f7336ef2e54c568d1"
+},
+{
+"path": "funding/SOL.parquet",
+"bytes": 36880,
+"sha256": "e0287b5e70c3109a480fba75c2269503e3f7bf275e103e607119cd16666f8231"
+},
+{
+"path": "funding/SUI.parquet",
+"bytes": 37403,
+"sha256": "b62ceca094f2907a887a361158827cad5d7d16e7d12e85714671942413a72321"
+},
+{
+"path": "funding/TAO.parquet",
+"bytes": 35325,
+"sha256": "37ec0b8825082e084e0c1fd0d1840d1e8a5da9a96bc0619c1ef4def7d99abcca"
+},
+{
+"path": "funding/XRP.parquet",
+"bytes": 36142,
+"sha256": "826656396f2427463dac97baa9869d29003dbebccad09abcf94c458ae376b5dd"
+}
+]
+}

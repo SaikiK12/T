@@ -1,4 +1,4 @@
-# Critic report on docs/reviews/miss_audit_20261201.md (2026-12-01)
+# Critic report on docs/archive/miss_audit_20261201.md (2026-12-01)
 
 Scope: page as edited (§1 with auditor 2; §3 with the L1 coin-expiry note). Checked against the cited registry rows,
 FINDINGS, DEVIATIONS, method rows, the three fail reports, the other-lane and catalogue reports, `data/`, and

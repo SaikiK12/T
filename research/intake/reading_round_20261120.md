@@ -81,7 +81,7 @@
 - **Kraken's EEA page** advertises "up to 10x" for EU clients. Its EEA contract specifications, and whether it treats
   its perps as CFDs, were not reached.
 - **What it earns.**
-  - Plan the first stake at no more than 2:1 on the Kraken leg, as `docs/reviews/sizing_20261120.md` proposes.
+  - Plan the first stake at no more than 2:1 on the Kraken leg, as `docs/archive/sizing_20261120.md` proposes.
   - Ask Kraken EEA in writing which cap and protections apply.
   - Expect a key information document (KID) and an appropriateness test at account opening.
 

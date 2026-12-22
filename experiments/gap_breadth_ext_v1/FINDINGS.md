@@ -69,7 +69,7 @@ Every pair's daily net has a lag-1 autocorrelation between −0.31 and −0.64 i
 - **Frozen in the PREREG (`PREREG.md:50-56`):**
   - **WEAK:** "the cards gain the numbers; no rule changes". Cards A1-A4 in `docs/STRATEGY_BOOK.md` carry
     this window's rows.
-  - **The December rule and dates do not change** (`docs/reviews/december_decision_20261125.md`). FADED would have
+  - **The December rule and dates do not change** (`docs/archive/december_decision_20261125.md`). FADED would have
     halved the stake I propose after a December pass. The decided verdict is not FADED, so that halving does not
     apply.
 - **My reading beside it, deciding nothing:**

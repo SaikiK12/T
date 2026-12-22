@@ -1,27 +1,27 @@
 {
- "last_scored_hour": "2026-12-21T21:00:00+00:00",
- "days_ticketed": 81,
+ "last_scored_hour": "2026-12-22T05:00:00+00:00",
+ "days_ticketed": 82,
  "BIN": {
   "coverage": {
    "symbols": 84,
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.680704609771099,
+  "market_mean_apr_now": -0.7376185468558237,
   "top_apr_now": [
    {
-    "symbol": "RIVERUSDT",
-    "apr": 0.29298428114998387,
+    "symbol": "POWERUSDT",
+    "apr": 0.24136354797519743,
     "spot": false
    },
    {
-    "symbol": "POWERUSDT",
-    "apr": 0.21803883066240815,
+    "symbol": "RIVERUSDT",
+    "apr": 0.22169978189291822,
     "spot": false
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.1905871829391496,
+    "apr": 0.182666681939736,
     "spot": false
    },
    {
@@ -31,7 +31,7 @@
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.10949999723379733,
+    "apr": 0.10797916427084905,
     "spot": true
    }
   ],
@@ -50,7 +50,7 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 62,
+   "days": 63,
    "days_invested": 0,
    "total": 0.0,
    "total_2x": 0.0,
@@ -74,32 +74,32 @@
   "held_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.19186833211582174
+    "apr": 0.18395999876095934
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.2164449967009811
+    "apr": 0.239804996199382
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2939466657032123
+    "apr": 0.22301499936778177
    }
   ],
-  "market_mean_apr_now": -1.527690903849413,
+  "market_mean_apr_now": -1.6645437799164575,
   "top_apr_now": [
    {
-    "symbol": "RIVERUSDT",
-    "apr": 0.2939466657032123,
+    "symbol": "POWERUSDT",
+    "apr": 0.239804996199382,
     "spot": true
    },
    {
-    "symbol": "POWERUSDT",
-    "apr": 0.2164449967009811,
+    "symbol": "RIVERUSDT",
+    "apr": 0.22301499936778177,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.19186833211582174,
+    "apr": 0.18395999876095934,
     "spot": true
    },
    {
@@ -109,7 +109,7 @@
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.10949999723379733,
+    "apr": 0.10791833091692146,
     "spot": true
    }
   ],
@@ -143,25 +143,25 @@
    }
   },
   "ontime": {
-   "days": 62,
-   "days_invested": 54,
-   "total": 0.01205669277737374,
-   "total_2x": 0.004916692843600465,
-   "total_3x": -0.0022233070901727424,
-   "total_spot5": 0.014056692777373689,
-   "total_r191_timing": 0.01085353788225371,
-   "funding": 0.01193459988239492,
-   "basis": 0.0072620928287497055,
-   "cost": 0.007139999933772599,
-   "avg_open": 2.0638440860215055,
-   "ann": 0.0709789171571196,
-   "sharpe": 4.4099654481004125,
-   "t_nw": 1.8289779978496161,
+   "days": 63,
+   "days_invested": 55,
+   "total": 0.011658821811459141,
+   "total_2x": 0.004338821879706865,
+   "total_3x": -0.0029811780520453426,
+   "total_spot5": 0.013708821811459089,
+   "total_r191_timing": 0.010683452026812808,
+   "funding": 0.01205609988041692,
+   "basis": 0.006922721862792106,
+   "cost": 0.007319999931751599,
+   "avg_open": 2.0740740740740744,
+   "ann": 0.06754714224099344,
+   "sharpe": 4.214234836594586,
+   "t_nw": 1.7493862743175628,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 54,
-    "mean": 0.00022327208846988406,
-    "hit": 0.6481481481481481,
+    "n": 55,
+    "mean": 0.00021197857839016617,
+    "hit": 0.6363636363636364,
     "worst": -0.001551788276204,
     "invalid_n": 0,
     "n_clusters": null,

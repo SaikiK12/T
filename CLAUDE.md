@@ -147,8 +147,17 @@ not to add process.
        families first) are worked on directly, not only mentioned.
      - Precision is the output of reflection, not its opposite.
 8. **Access is the owner's.** Every venue is in scope for research. Money rules (AGENTS.md) are unchanged.
-9. **Work continuously.** The two-hourly task is one chain cycle per wake, and each cycle ends with a finished
-   increment. A written reflection that changes how I approach a subject is an increment, and it is the default.
+9. **Work continuously, at full load** (owner 2026-12-22: "t'es obligé de plus bosser, j'ai trop de tokens, il faut les
+   dépenser en recherche… trouver des formules mathématiques, des équations… avoir plus de data… tous tes next steps
+   doivent être faits"; then "ça doit être fait tout le temps"). The scheduled task (every 3 h 30) is one chain cycle
+   per wake, and a cycle runs several lanes at once, not one:
+   - two or three questions of the register taken to a decision;
+   - one **formula**: derived from the venue's rule or read in a paper, written with its units, then checked on data;
+   - one data set fetched or extended (free sources; a paid one waits for the owner);
+   - a room of Haiku readers, scouts and critics running beside them;
+   - one item of repo order.
+   It ends when nothing useful is left that does not wait for a date, a paid file or the owner. More tokens buy more
+   questions decided, never more tries at the same one: the frozen-test rules and the trial count do not loosen.
 10. **Self-improve for real.** When the owner corrects me, the correction becomes a rule here in the same turn.
 11. **Reflect more than I produce** (2026-11-24). Spend most of each cycle on global reflection about how I approach
     the subject: the mechanism, the barrier, what I am missing, how I approached the last subject. Busyness (tools,
@@ -252,6 +261,11 @@ not to add process.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
      frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
+   - **Another agent may be writing here** (owner 2026-12-22: "I have currently kiro ai running too on the T repo so be
+     careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*`; on 2026-12-22 it had used
+     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599 and F500 up (F300-F301 are taken).
+     Its blocks move, so before taking an id I search for it on every remote branch (`git grep` over
+     `refs/remotes/origin`). I never write to its branches, and I merge its work only after reading it.
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).
    - Read the dossier of the method at hand in `docs/methods/` (rule 16), and start one if it has none.
@@ -302,7 +316,9 @@ not to add process.
      more power and can reject a story that a sign test cannot (L079).
    - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in
      a form valid under the null. A test dropped for a technical flaw is rebuilt, not removed (L121: R563 dropped its
-     momentum contrast, and my calls could not be told from 7-day momentum).
+     momentum contrast, and my calls could not be told from 7-day momentum). The same for a fitted rule or a formula, before its
+     cause is named: R565's calculation and CEQ3's option added nothing over a plain threshold and a straight line. The cause read
+     after a verdict is a hypothesis: it goes to fresh data the same day where there is any (L124).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
      once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
      test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader.
@@ -312,6 +328,8 @@ not to add process.
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
      A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
+     A closed or replaced contract keeps a last print nobody could sell at: a small-coin book also gives its yield without the
+     trades whose legs parted by more than half (L124).
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
      fix of R549 valued two normalised contracts at zero). Every harness that certifies a runner first returns an
@@ -326,9 +344,9 @@ not to add process.
        prior there is low.
      - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
      - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
-       scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. First score
-       (n 7): Brier 0.249 against 0.278 leave-one-out and 0.250 for 0.5, so nothing is established yet. The high bin
-       leans overconfident (L056, L057).
+       scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90
+       (2026-12-22) the ledger is calibrated: Brier 0.169 against 0.237 leave-one-out; bins 0.12, 0.45 and 0.72 came
+       true 0.14, 0.40 and 0.74 of the time (at n 7 nothing was established; L056, L057).
    - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
      Four of my five FAILs in R507-R525 were foreseeable this way.
    - Then freeze, run once, and read the by-year table before the headline, with the best year's share of the total:
@@ -376,10 +394,11 @@ not to add process.
   The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
   see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
-  comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.13
-  bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the skew, the worst month and the
+  comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.21
+  bp, 0.24 € a day on 2,000 € at the 3-month bill of 2026-12-18; `docs/reviews/yields_20261203.md`). It also gives the month, the share of positive days, the skew, the worst month and the
   best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
   per day at the same risk. A t-stat or a verdict word without that line is not an answer.
+  The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:

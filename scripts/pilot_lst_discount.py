@@ -5,7 +5,7 @@ fill:  the same episodes re-priced at taker fills from Binance's daily aggTrades
        signal hour's close for the entry, first seller-initiated trade after the exit hour's close for the exit);
        downloads the aggTrades files of the episode days into AGG_DIR (outside the repo) and writes
        AGG_DIR/episodes_taker.csv.
-Page: docs/reviews/lst_discount_count_20261208.md. Data: data/lst_1h/raw (docs/provenance/lst_1h.json).
+Page: docs/archive/lst_discount_count_20261208.md. Data: data/lst_1h/raw (docs/provenance/lst_1h.json).
 
 usage: python scripts/pilot_lst_discount.py count
        python scripts/pilot_lst_discount.py fill AGG_DIR

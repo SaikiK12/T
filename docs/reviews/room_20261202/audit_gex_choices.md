@@ -1,7 +1,7 @@
 # Audit: design choices in the GEX and signed-option-flow tests (room 2026-12-02)
 
 Read-only audit. Sources: the PREREG and FINDINGS files named in the task, `registry/rounds.csv` rows 202 and 308,
-`registry/methods.csv` rows listed, `docs/reviews/reflection_20261125_greeks.md`, and the current
+`registry/methods.csv` rows listed, `docs/archive/reflection_20261125_greeks.md`, and the current
 `experiments/kappa_amplify_v1/FINDINGS.md` (changed on disk during the audit; I used its current numbers).
 Abbreviations: DM = Diebold-Mariano; NW = Newey-West; RT = round trip.
 

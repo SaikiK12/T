@@ -124,7 +124,7 @@ measurements first.
 - **2026-11-10, false-null audit and R439 carry5_v1 (registered test, gate 0): CONFIRMED.**
   - **Owner's question:** if the engine had accounting errors, why not others that hid edges? Six Haiku auditors
     (Opus ones hit the rate limit) read survivorship, the cross-section engine, cross-asset lanes, NULL power, unused
-    data and event timing. Evidence in `docs/reviews/false_null_audit_20261110.md`.
+    data and event timing. Evidence in `docs/archive/false_null_audit_20261110.md`.
   - **Code:** mostly clean. Two hidden-edge items, neither moves a verdict: the listing cost tier (E1, note on M155)
     and R271's unpriced legs (E2). Delisted exits booked at zero hide short gains (E3, unquantified).
   - **Process (the real error):** most NULLs could detect only 30-190%/yr; they were read as "no edge". Low-Sharpe
@@ -529,7 +529,7 @@ measurements first.
     are fetched at each read, plus R480's recorded xyz 1-hour candles (read only).
   - Power: at R481's post hoc difference it is likely a PARTIAL. At the August-October pace, t ≈ 3 at 52 weeks.
 - 2026-11-12 ~17:00 UTC: maintenance pass by a stand-in agent (Claude and Codex absent). Added the web search protocol
-  (`docs/WEB_SEARCH.md`, `registry/web_searches.csv`, `scripts/web_search_ledger.py`, wired into `python -m lab integrity`).
+  (`docs/guides/WEB_SEARCH.md`, `registry/web_searches.csv`, `scripts/web_search_ledger.py`, wired into `python -m lab integrity`).
   Read issue #7 (last comment 2026-11-12 14:16 UTC, R481 NULL) and the open PRs (#1, #6, #8, #9, #32, #56): the
   latest CLAIMs (R437-R440, R453, R467) are Claude's lane claims, none on these files, and no open NEED call.
   Ran `python -m lab integrity` (0 errors, 14 legacy warnings on old registry rows and frozen PREREGs, left as they

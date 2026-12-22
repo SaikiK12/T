@@ -72,7 +72,7 @@ FEEDS = {
     "unchained": "https://feeds.megaphone.fm/LSHML4761942757",
     "forward_guidance": "https://feeds.megaphone.fm/forwardguidance",
     "milk_road": "https://anchor.fm/s/83d264f4/podcast/rss",
-    # added 2026-10-21 for docs/COMMENT_DIG.md: trading-firm, vol, CTA and crypto-desk shows
+    # added 2026-10-21 for docs/archive/COMMENT_DIG.md: trading-firm, vol, CTA and crypto-desk shows
     "signals_and_threads": "https://feeds.simplecast.com/L9810DOa",                                    # Jane Street
     "alpha_exchange": "https://feeds.simplecast.com/8g9ryFGf",                                         # vol traders
     "the_derivative": "https://anchor.fm/s/11908b3c/podcast/rss",

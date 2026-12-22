@@ -17,7 +17,7 @@ Direct environment verification performed on `/app/applet`:
 To guarantee conflict-free merging against upstream `main`:
 
 1. **Frozen & Upstream Governance Files Untouched:**
-   - Zero edits made to `AGENTS.md`, `docs/archive/METHODS_QUEUE.md`, `docs/FOUNDATION.md`, `registry/rounds.csv`, `registry/methods.csv`, `engine/src/*`, or any frozen `experiments/*/PREREG.md` / `FINDINGS.md` files.
+   - Zero edits made to `AGENTS.md`, `docs/archive/METHODS_QUEUE.md`, `docs/guides/FOUNDATION.md`, `registry/rounds.csv`, `registry/methods.csv`, `engine/src/*`, or any frozen `experiments/*/PREREG.md` / `FINDINGS.md` files.
 2. **Additive-Only Architecture:**
    - All new research engines, proofs, tests, and catalogs were created as new dated or scoped files:
      - `scripts/repo_completeness_audit.py`
@@ -25,9 +25,9 @@ To guarantee conflict-free merging against upstream `main`:
      - `scripts/fetch_untested_26_data.py` & `scripts/untested_26_empirical_lab.py`
      - `scripts/fetch_deepened_4venue_data.py` & `scripts/deepened_edges_lab.py`
      - `docs/archive/MASTER_REPO_CATALOG_20261208.md`
-     - `docs/reviews/five_family_research_extensions_20261208.md`
-     - `docs/reviews/untested_26_empirical_proof_20261208.md`
-     - `docs/reviews/deepened_edges_master_proof_20261208.md`
+     - `docs/archive/five_family_research_extensions_20261208.md`
+     - `docs/archive/untested_26_empirical_proof_20261208.md`
+     - `docs/archive/deepened_edges_master_proof_20261208.md`
      - `docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`
      - `tests/test_repo_audit_and_five_families.py`, `tests/test_untested_26_empirical.py`, `tests/test_deepened_edges.py`
    - Compact verified JSON reports (`paper_ledger/*_report.json`, `paper_ledger/live_paper_state.json`, append-only `paper_ledger/live_paper_journal.jsonl`) remain tracked and lightweight (`< 50 KB` each).

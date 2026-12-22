@@ -28,7 +28,7 @@ SIMULATIONS = (
 
 # Tests a frozen PREREG hashes, written when their lane's journal was empty: they read the live journal and can never
 # pass again, and a frozen file is never edited. They leave every suite by name, and each run prints them
-# (docs/reviews/repo_audit_plan_20261208.md, 2.0). A test that reads a live lane is not written again: tests use a
+# (docs/archive/repo_audit_plan_20261208.md, 2.0). A test that reads a live lane is not written again: tests use a
 # temporary lane.
 FROZEN_LIVE_LANE = {
     "tests.test_forward_xfund_dhl.DeribitClient.test_read_on_an_empty_journal":

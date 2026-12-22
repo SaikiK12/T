@@ -11,7 +11,7 @@ and `registry/methods_aliases.csv`. Related variants are not necessarily exact d
 **How to update.**
 1. When a lane is registered (PREREG frozen, registry row appended), write its R-id in the row. Set status PARTIAL if it extends a tested mechanism; otherwise keep UNTESTED or BLOCKED. Put REGISTERED or RUNNING in the R-id column.
 2. Set TESTED only when the registry row is DONE, and copy its verdict word (CONFIRMED, NULL, PARTIAL, DATA_PASS) from `rounds.csv`. Never write a verdict the registry does not have.
-3. Old-session results (`docs/OLD_SESSION_EDGES.md`) have no registry rows, so they stay UNTESTED here. They become TESTED only after a registry row exists.
+3. Old-session results (`docs/archive/OLD_SESSION_EDGES.md`) have no registry rows, so they stay UNTESTED here. They become TESTED only after a registry row exists.
 4. Do not delete or renumber rows. Add a new idea at the end with the next free M-number. Table order is the rank at build time: runnable-now UNTESTED/PARTIAL first, then blocked, then TESTED, then N/A.
 5. **`registry/methods.csv` is the live queue** (id, method, data_held, status, cheap, note, source, rid).
    `scripts/panel.py` displays its first 12 UNTESTED/PARTIAL/QUEUED rows; this is presentation order, not a new

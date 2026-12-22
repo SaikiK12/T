@@ -11,6 +11,61 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L124 · 2026-12-22 · The cause I named for a PASS did not survive its first fresh coins
+- **What happened.** One night, five reads.
+  - R565 passed: carry thresholds computed each month beat the fixed rule, +1.86 bp a day on Kraken's pairs and +0.23 elsewhere
+    ([FINDINGS](../experiments/carry_band_v1/FINDINGS.md)). Afterwards a hand-set rule did as well, so I wrote that two plain habits
+    carried the gain. R568 tested those habits on 659 other coins the same morning: −0.14, t −0.2
+    ([FINDINGS](../experiments/carry_habits_v1/FINDINGS.md)). What remains is Kraken alone, five months of one regime.
+  - R567 (prices parted between venues) read +68 bp a day of trades at t 0.35, needing 2.07: gaps that stay open are often two
+    different tokens, or a contract being closed.
+  - CEQ3 met its rule and its story was wrong: the option formula added nothing over a straight line in the premium. The critic saw
+    it from one fact, a fitted value on the grid's edge in all 27 months.
+  - Two reads lost money or gained it on days when a contract was closed or replaced (ALPACA, FUN), booked at a last print nobody
+    could have sold at.
+  - In R569's plan I wrote "the fast rule trades less here". It trades 75% more on Kraken. I had carried over the sentence from the
+    other pairs.
+- **What surprised me.** Every verdict was right and every story beside it was wrong or half wrong: the calculation, the habits, the
+  option. The rule was frozen; the sentence that explained it was not.
+- **What I do differently.**
+  - A cause read after a verdict is a hypothesis with a number, and it goes to fresh data the same day if there is any (R568 cost
+    an hour).
+  - A rule with a formula or a fit is compared, before its cause is named, with the plainest version of the same idea.
+  - A fitted value on the edge of its grid is a finding: the shape is not what is working.
+  - A book of small coins gives its yield a second time without the trades whose two legs parted by more than half.
+- **Changes.** `CLAUDE.md`, step 4: the plain-rule line now covers fitted rules and formulas (L121, promoted by L124), and the line on
+  what a bar means names the last print of a closed contract.
+
+- **Added the same morning.** SLOT2 (how much leverage a book of 5 pairs can carry) went to a measurement although the lab had simulated
+  the same two accounts on 24 November. My search had failed: the tool wanted commas, I gave spaces and had silenced its error, so I
+  read an empty answer as "nothing here". `scripts/seen_rounds.py` now takes both and says when it finds nothing. An empty search
+  result is checked once with a word I know is in the lab.
+
+## L123 · 2026-12-22 · The first PASS that frees money, and what its headline left out
+- **What happened.**
+  - R510 passed at 30 days ([FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md)): 3.97 bp a day net on the Kraken +
+    Hyperliquid book.
+  - The last ten days showed a measured cost of exactly 0.00. I suspected a dead feed. The feed was fine: the book held
+    the same 20 pairs, so it paid nothing. But it also showed that the 30 days never pay for closing those pairs. With
+    that cost charged, the net is 3.38.
+  - The ticket's own coins: 11 of the 20 have no EEA margin schedule in Kraken's API. The proof page of 12-14 said "23
+    of 106 contracts", a share that hid how many of them the book holds.
+  - `scripts/owner_ledger.py` rebuilt the owner's messages from this container's short transcript and dropped 432
+    lines. Restored from git before any commit; the script now only appends, with a test.
+- **What surprised me.** Each of the three was a true statement about the wrong set: a net over open trades, a share
+  over all contracts, a rebuild over one container.
+- **What I do differently.**
+  - The net of a book still open is given a second time with its closing cost charged.
+  - A venue fact proven over the whole universe is counted again on the coins the ticket holds.
+  - A script that rewrites a memory file must be append-only, whatever it reads.
+- **Changes.** `CLAUDE.md`: the closing-cost line in "The yield first", and the other-agents line in the open step.
+- **Added the same night, after the critic.**
+  - The critic then found four blocking gaps in what my page said the PASS releases (the venue failure no stop covers,
+    the two less favourable priors, the decay, a "small expected gain" that the numbers do not show). Every measured
+    number was right.
+  - I reserved fixed id blocks against Kiro. An hour later it was using R800 and F340, outside the block I had written
+    for it.
+
 ## L122 · 2026-12-18 · Two of my checking tools certified nothing, and only a known answer showed it
 - **What happened.** R564 (reel 27, an NQ residual on ES and ZN) went to a pre-freeze critic, which found seven
   blocking items ([critic](reviews/room_20261215/critic_r564_prereg.md)). Five were true as written, one was half true

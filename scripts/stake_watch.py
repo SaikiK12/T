@@ -1,4 +1,4 @@
-"""Stake 1 watch (register T1; docs/reviews/reflection_20261126_tail.md): the tail events a daily check cannot catch.
+"""Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
 
 Public, read-only endpoints; no key, no order. Run it every hour while the stake is live (cron or by hand). It prints
 one line per check and exits 1 if anything needs the owner within the hour.
@@ -12,7 +12,7 @@ Checks:
 4. Kraken's support page of suspensions and delistings: a held PF_ symbol named on it (advance notice, when given).
 
 On any ALERT: close the other leg of that coin on the other venue within the hour (stake-1 addendum,
-docs/reviews/december_decision_20261125.md).
+docs/archive/december_decision_20261125.md).
 
 usage: python scripts/stake_watch.py --coins SYRUP,CAKE --kraken PF_SYRUPUSD,PF_CAKEUSD [--hl-address 0x...]
        [--since-hours 2]

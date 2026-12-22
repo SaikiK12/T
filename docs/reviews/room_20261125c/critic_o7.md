@@ -1,6 +1,6 @@
 # Critic on O7 (weekend options), 2026-11-25 (adversarial, Haiku critic)
 
-Scope: `docs/reviews/reflection_20261125_o7.md`, O3a/O3b/O7/O7b rows of `docs/reviews/open_questions.md`, `o3b_daily_vrp.md`, `o7_eth_daily_vrp.md`, `room_20261125c/audit_o3b.md`, `weekend_venues.md`. Data: BTC and ETH Deribit flow, `data/klines_1h/{BTC,ETH}USDT.parquet`. Scratch code: `/tmp/claude-0/-home-user-T/a4c99094-0eba-54d5-9f6a-3abc85cabed2/scratchpad/critic_*.py`.
+Scope: `docs/archive/reflection_20261125_o7.md`, O3a/O3b/O7/O7b rows of `docs/reviews/open_questions.md`, `o3b_daily_vrp.md`, `o7_eth_daily_vrp.md`, `room_20261125c/audit_o3b.md`, `weekend_venues.md`. Data: BTC and ETH Deribit flow, `data/klines_1h/{BTC,ETH}USDT.parquet`. Scratch code: `/tmp/claude-0/-home-user-T/a4c99094-0eba-54d5-9f6a-3abc85cabed2/scratchpad/critic_*.py`.
 
 Verdict: the O3b overpricing survives, but the story is cleaner than the data: 2026's "closure" rests on two Saturdays, the Fermi is far too rich at the recent level, the "chase" rule is not predictive, and the pre-registered O3b misses are unreported.
 ## A. Errors (with corrections)

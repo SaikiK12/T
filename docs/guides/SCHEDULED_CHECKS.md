@@ -16,7 +16,7 @@ below as **inactive historical evidence**.
 
 ## Inspect before recovery
 
-1. Read [AGENTS.md](../../AGENTS.md) and the latest [room claims](../ROOM.md).
+1. Read [AGENTS.md](../../AGENTS.md) and the latest [room claims](../guides/ROOM.md).
    Identify the capture host, its active writers, checkout revision and external
    state directory. Work in a separate persistent worktree for integration.
 2. Inspect the declared task graph, existing run receipts and data classification:
@@ -127,7 +127,7 @@ these archived commands must not be executed as a recovery checklist.
 > days), then write `experiments/hftlead_v1/FINDINGS.md` (1x/2x/3x, program trials from `registry.program_trials()`). State
 > prominently the number of independent hourly blocks next to the fills (the Holm hurdle over 16 rules is p <= 0.003125), and
 > that the L = 200 ms rules sit below the measured 233-255 ms websocket round trip (`rtt` rows in `data/rawtape`,
-> `docs/DIRECTION.md`), so only the 500 ms rules are executable from that container. Then update the R367 registry row and
+> `docs/archive/DIRECTION.md`), so only the 500 ms rules are executable from that container. Then update the R367 registry row and
 > M427 through code, run integrity, regenerate the catalog and panel, commit, push, and post the verdict on issue #7. A null
 > closes M427 as registered only (the successor family is M430-M433, new ids); a PASS only requests owner-placed calibration
 > orders. Also check `data/rawtape/status.json` and report the RPI pilot count.
@@ -149,7 +149,7 @@ these archived commands must not be executed as a recovery checklist.
 > 2. Check downloads and background jobs and disk (`df -h`; start nothing new under 2 GB free; `data/commodity_perps`
 >    against its 4,000 MB cap).
 > 3. Read issue #7 and the open PR comments.
-> 4. Advance `docs/DIRECTION.md` as `AGENTS.md` allows (freeze before measuring, one writer per file, a null is a result;
+> 4. Advance `docs/archive/DIRECTION.md` as `AGENTS.md` allows (freeze before measuring, one writer per file, a null is a result;
 >    1x/2x/3x; read against `registry.program_trials()`).
 > 5. Run `python scripts/handover.py status` (an UNCLASSIFIED line is an error: add it to `registry/data_manifest.csv`). Once a
 >    day (the 00:43 tick), run `ARCHIVE_TRAILERS="<the two Claude trailers>" sh scripts/archive_recordings.sh`: it packs the
@@ -162,7 +162,7 @@ these archived commands must not be executed as a recovery checklist.
 > `registry.program_trials()`), append its registry row through `lab.registry.append`, and update `registry/methods.csv`,
 > `registry/candidates.csv`, MAP and EDGE_SCOREBOARD. Refresh the Control Room dashboard
 > (`scripts/dashboard_data.py --changed`; it was published as a Claude artifact, which will not survive the account).
-> Read new comments on issue #7 and answer NEED-CLAUDE items briefly. Advance the next step of `docs/DIRECTION.md`. Run the
+> Read new comments on issue #7 and answer NEED-CLAUDE items briefly. Advance the next step of `docs/archive/DIRECTION.md`. Run the
 > tests before committing `lab/`, `scripts/` or `engine/` changes (`cargo test --release` in `engine/` too). Commit and push.
 > Do not run Workflows or subagents."
 >

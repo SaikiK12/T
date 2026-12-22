@@ -1,7 +1,7 @@
 # Critic report: reading chain sections 6-8 and the 2026-12-03 addendum
 
-Scope: `docs/reviews/reading_chain_20261203.md` lines 75-173 (sections 6, 7, 8), the addendum at
-`docs/reviews/december_decision_20261125.md:167-185`, `scripts/stake_kelly.py`, `tests/test_stake_kelly.py`, the four
+Scope: `docs/archive/reading_chain_20261203.md` lines 75-173 (sections 6, 7, 8), the addendum at
+`docs/archive/december_decision_20261125.md:167-185`, `scripts/stake_kelly.py`, `tests/test_stake_kelly.py`, the four
 reader reports and the lab data named below. Written by the critic (Haiku room, 2026-12-03). Nothing else under the repo
 was written. Line numbers are approximate where marked "~".
 

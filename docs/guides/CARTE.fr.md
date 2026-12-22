@@ -6,7 +6,7 @@
 
 ## Où on en est
 - **Argent réel engagé : aucun.** Ce qui est vrai aujourd'hui, les dates et les décisions qui t'attendent sont dans le [Statut](../STATUS.md).
-- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../reviews/room_haiku_20261117.md).
+- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../archive/room_haiku_20261117.md).
 - **La famille qui compte** : le portage de financement crypto, en tête ci-dessous.
 
 ## Comment lire
@@ -28,15 +28,15 @@
 | [Événements et annonces](#events) | 26 | 1 | 3 | 12 | 4 | 6 |
 | [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
+| [Graphiques, niveaux et tendances](#charts) | 26 | 1 | 2 | 21 | 0 | 2 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 20 | 0 | 0 | 14 | 0 | 6 |
+| [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 8 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **354** | **13** | **47** | **129** | **72** | **93** |
+| **Total** | **356** | **14** | **48** | **129** | **72** | **93** |
 
 <a id="carry"></a>
 
@@ -314,6 +314,7 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R337 | [`levels_lighter_v1`](../../experiments/levels_lighter_v1) | R333's level model (M412) on Lighter's own hourly prices and funding at its measured $1k book cost (fee 0): 9… | nul |
 | R372 | [`orb_index_v1`](../../experiments/orb_index_v1) | M206 NAS100 common-parent OR30 with VWAP and volume: 4 fixed accounts x 1x/2x/3x conditional funded bar costs | enregistré |
 | R563 | [`llm_replay_v1`](../../experiments/llm_replay_v1) | Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07… | enregistré |
+| R800 | [`e_tsmom_long`](../../experiments/e_tsmom_long) | Vol-targeted crypto time-series momentum (sign of trailing 20/60/120-day returns, long/flat blend) on 2013-20… | confirmé (historique) |
 
 <a id="calendar"></a>
 
@@ -376,6 +377,7 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R539 | [`gex_close_v1`](../../experiments/gex_close_v1) | M451 with SqueezeMetrics' own GEX (rung d of docs/methods/gex.md): ES last hour (15:00-16:00 NY) on the day's… | enregistré |
 | R540 | [`gex_autocorr_v1`](../../experiments/gex_autocorr_v1) | Rung e of docs/methods/gex.md: Barbon-Buraschi on crypto. Daily lag-1 autocorrelation of 5-minute Binance per… | enregistré |
 | R751 | [`d_event_vol_v1`](../../experiments/d_event_vol_v1) | M1051 (event split of O3b): on UTC days D 2024-11-21..2026-11-29 whose option life (D 10:00, D+1 08:00] holds… | enregistré |
+| R755 | [`d_weekday_vol_v1`](../../experiments/d_weekday_vol_v1) | M1053 (rank 1 of the Track D campaign-1 summary): the Deribit BTC/ETH one-day ATM straddle on D 2024-11-21..2… | partiel |
 
 <a id="micro"></a>
 

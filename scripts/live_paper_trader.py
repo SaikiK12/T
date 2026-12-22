@@ -43,7 +43,7 @@ STATE_PATH = LEDGER_DIR / "live_paper_state.json"
 REAL_ORDERS_ENABLED = False
 OWNER_APPROVAL_REQUIRED = True
 
-# Stake 1 calibration sizing (docs/reviews/december_decision_20261125.md §3)
+# Stake 1 calibration sizing (docs/archive/december_decision_20261125.md §3)
 DEFAULT_CAPITAL_EUR = 2000.0
 CASH_APR_PCT = 4.13
 CASH_BP_DAY = 1.13
