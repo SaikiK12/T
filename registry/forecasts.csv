@@ -303,3 +303,5 @@ F572,forecast,R572-time-against,2026-12-22,R572: the months after the paper are 
 F573,resolve,R572-markets-pass,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,0,"DAX and FTSE +0.2 bp a day at 1x, t 0.1"
 F574,resolve,R572-time-supports,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,0,ratio 0.21
 F575,resolve,R572-time-against,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,1,"ratio 0.21, bar one third"
+F576,forecast,R573-pass,2026-12-22,"R573: the trend of one to eight weeks on BTC and ETH before 2020 adds to holding (t at or above the one-sided 5% value, mean at 2x above zero)",0.41,experiments/big_trend_v1/PREREG.md,,"published on the same coin and years; charts 0 of 20, options 0 of 14"
+F577,forecast,R573-killed,2026-12-22,"R573: adds nothing or less, and the seen 0.90% a month is out of reach",0.21,experiments/big_trend_v1/PREREG.md,,"57% if it adds nothing, 14% at half the seen size"
