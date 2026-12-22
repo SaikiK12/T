@@ -1,0 +1,359 @@
+{
+ "pairs": [
+  {
+   "coin": "BTC",
+   "a": "bitstamp_BTCUSD",
+   "b": "coinbase_BTCUSD",
+   "days": 3807,
+   "first": "2015-07-20",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.00023814608562855005,
+   "p99_abs_logdiff": 0.01686734528225513,
+   "max_abs_logdiff": 0.06285407122584866,
+   "max_day": "2017-12-12",
+   "share_over_2pct": 0.0076175466246388235,
+   "ret_corr": 0.9964966729558561
+  },
+  {
+   "coin": "BTC",
+   "a": "bitstamp_BTCUSD",
+   "b": "yahoo_BTCUSD",
+   "days": 4112,
+   "first": "2014-09-17",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.000902896393644291,
+   "p99_abs_logdiff": 0.023381670300071336,
+   "max_abs_logdiff": 0.07538181633106486,
+   "max_day": "2017-12-07",
+   "share_over_2pct": 0.017023346303501944,
+   "ret_corr": 0.9931443380254895
+  },
+  {
+   "coin": "BTC",
+   "a": "bitstamp_BTCUSD",
+   "b": "binance_BTCUSDT",
+   "days": 3048,
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.0005983452207358817,
+   "p99_abs_logdiff": 0.02486848729982904,
+   "max_abs_logdiff": 0.0945580173017707,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.016076115485564306,
+   "ret_corr": 0.9958542830919408
+  },
+  {
+   "coin": "BTC",
+   "a": "coinbase_BTCUSD",
+   "b": "yahoo_BTCUSD",
+   "days": 3806,
+   "first": "2015-07-20",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.0008459383354597713,
+   "p99_abs_logdiff": 0.024125041499418538,
+   "max_abs_logdiff": 0.05999581111030018,
+   "max_day": "2017-09-04",
+   "share_over_2pct": 0.016815554387808723,
+   "ret_corr": 0.9929759915191211
+  },
+  {
+   "coin": "BTC",
+   "a": "coinbase_BTCUSD",
+   "b": "binance_BTCUSDT",
+   "days": 3048,
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.0005407704848519037,
+   "p99_abs_logdiff": 0.029501800347953085,
+   "max_abs_logdiff": 0.12533274378547865,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.021653543307086614,
+   "ret_corr": 0.9935792118004729
+  },
+  {
+   "coin": "BTC",
+   "a": "yahoo_BTCUSD",
+   "b": "binance_BTCUSDT",
+   "days": 3047,
+   "first": "2017-08-17",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.0008316114575541006,
+   "p99_abs_logdiff": 0.024321423902532856,
+   "max_abs_logdiff": 0.10002904859464444,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.021660649819494584,
+   "ret_corr": 0.99430315013993
+  },
+  {
+   "coin": "ETH",
+   "a": "bitstamp_ETHUSD",
+   "b": "coinbase_ETHUSD",
+   "days": 3049,
+   "first": "2017-08-16",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.00022923803923571802,
+   "p99_abs_logdiff": 0.009745480191089383,
+   "max_abs_logdiff": 0.10140161071259082,
+   "max_day": "2017-12-12",
+   "share_over_2pct": 0.005903574942604133,
+   "ret_corr": 0.9983254136089993
+  },
+  {
+   "coin": "ETH",
+   "a": "bitstamp_ETHUSD",
+   "b": "yahoo_ETHUSD",
+   "days": 2963,
+   "first": "2017-11-09",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.0005392402445898051,
+   "p99_abs_logdiff": 0.026483176463706144,
+   "max_abs_logdiff": 0.05706591598545299,
+   "max_day": "2021-11-25",
+   "share_over_2pct": 0.016874789065136685,
+   "ret_corr": 0.9969988905689307
+  },
+  {
+   "coin": "ETH",
+   "a": "bitstamp_ETHUSD",
+   "b": "binance_ETHUSDT",
+   "days": 3048,
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.0006236756645790521,
+   "p99_abs_logdiff": 0.02585792545622759,
+   "max_abs_logdiff": 0.08888102975034366,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.016076115485564306,
+   "ret_corr": 0.9975657221104012
+  },
+  {
+   "coin": "ETH",
+   "a": "coinbase_ETHUSD",
+   "b": "yahoo_ETHUSD",
+   "days": 2963,
+   "first": "2017-11-09",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.0005938573243583122,
+   "p99_abs_logdiff": 0.022573402539585233,
+   "max_abs_logdiff": 0.0570858018626141,
+   "max_day": "2021-11-25",
+   "share_over_2pct": 0.014174822814714817,
+   "ret_corr": 0.9966934094855809
+  },
+  {
+   "coin": "ETH",
+   "a": "coinbase_ETHUSD",
+   "b": "binance_ETHUSDT",
+   "days": 3048,
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "median_abs_logdiff": 0.0005414375175556611,
+   "p99_abs_logdiff": 0.032337680849156565,
+   "max_abs_logdiff": 0.13487352806952638,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.02230971128608924,
+   "ret_corr": 0.9954337306467408
+  },
+  {
+   "coin": "ETH",
+   "a": "yahoo_ETHUSD",
+   "b": "binance_ETHUSDT",
+   "days": 2963,
+   "first": "2017-11-09",
+   "last": "2026-12-20",
+   "median_abs_logdiff": 0.000862129650699193,
+   "p99_abs_logdiff": 0.02932234051168139,
+   "max_abs_logdiff": 0.11640020845202016,
+   "max_day": "2017-12-23",
+   "share_over_2pct": 0.018562267971650354,
+   "ret_corr": 0.9960430623276164
+  }
+ ],
+ "gaps": {
+  "bitstamp_BTCUSD": {
+   "first": "2011-08-18",
+   "last": "2026-12-21",
+   "bars": 5605,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "coinbase_BTCUSD": {
+   "first": "2015-07-20",
+   "last": "2026-12-21",
+   "bars": 4173,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "yahoo_BTCUSD": {
+   "first": "2014-09-17",
+   "last": "2026-12-20",
+   "bars": 4478,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_BTCUSDT": {
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "bars": 3414,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "bitstamp_ETHUSD": {
+   "first": "2017-08-16",
+   "last": "2026-12-21",
+   "bars": 3415,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "coinbase_ETHUSD": {
+   "first": "2016-05-18",
+   "last": "2026-12-21",
+   "bars": 3868,
+   "missing_days": 2,
+   "missing_sample": [
+    "2016-05-21",
+    "2016-05-22"
+   ]
+  },
+  "yahoo_ETHUSD": {
+   "first": "2017-11-09",
+   "last": "2026-12-20",
+   "bars": 3329,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ETHUSDT": {
+   "first": "2017-08-17",
+   "last": "2026-12-21",
+   "bars": 3414,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ADAUSDT": {
+   "first": "2018-04-17",
+   "last": "2026-12-21",
+   "bars": 3171,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ALGOUSDT": {
+   "first": "2019-06-22",
+   "last": "2026-12-21",
+   "bars": 2740,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ATOMUSDT": {
+   "first": "2019-04-29",
+   "last": "2026-12-21",
+   "bars": 2794,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_BCHUSDT": {
+   "first": "2019-11-28",
+   "last": "2026-12-21",
+   "bars": 2581,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_BNBUSDT": {
+   "first": "2017-11-06",
+   "last": "2026-12-21",
+   "bars": 3333,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_DASHUSDT": {
+   "first": "2019-03-28",
+   "last": "2026-12-21",
+   "bars": 2826,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_DOGEUSDT": {
+   "first": "2019-07-05",
+   "last": "2026-12-21",
+   "bars": 2727,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ETCUSDT": {
+   "first": "2018-06-12",
+   "last": "2026-12-21",
+   "bars": 3115,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_HBARUSDT": {
+   "first": "2019-09-29",
+   "last": "2026-12-21",
+   "bars": 2641,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_LINKUSDT": {
+   "first": "2019-01-16",
+   "last": "2026-12-21",
+   "bars": 2897,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_LTCUSDT": {
+   "first": "2017-12-13",
+   "last": "2026-12-21",
+   "bars": 3296,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_NEOUSDT": {
+   "first": "2017-11-20",
+   "last": "2026-12-21",
+   "bars": 3319,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_TRXUSDT": {
+   "first": "2018-06-11",
+   "last": "2026-12-21",
+   "bars": 3116,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_VETUSDT": {
+   "first": "2018-07-25",
+   "last": "2026-12-21",
+   "bars": 3072,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_XLMUSDT": {
+   "first": "2018-05-31",
+   "last": "2026-12-21",
+   "bars": 3127,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_XRPUSDT": {
+   "first": "2018-05-04",
+   "last": "2026-12-21",
+   "bars": 3154,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_XTZUSDT": {
+   "first": "2019-09-24",
+   "last": "2026-12-21",
+   "bars": 2646,
+   "missing_days": 0,
+   "missing_sample": []
+  },
+  "binance_ZECUSDT": {
+   "first": "2019-03-21",
+   "last": "2026-12-21",
+   "bars": 2833,
+   "missing_days": 0,
+   "missing_sample": []
+  }
+ }
+}
