@@ -21,6 +21,7 @@ SEEN = 125.5                            # bp a trade net at 2x on the sample whe
 OLD = (ROOT / "data/klines_1h", ROOT / "data/fundingRate")
 FRESH = (ROOT / "data/klines_1h_fresh", ROOT / "data/fresh_funding/fundingRate")
 STABLE = {"USDCUSDT", "FDUSDUSDT", "TUSDUSDT", "BUSDUSDT", "USDPUSDT", "USD1USDT", "XUSDUSDT", "USDEUSDT"}
+NOT_CRYPTO = set(json.loads((ROOT / "experiments/venue_gap_v1/results/tradfi_symbols.json").read_text()))   # Binance's own contract type, saved 2026-12-16
 
 
 def ms(day):
@@ -34,7 +35,7 @@ def load(folders, start, end):
     for kd, fd in folders:
         for p in sorted(kd.glob("*.parquet")):
             s = p.stem
-            if s in STABLE or s in c:
+            if s in STABLE or s in NOT_CRYPTO or s in c:
                 continue
             k = pd.read_parquet(p, columns=["t", "close", "volume", "quote_volume"], filters=[("t", ">=", int(grid[0])), ("t", "<", ms(end))])
             if len(k) < 744 or not (fd / p.name).exists():
@@ -101,9 +102,11 @@ def trades(ev, c, f, ok, delay=1):
         w = w[w != j]
         gross = px[b, j] / px[a, j] - 1
         fund = -(cf[b, j] - cf[a + 1, j])
-        rows.append((j, i, gross, fund, np.nanmean(px[b, w] / px[a, w] - 1), np.mean(cf[b, w] - cf[a + 1, w]), len(w)))
-    t = pd.DataFrame(rows, columns=["j", "i", "price", "fund", "basket", "basket_fund", "n_basket"])
+        rows.append((j, i, gross, fund, np.nanmean(px[b, w] / px[a, w] - 1), np.mean(cf[b, w] - cf[a + 1, w]), len(w),
+                     not np.isfinite(c[b:, j]).any(), not f[a + 2:b + 1, j].any()))
+    t = pd.DataFrame(rows, columns=["j", "i", "price", "fund", "basket", "basket_fund", "n_basket", "dead", "no_funding"])
     t["gross"] = t.price + t.fund - t.basket + t.basket_fund
+    assert len(t) and np.isfinite(t.gross).all() and t.n_basket.min() >= 1, "a trade without a price or a basket"
     return t, skipped
 
 
@@ -138,6 +141,8 @@ def read(t, grid, names, mult=2):
             "without_three_best_bp": 1e4 * float(y[~t.j.isin(by.index[:3])].mean()),
             "parts_bp": {k: 1e4 * float(t[k].mean()) for k in ("price", "fund", "basket", "basket_fund", "gross")},
             "one_x_bp": 1e4 * float((t.gross - 2 * LEG).mean()), "three_x_bp": 1e4 * float((t.gross - 6 * LEG).mean()),
+            "dead_exits": int(t.dead.sum()), "dead_at_half_bp": 1e4 * float((y - np.where(t.dead, t.price + 0.5, 0)).mean()),
+            "trades_without_funding": int(t.no_funding.sum()), "smallest_basket": int(t.n_basket.min()),
             "long_only_2x_bp": 1e4 * float((t.price + t.fund - 2 * LEG).mean()),
             "book_bp_day": 1e4 * held / days}
 
@@ -175,10 +180,12 @@ def main():
         out, _ = period([OLD], "2020-01-01", "2020-02-01", "2025-01-01")
         print(json.dumps(out, indent=1))
         return
-    for line in (EXP / "PREREG.sha256").read_text().split("\n"):
-        if line.strip():
-            h, p = line.split()
-            assert hashlib.sha256((ROOT / p).read_bytes()).hexdigest() == h, f"{p} changed since the freeze"
+    sys.path.insert(0, str(ROOT))
+    from lab.prereg import verify
+    verify(EXP / "PREREG.md")
+    spec = (EXP / "PREREG.md").read_text()
+    for q in (Path(__file__), ROOT / "tests/test_squeeze_up.py", ROOT / "experiments/venue_gap_v1/results/tradfi_symbols.json"):
+        assert hashlib.sha256(q.read_bytes()).hexdigest() in spec, f"{q} changed since the freeze"
     res = EXP / "results"
     res.mkdir(exist_ok=True)
     (res / ".read_started").touch(exist_ok=False)

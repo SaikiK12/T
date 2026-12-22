@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (269)
+## Other registered rounds (done, registered or planned) (270)
 
+- **[squeeze_up_v1](squeeze_up_v1/)** R571, REGISTERED PENDING, 1 trial. SQ1: a crypto coin up more than 20% in 30 days whose shorts pay more than 5 bp a day; long 72 hours against an equal-weight short of every other liquid coin; all coins since 2025 pooled with coins outside the first sample 2021-24; mean net a trade at 2x (56 bp), t by week ([PREREG](squeeze_up_v1/PREREG.md))
 - **[listing_young_v1](listing_young_v1/)** R570, REGISTERED PENDING, 2 trials. EARLY1: does carry pay more in a contract's first weeks? R516's rule unchanged (younger contract 3 to 21 days old, partner 30 days older, gap 20% a year, 10 slots, out after day 35) on Binance+Gate+KuCoin, 862 coins; decided from 2025-01 at 2x costs; T1 net a day, T2 yield on capital in use against the ordinary rule ([PREREG](listing_young_v1/PREREG.md), [FINDINGS](listing_young_v1/FINDINGS.md))
 - **[kraken_fast_v1](kraken_fast_v1/)** R569, REGISTERED PENDING, 2 trials. On Kraken's four pairs, 2026-10-01 to 2027-06-30, unread: does R565's monthly-fitted carry rule beat R275's fixed rule (20 slots, 2x), and do 5 slots beat 20 (3x)? One read from 2027-07-01, t by 14-day blocks ([PREREG](kraken_fast_v1/PREREG.md))
 - **[carry_habits_v1](carry_habits_v1/)** R568, REGISTERED PENDING, 2 trials. CEQ5: on 659 coins it was not chosen on, does a hand-set carry rule (exponential mean of the funding gap at 0.3 a day, enter from 7 bp a day, leave at -3) beat R275's fixed rule, and do 5 slots beat 20 under it? Binance+Gate, Binance+KuCoin, Gate+KuCoin, 2021-01 to 2026-09; T1 at 2x costs with 20 slots, T2 at 3x, t clustered by month ([PREREG](carry_habits_v1/PREREG.md), [FINDINGS](carry_habits_v1/FINDINGS.md))
@@ -379,10 +380,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[squeeze_up_v1](squeeze_up_v1/)** No registry row; scope unclassified.
