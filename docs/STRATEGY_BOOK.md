@@ -172,6 +172,35 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 | État | papier du 2026-12-24 (R574), lectures le 2027-04-02 et le 2027-12-17 ; aucune mise |
 | Prochain test | dans une prop firm (PROP4, `docs/archive/PROP_FIRMS.md`) ; accord du propriétaire sur le critère « 55 % de jours gagnants », que cette forme ne peut presque jamais remplir |
 
+## F. Primes de bienvenue des banques et assurances-vie (BONUS1, lu à la source le 22-12-2026)
+**Ce n'est pas du trading.** C'est la seule source mesurée ici où 2 000 € valent plus que 200 000 € : la prime est un montant fixe par personne. Elle ne
+grandit pas avec le capital et ne se touche qu'une fois par banque.
+
+| Offre, page de la banque | Versé en argent | À faire | Frais et durée | Fin de l'offre |
+|---|---|---|---|---|
+| BoursoBank, compte (`boursobank.com`, code BBKOPE180) | 100 € (20 + 40 + 40) | premier versement de 300 €, puis une opération par carte par mois pendant 3 mois | carte Welcome sans frais ; payé en 3 à 4 mois ; **compte à garder 24 mois**, sinon les primes sont reprises | pas de date lue |
+| Hello bank!, Hello One (`hellobank.fr`) | 80 € | ouvrir, garder 3 mois | 0 € avec un usage de la carte par mois, sinon 6 € | 11-01-2027 |
+| BforBank, BforZEN (`bforbank.com`) | 80 € | 15 paiements par carte, 150 € au total, en 90 jours | 5 € par mois après le premier ; payé en 2 mois au plus après la condition | pas de date lue pour cette prime |
+| Monabanq, Pratiq+ (`monabanq.com`) | 80 € (20 + 60), et 60 € de plus | 300 € versés dans le mois ; les 60 € de plus : 30 paiements par carte en 2 mois | 3,90 € par mois | pas de date lue |
+| Fortuneo, carte Fosfo (`fortuneo.fr`, code BIENVENUEFTO) | 30 € (80 € avec la Gold, qui demande 2 200 € nets par mois) | 5 paiements en 90 jours | 0 € avec un paiement par mois ; garder un an, sinon la prime est reprise | pas de date lue |
+| Fortuneo Vie (code 100AVECFTO) | 100 € | 1 000 € au départ, 100 % en fonds en euros possible aujourd'hui en gestion libre | avoir un compte Fortuneo ; pas de rachat total avant 12 mois ; payé en 3 mois | pas de date lue |
+| Assurance vie Hello! | 50 € pour 1 000 €, 100 € pour 2 000 € | versement initial, sans minimum en actions ou autres supports risqués | payé en 20 jours ; délai minimum de garde non lu | 27-01-2027 |
+
+| Pour 2 000 €, la première année | Net |
+|---|---|
+| Tout, 1 000 € dans chaque assurance-vie, 4 mois de frais chez BforBank (20 €) et Monabanq (16 €) | 580 − 36 = **544 €, soit 1,49 € par jour (75 pb)** |
+| Prudent : sans les 30 paiements Monabanq, sans la prime vie de Hello!, et 30 % d'impôt sur le tout | (470 − 36) × 0,7 = **304 €, soit 0,83 € par jour (42 pb)** |
+| Le cash, pour comparer | 0,24 € par jour (1,21 pb) |
+
+- **S'y ajoute** l'intérêt des fonds en euros (2,75 % net de frais en 2025 chez Hello!, avant prélèvements sociaux), non compté.
+- **Laissé de côté :** les primes qui demandent de déplacer ses prélèvements (80 € chez BoursoBank, 80 € chez Monabanq ; en bons d'achat ailleurs), le livret Bfor+ à 3,5 % brut
+  un an (offre jusqu'au 04-01-2027), et Fortuneo Vie à 300 € pour 3 500 € (dossier complet reçu avant le 31-12-2026).
+- **Qui paie :** le budget de recrutement des banques. **La barrière :** une fois par personne, et il faut être un nouveau client.
+- **Supposé :** personne majeure, résidente en France, cliente d'aucune de ces banques, avec assez de dépenses courantes pour 60 à 70 paiements par carte en quatre mois.
+- **Pas vérifié :** l'impôt (aucune page officielle trouvée ; 30 % est le cas prudent), le droit de cumuler chez Hello! la prime du compte (« non cumulable avec toute offre commerciale ») et celle
+  de l'assurance-vie, l'acceptation des dossiers. Oublier de fermer un compte payant mange la prime.
+- **Ce qui dépend du propriétaire :** ouvrir les comptes. Rien à faire côté labo.
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|
