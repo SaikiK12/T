@@ -4,8 +4,8 @@
 par semaine, Callaway-Sant'Anna, bootstrap sauvage par coin). (1) La formule prédit le mécanisme : la part des règlements
 au plancher monte de +0,19 pour +0,18 prévu (Hyperliquid 2023) et de +0,62 pour +0,74 (KuCoin 2026) ; coin par coin,
 l'écart réalisé suit l'écart prévu (pente 1,04 ± 0,17 et 0,74 ± 0,08). (2) L'effet est complet dès le premier règlement
-et ne s'efface pas en 10 à 13 semaines : l'arbitrage ne referme pas un écart de design, seul le prochain changement de
-formule le fait. (3) Les changements observés ont fermé des écarts (KuCoin : −3,5 → +0,1 pb/jour sur les coins les plus
+et ne s'efface pas en 10 à 13 semaines : aucun arbitrage mesurable ne referme un écart de design dans la fenêtre ; le
+prochain changement de formule le fait. (3) Les changements observés ont fermé des écarts (KuCoin : −3,5 → +0,1 pb/jour sur les coins les plus
 touchés) sans en créer. Radar : la vitesse d'entrée ne compte pas (Z_max 6 à 13 mois) ; la taille face aux coûts et le
 préavis de 5 à 11 jours des annonces comptent. Pas de voie forward proposée. Design committé avant toute estimation.
 
