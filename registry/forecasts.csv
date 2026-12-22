@@ -261,3 +261,5 @@ F530,resolve,CB2-A,2026-12-22,CB2 part A read,,docs/reviews/open_questions.md,1,
 F531,resolve,CB2-B,2026-12-22,CB2 part B read,,docs/reviews/open_questions.md,1,"+159 bp a trade at 3x, t 2.4, 20 trades on 9 days; +32 without 2025-10-10"
 F534,resolve,ONEX1,2026-12-22,ONEX1 read against Hyperliquid,,docs/reviews/open_questions.md,1,"gap +8.40 bp a day of notional, month t 10.5; 8.15 of capital at 2x costs; the discount behind it has closed since"
 F535,resolve,ONEX1-gap,2026-12-22,ONEX1 gap past its critical point,,docs/reviews/open_questions.md,1,"t 10.5 against 2.31"
+F532,forecast,R567,2026-12-22,R567 parting_v1: PASS,0.2,experiments/parting_v1/PREREG.md,,0.70 for ten days or more x (0.6 x 0.45 + 0.4 x 0.03)
+F533,forecast,R567-mean,2026-12-22,R567: mean at 3x costs above 0 given ten days or more,0.72,experiments/parting_v1/PREREG.md,,"the same rule made +313 bp a day of trades on 203 other coins, chosen after the fact"

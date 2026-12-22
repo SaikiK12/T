@@ -27,6 +27,10 @@ MARGIN, MIN_DAYS = 100.0, 10                             # bp the mean must keep
 UNIT = 0.05                                             # the two prices agree within 5%, up to a power of ten
 CALM = 30e-4                                            # largest last settled funding rate on either venue, per 8 hours
 SLOTS = 5
+STEP = np.log(2)                                         # a gap this wide an hour later is another contract, not a parting
+WAIT = 24 * 60                                           # minutes an exit waits for both venues to trade before "halted"
+STRESS = 5000.0                                          # bp of one leg charged on a halted trade in the stressed mean
+MAX_HOLES = 0.1                                          # share of orders whose minute files may be missing
 TABLE = ROOT / "experiments/gap_breadth_v1/symbols.csv"
 OUT = ROOT / "experiments/parting_v1/results"
 FUND = {"gate": ROOT / "data/gate_hist/open/funding_applies", "kraken": ROOT / "data/kraken_hist/open/funding"}
@@ -64,7 +68,8 @@ def frame(venue, sym, t0, t1):
     if venue == "gate":
         days = sorted({d.replace(day=1) for d in days})
     d = pd.concat([cf.bars(venue, sym, x.tz_localize("UTC")) for x in days])
-    return d.drop_duplicates("t").set_index(d.drop_duplicates("t").t.astype("int64"))
+    d = d.drop_duplicates("t", keep="last")
+    return d.set_index(d.t.astype("int64")).sort_index()
 
 
 def enter(m, side, med, t):
@@ -79,10 +84,21 @@ def enter(m, side, med, t):
 
 
 def leave(m, t, start):
-    """Minute of the exit: the first common one DELAY to WINDOW minutes past t, else the last common one before that."""
+    """Minute of the exit: the first common one DELAY to WAIT minutes past t, None when the two never trade together."""
     end = (m.index + cf.M - t) / cf.M
-    ok = np.flatnonzero((end >= cf.DELAY) & (end <= cf.WINDOW) & (np.arange(len(m)) > start))
-    return ok[0] if len(ok) else np.flatnonzero(end <= cf.WINDOW)[-1]
+    ok = np.flatnonzero((end >= cf.DELAY) & (end <= WAIT) & (np.arange(len(m)) > start))
+    return ok[0] if len(ok) else None
+
+
+def silent(s, q):
+    """No trade at all on one of the two venues in the WAIT after the exit hour q, by the hourly bars."""
+    return any(not s[k][1][q + 1:q + 1 + WAIT // 60].any() for k in (0, 1))
+
+
+def unit_step(gap):
+    """A gap within UNIT of a power of ten other than one: the contract's unit changed on one venue."""
+    k = np.round(gap / np.log(10))
+    return k != 0 and abs(gap - k * np.log(10)) <= UNIT
 
 
 def rates(venue, sym, t0, t1):
@@ -129,37 +145,52 @@ def calm(x, names, vb):
     return max(last_rate(rates(v, s, t - 72 * cb.H, t), t) for v, s in (("binance", a), (vb, b)))
 
 
-def trade(x, names, vb):
-    """One event's fills. side +1: A (Binance) was dear, so A is sold and B bought. None when no order is sent."""
+def pnl(side, p, q, px="close", other="close"):
+    """Return of one unit a leg from bar p to bar q. side +1 sells A and buys B, -1 the reverse. Sold at px, bought at other."""
+    s, b = ("a", "b") if side > 0 else ("b", "a")
+    return 1 - q[f"{other}_{s}"] / p[f"{px}_{s}"] + q[f"{px}_{b}"] / p[f"{other}_{b}"] - 1
+
+
+def trade(x, names, vb, s):
+    """One event's fills, side +1 when A (Binance) was dear. A string says why there is none: "no order" (no fill in
+    time), "hole" (minutes missing where
+    the hourly bar shows trades), "unit" (a contract's unit changed inside the hold)."""
     a, b = names[x.coin]
     ta, tb = cb.START + (x.e + 1) * cb.H, cb.START + (x.q + 1) * cb.H
-    end = tb + 2 * cf.WINDOW * cf.M
-    m = frame("binance", a, ta, end).join(frame(vb, b, ta, end), lsuffix="_a", rsuffix="_b", how="inner").sort_index()
-    m = m[(m.index >= ta) & (m.index < end)]
+    end = min(tb + WAIT * cf.M, cb.END)
+    A, B = (frame(v, y, ta - cb.H, end) for v, y in (("binance", a), (vb, b)))
+    if not all(((k.index >= ta - cb.H) & (k.index < ta)).any() for k in (A, B)):
+        return "hole"                                       # both venues traded in the decision hour, says the hourly bar
+    A, B = (k[(k.index >= ta) & (k.index < end)] for k in (A, B))
+    m = A.join(B, lsuffix="_a", rsuffix="_b", how="inner")
     i = enter(m, x.sign, x.med, ta)
     if i is None:
-        return None
-    o = leave(m, tb, i)
-    if o <= i:
-        return None
-    p, q = m.iloc[i], m.iloc[o]
+        return "no order"
+    p, t0, o = m.iloc[i], m.index[i] + cf.M, leave(m, tb, i)
+    halted = o is None and silent(s[x.coin], x.q)
 
-    def pnl(sell_a, buy_a, sell_b, buy_b):                # prices when A is the dear leg: sell A, buy B, then the reverse
-        return 1 - buy_a / sell_a + sell_b / buy_b - 1
+    def apart(la, lb):
+        return pd.concat([la.add_suffix("_a"), lb.add_suffix("_b")])
 
-    if x.sign > 0:
-        close = pnl(p.close_a, q.close_a, q.close_b, p.close_b)
-        worst = pnl(p.low_a, q.high_a, q.low_b, p.high_b)
-    else:
-        close = pnl(p.close_b, q.close_b, q.close_a, p.close_a)
-        worst = pnl(p.low_b, q.high_b, q.low_a, p.high_a)
+    if o is not None:
+        q, t1 = m.iloc[o], m.index[o] + cf.M
+    elif halted:                                            # each leg at its own last print by the planned exit, or both at
+        t1 = max(tb + cf.WINDOW * cf.M, t0)                 # the last common one: the worse of the two
+        o = int(np.searchsorted(m.index, t1)) - 1
+        q = min(m.iloc[o], apart(*(k[k.index < t1].iloc[-1] for k in (A, B))), key=lambda k: pnl(x.sign, p, k))
+    else:                                                   # both trade, never in the same minute: each at its own next print
+        o, own = len(m) - 1, [k[k.index + cf.M >= max(tb, t0) + cf.DELAY * cf.M] for k in (A, B)]
+        if any(k.empty for k in own):
+            return "hole"
+        q, t1 = apart(*(k.iloc[0] for k in own)), max(k.index[0] for k in own) + cf.M
+    if unit_step(np.log(q.close_a / q.close_b) - x.med):
+        return "unit"
     path = m.iloc[i:o + 1]
     la, lb = -x.sign * (path.close_a / p.close_a - 1), x.sign * (path.close_b / p.close_b - 1)
-    t0, t1 = m.index[i] + cf.M, m.index[o] + cf.M
     fund = x.sign * (funding("binance", a, t0, t1) - funding(vb, b, t0, t1))
     return {"in_min": (t0 - ta) / cf.M, "hours": (t1 - t0) / cb.H, "gap_in_bp": x.sign * (np.log(p.close_a / p.close_b) - x.med) * 1e4,
-            "price_bp": close * 1e4, "worst_bp": worst * 1e4, "fund_bp": fund * 1e4, "leg_low": min(la.min(), lb.min()),
-            "usd_a": p.v_a * p.close_a, "v_b": p.v_b * p.close_b}
+            "price_bp": pnl(x.sign, p, q) * 1e4, "worst_bp": pnl(x.sign, p, q, "low", "high") * 1e4, "fund_bp": fund * 1e4,
+            "halted": halted, "leg_low": min(la.min(), lb.min()), "usd_a": p.v_a * p.close_a, "v_b": p.v_b * p.close_b}
 
 
 def book(names, vb):
@@ -167,24 +198,43 @@ def book(names, vb):
     ev = cf.events(s)
     ev["med"] = usual(s, ev)
     ev["when"] = pd.to_datetime(cb.START + (ev.e + 1) * cb.H, unit="ms")
-    odd = ~same_asset(ev.med)
-    info = {"coins": len(s), "events": len(ev), "dropped_not_the_same_price": int(odd.sum())}
-    ev = ev[~odd].reset_index(drop=True)
+    odd, wide, late = ~same_asset(ev.med), ev.still_bp > STEP * 1e4, ev.q + WAIT // 60 + 1 >= (cb.END - cb.START) // cb.H
+    info = {"coins": len(s), "events": len(ev), "dropped_not_the_same_price": int(odd.sum()),
+            "dropped_gap_of_two_or_more": int((wide & ~odd).sum()), "dropped_last_days": int((late & ~odd & ~wide).sum())}
+    ev = ev[~(odd | wide | late)].reset_index(drop=True)
     with ThreadPoolExecutor(6) as pool:
         ev["funding_8h"] = list(pool.map(lambda x: calm(x, names, vb), ev.itertuples()))
         info["no_funding_record"], info["dropped_funding_not_calm"] = int(np.isinf(ev.funding_8h).sum()), int((ev.funding_8h > CALM).sum())
         ev = ev[ev.funding_8h <= CALM].reset_index(drop=True)
-        got = list(pool.map(lambda x: trade(x, names, vb), ev.itertuples()))
-    keep = [g is not None for g in got]
+        got = list(pool.map(lambda x: trade(x, names, vb, s), ev.itertuples()))
+    keep = [isinstance(g, dict) for g in got]
+    info |= {f"no_trade_{k.replace(' ', '_')}": got.count(k) for k in ("no order", "hole", "unit")}
     if not any(keep):
         raise SystemExit(f"no trade: {info}")
-    d = pd.concat([ev[keep].reset_index(drop=True), pd.DataFrame([g for g in got if g])], axis=1)
+    d = pd.concat([ev[keep].reset_index(drop=True), pd.DataFrame([g for g in got if isinstance(g, dict)])], axis=1)
     return d.sort_values("when").reset_index(drop=True), info
 
 
+def by_day(net, day):
+    return pd.Series(np.asarray(net, float)).groupby(np.asarray(day)).mean()
+
+
+def verdict(d, holes=0):
+    """The decision of the PREREG. d: price_bp, worst_bp, fund_bp, halted, day of each trade; holes: orders left out for a
+    missing file."""
+    out = decide(d.price_bp + d.fund_bp - COST["3x"], d.day)
+    out["worst_prices_mean_1x"] = float(by_day(d.worst_bp + d.fund_bp - COST["1x"], d.day).mean())
+    out["stressed_mean_3x"] = float(by_day(d.price_bp + d.fund_bp - COST["3x"] - STRESS * d.halted, d.day).mean())
+    if holes > MAX_HOLES * (holes + len(d)):
+        out["verdict"] = "INCOMPLETE"
+    elif out["verdict"] == "PASS" and (out["worst_prices_mean_1x"] < MARGIN or out["stressed_mean_3x"] <= 0):
+        out["verdict"] = "NULL"
+    return out
+
+
 def decide(net, day):
-    """net: bp a trade after 3x costs; day: the UTC day of each trade. A day counts once, by the mean of its trades."""
-    u = pd.Series(np.asarray(net, float)).groupby(np.asarray(day)).mean()
+    """net: bp a trade after costs; day: the UTC day of each trade. A day counts once, by the mean of its trades."""
+    u = by_day(net, day)
     n = len(u)
     if n < MIN_DAYS:
         return {"verdict": "INCOMPLETE", "trades": len(net), "days": n}
@@ -213,33 +263,36 @@ def slots(d, net):
 def report(d, info):
     day = d.when.dt.floor("D")
     net = d.price_bp + d.fund_bp - COST["3x"]
-    out = dict(info) | decide(net, day)
+    out = dict(info) | verdict(d.assign(day=day), info.get("no_trade_hole", 0))
     year = d.when.dt.year
     out |= {"mean_by_trade_1x": (net + 56).mean(), "mean_by_trade_2x": (net + 28).mean(), "mean_by_trade_3x": net.mean(),
             "price_only_3x": decide(d.price_bp - COST["3x"], day),
-            "worst_prices_1x": decide(d.worst_bp + d.fund_bp - COST["1x"], day), "funding_bp": d.fund_bp.mean(),
+            "worst_prices_1x": decide(d.worst_bp + d.fund_bp - COST["1x"], day), "halted": int(d.halted.sum()), "funding_bp": d.fund_bp.mean(),
             "median": net.median(), "share_above_0": (net > 0).mean(), "skew": net.skew(), "worst": net.min(), "best": net.max(),
             "best_five_share": net.nlargest(5).sum() / net.sum(), "hours": d.hours.median(), "minutes_to_fill": d.in_min.median(),
             "by_year": {int(y): [len(v), round(v.mean(), 1)] for y, v in net.groupby(year)},
             "without_2025_10_10": decide(net[day != "2025-10-10"], day[day != "2025-10-10"]),
             "cheap_leg_on_binance": (d.sign < 0).mean(), "one_trade_a_coin": decide(*(x[~d.coin.duplicated()] for x in (net, day))),
             "legs_losing_45pct": int((d.leg_low < -0.45).sum()), "legs_losing_90pct": int((d.leg_low < -0.9).sum()),
-            "median_usd_minute_binance": d.usd_a.median(), "book_of_5_at_1x": slots(d, net)}
+            "median_usd_minute_binance": d.usd_a.median(), "book_of_5_at_1x": slots(d, net + 56), "book_of_5_at_3x": slots(d, net)}
     return json.loads(json.dumps(out, default=lambda v: float(v)), parse_float=lambda v: round(float(v), 3))
 
 
-def power(net, day, draws=3000, seed=567):
-    """Whole days of the seen trades drawn at random, their mean shifted to a share of what was seen."""
-    rng, days = np.random.default_rng(seed), np.unique(day)
-    groups = [net[day == k].to_numpy() for k in days]
-    mu = net.mean()
-    for n in (12, 20, 40):
-        for share in (1.0, 0.5, 0.33, 0.0):
+def power(d, draws=1000, seed=567):
+    """Whole days of the seen trades drawn at random, every price shifted so that the mean of the days is a share of what
+    was seen. 0.65 is one standard error under the seen mean."""
+    rng, days = np.random.default_rng(seed), np.unique(d.day)
+    mu = by_day(d.price_bp + d.fund_bp - COST["3x"], d.day).mean()
+    groups = [d[d.day == k] for k in days]
+    for n in (10, 14, 20, 40):
+        for share in (1.0, 0.65, 0.5, 0.0):
             v = []
-            for _ in range(draws if n == 20 else 1000):
+            for _ in range(draws):
                 pick = rng.integers(0, len(days), n)
-                x = np.concatenate([groups[k] - mu * (1 - share) for k in pick])
-                v.append(decide(x, np.repeat(np.arange(n), [len(groups[k]) for k in pick]))["verdict"])
+                x = pd.concat([groups[k] for k in pick])
+                cut = mu * (1 - share)
+                x = x.assign(day=np.repeat(np.arange(n), [len(groups[k]) for k in pick]), price_bp=x.price_bp - cut, worst_bp=x.worst_bp - cut)
+                v.append(verdict(x)["verdict"])
             print(f"{n} days, mean {mu * share:5.0f} bp: PASS {v.count('PASS') / len(v):.2f} HARM {v.count('HARM') / len(v):.3f}")
 
 
@@ -249,18 +302,18 @@ def dev(vb="gate"):
     print(json.dumps(report(d, info), indent=1))
     d.to_csv(cf.DIR / f"parting_dev_{vb}.csv", index=False)
     if vb == "gate":
-        power(d.price_bp + d.fund_bp - COST["3x"], d.when.dt.floor("D"))
+        power(d.assign(day=d.when.dt.floor("D")))
 
 
 def run():
+    """Nothing is printed or written before the whole book is priced, so a download that fails can be started again."""
     OUT.mkdir(parents=True, exist_ok=True)
-    try:
-        with open(OUT / "attempt.txt", "x") as f:
-            f.write(f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M} UTC\n")
-    except FileExistsError:
-        raise SystemExit("R567 was run already") from None
+    if (OUT / "attempt.txt").exists():
+        raise SystemExit("R567 was run already")
     cb.DIRS["binance"] = ("klines_1h_fresh", "volume")
     d, info = book(fresh(), "gate")
+    with open(OUT / "attempt.txt", "x") as f:
+        f.write(f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M} UTC\n")
     d.round(4).to_csv(OUT / "trades.csv", index=False)
     out = report(d, info)
     (OUT / "decision.json").write_text(json.dumps(out, indent=1) + "\n")

@@ -88,8 +88,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (265)
+## Other registered rounds (done, registered or planned) (266)
 
+- **[parting_v1](parting_v1/)** R567, REGISTERED PENDING, 1 trial. CB2 on 659 coins never read for it: when Binance and Gate perps of one coin part by 500 bp and the gap is still 200 bp an hour later and at the minute of the order, with calm funding on both, buy the cheap leg and sell the dear one; minute fills, funding in, 84 bp a round trip; a UTC day counts once; PASS needs t past the 97.5% point, a mean of 100 bp (also at the worst prices of each minute and 1x costs), above 0 without the best day and with halted trades charged 5,000 bp more ([PREREG](parting_v1/PREREG.md))
 - **[eu_carry_v1](eu_carry_v1/)** R566, REGISTERED PENDING, 1 trial. BSTP1/ONEX1: a two-legged carry between One Trading and Bitstamp, both EU-regulated: long where the mean of the last 14 daily gaps says funding is lower (band 2 bp), nine coins, days 2026-10-01 to 2026-12-21 never opened before; mean whole net at 2x costs (28 bp a round trip), week-clustered t past the 97.5% point and the mean at or above the 3-month bill ([PREREG](eu_carry_v1/PREREG.md), [FINDINGS](eu_carry_v1/FINDINGS.md))
 - **[carry_band_v1](carry_band_v1/)** R565, REGISTERED PENDING, 2 trials. CEQ1: the cross-venue funding book with its signal speed, slot price and entry/exit thresholds computed monthly from the gap's own dynamics and the cost (fixed point of arXiv 1203.5957) against R275's fixed 14-day 5%/2.5% rule, on 14 venue pairs, 203 coins, to 2026-09-30. T2 decides: ten pairs without Kraken, paired daily difference at 2x costs, month-clustered t past the 97.5% point; T1, Kraken pairs from 2026-05-01, must agree in sign ([PREREG](carry_band_v1/PREREG.md))
 - **[llm_replay_v1](llm_replay_v1/)** R563, REGISTERED PENDING, 3 trials. Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07-06 to 2026-09-24 (after my training data), six random cards a day, calls on every card, up to three trades a day with my own entries, exits and daily management; H1 net R, H2 mirror X of the orders as set at entry, H3 calls mirror X (fixed exit), Holm over three; trading verdict and calls verdict ([PREREG](llm_replay_v1/PREREG.md), [FINDINGS](llm_replay_v1/FINDINGS.md))
@@ -375,10 +376,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[parting_v1](parting_v1/)** No registry row; scope unclassified.

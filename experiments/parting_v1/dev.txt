@@ -2,49 +2,57 @@
  "coins": 201,
  "events": 77,
  "dropped_not_the_same_price": 0,
+ "dropped_gap_of_two_or_more": 1,
+ "dropped_last_days": 0,
  "no_funding_record": 1,
- "dropped_funding_not_calm": 38,
+ "dropped_funding_not_calm": 37,
+ "no_trade_no_order": 8,
+ "no_trade_hole": 0,
+ "no_trade_unit": 0,
  "verdict": "PASS",
- "mean": 280.093,
- "t": 2.82,
+ "mean": 312.727,
+ "t": 2.784,
  "crit": 2.16,
- "without_best_day": 234.035,
+ "without_best_day": 252.149,
  "trades": 31,
  "days": 14,
- "mean_by_trade_1x": 335.132,
- "mean_by_trade_2x": 307.132,
- "mean_by_trade_3x": 279.132,
+ "worst_prices_mean_1x": 256.608,
+ "stressed_mean_3x": 312.727,
+ "mean_by_trade_1x": 383.262,
+ "mean_by_trade_2x": 355.262,
+ "mean_by_trade_3x": 327.262,
  "price_only_3x": {
   "verdict": "PASS",
-  "mean": 265.353,
-  "t": 2.752,
+  "mean": 293.265,
+  "t": 2.703,
   "crit": 2.16,
-  "without_best_day": 225.648,
+  "without_best_day": 232.94,
   "trades": 31,
   "days": 14
  },
  "worst_prices_1x": {
   "verdict": "NULL",
-  "mean": 224.073,
-  "t": 1.933,
+  "mean": 256.608,
+  "t": 1.993,
   "crit": 2.16,
-  "without_best_day": 172.78,
+  "without_best_day": 190.197,
   "trades": 31,
   "days": 14
  },
- "funding_bp": 35.181,
- "median": 340.081,
- "share_above_0": 0.806,
- "skew": 0.971,
+ "halted": 0,
+ "funding_bp": 38.861,
+ "median": 340.798,
+ "share_above_0": 0.839,
+ "skew": 1.094,
  "worst": -590.361,
- "best": 1625.059,
- "best_five_share": 0.513,
- "hours": 3.017,
+ "best": 1736.856,
+ "best_five_share": 0.476,
+ "hours": 3.967,
  "minutes_to_fill": 6.0,
  "by_year": {
   "2021": [
    19,
-   313.4
+   391.9
   ],
   "2025": [
    12,
@@ -53,20 +61,20 @@
  },
  "without_2025_10_10": {
   "verdict": "PASS",
-  "mean": 284.341,
-  "t": 2.653,
+  "mean": 319.485,
+  "t": 2.638,
   "crit": 2.179,
-  "without_best_day": 234.799,
+  "without_best_day": 254.422,
   "trades": 19,
   "days": 13
  },
  "cheap_leg_on_binance": 0.548,
  "one_trade_a_coin": {
   "verdict": "PASS",
-  "mean": 298.572,
-  "t": 2.398,
+  "mean": 344.849,
+  "t": 2.353,
   "crit": 2.228,
-  "without_best_day": 240.544,
+  "without_best_day": 255.926,
   "trades": 26,
   "days": 11
  },
@@ -75,21 +83,32 @@
  "median_usd_minute_binance": 42415.761,
  "book_of_5_at_1x": {
   "trades": 24,
-  "bp_day_of_capital": 0.356,
+  "bp_day_of_capital": 0.491,
+  "worst_day_bp": -53.436,
+  "best_day_bp": 346.872,
+  "best_day_share": 0.336
+ },
+ "book_of_5_at_3x": {
+  "trades": 24,
+  "bp_day_of_capital": 0.427,
   "worst_day_bp": -59.036,
-  "best_day_bp": 168.876,
-  "best_day_share": 0.226
+  "best_day_bp": 330.072,
+  "best_day_share": 0.368
  }
 }
-12 days, mean   279 bp: PASS 0.68 HARM 0.000
-12 days, mean   140 bp: PASS 0.28 HARM 0.000
-12 days, mean    92 bp: PASS 0.19 HARM 0.002
-12 days, mean     0 bp: PASS 0.04 HARM 0.012
-20 days, mean   279 bp: PASS 0.88 HARM 0.000
-20 days, mean   140 bp: PASS 0.39 HARM 0.000
-20 days, mean    92 bp: PASS 0.23 HARM 0.001
-20 days, mean     0 bp: PASS 0.03 HARM 0.014
-40 days, mean   279 bp: PASS 0.99 HARM 0.000
-40 days, mean   140 bp: PASS 0.65 HARM 0.000
-40 days, mean    92 bp: PASS 0.36 HARM 0.000
-40 days, mean     0 bp: PASS 0.03 HARM 0.019
+10 days, mean   313 bp: PASS 0.58 HARM 0.000
+10 days, mean   203 bp: PASS 0.31 HARM 0.000
+10 days, mean   156 bp: PASS 0.22 HARM 0.000
+10 days, mean     0 bp: PASS 0.03 HARM 0.021
+14 days, mean   313 bp: PASS 0.73 HARM 0.000
+14 days, mean   203 bp: PASS 0.40 HARM 0.000
+14 days, mean   156 bp: PASS 0.25 HARM 0.000
+14 days, mean     0 bp: PASS 0.03 HARM 0.022
+20 days, mean   313 bp: PASS 0.87 HARM 0.000
+20 days, mean   203 bp: PASS 0.50 HARM 0.000
+20 days, mean   156 bp: PASS 0.35 HARM 0.000
+20 days, mean     0 bp: PASS 0.02 HARM 0.025
+40 days, mean   313 bp: PASS 0.98 HARM 0.000
+40 days, mean   203 bp: PASS 0.73 HARM 0.000
+40 days, mean   156 bp: PASS 0.46 HARM 0.000
+40 days, mean     0 bp: PASS 0.01 HARM 0.022
