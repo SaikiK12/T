@@ -1,0 +1,7 @@
+,kraken>hyperliquid,kraken>lighter,deribit>hyperliquid,deribit>lighter,dydx>hyperliquid,dydx>lighter
+kraken>hyperliquid,1.000,0.297,-0.054,-0.032,-0.015,-0.017
+kraken>lighter,0.297,1.000,-0.004,0.093,-0.039,0.091
+deribit>hyperliquid,-0.054,-0.004,1.000,0.409,0.153,0.271
+deribit>lighter,-0.032,0.093,0.409,1.000,-0.058,-0.044
+dydx>hyperliquid,-0.015,-0.039,0.153,-0.058,1.000,0.690
+dydx>lighter,-0.017,0.091,0.271,-0.044,0.690,1.000
