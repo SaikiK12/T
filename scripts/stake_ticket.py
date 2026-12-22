@@ -16,7 +16,7 @@ For each lane (R509 Kraken + Hyperliquid, R520 Deribit + Hyperliquid, R524 Bitfi
 
 The header reads DRY RUN unless `--passed RID` names a read that has PASSED on its date. This tool never runs a read.
 
-usage: python scripts/stake_ticket.py [--capital 2000] [--leverage 2.5] [--lanes R509,R520,R524] [--passed RID]
+usage: python scripts/stake_ticket.py [--capital 2000] [--leverage 1] [--lanes R509,R520,R524] [--passed RID]
                                       [--offline] [--out PATH]
 """
 import argparse
@@ -279,7 +279,7 @@ def render(out, capital, leverage, passed, offline):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--capital", type=float, default=2000.0)
-    ap.add_argument("--leverage", type=float, default=2.5)
+    ap.add_argument("--leverage", type=float, default=1.0)      # SLOT2: 1.5x is not covered by history
     ap.add_argument("--lanes", default="R509,R520,R524")
     ap.add_argument("--passed", default="", help="the read that PASSED on its date (R510, R521, R523 or R527)")
     ap.add_argument("--offline", action="store_true", help="do not read books (format check only)")

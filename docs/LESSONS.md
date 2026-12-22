@@ -36,6 +36,11 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Changes.** `CLAUDE.md`, step 4: the plain-rule line now covers fitted rules and formulas (L121, promoted by L124), and the line on
   what a bar means names the last print of a closed contract.
 
+- **Added the same morning.** SLOT2 (how much leverage a book of 5 pairs can carry) went to a measurement although the lab had simulated
+  the same two accounts on 24 November. My search had failed: the tool wanted commas, I gave spaces and had silenced its error, so I
+  read an empty answer as "nothing here". `scripts/seen_rounds.py` now takes both and says when it finds nothing. An empty search
+  result is checked once with a word I know is in the lab.
+
 ## L123 · 2026-12-22 · The first PASS that frees money, and what its headline left out
 - **What happened.**
   - R510 passed at 30 days ([FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md)): 3.97 bp a day net on the Kraken +

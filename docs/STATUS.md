@@ -242,6 +242,13 @@
   - **Intérêt sur la marge (Kraken, ouvert en Europe le 16 décembre) :** au plus 0,12 € par jour sur 2 000 €, et c'est un prêt à Kraken.
   - **AMF, depuis le 3 décembre :** levier 10 pour les perpétuels crypto d'une plateforme européenne agréée, 2 ailleurs.
   - Bitstamp contre Hyperliquid : rien. One Trading contre Hyperliquid : à la hauteur du cash, à surveiller.
+  - **Levier de la mise 1 : 1, et non 1,5** (SLOT2, [registre](reviews/open_questions.md)). Sur trois ans et demi de Binance + Hyperliquid, un
+    compte à 1,5x aurait été liquidé : une pièce vendue qui fait ×8 à ×10 grossit jusqu'à vider le compte. Ramener chaque jambe à sa
+    taille une fois par semaine règle l'essentiel, pour environ 0,2 pb par jour.
+  - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que
+    personne n'a lus. Une seule lecture, début juillet 2027.
+  - **Hors crypto, trusts anglais décotés :** la décote se referme le jour de l'annonce (TRUST1, plutôt non). Reste une question sur les
+    trusts en liquidation qui rachètent par tranches (TRUST2), en attente d'une source de prix.
   - Rangement : `docs/reviews/` passe de 97 à 44 entrées, le reste est dans `docs/archive/`.
 - **22-12-2026, R510 : PASS, la première lecture qui libère la mise 1** (Kraken + Hyperliquid, 30 jours, du 20-11 au
   19-12 ; [FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md), relu par un critique).
@@ -262,6 +269,12 @@
 - **22-12-2026, Kiro travaille aussi sur le dépôt** (branches `kiro/*`) : ses numéros sont séparés des miens, et rien de
   son travail n'est fusionné sans lecture. Un cycle du labo part toutes les 3 h 30 (00 h 07, 03 h 37,
   07 h 07, 10 h 37, 14 h 07, 17 h 37, 21 h 07, heure de Paris), à la demande du propriétaire.
+  - **Ce que Kiro a tranché au 22-12** (lu dans ses pages, non refait par moi) : portage sur toutes les paires de plateformes, nul sur
+    septembre-novembre 2026 (R600) ; achat au comptant et vente du perpétuel, nul (R601) ; levier, aucun gain (R602) ; liquidations
+    forcées, heure du fixing des ETF, avance d'une plateforme sur l'autre, ordres passifs : nuls (R650-R652, R700, R701) ; annonces
+    macro et options d'un jour : rien de négociable (R750, R751, R755) ; prêts de stablecoins : 0,53 pb par jour, sous le cash
+    (R752) ; coffres HLP et LLP : 2,9 et 3,0 pb par jour en 2026, avec un risque de perte brutale. Sa conclusion sur le portage
+    rejoint la mienne : seules les paires achetées sur Kraken paient encore.
 - **18-12-2026, l'arbitrage statistique NQ contre ES du reel 27 (R564, brouillon, pas encore lancé) :** la règle du
   reel est codée et testée, et le premier critique (7 points bloquants) est appliqué. Il manque les données : des
   barres d'une minute ES, NQ et ZN (Databento, 3,38 $ pour 2026, 18,59 $ pour 2022-2026). Le changement de machine
