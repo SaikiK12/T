@@ -296,7 +296,11 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "experiments" / "a_carrypool_fwd" / "power"))
     ap.add_argument("--paths", type=int, default=400)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--measured-costs", action="store_true",
+                    help="optimistic sensitivity: Kraken and Hyperliquid at R510's measured walks (18 / 7.6 bp per leg-side) without the taker fee, as if both legs were filled as maker at zero fee")
     a = ap.parse_args()
+    if a.measured_costs:
+        COSTS.update(kraken=18.0, hyperliquid=7.6)   # optimistic: R510's measured walk, taker fee dropped
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     venues = LONG_ZERO + SHORT_FLOOR
