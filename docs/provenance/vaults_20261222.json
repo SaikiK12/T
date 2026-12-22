@@ -1,0 +1,100 @@
+{
+"folder": "data/vaults_20261222",
+"source": "POST https://api.hyperliquid.xyz/info vaultDetails (HLP 0xdfc24b077bc1425ad1dea75bcb6f8158e10df303); GET https://mainnet.zklighter.elliot.ai/api/v1/account?by=index&value=281474976710654 (LLP pool_info); https://coins.llama.fi/chart (JLP, GM ETH-USDC, GM BTC-USDC, GLP, gDAI, gUSDC, MLP); https://api.geckoterminal.com (JLP/USDC pool OHLCV); https://api.llama.fi/hacks. All cut in memory at 2026-11-11T00:00:00Z (R446/R447 score from 2026-11-11, R449 from 2026-11-12); only kept points written",
+"script": "scripts/fetch_vault_nav.py",
+"recorded_utc": "2026-12-22T03:33:20Z",
+"excluded": [],
+"files": 16,
+"bytes": 1124244,
+"combined_sha256": "fa7afb310d70831489ac2dd162848121a77a12e4f92a3f15072c4342a0d55042",
+"subfolders": {
+".": {
+"files": 16,
+"bytes": 1124244
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "fetch_log.json",
+"bytes": 4693,
+"sha256": "dc727ab4a5d687dca4b8f7506a8db887ad9360188a8fb172d401dd0a11179235"
+},
+{
+"path": "gt_jlp_usdc.csv",
+"bytes": 18789,
+"sha256": "c73118d8142e841277b035a07e2990fc58760b54197b38e1cbc5d817104f5c88"
+},
+{
+"path": "hlp_alltime.csv",
+"bytes": 5340,
+"sha256": "e990fae110fa3363a84ff894749d4ca093f470c1c95f45df3e5aaa34da20f774"
+},
+{
+"path": "hlp_meta.json",
+"bytes": 822,
+"sha256": "17bf700b783a194759213abb3843a0c66e62fb985d826ad6d799a4e255671264"
+},
+{
+"path": "hlp_perp_alltime.csv",
+"bytes": 4231,
+"sha256": "bf78db4962c9de4502ee00f915c71fd6ee028ce17f1b3331e761c899e0513204"
+},
+{
+"path": "llama_gdai_arb.csv",
+"bytes": 39700,
+"sha256": "95bbf292c5fe39fb905d00fc7995e91e5391086d096bf0a9fa3d8d311470fd8f"
+},
+{
+"path": "llama_glp_arb.csv",
+"bytes": 32664,
+"sha256": "b09714bcfd19be665b965217c2cfc31a313771cd986bc1b09190aec70621ff62"
+},
+{
+"path": "llama_gm_btc_usdc.csv",
+"bytes": 32885,
+"sha256": "62e2b21a0531ad4a104c09aa1c2be616732663ac69aacd98480e5a6a6e4059c1"
+},
+{
+"path": "llama_gm_eth_usdc.csv",
+"bytes": 33742,
+"sha256": "421cf6cefe7372052b650b1b885ec37de892754a1a5b942a049e29f224ba66d8"
+},
+{
+"path": "llama_gusdc_arb.csv",
+"bytes": 14922,
+"sha256": "543a1be7780a11cbc698115a2d73d74e5f96e5d2f3409283dc7a935164dbff93"
+},
+{
+"path": "llama_hacks.json",
+"bytes": 832156,
+"sha256": "2db90f098f104cb4eddd8ed46a39e723fd980edd4e6ed4af53cd572c0a2832a8"
+},
+{
+"path": "llama_jlp.csv",
+"bytes": 23232,
+"sha256": "526a6f33da4daae48b0978f0b98243ce9c29eb4a893975f7caad2c45629abcb1"
+},
+{
+"path": "llama_mlp_arb.csv",
+"bytes": 33316,
+"sha256": "a3a0d52865393072e6d782ff17bf54cc0f8d4e03590b3af62963eb459f166fa3"
+},
+{
+"path": "llp_daily_returns.csv",
+"bytes": 23986,
+"sha256": "07b485a35bc304e80ec434e818f726aa05425dce61e33df732a13566d08d0e61"
+},
+{
+"path": "llp_meta.json",
+"bytes": 162,
+"sha256": "19745b7c3f7cfc0fda25275ddb0a5e3e119baca7d19fc3383ffa1737b97b39b0"
+},
+{
+"path": "llp_share_prices.csv",
+"bytes": 23604,
+"sha256": "27d00df9f8f6803bebebfbf52698f27c54c549de66a088eb0427349e100abc3a"
+}
+]
+}
