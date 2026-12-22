@@ -72,9 +72,9 @@ experiments/                        4463  one folder per lane: PREREG (frozen), 
 lab/                                 142  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            396  received sources, research designs and prototypes
+research/                            399  received sources, research designs and prototypes
   datasets/                           15  small tracked datasets
-  discovery/                           8  discovery notes
+  discovery/                          11  discovery notes
   fixtures/                            6  test fixtures
   intake/                            324  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
