@@ -241,3 +241,4 @@
 | `experiments/xsalt_v1/PREREG.md` | `docs/ALTCOIN_LEADS.md` |
 | `experiments/xvenue_v1/PREREG.md` | `docs/CLAIMS.md` |
 | `experiments/xvfund_v1/PREREG.md` | `docs/loop/STATE.md` |
+| `docs/reviews/stepback_20261116/` (seven reports) | `docs/archive/STEPBACK_ROOM_20261116.md` |

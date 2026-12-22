@@ -340,9 +340,9 @@ not to add process.
        prior there is low.
      - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
      - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
-       scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. First score
-       (n 7): Brier 0.249 against 0.278 leave-one-out and 0.250 for 0.5, so nothing is established yet. The high bin
-       leans overconfident (L056, L057).
+       scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90
+       (2026-12-22) the ledger is calibrated: Brier 0.169 against 0.237 leave-one-out; bins 0.12, 0.45 and 0.72 came
+       true 0.14, 0.40 and 0.74 of the time (at n 7 nothing was established; L056, L057).
    - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
      Four of my five FAILs in R507-R525 were foreseeable this way.
    - Then freeze, run once, and read the by-year table before the headline, with the best year's share of the total:
