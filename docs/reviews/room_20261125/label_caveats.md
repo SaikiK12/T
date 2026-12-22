@@ -139,3 +139,7 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R527 gap_combo3_fast** (look 1, read 2026-12-15): PASS at 20 common scored days, combined fund_book NW t 5.18,
   cumulative net +0.41%; no money on this look (Harvey block, addendum 2026-11-26b), and the 30-day look
   (`scripts/read_gap3_fast_30d.py`, addendum 2026-12-15) runs from 12-25 (`experiments/gap_combo3_fast/FINDINGS.md:1`).
+- **R700 c_maker_lat_v1** (read 2026-12-22): NULL; the registry row still reads REGISTERED / PENDING from
+  registration. 0 of 30 decided cells eligible; all 240 cells lose before fees (best decided fee-0 mean −1.94 bp per
+  fill, day-clustered t −22.3, 79,632 fills; net at 1x/2x/3x −8.94 / −15.94 / −22.94 bp); holdout not read
+  (`experiments/c_maker_lat_v1/FINDINGS.md:1`).
