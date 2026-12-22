@@ -9,6 +9,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 
 - [`__main__`](__main__.py): Common entry point over existing tools; default is help, never a live tick.
 - [`acquisition_budget`](acquisition_budget.py): Durable conservative acquisition reservations; no network or permission grant.
+- [`allocator`](allocator.py): Bayesian allocator (brick 4 of the adaptive meta-strategy, docs/reviews/dynamic_strategy_20261222.md section 4).
 - [`allvenue`](allvenue.py): All-venue funding panel (edge campaign 1): symbol identity across venues.
 - [`anytime`](anytime.py): Sequential monitoring of a daily P&L mean, checked every day without a fixed sample size.
 - [`anytime_v2`](anytime_v2.py): lab.anytime v2: identical to the frozen lab/anytime.py except that long_run_sd uses the exact integer bandwidth floor(n^(1/3)) its docstring states.

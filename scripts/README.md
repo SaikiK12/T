@@ -552,13 +552,14 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (202)
+## Tools and everything else (203)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
 - [`acquire_cde_carry_bars.py`](acquire_cde_carry_bars.py): Four fixed public CDE candle pages for a registered economic successor; counts only.
 - [`acquire_cde_contract_tail.py`](acquire_cde_contract_tail.py): One tiny historical-source qualification, not a forward loop or native journal writer.
+- [`allocate.py`](allocate.py): Bayesian allocator report (brick 4 of the adaptive meta-strategy; lab/allocator.py).
 - [`announce_events.py`](announce_events.py): Legs for the announcement-family scan (R271) from Binance's three notice catalogs (data/recorders/notices/binance_{news,delisting,listing}.csv, scripts/record_notices.py).
 - [`append_only_check.py`](append_only_check.py): Refuse a change that removes lines from the lab's append-only files (L094, L095; repo audit plan P0-1).
 - [`asiaclose_rule.py`](asiaclose_rule.py): R468 asiaclose_v1 rule, frozen in experiments/asiaclose_v1/PREREG.md: Asian single-stock perps on trade.xyz and Lighter trade every hour, but their reference exchange (KRX, TSE, HKEX, SSE) is shut ...
