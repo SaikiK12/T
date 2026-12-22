@@ -62,15 +62,12 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                676  reading guides, rules, method dossiers, reviews and provenance
+docs/                                677  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
-  methods/                             8  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        108  one provenance record per data folder
-  reviews/                           403  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
   methods/                             9  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        108  one provenance record per data folder
-  reviews/                           402  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           403  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4518  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 143  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -86,9 +83,6 @@ research/                            404  received sources, research designs and
 scripts/                             729  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               564  unittest suite, one module per script or lab module
-scripts/                             728  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
-templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               563  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
