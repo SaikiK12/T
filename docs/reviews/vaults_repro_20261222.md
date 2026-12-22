@@ -194,6 +194,20 @@ Mars, Aftermath, Wasabi, Ostium and Drift. Two took a large share of depositors'
   two lowers the variance of the market part. It does not lower the drain or venue tail, which is specific to each
   venue. HLP and A1 share Hyperliquid, so a Hyperliquid failure would hit both legs at once.
 
+### A combined LLP + carry book, in sample (`mix_llp_carry.csv`; daily rebalanced weights, seen days, no drain inside)
+| Carry book and window | LLP weight | bp/day | sd, bp | Sharpe (annual) | Worst day | Max drawdown |
+|---|---|---|---|---|---|---|
+| A1, 2025-12-08..2026-11-10 (338 days) | 0 | 6.72 | 18.1 | 7.1 | −47 bp | −0.57% |
+| | 0.5 | 4.82 | 9.7 | 9.5 | −27 bp | −0.43% |
+| | 1 | 2.92 | 7.8 | 7.2 | −40 bp | −0.49% |
+| A4, 2026-01-01..09-30 (273 days) | 0 | 2.60 | 9.5 | 5.2 | −42 bp | −0.51% |
+| | 0.5 | 2.79 | 6.1 | 8.8 | −20 bp | −0.28% |
+| A4, 2025-01-17..2026-09-30 (622 days, LLP's crash days inside) | 0.5 | 11.34 | 52.7 | 4.1 | −335 bp (2025-03-03) | −4.49% |
+
+- Half and half cuts the daily sd by about 40-50% against either book alone, because the daily correlation is near 0.
+- This is a seen sample. A1's rule was picked on its window, and LLP's 2026 had no crash day. The drain or venue tail
+  of §4 comes on top and does not diversify within one venue.
+
 ## 6. A forward test? Power first (`power.csv`)
 | Series | sd, bp a day (long-run) | MDE at 90 / 180 / 365 days (one-sided 5%, 80%) | Anytime crossing day at a +1.3 bp/day effect |
 |---|---|---|---|

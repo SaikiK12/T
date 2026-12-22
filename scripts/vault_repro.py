@@ -446,6 +446,22 @@ def main():
     pw = power_table(daily, st)
     pw.to_csv(OUT / "power.csv", index=False)
     print(pw.to_string(index=False))
+    mix = []
+    for bname, b, lo, hi in (("A1 Kraken+HL", a1, "2025-12-08", "2026-11-10"), ("A4 12 pairs", a4, "2025-01-17", "2026-09-30"),
+                             ("A4 12 pairs", a4, "2026-01-01", "2026-09-30")):
+        jn = pd.concat([daily["LLP"].rename("v"), b.rename("b")], axis=1).dropna()
+        jn = jn[(jn.index >= lo) & (jn.index <= hi)]
+        for w in (0.0, 0.25, 0.5, 1.0):
+            x = w * jn.v + (1 - w) * jn.b
+            nav = (1 + x).cumprod()
+            mix.append({"book": bname, "from": lo, "to": hi, "days": len(x), "llp_weight": w, "bp_day": 1e4 * x.mean(),
+                        "sd_bp": 1e4 * x.std(ddof=1), "sharpe_ann": float(x.mean() / x.std(ddof=1) * np.sqrt(365)),
+                        "worst_bp": 1e4 * x.min(), "worst_day": str(x.idxmin().date()),
+                        "max_dd_pct": 100 * vn.drawdown_stats(nav)["max_dd"]})
+    mix = pd.DataFrame(mix)
+    mix.to_csv(OUT / "mix_llp_carry.csv", index=False)
+    with pd.option_context("display.width", 250, "display.float_format", "{:.2f}".format):
+        print(mix.to_string(index=False))
     ek = ekill_table(daily, tb)
     ek.to_csv(OUT / "ekill_llp.csv", index=False)
     print(ek.to_string(index=False))
