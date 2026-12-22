@@ -77,6 +77,17 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
   - The AMF rule amended on 2026-11-19 caps French retail crypto perps at 10x on a PCCA trading platform, 2x
     otherwise.
 
+- **Vault drain hazard, measured** ([vault hazard](vault_hazard_20261222.md)).
+  - 7 drains of at least 5% in 58.2 pool-years: 12.0% a year (Garwood 90% interval 5.6–22.6%, recomputed
+    independently). Large drains (20% or more) run at 3.4% a year; venue failure at 4.6% a year (1.6–10.5%).
+  - For one vault, the expected loss is about 1.0 bp/day and the 1-in-20-year loss 8.9% (bootstrap 6–36%). The
+    1-in-100-year loss is the whole deposit.
+  - After the hazard, HLP or LLP nets about 0.7–0.9 bp/day over the T-bill. That clears the stake's bar of 0.39
+    bp/day over cash in expectation, with a fat tail.
+  - Sizing: at most 20% of the stake per venue, or 40% split between HLP and LLP.
+- **Data overlap disclosed** on issue #7: Kiro's R600/R601 sealed window and the FUNDMATH/CARRYPOOL studies read
+  Kraken funding from 2026-10-01, which R569 (frozen later the same morning) treats as unopened.
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
@@ -85,7 +96,7 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
 | 2 | Owner account checks (no code) | Kraken EEA perps access and leverage. Do Kraken Earn balances and Hyperliquid USDC keep earning while posted as margin? That adds about +1.5 bp/day if so. | [funding math §4](funding_math_20261222.md) |
 | 3 | Passive entry on the Hyperliquid legs (R513's method) | Worth about 0.4 bp/day on the one paying edge. Kraken's legs are already covered: R513 PASS at gate 0 (+4.91 bp per leg-side), with R514 forward. *Corrected 2026-12-22: the first version of this row said no Kraken study existed.* | New unit, using R513's `scripts/run_passive_kraken.py` as the template |
 | 4 | R702 zero-fee maker, hedged | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
-| 5 | Vault drain hazard | Counting pool-years from DefiLlama's derivatives TVL replaces the assumed hazards, which drive the stake result. | `wt-vaults` |
+| 5 | ~~Vault drain hazard~~ **done** ([vault hazard](vault_hazard_20261222.md)) | Counting pool-years from DefiLlama's derivatives TVL replaces the assumed hazards, which drive the stake result. | `wt-vaults` |
 | 6 | Identity guard (BUGDATA work in progress) | Ticker reuse across venues (the NU case). The draft `lab/identity_guard.py` is unverified. | `wt-bug-data`, branch `kiro/w2-bug-data` |
 | 7 | STATUS rewrite + generated findings ledger | So the owner reads the state in one page. | `wt-findings-docs` (not started) |
 | 8 | Cost map, engine parity, ops health, frontier scan | Drafts exist for the cost map and the frontier scan; the other two are not started. | `wt-costwall`, `wt-frontier`, `wt-engine-parity`, `wt-ops-health` |
