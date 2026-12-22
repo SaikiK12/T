@@ -1,0 +1,123 @@
+{
+ "load": {
+  "series_days": 2607762,
+  "complete_days": 2499777,
+  "flag_dropped_days": 76442,
+  "dup_dropped_days": 21155,
+  "series": 4924,
+  "last_hour_read": "2026-09-30T23:00:00+00:00",
+  "btc_last_bar": "2026-09-29"
+ },
+ "build": {
+  "pairs": 28998,
+  "left_censored": 21272,
+  "zero_life": 2415
+ },
+ "episodes": 279592,
+ "episodes_by_class": {
+  "level": 219132,
+  "design": 31692,
+  "inverse": 28768
+ },
+ "venue_start": {
+  "binance": [
+   "2021-01-01",
+   true
+  ],
+  "bitfinex": [
+   "2021-01-01",
+   true
+  ],
+  "bitget": [
+   "2021-01-01",
+   true
+  ],
+  "deribit": [
+   "2022-03-11",
+   false
+  ],
+  "dydx": [
+   "2023-10-27",
+   false
+  ],
+  "gate": [
+   "2021-01-01",
+   true
+  ],
+  "hyperliquid": [
+   "2023-06-08",
+   false
+  ],
+  "kraken": [
+   "2022-03-22",
+   false
+  ],
+  "kucoin": [
+   "2021-01-01",
+   true
+  ],
+  "lighter": [
+   "2025-01-18",
+   false
+  ],
+  "mexc": [
+   "2021-01-01",
+   true
+  ],
+  "okx": [
+   "2021-01-01",
+   true
+  ],
+  "okx_xperp": [
+   "2026-09-16",
+   false
+  ]
+ },
+ "cox_rows": 2801693,
+ "cox_all": {
+  "rows_used": 2800881,
+  "rows_dropped_nan": 812,
+  "events": 260826,
+  "zph_global_chi2": 2455.1434847295213,
+  "zph_global_p": 0.0,
+  "loglik": -3011093.4110258454,
+  "loglik0": -3015950.541052795
+ },
+ "cox_convergence": {
+  "rows_used": 2800881,
+  "rows_dropped_nan": 812,
+  "events": 176259,
+  "zph_global_chi2": 1918.7194486733513,
+  "zph_global_p": 0.0,
+  "loglik": -2018290.8584987249,
+  "loglik0": -2022776.9091971363
+ },
+ "cox_reversal": {
+  "rows_used": 2800881,
+  "rows_dropped_nan": 812,
+  "events": 84567,
+  "zph_global_chi2": 1151.7425481756206,
+  "zph_global_p": 4.256122895822419e-238,
+  "loglik": -983493.4534042975,
+  "loglik0": -1000313.3283053999
+ },
+ "hazard_exit_age": {
+  "0.0": {
+   "design": null,
+   "inverse": null,
+   "level": null
+  },
+  "2.26": {
+   "design": null,
+   "inverse": 240,
+   "level": 240
+  }
+ },
+ "best_cap_insample": {
+  "design": 1000000,
+  "inverse": 365,
+  "level": 1000000
+ },
+ "static_trades": 121745,
+ "seconds": 436.5
+}
