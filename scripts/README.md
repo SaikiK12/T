@@ -542,7 +542,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (183)
+## Tools and everything else (184)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -718,6 +718,7 @@ line is the first line of the script's own docstring.
 - [`untested_26_empirical_lab.py`](untested_26_empirical_lab.py): Empirical Proof Engine for ALL 26 UNTESTED Methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 - [`usdtmint_rule.py`](usdtmint_rule.py): R460 usdtmint_v1 rule, frozen in experiments/usdtmint_v1/PREREG.md: after Tether mints USDT on Tron or Ethereum (an Issue event of the token contract), does BTC rise over the next 4 or 24 hours by ...
 - [`usopen_rule.py`](usopen_rule.py): usopen_fwd (R371): R300's pick, forward.
+- [`vault_hazard.py`](vault_hazard.py): Drain hazard of perp-DEX house vaults and LP pools, measured on a pool-year denominator (VAULTHAZARD unit, 2026-12-22).
 - [`vault_repro.py`](vault_repro.py): Reproduce the lab's house-vault yields (HLP, LLP about 3 bp a day in 2026) from the raw public series that scripts/fetch_vault_nav.py saved, and measure tails, drawdowns, the excess over the ...
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.

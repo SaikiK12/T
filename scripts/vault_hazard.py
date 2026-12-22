@@ -379,6 +379,29 @@ HACK_EVENTS = [
 ]
 
 
+# Recovery outcomes read in post-mortems (web search/web_fetch 2026-12-22). (name, day) -> (final rule, text, source).
+# final rule: a float = final loss fraction; ("recovered", x) = loss at the event x (1 - x).
+RECOVERY = {
+    ("GMX V1 EVM", "2025-07-09"): (0.0, "yes: about $44M distributed as GLV incl. $2M from the DAO treasury",
+                                   "https://www.theblock.co/news/ecosystems/2025-08-14-gmx-44-million-compensation-plan-366890 "
+                                   "(search snippet; page 403); https://gov.gmx.io/t/glp-distribution-plan-of-action/4703"),
+    ("Mango Markets V3", "2022-10-11"): (0.0, "largely: $67M returned by the attacker, DAO voted 42M USDC for v3 "
+                                         "depositor reimbursements (pro-rata rate not verified)",
+                                         "https://dailyhodl.com/2022/10/21/mango-dao-unanimously-approves-42000000-"
+                                         "reimbursement-proposal/ (search snippet)"),
+    ("Ostium", "2026-07-15"): (("recovered", 649967.55 / 23752746.0),
+                               "partly: 649,968 USDC recovered pays losses <= 1,000 USDC in full; larger holders get "
+                               "pro-rata recoveries, not guaranteed",
+                               "https://docs.ostium.com/legal/olp-recovery-plan-terms (fetched 2026-12-22, sec. 4.3, 5.2, 9.1)"),
+    ("Drift Trade", "2026-04-01"): (("recovered", 0.010421), "no: recovery token redeemable for 0.0104 USDT per $ of loss "
+                                    "on 2026-12-15; relaunch wound down",
+                                    "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-"
+                                    "face-one-cent-on-the-dollar/ (fetched 2026-12-22)"),
+    ("AFX Bridge", "2026-07-22"): (None, "not known: 30% bounty offered for a 70% return",
+                                   "https://cryptobriefing.com/afx-trade-exploiter-white-hat-deal/ (search snippet)"),
+}
+
+
 def load_tvl(slug):
     p = DATA / "tvl" / f"{slug}.csv"
     if not p.exists():
@@ -452,10 +475,15 @@ def build_events(den):
         ret = float(h.get("returnedFunds") or 0.0)
         tv = tvl_before(slug, int(h["date"]))
         gross = min(1.0, amt / tv) if tv and tv > 0 else float("nan")
+        src2 = ""
+        if (name, day) in RECOVERY:
+            final, whole, src2 = RECOVERY[(name, day)]
         if final == "returned":
             fin = max(0.0, (amt - ret) / tv)
         elif final is None:
             fin = gross
+        elif isinstance(final, tuple):
+            fin = gross * (1.0 - final[1])
         else:
             fin = float(final)
         rows.append({"date": day, "slug": slug, "pool": POOLS[slug][0], "line": line, "cause": cause,
@@ -463,7 +491,8 @@ def build_events(den):
                                "llama_hacks.json): " + (h.get("classification") or "") + "; " +
                                (h.get("technique") or ""),
                      "loss_usd": amt, "returned_usd": ret, "tvl_before_usd": tv, "loss_frac": gross,
-                     "final_frac": fin, "final_known": final is not None, "made_whole": whole})
+                     "final_frac": fin, "final_known": final is not None, "made_whole": whole,
+                     "recovery_source": src2})
     # LLP share price (Lighter API pool_info, data/vaults_20261222/llp_share_prices.csv): 7-day episodes
     lp = llp_prices()
     for s, w, r in drain_episodes(lp.ts_ms / 1000.0, lp.share_price, 0.05, 7.0):
