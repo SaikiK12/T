@@ -11,6 +11,8 @@ Haiku reports, kept as written; what I checked myself comes first.
   best and the ten worst it stays). The levels it could not match are two windows, 228 and 153 days.
 - **Critic of R569's plan:** both blocking points were real (the July fetch would have skipped old files and stopped at 2026-09-30); answered
   in `experiments/kraken_fast_v1/PREREG.md` section 11.
+- **Critic of SLOT2:** every figure rebuilt; its correction of the cause (jumps within hours at 5 pairs, slow growth at 20) is in the row.
+  Left open: Kraken's BIO close of 5 April 2026 on a volume of 619, a thin print to check before the Kraken basis tail is trusted.
 - **Reader, 16 UK trusts that let holders out for cash:** I read INOV's announcement (investormeetcompany 4207504): tender at 21.12p for 21.42%
   of the shares, record date 23 July 2025, paid 30 July. Every other figure is the reader's, many from search snippets. It took prices from
   Yahoo through the fetch tool; the lab does not go back there without the owner's word.
@@ -293,3 +295,46 @@ TRUSTS WHOSE WRITTEN MECHANISM CAN FIRE 2026-12 TO 2027-12
 - VIP: discount-control policy (0-10%) and fixed life; not checked.
 
 Note for the lab: TRUST1's kill line ("median net under 2.4 bp a day") cannot be tested from these data: the day-0 discount, the cash date and the price series are sourced for only about half the cases, and the sourced ones do not give a bp-a-day net.
+
+## Critic: SLOT2
+
+SLOT2 critique (critic 5). Scratch only in /tmp/claude-0/s/502728273239/scratchpad/crit5/. Nothing written under the repo. Rows dated after 2026-09-30 were not read by my code: my parquet reads push down t < 2026-10-01, but the lab's spec loader reads whole files and truncates in memory (as the script does).
+
+**1. Reproduced: yes.** My own stress code (no import of account/safe) matches every number in slot2.txt to 2 decimals, for both pairs, K20 and K5, and 1d/3d/7d. Trades come from lab.xfund_v2.replay via the spec loader: 181/561 trades (Kraken+HL / Binance+HL K20), 51/120 at K5. No trade lacks a Binance price, and no Binance hour is missing inside a holding window.
+
+**2. Numbers, leverage at 3-day transfers (Kraken+HL K5 / Binance+HL K5 / Binance+HL K20; first is the Kraken or Binance account, second the HL account):**
+- Script assumptions: 2.31 / 2.25 ; 1.06 / 1.32 ; 0.90 / 0.93
+- HL maint 5%: 2.31 / 2.89 ; 1.06 / 1.67 ; 0.90 / 1.33. The binding account stays Binance at 1.06, so the 16.7% is not binding.
+- Simultaneous close instead of hourly extremes: 2.47 / 2.37 ; 1.17 / 1.68 ; 1.03 / 0.97
+- Sum of each leg's own worst hour: 1.96 / 2.12 ; 1.03 / 1.24 ; 0.89 / 0.86
+- Binance maint 2.5% / 10%: K5 1.11 / 0.96 ; K20 0.93 / 0.85
+- Weekly resize, extremes: 2.24 / 2.17 ; 1.37 / 1.22 ; 1.48 / 2.28 (reproduces the row)
+- Weekly resize plus close: 2.39 / 2.32 ; 2.08 / 1.73 ; 2.70 / 2.38. This variant passes 1.5 on Binance+HL.
+- Funding included (per account, venue rates): changes at most 0.03, except Kraken K20 5.96 to 6.30. Not binding.
+- Fees 5 bp in and out: no change at 2 decimals.
+
+Formula checks: day/hour alignment holds (t is an open time on the hour; a bar ending in (d-1, d] is xfund's convention). Shorts take the high, longs the low. Maintenance is on notional at the adverse price, which is conservative. A leg ending inside the window is counted through its last day. The transfer-phase max is a correct worst-case reading. The unmodelled items are transfer latency and fees, the pool's basis P&L (the model has none, since both accounts use Binance prices), and ADL.
+
+**3. Binding events (3-day, script assumptions; the bars are real, not bad ticks):**
+- K5 Binance account: short ACE, day 2026-08-14, open 0.122, hour high 0.379, volume 3.8e9.
+- K5 HL account: short BERA, day 2026-02-11, open 0.493, high 1.370.
+- K5 Kraken account: short BIO, day 2026-04-16.
+- K20 HL account: short WIF and SEI, day 2024-03-08.
+- K20 Binance account: long WIF, day 2024-04-13 (low 1.88 after 3.46 on 04-11).
+
+**4. The "8 to 10 times in March 2024" claim is false as stated.** WIF: entry 2024-02-09 at 0.219, peak hour 2.38 on 03-08, about 10.9x. In March alone it went from 1.24 to 4.87, 3.9x. SEI: entry 2023-11-03 at about 0.11, high 1.147 on 03-16, about 10x. In March alone it went from 0.86 to 1.15, 1.3x. The "3.4 times its first size" reproduces at K20 (3.31 and 3.36), not at K5 (1.92 and 1.77). The weekly resize does what its comment says: sub-legs reset at absolute 7-day boundaries, and P&L is marked daily, so there is no hidden entry-price reset.
+
+**BLOCKING**
+- B1: The cause in the row, and in card A1 ("à cause de pièces vendues qui font ×8 à ×10"), is wrong for the K5 numbers that decided the verdict. Their binding days are 2026-08-14 (ACE) and 2026-02-11 (BERA). WIF and SEI bind only at K20. Command: `scripts/measure_slot_margin.py`, diag; my bind.py output.
+- B2: "Legs resized weekly" was not a registered variant (the registration says margin rebalanced every 1, 3, 7 days). It was chosen after the verdict from a grid of transfer gaps and stresses. It is the reason 1x is not 2x. Its return and turnover are unmeasured: funding and fees on the resize are not charged.
+
+**SHOULD FIX**
+- S1: Kraken+HL (stake 1's pair) passes the registered bar at K5/3d (2.31 / 2.25), on 274 days. The 1x comes from the joint "both pairs" rule, not from a Kraken+HL failure. Say so.
+- S2: R280's "safe at 1x or 2x" at 20 slots is contradicted on Binance+HL (0.90 at 3 days). 1x needs daily transfers (1.27) or the resize.
+- S3: The Kraken+HL worst basis day (2026-04-06) is a thin print. Kraken BIO's close on 2026-04-05 is 0.0165 on volume 619, against 249,624 the next day. Its "+10%" is a print artifact, the L098/L121 pattern. Treat the Kraken+HL basis tail as contaminated until checked.
+
+**MINOR**
+- The 5%/16.7% maintenance values are not checked against venue tiers (no network). Venue tiers depend on notional.
+- Transfer latency and ADL are not modelled.
+
+**Not checked:** venue maintenance tables, the raw Kraken trades behind the BIO print, the transfer process, and HL's ADL rules.

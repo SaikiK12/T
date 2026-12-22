@@ -243,8 +243,9 @@
   - **AMF, depuis le 3 décembre :** levier 10 pour les perpétuels crypto d'une plateforme européenne agréée, 2 ailleurs.
   - Bitstamp contre Hyperliquid : rien. One Trading contre Hyperliquid : à la hauteur du cash, à surveiller.
   - **Levier de la mise 1 : 1, et non 1,5** (SLOT2, [registre](reviews/open_questions.md)). Sur trois ans et demi de Binance + Hyperliquid, un
-    compte à 1,5x aurait été liquidé : une pièce vendue qui fait ×8 à ×10 grossit jusqu'à vider le compte. Ramener chaque jambe à sa
-    taille une fois par semaine règle l'essentiel, pour environ 0,2 pb par jour.
+    compte à 1,5x aurait été liquidé : une pièce vendue triple en une heure (ACE, 14 août 2026) ou grossit pendant des mois (WIF, SEI).
+    Kraken + Hyperliquid seul aurait tenu à 1,5x, mais sur neuf mois seulement. Avec 5 paires, même à 1x la marge est mince sur
+    l'historique long.
   - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que
     personne n'a lus. Une seule lecture, début juillet 2027.
   - **Hors crypto, trusts anglais décotés :** la décote se referme le jour de l'annonce (TRUST1, plutôt non). Reste une question sur les
