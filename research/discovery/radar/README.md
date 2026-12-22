@@ -27,7 +27,7 @@ python scripts/radar.py history --long orderly --short extended   # served histo
 2. **Live funding scan, allowed series only.** OKX (global), Bitget, Aster, dYdX and Deribit, and since the NEWVENUES
    unit (2026-12-22) Extended, Pacifica, ApeX Omni, Orderly, Aevo and Paradex, for every coin listed on at least two
    of them. Paradex funding accrues through an index, so the radar reads the index at each UTC midnight (one request
-   per day and market, at most 100 markets a run) and differences it. Pacifica is throttled to one request per 1.5 s. For each venue pair and coin it computes:
+   per day and market, at most 100 markets a run) and differences it. Pacifica is throttled to one request per 3 s. For each venue pair and coin it computes:
    - the 7- and 14-day mean of (short venue's funding - long venue's funding), in bp/day per unit notional of one leg;
    - the share of positive days over the 14 days;
    - the net after a round trip of both legs (taker fee twice per leg plus the $1,000 buy and sell book walks)

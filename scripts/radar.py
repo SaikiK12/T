@@ -275,7 +275,7 @@ class HttpFail(Exception):
         self.code = code
 
 
-HOST_GAP = {"api.pacifica.fi": 1.5}     # Pacifica answered HTTP 429 at 2 requests a second (2026-12-22)
+HOST_GAP = {"api.pacifica.fi": 3.0}     # Pacifica answered HTTP 429 at 2 and at 0.67 requests a second (2026-12-22)
 
 
 class Http:
