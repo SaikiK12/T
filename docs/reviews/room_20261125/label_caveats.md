@@ -139,6 +139,42 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R527 gap_combo3_fast** (look 1, read 2026-12-15): PASS at 20 common scored days, combined fund_book NW t 5.18,
   cumulative net +0.41%; no money on this look (Harvey block, addendum 2026-11-26b), and the 30-day look
   (`scripts/read_gap3_fast_30d.py`, addendum 2026-12-15) runs from 12-25 (`experiments/gap_combo3_fast/FINDINGS.md:1`).
+
+## R750 d_macro_release_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R750 d_macro_release_v1** (REGISTERED / PENDING in the registry): **done: T1 PARTIAL, T2 PARTIAL** by the frozen
+  rule, run once 2026-12-21. No PASS. Continuation after US CPI, payrolls and FOMC releases (16-minute delay, 4 h)
+  earns +27.4 bp gross per event in 2024-2026 (t 1.33) and +3.4 bp at 2x (t 0.17); -28.6 bp (t -1.04) in 2021-2023.
+  2024 holds 95% of the net sum, one FOMC 47% (`experiments/d_macro_release_v1/FINDINGS.md:1-7`).
+
+## R751 d_event_vol_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R751 d_event_vol_v1** (REGISTERED / PENDING in the registry): **done: T1 NULL, T2 NULL** by the frozen rule, run
+  once 2026-12-21. The Deribit BTC/ETH one-day ATM straddle on 62 US CPI, payrolls and FOMC days (2024-11..2026-11)
+  earns +3.8 bp gross per event short (t 0.18), -14.1 bp at 2x; contrast against same-weekday non-event days t 0.26.
+  Event-day IV is marked up about 7 vol points and that is about fair. Measured taker cost of a one-day straddle:
+  BTC about 8 bp, ETH about 10 bp (`experiments/d_event_vol_v1/FINDINGS.md:1-9`).
+
+## R752 d_defi_yield_v1: decided on 2026-12-21 (added 2026-12-21)
+- **R752 d_defi_yield_v1** (REGISTERED / PENDING in the registry): **done: T1 FAIL, T2 FAIL** by the frozen rule, run
+  once 2026-12-21. Blue-chip USD stablecoin lending (26 DefiLlama pools on Ethereum, Arbitrum, Base) over
+  2025-12..2026-11, net of gas, swaps and a 0.5%/yr haircut on 2,000 USD: the monthly basket 1.94%/yr at 1x (excess
+  over DGS3MO -0.53 bp/day, t -4.59), the weekly rotation 2.45%/yr (-0.39, t -2.54); both far under the 1.52 bp/day
+  bar. Gross before costs: basket 3.47%/yr, rotation 4.64%/yr, cash 3.86%/yr. sUSDe (reference) equal to cash
+  (`experiments/d_defi_yield_v1/FINDINGS.md:1-14`).
+
+## R753 d_macro_release_fwd: superseded by R754 on 2026-12-21 (added 2026-12-21)
+- **R753 d_macro_release_fwd** (REGISTERED / PENDING in the registry): **superseded by R754 d_macro_release_fwd_v2
+  before its first event**, with no ticket written and no forward price read. Review v1 found failure paths in its
+  frozen runner (one persistent download error stops every later event and the read; a missing Binance CHECKSUM is
+  accepted unchecked; an FOMC moved into another month is traded twice; the read marker is written before the read).
+  R754 keeps R753's rule, window, costs and read date (2027-12-20) with those paths fixed, and carries 0 trials.
+  F242/F243 are voided by F244/F245 and re-entered as F246/F247 (`experiments/d_macro_release_fwd/NOTES.md:1`).
+- **R750 d_macro_release_v1:** its FINDINGS lines "A PARTIAL here has no forward lane attached" and "This rung
+  closes" were overtaken by the campaign's forward step; see the note of 2026-12-21 at the end of
+  `experiments/d_macro_release_v1/FINDINGS.md`.
+- **R700 c_maker_lat_v1** (read 2026-12-22): NULL; the registry row still reads REGISTERED / PENDING from
+  registration. 0 of 30 decided cells eligible; all 240 cells lose before fees (best decided fee-0 mean −1.94 bp per
+  fill, day-clustered t −22.3, 79,632 fills; net at 1x/2x/3x −8.94 / −15.94 / −22.94 bp); holdout not read
+  (`experiments/c_maker_lat_v1/FINDINGS.md:1`).
 - **R510 xfund_eea_fast** (look 1, read 2026-12-19): PASS at 30 scored days, fund_book NW t 4.54, cumulative net +1.19%;
   not blind, no proof that the stake beats cash (`experiments/xfund_eea_fast/FINDINGS.md:3`). Later looks stay sealed.
 - **R557 borrow_carry_v1** (2026-12-15): (a) ALIVE on ETH on Hyperliquid only, resting on WETH's Aave supply yield and on
@@ -155,6 +191,11 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).
 - **R565 carry_band_v1** (2026-12-22): PASS (`experiments/carry_band_v1/FINDINGS.md:1`).
 - **R568 carry_habits_v1** (2026-12-22): NULL and NO (`experiments/carry_habits_v1/FINDINGS.md:1`).
+- **R702 c_zerofee_hedge_v1** (read 2026-12-22): NULL; the registry row still reads REGISTERED / PENDING from
+  registration. 0 of 12 cells eligible; all 12 lose before fees in discovery and again in the holdout (read once,
+  descriptive): Lighter hedged L 1 s gross −2.75 / −2.41 bp (1,426 / 1,231 fills), net at 1x/2x/3x −7.75 / −13.25 /
+  −18.75 bp in discovery; MEXC hedged L 1 s net 1x −14.61; mid already −1.9 bp (Lighter) / −2.6 bp (MEXC) past the
+  limit at the fill (`experiments/c_zerofee_hedge_v1/FINDINGS.md:1`).
 - **R521 xfund_dhl_fast** (look 1, read 2026-12-22): FAIL (`experiments/xfund_dhl_fast/FINDINGS.md:3`).
 - **R523 gap_combo_fast** (look 2, read 2026-12-22): PASS, all from the Kraken lane (`experiments/gap_combo_fast/FINDINGS.md:3`).
 - **R570 listing_young_v1** (2026-12-22): T1 FAIL, T2 REVERSED (`experiments/listing_young_v1/FINDINGS.md:1`).

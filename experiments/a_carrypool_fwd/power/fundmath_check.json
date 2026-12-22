@@ -1,0 +1,44 @@
+{
+ "eea_fwd_common:fundmath_excess_0.67": {
+  "effect_bp": 0.67,
+  "sd_lr_bp": 4.641515859992896,
+  "median_day": 315,
+  "day80": 603,
+  "power_365": 0.555
+ },
+ "eea_fwd_common:cash_bar_excess_0.39": {
+  "effect_bp": 0.3900000000000001,
+  "sd_lr_bp": 4.641515859992896,
+  "median_day": 1084,
+  "day80": null,
+  "power_365": 0.1825
+ },
+ "eea_common:fundmath_excess_0.67": {
+  "effect_bp": 0.67,
+  "sd_lr_bp": 5.422691659089934,
+  "median_day": 479,
+  "day80": 920,
+  "power_365": 0.42
+ },
+ "eea_common:cash_bar_excess_0.39": {
+  "effect_bp": 0.3900000000000001,
+  "sd_lr_bp": 5.422691659089934,
+  "median_day": null,
+  "day80": null,
+  "power_365": 0.135
+ },
+ "all_common:fundmath_excess_0.67": {
+  "effect_bp": 0.67,
+  "sd_lr_bp": 4.881257077653813,
+  "median_day": 353,
+  "day80": 695,
+  "power_365": 0.5075
+ },
+ "all_common:cash_bar_excess_0.39": {
+  "effect_bp": 0.3900000000000001,
+  "sd_lr_bp": 4.881257077653813,
+  "median_day": 1175,
+  "day80": null,
+  "power_365": 0.155
+ }
+}

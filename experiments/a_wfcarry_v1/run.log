@@ -1,0 +1,20 @@
+legs 5808, pairs 16616, Mondays 305 (2021-02-01..2026-11-30); cost source {'book': 3844, 'proxy': 739, 'default': 622, 'thin': 603}; load 30s
+all L7 K10 done 36s
+all L7 K20 done 42s
+all L14 K10 done 47s
+all L14 K20 done 53s
+all L30 K10 done 58s
+all L30 K20 done 64s
+eea L7 K10 done 69s
+eea L7 K20 done 74s
+eea L14 K10 done 79s
+eea L14 K20 done 84s
+eea L30 K10 done 89s
+eea L30 K20 done 95s
+new L7 K10 done 100s
+new L7 K20 done 106s
+new L14 K10 done 111s
+new L14 K20 done 117s
+new L30 K10 done 122s
+new L30 K20 done 128s
+verdict NULL; lead L30 K10; 163s

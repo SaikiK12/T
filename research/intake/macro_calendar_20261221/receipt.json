@@ -1,0 +1,126 @@
+{
+ "file": "releases.csv",
+ "sha256": "57cc1ffcea3abb609e9edd1f164eb135bc7280812ae6050b5a3496e84019a4c5",
+ "bytes": 41775,
+ "rows": {
+  "NFP": 84,
+  "CPI": 83,
+  "FOMC": 63,
+  "FOMC_UNSCHEDULED": 2
+ },
+ "source_copy": "data/macro_calendar/releases.csv",
+ "script": "scripts/fetch_release_calendar.py",
+ "fetched_utc": "2026-12-21T19:00:48Z",
+ "requests": {
+  "CPIAUCSL": 80,
+  "PAYEMS": 80
+ },
+ "urls": [
+  "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+  "https://www.bls.gov/schedule/news_release/bls.ics",
+  "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm"
+ ],
+ "sources": {
+  "bls_archive": {
+   "url": "research/intake/bls_schedule_20261103/schedule.ics",
+   "sha256": "92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501",
+   "bytes": 80672,
+   "events": 313
+  },
+  "bls_live": {
+   "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "CPIAUCSL": {
+   "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=CPIAUCSL",
+   "releases": 83,
+   "reference_months_not_found": [
+    "2025-10",
+    "2026-12"
+   ],
+   "bls_schedule_days_not_alfred": [],
+   "alfred_days_not_bls": []
+  },
+  "PAYEMS": {
+   "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS",
+   "releases": 84,
+   "reference_months_not_found": [
+    "2026-12"
+   ],
+   "bls_schedule_days_not_alfred": [],
+   "alfred_days_not_bls": []
+  },
+  "fomc": {
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "sha256": "fd2f9f0ad736d540557eccf03739a39df7bd8bdd197e7fe36179dc6657c32242",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+   ]
+  },
+  "fomc_2020": {
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2020.htm",
+   "sha256": "2bedb614d68c7016b489ff1153ef43350bea06f72ca75d665b83c91779b15099",
+   "meetings": [
+    [
+     "2020-01-29",
+     true
+    ],
+    [
+     "2020-03-02",
+     false
+    ],
+    [
+     "2020-03-15",
+     false
+    ],
+    [
+     "2020-04-29",
+     true
+    ],
+    [
+     "2020-06-10",
+     true
+    ],
+    [
+     "2020-07-29",
+     true
+    ],
+    [
+     "2020-09-16",
+     true
+    ],
+    [
+     "2020-11-05",
+     true
+    ],
+    [
+     "2020-12-16",
+     true
+    ]
+   ]
+  },
+  "fomc_notes": [
+   "2025 August 22 (notation vote): notation vote, not a meeting"
+  ],
+  "fomc_vs_lab_sessions_mismatch": []
+ },
+ "raw_bodies": {
+  "files": 162,
+  "written_utc": [
+   "2026-12-21T18:49:30Z",
+   "2026-12-21T18:56:33Z"
+  ],
+  "combined_sha256": "91ba739d75669c87724697b365bc7317371bce1b782f63a18cb0e72b8743f5a9"
+ },
+ "limits": [
+  "ALFRED vintage dates are the day a value entered the archive; the clock is 08:30 ET unless the BLS schedule lists another time that day.",
+  "2027 CPI and payroll dates are absent: bls.gov answered 403; FOMC 2027 rows are the tentative published schedule."
+ ]
+}

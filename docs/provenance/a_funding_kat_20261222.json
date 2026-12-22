@@ -1,0 +1,22 @@
+{
+ "folder": "data/a_funding_kat_20261222",
+ "source": "api.hyperliquid.xyz/info fundingHistory; data.binance.vision futures/um/daily/premiumIndexKlines 1m; futures.kraken.com derivatives/api/v4/historicalfundingrates and api/charts/v1 mark/spot 1m",
+ "script": "scripts/fetch_funding_kat.py",
+ "recorded_utc": "2026-12-22T02:37:58Z",
+ "cut_utc": "2026-10-22T00:00:00Z (every row is earlier: no forward carry window is read)",
+ "counts": {
+  "hl_rows": 13972,
+  "binance_1m_rows": 25920,
+  "kraken_rates": 29618,
+  "kraken_1m_rows": 25956
+ },
+ "files": 4,
+ "bytes": 5693487,
+ "per_file_sha256": {
+  "binance_premium_1m.csv": "0f45edaf5b9a8445c2f496a9c6f9d0503ff3b396d51741c31f53bae00aaa838c",
+  "hl_funding.csv": "7454e6f50829086499670d8e6e34b678893d0399833d0111f8e552d481bf71a5",
+  "kraken_1m.csv": "8d4028dd536711a6a7b8a2cf878394e6ed7d74301b14d8f59c9ed3fb46b1c007",
+  "kraken_rates.csv": "e495566b0770da286688bec5afb56e83e9bfb4a9d43db26cadc953b300221bea"
+ },
+ "combined_sha256": "9c91e9fbfd88831e95f1236c6049a4d1f52fef74dc5ad34a58dcdd907c6599b0"
+}

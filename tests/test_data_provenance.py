@@ -88,6 +88,14 @@ class DataProvenanceTest(unittest.TestCase):
         self.assertEqual(list(summary), ["open/bars"])
         self.assertEqual(summary["open/bars"]["holes"], 1)
 
+    def test_name_writes_a_new_record_and_leaves_the_folder_record_alone(self):
+        argv = ["data_provenance.py", str(self.folder), "--name", "demo_new"]
+        with mock.patch.object(dp, "ROOT", self.root), mock.patch.object(sys, "argv", argv), \
+                mock.patch("builtins.print"):
+            dp.main()
+        self.assertTrue((self.root / "docs" / "provenance" / "demo_new.json").exists())
+        self.assertFalse((self.root / "docs" / "provenance" / "demo.json").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

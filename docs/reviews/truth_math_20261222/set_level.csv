@@ -1,0 +1,3 @@
+rid,label,n,z_iid,deff_to_fail_raw,source
+R185,atlas_v1 replication 47.6% vs placebo 9.1%,2673,69.20820271966477,146.03278537481816,"experiments/atlas_v1/FINDINGS.md:17-19 (956+896+821 main+clock CGE), rounds.csv R185"
+R195,atlas_mtf replication 54.3% vs placebo 6.7%,55592,448.8847784278305,6143.346118014326,experiments/atlas_mtf/FINDINGS.md:15

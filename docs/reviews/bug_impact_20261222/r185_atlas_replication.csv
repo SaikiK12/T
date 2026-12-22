@@ -1,0 +1,7 @@
+round,tensor,level,kind,rows,rep_old,rate_old,rep_bound,rate_bound
+R185,main+clock,CGE(all),placebo,407,37,0.0909,36,0.0885
+R185,main+clock,CGE(all),real,2673,1273,0.4762,1263,0.4725
+R185,main+clock,conditional,real,9904,5076,0.5125,5028,0.5077
+R185,flow,CGE(all),placebo,4,0,0.0000,0,0.0000
+R185,flow,CGE(all),real,104,37,0.3558,31,0.2981
+R185,flow,conditional,real,291,98,0.3368,98,0.3368

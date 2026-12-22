@@ -1,0 +1,111 @@
+venue,coins,data,start,end,rid,lane,citation,end_source,note
+kraken,all,funding+price,2026-10-01,2027-06-30,R569,kraken_fast_v1,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:31,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:32,"file groups, coin table carry_band_v1/symbols.csv; taken as all coins"
+binance,all,funding+price,2026-10-01,2027-06-30,R569,kraken_fast_v1,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:31,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:32,"file groups, coin table carry_band_v1/symbols.csv; taken as all coins"
+gate,all,funding+price,2026-10-01,2027-06-30,R569,kraken_fast_v1,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:31,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:32,"file groups, coin table carry_band_v1/symbols.csv; taken as all coins"
+kucoin,all,funding+price,2026-10-01,2027-06-30,R569,kraken_fast_v1,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:31,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:32,"file groups, coin table carry_band_v1/symbols.csv; taken as all coins"
+hyperliquid,all,funding+price,2026-10-01,2027-06-30,R569,kraken_fast_v1,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:31,origin/claude/yo-9a1k5w:experiments/kraken_fast_v1/PREREG.md:32,"file groups, coin table carry_band_v1/symbols.csv; taken as all coins"
+kraken,file:experiments/xfund_eea_v1/symbols.csv,funding+price,2026-10-01,2027-05-18,R509,xfund_eea_fwd,experiments/xfund_eea_fwd/PREREG.md:22,docs/reviews/pending_power_20261222/table.csv:103,
+hyperliquid,file:experiments/xfund_eea_v1/symbols.csv,funding+price,2026-10-01,2027-05-18,R509,xfund_eea_fwd,experiments/xfund_eea_fwd/PREREG.md:22,docs/reviews/pending_power_20261222/table.csv:103,
+kraken,file:experiments/xfund_eea_v1/symbols.csv,funding+price,2026-10-01,2026-12-19,R510,xfund_eea_fast,experiments/xfund_eea_fast/PREREG.md:28,docs/reviews/pending_power_20261222/table.csv:104,decided 2026-12-19 (look 1 PASS)
+hyperliquid,file:experiments/xfund_eea_v1/symbols.csv,funding+price,2026-10-01,2026-12-19,R510,xfund_eea_fast,experiments/xfund_eea_fast/PREREG.md:28,docs/reviews/pending_power_20261222/table.csv:104,decided 2026-12-19 (look 1 PASS)
+kraken,file:experiments/xfund_kaster_v1/symbols.csv,funding+price,2026-10-01,2027-05-19,R512,xfund_eea3_fwd,experiments/xfund_eea3_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:106,
+hyperliquid,file:experiments/xfund_kaster_v1/symbols.csv,funding+price,2026-10-01,2027-05-19,R512,xfund_eea3_fwd,experiments/xfund_eea3_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:106,
+aster,file:experiments/xfund_kaster_v1/symbols.csv,funding+price,2026-10-01,2027-05-19,R512,xfund_eea3_fwd,experiments/xfund_eea3_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:106,
+kraken,all,price,2026-11-19,2027-01-20,R514,passive_kraken_fwd,experiments/passive_kraken_fwd/PREREG.md:23,docs/reviews/pending_power_20261222/table.csv:108,Kraken books and trade candles of R509/R512 tickets
+deribit,file:experiments/xfund_dhl_fwd/symbols.csv,funding+price,2026-10-01,2027-05-21,R520,xfund_dhl_fwd,experiments/xfund_dhl_fwd/PREREG.md:26,docs/reviews/pending_power_20261222/table.csv:114,
+hyperliquid,file:experiments/xfund_dhl_fwd/symbols.csv,funding+price,2026-10-01,2027-05-21,R520,xfund_dhl_fwd,experiments/xfund_dhl_fwd/PREREG.md:26,docs/reviews/pending_power_20261222/table.csv:114,
+deribit,file:experiments/xfund_dhl_fwd/symbols.csv,funding+price,2026-10-01,2027-01-06,R521,xfund_dhl_fast,experiments/xfund_dhl_fast/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:115,
+hyperliquid,file:experiments/xfund_dhl_fwd/symbols.csv,funding+price,2026-10-01,2027-01-06,R521,xfund_dhl_fast,experiments/xfund_dhl_fast/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:115,
+kraken,all,funding+price,2026-10-01,2026-12-23,R523,gap_combo_fast,experiments/gap_combo_fast/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:117,
+deribit,all,funding+price,2026-10-01,2026-12-23,R523,gap_combo_fast,experiments/gap_combo_fast/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:117,
+hyperliquid,all,funding+price,2026-10-01,2026-12-23,R523,gap_combo_fast,experiments/gap_combo_fast/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:117,
+binance,file:experiments/xfund_bfx_fwd/symbols.csv,funding+price,2026-10-01,2027-05-24,R524,xfund_bfx_fwd,experiments/xfund_bfx_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:118,
+bitfinex,file:experiments/xfund_bfx_fwd/symbols.csv,funding+price,2026-10-01,2027-05-24,R524,xfund_bfx_fwd,experiments/xfund_bfx_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:118,
+kraken,all,funding+price,2026-10-01,2026-12-15,R527,gap_combo3_fast,experiments/gap_combo3_fast/PREREG.md:17,docs/reviews/pending_power_20261222/table.csv:121,decided 2026-12-15
+hyperliquid,all,funding+price,2026-10-01,2026-12-15,R527,gap_combo3_fast,experiments/gap_combo3_fast/PREREG.md:17,docs/reviews/pending_power_20261222/table.csv:121,decided 2026-12-15
+deribit,all,funding+price,2026-10-01,2026-12-15,R527,gap_combo3_fast,experiments/gap_combo3_fast/PREREG.md:17,docs/reviews/pending_power_20261222/table.csv:121,decided 2026-12-15
+binance,all,funding+price,2026-10-01,2026-12-15,R527,gap_combo3_fast,experiments/gap_combo3_fast/PREREG.md:17,docs/reviews/pending_power_20261222/table.csv:121,decided 2026-12-15
+bitfinex,all,funding+price,2026-10-01,2026-12-15,R527,gap_combo3_fast,experiments/gap_combo3_fast/PREREG.md:17,docs/reviews/pending_power_20261222/table.csv:121,decided 2026-12-15
+gate,all,funding+price,2026-10-22,2027-04-20,R278,xfund_fwd,experiments/xfund_fwd/PREREG.md:16,docs/reviews/pending_power_20261222/table.csv:23,
+hyperliquid,all,funding+price,2026-10-22,2027-04-20,R278,xfund_fwd,experiments/xfund_fwd/PREREG.md:16,docs/reviews/pending_power_20261222/table.csv:23,
+binance,all,funding+price,2026-10-22,2027-04-20,R278,xfund_fwd,experiments/xfund_fwd/PREREG.md:16,docs/reviews/pending_power_20261222/table.csv:23,
+mexc,all,funding+price,2026-10-22,2027-04-20,R278,xfund_fwd,experiments/xfund_fwd/PREREG.md:16,docs/reviews/pending_power_20261222/table.csv:23,
+gate,all,funding+price,2026-10-22,2027-04-20,R279,xfund_kc_fwd,experiments/xfund_kc_fwd/PREREG.md:19,docs/reviews/pending_power_20261222/table.csv:26,
+kucoin,all,funding+price,2026-10-22,2027-04-20,R279,xfund_kc_fwd,experiments/xfund_kc_fwd/PREREG.md:19,docs/reviews/pending_power_20261222/table.csv:26,
+binance,all,funding+price,2026-10-22,2027-04-20,R279,xfund_kc_fwd,experiments/xfund_kc_fwd/PREREG.md:19,docs/reviews/pending_power_20261222/table.csv:26,
+mexc,all,funding+price,2026-10-23,2027-04-21,R294,xfund_lt_fwd,experiments/xfund_lt_fwd/PREREG.md:21,docs/reviews/pending_power_20261222/table.csv:30,
+lighter,all,funding+price,2026-10-23,2027-04-21,R294,xfund_lt_fwd,experiments/xfund_lt_fwd/PREREG.md:21,docs/reviews/pending_power_20261222/table.csv:30,
+binance,all,funding+price,2026-11-04,2027-05-03,R390,xfund_bg_fwd,experiments/xfund_bg_fwd/PREREG.md:22,docs/reviews/pending_power_20261222/table.csv:44,
+gate,all,funding+price,2026-11-04,2027-05-03,R390,xfund_bg_fwd,experiments/xfund_bg_fwd/PREREG.md:22,docs/reviews/pending_power_20261222/table.csv:44,
+binance,all,funding+price,2026-11-11,2027-05-10,R440,xfund5_fwd,experiments/xfund5_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:63,
+gate,all,funding+price,2026-11-11,2027-05-10,R440,xfund5_fwd,experiments/xfund5_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:63,
+hyperliquid,all,funding+price,2026-11-11,2027-05-10,R440,xfund5_fwd,experiments/xfund5_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:63,
+mexc,all,funding+price,2026-11-11,2027-05-10,R440,xfund5_fwd,experiments/xfund5_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:63,
+kucoin,all,funding+price,2026-11-11,2027-05-10,R440,xfund5_fwd,experiments/xfund5_fwd/PREREG.md:24,docs/reviews/pending_power_20261222/table.csv:63,
+gate,all,funding+price,2026-10-23,2027-10-23,R285,xbook_fwd,experiments/xbook_fwd/PREREG.md:6,docs/reviews/pending_power_20261222/table.csv:28,derived from R278/R279 and flow sleeves
+hyperliquid,all,funding+price,2026-10-23,2027-10-23,R285,xbook_fwd,experiments/xbook_fwd/PREREG.md:6,docs/reviews/pending_power_20261222/table.csv:28,derived from R278/R279 and flow sleeves
+binance,all,funding+price,2026-10-23,2027-10-23,R285,xbook_fwd,experiments/xbook_fwd/PREREG.md:6,docs/reviews/pending_power_20261222/table.csv:28,derived from R278/R279 and flow sleeves
+mexc,all,funding+price,2026-10-23,2027-10-23,R285,xbook_fwd,experiments/xbook_fwd/PREREG.md:6,docs/reviews/pending_power_20261222/table.csv:28,derived from R278/R279 and flow sleeves
+kucoin,all,funding+price,2026-10-23,2027-10-23,R285,xbook_fwd,experiments/xbook_fwd/PREREG.md:6,docs/reviews/pending_power_20261222/table.csv:28,derived from R278/R279 and flow sleeves
+gate,all,funding+price,2026-11-07,2027-11-07,R415,paperacct_fwd,experiments/paperacct_fwd/PREREG.md:25,docs/reviews/pending_power_20261222/table.csv:49,
+hyperliquid,all,funding+price,2026-11-07,2027-11-07,R415,paperacct_fwd,experiments/paperacct_fwd/PREREG.md:25,docs/reviews/pending_power_20261222/table.csv:49,
+binance,all,funding+price,2026-11-07,2027-11-07,R415,paperacct_fwd,experiments/paperacct_fwd/PREREG.md:25,docs/reviews/pending_power_20261222/table.csv:49,
+mexc,all,funding+price,2026-11-07,2027-11-07,R415,paperacct_fwd,experiments/paperacct_fwd/PREREG.md:25,docs/reviews/pending_power_20261222/table.csv:49,
+kucoin,all,funding+price,2026-11-07,2027-11-07,R415,paperacct_fwd,experiments/paperacct_fwd/PREREG.md:25,docs/reviews/pending_power_20261222/table.csv:49,
+binance,all,funding+price,2026-10-20,2027-01-18,R220,carry_fwd,experiments/carry_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:11,
+mexc,all,funding+price,2026-10-20,2027-01-18,R220,carry_fwd,experiments/carry_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:11,
+mexc,all,price,2026-10-20,2027-10-20,R215,mexc_fwd,experiments/mexc_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:8,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2027-10-20,R218,mexc_fwd_sq,experiments/mexc_fwd_sq/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:10,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2027-10-20,R221,mexc_seq,experiments/mexc_seq/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:13,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2027-10-20,R225,vt_fwd,experiments/vt_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:17,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2027-10-21,R266,unlocks_fwd,experiments/unlocks_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:18,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2028-04-20,R268,delist_fwd,experiments/delist_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:19,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2027-08-14,R270,montag_fwd,experiments/montag_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:20,flow/event lane: prices and notices
+mexc,all,price,2026-10-20,2028-10-21,R272,announce_fwd,experiments/announce_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:21,flow/event lane: prices and notices
+binance,all,price,2026-09-30,2026-12-29,R200,flow72_fwd2,experiments/flow72_fwd2/PREREG.md:27,docs/reviews/pending_power_20261222/table.csv:5,
+mexc,all,funding+price,2026-10-28,2028-03-02,R355,settlehop_fwd,experiments/settlehop_fwd/PREREG.md:15,docs/reviews/pending_power_20261222/table.csv:35,
+lighter,all,funding+price,2026-10-28,2028-03-02,R355,settlehop_fwd,experiments/settlehop_fwd/PREREG.md:15,docs/reviews/pending_power_20261222/table.csv:35,
+lighter,all,funding+price,2026-10-28,2027-05-12,R364,settlelit_fwd,experiments/settlelit_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:36,
+binance,all,funding+price,2026-10-28,2027-05-12,R364,settlelit_fwd,experiments/settlelit_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:36,
+mexc,all,price,2026-10-29,2028-10-29,R371,usopen_fwd,experiments/usopen_fwd/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:40,
+binance,all,price,2026-10-29,2028-10-29,R371,usopen_fwd,experiments/usopen_fwd/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:40,
+okx_xperp,all,funding+price,2026-11-11,2027-05-10,R441,xperp_carry_v1,experiments/xperp_carry_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:64,
+okx_eea_spot,all,funding+price,2026-11-11,2027-05-10,R441,xperp_carry_v1,experiments/xperp_carry_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:64,
+okx_xperp,all,funding+price,2026-11-11,2027-05-10,R443,xperp_hl_v1,experiments/xperp_hl_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:66,
+hyperliquid,all,funding+price,2026-11-11,2027-05-10,R443,xperp_hl_v1,experiments/xperp_hl_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:66,
+hyperliquid,all,funding+price,2026-11-11,2027-05-10,R445,hlspot_pm_v1,experiments/hlspot_pm_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:68,
+hyperliquid,all,vault+price,2026-11-11,2027-05-10,R446,dexvault_v1,experiments/dexvault_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:69,house-vault NAV and inventory
+lighter,all,vault+price,2026-11-11,2027-05-10,R446,dexvault_v1,experiments/dexvault_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:69,house-vault NAV and inventory
+lighter,all,vault+price,2026-11-11,2027-05-10,R447,llpstake_v1,experiments/llpstake_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:71,house-vault NAV and inventory
+hyperliquid,all,vault+price,2026-11-11,2027-11-15,R454,hlpinv_v1,experiments/hlpinv_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:78,house-vault NAV and inventory
+lighter,all,vault+price,2026-11-11,2027-11-15,R455,llpinv_v1,experiments/llpinv_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:79,house-vault NAV and inventory
+hyperliquid,all,vault+price,2026-11-11,2027-11-15,R456,invcost_v1,experiments/invcost_v1/PREREG.md:15,docs/reviews/pending_power_20261222/table.csv:80,house-vault NAV and inventory
+lighter,all,vault+price,2026-11-11,2027-11-15,R456,invcost_v1,experiments/invcost_v1/PREREG.md:15,docs/reviews/pending_power_20261222/table.csv:80,house-vault NAV and inventory
+hyperliquid,all,funding+price,2026-11-12,2027-11-12,R448,flow_hl_v1,experiments/flow_hl_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:72,
+hyperliquid,all,funding+price,2026-11-12,2027-05-11,R449,jlphedge_v1,experiments/jlphedge_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:73,
+gmx,all,funding+price,2026-11-12,2027-05-11,R449,jlphedge_v1,experiments/jlphedge_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:73,
+jupiter,all,funding+price,2026-11-12,2027-05-11,R449,jlphedge_v1,experiments/jlphedge_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:73,
+hyperliquid,all,funding+price,2026-11-12,2027-11-12,R451,flow_hlstock_v1,experiments/flow_hlstock_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:75,includes HIP-3 xyz dex
+hyperliquid,all,funding+price,2026-11-12,2027-11-12,R453,flow_hlstock_mc_v1,experiments/flow_hlstock_mc_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:77,includes HIP-3 xyz dex
+hyperliquid,all,funding+price,2026-11-12,2027-11-12,R458,flow_hl_mc_v1,experiments/flow_hl_mc_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:82,includes HIP-3 xyz dex
+lighter,all,funding+price,2026-11-12,2028-11-12,R457,usopen_dex_fwd,experiments/usopen_dex_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:81,
+hyperliquid,all,funding+price,2026-11-12,2028-11-12,R457,usopen_dex_fwd,experiments/usopen_dex_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:81,
+lighter,all,funding+price,2026-11-13,2027-09-14,R459,oilwknd_fwd,experiments/oilwknd_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:83,
+hyperliquid,all,funding+price,2026-11-13,2027-09-14,R459,oilwknd_fwd,experiments/oilwknd_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:83,
+hyperliquid,all,funding+price,2026-11-13,2027-07-15,R463,xyzwknd_fwd,experiments/xyzwknd_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:84,
+lighter,all,funding+price,2026-11-13,2027-07-10,R467,ltwknd_fwd,experiments/ltwknd_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:86,
+hyperliquid,all,funding+price,2026-11-13,2027-07-10,R467,ltwknd_fwd,experiments/ltwknd_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:86,
+lighter,all,funding+price,2026-11-12,2027-02-01,R469,asiaclose_c,experiments/asiaclose_c/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:87,
+hyperliquid,all,funding+price,2026-11-12,2027-02-01,R469,asiaclose_c,experiments/asiaclose_c/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:87,
+hyperliquid,all,funding+price,2026-11-16,2027-05-15,R474,tltcarry_fwd,experiments/tltcarry_fwd/PREREG.md:14,docs/reviews/pending_power_20261222/table.csv:88,
+hyperliquid,all,funding+price,2026-11-16,2027-05-15,R479,hip3carry_fwd,experiments/hip3carry_fwd/PREREG.md:14,docs/reviews/pending_power_20261222/table.csv:89,every HIP-3 dex
+hyperliquid,all,funding+price,2026-11-13,2027-11-13,R480,futroll_fwd,experiments/futroll_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:90,
+hyperliquid,all,funding+price,2026-11-16,2027-11-13,R482,xvroll_fwd,experiments/xvroll_fwd/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:91,
+lighter,all,funding+price,2026-11-16,2027-11-13,R482,xvroll_fwd,experiments/xvroll_fwd/PREREG.md:13,docs/reviews/pending_power_20261222/table.csv:91,
+hyperliquid,all,funding+price,2026-12-04,2027-08-05,R530,xyzbal_fwd,experiments/xyzbal_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:124,
+lighter,all,funding+price,2026-12-04,2027-08-05,R530,xyzbal_fwd,experiments/xyzbal_fwd/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:124,
+binance_spot,BNSOL|SOL,price,2026-12-04,2027-12-13,R555,lst_fwd_v1,experiments/lst_fwd_v1/PREREG.md:1,docs/reviews/pending_power_20261222/table.csv:147,
+binance,BTC|ETH|SOL,price,2026-12-22,2027-12-20,R754,d_macro_release_fwd_v2,experiments/d_macro_release_fwd_v2/PREREG.md:48,docs/reviews/pending_power_20261222/table.csv:166,
+orderly,file:experiments/a_orderly_clamp_fwd/basket.csv,funding+price+book,2026-12-22,2027-06-21,R620,a_orderly_clamp_fwd,experiments/a_orderly_clamp_fwd/PREREG.md:164,experiments/a_orderly_clamp_fwd/PREREG.md:157,basket coins (25 listed on orderly at the freeze; the file's keys reserve all 25 coin names); freeze to the 180-day read date
+extended,file:experiments/a_orderly_clamp_fwd/basket.csv,funding+price+book,2026-12-22,2027-06-21,R620,a_orderly_clamp_fwd,experiments/a_orderly_clamp_fwd/PREREG.md:164,experiments/a_orderly_clamp_fwd/PREREG.md:157,basket coins (25 listed on extended at the freeze; the file's keys reserve all 25 coin names); freeze to the 180-day read date
+pacifica,file:experiments/a_orderly_clamp_fwd/basket.csv,funding+price+book,2026-12-22,2027-06-21,R620,a_orderly_clamp_fwd,experiments/a_orderly_clamp_fwd/PREREG.md:164,experiments/a_orderly_clamp_fwd/PREREG.md:157,basket coins (23 listed on pacifica at the freeze; the file's keys reserve all 25 coin names); freeze to the 180-day read date

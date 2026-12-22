@@ -1,0 +1,571 @@
+{
+  "note": "post-run diagnostics; they decide nothing",
+  "by_year": [
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 41.92655077765068,
+      "excess2x_pct_yr": 41.88466455010578
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": 0.08861231186150714,
+      "excess2x_pct_yr": -1.903141112796027
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": 21.815905303682523,
+      "excess2x_pct_yr": 16.75606968724416
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": 68.85951073110138,
+      "excess2x_pct_yr": 63.886669201046736
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 12.36035149303485,
+      "excess2x_pct_yr": 8.292570671117042
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": 10.34342050852003,
+      "excess2x_pct_yr": 6.708153018808096
+    },
+    {
+      "book": "A",
+      "cell": "L30 K10",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": 1.9465161600332046,
+      "excess2x_pct_yr": -2.0762310927140484
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 41.89657793597875,
+      "excess2x_pct_yr": 41.85469170843384
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": -0.5801577671650086,
+      "excess2x_pct_yr": -2.571911191822543
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": 12.40790494587548,
+      "excess2x_pct_yr": 7.3480693294371235
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": 46.256573715749916,
+      "excess2x_pct_yr": 41.28373218569528
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 8.801787285400827,
+      "excess2x_pct_yr": 4.734006463483019
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": 4.937706185302992,
+      "excess2x_pct_yr": 1.3024386955910574
+    },
+    {
+      "book": "A",
+      "cell": "L30 K20",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": -3.9631639410280104,
+      "excess2x_pct_yr": -7.985911193775263
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 37.22921092987922,
+      "excess2x_pct_yr": 37.18732470233431
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": -1.6836242950640974,
+      "excess2x_pct_yr": -3.6753777197216317
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": 17.691214101697213,
+      "excess2x_pct_yr": 12.631378485258857
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": 37.356687439484105,
+      "excess2x_pct_yr": 32.38384590942947
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 5.07988487814791,
+      "excess2x_pct_yr": 1.0121040562301007
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": -2.182772845500287,
+      "excess2x_pct_yr": -5.818040335212222
+    },
+    {
+      "book": "A",
+      "cell": "L7 K10",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": -13.91562420099925,
+      "excess2x_pct_yr": -17.9383714537465
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 39.82209993756233,
+      "excess2x_pct_yr": 39.78021371001742
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": -0.7681239831112294,
+      "excess2x_pct_yr": -2.759877407768764
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": 12.346920853375794,
+      "excess2x_pct_yr": 7.287085236937436
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": 29.06900031430311,
+      "excess2x_pct_yr": 24.096158784248466
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 4.09970609095255,
+      "excess2x_pct_yr": 0.03192526903474241
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": -2.693229654788139,
+      "excess2x_pct_yr": -6.328497144500074
+    },
+    {
+      "book": "A",
+      "cell": "L7 K20",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": -5.701191016727359,
+      "excess2x_pct_yr": -9.72393826947461
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 13.767323344990206,
+      "excess2x_pct_yr": 13.725437117445297
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": 1.10361349627543,
+      "excess2x_pct_yr": -0.8881399283821042
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": -0.019191837973737285,
+      "excess2x_pct_yr": -5.079027454412094
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": -0.9272771228944271,
+      "excess2x_pct_yr": -5.900118652949072
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 1.1849597608987203,
+      "excess2x_pct_yr": -2.882821061019088
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": 0.1993683467809619,
+      "excess2x_pct_yr": -3.435899142930972
+    },
+    {
+      "book": "B",
+      "cell": "L30 K5",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": -0.5425081081513462,
+      "excess2x_pct_yr": -4.5652553608985995
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2021",
+      "days": 334,
+      "net2x_pct_yr": 9.286290007161236,
+      "excess2x_pct_yr": 9.244403779616325
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2022",
+      "days": 365,
+      "net2x_pct_yr": -0.9360923091573417,
+      "excess2x_pct_yr": -2.9278457338148756
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2023",
+      "days": 365,
+      "net2x_pct_yr": -0.38749464145386525,
+      "excess2x_pct_yr": -5.447330257892221
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2024",
+      "days": 366,
+      "net2x_pct_yr": 2.1310565036356333,
+      "excess2x_pct_yr": -2.8417850264190117
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2025",
+      "days": 365,
+      "net2x_pct_yr": 1.2504437871172995,
+      "excess2x_pct_yr": -2.817337034800509
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "2026",
+      "days": 243,
+      "net2x_pct_yr": 0.843320695023801,
+      "excess2x_pct_yr": -2.7919467946881333
+    },
+    {
+      "book": "B",
+      "cell": "L7 K5",
+      "year": "sealed",
+      "days": 91,
+      "net2x_pct_yr": -0.6286469917864238,
+      "excess2x_pct_yr": -4.651394244533677
+    }
+  ],
+  "lead_sealed_by_month": [
+    {
+      "m": "2026-09",
+      "days": 30,
+      "net2x_pct_yr": 18.62315756622992,
+      "held_mean": 10.0,
+      "book": "A",
+      "cell": "L30 K10"
+    },
+    {
+      "m": "2026-10",
+      "days": 31,
+      "net2x_pct_yr": 0.09068985520044526,
+      "held_mean": 10.0,
+      "book": "A",
+      "cell": "L30 K10"
+    },
+    {
+      "m": "2026-11",
+      "days": 30,
+      "net2x_pct_yr": -12.812438064502997,
+      "held_mean": 9.633333333333333,
+      "book": "A",
+      "cell": "L30 K10"
+    },
+    {
+      "m": "2026-09",
+      "days": 30,
+      "net2x_pct_yr": 0.8936189069676292,
+      "held_mean": 0.7333333333333333,
+      "book": "B",
+      "cell": "L30 K5"
+    },
+    {
+      "m": "2026-10",
+      "days": 31,
+      "net2x_pct_yr": -0.1458240271750391,
+      "held_mean": 0.12903225806451613,
+      "book": "B",
+      "cell": "L30 K5"
+    },
+    {
+      "m": "2026-11",
+      "days": 30,
+      "net2x_pct_yr": -2.388542006945839,
+      "held_mean": 1.6333333333333333,
+      "book": "B",
+      "cell": "L30 K5"
+    }
+  ],
+  "stale_holds_by_cell": [
+    {
+      "book": "A",
+      "universe": "all",
+      "cell": "L30 K10",
+      "trades": 1,
+      "net2x_units": -0.2451097717111358
+    },
+    {
+      "book": "A",
+      "universe": "all",
+      "cell": "L30 K20",
+      "trades": 1,
+      "net2x_units": -0.2451097717111358
+    }
+  ],
+  "worst_stale_holds": [
+    {
+      "book": "A",
+      "universe": "all",
+      "cell": "L30 K10",
+      "asset": "CAKEUSDT",
+      "long": "binance_spot|CAKEUSDT",
+      "short": "dydx|CAKE-USD",
+      "entry_date": "2025-03-03",
+      "exit_date": "2025-06-30",
+      "reason": "spread",
+      "unobserved": 32,
+      "net2x_units": -0.2451097717111358
+    },
+    {
+      "book": "A",
+      "universe": "all",
+      "cell": "L30 K20",
+      "asset": "CAKEUSDT",
+      "long": "binance_spot|CAKEUSDT",
+      "short": "dydx|CAKE-USD",
+      "entry_date": "2025-03-03",
+      "exit_date": "2025-06-30",
+      "reason": "spread",
+      "unobserved": 32,
+      "net2x_units": -0.2451097717111358
+    }
+  ],
+  "a_lead_by_spot_venue": [
+    {
+      "window": "history",
+      "spot_venue": "binance_spot",
+      "trades": 84,
+      "pair_days": 14259,
+      "funding_units": 25.514768622421716,
+      "price_units": -1.1356452291236168,
+      "net2x_units": 23.26020285748487
+    },
+    {
+      "window": "history",
+      "spot_venue": "kraken_spot",
+      "trades": 9,
+      "pair_days": 2282,
+      "funding_units": 1.1617707909048733,
+      "price_units": 0.0390935081722468,
+      "net2x_units": 0.788754558527678
+    },
+    {
+      "window": "history",
+      "spot_venue": "okx_spot",
+      "trades": 5,
+      "pair_days": 1155,
+      "funding_units": 5.988971212990537,
+      "price_units": -0.0077507884152877,
+      "net2x_units": 5.899352133126558
+    },
+    {
+      "window": "sealed",
+      "spot_venue": "binance_spot",
+      "trades": 4,
+      "pair_days": 91,
+      "funding_units": 0.025249557727934503,
+      "price_units": -0.0179944068769008,
+      "net2x_units": -0.1183557682416337
+    },
+    {
+      "window": "sealed",
+      "spot_venue": "kraken_spot",
+      "trades": 3,
+      "pair_days": 83,
+      "funding_units": 0.0238328328695894,
+      "price_units": 0.0849075025732277,
+      "net2x_units": -0.007223843185470098
+    },
+    {
+      "window": "sealed",
+      "spot_venue": "okx_spot",
+      "trades": 1,
+      "pair_days": 21,
+      "funding_units": 0.0100056469172582,
+      "price_units": -0.0011711230358727,
+      "net2x_units": -0.0126969152001353
+    }
+  ],
+  "a_lead_by_perp_venue": [
+    {
+      "window": "history",
+      "short_venue": "deribit",
+      "trades": 26,
+      "net2x_units": 11.80924595661699
+    },
+    {
+      "window": "history",
+      "short_venue": "hyperliquid",
+      "trades": 17,
+      "net2x_units": 8.29774684710287
+    },
+    {
+      "window": "history",
+      "short_venue": "binance",
+      "trades": 6,
+      "net2x_units": 3.5705062285363494
+    },
+    {
+      "window": "history",
+      "short_venue": "kucoin",
+      "trades": 8,
+      "net2x_units": 2.8547224819682544
+    },
+    {
+      "window": "history",
+      "short_venue": "gate",
+      "trades": 7,
+      "net2x_units": 1.4994189694381514
+    },
+    {
+      "window": "history",
+      "short_venue": "kraken",
+      "trades": 11,
+      "net2x_units": 1.2977185970014247
+    },
+    {
+      "window": "history",
+      "short_venue": "lighter",
+      "trades": 8,
+      "net2x_units": 0.8561704086327445
+    },
+    {
+      "window": "history",
+      "short_venue": "okx",
+      "trades": 8,
+      "net2x_units": 0.19374933265783162
+    },
+    {
+      "window": "history",
+      "short_venue": "mexc",
+      "trades": 3,
+      "net2x_units": -0.19070469973860155
+    },
+    {
+      "window": "history",
+      "short_venue": "dydx",
+      "trades": 4,
+      "net2x_units": -0.2402645730769088
+    },
+    {
+      "window": "sealed",
+      "short_venue": "dydx",
+      "trades": 1,
+      "net2x_units": -0.0160815701801571
+    },
+    {
+      "window": "sealed",
+      "short_venue": "bitfinex",
+      "trades": 1,
+      "net2x_units": -0.035967720771777
+    },
+    {
+      "window": "sealed",
+      "short_venue": "kraken",
+      "trades": 6,
+      "net2x_units": -0.08622723567530499
+    }
+  ]
+}

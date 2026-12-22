@@ -42,6 +42,12 @@ and Bithumb have none.
 - Row "Kraken 1": as written in GATES.md on 2026-12-07.
 - R391's verdict word: `docs/reviews/room_20261125/label_caveats.md` (R391 section).
 
+## 2026-12-21: partial read of the 2020 sample by R750's power step (disclosed, not a batch)
+Before the freeze of R750 `experiments/d_macro_release_v1`, its power step (`scripts/run_d_macro_release.py power`)
+read BTCUSDT 1m opens at 233 placebo clock times of 2020-2023 (non-release days, 4 h returns, one sd; no rule
+statistic), about 58 of them in 2020. The reserved-sample rule was then applied: R750's window starts 2021-01-01, its
+runner reads no minute before it, and its frozen power uses 2021-2023 only. Like R244's, this is a BTC-only partial
+read; the 2020 read budget (2/4) is unchanged.
 ## 2026-12-22: are our rules too strict, too rigid, or bent? (RULE1; the money rule below is a proposal, the owner decides)
 The owner asked whether our rules distort the results, and for a mathematical base that bends. Every number is printed by
 `scripts/rule_check.py` (`gate`, `bayes`, `pairs`, `worlds`, `turn`, `lean`) from `registry/headline_t.csv` or from made-up books. A critic refused the first version

@@ -1,0 +1,87 @@
+{
+ "purpose": "Track C (microstructure) fee and execution-mechanism records, copied from primary pages per CLAUDE.md rule 2. A record without a primary quote read here is labelled assumed. Public base-tier schedules only: not the owner's fee entitlement, not paid fees.",
+ "read_utc": "2026-12-21",
+ "records": [
+  {
+   "venue": "binance_usdm",
+   "item": "VIP0 USDT-M futures maker/taker",
+   "maker_bp": 2.0,
+   "taker_bp": 5.0,
+   "status": "assumed",
+   "url": "https://www.binance.com/en/fee/futureFee",
+   "quote": null,
+   "note": "Not read: the fee page and the FAQ (https://www.binance.com/en/support/faq/detail/360033544231) returned HTTP 202 with an empty body (JavaScript or bot wall) on 2026-12-21. 2.0/5.0 bp is the widely published VIP0 USDT-M rate; any lane using it must label it assumed or re-read it from an authenticated GET /fapi/v1/commissionRate."
+  },
+  {
+   "venue": "bybit",
+   "item": "VIP0 perpetual and expiry contracts maker/taker",
+   "maker_bp": 2.0,
+   "taker_bp": 5.5,
+   "status": "read",
+   "url": "https://www.bybit.com/en/help-center/article/Trading-Fee-Structure",
+   "quote": "VIP Level | Spot Trading*(Crypto-Crypto) | Perpetual & Expiry Contracts Trading(Crypto and TradFi Perpetuals) | ... Taker Fee Rate Maker Fee Rate ... VIP 0 0.1000% 0.1000% 0.0550% 0.0200%",
+   "note": "The page adds: 'the actual fee rates may vary depending on your region'. Bybit's API (api.bybit.com) answered 'The Amazon CloudFront distribution is configured to block access from your country' from this host on 2026-12-21."
+  },
+  {
+   "venue": "okx",
+   "item": "regular-user USDT-margined swap maker/taker",
+   "maker_bp": 2.0,
+   "taker_bp": 5.0,
+   "status": "assumed",
+   "url": "https://www.okx.com/fees",
+   "quote": null,
+   "note": "Not read: https://www.okx.com/fees and /en-sg/fees render only the Spot tab server-side (the only embedded table is US spot 'makerFee':0.002,'takerFee':0.0035). Lab precedent: experiments/xperp_hl_v1/PREREG.md:72 'fees: 5 bp on OKX ... (OKX EEA regular taker ...)' and experiments/xfund_kokx_v1/PREREG.md:48 'OKX Europe taker 5 bp (lab fee map, not re-read)'. The 2.0 bp maker is not read anywhere."
+  },
+  {
+   "venue": "hyperliquid",
+   "item": "perps tier 0 base rate (under $5M 14-day weighted volume)",
+   "maker_bp": 1.5,
+   "taker_bp": 4.5,
+   "status": "read",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+   "quote": "| 0 | | 0.045% | 0.015% | ... (Perps fee tiers: Tier | 14d weighted volume ($) | Taker | Maker)",
+   "note": "Rebates need maker volume share: '| 1 | >0.5% | -0.001% |' (14d weighted maker volume). Also 'Fees are based on your rolling 14 day volume and are assessed at the end of each day in UTC.' Matches docs/VENUE_STRUCTURE.md:35."
+  },
+  {
+   "venue": "lighter",
+   "item": "Standard account (default) fees and latency",
+   "maker_bp": 0.0,
+   "taker_bp": 0.0,
+   "taker_delay_ms": 300,
+   "maker_delay_ms": 0,
+   "cancel_modify_delay_ms": 300,
+   "status": "read",
+   "url": "https://docs.lighter.xyz/trading/trading-fees.md",
+   "quote": "Standard Account (Default) * Fees: 0 maker / 0 taker on regular perpetual and spot orders; 1 bp on TWAP/advanced orders and RFQ * Taker latency: 300ms * Maker latency: 0ms * Cancel/Modify latency: 300ms",
+   "note": "Same page, Plus: '| 0.4bps | 1bps | 300 ms | 300 ms | 0 ms |' (maker, taker, taker latency, cancel/modify latency, maker latency); Advanced (formerly Premium) with 0 LIT staked: maker 0.0040%, taker 0.0280%, taker latency 140 ms, 'no additional latency for order cancellations or Post Only orders'. docs/VENUE_STRUCTURE.md:31 lists Plus as 0.5/0.5 bp with 200 ms maker latency, which differs from this 2026-12-21 read. Cancels on Standard are delayed 300 ms, so a resting maker cannot be pulled faster than that."
+  },
+  {
+   "venue": "mexc_futures",
+   "item": "SOL_USDT contract fee fields (public metadata)",
+   "maker_bp": 0.0,
+   "taker_bp": 0.0,
+   "status": "read",
+   "url": "https://contract.mexc.com/api/v1/contract/detail?symbol=SOL_USDT",
+   "quote": "'takerFeeRate': 0, 'makerFeeRate': 0, 'isZeroFeeRate': True, 'isZeroFeeSymbol': True, 'feeRateMode': 'NORMAL', 'feeRateType': 'BASE'",
+   "note": "Contract metadata, not the owner's API entitlement. The lab's API schedule record is 6 bp maker / 8 bp taker since 2026-06-01 (docs/VENUE_STRUCTURE.md:44 'MEXC's published API schedule lists 6 bp maker / 8 bp taker effective 2026-06-01') and web/manual orders 0 maker on most contracts (docs/VENUE_STRUCTURE.md:36). https://www.mexc.com/fee returned HTTP 403 here on 2026-12-21. Lanes must price MEXC API orders at 6/8 bp unless the owner's authenticated fee endpoint shows otherwise."
+  },
+  {
+   "venue": "gate_futures",
+   "item": "SOL_USDT USDT-settled contract fee fields (public metadata)",
+   "maker_bp": -1.0,
+   "taker_bp": 7.5,
+   "status": "read",
+   "url": "https://api.gateio.ws/api/v4/futures/usdt/contracts/SOL_USDT",
+   "quote": "'maker_fee_rate': '-0.0001', 'taker_fee_rate': '0.00075'",
+   "note": "Contract field, not the account tier. experiments/gatemaker_v1/PREREG.md:81 'Gate's contract field lists a rebate of -0.75 or -1 bp' and used 2.0 bp as a conservative maker fee. https://www.gate.com/fee returned HTTP 403 here."
+  },
+  {
+   "venue": "lab_prior",
+   "item": "existing fee constants in the lab",
+   "status": "read",
+   "url": "docs/VENUE_STRUCTURE.md:28-37; experiments/gatemaker_v1/PREREG.md:80-83; experiments/tapelag_lighter_v2/PREREG.md:34",
+   "quote": "tapelag_lighter_v2/PREREG.md:34 'Fill one full second after the signal. Fee 0.'; gatemaker_v1/PREREG.md:80 'hedged-maker cost = 2.0 bp - 5-second notional-weighted markout.'",
+   "note": "lab/fee_routes.py:1 'Source-labelled conditional taker costs, never owner-effective fee evidence.' (MEXC and Lighter taker terms only)."
+  }
+ ]
+}

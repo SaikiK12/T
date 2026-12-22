@@ -1,0 +1,9 @@
+leads {'B1': (30, 10), 'B2': (30, 10), 'B3': (30, 5)}; legs 8877; load 42s
+capacity 10k done 50s
+capacity 50k done 58s
+capacity 250k done 65s
+capacity 1m done 73s
+leverage B1 done 88s
+leverage B2 done 102s
+leverage B3 done 120s
+verdict LEVER_NONE []; 121s

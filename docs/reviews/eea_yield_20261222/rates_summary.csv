@@ -1,0 +1,13 @@
+series,window,apy,check,note
+hl_supply_USDC,2026-12-22T11:09:40Z,0.027071,0.027071,borrow 0.05 utilization 0.6016 (formula 0.0500)
+hl_supply_HYPE,2026-12-22T11:09:40Z,0.000000,0.000000,borrow 0.05 utilization 0.0000 (formula 0.0500)
+hl_supply_UBTC,2026-12-22T11:09:40Z,0.000000,0.000000,borrow 0.05 utilization 0.0000 (formula 0.0500)
+hl_supply_USDT0,2026-12-22T11:09:40Z,0.015972,0.015972,borrow 0.05 utilization 0.3549 (formula 0.0500)
+hl_supply_USDH,2026-12-22T11:09:40Z,0.005735,0.005735,borrow 0.05 utilization 0.1274 (formula 0.0500)
+okx_usdc_simple_earn_lending,last 30 d to 2026-12-21,0.015861,,market rate 0.0402
+okx_usdc_simple_earn_lending,last 365 d to 2026-12-21,0.021197,,market rate 0.0322
+okx_usdc_simple_earn_lending,monthly min 2026-04 / max 2026-10,0.009115,0.034904,check column holds the max monthly mean
+susde_apy_defillama,2024 (02-16..12-31),0.174747,,Deribit pays USDe holders Ethena's APR x 0.95
+susde_apy_defillama,2025 (01-01..12-31),0.065236,,Deribit pays USDe holders Ethena's APR x 0.95
+susde_apy_defillama,2026 (01-01..12-21),0.043411,,Deribit pays USDe holders Ethena's APR x 0.95
+susde_apy_defillama,last 30 d to 2026-12-21,0.052103,,x 0.95 Deribit fee

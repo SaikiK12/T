@@ -1,0 +1,212 @@
+{
+ "dataset": "c_r702_universe",
+ "purpose": "R702 symbol list, fixed before the R702 freeze from a ticker snapshot (no return statistic read)",
+ "snapshot_utc": "2026-12-21T19:48:50Z",
+ "mexc_ticker_timestamp_ms": 1797882525187,
+ "sources": {
+  "mexc_ticker": "https://contract.mexc.com/api/v1/contract/ticker",
+  "mexc_detail": "https://contract.mexc.com/api/v1/contract/detail",
+  "binance_listing": "HEAD https://data.binance.vision/data/futures/um/daily/aggTrades/<SYM>/<SYM>-aggTrades-2026-12-19.zip == 200 (fapi.binance.com/fapi/v1/exchangeInfo answered 'Service unavailable from a restricted location' from this host)",
+  "lighter": "https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp",
+  "hyperliquid": "POST https://api.hyperliquid.xyz/info {type: meta}"
+ },
+ "rule": "MEXC *_USDT perps among the top 250 by amount24 whose base maps to a Binance USD-M symbol (BASEUSDT, else 1000BASEUSDT) with an aggTrades file for 2026-12-19; remove the 8 FEAT-001 core symbols; rank the rest by MEXC amount24 descending; take ranks 40, 44, 48, 52, 56, 60 (every 4th rank of the 40-60 band, six names). Disclosure: the ranked list (names, amount24, fee fields, listing flags) was printed before the every-4th-rank spacing was written down; the spacing was chosen as the even split of the band named in the FEAT-002 spec, without a return statistic.",
+ "core": [
+  {
+   "rank_ex_core": null,
+   "mexc": "SOL_USDT",
+   "binance_um": "SOLUSDT",
+   "mexc_amount24_usdt": 580237434,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "SOL"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "XRP_USDT",
+   "binance_um": "XRPUSDT",
+   "mexc_amount24_usdt": 87958455,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "XRP"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "PEPE_USDT",
+   "binance_um": "1000PEPEUSDT",
+   "mexc_amount24_usdt": 32572449,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "kPEPE"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "DOGE_USDT",
+   "binance_um": "DOGEUSDT",
+   "mexc_amount24_usdt": 26234571,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "DOGE"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "LINK_USDT",
+   "binance_um": "LINKUSDT",
+   "mexc_amount24_usdt": 15110700,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "LINK"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "AVAX_USDT",
+   "binance_um": "AVAXUSDT",
+   "mexc_amount24_usdt": 5405505,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "AVAX"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "ARB_USDT",
+   "binance_um": "ARBUSDT",
+   "mexc_amount24_usdt": 4461803,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "ARB"
+  },
+  {
+   "rank_ex_core": null,
+   "mexc": "OP_USDT",
+   "binance_um": "OPUSDT",
+   "mexc_amount24_usdt": 3531808,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "OP"
+  }
+ ],
+ "thin_selected": [
+  {
+   "rank_ex_core": 40,
+   "mexc": "VVV_USDT",
+   "binance_um": "VVVUSDT",
+   "mexc_amount24_usdt": 4223038,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "VVV"
+  },
+  {
+   "rank_ex_core": 44,
+   "mexc": "TQQQ_USDT",
+   "binance_um": "TQQQUSDT",
+   "mexc_amount24_usdt": 3518284,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": true,
+   "hyperliquid_listed": false,
+   "hyperliquid_name": "TQQQ"
+  },
+  {
+   "rank_ex_core": 48,
+   "mexc": "POWER_USDT",
+   "binance_um": "POWERUSDT",
+   "mexc_amount24_usdt": 2882971,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": false,
+   "hyperliquid_listed": false,
+   "hyperliquid_name": "POWER"
+  },
+  {
+   "rank_ex_core": 52,
+   "mexc": "LIT_USDT",
+   "binance_um": "LITUSDT",
+   "mexc_amount24_usdt": 2567284,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": true,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "LIT"
+  },
+  {
+   "rank_ex_core": 56,
+   "mexc": "JELLYJELLY_USDT",
+   "binance_um": "JELLYJELLYUSDT",
+   "mexc_amount24_usdt": 2254207,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0.0002,
+   "mexc_isZeroFeeSymbol": false,
+   "lighter_listed": false,
+   "hyperliquid_listed": false,
+   "hyperliquid_name": "JELLYJELLY"
+  },
+  {
+   "rank_ex_core": 60,
+   "mexc": "KAS_USDT",
+   "binance_um": "KASUSDT",
+   "mexc_amount24_usdt": 2013859,
+   "mexc_makerFeeRate": 0,
+   "mexc_takerFeeRate": 0,
+   "mexc_isZeroFeeSymbol": true,
+   "lighter_listed": false,
+   "hyperliquid_listed": true,
+   "hyperliquid_name": "KAS"
+  }
+ ],
+ "files": {
+  "data/c_manifest/snap/binance_um_exchangeInfo.json": {
+   "sha256": "79c1db471a4cdc1c8565b5dfc52e0ed2d29962738ee4d28597696fcd0920e348",
+   "bytes": 224
+  },
+  "data/c_manifest/snap/hl_meta.json": {
+   "sha256": "39bc80eb1dcbf5231936bedc31ab75b44e915fad0fb8ccd87430f0b432cd364b",
+   "bytes": 17707
+  },
+  "data/c_manifest/snap/lighter_obd.json": {
+   "sha256": "a92d820ee2a015f96e80ba31e514bbd11b3a76874a2aa280afd14c1a52c78882",
+   "bytes": 426616
+  },
+  "data/c_manifest/snap/mexc_binance_ranked.json": {
+   "sha256": "851fa45160fb8eeacb4aa900d2b9a856c30774ca6b0c5c0c6d972437e8aece12",
+   "bytes": 9479
+  },
+  "data/c_manifest/snap/mexc_detail.json": {
+   "sha256": "f62458f025ff7cc9adfe8dd03b79ebeb72272f02cb9e0ea2d030c96b1313bfad",
+   "bytes": 3914082
+  },
+  "data/c_manifest/snap/mexc_ticker.json": {
+   "sha256": "03d9e4b83ee84707aaddeabe80443a7b2d4bf72bfff02f4fb013269a0635d2f5",
+   "bytes": 609205
+  }
+ }
+}

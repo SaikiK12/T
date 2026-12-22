@@ -1,0 +1,46 @@
+{
+ "tbill_check": {
+  "days": 965,
+  "mean_diff_pts": -0.057695009096810614,
+  "mean_abs_diff_pts": 0.05791584605849717,
+  "dtb3_ce_mean": 4.598812762923915,
+  "dgs3mo_mean": 4.656507772020725
+ },
+ "jlp_second_source": {
+  "days": 183,
+  "median_rel_diff": 6.416767306571813e-05,
+  "max_abs_rel_diff": 0.006532708462212655,
+  "llama_bp_day": 0.5550817924425273,
+  "gecko_bp_day": 0.5335688533404003,
+  "daily_corr": 0.9876726345814736,
+  "from": "2026-05-12",
+  "to": "2026-11-10"
+ },
+ "llp_second_source": {
+  "sample_files": 34,
+  "common_stamps": 34,
+  "max_abs_rel_diff": 0.0
+ },
+ "gaps_over_1d": {
+  "LLP": 0,
+  "JLP": 6,
+  "GM ETH-USDC": 8,
+  "GM BTC-USDC": 7,
+  "gDAI (gTrade)": 9,
+  "MLP (MUX)": 3,
+  "GLP (GMX v1)": 11
+ },
+ "hlp_stub": [
+  {
+   "end": "2026-11-10 20:30:30.113000+00:00",
+   "a0": "172407970.666737",
+   "dpnl": "1801192.051566",
+   "flow": "-24713575.919999983",
+   "simple": "0.010447266704668124",
+   "dietz": "0.011253850306538115",
+   "start": "2026-10-28 23:00:25.739000+00:00",
+   "source": "lab month window (55a0b58)",
+   "days": "12.895883958333334"
+  }
+ ]
+}
