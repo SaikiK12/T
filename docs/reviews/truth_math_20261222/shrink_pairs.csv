@@ -1,0 +1,20 @@
+pair,family,unit,is,is_t,oos,oos_t,source,is_se,oos_se,ratio,set
+R190>R191,carry,%/yr,5.9,2.82,1.2,2.07,experiments/carry_v1/FINDINGS.md:13 -> experiments/carry_holdout/FINDINGS.md:12,2.092198581560284,0.5797101449275363,0.20338983050847456,registered
+R275 C14>R286,carry,%/yr,10.05,5.96,2.86,4.03,experiments/reserved_batch1/PREREG.md:29 -> experiments/reserved_batch1/FINDINGS.md:25,1.6862416107382552,0.7096774193548386,0.28457711442786066,registered
+R288 rehearsal>R391,carry,%/yr,7.31,4.89,2.48,3.9,"experiments/reserved_batch2/PREREG.md:101 -> experiments/reserved_batch2/FINDINGS.md:29,34",1.4948875255623721,0.6358974358974359,0.3392612859097127,registered
+R275 GLT>R392,carry,%/yr,14.87,6.71,0.73,2.26,experiments/reserved_batch3/PREREG.md:29 -> experiments/reserved_batch3/FINDINGS.md:78-81,2.216095380029806,0.3230088495575221,0.04909213180901143,registered
+R600 lead>sealed,carry,%/yr excess,12.97,5.05,-6.96,-1.25,experiments/a_wfcarry_v1/FINDINGS.md:26,2.5683168316831684,5.568,-0.5366229760986893,registered
+R601 A lead>sealed,carry,%/yr excess,23.28,6.81,-2.08,-0.39,experiments/a_cashbasis_v1/FINDINGS.md:29,3.418502202643172,5.333333333333333,-0.08934707903780069,registered
+R525>R535,carry,%/yr,7.47,5.26,0.82,0.25,"experiments/gap_breadth_ext_v1/FINDINGS.md:15,21",1.420152091254753,3.28,0.10977242302543506,registered
+R508>R510 look 1,carry,bp/day,6.65,6.8422068627809285,3.97,2.96,"experiments/xfund_eea_fast/PREREG.md:19,30,56 -> docs/reviews/december_reads/R510_look1_table.txt:4",0.9719086448808699,1.3412162162162162,0.5969924812030075,registered
+R519>R520 in R527,carry,bp/day,1.24,7.02,0.5,1.44,experiments/xfund_dhl_fwd/PREREG.md:17-18 -> origin/claude/yo-9a1k5w experiments/gap_combo3_fast/FINDINGS.md (fund),0.17663817663817666,0.3472222222222222,0.40322580645161293,registered
+R524 in R527,carry,bp/day,1.427,11.94,-0.01,-0.05,docs/reviews/pending_power_20261222/params.csv R524 -> origin/claude/yo-9a1k5w gap_combo3_fast FINDINGS (fund),0.1195142378559464,0.19999999999999998,-0.00700770847932726,registered
+R547 pilot>reserved,carry,bp/day,0.39,1.01,0.41,0.72,experiments/stockperp_gap_v1/PREREG.md:73 -> experiments/stockperp_gap_v1/FINDINGS.md:4-8,0.38613861386138615,0.5694444444444444,1.051282051282051,registered
+R265 C01>R286,pattern,%/event,3.24,3.19,-3.45,-0.87,experiments/reserved_batch1/PREREG.md:30 -> FINDINGS.md:26,1.0156739811912228,3.9655172413793105,-1.0648148148148149,registered
+R271 C10>R286,pattern,%/event,3.85,1.75,-1.28,-0.36,experiments/reserved_batch1/PREREG.md:32 -> FINDINGS.md:28,2.2,3.555555555555556,-0.33246753246753247,registered
+R263 C11b>R286,pattern,bp/day,1.18,0.96,1.53,0.39,experiments/reserved_batch1/PREREG.md:34 -> FINDINGS.md:30,1.2291666666666667,3.923076923076923,1.2966101694915255,registered
+R274 C12d>R286,pattern,%/event,0.11,0.33,-2.93,-1.66,experiments/reserved_batch1/PREREG.md:38 -> FINDINGS.md:34,0.3333333333333333,1.7650602409638556,-26.636363636363637,registered
+R300 C17>R392,pattern,bp/day,36.6,2.11,86.2,3.04,"experiments/reserved_batch3/PREREG.md:27 -> FINDINGS.md:33,43",17.345971563981045,28.355263157894736,2.3551912568306013,registered
+R300 M319>R392,pattern,bp/day,64.6,3.14,56.5,1.8,"experiments/reserved_batch3/PREREG.md:28 -> FINDINGS.md:34,65",20.57324840764331,31.38888888888889,0.8746130030959753,registered
+R800 W1>W3,pattern,bp/day alpha 2x,7.38,3.58,-5.28,-2.5,"experiments/e_tsmom_long/FINDINGS.md:31,33 (W3 2026-10-01..12-21 unread)",2.0614525139664805,2.112,-0.7154471544715447,registered
+R290 j*>validation,pattern,bp/day,6.39,2.5,-2.13,-0.96,registry/rounds.csv R290 notes,2.556,2.21875,-0.3333333333333333,registered
