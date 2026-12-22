@@ -36,6 +36,14 @@ JavaScript, and the text was read from the search engine's copy of the official 
 - Bitfinex: https://blog.bitfinex.com/products/the-bitfinex-playbook-know-what-a-position-costs-before-you-hold-it/
   (official blog; the support article was not found).
 
+New perp DEXs (NEWVENUES, all fetched 2026-12-22 with web_fetch):
+- Extended: https://docs.extended.exchange/extended-resources/trading/funding-payments
+- Pacifica: https://docs.pacifica.fi/trading-on-pacifica/funding-rates
+- ApeX Omni: https://apex-pro.gitbook.io/apex-pro/apex-omni/trading-and-funding-fees.md
+- Orderly: https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/funding-rate
+- Aevo: https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/perpetual-futures-funding-rate.md
+- Paradex (funding index): https://docs.paradex.trade/risk/funding-mechanism
+
 Nothing here does I/O. Known-answer tests: tests/test_funding_math.py.
 """
 from __future__ import annotations
@@ -267,6 +275,101 @@ def paradex_ewma(prev_rate: float, raw_rate: float, dt_s: float = 1.0, half_life
     return (1.0 - a) * prev_rate + a * raw_rate
 
 
+def paradex_index_step(index: float, funding_premium: float, dt_s: float, period_s: float = 28_800.0) -> float:
+    """Paradex funding index, one tick: Index_t = Index_t-1 + Premium_t-1 x dt / funding period (8 h). The premium is
+    USDC per unit of the asset per period (published rate x spot); a gap over 30 s accrues nothing."""
+    return index + (funding_premium * dt_s / period_s if dt_s <= 30.0 else 0.0)
+
+
+def paradex_funding_per_notional(index_start: float, index_end: float, spot: float) -> float:
+    """Funding a long paid between two index readings, as a fraction of notional (+ = longs pay):
+    (index change, USDC per unit) / spot. The accrued PnL is -size x index change x USDC oracle price."""
+    return (index_end - index_start) / spot
+
+
+# ---------------------------------------------------------------- new perp DEXs (NEWVENUES, 2026-12-22)
+EXTENDED_RWA_I8 = 0.000035     # "a lower Interest Rate of 0.0035% per 8 hours" on order-book RWA markets
+EXTENDED_RWA_SCALING = 0.5     # "and a Scaling Factor of 0.5, which halves the rate"
+
+
+def extended_rate(avg_premium: float, interest_8h: float = I8, scaling: float = 1.0, cap_h: float = 0.0025) -> float:
+    """Extended order-book markets, hourly: "Funding Rate = Scaling Factor x (Average Premium + clamp(Interest Rate -
+    Average Premium, -0.05%, +0.05%)) / 8", capped at the market group's hourly cap (0.25% BTC/ETH .. 2%). Crypto:
+    interest 0.01%/8h, scaling 1; RWA: EXTENDED_RWA_I8 and EXTENDED_RWA_SCALING. P is the 1..720 weighted average of
+    5 s impact-spread premiums. Paid hourly on mark notional. RFQ markets copy Binance (rate / interval) or Hyperliquid
+    and are not this formula."""
+    return clamp(scaling * floor_band(avg_premium, interest_8h, DAMPER) / 8.0, -cap_h, cap_h)
+
+
+def extended_prime_rate(avg_net_oi: float, oi_limit: float, max_rate_h: float = 0.00003,
+                        floor_h: float = 0.000005) -> float:
+    """Extended Prime RWA markets (24/5 and no-overnight), hourly: clamp(net OI / (OI limit / 2), -1, 1) x max rate,
+    never smaller in size than the floor (0.0005%/h), sign of the net OI (+floor at exactly zero). No premium."""
+    r = clamp(avg_net_oi / (oi_limit / 2.0), -1.0, 1.0) * max_rate_h
+    if avg_net_oi < 0:
+        return min(r, -floor_h)
+    return max(r, floor_h)
+
+
+def published_round(rate_h: float, tick: float = 1e-6) -> float:
+    """Round to the venue's printed grid, half away from zero (Extended: "rounded to 0.0001%", so its 0.00125% neutral
+    rate is shown and paid as 0.0013%)."""
+    n = int(abs(rate_h) / tick + 0.5 + 1e-9)
+    return n * tick if rate_h >= 0 else -n * tick
+
+
+def pacifica_rate(avg_premium: float, interest_8h: float = I8, cap_h: float = 0.04) -> float:
+    """Pacifica, hourly: "funding_rate = (premium_index + clamp(interest_rate - premium_index, -0.05%, 0.05%))/8",
+    interest 0.01% per 8 h, capped at +-4%/h. Sampled every 5 s; the hour's average rate is paid. Applying the formula to
+    the hour's average premium (not averaging the 5 s rates) is exact only when no sample leaves the band."""
+    return clamp(floor_band(avg_premium, interest_8h, DAMPER) / 8.0, -cap_h, cap_h)
+
+
+APEX_I_H = (0.0006 - 0.0003) / 24.0   # "I = (0.06% - 0.03%) / 24 = 0.00125%" per hour (API fundingInterestRate 0.0003/day)
+
+
+def apex_rate(avg_premium_h: float, band_lo: float, band_hi: float, interest_h: float = APEX_I_H,
+              cap_h: float | None = None) -> float:
+    """ApeX Omni, hourly: "Funding Rate (F) = P + clamp(I - P, Min Limit, Max Limit)". The per-pair limits are in a
+    Google sheet that was not read, so they are required arguments; cap_h is the API's fundingMaxRate. Paid on index
+    notional. The docs add "+ Funding Rate of Current Interval" to P; that term is not modelled."""
+    f = avg_premium_h + clamp(interest_h - avg_premium_h, band_lo, band_hi)
+    return f if cap_h is None else clamp(f, -cap_h, cap_h)
+
+
+def orderly_premium_function(x: float) -> float:
+    """Orderly's piecewise linear funding function with increasing slopes: x below 0.5%, slope 2 to 1.5%, then 4."""
+    a, s = abs(x), (1.0 if x >= 0 else -1.0)
+    if a < 0.005:
+        return x
+    if a < 0.015:
+        return s * 0.005 + (x - s * 0.005) * 2.0
+    return s * 0.025 + (x - s * 0.015) * 4.0
+
+
+def orderly_rate(avg_premium: float, interval_h: float = 8.0, interest: float = I8, cap_ir: float = 0.0001,
+                 floor_ir: float = -0.0001, cap: float = 0.003, floor: float = -0.003) -> float:
+    """Orderly, per funding period: "Funding Rate = clamp[Funding Function(Average Premium) + clamp(Interest Rate -
+    Average Premium, cap_ir, floor_ir) / (8/N), Cap Funding, Floor Funding]". Interest 0.01% (0 on BNB, EURUSD and
+    USDJPY in the API), cap_ir mostly +-0.01% (+-0.04% BTC/ETH), so the floor's pull is narrower than the usual
+    +-0.05%. P is the plain average of 15 s premiums over the period. Settled on mark notional."""
+    return clamp(orderly_premium_function(avg_premium) + clamp(interest - avg_premium, floor_ir, cap_ir)
+                 / (8.0 / interval_h), floor, cap)
+
+
+def aevo_rate(avg_premium: float, interest_8h: float = I8, cap_8h: float = 0.03, interval_h: float = 8.0) -> float:
+    """Aevo, paid hourly: "8H Funding Rate = Average Premium Index + Clamp(Interest Rate - Average Premium Index,
+    0.05%, -0.05%)", then "Capped 1H Funding Rate = Capped 8H Funding Rate / Funding Interval" (8, or 4 on a few
+    contracts; the cap applies before the division; BTC cap +-3%). Paid on index notional."""
+    return clamp(floor_band(avg_premium, interest_8h, DAMPER), -cap_8h, cap_8h) / interval_h
+
+
+def aevo_paid_rate(rate_h: float, tick: float = 1e-6) -> float:
+    """Aevo publishes the hourly rate on a 1e-6 grid: its neutral 1.25e-5 prints as 0.000012 (BTC-PERP, December
+    2026), so truncation toward zero is assumed (round-half-even gives the same on this value)."""
+    return lighter_paid_rate(rate_h, tick)
+
+
 # ---------------------------------------------------------------- design gaps
 # Funding a venue settles per day at a premium p8 (8 h basis), as a fraction of notional, with its default terms.
 def daily_rate(venue: str, p8: float) -> float:
@@ -290,11 +393,28 @@ def daily_rate(venue: str, p8: float) -> float:
         return 3.0 * deribit_rate_8h(p8)
     if v == "bitfinex":
         return 3.0 * bitfinex_rate_8h(p8)
+    if v == "extended":
+        return 24.0 * extended_rate(p8)
+    if v == "extended_rwa":
+        return 24.0 * extended_rate(p8, EXTENDED_RWA_I8, EXTENDED_RWA_SCALING, cap_h=0.01)
+    if v == "pacifica":
+        return 24.0 * pacifica_rate(p8)
+    if v == "orderly":
+        return 3.0 * orderly_rate(p8)
+    if v == "orderly_zero":             # BNB, EURUSD, USDJPY: interest 0 in the API
+        return 3.0 * orderly_rate(p8, interest=0.0, cap_ir=0.0005, floor_ir=-0.0005)
+    if v == "aevo":
+        return 24.0 * aevo_rate(p8)
+    if v == "paradex_tradfi":
+        return 3.0 * paradex_raw_rate_8h(p8, multiplier=0.5, max_rate=0.005)
     raise KeyError(venue)
 
 
 INTEREST_VENUES = ("binance", "okx", "bybit", "bitget", "gate", "kucoin", "mexc", "aster", "hyperliquid", "lighter",
-                   "paradex", "dydx_isolated")
+                   "paradex", "dydx_isolated", "extended", "pacifica", "orderly", "aevo", "apex")
+LOW_INTEREST_VENUES = ("extended_rwa", "paradex_tradfi")   # a floor below 3 bp/day: 0.525 and 1.5 bp/day
+# ApeX's premium scaling is not documented (see apex_rate), so daily_rate has no "apex" entry; its structural rate at a
+# zero premium is 24 x APEX_I_H = 3 bp/day.
 ZERO_VENUES = ("kraken", "deribit", "bitfinex", "dydx")
 
 

@@ -1,5 +1,42 @@
 {
 "design": {
+"aevo": {
+"interest": {
+"0.0001": 102
+},
+"interval_h": {
+"1.0": 102
+},
+"maxLeverage": {
+"10": 60,
+"20": 5,
+"3": 30,
+"5": 7
+}
+},
+"apex": {
+"cap_h": {
+"0.000305": 39,
+"0.000469": 3,
+"0.005": 39,
+"0.01": 1,
+"0.02": 31
+},
+"interest": {
+"9.999999999999999e-05": 113
+},
+"interval_h": {
+"1.0": 113
+},
+"maxLeverage": {
+"100": 2,
+"20": 2,
+"25": 7,
+"3": 1,
+"5": 1,
+"50": 100
+}
+},
 "aster": {
 "cap": {
 "0.003": 5,
@@ -71,6 +108,31 @@
 },
 "interval_h": {
 "1.0": 20
+}
+},
+"extended": {
+"cap_h": {
+"0.25": 4,
+"0.5": 8,
+"0.75": 15,
+"1": 309
+},
+"interest": {
+"0.0001": 33,
+"1.75e-05": 16,
+"4e-05": 55,
+"None": 232
+},
+"interval_h": {
+"1.0": 336
+},
+"maxLeverage": {
+"10.00": 155,
+"100.00": 1,
+"20.00": 7,
+"25.00": 35,
+"5.00": 126,
+"50.00": 12
 }
 },
 "gate": {
@@ -151,10 +213,10 @@
 "50": 214
 },
 "takerFeeRate": {
-"0": 152,
+"0": 153,
 "0.0001": 15,
-"0.0002": 894,
-"0.0004": 84,
+"0.0002": 902,
+"0.0004": 75,
 "0.001": 10
 }
 },
@@ -183,7 +245,66 @@
 "8.0": 342
 }
 },
-"okx_xperp": {}
+"okx_xperp": {},
+"orderly": {
+"cap": {
+"0.003": 2,
+"0.00375": 6,
+"0.004875": 3,
+"0.005": 5,
+"0.0075": 4,
+"0.02": 43
+},
+"floor": {
+"-0.003": 2,
+"-0.00375": 6,
+"-0.004875": 3,
+"-0.005": 7,
+"-0.0075": 4,
+"-0.02": 43
+},
+"interest": {
+"0.0": 3,
+"0.0001": 64
+},
+"interval_h": {
+"4.0": 31,
+"8.0": 36
+}
+},
+"pacifica": {
+"cap_h": {
+"0.04": 80
+},
+"interest": {
+"0.0001": 80
+},
+"interval_h": {
+"1.0": 80
+},
+"maxLeverage": {
+"10": 50,
+"20": 7,
+"3": 9,
+"5": 10,
+"50": 4
+}
+},
+"paradex": {
+"cap": {
+"0.01": 36,
+"0.02": 3,
+"0.05": 31,
+"0.1": 6
+},
+"interest": {
+"0.0001": 39,
+"5e-05": 37
+},
+"interval_h": {
+"continuous": 76
+}
+}
 },
 "discovery": {
 "coingecko_derivatives_volume": {
@@ -197,15 +318,15 @@
 "BTSE (Futures)": 40,
 "BULK": 79,
 "BYDFi (Futures)": 8,
-"Backpack (Futures)": 64,
-"Biconomy (Futures)": 19,
+"Backpack (Futures)": 65,
+"Biconomy (Futures)": 20,
 "BigONE Futures": 38,
 "Binance (Futures)": 1,
 "BingX (Futures)": 26,
 "BitKan (Futures)": 37,
 "Bitfinex (Futures)": 73,
 "Bitget Futures": 18,
-"Bitrue (Futures)": 28,
+"Bitrue (Futures)": 29,
 "Bitstamp by Robinhood (Futures)": 59,
 "Bitunix Futures": 23,
 "BloFin (Futures)": 43,
@@ -221,16 +342,16 @@
 "DeriW": 68,
 "Deribit": 21,
 "Derive (Futures)": 78,
-"DipTrade (Futures)": 14,
+"DipTrade (Futures)": 12,
 "EVEDEX": 36,
 "Extended": 60,
-"Flipster": 71,
+"Flipster": 72,
 "GMX Perpetuals V2 (Arbitrum)": 67,
-"GMX Perpetuals V2 (Avalanche)": 91,
-"GMX Perpetuals V2 (Solana)": 62,
+"GMX Perpetuals V2 (Avalanche)": 90,
+"GMX Perpetuals V2 (Solana)": 63,
 "GRVT": 51,
-"Gate (Futures)": 12,
-"Gate DEX": 63,
+"Gate (Futures)": 13,
+"Gate DEX": 62,
 "Gemini Derivatives": 95,
 "Globe (Derivatives)": 77,
 "HTX Futures": 39,
@@ -253,12 +374,12 @@
 "Ondo Perps": 44,
 "OrangeX Futures": 11,
 "Orderly (Derivatives)": 82,
-"Ourbit (Futures)": 13,
+"Ourbit (Futures)": 14,
 "Pacifica": 45,
 "Paradex": 86,
 "Phemex (Futures)": 42,
 "Phoenix": 76,
-"Polymarket Perps": 72,
+"Polymarket Perps": 71,
 "PrimeXBT": 34,
 "QFEX": 47,
 "RISEx": 66,
@@ -270,19 +391,19 @@
 "Synthetix": 93,
 "Tapbit (Futures)": 5,
 "Toobit Futures": 7,
-"TurboFlow": 65,
+"TurboFlow": 64,
 "VALR Futures": 92,
-"Variational Omni": 29,
+"Variational Omni": 28,
 "WEEX (Futures)": 4,
 "WOO X (Futures)": 88,
 "WhiteBIT Futures": 27,
 "XOX": 49,
-"XT.COM (Derivatives)": 20,
+"XT.COM (Derivatives)": 19,
 "Zoomex (Futures)": 24,
 "dYdX Chain": 85,
 "edgeX": 46,
 "gTrade (Arbitrum)": 80,
-"gTrade (Base)": 90,
+"gTrade (Base)": 91,
 "gTrade (Polygon)": 96
 },
 "defillama_open_interest": {
@@ -381,66 +502,333 @@
 },
 "gems": [
 "H100:bitget>okx",
+"H100:aevo>okx",
 "BTW:aster>okx",
 "BTW:bitget>okx",
 "EVAA:aster>bitget",
-"STRN:okx>aster",
+"XMR:aevo>pacifica",
+"XMR:aevo>orderly",
+"XMR:aevo>bitget",
 "BTW:aster>bitget",
 "INIT:bitget>aster",
 "ALGO:okx>dydx",
+"XMR:aevo>extended",
 "ALGO:bitget>dydx",
 "SKYAI:bitget>aster",
+"S:orderly>apex",
+"S:orderly>bitget",
 "TAG:bitget>aster",
 "BIGTIME:okx>bitget",
-"IDOL:bitget>aster",
-"B2:bitget>aster",
+"SPCX:aster>pacifica",
 "RATS:bitget>aster",
+"IDOL:bitget>aster",
+"SPCX:aster>aevo",
+"B2:bitget>aster",
+"SOMI:apex>aster",
+"XMR:paradex>bitget",
 "MANTRA:aster>bitget",
-"VANA:aster>bitget",
+"S:orderly>aster",
+"SPCX:aster>paradex",
+"BERA:aster>apex",
+"S:okx>apex",
 "NMR:okx>bitget",
+"STRK:okx>pacifica",
+"BERA:bitget>apex",
+"XMR:aevo>dydx",
 "AXIS:bitget>aster",
-"PI:okx>bitget",
-"SPACE:bitget>aster",
+"VANA:aster>bitget",
+"XTEN:aster>extended",
 "BAN:bitget>aster",
+"SPACE:bitget>aster",
+"TRUMP:okx>aevo",
+"NG:okx>paradex",
+"S:okx>bitget",
+"PI:okx>bitget",
 "AXL:aster>bitget",
 "APE:okx>bitget",
+"TRUMP:okx>pacifica",
 "ZEST:bitget>aster",
-"AXIS:okx>aster",
 "SPACE:okx>aster",
 "PROS:okx>aster",
-"S:okx>bitget",
 "APR:bitget>aster",
+"SKY:apex>bitget",
 "POLYMARKET:bitget>aster",
+"PUMP:orderly>extended",
+"S:orderly>okx",
 "AZTEC:okx>bitget",
 "ATH:aster>okx",
+"PEPE:orderly>pacifica",
 "VELVET:bitget>aster",
+"TRUMP:bitget>aevo",
+"WLD:orderly>pacifica",
+"TRUMP:orderly>pacifica",
+"POL:orderly>aevo",
+"STRK:bitget>pacifica",
 "FET:okx>bitget",
 "PROS:bitget>aster",
 "CYS:bitget>aster",
 "ATH:aster>bitget",
+"BONK:orderly>pacifica",
+"TRUMP:orderly>aevo",
+"TRUMP:bitget>pacifica",
+"WLFI:okx>pacifica",
+"POL:orderly>bitget",
 "STEEM:aster>bitget",
 "PIEVERSE:okx>aster",
 "KSM:okx>bitget",
+"RAY:orderly>bitget",
+"XPL:orderly>extended",
+"TIA:extended>orderly",
+"XPL:orderly>pacifica",
+"AXIS:okx>aster",
 "API3:okx>bitget",
+"MELANIA:bitget>aevo",
 "SLP:aster>bitget",
 "CLANKER:bitget>aster",
 "DATA:okx>bitget",
+"ORDER:orderly>okx",
 "B:bitget>aster",
+"TIA:extended>aevo",
 "VANA:okx>bitget",
 "CYBER:aster>bitget",
 "WOO:okx>bitget",
+"SPX:orderly>bitget",
+"S:aster>apex",
 "AVNT:bitget>okx",
 "APR:bitget>okx",
+"TIA:extended>bitget",
 "BLUR:okx>aster",
 "DNA:okx>aster",
+"ZK:okx>pacifica",
+"TRUMP:paradex>aevo",
 "CASHCAT:aster>okx",
+"CAKE:orderly>bitget",
 "GWEI:bitget>aster",
 "TRIA:bitget>okx",
 "TRUST:bitget>okx",
 "KITE:okx>aster"
 ],
-"last_run_utc": "2026-12-22T16:55:10Z",
+"last_run_utc": "2026-12-22T17:41:07Z",
 "listings": {
+"aevo": [
+"1000BONK-PERP",
+"1000PEPE-PERP",
+"AAOI-PERP",
+"AAPL-PERP",
+"AAVE-PERP",
+"AERO-PERP",
+"AEVO-PERP",
+"AI-PERP",
+"AMD-PERP",
+"AMZN-PERP",
+"ANT-PERP",
+"APT-PERP",
+"ARB-PERP",
+"AVAX-PERP",
+"AXTI-PERP",
+"BE-PERP",
+"BNB-PERP",
+"BTC-PERP",
+"CBRS-PERP",
+"COHR-PERP",
+"COIN-PERP",
+"COPPER-PERP",
+"CRCL-PERP",
+"CRV-PERP",
+"DOGE-PERP",
+"DRAM-PERP",
+"DYDX-PERP",
+"ENA-PERP",
+"ETH-PERP",
+"ETHFI-PERP",
+"EURUSD-PERP",
+"FARTCOIN-PERP",
+"GOOGL-PERP",
+"H100-PERP",
+"HOOD-PERP",
+"HYPE-PERP",
+"INJ-PERP",
+"INTC-PERP",
+"JITO-PERP",
+"JUP-PERP",
+"KAITO-PERP",
+"LDO-PERP",
+"LINK-PERP",
+"LIT-PERP",
+"LITE-PERP",
+"LTC-PERP",
+"MELANIA-PERP",
+"META-PERP",
+"MINIMAX-PERP",
+"MON-PERP",
+"MRVL-PERP",
+"MSFT-PERP",
+"MSTR-PERP",
+"MU-PERP",
+"NBIS-PERP",
+"NEAR-PERP",
+"NFLX-PERP",
+"NVDA-PERP",
+"ONDO-PERP",
+"OP-PERP",
+"OPENAI-PERP",
+"PENDLE-PERP",
+"PENGU-PERP",
+"PLATINUM-PERP",
+"PLTR-PERP",
+"POL-PERP",
+"PONS-PERP",
+"PUMP-PERP",
+"PYTH-PERP",
+"QQQ-PERP",
+"RKLB-PERP",
+"SKHX-PERP",
+"SMSN-PERP",
+"SNDK-PERP",
+"SOL-PERP",
+"SOXL-PERP",
+"SPCX-PERP",
+"SPY-PERP",
+"SUI-PERP",
+"TAO-PERP",
+"TIA-PERP",
+"TRUMP-PERP",
+"TRX-PERP",
+"TSLA-PERP",
+"TSM-PERP",
+"UNI-PERP",
+"USDJPY-PERP",
+"USDKRW-PERP",
+"USELESS-PERP",
+"VIRTUAL-PERP",
+"VVV-PERP",
+"WIF-PERP",
+"WLD-PERP",
+"WTIOIL-PERP",
+"XAG-PERP",
+"XAU-PERP",
+"XMR-PERP",
+"XPL-PERP",
+"XRP-PERP",
+"ZEC-PERP",
+"ZHIPU-PERP",
+"ZRO-PERP"
+],
+"apex": [
+"1000BONK-USDT",
+"1000PEPE-USDT",
+"AAPL-USDT",
+"AAVE-USDT",
+"ADA-USDT",
+"AMD-USDT",
+"AMZN-USDT",
+"ANTHROPIC-USDT",
+"APEX-USDT",
+"APT-USDT",
+"ARB-USDT",
+"ASTER-USDT",
+"AVAX-USDT",
+"AVGO-USDT",
+"BCH-USDT",
+"BERA-USDT",
+"BMNR-USDT",
+"BNB-USDT",
+"BTC-USDT",
+"BZ-USDT",
+"CAKE-USDT",
+"CASHCAT-USDT",
+"CBRS-USDT",
+"CL-USDT",
+"COIN-USDT",
+"CRCL-USDT",
+"CRV-USDT",
+"CXMT-USDT",
+"DOGE-USDT",
+"DRAM-USDT",
+"ENA-USDT",
+"ENS-USDT",
+"ETH-USDT",
+"EWY-USDT",
+"FIL-USDT",
+"GOOGL-USDT",
+"GRAM-USDT",
+"HBAR-USDT",
+"HOOD-USDT",
+"HYPE-USDT",
+"INJ-USDT",
+"INTC-USDT",
+"IO-USDT",
+"JUP-USDT",
+"LAYER-USDT",
+"LDO-USDT",
+"LINK-USDT",
+"LIT-USDT",
+"LITE-USDT",
+"LTC-USDT",
+"MEGA-USDT",
+"MET-USDT",
+"META-USDT",
+"MNT-USDT",
+"MON-USDT",
+"MOODENG-USDT",
+"MRVL-USDT",
+"MSFT-USDT",
+"MSTR-USDT",
+"MU-USDT",
+"NATGAS-USDT",
+"NEAR-USDT",
+"NVDA-USDT",
+"ONDO-USDT",
+"OP-USDT",
+"ORACLE-USDT",
+"OURA-USDT",
+"PAXG-USDT",
+"PENDLE-USDT",
+"PENGU-USDT",
+"PLTR-USDT",
+"POL-USDT",
+"PONS-USDT",
+"POPCAT-USDT",
+"PRL-USDT",
+"PROVE-USDT",
+"PUMP-USDT",
+"QQQ-USDT",
+"RKLB-USDT",
+"S-USDT",
+"SAHARA-USDT",
+"SAMSUNG-USDT",
+"SANDISK-USDT",
+"SEI-USDT",
+"SKHYNIX-USDT",
+"SKY-USDT",
+"SOL-USDT",
+"SOMI-USDT",
+"SOXL-USDT",
+"SPCX-USDT",
+"SPY-USDT",
+"STBL-USDT",
+"STX-USDT",
+"SUI-USDT",
+"TAO-USDT",
+"TRX-USDT",
+"TSLA-USDT",
+"UNI-USDT",
+"UNITREE-USDT",
+"USELESS-USDT",
+"USO-USDT",
+"VIRTUAL-USDT",
+"WIF-USDT",
+"WLD-USDT",
+"WLFI-USDT",
+"XAG-USDT",
+"XAU-USDT",
+"XLM-USDT",
+"XPL-USDT",
+"XRP-USDT",
+"ZEC-USDT",
+"ZK-USDT",
+"ZRO-USDT"
+],
 "aster": [
 "0GUSDT",
 "1000BONKUSDT",
@@ -2134,6 +2522,344 @@
 "XMR-USD",
 "XRP-USD",
 "ZEC-USD"
+],
+"extended": [
+"1000BONK-USD",
+"1000PEPE-USD",
+"1000SHIB-USD",
+"AAL-USD",
+"AAOI-USD",
+"AAPL_24_5-USD",
+"AAVE-USD",
+"ABNB-USD",
+"ADA-USD",
+"ADBE_24_5-USD",
+"ADI-USD",
+"ADSK-USD",
+"AERO-USD",
+"AGT-USD",
+"AIA-USD",
+"AIGENSYN-USD",
+"AIOT-USD",
+"AKE-USD",
+"AKT-USD",
+"ALAB_24_5-USD",
+"ALGO-USD",
+"AMAT-USD",
+"AMD_24_5-USD",
+"AMGN-USD",
+"AMZN_24_5-USD",
+"ANTHROP-USD",
+"APE-USD",
+"APP_24_5-USD",
+"APT-USD",
+"AR-USD",
+"ARB-USD",
+"ARC-USD",
+"ARM-USD",
+"ASML-USD",
+"ASTER-USD",
+"ASTS-USD",
+"ATOM-USD",
+"AVAX-USD",
+"AVGO-USD",
+"AVNT-USD",
+"AXON-USD",
+"AXS-USD",
+"AXTI-USD",
+"AZTEC-USD",
+"B-USD",
+"BABA_24_5-USD",
+"BABY-USD",
+"BAS-USD",
+"BASED-USD",
+"BAT-USD",
+"BB-USD",
+"BCH-USD",
+"BE-USD",
+"BEAT-USD",
+"BILL-USD",
+"BKNG-USD",
+"BMNR-USD",
+"BNB-USD",
+"BOT-USD",
+"BR-USD",
+"BSB-USD",
+"BTC-USD",
+"BTW-USD",
+"CASHCAT-USD",
+"CBRS_24_5-USD",
+"CDNS-USD",
+"CDW-USD",
+"CEG-USD",
+"CFG-USD",
+"CFX-USD",
+"CGPT-USD",
+"CHIP-USD",
+"CHZ-USD",
+"CLSK-USD",
+"COHR-USD",
+"COIN_24_5-USD",
+"COLLECT-USD",
+"COST-USD",
+"CRCL_24_5-USD",
+"CRDO_24_5-USD",
+"CRV-USD",
+"CRWD_24_5-USD",
+"CRWV-USD",
+"CSCO_24_5-USD",
+"CT-USD",
+"DASH-USD",
+"DATA-USD",
+"DDOG-USD",
+"DEEP-USD",
+"DELL-USD",
+"DOGE-USD",
+"DOT-USD",
+"DRAM-USD",
+"DUSK-USD",
+"DYDX-USD",
+"DYM-USD",
+"EDGE-USD",
+"EIGEN-USD",
+"ENA-USD",
+"ENJ-USD",
+"ENS-USD",
+"ERA-USD",
+"ETC-USD",
+"ETH-USD",
+"ETHFI-USD",
+"EUR-USD",
+"EVAA-USD",
+"EWZ-USD",
+"FANG-USD",
+"FARTCOIN-USD",
+"FET-USD",
+"FHE-USD",
+"FIDA-USD",
+"FIL-USD",
+"FLNC-USD",
+"FTNT-USD",
+"GALA-USD",
+"GEHC-USD",
+"GENIUS-USD",
+"GFS-USD",
+"GIGGLE-USD",
+"GLW-USD",
+"GOOGL-USD",
+"GPS-USD",
+"GRAM-USD",
+"GRASS-USD",
+"GRVT-USD",
+"GTC-USD",
+"GWEI-USD",
+"H-USD",
+"HBAR-USD",
+"HEMI-USD",
+"HIVE-USD",
+"HON-USD",
+"HOOD_24_5-USD",
+"HYPE-USD",
+"IBM-USD",
+"ICP-USD",
+"INJ-USD",
+"INTC_24_5-USD",
+"INTU-USD",
+"INX-USD",
+"IO-USD",
+"IREN_24_5-USD",
+"IRYS-USD",
+"ISRG-USD",
+"JASMY-USD",
+"JELLYJELLY-USD",
+"JIO-USD",
+"JP225-USD",
+"JTO-USD",
+"JUP-USD",
+"KAIA-USD",
+"KAITO-USD",
+"KAT-USD",
+"KIOXIA-USD",
+"KITE-USD",
+"KLAC_24_5-USD",
+"KORU-USD",
+"KR200-USD",
+"KSM-USD",
+"LAYER-USD",
+"LDO-USD",
+"LIN-USD",
+"LINEA-USD",
+"LINK-USD",
+"LIT-USD",
+"LITE-USD",
+"LRCX_24_5-USD",
+"LTC-USD",
+"LYTE-USD",
+"MAGMA-USD",
+"MARA-USD",
+"MARS-USD",
+"MCHP-USD",
+"MEGA-USD",
+"MELI-USD",
+"META_24_5-USD",
+"MINIMAX-USD",
+"MON-USD",
+"MORPHO-USD",
+"MOVE-USD",
+"MPWR-USD",
+"MRNA-USD",
+"MRVL-USD",
+"MSFT_24_5-USD",
+"MSTR_24_5-USD",
+"MU_24_5-USD",
+"NAORIS-USD",
+"NBIS-USD",
+"NEAR-USD",
+"NFLX-USD",
+"NIL-USD",
+"NOK-USD",
+"NOW-USD",
+"NVDA_24_5-USD",
+"NXPI-USD",
+"ODFL-USD",
+"ONDO-USD",
+"ONG-USD",
+"ON_24_5-USD",
+"OP-USD",
+"OPEN-USD",
+"OPENAI-USD",
+"OPG-USD",
+"ORCA-USD",
+"ORCL_24_5-USD",
+"ORDI-USD",
+"PARTI-USD",
+"PAXG-USD",
+"PDD_24_5-USD",
+"PEARL-USD",
+"PENDLE-USD",
+"PENGU-USD",
+"PEOPLE-USD",
+"PEP-USD",
+"PIEVERSE-USD",
+"PLAY-USD",
+"PLTR_24_5-USD",
+"POL-USD",
+"POLYX-USD",
+"PONS-USD",
+"POPCAT-USD",
+"PRL-USD",
+"PROM-USD",
+"PUMP-USD",
+"PURR-USD",
+"Q-USD",
+"QCOM-USD",
+"QNT-USD",
+"QUANT-USD",
+"RE-USD",
+"RECALL-USD",
+"RED-USD",
+"REGN-USD",
+"RENDER-USD",
+"RGTI_24_5-USD",
+"RIOT-USD",
+"RKLB-USD",
+"RUNE-USD",
+"S-USD",
+"SAGA-USD",
+"SAHARA-USD",
+"SAMSUNG-USD",
+"SAND-USD",
+"SAPIEN-USD",
+"SBUX-USD",
+"SEI-USD",
+"SHOP-USD",
+"SKHY-USD",
+"SKHYNIX-USD",
+"SMCI-USD",
+"SNDK_24_5-USD",
+"SNPS-USD",
+"SOFI-USD",
+"SOL-USD",
+"SOON-USD",
+"SOXL-USD",
+"SPCX-USD",
+"SPK-USD",
+"SPX-USD",
+"SPX500m-USD",
+"STABLE-USD",
+"STLD-USD",
+"STRK-USD",
+"STX-USD",
+"STXX-USD",
+"SUI-USD",
+"SWARMS-USD",
+"TAC-USD",
+"TAG-USD",
+"TAO-USD",
+"TEAM-USD",
+"TECH100m-USD",
+"TER_24_5-USD",
+"TIA-USD",
+"TMUS-USD",
+"TRIA-USD",
+"TRUMP-USD",
+"TRUTH-USD",
+"TRX-USD",
+"TSLA_24_5-USD",
+"TSM-USD",
+"TST-USD",
+"TTD-USD",
+"TTWO-USD",
+"TURBO-USD",
+"TUT-USD",
+"TXN-USD",
+"UB-USD",
+"UNI-USD",
+"UNITREE-USD",
+"US-USD",
+"USAR-USD",
+"USDJPY-USD",
+"USELESS-USD",
+"VELVET-USD",
+"VIRTUAL-USD",
+"VRTX-USD",
+"VVV-USD",
+"W-USD",
+"WDC-USD",
+"WIF-USD",
+"WLD-USD",
+"WLFI-USD",
+"WMT-USD",
+"WTI-USD",
+"XAG-USD",
+"XAU-USD",
+"XAUT-USD",
+"XBR-USD",
+"XCU-USD",
+"XEL-USD",
+"XIAOMI-USD",
+"XLM-USD",
+"XMR-USD",
+"XNG-USD",
+"XPL-USD",
+"XPT-USD",
+"XRP-USD",
+"XTEN-USD",
+"ZBT-USD",
+"ZEC-USD",
+"ZEN-USD",
+"ZEREBRO-USD",
+"ZK-USD",
+"ZORA-USD",
+"ZRO-USD",
+"kBOME-USD",
+"kDOGS-USD",
+"kFLOKI-USD",
+"kHMSTR-USD",
+"kLUNC-USD",
+"kNEIRO-USD",
+"kNOT-USD",
+"kXEC-USD"
 ],
 "gate": [
 "0G_USDT",
@@ -6956,9 +7682,1102 @@
 "ZK-USD_UM_XPERP-311212",
 "ZKP-USD_UM_XPERP-310905",
 "ZRO-USD_UM_XPERP-310822"
+],
+"orderly": [
+"PERP_1000BONK_USDC",
+"PERP_1000PEPE_USDC",
+"PERP_AAVE_USDC",
+"PERP_ARB_USDC",
+"PERP_ASTER_USDC",
+"PERP_AVAX_USDC",
+"PERP_BIO_USDC",
+"PERP_BNB_USDC",
+"PERP_BTC_USDC",
+"PERP_CAKE_USDC",
+"PERP_CL_USDC",
+"PERP_CRV_USDC",
+"PERP_DOGE_USDC",
+"PERP_DOT_USDC",
+"PERP_EDGE_USDC",
+"PERP_ENA_USDC",
+"PERP_ETHFI_USDC",
+"PERP_ETH_USDC",
+"PERP_EURUSD_USDC",
+"PERP_FET_USDC",
+"PERP_GOOGL_USDC",
+"PERP_HBAR_USDC",
+"PERP_HYPE_USDC",
+"PERP_INJ_USDC",
+"PERP_JUP_USDC",
+"PERP_LINK_USDC",
+"PERP_LIT_USDC",
+"PERP_LTC_USDC",
+"PERP_MERL_USDC",
+"PERP_MNT_USDC",
+"PERP_MON_USDC",
+"PERP_M_USDC",
+"PERP_NAS100_USDC",
+"PERP_NEAR_USDC",
+"PERP_NVDA_USDC",
+"PERP_ONDO_USDC",
+"PERP_OP_USDC",
+"PERP_ORDER_USDC",
+"PERP_PENDLE_USDC",
+"PERP_PENGU_USDC",
+"PERP_POL_USDC",
+"PERP_PUMP_USDC",
+"PERP_RAY_USDC",
+"PERP_SEI_USDC",
+"PERP_SOL_USDC",
+"PERP_SPX500_USDC",
+"PERP_SPX_USDC",
+"PERP_SUI_USDC",
+"PERP_S_USDC",
+"PERP_TAO_USDC",
+"PERP_TIA_USDC",
+"PERP_TRUMP_USDC",
+"PERP_TRX_USDC",
+"PERP_TSLA_USDC",
+"PERP_UNI_USDC",
+"PERP_USDJPY_USDC",
+"PERP_USELESS_USDC",
+"PERP_WIF_USDC",
+"PERP_WLD_USDC",
+"PERP_WOO_USDC",
+"PERP_XAG_USDC",
+"PERP_XAU_USDC",
+"PERP_XMR_USDC",
+"PERP_XPL_USDC",
+"PERP_XRP_USDC",
+"PERP_ZEC_USDC",
+"PERP_ZRO_USDC"
+],
+"pacifica": [
+"2Z",
+"AAVE",
+"ADA",
+"ANT",
+"ARB",
+"ASTER",
+"AVAX",
+"BCH",
+"BNB",
+"BP",
+"BTC",
+"CHIP",
+"CL",
+"COPPER",
+"CRCL",
+"CRV",
+"DOGE",
+"DRAM",
+"ENA",
+"ETH",
+"EURUSD",
+"FARTCOIN",
+"GOOGL",
+"HOOD",
+"HYPE",
+"ICP",
+"JUP",
+"KAITO",
+"LDO",
+"LINK",
+"LIT",
+"LTC",
+"MEGA",
+"META",
+"MON",
+"MSTR",
+"MU",
+"NATGAS",
+"NEAR",
+"NVDA",
+"PAXG",
+"PENGU",
+"PIPPIN",
+"PLATINUM",
+"PLTR",
+"PONS",
+"PUMP",
+"QQQ",
+"SAMSUNG",
+"SKHYNIX",
+"SNDK",
+"SOL",
+"SP500",
+"SPCX",
+"STRK",
+"SUI",
+"TAO",
+"TRUMP",
+"TSLA",
+"UNI",
+"URNM",
+"USDJPY",
+"USELESS",
+"VIRTUAL",
+"VVV",
+"WIF",
+"WLD",
+"WLFI",
+"XAG",
+"XAU",
+"XMR",
+"XPL",
+"XRP",
+"XTEN",
+"ZEC",
+"ZK",
+"ZRO",
+"kBONK",
+"kPEPE",
+"kSHIB"
+],
+"paradex": [
+"AAPL-USD-PERP",
+"AAVE-USD-PERP",
+"ADA-USD-PERP",
+"AERO-USD-PERP",
+"AMD-USD-PERP",
+"AMZN-USD-PERP",
+"ANT-USD-PERP",
+"AVAX-USD-PERP",
+"BB-USD-PERP",
+"BNB-USD-PERP",
+"BTC-USD-PERP",
+"BZ-USD-PERP",
+"CC-USD-PERP",
+"CL-USD-PERP",
+"COIN-USD-PERP",
+"CRCL-USD-PERP",
+"CRWD-USD-PERP",
+"DELL-USD-PERP",
+"DOGE-USD-PERP",
+"DRAM-USD-PERP",
+"ENA-USD-PERP",
+"ETH-USD-PERP",
+"ETHFI-USD-PERP",
+"EWY-USD-PERP",
+"GOOGL-USD-PERP",
+"GRAM-USD-PERP",
+"HOOD-USD-PERP",
+"HYPE-USD-PERP",
+"INTC-USD-PERP",
+"JUP-USD-PERP",
+"LDO-USD-PERP",
+"LINK-USD-PERP",
+"LIT-USD-PERP",
+"LLY-USD-PERP",
+"LTC-USD-PERP",
+"META-USD-PERP",
+"MON-USD-PERP",
+"MORPHO-USD-PERP",
+"MRNA-USD-PERP",
+"MRVL-USD-PERP",
+"MSFT-USD-PERP",
+"MSTR-USD-PERP",
+"MU-USD-PERP",
+"NEAR-USD-PERP",
+"NET-USD-PERP",
+"NG-USD-PERP",
+"NKE-USD-PERP",
+"NVDA-USD-PERP",
+"ONDO-USD-PERP",
+"PAXG-USD-PERP",
+"PENDLE-USD-PERP",
+"PLTR-USD-PERP",
+"PUMP-USD-PERP",
+"PYTH-USD-PERP",
+"SNDK-USD-PERP",
+"SOL-USD-PERP",
+"SPCX-USD-PERP",
+"STRK-USD-PERP",
+"SUI-USD-PERP",
+"TAO-USD-PERP",
+"TRUMP-USD-PERP",
+"TRX-USD-PERP",
+"TSLA-USD-PERP",
+"UNI-USD-PERP",
+"US100-USD-PERP",
+"US500-USD-PERP",
+"VVV-USD-PERP",
+"XAG-USD-PERP",
+"XAU-USD-PERP",
+"XCU-USD-PERP",
+"XMR-USD-PERP",
+"XPT-USD-PERP",
+"XRP-USD-PERP",
+"ZEC-USD-PERP",
+"kPEPE-USD-PERP",
+"kSHIB-USD-PERP"
 ]
 },
 "per_symbol": {
+"aevo": {
+"1000BONK-PERP": [
+1.0,
+null
+],
+"1000PEPE-PERP": [
+1.0,
+null
+],
+"AAOI-PERP": [
+1.0,
+null
+],
+"AAPL-PERP": [
+1.0,
+null
+],
+"AAVE-PERP": [
+1.0,
+null
+],
+"AERO-PERP": [
+1.0,
+null
+],
+"AEVO-PERP": [
+1.0,
+null
+],
+"AI-PERP": [
+1.0,
+null
+],
+"AMD-PERP": [
+1.0,
+null
+],
+"AMZN-PERP": [
+1.0,
+null
+],
+"ANT-PERP": [
+1.0,
+null
+],
+"APT-PERP": [
+1.0,
+null
+],
+"ARB-PERP": [
+1.0,
+null
+],
+"AVAX-PERP": [
+1.0,
+null
+],
+"AXTI-PERP": [
+1.0,
+null
+],
+"BE-PERP": [
+1.0,
+null
+],
+"BNB-PERP": [
+1.0,
+null
+],
+"BTC-PERP": [
+1.0,
+null
+],
+"CBRS-PERP": [
+1.0,
+null
+],
+"COHR-PERP": [
+1.0,
+null
+],
+"COIN-PERP": [
+1.0,
+null
+],
+"COPPER-PERP": [
+1.0,
+null
+],
+"CRCL-PERP": [
+1.0,
+null
+],
+"CRV-PERP": [
+1.0,
+null
+],
+"DOGE-PERP": [
+1.0,
+null
+],
+"DRAM-PERP": [
+1.0,
+null
+],
+"DYDX-PERP": [
+1.0,
+null
+],
+"ENA-PERP": [
+1.0,
+null
+],
+"ETH-PERP": [
+1.0,
+null
+],
+"ETHFI-PERP": [
+1.0,
+null
+],
+"EURUSD-PERP": [
+1.0,
+null
+],
+"FARTCOIN-PERP": [
+1.0,
+null
+],
+"GOOGL-PERP": [
+1.0,
+null
+],
+"H100-PERP": [
+1.0,
+null
+],
+"HOOD-PERP": [
+1.0,
+null
+],
+"HYPE-PERP": [
+1.0,
+null
+],
+"INJ-PERP": [
+1.0,
+null
+],
+"INTC-PERP": [
+1.0,
+null
+],
+"JITO-PERP": [
+1.0,
+null
+],
+"JUP-PERP": [
+1.0,
+null
+],
+"KAITO-PERP": [
+1.0,
+null
+],
+"LDO-PERP": [
+1.0,
+null
+],
+"LINK-PERP": [
+1.0,
+null
+],
+"LIT-PERP": [
+1.0,
+null
+],
+"LITE-PERP": [
+1.0,
+null
+],
+"LTC-PERP": [
+1.0,
+null
+],
+"MELANIA-PERP": [
+1.0,
+null
+],
+"META-PERP": [
+1.0,
+null
+],
+"MINIMAX-PERP": [
+1.0,
+null
+],
+"MON-PERP": [
+1.0,
+null
+],
+"MRVL-PERP": [
+1.0,
+null
+],
+"MSFT-PERP": [
+1.0,
+null
+],
+"MSTR-PERP": [
+1.0,
+null
+],
+"MU-PERP": [
+1.0,
+null
+],
+"NBIS-PERP": [
+1.0,
+null
+],
+"NEAR-PERP": [
+1.0,
+null
+],
+"NFLX-PERP": [
+1.0,
+null
+],
+"NVDA-PERP": [
+1.0,
+null
+],
+"ONDO-PERP": [
+1.0,
+null
+],
+"OP-PERP": [
+1.0,
+null
+],
+"OPENAI-PERP": [
+1.0,
+null
+],
+"PENDLE-PERP": [
+1.0,
+null
+],
+"PENGU-PERP": [
+1.0,
+null
+],
+"PLATINUM-PERP": [
+1.0,
+null
+],
+"PLTR-PERP": [
+1.0,
+null
+],
+"POL-PERP": [
+1.0,
+null
+],
+"PONS-PERP": [
+1.0,
+null
+],
+"PUMP-PERP": [
+1.0,
+null
+],
+"PYTH-PERP": [
+1.0,
+null
+],
+"QQQ-PERP": [
+1.0,
+null
+],
+"RKLB-PERP": [
+1.0,
+null
+],
+"SKHX-PERP": [
+1.0,
+null
+],
+"SMSN-PERP": [
+1.0,
+null
+],
+"SNDK-PERP": [
+1.0,
+null
+],
+"SOL-PERP": [
+1.0,
+null
+],
+"SOXL-PERP": [
+1.0,
+null
+],
+"SPCX-PERP": [
+1.0,
+null
+],
+"SPY-PERP": [
+1.0,
+null
+],
+"SUI-PERP": [
+1.0,
+null
+],
+"TAO-PERP": [
+1.0,
+null
+],
+"TIA-PERP": [
+1.0,
+null
+],
+"TRUMP-PERP": [
+1.0,
+null
+],
+"TRX-PERP": [
+1.0,
+null
+],
+"TSLA-PERP": [
+1.0,
+null
+],
+"TSM-PERP": [
+1.0,
+null
+],
+"UNI-PERP": [
+1.0,
+null
+],
+"USDJPY-PERP": [
+1.0,
+null
+],
+"USDKRW-PERP": [
+1.0,
+null
+],
+"USELESS-PERP": [
+1.0,
+null
+],
+"VIRTUAL-PERP": [
+1.0,
+null
+],
+"VVV-PERP": [
+1.0,
+null
+],
+"WIF-PERP": [
+1.0,
+null
+],
+"WLD-PERP": [
+1.0,
+null
+],
+"WTIOIL-PERP": [
+1.0,
+null
+],
+"XAG-PERP": [
+1.0,
+null
+],
+"XAU-PERP": [
+1.0,
+null
+],
+"XMR-PERP": [
+1.0,
+null
+],
+"XPL-PERP": [
+1.0,
+null
+],
+"XRP-PERP": [
+1.0,
+null
+],
+"ZEC-PERP": [
+1.0,
+null
+],
+"ZHIPU-PERP": [
+1.0,
+null
+],
+"ZRO-PERP": [
+1.0,
+null
+]
+},
+"apex": {
+"1000BONK-USDT": [
+1.0,
+null
+],
+"1000PEPE-USDT": [
+1.0,
+null
+],
+"AAPL-USDT": [
+1.0,
+null
+],
+"AAVE-USDT": [
+1.0,
+null
+],
+"ADA-USDT": [
+1.0,
+null
+],
+"AMD-USDT": [
+1.0,
+null
+],
+"AMZN-USDT": [
+1.0,
+null
+],
+"ANTHROPIC-USDT": [
+1.0,
+null
+],
+"APEX-USDT": [
+1.0,
+null
+],
+"APT-USDT": [
+1.0,
+null
+],
+"ARB-USDT": [
+1.0,
+null
+],
+"ASTER-USDT": [
+1.0,
+null
+],
+"AVAX-USDT": [
+1.0,
+null
+],
+"AVGO-USDT": [
+1.0,
+null
+],
+"BCH-USDT": [
+1.0,
+null
+],
+"BERA-USDT": [
+1.0,
+null
+],
+"BMNR-USDT": [
+1.0,
+null
+],
+"BNB-USDT": [
+1.0,
+null
+],
+"BTC-USDT": [
+1.0,
+null
+],
+"BZ-USDT": [
+1.0,
+null
+],
+"CAKE-USDT": [
+1.0,
+null
+],
+"CASHCAT-USDT": [
+1.0,
+null
+],
+"CBRS-USDT": [
+1.0,
+null
+],
+"CL-USDT": [
+1.0,
+null
+],
+"COIN-USDT": [
+1.0,
+null
+],
+"CRCL-USDT": [
+1.0,
+null
+],
+"CRV-USDT": [
+1.0,
+null
+],
+"CXMT-USDT": [
+1.0,
+null
+],
+"DOGE-USDT": [
+1.0,
+null
+],
+"DRAM-USDT": [
+1.0,
+null
+],
+"ENA-USDT": [
+1.0,
+null
+],
+"ENS-USDT": [
+1.0,
+null
+],
+"ETH-USDT": [
+1.0,
+null
+],
+"EWY-USDT": [
+1.0,
+null
+],
+"FIL-USDT": [
+1.0,
+null
+],
+"GOOGL-USDT": [
+1.0,
+null
+],
+"GRAM-USDT": [
+1.0,
+null
+],
+"HBAR-USDT": [
+1.0,
+null
+],
+"HOOD-USDT": [
+1.0,
+null
+],
+"HYPE-USDT": [
+1.0,
+null
+],
+"INJ-USDT": [
+1.0,
+null
+],
+"INTC-USDT": [
+1.0,
+null
+],
+"IO-USDT": [
+1.0,
+null
+],
+"JUP-USDT": [
+1.0,
+null
+],
+"LAYER-USDT": [
+1.0,
+null
+],
+"LDO-USDT": [
+1.0,
+null
+],
+"LINK-USDT": [
+1.0,
+null
+],
+"LIT-USDT": [
+1.0,
+null
+],
+"LITE-USDT": [
+1.0,
+null
+],
+"LTC-USDT": [
+1.0,
+null
+],
+"MEGA-USDT": [
+1.0,
+null
+],
+"MET-USDT": [
+1.0,
+null
+],
+"META-USDT": [
+1.0,
+null
+],
+"MNT-USDT": [
+1.0,
+null
+],
+"MON-USDT": [
+1.0,
+null
+],
+"MOODENG-USDT": [
+1.0,
+null
+],
+"MRVL-USDT": [
+1.0,
+null
+],
+"MSFT-USDT": [
+1.0,
+null
+],
+"MSTR-USDT": [
+1.0,
+null
+],
+"MU-USDT": [
+1.0,
+null
+],
+"NATGAS-USDT": [
+1.0,
+null
+],
+"NEAR-USDT": [
+1.0,
+null
+],
+"NVDA-USDT": [
+1.0,
+null
+],
+"ONDO-USDT": [
+1.0,
+null
+],
+"OP-USDT": [
+1.0,
+null
+],
+"ORACLE-USDT": [
+1.0,
+null
+],
+"OURA-USDT": [
+1.0,
+null
+],
+"PAXG-USDT": [
+1.0,
+null
+],
+"PENDLE-USDT": [
+1.0,
+null
+],
+"PENGU-USDT": [
+1.0,
+null
+],
+"PLTR-USDT": [
+1.0,
+null
+],
+"POL-USDT": [
+1.0,
+null
+],
+"PONS-USDT": [
+1.0,
+null
+],
+"POPCAT-USDT": [
+1.0,
+null
+],
+"PRL-USDT": [
+1.0,
+null
+],
+"PROVE-USDT": [
+1.0,
+null
+],
+"PUMP-USDT": [
+1.0,
+null
+],
+"QQQ-USDT": [
+1.0,
+null
+],
+"RKLB-USDT": [
+1.0,
+null
+],
+"S-USDT": [
+1.0,
+null
+],
+"SAHARA-USDT": [
+1.0,
+null
+],
+"SAMSUNG-USDT": [
+1.0,
+null
+],
+"SANDISK-USDT": [
+1.0,
+null
+],
+"SEI-USDT": [
+1.0,
+null
+],
+"SKHYNIX-USDT": [
+1.0,
+null
+],
+"SKY-USDT": [
+1.0,
+null
+],
+"SOL-USDT": [
+1.0,
+null
+],
+"SOMI-USDT": [
+1.0,
+null
+],
+"SOXL-USDT": [
+1.0,
+null
+],
+"SPCX-USDT": [
+1.0,
+null
+],
+"SPY-USDT": [
+1.0,
+null
+],
+"STBL-USDT": [
+1.0,
+null
+],
+"STX-USDT": [
+1.0,
+null
+],
+"SUI-USDT": [
+1.0,
+null
+],
+"TAO-USDT": [
+1.0,
+null
+],
+"TRX-USDT": [
+1.0,
+null
+],
+"TSLA-USDT": [
+1.0,
+null
+],
+"UNI-USDT": [
+1.0,
+null
+],
+"UNITREE-USDT": [
+1.0,
+null
+],
+"USELESS-USDT": [
+1.0,
+null
+],
+"USO-USDT": [
+1.0,
+null
+],
+"VIRTUAL-USDT": [
+1.0,
+null
+],
+"WIF-USDT": [
+1.0,
+null
+],
+"WLD-USDT": [
+1.0,
+null
+],
+"WLFI-USDT": [
+1.0,
+null
+],
+"XAG-USDT": [
+1.0,
+null
+],
+"XAU-USDT": [
+1.0,
+null
+],
+"XLM-USDT": [
+1.0,
+null
+],
+"XPL-USDT": [
+1.0,
+null
+],
+"XRP-USDT": [
+1.0,
+null
+],
+"ZEC-USDT": [
+1.0,
+null
+],
+"ZK-USDT": [
+1.0,
+null
+],
+"ZRO-USDT": [
+1.0,
+null
+]
+},
 "aster": {
 "0GUSDT": [
 4.0,
@@ -13707,6 +15526,1352 @@ null
 null
 ],
 "ZEC-USD": [
+1.0,
+null
+]
+},
+"extended": {
+"1000BONK-USD": [
+1.0,
+null
+],
+"1000PEPE-USD": [
+1.0,
+null
+],
+"1000SHIB-USD": [
+1.0,
+null
+],
+"AAL-USD": [
+1.0,
+null
+],
+"AAOI-USD": [
+1.0,
+null
+],
+"AAPL_24_5-USD": [
+1.0,
+null
+],
+"AAVE-USD": [
+1.0,
+null
+],
+"ABNB-USD": [
+1.0,
+null
+],
+"ADA-USD": [
+1.0,
+null
+],
+"ADBE_24_5-USD": [
+1.0,
+null
+],
+"ADI-USD": [
+1.0,
+null
+],
+"ADSK-USD": [
+1.0,
+null
+],
+"AERO-USD": [
+1.0,
+null
+],
+"AGT-USD": [
+1.0,
+null
+],
+"AIA-USD": [
+1.0,
+null
+],
+"AIGENSYN-USD": [
+1.0,
+null
+],
+"AIOT-USD": [
+1.0,
+null
+],
+"AKE-USD": [
+1.0,
+null
+],
+"AKT-USD": [
+1.0,
+null
+],
+"ALAB_24_5-USD": [
+1.0,
+null
+],
+"ALGO-USD": [
+1.0,
+null
+],
+"AMAT-USD": [
+1.0,
+null
+],
+"AMD_24_5-USD": [
+1.0,
+null
+],
+"AMGN-USD": [
+1.0,
+null
+],
+"AMZN_24_5-USD": [
+1.0,
+null
+],
+"ANTHROP-USD": [
+1.0,
+null
+],
+"APE-USD": [
+1.0,
+null
+],
+"APP_24_5-USD": [
+1.0,
+null
+],
+"APT-USD": [
+1.0,
+null
+],
+"AR-USD": [
+1.0,
+null
+],
+"ARB-USD": [
+1.0,
+null
+],
+"ARC-USD": [
+1.0,
+null
+],
+"ARM-USD": [
+1.0,
+null
+],
+"ASML-USD": [
+1.0,
+null
+],
+"ASTER-USD": [
+1.0,
+null
+],
+"ASTS-USD": [
+1.0,
+null
+],
+"ATOM-USD": [
+1.0,
+null
+],
+"AVAX-USD": [
+1.0,
+null
+],
+"AVGO-USD": [
+1.0,
+null
+],
+"AVNT-USD": [
+1.0,
+null
+],
+"AXON-USD": [
+1.0,
+null
+],
+"AXS-USD": [
+1.0,
+null
+],
+"AXTI-USD": [
+1.0,
+null
+],
+"AZTEC-USD": [
+1.0,
+null
+],
+"B-USD": [
+1.0,
+null
+],
+"BABA_24_5-USD": [
+1.0,
+null
+],
+"BABY-USD": [
+1.0,
+null
+],
+"BAS-USD": [
+1.0,
+null
+],
+"BASED-USD": [
+1.0,
+null
+],
+"BAT-USD": [
+1.0,
+null
+],
+"BB-USD": [
+1.0,
+null
+],
+"BCH-USD": [
+1.0,
+null
+],
+"BE-USD": [
+1.0,
+null
+],
+"BEAT-USD": [
+1.0,
+null
+],
+"BILL-USD": [
+1.0,
+null
+],
+"BKNG-USD": [
+1.0,
+null
+],
+"BMNR-USD": [
+1.0,
+null
+],
+"BNB-USD": [
+1.0,
+null
+],
+"BOT-USD": [
+1.0,
+null
+],
+"BR-USD": [
+1.0,
+null
+],
+"BSB-USD": [
+1.0,
+null
+],
+"BTC-USD": [
+1.0,
+null
+],
+"BTW-USD": [
+1.0,
+null
+],
+"CASHCAT-USD": [
+1.0,
+null
+],
+"CBRS_24_5-USD": [
+1.0,
+null
+],
+"CDNS-USD": [
+1.0,
+null
+],
+"CDW-USD": [
+1.0,
+null
+],
+"CEG-USD": [
+1.0,
+null
+],
+"CFG-USD": [
+1.0,
+null
+],
+"CFX-USD": [
+1.0,
+null
+],
+"CGPT-USD": [
+1.0,
+null
+],
+"CHIP-USD": [
+1.0,
+null
+],
+"CHZ-USD": [
+1.0,
+null
+],
+"CLSK-USD": [
+1.0,
+null
+],
+"COHR-USD": [
+1.0,
+null
+],
+"COIN_24_5-USD": [
+1.0,
+null
+],
+"COLLECT-USD": [
+1.0,
+null
+],
+"COST-USD": [
+1.0,
+null
+],
+"CRCL_24_5-USD": [
+1.0,
+null
+],
+"CRDO_24_5-USD": [
+1.0,
+null
+],
+"CRV-USD": [
+1.0,
+null
+],
+"CRWD_24_5-USD": [
+1.0,
+null
+],
+"CRWV-USD": [
+1.0,
+null
+],
+"CSCO_24_5-USD": [
+1.0,
+null
+],
+"CT-USD": [
+1.0,
+null
+],
+"DASH-USD": [
+1.0,
+null
+],
+"DATA-USD": [
+1.0,
+null
+],
+"DDOG-USD": [
+1.0,
+null
+],
+"DEEP-USD": [
+1.0,
+null
+],
+"DELL-USD": [
+1.0,
+null
+],
+"DOGE-USD": [
+1.0,
+null
+],
+"DOT-USD": [
+1.0,
+null
+],
+"DRAM-USD": [
+1.0,
+null
+],
+"DUSK-USD": [
+1.0,
+null
+],
+"DYDX-USD": [
+1.0,
+null
+],
+"DYM-USD": [
+1.0,
+null
+],
+"EDGE-USD": [
+1.0,
+null
+],
+"EIGEN-USD": [
+1.0,
+null
+],
+"ENA-USD": [
+1.0,
+null
+],
+"ENJ-USD": [
+1.0,
+null
+],
+"ENS-USD": [
+1.0,
+null
+],
+"ERA-USD": [
+1.0,
+null
+],
+"ETC-USD": [
+1.0,
+null
+],
+"ETH-USD": [
+1.0,
+null
+],
+"ETHFI-USD": [
+1.0,
+null
+],
+"EUR-USD": [
+1.0,
+null
+],
+"EVAA-USD": [
+1.0,
+null
+],
+"EWZ-USD": [
+1.0,
+null
+],
+"FANG-USD": [
+1.0,
+null
+],
+"FARTCOIN-USD": [
+1.0,
+null
+],
+"FET-USD": [
+1.0,
+null
+],
+"FHE-USD": [
+1.0,
+null
+],
+"FIDA-USD": [
+1.0,
+null
+],
+"FIL-USD": [
+1.0,
+null
+],
+"FLNC-USD": [
+1.0,
+null
+],
+"FTNT-USD": [
+1.0,
+null
+],
+"GALA-USD": [
+1.0,
+null
+],
+"GEHC-USD": [
+1.0,
+null
+],
+"GENIUS-USD": [
+1.0,
+null
+],
+"GFS-USD": [
+1.0,
+null
+],
+"GIGGLE-USD": [
+1.0,
+null
+],
+"GLW-USD": [
+1.0,
+null
+],
+"GOOGL-USD": [
+1.0,
+null
+],
+"GPS-USD": [
+1.0,
+null
+],
+"GRAM-USD": [
+1.0,
+null
+],
+"GRASS-USD": [
+1.0,
+null
+],
+"GRVT-USD": [
+1.0,
+null
+],
+"GTC-USD": [
+1.0,
+null
+],
+"GWEI-USD": [
+1.0,
+null
+],
+"H-USD": [
+1.0,
+null
+],
+"HBAR-USD": [
+1.0,
+null
+],
+"HEMI-USD": [
+1.0,
+null
+],
+"HIVE-USD": [
+1.0,
+null
+],
+"HON-USD": [
+1.0,
+null
+],
+"HOOD_24_5-USD": [
+1.0,
+null
+],
+"HYPE-USD": [
+1.0,
+null
+],
+"IBM-USD": [
+1.0,
+null
+],
+"ICP-USD": [
+1.0,
+null
+],
+"INJ-USD": [
+1.0,
+null
+],
+"INTC_24_5-USD": [
+1.0,
+null
+],
+"INTU-USD": [
+1.0,
+null
+],
+"INX-USD": [
+1.0,
+null
+],
+"IO-USD": [
+1.0,
+null
+],
+"IREN_24_5-USD": [
+1.0,
+null
+],
+"IRYS-USD": [
+1.0,
+null
+],
+"ISRG-USD": [
+1.0,
+null
+],
+"JASMY-USD": [
+1.0,
+null
+],
+"JELLYJELLY-USD": [
+1.0,
+null
+],
+"JIO-USD": [
+1.0,
+null
+],
+"JP225-USD": [
+1.0,
+null
+],
+"JTO-USD": [
+1.0,
+null
+],
+"JUP-USD": [
+1.0,
+null
+],
+"KAIA-USD": [
+1.0,
+null
+],
+"KAITO-USD": [
+1.0,
+null
+],
+"KAT-USD": [
+1.0,
+null
+],
+"KIOXIA-USD": [
+1.0,
+null
+],
+"KITE-USD": [
+1.0,
+null
+],
+"KLAC_24_5-USD": [
+1.0,
+null
+],
+"KORU-USD": [
+1.0,
+null
+],
+"KR200-USD": [
+1.0,
+null
+],
+"KSM-USD": [
+1.0,
+null
+],
+"LAYER-USD": [
+1.0,
+null
+],
+"LDO-USD": [
+1.0,
+null
+],
+"LIN-USD": [
+1.0,
+null
+],
+"LINEA-USD": [
+1.0,
+null
+],
+"LINK-USD": [
+1.0,
+null
+],
+"LIT-USD": [
+1.0,
+null
+],
+"LITE-USD": [
+1.0,
+null
+],
+"LRCX_24_5-USD": [
+1.0,
+null
+],
+"LTC-USD": [
+1.0,
+null
+],
+"LYTE-USD": [
+1.0,
+null
+],
+"MAGMA-USD": [
+1.0,
+null
+],
+"MARA-USD": [
+1.0,
+null
+],
+"MARS-USD": [
+1.0,
+null
+],
+"MCHP-USD": [
+1.0,
+null
+],
+"MEGA-USD": [
+1.0,
+null
+],
+"MELI-USD": [
+1.0,
+null
+],
+"META_24_5-USD": [
+1.0,
+null
+],
+"MINIMAX-USD": [
+1.0,
+null
+],
+"MON-USD": [
+1.0,
+null
+],
+"MORPHO-USD": [
+1.0,
+null
+],
+"MOVE-USD": [
+1.0,
+null
+],
+"MPWR-USD": [
+1.0,
+null
+],
+"MRNA-USD": [
+1.0,
+null
+],
+"MRVL-USD": [
+1.0,
+null
+],
+"MSFT_24_5-USD": [
+1.0,
+null
+],
+"MSTR_24_5-USD": [
+1.0,
+null
+],
+"MU_24_5-USD": [
+1.0,
+null
+],
+"NAORIS-USD": [
+1.0,
+null
+],
+"NBIS-USD": [
+1.0,
+null
+],
+"NEAR-USD": [
+1.0,
+null
+],
+"NFLX-USD": [
+1.0,
+null
+],
+"NIL-USD": [
+1.0,
+null
+],
+"NOK-USD": [
+1.0,
+null
+],
+"NOW-USD": [
+1.0,
+null
+],
+"NVDA_24_5-USD": [
+1.0,
+null
+],
+"NXPI-USD": [
+1.0,
+null
+],
+"ODFL-USD": [
+1.0,
+null
+],
+"ONDO-USD": [
+1.0,
+null
+],
+"ONG-USD": [
+1.0,
+null
+],
+"ON_24_5-USD": [
+1.0,
+null
+],
+"OP-USD": [
+1.0,
+null
+],
+"OPEN-USD": [
+1.0,
+null
+],
+"OPENAI-USD": [
+1.0,
+null
+],
+"OPG-USD": [
+1.0,
+null
+],
+"ORCA-USD": [
+1.0,
+null
+],
+"ORCL_24_5-USD": [
+1.0,
+null
+],
+"ORDI-USD": [
+1.0,
+null
+],
+"PARTI-USD": [
+1.0,
+null
+],
+"PAXG-USD": [
+1.0,
+null
+],
+"PDD_24_5-USD": [
+1.0,
+null
+],
+"PEARL-USD": [
+1.0,
+null
+],
+"PENDLE-USD": [
+1.0,
+null
+],
+"PENGU-USD": [
+1.0,
+null
+],
+"PEOPLE-USD": [
+1.0,
+null
+],
+"PEP-USD": [
+1.0,
+null
+],
+"PIEVERSE-USD": [
+1.0,
+null
+],
+"PLAY-USD": [
+1.0,
+null
+],
+"PLTR_24_5-USD": [
+1.0,
+null
+],
+"POL-USD": [
+1.0,
+null
+],
+"POLYX-USD": [
+1.0,
+null
+],
+"PONS-USD": [
+1.0,
+null
+],
+"POPCAT-USD": [
+1.0,
+null
+],
+"PRL-USD": [
+1.0,
+null
+],
+"PROM-USD": [
+1.0,
+null
+],
+"PUMP-USD": [
+1.0,
+null
+],
+"PURR-USD": [
+1.0,
+null
+],
+"Q-USD": [
+1.0,
+null
+],
+"QCOM-USD": [
+1.0,
+null
+],
+"QNT-USD": [
+1.0,
+null
+],
+"QUANT-USD": [
+1.0,
+null
+],
+"RE-USD": [
+1.0,
+null
+],
+"RECALL-USD": [
+1.0,
+null
+],
+"RED-USD": [
+1.0,
+null
+],
+"REGN-USD": [
+1.0,
+null
+],
+"RENDER-USD": [
+1.0,
+null
+],
+"RGTI_24_5-USD": [
+1.0,
+null
+],
+"RIOT-USD": [
+1.0,
+null
+],
+"RKLB-USD": [
+1.0,
+null
+],
+"RUNE-USD": [
+1.0,
+null
+],
+"S-USD": [
+1.0,
+null
+],
+"SAGA-USD": [
+1.0,
+null
+],
+"SAHARA-USD": [
+1.0,
+null
+],
+"SAMSUNG-USD": [
+1.0,
+null
+],
+"SAND-USD": [
+1.0,
+null
+],
+"SAPIEN-USD": [
+1.0,
+null
+],
+"SBUX-USD": [
+1.0,
+null
+],
+"SEI-USD": [
+1.0,
+null
+],
+"SHOP-USD": [
+1.0,
+null
+],
+"SKHY-USD": [
+1.0,
+null
+],
+"SKHYNIX-USD": [
+1.0,
+null
+],
+"SMCI-USD": [
+1.0,
+null
+],
+"SNDK_24_5-USD": [
+1.0,
+null
+],
+"SNPS-USD": [
+1.0,
+null
+],
+"SOFI-USD": [
+1.0,
+null
+],
+"SOL-USD": [
+1.0,
+null
+],
+"SOON-USD": [
+1.0,
+null
+],
+"SOXL-USD": [
+1.0,
+null
+],
+"SPCX-USD": [
+1.0,
+null
+],
+"SPK-USD": [
+1.0,
+null
+],
+"SPX-USD": [
+1.0,
+null
+],
+"SPX500m-USD": [
+1.0,
+null
+],
+"STABLE-USD": [
+1.0,
+null
+],
+"STLD-USD": [
+1.0,
+null
+],
+"STRK-USD": [
+1.0,
+null
+],
+"STX-USD": [
+1.0,
+null
+],
+"STXX-USD": [
+1.0,
+null
+],
+"SUI-USD": [
+1.0,
+null
+],
+"SWARMS-USD": [
+1.0,
+null
+],
+"TAC-USD": [
+1.0,
+null
+],
+"TAG-USD": [
+1.0,
+null
+],
+"TAO-USD": [
+1.0,
+null
+],
+"TEAM-USD": [
+1.0,
+null
+],
+"TECH100m-USD": [
+1.0,
+null
+],
+"TER_24_5-USD": [
+1.0,
+null
+],
+"TIA-USD": [
+1.0,
+null
+],
+"TMUS-USD": [
+1.0,
+null
+],
+"TRIA-USD": [
+1.0,
+null
+],
+"TRUMP-USD": [
+1.0,
+null
+],
+"TRUTH-USD": [
+1.0,
+null
+],
+"TRX-USD": [
+1.0,
+null
+],
+"TSLA_24_5-USD": [
+1.0,
+null
+],
+"TSM-USD": [
+1.0,
+null
+],
+"TST-USD": [
+1.0,
+null
+],
+"TTD-USD": [
+1.0,
+null
+],
+"TTWO-USD": [
+1.0,
+null
+],
+"TURBO-USD": [
+1.0,
+null
+],
+"TUT-USD": [
+1.0,
+null
+],
+"TXN-USD": [
+1.0,
+null
+],
+"UB-USD": [
+1.0,
+null
+],
+"UNI-USD": [
+1.0,
+null
+],
+"UNITREE-USD": [
+1.0,
+null
+],
+"US-USD": [
+1.0,
+null
+],
+"USAR-USD": [
+1.0,
+null
+],
+"USDJPY-USD": [
+1.0,
+null
+],
+"USELESS-USD": [
+1.0,
+null
+],
+"VELVET-USD": [
+1.0,
+null
+],
+"VIRTUAL-USD": [
+1.0,
+null
+],
+"VRTX-USD": [
+1.0,
+null
+],
+"VVV-USD": [
+1.0,
+null
+],
+"W-USD": [
+1.0,
+null
+],
+"WDC-USD": [
+1.0,
+null
+],
+"WIF-USD": [
+1.0,
+null
+],
+"WLD-USD": [
+1.0,
+null
+],
+"WLFI-USD": [
+1.0,
+null
+],
+"WMT-USD": [
+1.0,
+null
+],
+"WTI-USD": [
+1.0,
+null
+],
+"XAG-USD": [
+1.0,
+null
+],
+"XAU-USD": [
+1.0,
+null
+],
+"XAUT-USD": [
+1.0,
+null
+],
+"XBR-USD": [
+1.0,
+null
+],
+"XCU-USD": [
+1.0,
+null
+],
+"XEL-USD": [
+1.0,
+null
+],
+"XIAOMI-USD": [
+1.0,
+null
+],
+"XLM-USD": [
+1.0,
+null
+],
+"XMR-USD": [
+1.0,
+null
+],
+"XNG-USD": [
+1.0,
+null
+],
+"XPL-USD": [
+1.0,
+null
+],
+"XPT-USD": [
+1.0,
+null
+],
+"XRP-USD": [
+1.0,
+null
+],
+"XTEN-USD": [
+1.0,
+null
+],
+"ZBT-USD": [
+1.0,
+null
+],
+"ZEC-USD": [
+1.0,
+null
+],
+"ZEN-USD": [
+1.0,
+null
+],
+"ZEREBRO-USD": [
+1.0,
+null
+],
+"ZK-USD": [
+1.0,
+null
+],
+"ZORA-USD": [
+1.0,
+null
+],
+"ZRO-USD": [
+1.0,
+null
+],
+"kBOME-USD": [
+1.0,
+null
+],
+"kDOGS-USD": [
+1.0,
+null
+],
+"kFLOKI-USD": [
+1.0,
+null
+],
+"kHMSTR-USD": [
+1.0,
+null
+],
+"kLUNC-USD": [
+1.0,
+null
+],
+"kNEIRO-USD": [
+1.0,
+null
+],
+"kNOT-USD": [
+1.0,
+null
+],
+"kXEC-USD": [
 1.0,
 null
 ]
@@ -32949,6 +36114,904 @@ null
 "ZRO-USD_UM_XPERP-310822": [
 null,
 null
+]
+},
+"orderly": {
+"PERP_1000BONK_USDC": [
+4.0,
+0.02
+],
+"PERP_1000PEPE_USDC": [
+8.0,
+0.02
+],
+"PERP_AAVE_USDC": [
+8.0,
+0.0075
+],
+"PERP_ARB_USDC": [
+8.0,
+0.02
+],
+"PERP_ASTER_USDC": [
+4.0,
+0.02
+],
+"PERP_AVAX_USDC": [
+8.0,
+0.00375
+],
+"PERP_BIO_USDC": [
+4.0,
+0.02
+],
+"PERP_BNB_USDC": [
+8.0,
+0.00375
+],
+"PERP_BTC_USDC": [
+8.0,
+0.003
+],
+"PERP_CAKE_USDC": [
+4.0,
+0.02
+],
+"PERP_CL_USDC": [
+4.0,
+0.005
+],
+"PERP_CRV_USDC": [
+8.0,
+0.02
+],
+"PERP_DOGE_USDC": [
+8.0,
+0.004875
+],
+"PERP_DOT_USDC": [
+8.0,
+0.004875
+],
+"PERP_EDGE_USDC": [
+4.0,
+0.02
+],
+"PERP_ENA_USDC": [
+4.0,
+0.02
+],
+"PERP_ETHFI_USDC": [
+4.0,
+0.02
+],
+"PERP_ETH_USDC": [
+8.0,
+0.003
+],
+"PERP_EURUSD_USDC": [
+8.0,
+0.005
+],
+"PERP_FET_USDC": [
+8.0,
+0.02
+],
+"PERP_GOOGL_USDC": [
+8.0,
+0.02
+],
+"PERP_HBAR_USDC": [
+8.0,
+0.02
+],
+"PERP_HYPE_USDC": [
+4.0,
+0.02
+],
+"PERP_INJ_USDC": [
+8.0,
+0.02
+],
+"PERP_JUP_USDC": [
+4.0,
+0.02
+],
+"PERP_LINK_USDC": [
+8.0,
+0.00375
+],
+"PERP_LIT_USDC": [
+4.0,
+0.02
+],
+"PERP_LTC_USDC": [
+8.0,
+0.00375
+],
+"PERP_MERL_USDC": [
+4.0,
+0.02
+],
+"PERP_MNT_USDC": [
+8.0,
+0.04
+],
+"PERP_MON_USDC": [
+4.0,
+0.02
+],
+"PERP_M_USDC": [
+4.0,
+0.02
+],
+"PERP_NAS100_USDC": [
+8.0,
+0.0005
+],
+"PERP_NEAR_USDC": [
+8.0,
+0.02
+],
+"PERP_NVDA_USDC": [
+8.0,
+0.02
+],
+"PERP_ONDO_USDC": [
+4.0,
+0.02
+],
+"PERP_OP_USDC": [
+8.0,
+0.02
+],
+"PERP_ORDER_USDC": [
+4.0,
+0.02
+],
+"PERP_PENDLE_USDC": [
+8.0,
+0.02
+],
+"PERP_PENGU_USDC": [
+4.0,
+0.02
+],
+"PERP_POL_USDC": [
+4.0,
+0.02
+],
+"PERP_PUMP_USDC": [
+4.0,
+0.02
+],
+"PERP_RAY_USDC": [
+4.0,
+0.0075
+],
+"PERP_SEI_USDC": [
+8.0,
+0.02
+],
+"PERP_SOL_USDC": [
+8.0,
+0.00375
+],
+"PERP_SPX500_USDC": [
+8.0,
+0.0005
+],
+"PERP_SPX_USDC": [
+4.0,
+0.02
+],
+"PERP_SUI_USDC": [
+8.0,
+0.0075
+],
+"PERP_S_USDC": [
+4.0,
+0.02
+],
+"PERP_TAO_USDC": [
+4.0,
+0.02
+],
+"PERP_TIA_USDC": [
+4.0,
+0.02
+],
+"PERP_TRUMP_USDC": [
+4.0,
+0.02
+],
+"PERP_TRX_USDC": [
+8.0,
+0.004875
+],
+"PERP_TSLA_USDC": [
+8.0,
+0.02
+],
+"PERP_UNI_USDC": [
+8.0,
+0.0045
+],
+"PERP_USDJPY_USDC": [
+8.0,
+0.005
+],
+"PERP_USELESS_USDC": [
+4.0,
+0.02
+],
+"PERP_WIF_USDC": [
+4.0,
+0.02
+],
+"PERP_WLD_USDC": [
+8.0,
+0.02
+],
+"PERP_WOO_USDC": [
+8.0,
+0.02
+],
+"PERP_XAG_USDC": [
+4.0,
+0.005
+],
+"PERP_XAU_USDC": [
+4.0,
+0.005
+],
+"PERP_XMR_USDC": [
+8.0,
+0.0075
+],
+"PERP_XPL_USDC": [
+4.0,
+0.02
+],
+"PERP_XRP_USDC": [
+8.0,
+0.00375
+],
+"PERP_ZEC_USDC": [
+8.0,
+0.02
+],
+"PERP_ZRO_USDC": [
+4.0,
+0.02
+]
+},
+"pacifica": {
+"2Z": [
+1.0,
+null
+],
+"AAVE": [
+1.0,
+null
+],
+"ADA": [
+1.0,
+null
+],
+"ANT": [
+1.0,
+null
+],
+"ARB": [
+1.0,
+null
+],
+"ASTER": [
+1.0,
+null
+],
+"AVAX": [
+1.0,
+null
+],
+"BCH": [
+1.0,
+null
+],
+"BNB": [
+1.0,
+null
+],
+"BP": [
+1.0,
+null
+],
+"BTC": [
+1.0,
+null
+],
+"CHIP": [
+1.0,
+null
+],
+"CL": [
+1.0,
+null
+],
+"COPPER": [
+1.0,
+null
+],
+"CRCL": [
+1.0,
+null
+],
+"CRV": [
+1.0,
+null
+],
+"DOGE": [
+1.0,
+null
+],
+"DRAM": [
+1.0,
+null
+],
+"ENA": [
+1.0,
+null
+],
+"ETH": [
+1.0,
+null
+],
+"EURUSD": [
+1.0,
+null
+],
+"FARTCOIN": [
+1.0,
+null
+],
+"GOOGL": [
+1.0,
+null
+],
+"HOOD": [
+1.0,
+null
+],
+"HYPE": [
+1.0,
+null
+],
+"ICP": [
+1.0,
+null
+],
+"JUP": [
+1.0,
+null
+],
+"KAITO": [
+1.0,
+null
+],
+"LDO": [
+1.0,
+null
+],
+"LINK": [
+1.0,
+null
+],
+"LIT": [
+1.0,
+null
+],
+"LTC": [
+1.0,
+null
+],
+"MEGA": [
+1.0,
+null
+],
+"META": [
+1.0,
+null
+],
+"MON": [
+1.0,
+null
+],
+"MSTR": [
+1.0,
+null
+],
+"MU": [
+1.0,
+null
+],
+"NATGAS": [
+1.0,
+null
+],
+"NEAR": [
+1.0,
+null
+],
+"NVDA": [
+1.0,
+null
+],
+"PAXG": [
+1.0,
+null
+],
+"PENGU": [
+1.0,
+null
+],
+"PIPPIN": [
+1.0,
+null
+],
+"PLATINUM": [
+1.0,
+null
+],
+"PLTR": [
+1.0,
+null
+],
+"PONS": [
+1.0,
+null
+],
+"PUMP": [
+1.0,
+null
+],
+"QQQ": [
+1.0,
+null
+],
+"SAMSUNG": [
+1.0,
+null
+],
+"SKHYNIX": [
+1.0,
+null
+],
+"SNDK": [
+1.0,
+null
+],
+"SOL": [
+1.0,
+null
+],
+"SP500": [
+1.0,
+null
+],
+"SPCX": [
+1.0,
+null
+],
+"STRK": [
+1.0,
+null
+],
+"SUI": [
+1.0,
+null
+],
+"TAO": [
+1.0,
+null
+],
+"TRUMP": [
+1.0,
+null
+],
+"TSLA": [
+1.0,
+null
+],
+"UNI": [
+1.0,
+null
+],
+"URNM": [
+1.0,
+null
+],
+"USDJPY": [
+1.0,
+null
+],
+"USELESS": [
+1.0,
+null
+],
+"VIRTUAL": [
+1.0,
+null
+],
+"VVV": [
+1.0,
+null
+],
+"WIF": [
+1.0,
+null
+],
+"WLD": [
+1.0,
+null
+],
+"WLFI": [
+1.0,
+null
+],
+"XAG": [
+1.0,
+null
+],
+"XAU": [
+1.0,
+null
+],
+"XMR": [
+1.0,
+null
+],
+"XPL": [
+1.0,
+null
+],
+"XRP": [
+1.0,
+null
+],
+"XTEN": [
+1.0,
+null
+],
+"ZEC": [
+1.0,
+null
+],
+"ZK": [
+1.0,
+null
+],
+"ZRO": [
+1.0,
+null
+],
+"kBONK": [
+1.0,
+null
+],
+"kPEPE": [
+1.0,
+null
+],
+"kSHIB": [
+1.0,
+null
+]
+},
+"paradex": {
+"AAPL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"AAVE-USD-PERP": [
+"continuous",
+"0.05"
+],
+"ADA-USD-PERP": [
+"continuous",
+"0.05"
+],
+"AERO-USD-PERP": [
+"continuous",
+"0.05"
+],
+"AMD-USD-PERP": [
+"continuous",
+"0.01"
+],
+"AMZN-USD-PERP": [
+"continuous",
+"0.01"
+],
+"ANT-USD-PERP": [
+"continuous",
+"0.01"
+],
+"AVAX-USD-PERP": [
+"continuous",
+"0.05"
+],
+"BB-USD-PERP": [
+"continuous",
+"0.01"
+],
+"BNB-USD-PERP": [
+"continuous",
+"0.05"
+],
+"BTC-USD-PERP": [
+"continuous",
+"0.02"
+],
+"BZ-USD-PERP": [
+"continuous",
+"0.01"
+],
+"CC-USD-PERP": [
+"continuous",
+"0.1"
+],
+"CL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"COIN-USD-PERP": [
+"continuous",
+"0.01"
+],
+"CRCL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"CRWD-USD-PERP": [
+"continuous",
+"0.01"
+],
+"DELL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"DOGE-USD-PERP": [
+"continuous",
+"0.05"
+],
+"DRAM-USD-PERP": [
+"continuous",
+"0.01"
+],
+"ENA-USD-PERP": [
+"continuous",
+"0.05"
+],
+"ETH-USD-PERP": [
+"continuous",
+"0.02"
+],
+"ETHFI-USD-PERP": [
+"continuous",
+"0.05"
+],
+"EWY-USD-PERP": [
+"continuous",
+"0.01"
+],
+"GOOGL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"GRAM-USD-PERP": [
+"continuous",
+"0.05"
+],
+"HOOD-USD-PERP": [
+"continuous",
+"0.01"
+],
+"HYPE-USD-PERP": [
+"continuous",
+"0.05"
+],
+"INTC-USD-PERP": [
+"continuous",
+"0.01"
+],
+"JUP-USD-PERP": [
+"continuous",
+"0.05"
+],
+"LDO-USD-PERP": [
+"continuous",
+"0.05"
+],
+"LINK-USD-PERP": [
+"continuous",
+"0.05"
+],
+"LIT-USD-PERP": [
+"continuous",
+"0.1"
+],
+"LLY-USD-PERP": [
+"continuous",
+"0.01"
+],
+"LTC-USD-PERP": [
+"continuous",
+"0.05"
+],
+"META-USD-PERP": [
+"continuous",
+"0.01"
+],
+"MON-USD-PERP": [
+"continuous",
+"0.1"
+],
+"MORPHO-USD-PERP": [
+"continuous",
+"0.1"
+],
+"MRNA-USD-PERP": [
+"continuous",
+"0.01"
+],
+"MRVL-USD-PERP": [
+"continuous",
+"0.01"
+],
+"MSFT-USD-PERP": [
+"continuous",
+"0.01"
+],
+"MSTR-USD-PERP": [
+"continuous",
+"0.01"
+],
+"MU-USD-PERP": [
+"continuous",
+"0.01"
+],
+"NEAR-USD-PERP": [
+"continuous",
+"0.05"
+],
+"NET-USD-PERP": [
+"continuous",
+"0.05"
+],
+"NG-USD-PERP": [
+"continuous",
+"0.01"
+],
+"NKE-USD-PERP": [
+"continuous",
+"0.01"
+],
+"NVDA-USD-PERP": [
+"continuous",
+"0.01"
+],
+"ONDO-USD-PERP": [
+"continuous",
+"0.05"
+],
+"PAXG-USD-PERP": [
+"continuous",
+"0.05"
+],
+"PENDLE-USD-PERP": [
+"continuous",
+"0.05"
+],
+"PLTR-USD-PERP": [
+"continuous",
+"0.01"
+],
+"PUMP-USD-PERP": [
+"continuous",
+"0.05"
+],
+"PYTH-USD-PERP": [
+"continuous",
+"0.05"
+],
+"SNDK-USD-PERP": [
+"continuous",
+"0.01"
+],
+"SOL-USD-PERP": [
+"continuous",
+"0.02"
+],
+"SPCX-USD-PERP": [
+"continuous",
+"0.01"
+],
+"STRK-USD-PERP": [
+"continuous",
+"0.1"
+],
+"SUI-USD-PERP": [
+"continuous",
+"0.05"
+],
+"TAO-USD-PERP": [
+"continuous",
+"0.05"
+],
+"TRUMP-USD-PERP": [
+"continuous",
+"0.05"
+],
+"TRX-USD-PERP": [
+"continuous",
+"0.05"
+],
+"TSLA-USD-PERP": [
+"continuous",
+"0.01"
+],
+"UNI-USD-PERP": [
+"continuous",
+"0.05"
+],
+"US100-USD-PERP": [
+"continuous",
+"0.01"
+],
+"US500-USD-PERP": [
+"continuous",
+"0.01"
+],
+"VVV-USD-PERP": [
+"continuous",
+"0.05"
+],
+"XAG-USD-PERP": [
+"continuous",
+"0.01"
+],
+"XAU-USD-PERP": [
+"continuous",
+"0.01"
+],
+"XCU-USD-PERP": [
+"continuous",
+"0.01"
+],
+"XMR-USD-PERP": [
+"continuous",
+"0.1"
+],
+"XPT-USD-PERP": [
+"continuous",
+"0.01"
+],
+"XRP-USD-PERP": [
+"continuous",
+"0.05"
+],
+"ZEC-USD-PERP": [
+"continuous",
+"0.05"
+],
+"kPEPE-USD-PERP": [
+"continuous",
+"0.05"
+],
+"kSHIB-USD-PERP": [
+"continuous",
+"0.05"
 ]
 }
 },

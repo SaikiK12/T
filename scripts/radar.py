@@ -151,6 +151,14 @@ def guard(venue, coin, start, end, kind, rows=None):
         raise Reserved(f"{venue}:{coin} {kind} {start}..{end} reserved by {lanes} until {max(r['end'] for r in hit)}")
 
 
+def guard_contract(venue, contract, coin, start, end, kind, rows=None):
+    """guard() on the venue, and on the venue a contract copies its funding rate from (an Extended RFQ market pays
+    Binance's or Hyperliquid's current rate as it is, so its series is that reserved series)."""
+    guard(venue, coin, start, end, kind, rows)
+    if contract.get("follows"):
+        guard(contract["follows"], coin, start, end, kind, rows)
+
+
 def denylisted_venues(rows, day):
     """{venue: (lanes, last end)} for venues with an 'all'-coin funding reservation covering `day`."""
     out = {}
@@ -267,6 +275,9 @@ class HttpFail(Exception):
         self.code = code
 
 
+HOST_GAP = {"api.pacifica.fi": 3.0}     # Pacifica answered HTTP 429 at 2 and at 0.67 requests a second (2026-12-22)
+
+
 class Http:
     def __init__(self, cache: Path | None, min_gap=0.5, timeout=20):
         self.cache, self.min_gap, self.timeout = cache, min_gap, timeout
@@ -290,7 +301,7 @@ class Http:
         err = None
         with self._host_lock(host):
             for i in range(tries):
-                wait = self.last.get(host, 0.0) + self.min_gap - time.monotonic()
+                wait = self.last.get(host, 0.0) + HOST_GAP.get(host, self.min_gap) - time.monotonic()
                 if wait > 0:
                     time.sleep(wait)
                 self.last[host] = time.monotonic()
@@ -321,7 +332,8 @@ LLAMA_DERIV = "https://api.llama.fi/overview/derivatives?excludeTotalDataChart=t
 LLAMA_OI = "https://api.llama.fi/overview/open-interest?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
 GECKO = "https://api.coingecko.com/api/v3/derivatives/exchanges?per_page=100&page=1"
 KNOWN = ("binance", "bybit", "okx", "bitget", "gate", "mexc", "kucoin", "kraken", "hyperliquid", "lighter", "dydx",
-         "deribit", "bitfinex", "aster", "paradex", "gmx", "jupiter", "hlp", "llp", "xyz", "boros", "pendle")
+         "deribit", "bitfinex", "aster", "paradex", "gmx", "jupiter", "hlp", "llp", "xyz", "boros", "pendle",
+         "extended", "pacifica", "apex", "orderly", "aevo")
 PERP_CATEGORIES = ("Derivatives", "Interface")     # DefiLlama categories of perp venues (not options or predictions)
 # Public funding endpoints to probe for a flagged venue (name token -> url). The probe records the HTTP status and
 # whether the body names a funding field; it reads no value.
@@ -409,11 +421,30 @@ DOCUMENTED = {"paradex": "floor design: clip(P + clip(0.01% - P, +-0.05%)) per 8
               "aster": "floor design, interest 0.01%/8h; stock perps interest 0 (this scan)"}
 
 
+def amf_hits(name, path=None):
+    """AMF blacklist rows (the lab's 2026-12-14 export, read only) whose domain has a label equal to a word of the
+    venue name of at least 4 letters: 'Bitunix Futures' -> www.bitunix.com."""
+    p = Path(path) if path else ROOT / "docs" / "reviews" / "proofs_20261214" / "raw" / "amf_listes_noires_20261214.csv"
+    generic = {"futures", "derivatives", "perps", "perp", "exchange", "markets", "trade", "trading", "finance",
+               "protocol", "omni", "global", "swap", "capital"}
+    words = {w for w in re.findall(r"[a-z0-9]+", name.lower()) if len(w) >= 4} - generic
+    if not words or not p.exists():
+        return []
+    with open(p, newline="", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f, delimiter=";"))
+    return [f"{r['nom']} ({r['categorie']}, {r['date_inscription']})" for r in rows
+            if "@" not in r["nom"] and words & set(re.split(r"[./]", r["nom"].lower()))]
+
+
 def flagged_notes(name):
-    """Funding design if lab/funding_math.py documents it, and the access note: the lab has none for new venues."""
+    """Funding design if lab/funding_math.py documents it, and the access note: the lab has none for new venues, so
+    the AMF blacklist copy is the only check."""
     n = name.lower()
     d = next((v for k, v in DOCUMENTED.items() if k in n), "not documented in lab/funding_math.py: read the venue docs")
-    return {"design": d, "access": "unverified for French residents (no lab access note)"}
+    hits = amf_hits(name)
+    acc = ("no: AMF blacklist " + "; ".join(hits[:2])) if hits else \
+        "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
+    return {"design": d, "access": acc}
 
 
 def probe(http, name):
@@ -577,30 +608,347 @@ def deribit_book(http, sym):
     return [(float(a[0]), float(a[1])) for a in d["asks"]], [(float(b[0]), float(b[1])) for b in d["bids"]]
 
 
+# ---------------------------------------------------------------- new perp DEXs (NEWVENUES unit, 2026-12-22)
+# Each venue has pure parsers (fixtures in tests/test_radar.py) and thin fetchers. Rates are the venue's settled rate
+# per settlement (fraction of notional, + = longs pay); "interest" in the design is the 8 h-basis interest term the
+# contract actually carries (lab/funding_math.py), so interest_of() and mechanism() compare like with like.
+# Docs and terms (fetched 2026-12-22): research/discovery/radar/2026-12-22b.md and venues.csv.
+EXTENDED = "https://api.starknet.extended.exchange/api/v1/"
+PACIFICA = "https://api.pacifica.fi/api/v1/"
+APEX = "https://omni.apex.exchange/api/v3/"
+ORDERLY = "https://api-evm.orderly.org/v1/"
+AEVO = "https://api.aevo.xyz/"
+PARADEX = "https://api.prod.paradex.trade/v1/"
+# Extended RFQ markets that copy Hyperliquid's rate (docs table); every other 24/7 RFQ market copies Binance's.
+EXTENDED_HL_FOLLOWERS = {"BB", "BOT", "CASHCAT", "EWZ", "JIO", "JP225", "KIOXIA", "KR200", "MRNA", "NFLX", "PEARL",
+                         "PURR"}
+SERIES_PX: dict = {}            # (venue, symbol) -> last price seen in a funding history (venues with no price list)
+
+
+def _hour(t_ms):
+    """Settlement stamps to the minute (Extended and Pacifica stamp a settlement 0.6-2 s after the hour)."""
+    return int(round(int(t_ms) / 60_000.0) * 60_000)
+
+
+def extended_parse_markets(d):
+    """Active perps: (contracts, design, prices). The rate source decides the design: order book (crypto: interest
+    0.01%/8h; RWA: 0.5 x 0.0035%/8h), RFQ 24/7 (copies Binance or Hyperliquid: 'follows', guarded as that venue), or
+    Prime RWA (24/5 and no-overnight RFQ: open-interest rate with a 0.0005%/h floor)."""
+    out, des, px = {}, {}, {}
+    for m in d["data"]:
+        if m.get("type") != "PERPETUAL" or m.get("status") != "ACTIVE":
+            continue
+        name = m["name"]
+        base = name.rsplit("-", 1)[0].replace("_24_5", "")
+        key = unit_base(base)
+        rwa = m.get("category") == "RWA"
+        if not m.get("isRfq"):
+            src = "orderbook_rwa" if rwa else "orderbook"
+            i8 = funding_math.EXTENDED_RWA_SCALING * funding_math.EXTENDED_RWA_I8 if rwa else funding_math.I8
+        elif m.get("tradingHours") == "CONTINUOUS":
+            src = "hyperliquid" if key in EXTENDED_HL_FOLLOWERS else "binance"
+            i8 = None
+        else:
+            src, i8 = "prime", 0.000005 * 8          # the OI-rate floor, paid by the net side, on an 8 h basis
+        out[name] = {"key": key, "listed_ms": 0, "type": "RWA" if rwa else "CRYPTO",
+                     **({"follows": src} if src in ("binance", "hyperliquid") else {})}
+        tc = m.get("tradingConfig") or {}
+        des[name] = {"interval_h": 1.0, "interest": i8, "source": src, "cap_h": tc.get("hourlyFundingRateCap"),
+                     "maxLeverage": tc.get("maxLeverage")}
+        px[name] = float((m.get("marketStats") or {}).get("markPrice") or 0)
+    return out, des, px
+
+
+def extended_parse_funding(d):
+    return sorted({(_hour(x["T"]), float(x["f"])) for x in d.get("data") or []})
+
+
+def extended_parse_book(d):
+    b = d["data"]
+    return [(float(x["price"]), float(x["qty"])) for x in b["ask"]], [(float(x["price"]), float(x["qty"])) for x in b["bid"]]
+
+
+def extended_contracts(http):
+    return extended_parse_markets(http.get(EXTENDED + "info/markets"))
+
+
+def extended_funding(http, sym, start_ms, end_ms):
+    rows = extended_parse_funding(http.get(EXTENDED + f"info/{sym}/funding?startTime={start_ms}&endTime={end_ms}"))
+    return [(t, r) for t, r in rows if start_ms <= t <= end_ms]
+
+
+def extended_book(http, sym):
+    return extended_parse_book(http.get(EXTENDED + f"info/markets/{sym}/orderbook", cache=False))
+
+
+def pacifica_parse_markets(info, prices):
+    out, des = {}, {}
+    for x in info["data"]:
+        if x.get("instrument_type") != "perpetual":
+            continue
+        s = x["symbol"]
+        out[s] = {"key": unit_base(s), "listed_ms": int(x.get("created_at") or 0)}
+        des[s] = {"interval_h": 1.0, "interest": funding_math.I8, "cap_h": 0.04, "maxLeverage": x.get("max_leverage")}
+    px = {x["symbol"]: float(x.get("mark") or 0) for x in prices.get("data") or [] if x["symbol"] in out}
+    return out, des, px
+
+
+def pacifica_parse_funding(d):
+    """The row stamped at the hour carries the rate settled then ('funding_rate'; 'next_funding_rate' is the estimate)."""
+    return sorted({(_hour(x["created_at"]), float(x["funding_rate"])) for x in d.get("data") or []})
+
+
+def pacifica_parse_book(d):
+    bids, asks = d["data"]["l"]
+    return [(float(x["p"]), float(x["a"])) for x in asks], [(float(x["p"]), float(x["a"])) for x in bids]
+
+
+def pacifica_contracts(http):
+    return pacifica_parse_markets(http.get(PACIFICA + "info"), http.get(PACIFICA + "info/prices"))
+
+
+def pacifica_funding(http, sym, start_ms, end_ms):
+    """Newest first, 1,000 rows a page, 'next_cursor' pages back until start_ms (as far back as the API serves)."""
+    n = int((end_ms - start_ms) / 3.6e6) + 24
+    rows, cursor = [], ""
+    for _ in range(40):
+        d = http.get(PACIFICA + f"funding_rate/history?symbol={sym}&limit={min(1000, n)}"
+                     + (f"&cursor={cursor}" if cursor else ""))
+        got = pacifica_parse_funding(d)
+        rows += got
+        cursor = d.get("next_cursor") or ""
+        if not got or not d.get("has_more") or not cursor or min(t for t, _ in got) <= start_ms:
+            break
+    return sorted({(t, r) for t, r in rows if start_ms <= t <= end_ms})
+
+
+def pacifica_book(http, sym):
+    return pacifica_parse_book(http.get(PACIFICA + f"book?symbol={sym}", cache=False))
+
+
+def apex_parse_symbols(d):
+    """Tradeable perps and stock perps. fundingInterestRate is per day (0.0003 = 0.00125%/h), so /3 is the 8 h basis."""
+    cc = d["data"]["contractConfig"]
+    out, des = {}, {}
+    for x in (cc.get("perpetualContract") or []) + (cc.get("stockContract") or []):
+        if not x.get("enableTrade") or x.get("isPrelaunch"):
+            continue
+        s = x["symbol"]
+        i_day = _num(x.get("fundingInterestRate"))
+        out[s] = {"key": unit_base(x.get("baseTokenId") or s.split("-")[0]), "listed_ms": 0,
+                  "book": x.get("crossSymbolName") or s.replace("-", "")}
+        des[s] = {"interval_h": 1.0, "interest": i_day / 3.0 if i_day is not None and i_day >= 0 else None,
+                  "cap_h": x.get("fundingMaxRate"), "maxLeverage": x.get("displayMaxLeverage")}
+    return out, des, {}
+
+
+def apex_parse_funding(d):
+    return sorted({(int(x["fundingTime"]), float(x["rate"])) for x in (d.get("data") or {}).get("historyFunds") or []})
+
+
+def apex_parse_book(d):
+    b = d["data"]
+    return [(float(p), float(q)) for p, q in b["a"]], [(float(p), float(q)) for p, q in b["b"]]
+
+
+def apex_contracts(http):
+    return apex_parse_symbols(http.get(APEX + "symbols"))
+
+
+def apex_funding(http, sym, start_ms, end_ms):
+    rows = []
+    for page in range(0, 12):
+        d = http.get(APEX + f"history-funding?symbol={sym}&limit=100&page={page}&beginTimeInclusive={start_ms}"
+                     f"&endTimeExclusive={end_ms}")
+        got = apex_parse_funding(d)
+        rows += got
+        hist = (d.get("data") or {}).get("historyFunds") or []
+        if hist:
+            SERIES_PX[("apex", sym)] = float(hist[0].get("price") or 0)
+        if len(got) < 100:
+            break
+    return sorted({(t, r) for t, r in rows if start_ms <= t <= end_ms})
+
+
+def orderly_parse_markets(info, futures):
+    """Main perps (builder 'Perp Anything' markets with a suffix after _USDC are skipped: same coin, other book)."""
+    out, des = {}, {}
+    for x in info["data"]["rows"]:
+        s = x["symbol"]
+        if x.get("status") != "ACTIVE" or not s.endswith("_USDC"):
+            continue
+        n = float(x.get("funding_period") or 8)
+        out[s] = {"key": unit_base(s.split("_")[1]), "listed_ms": int(x.get("created_time") or 0)}
+        des[s] = {"interval_h": n, "interest": float(x.get("interest_rate") or 0.0), "cap_ir": x.get("cap_ir"),
+                  "band": float(x.get("cap_ir") or funding_math.DAMPER),
+                  "cap": x.get("cap_funding"), "floor": x.get("floor_funding"), "base_imr": x.get("base_imr")}
+    px = {x["symbol"]: float(x.get("mark_price") or 0) for x in futures["data"]["rows"] if x["symbol"] in out}
+    return out, des, px
+
+
+def orderly_parse_funding(d):
+    return sorted({(int(x["funding_rate_timestamp"]), float(x["funding_rate"])) for x in d["data"]["rows"]})
+
+
+def orderly_parse_book(d):
+    b = d["data"]
+    return [(float(x["price"]), float(x["quantity"])) for x in b["asks"]], \
+        [(float(x["price"]), float(x["quantity"])) for x in b["bids"]]
+
+
+def orderly_contracts(http):
+    return orderly_parse_markets(http.get(ORDERLY + "public/info"), http.get(ORDERLY + "public/futures"))
+
+
+def orderly_funding(http, sym, start_ms, end_ms):
+    rows = []
+    for page in range(1, 21):
+        d = http.get(ORDERLY + f"public/funding_rate_history?symbol={sym}&start_t={start_ms}&end_t={end_ms}"
+                     f"&page={page}&size=500")
+        got = orderly_parse_funding(d)
+        rows += got
+        if len(got) < 500:
+            break
+    return sorted({(t, r) for t, r in rows if start_ms <= t <= end_ms})
+
+
+def orderly_book(http, sym):
+    return orderly_parse_book(http.get(ORDERLY + "public/query", {"type": "orderbook", "symbol": sym}, cache=False))
+
+
+def aevo_parse_markets(d):
+    out, des, px = {}, {}, {}
+    for x in d:
+        if x.get("instrument_type") != "PERPETUAL" or not x.get("is_active"):
+            continue
+        s = x["instrument_name"]
+        out[s] = {"key": unit_base(x.get("underlying_asset") or s.split("-")[0]), "listed_ms": 0,
+                  "type": str(x.get("market_type", "")).upper()}
+        des[s] = {"interval_h": 1.0, "interest": funding_math.I8, "maxLeverage": x.get("max_leverage"),
+                  "market_type": x.get("market_type")}
+        px[s] = float(x.get("mark_price") or 0)
+    return out, des, px
+
+
+def aevo_parse_funding(d):
+    """[instrument, time in ns, rate, price] rows."""
+    return sorted({(int(x[1]) // 1_000_000, float(x[2])) for x in d.get("funding_history") or []})
+
+
+def aevo_parse_book(d):
+    return [(float(a[0]), float(a[1])) for a in d["asks"]], [(float(b[0]), float(b[1])) for b in d["bids"]]
+
+
+def aevo_contracts(http):
+    return aevo_parse_markets(http.get(AEVO + "markets?instrument_type=PERPETUAL"))
+
+
+def aevo_funding(http, sym, start_ms, end_ms):
+    d = http.get(AEVO + f"funding-history?instrument_name={sym}&start_time={start_ms}000000&end_time={end_ms}000000"
+                 "&limit=500")                                      # 500 is the API maximum (1000: LIMIT_EXCEED)
+    return [(t, r) for t, r in aevo_parse_funding(d) if start_ms <= t <= end_ms]
+
+
+def aevo_book(http, sym):
+    return aevo_parse_book(http.get(AEVO + f"orderbook?instrument_name={sym}", cache=False))
+
+
+def paradex_parse_markets(d):
+    """Perps only (the list is mostly options). TradFi perps carry funding_multiplier 0.5: half the interest."""
+    out, des = {}, {}
+    for x in d["results"]:
+        if x.get("asset_kind") != "PERP":
+            continue
+        s = x["symbol"]
+        mult = float(x.get("funding_multiplier") or 1)
+        out[s] = {"key": unit_base(x.get("base_currency") or s.split("-")[0]), "listed_ms": int(x.get("open_at") or 0),
+                  "type": "RWA" if "RWA" in (x.get("tags") or []) else "CRYPTO"}
+        des[s] = {"interval_h": "continuous", "interest": mult * float(x.get("interest_rate") or 0),
+                  "multiplier": mult, "cap": x.get("max_funding_rate"), "clamp": x.get("clamp_rate")}
+    return out, des, {}
+
+
+def paradex_index_point(d):
+    """(created_at ms, funding index, spot) from one funding/data row; spot = funding premium / funding rate."""
+    r = (d.get("results") or [None])[0]
+    if not r:
+        return None
+    rate, prem = float(r["funding_rate"]), float(r["funding_premium"])
+    return int(r["created_at"]), float(r["funding_index"]), (prem / rate if abs(rate) > 1e-12 else math.nan)
+
+
+def paradex_daily(points):
+    """Daily settlements from index readings at successive day boundaries: (t_end, index change / spot)."""
+    out = []
+    for (t0, i0, s0), (t1, i1, s1) in zip(points, points[1:]):
+        spot = s1 if math.isfinite(s1) else s0
+        if math.isfinite(spot) and spot > 0:
+            out.append((t1, funding_math.paradex_funding_per_notional(i0, i1, spot)))
+    return out
+
+
+def paradex_contracts(http):
+    return paradex_parse_markets(http.get(PARADEX + "markets"))
+
+
+def paradex_funding(http, sym, start_ms, end_ms):
+    """Funding accrues every second through an index, so the index is read at each UTC midnight (the last row in the
+    minute before it) and differenced. One request per day boundary."""
+    first = (start_ms // DAY + 1) * DAY
+    pts = []
+    for b in range(first, end_ms + 1, DAY):
+        p = paradex_index_point(http.get(PARADEX + f"funding/data?market={sym}&start_at={b - 60_000}&end_at={b}"
+                                         "&page_size=1"))
+        if p:
+            pts.append(p)
+            if math.isfinite(p[2]):
+                SERIES_PX[("paradex", sym)] = p[2]
+    return [(_hour(t), r) for t, r in paradex_daily(pts) if start_ms <= t <= end_ms + DAY]
+
+
+def paradex_book(http, sym):
+    d = http.get(PARADEX + f"orderbook/{sym}?depth=100", cache=False)
+    return [(float(a[0]), float(a[1])) for a in d["asks"]], [(float(b[0]), float(b[1])) for b in d["bids"]]
+
+
 ALLOWED = {"okx": (okx_contracts, okx_funding), "bitget": (bitget_contracts, bitget_funding),
            "aster": (aster_contracts, aster_funding), "dydx": (dydx_contracts, dydx_funding),
-           "deribit": (deribit_contracts, deribit_funding)}
+           "deribit": (deribit_contracts, deribit_funding),
+           "extended": (extended_contracts, extended_funding), "pacifica": (pacifica_contracts, pacifica_funding),
+           "apex": (apex_contracts, apex_funding), "orderly": (orderly_contracts, orderly_funding),
+           "aevo": (aevo_contracts, aevo_funding), "paradex": (paradex_contracts, paradex_funding)}
+# Fees (taker, maker) in bp, entry tier, from each venue's fee page (fetched 2026-12-22): Extended crypto perps
+# 3.5/0 (RWA taker 1.5); Pacifica tier 1 4.0/1.5; ApeX level 1 5.0/2.0; Orderly builder-set, base taker 3 bp, 5 bp is
+# the docs' builder example; Aevo standard 6.5/3.5; Paradex API orders 2.0/0 (interface orders 0/0).
+FEE.update({"extended": (3.5, 0.0), "pacifica": (4.0, 1.5), "apex": (5.0, 2.0), "orderly": (5.0, 0.0),
+            "aevo": (6.5, 3.5), "paradex": (2.0, 0.0)})
+MAX_JOBS = {"paradex": 100}     # one request per day boundary: cap the coins per run (most listed venues first)
 
 
-def fresh_walk(http, venue, sym, meta):
+def book_levels(http, venue, sym, meta):
+    if venue == "okx":
+        return okx_book(http, sym, meta.get("ct", 1.0))
+    if venue == "apex":
+        return apex_parse_book(http.get(APEX + f"depth?symbol={meta.get('book', sym)}&limit=100", cache=False))
+    fn = {"bitget": bitget_book, "aster": aster_book, "deribit": deribit_book, "dydx": dydx_book,
+          "extended": extended_book, "pacifica": pacifica_book, "orderly": orderly_book, "aevo": aevo_book,
+          "paradex": paradex_book}[venue]
+    return fn(http, sym)
+
+
+def fresh_walk(http, venue, sym, meta, usd=WALK_USD):
+    """(buy, sell) walk costs in bp against the mid, at $1,000 and, when usd is a tuple, at each size."""
     try:
-        if venue == "okx":
-            asks, bids = okx_book(http, sym, meta.get("ct", 1.0))
-        elif venue == "bitget":
-            asks, bids = bitget_book(http, sym)
-        elif venue == "aster":
-            asks, bids = aster_book(http, sym)
-        elif venue == "deribit":
-            asks, bids = deribit_book(http, sym)
-        else:
-            asks, bids = dydx_book(http, sym)
+        asks, bids = book_levels(http, venue, sym, meta)
     except (HttpFail, KeyError, IndexError, TypeError, ValueError):
         return None
     asks, bids = sorted(asks), sorted(bids, reverse=True)
     if not asks or not bids:
         return None
     mid = 0.5 * (asks[0][0] + bids[0][0])
-    return walk_book(asks, mid, "buy"), walk_book(bids, mid, "sell")
+    if isinstance(usd, tuple):
+        return [(walk_book(asks, mid, "buy", u), walk_book(bids, mid, "sell", u)) for u in usd]
+    return walk_book(asks, mid, "buy", usd), walk_book(bids, mid, "sell", usd)
 
 
 def file_walks(rows, day="2026-12-21"):
@@ -654,7 +1002,7 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
         except Exception as e:  # noqa: BLE001
             return v, None, f"{type(e).__name__}: {str(e)[:160]}"
 
-    with ThreadPoolExecutor(4) as ex:
+    with ThreadPoolExecutor(6) as ex:
         for v, got, err in ex.map(load, ALLOWED):
             if err:
                 res["errors"][v] = err
@@ -671,11 +1019,15 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
     new_list = [(v, s, m) for v, (c, _, _) in meta.items() for s, m in c.items()
                 if m["listed_ms"] and now_ms - m["listed_ms"] <= 30 * DAY]
     jobs = defaultdict(list)
-    for k in pair_keys:
+    for k in sorted(pair_keys, key=lambda k: -len(by_key[k])):
         for v, s in by_key[k].items():
             jobs[v].append((s, start_ms))
     for v, s, m in new_list:
         jobs[v].append((s, min(start_ms, m["listed_ms"])))
+    for v, cap in MAX_JOBS.items():
+        if len(_dedupe(jobs.get(v, []))) > cap:
+            res["skipped"][f"{v}_cap"] = len(_dedupe(jobs[v])) - cap
+            jobs[v] = _dedupe(jobs[v])[:cap]
     series = {}
 
     def fetch(v):
@@ -683,7 +1035,7 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
         for s, st in _dedupe(jobs[v]):
             k = meta[v][0][s]["key"]
             try:
-                guard(v, k, day_of(st + 1), today, "funding", rows)
+                guard_contract(v, meta[v][0][s], k, day_of(st + 1), today, "funding", rows)
             except Reserved:
                 res["skipped"][v] += 1
                 continue
@@ -697,8 +1049,9 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
                 res["errors"].setdefault(v, f"{s}: {e}"[:160])
         return v, got, n
 
-    with ThreadPoolExecutor(4) as ex:
-        for v, got, n in ex.map(fetch, list(jobs)):
+    order = sorted(jobs, key=lambda v: -len(jobs[v]) * (15 if v == "paradex" else 1))   # slowest venues first
+    with ThreadPoolExecutor(6) as ex:
+        for v, got, n in ex.map(fetch, order):
             series.update({(v, s): r for s, r in got.items()})
             res["venues"][v] = {"contracts": len(meta[v][0]), "fetched": n, "jobs": len(_dedupe(jobs[v]))}
     for v, (c, _, _) in meta.items():
@@ -716,8 +1069,8 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
                 if (a, sa) not in daily or (b, sb) not in daily:
                     continue
                 try:
-                    guard(a, k, day_of(start_ms + 1), end_day, "gap", rows)
-                    guard(b, k, day_of(start_ms + 1), end_day, "gap", rows)
+                    guard_contract(a, meta[a][0][sa], k, day_of(start_ms + 1), end_day, "gap", rows)
+                    guard_contract(b, meta[b][0][sb], k, day_of(start_ms + 1), end_day, "gap", rows)
                 except Reserved:
                     res["skipped"]["pairs"] += 1
                     continue
@@ -727,24 +1080,39 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
                     st = pair_stats(daily[(lv, ls)], daily[(sv, ss)], end_day,
                                     round_trip_bp(FEE[lv][0], FEE[sv][0], wl, ws))
                     if st and st["gap14"] > 0:
-                        ok, mult = same_asset(meta[lv][2].get(ls), meta[sv][2].get(ss))
+                        ok, mult = same_asset(meta[lv][2].get(ls) or SERIES_PX.get((lv, ls)),
+                                              meta[sv][2].get(ss) or SERIES_PX.get((sv, ss)))
                         res["pairs"].append({"coin": k, "long": lv, "long_sym": ls, "short": sv, "short_sym": ss,
                                              **{x: round(y, 3) for x, y in st.items()}, "identity_ok": ok,
                                              "multiplier": mult, "walks": "file" if (lv, ls) in walks else "none",
                                              "interest": [interest_of(lv, meta[lv][1].get(ls, {})),
                                                           interest_of(sv, meta[sv][1].get(ss, {}))],
+                                             "band": [band_of(lv, meta[lv][1].get(ls, {})),
+                                                      band_of(sv, meta[sv][1].get(ss, {}))],
                                              "mechanism": mechanism(interest_of(lv, meta[lv][1].get(ls, {})),
-                                                                    interest_of(sv, meta[sv][1].get(ss, {})))})
+                                                                    interest_of(sv, meta[sv][1].get(ss, {})),
+                                                                    band_of(lv, meta[lv][1].get(ls, {})),
+                                                                    band_of(sv, meta[sv][1].get(ss, {})))})
     res["pairs"].sort(key=lambda p: -p["net1"])
     # fresh books for the candidates: gross above the bar and persistent
-    for p in [p for p in res["pairs"] if p["gap14"] > GEM_NET_BP and p["pos14"] >= GEM_POS_SHARE][:25]:
+    cand = [p for p in res["pairs"] if p["gap14"] > GEM_NET_BP and p["pos14"] >= GEM_POS_SHARE]
+    new_v = set(MAX_JOBS) | {"extended", "pacifica", "apex", "orderly", "aevo"}
+    picks = ([p for p in cand if p["long"] in EEA_OK and p["short"] in EEA_OK][:15] + cand[:25]
+             + [p for p in cand if not p["mechanism"].startswith("level")][:10]
+             + [p for p in cand if p["long"] in new_v or p["short"] in new_v][:15])
+    cand = list({id(p): p for p in picks}.values())      # France-open pairs first, then the best, design and new venues
+    for p in cand:
         try:
-            guard(p["long"], p["coin"], today, today, "book", rows)
-            guard(p["short"], p["coin"], today, today, "book", rows)
+            guard_contract(p["long"], meta[p["long"]][0][p["long_sym"]], p["coin"], today, today, "book", rows)
+            guard_contract(p["short"], meta[p["short"]][0][p["short_sym"]], p["coin"], today, today, "book", rows)
         except Reserved:
             continue
-        wl = fresh_walk(http, p["long"], p["long_sym"], meta[p["long"]][0][p["long_sym"]])
-        ws = fresh_walk(http, p["short"], p["short_sym"], meta[p["short"]][0][p["short_sym"]])
+        wl = fresh_walk(http, p["long"], p["long_sym"], meta[p["long"]][0][p["long_sym"]], (WALK_USD, 10 * WALK_USD))
+        ws = fresh_walk(http, p["short"], p["short_sym"], meta[p["short"]][0][p["short_sym"]], (WALK_USD, 10 * WALK_USD))
+        if wl and ws:
+            p["walk10k_rt_bp"] = round(sum((*wl[1], *ws[1])), 2) if all(math.isfinite(x) for x in (*wl[1], *ws[1])) \
+                else None                                   # None: a shown book thinner than $10,000 on some side
+            wl, ws = wl[0], ws[0]
         if wl and ws and all(math.isfinite(x) for x in (*wl, *ws)):
             rt = round_trip_bp(FEE[p["long"]][0], FEE[p["short"]][0], wl, ws)
             c = amortised_bp_day(rt)
@@ -765,7 +1133,8 @@ def scan_funding(http, rows, now_ms, budget_end, max_coins=0):
     res["skipped"] = dict(res["skipped"])
     res["coins_on_two_or_more"] = len(pair_keys)
     stock = {(v, x) for v, (c, _, _) in meta.items() for x, m in c.items()
-             if str(m.get("rwa", "")).upper() == "YES" or (v in ("okx", "aster") and _num(meta[v][1].get(x, {}).get("interest")) == 0)}
+             if str(m.get("rwa", "")).upper() == "YES" or (v in ("okx", "aster") and _num(meta[v][1].get(x, {}).get("interest")) == 0)
+             or any(t in str(m.get("type", "")).upper() for t in ("RWA", "EQUITY", "ETF", "COMMODITY", "FX"))}
     groups = defaultdict(list)
     for p in res["pairs"]:
         groups[p["mechanism"].split(":")[0]].append(p)
@@ -805,12 +1174,35 @@ def interest_of(v, d):
     return funding_math.I8
 
 
-def mechanism(i_long, i_short):
-    """Kraken's mechanism is a long on a contract without interest term against a short that collects one."""
+def band_of(v, d):
+    """Half-width of the clamp that pins a floor contract's rate to its interest term, 8 h basis: the API value where
+    the venue publishes one (Orderly cap_ir, mostly 0.01%), else +-0.05% on floor venues; None without an interest
+    term or where the venue's limits are unpublished (ApeX)."""
+    x = _num(d.get("band"))
+    if x is not None:
+        return x
+    if v == "apex" or interest_of(v, d) == 0:
+        return None
+    return funding_math.DAMPER
+
+
+def mechanism(i_long, i_short, b_long=None, b_short=None):
+    """Kraken's mechanism is a long on a contract without interest term against a short that collects one. A long whose
+    interest term is at least half the common 0.01%/8h below the short's (1.5 bp/day or more: Extended RWA 0.525,
+    Paradex TradFi 1.5 bp/day) is the same mechanism, smaller."""
     if i_long == 0 and i_short > 0:
         return "design gap: long contract has no interest term, short contract has one"
     if i_long > 0 and i_short == 0:
         return "inverse design: short contract has no interest term"
+    if i_short - i_long >= 0.5 * funding_math.I8 - 1e-12:
+        return "design gap: long contract's interest term is >= 1.5 bp/day below the short's"
+    if i_long - i_short >= 0.5 * funding_math.I8 - 1e-12:
+        return "inverse design: short contract's interest term is >= 1.5 bp/day below the long's"
+    if b_long and b_short and b_long <= 0.5 * b_short:
+        return (f"clamp gap: long contract's clamp is narrower (+-{b_long:.2%} vs +-{b_short:.2%}/8h), so a negative "
+                "premium passes through it while the short stays pinned at its floor")
+    if b_long and b_short and b_short <= 0.5 * b_long:
+        return "inverse clamp: short contract's clamp is narrower"
     return "level gap: same interest design"
 
 
@@ -952,7 +1344,8 @@ CENSUS = (  # venue, products, France/EEA access, AMF cap applicability, design 
      "applies: 10x on a PCCA platform else 2x", "okx", "okx_xperp"),
     ("OKX (global)", "crypto perps; spot", "no", "n/a (closed to French residents)", "okx", "okx"),
     ("Bitget", "crypto perps; stock perps (isRwa); spot", "no", "n/a (closed to French residents)", "bitget", "bitget"),
-    ("Aster", "crypto perps; stock perps", "unverified (no EU authorisation)", "venue not EU-authorised", "aster", "aster"),
+    ("Aster", "crypto perps; stock perps", "no: AMF blacklist 'www.asterdex.com' (Produits dérivés sur crypto-actifs, "
+     "2026-02-27; still listed 2026-12-22, protectepargne.amf-france.org)", "n/a (AMF blacklist)", "aster", "aster"),
     ("Binance", "crypto perps; TradFi perps; spot", "no (closed to French residents since 2026-07-01)", "n/a", "binance",
      "binance"),
     ("Bybit EU", "spot only (no perps)", "yes (MiCAR CASP)", "n/a (no perps)", "bybit", "bybit"),
@@ -960,7 +1353,74 @@ CENSUS = (  # venue, products, France/EEA access, AMF cap applicability, design 
     ("MEXC", "crypto perps; stock perps; spot", "no", "n/a", "mexc", "mexc"),
     ("KuCoin", "crypto perps; spot", "no", "n/a", "kucoin", "kucoin"),
     ("Bitfinex", "crypto perps; spot; margin", "unverified", "unverified", "bitfinex", "bitfinex"),
-    ("Paradex", "crypto perps; options", "unverified (no EU authorisation)", "venue not EU-authorised", "paradex", None),
+)
+AMF_LIVE = "https://protectepargne.amf-france.org/acteurs-listes-noires/produits-derives-sur-crypto-actifs (2026-12-22)"
+AMF_COPY = "docs/reviews/proofs_20261214/raw/amf_listes_noires_20261214.csv"
+NOT_EU = "venue not EU-authorised: no venue-side AMF cap"
+# Venue due diligence of the NEWVENUES unit (2026-12-22): every fact read from the venue's own docs or API that day.
+NEW_CENSUS = (
+    {"venue": "Extended (X10 Ltd)", "products": "crypto perps (order book, max 50x BTC); RWA perps (order book, RFQ, "
+     "Prime 24/5); spot; vault", "france_eea_access": "yes in practice (no EU authorisation): France is not in the "
+     "Restricted Regions schedule of the Interface Terms of Use (updated 2026-10-30); no row on the AMF blacklist "
+     f"({AMF_COPY}; {AMF_LIVE})", "amf_leverage_cap": NOT_EU, "taker_bp": 3.5, "maker_bp": 0.0,
+     "funding_design": "hourly. Crypto order book: (P + clamp(0.01% - P, +-0.05%))/8, cap 0.25-2%/h by group; RWA "
+     "order book: 0.5 x (P + clamp(0.0035% - P, +-0.05%))/8 (0.525 bp/day neutral); RFQ 24/7 markets copy Binance "
+     "(rate/interval) or Hyperliquid (guarded as those venues); Prime RWA: open-interest rate, floor 0.0005%/h, max "
+     "0.003%/h; paid on mark notional. RWA taker 1.5 bp; maker rebates 0.2-0.6 bp at >= 0.5% maker share; points "
+     "program ended 2026-11-06 (XTEN token)", "collateral_yield": "USDC; Vault and Money Market not read (not checked)",
+     "last_checked": "2026-12-22", "source": "https://docs.extended.exchange/extended-resources/trading/funding-payments; "
+     "https://docs.extended.exchange/trading/trading-fees-and-rebates.md; "
+     "https://docs.extended.exchange/legal/terms-of-use/interface-terms-of-use.md"},
+    {"venue": "Pacifica", "products": "crypto perps (max 50x BTC); spot; money market",
+     "france_eea_access": "yes in practice (no EU authorisation): the Restricted Jurisdictions are the USA, Cuba, "
+     "Crimea, Iran, Afghanistan, Syria and North Korea (docs, Trading overview); no row on the AMF blacklist",
+     "amf_leverage_cap": NOT_EU, "taker_bp": 4.0, "maker_bp": 1.5,
+     "funding_design": "hourly: (P + clamp(0.01% - P, +-0.05%))/8, 5 s samples, hourly average paid, cap +-4%/h; "
+     "impact notional $20k BTC / $6k others. Points: 10M a week since 2025-09-04, formula undisclosed",
+     "collateral_yield": "USDC; spot collateral and money market lend rate not read (not checked)",
+     "last_checked": "2026-12-22", "source": "https://docs.pacifica.fi/trading-on-pacifica/funding-rates; "
+     "https://docs.pacifica.fi/trading-on-pacifica/trading-fees.md; https://docs.pacifica.fi/programs/points-program.md"},
+    {"venue": "ApeX Omni", "products": "crypto perps (max 100x BTC); stock perps; prediction markets",
+     "france_eea_access": "no: AMF blacklist 'www.apex.exchange' (Produits dérivés sur crypto-actifs, 2025-09-22; "
+     f"{AMF_COPY} and {AMF_LIVE}). Its terms bar only US and sanctioned persons",
+     "amf_leverage_cap": "n/a (AMF blacklist)", "taker_bp": 5.0, "maker_bp": 2.0,
+     "funding_design": "hourly: F = P + clamp(I - P, Min, Max), I = 0.00125%/h (API fundingInterestRate 0.0003 a "
+     "day), per-pair limits in a Google sheet (not read), cap = API fundingMaxRate (BTC 0.0469%/h); index notional",
+     "collateral_yield": "USDT (USDC as cross collateral); APEX staking fee tiers; vaults not read",
+     "last_checked": "2026-12-22", "source": "https://apex-pro.gitbook.io/apex-pro/apex-omni/trading-and-funding-fees.md; "
+     "https://apex-pro.gitbook.io/apex-pro/about/terms-of-use.md"},
+    {"venue": "Orderly (builder front ends)", "products": "crypto perps (IMR 1% BTC); RWA perps; Predict",
+     "france_eea_access": "yes in practice (no EU authorisation): Orderly's Terms of Service bar US persons and "
+     "comprehensively sanctioned jurisdictions (Cuba, North Korea, Iran); France not named; each builder front end "
+     "has its own terms (not read); no row on the AMF blacklist", "amf_leverage_cap": NOT_EU,
+     "taker_bp": 5.0, "maker_bp": 0.0,
+     "funding_design": "1, 4 or 8 h: clamp[f(P) + clamp(I - P, +-cap_ir)/(8/N), cap], f piecewise slopes 1/2/4 past "
+     "0.5% and 1.5%; I = 0.01% (0 on BNB, EURUSD, USDJPY), cap_ir +-0.01% on most (+-0.04% BTC/ETH): a narrow floor; "
+     "mark notional. Taker set by the builder: base 3 bp, 5 bp in the docs' example",
+     "collateral_yield": "USDC; none found", "last_checked": "2026-12-22",
+     "source": "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/funding-rate; "
+     "https://orderly.network/docs/introduction/trade-on-orderly/trading-basics/trading-fees; "
+     "https://orderly.network/docs/introduction/terms-of-service"},
+    {"venue": "Aevo", "products": "crypto perps (max 20x BTC); equity/ETF/commodity/FX perps; options",
+     "france_eea_access": "unverified: app.aevo.xyz/terms renders by JavaScript and the docs carry no "
+     "restricted-jurisdiction clause; no row on the AMF blacklist", "amf_leverage_cap": "unverified",
+     "taker_bp": 6.5, "maker_bp": 3.5,
+     "funding_design": "hourly: [P + clamp(0.01% - P, +-0.05%)] capped (BTC +-3%) / 8 (4 on a few); 1..n weighted 5 s "
+     "premiums; index notional. Equity perps settle 0.001%/h most hours (NVDA 188 of 384), not 0.00125%",
+     "collateral_yield": "USDC; USDT (99%); aeUSD (USDC + sDAI, Dai Savings Rate, 100% collateral factor; rate not "
+     "read)", "last_checked": "2026-12-22",
+     "source": "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/perpetual-futures-funding-rate.md; "
+     "https://www.aevo.xyz/docs/llms-full.txt (Perpetuals Fees, Collateral Framework)"},
+    {"venue": "Paradex", "products": "crypto perps (max 50x BTC); RWA perps; options; vaults",
+     "france_eea_access": "yes in practice (no EU authorisation): Restricted Persons are sanctioned territories, Canada "
+     "and the US with its territories (paradex.trade/restricted-persons); France not named; no row on the AMF "
+     "blacklist", "amf_leverage_cap": NOT_EU, "taker_bp": 2.0, "maker_bp": 0.0,
+     "funding_design": "continuous funding index: raw clip(mult x (PR + clip(0.01% - PR, +-0.05%)), +-max) per 8 h, "
+     "EWMA half-life 30 min; PR = weighted median of 6 venues' impact premiums; TradFi mult 0.5 (1.5 bp/day "
+     "neutral). Taker 0 on interface orders, 2 bp on API orders",
+     "collateral_yield": "USDC; vaults not read", "last_checked": "2026-12-22",
+     "source": "https://docs.paradex.trade/risk/funding-mechanism; https://www.paradex.trade/restricted-persons; "
+     "api.prod.paradex.trade/v1/markets fee_config"},
 )
 
 
@@ -1015,6 +1475,7 @@ def write_census(today, design, flagged=()):
                      "collateral_yield": "; ".join(ty.get(key, [])) if key and ty.get(key) else "none found",
                      "last_checked": today if dkey in design else allvenue.FEES_READ,
                      "source": (fee[8] if fee else "lab/funding_math.py") + "; docs/reviews/eea_yield_20261222/terms.csv"})
+    rows += [dict(r) for r in NEW_CENSUS]
     for p in flagged:
         rows.append({"venue": p["name"], "products": "perps (flagged by discovery: %s #%d)" % (p["source"], p["rank"]),
                      "france_eea_access": p["access"], "amf_leverage_cap": "unverified", "taker_bp": "", "maker_bp": "",
@@ -1097,7 +1558,7 @@ def cmd_scan(a):
             "symbol_design_changes": sym_changes, "process_errors": ferr, "denylisted": deny, "partly_denylisted": part,
             "census_rows": n_census, "http_calls": dict(http.calls), "seconds": round(time.monotonic() - t0, 1)}
     zero = {v: sorted(x for x, f in fund["design"][v].items() if _num(f.get("interest")) == 0)
-            for v in ("okx", "aster") if v in fund["design"]}
+            for v in ("okx", "aster", "orderly") if v in fund["design"]}
     scan["zero_interest"] = {v: {"n": len(z), "of": len(fund["design"][v]), "examples": z[:12]} for v, z in zero.items()}
     SCAN.write_text(json.dumps(scan, indent=1, default=str))
     state = {"version": 1, "last_run_utc": scan["run_utc"], "discovery": disc["ranks"] or (prev or {}).get("discovery", {}),
@@ -1107,7 +1568,103 @@ def cmd_scan(a):
     log(f"scan done in {scan['seconds']} s: {len(fund['pairs'])} pairs, {len(scan['gems'])} gems, calls {dict(http.calls)}")
 
 
-EEA_OK = {"kraken", "hyperliquid", "lighter", "dydx", "deribit", "okx_xperp"}     # venues.csv: open to French residents
+EEA_OK = {"kraken", "hyperliquid", "lighter", "dydx", "deribit", "okx_xperp",     # venues.csv: open to French residents
+          "extended", "pacifica", "orderly", "paradex"}                          # in practice (NEWVENUES, 2026-12-22)
+
+
+def basket_gaps(daily_long: dict, daily_short: dict, min_coins=3):
+    """Equal-weight basket of a venue pair: per day, the mean over coins with both legs of (short - long) funding,
+    bp/day per unit notional of one leg. daily_*: {coin: {day: fraction}}. Days with fewer than min_coins are left out."""
+    by_day = defaultdict(list)
+    for c in set(daily_long) & set(daily_short):
+        for d, x in daily_long[c].items():
+            if d in daily_short[c]:
+                by_day[d].append((daily_short[c][d] - x) * 1e4)
+    return {d: sum(v) / len(v) for d, v in sorted(by_day.items()) if len(v) >= min_coins}
+
+
+def lag1(xs):
+    m = sum(xs) / len(xs)
+    den = sum((x - m) ** 2 for x in xs)
+    return sum((a - m) * (b - m) for a, b in zip(xs, xs[1:])) / den if den else 0.0
+
+
+def cmd_history(a):
+    """In-sample evidence for a venue pair (long a.long, short a.short) on every coin both list whose pair has the
+    mechanism a.mechanism: the served funding history since a.since, the equal-weight basket's daily gap, its mean,
+    sd, share of positive days, AR(1), monthly means, and the power of a forward read of a.read_days days
+    (lab/power.py) at the in-sample effect and at 0.18 of it, net of one round trip over the read."""
+    from lab import power as pw
+    now = datetime.now(timezone.utc)
+    http = Http(ROOT / ".cache" / "radar" / now.strftime("%Y-%m-%d"))
+    rows = load_denylist()
+    end_ms = int(now.timestamp() // 86_400 * 86_400 * 1000)          # today 00:00 UTC: complete days only
+    start_ms = int(datetime.strptime(a.since, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp() * 1000)
+    (cl, dl, _), (cs, ds, _) = ALLOWED[a.long][0](http), ALLOWED[a.short][0](http)
+    kl, ks = {m["key"]: s for s, m in cl.items()}, {m["key"]: s for s, m in cs.items()}
+    coins = sorted(k for k in set(kl) & set(ks) if mechanism(
+        interest_of(a.long, dl[kl[k]]), interest_of(a.short, ds[ks[k]]), band_of(a.long, dl[kl[k]]),
+        band_of(a.short, ds[ks[k]])).startswith(a.mechanism))
+    fl, fs, skipped, failed = {}, {}, [], []
+    for k in coins:
+        try:
+            guard_contract(a.long, cl[kl[k]], k, a.since, day_of(end_ms), "gap", rows)
+            guard_contract(a.short, cs[ks[k]], k, a.since, day_of(end_ms), "gap", rows)
+        except Reserved:
+            skipped.append(k)
+            continue
+        try:
+            x, y = (daily_funding(ALLOWED[a.long][1](http, kl[k], start_ms, end_ms)),
+                    daily_funding(ALLOWED[a.short][1](http, ks[k], start_ms, end_ms)))
+        except HttpFail as e:
+            failed.append(f"{k}: {e}"[:80])
+            continue
+        fl[k], fs[k] = x, y
+    b = {d: x for d, x in basket_gaps(fl, fs).items() if d >= a.since}      # the 00:00 settlement of --since is the day before
+    xs = list(b.values())
+    n, mean = len(xs), sum(xs) / len(xs)
+    sd = (sum((x - mean) ** 2 for x in xs) / (n - 1)) ** 0.5
+    phi = lag1(xs)
+    rt = round_trip_bp(FEE[a.long][0], FEE[a.short][0], (NO_BOOK_COST_BP - FEE[a.long][0],) * 2,
+                       (NO_BOOK_COST_BP - FEE[a.short][0],) * 2) if a.walk_bp is None else \
+        round_trip_bp(FEE[a.long][0], FEE[a.short][0], (a.walk_bp / 4,) * 2, (a.walk_bp / 4,) * 2)
+    cost = rt / a.read_days
+    deff = pw.ar1_design_effect(max(phi, 0.0), a.read_days)
+    months = defaultdict(list)
+    for d, x in b.items():
+        months[d[:7]].append(x)
+    per_coin = {k: round(sum((fs[k][d] - fl[k][d]) * 1e4 for d in fl[k] if d in fs[k])
+                         / max(1, sum(1 for d in fl[k] if d in fs[k])), 3) for k in fl}
+    res = {"long": a.long, "short": a.short, "mechanism": a.mechanism, "since": a.since, "first_day": min(b),
+           "last_day": max(b), "days": n, "coins": len(fl), "coins_skipped_reserved": skipped,
+           "coins_failed": failed,
+           "basket_mean_bp_day": round(mean, 3), "basket_sd_bp_day": round(sd, 3), "lag1": round(phi, 3),
+           "share_pos_days": round(sum(x > 0 for x in xs) / n, 3),
+           "monthly_mean_bp_day": {m: round(sum(v) / len(v), 3) for m, v in sorted(months.items())},
+           "per_coin_mean_bp_day": dict(sorted(per_coin.items(), key=lambda kv: -kv[1])),
+           "round_trip_bp": round(rt, 2), "read_days": a.read_days, "cost_bp_day": round(cost, 3),
+           "design_effect": round(deff, 3),
+           "mde_bp_day": round(pw.mde(sd, a.read_days, deff), 3)}
+    for label, eff in (("in_sample", mean), ("shrunk_0.18", 0.18 * mean)):
+        for k, c in (("1x", cost), ("2x", 2 * cost), ("3x", 3 * cost)):
+            res[f"power_{label}_{k}"] = round(pw.power(eff - c, sd, a.read_days, deff), 3)
+            res[f"net_{label}_{k}"] = round(eff - c, 3)
+    out = OUT / f"history_{a.long}_{a.short}.json"
+    out.write_text(json.dumps(res, indent=1))
+    log(f"wrote {out.relative_to(ROOT)}: {json.dumps({k: res[k] for k in ('days', 'coins', 'basket_mean_bp_day', 'basket_sd_bp_day', 'share_pos_days', 'mde_bp_day')})}")
+
+
+FR_NO = {"okx", "bitget", "aster", "apex", "binance", "gate", "mexc", "kucoin"}   # closed or AMF-blacklisted (venues.csv)
+
+
+def france(v):
+    return "ok" if v in EEA_OK else ("no" if v in FR_NO else "?")
+
+
+def france_pair(p):
+    """France access of both legs: 'both', 'long only', 'short only' or 'none' (venues.csv; not legal advice)."""
+    a, b = p["long"] in EEA_OK, p["short"] in EEA_OK
+    return "both" if a and b else ("long only" if a else ("short only" if b else "none"))
 
 
 def cmd_report(a):
@@ -1119,49 +1676,49 @@ def cmd_report(a):
     one = [p for p in gems if (p["long"] in EEA_OK) != (p["short"] in EEA_OK)]
     dg = summ.get("design gap", {})
     st = summ.get("stock/RWA perps, both legs", {})
+    zi = s.get("zero_interest", {})
+    scanned = sorted(v for v, x in fv.items() if x.get("fetched"))
     new_eea = {v: c["listed_30d_by_venue_date"] for v, c in s["listing_changes"].items()
                if v in EEA_OK and c["listed_30d_by_venue_date"]}
-    L = [f"# Radar {day}", "",
+    big = max(lst, key=lambda x: abs(x["mean_bp_day"])) if lst else None
+    L = [f"# Radar {a.name or day}", "",
          f"Monitor, not a test: no lane, no id. Scan {s['run_utc']} ({s['seconds']} s), `scripts/radar.py`. The weekly "
          "workflow `.github/workflows/kiro-radar.yml` only starts running after the owner merges PR #107.", "",
          "## Résumé (FR)",
          f"- {len(gems)} paires passent la règle (net > {GEM_NET_BP:g} pb/jour par unité de notionnel après coûts, "
-         f"≥ {GEM_POS_SHARE:.0%} de jours positifs sur 14 j). **Aucune n'est accessible depuis la France des deux côtés** "
-         f"({len(reach)} ; {len(one)} avec une jambe accessible, dYdX) : OKX global et Bitget sont fermés aux résidents "
-         "français, Aster n'est pas vérifié. Ce sont surtout des écarts de niveau sur des petites caps en squeeze "
-         "(même formule de funding des deux côtés), le mécanisme déjà testé par R275/R278, pas un nouvel écart de design.",
-         f"- Écart de design (jambe longue sans terme d'intérêt) : {dg.get('pairs', 0)} paires, médiane "
-         f"{dg.get('median_gap14')} pb/jour, {dg.get('gems', 0)} pépite. Les perps actions d'OKX (271) et d'Aster (144) "
-         f"n'ont pas de terme d'intérêt, comme Kraken, mais les paires actions/RWA ({st.get('pairs', 0)}) ne paient "
-         f"presque rien (médiane {st.get('median_gap14')} pb/jour) : pas de nouveau Kraken ici cette semaine.",
-         f"- Nouvelles cotations à funding extrême la 1re semaine : {len(lst)}, la plus forte "
-         + (f"{lst[0]['venue']} {lst[0]['symbol']} {lst[0]['mean_bp_day']:+.0f} pb/jour." if lst else "aucune.")
-         if not lst else
-         f"- Nouvelles cotations à funding extrême la 1re semaine : {len(lst)} ; la plus forte : "
-         f"{max(lst, key=lambda x: abs(x['mean_bp_day']))['venue']} {max(lst, key=lambda x: abs(x['mean_bp_day']))['symbol']} "
-         f"({max(lst, key=lambda x: abs(x['mean_bp_day']))['mean_bp_day']:+.0f} pb/jour, payés aux "
-         f"{'shorts' if max(lst, key=lambda x: abs(x['mean_bp_day']))['mean_bp_day'] > 0 else 'longs'}).",
-         "- Accessible depuis la France et nouveau : " + ("; ".join(f"{v} {len(x)} perps cotés en 30 j ({', '.join(x[:4])}...)"
-                                                               for v, x in new_eea.items()) or "rien")
-         + ". Deribit (sans terme d'intérêt) sera scanné dès la fin de la réserve R523 (2026-12-23).",
-         f"- Venues : {len(deny)} réservées par des lanes gelées (faits seulement : cotations, specs, frais) ; "
-         f"{sum(1 for p in s['probes'] if p['funding_field'])} venues inconnues du lab ont une API de funding publique "
-         "(Extended, Pacifica, Apex, Orderly, Aevo...). DefiLlama derivatives est passé en Pro (HTTP 402).",
-         "- Aucune action n'engage d'argent (AGENTS.md, règles 5-6). Prochaine étape : colonne « next ».", ""]
+         f"≥ {GEM_POS_SHARE:.0%} de jours positifs sur 14 j) sur {len(scanned)} venues scannées ({', '.join(scanned)}). "
+         f"Accessibles depuis la France des deux côtés : **{len(reach)}** ; une seule jambe : {len(one)}.",
+         f"- Écart de design (jambe longue à terme d'intérêt nul ou plus bas) : {dg.get('pairs', 0)} paires, médiane "
+         f"{dg.get('median_gap14')} pb/jour, {dg.get('gems', 0)} pépite(s). Contrats à intérêt 0 : "
+         + "; ".join(f"{v} {z['n']}/{z['of']}" for v, z in zi.items())
+         + f". Paires actions/RWA des deux côtés : {st.get('pairs', 0)}, médiane {st.get('median_gap14')} pb/jour.",
+         (f"- Nouvelles cotations à funding extrême la 1re semaine : {len(lst)} ; la plus forte : {big['venue']} "
+          f"{big['symbol']} ({big['mean_bp_day']:+.0f} pb/jour, payés aux "
+          f"{'shorts' if big['mean_bp_day'] > 0 else 'longs'}).") if big else
+         "- Nouvelles cotations à funding extrême la 1re semaine : aucune.",
+         "- Accessible depuis la France et nouveau : " + ("; ".join(f"{v} {len(x)} perps cotés en 30 j ({', '.join(x[:3])}...)"
+                                                               for v, x in new_eea.items()) or "rien") + ".",
+         f"- Venues : {len(deny)} réservées par des lanes gelées (faits seulement : cotations, specs, frais). Aucune action "
+         "n'engage d'argent (AGENTS.md, règles 5-6).", ""]
     L += ["## Gems (ranked by mechanism, then net after costs)",
           "bp/day per unit notional of one leg (at 1x the capital is both legs: halve for return on capital). Cost = "
-          "round trip of both legs (taker + $1k walk) over a 14-day hold, net at 1x/2x/3x cost; fwd = net x 0.18, the "
-          "carry shrinkage of docs/reviews/truth_math_20261222.md.", "",
-          "| coin | long > short | mechanism | gap 7d / 14d | pos | cost/d | net 1x / 2x / 3x | fwd | next |",
-          "|---|---|---|---|---|---|---|---|---|"]
-    order = {"design gap": 0, "inverse design": 1, "level gap": 2}
+          "round trip of both legs (taker + $1k walk) over a 14-day hold, net at 1x/2x/3x cost; walk = round-trip book "
+          "walk of both legs at $1k / $10k (bp, 'thin' = book shallower than the size); fwd = net x 0.18 (carry "
+          "shrinkage, docs/reviews/truth_math_20261222.md); France = legs open to French residents (venues.csv).", "",
+          "| coin | long > short | mechanism | gap 7d / 14d | pos | net 1x / 2x / 3x | walk $1k / $10k | fwd | France | next |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    order = {"design gap": 0, "clamp gap": 1, "inverse design": 2, "inverse clamp": 3, "level gap": 4}
     show = sorted(gems, key=lambda p: (order.get(p["mechanism"].split(":")[0], 3), -p["net1"]))
-    show = [p for p in show if not p["mechanism"].startswith("level")][:3] + \
-        [p for p in show if p["mechanism"].startswith("level")][:6] if gems else top[:5]
+    both = [p for p in show if france_pair(p) == "both"][:7]
+    show = both + [p for p in show if not p["mechanism"].startswith("level") and p not in both][:4] + \
+        [p for p in show if p["mechanism"].startswith("level") and p not in both][:3] if gems else top[:5]
     for p in show:
+        w1 = f"{sum(p['walk_bp']):.1f}" if p.get("walk_bp") else p["walks"]
+        w10 = p.get("walk10k_rt_bp")
+        w10 = "thin" if "walk10k_rt_bp" in p and w10 is None else (f"{w10:.1f}" if w10 is not None else "-")
         L.append(f"| {p['coin']} | {p['long']} > {p['short']} | {p['mechanism'].split(':')[0]} | {p['gap7']:.1f} / "
-                 f"{p['gap14']:.1f} | {p['pos14']:.0%} | {p['cost_day']:.1f} {p['walks']} | {p['net1']:.1f} / "
-                 f"{p['net2']:.1f} / {p['net3']:.1f} | {0.18 * p['net1']:.1f} | {next_action(p)} |")
+                 f"{p['gap14']:.1f} | {p['pos14']:.0%} | {p['net1']:.1f} / {p['net2']:.1f} / {p['net3']:.1f} | "
+                 f"{w1} / {w10} | {0.18 * p['net1']:.1f} | {france_pair(p)} | {next_action(p)} |")
     L.append("By mechanism (all pairs): " + "; ".join(
         f"{k} {v['pairs']} pairs, median {v['median_gap14']} bp/day, {v['gems']} pass" for k, v in summ.items()) + ".")
     L += ["", "## New listings (last 30 days, allowed venues): first-week funding paid to one side"]
@@ -1174,26 +1731,20 @@ def cmd_report(a):
     L += ["", "## Venues flagged (discovery)",
           "Sources: " + "; ".join(f"{k}: {v[:40]}" for k, v in s["discovery"]["sources"].items())]
     for p in sorted(s["probes"], key=lambda p: (not p["funding_field"], not p["source"].startswith("defillama"),
-                                                 p["rank"]))[:8]:
+                                                 p["rank"]))[:5]:
         stt = "no probe known" if p["status"] is None else f"probe HTTP {p['status']}, funding field {p['funding_field']}"
         L.append(f"- {p['name']} (#{p['rank']} {p['source'].split('_')[0]}, {p.get('why', 'unknown to the lab')}): "
-                 f"{stt}; design {'undocumented' if p.get('design', '').startswith('not documented') else p.get('design', '?')[:40]}; "
-                 f"access unverified -> "
+                 f"{stt}; access: {p.get('access', 'unverified')[:70]} -> "
                  f"{'add a scan client' if p['funding_field'] else 'watch'}")
     L += ["", "## Design and terms (process facts on every venue)"]
-    for v, z in s.get("zero_interest", {}).items():
+    for v, z in zi.items():
         L.append(f"- {v}: {z['n']} of {z['of']} contracts have interest 0 (Kraken-like), e.g. {', '.join(z['examples'][:5])}")
-    L.append("- bitget publishes no interest term; lab/funding_math.py's 0.01%/8h is assumed, which its stock perps' "
-             "near-zero gaps contradict (check terms)")
     for v, d in list(s["design_diff"].items())[:3]:
         L.append(f"- {v}: design changed since last state: {', '.join(sorted(d))}")
     pri = sorted(s["listing_changes"].items(), key=lambda kv: (kv[0] not in EEA_OK, kv[0]))
-    for v, c in [kv for kv in pri if kv[1]["added"] or kv[1]["removed"] or kv[1]["listed_30d_by_venue_date"]][:6]:
+    for v, c in [kv for kv in pri if kv[1]["added"] or kv[1]["removed"] or kv[1]["listed_30d_by_venue_date"]][:5]:
         head = (f"baseline {c['n']} contracts" if c["baseline"] else f"+{len(c['added'])} / -{len(c['removed'])} since last state")
-        L.append(f"- {v} ({'France ok' if v in EEA_OK else 'not France'}): {head}; listed in 30 d: "
-                 f"{', '.join(c['listed_30d_by_venue_date'][:5]) or '-'}")
-    if s["first_run"]:
-        L.append("- First run: listings, ranks and design are the baseline; 'new since last state' starts next run.")
+        L.append(f"- {v} (France {france(v)}): {head}; listed in 30 d: {', '.join(c['listed_30d_by_venue_date'][:4]) or '-'}")
     L += ["", "## Skipped: denylisted (frozen forward lanes reserve these series; funding end dates shown)"]
     L.append("- " + "; ".join(f"{v} to {d['until']}" for v, d in sorted(deny.items())) + " (lanes: research/discovery/radar/denylist.csv)")
     for v, d in sorted(s.get("partly_denylisted", {}).items()):
@@ -1204,7 +1755,7 @@ def cmd_report(a):
     if errs:
         L.append(f"- errors: {json.dumps(errs)[:200]}")
     L += ["", "Read: research/discovery/radar/README.md. Census: venues.csv. State: state.json. Inputs: scan.json."]
-    out = OUT / f"{day}.md"
+    out = OUT / f"{a.name or day}.md"
     out.write_text("\n".join(L[:80]) + "\n")
     log(f"wrote {out.relative_to(ROOT)} ({min(len(L), 80)} of {len(L)} lines)")
 
@@ -1213,8 +1764,10 @@ def next_action(p):
     if not p["identity_ok"]:
         return "check identity (prices differ)"
     eea = EEA_OK
-    if p["gem"] and p["mechanism"].startswith("design") and p["long"] in eea and p["short"] in eea:
+    if p["gem"] and p["mechanism"].startswith(("design", "clamp")) and p["long"] in eea and p["short"] in eea:
         return "propose a frozen forward lane"
+    if p["gem"] and p["long"] in eea and p["short"] in eea:
+        return "watch (level gap, both legs France ok)"
     if p["gem"]:
         return "check terms (access from France)"
     return "watch"
@@ -1227,9 +1780,17 @@ def main():
     s.add_argument("--budget", type=float, default=1200, help="seconds for the funding fetches")
     s.add_argument("--max-coins", type=int, default=0, help="limit the coins (0 = all)")
     s.add_argument("--cache", default="")
-    sub.add_parser("report")
+    r = sub.add_parser("report")
+    r.add_argument("--name", default="", help="report file stem (default: the scan's UTC day)")
+    h = sub.add_parser("history", help="in-sample basket evidence and forward power for one venue pair")
+    h.add_argument("--long", required=True)
+    h.add_argument("--short", required=True)
+    h.add_argument("--mechanism", default="clamp gap")
+    h.add_argument("--since", default="2026-06-01")
+    h.add_argument("--read-days", type=int, default=90)
+    h.add_argument("--walk-bp", type=float, default=None, help="round-trip walk of both legs, bp (default 21/leg-side)")
     a = ap.parse_args()
-    {"scan": cmd_scan, "report": cmd_report}[a.cmd](a)
+    {"scan": cmd_scan, "report": cmd_report, "history": cmd_history}[a.cmd](a)
 
 
 if __name__ == "__main__":
