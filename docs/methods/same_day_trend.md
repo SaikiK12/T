@@ -35,6 +35,12 @@ needed. The published rule's gross gain by year follows that year's ratio with a
   largest coins of each day, dead ones included, 2.6 (t 1.4). Its month is −1.3% + 9.5 × (the coins' month)²: a straddle paid in small losses.
 - Small coins: the scaled ratio runs up to 2.0, driven by coins that barely traded before the start; some of their files also have holes, which the script takes for one step. Not used.
 
+**The same formula with options.** To first order, over a horizon: an option buyer who does not hedge earns (move² − implied variance); one who hedges earns (realized − implied); a trend book
+earns (move² − realized). So **trend = buying the straddle, and selling back the hedge**: it gets the big moves at the realized price instead of the implied one. It is the cheaper way to own them whenever
+options cost more than what is realized, and options cost 8 volatility points more on Bitcoin over 30 days from 2021 to 2026 (0.7 in 2026; R411). An unhedged weekly straddle has paid nothing there:
+premium 594 bp for a payoff of 566 on Bitcoin, 754 for 762 on Ether, at mid price, 2021 to 2026 (R409, saved figures). So a positive-skew candidate of rule 17 starts with the trend, not with the
+option, unless something says when options are cheap.
+
 ## What it looks like (seen years, both indices, one minute late, 1x)
 - Net by day against the open-to-close move is a V: best on the days that end far from the open, −20 to −35 bp on the middle half of days. The best tenth of days earns three times the total.
 - After the first break of the morning the price does **not** go on by itself (+1 bp after 30 to 210 minutes, within noise; S&P 500, breaks before 12:30). The gain is 0.5 to 1.1 bp

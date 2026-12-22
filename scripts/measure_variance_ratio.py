@@ -21,7 +21,7 @@ def close(path, a, b):
     d = pd.read_parquet(path, columns=["t", "close", "quote_volume"])
     d.index = pd.to_datetime(d.t, unit="ms")
     d = d[(d.index >= a) & (d.index < b)]
-    return np.log(d.close), d.quote_volume
+    return np.log(d.close.asfreq("h").ffill()), d.quote_volume          # a hole in the file is hours without a move, not one step
 
 
 def line(p, s, n):
