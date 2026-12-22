@@ -11,6 +11,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`acquisition_budget`](acquisition_budget.py): Durable conservative acquisition reservations; no network or permission grant.
 - [`allvenue`](allvenue.py): All-venue funding panel (edge campaign 1): symbol identity across venues.
 - [`anytime`](anytime.py): Sequential monitoring of a daily P&L mean, checked every day without a fixed sample size.
+- [`anytime_v2`](anytime_v2.py): lab.anytime v2: identical to the frozen lab/anytime.py except that long_run_sd uses the exact integer bandwidth floor(n^(1/3)) its docstring states.
 - [`apsi`](apsi.py): A project-specific volatility/cost diagnostic for the MEXC alt-perp universe.
 - [`artifact_io`](artifact_io.py): Content-bound local table cache and verified immutable Parquet export.
 - [`aster`](aster.py): Aster (asterdex.com) public clients for forward carry lanes: USDT perpetuals, Binance-style API.
@@ -125,6 +126,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`spot_pair`](spot_pair.py): Join segregated simulated spot inventory and linear-futures capital once.
 - [`spot_quote_costs`](spot_quote_costs.py): Source-specific MEXC spot rules and conditional spot/perpetual quote costs.
 - [`stats`](stats.py): Reference statistics.
+- [`stats_v2`](stats_v2.py): Versioned successor of lab/stats.py (frozen: lanes that pinned it keep it).
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
