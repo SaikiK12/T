@@ -7,6 +7,8 @@ Stages (the defaults below are R226's; a PREREG may pass its own):
   discovery   2021-01-01..2023-12-31: 1x NW t (lag 10) >= 2, 2x mean > 0, and, with a reference, residual t >= 2
   validation  2024-01-01..2025-06-30: 1x mean > 0 with t >= 1.5, and residual > 0
   holdout     2025-07-01..2026-09-30: 1x mean > 0 with t >= 2 (CONFIRMED); read only when the PREREG allows it
+A window ending at the holdout row while holdout data exists ends one day earlier: its final return would use close[H],
+the first holdout bar's close (the research.eval_rules convention), so validation is scored on 2024-01-01..2025-06-29.
 """
 import numpy as np
 import pandas as pd
@@ -48,6 +50,10 @@ class Screen:
     def __init__(self, u, hold=72, nbins=8, windows=WINDOWS):
         self.u, self.hold, self.nb = u, hold, nbins
         self.rows = {w: (research.row_of(u.p, a), research.row_of(u.p, b)) for w, a, b in windows}
+        H = research.row_of(u.p, research.HOLDOUT)
+        for w, (a, b) in list(self.rows.items()):
+            if w != "holdout" and b == H < len(u.p.t):  # final return uses close[b], a holdout price (as eval_rules)
+                self.rows[w] = (a, b - 24)
         a, b = self.rows["holdout"] if "holdout" in self.rows else (None, None)
         if a is not None:
             self.rows["holdout"] = (a, b - (b - a) % 24)
