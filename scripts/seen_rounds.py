@@ -75,6 +75,8 @@ def main():
             print(f"{n:4d}  {path}")
         if not a.venues:
             return
+    elif not a.venues:
+        ap.error("give --venues, --pages or both")
     with open(ROOT / "registry" / "rounds.csv", newline="") as f:
         rows = list(csv.DictReader(f))
     for x in scan(rows, a.venues.split(","), a.start, a.end):

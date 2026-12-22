@@ -150,7 +150,7 @@ I checked myself on the PDF.
 | m | Reverse carry (short borrowed spot) | borrow rates partly (R412) | not tested; likely not open to a French retail client |
 | n | Decay model and capacity curve per book (about −30% of the level a year, measured on R508's one-year window, cycle 8; `docs/reviews/reflection_20261125_decay.md`) | held | partly |
 | o | Entry and exit thresholds computed from the cost and the gap's own dynamics (arXiv 1203.5957 eq. 4-5; `lab/carry_band.py`), pair by pair, monthly fit | held | R565, one run, after its freeze (`experiments/carry_band_v1/PREREG.md`) |
-| o2 | The same equation for the whole book against cash | held | measured once on seen books (CEQ4, `scripts/measure_book_band.py`): not established, t 1.84 at 7 bp and 2.07 at 14; switching on last month's yield alone loses (t −2.1) |
+| o2 | The same equation for the whole book against cash | held | measured once on seen books (CEQ4, `scripts/measure_book_band.py`): not established, t 1.84 at 7 bp and 2.07 at 14; switching on last month's yield alone loses (t −2.1); the gain is the Bitfinex leg's, and a plain ±0.7 bp band on a 50-day mean does as well |
 | p | What the funding formula hides: the option value of a pinned rate (CEQ3, `scripts/measure_capped_funding.py`), and the gap split into the formula's part and the premium's part (CEQ2, `scripts/measure_gap_split.py`) | held | the formula is checked hour by hour; both reads wait for the full Hyperliquid set |
 | q | Slots chosen for a stake that venue failure limits, not variance (SLOT1, `scripts/measure_slots.py`) | held | open |
 
