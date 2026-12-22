@@ -2,9 +2,18 @@
 
 Read once on 2026-12-22, after the freeze of the same day (commit e2d886fd1). `results/decision.json` (with the sha256 of every file read), `results/days.csv`.
 
+## Correction, the same day (read this first)
+**These years were not new to the lab.** The other agent (Kiro) had tested a close rule eleven hours earlier: R800, `origin/kiro/campaign-1:experiments/e_tsmom_long/FINDINGS.md`, the sign of the move of 20, 60 and 120
+days, on Bitcoin (Bitstamp) and other coins, 2013-2019. It passed there too (7.4 bp a day over an always-long book, t 3.6). My register named that result (row CONVEX1) the same morning; the protocol of R573 says
+"never opened here", and that is false. Only the first 14 months of the 98 (to the end of 2012) had been read by nobody here, and they could not be traded at size.
+- **What stands:** the figures below, computed as frozen. R573 confirms R800 with another rule and other code. It is not a second, independent proof.
+- **What changes:** the size to expect. R800's rule came from the literature and was not chosen on recent years, so its recent years say more than mine. **From May 2021 to September 2026 its timing adds
+  0.6 bp a day at twice the costs (t 0.5), 0.9 in its long and short form (t 0.4): nothing that can be told from zero.** R573's rule, picked on those years, adds 0.68% a month there (t 1.4).
+- **So from here I expect from almost nothing to 2.6 bp a day, not 1.3 to 2.6.**
+
 ## The answer
 Following the move of the last 7, 14, 28 and 56 days on Bitcoin and Ether, long or short, made **10.3 bp of capital a day after costs from 29 November 2011 to December 2019 (98 months, Sharpe 2.1)**, on
-years nobody here had opened. It adds 1.66% a month to always holding the same coins at the same risk (t 2.54, needed 1.66). The word is PASS.
+years I had not opened (see the correction). It adds 1.66% a month to always holding the same coins at the same risk (t 2.54, needed 1.66). The word is PASS.
 **It is not 10 bp a day from now on.** The same rule made 6.3 a day in 2020-2021, 2.8 in 2022-2024 and 2.2 since 2025, and one month, June 2026, made 80% of that last figure (0.5 a day without it; 2025 alone lost
 0.7). On 2,000 €, 2.2 to 2.8 bp is 0.44 to 0.55 € a day. The positions take a sixth of the capital on average; if the rest is placed at the bill's rate, that comes on top, and the gain over cash is 0.39 to 0.51 €
 a day. A PASS opens a paper lane, no money. It is a replication of a published result on the same coin and years, not a discovery.

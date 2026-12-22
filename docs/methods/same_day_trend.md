@@ -66,5 +66,5 @@ Their clock is New York's to 2018. **From 2019 it is a broker's server less seve
 | The full rule, months after the paper and unread markets | R572 | **no:** −3.3 bp a day after the paper, +0.2 on the DAX and FTSE |
 | The travel ratio of five indices, 2011 to 2026 | R572, after the verdict | Nikkei 1.15, Nasdaq 1.13, S&P 1.12, DAX 1.07, FTSE 1.03; the rule's gross: 3.7, 5.7, 5.1, 2.2, 1.2 bp a day |
 | Where else the formula could pay: crypto, ten horizons | M589 | within a day below the line; over a week above it on BTC and ETH |
-| The move of one to eight weeks, large coins | M590, then R573 before 2020; on paper R574 | **PASS: 10.3 bp a day on 2011-2019, +1.66% a month over holding (t 2.5); 2.6 since 2022.** Since 2022 it must be done every day: 1.7 a day late, 1.2 once a week |
+| The move of one to eight weeks, large coins | M590, then R573 before 2020; on paper R574 | **PASS: 10.3 bp a day on 2011-2019, +1.66% a month over holding (t 2.5); 2.6 since 2022.** Kiro's R800 (sign of 20, 60, 120 days) had passed on 2013-2019 before it; since May 2021 its timing adds 0.6 to 0.9 bp a day (t 0.5). Since 2022 it must be done every day: 1.7 a day late, 1.2 once a week |
 | Not climbed | volume-weighted price (needs volume); options instead of the index (the authors' next paper); a market chosen by its VR | — |

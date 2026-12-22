@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L131 · 2026-12-22 · I announced as new a test the other agent had run eleven hours earlier
+- **What happened.** R573 was frozen on "years nobody here has opened". Kiro's R800 had read 2013-2019 with a close rule that same night, and my own register said so in the row CONVEX1. The owner was told
+  "des années que je n'avais jamais ouvertes". I found it at the opening of the next cycle and corrected the page, the card, the status and the message.
+- **What surprised me.** The search tool could not see it: it read only `docs/`, only this branch, and only the word I typed ("bitcoin", where the page says BTC). It is the fourth time after L070-L072 and L085.
+- **What it cost.** Not the figures, but their weight: R800's rule was not chosen on recent years and shows almost nothing since 2021, so the range to expect goes down to about zero.
+- **What I do differently.** `scripts/seen_rounds.py --pages` now reads every PREREG and FINDINGS, and the same files on the other agents' branches. The search is run with both names of a thing (bitcoin and BTC,
+  trend and momentum), and its output is pasted in the PREREG's section 0.
+- **Changes** `CLAUDE.md`, "How I approach a subject", point 0.
+
 ## L130 · 2026-12-22 · A figure computed twice by the same hand is one figure
 - **What happened.** L129's ticket figures were wrong. The sizes were rounded before being halved, so one losing short of March 2020 was doubled; the day was UTC, not the firm's. At half size the ticket is worth
   more than I wrote on all days since 2020 (+545 € against +309 with half the edge) and slightly less since 2022 (+280 against +301); at full size one ticket in seven or eight sees a reward, not one in five

@@ -238,8 +238,8 @@
   - **La formule qui dit où suivre un mouvement peut payer ([dossier](methods/same_day_trend.md)) :** gain = ½ × (trajet total² − somme des petits
     pas²). Dans la journée, la crypto ne va pas assez loin pour payer ses frais ; sur une semaine et plus, Bitcoin et Ether oui, sur des années déjà lues
     (CTREND1).
-  - **Tendance d'une à huit semaines sur Bitcoin et Ether (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)) : RÉUSSI sur 2011-2019,** des années jamais
-    ouvertes ici : 10,3 pb par jour, et 1,66 % par mois de plus que détenir les pièces au même risque. Première stratégie du labo à petites pertes et rares gros
+  - **Tendance d'une à huit semaines sur Bitcoin et Ether (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)) : RÉUSSI sur 2011-2019,** mais ce n'est pas une preuve neuve
+    (correction du même jour : Kiro avait déjà validé une règle voisine sur 2013-2019, R800, et la sienne n'apporte rien de mesurable depuis 2021) : 10,3 pb par jour, et 1,66 % par mois de plus que détenir les pièces au même risque. Première stratégie du labo à petites pertes et rares gros
     gains qui passe. **Mais le gain s'use : 2,6 pb par jour depuis 2022 (0,51 € sur 2 000 €), et juin 2026 fait 80 % du gain depuis 2025.** Sur papier dès le 24-12 (R574),
     [fiche E](STRATEGY_BOOK.md). Le critère « 55 % de jours gagnants » du passage à l'argent réel l'écarte d'office : au propriétaire de dire s'il le garde pour cette forme.
   - **Cette tendance dans une prop firm (PROP4, [page](archive/PROP_FIRMS.md)) :** à demi-taille, et si la moitié de l'avantage reste, un ticket FTMO de 89 € vaut +280 € si tout est payé,

@@ -162,9 +162,10 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 | Position | signal × 10 % par an ÷ volatilité annuelle de la pièce ÷ √2 ; en moyenne 17 % du capital, au plus 80 % depuis 2020 ; long si positif, court si négatif. Pour de l'argent réel, plafonner à la moitié du capital (peu de différence sur le passé) |
 | Entrée, sortie | la position est refaite chaque jour une heure après le signal ; pas de stop : elle fond quand le mouvement s'arrête |
 | Coûts | 7 pb par ordre (5 de frais preneur, 2 d'écart et de taille, supposés) et le financement ; 19 fois le capital tourné par an |
-| Preuve hors échantillon (2011-2019, R573) | **10,3 pb par jour**, 1,66 % par mois de plus que détenir les pièces au même risque (t 2,54) (`experiments/big_trend_v1/FINDINGS.md`) |
+| Preuve sur 2011-2019 (R573) | **10,3 pb par jour**, 1,66 % par mois de plus que détenir les pièces au même risque (t 2,54) (`experiments/big_trend_v1/FINDINGS.md`). Pas une preuve neuve : Kiro avait déjà validé une règle voisine sur 2013-2019 (R800) |
+| Contre-preuve récente (R800, Kiro) | de mai 2021 à septembre 2026, le choix du moment n'ajoute que 0,6 à 0,9 pb par jour (t 0,4 à 0,5) : rien qu'on puisse distinguer de zéro |
 | Déjà vu (2020-09/2026, M590) | 3,6 pb par jour (Sharpe 0,94) ; **2,6 depuis 2022**, 2,2 depuis 2025 |
-| À attendre maintenant | 1,3 à 2,6 pb par jour, soit 0,26 à 0,52 € sur 2 000 € (la moitié du niveau depuis 2022, puis ce niveau ; choix prudent, pas une mesure), en plus du placement du capital libre |
+| À attendre maintenant | de presque rien à 2,6 pb par jour, soit 0 à 0,51 € sur 2 000 €, en plus du placement du capital libre |
 | Forme (2020-09/2026) | 49 % de jours positifs, asymétrie des mois +1,4, pire mois −4,1 %, meilleur +16,1 % (19 % du total) ; juin 2026 fait 80 % du gain depuis 2025 ; pire chute −13,9 % (mars 2024 à janvier 2026) ; jusqu'à 815 jours sans nouveau sommet |
 | Fragilité | depuis 2022, un jour de retard ramène 2,6 à 1,7 et une seule mise à jour par semaine à 1,2 : il faut le faire chaque jour |
 | Capacité | aucune limite à la taille du propriétaire |

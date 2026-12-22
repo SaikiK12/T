@@ -6,7 +6,8 @@ it), the title, notes and PREREG.md are searched for the venue names. A round is
 venue; it is marked OVERLAP when its PREREG names a date range `YYYY-MM-DD..YYYY-MM-DD` that meets the window. The
 list is a set of candidates to check on each round's page, not a verdict. Reads PREREGs only, never a journal.
 
-With `--pages a,b,c` it also lists the lab's written pages (every `docs/**/*.md`)
+With `--pages a,b,c` it also lists the lab's written pages (every `docs/**/*.md`, each round's PREREG and FINDINGS,
+and the same files on the remote branches of the other agents, marked with their branch: L131, R573 repeated R800)
 that name every one of those terms, ranked by how often: reflections and decompositions are not rounds, and the
 R533 design missed `reflection_20261125_decay.md` that way (self-review 5).
 
@@ -16,6 +17,7 @@ usage: python scripts/seen_rounds.py --venues kraken,hyperliquid --start 2026-10
 import argparse
 import csv
 import re
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -51,14 +53,29 @@ def scan(rows, venues, start, end, root=ROOT):
 
 def pages(terms, root=ROOT, top=15):
     """Written pages naming every term, ranked by total mentions: [(path, count)]."""
-    files = sorted(root.glob("docs/**/*.md"))  # every written page (docs subfolders other than reviews/strategies were missed until 2026-12-14)
+    files = [f for g in ("docs/**/*.md", "experiments/*/PREREG.md", "experiments/*/FINDINGS.md") for f in root.glob(g)]  # every written page (docs subfolders other than reviews/strategies were missed until 2026-12-14)
     out = []
     for f in sorted(set(files)):
         text = f.read_text(errors="ignore")
         counts = [len(venue_re(t).findall(text)) for t in terms]
         if all(counts):
             out.append((str(f.relative_to(root)), sum(counts)))
-    return sorted(out, key=lambda x: -x[1])[:top]
+    return sorted(out + elsewhere(terms, root), key=lambda x: -x[1])[:top]
+
+
+def elsewhere(terms, root=ROOT):
+    """The same on every remote branch, for pages this checkout does not have: [(branch:path, count)]. A page on several branches is given once."""
+    git = lambda *a: subprocess.run(["git", "-C", str(root), *a], capture_output=True, text=True).stdout.splitlines()  # noqa: E731
+    here = {f.name for f in root.glob("docs/**/*.md")}         # a page that only moved is not another page
+    seen, out = set(), []
+    for ref in git("for-each-ref", "--sort=-committerdate", "--format=%(refname:short)", "refs/remotes/origin"):
+        hits = [dict(line.removeprefix(f"{ref}:").rsplit(":", 1) for line in
+                     git("grep", "-c", "-i", "-P", venue_re(t).pattern, ref, "--", "docs/*.md", "experiments/*/PREREG.md", "experiments/*/FINDINGS.md")) for t in terms]
+        for path in set.intersection(*map(set, hits)) if hits else ():
+            if path not in seen and not (root / path).exists() and not (path.startswith("docs/") and Path(path).name in here):
+                seen.add(path)
+                out.append((f"{ref}:{path}", sum(int(h[path]) for h in hits)))
+    return out
 
 
 def main():
@@ -74,7 +91,7 @@ def main():
         terms = [w for x in a.pages for w in x.split(",") if w]
         found = pages(terms, top=a.top)
         if not found:
-            print(f"no page names all of {terms}: try fewer terms")
+            print(f"no page names all of {terms}: try fewer terms, or their other names (bitcoin / BTC, trend / momentum)")
         for path, n in found:
             print(f"{n:4d}  {path}")
         if not a.venues:

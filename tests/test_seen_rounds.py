@@ -1,3 +1,4 @@
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -37,6 +38,25 @@ class Seen(unittest.TestCase):
             (root / "docs" / "reviews" / "b.md").write_text("Kraken only")
             out = s.pages(["kraken", "dispersion"], root=root)
             self.assertEqual(out, [("docs/reviews/a.md", 3)])
+
+    def test_pages_of_other_branches_and_rounds(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            git = lambda *a: subprocess.run(["git", "-C", d, "-c", "user.name=t", "-c", "user.email=t@t", *a], check=True, capture_output=True)  # noqa: E731
+            git("init", "-q")
+            for path, text in (("experiments/theirs/FINDINGS.md", "BTC momentum, BTC"), ("experiments/theirs/journal.md", "BTC momentum"), ("docs/moved.md", "BTC momentum")):
+                (root / path).parent.mkdir(parents=True, exist_ok=True)
+                (root / path).write_text(text)
+            git("add", ".")
+            git("commit", "-qm", "x")
+            git("update-ref", "refs/remotes/origin/other/work", "HEAD")
+            git("rm", "-qr", "experiments", "docs")
+            (root / "docs" / "archive").mkdir(parents=True)
+            (root / "docs" / "archive" / "moved.md").write_text("nothing")
+            (root / "experiments" / "mine").mkdir(parents=True)
+            (root / "experiments" / "mine" / "PREREG.md").write_text("momentum on BTC")
+            self.assertEqual(s.pages(["btc", "momentum"], root=root),
+                             [("experiments/mine/PREREG.md", 2), ("origin/other/work:experiments/theirs/FINDINGS.md", 2)])      # elsewhere, lines are counted
 
 
 if __name__ == "__main__":

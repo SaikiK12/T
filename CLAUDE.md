@@ -62,6 +62,8 @@ not to add process.
      before; it enters a register, a PREREG or a message only after a search shows it has not, written beside it**
      (L070-L072: after a compression my memory is a summary, so everything in it feels new). The rounds that read the
      same venues and window come from `scripts/seen_rounds.py`, and the pages on the idea from its `--pages` option;
+     `--pages` also reads the other agents' branches, and it is run with both names of a thing
+     (bitcoin and BTC, trend and momentum), its output pasted in the PREREG: R573 announced as unread the years Kiro's R800 had read that night (L131);
      each hit is checked on its page, never from memory or from a scout's or summary's paraphrase of it (L066,
      L071; L098 and L099, twice M508 quoted for what it does not say). And what the field knows: the best
      paper on the mechanism, read in full before designing anything (L038, L049);
