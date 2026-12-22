@@ -1,0 +1,4911 @@
+{
+"folder": "data/crash_1m",
+"source": "Binance data.binance.vision 1-minute klines and funding, Gate public candlesticks and funding, Kraken public charts, minutes around the crash partings of CB1, CB2 and R567 (2021-02 to 2026-06)",
+"script": "scripts/measure_crash_fill.py; scripts/run_parting.py",
+"recorded_utc": "2026-12-22T07:03:08Z",
+"excluded": [],
+"files": 975,
+"bytes": 86769167,
+"combined_sha256": "511db032abe2ff20fc62e2c25284a6fa5bb8d6bfc92e36f09e8ac2daee184389",
+"subfolders": {
+"binance": {
+"files": 474,
+"bytes": 19653014
+},
+"binance_funding": {
+"files": 298,
+"bytes": 1352318
+},
+"gate": {
+"files": 151,
+"bytes": 64621049
+},
+"kraken": {
+"files": 48,
+"bytes": 1117951
+},
+".": {
+"files": 4,
+"bytes": 24835
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "binance/1000000MOGUSDT-20251010.parquet",
+"bytes": 42579,
+"sha256": "da26d0f7dca331df8a1c815a1456c8fe52aa0c160ec150819208cde76bff6f2b"
+},
+{
+"path": "binance/1000000MOGUSDT-20251011.parquet",
+"bytes": 38412,
+"sha256": "59db1a477be52692b15c566573b83512969c08ba8352cb91567ac2980b1a434d"
+},
+{
+"path": "binance/1000BONKUSDT-20240210.parquet",
+"bytes": 48874,
+"sha256": "fa0e2547327a14fa0e0507eb32f443af65d49668fd5c587df3cf242773fb597e"
+},
+{
+"path": "binance/1000BONKUSDT-20240211.parquet",
+"bytes": 48827,
+"sha256": "85fb9359d2a1f515bb5c3cd003f996c51b33c51618e46b04d12d29356cb19fc4"
+},
+{
+"path": "binance/ACEUSDT-20251205.parquet",
+"bytes": 34365,
+"sha256": "bc240385f287def314a22aa71e827428772cfc167d8aeeb96c53a146edb0431c"
+},
+{
+"path": "binance/ACEUSDT-20251206.parquet",
+"bytes": 38250,
+"sha256": "9c64412790f0faf22538360f4d5ed1b9e292cb06b95bb81b9ff4609c8a91c32e"
+},
+{
+"path": "binance/AIOTUSDT-20251010.parquet",
+"bytes": 42140,
+"sha256": "bd5611ce3c742a6e8e323157eccaa1e9f3995f3802e356710a5a4e3e9d86fd6c"
+},
+{
+"path": "binance/AIOTUSDT-20251011.parquet",
+"bytes": 37072,
+"sha256": "1274ef2eb74db16bfd1152bc90541296b5381671f0051fe88889975d3bddea19"
+},
+{
+"path": "binance/AIOTUSDT-20251012.parquet",
+"bytes": 39587,
+"sha256": "25d95b3a990a222558f20adbac9c0f548d6ed0d631e859c0c06d0ab43c1003a9"
+},
+{
+"path": "binance/AIOUSDT-20251010.parquet",
+"bytes": 42179,
+"sha256": "0d7134b070f5091916d866bdd7d234d0d25dbf718e220eae78cb34414e34fe35"
+},
+{
+"path": "binance/AIOUSDT-20251011.parquet",
+"bytes": 44059,
+"sha256": "6941f91e16f3f8d2606cfa4e94568c193b9c09758c87cff994b6fc581f754165"
+},
+{
+"path": "binance/AIOUSDT-20251012.parquet",
+"bytes": 40255,
+"sha256": "267b01f411334314315004807516806bd057610e564a9192acff8b84c6ea0242"
+},
+{
+"path": "binance/ALGOUSDT-20251010.parquet",
+"bytes": 35109,
+"sha256": "f15d77012658512f5ba9c0013dae90f744956e36e9a182d3f400e72641181297"
+},
+{
+"path": "binance/ALGOUSDT-20251011.parquet",
+"bytes": 31099,
+"sha256": "a03de9ad644589c7910bf16dd297f8be4f065a346d28723a35fd7ec52198dacc"
+},
+{
+"path": "binance/ALICEUSDT-20210519.parquet",
+"bytes": 45099,
+"sha256": "efe8ec59ac88e9074d93105ac85d6bfa7c5b482038d00322c4a0a20398f21a0d"
+},
+{
+"path": "binance/ALICEUSDT-20210520.parquet",
+"bytes": 39567,
+"sha256": "ada7b855c5e38106876f427de0998ce912498841a1356f7b75daaeda9b24e9ac"
+},
+{
+"path": "binance/ALPHAUSDT-20210127.parquet",
+"bytes": 59926,
+"sha256": "8a552e23d8909d506861710db03c029f1230d59fde21409477ee526e34032bc5"
+},
+{
+"path": "binance/ALPHAUSDT-20210128.parquet",
+"bytes": 60509,
+"sha256": "9f1f9178ae07e29d096912cb01d09d4f4885f1ee4fcfe0582772394d7e8cb909"
+},
+{
+"path": "binance/ALPHAUSDT-20210129.parquet",
+"bytes": 60586,
+"sha256": "9b2b5a9e71254c06cb26f15104e0e35ac10d600fedabe2fc3390f861b2150299"
+},
+{
+"path": "binance/ALPHAUSDT-20210206.parquet",
+"bytes": 59624,
+"sha256": "f3fc93571d7d7da80365c6cdfd63fc7764e264004cfe8c895aa5195317c1c121"
+},
+{
+"path": "binance/ALPHAUSDT-20210207.parquet",
+"bytes": 60603,
+"sha256": "e8064617d1a87cc99bbf959c2247b05c45848e0f5d6b7e49baf64bdbb0e8c188"
+},
+{
+"path": "binance/ALPHAUSDT-20210519.parquet",
+"bytes": 52357,
+"sha256": "121271b8bec6d93003f70c98a0b444f8b3c3f10fc9cdd772a62d20712ff8c680"
+},
+{
+"path": "binance/ALPHAUSDT-20210520.parquet",
+"bytes": 47370,
+"sha256": "a851a0e608a2f089aa0c18fa123896966a327bd7567fc2fe5af1462082904f85"
+},
+{
+"path": "binance/ALPINEUSDT-20251010.parquet",
+"bytes": 42543,
+"sha256": "6ef3db3dcef53ddc2cab1ecfee484959792503ba2019dbf622bf2b26bda5e843"
+},
+{
+"path": "binance/ALPINEUSDT-20251011.parquet",
+"bytes": 45852,
+"sha256": "120dca335ab4742a48c4c43316e3213f11dd701a2e50377118015e544a8dac1e"
+},
+{
+"path": "binance/ALPINEUSDT-20251012.parquet",
+"bytes": 39628,
+"sha256": "05b7d5d513b54440007d1533f00654827e25b845f2be36151003b314395cf858"
+},
+{
+"path": "binance/ANCUSDT-20220512.parquet",
+"bytes": 46839,
+"sha256": "bc1f98e2acba0a486dd4010f78514cbfab30eaa41d53bbd515508a89767d1446"
+},
+{
+"path": "binance/ANCUSDT-20220513.parquet",
+"bytes": 12940,
+"sha256": "8102d0d4b3441ceb653cb4f9e3f6d549ea06945e9c04058f099dedc1e4773b1f"
+},
+{
+"path": "binance/ANKRUSDT-20210415.parquet",
+"bytes": 59808,
+"sha256": "37140a3580277078f5d6df9c396a86e44abf701f0813f2482c698c4c14275cec"
+},
+{
+"path": "binance/ANKRUSDT-20210416.parquet",
+"bytes": 61522,
+"sha256": "2c4f88da1f092a4822fdc209462db0b253d254a498c859be74d240cceac00743"
+},
+{
+"path": "binance/ANKRUSDT-20210503.parquet",
+"bytes": 41705,
+"sha256": "0a203621b0155cb228a268be4955464ffb654c358aa164f4a9936c4f79ce6186"
+},
+{
+"path": "binance/ANKRUSDT-20210504.parquet",
+"bytes": 47930,
+"sha256": "b77a9e48e9ca7ab6c4611bc59442e0b1b03d9dccafc62c2a4c497f9fe6eee8f5"
+},
+{
+"path": "binance/ANKRUSDT-20210519.parquet",
+"bytes": 55990,
+"sha256": "16c2aca9c6161111145b5a29fc0b04b773b2b3ab2ffe2a1fe7d299b265b0323d"
+},
+{
+"path": "binance/ANKRUSDT-20210520.parquet",
+"bytes": 52917,
+"sha256": "3495fa9b39f8b409bd77a3390baf146f99e15bb48d1ec577affc5d5f1738499c"
+},
+{
+"path": "binance/ANKRUSDT-20210521.parquet",
+"bytes": 52809,
+"sha256": "3e386d6b95466ed05bdd871fa6aee8306bb0a6342d68e93fa3410a1bab6557e1"
+},
+{
+"path": "binance/ARCUSDT-20250220.parquet",
+"bytes": 55721,
+"sha256": "6e004f8f0e32e486ea65d4c3920747a75fd3cf5777690cfd8f064d0ca5ad4748"
+},
+{
+"path": "binance/ARCUSDT-20250221.parquet",
+"bytes": 58266,
+"sha256": "f2a533b2afe1477f1573832e72747ee18b661728826a92e83ba30ed274662809"
+},
+{
+"path": "binance/ARCUSDT-20250512.parquet",
+"bytes": 48129,
+"sha256": "122e7fa196f28fe57c4633da1b967836c9baebfcb00cce2ee98fbc7be4728484"
+},
+{
+"path": "binance/ARCUSDT-20251010.parquet",
+"bytes": 33817,
+"sha256": "9f923ef4472c8681c27dca2537b59011ac756e6b9346ed3baadaa69f18f0fcae"
+},
+{
+"path": "binance/ARCUSDT-20251011.parquet",
+"bytes": 32429,
+"sha256": "ca99eeb9dbfd98fdf5606b65970961534294405762f97accf6403b8e4a4d19f1"
+},
+{
+"path": "binance/ARCUSDT-20251012.parquet",
+"bytes": 31045,
+"sha256": "64feb12dadbcc171a8811f14319aaeff2092ab6df5aba28ff0073acbaff23172"
+},
+{
+"path": "binance/ARIAUSDT-20251010.parquet",
+"bytes": 41587,
+"sha256": "1d53c06dc290dacc6b91ac6fb404595bdde45a10033ef19cc6c890edee3517cf"
+},
+{
+"path": "binance/ARIAUSDT-20251011.parquet",
+"bytes": 41664,
+"sha256": "7df5fc61558adc5aa17049e6511c0b399d977cb9999a0c03ece65bf92e8fce61"
+},
+{
+"path": "binance/ARIAUSDT-20251012.parquet",
+"bytes": 50546,
+"sha256": "98f5c111552eb3d15c44f757ce801de6a5d289edfe9983928b9872e6ceb64cda"
+},
+{
+"path": "binance/AVAAIUSDT-20251010.parquet",
+"bytes": 34642,
+"sha256": "d250b328edb8958e540d02a35b874422a433e891f9024a896c70f6727f7d30ee"
+},
+{
+"path": "binance/AVAAIUSDT-20251011.parquet",
+"bytes": 34851,
+"sha256": "c603abd6891dc2abe15aa7c03f52261e0739d068a539fbd750c6e774eccd71d1"
+},
+{
+"path": "binance/AVAAIUSDT-20251012.parquet",
+"bytes": 30662,
+"sha256": "c081793216ee5bd0049353f60f548d5e430e2542f320d3f179371dee6d1e4403"
+},
+{
+"path": "binance/AVNTUSDT-20251021.parquet",
+"bytes": 45054,
+"sha256": "290932a052afb7935c98fb135a68348615917f342b57e58205bffe5b8902f7ba"
+},
+{
+"path": "binance/BANDUSDT-20210504.parquet",
+"bytes": 55315,
+"sha256": "be0d0c88dc2347a22b20edb15c2169e9073af2d21db7898576920b228dafe04c"
+},
+{
+"path": "binance/BANDUSDT-20210505.parquet",
+"bytes": 53978,
+"sha256": "cfecf175c5e878556dfbef82fdf244223f5da6604ac93b5168bab97af1815336"
+},
+{
+"path": "binance/BANDUSDT-20210506.parquet",
+"bytes": 55385,
+"sha256": "be461985f0781be46d7f9caae33d49f9002484fb2c62c93d32b002a8e55f6262"
+},
+{
+"path": "binance/BANDUSDT-20210520.parquet",
+"bytes": 56555,
+"sha256": "5bbbc070fa5f2456a8a3b8a6d334b133f32ef577681078ced68548351c7c5ab4"
+},
+{
+"path": "binance/BANDUSDT-20210521.parquet",
+"bytes": 54806,
+"sha256": "835ca13722c2c20124fa0826ebdeed3d69b19930462dbfb5bff7544f795d9ae4"
+},
+{
+"path": "binance/BATUSDT-20210428.parquet",
+"bytes": 43887,
+"sha256": "9378d7fd362a5195cb79e7a6c516a6ba645c79d6d89a0ba8b4f3006cba2ee1c8"
+},
+{
+"path": "binance/BATUSDT-20210429.parquet",
+"bytes": 40102,
+"sha256": "d88a0d5fff26c6704a82ce42074af6d071a40a184f37192028a99fde8b16b2ea"
+},
+{
+"path": "binance/BATUSDT-20210430.parquet",
+"bytes": 43016,
+"sha256": "7db3246f9593a6fa194c16b8234d83e98f89b786be5b6d602126691ff58db97c"
+},
+{
+"path": "binance/BDXNUSDT-20251010.parquet",
+"bytes": 36331,
+"sha256": "bb05baec675bd0ccf504cd7b7861db38f3c5bafedf470b518935e956e0440a1d"
+},
+{
+"path": "binance/BDXNUSDT-20251011.parquet",
+"bytes": 35412,
+"sha256": "767dc20810d5e86d5d1ef45a0dea50547831b0350f6b3e26fc6b8bf0be241acd"
+},
+{
+"path": "binance/BDXNUSDT-20251012.parquet",
+"bytes": 33849,
+"sha256": "08d9ea12a3a95510545034ad20d83dfc414754461ab7067f4675d211c2c46a85"
+},
+{
+"path": "binance/BLESSUSDT-20251010.parquet",
+"bytes": 51506,
+"sha256": "881192bdb9270676560da2d5d00696b9cc9c212befb8f6c66c3d29e33693bd47"
+},
+{
+"path": "binance/BLESSUSDT-20251011.parquet",
+"bytes": 41601,
+"sha256": "dc8353f0a42f07124c60e8ae805b9928734295c7ab7d1e5ffeb674af02b147bc"
+},
+{
+"path": "binance/BLESSUSDT-20251012.parquet",
+"bytes": 41104,
+"sha256": "64f601b7653b7ccdff538b17db12a12d3aac1c585a0ab95a8a8676f71edd00e7"
+},
+{
+"path": "binance/BOMEUSDT-20251010.parquet",
+"bytes": 34847,
+"sha256": "4e9d60fcf98ae7799611f53db44969ea838d464355be368c2ac293f888465275"
+},
+{
+"path": "binance/BOMEUSDT-20251011.parquet",
+"bytes": 30801,
+"sha256": "b4ba166a7ec9102c8f07059d9b1b4732009c7b435fe4bdd3b0c8388ce9d7e542"
+},
+{
+"path": "binance/BOMEUSDT-20251012.parquet",
+"bytes": 31183,
+"sha256": "7d418063cf615563d2573a45599051dade7865462627c1b299516e8aaf3aec8f"
+},
+{
+"path": "binance/BRUSDT-20251010.parquet",
+"bytes": 38508,
+"sha256": "b0993b1703b13ee9882559789816b7bd3bbf43e77583cfc31d1aede4e1f6a9db"
+},
+{
+"path": "binance/BRUSDT-20251011.parquet",
+"bytes": 37522,
+"sha256": "31ca9c49509134915bb51ecb36b9d57e5d453288294778702e237f4283539574"
+},
+{
+"path": "binance/BRUSDT-20251012.parquet",
+"bytes": 37108,
+"sha256": "9f40fad9fe4358520f138ca186617a1fb3d190361870123ef3d52082805d5d1e"
+},
+{
+"path": "binance/CATIUSDT-20241210.parquet",
+"bytes": 37419,
+"sha256": "d0570e88916cb101520950fca205fe132dfd34ae7142044c174a0b6669087358"
+},
+{
+"path": "binance/CHESSUSDT-20251010.parquet",
+"bytes": 40773,
+"sha256": "cef5375dfda4c80fe9f07ca90944580a4b2e52a7f838ad3879edeeb6933fd02b"
+},
+{
+"path": "binance/CHESSUSDT-20251011.parquet",
+"bytes": 36292,
+"sha256": "e2c58f3d762f06d89237a58987d2ada1e19d7dca5305f39da91442f21ee0f2c5"
+},
+{
+"path": "binance/CHESSUSDT-20251012.parquet",
+"bytes": 38489,
+"sha256": "548de66a2aec5ae9e26e3331286bf9975419f8d53c32a5a5bf03b0d93b8619e1"
+},
+{
+"path": "binance/CHRUSDT-20210513.parquet",
+"bytes": 42049,
+"sha256": "3c481029db15dd05091f92c6b411426ac88c251d5de4c4fd938a013df39e8d4c"
+},
+{
+"path": "binance/CHRUSDT-20210514.parquet",
+"bytes": 37250,
+"sha256": "8b0300d9c91154742e270b970b61d20826bb1a1b69a1b4d20626f91754b92aac"
+},
+{
+"path": "binance/CHRUSDT-20210519.parquet",
+"bytes": 42985,
+"sha256": "80f84dcf50f6a17c90b8b27adf4307783155b2e2794ae918027ec3159da767e0"
+},
+{
+"path": "binance/CHRUSDT-20210520.parquet",
+"bytes": 39806,
+"sha256": "ed560b94be20c53af162bb878bfeb5486d1475b7c6b1e122e0435504f236cfe2"
+},
+{
+"path": "binance/COCOSUSDT-20230520.parquet",
+"bytes": 28816,
+"sha256": "1ceafac6e845f7efe8146a324ec2a534964473a093bf83d078167d2db11fa859"
+},
+{
+"path": "binance/COCOSUSDT-20230521.parquet",
+"bytes": 27862,
+"sha256": "46eb0eff6d6c4f93e67d1746a4202417994e41bef5aac71218c52eb6a41e38a7"
+},
+{
+"path": "binance/COCOSUSDT-20230522.parquet",
+"bytes": 29735,
+"sha256": "eb8536296018004c7192a578bb14f175ae20d3d461aeb1eadb6eb1b8424ff3e3"
+},
+{
+"path": "binance/COCOSUSDT-20230523.parquet",
+"bytes": 26887,
+"sha256": "3fceb6bc59880d7e7ae34150e0f879aedf4d9dc5e63c7e10795e69f04b5c96b6"
+},
+{
+"path": "binance/COSUSDT-20251010.parquet",
+"bytes": 35403,
+"sha256": "421a1870b04b5f89204b1176fbcc873ab58d372c36aedfbff0eab482149049f3"
+},
+{
+"path": "binance/COSUSDT-20251011.parquet",
+"bytes": 31499,
+"sha256": "908340e6e0cab14c80fd653482e9cf98a8e0ccabf5ba45290c6019f929bc23fd"
+},
+{
+"path": "binance/COSUSDT-20251012.parquet",
+"bytes": 31819,
+"sha256": "08c149a557b44140ba70fe32cd62f45a5b009040851b022a9a5ed2c97e53e7d4"
+},
+{
+"path": "binance/COTIUSDT-20210927.parquet",
+"bytes": 58863,
+"sha256": "00a980bd0e2731fb75325d287782d21bab30393610e8e98dbc2d8064ec53d443"
+},
+{
+"path": "binance/COTIUSDT-20210928.parquet",
+"bytes": 58191,
+"sha256": "edc5f4437b8bde6968c0e07b2c5ef3b0ea967e0f6c46e905147b2601b5aa895c"
+},
+{
+"path": "binance/COTIUSDT-20210929.parquet",
+"bytes": 58824,
+"sha256": "b092ab3df15cf42c9d6cfcf4eecaaa73751c1791d36d6016b4db759132ee9737"
+},
+{
+"path": "binance/COTIUSDT-20251010.parquet",
+"bytes": 38772,
+"sha256": "18936a5c546b5cdb840d8ad187bff788d208ab7b30f24427c8c22fc3fa3c3adb"
+},
+{
+"path": "binance/COTIUSDT-20251011.parquet",
+"bytes": 34798,
+"sha256": "5ed5f3b6be4874ec62dd91d3bb040392fa8d788d0f250f96aefefd326a8ef757"
+},
+{
+"path": "binance/COTIUSDT-20251012.parquet",
+"bytes": 34895,
+"sha256": "7b93cce86e104c1a055f01ae031eb090292880c321ec9b1ae2985db567793f3c"
+},
+{
+"path": "binance/CRVUSDT-20251010.parquet",
+"bytes": 29864,
+"sha256": "019727e7a87a4a792b016f5ffaad34ceeb51e5121daafa0d05f04a288a54ad3c"
+},
+{
+"path": "binance/CRVUSDT-20251011.parquet",
+"bytes": 28151,
+"sha256": "ad349607ec8cab51a49dec6e31ef205dc32e7827aa92342f7ec24bc4d6dc7fd7"
+},
+{
+"path": "binance/CUDISUSDT-20251104.parquet",
+"bytes": 41233,
+"sha256": "7fb413115eb1f1d061db7a37a8215e184e24010713a4d61bd0952849cb07031b"
+},
+{
+"path": "binance/CUDISUSDT-20251105.parquet",
+"bytes": 47916,
+"sha256": "dd8bb11dda62a520f16dff70ccadbc870b9bc811961201778bf3649d32465138"
+},
+{
+"path": "binance/CUDISUSDT-20251106.parquet",
+"bytes": 45188,
+"sha256": "3c751ff926b35aa756c36ec711358198c01436dfc046dc969fb03cc6ef574d96"
+},
+{
+"path": "binance/CVCUSDT-20210519.parquet",
+"bytes": 59509,
+"sha256": "110e154c69607eaac1007a4559d895ab8daec0786aad0c968af1d93ad55366e9"
+},
+{
+"path": "binance/CVCUSDT-20210520.parquet",
+"bytes": 59283,
+"sha256": "528ad5aeffe5724c128a3e78baf060baca17b50ea1daec0219809c4c55747d8c"
+},
+{
+"path": "binance/CVXUSDT-20251010.parquet",
+"bytes": 32798,
+"sha256": "e345f228e371e280b3fa8634396436f6179608e17a73ca194be5e5c2ee947785"
+},
+{
+"path": "binance/CVXUSDT-20251011.parquet",
+"bytes": 31769,
+"sha256": "9a26e20a8b5ed0e5a853c6cc5f5441602bc2aad399f0c5ba31971bdd179d067a"
+},
+{
+"path": "binance/DASHUSDT-20210213.parquet",
+"bytes": 44781,
+"sha256": "fa62327080d75ad7d377f6e81e149496e897531e1f1fa172d2accbbd827bb0a6"
+},
+{
+"path": "binance/DASHUSDT-20210214.parquet",
+"bytes": 42597,
+"sha256": "8e701a100f979c5409cc362176fcd93d1fea938078836597f3fe5ddef164a86f"
+},
+{
+"path": "binance/DASHUSDT-20210428.parquet",
+"bytes": 38213,
+"sha256": "5444559be71cc495bd1508149733886a605fe5eeaba8723fcae10b4b22ff924c"
+},
+{
+"path": "binance/DASHUSDT-20210429.parquet",
+"bytes": 37754,
+"sha256": "4cab8a19686483cb90d0091f6424190ff9972e64f5b018a78e0e44a7e280f155"
+},
+{
+"path": "binance/DASHUSDT-20210430.parquet",
+"bytes": 42009,
+"sha256": "93d50bbc4733ef9066799130af85c140a6643651b2856dee25013c5abedc6213"
+},
+{
+"path": "binance/DENTUSDT-20251010.parquet",
+"bytes": 30093,
+"sha256": "2968a71315a13f295793206d42262e386aa5f31bd868e20f5e69e28f628851e4"
+},
+{
+"path": "binance/DENTUSDT-20251011.parquet",
+"bytes": 27703,
+"sha256": "cbf03fd534240a61302b553f07d9e918ce33cc2ad5a4b78bc193ece0e161cf11"
+},
+{
+"path": "binance/DENTUSDT-20251012.parquet",
+"bytes": 28343,
+"sha256": "fec570b69e7fc430964def39b1400bbdaf6587e5ca9c91a616e6e7033f252584"
+},
+{
+"path": "binance/DMCUSDT-20251010.parquet",
+"bytes": 37034,
+"sha256": "b4603607102fa50cb7648e4b4e3640b7fd9624ce37d3247eed15dfe7de00035e"
+},
+{
+"path": "binance/DMCUSDT-20251011.parquet",
+"bytes": 32133,
+"sha256": "b23a65c2897254b7d88451b7b59fbb61cd947da619adb49ae4e7b887a81267cf"
+},
+{
+"path": "binance/DMCUSDT-20251012.parquet",
+"bytes": 36208,
+"sha256": "808af26a36f52f103877141d661b1c8fe2b3ca858ab1080ac4f0363559fd9465"
+},
+{
+"path": "binance/DOGEUSDT-20221029.parquet",
+"bytes": 54731,
+"sha256": "f08dc047b776800a3bb676b6f0ff9ac618205fbe3d84ed9da98161b9a68a8b7b"
+},
+{
+"path": "binance/DOGEUSDT-20221030.parquet",
+"bytes": 52464,
+"sha256": "99c7dce47ac456d6168920c924a9e94f44d8136bf89ef241f0d77a770eead4e4"
+},
+{
+"path": "binance/EDUUSDT-20251010.parquet",
+"bytes": 32766,
+"sha256": "8c5d0d8e7060c5a37cbe780d70c623aff13148fafd83559318fcd10665ad6ca8"
+},
+{
+"path": "binance/EDUUSDT-20251011.parquet",
+"bytes": 29520,
+"sha256": "8ea4d60f984ceef098582b7b2112dfe6611fcc914c22270735bfb70a89b1739e"
+},
+{
+"path": "binance/EDUUSDT-20251012.parquet",
+"bytes": 32624,
+"sha256": "7ba8717e1a3f7b09fa02242b33fd892cfa7d20805b5976b9a26b625fadaf7aaf"
+},
+{
+"path": "binance/EGLDUSDT-20210215.parquet",
+"bytes": 47901,
+"sha256": "e950ea2d8ea45f8b9bc1ac5e45032172075d0d0348a1cb7c722e9830bf7595c3"
+},
+{
+"path": "binance/EGLDUSDT-20210216.parquet",
+"bytes": 45799,
+"sha256": "5cf5b67bb75072faf3d8533b8fb0605325557b7775da26939b7d59c52d387cf2"
+},
+{
+"path": "binance/EGLDUSDT-20210429.parquet",
+"bytes": 43849,
+"sha256": "9858185741c0bc520681840ad29a8dc8b99168361c4dcb91c73c1ca507d50f0d"
+},
+{
+"path": "binance/EGLDUSDT-20210430.parquet",
+"bytes": 44097,
+"sha256": "41d31ac4b18005934b8c844b3cb2a8dd2909ec8d35811666ccd27a09c7d055a2"
+},
+{
+"path": "binance/ENJUSDT-20231018.parquet",
+"bytes": 27383,
+"sha256": "cdb9e10ba76a2bf77402cbb095eb6d8063de553a5bc2d3e94d1f64f286336914"
+},
+{
+"path": "binance/ENJUSDT-20231019.parquet",
+"bytes": 26799,
+"sha256": "db8f44b2282a34b7f6ceb05eca0cdd75730a07ab57cde8da3c82d36657713302"
+},
+{
+"path": "binance/ENJUSDT-20231020.parquet",
+"bytes": 26280,
+"sha256": "c7da6a2f1ede40513dcfcbd0fb21a7926c2f178e23db76f468191f1292b889d7"
+},
+{
+"path": "binance/ENJUSDT-20231021.parquet",
+"bytes": 27189,
+"sha256": "081ac037b0dba236fe3c4350bbb0a295b330fb5cc02c875cc0c6cd2ebe22616f"
+},
+{
+"path": "binance/ENJUSDT-20231022.parquet",
+"bytes": 27604,
+"sha256": "e7a7baaf2c35c85bf21f1b6b1e0bc9e3af2a0e52b7add8aa0190c849dcfb210a"
+},
+{
+"path": "binance/FARTCOINUSDT-20251010.parquet",
+"bytes": 43112,
+"sha256": "ef4e93656e54de2bc252bdb0580973338bb7485757e2f38f721c99692d064f7e"
+},
+{
+"path": "binance/FARTCOINUSDT-20251011.parquet",
+"bytes": 40216,
+"sha256": "229afd83caa67cdb0785d025dc7ee7457a0d6f9c10101ed7e4da74d7932ac5f5"
+},
+{
+"path": "binance/FARTCOINUSDT-20251012.parquet",
+"bytes": 41048,
+"sha256": "2a41a939a5eb9b32ef1c34cf80c7cb5646ca8c5fe0661cea8de3617ae9218f16"
+},
+{
+"path": "binance/FETUSDT-20251010.parquet",
+"bytes": 37817,
+"sha256": "b4d42723a254d12373c4b0569804fc18e0df8f11d76fda91c46510ea25691f6d"
+},
+{
+"path": "binance/FETUSDT-20251011.parquet",
+"bytes": 39462,
+"sha256": "8e2ca9f8a8c64db25bf0a9ace4b39c84e799dd05e15fc073c3d3454ecc825822"
+},
+{
+"path": "binance/FISUSDT-20251010.parquet",
+"bytes": 41911,
+"sha256": "686dd34672c90210d58ea7d74e35a7eca4b2a65c45ac3ce416502ee96f969e90"
+},
+{
+"path": "binance/FISUSDT-20251011.parquet",
+"bytes": 38587,
+"sha256": "2008a01d9c4f6fe42fdb8dc518fe5c0d564b10b830c5b097a2d847ec597bd854"
+},
+{
+"path": "binance/FISUSDT-20251012.parquet",
+"bytes": 40881,
+"sha256": "9bd87e4528affcc39a03f264055c85ad26f877053fe9eb9426dfbc4763d50959"
+},
+{
+"path": "binance/FLOWUSDT-20251229.parquet",
+"bytes": 25236,
+"sha256": "2b7c24587f8add03c6f91538c7e70116d0b49f2b1373ce571ec16df8b3d074b1"
+},
+{
+"path": "binance/FLOWUSDT-20251230.parquet",
+"bytes": 24446,
+"sha256": "83526de07ea50de52b5c7a3980ba73d0bb2ce7391019beddccdbd70596164cd3"
+},
+{
+"path": "binance/FLOWUSDT-20260207.parquet",
+"bytes": 35519,
+"sha256": "8c98131273fc863da2c3c74fb29f96ad4343295466f2bb1d476cc7b63299f0b5"
+},
+{
+"path": "binance/FLOWUSDT-20260208.parquet",
+"bytes": 31097,
+"sha256": "c607999701c9350bbc196241f193b04286ee9ac3ae8d37e72d8597523f07d11d"
+},
+{
+"path": "binance/FUSDT-20251010.parquet",
+"bytes": 43305,
+"sha256": "9720997cd1673b9bc5c5ed91e24ac6db444ac228acd9f438ed041910fe25ab45"
+},
+{
+"path": "binance/FUSDT-20251011.parquet",
+"bytes": 41133,
+"sha256": "92c63e0c9c28816a39d79297266d77a7c258aaf81c422c7a0288ff7f69a8fdae"
+},
+{
+"path": "binance/FUSDT-20251012.parquet",
+"bytes": 43744,
+"sha256": "987fd9db966a90dcfbd147270fc4ab7c5a1a113eabdd10bddba9a1060379b2f1"
+},
+{
+"path": "binance/GMXUSDT-20251010.parquet",
+"bytes": 40121,
+"sha256": "6b00caa6a7b6e4b14746b6ffda9e9640ce48eab018df9597e7518b170fc4c331"
+},
+{
+"path": "binance/GMXUSDT-20251011.parquet",
+"bytes": 39101,
+"sha256": "a05405d48104df7f46d8bec926f6a23869ee12e034dc0259009f01a34301aeeb"
+},
+{
+"path": "binance/GMXUSDT-20251012.parquet",
+"bytes": 38790,
+"sha256": "bcf5a04000c4f6e4713b7a1642a7ca3f40f54adad023961d43f2361bae31f91e"
+},
+{
+"path": "binance/GRIFFAINUSDT-20251010.parquet",
+"bytes": 37631,
+"sha256": "64f5ba5d511d29f90c36724c01cf292533c0477b9c8fd9ffd13c576e059cb422"
+},
+{
+"path": "binance/GRIFFAINUSDT-20251011.parquet",
+"bytes": 37897,
+"sha256": "a144a73e1d7a02eca158556405a18ed1141b2c455d621291ad29a3363c171702"
+},
+{
+"path": "binance/GRIFFAINUSDT-20251012.parquet",
+"bytes": 35881,
+"sha256": "b4685d578c05996476e87d147bb382c7621aa77eb39b690ba245cf15a99f1817"
+},
+{
+"path": "binance/HBARUSDT-20210502.parquet",
+"bytes": 55566,
+"sha256": "f498ee3f241ae1794fbbce541dbb1c7b600dd9282215b4f934780845431eefc9"
+},
+{
+"path": "binance/HBARUSDT-20210503.parquet",
+"bytes": 49099,
+"sha256": "ecc1aa4c837f41134500ddd51a29297f43cf71a2d65867d13953ddfc01b180f6"
+},
+{
+"path": "binance/HEIUSDT-20251010.parquet",
+"bytes": 35789,
+"sha256": "684c5907fb0780bd805bbe39132cd6d3b77aabbe8a7d56dc664f8b0e3e24be71"
+},
+{
+"path": "binance/HEIUSDT-20251011.parquet",
+"bytes": 33913,
+"sha256": "44ab29d615d9e78e7b37e268d463f8430356178ae9d2b72b44cd2aaa36296564"
+},
+{
+"path": "binance/HEIUSDT-20251012.parquet",
+"bytes": 34231,
+"sha256": "43ef83a149fac1de75933fc313dfad1103f0e6510501b7a5093ff455e59073ab"
+},
+{
+"path": "binance/HIGHUSDT-20251010.parquet",
+"bytes": 36475,
+"sha256": "002131565aea77975be21ce1e46e16fc92b38c7bb56f7290106cfe0a984db9c4"
+},
+{
+"path": "binance/HIGHUSDT-20251011.parquet",
+"bytes": 33464,
+"sha256": "461fd4a50774dc59c2e9e340dbe24b14733cf50e177a26236f612174f894b0a9"
+},
+{
+"path": "binance/HIGHUSDT-20251012.parquet",
+"bytes": 35114,
+"sha256": "394c89ddde0280ffaf71d562887e3cc4a2ca292a9aa49d3615eb9551d1bb3283"
+},
+{
+"path": "binance/HIPPOUSDT-20251106.parquet",
+"bytes": 42449,
+"sha256": "96150222d1a9389b185bd561964154131abcbed5bee8cba7a997cfa92f7dd3e5"
+},
+{
+"path": "binance/HIPPOUSDT-20251107.parquet",
+"bytes": 51362,
+"sha256": "6af9355892c9696f8f652fc9807dbdedcff06f94181a91a5e68768f9cccb3cff"
+},
+{
+"path": "binance/HIPPOUSDT-20251108.parquet",
+"bytes": 44898,
+"sha256": "ba58d6f27578d3b0560e7ce8cd38dc529163fa8aa2307ab3d0567cebfc176b78"
+},
+{
+"path": "binance/ICPUSDT-20210519.parquet",
+"bytes": 43454,
+"sha256": "61e88dd59839e8a20c8c6d353e1a9cca37b664356b122ac479b1af578657b609"
+},
+{
+"path": "binance/IDOLUSDT-20251010.parquet",
+"bytes": 33758,
+"sha256": "e44bf6501dfc35452043fd3bcb5270f8788edef8d2d7d052ccd61f4c710e2b6f"
+},
+{
+"path": "binance/IDOLUSDT-20251011.parquet",
+"bytes": 33869,
+"sha256": "be0d8cacdffd126752652efd59fdc4be920b5983070e4e31c8646d990383ff3a"
+},
+{
+"path": "binance/IDOLUSDT-20251012.parquet",
+"bytes": 31617,
+"sha256": "f1da8e8045ec4f8a00467fc6e6e281547016f7e38e99ff74f5cccd092cd06fee"
+},
+{
+"path": "binance/ILVUSDT-20251010.parquet",
+"bytes": 42499,
+"sha256": "307a4cda6365a39141c849b1f6db094019f96c11f82956e0db6fb89f5d7fdc1c"
+},
+{
+"path": "binance/ILVUSDT-20251011.parquet",
+"bytes": 37143,
+"sha256": "9f923168e23c8f770487c4352578a8b929894b0d336f14f60124d6608f440af5"
+},
+{
+"path": "binance/ILVUSDT-20251012.parquet",
+"bytes": 37974,
+"sha256": "8f4e3c05ed9b2f5ff40b2502d95759dcbae850ef2c0dbe1002d214b1d3224f33"
+},
+{
+"path": "binance/IMXUSDT-20251010.parquet",
+"bytes": 40589,
+"sha256": "24d44ebce4c9bee8fbe5a7567197086e350613264619d4c2f480d37977f547d3"
+},
+{
+"path": "binance/IMXUSDT-20251011.parquet",
+"bytes": 37061,
+"sha256": "9aa9bb3a50f7af615a501425f9da6d84eef526290a38a80022f0f5a3af50a6a7"
+},
+{
+"path": "binance/INITUSDT-20251010.parquet",
+"bytes": 37121,
+"sha256": "b252995053085ddd20d393d3533e121f6bdcbcf6da2126dff768ef12f5c71117"
+},
+{
+"path": "binance/INITUSDT-20251011.parquet",
+"bytes": 31406,
+"sha256": "e76e933b9e18c7e0f940caa2d092ae62d1712bac7807dfd18a7ef9aa7d614962"
+},
+{
+"path": "binance/INITUSDT-20251012.parquet",
+"bytes": 31286,
+"sha256": "d23bbde0eb7098815f8df626734eb1095f2c4bb236af3d5b565738c1f9c57ca8"
+},
+{
+"path": "binance/INJUSDT-20240110.parquet",
+"bytes": 44888,
+"sha256": "416ad99bfa0edb3972190dd952d5c5c6629476b31ede39fa0c7dc56613a904b1"
+},
+{
+"path": "binance/JTOUSDT-20251010.parquet",
+"bytes": 41843,
+"sha256": "d4788c7816502c655ee1e7169cfd84bca8716fd1aa013b9daf31f1967cdb8528"
+},
+{
+"path": "binance/JTOUSDT-20251011.parquet",
+"bytes": 41599,
+"sha256": "f6535c52bd22878568003854fb55a26dea2c47f91c426b19fb003b07ad71545b"
+},
+{
+"path": "binance/KAVAUSDT-20210428.parquet",
+"bytes": 51055,
+"sha256": "ef5494020c69bf71ce05cf2283291027fd99d829253126af82609332ed27fbdb"
+},
+{
+"path": "binance/KAVAUSDT-20210429.parquet",
+"bytes": 51449,
+"sha256": "e93ed4d025c7a356c34fa767eb21f143cdb575714b3cd866e0a60135f0b2ac58"
+},
+{
+"path": "binance/KAVAUSDT-20210430.parquet",
+"bytes": 53113,
+"sha256": "680c100738eb30240e6312ec76fa990985d75cf7b9116c5067f8409c67bb31b4"
+},
+{
+"path": "binance/KAVAUSDT-20241220.parquet",
+"bytes": 38716,
+"sha256": "06b46e04354deef7af755bad10d8e7806911ca9fe54b6777823897f36cc07b8b"
+},
+{
+"path": "binance/KAVAUSDT-20251010.parquet",
+"bytes": 33513,
+"sha256": "3fbc5586eb0b8db95cd2126280f98587e6a81790699a7549877ef337e371480c"
+},
+{
+"path": "binance/KAVAUSDT-20251011.parquet",
+"bytes": 34930,
+"sha256": "bc8b58e9148546b33265b45a6dd31954f0653c1a9846307cbcd81503e34f2722"
+},
+{
+"path": "binance/KAVAUSDT-20251012.parquet",
+"bytes": 31232,
+"sha256": "80f72652772b24495b6f640381d9134113f9d0e37e349b689dcd2559da86b1d5"
+},
+{
+"path": "binance/KEEPUSDT-20220122.parquet",
+"bytes": 40182,
+"sha256": "2e505dc59772a4496357d48c7e3df66f953f18e304e3be1380cab8edfebfcc3f"
+},
+{
+"path": "binance/KEEPUSDT-20220123.parquet",
+"bytes": 34918,
+"sha256": "e94668d05afe90d5d1055096ffdbab6f7dc2ad06b649c7b6c7570cc2812a3244"
+},
+{
+"path": "binance/KEEPUSDT-20220124.parquet",
+"bytes": 40408,
+"sha256": "414ef5aa675ed68d6c9a7e5324b6b63f09321a04fc08b31987379d161e3a6308"
+},
+{
+"path": "binance/KNCUSDT-20251010.parquet",
+"bytes": 33286,
+"sha256": "32301c787acc519f01d07adabdbefa969f2c8cfe10ce143207c967280f867250"
+},
+{
+"path": "binance/KNCUSDT-20251011.parquet",
+"bytes": 29902,
+"sha256": "0e23b0b313cdb06fd1f3ca61d08e49ab115e8781b822fc920e4adcb65b3d35c8"
+},
+{
+"path": "binance/KNCUSDT-20251012.parquet",
+"bytes": 30947,
+"sha256": "2d0e5450a12287ee5a2e70a4e4bb3162cb6c18a98e8ebb4a71f3461483c327c5"
+},
+{
+"path": "binance/KSMUSDT-20210325.parquet",
+"bytes": 46830,
+"sha256": "85298f27f74dc897d72ef290079f0dbf0314587a00bec04ded684d75ef39abab"
+},
+{
+"path": "binance/KSMUSDT-20210326.parquet",
+"bytes": 45162,
+"sha256": "be3adce8af49225c1d9ee12f4c6975269d33ad225d614546757f8e36bf27683b"
+},
+{
+"path": "binance/KSMUSDT-20210424.parquet",
+"bytes": 44871,
+"sha256": "6c82e03990b89ed8b2de4ff61f856beaf72ac453b841941e99623be777bbf162"
+},
+{
+"path": "binance/KSMUSDT-20210425.parquet",
+"bytes": 45077,
+"sha256": "c4cb80c5c30570b304ecdafd63632f411a7cd62d44775d369c7966ec73d7a83e"
+},
+{
+"path": "binance/KSMUSDT-20210519.parquet",
+"bytes": 44292,
+"sha256": "8b1778de94026b4c8e143a1ab6eac7e74bbe64230a2840b91af18bebe8a94dc9"
+},
+{
+"path": "binance/KSMUSDT-20210520.parquet",
+"bytes": 43036,
+"sha256": "1f5a3b6de05c5c736629014ab4c048656eba690582b9344e167d5e01d01143ee"
+},
+{
+"path": "binance/LITUSDT-20211020.parquet",
+"bytes": 32141,
+"sha256": "0d1033035479679b14b16beaefa3030713d401d34d436a8defdbbfd1ea5516f1"
+},
+{
+"path": "binance/LITUSDT-20211021.parquet",
+"bytes": 32048,
+"sha256": "8f7c4f24da5bdece7d058a10210cb84971989410ef1d662550d0b1b87d3084ee"
+},
+{
+"path": "binance/LPTUSDT-20250530.parquet",
+"bytes": 45648,
+"sha256": "66233eda8f679b21a4ebc99045daeab3e108a8c2a84c594d290e19b5a781878c"
+},
+{
+"path": "binance/LPTUSDT-20250531.parquet",
+"bytes": 44803,
+"sha256": "e60be466ade152bc5209f6b6d1ef3ef1329b6c5466282696b284a66d46825a8e"
+},
+{
+"path": "binance/LPTUSDT-20250629.parquet",
+"bytes": 34550,
+"sha256": "bd6977311f99423f74858e764f8ed02ccb9b9fab600a6d74d87bb0c974b66468"
+},
+{
+"path": "binance/LPTUSDT-20250630.parquet",
+"bytes": 33116,
+"sha256": "8682883c11922ab843c83d9570326bf173c3e8c530c645acd29ea3a5772085b8"
+},
+{
+"path": "binance/LPTUSDT-20251010.parquet",
+"bytes": 36877,
+"sha256": "749fc8a001c35839d1beefc5ba977a9aa9758531d59727b2662c32bf81dcd2e2"
+},
+{
+"path": "binance/LPTUSDT-20251011.parquet",
+"bytes": 32137,
+"sha256": "f8bdee5570c36879110f78fb69b8b66cddb13ff2667c920562687a0e2b60e73f"
+},
+{
+"path": "binance/LUNAUSDT-20220511.parquet",
+"bytes": 51102,
+"sha256": "bfee5a9fd816bbf2a30b37b7da9c5d82e5ed43593e54eec6a2252321d9d75abd"
+},
+{
+"path": "binance/LUNAUSDT-20220512.parquet",
+"bytes": 37260,
+"sha256": "d90d6cc93f808d1750dc9742903f9080f6d5a165ba959bea7d491fed8c5ccf0f"
+},
+{
+"path": "binance/LUNAUSDT-20220513.parquet",
+"bytes": 5854,
+"sha256": "17b8475de14f48a8d0ea2d6c01cfd419addae9fa930317f7b46af1d60d330e93"
+},
+{
+"path": "binance/MERLUSDT-20251010.parquet",
+"bytes": 46947,
+"sha256": "7fa6548738cbcda355f4c7eb730338b6a60d2783d22bc7a28126eaa266f44b1b"
+},
+{
+"path": "binance/MERLUSDT-20251011.parquet",
+"bytes": 56544,
+"sha256": "2f1858bf0224f6f49c421bbfd73dd38ed3fc5f1e152051c93a33dad6b52fd430"
+},
+{
+"path": "binance/MERLUSDT-20251012.parquet",
+"bytes": 53000,
+"sha256": "2a6f77ab8c071f64082ba573b6635c6632fb82fa5276060fd396ca87dd898145"
+},
+{
+"path": "binance/MERLUSDT-20251108.parquet",
+"bytes": 57026,
+"sha256": "b4e1f33f841aef799fd30b0f50fa7bfaf97049af6435fee72ff4188821cba137"
+},
+{
+"path": "binance/MERLUSDT-20251109.parquet",
+"bytes": 56795,
+"sha256": "40f5bec130b99b1faf0d219e346ddba357d75137ab7c4bc28242617d312f3c3c"
+},
+{
+"path": "binance/MERLUSDT-20251126.parquet",
+"bytes": 60238,
+"sha256": "c0802254c711a33c83bf488a1024acab47ce639e5d2a43f7d47a6da32d9567d5"
+},
+{
+"path": "binance/MERLUSDT-20251127.parquet",
+"bytes": 58343,
+"sha256": "866bf624666f7b82bf4061157c410f7586f8b9135e53e6abbfb2a87e215aefd5"
+},
+{
+"path": "binance/MOVRUSDT-20251010.parquet",
+"bytes": 34283,
+"sha256": "fbff3396296d2a8121d50e2b53c3a6ce3cbf85eadb35d81a04f586bd02554a40"
+},
+{
+"path": "binance/MOVRUSDT-20251011.parquet",
+"bytes": 32952,
+"sha256": "03d74a34b7c908cc4a74217e5ddf05eaf3393133b2be721e68bf70a9782713fb"
+},
+{
+"path": "binance/MOVRUSDT-20251012.parquet",
+"bytes": 32266,
+"sha256": "00eff586ec793ffb1061ba89fe61122b5b0c753f34dc645c2919b1f49ff0a57e"
+},
+{
+"path": "binance/MYROUSDT-20251010.parquet",
+"bytes": 33974,
+"sha256": "5d072a74971030a5f468eaf61a11cf72551ef321eaa48891c2bdc74fd441d0eb"
+},
+{
+"path": "binance/MYROUSDT-20251011.parquet",
+"bytes": 33506,
+"sha256": "dbe4289515fc515e78b714c92e4bfc46d1b10f51b8d9a40a044fb5cde67e879f"
+},
+{
+"path": "binance/MYROUSDT-20251012.parquet",
+"bytes": 31948,
+"sha256": "fa7723aa957e763c4b8651d18e91277ba084ff862ebdc885564fa1961c3b6854"
+},
+{
+"path": "binance/NAORISUSDT-20251010.parquet",
+"bytes": 46172,
+"sha256": "04d2a8e9d52421a831cc641c739c5301f4221c3eba35ee95c341537f3afc4f26"
+},
+{
+"path": "binance/NAORISUSDT-20251011.parquet",
+"bytes": 47673,
+"sha256": "3244ce60b6ee375a40bde60e332f7a5c6244d7d99d135d36941dd00ad6f88413"
+},
+{
+"path": "binance/NAORISUSDT-20251012.parquet",
+"bytes": 53845,
+"sha256": "bf203f15f453933318e3234c823895d33797fa6b10b2a9a87a4ad1c49b3c6556"
+},
+{
+"path": "binance/NEARUSDT-20210213.parquet",
+"bytes": 51226,
+"sha256": "33c954bce6329bb3c9beee5c420eb763a9a2b471dab1058bded6b5d3fcb4423b"
+},
+{
+"path": "binance/NEARUSDT-20210214.parquet",
+"bytes": 50198,
+"sha256": "811b87db1843a7ce87f27aac25ad80f3ccfd3ccc703d78f5021d37deb1b2d5d9"
+},
+{
+"path": "binance/NEARUSDT-20210216.parquet",
+"bytes": 51973,
+"sha256": "e1040108c7171634633cd2ab3736acdd84c7a2d2ccbc0f706010f77a76b41ea7"
+},
+{
+"path": "binance/NEARUSDT-20210217.parquet",
+"bytes": 49911,
+"sha256": "51b2c26205f37f9bda6805bd62a5f5ea33898ef07b4e4c0d7f9856a369400182"
+},
+{
+"path": "binance/NEARUSDT-20210218.parquet",
+"bytes": 49822,
+"sha256": "70fd350da49ca996267dd21f5e094b97a22c954930d676bd67072772a66615d5"
+},
+{
+"path": "binance/NEARUSDT-20210519.parquet",
+"bytes": 57988,
+"sha256": "e95d2ab60e63ad7f05cab54f239c024664b2157d686950d0c4d3c67746b899b6"
+},
+{
+"path": "binance/NEARUSDT-20210520.parquet",
+"bytes": 51121,
+"sha256": "751006c005d6a4c2b09439e43b65efd69ff28a5ad9103a4af188edd1ecbe2714"
+},
+{
+"path": "binance/NFPUSDT-20251010.parquet",
+"bytes": 41138,
+"sha256": "124d88afa8e45e6d032f9573637eab0bcc1e317a54a6a415d81a8aad4ad3d6c8"
+},
+{
+"path": "binance/NFPUSDT-20251011.parquet",
+"bytes": 42124,
+"sha256": "82ea6cfe44a69b54d8ca59ccde5af6ea7f03b70ccd0a76287f9f61cfb912b407"
+},
+{
+"path": "binance/NFPUSDT-20251012.parquet",
+"bytes": 37746,
+"sha256": "96b4a6c1c9092191b71a99809545cf0a7b8c4145acdb51603d7c2d367d0cb14e"
+},
+{
+"path": "binance/NKNUSDT-20210423.parquet",
+"bytes": 59087,
+"sha256": "7ac04242d5c74ebb9e0692953b6cafd1a5a6750384a0a482ea9a4d723c97c1cb"
+},
+{
+"path": "binance/NKNUSDT-20210424.parquet",
+"bytes": 55196,
+"sha256": "84790a95ce56484599d66dcaa84827575bcca603368316457a106eac62754a29"
+},
+{
+"path": "binance/NKNUSDT-20210519.parquet",
+"bytes": 59604,
+"sha256": "bb2b6c978dffd84737a7ce3b87cc37c7778018b71883803edd9229fdcc9a53ec"
+},
+{
+"path": "binance/NKNUSDT-20210520.parquet",
+"bytes": 58805,
+"sha256": "d698da4b64217c38143222853b6790e95a1716c8afc308b3d15d3ca279feae53"
+},
+{
+"path": "binance/NTRNUSDT-20251010.parquet",
+"bytes": 41377,
+"sha256": "792e6c596922dd0cb25bd4614506315fd38ead9a339acaecdd004e0d524de544"
+},
+{
+"path": "binance/NTRNUSDT-20251011.parquet",
+"bytes": 37661,
+"sha256": "496aedb506c358e588a5351f7c9f31beec6fde896bfa795d3176d5d1bf93b2a5"
+},
+{
+"path": "binance/NTRNUSDT-20251012.parquet",
+"bytes": 38258,
+"sha256": "c45d5cb1e1428814ec00b1db5abd4560f096ddeaa3914b303ffe61a4caeb9c94"
+},
+{
+"path": "binance/OGNUSDT-20210519.parquet",
+"bytes": 50334,
+"sha256": "053f48610cae3da19673b979e76b6f6b9b58b98e3a41c2a21f4d457425c1ca38"
+},
+{
+"path": "binance/OGNUSDT-20210520.parquet",
+"bytes": 44355,
+"sha256": "1c796f2e95c71059200ef17136fa1c53feb829e3cb3eaf87738027747db29f87"
+},
+{
+"path": "binance/OGNUSDT-20220313.parquet",
+"bytes": 34764,
+"sha256": "2527743c824dab591c32bb56bf6e8a15b5f7117fe2e00537b2f509eccab3a82b"
+},
+{
+"path": "binance/OGNUSDT-20220314.parquet",
+"bytes": 40549,
+"sha256": "159889f84c134a43b06b65da40fb2343022cfe2677f4f07fa8cf5b06e24b0805"
+},
+{
+"path": "binance/OGNUSDT-20220315.parquet",
+"bytes": 41367,
+"sha256": "22f3e022d26403efbafbddeff0da42a7ef23e943613c98319c3e9daa4c483393"
+},
+{
+"path": "binance/OMGUSDT-20210222.parquet",
+"bytes": 55077,
+"sha256": "e685c16a25edc14129b8e70ac66510acb3f20750106f65624728357cd9a4c911"
+},
+{
+"path": "binance/OMGUSDT-20210223.parquet",
+"bytes": 53785,
+"sha256": "0fcb4d5a58c49ff04ef5672caaf35cb522e5ac3484d71ce4f5380464a195a144"
+},
+{
+"path": "binance/OMGUSDT-20210301.parquet",
+"bytes": 54984,
+"sha256": "75aeda64a8a921c405a022f98b461162210d79926cea7a376a502ac5b9f92e34"
+},
+{
+"path": "binance/OMGUSDT-20210302.parquet",
+"bytes": 49737,
+"sha256": "ead0b994182c90c8bb46da6ca66e842436c2f39d54c0d356ff3c08e82dec9440"
+},
+{
+"path": "binance/OMGUSDT-20210303.parquet",
+"bytes": 48950,
+"sha256": "2091f147d503739bd15b4752e583377a760283b60b7f39b1a815a76f64f7b586"
+},
+{
+"path": "binance/OMGUSDT-20210608.parquet",
+"bytes": 54690,
+"sha256": "baa1b9aa598353c3857c30c9489ed6437d920a7b5820c7918de3edee59f6e731"
+},
+{
+"path": "binance/OMGUSDT-20210609.parquet",
+"bytes": 54564,
+"sha256": "ac060fcaba88beaa981f764b28c175c56bb958bffaba86c90607f7e8ab00ce15"
+},
+{
+"path": "binance/OMGUSDT-20210612.parquet",
+"bytes": 51126,
+"sha256": "8199f916319a3d171a8f1cff41c87f32082baefe2c103921e1ba1ee301a16f02"
+},
+{
+"path": "binance/OMGUSDT-20210613.parquet",
+"bytes": 50725,
+"sha256": "da23c0f398e9a12f3f3a6b4b0ffe07783347159ad22d23d0fc5d4652ff44b290"
+},
+{
+"path": "binance/OMGUSDT-20211108.parquet",
+"bytes": 55202,
+"sha256": "e5e486e59664a345a556412f7fd453d9736815fad19c565c5fe4f5b14d0b4e4b"
+},
+{
+"path": "binance/OMGUSDT-20211109.parquet",
+"bytes": 53590,
+"sha256": "298daa11ec5bcca4e61247be3aaa22c9a964792e042c62aa61bdaa9b984a71aa"
+},
+{
+"path": "binance/OMGUSDT-20211110.parquet",
+"bytes": 53514,
+"sha256": "9a4b8c9ac135679a7bb8c709f74594d5598e3470c572dda6a8b4d0d625fe0af1"
+},
+{
+"path": "binance/OMGUSDT-20211111.parquet",
+"bytes": 54857,
+"sha256": "be96e239ab093488ddb9908da737466ddaf751dd46241f0acdf185a34e5e4d78"
+},
+{
+"path": "binance/OMGUSDT-20211112.parquet",
+"bytes": 52574,
+"sha256": "33a356be6e53f8720db11d189a516f8369b360f852f4b1eb1eb04b18b0d0d052"
+},
+{
+"path": "binance/OPUSDT-20251010.parquet",
+"bytes": 40923,
+"sha256": "ff62b80d95a5840fc4b2d2906e34e3057feddc556c0bc621b10b441c01b7ce50"
+},
+{
+"path": "binance/OPUSDT-20251011.parquet",
+"bytes": 37504,
+"sha256": "a2cc8168942a2762288a8a538d8a8c4a1b1f7ba1ca15a97fecc9a47dbb2e6be6"
+},
+{
+"path": "binance/ORCAUSDT-20251010.parquet",
+"bytes": 31306,
+"sha256": "14634e8d29f28b5f9798788a1c2d656d60c828e39791fa73d5c75905a4710b85"
+},
+{
+"path": "binance/ORCAUSDT-20251011.parquet",
+"bytes": 28758,
+"sha256": "0ab30b8fe02420216518510b4a928c09b30c9eb9cb42bf7315350fd20925dacb"
+},
+{
+"path": "binance/ORCAUSDT-20251012.parquet",
+"bytes": 28643,
+"sha256": "62688ce03deba67d919c18a84c94b32988b5ada6dd6afc6bb5c10f79887b0894"
+},
+{
+"path": "binance/PHBUSDT-20251010.parquet",
+"bytes": 41698,
+"sha256": "8b464807e6872e2b75dd8b7be9fc9ca833f66018c8a92fe96822ba408802f4b4"
+},
+{
+"path": "binance/PHBUSDT-20251011.parquet",
+"bytes": 35485,
+"sha256": "c4de9c939f173d16e98d911ec42595aaf1caba4c5b74e5b73f0ea1994068a47c"
+},
+{
+"path": "binance/PHBUSDT-20251012.parquet",
+"bytes": 37258,
+"sha256": "c284339ee4cf393da7e26a7fae62d1b5964e8a1d3533f58c03a13c2d07ae705b"
+},
+{
+"path": "binance/PIPPINUSDT-20251010.parquet",
+"bytes": 32729,
+"sha256": "e5879ca25e05702952a9b1228b716213ecde805a22f0272a9ceaa19ea1b11f33"
+},
+{
+"path": "binance/PIPPINUSDT-20251011.parquet",
+"bytes": 37407,
+"sha256": "dadc566dca822bb9f5103372af56391fdeb62aa75570c32a7818905740f526f5"
+},
+{
+"path": "binance/PIPPINUSDT-20251012.parquet",
+"bytes": 30139,
+"sha256": "968019f412f6873b6780d03250d76e199f5075227906b7120e2f08660936727e"
+},
+{
+"path": "binance/PIXELUSDT-20260311.parquet",
+"bytes": 57019,
+"sha256": "4a4b7648c4142435cb99f04b6f3fd5e4b286c93e6937b96a23dd803894fbae88"
+},
+{
+"path": "binance/PIXELUSDT-20260312.parquet",
+"bytes": 52732,
+"sha256": "802be094616f17186cd3338e7216de47b80daf7f8e604e0ff7f43b15b7a4ceec"
+},
+{
+"path": "binance/PORTALUSDT-20251010.parquet",
+"bytes": 38407,
+"sha256": "2c51acdc682102fe4509f75648008e91e2b07fd2edc2a3d301909fd21aa7db59"
+},
+{
+"path": "binance/PORTALUSDT-20251011.parquet",
+"bytes": 35228,
+"sha256": "babb94138f98900acd6e55dccfa3edb4a4ba3d9f31131dcfe26e0f9540da5e7f"
+},
+{
+"path": "binance/PORTALUSDT-20251012.parquet",
+"bytes": 37307,
+"sha256": "2a0b3974939a4951a0258e5a2ae4851b9c431ae167eb2c166e177457c3046b11"
+},
+{
+"path": "binance/PROMPTUSDT-20251010.parquet",
+"bytes": 30988,
+"sha256": "62778c3ca9d96381981937e5ccf70dc8855e63c07ea9b16e117d73ec15da7da2"
+},
+{
+"path": "binance/PROMPTUSDT-20251011.parquet",
+"bytes": 27985,
+"sha256": "e687e0d977be59b2819b5eb939c28968ce46bc2050668717923120c97d5a2605"
+},
+{
+"path": "binance/PROMPTUSDT-20251012.parquet",
+"bytes": 29068,
+"sha256": "a31cbec83962664e6fbbbe8cef5b5d9b78ffd9679e3ca18a24fd37f24ca502fc"
+},
+{
+"path": "binance/PUNDIXUSDT-20251010.parquet",
+"bytes": 32816,
+"sha256": "8d68a5722be0048cae31c92fb38ef91a630a0e55f3cc4393f523eed34fc0df17"
+},
+{
+"path": "binance/PUNDIXUSDT-20251011.parquet",
+"bytes": 34805,
+"sha256": "b2f76fe9e8b89cdad29988602826873de46f9bae9cf846a4040ebac09feef3f6"
+},
+{
+"path": "binance/PUNDIXUSDT-20251012.parquet",
+"bytes": 33452,
+"sha256": "2ba91bedd65d4fcbfeee8eed766cf47117440018fd133d2c0f5353b7b4c4dc3b"
+},
+{
+"path": "binance/PYTHUSDT-20251010.parquet",
+"bytes": 47986,
+"sha256": "463478754f4c66df81b99998712529cfca6eab7b0e31718fcc79898b070483b0"
+},
+{
+"path": "binance/PYTHUSDT-20251011.parquet",
+"bytes": 43713,
+"sha256": "c5dbecb6a97df5173032c3fcc878722dc822b8d82492fcde790f0dc589517004"
+},
+{
+"path": "binance/PYTHUSDT-20251012.parquet",
+"bytes": 44730,
+"sha256": "0114da69d00b38460cb3e23c6803f6fa08250019bda111ade0f1179081716332"
+},
+{
+"path": "binance/QTUMUSDT-20210401.parquet",
+"bytes": 36663,
+"sha256": "24f70f6ec594475066285dcba2dfdcb9cf3b932736652cd0a6f0ff21fca34041"
+},
+{
+"path": "binance/QTUMUSDT-20210402.parquet",
+"bytes": 34555,
+"sha256": "944703ebbffb08f05ef629455f7dbd02f32f75475df8193179de7dc93076f057"
+},
+{
+"path": "binance/QTUMUSDT-20210415.parquet",
+"bytes": 39832,
+"sha256": "4ce6862aa0c2bdf866363cbd2f9a8aa82c2298f9f665dcb2513e4f5e2b1f4c72"
+},
+{
+"path": "binance/QTUMUSDT-20210416.parquet",
+"bytes": 43695,
+"sha256": "7b473ff6757b34d0d1a978aa05e4e2fef7ace3773d57795c63cce84ecf344fcc"
+},
+{
+"path": "binance/QUICKUSDT-20251010.parquet",
+"bytes": 34122,
+"sha256": "e1b6dee330d1b4a58d31b59406c35a1e10ba70268ba4f8b7700ec1f6e820105c"
+},
+{
+"path": "binance/QUICKUSDT-20251011.parquet",
+"bytes": 29674,
+"sha256": "9b49a1a84225df079c4e5a636607c4bef4a12e6516670608e9c4769416b8e88d"
+},
+{
+"path": "binance/QUICKUSDT-20251012.parquet",
+"bytes": 30617,
+"sha256": "88650b958c6509bcd27ad63b0a1ef5adb3d654b617256443e30b4e7a3ede37b5"
+},
+{
+"path": "binance/RAREUSDT-20251010.parquet",
+"bytes": 37519,
+"sha256": "7380a89604c13255f40064415563c7f16f5bbee9dcd15d6c4d98291ff90443a1"
+},
+{
+"path": "binance/RAREUSDT-20251011.parquet",
+"bytes": 36418,
+"sha256": "b14fad31cd5f4bc1910f93295a21c699288ca272fdd036e4980ee3fca17e41d0"
+},
+{
+"path": "binance/RAREUSDT-20251012.parquet",
+"bytes": 34381,
+"sha256": "bb78dfb495818a24dc8e0c778b9da61fe7dcdc15424a835cca3e16eaef1ea936"
+},
+{
+"path": "binance/REEFUSDT-20250119.parquet",
+"bytes": 31649,
+"sha256": "7feb1a714307d2a90f200e9b100f0935246ac20bb7a0e36ecab5ed3a876c0628"
+},
+{
+"path": "binance/REEFUSDT-20250120.parquet",
+"bytes": 29808,
+"sha256": "f4fd50b89416e374d52019092f48daf7e8721e1b952f3f5fec4860f484cdee7f"
+},
+{
+"path": "binance/REEFUSDT-20250121.parquet",
+"bytes": 28519,
+"sha256": "0acd6e0db743098c53be24a03d682f34fb5a4c73683d8a80852592e7d60b7cc8"
+},
+{
+"path": "binance/REIUSDT-20251010.parquet",
+"bytes": 31930,
+"sha256": "4b7c55768aef114d65c24d39d3b46b834f507e77e34943ba406adfeb180392ca"
+},
+{
+"path": "binance/REIUSDT-20251011.parquet",
+"bytes": 29793,
+"sha256": "51ef6b254f705f086a345c3610de2ed5588a3def8c29fed1a2e46ba49740c438"
+},
+{
+"path": "binance/REIUSDT-20251012.parquet",
+"bytes": 29981,
+"sha256": "5b438a8611f9bd8100d7349074b0eb62a26c73846bf182da79797226796fc349"
+},
+{
+"path": "binance/RESOLVUSDT-20251126.parquet",
+"bytes": 51647,
+"sha256": "8ead4e962bce3042f8a8d3dbbd41c574278737f3eacf62fbdc3af76058c69b5e"
+},
+{
+"path": "binance/RESOLVUSDT-20251127.parquet",
+"bytes": 46543,
+"sha256": "1a76f0d047db047a40d9709112ba5be7d755f385ded5793a481d7f4f829e47d1"
+},
+{
+"path": "binance/RESOLVUSDT-20260120.parquet",
+"bytes": 49572,
+"sha256": "047149c8d0383d8fe6f2ca0431b026403a274d59331d4f5aae6cd27e24509b62"
+},
+{
+"path": "binance/RESOLVUSDT-20260121.parquet",
+"bytes": 46412,
+"sha256": "1ab1a7df311bf0e3177fe2416bffb4c6bb48db2eef217594cbdca939b99e0674"
+},
+{
+"path": "binance/RIFUSDT-20251010.parquet",
+"bytes": 35805,
+"sha256": "532ca0815ee01cf52e6daea0643afc3881b4eec10a79ac7e834f21dc8ef5547f"
+},
+{
+"path": "binance/RIFUSDT-20251011.parquet",
+"bytes": 34103,
+"sha256": "a43c06afcc388f2eb07a67a6dd35de474f6e36eedce974785985bf891ff81977"
+},
+{
+"path": "binance/RIFUSDT-20251012.parquet",
+"bytes": 35274,
+"sha256": "46fdc680483c037cdb3779f4a2ea50bc27c99abb9a8945368f4ff2eaa4c3b275"
+},
+{
+"path": "binance/RIVERUSDT-20251130.parquet",
+"bytes": 34964,
+"sha256": "877c7563a650632e0546ef2fbe22ebdaabba40139ae997281e3db705a96467d6"
+},
+{
+"path": "binance/RIVERUSDT-20251201.parquet",
+"bytes": 31798,
+"sha256": "2289e88c50bd79bcf1dea828286c32c7db810f1358b11f18cdff0a76bee37041"
+},
+{
+"path": "binance/RIVERUSDT-20251214.parquet",
+"bytes": 40473,
+"sha256": "413b21d03410fe0cd3d84709cfe779c49e3708b0229407284ae5c6e9977c4d82"
+},
+{
+"path": "binance/RIVERUSDT-20251231.parquet",
+"bytes": 45744,
+"sha256": "fe61bb323c65de5fc78b5780a039da6ee67fc2ea99be4dd9df5d9b15ab98a204"
+},
+{
+"path": "binance/RIVERUSDT-20260101.parquet",
+"bytes": 46409,
+"sha256": "ce6438f8e7cc382a3fc9ebadbca4dec6cc9d584eb3e7e196917c3c713c5d7385"
+},
+{
+"path": "binance/RIVERUSDT-20260102.parquet",
+"bytes": 46372,
+"sha256": "e730cf1191e287bba50d3734c1841f2153d3e6276134704a9e4126b64c8270e0"
+},
+{
+"path": "binance/RIVERUSDT-20260103.parquet",
+"bytes": 44992,
+"sha256": "10bb7ce393a5c6591576b12e3c933f213844b0f0cd9ae4f3849135d2f2cf7a06"
+},
+{
+"path": "binance/RIVERUSDT-20260105.parquet",
+"bytes": 47107,
+"sha256": "09edd36c8cbe85294584a7ffb057eab8d5253a8017a5f1644d4db3d658a293e5"
+},
+{
+"path": "binance/RIVERUSDT-20260106.parquet",
+"bytes": 47060,
+"sha256": "a05b3bae6eb4db07d56e15b5f980675081c381b9884a8ef751778f44201fe3b3"
+},
+{
+"path": "binance/RIVERUSDT-20260107.parquet",
+"bytes": 44717,
+"sha256": "e0415b3a019791577564f1e4444d64e8e736877751745c67b5abd3d062da487a"
+},
+{
+"path": "binance/RIVERUSDT-20260114.parquet",
+"bytes": 47535,
+"sha256": "70d084e13f2a3929e416d51f32864bd804f78b0631186d4ea29ad64f2b995d42"
+},
+{
+"path": "binance/RIVERUSDT-20260115.parquet",
+"bytes": 47029,
+"sha256": "609f93384802fb94097d03cdf3585cb3f6a9afc1fca461bbb24ade3f06da4c75"
+},
+{
+"path": "binance/RIVERUSDT-20260116.parquet",
+"bytes": 47602,
+"sha256": "76e0e410a2f4b3938245f3cdf91c869e938a5280d1207685fa90b5f35396785e"
+},
+{
+"path": "binance/RIVERUSDT-20260121.parquet",
+"bytes": 47401,
+"sha256": "ac60cdaddf168b0c0fbeaabd86b535118c1b4ce5eca49bdb95b564b13576effd"
+},
+{
+"path": "binance/RIVERUSDT-20260122.parquet",
+"bytes": 48499,
+"sha256": "4a8fd0f59f4830dc1f685255d2cd1fa6dea37912cdb18657566133f1b02df9ec"
+},
+{
+"path": "binance/RIVERUSDT-20260123.parquet",
+"bytes": 48596,
+"sha256": "561c1a5bafaa64faeebc31ea44bf42aee02eb7232a8c8cd62cb2cafd4873e583"
+},
+{
+"path": "binance/RIVERUSDT-20260126.parquet",
+"bytes": 47588,
+"sha256": "da192e97ae8f2f98e24589cda33090a6f07d4e026e280d942603fc47c50286ea"
+},
+{
+"path": "binance/RIVERUSDT-20260127.parquet",
+"bytes": 48692,
+"sha256": "1d7e5c6b1cc2805ac58be92f191a99d09c52b93c2a9dfb4691f2b547f6301cb7"
+},
+{
+"path": "binance/RIVERUSDT-20260326.parquet",
+"bytes": 45805,
+"sha256": "9365920b765cfb74dd3db414047a4d89eae64fb2b2c941c161743d3010b384e9"
+},
+{
+"path": "binance/RIVERUSDT-20260327.parquet",
+"bytes": 44859,
+"sha256": "4ddfd4ccf3aaad4a9a099eea48c0252eaaa56ea6b54330d61c0821fc427e5c6b"
+},
+{
+"path": "binance/ROSEUSDT-20241201.parquet",
+"bytes": 38111,
+"sha256": "f2507031c28f31461ee30ada3f082ed456e03a6eed67753119119cfc9ffba84d"
+},
+{
+"path": "binance/ROSEUSDT-20241202.parquet",
+"bytes": 48565,
+"sha256": "0ae0638d905f4766987705c0f1bd184ec991e65d7850d2556dce65241247d036"
+},
+{
+"path": "binance/ROSEUSDT-20241203.parquet",
+"bytes": 47249,
+"sha256": "f6de6d7d44b218db797a89fa099930a8123be93225b570663d6d8b54826321d9"
+},
+{
+"path": "binance/ROSEUSDT-20241204.parquet",
+"bytes": 42628,
+"sha256": "a65d23194d184dcaff9111b63802287ae43f71c83e96119f78fba08d6b389a04"
+},
+{
+"path": "binance/ROSEUSDT-20241205.parquet",
+"bytes": 41153,
+"sha256": "b2342b82476d378ac07ec3cfef28a0cab63c94f91b40ce87d103d2000fd951de"
+},
+{
+"path": "binance/RPLUSDT-20251010.parquet",
+"bytes": 35397,
+"sha256": "fc4f6b50239957386ce9dd43fa519191ac9705b5678481925d75fefe68bd01b5"
+},
+{
+"path": "binance/RPLUSDT-20251011.parquet",
+"bytes": 32266,
+"sha256": "75850b8b47d3a247af558a5c31fd8ba84cc42c0042e19b766852a64bc537bfef"
+},
+{
+"path": "binance/RPLUSDT-20251012.parquet",
+"bytes": 31090,
+"sha256": "14dedb04642e0e5de751d0046390389df73573fd3757d90079e4e28b70cc9c48"
+},
+{
+"path": "binance/RSRUSDT-20241203.parquet",
+"bytes": 59919,
+"sha256": "f13ccad8293be77e55989c7792c16cc9af608a8a76f5f5b3a4db242f22795909"
+},
+{
+"path": "binance/SAGAUSDT-20251010.parquet",
+"bytes": 35535,
+"sha256": "afbfbaff6925975bd8b4b67f929b488620b46449b5bb4e9e629d8dfc72fc5a2b"
+},
+{
+"path": "binance/SAGAUSDT-20251011.parquet",
+"bytes": 31310,
+"sha256": "c6c53a8c8aa4965a87ded65a3250596a554ded105194d913e263dfae6e952db7"
+},
+{
+"path": "binance/SAGAUSDT-20251012.parquet",
+"bytes": 30442,
+"sha256": "38717d07efe1f02c89e34c7719a34e728b3aa075127cda566c51ccd4d1e5b9d7"
+},
+{
+"path": "binance/SEIUSDT-20251010.parquet",
+"bytes": 35779,
+"sha256": "04983def903d7f59cfaf49cb3cae55edf0b1e14634ebaa78a1b8aef503c681a2"
+},
+{
+"path": "binance/SEIUSDT-20251011.parquet",
+"bytes": 33067,
+"sha256": "5069f2f127153e03ab9e50d02f1cac9d45efdaefe02e526b674c77bb85757d03"
+},
+{
+"path": "binance/SEIUSDT-20251012.parquet",
+"bytes": 33095,
+"sha256": "45fd86cd5746bef2ab4713481d062c21547896dd2cdc88aa4c16b299c8f91957"
+},
+{
+"path": "binance/SFPUSDT-20251010.parquet",
+"bytes": 35434,
+"sha256": "668169499ff62f3da6cc8d70841fbc397ee94b3c4076fef2752674b51c1c2773"
+},
+{
+"path": "binance/SFPUSDT-20251011.parquet",
+"bytes": 33148,
+"sha256": "a1c640bb73a94cdd26466288f215690ee695af3b95e6201ced22f9fac9d496f3"
+},
+{
+"path": "binance/SFPUSDT-20251012.parquet",
+"bytes": 33729,
+"sha256": "62f3231a061afdbd7084a94e1342d27963c1b6f73fed872ba5c5eb15aa9c1c58"
+},
+{
+"path": "binance/SHELLUSDT-20251010.parquet",
+"bytes": 33110,
+"sha256": "0e02f4e65b7dbc3888eb18738b13583ce22dea96211dc0ae4ba1e20df665360e"
+},
+{
+"path": "binance/SHELLUSDT-20251011.parquet",
+"bytes": 28334,
+"sha256": "5ef73b6b97d1c9d669798a8654889ac83ffdacd1c8238630cee8fcff2a455a57"
+},
+{
+"path": "binance/SHELLUSDT-20251012.parquet",
+"bytes": 29313,
+"sha256": "49135962bff9e27978b4e9d1a2c69540c54917838f554e50bcac88601b006b6e"
+},
+{
+"path": "binance/SIRENUSDT-20251010.parquet",
+"bytes": 40631,
+"sha256": "6ccd800fb09c1ec15ca3b341ab4628150e6c67c0aa919aee782f8fa7d28cb9bb"
+},
+{
+"path": "binance/SIRENUSDT-20251011.parquet",
+"bytes": 43411,
+"sha256": "99f484c21edc132e7e9dd94b5f48ce384465ec83a1d91f9469728cb9973e5fd5"
+},
+{
+"path": "binance/SIRENUSDT-20251012.parquet",
+"bytes": 45991,
+"sha256": "3e7db8eecace8e7ca966f977d051e818ff32397f29d7d67d4214bb0decfdb385"
+},
+{
+"path": "binance/SKRUSDT-20260224.parquet",
+"bytes": 56212,
+"sha256": "6ed678d0998abaadbf90bef36d1fe003cbafdcdbc621dc86ede35625bdc52ff1"
+},
+{
+"path": "binance/SKRUSDT-20260225.parquet",
+"bytes": 52911,
+"sha256": "7db649f4fb58fb7a04b5c7e3168e92f6a5a5c566eadcf7808fe30a1500f6c99d"
+},
+{
+"path": "binance/SKRUSDT-20260226.parquet",
+"bytes": 47885,
+"sha256": "1efcdfe68b18a59fe3a0e487394774cf3a9e2d6f1ae16c3b71fdb115d85a42d1"
+},
+{
+"path": "binance/SKYAIUSDT-20251010.parquet",
+"bytes": 36866,
+"sha256": "1c54151ed588cb46187bd4bff6af3e12eab8cdc04d4cd5e39cd08c718c53f350"
+},
+{
+"path": "binance/SKYAIUSDT-20251011.parquet",
+"bytes": 32096,
+"sha256": "47e51674d57b9ded228db66f970469c5622e6c368542aa300b5808a4781cfbf4"
+},
+{
+"path": "binance/SKYAIUSDT-20251012.parquet",
+"bytes": 48570,
+"sha256": "292517829eaeb713706ee06772c915fe722a6f35dd91d980ee85d7ccbbfed48f"
+},
+{
+"path": "binance/SNXUSDT-20251010.parquet",
+"bytes": 32581,
+"sha256": "675f429086d23685a226b574bd9a279b747de1029a9d582c67605d84821ac2ac"
+},
+{
+"path": "binance/SNXUSDT-20251011.parquet",
+"bytes": 30060,
+"sha256": "92072f4cf910cfcfcd6f96520f974aa744cf0dbdefba1271c437e692b74a3b8f"
+},
+{
+"path": "binance/SNXUSDT-20251012.parquet",
+"bytes": 33273,
+"sha256": "f3ce721e40316da5106bc6fb6c28f587f0323677d058d4a732ae5d80f901b840"
+},
+{
+"path": "binance/SOLUSDT-20221109.parquet",
+"bytes": 42312,
+"sha256": "042eb8a0fa6f37528ca197490f76196b3d203275c7058e2a216e512444c51ef2"
+},
+{
+"path": "binance/SOLUSDT-20221110.parquet",
+"bytes": 45496,
+"sha256": "00a721936e2cbde8c4b6ba22b9f07201f79bb4534786ac62117f898226afdec5"
+},
+{
+"path": "binance/SOONUSDT-20251106.parquet",
+"bytes": 47677,
+"sha256": "120d9565831488456c4f9e1eae5fec43b695cd105c215c6c93e7c296b0c05502"
+},
+{
+"path": "binance/SOONUSDT-20251107.parquet",
+"bytes": 54380,
+"sha256": "342fa37314a04890f1b29f2e1ca2b7f8a50f814e47a9c636f0bbb2a1807cbb1e"
+},
+{
+"path": "binance/SOONUSDT-20251108.parquet",
+"bytes": 54324,
+"sha256": "40daa75e589a3e99025e087fc42315640724bf03ee256d3be1e83cdd5ab082b5"
+},
+{
+"path": "binance/SPCXUSDT-20260609.parquet",
+"bytes": 32697,
+"sha256": "41db89dbc1ee05287ddb4ddcdd31ab1b1b9951fa8d4d72dac0d28af580387a75"
+},
+{
+"path": "binance/SPCXUSDT-20260610.parquet",
+"bytes": 34665,
+"sha256": "b6012221bde34368db285eb03a50c06473882b4d88848d3c201f1a4fd7e8b10c"
+},
+{
+"path": "binance/SPCXUSDT-20260611.parquet",
+"bytes": 36364,
+"sha256": "868058bff22624cfdebe8d38ba6f9b376e9b210187293a6b5f900712074e7318"
+},
+{
+"path": "binance/SPXUSDT-20250206.parquet",
+"bytes": 43158,
+"sha256": "1a6be382de984f7078b55f29a728aedc85894b9cee6dd81f8c24d499fd90efbe"
+},
+{
+"path": "binance/SPXUSDT-20250207.parquet",
+"bytes": 42892,
+"sha256": "134b10146f389957f783203e5911a2eafd890b07fd91e98721e2e07a6312f934"
+},
+{
+"path": "binance/SRMUSDT-20210114.parquet",
+"bytes": 42501,
+"sha256": "c619a188ba7b2fe59b1f478f98a6459d9e17a7d8ed9f6e6bcb79f8fc28ecee40"
+},
+{
+"path": "binance/SRMUSDT-20210115.parquet",
+"bytes": 45185,
+"sha256": "4bf0485d03d79049a32f930fa9e34088e6ed415681c6f5bf1127d326036d0d13"
+},
+{
+"path": "binance/SRMUSDT-20210116.parquet",
+"bytes": 47474,
+"sha256": "6248c3c34e43a921c4a797133ad480932f3de0b0bbe9427a1bc7c89e4d2327f5"
+},
+{
+"path": "binance/SRMUSDT-20210429.parquet",
+"bytes": 54764,
+"sha256": "fdd2da6050468bfaa6ef9a3c7a607705a16efdbda9a8e70a5d02736e8b35ff8d"
+},
+{
+"path": "binance/SRMUSDT-20210430.parquet",
+"bytes": 51766,
+"sha256": "c91d2dc2123624f85232d1e5cd74f215a7303de1bcd35229db9e243910107060"
+},
+{
+"path": "binance/SRMUSDT-20210504.parquet",
+"bytes": 55874,
+"sha256": "69beed42f05c66a8d46dc69e74846a2edc8435ebe554faba0c2fcd10f5df5cc5"
+},
+{
+"path": "binance/SRMUSDT-20210505.parquet",
+"bytes": 53326,
+"sha256": "0851ac6e0bdd2d4c6528877a2814bf680ecba5f5832d0abfc89c300ef0b9d31b"
+},
+{
+"path": "binance/SRMUSDT-20210506.parquet",
+"bytes": 49942,
+"sha256": "1de85076d5c4f8979ad0d0dc10189c41aba3cd7b5299f8e185a22bd1b688856f"
+},
+{
+"path": "binance/SRMUSDT-20210507.parquet",
+"bytes": 51558,
+"sha256": "6dd946f97901dd738a036d47cdb32bf74631e7a695172796818bb0ef40deafa3"
+},
+{
+"path": "binance/SRMUSDT-20210508.parquet",
+"bytes": 51352,
+"sha256": "366c3cf82aa3d342170a5f5782e19c4810989297ec6e860ece115e0bb2e4f968"
+},
+{
+"path": "binance/SRMUSDT-20210523.parquet",
+"bytes": 39539,
+"sha256": "de526953fba6ea5df294f32b22489331378fa6e5542799a55c88a7f8664cc26e"
+},
+{
+"path": "binance/SRMUSDT-20210524.parquet",
+"bytes": 36940,
+"sha256": "768aec514c11c99b5ffac5396aaa1d729b38988f4f6264caa632d3774f1f0a3c"
+},
+{
+"path": "binance/SRMUSDT-20210525.parquet",
+"bytes": 34973,
+"sha256": "502ba5765e3b9d872fc24622f506794d4c08b409abaf5d693ac954ac6208647e"
+},
+{
+"path": "binance/SRMUSDT-20210630.parquet",
+"bytes": 30612,
+"sha256": "7ea2af0f30fcf2607432c02c776a72b70e38c5742f4da3cb3a3cc06df6333ce5"
+},
+{
+"path": "binance/SRMUSDT-20210701.parquet",
+"bytes": 29740,
+"sha256": "0a26af2c35af89551527581ecbcde16a415656844243984b2354b643752732d0"
+},
+{
+"path": "binance/STRKUSDT-20251010.parquet",
+"bytes": 36040,
+"sha256": "74b005b121bd2f3666d636ab02f3867248c5890f9b839c7a93c02c81d1091baf"
+},
+{
+"path": "binance/STRKUSDT-20251011.parquet",
+"bytes": 32574,
+"sha256": "d096b3a4689a6c5d771214e55ef844653c5fe033b430510d048650fd52dad6ba"
+},
+{
+"path": "binance/SUNUSDT-20251010.parquet",
+"bytes": 41468,
+"sha256": "ed65c799e1ae06870414912c8b905962f2182504b6933b36af98fc183ad5b8fd"
+},
+{
+"path": "binance/SUNUSDT-20251011.parquet",
+"bytes": 42333,
+"sha256": "6d652ce34ae5cfae0e82156daa02914996676ab86898f3d7c58e3ee4bbc1d694"
+},
+{
+"path": "binance/SUNUSDT-20251012.parquet",
+"bytes": 41999,
+"sha256": "0b251fcd086bf065ea8d1b0c8e6005d9a3830c904f02c4e9d8d2d4aa266d8f0b"
+},
+{
+"path": "binance/SUPERUSDT-20251010.parquet",
+"bytes": 38210,
+"sha256": "bf584986e2e8024f9003952c91564cd5c48af9cd9ac6715300e9e1b3e934294f"
+},
+{
+"path": "binance/SUPERUSDT-20251011.parquet",
+"bytes": 33772,
+"sha256": "f5588a391ca1f8201707662196a4aedbc0199f6e3877e4ad37f82d0df8864c2b"
+},
+{
+"path": "binance/SUPERUSDT-20251130.parquet",
+"bytes": 31390,
+"sha256": "7fec367d0dc8ab434a50cbc175435b924444a280d98c58094a34afa566292b5e"
+},
+{
+"path": "binance/SUPERUSDT-20251201.parquet",
+"bytes": 29385,
+"sha256": "8fa8098837eb8bfd746fd1d1d63be1ab6ca2e9311e7272847b744c480a06d77c"
+},
+{
+"path": "binance/SUSHIUSDT-20251010.parquet",
+"bytes": 41135,
+"sha256": "b86184b93efca716101d439683ad4cfafdb2b35aecf1427e7a506fad20c782b0"
+},
+{
+"path": "binance/SUSHIUSDT-20251011.parquet",
+"bytes": 39199,
+"sha256": "ab10fbca9de8affd6b1f76b1d9d72d3496e3c563e56f3ea4d7a6820f6c430ced"
+},
+{
+"path": "binance/SWARMSUSDT-20251010.parquet",
+"bytes": 34672,
+"sha256": "0e777db99fd9a4a43728e65a4566920a2a32722298e02f2346e5aaf68b295fb9"
+},
+{
+"path": "binance/SWARMSUSDT-20251011.parquet",
+"bytes": 34321,
+"sha256": "c6fa8b3db1adbb742c324dea01018247f9577aef99f35b29ae39c66303f491ae"
+},
+{
+"path": "binance/SWARMSUSDT-20251012.parquet",
+"bytes": 30664,
+"sha256": "822c227b6bcfd2202531922b9c5dca057dd88c9cd03d3cc816b1c9d69951b501"
+},
+{
+"path": "binance/SXPUSDT-20210523.parquet",
+"bytes": 55381,
+"sha256": "9d56b45191cf6d31a4a3478647f18758efa85ab49d464a5bef0ebdffb02b9e07"
+},
+{
+"path": "binance/SXPUSDT-20210524.parquet",
+"bytes": 52551,
+"sha256": "d3632ed1769adcacbc081fdd2e9e2588e63c5f935aa5e0024b38742bbc5b00bc"
+},
+{
+"path": "binance/SYNUSDT-20251010.parquet",
+"bytes": 30663,
+"sha256": "79807a1a1a2139f7cbd6cf4b19a2f41fcae1774a74f88b450c9e5aaafaacce1d"
+},
+{
+"path": "binance/SYNUSDT-20251011.parquet",
+"bytes": 27364,
+"sha256": "c09d3c468f38b0a13a5ce90ce3e9d11a66c2e8654b8ed1cf8413c5e06a12937b"
+},
+{
+"path": "binance/SYNUSDT-20251012.parquet",
+"bytes": 28162,
+"sha256": "9ad6bec7703bd55ca8a588bd95ec09e596025a520639b2492ddf9c926ac86cf7"
+},
+{
+"path": "binance/TAGUSDT-20251010.parquet",
+"bytes": 36398,
+"sha256": "645bf4727b4dc95b8c394af4afe03e19c7a4f68133aad83f3437deb3cc3d1bcb"
+},
+{
+"path": "binance/TAGUSDT-20251011.parquet",
+"bytes": 35752,
+"sha256": "e88cda68e0bf88f5c6bea9a34c952176fcbb486d20adb84660f835c949e15613"
+},
+{
+"path": "binance/TAGUSDT-20251012.parquet",
+"bytes": 37825,
+"sha256": "9a1cee9bc7614c7d003e304aa2fe22d7fcd37e600a6b4ff806bc24cff1db0f7a"
+},
+{
+"path": "binance/TAUSDT-20251010.parquet",
+"bytes": 43085,
+"sha256": "2767f556065e9251ddf0b755883eded1381901af7f044f1a2269632f799135a2"
+},
+{
+"path": "binance/TAUSDT-20251011.parquet",
+"bytes": 40227,
+"sha256": "b0959be58e44d48507cd954a274feec54a54c94f01562f9dda69e6393199f6c8"
+},
+{
+"path": "binance/TAUSDT-20251012.parquet",
+"bytes": 42576,
+"sha256": "22b172971010e08fba7a07bfa5de27c870bf3c91816c6c089ef134d2b1384d4d"
+},
+{
+"path": "binance/TOKENUSDT-20251010.parquet",
+"bytes": 31757,
+"sha256": "128a013e99bc9224d266666c74d08b2eeaa9321c3acdf8edce6f43d1040da174"
+},
+{
+"path": "binance/TOKENUSDT-20251011.parquet",
+"bytes": 28155,
+"sha256": "3b789288c17ca82df3d0339d292bc21f2155b0e0b56176976baa30eec2bcf382"
+},
+{
+"path": "binance/TOKENUSDT-20251012.parquet",
+"bytes": 28107,
+"sha256": "cf4402dc8d03355ed625bdd3377bb1047188e6549ecaed3ae29eee151bbd8423"
+},
+{
+"path": "binance/TOMOUSDT-20231109.parquet",
+"bytes": 41945,
+"sha256": "88f7b4191f9461924347904b6c0b58f2ba56d289ed855979c090ee95fd69c60a"
+},
+{
+"path": "binance/TOMOUSDT-20231110.parquet",
+"bytes": 39738,
+"sha256": "a81c2f0b6d09362af5dfbd83ced2f36ac6d90c9b2a17978bb74b35ea4605dd77"
+},
+{
+"path": "binance/TOMOUSDT-20231111.parquet",
+"bytes": 36078,
+"sha256": "d6298667464e4ef21866efc290e24ddb0b124de203df19f24c9d292e3800d22d"
+},
+{
+"path": "binance/TRBUSDT-20231231.parquet",
+"bytes": 48173,
+"sha256": "25cd4836e56be868f2c1961303fd2e9a39c8f799a412dd3604d2fa252bb328a7"
+},
+{
+"path": "binance/TRBUSDT-20240101.parquet",
+"bytes": 48437,
+"sha256": "a4803d876fe15035747b0c3532c2e70a30d893fef1805e0e65c7f50e4900e014"
+},
+{
+"path": "binance/VANRYUSDT-20251010.parquet",
+"bytes": 36966,
+"sha256": "4b031004644d12d575dd89aebcfe5aa90cdf92f38fddf04894a500d7c86e5823"
+},
+{
+"path": "binance/VANRYUSDT-20251011.parquet",
+"bytes": 34220,
+"sha256": "9d60a95e0fa50b1796e5752221fe70a6fb42395c1466cf3d2486edfc9c4cefd8"
+},
+{
+"path": "binance/VANRYUSDT-20251012.parquet",
+"bytes": 32024,
+"sha256": "a5c82c6c426a54e23ecc33659e3b43d2c5443e195cf19ab84fc27301a3ca3454"
+},
+{
+"path": "binance/VELVETUSDT-20251010.parquet",
+"bytes": 46296,
+"sha256": "bc046af93b12c59d431d2fe82dd4041e5ad10586f7787253c2d2365ec3d8aadf"
+},
+{
+"path": "binance/VELVETUSDT-20251011.parquet",
+"bytes": 52138,
+"sha256": "fba3a1c3d2579a743228d4722ee42a26910d98489907b78bcbab55f97155b801"
+},
+{
+"path": "binance/VELVETUSDT-20251012.parquet",
+"bytes": 43475,
+"sha256": "d982d1efdbc686ec86066b96cdf2ccfefcbf38d3dd2dbbb7a033c4fa273d895f"
+},
+{
+"path": "binance/VETUSDT-20210417.parquet",
+"bytes": 62188,
+"sha256": "0b2cf4500148689ac9f7fa7c3701fc3b3b0a19710f2e503d381f85f25816ca32"
+},
+{
+"path": "binance/VETUSDT-20210418.parquet",
+"bytes": 62408,
+"sha256": "568a7c4f18d0f5db06ef00d8bb39f3a8f66faa4fb9828a0034ea95ea18d9fbbd"
+},
+{
+"path": "binance/VETUSDT-20210428.parquet",
+"bytes": 60203,
+"sha256": "95d23a86c833ac35d9dd25c788896a09af08c8eb5409bb965190db506055a5b2"
+},
+{
+"path": "binance/VETUSDT-20210429.parquet",
+"bytes": 59962,
+"sha256": "cbe7197c632313d24a9a010f7f466f6964c122786282424db10519fe48478058"
+},
+{
+"path": "binance/VETUSDT-20210430.parquet",
+"bytes": 60132,
+"sha256": "5f281fe38b936df5d3305eafbb60c12721a761d140f51ed0d6035dabca3aeee8"
+},
+{
+"path": "binance/VFYUSDT-20251010.parquet",
+"bytes": 54204,
+"sha256": "b00037d3c47ca99fb9469d5b8a5feee4cb32fabcb386fd27e225d033253333c0"
+},
+{
+"path": "binance/VFYUSDT-20251011.parquet",
+"bytes": 49273,
+"sha256": "ef248838da28dd52a0fa9f82daa39f89b109622ac71892fd376aedc25d59db71"
+},
+{
+"path": "binance/VFYUSDT-20251012.parquet",
+"bytes": 43917,
+"sha256": "5f6bf745cf9b1a5767c9bbbdeb458c31e0215fe4ccd166f1cf7773e55ec47b4b"
+},
+{
+"path": "binance/VVVUSDT-20251010.parquet",
+"bytes": 32979,
+"sha256": "d24c343fc174c5a7bb183ccb0eef606a5961f943f211d2769ac30902174fbdd6"
+},
+{
+"path": "binance/VVVUSDT-20251011.parquet",
+"bytes": 30253,
+"sha256": "d74459fd7df435239a34439e5ec0482191e17fc6dddd8a1d721a1a1cb5dcfeea"
+},
+{
+"path": "binance/VVVUSDT-20251012.parquet",
+"bytes": 28873,
+"sha256": "34e4c1d7d88e95eb7b0d5daa21ced37e7fe70c5d872a14037481d3bd7dc434f1"
+},
+{
+"path": "binance/WAVESUSDT-20210223.parquet",
+"bytes": 56798,
+"sha256": "3158ade9393d9b321ece8977a9395115cee37b2bb29c68c85f210587f93fa5b6"
+},
+{
+"path": "binance/WAVESUSDT-20210224.parquet",
+"bytes": 51871,
+"sha256": "34d3748660c55401891403e17ed5d10e42e1f1e6146891c92801d0186748aa17"
+},
+{
+"path": "binance/WAVESUSDT-20210225.parquet",
+"bytes": 53777,
+"sha256": "7f1a3863010ab7dfebdea344adb5a08f2cd699bde013ba3d7a9e42ae58eb27b7"
+},
+{
+"path": "binance/WAVESUSDT-20210429.parquet",
+"bytes": 56757,
+"sha256": "762720b972dae81ec7319bb03b51054dc4043def202c20c5b9a2ffd577d26725"
+},
+{
+"path": "binance/WAVESUSDT-20210430.parquet",
+"bytes": 55355,
+"sha256": "6a25db5c8e57597a27385cc7de1c962721fd9e2df5ee16667faff9b0b0567d09"
+},
+{
+"path": "binance/WAVESUSDT-20210511.parquet",
+"bytes": 47453,
+"sha256": "33cac7a3c9cc3fd65336007de1fa6f670f28e359641381f5f7526c4bd38a1950"
+},
+{
+"path": "binance/WAVESUSDT-20210512.parquet",
+"bytes": 45360,
+"sha256": "44e7bf288a668548d287b95b680c66a706a1ce4703b4775dc8b9c892dfa3f7e2"
+},
+{
+"path": "binance/WAVESUSDT-20210521.parquet",
+"bytes": 45027,
+"sha256": "d5ff802c8c9d326cf4ebd6efcd109ec2fc16fb9bd981f2cc1f64d8eed0052ba3"
+},
+{
+"path": "binance/WAVESUSDT-20210522.parquet",
+"bytes": 42879,
+"sha256": "839ac87702f02800c2c8b3995ba21be551fd04462b72f7b762332478e7835902"
+},
+{
+"path": "binance/XCNUSDT-20251010.parquet",
+"bytes": 30165,
+"sha256": "0ef6e49e1a88a5d6791fc79c4665403fde0b6f1e84a4c37b965b1d833c6feb32"
+},
+{
+"path": "binance/XCNUSDT-20251011.parquet",
+"bytes": 33622,
+"sha256": "b7bc76797f2de295b12e5402552fa379a558900677abfdcf0d15057ff73b5f92"
+},
+{
+"path": "binance/XCNUSDT-20251012.parquet",
+"bytes": 28273,
+"sha256": "8f5248a871eab07aa2eaa7c4d7b9e2ad14d54ebb2d1d6ba5b5045e0ef604960c"
+},
+{
+"path": "binance/XEMUSDT-20210519.parquet",
+"bytes": 41535,
+"sha256": "a2d4c6c03ba645dc694a31aaca6fa35da02cbb9806f6d7ea042f31f7cc734fa0"
+},
+{
+"path": "binance/XEMUSDT-20210520.parquet",
+"bytes": 36962,
+"sha256": "aad4a301f950d6f65acc30ad5d63f77cc0eb9e3b517f531d4a4c1e4f8b34f2f7"
+},
+{
+"path": "binance/XLMUSDT-20210519.parquet",
+"bytes": 59929,
+"sha256": "d055a24237edae374a1859251863f4989178a2c5fb6ac7cd34855dcb4e90be7e"
+},
+{
+"path": "binance/XLMUSDT-20210520.parquet",
+"bytes": 58130,
+"sha256": "65389c133dcb6590dac8567339b56ddcd76866ad64ca013a78fe8111aeb61df2"
+},
+{
+"path": "binance/XMRUSDT-20210417.parquet",
+"bytes": 41557,
+"sha256": "0ad33f748b49bb9f774e5c9759b146358d4259e7ff6e117bc45e179ad8c25cc8"
+},
+{
+"path": "binance/XMRUSDT-20210418.parquet",
+"bytes": 43619,
+"sha256": "ccf04e2b8ea30dbf7ab82302c3b805d19e3e380ed29f503d4005f157ccd1df25"
+},
+{
+"path": "binance/XMRUSDT-20210419.parquet",
+"bytes": 42310,
+"sha256": "19382f7e2c406b262cab2773e236a0ade15369da6b98d18007df7167295bc1a9"
+},
+{
+"path": "binance/XNYUSDT-20251010.parquet",
+"bytes": 41802,
+"sha256": "7da0007e9952559899c10ffe7d9c818c22c89e85cf0044e1381f499f5b7b8af1"
+},
+{
+"path": "binance/XNYUSDT-20251011.parquet",
+"bytes": 39526,
+"sha256": "885a85d8d6c24217d207b7ae4e22868dd281d514ab5d5d33d8d79f8cbfac9aea"
+},
+{
+"path": "binance/XNYUSDT-20251012.parquet",
+"bytes": 40931,
+"sha256": "d5337f26167d5003340264b1d2e7022abc06a0dfb73f0c55c9ce22643e1e5608"
+},
+{
+"path": "binance/XRPUSDT-20251010.parquet",
+"bytes": 44788,
+"sha256": "58208705260ef4da7df16fa55ed9528ede7a4922d7863ce08e4ce80f35ffc24c"
+},
+{
+"path": "binance/XTZUSDT-20210519.parquet",
+"bytes": 40802,
+"sha256": "1d21893450aeb0826de4bb82db12fdcfa7760fe17821cf970c53ed73ee1e1ce2"
+},
+{
+"path": "binance/XTZUSDT-20210520.parquet",
+"bytes": 37642,
+"sha256": "ff13d0a0f770e070e7d640f248aa84e65764c8932582b56562af3a64d7a703de"
+},
+{
+"path": "binance/YALAUSDT-20251010.parquet",
+"bytes": 34058,
+"sha256": "de8f0f6a7e80e27ca43146dc411eb918c3187efc396ace9c3e86d0a137923f2c"
+},
+{
+"path": "binance/YALAUSDT-20251011.parquet",
+"bytes": 30001,
+"sha256": "129c0c543554c9c53a9551aab60e43b16280afc844402a1f2a5b75617a76de24"
+},
+{
+"path": "binance/YALAUSDT-20251012.parquet",
+"bytes": 28627,
+"sha256": "6cceadd6bb982b9253828a46467b82604fb594e71ed6fb404409cf74956ac275"
+},
+{
+"path": "binance/ZENUSDT-20210216.parquet",
+"bytes": 44853,
+"sha256": "db392a56162143dbbbbbda4a2aa8191c7b4ad541b8b8d5a7efe640ef4c7f009e"
+},
+{
+"path": "binance/ZENUSDT-20210217.parquet",
+"bytes": 46521,
+"sha256": "fe3dad9becdded6488127ca95079b645fa30996e74ca6940915e74071cfcbc2e"
+},
+{
+"path": "binance/ZENUSDT-20210218.parquet",
+"bytes": 44230,
+"sha256": "dcd12d372b38a8fad0f5a30a806c35b35a68ad0e2f24934b7f9a53bd10c7b0fb"
+},
+{
+"path": "binance/ZENUSDT-20210411.parquet",
+"bytes": 42560,
+"sha256": "cdf4adc0283a25847b38fedb381b2880e4cce5119c2771f8afc89a1d8ae69998"
+},
+{
+"path": "binance/ZENUSDT-20210412.parquet",
+"bytes": 42336,
+"sha256": "229589a05148f78743db25707b3c2d057df173236e649f9493c8acc0d1c8f0d9"
+},
+{
+"path": "binance/ZEREBROUSDT-20251010.parquet",
+"bytes": 34964,
+"sha256": "96e9a7ec41ca69e62725784806743d9938de1239c48bcbd7e58e54f99561f77f"
+},
+{
+"path": "binance/ZEREBROUSDT-20251011.parquet",
+"bytes": 48377,
+"sha256": "80feb784a2a204b62b43a18cdbaebac67e9998dc9dcc24b7a8896e72d8d65a39"
+},
+{
+"path": "binance/ZEREBROUSDT-20251012.parquet",
+"bytes": 44367,
+"sha256": "c4b2681f40c23c1f44bcdaf0ed5d144f80eefb5401dfe94728a490e7c060cc2a"
+},
+{
+"path": "binance/ZILUSDT-20210224.parquet",
+"bytes": 49602,
+"sha256": "f7154f6bb08daff2d3c48c581fa4aed941e02de4adc0792bfc7e11e21fba83c7"
+},
+{
+"path": "binance/ZILUSDT-20210225.parquet",
+"bytes": 45547,
+"sha256": "ba58f385dc43c445bab77e0bd2f3968b154cb6deb7bc31196024eb96ad8380e9"
+},
+{
+"path": "binance/ZILUSDT-20210226.parquet",
+"bytes": 45530,
+"sha256": "ad5d9988bc3c4b6dbb7725c3d803e0584ddd17330a0b7ecbd0ee14ae94ad0529"
+},
+{
+"path": "binance/ZILUSDT-20210519.parquet",
+"bytes": 56725,
+"sha256": "b5030364614ab490e3299816fa00701c57d392ec75a5590d41bcee01361cf450"
+},
+{
+"path": "binance/ZILUSDT-20210520.parquet",
+"bytes": 53759,
+"sha256": "391b455d1e346407c6199be9bdf692d559b2193364d0259c58471d6c933b88f9"
+},
+{
+"path": "binance/ZKJUSDT-20251010.parquet",
+"bytes": 32335,
+"sha256": "9ab104f0d7be107b895acd2ef78520cd6ca1f13c401aa5b743e211402ed2f4cc"
+},
+{
+"path": "binance/ZKJUSDT-20251011.parquet",
+"bytes": 29780,
+"sha256": "9920e8be9c3db66e4c5bbb6b6766f45ca257e89380a9cc9e890913e28b3fdbe4"
+},
+{
+"path": "binance/ZKJUSDT-20251012.parquet",
+"bytes": 30013,
+"sha256": "71452393d9bae0ea9dbae7174fd578b4137e1698ef520b0a535b55258c979309"
+},
+{
+"path": "binance/ZKUSDT-20260201.parquet",
+"bytes": 38719,
+"sha256": "1e960ce8a8d7296e3ba34d9fba531d41611f0c20b443527a01781d771f3ddb62"
+},
+{
+"path": "binance/ZKUSDT-20260202.parquet",
+"bytes": 35161,
+"sha256": "4743d677585518951402a952e0dc33304b0026fb8606cf5ef2b9a5940a0bea83"
+},
+{
+"path": "binance_funding/0GUSDT-2025-11.parquet",
+"bytes": 14114,
+"sha256": "c556e31e8e46b2a87c1ad0afbedd54542bafc34b2245f5d66863d5fd4b0f58fa"
+},
+{
+"path": "binance_funding/0GUSDT-2025-12.parquet",
+"bytes": 5493,
+"sha256": "a246949165663195a783be7f3abcd67c49f857d7a27dce34a8b48024f58916a4"
+},
+{
+"path": "binance_funding/0GUSDT-2026-01.parquet",
+"bytes": 4776,
+"sha256": "7912c9b10d2767acbe92bce0ef32a98e5e0777723ad054e9c0a653930f5b7311"
+},
+{
+"path": "binance_funding/1000000MOGUSDT-2025-10.parquet",
+"bytes": 3672,
+"sha256": "8974a12f7afc91ee92000a6a3518cf539b00330446c6b1ae0eb075f018a4616e"
+},
+{
+"path": "binance_funding/1000BONKUSDT-2024-02.parquet",
+"bytes": 3987,
+"sha256": "0b1db9df2f801c13bcc9bd5dba78e94f1b4c76415422c4ef396854d85185ae1a"
+},
+{
+"path": "binance_funding/1000XECUSDT-2022-08.parquet",
+"bytes": 2787,
+"sha256": "fe1def6827d9aaa58a39b3fc5661904230839f3695220333e4f633c8886a007f"
+},
+{
+"path": "binance_funding/42USDT-2026-01.parquet",
+"bytes": 3812,
+"sha256": "09106aa7243a13f28ba0b36de4a9a09b5b88416f1c4cd82b5fb74880f1891104"
+},
+{
+"path": "binance_funding/A2ZUSDT-2026-03.parquet",
+"bytes": 3088,
+"sha256": "df4994fca0945aad87416429e55273da5a4ca6b82d47781976a0626df88d305c"
+},
+{
+"path": "binance_funding/ACEUSDT-2025-12.parquet",
+"bytes": 7803,
+"sha256": "95bea9bb0d0d3a364bcd636462e602b9ab4866138d68355e7ca56c247a7cab08"
+},
+{
+"path": "binance_funding/AIAUSDT-2025-11.parquet",
+"bytes": 11673,
+"sha256": "35034821f667277db3e1f9187d400955d5aae4688fef79677fa268382c6b052d"
+},
+{
+"path": "binance_funding/AIOTUSDT-2025-10.parquet",
+"bytes": 3946,
+"sha256": "87b4438f2e12711d340ff4385432b31bab3b147b166115b9bfba964d7fa3a1a1"
+},
+{
+"path": "binance_funding/AIOUSDT-2025-10.parquet",
+"bytes": 3932,
+"sha256": "8bea334174ec7fdd5854211523c7e3560544cdf3ac6fc51a694e063f7dddec37"
+},
+{
+"path": "binance_funding/ALGOUSDT-2025-10.parquet",
+"bytes": 3045,
+"sha256": "44abdbd21adf4d0de5f5c7e1a7b8f4458b9df19bfc42c9091ae4af3fe78989c8"
+},
+{
+"path": "binance_funding/ALICEUSDT-2021-05.parquet",
+"bytes": 2828,
+"sha256": "5cae2030a34d72fad34d5fb9c97fe579ad81ed97b6b3771d42debaa5460a6076"
+},
+{
+"path": "binance_funding/ALPACAUSDT-2025-04.parquet",
+"bytes": 5352,
+"sha256": "321d8ef65586a6893ba92ed07e9c6847bf3835bff90a2522868440781d4ffcab"
+},
+{
+"path": "binance_funding/ALPHAUSDT-2021-01.parquet",
+"bytes": 3122,
+"sha256": "324f4a5e382c630546ffa561e24570f1e90c23b37ed6d59af0077eb575791ba7"
+},
+{
+"path": "binance_funding/ALPHAUSDT-2021-02.parquet",
+"bytes": 3015,
+"sha256": "d82c41bebe644f3acfb72554f275116dca82460626c49ec557a1c3bcc6e36c76"
+},
+{
+"path": "binance_funding/ALPHAUSDT-2021-05.parquet",
+"bytes": 2862,
+"sha256": "869c323f755ba6dbdc57c617a66a7950965dd701a3194c565cf2dc43a4099e02"
+},
+{
+"path": "binance_funding/ALPINEUSDT-2025-10.parquet",
+"bytes": 4095,
+"sha256": "370cc5b13f873eeed79a7af99a543cc8d39ea00368fdd4ff820bac15fa49c27a"
+},
+{
+"path": "binance_funding/ANCUSDT-2022-05.parquet",
+"bytes": 2163,
+"sha256": "1d48d088b4498f8bd6c1e6e7a85b542a87cf3987186d7a4afdedf708d1be2bd2"
+},
+{
+"path": "binance_funding/ANIMEUSDT-2025-12.parquet",
+"bytes": 8419,
+"sha256": "29cd606fcaa4f74544ecaac2a8c378d4fd4202bbb67499e7103ff8f6a5604efe"
+},
+{
+"path": "binance_funding/ANKRUSDT-2021-04.parquet",
+"bytes": 3091,
+"sha256": "e1a028ff334c2024a49b1021103e8d14f2d5abaa7b8f59a334c2358e8f0890f1"
+},
+{
+"path": "binance_funding/ANKRUSDT-2021-05.parquet",
+"bytes": 3065,
+"sha256": "ba3bef8b425b304a2888d8451556604c9d7962ead9896a60460f9b7871a34a18"
+},
+{
+"path": "binance_funding/API3USDT-2025-10.parquet",
+"bytes": 4606,
+"sha256": "a37dd7ac691cb382495ac7f28602786b4120ef014f66ec4aca85c5f053dc8abb"
+},
+{
+"path": "binance_funding/ARCUSDT-2025-02.parquet",
+"bytes": 3868,
+"sha256": "6e4eac4c000358c084f349fad0d080821124a3df6cfee8d375ec1969d1037297"
+},
+{
+"path": "binance_funding/ARCUSDT-2025-05.parquet",
+"bytes": 3802,
+"sha256": "e48efe8ecb5be92ab6ce50ca3bc3b77cc323392bf3c6b65c1a36b209ce54c792"
+},
+{
+"path": "binance_funding/ARCUSDT-2025-10.parquet",
+"bytes": 4288,
+"sha256": "9e87e997b6ed92a3acf214f68ade1f7c148af7fbe2ba1814e9820c2e03efbb8d"
+},
+{
+"path": "binance_funding/ARIAUSDT-2025-10.parquet",
+"bytes": 3589,
+"sha256": "3c20a506399152307d3bbc2d97531ede460916a7baf0771193039e2c87cad9dd"
+},
+{
+"path": "binance_funding/ARIAUSDT-2026-04.parquet",
+"bytes": 6502,
+"sha256": "a039b4006448eb00a1b337dfc92ac504e73bc6b2e4cf3bd651c975b509999656"
+},
+{
+"path": "binance_funding/ARKUSDT-2025-02.parquet",
+"bytes": 3307,
+"sha256": "1cbb03df7b62cc8f3555c61cd64e0fbb576c7053ea7ecea9e89a861c2346702e"
+},
+{
+"path": "binance_funding/AVAAIUSDT-2025-10.parquet",
+"bytes": 3990,
+"sha256": "2ef06855772747ef25fb7a835288957a41de2affb71ad11bd50a5a3b32306a21"
+},
+{
+"path": "binance_funding/AVNTUSDT-2025-10.parquet",
+"bytes": 4418,
+"sha256": "07eb5d73c8b987162e2c910c98e7ef151177bf8189b33d3dd127829798ac8352"
+},
+{
+"path": "binance_funding/AZTECUSDT-2026-02.parquet",
+"bytes": 5372,
+"sha256": "665ef7cd0bc450ec0ac95a4e07dfd96d56a4d86669b20b25604eeef2ffdc5c5e"
+},
+{
+"path": "binance_funding/BANDUSDT-2021-05.parquet",
+"bytes": 2848,
+"sha256": "c81aef8cc3d1452bb45b966e461710b971736dae98d84f9ad259f1ff23b8fc04"
+},
+{
+"path": "binance_funding/BANUSDT-2025-02.parquet",
+"bytes": 3808,
+"sha256": "cc942dedf8695de6359da68362524ec22ef4cac412fba2d744d3535232db52d8"
+},
+{
+"path": "binance_funding/BARDUSDT-2026-03.parquet",
+"bytes": 13302,
+"sha256": "3a6532bc7018106a350c47ca5655efee5f72990beb406025792016206b7d949a"
+},
+{
+"path": "binance_funding/BATUSDT-2021-04.parquet",
+"bytes": 2927,
+"sha256": "67efce7109a464d2ed7be25343fcd2d589a0247586fc3611a082f329f8187c6a"
+},
+{
+"path": "binance_funding/BDXNUSDT-2025-10.parquet",
+"bytes": 3965,
+"sha256": "4f3713b380a761e0b01ecd156f34f02b57d4c95ed42c73bd778f147c12c27c27"
+},
+{
+"path": "binance_funding/BDXNUSDT-2026-03.parquet",
+"bytes": 2719,
+"sha256": "21c3562255ae2b23fe9cb8ac31266bdbf72a524ef6b86e3ace9a2a2f17119676"
+},
+{
+"path": "binance_funding/BEATUSDT-2025-12.parquet",
+"bytes": 9441,
+"sha256": "ac3406ce9c60641c6ed5bfe1cfd8fc730f99c185a47fa4d10857c9371b1f247e"
+},
+{
+"path": "binance_funding/BELUSDT-2022-05.parquet",
+"bytes": 2947,
+"sha256": "dc7ee08885ff73d4c832f7c50d5afa1eda6883779223b71062231a876b349d0a"
+},
+{
+"path": "binance_funding/BIRBUSDT-2026-02.parquet",
+"bytes": 6348,
+"sha256": "24345eece9926dc1f8e80ac6f5867a788adb301d1c916a39123c5817b85d6179"
+},
+{
+"path": "binance_funding/BLESSUSDT-2025-10.parquet",
+"bytes": 4150,
+"sha256": "4f101aaae5d78810fb1185cb8ec1840ebeb585f4d1faacf5db5ea2bb0466eb5c"
+},
+{
+"path": "binance_funding/BNXUSDT-2025-02.parquet",
+"bytes": 3009,
+"sha256": "4257ddc6566d92ef12ee11678a246bbec5bfa82c15438942afdd8970a4d878f9"
+},
+{
+"path": "binance_funding/BNXUSDT-2025-03.parquet",
+"bytes": 3450,
+"sha256": "9fed6ef8de4a29ce6829919050695a624d980d94bcb7ba508a7f1144d357fc88"
+},
+{
+"path": "binance_funding/BOMEUSDT-2025-10.parquet",
+"bytes": 3942,
+"sha256": "db6b94e6f62c8b70f38a4ea26b20c0d0769a4deb8f56c1baeadf1325eafe3bec"
+},
+{
+"path": "binance_funding/BRUSDT-2025-10.parquet",
+"bytes": 3458,
+"sha256": "5fd8640d3510fa4a5f7b9abc690f527624066e77f81ac040d1fd02c77db6386e"
+},
+{
+"path": "binance_funding/BTRUSDT-2026-01.parquet",
+"bytes": 4333,
+"sha256": "da479d1efad9124ed698f343ffdd73ccbeef96c8742e141d249856126653fe53"
+},
+{
+"path": "binance_funding/BTSUSDT-2021-04.parquet",
+"bytes": 2974,
+"sha256": "9fe8802e48232968e45fa92873d7a3878ee0c5dd534613a11d1c721d45136865"
+},
+{
+"path": "binance_funding/BTSUSDT-2021-05.parquet",
+"bytes": 2805,
+"sha256": "c8d10ac351e1de796e98a2d5dce3338c3d0fd17388ed820c78b75a5a9da0d930"
+},
+{
+"path": "binance_funding/BULLAUSDT-2026-02.parquet",
+"bytes": 6141,
+"sha256": "09189888c1fca2b52137b85b387b2eed83d8d40941cbd4de6056bdccc8bdf7d0"
+},
+{
+"path": "binance_funding/BULLAUSDT-2026-04.parquet",
+"bytes": 5500,
+"sha256": "1fac388865c6c0a72d383778907a01f5c2576f9b65292b1845578fcf86ea8658"
+},
+{
+"path": "binance_funding/CATIUSDT-2024-12.parquet",
+"bytes": 3582,
+"sha256": "5259ceb42e94f2c81bf6e1d0a9213d5d2c93313efdcad9d3195ac83575d33c7e"
+},
+{
+"path": "binance_funding/CHESSUSDT-2025-10.parquet",
+"bytes": 3446,
+"sha256": "16d4c1921236774bfd531d3211a55e8f672ab274e2a45e842fa5478a4ef112e3"
+},
+{
+"path": "binance_funding/CHESSUSDT-2026-02.parquet",
+"bytes": 2085,
+"sha256": "93b9f96c3dc321af4c179402bfc2fc8f7847883eaec6dc699c40cc9430a5d5d4"
+},
+{
+"path": "binance_funding/CHRUSDT-2021-05.parquet",
+"bytes": 2915,
+"sha256": "6692f58907c4ac5e52d8c5c4bdf8312861ecae9d1db44e9de15af92666bc5167"
+},
+{
+"path": "binance_funding/CLOUSDT-2026-01.parquet",
+"bytes": 6359,
+"sha256": "307ea4121b3e2fcfd63aac66ee94758cd4d8e8d52b476eb7f5da0cf490c66c5f"
+},
+{
+"path": "binance_funding/CLOUSDT-2026-02.parquet",
+"bytes": 3886,
+"sha256": "df8ef7ea5b2dc212d5f0c14c13af8b1043db9574be2f733858342c27ad9ce931"
+},
+{
+"path": "binance_funding/COAIUSDT-2025-10.parquet",
+"bytes": 10361,
+"sha256": "4c75dfb891b8f89e94cd205b25f94c6802b275fbd5839f7dd9f1ed70da7d7028"
+},
+{
+"path": "binance_funding/COCOSUSDT-2023-05.parquet",
+"bytes": 2812,
+"sha256": "f0a4c7bef51faf7d0c950490d9049c98d49d45860567d7f42c094e9ac53332b0"
+},
+{
+"path": "binance_funding/COSUSDT-2025-10.parquet",
+"bytes": 3560,
+"sha256": "dbbe36669f4c5cda663193fa73232fdac1163a539db7cbea4c60650e3c548cc4"
+},
+{
+"path": "binance_funding/COTIUSDT-2021-09.parquet",
+"bytes": 2857,
+"sha256": "ca7e804409fe75232d887466acb596a0895243a1a919f4a4017f34a91f48fe07"
+},
+{
+"path": "binance_funding/COTIUSDT-2025-10.parquet",
+"bytes": 2593,
+"sha256": "9877862d4fd54af48da9227c8a2605c2da6cdde26b969b8a0daa9b70eb2f0c33"
+},
+{
+"path": "binance_funding/COTIUSDT-2026-08.parquet",
+"bytes": 14414,
+"sha256": "d822c136d27d8042efc1c72cdb3a9e9de4ee6704f29d6f3febf3d2aa95bf7ae6"
+},
+{
+"path": "binance_funding/CRVUSDT-2025-10.parquet",
+"bytes": 2939,
+"sha256": "36f448e7593a2924cb7a079a3d82f6e3add796ddd3df408e18dd7c01f3941b5f"
+},
+{
+"path": "binance_funding/CUDISUSDT-2025-11.parquet",
+"bytes": 3795,
+"sha256": "1c67359d731a264569efc84d51c1d01333b4e56e9292ad6da34249f6e3f3d6a5"
+},
+{
+"path": "binance_funding/CVCUSDT-2021-05.parquet",
+"bytes": 2869,
+"sha256": "66da8c13e4504c0ffb3665b55b27111ce45a3a35a6383e1359b138d95cf59bc7"
+},
+{
+"path": "binance_funding/CVCUSDT-2025-12.parquet",
+"bytes": 12846,
+"sha256": "bdfe7767b72c749459b27ef87734eb5e4f163997520ebd42f3697ac25507ea31"
+},
+{
+"path": "binance_funding/CVXUSDT-2025-10.parquet",
+"bytes": 3387,
+"sha256": "c3dd59f828d76588f7cde9427db39ddb15bfb67abca4f71863a4e63e49f711b2"
+},
+{
+"path": "binance_funding/CYBERUSDT-2023-08.parquet",
+"bytes": 2259,
+"sha256": "d7dfd6416c3fd01b5d5a685a8f188008094d1ba46d4afaa5ba77a9c86d35fe38"
+},
+{
+"path": "binance_funding/CYBERUSDT-2023-09.parquet",
+"bytes": 2963,
+"sha256": "8e4043abbf68750c956268812a603d79ddabdda6f2bca1098a79a19e16756d71"
+},
+{
+"path": "binance_funding/DAMUSDT-2026-04.parquet",
+"bytes": 4179,
+"sha256": "cc3d60d5ed5ac553d322df5bab5e1df2e63cf72725f33109d54b2c54c51f9c3a"
+},
+{
+"path": "binance_funding/DASHUSDT-2021-02.parquet",
+"bytes": 3007,
+"sha256": "dcf6e202310aa22dd623b3f63c9279eeb82184d985ae1bee7541fb56660d2f53"
+},
+{
+"path": "binance_funding/DASHUSDT-2021-04.parquet",
+"bytes": 2973,
+"sha256": "08afd6b08d89e918c02d83d11db1b080fd16a34f9ea2b91e4db5006b73da26a1"
+},
+{
+"path": "binance_funding/DEGOUSDT-2026-03.parquet",
+"bytes": 4378,
+"sha256": "f2094185e509601bcebebea54f6d1b7e165934ac0f8286566898a9391bc611b3"
+},
+{
+"path": "binance_funding/DENTUSDT-2025-10.parquet",
+"bytes": 2647,
+"sha256": "7b69764bfabafc96371fb32d4b426769eebb7e2ed57e37a112bb6846bd62d89a"
+},
+{
+"path": "binance_funding/DENTUSDT-2026-04.parquet",
+"bytes": 2458,
+"sha256": "1a12a45837f3ce1968e9cbd757ff906716f99a0c72d9b93717c420ac794e616a"
+},
+{
+"path": "binance_funding/DMCUSDT-2025-10.parquet",
+"bytes": 3483,
+"sha256": "efcc0b77aa2821e23d1c0aff7eba513ae9d81e127724747f8ed997ede7c41fd8"
+},
+{
+"path": "binance_funding/DOGEUSDT-2022-10.parquet",
+"bytes": 2846,
+"sha256": "869e3a3dfa795c23f72141536076bc50a4737ff286003c61a91283aa44f621e1"
+},
+{
+"path": "binance_funding/DRIFTUSDT-2026-03.parquet",
+"bytes": 3971,
+"sha256": "f5ebf097b5f8ac26d8327f8370c5a3c79766acad5a9756c3c1c8099ce80857e1"
+},
+{
+"path": "binance_funding/DRIFTUSDT-2026-04.parquet",
+"bytes": 6438,
+"sha256": "94cedcc710207513e807ce3465355226666e9703819e35b3452d5496e6d63e67"
+},
+{
+"path": "binance_funding/EDUUSDT-2025-10.parquet",
+"bytes": 3029,
+"sha256": "5d81970f9a41572836863a4a7682da52b0894e0542e81bba59457aef87cda522"
+},
+{
+"path": "binance_funding/EGLDUSDT-2021-02.parquet",
+"bytes": 3007,
+"sha256": "5e9ade10c6188401987d4377348d86d841d5629c7426d4c6454c79ea7f764013"
+},
+{
+"path": "binance_funding/EGLDUSDT-2021-04.parquet",
+"bytes": 2918,
+"sha256": "2c67fa0154cdc25f23247cf0a4a18c31e226dbe5b90f8b05a0ae9a7e6efb0b1e"
+},
+{
+"path": "binance_funding/ENJUSDT-2023-10.parquet",
+"bytes": 3196,
+"sha256": "2b3c14dbdcdd0b759b507a53192ce62188a75557d09d3e1574be507333ddbaaf"
+},
+{
+"path": "binance_funding/ENJUSDT-2026-03.parquet",
+"bytes": 5526,
+"sha256": "2b061215b35efa4d30555ca471b271d1bdf345fa07fd79c3682d394f0527a82d"
+},
+{
+"path": "binance_funding/ENJUSDT-2026-04.parquet",
+"bytes": 7803,
+"sha256": "86e0081e7cb69010a2b099cfa298e553082b5de8bdf6b3a5c6c5978212b23108"
+},
+{
+"path": "binance_funding/ENSOUSDT-2026-01.parquet",
+"bytes": 4061,
+"sha256": "ff2fd5d0d9d632441046d1c8d2c4cd47e552a3def9995d45a36066d5456f0a46"
+},
+{
+"path": "binance_funding/ENSOUSDT-2026-02.parquet",
+"bytes": 5407,
+"sha256": "bc279755adcd734b3f6e5b4eeaf433e1050bd406da7fb5aab1db1edb21c99f87"
+},
+{
+"path": "binance_funding/EPTUSDT-2026-01.parquet",
+"bytes": 3638,
+"sha256": "383c1ef7320c53a61bcdd79aa6441319083fa1c0affb39844bab21defe1a0127"
+},
+{
+"path": "binance_funding/ERAUSDT-2025-11.parquet",
+"bytes": 4275,
+"sha256": "09d16af08f8c25b8448a80fad46b38f637b2f3a21d5326a008dcf2f8c2777330"
+},
+{
+"path": "binance_funding/ESPORTSUSDT-2026-05.parquet",
+"bytes": 3665,
+"sha256": "efb4dff1fc8e81777e3ef64604afbdd53f45bf6a5166eb10693b2f4d0b907fc6"
+},
+{
+"path": "binance_funding/ESPUSDT-2026-02.parquet",
+"bytes": 4860,
+"sha256": "6832f58a952cd57a98e870a3b9610fc273dd93efb2ba8422b7bff099b718f987"
+},
+{
+"path": "binance_funding/FARTCOINUSDT-2025-10.parquet",
+"bytes": 3537,
+"sha256": "f60bb1796e7c16deadd84e58dc6f384026505dc1f1044810877def2dfb61a25b"
+},
+{
+"path": "binance_funding/FETUSDT-2025-10.parquet",
+"bytes": 2785,
+"sha256": "f7662d1dc6dfeef7709522fbdaa34e88834b5cfe1d395bd72e35efb90ef23e7c"
+},
+{
+"path": "binance_funding/FISUSDT-2025-10.parquet",
+"bytes": 3178,
+"sha256": "e5eb74ed2a851946fbbee01f2dbe50d0770be1a93855438e8e3b73e0a3bb27cd"
+},
+{
+"path": "binance_funding/FLOWUSDT-2025-12.parquet",
+"bytes": 4396,
+"sha256": "f4c50c8af92a9431c1f8359b0b2cf4e93ba1e44785ac8443a7d4253fef96416b"
+},
+{
+"path": "binance_funding/FLOWUSDT-2026-02.parquet",
+"bytes": 4403,
+"sha256": "5b79aa9eaf6ad612971c82face736e964355d80d418640157aee1fcec89b9748"
+},
+{
+"path": "binance_funding/FOLKSUSDT-2025-12.parquet",
+"bytes": 10040,
+"sha256": "0d641670898a0152d702b8f4c19b15c8558cc5f26cc62acfd14e4d1fceb6a8c3"
+},
+{
+"path": "binance_funding/FTTUSDT-2022-11.parquet",
+"bytes": 3283,
+"sha256": "d32a32b3024b8265b3c962e238027c4f658696971bd542b1728544055b0ebc87"
+},
+{
+"path": "binance_funding/FUNUSDT-2025-06.parquet",
+"bytes": 7598,
+"sha256": "79b45407cdc0ece996a7531cbed4bfe8ceca481807432674e35da85dbad6e752"
+},
+{
+"path": "binance_funding/FUSDT-2025-10.parquet",
+"bytes": 7470,
+"sha256": "882d1c1409b97fb17d55ce09e9ebac51c3726fc3f4a89049ae39ddd28b13a2ee"
+},
+{
+"path": "binance_funding/GLMUSDT-2024-04.parquet",
+"bytes": 3774,
+"sha256": "0e10ffd94bd8980168a24a23666b1ee0b60747eda9fbaa10323440e477e62739"
+},
+{
+"path": "binance_funding/GMXUSDT-2025-10.parquet",
+"bytes": 3056,
+"sha256": "e24a70ab9756cb05b5b67631cc000401f537f2181134bb80be492e2e28bb77fd"
+},
+{
+"path": "binance_funding/GRIFFAINUSDT-2025-10.parquet",
+"bytes": 3816,
+"sha256": "1e016b46dfd1620f5e582c3acbf4fd4d0689aedff14d26a4e3af7aafe1dca323"
+},
+{
+"path": "binance_funding/GUAUSDT-2026-06.parquet",
+"bytes": 4548,
+"sha256": "6ecadbf708e4d26a5535b4869f68867a32140a55317b3bcfd1e0464e311d0cf5"
+},
+{
+"path": "binance_funding/GUAUSDT-2026-07.parquet",
+"bytes": 4377,
+"sha256": "e3a127fb40c421b4b88400912c8202bb74b650bd07d76fad030ff93ede9a71e1"
+},
+{
+"path": "binance_funding/GUSDT-2026-03.parquet",
+"bytes": 5395,
+"sha256": "dfd0b41b9d58b8a8aaae08a729931f827a482992e4134732a5c67cac4300f756"
+},
+{
+"path": "binance_funding/HBARUSDT-2021-04.parquet",
+"bytes": 2934,
+"sha256": "3a2fe277b92fd3769dba2b01c7c38435ae3a2e63c5debbe12aa5afbd6a931f3b"
+},
+{
+"path": "binance_funding/HBARUSDT-2021-05.parquet",
+"bytes": 2800,
+"sha256": "00f17478966c8ebe039f8f239e8edf3b88472ba02644366b1050add1f733cb87"
+},
+{
+"path": "binance_funding/HEIUSDT-2025-10.parquet",
+"bytes": 3238,
+"sha256": "e5f9dec6789ba622d2376434d9fac6036bf992a1a01f9360f5d26dbe614a7b4b"
+},
+{
+"path": "binance_funding/HFTUSDT-2026-08.parquet",
+"bytes": 2044,
+"sha256": "d1ca3a4328a3b5f1259caa1c4af6cc328b979076c13d8aac1afc74ba41ce890a"
+},
+{
+"path": "binance_funding/HIGHUSDT-2025-10.parquet",
+"bytes": 2572,
+"sha256": "83b8105a15fdce6d7820d703732bccb104c73315e3adeaed057fec0c0fb9f19f"
+},
+{
+"path": "binance_funding/HIPPOUSDT-2025-11.parquet",
+"bytes": 10790,
+"sha256": "2209646f21896ba15014906f728a6223f22c467605fe306f0dceedb11c778e37"
+},
+{
+"path": "binance_funding/HUSDT-2026-06.parquet",
+"bytes": 6402,
+"sha256": "27ef297bfc2783c10910570fb8a81ac2dd2a115def06dbe0654f97abc92fc88d"
+},
+{
+"path": "binance_funding/ICPUSDT-2021-05.parquet",
+"bytes": 1404,
+"sha256": "dfd430f297c2d048961e6e6a25255239f20dd574b2fd8e2b569cf07bf4a102e8"
+},
+{
+"path": "binance_funding/IDOLUSDT-2025-10.parquet",
+"bytes": 3867,
+"sha256": "991cfa084482aec17037bf2e3989dd74d6113456362f825963f02974302bda7c"
+},
+{
+"path": "binance_funding/ILVUSDT-2025-10.parquet",
+"bytes": 3823,
+"sha256": "4024194ec26872eacc4b293c755cf7caf0c05575fe542571b69f0b2fab46493d"
+},
+{
+"path": "binance_funding/IMXUSDT-2025-10.parquet",
+"bytes": 4698,
+"sha256": "787ae3f964dec69e25bb4e36c6240ab2318ee3853bfb162b790b31bad8986a67"
+},
+{
+"path": "binance_funding/INITUSDT-2025-10.parquet",
+"bytes": 3694,
+"sha256": "5c5f9a5543209988cbbc4b006e0bdf103d84a94f7e5d7c0cbc1419f17480956f"
+},
+{
+"path": "binance_funding/INJUSDT-2024-01.parquet",
+"bytes": 2579,
+"sha256": "715a8e7ff27e6ee6442d2194f33c071ecfd7069c9d86d66173cd4a30873b56e5"
+},
+{
+"path": "binance_funding/IRUSDT-2026-04.parquet",
+"bytes": 3793,
+"sha256": "cd7340d718a1b34ff405dbedc44866591432d627874cbdf0bd8c0c072a4f943b"
+},
+{
+"path": "binance_funding/JTOUSDT-2025-10.parquet",
+"bytes": 4152,
+"sha256": "b2ea0823f5e2d05a15c7fcfa6d7ed591da627a6bc63d6d6a83c4c6adc0a973a2"
+},
+{
+"path": "binance_funding/KAVAUSDT-2021-04.parquet",
+"bytes": 2990,
+"sha256": "2d0c6c3d6e30cfda9dce68ba760cefd77ccf3a82f3184bdfca736e7f11d23d5a"
+},
+{
+"path": "binance_funding/KAVAUSDT-2024-12.parquet",
+"bytes": 2667,
+"sha256": "8eab61bbc38723204a926dd026db70ac84d472dcb668d8374b2926ae7dfd1d66"
+},
+{
+"path": "binance_funding/KAVAUSDT-2025-10.parquet",
+"bytes": 2996,
+"sha256": "a468221a55906f82b27ef69917a9e9691a847932270e0f0f48426fbe82bf6ab7"
+},
+{
+"path": "binance_funding/KEEPUSDT-2022-01.parquet",
+"bytes": 2657,
+"sha256": "409127852bf4750244790945e16548efcb44f4a0f6dd470a61cab7eb866456e2"
+},
+{
+"path": "binance_funding/KNCUSDT-2025-10.parquet",
+"bytes": 2722,
+"sha256": "3a566b3fec14ce64947e4387c0289b2ba33825efe6bf88b9223839ca385f7eab"
+},
+{
+"path": "binance_funding/KSMUSDT-2021-02.parquet",
+"bytes": 3015,
+"sha256": "c303dd70943b03f3065a9ffaafdc88c43096fe389440fbe0f463accdc9b4e21d"
+},
+{
+"path": "binance_funding/KSMUSDT-2021-03.parquet",
+"bytes": 3064,
+"sha256": "a30319ecfd8cb7b7acb70e37376aede2d5d08f212157e1da9aff5f0a1007cb11"
+},
+{
+"path": "binance_funding/KSMUSDT-2021-04.parquet",
+"bytes": 3043,
+"sha256": "02c1d22c53f18ca8fc89e3977ca085ec2648cb6bae1cc5ff6800ae4d5c36f310"
+},
+{
+"path": "binance_funding/KSMUSDT-2021-05.parquet",
+"bytes": 2795,
+"sha256": "adbad181392c8b8f349bf32ce847d1295d8c1a6a3a1a69df9adedea469ed8150"
+},
+{
+"path": "binance_funding/LAUSDT-2025-11.parquet",
+"bytes": 9335,
+"sha256": "d11e4a62b3a2c86a1547e2e3911ac75fdb6f3fb99dc133fadcd9b1b57b701188"
+},
+{
+"path": "binance_funding/LAUSDT-2026-02.parquet",
+"bytes": 6055,
+"sha256": "a64d5008f92f815146b311d4001a7a0fc1fec3e4413eae0ef634b6d4e3590485"
+},
+{
+"path": "binance_funding/LAYERUSDT-2025-11.parquet",
+"bytes": 7171,
+"sha256": "d4a9bea64f496b99ca82fe129bde565c9c2763359613d763b137157da5573f68"
+},
+{
+"path": "binance_funding/LEVERUSDT-2025-08.parquet",
+"bytes": 2928,
+"sha256": "9f87ea59b2bcb674c05b1335c2ff14f5217013cd8bef454a8919eaf28951109f"
+},
+{
+"path": "binance_funding/LEVERUSDT-2025-09.parquet",
+"bytes": 1818,
+"sha256": "20070b93ea76d3d81e446ba494bc105098c112acc782121f8f24438cf19cd8de"
+},
+{
+"path": "binance_funding/LIGHTUSDT-2025-12.parquet",
+"bytes": 4300,
+"sha256": "7354688f3caf45377180a65e77e6015e3caa5b8c1d948ab97efd87b6bd277ae9"
+},
+{
+"path": "binance_funding/LINAUSDT-2025-03.parquet",
+"bytes": 2558,
+"sha256": "455a94bbdfbf52a4d375e0ab1128417ff78c7bca28d68ca872e47786712d9b89"
+},
+{
+"path": "binance_funding/LITUSDT-2021-10.parquet",
+"bytes": 2935,
+"sha256": "df3417635cbebee851c35f596e59f654256f5f7d6a0a40c28fffa9ef232a4c0a"
+},
+{
+"path": "binance_funding/LPTUSDT-2025-05.parquet",
+"bytes": 5036,
+"sha256": "129a79f126574462a355601f0f69d9f28efbc5b5ffe60a4ec1bcd69eabfbdb2b"
+},
+{
+"path": "binance_funding/LPTUSDT-2025-06.parquet",
+"bytes": 13214,
+"sha256": "d9f902ecdfeecac06f9dec37ed5a7abf0ecacce86dc3f758f70aeef85561b091"
+},
+{
+"path": "binance_funding/LPTUSDT-2025-10.parquet",
+"bytes": 4481,
+"sha256": "edf9f8f74a3a4b768cb4c9abbd11ba0cf57d63645c032559ccaec2c800f28082"
+},
+{
+"path": "binance_funding/LSKUSDT-2025-11.parquet",
+"bytes": 10182,
+"sha256": "7bbf29ee6db061cb352210a468c41aa55e48afec5bbd0a42e95755a26afd74a6"
+},
+{
+"path": "binance_funding/LSKUSDT-2025-12.parquet",
+"bytes": 14240,
+"sha256": "1caa6e0d34714bfee79c82fae7b7ad56a70bf41b9394359b0695b08122d6e502"
+},
+{
+"path": "binance_funding/LUNAUSDT-2022-05.parquet",
+"bytes": 2305,
+"sha256": "5245f6c1b9cc03a8365d7e45947fbbabaab04db50628ddca0f178946ba20fe07"
+},
+{
+"path": "binance_funding/LYNUSDT-2026-03.parquet",
+"bytes": 7209,
+"sha256": "1558ae5b36463909dbfda069d983fc8289c4c8aab02df56e244051b6cf6db4d5"
+},
+{
+"path": "binance_funding/MAGICUSDT-2025-10.parquet",
+"bytes": 4470,
+"sha256": "71dddb36c430c2bfb30147310f094dff10f8fb3091135b1552b8c96df525d23e"
+},
+{
+"path": "binance_funding/MERLUSDT-2025-10.parquet",
+"bytes": 4058,
+"sha256": "abadaccf75d46014160e3772f30ae45e9b2666ab77af3372e2b46fa02b43cefd"
+},
+{
+"path": "binance_funding/MERLUSDT-2025-11.parquet",
+"bytes": 4995,
+"sha256": "2b3b1104e87511f944202a240e19296f9bbed930866d7f529ccb96d7f6ab5d92"
+},
+{
+"path": "binance_funding/MEUSDT-2025-10.parquet",
+"bytes": 6289,
+"sha256": "e7dc396640456638f344d6ce022d5d87755b6f08be28e2e6d7cd02202d356519"
+},
+{
+"path": "binance_funding/MEUSDT-2026-02.parquet",
+"bytes": 5109,
+"sha256": "dc02d814544d5ffbfa17ccf3b5dd8601ac62b9e3ff67a19732d097e5287e0ebf"
+},
+{
+"path": "binance_funding/MOVRUSDT-2025-10.parquet",
+"bytes": 3309,
+"sha256": "820cddd7c8b0cc03ef4ed33486d91e3c5c430ae3ede439bb6c2ec90207f31fad"
+},
+{
+"path": "binance_funding/MUSDT-2025-08.parquet",
+"bytes": 4610,
+"sha256": "1263512ca0c0375d606d220cca65e4fbff3869f5e38fe45ed037d9d6ce39ca10"
+},
+{
+"path": "binance_funding/MYROUSDT-2025-10.parquet",
+"bytes": 3739,
+"sha256": "2c7d631ac5129fbb8f111fccda0a9f7c2363b7feb6754c3063fd8e4e4d4537ea"
+},
+{
+"path": "binance_funding/MYXUSDT-2025-09.parquet",
+"bytes": 9223,
+"sha256": "191c65c90c6b7216a82c0427da54b8092e790fdb6a981afc83a224c448d68d17"
+},
+{
+"path": "binance_funding/MYXUSDT-2025-10.parquet",
+"bytes": 6263,
+"sha256": "28b45ae42214c08b53813491968a187403c0b3a7b8bfaa588653838140c29e5f"
+},
+{
+"path": "binance_funding/MYXUSDT-2025-12.parquet",
+"bytes": 3821,
+"sha256": "5fa0747f1393ed0de2b98ad44731f549301d5bb43c5cf2c16243ecdb897208d0"
+},
+{
+"path": "binance_funding/NAORISUSDT-2025-10.parquet",
+"bytes": 3542,
+"sha256": "125ac040ccfe143ba77432afd82b3854e316365552a178760d7326cdd0d8b06b"
+},
+{
+"path": "binance_funding/NEARUSDT-2021-02.parquet",
+"bytes": 2889,
+"sha256": "caf4cc621806e9a4d9ff59f895dc8d4637bb94bbb55007d0bd4cfa9a0692d275"
+},
+{
+"path": "binance_funding/NEARUSDT-2021-05.parquet",
+"bytes": 2761,
+"sha256": "c183830b2467ff908068adfb6be2de14176d637ca1579cf69264999f5ab005d9"
+},
+{
+"path": "binance_funding/NFPUSDT-2025-10.parquet",
+"bytes": 3355,
+"sha256": "e8d4642df5e78c4fab229e54f66d9e5b42c2cebb1d259a53f784b4a83638f9cc"
+},
+{
+"path": "binance_funding/NFPUSDT-2026-06.parquet",
+"bytes": 3400,
+"sha256": "cdf4eb250a49be97d8e74cb06bff86a03a6abe42c7622831f00644ca06f8e308"
+},
+{
+"path": "binance_funding/NFPUSDT-2026-07.parquet",
+"bytes": 2078,
+"sha256": "645ea7340bbf48a72bd3bd77ef701a0e9bb590119e8d9182eec0dcb53b824270"
+},
+{
+"path": "binance_funding/NKNUSDT-2021-04.parquet",
+"bytes": 2607,
+"sha256": "2abb5ab2373abdbe3f682eeab82372065969a35548bd68670318d0930ba258dc"
+},
+{
+"path": "binance_funding/NKNUSDT-2021-05.parquet",
+"bytes": 3011,
+"sha256": "bea8d89ae84cb98cca85d5b75176670597e3a6ea3a1d53f4e002676ff8b3793f"
+},
+{
+"path": "binance_funding/NMRUSDT-2025-11.parquet",
+"bytes": 4747,
+"sha256": "92cec2353e151f78991d2d03f1f09143c55aae4c3822e23d889942c5f695f5d1"
+},
+{
+"path": "binance_funding/NTRNUSDT-2025-10.parquet",
+"bytes": 3313,
+"sha256": "ef391e9ddd2de6aa7794dc97838237711ada72b3a74d22852745277e76811ede"
+},
+{
+"path": "binance_funding/NUUSDT-2022-02.parquet",
+"bytes": 2362,
+"sha256": "ef72be2fc560e5eccbf20a7d8dd3227ad0e726d3f8140fb522291b38950e88b1"
+},
+{
+"path": "binance_funding/OGNUSDT-2021-05.parquet",
+"bytes": 2899,
+"sha256": "f309371f86960a499c2917f2ffa74b0b0186315ecc3dec31ec0a0599fe64e728"
+},
+{
+"path": "binance_funding/OGNUSDT-2022-03.parquet",
+"bytes": 2716,
+"sha256": "afee34a737fc66e5ef3403cd85557c47e6e2fc8a8897cdfdbf9836355ebf150f"
+},
+{
+"path": "binance_funding/OMGUSDT-2021-02.parquet",
+"bytes": 2983,
+"sha256": "983b0c5d83559d9f789b9b0bb2b3f97ad8e394b29c9890425bd0edb687941261"
+},
+{
+"path": "binance_funding/OMGUSDT-2021-03.parquet",
+"bytes": 2872,
+"sha256": "3b7d5a0a95c976ed608906d06294ca87ff153eb180a004e0433415dbfec12666"
+},
+{
+"path": "binance_funding/OMGUSDT-2021-06.parquet",
+"bytes": 2426,
+"sha256": "34e42f70942accac7a3cbed3a6619e1321dc25a056e9a7bf4b94136b534694a6"
+},
+{
+"path": "binance_funding/OMGUSDT-2021-11.parquet",
+"bytes": 2855,
+"sha256": "c903caa2a75807aa25cd21c359392243f8a2b02e278d8072d200df9b2d36509d"
+},
+{
+"path": "binance_funding/OMUSDT-2026-02.parquet",
+"bytes": 7020,
+"sha256": "b2b8532e8fd35806878271364053e864ed24a98674dffe1984ae930b2ddc8de8"
+},
+{
+"path": "binance_funding/ONEUSDT-2026-09.parquet",
+"bytes": 6626,
+"sha256": "4966a147c5e30d70e9039053d1583bc9e2b29fffba87540c0fde679b8228d6e9"
+},
+{
+"path": "binance_funding/ONGUSDT-2026-04.parquet",
+"bytes": 4143,
+"sha256": "fd39a78ddc378e31727620511bc82f5a8a3aad61ff6a99cad6319901c34d65f9"
+},
+{
+"path": "binance_funding/OPUSDT-2025-10.parquet",
+"bytes": 2962,
+"sha256": "da36382d0e04f5057b5b98b4475ad87bdd649d5cd1a010483e1444d02b64b4d4"
+},
+{
+"path": "binance_funding/ORCAUSDT-2025-10.parquet",
+"bytes": 4087,
+"sha256": "23b616184545a7aeb7ced9a5d66948f27dbe89180e3088828f2861c750b9968b"
+},
+{
+"path": "binance_funding/ORCAUSDT-2025-11.parquet",
+"bytes": 5498,
+"sha256": "5004313807e0e1802db938b5cc966d91dcac08ca09fcafedad2b8c6e548fadf1"
+},
+{
+"path": "binance_funding/ORCAUSDT-2026-02.parquet",
+"bytes": 6579,
+"sha256": "6c42e2e2ac83a17b4dd0c92b1db3adccb2e9df1a189cec2d5f4064dbde2b816f"
+},
+{
+"path": "binance_funding/PHBUSDT-2025-10.parquet",
+"bytes": 2567,
+"sha256": "7e746c7c122750b15004c2432b08bcd72d72d6c30223189af501d1c68604d778"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2025-10.parquet",
+"bytes": 4706,
+"sha256": "591c8d1ee188c890722752f27e921ca6eabc8b4939a6c590bebd714371a1846c"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2025-11.parquet",
+"bytes": 6866,
+"sha256": "01dfb4a1931ff23ae83d9b80f33be3327f2f0e5c9b7aded8549db9d43076f5f3"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2025-12.parquet",
+"bytes": 14272,
+"sha256": "58c2ee15194d7a4e0c3eef5f97728f2369874491b675fe5357a5cd350c35ec5a"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2026-01.parquet",
+"bytes": 14343,
+"sha256": "888d06c598b719011c2d68d36e45ffa1b7c8a6e2d54fdac961952c8b92f35006"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2026-03.parquet",
+"bytes": 5380,
+"sha256": "503788ece53327aa0b359f5c242780b289c1464970da147f3563e4dc2d6410ee"
+},
+{
+"path": "binance_funding/PIPPINUSDT-2026-04.parquet",
+"bytes": 4664,
+"sha256": "a24811931628fb4f2687917ae11817c82bb9b2c0e698cbb0c0aae17fb4c8f9e3"
+},
+{
+"path": "binance_funding/PIXELUSDT-2026-03.parquet",
+"bytes": 5151,
+"sha256": "571df7b6cbb3e02fcc43ca2cd75a0c91d6b4ac4ea22def1c28e15efb9c47d7f9"
+},
+{
+"path": "binance_funding/PORTALUSDT-2025-10.parquet",
+"bytes": 3473,
+"sha256": "2b73a177c80b4380f265e994fa8b1680e49fe3019bce11f096c580c5a68d13d8"
+},
+{
+"path": "binance_funding/POWERUSDT-2026-02.parquet",
+"bytes": 5757,
+"sha256": "f5b2739f73baa21e6a2c7bbd3f4ffca00ba1f9b0fb0fb7d810991e96fb99d969"
+},
+{
+"path": "binance_funding/POWERUSDT-2026-03.parquet",
+"bytes": 6470,
+"sha256": "1540c7a1723f957991f6a8b3e85078efceec464eafb0fd3d6a9def1eac38362b"
+},
+{
+"path": "binance_funding/PROMPTUSDT-2025-10.parquet",
+"bytes": 3460,
+"sha256": "49b122265c23f9225bc482f6646814f6cdb9e1c8691d026d68db87597d7d6a0e"
+},
+{
+"path": "binance_funding/PTBUSDT-2026-03.parquet",
+"bytes": 4502,
+"sha256": "a51032fa7e75a71d3cfe58c07201c341cb87588793a75cfdd17834e9c8bccfdd"
+},
+{
+"path": "binance_funding/PUNDIXUSDT-2025-10.parquet",
+"bytes": 3640,
+"sha256": "344aa160d723880e4381f3e9589b8dd153e78f25163a979cfbaafabe905d0cbf"
+},
+{
+"path": "binance_funding/PYTHUSDT-2025-10.parquet",
+"bytes": 4439,
+"sha256": "cb03b58aa376621070e9bb27ab529717cb61c6437756ff5c58c594ccf8546993"
+},
+{
+"path": "binance_funding/QTUMUSDT-2021-03.parquet",
+"bytes": 3109,
+"sha256": "d0966f1b85e9aa3bea57648f3be29f90fa65c9abee1461d48c5d86724bf52a7b"
+},
+{
+"path": "binance_funding/QTUMUSDT-2021-04.parquet",
+"bytes": 2882,
+"sha256": "46b8505b37ad0106e1ba88d674f7bdd2eea821978d38c4f17de4d0e59eaf506e"
+},
+{
+"path": "binance_funding/QUICKUSDT-2025-10.parquet",
+"bytes": 3669,
+"sha256": "3f7749983883d8280661a5611ef347366016a600ccb6cec70dc084c440ea3cc3"
+},
+{
+"path": "binance_funding/RAREUSDT-2025-03.parquet",
+"bytes": 3901,
+"sha256": "0ecb6a4a0fb62206b2699db629bbee18f1fb21ebad3779f8ef2cae92fe17c988"
+},
+{
+"path": "binance_funding/RAREUSDT-2025-10.parquet",
+"bytes": 3977,
+"sha256": "866f93c5952cdae5bbd0531793b97ee13a07cd7ab80d35a1db9d4c45d40b9f2c"
+},
+{
+"path": "binance_funding/RAVEUSDT-2026-04.parquet",
+"bytes": 8025,
+"sha256": "47f1a20b29c3bb7284059ce25a17f0af26d90d97388727a26e41afed1d00d5a4"
+},
+{
+"path": "binance_funding/REDUSDT-2026-04.parquet",
+"bytes": 4353,
+"sha256": "69ec7cbbd10e9b154252aec4f3d4a490a16d2ff57f39457317977e38dd938ffc"
+},
+{
+"path": "binance_funding/REEFUSDT-2025-01.parquet",
+"bytes": 3798,
+"sha256": "19709ed88cab9bf3c510cfc27499b9786e2b44312ca9f4a82f2c0c158027cbd2"
+},
+{
+"path": "binance_funding/REIUSDT-2025-10.parquet",
+"bytes": 3579,
+"sha256": "0bb017531f263ebaa6f4e141e3355d860dcc8185d7ebe909ee12950456c1547a"
+},
+{
+"path": "binance_funding/RESOLVUSDT-2025-11.parquet",
+"bytes": 6042,
+"sha256": "722b2896e8cd93c8efaff5aa2430f911a04e593c6576da71937f50a7f503aeaa"
+},
+{
+"path": "binance_funding/RESOLVUSDT-2026-01.parquet",
+"bytes": 6602,
+"sha256": "ec446ff93979ddac0bf46f2de81245cdffdff836cc7966de14eac15c9127ddde"
+},
+{
+"path": "binance_funding/RIFUSDT-2025-10.parquet",
+"bytes": 3458,
+"sha256": "31a4403d45d8979eca47dc78e9d692ec1228f4762ce08a00dcff3a76794181c2"
+},
+{
+"path": "binance_funding/RIVERUSDT-2025-11.parquet",
+"bytes": 3814,
+"sha256": "bb31fbe121f3f7db2d55dd8088d58409898b04aefbcdb83f500349d29af57271"
+},
+{
+"path": "binance_funding/RIVERUSDT-2025-12.parquet",
+"bytes": 12808,
+"sha256": "a39c2fea340fdaea6229478ca566addcebd695e40f960093a39cf3b4a0f3b75f"
+},
+{
+"path": "binance_funding/RIVERUSDT-2026-01.parquet",
+"bytes": 11212,
+"sha256": "e696855a32d52a5b671d910409fa16d458bbcfffd2d38e3b9d6c9ff970ab68be"
+},
+{
+"path": "binance_funding/RIVERUSDT-2026-03.parquet",
+"bytes": 5164,
+"sha256": "9cc3d716a2d65942f538ac18839a9251e90b17ee04e79a03b125566a32cc62a8"
+},
+{
+"path": "binance_funding/ROSEUSDT-2024-11.parquet",
+"bytes": 2634,
+"sha256": "8e6b212d5ae1e81afdae35328acbbdd469e35074438c273d9fd9fb89c8d00967"
+},
+{
+"path": "binance_funding/ROSEUSDT-2024-12.parquet",
+"bytes": 2649,
+"sha256": "defb194dd55a877527465dd13889cf88b2fd38c9645e86b33d188a14c9820140"
+},
+{
+"path": "binance_funding/RPLUSDT-2025-10.parquet",
+"bytes": 3777,
+"sha256": "7de031c440597866170f17e661f024718e832a0e265a297415d0cf5c7c1d0d99"
+},
+{
+"path": "binance_funding/RPLUSDT-2026-02.parquet",
+"bytes": 5723,
+"sha256": "24418e00452a73edaaaf08906ce392f57e0ade7d0e190f5f846310e64cacc5dd"
+},
+{
+"path": "binance_funding/RSRUSDT-2024-11.parquet",
+"bytes": 2649,
+"sha256": "069dc4e6893c2ea951e0e8c3683d00586a7f64eaf44a2462dfaa081738f3ce2d"
+},
+{
+"path": "binance_funding/RSRUSDT-2024-12.parquet",
+"bytes": 2829,
+"sha256": "ad9ecf5752fa0cc644d88f5952da739596c005b401926606feeeaf7a0a32c86f"
+},
+{
+"path": "binance_funding/RVVUSDT-2025-12.parquet",
+"bytes": 3873,
+"sha256": "02a0fe1728998b7970536dced2b07c599a529d4e06be82dae9f7e8c5b8b0cd9f"
+},
+{
+"path": "binance_funding/RVVUSDT-2026-02.parquet",
+"bytes": 2588,
+"sha256": "6f5a7826503d11c119dbfa063da4d29397a6aaa0f8d3e3520d72c9736f4cb91d"
+},
+{
+"path": "binance_funding/SAGAUSDT-2025-10.parquet",
+"bytes": 3692,
+"sha256": "96da8a8fa9307560fd50417d05ded57997aeae75d5cf206cf293d7bc9a474d2c"
+},
+{
+"path": "binance_funding/SAHARAUSDT-2025-11.parquet",
+"bytes": 3586,
+"sha256": "7ea44009601f2dae116a0588a6eb0487da8aa66dd9f44243f041d6264a235757"
+},
+{
+"path": "binance_funding/SEIUSDT-2025-10.parquet",
+"bytes": 3113,
+"sha256": "316cb7d462cad468cf3b96ebd2fe6cf4dbc3f24f2579d3002b6181ee2e08a0d1"
+},
+{
+"path": "binance_funding/SENTUSDT-2026-01.parquet",
+"bytes": 4275,
+"sha256": "5a31ceb608e4ab45166164365a851ed7ebe08f94f483a5c4290ef918c483f247"
+},
+{
+"path": "binance_funding/SFPUSDT-2025-10.parquet",
+"bytes": 2531,
+"sha256": "c206af77ff0947e59a9b963727ac587e80e78ee5e875f271e250f19ab2a36d1f"
+},
+{
+"path": "binance_funding/SHELLUSDT-2025-10.parquet",
+"bytes": 4155,
+"sha256": "ba461d9898a0f8d28ab02cd5dd0959908b427c913ee19930b8bcf7441fc40afe"
+},
+{
+"path": "binance_funding/SIRENUSDT-2025-10.parquet",
+"bytes": 3999,
+"sha256": "868fb2ee8af06f1907f0cc536adb87306039d80bdd6aa6997196700e66fa8125"
+},
+{
+"path": "binance_funding/SIRENUSDT-2026-04.parquet",
+"bytes": 9329,
+"sha256": "47c4aba9ff4af0d8e04e5df69faf98462b61c4546ce98f542cbf781c2938af95"
+},
+{
+"path": "binance_funding/SIRENUSDT-2026-06.parquet",
+"bytes": 4604,
+"sha256": "288accd14932122c250cf10f4fea82d4609830a36679dbb8692347a538b55a52"
+},
+{
+"path": "binance_funding/SKRUSDT-2026-02.parquet",
+"bytes": 5882,
+"sha256": "8b8d29a37f9365d99213eba925ec02841f4fcb282293d5129c4b0a5d8fd449ee"
+},
+{
+"path": "binance_funding/SKYAIUSDT-2025-10.parquet",
+"bytes": 3382,
+"sha256": "c262007109e961945780c4bd2082529de0f0e7ef55a648a9deddee40a7d46dcd"
+},
+{
+"path": "binance_funding/SNXUSDT-2025-10.parquet",
+"bytes": 2835,
+"sha256": "506664e4f8c3a134cafdf51d89d0590bee1c0856f7f2f627b2a54bc69c89f77d"
+},
+{
+"path": "binance_funding/SOLUSDT-2022-11.parquet",
+"bytes": 4330,
+"sha256": "f006625fdb6921fa25595fa1fafe4148b3a00d56274e41df5295dd3012617d4d"
+},
+{
+"path": "binance_funding/SOONUSDT-2025-11.parquet",
+"bytes": 11741,
+"sha256": "29ae833b8046a7ccab71d790582def154a766cd59f2dedd0380915dfab095397"
+},
+{
+"path": "binance_funding/SOPHUSDT-2025-12.parquet",
+"bytes": 7532,
+"sha256": "f850ef04aad9f790af3762aa1c1844c6173a18d07cc7c0622bf5a6f7018e263f"
+},
+{
+"path": "binance_funding/SPCXUSDT-2026-06.parquet",
+"bytes": 2641,
+"sha256": "4f1e38a0a53c2a0c9c43778162ace00ed1542862ccd28b369c7737d790a3bdf1"
+},
+{
+"path": "binance_funding/SPXUSDT-2025-02.parquet",
+"bytes": 3617,
+"sha256": "b21b14a413f7593de4e012dca59b0f32cc789fed25660b3aaafd278feee7647a"
+},
+{
+"path": "binance_funding/SRMUSDT-2021-01.parquet",
+"bytes": 3073,
+"sha256": "c0e93b2de66d235e2ec719c4e01be73530165198a677c1f1d0f700c68da125e9"
+},
+{
+"path": "binance_funding/SRMUSDT-2021-04.parquet",
+"bytes": 2989,
+"sha256": "b927f8f413d61737c4b97d700bf900f5ab8e44d4fc02de7891dbe9c2a434ff0d"
+},
+{
+"path": "binance_funding/SRMUSDT-2021-05.parquet",
+"bytes": 2987,
+"sha256": "6b3e65fb56d1840e2da1df33757ed3e463d85ef78b8ab5e894d9c75171570ebe"
+},
+{
+"path": "binance_funding/SRMUSDT-2021-06.parquet",
+"bytes": 2974,
+"sha256": "dfe5f1a1b6d800f65b6ca1b4ee07ed4cf5e55db0f4db2ce71917c415eb2d8ddb"
+},
+{
+"path": "binance_funding/SRMUSDT-2022-11.parquet",
+"bytes": 2615,
+"sha256": "f05a38ae1c78d3c44ca73fdd782f6c10d2f1d83974a763216491f8767aa541c2"
+},
+{
+"path": "binance_funding/STEEMUSDT-2026-02.parquet",
+"bytes": 5626,
+"sha256": "77f0174a2d1abc2b655e778076cd28f767bc9fcd45baecac0db82e4aee760ed4"
+},
+{
+"path": "binance_funding/STRKUSDT-2025-10.parquet",
+"bytes": 4279,
+"sha256": "151182ff38b70da91d5e696e790d08ac9fc23fc762518b58710ce6bc0139f0e6"
+},
+{
+"path": "binance_funding/SUNUSDT-2025-10.parquet",
+"bytes": 4071,
+"sha256": "8208cb899fefc1e881632223599eef8708ff9ec3746dffbd8829d072918c1d68"
+},
+{
+"path": "binance_funding/SUPERUSDT-2025-10.parquet",
+"bytes": 13563,
+"sha256": "6cb74f7d14749c88fcf7263a4305c788c11f3fece69aa605841c9b14651f4c75"
+},
+{
+"path": "binance_funding/SUPERUSDT-2025-11.parquet",
+"bytes": 6565,
+"sha256": "616105531ebd49c6ce9b9ffe17af804e1a0501af2eed6a157f62cbe5e50c83c9"
+},
+{
+"path": "binance_funding/SUPERUSDT-2025-12.parquet",
+"bytes": 14520,
+"sha256": "c7b7be8f0e587cb08b2f6d5e46b1ba1bf8730564868f2db3c188f854549a16ff"
+},
+{
+"path": "binance_funding/SUSHIUSDT-2025-10.parquet",
+"bytes": 2971,
+"sha256": "b5480c3f0b6e240ba17787d06f213c193f520616c44e2068a87cd3f0df63ea19"
+},
+{
+"path": "binance_funding/SWARMSUSDT-2025-10.parquet",
+"bytes": 4354,
+"sha256": "7b510eae40733e854aff87bff86eaaca49681d3c52160f8ef34654f96b9d6704"
+},
+{
+"path": "binance_funding/SXPUSDT-2021-05.parquet",
+"bytes": 2827,
+"sha256": "90ef0c839675c2417f06e081852528d65bccdd5bd4aca9cf4e0ddbe798f5c3b8"
+},
+{
+"path": "binance_funding/SXPUSDT-2023-03.parquet",
+"bytes": 2621,
+"sha256": "b94f6dd3a63b8f18d16358e524f4b53d5eaae974d41c3ba2bfe5dfd317ac2580"
+},
+{
+"path": "binance_funding/SXPUSDT-2023-04.parquet",
+"bytes": 3145,
+"sha256": "9ff5dc45b6855221fdddd958dc7be2a7dbd8fe2680ec77006a5ddd8f98baca48"
+},
+{
+"path": "binance_funding/SYNUSDT-2025-10.parquet",
+"bytes": 3469,
+"sha256": "c0bc67e66c8588cff6fe9f6a5312b47afc30693c378aa531d5dcc066646f299f"
+},
+{
+"path": "binance_funding/TAGUSDT-2025-10.parquet",
+"bytes": 3785,
+"sha256": "641bbd9ae1a41e0f0c11a6f31bc4979e71509a68fd58b95990245432219f45ad"
+},
+{
+"path": "binance_funding/TAIKOUSDT-2026-06.parquet",
+"bytes": 3842,
+"sha256": "2b67766689a5aa391a77e8d7ee5228df99bc363cc8cbbbdaac5f712c9d611a9a"
+},
+{
+"path": "binance_funding/TAIKOUSDT-2026-07.parquet",
+"bytes": 4057,
+"sha256": "ecd7a1894c90866e6c0d40aa29f44dcdfafef3efcf60d1c0171a84a65509433e"
+},
+{
+"path": "binance_funding/TAUSDT-2025-10.parquet",
+"bytes": 3706,
+"sha256": "be03fbb0907be632c1583648abda09f0be0d56bbd78cf6036a0860af1e4c46c8"
+},
+{
+"path": "binance_funding/TNSRUSDT-2025-11.parquet",
+"bytes": 7783,
+"sha256": "6f066d560abadbed956fe54bd0159fd31313c5ccf9b9f093005257c6a3fe3428"
+},
+{
+"path": "binance_funding/TOKENUSDT-2025-10.parquet",
+"bytes": 4026,
+"sha256": "86844b679f9b0ad68f4a660e41bf9273b4bbecf0866b41ef52223a3d12ae0c3e"
+},
+{
+"path": "binance_funding/TOMOUSDT-2023-11.parquet",
+"bytes": 2572,
+"sha256": "470b1f337e4d9bee1a4a2e82c86d3af8b00ca73046fb80f6b01b65c98366d6b2"
+},
+{
+"path": "binance_funding/TRADOORUSDT-2025-11.parquet",
+"bytes": 3960,
+"sha256": "6597b8fefa16565e2176f1d1b512d901029808da2d650152f897c32d357affad"
+},
+{
+"path": "binance_funding/TRBUSDT-2023-12.parquet",
+"bytes": 4613,
+"sha256": "00db4ae10837a364654d4de55d2855abfb6cb5363f465309dad49cabf3041835"
+},
+{
+"path": "binance_funding/TRBUSDT-2024-01.parquet",
+"bytes": 3500,
+"sha256": "b032ae2d325195974d041092e440f2b1c2769e59a5d826da25547108134d517a"
+},
+{
+"path": "binance_funding/TRUSTUSDT-2025-11.parquet",
+"bytes": 6560,
+"sha256": "7127827cf9998086c1097aa3846e785e35f5bf4aa683be40b37e5fa4c86c1462"
+},
+{
+"path": "binance_funding/TRUUSDT-2026-04.parquet",
+"bytes": 2611,
+"sha256": "55c26bd02d40f7e39f6d82372d07aace80fbadb2f1e1cf473ea432de59249735"
+},
+{
+"path": "binance_funding/VANRYUSDT-2025-10.parquet",
+"bytes": 3541,
+"sha256": "6a25299e75ea4a3a0a61a887634d2bab997482d4e5daf5bba9b48d17c863f0b3"
+},
+{
+"path": "binance_funding/VELVETUSDT-2025-10.parquet",
+"bytes": 4318,
+"sha256": "51a31803fd152c425d71cb085b68910633066b2aa379a8bec66f8df1b823ea89"
+},
+{
+"path": "binance_funding/VETUSDT-2021-04.parquet",
+"bytes": 3091,
+"sha256": "19fec1f253817c7696e4de535d32d6c6b8e15e85b7e6a553f9a96dba2dad26d1"
+},
+{
+"path": "binance_funding/VFYUSDT-2025-10.parquet",
+"bytes": 4008,
+"sha256": "d1d32957225dc10fece57c9b17116bf66a3100409a199b5aef5b4758dc406adb"
+},
+{
+"path": "binance_funding/VOXELUSDT-2025-04.parquet",
+"bytes": 6432,
+"sha256": "d0b97e7398ac60d1598dc1cce026e01e0949b366f3fba2cbfed922436008eaea"
+},
+{
+"path": "binance_funding/VVVUSDT-2025-10.parquet",
+"bytes": 4416,
+"sha256": "b07d798d6f93b20675bc69f6a5097a0fb5ee0d8cf980e1ca3e2402fda4c34b92"
+},
+{
+"path": "binance_funding/WAVESUSDT-2021-02.parquet",
+"bytes": 2913,
+"sha256": "467514fb6dce27f051fd5fb652d337aa70d0db7c2641d146a4babd0ef4c8aec6"
+},
+{
+"path": "binance_funding/WAVESUSDT-2021-04.parquet",
+"bytes": 2979,
+"sha256": "ee8af567bb14fdc3cbea4c673f21dc9f503c7d769bf4dff8467ca6e7eb13ea68"
+},
+{
+"path": "binance_funding/WAVESUSDT-2021-05.parquet",
+"bytes": 2889,
+"sha256": "64c395b72a21672d6b4d1dcfdce542d4974c03c5db623abdb2edbc7d33ff881a"
+},
+{
+"path": "binance_funding/XCNUSDT-2025-10.parquet",
+"bytes": 3998,
+"sha256": "296557c92ec30762a3440cb7dd417078bb4f245db36e693a4fecf53ade8bf0db"
+},
+{
+"path": "binance_funding/XEMUSDT-2021-05.parquet",
+"bytes": 2921,
+"sha256": "c1d6b10726b443eb6861e1f141f854fef19a7c0ee15cb3d2942911146c3d2b00"
+},
+{
+"path": "binance_funding/XLMUSDT-2021-05.parquet",
+"bytes": 2915,
+"sha256": "9f2189fc2c8198b71106326be356795caf646133b7024cd77b7258bbc3597e08"
+},
+{
+"path": "binance_funding/XMRUSDT-2021-04.parquet",
+"bytes": 2941,
+"sha256": "11aef8bfc168db607df641a0897d7c051081de6411084f0ccd7114f3fcd8b57d"
+},
+{
+"path": "binance_funding/XNYUSDT-2025-10.parquet",
+"bytes": 3608,
+"sha256": "cb19231712543942ea4742c18d75de94fe9d71dd4c1acb0d5c711d00cec06373"
+},
+{
+"path": "binance_funding/XTZUSDT-2021-05.parquet",
+"bytes": 2843,
+"sha256": "08264422a728b0921fbf23438ab56545c0ed15e5577a07c69bd484816dc6ab73"
+},
+{
+"path": "binance_funding/YALAUSDT-2025-10.parquet",
+"bytes": 3178,
+"sha256": "e5eb74ed2a851946fbbee01f2dbe50d0770be1a93855438e8e3b73e0a3bb27cd"
+},
+{
+"path": "binance_funding/YALAUSDT-2026-02.parquet",
+"bytes": 2463,
+"sha256": "e3f6e7c7236bc69bab1b2545450bd3e1b75d4b8e48ebc51857e254ff6a9acb78"
+},
+{
+"path": "binance_funding/ZENUSDT-2021-02.parquet",
+"bytes": 2999,
+"sha256": "54d07990ac12f8be033a83e74f4c673db4e118ba6fbbb0ce70797fb04f5c837c"
+},
+{
+"path": "binance_funding/ZENUSDT-2021-04.parquet",
+"bytes": 3031,
+"sha256": "82f1bee964bbfbfdd2ef3129c10bde0053e81efc1d35edcee10b4f07de942207"
+},
+{
+"path": "binance_funding/ZEREBROUSDT-2025-10.parquet",
+"bytes": 4553,
+"sha256": "d160083e73a62fbad32cf174665d299e5f639f1ee1e7fa630668d24944e5e37e"
+},
+{
+"path": "binance_funding/ZILUSDT-2021-02.parquet",
+"bytes": 2904,
+"sha256": "9a8b100364b367780df10ad1dd4681a2f917dd54420cc698de27362eb4ac068a"
+},
+{
+"path": "binance_funding/ZILUSDT-2021-05.parquet",
+"bytes": 3029,
+"sha256": "a7e2011ea93339c95da975878f1d972e73543ee8b572bd24b49010029a27ff3b"
+},
+{
+"path": "binance_funding/ZILUSDT-2026-01.parquet",
+"bytes": 2590,
+"sha256": "d05452721ce4d7ea629d05c4e1565ac367ed15621ce984d5d3854b043ecd152e"
+},
+{
+"path": "binance_funding/ZILUSDT-2026-02.parquet",
+"bytes": 7302,
+"sha256": "b45d3f7dccccfc9e7d6cca5f005610a1048d051dcec6fe3ddcd6ba76d14f7b19"
+},
+{
+"path": "binance_funding/ZKJUSDT-2025-10.parquet",
+"bytes": 3681,
+"sha256": "033d1c6f65aa2442e427e75cf71a9653d2c294253507a60bf4b55297815e8ecc"
+},
+{
+"path": "binance_funding/ZKJUSDT-2026-04.parquet",
+"bytes": 3457,
+"sha256": "c5ba68fce061558b0f3a146197d4d51f4df70dec89e4194f290f1b5990e622b5"
+},
+{
+"path": "binance_funding/ZKPUSDT-2026-01.parquet",
+"bytes": 6273,
+"sha256": "714f60203f36888d817c277416c4996317d605566533f9528231a2dd3015de9d"
+},
+{
+"path": "binance_funding/ZKPUSDT-2026-02.parquet",
+"bytes": 7564,
+"sha256": "546cf195947fc2c63b65a18fb2f26de06f1ef7458c34e96feb5bd57c93d762c8"
+},
+{
+"path": "binance_funding/ZKUSDT-2026-01.parquet",
+"bytes": 4472,
+"sha256": "574c4843eeaa96e998a77ab6916b45ce8838c3a74d6b3f918346141a324218ca"
+},
+{
+"path": "binance_funding/ZKUSDT-2026-02.parquet",
+"bytes": 5249,
+"sha256": "78916384f5223674078d67f2d7edc58b7ac159fcd4217431e6cdb18989e6ed6d"
+},
+{
+"path": "binance_funding/\u9f99\u867eUSDT-2026-08.parquet",
+"bytes": 4626,
+"sha256": "6192a522341d59323a53601a6deafc214a20510d712bf579ce02d1418b707a95"
+},
+{
+"path": "gate/ACE_USDT-202512.parquet",
+"bytes": 527583,
+"sha256": "5c82b1a54332bab5139a880d3486d96643ad1a87f0efb94563a9f510ba85e16a"
+},
+{
+"path": "gate/AIOT_USDT-202510.parquet",
+"bytes": 472971,
+"sha256": "b265df36fcb33b45dfd4c14d47ca7c05b5feb63e41e0873f0855d4d1289bbef2"
+},
+{
+"path": "gate/AIO_USDT-202510.parquet",
+"bytes": 446269,
+"sha256": "fcc1c7a7cbabc179b933235ddb3a071ca0eb4338a9740f5e867b3995d55df2f0"
+},
+{
+"path": "gate/ALICE_USDT-202105.parquet",
+"bytes": 578219,
+"sha256": "67ba063fd0a8538612d4ceee2182516f1774d4456af8f0f2eb70a9854bf0a19a"
+},
+{
+"path": "gate/ALPHA_USDT-202101.parquet",
+"bytes": 135672,
+"sha256": "04f22a6f4614a3fa00ab95c92dafe42d8c65b9d0a55973d691b18d5712362423"
+},
+{
+"path": "gate/ALPHA_USDT-202102.parquet",
+"bytes": 64082,
+"sha256": "28284e252aa82e9656e0b30535c7e1341107ae64414e45fc2c1f0a02781486c5"
+},
+{
+"path": "gate/ALPHA_USDT-202105.parquet",
+"bytes": 594663,
+"sha256": "86f21bb401cdf50ac7b2cf1fad69c18f041fc6a1f582d2101198a70edaaefffb"
+},
+{
+"path": "gate/ALPINE_USDT-202510.parquet",
+"bytes": 622823,
+"sha256": "0aacf9e5a0853a0bb048865ccd0b614d5f54154a134e78ef2289973db9358824"
+},
+{
+"path": "gate/ANC_USDT-202205.parquet",
+"bytes": 834239,
+"sha256": "ee7b71338b9ef19b36972d9552d0d0c193a57f79f3960886dc254591deb1c6bf"
+},
+{
+"path": "gate/ANKR_USDT-202104.parquet",
+"bytes": 146488,
+"sha256": "e7a802c6ff4550d5b7aff47c818f41f1fb63786f6f7c836dad5c498cea4b198f"
+},
+{
+"path": "gate/ANKR_USDT-202105.parquet",
+"bytes": 578322,
+"sha256": "0b504fa10de93d903e47398f188c4cf83578ba8e7d7c9bd01c04749d79dfe094"
+},
+{
+"path": "gate/ARC_USDT-202510.parquet",
+"bytes": 467995,
+"sha256": "af1b9ce69273679623974a47f53f97f59a00cfedabb449a7a2de21e54dcf2e3d"
+},
+{
+"path": "gate/ARIA_USDT-202510.parquet",
+"bytes": 343567,
+"sha256": "b7854da97e7e79f827f487f2d298720c302f800ee14d178c0b2e7fd777b77580"
+},
+{
+"path": "gate/AVAAI_USDT-202510.parquet",
+"bytes": 456818,
+"sha256": "566f0fed19934682f116e08f954a7cf4ee59503c273bc0ffa5cf4a5122e1aae6"
+},
+{
+"path": "gate/AVNT_USDT-202510.parquet",
+"bytes": 738866,
+"sha256": "c3e833ea8c82b8510a2324ec8f9c28d610937eca7a9a83dffe15bacdab3628c5"
+},
+{
+"path": "gate/BAND_USDT-202105.parquet",
+"bytes": 537293,
+"sha256": "1f697188f1c5b43cbaf42ad55b220cb068adf92018eb4b90b82cbd456cd43ecb"
+},
+{
+"path": "gate/BAT_USDT-202104.parquet",
+"bytes": 114050,
+"sha256": "08d7d39030a795cf104b59c1c3287d403dc4d44b4842dc86c83c0e54f20042c5"
+},
+{
+"path": "gate/BDXN_USDT-202510.parquet",
+"bytes": 443341,
+"sha256": "195a8a088f0e6b6818aa73052463e98abd8e9eb4135c957f0e204ae2e2b2cfe2"
+},
+{
+"path": "gate/BLESS_USDT-202510.parquet",
+"bytes": 788793,
+"sha256": "68c5500707cca0579c81cf8f99b3783ad20832196647205bc7f01dd37a0459e4"
+},
+{
+"path": "gate/BOME_USDT-202510.parquet",
+"bytes": 508062,
+"sha256": "807361ba156e54fafd517c29cf393fe050e6c9e284f9cae837b607c2381e26b2"
+},
+{
+"path": "gate/BR_USDT-202510.parquet",
+"bytes": 262207,
+"sha256": "39a8d4680779e0c3cc04168ef33f76d2926849ecb56145dca95e64202e40ad09"
+},
+{
+"path": "gate/CHESS_USDT-202510.parquet",
+"bytes": 420832,
+"sha256": "fba0f1c110391f027027824dd747310b5e090b66ad0f2b63ef31a6ca7bc690e0"
+},
+{
+"path": "gate/CHR_USDT-202105.parquet",
+"bytes": 335572,
+"sha256": "9b1d0de94353b18cafbbe3ace6812d0913596ca382ce792de59f1fadf9bbd6dc"
+},
+{
+"path": "gate/COCOS_USDT-202305.parquet",
+"bytes": 110486,
+"sha256": "4c6443f271148a642f8e24434c3c8aae38d2a7e08298bf758518a61350127aee"
+},
+{
+"path": "gate/COS_USDT-202510.parquet",
+"bytes": 266512,
+"sha256": "f83fc23443a975cb2062964d417e8c017b8ce44bc70f410fff8e92676b7b7220"
+},
+{
+"path": "gate/COTI_USDT-202109.parquet",
+"bytes": 200117,
+"sha256": "a709b404b1afae170f629ee37d8f591272acb1bd0eef04d239386015bef28bd8"
+},
+{
+"path": "gate/COTI_USDT-202510.parquet",
+"bytes": 499581,
+"sha256": "1fc4ec6620e966c443341f8022336768d0bc9d487b9e72f9a1886971199db13b"
+},
+{
+"path": "gate/CUDIS_USDT-202511.parquet",
+"bytes": 395494,
+"sha256": "e47c5c6757c57ae3c635a0bb6fa77237b7d77040279a546668d9f7eb1c4d1f92"
+},
+{
+"path": "gate/CVC_USDT-202105.parquet",
+"bytes": 873264,
+"sha256": "ab6782a9b94c7eb2af324a7c0c8b11971dd6756c19948bc973fe3927f4d887ed"
+},
+{
+"path": "gate/DASH_USDT-202102.parquet",
+"bytes": 140124,
+"sha256": "64e8bb3df00d02554b7a445fe42b8502e6b84030e68512ad28da8a3c047e5b94"
+},
+{
+"path": "gate/DASH_USDT-202104.parquet",
+"bytes": 90135,
+"sha256": "9c7f2320e8e5bd68e94584b8dcdfa35a72a48c3c66cf818b2b6f67ee60dbf51c"
+},
+{
+"path": "gate/DENT_USDT-202510.parquet",
+"bytes": 203305,
+"sha256": "80112a05f03f6ea7088745c96ffc3d66b7c637062b34919522f8fd8b2316173b"
+},
+{
+"path": "gate/DMC_USDT-202510.parquet",
+"bytes": 262065,
+"sha256": "a869af9709fb83a535d80f7b71223990389e6edae8a079ee0271195651e6f059"
+},
+{
+"path": "gate/EDU_USDT-202510.parquet",
+"bytes": 616599,
+"sha256": "16c7ca224c48a87f19aef8435cf9f7078d0cb9854fb6a7ce4b37cd0d27dd4fa4"
+},
+{
+"path": "gate/EGLD_USDT-202102.parquet",
+"bytes": 91957,
+"sha256": "99898ba286e59c84f6194ad07ccc213e2ec40616781eed467aeff619694344ca"
+},
+{
+"path": "gate/EGLD_USDT-202104.parquet",
+"bytes": 77426,
+"sha256": "8660ea4654711911a04f5196c71b55072dc0d7264e49ffd0b0d2ca8dc3b368d9"
+},
+{
+"path": "gate/ENJ_USDT-202310.parquet",
+"bytes": 193416,
+"sha256": "3a2dd3b764838cd79578baf7c4c208ae8c35c78cad005e45fb85caa80766af62"
+},
+{
+"path": "gate/FARTCOIN_USDT-202510.parquet",
+"bytes": 861403,
+"sha256": "0cfb0fbfcd4e97ab611445f0eb32e8ace9ef58c4182f55cf96202b8c5e47d1c7"
+},
+{
+"path": "gate/FIS_USDT-202510.parquet",
+"bytes": 230226,
+"sha256": "57ec4f081aac93250714b90866d54520d6b73d0da4843a7f962f346c72020876"
+},
+{
+"path": "gate/FLOW_USDT-202512.parquet",
+"bytes": 302030,
+"sha256": "47ef584c3f4a3ec8eca13583758deb2a5d7715f8c023d53c87dd314834dd6457"
+},
+{
+"path": "gate/FLOW_USDT-202602.parquet",
+"bytes": 424989,
+"sha256": "85eeae872083711dc2a7dd1a021234a97d240dabcebb2a6d7a803af351712167"
+},
+{
+"path": "gate/F_USDT-202510.parquet",
+"bytes": 602685,
+"sha256": "a68466ba37e17b606b0254a90c4ff0cf15e207adbecb78a87aca64ed79746c9f"
+},
+{
+"path": "gate/GMX_USDT-202510.parquet",
+"bytes": 566798,
+"sha256": "7ec19122363c77b3c17e05971dd2d2255cff93a0d0ac6346a1e08966d3ff9c0a"
+},
+{
+"path": "gate/GRIFFAIN_USDT-202510.parquet",
+"bytes": 489183,
+"sha256": "ab8ce07edbcc973946cdcd6bc03e35e11a21456a490ae19d36fcccf71cfd6fdd"
+},
+{
+"path": "gate/HBAR_USDT-202105.parquet",
+"bytes": 710757,
+"sha256": "42d606cbb00d073a2389a94f59c49efcd20756ce125d24c0a67fe841cef37b48"
+},
+{
+"path": "gate/HEI_USDT-202510.parquet",
+"bytes": 363051,
+"sha256": "c795cc170e75e4db4df4ecd584f75a13a32bad8e9ed9c8567f1a9516590689b9"
+},
+{
+"path": "gate/HIGH_USDT-202510.parquet",
+"bytes": 165067,
+"sha256": "738df426a7cfc331095f8772e520c4ae5f220f8d423d0fe47727d95d763524ef"
+},
+{
+"path": "gate/HIPPO_USDT-202511.parquet",
+"bytes": 586872,
+"sha256": "0cb6590f5ae932bbdf43a83d9d22ca18932ea1176f3cd88fb5baf4ce210c63ff"
+},
+{
+"path": "gate/ICP_USDT-202105.parquet",
+"bytes": 384182,
+"sha256": "36087810918277c430e786386f858f887c011e3eb3516a5b84174c1120e6ad8f"
+},
+{
+"path": "gate/IDOL_USDT-202510.parquet",
+"bytes": 492342,
+"sha256": "69b59b6ff83a7afba4410d9cda99e1552292c941482bde3105a6882c6499a5a9"
+},
+{
+"path": "gate/ILV_USDT-202510.parquet",
+"bytes": 525848,
+"sha256": "b3ac5e3749ae1d8a5aa5da1982e9360fb8d0de7561f32ca5f54ae99f1c0e36a6"
+},
+{
+"path": "gate/INIT_USDT-202510.parquet",
+"bytes": 212020,
+"sha256": "dd71c77d5f35ba082568588b1cda9f991dd3ebd95da54a6be1137ba35ab5a6fb"
+},
+{
+"path": "gate/KAVA_USDT-202104.parquet",
+"bytes": 56211,
+"sha256": "991cb6bc49e561e484dbccee9cfcd59e4b072da4072d7bf53349cccb56e3c774"
+},
+{
+"path": "gate/KAVA_USDT-202510.parquet",
+"bytes": 281205,
+"sha256": "42b47740c2967ce040206485856a89996afb0ecee4705f76579b2a36c371231c"
+},
+{
+"path": "gate/KEEP_USDT-202201.parquet",
+"bytes": 151625,
+"sha256": "10abaa0842601e9c41b2c8a326fc634073a32845d83186cb340388cacb2e7c88"
+},
+{
+"path": "gate/KNC_USDT-202510.parquet",
+"bytes": 340113,
+"sha256": "387a36b28a79b22e82e4715946f1320f768029ba6788594010f6c10008c48644"
+},
+{
+"path": "gate/KSM_USDT-202103.parquet",
+"bytes": 61518,
+"sha256": "5aaa7382abaa520d39acd34b859d0b4d2e9e25fa58ea83444a67e486364934fa"
+},
+{
+"path": "gate/KSM_USDT-202104.parquet",
+"bytes": 93000,
+"sha256": "177101d5974502c3232bfe93852fc9b3c6faabd8dcb6fa9c69e1dcdf40b1a4e9"
+},
+{
+"path": "gate/KSM_USDT-202105.parquet",
+"bytes": 786776,
+"sha256": "e1ae7d8412c3992de0defc873e959de295921c4c3faf3846df9a9c30604bf3a1"
+},
+{
+"path": "gate/LIT_USDT-202110.parquet",
+"bytes": 62359,
+"sha256": "cf154b555e79d4f75779d69648b7b429d3c97e094993b1106507d6b0907fec64"
+},
+{
+"path": "gate/LPT_USDT-202505.parquet",
+"bytes": 263102,
+"sha256": "d4d48eeac4c6830c5f070cc2e14838fd9539c1f8645cd022eb7d0921b46324be"
+},
+{
+"path": "gate/LUNA_USDT-202205.parquet",
+"bytes": 1502289,
+"sha256": "e9031be3187dabad096b0cedb95fd7378a38c0859afdae7cbcdf8b000802de71"
+},
+{
+"path": "gate/MERL_USDT-202510.parquet",
+"bytes": 893414,
+"sha256": "2dcd0f23fdb16a9835c582869979b389e44f3cc4005d4eb7a8b161869952d1d0"
+},
+{
+"path": "gate/MERL_USDT-202511.parquet",
+"bytes": 837642,
+"sha256": "d11eda564f26102b80a29bda3dffe12a4c22e0aa03846903a4307dbdb7729066"
+},
+{
+"path": "gate/MOVR_USDT-202510.parquet",
+"bytes": 431410,
+"sha256": "20b24e0b40b02bf73f30229192cc9d327ef97bd3a2a2889b0f09b64c1173fb9b"
+},
+{
+"path": "gate/MYRO_USDT-202510.parquet",
+"bytes": 418649,
+"sha256": "3e53b36655337adffd6758c4571feb31a4589e86cb65061604f9f4ee54e24187"
+},
+{
+"path": "gate/NAORIS_USDT-202510.parquet",
+"bytes": 577115,
+"sha256": "5dfe72dd480f938772aaefe9183894e1b5cbed787575b3af2e8cfdb9456896b0"
+},
+{
+"path": "gate/NEAR_USDT-202102.parquet",
+"bytes": 47868,
+"sha256": "ae15a58c6f6e65e3bcf56045c5752b14827e4975abf9431b4984c7e81e9b414e"
+},
+{
+"path": "gate/NEAR_USDT-202105.parquet",
+"bytes": 708045,
+"sha256": "f5a68fe1c63bf762dea3aa55400c9ebaa9d54a44a99b93fbb62cd2e9bd57b48d"
+},
+{
+"path": "gate/NFP_USDT-202510.parquet",
+"bytes": 307837,
+"sha256": "3a98e658dbc41bbfd2c5caa1eec0fb306a31e503bcbb60e71d57310bda9df79d"
+},
+{
+"path": "gate/NKN_USDT-202104.parquet",
+"bytes": 203101,
+"sha256": "3270a0aa903f78dce1bab3edce9ab6424eeba4c1c5e92d6a8f2ff00520dfd122"
+},
+{
+"path": "gate/NKN_USDT-202105.parquet",
+"bytes": 305553,
+"sha256": "6eef49a1f958ed0ad6b407b4f624cdfaca9eaefdf4e50fea441a31a989bfe9aa"
+},
+{
+"path": "gate/NTRN_USDT-202510.parquet",
+"bytes": 310021,
+"sha256": "f40f70215af1051212bf11855436f1cacc9a7647b01627ed2c4a19ef340ba63a"
+},
+{
+"path": "gate/OGN_USDT-202105.parquet",
+"bytes": 537960,
+"sha256": "b45f67351d99d4c5334d0fda4539b2122b6e51bf9f014bf3167c17e0b62876da"
+},
+{
+"path": "gate/OGN_USDT-202203.parquet",
+"bytes": 417328,
+"sha256": "60380d140ddb5bded0bf2f6a930dcc5f17009c373bef3d2ea062d5f8f6d7ab33"
+},
+{
+"path": "gate/OMG_USDT-202102.parquet",
+"bytes": 97178,
+"sha256": "e5f47a7b3a283c9879b106d9fe14f410b1c8d3355897a3ff605c8f2782f998c2"
+},
+{
+"path": "gate/OMG_USDT-202103.parquet",
+"bytes": 21095,
+"sha256": "c1857b0b64c61b2d90f125b1eaf96d6913935a74beb24d23807b7f26d92efb64"
+},
+{
+"path": "gate/OMG_USDT-202106.parquet",
+"bytes": 667761,
+"sha256": "e21ae3479a16288b62500da328afb62d2feb50d01dea600d09d1a8c4042c0939"
+},
+{
+"path": "gate/OMG_USDT-202111.parquet",
+"bytes": 673810,
+"sha256": "4b32f1893013f6ca875dd0e668f1d672b8eabf581d3f84ed987ead96956dddeb"
+},
+{
+"path": "gate/ORCA_USDT-202510.parquet",
+"bytes": 193934,
+"sha256": "ecbaa1183e35b6c0cb2310d630d409b8c528af7b3a95c36d48256ef2742e053a"
+},
+{
+"path": "gate/PHB_USDT-202510.parquet",
+"bytes": 530314,
+"sha256": "237ebceff93e21f41d7d9de3e3e9bd50a58386ba6dbb062fca459423e3e70ce2"
+},
+{
+"path": "gate/PIPPIN_USDT-202510.parquet",
+"bytes": 834854,
+"sha256": "ff7af549ed51fb45e341e4fe2cf05f1ca18b8a3274010934b99f4a0733a69335"
+},
+{
+"path": "gate/PIXEL_USDT-202603.parquet",
+"bytes": 684805,
+"sha256": "e0a5f92d396c435fa8ab78a076a06c57594a1dd1babfafa41107188e08e7e689"
+},
+{
+"path": "gate/PORTAL_USDT-202510.parquet",
+"bytes": 169701,
+"sha256": "374fefbc68e55bbd3041ecf536449ef52c57917f59edc6f8064bcf1b7e7f092d"
+},
+{
+"path": "gate/PROMPT_USDT-202510.parquet",
+"bytes": 230752,
+"sha256": "365f9c900de46e4fef285311c7e9a397bdc2ab12c980d2d732cbc5e84eb85764"
+},
+{
+"path": "gate/PUNDIX_USDT-202510.parquet",
+"bytes": 179911,
+"sha256": "d29f7e921b931dc5d50e683d7cf79813a92d8107bd45e2a2760e5e9a18f68f0d"
+},
+{
+"path": "gate/PYTH_USDT-202510.parquet",
+"bytes": 581952,
+"sha256": "4582f82c4c517926c4779374c17d7c35a17bd4d74319ec646627e777c5a89ad6"
+},
+{
+"path": "gate/QTUM_USDT-202104.parquet",
+"bytes": 172399,
+"sha256": "e73bb0fc9f5517a449c0f8ecbde2e14e52c6e8975df4dfe104aefe7dd11216f2"
+},
+{
+"path": "gate/QUICK_USDT-202510.parquet",
+"bytes": 253970,
+"sha256": "8f289901ea2d38b3fbda4bad1c82b1cf420d6bb2f112687e241ec3ce3d90802e"
+},
+{
+"path": "gate/RARE_USDT-202510.parquet",
+"bytes": 351037,
+"sha256": "5df9117593b44994b60c20768552fcfd91a582a03da3c407e717011dc827c4eb"
+},
+{
+"path": "gate/REEF_USDT-202501.parquet",
+"bytes": 644119,
+"sha256": "420314257db39a5691c2d6e09e887c0fe5876b76d4b190a159d8c9fb6bccbfb4"
+},
+{
+"path": "gate/REI_USDT-202510.parquet",
+"bytes": 113093,
+"sha256": "207909b7ec7308d911826fbe1b90a9f0f084860657d39cc0f101a21c417c6c5e"
+},
+{
+"path": "gate/RESOLV_USDT-202511.parquet",
+"bytes": 587328,
+"sha256": "e690746e5f1a4c71a7f3179dc72e60ce2c676bf35d12fd5fde37cdb6f30ba73d"
+},
+{
+"path": "gate/RESOLV_USDT-202601.parquet",
+"bytes": 372171,
+"sha256": "7f79764ce73e5edb5aef9ff00918fbbbe13fbcfef9c05097c971f3a5c34070c3"
+},
+{
+"path": "gate/RIF_USDT-202510.parquet",
+"bytes": 201923,
+"sha256": "4f9f451bd9bd0439df304d6003252062396b356ea2df265b0e221a3a22aa3a6f"
+},
+{
+"path": "gate/RIVER_USDT-202511.parquet",
+"bytes": 414937,
+"sha256": "098f1b3e68fff99a684b8ea3f15a6cc232aa43784e9e4051c43e2a2e0c572aee"
+},
+{
+"path": "gate/RIVER_USDT-202512.parquet",
+"bytes": 624054,
+"sha256": "e2fbcc220160b5fd78c376f3109d9fe6abee7849a00d7cc3abf8ac91a497ad49"
+},
+{
+"path": "gate/RIVER_USDT-202601.parquet",
+"bytes": 1057547,
+"sha256": "a9af86620863c67f48f31cbb7a15ee00b6fb47217cd5b7d09c4ead08027a015c"
+},
+{
+"path": "gate/RIVER_USDT-202603.parquet",
+"bytes": 843545,
+"sha256": "2c34b454ebc8443ff957c650368e27386f60e016dea346e2ad4d0be11cb6d197"
+},
+{
+"path": "gate/RPL_USDT-202510.parquet",
+"bytes": 393089,
+"sha256": "1b6bba7b458b85f7404170b1856d7bc5d1a52588f01441e18d4b0a7d7b887772"
+},
+{
+"path": "gate/SAGA_USDT-202510.parquet",
+"bytes": 257240,
+"sha256": "3e82783a074ea971c7b73964087649a24a0dd674d7fdd95c2bf81f633b755410"
+},
+{
+"path": "gate/SEI_USDT-202510.parquet",
+"bytes": 442427,
+"sha256": "5f761bcedc40f1cd8b2cdcdf3ac598b208aa03bb58b2d20a2c77dee2cb4efeb0"
+},
+{
+"path": "gate/SFP_USDT-202510.parquet",
+"bytes": 403338,
+"sha256": "102aa438204b31ad1eb20ebc247a56596125566c2fe58fe7697dc539c5a17e69"
+},
+{
+"path": "gate/SHELL_USDT-202510.parquet",
+"bytes": 233876,
+"sha256": "9f61589a369c1c79cf6cc313893181247e815416cf9e6bdcd0cf8fb7fd577c83"
+},
+{
+"path": "gate/SIREN_USDT-202510.parquet",
+"bytes": 310960,
+"sha256": "5bc75d3a4061a98800f08adcec73d530bb0a267eb87ae8f61cf50689385eb41c"
+},
+{
+"path": "gate/SKR_USDT-202602.parquet",
+"bytes": 807932,
+"sha256": "426c35daab9050299ddc07930dd3d1fed1fc0f6c6b355bd98a322817c9fc0aca"
+},
+{
+"path": "gate/SKYAI_USDT-202510.parquet",
+"bytes": 432232,
+"sha256": "a0404f6d9d02c6cc594106bae356ffa238845d1add0128a8937fdf55e9c5edeb"
+},
+{
+"path": "gate/SNX_USDT-202510.parquet",
+"bytes": 872500,
+"sha256": "d2d3ef762d0f670983a7df286ffcf34f3ed455bf560cb78ad8036c624de7a2f1"
+},
+{
+"path": "gate/SOL_USDT-202211.parquet",
+"bytes": 1113832,
+"sha256": "51f93fb781fb07303929c4a6d29484d6d520f79405f2e15629451916e59deee7"
+},
+{
+"path": "gate/SOON_USDT-202511.parquet",
+"bytes": 770353,
+"sha256": "9c303fb044e86aefce3af82980de0dc122ea4199e5915c19031493e7c0c18f4b"
+},
+{
+"path": "gate/SPCX_USDT-202606.parquet",
+"bytes": 659738,
+"sha256": "24a3536eda681f8dd279280901f3d861a269ab06896b1b1bf4e808aac77ad4a5"
+},
+{
+"path": "gate/SRM_USDT-202101.parquet",
+"bytes": 27333,
+"sha256": "4c6d880c6908b10efa2c4c2a59770a004c39f9cc32511f87ac1f096d3fbfe399"
+},
+{
+"path": "gate/SRM_USDT-202104.parquet",
+"bytes": 87722,
+"sha256": "0272dce6a2dc948ca1b1f4fe767df1044f3573d8769d03096b47400c06822ebd"
+},
+{
+"path": "gate/SRM_USDT-202105.parquet",
+"bytes": 698748,
+"sha256": "eea6a3e3dc2272cb10c4e0f23bd15ef08460ef77a9a68e6e2053842da2265505"
+},
+{
+"path": "gate/SRM_USDT-202106.parquet",
+"bytes": 633800,
+"sha256": "a2eb6d39e2f1ee9ab589e43d321d680bec63f448aab6c0b9863b3ea2ae5c2ced"
+},
+{
+"path": "gate/SRM_USDT-202107.parquet",
+"bytes": 574429,
+"sha256": "da7270856e3703d25b92e9f31bbbab7270035ff5a327050842728860c02fbc53"
+},
+{
+"path": "gate/SUN_USDT-202510.parquet",
+"bytes": 546470,
+"sha256": "4b116cd3b72287aa6c224c76469fec30c45308f66cd50969286a0cf3345794c7"
+},
+{
+"path": "gate/SUPER_USDT-202511.parquet",
+"bytes": 440717,
+"sha256": "82f23fe5f619982e010fa10e994242f5517597a3205fbdc937ad5ae29bfd32ed"
+},
+{
+"path": "gate/SUPER_USDT-202512.parquet",
+"bytes": 411835,
+"sha256": "08b050c37937f4e10c8d274a28096da8d3030a5502c8515a9258e6a00244eb08"
+},
+{
+"path": "gate/SWARMS_USDT-202510.parquet",
+"bytes": 390783,
+"sha256": "e0f2a2a80b28d9c4815f2479208366105a0e7297cdbefb33b5775e801baaabd6"
+},
+{
+"path": "gate/SXP_USDT-202105.parquet",
+"bytes": 636643,
+"sha256": "61e2fb75e0a7dca70e7170f02080e096426589d9f8fee545c6e3d3f5a4331483"
+},
+{
+"path": "gate/SYN_USDT-202510.parquet",
+"bytes": 212120,
+"sha256": "f8165f6f9375810cd9e74596815bb38a2e323bc0ace2bb9e87d16a182c2b5eb7"
+},
+{
+"path": "gate/TAG_USDT-202510.parquet",
+"bytes": 320281,
+"sha256": "38511bf1032ef18eba360af5a760b045c615e39a060e29fd94e2f9ce3efe70e9"
+},
+{
+"path": "gate/TA_USDT-202510.parquet",
+"bytes": 678184,
+"sha256": "c2c66dbd46eb44f044e59cff693b7ef8727d5e9f617fc3da8e18114d71f8aa37"
+},
+{
+"path": "gate/TOKEN_USDT-202510.parquet",
+"bytes": 225955,
+"sha256": "1e529694ccb093db4157da46e2fa0c516d818ef318e80f95e332940023f51553"
+},
+{
+"path": "gate/TOMO_USDT-202311.parquet",
+"bytes": 126979,
+"sha256": "44303918d4a85746b959aa86c5252751e38eefaea4617af5af9922dd2a4d5a8d"
+},
+{
+"path": "gate/TRB_USDT-202312.parquet",
+"bytes": 1016868,
+"sha256": "bf6a9fc746332bc47f39ba38fdb6b8b7e07f9228c0e157c9a8439ae4206d7f65"
+},
+{
+"path": "gate/TRB_USDT-202401.parquet",
+"bytes": 941399,
+"sha256": "dd01f7cbb0abfe9eb64449ea0da737d1d181812baa81a1fa6e366ec3b1d17bd1"
+},
+{
+"path": "gate/VANRY_USDT-202510.parquet",
+"bytes": 416138,
+"sha256": "753bd1810a7bf7874622a5e3bf7991dfa361da7e9d6e9966a162b5622c20b87f"
+},
+{
+"path": "gate/VELVET_USDT-202510.parquet",
+"bytes": 377640,
+"sha256": "cf17cf73e7ee3858506ac698fff8875d9ef29524d0687c469e7108dd119e8e8e"
+},
+{
+"path": "gate/VET_USDT-202104.parquet",
+"bytes": 220547,
+"sha256": "1f90cccaba66b1bba4952f59625fcea0e092c9fcc1d066a5f375297d10d26826"
+},
+{
+"path": "gate/VFY_USDT-202510.parquet",
+"bytes": 798095,
+"sha256": "775228de3a5574bd0056272e0f1392763b3e24d13653cfb572d474b1ec061e23"
+},
+{
+"path": "gate/VVV_USDT-202510.parquet",
+"bytes": 350575,
+"sha256": "769f9bcb8f12566aeae326b0dd8183a140b528a8929bee302b2146554a97aa9b"
+},
+{
+"path": "gate/WAVES_USDT-202102.parquet",
+"bytes": 68569,
+"sha256": "5315a85b9ff82242697d02e6771e20ee672f4b053195d96b1ba1c5145cad231d"
+},
+{
+"path": "gate/WAVES_USDT-202104.parquet",
+"bytes": 67494,
+"sha256": "586abf208ac76330bea932ad06aa8079855c4af137d568aab8d2f52c04bb49ab"
+},
+{
+"path": "gate/WAVES_USDT-202105.parquet",
+"bytes": 792799,
+"sha256": "84de640485410bbdd1406cc1352f7fb9e8bfbe0f006179c7f31c17d7d550a5e2"
+},
+{
+"path": "gate/XCN_USDT-202510.parquet",
+"bytes": 411718,
+"sha256": "b02e3ca55ebefb1f59fab20135aa0131d7796c99fd723767a5a752b98510614d"
+},
+{
+"path": "gate/XEM_USDT-202105.parquet",
+"bytes": 233128,
+"sha256": "b4135a6b1c5dc7a09d202ce49722c9327181496e665afb8092707bf531c990e4"
+},
+{
+"path": "gate/XLM_USDT-202105.parquet",
+"bytes": 588918,
+"sha256": "91701ae877a354b628db246851c0528d385748c7a7a45043e43104de674be778"
+},
+{
+"path": "gate/XMR_USDT-202104.parquet",
+"bytes": 74554,
+"sha256": "8df143be1d0c82ba414ce94f31b5083a8f50a953fa6abe2df7a4d957789263c4"
+},
+{
+"path": "gate/XNY_USDT-202510.parquet",
+"bytes": 534557,
+"sha256": "2ddd12411886dc3c52c569a488f0d6bf731766243616d275414760edb3208ad8"
+},
+{
+"path": "gate/XRP_USDT-202510.parquet",
+"bytes": 866629,
+"sha256": "693ebb2c1aa0a4e156e128eded76ea10b7c5ebbbf2bd3dfc67649c1b57175e13"
+},
+{
+"path": "gate/XTZ_USDT-202105.parquet",
+"bytes": 147168,
+"sha256": "013c5dd1096b5d57f202378c6568a74cc9dc4ec3097590babd5b68b1184c5685"
+},
+{
+"path": "gate/YALA_USDT-202510.parquet",
+"bytes": 224819,
+"sha256": "7de9276f2926b726b48ac9cb6cf858d22712d3e0afd85458b6bcdb2a1afeb5e1"
+},
+{
+"path": "gate/ZEN_USDT-202102.parquet",
+"bytes": 58397,
+"sha256": "272b9e8787353a732986fa87501f573a97a63b36c41048854f752e66b5c2a04c"
+},
+{
+"path": "gate/ZEN_USDT-202104.parquet",
+"bytes": 120608,
+"sha256": "0bea24a0943720a70274f24a0d726b321001c279608bcee3eb8524e217fa160b"
+},
+{
+"path": "gate/ZEREBRO_USDT-202510.parquet",
+"bytes": 600817,
+"sha256": "2eea25aa400e0fa67d2b662d7c6b07b71e2b15953ce5d50b7c9ef1186f9b93d4"
+},
+{
+"path": "gate/ZIL_USDT-202102.parquet",
+"bytes": 38122,
+"sha256": "f9a5c6e70797876a06a2d38abc677b70b32e713387e206791b1d97fdc5c6c8d8"
+},
+{
+"path": "gate/ZIL_USDT-202105.parquet",
+"bytes": 684055,
+"sha256": "c5a2e72a356ccf319e31f385a87afe9597b28750bcd7dd248f95d554842f55be"
+},
+{
+"path": "gate/ZKJ_USDT-202510.parquet",
+"bytes": 211266,
+"sha256": "dcafb7a682781df867ce0194908f260f1a382e79c6b0f6db40f738a042d0ebc7"
+},
+{
+"path": "gate/ZK_USDT-202602.parquet",
+"bytes": 613661,
+"sha256": "8f56770098d5e18ac4fefa2347c8464ffab215bb5d856b0a2296780022555d2f"
+},
+{
+"path": "kraken/PF_ALGOUSD-20251010.parquet",
+"bytes": 27718,
+"sha256": "9fae222d0c4273f5b84acb24484c23291f29c54921b85d888fa82cb239785abe"
+},
+{
+"path": "kraken/PF_ALGOUSD-20251011.parquet",
+"bytes": 27509,
+"sha256": "5ddd3f461d60701b66eee357d1ea64f70cf37b6080a42e47eaa8de591d91b674"
+},
+{
+"path": "kraken/PF_ARCUSD-20250220.parquet",
+"bytes": 14672,
+"sha256": "866b618176c42d8535feb8d549ba647036f8932bf7f547854b494b1bf84e7b39"
+},
+{
+"path": "kraken/PF_ARCUSD-20250221.parquet",
+"bytes": 15460,
+"sha256": "c025a220b7450dafef70e97227214bb8e777a17bff283eedf7109824dbd6ec8f"
+},
+{
+"path": "kraken/PF_ARCUSD-20250512.parquet",
+"bytes": 22232,
+"sha256": "990f67685f21965a09918726b6a6e75dd346938a065c1d6df864e78e0d4a2c46"
+},
+{
+"path": "kraken/PF_BONKUSD-20240210.parquet",
+"bytes": 19692,
+"sha256": "827bb7ca29bc7f845c13e78edefb7bd0d485fcd4c58d9e8ec29a9d6e15952aff"
+},
+{
+"path": "kraken/PF_BONKUSD-20240211.parquet",
+"bytes": 21430,
+"sha256": "390b8006818a682657ec1ba34b51a659ea6214e815a89a4ac7d7a9f9b59f552e"
+},
+{
+"path": "kraken/PF_CATIUSD-20241210.parquet",
+"bytes": 15756,
+"sha256": "968216f1118d1ba834aee10c1b2f725505f9092e92250e4616c9c4b1962eb356"
+},
+{
+"path": "kraken/PF_CRVUSD-20251010.parquet",
+"bytes": 33150,
+"sha256": "e77b051d7a2488da29b921fc5c81fbc9e2f58bb223be61ef7bc642c7d2c92c19"
+},
+{
+"path": "kraken/PF_CRVUSD-20251011.parquet",
+"bytes": 33796,
+"sha256": "58d504481881bb1465f657ea1a9ed748b65f5e41a861597f19125e6f2f93a977"
+},
+{
+"path": "kraken/PF_CVXUSD-20251010.parquet",
+"bytes": 16761,
+"sha256": "8defea493771a79f04c9d78fc05eb2b02b77f7cf9c36e2e598340cbd9d2db128"
+},
+{
+"path": "kraken/PF_CVXUSD-20251011.parquet",
+"bytes": 14356,
+"sha256": "24a3a40ba36b52d1ebacc5db629c80e40a16ca31be7f3da822794f67b2003bd0"
+},
+{
+"path": "kraken/PF_DOGEUSD-20221029.parquet",
+"bytes": 38624,
+"sha256": "1b0cd2980ec6a7c1259b098dda6915459f8b05e5a394ecac49c954781e1a4582"
+},
+{
+"path": "kraken/PF_DOGEUSD-20221030.parquet",
+"bytes": 26232,
+"sha256": "d13e417125a04c14bd5167f1db7ee58bf4fc8b77180f5d75f0fc0a40706a2cd0"
+},
+{
+"path": "kraken/PF_FETUSD-20251010.parquet",
+"bytes": 29831,
+"sha256": "0c781dfa207e0c5a2b178faf4d1345c4982fef80cbd173e88b8cfdf3378b32c8"
+},
+{
+"path": "kraken/PF_FETUSD-20251011.parquet",
+"bytes": 30732,
+"sha256": "24843bc54079edcddbf89115fc7f9c6701ecb61d1f1a1b504e5853c65dedc977"
+},
+{
+"path": "kraken/PF_IMXUSD-20251010.parquet",
+"bytes": 19674,
+"sha256": "477f1e8627cd4f33396679f80e90b6dc344f3f1a9b7740c2a9552439b6332a55"
+},
+{
+"path": "kraken/PF_IMXUSD-20251011.parquet",
+"bytes": 27105,
+"sha256": "4a1d18a5548e0d6d8522e0f4fb2004c3363f429c331a3edf07b87a650890316a"
+},
+{
+"path": "kraken/PF_INJUSD-20240110.parquet",
+"bytes": 35572,
+"sha256": "cae545ceb35c8d3163cbd757ef906168a61c2ffe92e34793f7e7637cc831ccca"
+},
+{
+"path": "kraken/PF_JTOUSD-20251010.parquet",
+"bytes": 20410,
+"sha256": "2a7749e6f4be1e03cd290e88959de69c7d2e3c137bb100c96179828707c4594e"
+},
+{
+"path": "kraken/PF_JTOUSD-20251011.parquet",
+"bytes": 22006,
+"sha256": "bc7005310a3c936bce12b416500fa0e8e2e8dc076ce81c78cc3fe955a457658f"
+},
+{
+"path": "kraken/PF_KAVAUSD-20241220.parquet",
+"bytes": 14860,
+"sha256": "3ac0de5efbc6ba7da200bcdf9a238363addd4b4b90dde2190cfa0d87f793c358"
+},
+{
+"path": "kraken/PF_LPTUSD-20250530.parquet",
+"bytes": 33147,
+"sha256": "2dccee247479f753147dc84e9e4046fe177fbbf0644bc4c4a8854a01ff337a36"
+},
+{
+"path": "kraken/PF_LPTUSD-20250531.parquet",
+"bytes": 37182,
+"sha256": "808e88130ef303a844b56804ddd4ff2ea820ee1589a7e0560bb13c4bab5da0a6"
+},
+{
+"path": "kraken/PF_LPTUSD-20250629.parquet",
+"bytes": 29856,
+"sha256": "7ff4c23b87f3e8ee8a3d3fe4a7c62307ea3202984f970affd0428089be89164d"
+},
+{
+"path": "kraken/PF_LPTUSD-20250630.parquet",
+"bytes": 28259,
+"sha256": "2acabbcc0414e8a6d448fb444313c0f515d1840ec9da3448fc9b8c4c105668b4"
+},
+{
+"path": "kraken/PF_LPTUSD-20251010.parquet",
+"bytes": 20162,
+"sha256": "6adaf7aa1dfdc99d204b88e757760f461a5455a947343172d381d24686c3a216"
+},
+{
+"path": "kraken/PF_LPTUSD-20251011.parquet",
+"bytes": 20628,
+"sha256": "5b04f1b7c0e0a58b4c5d16bdf812fcbbc4373661ca9615802f6e1ca9d06abaf4"
+},
+{
+"path": "kraken/PF_MOGUSD-20251010.parquet",
+"bytes": 17046,
+"sha256": "37e1c377200d45e588458fbed96e2f577283d8906f3a7d30ca44c319e7c64371"
+},
+{
+"path": "kraken/PF_MOGUSD-20251011.parquet",
+"bytes": 16169,
+"sha256": "82116536f520e7a79719f3a63b7257dab25f95855c5a92ea9aace0a8cfc92021"
+},
+{
+"path": "kraken/PF_OPUSD-20251010.parquet",
+"bytes": 24770,
+"sha256": "febf1d2f186d4fa8109a0097284f17e60d38a137726c856ac53e87aa44ab423b"
+},
+{
+"path": "kraken/PF_OPUSD-20251011.parquet",
+"bytes": 30531,
+"sha256": "1c33275857c7c516457414828d3b4b926b1b74f7902cc46c47795d87f6668b3b"
+},
+{
+"path": "kraken/PF_ROSEUSD-20241201.parquet",
+"bytes": 13400,
+"sha256": "53185069b813f7c48a0f703c7ca857722f5cb935d877167c8d374ede8f41fe1a"
+},
+{
+"path": "kraken/PF_ROSEUSD-20241202.parquet",
+"bytes": 13785,
+"sha256": "72616ef91b3636a7150718a18367c2c4698c222911996c6d1c439d0860168d9c"
+},
+{
+"path": "kraken/PF_ROSEUSD-20241203.parquet",
+"bytes": 15967,
+"sha256": "e5a3f80e66ac020ad25d9c35ccde9889bb60149b5d9317b981b7b51ce12c6ae8"
+},
+{
+"path": "kraken/PF_ROSEUSD-20241204.parquet",
+"bytes": 13635,
+"sha256": "06ad4394632a927a79e515eca57c75947505a6b86a14ef2adffc0c8cac8d8155"
+},
+{
+"path": "kraken/PF_ROSEUSD-20241205.parquet",
+"bytes": 13563,
+"sha256": "97c5ab9c12a889ae62bf41f385173b166d22805c2508651e6e1fa4a4009e966d"
+},
+{
+"path": "kraken/PF_RSRUSD-20241203.parquet",
+"bytes": 31632,
+"sha256": "e6ecaac97d9b81aa1cca9588e3bbae0bbf5e28af590123c51078b25e47b47a62"
+},
+{
+"path": "kraken/PF_SOLUSD-20221109.parquet",
+"bytes": 34128,
+"sha256": "10af9da1531c076c18562947cb04dd381a47cce0a1bf6527a9ca2f65b104421e"
+},
+{
+"path": "kraken/PF_SOLUSD-20221110.parquet",
+"bytes": 19212,
+"sha256": "08203812c39460eef1e1de6d7c1c62c5016118605de0429db7f54d696d30d810"
+},
+{
+"path": "kraken/PF_SPXUSD-20250206.parquet",
+"bytes": 17500,
+"sha256": "e097edad99047bc86721cb7b5dc6ffdca48a506314b89c8f2b7cceb44f191003"
+},
+{
+"path": "kraken/PF_SPXUSD-20250207.parquet",
+"bytes": 14661,
+"sha256": "476762c69011af3213e9f53d5e4cd56492e05a140a15206700fa48286e3f8bb1"
+},
+{
+"path": "kraken/PF_STRKUSD-20251010.parquet",
+"bytes": 29731,
+"sha256": "10c378968443a5295fd5f868a680868cb973be99a37fa092cb0648e3a313f07e"
+},
+{
+"path": "kraken/PF_STRKUSD-20251011.parquet",
+"bytes": 25610,
+"sha256": "6d97b942be2e1cca83f596677b37ecf32d884493fecb45dad12dbb388cce6fba"
+},
+{
+"path": "kraken/PF_SUPERUSD-20251010.parquet",
+"bytes": 16948,
+"sha256": "12215bb135acc41e170ca2c0722ce5c161c4414abac41a01622b3c6e7262520f"
+},
+{
+"path": "kraken/PF_SUPERUSD-20251011.parquet",
+"bytes": 15364,
+"sha256": "127879f34a9d36e7f98ca39ca19bfff815dfe93767be3d929c562e133384d376"
+},
+{
+"path": "kraken/PF_SUSHIUSD-20251010.parquet",
+"bytes": 29003,
+"sha256": "0670fa7339c623dd415025aae1bc3af690adedea3315c78b04fc24384b4987d1"
+},
+{
+"path": "kraken/PF_SUSHIUSD-20251011.parquet",
+"bytes": 28484,
+"sha256": "daab83cc2ceecfa26dd83c7acf19050b6f0bcc340db197d3abc5c1ad048b9b70"
+},
+{
+"path": "parting_dev_gate.csv",
+"bytes": 8370,
+"sha256": "93c231c492b18a3e0818a4990939dec23cf7799e57f4b8fd92bebd678b071071"
+},
+{
+"path": "parting_dev_kraken.csv",
+"bytes": 3204,
+"sha256": "8e239e31c216a183166a3020b51660014e0111c900f141618498e5ded82fcb29"
+},
+{
+"path": "trades_binance_gate.csv",
+"bytes": 10353,
+"sha256": "b2656347f0c2f3af2d72b7b156e72a29033ca9c111e68d16c88330779537bcc5"
+},
+{
+"path": "trades_binance_kraken.csv",
+"bytes": 2908,
+"sha256": "f1f011254bd79e31634b17899a7630c64f8bd68cfc6e3ca8bed12e0296bde496"
+}
+]
+}
