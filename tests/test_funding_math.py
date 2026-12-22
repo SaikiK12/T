@@ -298,6 +298,7 @@ class NewVenues(unittest.TestCase):
         self.assertAlmostEqual(c[0.001] / fm.BP, -12.0)
 
 
+@unittest.skipUnless(HAS_KAT, "data/a_funding_kat_20261222 not present (gitignored)")
 class FetchedSamples(unittest.TestCase):
     def _csv(self, name):
         with open(KAT / name, newline="") as f:
