@@ -808,3 +808,45 @@ language=fr p=0.99
     2025, arXiv 2508.06788, abstract and section 5.3).
   - The data are one-minute bars of ES, NQ and ZN. 2026 is quoted at 3.38 USD and 2022-2026 at 18.59 USD (Databento,
     2026-12-17). Buying either waits for the owner's yes, and their key, lost with the container.
+
+## Videos of 2026-12-22, watched the same day
+### Reel 28: Instagram DhK2q_KBr7y (ThatOneQuant, @thatonequant, posted 2026-12-19, 81 s; English)
+- **How it was watched.** yt-dlp got HTTP 429, so I opened the public page once in the browser (no login), then speech
+  by faster-whisper "small" and one frame a second. The media stay in the session scratchpad.
+- **Caption:** "The Odds Hidden in Option Prices" (1,962 likes, 19 comments).
+- **Speech:**
+  > [00:00] What you're currently looking at is how $10 turned into $90 in one day… [00:05] It's the odds of where the
+  > S&P will finish that day based on option prices and math the New York Fed has used… [00:41] you can get that number
+  > from just two puts… [00:46] You subtract them and divide by the 5 points between them, which gives the 2%…
+  > [00:54] at $10.30 you buy this one, sell that one, and you're in for $10… [01:01] Then the White House says tariffs
+  > start tomorrow and ES falls apart… [01:09] by $355 you could sell that for $90. [01:12] But now here's the catch.
+  > [01:14] By the charts own odds that $10 goes to 0 97 times out of $100.
+- **Frames:** put spread 6,070 / 6,065; quotes 0.75 x 0.85 and 0.65 x 0.75; mid 0.80 − 0.70 = 0.10 points, ÷ 5 = 2.0%;
+  "Cost at quotes" (0.85 − 0.65) × $50 = $10; "Pays up to $250"; at 15:55 (5.30 − 3.50) × $50 = $90; Malz (2014), New
+  York Fed Staff Report 677; ∂²C/∂K² = f(K, t).
+- **The arithmetic, from its own frames:**
+  - The odds formula is right (a put spread divided by its width is the chance of finishing below it, before
+    discounting and risk premium).
+  - At mid the spread is worth 0.10 × $50 = **$5**. It is bought for **$10**. At the chart's own odds, the buyer loses
+    half of the stake on average, before fees.
+  - Held to the close, it must pay its full $250 on 4% of days to break even. The chart gives 2%.
+- **The claim:** one winning day, picked after the fact, with no count of the losing days.
+- **What the field measured:** average returns of same-day out-of-the-money S&P puts are negative and significant,
+  2012-2025 (Almeida, Freire & Hizmeri, May 2025 draft, §4.1 and Figure 5, read on the page).
+- **What changed:** question OT1 in the register, P 0.04. It is a positive-skew candidate, so it stays listed.
+
+### Video 29: YouTube 3V-3dNdPLD0 (channel dragiç, 2026-11-27, 58 min 52 s; English, French speaker)
+- **What it is:** "Ex-ShinyHunters Hacker Sezyo on How the Group Really Worked, 2019-2026", a talk and Q&A by a former
+  member, convicted in the United States. Security, not trading. Whole talk transcribed; no method is copied here.
+- **What it says that concerns this repo and the owner's accounts:**
+  - The group's main route was secrets left in code repositories, `.env` files and old commits (07:16-09:11).
+  - Later routes: passwords stolen by malware and reused where there was no second factor (22:00-22:58), phone calls to
+    staff (25:05), and over-broad app authorizations (26:26-26:58).
+  - His advice to targets: watch for leaked credentials, strong second factor, a network allowlist (41:16-42:18). SMS
+    codes are weak: he describes SIM swaps by insiders and a compromised SMS provider (42:44-43:22).
+- **What I checked the same day:** this repository is **public**. A scan for key formats (AWS, GitHub, Anthropic, OpenAI,
+  Google, Slack, Databento, private keys) found none in the tracked files of the working branch or of the agents'
+  branches. GitHub's secret scanning and push protection are on. **Not checked:** the full history (this clone is
+  shallow).
+- **What changed:** the security steps before stake 1 (R510): app-based or hardware second factor on Kraken, never SMS; a
+  withdrawal-address allowlist; no exchange key in the repo or in any agent's environment.

@@ -251,3 +251,5 @@ F344,resolve,R755-T1-pass,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,
 F345,resolve,R755-T2-pass,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,0,T2 PARTIAL
 F346,resolve,R755-T1-net2-positive,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,0,T1 2x net -1.15 bp
 F347,resolve,R755-T2-net2-positive,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,1,T2 2x net +14.34 bp (t 0.67)
+F300,resolve,R510-pass,2026-12-22,,,experiments/xfund_eea_fast/FINDINGS.md,1,"PASS at look 1 (30 scored days): fund_book NW t 4.54, cumulative net +1.19%; read by the workflow 2026-12-19; not blind (critic_r527); ids from F300 because kiro/campaign-1 uses F230-F247"
+F301,forecast,OT1-tail,2026-12-22,"OT1, if run on ES or SPX same-day put spreads 0.5-1.5% out of the money bought at the ask at 10:30 ET and held to the close, 2022-05 to 2026: mean net payoff above 0 with day-clustered t >= 2",0.04,docs/reviews/open_questions.md (OT1),,"Almeida, Freire & Hizmeri 2025: average 0DTE OTM put returns negative and significant 2012-2025 (Figure 5); after 2022-05 37-49% of OTM puts below their lower bound (Table OA.6)"

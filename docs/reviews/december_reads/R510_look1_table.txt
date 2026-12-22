@@ -1,0 +1,45 @@
+window 2026-11-20 2026-12-19 30
+kinds {'ontime': 29, 'late': 1}
+fund_book    mean   3.66 bp   13.35%/yr  t  4.54  cum  1.097%  pos 28/30  sd   3.5 bp skew -1.27 worst   -8.7 best   10.2 bestday share 0.09 mincum -0.087%  SEann 2.3
+net_book     mean   3.97 bp   14.47%/yr  t  2.96  cum  1.190%  pos 20/30  sd  13.1 bp skew -0.18 worst  -23.7 best   28.1 bestday share 0.24 mincum -0.128%  SEann 8.7
+funding      mean   4.72 bp   17.22%/yr  t  6.24  cum  1.415%  pos 29/30  sd   2.8 bp skew -0.09 worst   -1.7 best   10.2 bestday share 0.07 mincum 0.089%  SEann 1.8
+cost_pc      mean   1.06 bp    3.87%/yr  t  1.67  cum  0.318%  pos 7/30  sd   3.3 bp skew  4.36 worst    0.0 best   17.5 bestday share 0.55 mincum 0.175%  SEann 2.2
+price        mean   0.31 bp    1.12%/yr  t  0.32  cum  0.092%  pos 16/30  sd  12.9 bp skew -0.24 worst  -28.5 best   25.4 bestday share 2.75 mincum -0.253%  SEann 8.6
+net_book_2x  mean   2.91 bp   10.60%/yr  t  1.75  cum  0.872%  pos 20/30  sd  14.1 bp skew -0.41 worst  -30.3 best   28.1 bestday share 0.32 mincum -0.303%  SEann 9.4
+0 10 fund 2.42 net 2.75 funding 5.23 cost 2.8
+10 20 fund 4.57 net 6.55 funding 4.95 cost 0.38
+20 30 fund 3.97 net 2.6 funding 3.97 cost 0.0
+maxDD -0.249%
+net without best day bp 3.13 net t vs cash 1.13bp 2.12 fund t vs cash 3.14
+2026-11-19 {'drop': 1, 'inherit': 19, 'enter': 1} held 20 | 
+2026-11-20 {'exit': 1, 'enter': 1} held 20 | fund  8.87 cost 17.54 price  -4.09 legs 40.0
+2026-11-21 {} held 20 | fund  7.47 cost  2.10 price   5.15 legs 4.0
+2026-11-22 {} held 20 | fund  4.83 cost  0.00 price  -2.79 legs 0.0
+2026-11-23 {} held 20 | fund  4.47 cost  0.00 price   2.46 legs 0.0
+2026-11-24 {'exit': 3, 'enter': 3} held 20 | fund  5.63 cost  0.00 price   2.47 legs 0.0
+2026-11-25 {} held 20 | fund  6.42 cost  5.33 price   5.70 legs 12.0
+2026-11-26 {'exit': 1, 'enter': 1} held 20 | fund  4.04 cost  0.00 price -14.75 legs 0.0
+2026-11-27 {} held 20 | fund  2.47 cost  1.82 price   8.23 legs 4.0
+2026-11-28 {'exit': 1, 'enter': 1} held 20 | fund  3.05 cost  0.00 price  -1.15 legs 0.0
+2026-11-29 {} held 20 | fund  5.00 cost  1.23 price   1.98 legs 4.0
+2026-11-30 {} held 20 | fund  4.80 cost  0.00 price -28.52 legs 0.0
+2026-12-01 {} held 20 | fund  2.74 cost  0.00 price  25.38 legs 0.0
+2026-12-02 {} held 20 | fund  1.00 cost  0.00 price   8.28 legs 0.0
+2026-12-03 {} held 20 | fund  2.81 cost  0.00 price  -1.15 legs 0.0
+2026-12-04 {'exit': 1, 'enter': 1} held 20 | fund  0.88 cost  0.00 price  17.48 legs 0.0
+2026-12-05 {} held 20 | fund  3.47 cost  1.71 price -13.63 legs 4.0
+2026-12-06 {'exit': 1, 'enter': 1} held 20 | fund 10.15 cost  0.00 price -18.91 legs 0.0
+2026-12-07 {} held 20 | fund  8.94 cost  2.07 price  15.30 legs 4.0
+2026-12-08 {} held 20 | fund  7.94 cost  0.00 price  12.68 legs 0.0
+2026-12-09 {} held 20 | fund  6.78 cost  0.00 price   2.85 legs 0.0
+2026-12-10 {} held 20 | fund  7.30 cost  0.00 price -17.94 legs 0.0
+2026-12-11 {} held 20 | fund  7.52 cost  0.00 price   5.04 legs 0.0
+2026-12-12 {} held 20 | fund  4.06 cost  0.00 price  -0.51 legs 0.0
+2026-12-13 {} held 20 | fund  5.41 cost  0.00 price   3.02 legs 0.0
+2026-12-14 {} held 20 | fund  6.59 cost  0.00 price   8.05 legs 0.0
+2026-12-15 {} held 20 | fund  4.63 cost  0.00 price  -9.28 legs 0.0
+2026-12-16 {} held 20 | fund  2.06 cost  0.00 price  24.94 legs 0.0
+2026-12-17 {} held 20 | fund  2.57 cost  0.00 price -23.33 legs 0.0
+2026-12-18 {} held 20 | fund -1.73 cost  0.00 price  -0.23 legs 0.0
+2026-12-19 {} held 20 | fund  1.33 cost  0.00 price  -3.49 legs 0.0
+Counter({('kraken', 'hyperliquid'): 19, ('hyperliquid', 'kraken'): 1})

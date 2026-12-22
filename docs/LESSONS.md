@@ -11,6 +11,31 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L123 · 2026-12-22 · The first PASS that frees money, and what its headline left out
+- **What happened.**
+  - R510 passed at 30 days ([FINDINGS](../experiments/xfund_eea_fast/FINDINGS.md)): 3.97 bp a day net on the Kraken +
+    Hyperliquid book.
+  - The last ten days showed a measured cost of exactly 0.00. I suspected a dead feed. The feed was fine: the book held
+    the same 20 pairs, so it paid nothing. But it also showed that the 30 days never pay for closing those pairs. With
+    that cost charged, the net is 3.38.
+  - The ticket's own coins: 11 of the 20 have no EEA margin schedule in Kraken's API. The proof page of 12-14 said "23
+    of 106 contracts", a share that hid how many of them the book holds.
+  - `scripts/owner_ledger.py` rebuilt the owner's messages from this container's short transcript and dropped 432
+    lines. Restored from git before any commit; the script now only appends, with a test.
+- **What surprised me.** Each of the three was a true statement about the wrong set: a net over open trades, a share
+  over all contracts, a rebuild over one container.
+- **What I do differently.**
+  - The net of a book still open is given a second time with its closing cost charged.
+  - A venue fact proven over the whole universe is counted again on the coins the ticket holds.
+  - A script that rewrites a memory file must be append-only, whatever it reads.
+- **Changes.** `CLAUDE.md`: the closing-cost line in "The yield first", and the other-agents line in the open step.
+- **Added the same night, after the critic.**
+  - The critic then found four blocking gaps in what my page said the PASS releases (the venue failure no stop covers,
+    the two less favourable priors, the decay, a "small expected gain" that the numbers do not show). Every measured
+    number was right.
+  - I reserved fixed id blocks against Kiro. An hour later it was using R800 and F340, outside the block I had written
+    for it.
+
 ## L122 · 2026-12-18 · Two of my checking tools certified nothing, and only a known answer showed it
 - **What happened.** R564 (reel 27, an NQ residual on ES and ZN) went to a pre-freeze critic, which found seven
   blocking items ([critic](reviews/room_20261215/critic_r564_prereg.md)). Five were true as written, one was half true
