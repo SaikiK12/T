@@ -177,12 +177,13 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 
 | Le plan pour 2 000 €, la première année | Net |
 |---|---|
-| Tout est accepté, sans impôt | **470 €, soit 1,29 € par jour (6,4 pb)** |
-| Prudent : 31,4 % d'impôt sur les primes des banques, et Bitpanda refuse la sienne | **272 €, soit 0,75 € par jour (3,7 pb)** |
+| Tout est accepté, sans impôt | **471 €, soit 1,29 € par jour (6,5 pb)** |
+| Prudent : 31,4 % d'impôt sur les primes des banques, Bitpanda refuse la sienne, et les 30 € de Fortuneo sautent | **252 €, soit 0,69 € par jour (3,4 pb)** |
 | Le cash, pour comparer | 0,24 € par jour (1,21 pb) |
 
-**Compte du plan :** 100 (BoursoBank) + 80 (Hello bank!) + 80 (BforBank) + 80 (Monabanq) + 30 (Fortuneo) + 100 (Fortuneo Vie) = 470 €, moins 36 € de cartes, plus 51 € de Bitpanda sur 1 700 €, moins 14 € de frais.
-**Ordre :** décembre, 1 700 € chez Bitpanda, et 300 € qui passent d'une banque à l'autre ; février, 1 000 € dans Fortuneo Vie.
+**Compte du plan :** 100 (BoursoBank) + 80 (Hello bank!) + 80 (BforBank) + 80 (Monabanq) + 30 (Fortuneo) + 100 (Fortuneo Vie) = 470 €, moins 36 € de cartes (BforBank 20, Monabanq 16), plus 51 € de Bitpanda (3 % de 1 700 €), moins 14 € de frais sur ces 1 700 €.
+**Ordre :** décembre, 1 700 € chez Bitpanda, et 300 € qui passent d'une banque à l'autre ; février, l'argent revient de Bitpanda et 1 000 € vont dans Fortuneo Vie, où ils restent un an.
+**Ce qui peut faire rater décembre :** il faut un compte Kraken déjà ouvert (un virement SEPA y est libre tout de suite ; un achat par carte bloque les retraits 72 h), et Bitpanda doit vérifier l'identité puis créditer le transfert avant le 31 à 23 h 59. Sans cela, on perd les 51 €, pas le reste.
 
 | Offre, page de l'établissement | Versé en argent | À faire | Frais et durée | Fin de l'offre |
 |---|---|---|---|---|
@@ -194,16 +195,16 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 | Fortuneo Vie (code 100AVECFTO) | 100 € | 1 000 € au départ, 100 % en fonds en euros possible aujourd'hui en gestion libre, et un compte Fortuneo | payé en 3 mois ; **prime reprise** en cas de rachat total avant 12 mois | pas de date lue |
 | **Bitpanda** (`bitpanda.com/en/campaigns/bya-november`, code BYAPANDA26) | **3 % du premier transfert**, plafond 1 000 €, en euros stables (EURCV) | nouveau client de France, Italie, Pologne ou Espagne ; verser 10 € ; entrer le code ; puis **un seul** transfert de crypto depuis une autre plateforme à son nom ; ne rien sortir pendant 30 jours | payé le 05-02-2027 | **31-12-2026**, ou dès 1 000 inscrits |
 
-- **Bitpanda, sans pari sur les prix :** acheter un euro stable (EURCV ou EURC, tous deux acceptés en dépôt sans frais) sur Kraken, le transférer, attendre, le ramener. Frais comptés au plus haut : 0,40 % à l'achat et à la revente, 0,58 et 0,20 EURCV de
-  retrait. Sur 2 000 € : 60 − 17 = 43 € en 38 jours environ, soit 1,1 € par jour (5,7 pb). Au plafond (33 333 €) : 1 000 − 267 = 733 €. Le règlement dit « crypto-assets » et n'exclut pas les euros stables ; il ne les nomme pas non plus.
-- **OKX** (2 % des dépôts en crypto, jusqu'au 11-01-2027, payés en 7 fois du 18-01 à la mi-avril) : 40 € pour 2 000 €, environ 22 € après les mêmes frais, en plus de trois mois. Pas mieux que le cash à cette taille.
+- **Bitpanda, sans pari sur les prix :** acheter un euro stable (EURCV ou EURC, tous deux dans la liste des dépôts de Bitpanda, sans frais) sur Kraken, le transférer, attendre, le ramener. Frais supposés : 0,40 % à l'achat et à la revente (le tarif de Kraken pour les cryptos ; celui des euros stables n'a pas été lu), 0,58 et 0,20 EURCV de
+  retrait. Sur 2 000 € : 60 − 17 = 43 € en 38 jours environ, soit 1,1 € par jour (5,7 pb). Au plafond (33 333 €) : 1 000 − 267 = 733 €. Le règlement dit « crypto-assets » et n'exclut pas les euros stables ; il ne les nomme pas non plus. Bitpanda peut changer ou finir l'offre à tout moment, sans recours.
+- **OKX** (2 % des dépôts en crypto, jusqu'au 11-01-2027, payés en dollars stables, en 7 fois du 18-01 à la mi-avril ; il faut s'inscrire à l'offre avant de déposer) : 40 € pour 2 000 €, environ 22 € après les mêmes frais, en plus de trois mois. Pas mieux que le cash à cette taille.
 - **En plus, si l'argent est là :** 60 € chez Monabanq (30 paiements par carte en 2 mois) ; 50 € chez Assurance vie Hello! (1 000 €, avant le 27-01-2027 ; mais les 80 € du compte sont « non cumulables avec toute offre commerciale ») ; 50 € chez MER Horizon +
   (1 000 € encaissés avant le 31-12-2026, sans retrait pendant un an, fonds en euros seul, 3,70 % en 2025).
 - **Laissé de côté :** les primes qui demandent de déplacer ses prélèvements (80 € chez BoursoBank et Monabanq, 100 € chez Fortuneo, des bons d'achat ailleurs), Linxea (30 % de supports risqués obligatoires), Coinhouse (bons d'achat, à partir de 2 500 €) et Crypto.com (offre finie le 22-07-2026).
 - **Qui paie :** l'établissement, pour recruter. **La barrière :** une fois par personne, et il faut être un nouveau client.
 - **Supposé :** personne majeure, résidente en France, cliente d'aucun de ces établissements, avec une trentaine de paiements courants à répartir sur quatre mois.
-- **Pas vérifié :** l'impôt (aucune page officielle ne parle de ces primes ; 31,4 % est le taux plein de 2026), l'acceptation des dossiers, le nombre de places restantes chez Bitpanda, et si la clause de Fortuneo contre le cumul touche ses propres 30 €.
-- **Risque :** pendant 30 jours, l'argent est chez Bitpanda (plateforme agréée) et dans un euro stable, sans garantie des dépôts. Oublier de fermer une carte payante, ou fermer trop tôt un compte à garder, mange la prime.
+- **Pas vérifié :** l'impôt (aucune page officielle ne parle de ces primes ; 31,4 % est le taux plein des placements en 2026, pris au plus prudent), l'acceptation des dossiers, le nombre de places restantes chez Bitpanda, et si la clause de Fortuneo contre le cumul touche ses propres 30 €.
+- **Risque :** pendant 30 jours, l'argent est chez Bitpanda (plateforme agréée) et dans un euro stable (émis par Société Générale-Forge pour EURCV, par Circle pour EURC), sans garantie des dépôts. Oublier de fermer une carte payante, ou fermer trop tôt un compte à garder, mange la prime.
 - **Ce qui dépend du propriétaire :** ouvrir les comptes et déplacer l'argent. Rien à faire côté labo.
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
