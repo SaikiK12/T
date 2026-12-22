@@ -33,11 +33,17 @@ Twelve hand-set variants, same engine, same days (exploration, script not kept i
 | **Fast mean, enter at 7 bp a day, leave at −3** | +1.80 (t 2.8) | +0.25 (t 3.7) | 4.9 / 1.1 |
 
 - **Two plain ideas carry it.** On Kraken, where gaps are large and move quickly, read the gap faster. Elsewhere, where they
-  are small, stop paying to leave: the band trades 43% less, and at 1x costs its gain there is only +0.07 (t 0.6).
+  are small, stop paying to leave: the band makes 36% fewer trades (on Kraken it makes 75% more), and at 1x costs its gain there is only +0.07 (t 0.6).
 - **The monthly calculation adds nothing** over one hand-set pair of thresholds for all fourteen pairs (−0.02 and +0.07). Those
   numbers were picked after seeing the fits, so this is a hypothesis for fresh coins, not a result.
 
 ## What could invalidate it
+- **A few days weigh a lot.** Without its ten best days T1 falls to +0.15 (t 0.3) and T2 to +0.05 (t 0.6). Any noisy series falls so: a
+  normal one with the same mean and deviation gives 0.29 and 0.15. Without the ten best and the ten worst, +1.81 (t 3.0) and +0.19 (t 2.8).
+  Leaving out any one month, T2 keeps t between 1.92 and 2.42: the PASS sits on its bar.
+- **R568 (2026-12-22)** then read the hand-set version at zero on 659 coins Kraken does not list.
+- **Margin is not in the yield.** Funding is paid on the current value of a leg, as here; but a leg whose price rises five times (SEI,
+  Gate + Hyperliquid) needs margin moved from the other venue on the way, and no cost is charged for it.
 - **One day late:** T1 keeps +1.03 (t 1.9) and T2 loses everything (0.00). Decisions must go in within the hour.
 - Without Binance, on six pairs, T2 is +0.09 (t 1.1): the general gain leans on Binance's pairs.
 - Without the three best coins T2 is 0.00: a small gain, spread thin.

@@ -5,6 +5,10 @@ Haiku reports, kept as written; what I checked myself comes first.
 - **Critic of R567, ONEX1, BSTP1:** every number reproduced; its corrections are in the FINDINGS and the register rows.
 - **Critic of R568's plan:** I refused its first point (the funding files hold settled rates, one per settlement, `lab/xfund.py:47`) and
   took the others (PREREG section 11).
+- **Critic of R565, R568, SLOT1, CEQ2, CEQ3:** taken: the ALPACA and FUN sentences, the count of trades, CEQ3's cause (the premium's level,
+  not the option), the test without the ten best days. Refused after my own check: "drop one month and t falls to 0.57" (the lowest is
+  1.92), "funding must be counted on the entry value" (venues charge it on the current value), "ten days make the gain" (without the ten
+  best and the ten worst it stays). The levels it could not match are two windows, 228 and 153 days.
 - **Critic of R567's plan** (before its freeze): four blocking points and seven others, answered in `experiments/parting_v1/PREREG.md`.
 - **Scout B, trusts at a discount:** I read the announcement itself (BlackRock Latin American, investegate 9494485). The page's
   summary is misleading: the tender follows if either condition holds, a return not above the index by 50 bp a year, or an average
@@ -157,3 +161,38 @@ MINOR
 9. Spec in run(): the `held.min() < 450` gate counts files, not coins that have both price and funding for a pair. A coin with a price file and no funding file passes the count.
 
 NOT CHECKED: the body of tests/test_run_carry_habits.py beyond its names; rb.loader.load and v1.daily_funding (the interval question is the top item for the next check); the gate funding_applies schema; the Hyperliquid count; power_sim.py; the forecast registry rows F546 and F547; whether 0G and other new-listing coins have a full 2021 window (the window start logic was not read).
+
+## Critic: R565, R568, SLOT1, CEQ2, CEQ3
+
+CRITIC REPORT (all code in /tmp/claude-0/s/502728273239/scratchpad/crit3/; nothing run under the repo; no `run` commands; no journal/, reserved/, paper_ledger/ or recursive experiments/ grep. Some raw reads loaded whole parquet files before filtering, but no figure below uses a row after 2026-09-30.)
+
+1. R565 carry_band_v1
+Reproduced: T1 +1.8608 bp (t 4.78), T2 +0.2262 (t 2.13), T2 at 1x +0.066, Kraken+HL +0.46 from May and +0.54 on 228 days, best month 2022-02 = 35.8% of T2 sum, 66% of months positive, by-year figures. The t needs the G/(G-1) factor from lab/events.py clustered_t (without it 5.35 and 2.14). Verdict applied as written (PREREG section 6): T2 2.13 >= 1.997 and T1 mean > 0.
+Not reproduced: Kraken fixed 2x level 6.97 (decision.json 6.91), band 8.73 (8.77), days above 0 70% and 75% (73%, 80%); cause not found. "Trades 43% less": legs on the other pairs are 35.5% fewer (1 - 20480/31776), per-pair mean 32.8%. Not 43%.
+
+Artefacts (top 10 by |price+funding|, trades.csv.gz). Band: DEXEUSDT kraken+binance 1.16, NEAR deribit+gate 1.13, NEAR deribit+binance 1.11, ... Fixed: SEIUSDT gate+hyperliquid 1.48, DEXEUSDT kraken+binance 1.35, NEAR deribit+gate 1.26, ... Dropping the pair-days those trades were held: T1 +1.49 (t 3.37), T2 +0.28 (t 2.78). This is asymmetric (it removes days where the fixed book won), so it is not a clean test.
+
+The decisive test is by day, which the FINDINGS does not run:
+- T2 without its 10 best days: +0.05, t 0.61. Those ten days hold 77% of the T2 sum (2022-02-27/28, 2023-03-12/18/23, 2025-10-10, ...). Leave-one-month-out min t is 0.57 (drop 2026-01). Full months only: t 2.004 against 1.997 (decision.json, band_minus_fixed_2x_full_months), at the bar.
+- T1 without its 10 best days: +0.15, t 0.31. Those ten days hold 93% of the T1 sum, all May to Sep 2026 (e.g. 2026-06-16 kraken+binance: fixed gross -0.177, band +0.052; daily.csv.gz).
+- BLOCKING for the interpretation: "the gain is real" rests on about ten crash or shock days. Rule 17 asks for this test; the FINDINGS's "without the three best coins 0.00" is the coin version only.
+
+Engine (BLOCKING for yields, direction of contrast unknown): funding is credited on current notional. lab/xfund_v2.py:173 `f = qh * h.val[d] * h.fund_on(d+1) - ...`, with qh = 1/entry price, so a leg whose price rose x5 collects x5 funding. SEI gate+hyperliquid 1037-1200: engine funding 1.470; raw rate sum on entry notional 0.305 (HL 0.383 minus Gate 0.078); HL close 0.111 to 0.544 over the hold (data/hyperliquid/candles_1d/SEI.parquet). On the HL/Binance pairs, fixed-book funding is 13.65 engine against 9.84 raw, the excess from 11 trades (5.16 against 1.79). Freshness (lab/xfund_v2.py:7) passes a day with volume earlier in it, as in R568's ALPACA.
+
+2. R568 carry_habits_v1
+Reproduced: T1 -0.1356 (t -0.242), T2 +0.539 (t 0.859), fixed 5-20 at 3x +1.2436 (t 3.48), T1 without the four days +0.0196 (t 0.117). The four days' T1 values: 2025-04-30 -822 bp, 2026-01-15 +742, 2025-11-07 -133, 2025-11-08 -110.
+ALPACA sentence: partly wrong. data/klines_1h_fresh/ALPACAUSDT.parquet: Binance climbs 0.20 to 1.19 on 2025-04-30 from 00:00 to about 10:00 with volume (up to 434M), then prints 1.19 with zero volume through 2025-05-02. Gate (data/gate_hist/open/candlesticks_1h/ALPACA_USDT.parquet) goes 0.19 to 0.70 that day. The credit (+9.52 price_pnl, fixed binance+gate 1575-1581, unobserved 0) comes from Binance's frozen 1.19, not from Gate's move.
+FUN sentence: the number is right, the mechanism is a data break. Binance FUNUSDT is flat near 0.0019 on 13-15 Jan 2026; Gate FUN_USDT closes 0.00181 on 2025-12-31, has no rows 13-14 Jan, then averages 0.0768 on 15 Jan. That is a x40 level break, not a x9 move. "Times nine" describes the leg credit (+8.9), not the ratio.
+Not checked: "+72,000 / -25,000 bp" (no per-leg daily saved); AIA 7-8 Nov.
+
+3. SLOT1 (scratchpad slots/*.csv)
+Reproduced: 5 minus 20 at 3x, +1.558 bp, month-clustered t 5.53 (equal-weight days, 2078 days, 69 months), 14 of 15 pairs above 0. Years: +1.98, +0.46, +2.74, +1.38, +0.72, +2.27.
+Concentration: the ten best days (mostly Feb-May 2021; largest 2021-05-13 +151 bp, 2021-04-07 +139) hold 24% of the sum. Without them +1.19, t 4.07. Removing each pair's own ten best days: +0.74, t 2.62. Leave-one-pair-out min t 4.05. Single days like 2021-04-07 binance+gate (+422 bp) and 2026-01-26 binance+gate (+537) show concentration of five slots on shock days: a risk, not checked as an artefact. The files have no coin column, so no by-coin figure.
+
+4. CEQ3 and CEQ2
+CEQ3 reproduced with my own walk-forward (ceq3.py): R2 A 0.4098, B 0.4237, gain 0.0140; 28-day block bootstrap 0.0017 to 0.0294 (seed differs from the script's, claim 0.0014 to 0.0298); by year 0.054, 0.010, 0.009; without KAITO 0.0086. Look-ahead: none found. Training rows need day+14 < month start (scripts/measure_capped_funding.py `z.day + H < d0`), features are backward, and s is chosen on training rows only. The identity holds on every non-dead hour.
+BLOCKING for the attribution: the chosen s = 0.002, the grid's upper edge, in all 27 months. Control (ceq3_ctrl.py): A plus a linear trailing premium, no option shape, gives R2 0.4246, above B's 0.4237. B with s = 0.008 gives 0.4245. The gain is the premium level, and the frozen kill rule is passed by the linear term too. The row should not say "option value".
+SHOULD FIX: the 113 coins are today's Kraken listings (hl113 links), so the sample is survivorship-selected.
+CEQ2 reproduced (ceq2.py): 27,398 rows, 106 coins, R2 0.0875 against 0.0626, gain -0.0249, negative in 5 of 7 months. Whole-window coefficients D 0.294, S 0.260. These use the full window, so the row must label them as descriptive (MINOR).
+
+Not checked: seeds and CIs for CEQ2, R565 power, by-coin SLOT1, the open-at-end trades (exit_day 2099 in trades.csv.gz), the one-day-late read, the decision's level-table mismatch.

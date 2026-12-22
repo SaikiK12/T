@@ -24,9 +24,11 @@ By year T1 is +0.3, −0.1, −0.1, +0.2, **−3.5 (2025), +3.3 (2026)**; one co
 - **The saving was there and was eaten.** The habits trade a third less (1.3 legs a day against 2.0) and collect the same funding
   (3.20 against 3.22), but their price legs cost 0.34 more: held longer, a pair meets more breaks (39 blowouts against 30).
   Reasons 1 and 4 of the pre-mortem.
-- **Four days are not real money.** 30 April 2025, ALPACA: delisted on Binance while Gate's price multiplied; the fixed book is
-  credited +72,000 bp on one leg, the habits −25,000. 15 January 2026, FUN: Gate against Binance times nine in a day (+89,000 bp).
-  7 and 8 November 2025, AIA. A frozen or settled leg cannot be closed at those prices. They cancel in T1, but they lift every level
+- **Four days are not money a holder would have had.** 30 April 2025, ALPACA: Binance's last hours before delisting ran from 0.20 to
+  1.19, then printed 1.19 with no trade; Gate ended the day at 0.56. The engine books Binance's last print, not its settlement
+  price: +72,000 bp of one leg for the fixed book, −25,000 for the habits. FUN: Gate printed nothing after 11 January 2026 and came
+  back on the 15th 40 times higher while Binance had not moved, so another contract under the same name; the habits are
+  credited +89,000 bp. 7 and 8 November 2025, AIA: not checked in the raw files. They cancel in T1, but they lift every level
   above: the fixed book's 2.58 is 2.15 without them.
 - **Slots:** five beat twenty again under the fixed rule, on coins R565 did not hold; R275 had already seen it here.
 
@@ -38,6 +40,9 @@ By year T1 is +0.3, −0.1, −0.1, +0.2, **−3.5 (2025), +3.3 (2026)**; one co
 
 ## What could invalidate it
 - The same calendar as R565; three pairs that share venues, so 69 months are fewer than they look.
-- The engine credits a price leg on a dead or settled contract. That is a fault of the common engine (`lab/xfund_v2.py`, `interval`)
-  worth its own check on every small-coin book.
+- The common engine books a settled or swapped contract at its last print (`lab/xfund_v2.py`, `interval`). Checked the same day on
+  the lab's main coin list with the fixed rule at 2x: trades whose legs parted by more than half take 0.17 bp a day from Binance + Gate (LUNA,
+  WAVES: losses) and there are none on Binance + Hyperliquid or Kraken + Hyperliquid. The fault lifts small-coin books only: this
+  lane, and R275's Binance + Gate levels, which hold these coins.
+- A critic reproduced T1, T2, the slots line and the figures without the four days; it corrected the ALPACA and FUN sentences.
 - KuCoin has 420 coins with rows, not 454: 34 files are empty.
