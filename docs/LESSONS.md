@@ -20,6 +20,8 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **What decided.** Not the median, which sits on the bar (4.6 for 5), but the denominator nobody counts: the 15 venues of 20 that have given no token. The famous programmes are the ones that paid.
 - **What I do differently.** When a page closes a lead with one number, the number is redone from its two inputs at the moment it is cited, in the same hour. Every "assumed" cell of a table that decides something is turned into a source or a bound
   before the table is read. For any reward paid later, the first number to look for is how many never paid.
+- **From the critic.** My registration was written before the other programmes were read, but committed twenty minutes after: nobody can check the order. A registration is committed before the reader or the fetch it governs is launched. And the
+  choice that decides the median (both sides of a trade earn) was the one I had sourced for a single venue.
 - **Changes** `CLAUDE.md`, approach item 4: a quoted closing number is recomputed from its inputs. Same family as L052, L061, L066.
 
 ## L132 · 2026-12-22 · The power I promised came from made-up markets that were all alike
