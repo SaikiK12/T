@@ -11,6 +11,16 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L136 · 2026-12-22 · My cleanest result of the evening was a choice of price
+- **What happened.** The owner said that no static strategy works and asked for the name and the technical words of a dynamic one. I restated it (an adaptive policy: understanding, belief, cost), derived when an edge can be learned at all, and tested a
+  rule learned once against a rule that keeps learning on 862 coins (DYN1, [dossier](methods/adaptive_policy.md)). By the hour learning won by 12.7 bp a day, t 3.5, placebo at zero, plan committed before the read. Then the same books filled at the next hour's
+  average price: 1.5, t 0.6. And the learning rule had been paying 5.5 bp a day of funding that nobody had shown it.
+- **What surprised me.** The placebo, the certification and the commitment all passed, and none of them can see a choice of fill. The critic also found that I had read three fills and written the one that told the story, and one wrong settlement hour in the diagnosis.
+  A second surprise: per dollar traded our hourly rules earn before fees what Flow Traders earns; it pays 0.24 bp of fees per euro and a retail taker about 5.
+- **How I approached it.** Kiro had pushed the same restatement to this branch two hours before; I had not fetched since the afternoon. My first figure for Flow Traders took fees over an income already net of fees: the statement itself gives 20%, not a third.
+- **What I will do differently.** Any rule that trades more than once a day is read at three fills in its plan, with the funding in its target. I fetch before each new subject, not once a session.
+- **What it changes.** CLAUDE.md, rule 20.
+
 ## L135 · 2026-12-22 · The lab tested four hundred strategies and never one of its own rules
 - **What happened.** The owner feared that our rules are too strict or too rigid and distort the results. I measured them (RULE1, [GATES addenda](GATES_ADDENDA.md)). Few effects large enough to
   see were refused (3 of 78). What bends our results is the first look: of 9 rules picked at t 2 or more, 5 stay above zero on data that had no part in the choice, and 1 stays at t 2. The money gate of

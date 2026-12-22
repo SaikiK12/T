@@ -359,3 +359,8 @@ F598,forecast,DYN1-daynet,2026-12-22,"the dynamic rule's 7-day book, every day, 
 F599,forecast,DYN1-pay,2026-12-22,"on the next funding, the dynamic rule adds less than 10% to the static rule's gross",0.65,docs/reviews/open_questions.md,,
 F600,forecast,DYN1-hour,2026-12-22,"every hour on the 50 most traded coins, the dynamic rule minus the static one (gross) has a t of 2 or more",0.55,docs/reviews/open_questions.md,,
 F601,forecast,DYN1-hournet,2026-12-22,"every hour, the dynamic rule's 24-hour book is above zero net of 5 bp a side",0.07,docs/reviews/open_questions.md,,
+F602,resolve,DYN1-day,2026-12-22,DYN1 read,,docs/methods/adaptive_policy.md,0,"dynamic minus static +1.52 bp a day, t 0.55"
+F603,resolve,DYN1-daynet,2026-12-22,DYN1 read,,docs/methods/adaptive_policy.md,0,"+3.34 bp a day, t 1.72, price only"
+F604,resolve,DYN1-pay,2026-12-22,DYN1 read,,docs/methods/adaptive_policy.md,1,9.20 against 9.49 bp a day
+F605,resolve,DYN1-hour,2026-12-22,DYN1 read,,docs/methods/adaptive_policy.md,1,"+12.75 bp a day, t 3.49, filled at the last trade; +1.5 (t 0.6) at the next hour's average price"
+F606,resolve,DYN1-hournet,2026-12-22,DYN1 read,,docs/methods/adaptive_policy.md,0,"-2.21 bp a day, t -1.05"
