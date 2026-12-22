@@ -17665,6 +17665,560 @@
       "evidence_refs": []
     },
     {
+      "id": "MA22-HAMILTON-MS",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Markov regime-switching filter (Hamilton) to gate or switch books",
+      "method_type": "source_refinement",
+      "hypothesis": "Markov regime-switching filter (Hamilton) to gate or switch books (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M032; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: R233 NULL: no regime worth switching off; the mix added 0.12 Sharpe and lost at 2x cost.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M032."
+      ],
+      "blockers": [
+        "The live queue row M032 states what is missing."
+      ],
+      "next_action": "Follow live queue row M032.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M02.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-KALMAN-FORGET",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Kalman or recursive least squares with a forgetting factor on signal slopes; constant step size (Sutton-Barto 2.5)",
+      "method_type": "source_refinement",
+      "hypothesis": "Kalman or recursive least squares with a forgetting factor on signal slopes; constant step size (Sutton-Barto 2.5) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M600; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: DYN1 is this tracker: wins on price at two fills of three, no lead on cash.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "partial",
+      "required_inputs": [
+        "See live queue row M600."
+      ],
+      "blockers": [
+        "The live queue row M600 states what is missing."
+      ],
+      "next_action": "Follow live queue row M600.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M03.md",
+          "label": "Method atlas card, 2026-12-22"
+        },
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M16.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-HAR-RV",
+      "parent_claim_id": "MA22-20261222",
+      "title": "HAR-RV realized-volatility forecast (Corsi cascade)",
+      "method_type": "source_refinement",
+      "hypothesis": "HAR-RV realized-volatility forecast (Corsi cascade) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M018; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Queued forecast race; R320 EWMA vs mean QLIKE interval contains 0.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "partial",
+      "required_inputs": [
+        "See live queue row M018."
+      ],
+      "blockers": [
+        "The live queue row M018 states what is missing."
+      ],
+      "next_action": "Follow live queue row M018.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M05.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-GARCH",
+      "parent_claim_id": "MA22-20261222",
+      "title": "GARCH(1,1) conditional variance as a sizing input",
+      "method_type": "source_refinement",
+      "hypothesis": "GARCH(1,1) conditional variance as a sizing input (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M185; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Same race; also the first stage of M1203.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "partial",
+      "required_inputs": [
+        "See live queue row M185."
+      ],
+      "blockers": [
+        "The live queue row M185 states what is missing."
+      ],
+      "next_action": "Follow live queue row M185.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M06.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-HEDGE",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Hedge (exponential weights) over strategy streams",
+      "method_type": "source_refinement",
+      "hypothesis": "Hedge (exponential weights) over strategy streams (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M482; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: R414 NULL; tuned worst-case regret 0.095 of the daily range for 12 streams over 1,100 days.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M482."
+      ],
+      "blockers": [
+        "The live queue row M482 states what is missing."
+      ],
+      "next_action": "Follow live queue row M482.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M07.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-FIXED-SHARE",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Fixed Share (tracking the best expert) over the lab's paper books",
+      "method_type": "source_refinement",
+      "hypothesis": "Fixed Share (tracking the best expert) over the lab's paper books (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M026; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Variant of R414's exponential weights; history read, forward only.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M026."
+      ],
+      "blockers": [
+        "The live queue row M026 states what is missing."
+      ],
+      "next_action": "Follow live queue row M026.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M07.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-UNIVERSAL-PORTFOLIO",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Cover's universal portfolio over perps",
+      "method_type": "source_refinement",
+      "hypothesis": "Cover's universal portfolio over perps (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M026; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Not read (scan); long-only constant-rebalanced benchmark, turnover-bound like OLMAR.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M026."
+      ],
+      "blockers": [
+        "The live queue row M026 states what is missing."
+      ],
+      "next_action": "Follow live queue row M026.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/README.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-GP-CARRY",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Garleanu-Pedersen partial trade toward an alpha-decay aim on the carry book",
+      "method_type": "source_refinement",
+      "hypothesis": "Garleanu-Pedersen partial trade toward an alpha-decay aim on the carry book (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M476; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Registered sizing amplifier; M1201 applies the same rule to DYN1's signals.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M476."
+      ],
+      "blockers": [
+        "The live queue row M476 states what is missing."
+      ],
+      "next_action": "Follow live queue row M476.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M12.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-NOTRADE-BAND",
+      "parent_claim_id": "MA22-20261222",
+      "title": "No-trade region for proportional costs (Davis-Norman; Gerhold et al. cube-root law)",
+      "method_type": "source_refinement",
+      "hypothesis": "No-trade region for proportional costs (Davis-Norman; Gerhold et al. cube-root law) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M476; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Band inside M476 for carry; R565 computed carry thresholds (PASS, adds nothing over a plain one).",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M476."
+      ],
+      "blockers": [
+        "The live queue row M476 states what is missing."
+      ],
+      "next_action": "Follow live queue row M476.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M13.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-LEUNG-LI",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Optimal double stopping of an OU spread with costs and stop-loss",
+      "method_type": "source_refinement",
+      "hypothesis": "Optimal double stopping of an OU spread with costs and stop-loss (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M411; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: M411 BLOCKED: needs a fixed forced-exit treatment.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "blocked",
+      "required_inputs": [
+        "See live queue row M411."
+      ],
+      "blockers": [
+        "The live queue row M411 states what is missing."
+      ],
+      "next_action": "Follow live queue row M411.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M14.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-AS-MM",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Avellaneda-Stoikov market making with inventory skew",
+      "method_type": "source_refinement",
+      "hypothesis": "Avellaneda-Stoikov market making with inventory skew (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M058; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: R700/R702: adverse selection 1.4-2.6 bp vs 0.2-1.3 bp half-spread.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "blocked",
+      "required_inputs": [
+        "See live queue row M058."
+      ],
+      "blockers": [
+        "The live queue row M058 states what is missing."
+      ],
+      "next_action": "Follow live queue row M058.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/README.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-RL-MM",
+      "parent_claim_id": "MA22-20261222",
+      "title": "TD-learning market maker on a simulated book (Spooner et al.)",
+      "method_type": "source_refinement",
+      "hypothesis": "TD-learning market maker on a simulated book (Spooner et al.) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M058; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Needs L2 queue data; maker side measured negative after adverse selection.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "blocked",
+      "required_inputs": [
+        "See live queue row M058."
+      ],
+      "blockers": [
+        "The live queue row M058 states what is missing."
+      ],
+      "next_action": "Follow live queue row M058.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M18.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-DDQN-EXEC",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Double-DQN optimal execution (Ning, Lin and Jaimungal)",
+      "method_type": "source_refinement",
+      "hypothesis": "Double-DQN optimal execution (Ning, Lin and Jaimungal) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See CONTEXT (no queue row); nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Parent-order impact is negligible at 2k-50k EUR on liquid perps.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "blocked",
+      "required_inputs": [
+        "See CONTEXT (no queue row)."
+      ],
+      "blockers": [
+        "Not applicable to a retail, seconds-latency, public-data trader (see the card)."
+      ],
+      "next_action": "None; kept as context.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M19.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-DEEP-RL-REPRO",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Deep RL reproducibility (Henderson et al.)",
+      "method_type": "source_refinement",
+      "hypothesis": "Deep RL reproducibility (Henderson et al.) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M107; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Caution for any RL lane: seeds, significance, reporting.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M107."
+      ],
+      "blockers": [
+        "The live queue row M107 states what is missing."
+      ],
+      "next_action": "Follow live queue row M107.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M20.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-KELLY-FRACTIONAL",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Fractional Kelly as negative power utility (MacLean, Thorp and Ziemba)",
+      "method_type": "source_refinement",
+      "hypothesis": "Fractional Kelly as negative power utility (MacLean, Thorp and Ziemba) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M132; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: R217 NULL; the allocator uses CVaR-constrained Kelly at 1/2 and 1/4.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M132."
+      ],
+      "blockers": [
+        "The live queue row M132 states what is missing."
+      ],
+      "next_action": "Follow live queue row M132.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M15.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-RCK",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Risk-constrained Kelly (Busseti, Ryu and Boyd)",
+      "method_type": "source_refinement",
+      "hypothesis": "Risk-constrained Kelly (Busseti, Ryu and Boyd) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M476; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Cross-check inside the allocator (no round id); read 2026-11-19.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M476."
+      ],
+      "blockers": [
+        "The live queue row M476 states what is missing."
+      ],
+      "next_action": "Follow live queue row M476.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/README.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-META-LABEL",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Meta-labelling with triple-barrier labels, purged and embargoed",
+      "method_type": "source_refinement",
+      "hypothesis": "Meta-labelling with triple-barrier labels, purged and embargoed (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M564; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: R531 FAIL on the carry book.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "null",
+      "required_inputs": [
+        "See live queue row M564."
+      ],
+      "blockers": [
+        "The live queue row M564 states what is missing."
+      ],
+      "next_action": "Follow live queue row M564.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/README.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-PURGED-CPCV",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Purged cross-validation and CPCV",
+      "method_type": "source_refinement",
+      "hypothesis": "Purged cross-validation and CPCV (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M167; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Validation tools, not trading rules; LdP papers not read (SSRN 403).",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M167."
+      ],
+      "blockers": [
+        "The live queue row M167 states what is missing."
+      ],
+      "next_action": "Follow live queue row M167.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/README.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-DRIFT-DETECT",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Concept-drift detectors (DDM, ADWIN, Page-Hinkley) as kill switches",
+      "method_type": "source_refinement",
+      "hypothesis": "Concept-drift detectors (DDM, ADWIN, Page-Hinkley) as kill switches (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M479; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: The lab's e-processes are valid at any stopping time.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M479."
+      ],
+      "blockers": [
+        "The live queue row M479 states what is missing."
+      ],
+      "next_action": "Follow live queue row M479.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M22.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-COVSHIFT-IW",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Importance-weighted training under covariate shift",
+      "method_type": "source_refinement",
+      "hypothesis": "Importance-weighted training under covariate shift (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See CONTEXT (no queue row); nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Assumes P(y|x) fixed; DYN1's moving slopes contradict it.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "blocked",
+      "required_inputs": [
+        "See CONTEXT (no queue row)."
+      ],
+      "blockers": [
+        "Not applicable to a retail, seconds-latency, public-data trader (see the card)."
+      ],
+      "next_action": "None; kept as context.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M23.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-SWITCHING-BANDIT",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Bandit regret with switching costs (T^(2/3))",
+      "method_type": "source_refinement",
+      "hypothesis": "Bandit regret with switching costs (T^(2/3)) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M1208; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Bounds how fast a pair-choosing bandit can learn.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M1208."
+      ],
+      "blockers": [
+        "The live queue row M1208 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1208.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M11.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MA22-ES-BACKTEST",
+      "parent_claim_id": "MA22-20261222",
+      "title": "Comparative (VaR, ES) backtest in three zones (Fissler-Ziegel)",
+      "method_type": "source_refinement",
+      "hypothesis": "Comparative (VaR, ES) backtest in three zones (Fissler-Ziegel) (method atlas, mathematical schools, 2026-12-22; read scopes in the cited card).",
+      "testable_rule": "See live queue row M1203; nothing is tested until a PREREG is frozen.",
+      "exact_tested_scope": "Source read by ATLAS-M on 2026-12-22 (pages in the card); lab record: Part of M1203's decision.",
+      "unrun_scope": "Everything beyond the pages named in the card; no market data was read for this record.",
+      "status": "untested",
+      "required_inputs": [
+        "See live queue row M1203."
+      ],
+      "blockers": [
+        "The live queue row M1203 states what is missing."
+      ],
+      "next_action": "Follow live queue row M1203.",
+      "source_refs": [
+        {
+          "path": "research/intake/method_atlas_20261222/SRC1222-M25.md",
+          "label": "Method atlas card, 2026-12-22"
+        }
+      ],
+      "evidence_refs": []
+    },
+    {
       "id": "AE-SQRT-IMPACT",
       "parent_claim_id": "AE-20261222",
       "title": "Square-root impact (Toth et al.; Donier-Bonart) at the owner's sizes on thin Kraken books",
@@ -22459,6 +23013,46 @@
       "reconciliation": "Live queue: new M546 (UNTESTED); notes added to M292, M475 and M227. R495's fee omission is recorded for PR #100's integration.",
       "source_version_path": "research/intake/fee_map_20261116.md",
       "source_version_sha256": "1f99799cac9032016494eff037d7c765cc553c45101feeb86ad97c4b65f48049",
+      "strategy_trials_added": 0,
+      "prospective_days_added": 0,
+      "market_outcomes_added": 0
+    },
+    {
+      "intake_id": "method_atlas_20261222",
+      "records_added": [
+        "MA22-HAMILTON-MS",
+        "MA22-KALMAN-FORGET",
+        "MA22-HAR-RV",
+        "MA22-GARCH",
+        "MA22-HEDGE",
+        "MA22-FIXED-SHARE",
+        "MA22-UNIVERSAL-PORTFOLIO",
+        "MA22-GP-CARRY",
+        "MA22-NOTRADE-BAND",
+        "MA22-LEUNG-LI",
+        "MA22-AS-MM",
+        "MA22-RL-MM",
+        "MA22-DDQN-EXEC",
+        "MA22-DEEP-RL-REPRO",
+        "MA22-KELLY-FRACTIONAL",
+        "MA22-RCK",
+        "MA22-META-LABEL",
+        "MA22-PURGED-CPCV",
+        "MA22-DRIFT-DETECT",
+        "MA22-COVSHIFT-IW",
+        "MA22-SWITCHING-BANDIT",
+        "MA22-ES-BACKTEST"
+      ],
+      "base_method_objects_before": 500,
+      "method_objects_after": 522,
+      "source_records_added": [],
+      "source_catalog_paths": [
+        "research/intake/source_catalog_method_atlas_20261222.csv"
+      ],
+      "received_scope": "ATLAS-M read 25 open sources (arXiv, authors' and institutions' pages, a free book, two course-page copies) page by page with pypdf on 2026-12-22; exact pages read and not read are in each card and catalog row; three sources abstract only. No complete-book or complete-corpus claim; no login or paywall.",
+      "reconciliation": "Live queue: new M1200-M1208 (UNTESTED). Aliases MA22-* map duplicates to M026, M032, M058, M107, M132, M167, M185, M018, M411, M476, M479, M482, M564, M600, M1203, M1208 or CONTEXT. Equations checked in scripts/atlas_checks.py.",
+      "source_version_path": "research/intake/method_atlas_20261222/README.md",
+      "source_version_sha256": "5fcd5f65ffbcf370eea9e79baabf3f17f6cce186ae08d8a2d9e137dbecf2a170",
       "strategy_trials_added": 0,
       "prospective_days_added": 0,
       "market_outcomes_added": 0
