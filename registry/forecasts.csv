@@ -354,3 +354,8 @@ F593,forecast,RULE1-shrink,2026-12-22,"outside carry and settle, the expected tr
 F594,forecast,RULE1-missed,2026-12-22,"at least 10% of the tests called NULL or FAIL have a chance above one half that their true effect is positive with a true t above 1",0.25,docs/reviews/open_questions.md,,
 F595,resolve,RULE1-shrink,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"2.64 by the fitted law, 2.55 by Tweedie, 2.35 on fresh rows, 77 tests"
 F596,resolve,RULE1-missed,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"3 of 78 refused tests that print a t"
+F597,forecast,DYN1-day,2026-12-22,"every day on the 100 most traded coins, 2022-01 to 2026-09, the dynamic rule minus the static one (gross, next return) has a Newey-West t of 2 or more",0.35,docs/reviews/open_questions.md,,
+F598,forecast,DYN1-daynet,2026-12-22,"the dynamic rule's 7-day book, every day, net of 5 bp a side, has a t of 2 or more on the next return",0.1,docs/reviews/open_questions.md,,
+F599,forecast,DYN1-pay,2026-12-22,"on the next funding, the dynamic rule adds less than 10% to the static rule's gross",0.65,docs/reviews/open_questions.md,,
+F600,forecast,DYN1-hour,2026-12-22,"every hour on the 50 most traded coins, the dynamic rule minus the static one (gross) has a t of 2 or more",0.55,docs/reviews/open_questions.md,,
+F601,forecast,DYN1-hournet,2026-12-22,"every hour, the dynamic rule's 24-hour book is above zero net of 5 bp a side",0.07,docs/reviews/open_questions.md,,

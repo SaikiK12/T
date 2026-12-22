@@ -890,3 +890,17 @@ none of the free indices of these option hedges beat a plain mix of shares and c
   - From 1986 to 2007 the sellers were paid (BXMD +2.36%, CNDR +3.80%, BFLY +4.36%, t 2.1 to 3.2). Since 2014 neither side of the insurance is.
 - **What it changes:** one honest shape for "small losses, big gains": keep the capital in T-bills and spend only its interest on bets whose loss is
   capped. On 2,000 € that is about 88 € a year. It limits the loss; it does not create an edge.
+
+### Reel 31: TikTok @orderflow.sniper, "Cheat code", posted 2026-12-15 (https://vm.tiktok.com/ZGdVLFeXQ/), 11 s, music only
+- **On screen,** read frame by frame (no speech; the transcriber's one line, "Thank you for watching!", is a known artefact on music): banner "POV:
+  orderflow opened your eyes"; a candle chart with an order-book profile, a footprint chart and a depth heatmap of the Nasdaq-100 future (inferred
+  from the price, and confirmed by the gain: 145.75 points × 20 $ = 2,915 $). About 216,900 views, 16,100 likes.
+- **The trade:** the price falls from about 26,650 through a zone where buy orders were waiting ("PRICE COLLECTS LIQUIDITY", a sell of 453 contracts
+  marked), comes back above it, and one contract is bought at 26,664. The account shows −90 $, −160 $, then +2,915 $ at 26,809.75, with the target at 26,826.50.
+- **What it does not show:** a losing trade, how many were taken, the stop, the fees. One contract is worth about 533,000 $: the same move on the smallest
+  contract (a tenth) is 292 $. One winner chosen after the fact says nothing about the rule.
+- **What the lab measured on the same idea.** Buying where large sales are absorbed, on the Nasdaq future: +3.70 bp a trade on the first week (R558, WEAK), then
+  **−0.69 bp a trade, costs paid, on 698 trades of nine weeks never seen (R559, NULL)**. Round levels: −0.41 bp on 6,752 trades (R562, NULL). Absorption on crypto (R349) and
+  ICT levels (R246): NULL.
+- **Not tested:** the exact version of the video, a visible wall swept then taken back, judged as small losses against rare big gains (rule 17). It
+  needs the full order book, which the lab does not hold (a paid file, the owner's decision). Row SWEEP1 of the register.
