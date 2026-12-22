@@ -342,7 +342,8 @@ not to add process.
      after a verdict is a hypothesis: it goes to fresh data the same day where there is any (L124).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
      once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
-     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader.
+     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader. A file's
+     clock can change midway: read the opening burst year by year in the weeks when Europe and New York disagree (L128).
    - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
@@ -363,6 +364,8 @@ not to add process.
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
        prior there is low.
+     - A published rule reproduced on its own years is not evidence for the next ones: only its years after the paper, or
+       markets it does not show, are (R572: t 3.4 on 14 years, then −3.3 bp a day; L128).
      - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
      - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
        scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90

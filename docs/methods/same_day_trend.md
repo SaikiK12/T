@@ -9,7 +9,7 @@ Let r₁ … r_T be the moves of a session cut in equal steps and X_t = r₁ + �
 
 (algebra, checked on every session). So its gross gain is half of (the day's move squared, less the realized variance on its own grid). In expectation it is ½ · RV · (VR − 1), with
 VR the variance ratio of the session. **It earns only if sessions travel further than a random walk with the same half-hours; nothing else can pay it.** Exits, stops and
-filters change the size and the costs, not this sign.
+filters make another book, whose gain is no longer exactly this; on the five indices the published rule still follows it (last section).
 
 **In units of past volatility.** A few wild days carry the plain ratio (March 2020 alone moves it from 1.10 to 1.04 on the S&P 500). A book sized by past volatility σ earns
 ½ (X_T² − Σ r²)/σ², so the ratio to read is the scaled one: mean(X²/σ²) over mean(Σ r²/σ²), with σ known before the start. It is 1 for any price without memory.
@@ -28,9 +28,12 @@ needed. The published rule's gross gain by year follows that year's ratio with a
 | a day (1 h × 24) | 1.10 / 1.07 / 1.06 | 1.06 / 1.02 / 1.21 | 1.17 to 1.29 |
 | a week (8 h × 21) | **1.33 / 1.24 / 1.33** | **1.34 / 1.16 / 1.34** | 1.06 to 1.10 |
 | 20 days (24 h × 20) | 1.31 / 1.21 / 1.21 | 1.39 / 1.03 / 1.37 | 1.03 to 1.06 |
-- **Within a day crypto stays under its line:** following the day's move cannot pay its costs there. That is why R203 failed.
-- **Over a week it is above, in all three periods.** The plain ratio hides it (0.91 to 1.14): crash weeks that bounce weigh most. This is a lead, seen on data every round has read: CTREND1 in the register.
-- Small coins: the scaled ratio runs up to 2.0, driven by coins that barely traded before the start; not used.
+- **Within a day crypto stays under its line,** but for Ether since 2025, which touches it (1.21 for 1.19, gross t 1.1). That is why R203 failed.
+- **Over a week it is above, in all three periods.** The plain ratio (0.91 to 1.14) is as fair on average but twice as noisy: a few wild weeks carry it. This is a lead, seen on data every round has read:
+  CTREND1 in the register.
+- **As a book (M590, `scripts/measure_weekly_trend.py`):** the mean of 7, 14, 28 and 56 days on BTC and ETH, funding and 7 bp a fill counted, nets 3.7 bp a day on 2020 to 2026 (t 2.4, monthly skew +1.4); on the ten
+  largest coins of each day, dead ones included, 2.6 (t 1.4). Its month is −1.3% + 9.5 × (the coins' month)²: a straddle paid in small losses.
+- Small coins: the scaled ratio runs up to 2.0, driven by coins that barely traded before the start; some of their files also have holes, which the script takes for one step. Not used.
 
 ## What it looks like (seen years, both indices, one minute late, 1x)
 - Net by day against the open-to-close move is a V: best on the days that end far from the open, −20 to −35 bp on the middle half of days. The best tenth of days earns three times the total.
@@ -54,6 +57,8 @@ Their clock is New York's to 2018. **From 2019 it is a broker's server less seve
 | Last hour with the day's move, S&P 500 future | R528 (`experiments/gex_close_v1/`) | +0.78 bp a day after 1 bp, t 0.8 |
 | The same family on Bitcoin | R203 | net negative |
 | The full published rule, seen years, free quotes | M587 | reproduced, correlation 0.94 with the authors' months |
-| The full rule, months after the paper and unopened markets | R572 | see its page |
+| The full rule, months after the paper and unread markets | R572 | **no:** −3.3 bp a day after the paper, +0.2 on the DAX and FTSE |
+| The travel ratio of five indices, 2011 to 2026 | R572, after the verdict | Nikkei 1.15, Nasdaq 1.13, S&P 1.12, DAX 1.07, FTSE 1.03; the rule's gross: 3.7, 5.7, 5.1, 2.2, 1.2 bp a day |
 | Where else the formula could pay: crypto, ten horizons | M589 | within a day below the line; over a week above it on BTC and ETH |
+| The move of one to eight weeks, large coins | M590, then R573 before 2020 | seen years above; R573 on its page |
 | Not climbed | volume-weighted price (needs volume); options instead of the index (the authors' next paper); a market chosen by its VR | — |

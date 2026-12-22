@@ -84,9 +84,9 @@ limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
 - So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 1.4 on gold, 0.7 on EURUSD (1.2 if its
   5 $ a lot is charged at each fill), or 0.12 to 0.24 of Sharpe
   for one trade a day. That is where an edge would have to be, and the lab's same-day tests on indices are weak so far (R528: +0.78 bp a day after 1 bp of
-  cost, t 0.8). **Next (PROP3, R572):** a published same-day trend on indices. Free minute
-  quotes exist (HistData.com), the published years reproduce (M587), and the months after the paper are read once, by a frozen test. `replay` in the script plays a
-  ticket with a book's own daily results.
+  cost, t 0.8). **PROP3 (R572) is answered: no.** A published same-day trend on US
+  indices earned 4.7 bp a day until its paper and loses 3.3 since; on the DAX and FTSE it makes nothing ([FINDINGS](../../experiments/noise_area_v1/FINDINGS.md)). **So no ticket
+  today: no confirmed edge fits the rules.** `replay` in the script plays a ticket with a book's own daily results, for the next candidate.
 
 ## The page of 2026-10-20
 

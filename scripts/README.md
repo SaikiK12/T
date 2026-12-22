@@ -518,7 +518,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (168)
+## Tools and everything else (169)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -596,6 +596,7 @@ line is the first line of the script's own docstring.
 - [`measure_swap_drag.py`](measure_swap_drag.py): M586 (PROP2): what holding a position overnight at FTMO costs, in Sharpe, and what a slow trend book keeps after it.
 - [`measure_threshold_s1.py`](measure_threshold_s1.py): Register S1 (docs/reviews/open_questions.md, committed fc0d571f before this read): at 3x costs, does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs over ...
 - [`measure_variance_ratio.py`](measure_variance_ratio.py): M589: on which horizon can following a move pay? Half of RV x (VR - 1) is what a book earns when it holds the move so far (docs/methods/same_day_trend.md).
+- [`measure_weekly_trend.py`](measure_weekly_trend.py): M590: does following a move of one to several weeks pay on the largest perps, dead coins included, funding and costs counted? Seen data only (Binance, 2020-01 to 2026-09).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...
 - [`offer_monitor.py`](offer_monitor.py): Daily monitor of the locked cash-and-carry offer on Binance COIN-M quarterlies (R335 rule, R536 coins).
 - [`orchestrate_forward.py`](orchestrate_forward.py): Plan or run the existing paper collectors with explicit dependencies.

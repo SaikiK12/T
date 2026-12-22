@@ -11,6 +11,18 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L128 · 2026-12-22 · A rule reproduced on its own years is not confirmed, and a free file can change its clock in the middle
+- **What happened.** The best-known same-day trend rule came back on free quotes: 0.94 with the authors' months, 14 years, t 3.4. On the 20 months after the paper it
+  loses 3.3 bp a day, and on two markets nobody here had read it makes nothing in 16 years (R572, [FINDINGS](../experiments/noise_area_v1/FINDINGS.md)).
+  - Before that, a critic saw what I had not: from 2019 the quote files follow **European** summer time. For three weeks in March every session was read an hour off. I had
+    checked the clock on whole seasons, where nothing shows.
+- **What surprised me.** Reproduction felt like proof while I was doing it. It proves the authors' arithmetic, not the edge: the years were theirs to choose. And the formula I
+  derived says why the FTSE could not pay (its days travel no further than chance plus costs), which I could have computed in a minute, before any backtest.
+- **What I do differently.** (1) A published result counts for the years after it, and for markets it does not show. (2) Before a rule is tried on a market, its travel ratio is read
+  against its cost. (3) The clock of a price file is measured year by year on the opening burst, in the weeks when Europe and New York change their clocks at
+  different dates, and the runner refuses to start if the burst is elsewhere.
+- **Which line it changes.** `CLAUDE.md` step 4: the clock check, and the line on published results.
+
 ## L127 · 2026-12-22 · A list of coins made today is a look into the future, and it favours the rule that buys strength
 - **What happened.** I followed rule 18: a reader looked at the curves of 203 coins, 75 variants were tried, one stood out (+125.5 bp a trade, t 2.4 in my own
   code). On coins and years nobody had looked at it makes −34 (R571, KILLED,

@@ -232,6 +232,12 @@
     deux est refusé, et se perd 8 à 9 fois sur 10. Les clients de FTMO récupèrent au plus 45 à 65 € pour 100 € payés. **Mais la firme amplifie
     un vrai avantage :** avec un Sharpe de 0,3, un ticket de 89 € rend en moyenne 540 à 640 € sur toute sa vie (environ trois ans) si tout est payé, et la moitié des
     tickets se perd avant. Il manque l'avantage, pas la firme. Et une position gardée la nuit y coûte trop cher : une tendance lente n'y survit pas. Entrées gratuites : le concours mensuel de FundedNext et celui, hebdomadaire, de The5ers ; quelques euros d'espérance au mieux.
+  - **Tendance de journée sur indices, la règle publiée la plus connue (R572, [FINDINGS](../experiments/noise_area_v1/FINDINGS.md)) : NON.** Elle rendait
+    4,7 pb par jour jusqu'à la parution de l'article (0,94 € sur 2 000 €) ; depuis, −3,3. Sur le DAX et le FTSE, dont personne ici n'avait lu les
+    rendements, +0,2 en seize ans, sous le cash. Pas de ticket de prop firm pour elle.
+  - **La formule qui dit où suivre un mouvement peut payer ([dossier](methods/same_day_trend.md)) :** gain = ½ × (trajet total² − somme des petits
+    pas²). Dans la journée, la crypto ne va pas assez loin pour payer ses frais ; sur une semaine et plus, Bitcoin et Ether oui, sur des années déjà lues
+    (CTREND1). Un test sur les années d'avant 2020 est prêt (R573).
   - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
     fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un
     mélange actions et cash de même risque.

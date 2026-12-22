@@ -300,3 +300,6 @@ F569,resolve,M586-trend-net-0.3,2026-12-22,M586 read,,docs/archive/PROP_FIRMS.md
 F570,forecast,R572-markets-pass,2026-12-22,"R572: the same-day trend rule on the DAX and the FTSE, 2011 to September 2026, PASSES (t by month at 1x, mean at 2x above zero)",0.22,experiments/noise_area_v1/PREREG.md,,"charts 0 of 20, calendar 15%; the authors' hidden mean 0.66 less costs and a late minute"
 F571,forecast,R572-time-supports,2026-12-22,R572: the months after the paper on the S&P 500 and Nasdaq are three times likelier under the seen Sharpe (0.91) than under zero,0.20,experiments/noise_area_v1/PREREG.md,,"7% if the truth is zero, 41% at a Sharpe of 1"
 F572,forecast,R572-time-against,2026-12-22,R572: the months after the paper are three times likelier under zero,0.25,experiments/noise_area_v1/PREREG.md,,"37% if the truth is zero, 13% at 0.6"
+F573,resolve,R572-markets-pass,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,0,"DAX and FTSE +0.2 bp a day at 1x, t 0.1"
+F574,resolve,R572-time-supports,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,0,ratio 0.21
+F575,resolve,R572-time-against,2026-12-22,R572 read,,experiments/noise_area_v1/FINDINGS.md,1,"ratio 0.21, bar one third"
