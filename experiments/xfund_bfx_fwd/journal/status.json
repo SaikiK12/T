@@ -1,104 +1,24 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-21T01:26:15.446548+00:00",
- "waiting": false,
+ "updated": "2026-12-22T01:25:19.487414+00:00",
+ "waiting": true,
  "ready": {
   "binance": 1.0,
-  "bitfinex": 2.053
+  "bitfinex": 0.538
  },
  "data": {
-  "bitfinex": {
-   "files": 69,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "bitfinex": {
+   "files": 69,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
- },
- "A": {
-  "set": "binance+bitfinex",
-  "lookback": 14,
-  "threshold": 0.05,
-  "slots": 20,
-  "why": "R507's book (+5.21%/yr, NW t 11.94, 2,078 days)",
-  "held_now": [
-   {
-    "coin": "NEAR",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.1531
-   },
-   {
-    "coin": "ZRO",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.1133
-   },
-   {
-    "coin": "HYPE",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0757
-   },
-   {
-    "coin": "ZEC",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.3668
-   },
-   {
-    "coin": "BTC",
-    "long": "binance",
-    "short": "bitfinex",
-    "spread_in": 0.1683
-   },
-   {
-    "coin": "ETH",
-    "long": "binance",
-    "short": "bitfinex",
-    "spread_in": 0.0677
-   },
-   {
-    "coin": "ETC",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0668
-   },
-   {
-    "coin": "AVAX",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0587
-   },
-   {
-    "coin": "DOT",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0674
-   },
-   {
-    "coin": "ADA",
-    "long": "bitfinex",
-    "short": "binance",
-    "spread_in": 0.0536
-   }
-  ],
-  "scored_days": 26,
-  "late_days": 12,
-  "total": 0.00015081639999999972,
-  "total_2x": -0.0004791835999999999,
-  "total_3x": -0.0011091836000000001,
-  "total_close": 0.0004981705999999998,
-  "nw_t": 0.12221867968614987,
-  "max_drawdown": -0.0011118181000000001,
-  "replay_days": 34,
-  "replay_total": 0.0004750859999999998
- },
- "last_day": "2026-12-21"
+ }
 }
