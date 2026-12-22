@@ -267,3 +267,4 @@ F536,resolve,R567,2026-12-22,R567 read,,experiments/parting_v1/FINDINGS.md,0,"NU
 F537,resolve,R567-mean,2026-12-22,R567 mean,,experiments/parting_v1/FINDINGS.md,1,+68
 F538,resolve,BSTP1,2026-12-22,BSTP1 read against Hyperliquid,,docs/reviews/open_questions.md,0,net 0.06 bp a day of capital at 2x against 1.21; gap +0.03
 F539,resolve,BSTP1-gap,2026-12-22,BSTP1 gap,,docs/reviews/open_questions.md,0,"+0.03 bp a day, t 0.01, needs 2.08"
+F540,resolve,CEQ3,2026-12-22,CEQ3 read on the 113 Kraken coins,,docs/reviews/open_questions.md,1,"gain 0.0140, 95% interval 0.0014 to 0.0298; 0.0086 without KAITO"
