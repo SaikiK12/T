@@ -247,3 +247,7 @@ F340,forecast,R755-T1-pass,2026-12-22,R755 d_weekday_vol_v1: T1 (short the Satur
 F341,forecast,R755-T2-pass,2026-12-22,R755 d_weekday_vol_v1: T2 (buy the Sunday one-day straddle) PASSES its frozen rule,0.08,experiments/d_weekday_vol_v1/PREREG.md:160,,"pi 0.15 at >= 78 bp gross, power 0.5 there; T2 is a futility screen (P(PASS) 0.19 at the window-weighted 41 bp)"
 F342,forecast,R755-T1-net2-positive,2026-12-22,R755 d_weekday_vol_v1: T1 mean net at 2x of the measured cost is above zero,0.40,experiments/d_weekday_vol_v1/PREREG.md:158,,O3b/O7 year rows weighted to the window imply 15.9 bp gross against an 18 bp 2x cost
 F343,forecast,R755-T2-net2-positive,2026-12-22,R755 d_weekday_vol_v1: T2 mean net at 2x of the measured cost is above zero,0.65,experiments/d_weekday_vol_v1/PREREG.md:160,,O3b/O7 year rows weighted to the window imply 41.1 bp gross against an 18 bp 2x cost; se 21 bp
+F344,resolve,R755-T1-pass,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,0,T1 PARTIAL
+F345,resolve,R755-T2-pass,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,0,T2 PARTIAL
+F346,resolve,R755-T1-net2-positive,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,0,T1 2x net -1.15 bp
+F347,resolve,R755-T2-net2-positive,2026-12-22,,,experiments/d_weekday_vol_v1/FINDINGS.md,1,T2 2x net +14.34 bp (t 0.67)
