@@ -1,0 +1,5 @@
+# Large files that scripts/repo_hygiene.py check lets a change add (docs/guides/REPO_HYGIENE.md, "Adding an allow
+# entry"). One repository path per line; `#` starts a comment. A listed file still passes only when it is lane
+# evidence: its experiments/<lane>/ folder has a PREREG.md, or the lane's FINDINGS.md, PREREG.md or hash list names
+# it. Add the line in the same pull request as the file, with a comment saying why it is needed, so the owner sees
+# the exception in the diff.

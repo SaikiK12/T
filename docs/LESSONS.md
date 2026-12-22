@@ -11,6 +11,138 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L134 · 2026-12-22 · I ranked everything in basis points, and a fixed sum per person never appeared on the list
+- **What happened.** After a year of rates, one of the best net gains per day the lab has read for 2,000 € is not a rate: it is the welcome money of French online banks, life-insurance contracts and licensed crypto venues, a fixed sum per person (BONUS1 and BONUS2, card F of
+  [the strategy book](STRATEGY_BOOK.md)). That same morning a scout had put the family at 40 € a year, from memory, counting only savings rates. Reading the banks' own conditions took an hour.
+- **What surprised me.** The capacity question of the approach page asks how much a gain can hold at most. Nobody asked the reverse: which gains are worth more to a small account than to a large one. A sum paid once per person is
+  worthless to a fund, so nobody competes for it.
+- **What it is not.** Not a trading edge: it ends after one round of openings, needs a new client and real card spending, and the tax on it is written on no official page I found.
+- **What decided the cycle's choice** (P × value ÷ cost; values assumed when the choice was made): BONUS1, 0.8 × 350 € ÷ 2 h = 140 € an hour; POINTS1, 0.2 × 100 € ÷ 3 h = 7; SEL1, 0.3 × 20 € ÷ 2 h = 3; FM1, 0.08 × 25 € ÷ 6 h = 0.3.
+  I did them in the order POINTS1, SEL1, BONUS1: the table was written last, so it ranked the best one third.
+- **From the critic.** My first card said 75 bp a day where my own command had printed 7.45, and it needed 2,600 € to run with 2,000. Both errors flattered the lead, one hour after L133 on the same subject: a number is pasted from the output, never retyped, and a plan is laid out on a calendar with the cash it needs at each date.
+- **What I do differently.** Every breadth sweep holds one candidate that pays a fixed amount per person, and the choice table is written before the first item is opened, with values in euros a year on the owner's real stake.
+- **Changes** `CLAUDE.md`, the lens "The owner's reach".
+
+## L133 · 2026-12-22 · A wrong division closed a lead for a month, and a quoted figure is never recomputed
+- **What happened.** On 2026-11-21 I wrote that Hyperliquid's points paid "about 3 bp" of volume: 1.2 billion over 500 billion is 24 bp. L013 praised that division as "twenty minutes" well spent. The page, two indexes and Kiro's scan
+  repeated the figure, and nobody redid it. I found it by dividing the two numbers again while looking for something else. Measured properly on 15 programmes ([page](../research/intake/points_value_20261121.md), POINTS1), the family is still closed,
+  for other reasons: pots shared among too much volume since late 2025, and one new venue in four that ever issues its token.
+- **What surprised me.** While correcting it I made the same kind of error twice: a supply of 10 billion tokens for Paradex, from memory (it is 1 billion: ten times too much value), and for Aster a first price that was the second day's. Both
+  were labelled "assumed", or had no source beside them, and both flattered the lead. Labels work only if each one is then removed by a check.
+- **What decided.** Not the median, which sits on the bar (4.6 for 5), but the denominator nobody counts: the 15 venues of 20 that have given no token. The famous programmes are the ones that paid.
+- **What I do differently.** When a page closes a lead with one number, the number is redone from its two inputs at the moment it is cited, in the same hour. Every "assumed" cell of a table that decides something is turned into a source or a bound
+  before the table is read. For any reward paid later, the first number to look for is how many never paid.
+- **From the critic.** My registration was written before the other programmes were read, but committed twenty minutes after: nobody can check the order. A registration is committed before the reader or the fetch it governs is launched. And the
+  choice that decides the median (both sides of a trade earn) was the one I had sourced for a single venue.
+- **Changes** `CLAUDE.md`, approach item 4: a quoted closing number is recomputed from its inputs. Same family as L052, L061, L066.
+
+## L132 · 2026-12-22 · The power I promised came from made-up markets that were all alike
+- **What happened.** R575 asked whether trends fade as a market ages. I had simulated 68% of power on currencies and 93% on coins; the true errors were two and three times the simulated ones, so the power was 25% and 29%.
+  Currencies came out OPEN, and the NO on coins falls if one year is dropped.
+- **Why.** Every made-up currency was drawn from the same mould. The real ones differ for good: some trend for fifty years, others never. A slope read across twenty markets carries that difference as noise. On coins it is the months: young and old move apart for months at a time, all together.
+- **What surprised me.** The real error could be known without seeing the answer: give the real gains one sign drawn at random, by month then by market, and look at how far the slope moves. It gives 0.24 by market on
+  currencies and 0.13 by month on coins, against errors of 0.25 and 0.15.
+- **What worked.** The critic before the freeze found that my first drift correction could have made the very answer I was looking for, that "young" mostly meant "emerging", and that 27 files began with the archive, not with the coin. Without it
+  the page would have said "proven": the same slope without the group constant has t −2.7.
+- **What I do differently.** For any test across markets, the power is computed on the real gains with signs drawn at random at each level of dependence (month, market, market and year), before the freeze. Same family as L101, L104, L118.
+- **Changes** `CLAUDE.md`, step 4, the power line.
+
+## L131 · 2026-12-22 · I announced as new a test the other agent had run eleven hours earlier
+- **What happened.** R573 was frozen on "years nobody here has opened". Kiro's R800 had read 2013-2019 with a close rule that same night, and my own register said so in the row CONVEX1. The owner was told
+  "des années que je n'avais jamais ouvertes". I found it at the opening of the next cycle and corrected the page, the card, the status and the message.
+- **What surprised me.** The search tool could not see it: it read only `docs/`, only this branch, and only the word I typed ("bitcoin", where the page says BTC). It is the fourth time after L070-L072 and L085.
+- **What it cost.** Not the figures, but their weight: R800's rule was not chosen on recent years and shows almost nothing since 2021, so the range to expect goes down to about zero.
+- **What I do differently.** `scripts/seen_rounds.py --pages` now reads every PREREG and FINDINGS, and the same files on the other agents' branches. The search is run with both names of a thing (bitcoin and BTC,
+  trend and momentum), and its output is pasted in the PREREG's section 0.
+- **Changes** `CLAUDE.md`, "How I approach a subject", point 0.
+
+## L130 · 2026-12-22 · A figure computed twice by the same hand is one figure
+- **What happened.** L129's ticket figures were wrong. The sizes were rounded before being halved, so one losing short of March 2020 was doubled; the day was UTC, not the firm's. At half size the ticket is worth
+  more than I wrote on all days since 2020 (+545 € against +309 with half the edge) and slightly less since 2022 (+280 against +301); at full size one ticket in seven or eight sees a reward, not one in five
+  ([prop firms](archive/PROP_FIRMS.md), PROP4).
+- **What surprised me.** The error went against the idea for once. And the line that decides was missing: if a refused reward closes the account, no ticket is worth its price, edge or not.
+- **What I do differently.** Before a table of money goes out, its critic writes its own simulation and the two must agree to within their error; here they do now (within 5%). A payoff that a counterparty can refuse is
+  shown under three cases: paid, refused in part, refused and closed.
+- **Changes** no rule: `CLAUDE.md` already asks for the critic before the owner.
+
+## L129 · 2026-12-22 · The formula chose the place, and a barrier must be read inside the day
+- **What happened.** The owner asked: which formula would draw this curve, and where else must it hold? The answer (a move pays its follower when days travel further than chance plus costs) said "not within the
+  day, but over weeks, on Bitcoin and Ether". Frozen on the years before 2020 it passed (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)): the first book here with small losses and rare large
+  gains that passes on unseen years.
+- **What surprised me.** (1) The lab's money gate asks for 55% of days up. A book of this shape has 49%, so it could be right for a hundred years and never be let through: the gate carries the taste for regularity
+  that the owner blamed on 2026-12-16. (2) Played on daily closes, a prop-firm ticket was passed 60 to 70 times in 100. With the lows and highs of each hour, the 5% a day kills most of them at full size: 21 in 100
+  see one reward. (3) Since 2022 one day of delay takes a third of the gain.
+- **What I do differently.** A rule with a barrier (daily loss, liquidation, stop) is played on the path inside the day, never on closes. A trend result gives its figure a day late and once a week.
+- **Changes** `CLAUDE.md` step 4 (one line).
+
+## L128 · 2026-12-22 · A rule reproduced on its own years is not confirmed, and a free file can change its clock in the middle
+- **What happened.** The best-known same-day trend rule came back on free quotes: 0.94 with the authors' months, 14 years, t 3.4. On the 20 months after the paper it
+  loses 3.3 bp a day, and on two markets nobody here had read it makes nothing in 16 years (R572, [FINDINGS](../experiments/noise_area_v1/FINDINGS.md)).
+  - Before that, a critic saw what I had not: from 2019 the quote files follow **European** summer time. For three weeks in March every session was read an hour off. I had
+    checked the clock on whole seasons, where nothing shows.
+- **What surprised me.** Reproduction felt like proof while I was doing it. It proves the authors' arithmetic, not the edge: the years were theirs to choose. And the formula I
+  derived says why the FTSE could not pay (its days travel no further than chance plus costs), which I could have computed in a minute, before any backtest.
+- **What I do differently.** (1) A published result counts for the years after it, and for markets it does not show. (2) Before a rule is tried on a market, its travel ratio is read
+  against its cost. (3) The clock of a price file is measured year by year on the opening burst, in the weeks when Europe and New York change their clocks at
+  different dates, and the runner refuses to start if the burst is elsewhere.
+- **Which line it changes.** `CLAUDE.md` step 4: the clock check, and the line on published results.
+
+## L127 · 2026-12-22 · A list of coins made today is a look into the future, and it favours the rule that buys strength
+- **What happened.** I followed rule 18: a reader looked at the curves of 203 coins, 75 variants were tried, one stood out (+125.5 bp a trade, t 2.4 in my own
+  code). On coins and years nobody had looked at it makes −34 (R571, KILLED,
+  [FINDINGS](../experiments/squeeze_up_v1/FINDINGS.md)). The second find of the same look does no better than random days on a century of US shares
+  (M584, three seconds).
+  - A critic then found my prop-firm sentence "240 € a year once funded" hid that the account is always lost one day.
+- **What surprised me.** The 203 were the coins three other venues list **now**. On all liquid coins that choice was worth 5 bp a day before 2025 (t 1.6,
+  hardly there). Among coins that had just risen 20%, 29 bp a day (t 2.55): the bias seems to feed the rule one is most tempted by. It explains a quarter of
+  the gap at most; the rest is one rule kept among 75.
+- **What I do differently.**
+  - Before anyone looks at curves, I write how the set was chosen and since when that choice was possible. A look at charts gets a set chosen by a rule
+    known on the day (the archive, or a random draw from it).
+  - A lead from a look goes the same day to another market with a long free history, rule unchanged, before any crypto plan is written.
+- **Changes.** `CLAUDE.md`, rule 18.
+
+## L126 · 2026-12-22 · Two examples became "arriving early pays", and the teacher's own fund answered faster than his posts
+- **What happened.** Four things in one day.
+  - At 09:35 I told the owner that arriving early pays, on two examples (a coin's first weeks in R516, Kraken's gap of January). R570 measured it
+    the same day on seven venues' listings: −0.38 bp a day, worse than an ordinary pair
+    ([FINDINGS](../experiments/listing_young_v1/FINDINGS.md)). The owner had already asked me to build on it.
+  - I derived the value of a prop-firm ticket (P = D ÷ (D+T), about a third) and was about to call it a find. The lab's own page had held it
+    since 20 October. What it lacked was the cost of a trade, the refusals and the firm's published totals, and those change the answer
+    ([page](archive/PROP_FIRMS.md)).
+  - Asked whether an Instagram adviser was "informed", I started with his posts and videos. His fund's yearly filings answered in one page:
+    5.99% a year over ten years against 15.37% ([account 30](REELS_TRANSCRIPT.md)).
+  - Four Opus readers at once emptied the shared window in half an hour (L111 again).
+- **What surprised me.** The gap of a new contract is really wide. It closes in about ten days, and its whole extra is worth one round trip. "Wide" is
+  not "paid": the time it stays open must be measured with it.
+- **What I do differently.**
+  - An idea not yet measured goes to the owner as a guess with its probability, never as a direction.
+  - A person who sells knowledge and runs public money is read from the filings first, then from the posts.
+  - Before a formula is derived, the lab's pages on the subject are opened (`seen_rounds.py --pages`), as the first page of CLAUDE.md asks.
+- **Changes.** `CLAUDE.md`, rule 3 (two agents at most, Sonnet or Haiku by default) and rule 6 (a manager's record first).
+
+## L125 · 2026-12-22 · A fast read whose power forgot that a book must be opened
+- **What happened.** R521 (Deribit + Hyperliquid, 30 forward days) read FAIL: funding net of costs −0.33 bp a day
+  ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Half of the 30 days' costs is one number, 21.0 bp on day 1: the 40 opening
+  legs had no recorded price and took the code's default of 21 bp. At the measured average (9.95) the rule would have said NOT YET.
+- **It was written down.** The lane's own DEVIATIONS had noted that bias on 23 November; nobody had redone the power with it.
+- **What surprised me.** The plan promised a power of 0.67. It had slid 30-day windows over a book already open, so no window paid an
+  opening. With the charge the code really applied, the power is 0.03 and a false FAIL comes one time in three. I had checked the
+  code's decision and never the state in which it starts.
+- **The same omission passed its neighbour.** R523, read a minute later, combines this lane with Kraken + Hyperliquid and reads PASS at t
+  3.10 for a bar of 3.0 ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)). Kraken's opening (17.5 bp) fell three days before the
+  common window. Charged, t is 1.85 and the rule says NO EARLY PASS. One forgotten cost decided two verdicts, in opposite directions.
+- **What the critic saw and I had not.** I wrote "at its historical level the pair pays about cash". The historical book filled 12 of its
+  20 slots, the forward one all 20: per full slot, funding fell from 2.70 to 0.99 bp a day. A level is compared per unit of what is held.
+- **Also.** The two lanes' correlation is −0.05 on funding, as planned, and 0.59 on the net: the price legs share Hyperliquid.
+- **Also.** Card A2 said the pair's 2026 net was "about 0". Both saved series say 1.10 to 1.18 bp a day, about cash. The sentence had
+  passed through four pages since 25 November, each quoting the last.
+- **What I do differently.**
+  - A power simulation starts where the read starts: the book opened on day 1, every charge the code makes, its defaults included.
+  - A FAIL is taken apart as carefully as a PASS (cost, funding, price, first day) before it is told. The verdict stays as frozen.
+  - The level is compared with cash before costs first: here 0.99 against 1.21 already said no.
+- **Changes.** `CLAUDE.md`, step 4: one clause in the line on power.
+
 ## L124 · 2026-12-22 · The cause I named for a PASS did not survive its first fresh coins
 - **What happened.** One night, five reads.
   - R565 passed: carry thresholds computed each month beat the fixed rule, +1.86 bp a day on Kraken's pairs and +0.23 elsewhere

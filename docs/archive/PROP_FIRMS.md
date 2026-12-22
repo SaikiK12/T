@@ -1,5 +1,117 @@
 # Prop firms: rules, economics, and fit with the lab's books
 
+## What a ticket is worth, 2026-12-22 (M583, `scripts/prop_ticket.py`; the pages below were read that day unless a line says otherwise)
+**Without an edge a ticket is at best a fair lottery ticket, and FTMO's buyers as a group get back at most 45 to 65 of every 100 they pay. The
+lab has no confirmed edge that fits, so no ticket is recommended.** A critic redid the simulation with its own code (figures in the list).
+
+| FTMO 2-Step, zero edge, 1% risk, 3:1 target, cost 3% of the risk | No reward refused | Each reward refused with a chance of 1 in 4 | 1 in 2 |
+|---|---|---|---|
+| Net per ticket of 89 € (10K account) | +118 € | +12 € | −37 € |
+| Tickets that lose the whole fee | 80% | 85% | 90% |
+| Net per ticket of 540 € (100K account) | +1,461 € | +420 € | −51 € |
+
+- **The formula.** With theta = 2 × cost ÷ (reward ratio × risk), D the loss room and T the target, one phase is passed with probability
+  (e^(theta D) − 1) ÷ (e^(theta (D+T)) − 1), which is D ÷ (D+T) at zero cost: 1/3 for FTMO's two phases. Once funded, the withdrawn profits
+  add up to (1 − e^(−theta D)) ÷ theta, which is D at zero cost, **whatever the size of each withdrawal**; with a cost
+  it is the best case, small and frequent withdrawals. So the ticket is worth P × split × D: at most 2.67% of the account, for a fee of 0.54 to 0.89%.
+- **Two simulations.** Mine shortens the last target to what is missing: 28% passed, 20% paid at least once, 1.9% of the account in rewards. The
+  critic's never shortens it: 25.5%, 18.6% and 1.8%.
+- **What moves it:** the cost of a trade against its stop (at 10% of the risk the value falls to 0.88%), then the refusals. The size of
+  the trades moves it little between 1 and 3% of risk.
+- **An edge changes everything.** +0.10 R a trade before costs (27.5% winners at 3:1 instead of 25%; +0.07 R after) gives 45% passed, 36% paid and 5.4% of the account.
+- **The firm amplifies an edge, it does not make one.** The 2-Step has no time limit and its floor is fixed, so for a slow book of Sharpe S after costs
+  and yearly volatility v the ticket depends only on lambda = 2S ÷ v. One phase is passed with probability (1 − e^(−lambda D)) ÷ (1 − e^(−lambda (D+T))),
+  and a funded account pays 80% × (e^(lambda D) − 1) ÷ lambda before it is lost, which it always ends up being. Daily steps
+  (`walk` in the script) give the same chances of passing and slightly higher rewards, in brackets (profits waiting for the next reward serve as a
+  cushion, and a daily look misses some losses):
+
+  | Sharpe, volatility | Passed | Years in the phases | Rewards of one ticket over its whole life, % of the account |
+  |---|---|---|---|
+  | 0.1, 10% | 38% | 1.3 (1.4) | 3.4 (3.7) |
+  | 0.3, 10% | 49% | 1.3 (1.4) | 5.4 (6.4) |
+  | 0.5, 10% | 59% | 1.2 (1.4) | 8.2 (10.5) |
+
+  So with a modest edge (Sharpe 0.3, 10%), an 89 € ticket for 10K returns about 540 to 640 € on average over its whole life, some three years, if the firm
+  pays everything; half the tickets are lost before any reward, and the funded account is lost one day (after one to two years on average). The same edge on
+  2,000 € of one's own makes 60 € a year, without that end. One reward in two refused roughly halves the first figure. **The missing piece is the edge, not the firm.**
+- **Against the world.** FTMO reports 7,100 to 7,500 rewards a month; its 2025 report counts 1.27 million paid orders a year (third party): about
+  0.07 reward an order, where the model gives 0.7. Its mean 2-Step reward is 5.6 to 6.8% of the account, against 2.7 in the model. So a real
+  order returns roughly a fifth to a quarter of the model's value (a rough figure: it mixes products and years). From the filed Czech accounts, a
+  [third party](https://propfirmpal.com/blogs/how-do-prop-firms-make-money) finds about 45, 55 and 65 of rewards and payout costs per 100 of fees in
+  2023, 2024 and 2025, as an upper limit. That is the group's loss, not one buyer's.
+- **The model leaves out:** gaps through the stop, the rule on trading like one's usual size, weekends, tax, the time spent.
+
+**FTMO's own pages** ([comparison](https://ftmo.com/en/comparison-table/), [forbidden practices](https://ftmo.com/en/forbidden-trading-practices/),
+[referral](https://ftmo.com/en/referral-program/), FAQ, [symbols](https://ftmo.com/en/symbols/)):
+
+| | 2-Step | 1-Step | Instant |
+|---|---|---|---|
+| Fee, 10K account | 89 €, back with the first reward | from 79 €, kept | from 169 €, kept |
+| Target | 10% then 5% | 10% | none |
+| Loss limit | 5% a day, **10% fixed** | 3% a day, 10% trailing at the close | 3% a day, trailing intraday |
+| Share, consistency | 80% (90% after the scaling plan or the premium programme), none | 90%, best day at most 50% | 90%, 30% |
+
+- 2-Step fees and mean rewards by size: 10K 89 € and 680 €; 25K 250 and 1,431; 50K 345 and 2,805; 100K 540 (439 on offer) and 5,957; 200K 1,080
+  and 12,234. Rewards from the 14th day after the first trade; France is not on the excluded list; robots are allowed.
+- **Swing type (2-Step only):** positions over news and weekends allowed, leverage 1:30.
+- **Forbidden:** "overleveraging, overexposure, one-sided bets, account rolling", gap trading, opposite trades across accounts, sizes far from one's
+  usual ones. Buying tickets in series to gamble falls under these words, and the reward can be refused.
+- **Costs shown live:** EURUSD spread 0.2 pip + 5 USD a lot; US500 0.6 point; gold 0.39 USD + 0.0014%; bitcoin 0.065% + 30% a year of swap;
+  a night in EURUSD costs 0.79 bp long and pays 0.02 short; gold costs 2.1 long and 1.2 short; US500 2.5 long, about 0 short: a slow long book
+  pays about 9% a year of its size in index swaps.
+
+**Free or cheaper ways in:**
+- **FundedNext's free competition** ([rules](https://help.fundednext.com/en/articles/7971355-what-are-the-rules-for-the-fundednext-traders-competition)):
+  first 14 days of each month, 100K of play money, 5% a day and 10% in all, by hand only, 5 trades on 5 different days at least, highest profit wins. 150 winners a
+  month: cash for three (5,000, 2,000, 1,000 USD), small Instant accounts for the others (third-party prize table). The top three of the month-long
+  rounds of October and November 2025 made 165% to 254%. Entrants and the 100th score: not found.
+- **The5ers' weekly contest** ([page](https://the5ers.com/trading-competition/)): free, 10K, one position at a time, 5% and 10%, no robot. The prizes are
+  challenge tickets (60K, 20K, 10K, seven of 5K), ten bootcamp entries and 5 USD credits; 3,565 were already in for 23 December, 20,000 at most.
+  My estimate of the prizes is about 2,000 USD in all: well under 1 € an entrant.
+- FTMO's Free Trial: 14 days, as many as wanted, pays nothing. It is the free way to rehearse.
+- **Discounts:** FTMO referral, 20% for both sides until 31 January 2027 or 500,000 vouchers (10K to 100K, Standard type only); The5ers WINTER20 on 50K.
+- "Pay after you pass" is not free (Crypto Fund Trader's Break: 70 to 200 USD first, 138 to 328 after; scout, not re-read).
+
+**Corrections to the page below:** Lim's 29 of 31 contracts is measured against a benchmark with skill, not at zero edge, and his 30% is with a time
+limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
+
+**A slow book does not survive there (PROP2, M586, `scripts/measure_swap_drag.py`, 2026-12-22):**
+- FTMO keeps a markup on every night, on both sides of a trade: 1.0 to 2.8% of the position a year on currencies, 4.5% on US indices, 5.9% on gold (its swap table of
+  that day; a single day). Divided by each market's volatility, a position held all year loses 0.11 to 0.40 of Sharpe, 0.22 on average (oil left out: its
+  quoted swap, about 100% a year on one side, is off the scale).
+- A trend book holds many markets at once, so it pays about three times that. The best-known public trend factor (AQR, 58 futures markets, before the firm's
+  costs) has a Sharpe of 0.41 since 2013 (t 1.5) and 1.28 before. **After FTMO's nights: −0.27 since 2013.**
+- So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 1.4 on gold, 0.7 on EURUSD (1.2 if its
+  5 $ a lot is charged at each fill), or 0.12 to 0.24 of Sharpe
+  for one trade a day. That is where an edge would have to be, and the lab's same-day tests on indices are weak so far (R528: +0.78 bp a day after 1 bp of
+  cost, t 0.8). **PROP3 (R572) is answered: no.** A published same-day trend on US
+  indices earned 4.7 bp a day until its paper and loses 3.3 since; on the DAX and FTSE it makes nothing ([FINDINGS](../../experiments/noise_area_v1/FINDINGS.md)). **So no ticket
+  today: no confirmed edge fits the rules.** `replay` in the script plays a ticket with a book's own daily results, for the next candidate.
+
+**The first book worth trying on a ticket (PROP4, M592, `scripts/measure_trend_ticket.py`, 2026-12-22):** R573's trend on Bitcoin and Ether, which passed on the years before 2020, played in FTMO's
+2-Step, Swing type, with the costs of its own page (0.065% of the volume a fill, 30% a year on what is held, long or short, leverage 1:1; 2 bp of spread and steps of 0.01 contract assumed). On 2020 to
+September 2026, all seen, the full-size book keeps 2.7 bp a day there (1.4 since 2022) against 3.6 on a perp (2.6).
+- **At full size the 5% a day kills the ticket** (nine such days in 6.7 years, open losses counted, −8% at worst): one ticket in seven or eight sees a reward, for about nothing. On daily closes the same ticket
+  looked passed six times in ten.
+- **At half size** (8% of the account in coins on average) no day comes near −5%; the 10% floor ends most accounts. 89 € for a 10K account (the Standard type's price, assumed the same), 3,000 made-up lives of six
+  years, on the days since 2022 (on all days since 2020 in brackets):
+
+  | What is left of the seen gain | A reward at least once | Wait, for those | Worth if all is paid | One reward in two refused, account goes on | One in two refused, and a refusal closes the account |
+  |---|---|---|---|---|---|
+  | all | 51% (75) | 2.3 years | +524 € (+1,296) | +237 € (+635) | −19 € (+22) |
+  | half | 37% (50) | 2.3 | **+280 € (+545)** | **+109 € (+247)** | **−37 € (−18)** |
+  | nothing | 26% (27) | 2.2 | +121 € (+157) | +25 € (+43) | −54 € (−51) |
+
+- **Even with no edge the ticket is worth something if everything is paid:** gains are taken out, losses stop at the floor. The edge adds 160 to 400 € to that. What decides is whether the firm pays: with refusals
+  that close the account, no line is worth it.
+- **A larger ticket scales it:** 540 € for 100K, same odds, about ten times the sums, and at best one chance in two of getting nothing back.
+- **What this is not:** a yield. At half the edge, half to two thirds of the tickets give nothing, those that pay take two years, and a tenth of the tickets makes half of the money. A cut to four years of life takes 40% off.
+  The seen days never show the book long on a crash like 12 March 2020: at its largest size it would lose the account that day. The size was picked on these same days.
+- **Two orders a day, every day, by hand or by robot** (allowed there). No ticket before the paper lane (R574) and the owner's word on the money gate.
+- A Haiku critic found the first version wrong (sizes rounded before being halved, which doubled a losing short in March 2020) and got these figures with its own code to within 5%.
+
+## The page of 2026-10-20
+
 A subagent researched this on 2026-10-20. It did not touch the repository. It ran small stylized simulations in the
 scratchpad: daily steps, normal, skewed and fat-tailed returns, no intraday path.
 

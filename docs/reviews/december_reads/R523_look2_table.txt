@@ -1,0 +1,35 @@
+# R523 look 2, computed 2026-12-22 with the frozen series() and combine(), the 30 common scored days 2026-11-23..2026-12-22
+
+## The read (run once, 09:21 UTC)
+{
+ "common_scored_days": 30,
+ "look": 30,
+ "verdict": "PASS"
+}
+
+## Decomposition, bp of two-leg capital a day at 1x
+2026-11-23 2026-12-22 30 (30, 'PASS')
+combined fund_book (decides)       mean   1.72 t5   3.10 cum%   0.52 pos 27 worst   -7.9 best    5.3 skew -2.12 wo best  1.60
+combined net_book (guard)          mean   2.14 t5   1.52 cum%   0.64 pos 18 worst  -23.7 best   21.5 skew -0.34 wo best  1.47
+combined net, costs doubled        mean   1.24 t5   0.79 cum%   0.37 pos 18 worst  -23.7 best   20.9 skew -0.28 wo best  0.56
+of which Kraken lane, fund/2       mean   1.89 t5   4.70 cum%   0.57 pos 29 worst   -0.9 best    5.1 skew  0.31 wo best  1.78
+of which Deribit lane, fund/2      mean  -0.16 t5  -0.44 cum%  -0.05 pos 19 worst  -10.1 best    1.3 skew -4.12 wo best -0.22
+of which Kraken lane, net/2        mean   2.19 t5   3.28 cum%   0.66 pos 20 worst  -11.9 best   14.1 skew -0.23 wo best  1.78
+of which Deribit lane, net/2       mean  -0.05 t5  -0.06 cum%  -0.02 pos 14 worst  -13.3 best   11.5 skew -0.08 wo best -0.45
+combined net minus cash            mean   0.93 t5   0.66 cum%   0.28 pos 16 worst  -24.9 best   20.3 skew -0.34 wo best  0.26
+corr fund -0.05 corr funding only 0.14 corr net 0.59
+Kraken opening day 2026-11-20 cost bp 17.54 -> in the common window? False
+with Kraken opening charged on day 1: (30, 'NO EARLY PASS')
+  fund_book                        mean   1.43 t5   1.85 cum%   0.43 pos 27 worst  -16.7 best    5.3 skew -3.85 wo best  1.29
+  net_book                         mean   1.84 t5   1.23 cum%   0.55 pos 18 worst  -23.7 best   21.5 skew -0.32 wo best  1.17
+days shared with R510 look 1: 27
+   fund_book  net_book
+0       0.68      1.24
+1       3.13      4.96
+2       1.35      0.21
+
+## The openings: which are charged
+as written                                           (30, 'PASS') fund 1.72 t 3.10 net 2.14
+neither opening charged                              (20, 'PASS') fund 2.07 t 4.91 net 2.49
+both: Kraken recorded 17.54, Deribit 21 default      (30, 'NO EARLY PASS') fund 1.43 t 1.85 net 1.84
+both at measured means (Kraken 17.36, Deribit 9.95)  (30, 'NO EARLY PASS') fund 1.62 t 2.58 net 2.03

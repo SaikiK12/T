@@ -19,6 +19,8 @@
   - entre les livres A : −0,04 entre les séries de financement net de R508 et R519 (343 jours, PREREG de R523) ;
     la médiane des corrélations des 12 paires sur les jours communs est de 0,17 (R525). Les paires qui partagent
     une plateforme sans plancher bougent ensemble ;
+  - en vrai papier, 30 jours au 22-12 (R523) : −0,05 sur le financement net, mais **0,59 sur le net complet** entre Kraken + HL et
+    Deribit + HL. Les prix d'Hyperliquid sont dans les deux : mélanger ces paires réduit peu le risque ;
   - en mois de crise, entre paires A : environ 0,35 en moyenne (Q26) ;
   - A et B n'ont aucun marché en commun.
 - **Taille (Thorp) :** au plus la moitié du Kelly, calculée sur l'avantage rétréci (la moitié du niveau mesuré) et sur
@@ -66,27 +68,29 @@
 | Instruments | perps linéaires Kraken PF_* (offerts aux clients EEA) et perps Hyperliquid ; 111 pièces |
 | Signal | financement des 14 derniers jours sur chaque plateforme ; écart = (court − long) × 365/14 |
 | Entrée | écart ≥ 5 %/an, du plus large au plus étroit, dans 20 cases ; garde : corrélation des rendements ≥ 0,9 sur 30 jours (20 observations au moins) |
-| Position | long sur la plateforme qui paie le moins, court sur l'autre, 1x par jambe ; une case = 5 % du capital |
+| Position | long sur la plateforme qui paie le moins, court sur l'autre ; une case = 5 % du capital, 2,5 % par jambe ; à levier 1 les deux jambes de toutes les cases font ensemble 100 % du capital |
 | Sortie | écart < 2,5 %/an, jambe sans cotation 3 jours, ou contrat retiré |
 | Coûts | historique : 7/14/21 bp par jambe et par côté ; papier : coût mesuré du carnet à 1 000 $ + frais preneur (Kraken 5 bp, HL 4,5 bp) |
-| Preuve (en échantillon, 2025-12..2026-11, 343 jours) | **+24,28 %/an à 1x, t 7,39** ; chaque mois positif (`experiments/xfund_eea_v1/FINDINGS.md:19-23`) ; sur le moteur v2 (R525, R533) : +21,96 %/an, t 7,05 |
+| Preuve (en échantillon, 2025-12..2026-11, 343 jours) | **+24,28 %/an à 1x, t 7,39** ; chaque mois positif (`experiments/xfund_eea_v1/FINDINGS.md:41-46`) ; sur le moteur v2 (R533, `docs/archive/recost_20261130.md`) : +21,96 %/an |
 | Oct.-nov. 2026 (R535, déjà vu via R508) | Kraken + HL **+7,5 %/an à 1x (t NW 2,44 ; t iid 1,20)**, +3,5 % à 3x ; manche Kraken (4 paires) +10,9 %/an, t NW 2,88 (iid 2,04) (`experiments/gap_breadth_ext_v1/FINDINGS.md`) |
-| Coûts réels | 2 à 3 fois l'hypothèse 1x (carnets fins à 13,5-16,5 bp par côté, environ 15-20 bp avec les frais). Tient jusqu'à environ 79 bp par côté avant de passer sous le placement sans risque en dollars à 4,13 % (un T-bill, pas le livret : le Livret A rapporte 1,5 %, 1,7 % proposé pour août 2026 par la Banque de France ; breadth sweep du 09-12) (`docs/archive/recost_20261130.md`) |
+| Coûts réels | 2 à 3 fois l'hypothèse 1x (R510, mesuré sur 30 jours : Kraken 23 pb par côté frais compris, Hyperliquid 12). Tient jusqu'à environ 79 bp par côté avant de passer sous le placement sans risque en dollars à 4,13 % (un T-bill, pas le livret : le Livret A rapporte 1,5 %, 1,7 % proposé pour août 2026 par la Banque de France ; breadth sweep du 09-12) (`docs/archive/recost_20261130.md`) |
 | Capacité | 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour sur Kraken ; 20 cases ≈ 40-100 k$ de capital |
-| Lecture en avant (R510, 20-11 au 19-12-2026) | **PASS** : 3,97 pb par jour net à 1x (0,79 € sur 2 000 €), 3,38 pb fermeture comptée ; à attendre ensuite environ 1,8 pb, avance sur le cash non établie (`experiments/xfund_eea_fast/FINDINGS.md`) |
-| Décision | R510 : fait, PASS le 19-12 ; R523 vers le 13-12 / 23-12 ; R527 vers le 15-12 / 25-12 ; R509 vers le 17-02 et le 18-05-2027 |
-| Si réussite | mise 1 : 2 000 € (Kraken + Hyperliquid), **levier 1** (1,5 avant le 22-12), chaque jambe ramenée à sa taille une fois par semaine, marge déplacée sous 3 jours (SLOT2 : à 1,5x, l'historique Binance + Hyperliquid liquide un compte, à cause d'une pièce vendue qui triple en une heure ou grossit pendant des mois ; Kraken + Hyperliquid seul passerait, mais sur neuf mois) ; euros en collatéral sur Kraken |
-| Maillon faible | un an de données Kraken ; l'usure : −34 % du niveau par an en médiane (de −22 à −109 % selon la paire), mesurée le 14-12 sur les 8 paires Bitfinex et Deribit (4 à 6 ans, dans l'échantillon), pas mesurable sur Kraken (un an). Prouvés le 14-12 (`docs/reviews/proofs_20261214/card_A1_axes.md`) : la formule de financement Kraken (page EEA : moyenne des primes, « no dampening »), la marge de maintien de 5 % (les 111 contrats en classes A-E), les frais (5 et 4,5 pb), l'euro en collatéral (décote 0 %). Risques ajoutés le 14-12 : Kraken peut régler d'office n'importe quel contrat et Hyperliquid fermer une jambe gagnante par ADL, ce qui laisse l'autre jambe seule ; 5 des 111 contrats ne sont plus cotés le 14-12. Ce qui fait le rendement mois par mois : la dispersion entre plateformes, dans les deux sens (corrélation 0,91 avec le \|écart\| des 20 plus grands, divisé par environ 3 en 2026 ; `docs/archive/reflection_20261125_decay.md` §4) |
+| Lecture en avant (R510, 20-11 au 19-12-2026) | **PASS** : 3,97 pb par jour net à 1x (0,79 € sur 2 000 €), 3,38 pb fermeture comptée ; 20 jours sur 30 positifs, asymétrie −0,2, pire jour −24 pb, meilleur +28 (24 % du total) ; aucun mois plein, donc pas de pire mois mesuré ; les dix derniers jours font 2,6 pb contre 6,6 les dix d'avant ; lecture pas aveugle. Le calcul remet les deux jambes à égalité chaque jour ; un vrai compte garde ses quantités, ce qui ôte 0,45 pb par jour sur janvier-septembre 2026, et décide à 01:18, 0,07 de moins (audit de Kiro, 22-12, moteur refait à part au même chiffre). **À attendre ensuite environ 1,8 pb (0,36 €), et rien au-dessus du cash une fois le risque de faillite d'une plateforme compté (0,5 pb)** (`experiments/xfund_eea_fast/FINDINGS.md`) |
+| Décision | R510 : fait, PASS le 19-12 ; R523 : fait, PASS le 22-12, tout vient de cette paire et 27 jours sur 30 sont ceux de R510 ; R527 : PASS au premier regard ; R509 vers le 17-02 et le 18-05-2027 |
+| Si réussite | mise 1 : au plus 2 000 $, soit 1 869 € au cours du 22-12 (Kraken + Hyperliquid), **levier 1** (1,5 avant le 22-12), chaque jambe ramenée à sa taille une fois par semaine, marge déplacée sous 3 jours (SLOT2 : à 1,5x, l'historique Binance + Hyperliquid liquide un compte, à cause d'une pièce vendue qui triple en une heure ou grossit pendant des mois ; Kraken + Hyperliquid seul passerait, mais sur neuf mois) ; euros en collatéral sur Kraken |
+| Durée minimale | Formule : **T = (ouverture + fermeture) / (financement − échanges − cash)**, en pb par jour du capital des deux jambes. Mesuré sur R510 : ouverture 17,5, échanges 0,49 par jour ; fermeture supposée égale à l'ouverture ; cash 1,21 (bon du Trésor américain, 18-12). Pour battre le cash : 12 jours si le financement reste à 4,72 (la moyenne des 30 jours lus), 27 jours à 3,0, 44 à 2,5, 117 à 2,0, jamais sous 1,70. **Le 4,72 est une moyenne de 30 jours, à une erreur près de 9,5 points par an : au niveau prudent ci-dessus, les frais ne sont pas remboursés avant des centaines de jours.** Avec 0,5 pb par jour pour la faillite d'une plateforme, le plancher passe de 1,70 à 2,20. Si l'écart se ferme au jour D, la perte est de 35 pb moins D fois le gain du jour : 7 € au plus sur 2 000 €, hors mouvements de prix. Une fois ouvert, l'entrée est déjà payée : on garde tant que le financement attendu dépasse ce plancher. Relu par un critique le 22-12 |
+| Maillon faible | un an de données Kraken ; l'usure : −34 % du niveau par an en médiane (de −22 à −109 % selon la paire), mesurée le 14-12 sur les 8 paires Bitfinex et Deribit (4 à 6 ans, dans l'échantillon), pas mesurable sur Kraken (un an). Prouvés le 14-12 (`docs/reviews/proofs_20261214/card_A1_axes.md`) : la formule de financement Kraken (page EEA : moyenne des primes, « no dampening »), la marge de maintien de 5 % sur la page EEA (les 111 contrats en classes A-E ; l'API ne la montre pas pour 23 d'entre eux, dont 11 des 20 pièces tenues : à lire sur l'écran d'ordre), les frais (5 et 4,5 pb), l'euro en collatéral (décote 0 %). Risques ajoutés le 14-12 : Kraken peut régler d'office n'importe quel contrat et Hyperliquid fermer une jambe gagnante par ADL, ce qui laisse l'autre jambe seule ; 5 des 111 contrats ne sont plus cotés le 14-12. Ce qui fait le rendement mois par mois : la dispersion entre plateformes, dans les deux sens (corrélation 0,91 avec le \|écart\| moyen des 20 plus grands du même mois ; cet écart a été divisé par environ 3 en 2026 ; `docs/archive/reflection_20261125_decay.md` §4) |
 
 ### A2. Deribit + Hyperliquid (R520 papier ; R521 rapide)
 | Champ | Valeur |
 |---|---|
 | Règle | celle de A1 (14 jours, 5 %, sortie sous la moitié, 20 cases) ; 89 pièces |
 | Coûts | carnets mesurés à 1 000 / 2 500 $ + Deribit 3,5 bp, HL 4,5 bp |
-| Preuve (historique) | **+4,4 %/an à 1x, t 6,69** (2023-05..2026-09, moteur actuel, R525) ; +4,52 %, t 7,02 sur R519 cité par le PREREG de R520. Le net de 2026 est d'environ 0 une fois les jambes de prix comptées |
+| Preuve (historique) | **+4,4 %/an à 1x, t 6,69** (2023-05..2026-09, moteur actuel, R525) ; +4,52 %, t 7,02 sur R519 cité par le PREREG de R520. Net de janvier à septembre 2026 : 1,10 pb par jour (R525), à peu près le cash ; la carte disait « environ 0 », corrigé le 22-12 |
 | Oct.-nov. 2026 (R535, déjà vu via R519) | Deribit + HL **+7,1 %/an à 1x (t NW 3,28 ; t iid 1,34)** ; manche Deribit +5,05 %/an, t NW 2,70 (iid 1,13) (`experiments/gap_breadth_ext_v1/FINDINGS.md`) |
-| Décision | R521 vers le 22-12 et le 06-01 ; R520 à 90 et 180 jours notés ; coupe-circuit à −3 % |
-| Si réussite | pas de mise sur R521 seul (décision de décembre) |
+| À l'aveugle (30 jours, au 22-12-2026) | **R521 : ÉCHEC.** Net −0,11 pb par jour ; financement seul 0,99, sous le cash (1,21). L'échec tient aux frais d'ouverture comptés par défaut (`experiments/xfund_dhl_fast/FINDINGS.md`) |
+| Décision | R520 à 90 et 180 jours notés ; coupe-circuit à −3 % |
+| Si réussite | pas de mise avant la lecture à 180 jours : au niveau historique, la paire paie à peu près le cash |
 
 ### A3. Bitfinex + Binance (R524 papier)
 | Champ | Valeur |
@@ -147,6 +151,61 @@
 | Décision | réussite si le gain (ML − règle figée) à 2x a un t ≥ 2,5, est positif chaque année, et que le livre ML est positif à 2x |
 | Prévision écrite | P(réussite) 0,07 : une surcouche sur une règle déjà sélective rapporte rarement |
 | **Résultat (26-11, lu une fois)** | **ÉCHEC.** À 2x : −0,35 %/an face à la règle figée (t −0,97) ; à 1x −1,17 (t −3,4) ; à 3x +0,48 (t 1,27, non significatif). **Diagnostic, corrigé après le critique :** le modèle classe à peine les trades (AUC 0,53 dans ma reconstruction, 0,59 dans celle du critique ; relation en U par quintile). Les trades qu'il fait sauter gagnent encore +77 bp en moyenne à 2x, donc les sauter coûte du portage. Le modèle n'est pas « aveugle à la queue » ; il est trop faible pour qu'un filtre rapporte. Tout reste en échantillon pour la règle principale. Ce qui décide l'argent reste les lectures de décembre. (`experiments/carry_meta_v1/FINDINGS.md`) |
+
+## E. Tendance longue sur Bitcoin et Ether (R573 historique ; R574 papier)
+Petites pertes, rares gros gains : la première carte du livre de cette forme.
+
+| Champ | Valeur |
+|---|---|
+| Instruments | perps Bitcoin et Ether (Kraken `PF_XBTUSD`, `PF_ETHUSD` pour le papier) ; sans vente à découvert, les pièces elles-mêmes |
+| Signal | chaque jour à 00:00 UTC, par pièce : moyenne, sur 7, 14, 28 et 56 jours, de (variation du logarithme du prix ÷ (volatilité par jour × √jours)), chaque terme coupé à ±2. Volatilité : écart type des 30 derniers jours |
+| Position | signal × 10 % par an ÷ volatilité annuelle de la pièce ÷ √2 ; en moyenne 17 % du capital, au plus 80 % depuis 2020 ; long si positif, court si négatif. Pour de l'argent réel, plafonner à la moitié du capital (peu de différence sur le passé) |
+| Entrée, sortie | la position est refaite chaque jour une heure après le signal ; pas de stop : elle fond quand le mouvement s'arrête |
+| Coûts | 7 pb par ordre (5 de frais preneur, 2 d'écart et de taille, supposés) et le financement ; 19 fois le capital tourné par an |
+| Preuve sur 2011-2019 (R573) | **10,3 pb par jour**, 1,66 % par mois de plus que détenir les pièces au même risque (t 2,54) (`experiments/big_trend_v1/FINDINGS.md`). Pas une preuve neuve : Kiro avait déjà validé une règle voisine sur 2013-2019 (R800) |
+| Contre-preuve récente (R800, Kiro) | de mai 2021 à septembre 2026, le choix du moment n'ajoute que 0,6 à 0,9 pb par jour (t 0,4 à 0,5) : rien qu'on puisse distinguer de zéro |
+| Déjà vu (2020-09/2026, M590) | 3,6 pb par jour (Sharpe 0,94) ; **2,6 depuis 2022**, 2,2 depuis 2025 |
+| À attendre maintenant | de presque rien à 2,6 pb par jour, soit 0 à 0,51 € sur 2 000 €, en plus du placement du capital libre |
+| Forme (2020-09/2026) | 49 % de jours positifs, asymétrie des mois +1,4, pire mois −4,1 %, meilleur +16,1 % (19 % du total) ; juin 2026 fait 80 % du gain depuis 2025 ; pire chute −13,9 % (mars 2024 à janvier 2026) ; jusqu'à 815 jours sans nouveau sommet |
+| Fragilité | depuis 2022, un jour de retard ramène 2,6 à 1,7 et une seule mise à jour par semaine à 1,2 : il faut le faire chaque jour |
+| Capacité | aucune limite à la taille du propriétaire |
+| État | papier du 2026-12-24 (R574), lectures le 2027-04-02 et le 2027-12-17 ; aucune mise |
+| Prochain test | dans une prop firm (PROP4, `docs/archive/PROP_FIRMS.md`) ; accord du propriétaire sur le critère « 55 % de jours gagnants », que cette forme ne peut presque jamais remplir |
+
+## F. Primes de bienvenue : banques, assurances-vie, plateformes crypto (BONUS1 et BONUS2, lus à la source le 22-12-2026)
+**Ce n'est pas du trading.** Une prime est un montant fixe par personne. Elle compte pour 2 000 €, elle ne grandit pas avec le capital, et ne se touche qu'une fois par établissement.
+
+| Le plan pour 2 000 €, la première année | Net |
+|---|---|
+| Tout est accepté, sans impôt | **471 €, soit 1,29 € par jour (6,5 pb)** |
+| Prudent : 31,4 % d'impôt sur les primes des banques, Bitpanda refuse la sienne, et les 30 € de Fortuneo sautent | **252 €, soit 0,69 € par jour (3,4 pb)** |
+| Le cash, pour comparer | 0,24 € par jour (1,21 pb) |
+
+**Compte du plan :** 100 (BoursoBank) + 80 (Hello bank!) + 80 (BforBank) + 80 (Monabanq) + 30 (Fortuneo) + 100 (Fortuneo Vie) = 470 €, moins 36 € de cartes (BforBank 20, Monabanq 16), plus 51 € de Bitpanda (3 % de 1 700 €), moins 14 € de frais sur ces 1 700 €.
+**Ordre :** décembre, 1 700 € chez Bitpanda, et 300 € qui passent d'une banque à l'autre ; février, l'argent revient de Bitpanda et 1 000 € vont dans Fortuneo Vie, où ils restent un an.
+**Ce qui peut faire rater décembre :** il faut un compte Kraken déjà ouvert (un virement SEPA y est libre tout de suite ; un achat par carte bloque les retraits 72 h), et Bitpanda doit vérifier l'identité puis créditer le transfert avant le 31 à 23 h 59. Sans cela, on perd les 51 €, pas le reste.
+
+| Offre, page de l'établissement | Versé en argent | À faire | Frais et durée | Fin de l'offre |
+|---|---|---|---|---|
+| BoursoBank, compte (`boursobank.com`, code BBKOPE180) | 100 € (20 + 40 + 40) | 300 € versés dans les 7 jours, puis une opération par carte par mois pendant 3 mois ; chaque prime est payée à part, une étape manquée n'annule pas les autres | carte sans frais annoncée ; compte à garder **24 mois**, sinon reprise | pas de date lue |
+| Hello bank!, Hello One (`hellobank.fr`) | 80 € | ouvrir, garder 3 mois | 0 € avec un usage de la carte par mois, sinon 6 € | demande avant le 11-01-2027 |
+| BforBank, BforZEN (`bforbank.com`) | 80 € | 15 paiements par carte, 150 € au total, en 90 jours | premier mois offert, puis 5 € par mois (4 mois comptés) ; payé 2 mois au plus après | 04-01-2027 |
+| Monabanq, Pratiq+ (`monabanq.com`) | 80 € (20 + 60) | 300 € versés dans le mois | 3,90 € par mois (4 comptés) ; payé en 2 mois au plus | pas de date lue |
+| Fortuneo, carte Fosfo (`fortuneo.fr`, code BIENVENUEFTO) | 30 € | 5 paiements en 90 jours | 0 € avec un paiement par mois ; garder un an, sinon reprise | pas de date lue |
+| Fortuneo Vie (code 100AVECFTO) | 100 € | 1 000 € au départ, 100 % en fonds en euros possible aujourd'hui en gestion libre, et un compte Fortuneo | payé en 3 mois ; **prime reprise** en cas de rachat total avant 12 mois | pas de date lue |
+| **Bitpanda** (`bitpanda.com/en/campaigns/bya-november`, code BYAPANDA26) | **3 % du premier transfert**, plafond 1 000 €, en euros stables (EURCV) | nouveau client de France, Italie, Pologne ou Espagne ; verser 10 € ; entrer le code ; puis **un seul** transfert de crypto depuis une autre plateforme à son nom ; ne rien sortir pendant 30 jours | payé le 05-02-2027 | **31-12-2026**, ou dès 1 000 inscrits |
+
+- **Bitpanda, sans pari sur les prix :** acheter un euro stable (EURCV ou EURC, tous deux dans la liste des dépôts de Bitpanda, sans frais) sur Kraken, le transférer, attendre, le ramener. Frais supposés : 0,40 % à l'achat et à la revente (le tarif de Kraken pour les cryptos ; celui des euros stables n'a pas été lu), 0,58 et 0,20 EURCV de
+  retrait. Sur 2 000 € : 60 − 17 = 43 € en 38 jours environ, soit 1,1 € par jour (5,7 pb). Au plafond (33 333 €) : 1 000 − 267 = 733 €. Le règlement dit « crypto-assets » et n'exclut pas les euros stables ; il ne les nomme pas non plus. Bitpanda peut changer ou finir l'offre à tout moment, sans recours.
+- **OKX** (2 % des dépôts en crypto, jusqu'au 11-01-2027, payés en dollars stables, en 7 fois du 18-01 à la mi-avril ; il faut s'inscrire à l'offre avant de déposer) : 40 € pour 2 000 €, environ 22 € après les mêmes frais, en plus de trois mois. Pas mieux que le cash à cette taille.
+- **En plus, si l'argent est là :** 60 € chez Monabanq (30 paiements par carte en 2 mois) ; 50 € chez Assurance vie Hello! (1 000 €, avant le 27-01-2027 ; mais les 80 € du compte sont « non cumulables avec toute offre commerciale ») ; 50 € chez MER Horizon +
+  (1 000 € encaissés avant le 31-12-2026, sans retrait pendant un an, fonds en euros seul, 3,70 % en 2025).
+- **Laissé de côté :** les primes qui demandent de déplacer ses prélèvements (80 € chez BoursoBank et Monabanq, 100 € chez Fortuneo, des bons d'achat ailleurs), Linxea (30 % de supports risqués obligatoires), Coinhouse (bons d'achat, à partir de 2 500 €) et Crypto.com (offre finie le 22-07-2026).
+- **Qui paie :** l'établissement, pour recruter. **La barrière :** une fois par personne, et il faut être un nouveau client.
+- **Supposé :** personne majeure, résidente en France, cliente d'aucun de ces établissements, avec une trentaine de paiements courants à répartir sur quatre mois.
+- **Pas vérifié :** l'impôt (aucune page officielle ne parle de ces primes ; 31,4 % est le taux plein des placements en 2026, pris au plus prudent), l'acceptation des dossiers, le nombre de places restantes chez Bitpanda, et si la clause de Fortuneo contre le cumul touche ses propres 30 €.
+- **Risque :** pendant 30 jours, l'argent est chez Bitpanda (plateforme agréée) et dans un euro stable (émis par Société Générale-Forge pour EURCV, par Circle pour EURC), sans garantie des dépôts. Oublier de fermer une carte payante, ou fermer trop tôt un compte à garder, mange la prime.
+- **Ce qui dépend du propriétaire :** ouvrir les comptes et déplacer l'argent. Rien à faire côté labo.
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |

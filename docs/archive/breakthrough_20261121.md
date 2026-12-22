@@ -114,6 +114,7 @@ PREREG and FINDINGS stay the authority for its own numbers.
 5. **The first reads** (R510 around 2026-12-20, then R512, R514, R520): a stake via `go_real()` only on a PASS.
 
 ## Addendum, the same day: Bet 3 measured, and folded into Bet 2
+- **Corrected 2026-12-22:** the figures of the next lines come from a wrong division. Hyperliquid paid 24 bp of volume, not 3 (`research/intake/points_value_20261121.md`, section POINTS1).
 - **Measured** (`research/intake/points_value_20261121.md`, order of magnitude): realized points value was about 3 bp
   of volume on Hyperliquid and 1 bp or less on Lighter, at launch prices.
 - **For a hedged carry book,** which trades little volume, that is noise.

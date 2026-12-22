@@ -196,3 +196,10 @@ The registry rows stay as written (append-only). These lines record each verdict
   descriptive): Lighter hedged L 1 s gross −2.75 / −2.41 bp (1,426 / 1,231 fills), net at 1x/2x/3x −7.75 / −13.25 /
   −18.75 bp in discovery; MEXC hedged L 1 s net 1x −14.61; mid already −1.9 bp (Lighter) / −2.6 bp (MEXC) past the
   limit at the fill (`experiments/c_zerofee_hedge_v1/FINDINGS.md:1`).
+- **R521 xfund_dhl_fast** (look 1, read 2026-12-22): FAIL (`experiments/xfund_dhl_fast/FINDINGS.md:3`).
+- **R523 gap_combo_fast** (look 2, read 2026-12-22): PASS, all from the Kraken lane (`experiments/gap_combo_fast/FINDINGS.md:3`).
+- **R570 listing_young_v1** (2026-12-22): T1 FAIL, T2 REVERSED (`experiments/listing_young_v1/FINDINGS.md:1`).
+- **R571 squeeze_up_v1** (2026-12-22): KILLED (`experiments/squeeze_up_v1/FINDINGS.md:1`).
+- **R572 noise_area_v1** (2026-12-22): NULL and AGAINST (`experiments/noise_area_v1/FINDINGS.md:1`).
+- **R573 big_trend_v1** (2026-12-22): PASS on 2011-2019, not a new proof after Kiro's R800; worn since 2022 (`experiments/big_trend_v1/FINDINGS.md:1`).
+- **R575 trend_age_v1** (2026-12-22): coins NOT AGE, currencies OPEN (`experiments/trend_age_v1/FINDINGS.md:1`).

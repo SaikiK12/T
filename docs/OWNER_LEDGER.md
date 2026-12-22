@@ -505,3 +505,31 @@
 
 > Ça doit être fait tout le temps ce que je viens de dire on a trop de tokens
 
+## 2026-12-22 09:35 UTC
+
+> Okay d'après toi après avoir passé autant de temps sur le trading sur quoi on doit se focaliser pour trouver plus de rendement via un juste de trouver un edge dans cette filière
+
+## 2026-12-22 09:46 UTC
+
+> Donc le sorte de lifestyle que les tiktokeur montre avec des petites perte mais des gros gains qui arrivent leurs règles ou autre strat etc c juste mensonge et mm sans se baser sur le fait que il gagnerait tout les jours a la fin tu penses qu'ils seront pas rentable même en changeant de steat sur les différentez Q1-Q4 car ils ont compris le marché nos théorie sur les chartiste et les quants nous aurait donc mené a rien
+
+## 2026-12-22 09:57 UTC
+
+> Okay trouve plus de marché ta token a l'infini et fait ton truc d'arriver tôt tes MTN un orchestrateur tu lances opus stv et peut être reprend les quants ou aussi les chartiste mais avec un meilleur mindset voit vrm si ya pas une strat ou autre qui serait intéressant genre comment sa se fait que toi t'arrive pas a discerner ou a trouver une faille directement quand tu vois le truc imaginons tu vois la courbe tu te poses pas de questions de si elle changeait sa donnerais quel formule est ce que sa passerait sur d'autres ? Et genre des logiques comme ça de debile mais que nous humain arrivont a avoir peut être lit des livres sur différentes pensée ou même la psyché humaine et voit quels influence sa aura
+
+## 2026-12-22 10:21 UTC
+
+> Okay ten a lancer trop j'imagine donc bon.. haiku ou sonnet ou JSP trop
+
+## 2026-12-22 11:21 UTC
+
+> https://www.instagram.com/ipsstrategiccapital?cnvx=NnN6b2F2emRqb2My here see all of his content and also as you said there is edges in propfirm but we didn't dug them or if we have the no fees things de didn't tried to find a free or less pricy way etc
+
+## 2026-12-22 11:30 UTC
+
+> Tu peux contourner si tu veux c'est pas du contenu privé exclusif a ses abonné moi j'ai juste trouve qu'il avait l'air d'être informé
+
+## 2026-12-22 16:37 UTC
+
+> Continue
+

@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-22T05:00:00+00:00",
+ "last_scored_hour": "2026-12-22T16:00:00+00:00",
  "days_ticketed": 82,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.7376185468558237,
+  "market_mean_apr_now": -0.8494988556785823,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.24136354797519743,
+    "apr": 0.30588338128533604,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.22169978189291822,
+    "apr": 0.24128933154012583,
     "spot": false
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.182666681939736,
+    "apr": 0.20105659832552192,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.1270090465307779,
+    "apr": 0.11933553012568154,
     "spot": false
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.10797916427084905,
+    "apr": 0.10587676437353366,
     "spot": true
    }
   ],
@@ -74,42 +74,42 @@
   "held_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.18395999876095934
+    "apr": 0.20354833120109106
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.239804996199382
+    "apr": 0.3062349947867915
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.22301499936778177
+    "apr": 0.24199500136698288
    }
   ],
-  "market_mean_apr_now": -1.6645437799164575,
+  "market_mean_apr_now": -1.9193856754249126,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.239804996199382,
+    "apr": 0.3062349947867915,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.22301499936778177,
+    "apr": 0.24199500136698288,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.18395999876095934,
+    "apr": 0.20354833120109106,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.12543833153661885,
+    "apr": 0.11838166469412197,
     "spot": true
    },
    {
     "symbol": "HYPEUSDT",
-    "apr": 0.10791833091692146,
+    "apr": 0.1054849976450593,
     "spot": true
    }
   ],

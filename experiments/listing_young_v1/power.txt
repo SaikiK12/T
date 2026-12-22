@@ -1,0 +1,12 @@
+ordinary (R568 fixed20) yield on capital in use from 2025, bp/day: 6.21 used 1.0
+coins with an event since 2024-12 150
+mean 0.000 share 0.8 monthly sd 0.01: PASS 0.05 FAIL 0.46 t 0.10 | COUNTS 0.00 REV 1.00 | ordinary at 3.5: COUNTS 0.00 REV 0.60; at 10: COUNTS 0.00 REV 1.00 | bp 0.03 used 0.31 trades 96 excess -6.1
+mean 0.000 share 0.4 monthly sd 0.01: PASS 0.04 FAIL 0.55 t -0.11 | COUNTS 0.00 REV 0.97 | ordinary at 3.5: COUNTS 0.00 REV 0.61; at 10: COUNTS 0.00 REV 1.00 | bp -0.01 used 0.17 trades 55 excess -6.3
+mean 0.005 share 0.8 monthly sd 0.01: PASS 0.37 FAIL 0.08 t 1.63 | COUNTS 0.00 REV 0.97 | ordinary at 3.5: COUNTS 0.00 REV 0.20; at 10: COUNTS 0.00 REV 1.00 | bp 0.41 used 0.31 trades 97 excess -4.9
+mean 0.005 share 0.4 monthly sd 0.01: PASS 0.24 FAIL 0.14 t 1.23 | COUNTS 0.00 REV 0.91 | ordinary at 3.5: COUNTS 0.00 REV 0.21; at 10: COUNTS 0.00 REV 1.00 | bp 0.22 used 0.17 trades 55 excess -4.9
+mean 0.010 share 0.8 monthly sd 0.01: PASS 0.85 FAIL 0.00 t 3.04 | COUNTS 0.00 REV 0.74 | ordinary at 3.5: COUNTS 0.00 REV 0.00; at 10: COUNTS 0.00 REV 1.00 | bp 0.81 used 0.31 trades 97 excess -3.6
+mean 0.010 share 0.4 monthly sd 0.01: PASS 0.73 FAIL 0.00 t 2.45 | COUNTS 0.00 REV 0.58 | ordinary at 3.5: COUNTS 0.00 REV 0.01; at 10: COUNTS 0.00 REV 1.00 | bp 0.47 used 0.17 trades 54 excess -3.5
+mean 0.015 share 0.8 monthly sd 0.01: PASS 0.99 FAIL 0.00 t 3.93 | COUNTS 0.00 REV 0.24 | ordinary at 3.5: COUNTS 0.00 REV 0.00; at 10: COUNTS 0.00 REV 1.00 | bp 1.18 used 0.31 trades 97 excess -2.4
+mean 0.015 share 0.4 monthly sd 0.01: PASS 0.93 FAIL 0.00 t 3.12 | COUNTS 0.00 REV 0.23 | ordinary at 3.5: COUNTS 0.00 REV 0.00; at 10: COUNTS 0.00 REV 0.98 | bp 0.65 used 0.17 trades 54 excess -2.4
+mean 0.025 share 0.8 monthly sd 0.01: PASS 1.00 FAIL 0.00 t 5.08 | COUNTS 0.00 REV 0.00 | ordinary at 3.5: COUNTS 0.43 REV 0.00; at 10: COUNTS 0.00 REV 0.72 | bp 1.95 used 0.31 trades 97 excess 0.1
+mean 0.025 share 0.4 monthly sd 0.01: PASS 1.00 FAIL 0.00 t 3.88 | COUNTS 0.00 REV 0.00 | ordinary at 3.5: COUNTS 0.37 REV 0.00; at 10: COUNTS 0.00 REV 0.61 | bp 1.11 used 0.17 trades 54 excess 0.3

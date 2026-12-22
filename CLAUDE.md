@@ -45,6 +45,10 @@ chain below.
 - "Tu t'es fixé dans la tête d'être régulier et pas d'avoir des gros gains pour des p'tites pertes… tu dois quand même
   essayer de prédire." Then: "Prédire les absorptions et jeux de ping-pong jusqu'à quitter cette plage, c'est un pari
   mais avec un coup de boost de bonne info." (2026-12-16; rule 17)
+- "Trouve plus de marchés… t'es maintenant un orchestrateur, tu lances Opus… reprends les quants ou aussi les chartistes mais avec un
+  meilleur mindset… imaginons tu vois la courbe : tu te poses pas de questions, si elle changeait ça donnerait quoi, quelle formule,
+  est-ce que ça passerait sur d'autres ?… lis des livres sur différentes pensées ou même la psyché humaine et vois quelle influence
+  ça aura." (2026-12-22; rules 3 and 18)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -58,6 +62,8 @@ not to add process.
      before; it enters a register, a PREREG or a message only after a search shows it has not, written beside it**
      (L070-L072: after a compression my memory is a summary, so everything in it feels new). The rounds that read the
      same venues and window come from `scripts/seen_rounds.py`, and the pages on the idea from its `--pages` option;
+     `--pages` also reads the other agents' branches, and it is run with both names of a thing
+     (bitcoin and BTC, trend and momentum), its output pasted in the PREREG: R573 announced as unread the years Kiro's R800 had read that night (L131);
      each hit is checked on its page, never from memory or from a scout's or summary's paraphrase of it (L066,
      L071; L098 and L099, twice M508 quoted for what it does not say). And what the field knows: the best
      paper on the mechanism, read in full before designing anything (L038, L049);
@@ -72,7 +78,8 @@ not to add process.
      rule), net of the measured decay (L042, L044; self-review 3). For a forced flow, the size is the net forced trade
      (after the positions that offset, not the gross open interest) divided by the liquidity in the window where it
      must trade. Below about 0.5%, stop (L052, L053). A number the lab has already measured is quoted from its file
-     with path:line, never re-estimated; anything else is labelled "assumed" (L052, L061). An assumed size is
+     with path:line, never re-estimated, and a number that closed a lead is divided again from its two inputs when it is
+     cited (L133: 24 bp had been written 3); anything else is labelled "assumed" (L052, L061). An assumed size is
      a range, not a point, and a size a reader is fetching waits for the fetch (L066: twice my sizes from memory
      were off by a factor of 2.5-3);
   5. what we see or reach that others do not;
@@ -96,6 +103,12 @@ not to add process.
    claim that moves money or a rule against the page, and decide. "Rien ne dépend de moi": the judgment stays mine.
    A Haiku critic reads every reflection page before it reaches the owner. Twice it found errors I had missed, all
    in the direction of a cleaner story (L051, L053).
+   **Opus lanes for the work that needs judgment** (owner 2026-12-22: "t'es maintenant un orchestrateur, tu lances Opus"; this
+   supersedes "toujours Haiku" for them): whole books, looking at charts, inventing, transferring a formula to another market.
+   Haiku keeps the lookups and the critics. Each Opus lane gets one question, the pages the lab already has, the data it may open and
+   the data it must leave unseen for the test. **Two agents at most at once, Sonnet or Haiku by default; Opus one at a time,** for the
+   one question that needs it (owner 2026-12-22: "t'en as lancé trop… haiku ou sonnet"): four Opus readers at once emptied the shared
+   window in half an hour and none had finished (L111 again).
    Every room prompt says: write nothing under the repo except your one report, no shell redirects into it, scratch
    goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
    A reader's or scout's prompt also says: first list what the lab already has on the subject
@@ -124,6 +137,7 @@ not to add process.
    Whole chapters when a book is the answer. No page cap for a source that matters (2026-11-24).
    A video, a post or a summary is an index to a paper, never a source: of six @vince.quant numbers checked, one
    matched its paper exactly (L065).
+   When the author runs public money, the fund's filings come before the posts: ten years against the index say more (L126).
    **A reel or video the owner sends is watched, not read** (owner 2026-12-08: "quand je t'envoie un reel insta tu le
    regardes plus ? … t'es obligé de le faire, prends les tools nécessaires"). `scripts/watch_reel.py` downloads it
    with no login, transcribes the speech and lays out the frames; a login wall on the page is not one on the
@@ -228,6 +242,14 @@ not to add process.
       a break through clustered stops or liquidations, long options before a predicted move). Its power is computed
       for rare large wins: fewer winners need more events.
 
+18. **Look at the curve and ask it plain questions, before any statistic** (owner 2026-12-22: "tu vois la courbe, tu te poses pas de
+    questions ?"). I went from an idea to a t-stat and never drew the thing. For every new series or result, draw it, look at it, and
+    write five short answers: what do I see; which formula would draw this; if one input changed, what would the curve do; where else
+    must the same curve appear, and does it; what do the people in it feel (loss, pride, regret, hurry) and which order does that make
+    them send? Each answer is a guess with a prediction written before the next market is opened. The look uses data already read; the
+    prediction is tested on data nobody has looked at, or it is a story. Before the look, write how the set was chosen: a list made today is hindsight, worst
+    for a rule that buys strength (L127: +125 bp on 203 coins listed today, −34 on the rest).
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).
@@ -304,7 +326,9 @@ not to add process.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
      look, change the rule or the horizon. The same holds for any money threshold a read will be compared with: write
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
-     simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6). For a
+     simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6), and it starts
+     where the read starts: the book opened on day 1, with every charge and default the code applies (L125: a promised
+     power of 0.67 was 0.03). For a test across markets, its error is read on the real gains with signs drawn at random by month and by market, before the answer is seen: markets differ for good, made-up ones do not (L132: 68% and 93% were 25% and 29%). For a
      payoff with rare large losses, a resampling test cannot see losses its sample lacks (L101: a bootstrap passed
      41% at the bar). Every guard and every threshold states its blind zone before the freeze: the errors it cannot
      see, the false alarms it can raise, and the results it can never return (L104: a unit gate blind below 10⁷, and
@@ -312,6 +336,8 @@ not to add process.
      dependence one level above the level it blocks on (trades in days in weeks), and the forecast takes its α from
      that simulation (L118: a day-blocked flip written at 1.25% ran at 8% under a weekly shock; third time, after L101
      and L104).
+   - A rule with a barrier (a daily loss limit, a liquidation, a stop) is played on the path inside the day, on hourly or finer highs and lows, never on closes: a prop-firm ticket that
+     passed 6 times in 10 on closes gave one reward in 7 on hours. A trend's result also gives its figure one day late and once a week (L129).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in
@@ -321,7 +347,8 @@ not to add process.
      after a verdict is a hypothesis: it goes to fresh data the same day where there is any (L124).
    - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
      once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
-     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader.
+     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader. A file's
+     clock can change midway: read the opening burst year by year in the weeks when Europe and New York disagree (L128).
    - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
@@ -342,6 +369,8 @@ not to add process.
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
        prior there is low.
+     - A published rule reproduced on its own years is not evidence for the next ones: only its years after the paper, or
+       markets it does not show, are (R572: t 3.4 on 14 years, then −3.3 bp a day; L128).
      - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
      - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
        scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90
@@ -383,6 +412,7 @@ not to add process.
 - **Follow the plumbing.** Index rules, settlement clocks, liquidation engines and listing rules make flows that do
   not depend on anyone's opinion.
 - **The owner's reach.** What can a French retail client do this month, with which money, on which venue?
+  And what pays a fixed sum per person, so more to 2,000 € than to a fund? (L134: bank and exchange welcome bonuses, 252 to 471 € in the first year.)
 - **The crowd's beliefs** (owner 2026-12-01). Folk rules (ICT levels, round numbers, pivots, chart patterns,
   "Malaysian" support and resistance, calendar sayings, liquidation fades) went 0 for 10 here (R206, R239,
   R243, R246-R249, R251, R252, R306). A belief

@@ -850,3 +850,43 @@ language=fr p=0.99
   shallow).
 - **What changed:** the security steps before stake 1 (R510): app-based or hardware second factor on Kraken, never SMS; a
   withdrawal-address allowlist; no exchange key in the repo or in any agent's environment.
+
+### Account 30: Instagram @ipsstrategiccapital (Dominick Paoloni, Denver; IPS Strategic Capital), looked at whole on 2026-12-22
+**The ideas are sound and well taught. His own public fund, which applies them, earned less than half of the index over ten years, and since 2014
+none of the free indices of these option hedges beat a plain mix of shares and cash of the same risk. No edge to copy.**
+- **How it was seen.** The profile (110 posts) asks for a login, which I did not force. A search engine gave four public reels, watched with speech and
+  frames: DhO4Xa9h6Y3, Dgq1DNmhJqx, DgB5ikxiZCC, Dfn1X4rGo08. The same person's YouTube channel has 200 open videos (about 22 hours); I read the
+  transcripts of five, chosen by title: O9Sy4CiR_50, d06X3uzszKg, iGOK8BCKPPg, YXEA1G32Ok0, hDG_2MiJo7w. Then his white papers and the fund's filings.
+- **What he says:**
+  > (Dgq1DNmhJqx, 00:15) "there's three things that affect the price of an option. Delta… the DTE… the volatility… the unknown is volatility and that
+  > really drives the cost of options."
+  > (Dfn1X4rGo08, 00:21) "that's why most people sell options and don't buy options. The problem with selling options is you have risk, right? You
+  > have tail risk."
+- **His trades:** a put ratio spread, 1 bought for 1.5 sold ("I would get paid to put on protection"); a VIX call ratio spread as a free hedge, which
+  loses past its hump; rolling from 45 to 30 days; no outright puts, which he prices at about 7.2% for 160 days. A free hedge means a tail sold elsewhere.
+- **His white paper on VIX calls** (2016) is measured from January 2008 to December 2013 only, the years that hold the crash it hedges.
+- **His fund, IPSAX,** from the firm's own filings (prospectus of June 2026, semi-annual report to August 2026):
+
+| | IPSAX | S&P 500 with dividends |
+|---|---|---|
+| 10 years to August 2026, a year | 5.99% | 15.37% |
+| One year to August 2026 | 3.12% | 20.38% |
+| 2022 | −15.97% | −18.11% |
+
+  - It moves about 0.63 for 1 of the market. A mix of shares and T-bills with that risk made about 10.6% a year in 2017-2025, before any fee; the
+    fund made 7.1% after 1.5 to 1.8% of yearly costs. Nine yearly points, so t is only −1.6. It also held China, gold and silver.
+  - Its February 2026 holdings are bought calls worth 215.8 M$ of notional for 52.5 M$ of assets: a leveraged bet on moves, not only a hedge.
+- **M582, the same ideas as free indices** (`scripts/measure_option_benchmarks.py`; Cboe's own series, January 2014 to September 2026, 153 months;
+  alpha a year against the mix of the S&P 500 and T-bills with the same beta):
+
+| Index | What it does | Alpha a year (t) |
+|---|---|---|
+| PPUT, PPUT3M | shares + bought puts | −0.43% (−0.2), +0.18% (0.1) |
+| CLL, CLLZ | shares + puts paid by sold calls | +0.07% (0.0), −0.91% (−1.1) |
+| VXTH | shares + VIX calls | +4.06% (0.4), all from March 2020: without that month it makes 7.79% a year against 8.94% for the mix |
+| PUT, BXM, CNDR | sellers of puts, calls, condors | −0.40%, −1.24%, −1.17% |
+| WPUT | seller of weekly puts | −4.60% (−2.9), one of about 48 cells, not significant after counting |
+
+  - From 1986 to 2007 the sellers were paid (BXMD +2.36%, CNDR +3.80%, BFLY +4.36%, t 2.1 to 3.2). Since 2014 neither side of the insurance is.
+- **What it changes:** one honest shape for "small losses, big gains": keep the capital in T-bills and spend only its interest on bets whose loss is
+  capped. On 2,000 € that is about 88 € a year. It limits the loss; it does not create an edge.

@@ -1,0 +1,105 @@
+# R521 look 1, computed 2026-12-22 with the frozen series(), cut at the 30 scored days 2026-11-23..2026-12-22
+
+## The read (run once, 09:20 UTC)
+{
+ "scored_days": 30,
+ "look": 30,
+ "verdict": "FAIL",
+ "fund_book_nw_t": -0.442422568845046,
+ "cum_net_book": -0.0003255023999999998
+}
+
+## Decomposition, bp of two-leg capital a day at 1x
+2026-11-23 2026-12-22 30 {'ontime': 27, 'late': 3} (30, 'FAIL')
+fund_book mean  -0.33 t5  -0.44 cum%  -0.10 pos 19 worst  -20.3 best    2.7 skew -4.12 wo best -0.43 wo worst  0.36
+net_book  mean  -0.11 t5  -0.06 cum%  -0.03 pos 14 worst  -26.7 best   23.0 skew -0.08 wo best -0.91 wo worst  0.81
+net2x     mean  -1.42 t5  -0.61 cum%  -0.43 pos 13 worst  -37.8 best   23.0 skew -0.51 wo best -2.27 wo worst -0.17
+funding   mean   0.99 t5   4.40 cum%   0.30 pos 24 worst   -3.4 best    2.7 skew -1.61 wo best  0.93 wo worst  1.14
+cost      mean   1.32 t5   1.91 cum%   0.39 pos 14 worst    0.0 best   21.0 skew  4.84 wo best  0.64 wo worst  1.36
+price     mean   0.22 t5   0.13 cum%   0.07 pos 15 worst  -23.3 best   21.3 skew -0.05 wo best -0.50 wo worst  1.03
+low -40.741913000000004 dd -45.266678
+   funding  cost  fund_book  price  net_book
+0     1.14  2.91      -1.76   0.11     -1.65
+1     1.09  0.44       0.65   3.55      4.19
+2     0.72  0.60       0.13  -3.00     -2.87
+            funding  cost  fund_book  price  net_book
+day                                                  
+2026-11-23      0.7  21.0      -20.3    3.4     -16.8
+2026-11-24      0.0   1.0       -1.0   -4.8      -5.9
+2026-11-25      1.6   1.6       -0.0    5.5       5.5
+2026-11-26      1.1   0.0        1.1   -8.6      -7.5
+2026-11-27      1.3   0.0        1.3   14.9      16.1
+2026-11-28      1.3   1.1        0.2  -19.3     -19.1
+2026-11-29      1.5   1.1        0.4   -3.2      -2.8
+2026-11-30      1.4   0.0        1.4  -11.6     -10.2
+2026-12-01      1.4   1.3        0.2   14.7      14.9
+2026-12-02      1.1   1.9       -0.8   10.2       9.4
+2026-12-03      0.9   0.0        0.9   20.0      20.9
+2026-12-04      2.7   0.0        2.7    3.0       5.7
+2026-12-05      1.0   0.0        1.0   -6.5      -5.6
+2026-12-06      1.6   1.1        0.5    4.2       4.7
+2026-12-07      1.5   0.0        1.5    8.0       9.5
+2026-12-08      2.2   0.0        2.2   10.5      12.7
+2026-12-09      2.1   0.0        2.1   -2.7      -0.6
+2026-12-10     -0.1   0.8       -0.9  -15.6     -16.5
+2026-12-11     -0.5   2.5       -3.0   18.5      15.5
+2026-12-12     -0.5   0.0       -0.5   -4.0      -4.5
+2026-12-13     -0.4   1.0       -1.4    2.4       1.0
+2026-12-14      1.2   0.7        0.6   -2.1      -1.6
+2026-12-15      2.5   1.8        0.6  -16.9     -16.3
+2026-12-16      2.0   0.0        2.0    2.3       4.3
+2026-12-17     -3.4   0.0       -3.4  -23.3     -26.7
+2026-12-18     -1.8   0.0       -1.8    5.2       3.4
+2026-12-19      1.5   2.5       -0.9   -1.9      -2.9
+2026-12-20      1.8   0.0        1.8   21.3      23.0
+2026-12-21      2.0   0.0        2.0  -12.9     -10.9
+2026-12-22      1.7   0.0        1.7   -3.9      -2.2
+[40.0, 4.0, 8.0, 0.0, 0.0, 4.0, 4.0, 0.0, 4.0, 8.0, 0.0, 0.0, 0.0, 4.0, 0.0, 0.0, 0.0, 4.0, 12.0, 0.0, 4.0, 4.0, 4.0, 0.0, 0.0, 0.0, 8.0, 0.0, 0.0, 0.0]
+
+## Opening legs: measured or default (R521, then R510 for comparison)
+xfund_dhl_fwd 2026-11-23 2026-12-22 first cost bp of book 21.0
+{('enter', False): 36, ('exit', False): 34, ('exit', True): 2, ('inherit', True): 40}
+{'deribit': {'count': 35, 'mean': 11.17}, 'hyperliquid': {'count': 35, 'mean': 8.72}}
+mean all-in per leg 9.95
+missing legs at the measured mean fund_book 0.06 net 0.28 (30, 'NOT YET') t 0.13
+missing at 7 bp fund_book 0.16 net 0.38 (30, 'NOT YET') t 0.44
+days 2-30: fund_book 0.36
+xfund_eea_fwd 2026-11-20 2026-12-19 first cost bp of book 17.54
+{('enter', False): 16, ('enter', True): 2, ('exit', False): 12, ('exit', True): 4, ('inherit', False): 38}
+{'hyperliquid': {'count': 34, 'mean': 12.08}, 'kraken': {'count': 32, 'mean': 22.97}}
+mean all-in per leg 17.36
+
+## R519's reported book rebuilt to 2026-09-30 (seen data): level, calibration with the opening charged, funding per full book
+columns: funding share of gross 1.0802035509264
+all: funding 1.65 fund_book 1.35 net 1.23 bp/day
+      funding  cost7  fund_book   net   held  legs
+date                                              
+2023     2.32   0.21       2.11  1.87   8.96  1.19
+2024     1.92   0.30       1.63  1.42  11.71  1.69
+2025     1.12   0.34       0.78  0.69  13.58  1.96
+2026     1.44   0.31       1.13  1.18  13.66  1.76
+         funding  fund_book   net   held
+date                                    
+2025-10     0.75       0.27 -0.27  14.29
+2025-11     0.17      -0.24 -0.01  12.73
+2025-12     0.55       0.30 -0.09  12.13
+2026-01     0.87       0.62  0.60  13.13
+2026-02     1.16       0.84  0.88  10.96
+2026-03     1.42       1.20  1.25  11.90
+2026-04     1.38       1.24  1.45  13.83
+2026-05     1.54       1.33  1.02  12.65
+2026-06     1.21       0.86  1.02  13.17
+2026-07     2.01       1.70  1.71  14.65
+2026-08     1.07       0.64  0.61  13.52
+2026-09     2.33       1.77  2.07  19.24
+no opening               all       {30: {'PASS': np.float64(0.65), 'FAIL': np.float64(0.03), 'NO': np.float64(0.33)}, 45: {'PASS': np.float64(0.77), 'FAIL': np.float64(0.03), 'NO': np.float64(0.2)}} 236
+no opening               from 2025 {30: {'PASS': np.float64(0.66), 'FAIL': np.float64(0.04), 'NO': np.float64(0.29)}, 45: {'PASS': np.float64(0.73), 'FAIL': np.float64(0.06), 'NO': np.float64(0.21)}} 119
+opening at 7 bp a leg    all       {30: {'PASS': np.float64(0.3), 'FAIL': np.float64(0.08), 'NO': np.float64(0.63)}, 45: {'PASS': np.float64(0.5), 'FAIL': np.float64(0.08), 'NO': np.float64(0.42)}} 236
+opening at 7 bp a leg    from 2025 {30: {'PASS': np.float64(0.27), 'FAIL': np.float64(0.13), 'NO': np.float64(0.61)}, 45: {'PASS': np.float64(0.48), 'FAIL': np.float64(0.13), 'NO': np.float64(0.39)}} 119
+opening as measured      all       {30: {'PASS': np.float64(0.03), 'FAIL': np.float64(0.36), 'NO': np.float64(0.61)}, 45: {'PASS': np.float64(0.09), 'FAIL': np.float64(0.37), 'NO': np.float64(0.54)}} 236
+opening as measured      from 2025 {30: {'PASS': np.float64(0.0), 'FAIL': np.float64(0.34), 'NO': np.float64(0.66)}, 45: {'PASS': np.float64(0.01), 'FAIL': np.float64(0.35), 'NO': np.float64(0.64)}} 119
+opening at the measured 9.95 {30: {'PASS': 0.17, 'FAIL': 0.14, 'NO': 0.69}, 45: {'PASS': 0.36, 'FAIL': 0.14, 'NO': 0.5}}
+per full book (funding x 20/held), all days with a book: 2.7
+{2023: 5.18, 2024: 3.28, 2025: 1.65, 2026: 2.11}
+mean held 12.21
+{1: 1.32, 2: 2.12, 3: 2.38, 4: 1.99, 5: 2.44, 6: 1.84, 7: 2.75, 8: 1.59, 9: 2.42}

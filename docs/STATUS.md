@@ -224,6 +224,41 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **22-12-2026 (midi), quatre réponses au propriétaire.** Chacune relue par un critique.
+  - **« Arriver tôt » sur un contrat neuf ne paie pas (R570, [FINDINGS](../experiments/listing_young_v1/FINDINGS.md)) :** −0,38 pb par jour depuis
+    2025, soit −0,08 € sur 2 000 €. L'écart de départ est large, mais il se referme avant d'avoir remboursé l'aller-retour. Ma phrase du
+    matin, « arriver tôt paie », reposait sur deux exemples. L'âge d'une **plateforme** reste une question ouverte (EARLY2).
+  - **Prop firms ([page](archive/PROP_FIRMS.md)) :** sans avantage, un ticket FTMO de 89 € vaut +118 € si tout est payé, −37 € si un paiement sur
+    deux est refusé, et se perd 8 à 9 fois sur 10. Les clients de FTMO récupèrent au plus 45 à 65 € pour 100 € payés. **Mais la firme amplifie
+    un vrai avantage :** avec un Sharpe de 0,3, un ticket de 89 € rend en moyenne 540 à 640 € sur toute sa vie (environ trois ans) si tout est payé, et la moitié des
+    tickets se perd avant. Il manque l'avantage, pas la firme. Et une position gardée la nuit y coûte trop cher : une tendance lente n'y survit pas. Entrées gratuites : le concours mensuel de FundedNext et celui, hebdomadaire, de The5ers ; quelques euros d'espérance au mieux.
+  - **Tendance de journée sur indices, la règle publiée la plus connue (R572, [FINDINGS](../experiments/noise_area_v1/FINDINGS.md)) : NON.** Elle rendait
+    4,7 pb par jour jusqu'à la parution de l'article (0,94 € sur 2 000 €) ; depuis, −3,3. Sur le DAX et le FTSE, dont personne ici n'avait lu les
+    rendements, +0,2 en seize ans, sous le cash. Pas de ticket de prop firm pour elle.
+  - **La formule qui dit où suivre un mouvement peut payer ([dossier](methods/same_day_trend.md)) :** gain = ½ × (trajet total² − somme des petits
+    pas²). Dans la journée, la crypto ne va pas assez loin pour payer ses frais ; sur une semaine et plus, Bitcoin et Ether oui, sur des années déjà lues
+    (CTREND1).
+  - **Tendance d'une à huit semaines sur Bitcoin et Ether (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)) : RÉUSSI sur 2011-2019,** mais ce n'est pas une preuve neuve
+    (correction du même jour : Kiro avait déjà validé une règle voisine sur 2013-2019, R800, et la sienne n'apporte rien de mesurable depuis 2021) : 10,3 pb par jour, et 1,66 % par mois de plus que détenir les pièces au même risque. Première stratégie du labo à petites pertes et rares gros
+    gains qui passe. **Mais le gain s'use : 2,6 pb par jour depuis 2022 (0,51 € sur 2 000 €), et juin 2026 fait 80 % du gain depuis 2025.** Sur papier dès le 24-12 (R574),
+    [fiche E](STRATEGY_BOOK.md). Le critère « 55 % de jours gagnants » du passage à l'argent réel l'écarte d'office : au propriétaire de dire s'il le garde pour cette forme.
+  - **Cette tendance dans une prop firm (PROP4, [page](archive/PROP_FIRMS.md)) :** à demi-taille, et si la moitié de l'avantage reste, un ticket FTMO de 89 € vaut +280 € si tout est payé,
+    +109 € si un paiement sur deux est refusé, −37 € si un refus ferme le compte ; sans avantage, +121, +25 et −54. C'est la firme qui décide, plus que la stratégie. Pas de ticket avant le papier.
+  - **Psychologie (PSY1) : fermée à demi.** Les porteurs en gain échangent plus, ceux en perte non : la vente « en V » du papier n'est pas là (M591).
+  - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
+    fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un
+    mélange actions et cash de même risque.
+  - **« Arriver tôt » pour suivre une tendance (R575, [FINDINGS](../experiments/trend_age_v1/FINDINGS.md)) : non sur les monnaies crypto, sans réponse sur les monnaies d'État.** Sur 601 contrats, un de quelques
+    mois ne donne pas de meilleures tendances qu'un de plusieurs années (réponse fragile : elle tient à 2024 et 2026 ; les deux premiers mois ne sont pas vus). Sur 20 monnaies d'État depuis 1973, le gain baisse avec l'âge comme les livres le disent, mais la date suffit presque à l'expliquer. Rien à trader.
+  - **Primes de bienvenue (BONUS1 et BONUS2, fiche F du [livre des stratégies](STRATEGY_BOOK.md)) :** pour 2 000 €, de 252 à 471 € la première année, soit 0,69 à 1,29 € par jour, contre 0,24 pour le cash. Une seule fois, sans pari sur les prix. L'offre de Bitpanda finit le 31-12-2026.
+  - **Programmes de points des nouvelles plateformes (POINTS1, [page](../research/intake/points_value_20261121.md)) : fermé, après correction d'une erreur de calcul de novembre.** Hyperliquid avait payé 24 pb par dollar
+    échangé, pas 3. Mais les cinq programmes payés depuis décembre 2025 ont donné 1,7 pb à eux tous (3,4 si un seul côté de l'échange gagnait des points), pour un coût de 2 à 9, et sur 20 plateformes ouvertes sans jeton entre fin 2024 et fin 2025, 5 seulement en ont émis un.
+  - **Ce que valent les meilleurs écarts de la semaine passée (SEL1, [registre](reviews/open_questions.md)) :** la semaine d'après, les dix monnaies en tête n'en gardent en moyenne qu'un tiers sur Kraken, la moitié sur Gate et Binance, avant frais.
+  - **Offres publiques françaises après un changement de contrôle (OFFER1) : fermé.** Sur 14 offres, 0,54 pb par jour après frais supposés, sous le cash ([registre](reviews/open_questions.md)).
+  - **Regarder les courbes :** sans le volume, l'œil ne distingue pas une hausse d'une baisse à l'envers. Deux pistes en sont sorties. La
+    seconde (marché qui casse après une semaine calme) ne fait pas mieux que des jours pris au hasard sur un siècle d'actions américaines. La première (une monnaie qui
+    monte pendant que ses vendeurs paient) rendait +125 pb par trade là où elle a été vue ; sur les monnaies et années jamais regardées, −34 (R571,
+    [FINDINGS](../experiments/squeeze_up_v1/FINDINGS.md), **KILLED**). Une partie de l'écart vient d'une liste de monnaies établie aujourd'hui.
 - **22-12-2026 (nuit et matin), cinq lectures et ce qu'elles changent.** Chacune relue par un critique. Le cash paie 1,21 pb par
   jour, soit 0,24 € sur 2 000 €.
   - **R565 : PASS** ([FINDINGS](../experiments/carry_band_v1/FINDINGS.md)). Lire l'écart de funding plus vite ajoute 1,86 pb par jour sur
@@ -246,8 +281,8 @@
     compte à 1,5x aurait été liquidé : une pièce vendue triple en une heure (ACE, 14 août 2026) ou grossit pendant des mois (WIF, SEI).
     Kraken + Hyperliquid seul aurait tenu à 1,5x, mais sur neuf mois seulement. Avec 5 paires, même à 1x la marge est mince sur
     l'historique long.
-  - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que
-    personne n'a lus. Une seule lecture, début juillet 2027.
+  - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que je
+    n'ai pas lus (Kiro en a moyenné 21 jours, 1er au 21 octobre). Une seule lecture, début juillet 2027.
   - **Hors crypto, trusts anglais décotés :** la décote se referme le jour de l'annonce (TRUST1, plutôt non). Reste une question sur les
     trusts en liquidation qui rachètent par tranches (TRUST2), en attente d'une source de prix.
   - Rangement : `docs/reviews/` passe de 97 à 44 entrées, le reste est dans `docs/archive/`.
@@ -270,6 +305,14 @@
 - **22-12-2026, Kiro travaille aussi sur le dépôt** (branches `kiro/*`) : ses numéros sont séparés des miens, et rien de
   son travail n'est fusionné sans lecture. Un cycle du labo part toutes les 3 h 30 (00 h 07, 03 h 37,
   07 h 07, 10 h 37, 14 h 07, 17 h 37, 21 h 07, heure de Paris), à la demande du propriétaire.
+  - **Les deux lectures du 22-12 au matin :**
+    - **R521, Deribit + Hyperliquid : ÉCHEC** ([FINDINGS](../experiments/xfund_dhl_fast/FINDINGS.md)). Net −0,11 pb par jour ; le
+      financement seul fait 0,99, sous le cash (1,21). À cases égales, le financement vaut moins de la
+      moitié de son niveau de janvier à septembre 2026 (2,11). Avec des frais d'ouverture mesurés au lieu d'un défaut, la règle disait « pas encore », jamais
+      « réussi ».
+    - **R523, Kraken et Deribit combinés : RÉUSSI** ([FINDINGS](../experiments/gap_combo_fast/FINDINGS.md)), mais tout vient de Kraken, sur
+      27 jours déjà lus par R510. L'ouverture du livre Kraken tombe hors de sa fenêtre ; comptée, la règle ne passerait pas.
+    - **Rien ne change pour la mise 1,** que R510 a ouverte, sur Kraken + Hyperliquid seulement : elle attend l'accès du propriétaire aux dérivés de Kraken.
   - **Ce que Kiro a tranché au 22-12** (lu dans ses pages, non refait par moi) : portage sur toutes les paires de plateformes, nul sur
     septembre-novembre 2026 (R600) ; achat au comptant et vente du perpétuel, nul (R601) ; levier, aucun gain (R602) ; liquidations
     forcées, heure du fixing des ETF, avance d'une plateforme sur l'autre, ordres passifs : nuls (R650-R652, R700, R701) ; annonces
@@ -435,7 +478,7 @@
     - R523 (Kraken + Deribit) vers le 13-12 ;
     - R527 (les trois) vers le 15-12 puis le 25-12 ;
     - R510 vers le 20-12 ;
-    - R521 vers le 22-12.
+    - R521 vers le 22-12 (lu le 22-12 : échec).
   - **Une réussite permet une petite mise** : 2 000 $ au plus, **sans levier sur les comptes acheteurs d'altcoins** (24-11 : les chutes dans la journée, comme le 10-10-2025, auraient liquidé un compte à levier 1,5 ou 2), placée par toi via
     `lab.gate.go_real()`.
     - Le jour venu, `scripts/stake_ticket.py` donne la liste exacte des ordres par plateforme (quantités, dépôts,
@@ -808,9 +851,9 @@
 | 2026-11-18 00:00 UTC | R404 `book_costs_v1` closed: PARTIAL, 29 snapshots with all three venues out of the 40 required ([FINDINGS](../experiments/book_costs_v1/FINDINGS.md)) |
 | 2026-11-19 00:00 UTC | Codex's R420 dispatch ends by design. At the next session, confirm the four `quant-*` workflows only report health, then retire them by the runtime's `active_contract` route |
 | 2026-12-01..07 | R498 `gatefill_fwd`: read the queue and fills of a resting Gate order (it changes no lane) |
-| about 2026-12-13 / 12-23 | R523 combined fast read (R509 + R520), looks at 20 / 30 common scored days |
+| done 2026-12-22 | R523 combined fast read (R509 + R520): PASS at its last look, all from Kraken, no new stake |
 | about 2026-12-15 / 12-25 | R527 combined fast read of the three floorless lanes (R509 + R520 + R524), looks at 20 / 30 common days |
-| about 2026-12-20 / 12-22 | R510 (R509's fast read) and R521 (R520's fast read) |
+| done 2026-12-19 / 12-22 | R510 (R509's fast read): PASS. R521 (R520's fast read): FAIL |
 | owner, any time | Rule 6: keep it (A) or add a measurement-pilot exception (B) ([plan](reviews/plan_20261117.md) section 9). With B, the pilot's plan is frozen and registered before any order |
 | before 2027-01-15 | Owner: which venues you can hold, and the stake you would risk on a first real trial ([plan](reviews/plan_20261117.md) section 5); the small-stake plan is frozen with them before 2027-01-20 |
 | 2027-01-20 / 01-21 | First looks of carry books R278 (A, B, C) and R279 (A, B), then R294 |
@@ -822,7 +865,8 @@
 | 2027-04-20 / 04-21 | Second looks (PASS or FAIL) of R278, R279, R294 |
 | 2027-05-03 / 05-10 | Second looks of R390 and R440 |
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |
-| **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5) |
+| **2027-04-02** and 2027-12-17 | R574 `big_trend_fwd_v1`, the trend on Bitcoin and Ether on paper: `scripts/run_big_trend_fwd.py fetch`, then `look`. Each once; Kraken serves one year of funding ([PREREG](../experiments/big_trend_fwd_v1/PREREG.md)) |
+| **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5). Beside the frozen result, give it without 2026-10-01..21: Kiro's CARRYPOOL and FUNDMATH studies (first committed 12-22 02:48 and 07:15, before this freeze at 07:40) had averaged Kraken funding on those 21 days of 273; their figures were not used to write R569 |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |
