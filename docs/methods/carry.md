@@ -155,6 +155,7 @@ I checked myself on the PDF.
 | q | Slots chosen for a stake that venue failure limits, not variance (SLOT1, `scripts/measure_slots.py`) | held | open |
 | r | The two EU-regulated venues, One Trading against Bitstamp (`lab/eu_perps.py`; funding rules in `docs/reviews/venue_access_fr_20261110.md`, addendum of 2026-12-22) | held, 2026-01 to 2026-12-21 | climbed once: 7.0 bp a day in development, 3.5 with One Trading's halved rule, **0.90 on October-December (R566, NULL, under the bill)**. Both premiums had gone back inside their flat zones |
 | s | Price partings between venues in a crash (CB1, CB2, `scripts/run_parting.py`) | held | 100 bp partings do not pay (CB1). Those of 500 bp still open an hour later pay only while funding is calm on both venues; otherwise the gap is the funding to come. R567 tests it on 659 other coins |
+| t | Yield on the margin itself (COLLAT1): Kraken Auto Earn 4.25-4.50% in the EEA since 2026-12-16, Hyperliquid's idle USDC 0.9 × U × (5% + 475% × max(0, U − 0.8)) above $10k | venues' pages | answered: at most 0.62 bp of stake a day on 2,000 €, about 0.98 above $10k, under the bill either way |
 
 ## 6. Retained (one line each)
 - The funding rate is the venue's formula. Read the rule page before the data; most of the field's numbers are
