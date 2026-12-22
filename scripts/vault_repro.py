@@ -240,6 +240,25 @@ def power_table(daily, st):
     return pd.DataFrame(rows)
 
 
+def ekill_table(daily, tb, delta_bp=0.62):
+    """Descriptive, on seen in-sample days only: when would process v2's two e-processes (lab.anytime_v2.monitor) have
+    crossed on LLP's daily excess over the T-bill, from several start dates? Pass: mean <= 0 rejected at E >= 20.
+    Kill: mean >= delta rejected at E >= 10, fed delta - x (delta = the mid haircut, 0.62 bp a day)."""
+    from lab.anytime_v2 import monitor
+    x = (daily["LLP"] - tb.reindex(daily["LLP"].index)).dropna()
+    rows = []
+    for start in ("2025-04-01", "2025-07-01", "2025-10-01", "2026-01-01"):
+        y = x[x.index >= start]
+        ps = monitor(y.values, threshold=20.0)
+        ks = monitor((delta_bp / 1e4 - y).values, threshold=10.0)
+        day = lambda k: str(y.index[k - 1].date()) if k else "not crossed"   # noqa: E731
+        rows.append({"start": start, "days_to_11_10": len(y), "pass_day_n": ps["first_cross"], "pass_date": day(ps["first_cross"]),
+                     "kill_day_n": ks["first_cross"], "kill_date": day(ks["first_cross"]),
+                     "mean_excess_bp": 1e4 * float(y.mean()), "loss_on_2025_10_11_bp": 1e4 * float(x.get(pd.Timestamp("2025-10-11"), np.nan))
+                     if start <= "2025-10-11" else np.nan})
+    return pd.DataFrame(rows)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     q, tb = tbill()
@@ -427,6 +446,9 @@ def main():
     pw = power_table(daily, st)
     pw.to_csv(OUT / "power.csv", index=False)
     print(pw.to_string(index=False))
+    ek = ekill_table(daily, tb)
+    ek.to_csv(OUT / "ekill_llp.csv", index=False)
+    print(ek.to_string(index=False))
     meta = {"tbill_check": tcheck, "jlp_second_source": jlp_check, "llp_second_source": llp_check, "gaps_over_1d": gaps,
             "hlp_stub": st[st.source != "fresh allTime"].reset_index().astype(str).to_dict("records")}
     (OUT / "checks.json").write_text(json.dumps(meta, indent=1, default=str) + "\n")

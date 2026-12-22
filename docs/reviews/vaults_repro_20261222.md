@@ -171,7 +171,8 @@ Mars, Aftermath, Wasabi, Ostium and Drift. Two took a large share of depositors'
 ### Access from France (not legal advice)
 - **HLP and LLP:** no KYC. The lab read both venues' terms on 2026-11-10 and found no exclusion of France (R446
   PREREG). They were not re-read today: hyperliquid.xyz/terms returned HTTP 403.
-- **JLP, GM:** terms not checked today.
+- **JLP, GM:** terms not read. jup.ag/terms-of-use returned 404, and gmx.io/terms and app.hyperliquid.xyz/terms are
+  JavaScript shells (116 bytes) with no readable text.
 - None of these venues is an authorised CASP under MiCA. EUR→USDC goes through an EEA exchange, and the owner checks
   tax and status.
 
@@ -206,6 +207,21 @@ Mars, Aftermath, Wasabi, Ostium and Drift. Two took a large share of depositors'
   - A new lane on HLP/LLP forward days would re-read R446's sealed series. The R548 critic rejected that for the pair.
   - An e-process kill monitor at the expected net effect would take about 600 calm days to cross. It is a risk rule,
     not a test.
+- **How the two e-processes would have behaved on LLP's seen days** (`ekill_llp.csv`; `lab.anytime_v2.monitor`,
+  pass at E ≥ 20 on mean ≤ 0, kill at E ≥ 10 on mean ≥ 0.62 bp a day; descriptive, decides nothing):
+
+  | Start | Days to 11-10 | Pass crossed | Kill crossed | Mean excess |
+  |---|---|---|---|---|
+  | 2025-04-01 | 589 | day 82 (2025-06-21) | never | 6.33 bp |
+  | 2025-07-01 | 498 | day 55 (2025-08-24) | never | 3.57 bp |
+  | 2025-10-01 | 406 | **never** | never | 1.25 bp |
+  | 2026-01-01 | 314 | day 30 (2026-01-30, the burn-in) | never | 1.97 bp |
+
+  - In a calm year LLP passes within a month: its 2026 daily sd (8 bp) is small against its mean.
+  - One crash day ten days after the start (2025-10-11, −536 bp of excess) wipes out the evidence for the rest of the
+    sample.
+  - The kill process never fired, and it could not have fired before the crash. A kill rule stops a slow decay; it does
+    not protect against a jump or a drain. The deposit's size has to come from the tail model in §4.
 - **Proposal for the owner:** after R446's 90-day read (2027-02-08, not before), size any real deposit by the drain
   tail (§4), not by the in-sample mean. Then register the kill rule (lab/anytime_v2, kill at E ≥ 10 on mean ≤ the T-bill)
   as the deposit's monitor.
@@ -213,7 +229,8 @@ Mars, Aftermath, Wasabi, Ostium and Drift. Two took a large share of depositors'
 ## 7. What was not checked
 - HLP's intraday path: the JELLY marks, the 10-10 cascade, and drawdowns inside 14-day steps. HLP's daily path before
   2026-10-11 is not public in the API.
-- GM, MLP and GLP against a second source. gDAI's two −35%/−18% level shifts: real or a DefiLlama artifact.
+- GM, MLP and GLP against a second source. gDAI's two −35%/−18% level shifts: real or a DefiLlama artifact. An
+  on-chain `convertToAssets` check failed: arb1.arbitrum.io keeps no historical state, and publicnode returned 403.
 - R449's hedged books.
 - GLV, ALP, OLP, Drift and MegaVault NAV histories.
 - Venue terms for France (HL terms 403; Jupiter and GMX not read). GMX fees (docs 404). HL's withdrawal fee.

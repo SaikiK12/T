@@ -144,6 +144,11 @@ LLP all sd (crash days inside)   365 101.907284 145.237472   18.902373          
    HLP (14-day steps, 2025-26)    90  45.406562  45.406562   11.900945            1.84                   NaN
    HLP (14-day steps, 2025-26)   180  45.406562  45.406562    8.415239            1.84                   NaN
    HLP (14-day steps, 2025-26)   365  45.406562  45.406562    5.909575            1.84                   NaN
+     start  days_to_11_10  pass_day_n   pass_date kill_day_n   kill_date  mean_excess_bp  loss_on_2025_10_11_bp
+2025-04-01            589        82.0  2025-06-21       None not crossed        6.326048            -535.924437
+2025-07-01            498        55.0  2025-08-24       None not crossed        3.572367            -535.924437
+2025-10-01            406         NaN not crossed       None not crossed        1.248322            -535.924437
+2026-01-01            314        30.0  2026-01-30       None not crossed        1.971391                    NaN
 [
 {
 "end": "2026-11-10 20:30:30.113000+00:00",
