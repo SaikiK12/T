@@ -1,0 +1,713 @@
+{
+ "folder": "data/c_live",
+ "dataset": "c_live",
+ "source": "public websockets via scripts/c_record_live.py: Binance USD-M bookTicker + aggTrade, MEXC depth.full (20 levels) + deal, Lighter order_book + ticker + trade, Hyperliquid l2Book + bbo + trades; raw messages with local receive ns r and venue event ms e",
+ "script": "scripts/c_record_live.py (experiments/c_zerofee_hedge_v1/recording.json chunk_command; wave-2 chunks 13+ under timeout <= 900 s)",
+ "lane": "R702 c_zerofee_hedge_v1",
+ "plan": "experiments/c_zerofee_hedge_v1/recording.json",
+ "log": "experiments/c_zerofee_hedge_v1/recording_log.jsonl",
+ "recorded_utc": "2026-12-21T20:19:06Z..2026-12-22T05:03:54Z",
+ "chunks": [
+  {
+   "pid": "4",
+   "start_utc": "2026-12-21T20:19:06Z",
+   "start_ns": 1797884346745208325,
+   "end_utc": "2026-12-21T20:38:08Z",
+   "end_ns": 1797885488672968985,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "20",
+   "start_utc": "2026-12-21T20:40:33Z",
+   "start_ns": 1797885633447730468,
+   "end_utc": "2026-12-21T20:59:35Z",
+   "end_ns": 1797886775531916895,
+   "seconds": 1142.1,
+   "complete": true
+  },
+  {
+   "pid": "17",
+   "start_utc": "2026-12-21T20:59:50Z",
+   "start_ns": 1797886790132535817,
+   "end_utc": "2026-12-21T21:18:52Z",
+   "end_ns": 1797887932064330112,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "20",
+   "start_utc": "2026-12-21T21:18:58Z",
+   "start_ns": 1797887938568387908,
+   "end_utc": "2026-12-21T21:38:00Z",
+   "end_ns": 1797889080466151341,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "23",
+   "start_utc": "2026-12-21T21:38:05Z",
+   "start_ns": 1797889085190969347,
+   "end_utc": "2026-12-21T21:57:07Z",
+   "end_ns": 1797890227240993551,
+   "seconds": 1142.1,
+   "complete": true
+  },
+  {
+   "pid": "26",
+   "start_utc": "2026-12-21T21:57:12Z",
+   "start_ns": 1797890232988784236,
+   "end_utc": "2026-12-21T22:16:14Z",
+   "end_ns": 1797891374806457783,
+   "seconds": 1141.8,
+   "complete": true
+  },
+  {
+   "pid": "29",
+   "start_utc": "2026-12-21T22:16:24Z",
+   "start_ns": 1797891384899185615,
+   "end_utc": "2026-12-21T22:35:26Z",
+   "end_ns": 1797892526831864041,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "32",
+   "start_utc": "2026-12-21T22:35:31Z",
+   "start_ns": 1797892531325503359,
+   "end_utc": "2026-12-21T22:54:33Z",
+   "end_ns": 1797893673129008431,
+   "seconds": 1141.8,
+   "complete": true
+  },
+  {
+   "pid": "35",
+   "start_utc": "2026-12-21T22:54:37Z",
+   "start_ns": 1797893677336871647,
+   "end_utc": "2026-12-21T23:13:39Z",
+   "end_ns": 1797894819267417934,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "38",
+   "start_utc": "2026-12-21T23:13:44Z",
+   "start_ns": 1797894824409520686,
+   "end_utc": "2026-12-21T23:32:46Z",
+   "end_ns": 1797895966343024017,
+   "seconds": 1141.9,
+   "complete": true
+  },
+  {
+   "pid": "41",
+   "start_utc": "2026-12-21T23:32:50Z",
+   "start_ns": 1797895970786296134,
+   "end_utc": null,
+   "end_ns": null,
+   "seconds": null,
+   "complete": false
+  },
+  {
+   "pid": "40",
+   "start_utc": "2026-12-22T01:17:01Z",
+   "start_ns": 1797902221137931056,
+   "end_utc": null,
+   "end_ns": null,
+   "seconds": null,
+   "complete": false
+  },
+  {
+   "pid": "52",
+   "start_utc": "2026-12-22T04:05:59Z",
+   "start_ns": 1797912359165978574,
+   "end_utc": "2026-12-22T04:21:01Z",
+   "end_ns": 1797913261048858360,
+   "seconds": 901.9,
+   "complete": true
+  },
+  {
+   "pid": "51",
+   "start_utc": "2026-12-22T04:23:02Z",
+   "start_ns": 1797913382180606307,
+   "end_utc": "2026-12-22T04:38:04Z",
+   "end_ns": 1797914284107655657,
+   "seconds": 901.9,
+   "complete": true
+  },
+  {
+   "pid": "58",
+   "start_utc": "2026-12-22T04:38:59Z",
+   "start_ns": 1797914339534061044,
+   "end_utc": "2026-12-22T04:54:01Z",
+   "end_ns": 1797915241465818869,
+   "seconds": 901.9,
+   "complete": true
+  },
+  {
+   "pid": "1605",
+   "start_utc": "2026-12-22T04:55:52Z",
+   "start_ns": 1797915352815407232,
+   "end_utc": "2026-12-22T05:03:54Z",
+   "end_ns": 1797915834745047973,
+   "seconds": 481.9,
+   "complete": true
+  }
+ ],
+ "coverage": {
+  "usable_seconds": 14573.0,
+  "usable_hours": 4.0481,
+  "usable_intervals": 15,
+  "needed_streams": [
+   "binance/bookTicker",
+   "lighter/book_ticker_trade",
+   "mexc/depth_deal"
+  ],
+  "per_venue_hours": {
+   "lighter": 4.0533,
+   "mexc": 4.0481
+  },
+  "per_stream_hours": {
+   "binance/aggTrade": 4.0561,
+   "binance/bookTicker": 4.0561,
+   "hyperliquid/l2Book_bbo_trades": 4.0483,
+   "lighter/book_ticker_trade": 4.0533,
+   "mexc/depth_deal": 4.0481
+  },
+  "chunks_complete": 14,
+  "chunk_seconds_complete": 14606.8,
+  "orphan_chunks": [
+   {
+    "pid": "41",
+    "start_utc": "2026-12-21T23:32:50Z"
+   },
+   {
+    "pid": "40",
+    "start_utc": "2026-12-22T01:17:01Z"
+   }
+  ],
+  "min_hours": 4.0,
+  "hard_stop_hours": 6.0,
+  "need_more_seconds_for_min": 0.0,
+  "split_utc_50pct": "2026-12-21T22:23:56Z",
+  "first_utc": "2026-12-21T20:19:07Z",
+  "last_utc": "2026-12-22T05:03:52Z"
+ },
+ "status_rule": "ok: a file of a complete chunk (start and end rows in chunks.csv, sessions in sessions.csv), or one of the two CSV logs; no_session: a file of a killed chunk (start row only, no session rows), not usable under the PREREG coverage rule and never read by the runner",
+ "files": {
+  "data/c_live/binance/aggTrade/2026-12-21/20-17.jsonl.gz": {
+   "bytes": 13204,
+   "sha256": "7835ab9abfea304cd83a5ce85bc141b4d48c2f8d3b3088f1bb411d69b661be6b",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/20-20.jsonl.gz": {
+   "bytes": 936899,
+   "sha256": "5b7edffda37ad9d4cb62c33e96fed47db203e70b88fea5b96e2b83c5c2d6c943",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/20-4.jsonl.gz": {
+   "bytes": 1516939,
+   "sha256": "085100109d007ffe8ccee40dd9a79dd300f334956afaf0c2b1ecdca04bfda887",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/21-17.jsonl.gz": {
+   "bytes": 880348,
+   "sha256": "7882cd0fbbae82db94bee2bf2c600c531aa7a259a4cd125114987a7ef291fffe",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/21-20.jsonl.gz": {
+   "bytes": 701418,
+   "sha256": "5573c53d2c49b6bad2eff2b3ab29c02c6b604feccf2e2ea6f74acaa1297ddb6d",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/21-23.jsonl.gz": {
+   "bytes": 621402,
+   "sha256": "4962e3118b67e2f7635e4827f727815a010dd3ac98894f9c66680debe3ab92d9",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/21-26.jsonl.gz": {
+   "bytes": 91709,
+   "sha256": "10f60170ae6847e4e700d03bf8f1effefac8dcabfbabcf121193381763b88095",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/22-26.jsonl.gz": {
+   "bytes": 756338,
+   "sha256": "79c495bf9745429266fc5ac073f284c051decea9fa45b94e114c77b505f85499",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/22-29.jsonl.gz": {
+   "bytes": 778491,
+   "sha256": "304f3fdafff635f38889539e056f9964c1222c06f0d17d88fac23e42aa509067",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/22-32.jsonl.gz": {
+   "bytes": 791896,
+   "sha256": "60a29648e287fed6daaa23eefdab01913496f06bea31d978ae6716b696715340",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/22-35.jsonl.gz": {
+   "bytes": 200340,
+   "sha256": "2947f376ce6e1032f221ae16fac6aad7cb42a75ed866dc05f69d6dda3c6e13b1",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/23-35.jsonl.gz": {
+   "bytes": 639445,
+   "sha256": "24e23230bccc0e560a7797d47a8809a26ae0206f26f3b9739c34f3677c384892",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/23-38.jsonl.gz": {
+   "bytes": 668029,
+   "sha256": "e1917660d9970a3bf2c06d3008c4a900eb3b26651fedbea5f7fbaf14dcfa4fea",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-21/23-41.jsonl.gz": {
+   "bytes": 485216,
+   "sha256": "0b984de52b150fd791fe5d9c89ac20c393c41b01f5aa35f86358adc0dbca8197",
+   "status": "no_session"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/01-40.jsonl.gz": {
+   "bytes": 256582,
+   "sha256": "d8c4b37d9221accaf386a0c03d9167506cb8f4cd2350ccaf8833be8bbe16eff1",
+   "status": "no_session"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/04-1605.jsonl.gz": {
+   "bytes": 272904,
+   "sha256": "14af74a778cf21b494e1dfb358b6fc455a4280ff58f10b4196e20f4321d19eff",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/04-51.jsonl.gz": {
+   "bytes": 1687858,
+   "sha256": "7ac04cb3e7ebb75d61ec3c0cdc6e6acd121001f3294ae200162887a5d43d78f2",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/04-52.jsonl.gz": {
+   "bytes": 725601,
+   "sha256": "97e1cdbe82d988021acec9d37c33215e595a9402be8d81033d5ae26771ddff4e",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/04-58.jsonl.gz": {
+   "bytes": 1261169,
+   "sha256": "fd5ba947aa6078ce1432353d4812b9d707c5eed2fd7fd205b56fca61921115a0",
+   "status": "ok"
+  },
+  "data/c_live/binance/aggTrade/2026-12-22/05-1605.jsonl.gz": {
+   "bytes": 306106,
+   "sha256": "fff860412aafdd35c183fee195a00582030b496a85ba22f0aa23cfbcb6970cca",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/20-17.jsonl.gz": {
+   "bytes": 295447,
+   "sha256": "0ea39e7cde0b77a4a76d34968672331d122ce8f1b44f5d095466b31c84d7f033",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/20-20.jsonl.gz": {
+   "bytes": 14401507,
+   "sha256": "aa67c0b411e5ecd1e16de5f911e828d72989460e548fc1286d46ae64e4877b79",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/20-4.jsonl.gz": {
+   "bytes": 17013984,
+   "sha256": "f938f61ff6d0fb707a1ee9cb56c8eb3e53b667cd8a7aa22c90497100a1d4fd15",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/21-17.jsonl.gz": {
+   "bytes": 13639820,
+   "sha256": "16d0d99bb1c30ca8b3934f60d22c59d38a926f9d1ab9dd7eec3569bc8392f33d",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/21-20.jsonl.gz": {
+   "bytes": 10182173,
+   "sha256": "bbeb7217aae6963d6925296edf45e5f4bfda8aaf855e1a9fe3a83922b93a3680",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/21-23.jsonl.gz": {
+   "bytes": 10214833,
+   "sha256": "63f893237bf93c81f64711c2642e8a65afa05214079020c791adb7a4c6a5e2b3",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/21-26.jsonl.gz": {
+   "bytes": 1469208,
+   "sha256": "d9ad85d100b5a84074f96bbbe82896d9fb9bf019ae95aed56524c567a717ea57",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/22-26.jsonl.gz": {
+   "bytes": 10609802,
+   "sha256": "bd09eb95ee8a1a17ebe003545ed0dded65a4acca7156d07b116bd4b77fb4c7a8",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/22-29.jsonl.gz": {
+   "bytes": 10560080,
+   "sha256": "73e21552a1bd3c1a2ec56c62c6df345553cb2d4da737e024d30c1078d436b2fb",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/22-32.jsonl.gz": {
+   "bytes": 10805332,
+   "sha256": "1d3d9cf3a8fd3388266d3bf90b345225b52f2fdc978d5361ca40d57e016fc1ea",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/22-35.jsonl.gz": {
+   "bytes": 2407093,
+   "sha256": "df52daacc0926fbff4acb15cd3a3cabffa771c8c6fa20e641c4cac89cb48a561",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/23-35.jsonl.gz": {
+   "bytes": 10129631,
+   "sha256": "f55ef68c22fab8098d7134df9c450534fd31ebd00073ed611ac6b990709af3c4",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/23-38.jsonl.gz": {
+   "bytes": 10005429,
+   "sha256": "bb4c9b9089ba93eaa1cbf2798928bea6b1306eb4c423f7116c5cabc5c79a44a2",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-21/23-41.jsonl.gz": {
+   "bytes": 8105549,
+   "sha256": "8f316df21e8aab903ce76b136480616966f1396292cc21f032ebd5ac86b0d23b",
+   "status": "no_session"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/01-40.jsonl.gz": {
+   "bytes": 4241245,
+   "sha256": "18a97249f1b2d724126eefbd0dd3f5a16c70ff9682cce23c1bb659e01b78bbac",
+   "status": "no_session"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/04-1605.jsonl.gz": {
+   "bytes": 2498790,
+   "sha256": "2c404bc4f452b6990400463aa2433c46fafea3388a59ab470e55d08850649535",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/04-51.jsonl.gz": {
+   "bytes": 11187053,
+   "sha256": "f83f91229f19ff7ede036b89d4e3acea57038abd3ee75c78e38217b1531b1f5f",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/04-52.jsonl.gz": {
+   "bytes": 9322848,
+   "sha256": "c3904de844cd992e6f6945aec2922273d85c10ef380b515c4026c81a518c3480",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/04-58.jsonl.gz": {
+   "bytes": 9727963,
+   "sha256": "90162f86567c6ad2c0d3a4dc8d13921a87925059cf62c1ad23edf1dfdefdb562",
+   "status": "ok"
+  },
+  "data/c_live/binance/bookTicker/2026-12-22/05-1605.jsonl.gz": {
+   "bytes": 3073942,
+   "sha256": "6b2d644d23574332c2d522c0d459d1cc360d9ab2bfad50160a0f704bad29bc33",
+   "status": "ok"
+  },
+  "data/c_live/chunks.csv": {
+   "bytes": 7775,
+   "sha256": "43905380bf5d87ff83d2c626b13c403787366e4a40ea49d63b97883f7026781b",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/20-17.jsonl.gz": {
+   "bytes": 34746,
+   "sha256": "cfc923e67cb3e9a2e1fe976fec2adf8e001e31a29daae135524b626cd67ec8c1",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/20-20.jsonl.gz": {
+   "bytes": 1022650,
+   "sha256": "d148f44a8745131387c243860cecd0c2f25f6f6f05b9f4721a3c7090983f57a8",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/20-4.jsonl.gz": {
+   "bytes": 1256361,
+   "sha256": "e61c59268764581d17092993cc407d4981db875dcb90a36ee8f097ac926459dd",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/21-17.jsonl.gz": {
+   "bytes": 926042,
+   "sha256": "d954a09e57f52f6f082ceed0ee928aab68cc571f910ad5d018ad8c95933cad84",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/21-20.jsonl.gz": {
+   "bytes": 781702,
+   "sha256": "87884bcb60e20123532377c480c186f0e9b601d97cd12ada053b3a0459c58dbf",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/21-23.jsonl.gz": {
+   "bytes": 784429,
+   "sha256": "2806d3c76ea9eb0013a071163f936044d8475c77496e7491109f0a9bd6dd4662",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/21-26.jsonl.gz": {
+   "bytes": 136201,
+   "sha256": "9a0dc23b432fda16b801ed7f09b1f3413a3b7b27120924f58ad044f1c6fd620f",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/22-26.jsonl.gz": {
+   "bytes": 767659,
+   "sha256": "dd6ebeee7c0b0f03951e2d77b65e4c6b5d5450df82b7b0561b6ecfd5ee009a1b",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/22-29.jsonl.gz": {
+   "bytes": 760373,
+   "sha256": "0b985f022b5000193e500a741e5f0a782be49eb5da73c9a651aca5a36b6220e5",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/22-32.jsonl.gz": {
+   "bytes": 922604,
+   "sha256": "18db148c7078fc28884a4b6e0515bc3e80c231d414dc465d3d9dde6d0da2a13c",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/22-35.jsonl.gz": {
+   "bytes": 236927,
+   "sha256": "aba63d1530d0ba2d9e6e9e63d888e2141c23a53e2e7fef7a7128345e279df8e7",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/23-35.jsonl.gz": {
+   "bytes": 690233,
+   "sha256": "08339d8ad3d9ebac50f7c5c3826016a1791475c20d136ab2dbec9f0e02f9b57b",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/23-38.jsonl.gz": {
+   "bytes": 860940,
+   "sha256": "0a8cb0c40d40033da682973437e6af558bb336e2d8dc3b14533316b33dbd3bf2",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-21/23-41.jsonl.gz": {
+   "bytes": 675284,
+   "sha256": "3fdc3648470f185cbb3a88dbe6739eaa04e35aba6ffc3633784e566c60989b41",
+   "status": "no_session"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/01-40.jsonl.gz": {
+   "bytes": 341872,
+   "sha256": "716cad37bf20f71fd625d305a6f7d6ff80a622c507d615d17f76e5a28f7d1f85",
+   "status": "no_session"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/04-1605.jsonl.gz": {
+   "bytes": 185530,
+   "sha256": "0733a05736130d14cb22850dc477720d6869675b316024d01ddc4984ae5beed5",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/04-51.jsonl.gz": {
+   "bytes": 650226,
+   "sha256": "255af1ceace941152edbdc122e165fa27385165a299a0987a3b61cb7bceb8568",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/04-52.jsonl.gz": {
+   "bytes": 627091,
+   "sha256": "d4cb6ad399225d8470cd0b4b1cf8198e962ab8a6b1692e98a7824e65c79ff4ae",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/04-58.jsonl.gz": {
+   "bytes": 578754,
+   "sha256": "26a0c9585ca3f6180e7b725cbafd490d42ac43828fc9fc1216ec8651d4dba265",
+   "status": "ok"
+  },
+  "data/c_live/hyperliquid/l2Book_bbo_trades/2026-12-22/05-1605.jsonl.gz": {
+   "bytes": 202451,
+   "sha256": "abc6deb76473037d43e15865abf2280f66bbc257bbcf95801e146bb19dbc2cbf",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/20-17.jsonl.gz": {
+   "bytes": 271684,
+   "sha256": "1af5856b8deb7036cfda179ef54f2792f53f72ad54a26c538bc81d816fd81222",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/20-20.jsonl.gz": {
+   "bytes": 11360023,
+   "sha256": "c24228b8b65817b1cdad3205969d1ff3f70cbdfdead4628e04e4f400021c3017",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/20-4.jsonl.gz": {
+   "bytes": 12218806,
+   "sha256": "0d539e348b19baf61336c35ccb02d06d0ab9e96236dfe4f88a4a2b63b1b3dd64",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/21-17.jsonl.gz": {
+   "bytes": 10118986,
+   "sha256": "d9e3018a09ae7c19d4595a2c9c1ba4ebd193fc07ae4a9394ce2c60b49b52e0a9",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/21-20.jsonl.gz": {
+   "bytes": 7826609,
+   "sha256": "c707abf30ce8ac975b941d09f9c6e45f0736d787b29f478e204659cb40264ff5",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/21-23.jsonl.gz": {
+   "bytes": 7838004,
+   "sha256": "1a3e26d1e1a3aab2d7b8bd279d9a9172177987d4e607b866956d431e5b0e436a",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/21-26.jsonl.gz": {
+   "bytes": 1288885,
+   "sha256": "001ae85eb4e1076de0c5d97845afc713e7fa7c92e640f94965413eaa06e05f77",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/22-26.jsonl.gz": {
+   "bytes": 7942300,
+   "sha256": "1461cbb7ea62d47f593087e792f754e6dcc664e08e2e179c2d5a19cc1c552e72",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/22-29.jsonl.gz": {
+   "bytes": 6776766,
+   "sha256": "7e5b7a050a2bbc2bccb5e760fe71e1cdc31808ae35fcc88b86587fa653dbf503",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/22-32.jsonl.gz": {
+   "bytes": 7724510,
+   "sha256": "99fd16d7a589c35a9735f53c50b8b7d6a65f376a279c8e5489df1f315e1a5c86",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/22-35.jsonl.gz": {
+   "bytes": 1812304,
+   "sha256": "e9e688173eab82798c8002b37a31c4b9d69f256a9d1a80bdd8ad5937ef1c9c50",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/23-35.jsonl.gz": {
+   "bytes": 7630907,
+   "sha256": "3970655faf266c3c306fbcc3f730ddee631d617825dedb148b9e53db936858ef",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/23-38.jsonl.gz": {
+   "bytes": 8832102,
+   "sha256": "accf7b92c65c8a18d4ba755bb1ba71efa2697603333c8b756ae57ac23f2d84ca",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-21/23-41.jsonl.gz": {
+   "bytes": 6727583,
+   "sha256": "75c7601d1af2b5242c7f96ade3607700fa4aa34af33848f82af97a8dcf7a1929",
+   "status": "no_session"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/01-40.jsonl.gz": {
+   "bytes": 3765698,
+   "sha256": "c6ee8c265fa4b3b9a4d1d3ecf772b6e03ad99888c7ee3af06650382f45232ffa",
+   "status": "no_session"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/04-1605.jsonl.gz": {
+   "bytes": 2023054,
+   "sha256": "3b3ee3cb0eea359d1c46c58e204af4c40fecbb2ef8840d82ef7759d266ca3bc3",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/04-51.jsonl.gz": {
+   "bytes": 7729253,
+   "sha256": "87cc9edb8d7439fab3afbe3a1e66aba8a5dbcbe8f947de7e69a379e8a8ae8c64",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/04-52.jsonl.gz": {
+   "bytes": 7373722,
+   "sha256": "d557c0942941f30dcd088b5831562811fa85038470c571da6d39735508ca8611",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/04-58.jsonl.gz": {
+   "bytes": 6996344,
+   "sha256": "43a1c525809ed86bbd7744d1bf8363faf8665e9199eb992ccab68339f530be5f",
+   "status": "ok"
+  },
+  "data/c_live/lighter/book_ticker_trade/2026-12-22/05-1605.jsonl.gz": {
+   "bytes": 2460259,
+   "sha256": "9c233bdedfac28b268d320a5b05190e4659f14bce99d232cc7f8de0a377fb712",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/20-17.jsonl.gz": {
+   "bytes": 15104,
+   "sha256": "299fac6d86eb712d7b7c2bfeb9a98ac1c13b5b15a28d3e524ae30d685bcf4e3f",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/20-20.jsonl.gz": {
+   "bytes": 1134723,
+   "sha256": "a84bc67111b8592db8cd5ef4274060d83dff7db766bb72859412c5e927a94636",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/20-4.jsonl.gz": {
+   "bytes": 1322472,
+   "sha256": "6c88c5e3e3494cbc513d411106e25758248c379b6d5bc080710d14895a00e284",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/21-17.jsonl.gz": {
+   "bytes": 1094335,
+   "sha256": "daa0dd478b87003b580cfdb8b75194f69a0017d323cff9db6b7ba6ded925b831",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/21-20.jsonl.gz": {
+   "bytes": 1044402,
+   "sha256": "aec838c546b18dd50450349feb522dab62161efb6c5f2d427346dfd6013ee036",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/21-23.jsonl.gz": {
+   "bytes": 1036917,
+   "sha256": "f893f6e3ae5ce0d8b372af9c68bdd1136c44eb859b30cfe6ecdf90f4ad9f1285",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/21-26.jsonl.gz": {
+   "bytes": 150593,
+   "sha256": "64f67571f2bb1ec1e752617196a89ad27f578af46cc940fcbf62529cdb12a177",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/22-26.jsonl.gz": {
+   "bytes": 951846,
+   "sha256": "98c5282c915ed4fc2e4450a6c811448b1a728eb0238c36d3965adeab7f753564",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/22-29.jsonl.gz": {
+   "bytes": 1059090,
+   "sha256": "364eb552123c0ccead5abf2935b73b19a7c926d8098ef485f33961e469460861",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/22-32.jsonl.gz": {
+   "bytes": 1078958,
+   "sha256": "a82c0cb6fc797ca5f9f7a78228959c34cf2cfe1559f8f05503a30aade6378fe4",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/22-35.jsonl.gz": {
+   "bytes": 279237,
+   "sha256": "ed200b26d26c939060f33354616e5719a3afb19c92bb236bd5e10ffcec10b79d",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/23-35.jsonl.gz": {
+   "bytes": 802694,
+   "sha256": "bfa9c5ed59afda009988bc9dd62fed9f0c87791210d37f20f4f0cd5dfafa02cf",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/23-38.jsonl.gz": {
+   "bytes": 1029409,
+   "sha256": "7034a5ef20229e79a72f71b3419aecdd788a4997bdd88112867ea0b406370071",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-21/23-41.jsonl.gz": {
+   "bytes": 828849,
+   "sha256": "f705e511952003198f92fd2a41c97b66181f88fcdc53a0826f7fc869adcf5251",
+   "status": "no_session"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/01-40.jsonl.gz": {
+   "bytes": 401468,
+   "sha256": "c9073b8f232812833e87bc0b65c9f401cb758b773ce6a479cbfa6e9d05bf182f",
+   "status": "no_session"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/04-1605.jsonl.gz": {
+   "bytes": 269509,
+   "sha256": "f04e4eb976d5b04d1fe89ecf6d34ed4ff24df18ae4d4ebc1f59299c5e3075e57",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/04-51.jsonl.gz": {
+   "bytes": 1107413,
+   "sha256": "7c59765ea613524dd4212d8eec8ba9c32a19dc7b216ad68ba6dd79a7fc5be1a6",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/04-52.jsonl.gz": {
+   "bytes": 882902,
+   "sha256": "3e47126649262d167458e5a6a6b8fa9f7423c96247194f83c13bef72d2f7a049",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/04-58.jsonl.gz": {
+   "bytes": 1069968,
+   "sha256": "31dbfa05c00f34df40bb03c21118998f8c8e47e166b51e079818463672537b5c",
+   "status": "ok"
+  },
+  "data/c_live/mexc/depth_deal/2026-12-22/05-1605.jsonl.gz": {
+   "bytes": 260221,
+   "sha256": "d95ad35fd2bbf0f0934fea6f4709f36ef30ab63ebbb637d71ea77bc5533c5e64",
+   "status": "ok"
+  },
+  "data/c_live/sessions.csv": {
+   "bytes": 6240,
+   "sha256": "29bbc893ab2d05ce9796184bed24d4b944e8523a17e946fe0258606ac6c045a6",
+   "status": "ok"
+  }
+ },
+ "n_files": 102,
+ "n_ok": 92,
+ "bytes_total": 340477622,
+ "combined_sha256": "6fb9df8c75ec19524e488560dee57d2742c3cf943f26976f1bea153b59f69b36",
+ "written_utc": "2026-12-22T05:03:56Z"
+}
