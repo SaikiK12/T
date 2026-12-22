@@ -186,7 +186,7 @@ class ParamsSources(unittest.TestCase):
                 self.assertIn(r["rid"], block, f"{r['rid']} cites {m.group(0)}")
 
     def test_the_reflection_power_cite_shows_the_power_table(self):
-        lines = (ROOT / "docs/reviews/reflection_20261125_power.md").read_text().splitlines()[104:121]
+        lines = (ROOT / "docs/archive/reflection_20261125_power.md").read_text().splitlines()[104:121]
         self.assertTrue(any("95%" in x and "32%" in x for x in lines))
 
     def test_effects_never_come_from_a_journal(self):

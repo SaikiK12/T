@@ -546,7 +546,7 @@ def next_looks():
     first 30, so R509's power is conditioned on their sum. Primary sd: R508's in-sample 18 bp/day
     (experiments/xfund_eea_fast/PREREG.md:19); sensitivity: the long-run sd implied by the look itself.
     R527's verdict is final (PREREG); its 30-common-day read is the money mapping's second period
-    (docs/reviews/december_decision_20261125.md:138) under the same rule (NW t >= 3.0 of the combined fund_book)."""
+    (docs/archive/december_decision_20261125.md:141) under the same rule (NW t >= 3.0 of the combined fund_book)."""
     rows = []
     n1 = R510_LOOK1["n"]
     s_bp = R510_LOOK1["net_cum_bp"]
