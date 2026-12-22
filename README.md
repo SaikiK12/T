@@ -166,6 +166,7 @@ Read by task, not the whole list.
 - [`guides/PASSATION.fr.md`](docs/guides/PASSATION.fr.md) **live**: the handover of 2026-12-09, in French: what runs without Claude after 12-10, the calendar, how to read and restart.
 - [`guides/CARTE.fr.md`](docs/guides/CARTE.fr.md) **generated**: every registered experiment by family, in French.
 - [`guides/OPERATIONS.md`](docs/guides/OPERATIONS.md) **live**: operator guide: setup, tests, explicit runs.
+- [`guides/CAMPAIGN_WORKFLOW.md`](docs/guides/CAMPAIGN_WORKFLOW.md) **live**: how a research campaign runs in parallel waves: units, standards of evidence, time limits, integration.
 - [`GATES.md`](docs/GATES.md) **live**: the gates from an idea to the owner's money, and the reserved samples.
 - [`FOUNDATION.md`](docs/FOUNDATION.md) **live**: conventions carried over from project S.
 - [`DIRECTION.md`](docs/DIRECTION.md) **live**: the owner-approved direction and their dated decisions.
