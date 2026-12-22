@@ -438,6 +438,7 @@ Read by task, not the whole list.
   - [Symbol identity guard (reuse, renames, multipliers) and the dead-leg check of lab.xfund v1 (2026-12-22)](docs/reviews/identity_guard_20261222.md)
   - [Who pays Kraken's perp longs? Positioning against funding, Kraken analytics 2026-01..09 (2026-12-22)](docs/reviews/kraken_who_pays_20261222.md)
   - [Truth math: effective number of trials, in-sample to new-data shrinkage (beta 0.18 for carry), forecast calibration (2026-12-22)](docs/reviews/truth_math_20261222.md)
+  - [Static vs dynamic strategy: the owner's idea restated in technical terms, with how market makers earn (2026-12-22, French)](docs/reviews/dynamic_strategy_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
