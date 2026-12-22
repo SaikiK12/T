@@ -89,8 +89,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (277)
+## Other registered rounds (done, registered or planned) (278)
 
+- **[e_tsmom_long](e_tsmom_long/)** R800, DONE CONFIRMED, 8 trials. Vol-targeted crypto time-series momentum (sign of trailing 20/60/120-day returns, long/flat blend) on 2013-2019 held-back history, BTC/ETH/18 coins, spot ([PREREG](e_tsmom_long/PREREG.md), [FINDINGS](e_tsmom_long/FINDINGS.md))
 - **[d_weekday_vol_v1](d_weekday_vol_v1/)** R755, DONE PARTIAL, 2 trials. M1053 (rank 1 of the Track D campaign-1 summary): the Deribit BTC/ETH one-day ATM straddle on D 2024-11-21..2026-11-29 (R751's measurement imported unchanged: IV from trades D 08:00-10:00 within 2% of index, premium 0.7979*IV*sqrt(22/8760), move |ln P(D+1 08:00)/P(D 10:00)| on Binance 1h, cost = R751's measured half-spread + 3 bp taker a leg), T1 short on Saturdays, T2 long on Sundays; day = mean over coins; PASS if 2x and 3x net > 0, 2x t >= 2 plain and stationary bootstrap, 1x net > 0 without the largest day, 2x net > 0 in both halves, at the weekday's own spread and against Deribit's delivery price; NULL if gross |t| < 1, FAIL if gross t <= -1; one run ([PREREG](d_weekday_vol_v1/PREREG.md), [FINDINGS](d_weekday_vol_v1/FINDINGS.md))
 - **[d_macro_release_fwd_v2](d_macro_release_fwd_v2/)** R754, REGISTERED PENDING, 0 trials. Exploratory forward monitor of R750 T1 (M1050), superseding R753 before its first event: R753's question, rule, window (32 CPI/NFP/FOMC releases 2027-01-08..2027-12-10), costs and read (2027-12-20, R750's trial_stats/decide and go_real at 2x) unchanged; new runner scripts/forward_d_macro_release_v2.py fixes the failure paths review v1 found in R753's frozen runner: a persistent non-404 or checksum error waits per event and turns the coin missing after the 7-day grace instead of stopping every later event; a missing .CHECKSUM waits inside the grace and is counted; a release absent from a later pre-release capture of its type and year is dropped (FOMC moved across a month, cancelled release); the read marker is written after the read is computed; run by .github/workflows/claude-d-macro-release-fwd.yml ([PREREG](d_macro_release_fwd_v2/PREREG.md))
 - **[d_macro_release_fwd](d_macro_release_fwd/)** R753, REGISTERED PENDING, 1 trial. Exploratory forward monitor of R750 T1 (M1050): after each scheduled US CPI, NFP or FOMC release with t0 in 2026-12-22..2027-12-10 (32 events: BLS schedule pages via Wayback 2026-12-13/14, Fed calendar), the first 15-minute move of BTC/ETH/SOL Binance USD-M perps traded in its own direction from the open of t0+16 to t0+256, R750's code imported unchanged, prices from data.binance.vision daily 1m zips; append-only ticket journal; one read on 2027-12-20 with R750's trial_stats/decide and go_real at 2x; a PASS buys a confirmatory lane, not money; run by .github/workflows/claude-d-macro-release-fwd.yml ([PREREG](d_macro_release_fwd/PREREG.md))
@@ -388,10 +389,9 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (2)
+## Unregistered folders (1)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
-- **[e_tsmom_long](e_tsmom_long/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
