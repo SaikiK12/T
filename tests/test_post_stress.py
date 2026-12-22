@@ -101,6 +101,13 @@ class Money(unittest.TestCase):
         self.assertAlmostEqual(s, math.log(ask / bid), places=12)      # the full relative spread
         self.assertTrue(math.isnan(ps.ar_spread(np.array([np.nan]))))
 
+    def test_apart_daily(self):
+        # one blowout trade held over engine days 2..4 (exit 5) booking +6 units: 2 units a day / (2 x 20) = 0.05
+        tr = [{"reason": "blowout", "entry_day": 2, "exit_day": 5, "price_pnl": 7.0, "funding_pnl": -1.0},
+              {"reason": "spread", "entry_day": 0, "exit_day": 3, "price_pnl": 1.0, "funding_pnl": 0.0}]
+        out = ps.apart_daily(tr, np.arange(7))
+        self.assertTrue(np.allclose(out, [0, 0, 0.05, 0.05, 0.05, 0, 0]))
+
     def test_eff_spread(self):
         # bar 1: buy 1 @ 100.02, sell 1 @ 99.98 -> 4 bp of the 100.00 mid; bar 2 buys only (skipped);
         # bar 3: buys 2 @ 100.01, sell 1 @ 99.99 -> 2 bp; the median of [4, 2] is 3 bp

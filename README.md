@@ -442,6 +442,7 @@ Read by task, not the whole list.
   - [Truth math: effective number of trials, in-sample to new-data shrinkage (beta 0.18 for carry), forecast calibration (2026-12-22)](docs/reviews/truth_math_20261222.md)
   - [Static vs dynamic strategy: the owner's idea restated in technical terms, with how market makers earn (2026-12-22, French)](docs/reviews/dynamic_strategy_20261222.md)
   - [Bayesian allocator: brick 4 of the adaptive meta-strategy, CVaR-constrained Kelly over the lab's published reads, decision calendar and e-process stop (2026-12-22, French)](docs/reviews/allocator_20261222.md)
+  - [After a crash: is there a days-to-weeks limits-to-arbitrage premium in perp carry? R861, NULL0 (2026-12-22, French summary)](docs/reviews/post_stress_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

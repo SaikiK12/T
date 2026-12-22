@@ -7,7 +7,8 @@ Inputs (read-only pool; every parquet is read with a pyarrow filter 2021-01-01 <
   docs/reviews/vault_hazard_20261222/events.csv.
 Outputs: data/post_stress_20261222/*.csv and summary.json.
 
-usage: python scripts/post_stress.py run      (about 10-20 minutes, one thread)
+usage: python scripts/post_stress.py run      (about 5 minutes, one thread)
+       python scripts/post_stress.py power    (forward power from summary.json, lab.power)
 """
 import gzip
 import json
@@ -154,6 +155,18 @@ def on_days(stress, days, n):
     for s in stress:
         on |= (days >= s + pd.Timedelta(days=1)) & (days <= s + pd.Timedelta(days=n))
     return on
+
+
+def apart_daily(trades, days, slots=K, reasons=("blowout", "identity")):
+    """Booked P&L (price + funding) of the trades that exit on `reasons`, spread evenly over their held intervals
+    (engine days entry..exit-1), per unit of two-leg capital, as an array over engine days `days`. lab.xfund_v2 reports
+    such exits apart "so a result cannot rest on them"; net minus this is the ex-blowout book."""
+    out = np.zeros(int(max(days)) + 2)
+    for t in trades:
+        if t.get("reason") in reasons and t.get("exit_day") is not None and t["exit_day"] > t["entry_day"]:
+            n = t["exit_day"] - t["entry_day"]
+            out[t["entry_day"]: t["exit_day"]] += (t["price_pnl"] + t["funding_pnl"]) / n
+    return out[np.asarray(days, int)] / (2.0 * slots)
 
 
 def book_net(gross, legs, mult, k, slots=K, cost=COST):
@@ -495,9 +508,11 @@ def run():
         for vname, on in variants:
             rows, trades = run_book(u, vset, on)
             mm = mtrade[rows.day.to_numpy()]
+            apart = apart_daily(trades, rows.day.to_numpy()) * 1e4
             for kk in (1, 2, 3):
                 rows[f"net_{kk}x"] = book_net(rows.gross, rows.legs, 1.0, kk) * 1e4
                 rows[f"net_m{kk}x"] = book_net(rows.gross, rows.legs, mm, kk) * 1e4
+                rows[f"net_m{kk}x_ex"] = rows[f"net_m{kk}x"] - apart
             rows["book"], rows["variant"] = bname, vname
             books.append(rows)
             trades_all[(bname, vname)] = trades
@@ -505,6 +520,14 @@ def run():
     bk = pd.concat(books)
     bk.to_csv(OUT / "book_daily.csv", index=False)
     summary["books"] = book_stats(bk, stress, ev, normal, summary)
+    for (bn, vn), tr in trades_all.items():
+        if vn in ("always", "open30"):
+            pd.DataFrame(tr).to_csv(OUT / f"trades_{bn}_{vn}.csv", index=False)
+    summary["apart_trades"] = {f"{bn}_{vn}": [{k: t[k] for k in ("coin", "long", "short", "entry_day", "exit_day",
+                                                                 "reason", "price_pnl", "funding_pnl")}
+                                              for t in tr if t.get("reason") in ("blowout", "identity")
+                                              and abs(t["price_pnl"] + t["funding_pnl"]) > 0.5]
+                               for (bn, vn), tr in trades_all.items()}
     trd = pd.DataFrame(trades_all[("four", "open30")])
     trd = liq_check(trd, bars, u)
     trd.to_csv(OUT / "trades_open30.csv", index=False)
@@ -526,7 +549,8 @@ def book_stats(bk, stress, ev, normal, summary):
     res = {}
     for bname in ("four", "gate_hl"):
         a = bk[(bk.book == bname) & (bk.variant == "always")].set_index("date")
-        for c in ("net_1x", "net_2x", "net_3x", "net_m1x", "net_m2x", "net_m3x"):
+        for c in ("net_1x", "net_2x", "net_3x", "net_m1x", "net_m2x", "net_m3x", "net_m1x_ex", "net_m2x_ex",
+                  "net_m3x_ex"):
             m = align(a[c], ev)
             post = m.loc[:, 1:30]
             nm = float(a.loc[a.index.isin(normal), c].mean())
@@ -543,7 +567,8 @@ def book_stats(bk, stress, ev, normal, summary):
             onm = on_days(stress, o.index, n)
             # cluster: each ON day is assigned to the latest event start at or before it
             evi = np.searchsorted(np.array(ev, dtype="datetime64[ns]"), o.index.to_numpy(), side="right") - 1
-            for c in ("net_2x", "net_m2x", "net_m1x", "net_m3x", "net_1x", "net_3x"):
+            for c in ("net_2x", "net_m2x", "net_m1x", "net_m3x", "net_1x", "net_3x", "net_m1x_ex", "net_m2x_ex",
+                      "net_m3x_ex"):
                 x = o[c].to_numpy()
                 # an ON window's last interval and the exit day's costs belong to the window: count days ON or the
                 # first OFF day (the forced exit)
@@ -596,8 +621,35 @@ def liq_check(trd, bars, u):
     return trd
 
 
+def power_report():
+    """Power of a forward post-stress lane (lab.power): one value per event (its ON-window mean at 2x measured cost
+    minus the always-on normal-day mean), 2-4 events a year, read after 2 years; one-sided 5%. Reported for the
+    PREREG series (net_m2x) and with blowout exits set apart (net_m2x_ex)."""
+    from lab import power as pw
+    s = json.loads((OUT / "summary.json").read_text())
+    res = {}
+    for c in ("net_m2x", "net_m2x_ex"):
+        b = s["books"][f"four_open30_{c}"]
+        nm = s["books"][f"four_always_{c}"]["normal_mean"]
+        x = np.array(b["event_means"]) - nm
+        sd = float(np.std(x, ddof=1))
+        prem = s["books"][f"four_always_{c}"]["premium"]
+        out = {"event_excess_sd": sd, "observed_excess": float(x.mean()), "always_on_premium": prem}
+        for rate in (2, 3, 4):
+            n = 2 * rate
+            out[f"{rate}_per_year"] = {
+                "n_events_2y": n, "mde_80": pw.mde(sd, n), "power_at_observed": pw.power(max(x.mean(), 0.0), sd, n),
+                "power_at_always_on_premium": pw.power(max(prem, 0.0), sd, n),
+                "events_for_80_at_always_on_premium": pw.sample_size(prem, sd) if prem > 0 else None}
+        res[c] = out
+    print(json.dumps(res, indent=1))
+    return res
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "run":
         run()
+    elif len(sys.argv) > 1 and sys.argv[1] == "power":
+        power_report()
     else:
         print(__doc__)
