@@ -96,6 +96,28 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
   - With R700 and R701, the lab's microstructure routes from a retail seat are closed: a resting quote at the touch
     is filled when the price is about to move against it.
 
+- **Carry money accounting audited** ([carry audit](carry_audit_20261222.md)).
+  - A clean-room rebuild matches `lab.xfund` to 1e-16 per leg-day, so the interval and notional flags of the other
+    session's critic are not bugs.
+  - For a real stake that holds fixed quantities, R510's 3.97 bp/day is about **3.3–3.6**: −0.45 bp/day without
+    daily re-basing, which itself would cost about 0.63; and −0.07 for the 01:18 decision time.
+
+## 1c. What the evidence supports for a stake now (information, not an order; the formal mapping is the other session's `december_decision_20261125.md`)
+
+Every number is per day, in bp of the stake. Cash is 1.13 and the stake's bar is 1.52.
+
+| Piece | Expected | Evidence | Main risk | Owner check |
+|---|---|---|---|---|
+| Kraken long / Hyperliquid short carry | about 3.3–3.6 if the gap holds. Its history fell from 12 (January) to 3–4 (July–October) | R510: 30 forward days, gate PASS, adjusted by the carry audit | Kraken's discount disappears; a thin coin doubles and liquidates a short leg | Kraken EEA derivatives access; leverage. The AMF caps retail crypto perps at 10x on a PCCA platform, 2x otherwise |
+| Yield on margin | +0.58 on a 2k€ stake (Kraken 4.25% on the Kraken half); +0.95 above $10k (Hyperliquid portfolio margin 2.7% on the other half) | Terms PARTLY verified ([EEA yield](eea_yield_20261222.md)) | Counterparty; the yield stops counting as collateral | Does Kraken Auto Earn USDC back futures while earning? |
+| House vault (LLP or HLP) at most 20% of the stake per venue | about 1.9 on the vault part (0.7–0.9 over cash) | Repro + measured drain hazard ([vault hazard](vault_hazard_20261222.md)) | A drain: 1-in-20-year loss 8.9% (6–36%); 1-in-100-year loss the whole deposit | Access and lock terms. HLP shares venue risk with the carry's Hyperliquid leg; LLP does not |
+
+As a rough sum for a 2k€ stake (80% carry, 20% LLP): about 2.6 + 0.5 + 0.4 ≈ 3.5 bp/day, or about 12–13% a year
+(about 250 € a year, against about 80 € for cash).
+- This is in-sample and early-forward arithmetic, not a forecast.
+- The carry part rests on 30 forward days and a shrinking gap. R509's look 1 (about 2027-02-17) and the 180-day
+  looks decide.
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
