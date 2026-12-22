@@ -69,6 +69,11 @@ class CostAndOverfit(unittest.TestCase):
         # best in sample is x, last of 3 out of sample: w = 1/4, logit = ln(1/3) = -1.0986
         self.assertAlmostEqual(r["tables_detail"][0]["logit"], math.log(1 / 3), places=3)
 
+    def test_ev_per_week(self):
+        # 20,000 EUR x 3% x 0.8 / 1 week = 480 EUR a year per week of work
+        self.assertAlmostEqual(p.ev_per_week(3.0, 0.8, 1), 480.0)
+        self.assertAlmostEqual(p.ev_per_week(4.0, 0.35, 2), 140.0)
+
     def test_required_gross(self):
         # 11 bp round trip + 1.52 bp/day x 1 day = 12.52 bp; x 30 days = 11 + 45.6 = 56.6 bp
         self.assertAlmostEqual(p.required_gross_bp(11, 1), 12.52)

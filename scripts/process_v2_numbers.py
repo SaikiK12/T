@@ -277,10 +277,10 @@ def cost_killed(cells):
 # Campaign-1 lanes, gross against cost, read from their FINDINGS (file:line). Units as written there.
 CAMPAIGN1 = [
     {"round": "R600", "lane": "a_wfcarry_v1", "unit": "%/yr at 2x", "gross_sign": "+", "net_2x": -2.94,
-     "note": "lead cell: history +16.29, sealed -2.94 (excess -6.96)", "src": "experiments/a_wfcarry_v1/FINDINGS.md:28"},
+     "note": "lead cell: history +16.29, sealed -2.94 (excess -6.96)", "src": "experiments/a_wfcarry_v1/FINDINGS.md:26"},
     {"round": "R601", "lane": "a_cashbasis_v1", "unit": "%/yr", "gross_sign": "+", "net_1x": 6.29, "net_2x": 1.95,
      "net_3x": -2.40, "note": "lead cell sealed: positive at 1x, below T-bill at 2x",
-     "src": "experiments/a_cashbasis_v1/FINDINGS.md:39-43"},
+     "src": "experiments/a_cashbasis_v1/FINDINGS.md:38-43"},
     {"round": "R651", "lane": "b_etffix_v1", "unit": "bp/day", "gross": 1.4, "net_2x": -20.6,
      "src": "experiments/b_etffix_v1/FINDINGS.md:3-4"},
     {"round": "R650", "lane": "b_liqflow_v1", "unit": "bp/trade", "gross": -0.1, "cost_1x": 7.7, "net_2x": -15.49,
@@ -661,6 +661,48 @@ def cost_screen():
 
 
 # ---------------------------------------------------------------------------------------------------------------
+# Ranked bets: the arithmetic is code; the inputs are the reviewer's judgment, anchored on the base rates above
+# ---------------------------------------------------------------------------------------------------------------
+STAKE_EUR = 20000
+# (bet, tried before?, mechanism 1-5, net %/yr on the stake if real, P(real), data 1-5, cost 1-5 (5 = negligible),
+#  capacity at 2k-50k EUR 1-5, days to a decision, weeks of work)
+BETS = [
+    ("Collateral yield under carry and vault margin (edge family V1)", "never", 5, 3.0, 0.8, 4, 5, 5, 30, 1),
+    ("HLP/LLP house-vault deposit, tail-sized, e-process kill rule", "forward R446/R447", 4, 5.0, 0.45, 4, 5, 5, 120, 1),
+    ("LST discount passive quotes widened to more tokens and venues", "R553/R555", 4, 3.0, 0.4, 4, 4, 3, 120, 1),
+    ("Run the frozen R702 (zero-maker-fee hedged quotes) and R700", "frozen, not run", 3, 5.0, 0.15, 4, 4, 3, 30, 1),
+    ("Design-gap carry: new pooled forward lane over all pairs, e-process", "R507-R525 single pairs; R535 WEAK", 4,
+     4.0, 0.3, 5, 3, 4, 60, 2),
+    ("Deribit weekly put-write / covered call at fixed delta", "never as a book (P5 straddles NULL)", 4, 4.0, 0.25, 4,
+     3, 4, 720, 2),
+    ("Regime-gated carry (hold only when funding is high), one reserved batch", "partly (R600/R601 ungated)", 4, 3.0,
+     0.3, 4, 3, 4, 1, 2),
+    ("TradFi-linked perps against their underlying (R2)", "R451 forward", 3, 3.0, 0.2, 4, 3, 3, 180, 2),
+    ("Leveraged-token rebalance flows (scheduled, forced)", "never", 4, 1.5, 0.15, 2, 2, 3, 90, 2),
+    ("DEX liquidation keeper or backstop liquidity", "never", 4, 3.0, 0.1, 2, 3, 2, 90, 4),
+    ("Cross-exchange spot arbitrage with transfers", "never as a round", 3, 1.0, 0.1, 3, 2, 2, 30, 2),
+]
+
+
+def ev_per_week(net_pct, p_real, weeks, stake=STAKE_EUR):
+    """Expected EUR per year of net gain per week of work: stake x net x P(real) / weeks."""
+    return stake * net_pct / 100 * p_real / weeks
+
+
+def bets_section():
+    rows = []
+    for b in BETS:
+        name, tried, mech, net, pr, data, cost, cap, days, weeks = b
+        rows.append({"bet": name, "tried": tried, "mechanism": mech, "net_pct_yr_if_real": net, "p_real": pr,
+                     "data": data, "cost": cost, "capacity": cap, "days_to_decision": days, "weeks": weeks,
+                     "ev_eur_per_year_per_week": round(ev_per_week(net, pr, weeks))})
+    rows.sort(key=lambda r: -r["ev_eur_per_year_per_week"])
+    return {"stake_eur": STAKE_EUR, "rows": rows,
+            "excluded": ["Prediction markets: Polymarket is geo-blocked for French residents (capacity 0 for the "
+                         "owner); not verified in this unit"]}
+
+
+# ---------------------------------------------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------------------------------------------
 
@@ -684,9 +726,9 @@ def trials_section(root):
                             "hlz_bhy_t_2s_01_rank14": round(bhy_t(m, 14, 0.01, 2), 2)}
     named = [  # (label, t, days, source)
         ("book B one-shot holdout (R198/R216)", 2.7, 457, "docs/reviews/lane_scan_20261117.md:39-41"),
-        ("R600 lead cell, history 2x", 5.05, 2038, "experiments/a_wfcarry_v1/FINDINGS.md:28,31"),
-        ("R601 lead cell, history 2x", 6.81, 2038, "experiments/a_cashbasis_v1/FINDINGS.md:30"),
-        ("framework equal-weight 4 books, NW t", 10.2, 274, "docs/reviews/framework_20261123.md:24"),
+        ("R600 lead cell, history 2x", 5.05, 2038, "experiments/a_wfcarry_v1/FINDINGS.md:26"),
+        ("R601 lead cell, history 2x", 6.81, 2038, "experiments/a_cashbasis_v1/FINDINGS.md:29"),
+        ("framework equal-weight 4 books, NW t", 10.2, 274, "docs/reviews/framework_20261123.md:25"),
     ]
     haircuts = []
     for label, t, days, src in named:
@@ -811,6 +853,7 @@ def build(root=ROOT, with_git=True):
         "cost_screen": cost_screen(),
         "docs": doc_counts(root),
         "tool_usage": tool_usage(root),
+        "bets": bets_section(),
     }
     if with_git:
         out["effort"] = git_effort(root)

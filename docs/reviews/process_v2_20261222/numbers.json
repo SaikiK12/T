@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-12-22T00:35:49Z",
+  "generated_utc": "2026-12-22T00:46:36Z",
   "script": "scripts/process_v2_numbers.py",
   "inputs_sha256": {
    "registry/rounds.csv": "ab4cb658adbdb6e6143a5849a876bed47c0f2cc8cc6b9b5fba603e6c6d153894",
@@ -828,7 +828,7 @@
      "gross_sign": "+",
      "net_2x": -2.94,
      "note": "lead cell: history +16.29, sealed -2.94 (excess -6.96)",
-     "src": "experiments/a_wfcarry_v1/FINDINGS.md:28"
+     "src": "experiments/a_wfcarry_v1/FINDINGS.md:26"
     },
     {
      "round": "R601",
@@ -839,7 +839,7 @@
      "net_2x": 1.95,
      "net_3x": -2.4,
      "note": "lead cell sealed: positive at 1x, below T-bill at 2x",
-     "src": "experiments/a_cashbasis_v1/FINDINGS.md:39-43"
+     "src": "experiments/a_cashbasis_v1/FINDINGS.md:38-43"
     },
     {
      "round": "R651",
@@ -1073,7 +1073,7 @@
     "result": "R600 lead cell, history 2x",
     "t": 5.05,
     "days": 2038,
-    "src": "experiments/a_wfcarry_v1/FINDINGS.md:28,31",
+    "src": "experiments/a_wfcarry_v1/FINDINGS.md:26",
     "haircut_program_trials": 1.0,
     "sharpe_from_t": 2.14,
     "haircut_excluding_grid_mines_ge_100k": 0.532,
@@ -1084,7 +1084,7 @@
     "result": "R601 lead cell, history 2x",
     "t": 6.81,
     "days": 2038,
-    "src": "experiments/a_cashbasis_v1/FINDINGS.md:30",
+    "src": "experiments/a_cashbasis_v1/FINDINGS.md:29",
     "haircut_program_trials": 0.427,
     "sharpe_from_t": 2.88,
     "haircut_excluding_grid_mines_ge_100k": 0.256,
@@ -1095,7 +1095,7 @@
     "result": "framework equal-weight 4 books, NW t",
     "t": 10.2,
     "days": 274,
-    "src": "docs/reviews/framework_20261123.md:24",
+    "src": "docs/reviews/framework_20261123.md:25",
     "haircut_program_trials": 0.167,
     "sharpe_from_t": 11.77,
     "haircut_excluding_grid_mines_ge_100k": 0.107,
@@ -2227,9 +2227,9 @@
   "src": "taker 11 bp: campaign/UNIT_RULES.md section 5 (R701); bar: docs/reviews/yields_20261203.md"
  },
  "docs": {
-  "review_docs": 82,
-  "review_lines": 10360,
-  "docs_md_files": 404,
+  "review_docs": 83,
+  "review_lines": 10737,
+  "docs_md_files": 405,
   "experiments": 354,
   "findings_pages": 286
  },
@@ -2243,29 +2243,180 @@
   "block bootstrap": 38,
   "power / MDE": 185
  },
+ "bets": {
+  "stake_eur": 20000,
+  "rows": [
+   {
+    "bet": "Collateral yield under carry and vault margin (edge family V1)",
+    "tried": "never",
+    "mechanism": 5,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.8,
+    "data": 4,
+    "cost": 5,
+    "capacity": 5,
+    "days_to_decision": 30,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 480
+   },
+   {
+    "bet": "HLP/LLP house-vault deposit, tail-sized, e-process kill rule",
+    "tried": "forward R446/R447",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 5.0,
+    "p_real": 0.45,
+    "data": 4,
+    "cost": 5,
+    "capacity": 5,
+    "days_to_decision": 120,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 450
+   },
+   {
+    "bet": "LST discount passive quotes widened to more tokens and venues",
+    "tried": "R553/R555",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.4,
+    "data": 4,
+    "cost": 4,
+    "capacity": 3,
+    "days_to_decision": 120,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 240
+   },
+   {
+    "bet": "Run the frozen R702 (zero-maker-fee hedged quotes) and R700",
+    "tried": "frozen, not run",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 5.0,
+    "p_real": 0.15,
+    "data": 4,
+    "cost": 4,
+    "capacity": 3,
+    "days_to_decision": 30,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 150
+   },
+   {
+    "bet": "Design-gap carry: new pooled forward lane over all pairs, e-process",
+    "tried": "R507-R525 single pairs; R535 WEAK",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 4.0,
+    "p_real": 0.3,
+    "data": 5,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 60,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 120
+   },
+   {
+    "bet": "Deribit weekly put-write / covered call at fixed delta",
+    "tried": "never as a book (P5 straddles NULL)",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 4.0,
+    "p_real": 0.25,
+    "data": 4,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 720,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 100
+   },
+   {
+    "bet": "Regime-gated carry (hold only when funding is high), one reserved batch",
+    "tried": "partly (R600/R601 ungated)",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.3,
+    "data": 4,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 1,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 90
+   },
+   {
+    "bet": "TradFi-linked perps against their underlying (R2)",
+    "tried": "R451 forward",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.2,
+    "data": 4,
+    "cost": 3,
+    "capacity": 3,
+    "days_to_decision": 180,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 60
+   },
+   {
+    "bet": "Leveraged-token rebalance flows (scheduled, forced)",
+    "tried": "never",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 1.5,
+    "p_real": 0.15,
+    "data": 2,
+    "cost": 2,
+    "capacity": 3,
+    "days_to_decision": 90,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 22
+   },
+   {
+    "bet": "DEX liquidation keeper or backstop liquidity",
+    "tried": "never",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.1,
+    "data": 2,
+    "cost": 3,
+    "capacity": 2,
+    "days_to_decision": 90,
+    "weeks": 4,
+    "ev_eur_per_year_per_week": 15
+   },
+   {
+    "bet": "Cross-exchange spot arbitrage with transfers",
+    "tried": "never as a round",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 1.0,
+    "p_real": 0.1,
+    "data": 3,
+    "cost": 2,
+    "capacity": 2,
+    "days_to_decision": 30,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 10
+   }
+  ],
+  "excluded": [
+   "Prediction markets: Polymarket is geo-blocked for French residents (capacity 0 for the owner); not verified in this unit"
+  ]
+ },
  "effort": {
-  "commits_with_files": 2945,
+  "commits_with_files": 2946,
   "commits_by_dominant_class": {
    "forward_evidence": 1711,
-   "lanes_code_results": 806,
+   "lanes_code_results": 807,
    "reviews_docs": 392,
    "other": 36
   },
   "file_changes_by_class": {
    "forward_evidence": 15933,
-   "lanes_code_results": 9170,
-   "reviews_docs": 3054,
+   "lanes_code_results": 9172,
+   "reviews_docs": 3055,
    "other": 236
   },
   "non_bot_commits_by_dominant_class": {
-   "lanes_code_results": 797,
+   "lanes_code_results": 798,
    "reviews_docs": 392,
    "forward_evidence": 225,
    "other": 36
   },
   "non_bot_file_changes_by_class": {
-   "lanes_code_results": 8652,
-   "reviews_docs": 3054,
+   "lanes_code_results": 8654,
+   "reviews_docs": 3055,
    "forward_evidence": 2359,
    "other": 236
   },
@@ -2336,32 +2487,32 @@
    },
    "2026-12": {
     "commits": {
+     "lanes_code_results": 133,
      "reviews_docs": 107,
-     "lanes_code_results": 132,
      "forward_evidence": 750,
      "other": 3
     },
     "non_bot_commits": {
+     "lanes_code_results": 130,
      "reviews_docs": 107,
-     "lanes_code_results": 129,
      "other": 3,
      "forward_evidence": 3
     },
     "file_changes": {
-     "reviews_docs": 1058,
-     "lanes_code_results": 1366,
+     "reviews_docs": 1059,
+     "lanes_code_results": 1368,
      "forward_evidence": 6973,
      "other": 75
     },
     "non_bot_file_changes": {
-     "reviews_docs": 1058,
-     "lanes_code_results": 1100,
+     "reviews_docs": 1059,
+     "lanes_code_results": 1102,
      "other": 75,
      "forward_evidence": 24
     },
     "lines_added": {
-     "reviews_docs": 158644,
-     "lanes_code_results": 288222,
+     "reviews_docs": 161023,
+     "lanes_code_results": 289228,
      "forward_evidence": 148654,
      "other": 4229
     }
@@ -2372,7 +2523,7 @@
    "Claude": 1196,
    "Kylen Macc": 209,
    "SaikiK12": 90,
-   "Kiro Agent": 85,
+   "Kiro Agent": 86,
    "openhands": 2
   }
  }
