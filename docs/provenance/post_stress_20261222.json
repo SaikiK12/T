@@ -1,0 +1,140 @@
+{
+ "folder": "data/post_stress_20261222",
+ "source": "derived, no network: scripts/post_stress.py over read-only pool data (data/klines_1h BTCUSDT/ETHUSDT, data/allvenue_funding panel_funding_hourly + panel_bars_daily + binance/gate/hyperliquid/mexc bars and funding, data/tardis_free liquidations and bars100ms first-of-month days, data/vaults_20261222 llp_daily_returns + hlp_alltime, docs/reviews/vault_hazard_20261222/events.csv); every parquet read with t in [2021-01-01, 2026-10-01), vault rows <= 2026-11-10; 2020 never read",
+ "script": "scripts/post_stress.py",
+ "recorded_utc": "2026-12-22T23:36:05Z",
+ "excluded": [],
+ "files": 15,
+ "bytes": 3209475,
+ "combined_sha256": "7aae7e5a4620447f216114be577a5f4a8bfe55495d19f269644efe480770686c",
+ "subfolders": {
+  ".": {
+   "files": 15,
+   "bytes": 3209475
+  }
+ },
+ "hourly_coverage": {},
+ "coverage": {},
+ "file_hashes": [
+  {
+   "path": "book_daily.csv",
+   "bytes": 2113780,
+   "sha256": "33c268c30e14c3542ebce1cb9684872f3a66ee9398a53d03605511c34e796b3c"
+  },
+  {
+   "path": "daily_basis.csv",
+   "bytes": 196155,
+   "sha256": "6ef0f971af048e711d2fa6d1f9126475b01b16d1b73272024b824940f50c15b8"
+  },
+  {
+   "path": "daily_gaps.csv",
+   "bytes": 228918,
+   "sha256": "130dc3facb535ce31b0b1a1029d4c6e1432fa1b3adad74d1aed6ccc89e04fdeb"
+  },
+  {
+   "path": "eff_spread_fom.csv",
+   "bytes": 13390,
+   "sha256": "f89dc572e69ed28f41ffe603a8c84fa8975edd0bfaa31dd34ef510bb7eb93ca3"
+  },
+  {
+   "path": "event_profiles.csv",
+   "bytes": 56652,
+   "sha256": "cce9376e5a37043fcc1f039541654ff67788a05c8e9fe03a3ea12a04dfc8d4cc"
+  },
+  {
+   "path": "hlp_steps.csv",
+   "bytes": 10155,
+   "sha256": "757c211c1764b230f4e7da7b0e50aefaf419b270183fcc712a24e2036a936550"
+  },
+  {
+   "path": "liquidations_fom.csv",
+   "bytes": 6210,
+   "sha256": "dcbecc4b35a972999b1de15da7c9d0a19b78bd64ed6413ba75bd453e27e5a433"
+  },
+  {
+   "path": "spread_mult_ar.csv",
+   "bytes": 106274,
+   "sha256": "7e0ddf4995fa4a2306617c92cd9e114f9ea9da86aeff89eb4220b3d0277c0c96"
+  },
+  {
+   "path": "stress_days.csv",
+   "bytes": 5023,
+   "sha256": "26720c8eb7b3be57643c0b3ee3a7b6243d1b5e1f2fd3dd4854bae5c603057e40"
+  },
+  {
+   "path": "summary.json",
+   "bytes": 57265,
+   "sha256": "9d12df47c1c3d021f06d26b9036e05d4603ed0e3af5bc5ee6875f02b00f39aa3"
+  },
+  {
+   "path": "trades_four_always.csv",
+   "bytes": 125397,
+   "sha256": "926095b30e845baa3ed593546e2514f85eb33fc0ba16a5446a2c115c6da24c36"
+  },
+  {
+   "path": "trades_four_open30.csv",
+   "bytes": 75779,
+   "sha256": "858be0f939dc72a882b8db29f953b67ce76b3616b877e68d8374950e6d19b316"
+  },
+  {
+   "path": "trades_gate_hl_always.csv",
+   "bytes": 66248,
+   "sha256": "8ee603f076891d8876d5ef0b9773faad29d9f704518d78eb8b264b92fad02523"
+  },
+  {
+   "path": "trades_gate_hl_open30.csv",
+   "bytes": 31852,
+   "sha256": "5c6c48db25403e8977e8256e300b9a7507267e051774a1b0af3d404730f2d178"
+  },
+  {
+   "path": "trades_open30.csv",
+   "bytes": 116377,
+   "sha256": "e48afa9bca155dbd1aaa70e2c7403d0c66f30ea7fd9798423dbb88cc9024825c"
+  }
+ ],
+ "inputs": [
+  {
+   "path": "data/allvenue_funding/panel_funding_hourly.parquet",
+   "sha256": "3bfa6577b73de710b4b016108d2d13f0600d3b025dc97385eab4d1c4e541bfb3",
+   "bytes": 295745285
+  },
+  {
+   "path": "data/allvenue_funding/panel_bars_daily.parquet",
+   "sha256": "4c0c76f61c78d6b91bc8f0927af4441f7016ce723e728b87eec85083526c9540",
+   "bytes": 154488631
+  },
+  {
+   "path": "data/klines_1h/BTCUSDT.parquet",
+   "sha256": "106179b097819edfbf2f614c28dbe7e66dee27e286f71d7af9a98eee14f130f3",
+   "bytes": 4646094
+  },
+  {
+   "path": "data/klines_1h/ETHUSDT.parquet",
+   "sha256": "3ce4835159f1892257d3862d2ba31dc5230388534a9e4cbcec9a988bdb5eeddd",
+   "bytes": 4516610
+  },
+  {
+   "path": "data/vaults_20261222/llp_daily_returns.csv",
+   "sha256": "07b485a35bc304e80ec434e818f726aa05425dce61e33df732a13566d08d0e61",
+   "bytes": 23986
+  },
+  {
+   "path": "data/vaults_20261222/hlp_alltime.csv",
+   "sha256": "e990fae110fa3363a84ff894749d4ca093f470c1c95f45df3e5aaa34da20f774",
+   "bytes": 5340
+  },
+  {
+   "path": "docs/reviews/vault_hazard_20261222/events.csv",
+   "sha256": "90ff02d6281c77caed6bce54821c76717d48be28a232b40f8cb450e8e86ed95b",
+   "bytes": 9559
+  }
+ ],
+ "inputs_note": "plus per-symbol bars/funding parquet of binance, gate, hyperliquid, mexc (covered by docs/provenance/allvenue_funding.json) and Tardis files (data/tardis_free/manifest.json)",
+ "prereg": {
+  "path": "experiments/ps_poststress_v1/PREREG.md",
+  "sha256": "e03dbfe555e0fbec24a418a49d4faa1ef997a271652a64bed821050584460c5b"
+ },
+ "script_sha256": "3d2bbcfc0a9f688b0b24867c26b5317d1eda52b9eaa89aa76a4f7b3c4e67cb44",
+ "commit_at_run": "3eaf710d51f934c28a02ff89c09b270cd1659cf8",
+ "run": "OMP_NUM_THREADS=1 python scripts/post_stress.py run, 2026-12-22 23:28-23:36 UTC, from an empty cache"
+}
