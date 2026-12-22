@@ -152,6 +152,25 @@
 | Prévision écrite | P(réussite) 0,07 : une surcouche sur une règle déjà sélective rapporte rarement |
 | **Résultat (26-11, lu une fois)** | **ÉCHEC.** À 2x : −0,35 %/an face à la règle figée (t −0,97) ; à 1x −1,17 (t −3,4) ; à 3x +0,48 (t 1,27, non significatif). **Diagnostic, corrigé après le critique :** le modèle classe à peine les trades (AUC 0,53 dans ma reconstruction, 0,59 dans celle du critique ; relation en U par quintile). Les trades qu'il fait sauter gagnent encore +77 bp en moyenne à 2x, donc les sauter coûte du portage. Le modèle n'est pas « aveugle à la queue » ; il est trop faible pour qu'un filtre rapporte. Tout reste en échantillon pour la règle principale. Ce qui décide l'argent reste les lectures de décembre. (`experiments/carry_meta_v1/FINDINGS.md`) |
 
+## E. Tendance longue sur Bitcoin et Ether (R573 historique ; R574 papier)
+Petites pertes, rares gros gains : la première carte du livre de cette forme.
+
+| Champ | Valeur |
+|---|---|
+| Instruments | perps Bitcoin et Ether (Kraken `PF_XBTUSD`, `PF_ETHUSD` pour le papier) ; sans vente à découvert, les pièces elles-mêmes |
+| Signal | chaque jour à 00:00 UTC, par pièce : moyenne, sur 7, 14, 28 et 56 jours, de (variation du logarithme du prix ÷ (volatilité par jour × √jours)), chaque terme coupé à ±2. Volatilité : écart type des 30 derniers jours |
+| Position | signal × 10 % par an ÷ volatilité annuelle de la pièce ÷ √2 ; en moyenne 17 % du capital, au plus 80 % depuis 2020 ; long si positif, court si négatif. Pour de l'argent réel, plafonner à la moitié du capital (peu de différence sur le passé) |
+| Entrée, sortie | la position est refaite chaque jour une heure après le signal ; pas de stop : elle fond quand le mouvement s'arrête |
+| Coûts | 7 pb par ordre (5 de frais preneur, 2 d'écart et de taille, supposés) et le financement ; 19 fois le capital tourné par an |
+| Preuve hors échantillon (2011-2019, R573) | **10,3 pb par jour**, 1,66 % par mois de plus que détenir les pièces au même risque (t 2,54) (`experiments/big_trend_v1/FINDINGS.md`) |
+| Déjà vu (2020-09/2026, M590) | 3,6 pb par jour (Sharpe 0,94) ; **2,6 depuis 2022**, 2,2 depuis 2025 |
+| À attendre maintenant | 1,3 à 2,6 pb par jour, soit 0,26 à 0,52 € sur 2 000 € (la moitié du niveau depuis 2022, puis ce niveau ; choix prudent, pas une mesure), en plus du placement du capital libre |
+| Forme (2020-09/2026) | 49 % de jours positifs, asymétrie des mois +1,4, pire mois −4,1 %, meilleur +16,1 % (19 % du total) ; juin 2026 fait 80 % du gain depuis 2025 ; pire chute −13,9 % (mars 2024 à janvier 2026) ; jusqu'à 815 jours sans nouveau sommet |
+| Fragilité | depuis 2022, un jour de retard ramène 2,6 à 1,7 et une seule mise à jour par semaine à 1,2 : il faut le faire chaque jour |
+| Capacité | aucune limite à la taille du propriétaire |
+| État | papier du 2026-12-24 (R574), lectures le 2027-04-02 et le 2027-12-17 ; aucune mise |
+| Prochain test | dans une prop firm (PROP4, `docs/archive/PROP_FIRMS.md`) ; accord du propriétaire sur le critère « 55 % de jours gagnants », que cette forme ne peut presque jamais remplir |
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

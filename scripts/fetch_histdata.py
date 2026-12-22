@@ -1,4 +1,4 @@
-"""Free one-minute bid quotes from HistData.com (currencies, metals, twelve indices; New York clock with daylight saving, no volume), through
+"""Free one-minute bid quotes from HistData.com (currencies, metals, twelve indices; New York clock to 2018, then a server's clock on European summer time: see `local` in run_noise_area.py; no volume), through
 the site's own download form, one file at a time with a pause. A full year comes as one zip, the current year as one zip a month.
 
 usage: python scripts/fetch_histdata.py FOLDER SPXUSD 2023 2024 2025 2026/1 2026/2

@@ -11,6 +11,16 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L129 · 2026-12-22 · The formula chose the place, and a barrier must be read inside the day
+- **What happened.** The owner asked: which formula would draw this curve, and where else must it hold? The answer (a move pays its follower when days travel further than chance plus costs) said "not within the
+  day, but over weeks, on Bitcoin and Ether". Frozen on the years before 2020 it passed (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)): the first book here with small losses and rare large
+  gains that passes on unseen years.
+- **What surprised me.** (1) The lab's money gate asks for 55% of days up. A book of this shape has 49%, so it could be right for a hundred years and never be let through: the gate carries the taste for regularity
+  that the owner blamed on 2026-12-16. (2) Played on daily closes, a prop-firm ticket was passed 60 to 70 times in 100. With the lows and highs of each hour, the 5% a day kills most of them at full size: 21 in 100
+  see one reward. (3) Since 2022 one day of delay takes a third of the gain.
+- **What I do differently.** A rule with a barrier (daily loss, liquidation, stop) is played on the path inside the day, never on closes. A trend result gives its figure a day late and once a week.
+- **Changes** `CLAUDE.md` step 4 (one line).
+
 ## L128 · 2026-12-22 · A rule reproduced on its own years is not confirmed, and a free file can change its clock in the middle
 - **What happened.** The best-known same-day trend rule came back on free quotes: 0.94 with the authors' months, 14 years, t 3.4. On the 20 months after the paper it
   loses 3.3 bp a day, and on two markets nobody here had read it makes nothing in 16 years (R572, [FINDINGS](../experiments/noise_area_v1/FINDINGS.md)).

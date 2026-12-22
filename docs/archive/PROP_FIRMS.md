@@ -88,6 +88,22 @@ limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
   indices earned 4.7 bp a day until its paper and loses 3.3 since; on the DAX and FTSE it makes nothing ([FINDINGS](../../experiments/noise_area_v1/FINDINGS.md)). **So no ticket
   today: no confirmed edge fits the rules.** `replay` in the script plays a ticket with a book's own daily results, for the next candidate.
 
+**The first book that gives a ticket a reason (PROP4, M592, `scripts/measure_trend_ticket.py`, 2026-12-22):** R573's trend on Bitcoin and Ether, which passed on the years before 2020, played in FTMO's
+2-Step, Swing type, with the costs of its own page (0.065% of the volume a fill, 30% a year on what is held, long or short, leverage 1:1; 2 bp of spread and a step of 0.01 Bitcoin assumed). On 2020 to September 2026,
+all seen, the book keeps 2.8 bp a day there (1.5 since 2022) against 3.6 on a perp (2.6).
+- **The 5% a day is what kills, not the 10%.** Closed results never lose 4% in a day; the open result went to −5% or under on six days in 6.6 years, −19% in March 2020. At full size a ticket is mostly lost that way.
+- **At half size** (8% of the account in coins on average), 89 € for a 10K account (the Standard type's price; the Swing type's is assumed the same), 2,500 made-up lives of six years:
+
+  | What is left of the seen gain | A reward at least once | Median wait | Rewards, % of the account | Worth if all is paid | Worth if one reward in two is |
+  |---|---|---|---|---|---|
+  | all (days of 2020 on / of 2022 on) | 53 / 53% | 1.8 / 2.3 years | 7.8 / 6.1 | +736 / +571 € | +323 / +241 € |
+  | half | 35 / 39% | 1.9 / 2.3 | 3.7 / 3.6 | +309 / +301 € | +110 / +106 € |
+  | nothing | 20 / 26% | 1.9 / 2.2 | 1.5 / 2.0 | +78 / +130 € | −5 / +20 € |
+
+- A stop that closes everything for the day at −3% helps at full size and does little at half size. A larger ticket scales it: 540 € for 100K, the same odds, eleven times the sums.
+- **What this is not:** a yield. Two tickets in three are lost before any reward at half the edge, the wait is two years, and a tenth of the tickets makes more than half of the money. The best size was picked among
+  three on the same days. No ticket before the paper lane (R574) and the owner's word on the money gate.
+
 ## The page of 2026-10-20
 
 A subagent researched this on 2026-10-20. It did not touch the repository. It ran small stylized simulations in the

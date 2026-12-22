@@ -237,7 +237,12 @@
     rendements, +0,2 en seize ans, sous le cash. Pas de ticket de prop firm pour elle.
   - **La formule qui dit où suivre un mouvement peut payer ([dossier](methods/same_day_trend.md)) :** gain = ½ × (trajet total² − somme des petits
     pas²). Dans la journée, la crypto ne va pas assez loin pour payer ses frais ; sur une semaine et plus, Bitcoin et Ether oui, sur des années déjà lues
-    (CTREND1). Un test sur les années d'avant 2020 est prêt (R573).
+    (CTREND1).
+  - **Tendance d'une à huit semaines sur Bitcoin et Ether (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)) : RÉUSSI sur 2011-2019,** des années jamais
+    ouvertes ici : 10,3 pb par jour, et 1,66 % par mois de plus que détenir les pièces au même risque. Première stratégie du labo à petites pertes et rares gros
+    gains qui passe. **Mais le gain s'use : 2,6 pb par jour depuis 2022 (0,51 € sur 2 000 €), et juin 2026 fait 80 % du gain depuis 2025.** Sur papier dès le 24-12 (R574),
+    [fiche E](STRATEGY_BOOK.md). Le critère « 55 % de jours gagnants » du passage à l'argent réel l'écarte d'office : au propriétaire de dire s'il le garde pour cette forme.
+  - **Psychologie (PSY1) : fermée à demi.** Les porteurs en gain échangent plus, ceux en perte non : la vente « en V » du papier n'est pas là (M591).
   - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
     fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un
     mélange actions et cash de même risque.
@@ -851,6 +856,7 @@
 | 2027-04-20 / 04-21 | Second looks (PASS or FAIL) of R278, R279, R294 |
 | 2027-05-03 / 05-10 | Second looks of R390 and R440 |
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |
+| **2027-04-02** and 2027-12-17 | R574 `big_trend_fwd_v1`, the trend on Bitcoin and Ether on paper: `scripts/run_big_trend_fwd.py fetch`, then `look`. Each once; Kraken serves one year of funding ([PREREG](../experiments/big_trend_fwd_v1/PREREG.md)) |
 | **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5) |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
