@@ -224,6 +224,13 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **22-12-2026 (soir), trois demandes du propriétaire.** Chacune relue par un critique.
+  - **Une stratégie « dynamique » (DYN1) :** le nom est *politique adaptative* ; l'idée, reformulée en langage technique, la formule et les sources des grandes firmes sont dans [le dossier](methods/adaptive_policy.md).
+    Test sur 862 monnaies, 2022 à septembre 2026 : à l'heure et sur le prix, apprendre en continu bat la règle figée de 12,7 pb par jour au dernier prix échangé, de 1,5 seulement au prix moyen de l'heure ; financement compté, aucune avance établie.
+    À 5 pb de frais par côté, aucun livre horaire ne gagne. Sur le financement, écrit dans le contrat, la règle figée fait aussi bien.
+  - **Nos règles sont-elles trop strictes (RULE1) ?** Peu d'effets assez grands pour être vus ont été refusés ; le premier regard flatte (5 règles sur 9 restent au-dessus de zéro sur des données neuves) ; la barrière « 55 % de gagnants » juge la forme des gains, pas le gain.
+    Une règle de remplacement attend l'accord du propriétaire ([GATES_ADDENDA](GATES_ADDENDA.md)).
+  - **La vidéo d'orderflow (Reel 31) :** un seul gagnant montré ; la même idée sur neuf semaines jamais vues : −0,69 pb par trade (R559).
 - **22-12-2026 (midi), quatre réponses au propriétaire.** Chacune relue par un critique.
   - **« Arriver tôt » sur un contrat neuf ne paie pas (R570, [FINDINGS](../experiments/listing_young_v1/FINDINGS.md)) :** −0,38 pb par jour depuis
     2025, soit −0,08 € sur 2 000 €. L'écart de départ est large, mais il se referme avant d'avoir remboursé l'aller-retour. Ma phrase du

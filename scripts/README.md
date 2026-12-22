@@ -552,7 +552,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (202)
+## Tools and everything else (203)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -627,6 +627,7 @@ line is the first line of the script's own docstring.
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
 - [`lane_scan.py`](lane_scan.py): Cross-lane scan: every committed lane summary table normalized into one table of cells, to choose what to refine.
+- [`learnability.py`](learnability.py): Does a strategy that keeps learning beat one learned once? (DYN1, M600, 2026-12-22; read in docs/methods/adaptive_policy.md).
 - [`lighter_table.py`](lighter_table.py): qx spread symbol table with a Lighter column, for the Lighter carry lane (docs/VENUE_STRUCTURE.md, plan item 4).
 - [`linstart_events.py`](linstart_events.py): Linear-vesting start events for linstart_v1 (R485, M538) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py) and OKX's public swap list.
 - [`lockcarry_rule.py`](lockcarry_rule.py): lockcarry_fwd (R405) rule: the locked cash-and-carry of R335 priced on Deribit's live books.

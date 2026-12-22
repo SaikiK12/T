@@ -266,9 +266,9 @@ not to add process.
     [the dossier](docs/methods/adaptive_policy.md), DYN1, L136). It has three parts, each written in the PREREG with its number:
     - **the understanding:** who must pay, when and by which rule. It gives the mean of the edge, and nothing replaces it;
     - **the belief:** what is updated, on which observation, how fast it forgets. L = B·H·(τ/s)²/ln 2 says how much of the moving part can
-      be known (a guide, not a gate: fitted on the years before, it did not tell the case where learning helped from the one where it did not). A carry learns from the payment, which is nearly noiseless, not from its
+      be known (a guide, not a gate: it did not tell in advance where learning would help, and an edge that can be known may need no learning). A carry learns from the payment, which is nearly noiseless, not from its
       profit and loss; a price rule learns from the whole bill (price, funding), never from the price alone;
-    - **the cost:** the gain per unit traded against the fee per unit traded, before any other statistic.
+    - **the cost:** the gain per unit traded against the fee per unit traded, before any other statistic, at three fills (the last trade, the next one, the average of the next bar): DYN1's gap went from +12.7 to +1.5 bp with the fill.
     An idea the owner says in everyday words is first restated in the technical language, each term beside their own words, before it is tested.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))

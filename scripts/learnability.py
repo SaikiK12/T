@@ -315,11 +315,9 @@ def fees(cache, fill, total):
     start = int(np.flatnonzero(here.sum(0) >= 30)[0])
     X = np.array([ranks(np.where(here, np.take_along_axis(x, who, 0), np.nan)) for x in signals(c, v, fund, 1).values()])
     cut, days = CUT * 24, (T - 3 - CUT * 24) // 24
-    pay = np.nan_to_num(np.roll(fund, -2, 1))                                       # held through the settlement that ends hour t + 2
+    pay = np.nan_to_num(np.roll(fund, -2 if fill == "skip" else -1, 1))            # the settlement crossed: end of hour t + 1, or of t + 2 when the order waits for the next close
     price = {"close": c, "skip": np.roll(c, -1, 1), "average": np.roll(f, -1, 1)}[fill]
     lag = 0 if fill == "close" else 1
-    if not lag:
-        pay = np.nan_to_num(np.roll(fund, -1, 1))
     for lab, y in ((fill, np.roll(price, -1, 1) / price),):
         full = np.nan_to_num(np.clip(y - 1, -.9, 3))
         z = np.where(here, np.take_along_axis(full - pay * total, who, 0), 0).astype(float)
