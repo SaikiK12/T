@@ -1,0 +1,527 @@
+"""Bayesian allocator report (brick 4 of the adaptive meta-strategy; lab/allocator.py). Information, not orders.
+
+Two commands:
+- `rates` (network, run by hand): EURUSD daily volatility from Yahoo EURUSD=X (lab.markets, history before
+  2026-10-01), ESTR from the ECB data portal and the Livret A rate from service-public.gouv.fr ->
+  research/allocator/external_rates.json. Not run by the workflow.
+- `run` (offline): reads research/allocator/population.csv, the committed in-sample series it names, the review CSVs
+  and external_rates.json, then writes research/allocator/<YYYY-MM-DD>.md (at most 90 lines, French summary first)
+  and research/allocator/allocation.json.
+
+Inputs are published reads only. The forward journals of R509, R446/R447 and R620 are never opened; in-sample series
+are cut before their venues' reserved periods (research/discovery/radar/denylist.csv). The owner's real P&L ledger
+(--ledger) must live outside the repository; only the decision word (CONTINUE/STOP) and the e-value are written.
+
+usage: python scripts/allocate.py run [--stake EUR ...] [--owner-checks path.json] [--ledger path] [--S 20000]
+       python scripts/allocate.py rates
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as dt
+import hashlib
+import html
+import json
+import math
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from lab import allocator as al  # noqa: E402
+from lab import gate, liquidation, tbill  # noqa: E402
+
+OUT = ROOT / "research" / "allocator"
+POP = OUT / "population.csv"
+RATES = OUT / "external_rates.json"
+CHECKS_EXAMPLE = OUT / "owner_checks.example.json"
+SEED = 20261222
+STAKES = (2000.0, 50000.0)
+STAKE_BAR_BP = 1.52          # docs/reviews/yields_20261203.md:14
+LAB_HURDLE_BP = 1.13         # docs/reviews/yields_20261203.md:8
+TBILL_DISCOUNT = 4.34        # lab/tbill.py:11 (2026-12-21)
+FLAT_TAX = 0.314             # docs/archive/december_decision_20261125.md:20
+ADJ_STAKE = 0.446 + 0.067    # docs/reviews/carry_audit_20261222.md:69 and :68 (fixed quantity, 01:18 decisions)
+R510_NET, R510_DAYS = 3.97, 30   # experiments/xfund_eea_fast/FINDINGS.md:19
+R509_SD = 18.0               # docs/reviews/pending_power_20261222/next_looks.csv:2 (pre-freeze sd)
+CRASH_CARRY_BP = 22.71       # docs/reviews/vaults_repro_20261222/crash_days.csv:4 (A4 12-pair book, 2025-10-11)
+CRASH_LLP_BP = 534.84        # docs/reviews/vaults_repro_20261222/crash_days.csv:4
+STRESS_DAYS = (dt.date(2026, 11, 19) - dt.date(2023, 6, 1)).days + 1   # docs/archive/stake_dhl_20261123.md:16
+BASKET = {"down": 0.242, "up": 0.209}                                    # docs/archive/stake_dhl_20261123.md:19
+CRASH_WICK = 0.438   # Kraken mark low on 2025-10-10, mean over R509's 126 coins (docs/archive/stake_dhl_20261123.md:205-206)
+ORDERLY_RT_BP = 42.0          # round trip per coin (experiments/a_orderly_clamp_fwd/PREREG.md:47-50)
+ORDERLY_READ_COST = 0.467     # the round trip over the 90-day look (history_orderly_extended.json cost_bp_day)
+ORDERLY_SE90 = 0.204          # se of the 90-day mean (experiments/a_orderly_clamp_fwd/PREREG.md:185)
+DEX_VENUE = (4, 86.81793327122467)   # docs/reviews/vault_hazard_20261222/hazard.csv:8 (events, venue-years)
+DEX_SEV = [0.0, 0.0, 0.95, 1.0]      # docs/reviews/vault_hazard_20261222/severity.csv:4
+DRAIN = (7, 58.207164391461966)      # docs/reviews/vault_hazard_20261222/hazard.csv:2
+DRAIN_SEV = [0.0, 0.017, 0.053, 0.063, 0.088, 0.089, 0.362]   # docs/reviews/vault_hazard_20261222/severity.csv:2
+CEX_VENUE = (4, 4 / 0.015)   # docs/archive/december_decision_20261125.md:218-219: 4 failures, ~1.5% a venue-year
+CEX_SEV = [0.25]             # the same lines: nominal recovery near 75%
+HAZ_LOHI = {"dex": (0.015737743865445013, 0.10543350528791563), "drain": (0.0564417752735705, 0.2258848019808491),
+            "cex": (0.008, 0.027)}   # hazard.csv:8, hazard.csv:2 (Garwood 90%), december_decision_20261125.md:219
+LEVER_GRID = (1.0, 1.25, 1.5, 2.0, 3.0, 5.0)
+CHECKS = {"kraken_eea_derivatives_access": "CARRY_KHL", "leverage_cap_10x_pcca": "CARRY_KHL",
+          "money_losable_half_at_once": "CARRY_KHL", "kraken_auto_earn_accrues_while_posted": "MARGIN_YIELD_KRAKEN",
+          "hl_pm_idle_usdc_earns_as_margin": "MARGIN_YIELD_HL", "lighter_llp_deposit_access": "VAULT_LLP",
+          "hlp_deposit_access": "VAULT_HLP", "orderly_extended_access_france": "ORDERLY_CLAMP"}
+
+
+# ---- inputs --------------------------------------------------------------------------------------------------------
+
+def load_population():
+    with open(POP, newline="") as f:
+        return {r["id"]: r for r in csv.DictReader(f)}
+
+
+def fnum(x):
+    return float(x) if x not in (None, "", "-") else None
+
+
+def series_carry():
+    d = pd.read_csv(ROOT / "experiments/xfund_eea_v1/results/daily.csv", parse_dates=["date"])
+    d = d[d.date < "2026-10-01"]            # Kraken and Hyperliquid reserved from 2026-10-01 (denylist.csv:2, :7)
+    return d.net_1x.to_numpy() / al.BP
+
+
+def series_llp():
+    d = pd.read_csv(ROOT / "experiments/dexvault_v1/results/gate0/llp_periods.csv", parse_dates=["day"])
+    d = d[(d.day >= "2026-01-01") & (d.day < "2026-11-11")]
+    return d["return"].to_numpy() / al.BP
+
+
+def series_hlp():
+    d = pd.read_csv(ROOT / "experiments/dexvault_v1/results/gate0/hlp_periods.csv", parse_dates=["day"])
+    d = d[(d.day >= "2026-01-01") & (d.day < "2026-11-11")]
+    out = []
+    for r, n in zip(d["return"], d["days"]):
+        k = max(1, int(round(n)))
+        out += [r / n / al.BP] * k        # a period's return spread over its days; blocks of 14 keep its variance
+    return np.array(out)
+
+
+def levbook_tail():
+    """Pareto tail index of single-coin daily adverse moves from R602's liquidation counts (B1, iso_daily, history,
+    1x cost): a leg at leverage L with the levbook's 1% maintenance is liquidated by a move of 1/L - 0.01."""
+    d = pd.read_csv(ROOT / "experiments/a_levbook_v1/results/leverage.csv")
+    d = d[(d.book == "B1") & (d.policy == "iso_daily") & (d.window == "history") & (d.cost_x == 1)]
+    d = d[d.variant != "sized"]
+    xs, fs = [], []
+    for _, r in d.iterrows():
+        L = float(r.variant)
+        xs.append(liquidation.flat_liq_move(1.0 / L, 0.01))
+        fs.append(r.liquidations / (r.days * r.held_mean * 2))
+    return al.tail_index(xs, fs), list(zip(xs, fs))
+
+
+def r510_gate():
+    """lab.gate.go_real() recomputed on R510's 30 published daily nets (fund - cost + price, bp of the book;
+    docs/reviews/december_reads/R510_look1_table.txt, window 2026-11-20..2026-12-19), not copied from FINDINGS."""
+    rows = []
+    for line in (ROOT / "docs/reviews/december_reads/R510_look1_table.txt").read_text().splitlines():
+        m = re.search(r"^(2026-\d\d-\d\d) .*fund\s+(-?[\d.]+) cost\s+(-?[\d.]+) price\s+(-?[\d.]+)", line)
+        if m and "2026-11-20" <= m.group(1) <= "2026-12-19":
+            rows.append((float(m.group(2)) - float(m.group(3)) + float(m.group(4))) * al.BP)
+    res = gate.go_real(rows)
+    return {"n": res["n"], "mean_bp": res["mean"] / al.BP, "hit": res["hit"], "worst_pct": 100 * res["worst"],
+            "pass": res["pass"]}
+
+
+def load_checks(path):
+    checks = {k: False for k in CHECKS}
+    if path:
+        given = json.loads(Path(path).read_text())
+        unknown = set(given) - set(checks)
+        if unknown:
+            raise SystemExit(f"unknown owner checks: {sorted(unknown)}")
+        checks.update({k: bool(v) for k, v in given.items()})
+    return checks
+
+
+def outside_repo(path):
+    p = Path(path).resolve()
+    if p == ROOT or ROOT in p.parents:
+        raise SystemExit("the ledger is personal data: keep it outside the repository")
+    return p
+
+
+# ---- model ---------------------------------------------------------------------------------------------------------
+
+def posteriors(pop, beta=None):
+    """{id: (m, v, prior_m, prior_v)} in bp/day of the capital given to the book at 1x."""
+    out = {}
+    for k in ("CARRY_KHL", "VAULT_LLP", "VAULT_HLP", "ORDERLY_CLAMP"):
+        r = pop[k]
+        b, lo, hi = (fnum(r["beta"]), fnum(r["beta_lo"]), fnum(r["beta_hi"]))
+        if beta is not None:
+            lo, hi, b = lo + beta - b, hi + beta - b, beta
+        m0, v0 = al.shrinkage_prior(fnum(r["is_effect"]), fnum(r["is_se"]), b, lo, hi, fnum(r["tau"]))
+        obs = [(fnum(r["fwd_mean"]), fnum(r["fwd_se"]))] if fnum(r["fwd_mean"]) is not None else []
+        m, v = al.normal_update(m0, v0, obs)
+        if k == "ORDERLY_CLAMP":       # gross per unit notional of one leg -> a year's net on capital at 1x (x 1/2)
+            m, v, m0, v0 = orderly_capital(m, v) + orderly_capital(m0, v0)
+        out[k] = (m, v, m0, v0)
+    return out
+
+
+def orderly_capital(m_gross, v_gross):
+    """R620's gross gap per unit notional of one leg -> net on capital at 1x over a one-year hold: (gross - round
+    trip / 365) x L/2 at L = 1 (experiments/a_orderly_clamp_fwd/PREREG.md:148). The prior shrinks the gross, not the
+    fixed cost, as R620's own outside view does (PREREG.md:213-214)."""
+    return (m_gross - ORDERLY_RT_BP / al.DAYS) / 2, v_gross / 4
+
+
+def orderly_gross(m_cap, v_cap):
+    return 2 * m_cap + ORDERLY_RT_BP / al.DAYS, 4 * v_cap
+
+
+def build(pop, post, checks, rates, stake_eur, hazard="central", yields=None):
+    """Books and shocks for one run. yields: None = from the owner checks; else a dict of overrides."""
+    alpha, _ = levbook_tail()
+    fx_last = rates["eurusd"]["last_close"]
+    y_k = yields["kraken"] if yields else checks["kraken_auto_earn_accrues_while_posted"]
+    y_h = yields["hl"] if yields else checks["hl_pm_idle_usdc_earns_as_margin"]
+    carry_yield = 0.0
+    if y_k:
+        carry_yield += 0.5 * fnum(pop["MARGIN_YIELD_KRAKEN"]["is_effect"]) / 100 / al.DAYS / al.BP
+    hl_yield = 0.5 * fnum(pop["MARGIN_YIELD_HL"]["is_effect"]) / 100 / al.DAYS / al.BP if y_h else 0.0
+    gate = {k: pop[k]["go_real_pass"] == "y" and all(checks[c] for c, row in CHECKS.items()
+                                                     if row == k and c != "leverage_cap_10x_pcca")
+            for k in ("CARRY_KHL", "VAULT_LLP", "VAULT_HLP", "ORDERLY_CLAMP")}
+    books = [
+        al.Book("CARRY_KHL", *post["CARRY_KHL"][:2], noise=series_carry(), noise_block=10, levered=True,
+                leverage_grid=LEVER_GRID, mm=(0.05, liquidation.hl_maintenance_rate(3)), venue_share=(0.5, 0.5),
+                liq_extra=(0.0023 + 0.0012) / 2, crash_bp=CRASH_CARRY_BP, yield_bp=carry_yield,
+                real_ok=gate["CARRY_KHL"]),
+        al.Book("VAULT_LLP", *post["VAULT_LLP"][:2], noise=series_llp(), noise_block=10,
+                crash_bp=CRASH_LLP_BP, real_ok=gate["VAULT_LLP"]),
+        al.Book("VAULT_HLP", *post["VAULT_HLP"][:2], noise=series_hlp(), noise_block=14, real_ok=gate["VAULT_HLP"]),
+        al.Book("ORDERLY_CLAMP", *post["ORDERLY_CLAMP"][:2], noise_sum_sd=al.ar1_sum_sd(0.996, 0.587, al.DAYS) / 2,
+                levered=True, leverage_grid=(1.0, 2.0, 3.0), mm=(0.05, 0.05), venue_share=(0.5, 0.5),
+                liq_extra=0.0021, crash_bp=CRASH_CARRY_BP, real_ok=gate["ORDERLY_CLAMP"]),
+    ]
+    def fixed(key):   # hazard low/high: the rate at its interval bound instead of a posterior draw
+        return None if hazard == "central" else HAZ_LOHI[key][0 if hazard == "low" else 1]
+    shocks = [
+        al.Shock("hyperliquid_failure", *DEX_VENUE, DEX_SEV, {"CARRY_KHL": 0.5, "VAULT_HLP": 1.0}, fixed("dex")),
+        al.Shock("kraken_failure", *CEX_VENUE, CEX_SEV, {"CARRY_KHL": 0.5}, fixed("cex")),
+        al.Shock("lighter_failure", *DEX_VENUE, DEX_SEV, {"VAULT_LLP": 1.0}, fixed("dex")),
+        al.Shock("orderly_failure", *DEX_VENUE, DEX_SEV, {"ORDERLY_CLAMP": 0.5}, fixed("dex")),
+        al.Shock("extended_failure", *DEX_VENUE, DEX_SEV, {"ORDERLY_CLAMP": 0.5}, fixed("dex")),
+        al.Shock("llp_drain", *DRAIN, DRAIN_SEV, {"VAULT_LLP": 1.0}, fixed("drain")),
+        al.Shock("hlp_drain", *DRAIN, DRAIN_SEV, {"VAULT_HLP": 1.0}, fixed("drain")),
+    ]
+    yrs = STRESS_DAYS / al.DAYS
+    crash = {"events": 1, "exposure_years": yrs}
+    if hazard != "central":
+        from scipy import stats
+        crash["rate"] = float(stats.gamma.ppf(0.05 if hazard == "low" else 0.95, 1.5, scale=1 / yrs))
+    basket = {"events": 1, "days": STRESS_DAYS, "alpha": alpha, **BASKET, "crash_down": CRASH_WICK,
+              "crash_up": BASKET["up"]}
+    usd_on_hl_needed = 2 * 10_000 / (fx_last * stake_eur)   # carry weight whose Hyperliquid half exceeds $10k
+    return books, shocks, crash, basket, hl_yield, usd_on_hl_needed
+
+
+def run_alloc(pop, post, checks, rates, stake_eur, gated, S, hazard="central", yields=None, cap=None, posts=None):
+    books, shocks, crash, basket, hl_yield, w_hl10k = build(pop, post, checks, rates, stake_eur, hazard, yields)
+    fx_sd = rates["eurusd"]["daily_sd"] * math.sqrt(rates["eurusd"]["days_per_year"])
+    base = al.scenario_base(books, shocks, crash, basket, S=S, seed=SEED, fx_sd_annual=fx_sd)
+    cash = al.DAYS * tbill.daily_from_discount(TBILL_DISCOUNT)
+    cap = cap or (10.0 if checks["leverage_cap_10x_pcca"] else 2.0)
+    kw = dict(c=0.10, venue_caps={"VAULT_LLP": 0.20, "VAULT_HLP": 0.20}, hl_cap=0.50,
+              hl_share={"CARRY_KHL": 0.5, "VAULT_HLP": 1.0}, gated=gated, leverage_cap=cap, posteriors=posts)
+    best = al.allocate(books, base, cash, **kw)
+    if hl_yield and best["w"][0] >= w_hl10k:     # the HL yield needs > $10k on the HL account
+        books[0].yield_bp += hl_yield
+        alt = al.allocate(books, base, cash, **kw)
+        if alt["w"][0] >= w_hl10k and alt["info"]["growth"] > best["info"]["growth"]:
+            best = alt
+    best["ids"] = [b.id for b in books]
+    best["cash"] = cash
+    best["base"] = base
+    return best
+
+
+def summarize(best, stake_eur, rates):
+    eur_cash = rates["eur_cash"]["livret_a_pct"] / 100
+    fr = al.fractional(best, best["cash"])
+    out = {}
+    for f, st in fr.items():
+        e = al.eur_stats(best["R"], st["w"], best["cash"], best["base"]["fx"], eur_cash)
+        excess = st["mean"] - best["cash"]
+        out[str(f)] = {"weights": {i: round(float(w), 4) for i, w in zip(best["ids"], st["w"])},
+                       "leverage": best["leverage"], "exp_bp_day": st["mean"] / al.DAYS / al.BP,
+                       "excess_bp_day": excess / al.DAYS / al.BP, "eur_yr": st["mean"] * stake_eur,
+                       "eur_yr_over_cash": excess * stake_eur, "cvar95_pct": 100 * st["cvar95"],
+                       "one_in_20_loss_pct": 100 * st["var95"], "p_loss20": st["p_loss20"],
+                       "eur_base": {"exp_eur_yr": e["mean"] * stake_eur, "cvar95_pct": 100 * e["cvar95"],
+                                    "one_in_20_loss_pct": 100 * e["var95"],
+                                    "exp_over_eur_cash_eur_yr": (e["mean"] - eur_cash) * stake_eur}}
+    return out
+
+
+def calendar(pop, post, checks, rates, S):
+    """Pre-committed decision calendar: each pending read's outcomes, probability and the paper allocation after."""
+    rows = []
+    m, v = post["CARRY_KHL"][:2]
+    # R509 look 1: 90-day NW t of net_book >= 2.5 (sd 18), FAIL if mean <= 0; its first 30 days are R510's
+    crit = 2.5 * R509_SD / math.sqrt(90)
+    outs = al.read_outcomes(m + ADJ_STAKE, v, 60, R509_SD, booked_sum=R510_NET * R510_DAYS, n_total=90,
+                            pass_mean=crit, fail_mean=0.0)
+    for name, (p, ex, se) in outs.items():
+        mm_, vv = al.normal_update(m, v, [(ex - ADJ_STAKE, se)])
+        rows.append(("2027-02-17", "R509 look 1 (90 d)", "CARRY_KHL", name, p, ex, {"CARRY_KHL": (mm_, vv)}))
+    # R446 gate 1 at 90 days, per vault: EARNED if 1x excess >= 3 points over the 4% hurdle and NW t >= 2
+    hurdle = 4.0 / 100 / al.DAYS / al.BP
+    for k, sd in (("VAULT_LLP", 8.0328), ("VAULT_HLP", 146.0907 / math.sqrt(14))):   # summary.csv:10 and :3
+        mk, vk = post[k][:2]
+        crit = hurdle + max(3.0 / 100 / al.DAYS / al.BP, 2.0 * sd / math.sqrt(90))
+        for name, (p, ex, se) in al.read_outcomes(mk, vk, 90, sd, pass_mean=crit, fail_mean=hurdle).items():
+            rows.append(("2027-02-08", f"R446 gate 1 (90 d), {k[6:]}", k, name, p, ex,
+                         {k: al.normal_update(mk, vk, [(ex, se)])}))
+    # R620 look 90: t >= 1.6449 at 1x cost (PREREG.md:144), se 0.204 per leg notional (PREREG.md:185); the read's
+    # net is the gross minus the round trip over 90 days, so the PASS bar on the gross is 1.6449 x 0.204 + 0.467
+    mg, vg = orderly_gross(*post["ORDERLY_CLAMP"][:2])
+    outs = al.read_outcomes(mg, vg, 90, ORDERLY_SE90 * math.sqrt(90),
+                            pass_mean=1.6449 * ORDERLY_SE90 + ORDERLY_READ_COST, fail_mean=None)
+    for name, (p, ex, se_) in outs.items():
+        label = "NULL" if name == "NOT YET" else name
+        rows.append(("2027-03-23", "R620 look 90", "ORDERLY_CLAMP", label, p, ex - ORDERLY_READ_COST,
+                     {"ORDERLY_CLAMP": orderly_capital(*al.normal_update(mg, vg, [(ex, se_)]))}))
+    res = []
+    for date, read, k, name, p, ex, upd in rows:
+        best = run_alloc(pop, post, checks, rates, STAKES[0], gated=False, S=S, posts=upd)
+        res.append({"date": date, "read": read, "row": k, "outcome": name, "prob": p, "read_mean_bp": ex,
+                    "posterior_m": upd[k][0], "posterior_s": math.sqrt(upd[k][1]),
+                    "paper_weights": {i: round(float(w), 4) for i, w in zip(best["ids"], best["w"])},
+                    "leverage": best["leverage"],
+                    "exp_bp_day": best["info"]["mean"] / al.DAYS / al.BP, "cvar95_pct": 100 * best["info"]["cvar95"]})
+    return res
+
+
+# ---- report --------------------------------------------------------------------------------------------------------
+
+def fmt_w(w, lev):
+    parts = [f"{k} {100 * v:.0f}%" + (f" @{lev[k]:g}x" if k in ("CARRY_KHL", "ORDERLY_CLAMP") and v > 0 else "")
+             for k, v in w.items() if v > 0.0005]
+    return ", ".join(parts) or "cash 100%"
+
+
+def run(args):
+    pop = load_population()
+    rates = json.loads(RATES.read_text())
+    checks = load_checks(args.owner_checks)
+    S = args.S
+    post = posteriors(pop)
+    cash_bp = tbill.daily_from_discount(TBILL_DISCOUNT) / al.BP
+    eur_cash_bp = rates["eur_cash"]["livret_a_pct"] / 100 / al.DAYS / al.BP
+    table = []
+    for k, (m, v, m0, v0) in post.items():
+        table.append({"id": k, "prior_m": m0, "prior_s": math.sqrt(v0), "m": m, "s": math.sqrt(v),
+                      "p_gt_cash": al.p_above(m, v, cash_bp), "p_gt_lab_hurdle": al.p_above(m, v, LAB_HURDLE_BP),
+                      "p_gt_bar": al.p_above(m, v, STAKE_BAR_BP)})
+    alpha, pts = levbook_tail()
+    now = {}
+    for stake in sorted(set(STAKES) | set(args.stake or [])):
+        paper = run_alloc(pop, post, checks, rates, stake, gated=False, S=S)
+        real = run_alloc(pop, post, checks, rates, stake, gated=True, S=S)
+        rck, lam = al.rck_weights(paper["R"], paper["cash"], ub=np.array([1, .2, .2, 1.0]))
+        now[str(int(stake))] = {"paper": summarize(paper, stake, rates), "real": summarize(real, stake, rates),
+                                "rck_weights": {i: round(float(w), 4) for i, w in zip(paper["ids"], rck)},
+                                "rck_lambda": lam}
+    sens = {}
+    for b in (0.18, 0.30, 0.50):
+        p2 = posteriors(pop, beta=b)
+        best = run_alloc(pop, p2, checks, rates, STAKES[0], gated=False, S=S)
+        sens[f"beta {b:.2f}"] = (best, {k: p2[k][0] for k in p2})
+    for hz in ("low", "high"):
+        sens[f"hazard {hz}"] = (run_alloc(pop, post, checks, rates, STAKES[0], gated=False, S=S, hazard=hz), None)
+    sens["leverage 1x (the mapping's rule)"] = (run_alloc(pop, post, checks, rates, STAKES[0], gated=False, S=S,
+                                                          cap=1.0), None)
+    owner = {}
+    done = {k: True for k in checks}
+    no_yield = {**done, "leverage_cap_10x_pcca": False, "kraken_auto_earn_accrues_while_posted": False,
+                "hl_pm_idle_usdc_earns_as_margin": False}
+    for label, ch, stake, cap in (("checks done, 1x (mapping), no yield", no_yield, 2000.0, 1.0),
+                                  ("checks done, 1x (mapping), Kraken Auto Earn accrues",
+                                   {**no_yield, "kraken_auto_earn_accrues_while_posted": True}, 2000.0, 1.0)):
+        owner[label] = summarize(run_alloc(pop, post, ch, rates, stake, gated=True, S=S, cap=cap), stake,
+                                 rates)["1.0"]
+    for label, ch, stake in (("checks done, cap 2x, no yield", no_yield, 2000.0),
+                             ("+ 10x cap (PCCA)", {**done, "kraken_auto_earn_accrues_while_posted": False,
+                                                   "hl_pm_idle_usdc_earns_as_margin": False}, 2000.0),
+                             ("+ Kraken Auto Earn accrues", {**done, "hl_pm_idle_usdc_earns_as_margin": False}, 2000.0),
+                             ("+ HL portfolio margin, 50k", done, 50000.0)):
+        best = run_alloc(pop, post, ch, rates, stake, gated=True, S=S)
+        owner[label] = summarize(best, stake, rates)["1.0"]
+    cal = calendar(pop, post, checks, rates, S)
+    stop = None
+    if args.ledger:
+        led = pd.read_csv(outside_repo(args.ledger))
+        stop = al.stop_rule(led["pnl"].to_numpy(float), float(args.ledger_stake or STAKES[0]),
+                            hurdle_bp=eur_cash_bp)
+    today = dt.date.today().isoformat()
+    js = {"generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "seed": SEED, "S": S,
+          "cash_bp_day": cash_bp, "eur_cash_bp_day": eur_cash_bp, "stake_bar_bp_day": STAKE_BAR_BP,
+          "owner_checks": checks, "r510_go_real": r510_gate(), "tail_index_levbook": alpha, "levbook_points": pts, "posterior": table,
+          "now": now, "calendar": cal,
+          "sensitivity": {k: {"weights": {i: round(float(w), 4) for i, w in zip(b["ids"], b["w"])},
+                              "leverage": b["leverage"], "exp_bp_day": b["info"]["mean"] / al.DAYS / al.BP,
+                              "cvar95_pct": 100 * b["info"]["cvar95"], "posterior_m": pm}
+                          for k, (b, pm) in sens.items()},
+          "owner_check_outcomes": owner, "stop_rule": stop}
+    (OUT / "allocation.json").write_text(json.dumps(js, indent=1, default=float) + "\n")
+    (OUT / f"{today}.md").write_text(report(js, today, rates))
+    print(f"wrote research/allocator/{today}.md and allocation.json")
+
+
+def report(js, today, rates):
+    P = {r["id"]: r for r in js["posterior"]}
+    n2, n50 = js["now"]["2000"], js["now"]["50000"]
+    c = P["CARRY_KHL"]
+    pk = n2["paper"]["1.0"]
+    L = [f"# Allocateur bayésien, sortie du {today} (information, pas des ordres)", "",
+         "## Résumé en français",
+         f"- **Argent réel maintenant : 100 % cash.** Seul CARRY_KHL a passé `lab.gate.go_real()` (R510), mais ses "
+         f"contrôles propriétaire sont en attente ({sum(js['owner_checks'].values())}/{len(js['owner_checks'])} faits). "
+         f"`go_real()` recalculé sur les 30 nets publiés : {'PASS' if js['r510_go_real']['pass'] else 'FAIL'} "
+         f"(moyenne {js['r510_go_real']['mean_bp']:.2f} pb, {100 * js['r510_go_real']['hit']:.0f} % de jours positifs, "
+         f"pire jour {js['r510_go_real']['worst_pct']:.2f} %).",
+         f"- **A posteriori, le carry Kraken + Hyperliquid vaut {c['m']:.2f} ± {c['s']:.2f} pb/jour** pour une mise "
+         f"réelle à 1x : P(> cash {js['cash_bp_day']:.2f}) = {c['p_gt_cash']:.2f}, P(> barre 1,52) = {c['p_gt_bar']:.2f}.",
+         f"- **Portefeuille papier (Kelly sous CVaR 10 %) :** {fmt_w(pk['weights'], pk['leverage'])} ; "
+         f"{pk['exp_bp_day']:.2f} pb/jour, {pk['eur_yr']:.0f} €/an sur 2 000 € ({pk['eur_yr_over_cash']:+.0f} € sur le "
+         f"T-bill), CVaR95 {pk['cvar95_pct']:.1f} %, perte 1 an sur 20 {pk['one_in_20_loss_pct']:.1f} %. "
+         f"Demi-Kelly : {fmt_w(n2['paper']['0.5']['weights'], pk['leverage'])}.",
+         f"- **En base euro**, le change EUR/USD ({100 * rates['eurusd']['annual_sd']:.1f} %/an) porte la CVaR du "
+         f"Kelly plein à {pk['eur_base']['cvar95_pct']:.1f} % ; le Livret A ({rates['eur_cash']['livret_a_pct']} %) "
+         "est le cash de référence en euros.",
+         "- **Vaults et Orderly : poids réel 0** tant que R446/R447 (2027-02-08) et R620 (2027-03-23) n'ont pas lu ; "
+         "le calendrier ci-dessous dit d'avance ce que chaque issue change.",
+         "- Le barème formel reste celui de `docs/archive/december_decision_20261125.md` ; les désaccords sont listés.", "",
+         "## Posterior (bp/day of the capital given to the book, at 1x; empirical-Bayes prior, then published reads)",
+         "| Book | Prior m ± s | Posterior m | s | P(mu > cash) | P(mu > 1.13) | P(mu > bar 1.52) |", "|---|---|---|---|---|---|---|"]
+    for r in js["posterior"]:
+        L.append(f"| {r['id']} | {r['prior_m']:.2f} ± {r['prior_s']:.2f} | {r['m']:.2f} | {r['s']:.2f} | "
+                 f"{r['p_gt_cash']:.2f} | {r['p_gt_lab_hurdle']:.2f} | {r['p_gt_bar']:.2f} |")
+    L += [f"Cash = 3-month bill {js['cash_bp_day']:.3f} bp/day (lab.tbill at 4.34% discount); EUR cash "
+          f"{js['eur_cash_bp_day']:.3f} (Livret A {rates['eur_cash']['livret_a_pct']}%). ORDERLY in capital units "
+          "(net x L/2 at L = 1).", "",
+          "## Allocation now (S = %d, seed %d; CVaR95 <= 10%%, P(loss >= 20%%) <= 5%%, vault venue <= 20%%, "
+          "Hyperliquid <= 50%%)" % (js["S"], js["seed"]),
+          "Losses are signed (negative = a gain in the bad tail). Paper = no gate, owner checks at their default.",
+          "| Stake | Kind | Kelly | Weights | bp/day | €/yr | € over bill | CVaR95 | 1-in-20 loss | EUR base: €/yr, CVaR95 |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    for stake, blk in (("2k", n2), ("50k", n50)):
+        for kind in ("real", "paper"):
+            for f, name in (("1.0", "full"), ("0.5", "1/2"), ("0.25", "1/4")):
+                s = blk[kind][f]
+                if kind == "real" and f != "1.0":
+                    continue
+                e = s["eur_base"]
+                L.append(f"| {stake} | {kind} | {name} | {fmt_w(s['weights'], s['leverage'])} | {s['exp_bp_day']:.2f} | "
+                         f"{s['eur_yr']:.0f} | {s['eur_yr_over_cash']:+.0f} | {s['cvar95_pct']:.1f}% | "
+                         f"{s['one_in_20_loss_pct']:.1f}% | {e['exp_eur_yr']:.0f}, {e['cvar95_pct']:.1f}% |")
+    L += [f"Cross-check, Busseti-Ryu-Boyd risk-constrained Kelly (lambda {n2['rck_lambda']:.1f}, 2k paper): "
+          f"{fmt_w(n2['rck_weights'], pk['leverage'])}.", "",
+          "## Decision calendar (pre-computed; paper allocation on 2k after each outcome)",
+          "| Date | Read | Outcome | P | Read mean | Posterior m ± s | Allocation after | bp/day |",
+          "|---|---|---|---|---|---|---|---|"]
+    for r in js["calendar"]:
+        L.append(f"| {r['date']} | {r['read']} | {r['outcome']} | {r['prob']:.2f} | {r['read_mean_bp']:.2f} | "
+                 f"{r['posterior_m']:.2f} ± {r['posterior_s']:.2f} | {fmt_w(r['paper_weights'], r['leverage'])} | "
+                 f"{r['exp_bp_day']:.2f} |")
+    L += ["R527-30 (~2026-12-25) reads the same Kraken + Hyperliquid book on overlapping days: no update (mapping "
+          "12-15 point 4). R509's 180-day look (~2027-05-18) follows a NOT YET; R620's look 180 follows its look 90.", "",
+          "## Sensitivity (2k, paper)", "| Case | Weights | bp/day | CVaR95 | CARRY_KHL m |", "|---|---|---|---|---|"]
+    for k, s in js["sensitivity"].items():
+        pm = s["posterior_m"]["CARRY_KHL"] if s["posterior_m"] else c["m"]
+        L.append(f"| {k} | {fmt_w(s['weights'], s['leverage'])} | {s['exp_bp_day']:.2f} | {s['cvar95_pct']:.1f}% | "
+                 f"{pm:.2f} |")
+    L += ["| Owner checks (real) | Weights | bp/day | CVaR95 | € over bill |", "|---|---|---|---|---|"]
+    for k, s in js["owner_check_outcomes"].items():
+        L.append(f"| {k} | {fmt_w(s['weights'], s['leverage'])} | {s['exp_bp_day']:.2f} | {s['cvar95_pct']:.1f}% | "
+                 f"{s['eur_yr_over_cash']:+.0f} |")
+    w50 = n50["paper"]["1.0"]["weights"]["CARRY_KHL"]
+    lev = pk["leverage"]["CARRY_KHL"]
+    L += ["", "## Against the money mapping (`docs/archive/december_decision_20261125.md`; the mapping rules)",
+          f"- Agree: real money today is 0 until the owner's Kraken EEA access is confirmed (§2 R510 row, 12-09 point 4); "
+          "Kraken + Hyperliquid only; vaults and R620 get no money on their reads alone.",
+          f"- {'DISAGREE' if lev > 1 else 'Agree'}: leverage {lev:g}x on the carry (mapping: 1x on both accounts, §3 as "
+          "tightened 2026-12-22).",
+          f"- DISAGREE on size: paper Kelly puts {100 * w50:.0f}% of 50k ({w50 * 50000:,.0f} €) in the carry; the mapping "
+          "caps stake 1 at min($2,000, €2,000) (12-15 point 3) and needs a forward edge >= 5%/yr after decay to scale (§1).",
+          f"- Level: the posterior mean {c['m']:.2f} is {'below' if c['m'] < STAKE_BAR_BP else 'above'} the 1.52 bar "
+          f"with P {c['p_gt_bar']:.2f}; the mapping prices stake 1 as a calibration (11-26c), the allocator sizes on "
+          "expected log growth over the bill net of tails. Compatible, different reasons.",
+          "- Stops: the allocator adds the e-process (STOP when 'mean excess <= 0' gains evidence) to the mapping's 25% "
+          "loss stop, R509's -3% kill switch and its two-month +0.5% rule; none replaces them."]
+    if js["stop_rule"]:
+        L.append(f"- Owner ledger: **{js['stop_rule']['decision']}** (e-value {js['stop_rule']['e_value']:.3g}).")
+    L.append("")
+    return "\n".join(L)
+
+
+# ---- rates (network) -----------------------------------------------------------------------------------------------
+
+def rates(_args):
+    from lab import markets
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    df = markets.fetch("EURUSD=X", start="2015-01-01", refresh=True)
+    local = df.index.tz_convert(df.attrs.get("tz") or "Europe/London").date
+    s = df["close"].copy()
+    s.index = pd.to_datetime(local)
+    hist = s[s.index < "2026-10-01"]
+    r = np.log(hist).diff().dropna()
+    r = r[r.index >= "2021-01-01"]
+    estr_url = "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=5&format=csvdata"
+    req = urllib.request.Request(estr_url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as f:
+        rows = list(csv.DictReader(f.read().decode().splitlines()))
+    estr = rows[-1]
+    la_url = "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365"
+    req = urllib.request.Request(la_url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=30) as f:
+        page = f.read()
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page.decode("utf-8", "ignore"))))
+    quote = re.search(r"Le taux d.int[ée]r[êe]t annuel du livret A est de ([0-9],[0-9]+) ?%", text)
+    checked = re.search(r"V[ée]rifi[ée] le ([0-9]{2} \w+ [0-9]{4})", text)
+    period = re.search(r"pour la p[ée]riode du (.{5,30}?20[0-9]{2} au .{5,30}?20[0-9]{2})", text)
+    out = {"fetched_utc": now,
+           "eurusd": {"source": "Yahoo EURUSD=X via lab.markets.fetch", "window": "2021-01-01..2026-09-30 (bar dates, "
+                      "exchange time zone)", "n_returns": int(len(r)), "daily_sd": float(r.std()),
+                      "days_per_year": 260, "annual_sd": float(r.std() * math.sqrt(260)),
+                      "last_close": float(s.iloc[-1]), "last_date": str(s.index[-1].date())},
+           "eur_cash": {"livret_a_pct": float(quote.group(1).replace(",", ".")), "livret_a_source": la_url,
+                        "livret_a_checked": checked.group(1) if checked else None,
+                        "livret_a_period": period.group(1) if period else None,
+                        "livret_a_page_sha256": hashlib.sha256(page).hexdigest(),
+                        "estr_pct": float(estr["OBS_VALUE"]), "estr_date": estr["TIME_PERIOD"], "estr_source": estr_url,
+                        "estr_after_flat_tax_pct": float(estr["OBS_VALUE"]) * (1 - FLAT_TAX), "flat_tax": FLAT_TAX}}
+    RATES.write_text(json.dumps(out, indent=1) + "\n")
+    print(json.dumps(out, indent=1))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    r = sub.add_parser("run")
+    r.add_argument("--stake", type=float, nargs="*", help="stake(s) in EUR; 2k and 50k are always reported")
+    r.add_argument("--owner-checks", help="JSON of owner checks (research/allocator/owner_checks.example.json)")
+    r.add_argument("--ledger", help="owner's daily P&L CSV (columns date,pnl in EUR), outside the repository")
+    r.add_argument("--ledger-stake", type=float, help="the real stake behind the ledger, EUR (default 2000)")
+    r.add_argument("--S", type=int, default=20_000)
+    r.set_defaults(fn=run)
+    sub.add_parser("rates").set_defaults(fn=rates)
+    args = ap.parse_args(argv)
+    args.fn(args)
+
+
+if __name__ == "__main__":
+    main()

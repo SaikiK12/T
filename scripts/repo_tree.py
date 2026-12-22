@@ -54,6 +54,7 @@ WHAT = {
     "docs/reviews": "dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)",
     "docs/provenance": "one provenance record per data folder",
     "research/intake": "every received source, card and reel transcript",
+    "research/allocator": "the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)",
     "research/discovery": "discovery notes",
     "research/datasets": "small tracked datasets",
     "research/fixtures": "test fixtures",

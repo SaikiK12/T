@@ -1,0 +1,10 @@
+{
+ "kraken_eea_derivatives_access": false,
+ "leverage_cap_10x_pcca": false,
+ "money_losable_half_at_once": false,
+ "kraken_auto_earn_accrues_while_posted": false,
+ "hl_pm_idle_usdc_earns_as_margin": false,
+ "lighter_llp_deposit_access": false,
+ "hlp_deposit_access": false,
+ "orderly_extended_access_france": false
+}

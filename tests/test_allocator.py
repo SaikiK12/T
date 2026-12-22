@@ -1,0 +1,233 @@
+"""Known-answer tests of lab/allocator.py (brick 4, the Bayesian allocator) and scripts/allocate.py's guards. Offline."""
+import math
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from lab import allocator as al  # noqa: E402
+
+import allocate  # noqa: E402
+
+
+class Posterior(unittest.TestCase):
+    def test_normal_normal_closed_form(self):
+        # prior N(1, 4), one observation 3 with se 2: precision 1/4 + 1/4 = 1/2, mean (1/4 + 3/4) / (1/2) = 2
+        m, v = al.normal_update(1.0, 4.0, [(3.0, 2.0)])
+        self.assertAlmostEqual(m, 2.0, places=12)
+        self.assertAlmostEqual(v, 2.0, places=12)
+        # two observations are one with the pooled precision
+        m2, v2 = al.normal_update(1.0, 4.0, [(3.0, 2.0), (3.0, 2.0)])
+        self.assertAlmostEqual(v2, 1 / (1 / 4 + 2 / 4), places=12)
+        self.assertAlmostEqual(m2, v2 * (1 / 4 + 6 / 4), places=12)
+
+    def test_shrinkage_prior_by_hand(self):
+        # IS 6.65 +- 0.9719, beta 0.158 [0.0485, 0.2814], tau 0.1038 (truth_math 'carry without R510')
+        m, v = al.shrinkage_prior(6.65, 0.9719, 0.15821, 0.04852, 0.28144, 0.10382)
+        sd_b = (0.28144 - 0.04852) / 3.92
+        self.assertAlmostEqual(m, 0.15821 * 6.65, places=10)
+        self.assertAlmostEqual(v, sd_b ** 2 * 6.65 ** 2 + 0.15821 ** 2 * 0.9719 ** 2 + (0.10382 * 6.65) ** 2, places=10)
+
+    def test_reproduces_truth_math_without_se_is(self):
+        # truth_math's posterior: prior variance (tau^2 + se_beta^2) IS^2, R510's raw 3.97 +- 3.97/2.96 -> 1.81 +- 0.68
+        m0, v0 = al.shrinkage_prior(6.65, 0.0, 0.15821, 0.04852, 0.28144, 0.10382)
+        m, v = al.normal_update(m0, v0, [(3.97, 3.97 / 2.96)])
+        self.assertAlmostEqual(m, 1.811, places=2)
+        self.assertAlmostEqual(math.sqrt(v), 0.685, places=2)
+
+    def test_read_outcomes_probabilities(self):
+        out = al.read_outcomes(1.0, 0.25, 90, 9.0, pass_mean=2.0, fail_mean=0.0)
+        self.assertAlmostEqual(sum(p for p, _, _ in out.values()), 1.0, places=9)
+        se = 9.0 / math.sqrt(90)
+        self.assertAlmostEqual(out["PASS"][2], se, places=12)
+        pred = math.sqrt(0.25 + se ** 2)
+        from scipy import stats
+        self.assertAlmostEqual(out["PASS"][0], stats.norm.sf(2.0, 1.0, pred), places=9)
+        self.assertGreater(out["PASS"][1], 2.0)     # truncated mean above the bar
+        self.assertLess(out["FAIL"][1], 0.0)
+
+
+class Units(unittest.TestCase):
+    def test_capital_per_notional(self):
+        self.assertEqual(al.capital_per_notional(1.0), 2.0)    # two legs at 1x: 2 of capital per unit notional
+        self.assertEqual(al.capital_per_notional(2.0), 1.0)
+        self.assertAlmostEqual(al.capital_per_notional(3.0, legs=2), 2 / 3)
+        with self.assertRaises(ValueError):
+            al.capital_per_notional(0.0)
+
+    def test_stake_return_net_times_L_over_2(self):
+        # R620: 1.62 bp/day per unit notional of one leg -> 0.81 at L = 1, 2.43 at L = 3 (PREREG.md:51)
+        self.assertAlmostEqual(al.stake_bp(1.62, 1.0), 0.81)
+        self.assertAlmostEqual(al.stake_bp(1.62, 3.0), 2.43)
+
+    def test_account_liquidation_move(self):
+        # one account short at L = 2 with 16.7% maintenance: (1 - 2 mm) / (2 + 2 mm)
+        mm = 1 / 6
+        self.assertAlmostEqual(al.account_liq_move(2.0, mm, -1), (1 - 2 * mm) / (2 + 2 * mm), places=12)
+        # long at L = 1 with 5%: (1 - 0.05) / (1 - 0.05) = 1, a 100% fall
+        self.assertAlmostEqual(al.account_liq_move(1.0, 0.05, +1), 1.0, places=12)
+
+
+def gaussian_matrix(mu, sd, S=200_000, seed=1):
+    rng = np.random.default_rng(seed)
+    return (mu + sd * rng.standard_normal(S))[:, None]
+
+
+class Kelly(unittest.TestCase):
+    def test_single_gaussian_recovers_mu_over_sigma2(self):
+        R = gaussian_matrix(0.01, 0.1)
+        w, info = al.kelly_cvar(R, 0.0, c=None, ub=np.array([10.0]), budget=None)
+        self.assertAlmostEqual(w[0], 0.01 / 0.1 ** 2, delta=0.1)     # 1.0 within Monte Carlo and O(sigma^2)
+
+    def test_binding_cvar_lowers_w_and_meets_c(self):
+        R = gaussian_matrix(0.01, 0.1)
+        w_free, _ = al.kelly_cvar(R, 0.0, c=None, ub=np.array([10.0]), budget=None)
+        w, info = al.kelly_cvar(R, 0.0, c=0.10, ub=np.array([10.0]), budget=None)
+        self.assertLess(w[0], w_free[0] - 0.2)
+        self.assertLessEqual(info["cvar95"], 0.10 + 1e-3)
+        # CVaR95 of w N(mu, sd^2) is w (sd phi(1.645) / 0.05 - mu): the bound gives w = 0.10 / 0.1963
+        self.assertAlmostEqual(w[0], 0.10 / (0.1 * 2.0627 - 0.01), delta=0.03)
+
+    def test_gating_gives_real_weight_zero(self):
+        rng = np.random.default_rng(3)
+        books = [al.Book("A", 5.0, 0.01, noise_sum_sd=10.0, real_ok=False),
+                 al.Book("B", 0.5, 0.01, noise_sum_sd=10.0, real_ok=True)]
+        base = al.scenario_base(books, [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}, S=5000, seed=5)
+        real = al.allocate(books, base, 0.04, gated=True)
+        paper = al.allocate(books, base, 0.04, gated=False)
+        self.assertEqual(real["w"][0], 0.0)
+        self.assertGreater(paper["w"][0], 0.1)
+        del rng
+
+    def test_venue_cap_holds(self):
+        books = [al.Book("VAULT", 8.0, 0.01, noise_sum_sd=20.0)]
+        base = al.scenario_base(books, [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}, S=5000, seed=6)
+        best = al.allocate(books, base, 0.04, c=None, venue_caps={"VAULT": 0.20})
+        self.assertLessEqual(best["w"][0], 0.20 + 1e-9)
+        self.assertGreater(best["w"][0], 0.19)
+
+    def test_hyperliquid_exposure_cap(self):
+        books = [al.Book("CARRY", 6.0, 0.01, noise_sum_sd=20.0), al.Book("HLP", 6.0, 0.01, noise_sum_sd=20.0)]
+        base = al.scenario_base(books, [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}, S=5000, seed=7)
+        best = al.allocate(books, base, 0.04, c=None, hl_cap=0.3, hl_share={"CARRY": 0.5, "HLP": 1.0})
+        self.assertLessEqual(0.5 * best["w"][0] + best["w"][1], 0.3 + 1e-6)
+
+    def test_fractional_kelly_scales(self):
+        books = [al.Book("A", 3.0, 0.01, noise_sum_sd=1500.0)]
+        base = al.scenario_base(books, [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}, S=4000, seed=8)
+        best = al.allocate(books, base, 0.04, c=0.10)
+        fr = al.fractional(best, 0.04)
+        self.assertAlmostEqual(fr[0.5]["w"][0], best["w"][0] / 2)
+        self.assertLess(fr[0.25]["cvar95"], fr[1.0]["cvar95"])
+
+
+class Shocks(unittest.TestCase):
+    def test_common_shock_raises_joint_tail(self):
+        books = [al.Book("CARRY", 2.0, 0.01, noise_sum_sd=5.0), al.Book("HLP", 2.0, 0.01, noise_sum_sd=5.0)]
+        crash = {"events": 0, "exposure_years": 10.0, "rate": 0.0}
+        basket = {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}
+        common = [al.Shock("hl", 4, 86.8, [0.95, 1.0], {"CARRY": 0.5, "HLP": 1.0}, rate=0.2)]
+        indep = [al.Shock("hl_a", 4, 86.8, [0.95, 1.0], {"CARRY": 0.5}, rate=0.2),
+                 al.Shock("hl_b", 4, 86.8, [0.95, 1.0], {"HLP": 1.0}, rate=0.2)]
+        out = []
+        for shocks in (common, indep):
+            base = al.scenario_base(books, shocks, crash, basket, S=40_000, seed=11)
+            R = np.column_stack([al.book_returns(b, base) for b in books])
+            both = ((R[:, 0] < -0.2) & (R[:, 1] < -0.5)).mean()
+            out.append((both, al.portfolio_stats(R, [0.5, 0.5], 0.0)["cvar95"]))
+        self.assertGreater(out[0][0], 5 * out[1][0])
+        self.assertGreater(out[0][1], out[1][1])
+
+    def test_gamma_poisson_mean_loss(self):
+        rng = np.random.default_rng(2)
+        loss, counts = al.gamma_poisson_losses(4, 86.8, [0.5], rng, 200_000, rate=0.1)
+        self.assertAlmostEqual(counts.mean(), 0.1, delta=0.003)
+        self.assertAlmostEqual(loss.mean(), 1 - math.exp(-0.1 * 0.5), delta=0.003)  # E[1 - 0.5^N], N ~ Poisson(0.1)
+
+    def test_leverage_raises_liquidation_loss(self):
+        b = al.Book("C", 0.0, 1e-12, noise_sum_sd=0.0, levered=True, mm=(0.05, 1 / 6))
+        base = al.scenario_base([b], [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 1, "days": 1268, "down": 0.242, "up": 0.209, "alpha": 3.0}, S=20_000, seed=4)
+        means = [al.book_returns(b, base, L).mean() for L in (1.0, 2.0, 3.0)]
+        self.assertGreater(means[0], means[1])
+        self.assertGreater(means[1], means[2])
+
+    def test_seed_reproducibility(self):
+        books = [al.Book("A", 1.0, 0.5, noise=np.arange(100.0), noise_block=7)]
+        args = ([al.Shock("v", 4, 86.8, [0.5, 1.0], {"A": 1.0})], {"events": 1, "exposure_years": 3.5},
+                {"events": 1, "days": 1268, "down": 0.242, "up": 0.209, "alpha": 3.0})
+        a = al.book_returns(books[0], al.scenario_base(books, *args, S=3000, seed=42))
+        b = al.book_returns(books[0], al.scenario_base(books, *args, S=3000, seed=42))
+        c = al.book_returns(books[0], al.scenario_base(books, *args, S=3000, seed=43))
+        np.testing.assert_array_equal(a, b)
+        self.assertFalse(np.array_equal(a, c))
+
+
+class StopRule(unittest.TestCase):
+    def test_losing_ledger_stops(self):
+        rng = np.random.default_rng(9)
+        pnl = 2000 * (-20e-4 + 10e-4 * rng.standard_normal(120))     # -20 bp a day on 2,000 EUR
+        res = al.stop_rule(pnl, 2000.0, drawdown_stop=10.0)            # drawdown stop off: the e-process decides
+        self.assertEqual(res["decision"], "STOP")
+        self.assertEqual(set(res), {"decision", "e_value"})
+
+    def test_winning_ledger_continues(self):
+        rng = np.random.default_rng(10)
+        pnl = 2000 * (5e-4 + 10e-4 * rng.standard_normal(120))
+        res = al.stop_rule(pnl, 2000.0)
+        self.assertEqual(res["decision"], "CONTINUE")
+        self.assertLess(res["e_value"], 1.0)
+
+    def test_drawdown_stop(self):
+        pnl = np.r_[np.zeros(10), -600.0, np.zeros(5)]    # one day takes 30% of a 2,000 stake
+        self.assertEqual(al.stop_rule(pnl, 2000.0)["decision"], "STOP")
+
+    def test_ledger_must_be_outside_repo(self):
+        with self.assertRaises(SystemExit):
+            allocate.outside_repo(ROOT / "research" / "allocator" / "ledger.csv")
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(allocate.outside_repo(Path(d) / "x.csv"), (Path(d) / "x.csv").resolve())
+
+
+class Population(unittest.TestCase):
+    def test_every_number_cites_a_source(self):
+        pop = allocate.load_population()
+        for k, r in pop.items():
+            if r["is_effect"]:
+                self.assertRegex(r["is_source"], r"[\w/.-]+:\d+|external_rates\.json", k)
+            if r["fwd_mean"]:
+                self.assertRegex(r["fwd_source"], r"[\w/.-]+:\d+", k)
+            if r["beta"] and r["family"] not in ("cash", "contract term"):
+                self.assertRegex(r["prior_source"], r"shrink_fits\.csv:\d+", k)
+
+    def test_carry_observation_is_adjusted(self):
+        r = allocate.load_population()["CARRY_KHL"]
+        self.assertAlmostEqual(float(r["fwd_mean"]), 3.97 - 0.446 - 0.067, places=3)
+        self.assertAlmostEqual(float(r["fwd_se"]), math.sqrt((3.97 / 2.96) ** 2 + (0.446 / 2.5) ** 2 +
+                                                             (0.067 / 3.6) ** 2), places=3)
+
+    def test_r510_gate_recomputed_from_the_published_table(self):
+        g = allocate.r510_gate()          # FINDINGS.md:34: pass (n 30, hit 0.67, worst day -0.24%)
+        self.assertTrue(g["pass"])
+        self.assertEqual(g["n"], 30)
+        self.assertAlmostEqual(g["hit"], 20 / 30)
+        self.assertAlmostEqual(g["mean_bp"], 3.97, delta=0.01)
+        self.assertAlmostEqual(g["worst_pct"], -0.237, delta=0.001)
+
+    def test_owner_checks_example_lists_every_check_false(self):
+        import json
+        ex = json.loads(allocate.CHECKS_EXAMPLE.read_text())
+        self.assertEqual(set(ex), set(allocate.CHECKS))
+        self.assertFalse(any(ex.values()))
+
+
+if __name__ == "__main__":
+    unittest.main()
