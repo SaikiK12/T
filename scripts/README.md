@@ -542,7 +542,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (185)
+## Tools and everything else (187)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -570,6 +570,8 @@ line is the first line of the script's own docstring.
 - [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
+- [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).
+- [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
 - [`carry_timing.py`](carry_timing.py): Timing budget of the forward carry books: how many more `late` days each can take before its frozen read is labelled "degraded timing".
 - [`carte.py`](carte.py): Generate the owner's French map of every registered experiment, grouped by family (docs/guides/CARTE.fr.md).
 - [`catalog.py`](catalog.py): Plain-language catalogs of the repository's folders, rebuilt from what the files already say.
