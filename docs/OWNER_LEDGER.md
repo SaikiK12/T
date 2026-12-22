@@ -537,3 +537,15 @@
 
 > En fait, il nous faut« les meilleures règles. En fait, le truc moi dont j'ai peur. C'est que tu es des règles qui soit trop strictes ou des règles qui ne soit pas assez pliable. Tu vois et qu'en fait tu te bases sur ça pour la plupart en fait des tests et qu'en fait ça fausse les résultats. Tu vois? Je sais pas si il y a un truc empirique. On va dire à trouver dans tout ça en mode. S'il y a une solution mathématique qui pourrait« nous donner une base flexible« par rapport à certains trucs qui feront qu'en fait nos données seraient« parfaite sur
 
+## 2026-12-22 19:15 UTC
+
+> https://vm.tiktok.com/ZGdVLFeXQ/
+
+## 2026-12-22 19:17 UTC
+
+> Moi il y a un truc que je pense qui est réel c'est que dans ta fonction. En fait je pense qu'on prend le mot stratégie équation mathématique au mauvais sens. Je m'explique pour« prédire l'avenir il faut pas un truc qui sache prédire l'avenir il faut que nous-même. On comprenne de quoi va être prédit? L'avenir justement parce qu'une stratégie c'est c'est statique en fait mais aucune stratégie statique ne marche donc et surtout en fait même document de toi sur plusieurs choses. Comment marche Jane Street? Comment marche? Les autres trucs et tout et cetera? C'est basé sur des algorithmes sur des PC directement. Les gens« c'est pas qui réfléchissent plus mais la peur des choses sont basées sur des algorithmes. Donc en fait déjà, il faudrait comprendre sur sur quoi eux ils se base vu que ce n'est pas open source du coup. Enfin je sais pas peut-être que eux ils ont pas de frais donc forcément leur algorithme est plus. Enfin une meilleure même si peut être nul je sais pas tu vois et puis même là on parle d'une entreprise à plusieurs milliards mais quand même il reste ça reste bien de ce documenter. Mais ce que je veux dire c'est que il faudrait déjà un nom pour une stratégie qui serait dynamique qu'on va dire et même en fait je trouve que genre que c'est hyper et limité de penser comme ça du coup moi ce que je te préconise. C'est déjà d'avoir fin de te reprendre parce que je viens de te dire là mais avec des côtés plus techniques tu tiens genre d'avoir tout le langage technique histoire de vraiment toi. Tu le comprennes avec tout ce que je pense mais avec tous les côtés techniques qui vont avec
+
+## 2026-12-22 22:19 UTC
+
+> Continue
+

@@ -186,6 +186,7 @@ Read by task, not the whole list.
   memory. The loop has been paused since 2026-11-13.
 
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
+  - [Dossier: adaptive policy, a strategy that keeps learning, and how the large firms earn (DYN1)](docs/methods/adaptive_policy.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)

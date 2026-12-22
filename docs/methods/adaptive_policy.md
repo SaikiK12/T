@@ -5,12 +5,12 @@
 ## The owner's thought, in technical words (2026-12-22, evening; the words are in `docs/OWNER_LEDGER.md`)
 | What the owner said | The technical name | What it means for us |
 |---|---|---|
-| "une stratégie c'est statique" | a fixed function, position = f(data; θ) with θ frozen. It assumes *stationarity*: the law of the gains does not change | every backtest with one set of settings assumes it |
+| "une stratégie c'est c'est statique en fait" | a fixed function, position = f(data; θ) with θ frozen. It assumes *stationarity*: the law of the gains does not change | every backtest with one set of settings assumes it |
 | "aucune stratégie statique ne marche" | *non-stationarity*, *concept drift*, *alpha decay* | true of our price patterns, false of gains written in a contract (measured below) |
-| "il faut que nous-même on comprenne de quoi va être fait l'avenir" | a *structural* (generative) model, against a black-box predictor: who must trade, when, how much, at which price | the forecast bears on the cause (an order that must come), not on the price |
-| "un nom pour une stratégie dynamique" | **adaptive policy** (*politique adaptative*): action = π(belief), the belief being updated by *Bayesian filtering* at every new result. In control theory: stochastic control under partial information (POMDP); in machine learning: *online learning* | the rule for updating is what stays fixed, not the settings |
-| "Jane Street… basé sur des algorithmes" | *market making* and *statistical arbitrage*: a fair value recomputed all the time, a spread around it, a stock of positions kept small, and a very large number of small bets (*breadth*) | their edge per euro traded is tiny; see the next table |
-| "peut-être qu'eux ils n'ont pas de frais" | *cost per unit traded* against *edge per unit traded* | they do pay fees, a fifth to a third of their trading income (Flow Traders 20%, Virtu 32%); but per euro traded that is 0.24 bp for Flow Traders, against about 5 bp for a retail taker |
+| "il faut que nous-même. On comprenne de quoi va être prédit? L'avenir" (dictated) | a *structural* (generative) model, against a black-box predictor: who must trade, when, how much, at which price | the forecast bears on the cause (an order that must come), not on the price |
+| "un nom pour une stratégie qui serait dynamique" | **adaptive policy** (*politique adaptative*): action = π(belief), the belief being updated by *Bayesian filtering* at every new result. In control theory: stochastic control under partial information (POMDP); in machine learning: *online learning* | the rule for updating is what stays fixed, not the settings |
+| "Comment marche Jane Street?… C'est basé sur des algorithmes" | *market making* and *statistical arbitrage*: a fair value recomputed all the time, a spread around it, a stock of positions kept small, and a very large number of small bets (*breadth*) | their edge per euro traded is tiny; see the next table |
+| "peut-être que eux ils ont pas de frais" | *cost per unit traded* against *edge per unit traded* | they do pay fees, a fifth to a third of their trading income (Flow Traders 20%, Virtu 32%); but per euro traded that is 0.24 bp for Flow Traders, against about 5 bp for a retail taker |
 
 ## The formula: when can an edge be learned at all?
 An edge m moves around its mean m̄ with a standard deviation τ and a half-life of H days. It is seen only through B results a day of standard deviation s. The best linear tracker (Kalman-Bucy, steady state) knows at best the share
@@ -70,7 +70,18 @@ No firm document that we reached says how often its models are retrained. Not re
 - **The wall is the fee.** Filled at the next hour's average price, both rules earn 1.6 to 1.7 bp per dollar traded, funding included: before fees, a little more than the 1.19 bp of Flow Traders. It pays 0.24 bp of fees per euro traded; a retail taker pays about 5.
   Slowing the book to 8 hours raises it to 2.1 bp at best. Nothing here is positive at 5 bp a side.
 - **The daily static rule on price less funding made +5.8 bp a day after 5 bp a side (t 2.4)**, by year +7.9, −1.0, +7.3, +10.2, +3.9: 1.15 € a day on 2,000 €, beside 0.24 for cash. **4.3 of the 5.8 are the funding received** (t 11, 94% of days positive); price gives 1.5 (t 0.6).
-  Skew −0.5, best month +17.4% (17% of the total), worst −9.7%, deepest fall 22%; +2.8 one day late, +2.1 at three times the cost. Seen after the read, one of 21 lines: a lead for fresh data, not a result.
+  Skew −0.5, best month +17.4% (17% of the total), worst −9.7%, deepest fall 22%; +2.8 one day late, +2.1 at three times the cost. Seen after the read, one of 21 lines: a lead, not a result.
+  It cannot be settled soon: at the same pace, 90 fresh days would give a t of 0.5, and a t of 2 takes 3.4 years.
+
+### The same number on the lab's own payer (described on 2026-12-22, no trade rule, Kiro's daily series `experiments/a_carrypool_fwd/power/pair_daily.csv.gz`, days to 2026-09-30)
+For each pair of venues, how much of the moving part of its daily level could be known, by the likelihood of `fit_edge` (rough: see its bias above):
+
+| Read from | Kraken > Hyperliquid (273 days) | Median of the 28 pairs |
+|---|---|---|
+| the whole gain of the day, prices included | L 0.06, 3% known at best | 0% |
+| the funding received alone | L 4.8, 53% known at best | 71% |
+
+**So the belief must be fed with the payment, not with the profit and loss:** the payment is nearly free of noise, the gain is buried under the gap between two venues' prices. R275's rule already does this, with a 14-day mean of the funding.
 
 ## What is retained
 1. A static rule survives where somebody is bound by contract to pay, and fades where it reads price habits. "No static strategy works" is half right.
@@ -79,7 +90,9 @@ No firm document that we reached says how often its models are retrained. Not re
 4. Our hourly edge per dollar traded, before fees, is of the size of the firms'. What separates us is the price of one trade (about twenty times theirs), then the number of independent bets.
 
 ## Rungs not climbed, by value
-1. **Lower the price of a trade**: the same hourly book with resting orders. It needs the share of orders filled and what the price does after a fill (the lab's maker reads: R514, R546, due in January).
+1. **Lower the price of a trade.** The same hourly book with resting orders looks closed for us, by division and not by a test: Kiro measured that the price moves 1.4 bp against an order one second after its fill on Binance,
+   for 0.2 to 0.8 bp of half-spread earned (R700), so with a 2 bp maker fee a side costs about 2.6 to 3.2 bp, above the 1.7 earned; on Lighter, with no fee, an unhedged fill loses 1.9 to 3.7 bp (R702). R514 and R546, due in January, read
+   patient orders held for hours, on Kraken: that is the open version.
 2. **Teach the model the fee** (trade only when the forecast exceeds it: Gârleanu and Pedersen's partial trading), then judge on coins and venues that DYN1 never read.
 3. `lab/policy.py`'s choice among the lab's own books.
 

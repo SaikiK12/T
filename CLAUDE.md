@@ -261,6 +261,16 @@ not to add process.
     - A rule is tested like a strategy before it is proposed: on made-up books of known edge, steady, convex and with a hidden loss, against the
       simplest rival with the fewest guesses. My repair of the 55% rule reached the owner untested, and it was wrong (L135).
 
+20. **A strategy is an adaptive policy, not a frozen formula** (owner 2026-12-22, evening: "une stratégie c'est c'est statique en fait mais aucune stratégie
+    statique ne marche… il faudrait déjà un nom pour une stratégie qui serait dynamique"; the words and the test are in
+    [the dossier](docs/methods/adaptive_policy.md), DYN1, L136). It has three parts, each written in the PREREG with its number:
+    - **the understanding:** who must pay, when and by which rule. It gives the mean of the edge, and nothing replaces it;
+    - **the belief:** what is updated, on which observation, how fast it forgets. L = B·H·(τ/s)²/ln 2 says how much of the moving part can
+      be known (a guide, not a gate: fitted on the years before, it did not tell the case where learning helped from the one where it did not). A carry learns from the payment, which is nearly noiseless, not from its
+      profit and loss; a price rule learns from the whole bill (price, funding), never from the price alone;
+    - **the cost:** the gain per unit traded against the fee per unit traded, before any other statistic.
+    An idea the owner says in everyday words is first restated in the technical language, each term beside their own words, before it is tested.
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).
