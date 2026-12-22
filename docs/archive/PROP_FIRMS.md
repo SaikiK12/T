@@ -19,6 +19,18 @@ lab has no confirmed edge that fits, so no ticket is recommended.** A critic red
 - **What moves it:** the cost of a trade against its stop (at 10% of the risk the value falls to 0.88%), then the refusals. The size of
   the trades moves it little between 1 and 3% of risk.
 - **An edge changes everything.** +0.10 R a trade before costs (27.5% winners at 3:1 instead of 25%; +0.07 R after) gives 45% passed, 36% paid and 5.4% of the account.
+- **The firm amplifies an edge, it does not make one.** The 2-Step has no time limit and its floor is fixed, so for a slow book of Sharpe S after costs
+  and yearly volatility v the ticket depends only on lambda = 2S ÷ v. One phase is passed with probability (1 − e^(−lambda D)) ÷ (1 − e^(−lambda (D+T))),
+  and the rewards add up to 80% × (e^(lambda D) − 1) ÷ lambda. Checked by daily steps (`with_edge` and `walk` in the script):
+
+  | Sharpe, volatility | Passed | Years to the end of the phases | Rewards in all, % of the account | A year, once funded |
+  |---|---|---|---|---|
+  | 0.1, 10% | 38% | 1.3 | 3.4% | 0.8% |
+  | 0.3, 10% | 49% | 1.3 | 5.4% | 2.4% |
+  | 0.5, 10% | 59% | 1.2 | 8.2% | 4.0% |
+
+  So a modest edge that would earn 60 € a year on 2,000 € of one's own (Sharpe 0.3, 10%) is worth 240 € a year on a 10K account bought 89 €, or
+  2,400 € on a 100K account bought 540 €, once funded and if the firm pays. **The missing piece is the edge, not the firm.**
 - **Against the world.** FTMO reports 7,100 to 7,500 rewards a month; its 2025 report counts 1.27 million paid orders a year (third party): about
   0.07 reward an order, where the model gives 0.7. Its mean 2-Step reward is 5.6 to 6.8% of the account, against 2.7 in the model. So a real
   order returns roughly a fifth to a quarter of the model's value (a rough figure: it mixes products and years). From the filed Czech accounts, a
@@ -60,7 +72,8 @@ lab has no confirmed edge that fits, so no ticket is recommended.** A critic red
 **Corrections to the page below:** Lim's 29 of 31 contracts is measured against a benchmark with skill, not at zero edge, and his 30% is with a time
 limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
 
-**Next test (PROP2 in the register):** a slow, rule-abiding trend book replayed through these rules at these costs, before any fee.
+**Next test (PROP2 in the register):** does a slow trend book on the firm's own markets keep a Sharpe of 0.3 after its spreads and overnight costs, on the
+years the lab has never read (2013 to 2026)? Before any fee.
 
 ## The page of 2026-10-20
 

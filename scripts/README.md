@@ -516,7 +516,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (163)
+## Tools and everything else (164)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -584,6 +584,7 @@ line is the first line of the script's own docstring.
 - [`measure_crash_fill.py`](measure_crash_fill.py): CB2 (docs/reviews/open_questions.md): a cross-venue parting still at 200 bp an hour later, filled at minute prices.
 - [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/archive/reflection_20261125_greeks.md section ...
 - [`measure_gap_split.py`](measure_gap_split.py): CEQ2 (docs/reviews/open_questions.md): which part of a Hyperliquid minus Kraken funding gap persists?.
+- [`measure_market_break.py`](measure_market_break.py): M584 (MB1): after a calm week, more than half of the market breaks its one-week low on one day.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
 - [`measure_option_benchmarks.py`](measure_option_benchmarks.py): M582: do option hedges sold as cheap or free beat holding less stock and more cash?.
 - [`measure_slot_margin.py`](measure_slot_margin.py): SLOT2 (docs/reviews/open_questions.md): the largest leverage of a two-venue carry book with no liquidation, by number of slots and by the days between two margin transfers.

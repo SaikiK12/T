@@ -435,3 +435,23 @@ data were hashed after the read and not before; the older venue's first trade wa
 2026-07-17, the day Binance lists it). **Fixed as well:** forecast sum, R516's event counts (12 and 6), 3.7 and not 3.9 bp, trades entered before 2025 in the
 robustness means, a book without capital, a contract that never traded. **Checked by it and right:** the 862 coins, the event counts, R516's trades by year, costs, windows,
 denominators, R568's 6.21 bp. **Checked by me after it:** the 11 Gate contracts of 2026-09-03 are stock contracts listed together (dates only).
+
+## The chart lane (one Opus reader, 2026-12-22; owner: "tu vois la courbe, tu te poses pas de questions ?")
+203 Binance perpetuals, drawn and looked at before any statistic, data before 2025 only. 75 variants tried after the look. Its scripts and pictures
+stay in the session scratchpad; what follows is its report, with what I checked marked.
+- **Can the eye read a chart?**
+  - Real against shuffled, 4-hour and daily bars: 12 of 12, then 16 of 18 against charts whose direction alone was changed. The clue is the
+    volume, which swells while the price rises and dries up while it falls.
+  - Upside down: 10 of 16 (chance 8). Played backwards: 1 caught of 5. **Seen without its volume, a rise cannot be told from a fall, nor the past from
+    the future.**
+  - That volume clue is over when it is seen: rank correlation with the price is +0.50 in the same week and −0.03 with the next.
+- **What the pictures suggested, and what the numbers said:**
+  - record volume after a pump: the median coin loses 12% against the market in 30 days, the mean about 1%. The eye sees the failures, a few
+    winners pay for them all;
+  - volume and moves swell for 7 to 10 days before the biggest rises and before the biggest falls alike: it tells when, not which way;
+  - price falling through the average cost of the last month's buyers, a lone vertical bar, an even climb, the hour of the week: nothing after costs.
+- **Two leads kept:**
+  - **C1**, rising 20% in a month while the shorts pay: 991 trades, +159 bp each after 28 bp of costs, t 3.9 by the reader's own error, skew +2.1.
+    **Checked:** my own code finds 994 trades, +153 bp at the same cost, t 2.4 at 56 bp with trades grouped by week. Register SQ1, round R571.
+  - **C2**, the whole market breaking its 7-day low after a calm week: 36 cases, t 2.0. **Carried unchanged to US shares
+    the same day** (854 cases since 1926): −14 bp a trade, like the same trade on random days. Register MB1.

@@ -224,6 +224,19 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **22-12-2026 (midi), quatre réponses au propriétaire.** Chacune relue par un critique.
+  - **« Arriver tôt » sur un contrat neuf ne paie pas (R570, [FINDINGS](../experiments/listing_young_v1/FINDINGS.md)) :** −0,38 pb par jour depuis
+    2025, soit −0,08 € sur 2 000 €. L'écart de départ est large, mais il se referme avant d'avoir remboursé l'aller-retour. Ma phrase du
+    matin, « arriver tôt paie », reposait sur deux exemples. L'âge d'une **plateforme** reste une question ouverte (EARLY2).
+  - **Prop firms ([page](archive/PROP_FIRMS.md)) :** sans avantage, un ticket FTMO de 89 € vaut +118 € si tout est payé, −37 € si un paiement sur
+    deux est refusé, et se perd 8 à 9 fois sur 10. Les clients de FTMO récupèrent au plus 45 à 65 € pour 100 € payés. **Mais la firme amplifie
+    un vrai avantage :** un Sharpe de 0,3 vaut 240 € par an sur un compte de 10 000 $, contre 60 € sur 2 000 € à soi. Il manque l'avantage, pas
+    la firme. Entrées gratuites : le concours mensuel de FundedNext et celui, hebdomadaire, de The5ers ; quelques euros d'espérance au mieux.
+  - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
+    fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un
+    mélange actions et cash de même risque.
+  - **Regarder les courbes :** sans le volume, l'œil ne distingue pas une hausse d'une baisse à l'envers. Deux pistes en sont sorties. La
+    seconde (marché qui casse après une semaine calme) ne tient pas sur un siècle d'actions américaines. @@R571@@
 - **22-12-2026 (nuit et matin), cinq lectures et ce qu'elles changent.** Chacune relue par un critique. Le cash paie 1,21 pb par
   jour, soit 0,24 € sur 2 000 €.
   - **R565 : PASS** ([FINDINGS](../experiments/carry_band_v1/FINDINGS.md)). Lire l'écart de funding plus vite ajoute 1,86 pb par jour sur

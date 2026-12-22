@@ -291,3 +291,5 @@ F560,resolve,R570-T2-counts,2026-12-22,R570 read,,experiments/listing_young_v1/F
 F561,resolve,M582-hedges-no-alpha,2026-12-22,M582 read,,docs/REELS_TRANSCRIPT.md,1,largest t of the five: VXTH 0.44
 F562,forecast,R571-pass,2026-12-22,"R571: a coin rising while its shorts pay, bought for 72 h against the market, PASSES on the unseen coins and years",0.10,experiments/squeeze_up_v1/PREREG.md,,"flow 7%, cross-section 14%; 75 variants before; power 43% at the full seen size, 11% at half"
 F563,forecast,R571-killed,2026-12-22,R571: verdict KILLED (below the seen size of 125.5 bp by the critical value),0.38,experiments/squeeze_up_v1/PREREG.md,,"51% if the truth is zero, 22% at half the seen size"
+F564,forecast,M584-break-pays,2026-12-22,M584: on US shares 1926-2026 the short after a calm-week market break has a positive mean net of 4 bp with t above 2,0.05,registry/methods.csv M584,,shares are known to bounce after short falls; the crypto count is 36 cases
+F565,resolve,M584-break-pays,2026-12-22,M584 read,,docs/reviews/open_questions.md,0,"854 cases 1926-2026: -14 bp net a trade, t -1.5; same as random days"
