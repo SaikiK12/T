@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (77)
+## Fetch: download archives and public history (78)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -35,6 +35,7 @@ line is the first line of the script's own docstring.
 - [`fetch_deribit_perps.py`](fetch_deribit_perps.py): Inputs for R519 deribitgap_v1: Deribit's linear USDC perpetuals, funding history and daily candles.
 - [`fetch_deribit_perps_open.py`](fetch_deribit_perps_open.py): R519's fetch, run through the frozen `fetch_deribit_perps` functions, skipping instruments that Deribit's funding endpoint calls "not open".
 - [`fetch_deribit_trades.py`](fetch_deribit_trades.py): Every Deribit BTC and ETH option trade, from Deribit's public history server, reduced to signed hourly flow per option plus every block trade kept whole (docs/AUCTION_AND_FLOW.md).
+- [`fetch_e_longhist.py`](fetch_e_longhist.py): Fetch long daily price history for the e_tsmom_long lane (unit CLASSICS, wave 2): data/e_longhist/.
 - [`fetch_edgar_earnings.py`](fetch_edgar_earnings.py): Earnings-release filings (8-K with Item 2.02, "Results of Operations and Financial Condition") from SEC EDGAR, timed by EDGAR's acceptance time, for the US single stocks that have a MEXC TradFi ...
 - [`fetch_equation_history.py`](fetch_equation_history.py): Bounded public input restoration for equations_v1.
 - [`fetch_extra.py`](fetch_extra.py): Small public histories for lanes outside the Binance archive: Deribit's hourly implied-volatility index (DVOL, BTC and ETH, from 2021-03), Coinbase hourly spot candles (BTC-USD, ETH-USD, USDT-USD) ...
@@ -174,7 +175,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (276)
+## Run: one lane's frozen measurement (277)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -251,6 +252,7 @@ line is the first line of the script's own docstring.
 - [`run_dow.py`](run_dow.py): dow_v1 (R254): day-of-week books on SPY, world indices, the US dollar, BTC and crypto.
 - [`run_dvolbeta.py`](run_dvolbeta.py): R385 dvolbeta_v1 (M456, the sort half): each coin's trailing 90-day return beta to daily Deribit DVOL changes as a cross-sectional sort on the top-150 Binance perps, held 7 days, as set out in ...
 - [`run_dvolvrp.py`](run_dvolvrp.py): R411 dvolvrp_v1 (M477, item 41): Deribit's 30-day implied volatility index (DVOL) against the realized volatility of the next 30 days, BTC and ETH, as set out in experiments/dvolvrp_v1/PREREG.md.
+- [`run_e_tsmom_long.py`](run_e_tsmom_long.py): Run lane e_tsmom_long (R800): vol-targeted TSMOM on long crypto history.
 - [`run_earnperp.py`](run_earnperp.py): R461 earnperp_v1 runner, frozen in experiments/earnperp_v1/PREREG.md: after an out-of-hours earnings release (SEC 8-K Item 2.02), does a 24/7 stock perp keep moving the way it first moved, or turn ...
 - [`run_eea_execution.py`](run_eea_execution.py): R421: one frozen packet, two explicit CDE size conventions, no new acquisition.
 - [`run_effratio.py`](run_effratio.py): er_v1 (R293): can tomorrow's efficiency ratio be forecast, and does skipping predicted chop days improve a trend rule? As set out in experiments/er_v1/PREREG.md (M314, from the owner's reel ...
@@ -453,7 +455,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd.py`](run_xyzwknd.py): R462 xyzwknd_v1 runner, frozen in experiments/xyzwknd_v1/PREREG.md: fade the weekend move of trade.xyz US-equity perps (Hyperliquid HIP-3) from Sunday 19:00 New York to Sunday 22:00 (X1) or Monday ...
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 
-## Check: parity, audits and integrity (52)
+## Check: parity, audits and integrity (53)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -475,6 +477,7 @@ line is the first line of the script's own docstring.
 - [`check_dependent_null.py`](check_dependent_null.py): Independent literal R321 binomial/OBM/selected-bootstrap arithmetic audit.
 - [`check_deribit_funding_rule.py`](check_deribit_funding_rule.py): Deribit perpetual funding rule, read from the held hourly prints (data/deribit_perps/funding), to 2026-11-18.
 - [`check_doc_links.py`](check_doc_links.py): Broken relative links in the repository's Markdown files (repo structure, 2026-12-09).
+- [`check_e_longhist.py`](check_e_longhist.py): Second-source check of data/e_longhist closes on overlapping UTC days (price levels only, no rule statistic).
 - [`check_eea_execution.py`](check_eea_execution.py): Independent Fraction check of R421; does not import either execution kernel.
 - [`check_exec_gap.py`](check_exec_gap.py): Post hoc diagnostic (2026-11-24, reflection cycle 3): the entry price gap of R525's kraken+hyperliquid trades, re-measured on executable prices (Kraken hourly mark, Hyperliquid hourly close), ...
 - [`check_fred_quote_scope.py`](check_fred_quote_scope.py): R429 independent source identity check using csv.reader and exact Fractions; offline only.
@@ -530,7 +533,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (161)
+## Tools and everything else (162)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -572,6 +575,7 @@ line is the first line of the script's own docstring.
 - [`demo_paper_entry_risk.py`](demo_paper_entry_risk.py): Compare finite invented sizes at1x/2x/3x costs through strict paper admission.
 - [`demo_paper_session.py`](demo_paper_session.py): Invented durable paper admission/receipt/close demo; no market files or orders.
 - [`describe_hlp_llp_lit.py`](describe_hlp_llp_lit.py): Describe the large moves in HLP, LLP and LIT series the lab has already read (R446, R447), plus Lighter's exchange-level daily metrics (buybacks, fees, liquidations).
+- [`diag_e_tsmom_long.py`](diag_e_tsmom_long.py): Post-run diagnostics for e_tsmom_long (R800).
 - [`earnperp_rule.py`](earnperp_rule.py): R461 earnperp_v1 rule, frozen in experiments/earnperp_v1/PREREG.md: when a US company files its earnings release (SEC 8-K, Item 2.02) outside cash hours, its 24/7 stock perpetual reacts while the ...
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).

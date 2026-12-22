@@ -36,6 +36,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`dependent_null`](dependent_null.py): Finite dependent-mean controls and Monte Carlo tolerance calibration.
 - [`depth_replay`](depth_replay.py): R314 paired-depth replay with a same-state top-level capacity control.
 - [`deribit`](deribit.py): Deribit public clients for forward carry lanes: linear USDC perpetuals (API v2, no key).
+- [`e_tsmom`](e_tsmom.py): Vol-targeted time-series momentum book on daily bars (lane e_tsmom_long, R800).
 - [`eea_execution`](eea_execution.py): Conditional CDE/Kraken displayed-depth costs; never fills, funding or a return.
 - [`eea_pair_capture`](eea_pair_capture.py): Bounded raw Coinbase CDE/Kraken observations; no rate normalization, signal or PnL.
 - [`engine`](engine.py): Vectorized backtester.

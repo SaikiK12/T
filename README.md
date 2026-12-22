@@ -61,15 +61,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                525  reading guides, rules, method dossiers, reviews and provenance
+docs/                                527  reading guides, rules, method dossiers, reviews and provenance
   archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
-  guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
+  guides/                              8  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                         89  one provenance record per data folder
+  provenance/                         90  one provenance record per data folder
   reviews/                           329  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4338  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 128  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4347  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 129  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             17  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            389  received sources, research designs and prototypes
@@ -78,9 +78,9 @@ research/                            389  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            324  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             664  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             668  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               508  unittest suite, one module per script or lab module
+tests/                               509  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
