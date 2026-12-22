@@ -2,7 +2,7 @@
 
 The agent runs in AI Studio's sandbox, which has no git (`docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`). Its
 GitHub sync pushed the whole workspace, so older copies of files replaced newer ones: 239 lines left the append-only
-files on 12-07 and 12-08 (`docs/reviews/repo_audit_plan_20261208.md`, P0-1). The fix is to never let that sync touch
+files on 12-07 and 12-08 (`docs/archive/repo_audit_plan_20261208.md`, P0-1). The fix is to never let that sync touch
 this repo. The sync goes to a separate repository (or a zip export), and this script reads that copy and decides,
 file by file, what may come in:
 - **new**: a file this repo does not have, outside the protected paths. Taken.

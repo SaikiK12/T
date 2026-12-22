@@ -3,7 +3,7 @@
 Claude, 17-11-2026 au soir, à la demande du propriétaire : « Lance une room et réfléchis avec eux, que des Haiku ».
 - **Coût de la session :** zéro essai et aucune ligne au registre.
 - **Accès des voix :** lecture seule. Aucune n'a ouvert un journal de test sur papier ni un résultat en cours.
-- **Où ce texte sert :** il révise le [plan du jour](plan_20261117.md) (section 9) et le [Statut](../STATUS.md).
+- **Où ce texte sert :** il révise le [plan du jour](../reviews/plan_20261117.md) (section 9) et le [Statut](../STATUS.md).
 
 **Pourquoi.** Le propriétaire a objecté au plan :
 > « Non ta réflexion est mauvaise je pense et trop strict on peut tout a fait utiliser les données de 2026 ou autre année
@@ -143,7 +143,7 @@ Il a aussi dit ne pas comprendre les numéros R, et demandé que les dossiers so
 - **Je garde deux réserves.**
   - Le gain à attendre est plutôt de quelques % par an que +10 % : les répliques à l'aveugle donnent +0,7 à +2,5 %/an.
   - L'exécution et les accidents ne se voient qu'en vrai.
-- **Ce qui change :** la section 9 du [plan](plan_20261117.md) et la section 5 du [Statut](../STATUS.md).
+- **Ce qui change :** la section 9 du [plan](../reviews/plan_20261117.md) et la section 5 du [Statut](../STATUS.md).
 - **La décision qui revient au propriétaire :** la règle 6 d'AGENTS.md est la sienne. Deux options, rédigées dans le
   Statut :
   - la garder telle quelle ;

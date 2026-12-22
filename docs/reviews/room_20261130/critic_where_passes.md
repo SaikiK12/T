@@ -66,7 +66,7 @@ R473 (as written); R532 (NULL).
 - [weak] line 59, "about $5k a trade": `docs/reviews/approach_20261124.md:64`, "cycle 4", not re-measured. Label assumed.
 - [weak] line 60, "A professional fund cannot deploy there; a €2-10k account can.": no source. Label assumed.
 - [weak] line 62, "Its approach page said 'barrier: none for knowing'": the quote is in
-  `docs/reviews/reflection_20261126_closeclock.md:57-58`, a reflection page.
+  `docs/archive/reflection_20261126_closeclock.md:57-58`, a reflection page.
 - [weak] line 50, "The thin passes are mostly in sample": true for R525, R508, and the gate-0 reads; not for R475-R478,
   frozen before the fetch. Fix: name the 4 of 11 that are blind.
 

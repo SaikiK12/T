@@ -6,7 +6,7 @@
 
 ## Où on en est
 - **Argent réel engagé : aucun.** Ce qui est vrai aujourd'hui, les dates et les décisions qui t'attendent sont dans le [Statut](../STATUS.md).
-- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../reviews/room_haiku_20261117.md).
+- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../archive/room_haiku_20261117.md).
 - **La famille qui compte** : le portage de financement crypto, en tête ci-dessous.
 
 ## Comment lire

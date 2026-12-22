@@ -70,7 +70,7 @@ Tested across **`25,729` aligned hourly bars** (`BTC, ETH, SOL`, `2024-01 .. 202
 
 *(Strictly excluding sealed R446/R447 HLP & LLP windows after `2026-11-10`.)*
 
-- **`stETH/ETH` on Curve:** Remains **`CLOSED_NULL`** (0 days closed `< 0.9975` in 3.3 years per `docs/reviews/lst_queue_check_20261201.md`).
+- **`stETH/ETH` on Curve:** Remains **`CLOSED_NULL`** (0 days closed `< 0.9975` in 3.3 years per `docs/archive/lst_queue_check_20261201.md`).
 - **Thinner/Gated LSTs (`WBETH/ETH` & `BNSOL/SOL`, `d = 1` lag):** Using a causal 7-day upper-envelope fair-accrual estimator (accounting for smooth staking-APR exchange-rate appreciation):
   - **`WBETH/ETH` (`25,729` hourly bars):** Traded `<= -15 bp` below fair accrual for **`317` hours** (`109` hours `<= -30 bp`, min `-1,629 bp`). Earned **`+0.78 / +0.64 / +0.51 bp/d`** (1x/2x/3x), OOS **`+1.32 / +1.24 bp/d`**, **`MaxDD = 0.51%`**.
   - **`BNSOL/SOL` (`18,929` hourly bars):** Traded `<= -15 bp` for **`688` hours** (`133` hours `<= -30 bp`, min `-2,722 bp`). Earned **`+0.57 / +0.46 / +0.34 bp/d`** (1x/2x/3x), OOS **`+0.79 / +0.70 bp/d`**, **`MaxDD = 0.35%`**.
@@ -81,7 +81,7 @@ Tested across **`25,729` aligned hourly bars** (`BTC, ETH, SOL`, `2024-01 .. 202
 
 ## 6. Family 5 — Unified Risk-Parity Multi-Sleeve Allocator (Closing the December Reading Chain)
 
-All four missing inputs of `docs/reviews/reading_chain_20261203.md` are now empirically calibrated together:
+All four missing inputs of `docs/archive/reading_chain_20261203.md` are now empirically calibrated together:
 - **$E$ (Maker-calibrated 3-Venue EEA Carry, `d = 1`):** `+0.853 bp/d` unlevered (`+1.983 bp/d` at safe cap; OOS `+0.627` / `+1.458 bp/d`).
 - **$s$ (Empirical Bayes Shrinkage $t^2/(t^2+1)$):** `s_oos = 0.8333` (`s_full = 0.9619`).
 - **$J$ (Brunnermeier–Pedersen Squeeze Cap):** `2.326x` safe cross-margin cap.

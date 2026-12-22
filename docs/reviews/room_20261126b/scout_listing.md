@@ -13,11 +13,11 @@ environment (HTTP 451), so its numbers below are unverified.
 - `registry/rounds.csv:92` (R272): R271's "pre-listing short 168 h" forward on MEXC paper. Overlaps candidate 3.
 - `registry/rounds.csv:296` (R516): "R275's engine cannot enter a pair in its first ~3 weeks". Cross-venue, not the switch.
 - `registry/rounds.csv:297` (R517): "R516's supply dried up on Binance+Hyperliquid". Cross-venue, not the switch.
-- `docs/reviews/december_decision_20261125.md:71`: trade.xyz lists "10 pre-IPO markets in 2026".
-- `docs/reviews/december_decision_20261125.md:97`: "The prediction failed on size. The spread averaged 0.85%".
-- `docs/reviews/december_decision_20261125.md:98`: "Cross-venue capital already aligns most pre-IPO pairs."
-- `docs/reviews/december_decision_20261125.md:103`: "about **$0.5k a year**" (cross-venue pre-IPO, Fermi).
-- `docs/reviews/december_decision_20261125.md:105`: "The recorder already captures every pre-IPO name on four venues."
+- `docs/archive/december_decision_20261125.md:71`: trade.xyz lists "10 pre-IPO markets in 2026".
+- `docs/archive/december_decision_20261125.md:97`: "The prediction failed on size. The spread averaged 0.85%".
+- `docs/archive/december_decision_20261125.md:98`: "Cross-venue capital already aligns most pre-IPO pairs."
+- `docs/archive/december_decision_20261125.md:103`: "about **$0.5k a year**" (cross-venue pre-IPO, Fermi).
+- `docs/archive/december_decision_20261125.md:105`: "The recorder already captures every pre-IPO name on four venues."
 - `registry/rounds.csv:257` (R470): cost "xyz 0.9/9 bp + Lighter 0 bp + 2 bp per fill" (used as fee reference only).
 - Held HIP-3 universe, `data/hip3list/universe.csv`: 160 rows; the pre-IPO names CBRS and QNT are absent (only
   UNITREE appears among them). The held data does not cover the conversions below; the public API pulls are new.

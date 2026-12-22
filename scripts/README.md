@@ -578,7 +578,7 @@ line is the first line of the script's own docstring.
 - [`measure_capped_funding.py`](measure_capped_funding.py): CEQ3: a capped funding rate is a constant plus a call minus a put on the venue's premium.
 - [`measure_crash_basis.py`](measure_crash_basis.py): CB1: when a coin's perps on two venues part, does buying the cheaper and selling the dearer an hour later pay? Registered in docs/reviews/open_questions.md (CB1) before any run on data.
 - [`measure_crash_fill.py`](measure_crash_fill.py): CB2 (docs/reviews/open_questions.md): a cross-venue parting still at 200 bp an hour later, filled at minute prices.
-- [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/reviews/reflection_20261125_greeks.md section ...
+- [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/archive/reflection_20261125_greeks.md section ...
 - [`measure_gap_split.py`](measure_gap_split.py): CEQ2 (docs/reviews/open_questions.md): which part of a Hyperliquid minus Kraken funding gap persists?.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
 - [`measure_slots.py`](measure_slots.py): SLOT1 (docs/reviews/open_questions.md): R275's carry rule with 3, 5, 10 and 20 slots, net per unit of capital and the growth-optimal stake when venues can fail (scripts/stake_kelly.py).
@@ -628,7 +628,7 @@ line is the first line of the script's own docstring.
 - [`quant_runtime_v4.py`](quant_runtime_v4.py): R429 selected paper runtime with the same native 400-day DTB3 view and inherited limits.
 - [`read_combined_gap3_fast.py`](read_combined_gap3_fast.py): Combined fast read of the three floorless venues' design-gap forward lanes (R527), as experiments/gap_combo3_fast/PREREG.md decides: R509 (Kraken + Hyperliquid), R520 (Deribit + Hyperliquid) and ...
 - [`read_combined_gap_fast.py`](read_combined_gap_fast.py): Combined fast read of two independent design-gap forward lanes (R523), as experiments/gap_combo_fast/PREREG.md decides: R509 (Kraken + Hyperliquid) and R520 (Deribit + Hyperliquid), equal weight ...
-- [`read_gap3_fast_30d.py`](read_gap3_fast_30d.py): R527's 30-day look, as the December mapping decides (`docs/reviews/december_decision_20261125.md`, addendum 2026-11-26b: "R527 at 20 days (10.9%): blocked; at 30 days its own row decides"; ...
+- [`read_gap3_fast_30d.py`](read_gap3_fast_30d.py): R527's 30-day look, as the December mapping decides (`docs/archive/december_decision_20261125.md`, addendum 2026-11-26b: "R527 at 20 days (10.9%): blocked; at 30 days its own row decides"; ...
 - [`read_q01_variational.py`](read_q01_variational.py): Register Q01's read (docs/reviews/open_questions.md; event defined in registry/forecasts.csv row F034 before the first recorded weekend): does Variational hold its US-equity perps near the frozen ...
 - [`read_source.py`](read_source.py): Cheap, targeted reading of long sources (books, papers, docs): locate the pages that matter, then read only those.
 - [`read_xfund_bfx_fwd.py`](read_xfund_bfx_fwd.py): Read of xfund_bfx_fwd (R524), as its PREREG decides.
@@ -646,7 +646,7 @@ line is the first line of the script's own docstring.
 - [`repository_index.py`](repository_index.py): Query tracked repository metadata without importing runners or reading outcomes.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).
 - [`reserved_venue_table.py`](reserved_venue_table.py): qx spread symbol table for reserved batch 2 (R391): the long-tail contracts in the KuCoin, dYdX and Lighter `reserved/` folders (docs/GATES.md), matched with each other and with MEXC by base name.
-- [`score_forecasts.py`](score_forecasts.py): Score the lab's written probability forecasts (register Q25; docs/reviews/reflection_20261125_calibration.md).
+- [`score_forecasts.py`](score_forecasts.py): Score the lab's written probability forecasts (register Q25; docs/archive/reflection_20261125_calibration.md).
 - [`score_lighter_roll.py`](score_lighter_roll.py): R389 lighter_roll_fwd: does Lighter's BRENTOIL book lag the documented index roll steps? (M462, SRC1103-014).
 - [`seen_rounds.py`](seen_rounds.py): Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not remembered.).
 - [`settlehop_rule.py`](settlehop_rule.py): R355 settlehop_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
@@ -657,7 +657,7 @@ line is the first line of the script's own docstring.
 - [`squeeze_events.py`](squeeze_events.py): Negative-funding onsets on two venues, as event legs for the qx engine (R274 squeeze_v1).
 - [`stake_kelly.py`](stake_kelly.py): How much of the owner's investable money a design-gap stake should take, by Thorp's growth-optimal (Kelly) rule with the jump that matters here: a venue failing and keeping its deposit.
 - [`stake_ticket.py`](stake_ticket.py): Order ticket for a small stake on the design-gap lanes: what the owner would place, venue by venue, after a forward PASS. Paper only: nothing here can place an order, move money or read a key.
-- [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/reviews/reflection_20261126_tail.md): the tail events a daily check cannot catch.
+- [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
 - [`stress_dhl.py`](stress_dhl.py): Stress for a levered Deribit + Hyperliquid design-gap book (R520's coins): worst 24-hour and 72-hour moves from Deribit's hourly closes, per coin and for an equal-weight basket, and the leverage ...
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
 - [`unlock_market_data.py`](unlock_market_data.py): Immutable public funding/mark archive acquisition and portable data bundle; no PnL.

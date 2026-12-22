@@ -18,7 +18,7 @@ I checked myself on the PDF.
 - **Venues differ in this rule:** the floor (ι), the clamp, the interval (1, 4 or 8 hours), the outer cap. The lab's
   design-gap books are built on that difference (Kraken has no interest term; `docs/reviews/approach_20261124.md`
   §4). Each venue's rule page is read before its data (CLAUDE.md step 0, L077).
-  - **Measured 2026-12-08** (`docs/reviews/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
+  - **Measured 2026-12-08** (`docs/archive/kraken_funding_check_20261208.md`): 1.43 million hourly Kraken prints
     (178 contracts, 2025-11 .. 2026-11-18) show no pin at Binance's interest level: the density passes through
     1.25e-5 an hour without a step, BTC and ETH included.
     - A search over every value finds 15 repeated values on 7 small contracts (≥ 2% of a contract's prints), none
@@ -148,7 +148,7 @@ I checked myself on the PDF.
 | l | Netting books and signals (N1; R186, R187) | held | deferred on power (`docs/reviews/open_questions.md`, N1) |
 | l2 | Machine learning on the payer family: a meta-label filter (R531) | held | climbed once: FAIL (2x −0.35%/yr, t −0.97) |
 | m | Reverse carry (short borrowed spot) | borrow rates partly (R412) | not tested; likely not open to a French retail client |
-| n | Decay model and capacity curve per book (about −30% of the level a year, measured on R508's one-year window, cycle 8; `docs/reviews/reflection_20261125_decay.md`) | held | partly |
+| n | Decay model and capacity curve per book (about −30% of the level a year, measured on R508's one-year window, cycle 8; `docs/archive/reflection_20261125_decay.md`) | held | partly |
 | o | Entry and exit thresholds computed from the cost and the gap's own dynamics (arXiv 1203.5957 eq. 4-5; `lab/carry_band.py`), pair by pair, monthly fit | held | R565, one run, after its freeze (`experiments/carry_band_v1/PREREG.md`) |
 | o2 | The same equation for the whole book against cash | held | measured once on seen books (CEQ4, `scripts/measure_book_band.py`): not established, t 1.84 at 7 bp and 2.07 at 14; switching on last month's yield alone loses (t −2.1); the gain is the Bitfinex leg's, and a plain ±0.7 bp band on a 50-day mean does as well |
 | p | What the funding formula hides: the option value of a pinned rate (CEQ3, `scripts/measure_capped_funding.py`), and the gap split into the formula's part and the premium's part (CEQ2, `scripts/measure_gap_split.py`) | held | the formula is checked hour by hour; both reads wait for the full Hyperliquid set |
@@ -177,7 +177,7 @@ I checked myself on the PDF.
 - The stake is bound by the forward level at real cost and by venue-failure jumps, not by covariance or estimation
   formulas. Kraken+HL's believed level must clear a bar of 3.8-7.9%/yr at 1x real cost (5.55% at the central
   inputs) for any stake above 0. A 30-day read has an SE of about 9.5 points a year, so the December reads cannot
-  settle it (`docs/reviews/reading_chain_20261203.md` §8; the December page's addenda of 12-03 and 12-03b).
+  settle it (`docs/archive/reading_chain_20261203.md` §8; the December page's addenda of 12-03 and 12-03b).
 - Carry is a common factor (SST: time effects 88%, exchanges 1%), and high carry precedes crashes and sell
   liquidations. Size for that, not for the in-sample variance (Thorp, CLAUDE.md).
 - 91 of 93 lab carry rounds assume taker fills; the field assumes maker fills. Cost is the lever the lab has used

@@ -43,7 +43,7 @@
 | The lab's decided pass share, old reader → corrected reader | 25% → **19%** (carry 60% → 55%; flow 17% → 7%; xsec 23% → 14%; events 14% → 8%) | `scripts/base_rates.py`, before and after today's fix | me; reproduced by the critic |
 | Lanes the old reader misclassified | 26 of 250 FINDINGS: 2 passes now fails, 6 passes now other, 14 others now fails, 4 fails now other | §4 | me; reproduced by the critic |
 | Forward lane folders with a FINDINGS | 4 of 41 | `ls experiments/*fwd*` | me |
-| Real stakes placed so far | none: the first stake follows the December reads | `docs/reviews/december_decision_20261125.md:38` | me |
+| Real stakes placed so far | none: the first stake follows the December reads | `docs/archive/december_decision_20261125.md:38` | me |
 | The December stake's excess over cash | about €40-50 a year on €2,000 | `december_decision_20261125.md:24` | me |
 
 ## 2. Where the lab already works like the professionals

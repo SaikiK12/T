@@ -66,7 +66,7 @@ under experiments/ were otherwise opened only where the page cites them. No jour
    market's funding level and on liquidation or volume proxies over 2025-26 (data/fundingRate exists; the vault daily
    series sits in the cited experiment's inputs, not opened here). If the vault yield moves with funding, §1's
    "payer is not leverage" fails.
-2. Common crash: the 2025-10-10/11 and 2025-03-26 (JELLY, docs/reviews/reflection_20261126_maps.md:75) days. Does HLP
+2. Common crash: the 2025-10-10/11 and 2025-03-26 (JELLY, docs/archive/reflection_20261126_maps.md:75) days. Does HLP
    fall with LLP? Their bad nights are the test of "diversifying across houses".
 3. The 2025 to 2026 fall of the vaults themselves: HLP 17.45 to 10.65 %/yr (dexvault FINDINGS:36-37), LLP 2025
    start-up excluded. Vaults decayed too; the page reads only the 2026 level.

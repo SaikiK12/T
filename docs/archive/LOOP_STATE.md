@@ -124,7 +124,7 @@ measurements first.
 - **2026-11-10, false-null audit and R439 carry5_v1 (registered test, gate 0): CONFIRMED.**
   - **Owner's question:** if the engine had accounting errors, why not others that hid edges? Six Haiku auditors
     (Opus ones hit the rate limit) read survivorship, the cross-section engine, cross-asset lanes, NULL power, unused
-    data and event timing. Evidence in `docs/reviews/false_null_audit_20261110.md`.
+    data and event timing. Evidence in `docs/archive/false_null_audit_20261110.md`.
   - **Code:** mostly clean. Two hidden-edge items, neither moves a verdict: the listing cost tier (E1, note on M155)
     and R271's unpriced legs (E2). Delisted exits booked at zero hide short gains (E3, unquantified).
   - **Process (the real error):** most NULLs could detect only 30-190%/yr; they were read as "no edge". Low-Sharpe

@@ -1,5 +1,5 @@
 """Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above
-all? The registered read is in docs/reviews/reflection_20261125_greeks.md section 3, committed (428def4e) before the
+all? The registered read is in docs/archive/reflection_20261125_greeks.md section 3, committed (428def4e) before the
 refetched trades were opened. A measurement: no trade, no money, 0 trials.
 
 For each date D (2022-01-01..2026-10-31):

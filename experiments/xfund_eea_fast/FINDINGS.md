@@ -1,7 +1,7 @@
 # FINDINGS: xfund_eea_fast (R510), look 1
 
 **PASS at 30 scored days, by the frozen rule.** The Kraken + Hyperliquid carry book still collects its funding out of
-sample, after measured book costs. By the money mapping (`docs/reviews/december_decision_20261125.md` §2) this read
+sample, after measured book costs. By the money mapping (`docs/archive/december_decision_20261125.md` §2) this read
 releases stake 1, a calibration, on two conditions that only the owner can meet: their Kraken account has EEA
 derivatives, and the money is money of which losing half at once is acceptable. **The read was not blind** (see "What
 could invalidate this"). It does not settle the level, and it does not show that the stake beats cash.

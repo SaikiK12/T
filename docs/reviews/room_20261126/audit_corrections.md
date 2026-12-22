@@ -23,13 +23,13 @@ L052-L063 (`docs/LESSONS.md`, the newest headings in that range), and the lines 
 
 | Page | Findings in critic | Accepted | Changed a number owner was told | Changed a money rule |
 |---|---|---|---|---|
-| Greeks: `docs/reviews/reflection_20261125_greeks.md` (critic `room_20261125b/critic_greeks.md`) | 23 | 15 | 5 | 0 |
-| O7: `docs/reviews/reflection_20261125_o7.md` (critic `room_20261125c/critic_o7.md`) | 18 | 12 | 5 | 1 |
-| Calibration: `docs/reviews/reflection_20261125_calibration.md` (critic `room_20261125c/critic_calibration.md`) | 18 | 11 | 2 | 0 |
+| Greeks: `docs/archive/reflection_20261125_greeks.md` (critic `room_20261125b/critic_greeks.md`) | 23 | 15 | 5 | 0 |
+| O7: `docs/archive/reflection_20261125_o7.md` (critic `room_20261125c/critic_o7.md`) | 18 | 12 | 5 | 1 |
+| Calibration: `docs/archive/reflection_20261125_calibration.md` (critic `room_20261125c/critic_calibration.md`) | 18 | 11 | 2 | 0 |
 | Triage: `docs/reviews/room_20261125d/triage.md` (critic `room_20261125d/critic_triage.md`) | 25 | 19 | 2 | 0 |
 | R531: `experiments/carry_meta_v1/FINDINGS.md` and `docs/STRATEGY_BOOK.md` (critic `room_20261126/critic_r531_book.md`) | 22 | 15 | 4 | 0 |
-| Tail: `docs/reviews/reflection_20261126_tail.md` (critic `room_20261126/critic_tail.md`) | 22 | 19 | 3 | 3 |
-| Harvey: `docs/METHOD_LIBRARY.md` and `docs/reviews/december_decision_20261125.md` addendum 2026-11-26b (critic `room_20261126/critic_harvey.md`) | 16 | 11 | 8 | 2 |
+| Tail: `docs/archive/reflection_20261126_tail.md` (critic `room_20261126/critic_tail.md`) | 22 | 19 | 3 | 3 |
+| Harvey: `docs/METHOD_LIBRARY.md` and `docs/archive/december_decision_20261125.md` addendum 2026-11-26b (critic `room_20261126/critic_harvey.md`) | 16 | 11 | 8 | 2 |
 | **Total** | **144** | **102** | **29** | **6** |
 
 Per-page notes:
@@ -46,11 +46,11 @@ Per-page notes:
 | Type | Count | Example (path:line, exact short quote) |
 |---|---|---|
 | (a) status word or conclusion before the deciding observation | 21 | `docs/reviews/room_20261125d/triage.md:29`: "Closed tonight with data:" (critic: "Boros ... closed too cleanly"; page now "largely answered, not closed", `triage.md:41`) |
-| (b) number re-estimated or assumed when the lab held a measured one | 7 | `docs/reviews/reflection_20261125_o7.md:53`: "about 25 BTC a day near the money on BTC" (critic measured a median of 98.6 BTC in O3b's set, `docs/reviews/room_20261125c/critic_o7.md:20`) |
-| (c) unlike numerators, units or mixed samples | 15 | `docs/reviews/reflection_20261125_o7.md:47`: "About 45 bp a Saturday at the bid" (labelled "2022-25 average"; the figure includes 2026, `reflection_20261125_o7.md:216`) |
-| (d) formula input mapped to the wrong quantity | 10 | `docs/reviews/reflection_20261126_tail.md:45`: "1.5-5.5% a year" used as one rate; the deposit-weighted rates are Kraken 2.9% and Hyperliquid 5.5% (`reflection_20261126_tail.md:137-140`) |
+| (b) number re-estimated or assumed when the lab held a measured one | 7 | `docs/archive/reflection_20261125_o7.md:53`: "about 25 BTC a day near the money on BTC" (critic measured a median of 98.6 BTC in O3b's set, `docs/reviews/room_20261125c/critic_o7.md:20`) |
+| (c) unlike numerators, units or mixed samples | 15 | `docs/archive/reflection_20261125_o7.md:47`: "About 45 bp a Saturday at the bid" (labelled "2022-25 average"; the figure includes 2026, `reflection_20261125_o7.md:216`) |
+| (d) formula input mapped to the wrong quantity | 10 | `docs/archive/reflection_20261126_tail.md:45`: "1.5-5.5% a year" used as one rate; the deposit-weighted rates are Kraken 2.9% and Hyperliquid 5.5% (`reflection_20261126_tail.md:137-140`) |
 | (e) scout's or reader's claim used without verification | 12 | `docs/reviews/room_20261125d/triage.md:54`: "the FX act's 2026-12-03 date (statute not opened)"; also `reflection_20261126_tail.md:159`: "comes from an unverified aggregator" |
-| (f) misread of the lab's own file (PREREG, decision rule, prediction) | 9 | `experiments/xfund_eea_fwd/PREREG.md:6`: "Gate: 2 (forward paper)", read as a live rule (critic: `docs/reviews/room_20261126/critic_tail.md:21`, "R509's live rule": wrong); also `docs/reviews/reflection_20261125_greeks.md:175`: "I first wrote that this 'fits' my O3b prediction", against `docs/reviews/open_questions.md:31`: "at least 90% of the mean Sunday move" |
+| (f) misread of the lab's own file (PREREG, decision rule, prediction) | 9 | `experiments/xfund_eea_fwd/PREREG.md:6`: "Gate: 2 (forward paper)", read as a live rule (critic: `docs/reviews/room_20261126/critic_tail.md:21`, "R509's live rule": wrong); also `docs/archive/reflection_20261125_greeks.md:175`: "I first wrote that this 'fits' my O3b prediction", against `docs/reviews/open_questions.md:31`: "at least 90% of the mean Sunday move" |
 | (g) other | 28 | `docs/reviews/room_20261125b/critic_greeks.md:26`: "straddle 75-88 bp" (corrected to 75-86 at `reflection_20261125_greeks.md:146`) |
 
 (g) breaks down as: arithmetic and transcription (Greeks 2; R531 transcription of R507's t 11.94 is in (b)); assumed
@@ -64,7 +64,7 @@ and git-timestamp claims); margin and margin arithmetic (O7); and R531's "12 qua
 
 - Cleaner or more favourable to the bet (C): **60** of 102.
   Examples: `reflection_20261125_o7.md:185`, "In 2026 both gaps are about zero on both coins" (error made the
-  weekend gap look closed); `docs/reviews/reflection_20261126_tail.md:133`, "already handled by R509's live 3-day
+  weekend gap look closed); `docs/archive/reflection_20261126_tail.md:133`, "already handled by R509's live 3-day
   stale exit" (error made the tail look managed); Greeks "15-45×" at `reflection_20261125_greeks.md:111` (inflated
   the TSLA ratio).
 - Less favourable to the bet (L): **7** of 102.

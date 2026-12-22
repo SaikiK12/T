@@ -30,7 +30,7 @@
 | 15 | Harvey, Liu and Zhu's hurdle | "a t-ratio greater than 3.0" | NBER w20592 abstract, quoted in the same file §3.5 |
 | 16 | A3 (Bitfinex + Binance) | t 2.95 | `docs/STRATEGY_BOOK.md:67` |
 | 17 | QuantPad's net per trade | $10,128 / 1,027 = $9.86, under one ES tick ($12.50) | arithmetic on rows 1 and 3 |
-| 18 | R524 (A3's paper lane) under the Harvey floor | 54%: blocked; a pass buys a second forward period | `docs/reviews/december_decision_20261125.md`, addendum b |
+| 18 | R524 (A3's paper lane) under the Harvey floor | 54%: blocked; a pass buys a second forward period | `docs/archive/december_decision_20261125.md`, addendum b |
 
 ## 2. What the reel's map is, and the mechanism behind it
 - **The picture:**

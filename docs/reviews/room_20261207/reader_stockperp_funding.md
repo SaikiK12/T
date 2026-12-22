@@ -7,7 +7,7 @@ Scope: rule and documentation pages only. No market data, no funding or price hi
 
 - `docs/reviews/room_20261125/matrix_closed_market.md:224-238` (section 13, Kraken): product list, closed-window mark "not found", funding "unknown", EEA "unknown", hours conflict noted from a search summary only. Its D7 (line 349-352) says Kraken's closure rule is unpublished and the spec page was "not reached".
 - `matrix_closed_market.md:15-37` (section 1, trade.xyz): oracle EWMA, tau 30 min, discovery bounds, funding ×0.5, clamp conflict 0.0003 vs 0.0005, cap conflict 4%/h vs 0.5%/h, EEA "unknown".
-- `docs/reviews/reflection_20261125_census.md:22-34`: funding census. Kraken is listed as "floorless (premium only)". trade.xyz is listed as "xyz ×0.5" on the Hyperliquid floor.
+- `docs/archive/reflection_20261125_census.md:22-34`: funding census. Kraken is listed as "floorless (premium only)". trade.xyz is listed as "xyz ×0.5" on the Hyperliquid floor.
 - `docs/reviews/room_20261130/scout_tokenized_stocks.md`: Kraken xStocks "not available in the EEA [V]" (line 111 of `research/intake/idea_wave6_20261111.md`), Kraken's FAQ silent on it. Scout also noted Kraken's public REST has no xStocks pairs, so no data route through REST.
 - The lab holds trade.xyz perp bars in `data/xyz_wknd` (38 stocks). Not used here.
 

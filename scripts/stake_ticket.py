@@ -12,7 +12,7 @@ For each lane (R509 Kraken + Hyperliquid, R520 Deribit + Hyperliquid, R524 Bitfi
 - **Margin:** each lane's capital is split across its two venues so that both cross-margin accounts are the same move
   from liquidation, measured as the move against every leg at once (`worst_move`). `lab/margin.py`'s uniform move
   nets an account's long and short legs, which reads near-infinite for a mixed account. Rebalance below 30%, cut both legs pro rata if a
-  transfer cannot restore 25% (`docs/reviews/stake_dhl_20261123.md`).
+  transfer cannot restore 25% (`docs/archive/stake_dhl_20261123.md`).
 
 The header reads DRY RUN unless `--passed RID` names a read that has PASSED on its date. This tool never runs a read.
 
@@ -286,7 +286,7 @@ def main(argv=None):
     ap.add_argument("--out", default="")
     a = ap.parse_args(argv)
     if a.leverage > 2.5:
-        raise SystemExit("leverage above 2.5 is outside the stake rule (docs/reviews/stake_dhl_20261123.md)")
+        raise SystemExit("leverage above 2.5 is outside the stake rule (docs/archive/stake_dhl_20261123.md)")
     reg = lanes()
     rids = [x.strip() for x in a.lanes.split(",") if x.strip()]
     out = {rid: ticket_lane(rid, *reg[rid], a.capital / len(rids), a.leverage, a.offline) for rid in rids}

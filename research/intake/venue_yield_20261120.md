@@ -71,7 +71,7 @@
   Hyperliquid. Points are not counted, because their value is a hope until a token exists.
 
 ## For the stake plan
-- **Size.** The planned first stake (`docs/reviews/sizing_20261120.md`: $2,000 at most) is below Hyperliquid's $10k
+- **Size.** The planned first stake (`docs/archive/sizing_20261120.md`: $2,000 at most) is below Hyperliquid's $10k
   threshold, so that yield is not available to it.
 - **When it applies.** If a later stake passes $10k on Hyperliquid, switching on PM before opening positions adds about
   +1%/yr at today's rate. The cost is that collateral and perps share one liquidation account.

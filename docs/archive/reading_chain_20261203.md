@@ -6,12 +6,12 @@ sizing. A menu has no order and no reason to read anything first. This page ties
 answers one input of a single decision, and each has a source to read before its test is designed.
 
 ## 1. The decision they all serve
-The stake on the carry books, decided the day the December reads land (`docs/reviews/december_decision_20261125.md`).
+The stake on the carry books, decided the day the December reads land (`docs/archive/december_decision_20261125.md`).
 Thorp's growth rule needs four inputs, and today three of them are guesses:
 
 | Input | What it is | Today | Where today's value comes from |
 |---|---|---|---|
-| E | net edge per book at the cost we will really pay | taker cost from book walks; maker measured on two venues only | `docs/reviews/recost_20261130.md`; `experiments/passive_kraken_v1/FINDINGS.md:26`; `experiments/gatefill_fwd/FINDINGS.md:18-19` |
+| E | net edge per book at the cost we will really pay | taker cost from book walks; maker measured on two venues only | `docs/archive/recost_20261130.md`; `experiments/passive_kraken_v1/FINDINGS.md:26`; `experiments/gatefill_fwd/FINDINGS.md:18-19` |
 | s | how much of the in-sample edge survives choosing the rule | fixed at one half, by Thorp's advice, not measured | `CLAUDE.md` (Thorp principle); `docs/archive/SIZING_EVIDENCE.md:73-76` gives c* = t²/(t² + 1) but needs "the deflated, out-of-sample t", which the lab has never measured for the carry rule |
 | J | the jump: a venue failing or one leg squeezed | venue-failure hazard in `scripts/stake_kelly.py`; squeeze not modelled | LUNA day −85.9% of one book without filters (`docs/STRATEGY_BOOK.md:92`) |
 | ρ | how the books move together | −0.04 between two books' net funding (R508 and R519, 343 days); median 0.17 over the 12 pairs; about 0.35 in crash months | `docs/STRATEGY_BOOK.md:19-22` |

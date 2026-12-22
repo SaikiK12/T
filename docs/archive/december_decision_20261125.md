@@ -107,7 +107,7 @@
   on Lighter, OPENAI.
 
 ## Addendum 2026-11-26 (written before any December read): tail rules for stake 1
-From `docs/reviews/reflection_20261126_tail.md`, as corrected by the room's critic the same night.
+From `docs/archive/reflection_20261126_tail.md`, as corrected by the room's critic the same night.
 - **Venue failure costs about 2% of the stake a year** (Kraken 2.9%, Hyperliquid 5.5% a year per venue). That is
   about €40 a year, already subtracted in §1's net.
   - It is linear in the deposits. **Hold on each venue only the margin its legs need**, with the buffer at the stake
@@ -166,7 +166,7 @@ From `docs/reviews/reflection_20261126_tail.md`, as corrected by the room's crit
 
 ## Addendum 2026-12-03 (written before any December read): the level at real cost that a stake must clear
 The mapping above is unchanged. This adds one number to read beside each pass, from the reading chain's step 4
-(`docs/reviews/reading_chain_20261203.md` §8).
+(`docs/archive/reading_chain_20261203.md` §8).
 - **The break-even level.** In `scripts/stake_kelly.py`, a stake adds expected growth only if
   L × m − r > λ × (1 − recovery). Here L = 1.5 and r = 4.13%. λ is Kraken's and Hyperliquid's adjusted closure rates
   averaged (2.85% and 5.53% a year).
@@ -222,7 +222,7 @@ corrections to the addendum above, each recomputed (numbers first):
    - **For the owner:** set aside for stake 1 only money of which losing half at once is acceptable.
 4. **The costs line stands.** The critic read "Kraken 5 bp, HL 4.5 bp" in the strategy card as the measured cost.
    Those are the taker fees. The card's measured cost on thin Kraken books is 13.5-16.5 bp a side before fees
-   (`experiments/xfund_eea_v1/FINDINGS.md:84-85`, `docs/reviews/recost_20261130.md:9`).
+   (`experiments/xfund_eea_v1/FINDINGS.md:84-85`, `docs/archive/recost_20261130.md:9`).
 
 The Kan-Zhou line above is corrected too. It does not bind until a level SD of about 27 points, well above a 30-day
 read's 9.5, because the pair's daily variance is small. Its "simulation test" checks the quadratic approximation of

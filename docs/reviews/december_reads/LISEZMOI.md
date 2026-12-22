@@ -2,7 +2,7 @@
 
 Mise à jour : 2026-12-21T19:29:16Z (UTC). Cette page est réécrite à chaque passage du robot (`.github/workflows/claude-december-reads.yml`, chaque jour à 09:47 UTC du 13-12-2026 à fin juillet 2027 ; les regards complets de R509, R520 et R524 commencent en février).
 
-- **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent restent à toi.
+- **Ce que dit un verdict.** La règle de chaque lecture et l'action sont fixées depuis le 25-11 (`docs/archive/december_decision_20261125.md`, §2). Rien ici n'est un ordre : les ordres et l'argent restent à toi.
 - **La mise 1 est une calibration, pas un revenu.** Un regard de 30 jours ne fixe pas le niveau : son erreur type est d'environ 9,5 points par an (addendum 12-03b).
 - **N'y mets que de l'argent dont tu acceptes de perdre la moitié d'un coup** : la faillite d'une plateforme prend son dépôt, environ la moitié de la mise.
 - **Un FAIL qui suit un PASS l'emporte.** Les lecteurs de R523 et R527 appliquent le coupe-circuit d'une jambe même après un PASS, alors que leur PREREG dit qu'un verdict est final. Le plus prudent s'applique : la page montre le dernier verdict, et un coupe-circuit arrête la mise (décidé le 09-12, avant toute lecture).

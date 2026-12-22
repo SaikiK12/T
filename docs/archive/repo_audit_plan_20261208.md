@@ -2,7 +2,7 @@
 
 The owner asked on 2026-12-08: "seek all flaws or enhancements that need to be done in this repo; do the biggest plan or .md".
 
-**Page status.** The room critic read the first version ([critic_plan.md](room_20261208/critic_plan.md), 35
+**Page status.** The room critic read the first version ([critic_plan.md](../reviews/room_20261208/critic_plan.md), 35
 findings). This version applies them; section 9 lists each one.
 - The critic found that I had blamed the Gemini agent for three things that were mine: the GATES lines, the merge that
   brought in its engine commit, and the failing tests and unindexed docs.
@@ -16,7 +16,7 @@ findings). This version applies them; section 9 lists each one.
 - the truth of every number the lab has already published.
 
 **How it was made.**
-- Eleven Haiku auditors each covered one area and wrote one report in [room_20261208/](room_20261208/): code and
+- Eleven Haiku auditors each covered one area and wrote one report in [room_20261208/](../reviews/room_20261208/): code and
   tests, data, registry, workflows, docs, methodology, the Gemini agent's trading code, its claims, secrets and size,
   the Rust engine, and scripts.
 - I ran the lab board, the full unittest suite and `python -m lab integrity`, and measured the git history myself.
@@ -95,7 +95,7 @@ skipped.** These are the first failures on record. No push ran the suite for two
 - **The rule, and whose it is.** The lab's own register says: never run a dispersion monitor "on Kraken, Hyperliquid,
   Deribit, Bitfinex or Binance pairs after 2026-11-18 before the December read dates (it would show the sealed lanes'
   main driver early)" (`docs/reviews/open_questions.md:29`). The forward journals are sealed until their read dates
-  (`docs/reviews/december_blocker_check_20261130.md:17`).
+  (`docs/archive/december_blocker_check_20261130.md:17`).
   - This is my discipline, written in my register. AGENTS.md has no such rule, and nobody had told the Gemini agent.
   - Its fetches broke no rule addressed to it. They do put numbers from those windows into the repo, where I could
     read them by accident.

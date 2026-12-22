@@ -35,7 +35,7 @@ The lab's base rates say what that is usually worth: outside carry, in-sample pa
 1. **LST discount, Binance WBETH/ETH and BNSOL/SOL** (family LST).
    - The lab's own check of 2026-12-01 closed stETH on Curve but left exactly this open: "thinner LSTs (rETH, cbETH,
      wBETH, weETH), whose redemptions are slower or gated. data.binance.vision serves WBETHETH hourly klines"
-     (`docs/reviews/lst_queue_check_20261201.md:42-44`).
+     (`docs/archive/lst_queue_check_20261201.md:42-44`).
    - The Gemini code is the rule, fully coded and causal: fair rate from a 90th-percentile envelope over the past 168
      hours, long the LST and short the underlying below the entry discount, out above the exit
      (`five_family_extension_lab.py:131-145`, `:1316-1321`).
@@ -43,7 +43,7 @@ The lab's base rates say what that is usually worth: outside carry, in-sample pa
    - Against it: the 12-01 lens, "count the chances": stETH gave one touch in 3.3 years.
    - **Update, same day:** a count and a taker-fill pilot leave it open but fee-limited: as an overlay it adds
      +0.16 to +0.48 bp a day before fees, and the code's close fills book the bid as a buy price
-     (`docs/reviews/lst_discount_count_20261208.md`).
+     (`docs/archive/lst_discount_count_20261208.md`).
 2. **Pendle PT held to maturity** (family fixed yield).
    - The filter is `liq >= 2_500_000 and imp >= 8.0 and dtm >= 30` (`live_paper_trader.py:371`).
    - Held to maturity, the yield is fixed at purchase in the underlying's units. What a test measures is the marks,
@@ -65,7 +65,7 @@ The lab's base rates say what that is usually worth: outside carry, in-sample pa
 - **The engine changes** (NaN-safe ordering, a stricter reserved-path check, funding summed per bar) are a candidate
   engine v2 on a branch.
 - **Its arrival forced the guards.** The append-only and frozen-input checks now protect both agents
-  (`docs/reviews/repo_audit_plan_20261208.md`).
+  (`docs/archive/repo_audit_plan_20261208.md`).
 
 ## Room conduct
 - Reader B made one stray message call with a placeholder; it was denied and nothing was sent.

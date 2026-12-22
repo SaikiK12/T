@@ -35,7 +35,7 @@
     échantillon sur 47 jours (oct.-nov. 2026, deux des 12 paires déjà vues via R508 et R519), sous le cash à
     1,13 bp/jour (`docs/reviews/yields_20261203.md`, lignes A4).
   - Pour Kraken + Hyperliquid, ce qui fixe la taille de la mise est le saut : la faillite d'une plateforme, ni la
-    covariance ni l'erreur d'estimation (« The venue failure binds », `docs/reviews/reading_chain_20261203.md` §8).
+    covariance ni l'erreur d'estimation (« The venue failure binds », `docs/archive/reading_chain_20261203.md` §8).
     Or six livres candidats ont au moins une jambe sur Hyperliquid : A1, A2, A4 (en partie), B1, B3 (trade.xyz est
     sur Hyperliquid) et HLP. Une faillite « prend tout le dépôt sur cette plateforme d'un coup » (`yields_20261203.md`,
     ligne A1 à 1,5x) : des bots en parallèle sur une même plateforme ne réduisent pas ce saut.
@@ -50,7 +50,7 @@
     si le ratio bouge de plus de 10 %). Mais les FINDINGS de R526 le déconseillent sur des prix de dernière transaction
     (il double les pertes maximales, et coupait à tort sur Bitfinex). La mise 1 ne l'utilise pas.
 - **Ce qui décide l'argent :** les lectures de décembre, et rien d'autre, fixées d'avance dans
-  `docs/reviews/december_decision_20261125.md`.
+  `docs/archive/december_decision_20261125.md`.
 
 ## A. Portage « design gap »
 
@@ -71,12 +71,12 @@
 | Coûts | historique : 7/14/21 bp par jambe et par côté ; papier : coût mesuré du carnet à 1 000 $ + frais preneur (Kraken 5 bp, HL 4,5 bp) |
 | Preuve (en échantillon, 2025-12..2026-11, 343 jours) | **+24,28 %/an à 1x, t 7,39** ; chaque mois positif (`experiments/xfund_eea_v1/FINDINGS.md:19-23`) ; sur le moteur v2 (R525, R533) : +21,96 %/an, t 7,05 |
 | Oct.-nov. 2026 (R535, déjà vu via R508) | Kraken + HL **+7,5 %/an à 1x (t NW 2,44 ; t iid 1,20)**, +3,5 % à 3x ; manche Kraken (4 paires) +10,9 %/an, t NW 2,88 (iid 2,04) (`experiments/gap_breadth_ext_v1/FINDINGS.md`) |
-| Coûts réels | 2 à 3 fois l'hypothèse 1x (carnets fins à 13,5-16,5 bp par côté, environ 15-20 bp avec les frais). Tient jusqu'à environ 79 bp par côté avant de passer sous le placement sans risque en dollars à 4,13 % (un T-bill, pas le livret : le Livret A rapporte 1,5 %, 1,7 % proposé pour août 2026 par la Banque de France ; breadth sweep du 09-12) (`docs/reviews/recost_20261130.md`) |
+| Coûts réels | 2 à 3 fois l'hypothèse 1x (carnets fins à 13,5-16,5 bp par côté, environ 15-20 bp avec les frais). Tient jusqu'à environ 79 bp par côté avant de passer sous le placement sans risque en dollars à 4,13 % (un T-bill, pas le livret : le Livret A rapporte 1,5 %, 1,7 % proposé pour août 2026 par la Banque de France ; breadth sweep du 09-12) (`docs/archive/recost_20261130.md`) |
 | Capacité | 97 % du rendement vient de pièces à moins de 100 k$ de volume par jour sur Kraken ; 20 cases ≈ 40-100 k$ de capital |
 | Lecture en avant (R510, 20-11 au 19-12-2026) | **PASS** : 3,97 pb par jour net à 1x (0,79 € sur 2 000 €), 3,38 pb fermeture comptée ; à attendre ensuite environ 1,8 pb, avance sur le cash non établie (`experiments/xfund_eea_fast/FINDINGS.md`) |
 | Décision | R510 : fait, PASS le 19-12 ; R523 vers le 13-12 / 23-12 ; R527 vers le 15-12 / 25-12 ; R509 vers le 17-02 et le 18-05-2027 |
 | Si réussite | mise 1 : 2 000 € (Kraken + Hyperliquid), levier ≤ 1,5, euros en collatéral sur Kraken |
-| Maillon faible | un an de données Kraken ; l'usure : −34 % du niveau par an en médiane (de −22 à −109 % selon la paire), mesurée le 14-12 sur les 8 paires Bitfinex et Deribit (4 à 6 ans, dans l'échantillon), pas mesurable sur Kraken (un an). Prouvés le 14-12 (`docs/reviews/proofs_20261214/card_A1_axes.md`) : la formule de financement Kraken (page EEA : moyenne des primes, « no dampening »), la marge de maintien de 5 % (les 111 contrats en classes A-E), les frais (5 et 4,5 pb), l'euro en collatéral (décote 0 %). Risques ajoutés le 14-12 : Kraken peut régler d'office n'importe quel contrat et Hyperliquid fermer une jambe gagnante par ADL, ce qui laisse l'autre jambe seule ; 5 des 111 contrats ne sont plus cotés le 14-12. Ce qui fait le rendement mois par mois : la dispersion entre plateformes, dans les deux sens (corrélation 0,91 avec le \|écart\| des 20 plus grands, divisé par environ 3 en 2026 ; `docs/reviews/reflection_20261125_decay.md` §4) |
+| Maillon faible | un an de données Kraken ; l'usure : −34 % du niveau par an en médiane (de −22 à −109 % selon la paire), mesurée le 14-12 sur les 8 paires Bitfinex et Deribit (4 à 6 ans, dans l'échantillon), pas mesurable sur Kraken (un an). Prouvés le 14-12 (`docs/reviews/proofs_20261214/card_A1_axes.md`) : la formule de financement Kraken (page EEA : moyenne des primes, « no dampening »), la marge de maintien de 5 % (les 111 contrats en classes A-E), les frais (5 et 4,5 pb), l'euro en collatéral (décote 0 %). Risques ajoutés le 14-12 : Kraken peut régler d'office n'importe quel contrat et Hyperliquid fermer une jambe gagnante par ADL, ce qui laisse l'autre jambe seule ; 5 des 111 contrats ne sont plus cotés le 14-12. Ce qui fait le rendement mois par mois : la dispersion entre plateformes, dans les deux sens (corrélation 0,91 avec le \|écart\| des 20 plus grands, divisé par environ 3 en 2026 ; `docs/archive/reflection_20261125_decay.md` §4) |
 
 ### A2. Deribit + Hyperliquid (R520 papier ; R521 rapide)
 | Champ | Valeur |
@@ -92,10 +92,10 @@
 | Champ | Valeur |
 |---|---|
 | Règle | celle de A1 ; 69 pièces ; Binance 5 bp, Bitfinex 6,5 bp + carnets mesurés |
-| Preuve (historique) | **+3,5 %/an à 1x, t 2,95** (2021-01..2026-09, moteur actuel, R525). R507 donnait +5,2 % sur l'ancien moteur, et le t 11,94 que j'avais écrit d'abord ne correspond à aucune paire : erreur corrigée. Environ +3,1 %/an en 2025-26 **Sous le placement sans risque en dollars (4,13 %/an) dès 7 bp de coût** : ce livre ne bat pas le cash (`docs/reviews/recost_20261130.md`) ; sur les dix derniers mois, −5,5 %/an (R533) |
+| Preuve (historique) | **+3,5 %/an à 1x, t 2,95** (2021-01..2026-09, moteur actuel, R525). R507 donnait +5,2 % sur l'ancien moteur, et le t 11,94 que j'avais écrit d'abord ne correspond à aucune paire : erreur corrigée. Environ +3,1 %/an en 2025-26 **Sous le placement sans risque en dollars (4,13 %/an) dès 7 bp de coût** : ce livre ne bat pas le cash (`docs/archive/recost_20261130.md`) ; sur les dix derniers mois, −5,5 %/an (R533) |
 | Oct.-nov. 2026 (R535, paire non vue) | Bitfinex + Binance **−15,4 %/an à 1x (t NW −1,64 ; t iid −0,75)** ; les 4 paires Bitfinex perdent (manche −13,5 %/an, t NW −1,73, iid −0,71) (`experiments/gap_breadth_ext_v1/FINDINGS.md`) |
 | Décision | 90 et 180 jours notés, à partir du 25-11-2026 |
-| Maillon faible | les données Bitfinex sont les moins fiables des trois plateformes sans plancher ; t 2,95 est sous le seuil t > 3,0 de Harvey, Liu et Zhu (2016) pour une découverte faite parmi beaucoup de tests (NBER w20592 ; `docs/reviews/reflection_20261126_maps.md` §6). Repère seulement. Aucune règle ne change : la piste R524 est déjà bloquée à sa première lecture par le plancher de Harvey (54 %, addendum b de la décision de décembre) |
+| Maillon faible | les données Bitfinex sont les moins fiables des trois plateformes sans plancher ; t 2,95 est sous le seuil t > 3,0 de Harvey, Liu et Zhu (2016) pour une découverte faite parmi beaucoup de tests (NBER w20592 ; `docs/archive/reflection_20261126_maps.md` §6). Repère seulement. Aucune règle ne change : la piste R524 est déjà bloquée à sa première lecture par le plancher de Harvey (54 %, addendum b de la décision de décembre) |
 
 ### A0. Robustesse du paramètre (S1, mesuré le 26-11)
 - Entrer à 10 %/an (sortie 5 %) au lieu de 5 % (sortie 2,5 %) ne change rien sur 2024-2026 : +0,06 %/an à 3x (t 0,41),

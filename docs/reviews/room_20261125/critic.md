@@ -14,7 +14,7 @@ R462's `experiments/xyzwknd_v1/results/events.csv` and `cells.csv`, which are re
 - The only repo file written is this report. Scratch scripts are in
   `/tmp/claude-0/-home-user-T/a4c99094-0eba-54d5-9f6a-3abc85cabed2/scratchpad/` (critic_trend.py, critic_shortleg.py,
   critic_rel2.py).
-- `docs/reviews/december_decision_20261125.md` changed on disk while I worked (a margin-mode paragraph, commit 434a73eb).
+- `docs/archive/december_decision_20261125.md` changed on disk while I worked (a margin-mode paragraph, commit 434a73eb).
   I read the current version. Its 4.4% line is unchanged, and finding F8 applies to it.
 - Not verified here: venue fee and maintenance claims (Kraken 5% maintenance, Hyperliquid cross margin, census rows,
   Anthropic listing facts). I did not fetch any source.

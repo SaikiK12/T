@@ -11,8 +11,8 @@ Source tags: **primary** = protocol page fetched by me; **secondary** = search s
 ## 1. Lab state first (seen_rounds, pages read)
 
 - `scripts/seen_rounds.py --pages "JLP"`: R449 (`experiments/jlphedge_v1/FINDINGS.md`), `docs/reviews/approach_yield_20261203.md`,
-  `docs/reviews/room_20261203/yield_lanes_b.md`, `docs/reviews/pnl_ranking_20261111.md`.
-- `--pages "staking"`: `docs/reviews/room_20261201/scout_lst_queue.md`, `docs/reviews/lst_queue_check_20261201.md`,
+  `docs/reviews/room_20261203/yield_lanes_b.md`, `docs/archive/pnl_ranking_20261111.md`.
+- `--pages "staking"`: `docs/reviews/room_20261201/scout_lst_queue.md`, `docs/archive/lst_queue_check_20261201.md`,
   `docs/reviews/venue_access_fr_20261110.md`, `docs/reviews/room_20261125/matrix_margin_liquidation.md`.
 
 **What is new about JLP (R449 only said):** the lab already holds the JLP book. Hedged JLP (1x, 1,014 days,

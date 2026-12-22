@@ -17,8 +17,8 @@ held by others: time-series momentum (R800), event-day straddles and weekday vol
 - **Found by search and wrong for the purpose:** Mitchell, Pulvino and Stafford (2002, JF) is on equity carve-out
   mispricing, not convertible arbitrage, so no convertible-arbitrage candidate survives this scout.
 - **Lab overlap checked only by seen_rounds hit lists:** `tail`, `skew`, `jump` and `momentum` hit pages such as
-  `docs/reviews/room_20261125b/options_archive.md`, `docs/reviews/reflection_20261126_tail.md` and
-  `docs/reviews/literature_edges_verified_20261207.md`. I did NOT open them, so each overlap claim below is marked
+  `docs/reviews/room_20261125b/options_archive.md`, `docs/archive/reflection_20261126_tail.md` and
+  `docs/archive/literature_edges_verified_20261207.md`. I did NOT open them, so each overlap claim below is marked
   "to check". GEX is covered by `docs/methods/gex.md` (rung table; GX6 and R528 NULL); OT1 and O2, O7d, RANGE1 and
   CONVEX1 are in `docs/reviews/open_questions.md` (lines 48, 64, 83-89). `docs/reviews/twenty strategies` does not exist.
 - The CONVEX1 row of open_questions (TS momentum on 23 non-crypto series, 2013-2026) is already the lab's standing
@@ -152,7 +152,7 @@ held by others: time-series momentum (R800), event-day straddles and weekday vol
 - **Rule:** w_t = c / σ̂²_{t−1}, σ̂² realised variance over the prior month, c set to a constant risk target.
 - **Paper:** Moreira, A. and Muir, T. (2017), "Volatility-Managed Portfolios", Journal of Finance 72(4), 1611-1644;
   NBER w22208. **Not read**: NBER returned 403. Counter-evidence: Cederburg, O'Doherty, Wang and Yan (2020, JFE)
-  found the scaling does not hold out of sample; the lab's own file `docs/reviews/literature_edges_verified_20261207.md`
+  found the scaling does not hold out of sample; the lab's own file `docs/archive/literature_edges_verified_20261207.md`
   reports a live refutation on 8 alts (2025 window). I cite the lab's summary and did not verify it.
 - **Skew:** the scaling cuts exposure before crashes, so it is positive-skew on paper. The out-of-sample result is the
   open question.

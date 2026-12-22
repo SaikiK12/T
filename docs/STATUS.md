@@ -23,7 +23,7 @@
   - R547 (écart de conception sur les perps d'actions, Kraken contre trade.xyz, échantillon réservé de Kraken lu une
     fois le 07-12) : **ÉCHEC**, 0,41 pb par jour à 1x (0,08 € par jour sur 2 000 €), sous le cash ; TSLA en porte
     0,38. L'écart a changé de signe en juillet 2026 ([FINDINGS](../experiments/stockperp_gap_v1/FINDINGS.md)).
-- **08-12-2026, audit complet du dépôt :** [plan](reviews/repo_audit_plan_20261208.md). Les urgences avant la
+- **08-12-2026, audit complet du dépôt :** [plan](archive/repo_audit_plan_20261208.md). Les urgences avant la
   lecture du 13-12 : deux agents sur une branche (239 lignes effacées des fichiers en ajout seul), des fenêtres
   scellées téléchargées par les scripts de Gemini, une CI qui ne tourne jamais sur la branche de travail, le
   moteur gelé modifié, et des lectures de décembre sans exécution planifiée.
@@ -34,7 +34,7 @@
     côté, sans promotion) laisse au mieux +0,27 pb même en ordres passifs, sous les 0,39 nécessaires. Depuis le
     11-10-2025, Binance Margin évalue WBETH et BNSOL au taux de conversion, ce qui supprime les ventes forcées du
     10-10 sur Margin. Le backtest de Gemini, rempli à la clôture horaire, compte 48-60 % d'écart achat-vente
-    ([page](reviews/lst_discount_count_20261208.md)). Le seul gros gain, le 10-10-2025 (−80 % dans l'heure), relève de M073.
+    ([page](archive/lst_discount_count_20261208.md)). Le seul gros gain, le 10-10-2025 (−80 % dans l'heure), relève de M073.
   - PT Pendle tenus à l'échéance (GE2) : un relevé quotidien de tous les marchés tourne depuis le 08-12 (branche
     `claude/pendle-data`). L'API ne sert pas l'historique des marchés marqués « market is unsafe ». Les journaux des
     usines de Pendle les listent tous (699 marchés sur Ethereum), et un nœud d'archive gratuit sert leur état passé :
@@ -64,7 +64,7 @@
 - **09-12-2026, Kraken relu par un critique :** aucun blocage au niveau d'intérêt de Binance (1,25e-5 par heure),
   mais d'autres concentrations ne sont pas examinées (OPN). Les plafonds sont propres à chaque contrat : la plupart
   passent de ±0,25 % à ±0,5 % par heure à partir du 02-06, et DEXE atteint 2 % par heure en juillet
-  ([page](reviews/kraken_funding_check_20261208.md)).
+  ([page](archive/kraken_funding_check_20261208.md)).
   - Lectures de décembre : une sauvegarde sur GitHub les lance à leur date si cette session tombe. R514 n'a que
     8 jours sur 30 : sa lecture glisse en janvier.
 - **09-12-2026 (soir), R550, R553 et le rangement du dépôt :**
@@ -252,8 +252,8 @@
   - **Le portage entre plateformes :** les 12 paires « sans plancher × plancher » paient sur 2021-2026, dans
     l'échantillon (R525). **Mais le plancher n'est pas prouvé comme cause** (R533) : mois par mois, le gain suit la
     dispersion des financements entre plateformes, dans les deux sens, et cette dispersion a été divisée par environ 3
-    en 2026 ([détail](reviews/reflection_20261125_decay.md)). Le gain attendu de la mise 1 est petit : environ
-    40-50 € par an au-dessus du cash ([détail](reviews/december_decision_20261125.md)). C'est une mise de
+    en 2026 ([détail](archive/reflection_20261125_decay.md)). Le gain attendu de la mise 1 est petit : environ
+    40-50 € par an au-dessus du cash ([détail](archive/december_decision_20261125.md)). C'est une mise de
     calibration, pas un revenu. Bilan de la semaine : [auto-évaluation 5](reviews/self_review_20261130.md).
   - **Méthode, comparée aux quants (01-12) :**
     - Le lab cherche au bon endroit : le portage, là où les articles disent qu'un petit compte peut gagner.
@@ -279,7 +279,7 @@
   - **Ma propre formule, GEX × net premium (02-12, R538) :**
     - Dérivée du flux de couverture des dealers : le GEX est un multiplicateur sans direction, 1/(1 − κ) ; le net
       premium (le flux d'options signé, en delta) donne le sens. Le bon mélange est un produit, pas une somme
-      ([page](reviews/feedback_number_20261202.md)).
+      ([page](archive/feedback_number_20261202.md)).
     - Testée une fois sur 2024-2026 : le mélange ne prédit rien (nul). L'amplification que la formule exige est
       rejetée à sa propre taille sur BTC et ETH : moins de 5 % de ce qu'elle prédit
       ([résultat](../experiments/kappa_amplify_v1/FINDINGS.md)).
@@ -319,8 +319,8 @@
     - Rappel : les décisions des pistes papier tombent en 2027 (R278 en janvier, R390 en février, R509 en février) ;
       les lectures de décembre sont des premiers regards.
 
-    ([détail](reviews/reflection_20261201_quants.md))
-  - **Les étapes reliées aux lectures (03-12, demande du propriétaire)** ([chaîne](reviews/reading_chain_20261203.md)).
+    ([détail](archive/reflection_20261201_quants.md))
+  - **Les étapes reliées aux lectures (03-12, demande du propriétaire)** ([chaîne](archive/reading_chain_20261203.md)).
     Chaque étape suivante sert une entrée de la mise : gain net, décote, saut, corrélation. Elle a sa source, lue avant
     le test. Cinq lectures faites : López de Prado, Thorp, Brunnermeier-Pedersen, Albers et Guéant, Hastie-Tibshirani-
     Friedman et Efron-Hastie.
@@ -344,7 +344,7 @@
       - les pièces que tiennent ces règles, et leur coût mesuré à la taille de la mise ;
       - le modèle de frais en ordres posés (étape 2) ;
       - la mise conjointe des livres, avec la faillite d'une plateforme (étape 4).
-  - **Lectures en parallèle, suite (03-12 après-midi)** ([chaîne](reviews/reading_chain_20261203.md), §7-8).
+  - **Lectures en parallèle, suite (03-12 après-midi)** ([chaîne](archive/reading_chain_20261203.md), §7-8).
     Sept lectures de plus, en parallèle, vérifiées sur la page là où elles changent une décision : Kan-Zhou,
     MacLean-Thorp-Ziemba, Lo-MacKinlay-Zhang, les règles d'ADL des plateformes, Grossman-Zhou (via Cherny-Obłój), les
     faillites des grandes plateformes (surtout des sources de presse), Moallemi-Sağlam (le coût du retard).
@@ -412,7 +412,7 @@
     - **Combien miser (Thorp, 24-11).** Sans levier, la moitié de l'avantage mesuré ne bat pas le cash. Avec un
       levier de 2, la mise ne paie que si les plateformes font faillite moins de 2,5 à 5 % des années. Il faut donc
       répartir les dépôts : Hyperliquid porte aujourd'hui 38 % des dépôts. Miser au plus la moitié de la taille
-      optimale ([détail](reviews/stake_dhl_20261123.md)).
+      optimale ([détail](archive/stake_dhl_20261123.md)).
     - **Risque de faillite des plateformes, mesuré (24-11).** Les études sur 822 plateformes donnent, pour les
       nôtres, 1,5 à 5,5 % de fermeture par an et la moitié récupérée. Cela coûte environ 2 % par an de la mise. On
       ne mise que si la lecture papier confirme au moins environ 5 %/an d'avantage.
@@ -423,7 +423,7 @@
     - Les gains relèvent de l'article 150 ter du CGI, environ 31,4 % sur le net de l'année ; les comptes étrangers se
       déclarent sur le formulaire 3916-bis.
     - L'objectif de « percée » est de 10 000 €/an au-dessus du cash après impôt.
-    - Le plan de capital est en trois paliers ([détail](reviews/answers_20261124.md)).
+    - Le plan de capital est en trois paliers ([détail](archive/answers_20261124.md)).
   - **Pourquoi le portage a baissé en 2026 (25-11).** Le livre Kraken + Hyperliquid (R508) gagne sur l'écart de
     financement entre les deux plateformes, dans les deux sens.
     - Cet écart était énorme pendant la baisse de l'hiver et a été divisé par environ 3 depuis. Pour une baisse
@@ -431,15 +431,15 @@
       usure de fond.
     - À attendre pour la mise : environ 1 % par mois au niveau de l'automne. Après la décote de prudence, l'impôt et
       le cash en euros, cela fait environ +2,5 %/an de mieux que le cash à levier 1. C'est mince
-      ([détail](reviews/reflection_20261125_decay.md)).
+      ([détail](archive/reflection_20261125_decay.md)).
     - **Correction (25-11, sur 5,7 ans et 12 paires).** La famille paie surtout **après les hausses**, pas dans les
       baisses. Elle s'use d'environ 30 % de son niveau par an. Hors Kraken (Bitfinex, Deribit), elle ne gagne plus
       rien en 2026. Seules les petites pièces de Kraken paient encore, et elles s'useront aussi.
     - **Ce que ça change.** La valeur est dans la découverte rapide des nouveaux écarts (nouvelles plateformes,
       nouvelles cotations), pas dans un seul écart. Mes prévisions écrites pour les lectures de décembre : Kraken
-      environ 1 chance sur 2, Deribit et Bitfinex environ 1 sur 10 ([détail](reviews/reflection_20261125_trend.md)).
+      environ 1 chance sur 2, Deribit et Bitfinex environ 1 sur 10 ([détail](archive/reflection_20261125_trend.md)).
   - **Décisions de décembre fixées d'avance (25-11).** Pour chaque lecture, ce qu'elle déclenche est écrit avant le
-    résultat ([détail](reviews/december_decision_20261125.md)).
+    résultat ([détail](archive/december_decision_20261125.md)).
     - Une réussite côté Kraken (R510, R523 ou R527) mène à une **mise 1 de 2 000 €** sur Kraken + Hyperliquid
       uniquement.
     - Une réussite côté Deribit ou Bitfinex ne suffit pas : leur résultat net est d'environ 0 en 2026.
@@ -449,7 +449,7 @@
     le plancher (Drift l'a même relevé en 2026). Il n'y aura donc pas de nouvelle plateforme « sans plancher », et la
     faille ne s'agrandira pas. Les nouvelles rentes sont à chercher là où la demande est neuve : actions 24 h/24,
     contrats avant cotation (avant une introduction en bourse ou un lancement de jeton), marchés de paris
-    ([détail](reviews/reflection_20261125_census.md)).
+    ([détail](archive/reflection_20261125_census.md)).
   - **Seconde famille à suivre (24-11) : le retour du week-end sur les perps d'actions** (xyz et Lighter, R463 et
     R467 en papier depuis le 13-11).
     - Le carnet est le plus mince de la semaine à l'heure d'entrée (dimanche 19 h, heure de New York). La taille utile
@@ -464,10 +464,10 @@
         environ.
       - **Piste R530, figée le 25-11.** Elle compte dès le week-end du 4-12 ; décision au 20e week-end compté
         (vers fin avril 2027) ou au 30e (vers juillet). Thanksgiving, Noël et le Nouvel An sont exclus
-        ([détail](reviews/reflection_20261125_power.md)).
+        ([détail](archive/reflection_20261125_power.md)).
       - **Taille pour toi :** sur xyz, la plupart de ces marchés ont une marge isolée par position. Avec 10 000 €,
         c'est environ 1 000 $ par trade, soit environ 2 000 $/an si l'avantage réel vaut la moitié du passé.
-  - **Les Greeks (gamma, charm, vanna, vomma), réflexion du 25-11** ([détail](reviews/reflection_20261125_greeks.md),
+  - **Les Greeks (gamma, charm, vanna, vomma), réflexion du 25-11** ([détail](archive/reflection_20261125_greeks.md),
     questions O1-O6 dans [le registre](reviews/open_questions.md)).
     - **Un seul chiffre décide :** le flux **net** que les dealers doivent trader, divisé par le volume au moment où
       ils doivent le faire.
@@ -513,8 +513,8 @@
     - Kraken (R510, R523, R509) : 5 à 7 %. La réussite compte.
     - R527 à 20 jours, R521, Deribit (R520), Bitfinex (R524), week-end xyz (R530) : 11 à 78 %. Une réussite y
       achète une seconde période de papier, pas de l'argent.
-    - Écrit avant les lectures ([détail](reviews/december_decision_20261125.md)).
-  - **Les risques de queue de la mise 1 (26-11)** ([détail](reviews/reflection_20261126_tail.md)).
+    - Écrit avant les lectures ([détail](archive/december_decision_20261125.md)).
+  - **Les risques de queue de la mise 1 (26-11)** ([détail](archive/reflection_20261126_tail.md)).
     - **Le risque principal est la faillite d'une plateforme** : environ 2 % de la mise par an (Kraken 2,9 %,
       Hyperliquid 5,5 %), soit à peu près autant que ce que la mise doit rapporter net. Ce coût est déjà déduit des
       40-50 €/an. Règle : ne laisser sur chaque plateforme que la marge nécessaire.
@@ -524,7 +524,7 @@
     - **Kraken délise sans préavis garanti**, au prix moyen du spot sur 60 minutes qu'il fixe lui-même.
     - **Outil prêt : `scripts/stake_watch.py`.** Lancé chaque heure pendant la mise, il signale un délistage ou un ADL.
       À la première exécution, il a déjà signalé PF_ACEUSD, délisté le 27-11. Une liste d'actions dit quoi fermer
-      dans l'heure ([addendum](reviews/december_decision_20261125.md)).
+      dans l'heure ([addendum](archive/december_decision_20261125.md)).
   - **Ma calibration (25-11).** Toutes mes probabilités écrites vont maintenant dans `registry/forecasts.csv` (20
     prévisions, 7 tranchées).
     - Score de Brier 0,249, autant qu'un 50/50 constant : rien n'est établi à 7 cas.
@@ -532,7 +532,7 @@
     - Règle nouvelle : pas de mot comme « réglé » ou « mort » avant l'observation décisive.
 - **Le plan (17-11-2026, revu le soir même).** Une seule question : faut-il mettre une petite mise réelle sur le
   portage de financement entre plateformes, et sur quel livre ? Après ton objection et une
-  [salle de réflexion](reviews/room_haiku_20261117.md), le plan avance à deux vitesses :
+  [salle de réflexion](archive/room_haiku_20261117.md), le plan avance à deux vitesses :
   - **En semaines.** Trois choses :
     - la mesure des ordres posés sur Gate (R498), lue du 1er au 7 décembre ;
     - une réplique du portage sur une plateforme jamais lue (Bitfinex répond depuis ici), avec ses règles figées avant
@@ -630,7 +630,7 @@
     les coûts du portage ([résultat](../experiments/passive_kraken_v1/FINDINGS.md)).
   - **Vérification en direct (R514, dès le 21-11).** Chaque décision Kraken de R509/R512 relève le vrai meilleur prix ;
     6 h plus tard, on vérifie si l'ordre passif aurait été servi et à quel coût. Décision après 30 jours.
-  - **Taille des positions ([note](reviews/sizing_20261120.md)).** En marge isolée, un pic sur une petite pièce
+  - **Taille des positions ([note](archive/sizing_20261120.md)).** En marge isolée, un pic sur une petite pièce
     liquide une jambe dès 0,6x ; en marge croisée par plateforme, le plafond monte vers 6,5x. Proposition pour la
     première mise : 2 000 $ au plus, marge croisée, levier 2x au plus, arrêt à −3 %.
   - **Lancement à l'heure.** GitHub ne lançait le portage qu'une fois par jour, souvent après 7 h (jour compté « en
@@ -830,7 +830,7 @@ session; an item that needs the owner stops and asks:
 5. Rewrite this page if anything changed.
 
 ## 5. The plan to 2027-05 (from 2026-11-17; reasons in [the plan](reviews/plan_20261117.md))
-**Revised the same evening** ([plan](reviews/plan_20261117.md) section 9, [room](reviews/room_haiku_20261117.md)).
+**Revised the same evening** ([plan](reviews/plan_20261117.md) section 9, [room](archive/room_haiku_20261117.md)).
 Where it differs from items 1-6 below, the revision wins:
 - **History has established the premium as well as it can; forward paper cannot prove the return.** At 90 days the
   expected t is about 1.2-1.3. Paper tests mechanics and regime.

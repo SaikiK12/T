@@ -28,7 +28,7 @@
 - **What the combination does.** It keeps most of the return and cuts the drawdown to a third of the best single book.
   Each book's edge comes from different coins' funding extremes on different venues, so their noise does not add up.
 - **What it is worth.** A higher Sharpe at the same drawdown means more leverage for the same risk of ruin. The limit
-  then becomes each venue's liquidation and transfer delays (`docs/reviews/stake_dhl_20261123.md`), not the market.
+  then becomes each venue's liquidation and transfer delays (`docs/archive/stake_dhl_20261123.md`), not the market.
 - **Venue risk.** Four venue pairs also spread venue-failure risk.
 
 ## The framework, as the lab now runs it

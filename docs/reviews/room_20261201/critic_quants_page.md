@@ -1,4 +1,4 @@
-# Critic report: docs/reviews/reflection_20261201_quants.md (second pass, after the R186/R187 change)
+# Critic report: docs/archive/reflection_20261201_quants.md (second pass, after the R186/R187 change)
 
 The page changed after my first read. I checked the current text (211 lines). The old Fermi section is gone, so my earlier
 Fermi points are withdrawn. The Fermi arithmetic itself was right (mean gross 5.4, mean cost 7.4, ratio 0.73, net +1.7 and

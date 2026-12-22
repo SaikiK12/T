@@ -25,9 +25,9 @@ To guarantee conflict-free merging against upstream `main`:
      - `scripts/fetch_untested_26_data.py` & `scripts/untested_26_empirical_lab.py`
      - `scripts/fetch_deepened_4venue_data.py` & `scripts/deepened_edges_lab.py`
      - `docs/archive/MASTER_REPO_CATALOG_20261208.md`
-     - `docs/reviews/five_family_research_extensions_20261208.md`
-     - `docs/reviews/untested_26_empirical_proof_20261208.md`
-     - `docs/reviews/deepened_edges_master_proof_20261208.md`
+     - `docs/archive/five_family_research_extensions_20261208.md`
+     - `docs/archive/untested_26_empirical_proof_20261208.md`
+     - `docs/archive/deepened_edges_master_proof_20261208.md`
      - `docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md`
      - `tests/test_repo_audit_and_five_families.py`, `tests/test_untested_26_empirical.py`, `tests/test_deepened_edges.py`
    - Compact verified JSON reports (`paper_ledger/*_report.json`, `paper_ledger/live_paper_state.json`, append-only `paper_ledger/live_paper_journal.jsonl`) remain tracked and lightweight (`< 50 KB` each).

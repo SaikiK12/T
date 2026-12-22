@@ -1,4 +1,4 @@
-"""Score the lab's written probability forecasts (register Q25; docs/reviews/reflection_20261125_calibration.md).
+"""Score the lab's written probability forecasts (register Q25; docs/archive/reflection_20261125_calibration.md).
 
 registry/forecasts.csv is an append-only journal: a `forecast` row is written when the probability is written
 (before the outcome), and a `resolve` row is appended when the outcome is known. Rows are never edited.

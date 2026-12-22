@@ -9,9 +9,9 @@ i cant make it fully work rn". Claude works this queue meanwhile and marks each 
 - E1: `server.ts` now listens on 127.0.0.1 unless `HOST` is set (or Cloud Run's `K_SERVICE`), and the live tick has
   an in-flight guard (P0-7).
 - E3.1 (GE1): done. The count, the taker-fill pilot, Binance's fee page and its Margin collateral rule
-  (`docs/reviews/lst_discount_count_20261208.md`): leaning closed at retail fees.
+  (`docs/archive/lst_discount_count_20261208.md`): leaning closed at retail fees.
 - E3.5 (venue doubts): Kraken measured on its own prints, no interest floor and a cap doubled on 2026-06-02
-  (`docs/reviews/kraken_funding_check_20261208.md`); formulas of Kraken, Deribit and Hyperliquid read
+  (`docs/archive/kraken_funding_check_20261208.md`); formulas of Kraken, Deribit and Hyperliquid read
   (`docs/reviews/room_20261208/reader_funding_formulas.md`). Deribit's pages refuse the fetch (403, twice); its prints
   measured instead (`scripts/check_deribit_funding_rule.py`): no pin at the interest level, a pin at exactly zero
   (`docs/methods/carry.md`, 2026-12-09).
@@ -34,8 +34,8 @@ is never traded for quantity: a task is done only when its evidence is committed
 1. `AGENTS.md`: the lab's rules. It wins every conflict.
 2. `docs/guides/ROOM.md`, section "Gemini agent, from 2026-12-08": your ten rules. They are summarized in section 2 below,
    but the file is the authority.
-3. `docs/reviews/repo_audit_plan_20261208.md`, sections 1-2: what went wrong between us, and why the guards exist.
-4. `docs/reviews/gemini_candidates_triage_20261208.md`: your candidate rules, sorted. Four are new payers the lab
+3. `docs/archive/repo_audit_plan_20261208.md`, sections 1-2: what went wrong between us, and why the guards exist.
+4. `docs/archive/gemini_candidates_triage_20261208.md`: your candidate rules, sorted. Four are new payers the lab
    wants tested.
 5. `docs/reviews/open_questions.md`: rows GE1, GE2, O8 and every row marked "open".
 6. `CLAUDE.md`, the section "How I approach a subject": the one page the lab writes before any test.
@@ -196,7 +196,7 @@ Each dossier holds:
 
 Topics:
 1. **GE1, LST discounts on Binance.** Claude already did the count and a taker-fill pilot (2026-12-08,
-   `docs/reviews/lst_discount_count_20261208.md`, `scripts/pilot_lst_discount.py`): as an overlay the regular
+   `docs/archive/lst_discount_count_20261208.md`, `scripts/pilot_lst_discount.py`): as an overlay the regular
    discount adds +0.16 to +0.48 bp a day before fees at taker fills, the fee decides its sign, and the hourly closes
    overstate it by the spread. Do not repeat it. What is left:
    - Binance's own pages: the spot maker and taker fee on WBETH/ETH and BNSOL/SOL (any zero-fee promotion, with its
@@ -204,7 +204,7 @@ Topics:
    - the same discount on venues Claude did not read (rETH, cbETH, weETH on DEX pools; Bybit's or OKX's LST pairs):
      count only, on data to 2026-11-18, with the bid-ask bounce in mind (fill at the next opposite-side trade, never at
      a close);
-   - what the lab found on stETH (`docs/reviews/lst_queue_check_20261201.md`).
+   - what the lab found on stETH (`docs/archive/lst_queue_check_20261201.md`).
 2. **GE2, Pendle PT held to maturity:**
    - the Pendle V2 AMM and PT/YT mechanics, and how redemption at maturity works;
    - every historical incident: depegs of underlyings, exploits, paused markets;

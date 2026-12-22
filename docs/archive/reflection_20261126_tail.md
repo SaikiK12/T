@@ -5,7 +5,7 @@
   Thorp's rule sizes by the jump, not by the variance.
 
 ## 0. What the lab already knows
-- **The stake** (`docs/reviews/december_decision_20261125.md` §3):
+- **The stake** (`docs/archive/december_decision_20261125.md` §3):
   - €2,000 split between Kraken (EEA derivatives) and Hyperliquid;
   - cross margin on each account, at most 1.5x;
   - closed at −25% of the stake or at R509's kill switch (cumulative net below −3%).
@@ -17,7 +17,7 @@
     the 20% blowout. Explaining that is strand 1 below;
   - the worst 1% of trades carry 32% of all losses.
 - **Venue failure:** the stake note's measured range is 1.5-5.5% a year of closure for venues like ours, with about
-  half recovered (`docs/reviews/stake_dhl_20261123.md`).
+  half recovered (`docs/archive/stake_dhl_20261123.md`).
 - **The hourly stop is contested:** R525 recommends one, and R526's findings advise against it on last-trade
   prices. The stake does not use it.
 - **Data held:**

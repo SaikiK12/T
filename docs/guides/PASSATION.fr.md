@@ -38,7 +38,7 @@ arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment r
   non plus, et la copie du dépôt, `docs/guides/carte_du_lab.html`, date du 1er décembre).
 
 ## 3. Le calendrier et ce que dit chaque verdict
-La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). La page
+La table est fixée depuis le 25-11 (`docs/archive/december_decision_20261125.md`, §2). La page
 [LISEZMOI](../reviews/december_reads/LISEZMOI.md) la redit à chaque passage, avec le dernier verdict.
 
 | Date (environ) | Lecture | Si PASS | Sinon |

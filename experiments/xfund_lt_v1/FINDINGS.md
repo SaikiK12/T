@@ -158,7 +158,7 @@ At R275's uniform 7 / 14 / 21 bp per leg (from the same daily file, `results/aud
   the owner's call (AGENTS.md rule 5). Until then the lane is paper only.
 
 ## Audit note, 2026-11-04 (outside the frozen record; the verdict is not changed)
-These are recomputed diagnostics from the [review](../../docs/reviews/hidden_edge_audit_20261104.md).
+These are recomputed diagnostics from the [review](../../docs/archive/hidden_edge_audit_20261104.md).
 - **F6, freshness.** The engine counts a day as fresh only when a bar ends at midnight. That favours hourly Lighter
   over daily venues in the identity guard. With daily Lighter bars, MEXC+Lighter falls from 6.20 to 3.67 %/yr. The
   frozen rule still passes.

@@ -1,6 +1,6 @@
 # Best Edge Proved & Live Paper-Trading Deployment (2026-12-07)
 
-**Scope & Constraints:** France/EEA retail access, small capital (€2,000 Stake 1 calibration sizing), non-HFT latency, common `bp/day` scale against euro/USD cash (`1.13 bp/day = 4.13%/yr`) and the venue-risk break-even hurdle (`1.52 bp/day = 5.55%/yr`, `docs/reviews/december_decision_20261125.md`). **Strictly paper trading only (`REAL_ORDERS_ENABLED = False`)** — zero real orders, zero credentials, zero edits to frozen `PREREG.md`/`FINDINGS.md`/`AGENTS.md`, and strictly excludes sealed R446/R447 HLP & LLP forward windows after `2026-11-10`.
+**Scope & Constraints:** France/EEA retail access, small capital (€2,000 Stake 1 calibration sizing), non-HFT latency, common `bp/day` scale against euro/USD cash (`1.13 bp/day = 4.13%/yr`) and the venue-risk break-even hurdle (`1.52 bp/day = 5.55%/yr`, `docs/archive/december_decision_20261125.md`). **Strictly paper trading only (`REAL_ORDERS_ENABLED = False`)** — zero real orders, zero credentials, zero edits to frozen `PREREG.md`/`FINDINGS.md`/`AGENTS.md`, and strictly excludes sealed R446/R447 HLP & LLP forward windows after `2026-11-10`.
 
 ---
 
@@ -15,7 +15,7 @@ Ten targeted web searches across arXiv/SSRN, DeFi analytics, and derivatives mic
    - **Hedged LST Staking + Short Perp** (`JitoSOL` / `mSOL` + dynamic best-venue short `SOL` perp): protocol issuance + MEV tips (`5.0–5.8%/yr`) provide a permanent positive floor even when perp funding compresses to zero, stacking positive perp funding on top when sentiment is bullish.
    - **Pendle V2 Fixed-Yield Stablecoin Principal Tokens (PTs) & Boros Rate Swaps:** Retail speculators overpay for Yield Tokens (YTs) chasing points/airdrops, discounting PTs into fixed zero-coupon yields (`8–23%` APY across `$2.5M–$17M` pools on Arbitrum/Ethereum) with zero directional crypto delta.
 4. **Why Options VRP & HIP-3 Weekend Gaps Were Excluded from Core Stake 1:**
-   - Naked Deribit daily short straddles/strangles carry severe negative-skew/fat-tail jump risk ("W-shaped pricing kernel") and the repo's options family stands at `0/14` passes (`docs/reviews/feedback_number_20261202.md`).
+   - Naked Deribit daily short straddles/strangles carry severe negative-skew/fat-tail jump risk ("W-shaped pricing kernel") and the repo's options family stands at `0/14` passes (`docs/archive/feedback_number_20261202.md`).
    - HIP-3 stock perps show real weekend price discovery, but off-hours oracle lock and unhedgeable weekend cash legs create gap risk; R530 already runs forward separately.
 
 ---

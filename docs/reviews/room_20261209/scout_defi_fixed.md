@@ -11,7 +11,7 @@ Kraken, Hyperliquid, Deribit, Bitfinex or Binance data after 2026-11-18. Every n
   Nothing on Liquity, crvUSD, Term Finance, Notional, Spectra, EigenLayer, Rocket Pool, cbETH or weETH.
 - Lab rows that bear on the candidates:
   - MA-S1, stETH withdrawal discount: `docs/reviews/open_questions.md:40`. Tested on the stETH/ETH Curve pool only:
-    `docs/reviews/lst_queue_check_20261201.md`, daily series 2023-05..2026-08. Pool low never below 0.9975 in any year
+    `docs/archive/lst_queue_check_20261201.md`, daily series 2023-05..2026-08. Pool low never below 0.9975 in any year
     (table in that file). Held data: `data/curve_steth/curve_steth.json` (keys: chain, address, data).
   - Other LSTs explicitly unread: `docs/reviews/room_20261201/scout_lst_queue.md:14` ("NOT DONE. The Rocket Pool,
     cbETH and wBETH primary pages were not read") and `:49` ("Other LSTs unread").
@@ -69,7 +69,7 @@ Kraken, Hyperliquid, Deribit, Bitfinex or Binance data after 2026-11-18. Every n
    - The "whichever is smaller" price rule means the holder bears any discount that opens before the request or the
      burn; the queue does not set a floor at par.
 3. Lab status: MA-S1 (`docs/reviews/open_questions.md:40`) tested only stETH, Curve pool, floor never below 0.9975
-   (`docs/reviews/lst_queue_check_20261201.md`). Rocket Pool, cbETH, weETH: not read (`scout_lst_queue.md:14`, `:49`).
+   (`docs/archive/lst_queue_check_20261201.md`). Rocket Pool, cbETH, weETH: not read (`scout_lst_queue.md:14`, `:49`).
 4. Data needed: rETH/ETH and cbETH/ETH pool prices, daily, 2023-2026, on the same basis as `data/curve_steth/`. Not held,
    not fetched. The lab's Rocket Pool API route returned 404 in the earlier scout (`scout_lst_queue.md:14`).
 5. Cheapest decisive observation: the rETH/ETH pool daily low against the 25 bp break-even (20 bp cost plus about 5 bp

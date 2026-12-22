@@ -8,7 +8,7 @@
 - **R508** (`experiments/xfund_eea_v1`) ran Kraken + Hyperliquid, one of the twelve pairs and card A1's money pair, on
   2025-11-17..2026-11-15 (`results/report.json`: window, verdict PASS, primary 1x +24.28%/yr over 343 days). I knew
   its October 2026 month: "R508's monthly return fell from 4.5% (January) to 0.9% (October)"
-  (`docs/reviews/breakthrough_20261121.md:26`). The PREREG named R511 and R515 for Kraken and left R508 out.
+  (`docs/archive/breakthrough_20261121.md:26`). The PREREG named R511 and R515 for Kraken and left R508 out.
 - **R519** (`experiments/deribitgap_v1`): its decided static book FAILED (1x −2.39%/yr, t −1.81); its secondary
   book, R275's rule on Deribit + Hyperliquid (1x +4.52%, t 7.02), ran through 2026-11-17, so it covers this window
   too. The PREREG named R519 without its FAIL and without saying which book.

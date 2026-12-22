@@ -151,3 +151,5 @@ The registry rows stay as written (append-only). These lines record each verdict
   (`experiments/okx_leads_v1/FINDINGS.md:3`).
 - **R562 nq_round_v1** (2026-12-17): NULL (`experiments/nq_round_v1/FINDINGS.md:1`).
 - **R563 llm_replay_v1** (2026-12-17): NULL (`experiments/llm_replay_v1/FINDINGS.md:1`).
+- **R566 eu_carry_v1** (2026-12-22): NULL (`experiments/eu_carry_v1/FINDINGS.md:1`).
+- **R567 parting_v1** (2026-12-22): NULL (`experiments/parting_v1/FINDINGS.md:1`).

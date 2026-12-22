@@ -536,7 +536,7 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
 |---|---|---|---|---|
 | 11-23 | Df-njzUqrZn | @trademello | caption only (embed) | watched (Reel 19) |
 | 11-23 | DgApQfVO-dy | not shown | nothing (page 429, embed "may be broken or removed") | not obtained: yt-dlp "empty media response", then 429; the embed still says "may be broken, or the post may have been removed" |
-| 11-26 | DgL5rhoJnDF | @deltatrendtrading | downloaded and three frames viewed on 11-26; "The speech was not transcribed" (`docs/reviews/reflection_20261126_maps.md:9-10`) | transcribed (Reel 20) |
+| 11-26 | DgL5rhoJnDF | @deltatrendtrading | downloaded and three frames viewed on 11-26; "The speech was not transcribed" (`docs/archive/reflection_20261126_maps.md:9-10`) | transcribed (Reel 20) |
 | 12-03 | DgfcswLKMtV | @ayaantrades | caption only (`docs/reviews/yields_20261203.md`, the reel's row) | watched, statements read on screen (Reel 21) |
 | 12-04 | Dej18LmTLGY | @wearelossdog | no trace in the repo | watched (Reel 22) |
 | 12-04 | DghqrhhBP0B | not known | no trace in the repo | not obtained: HTTP 429 four times (yt-dlp three times, the last at 2026-12-09 03:05 UTC; page fetch once). No further retry: the owner is asked to re-send it or a screen recording |
@@ -555,7 +555,7 @@ frames before the commit; quotes keep whisper's spelling, marked [sic].
   "a level with significant resting liquidity", and backtests that ask "how many times has this exact trade setup
   played out in my favor over the past five years on S&P Futures?", from December 1st.
 - **What changed:** nothing new. It is the product the owner asked about on 11-26 ("why dont we have maps like
-  those ?"), answered in `docs/reviews/reflection_20261126_maps.md`. It claims no return.
+  those ?"), answered in `docs/archive/reflection_20261126_maps.md`. It claims no return.
 
 ### Reel 21: DgfcswLKMtV (@ayaantrades, 2026-12-03, 56.9 s)
 - **Speech** (English): "I made $65,000 in November alone as a 20-year-old quant trader"; "I am constantly losing

@@ -3,7 +3,7 @@
 **PASS at 20 common scored days, by the frozen rule. A verdict is final (PREREG), and R527's stays PASS; the 30-day
 look below is the money mapping's second period, not a new verdict of R527 (addendum 2026-12-15). It releases no
 money today:** the
-money mapping written before any read blocks a pass at this look (`docs/reviews/december_decision_20261125.md:138`,
+money mapping written before any read blocks a pass at this look (`docs/archive/december_decision_20261125.md:138`,
 "**R527 at 20 days (10.9%):** blocked; at 30 days its own row decides"). The pass is Kraken + Hyperliquid's: on
 funding, the Deribit + Hyperliquid pair earned 1.8% a year and the Bitfinex + Binance pair nothing.
 
@@ -48,7 +48,7 @@ funding, the Deribit + Hyperliquid pair earned 1.8% a year and the Bitfinex + Bi
 3. **The Harvey block, addendum 2026-11-26b:** a pass exactly at the bar (t 3.0 at 20 days) leaves a floor on
    P(null) of 10.9% with R527's prior (π 0.44, from F012's P 0.40 and power 0.86; `docs/METHOD_LIBRARY.md`, Harvey
    table), above 10%. The table's own line decides: "R527 at 20 days (10.9%): blocked; at 30 days its own row
-   decides" (`docs/reviews/december_decision_20261125.md:138`). At the observed t of 5.18 the floor is about 0.2%,
+   decides" (`docs/archive/december_decision_20261125.md:138`). At the observed t of 5.18 the floor is about 0.2%,
    but the block is a property of the design, chosen before the read, and no reading of the page releases money today.
 4. **So:** no stake on this read. Two later reads can release stake 1 (at most the smaller of $2,000, the
    PREREGs' ceiling, and the mapping's €2,000 at the day's rate, in two-leg capital; Kraken + Hyperliquid; Kraken 1x, or 1.5x only at the EEA 5% maintenance, Hyperliquid at most 1.5x; euros
@@ -73,7 +73,7 @@ funding, the Deribit + Hyperliquid pair earned 1.8% a year and the Bitfinex + Bi
    (7.9%, 100 coins, no recovery). I take the journals' unit (two-leg capital) as the bar's 1x (assumed).
    - **Which reading applies.** The 12-03b rule compares "the pass's net at measured costs" with 5.55% (4.23% with
      recovery). If the net is below, the stake is "still possible as a measurement of fills and costs, but not as an
-     expected gain over cash" (`docs/reviews/december_decision_20261125.md:180-182`). Here the net is above: the
+     expected gain over cash" (`docs/archive/december_decision_20261125.md:180-182`). Here the net is above: the
      combined net is 7.40% a year, and Kraken + Hyperliquid's 17.4% shrinks to 6.9%. So, on this read, stake 1 would
      be an expected gain over cash, not only a calibration.
    - **That rests on two weak inputs:** an assumed prior and 20 days (standard error 11.6 points). It says nothing

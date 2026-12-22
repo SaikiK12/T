@@ -92,7 +92,7 @@ page. Pitfall 1's heading is on p. 3, not p. 4.
   extent the results of the Kelly calculations reflect uncertainties" (p. 417). Section 4: one size's lead over a
   neighbour grows like √n, so a size can take years to prove itself.
 - **Rule it gave (2026-12-03):** the carry books are sized jointly from their covariance, with the crash-month case,
-  and the edge's shrink is measured (R541) before it is assumed (chain step 4, `docs/reviews/reading_chain_20261203.md`).
+  and the edge's shrink is measured (R541) before it is assumed (chain step 4, `docs/archive/reading_chain_20261203.md`).
 
 ### John P. A. Ioannidis, "Why Most Published Research Findings Are False" (PLoS Medicine, 2005)
 - **Read 2026-11-24:** pp. 1-3 of 6 (the framework, the bias model, the corollaries, Tables 1-3, Figure 1). Open
@@ -177,7 +177,7 @@ page. Pitfall 1's heading is on p. 3, not p. 4.
   - The "symmetric-descending" version, SD-MBF = −e·p·ln(p), is the less generous one.
   - Table III: for a 5% chance that the null is true, t must reach 2.43 at even odds and 2.94 at 4:1. I reproduced
     both.
-- **Decision changed** (written before any December read; `docs/reviews/december_decision_20261125.md`, addendum
+- **Decision changed** (written before any December read; `docs/archive/december_decision_20261125.md`, addendum
   2026-11-26b, corrected the same night after the room's critic, `docs/reviews/room_20261126/critic_harvey.md`).
   - **The prior is π, the probability that the effect is real,** not the ledger's P(PASS). It is recovered as
     π = (P(PASS) − α)/(power − α), with each lane's stated power and size.

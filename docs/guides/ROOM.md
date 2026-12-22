@@ -17,7 +17,7 @@ So the sync never points at this repository again:
 
 The owner works with a Gemini agent that commits under the owner's name. Its two commits of 12-07 and 12-08 removed 239
 lines from the append-only files and edited six frozen engine sources. It also fetched funding inside the forward
-windows the lab keeps unread, a rule nobody had told it ([audit plan](../reviews/repo_audit_plan_20261208.md) section 2).
+windows the lab keeps unread, a rule nobody had told it ([audit plan](../archive/repo_audit_plan_20261208.md) section 2).
 Claude broke the frozen rule too: its own 12-07 lines in `docs/GATES.md`. These rules, and the guards that enforce
 them, make the work of both agents add up.
 1. **Own branch.** Gemini commits on `gemini/<topic>` branches, never on `claude/yo-9a1k5w`. To stay current it runs
