@@ -164,7 +164,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (270)
+## Run: one lane's frozen measurement (271)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -187,6 +187,7 @@ line is the first line of the script's own docstring.
 - [`run_carry5.py`](run_carry5.py): R439 carry5_v1: R275's all-four carry rule (L14d th10% K20) on one book over five venues (Binance, Gate, Hyperliquid, MEXC, KuCoin), on the M468 engine (lab/xfund_v2), as set out in ...
 - [`run_carry_band.py`](run_carry_band.py): R565 carry_band_v1: the carry book with its signal speed, slot price and entry/exit thresholds computed from the pair's own past (lab/carry_band.py), against R275's fixed rule (14-day mean, enter ...
 - [`run_carry_execution.py`](run_carry_execution.py): R417: one offline, frozen depth/cash diagnostic; no network or forward tick.
+- [`run_carry_habits.py`](run_carry_habits.py): R568 carry_habits_v1: two plain habits and the number of slots, on coins no such rule has read.
 - [`run_carry_holdout.py`](run_carry_holdout.py): carry_holdout (R191): one-shot holdout of the R190 primary, as set out in experiments/carry_holdout/PREREG.md.
 - [`run_carry_meta.py`](run_carry_meta.py): R531 carry_meta_v1: an ML meta-label filter on R275's carry book, across R525's 12 floorless x floor venue pairs.
 - [`run_carry_reselect.py`](run_carry_reselect.py): R541 carry_reselect_v1: rung i of docs/methods/carry.md.

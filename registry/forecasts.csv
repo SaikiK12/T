@@ -273,3 +273,5 @@ F542,resolve,R565-harm,2026-12-22,R565 HARM,,experiments/carry_band_v1/FINDINGS.
 F543,resolve,R565-t1sign,2026-12-22,R565 T1 sign,,experiments/carry_band_v1/FINDINGS.md,1,+1.86 bp a day
 F544,resolve,SLOT1,2026-12-22,SLOT1 read on 15 pairs,,docs/reviews/open_questions.md,1,"+1.56 bp a day at 3x, t 5.53, 14 of 15 pairs"
 F545,resolve,CEQ2-split,2026-12-22,CEQ2 read,,docs/reviews/open_questions.md,0,"gain in R2 -0.0249, 95% -0.0463 to -0.0069"
+F546,forecast,R568,2026-12-22,"R568 carry_habits_v1 T1: PASS (fast mean and patient exit beat the fixed rule on 659 fresh coins, 2x costs)",0.37,experiments/carry_habits_v1/PREREG.md,,0.35 x 0.82 + 0.25 x 0.29 + 0.25 x 0.06
+F547,forecast,R568-slots,2026-12-22,"R568 T2: COUNTS (5 slots beat 20 under the habits, 3x costs, fresh coins)",0.4,experiments/carry_habits_v1/PREREG.md,,direction known from R275; the widest gaps of small coins break the most
