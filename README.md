@@ -185,6 +185,7 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
+  - [Dossier: same-day and multi-week trend](docs/methods/same_day_trend.md)
   - [The owner's messages, verbatim (the ledger that survives my context compressions)](docs/OWNER_LEDGER.md)
   - [Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08)](docs/archive/MASTER_REPO_CATALOG_20261208.md)
   - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)

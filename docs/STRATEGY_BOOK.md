@@ -172,34 +172,39 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 | État | papier du 2026-12-24 (R574), lectures le 2027-04-02 et le 2027-12-17 ; aucune mise |
 | Prochain test | dans une prop firm (PROP4, `docs/archive/PROP_FIRMS.md`) ; accord du propriétaire sur le critère « 55 % de jours gagnants », que cette forme ne peut presque jamais remplir |
 
-## F. Primes de bienvenue des banques et assurances-vie (BONUS1, lu à la source le 22-12-2026)
-**Ce n'est pas du trading.** C'est la seule source mesurée ici où 2 000 € valent plus que 200 000 € : la prime est un montant fixe par personne. Elle ne
-grandit pas avec le capital et ne se touche qu'une fois par banque.
+## F. Primes de bienvenue : banques, assurances-vie, plateformes crypto (BONUS1 et BONUS2, lus à la source le 22-12-2026)
+**Ce n'est pas du trading.** Une prime est un montant fixe par personne. Elle compte pour 2 000 €, elle ne grandit pas avec le capital, et ne se touche qu'une fois par établissement.
 
-| Offre, page de la banque | Versé en argent | À faire | Frais et durée | Fin de l'offre |
-|---|---|---|---|---|
-| BoursoBank, compte (`boursobank.com`, code BBKOPE180) | 100 € (20 + 40 + 40) | premier versement de 300 €, puis une opération par carte par mois pendant 3 mois | carte Welcome sans frais ; payé en 3 à 4 mois ; **compte à garder 24 mois**, sinon les primes sont reprises | pas de date lue |
-| Hello bank!, Hello One (`hellobank.fr`) | 80 € | ouvrir, garder 3 mois | 0 € avec un usage de la carte par mois, sinon 6 € | 11-01-2027 |
-| BforBank, BforZEN (`bforbank.com`) | 80 € | 15 paiements par carte, 150 € au total, en 90 jours | 5 € par mois après le premier ; payé en 2 mois au plus après la condition | pas de date lue pour cette prime |
-| Monabanq, Pratiq+ (`monabanq.com`) | 80 € (20 + 60), et 60 € de plus | 300 € versés dans le mois ; les 60 € de plus : 30 paiements par carte en 2 mois | 3,90 € par mois | pas de date lue |
-| Fortuneo, carte Fosfo (`fortuneo.fr`, code BIENVENUEFTO) | 30 € (80 € avec la Gold, qui demande 2 200 € nets par mois) | 5 paiements en 90 jours | 0 € avec un paiement par mois ; garder un an, sinon la prime est reprise | pas de date lue |
-| Fortuneo Vie (code 100AVECFTO) | 100 € | 1 000 € au départ, 100 % en fonds en euros possible aujourd'hui en gestion libre | avoir un compte Fortuneo ; pas de rachat total avant 12 mois ; payé en 3 mois | pas de date lue |
-| Assurance vie Hello! | 50 € pour 1 000 €, 100 € pour 2 000 € | versement initial, sans minimum en actions ou autres supports risqués | payé en 20 jours ; délai minimum de garde non lu | 27-01-2027 |
-
-| Pour 2 000 €, la première année | Net |
+| Le plan pour 2 000 €, la première année | Net |
 |---|---|
-| Tout, 1 000 € dans chaque assurance-vie, 4 mois de frais chez BforBank (20 €) et Monabanq (16 €) | 580 − 36 = **544 €, soit 1,49 € par jour (75 pb)** |
-| Prudent : sans les 30 paiements Monabanq, sans la prime vie de Hello!, et 30 % d'impôt sur le tout | (470 − 36) × 0,7 = **304 €, soit 0,83 € par jour (42 pb)** |
+| Tout est accepté, sans impôt | **470 €, soit 1,29 € par jour (6,4 pb)** |
+| Prudent : 31,4 % d'impôt sur les primes des banques, et Bitpanda refuse la sienne | **272 €, soit 0,75 € par jour (3,7 pb)** |
 | Le cash, pour comparer | 0,24 € par jour (1,21 pb) |
 
-- **S'y ajoute** l'intérêt des fonds en euros (2,75 % net de frais en 2025 chez Hello!, avant prélèvements sociaux), non compté.
-- **Laissé de côté :** les primes qui demandent de déplacer ses prélèvements (80 € chez BoursoBank, 80 € chez Monabanq ; en bons d'achat ailleurs), le livret Bfor+ à 3,5 % brut
-  un an (offre jusqu'au 04-01-2027), et Fortuneo Vie à 300 € pour 3 500 € (dossier complet reçu avant le 31-12-2026).
-- **Qui paie :** le budget de recrutement des banques. **La barrière :** une fois par personne, et il faut être un nouveau client.
-- **Supposé :** personne majeure, résidente en France, cliente d'aucune de ces banques, avec assez de dépenses courantes pour 60 à 70 paiements par carte en quatre mois.
-- **Pas vérifié :** l'impôt (aucune page officielle trouvée ; 30 % est le cas prudent), le droit de cumuler chez Hello! la prime du compte (« non cumulable avec toute offre commerciale ») et celle
-  de l'assurance-vie, l'acceptation des dossiers. Oublier de fermer un compte payant mange la prime.
-- **Ce qui dépend du propriétaire :** ouvrir les comptes. Rien à faire côté labo.
+**Compte du plan :** 100 (BoursoBank) + 80 (Hello bank!) + 80 (BforBank) + 80 (Monabanq) + 30 (Fortuneo) + 100 (Fortuneo Vie) = 470 €, moins 36 € de cartes, plus 51 € de Bitpanda sur 1 700 €, moins 14 € de frais.
+**Ordre :** décembre, 1 700 € chez Bitpanda, et 300 € qui passent d'une banque à l'autre ; février, 1 000 € dans Fortuneo Vie.
+
+| Offre, page de l'établissement | Versé en argent | À faire | Frais et durée | Fin de l'offre |
+|---|---|---|---|---|
+| BoursoBank, compte (`boursobank.com`, code BBKOPE180) | 100 € (20 + 40 + 40) | 300 € versés dans les 7 jours, puis une opération par carte par mois pendant 3 mois ; chaque prime est payée à part, une étape manquée n'annule pas les autres | carte sans frais annoncée ; compte à garder **24 mois**, sinon reprise | pas de date lue |
+| Hello bank!, Hello One (`hellobank.fr`) | 80 € | ouvrir, garder 3 mois | 0 € avec un usage de la carte par mois, sinon 6 € | demande avant le 11-01-2027 |
+| BforBank, BforZEN (`bforbank.com`) | 80 € | 15 paiements par carte, 150 € au total, en 90 jours | premier mois offert, puis 5 € par mois (4 mois comptés) ; payé 2 mois au plus après | 04-01-2027 |
+| Monabanq, Pratiq+ (`monabanq.com`) | 80 € (20 + 60) | 300 € versés dans le mois | 3,90 € par mois (4 comptés) ; payé en 2 mois au plus | pas de date lue |
+| Fortuneo, carte Fosfo (`fortuneo.fr`, code BIENVENUEFTO) | 30 € | 5 paiements en 90 jours | 0 € avec un paiement par mois ; garder un an, sinon reprise | pas de date lue |
+| Fortuneo Vie (code 100AVECFTO) | 100 € | 1 000 € au départ, 100 % en fonds en euros possible aujourd'hui en gestion libre, et un compte Fortuneo | payé en 3 mois ; **prime reprise** en cas de rachat total avant 12 mois | pas de date lue |
+| **Bitpanda** (`bitpanda.com/en/campaigns/bya-november`, code BYAPANDA26) | **3 % du premier transfert**, plafond 1 000 €, en euros stables (EURCV) | nouveau client de France, Italie, Pologne ou Espagne ; verser 10 € ; entrer le code ; puis **un seul** transfert de crypto depuis une autre plateforme à son nom ; ne rien sortir pendant 30 jours | payé le 05-02-2027 | **31-12-2026**, ou dès 1 000 inscrits |
+
+- **Bitpanda, sans pari sur les prix :** acheter un euro stable (EURCV ou EURC, tous deux acceptés en dépôt sans frais) sur Kraken, le transférer, attendre, le ramener. Frais comptés au plus haut : 0,40 % à l'achat et à la revente, 0,58 et 0,20 EURCV de
+  retrait. Sur 2 000 € : 60 − 17 = 43 € en 38 jours environ, soit 1,1 € par jour (5,7 pb). Au plafond (33 333 €) : 1 000 − 267 = 733 €. Le règlement dit « crypto-assets » et n'exclut pas les euros stables ; il ne les nomme pas non plus.
+- **OKX** (2 % des dépôts en crypto, jusqu'au 11-01-2027, payés en 7 fois du 18-01 à la mi-avril) : 40 € pour 2 000 €, environ 22 € après les mêmes frais, en plus de trois mois. Pas mieux que le cash à cette taille.
+- **En plus, si l'argent est là :** 60 € chez Monabanq (30 paiements par carte en 2 mois) ; 50 € chez Assurance vie Hello! (1 000 €, avant le 27-01-2027 ; mais les 80 € du compte sont « non cumulables avec toute offre commerciale ») ; 50 € chez MER Horizon +
+  (1 000 € encaissés avant le 31-12-2026, sans retrait pendant un an, fonds en euros seul, 3,70 % en 2025).
+- **Laissé de côté :** les primes qui demandent de déplacer ses prélèvements (80 € chez BoursoBank et Monabanq, 100 € chez Fortuneo, des bons d'achat ailleurs), Linxea (30 % de supports risqués obligatoires), Coinhouse (bons d'achat, à partir de 2 500 €) et Crypto.com (offre finie le 22-07-2026).
+- **Qui paie :** l'établissement, pour recruter. **La barrière :** une fois par personne, et il faut être un nouveau client.
+- **Supposé :** personne majeure, résidente en France, cliente d'aucun de ces établissements, avec une trentaine de paiements courants à répartir sur quatre mois.
+- **Pas vérifié :** l'impôt (aucune page officielle ne parle de ces primes ; 31,4 % est le taux plein de 2026), l'acceptation des dossiers, le nombre de places restantes chez Bitpanda, et si la clause de Fortuneo contre le cumul touche ses propres 30 €.
+- **Risque :** pendant 30 jours, l'argent est chez Bitpanda (plateforme agréée) et dans un euro stable, sans garantie des dépôts. Oublier de fermer une carte payante, ou fermer trop tôt un compte à garder, mange la prime.
+- **Ce qui dépend du propriétaire :** ouvrir les comptes et déplacer l'argent. Rien à faire côté labo.
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |

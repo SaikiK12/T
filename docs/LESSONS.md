@@ -11,6 +11,18 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L134 · 2026-12-22 · I ranked everything in basis points, and a fixed sum per person never appeared on the list
+- **What happened.** After a year of rates, one of the best net gains per day the lab has read for 2,000 € is not a rate: it is the welcome money of French online banks, life-insurance contracts and licensed crypto venues, a fixed sum per person (BONUS1 and BONUS2, card F of
+  [the strategy book](STRATEGY_BOOK.md)). That same morning a scout had put the family at 40 € a year, from memory, counting only savings rates. Reading the banks' own conditions took an hour.
+- **What surprised me.** The capacity question of the approach page asks how much a gain can hold at most. Nobody asked the reverse: which gains are worth more to a small account than to a large one. A sum paid once per person is
+  worthless to a fund, so nobody competes for it.
+- **What it is not.** Not a trading edge: it ends after one round of openings, needs a new client and real card spending, and the tax on it is written on no official page I found.
+- **What decided the cycle's choice** (P × value ÷ cost; values assumed when the choice was made): BONUS1, 0.8 × 350 € ÷ 2 h = 140 € an hour; POINTS1, 0.2 × 100 € ÷ 3 h = 7; SEL1, 0.3 × 20 € ÷ 2 h = 3; FM1, 0.08 × 25 € ÷ 6 h = 0.3.
+  I did them in the order POINTS1, SEL1, BONUS1: the table was written last, so it ranked the best one third.
+- **From the critic.** My first card said 75 bp a day where my own command had printed 7.45, and it needed 2,600 € to run with 2,000. Both errors flattered the lead, one hour after L133 on the same subject: a number is pasted from the output, never retyped, and a plan is laid out on a calendar with the cash it needs at each date.
+- **What I do differently.** Every breadth sweep holds one candidate that pays a fixed amount per person, and the choice table is written before the first item is opened, with values in euros a year on the owner's real stake.
+- **Changes** `CLAUDE.md`, the lens "The owner's reach".
+
 ## L133 · 2026-12-22 · A wrong division closed a lead for a month, and a quoted figure is never recomputed
 - **What happened.** On 2026-11-21 I wrote that Hyperliquid's points paid "about 3 bp" of volume: 1.2 billion over 500 billion is 24 bp. L013 praised that division as "twenty minutes" well spent. The page, two indexes and Kiro's scan
   repeated the figure, and nobody redid it. I found it by dividing the two numbers again while looking for something else. Measured properly on 15 programmes ([page](../research/intake/points_value_20261121.md), POINTS1), the family is still closed,

@@ -412,6 +412,7 @@ not to add process.
 - **Follow the plumbing.** Index rules, settlement clocks, liquidation engines and listing rules make flows that do
   not depend on anyone's opinion.
 - **The owner's reach.** What can a French retail client do this month, with which money, on which venue?
+  And what pays a fixed sum per person, so more to 2,000 € than to a fund? (L134: bank and exchange welcome bonuses, 272 to 470 € in the first year.)
 - **The crowd's beliefs** (owner 2026-12-01). Folk rules (ICT levels, round numbers, pivots, chart patterns,
   "Malaysian" support and resistance, calendar sayings, liquidation fades) went 0 for 10 here (R206, R239,
   R243, R246-R249, R251, R252, R306). A belief
