@@ -168,7 +168,7 @@ class ParamsSources(unittest.TestCase):
     def test_cited_lines_exist(self):
         bad = []
         for r in self.rows:
-            for src in (r["src_rule"], r["src_effect"]):
+            for src in (r["src_rule"], r["src_effect"], r.get("prereg_power", "")):
                 for m in re.finditer(r"([\w./-]+\.(?:md|py|yml)):(\d+)(?:-(\d+))?", src):
                     p = ROOT / m.group(1)
                     if not p.exists():
@@ -184,6 +184,10 @@ class ParamsSources(unittest.TestCase):
             for m in re.finditer(r"lab/operations\.py:(\d+)(?:-(\d+))?", r["src_rule"]):
                 block = "\n".join(text[int(m.group(1)) - 1:int(m.group(2) or m.group(1))])
                 self.assertIn(r["rid"], block, f"{r['rid']} cites {m.group(0)}")
+
+    def test_the_reflection_power_cite_shows_the_power_table(self):
+        lines = (ROOT / "docs/reviews/reflection_20261125_power.md").read_text().splitlines()[104:121]
+        self.assertTrue(any("95%" in x and "32%" in x for x in lines))
 
     def test_effects_never_come_from_a_journal(self):
         for r in self.rows:

@@ -82,6 +82,8 @@ These are recommendations; the owner decides. No workflow was edited and no bot 
 | R221/R225 cadence 1 h; they write once a day | false DEAD | 24 h |
 | Dead workflow = old last success | the Sunday-only tickers and throttled crons looked dead | the cron and observed-spacing rule above |
 | Lane-level deff ignored a stated long-run sd | R441's NW t divides by 0.055%/day, not 0.138% | deff 0.159 (and 1.60 for R443) |
+| R463/R530 effect cite pointed at `reflection_20261125_power.md:142-147` | the cited lines hold no power numbers (the values were right) | `:105-121`, where the per-weekend table and the bootstrap power are; a test checks it |
+| No power statement from the PREREGs was carried | no check of the model | `prereg_power` column (27 rows), compared in section 3 |
 
 A control run of the 6 source tests on the WIP `params.csv` fails 2 of them (one failure, one error): the cites, and
 the 90-day look.
@@ -176,6 +178,51 @@ for the notice lanes):
 | KILL-CANDIDATE | R451 B | flow_hlstock_v1 | 365, 2027-11-12 | 15.251 | 18.6 | 0.90 / 0.37 / 0.37 | 2029-07-21 | claude-flow-paper (22) | last tick 2026-12-22 |
 | KILL-CANDIDATE | R463 A | xyzwknd_fwd | 30, 2027-07-15 | 31.572 | 38.0 | 0.92 / 0.43 / 0.43 | 2028-09-17 | claude-xyzwknd + claude-xyzwknd-tick + claude-clock (180) | last tick 2026-12-21 |
 | KILL-CANDIDATE | R467 A | ltwknd_fwd | 30, 2027-07-10 | 36.164 | 33.6 | 0.75 / 0.30 / 0.30 | 2029-11-29 | claude-ltwknd + claude-ltwknd-tick + claude-clock (181) | last tick 2026-12-21 |
+
+**Cross-check against the PREREGs' own power.** The `power_prereg` column of `table.csv` holds every power statement
+a PREREG or gate-0 FINDINGS makes, with its file:line.
+
+| Round, book | This model at the in-sample effect / half | The PREREG's or FINDINGS' own power statement |
+|---|---|---|
+| R221 A | 0.19 / 0.05 | 0.19 at Sharpe 1.5 (experiments/mexc_seq/PREREG.md:50-54) |
+| R221 B | 0.50 / 0.12 | 0.35-0.73 at Sharpe 2-3 (PREREG:50-54) |
+| R221 X2 | 0.24 / 0.06 | 0.19-0.35 at Sharpe 1.5-2.0 (PREREG:50-54) |
+| R266 A | 0.53 / 0.17 | expected t 2.1 at 120 events (experiments/unlocks_fwd/PREREG.md:89) |
+| R268 A | 0.53 / 0.17 | expected t 2.1 at 12 notices (experiments/delist_fwd/PREREG.md:84-87) |
+| R270 A | 0.76 / 0.26 | expected t 2.7 at 12 notices, under 1 at 2026 level (experiments/montag_fwd/PREREG.md:87-90) |
+| R278 A | 0.55 / 0.13 | 0.61 of 180-day windows (R275 2025-26; experiments/xfund_fwd/PREREG.md:142-147) |
+| R278 B | 0.99 / 0.51 | 1.00 of 180-day windows (PREREG:142-147) |
+| R278 C | 0.96 / 0.37 | 1.00 of 180-day windows (PREREG:142-147) |
+| R279 A | 1.00 / 0.62 | 1.00 of 180-day windows, 0.85 of 90-day (experiments/xfund_kc_fwd/PREREG.md:168-173) |
+| R279 B | 1.00 / 0.76 | 1.00 of 180-day windows, 0.96 of 90-day (PREREG:168-173) |
+| R294 A | 0.95 / 0.35 | 1.00 of 180-day windows (experiments/xfund_lt_fwd/PREREG.md:180-186) |
+| R355 A | 0.93 / 0.37 | 0.89 at +29.8, 0.55 at +18.8 (experiments/settlehop_fwd/PREREG.md:105-113) |
+| R364 A | 0.73 / 0.25 | 0.71 at +23.4 (experiments/settlelit_fwd/PREREG.md:156-164) |
+| R390 A | 0.68 / 0.17 | 0.69 of 180-day windows at the archive +2.75 bp/day, 0.33 at 2025-26 (experiments/xfund_bg_fwd/PREREG.md:142-148) |
+| R415 acct | 0.68 / 0.21 | GAIN at 180 needs Sharpe near 3.2 (experiments/paperacct_fwd/PREREG.md:71) |
+| R440 A | 0.97 / 0.39 | 0.55 of 180-day windows at +7.40, 0.87 at +4.48 2021-26 (experiments/xfund5_fwd/PREREG.md:147-153) |
+| R446 HLP | 0.73 / 0.17 | expected t 2.2 at 90, 3.1 at 180 at 2026 level (experiments/dexvault_v1/FINDINGS.md:61) |
+| R457 L | 0.56 / 0.18 | expected t 2.15 at 500 days (experiments/usopen_dex_fwd/PREREG.md:112-116) |
+| R459 A | 0.96 / 0.54 | expected t 3.6 at the lead, 1.2 at a third (experiments/oilwknd_fwd/PREREG.md:100-103) |
+| R463 A | 0.92 / 0.43 | 0.95 at the effect, 0.32 at half (bootstrap; docs/reviews/reflection_20261125_power.md:105-121) |
+| R467 A | 0.75 / 0.30 | 0.79 at 10 bp cost, A+B (experiments/ltwknd_fwd/PREREG.md:143-148) |
+| R469 A | 0.61 / 0.24 | about 0.60 if +88 bp persists (experiments/asiaclose_c/PREREG.md:62-66) |
+| R509 A | 0.99 / 0.52 | 1.00 of 180-day windows at 1x (experiments/xfund_eea_fwd/PREREG.md:82-86) |
+| R520 A | 0.74 / 0.25 | about 0.30 at look 1, 0.75 by 180 (experiments/xfund_dhl_fwd/PREREG.md:51) |
+| R524 A | 0.86 / 0.26 | 0.77 at 90, 1.0 at 180 (experiments/xfund_bfx_fwd/PREREG.md:41-42) |
+| R530 A | 1.00 / 0.98 | 1.00 at the effect, 0.92 at half (bootstrap; docs/reviews/reflection_20261125_power.md:105-121) |
+| R555 BNSOL | (PREREG value used) | 0.64 |
+
+- **At the in-sample effect the model agrees with the lanes' own calculations within about 0.05 on most rows.** These
+  include R221, R266-R270, R278 A/B, R279, R355, R364, R390 (2021-26 windows), R463, R467, R469, R509 and R530.
+- **R524 is lower here:** 0.86 against 1.0 in its PREREG. The PREREG used 2025-26 windows,
+  this model R507's 2,078-day mean.
+- **R440 is the largest gap: 0.97 here against 0.55 of R439's 2025-26 windows.** Those windows apply all three PASS
+  conditions, and the drawdown guard binds (worst window −3.79% against −3%). Means also vary over time. R390's
+  2025-26 windows (0.33) bind the same way (worst −5.19%).
+- The model leaves out the drawdown guard. Where a book's in-sample drawdown came near −3%, as in R390 and R440, its
+  power here is too high.
+- **At half the effect, the model is near the bootstraps:** 0.43 against 0.32 for R463, 0.98 against 0.92 for R530.
 
 **Workflows** (`bots.csv`; runner minutes from the last 100 runs; "lanes sharing it" counts the lanes in the table
 and the round ids its file names):
@@ -329,5 +376,9 @@ weight floorless-venue pairs, and its PREREG must compute power on the pooled se
   verdict fields are a registry hygiene issue: the registry is append-only, so a fix needs appended rows.
 - **R215/R218 and R221 are the same books.** R221's sequential rule decides them (`lab/operations.py:142-145`), so
   they appear twice.
+- **R390's effect is R286's reserved read** (+0.78 bp/day, NW t 4.03 over 345 days). The PREREG uses that read for
+  its expected t (`experiments/xfund_bg_fwd/PREREG.md:157`). The archive claims +2.75 bp/day over 2,078 days
+  (PREREG:22) with a long-run sd near 21 bp/day, because the delisting blowups inflate it. At that level the model
+  gives about 0.25. Either way R390 is a monitor.
 - **R514's projected read is not computed by the script.** `status.json` shows 10 scored of 30 calendar days, so 60
   scored days arrive about 2027-05, not 2027-01-20.

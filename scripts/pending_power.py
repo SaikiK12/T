@@ -361,7 +361,7 @@ def analyse(p, status, costs, now, table, n_lanes=None):
     deff = num(p.get("deff")) or 1.0
     plan = num(p.get("plan_effect"))
     po = num(p.get("power_override"))
-    r["power_prereg"] = f(po)
+    r["power_prereg"] = f(po) if po is not None else p.get("prereg_power", "")
     fixed = date.fromisoformat(p["read_date_fixed"]) if p.get("read_date_fixed") else None
     read_date = fixed or (to_date(start, n_read, per_day) if start and n_read else None)
     if fixed and start and per_day and not n_read:
