@@ -100,7 +100,8 @@ def run_engine(mod, u, w0):
         for p in (book.open if mod is xfund else []):      # per pair: lab.xfund only (v2/v3: book totals)
             a, h = u.series[p.coin][p.lo], u.series[p.coin][p.hi]
             mine.append({"day": d + 1, "coin": u.keys[p.coin], "trade": idx[id(p)],
-                         "eng_f": h.fund_on(d + 1) - a.fund_on(d + 1), "eng_price": a.ret(d) - h.ret(d),
+                         "eng_f": h.fund_on(d + 1) - a.fund_on(d + 1), "eng_long": -a.fund_on(d + 1),
+                         "eng_short": h.fund_on(d + 1), "eng_price": a.ret(d) - h.ret(d),
                          "turn": abs(a.ret(d)) + abs(h.ret(d))})
         out = book.interval(u, d)
         if mod is xfund and abs(out[1] - sum(r["eng_f"] for r in mine)) > 1e-12:
@@ -113,22 +114,24 @@ def run_engine(mod, u, w0):
 
 
 def clean_trade(tr, raw, t0, end_day, late=False, qty_rule="fixed_notional", price_rule="interp", stamp=False):
-    """Clean-room cash per day for one pair-trade: long leg + short leg, and both legs' price P&L. stamp=True treats
-    every venue (Kraken too) as a stamp venue: the pure parity check against lab.xfund."""
+    """Clean-room cash per day for one pair-trade (long leg + short leg), both legs' price P&L, the number of dead legs
+    and each leg's daily cash. stamp=True treats every venue (Kraken too) as a stamp venue: the pure parity check
+    against lab.xfund."""
     e0 = t0 + tr["entry_day"] * DAY
     e1 = t0 + (tr["exit_day"] if tr["exit_day"] is not None else end_day) * DAY
     if late:
         e0, e1 = e0 + LATE_MS, (e1 + LATE_MS if tr["exit_day"] is not None else e1)
-    cash, price, dead = None, 0.0, 0
+    cash, price, dead, per = None, 0.0, 0, {}
     for venue, side in ((tr["long"], +1), (tr["short"], -1)):
         b, f = raw[tr["coin"]][venue]
         dm = cr.dead_after_gap(f, e0, e1)
         dead += dm is not None
         leg = cr.Leg("stamp" if stamp else venue, side, e0, e1, qty_rule=qty_rule, dead_ms=dm)
         c = cr.daily(cr.leg_cash(leg, f, b, price_rule), t0)
+        per["long" if side > 0 else "short"] = c
         cash = c if cash is None else cash.add(c, fill_value=0.0)
         price += cr.leg_price_pnl(leg, b)
-    return cash, price, dead
+    return cash, price, dead, per
 
 
 def nw(x):
@@ -179,15 +182,18 @@ def book(name="kraken_hl"):
     tprice, tdead = [], 0
     for i, tr in enumerate(trades):
         for k, kw in rules.items():
-            c, pnl, dead = clean_trade(tr, raw, t0, nd - 1, **kw)
-            clean[k].append(pd.DataFrame({"day": c.index, "trade": i, k: c.to_numpy()}))
+            c, pnl, dead, per = clean_trade(tr, raw, t0, nd - 1, **kw)
+            legs = pd.concat({f"{k}_long": per["long"], f"{k}_short": per["short"]}, axis=1).fillna(0.0)
+            clean[k].append(pd.DataFrame({"day": c.index, "trade": i, k: c.to_numpy()}).merge(
+                legs.rename_axis("day").reset_index(), on="day", how="left"))
             if k == "cq":
                 tprice.append(pnl)
                 tdead += dead
     pairday = prs.copy()
     for k in rules:
         pairday = pairday.merge(pd.concat(clean[k]), on=["day", "trade"], how="outer")
-    pairday = pairday.fillna({c: 0.0 for c in ["eng_f", *rules]})
+    pairday = pairday.fillna({c: 0.0 for c in pairday.columns if c.startswith(("eng_f", "eng_long", "eng_short"))
+                              or c.split("_long")[0].split("_short")[0] in rules})
     pairday = pairday[(pairday.day >= s0) & (pairday.day <= s1)]
     pairday["coin"] = pairday.trade.map(lambda i: trades[i]["coin"])
     # book days (per unit of total two-leg capital, as R509's journal books funding: f / 2K)
@@ -219,6 +225,9 @@ def book(name="kraken_hl"):
         mu, t = nw(agg[c] - agg.eng_f)
         summ[f"diff_{c}_minus_v1_bp"], summ[f"diff_{c}_nw_t"] = float(mu * 1e4), float(t)
     summ["parity_cs_start_max_abs_pairday"] = float((pairday.cs_start - pairday.eng_f).abs().max())
+    summ["parity_cs_start_max_abs_legday_long"] = float((pairday.cs_start_long - pairday.eng_long).abs().max())
+    summ["parity_cs_start_max_abs_legday_short"] = float((pairday.cs_start_short - pairday.eng_short).abs().max())
+    summ["leg_days"] = int(2 * len(pairday))
     summ["cn_start_minus_engine_max_abs_pairday"] = float((pairday.cn_start - pairday.eng_f).abs().max())
     summ["cn_minus_engine_max_abs_pairday"] = float((pairday.cn - pairday.eng_f).abs().max())
     summ["net_engine_meas_1x"] = bp(agg.eng_f + agg.eng_price - agg.cost_meas_1x)
@@ -267,8 +276,9 @@ def sei():
     raw = {"SEI": {"gate": g, "hyperliquid": hl}}
     for k, kw in {"clean_fixed_qty": dict(qty_rule="fixed_qty"), "clean_fixed_notional": {},
                   "clean_fixed_qty_start": dict(qty_rule="fixed_qty", price_rule="start")}.items():
-        c, pnl, dead = clean_trade(tr, raw, t0, nd - 1, **kw)
+        c, pnl, dead, per = clean_trade(tr, raw, t0, nd - 1, **kw)
         out[k], out[k + "_price_pnl"], out[k + "_dead_legs"] = float(c.sum()), float(pnl), dead
+        out[k + "_gate_long"], out[k + "_hl_short"] = float(per["long"].sum()), float(per["short"].sum())
     # the HL short at 1x / 1.5x / 3x with a 3% maintenance margin (assumed), no transfer between venues
     hb = hl[0][(hl[0].t >= t0 + e0 * DAY) & (hl[0].t < t0 + e1 * DAY)].copy()
     hb = hb.assign(rel=hb.close / out["hl_close_entry"])

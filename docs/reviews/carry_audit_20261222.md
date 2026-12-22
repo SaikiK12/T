@@ -7,7 +7,7 @@ Unit CARRYAUDIT of the Kiro edge campaign. Code: `scripts/carry_cleanroom.py` (t
 
 - **Les 3,97 bp par jour de R510 sont justes pour l'arithmétique, un peu optimistes pour un vrai compte.** Le moteur
   de R509/R510 (`lab/xfund.py`) paie exactement ce que Kraken et Hyperliquid paieraient à un livre remis à notionnel
-  égal chaque jour : mon calcul indépendant donne le même chiffre à 2e-16 près, jour par jour et paire par paire.
+  égal chaque jour : mon calcul indépendant donne le même chiffre à 2e-16 près, jour par jour et jambe par jambe.
 - **L'intervalle de financement (1, 2, 4 ou 8 h) est bien traité :** chaque taux est ce qui est payé à ce règlement,
   et le moteur les additionne tous. Ce n'est pas un bug.
 - **« Le funding est payé sur le notionnel courant » : c'est vrai, et c'est ce que font les venues** pour une position
@@ -62,7 +62,7 @@ Both books run R275's rule as R509's book A does: L14, th 5%, K20, corr 30/0.9/2
 | Series | Kraken + HL, 2026-01-08..09-30 (266 d, 106 coins, 184 trades) | Binance + HL, 2023-07-01..2026-09-30 (1,188 d, 216 coins, 581 trades) |
 |---|---|---|
 | Engine `lab.xfund`, funding | **7.234** | **2.527** |
-| Clean, re-based, engine timing and day-start prices | 7.234 (max \|Δ\| per pair-day 1.2e-16) | 2.527 (1.9e-16) |
+| Clean, re-based, engine timing and day-start prices | 7.234 (max \|Δ\| 1.2e-16 per leg-day, 11,336 leg-days) | 2.527 (1.1e-16, 48,628 leg-days) |
 | Clean, re-based, Kraken accrual [s, s+1 h) | 7.300 (+0.066, NW t 4.1) | 2.527 (no Kraken leg) |
 | Clean, re-based, settlement-time prices | 7.259 (+0.025, t 0.9) | 2.474 (−0.052, t −0.8)¹ |
 | Clean, re-based, decisions at 01:18 UTC | 7.167 (**−0.067**, t −3.6) | 2.472 (−0.054, t −0.8) |
@@ -90,10 +90,10 @@ Hyperliquid 1 h 48% (1.25e-5); the unscaled 1e-4 is on ≤ 0.09% of non-8 h rows
 | | Funding, units of entry notional |
 |---|---|
 | `lab.xfund_v2` (the critic: 1.470) | **1.4700** |
-| Clean, fixed quantity, day-start prices | 1.4700 (equal to 1e-15) |
+| Clean, fixed quantity, day-start prices (Gate long −0.441, Hyperliquid short +1.911) | 1.4700 (equal to 1e-15) |
 | Clean, fixed quantity, settlement-time prices | 1.4876 |
 | Raw rate sum: Hyperliquid − Gate (the critic: 0.383 − 0.078 = 0.305) | 0.3790 − 0.0765 = **0.3025** |
-| Clean, re-based notional | 0.3070 |
+| Clean, re-based notional (Gate −0.077, Hyperliquid +0.384) | 0.3070 |
 
 - Hyperliquid's close went from 0.11126 to 0.54408 (Gate 0.11111 to 0.54455): the short's notional averaged 5.26x its
   entry. With a 3% maintenance margin (assumed) and no transfer between venues, it is liquidated on 2023-11-24 at 1x
@@ -105,7 +105,7 @@ Hyperliquid 1 h 48% (1.25e-5); the unscaled 1e-4 is on ≤ 0.09% of non-8 h rows
 **1. "Funding interval is ignored by the engine": CORRECT BY DESIGN.**
 - Each row's `rate` is the fraction of notional paid at that settlement: the pool defines it so
   (`scripts/fetch_allvenue_funding.py:4-5`) and the floor shares above confirm it. `daily_funding` sums every
-  settlement of the interval (24 rates a day for a 1 h contract), matching the venue rule to 1.9e-16 per pair-day.
+  settlement of the interval (24 rates a day for a 1 h contract), matching the venue rule to 1.1e-16 per leg-day.
 - A file whose `rate` held a per-8 h normalised rate would break this; none does in the pool. The critic's
   `data/fresh_funding` files are not on this host and were not checked.
 
