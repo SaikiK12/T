@@ -6,7 +6,7 @@
 
 ## Où on en est
 - **Argent réel engagé : aucun.** Ce qui est vrai aujourd'hui, les dates et les décisions qui t'attendent sont dans le [Statut](../STATUS.md).
-- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../archive/room_haiku_20261117.md).
+- **Le plan** : [plan du 17-11-2026](../reviews/plan_20261117.md), revu le même jour avec la [salle de réflexion](../reviews/room_haiku_20261117.md).
 - **La famille qui compte** : le portage de financement crypto, en tête ci-dessous.
 
 ## Comment lire
@@ -22,13 +22,13 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 75 | 8 | 5 | 5 | 31 | 26 |
+| [Portage de financement crypto entre plateformes](#carry) | 80 | 8 | 5 | 5 | 31 | 31 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
-| [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
+| [Événements et annonces](#events) | 25 | 1 | 3 | 12 | 4 | 5 |
 | [Flux d'ordres et positionnement des traders](#flow) | 26 | 1 | 0 | 14 | 8 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
+| [Graphiques, niveaux et tendances](#charts) | 29 | 0 | 2 | 21 | 0 | 6 |
 | [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
 | [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **340** | **13** | **47** | **126** | **71** | **83** |
+| **Total** | **351** | **13** | **47** | **126** | **71** | **94** |
 
 <a id="carry"></a>
 
@@ -121,6 +121,11 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R545 | [`maker_exec_v1`](../../experiments/maker_exec_v1) | R513's Kraken thin-coin maker saving with fills only from executions after the order: the open-only fills (1,… | enregistré |
 | R546 | [`maker_fwd_exec_v1`](../../experiments/maker_fwd_exec_v1) | R514's forward Kraken maker saving re-evaluated on executions: fill when an execution strictly through the li… | enregistré |
 | R557 | [`borrow_carry_v1`](../../experiments/borrow_carry_v1) | Borrow-financed carry (AL2 a: long spot as Aave collateral, short perp at 3x, USDC borrowed on Aave) and its… | enregistré |
+| R565 | [`carry_band_v1`](../../experiments/carry_band_v1) | CEQ1: the cross-venue funding book with its signal speed, slot price and entry/exit thresholds computed month… | enregistré |
+| R566 | [`eu_carry_v1`](../../experiments/eu_carry_v1) | BSTP1/ONEX1: a two-legged carry between One Trading and Bitstamp, both EU-regulated: long where the mean of t… | enregistré |
+| R567 | [`parting_v1`](../../experiments/parting_v1) | CB2 on 659 coins never read for it: when Binance and Gate perps of one coin part by 500 bp and the gap is sti… | enregistré |
+| R568 | [`carry_habits_v1`](../../experiments/carry_habits_v1) | CEQ5: on 659 coins it was not chosen on, does a hand-set carry rule (exponential mean of the funding gap at 0… | enregistré |
+| R569 | [`kraken_fast_v1`](../../experiments/kraken_fast_v1) | On Kraken's four pairs, 2026-10-01 to 2027-06-30, unread: does R565's monthly-fitted carry rule beat R275's f… | enregistré |
 
 <a id="carry-tradfi"></a>
 
@@ -197,6 +202,8 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R461 | [`earnperp_v1`](../../experiments/earnperp_v1) | M513 earnings on 24/7 stock perps: 8-K Item 2.02 filings (EDGAR acceptance) after the close (amc) or before t… | nul |
 | R485 | [`linstart_v1`](../../experiments/linstart_v1) | M538 gate 0: short a token's OKX USDT swap from the 1Dutc close of D-7 to the close of D+14 around an insider… | nul |
 | R488 | [`usdeflow_v1`](../../experiments/usdeflow_v1) | M535 gate 0: does the weekly log change in USDe circulating supply (DefiLlama id 146, end-of-ISO-week stamp)… | nul |
+| R570 | [`listing_young_v1`](../../experiments/listing_young_v1) | EARLY1: does carry pay more in a contract's first weeks? R516's rule unchanged (younger contract 3 to 21 days… | enregistré |
+| R571 | [`squeeze_up_v1`](../../experiments/squeeze_up_v1) | SQ1: a crypto coin up more than 20% in 30 days whose shorts pay more than 5 bp a day; long 72 hours against a… | enregistré |
 
 <a id="flow"></a>
 
@@ -306,6 +313,10 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R337 | [`levels_lighter_v1`](../../experiments/levels_lighter_v1) | R333's level model (M412) on Lighter's own hourly prices and funding at its measured $1k book cost (fee 0): 9… | nul |
 | R372 | [`orb_index_v1`](../../experiments/orb_index_v1) | M206 NAS100 common-parent OR30 with VWAP and volume: 4 fixed accounts x 1x/2x/3x conditional funded bar costs | enregistré |
 | R563 | [`llm_replay_v1`](../../experiments/llm_replay_v1) | Blind replay: I trade 36 masked Binance USDT-M perps as if live, one decision a day at 00:00 UTC from 2026-07… | enregistré |
+| R572 | [`noise_area_v1`](../../experiments/noise_area_v1) | Same-day trend on stock indices (noise area): (a) DAX and FTSE 2011 to 2026-09, t by month at 1x with the mea… | enregistré |
+| R573 | [`big_trend_v1`](../../experiments/big_trend_v1) | CTREND1: the move of 7, 14, 28 and 56 days followed on Bitcoin and Ether, long or short, sized by past volati… | enregistré |
+| R574 | [`big_trend_fwd_v1`](../../experiments/big_trend_fwd_v1) | R573's trend on Bitcoin and Ether on paper, Kraken perps, real funding, 7 bp a fill, from 2026-12-24; looks a… | enregistré |
+| R575 | [`trend_age_v1`](../../experiments/trend_age_v1) | AGE1: does following the move of one to eight weeks earn less as a market gets older, the month held fixed? T… | enregistré |
 
 <a id="calendar"></a>
 
