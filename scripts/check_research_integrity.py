@@ -41,12 +41,17 @@ _META_ID = re.compile(
     r"(?P<quote>`?)(?P<id>R[0-9]+)(?P=quote)"
     r"(?:[ \t]+\([^()\r\n]*\)|, in the Claude block R[0-9]+-R[0-9]+"
     r" claimed on issue #[0-9]+ on [0-9]{4}-[0-9]{2}-[0-9]{2})?"
-    r"(?:\.[ \t]+\*\*Method:\*\*[ \t]+M[0-9]+\.?"
+    r"(?P<draft>, to be registered at the freeze)?"
+    r"(?:\.[ \t]+\*\*Family:\*\*[ \t]+(?P<family>[^\r\n]*)"
+    r"|\.[ \t]+\*\*Method:\*\*[ \t]+M[0-9]+\.?"
     r"|\.[ \t]+\*\*Methods:\*\*[ \t]+M[0-9]+(?:,[ \t]+M[0-9]+)*\.?"
     r"|\. It opens the Claude block R[0-9]+-R[0-9]+, claimed on issue #[0-9]+ before this freeze\."
     r"|\. R[0-9]+ stays reserved for"
     r"|\.?)\Z"
 )
+# Frozen PREREGs from 2026-12-15..17 put a typed Family field on the id line ("R563. **Family:** charts (...)").
+# Their text stays frozen, so the reader accepts the field, but only when it names no other round.
+_ANY_ID = re.compile(r"(?<![A-Za-z0-9])R[0-9]+(?![0-9])")
 # A frozen PREREG's id can collide with a round claimed elsewhere first. Its text stays frozen; this file beside it
 # records the move as {"declared": "R253", "registered": "R255", "reason": "..."}.
 REASSIGNMENT = "REGISTRY_REASSIGNMENT.json"
@@ -250,9 +255,12 @@ def audit(root: Path) -> dict:
             except (OSError, UnicodeError) as exc:
                 add("error", "FILE_READ_ERROR", str(exc), spec)
                 text = None
+            declared = None
             if text is not None:
                 metadata = _META.findall(text)
                 declared = _META_ID.fullmatch(metadata[0].strip()) if len(metadata) == 1 else None
+                if declared is not None and declared["family"] is not None and _ANY_ID.search(declared["family"]):
+                    declared = None   # a typed Family field is context; it must not carry another round id
                 if not metadata:
                     add("warning", "REGISTRY_ID_MISSING", "PREREG has no explicit Registry id metadata.",
                         spec)
@@ -297,6 +305,10 @@ def audit(root: Path) -> dict:
                 if lane_rows and all(row["status"] == "PLANNED" for row in lane_rows):
                     summary["planned_drafts"] += 1
                     add("info", "PLANNED_DRAFT", "PLANNED preregistration is not frozen yet.", spec)
+                elif not lane_rows and declared is not None and declared["draft"]:
+                    summary["planned_drafts"] += 1
+                    add("info", "PLANNED_DRAFT",
+                        "Declared draft (id to be registered at the freeze) is not frozen or registered yet.", spec)
                 else:
                     add("error", "SIDECAR_MISSING", "PREREG.md has no frozen sidecar.", side)
             for row in lane_rows:
