@@ -59,6 +59,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`formulas`](formulas.py): The lab's formula library (plan step 5; owner 2026-11-30: "on doit créer nos formules via les tiktoks").
 - [`fred_quote_scope`](fred_quote_scope.py): A dated view of the same public DTB3 series, keeping native 400-day paper rules and old budgets.
 - [`freshness`](freshness.py): Freshness of the lab's live streams: when each recorder, loop and forward lane last wrote, against its cadence.
+- [`funding_math`](funding_math.py): Venue funding formulas as pure functions, read from each venue's own documentation (FUNDMATH, 2026-12-22).
 - [`funding_notional`](funding_notional.py): Conditional funding-notional audit for one fixed-base-quantity linear position.
 - [`funding_prefix`](funding_prefix.py): Bounded model of pinned Lighter encoded funding, never an API cash decoder.
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
