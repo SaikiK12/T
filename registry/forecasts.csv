@@ -311,3 +311,6 @@ F580,resolve,R573-pass,2026-12-22,R573 read,,experiments/big_trend_v1/FINDINGS.m
 F581,resolve,R573-killed,2026-12-22,R573 read,,experiments/big_trend_v1/FINDINGS.md,0,adds 1.66% a month
 F582,forecast,R575-fx-age,2026-12-22,"R575: on currencies, following a move earns less as the market gets older, the month and the group held fixed (one-sided 5%)",0.30,experiments/trend_age_v1/PREREG.md,,"seen by the field without the month held fixed; prior 0.45, power 0.6"
 F583,forecast,R575-coins-age,2026-12-22,"R575: the same on coins since their listing, the volume held fixed",0.15,experiments/trend_age_v1/PREREG.md,,"charts and patterns pass 0 to 15% here; small coins of 2018-2019 showed little (R800)"
+F584,resolve,R575-fx-age,2026-12-22,R575 read,,experiments/trend_age_v1/FINDINGS.md,0,"OPEN: b -0.34 a month per doubling, t -1.36, needed -1.73"
+F585,resolve,R575-coins-age,2026-12-22,R575 read,,experiments/trend_age_v1/FINDINGS.md,0,"NOT AGE: b +0.08, t 0.49"
+F586,forecast,ONEX3,2026-12-22,"ONEX3: short One Trading and long trade.xyz on the 14 stock contracts not seen, net of costs, above cash and not through one contract",0.20,docs/reviews/open_questions.md,,"seen on one contract, 97 days; carry on stocks passes 25% here"

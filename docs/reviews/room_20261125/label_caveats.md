@@ -161,3 +161,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R571 squeeze_up_v1** (2026-12-22): KILLED (`experiments/squeeze_up_v1/FINDINGS.md:1`).
 - **R572 noise_area_v1** (2026-12-22): NULL and AGAINST (`experiments/noise_area_v1/FINDINGS.md:1`).
 - **R573 big_trend_v1** (2026-12-22): PASS on 2011-2019, not a new proof after Kiro's R800; worn since 2022 (`experiments/big_trend_v1/FINDINGS.md:1`).
+- **R575 trend_age_v1** (2026-12-22): coins NOT AGE, currencies OPEN (`experiments/trend_age_v1/FINDINGS.md:1`).

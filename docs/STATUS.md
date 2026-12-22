@@ -248,6 +248,9 @@
   - **Compte Instagram IPS Strategic Capital ([compte 30](REELS_TRANSCRIPT.md)) :** les idées sont justes et bien expliquées ; son propre fonds public
     fait 5,99 % par an sur dix ans contre 15,37 % pour le S&P 500. Depuis 2014, aucun indice gratuit de ces stratégies d'options ne bat un
     mélange actions et cash de même risque.
+  - **« Arriver tôt » pour suivre une tendance (R575, [FINDINGS](../experiments/trend_age_v1/FINDINGS.md)) : non sur les monnaies crypto, sans réponse sur les monnaies d'État.** Sur 601 contrats, un de quelques
+    mois ne donne pas de meilleures tendances qu'un de plusieurs années (réponse fragile : elle tient à 2024 et 2026 ; les deux premiers mois ne sont pas vus). Sur 20 monnaies d'État depuis 1973, le gain baisse avec l'âge comme les livres le disent, mais la date suffit presque à l'expliquer. Rien à trader.
+  - **Offres publiques françaises après un changement de contrôle (OFFER1) : fermé.** Sur 14 offres, 0,54 pb par jour après frais supposés, sous le cash ([registre](reviews/open_questions.md)).
   - **Regarder les courbes :** sans le volume, l'œil ne distingue pas une hausse d'une baisse à l'envers. Deux pistes en sont sorties. La
     seconde (marché qui casse après une semaine calme) ne fait pas mieux que des jours pris au hasard sur un siècle d'actions américaines. La première (une monnaie qui
     monte pendant que ses vendeurs paient) rendait +125 pb par trade là où elle a été vue ; sur les monnaies et années jamais regardées, −34 (R571,

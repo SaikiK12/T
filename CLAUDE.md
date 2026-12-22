@@ -327,7 +327,7 @@ not to add process.
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
      simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6), and it starts
      where the read starts: the book opened on day 1, with every charge and default the code applies (L125: a promised
-     power of 0.67 was 0.03). For a
+     power of 0.67 was 0.03). For a test across markets, its error is read on the real gains with signs drawn at random by month and by market, before the answer is seen: markets differ for good, made-up ones do not (L132: 68% and 93% were 25% and 29%). For a
      payoff with rare large losses, a resampling test cannot see losses its sample lacks (L101: a bootstrap passed
      41% at the bar). Every guard and every threshold states its blind zone before the freeze: the errors it cannot
      see, the false alarms it can raise, and the results it can never return (L104: a unit gate blind below 10⁷, and

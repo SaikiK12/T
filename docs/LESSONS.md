@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L132 · 2026-12-22 · The power I promised came from made-up markets that were all alike
+- **What happened.** R575 asked whether trends fade as a market ages. I had simulated 68% of power on currencies and 93% on coins; the true errors were two and three times the simulated ones, so the power was 25% and 29%.
+  Currencies came out OPEN, and the NO on coins falls if one year is dropped.
+- **Why.** Every made-up currency was drawn from the same mould. The real ones differ for good: some trend for fifty years, others never. A slope read across twenty markets carries that difference as noise. On coins it is the months: young and old move apart for months at a time, all together.
+- **What surprised me.** The real error could be known without seeing the answer: give the real gains one sign drawn at random, by month then by market, and look at how far the slope moves. It gives 0.24 by market on
+  currencies and 0.13 by month on coins, against errors of 0.25 and 0.15.
+- **What worked.** The critic before the freeze found that my first drift correction could have made the very answer I was looking for, that "young" mostly meant "emerging", and that 27 files began with the archive, not with the coin. Without it
+  the page would have said "proven": the same slope without the group constant has t −2.7.
+- **What I do differently.** For any test across markets, the power is computed on the real gains with signs drawn at random at each level of dependence (month, market, market and year), before the freeze. Same family as L101, L104, L118.
+- **Changes** `CLAUDE.md`, step 4, the power line.
+
 ## L131 · 2026-12-22 · I announced as new a test the other agent had run eleven hours earlier
 - **What happened.** R573 was frozen on "years nobody here has opened". Kiro's R800 had read 2013-2019 with a close rule that same night, and my own register said so in the row CONVEX1. The owner was told
   "des années que je n'avais jamais ouvertes". I found it at the opening of the next cycle and corrected the page, the card, the status and the message.
