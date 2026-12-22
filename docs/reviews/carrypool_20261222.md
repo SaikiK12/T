@@ -106,9 +106,14 @@ four days were lower (2.1, 2.6, -1.7, 1.3).
      retail at 2:1 (L001).
    - **Collateral yield.** Do Kraken Earn balances and USDC on Hyperliquid keep earning while posted as margin? If
      they do, about +1.5 bp/day goes on top of the carry, which roughly doubles the excess over cash.
-5. **Cheaper legs matter more than more legs.** At 3x costs Kraken > HL keeps 3.15 bp/day, while Kraken > Lighter
-   goes negative, so execution quality is the lever. R498 measured a maker saving of 107 bp on Gate. A maker-fill
-   study on Kraken and Hyperliquid has not been done, and it is the next research step for this edge.
+5. **Cheaper legs help, but less than the first draft of this page said.**
+   - Under the R275 rule, Kraken > HL pays about 1.2 bp/day per 1x of costs (5.54 at 1x, 3.15 at 3x). R510's forward
+     costs were 1.06 bp/day over its first 30 days, most of it on day 1 (opening the book).
+   - Cutting costs by a third is worth about 0.4 bp/day, about a tenth of the net.
+   - **Correction (2026-12-22):** the Kraken passive-entry study exists. R513 `passive_kraken_v1` measured a resting
+     order with a 6 h taker fallback on Kraken's thin perps at +4.91 bp per leg-side (NW t 3.03, gate 0 PASS), and R514
+     `passive_kraken_fwd` measures it forward on R509's and R512's legs. What is missing is the same measure on the
+     Hyperliquid legs.
 
 ## What was not checked
 - Kraken has only 10 months of history, all in one regime. There is no out-of-sample year for Kraken pairs.
