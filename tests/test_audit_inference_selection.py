@@ -123,7 +123,8 @@ class TestAnytime(unittest.TestCase):
         a = vec_log_e(x, self.rho)[0]
         b = vec_log_e(x, self.rho, bw=A2._icbrt)[0]
         self.assertEqual(sorted(np.flatnonzero(np.abs(a - b) > 1e-12) + 1), [64, 125])
-        self.assertEqual(A2.monitor(x[0][:70])["log_e"][63], float(b[63]))
+        # same day-64 value from the public monitor; last-bit float differences are platform noise (CI saw 3e-16)
+        self.assertAlmostEqual(A2.monitor(x[0][:70])["log_e"][63], float(b[63]), places=12)
 
     def test_type1_inflation_under_positive_autocorrelation_recorded(self):
         # design note, not a bug (docstring: size checked by simulation, not guaranteed). Nominal 1/40 = 2.5%.
