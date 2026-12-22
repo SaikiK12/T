@@ -259,3 +259,5 @@ F528,resolve,R566,2026-12-22,R566 read,,experiments/eu_carry_v1/FINDINGS.md,0,"N
 F529,resolve,R566-mean,2026-12-22,R566 mean,,experiments/eu_carry_v1/FINDINGS.md,1,mean 0.90
 F530,resolve,CB2-A,2026-12-22,CB2 part A read,,docs/reviews/open_questions.md,1,"+248 bp a trade at 3x, day-clustered t 5.1, 73 trades, 266 without the best day"
 F531,resolve,CB2-B,2026-12-22,CB2 part B read,,docs/reviews/open_questions.md,1,"+159 bp a trade at 3x, t 2.4, 20 trades on 9 days; +32 without 2025-10-10"
+F534,resolve,ONEX1,2026-12-22,ONEX1 read against Hyperliquid,,docs/reviews/open_questions.md,1,"gap +8.40 bp a day of notional, month t 10.5; 8.15 of capital at 2x costs; the discount behind it has closed since"
+F535,resolve,ONEX1-gap,2026-12-22,ONEX1 gap past its critical point,,docs/reviews/open_questions.md,1,"t 10.5 against 2.31"
