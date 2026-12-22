@@ -515,7 +515,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (161)
+## Tools and everything else (163)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -584,6 +584,7 @@ line is the first line of the script's own docstring.
 - [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/archive/reflection_20261125_greeks.md section ...
 - [`measure_gap_split.py`](measure_gap_split.py): CEQ2 (docs/reviews/open_questions.md): which part of a Hyperliquid minus Kraken funding gap persists?.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
+- [`measure_option_benchmarks.py`](measure_option_benchmarks.py): M582: do option hedges sold as cheap or free beat holding less stock and more cash?.
 - [`measure_slot_margin.py`](measure_slot_margin.py): SLOT2 (docs/reviews/open_questions.md): the largest leverage of a two-venue carry book with no liquidation, by number of slots and by the days between two margin transfers.
 - [`measure_slots.py`](measure_slots.py): SLOT1 (docs/reviews/open_questions.md): R275's carry rule with 3, 5, 10 and 20 slots, net per unit of capital and the growth-optimal stake when venues can fail (scripts/stake_kelly.py).
 - [`measure_threshold_s1.py`](measure_threshold_s1.py): Register S1 (docs/reviews/open_questions.md, committed fc0d571f before this read): at 3x costs, does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs over ...
@@ -620,6 +621,7 @@ line is the first line of the script's own docstring.
 - [`proof_a1_axes.py`](proof_a1_axes.py): Empirical checks behind card A1's proof table (docs/reviews/proofs_20261214/card_A1_axes.md).
 - [`prop_cost_map.py`](prop_cost_map.py): How much trading can a book afford inside a prop firm? Synthetic map for queue M211, next to prop_edge_map.py.
 - [`prop_edge_map.py`](prop_edge_map.py): How much edge does a prop challenge need? Synthetic map for queue M211, from lab/propfirm presets.
+- [`prop_ticket.py`](prop_ticket.py): M583 (PROP1): what is a challenge ticket worth to a trader whose trades have no edge before costs?.
 - [`proprietary_edge_lab.py`](proprietary_edge_lab.py): Proprietary Quantitative Edge Research Laboratory (2024-01-01 .. 2026-12-06) =========================================================================== First-principles derivation, split-sample ...
 - [`prospective_clock_rule.py`](prospective_clock_rule.py): Conditional clock bounds from authenticated, bounded request samples.
 - [`prove_best_edge.py`](prove_best_edge.py): Empirical Best-Edge Proof Engine (2026-12-07).

@@ -103,7 +103,9 @@ not to add process.
    **Opus lanes for the work that needs judgment** (owner 2026-12-22: "t'es maintenant un orchestrateur, tu lances Opus"; this
    supersedes "toujours Haiku" for them): whole books, looking at charts, inventing, transferring a formula to another market.
    Haiku keeps the lookups and the critics. Each Opus lane gets one question, the pages the lab already has, the data it may open and
-   the data it must leave unseen for the test; I launch several at once and decide on what they bring back.
+   the data it must leave unseen for the test. **Two agents at most at once, Sonnet or Haiku by default; Opus one at a time,** for the
+   one question that needs it (owner 2026-12-22: "t'en as lancé trop… haiku ou sonnet"): four Opus readers at once emptied the shared
+   window in half an hour and none had finished (L111 again).
    Every room prompt says: write nothing under the repo except your one report, no shell redirects into it, scratch
    goes to the session scratchpad; and `scripts/precommit_guard.py` runs before every commit (L068).
    A reader's or scout's prompt also says: first list what the lab already has on the subject
