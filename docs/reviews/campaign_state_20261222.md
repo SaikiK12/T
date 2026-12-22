@@ -102,6 +102,14 @@ is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The
   - For a real stake that holds fixed quantities, R510's 3.97 bp/day is about **3.3–3.6**: −0.45 bp/day without
     daily re-basing, which itself would cost about 0.63; and −0.07 for the 01:18 decision time.
 
+- **Identity guard and `lab.xfund` v1** ([identity guard](identity_guard_20261222.md)).
+  - v1 has the same dead-leg / reused-ticker flaw as v2. The guard is the new module `lab/xfund_v1_guard.py`.
+  - The forward books R509, R510 and R527 do not use the faulty rule: `lab/carrylane.py` passes its own exit rule,
+    which closes a pair after 3 untraded days or on delisting.
+  - Their universes have no identity flag before 2026-10-01. Historical replays that call `xfund.replay` (R507/R508
+    runners, `xfund_parity`) are exposed.
+  - 1,195 flags on 300 contracts, the NU case among them. No lookahead in `lab/daily.py` or `lab/panel.py`.
+
 ## 1c. What the evidence supports for a stake now (information, not an order; the formal mapping is the other session's `december_decision_20261125.md`)
 
 Every number is per day, in bp of the stake. Cash is 1.13 and the stake's bar is 1.52.
@@ -127,7 +135,7 @@ As a rough sum for a 2k€ stake (80% carry, 20% LLP): about 2.6 + 0.5 + 0.4 ≈
 | 3 | Passive entry on the Hyperliquid legs (R513's method) | Worth about 0.4 bp/day on the one paying edge. Kraken's legs are already covered: R513 PASS at gate 0 (+4.91 bp per leg-side), with R514 forward. *Corrected 2026-12-22: the first version of this row said no Kraken study existed.* | New unit, using R513's `scripts/run_passive_kraken.py` as the template |
 | 4 | ~~R702 zero-fee maker, hedged~~ **done: NULL** | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
 | 5 | ~~Vault drain hazard~~ **done** ([vault hazard](vault_hazard_20261222.md)) | Counting pool-years from DefiLlama's derivatives TVL replaces the assumed hazards, which drive the stake result. | `wt-vaults` |
-| 6 | Identity guard (BUGDATA work in progress) | Ticker reuse across venues (the NU case). The draft `lab/identity_guard.py` is unverified. | `wt-bug-data`, branch `kiro/w2-bug-data` |
+| 6 | ~~Identity guard~~ **done** | Ticker reuse across venues (the NU case). The draft `lab/identity_guard.py` is unverified. | `wt-bug-data`, branch `kiro/w2-bug-data` |
 | 7 | STATUS rewrite + generated findings ledger | So the owner reads the state in one page. | `wt-findings-docs` (not started) |
 | 8 | Cost map, engine parity, ops health, frontier scan | Drafts exist for the cost map and the frontier scan; the other two are not started. | `wt-costwall`, `wt-frontier`, `wt-engine-parity`, `wt-ops-health` |
 
