@@ -25,18 +25,18 @@
 | [Portage de financement crypto entre plateformes](#carry) | 78 | 8 | 5 | 5 | 31 | 29 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
-| [Événements et annonces](#events) | 23 | 1 | 3 | 12 | 4 | 3 |
-| [Flux d'ordres et positionnement des traders](#flow) | 26 | 1 | 0 | 14 | 8 | 3 |
+| [Événements et annonces](#events) | 26 | 1 | 3 | 12 | 4 | 6 |
+| [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 25 | 0 | 2 | 21 | 0 | 2 |
-| [Week-ends, sessions et calendrier](#calendar) | 23 | 0 | 4 | 9 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 19 | 0 | 0 | 14 | 0 | 5 |
-| [Très court terme (secondes, minutes)](#micro) | 19 | 0 | 1 | 7 | 1 | 10 |
-| [Coffres et pools des plateformes décentralisées](#vaults) | 16 | 0 | 1 | 4 | 6 | 5 |
+| [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
+| [Options, volatilité et signaux de marché](#options) | 20 | 0 | 0 | 14 | 0 | 6 |
+| [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 8 | 1 | 12 |
+| [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **343** | **13** | **47** | **126** | **71** | **86** |
+| **Total** | **354** | **13** | **47** | **129** | **72** | **93** |
 
 <a id="carry"></a>
 
@@ -200,6 +200,9 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R461 | [`earnperp_v1`](../../experiments/earnperp_v1) | M513 earnings on 24/7 stock perps: 8-K Item 2.02 filings (EDGAR acceptance) after the close (amc) or before t… | nul |
 | R485 | [`linstart_v1`](../../experiments/linstart_v1) | M538 gate 0: short a token's OKX USDT swap from the 1Dutc close of D-7 to the close of D+14 around an insider… | nul |
 | R488 | [`usdeflow_v1`](../../experiments/usdeflow_v1) | M535 gate 0: does the weekly log change in USDe circulating supply (DefiLlama id 146, end-of-ISO-week stamp)… | nul |
+| R750 | [`d_macro_release_v1`](../../experiments/d_macro_release_v1) | M1050 (child of M290): after each scheduled US CPI, NFP or FOMC release 2021-01..2026-11 (187 events, verdict… | enregistré |
+| R753 | [`d_macro_release_fwd`](../../experiments/d_macro_release_fwd) | Exploratory forward monitor of R750 T1 (M1050): after each scheduled US CPI, NFP or FOMC release with t0 in 2… | enregistré |
+| R754 | [`d_macro_release_fwd_v2`](../../experiments/d_macro_release_fwd_v2) | Exploratory forward monitor of R750 T1 (M1050), superseding R753 before its first event: R753's question, rul… | enregistré |
 
 <a id="flow"></a>
 
@@ -235,6 +238,8 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R451 | [`flow_hlstock_v1`](../../experiments/flow_hlstock_v1) | M126/M127 R200's flow books on stock, index and commodity perps (R216's TradFi list) traded on Hyperliquid's… | en cours |
 | R453 | [`flow_hlstock_mc_v1`](../../experiments/flow_hlstock_mc_v1) | R451's flow books (M126/M127 on xyz stock/commodity perps) re-priced at measured xyz costs: HIP-3 fee by grow… | en cours |
 | R458 | [`flow_hl_mc_v1`](../../experiments/flow_hl_mc_v1) | M126/M127 R448's flow books on Hyperliquid's main-dex crypto perps re-priced at measured costs: Hyperliquid t… | en cours |
+| R650 | [`b_liqflow_v1`](../../experiments/b_liqflow_v1) | M950 gate 0/1: fade a burst of forced-liquidation prints (Tardis free first-of-month files, Binance USDT-M, B… | en cours |
+| R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
 
 <a id="xsec"></a>
 
@@ -341,6 +346,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R528 | [`closing_momentum_v1`](../../experiments/closing_momentum_v1) | M523 on CME: intraday momentum into the cash close on ES.v.0 hourly bars (Databento), A = sign(prev close->10… | en cours |
 | R530 | [`xyzbal_fwd`](../../experiments/xyzbal_fwd) | M563 forward: the balanced weekend fade of trade.xyz US-stock perps (R462's 76 markets): rel W = Fri 20:00->S… | en cours |
 | R532 | [`closeclock_v2`](../../experiments/closeclock_v2) | M565: leveraged-ETF reset at the 16:00 New York close in bitcoin's close hour: slope of the 15:00->16:00 retu… | enregistré |
+| R651 | [`b_etffix_v1`](../../experiments/b_etffix_v1) | M951 gate 0/1: US spot-ETF fixing hour on Binance USDT-M 1m closes, BTC and ETH: (a) long 15:00-16:00 New Yor… | nul |
 
 <a id="options"></a>
 
@@ -369,6 +375,7 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R538 | [`kappa_amplify_v1`](../../experiments/kappa_amplify_v1) | Owner's GEX x net-premium mix as the lab's own quantity: feedback number kappa = 100*lambda*(-GEX per 1%) fro… | enregistré |
 | R539 | [`gex_close_v1`](../../experiments/gex_close_v1) | M451 with SqueezeMetrics' own GEX (rung d of docs/methods/gex.md): ES last hour (15:00-16:00 NY) on the day's… | enregistré |
 | R540 | [`gex_autocorr_v1`](../../experiments/gex_autocorr_v1) | Rung e of docs/methods/gex.md: Barbon-Buraschi on crypto. Daily lag-1 autocorrelation of 5-minute Binance per… | enregistré |
+| R751 | [`d_event_vol_v1`](../../experiments/d_event_vol_v1) | M1051 (event split of O3b): on UTC days D 2024-11-21..2026-11-29 whose option life (D 10:00, D+1 08:00] holds… | enregistré |
 
 <a id="micro"></a>
 
@@ -397,6 +404,9 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R558 | [`nq_absorb_v1`](../../experiments/nq_absorb_v1) | Reel 26's absorption at key levels on NQ: one week of CME NQZ6 tbbo (Databento, 2026-11-30..12-04, bought wit… | enregistré |
 | R559 | [`nq_absorb_conf_v1`](../../experiments/nq_absorb_conf_v1) | R558's 15-minute absorption fade (W 10 s, 99th pct, 3x shown, MNQ 1 s taker) on nine unseen 2026 NQ weeks (Da… | enregistré |
 | R562 | [`nq_round_v1`](../../experiments/nq_round_v1) | RANGE1: do round NQ levels (multiples of 50) reverse a fresh touch more than half-step and off-grid controls,… | enregistré |
+| R700 | [`c_maker_lat_v1`](../../experiments/c_maker_lat_v1) | Binance USD-M alt-perp passive touch order at latency L (0.25-5 s, decided 2 s), gated by L1 queue imbalance… | enregistré |
+| R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | nul |
+| R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
 
 <a id="vaults"></a>
 
@@ -422,6 +432,7 @@ Déposer dans les coffres HLP, LLP ou JLP, ou suivre leurs positions. Tests sur 
 | R550 | [`stable_failure_v1`](../../experiments/stable_failure_v1) | Dollar stablecoins' durable-failure rate per coin-year (7 days below $0.90, quoted days only, unit the DefiLl… | enregistré |
 | R556 | [`pendle_hazard_v1`](../../experiments/pendle_hazard_v1) | Durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in (R551's universe: 14… | enregistré |
 | R554 | [`pendle_exit2_v1`](../../experiments/pendle_exit2_v1) | A second exit price for R551's 29 unpriced Pendle PT exits: an executable $1,000 sale quote of the yield toke… | enregistré |
+| R752 | [`d_defi_yield_v1`](../../experiments/d_defi_yield_v1) | M1052 (stablecoin lending as a book): 26 DefiLlama blue-chip USD lending pools (Aave v3, Compound v3, Sky/Spa… | enregistré |
 
 <a id="portfolio"></a>
 
