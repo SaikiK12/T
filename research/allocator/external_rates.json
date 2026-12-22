@@ -1,0 +1,25 @@
+{
+ "fetched_utc": "2026-12-22T22:10:33Z",
+ "eurusd": {
+  "source": "Yahoo EURUSD=X via lab.markets.fetch",
+  "window": "2021-01-01..2026-09-30 (bar dates, exchange time zone)",
+  "n_returns": 1494,
+  "daily_sd": 0.004598090597910912,
+  "days_per_year": 260,
+  "annual_sd": 0.07414198310077191,
+  "last_close": 1.0706638097763062,
+  "last_date": "2026-12-22"
+ },
+ "eur_cash": {
+  "livret_a_pct": 1.7,
+  "livret_a_source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+  "livret_a_checked": "01 ao\u00fbt 2026",
+  "livret_a_period": "1er ao\u00fbt 2026 au 31 janvier 2027",
+  "livret_a_page_sha256": "51d79bf30dac3886a939ef52bc80e733acc836c391ae698c65be2018d96b0dee",
+  "estr_pct": 2.445,
+  "estr_date": "2026-12-21",
+  "estr_source": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=5&format=csvdata",
+  "estr_after_flat_tax_pct": 1.6772699999999998,
+  "flat_tax": 0.314
+ }
+}
