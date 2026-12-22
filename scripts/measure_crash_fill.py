@@ -61,7 +61,8 @@ def minutes(venue, sym, day):
         elif month:
             b = raw(f"https://download.gatedata.org/futures_usdt/candlesticks_1m/{day:%Y%m}/{sym}-{day:%Y%m}.csv.gz")
             d = pd.read_csv(io.BytesIO(gzip.decompress(b)), header=None)[[0, 2, 1]] if b else pd.DataFrame(columns=[0, 1, 2])
-            d.iloc[:, 0] = d.iloc[:, 0].astype(float) * 1000
+            d = d.astype(float)
+            d[0] *= 1000
         else:
             a = int(day.timestamp())
             b = json.loads(raw(f"https://futures.kraken.com/api/charts/v1/trade/{sym}/1m?from={a}&to={a + 86_399}"))
@@ -69,7 +70,8 @@ def minutes(venue, sym, day):
         d.columns = ["t", "close", "v"]
         d = d.astype(float)
         p.parent.mkdir(parents=True, exist_ok=True)
-        d.to_parquet(p, index=False)
+        d.to_parquet(p.with_suffix(".tmp"), index=False)
+        p.with_suffix(".tmp").rename(p)
     d = pd.read_parquet(p)
     d = d[d.v > 0]
     return dict(zip(d.t.astype("int64"), d.close))
@@ -189,9 +191,11 @@ def read(va, vb):
     ev = events(S)
     print(f"{va}+{vb}: {len(S)} coins, {len(ev)} events")
     with ThreadPoolExecutor(6) as pool:                       # fill the minute cache first
-        jobs = {(v, names[x.coin][i], d) for x in ev.itertuples() for i, v in enumerate((va, vb)) for d in pd.date_range(
-            pd.Timestamp(cb.START + x.e * cb.H, unit="ms").floor("D"), pd.Timestamp(cb.START + (x.q + 2) * cb.H, unit="ms"))
-            if v != "gate" or d.day == 1 or d == pd.Timestamp(cb.START + x.e * cb.H, unit="ms").floor("D")}
+        jobs = set()
+        for x in ev.itertuples():
+            t0, t1 = (pd.Timestamp(cb.START + k * cb.H, unit="ms") for k in (x.e + 1, x.q + 2))
+            for d in pd.date_range(t0.floor("D"), t1.floor("D")):
+                jobs |= {(v, names[x.coin][i], d.replace(day=1) if v == "gate" else d) for i, v in enumerate((va, vb))}
         list(pool.map(lambda j: minutes(j[0], j[1], j[2].tz_localize("UTC")), sorted(jobs)))
     f = report(price(ev, names, va, vb))
     f.to_csv(DIR / f"trades_{va}_{vb}.csv", index=False)

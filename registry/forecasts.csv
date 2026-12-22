@@ -253,3 +253,5 @@ F522,forecast,CB2-A,2026-12-22,"CB2 part A: at minute fills, Binance+Gate partin
 F523,forecast,CB2-B,2026-12-22,"CB2 part B: same rule on Kraken+Binance, net at 3x above 0 with t of 2 or more on 15 trades or more",0.25,docs/reviews/open_questions.md,,too few events is the likely outcome
 F526,erratum,ONEX1-gap,2026-12-22,rename F517,,docs/reviews/open_questions.md,,F516 and F517 were written under one id
 F527,erratum,BSTP1-gap,2026-12-22,rename F519,,docs/reviews/open_questions.md,,F518 and F519 were written under one id
+F520,forecast,R566,2026-12-22,R566 eu_carry_v1: PASS,0.4,experiments/eu_carry_v1/PREREG.md,,0.6 x 0.62 + 0.4 x 0.05; the halved rule cuts the development mean from 7.0 to 3.5 bp a day
+F521,forecast,R566-mean,2026-12-22,R566: mean whole net at 2x costs above 0,0.78,experiments/eu_carry_v1/PREREG.md,,the gap was positive in every development month

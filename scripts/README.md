@@ -164,7 +164,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (268)
+## Run: one lane's frozen measurement (269)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -238,6 +238,7 @@ line is the first line of the script's own docstring.
 - [`run_effratio.py`](run_effratio.py): er_v1 (R293): can tomorrow's efficiency ratio be forecast, and does skipping predicted chop days improve a trend rule? As set out in experiments/er_v1/PREREG.md (M314, from the owner's reel ...
 - [`run_equations.py`](run_equations.py): R310: one frozen 12-policy funding/basis family, offline only.
 - [`run_equations_v2.py`](run_equations_v2.py): R311: exact R310 policy repeat after source-only Lighter page-seam recovery.
+- [`run_eu_carry.py`](run_eu_carry.py): R566 eu_carry_v1: a two-legged carry between One Trading and Bitstamp, both EU-regulated, on days never opened before.
 - [`run_eventdrift.py`](run_eventdrift.py): R368 eventdrift_v1 runner, frozen in experiments/eventdrift_v1/PREREG.md: do Binance's crude-oil and natural-gas perpetuals keep moving the way their first minute after an EIA release moved, far ...
 - [`run_eventlag.py`](run_eventlag.py): R369 eventlag_fwd runner, frozen in experiments/eventlag_fwd/PREREG.md: at each EIA release, does Lighter still show the old price after Binance or Hyperliquid has moved, long enough that a taker ...
 - [`run_famswitch.py`](run_famswitch.py): R414 famswitch_v1: can a blind switch between the lab's strategy streams beat holding them all equally? As set out in experiments/famswitch_v1/PREREG.md.
