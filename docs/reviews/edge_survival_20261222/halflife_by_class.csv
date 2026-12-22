@@ -1,0 +1,4 @@
+design_class,episodes,events,half_life_days_km,half_life_lo,half_life_hi,half_life_days_weibull,weibull_k,weibull_k_se,e_remaining_at_30d_weibull,share_reversal,mean_gap_open_bp_day,window,source
+design,31692,28392,7,7,7,7.48484,0.825949,0.00364976,17.9048,0.356333,7.18219,2021-01-01..2026-09-30,scripts/edge_survival.py; docs/reviews/edge_survival_20261222.md; seen data
+inverse,28768,26997,5,5,5,5.14628,0.906817,0.00397252,9.88692,0.371967,8.63904,2021-01-01..2026-09-30,scripts/edge_survival.py; docs/reviews/edge_survival_20261222.md; seen data
+level,219132,205521,5,5,5,6.0435,0.850612,0.00137567,13.7014,0.313506,5.78336,2021-01-01..2026-09-30,scripts/edge_survival.py; docs/reviews/edge_survival_20261222.md; seen data
