@@ -164,7 +164,8 @@ def uplift_table(rates: pd.DataFrame) -> pd.DataFrame:
         ("HL portfolio margin USDC supply, all of the HL half earns", 0.0, hl, 1.0, 1.0, "PARTLY"),
         ("HL portfolio margin USDC supply, margin in use earns nothing", 0.0, hl, 1.0, 0.0, "PARTLY"),
         ("Kraken USDC Auto Earn + HL supply (both hold)", 0.0425, hl, 1.0, 1.0, "PARTLY"),
-        ("Upper bound: Kraken USDG 18 m Fixed 6.15% + HL 4.5% cap (not collateral today)", 0.0615, 0.045, 1.0, 1.0, "UNVERIFIED"),
+        ("Upper bound: Kraken USDG 18 m Fixed 6.15% + HL 3.6% (kink max; not collateral today)", 0.0615,
+         hl_supply_rate(hl_borrow_rate(0.8), 0.8), 1.0, 1.0, "UNVERIFIED"),
         ("Deribit USDe long leg (Ethena 30 d x 0.95) + HL supply", susde30 * 0.95, hl, 1.0, 1.0, "PARTLY"),
     ]
     rows = []
