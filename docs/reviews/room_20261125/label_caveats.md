@@ -139,3 +139,15 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R527 gap_combo3_fast** (look 1, read 2026-12-15): PASS at 20 common scored days, combined fund_book NW t 5.18,
   cumulative net +0.41%; no money on this look (Harvey block, addendum 2026-11-26b), and the 30-day look
   (`scripts/read_gap3_fast_30d.py`, addendum 2026-12-15) runs from 12-25 (`experiments/gap_combo3_fast/FINDINGS.md:1`).
+- **R510 xfund_eea_fast** (look 1, read 2026-12-19): PASS at 30 scored days, fund_book NW t 4.54, cumulative net +1.19%;
+  not blind, no proof that the stake beats cash (`experiments/xfund_eea_fast/FINDINGS.md:3`). Later looks stay sealed.
+- **R557 borrow_carry_v1** (2026-12-15): (a) ALIVE on ETH on Hyperliquid only, resting on WETH's Aave supply yield and on
+  July to September; (b) CLOSED for BTC and ETH (`experiments/borrow_carry_v1/FINDINGS.md:11`).
+- **R558 nq_absorb_v1** (2026-12-15): WEAK, one week, t 2.12 against 2.24 (`experiments/nq_absorb_v1/FINDINGS.md:3`).
+- **R559 nq_absorb_conf_v1** (2026-12-16): NULL on nine unseen weeks; closes R558's lead at this rung
+  (`experiments/nq_absorb_conf_v1/FINDINGS.md:3`).
+- **R560 hl_winners_v1** (2026-12-16): a description, no verdict (`experiments/hl_winners_v1/FINDINGS.md:3`).
+- **R561 okx_leads_v1** (2026-12-16): a description of one crash window, no verdict
+  (`experiments/okx_leads_v1/FINDINGS.md:3`).
+- **R562 nq_round_v1** (2026-12-17): NULL (`experiments/nq_round_v1/FINDINGS.md:1`).
+- **R563 llm_replay_v1** (2026-12-17): NULL (`experiments/llm_replay_v1/FINDINGS.md:1`).

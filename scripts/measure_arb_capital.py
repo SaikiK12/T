@@ -1,6 +1,6 @@
 """CAP1 (docs/reviews/open_questions.md): does the leveraged funds' net short share of CME bitcoin futures forecast the
 next 28 days of the carry book, given its trailing 28 days? Weekly regressions, Newey-West 8 weeks, out-of-sample R2.
-usage: python scripts/measure_arb_capital.py DIR_WITH_TFF_ZIPS"""
+usage: python scripts/measure_arb_capital.py data/cftc_tff     (docs/provenance/cftc_tff.json)"""
 import sys
 import zipfile
 from pathlib import Path

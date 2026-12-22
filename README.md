@@ -61,11 +61,11 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                505  reading guides, rules, method dossiers, reviews and provenance
+docs/                                506  reading guides, rules, method dossiers, reviews and provenance
   archive/                            77  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             11  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             5  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                         71  one provenance record per data folder
+  provenance/                         72  one provenance record per data folder
   reviews/                           327  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4228  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
