@@ -147,8 +147,10 @@ def _tail(ts, data, first):
 
 
 def universe(pool=POOL):
-    kr = list(csv.DictReader(open(pool / "kraken" / "contracts.csv")))
-    hl = {r["asset"] for r in csv.DictReader(open(pool / "hyperliquid" / "contracts.csv")) if not r["dex"]}
+    with open(pool / "kraken" / "contracts.csv") as f:
+        kr = list(csv.DictReader(f))
+    with open(pool / "hyperliquid" / "contracts.csv") as f:
+        hl = {r["asset"] for r in csv.DictReader(f) if not r["dex"]}
     return [r for r in kr if r["symbol"].startswith("PF_") and r["asset"] in hl]
 
 

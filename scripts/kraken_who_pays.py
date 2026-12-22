@@ -216,12 +216,13 @@ def kraken_close(sym, start_ms=START_MS, cut_ms=CUT_MS):
 
 
 def hl_map():
-    return {r["asset"]: r["symbol"] for r in csv.DictReader(open(FUND / "hyperliquid" / "contracts.csv"))
-            if not r["dex"]}
+    with open(FUND / "hyperliquid" / "contracts.csv") as f:
+        return {r["asset"]: r["symbol"] for r in csv.DictReader(f) if not r["dex"]}
 
 
 def build_panel(ana=ANA):
-    uni = list(csv.DictReader(open(ana / "universe.csv")))
+    with open(ana / "universe.csv") as f:
+        uni = list(csv.DictReader(f))
     hl = hl_map()
     frames, checks = [], {"volume_vs_bars": [], "daily_vs_hourly_last": [0, 0]}
     for r in uni:
@@ -461,6 +462,52 @@ def held_sort(p, var):
     return (d[True] - d[False]).rename(f"hi_minus_lo_{var}"), float(d[True].mean()), float(d[False].mean())
 
 
+def convergence(m):
+    """Coin-level H2 test: change from Q1 (Jan-Mar) to Q3 (Jul-Sep) 2026 of the coin's mean funding to longs (and
+    gap) against the change in its log OI (USD and contracts), log long accounts and net-short share. OLS with HC1
+    errors, on all coins and on the coins at a Q1 discount (mean Kraken funding to longs > 0)."""
+    q = m.assign(q=m["month"].map(lambda s: "Q1" if s <= "2026-03" else ("Q3" if s >= "2026-07" else None)))
+    q = q.dropna(subset=["q"])
+    agg = q.groupby(["coin", "q"]).agg(k_long_bp=("k_long_bp", "mean"), gap_bp=("gap_bp", "mean"),
+                                       oi_usd=("oi_usd", "mean"), oi=("oi", "mean"), long_acc=("long_acc", "mean"),
+                                       net_short=("net_short", "mean")).unstack("q").dropna()
+    d = pd.DataFrame({"q1_k_long": agg[("k_long_bp", "Q1")], "q1_gap": agg[("gap_bp", "Q1")],
+                      "d_k_long": agg[("k_long_bp", "Q3")] - agg[("k_long_bp", "Q1")],
+                      "d_gap": agg[("gap_bp", "Q3")] - agg[("gap_bp", "Q1")],
+                      "d_log_oi": np.log(agg[("oi_usd", "Q3")] / agg[("oi_usd", "Q1")]),
+                      "d_log_oi_c": np.log(agg[("oi", "Q3")] / agg[("oi", "Q1")]),
+                      "d_log_long": np.log(agg[("long_acc", "Q3")] / agg[("long_acc", "Q1")]),
+                      "d_net_short": agg[("net_short", "Q3")] - agg[("net_short", "Q1")]})
+    d = d.replace([np.inf, -np.inf], np.nan).dropna()
+    rows = []
+    for sample, s in [("all", d), ("q1_discount", d[d["q1_k_long"] > 0])]:
+        for y in ["d_k_long", "d_gap"]:
+            for xs in [["d_log_oi"], ["d_log_oi_c"], ["d_log_long"], ["d_net_short"],
+                       ["d_log_oi", "d_log_long", "d_net_short"]]:
+                X = np.column_stack([np.ones(len(s)), s[xs].to_numpy(float)])
+                b, V, _ = ols_cluster(s[y].to_numpy(float), X, np.arange(len(s)))
+                for i, x in enumerate(xs):
+                    rows.append({"sample": sample, "y": y, "xs": "+".join(xs), "x": x, "coef": b[i + 1],
+                                 "t": b[i + 1] / math.sqrt(V[i + 1, i + 1]), "n": len(s),
+                                 "mean_y": float(s[y].mean()), "mean_x": float(s[x].mean())})
+    return pd.DataFrame(rows), d
+
+
+def winsorized_fm(m, p=0.05):
+    w = m.copy()
+    for y in ["k_long_bp", "gap_bp"]:
+        lo = w.groupby("month")[y].transform(lambda s: s.quantile(p))
+        hi = w.groupby("month")[y].transform(lambda s: s.quantile(1 - p))
+        w[y] = w[y].clip(lo, hi)
+    rows = []
+    for y in ["k_long_bp", "gap_bp"]:
+        for spec, xs in [("net_short", ["net_short"]), ("top_net", ["top_net"]), ("full", FULL)]:
+            tab, _ = fama_macbeth(w, y, xs, "month")
+            for _, r in tab.iterrows():
+                rows.append({"y": y, "spec": spec + "_wins5", **r.to_dict()})
+    return pd.DataFrame(rows)
+
+
 def market_month(pan):
     g = pan.groupby("month")
     return g.agg(coins=("coin", "nunique"), gap_bp=("gap_bp", "mean"), k_long_bp=("k_long_bp", "mean"),
@@ -545,6 +592,9 @@ def main(argv=None):
     for var in ["net_short_l1", "top_net_l1"]:
         dser, mhi, mlo = held_sort(p, var)
         sorts[var] = {"hi_mean": mhi, "lo_mean": mlo, **power_for(dser)}
+    conv, conv_d = convergence(m)
+    conv.to_csv(out / "convergence.csv", index=False, float_format="%.6g")
+    winsorized_fm(m).to_csv(out / "fm_winsorized.csv", index=False, float_format="%.6g")
     cs_sd = m.groupby("month")["gap_bp"].std().rename("cs_sd_gap")
     cs_sd.reset_index().to_csv(out / "cs_dispersion.csv", index=False, float_format="%.6g")
     vb = np.array(checks["volume_vs_bars"])
@@ -577,6 +627,8 @@ def main(argv=None):
     print(hsh.to_string(index=False, float_format=lambda v: f"{v:.3g}"))
     print(json.dumps({"held_sorts": sorts, "held_agg": hagg, "cs_sd": summary["cs_sd_gap_by_month"]}, indent=1,
                      default=float))
+    print(conv.to_string(index=False, float_format=lambda v: f"{v:.3g}"))
+    print(pd.read_csv(out / "fm_winsorized.csv").to_string(index=False, float_format=lambda v: f"{v:.3g}"))
     return 0
 
 
