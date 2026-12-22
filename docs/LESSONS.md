@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L133 · 2026-12-22 · A wrong division closed a lead for a month, and a quoted figure is never recomputed
+- **What happened.** On 2026-11-21 I wrote that Hyperliquid's points paid "about 3 bp" of volume: 1.2 billion over 500 billion is 24 bp. L013 praised that division as "twenty minutes" well spent. The page, two indexes and Kiro's scan
+  repeated the figure, and nobody redid it. I found it by dividing the two numbers again while looking for something else. Measured properly on 15 programmes ([page](../research/intake/points_value_20261121.md), POINTS1), the family is still closed,
+  for other reasons: pots shared among too much volume since late 2025, and one new venue in four that ever issues its token.
+- **What surprised me.** While correcting it I made the same kind of error twice: a supply of 10 billion tokens for Paradex, from memory (it is 1 billion: ten times too much value), and for Aster a first price that was the second day's. Both
+  were labelled "assumed", or had no source beside them, and both flattered the lead. Labels work only if each one is then removed by a check.
+- **What decided.** Not the median, which sits on the bar (4.6 for 5), but the denominator nobody counts: the 15 venues of 20 that have given no token. The famous programmes are the ones that paid.
+- **What I do differently.** When a page closes a lead with one number, the number is redone from its two inputs at the moment it is cited, in the same hour. Every "assumed" cell of a table that decides something is turned into a source or a bound
+  before the table is read. For any reward paid later, the first number to look for is how many never paid.
+- **Changes** `CLAUDE.md`, approach item 4: a quoted closing number is recomputed from its inputs. Same family as L052, L061, L066.
+
 ## L132 · 2026-12-22 · The power I promised came from made-up markets that were all alike
 - **What happened.** R575 asked whether trends fade as a market ages. I had simulated 68% of power on currencies and 93% on coins; the true errors were two and three times the simulated ones, so the power was 25% and 29%.
   Currencies came out OPEN, and the NO on coins falls if one year is dropped.
