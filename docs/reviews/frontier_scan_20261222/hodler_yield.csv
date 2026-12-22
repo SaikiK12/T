@@ -1,0 +1,5 @@
+program,events,priced,value_usd_d0,value_bnb_d0,value_bnb_at_d6_price,yield_pct_yr_10M,bp_day_10M,yield_pct_yr_20M,bp_day_20M,yield_pct_yr_30M,bp_day_30M
+hodler,25,25,738103640,1146705,919086,11.47,3.14,5.73,1.57,3.82,1.05
+launchpool,15,14,505580880,820767,687152,8.21,2.25,4.1,1.12,2.74,0.75
+megadrop,2,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+all,42,39,1243684520,1967471,1606238,19.67,5.39,9.84,2.7,6.56,1.8
