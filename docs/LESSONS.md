@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L130 · 2026-12-22 · A figure computed twice by the same hand is one figure
+- **What happened.** L129's ticket figures were wrong. The sizes were rounded before being halved, so one losing short of March 2020 was doubled; the day was UTC, not the firm's. At half size the ticket is worth
+  more than I wrote on all days since 2020 (+545 € against +309 with half the edge) and slightly less since 2022 (+280 against +301); at full size one ticket in seven or eight sees a reward, not one in five
+  ([prop firms](archive/PROP_FIRMS.md), PROP4).
+- **What surprised me.** The error went against the idea for once. And the line that decides was missing: if a refused reward closes the account, no ticket is worth its price, edge or not.
+- **What I do differently.** Before a table of money goes out, its critic writes its own simulation and the two must agree to within their error; here they do now (within 5%). A payoff that a counterparty can refuse is
+  shown under three cases: paid, refused in part, refused and closed.
+- **Changes** no rule: `CLAUDE.md` already asks for the critic before the owner.
+
 ## L129 · 2026-12-22 · The formula chose the place, and a barrier must be read inside the day
 - **What happened.** The owner asked: which formula would draw this curve, and where else must it hold? The answer (a move pays its follower when days travel further than chance plus costs) said "not within the
   day, but over weeks, on Bitcoin and Ether". Frozen on the years before 2020 it passed (R573, [FINDINGS](../experiments/big_trend_v1/FINDINGS.md)): the first book here with small losses and rare large

@@ -88,21 +88,27 @@ limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
   indices earned 4.7 bp a day until its paper and loses 3.3 since; on the DAX and FTSE it makes nothing ([FINDINGS](../../experiments/noise_area_v1/FINDINGS.md)). **So no ticket
   today: no confirmed edge fits the rules.** `replay` in the script plays a ticket with a book's own daily results, for the next candidate.
 
-**The first book that gives a ticket a reason (PROP4, M592, `scripts/measure_trend_ticket.py`, 2026-12-22):** R573's trend on Bitcoin and Ether, which passed on the years before 2020, played in FTMO's
-2-Step, Swing type, with the costs of its own page (0.065% of the volume a fill, 30% a year on what is held, long or short, leverage 1:1; 2 bp of spread and a step of 0.01 Bitcoin assumed). On 2020 to September 2026,
-all seen, the book keeps 2.8 bp a day there (1.5 since 2022) against 3.6 on a perp (2.6).
-- **The 5% a day is what kills, not the 10%.** Closed results never lose 4% in a day; the open result went to −5% or under on six days in 6.6 years, −19% in March 2020. At full size a ticket is mostly lost that way.
-- **At half size** (8% of the account in coins on average), 89 € for a 10K account (the Standard type's price; the Swing type's is assumed the same), 2,500 made-up lives of six years:
+**The first book worth trying on a ticket (PROP4, M592, `scripts/measure_trend_ticket.py`, 2026-12-22):** R573's trend on Bitcoin and Ether, which passed on the years before 2020, played in FTMO's
+2-Step, Swing type, with the costs of its own page (0.065% of the volume a fill, 30% a year on what is held, long or short, leverage 1:1; 2 bp of spread and steps of 0.01 contract assumed). On 2020 to
+September 2026, all seen, the full-size book keeps 2.7 bp a day there (1.4 since 2022) against 3.6 on a perp (2.6).
+- **At full size the 5% a day kills the ticket** (nine such days in 6.7 years, open losses counted, −8% at worst): one ticket in seven or eight sees a reward, for about nothing. On daily closes the same ticket
+  looked passed six times in ten.
+- **At half size** (8% of the account in coins on average) no day comes near −5%; the 10% floor ends most accounts. 89 € for a 10K account (the Standard type's price, assumed the same), 3,000 made-up lives of six
+  years, on the days since 2022 (on all days since 2020 in brackets):
 
-  | What is left of the seen gain | A reward at least once | Median wait | Rewards, % of the account | Worth if all is paid | Worth if one reward in two is |
+  | What is left of the seen gain | A reward at least once | Wait, for those | Worth if all is paid | One reward in two refused, account goes on | One in two refused, and a refusal closes the account |
   |---|---|---|---|---|---|
-  | all (days of 2020 on / of 2022 on) | 53 / 53% | 1.8 / 2.3 years | 7.8 / 6.1 | +736 / +571 € | +323 / +241 € |
-  | half | 35 / 39% | 1.9 / 2.3 | 3.7 / 3.6 | +309 / +301 € | +110 / +106 € |
-  | nothing | 20 / 26% | 1.9 / 2.2 | 1.5 / 2.0 | +78 / +130 € | −5 / +20 € |
+  | all | 51% (75) | 2.3 years | +524 € (+1,296) | +237 € (+635) | −19 € (+22) |
+  | half | 37% (50) | 2.3 | **+280 € (+545)** | **+109 € (+247)** | **−37 € (−18)** |
+  | nothing | 26% (27) | 2.2 | +121 € (+157) | +25 € (+43) | −54 € (−51) |
 
-- A stop that closes everything for the day at −3% helps at full size and does little at half size. A larger ticket scales it: 540 € for 100K, the same odds, eleven times the sums.
-- **What this is not:** a yield. Two tickets in three are lost before any reward at half the edge, the wait is two years, and a tenth of the tickets makes more than half of the money. The best size was picked among
-  three on the same days. No ticket before the paper lane (R574) and the owner's word on the money gate.
+- **Even with no edge the ticket is worth something if everything is paid:** gains are taken out, losses stop at the floor. The edge adds 160 to 400 € to that. What decides is whether the firm pays: with refusals
+  that close the account, no line is worth it.
+- **A larger ticket scales it:** 540 € for 100K, same odds, about ten times the sums, and one chance in two or three of seeing nothing back at best.
+- **What this is not:** a yield. At half the edge, half to two thirds of the tickets give nothing, those that pay take two years, and a tenth of the tickets makes half of the money. A cut to four years of life takes 40% off.
+  The seen days never show the book long on a crash like 12 March 2020: at its largest size it would lose the account that day. The size was picked on these same days.
+- **Two orders a day, every day, by hand or by robot** (allowed there). No ticket before the paper lane (R574) and the owner's word on the money gate.
+- A Haiku critic found the first version wrong (sizes rounded before being halved, which doubled a losing short in March 2020) and got these figures with its own code to within 5%.
 
 ## The page of 2026-10-20
 

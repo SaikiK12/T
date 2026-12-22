@@ -334,7 +334,7 @@ not to add process.
      that simulation (L118: a day-blocked flip written at 1.25% ran at 8% under a weekly shock; third time, after L101
      and L104).
    - A rule with a barrier (a daily loss limit, a liquidation, a stop) is played on the path inside the day, on hourly or finer highs and lows, never on closes: a prop-firm ticket that
-     passed 6 or 7 times in 10 on closes gave one reward in 5 on hours. A trend's result also gives its figure one day late and once a week (L129).
+     passed 6 times in 10 on closes gave one reward in 7 on hours. A trend's result also gives its figure one day late and once a week (L129).
    - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
      more power and can reject a story that a sign test cannot (L079).
    - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in
