@@ -77,10 +77,12 @@ limit (scout's reading). `lab/propfirm.py`'s `cft_1phase` preset is out of date.
 
 **A slow book does not survive there (PROP2, M586, `scripts/measure_swap_drag.py`, 2026-12-22):**
 - FTMO keeps a markup on every night, on both sides of a trade: 1.0 to 2.8% of the position a year on currencies, 4.5% on US indices, 5.9% on gold (its swap table of
-  that day; a single day). Divided by each market's volatility, a position held all year loses 0.11 to 0.40 of Sharpe, 0.22 on average.
+  that day; a single day). Divided by each market's volatility, a position held all year loses 0.11 to 0.40 of Sharpe, 0.22 on average (oil left out: its
+  quoted swap, about 100% a year on one side, is off the scale).
 - A trend book holds many markets at once, so it pays about three times that. The best-known public trend factor (AQR, 58 futures markets, before the firm's
   costs) has a Sharpe of 0.41 since 2013 (t 1.5) and 1.28 before. **After FTMO's nights: −0.27 since 2013.**
-- So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 0.7 on EURUSD, 1.4 on gold, or 0.12 to 0.24 of Sharpe
+- So only trades closed before the night can pay there. Their cost is small: about 0.8 bp for a round trip on US500, 1.4 on gold, 0.7 on EURUSD (1.2 if its
+  5 $ a lot is charged at each fill), or 0.12 to 0.24 of Sharpe
   for one trade a day. That is where an edge would have to be, and the lab's same-day tests on indices are weak so far (R528: +0.78 bp a day after 1 bp of
   cost, t 0.8). **Next (PROP3, R572):** a published same-day trend on indices. Free minute
   quotes exist (HistData.com), the published years reproduce (M587), and the months after the paper are read once, by a frozen test. `replay` in the script plays a

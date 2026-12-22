@@ -518,7 +518,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (166)
+## Tools and everything else (168)
 
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
@@ -587,6 +587,7 @@ line is the first line of the script's own docstring.
 - [`measure_crash_fill.py`](measure_crash_fill.py): CB2 (docs/reviews/open_questions.md): a cross-venue parting still at 200 bp an hour later, filled at minute prices.
 - [`measure_daily_vrp.py`](measure_daily_vrp.py): Register O3b (docs/reviews/open_questions.md): is a one-day BTC option underpriced on some weekday, Sunday above all? The registered read is in docs/archive/reflection_20261125_greeks.md section ...
 - [`measure_gap_split.py`](measure_gap_split.py): CEQ2 (docs/reviews/open_questions.md): which part of a Hyperliquid minus Kraken funding gap persists?.
+- [`measure_index_residual.py`](measure_index_residual.py): M588 (IDXRES1): when the Nasdaq 100's last 5 minutes sit far from what the S&P 500 implies, does the gap close?.
 - [`measure_market_break.py`](measure_market_break.py): M584 (MB1): after a calm week, more than half of the market breaks its one-week low on one day.
 - [`measure_onex_gap.py`](measure_onex_gap.py): ONEX1 and BSTP1 (docs/reviews/open_questions.md): a long on an EU-regulated venue whose funding formula has a small interest term (One Trading, 4% a year) or none (Bitstamp) against a short on ...
 - [`measure_option_benchmarks.py`](measure_option_benchmarks.py): M582: do option hedges sold as cheap or free beat holding less stock and more cash?.
@@ -594,6 +595,7 @@ line is the first line of the script's own docstring.
 - [`measure_slots.py`](measure_slots.py): SLOT1 (docs/reviews/open_questions.md): R275's carry rule with 3, 5, 10 and 20 slots, net per unit of capital and the growth-optimal stake when venues can fail (scripts/stake_kelly.py).
 - [`measure_swap_drag.py`](measure_swap_drag.py): M586 (PROP2): what holding a position overnight at FTMO costs, in Sharpe, and what a slow trend book keeps after it.
 - [`measure_threshold_s1.py`](measure_threshold_s1.py): Register S1 (docs/reviews/open_questions.md, committed fc0d571f before this read): at 3x costs, does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs over ...
+- [`measure_variance_ratio.py`](measure_variance_ratio.py): M589: on which horizon can following a move pay? Half of RV x (VR - 1) is what a book earns when it holds the move so far (docs/methods/same_day_trend.md).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...
 - [`offer_monitor.py`](offer_monitor.py): Daily monitor of the locked cash-and-carry offer on Binance COIN-M quarterlies (R335 rule, R536 coins).
 - [`orchestrate_forward.py`](orchestrate_forward.py): Plan or run the existing paper collectors with explicit dependencies.
