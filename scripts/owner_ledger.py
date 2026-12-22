@@ -65,6 +65,8 @@ def messages(path):
             except ValueError:
                 continue
             att = d.get("attachment") or {}
+            if d.get("sourceToolUseID") or "toolUseResult" in d:  # a skill's text or a tool's output, not the owner
+                continue
             if d.get("type") == "user":
                 c = d.get("message", {}).get("content")
             elif att.get("type") == "queued_command" and (att.get("origin") or {}).get("kind") == "human":

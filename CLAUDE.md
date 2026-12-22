@@ -147,7 +147,7 @@ not to add process.
        families first) are worked on directly, not only mentioned.
      - Precision is the output of reflection, not its opposite.
 8. **Access is the owner's.** Every venue is in scope for research. Money rules (AGENTS.md) are unchanged.
-9. **Work continuously.** The two-hourly task is one chain cycle per wake, and each cycle ends with a finished
+9. **Work continuously.** The scheduled task (every 3 h 30, owner 2026-12-22) is one chain cycle per wake, and each cycle ends with a finished
    increment. A written reflection that changes how I approach a subject is an increment, and it is the default.
 10. **Self-improve for real.** When the owner corrects me, the correction becomes a rule here in the same turn.
 11. **Reflect more than I produce** (2026-11-24). Spend most of each cycle on global reflection about how I approach
@@ -253,9 +253,10 @@ not to add process.
      frozen-inputs checks (L095, L096).
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - **Another agent may be writing here** (owner 2026-12-22: "I have currently kiro ai running too on the T repo so be
-     careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*` with its own ids (R600-R799,
-     M900-M1099, F230-F299); mine are R565-R599 and F300 up. I never write to its branches, and I merge its work only
-     after reading it.
+     careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*`; on 2026-12-22 it had used
+     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599 and F500 up (F300-F301 are taken).
+     Its blocks move, so before taking an id I search for it on every remote branch (`git grep` over
+     `refs/remotes/origin`). I never write to its branches, and I merge its work only after reading it.
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
    - Read the fresh claims in issue #7 and the top of [docs/STATUS.md](docs/STATUS.md).
    - Read the dossier of the method at hand in `docs/methods/` (rule 16), and start one if it has none.

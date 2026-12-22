@@ -29,6 +29,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
   - A venue fact proven over the whole universe is counted again on the coins the ticket holds.
   - A script that rewrites a memory file must be append-only, whatever it reads.
 - **Changes.** `CLAUDE.md`: the closing-cost line in "The yield first", and the other-agents line in the open step.
+- **Added the same night, after the critic.**
+  - The critic then found four blocking gaps in what my page said the PASS releases (the venue failure no stop covers,
+    the two less favourable priors, the decay, a "small expected gain" that the numbers do not show). Every measured
+    number was right.
+  - I reserved fixed id blocks against Kiro. An hour later it was using R800 and F340, outside the block I had written
+    for it.
 
 ## L122 · 2026-12-18 · Two of my checking tools certified nothing, and only a known answer showed it
 - **What happened.** R564 (reel 27, an NQ residual on ES and ZN) went to a pre-freeze critic, which found seven

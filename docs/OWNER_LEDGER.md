@@ -489,3 +489,11 @@
 
 > I have currently kiro ai running too on the T repo so be careful
 
+## 2026-12-22 01:17 UTC
+
+> Créer toi un nouveau cron job aussi
+
+## 2026-12-22 01:19 UTC
+
+> Non pas daily le cron job toute les 3h et demi
+

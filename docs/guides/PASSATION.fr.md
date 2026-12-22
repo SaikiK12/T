@@ -34,7 +34,8 @@ arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment r
     `python scripts/run_maker_fwd_exec.py run --asof AAAA-MM-JJ`.
 - **La recherche elle-même** : les idées nouvelles, les tests et la carte du lab.
   La carte du lab (page privée, en français) a une nouvelle adresse depuis le 14-12 :
-  https://claude.ai/artifact/2vDFaZzg9Tn2iM9cnDox1L (l'ancienne a été supprimée).
+  https://claude.ai/artifact/2vDFaZzg9Tn2iM9cnDox1L (l'ancienne a été supprimée ; le 22-12 ce lien ne s'ouvre plus
+  non plus, et la copie du dépôt, `docs/guides/carte_du_lab.html`, date du 1er décembre).
 
 ## 3. Le calendrier et ce que dit chaque verdict
 La table est fixée depuis le 25-11 (`docs/reviews/december_decision_20261125.md`, §2). La page
