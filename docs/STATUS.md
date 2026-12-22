@@ -274,8 +274,8 @@
     compte à 1,5x aurait été liquidé : une pièce vendue triple en une heure (ACE, 14 août 2026) ou grossit pendant des mois (WIF, SEI).
     Kraken + Hyperliquid seul aurait tenu à 1,5x, mais sur neuf mois seulement. Avec 5 paires, même à 1x la marge est mince sur
     l'historique long.
-  - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que
-    personne n'a lus. Une seule lecture, début juillet 2027.
+  - **R569 est figé** ([PREREG](../experiments/kraken_fast_v1/PREREG.md)) : la règle rapide et les 5 paires sur Kraken, sur neuf mois que je
+    n'ai pas lus (Kiro en a moyenné 21 jours, 1er au 21 octobre). Une seule lecture, début juillet 2027.
   - **Hors crypto, trusts anglais décotés :** la décote se referme le jour de l'annonce (TRUST1, plutôt non). Reste une question sur les
     trusts en liquidation qui rachètent par tranches (TRUST2), en attente d'une source de prix.
   - Rangement : `docs/reviews/` passe de 97 à 44 entrées, le reste est dans `docs/archive/`.
@@ -859,7 +859,7 @@
 | 2027-05-03 / 05-10 | Second looks of R390 and R440 |
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |
 | **2027-04-02** and 2027-12-17 | R574 `big_trend_fwd_v1`, the trend on Bitcoin and Ether on paper: `scripts/run_big_trend_fwd.py fetch`, then `look`. Each once; Kraken serves one year of funding ([PREREG](../experiments/big_trend_fwd_v1/PREREG.md)) |
-| **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5) |
+| **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5). Beside the frozen result, give it without 2026-10-01..21: Kiro's CARRYPOOL and FUNDMATH studies (first committed 12-22 02:48 and 07:15, before this freeze at 07:40) had averaged Kraken funding on those 21 days of 273; their figures were not used to write R569 |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |
