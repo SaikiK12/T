@@ -1415,7 +1415,7 @@ def run_family_4_lst_and_forced_flow(
     pendle_live = probe_live_pendle_markets()
     return {
         "sealed_vault_exclusion_enforced": "R446/R447 HLP & LLP post-2026-11-10 strictly untouched",
-        "steth_curve_prior_status": "CLOSED_NULL (0 days closed < 0.9975 in 3.3y per docs/reviews/lst_queue_check_20261201.md)",
+        "steth_curve_prior_status": "CLOSED_NULL (0 days closed < 0.9975 in 3.3y per docs/archive/lst_queue_check_20261201.md)",
         "live_pendle_markets": pendle_live,
         "trials": {
             "F4_T1_WBETH_ETH_DiscountArb_d1": t1,

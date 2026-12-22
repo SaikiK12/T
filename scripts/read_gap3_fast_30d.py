@@ -1,4 +1,4 @@
-"""R527's 30-day look, as the December mapping decides (`docs/reviews/december_decision_20261125.md`, addendum
+"""R527's 30-day look, as the December mapping decides (`docs/archive/december_decision_20261125.md`, addendum
 2026-11-26b: "R527 at 20 days (10.9%): blocked; at 30 days its own row decides"; addendum 2026-12-15).
 
 Written on 2026-12-15, after R527's PASS at 20 common days and before day 21 existed. The frozen reader

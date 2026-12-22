@@ -1,7 +1,7 @@
 # Unlock market data: portable Binance inputs
 
 This package makes the public inputs for the unlock continuation available to another checkout. It follows the
-[data-acquisition step of the committed direction](../../../docs/DIRECTION.md) and uses the exact 98-contract
+[data-acquisition step of the committed direction](../../../docs/archive/DIRECTION.md) and uses the exact 98-contract
 universe of [R258](../../../experiments/unlocks_daily_v1/PREREG.md). It contains source data and validation metadata.
 It does not establish a funding-adjusted edge, account return or new prospective paper evidence.
 

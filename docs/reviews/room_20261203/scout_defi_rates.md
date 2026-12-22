@@ -9,8 +9,8 @@ Searches run: `scripts/seen_rounds.py --pages <term> --all` for boros, pendle, e
 
 - **Boros:** `docs/reviews/room_20261125d/scout_rates.md` (40 hits), `docs/reviews/room_20261125d/triage.md` (6), `docs/reviews/room_20261202/audit_carry_tests.md` (4), `docs/reviews/room_20261202/audit_blocked_b.md` (2), `docs/reviews/mechanism_map.md` (1), `docs/LESSONS.md` (1).
 - **Pendle:** `docs/reviews/room_20261125d/scout_rates.md` (6), `docs/reviews/room_20261202/audit_blocked_b.md` (1), `docs/reviews/room_20261125/audit_carry.md` (1).
-- **Ethena:** `docs/reviews/room_20261125d/scout_rates.md` (16), `docs/reviews/room_20261126b/scout_stablecoin.md` (8), `docs/reviews/room_20261201/miss_crypto.md` (7), `docs/reviews/reflection_20261124_gap.md` (1).
-- **Aave:** `docs/reviews/room_20261125d/scout_rates.md` (15), `docs/reviews/room_20261125/inventions.md` (4), `docs/reviews/room_20261201/miss_151_b.md` (2), `docs/reviews/room_20261201/quants_crypto.md` (2), `docs/reviews/lst_queue_check_20261201.md` (1).
+- **Ethena:** `docs/reviews/room_20261125d/scout_rates.md` (16), `docs/reviews/room_20261126b/scout_stablecoin.md` (8), `docs/reviews/room_20261201/miss_crypto.md` (7), `docs/archive/reflection_20261124_gap.md` (1).
+- **Aave:** `docs/reviews/room_20261125d/scout_rates.md` (15), `docs/reviews/room_20261125/inventions.md` (4), `docs/reviews/room_20261201/miss_151_b.md` (2), `docs/reviews/room_20261201/quants_crypto.md` (2), `docs/archive/lst_queue_check_20261201.md` (1).
 
 Rounds in `registry/rounds.csv`:
 

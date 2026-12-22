@@ -18,7 +18,7 @@ Facts found after the freeze. The PREREG is not changed by them; a fix is a new 
 ## 2026-11-04: the live result so far is mostly one dead-leg windfall (audit F5)
 - **What:** a leg whose contract is delisted keeps its stale last trade as its close. The pair's price_pnl then books
   the gap between that stale print and the live leg as profit or loss. Audit F4 verified this on ALPACA in R275's run.
-- **Size, recomputed from the journal** ([review](../../docs/reviews/hidden_edge_audit_20261104.md)):
+- **Size, recomputed from the journal** ([review](../../docs/archive/hidden_edge_audit_20261104.md)):
   - PTB alone is 86% of book B's +0.665% to date.
   - Without dead legs, book C's NW t falls from 2.65 to 1.18.
 - **What is done:**

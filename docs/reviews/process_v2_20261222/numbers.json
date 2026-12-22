@@ -1,0 +1,2530 @@
+{
+ "meta": {
+  "generated_utc": "2026-12-22T00:46:36Z",
+  "script": "scripts/process_v2_numbers.py",
+  "inputs_sha256": {
+   "registry/rounds.csv": "ab4cb658adbdb6e6143a5849a876bed47c0f2cc8cc6b9b5fba603e6c6d153894",
+   "registry/methods.csv": "264b861ce819ff22d4cb98cd79287cf169e169f347d05324eaf41aa877c54963",
+   "registry/lane_families.csv": "684c84d2754349b617f96a73c7bf8db1b708e364b81401e3274cbf6b2906b26d",
+   "registry/edge_families.csv": "71f6b04b313f21979222d393d7090bfbf974e51642fe910a9afa538efd3049b3",
+   "registry/edge_map_links.csv": "9403b808a104d9da33fda6bf9a821147ea25e63efa7c4c39bea4a7fbd5755f62",
+   "docs/reviews/lane_scan_20261117/cells.csv": "4fd1efcd6eee1acf94334442896d8718e8cea86ddf5cebc74ef4708e75ff8463",
+   "docs/reviews/lane_scan_20261117/summary.json": "771c66d6b90a320c6c872613909179a924743d3e67e057965b87d4d930f106b0",
+   "docs/GATES.md": "e7dd02fa43747598959838677cb413578ce8f7cfee59704bd20e4fdfca15a926",
+   "docs/GATES_ADDENDA.md": "e5dffaef2ac1e85d79ab2b9f875ef6104ac0abc186375e2ef49bbec74d48c65d"
+  }
+ },
+ "verdicts": {
+  "rounds": 354,
+  "registry_verdict": {
+   "PENDING": 151,
+   "NULL": 131,
+   "PARTIAL": 48,
+   "CONFIRMED": 13,
+   "DATA_PASS": 11
+  },
+  "registry_status": {
+   "DONE": 205,
+   "RUNNING": 72,
+   "REGISTERED": 70,
+   "ABANDONED": 5,
+   "ARMED": 1,
+   "PLANNED": 1
+  },
+  "registry_bucket": {
+   "pending": 151,
+   "negative": 131,
+   "partial": 48,
+   "positive": 13,
+   "data_pass": 11
+  },
+  "effective_bucket": {
+   "negative": 149,
+   "pending": 107,
+   "partial": 56,
+   "positive": 24,
+   "data_pass": 12,
+   "other": 6
+  },
+  "effective_word": {
+   "NULL": 136,
+   "PENDING": 107,
+   "PARTIAL": 50,
+   "CONFIRMED": 13,
+   "DATA_PASS": 12,
+   "PASS": 10,
+   "FAIL": 9,
+   "ARTIFACT": 2,
+   "ABANDONED": 1,
+   "DOES_NOT_CLEAR_FROZEN_SCREEN": 1,
+   "PARTIAL_PROXY_ECONOMICS_ONLY": 1,
+   "INCONCLUSIVE": 1,
+   "MAKER_ROUTE": 1,
+   "COST_OK": 1,
+   "CARRY_WEAK": 1,
+   "CARRY_NULL": 1,
+   "GRID_WEAK": 1,
+   "BELOW_TAKER_COST": 1,
+   "WEAK": 1,
+   "NOT_PRICED": 1,
+   "FRAGILE": 1,
+   "INCOMPLETE": 1,
+   "LEVER_NONE": 1
+  },
+  "pending_rows_with_findings_verdict": 44,
+  "by_lane_family": {
+   "carry": {
+    "data_pass": 5,
+    "negative": 14,
+    "other": 4,
+    "partial": 9,
+    "pending": 28,
+    "positive": 18,
+    "n": 78,
+    "decided": 50,
+    "positive_share_of_decided": 0.36
+   },
+   "infra": {
+    "data_pass": 5,
+    "negative": 1,
+    "partial": 19,
+    "pending": 14,
+    "n": 39,
+    "decided": 25,
+    "positive_share_of_decided": 0.0
+   },
+   "xsec": {
+    "negative": 22,
+    "partial": 4,
+    "pending": 2,
+    "positive": 3,
+    "n": 31,
+    "decided": 29,
+    "positive_share_of_decided": 0.103
+   },
+   "flow": {
+    "data_pass": 1,
+    "negative": 16,
+    "other": 1,
+    "pending": 9,
+    "positive": 1,
+    "n": 28,
+    "decided": 19,
+    "positive_share_of_decided": 0.053
+   },
+   "events": {
+    "negative": 12,
+    "partial": 4,
+    "pending": 9,
+    "positive": 1,
+    "n": 26,
+    "decided": 17,
+    "positive_share_of_decided": 0.059
+   },
+   "charts": {
+    "negative": 21,
+    "partial": 2,
+    "pending": 2,
+    "n": 25,
+    "decided": 23,
+    "positive_share_of_decided": 0.0
+   },
+   "calendar": {
+    "negative": 12,
+    "partial": 5,
+    "pending": 7,
+    "n": 24,
+    "decided": 17,
+    "positive_share_of_decided": 0.0
+   },
+   "micro": {
+    "negative": 9,
+    "other": 1,
+    "partial": 1,
+    "pending": 10,
+    "positive": 1,
+    "n": 22,
+    "decided": 12,
+    "positive_share_of_decided": 0.083
+   },
+   "options": {
+    "data_pass": 1,
+    "negative": 16,
+    "pending": 3,
+    "n": 20,
+    "decided": 17,
+    "positive_share_of_decided": 0.0
+   },
+   "vaults": {
+    "negative": 6,
+    "partial": 1,
+    "pending": 10,
+    "n": 17,
+    "decided": 7,
+    "positive_share_of_decided": 0.0
+   },
+   "portfolio": {
+    "negative": 8,
+    "partial": 3,
+    "pending": 5,
+    "n": 16,
+    "decided": 11,
+    "positive_share_of_decided": 0.0
+   },
+   "carry_tradfi": {
+    "negative": 7,
+    "partial": 4,
+    "pending": 5,
+    "n": 16,
+    "decided": 11,
+    "positive_share_of_decided": 0.0
+   },
+   "settle": {
+    "negative": 5,
+    "partial": 3,
+    "pending": 2,
+    "n": 10,
+    "decided": 8,
+    "positive_share_of_decided": 0.0
+   },
+   "reserved": {
+    "partial": 1,
+    "pending": 1,
+    "n": 2,
+    "decided": 1,
+    "positive_share_of_decided": 0.0
+   }
+  },
+  "by_edge_family": {
+   "unmapped": {
+    "data_pass": 4,
+    "negative": 41,
+    "other": 4,
+    "partial": 16,
+    "pending": 66,
+    "positive": 13,
+    "n": 144,
+    "decided": 78,
+    "positive_share_of_decided": 0.167
+   },
+   "P1 Cross-venue funding carry": {
+    "partial": 16,
+    "pending": 6,
+    "positive": 4,
+    "n": 26,
+    "decided": 20,
+    "positive_share_of_decided": 0.2
+   },
+   "B1 Short-term reversal and price levels": {
+    "negative": 17,
+    "partial": 3,
+    "positive": 1,
+    "n": 21,
+    "decided": 21,
+    "positive_share_of_decided": 0.048
+   },
+   "M3 Model combination, ML and regime switching": {
+    "negative": 13,
+    "partial": 2,
+    "pending": 2,
+    "positive": 2,
+    "n": 19,
+    "decided": 17,
+    "positive_share_of_decided": 0.118
+   },
+   "E1 Funding settlement mechanics": {
+    "negative": 7,
+    "partial": 4,
+    "pending": 3,
+    "positive": 2,
+    "n": 16,
+    "decided": 13,
+    "positive_share_of_decided": 0.154
+   },
+   "F1 Taker order flow and book imbalance": {
+    "negative": 4,
+    "other": 2,
+    "partial": 1,
+    "pending": 7,
+    "positive": 2,
+    "n": 16,
+    "decided": 9,
+    "positive_share_of_decided": 0.222
+   },
+   "F2 Positioning and crowding": {
+    "data_pass": 1,
+    "negative": 7,
+    "partial": 1,
+    "pending": 3,
+    "positive": 3,
+    "n": 15,
+    "decided": 12,
+    "positive_share_of_decided": 0.25
+   },
+   "P2 Spot-perp carry and dated basis": {
+    "data_pass": 2,
+    "negative": 1,
+    "partial": 5,
+    "pending": 2,
+    "positive": 3,
+    "n": 13,
+    "decided": 11,
+    "positive_share_of_decided": 0.273
+   },
+   "B2 Momentum and trend": {
+    "negative": 11,
+    "pending": 2,
+    "n": 13,
+    "decided": 11,
+    "positive_share_of_decided": 0.0
+   },
+   "B4 Technical indicators and chart-rule mining": {
+    "negative": 7,
+    "partial": 1,
+    "pending": 1,
+    "positive": 2,
+    "n": 11,
+    "decided": 10,
+    "positive_share_of_decided": 0.2
+   },
+   "M2 Sizing, leverage, stops and risk": {
+    "data_pass": 1,
+    "negative": 8,
+    "partial": 1,
+    "pending": 1,
+    "n": 11,
+    "decided": 10,
+    "positive_share_of_decided": 0.0
+   },
+   "E4 Venue announcements and listings": {
+    "negative": 5,
+    "pending": 3,
+    "n": 8,
+    "decided": 5,
+    "positive_share_of_decided": 0.0
+   },
+   "L2 Sub-second microstructure": {
+    "negative": 6,
+    "pending": 2,
+    "n": 8,
+    "decided": 6,
+    "positive_share_of_decided": 0.0
+   },
+   "P4 Liquidity provision and market making": {
+    "negative": 3,
+    "partial": 1,
+    "pending": 4,
+    "n": 8,
+    "decided": 4,
+    "positive_share_of_decided": 0.0
+   },
+   "B3 Calendar and session clocks": {
+    "negative": 6,
+    "pending": 1,
+    "positive": 1,
+    "n": 8,
+    "decided": 7,
+    "positive_share_of_decided": 0.143
+   },
+   "E2 Liquidations, cascades and squeezes": {
+    "negative": 7,
+    "positive": 1,
+    "n": 8,
+    "decided": 8,
+    "positive_share_of_decided": 0.125
+   },
+   "P3 Funding and basis as signals": {
+    "negative": 5,
+    "partial": 2,
+    "n": 7,
+    "decided": 7,
+    "positive_share_of_decided": 0.0
+   },
+   "E3 Supply events (unlocks, airdrops)": {
+    "partial": 3,
+    "pending": 2,
+    "positive": 1,
+    "n": 6,
+    "decided": 4,
+    "positive_share_of_decided": 0.25
+   },
+   "R2 TradFi-linked perps vs their underlying": {
+    "data_pass": 1,
+    "negative": 2,
+    "pending": 3,
+    "n": 6,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "P6 Characteristic premia (cross-section)": {
+    "negative": 5,
+    "partial": 1,
+    "n": 6,
+    "decided": 6,
+    "positive_share_of_decided": 0.0
+   },
+   "P5 Volatility and tail premia": {
+    "negative": 5,
+    "n": 5,
+    "decided": 5,
+    "positive_share_of_decided": 0.0
+   },
+   "E6 Macro and scheduled releases": {
+    "negative": 2,
+    "partial": 1,
+    "pending": 2,
+    "n": 5,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "X0 Infrastructure, validation and claims": {
+    "data_pass": 3,
+    "pending": 1,
+    "n": 4,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "M1 Execution and cost reduction": {
+    "data_pass": 1,
+    "negative": 2,
+    "pending": 1,
+    "n": 4,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "E5 Expiries, fixings, index rolls": {
+    "negative": 3,
+    "pending": 1,
+    "n": 4,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "F3 Options flow and dealer positioning": {
+    "negative": 4,
+    "n": 4,
+    "decided": 4,
+    "positive_share_of_decided": 0.0
+   },
+   "M4 Account wrappers (prop firms)": {
+    "partial": 3,
+    "n": 3,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "R1 Cross-venue price arbitrage": {
+    "data_pass": 1,
+    "partial": 1,
+    "pending": 1,
+    "n": 3,
+    "decided": 2,
+    "positive_share_of_decided": 0.0
+   },
+   "L1 Cross-venue and cross-asset lead-lag": {
+    "negative": 3,
+    "n": 3,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "L3 Alternative data": {
+    "negative": 1,
+    "partial": 1,
+    "n": 2,
+    "decided": 2,
+    "positive_share_of_decided": 0.0
+   },
+   "R3 Statistical arbitrage": {
+    "negative": 2,
+    "n": 2,
+    "decided": 2,
+    "positive_share_of_decided": 0.0
+   },
+   "F4 Skill transfer: leaders, vaults, wallets": {
+    "negative": 1,
+    "n": 1,
+    "decided": 1,
+    "positive_share_of_decided": 0.0
+   }
+  },
+  "by_horizon": {
+   "intraday": {
+    "data_pass": 6,
+    "negative": 83,
+    "other": 2,
+    "partial": 21,
+    "pending": 40,
+    "positive": 12,
+    "n": 164,
+    "decided": 124,
+    "positive_share_of_decided": 0.097
+   },
+   "daily": {
+    "data_pass": 2,
+    "negative": 37,
+    "other": 1,
+    "partial": 14,
+    "pending": 25,
+    "positive": 6,
+    "n": 85,
+    "decided": 60,
+    "positive_share_of_decided": 0.1
+   },
+   "seconds": {
+    "data_pass": 1,
+    "negative": 16,
+    "other": 3,
+    "partial": 11,
+    "pending": 19,
+    "positive": 3,
+    "n": 53,
+    "decided": 34,
+    "positive_share_of_decided": 0.088
+   },
+   "multi_day": {
+    "data_pass": 1,
+    "negative": 11,
+    "partial": 6,
+    "pending": 11,
+    "positive": 3,
+    "n": 32,
+    "decided": 21,
+    "positive_share_of_decided": 0.143
+   },
+   "unclassified": {
+    "data_pass": 2,
+    "negative": 2,
+    "partial": 4,
+    "pending": 12,
+    "n": 20,
+    "decided": 8,
+    "positive_share_of_decided": 0.0
+   }
+  },
+  "by_data_type": {
+   "price_bars": {
+    "data_pass": 5,
+    "negative": 93,
+    "other": 3,
+    "partial": 29,
+    "pending": 50,
+    "positive": 10,
+    "n": 190,
+    "decided": 140,
+    "positive_share_of_decided": 0.071
+   },
+   "funding_basis": {
+    "data_pass": 7,
+    "negative": 52,
+    "other": 3,
+    "partial": 39,
+    "pending": 58,
+    "positive": 18,
+    "n": 177,
+    "decided": 119,
+    "positive_share_of_decided": 0.151
+   },
+   "trades_book": {
+    "data_pass": 5,
+    "negative": 61,
+    "other": 4,
+    "partial": 21,
+    "pending": 67,
+    "positive": 12,
+    "n": 170,
+    "decided": 103,
+    "positive_share_of_decided": 0.117
+   },
+   "tradfi": {
+    "data_pass": 1,
+    "negative": 34,
+    "other": 2,
+    "partial": 10,
+    "pending": 23,
+    "positive": 1,
+    "n": 71,
+    "decided": 48,
+    "positive_share_of_decided": 0.021
+   },
+   "events": {
+    "data_pass": 2,
+    "negative": 18,
+    "other": 1,
+    "partial": 10,
+    "pending": 13,
+    "positive": 5,
+    "n": 49,
+    "decided": 36,
+    "positive_share_of_decided": 0.139
+   },
+   "positioning": {
+    "data_pass": 1,
+    "negative": 25,
+    "other": 1,
+    "partial": 2,
+    "pending": 6,
+    "positive": 3,
+    "n": 38,
+    "decided": 32,
+    "positive_share_of_decided": 0.094
+   },
+   "onchain_defi": {
+    "negative": 14,
+    "other": 1,
+    "partial": 2,
+    "pending": 17,
+    "positive": 3,
+    "n": 37,
+    "decided": 20,
+    "positive_share_of_decided": 0.15
+   },
+   "options": {
+    "data_pass": 1,
+    "negative": 18,
+    "partial": 3,
+    "pending": 5,
+    "n": 27,
+    "decided": 22,
+    "positive_share_of_decided": 0.0
+   },
+   "unclassified": {
+    "data_pass": 2,
+    "negative": 8,
+    "partial": 3,
+    "pending": 7,
+    "positive": 1,
+    "n": 21,
+    "decided": 14,
+    "positive_share_of_decided": 0.071
+   }
+  },
+  "by_venue": {
+   "unnamed": {
+    "data_pass": 5,
+    "negative": 64,
+    "other": 1,
+    "partial": 17,
+    "pending": 28,
+    "positive": 4,
+    "n": 119,
+    "decided": 91,
+    "positive_share_of_decided": 0.044
+   },
+   "binance": {
+    "data_pass": 6,
+    "negative": 39,
+    "other": 2,
+    "partial": 14,
+    "pending": 31,
+    "positive": 14,
+    "n": 106,
+    "decided": 75,
+    "positive_share_of_decided": 0.187
+   },
+   "mexc": {
+    "data_pass": 3,
+    "negative": 16,
+    "partial": 21,
+    "pending": 27,
+    "positive": 6,
+    "n": 73,
+    "decided": 46,
+    "positive_share_of_decided": 0.13
+   },
+   "hyperliquid": {
+    "data_pass": 1,
+    "negative": 13,
+    "other": 1,
+    "partial": 7,
+    "pending": 27,
+    "positive": 8,
+    "n": 57,
+    "decided": 30,
+    "positive_share_of_decided": 0.267
+   },
+   "lighter": {
+    "negative": 16,
+    "partial": 16,
+    "pending": 23,
+    "positive": 2,
+    "n": 57,
+    "decided": 34,
+    "positive_share_of_decided": 0.059
+   },
+   "gate": {
+    "data_pass": 1,
+    "negative": 6,
+    "partial": 9,
+    "pending": 8,
+    "positive": 6,
+    "n": 30,
+    "decided": 22,
+    "positive_share_of_decided": 0.273
+   },
+   "kraken": {
+    "negative": 4,
+    "other": 2,
+    "partial": 4,
+    "pending": 11,
+    "positive": 7,
+    "n": 28,
+    "decided": 17,
+    "positive_share_of_decided": 0.412
+   },
+   "deribit": {
+    "data_pass": 1,
+    "negative": 14,
+    "partial": 2,
+    "pending": 7,
+    "positive": 2,
+    "n": 26,
+    "decided": 19,
+    "positive_share_of_decided": 0.105
+   },
+   "cme": {
+    "negative": 5,
+    "other": 2,
+    "partial": 2,
+    "pending": 7,
+    "positive": 1,
+    "n": 17,
+    "decided": 10,
+    "positive_share_of_decided": 0.1
+   },
+   "okx": {
+    "negative": 8,
+    "pending": 5,
+    "positive": 2,
+    "n": 15,
+    "decided": 10,
+    "positive_share_of_decided": 0.2
+   },
+   "kucoin": {
+    "negative": 1,
+    "partial": 5,
+    "pending": 2,
+    "positive": 6,
+    "n": 14,
+    "decided": 12,
+    "positive_share_of_decided": 0.5
+   },
+   "drift": {
+    "negative": 6,
+    "positive": 3,
+    "n": 9,
+    "decided": 9,
+    "positive_share_of_decided": 0.333
+   },
+   "bybit": {
+    "data_pass": 1,
+    "negative": 4,
+    "other": 1,
+    "pending": 2,
+    "n": 8,
+    "decided": 6,
+    "positive_share_of_decided": 0.0
+   },
+   "bitfinex": {
+    "partial": 1,
+    "pending": 2,
+    "positive": 4,
+    "n": 7,
+    "decided": 5,
+    "positive_share_of_decided": 0.8
+   },
+   "dydx": {
+    "negative": 2,
+    "partial": 2,
+    "positive": 2,
+    "n": 6,
+    "decided": 6,
+    "positive_share_of_decided": 0.333
+   },
+   "upbit": {
+    "negative": 3,
+    "partial": 2,
+    "n": 5,
+    "decided": 5,
+    "positive_share_of_decided": 0.0
+   },
+   "coinbase": {
+    "data_pass": 1,
+    "negative": 1,
+    "partial": 1,
+    "pending": 1,
+    "n": 4,
+    "decided": 3,
+    "positive_share_of_decided": 0.0
+   },
+   "aster": {
+    "pending": 1,
+    "positive": 2,
+    "n": 3,
+    "decided": 2,
+    "positive_share_of_decided": 1.0
+   },
+   "bithumb": {
+    "partial": 2,
+    "n": 2,
+    "decided": 2,
+    "positive_share_of_decided": 0.0
+   }
+  },
+  "note": "effective = the lane FINDINGS verdict word where the registry row is still PENDING or empty; horizon/data/venue are keyword classes (multi-label for data and venue)."
+ },
+ "cost": {
+  "lane_scan_summary": {
+   "robust": {
+    "cells": 679,
+    "oos_cells": 50
+   },
+   "underpowered": {
+    "cells": 880,
+    "oos_cells": 252
+   },
+   "gross_negative": {
+    "cells": 62,
+    "oos_cells": 4
+   },
+   "weak_negative": {
+    "cells": 399,
+    "oos_cells": 216
+   },
+   "cost_killed": {
+    "cells": 39,
+    "oos_cells": 7
+   }
+  },
+  "lane_scan": {
+   "cells_with_gross": 197,
+   "cells_gross_positive": 135,
+   "cells_gross_pos_net_nonpos": 39,
+   "share_of_gross_positive_killed_by_cost": 0.289,
+   "oos_cells_killed": 7,
+   "lanes_with_gross": 27,
+   "lanes_with_a_killed_cell": 9,
+   "killed_cells_by_lane": {
+    "tradlead_v1": 12,
+    "cmecarry_v2": 11,
+    "pivotfade_v1": 4,
+    "chartist_v1": 3,
+    "seesaw_v1": 3,
+    "ictlevels_v1": 2,
+    "rnfade_v1": 2,
+    "posimpulse_v2": 1,
+    "xsrev_v1": 1
+   },
+   "median_gross_over_cost": 0.925,
+   "median_cost_share_of_positive_gross": 0.403
+  },
+  "campaign1": {
+   "lanes": 9,
+   "gross_known": 7,
+   "gross_positive": 5,
+   "gross_positive_but_net_or_excess_nonpositive": 4,
+   "rows": [
+    {
+     "round": "R600",
+     "lane": "a_wfcarry_v1",
+     "unit": "%/yr at 2x",
+     "gross_sign": "+",
+     "net_2x": -2.94,
+     "note": "lead cell: history +16.29, sealed -2.94 (excess -6.96)",
+     "src": "experiments/a_wfcarry_v1/FINDINGS.md:26"
+    },
+    {
+     "round": "R601",
+     "lane": "a_cashbasis_v1",
+     "unit": "%/yr",
+     "gross_sign": "+",
+     "net_1x": 6.29,
+     "net_2x": 1.95,
+     "net_3x": -2.4,
+     "note": "lead cell sealed: positive at 1x, below T-bill at 2x",
+     "src": "experiments/a_cashbasis_v1/FINDINGS.md:38-43"
+    },
+    {
+     "round": "R651",
+     "lane": "b_etffix_v1",
+     "unit": "bp/day",
+     "gross": 1.4,
+     "net_2x": -20.6,
+     "src": "experiments/b_etffix_v1/FINDINGS.md:3-4"
+    },
+    {
+     "round": "R650",
+     "lane": "b_liqflow_v1",
+     "unit": "bp/trade",
+     "gross": -0.1,
+     "cost_1x": 7.7,
+     "net_2x": -15.49,
+     "src": "experiments/b_liqflow_v1/FINDINGS.md:5,45,50"
+    },
+    {
+     "round": "R652",
+     "lane": "b_liqlag_v1",
+     "unit": "bp/leg",
+     "gross": -3.6,
+     "cost_1x": 10.9,
+     "net_2x": -25.48,
+     "src": "experiments/b_liqlag_v1/FINDINGS.md:6,46"
+    },
+    {
+     "round": "R701",
+     "lane": "c_leadlag_v1",
+     "unit": "bp/trade",
+     "gross": 0.35,
+     "cost_1x": 11.0,
+     "note": "0.2-0.5 bp left after 1 s against an 11 bp taker cost (mid 0.35)",
+     "src": "experiments/c_leadlag_v1/FINDINGS.md:3; campaign/UNIT_RULES.md section 5"
+    },
+    {
+     "round": "R750",
+     "lane": "d_macro_release_v1",
+     "unit": "bp/event",
+     "gross": 27.4,
+     "net_2x": 3.4,
+     "note": "T1 continuation 2024-2026; same rule -28.6 gross in 2021-2023",
+     "src": "experiments/d_macro_release_v1/FINDINGS.md:4-5"
+    },
+    {
+     "round": "R751",
+     "lane": "d_event_vol_v1",
+     "unit": "bp/event",
+     "gross": 3.8,
+     "net_2x": -14.1,
+     "src": "experiments/d_event_vol_v1/FINDINGS.md:3,23"
+    },
+    {
+     "round": "R752",
+     "lane": "d_defi_yield_v1",
+     "unit": "%/yr",
+     "gross": 3.47,
+     "cash": 3.86,
+     "note": "basket gross below the bill before any cost",
+     "src": "experiments/d_defi_yield_v1/FINDINGS.md:10"
+    }
+   ]
+  }
+ },
+ "overfit": {
+  "tables_distinct_books": 4,
+  "pbo_distinct_books": 0.5,
+  "tables": 7,
+  "pbo": 0.429,
+  "best_is_oos_net_nonpositive_share": 0.429,
+  "median_oos_over_is_of_best": 1.214,
+  "tables_detail": [
+   {
+    "lane": "weekly_rotation_v1",
+    "table": "grid_metrics.csv",
+    "labels": 96,
+    "best_is": "h07_mom_k1_gate0_a0.5",
+    "best_is_net": 3.754,
+    "best_oos_net": -2.181,
+    "oos_rank_of_best": 1,
+    "logit": -4.564
+   },
+   {
+    "lane": "mixed_signals_v1",
+    "table": "grid_metrics.csv",
+    "labels": 36,
+    "best_is": "btc_ret28_p25_cash",
+    "best_is_net": 3.894,
+    "best_oos_net": -1.745,
+    "oos_rank_of_best": 1,
+    "logit": -3.584
+   },
+   {
+    "lane": "slow_trend_v1",
+    "table": "metrics.csv",
+    "labels": 4,
+    "best_is": "trend_plain",
+    "best_is_net": 3.894,
+    "best_oos_net": -1.745,
+    "oos_rank_of_best": 2,
+    "logit": -0.405
+   },
+   {
+    "lane": "dispgate_v1",
+    "table": "variants.csv",
+    "labels": 3,
+    "best_is": "G-X2",
+    "best_is_net": 14.887,
+    "best_oos_net": 18.076,
+    "oos_rank_of_best": 3,
+    "logit": 1.099
+   },
+   {
+    "lane": "sizing_v1",
+    "table": "results.csv",
+    "labels": 3,
+    "best_is": "X",
+    "best_is_net": 15.467,
+    "best_oos_net": 42.509,
+    "oos_rank_of_best": 3,
+    "logit": 1.099
+   },
+   {
+    "lane": "optimizer_v1",
+    "table": "metrics.csv",
+    "labels": 8,
+    "best_is": "X2",
+    "best_is_net": 15.467,
+    "best_oos_net": 42.509,
+    "oos_rank_of_best": 8,
+    "logit": 2.079
+   },
+   {
+    "lane": "allocation_v1",
+    "table": "candidates.csv",
+    "labels": 30,
+    "best_is": "02_X2",
+    "best_is_net": 15.467,
+    "best_oos_net": 42.509,
+    "oos_rank_of_best": 30,
+    "logit": 3.401
+   }
+  ]
+ },
+ "trials": {
+  "program_trials": 9786543,
+  "top5": [
+   {
+    "trials": 8320806,
+    "id": "R192",
+    "lane": "atlas_ctx"
+   },
+   {
+    "trials": 643736,
+    "id": "R195",
+    "lane": "atlas_mtf"
+   },
+   {
+    "trials": 338240,
+    "id": "R185",
+    "lane": "atlas_v1"
+   },
+   {
+    "trials": 303520,
+    "id": "R386",
+    "lane": "atlas_tape_v1"
+   },
+   {
+    "trials": 139377,
+    "id": "R182",
+    "lane": "hypermine"
+   }
+  ],
+  "top5_share": 0.9958,
+  "grid_mines_ge_100k": 5,
+  "median_trials_per_round": 3,
+  "m_variants": {
+   "program_trials": 9786543,
+   "excluding_grid_mines_ge_100k": 40864,
+   "rounds_with_trials": 348,
+   "decisions_distinct_lanes": 354
+  },
+  "thresholds": {
+   "program_trials": {
+    "m": 9786543,
+    "bonferroni_t_1s_05": 5.73,
+    "holm_t_1s_05_rank14": 5.73,
+    "bhy_t_1s_05_rank14": 5.76,
+    "hlz_bonferroni_t_2s_05": 5.84,
+    "hlz_bhy_t_2s_01_rank14": 6.13
+   },
+   "excluding_grid_mines_ge_100k": {
+    "m": 40864,
+    "bonferroni_t_1s_05": 4.71,
+    "holm_t_1s_05_rank14": 4.71,
+    "bhy_t_1s_05_rank14": 4.67,
+    "hlz_bonferroni_t_2s_05": 4.85,
+    "hlz_bhy_t_2s_01_rank14": 5.12
+   },
+   "rounds_with_trials": {
+    "m": 348,
+    "bonferroni_t_1s_05": 3.63,
+    "holm_t_1s_05_rank14": 3.62,
+    "bhy_t_1s_05_rank14": 3.42,
+    "hlz_bonferroni_t_2s_05": 3.8,
+    "hlz_bhy_t_2s_01_rank14": 4.0
+   },
+   "decisions_distinct_lanes": {
+    "m": 354,
+    "bonferroni_t_1s_05": 3.63,
+    "holm_t_1s_05_rank14": 3.62,
+    "bhy_t_1s_05_rank14": 3.43,
+    "hlz_bonferroni_t_2s_05": 3.81,
+    "hlz_bhy_t_2s_01_rank14": 4.01
+   }
+  },
+  "haircuts": [
+   {
+    "result": "book B one-shot holdout (R198/R216)",
+    "t": 2.7,
+    "days": 457,
+    "src": "docs/reviews/lane_scan_20261117.md:39-41",
+    "haircut_program_trials": 1.0,
+    "sharpe_from_t": 2.41,
+    "haircut_excluding_grid_mines_ge_100k": 1.0,
+    "haircut_rounds_with_trials": 1.0,
+    "haircut_decisions_distinct_lanes": 1.0
+   },
+   {
+    "result": "R600 lead cell, history 2x",
+    "t": 5.05,
+    "days": 2038,
+    "src": "experiments/a_wfcarry_v1/FINDINGS.md:26",
+    "haircut_program_trials": 1.0,
+    "sharpe_from_t": 2.14,
+    "haircut_excluding_grid_mines_ge_100k": 0.532,
+    "haircut_rounds_with_trials": 0.251,
+    "haircut_decisions_distinct_lanes": 0.251
+   },
+   {
+    "result": "R601 lead cell, history 2x",
+    "t": 6.81,
+    "days": 2038,
+    "src": "experiments/a_cashbasis_v1/FINDINGS.md:29",
+    "haircut_program_trials": 0.427,
+    "sharpe_from_t": 2.88,
+    "haircut_excluding_grid_mines_ge_100k": 0.256,
+    "haircut_rounds_with_trials": 0.132,
+    "haircut_decisions_distinct_lanes": 0.132
+   },
+   {
+    "result": "framework equal-weight 4 books, NW t",
+    "t": 10.2,
+    "days": 274,
+    "src": "docs/reviews/framework_20261123.md:25",
+    "haircut_program_trials": 0.167,
+    "sharpe_from_t": 11.77,
+    "haircut_excluding_grid_mines_ge_100k": 0.107,
+    "haircut_rounds_with_trials": 0.057,
+    "haircut_decisions_distinct_lanes": 0.058
+   }
+  ]
+ },
+ "dsr": {
+  "cross_cell_sharpe_var_annual_all": 3.946,
+  "cells_used_all": 1611,
+  "cases": [
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 1.21,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.21,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.21,
+    "dsr": 0.9999
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 1.92,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.92,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.92,
+    "dsr": 0.9996
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 3.56,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 3.56,
+    "dsr": 0.9991
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 3.56,
+    "dsr": 0.9944
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 4.84,
+    "dsr": 0.9987
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 4.84,
+    "dsr": 0.9894
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 4.84,
+    "dsr": 0.9701
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 6.12,
+    "dsr": 0.9753
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 6.12,
+    "dsr": 0.933
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 6.12,
+    "dsr": 0.8896
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 2.1,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 2.1,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 2.1,
+    "dsr": 0.9995
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 3.32,
+    "dsr": 1.0
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 3.32,
+    "dsr": 0.9994
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 3.32,
+    "dsr": 0.9962
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 6.15,
+    "dsr": 0.9739
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 6.15,
+    "dsr": 0.9306
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 6.15,
+    "dsr": 0.8869
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 8.35,
+    "dsr": 0.5499
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 8.35,
+    "dsr": 0.5381
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 8.35,
+    "dsr": 0.5312
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 10.56,
+    "dsr": 0.0449
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 10.56,
+    "dsr": 0.0979
+   },
+   {
+    "case": "framework equal-weight, Sharpe 8.5, 274 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 10.56,
+    "dsr": 0.1452
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 0.45,
+    "dsr": 1.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 0.45,
+    "dsr": 0.9999
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 0.45,
+    "dsr": 0.9998
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 0.7,
+    "dsr": 0.9996
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 0.7,
+    "dsr": 0.9992
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 0.7,
+    "dsr": 0.9986
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 1.31,
+    "dsr": 0.9748
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.31,
+    "dsr": 0.967
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.31,
+    "dsr": 0.9585
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 1.77,
+    "dsr": 0.8037
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.77,
+    "dsr": 0.7891
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.77,
+    "dsr": 0.7755
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 2.24,
+    "dsr": 0.4012
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 2.24,
+    "dsr": 0.4071
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 2.24,
+    "dsr": 0.4124
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 2.39,
+    "dsr": 0.2757
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 2.39,
+    "dsr": 0.2879
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 2.39,
+    "dsr": 0.299
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 3.78,
+    "dsr": 0.0001
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 3.78,
+    "dsr": 0.0001
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 3.78,
+    "dsr": 0.0003
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 7.01,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 7.01,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 7.01,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 9.52,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 9.52,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 9.52,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 12.04,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 12.04,
+    "dsr": 0.0
+   },
+   {
+    "case": "R600 lead cell history, NW t 5.05 over 2,038 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 12.04,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 0.94,
+    "dsr": 0.9495
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 0.94,
+    "dsr": 0.9366
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 0.94,
+    "dsr": 0.9234
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 1.49,
+    "dsr": 0.8485
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.49,
+    "dsr": 0.8313
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.49,
+    "dsr": 0.8152
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 2.76,
+    "dsr": 0.3503
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 2.76,
+    "dsr": 0.3601
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 2.76,
+    "dsr": 0.3688
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 3.75,
+    "dsr": 0.0688
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 3.75,
+    "dsr": 0.0834
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 3.75,
+    "dsr": 0.098
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 4.74,
+    "dsr": 0.0048
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 4.74,
+    "dsr": 0.008
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "null 1/T",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 4.74,
+    "dsr": 0.0121
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "normal",
+    "sr0_annual": 1.72,
+    "dsr": 0.7807
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 1.72,
+    "dsr": 0.7646
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "4 books",
+    "n_trials": 4,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 1.72,
+    "dsr": 0.75
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "normal",
+    "sr0_annual": 2.72,
+    "dsr": 0.3673
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 2.72,
+    "dsr": 0.3762
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R525 pairs",
+    "n_trials": 12,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 2.72,
+    "dsr": 0.3839
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "normal",
+    "sr0_annual": 5.04,
+    "dsr": 0.0017
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 5.04,
+    "dsr": 0.0032
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "R275 grid",
+    "n_trials": 560,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 5.04,
+    "dsr": 0.0055
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "normal",
+    "sr0_annual": 6.84,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 6.84,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "ex-mines",
+    "n_trials": 40864,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 6.84,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "normal",
+    "sr0_annual": 8.65,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -1, kurt 10",
+    "sr0_annual": 8.65,
+    "dsr": 0.0
+   },
+   {
+    "case": "book B holdout, t 2.7 over 457 days",
+    "var": "lab cross-cell, similar length",
+    "n": "program",
+    "n_trials": 9786543,
+    "moments": "skew -2, kurt 20",
+    "sr0_annual": 8.65,
+    "dsr": 0.0
+   }
+  ],
+  "by_year": {
+   "R600 lead L30 K10": {
+    "years": 6,
+    "mean": 16.45,
+    "sd": 12.68,
+    "t": 3.18,
+    "share_top2": 0.594,
+    "src": "experiments/a_wfcarry_v1/FINDINGS.md:37-44"
+   },
+   "R601 lead L30 K10": {
+    "years": 6,
+    "mean": 25.9,
+    "sd": 25.35,
+    "t": 2.5,
+    "share_top2": 0.713,
+    "src": "experiments/a_cashbasis_v1/FINDINGS.md:46-53"
+   }
+  },
+  "cross_cell_var_band_274d": {
+   "var_annual": 3.966,
+   "cells": 631
+  },
+  "cross_cell_var_band_2038d": {
+   "var_annual": 5.16,
+   "cells": 626
+  },
+  "cross_cell_var_band_457d": {
+   "var_annual": 2.664,
+   "cells": 929
+  }
+ },
+ "holdout": {
+  "shared_holdout_start": "2025-07-01 (lab/config.py:10)",
+  "lane_scan_lanes_with_holdout_cells": 15,
+  "prereg_mentioning_holdout": 102,
+  "prereg_naming_2025_07_window": 56,
+  "prereg_naming_2026_09_01": 6,
+  "prereg_naming_2026_09_01_lanes": [
+   "a_cashbasis_v1",
+   "a_levbook_v1",
+   "a_wfcarry_v1",
+   "asiaclose_v1",
+   "vixpanic_v1",
+   "xvfund_v1"
+  ],
+  "reserved_reads": {
+   "2020": {
+    "used": 2,
+    "budget": 4
+   },
+   "Gate": {
+    "used": 2,
+    "budget": 4
+   },
+   "MEXC-only": {
+    "used": 1,
+    "budget": 4
+   },
+   "KuCoin": {
+    "used": 1,
+    "budget": 4
+   },
+   "dYdX": {
+    "used": 1,
+    "budget": 4
+   },
+   "Lighter": {
+    "used": 1,
+    "budget": 4
+   },
+   "Kraken": {
+    "used": 1,
+    "budget": 4
+   }
+  },
+  "reserved_candidates_per_batch": {
+   "R286": 10,
+   "R391": 1,
+   "R392": 3,
+   "R547": 1
+  },
+  "reserved_src": "docs/GATES_ADDENDA.md:21-32"
+ },
+ "power": {
+  "days_for_80pct_power": [
+   {
+    "sharpe": 0.5,
+    "days_80pct_1s05": 9027,
+    "days_80pct_1s_0083": 15285
+   },
+   {
+    "sharpe": 1,
+    "days_80pct_1s05": 2257,
+    "days_80pct_1s_0083": 3821
+   },
+   {
+    "sharpe": 1.5,
+    "days_80pct_1s05": 1003,
+    "days_80pct_1s_0083": 1698
+   },
+   {
+    "sharpe": 2,
+    "days_80pct_1s05": 564,
+    "days_80pct_1s_0083": 955
+   },
+   {
+    "sharpe": 3,
+    "days_80pct_1s05": 251,
+    "days_80pct_1s_0083": 425
+   },
+   {
+    "sharpe": 5,
+    "days_80pct_1s05": 90,
+    "days_80pct_1s_0083": 153
+   }
+  ],
+  "mde_by_days": [
+   {
+    "days": 30,
+    "mde_sharpe_1s05": 8.67
+   },
+   {
+    "days": 60,
+    "mde_sharpe_1s05": 6.13
+   },
+   {
+    "days": 91,
+    "mde_sharpe_1s05": 4.98
+   },
+   {
+    "days": 180,
+    "mde_sharpe_1s05": 3.54
+   },
+   {
+    "days": 365,
+    "mde_sharpe_1s05": 2.49
+   },
+   {
+    "days": 730,
+    "mde_sharpe_1s05": 1.76
+   }
+  ],
+  "r600_sealed_quarter": {
+   "delta_bp_day": 1.2,
+   "alpha": 0.0083,
+   "days_80pct": 910,
+   "implied_sigma_bp_day": 11.19,
+   "power_at_91_days": 0.085,
+   "src": "experiments/a_wfcarry_v1/FINDINGS.md:110-111"
+  },
+  "forward_read_power": [
+   {
+    "expected_t": 0.4,
+    "power_1s05": 0.107,
+    "power_1s025": 0.059
+   },
+   {
+    "expected_t": 0.6,
+    "power_1s05": 0.148,
+    "power_1s025": 0.087
+   },
+   {
+    "expected_t": 0.8,
+    "power_1s05": 0.199,
+    "power_1s025": 0.123
+   },
+   {
+    "expected_t": 1.2,
+    "power_1s05": 0.328,
+    "power_1s025": 0.224
+   },
+   {
+    "expected_t": 2.0,
+    "power_1s05": 0.639,
+    "power_1s025": 0.516
+   }
+  ]
+ },
+ "sequential": {
+  "sigma_bp_day": 11.19,
+  "delta_bp_day": 1.2,
+  "tau": 1.2,
+  "alpha_pass": 0.05,
+  "alpha_kill": 0.1,
+  "days_mean_path_single_lane": 666,
+  "days_mean_path_10_lanes_pooled": 67,
+  "mc_true_delta_single": {
+   "paths": 2000,
+   "horizon_days": 1095,
+   "pass_share": 0.854,
+   "kill_share": 0.06,
+   "undecided_share": 0.086,
+   "median_days_to_pass": 420,
+   "median_days_to_kill": 243
+  },
+  "mc_true_zero_single": {
+   "paths": 2000,
+   "horizon_days": 1095,
+   "pass_share": 0.024,
+   "kill_share": 0.914,
+   "undecided_share": 0.061,
+   "median_days_to_pass": 306,
+   "median_days_to_kill": 349
+  },
+  "mc_true_delta_10_pooled": {
+   "paths": 2000,
+   "horizon_days": 365,
+   "pass_share": 0.95,
+   "kill_share": 0.051,
+   "undecided_share": -0.0,
+   "median_days_to_pass": 51,
+   "median_days_to_kill": 29
+  },
+  "mc_true_zero_10_pooled": {
+   "paths": 2000,
+   "horizon_days": 365,
+   "pass_share": 0.027,
+   "kill_share": 0.973,
+   "undecided_share": 0.0,
+   "median_days_to_pass": 46,
+   "median_days_to_kill": 39
+  }
+ },
+ "mechanisms": {
+  "rounds": 354,
+  "paid_mechanism_rounds": 125,
+  "paid_mechanism_lanes": 125,
+  "paid_mechanism_positive": 20,
+  "pattern_rounds": 79,
+  "pattern_lanes": 79,
+  "pattern_positive": 3,
+  "definition": "paid = edge family P1/P2/P4, lane family carry or vaults, or an LST lane; pattern = edge family B1-B4 or M3, or lane family charts or calendar (a round can be in both)"
+ },
+ "cost_screen": {
+  "costs": {
+   "taker_rt_bp": 11.0,
+   "maker_rt_bp": 4.0
+  },
+  "bar_bp_day": 1.52,
+  "rows": [
+   {
+    "class": "1 s lead-lag",
+    "hold_days": 1.2e-05,
+    "required_gross_taker_bp": 11.0,
+    "required_gross_maker_bp": 4.0,
+    "required_gross_taker_3x_bp": 33.0,
+    "trades_per_year": 31536000.0
+   },
+   {
+    "class": "5 min flow",
+    "hold_days": 0.003472,
+    "required_gross_taker_bp": 11.01,
+    "required_gross_maker_bp": 4.01,
+    "required_gross_taker_3x_bp": 33.01,
+    "trades_per_year": 105120.0
+   },
+   {
+    "class": "1 h pattern",
+    "hold_days": 0.041667,
+    "required_gross_taker_bp": 11.06,
+    "required_gross_maker_bp": 4.06,
+    "required_gross_taker_3x_bp": 33.06,
+    "trades_per_year": 8760.0
+   },
+   {
+    "class": "4 h event",
+    "hold_days": 0.166667,
+    "required_gross_taker_bp": 11.25,
+    "required_gross_maker_bp": 4.25,
+    "required_gross_taker_3x_bp": 33.25,
+    "trades_per_year": 2190.0
+   },
+   {
+    "class": "1 day cross-section",
+    "hold_days": 1,
+    "required_gross_taker_bp": 12.52,
+    "required_gross_maker_bp": 5.52,
+    "required_gross_taker_3x_bp": 34.52,
+    "trades_per_year": 365.0
+   },
+   {
+    "class": "1 week rotation",
+    "hold_days": 7,
+    "required_gross_taker_bp": 21.64,
+    "required_gross_maker_bp": 14.64,
+    "required_gross_taker_3x_bp": 43.64,
+    "trades_per_year": 52.1
+   },
+   {
+    "class": "30 day carry",
+    "hold_days": 30,
+    "required_gross_taker_bp": 56.6,
+    "required_gross_maker_bp": 49.6,
+    "required_gross_taker_3x_bp": 78.6,
+    "trades_per_year": 12.2
+   },
+   {
+    "class": "90 day basis",
+    "hold_days": 90,
+    "required_gross_taker_bp": 147.8,
+    "required_gross_maker_bp": 140.8,
+    "required_gross_taker_3x_bp": 169.8,
+    "trades_per_year": 4.1
+   }
+  ],
+  "src": "taker 11 bp: campaign/UNIT_RULES.md section 5 (R701); bar: docs/reviews/yields_20261203.md"
+ },
+ "docs": {
+  "review_docs": 83,
+  "review_lines": 10737,
+  "docs_md_files": 405,
+  "experiments": 354,
+  "findings_pages": 286
+ },
+ "tool_usage": {
+  "preregs": 349,
+  "deflated Sharpe": 6,
+  "PBO / CSCV": 2,
+  "SPA / reality check": 34,
+  "online FDR": 1,
+  "shrinkage": 21,
+  "block bootstrap": 38,
+  "power / MDE": 185
+ },
+ "bets": {
+  "stake_eur": 20000,
+  "rows": [
+   {
+    "bet": "Collateral yield under carry and vault margin (edge family V1)",
+    "tried": "never",
+    "mechanism": 5,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.8,
+    "data": 4,
+    "cost": 5,
+    "capacity": 5,
+    "days_to_decision": 30,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 480
+   },
+   {
+    "bet": "HLP/LLP house-vault deposit, tail-sized, e-process kill rule",
+    "tried": "forward R446/R447",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 5.0,
+    "p_real": 0.45,
+    "data": 4,
+    "cost": 5,
+    "capacity": 5,
+    "days_to_decision": 120,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 450
+   },
+   {
+    "bet": "LST discount passive quotes widened to more tokens and venues",
+    "tried": "R553/R555",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.4,
+    "data": 4,
+    "cost": 4,
+    "capacity": 3,
+    "days_to_decision": 120,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 240
+   },
+   {
+    "bet": "Run the frozen R702 (zero-maker-fee hedged quotes) and R700",
+    "tried": "frozen, not run",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 5.0,
+    "p_real": 0.15,
+    "data": 4,
+    "cost": 4,
+    "capacity": 3,
+    "days_to_decision": 30,
+    "weeks": 1,
+    "ev_eur_per_year_per_week": 150
+   },
+   {
+    "bet": "Design-gap carry: new pooled forward lane over all pairs, e-process",
+    "tried": "R507-R525 single pairs; R535 WEAK",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 4.0,
+    "p_real": 0.3,
+    "data": 5,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 60,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 120
+   },
+   {
+    "bet": "Deribit weekly put-write / covered call at fixed delta",
+    "tried": "never as a book (P5 straddles NULL)",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 4.0,
+    "p_real": 0.25,
+    "data": 4,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 720,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 100
+   },
+   {
+    "bet": "Regime-gated carry (hold only when funding is high), one reserved batch",
+    "tried": "partly (R600/R601 ungated)",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.3,
+    "data": 4,
+    "cost": 3,
+    "capacity": 4,
+    "days_to_decision": 1,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 90
+   },
+   {
+    "bet": "TradFi-linked perps against their underlying (R2)",
+    "tried": "R451 forward",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.2,
+    "data": 4,
+    "cost": 3,
+    "capacity": 3,
+    "days_to_decision": 180,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 60
+   },
+   {
+    "bet": "Leveraged-token rebalance flows (scheduled, forced)",
+    "tried": "never",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 1.5,
+    "p_real": 0.15,
+    "data": 2,
+    "cost": 2,
+    "capacity": 3,
+    "days_to_decision": 90,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 22
+   },
+   {
+    "bet": "DEX liquidation keeper or backstop liquidity",
+    "tried": "never",
+    "mechanism": 4,
+    "net_pct_yr_if_real": 3.0,
+    "p_real": 0.1,
+    "data": 2,
+    "cost": 3,
+    "capacity": 2,
+    "days_to_decision": 90,
+    "weeks": 4,
+    "ev_eur_per_year_per_week": 15
+   },
+   {
+    "bet": "Cross-exchange spot arbitrage with transfers",
+    "tried": "never as a round",
+    "mechanism": 3,
+    "net_pct_yr_if_real": 1.0,
+    "p_real": 0.1,
+    "data": 3,
+    "cost": 2,
+    "capacity": 2,
+    "days_to_decision": 30,
+    "weeks": 2,
+    "ev_eur_per_year_per_week": 10
+   }
+  ],
+  "excluded": [
+   "Prediction markets: Polymarket is geo-blocked for French residents (capacity 0 for the owner); not verified in this unit"
+  ]
+ },
+ "effort": {
+  "commits_with_files": 2946,
+  "commits_by_dominant_class": {
+   "forward_evidence": 1711,
+   "lanes_code_results": 807,
+   "reviews_docs": 392,
+   "other": 36
+  },
+  "file_changes_by_class": {
+   "forward_evidence": 15933,
+   "lanes_code_results": 9172,
+   "reviews_docs": 3055,
+   "other": 236
+  },
+  "non_bot_commits_by_dominant_class": {
+   "lanes_code_results": 798,
+   "reviews_docs": 392,
+   "forward_evidence": 225,
+   "other": 36
+  },
+  "non_bot_file_changes_by_class": {
+   "lanes_code_results": 8654,
+   "reviews_docs": 3055,
+   "forward_evidence": 2359,
+   "other": 236
+  },
+  "by_month": {
+   "2026-10": {
+    "commits": {
+     "forward_evidence": 105,
+     "lanes_code_results": 344,
+     "reviews_docs": 102,
+     "other": 13
+    },
+    "non_bot_commits": {
+     "forward_evidence": 105,
+     "lanes_code_results": 344,
+     "reviews_docs": 102,
+     "other": 13
+    },
+    "file_changes": {
+     "reviews_docs": 825,
+     "forward_evidence": 1662,
+     "lanes_code_results": 3819,
+     "other": 65
+    },
+    "non_bot_file_changes": {
+     "reviews_docs": 825,
+     "forward_evidence": 1662,
+     "lanes_code_results": 3819,
+     "other": 65
+    },
+    "lines_added": {
+     "reviews_docs": 282384,
+     "forward_evidence": 71101,
+     "lanes_code_results": 1033997,
+     "other": 3271
+    }
+   },
+   "2026-11": {
+    "commits": {
+     "forward_evidence": 856,
+     "reviews_docs": 183,
+     "lanes_code_results": 330,
+     "other": 20
+    },
+    "non_bot_commits": {
+     "reviews_docs": 183,
+     "lanes_code_results": 324,
+     "other": 20,
+     "forward_evidence": 117
+    },
+    "file_changes": {
+     "forward_evidence": 7298,
+     "reviews_docs": 1171,
+     "lanes_code_results": 3985,
+     "other": 96
+    },
+    "non_bot_file_changes": {
+     "reviews_docs": 1171,
+     "lanes_code_results": 3733,
+     "other": 96,
+     "forward_evidence": 673
+    },
+    "lines_added": {
+     "forward_evidence": 152939,
+     "reviews_docs": 72648,
+     "lanes_code_results": 777614,
+     "other": 3522
+    }
+   },
+   "2026-12": {
+    "commits": {
+     "lanes_code_results": 133,
+     "reviews_docs": 107,
+     "forward_evidence": 750,
+     "other": 3
+    },
+    "non_bot_commits": {
+     "lanes_code_results": 130,
+     "reviews_docs": 107,
+     "other": 3,
+     "forward_evidence": 3
+    },
+    "file_changes": {
+     "reviews_docs": 1059,
+     "lanes_code_results": 1368,
+     "forward_evidence": 6973,
+     "other": 75
+    },
+    "non_bot_file_changes": {
+     "reviews_docs": 1059,
+     "lanes_code_results": 1102,
+     "other": 75,
+     "forward_evidence": 24
+    },
+    "lines_added": {
+     "reviews_docs": 161023,
+     "lanes_code_results": 289228,
+     "forward_evidence": 148654,
+     "other": 4229
+    }
+   }
+  },
+  "authors": {
+   "github-actions[bot]": 1495,
+   "Claude": 1196,
+   "Kylen Macc": 209,
+   "SaikiK12": 90,
+   "Kiro Agent": 86,
+   "openhands": 2
+  }
+ }
+}

@@ -51,7 +51,7 @@ Avellaneda and Lee's stat-arb (M298, from the comment dig), on the 50 Binance US
 - **The highest break-even cost** is 3.5 bp per side in discovery and 2.7 in validation. Only K3 L168 e1.25 dollar
   holds about 2.7 bp in both.
 - No execution path the lab has is that cheap at hourly frequency. The lab's API cost assumption is a 6-8 bp fee plus
-  the spread (`docs/DIRECTION.md`); the 7 bp used here, spread included, is below that. Maker fills are adversely
+  the spread (`docs/archive/DIRECTION.md`); the 7 bp used here, spread included, is below that. Maker fills are adversely
   selected (arXiv 2502.18625; R193 NULL).
 
 ## What this does show

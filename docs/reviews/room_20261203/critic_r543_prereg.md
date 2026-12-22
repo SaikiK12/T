@@ -38,7 +38,7 @@ Headline: the δ variant changes the fill condition but keeps R513's fill price 
 ## What I could not check
 
 - I did not run `run_maker_queue.py` or compute any δ-ladder savings or fill rates. The +4 bp figure in #1 is arithmetic on R513's published numbers (`FINDINGS.md:30-32`), not a result from this lane.
-- The `seen_rounds.py` hits I did not read: `docs/reviews/room_20261201/scout_lst_queue.md`, `docs/reviews/lst_queue_check_20261201.md`, `docs/reviews/room_20261201/miss_crypto.md`, and `docs/reviews/room_20261125b/options_archive.md`. Any of them could already hold a queue or margin test that would make this run a duplicate.
+- The `seen_rounds.py` hits I did not read: `docs/reviews/room_20261201/scout_lst_queue.md`, `docs/archive/lst_queue_check_20261201.md`, `docs/reviews/room_20261201/miss_crypto.md`, and `docs/reviews/room_20261125b/options_archive.md`. Any of them could already hold a queue or margin test that would make this run a duplicate.
 - The December addendum (#18) was not found.
 - I did not verify the Albers queue-position numbers (`reader_maker.md` and `reading_chain_20261203.md:72` cite them) beyond reading the report.
 - I did not check what the `volume` column in the Kraken 5-minute candles measures (base or quote currency). The volume rule in #16 depends on it.

@@ -235,7 +235,7 @@ Added from later Whisper transcripts (2026-10-21, evening):
 - **An ex-Jane Street trader (Odds on Open):** edge is "something that you know that nobody else knows … or
   something that you can do that many other people can't do". Small shops used to live on "the bottom end of the
   Russell because big quant shop is kind of just not worth their time", and he says that room is shrinking as
-  automation gets cheaper. This is the small-size edge in `docs/DIRECTION.md`.
+  automation gets cheaper. This is the small-size edge in `docs/archive/DIRECTION.md`.
 - **Michael McGee, Jump Crypto (a former US equity market maker):** he describes payment for order flow: the broker
   sends a retail order to Citadel, which pays for it and then decides whether to fill it itself. Retail flow is worth
   paying for (source 6, venue privilege).

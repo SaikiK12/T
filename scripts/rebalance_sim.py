@@ -12,7 +12,7 @@ Per pair (R525's book, its trades and daily valuation prices):
 - **Margin:** the ticket's `worst_move` with per-venue maintenance (MM below): the move against every leg at once that
   brings the account to its maintenance. (`lab.margin.liq_move`'s uniform move nets a mixed account's legs and reads
   near-infinite; the first run of this script found that flaw.)
-- **Rule** (`docs/reviews/stake_dhl_20261123.md`): at the daily check, if either account's distance is under 30%,
+- **Rule** (`docs/archive/stake_dhl_20261123.md`): at the daily check, if either account's distance is under 30%,
   transfer collateral so both have the same distance; a "cut" is counted when even equal distances stay under 25%.
 - **Also reported:** the worst distance seen at a daily check, the days an account was under 10% from liquidation at
   the check, and the days it was at or past liquidation. The daily check is the only one, so these are the moves a

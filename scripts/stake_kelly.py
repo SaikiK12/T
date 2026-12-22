@@ -20,7 +20,7 @@ import sys
 
 import numpy as np
 
-R_CASH = 0.0413                 # the lab's 13-week bill hurdle (%/yr as a fraction)
+R_CASH = 0.0442                 # 3-month bill on 2026-12-18 (FRED DGS3MO); 4.13% before, the bar of every earlier page
 BASES = {  # in-sample nets at 1x (R525's daily nets): drift and volatility a year
     "12 pairs": {"m": 0.0777, "s": 0.0777 / 5.5},           # 2021-01..2026-09, Sharpe 5.5
     "3 forward pairs": {"m": 0.0667, "s": 0.0199},          # R509 + R520 + R524 pairs, 304 common days, Sharpe 3.4

@@ -1,7 +1,7 @@
 # Scout: perp-DEX "house" vaults (excluding HLP and LLP), 2026-12-03
 
 Scout report, Haiku room. Nothing is measured here. Numbers are quoted from a page (with its date) or marked "not found".
-Lab context: `experiments/dexvault_v1/FINDINGS.md` already measured HLP and LLP (R446, gate 0). `seen_rounds.py --pages "vault"` lists rounds on docs/reviews/room_20261125, room_20261203/scout_option_flows, room_20261126b/scout_liquidation, among others. `--pages "dYdX"` lists `docs/reviews/dydx_premise_20261124.md` and `docs/reviews/venue_access_fr_20261110.md`. I did not open either page for this report. It is a lead list, and those pages should be read before any of these candidates enters a register.
+Lab context: `experiments/dexvault_v1/FINDINGS.md` already measured HLP and LLP (R446, gate 0). `seen_rounds.py --pages "vault"` lists rounds on docs/reviews/room_20261125, room_20261203/scout_option_flows, room_20261126b/scout_liquidation, among others. `--pages "dYdX"` lists `docs/archive/dydx_premise_20261124.md` and `docs/reviews/venue_access_fr_20261110.md`. I did not open either page for this report. It is a lead list, and those pages should be read before any of these candidates enters a register.
 
 ## Data sources checked
 

@@ -99,7 +99,7 @@ commit 092ba4cf. Results: `results/report.json`. Trials: 1 decided. Attribution 
 
 
 ## Addendum, 2026-11-30 night (self-review 5): evidence the design did not use
-- **The lab had a time-series decomposition five days before this round** (`docs/reviews/reflection_20261125_decay.md`
+- **The lab had a time-series decomposition five days before this round** (`docs/archive/reflection_20261125_decay.md`
   §4, R508's seen Kraken + Hyperliquid window; the book traded from 2025-12-08). In January-March 2026 the
   design-signed gap (long Kraken, short Hyperliquid) was negative on average (−22.1, −10.4, −11.1%/yr), while the
   book earned 4.51, 2.80 and 2.41% a month: it earned from the reverse side. In December (+2.9) and April-July

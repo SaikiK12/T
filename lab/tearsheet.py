@@ -68,7 +68,7 @@ def lo_sharpe(r, q=PERIODS, max_lag=60):
     """Lo (2002): annualize a per-period Sharpe with the autocorrelations instead of sqrt(q)."""
     r = np.asarray(r, dtype=float)
     sd = r.std(ddof=1)
-    if sd == 0:
+    if sd == 0 or np.ptp(r) == 0:   # float rounding leaves a constant stream with sd ~1e-19, not 0
         return None
     lags = min(q - 1, max_lag, len(r) // 4)
     denom = q + 2 * sum((q - k) * autocorr(r, k) for k in range(1, lags + 1))
@@ -84,6 +84,8 @@ def metrics(r, n_trials=None):
     eq = (1 + r).cumprod()
     dd = drawdown(eq)
     mu, sd = r.mean(), r.std(ddof=1)
+    if r.max() == r.min():
+        sd = 0.0   # a constant stream: float rounding leaves sd ~1e-19, which passed the sd > 0 guards (Sharpe ~1e17)
     down = r[r < 0]
     years = n / PERIODS
     total = eq.iloc[-1] - 1
@@ -126,7 +128,7 @@ def tearsheet(returns, n_trials=None, window=90):
         return out
     eq = (1 + r).cumprod()
     dd = drawdown(eq)
-    roll = r.rolling(window).apply(lambda x: x.mean() / x.std(ddof=1) * math.sqrt(PERIODS) if x.std(ddof=1) > 0
+    roll = r.rolling(window).apply(lambda x: x.mean() / x.std(ddof=1) * math.sqrt(PERIODS) if np.ptp(x) > 0
                                    else np.nan, raw=True) if len(r) >= window else pd.Series(np.nan, index=r.index)
     for d, e, x, s in zip(r.index, eq, dd, roll):
         out["curve"].append({"date": str(pd.Timestamp(d).date()), "equity": _f(e), "drawdown": _f(x),

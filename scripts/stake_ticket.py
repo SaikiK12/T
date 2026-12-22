@@ -12,11 +12,11 @@ For each lane (R509 Kraken + Hyperliquid, R520 Deribit + Hyperliquid, R524 Bitfi
 - **Margin:** each lane's capital is split across its two venues so that both cross-margin accounts are the same move
   from liquidation, measured as the move against every leg at once (`worst_move`). `lab/margin.py`'s uniform move
   nets an account's long and short legs, which reads near-infinite for a mixed account. Rebalance below 30%, cut both legs pro rata if a
-  transfer cannot restore 25% (`docs/reviews/stake_dhl_20261123.md`).
+  transfer cannot restore 25% (`docs/archive/stake_dhl_20261123.md`).
 
 The header reads DRY RUN unless `--passed RID` names a read that has PASSED on its date. This tool never runs a read.
 
-usage: python scripts/stake_ticket.py [--capital 2000] [--leverage 2.5] [--lanes R509,R520,R524] [--passed RID]
+usage: python scripts/stake_ticket.py [--capital 2000] [--leverage 1] [--lanes R509,R520,R524] [--passed RID]
                                       [--offline] [--out PATH]
 """
 import argparse
@@ -279,14 +279,14 @@ def render(out, capital, leverage, passed, offline):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--capital", type=float, default=2000.0)
-    ap.add_argument("--leverage", type=float, default=2.5)
+    ap.add_argument("--leverage", type=float, default=1.0)      # SLOT2: 1.5x is not covered by history
     ap.add_argument("--lanes", default="R509,R520,R524")
     ap.add_argument("--passed", default="", help="the read that PASSED on its date (R510, R521, R523 or R527)")
     ap.add_argument("--offline", action="store_true", help="do not read books (format check only)")
     ap.add_argument("--out", default="")
     a = ap.parse_args(argv)
     if a.leverage > 2.5:
-        raise SystemExit("leverage above 2.5 is outside the stake rule (docs/reviews/stake_dhl_20261123.md)")
+        raise SystemExit("leverage above 2.5 is outside the stake rule (docs/archive/stake_dhl_20261123.md)")
     reg = lanes()
     rids = [x.strip() for x in a.lanes.split(",") if x.strip()]
     out = {rid: ticket_lane(rid, *reg[rid], a.capital / len(rids), a.leverage, a.offline) for rid in rids}

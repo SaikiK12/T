@@ -9,7 +9,7 @@ Read-only. No accounts, orders or credentials. No venue was accessed from France
 - registry/methods.csv:99 (M098): prediction-market prices as signals, BLOCKED ("not legal for the owner").
 - registry/methods.csv:263 (M291): Polymarket No-bias and favourite-longshot rows, BLOCKED (venue, region and wallet need the owner's yes).
 - registry/methods.csv:59 (M058): Kalshi market making, BLOCKED (live recorder needs the owner's yes).
-- docs/reviews/literature_edges_verified_20261207.md:25 ("CRITIC KILL #2"): NegRisk multi-leg arbitrage named, status BLOCKED_FR_ACCESS. No registry row for NegRisk; no test.
+- docs/archive/literature_edges_verified_20261207.md:25 ("CRITIC KILL #2"): NegRisk multi-leg arbitrage named, status BLOCKED_FR_ACCESS. No registry row for NegRisk; no test.
 - docs/archive/LEADS.md:104: "Prediction markets are not legal for the owner."
 - grep of registry/methods.csv and docs/reviews/open_questions.md for "negrisk", "neg.risk", "multi-outcome", "betfair", "exchange": no prediction-market test row. M164 and M165 are marketing and tool rows only.
 - Not searched in depth: ANJ promotional-strategy decisions (only met via search results, see candidate 2). I did not grep the registry for "promo" or "bonus".
@@ -28,7 +28,7 @@ Read-only. No accounts, orders or credentials. No venue was accessed from France
 
 - Question: in a NegRisk event, does the sum of Yes prices across outcomes deviate from 1 by more than fees and conversion friction, and for how long?
 - Mechanism: the rule that forces the link. Primary: https://docs.polymarket.com/advanced/neg-risk, quote: "A **No share** in any market can be converted into **1 Yes share in every other market**"; and "Conversion is atomic." It does not state a fee or a reversal, so the reverse conversion is unknown. Who must trade: a holder of No in one outcome who wants Yes in the others, or an arbitrageur when the sum is off. Constraint: capital and gas at conversion; the rule sets the peg, the book sets the price.
-- Lab coverage: literature line only (docs/reviews/literature_edges_verified_20261207.md:25), BLOCKED_FR_ACCESS. No registry row, no test, no rung climbed.
+- Lab coverage: literature line only (docs/archive/literature_edges_verified_20261207.md:25), BLOCKED_FR_ACCESS. No registry row, no test, no rung climbed.
 - Data needed: Polymarket gamma market list with outcomePrices and the event grouping (tested 11-25 by the prior scout; endpoint https://gamma-api.polymarket.com/markets?limit=100&active=true&closed=false returned HTTP 200). Book depth: CLOB, not tested.
 - Cheapest decisive observation: from the gamma snapshot already in the 11-25 scout's method, compute for each NegRisk event sum(Yes) - 1 across 50 events, at several times of day. Read-only, no trade. Cost: under one hour of code.
 - Fermi size (assumed, range): the arbitrage the paper describes is in the USD 40M range over one year (Saguillo et al., quoted in docs/reviews/room_20261201/quants_small.md:22). For a 2,000 EUR stake the net share is assumed at 0-1% of the year, i.e. 0-20 EUR/yr before fees. Market size assumed; not measured here.

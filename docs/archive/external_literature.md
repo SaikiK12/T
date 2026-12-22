@@ -48,7 +48,7 @@ Scope and grade: standard-mode WebSearch (about 13 queries), three page fetches.
 
 ## 5. Open questions
 
-1. **Cost basis.** `docs/FOUNDATION.md` gives 0.002 per trade. `docs/archive/RESEARCH_FRONTIER.md` cites a modeled 6 bp one-way taker and a listed 8 bp MEXC API taker, from a June 2026 notice that it calls internally inconsistent. Which applies changes which families survive at 1x. I did not re-read the MEXC notice.
+1. **Cost basis.** `docs/guides/FOUNDATION.md` gives 0.002 per trade. `docs/archive/RESEARCH_FRONTIER.md` cites a modeled 6 bp one-way taker and a listed 8 bp MEXC API taker, from a June 2026 notice that it calls internally inconsistent. Which applies changes which families survive at 1x. I did not re-read the MEXC notice.
 2. **Universe.** `docs/archive/CLAIMS.md` sets the default as the top 50 by 30-day quote volume. Confirm the universe R222 and the flow books used. If they exclude the bottom of the 901-perp list, the literature's anomaly region is untested.
 3. **Carry net of cost.** Is R191's +1.45%/yr net of fees, and at what 1x/2x/3x?
 4. **Repo-cited numbers.** Borri et al., Dobrynskaya, Anastasopoulos et al., Kitron and Wengrowicz, and Kim and Hansen come from the repo docs. I checked only what a search returned. Re-read before quoting in a pre-registration.
@@ -60,4 +60,4 @@ Scope and grade: standard-mode WebSearch (about 13 queries), three page fetches.
 - The trend-factor paper (title only), and the Christin et al. paper (not found).
 - Vendor figures (Tokenomist, Keyrock, Streamflow, funding-arbitrage Sharpe ratios such as 23.55): grade C or D, not relied on.
 - No peer-reviewed net-of-cost perp study was found. Extended-mode search was not run; standard results were on target but thin on net-of-cost evidence.
-- The room (`docs/ROOM.md`, issue #7) was read, not posted to, because this brief was read-only.
+- The room (`docs/guides/ROOM.md`, issue #7) was read, not posted to, because this brief was read-only.

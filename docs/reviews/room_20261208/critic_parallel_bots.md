@@ -8,7 +8,7 @@ table is below, condensed, with my verdict on each row. The paragraph was correc
 | A4 2.13 bp/day in sample | ok | `docs/reviews/yields_20261203.md` A4 row, "2.13 bp"; 7.77%/yr ÷ 365 | kept |
 | A4 0.22 bp/day "sur 47 jours non vus" | wrong | `experiments/gap_breadth_ext_v1/FINDINGS.md:20`: the ten-pair row excludes "the seen pairs" (Kraken+HL, Deribit+HL) | accepted: "hors échantillon … deux des 12 paires déjà vues via R508 et R519" |
 | Cash 1.13 bp/day | ok | yields table, Cash row | kept |
-| "Ce qui fixe la taille de la mise est le saut" | unsupported as stated: true for Kraken + Hyperliquid only | `docs/reviews/reading_chain_20261203.md` §8, "The venue failure binds"; `docs/LESSONS.md` "for Kraken + Hyperliquid" | accepted (I had found the same and narrowed it before the report came back) |
+| "Ce qui fixe la taille de la mise est le saut" | unsupported as stated: true for Kraken + Hyperliquid only | `docs/archive/reading_chain_20261203.md` §8, "The venue failure binds"; `docs/LESSONS.md` "for Kraken + Hyperliquid" | accepted (I had found the same and narrowed it before the report came back) |
 | Citation `reading_chain_20261203.md:187` | ok, span 187-188 | the sentence runs over two lines | accepted |
 | "cinq livres … passent par Hyperliquid" | incomplete: A4 also has Hyperliquid pairs | STRATEGY_BOOK A4 card, "× Binance, Gate, Hyperliquid, KuCoin" | accepted: "six livres … au moins une jambe sur Hyperliquid : A1, A2, A4 (en partie), B1, B3, HLP" |
 | Same-venue bots do not reduce the jump | ok, citation missing | yields table, A1 at 1.5x: "a venue failure takes the whole deposit on that venue at once" | accepted: quote added |

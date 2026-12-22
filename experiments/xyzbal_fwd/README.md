@@ -12,6 +12,6 @@ The balanced (market-neutral) weekend fade of trade.xyz US-stock perps, tested f
   - `journal/status.json`, rewritten at each run.
 - **Decision:** futility at 15 traded weekends; PASS at 20 (p < 0.01) or 30 (p < 0.04), with the 2x mean and the mean
   without the best 3 above 0.
-- **Why it exists:** `docs/reviews/reflection_20261125_power.md`. On R462's weekends it has a third to half of R463's
+- **Why it exists:** `docs/archive/reflection_20261125_power.md`. On R462's weekends it has a third to half of R463's
   per-weekend noise.
 - Paper only.

@@ -69,7 +69,7 @@ QuantData's where it gives them. The status column points to `registry/methods.c
 | **Dark Flow**, **Dark Pool Levels**, prints (with "phantom" prints flagged) | US off-exchange equity prints and the price levels where they cluster | No public off-exchange tape exists in crypto. The closest is Deribit block trades | Blocks, yes | M311 |
 | **News** (with sentiment), **Exchange Notifications**, **Market Map** | Headlines and halts | Binance, Upbit and MEXC notice recorders; the delisting and monitoring-tag lanes | Yes | R267-R272. LLM labels need an API key (M312) |
 | **Futures:** Footprint, DOM, Depth Map, Order Flow (CME book) | Book and trade views | `orderflow.delta_profile` (footprint), the 1 s tape recorder, and the MEXC and Lighter book recorders | Weeks of tape | M264, M307 |
-| **API and MCP** | Programmatic access for agents | `scripts/terminal.py` design (`docs/AUCTION_AND_FLOW.md` section 5) | n/a | Plan only |
+| **API and MCP** | Programmatic access for agents | `scripts/terminal.py` design (`docs/archive/AUCTION_AND_FLOW.md` section 5) | n/a | Plan only |
 
 **From the reel, not QuantData**
 
@@ -109,9 +109,9 @@ QuantData's where it gives them. The status column points to `registry/methods.c
    - The cost is one licensed feed. It is resold to many subscribers at $75 a month.
    - The newest channel is the API and MCP for AI agents, which is the "council" idea sold as a data source.
    - Its value to a user is time saved and things not missed, the same lesson as Bloomberg's
-     (`docs/AUCTION_AND_FLOW.md` section 5).
+     (`docs/archive/AUCTION_AND_FLOW.md` section 5).
    - For our market (crypto perps) a subscription would add nothing we cannot rebuild. For US indices (NQ/ES) it
-     would be a different question; see question 1 in `docs/AUCTION_AND_FLOW.md` section 8.
+     would be a different question; see question 1 in `docs/archive/AUCTION_AND_FLOW.md` section 8.
 
 ## 3. The reel's metric, tested: VPIN (R291, NULL)
 **The claim** (instagram.com/reel/DevaMerNUk_): market makers track VPIN to see informed traders coming, and pull

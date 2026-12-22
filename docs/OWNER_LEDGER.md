@@ -453,3 +453,55 @@
 
 > Vasy mais essaye d'optimiser
 
+## 2026-12-16 and 12-17, from my context summary (the transcript is gone; "…" marks a shortened message)
+
+> Donc ducoup on doit aller ou enft pour essayer de savoir comment être profitable…
+>
+> Oe je pense MTN analyse les meilleurs compte pumpfun hyperliquid etc
+>
+> See hyperliquid and other trading platform to see what algorithmic programs they use…
+>
+> Mais justement moi je pense que tu t'es fixer dans la tête d'être régulier…
+>
+> Prédire les absorptions et jeux de ping pong jusqu'à quitter cette plage…
+>
+> Ok mais ducoup ça veut dire avant ma correction… va trader en live trading toi meme… prend les anciennes donnée… fait comme si c'était du trading live et voit ensuite si ta été positif…
+>
+> Donc réfléchis a plusieurs sur quoi changer dans les règles histoire d'avoir les meilleurs et les plus réaliste quoi
+
+## 2026-12-17 08:23 UTC
+
+> https://vm.tiktok.com/ZGd4cbnRS/
+
+## 2026-12-18 00:18 UTC
+
+> Just go on
+
+## 2026-12-18 07:31 UTC
+
+> Just go on
+
+## 2026-12-20 20:44 UTC
+
+> https://www.instagram.com/reel/DhK2q_KBr7y/?gwpx=MXgwbmdyemplbzJhNg== https://youtu.be/3V-3dNdPLD0?is=9DxR57U_BEO45Nkq
+
+## 2026-12-22 00:53 UTC
+
+> I have currently kiro ai running too on the T repo so be careful
+
+## 2026-12-22 01:17 UTC
+
+> Créer toi un nouveau cron job aussi
+
+## 2026-12-22 01:19 UTC
+
+> Non pas daily le cron job toute les 3h et demi
+
+## 2026-12-22 01:35 UTC
+
+> Gros t'es obliger de + bosser j'ai trop de tokens il faut les dépenser en recherche ou autre la il faut qu'on avance trouver des formules mathématiques des équations ou autre avoir + de data JSP mais la enft il faut que tu soit déborder tout tes next steps doivent être fait fis la structure du repo JSP tout tout
+
+## 2026-12-22 01:36 UTC
+
+> Ça doit être fait tout le temps ce que je viens de dire on a trop de tokens
+

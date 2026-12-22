@@ -1,0 +1,12 @@
+T1, month shock sd 0 bp a day, 0.0 of the seen gain: PASS 0.009, HARM 0.053
+T1, month shock sd 0 bp a day, 0.5 of the seen gain: PASS 0.229, HARM 0.000
+T1, month shock sd 0 bp a day, 1.0 of the seen gain: PASS 0.821, HARM 0.000
+T1, month shock sd 1 bp a day, 0.0 of the seen gain: PASS 0.019, HARM 0.061
+T1, month shock sd 1 bp a day, 0.5 of the seen gain: PASS 0.207, HARM 0.004
+T1, month shock sd 1 bp a day, 1.0 of the seen gain: PASS 0.739, HARM 0.000
+T2, month shock sd 0 bp a day, 0.0 of the seen gain: PASS 0.009, HARM 0.067
+T2, month shock sd 0 bp a day, 0.5 of the seen gain: PASS 0.277, HARM 0.002
+T2, month shock sd 0 bp a day, 1.0 of the seen gain: PASS 0.935, HARM 0.000
+T2, month shock sd 1 bp a day, 0.0 of the seen gain: PASS 0.009, HARM 0.065
+T2, month shock sd 1 bp a day, 0.5 of the seen gain: PASS 0.264, HARM 0.000
+T2, month shock sd 1 bp a day, 1.0 of the seen gain: PASS 0.931, HARM 0.000

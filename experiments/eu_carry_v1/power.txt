@@ -1,0 +1,16 @@
+as paid lookback 3 bands 0 1 2 4: 4.44 5.48 5.74 6.37
+as paid lookback 7 bands 0 1 2 4: 6.09 6.35 6.35 6.69
+as paid lookback 14 bands 0 1 2 4: 6.82 6.90 7.03 6.93
+as paid lookback 30 bands 0 1 2 4: 7.01 7.12 7.25 7.00
+halved lookback 3 bands 0 1 2 4: 1.35 2.28 2.87 3.36
+halved lookback 7 bands 0 1 2 4: 2.89 3.21 3.42 3.62
+halved lookback 14 bands 0 1 2 4: 3.08 3.24 3.50 3.83
+halved lookback 30 bands 0 1 2 4: 3.80 4.06 4.16 3.69
+halved, by month {Period('2026-01', 'M'): 0.12, Period('2026-02', 'M'): 0.82, Period('2026-03', 'M'): 0.42, Period('2026-04', 'M'): 2.7, Period('2026-05', 'M'): -0.28, Period('2026-06', 'M'): 3.74, Period('2026-07', 'M'): 6.85, Period('2026-08', 'M'): 8.23, Period('2026-09', 'M'): 5.98}
+development, halved {'verdict': 'PASS', 'mean': 3.5, 't': 5.54, 'crit': 2.03, 'weeks': 36}
+mean  3.53 bp: PASS 0.90 HARM 0.000
+mean  2.65 bp: PASS 0.61 HARM 0.000
+mean  1.76 bp: PASS 0.25 HARM 0.001
+mean  1.24 bp: PASS 0.11 HARM 0.004
+mean  0.88 bp: PASS 0.07 HARM 0.006
+mean  0.00 bp: PASS 0.01 HARM 0.049
