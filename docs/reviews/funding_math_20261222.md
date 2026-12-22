@@ -31,7 +31,10 @@ read. For R510 and R527 I use only what their FINDINGS publish.
    - The structural part is real, but premium differences on a minority of coins erase most of the unconditional
      mean.
    - R510's selection on persistent spreads is what turns this into 4.72 bp a day of stake. I estimate the structural
-     share of that at about 29%.
+     share of that at about 29% (19 of 20 pairs long Kraken).
+   - The same 14-day selection on the history gives 8.35 bp a day per unit of notional before costs, 14% of it
+     structural (§3c).
+   - Bitfinex + Binance (R524) is the exception: 74% of its selected differential is structural.
 5. **Collateral yield is the larger lever, and it is not a statistical question.**
    - At 1x, a two-leg book earns half of each venue's collateral APY on the whole stake. That yield does not grow
      with leverage.
@@ -170,6 +173,34 @@ the identity guard are used.
 - Two exceptions have positive premium parts: Bitfinex → OKX X-perps and Deribit → OKX X-perps, with 36 days only.
 - The structural gap is a floor on the formula at zero premium. It is not what an unconditional book earns.
 
+### 3c. The same split under a carry selection (`selected.csv`, descriptive, no costs)
+**Rule.** On each coin-day, hold the direction of the trailing 14-day mean differential (days t−14..t−1) when it is
+at least 5% a year per unit of notional (R275's th5%). There is no top-20 cap and no cost. The held differential is
+diff × sign, and its structural part is structural × sign.
+
+This is a description of history that earlier lanes have already read. It is not a test, and its pairs are not
+independent trials.
+
+| Pair (long → short) | Held coin-days | Held bp/day | Structural | Premium-driven | Structural share | Held long the no-interest venue |
+|---|---|---|---|---|---|---|
+| Kraken → Hyperliquid (2026 to 10-21) | 19,782 | 8.35 | 1.16 | 7.20 | **14%** | 69% |
+| Kraken → Binance / Gate / MEXC / OKX | 23,570-29,710 | 8.2-10.5 | 0.8-1.1 | 7.1-9.8 | 7-13% | 63-68% |
+| Kraken → Lighter | 7,188 | 6.96 | 1.31 | 5.65 | 19% | 72% |
+| Deribit → Hyperliquid (2023-2026) | 13,567 | 7.18 | 1.08 | 6.10 | 15% (2025: 29%, 2026: 28%) | 68% |
+| **Bitfinex → Binance** (2025-2026) | 4,977 | 3.24 | 2.39 | 0.85 | **74%** | 90% |
+| Bitfinex → HL / OKX / Gate / KuCoin / MEXC / Lighter | 2,254-5,779 | 3.4-4.5 | 2.3-2.6 | 0.7-2.1 | 54-78% | 88-94% |
+| dYdX → Hyperliquid / Binance | 55,590 / 62,547 | 5.21 / 5.20 | 1.06 / 0.39 | 4.16 / 4.81 | 20% / 8% | 68% / 57% |
+| Binance → Hyperliquid (same type) | 97,783 | 3.75 | 0 | 3.75 | 0 | — |
+
+**What the selection shows:**
+- On linear/floor pairs (Kraken, dYdX) and band/floor pairs (Deribit), selection lifts the held differential to
+  4-10.5 bp a day. At most about a quarter of that is structural (−3% to 27% across these pairs; Deribit against
+  Binance, OKX and Gate under 4%). The rest is persistent premium gaps that the 14-day signal picks up.
+- On Bitfinex pairs the level is lower (3.2-4.5 bp a day), but the structural part is the majority. The selection
+  stays long Bitfinex 88-94% of the time.
+- So R524 (Bitfinex + Binance) is the lab's most structural carry lane. R509 and R510 (Kraken + HL) are mostly a
+  premium-gap book standing on a structural floor.
+
 ## 4. Why R510 (Kraken + Hyperliquid) pays: the mechanism
 1. **Hyperliquid's short leg sits on the floor.**
    - The premium is an impact-spread premium, zero while the oracle sits inside the impact spread.
@@ -217,7 +248,7 @@ the identity guard are used.
 | R512 `xfund_eea3_fwd` | Kraken+HL+Aster | **mostly structural** | Kraken against both is structural; HL/Aster is floor/floor |
 | R514 `passive_kraken_fwd` | Kraken legs | n/a | a cost measurement, not a carry book |
 | R520 `xfund_dhl_fwd` (in R527) | Deribit+HL | **structural** (dead band/floor) | half the amplitude of Kraken/HL |
-| R524 `xfund_bfx_fwd` (in R527) | Bitfinex+Binance | **structural, one-sided** | never negative at a common premium |
+| R524 `xfund_bfx_fwd` (in R527) | Bitfinex+Binance | **structural, one-sided** | never negative at a common premium; the most structural lane (74% of its selected differential, §3c) |
 | R285 `xbook_fwd` | carry from R278 A/B and R279 A/B | **premium-driven** | plus flow and event families |
 | R415 `paperacct_fwd` | a third in R285's carry | **premium-driven** | |
 

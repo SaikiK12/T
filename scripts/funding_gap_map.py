@@ -13,7 +13,8 @@ rows with identity guard 'ref' or 'pass' only, complete UTC days (24 hourly rows
 UTC, the first day of the earliest forward carry window (R278/R279). Later days are never read.
 
 Also writes each venue's pin share: the share of its settlements that print exactly the interest floor
-(1.25e-5 an hour, i.e. 0.01% per 8 h scaled to the interval), the empirical signature of the P + clamp(I - P) form.
+(1.25e-5 an hour, i.e. 0.01% per 8 h scaled to the interval), the empirical signature of the P + clamp(I - P) form;
+and `selected.csv`, the same split for a 14-day trailing-sign selection (descriptive, no costs; see selected_map).
 
 Usage: python scripts/funding_gap_map.py [--out docs/reviews/funding_math_20261222]
 """
@@ -101,6 +102,51 @@ def pair_map(d):
     return pd.DataFrame(out)
 
 
+def selected_map(d, lookback=14, threshold_bp=0.05 / 365 / fm.BP):
+    """The same split for a carry-style selection, still descriptive: on each coin-day, hold the direction of the
+    trailing `lookback`-day mean differential (days t-14..t-1, all present) when its size is at least `threshold_bp`
+    (5% a year per unit of notional, R275's th5%). The held differential is diff x sign and its structural part is
+    structural x sign. No costs, no top-K cap, equal weight over held coin-days."""
+    venues = sorted(d.venue.unique())
+    by_v = {v: d[d.venue == v][["asset", "day", "r"]] for v in venues}
+    out = []
+    for a, b in itertools.combinations(venues, 2):
+        ta, tb = TYPE.get(a), TYPE.get(b)
+        if ta is None or tb is None or ta == tb == "zero":
+            continue
+        if ta == tb == "interest" and {a, b} != {"binance", "hyperliquid"} and {a, b} != {"gate", "hyperliquid"}:
+            continue
+        lo, sh = (a, b) if (ta == "zero" or ta == tb) else (b, a)
+        s = fm.structural_gap(FORMULA_NAME.get(lo, lo), FORMULA_NAME.get(sh, sh))
+        m = by_v[lo].merge(by_v[sh], on=["asset", "day"], suffixes=("_l", "_s"))
+        if m.empty:
+            continue
+        m["diff"] = m.r_s - m.r_l
+        w = m.pivot_table(index="day", columns="asset", values="diff")
+        w = w.reindex(range(int(w.index.min()), int(w.index.max()) + 1))
+        sig = w.rolling(lookback, min_periods=lookback).mean().shift(1)
+        held = sig.abs() * 1.0 / fm.BP >= threshold_bp
+        sign = np.sign(sig).where(held)
+        pnl = (w * sign).stack().rename("held").reset_index()
+        st = (sign * s).stack().rename("struct").reset_index()
+        x = pnl.merge(st, on=["day", "asset"])
+        if x.empty:
+            continue
+        x["year"] = pd.to_datetime(x.day * DAY, unit="ms").dt.year
+        for yr, g in itertools.chain(x.groupby("year"), [("all", x)]):
+            if len(g) < 30:
+                continue
+            mu, sp = float(g.held.mean()), float(g.struct.mean())
+            out.append({"long": lo, "short": sh, "pair_type": f"{TYPE[lo]}/{TYPE[sh]}", "year": yr,
+                        "held_coin_days": int(len(g)), "days": int(g.day.nunique()),
+                        "held_bp_day": mu / fm.BP, "structural_bp_day": sp / fm.BP,
+                        "premium_bp_day": (mu - sp) / fm.BP,
+                        "structural_share": (sp / mu) if mu > 0 else float("nan"),
+                        "long_zero_share": float((g.struct > 0).mean()) if s else float("nan"),
+                        "pos_share": float((g.held > 0).mean())})
+    return pd.DataFrame(out)
+
+
 def curves():
     ps = [-0.002, -0.001, -0.0005, -0.0004, -0.0002, 0.0, 0.0001, 0.0003, 0.0006, 0.001, 0.002]
     pairs = [("kraken", "hyperliquid"), ("deribit", "hyperliquid"), ("bitfinex", "binance"), ("dydx", "hyperliquid"),
@@ -122,6 +168,7 @@ def main():
     pins.sort_values("venue").to_csv(out / "pins.csv", index=False, float_format="%.6g")
     gm = pair_map(d)
     gm.to_csv(out / "gapmap.csv", index=False, float_format="%.6g")
+    selected_map(d).to_csv(out / "selected.csv", index=False, float_format="%.6g")
     curves().to_csv(out / "gap_curves.csv", index=False, float_format="%.6g")
     meta = {"panel": str(PANEL.relative_to(ROOT)), "cut_utc": "2026-10-22T00:00:00Z", "daily_rows": int(len(d)),
             "first_day": str(pd.to_datetime(d.day.min() * DAY, unit="ms").date()),
