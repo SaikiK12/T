@@ -26,9 +26,11 @@ de capital (pertes, liquidations), et ce rebond dure des semaines à des mois.
    dans la bande [−0,04 % ; +0,06 %] par 8 h. Mesuré ici : les heures *sous* le plancher sont passées de 17 % (2024)
    à 41 % (2025) puis 47 % (2026, jusqu'à septembre). C'est le signe que l'arbitrage pousse la jambe HL vers le taux
    sans risque. La question est de savoir si cette part annonce la compression du gap Kraken/HL.
-2. **M1233, la décomposition des vaults.** Selon Glosten-Milgrom et le LVR, un teneur de marché perd environ σ²/8
-   par jour face aux informés. Il gagne lors des liquidations. Test : régresser le rendement de HLP/LLP sur la
-   variance réalisée et sur les liquidations, pour savoir *quand* la prime des vaults se comprime ou se rouvre.
+2. **M1233, la décomposition des vaults.** Un pool passif à produit constant perd σ²/8 de sa valeur par unité de
+   temps face aux arbitragistes (le LVR, vérifié ici : 3,13 pb/jour à σ 5 %). Un teneur de marché sur carnet perd de
+   même face aux flux mieux informés (Glosten-Milgrom), et il gagne lors des liquidations. Test : régresser le
+   rendement de HLP/LLP sur la variance réalisée et sur les liquidations, pour savoir *quand* la prime des vaults se
+   comprime ou se rouvre.
 3. **M1232, la décroissance selon le coût d'arbitrage.** Chez McLean-Pontiff, l'effet disparaît d'abord là où il
    coûte peu à arbitrer. Test : sur les 108 pièces Kraken, trier la compression du gap par coût et par liquidité.
    Cela dit où le gap peut survivre.
@@ -64,7 +66,7 @@ de capital (pertes, liquidations), et ce rebond dure des semaines à des mois.
 | 3 | HMRW Cor. 2: F/S = κ/(κ + γ − r) when r < ι | bisection on the clamped funding rule | identical to 1e-15; at r = 4%/yr premium −0.0463%/8h, funding = cash 1.10 bp/day; floor band [−0.04%, +0.06%]/8h, floor 3.00 bp/day |
 | 3b | HMRW: the band binds only while arbitrage is limited | HL main-dex hourly settlements, rows < 2026-10-01 | below / at / above floor: 2023 41/18/41%, 2024 17/58/25%, 2025 41/53/6%, 2026 47/50/3% (`hl_floor.csv`, monthly in `hl_floor_monthly.csv`) |
 | 4 | Concave impact, Δ = Yσ√(Q/V), δ 0.4-0.7 (Tóth et al.) | Binance aggTrades, 1-min and 5-min signed flow vs return, 9 symbol-days 2023-08..2024-01 | 1-min δ median 0.54 (0.46-0.65), Y 1.28; 5-min δ 0.75 (0.57-1.22). Aggregate impact, not metaorders |
-| 5 | Carry earns a premium with negative skew, more for high carry (BNP) | lab pair series `pair_daily.csv.gz`, dates < 2026-10-01 | Kraken>HL daily skew +0.66, weekly +0.89, worst day −32.6 bp (2026-04-09); 13 of 28 pairs negative; Spearman(mean funding, skew) +0.26: sign opposite to BNP; dYdX pairs' worst days 2025-10-11/12 |
+| 5 | Carry earns a premium with negative skew, more for high carry (BNP) | lab pair series `pair_daily.csv.gz`, dates < 2026-10-01 | Kraken>HL daily skew +0.66, weekly +0.89, worst day −32.6 bp (2026-04-09); 13 of 28 pairs negative; Spearman(mean funding, skew) +0.26, sign opposite to BNP, but confounded: Kraken pairs cover 2026-01..09 only, the others 2024-2026 with the crash; dYdX pairs' worst days 2025-10-11/12 |
 | 6 | Fundamental law IR = IC√N; Ding: IC volatility dominates | simulation, 8,000-400,000 periods | IR 0.503 vs 0.5 (IC 0.05, N 100); with sd(IC) 0.05: 0.457 vs IC̄√N/√(1 + N sd²) = 0.447; N 400: 0.423 vs 0.400 and 0.371 vs 0.343 (same draws, +6-8%, about 2 se) |
 | 7 | LVR of a constant-product pool = σ²/8 per unit time (Milionis et al. eq. 19) | discrete arbitrage on GBM, 1,440 steps/day, 400 paths | 3.129 ± 0.006 bp/day vs 3.125 at σ 5%/day |
 | 8 | BCS eq. 4: spread independent of the number of fast firms N | root with N kept in the equation | s = 0.18255 for N = 2, 5, 50, 500; Duffie's available share 1 − q + q/k = 0.225 at q 0.8, k 32 |
@@ -80,14 +82,15 @@ MDE figures come from `lab.power.mde` (one-sided 5%, 80% power, in sd units).
 ### 2.1 Limits to arbitrage and slow-moving capital
 - **Mechanism.** Arbitrage needs capital and margin on every leg; capital moves slowly; losses force arbitrageurs to
   sell (Shleifer-Vishny, abstract only). Gromb-Vayanos eq. 17: the law of one price holds only if W ≥ 2|u|ε (wealth
-  against demand shock × margin on both legs); otherwise prices move and arbitrageurs amplify shocks (pp. 17-18).
+  against demand shock × margin on both legs); otherwise prices move and arbitrageurs amplify shocks (printed pp. 17-18).
   Brunnermeier-Pedersen Prop. 5: margin spirals (margins rise as prices fall) and loss spirals (existing positions
   against the shock). Duffie: the immediate impact is set by the share of capital present at once, 1 − q + q/k; the
   reversal takes as long as the slow capital (months for catastrophe insurance). Mitchell-Pedersen-Pulvino:
   convertible and merger spreads stayed wide "for several months" after 2005, 1998 and 1987 capital shocks.
 - **Predictions.** Kraken/HL is margined on two venues with no cross-margin (HMRW sec. 2), so ε counts twice and the
-  French retail cap (10% or 50% initial margin, EEAYIELD) makes the retail arbitrageur small. The gap is set by
-  the large accounts' capital (few large shorts pay, KRAKENWHY). It compresses as their capital grows; it should
+  French retail cap (10% or 50% initial margin, EEAYIELD) makes the retail arbitrageur small. The payers are a few
+  large Kraken shorts (KRAKENWHY); the gap is the price at which capital long Kraken / short HL absorbs their
+  demand. It compresses as that capital grows; it should
   **reopen after a capital shock** (venue failure, liquidation cascade, Kraken margin change) and decay at the
   speed of new capital. Same for the R620 clamp gap and for vault premia after drains.
 - **Lab.** R578/M578 (crash parting overlay), R602 levbook, carry_audit; POSTSTRESS (this wave) runs the
@@ -169,9 +172,9 @@ MDE figures come from `lab.power.mde` (one-sided 5%, 80% power, in sd units).
 - **Predictions.** HL floor: the floor is paid only while the premium stays in band; the rising below-floor share
   (check 3b) means the HL leg is being arbitraged toward cash. It reopens when leveraged long demand returns:
   above-floor hours rose to 8% in 2026-09. R620 clamp gap: same band, narrower (±0.01%); it lasts while capital
-  does not cross to Orderly, which is Makarov-Schoar's segmentation. Vaults: HLP/LLP are market makers; LVR and
-  Glosten-Milgrom say they lose to informed flow in volatile trending markets and gain on forced flow
-  (liquidations). Volume-based inputs on new venues (cost models, points-per-volume) are suspect until screened.
+  does not cross to Orderly, which is Makarov-Schoar's segmentation. Vaults: HLP/LLP are order-book market makers.
+  LVR (for passive pools) and Glosten-Milgrom (for quotes) say a passive liquidity provider loses to faster or
+  better-informed flow, more when volatility is high, and gains on forced flow (liquidations). Volume-based inputs on new venues (cost models, points-per-volume) are suspect until screened.
 - **Lab.** HMRW intake and Binance premium episodes (2026-11-24), funding_math, R620/M920, VAULTHAZARD (drain hazard
   12.0%/yr), R446/R447 vault series, M168 (rank MEXC by depth, not volume).
 - **New rows.** **M1230** HL below-floor share as the compression gauge → **TEST NOW** on < 2026-10-01, then a

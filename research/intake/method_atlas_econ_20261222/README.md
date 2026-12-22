@@ -45,3 +45,32 @@ Chincarini; Ilmanen's Expected Returns; Isichenko; Paleologo; Narang; Tulchinsky
 Liu-Tsyvinski (NBER 403). Not re-read: He-Manela-Ross-von Wachter (read in full 2026-11-24,
 [perp_fundamentals_20261124.md](../perp_fundamentals_20261124.md)), Ackerer-Hugonnier-Jermann, Christin et al.,
 Moreira-Muir (scopes in [library_20261119/](../library_20261119/)).
+
+## Searches run (2026-12-22, remote web search tool; not in `registry/web_searches.csv`)
+No WS id block was assigned to this unit and the ledger tool takes the next free id, which parallel units could
+collide on; the queries are listed here instead. Each search only located an open copy; content was read from the
+fetched file (sha256 on each card).
+
+| Query (shortened) | What it located | Used |
+|---|---|---|
+| Duffie slow-moving capital presidential address pdf | web.stanford.edu/~duffie copy | SRC1222E-01 |
+| Mitchell Pedersen Pulvino Slow Moving Capital pdf | pages.stern.nyu.edu/~lpederse copy | SRC1222E-02 |
+| Brunnermeier Pedersen Market Liquidity and Funding Liquidity pdf | princeton.edu/~markus copy | SRC1222E-03 |
+| Gromb Vayanos Limits of Arbitrage state of the theory pdf | personal.lse.ac.uk/vayanos copy | SRC1222E-04 |
+| Shleifer Vishny Limits of Arbitrage 1997 pdf | NBER/SSRN abstract pages; only course-page copies otherwise | abstract only, SRC1222E-05 |
+| Lo Adaptive Markets Hypothesis 2004 pdf | mit.edu/~alo copy | SRC1222E-06 |
+| McLean Pontiff academic research destroy predictability pdf | HEC Montreal working-paper copy; SSRN abstract | SRC1222E-07 |
+| Lou Polk Comomentum pdf | personal.lse.ac.uk/polk copy | SRC1222E-08 |
+| Koijen Moskowitz Pedersen Vrugt Carry accepted manuscript | CBS research repository | SRC1222E-10 |
+| Brunnermeier Nagel Pedersen carry trades currency crashes pdf | pages.stern.nyu.edu/~lpederse copy | SRC1222E-11 |
+| Cederburg et al. volatility-managed portfolios pdf | lehigh.edu/~xuy219 copy | SRC1222E-13 |
+| Asness et al. contrarian factor timing deceptively difficult | AQR pages (journal version not fetched); AQR Q4 2014 note fetched | SRC1222E-14 |
+| Budish Cramton Shim HFT arms race pdf | econ.umd.edu copy of the QJE article | SRC1222E-15 |
+| Hasbrouck NYU teaching notes Kyle lambda | STPP draft on Hasbrouck's NYU page | SRC1222E-19 |
+| Foucault Kadan Kandel make/take fees pdf | Toronto seminar copy (not fetched); UK Foresight DR18 | SRC1222E-20 |
+| Makarov Schoar trading and arbitrage cryptocurrency pdf | LSE research repository | SRC1222E-21 |
+| Cong Li Tang Yang Crypto Wash Trading | arXiv 2108.10984 | SRC1222E-23 |
+| qoppac forecast scaling / dynamic optimisation / smuggle in | blog search pages; Quantocracy 2023-02-01 listing | SRC1222E-24, -25 |
+| Kakushadze Serur 151 Trading Strategies open access | arXiv 1912.04492 (Spanish); Springer JS challenge | SRC1222E-26 |
+| Grinold fundamental law IC breadth transfer coefficient pdf | Ding (2010) working paper on an NYU course page | SRC1222E-27 |
+| Ilmanen Expected Returns on Major Asset Classes CFA pdf | CFA Research Foundation page | not fetched |
