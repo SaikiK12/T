@@ -400,3 +400,30 @@ VERIFIED
 
 NOT CHECKED
 R521 FAIL; R527 PASS; F011 resolution; R510 PREREG line 49; the FX rate; the 12-18 bill rate; the look-2 registry row; the JSON reproduce output; lab/stats.newey_west_t (I used my own NW); the test file; scripts/read_combined_gap_fast.py itself (I did not import it). Only the two permitted journals were opened, rows up to 12-22. paper_ledger and reserved data were not opened.
+
+## Critic: the answer on TikTok traders (asked by the owner at 09:46 UTC)
+
+Condensed from a Haiku critic's report; quotes are its own reading of the pages.
+- **Taiwan, 1992-2006** (Barber, Lee, Liu, Odean, "Day Trading Skill", 2011 draft): "While about 13% earn profits net of fees in the typical year, ... less than 1%
+  of day traders (1,000 out of 360,000) are able to outperform consistently." The best group keeps its advantage the year after.
+  https://faculty.haas.berkeley.edu/odean/papers/day%20traders/Day%20Trading%20Skill%20110523.pdf
+- **Brazil** (Chague, De-Losso, Giovannetti, WP 525): "97% of them lost money, only 0.4% earned more than a bank teller (US$54 per day)." The 300-day filter was read
+  on 2026-12-01, not this time. https://ideas.repec.org/p/fgv/eesptd/525.html
+- **France, 2009-2012** (AMF, Lettre de l'Observatoire de l'epargne n. 10, October 2014, 14,799 clients on CFD and forex): "un taux de clients perdants de plus de 89 %",
+  "un résultat négatif moyen de près 10 900 euros par client".
+- **Topstep's own page for 2025:** 16.8% of the evaluations were completed; 33.3% of the participants at the funded level received a payout.
+  https://www.topstep.com/blog/truth-about-prop-firm-payouts. FPFX (vendor data, 2024): about 7% of traders were paid. `docs/archive/MAP.md:695` says 7% of accounts: wrong unit.
+- **Trend following, 1880-2016, 67 markets** (Hurst, Ooi, Pedersen 2017): Sharpe 0.76 net of simulated fees and costs, every decade above zero, lowest decade 0.13. A
+  back-test. https://fairmodel.econ.yale.edu/ec439/hurst.pdf
+- **Not found:** an AMF sanction of an influencer for faked results; the two US cases were not read on an official page. Neither is told to the owner.
+- **Arithmetic** (no edge, 1 risked for 3, cost 0.1 of the risk a trade): above zero after 20, 240 and 1,000 trades 38%, 17% and 3%; break-even hit rate 27.5% against 25%.
+  The critic refused "10% of months reach +10 units", using nine winners. Eight winners make 24 - 12 - 2 = +10 exactly, so 10.2% stands.
+
+## Scout: forced flows with bounded loss outside crypto
+
+Four leads, none ready. Haiku; nothing was checked by me except the lab's own pages.
+- **US appraisal rights** (8 Del. C. 262: interest at 5% over the Fed discount rate, compounded quarterly; demand within 20 days). A lawsuit that funds price; a
+  2,000 EUR holder has no advantage and a French broker may not pass on the demand (assumed). Closed for the owner, not tested.
+- **French mandatory-offer floor** (highest price paid in 12 months, RGAMF 234-6, from an old text; the current one was not reached). Open: read the article, then list 2022-2026 offers.
+- **Canadian odd-lot priority** (NI 62-104): not read; same blocker as ODD1. **Rights sold for the holder:** rule not found.
+

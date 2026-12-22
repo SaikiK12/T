@@ -122,3 +122,21 @@ M5. Bitstamp OHLC timestamp taken as candle open: assumed, not checked.
 M6. Pandas4Warning on concat (l.46–47): harmless.
 
 NOT CHECKED: the 1.21 bp bill and the 55% base rate; any Oct–Dec data (not opened); the Bitstamp candle convention; the new download. Sandbox note: I installed pyarrow and scipy globally to read parquet and run `power`; imports may have written gitignored __pycache__ under scripts/, lab/, tests/. Nothing tracked was changed by me. `M scripts/measure_crash_fill.py` in git status is not mine.
+
+## Two scouts on the venues not yet compared (2026-12-22, 09:40 UTC)
+
+Haiku; "page" is the venue's page as the scout read it, "press" anything else. None of it is a decision yet.
+
+| Venue | Perp for EU retail | Funding rule | Short's pay when the premium is zero |
+|---|---|---|---|
+| OKX EEA X-Perps | five-year futures, up to 10x, 15 April 2026 (press) | page: interest 0.03% / (24 / interval), clamp ±0.05%; a second page says "no funding" for one EEA entity: unresolved | 3.00 bp a day, or 0 |
+| Backpack EU | perps since September 2025 (press) | global page: premium + clamp(0.01% − premium, ±0.05%), over 8, paid hourly | 3.00 |
+| Coinbase EU | five-year futures, 26 countries with France, 9 March 2026 (press) | hourly; US rule from a snippet: smoothed premium, no interest term; page 403 | 0 if the EU rule is the same |
+| Robinhood Europe | yes (already in the lab) | no formula published | unknown |
+| D2X | five-year futures, 12 November 2026 (one aggregator) | not reached | unknown |
+| Bybit, Gate, KuCoin, Bitget, Bitvavo, Bitpanda, Eurex | none found | | |
+
+- **None pays a short more than Hyperliquid's 3.00 bp a day at zero premium.** A venue at 0 is a candidate long leg, as Kraken is.
+- **Rows of December 2026 came back** on calls without a bound (OKX, Backpack, Bitget, Gate, Crypto.com). Both scouts say they did not use or keep them.
+- **Next:** the X-Perps contract page and its history endpoint, and Coinbase's EU contract terms, on the venue's own page.
+
