@@ -56,8 +56,9 @@ that does not meet its exit condition stops the pipeline.
 
 ### 2. Check
 
-- **Command:** `.venv/bin/python scripts/repo_hygiene.py check BASE HEAD` and
-  `.venv/bin/python scripts/frozen_inputs_check.py BASE HEAD` for a change; for a proposed clean-up item,
+- **Command:** with `BASE=$(git merge-base origin/claude/yo-9a1k5w HEAD)` (the fork point, so later commits on the
+  default branch are not blamed on the change), `.venv/bin/python scripts/repo_hygiene.py check "$BASE" HEAD` and
+  `.venv/bin/python scripts/frozen_inputs_check.py "$BASE" HEAD` for a change; for a proposed clean-up item,
   `frozen_inputs_check.py --list PATH`, `git grep -n -F PATH` and the `WHOLE` list in `append_only_check.py`.
 - **Subagent:** [repo-hygiene-checker](../../.claude/agents/repo-hygiene-checker.md) marks each proposed change
   `allowed`, `owner-decision` or `forbidden`, with evidence.
@@ -110,7 +111,8 @@ that does not meet its exit condition stops the pipeline.
 
 ### 6. Review
 
-- **Command:** `git diff -M BASE HEAD`, then every stage 5 command with BASE and HEAD where it takes them.
+- **Command:** `BASE=$(git merge-base origin/claude/yo-9a1k5w HEAD)`, then `git diff -M "$BASE" HEAD` and every
+  stage 5 command with `"$BASE"` and HEAD where it takes them.
 - **Subagent:** [repo-hygiene-reviewer](../../.claude/agents/repo-hygiene-reviewer.md) returns `APPROVED` or
   `NEEDS_CHANGES` with reasons.
 - **CI job:** `review`. It runs even when an earlier job fails, and writes one pass or fail line per stage with the
@@ -124,8 +126,9 @@ that does not meet its exit condition stops the pipeline.
 ```sh
 mkdir -p ../hygiene-out
 .venv/bin/python scripts/repo_hygiene.py audit --json ../hygiene-out/hygiene.json --md ../hygiene-out/hygiene.md
-.venv/bin/python scripts/repo_hygiene.py check claude/yo-9a1k5w HEAD
-.venv/bin/python scripts/frozen_inputs_check.py claude/yo-9a1k5w HEAD
+BASE=$(git merge-base origin/claude/yo-9a1k5w HEAD)
+.venv/bin/python scripts/repo_hygiene.py check "$BASE" HEAD
+.venv/bin/python scripts/frozen_inputs_check.py "$BASE" HEAD
 ```
 
 With Claude Code, ask for the stage by its subagent name, for example "use the repo-hygiene-auditor subagent".

@@ -35,6 +35,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -95,12 +96,32 @@ def workflow_refs(texts):
     return literal, sorted(globs)
 
 
-def lane_info(root, lane):
-    """{"prereg": bool, "text": lane docs and hash lists} for experiments/<lane>, read from the working tree."""
-    d = Path(root) / lane
-    files = [d / "FINDINGS.md", d / "PREREG.md", *d.rglob("*.sha256"), *(d / "results").glob("*hashes*.json")]
-    text = "\n".join(f.read_text(errors="replace") for f in files if f.is_file())
-    return {"prereg": (d / "PREREG.md").is_file(), "text": text}
+def _is_lane_doc(rel):
+    """True for the lane files whose text can make a path evidence: FINDINGS, PREREG, hash lists, results hashes."""
+    name = rel.rsplit("/", 1)[-1]
+    return (rel in ("FINDINGS.md", "PREREG.md") or name.endswith(".sha256")
+            or (rel.startswith("results/") and rel.count("/") == 1 and "hashes" in name and name.endswith(".json")))
+
+
+def lane_info(root, lane, ref=None):
+    """{"prereg": bool, "text": lane docs and hash lists} for experiments/<lane>.
+
+    Read from the working tree when ``ref`` is None (audit and hook mode), else from commit ``ref``, so a range check
+    judges the head it names even when another branch is checked out."""
+    if ref is None:
+        d = Path(root) / lane
+        files = [d / "FINDINGS.md", d / "PREREG.md", *d.rglob("*.sha256"), *(d / "results").glob("*hashes*.json")]
+        text = "\n".join(f.read_text(errors="replace") for f in files if f.is_file())
+        return {"prereg": (d / "PREREG.md").is_file(), "text": text}
+    listed = [p for p in git("ls-tree", "-r", "-z", "--name-only", ref, "--", lane, root=root).split("\0") if p]
+    rels = sorted(p[len(lane) + 1:] for p in listed if p.startswith(lane + "/"))
+    texts = []
+    for rel in rels:
+        if _is_lane_doc(rel):
+            r = subprocess.run(["git", "show", f"{ref}:{lane}/{rel}"], cwd=root, capture_output=True)
+            if r.returncode == 0:
+                texts.append(r.stdout.decode("utf-8", errors="replace"))
+    return {"prereg": "PREREG.md" in rels, "text": "\n".join(texts)}
 
 
 def context(frozen=None, append_only=(), workflow_texts=(), lanes=None, generated=GENERATED):
@@ -355,15 +376,33 @@ def allow_file(base=None, head=None, root=ROOT):
     return {line.split("#", 1)[0].strip() for line in r.stdout.splitlines()} - {""}
 
 
-def ignored(paths, root=ROOT):
-    """Paths .gitignore ignores (a path kept by a `!` line is not listed)."""
-    if not paths:
-        return set()
-    r = subprocess.run(["git", "check-ignore", "--no-index", "-z", "--stdin"], cwd=root, capture_output=True,
+def _check_ignore(paths, cwd):
+    r = subprocess.run(["git", "check-ignore", "--no-index", "-z", "--stdin"], cwd=cwd, capture_output=True,
                        text=True, input="\0".join(paths) + "\0")
     if r.returncode > 1:
         raise RuntimeError(r.stderr.strip())
     return {p for p in r.stdout.split("\0") if p}
+
+
+def ignored(paths, root=ROOT, ref=None):
+    """Paths .gitignore ignores (a path kept by a `!` line is not listed).
+
+    With ``ref`` the rules are every .gitignore file of commit ``ref``, evaluated in a scratch repository, so neither
+    the working tree's ignore files nor local excludes change the answer; without it the working tree decides."""
+    if not paths:
+        return set()
+    if ref is None:
+        return _check_ignore(paths, root)
+    files = [p for p in git("ls-tree", "-r", "-z", "--name-only", ref, root=root).split("\0")
+             if p == ".gitignore" or p.endswith("/.gitignore")]
+    with tempfile.TemporaryDirectory(prefix="hygiene-ignore-") as tmp:
+        subprocess.run(["git", "init", "-q", tmp], check=True, capture_output=True)
+        for p in files:
+            r = subprocess.run(["git", "show", f"{ref}:{p}"], cwd=root, capture_output=True, check=True)
+            dest = Path(tmp) / p
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(r.stdout)
+        return _check_ignore(paths, tmp)
 
 
 def judge(new, ignored_set, what, lane_ok, allow=(), max_bytes=10 * MIB, depth_limit=7):
@@ -392,14 +431,15 @@ def judge(new, ignored_set, what, lane_ok, allow=(), max_bytes=10 * MIB, depth_l
 
 def run_check(base=None, head=None, root=ROOT, what=None, allow=(), max_mib=10.0, depth_limit=7):
     new = added(base, head, root)
+    ref = None if base is None else (head or "HEAD")
     lanes = {}
 
     def lane_ok(p):
         lane = "/".join(p.split("/")[:2])
         if lane not in lanes:
-            lanes[lane] = lane_info(root, lane)
+            lanes[lane] = lane_info(root, lane, ref)
         return bool(lane_reasons(p, lanes))
-    return judge(new, ignored([p for p, _ in new], root), repo_tree.WHAT if what is None else what, lane_ok,
+    return judge(new, ignored([p for p, _ in new], root, ref), repo_tree.WHAT if what is None else what, lane_ok,
                  set(allow) | allow_file(base, head, root), int(max_mib * MIB), depth_limit)
 
 

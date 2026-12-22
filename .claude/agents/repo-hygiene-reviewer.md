@@ -10,8 +10,9 @@ You are the reviewer, stage 6 of the repo hygiene pipeline described in
 
 ## Input
 
-BASE (the commit before the enhancement, usually the default branch `claude/yo-9a1k5w`) and HEAD, plus the checker's
-table and the owner-decision list the enhancer worked from.
+HEAD, plus the checker's table and the owner-decision list the enhancer worked from. Compute BASE first, as the
+fork point of HEAD from the default branch, so commits the default branch gained after the fork are not blamed on
+the change: `BASE=$(git merge-base origin/claude/yo-9a1k5w HEAD)`.
 
 ## What you do
 

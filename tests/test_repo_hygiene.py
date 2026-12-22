@@ -255,6 +255,39 @@ class Check(unittest.TestCase):
         head = self.commit()
         self.assertEqual(self.check(base, head)[0], fails)
 
+    def test_range_reads_lane_evidence_from_the_head_not_the_checkout(self):
+        main = self.git("rev-parse", "--abbrev-ref", "HEAD").strip()
+        base = self.git("rev-parse", "HEAD").strip()
+        self.git("checkout", "-qb", "lane")
+        self.write("experiments/l/PREREG.md", "# PREREG\n")
+        self.write("experiments/l/results/big.bin", "n" * 5000)
+        self.write(h.ALLOW_FILE, "experiments/l/results/big.bin  # lane result\n")
+        head = self.commit()
+        self.assertEqual(self.check(base, head)[0], [])
+        self.git("checkout", "-q", main)              # the lane folder no longer exists on disk
+        self.assertFalse((self.root / "experiments/l/PREREG.md").exists())
+        self.assertEqual(self.check(base, head)[0], [])
+        self.assertEqual(h.lane_info(self.root, "experiments/l"), {"prereg": False, "text": ""})  # control: disk
+
+    def test_range_reads_gitignore_from_the_head_not_the_checkout(self):
+        main = self.git("rev-parse", "--abbrev-ref", "HEAD").strip()
+        base = self.git("rev-parse", "HEAD").strip()
+        self.git("checkout", "-qb", "ign")
+        self.write(".gitignore", "*.lock\n!keep.lock\n*.cache\n")
+        self.write("src/a.cache", "c")
+        self.git("add", ".gitignore")
+        self.git("add", "-f", "src/a.cache")
+        head = self.commit()
+        self.git("checkout", "-q", main)              # the checkout's .gitignore has no *.cache rule
+        self.write("src/b.lock", "x")                 # and an unrelated working-tree file must not matter
+        self.assertEqual(h.ignored(["src/a.cache"], self.root), set())          # control: the disk rules miss it
+        self.assertEqual(h.ignored(["src/a.cache", "src/keep.lock"], self.root, head), {"src/a.cache"})
+        fails, _ = self.check(base, head)
+        self.assertEqual(fails, ["ignored by .gitignore but added: src/a.cache (if it is evidence to keep, add a "
+                                 "`!src/a.cache` line)"])
+        self.write(".gitignore", "*.lock\n!keep.lock\n*.cache\n!src/a.cache\n")  # a disk-only keep line changes nothing
+        self.assertEqual(self.check(base, head)[0], fails)
+
 
 class Main(unittest.TestCase):
     def test_null_base_skips_and_env_allow_is_split(self):
