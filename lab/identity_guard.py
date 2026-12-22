@@ -19,7 +19,23 @@ Signals (all on traded days only):
   on dYdX after the POL migration). Its price is then matched against every other asset key's consensus; a match is
   the rename's new key;
 - rename: a Binance perp that stops while another Binance perp starts within RENAME_DAYS at the same price
-  (|log ratio| < RENAME_TOL) or at a power-of-ten ratio (a redenomination).
+  (|log ratio| < RENAME_TOL) or at a power-of-ten ratio (a redenomination);
+- handover: the same across asset keys, on the cross-venue consensus (median log price over venues): key A's last
+  traded day and key B's first are within HANDOVER_DAYS, and on their overlap days B's consensus equals A's (or a
+  power of ten of it) with daily-return correlation >= HANDOVER_CORR (MATIC -> POL, 2024-09);
+- volume_break: a step of at least VOL_STEP in the series' log volume against the other venues' median log volume
+  on the same asset key and day (medians of VOL_WIN observations each side, VOL_MIN of them finite), away from a gap
+  or price flag: a contract-size
+  change on a venue that counts volume in contracts, or another market under the same ticker;
+- listing (`listing_flags`, from contract metadata only): a venue listing date later than the series' first traded
+  day (`listed_late`: the symbol was reused or re-created), and a run of LIST_GAP_MONTHS or more whole months without
+  a bars file in the venue's archive listing between two months with one, while the panel shows no trade in the
+  missing months before the cut (`relisted`; a hole in the archive alone is not one). Listing months may lie after
+  the price cut: only file names and listing dates are read there, never prices or funding.
+
+Point in time: `flags(..., cut=CUT)` drops every price row dated on or after the cut before any statistic (the
+runner also filters at read time, so those rows are never loaded). Rows from 2026-10-01 on are reserved by R569 and
+other lanes.
 
 A flag is evidence for review, not a verdict. Timing: every statistic uses only the series' own days and the same
 days on other venues; the guard is a data audit, not a point-in-time feature, and must not feed a decision as is.
@@ -41,14 +57,22 @@ XV_WIN = 7                      # observations each side of a step
 XV_MIN = 3                      # of which at least this many must have another venue
 MULT_TOL = 0.15                 # |step - k ln 10| that reads as a power-of-ten multiplier change
 LEVEL_TOL = math.log(1.05)      # whole-life median |log ratio| above this on a guard-passed series is a flag
-VOL_BREAK = math.log(10)        # |log median volume after / before| that marks a volume regime break
+VOL_BREAK = math.log(10)        # |log median volume after / before| that marks a volume regime break across a gap
 VOL_WIN = 30
+VOL_STEP = math.log(100)        # step in log(volume / other venues' median volume) that is a volume_break
+VOL_MIN = 10                    # observations each side (of VOL_WIN) a volume step needs
 ORPHAN_DAYS = 30
 RENAME_DAYS = 7
 RENAME_TOL = math.log(1.03)
 RENAME_CORR = 0.95              # daily-return correlation over the overlap for a confirmed rename
 OVERLAP_MIN = 5
 MATCH_TOL = math.log(1.03)
+HANDOVER_DAYS = 14              # MATIC's last Binance perp day 2024-09-04, POL's first 2024-09-13
+HANDOVER_CORR = 0.9
+HANDOVER_NEW = 30               # key B must start at least this many days after key A
+LIST_GAP_MONTHS = 3
+LIST_LATE = 30                  # listing date this many days after the first traded day
+CUT = "2026-10-01"
 MATCH_MIN = 10
 FLAG_COLS = ("venue", "symbol", "asset", "kind", "flag", "day_from", "day_to", "gap_days", "other_days",
              "px_before", "px_after", "log_step", "pow10", "xv_before", "xv_after", "vol_step", "match", "evidence")
@@ -101,6 +125,7 @@ def prepare(bars):
     b["lv"] = np.log(vol.where(vol > 0))
     code = pd.factorize(b.asset.astype(str) + "|" + b.d.astype(str))[0]
     b["xv"] = b.lp - loo_median(code, b.lp.to_numpy())
+    b["xl"] = b.lv - loo_median(code, b.lv.to_numpy())
     return b.reset_index(drop=True)
 
 
@@ -120,6 +145,41 @@ def _row(g, kind, flag, i0, i1, **kw):
 
 def _asset_days(b):
     return {a: np.unique(g.d.to_numpy()) for a, g in b.groupby("asset", sort=False)}
+
+
+def _steps(x, bar, win=XV_WIN, min_obs=XV_MIN):
+    """(median before, median after, step, candidate) of x around each row: medians of the `win` observations
+    before the row and of the row and the win - 1 after it, each needing min_obs finite values."""
+    s = pd.Series(np.asarray(x, float))
+    cnt_b = s.notna().rolling(win, min_periods=1).sum().shift(1).to_numpy()
+    med_b = s.rolling(win, min_periods=min_obs).median().shift(1).to_numpy()
+    rev = s[::-1].reset_index(drop=True)
+    med_a = rev.rolling(win, min_periods=min_obs).median()[::-1].to_numpy()
+    cnt_a = rev.notna().rolling(win, min_periods=1).sum()[::-1].to_numpy()
+    step = med_a - med_b
+    cand = np.isfinite(step) & (np.abs(step) >= bar) & (cnt_b >= min_obs) & (cnt_a >= min_obs)
+    return med_b, med_a, step, cand
+
+
+def _peaks(cand, step, x=None):
+    """One row per run of consecutive candidate rows: the row of the largest one-day |change| of x in the run (the
+    break day), else of the largest |step|."""
+    out, i, n = [], 0, len(cand)
+    while i < n:
+        if not cand[i]:
+            i += 1
+            continue
+        j = i
+        while j + 1 < n and cand[j + 1]:
+            j += 1
+        k = i + int(np.argmax(np.abs(step[i:j + 1])))
+        if x is not None:
+            dx = np.abs(np.diff(np.asarray(x, float)[max(i - 1, 0):j + 1]))
+            if len(dx) and np.isfinite(dx).any():
+                k = max(i - 1, 0) + 1 + int(np.nanargmax(dx))
+        out.append(k)
+        i = j + 1
+    return out
 
 
 def series_flags(g, asset_days, kind=""):
@@ -160,30 +220,27 @@ def series_flags(g, asset_days, kind=""):
         out.append(_row(g, kind, flag, i - 1, i, gap_days=gd, other_days=other, px_before=math.exp(lp[i - 1]),
                         px_after=math.exp(lp[i]), log_step=step, pow10=pow10(step), xv_before=xb, xv_after=xa,
                         vol_step=vstep, evidence=why))
-    s = pd.Series(xv)
-    cnt_b = s.notna().rolling(XV_WIN, min_periods=1).sum().shift(1)
-    med_b = s.rolling(XV_WIN, min_periods=XV_MIN).median().shift(1)
-    rev = s[::-1].reset_index(drop=True)
-    med_a = rev.rolling(XV_WIN, min_periods=XV_MIN).median()[::-1].to_numpy()
-    cnt_a = rev.notna().rolling(XV_WIN, min_periods=1).sum()[::-1].to_numpy()
-    step = med_a - med_b.to_numpy()
-    cand = np.isfinite(step) & (np.abs(step) >= XV_STEP) & (cnt_b.to_numpy() >= XV_MIN) & (cnt_a >= XV_MIN)
-    i = 0
-    while i < n:
-        if not cand[i]:
-            i += 1
-            continue
-        j = i
-        while j + 1 < n and cand[j + 1]:
-            j += 1
-        k = i + int(np.argmax(np.abs(step[i:j + 1])))
+    med_b, med_a, step, cand = _steps(xv, XV_STEP)
+    price_rows = set(gap_rows)
+    for k in _peaks(cand, step, xv):
         if not any(abs(k - r) <= XV_WIN for r in gap_rows):
             p = pow10(step[k])
+            price_rows.add(k)
             out.append(_row(g, kind, "multiplier" if p else "xvenue_break", max(k - 1, 0), k, gap_days=0,
                             px_before=math.exp(lp[k - 1]) if k else math.nan, px_after=math.exp(lp[k]),
-                            log_step=float(step[k]), pow10=p, xv_before=float(med_b.iat[k]), xv_after=float(med_a[k]),
-                            evidence=f"median log price vs other venues {med_b.iat[k]:+.2f} -> {med_a[k]:+.2f}"))
-        i = j + 1
+                            log_step=float(step[k]), pow10=p, xv_before=float(med_b[k]), xv_after=float(med_a[k]),
+                            evidence=f"median log price vs other venues {med_b[k]:+.2f} -> {med_a[k]:+.2f}"))
+    xl = g["xl"].to_numpy() if "xl" in g else np.full(n, np.nan)
+    vb, va, vstep, vcand = _steps(xl, VOL_STEP, VOL_WIN, VOL_MIN)
+    for k in _peaks(vcand, vstep, xl):
+        if any(abs(k - r) <= VOL_WIN for r in price_rows):
+            continue                    # the price flag already covers it
+        out.append(_row(g, kind, "volume_break", max(k - 1, 0), k, gap_days=0,
+                        px_before=math.exp(lp[k - 1]) if k else math.nan, px_after=math.exp(lp[k]),
+                        log_step=float(xv[k] - xv[k - 1]) if k and np.isfinite(xv[k] - xv[k - 1]) else math.nan,
+                        pow10=pow10(float(vstep[k])), vol_step=float(vstep[k]),
+                        evidence=f"median log volume vs other venues {vb[k]:+.2f} -> {va[k]:+.2f} "
+                                 f"(x{math.exp(vstep[k]):.3g}); price level vs other venues unchanged"))
     lvl = _med(xv)
     if np.isfinite(lvl) and abs(lvl) > LEVEL_TOL and np.isfinite(xv).sum() >= MATCH_MIN:
         p = pow10(lvl)
@@ -271,8 +328,91 @@ def renames(b, venue="binance", end_day=None):
     return out
 
 
-def flags(bars, kinds=None):
-    """All flags for a daily bars frame (columns venue, symbol, asset, day, close_adj, volume; optional kind)."""
+def handovers(b):
+    """Asset keys whose consensus price is continued by another key that starts near its end (a rename), or at a
+    power of ten of it (a redenomination): one row per (old key, new key)."""
+    cons = b.groupby(["asset", "d"]).lp.median()
+    span = b.groupby("asset").d.agg(["min", "max"])
+    end = int(b.d.max())
+    out = []
+    keys = {a: s.droplevel("asset") for a, s in cons.groupby(level="asset")}
+    for a, (fa, la) in span.iterrows():
+        if la > end - HANDOVER_DAYS:
+            continue                    # still trading at the panel's end
+        cand = span[(span["min"] >= fa + HANDOVER_NEW) & (span["min"] >= la - 30)
+                    & (span["min"] <= la + HANDOVER_DAYS)].drop(a, errors="ignore")
+        for nb, (fb, lb) in cand.iterrows():
+            sa, sb = keys[a], keys[nb]
+            ov = sa.index.intersection(sb.index)
+            if len(ov) >= OVERLAP_MIN:
+                diff = (sb[ov] - sa[ov]).to_numpy()
+                r = float(np.median(diff))
+                ra, rb = np.diff(sa[ov].to_numpy()), np.diff(sb[ov].to_numpy())
+                corr = float(np.corrcoef(ra, rb)[0, 1]) if ra.std() > 0 and rb.std() > 0 else math.nan
+                ok = np.isfinite(corr) and corr >= HANDOVER_CORR
+            else:
+                r, corr = float(sb.iloc[0] - sa.iloc[-1]), math.nan
+                ok = fb - la <= HANDOVER_DAYS and len(ov) == 0 and abs(r) < RENAME_TOL    # same price only
+            k = int(round(r / LN10))
+            if not ok or abs(r - k * LN10) >= RENAME_TOL:
+                continue
+            flag = ("rename" if k == 0 else "redenom") if len(ov) >= OVERLAP_MIN else "rename_candidate"
+            day = lambda x: str(pd.Timestamp(int(x) * DAY, unit="ms").date())
+            out.append(dict(venue="*", symbol=a, asset=a, kind="", flag=flag, day_from=day(la), day_to=day(fb),
+                            gap_days=int(fb - la), log_step=r, pow10=k, match=nb,
+                            evidence=f"{a} last traded {day(la)} on any venue, {nb} first {day(fb)}; consensus log "
+                                     f"ratio {r:+.3f}" + (f" on {len(ov)} overlap days, return corr {corr:.2f}"
+                                                          if len(ov) >= OVERLAP_MIN else "")))
+    return out
+
+
+def month_runs(months, min_gap=LIST_GAP_MONTHS):
+    """[(last month before, first month after, missing months)] for runs of min_gap or more whole months missing from
+    a sorted list of 'YYYY-MM' strings."""
+    idx = sorted({int(m[:4]) * 12 + int(m[5:7]) - 1 for m in months})
+    fmt = lambda i: f"{i // 12:04d}-{i % 12 + 1:02d}"
+    return [(fmt(x), fmt(y), y - x - 1) for x, y in zip(idx, idx[1:]) if y - x - 1 >= min_gap]
+
+
+def listing_flags(meta, traded, cut=CUT):
+    """Flags from contract metadata only. meta: rows venue, symbol, asset, listed_ms (or NaN) and months (an iterable
+    of 'YYYY-MM' with a bars file in the venue's archive listing); traded: {(venue, symbol): sorted traded epoch days
+    before the cut} (an int is read as the first traded day). Months after the cut are read as listing dates, never
+    as prices."""
+    out = []
+    cut_m = cut[:7]
+    cut_d = pd.Timestamp(cut, tz="UTC").value // 10**6 // DAY
+    day = lambda ms: str(pd.Timestamp(int(ms), unit="ms").date())
+    mday = lambda m: pd.Timestamp(f"{m}-01", tz="UTC").value // 10**6 // DAY
+    for r in meta.itertuples():
+        base = dict(venue=r.venue, symbol=r.symbol, asset=r.asset, kind="")
+        td = traded.get((r.venue, r.symbol))
+        td = None if td is None else np.atleast_1d(np.asarray(td, np.int64))
+        ft = int(td[0]) if td is not None and len(td) else None
+        lst = getattr(r, "listed_ms", math.nan)
+        if ft is not None and lst is not None and np.isfinite(lst) and lst / DAY - ft >= LIST_LATE:
+            out.append(dict(base, flag="listed_late", day_from=day(ft * DAY), day_to=day(lst),
+                            gap_days=int(lst / DAY - ft),
+                            evidence=f"venue listing date {day(lst)} is {int(lst / DAY - ft)} days after the first "
+                                     f"traded day {day(ft * DAY)}: the contract under this symbol was listed again"))
+        for a, b2, gap in month_runs(list(getattr(r, "months", ()) or ())):
+            lo = mday(f"{int(a[:4]) + (a[5:] == '12'):04d}-{int(a[5:]) % 12 + 1:02d}")
+            hi = min(mday(b2), cut_d)
+            if td is not None and ((td >= lo) & (td < hi)).any():
+                continue                    # the panel traded in the missing months: a hole in the archive listing
+            after = b2 >= cut_m
+            out.append(dict(base, flag="relisted", day_from=f"{a}-01", day_to=f"{b2}-01", gap_days=int(gap),
+                            evidence=f"archive has bars files to {a}, none for {gap} months, then from {b2}"
+                                     + (" (after the price cut: listing months only, prices not read)" if after
+                                        else "")))
+    return out
+
+
+def flags(bars, kinds=None, cut=None, meta=None):
+    """All flags for a daily bars frame (columns venue, symbol, asset, day, close_adj, volume; optional kind). With
+    `cut` ('YYYY-MM-DD'), rows dated on or after it are dropped first; `meta` adds the listing flags."""
+    if cut is not None:
+        bars = bars[bars.day.astype("int64") < pd.Timestamp(cut, tz="UTC").value // 10**6]
     b = prepare(bars)
     ad = _asset_days(b)
     kinds = kinds if kinds is not None else (b.groupby(["venue", "symbol"]).kind.first().to_dict() if "kind" in b
@@ -282,6 +422,10 @@ def flags(bars, kinds=None):
         rows += series_flags(g.reset_index(drop=True), ad, kinds.get((v, s), ""))
     rows += orphans(b, int(b.d.max()))
     rows += renames(b)
+    rows += handovers(b)
+    if meta is not None:
+        traded = {k: g.to_numpy() for k, g in b.groupby(["venue", "symbol"]).d}
+        rows += listing_flags(meta, traded, cut or CUT)
     f = pd.DataFrame(rows, columns=list(FLAG_COLS))
     if len(f):
         f["kind"] = [kinds.get((v, s), k) for v, s, k in zip(f.venue, f.symbol, f.kind)]
