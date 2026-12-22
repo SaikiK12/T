@@ -7,7 +7,7 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (77)
+## Fetch: download archives and public history (78)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
 - [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
@@ -30,6 +30,7 @@ line is the first line of the script's own docstring.
 - [`fetch_defi_yields.py`](fetch_defi_yields.py): DefiLlama daily yield history for a rule-defined set of blue-chip USD stablecoin lending pools, their peg prices, and the 3-month T-bill (lane d_defi_yield_v1, R752: stablecoin lending against ...
 - [`fetch_deribit_atm_windows.py`](fetch_deribit_atm_windows.py): Raw Deribit trades of the two at-the-money legs R410 (vrpexec_v1) trades each Friday: for every Friday D of 2021-01-01..2026-09-18 and BTC/ETH, the call and the put of the strike ...
 - [`fetch_deribit_daily_windows.py`](fetch_deribit_daily_windows.py): Every Deribit BTC and ETH option trade in a fixed daily window, 07:00-11:00 UTC, kept whole (one row per trade).
+- [`fetch_deribit_delivery.py`](fetch_deribit_delivery.py): Deribit's published daily delivery (settlement) prices for btc_usd and eth_usd (public/get_delivery_prices).
 - [`fetch_deribit_h1.py`](fetch_deribit_h1.py): R519 fix: Deribit hourly candles for the perps in data/deribit_perps, so that daily closes sit at 00:00 UTC like Hyperliquid's (Deribit's 1D bars run 08:00 to 08:00 UTC).
 - [`fetch_deribit_perp_trades.py`](fetch_deribit_perp_trades.py): Inputs for R522 dmake_v1: every trade of Deribit's linear USDC perps created 2026-08-01..10-31 whose base is on Hyperliquid, from each instrument's creation to --end.
 - [`fetch_deribit_perps.py`](fetch_deribit_perps.py): Inputs for R519 deribitgap_v1: Deribit's linear USDC perpetuals, funding history and daily candles.
@@ -174,7 +175,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (276)
+## Run: one lane's frozen measurement (277)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -236,6 +237,7 @@ line is the first line of the script's own docstring.
 - [`run_d_defi_yield.py`](run_d_defi_yield.py): R752 d_defi_yield_v1: does holding blue-chip USD stablecoin lending (Aave v3, Compound v3, Sky/Spark savings, Morpho vaults, Fluid on Ethereum, Arbitrum and Base), passively or by a weekly ...
 - [`run_d_event_vol.py`](run_d_event_vol.py): R751 d_event_vol_v1: is the Deribit one-day at-the-money straddle mispriced on days that hold a scheduled US CPI, payrolls or FOMC release, against its realized move and against matched non-event ...
 - [`run_d_macro_release.py`](run_d_macro_release.py): R750 d_macro_release_v1: after a scheduled US CPI, payrolls or FOMC release, does the first 15-minute move of BTC, ETH and SOL perps continue or reverse over the next 4 hours, net of Binance taker ...
+- [`run_d_weekday_vol.py`](run_d_weekday_vol.py): R755 d_weekday_vol_v1: repriced at the cost R751 measured (about 8 bp BTC, 10 bp ETH a straddle), does the Deribit one-day at-the-money straddle pay on O3b's two weekdays: sold on Saturday (T1, ...
 - [`run_dated_carry.py`](run_dated_carry.py): R327 finite current-quote dated carry diagnosis; no executable-profit claim.
 - [`run_dated_carry_v2.py`](run_dated_carry_v2.py): R328 exact-ratio compatibility driver; frozen R327 failure/raw remain intact.
 - [`run_daylimit.py`](run_daylimit.py): daylimit_v1 (R208): daily loss and profit limits on the flow slice books, as set out in experiments/daylimit_v1/PREREG.md.

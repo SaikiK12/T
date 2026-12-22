@@ -33,6 +33,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`daily`](daily.py): Daily point-in-time panel: one row per (day, Binance USD-M perp) with what every source the lab holds had said about that coin by 00:00 UTC of that day, plus one row per day of market-wide series.
 - [`data`](data.py): Binance public-archive fetcher (data.binance.vision).
 - [`dated_carry`](dated_carry.py): Source-bound inverse dated-future entry and conditional terminal conversion.
+- [`dated_symbols`](dated_symbols.py): Binance dated-futures names to (base, quote, expiry): the quote parse of scripts/fetch_dated_futures.py, fixed.
 - [`dependent_null`](dependent_null.py): Finite dependent-mean controls and Monte Carlo tolerance calibration.
 - [`depth_replay`](depth_replay.py): R314 paired-depth replay with a same-state top-level capacity control.
 - [`deribit`](deribit.py): Deribit public clients for forward carry lanes: linear USDC perpetuals (API v2, no key).
@@ -71,6 +72,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`level_probability`](level_probability.py): Causal close-level probabilities and common-capital research accounting.
 - [`lighter_depth_state`](lighter_depth_state.py): Fail-closed Lighter full-depth assembly, separate from executable freshness.
 - [`lighter_trade_contract`](lighter_trade_contract.py): Recorded Lighter maker/taker role qualification through signed base-position identities.
+- [`liquidation`](liquidation.py): Venue-documented liquidation arithmetic (Binance USD-M, Hyperliquid), for checking the lab's leverage code.
 - [`live`](live.py): Public live data from Binance USD-M futures, for paper trading only: no keys, no orders, nothing private.
 - [`locked_carry`](locked_carry.py): Fee-aware fixed-quantity inverse carry, with conditional terminal bounds.
 - [`m090_capture`](m090_capture.py): Bounded, durable M090 content capture; never qualifies a forecast clock.
@@ -133,3 +135,4 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`websearch`](websearch.py): Append-only web search ledger (registry/web_searches.csv): validate, append, and look up prior searches.
 - [`xfund`](xfund.py): Cross-venue funding carry books (R275's rule) one day at a time, for forward paper.
 - [`xfund_v2`](xfund_v2.py): Venue-neutral carry books (M468): R275's rule with the three accounting fixes of the 2026-11-04 audit.
+- [`xfund_v3`](xfund_v3.py): Venue-neutral carry books, v3: lab.xfund_v2 with the reused-ticker fix of the Track A review.
