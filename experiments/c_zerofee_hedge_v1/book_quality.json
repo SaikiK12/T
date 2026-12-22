@@ -1,0 +1,418 @@
+{
+ "impl_draft_sha12": "f95305e4048c",
+ "usable_hours": 4.0481,
+ "quality": {
+  "lighter_parse": {
+   "snapshots": 154,
+   "updates": 939692,
+   "nonce_breaks": 0,
+   "states": 939846,
+   "crossed_states": 0,
+   "empty_states": 0,
+   "desync_states": 0,
+   "trades": 31418,
+   "dup_trades": 8,
+   "sessions": 14
+  },
+  "per_symbol": {
+   "lighter:1000PEPE": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 26,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1349,
+    "states": 26117,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 19794,
+     "by_nonce_n": 19682,
+     "by_nonce_equal": 11098,
+     "by_time_n": 19677,
+     "by_time_equal": 10618
+    }
+   },
+   "lighter:ARB": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 45184,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 31684,
+     "by_nonce_n": 31684,
+     "by_nonce_equal": 11140,
+     "by_time_n": 31684,
+     "by_time_equal": 10756
+    }
+   },
+   "lighter:AVAX": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 3,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1372,
+    "states": 46230,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 49158,
+     "by_nonce_n": 49132,
+     "by_nonce_equal": 3023,
+     "by_time_n": 49130,
+     "by_time_equal": 1916
+    }
+   },
+   "lighter:DOGE": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 61770,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 29074,
+     "by_nonce_n": 29074,
+     "by_nonce_equal": 5741,
+     "by_time_n": 29074,
+     "by_time_equal": 4899
+    }
+   },
+   "lighter:LINK": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 1,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1374,
+    "states": 89695,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 147782,
+     "by_nonce_n": 147782,
+     "by_nonce_equal": 3669,
+     "by_time_n": 147782,
+     "by_time_equal": 1035
+    }
+   },
+   "lighter:LIT": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 101295,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 85381,
+     "by_nonce_n": 85381,
+     "by_nonce_equal": 32602,
+     "by_time_n": 85381,
+     "by_time_equal": 31461
+    }
+   },
+   "lighter:OP": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 21490,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 13450,
+     "by_nonce_n": 13447,
+     "by_nonce_equal": 4789,
+     "by_time_n": 13447,
+     "by_time_equal": 4547
+    }
+   },
+   "lighter:SOL": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 225238,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 331193,
+     "by_nonce_n": 331193,
+     "by_nonce_equal": 126406,
+     "by_time_n": 331193,
+     "by_time_equal": 117058
+    }
+   },
+   "lighter:TQQQ": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 37256,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 38953,
+     "by_nonce_n": 38949,
+     "by_nonce_equal": 2525,
+     "by_time_n": 38948,
+     "by_time_equal": 1874
+    }
+   },
+   "lighter:VVV": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 114723,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 86718,
+     "by_nonce_n": 86718,
+     "by_nonce_equal": 19237,
+     "by_time_n": 86718,
+     "by_time_equal": 18508
+    }
+   },
+   "lighter:XRP": {
+    "grid_times": 1375,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1375,
+    "states": 170848,
+    "crossed_states": 0,
+    "ticker": {
+     "ticker_msgs": 220049,
+     "by_nonce_n": 220049,
+     "by_nonce_equal": 48412,
+     "by_time_n": 220049,
+     "by_time_equal": 44605
+    }
+   },
+   "mexc:ARB_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 10111,
+    "crossed_states": 0
+   },
+   "mexc:AVAX_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 8018,
+    "crossed_states": 0
+   },
+   "mexc:DOGE_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 10528,
+    "crossed_states": 0
+   },
+   "mexc:JELLYJELLY_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 8315,
+    "crossed_states": 0
+   },
+   "mexc:KAS_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 8483,
+    "crossed_states": 0
+   },
+   "mexc:LINK_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 10070,
+    "crossed_states": 0
+   },
+   "mexc:LIT_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 9097,
+    "crossed_states": 0
+   },
+   "mexc:OP_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 9246,
+    "crossed_states": 0
+   },
+   "mexc:PEPE_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 10791,
+    "crossed_states": 0
+   },
+   "mexc:POWER_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 16237,
+    "crossed_states": 0
+   },
+   "mexc:SOL_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 16757,
+    "crossed_states": 0
+   },
+   "mexc:TQQQ_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 6812,
+    "crossed_states": 0
+   },
+   "mexc:VVV_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 9735,
+    "crossed_states": 0
+   },
+   "mexc:XRP_USDT": {
+    "grid_times": 1368,
+    "no_state": 0,
+    "stale": 0,
+    "crossed": 0,
+    "desync": 0,
+    "empty": 0,
+    "ok": 1368,
+    "states": 13607,
+    "crossed_states": 0
+   }
+  },
+  "lighter": {
+   "grid_times": 15125,
+   "no_state": 0,
+   "stale": 30,
+   "crossed": 0,
+   "desync": 0,
+   "empty": 0,
+   "ok": 15095
+  },
+  "mexc": {
+   "grid_times": 19152,
+   "no_state": 0,
+   "stale": 0,
+   "crossed": 0,
+   "desync": 0,
+   "empty": 0,
+   "ok": 19152
+  }
+ },
+ "scale_check": {
+  "lighter:1000PEPE": 0.99991,
+  "lighter:ARB": 0.99971,
+  "lighter:AVAX": 0.99985,
+  "lighter:DOGE": 0.9998,
+  "lighter:LINK": 1.00011,
+  "lighter:LIT": 1.0005,
+  "lighter:OP": 0.99932,
+  "lighter:SOL": 1.00008,
+  "lighter:TQQQ": 0.99871,
+  "lighter:VVV": 0.99987,
+  "lighter:XRP": 0.99992,
+  "mexc:ARB_USDT": 1.0,
+  "mexc:AVAX_USDT": 1.0,
+  "mexc:DOGE_USDT": 1.0,
+  "mexc:JELLYJELLY_USDT": 1.0,
+  "mexc:KAS_USDT": 1.0,
+  "mexc:LINK_USDT": 1.0,
+  "mexc:LIT_USDT": 1.0,
+  "mexc:OP_USDT": 1.0,
+  "mexc:PEPE_USDT": 1.0,
+  "mexc:POWER_USDT": 1.0,
+  "mexc:SOL_USDT": 1.0,
+  "mexc:TQQQ_USDT": 1.0,
+  "mexc:VVV_USDT": 1.0,
+  "mexc:XRP_USDT": 1.0
+ },
+ "written_utc": "2026-12-22T12:21:54Z"
+}

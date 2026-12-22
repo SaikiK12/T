@@ -1,0 +1,19 @@
+{
+ "lane": "R702 c_zerofee_hedge_v1",
+ "note": "Tracked, not frozen. The recording plan fixed after the R702 PREREG freeze (commit 09570f507, PREREG sha256 a45fdf29dedb9b8d987c9b445e9f6ebb0897e7dba8e0b8ed9b7c141a5b568cd2) and before the first chunk. Background processes do not survive on this host, so the recording is consecutive foreground chunks; each chunk is a new process with its own <HH>-<pid>.jsonl.gz files, logged in data/c_live/chunks.csv (start/end) and data/c_live/sessions.csv (every connection). Gaps between chunks are excluded from fills and markouts by the PREREG's coverage rule.",
+ "frozen_after_commit": "09570f507a073045ae5f62b143fa0d36061ab3ef",
+ "planned_start_utc": "2026-12-21T20:20:00Z",
+ "symbols_binance_um": ["SOLUSDT", "DOGEUSDT", "XRPUSDT", "LINKUSDT", "AVAXUSDT", "ARBUSDT", "OPUSDT", "1000PEPEUSDT",
+                        "VVVUSDT", "TQQQUSDT", "POWERUSDT", "LITUSDT", "JELLYJELLYUSDT", "KASUSDT"],
+ "symbol_rule": "docs/provenance/c_r702_universe.json",
+ "venues": ["binance_um", "mexc", "lighter", "hyperliquid"],
+ "venue_names": "scripts/c_record_live.py venue_names(): MEXC drops the 1000 prefix (PEPE_USDT); Hyperliquid kPEPE; Lighter and Hyperliquid subscribe only to coins they list at start (snapshot: Lighter 11, Hyperliquid 11, MEXC 14, Binance 14)",
+ "out": "data/c_live/",
+ "chunk_command": "timeout 1140 .venv/bin/python scripts/c_record_live.py --venues binance_um,mexc,lighter,hyperliquid --symbols SOLUSDT,DOGEUSDT,XRPUSDT,LINKUSDT,AVAXUSDT,ARBUSDT,OPUSDT,1000PEPEUSDT,VVVUSDT,TQQQUSDT,POWERUSDT,LITUSDT,JELLYJELLYUSDT,KASUSDT --out data/c_live/",
+ "chunk_max_minutes": 19,
+ "target_recorded_hours": 4.0,
+ "hard_stop_hours": 6.0,
+ "hours_counted_as": "sum over chunks of (end - start) from data/c_live/chunks.csv; the R702 split uses usable seconds (every needed stream connected per sessions.csv)",
+ "after_recording": "write docs/provenance/c_live.json (every file under data/c_live with bytes and sha256, status ok) before any R702 statistic; then lock and commit the implementation (scripts/c_run_zerofee.py lock-impl)",
+ "chunks_done_by": {"FEAT-002": "the first chunk only", "FEAT-006": "the remaining chunks"}
+}

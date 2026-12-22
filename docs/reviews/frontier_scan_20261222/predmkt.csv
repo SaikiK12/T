@@ -1,0 +1,9 @@
+venue,class,events,with_quotes,edge_pos,edge_pos_ge_1c,median_edge_pos,max_edge,median_days_pos
+kalshi,buy all NO (exclusive set: valid),6827,6618,0,0,,-0.0066,
+kalshi,"buy all YES, any set (exhaustiveness unverified)",6827,6818,71,37,0.0113,0.7605,1051.6
+kalshi,"buy all YES, sum of YES bids >= 0.95",3520,3519,12,1,0.0051,0.017,1051.6
+polymarket,"buy all NO, bid proxy (valid)",416,236,0,0,,-0.0017,
+polymarket,"buy all YES, any set (exhaustiveness unverified)",416,407,17,13,0.0623,0.9024,316.1
+polymarket,"buy all YES, not augmented and sum of YES bids >= 0.95",19,19,0,0,,-0.0067,
+polymarket,"CLOB top of book, buy all YES (24 events booked)",24,24,17,13,0.0443,0.8836,316.1
+polymarket,"CLOB top of book, buy all NO (24 events booked)",18,18,0,0,,-0.0093,

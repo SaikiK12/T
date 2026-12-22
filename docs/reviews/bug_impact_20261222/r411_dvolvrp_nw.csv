@@ -1,0 +1,5 @@
+round,lane,series,n,h,mean,t_old,t_new,t_bound
+R411,dvolvrp_v1,BTC gap,1897,30,8.1483,5.4955,4.5572,4.5243
+R411,dvolvrp_v1,BTC varswap,1897,30,6.1617,4.3973,3.6807,3.6202
+R411,dvolvrp_v1,ETH gap,1927,30,5.5362,2.5868,2.1283,2.1296
+R411,dvolvrp_v1,ETH varswap,1927,30,2.9027,1.2710,1.0526,1.0464

@@ -1,0 +1,7 @@
+case,assets,what,series,flags,flag_list,caught
+NU,NUUSDT,NuCypher (merged into Threshold 2022) then Nu Holdings stock perps under the same ticker,3,3,binance|NUUSDT:relisted@2022-02-01; binance_spot|NUUSDT:jump@2021-10-14; gate|NU_USDT:relisted@2022-02-01,True
+LUNA -> LUNA2,LUNAUSDT;LUNA2USDT,"Terra classic, then Terra 2.0 under LUNA on most venues; Kraken spot LUNA stays classic (LUNC)",10,4,binance|LUNAUSDT:volume_break@2021-02-10; binance_spot|LUNAUSDT:reuse@2022-05-13; gate|LUNA_USDT:reuse@2022-05-26; kraken_spot|LUNAUSD:level@2024-12-31,True
+MATIC -> POL,MATICUSDT;POLUSDT,1:1 migration 2024-09; dYdX kept MATIC-USD,21,4,*|MATICUSDT:rename@2024-09-10; binance|MATICUSDT:volume_break@2021-03-10; binance_spot|MATICUSDT:volume_break@2021-03-10; gate|MATIC_USDT:volume_break@2021-04-16,True
+1000PEPE,1000PEPEUSDT,"venue units PEPE (x1000), kPEPE and 1000PEPE (x1)",17,2,hyperliquid|kPEPE:volume_break@2023-06-12; kraken|PF_PEPEUSD:volume_break@2023-06-12,True
+1000SHIB,1000SHIBUSDT,"venue units SHIB (x1000), kSHIB and 1000SHIB (x1)",16,0,,False
+1000BONK,1000BONKUSDT,"venue units BONK (x1000), kBONK and 1000BONK (x1)",15,2,binance|1000BONKUSDT:volume_break@2023-12-20; hyperliquid|kBONK:volume_break@2023-12-14,True

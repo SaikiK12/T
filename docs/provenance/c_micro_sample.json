@@ -1,0 +1,136 @@
+{
+ "track": "C (microstructure)",
+ "fixed_utc": "2026-12-21T18:09:06Z",
+ "rule": "fixed before any download or analysis; random.Random(700).sample over the calendar days of each window, discovery drawn first, then validation; symbols missing on a date are recorded and dropped, never substituted",
+ "seed": 700,
+ "binance_um_symbols": [
+  "SOLUSDT",
+  "DOGEUSDT",
+  "XRPUSDT",
+  "LINKUSDT",
+  "AVAXUSDT",
+  "ARBUSDT",
+  "OPUSDT",
+  "1000PEPEUSDT"
+ ],
+ "d1_discovery_days": [
+  "2023-07-13",
+  "2023-07-20",
+  "2023-07-26",
+  "2023-08-22",
+  "2023-09-23",
+  "2023-10-14",
+  "2023-11-05",
+  "2023-11-27",
+  "2023-12-20",
+  "2023-12-31"
+ ],
+ "d1_validation_days": [
+  "2024-01-01",
+  "2024-01-12",
+  "2024-01-21",
+  "2024-01-31",
+  "2024-02-12",
+  "2024-03-11",
+  "2024-03-16",
+  "2024-03-18"
+ ],
+ "tardis_fom": {
+  "holdout_binance_days": [
+   "2025-07-01",
+   "2025-08-01",
+   "2025-09-01",
+   "2025-10-01",
+   "2025-11-01",
+   "2025-12-01",
+   "2026-01-01",
+   "2026-02-01",
+   "2026-03-01",
+   "2026-04-01",
+   "2026-05-01",
+   "2026-06-01",
+   "2026-07-01",
+   "2026-08-01",
+   "2026-09-01",
+   "2026-10-01",
+   "2026-11-01",
+   "2026-12-01"
+  ],
+  "leadlag_discovery_days": [
+   "2023-06-01",
+   "2023-07-01",
+   "2023-08-01",
+   "2023-09-01",
+   "2023-10-01",
+   "2023-11-01",
+   "2023-12-01"
+  ],
+  "leadlag_validation_days": [
+   "2024-01-01",
+   "2024-02-01",
+   "2024-03-01",
+   "2024-04-01",
+   "2024-05-01",
+   "2024-06-01",
+   "2024-07-01",
+   "2024-08-01",
+   "2024-09-01",
+   "2024-10-01",
+   "2024-11-01",
+   "2024-12-01",
+   "2025-01-01",
+   "2025-02-01",
+   "2025-03-01",
+   "2025-04-01",
+   "2025-05-01",
+   "2025-06-01"
+  ],
+  "leadlag_holdout_days": [
+   "2025-07-01",
+   "2025-08-01",
+   "2025-09-01",
+   "2025-10-01",
+   "2025-11-01",
+   "2025-12-01",
+   "2026-01-01",
+   "2026-02-01",
+   "2026-03-01",
+   "2026-04-01",
+   "2026-05-01",
+   "2026-06-01",
+   "2026-07-01",
+   "2026-08-01",
+   "2026-09-01",
+   "2026-10-01",
+   "2026-11-01",
+   "2026-12-01"
+  ],
+  "leadlag_coins": [
+   "SOL",
+   "DOGE",
+   "XRP",
+   "LINK"
+  ],
+  "leadlag_venues": {
+   "binance-futures": "{C}USDT",
+   "bybit": "{C}USDT",
+   "okex-swap": "{C}-USDT-SWAP",
+   "hyperliquid": "{C}"
+  },
+  "leadlag_optional": "deribit BTC-PERPETUAL vs binance-futures BTCUSDT quotes, only if size permits",
+  "queue_calibration": {
+   "symbols": [
+    "SOLUSDT",
+    "DOGEUSDT"
+   ],
+   "days": [
+    "2024-02-01",
+    "2024-03-01"
+   ],
+   "types": [
+    "incremental_book_L2",
+    "trades"
+   ]
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "folder": "data/identity_guard_20261222",
+ "source": "derived, no network: lab.identity_guard over Track A's daily bars (data/allvenue_funding/panel_bars_daily.parquet, read-only) and its panel_identity_guard.csv; trade overlap from experiments/a_wfcarry_v1 and a_cashbasis_v1 results/pairs.csv",
+ "script": "scripts/run_identity_guard.py",
+ "module": "lab/identity_guard.py",
+ "module_sha256": "1d8193b478dc027272cb7de3952da4b1a280a3c0ab4781b21c47af14bff2a792",
+ "script_sha256": "1672384cdf27a78bf1b390947fcd791c2a5acae1e095b4ae3569d6d0340ac5ee",
+ "commit_at_run": "c392e6b085e0cc0ffde8dbd85f2100d09b2bfb59",
+ "recorded_utc": "2026-12-22T13:32:08Z",
+ "inputs": [
+  {
+   "path": "data/allvenue_funding/panel_bars_daily.parquet",
+   "sha256": "4c0c76f61c78d6b91bc8f0927af4441f7016ce723e728b87eec85083526c9540",
+   "bytes": 154488631
+  },
+  {
+   "path": "data/allvenue_funding/panel_identity_guard.csv",
+   "sha256": "3319cb2d307cadf2bec761d66a62e0fd5361108d83cf8475811d119db5f1c37c",
+   "bytes": 441340
+  },
+  {
+   "path": "data/allvenue_funding/gate/listing.json",
+   "sha256": "da832b0682c160f1dc623887daa65db3c008250fcf8ee2f39fb9a0112cde0b7f",
+   "bytes": 4719648
+  },
+  {
+   "path": "data/allvenue_funding/kraken/contracts.csv",
+   "sha256": "5bcbc499f074264ed4576aa7eb998f2d24e5750f720f338e0f675d8284cfccb2",
+   "bytes": 11130
+  },
+  {
+   "path": "data/allvenue_funding/kucoin/contracts.csv",
+   "sha256": "81c7b73afd1e61c6b98d0dafd1e3502cc9bc1201d4e38fd658220c31b64e3aa2",
+   "bytes": 34396
+  },
+  {
+   "path": "experiments/a_wfcarry_v1/results/pairs.csv",
+   "sha256": "07e886dcfff388dc1d630d4a569649dec2e267cf2454f3691f4172ad145f049c",
+   "bytes": 2025772
+  },
+  {
+   "path": "experiments/a_cashbasis_v1/results/pairs.csv",
+   "sha256": "855e9bd82e9c8f69955671f61515f7d0bbbce41d57497e8ca76f2be1e1b2fcca",
+   "bytes": 502203
+  }
+ ],
+ "input_provenance": "docs/provenance/allvenue_funding.json (combined_sha256 7c16c793...); listing metadata from data/allvenue_funding/gate/listing.json, binance*/raw file names, kraken and kucoin contracts.csv",
+ "params": {
+  "GAP_MIN": 5,
+  "GAP_LONG": 30,
+  "JUMP_GAP": 1.0986122886681098,
+  "JUMP_DAY": 1.3862943611198906,
+  "XV_STEP": 0.4054651081081644,
+  "XV_WIN": 7,
+  "XV_MIN": 3,
+  "MULT_TOL": 0.15,
+  "LEVEL_TOL": 0.04879016416943205,
+  "VOL_BREAK": 2.302585092994046,
+  "VOL_WIN": 30,
+  "ORPHAN_DAYS": 30,
+  "RENAME_DAYS": 7,
+  "RENAME_TOL": 0.02955880224154443,
+  "RENAME_CORR": 0.95,
+  "OVERLAP_MIN": 5,
+  "MATCH_TOL": 0.02955880224154443,
+  "MATCH_MIN": 10,
+  "HANDOVER_DAYS": 14,
+  "HANDOVER_CORR": 0.9,
+  "HANDOVER_NEW": 30,
+  "LIST_GAP_MONTHS": 3,
+  "LIST_LATE": 30,
+  "VOL_STEP": 4.605170185988092,
+  "VOL_MIN": 10
+ },
+ "window": [
+  "2021-01-01",
+  "2026-10-01"
+ ],
+ "sealed": [
+  "2026-09-01",
+  "2026-12-01"
+ ],
+ "cut": "2026-10-01",
+ "point_in_time": "price and funding rows dated >= cut never read (pyarrow filter day < cut at read time); listing months (archive file names) and contracts.csv listing dates may be later; R600/R601 trades used only when entered and exited before the cut",
+ "counts": {
+  "series": 7258,
+  "flags": 1195,
+  "by_flag": {
+   "relist": 687,
+   "volume_break": 211,
+   "orphan": 79,
+   "reuse": 47,
+   "relisted": 43,
+   "xvenue_break": 40,
+   "jump": 28,
+   "level": 22,
+   "rename_candidate": 20,
+   "multiplier": 11,
+   "redenom": 5,
+   "rename": 2
+  },
+  "in_track_a_identity_flags": 389
+ },
+ "files": [
+  {
+   "path": "data/identity_guard_20261222/flags.csv",
+   "bytes": 458588,
+   "sha256": "a4c1d747649b997fcb3eb43d0a29ad9cf0adcf5386877550242e53fb59179607"
+  },
+  {
+   "path": "data/identity_guard_20261222/known_cases.csv",
+   "bytes": 1226,
+   "sha256": "f52a54be74a64fd7e435e467a981ed3489122fd26955316cabdd2f87b6d55287"
+  },
+  {
+   "path": "data/identity_guard_20261222/lanes.csv",
+   "bytes": 125766,
+   "sha256": "f7bf34114f2aea92e52483059d7bff1db0c68cb59eb26d1c0acfcd01c51ee288"
+  },
+  {
+   "path": "data/identity_guard_20261222/multiplier_check.csv",
+   "bytes": 2586,
+   "sha256": "b905377a4404f6967da0363839002bd7d565b08dcb0e2898c5410e8091642c87"
+  },
+  {
+   "path": "data/identity_guard_20261222/series.csv",
+   "bytes": 472660,
+   "sha256": "5339497d332e3934d70ed1f28ac889f72dfab16316a3d1043220ca5866a150e3"
+  }
+ ],
+ "seconds": 112.1
+}

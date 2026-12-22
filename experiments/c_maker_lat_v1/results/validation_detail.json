@@ -1,0 +1,591 @@
+{
+ "symbol_days": [
+  {
+   "day": "2024-01-01",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.748,
+   "book_rows": 1256084,
+   "trades": 148763,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.613,
+   "book_rows": 3087631,
+   "trades": 348589,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.25,
+   "book_rows": 2444961,
+   "trades": 360310,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "DOGEUSDT",
+   "tick_bp": 1.107,
+   "book_rows": 1757064,
+   "trades": 94247,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.658,
+   "book_rows": 1647608,
+   "trades": 115985,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "OPUSDT",
+   "tick_bp": 0.261,
+   "book_rows": 3511345,
+   "trades": 741608,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.095,
+   "book_rows": 7953595,
+   "trades": 1011143,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-01",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.613,
+   "book_rows": 2291014,
+   "trades": 104360,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.772,
+   "book_rows": 3119086,
+   "trades": 466296,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.444,
+   "book_rows": 8780692,
+   "trades": 1025127,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.27,
+   "book_rows": 4861210,
+   "trades": 563401,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "DOGEUSDT",
+   "tick_bp": 1.228,
+   "book_rows": 4160692,
+   "trades": 183439,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.692,
+   "book_rows": 3531120,
+   "trades": 254749,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "OPUSDT",
+   "tick_bp": 0.249,
+   "book_rows": 7972498,
+   "trades": 1557566,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.107,
+   "book_rows": 12847677,
+   "trades": 1571989,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-12",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.733,
+   "book_rows": 4510035,
+   "trades": 200530,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.866,
+   "book_rows": 840936,
+   "trades": 80693,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.543,
+   "book_rows": 2596623,
+   "trades": 203186,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.303,
+   "book_rows": 2167057,
+   "trades": 179729,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "DOGEUSDT",
+   "tick_bp": 1.142,
+   "book_rows": 3346451,
+   "trades": 293160,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.639,
+   "book_rows": 1669515,
+   "trades": 132412,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "OPUSDT",
+   "tick_bp": 0.314,
+   "book_rows": 1931364,
+   "trades": 196915,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.108,
+   "book_rows": 5803046,
+   "trades": 417147,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-21",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.817,
+   "book_rows": 2507714,
+   "trades": 72784,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 1.042,
+   "book_rows": 2046606,
+   "trades": 265603,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.551,
+   "book_rows": 3473698,
+   "trades": 241489,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.291,
+   "book_rows": 3757464,
+   "trades": 344655,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "DOGEUSDT",
+   "tick_bp": 1.265,
+   "book_rows": 2744833,
+   "trades": 92900,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.642,
+   "book_rows": 3385323,
+   "trades": 277279,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "OPUSDT",
+   "tick_bp": 0.331,
+   "book_rows": 3901741,
+   "trades": 368192,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.101,
+   "book_rows": 14514010,
+   "trades": 1500073,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-01-31",
+   "sym": "XRPUSDT",
+   "tick_bp": 2.002,
+   "book_rows": 3949024,
+   "trades": 187088,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.963,
+   "book_rows": 1781499,
+   "trades": 131725,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.5,
+   "book_rows": 4171055,
+   "trades": 209592,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.251,
+   "book_rows": 3554027,
+   "trades": 358247,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "DOGEUSDT",
+   "tick_bp": 1.232,
+   "book_rows": 2724296,
+   "trades": 101051,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.492,
+   "book_rows": 4454365,
+   "trades": 351188,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "OPUSDT",
+   "tick_bp": 0.271,
+   "book_rows": 3731569,
+   "trades": 452220,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.093,
+   "book_rows": 18207973,
+   "trades": 1025509,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-02-12",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.901,
+   "book_rows": 3934930,
+   "trades": 140535,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.115,
+   "book_rows": 7963183,
+   "trades": 2776894,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.488,
+   "book_rows": 3641914,
+   "trades": 298864,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.223,
+   "book_rows": 5484116,
+   "trades": 873555,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "DOGEUSDT",
+   "tick_bp": 0.583,
+   "book_rows": 8817534,
+   "trades": 756016,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.458,
+   "book_rows": 4138389,
+   "trades": 463626,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "OPUSDT",
+   "tick_bp": 0.221,
+   "book_rows": 3562264,
+   "trades": 543028,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.07,
+   "book_rows": 9588521,
+   "trades": 1298088,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-11",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.507,
+   "book_rows": 9297560,
+   "trades": 698124,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.124,
+   "book_rows": 11289476,
+   "trades": 3033165,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.543,
+   "book_rows": 5665096,
+   "trades": 518148,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.176,
+   "book_rows": 7358687,
+   "trades": 1462971,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "DOGEUSDT",
+   "tick_bp": 0.659,
+   "book_rows": 9544395,
+   "trades": 717656,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.531,
+   "book_rows": 3999050,
+   "trades": 294748,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "OPUSDT",
+   "tick_bp": 0.274,
+   "book_rows": 3585058,
+   "trades": 488303,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.053,
+   "book_rows": 16142973,
+   "trades": 2855784,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-16",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.612,
+   "book_rows": 6711111,
+   "trades": 283673,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "1000PEPEUSDT",
+   "tick_bp": 0.135,
+   "book_rows": 8510938,
+   "trades": 2094364,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "ARBUSDT",
+   "tick_bp": 0.598,
+   "book_rows": 5615487,
+   "trades": 370637,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "AVAXUSDT",
+   "tick_bp": 0.166,
+   "book_rows": 8529519,
+   "trades": 1919140,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "DOGEUSDT",
+   "tick_bp": 0.679,
+   "book_rows": 8339216,
+   "trades": 494126,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "LINKUSDT",
+   "tick_bp": 0.532,
+   "book_rows": 4718217,
+   "trades": 334213,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "OPUSDT",
+   "tick_bp": 0.293,
+   "book_rows": 3940351,
+   "trades": 393181,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "SOLUSDT",
+   "tick_bp": 0.049,
+   "book_rows": 17251932,
+   "trades": 2406103,
+   "decisions_ok": 8619
+  },
+  {
+   "day": "2024-03-18",
+   "sym": "XRPUSDT",
+   "tick_bp": 1.583,
+   "book_rows": 7423240,
+   "trades": 313932,
+   "decisions_ok": 8619
+  }
+ ],
+ "decay_entries": {
+  "L0.25_strict_through": {
+   "placed": 936950,
+   "filled": 370286,
+   "fill_rate": 0.3952,
+   "mk_1s": -1.4035,
+   "mk_5s": -1.4742,
+   "mk_30s": -1.5292,
+   "mk_120s": -1.6359
+  },
+  "L0.25_queue_depletion": {
+   "placed": 936950,
+   "filled": 378698,
+   "fill_rate": 0.4042,
+   "mk_1s": -1.3285,
+   "mk_5s": -1.4008,
+   "mk_30s": -1.4585,
+   "mk_120s": -1.5666
+  },
+  "L1.0_strict_through": {
+   "placed": 809392,
+   "filled": 291385,
+   "fill_rate": 0.36,
+   "mk_1s": -1.3922,
+   "mk_5s": -1.4673,
+   "mk_30s": -1.4703,
+   "mk_120s": -1.5073
+  },
+  "L1.0_queue_depletion": {
+   "placed": 809392,
+   "filled": 297777,
+   "fill_rate": 0.3679,
+   "mk_1s": -1.3202,
+   "mk_5s": -1.3966,
+   "mk_30s": -1.405,
+   "mk_120s": -1.4489
+  },
+  "L2.0_strict_through": {
+   "placed": 737137,
+   "filled": 252868,
+   "fill_rate": 0.343,
+   "mk_1s": -1.3648,
+   "mk_5s": -1.4423,
+   "mk_30s": -1.4427,
+   "mk_120s": -1.4413
+  },
+  "L2.0_queue_depletion": {
+   "placed": 737137,
+   "filled": 258019,
+   "fill_rate": 0.35,
+   "mk_1s": -1.2962,
+   "mk_5s": -1.3762,
+   "mk_30s": -1.3777,
+   "mk_120s": -1.3789
+  },
+  "L5.0_strict_through": {
+   "placed": 658804,
+   "filled": 223930,
+   "fill_rate": 0.3399,
+   "mk_1s": -1.2812,
+   "mk_5s": -1.3272,
+   "mk_30s": -1.379,
+   "mk_120s": -1.4282
+  },
+  "L5.0_queue_depletion": {
+   "placed": 658804,
+   "filled": 227270,
+   "fill_rate": 0.345,
+   "mk_1s": -1.2285,
+   "mk_5s": -1.2767,
+   "mk_30s": -1.3329,
+   "mk_120s": -1.3818
+  }
+ },
+ "selected_breakdown": {}
+}

@@ -1,0 +1,5 @@
+window ['2024-11-21', '2026-11-29'], qualifying days {'BTC': 739, 'ETH': 734}
+settlement check (Binance P1 vs Deribit delivery, bp) {'BTC': {'days': 739, 'median_abs_bp': 8.059, 'p95_abs_bp': 27.045, 'mean_bp': -1.421, 'max_abs_bp': 69.605}, 'ETH': {'days': 734, 'median_abs_bp': 9.558, 'p95_abs_bp': 34.68, 'mean_bp': -1.969, 'max_abs_bp': 106.476}}
+T1 (Sat short): days 106 gross 16.417 (t 1.46); net 1x 7.634 (t 0.68); 2x -1.15 (t -0.10, boot t -0.10, p 0.517); 3x -9.933 (t -0.88); halves 2x 21.469 / -23.768; weekday cost 2x 0.197; native move 2x 1.631; without largest 1x 5.583; bp/day 1x/2x/3x 1.095/-0.165/-1.425; rule PARTIAL
+T2 (Sun long): days 106 gross 31.952 (t 1.50); net 1x 23.148 (t 1.09); 2x 14.343 (t 0.67, boot t 0.66, p 0.262); 3x 5.538 (t 0.26); halves 2x 58.392 / -29.706; weekday cost 2x 15.185; native move 2x 15.964; without largest 1x 11.065; bp/day 1x/2x/3x 3.320/2.057/0.794; rule PARTIAL
+VERDICT T1 PARTIAL T2 PARTIAL

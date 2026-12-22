@@ -133,9 +133,68 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
         self.assertEqual(report["summary"]["errors"], 0)
         self.assertEqual(self.codes("No explicit metadata."), ["REGISTRY_ID_MISSING"])
 
+    def test_typed_family_field_on_the_id_line_is_context(self):
+        for text in ("R233. **Family:** charts (discretionary prediction; base rate 0 of",
+                     "R233. **Family:** micro (levels). **Owner's request (2026-12-16):**",
+                     "R233, to be registered at the freeze. **Family:** micro (base rate 1 of 9 decided, 11%,"):
+            with self.subTest(text=text):
+                self.assertEqual(self.codes("- **Registry id:** " + text), [])
+        for text in ("R233. **Family:** micro, see R234", "R233. **Family:** (R234) micro",
+                     "R233. **Family:** micro. Registry id R234"):
+            with self.subTest(text=text):     # control: the field cannot hide another round id
+                self.assertEqual(self.codes("Registry id: " + text), ["REGISTRY_ID_INVALID"])
+        self.assertEqual(self.codes("Registry id: R234. **Family:** micro"), ["REGISTRY_ID_MISMATCH"])
+
+    def test_declared_unregistered_draft_is_info_and_a_plain_missing_sidecar_is_not(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            (root / "registry" / "rounds.csv").write_text(
+                "id,date,lane,title,status,verdict,trials,prereg_sha,path,notes\n", encoding="utf-8")
+            lane = root / "experiments" / "draft"
+            lane.mkdir(parents=True)
+            spec = lane / "PREREG.md"
+            spec.write_text("# PREREG (DRAFT, not frozen)\n\n- **Registry id:** R564, to be registered at the "
+                            "freeze. **Family:** micro\n", encoding="utf-8")
+            report = audit(root)
+            self.assertEqual([(i["severity"], i["code"]) for i in report["issues"]], [("info", "PLANNED_DRAFT")])
+            spec.write_text("# PREREG\n\n- **Registry id:** R564\n", encoding="utf-8")   # control: not a draft
+            self.assertIn(("error", "SIDECAR_MISSING"),
+                          [(i["severity"], i["code"]) for i in audit(root)["issues"]])
+
     def test_empty_declaration_cannot_consume_next_line(self):
         self.assertEqual(self.codes("Registry id:\nR233"), ["REGISTRY_ID_INVALID"])
         self.assertEqual(self.codes("Registry id:\nRegistry id: R233"), ["REGISTRY_ID_INVALID"])
+
+
+class DescriptiveRoundTests(unittest.TestCase):
+    def audit_row(self, path, status="DONE", sha="", make_file=True):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "registry").mkdir()
+            if make_file:
+                target = root / path
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text("# a review\n", encoding="utf-8")
+            registry.append(root / "registry" / "rounds.csv", id="R860", lane="f_probe_v1", title="probe",
+                            status=status, verdict="DATA_PASS", trials=9, prereg_sha=sha, path=path)
+            return [(i["severity"], i["code"]) for i in audit(root)["issues"]]
+
+    def test_review_page_of_a_done_round_without_prereg_is_info(self):
+        codes = self.audit_row("docs/reviews/frontier_scan_20261222.md")
+        self.assertIn(("info", "DESCRIPTIVE_ROUND"), codes)
+        self.assertFalse([c for c in codes if c[0] == "error"])
+
+    def test_other_shapes_keep_their_errors(self):
+        for kwargs in ({"path": "docs/notes/scan.md"},                              # not a review page
+                       {"path": "docs/reviews/scan.md", "status": "RUNNING"},      # not done
+                       {"path": "docs/reviews/scan.md", "sha": "deadbeef"},        # claims a PREREG
+                       {"path": "docs/reviews/scan.md", "make_file": False}):      # page missing
+            with self.subTest(**kwargs):
+                codes = self.audit_row(**kwargs)
+                self.assertNotIn(("info", "DESCRIPTIVE_ROUND"), codes)
+                self.assertTrue(any(c[0] in ("error", "warning") and c[1].startswith(("LANE_PATH", "EXPERIMENT"))
+                                    for c in codes), codes)
 
 
 class ReassignmentTests(Fixture, unittest.TestCase):

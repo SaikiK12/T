@@ -7,10 +7,12 @@ Source: tracked and staged Git-index metadata; untracked files and unstaged edit
 Everything here is run from the repository root, e.g. `python scripts/<name>.py --help`. Each
 line is the first line of the script's own docstring.
 
-## Fetch: download archives and public history (70)
+## Fetch: download archives and public history (83)
 
 - [`fetch_adlstress.py`](fetch_adlstress.py): Inputs for adlstress_v1 (R487, M534): public daily candles (and 1h candles of 2025-10-09/10) for every (venue, coin) leg of the carry pairs open on 2025-10-10.
+- [`fetch_allvenue_funding.py`](fetch_allvenue_funding.py): All-venue funding and price panel for the Track A carry lanes (edge campaign 1, R600-R602).
 - [`fetch_asiaclose.py`](fetch_asiaclose.py): Inputs for R468 asiaclose_v1 (Asian single-stock perps across the daily local closure, on trade.xyz and Lighter).
+- [`fetch_binance_klines_1m.py`](fetch_binance_klines_1m.py): Track B ETF fixing-hour data: Binance 1-minute klines for BTCUSDT and ETHUSDT, USD-M perp and spot.
 - [`fetch_binance_options.py`](fetch_binance_options.py): Binance European options history from data.binance.vision (docs/archive/AUCTION_AND_FLOW.md): the only free archive of option positioning the lab has found, for gamma, delta, vanna and charm ...
 - [`fetch_binance_recent.py`](fetch_binance_recent.py): Binance USD-M hourly klines past the archive's end (lab.data.END, 2026-09-30) for named perps.
 - [`fetch_bitfinex_history.py`](fetch_bitfinex_history.py): Bitfinex USDt-margined perpetuals (the `F0` pairs): hourly trade candles and the funding rate of every 8 h event.
@@ -23,18 +25,25 @@ line is the first line of the script's own docstring.
 - [`fetch_coinmetrics.py`](fetch_coinmetrics.py): Coin Metrics community API (free, no key): daily market caps and on-chain metrics for every asset it serves free.
 - [`fetch_cryptomon.py`](fetch_cryptomon.py): Inputs for R471 cryptomon_v1 (does a Bitcoin-linked US stock keep moving after Monday's open in the direction of Bitcoin's weekend move?).
 - [`fetch_databento.py`](fetch_databento.py): Bounded Databento historical pulls (CME Globex futures ticks) into data/databento/<name>/.
+- [`fetch_dated_futures.py`](fetch_dated_futures.py): Dated (delivery) futures daily bars for the Track A basis lane (edge campaign 1).
 - [`fetch_deepened_4venue_data.py`](fetch_deepened_4venue_data.py): Bounded public-API data fetcher for the Deepened EEA 4-Venue x 12-Coin Perpetual Carry Lab: Venues (all 100% France/EEA-accessible): 1.
+- [`fetch_defi_yields.py`](fetch_defi_yields.py): DefiLlama daily yield history for a rule-defined set of blue-chip USD stablecoin lending pools, their peg prices, and the 3-month T-bill (lane d_defi_yield_v1, R752: stablecoin lending against ...
 - [`fetch_deribit_atm_windows.py`](fetch_deribit_atm_windows.py): Raw Deribit trades of the two at-the-money legs R410 (vrpexec_v1) trades each Friday: for every Friday D of 2021-01-01..2026-09-18 and BTC/ETH, the call and the put of the strike ...
+- [`fetch_deribit_daily_windows.py`](fetch_deribit_daily_windows.py): Every Deribit BTC and ETH option trade in a fixed daily window, 07:00-11:00 UTC, kept whole (one row per trade).
+- [`fetch_deribit_delivery.py`](fetch_deribit_delivery.py): Deribit's published daily delivery (settlement) prices for btc_usd and eth_usd (public/get_delivery_prices).
 - [`fetch_deribit_h1.py`](fetch_deribit_h1.py): R519 fix: Deribit hourly candles for the perps in data/deribit_perps, so that daily closes sit at 00:00 UTC like Hyperliquid's (Deribit's 1D bars run 08:00 to 08:00 UTC).
 - [`fetch_deribit_perp_trades.py`](fetch_deribit_perp_trades.py): Inputs for R522 dmake_v1: every trade of Deribit's linear USDC perps created 2026-08-01..10-31 whose base is on Hyperliquid, from each instrument's creation to --end.
 - [`fetch_deribit_perps.py`](fetch_deribit_perps.py): Inputs for R519 deribitgap_v1: Deribit's linear USDC perpetuals, funding history and daily candles.
 - [`fetch_deribit_perps_open.py`](fetch_deribit_perps_open.py): R519's fetch, run through the frozen `fetch_deribit_perps` functions, skipping instruments that Deribit's funding endpoint calls "not open".
 - [`fetch_deribit_trades.py`](fetch_deribit_trades.py): Every Deribit BTC and ETH option trade, from Deribit's public history server, reduced to signed hourly flow per option plus every block trade kept whole (docs/AUCTION_AND_FLOW.md).
+- [`fetch_e_longhist.py`](fetch_e_longhist.py): Fetch long daily price history for the e_tsmom_long lane (unit CLASSICS, wave 2): data/e_longhist/.
 - [`fetch_edgar_earnings.py`](fetch_edgar_earnings.py): Earnings-release filings (8-K with Item 2.02, "Results of Operations and Financial Condition") from SEC EDGAR, timed by EDGAR's acceptance time, for the US single stocks that have a MEXC TradFi ...
 - [`fetch_equation_history.py`](fetch_equation_history.py): Bounded public input restoration for equations_v1.
 - [`fetch_extra.py`](fetch_extra.py): Small public histories for lanes outside the Binance archive: Deribit's hourly implied-volatility index (DVOL, BTC and ETH, from 2021-03), Coinbase hourly spot candles (BTC-USD, ETH-USD, USDT-USD) ...
 - [`fetch_fundamentals.py`](fetch_fundamentals.py): Protocol fundamentals from DefiLlama's free API for every token that has a Binance perp: daily TVL, fees and revenue.
+- [`fetch_funding_kat.py`](fetch_funding_kat.py): Fetch the venue inputs for the funding known-answer tests (FUNDMATH, 2026-12-22).
 - [`fetch_gap_ext.py`](fetch_gap_ext.py): Extend R525's Binance, Gate and Bitfinex inputs from 2026-09-30 to 2026-11-17 in a new folder (R535, plan Q2).
+- [`fetch_gas_costs.py`](fetch_gas_costs.py): Daily median transaction cost in USD on Ethereum, Arbitrum and Base from growthepie (lane d_defi_yield_v1, R752: the gas paid when a stablecoin lending position is moved).
 - [`fetch_gate.py`](fetch_gate.py): Gate.io USDT-perp hourly contract stats (top-trader and all-account long/short ratios, taker sizes, liquidations, open interest) for the coins of the Binance research universe.
 - [`fetch_gate_history.py`](fetch_gate_history.py): Gate.io's public bulk archive (gateio-public-data on S3, no keys): hourly candles and settled funding for every USDT perp, delisted ones included, from 2020-01 to the last complete month.
 - [`fetch_hip3carry.py`](fetch_hip3carry.py): Inputs for R479 hip3carry_fwd (forward reads of R475-R477's funding carry).
@@ -46,6 +55,7 @@ line is the first line of the script's own docstring.
 - [`fetch_hlp.py`](fetch_hlp.py): Hyperliquid's HLP vault (the exchange's community liquidity vault: market making, liquidations, a share of fees), measured from its public history (POST api.hyperliquid.xyz/info, vaultDetails, no ...
 - [`fetch_hyperliquid_history.py`](fetch_hyperliquid_history.py): Hyperliquid public history for every listed perp (POST api.hyperliquid.xyz/info, no keys): hourly funding with premium since 2023-05 (500 rows per call, paged), daily candles over the full ...
 - [`fetch_klines_stream.py`](fetch_klines_stream.py): Stream Binance USD-M kline archives into one parquet per symbol without keeping the zips (a disk-bounded build).
+- [`fetch_kraken_analytics.py`](fetch_kraken_analytics.py): Kraken Futures public market analytics for every PF_ perp whose asset also trades on Hyperliquid's main dex, cut before 2026-10-01 00:00 UTC (KRAKENWHY unit, 2026-12-22).
 - [`fetch_lighter_wknd.py`](fetch_lighter_wknd.py): Inputs for R465 ltwknd_v1 (R462's trade.xyz weekend fade replicated on Lighter's US-stock perps).
 - [`fetch_linstart.py`](fetch_linstart.py): OKX public daily candles (bar 1Dutc) and funding-rate history for the swaps in experiments/linstart_v1/events.csv (R485).
 - [`fetch_llphouse.py`](fetch_llphouse.py): Inputs for llphouse_v1 (R484, M536): Hyperliquid's daily BTC and ETH perp candles and their hourly funding, 2025-01-01 to the end of 2026-11-10 UTC (the lane's seen-data cutoff).
@@ -60,11 +70,13 @@ line is the first line of the script's own docstring.
 - [`fetch_orb_pilot.py`](fetch_orb_pilot.py): Bounded, public, exclusive raw acquisition for the frozen ORB pilot.
 - [`fetch_rebalfront.py`](fetch_rebalfront.py): Inputs for R472 rebalfront_v1 (front-running balanced-fund rebalancing, Harvey, Mazzoleni and Melone).
 - [`fetch_rebalfront_h15.py`](fetch_rebalfront_h15.py): R472's frozen fetch (scripts/fetch_rebalfront.py) with DTB3 taken from its primary publisher, the Federal Reserve Board.
+- [`fetch_release_calendar.py`](fetch_release_calendar.py): US macro release calendar 2020-01..2026-12 from primary records: CPI, the Employment Situation (payrolls) and scheduled FOMC statements, one row per release with its source (lane ...
 - [`fetch_rollcarry.py`](fetch_rollcarry.py): Inputs for rollcarry_v1 (M532): trade.xyz's futures-priced perps and the US funds that hold the same front futures.
 - [`fetch_settle_ticks.py`](fetch_settle_ticks.py): R362's ticks around R354's settlement hops: Binance USD-M trades from T - 10 min to T + 15 min.
 - [`fetch_settlehop_1m.py`](fetch_settlehop_1m.py): R356's minute bars around R354's primary hops: Binance and Lighter 1-minute bars from T - 2 h to T + 1 h.
 - [`fetch_settlelit_1m.py`](fetch_settlelit_1m.py): R363's Lighter minutes around R354's settlement hops: Lighter 1-minute candles from T - 10 min to T + 10 min.
 - [`fetch_spot.py`](fetch_spot.py): Binance spot hourly klines from data.binance.vision for every perp with a USDT spot pair (data/spot_pairs.json, 481 pairs): the spot leg for carry and basis lanes (M047, C09).
+- [`fetch_tardis_free.py`](fetch_tardis_free.py): Track B forced-flow data: Tardis free first-of-month liquidation prints and 100 ms trade bars (no key).
 - [`fetch_tltcarry.py`](fetch_tltcarry.py): Inputs for R474 tltcarry_fwd (short xyz:TLT, long iShares $ Treasury Bond 20+yr UCITS ETF).
 - [`fetch_tlteom.py`](fetch_tlteom.py): Inputs for R473 tlteom_v1 (the end-of-month Treasury rally on TLT, Hartley and Schwarz).
 - [`fetch_tradfi_perps.py`](fetch_tradfi_perps.py): Binance USD-M TradFi perpetuals, 1-minute klines from the public archive (data.binance.vision), every file checked against its published SHA-256.
@@ -73,6 +85,7 @@ line is the first line of the script's own docstring.
 - [`fetch_untested_26_data.py`](fetch_untested_26_data.py): Bounded public-market data fetcher for all 26 UNTESTED methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 - [`fetch_usdeflow.py`](fetch_usdeflow.py): Inputs for usdeflow_v1 (R488, M535): USDe's daily circulating supply from DefiLlama and Hyperliquid's hourly BTC and ETH funding, 2024-01-01 00:00 UTC to 2026-11-09 00:00 UTC (exclusive; the last ...
 - [`fetch_usdt_mints.py`](fetch_usdt_mints.py): Tether USDT mints (the token contract's Issue events) on Tron and Ethereum, from free public APIs, for R460.
+- [`fetch_vault_nav.py`](fetch_vault_nav.py): Public NAV and return history of house vaults and LP tokens, cut at the last unreserved date (VAULTS unit, 2026-12-22).
 - [`fetch_venue_history.py`](fetch_venue_history.py): Funding and candle history from two more perp venues, public APIs, no keys.
 - [`fetch_xvfund.py`](fetch_xvfund.py): Inputs for R470 xvfund_v1 (cross-venue funding carry on the same US stock perp, trade.xyz against Lighter).
 - [`fetch_xyz_ns.py`](fetch_xyz_ns.py): Inputs for R464 xyzns_wknd_v1 (trade.xyz index, commodity and FX perps over the weekend).
@@ -124,13 +137,16 @@ line is the first line of the script's own docstring.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
-## Forward: paper lanes and the loops that run them (38)
+## Forward: paper lanes and the loops that run them (41)
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
+- [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
 - [`forward_all.sh`](forward_all.sh): Compatibility entry point: task graph/locks/timeouts live in lab/operations.py.
 - [`forward_announce.py`](forward_announce.py): R272 announce_fwd: R271's two candidates forward on MEXC paper (experiments/announce_fwd/PREREG.md).
 - [`forward_boroslock.py`](forward_boroslock.py): boroslock_fwd (R413): Boros funding locks forward on paper, as set out in experiments/boroslock_fwd/PREREG.md.
 - [`forward_carry.py`](forward_carry.py): carry_fwd (R220): the R191 funding carry rule forward on paper, entered one bar late, on Binance and on MEXC, as set out in experiments/carry_fwd/PREREG.md.
+- [`forward_d_macro_release.py`](forward_d_macro_release.py): R753 d_macro_release_fwd: R750 d_macro_release_v1 trial T1 (continuation after a US CPI, payrolls or FOMC release) read forward on releases after its freeze, as an exploratory paper monitor ...
+- [`forward_d_macro_release_v2.py`](forward_d_macro_release_v2.py): R754 d_macro_release_fwd_v2: R750 d_macro_release_v1 trial T1 (continuation after a US CPI, payrolls or FOMC release) read forward on releases after its freeze, as an exploratory paper monitor ...
 - [`forward_delayed.py`](forward_delayed.py): flow72_fwd3 (R214): R200's forward books with each slice entered one bar after its signal bar, as set out in experiments/flow72_fwd3/PREREG.md.
 - [`forward_delist.py`](forward_delist.py): R268 delist_fwd: the spot delisting-notice short, forward on MEXC paper (experiments/delist_fwd/PREREG.md).
 - [`forward_gatefill.py`](forward_gatefill.py): gatefill_fwd (R498): forward paper measurement of a resting order on Gate's wide leg of R390's C14 carry book, hedged on Binance, against crossing both legs at once (M546, lever 2 of ...
@@ -165,10 +181,13 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (278)
+## Run: one lane's frozen measurement (290)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
+- [`run_a_cashbasis.py`](run_a_cashbasis.py): R601 a_cashbasis_v1: walk-forward cash-and-carry (book A: long spot, short the same asset's perp on any venue) and dated-futures basis against the same venue's trailing perp funding (book B), ...
+- [`run_a_levbook.py`](run_a_levbook.py): R602 a_levbook_v1: capacity, per-venue isolated leverage and shrunk-Kelly sizing of R600's and R601's frozen carry books on 2026-12-21 walk-the-book costs, decided once on the sealed window ...
+- [`run_a_wfcarry.py`](run_a_wfcarry.py): R600 a_wfcarry_v1: walk-forward cross-venue perp-perp funding design-gap carry over every same-asset venue pair of the all-venue panel, scored once on the sealed window 2026-09-01..2026-11-30 ...
 - [`run_accounting.py`](run_accounting.py): accounting_v1 (R264): how much the legacy zero-fill of missing next returns moves flow books A, B and X2, as set out in experiments/accounting_v1/PREREG.md.
 - [`run_adlstress.py`](run_adlstress.py): adlstress_v1 (R487, M534, gate 0): a worst-case auto-deleveraging (ADL) stress bound on 2025-10-10 for the audited cross-venue carry books.
 - [`run_allocation.py`](run_allocation.py): R228: a frozen, descriptive allocation diagnostic on previously seen books.
@@ -178,6 +197,9 @@ line is the first line of the script's own docstring.
 - [`run_atlas.py`](run_atlas.py): atlas_v1 (R185): the gross-edge atlas, as set out in experiments/atlas_v1/PREREG.md.
 - [`run_atlas_tape.py`](run_atlas_tape.py): R386 atlas_tape_v1: one large gate-0 screen of short-horizon conditional forward returns on the recorded tape-scale data.
 - [`run_auction.py`](run_auction.py): auction_v1 (R290): auction-market levels on 1-minute bars of the BTC, ETH and SOL perps, from real session anchors and from placebo clocks, as set out in experiments/auction_v1/PREREG.md (M305, ...
+- [`run_b_etffix.py`](run_b_etffix.py): R651 b_etffix_v1: the US spot-ETF fixing hour (15:00-16:00 New York) on Binance USDT-M BTC and ETH perps.
+- [`run_b_liqflow.py`](run_b_liqflow.py): R650 b_liqflow_v1: fade a burst of forced-liquidation prints with a passive limit order posted 1-10 s after it.
+- [`run_b_liqlag.py`](run_b_liqlag.py): R652 b_liqlag_v1: follow a forced-liquidation burst on venue A with a taker order on the same coin on venue B.
 - [`run_battery.py`](run_battery.py): Run the battery_v1 lane for one walk-forward fold, as set out in experiments/battery_v1/PREREG.md.
 - [`run_big_trend.py`](run_big_trend.py): R573: the move of one to eight weeks, followed on Bitcoin and Ether, on the years nobody here has opened (Bitcoin at Bitstamp from September 2011, Ether at Bitfinex from March 2016, both to ...
 - [`run_big_trend_fwd.py`](run_big_trend_fwd.py): R574 big_trend_fwd_v1: R573's book on Kraken's Bitcoin and Ether perps, from 2026-12-24, read on its dates only.
@@ -222,6 +244,10 @@ line is the first line of the script's own docstring.
 - [`run_continuation_control.py`](run_continuation_control.py): R323 fixed conditional continuation policies and common-account replay.
 - [`run_cryptomon.py`](run_cryptomon.py): R471 cryptomon_v1, frozen in experiments/cryptomon_v1/PREREG.md: does a Bitcoin-linked US stock keep moving after Monday's open in the direction of Bitcoin's weekend move (or give it back)? Gate 0 ...
 - [`run_ctxslice.py`](run_ctxslice.py): ctxslice_v1 (R201): the replicated excess context edges of atlas_ctx (R192) and atlas_mtf (R195) as one slice book, as set out in experiments/ctxslice_v1/PREREG.md; ctxslice_v2 (R204): its 12-24 h ...
+- [`run_d_defi_yield.py`](run_d_defi_yield.py): R752 d_defi_yield_v1: does holding blue-chip USD stablecoin lending (Aave v3, Compound v3, Sky/Spark savings, Morpho vaults, Fluid on Ethereum, Arbitrum and Base), passively or by a weekly ...
+- [`run_d_event_vol.py`](run_d_event_vol.py): R751 d_event_vol_v1: is the Deribit one-day at-the-money straddle mispriced on days that hold a scheduled US CPI, payrolls or FOMC release, against its realized move and against matched non-event ...
+- [`run_d_macro_release.py`](run_d_macro_release.py): R750 d_macro_release_v1: after a scheduled US CPI, payrolls or FOMC release, does the first 15-minute move of BTC, ETH and SOL perps continue or reverse over the next 4 hours, net of Binance taker ...
+- [`run_d_weekday_vol.py`](run_d_weekday_vol.py): R755 d_weekday_vol_v1: repriced at the cost R751 measured (about 8 bp BTC, 10 bp ETH a straddle), does the Deribit one-day at-the-money straddle pay on O3b's two weekdays: sold on Saturday (T1, ...
 - [`run_dated_carry.py`](run_dated_carry.py): R327 finite current-quote dated carry diagnosis; no executable-profit claim.
 - [`run_dated_carry_v2.py`](run_dated_carry_v2.py): R328 exact-ratio compatibility driver; frozen R327 failure/raw remain intact.
 - [`run_daylimit.py`](run_daylimit.py): daylimit_v1 (R208): daily loss and profit limits on the flow slice books, as set out in experiments/daylimit_v1/PREREG.md.
@@ -237,6 +263,7 @@ line is the first line of the script's own docstring.
 - [`run_dow.py`](run_dow.py): dow_v1 (R254): day-of-week books on SPY, world indices, the US dollar, BTC and crypto.
 - [`run_dvolbeta.py`](run_dvolbeta.py): R385 dvolbeta_v1 (M456, the sort half): each coin's trailing 90-day return beta to daily Deribit DVOL changes as a cross-sectional sort on the top-150 Binance perps, held 7 days, as set out in ...
 - [`run_dvolvrp.py`](run_dvolvrp.py): R411 dvolvrp_v1 (M477, item 41): Deribit's 30-day implied volatility index (DVOL) against the realized volatility of the next 30 days, BTC and ETH, as set out in experiments/dvolvrp_v1/PREREG.md.
+- [`run_e_tsmom_long.py`](run_e_tsmom_long.py): Run lane e_tsmom_long (R800): vol-targeted TSMOM on long crypto history.
 - [`run_earnperp.py`](run_earnperp.py): R461 earnperp_v1 runner, frozen in experiments/earnperp_v1/PREREG.md: after an out-of-hours earnings release (SEC 8-K Item 2.02), does a 24/7 stock perp keep moving the way it first moved, or turn ...
 - [`run_eea_execution.py`](run_eea_execution.py): R421: one frozen packet, two explicit CDE size conventions, no new acquisition.
 - [`run_effratio.py`](run_effratio.py): er_v1 (R293): can tomorrow's efficiency ratio be forecast, and does skipping predicted chop days improve a trend rule? As set out in experiments/er_v1/PREREG.md (M314, from the owner's reel ...
@@ -281,6 +308,7 @@ line is the first line of the script's own docstring.
 - [`run_hlvaultsel.py`](run_hlvaultsel.py): hlvaultsel_v1 (R450, M507): Hyperliquid user vaults picked by their past record.
 - [`run_hvrev.py`](run_hvrev.py): hvrev_v1 (R380): weekly reversal at an 8-10 week lookback inside the high-volatility tercile, with and without the high-volatility / winner tilt removed.
 - [`run_ictlevels.py`](run_ictlevels.py): ictlevels_v1 (R246): round-number levels, SMT divergence against BTC and the 8 AM New York range on hourly bars of the top-50 perps, directional books, as set out in ...
+- [`run_identity_guard.py`](run_identity_guard.py): Run lab.identity_guard over Track A's all-venue panel (read-only) and write data/identity_guard_20261222/.
 - [`run_impact.py`](run_impact.py): impact_v1 (R262): square-root market impact on flow books A, B and X2 at capital $1k-$10M, on top of the tier costs, as set out in experiments/impact_v1/PREREG.md.
 - [`run_intrars.py`](run_intrars.py): intrars_v1 (R300): intraday cross-sectional relative strength among the top 50 perps (M318, from Linda Raschke on Better System Trader 124).
 - [`run_invcost.py`](run_invcost.py): invcost_v1 (R456): R454's and R455's inventory books re-priced at measured costs, as set out in experiments/invcost_v1/PREREG.md.
@@ -446,7 +474,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd.py`](run_xyzwknd.py): R462 xyzwknd_v1 runner, frozen in experiments/xyzwknd_v1/PREREG.md: fade the weekend move of trade.xyz US-equity perps (Hyperliquid HIP-3) from Sunday 19:00 New York to Sunday 22:00 (X1) or Monday ...
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 
-## Check: parity, audits and integrity (50)
+## Check: parity, audits and integrity (53)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -455,6 +483,8 @@ line is the first line of the script's own docstring.
 - [`audit_locked_carry_mechanics.py`](audit_locked_carry_mechanics.py): R407: frozen invented carry mechanics, fixed quantities and independent cash ledger.
 - [`audit_path_timing.py`](audit_path_timing.py): Read-only timing/ID diagnosis after R400 refusal; never loads price/size columns.
 - [`audit_xfund_lt.py`](audit_xfund_lt.py): R288 xfund_lt_v1 audit, as committed in its PREREG before the result: Lighter's funding sign and units against Binance's, funding recomputed from the raw files for 2 random trades per set, ...
+- [`check_a_cashbasis_post.py`](check_a_cashbasis_post.py): Post-run diagnostics of R601 a_cashbasis_v1 (written after the run; they decide nothing and change no verdict).
+- [`check_a_wfcarry_post.py`](check_a_wfcarry_post.py): Post-run diagnostics of R600 a_wfcarry_v1 (written after the run; they decide nothing and change no verdict).
 - [`check_atomic_source.py`](check_atomic_source.py): R425 single source-qualification record; prior plumbing status is disclosed, no network.
 - [`check_carry_execution.py`](check_carry_execution.py): Frozen R417 independent Fraction cash/depth checker; no kernel import.
 - [`check_carry_venues.py`](check_carry_venues.py): Diagnostic for carry_fwd (R220): do Binance and MEXC settle the same funding on the same coins? Compares trailing 72 h funding APR per hour over the forward grid for symbols mapped to a MEXC ...
@@ -466,6 +496,7 @@ line is the first line of the script's own docstring.
 - [`check_dependent_null.py`](check_dependent_null.py): Independent literal R321 binomial/OBM/selected-bootstrap arithmetic audit.
 - [`check_deribit_funding_rule.py`](check_deribit_funding_rule.py): Deribit perpetual funding rule, read from the held hourly prints (data/deribit_perps/funding), to 2026-11-18.
 - [`check_doc_links.py`](check_doc_links.py): Broken relative links in the repository's Markdown files (repo structure, 2026-12-09).
+- [`check_e_longhist.py`](check_e_longhist.py): Second-source check of data/e_longhist closes on overlapping UTC days (price levels only, no rule statistic).
 - [`check_eea_execution.py`](check_eea_execution.py): Independent Fraction check of R421; does not import either execution kernel.
 - [`check_exec_gap.py`](check_exec_gap.py): Post hoc diagnostic (2026-11-24, reflection cycle 3): the entry price gap of R525's kraken+hyperliquid trades, re-measured on executable prices (Kraken hourly mark, Hyperliquid hourly close), ...
 - [`check_fred_quote_scope.py`](check_fred_quote_scope.py): R429 independent source identity check using csv.reader and exact Fractions; offline only.
@@ -521,8 +552,9 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (172)
+## Tools and everything else (202)
 
+- [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
 - [`acquire_cde_candle_probe.py`](acquire_cde_candle_probe.py): One fixed public CDE candle-schema probe; counts only, never prices or returns.
 - [`acquire_cde_carry_bars.py`](acquire_cde_carry_bars.py): Four fixed public CDE candle pages for a registered economic successor; counts only.
@@ -535,8 +567,21 @@ line is the first line of the script's own docstring.
 - [`benchmark_evaluation.py`](benchmark_evaluation.py): Bounded synthetic engineering benchmark, never an edge/outcome search.
 - [`bls_calendar.py`](bls_calendar.py): Restricted BLS iCalendar reader: announced schedules, not actual releases.
 - [`boroslock_fwd_rule.py`](boroslock_fwd_rule.py): The rule of R413 boroslock_fwd: Boros funding locks on paper, priced from the live order book (pure functions only).
+- [`bug_impact.py`](bug_impact.py): Bug-impact re-audit (REAUDIT, 2026-12-22): do the wave-2 bugs flip past verdicts?.
+- [`c_fetch_micro.py`](c_fetch_micro.py): Track C (microstructure) bulk downloader with a provenance manifest per dataset.
+- [`c_impl_leadlag.py`](c_impl_leadlag.py): R701 c_leadlag_v1 implementation, called by the frozen entry point scripts/c_run_leadlag.py as run(CONFIG, files, out, prereg_sha=..., limit=None).
+- [`c_impl_maker_lat.py`](c_impl_maker_lat.py): R700 c_maker_lat_v1 implementation, called by the frozen runner scripts/c_run_maker_lat.py as run(CONFIG, files, out, prereg_sha=..., limit=...).
+- [`c_impl_zerofee.py`](c_impl_zerofee.py): R702 c_zerofee_hedge_v1 implementation, called by the frozen runner scripts/c_run_zerofee.py as run(CONFIG, files, out, prereg_sha=..., live_dir=...).
+- [`c_lane_common.py`](c_lane_common.py): Shared guard rails for the Track C lane runners (R700 c_maker_lat_v1, R701 c_leadlag_v1, R702 c_zerofee_hedge_v1).
+- [`c_live_manifest.py`](c_live_manifest.py): Bookkeeping for the R702 c_zerofee_hedge_v1 live recording (data/c_live): the usable recorded hours under the PREREG's coverage rule, and the provenance manifest docs/provenance/c_live.json.
+- [`c_record_live.py`](c_record_live.py): Track C raw live recorder: every public websocket message from Binance USD-M, MEXC futures, Lighter and Hyperliquid, kept whole, each with the local receive time in nanoseconds and the venue's own ...
+- [`c_run_leadlag.py`](c_run_leadlag.py): R701 c_leadlag_v1: does Binance USD-M lead Bybit linear (and OKX swap) for SOL/DOGE/LINK by enough that an actor with latency L can act on the lagger, as a taker on the lagger's book or as a gate ...
+- [`c_run_maker_lat.py`](c_run_maker_lat.py): R700 c_maker_lat_v1: a passive order joined at Binance USD-M's touch, posted and cancelled with latency L, gated by L1 queue imbalance and signed aggTrade flow, scored net of the maker fee on ...
+- [`c_run_zerofee.py`](c_run_zerofee.py): R702 c_zerofee_hedge_v1: a passive touch quote on a zero or near-zero maker-fee venue (Lighter Standard, MEXC USDT-M), filled only by public trades strictly through the limit, held to a markout or ...
 - [`calib_settlelit_fwd.py`](calib_settlelit_fwd.py): R364 settlelit_fwd: the look bounds' size and power, from R363's frozen hops, before the freeze.
 - [`capture_mexc_funding_forecasts.py`](capture_mexc_funding_forecasts.py): One-shot public MEXC next-funding capture.
+- [`carry_audit.py`](carry_audit.py): Engine against clean room on pre-forward data (CARRYAUDIT, 2026-12-22; docs/reviews/carry_audit_20261222.md).
+- [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
 - [`carry_timing.py`](carry_timing.py): Timing budget of the forward carry books: how many more `late` days each can take before its frozen read is labelled "degraded timing".
 - [`carte.py`](carte.py): Generate the owner's French map of every registered experiment, grouped by family (docs/guides/CARTE.fr.md).
 - [`catalog.py`](catalog.py): Plain-language catalogs of the repository's folders, rebuilt from what the files already say.
@@ -555,8 +600,10 @@ line is the first line of the script's own docstring.
 - [`demo_paper_entry_risk.py`](demo_paper_entry_risk.py): Compare finite invented sizes at1x/2x/3x costs through strict paper admission.
 - [`demo_paper_session.py`](demo_paper_session.py): Invented durable paper admission/receipt/close demo; no market files or orders.
 - [`describe_hlp_llp_lit.py`](describe_hlp_llp_lit.py): Describe the large moves in HLP, LLP and LIT series the lab has already read (R446, R447), plus Lighter's exchange-level daily metrics (buybacks, fees, liquidations).
+- [`diag_e_tsmom_long.py`](diag_e_tsmom_long.py): Post-run diagnostics for e_tsmom_long (R800).
 - [`earnperp_rule.py`](earnperp_rule.py): R461 earnperp_v1 rule, frozen in experiments/earnperp_v1/PREREG.md: when a US company files its earnings release (SEC 8-K, Item 2.02) outside cash hours, its 24/7 stock perpetual reacts while the ...
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
+- [`eea_yield_uplift.py`](eea_yield_uplift.py): Collateral yield on an R510-type carry book (Kraken EEA long + Hyperliquid short), from official terms (EEAYIELD unit, 2026-12-22; docs/reviews/eea_yield_20261222.md).
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).
 - [`eventdrift_calendar.py`](eventdrift_calendar.py): EIA release calendar for R368 eventdrift_v1: the Weekly Petroleum Status Report (crude) and the Weekly Natural Gas Storage Report, as release instants in UTC. Built from the rules on EIA's two ...
 - [`eventdrift_rule.py`](eventdrift_rule.py): R368 eventdrift_v1 rule, frozen in experiments/eventdrift_v1/PREREG.md: after an EIA release, does the market keep moving in the direction of its own first-minute reaction for long enough to pay a ...
@@ -564,13 +611,19 @@ line is the first line of the script's own docstring.
 - [`eventlag_gaps.py`](eventlag_gaps.py): Websocket-gap check for R369 eventlag_fwd (a diagnostic; not one of the frozen inputs, it decides nothing).
 - [`eventlag_rule.py`](eventlag_rule.py): R369 eventlag_fwd rule, frozen in experiments/eventlag_fwd/PREREG.md: when a scheduled EIA release moves a lead venue by a lot, does a lagging venue still show the old price for long enough that a ...
 - [`five_family_extension_lab.py`](five_family_extension_lab.py): Five-Family Quantitative Research Extension Lab & Unified Multi-Sleeve Allocator.
+- [`frontier_fetch_binance_airdrops.py`](frontier_fetch_binance_airdrops.py): Fetch Binance HODLer Airdrops / Launchpool / Megadrop announcements and listing prices (FRONTIER probe, wave 2).
+- [`frontier_fetch_stable_klines.py`](frontier_fetch_stable_klines.py): Fetch Binance spot daily klines of USD stablecoins against USDT, months before 2025-07-01 only (FRONTIER probe).
+- [`frontier_probe_prediction_sums.py`](frontier_probe_prediction_sums.py): Snapshot multi-outcome sums on Kalshi and Polymarket (FRONTIER probe, wave 2; descriptive, no trade).
+- [`frontier_scan.py`](frontier_scan.py): FRONTIER descriptive probes on seen data (docs/reviews/frontier_scan_20261222.md); no trade, no verdict.
 - [`frozen_inputs_check.py`](frozen_inputs_check.py): Refuse a change that moves a file off a version that a frozen PREREG hashes (repo audit plan, critic CR-01, CR-24..29).
 - [`funding_events.py`](funding_events.py): Extreme-funding events on every Binance USD-M perp, as event legs for the qx engine (R273 fundext_v1).
+- [`funding_gap_map.py`](funding_gap_map.py): Design-gap map on the 2021-2026 funding panel (FUNDMATH, 2026-12-22).
 - [`gemini_intake.py`](gemini_intake.py): Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
+- [`kraken_who_pays.py`](kraken_who_pays.py): Who pays Kraken's perp longs? Positioning against funding on seen history (KRAKENWHY unit, 2026-12-22).
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
 - [`lane_scan.py`](lane_scan.py): Cross-lane scan: every committed lane summary table normalized into one table of cells, to choose what to refine.
@@ -611,6 +664,7 @@ line is the first line of the script's own docstring.
 - [`paper_account_view.py`](paper_account_view.py): Offline French view of an explicit simulated-account report; no calculations or orders.
 - [`paper_status.py`](paper_status.py): Read-only paper/account view over registered evidence; no runner is started.
 - [`parallel_paper_arena.py`](parallel_paper_arena.py): Parallel Multi-Lane Live Paper Trading Arena (12 Concurrent Lanes on Real Live Markets).
+- [`pending_power.py`](pending_power.py): Which pending experiments can ever decide anything, and when: power at the read date for every open round.
 - [`pendle_accounting_assets.py`](pendle_accounting_assets.py): The accounting asset of every Pendle market in the census, read on chain (docs/methods/pendle_pt.md, GE2).
 - [`pendle_census.py`](pendle_census.py): Census of every Pendle V2 market created on Ethereum: the frozen universe for rungs a and b of docs/methods/pendle_pt.md (GE2, M508).
 - [`pendle_census_summary.py`](pendle_census_summary.py): Summarise the Pendle census (scripts/pendle_census.py): classes (stable or not) by the rule written in docs/methods/pendle_pt.md before any series is read, and counts by expiry year, list and ...
@@ -631,6 +685,7 @@ line is the first line of the script's own docstring.
 - [`probe_spot_perp.py`](probe_spot_perp.py): R324 one-shot, public spot/perp wire compatibility capture; never trades.
 - [`probe_stream_quotes.py`](probe_stream_quotes.py): R313 bounded public WS quote-access measurement: capture -> seal -> report.
 - [`probe_warm_values.py`](probe_warm_values.py): R316 finite matched prestarted/cold fair requests on identical paired books.
+- [`process_v2_numbers.py`](process_v2_numbers.py): Numbers for the research-process review of 2026-12-22 (`docs/reviews/process_v2_20261222.md`).
 - [`project_status.py`](project_status.py): Read-only project status using the Control Room's existing execution receipts.
 - [`proof_a1_axes.py`](proof_a1_axes.py): Empirical checks behind card A1's proof table (docs/reviews/proofs_20261214/card_A1_axes.md).
 - [`prop_cost_map.py`](prop_cost_map.py): How much trading can a book afford inside a prop firm? Synthetic map for queue M211, next to prop_edge_map.py.
@@ -646,6 +701,7 @@ line is the first line of the script's own docstring.
 - [`quant_runtime_v2.py`](quant_runtime_v2.py): R422 priority paper runtime; immutable R420 state primitives, new frozen adapter.
 - [`quant_runtime_v3.py`](quant_runtime_v3.py): R428 serialized participant-source composition; preserve old paper journals, budgets and windows.
 - [`quant_runtime_v4.py`](quant_runtime_v4.py): R429 selected paper runtime with the same native 400-day DTB3 view and inherited limits.
+- [`radar.py`](radar.py): Radar: a weekly monitor for the next funding design gap (RADAR unit, 2026-12-22).
 - [`read_combined_gap3_fast.py`](read_combined_gap3_fast.py): Combined fast read of the three floorless venues' design-gap forward lanes (R527), as experiments/gap_combo3_fast/PREREG.md decides: R509 (Kraken + Hyperliquid), R520 (Deribit + Hyperliquid) and ...
 - [`read_combined_gap_fast.py`](read_combined_gap_fast.py): Combined fast read of two independent design-gap forward lanes (R523), as experiments/gap_combo_fast/PREREG.md decides: R509 (Kraken + Hyperliquid) and R520 (Deribit + Hyperliquid), equal weight ...
 - [`read_gap3_fast_30d.py`](read_gap3_fast_30d.py): R527's 30-day look, as the December mapping decides (`docs/archive/december_decision_20261125.md`, addendum 2026-11-26b: "R527 at 20 days (10.9%): blocked; at 30 days its own row decides"; ...
@@ -662,6 +718,7 @@ line is the first line of the script's own docstring.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
 - [`repair_equation_funding.py`](repair_equation_funding.py): Recover only missing Lighter page seams into a new copy; never edit R310 inputs.
 - [`repo_completeness_audit.py`](repo_completeness_audit.py): Whole-Repository Completeness Auditor & Non-Destructive Master Catalog Generator.
+- [`repo_hygiene.py`](repo_hygiene.py): Inventory repository bloat, temp artifacts and deep nesting, and refuse newly added temp or bulk files.
 - [`repo_tree.py`](repo_tree.py): The repository's tree, two levels deep, written into README.md between two markers (owner 2026-12-09: "no good trees… you can't remember all of the files easily, so you surely miss things").
 - [`repository_index.py`](repository_index.py): Query tracked repository metadata without importing runners or reading outcomes.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).
@@ -672,6 +729,7 @@ line is the first line of the script's own docstring.
 - [`seen_rounds.py`](seen_rounds.py): Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not remembered.).
 - [`settlehop_rule.py`](settlehop_rule.py): R355 settlehop_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`settlelit_fwd_rule.py`](settlelit_fwd_rule.py): R364 settlelit_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
+- [`snapshot_allvenue_books.py`](snapshot_allvenue_books.py): Executable cost from real order books for every contract of the all-venue panel (edge campaign 1, Track A).
 - [`snapshot_eea_books.py`](snapshot_eea_books.py): R508 diagnostic (after the frozen read): one snapshot of Kraken Futures and Hyperliquid order books for R508's 111 coins.
 - [`snapshot_route_costs.py`](snapshot_route_costs.py): One descriptive snapshot of what a taker order costs on the zero-fee and low-fee perp routes, for every coin Paradex lists: Paradex's retail (interactive) book, Paradex's public API book, Lighter ...
 - [`speed_test.py`](speed_test.py): Timing check for lab.search on the research universe: how long the condition catalog, the single-condition rules and a 512-rule evaluation take on the discovery rows.
@@ -680,6 +738,7 @@ line is the first line of the script's own docstring.
 - [`stake_ticket.py`](stake_ticket.py): Order ticket for a small stake on the design-gap lanes: what the owner would place, venue by venue, after a forward PASS. Paper only: nothing here can place an order, move money or read a key.
 - [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
 - [`stress_dhl.py`](stress_dhl.py): Stress for a levered Deribit + Hyperliquid design-gap book (R520's coins): worst 24-hour and 72-hour moves from Deribit's hourly closes, per coin and for an equal-weight basket, and the leverage ...
+- [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
 - [`unlock_market_data.py`](unlock_market_data.py): Immutable public funding/mark archive acquisition and portable data bundle; no PnL.
 - [`unlocks_daily_check.py`](unlocks_daily_check.py): R258: bounded Binance daily-bar cross-check of the fixed R265 unlock events.
@@ -687,6 +746,8 @@ line is the first line of the script's own docstring.
 - [`untested_26_empirical_lab.py`](untested_26_empirical_lab.py): Empirical Proof Engine for ALL 26 UNTESTED Methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
 - [`usdtmint_rule.py`](usdtmint_rule.py): R460 usdtmint_v1 rule, frozen in experiments/usdtmint_v1/PREREG.md: after Tether mints USDT on Tron or Ethereum (an Issue event of the token contract), does BTC rise over the next 4 or 24 hours by ...
 - [`usopen_rule.py`](usopen_rule.py): usopen_fwd (R371): R300's pick, forward.
+- [`vault_hazard.py`](vault_hazard.py): Drain hazard of perp-DEX house vaults and LP pools, measured on a pool-year denominator (VAULTHAZARD unit, 2026-12-22).
+- [`vault_repro.py`](vault_repro.py): Reproduce the lab's house-vault yields (HLP, LLP about 3 bp a day in 2026) from the raw public series that scripts/fetch_vault_nav.py saved, and measure tails, drawdowns, the excess over the ...
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.

@@ -1,0 +1,11 @@
+round,bug,item,old,new,gate,class,method,note
+R411 dvolvrp_v1,1,BTC gap,5.5,4.56,none (gate 0 measurement; reading: premium real if t >= 2),WEAKER,recompute,
+R411 dvolvrp_v1,1,BTC varswap,4.4,3.68,none (gate 0 measurement; reading: premium real if t >= 2),WEAKER,recompute,
+R411 dvolvrp_v1,1,ETH gap,2.59,2.13,none (gate 0 measurement; reading: premium real if t >= 2),WEAKER,recompute,
+R411 dvolvrp_v1,1,ETH varswap,1.27,1.05,none (gate 0 measurement; reading: premium real if t >= 2),HOLDS,recompute,
+R276 xvfac_v1,1,RC survivors; factors passing ['bn_fund_3d'],2/18; PARTIAL,1/18; PARTIAL ['bn_fund_3d'],"|t| > RC p95 4.94 and 24h book > 0 at 1x, 2x",WEAKER,recompute,lost: bn_fund_3d 72h
+R282 pitfac_v1,1,"RC survivors; factors passing ['age', 'vol_mcap']",18/27; PARTIAL,"18/27; PARTIAL ['age', 'vol_mcap']","|t| > RC p95 5.49 and 24h book > 0 at 1x, 2x",WEAKER,recompute,lost: 
+R185 atlas_v1,1,main+clock CGE replication vs placebo,47.6% vs 9.1%,47.3% vs 8.8%,"reference: R195 SIGNAL rule (>= 20, >= 25%, >= 2x placebo)",WEAKER,bound per cell,
+R185 atlas_v1,1,flow CGE replication vs placebo,35.6% vs 0.0%,29.8% vs 0.0%,"reference: R195 SIGNAL rule (>= 20, >= 25%, >= 2x placebo)",WEAKER,bound per cell,
+R280 levcarry_v1,5,"iso_daily L=1, mm 1%",155 legs (155 short),>= 155 legs (short threshold 0.980 < 0.990),safe L >= 3 needed; action: stay at 1x,HOLDS,recompute (monotone),
+R280 levcarry_v1,5,"iso_daily L=1, mm 5%",155 legs (155 short),>= 155 legs (short threshold 0.905 < 0.950),safe L >= 3 needed; action: stay at 1x,HOLDS,recompute (monotone),

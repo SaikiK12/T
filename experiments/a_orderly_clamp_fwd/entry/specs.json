@@ -1,0 +1,7845 @@
+{
+ "extended": {
+  "AAVE-USD": {
+   "active": true,
+   "assetName": "AAVE",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Aave",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x414156452d33000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "89.37",
+    "bidPrice": "89.35",
+    "dailyHigh": "93.14",
+    "dailyLow": "88.26",
+    "dailyPriceChange": "-2.27",
+    "dailyPriceChangePercentage": "-0.0248",
+    "dailyVolume": "718197.495800",
+    "dailyVolumeBase": "7995.94",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-9471.7710"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-46.3551"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-13.5201"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.1928"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-418.5429"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0007"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0023"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "89.3548436625",
+    "lastPrice": "89.36",
+    "markPrice": "89.287432424999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "382533.877093",
+    "openInterestBase": "4292.94"
+   },
+   "name": "AAVE-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.01",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "AAVE-USD",
+   "visibleOnUi": true
+  },
+  "ASTER-USD": {
+   "active": true,
+   "assetName": "ASTER",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1758277501309,
+   "description": "Aster",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x41535445522d310000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.38935",
+    "bidPrice": "0.38923",
+    "dailyHigh": "0.39575",
+    "dailyLow": "0.38353",
+    "dailyPriceChange": "0.00488",
+    "dailyPriceChangePercentage": "0.0127",
+    "dailyVolume": "100525.448620",
+    "dailyVolumeBase": "258646",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-2042.4262"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-151.3589"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-37.3646"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-1.2116"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-60.0649"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0023"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0094"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.389528524414",
+    "lastPrice": "0.38841",
+    "markPrice": "0.389528524414",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "138574.548325",
+    "openInterestBase": "356153"
+   },
+   "name": "ASTER-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "ASTER-USD",
+   "visibleOnUi": true
+  },
+  "AVAX-USD": {
+   "active": true,
+   "assetName": "AVAX",
+   "assetPrecision": 1,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Avalanche",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x415641582d32000000000000000000",
+    "syntheticResolution": 100,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "5.5624",
+    "bidPrice": "5.561",
+    "dailyHigh": "5.7583",
+    "dailyLow": "5.5554",
+    "dailyPriceChange": "-0.1230",
+    "dailyPriceChangePercentage": "-0.0217",
+    "dailyVolume": "7342.326500",
+    "dailyVolumeBase": "1297.6",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-894.3126"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-97.0556"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-3.5592"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0435"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-154.9207"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0010"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0167"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "5.562176107499",
+    "lastPrice": "5.5554",
+    "markPrice": "5.558181367499",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "114823.699884",
+    "openInterestBase": "20697.6"
+   },
+   "name": "AVAX-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "1",
+    "minOrderSizeChange": "0.1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "AVAX-USD",
+   "visibleOnUi": true
+  },
+  "CRV-USD": {
+   "active": true,
+   "assetName": "CRV",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1755779754073,
+   "description": "Curve DAO",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4352562d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.12868",
+    "bidPrice": "0.12847",
+    "dailyHigh": "0.13072",
+    "dailyLow": "0.12679",
+    "dailyPriceChange": "0.00135",
+    "dailyPriceChangePercentage": "0.0106",
+    "dailyVolume": "42771.070600",
+    "dailyVolumeBase": "333000",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-1456.3519"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-88.5325"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-0.0717"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0000"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-9400.7786"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0018"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.128599999999",
+    "lastPrice": "0.12875",
+    "markPrice": "0.128380956749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "53621.153615",
+    "openInterestBase": "419152"
+   },
+   "name": "CRV-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "100",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "CRV-USD",
+   "visibleOnUi": true
+  },
+  "DOGE-USD": {
+   "active": true,
+   "assetName": "DOGE",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Dogecoin",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x444f47452d30000000000000000000",
+    "syntheticResolution": 1,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.047808",
+    "bidPrice": "0.047793",
+    "dailyHigh": "0.047981",
+    "dailyLow": "0.046773",
+    "dailyPriceChange": "-0.000499",
+    "dailyPriceChangePercentage": "-0.0105",
+    "dailyVolume": "49038.453580",
+    "dailyVolumeBase": "1034240",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-34191.7859"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-113.4654"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-12.4313"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0110"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-18862238.0673"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0004"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.047802057525",
+    "lastPrice": "0.047213",
+    "markPrice": "0.047772096974",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "290919.802366",
+    "openInterestBase": "6101892"
+   },
+   "name": "DOGE-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "Meme",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "100",
+    "minOrderSizeChange": "10",
+    "minPriceChange": "0.000001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "DOGE-USD",
+   "visibleOnUi": true
+  },
+  "ENA-USD": {
+   "active": true,
+   "assetName": "ENA",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Ethena",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x454e412d3000000000000000000000",
+    "syntheticResolution": 1,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.11532",
+    "bidPrice": "0.11531",
+    "dailyHigh": "0.12221",
+    "dailyLow": "0.11480",
+    "dailyPriceChange": "-0.00619",
+    "dailyPriceChangePercentage": "-0.0511",
+    "dailyVolume": "818225.947400",
+    "dailyVolumeBase": "6887190",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-2833.0440"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-1.9163"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0005"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0035"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-228.1356"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-0.8299"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0000"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.115348117499",
+    "lastPrice": "0.11493",
+    "markPrice": "0.115283202974",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "537364.582422",
+    "openInterestBase": "4658230"
+   },
+   "name": "ENA-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "100",
+    "minOrderSizeChange": "10",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "ENA-USD",
+   "visibleOnUi": true
+  },
+  "HYPE-USD": {
+   "active": true,
+   "assetName": "HYPE",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Hyperliquid",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x485950452d33000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "64.579",
+    "bidPrice": "64.578",
+    "dailyHigh": "66.363",
+    "dailyLow": "63.338",
+    "dailyPriceChange": "-0.508",
+    "dailyPriceChangePercentage": "-0.0078",
+    "dailyVolume": "13188511.833320",
+    "dailyVolumeBase": "204088.42",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-4747.2133"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-1.7807"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-0.0054"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0000"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-14011.2513"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-11.6003"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-0.0004"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0002"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "64.583710593749",
+    "lastPrice": "64.553",
+    "markPrice": "64.553385911963",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "2711875.931152",
+    "openInterestBase": "42120.52"
+   },
+   "name": "HYPE-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.25",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "7500000",
+    "maxMarketOrderValue": "1500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "15000000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.3",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "26000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "27000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "28000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "29000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "30000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "31000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "32000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "33000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "34000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "35000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "36000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "37000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "38000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "39000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "40000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "41000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "42000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "43000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "44000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "45000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "46000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "47000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "48000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "49000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "50000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "HYPE-USD",
+   "visibleOnUi": true
+  },
+  "JUP-USD": {
+   "active": true,
+   "assetName": "JUP",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Jupiter",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4a55502d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.18567",
+    "bidPrice": "0.18551",
+    "dailyHigh": "0.19123",
+    "dailyLow": "0.18430",
+    "dailyPriceChange": "-0.00068",
+    "dailyPriceChangePercentage": "-0.0037",
+    "dailyVolume": "53282.421400",
+    "dailyVolumeBase": "286278",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-4809.7358"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-93.7146"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-12.1735"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0008"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-42.4453"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0007"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0030"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0177"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.185755409999",
+    "lastPrice": "0.18541",
+    "markPrice": "0.185480771624",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "600834.395824",
+    "openInterestBase": "3237592"
+   },
+   "name": "JUP-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "100",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "JUP-USD",
+   "visibleOnUi": true
+  },
+  "LINK-USD": {
+   "active": true,
+   "assetName": "LINK",
+   "assetPrecision": 1,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Chainlink",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4c494e4b2d32000000000000000000",
+    "syntheticResolution": 100,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "7.524",
+    "bidPrice": "7.522",
+    "dailyHigh": "7.651",
+    "dailyLow": "7.477",
+    "dailyPriceChange": "-0.159",
+    "dailyPriceChangePercentage": "-0.0208",
+    "dailyVolume": "26892.657600",
+    "dailyVolumeBase": "3566.6",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-470.3441"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-26.7870"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-5.7861"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0607"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-648.6132"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0010"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0330"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "7.523343776249",
+    "lastPrice": "7.477",
+    "markPrice": "7.518100679999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "110541.346627",
+    "openInterestBase": "14710.2"
+   },
+   "name": "LINK-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "Infra",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "1",
+    "minOrderSizeChange": "0.1",
+    "minPriceChange": "0.001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "LINK-USD",
+   "visibleOnUi": true
+  },
+  "LIT-USD": {
+   "active": true,
+   "assetName": "LIT",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1766248726969,
+   "description": "Lighter",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4c49542d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "2.1729",
+    "bidPrice": "2.1724",
+    "dailyHigh": "2.4560",
+    "dailyLow": "2.1597",
+    "dailyPriceChange": "-0.2399",
+    "dailyPriceChangePercentage": "-0.0995",
+    "dailyVolume": "1320530.505800",
+    "dailyVolumeBase": "571776",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-1948.8796"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-32.2158"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-3.1904"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0020"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-437.0746"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-0.0413"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0009"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0079"
+      }
+     ]
+    },
+    "fundingRate": "0.000004",
+    "indexPrice": "2.174093589624",
+    "lastPrice": "2.1714",
+    "markPrice": "2.171790335249",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "678208.769598",
+    "openInterestBase": "312439"
+   },
+   "name": "LIT-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "1",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "LIT-USD",
+   "visibleOnUi": true
+  },
+  "LTC-USD": {
+   "active": true,
+   "assetName": "LTC",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Litecoin",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4c54432d3300000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "41.444",
+    "bidPrice": "41.383",
+    "dailyHigh": "42.157",
+    "dailyLow": "40.996",
+    "dailyPriceChange": "-0.411",
+    "dailyPriceChangePercentage": "-0.0099",
+    "dailyVolume": "39650.176780",
+    "dailyVolumeBase": "950.94",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-81.3409"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0002"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0005"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-26.4764"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0005"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0040"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "1.0068"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "41.430447224999",
+    "lastPrice": "41.159",
+    "markPrice": "41.385506399999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "606901.479432",
+    "openInterestBase": "14691.62"
+   },
+   "name": "LTC-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "LTC-USD",
+   "visibleOnUi": true
+  },
+  "NEAR-USD": {
+   "active": true,
+   "assetName": "NEAR",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "NEAR Protocol",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4e4541522d31000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "2.0480",
+    "bidPrice": "2.0477",
+    "dailyHigh": "2.1930",
+    "dailyLow": "2.0315",
+    "dailyPriceChange": "-0.1415",
+    "dailyPriceChangePercentage": "-0.0645",
+    "dailyVolume": "1106984.085400",
+    "dailyVolumeBase": "525212",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-3219708.8877"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-74.4686"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-6.5006"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.2758"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-270.2865"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0030"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "2.048802277499",
+    "lastPrice": "2.0515",
+    "markPrice": "2.046804907499",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "441730.592176",
+    "openInterestBase": "216032"
+   },
+   "name": "NEAR-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "AI",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "1",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "NEAR-USD",
+   "visibleOnUi": true
+  },
+  "ONDO-USD": {
+   "active": true,
+   "assetName": "ONDO",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Ondo",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x4f4e444f2d31000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.15112",
+    "bidPrice": "0.15104",
+    "dailyHigh": "0.15847",
+    "dailyLow": "0.14033",
+    "dailyPriceChange": "-0.00834",
+    "dailyPriceChangePercentage": "-0.0531",
+    "dailyVolume": "857943.352680",
+    "dailyVolumeBase": "5640092",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-7825.4087"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-114.8381"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-21.1144"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.1489"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-41023.9632"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0008"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0028"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0081"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.151198412287",
+    "lastPrice": "0.14874",
+    "markPrice": "0.150951237749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "333866.034473",
+    "openInterestBase": "2218352"
+   },
+   "name": "ONDO-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "ONDO-USD",
+   "visibleOnUi": true
+  },
+  "PUMP-USD": {
+   "active": true,
+   "assetName": "PUMP",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Pump.fun",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x50554d502d31000000000000000000",
+    "syntheticResolution": 1,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.002482",
+    "bidPrice": "0.002481",
+    "dailyHigh": "0.002639",
+    "dailyLow": "0.002466",
+    "dailyPriceChange": "-0.000139",
+    "dailyPriceChangePercentage": "-0.0534",
+    "dailyVolume": "210155.598816",
+    "dailyVolumeBase": "82588892",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-365676.7065"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-227.4721"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-9.9741"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0000"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-647692028.4158"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-0.0282"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0031"
+      }
+     ]
+    },
+    "fundingRate": "0.000026",
+    "indexPrice": "0.002479117756",
+    "lastPrice": "0.002466",
+    "markPrice": "0.002477238142",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "1800999.185245",
+    "openInterestBase": "728509308"
+   },
+   "name": "PUMP-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "1000",
+    "minOrderSizeChange": "100",
+    "minPriceChange": "0.000001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "PUMP-USD",
+   "visibleOnUi": true
+  },
+  "SOL-USD": {
+   "active": true,
+   "assetName": "SOL",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Solana",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x534f4c2d3300000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "57.184",
+    "bidPrice": "57.183",
+    "dailyHigh": "58.222",
+    "dailyLow": "56.427",
+    "dailyPriceChange": "-0.087",
+    "dailyPriceChangePercentage": "-0.0015",
+    "dailyVolume": "1110001.695800",
+    "dailyVolumeBase": "19374.14",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-2712.6084"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-25.1517"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-1.6270"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0246"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-177.4229"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0005"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0031"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "57.199683374999",
+    "lastPrice": "57.221",
+    "markPrice": "57.169722825",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "1460778.392398",
+    "openInterestBase": "25583.02"
+   },
+   "name": "SOL-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.25",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "7500000",
+    "maxMarketOrderValue": "1500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "15000000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.3",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "26000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "27000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "28000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "29000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "30000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "31000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "32000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "33000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "34000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "35000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "36000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "37000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "38000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "39000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "40000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "41000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "42000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "43000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "44000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "45000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "46000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "47000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "48000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "49000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "50000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "SOL-USD",
+   "visibleOnUi": true
+  },
+  "SUI-USD": {
+   "active": true,
+   "assetName": "SUI",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Sui",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x5355492d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.54748",
+    "bidPrice": "0.5474",
+    "dailyHigh": "0.56500",
+    "dailyLow": "0.54500",
+    "dailyPriceChange": "-0.01331",
+    "dailyPriceChangePercentage": "-0.0238",
+    "dailyVolume": "45787.173320",
+    "dailyVolumeBase": "82556",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-13049.9042"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-235.2269"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-24.3604"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.1963"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-950.1747"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0012"
+      }
+     ]
+    },
+    "fundingRate": "0.000006",
+    "indexPrice": "0.5478",
+    "lastPrice": "0.54669",
+    "markPrice": "0.547429182749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "138493.531903",
+    "openInterestBase": "253324"
+   },
+   "name": "SUI-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "SUI-USD",
+   "visibleOnUi": true
+  },
+  "TAO-USD": {
+   "active": true,
+   "assetName": "TAO",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Bittensor",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x54414f2d3300000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "162.44",
+    "bidPrice": "162.39",
+    "dailyHigh": "168.41",
+    "dailyLow": "161.42",
+    "dailyPriceChange": "-4.04",
+    "dailyPriceChangePercentage": "-0.0244",
+    "dailyVolume": "79343.152400",
+    "dailyVolumeBase": "478.82",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-177460.9973"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-48.6608"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-1.5665"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0056"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-3043.8021"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0002"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0028"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "162.430407624999",
+    "lastPrice": "161.42",
+    "markPrice": "162.321266474999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "133259.154473",
+    "openInterestBase": "822.30"
+   },
+   "name": "TAO-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "AI",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.01",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "TAO-USD",
+   "visibleOnUi": true
+  },
+  "TIA-USD": {
+   "active": true,
+   "assetName": "TIA",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Celestia",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x5449412d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.22495",
+    "bidPrice": "0.2248",
+    "dailyHigh": "0.23245",
+    "dailyLow": "0.22414",
+    "dailyPriceChange": "-0.00831",
+    "dailyPriceChangePercentage": "-0.0357",
+    "dailyVolume": "104254.849480",
+    "dailyVolumeBase": "459540",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-5123.0055"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-44.4803"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-9.4123"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-1.9026"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0006"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0039"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.225001865249",
+    "lastPrice": "0.22414",
+    "markPrice": "0.224654190749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "123423.347544",
+    "openInterestBase": "550374"
+   },
+   "name": "TIA-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "Infra",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "TIA-USD",
+   "visibleOnUi": true
+  },
+  "UNI-USD": {
+   "active": true,
+   "assetName": "UNI",
+   "assetPrecision": 1,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Uniswap",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x554e492d3200000000000000000000",
+    "syntheticResolution": 100,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "4.1946",
+    "bidPrice": "4.1933",
+    "dailyHigh": "4.3516",
+    "dailyLow": "4.1591",
+    "dailyPriceChange": "-0.1180",
+    "dailyPriceChangePercentage": "-0.0276",
+    "dailyVolume": "175971.226540",
+    "dailyVolumeBase": "41291.8",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-6688.4090"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-34.3572"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-1.1449"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0001"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-1000.5323"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-1.4770"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0004"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "4.192978972499",
+    "lastPrice": "4.1640",
+    "markPrice": "4.1899829175",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "365609.050945",
+    "openInterestBase": "87226.7"
+   },
+   "name": "UNI-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "DeFi",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "1",
+    "minOrderSizeChange": "0.1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "UNI-USD",
+   "visibleOnUi": true
+  },
+  "WLD-USD": {
+   "active": true,
+   "assetName": "WLD",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "Worldcoin",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x574c442d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.23542",
+    "bidPrice": "0.23537",
+    "dailyHigh": "0.26702",
+    "dailyLow": "0.22849",
+    "dailyPriceChange": "0.00764",
+    "dailyPriceChangePercentage": "0.0334",
+    "dailyVolume": "938855.823660",
+    "dailyVolumeBase": "3783910",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-247231.4806"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-127.2978"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-6.0932"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0004"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-6.3803"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0002"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0006"
+      }
+     ]
+    },
+    "fundingRate": "-0.000036",
+    "indexPrice": "0.235539857249",
+    "lastPrice": "0.23613",
+    "markPrice": "0.235240251749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "131114.556230",
+    "openInterestBase": "559142"
+   },
+   "name": "WLD-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "AI",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "1",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "10.00",
+    "maxLimitOrderValue": "750000",
+    "maxMarketOrderValue": "150000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "2500000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.00001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.3",
+      "upperBound": "750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.5",
+      "upperBound": "1250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.6",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.7",
+      "upperBound": "1750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.8",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.9",
+      "upperBound": "2250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "WLD-USD",
+   "visibleOnUi": true
+  },
+  "XMR-USD": {
+   "active": true,
+   "assetName": "XMR",
+   "assetPrecision": 2,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1767978380653,
+   "description": "Monero",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x584d522d3300000000000000000000",
+    "syntheticResolution": 1000,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "370.52",
+    "bidPrice": "370.42",
+    "dailyHigh": "380.74",
+    "dailyLow": "363.65",
+    "dailyPriceChange": "3.65",
+    "dailyPriceChangePercentage": "0.0099",
+    "dailyVolume": "1570752.182400",
+    "dailyVolumeBase": "4227.02",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-5620.3482"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-17.3702"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0008"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-198.6176"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-0.0967"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0010"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "370.18",
+    "lastPrice": "371.28",
+    "markPrice": "369.897943724999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "430101.997551",
+    "openInterestBase": "1166.08"
+   },
+   "name": "XMR-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "0.01",
+    "minOrderSizeChange": "0.01",
+    "minPriceChange": "0.01",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "XMR-USD",
+   "visibleOnUi": true
+  },
+  "XPL-USD": {
+   "active": true,
+   "assetName": "XPL",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1755876476177,
+   "description": "Plasma",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x58504c2d3000000000000000000000",
+    "syntheticResolution": 1,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.022231",
+    "bidPrice": "0.022226",
+    "dailyHigh": "0.023156",
+    "dailyLow": "0.022082",
+    "dailyPriceChange": "-0.000526",
+    "dailyPriceChangePercentage": "-0.0233",
+    "dailyVolume": "11824.235560",
+    "dailyVolumeBase": "515980",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-8572946.4563"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-858.8379"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-49.6857"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-13.5733"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-0.3084"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0006"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0013"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.022213251112",
+    "lastPrice": "0.022092",
+    "markPrice": "0.022193277412",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "92335.000103",
+    "openInterestBase": "4172720"
+   },
+   "name": "XPL-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.75",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "25.00",
+    "maxLimitOrderValue": "1250000",
+    "maxMarketOrderValue": "250000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "5200000",
+    "minOrderSize": "100",
+    "minOrderSizeChange": "10",
+    "minPriceChange": "0.000001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "1200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "1600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "2400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "2800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.32",
+      "upperBound": "3200000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.36",
+      "upperBound": "3600000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.44",
+      "upperBound": "4400000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.48",
+      "upperBound": "4800000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.52",
+      "upperBound": "5200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "5600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "6400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "6800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "7200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "7600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "8400000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "8800000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "9200000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "9600000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "XPL-USD",
+   "visibleOnUi": true
+  },
+  "XRP-USD": {
+   "active": true,
+   "assetName": "XRP",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1752829532673,
+   "description": "XRP",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x5852502d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.7403",
+    "bidPrice": "0.7402",
+    "dailyHigh": "0.7587",
+    "dailyLow": "0.7352",
+    "dailyPriceChange": "-0.0124",
+    "dailyPriceChangePercentage": "-0.0165",
+    "dailyVolume": "686585.660800",
+    "dailyVolumeBase": "919416",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-160333.9980"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-93.1220"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-4.0244"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.0868"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-0.0157"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0002"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0020"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.740157910762",
+    "lastPrice": "0.7391",
+    "markPrice": "0.739775913749",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "742180.925245",
+    "openInterestBase": "1003251"
+   },
+   "name": "XRP-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "Infra",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "0.5",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "50.00",
+    "maxLimitOrderValue": "2500000",
+    "maxMarketOrderValue": "500000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "7000000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.02",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.04",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.06",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.08",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.12",
+      "upperBound": "3000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.14",
+      "upperBound": "3500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.16",
+      "upperBound": "4000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.18",
+      "upperBound": "4500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "5000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.22",
+      "upperBound": "5500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.24",
+      "upperBound": "6000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.26",
+      "upperBound": "6500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.28",
+      "upperBound": "7000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.3",
+      "upperBound": "7500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.32",
+      "upperBound": "8000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.34",
+      "upperBound": "8500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.36",
+      "upperBound": "9000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.38",
+      "upperBound": "9500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.4",
+      "upperBound": "10000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.42",
+      "upperBound": "10500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.44",
+      "upperBound": "11000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.46",
+      "upperBound": "11500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.48",
+      "upperBound": "12000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.5",
+      "upperBound": "12500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.52",
+      "upperBound": "13000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.54",
+      "upperBound": "13500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.56",
+      "upperBound": "14000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.58",
+      "upperBound": "14500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.6",
+      "upperBound": "15000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.62",
+      "upperBound": "15500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.64",
+      "upperBound": "16000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.66",
+      "upperBound": "16500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.68",
+      "upperBound": "17000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.7",
+      "upperBound": "17500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.72",
+      "upperBound": "18000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.74",
+      "upperBound": "18500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.76",
+      "upperBound": "19000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.78",
+      "upperBound": "19500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.8",
+      "upperBound": "20000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.82",
+      "upperBound": "20500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.84",
+      "upperBound": "21000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.86",
+      "upperBound": "21500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.88",
+      "upperBound": "22000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.9",
+      "upperBound": "22500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.92",
+      "upperBound": "23000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.94",
+      "upperBound": "23500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.96",
+      "upperBound": "24000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "0.98",
+      "upperBound": "24500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "25000000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "XRP-USD",
+   "visibleOnUi": true
+  },
+  "ZEC-USD": {
+   "active": true,
+   "assetName": "ZEC",
+   "assetPrecision": 1,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1759642541197,
+   "description": "Zcash",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x5a45432d3200000000000000000000",
+    "syntheticResolution": 100,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "596.119",
+    "bidPrice": "595.976",
+    "dailyHigh": "628.620",
+    "dailyLow": "587.760",
+    "dailyPriceChange": "-24.218",
+    "dailyPriceChangePercentage": "-0.0391",
+    "dailyVolume": "898813.882800",
+    "dailyVolumeBase": "1473.2",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-603.9272"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-32.1890"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-6.3296"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-1.2556"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-81.9104"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0000"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0012"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0083"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "596.085115949999",
+    "lastPrice": "595.914",
+    "markPrice": "596.140043624999",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "449650.723500",
+    "openInterestBase": "755.1"
+   },
+   "name": "ZEC-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "L1",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "1",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "10.00",
+    "maxLimitOrderValue": "750000",
+    "maxMarketOrderValue": "150000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "2500000",
+    "minOrderSize": "0.1",
+    "minOrderSizeChange": "0.1",
+    "minPriceChange": "0.001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.3",
+      "upperBound": "750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.5",
+      "upperBound": "1250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.6",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.7",
+      "upperBound": "1750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.8",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.9",
+      "upperBound": "2250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "ZEC-USD",
+   "visibleOnUi": true
+  },
+  "ZRO-USD": {
+   "active": true,
+   "assetName": "ZRO",
+   "assetPrecision": 0,
+   "category": "Crypto",
+   "collateralAssetName": "USD",
+   "collateralAssetPrecision": 6,
+   "createdAt": 1758888192205,
+   "description": "LayerZero",
+   "isOffHours": false,
+   "isRfq": false,
+   "l2Config": {
+    "collateralId": "0x1",
+    "collateralResolution": 1000000,
+    "syntheticId": "0x5a524f2d3100000000000000000000",
+    "syntheticResolution": 10,
+    "type": "STARKX"
+   },
+   "marketStats": {
+    "askPrice": "0.6169",
+    "bidPrice": "0.6165",
+    "dailyHigh": "0.6507",
+    "dailyLow": "0.6128",
+    "dailyPriceChange": "-0.0259",
+    "dailyPriceChangePercentage": "-0.0406",
+    "dailyVolume": "89956.058600",
+    "dailyVolumeBase": "142532",
+    "deleverageLevels": {
+     "longPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "-1771.9760"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "-254.6582"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "-15.5634"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "-0.3426"
+      }
+     ],
+     "shortPositions": [
+      {
+       "level": 1,
+       "rankingLowerBound": "0"
+      },
+      {
+       "level": 2,
+       "rankingLowerBound": "0.0001"
+      },
+      {
+       "level": 3,
+       "rankingLowerBound": "0.0006"
+      },
+      {
+       "level": 4,
+       "rankingLowerBound": "0.0108"
+      }
+     ]
+    },
+    "fundingRate": "0.000013",
+    "indexPrice": "0.616737921749",
+    "lastPrice": "0.6128",
+    "markPrice": "0.617251818103",
+    "nextFundingRate": 1797966000000,
+    "openInterest": "147830.613055",
+    "openInterestBase": "239770"
+   },
+   "name": "ZRO-USD",
+   "referenceMarket": "null",
+   "status": "ACTIVE",
+   "subCategory": "Infra",
+   "tradingConfig": {
+    "hourlyFundingRateCap": "1",
+    "limitPriceCap": "0.15",
+    "limitPriceFloor": "0.15",
+    "maxLeverage": "10.00",
+    "maxLimitOrderValue": "750000",
+    "maxMarketOrderValue": "150000",
+    "maxNumOrders": "200",
+    "maxPositionValue": "2500000",
+    "minOrderSize": "10",
+    "minOrderSizeChange": "1",
+    "minPriceChange": "0.0001",
+    "openInterestLimit": "0",
+    "postWithdrawalMarginFactor": "0",
+    "riskFactorConfig": [
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.1",
+      "upperBound": "250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.2",
+      "upperBound": "500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.3",
+      "upperBound": "750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.4",
+      "upperBound": "1000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.5",
+      "upperBound": "1250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.6",
+      "upperBound": "1500000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.7",
+      "upperBound": "1750000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.8",
+      "upperBound": "2000000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "0.9",
+      "upperBound": "2250000"
+     },
+     {
+      "isAvailableForUsers": true,
+      "riskFactor": "1",
+      "upperBound": "2500000"
+     },
+     {
+      "isAvailableForUsers": false,
+      "riskFactor": "1",
+      "upperBound": "1000000000"
+     }
+    ],
+    "uPnlWithdrawable": false
+   },
+   "tradingHours": "CONTINUOUS",
+   "type": "PERPETUAL",
+   "uiName": "ZRO-USD",
+   "visibleOnUi": true
+  }
+ },
+ "orderly": {
+  "PERP_AAVE_USDC": {
+   "base_imr": 0.1,
+   "base_max": 1600,
+   "base_min": 0.01,
+   "base_mmr": 0.05,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.0075,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1723183264872,
+   "deviation_factor": 4.667,
+   "display_symbol_name": "AAVE",
+   "floor_funding": -0.0075,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 4.6867e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0350025,
+   "mark_index_price_deviation_floor": 0.9649975,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.01,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_AAVE_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_ASTER_USDC": {
+   "base_imr": 0.1,
+   "base_max": 420000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1758528721899,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "ASTER",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.08e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.05,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_ASTER_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_AVAX_USDC": {
+   "base_imr": 0.05,
+   "base_max": 54000,
+   "base_min": 0.01,
+   "base_mmr": 0.025,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.00375,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1707199271559,
+   "deviation_factor": 14,
+   "display_symbol_name": "AVAX",
+   "floor_funding": -0.00375,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.2222e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_AVAX_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_CRV_USDC": {
+   "base_imr": 0.1,
+   "base_max": 400000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1723788170828,
+   "deviation_factor": 1.75,
+   "display_symbol_name": "CRV",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 8.4e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.035,
+   "mark_index_price_deviation_floor": 0.965,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_CRV_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_DOGE_USDC": {
+   "base_imr": 0.02,
+   "base_max": 5800000,
+   "base_min": 1,
+   "base_mmr": 0.01,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.004875,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1709704850352,
+   "deviation_factor": 14,
+   "display_symbol_name": "DOGE",
+   "floor_funding": -0.004875,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.253e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.06825,
+   "mark_index_price_deviation_floor": 0.93175,
+   "min_notional": 10,
+   "price_range": 0.0191,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 1e-05,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_DOGE_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_ENA_USDC": {
+   "base_imr": 0.1,
+   "base_max": 1910000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1712124252229,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "ENA",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 6.4014e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 1e-05,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_ENA_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_HYPE_USDC": {
+   "base_imr": 0.05,
+   "base_max": 25000,
+   "base_min": 0.01,
+   "base_mmr": 0.025,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1733904678398,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "HYPE",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_HYPE_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_JUP_USDC": {
+   "base_imr": 0.1,
+   "base_max": 1150000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1707199268480,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "JUP",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 7.735e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_JUP_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_LINK_USDC": {
+   "base_imr": 0.05,
+   "base_max": 71000,
+   "base_min": 0.01,
+   "base_mmr": 0.025,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.00375,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1705645257492,
+   "deviation_factor": 14,
+   "display_symbol_name": "LINK",
+   "floor_funding": -0.00375,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 1.8182e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_LINK_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_LIT_USDC": {
+   "base_imr": 0.1,
+   "base_max": 60000,
+   "base_min": 0.1,
+   "base_mmr": 0.05,
+   "base_tick": 0.1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1767168026512,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "LIT",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.1481e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.1,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_LIT_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_LTC_USDC": {
+   "base_imr": 0.05,
+   "base_max": 5700,
+   "base_min": 0.01,
+   "base_mmr": 0.025,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.00375,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1741075262745,
+   "deviation_factor": 14,
+   "display_symbol_name": "LTC",
+   "floor_funding": -0.00375,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.2222e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.01,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_LTC_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_NEAR_USDC": {
+   "base_imr": 0.05,
+   "base_max": 223000,
+   "base_min": 0.1,
+   "base_mmr": 0.025,
+   "base_tick": 0.1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1711692037126,
+   "deviation_factor": 5,
+   "display_symbol_name": "NEAR",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.96e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.1,
+   "mark_index_price_deviation_floor": 0.9,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_NEAR_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_ONDO_USDC": {
+   "base_imr": 0.1,
+   "base_max": 620000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1714456867071,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "ONDO",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 5.8013e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_ONDO_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_PUMP_USDC": {
+   "base_imr": 0.1,
+   "base_max": 160000000,
+   "base_min": 100,
+   "base_mmr": 0.06,
+   "base_tick": 100,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1752548938939,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "PUMP",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.08e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.05,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 1e-06,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_PUMP_USDC",
+   "updated_time": 1796977678822
+  },
+  "PERP_SOL_USDC": {
+   "base_imr": 0.01,
+   "base_max": 19700,
+   "base_min": 0.01,
+   "base_mmr": 0.006,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.00375,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.003,
+   "created_time": 1702531287807,
+   "deviation_factor": 10.769,
+   "display_symbol_name": "SOL",
+   "floor_funding": -0.00375,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 1.0667e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.003,
+   "mark_index_price_deviation_cap": 1.04038375,
+   "mark_index_price_deviation_floor": 0.95961625,
+   "min_notional": 10,
+   "price_range": 0.0094,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.006,
+   "symbol": "PERP_SOL_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_SUI_USDC": {
+   "base_imr": 0.05,
+   "base_max": 340000,
+   "base_min": 1,
+   "base_mmr": 0.025,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.0075,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1705645277068,
+   "deviation_factor": 7,
+   "display_symbol_name": "SUI",
+   "floor_funding": -0.0075,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.81e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_SUI_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_TAO_USDC": {
+   "base_imr": 0.1,
+   "base_max": 1500,
+   "base_min": 0.001,
+   "base_mmr": 0.05,
+   "base_tick": 0.001,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1728626802987,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "TAO",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 8.4382e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.01,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_TAO_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_TIA_USDC": {
+   "base_imr": 0.1,
+   "base_max": 308000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1702531280674,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "TIA",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 8.0713e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_TIA_USDC",
+   "updated_time": 1796977678822
+  },
+  "PERP_UNI_USDC": {
+   "base_imr": 0.1,
+   "base_max": 45500,
+   "base_min": 0.1,
+   "base_mmr": 0.05,
+   "base_tick": 0.1,
+   "broker_id": null,
+   "cap_funding": 0.0045,
+   "cap_ir": 0.0002,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1755504103498,
+   "deviation_factor": 1.313,
+   "display_symbol_name": "UNI",
+   "floor_funding": -0.0045,
+   "floor_ir": -0.0002,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0059085,
+   "mark_index_price_deviation_floor": 0.9940915,
+   "min_notional": 10,
+   "price_range": 0.05,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_UNI_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_WLD_USDC": {
+   "base_imr": 0.1,
+   "base_max": 570000,
+   "base_min": 1,
+   "base_mmr": 0.05,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1708581632794,
+   "deviation_factor": 7,
+   "display_symbol_name": "WLD",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 7.31e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.14,
+   "mark_index_price_deviation_floor": 0.86,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_WLD_USDC",
+   "updated_time": 1796977678822
+  },
+  "PERP_XMR_USDC": {
+   "base_imr": 0.1,
+   "base_max": 1500,
+   "base_min": 0.01,
+   "base_mmr": 0.05,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.0075,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1761639051694,
+   "deviation_factor": 7,
+   "display_symbol_name": "XMR",
+   "floor_funding": -0.0075,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.2222e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.05,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.01,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_XMR_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_XPL_USDC": {
+   "base_imr": 0.1,
+   "base_max": 560000,
+   "base_min": 10,
+   "base_mmr": 0.05,
+   "base_tick": 10,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1758805879198,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "XPL",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 5.8013e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.1,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 1e-05,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_XPL_USDC",
+   "updated_time": 1796977678822
+  },
+  "PERP_XRP_USDC": {
+   "base_imr": 0.02,
+   "base_max": 430000,
+   "base_min": 1,
+   "base_mmr": 0.01,
+   "base_tick": 1,
+   "broker_id": null,
+   "cap_funding": 0.00375,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1709704850200,
+   "deviation_factor": 14,
+   "display_symbol_name": "XRP",
+   "floor_funding": -0.00375,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 1.6949e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.0191,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_XRP_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_ZEC_USDC": {
+   "base_imr": 0.05,
+   "base_max": 1820,
+   "base_min": 0.01,
+   "base_mmr": 0.025,
+   "base_tick": 0.01,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1760343028182,
+   "deviation_factor": 10.769,
+   "display_symbol_name": "ZEC",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 8,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 2.2222e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.21538,
+   "mark_index_price_deviation_floor": 0.78462,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.01,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_ZEC_USDC",
+   "updated_time": 1788641176560
+  },
+  "PERP_ZRO_USDC": {
+   "base_imr": 0.1,
+   "base_max": 45000,
+   "base_min": 0.1,
+   "base_mmr": 0.05,
+   "base_tick": 0.1,
+   "broker_id": null,
+   "cap_funding": 0.02,
+   "cap_ir": 0.0001,
+   "claim_insurance_fund_discount": 0.006,
+   "created_time": 1718947856106,
+   "deviation_factor": 2.625,
+   "display_symbol_name": "ZRO",
+   "floor_funding": -0.02,
+   "floor_ir": -0.0001,
+   "funding_period": 4,
+   "global_max_oi_cap": 1000000000.0,
+   "imr_factor": 9.282e-06,
+   "interest_rate": 0.0001,
+   "is_pretge": false,
+   "liquidation_tier": 2,
+   "liquidator_fee": 0.006,
+   "mark_index_price_deviation_cap": 1.0525,
+   "mark_index_price_deviation_floor": 0.9475,
+   "min_notional": 10,
+   "price_range": 0.03,
+   "price_scope": 0.6,
+   "quote_max": 100000,
+   "quote_min": 0,
+   "quote_tick": 0.0001,
+   "status": "ACTIVE",
+   "std_liquidation_fee": 0.012,
+   "symbol": "PERP_ZRO_USDC",
+   "updated_time": 1788641176560
+  }
+ },
+ "pacifica": {
+  "AAVE": {
+   "base_asset": "AAVE",
+   "created_at": 1754443188769,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "-0.00000105",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "-0.00000575",
+   "symbol": "AAVE",
+   "tick_size": "0.01"
+  },
+  "ASTER": {
+   "base_asset": "ASTER",
+   "created_at": 1758340295114,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "ASTER",
+   "tick_size": "0.00001"
+  },
+  "AVAX": {
+   "base_asset": "AVAX",
+   "created_at": 1758205267802,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "AVAX",
+   "tick_size": "0.001"
+  },
+  "CRV": {
+   "base_asset": "CRV",
+   "created_at": 1755226576561,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "CRV",
+   "tick_size": "0.0001"
+  },
+  "DOGE": {
+   "base_asset": "DOGE",
+   "created_at": 1753251581504,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "1",
+   "max_leverage": 20,
+   "max_order_size": "1000000",
+   "max_tick": "1000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "DOGE",
+   "tick_size": "0.00001"
+  },
+  "ENA": {
+   "base_asset": "ENA",
+   "created_at": 1753584068277,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "ENA",
+   "tick_size": "0.00001"
+  },
+  "HYPE": {
+   "base_asset": "HYPE",
+   "created_at": 1752885340917,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 20,
+   "max_order_size": "1000000",
+   "max_tick": "1000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "HYPE",
+   "tick_size": "0.001"
+  },
+  "JUP": {
+   "base_asset": "JUP",
+   "created_at": 1767596087494,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "-0.00002752",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.00000797",
+   "symbol": "JUP",
+   "tick_size": "0.0001"
+  },
+  "LINK": {
+   "base_asset": "LINK",
+   "created_at": 1754614641996,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "LINK",
+   "tick_size": "0.001"
+  },
+  "LIT": {
+   "base_asset": "LIT",
+   "created_at": 1766193978022,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "LIT",
+   "tick_size": "0.0001"
+  },
+  "LTC": {
+   "base_asset": "LTC",
+   "created_at": 1755047318599,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "LTC",
+   "tick_size": "0.01"
+  },
+  "NEAR": {
+   "base_asset": "NEAR",
+   "created_at": 1762962395532,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "NEAR",
+   "tick_size": "0.0001"
+  },
+  "PUMP": {
+   "base_asset": "PUMP",
+   "created_at": 1752514956730,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "1000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "PUMP",
+   "tick_size": "0.000001"
+  },
+  "SOL": {
+   "base_asset": "SOL",
+   "created_at": 1748881333944,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.00001074",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 20,
+   "max_order_size": "1000000",
+   "max_tick": "1000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "SOL",
+   "tick_size": "0.01"
+  },
+  "SUI": {
+   "base_asset": "SUI",
+   "created_at": 1753836168248,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "SUI",
+   "tick_size": "0.0001"
+  },
+  "TAO": {
+   "base_asset": "TAO",
+   "created_at": 1761976539697,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "TAO",
+   "tick_size": "0.01"
+  },
+  "UNI": {
+   "base_asset": "UNI",
+   "created_at": 1755225941761,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "UNI",
+   "tick_size": "0.001"
+  },
+  "WLD": {
+   "base_asset": "WLD",
+   "created_at": 1767147206864,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "-0.00005208",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 5,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "-0.00005856",
+   "symbol": "WLD",
+   "tick_size": "0.0001"
+  },
+  "XMR": {
+   "base_asset": "XMR",
+   "created_at": 1764738732608,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "XMR",
+   "tick_size": "0.01"
+  },
+  "XPL": {
+   "base_asset": "XPL",
+   "created_at": 1758810530393,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "1",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "1000000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "XPL",
+   "tick_size": "0.000001"
+  },
+  "XRP": {
+   "base_asset": "XRP",
+   "created_at": 1752885334917,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.00000913",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 20,
+   "max_order_size": "1000000",
+   "max_tick": "1000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "XRP",
+   "tick_size": "0.0001"
+  },
+  "ZEC": {
+   "base_asset": "ZEC",
+   "created_at": 1761531461413,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.01",
+   "max_leverage": 10,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "ZEC",
+   "tick_size": "0.01"
+  },
+  "ZRO": {
+   "base_asset": "ZRO",
+   "created_at": 1770790917065,
+   "execution_modes": [
+    "orderbook"
+   ],
+   "funding_rate": "0.0000125",
+   "instrument_type": "perpetual",
+   "isolated_only": false,
+   "lot_size": "0.1",
+   "max_leverage": 5,
+   "max_order_size": "1000000",
+   "max_tick": "10000000",
+   "min_order_size": "10",
+   "min_tick": "0",
+   "next_funding_rate": "0.0000125",
+   "symbol": "ZRO",
+   "tick_size": "0.0001"
+  }
+ }
+}

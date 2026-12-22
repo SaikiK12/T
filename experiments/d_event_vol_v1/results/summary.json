@@ -1,0 +1,428 @@
+{
+ "prereg_sha256": "d1215d4e784a6b673347dc6f21b9c2f10fa605c6aa9ad745fc169b3c4a9a1a88",
+ "window": [
+  "2024-11-21",
+  "2026-11-29"
+ ],
+ "calendar_days": 739,
+ "calendar_event_days": 62,
+ "events_used": 62,
+ "qualifying_days": {
+  "BTC": 739,
+  "ETH": 734
+ },
+ "spread_half_iv_by_year": {
+  "BTC": {
+   "2024": {
+    "half_iv": 0.5268869078205468,
+    "days": 41
+   },
+   "2025": {
+    "half_iv": 0.34659775284553795,
+    "days": 365
+   },
+   "2026": {
+    "half_iv": 0.481591931935368,
+    "days": 333
+   }
+  },
+  "ETH": {
+   "2024": {
+    "half_iv": 1.2637895964775254,
+    "days": 41
+   },
+   "2025": {
+    "half_iv": 0.9018698285725398,
+    "days": 365
+   },
+   "2026": {
+    "half_iv": 1.051599736116409,
+    "days": 333
+   }
+  }
+ },
+ "mark_half_spread_leg_bp_by_year": {
+  "BTC": {
+   "2024": 1.2731123286921793,
+   "2025": 1.0858352013272816,
+   "2026": 1.2410194707682733
+  },
+  "ETH": {
+   "2024": 2.8525516917293228,
+   "2025": 2.1668548628428925,
+   "2026": 2.658685710203961
+  }
+ },
+ "cash_bp_day": 1.13,
+ "bar_bp_day": 1.52,
+ "verdict": {
+  "T1": "NULL",
+  "T2": "NULL"
+ },
+ "trials": {
+  "T1": {
+   "events": 62,
+   "net0_mean_bp": 3.825,
+   "net0_t": 0.18059263886190105,
+   "bp_day_net0": 0.320943070991834,
+   "net1_mean_bp": -5.135,
+   "net1_t": -0.24219218792448005,
+   "bp_day_net1": -0.4307701151266356,
+   "net2_mean_bp": -14.094,
+   "net2_t": -0.6642765478055872,
+   "bp_day_net2": -1.182483301245105,
+   "net3_mean_bp": -23.054,
+   "net3_t": -1.0856520707496975,
+   "bp_day_net3": -1.9341964873635749,
+   "gross_t": 0.18059263886190105,
+   "net2_boot_t": -0.8163116728163734,
+   "net2_boot_p": 0.79,
+   "largest_event": {
+    "D": "2025-03-12",
+    "types": "CPI",
+    "net1_bp": 280.311
+   },
+   "net1_without_largest_mean_bp": -9.814,
+   "largest_share_of_net1_sum": null,
+   "net1_sum_bp": -318.339,
+   "worst_event": {
+    "D": "2025-11-20",
+    "types": "NFP",
+    "net1_bp": -709.75
+   },
+   "skew_net1": -1.464834684497855,
+   "share_events_net1_positive": 0.5967741935483871,
+   "days": 739,
+   "contrast_n_events": 62,
+   "contrast_mean_bp": 6.223,
+   "contrast_t": 0.26144758654778766,
+   "by_year": {
+    "2024": {
+     "events": 3,
+     "net1_sum_bp": -227.76011822797605,
+     "net1_mean_bp": -75.92003940932535
+    },
+    "2025": {
+     "events": 30,
+     "net1_sum_bp": 396.4916534343554,
+     "net1_mean_bp": 13.216388447811847
+    },
+    "2026": {
+     "events": 29,
+     "net1_sum_bp": -487.07065028496305,
+     "net1_mean_bp": -16.795539664998724
+    }
+   },
+   "best_year_share": null,
+   "by_type": {
+    "CPI": {
+     "events": 23,
+     "net1_mean_bp": -18.098,
+     "net1_t": -0.5530522218475454
+    },
+    "NFP": {
+     "events": 23,
+     "net1_mean_bp": 17.182,
+     "net1_t": 0.4260433976396722
+    },
+    "FOMC": {
+     "events": 16,
+     "net1_mean_bp": -18.58,
+     "net1_t": -0.5113860107190443
+    }
+   },
+   "by_coin": {
+    "BTC": {
+     "events": 62,
+     "net1_mean_bp": 24.356,
+     "net1_t": 1.3474388071252101,
+     "gross_mean_bp": 32.174,
+     "gross_t": 1.781321977596117
+    },
+    "ETH": {
+     "events": 62,
+     "net1_mean_bp": -34.625,
+     "net1_t": -1.2676822140953221,
+     "gross_mean_bp": -24.524,
+     "gross_t": -0.8984870179826615
+    }
+   },
+   "leave_one_coin_out": {
+    "BTC": {
+     "events": 62,
+     "net1_mean_bp": -34.625,
+     "net1_t": -1.2676822140953221
+    },
+    "ETH": {
+     "events": 62,
+     "net1_mean_bp": 24.356,
+     "net1_t": 1.3474388071252101
+    }
+   },
+   "verdict": "NULL"
+  },
+  "T2": {
+   "events": 62,
+   "net0_mean_bp": -3.825,
+   "net0_t": -0.18059263886190105,
+   "bp_day_net0": -0.320943070991834,
+   "net1_mean_bp": -12.785,
+   "net1_t": -0.6040694673613599,
+   "bp_day_net1": -1.0726562571103038,
+   "net2_mean_bp": -21.745,
+   "net2_t": -1.028229737643027,
+   "bp_day_net2": -1.8243694432287734,
+   "net3_mean_bp": -30.705,
+   "net3_t": -1.4530647954828106,
+   "bp_day_net3": -2.5760826293472436,
+   "gross_t": -0.18059263886190105,
+   "net2_boot_t": -1.2671825310873195,
+   "net2_boot_p": 0.8994,
+   "largest_event": {
+    "D": "2025-11-20",
+    "types": "NFP",
+    "net1_bp": 689.758
+   },
+   "net1_without_largest_mean_bp": -24.302,
+   "largest_share_of_net1_sum": null,
+   "net1_sum_bp": -792.693,
+   "worst_event": {
+    "D": "2025-03-12",
+    "types": "CPI",
+    "net1_bp": -297.304
+   },
+   "skew_net1": 1.4635342716568487,
+   "share_events_net1_positive": 0.3709677419354839,
+   "days": 739,
+   "contrast_n_events": 62,
+   "contrast_mean_bp": -6.223,
+   "contrast_t": -0.26144758654778766,
+   "by_year": {
+    "2024": {
+     "events": 3,
+     "net1_sum_bp": 170.2795313675276,
+     "net1_mean_bp": 56.75984378917587
+    },
+    "2025": {
+     "events": 30,
+     "net1_sum_bp": -921.2552554067692,
+     "net1_mean_bp": -30.70850851355897
+    },
+    "2026": {
+     "events": 29,
+     "net1_sum_bp": -41.71724996527291,
+     "net1_mean_bp": -1.4385258608714797
+    }
+   },
+   "best_year_share": null,
+   "by_type": {
+    "CPI": {
+     "events": 23,
+     "net1_mean_bp": 0.076,
+     "net1_t": 0.0023072908352260225
+    },
+    "NFP": {
+     "events": 23,
+     "net1_mean_bp": -35.204,
+     "net1_t": -0.8755526289947135
+    },
+    "FOMC": {
+     "events": 16,
+     "net1_mean_bp": 0.954,
+     "net1_t": 0.026292126850092832
+    }
+   },
+   "by_coin": {
+    "BTC": {
+     "events": 62,
+     "net1_mean_bp": -39.993,
+     "net1_t": -2.2158397094552176,
+     "gross_mean_bp": -32.174,
+     "gross_t": -1.781321977596117
+    },
+    "ETH": {
+     "events": 62,
+     "net1_mean_bp": 14.422,
+     "net1_t": 0.5287657810283549,
+     "gross_mean_bp": 24.524,
+     "gross_t": 0.8984870179826615
+    }
+   },
+   "leave_one_coin_out": {
+    "BTC": {
+     "events": 62,
+     "net1_mean_bp": 14.422,
+     "net1_t": 0.5287657810283549
+    },
+    "ETH": {
+     "events": 62,
+     "net1_mean_bp": -39.993,
+     "net1_t": -2.2158397094552176
+    }
+   },
+   "verdict": "NULL"
+  }
+ },
+ "describe": {
+  "BTC/2024/event": {
+   "days": 3,
+   "iv": 58.525,
+   "premium_bp": 234.02,
+   "move_bp": 207.806,
+   "move_over_premium": 0.888,
+   "move_minus_premium_bp": -26.213,
+   "move_minus_premium_t": -0.5823318015505531,
+   "half_spread_bp": 2.107,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.0,
+   "cost1_bp": 8.107
+  },
+  "BTC/2024/non_event": {
+   "days": 38,
+   "iv": 47.962,
+   "premium_bp": 191.781,
+   "move_bp": 159.4,
+   "move_over_premium": 0.831,
+   "move_minus_premium_bp": -32.381,
+   "move_minus_premium_t": -1.3600660873630932,
+   "half_spread_bp": 2.107,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.237,
+   "cost1_bp": 8.344
+  },
+  "BTC/2025/event": {
+   "days": 30,
+   "iv": 48.577,
+   "premium_bp": 194.241,
+   "move_bp": 146.955,
+   "move_over_premium": 0.757,
+   "move_minus_premium_bp": -47.285,
+   "move_minus_premium_t": -1.624996746211272,
+   "half_spread_bp": 1.386,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.25,
+   "cost1_bp": 7.636
+  },
+  "BTC/2025/non_event": {
+   "days": 335,
+   "iv": 38.483,
+   "premium_bp": 153.878,
+   "move_bp": 155.214,
+   "move_over_premium": 1.009,
+   "move_minus_premium_bp": 1.336,
+   "move_minus_premium_t": 0.1593545973384758,
+   "half_spread_bp": 1.386,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.209,
+   "cost1_bp": 7.595
+  },
+  "BTC/2026/event": {
+   "days": 29,
+   "iv": 42.132,
+   "premium_bp": 168.47,
+   "move_bp": 151.31,
+   "move_over_premium": 0.898,
+   "move_minus_premium_bp": -17.159,
+   "move_minus_premium_t": -0.7120680968658764,
+   "half_spread_bp": 1.926,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.052,
+   "cost1_bp": 7.977
+  },
+  "BTC/2026/non_event": {
+   "days": 304,
+   "iv": 37.435,
+   "premium_bp": 149.687,
+   "move_bp": 148.471,
+   "move_over_premium": 0.992,
+   "move_minus_premium_bp": -1.216,
+   "move_minus_premium_t": -0.15352058264798069,
+   "half_spread_bp": 1.926,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.221,
+   "cost1_bp": 8.146
+  },
+  "ETH/2024/event": {
+   "days": 3,
+   "iv": 69.115,
+   "premium_bp": 276.365,
+   "move_bp": 435.258,
+   "move_over_premium": 1.575,
+   "move_minus_premium_bp": 158.893,
+   "move_minus_premium_t": 2.5001982248649806,
+   "half_spread_bp": 5.053,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.0,
+   "cost1_bp": 11.053
+  },
+  "ETH/2024/non_event": {
+   "days": 38,
+   "iv": 64.339,
+   "premium_bp": 257.265,
+   "move_bp": 239.043,
+   "move_over_premium": 0.929,
+   "move_minus_premium_bp": -18.222,
+   "move_minus_premium_t": -0.5915545127569505,
+   "half_spread_bp": 5.053,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.237,
+   "cost1_bp": 11.29
+  },
+  "ETH/2025/event": {
+   "days": 30,
+   "iv": 72.25,
+   "premium_bp": 288.898,
+   "move_bp": 292.259,
+   "move_over_premium": 1.012,
+   "move_minus_premium_bp": 3.36,
+   "move_minus_premium_t": 0.07608018426390532,
+   "half_spread_bp": 3.606,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.25,
+   "cost1_bp": 9.856
+  },
+  "ETH/2025/non_event": {
+   "days": 333,
+   "iv": 61.785,
+   "premium_bp": 247.054,
+   "move_bp": 264.019,
+   "move_over_premium": 1.069,
+   "move_minus_premium_bp": 16.965,
+   "move_minus_premium_t": 1.0956821750210592,
+   "half_spread_bp": 3.606,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.21,
+   "cost1_bp": 9.816
+  },
+  "ETH/2026/event": {
+   "days": 29,
+   "iv": 53.81,
+   "premium_bp": 215.164,
+   "move_bp": 247.68,
+   "move_over_premium": 1.151,
+   "move_minus_premium_bp": 32.516,
+   "move_minus_premium_t": 0.9145345743787797,
+   "half_spread_bp": 4.205,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.052,
+   "cost1_bp": 10.257
+  },
+  "ETH/2026/non_event": {
+   "days": 301,
+   "iv": 49.131,
+   "premium_bp": 196.453,
+   "move_bp": 194.694,
+   "move_over_premium": 0.991,
+   "move_minus_premium_bp": -1.759,
+   "move_minus_premium_t": -0.1536849443685922,
+   "half_spread_bp": 4.205,
+   "fee_bp": 6.0,
+   "delivery_bp": 0.223,
+   "cost1_bp": 10.428
+  },
+  "controls_per_coin": {
+   "BTC": 341,
+   "ETH": 340
+  }
+ }
+}

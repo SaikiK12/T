@@ -1,0 +1,46 @@
+{
+ "fetched_utc": "2026-12-21T19:50:00Z",
+ "method": "Zendesk help-center API (the HTML pages answer a Cloudflare bot check from this container; https://www.deribit.com/kb/fees renders client-side and redirects to the support article)",
+ "files": {
+  "fees.txt": {
+   "title": "Fees",
+   "html_url": "https://support.deribit.com/hc/en-us/articles/25944746248989-Fees",
+   "api_url": "https://support.deribit.com/api/v2/help_center/en-us/articles/25944746248989.json",
+   "updated_at": "2026-12-16T21:29:36Z",
+   "raw_json_sha256": "0610c7824991f6bbfeae758ab3819e572f97e0d0d80849aab05cc884b8b724f0",
+   "text_sha256": "2df8ee92ebbfcb79a39f7567aab52d517561e5aa45b4cbbcfc97041a80344107",
+   "text": "article body with HTML tags removed and whitespace collapsed"
+  },
+  "inverse_options.txt": {
+   "title": "Inverse Options",
+   "html_url": "https://support.deribit.com/hc/en-us/articles/31424939096093-Inverse-Options",
+   "api_url": "https://support.deribit.com/api/v2/help_center/en-us/articles/31424939096093.json",
+   "updated_at": "2026-11-16T21:26:28Z",
+   "raw_json_sha256": "eb86eb5d069cbebbecbd65f56fe082b687b3baa615eba2ad10cf666b34bb5efa",
+   "text_sha256": "fbe4807c489720a5dd30e0599adcb9cd14c1af291840117df7f723d7442fca4d",
+   "text": "article body with HTML tags removed and whitespace collapsed"
+  },
+  "standard_margin.txt": {
+   "title": "Standard Margin",
+   "html_url": "https://support.deribit.com/hc/en-us/articles/25944811528477-Standard-Margin",
+   "api_url": "https://support.deribit.com/api/v2/help_center/en-us/articles/25944811528477.json",
+   "updated_at": "2026-11-11T22:30:27Z",
+   "raw_json_sha256": "bf2765325485f2dfb63498ba46e906897f7d641db9c05a033e36860d8dabadb1",
+   "text_sha256": "c069fc424f1adf8d6fa02244d1d36bd00d84b169629167953a55ef2cf182b548",
+   "text": "article body with HTML tags removed and whitespace collapsed"
+  }
+ },
+ "cross_check": {
+  "url": "https://web.archive.org/web/20261212143021/https://support.deribit.com/hc/en-us/articles/25944746248989-Fees",
+  "note": "Wayback copy of the fee page (page header 'Updated December 11, 2026'): same option fee row (Standard 3 / 3 bp, cap 12.5), same delivery table (BTC/ETH Daily Options 0%, BTC/ETH Options 0.015%)",
+  "sha256": "01a8425a3a3dfe82c0eacb4187e5370c78a4cae18c57a6a65b49c30e5ef02853"
+ },
+ "quotes": {
+  "option_fee": "Fee tier ... Options ... Fees in bps (maker/taker) ... Fee cap (% of premium) ... Standard None 1.5 / 3.5 3 / 3 12.5",
+  "fee_cap": "Options 12.5% Fee Cap The Cap: Fees on options trades or deliveries, cannot exceed 12.5% of the option's value.",
+  "delivery": "Delivery fees at expiry vary by product, with BTC/ETH Daily Options and BTC/ETH Weekly Futures exempt. ... BTC/ETH Daily Options 0% BTC/ETH Options 0.015% - this fee can never be higher than 12.5% of the option's value",
+  "daily_expiry": "Daily expiry is any option that doesn't expire on a Friday.",
+  "short_margin": "Short Call: MAX(0.15 - MAX((Strike - Index)/Index, 0), 0.1) + Mark Price of the Option Short Put: MAX(MAX(0.15 - MAX(Index - Strike, 0)/Index, 0.1) + Mark Price of the Option, Maintenance Margin)",
+  "long_margin": "Long Call/Put: The premium for a long option is paid in full, at the moment of purchase, from your cash balance."
+ }
+}

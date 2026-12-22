@@ -1,0 +1,12 @@
+{
+ "rid": "R702",
+ "prereg_sha256": "a45fdf29dedb9b8d987c9b445e9f6ebb0897e7dba8e0b8ed9b7c141a5b568cd2",
+ "impl": "f95305e4048c",
+ "rule": "cells with >= 40 discovery fills and mean net 1x > 0; top 3 by hour-clustered (CR1) t at 1x",
+ "usable_hours": 4.0481,
+ "any_cell_40_fills": true,
+ "eligible": 0,
+ "selected": [],
+ "split_utc": "2026-12-21T22:23:56.500000+00:00",
+ "written_utc": "2026-12-22T12:22:37Z"
+}

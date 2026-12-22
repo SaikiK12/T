@@ -1,0 +1,8 @@
+K=0.1 binance-futures: events 238, late(>60s) 0, actionable lag p50/p90 ms [11.0, 104.0], sides {'sell': 145, 'buy': 93}, years {'2021': 160, '2022': 13, '2023': 15, '2024': 28, '2025': 22}
+K=0.1 bybit: events 2473, late(>60s) 217, actionable lag p50/p90 ms [874.0, 20762.0], sides {'sell': 1239, 'buy': 1017}, years {'2021': 834, '2022': 467, '2023': 334, '2024': 265, '2025': 356}
+K=0.1 okex-swap: events 2704, late(>60s) 324, actionable lag p50/p90 ms [1890.0, 16495.0], sides {'sell': 1277, 'buy': 1103}, years {'2021': 853, '2022': 448, '2023': 424, '2024': 489, '2025': 166}
+K=0.1 pooled actionable 4874; calendar days 54; median burst usd 57858
+K=1.0 binance-futures: events 8, late(>60s) 0, actionable lag p50/p90 ms [12.0, 49.0], sides {'sell': 4, 'buy': 4}, years {'2021': 6, '2022': 0, '2023': 0, '2024': 0, '2025': 2}
+K=1.0 bybit: events 425, late(>60s) 66, actionable lag p50/p90 ms [2990.0, 27887.0], sides {'sell': 203, 'buy': 156}, years {'2021': 213, '2022': 68, '2023': 37, '2024': 22, '2025': 19}
+K=1.0 okex-swap: events 337, late(>60s) 86, actionable lag p50/p90 ms [2571.0, 17424.0], sides {'sell': 141, 'buy': 110}, years {'2021': 117, '2022': 44, '2023': 48, '2024': 32, '2025': 10}
+K=1.0 pooled actionable 618; calendar days 54; median burst usd 178928

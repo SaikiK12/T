@@ -1,0 +1,42 @@
+{
+ "fetched_utc": "2026-12-21T20:18:07Z",
+ "method": "HTTP GET with a browser User-Agent; HTML with script/style removed, tags stripped, whitespace collapsed (text is navigation plus article)",
+ "files": {
+  "aave_v3_overview.txt": {
+   "title": "Aave V3 Overview",
+   "url": "https://aave.com/docs/aave-v3/overview",
+   "final_url": "https://aave.com/docs/aave-v3/overview",
+   "raw_sha256": "2faa2c45bde20edff50fe74ce39b95ee8646ca858afc22fcbbdbc6a16f18d6a6",
+   "raw_bytes": 284125,
+   "text_sha256": "6ae5a7e47bba3d6b91aea030383282b8e35dcea74272543f7f481e4f4eb3a10b",
+   "text_chars": 6779
+  },
+  "compound_v3_interest_rates.txt": {
+   "title": "Compound III Interest Rates",
+   "url": "https://docs.compound.xyz/interest-rates/",
+   "final_url": "https://docs.compound.xyz/interest-rates/",
+   "raw_sha256": "04a7727de40218e095a973b1edfe3c7a90941430d19d1ff7d1ec45b603f07e22",
+   "raw_bytes": 181753,
+   "text_sha256": "d9224747e301621869becb429030a3acc955b436e6508705fb1163da52d4fc72",
+   "text_chars": 4596
+  },
+  "morpho_irm.txt": {
+   "title": "Morpho Interest Rate Model",
+   "url": "https://docs.morpho.org/learn/concepts/blue/irm/",
+   "final_url": "https://docs.morpho.org/learn/concepts/blue/irm/",
+   "raw_sha256": "d652a424a5cbdbda6a0520d2e1b622a6ebed9a836af5669c2dad448e9d270cc3",
+   "raw_bytes": 467149,
+   "text_sha256": "978108d55ccb392817b26a3f4cb048aae8ffae32a1864b553bb4b7201bb451a1",
+   "text_chars": 8964
+  },
+  "spark_savings.txt": {
+   "title": "Spark Savings",
+   "url": "https://docs.spark.finance/products/spark-savings",
+   "final_url": "https://docs.spark.finance/products/spark-savings",
+   "raw_sha256": "dd2327b77dd7495ff056f5ca4c1defadd2d2b21ac40870cd25fd7c36e63a7aaf",
+   "raw_bytes": 86615,
+   "text_sha256": "38e64fe5b98e736589094a142fbb00447d447476d4adf6afb20fb7fb9b4d950f",
+   "text_chars": 16327
+  }
+ }
+}

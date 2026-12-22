@@ -1,0 +1,18 @@
+{"perp_legs": 5808, "spot_legs": 1834, "dated_legs": 1258, "spot_legs_by_venue": {"binance_spot": 754, "kraken_spot": 593, "okx_spot": 487}, "dated_by_venue": {"deribit": 619, "kraken": 359, "binance_cm": 205, "binance_um": 52, "okx": 23}, "dated_with_hedge_by_venue": {"deribit": 619, "kraken": 359, "binance_cm": 205, "binance_um": 52, "okx": 23}, "a_pairs": {"all": 7779, "eea": 772}, "b_contracts": {"all": 1235, "eea": 978, "okx": 23}, "cost_source": {"book": 5105, "dated": 1258, "thin": 946, "default": 852, "proxy": 739}, "spot_cost_source": {"book": 1261, "thin": 343, "default": 230}, "a_pairs_untradeable": {"all": 0.13317907186013628, "eea": 0.11010362694300518}, "b_contracts_untradeable": {"all": 0.0, "eea": 0.0, "okx": 0.0}, "mondays": 305} load 40s
+A all L7 K10 done 51s
+A all L7 K20 done 61s
+A all L30 K10 done 71s
+A all L30 K20 done 82s
+A eea L7 K10 done 91s
+A eea L7 K20 done 101s
+A eea L30 K10 done 111s
+A eea L30 K20 done 120s
+B all L7 K5 done 131s
+B all L30 K5 done 141s
+B eea L7 K5 done 152s
+B eea L30 K5 done 162s
+B okx L7 K5 done 171s
+B okx L30 K5 done 181s
+placebo A done 210s
+placebo B done 253s
+verdict A NULL B NULL; 253s

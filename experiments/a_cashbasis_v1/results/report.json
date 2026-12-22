@@ -1,0 +1,429 @@
+{
+  "round": "R601",
+  "lane": "a_cashbasis_v1",
+  "prereg_sha256": "3961e5e1caa4cc1da96b37e4f98dbca28bc58d14526bb1d790893a971fa44a74",
+  "script_sha256": "3c3192677a8f382d1fef178b3d149fa62859098fc2cc3da5124941866f129f03",
+  "commit": "6960fe72635f6fa0a1bd402762c8a301a99c32d3",
+  "starts": [
+    "2026-12-21T22:57:49+00:00"
+  ],
+  "inputs_verified": 22,
+  "run_utc": "2026-12-21T23:02:01+00:00",
+  "seconds": 252.7,
+  "perp_legs": 5808,
+  "spot_legs": 1834,
+  "dated_legs": 1258,
+  "spot_legs_by_venue": {
+    "binance_spot": 754,
+    "kraken_spot": 593,
+    "okx_spot": 487
+  },
+  "dated_by_venue": {
+    "deribit": 619,
+    "kraken": 359,
+    "binance_cm": 205,
+    "binance_um": 52,
+    "okx": 23
+  },
+  "dated_with_hedge_by_venue": {
+    "deribit": 619,
+    "kraken": 359,
+    "binance_cm": 205,
+    "binance_um": 52,
+    "okx": 23
+  },
+  "a_pairs": {
+    "all": 7779,
+    "eea": 772
+  },
+  "b_contracts": {
+    "all": 1235,
+    "eea": 978,
+    "okx": 23
+  },
+  "cost_source": {
+    "book": 5105,
+    "dated": 1258,
+    "thin": 946,
+    "default": 852,
+    "proxy": 739
+  },
+  "spot_cost_source": {
+    "book": 1261,
+    "thin": 343,
+    "default": 230
+  },
+  "a_pairs_untradeable": {
+    "all": 0.13317907186013628,
+    "eea": 0.11010362694300518
+  },
+  "b_contracts_untradeable": {
+    "all": 0.0,
+    "eea": 0.0,
+    "okx": 0.0
+  },
+  "mondays": 305,
+  "decided_cost_x": 2,
+  "alpha_per_cell": 0.008333333333333333,
+  "cells": 6,
+  "verdict_A": "NULL",
+  "verdict_B": "NULL",
+  "books": {
+    "A": {
+      "verdict": "NULL",
+      "lead_cell": "L30 K10",
+      "decided_sealed_pass": {
+        "L7 K10": false,
+        "L7 K20": false,
+        "L30 K10": false,
+        "L30 K20": false
+      },
+      "lead_sealed_excess_bp_day": -0.5688304363600357,
+      "any_sealed_position": true,
+      "top_assets": [
+        {
+          "window": "history",
+          "asset": "NEARUSDT",
+          "net2x_units": 5.270382575866196
+        },
+        {
+          "window": "history",
+          "asset": "1000PEPEUSDT",
+          "net2x_units": 5.036778380406372
+        },
+        {
+          "window": "history",
+          "asset": "SOLUSDT",
+          "net2x_units": 2.2674969443038258
+        },
+        {
+          "window": "history",
+          "asset": "LINKUSDT",
+          "net2x_units": 1.9820149504891136
+        },
+        {
+          "window": "history",
+          "asset": "AVAXUSDT",
+          "net2x_units": 1.7891830940139601
+        },
+        {
+          "window": "history",
+          "asset": "BCHUSDT",
+          "net2x_units": 1.4777248117132222
+        },
+        {
+          "window": "history",
+          "asset": "ADAUSDT",
+          "net2x_units": 1.1948236007440411
+        },
+        {
+          "window": "history",
+          "asset": "BTCUSDT",
+          "net2x_units": 1.1359444958491176
+        },
+        {
+          "window": "sealed",
+          "asset": "RIVERUSDT",
+          "net2x_units": 0.035002677274718605
+        },
+        {
+          "window": "sealed",
+          "asset": "X:MNT",
+          "net2x_units": -0.006258799688411823
+        },
+        {
+          "window": "sealed",
+          "asset": "PONSUSDT",
+          "net2x_units": -0.012696915200135417
+        },
+        {
+          "window": "sealed",
+          "asset": "ORDIUSDT",
+          "net2x_units": -0.01541474052191877
+        },
+        {
+          "window": "sealed",
+          "asset": "PAXGUSDT",
+          "net2x_units": -0.016081570180157233
+        },
+        {
+          "window": "sealed",
+          "asset": "OPNUSDT",
+          "net2x_units": -0.027690977089747534
+        },
+        {
+          "window": "sealed",
+          "asset": "X:XDC",
+          "net2x_units": -0.03596772077177722
+        },
+        {
+          "window": "sealed",
+          "asset": "BATUSDT",
+          "net2x_units": -0.05916848044981028
+        }
+      ],
+      "bottom_assets": [
+        {
+          "window": "history",
+          "asset": "AKTUSDT",
+          "net2x_units": -0.08053490104316399
+        },
+        {
+          "window": "history",
+          "asset": "SYNUSDT",
+          "net2x_units": -0.16829569162625907
+        },
+        {
+          "window": "history",
+          "asset": "KAITOUSDT",
+          "net2x_units": -0.2325010302151573
+        },
+        {
+          "window": "history",
+          "asset": "CAKEUSDT",
+          "net2x_units": -0.2451097717111359
+        },
+        {
+          "window": "history",
+          "asset": "ESPORTSUSDT",
+          "net2x_units": -0.3671112402529895
+        },
+        {
+          "window": "sealed",
+          "asset": "ORDIUSDT",
+          "net2x_units": -0.01541474052191877
+        },
+        {
+          "window": "sealed",
+          "asset": "PAXGUSDT",
+          "net2x_units": -0.016081570180157233
+        },
+        {
+          "window": "sealed",
+          "asset": "OPNUSDT",
+          "net2x_units": -0.027690977089747534
+        },
+        {
+          "window": "sealed",
+          "asset": "X:XDC",
+          "net2x_units": -0.03596772077177722
+        },
+        {
+          "window": "sealed",
+          "asset": "BATUSDT",
+          "net2x_units": -0.05916848044981028
+        }
+      ],
+      "exit_reasons": [
+        {
+          "window": "history",
+          "reason": "end",
+          "n": 5
+        },
+        {
+          "window": "history",
+          "reason": "spread",
+          "n": 93
+        },
+        {
+          "window": "sealed",
+          "reason": "dead",
+          "n": 1
+        },
+        {
+          "window": "sealed",
+          "reason": "end",
+          "n": 5
+        },
+        {
+          "window": "sealed",
+          "reason": "spread",
+          "n": 2
+        }
+      ],
+      "stale_holds_30d": [
+        {
+          "asset": "CAKEUSDT",
+          "long": "binance_spot|CAKEUSDT",
+          "short": "dydx|CAKE-USD",
+          "entry_date": "2025-03-03",
+          "exit_date": "2025-06-30",
+          "reason": "spread",
+          "unobserved": 32,
+          "net2x_units": -0.2451097717111359
+        }
+      ]
+    },
+    "B": {
+      "verdict": "NULL",
+      "lead_cell": "L30 K5",
+      "decided_sealed_pass": {
+        "L7 K5": false,
+        "L30 K5": false
+      },
+      "lead_sealed_excess_bp_day": -1.2507548933968973,
+      "any_sealed_position": true,
+      "top_assets": [
+        {
+          "window": "history",
+          "asset": "ADAUSDT",
+          "net2x_units": 0.3464194109168756
+        },
+        {
+          "window": "history",
+          "asset": "BNBUSDT",
+          "net2x_units": 0.292542091556968
+        },
+        {
+          "window": "history",
+          "asset": "DOTUSDT",
+          "net2x_units": 0.25639301179940466
+        },
+        {
+          "window": "history",
+          "asset": "XRPUSDT",
+          "net2x_units": 0.25076310971676086
+        },
+        {
+          "window": "history",
+          "asset": "LINKUSDT",
+          "net2x_units": 0.15490087262753022
+        },
+        {
+          "window": "history",
+          "asset": "BCHUSDT",
+          "net2x_units": 0.05231922277033542
+        },
+        {
+          "window": "history",
+          "asset": "ETHUSDT",
+          "net2x_units": 0.04863245019390504
+        },
+        {
+          "window": "history",
+          "asset": "SOLUSDT",
+          "net2x_units": 0.015417056258684742
+        },
+        {
+          "window": "sealed",
+          "asset": "ETHUSDT",
+          "net2x_units": 0.00594472569614817
+        },
+        {
+          "window": "sealed",
+          "asset": "BTCUSDT",
+          "net2x_units": 0.0003370194074029517
+        },
+        {
+          "window": "sealed",
+          "asset": "SOLUSDT",
+          "net2x_units": -0.0199688715192875
+        }
+      ],
+      "bottom_assets": [
+        {
+          "window": "history",
+          "asset": "BCHUSDT",
+          "net2x_units": 0.05231922277033542
+        },
+        {
+          "window": "history",
+          "asset": "ETHUSDT",
+          "net2x_units": 0.04863245019390504
+        },
+        {
+          "window": "history",
+          "asset": "SOLUSDT",
+          "net2x_units": 0.015417056258684742
+        },
+        {
+          "window": "history",
+          "asset": "BTCUSDT",
+          "net2x_units": 0.005432212993846559
+        },
+        {
+          "window": "history",
+          "asset": "LTCUSDT",
+          "net2x_units": -0.01562407716332206
+        },
+        {
+          "window": "sealed",
+          "asset": "ETHUSDT",
+          "net2x_units": 0.00594472569614817
+        },
+        {
+          "window": "sealed",
+          "asset": "BTCUSDT",
+          "net2x_units": 0.0003370194074029517
+        },
+        {
+          "window": "sealed",
+          "asset": "SOLUSDT",
+          "net2x_units": -0.0199688715192875
+        }
+      ],
+      "exit_reasons": [
+        {
+          "window": "history",
+          "reason": "expiry",
+          "n": 22
+        },
+        {
+          "window": "history",
+          "reason": "spread",
+          "n": 81
+        },
+        {
+          "window": "sealed",
+          "reason": "end",
+          "n": 2
+        },
+        {
+          "window": "sealed",
+          "reason": "spread",
+          "n": 1
+        }
+      ],
+      "stale_holds_30d": []
+    }
+  },
+  "placebo_lead": {
+    "A": {
+      "history": {
+        "real_net2x_bp_day": 7.289738434877218,
+        "placebo_mean": -1.519165833859959,
+        "placebo_p95": -0.21658876348517114,
+        "share_placebo_at_or_above_real": 0.0,
+        "replicas": 100
+      },
+      "sealed": {
+        "real_net2x_bp_day": 0.5332920986392121,
+        "placebo_mean": -4.400770139138137,
+        "placebo_p95": -0.08265093482352277,
+        "share_placebo_at_or_above_real": 0.01,
+        "replicas": 100
+      }
+    },
+    "B": {
+      "history": {
+        "real_net2x_bp_day": 0.6903993031744057,
+        "placebo_mean": -0.8445430655558726,
+        "placebo_p95": -0.4579597013839163,
+        "share_placebo_at_or_above_real": 0.0,
+        "replicas": 100
+      },
+      "sealed": {
+        "real_net2x_bp_day": -0.14863235839764977,
+        "placebo_mean": -0.36191404354704226,
+        "placebo_p95": -0.018516653276186512,
+        "share_placebo_at_or_above_real": 0.17,
+        "replicas": 100
+      }
+    }
+  },
+  "deviations": [
+    "binance_cm BNBUSD_ contracts carry the key X:BN in contracts.csv (base parsed as BN with quote BUSD); they are matched to the BNBUSDT perp, the same asset (dated_asset).",
+    "the exit 'at the close of the last day with tau <= 2' is taken as the first daily instant with tau <= 2 days (the position is closed at that 00:00 UTC close, before expiry)."
+  ],
+  "program_trials_at_run": 9785988
+}

@@ -1,0 +1,58 @@
+{
+ "calls": {
+  "api-evm.orderly.org": 26,
+  "api.pacifica.fi": 24,
+  "api.starknet.extended.exchange": 26
+ },
+ "cap_ir": {
+  "AAVE": 0.0001,
+  "ASTER": 0.0001,
+  "AVAX": 0.0001,
+  "CRV": 0.0001,
+  "DOGE": 0.0001,
+  "ENA": 0.0001,
+  "HYPE": 0.0001,
+  "JUP": 0.0001,
+  "LINK": 0.0001,
+  "LIT": 0.0001,
+  "LTC": 0.0001,
+  "NEAR": 0.0001,
+  "ONDO": 0.0001,
+  "PUMP": 0.0001,
+  "SOL": 0.0001,
+  "SUI": 0.0001,
+  "TAO": 0.0001,
+  "TIA": 0.0001,
+  "UNI": 0.0002,
+  "WLD": 0.0001,
+  "XMR": 0.0001,
+  "XPL": 0.0001,
+  "XRP": 0.0001,
+  "ZEC": 0.0001,
+  "ZRO": 0.0001
+ },
+ "coins": 25,
+ "entry_cost_extended": {
+  "coins": 25,
+  "max_entry_bp": 25.0085,
+  "mean_entry_bp": 15.869952000000001,
+  "no_book_leg_sides": 0,
+  "round_trip_if_exit_equals_entry_bp": 31.739904000000003
+ },
+ "entry_cost_pacifica": {
+  "coins": 23,
+  "max_entry_bp": 36.2298,
+  "mean_entry_bp": 16.89991739130435,
+  "no_book_leg_sides": 0,
+  "round_trip_if_exit_equals_entry_bp": 33.7998347826087
+ },
+ "entry_day": "2026-12-23",
+ "freeze_day": "2026-12-22",
+ "kill_at_entry": {
+  "checked": 25,
+  "killed": false,
+  "unknown": [],
+  "wide": []
+ },
+ "taken_utc": "2026-12-22T18:30:57+00:00"
+}
