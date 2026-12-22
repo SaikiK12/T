@@ -134,6 +134,13 @@ class Costs(unittest.TestCase):
         self.assertTrue(radar.mechanism(5e-5, 1e-4).startswith("design gap"))         # Paradex TradFi (x0.5)
         self.assertTrue(radar.mechanism(1e-4, 5e-5).startswith("inverse design"))
         self.assertTrue(radar.mechanism(1e-4, 1.2e-4).startswith("level gap"))
+        # Orderly pulls the rate to its 0.01% interest only within +-0.01% (cap_ir): a narrower clamp than +-0.05%
+        self.assertTrue(radar.mechanism(1e-4, 1e-4, 1e-4, 5e-4).startswith("clamp gap"))
+        self.assertTrue(radar.mechanism(1e-4, 1e-4, 5e-4, 1e-4).startswith("inverse clamp"))
+        self.assertTrue(radar.mechanism(1e-4, 1e-4, 4e-4, 5e-4).startswith("level gap"))     # BTC +-0.04%
+        self.assertEqual(radar.band_of("orderly", {"interest": 1e-4, "band": 1e-4}), 1e-4)
+        self.assertEqual(radar.band_of("pacifica", {"interest": 1e-4}), 5e-4)
+        self.assertIsNone(radar.band_of("dydx", {}))
 
 
 # Fixtures: rows trimmed from each venue's public API on 2026-12-22 (NEWVENUES unit), plus hand-built days.

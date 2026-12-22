@@ -288,6 +288,15 @@ class NewVenues(unittest.TestCase):
         self.assertAlmostEqual(fm.structural_gap("orderly_zero", "okx") / fm.BP, 3.0)
         self.assertAlmostEqual(fm.structural_gap("extended_rwa", "extended") / fm.BP, 2.475)
 
+    def test_orderly_clamp_gap_curve(self):
+        # long Orderly (clamp +-0.01%) / short Pacifica (+-0.05%) at the same 8 h premium, bp/day:
+        # -0.03%: Orderly 3 x (-0.03% + 0.01%) = -6, Pacifica 24 x 0.01%/8 = +3 -> the short collects 9 more
+        # +0.10%: Orderly 3 x (0.10% - 0.01%) = 27, Pacifica 24 x (0.10% - 0.05%)/8 = 15 -> -12
+        c = dict(fm.gap_curve("orderly", "pacifica", [-0.0003, 0.0, 0.001]))
+        self.assertAlmostEqual(c[-0.0003] / fm.BP, 9.0)
+        self.assertAlmostEqual(c[0.0] / fm.BP, 0.0)
+        self.assertAlmostEqual(c[0.001] / fm.BP, -12.0)
+
 
 class FetchedSamples(unittest.TestCase):
     def _csv(self, name):

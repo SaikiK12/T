@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-22T16:55:10Z",
- "clock_ms": 1797955200000,
- "first_run": true,
+ "run_utc": "2026-12-22T17:41:07Z",
+ "clock_ms": 1797958800000,
+ "first_run": false,
  "discovery": {
   "sources": {
    "defillama_derivatives_volume": "blocked: HTTP 402: {\"status\":402,\"title\":\"This endpoint is only available on the DefiLlama Pro API\",\"detail\":\"The free API does not serve this endpoint. Send th",
@@ -81,11 +81,6 @@
     "source": "defillama_open_interest"
    },
    {
-    "name": "Apex Omni",
-    "rank": 23,
-    "source": "defillama_open_interest"
-   },
-   {
     "name": "XOX Perps",
     "rank": 24,
     "source": "defillama_open_interest"
@@ -98,16 +93,6 @@
    {
     "name": "Polymarket Perps",
     "rank": 27,
-    "source": "defillama_open_interest"
-   },
-   {
-    "name": "Pacifica Perps",
-    "rank": 28,
-    "source": "defillama_open_interest"
-   },
-   {
-    "name": "Extended Perps",
-    "rank": 29,
     "source": "defillama_open_interest"
    },
    {
@@ -126,11 +111,6 @@
     "source": "defillama_open_interest"
    },
    {
-    "name": "Orderly Perps",
-    "rank": 33,
-    "source": "defillama_open_interest"
-   },
-   {
     "name": "Bullbit PERP DEX",
     "rank": 34,
     "source": "defillama_open_interest"
@@ -138,11 +118,6 @@
    {
     "name": "BULK",
     "rank": 36,
-    "source": "defillama_open_interest"
-   },
-   {
-    "name": "Aevo Perps",
-    "rank": 37,
     "source": "defillama_open_interest"
    },
    {
@@ -201,12 +176,12 @@
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "Ourbit (Futures)",
-    "rank": 13,
+    "name": "DipTrade (Futures)",
+    "rank": 12,
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "DipTrade (Futures)",
+    "name": "Ourbit (Futures)",
     "rank": 14,
     "source": "coingecko_derivatives_volume"
    },
@@ -216,12 +191,12 @@
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "Biconomy (Futures)",
+    "name": "XT.COM (Derivatives)",
     "rank": 19,
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "XT.COM (Derivatives)",
+    "name": "Biconomy (Futures)",
     "rank": 20,
     "source": "coingecko_derivatives_volume"
    },
@@ -256,12 +231,12 @@
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "Bitrue (Futures)",
+    "name": "Variational Omni",
     "rank": 28,
     "source": "coingecko_derivatives_volume"
    },
    {
-    "name": "Variational Omni",
+    "name": "Bitrue (Futures)",
     "rank": 29,
     "source": "coingecko_derivatives_volume"
    },
@@ -316,7 +291,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Grvt Perps",
@@ -326,7 +301,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Antarctic",
@@ -336,7 +311,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "QFEX",
@@ -346,7 +321,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "edgeX V2",
@@ -356,7 +331,7 @@
    "status": 200,
    "funding_field": false,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Phoenix Perp",
@@ -366,7 +341,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "PopDEX Perps",
@@ -376,7 +351,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Ondo Perps",
@@ -386,7 +361,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Derive V3 Perps",
@@ -396,7 +371,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Veranta",
@@ -406,7 +381,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Contango V2",
@@ -416,7 +391,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "AZverse Perps",
@@ -426,7 +401,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Arcus Perps",
@@ -436,7 +411,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "SoDEX Perps",
@@ -446,17 +421,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Apex Omni",
-   "rank": 23,
-   "source": "defillama_open_interest",
-   "probe": "https://omni.apex.exchange/api/v3/ticker?symbol=BTCUSDT",
-   "status": 200,
-   "funding_field": true,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "XOX Perps",
@@ -466,7 +431,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "entropy.io",
@@ -476,7 +441,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Polymarket Perps",
@@ -486,27 +451,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Pacifica Perps",
-   "rank": 28,
-   "source": "defillama_open_interest",
-   "probe": "https://api.pacifica.fi/api/v1/info",
-   "status": 200,
-   "funding_field": true,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Extended Perps",
-   "rank": 29,
-   "source": "defillama_open_interest",
-   "probe": "https://api.starknet.extended.exchange/api/v1/info/markets",
-   "status": 200,
-   "funding_field": true,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "RISEx",
@@ -516,7 +461,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Nado Perps",
@@ -526,7 +471,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "TxFlow Perps",
@@ -536,17 +481,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Orderly Perps",
-   "rank": 33,
-   "source": "defillama_open_interest",
-   "probe": "https://api-evm.orderly.org/v1/public/funding_rates",
-   "status": 200,
-   "funding_field": true,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Bullbit PERP DEX",
@@ -556,7 +491,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "BULK",
@@ -566,17 +501,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Aevo Perps",
-   "rank": 37,
-   "source": "defillama_open_interest",
-   "probe": "https://api.aevo.xyz/funding?instrument_name=BTC-PERP",
-   "status": 200,
-   "funding_field": true,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Ostium",
@@ -586,7 +511,7 @@
    "status": 200,
    "funding_field": false,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "SunX",
@@ -596,7 +521,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Paragon",
@@ -606,7 +531,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "CoinW (Futures)",
@@ -616,7 +541,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "WEEX (Futures)",
@@ -626,7 +551,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Tapbit (Futures)",
@@ -636,7 +561,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "no: AMF blacklist www.tapbit.com (Crypto-actifs, 2025-05-07)"
   },
   {
    "name": "KCEX (Futures)",
@@ -646,7 +571,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Toobit Futures",
@@ -656,7 +581,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "BYDFi (Futures)",
@@ -666,7 +591,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "CoinUp.io (Futures)",
@@ -676,7 +601,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "OrangeX Futures",
@@ -686,27 +611,27 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
-   "name": "Ourbit (Futures)",
-   "rank": 13,
+   "name": "DipTrade (Futures)",
+   "rank": 12,
    "source": "coingecko_derivatives_volume",
    "probe": "",
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
-   "name": "DipTrade (Futures)",
+   "name": "Ourbit (Futures)",
    "rank": 14,
    "source": "coingecko_derivatives_volume",
    "probe": "",
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Deepcoin (Derivatives)",
@@ -716,27 +641,27 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
-  },
-  {
-   "name": "Biconomy (Futures)",
-   "rank": 19,
-   "source": "coingecko_derivatives_volume",
-   "probe": "",
-   "status": null,
-   "funding_field": null,
-   "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "XT.COM (Derivatives)",
-   "rank": 20,
+   "rank": 19,
    "source": "coingecko_derivatives_volume",
    "probe": "https://fapi.xt.com/future/market/v1/public/q/funding-rate?symbol=btc_usdt",
    "status": 200,
    "funding_field": true,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
+  },
+  {
+   "name": "Biconomy (Futures)",
+   "rank": 20,
+   "source": "coingecko_derivatives_volume",
+   "probe": "",
+   "status": null,
+   "funding_field": null,
+   "design": "not documented in lab/funding_math.py: read the venue docs",
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Hotcoin (Futures)",
@@ -746,7 +671,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Bitunix Futures",
@@ -756,7 +681,7 @@
    "status": 200,
    "funding_field": true,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "no: AMF blacklist www.bitunix.com (Produits_d\u00e9riv\u00e9s_sur_crypto-actifs, 2025-03-12)"
   },
   {
    "name": "Zoomex (Futures)",
@@ -766,7 +691,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "no: AMF blacklist www.zoomex.com (Crypto-actifs, 2024-06-04)"
   },
   {
    "name": "AlphaX (Futures)",
@@ -776,7 +701,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "no: AMF blacklist www.alphax.com (Produits_d\u00e9riv\u00e9s_sur_crypto-actifs, 2026-09-28)"
   },
   {
    "name": "BingX (Futures)",
@@ -786,7 +711,7 @@
    "status": 200,
    "funding_field": true,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "WhiteBIT Futures",
@@ -796,27 +721,27 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
-   "name": "Bitrue (Futures)",
+   "name": "Variational Omni",
    "rank": 28,
    "source": "coingecko_derivatives_volume",
    "probe": "",
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
-   "name": "Variational Omni",
+   "name": "Bitrue (Futures)",
    "rank": 29,
    "source": "coingecko_derivatives_volume",
    "probe": "",
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "Kalshi",
@@ -826,7 +751,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "LBank (Futures)",
@@ -836,7 +761,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "PrimeXBT",
@@ -846,7 +771,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "no: AMF blacklist www.primexbt.com (Forex, 2021-06-07)"
   },
   {
    "name": "EVEDEX",
@@ -856,7 +781,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "BitKan (Futures)",
@@ -866,7 +791,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "BigONE Futures",
@@ -876,7 +801,7 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "HTX Futures",
@@ -886,7 +811,7 @@
    "status": 200,
    "funding_field": true,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   },
   {
    "name": "BTSE (Futures)",
@@ -896,33 +821,69 @@
    "status": null,
    "funding_field": null,
    "design": "not documented in lab/funding_math.py: read the venue docs",
-   "access": "unverified for French residents (no lab access note)"
+   "access": "unverified for French residents (no lab access note; no AMF blacklist row in the 2026-12-14 copy)"
   }
  ],
  "funding": {
   "venues": {
-   "okx": {
-    "contracts": 558,
-    "fetched": 532,
-    "jobs": 532,
-    "stock_like": 0
+   "paradex": {
+    "contracts": 76,
+    "fetched": 76,
+    "jobs": 76,
+    "stock_like": 37
    },
    "bitget": {
     "contracts": 922,
-    "fetched": 644,
-    "jobs": 644,
+    "fetched": 667,
+    "jobs": 667,
     "stock_like": 461
+   },
+   "okx": {
+    "contracts": 558,
+    "fetched": 540,
+    "jobs": 540,
+    "stock_like": 0
    },
    "aster": {
     "contracts": 584,
-    "fetched": 365,
-    "jobs": 493,
+    "fetched": 383,
+    "jobs": 511,
     "stock_like": 0
+   },
+   "extended": {
+    "contracts": 336,
+    "fetched": 83,
+    "jobs": 314,
+    "stock_like": 137
    },
    "deribit": {
     "contracts": 160,
     "fetched": 0,
-    "jobs": 152,
+    "jobs": 153,
+    "stock_like": 0
+   },
+   "apex": {
+    "contracts": 113,
+    "fetched": 110,
+    "jobs": 110,
+    "stock_like": 0
+   },
+   "aevo": {
+    "contracts": 102,
+    "fetched": 98,
+    "jobs": 98,
+    "stock_like": 33
+   },
+   "pacifica": {
+    "contracts": 80,
+    "fetched": 80,
+    "jobs": 80,
+    "stock_like": 0
+   },
+   "orderly": {
+    "contracts": 67,
+    "fetched": 65,
+    "jobs": 65,
     "stock_like": 0
    },
    "dydx": {
@@ -934,46 +895,63 @@
   },
   "errors": {},
   "skipped": {
-   "deribit": 152,
-   "aster": 128
+   "aster": 128,
+   "deribit": 153,
+   "extended": 231
   },
-  "coins_on_two_or_more": 667,
+  "coins_on_two_or_more": 720,
   "summary": {
    "inverse design": {
-    "pairs": 107,
-    "median_gap14": 0.587,
-    "share_net_pos": 0.093,
-    "gems": 3,
+    "pairs": 246,
+    "median_gap14": 1.034,
+    "share_net_pos": 0.081,
+    "gems": 6,
     "best": "H100",
-    "best_net1": 238.939
+    "best_net1": 240.167
    },
    "stock/RWA perps, both legs": {
-    "pairs": 436,
-    "median_gap14": 0.605,
-    "share_net_pos": 0.034,
-    "gems": 1,
+    "pairs": 780,
+    "median_gap14": 1.099,
+    "share_net_pos": 0.032,
+    "gems": 4,
     "best": "H100",
-    "best_net1": 238.939
+    "best_net1": 240.167
    },
    "level gap": {
-    "pairs": 717,
-    "median_gap14": 2.128,
-    "share_net_pos": 0.211,
-    "gems": 55,
+    "pairs": 1793,
+    "median_gap14": 1.549,
+    "share_net_pos": 0.129,
+    "gems": 76,
     "best": "BTW",
-    "best_net1": 111.881
+    "best_net1": 112.909
+   },
+   "inverse clamp": {
+    "pairs": 67,
+    "median_gap14": 1.518,
+    "share_net_pos": 0.09,
+    "gems": 2,
+    "best": "XMR",
+    "best_net1": 38.413
+   },
+   "clamp gap": {
+    "pairs": 178,
+    "median_gap14": 2.861,
+    "share_net_pos": 0.213,
+    "gems": 17,
+    "best": "S",
+    "best_net1": 18.256
    },
    "design gap": {
-    "pairs": 269,
-    "median_gap14": 0.759,
-    "share_net_pos": 0.03,
-    "gems": 0,
-    "best": "EIDO",
-    "best_net1": 12.324
+    "pairs": 739,
+    "median_gap14": 1.497,
+    "share_net_pos": 0.039,
+    "gems": 5,
+    "best": "NATGAS",
+    "best_net1": 16.183
    }
   }
  },
- "pairs_evaluated": 1093,
+ "pairs_evaluated": 3023,
  "top_pairs": [
   {
    "coin": "H100",
@@ -985,10 +963,10 @@
    "gap14": 250.143,
    "pos14": 0.714,
    "days": 14,
-   "cost_day": 11.204,
-   "net1": 238.939,
-   "net2": 227.735,
-   "net3": 216.531,
+   "cost_day": 9.976,
+   "net1": 240.167,
+   "net2": 230.191,
+   "net3": 220.214,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -996,12 +974,52 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 372.35,
    "walk_bp": [
     6.97,
     6.97,
-    58.29,
-    62.63
+    40.16,
+    63.56
+   ],
+   "gem": true
+  },
+  {
+   "coin": "H100",
+   "long": "aevo",
+   "long_sym": "H100-PERP",
+   "short": "okx",
+   "short_sym": "H100-USDT-SWAP",
+   "gap7": 147.687,
+   "gap14": 248.523,
+   "pos14": 0.714,
+   "days": 14,
+   "cost_day": 50.401,
+   "net1": 198.122,
+   "net2": 147.721,
+   "net3": 97.32,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 1639.06,
+   "walk_bp": [
+    273.43,
+    305.46,
+    40.16,
+    63.56
    ],
    "gem": true
   },
@@ -1015,10 +1033,10 @@
    "gap14": 115.255,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.374,
-   "net1": 111.881,
-   "net2": 108.506,
-   "net3": 105.132,
+   "cost_day": 2.346,
+   "net1": 112.909,
+   "net2": 110.564,
+   "net3": 108.218,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1026,12 +1044,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
    "walk_bp": [
-    12.59,
-    6.4,
-    3.04,
-    7.21
+    0.21,
+    4.4,
+    6.02,
+    4.2
    ],
    "gem": true
   },
@@ -1045,10 +1068,10 @@
    "gap14": 74.845,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.95,
-   "net1": 70.895,
-   "net2": 66.945,
-   "net3": 62.995,
+   "cost_day": 3.396,
+   "net1": 71.449,
+   "net2": 68.052,
+   "net3": 64.656,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1056,12 +1079,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 185.27,
    "walk_bp": [
-    13.34,
-    7.35,
-    7.68,
-    4.93
+    8.08,
+    8.03,
+    3.59,
+    5.86
    ],
    "gem": true
   },
@@ -1075,10 +1103,10 @@
    "gap14": 70.119,
    "pos14": 0.857,
    "days": 14,
-   "cost_day": 3.596,
-   "net1": 66.523,
-   "net2": 62.927,
-   "net3": 59.331,
+   "cost_day": 3.121,
+   "net1": 66.998,
+   "net2": 63.877,
+   "net3": 60.756,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1086,12 +1114,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 67.7,
    "walk_bp": [
-    4.7,
-    10.98,
-    6.6,
-    8.06
+    7.36,
+    6.34,
+    6.62,
+    3.38
    ],
    "gem": true
   },
@@ -1115,6 +1148,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": false
@@ -1140,38 +1177,12 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": false
-  },
-  {
-   "coin": "STRN",
-   "long": "okx",
-   "long_sym": "STRN-USDT-SWAP",
-   "short": "aster",
-   "short_sym": "STRNUSDT",
-   "gap7": 40.154,
-   "gap14": 61.827,
-   "pos14": 0.769,
-   "days": 13,
-   "cost_day": 17.396,
-   "net1": 44.431,
-   "net2": 27.036,
-   "net3": 9.64,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    14.87,
-    13.38,
-    102.3,
-    94.98
-   ],
-   "gem": true
   },
   {
    "coin": "INIT",
@@ -1187,15 +1198,124 @@
    "net1": 44.276,
    "net2": 39.894,
    "net3": 35.512,
-   "identity_ok": false,
+   "identity_ok": true,
    "multiplier": 1.0,
    "walks": "file",
    "interest": [
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": false
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "pacifica",
+   "short_sym": "XMR",
+   "gap7": 24.335,
+   "gap14": 44.337,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 3.15,
+   "net1": 41.187,
+   "net2": 38.038,
+   "net3": 34.888,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 57.89,
+   "walk_bp": [
+    11.33,
+    11.33,
+    0.3,
+    0.13
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "orderly",
+   "short_sym": "PERP_XMR_USDC",
+   "gap7": 21.464,
+   "gap14": 41.825,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 3.412,
+   "net1": 38.413,
+   "net2": 35.001,
+   "net3": 31.588,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0001
+   ],
+   "mechanism": "inverse clamp: short contract's clamp is narrower",
+   "walk10k_rt_bp": 61.27,
+   "walk_bp": [
+    11.33,
+    11.33,
+    0.4,
+    1.71
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "bitget",
+   "short_sym": "XMRUSDT",
+   "gap7": 25.729,
+   "gap14": 42.352,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.289,
+   "net1": 38.063,
+   "net2": 33.774,
+   "net3": 29.484,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 77.34,
+   "walk_bp": [
+    11.33,
+    11.33,
+    5.42,
+    6.97
+   ],
+   "gem": true
   },
   {
    "coin": "BTW",
@@ -1207,10 +1327,10 @@
    "gap14": 40.41,
    "pos14": 0.714,
    "days": 14,
-   "cost_day": 3.869,
-   "net1": 36.541,
-   "net2": 32.673,
-   "net3": 28.804,
+   "cost_day": 3.763,
+   "net1": 36.647,
+   "net2": 32.884,
+   "net3": 29.12,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1218,12 +1338,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
    "walk_bp": [
-    5.61,
-    8.53,
-    11.42,
-    8.61
+    6.19,
+    9.59,
+    9.48,
+    7.43
    ],
    "gem": true
   },
@@ -1237,10 +1362,10 @@
    "gap14": 45.896,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 11.569,
-   "net1": 34.327,
-   "net2": 22.758,
-   "net3": 11.189,
+   "cost_day": 10.551,
+   "net1": 35.345,
+   "net2": 24.793,
+   "net3": 14.242,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1248,14 +1373,75 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 556.28,
    "walk_bp": [
-    24.23,
-    14.04,
-    45.44,
-    58.26
+    9.97,
+    8.61,
+    69.8,
+    39.34
    ],
    "gem": true
+  },
+  {
+   "coin": "EWY",
+   "long": "apex",
+   "long_sym": "EWY-USDT",
+   "short": "okx",
+   "short_sym": "EWY-USDT-SWAP",
+   "gap7": 0.255,
+   "gap14": 35.517,
+   "pos14": 0.214,
+   "days": 14,
+   "cost_day": 3.819,
+   "net1": 31.698,
+   "net2": 27.88,
+   "net3": 24.061,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    9.999999999999999e-05,
+    0.0
+   ],
+   "band": [
+    null,
+    null
+   ],
+   "mechanism": "inverse design: short contract has no interest term",
+   "gem": false
+  },
+  {
+   "coin": "EWY",
+   "long": "apex",
+   "long_sym": "EWY-USDT",
+   "short": "bitget",
+   "short_sym": "EWYUSDT",
+   "gap7": -0.097,
+   "gap14": 32.532,
+   "pos14": 0.143,
+   "days": 14,
+   "cost_day": 3.964,
+   "net1": 28.568,
+   "net2": 24.604,
+   "net3": 20.64,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    9.999999999999999e-05,
+    0.0001
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": false
   },
   {
    "coin": "ALGO",
@@ -1267,10 +1453,10 @@
    "gap14": 34.663,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 7.149,
-   "net1": 27.514,
-   "net2": 20.365,
-   "net3": 13.216,
+   "cost_day": 7.39,
+   "net1": 27.273,
+   "net2": 19.884,
+   "net3": 12.494,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1278,12 +1464,80 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 145.38,
    "walk_bp": [
-    2.78,
-    2.97,
-    37.17,
-    37.17
+    3.12,
+    4.39,
+    37.97,
+    37.97
+   ],
+   "gem": true
+  },
+  {
+   "coin": "EWY",
+   "long": "apex",
+   "long_sym": "EWY-USDT",
+   "short": "aster",
+   "short_sym": "EWYUSDT",
+   "gap7": -0.481,
+   "gap14": 31.699,
+   "pos14": 0.143,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 25.699,
+   "net2": 19.699,
+   "net3": 13.699,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    9.999999999999999e-05,
+    0.0
+   ],
+   "band": [
+    null,
+    null
+   ],
+   "mechanism": "inverse design: short contract has no interest term",
+   "gem": false
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "extended",
+   "short_sym": "XMR-USD",
+   "gap7": 27.649,
+   "gap14": 25.876,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 2.989,
+   "net1": 22.887,
+   "net2": 19.898,
+   "net3": 16.908,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 56.13,
+   "walk_bp": [
+    9.98,
+    9.98,
+    0.94,
+    0.94
    ],
    "gem": true
   },
@@ -1297,10 +1551,10 @@
    "gap14": 30.403,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 7.523,
-   "net1": 22.88,
-   "net2": 15.357,
-   "net3": 7.833,
+   "cost_day": 7.641,
+   "net1": 22.762,
+   "net2": 15.121,
+   "net3": 7.481,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1308,12 +1562,17 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 143.47,
    "walk_bp": [
-    3.68,
-    5.31,
-    37.17,
-    37.17
+    4.91,
+    4.12,
+    37.97,
+    37.97
    ],
    "gem": true
   },
@@ -1327,10 +1586,10 @@
    "gap14": 24.406,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.08,
-   "net1": 21.326,
-   "net2": 18.246,
-   "net3": 15.167,
+   "cost_day": 3.212,
+   "net1": 21.194,
+   "net2": 17.982,
+   "net3": 14.769,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1338,14 +1597,194 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 114.77,
    "walk_bp": [
-    3.09,
-    6.4,
-    8.34,
-    5.28
+    7.8,
+    3.34,
+    9.82,
+    4.01
    ],
    "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "apex",
+   "short_sym": "S-USDT",
+   "gap7": 23.806,
+   "gap14": 25.932,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.677,
+   "net1": 20.255,
+   "net2": 14.578,
+   "net3": 8.901,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0001,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 198.89,
+   "walk_bp": [
+    8.64,
+    8.73,
+    21.05,
+    21.05
+   ],
+   "gem": true
+  },
+  {
+   "coin": "MOODENG",
+   "long": "okx",
+   "long_sym": "MOODENG-USDT-SWAP",
+   "short": "apex",
+   "short_sym": "MOODENG-USDT",
+   "gap7": 32.633,
+   "gap14": 24.019,
+   "pos14": 0.786,
+   "days": 14,
+   "cost_day": 4.283,
+   "net1": 19.736,
+   "net2": 15.453,
+   "net3": 11.17,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 165.81,
+   "walk_bp": [
+    10.86,
+    11.34,
+    8.88,
+    8.88
+   ],
+   "gem": false
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "bitget",
+   "short_sym": "SUSDT",
+   "gap7": 23.053,
+   "gap14": 23.673,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.417,
+   "net1": 18.256,
+   "net2": 12.838,
+   "net3": 7.421,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 89.04,
+   "walk_bp": [
+    8.64,
+    8.73,
+    18.25,
+    18.22
+   ],
+   "gem": true
+  },
+  {
+   "coin": "MOODENG",
+   "long": "bitget",
+   "long_sym": "MOODENGUSDT",
+   "short": "apex",
+   "short_sym": "MOODENG-USDT",
+   "gap7": 32.715,
+   "gap14": 22.348,
+   "pos14": 0.714,
+   "days": 14,
+   "cost_day": 4.251,
+   "net1": 18.097,
+   "net2": 13.846,
+   "net3": 9.595,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 96.55,
+   "walk_bp": [
+    11.33,
+    8.43,
+    8.88,
+    8.88
+   ],
+   "gem": false
+  },
+  {
+   "coin": "SOMI",
+   "long": "apex",
+   "long_sym": "SOMI-USDT",
+   "short": "bitget",
+   "short_sym": "SOMIUSDT",
+   "gap7": 20.302,
+   "gap14": 24.729,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.744,
+   "net1": 17.985,
+   "net2": 11.241,
+   "net3": 4.497,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    9.999999999999999e-05,
+    0.0001
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 171.77,
+   "walk_bp": [
+    13.52,
+    13.52,
+    18.76,
+    26.61
+   ],
+   "gem": false
   },
   {
    "coin": "TAG",
@@ -1357,10 +1796,10 @@
    "gap14": 22.986,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 5.608,
-   "net1": 17.378,
-   "net2": 11.771,
-   "net3": 6.163,
+   "cost_day": 5.52,
+   "net1": 17.466,
+   "net2": 11.945,
+   "net3": 6.425,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1368,14 +1807,54 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 192.5,
    "walk_bp": [
-    8.25,
-    21.89,
-    14.18,
-    14.18
+    19.92,
+    13.97,
+    16.34,
+    7.06
    ],
    "gem": true
+  },
+  {
+   "coin": "NATGAS",
+   "long": "aster",
+   "long_sym": "NATGASUSDT",
+   "short": "apex",
+   "short_sym": "NATGAS-USDT",
+   "gap7": 3.0,
+   "gap14": 20.325,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 4.142,
+   "net1": 16.183,
+   "net2": 12.041,
+   "net3": 7.899,
+   "identity_ok": false,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0,
+    9.999999999999999e-05
+   ],
+   "band": [
+    null,
+    null
+   ],
+   "mechanism": "design gap: long contract has no interest term, short contract has one",
+   "walk10k_rt_bp": 100.77,
+   "walk_bp": [
+    3.13,
+    5.56,
+    15.65,
+    15.65
+   ],
+   "gem": false
   },
   {
    "coin": "BIGTIME",
@@ -1387,109 +1866,58 @@
    "gap14": 19.886,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 3.537,
-   "net1": 16.349,
-   "net2": 12.812,
-   "net3": 9.275,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    3.66,
-    7.69,
-    8.08,
-    8.08
-   ],
-   "gem": true
-  },
-  {
-   "coin": "IDOL",
-   "long": "bitget",
-   "long_sym": "IDOLUSDT",
-   "short": "aster",
-   "short_sym": "IDOLUSDT",
-   "gap7": 43.416,
-   "gap14": 26.182,
-   "pos14": 0.929,
-   "days": 14,
-   "cost_day": 11.222,
-   "net1": 14.96,
-   "net2": 3.738,
-   "net3": -7.483,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    10.59,
-    13.23,
-    73.09,
-    40.19
-   ],
-   "gem": true
-  },
-  {
-   "coin": "B2",
-   "long": "bitget",
-   "long_sym": "B2USDT",
-   "short": "aster",
-   "short_sym": "B2USDT",
-   "gap7": 21.205,
-   "gap14": 19.209,
-   "pos14": 1.0,
-   "days": 14,
-   "cost_day": 5.702,
-   "net1": 13.507,
-   "net2": 7.804,
-   "net3": 2.102,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    11.65,
-    12.16,
-    18.69,
-    17.34
-   ],
-   "gem": true
-  },
-  {
-   "coin": "EIDO",
-   "long": "okx",
-   "long_sym": "EIDO-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "EIDOUSDT",
-   "gap7": 12.668,
-   "gap14": 19.277,
-   "pos14": 0.643,
-   "days": 14,
-   "cost_day": 6.953,
-   "net1": 12.324,
-   "net2": 5.371,
-   "net3": -1.583,
+   "cost_day": 3.741,
+   "net1": 16.145,
+   "net2": 12.403,
+   "net3": 8.662,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "file",
    "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "SPCX",
+   "long": "aster",
+   "long_sym": "SPCXUSD1",
+   "short": "pacifica",
+   "short_sym": "SPCX",
+   "gap7": 26.899,
+   "gap14": 17.421,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 1.528,
+   "net1": 15.893,
+   "net2": 14.365,
+   "net3": 12.837,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
     0.0,
     0.0001
    ],
+   "band": [
+    null,
+    0.0005
+   ],
    "mechanism": "design gap: long contract has no interest term, short contract has one",
-   "gem": false
+   "walk10k_rt_bp": 9.82,
+   "walk_bp": [
+    2.36,
+    2.36,
+    0.34,
+    0.34
+   ],
+   "gem": true
   },
   {
    "coin": "RATS",
@@ -1501,262 +1929,10 @@
    "gap14": 21.951,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 10.031,
-   "net1": 11.92,
-   "net2": 1.889,
-   "net3": -8.142,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    25.22,
-    20.9,
-    34.58,
-    39.74
-   ],
-   "gem": true
-  },
-  {
-   "coin": "MANTRA",
-   "long": "aster",
-   "long_sym": "MANTRAUSDT",
-   "short": "bitget",
-   "short_sym": "MANTRAUSDT",
-   "gap7": 17.585,
-   "gap14": 17.506,
-   "pos14": 0.929,
-   "days": 14,
-   "cost_day": 6.039,
-   "net1": 11.467,
-   "net2": 5.427,
-   "net3": -0.612,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    20.57,
-    20.57,
-    8.23,
-    15.19
-   ],
-   "gem": true
-  },
-  {
-   "coin": "SPCX",
-   "long": "aster",
-   "long_sym": "SPCXUSD1",
-   "short": "okx",
-   "short_sym": "SPCX-USDT-SWAP",
-   "gap7": 24.56,
-   "gap14": 14.721,
-   "pos14": 0.286,
-   "days": 14,
-   "cost_day": 3.783,
-   "net1": 10.938,
-   "net2": 7.155,
-   "net3": 3.373,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "none",
-   "interest": [
-    0.0,
-    0.0
-   ],
-   "mechanism": "level gap: same interest design",
-   "gem": false
-  },
-  {
-   "coin": "SPCX",
-   "long": "aster",
-   "long_sym": "SPCXUSD1",
-   "short": "bitget",
-   "short_sym": "SPCXUSDT",
-   "gap7": 24.56,
-   "gap14": 14.868,
-   "pos14": 0.357,
-   "days": 14,
-   "cost_day": 4.033,
-   "net1": 10.835,
-   "net2": 6.801,
-   "net3": 2.768,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "none",
-   "interest": [
-    0.0,
-    0.0001
-   ],
-   "mechanism": "design gap: long contract has no interest term, short contract has one",
-   "gem": false
-  },
-  {
-   "coin": "VANA",
-   "long": "aster",
-   "long_sym": "VANAUSDT",
-   "short": "bitget",
-   "short_sym": "VANAUSDT",
-   "gap7": 11.559,
-   "gap14": 13.884,
-   "pos14": 1.0,
-   "days": 14,
-   "cost_day": 4.181,
-   "net1": 9.703,
-   "net2": 5.522,
-   "net3": 1.341,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    10.3,
-    10.3,
-    9.81,
-    8.12
-   ],
-   "gem": true
-  },
-  {
-   "coin": "NMR",
-   "long": "okx",
-   "long_sym": "NMR-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "NMRUSDT",
-   "gap7": 4.033,
-   "gap14": 12.555,
-   "pos14": 0.714,
-   "days": 14,
-   "cost_day": 2.974,
-   "net1": 9.581,
-   "net2": 6.607,
-   "net3": 3.633,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    4.53,
-    3.64,
-    5.68,
-    5.78
-   ],
-   "gem": true
-  },
-  {
-   "coin": "AXIS",
-   "long": "bitget",
-   "long_sym": "AXISUSDT",
-   "short": "aster",
-   "short_sym": "AXISUSDT",
-   "gap7": 57.315,
-   "gap14": 57.419,
-   "pos14": 0.929,
-   "days": 14,
-   "cost_day": 47.845,
-   "net1": 9.574,
-   "net2": -38.272,
-   "net3": -86.117,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    48.48,
-    44.99,
-    269.98,
-    286.38
-   ],
-   "gem": true
-  },
-  {
-   "coin": "PI",
-   "long": "okx",
-   "long_sym": "PI-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "PIUSDT",
-   "gap7": 22.565,
-   "gap14": 11.637,
-   "pos14": 0.857,
-   "days": 14,
-   "cost_day": 3.466,
-   "net1": 8.171,
-   "net2": 4.705,
-   "net3": 1.24,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    7.54,
-    6.07,
-    6.78,
-    6.12
-   ],
-   "gem": true
-  },
-  {
-   "coin": "BARD",
-   "long": "aster",
-   "long_sym": "BARDUSDT",
-   "short": "bitget",
-   "short_sym": "BARDUSDT",
-   "gap7": 10.739,
-   "gap14": 12.783,
-   "pos14": 0.571,
-   "days": 14,
-   "cost_day": 4.791,
-   "net1": 7.992,
-   "net2": 3.2,
-   "net3": -1.591,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "none",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "gem": false
-  },
-  {
-   "coin": "ZETA",
-   "long": "bitget",
-   "long_sym": "ZETAUSDT",
-   "short": "okx",
-   "short_sym": "ZETA-USDT-SWAP",
-   "gap7": -3.813,
-   "gap14": 12.243,
-   "pos14": 0.286,
-   "days": 14,
-   "cost_day": 4.267,
-   "net1": 7.976,
-   "net2": 3.709,
-   "net3": -0.558,
+   "cost_day": 6.32,
+   "net1": 15.63,
+   "net2": 9.31,
+   "net3": 2.99,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "file",
@@ -1764,67 +1940,11 @@
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "gem": false
-  },
-  {
-   "coin": "SPACE",
-   "long": "bitget",
-   "long_sym": "SPACEUSDT",
-   "short": "aster",
-   "short_sym": "SPACEUSDT",
-   "gap7": 23.646,
-   "gap14": 15.046,
-   "pos14": 0.786,
-   "days": 14,
-   "cost_day": 7.178,
-   "net1": 7.868,
-   "net2": 0.69,
-   "net3": -6.488,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    20.72,
-    21.8,
-    18.05,
-    19.92
-   ],
-   "gem": true
-  },
-  {
-   "coin": "BAN",
-   "long": "bitget",
-   "long_sym": "BANUSDT",
-   "short": "aster",
-   "short_sym": "BANUSDT",
-   "gap7": 11.349,
-   "gap14": 13.294,
-   "pos14": 0.929,
-   "days": 14,
-   "cost_day": 5.632,
-   "net1": 7.662,
-   "net2": 2.031,
-   "net3": -3.601,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    16.14,
-    14.66,
-    15.43,
-    12.61
-   ],
    "gem": true
   }
  ],
@@ -1839,10 +1959,10 @@
    "gap14": 250.143,
    "pos14": 0.714,
    "days": 14,
-   "cost_day": 11.204,
-   "net1": 238.939,
-   "net2": 227.735,
-   "net3": 216.531,
+   "cost_day": 9.976,
+   "net1": 240.167,
+   "net2": 230.191,
+   "net3": 220.214,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1850,12 +1970,52 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 372.35,
    "walk_bp": [
     6.97,
     6.97,
-    58.29,
-    62.63
+    40.16,
+    63.56
+   ],
+   "gem": true
+  },
+  {
+   "coin": "H100",
+   "long": "aevo",
+   "long_sym": "H100-PERP",
+   "short": "okx",
+   "short_sym": "H100-USDT-SWAP",
+   "gap7": 147.687,
+   "gap14": 248.523,
+   "pos14": 0.714,
+   "days": 14,
+   "cost_day": 50.401,
+   "net1": 198.122,
+   "net2": 147.721,
+   "net3": 97.32,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 1639.06,
+   "walk_bp": [
+    273.43,
+    305.46,
+    40.16,
+    63.56
    ],
    "gem": true
   },
@@ -1869,10 +2029,10 @@
    "gap14": 115.255,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.374,
-   "net1": 111.881,
-   "net2": 108.506,
-   "net3": 105.132,
+   "cost_day": 2.346,
+   "net1": 112.909,
+   "net2": 110.564,
+   "net3": 108.218,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1880,12 +2040,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
    "walk_bp": [
-    12.59,
-    6.4,
-    3.04,
-    7.21
+    0.21,
+    4.4,
+    6.02,
+    4.2
    ],
    "gem": true
   },
@@ -1899,10 +2064,10 @@
    "gap14": 74.845,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.95,
-   "net1": 70.895,
-   "net2": 66.945,
-   "net3": 62.995,
+   "cost_day": 3.396,
+   "net1": 71.449,
+   "net2": 68.052,
+   "net3": 64.656,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1910,12 +2075,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 185.27,
    "walk_bp": [
-    13.34,
-    7.35,
-    7.68,
-    4.93
+    8.08,
+    8.03,
+    3.59,
+    5.86
    ],
    "gem": true
   },
@@ -1929,10 +2099,10 @@
    "gap14": 70.119,
    "pos14": 0.857,
    "days": 14,
-   "cost_day": 3.596,
-   "net1": 66.523,
-   "net2": 62.927,
-   "net3": 59.331,
+   "cost_day": 3.121,
+   "net1": 66.998,
+   "net2": 63.877,
+   "net3": 60.756,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1940,29 +2110,34 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 67.7,
    "walk_bp": [
-    4.7,
-    10.98,
-    6.6,
-    8.06
+    7.36,
+    6.34,
+    6.62,
+    3.38
    ],
    "gem": true
   },
   {
-   "coin": "STRN",
-   "long": "okx",
-   "long_sym": "STRN-USDT-SWAP",
-   "short": "aster",
-   "short_sym": "STRNUSDT",
-   "gap7": 40.154,
-   "gap14": 61.827,
-   "pos14": 0.769,
-   "days": 13,
-   "cost_day": 17.396,
-   "net1": 44.431,
-   "net2": 27.036,
-   "net3": 9.64,
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "pacifica",
+   "short_sym": "XMR",
+   "gap7": 24.335,
+   "gap14": 44.337,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 3.15,
+   "net1": 41.187,
+   "net2": 38.038,
+   "net3": 34.888,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -1970,12 +2145,87 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 57.89,
    "walk_bp": [
-    14.87,
-    13.38,
-    102.3,
-    94.98
+    11.33,
+    11.33,
+    0.3,
+    0.13
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "orderly",
+   "short_sym": "PERP_XMR_USDC",
+   "gap7": 21.464,
+   "gap14": 41.825,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 3.412,
+   "net1": 38.413,
+   "net2": 35.001,
+   "net3": 31.588,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0001
+   ],
+   "mechanism": "inverse clamp: short contract's clamp is narrower",
+   "walk10k_rt_bp": 61.27,
+   "walk_bp": [
+    11.33,
+    11.33,
+    0.4,
+    1.71
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "bitget",
+   "short_sym": "XMRUSDT",
+   "gap7": 25.729,
+   "gap14": 42.352,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.289,
+   "net1": 38.063,
+   "net2": 33.774,
+   "net3": 29.484,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 77.34,
+   "walk_bp": [
+    11.33,
+    11.33,
+    5.42,
+    6.97
    ],
    "gem": true
   },
@@ -1989,10 +2239,10 @@
    "gap14": 40.41,
    "pos14": 0.714,
    "days": 14,
-   "cost_day": 3.869,
-   "net1": 36.541,
-   "net2": 32.673,
-   "net3": 28.804,
+   "cost_day": 3.763,
+   "net1": 36.647,
+   "net2": 32.884,
+   "net3": 29.12,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2000,12 +2250,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
    "walk_bp": [
-    5.61,
-    8.53,
-    11.42,
-    8.61
+    6.19,
+    9.59,
+    9.48,
+    7.43
    ],
    "gem": true
   },
@@ -2019,10 +2274,10 @@
    "gap14": 45.896,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 11.569,
-   "net1": 34.327,
-   "net2": 22.758,
-   "net3": 11.189,
+   "cost_day": 10.551,
+   "net1": 35.345,
+   "net2": 24.793,
+   "net3": 14.242,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2030,12 +2285,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 556.28,
    "walk_bp": [
-    24.23,
-    14.04,
-    45.44,
-    58.26
+    9.97,
+    8.61,
+    69.8,
+    39.34
    ],
    "gem": true
   },
@@ -2049,10 +2309,10 @@
    "gap14": 34.663,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 7.149,
-   "net1": 27.514,
-   "net2": 20.365,
-   "net3": 13.216,
+   "cost_day": 7.39,
+   "net1": 27.273,
+   "net2": 19.884,
+   "net3": 12.494,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2060,12 +2320,52 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 145.38,
    "walk_bp": [
-    2.78,
-    2.97,
-    37.17,
-    37.17
+    3.12,
+    4.39,
+    37.97,
+    37.97
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "extended",
+   "short_sym": "XMR-USD",
+   "gap7": 27.649,
+   "gap14": 25.876,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 2.989,
+   "net1": 22.887,
+   "net2": 19.898,
+   "net3": 16.908,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 56.13,
+   "walk_bp": [
+    9.98,
+    9.98,
+    0.94,
+    0.94
    ],
    "gem": true
   },
@@ -2079,10 +2379,10 @@
    "gap14": 30.403,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 7.523,
-   "net1": 22.88,
-   "net2": 15.357,
-   "net3": 7.833,
+   "cost_day": 7.641,
+   "net1": 22.762,
+   "net2": 15.121,
+   "net3": 7.481,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2090,12 +2390,17 @@
     0.0001,
     0.0
    ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "inverse design: short contract has no interest term",
+   "walk10k_rt_bp": 143.47,
    "walk_bp": [
-    3.68,
-    5.31,
-    37.17,
-    37.17
+    4.91,
+    4.12,
+    37.97,
+    37.97
    ],
    "gem": true
   },
@@ -2109,10 +2414,10 @@
    "gap14": 24.406,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 3.08,
-   "net1": 21.326,
-   "net2": 18.246,
-   "net3": 15.167,
+   "cost_day": 3.212,
+   "net1": 21.194,
+   "net2": 17.982,
+   "net3": 14.769,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2120,12 +2425,87 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 114.77,
    "walk_bp": [
-    3.09,
-    6.4,
-    8.34,
-    5.28
+    7.8,
+    3.34,
+    9.82,
+    4.01
+   ],
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "apex",
+   "short_sym": "S-USDT",
+   "gap7": 23.806,
+   "gap14": 25.932,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.677,
+   "net1": 20.255,
+   "net2": 14.578,
+   "net3": 8.901,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0001,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 198.89,
+   "walk_bp": [
+    8.64,
+    8.73,
+    21.05,
+    21.05
+   ],
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "bitget",
+   "short_sym": "SUSDT",
+   "gap7": 23.053,
+   "gap14": 23.673,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.417,
+   "net1": 18.256,
+   "net2": 12.838,
+   "net3": 7.421,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 89.04,
+   "walk_bp": [
+    8.64,
+    8.73,
+    18.25,
+    18.22
    ],
    "gem": true
   },
@@ -2139,10 +2519,10 @@
    "gap14": 22.986,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 5.608,
-   "net1": 17.378,
-   "net2": 11.771,
-   "net3": 6.163,
+   "cost_day": 5.52,
+   "net1": 17.466,
+   "net2": 11.945,
+   "net3": 6.425,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2150,12 +2530,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 192.5,
    "walk_bp": [
-    8.25,
-    21.89,
-    14.18,
-    14.18
+    19.92,
+    13.97,
+    16.34,
+    7.06
    ],
    "gem": true
   },
@@ -2169,83 +2554,56 @@
    "gap14": 19.886,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 3.537,
-   "net1": 16.349,
-   "net2": 12.812,
-   "net3": 9.275,
+   "cost_day": 3.741,
+   "net1": 16.145,
+   "net2": 12.403,
+   "net3": 8.662,
    "identity_ok": true,
    "multiplier": 1.0,
-   "walks": "fresh",
+   "walks": "file",
    "interest": [
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    3.66,
-    7.69,
-    8.08,
-    8.08
+   "band": [
+    0.0005,
+    0.0005
    ],
+   "mechanism": "level gap: same interest design",
    "gem": true
   },
   {
-   "coin": "IDOL",
-   "long": "bitget",
-   "long_sym": "IDOLUSDT",
-   "short": "aster",
-   "short_sym": "IDOLUSDT",
-   "gap7": 43.416,
-   "gap14": 26.182,
+   "coin": "SPCX",
+   "long": "aster",
+   "long_sym": "SPCXUSD1",
+   "short": "pacifica",
+   "short_sym": "SPCX",
+   "gap7": 26.899,
+   "gap14": 17.421,
    "pos14": 0.929,
    "days": 14,
-   "cost_day": 11.222,
-   "net1": 14.96,
-   "net2": 3.738,
-   "net3": -7.483,
+   "cost_day": 1.528,
+   "net1": 15.893,
+   "net2": 14.365,
+   "net3": 12.837,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
    "interest": [
-    0.0001,
+    0.0,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    10.59,
-    13.23,
-    73.09,
-    40.19
+   "band": [
+    null,
+    0.0005
    ],
-   "gem": true
-  },
-  {
-   "coin": "B2",
-   "long": "bitget",
-   "long_sym": "B2USDT",
-   "short": "aster",
-   "short_sym": "B2USDT",
-   "gap7": 21.205,
-   "gap14": 19.209,
-   "pos14": 1.0,
-   "days": 14,
-   "cost_day": 5.702,
-   "net1": 13.507,
-   "net2": 7.804,
-   "net3": 2.102,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
+   "mechanism": "design gap: long contract has no interest term, short contract has one",
+   "walk10k_rt_bp": 9.82,
    "walk_bp": [
-    11.65,
-    12.16,
-    18.69,
-    17.34
+    2.36,
+    2.36,
+    0.34,
+    0.34
    ],
    "gem": true
   },
@@ -2259,10 +2617,38 @@
    "gap14": 21.951,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 10.031,
-   "net1": 11.92,
-   "net2": 1.889,
-   "net3": -8.142,
+   "cost_day": 6.32,
+   "net1": 15.63,
+   "net2": 9.31,
+   "net3": 2.99,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "IDOL",
+   "long": "bitget",
+   "long_sym": "IDOLUSDT",
+   "short": "aster",
+   "short_sym": "IDOLUSDT",
+   "gap7": 43.416,
+   "gap14": 26.182,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 11.086,
+   "net1": 15.096,
+   "net2": 4.01,
+   "net3": -7.076,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2270,13 +2656,137 @@
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    25.22,
-    20.9,
-    34.58,
-    39.74
+   "band": [
+    0.0005,
+    0.0005
    ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": 647.96,
+   "walk_bp": [
+    10.35,
+    13.32,
+    75.62,
+    35.92
+   ],
+   "gem": true
+  },
+  {
+   "coin": "SPCX",
+   "long": "aster",
+   "long_sym": "SPCXUSD1",
+   "short": "aevo",
+   "short_sym": "SPCX-PERP",
+   "gap7": 27.68,
+   "gap14": 17.841,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 2.991,
+   "net1": 14.85,
+   "net2": 11.86,
+   "net3": 8.869,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0,
+    0.0001
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "design gap: long contract has no interest term, short contract has one",
+   "walk10k_rt_bp": 27.06,
+   "walk_bp": [
+    2.91,
+    2.91,
+    7.53,
+    7.53
+   ],
+   "gem": true
+  },
+  {
+   "coin": "B2",
+   "long": "bitget",
+   "long_sym": "B2USDT",
+   "short": "aster",
+   "short_sym": "B2USDT",
+   "gap7": 21.205,
+   "gap14": 19.209,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.57,
+   "net1": 13.639,
+   "net2": 8.07,
+   "net3": 2.5,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "SOMI",
+   "long": "apex",
+   "long_sym": "SOMI-USDT",
+   "short": "aster",
+   "short_sym": "SOMIUSDT",
+   "gap7": 20.302,
+   "gap14": 19.189,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 13.189,
+   "net2": 7.189,
+   "net3": 1.189,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    9.999999999999999e-05,
+    0.0001
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "paradex",
+   "long_sym": "XMR-USD-PERP",
+   "short": "bitget",
+   "short_sym": "XMRUSDT",
+   "gap7": 2.612,
+   "gap14": 17.219,
+   "pos14": 0.786,
+   "days": 14,
+   "cost_day": 4.438,
+   "net1": 12.782,
+   "net2": 8.344,
+   "net3": 3.906,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
    "gem": true
   },
   {
@@ -2289,10 +2799,262 @@
    "gap14": 17.506,
    "pos14": 0.929,
    "days": 14,
-   "cost_day": 6.039,
-   "net1": 11.467,
-   "net2": 5.427,
-   "net3": -0.612,
+   "cost_day": 6.095,
+   "net1": 11.411,
+   "net2": 5.316,
+   "net3": -0.779,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "aster",
+   "short_sym": "SUSDT",
+   "gap7": 14.813,
+   "gap14": 16.3,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 10.3,
+   "net2": 4.3,
+   "net3": -1.7,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "gem": true
+  },
+  {
+   "coin": "SPCX",
+   "long": "aster",
+   "long_sym": "SPCXUSD1",
+   "short": "paradex",
+   "short_sym": "SPCX-USD-PERP",
+   "gap7": 26.153,
+   "gap14": 16.225,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 10.225,
+   "net2": 4.225,
+   "net3": -1.775,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0,
+    5e-05
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "design gap: long contract has no interest term, short contract has one",
+   "gem": true
+  },
+  {
+   "coin": "BERA",
+   "long": "aster",
+   "long_sym": "BERAUSDT",
+   "short": "apex",
+   "short_sym": "BERA-USDT",
+   "gap7": 3.638,
+   "gap14": 15.662,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 9.662,
+   "net2": 3.662,
+   "net3": -2.338,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "okx",
+   "long_sym": "S-USDT-SWAP",
+   "short": "apex",
+   "short_sym": "S-USDT",
+   "gap7": 16.033,
+   "gap14": 14.492,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.989,
+   "net1": 9.504,
+   "net2": 4.515,
+   "net3": -0.473,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "NMR",
+   "long": "okx",
+   "long_sym": "NMR-USDT-SWAP",
+   "short": "bitget",
+   "short_sym": "NMRUSDT",
+   "gap7": 4.033,
+   "gap14": 12.555,
+   "pos14": 0.714,
+   "days": 14,
+   "cost_day": 3.228,
+   "net1": 9.327,
+   "net2": 6.099,
+   "net3": 2.871,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "STRK",
+   "long": "okx",
+   "long_sym": "STRK-USDT-SWAP",
+   "short": "pacifica",
+   "short_sym": "STRK",
+   "gap7": 7.915,
+   "gap14": 13.186,
+   "pos14": 0.857,
+   "days": 14,
+   "cost_day": 4.013,
+   "net1": 9.173,
+   "net2": 5.161,
+   "net3": 1.148,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "BERA",
+   "long": "bitget",
+   "long_sym": "BERAUSDT",
+   "short": "apex",
+   "short_sym": "BERA-USDT",
+   "gap7": 4.149,
+   "gap14": 14.957,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.843,
+   "net1": 9.114,
+   "net2": 3.271,
+   "net3": -2.573,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "XMR",
+   "long": "aevo",
+   "long_sym": "XMR-PERP",
+   "short": "dydx",
+   "short_sym": "XMR-USD",
+   "gap7": 22.421,
+   "gap14": 38.657,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 29.851,
+   "net1": 8.807,
+   "net2": -21.044,
+   "net3": -50.895,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
+   "mechanism": "inverse design: short contract has no interest term",
+   "gem": true
+  },
+  {
+   "coin": "AXIS",
+   "long": "bitget",
+   "long_sym": "AXISUSDT",
+   "short": "aster",
+   "short_sym": "AXISUSDT",
+   "gap7": 57.315,
+   "gap14": 57.419,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 48.813,
+   "net1": 8.606,
+   "net2": -40.206,
+   "net3": -89.019,
    "identity_ok": true,
    "multiplier": 1.0,
    "walks": "fresh",
@@ -2300,12 +3062,17 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
    "walk_bp": [
-    20.57,
-    20.57,
-    8.23,
-    15.19
+    45.39,
+    29.38,
+    244.55,
+    344.06
    ],
    "gem": true
   },
@@ -2319,144 +3086,50 @@
    "gap14": 13.884,
    "pos14": 1.0,
    "days": 14,
-   "cost_day": 4.181,
-   "net1": 9.703,
-   "net2": 5.522,
-   "net3": 1.341,
+   "cost_day": 5.343,
+   "net1": 8.541,
+   "net2": 3.198,
+   "net3": -2.145,
    "identity_ok": true,
    "multiplier": 1.0,
-   "walks": "fresh",
+   "walks": "none",
    "interest": [
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    10.3,
-    10.3,
-    9.81,
-    8.12
+   "band": [
+    0.0005,
+    0.0005
    ],
+   "mechanism": "level gap: same interest design",
    "gem": true
   },
   {
-   "coin": "NMR",
-   "long": "okx",
-   "long_sym": "NMR-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "NMRUSDT",
-   "gap7": 4.033,
-   "gap14": 12.555,
-   "pos14": 0.714,
+   "coin": "XTEN",
+   "long": "aster",
+   "long_sym": "XTENUSDT",
+   "short": "extended",
+   "short_sym": "XTEN-USD",
+   "gap7": 7.72,
+   "gap14": 14.406,
+   "pos14": 1.0,
    "days": 14,
-   "cost_day": 2.974,
-   "net1": 9.581,
-   "net2": 6.607,
-   "net3": 3.633,
+   "cost_day": 6.0,
+   "net1": 8.406,
+   "net2": 2.406,
+   "net3": -3.594,
    "identity_ok": true,
    "multiplier": 1.0,
-   "walks": "fresh",
+   "walks": "none",
    "interest": [
-    0.0001,
+    5e-05,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    4.53,
-    3.64,
-    5.68,
-    5.78
+   "band": [
+    0.0005,
+    0.0005
    ],
-   "gem": true
-  },
-  {
-   "coin": "AXIS",
-   "long": "bitget",
-   "long_sym": "AXISUSDT",
-   "short": "aster",
-   "short_sym": "AXISUSDT",
-   "gap7": 57.315,
-   "gap14": 57.419,
-   "pos14": 0.929,
-   "days": 14,
-   "cost_day": 47.845,
-   "net1": 9.574,
-   "net2": -38.272,
-   "net3": -86.117,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    48.48,
-    44.99,
-    269.98,
-    286.38
-   ],
-   "gem": true
-  },
-  {
-   "coin": "PI",
-   "long": "okx",
-   "long_sym": "PI-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "PIUSDT",
-   "gap7": 22.565,
-   "gap14": 11.637,
-   "pos14": 0.857,
-   "days": 14,
-   "cost_day": 3.466,
-   "net1": 8.171,
-   "net2": 4.705,
-   "net3": 1.24,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    7.54,
-    6.07,
-    6.78,
-    6.12
-   ],
-   "gem": true
-  },
-  {
-   "coin": "SPACE",
-   "long": "bitget",
-   "long_sym": "SPACEUSDT",
-   "short": "aster",
-   "short_sym": "SPACEUSDT",
-   "gap7": 23.646,
-   "gap14": 15.046,
-   "pos14": 0.786,
-   "days": 14,
-   "cost_day": 7.178,
-   "net1": 7.868,
-   "net2": 0.69,
-   "net3": -6.488,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
-   ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    20.72,
-    21.8,
-    18.05,
-    19.92
-   ],
+   "mechanism": "design gap: long contract's interest term is >= 1.5 bp/day below the short's",
    "gem": true
   },
   {
@@ -2469,24 +3142,162 @@
    "gap14": 13.294,
    "pos14": 0.929,
    "days": 14,
-   "cost_day": 5.632,
-   "net1": 7.662,
-   "net2": 2.031,
-   "net3": -3.601,
+   "cost_day": 5.105,
+   "net1": 8.189,
+   "net2": 3.085,
+   "net3": -2.02,
    "identity_ok": true,
    "multiplier": 1.0,
-   "walks": "fresh",
+   "walks": "file",
    "interest": [
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    16.14,
-    14.66,
-    15.43,
-    12.61
+   "band": [
+    0.0005,
+    0.0005
    ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "SPACE",
+   "long": "bitget",
+   "long_sym": "SPACEUSDT",
+   "short": "aster",
+   "short_sym": "SPACEUSDT",
+   "gap7": 23.646,
+   "gap14": 15.046,
+   "pos14": 0.786,
+   "days": 14,
+   "cost_day": 7.044,
+   "net1": 8.002,
+   "net2": 0.957,
+   "net3": -6.087,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "okx",
+   "long_sym": "TRUMP-USDT-SWAP",
+   "short": "aevo",
+   "short_sym": "TRUMP-PERP",
+   "gap7": 11.847,
+   "gap14": 11.665,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.006,
+   "net1": 7.659,
+   "net2": 3.653,
+   "net3": -0.353,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "NG",
+   "long": "okx",
+   "long_sym": "NG-USDT-SWAP",
+   "short": "paradex",
+   "short_sym": "NG-USD-PERP",
+   "gap7": 1.54,
+   "gap14": 11.432,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 4.004,
+   "net1": 7.429,
+   "net2": 3.425,
+   "net3": -0.579,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0,
+    5e-05
+   ],
+   "band": [
+    null,
+    0.0005
+   ],
+   "mechanism": "design gap: long contract has no interest term, short contract has one",
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "okx",
+   "long_sym": "S-USDT-SWAP",
+   "short": "bitget",
+   "short_sym": "SUSDT",
+   "gap7": 15.281,
+   "gap14": 12.233,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.854,
+   "net1": 7.379,
+   "net2": 2.525,
+   "net3": -2.329,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "PI",
+   "long": "okx",
+   "long_sym": "PI-USDT-SWAP",
+   "short": "bitget",
+   "short_sym": "PIUSDT",
+   "gap7": 22.565,
+   "gap14": 11.637,
+   "pos14": 0.857,
+   "days": 14,
+   "cost_day": 4.385,
+   "net1": 7.252,
+   "net2": 2.867,
+   "net3": -1.519,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
    "gem": true
   },
   {
@@ -2499,24 +3310,22 @@
    "gap14": 13.481,
    "pos14": 0.786,
    "days": 14,
-   "cost_day": 6.057,
-   "net1": 7.424,
-   "net2": 1.367,
-   "net3": -4.69,
+   "cost_day": 6.235,
+   "net1": 7.246,
+   "net2": 1.011,
+   "net3": -5.223,
    "identity_ok": true,
    "multiplier": 1.0,
-   "walks": "fresh",
+   "walks": "none",
    "interest": [
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    16.9,
-    20.36,
-    15.25,
-    12.3
+   "band": [
+    0.0005,
+    0.0005
    ],
+   "mechanism": "level gap: same interest design",
    "gem": true
   },
   {
@@ -2539,6 +3348,38 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "okx",
+   "long_sym": "TRUMP-USDT-SWAP",
+   "short": "pacifica",
+   "short_sym": "TRUMP",
+   "gap7": 10.249,
+   "gap14": 11.032,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 4.006,
+   "net1": 7.026,
+   "net2": 3.02,
+   "net3": -0.986,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2564,37 +3405,11 @@
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "gem": true
-  },
-  {
-   "coin": "AXIS",
-   "long": "okx",
-   "long_sym": "AXIS-USDT-SWAP",
-   "short": "aster",
-   "short_sym": "AXISUSDT",
-   "gap7": 53.125,
-   "gap14": 51.107,
-   "pos14": 0.786,
-   "days": 14,
-   "cost_day": 44.208,
-   "net1": 6.899,
-   "net2": -37.308,
-   "net3": -81.516,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    18.25,
-    28.61,
-    267.67,
-    286.38
-   ],
    "gem": true
   },
   {
@@ -2617,6 +3432,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2642,37 +3461,11 @@
     0.0001,
     0.0001
    ],
-   "mechanism": "level gap: same interest design",
-   "gem": true
-  },
-  {
-   "coin": "S",
-   "long": "okx",
-   "long_sym": "S-USDT-SWAP",
-   "short": "bitget",
-   "short_sym": "SUSDT",
-   "gap7": 15.281,
-   "gap14": 12.233,
-   "pos14": 1.0,
-   "days": 14,
-   "cost_day": 5.519,
-   "net1": 6.714,
-   "net2": 1.196,
-   "net3": -4.323,
-   "identity_ok": true,
-   "multiplier": 1.0,
-   "walks": "fresh",
-   "interest": [
-    0.0001,
-    0.0001
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
-   "walk_bp": [
-    13.18,
-    8.46,
-    19.58,
-    14.04
-   ],
    "gem": true
   },
   {
@@ -2695,6 +3488,38 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "SKY",
+   "long": "apex",
+   "long_sym": "SKY-USDT",
+   "short": "bitget",
+   "short_sym": "SKYUSDT",
+   "gap7": 0.581,
+   "gap14": 11.912,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 5.281,
+   "net1": 6.631,
+   "net2": 1.35,
+   "net3": -3.93,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    9.999999999999999e-05,
+    0.0001
+   ],
+   "band": [
+    null,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2720,7 +3545,74 @@
     0.0001,
     5e-05
    ],
-   "mechanism": "level gap: same interest design",
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "inverse design: short contract's interest term is >= 1.5 bp/day below the long's",
+   "gem": true
+  },
+  {
+   "coin": "PUMP",
+   "long": "orderly",
+   "long_sym": "PERP_PUMP_USDC",
+   "short": "extended",
+   "short_sym": "PUMP-USD",
+   "gap7": 5.176,
+   "gap14": 8.823,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 2.362,
+   "net1": 6.461,
+   "net2": 4.1,
+   "net3": 1.738,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 19.3,
+   "walk_bp": [
+    6.03,
+    6.03,
+    2.01,
+    2.01
+   ],
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "orderly",
+   "long_sym": "PERP_S_USDC",
+   "short": "okx",
+   "short_sym": "S-USDT-SWAP",
+   "gap7": 7.773,
+   "gap14": 11.44,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 4.989,
+   "net1": 6.451,
+   "net2": 1.463,
+   "net3": -3.526,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
    "gem": true
   },
   {
@@ -2743,6 +3635,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2768,7 +3664,46 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "PEPE",
+   "long": "orderly",
+   "long_sym": "PERP_1000PEPE_USDC",
+   "short": "pacifica",
+   "short_sym": "kPEPE",
+   "gap7": 6.644,
+   "gap14": 8.709,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 2.845,
+   "net1": 5.864,
+   "net2": 3.018,
+   "net3": 0.173,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 32.88,
+   "walk_bp": [
+    4.78,
+    5.42,
+    3.87,
+    7.77
+   ],
    "gem": true
   },
   {
@@ -2791,6 +3726,164 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "bitget",
+   "long_sym": "TRUMPUSDT",
+   "short": "aevo",
+   "short_sym": "TRUMP-PERP",
+   "gap7": 12.27,
+   "gap14": 10.063,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.418,
+   "net1": 5.645,
+   "net2": 1.227,
+   "net3": -3.191,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "WLD",
+   "long": "orderly",
+   "long_sym": "PERP_WLD_USDC",
+   "short": "pacifica",
+   "short_sym": "WLD",
+   "gap7": 5.927,
+   "gap14": 8.556,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 3.077,
+   "net1": 5.479,
+   "net2": 2.402,
+   "net3": -0.675,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 41.04,
+   "walk_bp": [
+    6.38,
+    6.38,
+    4.25,
+    8.07
+   ],
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "orderly",
+   "long_sym": "PERP_TRUMP_USDC",
+   "short": "pacifica",
+   "short_sym": "TRUMP",
+   "gap7": 8.036,
+   "gap14": 10.389,
+   "pos14": 0.857,
+   "days": 14,
+   "cost_day": 4.911,
+   "net1": 5.478,
+   "net2": 0.566,
+   "net3": -4.345,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 64.27,
+   "walk_bp": [
+    14.1,
+    14.1,
+    11.28,
+    11.28
+   ],
+   "gem": true
+  },
+  {
+   "coin": "POL",
+   "long": "orderly",
+   "long_sym": "PERP_POL_USDC",
+   "short": "aevo",
+   "short_sym": "POL-PERP",
+   "gap7": 9.848,
+   "gap14": 11.416,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 5.416,
+   "net2": -0.584,
+   "net3": -6.584,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "gem": true
+  },
+  {
+   "coin": "STRK",
+   "long": "bitget",
+   "long_sym": "STRKUSDT",
+   "short": "pacifica",
+   "short_sym": "STRK",
+   "gap7": 5.326,
+   "gap14": 10.152,
+   "pos14": 0.857,
+   "days": 14,
+   "cost_day": 4.748,
+   "net1": 5.404,
+   "net2": 0.657,
+   "net3": -4.091,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2816,6 +3909,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -2839,6 +3936,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2864,6 +3965,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -2888,7 +3993,158 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "BONK",
+   "long": "orderly",
+   "long_sym": "PERP_1000BONK_USDC",
+   "short": "pacifica",
+   "short_sym": "kBONK",
+   "gap7": 7.974,
+   "gap14": 7.906,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 2.872,
+   "net1": 5.034,
+   "net2": 2.162,
+   "net3": -0.71,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 51.46,
+   "walk_bp": [
+    3.25,
+    8.21,
+    5.38,
+    5.38
+   ],
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "orderly",
+   "long_sym": "PERP_TRUMP_USDC",
+   "short": "aevo",
+   "short_sym": "TRUMP-PERP",
+   "gap7": 9.633,
+   "gap14": 11.022,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 5.022,
+   "net2": -0.978,
+   "net3": -6.978,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "bitget",
+   "long_sym": "TRUMPUSDT",
+   "short": "pacifica",
+   "short_sym": "TRUMP",
+   "gap7": 10.672,
+   "gap14": 9.43,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.418,
+   "net1": 5.012,
+   "net2": 0.594,
+   "net3": -3.824,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "WLFI",
+   "long": "okx",
+   "long_sym": "WLFI-USDT-SWAP",
+   "short": "pacifica",
+   "short_sym": "WLFI",
+   "gap7": 6.165,
+   "gap14": 9.132,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.127,
+   "net1": 5.005,
+   "net2": 0.878,
+   "net3": -3.249,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "POL",
+   "long": "orderly",
+   "long_sym": "PERP_POL_USDC",
+   "short": "bitget",
+   "short_sym": "POLUSDT",
+   "gap7": 8.475,
+   "gap14": 9.292,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.332,
+   "net1": 4.96,
+   "net2": 0.628,
+   "net3": -3.705,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
    "gem": true
   },
   {
@@ -2911,6 +4167,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -2936,6 +4196,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -2960,7 +4224,179 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "RAY",
+   "long": "orderly",
+   "long_sym": "PERP_RAY_USDC",
+   "short": "bitget",
+   "short_sym": "RAYUSDT",
+   "gap7": 2.416,
+   "gap14": 9.514,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.662,
+   "net1": 4.852,
+   "net2": 0.19,
+   "net3": -4.472,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "gem": true
+  },
+  {
+   "coin": "XPL",
+   "long": "orderly",
+   "long_sym": "PERP_XPL_USDC",
+   "short": "extended",
+   "short_sym": "XPL-USD",
+   "gap7": 4.651,
+   "gap14": 7.564,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 2.809,
+   "net1": 4.755,
+   "net2": 1.947,
+   "net3": -0.862,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 36.52,
+   "walk_bp": [
+    6.76,
+    8.72,
+    4.26,
+    2.57
+   ],
+   "gem": true
+  },
+  {
+   "coin": "TIA",
+   "long": "extended",
+   "long_sym": "TIA-USD",
+   "short": "orderly",
+   "short_sym": "PERP_TIA_USDC",
+   "gap7": 4.392,
+   "gap14": 7.538,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 2.926,
+   "net1": 4.612,
+   "net2": 1.686,
+   "net3": -1.239,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0001
+   ],
+   "mechanism": "inverse clamp: short contract's clamp is narrower",
+   "walk10k_rt_bp": 39.03,
+   "walk_bp": [
+    3.56,
+    3.56,
+    5.02,
+    11.81
+   ],
+   "gem": true
+  },
+  {
+   "coin": "XPL",
+   "long": "orderly",
+   "long_sym": "PERP_XPL_USDC",
+   "short": "pacifica",
+   "short_sym": "XPL",
+   "gap7": 4.491,
+   "gap14": 8.723,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.116,
+   "net1": 4.607,
+   "net2": 0.49,
+   "net3": -3.626,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "walk10k_rt_bp": 62.98,
+   "walk_bp": [
+    6.76,
+    8.72,
+    10.33,
+    13.82
+   ],
+   "gem": true
+  },
+  {
+   "coin": "AXIS",
+   "long": "okx",
+   "long_sym": "AXIS-USDT-SWAP",
+   "short": "aster",
+   "short_sym": "AXISUSDT",
+   "gap7": 53.125,
+   "gap14": 51.107,
+   "pos14": 0.786,
+   "days": 14,
+   "cost_day": 46.533,
+   "net1": 4.574,
+   "net2": -41.959,
+   "net3": -88.492,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "fresh",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "walk10k_rt_bp": null,
+   "walk_bp": [
+    27.13,
+    17.73,
+    244.55,
+    344.06
+   ],
    "gem": true
   },
   {
@@ -2983,6 +4419,38 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "MELANIA",
+   "long": "bitget",
+   "long_sym": "MELANIAUSDT",
+   "short": "aevo",
+   "short_sym": "MELANIA-PERP",
+   "gap7": 13.053,
+   "gap14": 9.518,
+   "pos14": 0.929,
+   "days": 14,
+   "cost_day": 5.142,
+   "net1": 4.376,
+   "net2": -0.766,
+   "net3": -5.907,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3008,6 +4476,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3031,6 +4503,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3056,7 +4532,39 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "ORDER",
+   "long": "orderly",
+   "long_sym": "PERP_ORDER_USDC",
+   "short": "okx",
+   "short_sym": "ORDER-USDT-SWAP",
+   "gap7": 18.642,
+   "gap14": 9.77,
+   "pos14": 0.857,
+   "days": 14,
+   "cost_day": 5.653,
+   "net1": 4.117,
+   "net2": -1.537,
+   "net3": -7.19,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0002,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.02% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
    "gem": true
   },
   {
@@ -3079,6 +4587,38 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TIA",
+   "long": "extended",
+   "long_sym": "TIA-USD",
+   "short": "aevo",
+   "short_sym": "TIA-PERP",
+   "gap7": 6.429,
+   "gap14": 9.988,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 3.988,
+   "net2": -2.012,
+   "net3": -8.012,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3104,6 +4644,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3127,6 +4671,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3152,6 +4700,66 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "SPX",
+   "long": "orderly",
+   "long_sym": "PERP_SPX_USDC",
+   "short": "bitget",
+   "short_sym": "SPXUSDT",
+   "gap7": 6.822,
+   "gap14": 9.355,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.636,
+   "net1": 3.718,
+   "net2": -1.918,
+   "net3": -7.554,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
+   "gem": true
+  },
+  {
+   "coin": "S",
+   "long": "aster",
+   "long_sym": "SUSDT",
+   "short": "apex",
+   "short_sym": "S-USDT",
+   "gap7": 8.993,
+   "gap14": 9.633,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 3.633,
+   "net2": -2.367,
+   "net3": -8.367,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    9.999999999999999e-05
+   ],
+   "band": [
+    0.0005,
+    null
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3175,6 +4783,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3200,6 +4812,38 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TIA",
+   "long": "extended",
+   "long_sym": "TIA-USD",
+   "short": "bitget",
+   "short_sym": "TIAUSDT",
+   "gap7": 4.839,
+   "gap14": 8.011,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.476,
+   "net1": 3.536,
+   "net2": -0.94,
+   "net3": -5.416,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3223,6 +4867,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3248,6 +4896,66 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "ZK",
+   "long": "okx",
+   "long_sym": "ZK-USDT-SWAP",
+   "short": "pacifica",
+   "short_sym": "ZK",
+   "gap7": 4.967,
+   "gap14": 8.103,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 4.683,
+   "net1": 3.42,
+   "net2": -1.263,
+   "net3": -5.946,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "file",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
+   "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "TRUMP",
+   "long": "paradex",
+   "long_sym": "TRUMP-USD-PERP",
+   "short": "aevo",
+   "short_sym": "TRUMP-PERP",
+   "gap7": 11.185,
+   "gap14": 9.39,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 6.0,
+   "net1": 3.39,
+   "net2": -2.61,
+   "net3": -8.61,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3272,7 +4980,39 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
+   "gem": true
+  },
+  {
+   "coin": "CAKE",
+   "long": "orderly",
+   "long_sym": "PERP_CAKE_USDC",
+   "short": "bitget",
+   "short_sym": "CAKEUSDT",
+   "gap7": 5.426,
+   "gap14": 8.528,
+   "pos14": 1.0,
+   "days": 14,
+   "cost_day": 5.168,
+   "net1": 3.361,
+   "net2": -1.807,
+   "net3": -6.975,
+   "identity_ok": true,
+   "multiplier": 1.0,
+   "walks": "none",
+   "interest": [
+    0.0001,
+    0.0001
+   ],
+   "band": [
+    0.0001,
+    0.0005
+   ],
+   "mechanism": "clamp gap: long contract's clamp is narrower (+-0.01% vs +-0.05%/8h), so a negative premium passes through it while the short stays pinned at its floor",
    "gem": true
   },
   {
@@ -3295,6 +5035,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3320,6 +5064,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3344,6 +5092,10 @@
     0.0001,
     0.0001
    ],
+   "band": [
+    0.0005,
+    0.0005
+   ],
    "mechanism": "level gap: same interest design",
    "gem": true
   },
@@ -3367,6 +5119,10 @@
    "interest": [
     0.0001,
     0.0001
+   ],
+   "band": [
+    0.0005,
+    0.0005
    ],
    "mechanism": "level gap: same interest design",
    "gem": true
@@ -3412,8 +5168,8 @@
    "other_allowed": [
     "bitget"
    ],
-   "mean_bp_day": 10.298,
-   "days": 6.271,
+   "mean_bp_day": 10.23,
+   "days": 6.312,
    "n": 19,
    "side_share": 0.316,
    "paid_to": "shorts",
@@ -3427,8 +5183,8 @@
    "other_allowed": [
     "bitget"
    ],
-   "mean_bp_day": -34.058,
-   "days": 6.26,
+   "mean_bp_day": -33.833,
+   "days": 6.302,
    "n": 19,
    "side_share": 0.684,
    "paid_to": "longs",
@@ -3483,8 +5239,8 @@
    "coin": "CATERPILLAR",
    "listed": "2026-12-21",
    "other_allowed": [],
-   "mean_bp_day": 5.067,
-   "days": 1.24,
+   "mean_bp_day": 4.902,
+   "days": 1.281,
    "n": 4,
    "side_share": 0.25,
    "paid_to": "shorts",
@@ -3498,8 +5254,8 @@
    "other_allowed": [
     "bitget"
    ],
-   "mean_bp_day": -1.79,
-   "days": 6.25,
+   "mean_bp_day": -1.778,
+   "days": 6.292,
    "n": 19,
    "side_share": 0.158,
    "paid_to": "longs",
@@ -3584,7 +5340,9 @@
    "symbol": "INTU-USDT-SWAP",
    "coin": "INTU",
    "listed": "2026-12-10",
-   "other_allowed": [],
+   "other_allowed": [
+    "extended"
+   ],
    "mean_bp_day": -1.675,
    "days": 7.0,
    "n": 21,
@@ -3731,8 +5489,8 @@
    "other_allowed": [
     "bitget"
    ],
-   "mean_bp_day": -9.138,
-   "days": 6.24,
+   "mean_bp_day": -9.077,
+   "days": 6.281,
    "n": 19,
    "side_share": 0.368,
    "paid_to": "longs",
@@ -3744,7 +5502,8 @@
    "coin": "SNPS",
    "listed": "2026-12-10",
    "other_allowed": [
-    "bitget"
+    "bitget",
+    "extended"
    ],
    "mean_bp_day": 0.453,
    "days": 7.0,
@@ -3791,7 +5550,7 @@
    "listed": "2026-12-21",
    "other_allowed": [],
    "mean_bp_day": 0.0,
-   "days": 1.25,
+   "days": 1.292,
    "n": 4,
    "side_share": 0.0,
    "paid_to": "longs",
@@ -3916,10 +5675,10 @@
    "other_allowed": [
     "bitget"
    ],
-   "mean_bp_day": -145.705,
-   "days": 6.097,
-   "n": 143,
-   "side_share": 0.797,
+   "mean_bp_day": -144.634,
+   "days": 6.139,
+   "n": 144,
+   "side_share": 0.792,
    "paid_to": "longs",
    "extreme": true
   },
@@ -3929,8 +5688,10 @@
    "coin": "AXTI",
    "listed": "2026-12-15",
    "other_allowed": [
+    "aevo",
     "aster",
     "bitget",
+    "extended",
     "okx"
    ],
    "mean_bp_day": null,
@@ -3942,8 +5703,10 @@
    "coin": "COHR",
    "listed": "2026-12-15",
    "other_allowed": [
+    "aevo",
     "aster",
     "bitget",
+    "extended",
     "okx"
    ],
    "mean_bp_day": null,
@@ -3957,7 +5720,9 @@
    "other_allowed": [
     "aster",
     "bitget",
-    "okx"
+    "extended",
+    "okx",
+    "paradex"
    ],
    "mean_bp_day": null,
    "extreme": false
@@ -3970,6 +5735,7 @@
    "other_allowed": [
     "aster",
     "bitget",
+    "extended",
     "okx"
    ],
    "mean_bp_day": null,
@@ -3981,8 +5747,10 @@
    "coin": "NATGAS",
    "listed": "2026-12-15",
    "other_allowed": [
+    "apex",
     "aster",
-    "bitget"
+    "bitget",
+    "pacifica"
    ],
    "mean_bp_day": null,
    "extreme": false
@@ -3994,7 +5762,8 @@
    "listed": "2026-12-15",
    "other_allowed": [
     "bitget",
-    "okx"
+    "okx",
+    "paradex"
    ],
    "mean_bp_day": null,
    "extreme": false
@@ -4019,6 +5788,7 @@
    "other_allowed": [
     "aster",
     "bitget",
+    "extended",
     "okx"
    ],
    "mean_bp_day": null,
@@ -4049,6 +5819,277 @@
    ],
    "mean_bp_day": null,
    "extreme": false
+  },
+  {
+   "venue": "pacifica",
+   "symbol": "QQQ",
+   "coin": "QQQ",
+   "listed": "2026-11-27",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "okx"
+   ],
+   "mean_bp_day": 3.125,
+   "days": 7.0,
+   "n": 168,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "AAPL-USD-PERP",
+   "coin": "AAPL",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.263,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "AMD-USD-PERP",
+   "coin": "AMD",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.454,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "AMZN-USD-PERP",
+   "coin": "AMZN",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.388,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "BB-USD-PERP",
+   "coin": "BB",
+   "listed": "2026-12-16",
+   "other_allowed": [
+    "aster",
+    "bitget",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.177,
+   "days": 6.517,
+   "n": 5,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "COIN-USD-PERP",
+   "coin": "COIN",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.465,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "CRWD-USD-PERP",
+   "coin": "CRWD",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.516,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "DELL-USD-PERP",
+   "coin": "DELL",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.72,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "HOOD-USD-PERP",
+   "coin": "HOOD",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx",
+    "pacifica"
+   ],
+   "mean_bp_day": 1.585,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "LLY-USD-PERP",
+   "coin": "LLY",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aster",
+    "bitget",
+    "okx"
+   ],
+   "mean_bp_day": 1.054,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "MRNA-USD-PERP",
+   "coin": "MRNA",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aster",
+    "bitget",
+    "extended",
+    "okx"
+   ],
+   "mean_bp_day": 1.332,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "NET-USD-PERP",
+   "coin": "NET",
+   "listed": "2026-12-04",
+   "other_allowed": [
+    "bitget",
+    "deribit",
+    "okx"
+   ],
+   "mean_bp_day": 0.504,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 0.667,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "NKE-USD-PERP",
+   "coin": "NKE",
+   "listed": "2026-12-16",
+   "other_allowed": [
+    "bitget",
+    "okx"
+   ],
+   "mean_bp_day": 2.876,
+   "days": 6.51,
+   "n": 5,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
+  },
+  {
+   "venue": "paradex",
+   "symbol": "PLTR-USD-PERP",
+   "coin": "PLTR",
+   "listed": "2026-12-08",
+   "other_allowed": [
+    "aevo",
+    "apex",
+    "aster",
+    "bitget",
+    "deribit",
+    "extended",
+    "okx",
+    "pacifica"
+   ],
+   "mean_bp_day": 1.536,
+   "days": 7.0,
+   "n": 6,
+   "side_share": 1.0,
+   "paid_to": "shorts",
+   "extreme": false
   }
  ],
  "listing_changes": {
@@ -4057,7 +6098,7 @@
    "removed": [],
    "listed_30d_by_venue_date": [],
    "n": 213,
-   "baseline": true
+   "baseline": false
   },
   "gate": {
    "added": [],
@@ -4089,7 +6130,7 @@
     "YINN_USDT"
    ],
    "n": 1036,
-   "baseline": true
+   "baseline": false
   },
   "kucoin": {
    "added": [],
@@ -4114,7 +6155,7 @@
     "XBIUSDTM"
    ],
    "n": 736,
-   "baseline": true
+   "baseline": false
   },
   "mexc": {
    "added": [],
@@ -4162,14 +6203,14 @@
     "SMMTSTOCK_USDT"
    ],
    "n": 1155,
-   "baseline": true
+   "baseline": false
   },
   "lighter": {
    "added": [],
    "removed": [],
    "listed_30d_by_venue_date": [],
    "n": 246,
-   "baseline": true
+   "baseline": false
   },
   "okx_xperp": {
    "added": [],
@@ -4187,14 +6228,14 @@
     "ZK-USD_UM_XPERP-311212"
    ],
    "n": 274,
-   "baseline": true
+   "baseline": false
   },
   "hyperliquid": {
    "added": [],
    "removed": [],
    "listed_30d_by_venue_date": [],
    "n": 588,
-   "baseline": true
+   "baseline": false
   },
   "okx": {
    "added": [],
@@ -4231,14 +6272,14 @@
     "VT-USDT-SWAP"
    ],
    "n": 558,
-   "baseline": true
+   "baseline": false
   },
   "bitget": {
    "added": [],
    "removed": [],
    "listed_30d_by_venue_date": [],
    "n": 922,
-   "baseline": true
+   "baseline": false
   },
   "aster": {
    "added": [],
@@ -4254,14 +6295,14 @@
     "ZHONGJIUSDT"
    ],
    "n": 584,
-   "baseline": true
+   "baseline": false
   },
   "dydx": {
    "added": [],
    "removed": [],
    "listed_30d_by_venue_date": [],
    "n": 20,
-   "baseline": true
+   "baseline": false
   },
   "deribit": {
    "added": [],
@@ -4279,15 +6320,111 @@
     "TQQQ_USDC-PERPETUAL"
    ],
    "n": 160,
-   "baseline": true
+   "baseline": false
+  },
+  "extended": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [],
+   "n": 336,
+   "baseline": false
+  },
+  "pacifica": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [
+    "QQQ"
+   ],
+   "n": 80,
+   "baseline": false
+  },
+  "apex": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [],
+   "n": 113,
+   "baseline": false
+  },
+  "orderly": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [],
+   "n": 67,
+   "baseline": false
+  },
+  "aevo": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [],
+   "n": 102,
+   "baseline": false
+  },
+  "paradex": {
+   "added": [],
+   "removed": [],
+   "listed_30d_by_venue_date": [
+    "AAPL-USD-PERP",
+    "AMD-USD-PERP",
+    "AMZN-USD-PERP",
+    "BB-USD-PERP",
+    "COIN-USD-PERP",
+    "CRWD-USD-PERP",
+    "DELL-USD-PERP",
+    "HOOD-USD-PERP",
+    "LLY-USD-PERP",
+    "MRNA-USD-PERP",
+    "NET-USD-PERP",
+    "NKE-USD-PERP",
+    "PLTR-USD-PERP"
+   ],
+   "n": 76,
+   "baseline": false
   }
  },
  "design_checks": [
   "okx: interest term differs from funding_math.I8=0.0001 on 271 contracts ({'0.0000000000000000': 271})",
   "aster: interest term differs from funding_math.I8=0.0001 on 150 contracts ({'0': 144, '0.00005000': 6})"
  ],
- "design_diff": {},
- "symbol_design_changes": {},
+ "design_diff": {
+  "mexc": {
+   "takerFeeRate": {
+    "was": {
+     "0": 143,
+     "0.0001": 13,
+     "0.0002": 897,
+     "0.0004": 92,
+     "0.001": 10
+    },
+    "now": {
+     "0.0002": 902,
+     "0": 153,
+     "0.0004": 75,
+     "0.0001": 15,
+     "0.001": 10
+    }
+   }
+  }
+ },
+ "symbol_design_changes": {
+  "okx": [],
+  "bitget": [],
+  "aster": [],
+  "dydx": [],
+  "deribit": [],
+  "extended": [],
+  "pacifica": [],
+  "apex": [],
+  "orderly": [],
+  "aevo": [],
+  "paradex": [],
+  "kraken": [],
+  "gate": [],
+  "kucoin": [],
+  "mexc": [],
+  "lighter": [],
+  "okx_xperp": [],
+  "hyperliquid": []
+ },
  "process_errors": {},
  "denylisted": {
   "kraken": {
@@ -4440,20 +6577,21 @@
   "api.llama.fi": 2,
   "api.coingecko.com": 1,
   "pro.edgex.exchange": 1,
-  "omni.apex.exchange": 1,
-  "api.pacifica.fi": 1,
-  "api.starknet.extended.exchange": 1,
-  "api-evm.orderly.org": 1,
-  "api.aevo.xyz": 1,
   "metadata-backend.ostium.io": 1,
   "fapi.xt.com": 1,
   "fapi.bitunix.com": 1,
   "open-api.bingx.com": 1,
   "api.hbdm.com": 1,
-  "api.bitget.com": 21,
+  "api.prod.paradex.trade": 7,
+  "api.pacifica.fi": 11,
+  "api-evm.orderly.org": 14,
+  "api.starknet.extended.exchange": 5,
+  "api.bitget.com": 15,
   "www.okx.com": 10,
-  "fapi.asterdex.com": 17,
+  "api.aevo.xyz": 7,
+  "fapi.asterdex.com": 14,
   "indexer.dydx.trade": 2,
+  "omni.apex.exchange": 9,
   "futures.kraken.com": 1,
   "api.gateio.ws": 1,
   "api-futures.kucoin.com": 1,
@@ -4462,7 +6600,7 @@
   "eea.okx.com": 1,
   "api.hyperliquid.xyz": 12
  },
- "seconds": 26.4,
+ "seconds": 42.1,
  "zero_interest": {
   "okx": {
    "n": 271,
@@ -4498,6 +6636,15 @@
     "ARMUSDT",
     "ASMLUSDT",
     "ASTERUSDT"
+   ]
+  },
+  "orderly": {
+   "n": 3,
+   "of": 67,
+   "examples": [
+    "PERP_BNB_USDC",
+    "PERP_EURUSD_USDC",
+    "PERP_USDJPY_USDC"
    ]
   }
  }
