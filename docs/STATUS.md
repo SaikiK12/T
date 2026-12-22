@@ -250,6 +250,9 @@
     mélange actions et cash de même risque.
   - **« Arriver tôt » pour suivre une tendance (R575, [FINDINGS](../experiments/trend_age_v1/FINDINGS.md)) : non sur les monnaies crypto, sans réponse sur les monnaies d'État.** Sur 601 contrats, un de quelques
     mois ne donne pas de meilleures tendances qu'un de plusieurs années (réponse fragile : elle tient à 2024 et 2026 ; les deux premiers mois ne sont pas vus). Sur 20 monnaies d'État depuis 1973, le gain baisse avec l'âge comme les livres le disent, mais la date suffit presque à l'expliquer. Rien à trader.
+  - **Nos propres règles, mesurées (RULE1, [portes](GATES_ADDENDA.md)) :** les barres des tests ont refusé peu d'effets assez gros pour être vus (3 sur 78) ; pour les petits, nos tests ne peuvent pas dire.
+    Le premier regard flatte : sur 9 règles choisies à t ≥ 2, 5 restent positives sur des données qui n'ont pas servi au choix, une seule à t ≥ 2. La règle d'argent « 55 % de gagnants » juge la forme des gains.
+    Proposition : miser tant que le gain est clair avec une pire perte comptée d'office, et jamais plus de 20 % divisé par cette perte. Au propriétaire de décider ; le critère actuel n'est pas modifié.
   - **Primes de bienvenue (BONUS1 et BONUS2, fiche F du [livre des stratégies](STRATEGY_BOOK.md)) :** pour 2 000 €, de 252 à 471 € la première année, soit 0,69 à 1,29 € par jour, contre 0,24 pour le cash. Une seule fois, sans pari sur les prix. L'offre de Bitpanda finit le 31-12-2026.
   - **Programmes de points des nouvelles plateformes (POINTS1, [page](../research/intake/points_value_20261121.md)) : fermé, après correction d'une erreur de calcul de novembre.** Hyperliquid avait payé 24 pb par dollar
     échangé, pas 3. Mais les cinq programmes payés depuis décembre 2025 ont donné 1,7 pb à eux tous (3,4 si un seul côté de l'échange gagnait des points), pour un coût de 2 à 9, et sur 20 plateformes ouvertes sans jeton entre fin 2024 et fin 2025, 5 seulement en ont émis un.

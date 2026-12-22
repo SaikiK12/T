@@ -90,6 +90,47 @@ def plug_in(L, m, s, r=R_CASH):
     return (L * m - r) / (L * s) ** 2
 
 
+def evidence_stake(real, paper=(), *, claimed, prior, sd, worst, worst_rate=None, cost=0.0, max_loss=0.20,
+                   min_results=20, grid=400):
+    """The stake that follows the evidence (RULE1, 2026-12-22): a share of the money set aside, not a yes or a no.
+
+    Results are per trade (or per day) at a full stake, as fractions. Frozen before the first result: `claimed`, the
+    size of gain the mechanism promises after decay; `prior`, the chance that it is real (below the family's pass share of
+    scripts/base_rates.py, which also counts lucky passes); `sd`; `worst`, the worst single loss one can imagine (negative);
+    `cost`, what an empty strategy loses each time.
+    - No stake before `min_results` results, whatever the prior (AGENTS.md rule 6: paper first).
+    - The true mean is -cost with probability 1 - prior, else half-normal of scale `claimed` (its mean is 0.8 of it).
+    - A paper result counts for half of a real one.
+    - The worst loss is paid for before it is seen. Its frequency unknown (`worst_rate` None): one `worst` is added to the
+      record, which is Laplace's guess of one in n + 1. Its frequency known (a venue failing 3% a year is .03 / 365 a day):
+      worst_rate * |worst| comes off the mean and worst_rate * worst^2 joins the variance.
+    - Stake = half Kelly on the posterior mean, max(0, m) / (2 s^2), at most 1 and at most max_loss / |worst|.
+    It is a size, not a proof: a lane's verdict stays the frozen test's. Results that lean on each other (overlapping
+    trades, one market move) must be summed by day or week first."""
+    real, paper = np.asarray(real, float), np.asarray(paper, float)
+    if not (np.isfinite(real).all() and np.isfinite(paper).all()):
+        raise ValueError("results must be finite")
+    if not (claimed > 0 and 0 < prior < 1 and sd > 0 and worst < 0 and cost >= 0 and 0 < max_loss <= 1
+            and (worst_rate is None or 0 <= worst_rate < 1)):
+        raise ValueError("claimed, sd > 0; 0 < prior < 1; worst < 0; cost >= 0; 0 < max_loss <= 1; 0 <= worst_rate < 1")
+    guess = [worst] if worst_rate is None else []
+    seen = np.concatenate([paper, real, guess])
+    n = 0.5 * paper.size + real.size + len(guess)
+    mean = (0.5 * paper.sum() + real.sum() + sum(guess)) / max(n, 1.0)
+    s = max(sd, float(seen.std())) if seen.size else sd
+    mu = (np.arange(grid) + 0.5) * 5.0 * claimed / grid          # half-normal by the midpoint rule, out to 5 scales
+    w = np.exp(-0.5 * (mu / claimed) ** 2)
+    mu, w = np.append(mu, -cost), np.append(prior * w / w.sum(), 1.0 - prior)
+    ll = -0.5 * n * ((mean - mu) / s) ** 2
+    post = w * np.exp(ll - ll.max())
+    post /= post.sum()
+    rate = worst_rate or 0.0
+    m = float(post @ mu) + rate * worst
+    stake = min(max(0.5 * m / (s ** 2 + rate * worst ** 2), 0.0), 1.0, max_loss / -worst)
+    return {"stake": float(stake) if real.size + paper.size >= min_results else 0.0, "edge": m,
+            "p_real": float(1.0 - post[-1]), "n_eff": n, "sd": s}
+
+
 def break_even_lam(L, m, rec=0.0, r=R_CASH):
     """The venue failure rate a year at which a small stake stops adding growth (negative: never worth it)."""
     return (L * m - r) / (1.0 - rec)

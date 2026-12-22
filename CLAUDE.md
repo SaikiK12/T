@@ -250,6 +250,17 @@ not to add process.
     prediction is tested on data nobody has looked at, or it is a story. Before the look, write how the set was chosen: a list made today is hindsight, worst
     for a rule that buys strength (L127: +125 bp on 203 coins listed today, −34 on the rest).
 
+19. **Rules bend before the data, never after it** (owner 2026-12-22: "le truc moi dont j'ai peur… c'est que tu es des règles qui soit trop strictes ou
+    des règles qui ne soit pas assez pliable… une solution mathématique qui pourrait nous donner une base flexible"). Measured the same day (RULE1,
+    [docs/GATES_ADDENDA.md](docs/GATES_ADDENDA.md)): few effects large enough to see were refused; the first look is what bends our results (9 rules
+    picked at t 2 or more, 5 above zero on data that had no part in the choice, 1 at t 2); the money gate of 55% winners judges a payoff's shape.
+    - A result carries what it is worth, not only a yes or a no: the t read, then the expected true t for its families (`scripts/rule_check.py
+      bayes`). Between t 2 and 2.8 the word is "undecided, goes to fresh data", never "nothing"; a small effect nobody could see is "not seen", never "absent".
+    - "Fresh" means that the window played no part in the choice, checked on the PREREG's own words, not that it comes later.
+    - The stake bends with the evidence; the frozen test, the single read, the count of tries and the sealed windows never do.
+    - A rule is tested like a strategy before it is proposed: on made-up books of known edge, steady, convex and with a hidden loss, against the
+      simplest rival with the fewest guesses. My repair of the 55% rule reached the owner untested, and it was wrong (L135).
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).

@@ -322,3 +322,5 @@ F591,resolve,POINTS1-median,2026-12-22,POINTS1 read,,research/intake/points_valu
 F592,void,POINTS1-mean,2026-12-22,,,research/intake/points_value_20261121.md,,"the programmes two years old without a token were not counted"
 F593,forecast,RULE1-shrink,2026-12-22,"outside carry and settle, the expected true t of a lab test read at t 2.8 is below 1.4 (Tweedie or a fitted mixture on the lab's own headline t values)",0.65,docs/reviews/open_questions.md,,
 F594,forecast,RULE1-missed,2026-12-22,"at least 10% of the tests called NULL or FAIL have a chance above one half that their true effect is positive with a true t above 1",0.25,docs/reviews/open_questions.md,,
+F595,resolve,RULE1-shrink,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"2.64 by the fitted law, 2.55 by Tweedie, 2.35 on fresh rows, 77 tests"
+F596,resolve,RULE1-missed,2026-12-22,RULE1 read,,docs/GATES_ADDENDA.md,0,"3 of 78 refused tests that print a t"
