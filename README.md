@@ -61,12 +61,12 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                560  reading guides, rules, method dossiers, reviews and provenance
+docs/                                565  reading guides, rules, method dossiers, reviews and provenance
   archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                              8  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             6  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         94  one provenance record per data folder
-  reviews/                           358  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           363  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4365  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 138  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -78,9 +78,9 @@ research/                            389  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            324  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             676  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             677  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               524  unittest suite, one module per script or lab module
+tests/                               525  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -397,6 +397,7 @@ Read by task, not the whole list.
   - [Research process v2: is the lab's way of finding edges wrong, and how to proceed, 2026-12-22](docs/reviews/process_v2_20261222.md)
   - [Funding math: each venue's formula, the design-gap map, why R510 pays, and collateral yield, 2026-12-22](docs/reviews/funding_math_20261222.md)
   - [House vaults reproduced from raw public data (HLP, LLP, JLP, GM, MLP), tails, haircut and a small stake's net, 2026-12-22](docs/reviews/vaults_repro_20261222.md)
+  - [Pending power: which open rounds can decide, by when, and which bots to stop, 2026-12-22](docs/reviews/pending_power_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
