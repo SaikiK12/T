@@ -27,6 +27,12 @@ Code: `scripts/fetch_vault_nav.py` (fetch), `scripts/vault_repro.py` (every numb
 - The lab's recordings are read only at commits fetched before the cut: `claude/okx-xperp-data` 55a0b58 (R446's
   gate-0 commit; HLP fetched 2026-11-10 20:30 UTC) and `claude/hl-vaults-data` ed333fff (HLP allTime fetched
   2026-11-10 23:12 UTC).
+- **Disclosure.** While inspecting file layouts, two things after the cut were printed once:
+  - the last row of the pool's Hyperliquid ETH daily bars (2026-11-29) and of its ETH funding, which are market data
+    and not a lane's P&L;
+  - DefiLlama's 2026-12-21 pool list with today's TVLs (HLP $135M), which contains no return figure.
+
+  No statistic uses either.
 - Two inputs end later but were cut at 11-10: A1's daily book (`experiments/xfund_eea_v1/results/daily.csv`,
   in sample to 11-15) and DTB3.
 
