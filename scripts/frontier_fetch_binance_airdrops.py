@@ -132,6 +132,20 @@ def parse_article(title: str, txt: str) -> dict:
     }
 
 
+def parse_klines(text: str) -> dict[str, float]:
+    """UTC date -> close from a data.binance.vision kline CSV (open time in ms, or in microseconds from 2025)."""
+    rows: dict[str, float] = {}
+    for line in text.splitlines():
+        p = line.split(",")
+        if not p[0].isdigit():
+            continue
+        t = int(p[0])
+        t = t // 1000 if t > 10**14 else t  # 2025+ files are in microseconds
+        d = dt.datetime.fromtimestamp(t / 1000, dt.timezone.utc).date().isoformat()
+        rows[d] = float(p[4])
+    return rows
+
+
 def closes(sym: str, day: str) -> tuple[float | None, float | None, float | None]:
     """Binance spot SYMUSDT daily closes on listing day, day+6, day+29 (None when not listed / file missing)."""
     d0 = dt.date.fromisoformat(day)
@@ -144,14 +158,7 @@ def closes(sym: str, day: str) -> tuple[float | None, float | None, float | None
         if not b:
             continue
         with zipfile.ZipFile(io.BytesIO(b)) as z:
-            for line in z.read(z.namelist()[0]).decode().splitlines():
-                p = line.split(",")
-                if not p[0].isdigit():
-                    continue
-                t = int(p[0])
-                t = t // 1000 if t > 10**14 else t  # 2025+ files are in microseconds
-                d = dt.datetime.fromtimestamp(t / 1000, dt.timezone.utc).date().isoformat()
-                rows[d] = float(p[4])
+            rows.update(parse_klines(z.read(z.namelist()[0]).decode()))
     return tuple(rows.get(want[k].isoformat()) for k in (0, 6, 29))  # type: ignore[return-value]
 
 
