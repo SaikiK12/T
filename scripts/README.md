@@ -178,7 +178,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (283)
+## Run: one lane's frozen measurement (284)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -303,6 +303,7 @@ line is the first line of the script's own docstring.
 - [`run_hlvaultsel.py`](run_hlvaultsel.py): hlvaultsel_v1 (R450, M507): Hyperliquid user vaults picked by their past record.
 - [`run_hvrev.py`](run_hvrev.py): hvrev_v1 (R380): weekly reversal at an 8-10 week lookback inside the high-volatility tercile, with and without the high-volatility / winner tilt removed.
 - [`run_ictlevels.py`](run_ictlevels.py): ictlevels_v1 (R246): round-number levels, SMT divergence against BTC and the 8 AM New York range on hourly bars of the top-50 perps, directional books, as set out in ...
+- [`run_identity_guard.py`](run_identity_guard.py): Run lab.identity_guard over Track A's all-venue panel (read-only) and write data/identity_guard_20261222/.
 - [`run_impact.py`](run_impact.py): impact_v1 (R262): square-root market impact on flow books A, B and X2 at capital $1k-$10M, on top of the tier costs, as set out in experiments/impact_v1/PREREG.md.
 - [`run_intrars.py`](run_intrars.py): intrars_v1 (R300): intraday cross-sectional relative strength among the top 50 perps (M318, from Linda Raschke on Better System Trader 124).
 - [`run_invcost.py`](run_invcost.py): invcost_v1 (R456): R454's and R455's inventory books re-priced at measured costs, as set out in experiments/invcost_v1/PREREG.md.

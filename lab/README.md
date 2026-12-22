@@ -67,6 +67,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
 - [`gate`](gate.py): The go-real screen: one input to the owner's decision, never an order.
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
+- [`identity_guard`](identity_guard.py): Symbol identity over time: ticker reuse, renames, redenominations and contract-multiplier changes.
 - [`inference`](inference.py): Honest statistics for a program that tries thousands of strategies.
 - [`input_contracts`](input_contracts.py): Check consistency of caller-declared equation-input metadata, without values.
 - [`inverse_cash`](inverse_cash.py): Exact simulated inverse-futures COIN cash, separate from linear futures.
@@ -143,5 +144,6 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`volatility_validation`](volatility_validation.py): Finite causal RV forecast controls; risk skill, not direction or net alpha.
 - [`websearch`](websearch.py): Append-only web search ledger (registry/web_searches.csv): validate, append, and look up prior searches.
 - [`xfund`](xfund.py): Cross-venue funding carry books (R275's rule) one day at a time, for forward paper.
+- [`xfund_v1_guard`](xfund_v1_guard.py): Dead-leg and reused-ticker guard for lab.xfund (v1) books.
 - [`xfund_v2`](xfund_v2.py): Venue-neutral carry books (M468): R275's rule with the three accounting fixes of the 2026-11-04 audit.
 - [`xfund_v3`](xfund_v3.py): Venue-neutral carry books, v3: lab.xfund_v2 with the reused-ticker fix of the Track A review.
