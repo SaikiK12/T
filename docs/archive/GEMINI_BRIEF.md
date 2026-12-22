@@ -20,7 +20,7 @@ i cant make it fully work rn". Claude works this queue meanwhile and marks each 
   flag, archive RPC). The census is done (699 markets, 405 stablecoin). R549 (rungs a+b) is in draft 2 after a critic
   (`experiments/pendle_pt_v1/DRAFT.md`), with its runner `scripts/run_pendle_pt.py`.
 If the agent comes back, it works in a separate repository (SaikiK12/T-gemini), never in T. Claude brings its work
-in with `scripts/gemini_intake.py` through a draft PR (`docs/ROOM.md`, "How the agent's work comes in"). It never
+in with `scripts/gemini_intake.py` through a draft PR (`docs/guides/ROOM.md`, "How the agent's work comes in"). It never
 pushes to `claude/yo-9a1k5w`.
 
 ---
@@ -32,7 +32,7 @@ is never traded for quantity: a task is done only when its evidence is committed
 
 ## 0. Read before anything else (about 30 minutes, every word)
 1. `AGENTS.md`: the lab's rules. It wins every conflict.
-2. `docs/ROOM.md`, section "Gemini agent, from 2026-12-08": your ten rules. They are summarized in section 2 below,
+2. `docs/guides/ROOM.md`, section "Gemini agent, from 2026-12-08": your ten rules. They are summarized in section 2 below,
    but the file is the authority.
 3. `docs/reviews/repo_audit_plan_20261208.md`, sections 1-2: what went wrong between us, and why the guards exist.
 4. `docs/reviews/gemini_candidates_triage_20261208.md`: your candidate rules, sorted. Four are new payers the lab

@@ -75,7 +75,7 @@ skipped.** These are the first failures on record. No push ran the suite for two
   per file") cannot hold with two agents writing one branch.
 - **Fix.**
   1. The Gemini agent works on `gemini/<topic>` branches and opens pull requests that I merge. The rules it receives
-     are in [ROOM.md](../ROOM.md), the Gemini section. Owner action: relay them.
+     are in [ROOM.md](../guides/ROOM.md), the Gemini section. Owner action: relay them.
   2. **Done.** `scripts/append_only_check.py` (with tests) fails when a change removes a line from `docs/LESSONS.md`,
      `docs/OWNER_LEDGER.md`, `registry/rounds.csv`, `registry/forecasts.csv`, `label_caveats.md` or
      `docs/GATES_ADDENDA.md`.
@@ -112,7 +112,7 @@ skipped.** These are the first failures on record. No push ran the suite for two
 - **Fix.**
   1. I do not open those reviews' numbers or `paper_ledger/` before 2026-12-22, and before 2027-01-20 for Hyperliquid
      funding (R278). The room was told the same, and quoted no number.
-  2. The rule now reaches the Gemini agent through [ROOM.md](../ROOM.md).
+  2. The rule now reaches the Gemini agent through [ROOM.md](../guides/ROOM.md).
   3. `lab/sealed.py`, a table of these windows. Fetchers and the room prompts read it. Mine, 3 h, after 12-13.
   4. **The live paper trader, before any "yes"** (the owner's decision). Its output cannot feed a stake verdict until
      four defects are fixed (room GT-07 to GT-10, critic CR-18):
@@ -317,7 +317,7 @@ Every fix in this table that touches a file with a frozen version ships beside i
 
 | Action | Why | Time |
 |---|---|---|
-| Relay the Gemini section of `docs/ROOM.md` to the Gemini agent | P0-1, P0-2, P0-4 | 5 min |
+| Relay the Gemini section of `docs/guides/ROOM.md` to the Gemini agent | P0-1, P0-2, P0-4 | 5 min |
 | Branch protection on `claude/yo-9a1k5w`: block force pushes and deletion, **no required status checks** (they would refuse the bots' direct journal pushes). The proxy refused Claude's API write (HTTP 403) | P0-1 | 5 min |
 | **Decided 2026-12-08** (the owner delegated it): the live paper trader may run as a test of the plumbing. Its numbers are not evidence and stay out of docs and messages until 12-22 and until its four defects are fixed (P0-2 step 4) | P0-2 | done |
 | Ask the Gemini agent for "candidate" titles and the `server.ts` bind fix | P0-5, P0-7 | 5 min |

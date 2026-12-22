@@ -1,6 +1,6 @@
 # Owner's advocate review (2026-11-16)
 
-Sources: FACTS.md (fact pack), docs/guides/START_HERE.fr.md, AGENTS.md, docs/GATES.md, docs/ROOM.md, and `git log --since='3 days ago'` (read-only). Paths are relative to /home/user/T.
+Sources: FACTS.md (fact pack), docs/guides/START_HERE.fr.md, AGENTS.md, docs/GATES.md, docs/guides/ROOM.md, and `git log --since='3 days ago'` (read-only). Paths are relative to /home/user/T.
 
 ## 1. What the owner needs versus what they get
 
@@ -43,7 +43,7 @@ Agents should stop asking the owner about:
 - id assignment, lane wording within frozen rules, or whether to reopen a lane;
 - PR triage, doc reorganisation, comment cleanup or tick cadence;
 - whether a null is worth recording (AGENTS.md rule 8 already says record it);
-- anything the room protocol (docs/ROOM.md) says a peer agent can settle.
+- anything the room protocol (docs/guides/ROOM.md) says a peer agent can settle.
 
 ## 5. Honesty check
 

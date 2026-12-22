@@ -11,7 +11,7 @@ Each file here records a source that was read: what it is, how it was retrieved,
   - A reel or video the owner sent goes in a `reels_<yyyymmdd>.md` note and in the
     [owner table](#owner-sent-reels-and-videos).
   - Web searches are logged in [`registry/web_searches.csv`](../../registry/web_searches.csv), following
-    [`docs/WEB_SEARCH.md`](../../docs/WEB_SEARCH.md).
+    [`docs/guides/WEB_SEARCH.md`](../../docs/guides/WEB_SEARCH.md).
 - **Check before publishing:** run `python scripts/check_method_intake.py` and `python -m lab integrity`.
 
 ## Index, newest first
@@ -110,7 +110,7 @@ from long-horizon association, identifies both of M440's unnamed papers, and rec
 Directly received PDF/HTML hashes and unread scopes are explicit. No strategy was registered or scored.
 
 
-Web searches follow [`docs/WEB_SEARCH.md`](../../docs/WEB_SEARCH.md) and are logged in [`registry/web_searches.csv`](../../registry/web_searches.csv).
+Web searches follow [`docs/guides/WEB_SEARCH.md`](../../docs/guides/WEB_SEARCH.md) and are logged in [`registry/web_searches.csv`](../../registry/web_searches.csv).
 
 The [2026-11-13 HLP/LLP/LIT intake](hlp_llp_lit_20261113.md) (ledger WS0011-WS0019,
 [catalog](source_catalog_websearch_20261113.csv), cards SRC1113-001/-006, bodies in

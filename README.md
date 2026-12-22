@@ -18,7 +18,7 @@ A pre-registered strategy-discovery lab for crypto perpetual futures.
 | I want to… | Open |
 |---|---|
 | Understand the project and the identifiers | [Human reading guide](docs/guides/START_HERE.fr.md) |
-| See what is true now and what is next | [Status](docs/STATUS.md), then the [live methods queue](registry/methods.csv); [direction](docs/DIRECTION.md) keeps dated owner decisions |
+| See what is true now and what is next | [Status](docs/STATUS.md), then the [live methods queue](registry/methods.csv); [direction](docs/archive/DIRECTION.md) keeps dated owner decisions |
 | See the whole lab in one screen | `python scripts/lab_board.py` (repo health, stale labels, data end dates, recorders, open forecasts, refresh queue) and the [refresh queue](registry/refresh_queue.csv) |
 | See the strategies, their evidence and the money calendar | [Strategy book](docs/STRATEGY_BOOK.md) (French), the [December decision](docs/reviews/december_decision_20261125.md), and the owner's lab map ([source](docs/guides/carte_du_lab.html)) |
 | See every research plan's answer and next step | [Family ledger](docs/reviews/family_ledger.md) and [Method dossiers (all 13 families)](docs/methods/README.md) |
@@ -62,8 +62,8 @@ dashboard/                            10  the Control Room page served by server
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
 docs/                                508  reading guides, rules, method dossiers, reviews and provenance
-  archive/                            68  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
-  guides/                              7  reading guides (French and English), the handover, the operator guide, scheduled checks
+  archive/                            76  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                             11  reading guides (French and English), the handover, the operator guide, scheduled checks
   methods/                             5  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                         70  one provenance record per data folder
   reviews/                           332  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
@@ -167,14 +167,14 @@ Read by task, not the whole list.
 - [`guides/CARTE.fr.md`](docs/guides/CARTE.fr.md) **generated**: every registered experiment by family, in French.
 - [`guides/OPERATIONS.md`](docs/guides/OPERATIONS.md) **live**: operator guide: setup, tests, explicit runs.
 - [`GATES.md`](docs/GATES.md) **live**: the gates from an idea to the owner's money, and the reserved samples.
-- [`FOUNDATION.md`](docs/FOUNDATION.md) **live**: conventions carried over from project S.
-- [`DIRECTION.md`](docs/DIRECTION.md) **live**: the owner-approved direction and their dated decisions.
-- [`ROOM.md`](docs/ROOM.md) **live**: how Claude and the other agents coordinate on issue #7.
+- [`FOUNDATION.md`](docs/guides/FOUNDATION.md) **live**: conventions carried over from project S.
+- [`DIRECTION.md`](docs/archive/DIRECTION.md) **live**: the owner-approved direction and their dated decisions.
+- [`ROOM.md`](docs/guides/ROOM.md) **live**: how Claude and the other agents coordinate on issue #7.
 - [`OPERATIONS.md`](docs/archive/OPERATIONS.md): the durable paper runtime and Codex's R420 runtime, which ends its dispatch on
   2026-11-19.
 - [`HANDOVER.md`](docs/guides/HANDOVER.md) and [`handover/SCHEDULED_CHECKS.md`](docs/guides/SCHEDULED_CHECKS.md): how to get
   everything back without Claude: what is in git, the data manifest, key names, scheduled checks.
-- [`WEB_SEARCH.md`](docs/WEB_SEARCH.md) **live**: the web search protocol; searches go in
+- [`WEB_SEARCH.md`](docs/guides/WEB_SEARCH.md) **live**: the web search protocol; searches go in
   [`registry/web_searches.csv`](registry/web_searches.csv).
 - [`PANEL.md`](docs/PANEL.md): a generated snapshot; check its build time.
 - [`loop/PROMPT.md`](docs/archive/LOOP_PROMPT.md) and [`loop/STATE.md`](docs/archive/LOOP_STATE.md): the edge loop's instructions and
@@ -206,18 +206,18 @@ Read by task, not the whole list.
     [experiment catalog](experiments/README.md).
 - [`VENUE_STRUCTURE.md`](docs/VENUE_STRUCTURE.md): venues and their fees (Lighter's zero-fee API, Paradex,
   Hyperliquid), and the prop trader's three edges.
-- [`MEXC_EDGES.md`](docs/MEXC_EDGES.md): what MEXC, the owner's first venue, changes.
+- [`MEXC_EDGES.md`](docs/archive/MEXC_EDGES.md): what MEXC, the owner's first venue, changes.
 - [`PERP_EXECUTION_AND_RISK.md`](docs/archive/PERP_EXECUTION_AND_RISK.md): execution and account risk on perps.
 - [`PERP_CARRY_ACCOUNTING.md`](docs/archive/PERP_CARRY_ACCOUNTING.md): carry forecasts, settlements and exact PnL.
 - [`OPERATIONAL_API_RISK.md`](docs/archive/OPERATIONAL_API_RISK.md): how an edge can fail before the trade.
 - [`PAPER_REFINEMENT.md`](docs/archive/PAPER_REFINEMENT.md): what forward paper trading can and cannot show.
 - [`SIZING_EVIDENCE.md`](docs/archive/SIZING_EVIDENCE.md): what the evidence supports for confidence-scaled sizing.
-- [`CAPITAL_GATE_REVIEW.md`](docs/CAPITAL_GATE_REVIEW.md): the gap between paper evidence and an owner decision.
+- [`CAPITAL_GATE_REVIEW.md`](docs/archive/CAPITAL_GATE_REVIEW.md): the gap between paper evidence and an owner decision.
 - [`PROP_FIRMS.md`](docs/archive/PROP_FIRMS.md): prop firms' rules and economics, and their fit with the lab's books.
 - [`INFRA_GAP.md`](docs/archive/INFRA_GAP.md): why fast firms win, and a ledger of edges only their scale would flip.
 
 ### 3. Data
-- [`DATA_SOURCES.md`](docs/DATA_SOURCES.md) **live**: every data folder, its source and its digests.
+- [`DATA_SOURCES.md`](docs/guides/DATA_SOURCES.md) **live**: every data folder, its source and its digests.
   `docs/provenance/` holds the records.
 - [`DATA_PROVENANCE_AUDIT.md`](docs/archive/DATA_PROVENANCE_AUDIT.md): the provenance and gap-coverage audit.
 - [`BENCHMARK.md`](docs/archive/BENCHMARK.md): the lab against open-source quant projects and free data.
@@ -231,7 +231,7 @@ Read by task, not the whole list.
 - [`EDGE_SCOREBOARD.md`](docs/archive/EDGE_SCOREBOARD.md): the evidence for each edge (2026-11-04).
 - [`MAP.md`](docs/archive/MAP.md): what is known, lane by lane (2026-10-22).
 - [`LEADS.md`](docs/archive/LEADS.md): the owner's digest of the best leads (2026-11-02).
-- [`OLD_SESSION_EDGES.md`](docs/OLD_SESSION_EDGES.md): the edges of the owner's old session, and their replications.
+- [`OLD_SESSION_EDGES.md`](docs/archive/OLD_SESSION_EDGES.md): the edges of the owner's old session, and their replications.
 
 ### 5. Methods, sources and topic notes
 - **Sources:**
@@ -253,7 +253,7 @@ Read by task, not the whole list.
   - [`VOLATILITY_AND_TAIL_RISK_FORECASTS.md`](docs/archive/VOLATILITY_AND_TAIL_RISK_FORECASTS.md);
   - [`POSITIONING_AND_ORDERFLOW_VALIDITY.md`](docs/archive/POSITIONING_AND_ORDERFLOW_VALIDITY.md);
   - [`QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md`](docs/archive/QUARTER_HOUR_AGGRESSOR_FLOW_PROPOSAL.md);
-  - [`AUCTION_AND_FLOW.md`](docs/AUCTION_AND_FLOW.md): the owner's 21 terms on auction, order flow and dealer
+  - [`AUCTION_AND_FLOW.md`](docs/archive/AUCTION_AND_FLOW.md): the owner's 21 terms on auction, order flow and dealer
     exposure;
   - [`QUANTDATA.md`](docs/archive/QUANTDATA.md): QuantData's options-flow metrics mapped to crypto data the lab holds.
 - **Research designs:**
@@ -264,7 +264,7 @@ Read by task, not the whole list.
 ### 6. What the owner sent: reels, videos and talks
 - [`REELS_TRANSCRIPT.md`](docs/REELS_TRANSCRIPT.md): the owner's Instagram reels, from 2026-10-19 to early November.
 - [`VIDEO_DIG.md`](docs/archive/VIDEO_DIG.md): the owner's TikToks, and long practitioner shows.
-- [`COMMENT_DIG.md`](docs/COMMENT_DIG.md): comment sections and transcripts.
+- [`COMMENT_DIG.md`](docs/archive/COMMENT_DIG.md): comment sections and transcripts.
 - [`TRADER_TALKS.md`](docs/archive/TRADER_TALKS.md): talks by traders who made money, and their extraction scope.
 - Later reels have dated notes in `research/intake/reels_*.md`. The
   [intake guide](research/intake/README.md#owner-sent-reels-and-videos) lists every one with its verdict.
@@ -306,7 +306,7 @@ Read by task, not the whole list.
   - [Execution of the owner's request, 2026-11-04](docs/reviews/project_execution_20261104.md).
   - [Room actions, 2026-11-03](docs/reviews/room_actions_20261103.md).
   - [Event recorders, 2026-11-02](docs/reviews/event_recorders_20261102.md).
-- **Program level:** [`AUDIT.md`](docs/AUDIT.md), [`CRITIQUE.md`](docs/CRITIQUE.md),
+- **Program level:** [`AUDIT.md`](docs/archive/AUDIT.md), [`CRITIQUE.md`](docs/archive/CRITIQUE.md),
   [`CONFIDENCE_REVIEW.md`](docs/archive/CONFIDENCE_REVIEW.md),
   [`SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md`](docs/archive/SELECTION_AND_TRIAL_ACCOUNTING_AUDIT.md).
 - **Data and code integrity:**

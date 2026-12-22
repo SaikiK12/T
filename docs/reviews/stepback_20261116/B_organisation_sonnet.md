@@ -1,6 +1,6 @@
 # Organisation, operations and sustainability review (reviewer B)
 
-Read-only review, 2026-11-16. Evidence: the fact pack, AGENTS.md, README.md, docs/ROOM.md, HANDOVER.md, OPERATIONS.md, guides/OPERATIONS.md, handover/SCHEDULED_CHECKS.md, loop/STATE.md, heads of DIRECTION.md and PANEL.md, .github/workflows/, registry/rounds.csv and `git log`. Speculation is labelled.
+Read-only review, 2026-11-16. Evidence: the fact pack, AGENTS.md, README.md, docs/guides/ROOM.md, HANDOVER.md, OPERATIONS.md, guides/OPERATIONS.md, handover/SCHEDULED_CHECKS.md, loop/STATE.md, heads of DIRECTION.md and PANEL.md, .github/workflows/, registry/rounds.csv and `git log`. Speculation is labelled.
 
 ## 1. The actual operating system
 
@@ -13,7 +13,7 @@ Read-only review, 2026-11-16. Evidence: the fact pack, AGENTS.md, README.md, doc
 - Narrative state: about 10 docs that each claim to describe "now" (see section 2).
 
 **Single points of failure.**
-1. **Ephemeral containers.** `docs/guides/HANDOVER.md` says "the chat container sleeps between sessions, so no recorder or daemon runs in between". `docs/DIRECTION.md` records a roughly 3.1-day outage on 10-30 to 11-02. Any lane whose writer was a container daemon has no writer now.
+1. **Ephemeral containers.** `docs/guides/HANDOVER.md` says "the chat container sleeps between sessions, so no recorder or daemon runs in between". `docs/archive/DIRECTION.md` records a roughly 3.1-day outage on 10-30 to 11-02. Any lane whose writer was a container daemon has no writer now.
 2. **One scheduled operator who is gone.** README.md still calls Codex "the single scheduled writer". `docs/archive/OPERATIONS.md` and `docs/guides/HANDOVER.md` say the owner reported on 2026-11-09 that Codex is unavailable, and that its dispatch ends 2026-11-19 00:00 UTC. In three days the R420, R429 and R428 runtime workflows stop with nobody assigned. This is the nearest hard cliff.
 3. **Default branch equals the bot's push branch.** `claude/yo-9a1k5w` is the default branch and every recorder pushes to it. This caused the email flood (PR #1 head = default branch) and the 17 `action_required` CI runs. Closing PR #1 fixed that symptom. The structural cause remains: any future PR opened from the default branch, or any notification rule, reproduces it. About 88 bot commits in 48 hours also make the default branch hard to review.
 4. **GitHub Actions.** It is the only durable runner, and the roughly 300 runs a day are an estimate from the crons. Quota, secret changes, a scheduled-workflow auto-disable after 60 days of repo inactivity, or an owner account problem would silence all forward evidence at once. Check the 60-day rule; I am working from general knowledge.
@@ -31,11 +31,11 @@ Documents that claim to say "what is current":
 | README.md "Current status" | 2026-11-07 | **Contradicts** OPERATIONS and HANDOVER: still says Codex is the single scheduled writer |
 | docs/archive/OPERATIONS.md | 11-07 top, 11-09 patch, file touched 11-12 | Best operational page, but it carries a pending check-in that has now passed |
 | docs/guides/HANDOVER.md | 10-29 base, 11-07 and 11-09 overlays | Overlays on a 250-line older doc; the first lines are fresh, the body is historical |
-| docs/ROOM.md | 11-07 | Says Codex is operational owner; 88 lines of dated overlays; stale |
+| docs/guides/ROOM.md | 11-07 | Says Codex is operational owner; 88 lines of dated overlays; stale |
 | docs/guides/OPERATIONS.md | undated | Duplicates the name and part of the scope of docs/archive/OPERATIONS.md |
 | docs/guides/SCHEDULED_CHECKS.md | 11-04 review, 11-07 banner | Marked "inactive historical evidence" but still links as an operations doc |
 | docs/archive/LOOP_STATE.md | 11-12 | 644 lines of tick log; the loop it serves is paused |
-| docs/DIRECTION.md | "Now" dated 10-28, 900 lines | Self-declares as a snapshot, but README's start table points to it for priorities |
+| docs/archive/DIRECTION.md | "Now" dated 10-28, 900 lines | Self-declares as a snapshot, but README's start table points to it for priorities |
 | docs/PANEL.md | 11-14 05:02 | Generated, stale by 2 days, and says it is rebuilt "at the end of each tick" |
 | docs/archive/EDGE_SCOREBOARD.md, GATES.md | R363 / 11-10 | Partial |
 | AGENTS.md | 10-24 | Correct and authoritative on rules |

@@ -1,6 +1,6 @@
 # Point-in-time recorders (data collection, no statistics)
 
-Started 2026-10-20 (docs/DIRECTION.md, Days 1-3). Each runs at the start of every forward tick
+Started 2026-10-20 (docs/archive/DIRECTION.md, Days 1-3). Each runs at the start of every forward tick
 (`scripts/forward_all.sh`), is idempotent, and writes under `data/recorders/` (gitignored). Its output exists only
 from the first run on: none of it can be backfilled.
 

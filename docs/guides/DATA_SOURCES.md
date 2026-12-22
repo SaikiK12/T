@@ -147,4 +147,4 @@ digests are in `experiments/recorders/journal/digests.csv`.
     - A paid plan shown in the ad costs $300 a month for one year of L2/L3 history. The free plan gives 50 GB a month.
     - The data is not open: only the client is MIT-licensed. No upstream vendor or exchange licence is named.
     - Not bought. Read against the lab in
-      [reels_20261116.md](../research/intake/reels_20261116.md).
+      [reels_20261116.md](../../research/intake/reels_20261116.md).

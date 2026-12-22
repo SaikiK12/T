@@ -17,7 +17,7 @@ So the sync never points at this repository again:
 
 The owner works with a Gemini agent that commits under the owner's name. Its two commits of 12-07 and 12-08 removed 239
 lines from the append-only files and edited six frozen engine sources. It also fetched funding inside the forward
-windows the lab keeps unread, a rule nobody had told it ([audit plan](reviews/repo_audit_plan_20261208.md) section 2).
+windows the lab keeps unread, a rule nobody had told it ([audit plan](../reviews/repo_audit_plan_20261208.md) section 2).
 Claude broke the frozen rule too: its own 12-07 lines in `docs/GATES.md`. These rules, and the guards that enforce
 them, make the work of both agents add up.
 1. **Own branch.** Gemini commits on `gemini/<topic>` branches, never on `claude/yo-9a1k5w`. To stay current it runs
@@ -80,14 +80,14 @@ them, make the work of both agents add up.
   2026-11-19 00:00 UTC. The 2026-11-07 section below is historical.
 - Claude integrates on `claude/yo-9a1k5w`. The OpenHands drafts (#97-#100) wait for one reviewed batch.
 - Coordination rules (no PR whose head is the default branch; drafts merged or closed within 7 days; an id counts
-  once its row is on the default branch; AGENTS.md changes only with the owner): [STATUS.md](STATUS.md) section 4.
+  once its row is on the default branch; AGENTS.md changes only with the owner): [STATUS.md](../STATUS.md) section 4.
 
 ## Operational owner from 2026-11-07 (historical)
 
 The owner explicitly retired Claude as operator and asked Codex to take over
 the whole project. This supersedes the historical Claude-only writer
 assignment below; it does not change any frozen scientific rule or authorize
-real stakes. See [operations](archive/OPERATIONS.md) for the canonical writer/state.
+real stakes. See [operations](../archive/OPERATIONS.md) for the canonical writer/state.
 Only the serialized GitHub Actions workflow selected by the canonical
 `active_contract` may write the admitted live journals: initially R420, with
 R422's priority successor activated on2026-11-07 at14UTC by an explicit
@@ -100,7 +100,7 @@ one concurrency group; unselected contracts skip.
 
 R428 was actually selected by workflow 42411122446 at 20:27 UTC on 2026-11-07;
 the native papers updated, while its new Lighter stream received a geographic
-refusal and stays blocked. The [deployment proof](../experiments/participant_capture_v1/deployment.json)
+refusal and stays blocked. The [deployment proof](../../experiments/participant_capture_v1/deployment.json)
 and source outcome distinguish those facts. No access variant or region
 change is authorized by a source failure.
 The recurring Codex research task reads that state and
@@ -115,10 +115,10 @@ The15UTC papers skipped the already-attempted hour, so selection itself
 did not establish fresh data. The canonical manifest decides activation; while
 R429 is selected use `/quant-quote-tick` and its own operational report,
 with the same global writer lock, original spend/limits and Lighter stop.
-See [R429 findings](../experiments/paper_quote_scope_v1/FINDINGS.md) for actual
+See [R429 findings](../../experiments/paper_quote_scope_v1/FINDINGS.md) for actual
 deployment proof when available. Never treat a source identity pass or a
 skipped controller as profitable paper evidence or fresh journal data.
-The subsequent16UTC [native observation](../experiments/paper_quote_scope_v1/observations/20261108T16.json)
+The subsequent16UTC [native observation](../../experiments/paper_quote_scope_v1/observations/20261108T16.json)
 does verify new R413/R406 updates at16:01UTC and an actual R419 packet;
 state9632578e retains all old spend/source stops. Five other lanes remain
 stale and no settlements or profit are proved. Consult current canonical
@@ -166,5 +166,5 @@ When another agent or daemon is writing, integrate in a separate persistent
 worktree. Do not stash, reset or switch the active tree. A replaced log path
 can leave the running process writing to an old inode; a clean working tree
 alone does not prove that the run or its logging survived an integration.
-The [event-recorder review](reviews/event_recorders_20261102.md) records the
+The [event-recorder review](../reviews/event_recorders_20261102.md) records the
 current synthetic fixes and the limits of the R386 snapshot check.

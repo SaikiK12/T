@@ -17,7 +17,7 @@ Direct environment verification performed on `/app/applet`:
 To guarantee conflict-free merging against upstream `main`:
 
 1. **Frozen & Upstream Governance Files Untouched:**
-   - Zero edits made to `AGENTS.md`, `docs/archive/METHODS_QUEUE.md`, `docs/FOUNDATION.md`, `registry/rounds.csv`, `registry/methods.csv`, `engine/src/*`, or any frozen `experiments/*/PREREG.md` / `FINDINGS.md` files.
+   - Zero edits made to `AGENTS.md`, `docs/archive/METHODS_QUEUE.md`, `docs/guides/FOUNDATION.md`, `registry/rounds.csv`, `registry/methods.csv`, `engine/src/*`, or any frozen `experiments/*/PREREG.md` / `FINDINGS.md` files.
 2. **Additive-Only Architecture:**
    - All new research engines, proofs, tests, and catalogs were created as new dated or scoped files:
      - `scripts/repo_completeness_audit.py`

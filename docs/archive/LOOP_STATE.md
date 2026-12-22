@@ -529,7 +529,7 @@ measurements first.
     are fetched at each read, plus R480's recorded xyz 1-hour candles (read only).
   - Power: at R481's post hoc difference it is likely a PARTIAL. At the August-October pace, t ≈ 3 at 52 weeks.
 - 2026-11-12 ~17:00 UTC: maintenance pass by a stand-in agent (Claude and Codex absent). Added the web search protocol
-  (`docs/WEB_SEARCH.md`, `registry/web_searches.csv`, `scripts/web_search_ledger.py`, wired into `python -m lab integrity`).
+  (`docs/guides/WEB_SEARCH.md`, `registry/web_searches.csv`, `scripts/web_search_ledger.py`, wired into `python -m lab integrity`).
   Read issue #7 (last comment 2026-11-12 14:16 UTC, R481 NULL) and the open PRs (#1, #6, #8, #9, #32, #56): the
   latest CLAIMs (R437-R440, R453, R467) are Claude's lane claims, none on these files, and no open NEED call.
   Ran `python -m lab integrity` (0 errors, 14 legacy warnings on old registry rows and frozen PREREGs, left as they

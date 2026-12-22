@@ -6,7 +6,7 @@ The owner, 2026-12-08: "Donc là y a réellement rien à faire, tout ce que gemi
 - Two Haiku readers listed every candidate rule in the Gemini agent's seven reviews and five scripts (commits 8d539fca8
   and f61fafd80).
 - They quoted rules and parameters only. No performance figure was read or quoted: those figures were computed on data
-  inside the forward windows the lab keeps unread until 2026-12-22 (`docs/ROOM.md`, Gemini rule 6).
+  inside the forward windows the lab keeps unread until 2026-12-22 (`docs/guides/ROOM.md`, Gemini rule 6).
 - I checked the lines that matter myself: `scripts/five_family_extension_lab.py:131-135` and `:1316-1321` (LST
   discount), `scripts/live_paper_trader.py:371-372` (Pendle filter). Room claims not re-checked are marked R.
 

@@ -65,7 +65,7 @@ fixed without breaking a freeze).
   untouched). Recorders that push to data branches (claude/*-data) never caused emails.
 
 ## Documents that claim to be "current"
-- docs/DIRECTION.md: 900 lines, last changed 2026-11-02, "Now" section dated 2026-10-28.
+- docs/archive/DIRECTION.md: 900 lines, last changed 2026-11-02, "Now" section dated 2026-10-28.
 - README.md "Current status": says the 2026-11-07 transfer to Codex made Codex the single scheduled writer.
 - docs/PANEL.md: generated, last rebuilt 2026-11-14 05:02 UTC (by a tick that has since stopped rebuilding it?).
 - docs/guides/HANDOVER.md (2026-11-12), docs/archive/OPERATIONS.md (2026-11-12), docs/guides/OPERATIONS.md, docs/handover/

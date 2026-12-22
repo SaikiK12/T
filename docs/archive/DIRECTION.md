@@ -1,13 +1,13 @@
 # Direction (owner-approved 2026-10-20): all the data, all the strategies, tested as families, confirmed on samples nobody has read
 
 > **Historical since 2026-11-16.** What is true now and the charter for how the project runs are in
-> [STATUS.md](STATUS.md) and [the 2026-11-16 review](reviews/stepback_20261116.md). This file keeps dated owner
+> [STATUS.md](../STATUS.md) and [the 2026-11-16 review](../reviews/stepback_20261116.md). This file keeps dated owner
 > decisions and progress notes.
 
 **Reading scope (2026-10-22).** This preserves dated owner decisions and later progress notes. Counts, missing-data
 lists, worker assignments and Day 1 tasks describe those snapshots, not the current checkout or a fresh instruction
 to run them. Latest owner instructions and fresh [room claims](https://github.com/SaikiK12/T/issues/7) govern work;
-use [the live queue](../registry/methods.csv), [round registry](../registry/rounds.csv) and timestamped [panel](PANEL.md)
+use [the live queue](../../registry/methods.csv), [round registry](../../registry/rounds.csv) and timestamped [panel](../PANEL.md)
 for current recorded scope. Recheck actual inputs and authorization before any acquisition or execution.
 
 ## Owner decision, 2026-11-21: venue access is the owner's
@@ -18,7 +18,7 @@ for current recorded scope. Recheck actual inputs and authorization before any a
   money only after paper proves a net gain, through `lab.gate.go_real()`, placed by the owner.
 
 ## Now (2026-10-28, 20:15 UTC)
-- **Added 2026-11-02: the container was off from about 2026-10-30 15:45 to 2026-11-02 17:29 UTC (about 3.1 days).** Every recorder and forward lane has a gap for it (R371's 11-02 ticket is `missed`; R367 has only 2026-10-29 as a usable day, so its run moves to on or after 2026-11-05 00:30 UTC and ends INCONCLUSIVE if 3 usable days are not there by 11-08). `restart_all.sh` brought all 12 daemons back at 17:36. The owner asked to finish what is open and summarise the leads: see [LEADS](archive/LEADS.md). Four lead rows from the owner's 2026-11-02 literature paste are queued as M455-M458 (none started). A second restart came at about 19:37 UTC the same day (last activity before it about 19:10, so up to 25 minutes of gaps); `restart_all.sh` and the three manual `ensure` runs brought the 11 daemons and both loops back, and the session's hourly cron was recreated.
+- **Added 2026-11-02: the container was off from about 2026-10-30 15:45 to 2026-11-02 17:29 UTC (about 3.1 days).** Every recorder and forward lane has a gap for it (R371's 11-02 ticket is `missed`; R367 has only 2026-10-29 as a usable day, so its run moves to on or after 2026-11-05 00:30 UTC and ends INCONCLUSIVE if 3 usable days are not there by 11-08). `restart_all.sh` brought all 12 daemons back at 17:36. The owner asked to finish what is open and summarise the leads: see [LEADS](LEADS.md). Four lead rows from the owner's 2026-11-02 literature paste are queued as M455-M458 (none started). A second restart came at about 19:37 UTC the same day (last activity before it about 19:10, so up to 25 minutes of gaps); `restart_all.sh` and the three manual `ensure` runs brought the 11 daemons and both loops back, and the session's hourly cron was recreated.
 - **Added 2026-11-02: R332 `mlrank_v3` is NULL, and R304's +58.9 bp/day was a data leak.** With complete Binance metrics
   (`data/daily_v2`) the same GBM ranker nets -16.5 bp/day in validation (t -1.02); a rule that only asks whether a row has
   metrics earns +50.3 (t 4.47) on the old panel, so R304 is labelled `metrics-leak`, M042 closes on this panel and R304
@@ -90,7 +90,7 @@ for current recorded scope. Recheck actual inputs and authorization before any a
   `research/intake/source_catalog_hft_20261028.csv`.
 - **Closed today:** the Binance seconds scalp (R362, NULL). The move, about 85 bp, is done within 15 s of T, before
   Binance's stated funding deviation lets a position open safely.
-- **Paper:** 15 lanes are registered as running ([PANEL](PANEL.md)). None has a strict on-time day or hop that
+- **Paper:** 15 lanes are registered as running ([PANEL](../PANEL.md)). None has a strict on-time day or hop that
   counts toward a decision yet, and no money has moved. R355 runs the hedged hop forward on MEXC + Lighter.
 - **Next:** the reserved batch 1 read on 2026-11-03, then the quick-exit hedged lane (R356's earn).
 
@@ -194,7 +194,7 @@ and handed over through the gates.
   - Its single best strategy and its walk-forward stream join the next 2020 batch whatever they score. This is a
     rule written before the result.
 - **2020 guard:**
-  - Check `docs/OLD_SESSION_EDGES.md` and the registry notes for any old-session read of 2020 crypto; say so if found.
+  - Check `docs/archive/OLD_SESSION_EDGES.md` and the registry notes for any old-session read of 2020 crypto; say so if found.
   - Add the reserved window to `docs/GATES.md`.
   - Add a guard in `lab/research.py` that refuses pre-2021 rows unless a frozen PREREG path is passed. This is the
     same pattern as the holdout guard at `lab/research.py:60-62`.
@@ -242,7 +242,7 @@ and handed over through the gates.
   - remaining chart and TA rules not in R263;
   - ML rankers (M042-M044) as one family with purged walk-forward.
 - **Unlock short (E01):**
-  - Archive replication per spec S1 in `docs/OLD_SESSION_EDGES.md`, on 2021-26. This is gate 0, because the old
+  - Archive replication per spec S1 in `docs/archive/OLD_SESSION_EDGES.md`, on 2021-26. This is gate 0, because the old
     session read those years.
   - 2020 events go into the batch.
   - Forward MEXC paper tickets per event.
@@ -301,7 +301,7 @@ So each item goes through the same gates: a frozen family, then forward paper.
 
 ## Ideas from comment sections and transcripts (owner, 2026-10-21)
 The owner asked for quant and trading comment sections and transcripts to be mined for ideas. The sources, what was
-reachable and the ideas are in `docs/COMMENT_DIG.md`. Eleven rows were added to the queue (M288-M298).
+reachable and the ideas are in `docs/archive/COMMENT_DIG.md`. Eleven rows were added to the queue (M288-M298).
 
 **What they say:** practitioners keep saying that only fee and rebate structure, speed and venue-structure arbitrage
 paid them, and that "nothing based on OHLC worked". That matches the lab's record, so event, carry and venue lanes
@@ -408,7 +408,7 @@ The 1-minute data also unblocks M290 (scheduled releases) and M206 (opening-rang
 ## Auction, order flow and options positioning (owner, 2026-10-21)
 The owner listed 21 terms (TPO, VWAP bands, POC and value area, initial balance, HVN/LVN, volume profile, delta,
 CVD, absorption, exhaustion, dark pool, gamma, delta, charm and vanna exposure) and asked for data, our own method,
-a critical eye, our own Bloomberg and an AI council. The write-up is `docs/AUCTION_AND_FLOW.md`.
+a critical eye, our own Bloomberg and an AI council. The write-up is `docs/archive/AUCTION_AND_FLOW.md`.
 
 **The common thread:** the terms are three families by information:
 - **Auction levels** are transforms of bars the lab has already searched hard (R263, R246 NULL). They get one
@@ -748,7 +748,7 @@ of that venue's measured cost.
   - Every fade rule earns and every follow rule loses. Absorption and exhaustion (M306) and BTC's lead into ETH and
     SOL are NULL.
   - It earns a forward paper lane on Lighter's own quotes and a place in a reserved 2020 batch
-    ([FINDINGS](../experiments/minflow_v1/FINDINGS.md)).
+    ([FINDINGS](../../experiments/minflow_v1/FINDINGS.md)).
 
 - **R351 (`minflow_alts_v1`): NULL, gate 1 in coins (2026-10-27).** R349's pick, unchanged, on the tape's nine other
   coins (BNB, XRP, TRX, AVAX, LINK, DOGE, SUI, ADA and LTC), whose 1-minute bars nobody had read.
@@ -760,7 +760,7 @@ of that venue's measured cost.
     the fact).
   - **So R349's earned forward lane is not started, and the R352 claim is released.** Minute-scale flow fades on
     liquid perps have no edge left at a zero-fee venue's cost
-    ([FINDINGS](../experiments/minflow_alts_v1/FINDINGS.md)).
+    ([FINDINGS](../../experiments/minflow_alts_v1/FINDINGS.md)).
 
 - **R353 (`settlehop_v1`): NULL, gate 0 (2026-10-27), 12 trials.** The settlement-window hop (M267): hold the
   receiving side of a 4 or 8 h funding lump on MEXC, Binance or Gate (S) through one settlement, hedged by the other
@@ -772,7 +772,7 @@ of that venue's measured cost.
   - **The signal fails.** The next lump was 0.29-0.36 of the previous one. When H's hourly rate moved first, S's
     next lump went the same way and the hop paid it.
   - dYdX's extreme rates sit on idle markets: the identity check keeps 1-15 hops a book
-    ([FINDINGS](../experiments/settlehop_v1/FINDINGS.md)).
+    ([FINDINGS](../../experiments/settlehop_v1/FINDINGS.md)).
 
 - **R354 (`settlehop_pred_v1`): PASS by its frozen rule, gate 0 on R353's seen prices (2026-10-27), recorded
   PARTIAL, 6 trials.** R353's hop on a point-in-time predicted rate: Binance's own formula rebuilt an hour before T from
@@ -788,7 +788,7 @@ of that venue's measured cost.
     - Without its 10 best days the primary makes +0.25 bp a day (t 1.87).
     - Seven hops at Binance's floor, which paid a second hourly lump, hold a third of the sum.
   - **Unchecked:** fills after the published premium, margin (the coins moved up to 42.6% within a hold), and depth
-    in the squeeze hours ([FINDINGS](../experiments/settlehop_pred_v1/FINDINGS.md)).
+    in the squeeze hours ([FINDINGS](../../experiments/settlehop_pred_v1/FINDINGS.md)).
 
 - **R355 (`settlehop_fwd`): RUNNING, gate 1 forward paper, frozen 2026-10-28 00:55 UTC, 1 trial.** R354's earned
   lane: at T − 1 h + 20 s it reads MEXC's displayed rate for every crypto contract settling at T on a 4 or 8 h cycle,
@@ -802,7 +802,7 @@ of that venue's measured cost.
   - **Speed:** about 0.16 hops a day if R354's rate holds, so 40 hops around 2027-06 and 80 by about 2028-03.
   - **Recorded for gate 3:** each leg's minute marks while a hop is open, so liquidation distance at any leverage can
     be computed later; no margin model is run here. Gate + Lighter and the API fee (8 bp) are reported only
-    ([PREREG](../experiments/settlehop_fwd/PREREG.md)).
+    ([PREREG](../../experiments/settlehop_fwd/PREREG.md)).
 
 - **R356 (`settlehop_exit_v1`): PASS by its frozen rule, gate 0 on R354's hops (2026-10-28), recorded PARTIAL, 5
   trials.** R354's 87 primary hops, entered as R354 entered them, closed at the 1-minute close of T + 1, 2, 5, 15 or
@@ -815,7 +815,7 @@ of that venue's measured cost.
     close of T + 1 (85% of hops) and stays flat after. The capture crowd sells the moment the lump is paid.
   - **Steadier:** the 10 best days hold 48% of the sum (R354: 72%); without them t 3.77. Positive at 3x.
   - It earns a quick-exit forward lane on MEXC + Lighter under a new id; R355 runs unchanged
-    ([FINDINGS](../experiments/settlehop_exit_v1/FINDINGS.md)).
+    ([FINDINGS](../../experiments/settlehop_exit_v1/FINDINGS.md)).
 
 **Next, in order (revised 2026-10-28, after R355's freeze)**
 
@@ -897,7 +897,7 @@ and clean your pr etc".
 
 **Update (2026-10-28, 18:51 UTC): R364 is frozen and running**
 - **Item 1 above is R364 `settlelit_fwd`**
-  ([PREREG](../experiments/settlelit_fwd/PREREG.md)).
+  ([PREREG](../../experiments/settlelit_fwd/PREREG.md)).
 - **Trigger, changed before the freeze from the claim on #7:**
   - Lighter's `funding-rates` feed gives Binance's rate in 8 h terms, with no settlement time or cycle.
   - The lane reads Binance's own public market stream instead: the rate per settlement and the next funding time. The

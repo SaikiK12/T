@@ -1,7 +1,7 @@
 """Hand-over tooling: what lives outside git, and how to get it back without Claude.
 
 `data/` is gitignored (13 GB here). registry/data_manifest.csv classifies every entry in it:
-  REFETCH   public history that scripts in this repo download again (docs/DATA_SOURCES.md has the source, the script and
+  REFETCH   public history that scripts in this repo download again (docs/guides/DATA_SOURCES.md has the source, the script and
             the sha256 in docs/provenance/<folder>.json)
   RECORDED  a live capture of a public stream that no endpoint serves again: the only copy is on the machine that
             recorded it, so `pack` copies it into chunks that can be pushed or carried away

@@ -767,7 +767,7 @@
   - Its hourly self-wake-up was paused by the owner on 2026-11-13 and stays off. A weekly version is prepared but
     disabled; only the owner turns it on.
   - The OpenHands drafts #97-#100 wait for one reviewed integration batch.
-  - Coordination happens on issue #7 ([ROOM](ROOM.md)).
+  - Coordination happens on issue #7 ([ROOM](guides/ROOM.md)).
 
 ## 3. Dates
 | when | what |

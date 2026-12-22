@@ -253,7 +253,7 @@ Published versions such as TradingAgents (arXiv 2412.20138) report good backtest
 3. **Not reproducible.** Model versions change, and sampling varies. A lane must pin the model, freeze the prompts
    (hash them like a PREREG) and log every input.
 4. **Cost and statistical power.** Each decision costs several API calls, and a daily lane needs hundreds of
-   decisions to say anything (the same arithmetic as in `docs/DIRECTION.md`).
+   decisions to say anything (the same arithmetic as in `docs/archive/DIRECTION.md`).
 
 **Where an LLM can genuinely help**
 - **Reading slow text that markets price slowly:**
@@ -265,7 +265,7 @@ Published versions such as TradingAgents (arXiv 2412.20138) report good backtest
   Here an LLM is a feature extractor: text in, a label out. Its labels can be tested like any feature, forward-only
   or on text dated after its cutoff.
 - **Research triage.** Turning reels, talks and comments into falsifiable method rows is what this session already
-  does (`docs/archive/TRADER_TALKS.md`, `docs/COMMENT_DIG.md`).
+  does (`docs/archive/TRADER_TALKS.md`, `docs/archive/COMMENT_DIG.md`).
 
 **A proposal, if the owner wants it**
 - **`council_fwd`:** a forward paper lane.

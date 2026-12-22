@@ -10,7 +10,7 @@ That rule does not test whether the mean is distinguishable from zero, whether t
 
 ## Forward decision rules do not yet line up
 
-- `docs/FOUNDATION.md` describes consideration after 20 scored tickets.
+- `docs/guides/FOUNDATION.md` describes consideration after 20 scored tickets.
 - R215/R218 use a 90-on-time-day `go_real()` decision; R221 adds a separate sequential statistical decision at 182/365 days, positive 2x net return, and still requires `go_real()`.
 - R220 has a different combined condition: positive total, Newey–West t at least 2, and `go_real()` on invested days.
 
@@ -37,7 +37,7 @@ No threshold is assigned here to an owner's loss budget or leverage because thos
 
 ## References in this repository
 
-- `lab/gate.py`, `lab/config.py`, `docs/FOUNDATION.md` — current return screen.
+- `lab/gate.py`, `lab/config.py`, `docs/guides/FOUNDATION.md` — current return screen.
 - `experiments/mexc_fwd/PREREG.md`, `experiments/mexc_seq/PREREG.md` — 90-day operational and longer statistical decisions.
 - `experiments/vt_fwd/PREREG.md`, `scripts/forward_vt.py` — sizing diagnostic.
 - `docs/archive/CONFIDENCE_REVIEW.md`, `docs/archive/PERP_EXECUTION_AND_RISK.md`, `docs/archive/IMPLEMENTATION_INTEGRITY_REVIEW.md` — existing uncertainty, execution and risk reviews.

@@ -12,7 +12,7 @@ What it has found is unclear to me. Most rounds read NULL and some PARTIAL. The 
 
 What is happening now is what I am least sure about:
 - `README.md:23-24` says Codex is the single scheduled writer. `docs/PANEL.md:3` says it was rebuilt on 2026-11-14 "at the end of each tick", two days before today, so either the tick stopped or the panel is stale.
-- `docs/DIRECTION.md:9` has a "Now" section dated 2026-10-28, with 2026-11-02 additions inside it.
+- `docs/archive/DIRECTION.md:9` has a "Now" section dated 2026-10-28, with 2026-11-02 additions inside it.
 - `docs/archive/LOOP_PROMPT.md` is described as self-edited instructions run every 3 hours (`README.md:100-101`). I cannot tell from the docs whether it runs.
 - The facts I know about the email flood, the paused loop and the venue-access shift came from the fact pack, not from the eight sources I was asked to read. A newcomer would not learn them from those sources. That is itself a finding.
 

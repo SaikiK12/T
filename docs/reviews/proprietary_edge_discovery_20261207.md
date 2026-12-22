@@ -6,7 +6,7 @@
 
 ## 1. Whole-Repository Audit — Why Most Prior Lanes Failed & Where Real Structural Passes Live
 
-Before writing a single new formula, we audited the repository's core post-mortems (`docs/CRITIQUE.md`, `docs/archive/NEXT_SEARCH_SPACE.md`, `docs/archive/RESEARCH_FRONTIER.md`, `docs/archive/PERP_CARRY_ACCOUNTING.md`, `docs/reviews/reflection_20261130_where_passes_live.md`, `docs/reviews/reflection_20261201_quants.md`, `docs/reviews/room_20261125/inventions.md`, and `docs/reviews/miss_audit_20261201.md`). Four structural lessons dictated our design space:
+Before writing a single new formula, we audited the repository's core post-mortems (`docs/archive/CRITIQUE.md`, `docs/archive/NEXT_SEARCH_SPACE.md`, `docs/archive/RESEARCH_FRONTIER.md`, `docs/archive/PERP_CARRY_ACCOUNTING.md`, `docs/reviews/reflection_20261130_where_passes_live.md`, `docs/reviews/reflection_20261201_quants.md`, `docs/reviews/room_20261125/inventions.md`, and `docs/reviews/miss_audit_20261201.md`). Four structural lessons dictated our design space:
 
 1. **Where passes actually live (`reflection_20261130_where_passes_live.md`):** Pure directional price predictors at 1h–1d horizons fail almost universally after retail fees (`4–10 bp/side`) and regime flips. Passes concentrate in **mechanical transfer plumbing** (venue-specific funding-rate clamps, cross-venue margin segmentation between DeFi and EEA-regulated venues, and asymmetric volatility/basis stress risk management).
 2. **Exact base-quantity accounting (`docs/archive/PERP_CARRY_ACCOUNTING.md`):** Simplified notional-fraction approximations misstate cash-and-carry PnL whenever spot and perp diverge or when settlement happens at bar close. All simulations below use exact base-quantity accounting per leg:

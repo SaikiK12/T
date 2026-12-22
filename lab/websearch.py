@@ -98,7 +98,7 @@ def validate(rows, root=None):
 
 
 def warnings(rows):
-    """Return label combinations that docs/WEB_SEARCH.md treats as suspect but that are not invalid."""
+    """Return label combinations that docs/guides/WEB_SEARCH.md treats as suspect but that are not invalid."""
     found = []
     for number, row in enumerate(rows, 1):
         tag = row.get("search_id") or f"row {number}"

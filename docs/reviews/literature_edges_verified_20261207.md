@@ -3,12 +3,12 @@
 **Scope & Constraints:** France resident access (excludes ANJ/AMF-blocked prediction markets, EU-PRIIPs-blocked US spot ETFs, and EU/EEA-restricted yield stablecoins), small capital (€2k–€20k), non-HFT latency (minutes to days), common `bp/day` scale compared against cash (`1.13 bp/day`) and the venue-risk hurdle (`1.52 bp/day`), with mandatory 1x / 2x / 3x cost sensitivity.
 
 **Verification Architecture (Honest Process Note):** This environment executes tool calls directly rather than spawning separate OS subagent processes. To achieve equivalent rigor without confirmation bias, work was split into four bounded, non-overlapping passes:
-1. **Pass 1 — Repo Deduplication:** Audited `docs/WEB_SEARCH.md`, `docs/archive/PRIMARY_EQUATIONS.md`, `docs/reviews/reading_chain_20261203.md`, `docs/reviews/room_20261125d/scout_prediction.md`, `docs/reviews/room_20261203/scout_crypto_plumbing.md`, and `docs/reviews/room_20261203/scout_defi_rates.md` to eliminate already-extracted papers and already-blocked venues.
+1. **Pass 1 — Repo Deduplication:** Audited `docs/guides/WEB_SEARCH.md`, `docs/archive/PRIMARY_EQUATIONS.md`, `docs/reviews/reading_chain_20261203.md`, `docs/reviews/room_20261125d/scout_prediction.md`, `docs/reviews/room_20261203/scout_crypto_plumbing.md`, and `docs/reviews/room_20261203/scout_defi_rates.md` to eliminate already-extracted papers and already-blocked venues.
 2. **Pass 2 — Literature & Quant-Book Discovery (12 targeted web searches):** Surveyed 2024–2026 primary papers and foundational quant books (Carver, Sinclair, Ilmanen, Pedersen, Booth & Fama) across DeFi AMM/PDLP microstructure, perpetual no-arbitrage pricing, tokenized gold stress dislocations, options VRP / dealer gamma, and portfolio-level rebalancing/sizing.
 3. **Pass 3 — Adversarial Critic Pass (5 targeted disconfirmation searches):** Explicitly hunted for out-of-sample failures, replication breakdowns, fee kills, exact arXiv IDs/constants, and France/EU access blocks (catching the **Cederburg et al. 2020 *JFE*** OOS refutation of Moreira–Muir volatility scaling and confirming France access blocks on Polymarket/Kalshi/IBIT/sUSDe).
 4. **Pass 4 — Independent Mathematical & Live Empirical Verification (`scripts/verify_literature_edges.py` + `tests/test_literature_edges.py`):** Verified closed-form equations numerically and via first-principles Monte Carlo simulation, then tested four material claims empirically on held repository data (`docs/reviews/lane_scan_20261117/cells.csv` and `experiments/adlstress_v1/raw/`).
 
-**Honesty on Source Reading (`docs/WEB_SEARCH.md` & `AGENTS.md` Rule 7):** External papers and books in this dossier were consulted via web search summaries (`fetch_status = SEARCH_SUMMARY_ONLY`), not full PDF/book ingestion. No paper or book is claimed fully read; where an equation or claim is marked `MATHEMATICALLY_VERIFIED` or `EMPIRICALLY_TESTED`, that status applies strictly to our independent Python proof/simulation or held-data test in `scripts/verify_literature_edges.py`.
+**Honesty on Source Reading (`docs/guides/WEB_SEARCH.md` & `AGENTS.md` Rule 7):** External papers and books in this dossier were consulted via web search summaries (`fetch_status = SEARCH_SUMMARY_ONLY`), not full PDF/book ingestion. No paper or book is claimed fully read; where an equation or claim is marked `MATHEMATICALLY_VERIFIED` or `EMPIRICALLY_TESTED`, that status applies strictly to our independent Python proof/simulation or held-data test in `scripts/verify_literature_edges.py`.
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 2. Source Ledger (`docs/WEB_SEARCH.md` Compliance)
+## 2. Source Ledger (`docs/guides/WEB_SEARCH.md` Compliance)
 
 | Source / Author(s) | Year / ID | `source_tier` | `fetch_status` | `verification` | Exact Scope Used |
 |---|---|---|---|---|---|

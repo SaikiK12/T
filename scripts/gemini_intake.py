@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKIP_DIRS = {".git", "node_modules", ".venv", "__pycache__", "data", "paper_ledger", ".pytest_cache", "dist"}
 PROTECTED = [
     "AGENTS.md", "CLAUDE.md", "docs/LESSONS.md", "docs/OWNER_LEDGER.md", "docs/GATES.md", "docs/GATES_ADDENDA.md",
-    "docs/archive/GEMINI_BRIEF.md", "docs/ROOM.md", "docs/STATUS.md", "registry/*", "experiments/*/PREREG.md",
+    "docs/archive/GEMINI_BRIEF.md", "docs/guides/ROOM.md", "docs/STATUS.md", "registry/*", "experiments/*/PREREG.md",
     "experiments/*/FINDINGS.md", "experiments/*/journal/*", "engine/*", ".github/*", ".githooks/*", "requirements*",
     ".gitignore", "lab/*",
 ]

@@ -7,27 +7,34 @@
   current state is in [STATUS](../STATUS.md), the [registry](../../registry/README.md) and each experiment's FINDINGS.
 - **Why one folder** (owner 2026-12-14: "rester minimaliste… il est nested"). On 2026-12-09 I sorted the docs by
   adding five small folders; that made the tree deeper, not clearer. On 2026-12-14 those folders, `reports/` and
-  `research/reviews/` were folded here, and the docs top level went from 45 files to 26.
+  `research/reviews/` were folded here, and the docs top level went from 45 files to 26. On 2026-12-22 eight
+  more finished pages came here and four live ones went to `docs/guides/`: 14 files.
 - **Old paths.** Every move is in the table below. Frozen files (PREREGs, hash-pinned pages, append-only logs) were
   not edited, so some still name an old path: look the path up here. `scripts/check_doc_links.py` reads the
   "Moved paths" table and does not count those links as broken. Every other page, FINDINGS included, had its
   paths rewritten (paths only). Basenames are unchanged except the two loop pages and the five old reports,
   renamed without spaces.
 
-## What is here (67 pages)
+## What is here (75 pages)
 
 | Page | Title |
 |---|---|
 | [ADAPTIVE_SELECTION_AND_DRIFT.md](ADAPTIVE_SELECTION_AND_DRIFT.md) | Adaptive selection and concept drift: when a signal stops working |
 | [ALTCOIN_LEADS.md](ALTCOIN_LEADS.md) | Altcoin-specific leads: research brief (2026-10-19) |
+| [AUCTION_AND_FLOW.md](AUCTION_AND_FLOW.md) | Auction, order flow and options positioning: the owner's 21 terms, what the lab holds, and what is worth testing |
+| [AUDIT.md](AUDIT.md) | Audit: where the structure was wobbly |
 | [BENCHMARK.md](BENCHMARK.md) | Benchmark: the lab against the best open-source quant projects and free data (2026-10-20) |
+| [CAPITAL_GATE_REVIEW.md](CAPITAL_GATE_REVIEW.md) | Capital gate: current gap between paper evidence and an owner decision |
 | [CLAIMS.md](CLAIMS.md) | Claims to test |
+| [COMMENT_DIG.md](COMMENT_DIG.md) | What traders say in comment sections and transcripts (2026-10-21) |
 | [CONCEPTS.md](CONCEPTS.md) | Concepts: what they are, what the evidence says, and how the lab tests them |
 | [CONFIDENCE_AND_SIZING_AUDIT.md](CONFIDENCE_AND_SIZING_AUDIT.md) | Forecast confidence and sizing are different questions |
 | [CONFIDENCE_REVIEW.md](CONFIDENCE_REVIEW.md) | Confidence review: what the market-prediction project can claim |
 | [CONTRACT_LIFECYCLE_INTEGRITY.md](CONTRACT_LIFECYCLE_INTEGRITY.md) | Contract lifecycle integrity: an asset is not a perpetual contract |
+| [CRITIQUE.md](CRITIQUE.md) | Critique of the program (2026-10-20) |
 | [CRYPTO_CROSS_SECTION_EVIDENCE.md](CRYPTO_CROSS_SECTION_EVIDENCE.md) | Crypto cross-section: recent factor evidence and transfer limits |
 | [DATA_PROVENANCE_AUDIT.md](DATA_PROVENANCE_AUDIT.md) | Data provenance and gap-coverage audit |
+| [DIRECTION.md](DIRECTION.md) | Direction (owner-approved 2026-10-20): all the data, all the strategies, tested as families, confirmed on samples nobody has read |
 | [EDGE_SCOREBOARD.md](EDGE_SCOREBOARD.md) | Edge scoreboard: the evidence for each edge, and how far it can go |
 | [FEATURE_VINTAGE_INTEGRITY.md](FEATURE_VINTAGE_INTEGRITY.md) | Feature vintage integrity: use what was knowable at the decision time |
 | [FORECAST_EVALUATION_PLAYBOOK.md](FORECAST_EVALUATION_PLAYBOOK.md) | Forecast evaluation: probability skill, ranking and executable returns |
@@ -46,7 +53,9 @@
 | [MARKET_DIRECTION_AND_REGIME.md](MARKET_DIRECTION_AND_REGIME.md) | Market direction and regime: a separate forecast question |
 | [MASTER_REPO_CATALOG_20261208.md](MASTER_REPO_CATALOG_20261208.md) | Master Repository Catalog, Completeness Audit & Open Gap Tracker (2026-12-08) |
 | [METHODS_QUEUE.md](METHODS_QUEUE.md) | Methods queue |
+| [MEXC_EDGES.md](MEXC_EDGES.md) | MEXC: what the owner's venue changes |
 | [NEXT_SEARCH_SPACE.md](NEXT_SEARCH_SPACE.md) | Next research priorities (refreshed after R226) |
+| [OLD_SESSION_EDGES.md](OLD_SESSION_EDGES.md) | Old-session trading edges: ledger and replication specs |
 | [OPERATIONAL_API_RISK.md](OPERATIONAL_API_RISK.md) | Operational and API risk: the edge can fail before the trade |
 | [OPERATIONS.md](OPERATIONS.md) | Current operator and durable paper runtime |
 | [PAPER_REFINEMENT.md](PAPER_REFINEMENT.md) | Refining edges on paper: what forward trading can and cannot show |
@@ -86,7 +95,7 @@
 | [registry_multiplicity.md](registry_multiplicity.md) | Registry multiplicity: how much the search has done and what survived |
 | [repo_hygiene_plan.md](repo_hygiene_plan.md) | Repo hygiene plan (read-only audit) |
 
-## Moved paths (2026-12-14)
+## Moved paths (2026-12-14, and the last twelve rows 2026-12-22)
 
 | Old path | New path |
 |---|---|
@@ -161,6 +170,18 @@
 | `research/reviews/hybrid_20261029/hybrid_overlap_review_20261029.md` | `docs/archive/hybrid_overlap_review_20261029.md` |
 | `research/reviews/hybrid_20261029/hybrid_portfolio_review_20261029.md` | `docs/archive/hybrid_portfolio_review_20261029.md` |
 | `research/reviews/hybrid_20261029/hybrid_validation_review_20261029.md` | `docs/archive/hybrid_validation_review_20261029.md` |
+| `docs/AUDIT.md` | `docs/archive/AUDIT.md` |
+| `docs/CAPITAL_GATE_REVIEW.md` | `docs/archive/CAPITAL_GATE_REVIEW.md` |
+| `docs/CRITIQUE.md` | `docs/archive/CRITIQUE.md` |
+| `docs/FOUNDATION.md` | `docs/guides/FOUNDATION.md` |
+| `docs/AUCTION_AND_FLOW.md` | `docs/archive/AUCTION_AND_FLOW.md` |
+| `docs/COMMENT_DIG.md` | `docs/archive/COMMENT_DIG.md` |
+| `docs/DIRECTION.md` | `docs/archive/DIRECTION.md` |
+| `docs/MEXC_EDGES.md` | `docs/archive/MEXC_EDGES.md` |
+| `docs/OLD_SESSION_EDGES.md` | `docs/archive/OLD_SESSION_EDGES.md` |
+| `docs/ROOM.md` | `docs/guides/ROOM.md` |
+| `docs/WEB_SEARCH.md` | `docs/guides/WEB_SEARCH.md` |
+| `docs/DATA_SOURCES.md` | `docs/guides/DATA_SOURCES.md` |
 
 ## Frozen files that still name an old path (50 files, 54 mentions)
 

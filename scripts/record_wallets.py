@@ -2,7 +2,7 @@
 
 When a venue stops deposits or withdrawals of a coin, arbitrage stops closing the gap between that venue's price and
 everyone else's. Builders of arbitrage bots say large cross-venue gaps nearly always come with a wallet offline
-(docs/COMMENT_DIG.md). No archive keeps these statuses, so the clock starts with this recorder. Each venue serves its
+(docs/archive/COMMENT_DIG.md). No archive keeps these statuses, so the clock starts with this recorder. Each venue serves its
 statuses without an account (read 2026-10-21); Upbit, MEXC, Binance and OKX need an API key, so they are not here.
 
 Rows are (venue, coin, chain, deposit, withdraw), one per network a coin travels on (Bithumb gives one per coin, chain

@@ -57,7 +57,7 @@ None reaches 3.02 at 20 reads. A t of 2.74 clears a 5% two-sided bar only if the
 
 ### Hygiene
 - Missing trial counts: R143, R144, R180, R181 (CONFIRMED, t 4.06, no count), R183, R184.
-- Missing dates: R143, R144 (docs/FOUNDATION.md open items; the ROADMAP it names is not in the checkout), and R253. The integrity audit does not flag R253.
+- Missing dates: R143, R144 (docs/guides/FOUNDATION.md open items; the ROADMAP it names is not in the checkout), and R253. The integrity audit does not flag R253.
 - Missing prereg_sha: R143, R144, R180, R183, R184.
 - Missing lane folders (6): R143 funded, R144 challengeoption, R180 unlocks_sf, R181 unlocks_deep, R182 hypermine, R183 hypermine_expand.
 - Folders with no rounds row: copylead_data, forward_lag, propsim_v1.
@@ -78,4 +78,4 @@ None reaches 3.02 at 20 reads. A t of 2.74 clears a 5% two-sided bar only if the
 5. How many looks has the holdout had? The notes give 20. A single effective N for the holdout is needed before any holdout t is read.
 6. The remaining out-of-sample tests are forward: R215, R218 and R220 decide at 90 on-time days (about 2027-01-18, docs/GATES.md dates), and R221 at 182 and 365 days.
 
-Not checked: market data, recomputed t-statistics, FINDINGS for about 40 lanes (stages from notes), R209's 6-of-8 versus 7-of-8 conflict, and docs/ROOM.md issue #7 (not posted to, since this task is read-only).
+Not checked: market data, recomputed t-statistics, FINDINGS for about 40 lanes (stages from notes), R209's 6-of-8 versus 7-of-8 conflict, and docs/guides/ROOM.md issue #7 (not posted to, since this task is read-only).

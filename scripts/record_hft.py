@@ -1,7 +1,7 @@
 """High-rate feed recorder (M427-M429 data): BTC and ETH top of book and trades at 100 ms on Binance USDT and USDC
 perps, Bybit USDT perps and Hyperliquid, into data/hft/. Public websockets only; paper only; it places nothing.
 
-Why 100 ms: every feed reaches this container 50-500 ms after the venue's own event time (docs/DIRECTION.md, measured
+Why 100 ms: every feed reaches this container 50-500 ms after the venue's own event time (docs/archive/DIRECTION.md, measured
 2026-10-28: Binance about 55 ms, Bybit about 100 ms, Hyperliquid about 480 ms), so anything that moves faster than
 that cannot be acted on from here. 100 ms buckets keep exactly the part of a cross-venue lead that is executable, at a
 tenth of the rows. Each bucket with at least one update is one row holding the last quote, the number of updates, the

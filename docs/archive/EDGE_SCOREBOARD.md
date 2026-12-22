@@ -11,7 +11,7 @@ overstatements are corrected here.
     Validation is in-sample here.
   - **Holdout** is 2025-07..2026-09. It was the only out-of-sample window in the archive. More than ten lanes read it
     (R189-R233), and what they saw shaped later choices (X2, book B, R218). As of 2026-10-20 it is **spent at program
-    level**: every holdout number below is exploratory, not a confirmation (`docs/CRITIQUE.md`).
+    level**: every holdout number below is exploratory, not a confirmation (`docs/archive/CRITIQUE.md`).
     - It is spent for flow cells, listings, carry, context slices, VRP and the Coinbase premium.
     - The flow books' holdout was re-read later for descriptions (R213, R216, R217).
   - **Forward** is paper on live data from 2026-10-01.

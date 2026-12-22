@@ -1,7 +1,7 @@
 # Web search protocol
 
 One way to search the web for this lab, so searches are scoped, not repeated, honestly labelled and tied to the
-existing record. The ledger is [`registry/web_searches.csv`](../registry/web_searches.csv), checked by
+existing record. The ledger is [`registry/web_searches.csv`](../../registry/web_searches.csv), checked by
 `python -m lab websearch check` (also part of `python -m lab integrity`). It is metadata only and needs no network.
 
 ## When to search
@@ -33,7 +33,7 @@ Any claim that changes the queue needs an independent re-fetch of the source by 
 
 ## Routing a result
 Put it in the existing record, never in a competing task list:
-- a read source: a card from [`templates/research_card.md`](../templates/research_card.md) and a row in the dated
+- a read source: a card from [`templates/research_card.md`](../../templates/research_card.md) and a row in the dated
   `research/intake/source_catalog_*.csv`;
 - a new idea: a row in `registry/methods.csv`, or a row in `registry/methods_aliases.csv` if it is an existing method;
 - a null: the ledger row alone (query, tools, `NOT_FOUND` or what was seen), and the lane's FINDINGS if a lane asked.

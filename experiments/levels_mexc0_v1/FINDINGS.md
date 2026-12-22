@@ -107,7 +107,7 @@ A **frozen forward paper lane on MEXC's zero-fee perps**, with a new id, frozen 
 
 ## Addendum, 2026-10-27: the API fee, and R337
 - **MEXC's zero fees are web only.** Since 2026-06-01, MEXC charges API orders 6 bp maker and 8 bp taker, and the API
-  fee overrides fee promotions (`docs/MEXC_EDGES.md`). The full book needs API orders at the hourly close, so its real
+  fee overrides fee promotions (`docs/archive/MEXC_EDGES.md`). The full book needs API orders at the hourly close, so its real
   cost is about R336's 10.5 bp a side break-even. Only the 7-a-day manual book (PZ_CAP7) gets the zero fee.
 - **R337 (`experiments/levels_lighter_v1`) repriced the model on Lighter,** where fees are 0 for API orders too.
   - It used Lighter's own hourly prices and funding, at each coin's measured $1k book cost.

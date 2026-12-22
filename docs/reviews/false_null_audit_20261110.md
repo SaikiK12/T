@@ -50,7 +50,7 @@ test is a new lane with its own id (AGENTS rules 1-2).
 - R271 enters at the close of the notice hour, 37 minutes after the notice on average (up to 60). A reaction inside
   the notice hour is invisible. This is a design limit, already in its PREREG.
 - Survivorship on short lanes: `lab/data.py:88-92` lists every USDT perp, delisted ones included. R265, R267, R269,
-  R298, R303 and R196 have a low chance of flipping. MEXC history is survivor-only (`docs/DATA_SOURCES.md`).
+  R298, R303 and R196 have a low chance of flipping. MEXC history is survivor-only (`docs/guides/DATA_SOURCES.md`).
 
 ## Process findings
 - **P1. Underpowered NULLs read as "no edge".**
