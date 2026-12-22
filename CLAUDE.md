@@ -390,8 +390,8 @@ not to add process.
   The owner also has one page to open, the lab map (a private page, French), refreshed at each money read: they should
   see the state I see, not only my messages (owner 2026-11-26: "why dont we have maps like those ?"; L065).
 - **The yield first** (owner 2026-12-03; [the yield table](docs/reviews/yields_20261203.md)). Every edge, lead or
-  comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.13
-  bp, 0.23 € a day on 2,000 €). It also gives the month, the share of positive days, the skew, the worst month and the
+  comparison sent to the owner opens with its net per day: bp of capital and € a day on the stake, beside cash (1.21
+  bp, 0.24 € a day on 2,000 € at the 3-month bill of 2026-12-18; `docs/reviews/yields_20261203.md`). It also gives the month, the share of positive days, the skew, the worst month and the
   best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
   per day at the same risk. A t-stat or a verdict word without that line is not an answer.
   The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).

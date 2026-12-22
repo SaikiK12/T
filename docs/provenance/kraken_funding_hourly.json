@@ -1,0 +1,15 @@
+{
+ "folder": "research/datasets/kraken_funding_hourly_20251217_20260930.parquet",
+ "what": "Hourly funding rates of 160 Kraken linear perpetuals (PF_<coin>USD), the coins of R525's spec, wide: column h = hours since 1970-01-01 UTC, one column per coin, relative rate per hour x 1e9 rounded to an integer",
+ "source": "https://futures.kraken.com (public), historical funding rates",
+ "script": "scripts/fetch_venue_history.py kraken, then packed",
+ "recorded_utc": "2026-12-22",
+ "why_in_git": "the endpoint serves about one year, so the first weeks are lost for good a little more each day",
+ "rows": 6901,
+ "cells": 1025218,
+ "first": "2025-12-17T09:00Z",
+ "end_exclusive": "2026-10-01T00:00Z",
+ "bytes": 4537719,
+ "sha256": "7403c691373e2af5945fbbfd180210fa22a32e5509cdcfb8653e871bba76a4d0",
+ "checked": "1025218 raw rows read back, 0 differ by more than half a unit"
+}
