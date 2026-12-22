@@ -1,0 +1,9 @@
+spec,x,coef,sd,t,months,positive,mean_n,mean_r2
+gap_prev,gap_bp_prev,5.42827,6.23208,2.46362,8,6,107.75,0.137747
+gap_prev+net_short_prev,gap_bp_prev,5.27763,6.55234,2.27818,8,6,107.75,0.155088
+gap_prev+net_short_prev,net_short_prev,-0.358177,2.57675,-0.393161,8,2,107.75,0.155088
+gap_prev+top_net_prev,gap_bp_prev,5.02773,6.38773,2.22623,8,6,107.625,0.152923
+gap_prev+top_net_prev,top_net_prev,-1.60991,1.767,-2.57698,8,1,107.625,0.152923
+gap_prev+both,gap_bp_prev,5.23418,6.64199,2.22893,8,6,107.625,0.170633
+gap_prev+both,net_short_prev,1.07126,3.57161,0.848352,8,5,107.625,0.170633
+gap_prev+both,top_net_prev,-2.22104,2.73044,-2.30075,8,2,107.625,0.170633

@@ -1,0 +1,4943 @@
+{
+"folder": "data/kraken_analytics_20261222",
+"source": "https://futures.kraken.com/api/charts/v1/analytics/<PF_symbol>/<type> (public, no key): daily open-interest, long-short-info, long-short-ratio, top-traders, aggressor-differential, liquidation-volume, cvd, trade-volume from the first served bucket (2023-03-07 at the earliest); hourly long-short-info from 2025-12-01; 109 PF_ perps whose asset trades on Hyperliquid's main dex; every bucket with ts + interval > 2026-10-01T00:00Z dropped in memory before writing (R569 and other forward lanes reserve Kraken from 2026-10-01)",
+"script": "scripts/fetch_kraken_analytics.py",
+"recorded_utc": "2026-12-22T15:11:18Z",
+"excluded": [],
+"files": 983,
+"bytes": 60892259,
+"combined_sha256": "f4fc1d2b38cbcda7641c2fd8ba9e65162adcdda613e6de9aba2fa589c4b64cc2",
+"subfolders": {
+"daily": {
+"files": 872,
+"bytes": 28771481
+},
+".": {
+"files": 2,
+"bytes": 356929
+},
+"hourly": {
+"files": 109,
+"bytes": 31763849
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "daily/aggressor-differential/PF_AAVEUSD.json",
+"bytes": 33217,
+"sha256": "eefcf12f2ec6d01eac4b4d8988dc788e42e7af9b3cb5a43900bdc18a32f5b769"
+},
+{
+"path": "daily/aggressor-differential/PF_ADAUSD.json",
+"bytes": 28086,
+"sha256": "9fa7c58dfc404f111ee9f0386ec63d576df60677290a0a66a2594576106694b4"
+},
+{
+"path": "daily/aggressor-differential/PF_ALGOUSD.json",
+"bytes": 27391,
+"sha256": "ab0ecd405ddc410cd2c05e74910746c66f356eebf1692d8812b3a59ef011cf8f"
+},
+{
+"path": "daily/aggressor-differential/PF_APEUSD.json",
+"bytes": 26591,
+"sha256": "68c1f108baeded4ac4ccb4eecc79f9b12812ffa4475ce06d2eda92f658271b2f"
+},
+{
+"path": "daily/aggressor-differential/PF_APTUSD.json",
+"bytes": 32039,
+"sha256": "c4db3afa4446c0087b1320e0505254f01cabb8ba342fe97b567e568acbec8d3e"
+},
+{
+"path": "daily/aggressor-differential/PF_ARBUSD.json",
+"bytes": 25741,
+"sha256": "738bc1e312b5e3b255d8c0fc66b8254463f5bda11ae3ccc6919932df1c376288"
+},
+{
+"path": "daily/aggressor-differential/PF_ASTERUSD.json",
+"bytes": 7178,
+"sha256": "00ecf0f5e65d24ca2fc45499ea1ff66dab5a76475c6e9e7f3cae817e47d248cc"
+},
+{
+"path": "daily/aggressor-differential/PF_ATOMUSD.json",
+"bytes": 34146,
+"sha256": "e440e80f5add7212041b7add79eff25424d922e036b9f42d54729204b393db09"
+},
+{
+"path": "daily/aggressor-differential/PF_AVAXUSD.json",
+"bytes": 35171,
+"sha256": "bc69ee4a65441c1a5ac165cb22f838f7678e91e8c39b83e9033c73f5727b21f8"
+},
+{
+"path": "daily/aggressor-differential/PF_AXSUSD.json",
+"bytes": 32328,
+"sha256": "97dbe61b6de13d513a5a23f3a06f903b3fc23ad31b538bbf1f88ceb1ee570f85"
+},
+{
+"path": "daily/aggressor-differential/PF_BCHUSD.json",
+"bytes": 34398,
+"sha256": "4a335cfd45b85cb3e59f824cd4a8c7563ff3d6113c9899903abc2071d5722331"
+},
+{
+"path": "daily/aggressor-differential/PF_BIOUSD.json",
+"bytes": 11890,
+"sha256": "7285d45aebfe9ed77fc94216dbf88f9e61ddf0c0e8899d6040ca7d121c565e68"
+},
+{
+"path": "daily/aggressor-differential/PF_BNBUSD.json",
+"bytes": 25258,
+"sha256": "caa1c4a5583adddd94f89170b4a494a10c8285415ef474eae1154e42dc63a0d2"
+},
+{
+"path": "daily/aggressor-differential/PF_BOMEUSD.json",
+"bytes": 19005,
+"sha256": "e13f9fbcffdac913010b5838d088660be30441cd766c9cdf8e3ca4e336f2856a"
+},
+{
+"path": "daily/aggressor-differential/PF_BONKUSD.json",
+"bytes": 24781,
+"sha256": "d00ca29c12d468862b440bb5da471d03ac5fed9e200d6d7177c1b60f0ff842bb"
+},
+{
+"path": "daily/aggressor-differential/PF_BRETTUSD.json",
+"bytes": 16979,
+"sha256": "e2d3df98f827e512c8db522104b9ab7b81fc3be1cd059e13f3b780280bfd3b60"
+},
+{
+"path": "daily/aggressor-differential/PF_CAKEUSD.json",
+"bytes": 12296,
+"sha256": "29c2dd2faa693bb1e5178c2a25e76636f8c7ba6290c048b3331f567f34194199"
+},
+{
+"path": "daily/aggressor-differential/PF_CATIUSD.json",
+"bytes": 13460,
+"sha256": "9f0b0c7f1fc861919cf183d925ee0edad50dad7c7cbb41278a7897fca43b2d09"
+},
+{
+"path": "daily/aggressor-differential/PF_CFXUSD.json",
+"bytes": 22022,
+"sha256": "e1c32f17231058cffb885502b39cf7074b8db1c8ed076fa96ea9ef08d8035955"
+},
+{
+"path": "daily/aggressor-differential/PF_CHILLGUYUSD.json",
+"bytes": 12310,
+"sha256": "a69a77d02ca10d06c10ae803857917d10584c324c64c8bbec693a04ea325cd97"
+},
+{
+"path": "daily/aggressor-differential/PF_COMPUSD.json",
+"bytes": 29888,
+"sha256": "74a1447c952f9d971b4ef272ed36c617dfed69265cd9e129dda6b44435bf63b1"
+},
+{
+"path": "daily/aggressor-differential/PF_CRVUSD.json",
+"bytes": 27438,
+"sha256": "6e7273ce853fc7c8c06575ac12c482900797237a52f131356b35add22dc1668c"
+},
+{
+"path": "daily/aggressor-differential/PF_DASHUSD.json",
+"bytes": 30422,
+"sha256": "5bc0121be797cd0043b098569510ade6eb7da69aa7f50be321df03555c546b7f"
+},
+{
+"path": "daily/aggressor-differential/PF_DOGEUSD.json",
+"bytes": 28995,
+"sha256": "d84cb42812cbd98c2f8f1938594184005ae85a391e5bf6922714f1ddcca7dade"
+},
+{
+"path": "daily/aggressor-differential/PF_DOTUSD.json",
+"bytes": 34465,
+"sha256": "a4d1e28b679f550d4c19543b6f8e68dbb7fc36bfb1b6f8044aeb8a90232b4213"
+},
+{
+"path": "daily/aggressor-differential/PF_DYDXUSD.json",
+"bytes": 26088,
+"sha256": "55c0c678c8eff2b4657ca535d17408e41b7deae6970a74955f0ce6581dc038cf"
+},
+{
+"path": "daily/aggressor-differential/PF_EIGENUSD.json",
+"bytes": 13662,
+"sha256": "deb39e81661f96c23a84b5dbb63fa224777709db51ab77a8806b09edbe7b65f5"
+},
+{
+"path": "daily/aggressor-differential/PF_ENAUSD.json",
+"bytes": 17931,
+"sha256": "c962f1a8646d20362a376839fc98f0597045c88b9e04202e0d2b2b3e8fe0156c"
+},
+{
+"path": "daily/aggressor-differential/PF_ENSUSD.json",
+"bytes": 31402,
+"sha256": "79a7ead2d20dc2ace95ae0158ffdfd7485da487a334f15a9e35601b3caf2b327"
+},
+{
+"path": "daily/aggressor-differential/PF_ETCUSD.json",
+"bytes": 30212,
+"sha256": "2adbc556ae3d6a40a0cd24c30b93bbb5e8a7467b1a7f1ddaa75dadcd1b07ce38"
+},
+{
+"path": "daily/aggressor-differential/PF_ETHFIUSD.json",
+"bytes": 19082,
+"sha256": "b2c932d33da30f5473dba354cfeabaf0847bd94877ca91ecac9d1848cdcf8044"
+},
+{
+"path": "daily/aggressor-differential/PF_ETHUSD.json",
+"bytes": 36939,
+"sha256": "d79f247199175ca03fa97e9d6fbc11d3e1dc235c415551c91470ff46febea9fc"
+},
+{
+"path": "daily/aggressor-differential/PF_FARTCOINUSD.json",
+"bytes": 12744,
+"sha256": "e768f0fcea471fb278d705d93ce3e260febe0d5b036c7afcb18b4128e95f01ca"
+},
+{
+"path": "daily/aggressor-differential/PF_FETUSD.json",
+"bytes": 24441,
+"sha256": "ecf6541ea5196676b81faffc1cce981207bbdab47f9dbe231c98aa2e9771bd49"
+},
+{
+"path": "daily/aggressor-differential/PF_FILUSD.json",
+"bytes": 33514,
+"sha256": "2936e2d3868d5d640f28d6147686f900398ca30436927310e606b1f8cddcb7cc"
+},
+{
+"path": "daily/aggressor-differential/PF_FLOKIUSD.json",
+"bytes": 20065,
+"sha256": "e198b968e8bab1bcd9b1fe56cea77c8939575166eaec85ccd5cf1f3780e5aad0"
+},
+{
+"path": "daily/aggressor-differential/PF_GALAUSD.json",
+"bytes": 28840,
+"sha256": "a30c7878dad8b438c441187e6db259affda829f1c398a0f23c18b89d8e718b53"
+},
+{
+"path": "daily/aggressor-differential/PF_GOATUSD.json",
+"bytes": 14429,
+"sha256": "bf9a194efbf8cf1e0094a5ba947de725398e783f65c37831badf5fdc22bed549"
+},
+{
+"path": "daily/aggressor-differential/PF_GRASSUSD.json",
+"bytes": 13046,
+"sha256": "50f5b7f87c87d46e33af8030c0e7a2d3139f3bd9332cbbd01b8ce730d660d33e"
+},
+{
+"path": "daily/aggressor-differential/PF_HBARUSD.json",
+"bytes": 16958,
+"sha256": "4a24d9a2a3490dddd8bf97d547a96f83acdee00426b8a57adf5a7c4852ffe470"
+},
+{
+"path": "daily/aggressor-differential/PF_HYPEUSD.json",
+"bytes": 13566,
+"sha256": "9dbfa5219365349293837ba16b95b404ca8408617b0872fcdfcd57454d6d1bdd"
+},
+{
+"path": "daily/aggressor-differential/PF_ICPUSD.json",
+"bytes": 31901,
+"sha256": "9329ef0427fc24e52d2a1dcec221f88ba9398279a8800328add44e5764101c46"
+},
+{
+"path": "daily/aggressor-differential/PF_IMXUSD.json",
+"bytes": 25819,
+"sha256": "3abcdc683be6258e8a04d44ee7ac2969acba14a84d3a819f6407f026f0e3244f"
+},
+{
+"path": "daily/aggressor-differential/PF_INJUSD.json",
+"bytes": 30647,
+"sha256": "9a14b3e2bd014c30d25cffeec281cf10d80479f7dab1a1903adb134a2b1fa3f6"
+},
+{
+"path": "daily/aggressor-differential/PF_JTOUSD.json",
+"bytes": 19138,
+"sha256": "4ef3b8362bd86f01852f13988a151438a6c11d9ea6f975f139f50f0a91ec7a6f"
+},
+{
+"path": "daily/aggressor-differential/PF_JUPUSD.json",
+"bytes": 19059,
+"sha256": "c2cf6ddd13b26b5ed4ad8e210b01f23d9fdf4d9586ea8e10b691d8c90b8376a9"
+},
+{
+"path": "daily/aggressor-differential/PF_KAITOUSD.json",
+"bytes": 10682,
+"sha256": "2ef8ec4f7810427f08a35f722b2ec59a1eda61c512ebd2d953f917a7c8fbe0a3"
+},
+{
+"path": "daily/aggressor-differential/PF_KASUSD.json",
+"bytes": 20308,
+"sha256": "e6a2d2ec3859008014f450317b24d4d750222a1d05c5f235d7f8076856b2daa8"
+},
+{
+"path": "daily/aggressor-differential/PF_LDOUSD.json",
+"bytes": 24939,
+"sha256": "108a62d8181592a81dd8e85c5dfc7d996d3a9751c946f94faafc5a0a46712464"
+},
+{
+"path": "daily/aggressor-differential/PF_LINKUSD.json",
+"bytes": 34739,
+"sha256": "9339e05ca1e827cf3862ced0186901a4b1cc2732cd9b673b526175d4c46dae8a"
+},
+{
+"path": "daily/aggressor-differential/PF_LTCUSD.json",
+"bytes": 35571,
+"sha256": "c988baad1ca838d68c9f2a8052fd1ad88dece0bf152b90c8e284e18dcda5c52c"
+},
+{
+"path": "daily/aggressor-differential/PF_MELANIAUSD.json",
+"bytes": 13806,
+"sha256": "9b07962759a5f26d6a8edae8c79cd5a59c2b368d64a57200aa05131a6224e8c8"
+},
+{
+"path": "daily/aggressor-differential/PF_MEWUSD.json",
+"bytes": 18048,
+"sha256": "8f51559108aae87415ea2d40b8f805ea043aa115669c47a88d59b30a7e946841"
+},
+{
+"path": "daily/aggressor-differential/PF_MNTUSD.json",
+"bytes": 14113,
+"sha256": "1518dc9f45cf088bb6d273266b8c117a6ad35350399a307f6ce602ba19d0a5be"
+},
+{
+"path": "daily/aggressor-differential/PF_MONUSD.json",
+"bytes": 5589,
+"sha256": "91d5b21f9b4eab061e510251c6aa44bfcbd7a1bfb67a190ca0b529eaa4850939"
+},
+{
+"path": "daily/aggressor-differential/PF_MOODENGUSD.json",
+"bytes": 14300,
+"sha256": "2cd6adf5a599ebee0a7785a8c07344a8a7f848c11ba41756a5ec808060605c8a"
+},
+{
+"path": "daily/aggressor-differential/PF_MORPHOUSD.json",
+"bytes": 12422,
+"sha256": "a19e74e0539722a48da27a00ae25fb420f587344a88755bf2b2dfbb95ae50b97"
+},
+{
+"path": "daily/aggressor-differential/PF_NEARUSD.json",
+"bytes": 26194,
+"sha256": "0985e2b9eb994f41151a2575f0360f8311c23fc8d3570ae6823f1641f561e61b"
+},
+{
+"path": "daily/aggressor-differential/PF_NEIROUSD.json",
+"bytes": 16124,
+"sha256": "ea59d123a4837345130e3eb1ff9e1bd9b0b7d16858eeb2e38d0c5581e2138699"
+},
+{
+"path": "daily/aggressor-differential/PF_NOTUSD.json",
+"bytes": 17201,
+"sha256": "1b4d62485379730fa38c9a63bfb39461293bf5e07eff16f72a89b16638b0b98d"
+},
+{
+"path": "daily/aggressor-differential/PF_ONDOUSD.json",
+"bytes": 17899,
+"sha256": "4ef86fc96bbd7ce681c985c0c75e48ed5a0164b50b0f0f26c7b66a15e7e4934c"
+},
+{
+"path": "daily/aggressor-differential/PF_OPUSD.json",
+"bytes": 26516,
+"sha256": "e8ee6d369e12a3c6615e2595227ecd3349d001545612510f79721374e3da1814"
+},
+{
+"path": "daily/aggressor-differential/PF_ORDIUSD.json",
+"bytes": 22830,
+"sha256": "026d68e9c8723ea53d14585fd7967869fd69009ebc3c2ebe919c12d717c67795"
+},
+{
+"path": "daily/aggressor-differential/PF_PAXGUSD.json",
+"bytes": 24253,
+"sha256": "9a2984c119f46de77bbf05baefecbea003f2f16b1ed2c80e92eb59e46a29ec8b"
+},
+{
+"path": "daily/aggressor-differential/PF_PENDLEUSD.json",
+"bytes": 19028,
+"sha256": "ff181094902cf8ac84b4ee0a864e38c807d7127305779e75caf1a1d973825ac0"
+},
+{
+"path": "daily/aggressor-differential/PF_PENGUUSD.json",
+"bytes": 13932,
+"sha256": "d4622c797b844c32fe1bc2cd3e53bc2a0223f2f9253a85176e7b490183a03e4c"
+},
+{
+"path": "daily/aggressor-differential/PF_PEPEUSD.json",
+"bytes": 31091,
+"sha256": "6d0df14ec355b88864334542ef4a0cdc73f637b967fe7602811df7b6189c52ed"
+},
+{
+"path": "daily/aggressor-differential/PF_POLUSD.json",
+"bytes": 15168,
+"sha256": "9a9ca48fd3658d0b9dc8c101643f208416a03d3e0132c3d814a5fe66aff0b394"
+},
+{
+"path": "daily/aggressor-differential/PF_PONSUSD.json",
+"bytes": 212,
+"sha256": "20bf544bfcf35b09e0390921640b825e384ccfab9c43405a0d5e8027373f3c5a"
+},
+{
+"path": "daily/aggressor-differential/PF_POPCATUSD.json",
+"bytes": 17055,
+"sha256": "23c428db7d629511e3f3dc4b37592405dc3c1dbc2daf9152fd5f977782b3a771"
+},
+{
+"path": "daily/aggressor-differential/PF_PUMPUSD.json",
+"bytes": 9906,
+"sha256": "b80c52e67e832a4d4d6c25049f9f3495722914eed91a232288eb11f9896c7050"
+},
+{
+"path": "daily/aggressor-differential/PF_PYTHUSD.json",
+"bytes": 20532,
+"sha256": "b76b8471dc2bd0266b0f268a9f3c4110d49c7400e2bab6e979ab01aae5fd93d7"
+},
+{
+"path": "daily/aggressor-differential/PF_RENDERUSD.json",
+"bytes": 18128,
+"sha256": "f12b35d75270b7ed6702994bd20adc1ebfa2e0967fb97bd404d7f20f2ad1b285"
+},
+{
+"path": "daily/aggressor-differential/PF_RSRUSD.json",
+"bytes": 14964,
+"sha256": "9d976545ebd0ce128791280d0fd31d6463479fb4d4f4585f15442e48406b7765"
+},
+{
+"path": "daily/aggressor-differential/PF_RUNEUSD.json",
+"bytes": 25896,
+"sha256": "fd516f30f9073cee571c80e1bdc4c47884e6ad41046cd850cb4e9e99fb914063"
+},
+{
+"path": "daily/aggressor-differential/PF_SAGAUSD.json",
+"bytes": 20165,
+"sha256": "5d12195752d86ea27d01fffd7736032f1f6ad18ccd3e6d7dbaeb63d1f732788c"
+},
+{
+"path": "daily/aggressor-differential/PF_SANDUSD.json",
+"bytes": 26588,
+"sha256": "321b0bcc16922d3db563d0c01ee87b91590e9661c1f856f715354e90df437043"
+},
+{
+"path": "daily/aggressor-differential/PF_SEIUSD.json",
+"bytes": 18813,
+"sha256": "2f717fbc57d0e4c20b560ffec38ef0efcc3b136e0d4985bf16612469b5dc94df"
+},
+{
+"path": "daily/aggressor-differential/PF_SHIBUSD.json",
+"bytes": 29740,
+"sha256": "45f11eab44608a087bcf76fa1daa6ba437e47f80ea2272d06671a09596e24bfb"
+},
+{
+"path": "daily/aggressor-differential/PF_SNXUSD.json",
+"bytes": 25888,
+"sha256": "6b597b07a20f1e56c1d55ce97e1dda28d406d5ef1dcd9d93d18af4cf1da0fdd9"
+},
+{
+"path": "daily/aggressor-differential/PF_SOLUSD.json",
+"bytes": 36272,
+"sha256": "0b63d667c2d0f70273512e4d98f9b53dfd5db7b330b328f32522464fc2c89724"
+},
+{
+"path": "daily/aggressor-differential/PF_SPXUSD.json",
+"bytes": 12743,
+"sha256": "c74723839b89d8bcba838086960f8cb2704998f48c30e6286283df72e464ecde"
+},
+{
+"path": "daily/aggressor-differential/PF_STRKUSD.json",
+"bytes": 18933,
+"sha256": "bb898044ce8d6c967d16460a085f14fb227ad66eb4af4b61fdacbc4e1244a6cd"
+},
+{
+"path": "daily/aggressor-differential/PF_STXUSD.json",
+"bytes": 24375,
+"sha256": "740ec9ac5fdbafd6c8eb7cad86475bdc7b651551f37c0c2588032f8cfad2af8e"
+},
+{
+"path": "daily/aggressor-differential/PF_SUIUSD.json",
+"bytes": 24758,
+"sha256": "9b3a16791cfd96783ddd81a047ac0ea4bf734108bda47f5cf95bab59def2d161"
+},
+{
+"path": "daily/aggressor-differential/PF_SUPERUSD.json",
+"bytes": 16578,
+"sha256": "12400a70f434a87832c974662ffd2e360630d8de274324e0be6119a9215df594"
+},
+{
+"path": "daily/aggressor-differential/PF_SUSHIUSD.json",
+"bytes": 26447,
+"sha256": "910347d2849dd3b2e9c6e4c39b47ec43e84f0e55d2da13b6a0c365410bc72837"
+},
+{
+"path": "daily/aggressor-differential/PF_SYRUPUSD.json",
+"bytes": 9255,
+"sha256": "b38580b9eca1fe9d43a78ac461ee3daabf3ff337a7813a1a407ef9fca2da8f68"
+},
+{
+"path": "daily/aggressor-differential/PF_TAOUSD.json",
+"bytes": 18988,
+"sha256": "712d38303cc1f42a7a026d74e5507d52ff757b4cf186dac53bab2064dea2677c"
+},
+{
+"path": "daily/aggressor-differential/PF_TIAUSD.json",
+"bytes": 25360,
+"sha256": "c5e5cb41607a8a319f183f746dc1465a1045fefff614fe06e97b2e0760d41879"
+},
+{
+"path": "daily/aggressor-differential/PF_TRBUSD.json",
+"bytes": 17775,
+"sha256": "2b9197e545a7679670b6799cef01972fad9b90513e3e61aa00066777ce0208b3"
+},
+{
+"path": "daily/aggressor-differential/PF_TRUMPUSD.json",
+"bytes": 14186,
+"sha256": "5d2bbca8c9096200383feeb88448dadbcdee08abd728f315362a3da9a0b55c93"
+},
+{
+"path": "daily/aggressor-differential/PF_TRXUSD.json",
+"bytes": 27752,
+"sha256": "dec506756ca28966a6737fb36938940c6d14e6764333ea7fac84bc0af1470e8f"
+},
+{
+"path": "daily/aggressor-differential/PF_TURBOUSD.json",
+"bytes": 18204,
+"sha256": "bc50776c7f4be15bc094bd2efe0295bf683685e9755ec0d1f7b6d0110aa97fd8"
+},
+{
+"path": "daily/aggressor-differential/PF_UNIUSD.json",
+"bytes": 33591,
+"sha256": "a44013ff163eb8c84bcdba96c75358f336a6ebee8d86a66321d37f20e89feb26"
+},
+{
+"path": "daily/aggressor-differential/PF_VIRTUALUSD.json",
+"bytes": 12130,
+"sha256": "398a1a52f88f75e0ce2452f43942a202cdf0c67b6612f0d12f77b54f9e7e633a"
+},
+{
+"path": "daily/aggressor-differential/PF_WIFUSD.json",
+"bytes": 20011,
+"sha256": "e7164ff2de4133553c09f743a7d70c1b39753aa3a1fc471dc2afa8e2f718859d"
+},
+{
+"path": "daily/aggressor-differential/PF_WLDUSD.json",
+"bytes": 22457,
+"sha256": "a360646697b06e6390c1f69138bb06f81b4f7789185676215566a931b02240d9"
+},
+{
+"path": "daily/aggressor-differential/PF_WLFIUSD.json",
+"bytes": 7963,
+"sha256": "d0ac17e11ce4cffde21e320051eff39c928557faa071bc9dbf37a41f14052d95"
+},
+{
+"path": "daily/aggressor-differential/PF_WUSD.json",
+"bytes": 18061,
+"sha256": "28e599ba781a6fa657bebf9de3bce24408916dfbdca1012ec8bcc25b87fec258"
+},
+{
+"path": "daily/aggressor-differential/PF_XBTUSD.json",
+"bytes": 37209,
+"sha256": "5338a06e7ecc021a3747c08f4b5f6576621686d87dccc15094d929a85d617c61"
+},
+{
+"path": "daily/aggressor-differential/PF_XLMUSD.json",
+"bytes": 27688,
+"sha256": "f3d955be7d6e86e663585867146b2b7e3826e25b86ceacac75acb4a998cd4e8b"
+},
+{
+"path": "daily/aggressor-differential/PF_XMRUSD.json",
+"bytes": 33131,
+"sha256": "ae255f0e749dc5eca128c73c06851ccdfe80be5d65dc6f7a7f77acc9a32a535c"
+},
+{
+"path": "daily/aggressor-differential/PF_XPLUSD.json",
+"bytes": 7068,
+"sha256": "6e8705278ee1adf64ae80a032c65041599a16e0a112bafa843c76113df8b8ba4"
+},
+{
+"path": "daily/aggressor-differential/PF_XRPUSD.json",
+"bytes": 28234,
+"sha256": "2716e40931f5173c385e16c321539f89c41a2449e575db24fa3f6315b226ccb5"
+},
+{
+"path": "daily/aggressor-differential/PF_ZECUSD.json",
+"bytes": 32105,
+"sha256": "2467122dd202eeda2fec49f392df5698690cfa8c55995eebb1bce16231725ed0"
+},
+{
+"path": "daily/aggressor-differential/PF_ZENUSD.json",
+"bytes": 13330,
+"sha256": "499fec7e06361a23dd370e20e9ab095a5123796714ee0c93d77e795a260c3d8c"
+},
+{
+"path": "daily/aggressor-differential/PF_ZKUSD.json",
+"bytes": 15881,
+"sha256": "81fdceed4cbb4378717c3c3cb989341fabacccca415565459760beac32578083"
+},
+{
+"path": "daily/aggressor-differential/PF_ZROUSD.json",
+"bytes": 15524,
+"sha256": "a1dcc9462c5d313b287bc799b76843e8a49565333949f7d9bfc2693b5736eca1"
+},
+{
+"path": "daily/cvd/PF_AAVEUSD.json",
+"bytes": 82877,
+"sha256": "81f8c0eea11b7d0474e1b24cd9e06bc5c9be969f6fd5f564b6d9d4cbb9ca7d5a"
+},
+{
+"path": "daily/cvd/PF_ADAUSD.json",
+"bytes": 59849,
+"sha256": "57d0bac08d42b512c5e886f9d249119b0aeb917f6c7e75482ba11e4044a708f2"
+},
+{
+"path": "daily/cvd/PF_ALGOUSD.json",
+"bytes": 56464,
+"sha256": "6b0761fb65908aaf6951c0377f0f714ff3a42181474defee562a8a9efa2baa63"
+},
+{
+"path": "daily/cvd/PF_APEUSD.json",
+"bytes": 53981,
+"sha256": "e6d7f4583fe95902903069fd83e6ecbf579a98d0fa0e020d1e90d05888df7d0a"
+},
+{
+"path": "daily/cvd/PF_APTUSD.json",
+"bytes": 79576,
+"sha256": "5bd72dd05524c9c5c84f153f703f70c2c2351bb3c74372b54e1b006bea0e0a33"
+},
+{
+"path": "daily/cvd/PF_ARBUSD.json",
+"bytes": 53648,
+"sha256": "75480120d4825748e3386cb82dadc7d51bec3ccab9a7a9107bd5fd16d8433a43"
+},
+{
+"path": "daily/cvd/PF_ASTERUSD.json",
+"bytes": 14306,
+"sha256": "cc3a380f32096d57111227ee323a60823bcec192753d6856214e12bff375e12d"
+},
+{
+"path": "daily/cvd/PF_ATOMUSD.json",
+"bytes": 84186,
+"sha256": "689df546a9bd8ac21f073d50ca92ae252d77f0f906712f76a7d397100141e277"
+},
+{
+"path": "daily/cvd/PF_AVAXUSD.json",
+"bytes": 87111,
+"sha256": "255b2984e570e729cebe6283ef93046a0afe33da468c2643fb52f5ff4fac2be6"
+},
+{
+"path": "daily/cvd/PF_AXSUSD.json",
+"bytes": 80379,
+"sha256": "df69aea7d77b97e67b60e952f3e2603ba4fddd1450e7f19b25bf443206910abb"
+},
+{
+"path": "daily/cvd/PF_BCHUSD.json",
+"bytes": 84026,
+"sha256": "eb1fdccef1282256049e210821e1bf6a859c7e044e3735b9c652a2a15f3e1a50"
+},
+{
+"path": "daily/cvd/PF_BIOUSD.json",
+"bytes": 23391,
+"sha256": "45858a60af131638de213599b36641c1d4e10190ecf3bf3ffeebf5ade67d0c5d"
+},
+{
+"path": "daily/cvd/PF_BNBUSD.json",
+"bytes": 62918,
+"sha256": "aa78202fa5a1596141e039973f9e9ca793c1161e4ccc22cdd2008ee2df331302"
+},
+{
+"path": "daily/cvd/PF_BOMEUSD.json",
+"bytes": 40073,
+"sha256": "7bc5b675fc73167848fd06e434a2f88f578f4b7dd72a76a41804c84a3e3c80bf"
+},
+{
+"path": "daily/cvd/PF_BONKUSD.json",
+"bytes": 56040,
+"sha256": "98da7a48fd80fd5c722b33c4865f6611e38ac51e809a4d6a43c1027c23cd7fba"
+},
+{
+"path": "daily/cvd/PF_BRETTUSD.json",
+"bytes": 35596,
+"sha256": "a5e6f1bff2af65176bda10d164e1e39ff28c1a418b153b23fde80532342eda88"
+},
+{
+"path": "daily/cvd/PF_CAKEUSD.json",
+"bytes": 30753,
+"sha256": "e66d9a93c91ab64d68917eb6a7005c1b4f82a193a7ae0554c9760537b5d34d38"
+},
+{
+"path": "daily/cvd/PF_CATIUSD.json",
+"bytes": 34940,
+"sha256": "7b01a37405f54ec09180d2f4733f82b4b748610ef17d0db26487f7094ff36145"
+},
+{
+"path": "daily/cvd/PF_CFXUSD.json",
+"bytes": 56553,
+"sha256": "dbaeb466a99eda3b6d2ee2af99d8aaa4ad66e4095bd79fb16784d44fa83c30c6"
+},
+{
+"path": "daily/cvd/PF_CHILLGUYUSD.json",
+"bytes": 24192,
+"sha256": "7fc5402dde1ece2068c5516eafe65c947bab630f0d8b17f1956f5732e5bcd1dd"
+},
+{
+"path": "daily/cvd/PF_COMPUSD.json",
+"bytes": 75703,
+"sha256": "e86d693b1a2226cc77d3ad2a84357d670528c12e79287e124f15a12d06f5e160"
+},
+{
+"path": "daily/cvd/PF_CRVUSD.json",
+"bytes": 56914,
+"sha256": "29399a721cd841e3db5ebd984e25d1179a6224aad5641a2699de73ac9dc7864c"
+},
+{
+"path": "daily/cvd/PF_DASHUSD.json",
+"bytes": 77830,
+"sha256": "e182893a74af15ec009e543f0fe0b69be0ed1d00572208b7287a0a44f14dc607"
+},
+{
+"path": "daily/cvd/PF_DOGEUSD.json",
+"bytes": 62981,
+"sha256": "b929ced1105736622a8362b28962ee854b8bfd24cffa923e2357652516ab7072"
+},
+{
+"path": "daily/cvd/PF_DOTUSD.json",
+"bytes": 85916,
+"sha256": "5a2040b9c1be4156a7759b24b4c9adef7807f71614f95d233341651eef3d61cf"
+},
+{
+"path": "daily/cvd/PF_DYDXUSD.json",
+"bytes": 52203,
+"sha256": "e1d146df67643df3d3a5e3ee1bac0b0e23c9a3890bff1e9d0cbc516abe61fa55"
+},
+{
+"path": "daily/cvd/PF_EIGENUSD.json",
+"bytes": 34765,
+"sha256": "e791d65d86780f430bfb5e8ba77b22a659df5094b38cacad6a069e58f67c40cb"
+},
+{
+"path": "daily/cvd/PF_ENAUSD.json",
+"bytes": 47288,
+"sha256": "f3c16678f590e768c3cb5284623d5eb5d8f3e09008bf519521d11cb10827b1c3"
+},
+{
+"path": "daily/cvd/PF_ENSUSD.json",
+"bytes": 80940,
+"sha256": "29a491bd0e848e9f06d7ed84c6d130393ffaa74f13914150d5ce574bdc9347bc"
+},
+{
+"path": "daily/cvd/PF_ETCUSD.json",
+"bytes": 77478,
+"sha256": "af8369d5811bfee8928b09e16d2579055e809ecef614853f7a30b208b46681d5"
+},
+{
+"path": "daily/cvd/PF_ETHFIUSD.json",
+"bytes": 49328,
+"sha256": "46132f83fa2c271deeaf9922b73bcbe9c48e25590aba40d55cc2e94f83744e70"
+},
+{
+"path": "daily/cvd/PF_ETHUSD.json",
+"bytes": 91845,
+"sha256": "fee195f57c7d3a92a97d3b910b80861d17e451ae13b2b7a6e8c46182580ba945"
+},
+{
+"path": "daily/cvd/PF_FARTCOINUSD.json",
+"bytes": 26711,
+"sha256": "e89c13fcdce0b75098b76e90109a9f50a723cd168ae051d53eb82bab32b61cc7"
+},
+{
+"path": "daily/cvd/PF_FETUSD.json",
+"bytes": 50081,
+"sha256": "83823ca85b33965a3182d4e28a8b3317d40c36df988f8da4098e96d9886e39ba"
+},
+{
+"path": "daily/cvd/PF_FILUSD.json",
+"bytes": 85969,
+"sha256": "c6322ebc0f96a28a62bea3a8a227784cfb398930a9af78a463970404e1eb7bda"
+},
+{
+"path": "daily/cvd/PF_FLOKIUSD.json",
+"bytes": 43893,
+"sha256": "b002572e6bf781f1f33467b44d06e18687e383c6694f817edaf5d774f27cfe82"
+},
+{
+"path": "daily/cvd/PF_GALAUSD.json",
+"bytes": 60432,
+"sha256": "6ae2841b957c276b317c2a4eb0597d4d0fdf988c66aaca94bbd81ff32c166c2f"
+},
+{
+"path": "daily/cvd/PF_GOATUSD.json",
+"bytes": 30109,
+"sha256": "b6796c2106f6ae34ceb16d14f247a30da09d67ddf8180c65a5e2f5d1b3bc2cf9"
+},
+{
+"path": "daily/cvd/PF_GRASSUSD.json",
+"bytes": 32641,
+"sha256": "84f02d05aad33a4dd3136538e5d3f3642a491e1578dc23746e511c77e41c9e37"
+},
+{
+"path": "daily/cvd/PF_HBARUSD.json",
+"bytes": 44806,
+"sha256": "7623d8bc02930f5d32ebfd0546e0e36b48412c90ffba9f2b1f93742b36a771a9"
+},
+{
+"path": "daily/cvd/PF_HYPEUSD.json",
+"bytes": 34822,
+"sha256": "1e3e6b0ff3ee6726d168f780e6351d67ea59e5ac9b8297573dc35c6c9eaaa142"
+},
+{
+"path": "daily/cvd/PF_ICPUSD.json",
+"bytes": 83107,
+"sha256": "eddf9cfb87e27b5efda47d4d3a9c088679e9c036ad1ac63d24485c5f51b568d6"
+},
+{
+"path": "daily/cvd/PF_IMXUSD.json",
+"bytes": 49809,
+"sha256": "4f95f292a69fff5ec957ca9cf48f29a6c12a34e0a4160d0d175ab83c8cbd8096"
+},
+{
+"path": "daily/cvd/PF_INJUSD.json",
+"bytes": 77225,
+"sha256": "3bb8935f8e0c12891749df16dbc2446790e2a9014454aa1a43220bbe98ebe62c"
+},
+{
+"path": "daily/cvd/PF_JTOUSD.json",
+"bytes": 38509,
+"sha256": "e50936005f4591414f8dcb450dff58a69f1294c23f3f587252cbfcd0991b600c"
+},
+{
+"path": "daily/cvd/PF_JUPUSD.json",
+"bytes": 39632,
+"sha256": "27ba85fc7001aeff2604051263487d3a1a14df84ac0206b711e87967b908594e"
+},
+{
+"path": "daily/cvd/PF_KAITOUSD.json",
+"bytes": 20676,
+"sha256": "1762161b54fb160da6ba8a783405cc2a71d8a88d34ee3d3a8e28047fa0fc2acf"
+},
+{
+"path": "daily/cvd/PF_KASUSD.json",
+"bytes": 42998,
+"sha256": "c5d7989b2fae693756a978e71b95d4b95ae22472267c9bbd4e12930bd4ed7751"
+},
+{
+"path": "daily/cvd/PF_LDOUSD.json",
+"bytes": 50579,
+"sha256": "dfb95272b837d5b5010b410bf897eec3c35d4eb742847b2119584a256758dadf"
+},
+{
+"path": "daily/cvd/PF_LINKUSD.json",
+"bytes": 86372,
+"sha256": "d3f00f29d9cbeccc896807105d69b799354a7ca210a3c46f94204c6e858e2afe"
+},
+{
+"path": "daily/cvd/PF_LTCUSD.json",
+"bytes": 87687,
+"sha256": "09b0bc9f0c9acc10d7b5914e27cf70b225384c81cbc5da80edb14da7b3e093d3"
+},
+{
+"path": "daily/cvd/PF_MELANIAUSD.json",
+"bytes": 33880,
+"sha256": "12db4be594b9ca48e70d1c8f8913e2b361bdd804540ea19f011180311b1f34d6"
+},
+{
+"path": "daily/cvd/PF_MEWUSD.json",
+"bytes": 38378,
+"sha256": "77894c2938fc45ae002aeebd15875eb0503937de4eafce02fe9f825fcecf3547"
+},
+{
+"path": "daily/cvd/PF_MNTUSD.json",
+"bytes": 26785,
+"sha256": "51186250c783062051a682946069b37e9ba17d67f2bd6ca3d1016d1e083dda5a"
+},
+{
+"path": "daily/cvd/PF_MONUSD.json",
+"bytes": 11069,
+"sha256": "fe660556fea81a3fcb3ea0026e022a7910b31649ab4e4bb3cca780f584726e9e"
+},
+{
+"path": "daily/cvd/PF_MOODENGUSD.json",
+"bytes": 30324,
+"sha256": "7d89f37b9dbd20c0773f3e4fec7b6bf51482a11694680d58c1054753af48771d"
+},
+{
+"path": "daily/cvd/PF_MORPHOUSD.json",
+"bytes": 24554,
+"sha256": "4de26afcee1456a8ce1c38ac831c5f3a316a5f5812e17ddac7c1c48e4411839b"
+},
+{
+"path": "daily/cvd/PF_NEARUSD.json",
+"bytes": 53453,
+"sha256": "252781e482f2e6d2cb68f9a338b8a8006b36891079fb6babc8ac685ce2175678"
+},
+{
+"path": "daily/cvd/PF_NEIROUSD.json",
+"bytes": 34456,
+"sha256": "df83be600cd878b6d7879007c6c082fcd7c1b295c4099c4acbb93c01036624bd"
+},
+{
+"path": "daily/cvd/PF_NOTUSD.json",
+"bytes": 44219,
+"sha256": "37c9d7a34b424975529f2582fffb8216b6905965b0278d2912754b102ac892ee"
+},
+{
+"path": "daily/cvd/PF_ONDOUSD.json",
+"bytes": 37170,
+"sha256": "eceaf8ba7d13982656c84f21897a1100868a013f51454ca77878c0547a3e1fd5"
+},
+{
+"path": "daily/cvd/PF_OPUSD.json",
+"bytes": 53542,
+"sha256": "6bec87bba9d7428795041c1be57baaa0f2ce7c7200da8a7f87f9cfa28cf6a77b"
+},
+{
+"path": "daily/cvd/PF_ORDIUSD.json",
+"bytes": 58978,
+"sha256": "557b4b30174f96daed06e0c0854b32fa2c5dd8bff1485ae9c12ea926edeeb973"
+},
+{
+"path": "daily/cvd/PF_PAXGUSD.json",
+"bytes": 61998,
+"sha256": "d34fbbce6d0b172c95378c7be7937028c6e280b10f44fb1c9ac05147e8dc6115"
+},
+{
+"path": "daily/cvd/PF_PENDLEUSD.json",
+"bytes": 48957,
+"sha256": "47cf4fcaa91abafc6870c11e9a321b3237cf83042b8fdfd92a956439811d2b7e"
+},
+{
+"path": "daily/cvd/PF_PENGUUSD.json",
+"bytes": 29915,
+"sha256": "2ddd905832138912d87dba1b7449c6ebae319cdd1132d136e8448b1d1182b7ce"
+},
+{
+"path": "daily/cvd/PF_PEPEUSD.json",
+"bytes": 71087,
+"sha256": "355c4d56ceb125238493d6920e71141ea09adbb5e9f486bed5cce852317c34bf"
+},
+{
+"path": "daily/cvd/PF_POLUSD.json",
+"bytes": 30236,
+"sha256": "d87bdb89f5405748e5371cf473beac4bb4bcc2464a15074449913ac753ebc996"
+},
+{
+"path": "daily/cvd/PF_PONSUSD.json",
+"bytes": 341,
+"sha256": "33e3d7e67cbd60142e864282e280584833e6d04c15953e4064d5841cfba82517"
+},
+{
+"path": "daily/cvd/PF_POPCATUSD.json",
+"bytes": 36131,
+"sha256": "333f8bd19fe97cdabe9fa8143fd9c402c70e698ac384f4808d8538780be3890e"
+},
+{
+"path": "daily/cvd/PF_PUMPUSD.json",
+"bytes": 21378,
+"sha256": "58452baa161d31f5ee41dd179149c564f86818b919e36eb51a343a152bc646ff"
+},
+{
+"path": "daily/cvd/PF_PYTHUSD.json",
+"bytes": 42572,
+"sha256": "60af005223d3d619033b37e71c73842c3d37a60b36f90bc251f376f2133796d7"
+},
+{
+"path": "daily/cvd/PF_RENDERUSD.json",
+"bytes": 45185,
+"sha256": "ea7afb047138f473a0b4a05eed1db620697349cf8ab58d4fe4f76ff88d750e90"
+},
+{
+"path": "daily/cvd/PF_RSRUSD.json",
+"bytes": 37032,
+"sha256": "d03f36b154fa762f698194a0a001c0c7c4bb5e1cb531f1107aeb5e9d28999cd4"
+},
+{
+"path": "daily/cvd/PF_RUNEUSD.json",
+"bytes": 51259,
+"sha256": "98458296b148228a37e4a9bb0e3ca47c7ed53501348ef58748d619631e11e0a2"
+},
+{
+"path": "daily/cvd/PF_SAGAUSD.json",
+"bytes": 51640,
+"sha256": "8248808b3e716d3bfc35498d8ced10ab9e30dd3ab50b7c05258134efd5d8547c"
+},
+{
+"path": "daily/cvd/PF_SANDUSD.json",
+"bytes": 60199,
+"sha256": "355892250cfe91da984a15237fd514b5921d58da2f87d586fadad1b42c724e54"
+},
+{
+"path": "daily/cvd/PF_SEIUSD.json",
+"bytes": 39332,
+"sha256": "8039fb9ea97a0c5aaed531083818b0ad5994139f79a5ab035bd3d7813e862cbd"
+},
+{
+"path": "daily/cvd/PF_SHIBUSD.json",
+"bytes": 66714,
+"sha256": "f5698ad82383f9e5865a25cd3ccfb91fd3a929807aa5de401cd1d4fcba557d69"
+},
+{
+"path": "daily/cvd/PF_SNXUSD.json",
+"bytes": 51190,
+"sha256": "3fd3c095c3d868e7e64605c3b4f3c4de7cc3faccaa6da73c9eece66933e290a6"
+},
+{
+"path": "daily/cvd/PF_SOLUSD.json",
+"bytes": 88779,
+"sha256": "824f8f662755e764afca640b66fa27c04fa4ab379c1bbd64c6af544fb3522a4f"
+},
+{
+"path": "daily/cvd/PF_SPXUSD.json",
+"bytes": 26149,
+"sha256": "8a8b4aceb0371387217bd115cd2661ba9dd60031b08ae0ff0071f787ce12df2e"
+},
+{
+"path": "daily/cvd/PF_STRKUSD.json",
+"bytes": 38780,
+"sha256": "399473fabfacf2cea211c8459127748b2abe39de3dfb0071837c8631a773e351"
+},
+{
+"path": "daily/cvd/PF_STXUSD.json",
+"bytes": 49180,
+"sha256": "e560819b93be49c78493ebdc74e0f7ab9e443f4a98f5554adc338761a438df1a"
+},
+{
+"path": "daily/cvd/PF_SUIUSD.json",
+"bytes": 51697,
+"sha256": "43c16143767ee545969b8791443935c9231b244e0a115ffd362900c1a2dcccd2"
+},
+{
+"path": "daily/cvd/PF_SUPERUSD.json",
+"bytes": 42371,
+"sha256": "48c029918b30563759743defbae562c42ea46bfdb0b64908e736a5c840932c9e"
+},
+{
+"path": "daily/cvd/PF_SUSHIUSD.json",
+"bytes": 53111,
+"sha256": "20949e27fbbacd76af954d5eea5dd587dfcbda72dbe78d6790e9a11a2b019fc6"
+},
+{
+"path": "daily/cvd/PF_SYRUPUSD.json",
+"bytes": 17889,
+"sha256": "e0b54ea0802fd801b5e80ce5a17231015da169afe89d3deace20004d677d0d77"
+},
+{
+"path": "daily/cvd/PF_TAOUSD.json",
+"bytes": 48308,
+"sha256": "962dcb9884b73b5b327463baeb060377f7148fa207aef9ef68dac911bc8a36d1"
+},
+{
+"path": "daily/cvd/PF_TIAUSD.json",
+"bytes": 65072,
+"sha256": "cf820f3bad8243a6c4dc6d0eb4e086c22c017fc773c8942743a4232e6c961301"
+},
+{
+"path": "daily/cvd/PF_TRBUSD.json",
+"bytes": 44741,
+"sha256": "0e45799a3cdaef83f9b101a48bc1cc7586d4e0c3f9e4f0a27d79b44bb3eaefbc"
+},
+{
+"path": "daily/cvd/PF_TRUMPUSD.json",
+"bytes": 35378,
+"sha256": "62c99302a9ce6875fe41bbedb1df843d0e88cd95e281df967e517fd8e84d136f"
+},
+{
+"path": "daily/cvd/PF_TRXUSD.json",
+"bytes": 55781,
+"sha256": "d618ba3798e69f46fce2c9fc05b59e1332fa1ae676a3a51b48cba4f29c9f510e"
+},
+{
+"path": "daily/cvd/PF_TURBOUSD.json",
+"bytes": 39447,
+"sha256": "b6beb4992213abe2895e62321cbc006b2f2ac47004db18755d98d734a92d82d5"
+},
+{
+"path": "daily/cvd/PF_UNIUSD.json",
+"bytes": 84656,
+"sha256": "d832d69c73c4d69abbcd616b8cea459c16d9bdb9fbfbd3cb511457ba229c7108"
+},
+{
+"path": "daily/cvd/PF_VIRTUALUSD.json",
+"bytes": 32571,
+"sha256": "0ec550df43cd44fbf1db530b85fb4fe1245de3ca611377949cce0e857d2016e9"
+},
+{
+"path": "daily/cvd/PF_WIFUSD.json",
+"bytes": 42926,
+"sha256": "456a34cc4349cf39b1fd46b8b99ed33a95b71d5480de6bdf6650c5048e2b24f3"
+},
+{
+"path": "daily/cvd/PF_WLDUSD.json",
+"bytes": 46287,
+"sha256": "9650e09d1645aa562ba1177c650e893f3907d97e66edf980024ac9e61f59007c"
+},
+{
+"path": "daily/cvd/PF_WLFIUSD.json",
+"bytes": 16471,
+"sha256": "c80346cb3efcf97f36173d25a78d076cfb022e6591aa3553ef9df7512701492f"
+},
+{
+"path": "daily/cvd/PF_WUSD.json",
+"bytes": 36879,
+"sha256": "134510747350560f61e573ae83fec3c9a4b685d2b4486493fee8628f67fbde25"
+},
+{
+"path": "daily/cvd/PF_XBTUSD.json",
+"bytes": 91064,
+"sha256": "bb29dc0cc2d8857465193c39caa905428d835de5b6a766f324514424caa013e5"
+},
+{
+"path": "daily/cvd/PF_XLMUSD.json",
+"bytes": 57555,
+"sha256": "5af9d8f0d080cbc85a0478cb19b0470c183e0a8241eed90396d63cea08691467"
+},
+{
+"path": "daily/cvd/PF_XMRUSD.json",
+"bytes": 82140,
+"sha256": "53e06762243fe4667813b0061c1fefda0153423eed4a63c617dbff576d13f9f0"
+},
+{
+"path": "daily/cvd/PF_XPLUSD.json",
+"bytes": 14155,
+"sha256": "d1ab74259ae1e299d56ddac43d18a22b09cc55ec6ac75640d173133dd1a64ac6"
+},
+{
+"path": "daily/cvd/PF_XRPUSD.json",
+"bytes": 60943,
+"sha256": "7251f123b64e8963fe7f1ac697d879db09094b9222b3c0191ac7e225a0af9454"
+},
+{
+"path": "daily/cvd/PF_ZECUSD.json",
+"bytes": 80758,
+"sha256": "cd8b9d4a28bb0efdf36757ff69d7c827b822d9d6e912a4fc2f9bc52e41044016"
+},
+{
+"path": "daily/cvd/PF_ZENUSD.json",
+"bytes": 34862,
+"sha256": "df5dfbb7a52d205cb4be3628e7838b8ff489a005a2213f7594ea815578b95beb"
+},
+{
+"path": "daily/cvd/PF_ZKUSD.json",
+"bytes": 32239,
+"sha256": "be1d49171e1bfbbfc4d9c97374729c0772c7bd5d7925f01e03e499cc17bb32c9"
+},
+{
+"path": "daily/cvd/PF_ZROUSD.json",
+"bytes": 30747,
+"sha256": "02c1c3488fa66164adf669d2656ffd760fc31d2a97e4fadb60f0411450a657b1"
+},
+{
+"path": "daily/liquidation-volume/PF_AAVEUSD.json",
+"bytes": 24498,
+"sha256": "c928c1f3b0eeb565253b499e4aba4a7ac0262e6aeaf38ad99a85e4628a21c44e"
+},
+{
+"path": "daily/liquidation-volume/PF_ADAUSD.json",
+"bytes": 25672,
+"sha256": "c25b1001aeeb75ce2fb501f14cef7fa42406e78e460c75457188fae94e9e24ee"
+},
+{
+"path": "daily/liquidation-volume/PF_ALGOUSD.json",
+"bytes": 22822,
+"sha256": "3b566fa7b28ba4c23f62d50886bf6aeca6f1779d4933c0ba7ac48be831549c1d"
+},
+{
+"path": "daily/liquidation-volume/PF_APEUSD.json",
+"bytes": 22108,
+"sha256": "386d13812832ae4f131dcaa574b25fd2a49ce31c440fd5791d23238f808ebcd3"
+},
+{
+"path": "daily/liquidation-volume/PF_APTUSD.json",
+"bytes": 23257,
+"sha256": "559eb81814beaabdd68b36bcf01efdf86803072522106a360b36e462c324c48e"
+},
+{
+"path": "daily/liquidation-volume/PF_ARBUSD.json",
+"bytes": 22170,
+"sha256": "4227db79be0c6162d6a073f2155187dc0bc247e6b9c33b7d8b1b847cd6f5cd86"
+},
+{
+"path": "daily/liquidation-volume/PF_ASTERUSD.json",
+"bytes": 5964,
+"sha256": "9e7857f2d06324a8b23b0feb71763d67672e377af4b5d21fa20b218b6ef766ba"
+},
+{
+"path": "daily/liquidation-volume/PF_ATOMUSD.json",
+"bytes": 25325,
+"sha256": "5a167c109a63c5c9185d5f4dcb8c5db76e555ea9bd3ca061136359cd018b7ec2"
+},
+{
+"path": "daily/liquidation-volume/PF_AVAXUSD.json",
+"bytes": 27002,
+"sha256": "7e91a1d0d63fd0ee665d1da98bb9ce2f62a7039a1a367b0e19a05b0b88d7a0b8"
+},
+{
+"path": "daily/liquidation-volume/PF_AXSUSD.json",
+"bytes": 22324,
+"sha256": "f2ea9789734d058e2d560182bc19d6d71f39f5e80fbe025cbc3769ae06537982"
+},
+{
+"path": "daily/liquidation-volume/PF_BCHUSD.json",
+"bytes": 23937,
+"sha256": "1fa68e554c34f0a3aab03f992b2d16601fab06b8b80887bd1ef51125f0f07d2f"
+},
+{
+"path": "daily/liquidation-volume/PF_BIOUSD.json",
+"bytes": 9780,
+"sha256": "5e276ce8a08115c106bc7f6f3fb99074ff9d60b6b8002f608a01b3ee7b7acfe0"
+},
+{
+"path": "daily/liquidation-volume/PF_BNBUSD.json",
+"bytes": 18316,
+"sha256": "ee93e08726bca7547747f280894e2511638a57feee5404d9b5a4a282d507d047"
+},
+{
+"path": "daily/liquidation-volume/PF_BOMEUSD.json",
+"bytes": 14669,
+"sha256": "5e0fa6a111fede8c12a78c630d0e99fd9aaffd2745ce911703a660fe7fb55675"
+},
+{
+"path": "daily/liquidation-volume/PF_BONKUSD.json",
+"bytes": 21565,
+"sha256": "8b65c4403e8efb0274909e2e9e76983002a1256223002d9c3bb2e03aa621cb6f"
+},
+{
+"path": "daily/liquidation-volume/PF_BRETTUSD.json",
+"bytes": 13894,
+"sha256": "6afc0e606d17695c157e11fe6ae02203d28e3e453d1fd72415c631536acbb6ec"
+},
+{
+"path": "daily/liquidation-volume/PF_CAKEUSD.json",
+"bytes": 10583,
+"sha256": "d9fe235565c6beea498eb58711b58fef3d97b4c799eb87843f0356070e66e5ba"
+},
+{
+"path": "daily/liquidation-volume/PF_CATIUSD.json",
+"bytes": 11027,
+"sha256": "6d04b07145ac87ee06c54129c1d584d252a47f110f92d54a058a732b31f9d6e7"
+},
+{
+"path": "daily/liquidation-volume/PF_CFXUSD.json",
+"bytes": 17911,
+"sha256": "b4c0291d20fb912c94aafe662c5659c6d6ec20b22f1b750f4b3d0e74f61d6010"
+},
+{
+"path": "daily/liquidation-volume/PF_CHILLGUYUSD.json",
+"bytes": 9974,
+"sha256": "9175735939db00d4dca13d75be1a46668621cd335dc86326e0d9d2b46b14f6b5"
+},
+{
+"path": "daily/liquidation-volume/PF_COMPUSD.json",
+"bytes": 21339,
+"sha256": "5fb60ab1657db3acd35fbc18a9156d0da206e71171a51e5baddf160d21c24f52"
+},
+{
+"path": "daily/liquidation-volume/PF_CRVUSD.json",
+"bytes": 23261,
+"sha256": "738d3f3bd09b6475be35c4f11e263a4ae6c1c89a920c683121c08c9318c44e45"
+},
+{
+"path": "daily/liquidation-volume/PF_DASHUSD.json",
+"bytes": 22482,
+"sha256": "b316fbb9ec6ae149d8e3d8903d6fdd5c10a1c7c3cb0f5eed30e82ad367ab98c2"
+},
+{
+"path": "daily/liquidation-volume/PF_DOGEUSD.json",
+"bytes": 26395,
+"sha256": "9de5f33013c77958cf4c593e00b261f3ed40f501060016c08f3fb69dafdf7fcf"
+},
+{
+"path": "daily/liquidation-volume/PF_DOTUSD.json",
+"bytes": 26473,
+"sha256": "f2aecf1d2be1ed34100eea7d1f56df13ad815e7d8b15334d54eb5762965d4bf3"
+},
+{
+"path": "daily/liquidation-volume/PF_DYDXUSD.json",
+"bytes": 21563,
+"sha256": "a8c1f7d13655c513571f040b9164f66de800c8268bd657311ec2887f8e1411e8"
+},
+{
+"path": "daily/liquidation-volume/PF_EIGENUSD.json",
+"bytes": 11405,
+"sha256": "e1a60d2f0c60e484ded5b2afc974f7189a4c1c9685d99bb40b2d77cd70ed0586"
+},
+{
+"path": "daily/liquidation-volume/PF_ENAUSD.json",
+"bytes": 15499,
+"sha256": "d30fb738711255a1ce460002b6f9d0acffa0fb3e35fcf238a2c7c56c01adb060"
+},
+{
+"path": "daily/liquidation-volume/PF_ENSUSD.json",
+"bytes": 21736,
+"sha256": "b0435dcb8f7d790b06aef25bfdbf75469150a3072f8c076b0c7b4b4a99a36ae3"
+},
+{
+"path": "daily/liquidation-volume/PF_ETCUSD.json",
+"bytes": 21750,
+"sha256": "29f742825073e29811488fc20cd0e099d636e48afebb0458b2fb70df1ba90a67"
+},
+{
+"path": "daily/liquidation-volume/PF_ETHFIUSD.json",
+"bytes": 14013,
+"sha256": "c28f060bbb1a692282192954906786032ad9b8e51ecb4419f90219204778c74c"
+},
+{
+"path": "daily/liquidation-volume/PF_ETHUSD.json",
+"bytes": 30058,
+"sha256": "93cc18b1cb1f93b1c71bb34a0ea063f1490844e0dd016f0feff238ea5be47a06"
+},
+{
+"path": "daily/liquidation-volume/PF_FARTCOINUSD.json",
+"bytes": 11695,
+"sha256": "592d9e430f461bee75c74c73e0d0acad5ba86bf69ef6752949403dd888220725"
+},
+{
+"path": "daily/liquidation-volume/PF_FETUSD.json",
+"bytes": 21641,
+"sha256": "97e43b4bf4fcfda54319e06f4dbd520343da08b0ba34482db36c8bf0d33e4f15"
+},
+{
+"path": "daily/liquidation-volume/PF_FILUSD.json",
+"bytes": 25254,
+"sha256": "6f02f97b2f04cf617f6aa580ee167e123f1bae4aeb8dc552966511b0e20e798e"
+},
+{
+"path": "daily/liquidation-volume/PF_FLOKIUSD.json",
+"bytes": 15715,
+"sha256": "dced9fb20396079a8c2ccb432113f87deb3880deb3ce8f8ec27261fa2959649b"
+},
+{
+"path": "daily/liquidation-volume/PF_GALAUSD.json",
+"bytes": 23602,
+"sha256": "2f4c8015d2f7ed0630b7e742fb723ee4ad60b7a741cc0e13e31d6d8b692687c8"
+},
+{
+"path": "daily/liquidation-volume/PF_GOATUSD.json",
+"bytes": 11985,
+"sha256": "0fd904fd136e453973a3ab46f7b6df9029b81fb7d455af4276024e872155e433"
+},
+{
+"path": "daily/liquidation-volume/PF_GRASSUSD.json",
+"bytes": 10981,
+"sha256": "c43b7906cc2a9dd16a97f5abc729eb3def627503a271394ea90ddf9798003eb2"
+},
+{
+"path": "daily/liquidation-volume/PF_HBARUSD.json",
+"bytes": 14676,
+"sha256": "523868919ef37b52ab4a3a437ed024742406dd4dee7e270295ed47a68e38de40"
+},
+{
+"path": "daily/liquidation-volume/PF_HYPEUSD.json",
+"bytes": 12006,
+"sha256": "5e771f3893e33eb4e393907f49e7a5a251a1cbc743c79d5a0c1ab66e0e09540c"
+},
+{
+"path": "daily/liquidation-volume/PF_ICPUSD.json",
+"bytes": 23520,
+"sha256": "6f0f47723cc79f208262795daf223976e1f4a469f76a0fb5ea5c66dd4fd33836"
+},
+{
+"path": "daily/liquidation-volume/PF_IMXUSD.json",
+"bytes": 21446,
+"sha256": "d2c57727a030d0f639459a2b22cae2580dcc431cd4eb0548e921b31a118ce04f"
+},
+{
+"path": "daily/liquidation-volume/PF_INJUSD.json",
+"bytes": 23864,
+"sha256": "1e404a8e48a6b7d21d84b4a0cfcaf254e6e8dc0703d598f2e75535ad9cbd49e5"
+},
+{
+"path": "daily/liquidation-volume/PF_JTOUSD.json",
+"bytes": 16162,
+"sha256": "a928aabf1d34be4043e0d91f7eb3ad91c6405c3d2d91968a8cf4e86fbc61b9fb"
+},
+{
+"path": "daily/liquidation-volume/PF_JUPUSD.json",
+"bytes": 15999,
+"sha256": "8b2dd4fb071e6ed90fc7034a57d6aea9d201f931c3dabf5670c3e8d0ef39ad35"
+},
+{
+"path": "daily/liquidation-volume/PF_KAITOUSD.json",
+"bytes": 8991,
+"sha256": "1f65d650f8cd9be76008916cf69b13f87f61d1e82f8e82d071d26d8777165431"
+},
+{
+"path": "daily/liquidation-volume/PF_KASUSD.json",
+"bytes": 17280,
+"sha256": "c0538bd7a6178c68e9e86940e5799b30d2370e9b20d98c0bf869f337bf5af7ce"
+},
+{
+"path": "daily/liquidation-volume/PF_LDOUSD.json",
+"bytes": 20970,
+"sha256": "63bc78659b089616d83e099c2add0f89e272a4be31d5dea60cd6181f284b4678"
+},
+{
+"path": "daily/liquidation-volume/PF_LINKUSD.json",
+"bytes": 26859,
+"sha256": "2975d529fbde5f4b2e6eb01c629a91c5d9aabc5369ae974e89c9b8835ad94031"
+},
+{
+"path": "daily/liquidation-volume/PF_LTCUSD.json",
+"bytes": 26491,
+"sha256": "83ae3692872619f94c5cc18adbb5ddb0815f05eccddd5581ad703ca91683ff6f"
+},
+{
+"path": "daily/liquidation-volume/PF_MELANIAUSD.json",
+"bytes": 10576,
+"sha256": "546c9736c4696a87ac3a4dbf07e363163c5525204debf437bbf9c23b650fd5ab"
+},
+{
+"path": "daily/liquidation-volume/PF_MEWUSD.json",
+"bytes": 13730,
+"sha256": "7a32ffb76d29d8697d5411bd7f63c09ca247db12684ed7431d35e48f6379a812"
+},
+{
+"path": "daily/liquidation-volume/PF_MNTUSD.json",
+"bytes": 12377,
+"sha256": "81fb35a8f930d5d654fcead288dcdb1e46f0725a8e11d208c7be2743c274c526"
+},
+{
+"path": "daily/liquidation-volume/PF_MONUSD.json",
+"bytes": 4644,
+"sha256": "0261e2027dde8c9cd649e1170e48a701b06878faa9b381be7ab3907dc923cb86"
+},
+{
+"path": "daily/liquidation-volume/PF_MOODENGUSD.json",
+"bytes": 12569,
+"sha256": "7e28ac0642e5daca6bc9509b9f195216cbfc1cd2ebbe3ab2ab270bfca7cbe428"
+},
+{
+"path": "daily/liquidation-volume/PF_MORPHOUSD.json",
+"bytes": 10668,
+"sha256": "96412d75ddc5269ab13f46cf76ed1442b5c3ca0b80313eccf3846a4ada3b37c9"
+},
+{
+"path": "daily/liquidation-volume/PF_NEARUSD.json",
+"bytes": 22763,
+"sha256": "ef3d6037b707c70c46d78737e6efa51904234aa195b246aa11e8574e40f560f8"
+},
+{
+"path": "daily/liquidation-volume/PF_NEIROUSD.json",
+"bytes": 12256,
+"sha256": "99f928c54f443ff552995dc6bfa7920ade4ddf918cbaff50fa9f801f6a979177"
+},
+{
+"path": "daily/liquidation-volume/PF_NOTUSD.json",
+"bytes": 13171,
+"sha256": "62e3b48e58f49381850da61181a1ad33d1707860c82e1cdb0a4ca4f3b425c45c"
+},
+{
+"path": "daily/liquidation-volume/PF_ONDOUSD.json",
+"bytes": 15552,
+"sha256": "5909d1c371bd4f3cc2d446f5feb5977b8a0d9a3bfdcc97c69bee9f2214c1111d"
+},
+{
+"path": "daily/liquidation-volume/PF_OPUSD.json",
+"bytes": 22137,
+"sha256": "0201db904522c5b545dea1796a31b658e135c7802d482959fdbc30fe129cd23b"
+},
+{
+"path": "daily/liquidation-volume/PF_ORDIUSD.json",
+"bytes": 16200,
+"sha256": "3202aa82072be95b415c32c09c368c163ebec173ef2ce62da9c94b596f97db4f"
+},
+{
+"path": "daily/liquidation-volume/PF_PAXGUSD.json",
+"bytes": 18140,
+"sha256": "909c636e67d61497ab714d9cdeffd3143f1ea94b8d827439cc259f13fb19c56f"
+},
+{
+"path": "daily/liquidation-volume/PF_PENDLEUSD.json",
+"bytes": 13900,
+"sha256": "1097e71902b3a40b2a5154c03a133f0545954eb302acd8f7bd5461bc4b82a938"
+},
+{
+"path": "daily/liquidation-volume/PF_PENGUUSD.json",
+"bytes": 11943,
+"sha256": "3687a85cfc963fff2d41fec48488cf04fad4ab255debea28382e488d94eaa2d9"
+},
+{
+"path": "daily/liquidation-volume/PF_PEPEUSD.json",
+"bytes": 28124,
+"sha256": "8e91d0efdfd23309c2c7819639e457e548ef1df1096cb22003cead595d2acb2e"
+},
+{
+"path": "daily/liquidation-volume/PF_POLUSD.json",
+"bytes": 12232,
+"sha256": "aced545f472a772d52e03b10eaebfc1b407b2493a7ba6cde4edc5826fbfd53c0"
+},
+{
+"path": "daily/liquidation-volume/PF_PONSUSD.json",
+"bytes": 192,
+"sha256": "eaf738491cbb021f319f1e7d70405fc4037f20f81804d10c3a8bdf34a8dd841f"
+},
+{
+"path": "daily/liquidation-volume/PF_POPCATUSD.json",
+"bytes": 15062,
+"sha256": "c2ca7a2fbc50a33d52403bfa29e1ceca624d91ce8460e4e2cd7f2e4218b68334"
+},
+{
+"path": "daily/liquidation-volume/PF_PUMPUSD.json",
+"bytes": 8562,
+"sha256": "5a5f3ceaaa201902defb3a0f319af37d165cb777254047f068034b09fabf06f8"
+},
+{
+"path": "daily/liquidation-volume/PF_PYTHUSD.json",
+"bytes": 16874,
+"sha256": "4b3dbb115f1e3b52d612f252353fc0149156ab66625f86f800dd2601d6885602"
+},
+{
+"path": "daily/liquidation-volume/PF_RENDERUSD.json",
+"bytes": 14659,
+"sha256": "bd03c3467dfd29a1f4fa25e86238575eec269fd0a6c41d56dc87e470065b28a5"
+},
+{
+"path": "daily/liquidation-volume/PF_RSRUSD.json",
+"bytes": 11693,
+"sha256": "5299e767c9f6c19f6dfef307c8f0a89bbf6d174dab39e19fdf99aa6fdfa9317b"
+},
+{
+"path": "daily/liquidation-volume/PF_RUNEUSD.json",
+"bytes": 22114,
+"sha256": "90e351472397da3cf16db684a311641d44f1c721035d948ddd733fe184df8a41"
+},
+{
+"path": "daily/liquidation-volume/PF_SAGAUSD.json",
+"bytes": 14654,
+"sha256": "88cfde1a8863c5066abe71e991c71cce7ff9364f93880e4e8c2893b9ef5deacc"
+},
+{
+"path": "daily/liquidation-volume/PF_SANDUSD.json",
+"bytes": 21968,
+"sha256": "35ec9aaa8952d3bda8e1df9f727199459eba31c24d119efb002d5319f51c7027"
+},
+{
+"path": "daily/liquidation-volume/PF_SEIUSD.json",
+"bytes": 15734,
+"sha256": "a6710dc1cd1f7acde0b4301f803171931631611b566d0efb12484c9660bacf00"
+},
+{
+"path": "daily/liquidation-volume/PF_SHIBUSD.json",
+"bytes": 24852,
+"sha256": "b30790fa8e705a4ae0bcfb4f9cb1a4c5b4860c6819f7395b5a6b02824b7710c2"
+},
+{
+"path": "daily/liquidation-volume/PF_SNXUSD.json",
+"bytes": 21711,
+"sha256": "1b3c56f8fb33d8f12c1cc3c588e33d997d76fef74f8f2aabacff6e4d6eab7f1e"
+},
+{
+"path": "daily/liquidation-volume/PF_SOLUSD.json",
+"bytes": 30057,
+"sha256": "af6cc46f355b53a1221cdde359038695ec99ecfcf64e58d6b80d9ef13b960296"
+},
+{
+"path": "daily/liquidation-volume/PF_SPXUSD.json",
+"bytes": 11167,
+"sha256": "0eea994611044dbe82ca4ddbd20b23e81d3445aedac985564859503beee63ecf"
+},
+{
+"path": "daily/liquidation-volume/PF_STRKUSD.json",
+"bytes": 15534,
+"sha256": "9fa843670a7550bdee7fece046ec7a3a725ca48ab637bae44110af21428a4508"
+},
+{
+"path": "daily/liquidation-volume/PF_STXUSD.json",
+"bytes": 20295,
+"sha256": "43922d0bbbb06e14d58d48b71715b7cb5954915a78c9a8aa29d1b49b4e4e2f6e"
+},
+{
+"path": "daily/liquidation-volume/PF_SUIUSD.json",
+"bytes": 22215,
+"sha256": "e78ae0e025d484e8a486909a7715bf517dc66b1e08b8a7ad74a41e4363b232ae"
+},
+{
+"path": "daily/liquidation-volume/PF_SUPERUSD.json",
+"bytes": 13995,
+"sha256": "2e33a8214c651669aa7df032a3ff53ae074cf7c1aa9a4e063323dd4bcb557578"
+},
+{
+"path": "daily/liquidation-volume/PF_SUSHIUSD.json",
+"bytes": 21522,
+"sha256": "e0a03ee8e228b2426313b9d801ca26e0a53b527dc67740a9ab32e04858ecf08e"
+},
+{
+"path": "daily/liquidation-volume/PF_SYRUPUSD.json",
+"bytes": 7726,
+"sha256": "7cecffb0714923ea6c1956b10e845e1a177093b4d3248e2ca4c8e7d083c1da4e"
+},
+{
+"path": "daily/liquidation-volume/PF_TAOUSD.json",
+"bytes": 16328,
+"sha256": "881d132d9f286f7d67b9af84eb1b8447829bd457c3b373b5f6ae84f0922afefe"
+},
+{
+"path": "daily/liquidation-volume/PF_TIAUSD.json",
+"bytes": 19508,
+"sha256": "2e9390ab078985217df752ed3a4c47e1ab9d2aa37e50b8587555889992be9e07"
+},
+{
+"path": "daily/liquidation-volume/PF_TRBUSD.json",
+"bytes": 13257,
+"sha256": "0ef8349326e78dd6d1d12fb5c51f877369c9df5829b9cf651ca51224b924781e"
+},
+{
+"path": "daily/liquidation-volume/PF_TRUMPUSD.json",
+"bytes": 11967,
+"sha256": "8b61db18c20c54a0742e2001cec674a9f4a2ea5ceda17b166fdde2f3f5179a35"
+},
+{
+"path": "daily/liquidation-volume/PF_TRXUSD.json",
+"bytes": 22241,
+"sha256": "50ebd4dc9c6086b1144faeefc91ae8bff661b96b956de78a42dec74f04f2439a"
+},
+{
+"path": "daily/liquidation-volume/PF_TURBOUSD.json",
+"bytes": 14705,
+"sha256": "bb6791c58167d946cbefc3c97f07e046386755ff2063bcaf2f9e6713184f55f0"
+},
+{
+"path": "daily/liquidation-volume/PF_UNIUSD.json",
+"bytes": 25250,
+"sha256": "2fafa84e63089b491e542a30031030cfeacc02ec458233fa1596bd1fc9c4e849"
+},
+{
+"path": "daily/liquidation-volume/PF_VIRTUALUSD.json",
+"bytes": 10267,
+"sha256": "445cd35ad64eba9809593b5a97af3d8ee32e6070e81b3cf7fc95fec766eb997b"
+},
+{
+"path": "daily/liquidation-volume/PF_WIFUSD.json",
+"bytes": 18661,
+"sha256": "8307feb94316104cdc35412b03470fa6d71d02cd29b81abae57dd72f5aa1ab95"
+},
+{
+"path": "daily/liquidation-volume/PF_WLDUSD.json",
+"bytes": 19596,
+"sha256": "fa92cbcedf574f67c21efdd51ecf1504c242f51c6bbe3a0951da52b6e4fe0c39"
+},
+{
+"path": "daily/liquidation-volume/PF_WLFIUSD.json",
+"bytes": 6467,
+"sha256": "792973b34fa8e3e00db9688f11791d4a719785af60e849f3424a0221f2c92aff"
+},
+{
+"path": "daily/liquidation-volume/PF_WUSD.json",
+"bytes": 14414,
+"sha256": "07136f62949c81a5aa49768ca7810bbdea6b10131785cc92cc9bd49b179e9f8f"
+},
+{
+"path": "daily/liquidation-volume/PF_XBTUSD.json",
+"bytes": 30308,
+"sha256": "e6f73e25c70624fdafdbf4259efaab3a7d12c55fce4cecb27f1f88acd1130c81"
+},
+{
+"path": "daily/liquidation-volume/PF_XLMUSD.json",
+"bytes": 23252,
+"sha256": "35575eda5a8e26b6764b35e57e3b4e0d0ab12843fab83d857ddcc42e8737cad0"
+},
+{
+"path": "daily/liquidation-volume/PF_XMRUSD.json",
+"bytes": 24797,
+"sha256": "67e24b77437cff2407fc6746d699fb5023929802562a6095e5b80e6c8926754f"
+},
+{
+"path": "daily/liquidation-volume/PF_XPLUSD.json",
+"bytes": 6068,
+"sha256": "6bcf3f363f6b07ff95c9a281058676cd80247e1fee89f5a8874b56674015d4c8"
+},
+{
+"path": "daily/liquidation-volume/PF_XRPUSD.json",
+"bytes": 26173,
+"sha256": "fd9f61d8e55b6accfc6b538cd160c87ef1e127624764f770d48b0708f041353f"
+},
+{
+"path": "daily/liquidation-volume/PF_ZECUSD.json",
+"bytes": 24272,
+"sha256": "f593da946ecbbbf0fadf54451a29d0ed12f9152a0a6be6c3662fdd0a92bad549"
+},
+{
+"path": "daily/liquidation-volume/PF_ZENUSD.json",
+"bytes": 10641,
+"sha256": "3a82196bc8a0e3e2445c4ada30e0c9b011c583b1afce215cd63ea13ca0f02810"
+},
+{
+"path": "daily/liquidation-volume/PF_ZKUSD.json",
+"bytes": 12483,
+"sha256": "6f7dd9227af34f22f96ce70154cfa5f5d41dc4f1d490fa1d1e147741b8e19e70"
+},
+{
+"path": "daily/liquidation-volume/PF_ZROUSD.json",
+"bytes": 13100,
+"sha256": "ddcf1c8ba359ec19e51ea37e8fca9a01a9d148529c45e822fbd08225ff9ec354"
+},
+{
+"path": "daily/long-short-info/PF_AAVEUSD.json",
+"bytes": 49574,
+"sha256": "af0f8c84e2cbe53808cc5673c84a94f360502557cab5aa8208223b1fb60afd6f"
+},
+{
+"path": "daily/long-short-info/PF_ADAUSD.json",
+"bytes": 50371,
+"sha256": "26b29c07ce50ef71c54585f39caeed296043570f355c3578deadd43c56319894"
+},
+{
+"path": "daily/long-short-info/PF_ALGOUSD.json",
+"bytes": 49137,
+"sha256": "6f168efa336f9277e4a2e441c1964e1184340333b092e4e001b85c2480fd819c"
+},
+{
+"path": "daily/long-short-info/PF_APEUSD.json",
+"bytes": 48884,
+"sha256": "0233f75b7c0f6cec942a4a0e74940bdea7c3494b94559a076005127e2e2174a4"
+},
+{
+"path": "daily/long-short-info/PF_APTUSD.json",
+"bytes": 49054,
+"sha256": "4514f41da1bd97294bba00cadee113800e5072eb2f744c8bc58aa257e3154c52"
+},
+{
+"path": "daily/long-short-info/PF_ARBUSD.json",
+"bytes": 49504,
+"sha256": "e4bd084c2db0ebea4bde9c038d4a91d57a5c40f9442c00252bcf9458772faaad"
+},
+{
+"path": "daily/long-short-info/PF_ASTERUSD.json",
+"bytes": 14924,
+"sha256": "33e670162a125d4ee4c132571aa7887550f18405866748e839dddd8032a7bef2"
+},
+{
+"path": "daily/long-short-info/PF_ATOMUSD.json",
+"bytes": 49279,
+"sha256": "819bfe04a0549a9015584a6cbe2225e7292cdcbf1f713d991e810e1dd9c2e2a5"
+},
+{
+"path": "daily/long-short-info/PF_AVAXUSD.json",
+"bytes": 50018,
+"sha256": "8a3460d07fc923ce76d361fd003e1b6b9c2ad600406a3a995cdf4104848c73a6"
+},
+{
+"path": "daily/long-short-info/PF_AXSUSD.json",
+"bytes": 48873,
+"sha256": "476d15674d2c962760048da85c0c7ad4b17aa24d0a012b1b4dca0fa037b0cae6"
+},
+{
+"path": "daily/long-short-info/PF_BCHUSD.json",
+"bytes": 48989,
+"sha256": "79b836759a2db80909dab083da72295d81fd8bb41e9598dc50e9758c8b4bb4f5"
+},
+{
+"path": "daily/long-short-info/PF_BIOUSD.json",
+"bytes": 24218,
+"sha256": "f67e224b8bdecfd9e000f50315171cb2bf789e803e8f639100754e1cb3abd25a"
+},
+{
+"path": "daily/long-short-info/PF_BNBUSD.json",
+"bytes": 42440,
+"sha256": "2c06cae7be8da12da99a959d8333153f1a1ee71d5050770e3be4b24a5a87e150"
+},
+{
+"path": "daily/long-short-info/PF_BOMEUSD.json",
+"bytes": 35717,
+"sha256": "f9e5c5a19bd7c9f86201f52dfd14bdae6a6fef9495e6a5bacfe429f0d3086832"
+},
+{
+"path": "daily/long-short-info/PF_BONKUSD.json",
+"bytes": 41180,
+"sha256": "ab86012a67560f808e25d386b2e750e2620f74e397bb96a0ba9a48be4d85d618"
+},
+{
+"path": "daily/long-short-info/PF_BRETTUSD.json",
+"bytes": 33565,
+"sha256": "c591b8817b9bf1f89427f27f093ffc6dd61deb0af57d3efce9f80b0b8d4a9795"
+},
+{
+"path": "daily/long-short-info/PF_CAKEUSD.json",
+"bytes": 27208,
+"sha256": "03fc9ae9e5b2f96558e41cc882d9f8e9fe1ab641457f967bbd0a04f4d0d3b409"
+},
+{
+"path": "daily/long-short-info/PF_CATIUSD.json",
+"bytes": 27768,
+"sha256": "02db3d0e0594a733e39a8fbe3a930344bc9bc613d58f2c9cab3b500e848b0e77"
+},
+{
+"path": "daily/long-short-info/PF_CFXUSD.json",
+"bytes": 45578,
+"sha256": "bd56bb5fcad2f6c549a25d9061c3244f565e59bbdf670fff06ac481b47f0c159"
+},
+{
+"path": "daily/long-short-info/PF_CHILLGUYUSD.json",
+"bytes": 24521,
+"sha256": "defd01979fb1a2d4513a9d3904931bc2d13a065fe78912fa302b29a44de4b008"
+},
+{
+"path": "daily/long-short-info/PF_COMPUSD.json",
+"bytes": 48704,
+"sha256": "b8cc1e993b1b1b364fa141fde59ef61f3d0e2f492bb9a4b0cfef53967449a267"
+},
+{
+"path": "daily/long-short-info/PF_CRVUSD.json",
+"bytes": 49310,
+"sha256": "88c35e9e9652c3563b4cddb3d6ba0cf7a6b2dac1ca372c72ea7a6efbeb8b784f"
+},
+{
+"path": "daily/long-short-info/PF_DASHUSD.json",
+"bytes": 48634,
+"sha256": "51ef2eb6b858165eaa5a9a6d1ca8629d51eb260a8b9af396f209fec8970ee46f"
+},
+{
+"path": "daily/long-short-info/PF_DOGEUSD.json",
+"bytes": 50549,
+"sha256": "588908494807273e4081bf1b64a0c917e2e1925605f321862f23c2784225a944"
+},
+{
+"path": "daily/long-short-info/PF_DOTUSD.json",
+"bytes": 49958,
+"sha256": "580b45a8f9d632d96210f54817a26ece4306134de2b632985857d27ea9785a24"
+},
+{
+"path": "daily/long-short-info/PF_DYDXUSD.json",
+"bytes": 48891,
+"sha256": "2180e0d7d1e2bee180898d848e7ae1ac35a6a4d69a4ee42b1c737679da9598ec"
+},
+{
+"path": "daily/long-short-info/PF_EIGENUSD.json",
+"bytes": 28876,
+"sha256": "8e797dc6e80d58b1bd5539799b01d8d95d8d562a5d30be0ae6f4591e24e68882"
+},
+{
+"path": "daily/long-short-info/PF_ENAUSD.json",
+"bytes": 36020,
+"sha256": "c6386b7aef045ea05f1ded470ad18452af4cb952944ee34db771afa5c7dd7841"
+},
+{
+"path": "daily/long-short-info/PF_ENSUSD.json",
+"bytes": 48564,
+"sha256": "f955b96a29c398d79a7d945602cff43635a41e4d78a48d5ef5431e56a63574ec"
+},
+{
+"path": "daily/long-short-info/PF_ETCUSD.json",
+"bytes": 48791,
+"sha256": "998917bbee5ada2d46c8150d37b8de3adced926c8a69fa95694f086b4eb56804"
+},
+{
+"path": "daily/long-short-info/PF_ETHFIUSD.json",
+"bytes": 34697,
+"sha256": "aa7e63d53a436624d6ee66801f62d408ef9c2bd116cbbdfa314a0c06f551ea4e"
+},
+{
+"path": "daily/long-short-info/PF_ETHUSD.json",
+"bytes": 51874,
+"sha256": "23524ba3c35a2854c8320f70a981005eb4020679ae5650b36927647649b96cfc"
+},
+{
+"path": "daily/long-short-info/PF_FARTCOINUSD.json",
+"bytes": 25171,
+"sha256": "5cd0929ba705441fa4752ee990f41a996bce1c43420d4f181681f4da53ccfa7d"
+},
+{
+"path": "daily/long-short-info/PF_FETUSD.json",
+"bytes": 49180,
+"sha256": "25069fe296e229d27c2efc21c7c4a921a90b10e5bb3c975d87a7f8c060ef18e0"
+},
+{
+"path": "daily/long-short-info/PF_FILUSD.json",
+"bytes": 49215,
+"sha256": "29c3cb7f1f28dc0e0ec92c77e6ca2189ba6f01fbc9920469928c63a2d80c3a34"
+},
+{
+"path": "daily/long-short-info/PF_FLOKIUSD.json",
+"bytes": 34898,
+"sha256": "ee261ea58c54de31c0aad79c583acdff63f579b6a5eebc9c6a6cf12c8eb8548d"
+},
+{
+"path": "daily/long-short-info/PF_GALAUSD.json",
+"bytes": 48902,
+"sha256": "c5e380caaf93a10471b39b984e0895f9acaf178dc5a18dd5da374bf91d897df3"
+},
+{
+"path": "daily/long-short-info/PF_GOATUSD.json",
+"bytes": 28448,
+"sha256": "2593e20502bf7a4c9c505342ec2fcc194e825c0b8c336d3ef3b9b1d4ac885f3d"
+},
+{
+"path": "daily/long-short-info/PF_GRASSUSD.json",
+"bytes": 27385,
+"sha256": "60ce7e58d074274ee51849716b3caea0b39597c3dfbad524900f5b2ce9e59210"
+},
+{
+"path": "daily/long-short-info/PF_HBARUSD.json",
+"bytes": 33860,
+"sha256": "13fb942ea9fa0528b977c8027fbd3085c5c366d150f09ad5ff3628e4431085d3"
+},
+{
+"path": "daily/long-short-info/PF_HYPEUSD.json",
+"bytes": 25366,
+"sha256": "a18f1e569b4d2a2b4867bb2fe9a3ba21cd9b0f04f61352096f1bc4fbbcbfd760"
+},
+{
+"path": "daily/long-short-info/PF_ICPUSD.json",
+"bytes": 48824,
+"sha256": "c323edb195794c1076c6a62afe865e53ff5eee295ab98a26f1f92589e4bb13a3"
+},
+{
+"path": "daily/long-short-info/PF_IMXUSD.json",
+"bytes": 48620,
+"sha256": "ef51b84fb5e091f365094621d7bb24036074a166e5a295e4d077e9f9e61deed4"
+},
+{
+"path": "daily/long-short-info/PF_INJUSD.json",
+"bytes": 49535,
+"sha256": "75bacbfee586303d0428ba8dda965b06b4cc83d110eca13d09976a5653ea215b"
+},
+{
+"path": "daily/long-short-info/PF_JTOUSD.json",
+"bytes": 40641,
+"sha256": "0c251716e22ce498ff99a3fc2fc941f0f87bd9d59f757def16b8b29ba4aac483"
+},
+{
+"path": "daily/long-short-info/PF_JUPUSD.json",
+"bytes": 39091,
+"sha256": "2a13ba1f7a872f97bca6a99eb40cb8df523b98d39b0588798bbe5aa36a796275"
+},
+{
+"path": "daily/long-short-info/PF_KAITOUSD.json",
+"bytes": 22549,
+"sha256": "9cba45e01902dd73b70139124a5b5700d4b8bfe8b82c5c3c310fa5eaec74f711"
+},
+{
+"path": "daily/long-short-info/PF_KASUSD.json",
+"bytes": 40558,
+"sha256": "6c50f2f190cecb460e1111c12069577fa0ed80c34ac4ca317f6d63237274807d"
+},
+{
+"path": "daily/long-short-info/PF_LDOUSD.json",
+"bytes": 48783,
+"sha256": "10165e3282b200b9ccadcf57a1f0e614a88a9cbfb8575f9f83bf8ab991de37bb"
+},
+{
+"path": "daily/long-short-info/PF_LINKUSD.json",
+"bytes": 50129,
+"sha256": "656dc29c3a4af7a522ba5bde0cb1321ed1ef2c382bb55b973c206e6a7573da50"
+},
+{
+"path": "daily/long-short-info/PF_LTCUSD.json",
+"bytes": 49938,
+"sha256": "7e73437a89a3482e5c29548f980766aa52a2606a9ad16c036bd9171baae3787f"
+},
+{
+"path": "daily/long-short-info/PF_MELANIAUSD.json",
+"bytes": 24922,
+"sha256": "1ce382d61e166854feb4c4c60f8ca4c975e105150c5ffc057086a98c56c0c507"
+},
+{
+"path": "daily/long-short-info/PF_MEWUSD.json",
+"bytes": 33472,
+"sha256": "5979574a32dec61afaea9db58c9dd88aa3e59412788f507c4de3b9ffc8e2e4ce"
+},
+{
+"path": "daily/long-short-info/PF_MNTUSD.json",
+"bytes": 31355,
+"sha256": "992625030d54edaae019296ef3f63fde9d232a0e68ae08e4d91cf84602b98de2"
+},
+{
+"path": "daily/long-short-info/PF_MONUSD.json",
+"bytes": 11300,
+"sha256": "049c2076e9d456a27034774885b0cbab76d57ce9d1b9bb329d71c14a562efdf1"
+},
+{
+"path": "daily/long-short-info/PF_MOODENGUSD.json",
+"bytes": 28159,
+"sha256": "3575653d6809323143f968baccc7af039dc71072703834db67d996a2fe6d902a"
+},
+{
+"path": "daily/long-short-info/PF_MORPHOUSD.json",
+"bytes": 26925,
+"sha256": "631a81d973cd2e8ffbb380378d65c8c74ae604c80a662861398e6796d948d380"
+},
+{
+"path": "daily/long-short-info/PF_NEARUSD.json",
+"bytes": 49595,
+"sha256": "22e2c446b5dcb2cdc61bbffc2bf989a91e430bd6a3f6b0c406ed4858b095a230"
+},
+{
+"path": "daily/long-short-info/PF_NEIROUSD.json",
+"bytes": 28862,
+"sha256": "ece3aaf121d7bf86acde6f19562ffe469e01670da4a533d03705597ab8273749"
+},
+{
+"path": "daily/long-short-info/PF_NOTUSD.json",
+"bytes": 32446,
+"sha256": "31b2da107523518be10907a22b391232c6b4ecdbff318e116d50f5840e023406"
+},
+{
+"path": "daily/long-short-info/PF_ONDOUSD.json",
+"bytes": 36845,
+"sha256": "012f39181fbae9f949d8e6e3c40c2d26f1d2df47c29809c0d907a42a5be8d18c"
+},
+{
+"path": "daily/long-short-info/PF_OPUSD.json",
+"bytes": 48941,
+"sha256": "1237f57d57d3051415ddad21b988e3d096d214eb671be7127cee7e615d131e96"
+},
+{
+"path": "daily/long-short-info/PF_ORDIUSD.json",
+"bytes": 39343,
+"sha256": "6d88d48042317dcbdadb53e5b7dd15d504b968eeae89204d76e41923332a5876"
+},
+{
+"path": "daily/long-short-info/PF_PAXGUSD.json",
+"bytes": 45845,
+"sha256": "80055c15b21dc0cf6b8b846a51411e44c86916e02c8f21f53658e2d7b3717960"
+},
+{
+"path": "daily/long-short-info/PF_PENDLEUSD.json",
+"bytes": 34236,
+"sha256": "bc5354d77675143b4c55c2b8c78c81f3a50a2a5a4bbcfef39699f2ec8bc3e356"
+},
+{
+"path": "daily/long-short-info/PF_PENGUUSD.json",
+"bytes": 26231,
+"sha256": "3aa28f6832da644b6a1d95d7018a0274145a1ae3c485562668fc01dcab9c2f4c"
+},
+{
+"path": "daily/long-short-info/PF_PEPEUSD.json",
+"bytes": 49834,
+"sha256": "8ab402c9bf0ceab6376efced85fb15ca2620fd95845cefbff16005b95a6dcaea"
+},
+{
+"path": "daily/long-short-info/PF_POLUSD.json",
+"bytes": 29853,
+"sha256": "40626e7b769c3c3bf59c0cdc25553f7a5ba798c1ba979688a7cf9e001dd81f34"
+},
+{
+"path": "daily/long-short-info/PF_PONSUSD.json",
+"bytes": 398,
+"sha256": "d2c43873536738637a8dcda024c60c80ec45ae6a4a9e4fcd20c5c1e4e331dacd"
+},
+{
+"path": "daily/long-short-info/PF_POPCATUSD.json",
+"bytes": 33833,
+"sha256": "6050b42b08e28deb004698d1e6966dd06f64647f872e841e8fcba6b9a4ea1a12"
+},
+{
+"path": "daily/long-short-info/PF_PUMPUSD.json",
+"bytes": 17982,
+"sha256": "b2949a4bafd3e576000a994fa87f41b56e5e677f2fcd6e409f0370e608e4d350"
+},
+{
+"path": "daily/long-short-info/PF_PYTHUSD.json",
+"bytes": 41637,
+"sha256": "50d901997bf70fadf146e40705fde41c7fe956b66d8201d85ea08fb226be3689"
+},
+{
+"path": "daily/long-short-info/PF_RENDERUSD.json",
+"bytes": 32219,
+"sha256": "5ef366c91933dd472608a54be1a50850132f691c0f8f7f6af090203b7d31cd82"
+},
+{
+"path": "daily/long-short-info/PF_RSRUSD.json",
+"bytes": 29423,
+"sha256": "324e2e1412364b2c06f6434df8b66d6c46550545fa5b0cadeba20cc564015608"
+},
+{
+"path": "daily/long-short-info/PF_RUNEUSD.json",
+"bytes": 48879,
+"sha256": "172f095893c2fd5dbbcd0b1aa8f3894b23c72792e8f2961fe80eb75e9cf07d8c"
+},
+{
+"path": "daily/long-short-info/PF_SAGAUSD.json",
+"bytes": 35906,
+"sha256": "c418eca982f98d184c021f1386f769e2c6849c13584341494c0da38c13c8d540"
+},
+{
+"path": "daily/long-short-info/PF_SANDUSD.json",
+"bytes": 48750,
+"sha256": "686430dd965cc75059f23ef41d6c870ca45b8654379b6a33382a02dfb25ff6c1"
+},
+{
+"path": "daily/long-short-info/PF_SEIUSD.json",
+"bytes": 37646,
+"sha256": "703ef94189c5c4bd37ca9fd73c71de52c9ca7a28f89d6f9b46b3602e327f2ff1"
+},
+{
+"path": "daily/long-short-info/PF_SHIBUSD.json",
+"bytes": 49179,
+"sha256": "602b11a398740fc0a77ee514c50840c6e40ebd35fa4056e30f9c048cd121af25"
+},
+{
+"path": "daily/long-short-info/PF_SNXUSD.json",
+"bytes": 48730,
+"sha256": "426dc29de041f01b64094ab6d4cb2612295823eb73cf9eacf47238f92a72b24d"
+},
+{
+"path": "daily/long-short-info/PF_SOLUSD.json",
+"bytes": 51694,
+"sha256": "5cdb074eebfd19a5bf2305b18c8339fa7125fc67a7eef7e61f58fda031de9f50"
+},
+{
+"path": "daily/long-short-info/PF_SPXUSD.json",
+"bytes": 26151,
+"sha256": "22a0205b74382fc4dcf0276b695d17cb1d10133877c0dfd8a383a10b0206fe0f"
+},
+{
+"path": "daily/long-short-info/PF_STRKUSD.json",
+"bytes": 38244,
+"sha256": "3c3604b06779fe6fa5c298c911ceadd47577598e83468a01485f03b7d7ce03e2"
+},
+{
+"path": "daily/long-short-info/PF_STXUSD.json",
+"bytes": 48689,
+"sha256": "ad5f3808eca4b4381090ddee51ba8c0da2c6ef99b12a4d868fb7c74b74504f4f"
+},
+{
+"path": "daily/long-short-info/PF_SUIUSD.json",
+"bytes": 49889,
+"sha256": "5814cd2f7153c757bb48980921973b3b66333fd144885b5d6cb1a6c735fc47e4"
+},
+{
+"path": "daily/long-short-info/PF_SUPERUSD.json",
+"bytes": 35442,
+"sha256": "3a727c8ee928fe1ca4e8d2d67001edf4e8707cf887200feb69e8167107ee3b35"
+},
+{
+"path": "daily/long-short-info/PF_SUSHIUSD.json",
+"bytes": 48846,
+"sha256": "3f99127c499e2d457eb0638b0880a27095106c1c7cce07eaef8f2f5ec63ade69"
+},
+{
+"path": "daily/long-short-info/PF_SYRUPUSD.json",
+"bytes": 19588,
+"sha256": "356ef04726739b24a5b921c569733411841d2e73c8750a927594cfae59bbb94f"
+},
+{
+"path": "daily/long-short-info/PF_TAOUSD.json",
+"bytes": 33826,
+"sha256": "5927474a703d6e406126f8f332eaee8bd40b8c17d0a21b45d20e5432e875a5bc"
+},
+{
+"path": "daily/long-short-info/PF_TIAUSD.json",
+"bytes": 41955,
+"sha256": "89e9aa43e37b469e33d319dec7cf16387eb4de64a97c0e848e9ace9637a51a96"
+},
+{
+"path": "daily/long-short-info/PF_TRBUSD.json",
+"bytes": 33047,
+"sha256": "aa0ef2781f71eba2044168ac21a0eb88afa2d86b8a0a80f40db43f85d6e31810"
+},
+{
+"path": "daily/long-short-info/PF_TRUMPUSD.json",
+"bytes": 25393,
+"sha256": "b5ec1aad812226e04b5a7b5a9fec83c26f4c59d01945f715c7b1d0fe9fac06f0"
+},
+{
+"path": "daily/long-short-info/PF_TRXUSD.json",
+"bytes": 49157,
+"sha256": "14c4ac862f3c9f21c3cde193ea9b69fdcd3ec3b487fb2a211dcc4de1ac41985e"
+},
+{
+"path": "daily/long-short-info/PF_TURBOUSD.json",
+"bytes": 34014,
+"sha256": "21ae252f7a27d169fb83e3b1e98f63581d4aedc39c3d313ce468a6cd7ca89c57"
+},
+{
+"path": "daily/long-short-info/PF_UNIUSD.json",
+"bytes": 49518,
+"sha256": "dd8755a2e6b0deed2ee16982dc83a77a83f092cfd8644d3206fd8c6859b3766f"
+},
+{
+"path": "daily/long-short-info/PF_VIRTUALUSD.json",
+"bytes": 24926,
+"sha256": "93cba1e5d159e4691bc5a9dd8b51fcc05604458a3cfc8d2d3eb6b2d285f21180"
+},
+{
+"path": "daily/long-short-info/PF_WIFUSD.json",
+"bytes": 40453,
+"sha256": "ba7d468f70c6c8022edf2c87fa9fdf46bc124af62d26f46eb62cacb8e0e38164"
+},
+{
+"path": "daily/long-short-info/PF_WLDUSD.json",
+"bytes": 46598,
+"sha256": "9069262146833ce88f5c29f8edea80fa5ea739adeac40622b651e36d43bcfb79"
+},
+{
+"path": "daily/long-short-info/PF_WLFIUSD.json",
+"bytes": 15943,
+"sha256": "ddea6b712212bcb3033482bc99b19483d0a4ac1bd20d89ed3751d537599df963"
+},
+{
+"path": "daily/long-short-info/PF_WUSD.json",
+"bytes": 36388,
+"sha256": "dacefb911bbafc9e2d0fc85d4ea6698df43b2d96908fc7a0d65f859b9071098c"
+},
+{
+"path": "daily/long-short-info/PF_XBTUSD.json",
+"bytes": 52703,
+"sha256": "8e8530eabd30ee680f879eb1e0505257a59921e68825afb8ce6ee02f1f1fbbda"
+},
+{
+"path": "daily/long-short-info/PF_XLMUSD.json",
+"bytes": 49334,
+"sha256": "93ff155d10e46c6f3257bdb1fb5f37a56568801904a1b56c7bc9ebe2ceabbb0f"
+},
+{
+"path": "daily/long-short-info/PF_XMRUSD.json",
+"bytes": 49411,
+"sha256": "7799231e4099988c780e92d05a356a4ca55b5ed2ef62aec3be50c7a25f0deb9b"
+},
+{
+"path": "daily/long-short-info/PF_XPLUSD.json",
+"bytes": 14764,
+"sha256": "63d9a00fc337a11d5dd51a657bdcb1b4e8080f48fb717e711d23fe70911ef2fc"
+},
+{
+"path": "daily/long-short-info/PF_XRPUSD.json",
+"bytes": 50927,
+"sha256": "702ac424cfc45bc5cf3f479037e54bc3bd6f2b8a648db03489072cfa558fb774"
+},
+{
+"path": "daily/long-short-info/PF_ZECUSD.json",
+"bytes": 49216,
+"sha256": "4114d74ebdd949b8fb70141556ed0eea159ce387664573e83096daf1f0a52779"
+},
+{
+"path": "daily/long-short-info/PF_ZENUSD.json",
+"bytes": 26499,
+"sha256": "e9722c3e0fb96354385fda1deaae295c34a6f46888b7f71c7beec423683e078b"
+},
+{
+"path": "daily/long-short-info/PF_ZKUSD.json",
+"bytes": 31612,
+"sha256": "42d90dc627689f133f29a284804fe426ad930f896e03fb9056cd416e29299900"
+},
+{
+"path": "daily/long-short-info/PF_ZROUSD.json",
+"bytes": 33394,
+"sha256": "e58f3e97c7af37e11244cf17cfc1a763d6df886507b4630e1c6949c138be61bb"
+},
+{
+"path": "daily/long-short-ratio/PF_AAVEUSD.json",
+"bytes": 22031,
+"sha256": "49e668eb0aa36f80cc5b7e07762a05983dd9b5fb278373cc9c0f48673fd7471d"
+},
+{
+"path": "daily/long-short-ratio/PF_ADAUSD.json",
+"bytes": 22030,
+"sha256": "68ef59bf349e0c9cf5a3e605827ddc59621afbb6133e50f4c7b9767c1c087ed3"
+},
+{
+"path": "daily/long-short-ratio/PF_ALGOUSD.json",
+"bytes": 22031,
+"sha256": "587722466e4329c6b5b1febe9db8d5051da0a0a97bf9a84e4522a80c9e081771"
+},
+{
+"path": "daily/long-short-ratio/PF_APEUSD.json",
+"bytes": 22030,
+"sha256": "defb76d785cdaa6db959efe1227a28f5c0aafdf13d53429da1d256a3e3a14a79"
+},
+{
+"path": "daily/long-short-ratio/PF_APTUSD.json",
+"bytes": 22030,
+"sha256": "27f37d453f8b759a65d55900b78a989989b7a671dbf3ba5a828daee283437ad8"
+},
+{
+"path": "daily/long-short-ratio/PF_ARBUSD.json",
+"bytes": 22030,
+"sha256": "aada6fab6e4e6e0f88881363581a02b64d0d2760b800a769311aeaf07936bfd4"
+},
+{
+"path": "daily/long-short-ratio/PF_ASTERUSD.json",
+"bytes": 6750,
+"sha256": "1fef49e702c18874cd51e991ef6dbc277a4e64aeeb87ec4dbd60c1a8d191dbc8"
+},
+{
+"path": "daily/long-short-ratio/PF_ATOMUSD.json",
+"bytes": 22031,
+"sha256": "3916867c20d156ccd3dc7fe0397505eecb24656b1f09269809a5c6d928cfa03f"
+},
+{
+"path": "daily/long-short-ratio/PF_AVAXUSD.json",
+"bytes": 22031,
+"sha256": "54030ec83d5dbfb97cd75f78c45ca6e1311081ca724db6bb0b0ff95ba4c08c7e"
+},
+{
+"path": "daily/long-short-ratio/PF_AXSUSD.json",
+"bytes": 22030,
+"sha256": "a35f280ed9cb4317cf36c8bc37af3ffd5b00c6a4f6ede005e5569695bd07a36a"
+},
+{
+"path": "daily/long-short-ratio/PF_BCHUSD.json",
+"bytes": 22030,
+"sha256": "5df3b0d5017b6a7d90766693f39ee830fdc20bf099a21e07c46a788c9db9c0e2"
+},
+{
+"path": "daily/long-short-ratio/PF_BIOUSD.json",
+"bytes": 11086,
+"sha256": "0bc878e5e4a4e56caca764744732677520bce41dd039f3550e01fdbcf2910b23"
+},
+{
+"path": "daily/long-short-ratio/PF_BNBUSD.json",
+"bytes": 18880,
+"sha256": "4cc820febdc75ea44a3eeadbbe5832e83ab3e3dbb3d8092a7227c3d2c6adb5b0"
+},
+{
+"path": "daily/long-short-ratio/PF_BOMEUSD.json",
+"bytes": 16109,
+"sha256": "ed03e1bf35552a62b61f130980b8d7fee64ab9be24be7bea5cb175788fba7706"
+},
+{
+"path": "daily/long-short-ratio/PF_BONKUSD.json",
+"bytes": 18359,
+"sha256": "687ec7c64d6545a80a3cf6347c1bbca031dbb3495f7b13391cbe600b1fdc1988"
+},
+{
+"path": "daily/long-short-ratio/PF_BRETTUSD.json",
+"bytes": 15120,
+"sha256": "d0d21b85e9d4f420ef33495f5da8a6e612550164a5e9b08a3daf09d2506f1230"
+},
+{
+"path": "daily/long-short-ratio/PF_CAKEUSD.json",
+"bytes": 12347,
+"sha256": "57a46f0f01e6a824319756c7e0851f0c41ff24fb87d85312820d7c82bc616234"
+},
+{
+"path": "daily/long-short-ratio/PF_CATIUSD.json",
+"bytes": 12977,
+"sha256": "2d0ab1e67417f4a8f1f4e2f1d2815dd1ab38ee1cafeebc76035a566ee2c44d76"
+},
+{
+"path": "daily/long-short-ratio/PF_CFXUSD.json",
+"bytes": 20734,
+"sha256": "5258222c08d92fd356d4366cd3106cadc71ea22d951c3e4d562ff0d4786ddf74"
+},
+{
+"path": "daily/long-short-ratio/PF_CHILLGUYUSD.json",
+"bytes": 11325,
+"sha256": "0306eb649271b444bb0d727a5535ee92454a3336b913d2608046bbfb90f43aa8"
+},
+{
+"path": "daily/long-short-ratio/PF_COMPUSD.json",
+"bytes": 22031,
+"sha256": "1a2b6b64d511467c81069e09434baee526f657242fd549e9552a412f2afddb7b"
+},
+{
+"path": "daily/long-short-ratio/PF_CRVUSD.json",
+"bytes": 22030,
+"sha256": "3f7977b07a376ad0b8f475b97f0cbd8d21d993d576b4082635c66b90e388b393"
+},
+{
+"path": "daily/long-short-ratio/PF_DASHUSD.json",
+"bytes": 22031,
+"sha256": "6590de0087d263c93452d981f6a831108488fb738e1b0e314160fb9f84f66cc7"
+},
+{
+"path": "daily/long-short-ratio/PF_DOGEUSD.json",
+"bytes": 22031,
+"sha256": "74d51992fbcbdf7479f6524ab9865b86c0531b78bd8ddaccc34957a9e44c7742"
+},
+{
+"path": "daily/long-short-ratio/PF_DOTUSD.json",
+"bytes": 22030,
+"sha256": "f7c40a3a268591beedd03a4fe9e459974e83bb39210f4440452343266dc5401f"
+},
+{
+"path": "daily/long-short-ratio/PF_DYDXUSD.json",
+"bytes": 22031,
+"sha256": "10c67a8e09bb2d401f041d111bd127e34b331a26531f48ef40fed2bf799d471c"
+},
+{
+"path": "daily/long-short-ratio/PF_EIGENUSD.json",
+"bytes": 13086,
+"sha256": "ddf54a64696c353ceadd79e8af84afbcb3bea94a0e550b06aece83af700fff98"
+},
+{
+"path": "daily/long-short-ratio/PF_ENAUSD.json",
+"bytes": 16108,
+"sha256": "6988206ec40c4f9b40c9e8b9459cb19082ba9af0cff6f2b9a023941862e4cede"
+},
+{
+"path": "daily/long-short-ratio/PF_ENSUSD.json",
+"bytes": 22030,
+"sha256": "412e5c6e7549a47b224abad213c447d37fcd2d0ae9b8f78bd57b8cfc0f86a00a"
+},
+{
+"path": "daily/long-short-ratio/PF_ETCUSD.json",
+"bytes": 22030,
+"sha256": "834fb9a1c5ff44c87885eb98f39b53e640562fd4837e115ef00ae1162bf6ca44"
+},
+{
+"path": "daily/long-short-ratio/PF_ETHFIUSD.json",
+"bytes": 15822,
+"sha256": "b895222e38c081bc440d30ea44a3f4c8e7010358483bbde1ebbfc5a24becae05"
+},
+{
+"path": "daily/long-short-ratio/PF_ETHUSD.json",
+"bytes": 22030,
+"sha256": "1a5f36b146b0f1c1de7064614d560ffeda8399a2975b7523f75a2295b6ddbc31"
+},
+{
+"path": "daily/long-short-ratio/PF_FARTCOINUSD.json",
+"bytes": 11235,
+"sha256": "9acf2fca4d38917e08db1a0d199bc54bfddd071a34699ccdbca02fa1841c7be9"
+},
+{
+"path": "daily/long-short-ratio/PF_FETUSD.json",
+"bytes": 22030,
+"sha256": "f9355bde6b31b0502f4a345e18b5f43620e276836cf02f143d807859591c7ab9"
+},
+{
+"path": "daily/long-short-ratio/PF_FILUSD.json",
+"bytes": 22030,
+"sha256": "19bf8299111aeb9610354d97aadf09b7da22b37ebac5e408a3d488d5b1649a46"
+},
+{
+"path": "daily/long-short-ratio/PF_FLOKIUSD.json",
+"bytes": 15732,
+"sha256": "233f07609eaf722096471bfcc01183136e6b52e2d7ae6c7ac6ece10625c212a4"
+},
+{
+"path": "daily/long-short-ratio/PF_GALAUSD.json",
+"bytes": 22031,
+"sha256": "a38c138e162a47805a1221badc5d0850f309e87d7a1affa25d41419198386453"
+},
+{
+"path": "daily/long-short-ratio/PF_GOATUSD.json",
+"bytes": 12815,
+"sha256": "ab41af77c19f10b7c5ac784183c629070125d9e5d681b40af0a27cd197625f3e"
+},
+{
+"path": "daily/long-short-ratio/PF_GRASSUSD.json",
+"bytes": 12438,
+"sha256": "7efb4addea5ad76f40ca67ba66d89ef648f176bb7b5c897c06d1ff273b8818bb"
+},
+{
+"path": "daily/long-short-ratio/PF_HBARUSD.json",
+"bytes": 14993,
+"sha256": "d6bcb2094115ed2c1039533513be178665d94b64e940a04b2e783112b1eaa8a9"
+},
+{
+"path": "daily/long-short-ratio/PF_HYPEUSD.json",
+"bytes": 11159,
+"sha256": "e2fdedc6a38cc0236286e19535548d8141482277aeae5250deb15a710a28fa8c"
+},
+{
+"path": "daily/long-short-ratio/PF_ICPUSD.json",
+"bytes": 22030,
+"sha256": "ef699503523e274460c39ffbab1cf3b63bc59151c936405e028920e683020eea"
+},
+{
+"path": "daily/long-short-ratio/PF_IMXUSD.json",
+"bytes": 22030,
+"sha256": "bd0c8f30b54ac76a38a7116068961bd81c973e722f16fcb794180e7d227a8d78"
+},
+{
+"path": "daily/long-short-ratio/PF_INJUSD.json",
+"bytes": 22030,
+"sha256": "a34311b8f714c110f6ba02e839ba448210233b1c5652a9bd44e5fe0c39662c24"
+},
+{
+"path": "daily/long-short-ratio/PF_JTOUSD.json",
+"bytes": 18358,
+"sha256": "e711ece4c370be963448b0f71253989cf8fb4a467dff5e58a30709e310ebfe08"
+},
+{
+"path": "daily/long-short-ratio/PF_JUPUSD.json",
+"bytes": 17602,
+"sha256": "53ce33923a367b8fda07f1f1ecd993f68fb4c622d5781abfdcb5280390e2c49e"
+},
+{
+"path": "daily/long-short-ratio/PF_KAITOUSD.json",
+"bytes": 10332,
+"sha256": "82dc08f53ae12c9285ab395641a676fd9b8ac106a8da91ca60db7598e3ea5cff"
+},
+{
+"path": "daily/long-short-ratio/PF_KASUSD.json",
+"bytes": 17980,
+"sha256": "7592e5ee767fb213b0a8191d8cbec652855d30a48ce38591d0227bca49797f4e"
+},
+{
+"path": "daily/long-short-ratio/PF_LDOUSD.json",
+"bytes": 22030,
+"sha256": "3b5192221ddafafaed277698feb1349298b2b04c502cd0c5ee7ab4621c517ba5"
+},
+{
+"path": "daily/long-short-ratio/PF_LINKUSD.json",
+"bytes": 22031,
+"sha256": "515bfbba4ca739a134d2fa18cd974212385d5bbd015faa1dffcd50847fc7c3bd"
+},
+{
+"path": "daily/long-short-ratio/PF_LTCUSD.json",
+"bytes": 22030,
+"sha256": "2ae1a9d2ad6a60a436283a48ca81c1307cb2e76d943222fdc3191aad81732ac5"
+},
+{
+"path": "daily/long-short-ratio/PF_MELANIAUSD.json",
+"bytes": 11234,
+"sha256": "27cf4d0045fadf03811ef28c4915a87c4d10fcbaa525a7f5ede0f295c3749589"
+},
+{
+"path": "daily/long-short-ratio/PF_MEWUSD.json",
+"bytes": 15118,
+"sha256": "164ab3fc38752edde4f6b3d043497ad5fc434eecae7c402ee3a6c5d8660851af"
+},
+{
+"path": "daily/long-short-ratio/PF_MNTUSD.json",
+"bytes": 14632,
+"sha256": "cc830dd1a04068912820a83c6a4678596457b1b5869c691e839414a7c295cb68"
+},
+{
+"path": "daily/long-short-ratio/PF_MONUSD.json",
+"bytes": 5182,
+"sha256": "dc63809e16a57fb7c1d1934a643d6bb410fa5c26eff257d0271fb3213500b885"
+},
+{
+"path": "daily/long-short-ratio/PF_MOODENGUSD.json",
+"bytes": 12692,
+"sha256": "49705058170d45dd8da37bf95e08bd4cfa5e8467f09a160cce8df05f38062804"
+},
+{
+"path": "daily/long-short-ratio/PF_MORPHOUSD.json",
+"bytes": 12223,
+"sha256": "a274e1bd8a6eddb75c98c43410b78c529c8dd658847ac870ef768479c4f3ee77"
+},
+{
+"path": "daily/long-short-ratio/PF_NEARUSD.json",
+"bytes": 22031,
+"sha256": "ceaa9e3f90ecb8c697c5d67419f83f56718bee4e6677d336008829ccd0446578"
+},
+{
+"path": "daily/long-short-ratio/PF_NEIROUSD.json",
+"bytes": 13086,
+"sha256": "2e3a04b38ac79f82848ec5af59e834906ff9f693c09716ed19ca3bbf89c194c6"
+},
+{
+"path": "daily/long-short-ratio/PF_NOTUSD.json",
+"bytes": 14740,
+"sha256": "2c902d5604801275539d34b6ec83681b4abbb4561fad8ea69ba0adf000865424"
+},
+{
+"path": "daily/long-short-ratio/PF_ONDOUSD.json",
+"bytes": 16343,
+"sha256": "b5d6cae1075544962da889244f061becef55a4f37f58bb4cd2a86548956717cf"
+},
+{
+"path": "daily/long-short-ratio/PF_OPUSD.json",
+"bytes": 22029,
+"sha256": "3e08a40fc8d31a6f58d8b33a39a0aa77b8552925a1dbc44050317b5410f0ace2"
+},
+{
+"path": "daily/long-short-ratio/PF_ORDIUSD.json",
+"bytes": 17747,
+"sha256": "f32b4848c0194350c80506486b773016f7ae68fae9e52c5efccc6e362466a635"
+},
+{
+"path": "daily/long-short-ratio/PF_PAXGUSD.json",
+"bytes": 20645,
+"sha256": "6f137ba56695bc973088120ebcaa1d2e066fd7e5cb0059d6ce70a547485ebeba"
+},
+{
+"path": "daily/long-short-ratio/PF_PENDLEUSD.json",
+"bytes": 15481,
+"sha256": "9fcc24a36c8c3365ac04387bd3563e404834571eedfb803ed45b0296ce15dc91"
+},
+{
+"path": "daily/long-short-ratio/PF_PENGUUSD.json",
+"bytes": 11790,
+"sha256": "d58aecd6e902f832d6103f07a8967677152dca71bbbb0a9ff03fb337c70ef625"
+},
+{
+"path": "daily/long-short-ratio/PF_PEPEUSD.json",
+"bytes": 22031,
+"sha256": "ec9fe895f0eb0b75279841e364babb26245a3167de1cf1a8d374b344764c7c16"
+},
+{
+"path": "daily/long-short-ratio/PF_POLUSD.json",
+"bytes": 13426,
+"sha256": "cac662c9aa8803b8ccdc8ca08d3d9ab90927a26d7f9228f5998c746133c827f1"
+},
+{
+"path": "daily/long-short-ratio/PF_PONSUSD.json",
+"bytes": 197,
+"sha256": "7f1550e23d2ac6710d15904deee5536e0b29a16ba33c8787e6a9229c14fd00ae"
+},
+{
+"path": "daily/long-short-ratio/PF_POPCATUSD.json",
+"bytes": 15121,
+"sha256": "6b79611bb84926025112d3262560b1fb8b9f3cee2c77e3c34df35e693e582f83"
+},
+{
+"path": "daily/long-short-ratio/PF_PUMPUSD.json",
+"bytes": 8081,
+"sha256": "3ef4c08cee7665e2c1c7a5e62bdad3a6373635a6bf70fa479d51e4bc905ec752"
+},
+{
+"path": "daily/long-short-ratio/PF_PYTHUSD.json",
+"bytes": 18755,
+"sha256": "805152e24bacf3d81d01e13a89389095d0822fc99a57cab083d06b14930cfc16"
+},
+{
+"path": "daily/long-short-ratio/PF_RENDERUSD.json",
+"bytes": 14365,
+"sha256": "62c75514edac8b41bb04dfb08392e3bd7c1ecce85df0b18498e05914a84460a4"
+},
+{
+"path": "daily/long-short-ratio/PF_RSRUSD.json",
+"bytes": 13336,
+"sha256": "8e8d3070d547cc7db6de8d4b44f98c84dc99fb5fe235e04c2f8f7d1c6a43318d"
+},
+{
+"path": "daily/long-short-ratio/PF_RUNEUSD.json",
+"bytes": 22031,
+"sha256": "6ecb8389da684ae456ca068a39a807a133c454280574e0701aac0888db4d341f"
+},
+{
+"path": "daily/long-short-ratio/PF_SAGAUSD.json",
+"bytes": 16289,
+"sha256": "aa281d6d1adffc3017f63fdc2515f9248b0ce6d38cd633df94a8babbad2d6cd9"
+},
+{
+"path": "daily/long-short-ratio/PF_SANDUSD.json",
+"bytes": 22031,
+"sha256": "65a3162562316920cf1a10303e40dc0ca49cfe4d60fbd807aef8c2e294c39f8c"
+},
+{
+"path": "daily/long-short-ratio/PF_SEIUSD.json",
+"bytes": 16864,
+"sha256": "3003611be9e568a9f0f5434ff277dd4fa49a87ebab641d7da732e73c4ccd3919"
+},
+{
+"path": "daily/long-short-ratio/PF_SHIBUSD.json",
+"bytes": 22031,
+"sha256": "91341392c6c032db6bd1edeee9d37ec027728717158a231826d104887a038fb8"
+},
+{
+"path": "daily/long-short-ratio/PF_SNXUSD.json",
+"bytes": 22030,
+"sha256": "361aee1c72621bf96d8be7454ee4922573050fcec74760012783c2904470ac59"
+},
+{
+"path": "daily/long-short-ratio/PF_SOLUSD.json",
+"bytes": 22030,
+"sha256": "8ad0609f051c9ffcb2b13ffa6c252af2d0a9b3efeccf0a469808d6c75429f7f4"
+},
+{
+"path": "daily/long-short-ratio/PF_SPXUSD.json",
+"bytes": 11788,
+"sha256": "b5eaa9fe604580f9994b7247d7adb78703b6f4dc46c0171476869f8cf1ed899b"
+},
+{
+"path": "daily/long-short-ratio/PF_STRKUSD.json",
+"bytes": 17243,
+"sha256": "c6bee0ba99cfad929048422597b8fa1e626f3d73e74458a05f252dfb4668f59a"
+},
+{
+"path": "daily/long-short-ratio/PF_STXUSD.json",
+"bytes": 22030,
+"sha256": "4599e2c00fb9ec747c8102905182adb82dbb04752c3678e1887f0c9d48d1d40b"
+},
+{
+"path": "daily/long-short-ratio/PF_SUIUSD.json",
+"bytes": 22030,
+"sha256": "65e8f3de15e82f993b6cc2c6d3d2b7dfd8bdac68eb10e7e2c81b16e49cd34ea4"
+},
+{
+"path": "daily/long-short-ratio/PF_SUPERUSD.json",
+"bytes": 16092,
+"sha256": "586736b31c162ae5d225499fd35c70ccb09f52f161ca5169f95681982b6fabba"
+},
+{
+"path": "daily/long-short-ratio/PF_SUSHIUSD.json",
+"bytes": 22032,
+"sha256": "7676ef9713519281a4b323a2f697292d4d6b4b1cf02520b2f3cbdeea18fe0f7c"
+},
+{
+"path": "daily/long-short-ratio/PF_SYRUPUSD.json",
+"bytes": 9090,
+"sha256": "73744954458624b5f8c998540f072b65c7286d4561773447051b42985ed55ca0"
+},
+{
+"path": "daily/long-short-ratio/PF_TAOUSD.json",
+"bytes": 14938,
+"sha256": "6b3a3967f2046a2f8c7c8607dae4d05e236c495de4e532368fd721eeaded05c4"
+},
+{
+"path": "daily/long-short-ratio/PF_TIAUSD.json",
+"bytes": 18754,
+"sha256": "3b89f2fd5cc9378abb92ac8c21425049ad0ab1aa9206713b62ce13a2eef9b203"
+},
+{
+"path": "daily/long-short-ratio/PF_TRBUSD.json",
+"bytes": 15064,
+"sha256": "a369d86d84025b2be331009b2db7e50ab9398e6049e9e084478f0395ad12d9a8"
+},
+{
+"path": "daily/long-short-ratio/PF_TRUMPUSD.json",
+"bytes": 11268,
+"sha256": "c8bc355fb490132ec2e72cfb0d0c0d8571ad47ef34e44467e70d1eaee1130c11"
+},
+{
+"path": "daily/long-short-ratio/PF_TRXUSD.json",
+"bytes": 22030,
+"sha256": "aac04b442be97d84b71048c114cf5b19b9c8b1f7f93081d36ac426be188271e0"
+},
+{
+"path": "daily/long-short-ratio/PF_TURBOUSD.json",
+"bytes": 15354,
+"sha256": "1ef7f03da19e407fce01e7304aadf0cff4165c65e58cd7bab2bef02062596f35"
+},
+{
+"path": "daily/long-short-ratio/PF_UNIUSD.json",
+"bytes": 22030,
+"sha256": "fd4eedb18e312b7de245135d897ea22c670e832a13878e6280463ad16213b27f"
+},
+{
+"path": "daily/long-short-ratio/PF_VIRTUALUSD.json",
+"bytes": 11234,
+"sha256": "1af508216cf31473dc9e0dc67e8892da1de4557a02fa3a440d930a28f8f0ac73"
+},
+{
+"path": "daily/long-short-ratio/PF_WIFUSD.json",
+"bytes": 17782,
+"sha256": "53d6185827fb2e864dc061450df6cbe20adc413cd57d0ad60e7fc80e0a7dcf81"
+},
+{
+"path": "daily/long-short-ratio/PF_WLDUSD.json",
+"bytes": 20896,
+"sha256": "18a32d463ff22dac652ccc9a14b6761b0620752f896ee6c757e1bbd6cd1e815c"
+},
+{
+"path": "daily/long-short-ratio/PF_WLFIUSD.json",
+"bytes": 7199,
+"sha256": "992ffee676b65add2db8a730e04f86a7695d093bee56155993900171e7d8a301"
+},
+{
+"path": "daily/long-short-ratio/PF_WUSD.json",
+"bytes": 16394,
+"sha256": "2099af250e23eb0e2075ca4d08120441c38664fd6a5ed0a4e75a10c6040b9154"
+},
+{
+"path": "daily/long-short-ratio/PF_XBTUSD.json",
+"bytes": 22030,
+"sha256": "c0c08d0b3afb9ef853418b3608c4b321a46fb634e4bcac2cf310b6e44f769e41"
+},
+{
+"path": "daily/long-short-ratio/PF_XLMUSD.json",
+"bytes": 22030,
+"sha256": "4b177d57d7d785103dc3c487bb83610da13e33a375a035130277aaf670708e1a"
+},
+{
+"path": "daily/long-short-ratio/PF_XMRUSD.json",
+"bytes": 22030,
+"sha256": "71e5099defd5a5140484918b57afc5274e510cae9627cf36da0e2751ebdbc03c"
+},
+{
+"path": "daily/long-short-ratio/PF_XPLUSD.json",
+"bytes": 6748,
+"sha256": "19c7ab3389cff77f90d5d6568a95f4ee3442e80594749ab03201c09e1ebf8036"
+},
+{
+"path": "daily/long-short-ratio/PF_XRPUSD.json",
+"bytes": 22030,
+"sha256": "8501da8533a2c37d347ea7a215edbd1a4f142c1775d227b68b8f91cd3f674bdb"
+},
+{
+"path": "daily/long-short-ratio/PF_ZECUSD.json",
+"bytes": 22030,
+"sha256": "517c1844ddbbd65879c7dc1f41770ad5d7eb5987eea904e03d33fe0904acdaa3"
+},
+{
+"path": "daily/long-short-ratio/PF_ZENUSD.json",
+"bytes": 12058,
+"sha256": "cdd306ad96a21e4b870e49f6e0e251192b9adda8e4ca2a41349f1c23c7bc7754"
+},
+{
+"path": "daily/long-short-ratio/PF_ZKUSD.json",
+"bytes": 14325,
+"sha256": "3d02442c4ef7a5b243cda3b9f1b1d2d7a9687b4ee251a8c7fff65721f5f24e11"
+},
+{
+"path": "daily/long-short-ratio/PF_ZROUSD.json",
+"bytes": 15064,
+"sha256": "e83f97ff40d68cb192cb6d6c53cbee664420e6c5f4126bf014288090435da181"
+},
+{
+"path": "daily/open-interest/PF_AAVEUSD.json",
+"bytes": 70873,
+"sha256": "5d1c2b8d39af7620b82cddf847382cc0bf62cbfdd9e0514f4b9a48721ac58f37"
+},
+{
+"path": "daily/open-interest/PF_ADAUSD.json",
+"bytes": 75822,
+"sha256": "c1523162f319938963e0cfca22fbc13edc10a42285d377a2ef2c8c6a5dc36c34"
+},
+{
+"path": "daily/open-interest/PF_ALGOUSD.json",
+"bytes": 69197,
+"sha256": "ea509e9467460483e4baaf2175d96e916cac9565540161eb052f4535af3d5835"
+},
+{
+"path": "daily/open-interest/PF_APEUSD.json",
+"bytes": 65676,
+"sha256": "31029d9eeebacca597e4ba9f00d1f06a1fb0156b40e275e326c59cbcb3e29aeb"
+},
+{
+"path": "daily/open-interest/PF_APTUSD.json",
+"bytes": 70340,
+"sha256": "c87ba5f647078295a37a05bd38312210d8ca4942489f34ea083ebdf789e8b4d0"
+},
+{
+"path": "daily/open-interest/PF_ARBUSD.json",
+"bytes": 67337,
+"sha256": "392477ee54c1295218629bdcd69e0ed5843e3ae333bacc2f2efd0d2df7cdc859"
+},
+{
+"path": "daily/open-interest/PF_ASTERUSD.json",
+"bytes": 17508,
+"sha256": "1850eefa688eb1f568bde3f80e57ae9b01f435a695c47875f66ee1e84cd242bb"
+},
+{
+"path": "daily/open-interest/PF_ATOMUSD.json",
+"bytes": 72611,
+"sha256": "86c8c16122d03d44c8f7b6109532dfd072fd9d9d8d697e8980f50638d68c3972"
+},
+{
+"path": "daily/open-interest/PF_AVAXUSD.json",
+"bytes": 77276,
+"sha256": "9a87e878f7305b3f052fbc1415170287e87fa1620c0496defe369ad43095b169"
+},
+{
+"path": "daily/open-interest/PF_AXSUSD.json",
+"bytes": 71668,
+"sha256": "9501265237dc76e750eb2c06ac728a5be1a86a000c684955551804072633719a"
+},
+{
+"path": "daily/open-interest/PF_BCHUSD.json",
+"bytes": 69869,
+"sha256": "c482d9b857352c0fdf8f29b09a27530faffd5cba0b17a79ebaf9ba44bed6e140"
+},
+{
+"path": "daily/open-interest/PF_BIOUSD.json",
+"bytes": 29932,
+"sha256": "6da4f33d1086050b998148b34824ea9803a84a2fe2accb7242191224e60ad9af"
+},
+{
+"path": "daily/open-interest/PF_BNBUSD.json",
+"bytes": 55399,
+"sha256": "03c9eb40ab94a1f26cf8415b0afa5e9301ccd2f553aad1422486e54913507b24"
+},
+{
+"path": "daily/open-interest/PF_BOMEUSD.json",
+"bytes": 51605,
+"sha256": "8993ef7e50043b081b0d06562df5f64b4c08fe2d01c408b45b29e8a6d01de7e4"
+},
+{
+"path": "daily/open-interest/PF_BONKUSD.json",
+"bytes": 70513,
+"sha256": "389bc36086e92a0e38de047b9eba701df6e72e20f807c0b41dc2117e82e9924e"
+},
+{
+"path": "daily/open-interest/PF_BRETTUSD.json",
+"bytes": 48131,
+"sha256": "2e2332810bd57c01cc3f011d2d34af33a1c51dd0f307c6296df440a7a9aa797c"
+},
+{
+"path": "daily/open-interest/PF_CAKEUSD.json",
+"bytes": 30046,
+"sha256": "6c4a7f1148997973e5bb868901ebe491e789ffbd9c0eea2a4ea4db00e5788d74"
+},
+{
+"path": "daily/open-interest/PF_CATIUSD.json",
+"bytes": 33688,
+"sha256": "5699c9e715e471ef870af8c49fd54bd7cd7b633937f137770173947b2d7516b8"
+},
+{
+"path": "daily/open-interest/PF_CFXUSD.json",
+"bytes": 60764,
+"sha256": "98a110b185b159806320c9a3efa65dd81b9ec7739c981530bc55162103a9c70a"
+},
+{
+"path": "daily/open-interest/PF_CHILLGUYUSD.json",
+"bytes": 31303,
+"sha256": "857c0913e2b1fa5cb859a1576929ef7cfa87623f957f5748a592c38b1ea77b14"
+},
+{
+"path": "daily/open-interest/PF_COMPUSD.json",
+"bytes": 63608,
+"sha256": "781268d5e1de51a78860fb69f905ad395282987f1d3776e1a428964a7578548b"
+},
+{
+"path": "daily/open-interest/PF_CRVUSD.json",
+"bytes": 71433,
+"sha256": "1e693cf035329afdc86fd51d1b18d3ffcb5c053c2c430569f64d523260dd7bcb"
+},
+{
+"path": "daily/open-interest/PF_DASHUSD.json",
+"bytes": 65195,
+"sha256": "42faf6e6bcf5a1b88a1d28328d3e0de75dddc4d91985bde7ecb083888c99c6a7"
+},
+{
+"path": "daily/open-interest/PF_DOGEUSD.json",
+"bytes": 74716,
+"sha256": "396f1f0726da0e8e4a8cc798b9a84d34e25040d7017431307f60f856c6e09a09"
+},
+{
+"path": "daily/open-interest/PF_DOTUSD.json",
+"bytes": 76789,
+"sha256": "e215785a45899d4cb2e992d0485dd8d7feb9221321ddca3bb5cf3704fa52dd70"
+},
+{
+"path": "daily/open-interest/PF_DYDXUSD.json",
+"bytes": 68825,
+"sha256": "a16d05089c86732061deb150a51da2a2c6f7b253a7e4678cb7d4ccc48b3eb263"
+},
+{
+"path": "daily/open-interest/PF_EIGENUSD.json",
+"bytes": 34188,
+"sha256": "931ed893ce9148e5f808fe959171792258141760c60904f75cb799e17caa7900"
+},
+{
+"path": "daily/open-interest/PF_ENAUSD.json",
+"bytes": 47266,
+"sha256": "ddabc1a39e953bad2cb876b5b7a9be2998e7510c316abaadb3f9f163e5cc46f7"
+},
+{
+"path": "daily/open-interest/PF_ENSUSD.json",
+"bytes": 65893,
+"sha256": "3d70c891f2fdfa9baea99f1317a942f81eff9aea6acf9c24e1816e55bae9eecd"
+},
+{
+"path": "daily/open-interest/PF_ETCUSD.json",
+"bytes": 66318,
+"sha256": "a2a3eb9f2d2923e9ff41d5e42576a32bde71d0ba59ffdd2059875c31b15f5e97"
+},
+{
+"path": "daily/open-interest/PF_ETHFIUSD.json",
+"bytes": 47796,
+"sha256": "9c65c1af95107e788e8fd2b978df32bfda8ae694a3145bc19735c8b5ed2171f2"
+},
+{
+"path": "daily/open-interest/PF_ETHUSD.json",
+"bytes": 78721,
+"sha256": "497346d9aaa6e34629b0b3d95c3bd7b73f8cb09321f24515dcf9347c62ef3d9e"
+},
+{
+"path": "daily/open-interest/PF_FARTCOINUSD.json",
+"bytes": 33312,
+"sha256": "36790861ca95699c17ffe248d9e89758ce0aca847f293682d5942e4d199c6566"
+},
+{
+"path": "daily/open-interest/PF_FETUSD.json",
+"bytes": 73724,
+"sha256": "c7625dca2d76afa31c9aa649b2e9a869956c7b5b2ba8bcde49fb8d7709955f77"
+},
+{
+"path": "daily/open-interest/PF_FILUSD.json",
+"bytes": 75685,
+"sha256": "3844dec01b313378c856ed8fe6820338db2cba407b35a61d29d1873930fb7a97"
+},
+{
+"path": "daily/open-interest/PF_FLOKIUSD.json",
+"bytes": 57000,
+"sha256": "dcf97b57936158b34e658ac9904249672a47230af792f5465fa4dfa70875c8dd"
+},
+{
+"path": "daily/open-interest/PF_GALAUSD.json",
+"bytes": 74691,
+"sha256": "9c8c464ba4d61db6f5b9afe6c0b44b11b58899bdd3ff59fee3d46b8227e3e6a9"
+},
+{
+"path": "daily/open-interest/PF_GOATUSD.json",
+"bytes": 39531,
+"sha256": "33a1af7c5b645490dfe239bec26423ca56658b96a194882699e6e33bf04f00aa"
+},
+{
+"path": "daily/open-interest/PF_GRASSUSD.json",
+"bytes": 32593,
+"sha256": "b63c2a5889551b5a95f04cba3e85b3dc3feb099a7d4040184fa3e9375a26ef4c"
+},
+{
+"path": "daily/open-interest/PF_HBARUSD.json",
+"bytes": 45771,
+"sha256": "847525f7de16bc9e547cbab347ff377314dcc4080dd67c163a045b69e5ada4ad"
+},
+{
+"path": "daily/open-interest/PF_HYPEUSD.json",
+"bytes": 32628,
+"sha256": "eb62e296d598afc942676caa6ceffedb43efd0609579ab90e76516123769ac33"
+},
+{
+"path": "daily/open-interest/PF_ICPUSD.json",
+"bytes": 70367,
+"sha256": "9417d3948c3ba827bb34595a92558d6a7a4022c2e944aa11a7b0622b751f4903"
+},
+{
+"path": "daily/open-interest/PF_IMXUSD.json",
+"bytes": 61570,
+"sha256": "a267163f7782ea64addeed5f2746b74831dcbd121af9d6398e49fe5dd564cb4f"
+},
+{
+"path": "daily/open-interest/PF_INJUSD.json",
+"bytes": 67493,
+"sha256": "ff04f0f7024de2a24bb0c0ea132948b0038bf845f6a0b3b5ec30a7ce30a1c9fa"
+},
+{
+"path": "daily/open-interest/PF_JTOUSD.json",
+"bytes": 47977,
+"sha256": "b94ee56481fb10147eaa2a2585257d4d4d257ce621743904bf13d9f410ef0366"
+},
+{
+"path": "daily/open-interest/PF_JUPUSD.json",
+"bytes": 50344,
+"sha256": "0abbba16c0129afd4945215f682ce50ced07c6f21aa96a405c477b9b245aebcb"
+},
+{
+"path": "daily/open-interest/PF_KAITOUSD.json",
+"bytes": 26043,
+"sha256": "9d8c295716ab3263079c898ab7f62e5d374793089ba129c973a88060d5b81c84"
+},
+{
+"path": "daily/open-interest/PF_KASUSD.json",
+"bytes": 54742,
+"sha256": "d03629c311c3e0a01b5dfe54787162e6491b662b0b8265a26014136949e754c9"
+},
+{
+"path": "daily/open-interest/PF_LDOUSD.json",
+"bytes": 65474,
+"sha256": "c4e98a938800852fdc80b25296677e01d64d181462858d76009c0f5b16ae1b7a"
+},
+{
+"path": "daily/open-interest/PF_LINKUSD.json",
+"bytes": 72667,
+"sha256": "f4f20d944c2cb1baaf216d2be8b9c6a7611b20847233beec96267c41c5e0cece"
+},
+{
+"path": "daily/open-interest/PF_LTCUSD.json",
+"bytes": 75055,
+"sha256": "88603226fe39e4635f31e0c666d256714970daca42bc8592f9f9333f03ba6537"
+},
+{
+"path": "daily/open-interest/PF_MELANIAUSD.json",
+"bytes": 35095,
+"sha256": "f3498e73c37717bbe80d56081ac9dd2e4abb24ecaaf15ad0e384f1260185c3b6"
+},
+{
+"path": "daily/open-interest/PF_MEWUSD.json",
+"bytes": 48647,
+"sha256": "3cfcc535ee989925f13912e6bd8c5e10e770210a9462fe0df100364aeea8bd82"
+},
+{
+"path": "daily/open-interest/PF_MNTUSD.json",
+"bytes": 34878,
+"sha256": "de169d5b98e842175b6720706b4ca86561e90a4c55bc47869c216b3423e36e3d"
+},
+{
+"path": "daily/open-interest/PF_MONUSD.json",
+"bytes": 13961,
+"sha256": "ae726b03a7ed3e82c5053df36accb0b251b8dbb29c36aecdac202191f4f79b27"
+},
+{
+"path": "daily/open-interest/PF_MOODENGUSD.json",
+"bytes": 37562,
+"sha256": "2f06c44035f87f26386d7442de71f877564536fa1c65644940f69571a5bcc143"
+},
+{
+"path": "daily/open-interest/PF_MORPHOUSD.json",
+"bytes": 30218,
+"sha256": "1510b69f264d3772ecd7e505a6ce651a78c75f6cef594833ad74580337bd6a95"
+},
+{
+"path": "daily/open-interest/PF_NEARUSD.json",
+"bytes": 64462,
+"sha256": "696d3416c7048c7e8528a9c556843496638635804fbe953562bece31db66251c"
+},
+{
+"path": "daily/open-interest/PF_NEIROUSD.json",
+"bytes": 44176,
+"sha256": "14ec234f2326b47b494c9414ef1abb1ce0e65a8bc26e1bda6c1e7ef0347c2c83"
+},
+{
+"path": "daily/open-interest/PF_NOTUSD.json",
+"bytes": 46942,
+"sha256": "435a4c38b6ffea73447eb23ff6bcabcb5e2a3d176e72a7bab750089b45abc966"
+},
+{
+"path": "daily/open-interest/PF_ONDOUSD.json",
+"bytes": 48088,
+"sha256": "fc96480c1da944df739ca9b97dafec036109e8822ffa8fb3299a2c78396e4fd0"
+},
+{
+"path": "daily/open-interest/PF_OPUSD.json",
+"bytes": 67033,
+"sha256": "dbf9f9a48236c1b67419f2a57087b6ea380eba86ee7a657d36150e0c856c1278"
+},
+{
+"path": "daily/open-interest/PF_ORDIUSD.json",
+"bytes": 54859,
+"sha256": "384cbdfb7bf438f35823a554fa8293d3c3b76c454d01d31515c1f5ecd9b579d3"
+},
+{
+"path": "daily/open-interest/PF_PAXGUSD.json",
+"bytes": 57368,
+"sha256": "66e0e4a86229da94f0b8f82cb653f9ccb3454d009e30c96f5964b476275713b8"
+},
+{
+"path": "daily/open-interest/PF_PENDLEUSD.json",
+"bytes": 45210,
+"sha256": "bc842dd543db53843f255b8fb6a1b08aa41d79a22d46690d23e1a12594ecf733"
+},
+{
+"path": "daily/open-interest/PF_PENGUUSD.json",
+"bytes": 37011,
+"sha256": "fa5f48cc164788304ca5c72135f1b8c3f7f5b6fcdb8c115d11c6825e33c6769f"
+},
+{
+"path": "daily/open-interest/PF_PEPEUSD.json",
+"bytes": 89439,
+"sha256": "1766c6c5085b6e1904940193093cef0ae08f93855072c01fec621f3404bd9e4e"
+},
+{
+"path": "daily/open-interest/PF_POLUSD.json",
+"bytes": 39497,
+"sha256": "94a4be7bddbeb167e1f9073829c89936a41943399a732264eefb8ce6a2943bb1"
+},
+{
+"path": "daily/open-interest/PF_PONSUSD.json",
+"bytes": 357,
+"sha256": "1913afa9d7549b0809b22c1603f7f352ff5eab7fa38754cb7512c91a358d7cdd"
+},
+{
+"path": "daily/open-interest/PF_POPCATUSD.json",
+"bytes": 45628,
+"sha256": "1d1a60dacd9b532d029c3f2bd4abca28ec72399efe1ecced1f351f1a89c8c90d"
+},
+{
+"path": "daily/open-interest/PF_PUMPUSD.json",
+"bytes": 26020,
+"sha256": "8d90095147761b1fd55b3ed7a662bbcb0b26cc5a77e61e57276251ae3b21d96c"
+},
+{
+"path": "daily/open-interest/PF_PYTHUSD.json",
+"bytes": 53918,
+"sha256": "089c6c324ab3f377e80127dccd697125ec2d80555420a42f149875f3810be6f8"
+},
+{
+"path": "daily/open-interest/PF_RENDERUSD.json",
+"bytes": 43999,
+"sha256": "787dac88ca9a344bfdb6e4d94fc417bc5afc8b6e8d0d121123cd98a42ff5f605"
+},
+{
+"path": "daily/open-interest/PF_RSRUSD.json",
+"bytes": 41656,
+"sha256": "bb604779c9e09d42c2866a2e2eb7ef89183793b0296c98aab3067f005e9422aa"
+},
+{
+"path": "daily/open-interest/PF_RUNEUSD.json",
+"bytes": 63505,
+"sha256": "758e1670ce3a519fc9d1b2d7c248bf053388848b54f3aa0f79ca99a68923b003"
+},
+{
+"path": "daily/open-interest/PF_SAGAUSD.json",
+"bytes": 49189,
+"sha256": "d927ba929e497d89e7fca6d72f2e95bcf1197916a8b1eb05ea2adf82ecf8dd33"
+},
+{
+"path": "daily/open-interest/PF_SANDUSD.json",
+"bytes": 69266,
+"sha256": "c3d21ae71976ae24a8100000c3c6fe45e44774e165fc2efebefd5efb81384b95"
+},
+{
+"path": "daily/open-interest/PF_SEIUSD.json",
+"bytes": 52495,
+"sha256": "40bbc435e2143afe7f6c7a118cb992c9759a4fc0ac68f56e7ad1833e530348df"
+},
+{
+"path": "daily/open-interest/PF_SHIBUSD.json",
+"bytes": 85801,
+"sha256": "1f395bb9f29e7049688816c6abd728ecc19fe80ff8bb1bacdbaefe7cb2449b07"
+},
+{
+"path": "daily/open-interest/PF_SNXUSD.json",
+"bytes": 62114,
+"sha256": "d9532ce8a53b7feca3686ddf6a1a9c900014105a6897e5fa8626cdbd8141fd4d"
+},
+{
+"path": "daily/open-interest/PF_SOLUSD.json",
+"bytes": 78218,
+"sha256": "261e13ca37956656bb7898f30ba6c39680510e0a0cbac594748094b6e52295c8"
+},
+{
+"path": "daily/open-interest/PF_SPXUSD.json",
+"bytes": 31852,
+"sha256": "c9ca79190325eb4fb37c5bf722f710a3038f3fb6b801fb25e248048b649280dd"
+},
+{
+"path": "daily/open-interest/PF_STRKUSD.json",
+"bytes": 51838,
+"sha256": "bb4acaeb97ab483a04b5ac43d30d35b18063ef70f87ff847289c1dd7b4e01514"
+},
+{
+"path": "daily/open-interest/PF_STXUSD.json",
+"bytes": 64504,
+"sha256": "2a05cd137ad6714b441f41c2a49c7561971b31e372b836462d61456a852ded29"
+},
+{
+"path": "daily/open-interest/PF_SUIUSD.json",
+"bytes": 66613,
+"sha256": "93a7e5044a62beebc37eb5569d8414c689f1c04cec919aee826dde70cc103612"
+},
+{
+"path": "daily/open-interest/PF_SUPERUSD.json",
+"bytes": 42478,
+"sha256": "b2d136d25a84224bc9ea546e54ad24a84d7f1aaf14baeec32f9b3976cfb0a798"
+},
+{
+"path": "daily/open-interest/PF_SUSHIUSD.json",
+"bytes": 65211,
+"sha256": "5beb728f0be2d963e249c6f1be5e572cb896cbeede91f7d556934b7ec8ae34da"
+},
+{
+"path": "daily/open-interest/PF_SYRUPUSD.json",
+"bytes": 23031,
+"sha256": "298576ac64e6d22b02dd2b41d7ccdde05986576c8dfed776eb7f2d8512e2a867"
+},
+{
+"path": "daily/open-interest/PF_TAOUSD.json",
+"bytes": 44152,
+"sha256": "11cce6f5e67842ba36efc90ba6d27b5c1ff2f091716b6559d78cda11bb99b868"
+},
+{
+"path": "daily/open-interest/PF_TIAUSD.json",
+"bytes": 59720,
+"sha256": "70b8fe86a96fd284c740a36edcc7d4bcec8f95dc61cae99c1c3513c577dbd146"
+},
+{
+"path": "daily/open-interest/PF_TRBUSD.json",
+"bytes": 42765,
+"sha256": "e3ddd400707a11bc3188410ee3b2c1002bd49c2639a70740955290bd0b06122a"
+},
+{
+"path": "daily/open-interest/PF_TRUMPUSD.json",
+"bytes": 35128,
+"sha256": "3c7fe7d28659fc05b52dd737dd62d13b1160b166e16a15b9268dc93f62477afe"
+},
+{
+"path": "daily/open-interest/PF_TRXUSD.json",
+"bytes": 74036,
+"sha256": "7fbc3759149d382c200b275b5af620634369eafe3fedbb5b298a653f73dee292"
+},
+{
+"path": "daily/open-interest/PF_TURBOUSD.json",
+"bytes": 49058,
+"sha256": "f803df0cad569cf2c03fcb7f133fd0bbab8e861c9ee6aa1bdd47ccd861c67ba9"
+},
+{
+"path": "daily/open-interest/PF_UNIUSD.json",
+"bytes": 71824,
+"sha256": "14429f8d29c74a8f229cc0e49ccc3207ed938fa624bc46e667aff329db83d5d4"
+},
+{
+"path": "daily/open-interest/PF_VIRTUALUSD.json",
+"bytes": 31366,
+"sha256": "0039c13ecf163a577626db4a643c7176b05885deb6fc55985819e8335d205365"
+},
+{
+"path": "daily/open-interest/PF_WIFUSD.json",
+"bytes": 53933,
+"sha256": "9449489440f0245b65fc6e457cfbed3b793b63674ddaa8c603485f8490845134"
+},
+{
+"path": "daily/open-interest/PF_WLDUSD.json",
+"bytes": 59852,
+"sha256": "3f9afbd63d5b18f54641765620407b163652c0c433481a043dbe50c393300398"
+},
+{
+"path": "daily/open-interest/PF_WLFIUSD.json",
+"bytes": 20624,
+"sha256": "0159722e2bddd547788fc39b89a45ca934d5f9443bdd150d98734cdbf4865415"
+},
+{
+"path": "daily/open-interest/PF_WUSD.json",
+"bytes": 50764,
+"sha256": "601de99501416d1100c8c4ee3a38fa8673366aa9f53449cdf402d3209577e70f"
+},
+{
+"path": "daily/open-interest/PF_XBTUSD.json",
+"bytes": 79029,
+"sha256": "772252640e958633081b2fd449375f835ced4d53bce2c3b28ce2b8416f51a5a9"
+},
+{
+"path": "daily/open-interest/PF_XLMUSD.json",
+"bytes": 72580,
+"sha256": "211ae6ac2ed6327586f45d33dee3d93ff6f3cdfcb34873f2e7f6babe33fd322d"
+},
+{
+"path": "daily/open-interest/PF_XMRUSD.json",
+"bytes": 69988,
+"sha256": "ab751cfd48c83c6829868ea06d0168f1b189a7e1a10054a5bc6c0419a4280101"
+},
+{
+"path": "daily/open-interest/PF_XPLUSD.json",
+"bytes": 17890,
+"sha256": "ece91eccdedd54ddd451d003439b010d8e07c15ce4b2e070fdcb29520358857d"
+},
+{
+"path": "daily/open-interest/PF_XRPUSD.json",
+"bytes": 70698,
+"sha256": "8e4f5ea5f381078c47cebdab933242486aaaca8b543af90cc43789a9a9574150"
+},
+{
+"path": "daily/open-interest/PF_ZECUSD.json",
+"bytes": 71054,
+"sha256": "5210459fe954ba3eeaa5efa3b62a2ea8446a475f93c26127b3737c57ab6455cc"
+},
+{
+"path": "daily/open-interest/PF_ZENUSD.json",
+"bytes": 32510,
+"sha256": "d107226c2d5a965d9a13ba88f50d52e5f1ca8eb2843b4f766377caa7383735ec"
+},
+{
+"path": "daily/open-interest/PF_ZKUSD.json",
+"bytes": 45235,
+"sha256": "97df576dd4ef0a305f694a12584deba43928fc34a26dc8252b7c80f8fb6fd85c"
+},
+{
+"path": "daily/open-interest/PF_ZROUSD.json",
+"bytes": 39249,
+"sha256": "8b4c0277b2cf2f0dd6bbd7671025eb0b9f9e11035cb5de8c1d4831778d2795a7"
+},
+{
+"path": "daily/top-traders/PF_AAVEUSD.json",
+"bytes": 49628,
+"sha256": "f27bfc63843837e85453457179c53e7c023e68f0f798604b875fc3a4761b1aef"
+},
+{
+"path": "daily/top-traders/PF_ADAUSD.json",
+"bytes": 50955,
+"sha256": "030b0d558b52f1f4f3a8ed43782228a809f6a3582539ecefd5c66138e5c0b063"
+},
+{
+"path": "daily/top-traders/PF_ALGOUSD.json",
+"bytes": 49149,
+"sha256": "b5619c94f3d829ca7220c0fab7bb11202d25637b84c11f1ca8dd3c39425fbad8"
+},
+{
+"path": "daily/top-traders/PF_APEUSD.json",
+"bytes": 47279,
+"sha256": "b056cf8f02f1fb2042d7b09a1849cd8bececb48d4137fd269c8f1766c754eefe"
+},
+{
+"path": "daily/top-traders/PF_APTUSD.json",
+"bytes": 49213,
+"sha256": "23e9303d3c09d1658543c57fa1725f57cc687bac0d487469ceb974472e566f12"
+},
+{
+"path": "daily/top-traders/PF_ARBUSD.json",
+"bytes": 49808,
+"sha256": "2422f2e2e54a6f69ff69d536bf48b29b6c0577bd5fb945fccb30b2ec538de914"
+},
+{
+"path": "daily/top-traders/PF_ASTERUSD.json",
+"bytes": 17389,
+"sha256": "f471324e9732db15492e7d2ae9f991b10cb4e5fbba757c28f335843955c73833"
+},
+{
+"path": "daily/top-traders/PF_ATOMUSD.json",
+"bytes": 50331,
+"sha256": "64c8f0518edffb6a0ceafe447619a244dc0cfe3d76adaa72449ba48c08ea4ebe"
+},
+{
+"path": "daily/top-traders/PF_AVAXUSD.json",
+"bytes": 51731,
+"sha256": "528a1078e33c6fc3a853b48fdd3b17065f7c80bfdfb23ab045c41bab2b520f5b"
+},
+{
+"path": "daily/top-traders/PF_AXSUSD.json",
+"bytes": 48096,
+"sha256": "730cb71dc6bd578bd4c60650b60e85991a24bc6a67a254151cde9d265c8f28ce"
+},
+{
+"path": "daily/top-traders/PF_BCHUSD.json",
+"bytes": 48988,
+"sha256": "1779cb382dd5e70f671c51d72390888e41370157a351073d0451fbf61a74d106"
+},
+{
+"path": "daily/top-traders/PF_BIOUSD.json",
+"bytes": 28815,
+"sha256": "5e164153803e253e86229141d74ee793dc4df08a2b882907fd4eeb2d4ead91ca"
+},
+{
+"path": "daily/top-traders/PF_BNBUSD.json",
+"bytes": 49253,
+"sha256": "f36a6e05488a629f4667299685a99b6ded96a7661d43420de9f92e6d9c5570b7"
+},
+{
+"path": "daily/top-traders/PF_BOMEUSD.json",
+"bytes": 43783,
+"sha256": "4797b9de1ef172a226ba84da8e642bf76c97bc0405dc3d44286db49c290cbea8"
+},
+{
+"path": "daily/top-traders/PF_BONKUSD.json",
+"bytes": 53323,
+"sha256": "4984358dc2f5efa9b27e4902ae5a60449858f7e9e32fb6b8c385d3b35ce0b1c9"
+},
+{
+"path": "daily/top-traders/PF_BRETTUSD.json",
+"bytes": 40537,
+"sha256": "5f8a86bb22df994d953a2e36ff4a63b36e782357ef817181edce9bebfa1817da"
+},
+{
+"path": "daily/top-traders/PF_CAKEUSD.json",
+"bytes": 31088,
+"sha256": "32df09a8fd6c733b4019d195cee1e5b6c87d930ba445f2a95a19782fb2d11c6e"
+},
+{
+"path": "daily/top-traders/PF_CATIUSD.json",
+"bytes": 32996,
+"sha256": "b4f06c8357888bd3247f0d9c60b1f52489ff955f0d4ba67574aa3e648668f5fc"
+},
+{
+"path": "daily/top-traders/PF_CFXUSD.json",
+"bytes": 46730,
+"sha256": "5475d0da0cd9465a16c805ad91f8018847b1542d5500e3492f6acc92b8f587fe"
+},
+{
+"path": "daily/top-traders/PF_CHILLGUYUSD.json",
+"bytes": 29542,
+"sha256": "950b4cad4d2b0a89aceb91db867ad9daac1d8ca960e3275bec972427f271ae19"
+},
+{
+"path": "daily/top-traders/PF_COMPUSD.json",
+"bytes": 46671,
+"sha256": "9ea9b90deca251a19d10fe62efab60fcf8c1b6680e05394f05c00275f9d3550e"
+},
+{
+"path": "daily/top-traders/PF_CRVUSD.json",
+"bytes": 49304,
+"sha256": "acadc772e99c6c3804d9bf927b3e6049283ca6b26b33528918488527e58e651e"
+},
+{
+"path": "daily/top-traders/PF_DASHUSD.json",
+"bytes": 47116,
+"sha256": "30ab92c9de913b80ef9b266b0d0e7adcae5044bc237ae4935c7039e29057c600"
+},
+{
+"path": "daily/top-traders/PF_DOGEUSD.json",
+"bytes": 50987,
+"sha256": "2a04cf7aedb3d104f50d9d62c190a8eb05f6979167f554ab96136542fb92ce21"
+},
+{
+"path": "daily/top-traders/PF_DOTUSD.json",
+"bytes": 51313,
+"sha256": "ca84591af01f5b3eefdf90b14d46062970558cda9ea65a94eb29f760da9dc600"
+},
+{
+"path": "daily/top-traders/PF_DYDXUSD.json",
+"bytes": 47433,
+"sha256": "382d9055e2a28f2d0f353fdcbbf4b68d7736bf569e9f923f7125826ae3eb8bbd"
+},
+{
+"path": "daily/top-traders/PF_EIGENUSD.json",
+"bytes": 33580,
+"sha256": "63e62c71fde8c291fc285966141673d96592aad808517d104249646d45824ab9"
+},
+{
+"path": "daily/top-traders/PF_ENAUSD.json",
+"bytes": 43751,
+"sha256": "8fd3e68221df197dfee39550935a50a940977442714e57125bd34f88c676cb1f"
+},
+{
+"path": "daily/top-traders/PF_ENSUSD.json",
+"bytes": 47098,
+"sha256": "db5f03e59efcf93b91488f81a96c47573348a8e7f7b2efc11b7d02983dc90286"
+},
+{
+"path": "daily/top-traders/PF_ETCUSD.json",
+"bytes": 47637,
+"sha256": "af5de14a2a8625d4820fc075e24e22df68196a3b7499a77a17d4bf8adf5165d2"
+},
+{
+"path": "daily/top-traders/PF_ETHFIUSD.json",
+"bytes": 42238,
+"sha256": "0aa949441c1d4f4d693afd4c188c6ae0b729c530199216d5e34868d7be0fab34"
+},
+{
+"path": "daily/top-traders/PF_ETHUSD.json",
+"bytes": 53237,
+"sha256": "a80fecd24e8fa8df6ba6357f966d0d65d1d541977c63b45484facd15345a4417"
+},
+{
+"path": "daily/top-traders/PF_FARTCOINUSD.json",
+"bytes": 30849,
+"sha256": "237f98a4e96f6cef6d58d7a785500e36dade0a58f1cdc7afde5ce4d0641ddfc7"
+},
+{
+"path": "daily/top-traders/PF_FETUSD.json",
+"bytes": 49229,
+"sha256": "b525167d00b649689405b8410c1477c048066a4c36345017b175de2f31de9790"
+},
+{
+"path": "daily/top-traders/PF_FILUSD.json",
+"bytes": 50518,
+"sha256": "ebea294eda1f126f2cdeec513b8a217bc1f2f50a9b849c18fbe902827485d087"
+},
+{
+"path": "daily/top-traders/PF_FLOKIUSD.json",
+"bytes": 44550,
+"sha256": "7735a71f71fcaea189a7b5fd1385fd89c661723e8f3f04b56489015996870e6f"
+},
+{
+"path": "daily/top-traders/PF_GALAUSD.json",
+"bytes": 50127,
+"sha256": "f9a95fd65c89febbf7f73f4af0308eaa64b8b486eaa8f367f4ddf66e6684b81f"
+},
+{
+"path": "daily/top-traders/PF_GOATUSD.json",
+"bytes": 34198,
+"sha256": "7fdacfbf17ff0abf52eabc7d418ccfc430dfa1cca83db2dae610bc5ea45c8e83"
+},
+{
+"path": "daily/top-traders/PF_GRASSUSD.json",
+"bytes": 32114,
+"sha256": "516558f400a1f1364d061d783ff1452d16fbfb9810547460eb9b193a8ffc7bda"
+},
+{
+"path": "daily/top-traders/PF_HBARUSD.json",
+"bytes": 41382,
+"sha256": "a42fdfe9208f855183d0767045e3bf6a312186d8f04f270ca6c3b859b6702a52"
+},
+{
+"path": "daily/top-traders/PF_HYPEUSD.json",
+"bytes": 30523,
+"sha256": "aefc0022fb2aa0f58c3c7a746884d3276675b0285c2e42b18b11df0433c5b2ff"
+},
+{
+"path": "daily/top-traders/PF_ICPUSD.json",
+"bytes": 49265,
+"sha256": "ee4fe20ee4ca07efcc05c564d49160dbf1602044ce4f3daec40b602e21642ca1"
+},
+{
+"path": "daily/top-traders/PF_IMXUSD.json",
+"bytes": 46708,
+"sha256": "3e155edb6954be684412738d4df0793b2eedfb18d5c99a0ad5c4a71fccd92577"
+},
+{
+"path": "daily/top-traders/PF_INJUSD.json",
+"bytes": 49854,
+"sha256": "5584683daeb0427024276f5ec98aacb481a78a006bd5aaa06889371f592cc08f"
+},
+{
+"path": "daily/top-traders/PF_JTOUSD.json",
+"bytes": 46356,
+"sha256": "7b4699dd425f9453f6d5ce13f9c33f7d93ace9adcc245f36cc7df34721f0b45d"
+},
+{
+"path": "daily/top-traders/PF_JUPUSD.json",
+"bytes": 47018,
+"sha256": "477f3eeb07074abe9bfaf8ab3ba51b4d295bf01b7a58b8df2e15df1d286b5899"
+},
+{
+"path": "daily/top-traders/PF_KAITOUSD.json",
+"bytes": 26327,
+"sha256": "9718d7d1decc4917448507f60f5d019dde2d6c24ab5eb7ffb2907fd925d13718"
+},
+{
+"path": "daily/top-traders/PF_KASUSD.json",
+"bytes": 49880,
+"sha256": "6730744232601a3a1359d2eae1f056956ec87783bd03663f33c9c6107126bc77"
+},
+{
+"path": "daily/top-traders/PF_LDOUSD.json",
+"bytes": 47331,
+"sha256": "f145de52acc7ce2ca054afb8a41165c0b38e91ec00e9e161616ce6c8a61e8638"
+},
+{
+"path": "daily/top-traders/PF_LINKUSD.json",
+"bytes": 50601,
+"sha256": "501db7d3199a29f1675f3b27777243fcc4c23a343ee90479c31b3c1ab5054e1d"
+},
+{
+"path": "daily/top-traders/PF_LTCUSD.json",
+"bytes": 50763,
+"sha256": "0bb40e14e123d735ee89fb82d6ea0ee138765ddcc4ca10c802f18bc81527cec8"
+},
+{
+"path": "daily/top-traders/PF_MELANIAUSD.json",
+"bytes": 30467,
+"sha256": "dca5c3023996bcb8c76efaf9b8e08853bbc3bb9efcec9030cd513cc5351ea6af"
+},
+{
+"path": "daily/top-traders/PF_MEWUSD.json",
+"bytes": 41046,
+"sha256": "7d877eb22498a176acec8a745746e793053712b816f53ae61b2b2f72fd822112"
+},
+{
+"path": "daily/top-traders/PF_MNTUSD.json",
+"bytes": 35842,
+"sha256": "a8e3894f1d8d2585897a8676d99f952e2006d09828869f4113280b0b5e60cfc9"
+},
+{
+"path": "daily/top-traders/PF_MONUSD.json",
+"bytes": 13446,
+"sha256": "d1c9138b66a5532ead7b092c47dd12db27fa06c15fe4bd75841dfa8bcb4ca57c"
+},
+{
+"path": "daily/top-traders/PF_MOODENGUSD.json",
+"bytes": 33899,
+"sha256": "645792dbf4b79dd805a1ebe325fdc5387e2817b39553e5efb8fc4313cae45095"
+},
+{
+"path": "daily/top-traders/PF_MORPHOUSD.json",
+"bytes": 30975,
+"sha256": "609f3b406c1cc2423a53cf9393cf947605d024a0eb7309281dc8bfdde8dca8d7"
+},
+{
+"path": "daily/top-traders/PF_NEARUSD.json",
+"bytes": 48778,
+"sha256": "62062d3dcd9fd677f4eeaf17a2e0ffaf2a23898550edbfc19e88ca9cc25302ba"
+},
+{
+"path": "daily/top-traders/PF_NEIROUSD.json",
+"bytes": 36108,
+"sha256": "7dd6bb97252442a7fc44ce14bee8c9215813c8b941210dfe039fc523a0bf8834"
+},
+{
+"path": "daily/top-traders/PF_NOTUSD.json",
+"bytes": 39796,
+"sha256": "29434cd3d407130dc4bf72dcd2357c53081349312f7acc39bea5a11a581f9f48"
+},
+{
+"path": "daily/top-traders/PF_ONDOUSD.json",
+"bytes": 44402,
+"sha256": "fb31f854458a51dcc16ac8f8c2ce5eba8be41560deffc215cb4d7ff2b524a47d"
+},
+{
+"path": "daily/top-traders/PF_OPUSD.json",
+"bytes": 48343,
+"sha256": "5d4985fa54932af7f9cbf64f03f4ebe86cceb1b107ef7f9f4289ff817b6fe137"
+},
+{
+"path": "daily/top-traders/PF_ORDIUSD.json",
+"bytes": 47808,
+"sha256": "fbcd2c6b86b614dd9f3588b74181b9ed7d306bfb967021465554c6a1f292c07c"
+},
+{
+"path": "daily/top-traders/PF_PAXGUSD.json",
+"bytes": 47320,
+"sha256": "5c4441996e1b58be36007b8bde34fbdb5321a8831233e93bed654303e808ea0d"
+},
+{
+"path": "daily/top-traders/PF_PENDLEUSD.json",
+"bytes": 40898,
+"sha256": "6302e7414158fffa0242cb2e2935ce72cedecf790ec36d529d02ee82cd3b1e34"
+},
+{
+"path": "daily/top-traders/PF_PENGUUSD.json",
+"bytes": 32428,
+"sha256": "df5f5d957f996deceaf82361f8254cc59018b305bd2ebe7986e625c109b092e1"
+},
+{
+"path": "daily/top-traders/PF_PEPEUSD.json",
+"bytes": 54843,
+"sha256": "cc9e5dca4867a374139f84a9a13b47ec2ef7e81aafd05c8bf70407357d3f34b6"
+},
+{
+"path": "daily/top-traders/PF_POLUSD.json",
+"bytes": 36557,
+"sha256": "36cbfcdca06f2a53321cdfc2083bd98590ad43c88663b6f2c73884ef40f8851c"
+},
+{
+"path": "daily/top-traders/PF_PONSUSD.json",
+"bytes": 466,
+"sha256": "1ce4b6f0d0c72b89fde257158490269370cb01858852f84aeae21b3226d6a8e1"
+},
+{
+"path": "daily/top-traders/PF_POPCATUSD.json",
+"bytes": 41312,
+"sha256": "550c75026285e037b60108015bb72276c856d256fe6c73364e320ca486fc5511"
+},
+{
+"path": "daily/top-traders/PF_PUMPUSD.json",
+"bytes": 22203,
+"sha256": "f649fd9fb9ced196768512eb118e064e16b37484a3746c5f28098e42d0a22e95"
+},
+{
+"path": "daily/top-traders/PF_PYTHUSD.json",
+"bytes": 48084,
+"sha256": "43cbe0fc82a1bcc7b2d72877644caaf6f8b2311f4da6a860f625ab2ee5e0a347"
+},
+{
+"path": "daily/top-traders/PF_RENDERUSD.json",
+"bytes": 39807,
+"sha256": "1a6de2676ae13429a2de1efb3edfa5651c5f2eb5cba64b4b5d378d821fbae13b"
+},
+{
+"path": "daily/top-traders/PF_RSRUSD.json",
+"bytes": 35897,
+"sha256": "ed99df20caffe912aade4fce3d18cce0aab75f16517774a1e8af30a9a301fa44"
+},
+{
+"path": "daily/top-traders/PF_RUNEUSD.json",
+"bytes": 47471,
+"sha256": "2d4e474b433f853b0511f6b899e7aa481fd9e163dbff5bdc1506d938e7bc3174"
+},
+{
+"path": "daily/top-traders/PF_SAGAUSD.json",
+"bytes": 43039,
+"sha256": "f6cd3e24aa4bd1fcd64432625d9646d2125e1a7a0b08e9103cbd352f953e45b3"
+},
+{
+"path": "daily/top-traders/PF_SANDUSD.json",
+"bytes": 47574,
+"sha256": "2e0725a723c98fbf53be3fd5877b8a80e0c6d50194f940d0d119278d720c4347"
+},
+{
+"path": "daily/top-traders/PF_SEIUSD.json",
+"bytes": 48448,
+"sha256": "f671c4f04e8c7051d4c3c8fbf0e124cde72c6a6b6421a36efd87ad684ea03893"
+},
+{
+"path": "daily/top-traders/PF_SHIBUSD.json",
+"bytes": 53756,
+"sha256": "7ba4d65d85f794700a67284a3dbc23b360f4506cbfde4caefaf1c6f5a3a7553d"
+},
+{
+"path": "daily/top-traders/PF_SNXUSD.json",
+"bytes": 46597,
+"sha256": "38aee2dfb49937bde704439713c430c1ebca7cafcfac4a5dc8325903d4bbc5f9"
+},
+{
+"path": "daily/top-traders/PF_SOLUSD.json",
+"bytes": 52962,
+"sha256": "f0e442aa93700cfc3365413ebafa18871ce1f178586b22ce7d83fd151d1ec228"
+},
+{
+"path": "daily/top-traders/PF_SPXUSD.json",
+"bytes": 30782,
+"sha256": "451aa0019c28e0185e432e625928b61be0c0401edf16d1adecab04e7cd253b92"
+},
+{
+"path": "daily/top-traders/PF_STRKUSD.json",
+"bytes": 45715,
+"sha256": "ee65738ea91642010a0bcb016fd40a758c1b43dcbcba32794dbbe57659d92918"
+},
+{
+"path": "daily/top-traders/PF_STXUSD.json",
+"bytes": 47111,
+"sha256": "f92d4bdd20155d233d5cb9a602395f994919b47b928bd4f24b46c572e7895222"
+},
+{
+"path": "daily/top-traders/PF_SUIUSD.json",
+"bytes": 49660,
+"sha256": "7073b7d133b7920926b59d353ef50893a12bba2ce9d7835a2c0fbdd9824b1cfc"
+},
+{
+"path": "daily/top-traders/PF_SUPERUSD.json",
+"bytes": 41156,
+"sha256": "4f08535756f9736bb291a8c6f58790e54efc8ae5553a1ba96bec3681937ec75a"
+},
+{
+"path": "daily/top-traders/PF_SUSHIUSD.json",
+"bytes": 46963,
+"sha256": "5fa6d30e2b9f2fdbde71fe687967fc0ba2341606e98fc9afa15197f570087efe"
+},
+{
+"path": "daily/top-traders/PF_SYRUPUSD.json",
+"bytes": 23115,
+"sha256": "e0015f5d6cff9df2dd4e51005efcf6534483703bb9daae8cd1c56156b2865e03"
+},
+{
+"path": "daily/top-traders/PF_TAOUSD.json",
+"bytes": 41160,
+"sha256": "99b8951ed88aea3256a44106df4a25639628ebcccdbbd81a3fb036d28ad81a35"
+},
+{
+"path": "daily/top-traders/PF_TIAUSD.json",
+"bytes": 50344,
+"sha256": "9325acf71c1c3585dfcaab80ecb135e799bab454349eb2bbb37a5e86b27f1d5a"
+},
+{
+"path": "daily/top-traders/PF_TRBUSD.json",
+"bytes": 39374,
+"sha256": "48b4840698445e41bf76dd943005abc4203f6e0fe792e7dcdc44c8dd8f1eb376"
+},
+{
+"path": "daily/top-traders/PF_TRUMPUSD.json",
+"bytes": 31637,
+"sha256": "94fea19697cb323d501450bbc509a3d7907e7e6a425c93444cc9ec01d4603278"
+},
+{
+"path": "daily/top-traders/PF_TRXUSD.json",
+"bytes": 49601,
+"sha256": "750e63919181f09068cd96ddd99a461ffe87f980d8ff5851c3625e560e188ea7"
+},
+{
+"path": "daily/top-traders/PF_TURBOUSD.json",
+"bytes": 41696,
+"sha256": "84ea3ee8101e5e8e488ef3d910bbd8613fd868a98bc7c7c1baadbee621230db1"
+},
+{
+"path": "daily/top-traders/PF_UNIUSD.json",
+"bytes": 50068,
+"sha256": "22206b4cf94ff22454c317f0cda4b1f8624ca806701e156ae9e9fb06dc86cfbe"
+},
+{
+"path": "daily/top-traders/PF_VIRTUALUSD.json",
+"bytes": 29501,
+"sha256": "803e4a6cd616322b14cda2e050f2a6422b8d971b895cd3f946a72b0f7b379acb"
+},
+{
+"path": "daily/top-traders/PF_WIFUSD.json",
+"bytes": 49192,
+"sha256": "b781f2453b022d9bbc9ff006f20bdeda16cd008ee4af4d23407f0aa9b78d527e"
+},
+{
+"path": "daily/top-traders/PF_WLDUSD.json",
+"bytes": 48600,
+"sha256": "56b8fb56188bf4bf64cd1466c8f62529fa7d47e886b3d1168ff9b501830d1eb6"
+},
+{
+"path": "daily/top-traders/PF_WLFIUSD.json",
+"bytes": 19000,
+"sha256": "5a2daab8c3e6510892e71247fd5e09745ef24249f8e204f1b9e67868cf9f7250"
+},
+{
+"path": "daily/top-traders/PF_WUSD.json",
+"bytes": 43427,
+"sha256": "1cf39660ceb4cd64f12b80c1907ee549e59d09454d31616a8ececb2cb3e46bd2"
+},
+{
+"path": "daily/top-traders/PF_XBTUSD.json",
+"bytes": 53891,
+"sha256": "297502648686a883b06000d627c00dccc2a414ef46cff8743923e80b0947531d"
+},
+{
+"path": "daily/top-traders/PF_XLMUSD.json",
+"bytes": 49257,
+"sha256": "4ed6e8305ef8c0eb21c9d1c6a1ffc489a64e95bbed0ed19a2d922bbc6008db95"
+},
+{
+"path": "daily/top-traders/PF_XMRUSD.json",
+"bytes": 49166,
+"sha256": "e73dfaf88d8ba2380f10c9bc44586cdb0e966ec39a9f020910ce455e8eee4be9"
+},
+{
+"path": "daily/top-traders/PF_XPLUSD.json",
+"bytes": 17366,
+"sha256": "934080da26085389d99d967d86535cbf5415c58937d4158848296ff3ba75dd32"
+},
+{
+"path": "daily/top-traders/PF_XRPUSD.json",
+"bytes": 50788,
+"sha256": "bda52497c8e8dbcc17d264ec9dfea525d68dc442091223eb93e7c6c7320f6f61"
+},
+{
+"path": "daily/top-traders/PF_ZECUSD.json",
+"bytes": 49123,
+"sha256": "dbb2bfc82b42c8e1b67d2c3df59b5dd7963df42bcd7a435932fe6bc64d4063a4"
+},
+{
+"path": "daily/top-traders/PF_ZENUSD.json",
+"bytes": 31131,
+"sha256": "2676929bb84193d2ccc5db4a77a2a6ea83ffdc5684d8e0efe9092ebde932eb31"
+},
+{
+"path": "daily/top-traders/PF_ZKUSD.json",
+"bytes": 38348,
+"sha256": "e11f3e1532f11f166567c7167bf44b9a5eab44ffddd294e77781bd67789e2539"
+},
+{
+"path": "daily/top-traders/PF_ZROUSD.json",
+"bytes": 38895,
+"sha256": "461d6693cf54fd9c8250d8e6c08b5fe8ed9d18e00ddf927c2c052b03e7980446"
+},
+{
+"path": "daily/trade-volume/PF_AAVEUSD.json",
+"bytes": 32250,
+"sha256": "2d748b2d1a270cae97bd2d46a46cc6930ed64dae05ac8d7fbd8ae2d51f061b06"
+},
+{
+"path": "daily/trade-volume/PF_ADAUSD.json",
+"bytes": 29354,
+"sha256": "a6efbf1834f3fc969b07acee6a0b251806191852673fbb3928def7688fc6471e"
+},
+{
+"path": "daily/trade-volume/PF_ALGOUSD.json",
+"bytes": 27967,
+"sha256": "cd38e602ff0e326d32951b23f35b773b24f3c5762c98e580e7c50601c09bb5e8"
+},
+{
+"path": "daily/trade-volume/PF_APEUSD.json",
+"bytes": 27361,
+"sha256": "0f10abaeab1bec54a79758c6237460c9961dbcb77d1e34cb0159a4f08c4620eb"
+},
+{
+"path": "daily/trade-volume/PF_APTUSD.json",
+"bytes": 31417,
+"sha256": "6f9245a7fbc2bd966cc72acb171d8c25b5105a34228b2ca144bbb00fca163730"
+},
+{
+"path": "daily/trade-volume/PF_ARBUSD.json",
+"bytes": 26701,
+"sha256": "b59a5e4e02d0f2ba808dafc33052732ddad5066a8a66ad3684be7284340df4da"
+},
+{
+"path": "daily/trade-volume/PF_ASTERUSD.json",
+"bytes": 7312,
+"sha256": "17d17fe93e410b86adf5160e67ddbefba312ecf92e6d31c9d68e9ef55a164146"
+},
+{
+"path": "daily/trade-volume/PF_ATOMUSD.json",
+"bytes": 33381,
+"sha256": "838f70701e5990d27d3dec0fd4b083b2a47c399e1f7ddeaa3711fd86189541a8"
+},
+{
+"path": "daily/trade-volume/PF_AVAXUSD.json",
+"bytes": 34807,
+"sha256": "ad8e95fd39828ac26a0affcf95ae537c6bcda76533fcef7d626c696a196feb42"
+},
+{
+"path": "daily/trade-volume/PF_AXSUSD.json",
+"bytes": 31398,
+"sha256": "4671db1c3ced61848944120b5723cc954f22c23450f75d381e321a900111f92c"
+},
+{
+"path": "daily/trade-volume/PF_BCHUSD.json",
+"bytes": 33784,
+"sha256": "847722d34cb49be471d23c8f5b8cbb627d3c669dbd60eef3797f81c2b3d4fb6b"
+},
+{
+"path": "daily/trade-volume/PF_BIOUSD.json",
+"bytes": 11970,
+"sha256": "7ea55e5902f9802ec7b2173e318197ba8ba1bed5efbe152f1cef36cc5ea85bcd"
+},
+{
+"path": "daily/trade-volume/PF_BNBUSD.json",
+"bytes": 24768,
+"sha256": "cac4aa274337165ccf104873d98055dd7971d7adef87dd361ad00cdee32b6519"
+},
+{
+"path": "daily/trade-volume/PF_BOMEUSD.json",
+"bytes": 19403,
+"sha256": "cf96d74242e31fa05d8f8f6ecff275724312782c62bc3acc04371a0997730b4d"
+},
+{
+"path": "daily/trade-volume/PF_BONKUSD.json",
+"bytes": 25477,
+"sha256": "a37372a936aea0707c3ea3ef3ccc6a46a960d0afd14ca9b7b2d051fc9595852a"
+},
+{
+"path": "daily/trade-volume/PF_BRETTUSD.json",
+"bytes": 17498,
+"sha256": "b7570e6c74d59e228abc0b4028cc6963d32912bdebddbfb26c8377477ced07d5"
+},
+{
+"path": "daily/trade-volume/PF_CAKEUSD.json",
+"bytes": 12405,
+"sha256": "4324df42fdf27252579caf3f9c0878f125a056f3d1ca8d5c8e1e2bf73b1162ea"
+},
+{
+"path": "daily/trade-volume/PF_CATIUSD.json",
+"bytes": 13404,
+"sha256": "4881b213aa9722ef748d9e1965aae15eab28974b57b8f1dfb26b995dacdc69cc"
+},
+{
+"path": "daily/trade-volume/PF_CFXUSD.json",
+"bytes": 22394,
+"sha256": "c454d2c678f8f3b24054f6541208f89e876076014e1eac3e793da441ca011970"
+},
+{
+"path": "daily/trade-volume/PF_CHILLGUYUSD.json",
+"bytes": 12356,
+"sha256": "d3e81c30c37036babb873066f588ad10f4af08c9d971800b81a8ccb8e2bfa9db"
+},
+{
+"path": "daily/trade-volume/PF_COMPUSD.json",
+"bytes": 28598,
+"sha256": "97d6f7687036a3d053bf48ac514744d6382a53c24ff8d538cd7018090d7fa632"
+},
+{
+"path": "daily/trade-volume/PF_CRVUSD.json",
+"bytes": 28546,
+"sha256": "a55cc81aae4358200f3f743f6f129a5e92d07edc03ccba8cc6402b2662daf462"
+},
+{
+"path": "daily/trade-volume/PF_DASHUSD.json",
+"bytes": 29687,
+"sha256": "57698054d884a64af662facbe610a78e99093d73253aec0d6540e3ec6f41ef8e"
+},
+{
+"path": "daily/trade-volume/PF_DOGEUSD.json",
+"bytes": 30360,
+"sha256": "29ae98368afb951db33d96991e7e569b1950c11fed113c514d5fe78cb6eecda2"
+},
+{
+"path": "daily/trade-volume/PF_DOTUSD.json",
+"bytes": 33983,
+"sha256": "b6fd74f8e3df8a31025c28d7ca063613b3cbfbba2269a1f6828213c3072d1d79"
+},
+{
+"path": "daily/trade-volume/PF_DYDXUSD.json",
+"bytes": 26653,
+"sha256": "d633f56c0d5c045e27d51b4afcc3f3bc7b035514b2a07d8dc7bcb96ff74ecb9d"
+},
+{
+"path": "daily/trade-volume/PF_EIGENUSD.json",
+"bytes": 13967,
+"sha256": "9ce1afd037bd220814e9a184636e1f0801c2835e43819f1900d625ee30a91471"
+},
+{
+"path": "daily/trade-volume/PF_ENAUSD.json",
+"bytes": 18605,
+"sha256": "8522de1f5d43b5809adaddedaf250b1dbc5f274bc775ee98a9c37be261bdeb0b"
+},
+{
+"path": "daily/trade-volume/PF_ENSUSD.json",
+"bytes": 30754,
+"sha256": "34bd28f72719012a7f43eba8a56039e30c8f80eaf1b6d02ddaf6a170bfdae8f6"
+},
+{
+"path": "daily/trade-volume/PF_ETCUSD.json",
+"bytes": 29203,
+"sha256": "c99c89705eefd01654f99208e237c1ed93cfa2aae858c3db821d86bcdd7371fa"
+},
+{
+"path": "daily/trade-volume/PF_ETHFIUSD.json",
+"bytes": 19113,
+"sha256": "0b6fcd73c5b848be950111132e375ade9547d02f6d5d07419d5ee537d0470230"
+},
+{
+"path": "daily/trade-volume/PF_ETHUSD.json",
+"bytes": 37055,
+"sha256": "2ab2c3b4c4288b61cb324fd0d9530cdc34b6dd4ae2cfbb1dc4ea17aa6c375b9d"
+},
+{
+"path": "daily/trade-volume/PF_FARTCOINUSD.json",
+"bytes": 13275,
+"sha256": "22efc724dcce21733ceced631c26511d0cf5937cad029e5f5f6549f49691d5f6"
+},
+{
+"path": "daily/trade-volume/PF_FETUSD.json",
+"bytes": 25137,
+"sha256": "4c3b3f44aa3d23f99b0c32bba90fc145baa4f7169f53488aab452d380a0871fa"
+},
+{
+"path": "daily/trade-volume/PF_FILUSD.json",
+"bytes": 32981,
+"sha256": "b0186dcc44e3dabfe92962c5eb3f717bde80030c8976b473db718aec08e98921"
+},
+{
+"path": "daily/trade-volume/PF_FLOKIUSD.json",
+"bytes": 20559,
+"sha256": "cfd918cf4e005a7edff18211652fc672686f145de5fc4d2c30d09792b26dd8b9"
+},
+{
+"path": "daily/trade-volume/PF_GALAUSD.json",
+"bytes": 29566,
+"sha256": "c39d30d07c2ccc7963ae1cb03c87ee3d9fabf819b76222714651cf057c2e8f53"
+},
+{
+"path": "daily/trade-volume/PF_GOATUSD.json",
+"bytes": 14951,
+"sha256": "a6380e996804df49078e3621e04fc4e6c0768d268916815fc20d5512c3db88da"
+},
+{
+"path": "daily/trade-volume/PF_GRASSUSD.json",
+"bytes": 13398,
+"sha256": "3cf9e089da1c2bb0ba0534e24308026092c6bc7fd9fc25b6924a5b692d9a2d13"
+},
+{
+"path": "daily/trade-volume/PF_HBARUSD.json",
+"bytes": 17480,
+"sha256": "ce610e66d1924f9114485565563f7ef77fff037b3ce22e1f5b8babc88e7a9bad"
+},
+{
+"path": "daily/trade-volume/PF_HYPEUSD.json",
+"bytes": 13614,
+"sha256": "7ceed4e1a47df612a5fa77fb613cae25990d0cdae70972b2578c641efcd86513"
+},
+{
+"path": "daily/trade-volume/PF_ICPUSD.json",
+"bytes": 31252,
+"sha256": "620133d5ebc12270adcf9fa2dcbee0fa2ca0da99cd4ad9e1dd87e23f66895e16"
+},
+{
+"path": "daily/trade-volume/PF_IMXUSD.json",
+"bytes": 26187,
+"sha256": "13ff28cda3795fd3b2fe956682695cc779db79240a9e051ae29cf04972536ad9"
+},
+{
+"path": "daily/trade-volume/PF_INJUSD.json",
+"bytes": 30330,
+"sha256": "9f8429929c1571df190ada6400feae500a602bd3b194aef05d53cad54ab935e8"
+},
+{
+"path": "daily/trade-volume/PF_JTOUSD.json",
+"bytes": 19724,
+"sha256": "688e7c569013228ab4a21cc002ef0e581659d5bedda6cfe1c204b00d968a7623"
+},
+{
+"path": "daily/trade-volume/PF_JUPUSD.json",
+"bytes": 19685,
+"sha256": "944f78eecbfdf494e3b6ab23b4b42a299b08223bc1adef7bda0f8c26c58a5e3b"
+},
+{
+"path": "daily/trade-volume/PF_KAITOUSD.json",
+"bytes": 10891,
+"sha256": "48a2924ee9d3c66d40dc0a0d75534be20412a19d0fb797a5ada351600d249d7e"
+},
+{
+"path": "daily/trade-volume/PF_KASUSD.json",
+"bytes": 21020,
+"sha256": "8a14cd7c9692cc85cdf86ad3425719b817e7fb808c9276b53ec8aa3d8af7b14d"
+},
+{
+"path": "daily/trade-volume/PF_LDOUSD.json",
+"bytes": 25670,
+"sha256": "71333669b1867390562379e3ffe6cdaa06781acb3b20a5faaab5f617cd83db7d"
+},
+{
+"path": "daily/trade-volume/PF_LINKUSD.json",
+"bytes": 34414,
+"sha256": "396ce325c19cf627bd9ba6d6ebdc3b1fc01d041ac7b6c8b51543f526ebfe9925"
+},
+{
+"path": "daily/trade-volume/PF_LTCUSD.json",
+"bytes": 35573,
+"sha256": "8a2afa2e022257713a436dcd43d9f8e0024d3ebd9e04a593eeb6b69ef3fe4612"
+},
+{
+"path": "daily/trade-volume/PF_MELANIAUSD.json",
+"bytes": 13752,
+"sha256": "1b7b73c9132c4a566d05b45c866cd782d19305abc13905da98a663cf8fdf8ad0"
+},
+{
+"path": "daily/trade-volume/PF_MEWUSD.json",
+"bytes": 18732,
+"sha256": "7b4de87cf7ca9415b727f19ef21d16ccd72ebdc56b40a91bec2ffb9c41bc01bf"
+},
+{
+"path": "daily/trade-volume/PF_MNTUSD.json",
+"bytes": 14147,
+"sha256": "bbb4a3b8313620d597745e4e8b29c281820af32565d24681ef27255b2b141d57"
+},
+{
+"path": "daily/trade-volume/PF_MONUSD.json",
+"bytes": 5641,
+"sha256": "1795c6b4929f4cf4592d83fef3fa1c0d3ccd67e667db09c9da6d8d7c0178bc60"
+},
+{
+"path": "daily/trade-volume/PF_MOODENGUSD.json",
+"bytes": 14919,
+"sha256": "4ac6798f64808e648ba85b8c1cd0b9c5ac45fc464d4209d129cd35a517762401"
+},
+{
+"path": "daily/trade-volume/PF_MORPHOUSD.json",
+"bytes": 12637,
+"sha256": "7688916898f56224d4ba1e845d5dcbe8ff1f44c1174f1e149db47cd282b674c8"
+},
+{
+"path": "daily/trade-volume/PF_NEARUSD.json",
+"bytes": 27257,
+"sha256": "341981ae2d470fa1e5cec8e897b4a0a91d053ee5f1fbd1c2c78fc4f093dfe450"
+},
+{
+"path": "daily/trade-volume/PF_NEIROUSD.json",
+"bytes": 16398,
+"sha256": "a20b6ad2af78d3e79ef6b0a774ed15533d6645056584e1bb1970be90ff4ddd38"
+},
+{
+"path": "daily/trade-volume/PF_NOTUSD.json",
+"bytes": 17434,
+"sha256": "f619f2be4bdf59c1352851a0abc1d68114699c6e1b98e2ea07a4e7ac08e16c29"
+},
+{
+"path": "daily/trade-volume/PF_ONDOUSD.json",
+"bytes": 18586,
+"sha256": "229f741202cda8b90deba477bfe7fd8bb8505bf42b09139a83c1d34a23357651"
+},
+{
+"path": "daily/trade-volume/PF_OPUSD.json",
+"bytes": 27313,
+"sha256": "e8cd16ea991287656ee30d5e6a6bd568b9f4e9d1c044de97ac61daefc9f851f8"
+},
+{
+"path": "daily/trade-volume/PF_ORDIUSD.json",
+"bytes": 22541,
+"sha256": "edb8605a7709a1d11118673c740c0604df763053f286af251a85c97cf93a107d"
+},
+{
+"path": "daily/trade-volume/PF_PAXGUSD.json",
+"bytes": 23611,
+"sha256": "63cfb5da30863f2d812674459a941102b7a258b88d3d797c97e1f91f97146ef0"
+},
+{
+"path": "daily/trade-volume/PF_PENDLEUSD.json",
+"bytes": 18915,
+"sha256": "cc1dc33752d64475dcc58495d8e2140fa09061a930de08bdd92751a570f72352"
+},
+{
+"path": "daily/trade-volume/PF_PENGUUSD.json",
+"bytes": 14475,
+"sha256": "fa2dd5f119b4e3b3c9d4ad76c1ddffcde172ce353b19f2e79c20867b8031bf94"
+},
+{
+"path": "daily/trade-volume/PF_PEPEUSD.json",
+"bytes": 31934,
+"sha256": "4eab27fea5b382ae4f7b8e44850060dd58236c4c752ca1991f7204d1044dc589"
+},
+{
+"path": "daily/trade-volume/PF_POLUSD.json",
+"bytes": 15363,
+"sha256": "0ff9f6e3853fd49dcaf6d6b100deef3678baff0cfd875c64f5e8dee80886dfd4"
+},
+{
+"path": "daily/trade-volume/PF_PONSUSD.json",
+"bytes": 205,
+"sha256": "3b6d4aeab066626e4d7cbe876617b012072ab06b12df9e6f8eade0e93d005518"
+},
+{
+"path": "daily/trade-volume/PF_POPCATUSD.json",
+"bytes": 17754,
+"sha256": "145735aa50d3defd4532b5b525fe02e041f2598d6e4855e1f7c0ccc049e04b23"
+},
+{
+"path": "daily/trade-volume/PF_PUMPUSD.json",
+"bytes": 10215,
+"sha256": "2346b29115bf94dad1e6a19c185acefe5c81724bd34fd0c70b93d05798ea3c6e"
+},
+{
+"path": "daily/trade-volume/PF_PYTHUSD.json",
+"bytes": 21216,
+"sha256": "724d01ee876b448a57ecfda22178823d27b37d6b81881d44d690071f4a363767"
+},
+{
+"path": "daily/trade-volume/PF_RENDERUSD.json",
+"bytes": 18171,
+"sha256": "f9afd6fd4a753231e32493b19e24631d567febb8e4c99e4020ceb34fded457ee"
+},
+{
+"path": "daily/trade-volume/PF_RSRUSD.json",
+"bytes": 15129,
+"sha256": "84a9bd50771feeef5cb56b8e14dc15c9203fddbe151ff8d833aec4e29fd833e1"
+},
+{
+"path": "daily/trade-volume/PF_RUNEUSD.json",
+"bytes": 26611,
+"sha256": "bf66cd24088cd148f3c118010f15ffa5f16aa5e6e27b53ae6af17db26fccdda6"
+},
+{
+"path": "daily/trade-volume/PF_SAGAUSD.json",
+"bytes": 19883,
+"sha256": "c2b212d68f336ed8aa35744d73a5d8c6e3430b3ab3794b530241d8014159cdae"
+},
+{
+"path": "daily/trade-volume/PF_SANDUSD.json",
+"bytes": 26853,
+"sha256": "e20a603f9e2b8fa49f87ecc6aac5850ba2213b1bd03352edd54334206f32242c"
+},
+{
+"path": "daily/trade-volume/PF_SEIUSD.json",
+"bytes": 19424,
+"sha256": "7e7333671388a78e6ad94644ab8db9a1627ebeddecf7231bcaf65b77a21ff19c"
+},
+{
+"path": "daily/trade-volume/PF_SHIBUSD.json",
+"bytes": 30438,
+"sha256": "e844c8b58e34d777d1c503b8ad9725f39e8c0983cb4157dae29fd0a013e15b89"
+},
+{
+"path": "daily/trade-volume/PF_SNXUSD.json",
+"bytes": 26544,
+"sha256": "0f0868f20993c1e04801672c85386ed61ff4b52487adc1cd877c9f84280a5290"
+},
+{
+"path": "daily/trade-volume/PF_SOLUSD.json",
+"bytes": 35922,
+"sha256": "57281dd9550785d0eedfa529bf83d0b65771a9594dd55f866b23c28d6db7a639"
+},
+{
+"path": "daily/trade-volume/PF_SPXUSD.json",
+"bytes": 13128,
+"sha256": "33803552786c88c6c24ad1cc221988d9c816c90cbe9685ab479b1090c519a48b"
+},
+{
+"path": "daily/trade-volume/PF_STRKUSD.json",
+"bytes": 19428,
+"sha256": "0c7a4ff2263d0ce6d6fc7d2cee82192afab08d5cc43098fb55500265f8de5e44"
+},
+{
+"path": "daily/trade-volume/PF_STXUSD.json",
+"bytes": 25056,
+"sha256": "637b10e93cf27c1abe3754cf062f0f68053823479c8d3dbf06ff64459adf6bda"
+},
+{
+"path": "daily/trade-volume/PF_SUIUSD.json",
+"bytes": 25766,
+"sha256": "189cec50f4734096fd192da9ba5c7ab3f715aa7ff2ecaf1ff9a4c129576b422d"
+},
+{
+"path": "daily/trade-volume/PF_SUPERUSD.json",
+"bytes": 16729,
+"sha256": "ceaac7405c2e33e5fb1bbc62d47a4aa044c36d8344dd342011406946695a5cc1"
+},
+{
+"path": "daily/trade-volume/PF_SUSHIUSD.json",
+"bytes": 27000,
+"sha256": "0fb4d69216853da5eb9d3e7989ce6603bb920a773e88d83713bc43092cc0ee2b"
+},
+{
+"path": "daily/trade-volume/PF_SYRUPUSD.json",
+"bytes": 9274,
+"sha256": "1f3538184edd4e87017951058835fd4e48553fdf6c558e890a331a6d0acab353"
+},
+{
+"path": "daily/trade-volume/PF_TAOUSD.json",
+"bytes": 19107,
+"sha256": "b3c29e0658e1298b386c69ce9afe32a8e401f62f87ee671922d4b1f1af2585b9"
+},
+{
+"path": "daily/trade-volume/PF_TIAUSD.json",
+"bytes": 25240,
+"sha256": "3292e4d0366a30ea4082ebbd035ad79be0d4c9f8fcea7022b6c8cda536f220ad"
+},
+{
+"path": "daily/trade-volume/PF_TRBUSD.json",
+"bytes": 17529,
+"sha256": "14b82b5420ee3ccc5ee5880eaa2a2faa06d658d5cdc3e65721bd492297927551"
+},
+{
+"path": "daily/trade-volume/PF_TRUMPUSD.json",
+"bytes": 14287,
+"sha256": "e1828bec49af0cf8e9b4f1169931660bd70807e120d45c7e3d411ba57a0f112b"
+},
+{
+"path": "daily/trade-volume/PF_TRXUSD.json",
+"bytes": 28070,
+"sha256": "b4c8a2354bf92b79cefa7281e2c41be2ddcad61d8f2eafb066117626aad0f89d"
+},
+{
+"path": "daily/trade-volume/PF_TURBOUSD.json",
+"bytes": 18841,
+"sha256": "7ab965b585a22fb7566c5cda5d390a0364daf35a1b4832360284ae34e899d150"
+},
+{
+"path": "daily/trade-volume/PF_UNIUSD.json",
+"bytes": 33100,
+"sha256": "146cde9abc99c49336b22ffd6caa172e609168dd78bbaee135124aa4bfa62831"
+},
+{
+"path": "daily/trade-volume/PF_VIRTUALUSD.json",
+"bytes": 12509,
+"sha256": "0659e7554930eaf503faa189022d3231d28d493d7c13df5093caa71850b9c0b4"
+},
+{
+"path": "daily/trade-volume/PF_WIFUSD.json",
+"bytes": 21063,
+"sha256": "68910cfc5277c5bf604ccb2575208cade9f287b11875c39d62c79e670906c299"
+},
+{
+"path": "daily/trade-volume/PF_WLDUSD.json",
+"bytes": 23254,
+"sha256": "c6c63607390c022585072a7f969d0aa91d609382993bae010453e9f9a53352ff"
+},
+{
+"path": "daily/trade-volume/PF_WLFIUSD.json",
+"bytes": 8216,
+"sha256": "476f76b678328b242369ac2462fb0428c0f9d28bef03ec8a8238c5df9920b068"
+},
+{
+"path": "daily/trade-volume/PF_WUSD.json",
+"bytes": 18506,
+"sha256": "8e7727d9095ee1b2c83f745238dfe6a98f982e3ea0fa9978625214950a56761a"
+},
+{
+"path": "daily/trade-volume/PF_XBTUSD.json",
+"bytes": 36779,
+"sha256": "a85ac013c93169b2db50037992523c2eba21d89519219cee5be2ea25473d5006"
+},
+{
+"path": "daily/trade-volume/PF_XLMUSD.json",
+"bytes": 28455,
+"sha256": "8ac8eb73b9365d630e44554da45d6c052bc676355383b573745401077fdeb1be"
+},
+{
+"path": "daily/trade-volume/PF_XMRUSD.json",
+"bytes": 32277,
+"sha256": "9a236e946fd79963d29aaf6dd9a5b81d5ca0b71d130e279ce1c0728f5994d85b"
+},
+{
+"path": "daily/trade-volume/PF_XPLUSD.json",
+"bytes": 7195,
+"sha256": "31a617271241f9e90c3cb35cfffda7cdfcf985041aab2c6ae628715d945d376e"
+},
+{
+"path": "daily/trade-volume/PF_XRPUSD.json",
+"bytes": 29709,
+"sha256": "2c7ac9bc886a08f5ceba0add6caec01ea4012602c8b25eb05788fe7c513cd090"
+},
+{
+"path": "daily/trade-volume/PF_ZECUSD.json",
+"bytes": 31533,
+"sha256": "014eba50561d8c7ba9953042b81decb941dcbf1b2d7a4d08e3326aac785cc56d"
+},
+{
+"path": "daily/trade-volume/PF_ZENUSD.json",
+"bytes": 13424,
+"sha256": "4e6b93b09bc69fa2259edb2665a4b37668046029dcf227a6961e24f7d4c46003"
+},
+{
+"path": "daily/trade-volume/PF_ZKUSD.json",
+"bytes": 16241,
+"sha256": "2ebbdd44304cb5cb93b3c83c38add5b7daa3a3669d4174fd0c4349c04fa7bd3d"
+},
+{
+"path": "daily/trade-volume/PF_ZROUSD.json",
+"bytes": 15921,
+"sha256": "4beef55425d526bdadd811d2800be904ac347740fcdc0d7cf7f3dabed36b37a3"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 352657,
+"sha256": "ccd588f953734010ab71a52676cf96bf28fd2119d591beed8d7e30d982ece844"
+},
+{
+"path": "hourly/long-short-info/PF_AAVEUSD.json",
+"bytes": 298592,
+"sha256": "60361f2158871dba0c59afcbe3230bd2d412add528a39127ad0ae6519b5142ed"
+},
+{
+"path": "hourly/long-short-info/PF_ADAUSD.json",
+"bytes": 305910,
+"sha256": "629df9ec47e2c11696f7330847788cea050ab07995e7c2e7d19b21810030e13d"
+},
+{
+"path": "hourly/long-short-info/PF_ALGOUSD.json",
+"bytes": 294996,
+"sha256": "c70c38f93fdb3cd93892edd076c9b45591140964b82b31626a37c2d529608e6e"
+},
+{
+"path": "hourly/long-short-info/PF_APEUSD.json",
+"bytes": 291999,
+"sha256": "bbe3e554693525fceccecc725650b75888c122abf7acd6072c0511da742d004c"
+},
+{
+"path": "hourly/long-short-info/PF_APTUSD.json",
+"bytes": 292643,
+"sha256": "b205016bfd40bd9870944184554de33df6844401260de1ed7087c7c5e508e6da"
+},
+{
+"path": "hourly/long-short-info/PF_ARBUSD.json",
+"bytes": 296000,
+"sha256": "7caf3a7b012ccc44606226d2440e5208377fa848282a2bc5c6df26de413ab732"
+},
+{
+"path": "hourly/long-short-info/PF_ASTERUSD.json",
+"bytes": 291355,
+"sha256": "b6b63081a70d35598c676173bb9a40dac9f044df35a96a5f3363b3a8294711ff"
+},
+{
+"path": "hourly/long-short-info/PF_ATOMUSD.json",
+"bytes": 295039,
+"sha256": "0cb3d991fae9ff872a193d9980f62e1b923c0f95b654fc966bfc79665c78b228"
+},
+{
+"path": "hourly/long-short-info/PF_AVAXUSD.json",
+"bytes": 300523,
+"sha256": "143d2bdc84f8b045b020bbe6e680120c6a09cf665768b76b6030996efea01cb9"
+},
+{
+"path": "hourly/long-short-info/PF_AXSUSD.json",
+"bytes": 292086,
+"sha256": "6038ef71126a0a48c47e6c484493a2fcf7f22347392ca5f1802044824ce0d6d8"
+},
+{
+"path": "hourly/long-short-info/PF_BCHUSD.json",
+"bytes": 293554,
+"sha256": "1c4d4307b8733c07130a0b5f5a036da99eec96b78c95b995510897361fb1b86a"
+},
+{
+"path": "hourly/long-short-info/PF_BIOUSD.json",
+"bytes": 289346,
+"sha256": "b8162c66e359d4ba4f8d9f2d9ec83902b0907aa49b89d6f924d0809a769ad6cc"
+},
+{
+"path": "hourly/long-short-info/PF_BNBUSD.json",
+"bytes": 298934,
+"sha256": "533c3dab3ca74c45f9226bdb466063c9f6f5ad38475771ca44f5588a9d377538"
+},
+{
+"path": "hourly/long-short-info/PF_BOMEUSD.json",
+"bytes": 291488,
+"sha256": "49c4c7928f702cd0fac38c4575c7793f1f842e2e6d9786a783e24051c8f7ca99"
+},
+{
+"path": "hourly/long-short-info/PF_BONKUSD.json",
+"bytes": 292456,
+"sha256": "be76eb8b9e048186120027ec6a2ebdd290c32fea998b360d5e51a6a4d42502b9"
+},
+{
+"path": "hourly/long-short-info/PF_BRETTUSD.json",
+"bytes": 291967,
+"sha256": "f9853557751c67e3332bbe555ca153b36a28f94a7e1ea9aabc8273b2c1944ccb"
+},
+{
+"path": "hourly/long-short-info/PF_CAKEUSD.json",
+"bytes": 288182,
+"sha256": "e4920a2105e5e9c1d4e4031861bf4b657c2ac0c02823807346b8a4cf48c27416"
+},
+{
+"path": "hourly/long-short-info/PF_CATIUSD.json",
+"bytes": 283017,
+"sha256": "a7b80ad196babbad7b05e82d92d64c450730da07aefe333e69a0f95ebbc19e7d"
+},
+{
+"path": "hourly/long-short-info/PF_CFXUSD.json",
+"bytes": 291998,
+"sha256": "4fa5bfda535c537dbb40c0f41e19fba455c3d9c5e032f1f8ef04c91db9e19812"
+},
+{
+"path": "hourly/long-short-info/PF_CHILLGUYUSD.json",
+"bytes": 287108,
+"sha256": "a5672d9e49f2bd2667e576d8b2a679098fb22b261ca96094711052d72a13e6f5"
+},
+{
+"path": "hourly/long-short-info/PF_COMPUSD.json",
+"bytes": 291989,
+"sha256": "64147bccb741644e8e05292761b2ab523f4c8fed0cd6cf116173790926b4483b"
+},
+{
+"path": "hourly/long-short-info/PF_CRVUSD.json",
+"bytes": 297443,
+"sha256": "d621c3a751e1e23009a77d4edebb05194b5ad985e140be3dc81578742b8a4372"
+},
+{
+"path": "hourly/long-short-info/PF_DASHUSD.json",
+"bytes": 293485,
+"sha256": "363efdf28599e9e8e76024f5f2bab725891e25ae7735a902ad6d8ebec6f62698"
+},
+{
+"path": "hourly/long-short-info/PF_DOGEUSD.json",
+"bytes": 306325,
+"sha256": "6714383d622338cf9472a742b0e880a6bdda5891bc92b9160b519099bd99bd64"
+},
+{
+"path": "hourly/long-short-info/PF_DOTUSD.json",
+"bytes": 299514,
+"sha256": "c735accd6b4facac542bfe58e00f1e3d1517bcd7b506d58aa1aff4ab839aa5aa"
+},
+{
+"path": "hourly/long-short-info/PF_DYDXUSD.json",
+"bytes": 291999,
+"sha256": "f2ae04d165d127d06c26bf8fa9b6fc4bedb0803ca1e8c9bb9e58c7ff4606527c"
+},
+{
+"path": "hourly/long-short-info/PF_EIGENUSD.json",
+"bytes": 291482,
+"sha256": "20ff1b73ef7d796f6ffcbde8e8fb279e23f85301e7925ea26d5d2701d5bdb2fa"
+},
+{
+"path": "hourly/long-short-info/PF_ENAUSD.json",
+"bytes": 294993,
+"sha256": "0de84dfd148c424668667f74833c095ac9d73f2d430c669a4415585402f02538"
+},
+{
+"path": "hourly/long-short-info/PF_ENSUSD.json",
+"bytes": 291998,
+"sha256": "503cd1217743b396fa5387665c8781038e231d87724fc6f95d247df6d2fa750a"
+},
+{
+"path": "hourly/long-short-info/PF_ETCUSD.json",
+"bytes": 292003,
+"sha256": "91eea6e26aa83599676b2565f826be9576b70062a9ada85818a7114dbf4e8067"
+},
+{
+"path": "hourly/long-short-info/PF_ETHFIUSD.json",
+"bytes": 288736,
+"sha256": "c6b86dfbf3cd3e1f6c37cd3413482932dfb875e4d40815a413d574d4bc735a54"
+},
+{
+"path": "hourly/long-short-info/PF_ETHUSD.json",
+"bytes": 312985,
+"sha256": "49d5b727ddc986d82ad5685d5eefb78e4d074d372139e0182a6bb3ea0afe5258"
+},
+{
+"path": "hourly/long-short-info/PF_FARTCOINUSD.json",
+"bytes": 293516,
+"sha256": "571b297a4121a3ec6ab2ca13e0ca1b67508cac54766f9124cafa498eaed03b44"
+},
+{
+"path": "hourly/long-short-info/PF_FETUSD.json",
+"bytes": 295616,
+"sha256": "329700bbcb83eb93a0def3f9157a56c71f5fc7e41f45a690f7bd0a4c1032faac"
+},
+{
+"path": "hourly/long-short-info/PF_FILUSD.json",
+"bytes": 293485,
+"sha256": "854ad8a45f639bc6834aabda90b4e9cf12257b9563ca1656f309c74aa8010102"
+},
+{
+"path": "hourly/long-short-info/PF_FLOKIUSD.json",
+"bytes": 291902,
+"sha256": "1de4f732d01841ede825bca8dbf3893184d32717f62e874c7a46e4c5df928fdd"
+},
+{
+"path": "hourly/long-short-info/PF_GALAUSD.json",
+"bytes": 292064,
+"sha256": "39312a8dba4bcf5b2e2de22513e78f963cef9df304489a6da2736fc84d39462c"
+},
+{
+"path": "hourly/long-short-info/PF_GOATUSD.json",
+"bytes": 291999,
+"sha256": "929e977f5434fa3e9278e5174c2a69e36d6e6526e761519879d9dd12677de07b"
+},
+{
+"path": "hourly/long-short-info/PF_GRASSUSD.json",
+"bytes": 290400,
+"sha256": "c528d6cfa5fc526088444d8e0394425dcdf156951529d915f1ec690e355f8e14"
+},
+{
+"path": "hourly/long-short-info/PF_HBARUSD.json",
+"bytes": 299322,
+"sha256": "6be461400cb544e3e67a7e59ecd83095a7df6a8c8bfee1481aa9ad975ce0e733"
+},
+{
+"path": "hourly/long-short-info/PF_HYPEUSD.json",
+"bytes": 302665,
+"sha256": "1f39e5555b7369c779a09b9bd989a38b768d2f114a403d8b74858f89b9eb3eef"
+},
+{
+"path": "hourly/long-short-info/PF_ICPUSD.json",
+"bytes": 293498,
+"sha256": "668e6e8c302af6dcc41847b9222f7acec99a3dea42bb69b29f859fb8f5622493"
+},
+{
+"path": "hourly/long-short-info/PF_IMXUSD.json",
+"bytes": 291888,
+"sha256": "18ffe7f48bd337567f0888e0566f93aba1e7be3e02d981eecc62c4fd8fd06056"
+},
+{
+"path": "hourly/long-short-info/PF_INJUSD.json",
+"bytes": 294255,
+"sha256": "359c79dca96ec82170bd0eecd6fbb39f2e251959d15653b2ac71497b7c1df945"
+},
+{
+"path": "hourly/long-short-info/PF_JTOUSD.json",
+"bytes": 291998,
+"sha256": "c2d2e9c049846b2ac3d3a097aa5ef3463945cb289c7f8ee368a732a70e690a0b"
+},
+{
+"path": "hourly/long-short-info/PF_JUPUSD.json",
+"bytes": 291998,
+"sha256": "cb08a84f9de183dda7edc75e8ca01f7612184133c7df54e3d6bd67d18672f42c"
+},
+{
+"path": "hourly/long-short-info/PF_KAITOUSD.json",
+"bytes": 288855,
+"sha256": "ff18c05e1b07cde8a8c20bfe2a4e402e662a36e6d4c79d6fac38feca034f2004"
+},
+{
+"path": "hourly/long-short-info/PF_KASUSD.json",
+"bytes": 294140,
+"sha256": "e25a2ba3e69f8fc2ff8a18f8ade14e8a6ffdca7810f0d62f7e0a72ab767c6ab1"
+},
+{
+"path": "hourly/long-short-info/PF_LDOUSD.json",
+"bytes": 291999,
+"sha256": "87e9ef3ea389b2db1ad80ac4c3940f3378af3d750028171f11b5443afe79999b"
+},
+{
+"path": "hourly/long-short-info/PF_LINKUSD.json",
+"bytes": 301343,
+"sha256": "089350208bccbe917d024c849ee0f5fd9fc2b78a5134fb4857ac30aed8f95966"
+},
+{
+"path": "hourly/long-short-info/PF_LTCUSD.json",
+"bytes": 299475,
+"sha256": "d9935cc290c4b467ade899b1f4413eeadad65156214b54c9eec0cf8e5f62c429"
+},
+{
+"path": "hourly/long-short-info/PF_MELANIAUSD.json",
+"bytes": 291980,
+"sha256": "9f6f396f67e2a7b12fa28503cad879864bdac628d72a15499d9ffff2df2f18dd"
+},
+{
+"path": "hourly/long-short-info/PF_MEWUSD.json",
+"bytes": 291962,
+"sha256": "66877337d5309290a150b87e2e2b7668a6c32c873f34d9811857df72c1c222a7"
+},
+{
+"path": "hourly/long-short-info/PF_MNTUSD.json",
+"bytes": 281925,
+"sha256": "097f5a4f4d090a0a89226fa9b5c073504a6a641cf63d0043baba0f021fd5b212"
+},
+{
+"path": "hourly/long-short-info/PF_MONUSD.json",
+"bytes": 266846,
+"sha256": "28acb1a235f9ff9bfdc60cd18ce84f9ab48cc58b2e646ecbec9fef992bf5f402"
+},
+{
+"path": "hourly/long-short-info/PF_MOODENGUSD.json",
+"bytes": 292011,
+"sha256": "333ff14dd509a1b4838f30a899c0601c989aa8ff1a3bd73b9fd9077123211052"
+},
+{
+"path": "hourly/long-short-info/PF_MORPHOUSD.json",
+"bytes": 289270,
+"sha256": "728d5def54c30d98e116b5e6d37f6cd44170cdbc5a7627f434a5fb5808f51d59"
+},
+{
+"path": "hourly/long-short-info/PF_NEARUSD.json",
+"bytes": 299879,
+"sha256": "da33700e47a2117b738d15332bc1510cf4f9035aba5c2d012aa57a51015787de"
+},
+{
+"path": "hourly/long-short-info/PF_NEIROUSD.json",
+"bytes": 291112,
+"sha256": "2d4560e224cc2c4f1699b59e7de5b42a45be71bd0de0d5d80baf89af3064d508"
+},
+{
+"path": "hourly/long-short-info/PF_NOTUSD.json",
+"bytes": 291671,
+"sha256": "6e717172d1c6e6a3c00db6f3a8709578d1cf7128f23fa283a18a072b773ca821"
+},
+{
+"path": "hourly/long-short-info/PF_ONDOUSD.json",
+"bytes": 297548,
+"sha256": "0835bbe5edb5e9169bfe2ad51d238bbd1ff60502390b6c924ae82f6dfe619b53"
+},
+{
+"path": "hourly/long-short-info/PF_OPUSD.json",
+"bytes": 292104,
+"sha256": "43049de6e469b40a887dbf6a2a5239d9ca5e067d353f4791023d9d66c82c450f"
+},
+{
+"path": "hourly/long-short-info/PF_ORDIUSD.json",
+"bytes": 291323,
+"sha256": "e8300a25b0cf4996c249f99ddf9590eb7e235ac5cb34083c01a77537f5090ddd"
+},
+{
+"path": "hourly/long-short-info/PF_PAXGUSD.json",
+"bytes": 298736,
+"sha256": "64f5015c8ada41247f576ddefb799db2cbdd4f99766799b6417f315d98bb59e1"
+},
+{
+"path": "hourly/long-short-info/PF_PENDLEUSD.json",
+"bytes": 291959,
+"sha256": "5b761baab0e8e28726df52e05246d1b01f3439f54e83ea0b1b58286681639c7e"
+},
+{
+"path": "hourly/long-short-info/PF_PENGUUSD.json",
+"bytes": 292494,
+"sha256": "4c6465390a95ff3e10fc6905077495885df5ee3cc78d4211897f67bef2ff180c"
+},
+{
+"path": "hourly/long-short-info/PF_PEPEUSD.json",
+"bytes": 299604,
+"sha256": "87d442e5c05c0c6fd606dcd53cfae3d0d866af0e9a2aab72a33d06ad16ec88a3"
+},
+{
+"path": "hourly/long-short-info/PF_POLUSD.json",
+"bytes": 293282,
+"sha256": "285c75a52ce698012f569321ad6276f1c78141c5f932cb61c4b87b5d445913d1"
+},
+{
+"path": "hourly/long-short-info/PF_PONSUSD.json",
+"bytes": 5352,
+"sha256": "4fb8245846f62c7c49d14feb1b9a703f89b6163a88a993e828f42accfc543405"
+},
+{
+"path": "hourly/long-short-info/PF_POPCATUSD.json",
+"bytes": 291102,
+"sha256": "2a3ce6b2b98ae032ed37e7ae38599dd8df39384715fb2de8acdc63822d5d633a"
+},
+{
+"path": "hourly/long-short-info/PF_PUMPUSD.json",
+"bytes": 293587,
+"sha256": "d7e20e764103a6a98ed4bdc52abea1175639a51fe12f46c1c0c2a2e88d465d91"
+},
+{
+"path": "hourly/long-short-info/PF_PYTHUSD.json",
+"bytes": 291999,
+"sha256": "3653acaf61651a22bca4fa7a1a0129f9d6e827462b4b3e0123857a348eba9e08"
+},
+{
+"path": "hourly/long-short-info/PF_RENDERUSD.json",
+"bytes": 295260,
+"sha256": "fca4574ee6002db9b90ca94f8c88fa0b7e28f1a7a16711b5cfe5bf8724521c49"
+},
+{
+"path": "hourly/long-short-info/PF_RSRUSD.json",
+"bytes": 290108,
+"sha256": "2d753c9230a34286fb5f9158ca9213c3eb6121462298b30aefc083229a477751"
+},
+{
+"path": "hourly/long-short-info/PF_RUNEUSD.json",
+"bytes": 291999,
+"sha256": "6500d9592b57cd14635b067d451411e591e59887235fa9c9cca01dd5bd91401b"
+},
+{
+"path": "hourly/long-short-info/PF_SAGAUSD.json",
+"bytes": 290954,
+"sha256": "14db1e11099acdcf7c85475e8ddf11464bac00a4aa4f14b101ad475ad644eea7"
+},
+{
+"path": "hourly/long-short-info/PF_SANDUSD.json",
+"bytes": 291941,
+"sha256": "f4b4aeabda4508db6a631342ac94d9274701173354b8fc566fcf4efafd899cc5"
+},
+{
+"path": "hourly/long-short-info/PF_SEIUSD.json",
+"bytes": 292130,
+"sha256": "c8d59b552df0fd78a76b7753f6e6c5681021b18294c86560b267ec59eec6a33b"
+},
+{
+"path": "hourly/long-short-info/PF_SHIBUSD.json",
+"bytes": 293508,
+"sha256": "58decfbfd177b85da2780a697e52f42ee592daccab373f205a55ae5c9ee88807"
+},
+{
+"path": "hourly/long-short-info/PF_SNXUSD.json",
+"bytes": 291998,
+"sha256": "bd9868b75c983c07f641b570d21bf7d002162465dafbe25445094876cd0f3262"
+},
+{
+"path": "hourly/long-short-info/PF_SOLUSD.json",
+"bytes": 309640,
+"sha256": "bebda6aa78fb456fbffe7a5c72142a59df109bf9683b22440d7ef56025f7b8f0"
+},
+{
+"path": "hourly/long-short-info/PF_SPXUSD.json",
+"bytes": 291977,
+"sha256": "ea50ec33571d90b889d778a14b5cc92f23e670219e9ac8c6d5463bc4406511c5"
+},
+{
+"path": "hourly/long-short-info/PF_STRKUSD.json",
+"bytes": 291999,
+"sha256": "00a987d0385012a0b5c66f42cb775379a7ab2b8fbd1ae41d4f6efcc3578cd268"
+},
+{
+"path": "hourly/long-short-info/PF_STXUSD.json",
+"bytes": 291960,
+"sha256": "50a1f326e8f35c1838775ed60e58058f3b7a2d3f0b29a24e64c9b40bc340d1a3"
+},
+{
+"path": "hourly/long-short-info/PF_SUIUSD.json",
+"bytes": 301388,
+"sha256": "cf94fa932de754e14ccd7f4667693cbdee369d6a490c78db8481a680a81548e9"
+},
+{
+"path": "hourly/long-short-info/PF_SUPERUSD.json",
+"bytes": 288893,
+"sha256": "fb0d1bcd7a80a74ca375e96264e952065119a72ed7c9c677fd0f5f62c91efdb3"
+},
+{
+"path": "hourly/long-short-info/PF_SUSHIUSD.json",
+"bytes": 292000,
+"sha256": "f09222958eda439d4c28b1bf05b3fda97bc41cd6909d6917ed97abaafc35c830"
+},
+{
+"path": "hourly/long-short-info/PF_SYRUPUSD.json",
+"bytes": 285143,
+"sha256": "4689c4af296bd4da41efc3f5e5ffcd625426f4efd94ce5a6ee0478a3bdfa503e"
+},
+{
+"path": "hourly/long-short-info/PF_TAOUSD.json",
+"bytes": 299318,
+"sha256": "152bab0ed91d9d81eff9d2dca6ef4eca754c3516b7047d8803f04cb9842d2b02"
+},
+{
+"path": "hourly/long-short-info/PF_TIAUSD.json",
+"bytes": 292009,
+"sha256": "be66bd5a0d7edd6b34f0325593b3e7f26243ebef41b516b0a413773c1ed51d55"
+},
+{
+"path": "hourly/long-short-info/PF_TRBUSD.json",
+"bytes": 290387,
+"sha256": "a3b5cde87f91f1d5ceb7a921cc81dd896e852953f794a63755d4859626cbaa43"
+},
+{
+"path": "hourly/long-short-info/PF_TRUMPUSD.json",
+"bytes": 293938,
+"sha256": "ef6dc972686fce1889e0f29da4e30e2087b5735d0e92768bd6e04c9730919f59"
+},
+{
+"path": "hourly/long-short-info/PF_TRXUSD.json",
+"bytes": 294622,
+"sha256": "a4dcd41ecd36ae8181a0756f2e0a8fde311564d062e6f04e1e13a3f6c2f9a8de"
+},
+{
+"path": "hourly/long-short-info/PF_TURBOUSD.json",
+"bytes": 291992,
+"sha256": "56bd5c0e7ed9449c273ee4aff7c78cdf1efc0dfcdd64534294644dc4a9f88a6f"
+},
+{
+"path": "hourly/long-short-info/PF_UNIUSD.json",
+"bytes": 300355,
+"sha256": "9b7b0de7a532582a721de14d832d255c9f51658f05e27d85caa427e74f86735b"
+},
+{
+"path": "hourly/long-short-info/PF_VIRTUALUSD.json",
+"bytes": 292201,
+"sha256": "3a523088d362c37f3988bbe60585e4560b1a263fb4e849aa14ae75b5adfb7d6f"
+},
+{
+"path": "hourly/long-short-info/PF_WIFUSD.json",
+"bytes": 298597,
+"sha256": "ab9d924a7b9159db8815c1dd0bc35cc2dd0a4fe822331e7c59c2bbe0d4bd51ae"
+},
+{
+"path": "hourly/long-short-info/PF_WLDUSD.json",
+"bytes": 294360,
+"sha256": "12e5ffb4b0928ac689955b6614d15cc60cda035cc6f84b58697d7d01d884ffd0"
+},
+{
+"path": "hourly/long-short-info/PF_WLFIUSD.json",
+"bytes": 291725,
+"sha256": "96489ba4e103fb468f52599ae790ea58887e410ceef57844ae0bca0bbab44256"
+},
+{
+"path": "hourly/long-short-info/PF_WUSD.json",
+"bytes": 291996,
+"sha256": "464f2828bfcf411bf248b983156eee80f9fb0670591f7c1d488900eab1fa1f95"
+},
+{
+"path": "hourly/long-short-info/PF_XBTUSD.json",
+"bytes": 320748,
+"sha256": "2e7c9067b4e13e73b35a659e739a9ea48b31df9b7040b8d27c964e1f3518ad72"
+},
+{
+"path": "hourly/long-short-info/PF_XLMUSD.json",
+"bytes": 297957,
+"sha256": "7801e432fef198923db3b82c2b272006e855877b2950ef08b2ff841df835baa6"
+},
+{
+"path": "hourly/long-short-info/PF_XMRUSD.json",
+"bytes": 299249,
+"sha256": "0de4e7425b9cda4cfcdc3559f1e0a23b3f3d486c42ea1613ac40b5e803ef61da"
+},
+{
+"path": "hourly/long-short-info/PF_XPLUSD.json",
+"bytes": 288747,
+"sha256": "d7dd27b55bb949fc35b11558265394fcb6902373fe20676ab1202c05e9f7719a"
+},
+{
+"path": "hourly/long-short-info/PF_XRPUSD.json",
+"bytes": 306670,
+"sha256": "f5be87d6b19a041e7bc00399900270aa55deec4b1ec62a414f97c3186b073d04"
+},
+{
+"path": "hourly/long-short-info/PF_ZECUSD.json",
+"bytes": 306590,
+"sha256": "226598b327078a953f99c51cece99827bb184c8e354556427c9816f7c89c352f"
+},
+{
+"path": "hourly/long-short-info/PF_ZENUSD.json",
+"bytes": 291186,
+"sha256": "53d18e895fd15104af42c9bdd0609797c76487e44691810d650c31b669d9fa6d"
+},
+{
+"path": "hourly/long-short-info/PF_ZKUSD.json",
+"bytes": 291997,
+"sha256": "cdcad921dd678367bc730d32dc79ce50993d3aa01cdb769f31deeae66f05eed2"
+},
+{
+"path": "hourly/long-short-info/PF_ZROUSD.json",
+"bytes": 291998,
+"sha256": "88679a1ed3b0dafe2d8f55282d6ea92774663e596691e772b464e7cb97e6e5f7"
+},
+{
+"path": "universe.csv",
+"bytes": 4272,
+"sha256": "d6bb345884f78facbbefc74882f79c091dd433887a66dc9515ceca0db0939e68"
+}
+]
+}
