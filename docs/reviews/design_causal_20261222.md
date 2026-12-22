@@ -1,7 +1,13 @@
 # Funding design changes as natural experiments: event-study DiD (DESIGNCAUSAL, 2026-12-22)
 
-**Résumé (français).** À compléter après l'estimation ; la section Design ci-dessous est écrite et committée avant
-toute estimation d'effet.
+**Résumé (français).** Quatre changements de formule de funding servent d'expériences naturelles (différence de différences
+par semaine, Callaway-Sant'Anna, bootstrap sauvage par coin). (1) La formule prédit le mécanisme : la part des règlements
+au plancher monte de +0,19 pour +0,18 prévu (Hyperliquid 2023) et de +0,62 pour +0,74 (KuCoin 2026) ; coin par coin,
+l'écart réalisé suit l'écart prévu (pente 1,04 ± 0,17 et 0,74 ± 0,08). (2) L'effet est complet dès le premier règlement
+et ne s'efface pas en 10 à 13 semaines : l'arbitrage ne referme pas un écart de design, seul le prochain changement de
+formule le fait. (3) Les changements observés ont fermé des écarts (KuCoin : −3,5 → +0,1 pb/jour sur les coins les plus
+touchés) sans en créer. Radar : la vitesse d'entrée ne compte pas (Z_max 6 à 13 mois) ; la taille face aux coûts et le
+préavis de 5 à 11 jours des annonces comptent. Pas de voie forward proposée. Design committé avant toute estimation.
 
 ## Design (written and committed before any effect was estimated)
 **Question.** When a venue changes its funding formula, how much do the funding paid by longs, the cross-venue gap
@@ -79,3 +85,76 @@ half-life h days is worth V(Z) = θ_0 · (h/ln 2) · 2^(−Z/h) after an entry d
 cost c when Z ≤ Z_max = h · log2(θ_0 · h / (c · ln 2)). With no measurable fade, the value is θ_0 per day held.
 
 **Venue types.** One estimable event per type: DEX (E1), CEX outside the EEA (E2, E3), EEA-regulated CEX (E4).
+
+## Results (estimated after the Design commit 334f78bc7; B = 1,999, seed 20261222)
+Code `scripts/design_causal.py`, tests `tests/test_design_causal.py` (15 pass), outputs `docs/reviews/design_causal_20261222/`
+(`summary.json`, `att_event_time.csv`, `breaks.csv`, `mech_*.csv`, `synth_*.csv`), panels `data/design_causal_20261222/`. Deviations:
+- E4 keeps the Design's 2026-06-02 (last exact 0.25% print 06-02 06:00 UTC; 10 contracts beyond 0.25% that day); the
+  first exact 0.5% print, 2026-04-15, is PF_MELANIAUSD with its own wider cap (dropped). Bitget/MEXC lack 2023 rows.
+- Added after seeing E1's base week (a premium spike): a pre-mean base (weeks −8..−1), a coin-level mechanism test
+  (each coin's DiD on its own prediction, same-coin controls, HC1 se), and same-venue matching of breaks.
+
+**Average post effect against the formula** (bp a day per unit notional; S as a share; treated / control units):
+
+| Event, outcome | Formula | ATT, base g−1 [95% CI] | ATT, pre-mean base | Pre-trend p | Coin slope (se), n |
+|---|---|---|---|---|---|
+| E1 HL, S (110 / 282) | +0.184 | +0.239 [0.206, 0.273] | +0.188 [0.164, 0.211] | 0.0005 | — |
+| E1 HL, G | −2.85 (post premiums: −3.22, bounds −5.30..−1.13) | −4.25 [−6.14, −2.36] | +0.19 [−1.31, 1.68] | 0.0005 | 1.04 (0.17), 77 |
+| E2 KuCoin, S (131 / 357) | +0.739 | +0.633 [0.590, 0.677] | +0.621 [0.582, 0.659] | 0.0005 | — |
+| E2 KuCoin, G | +1.20 | +1.69 [0.82, 2.56] | +0.96 [0.29, 1.63] | 0.0025 | 0.74 (0.08), 130 |
+| E2 KuCoin, F | +1.20 | +2.75 [1.45, 4.05] | +0.90 [0.19, 1.61] | 0.001 | 0.86 (0.09), 131 |
+| E2 KuCoin, abs. gap (pre level 4.33) | — | −2.12 [−2.71, −1.53] | −2.06 [−2.45, −1.67] | 0.07 | — |
+| E2 KuCoin, G, not-yet-treated controls (e ≤ 5) | +1.20 | +1.05 [−1.43, 3.54] | — | 0.88 | — |
+| E3 KuCoin 8/N, G (210 / 103, daily) | +1.46 | +1.51 [0.51, 2.50] | +1.20 [0.33, 2.07] | 0.43 | 0.09 (0.05), 207 |
+| E4 Kraken cap, G (158 / 672) | +0.78 | +1.62 [−1.18, 4.41] | +2.31 [−0.90, 5.52] | 0.69 | 0.16 (1.00), 146 |
+| E4 Kraken cap, share beyond 0.25%/h | 0 | +0.0004 [−0.005, 0.006] | −0.008 [−0.015, −0.001] | 0.0025 | — |
+
+- E1 abs. gap −2.05 [−3.09, −1.00] (pre-mean); E3 F +1.48 [−1.88, 4.84]; static TWFE on E2: G 1.39, F 1.25, S 0.63.
+- Synthetic control: E1 post gap +3.18 (KuCoin weight 1.0, placebo p 0.50, 4 units); E4 −1.82 (MEXC 1.0, p 0.60, 5
+  units): nothing detected. Kraken: 1.67% of coin-hours sat at ±0.25%/h before E4, 0.84% printed beyond it after.
+
+**Dynamic effects θ(e) by week relative to the change** (base week −1; 95% CI in brackets):
+
+| e | −8 | −4 | −2 | 0 | 2 | 4 | 8 | 12 | 16 |
+|---|---|---|---|---|---|---|---|---|---|
+| E2 S | +0.04 | −0.03 | +0.01 | **+0.66** | +0.67 | +0.64 | +0.64 | +0.65 | +0.51 |
+| E2 G | +0.25 [−1.0, 1.5] | +1.10 [−0.2, 2.4] | +0.72 [−0.2, 1.6] | **+2.09** [1.1, 3.1] | +2.31 [1.2, 3.5] | +2.01 [1.0, 3.0] | +2.36 [1.4, 3.3] | +2.29 [1.2, 3.4] | +0.32 [−1.1, 1.7] |
+| E2 abs. gap | −1.02 | +0.10 | +0.13 | **−1.70** [−2.4, −1.0] | −1.72 | −2.16 | −1.97 | −2.11 | −1.92 |
+| E1 S | +0.13 | +0.02 | +0.07 | +0.06 | +0.09 | **+0.33** | +0.18 | +0.22 | +0.38 |
+
+E3's G by week from 07-14: +0.45, +1.07, +0.90, +1.37, +1.90, ... +2.64 (week 10). **Breaks** (`breaks.csv`): confirmed
+KuCoin's S on 2026-06-22 (E2b) and Kraken's beyond-cap share on 06-16 (E4); unconfirmed, never used: HL's S on 2024-01-01
+(3 weeks after E1), April 2026 mean funding on KuCoin, Gate, OKX and Binance at once (no announcement), OKX's S on 06-08.
+
+## Interpretation
+1. **The formula predicts the mechanism.** The in-band share moves as predicted (E1 +0.19 for +0.18, E2 +0.62 for
+   +0.74); coin by coin the gap change follows the prediction (slope 1.04 ± 0.17 E1, 0.74 ± 0.08 E2: below 1 fits
+   proxy errors or a partial premium response). E2's average G is +0.96 to +1.69 for +1.20; E4 is null as predicted.
+   By E2 cohort (06-01 / 06-22 / 07-13), same-coin DiD 0.15 / 1.28 / 2.28 against 0.84 / 1.00 / 2.12 predicted; the
+   pooled-control CS cohort means (0.25 / 3.52 / 2.00) carry control composition. E3's average (+1.51 for +1.46) is not
+   backed coin by coin (slope 0.09 ± 0.05). E1's averages are not credible: pre-trends reject (p 0.0005), since HL's
+   gap reacts to the premium path differently from the controls by design.
+2. **Speed: immediate, then no fade.** E2's full effect is there in week 0 (S +0.66, abs. gap −1.70) and stays; the dip
+   in weeks 14-16 is composition (only cohort 06-01, whose own effect is 0.0 to 0.4 throughout). 99% of bootstrap draws
+   put G's half-life at the grid top (52 weeks), E3 64%; the lower bound is the window, 13 weeks (E2) and 10 (E3).
+   Not-yet-treated controls give +0.10 (±4.1) by week 4, so the two control groups disagree after week 3. Non-EEA CEX:
+   more than 13 weeks; DEX (E1) and EEA CEX (E4): not identified.
+3. **The changes closed existing gaps; none opened one.** On E2's 70 coins with a predicted change of at least 3 bp/day,
+   the signed gap was −3.54 bp/day in the 8 weeks before (KuCoin's linear form passed its premium through) and +0.07 in
+   the 12 after (daily sd 0.86, AR(1) 0.32). Gaps set by a formula persist (inside a band the rate is pinned whatever the
+   premium does); the venue's next change closes them at once.
+4. **Radar.** V(Z) = θ_0 (h/ln 2) 2^(−Z/h) with h at its 91-day lower bound: a gap is worth θ_0 per day held, and
+   Z_max = h log2(θ_0 h / (c ln 2)) = 218 days at θ_0 = 1.2 bp/day, c = 30 bp (180 to 271 for c = 40 to 20; 338 at
+   θ_0 = 3). Speed does not bind; size does: 1.2 bp/day per unit notional is 0.6 of a 1x two-leg stake, under the T-bill
+   (1.13) and the bar (1.52); 90-day net 0.76 / 0.87 / 0.98 at c = 40 / 30 / 20. Notice binds too: KuCoin published its
+   five changes 5.1 to 11.2 days ahead (search-index times). The radar should rerun `lab/funding_math.py` on each
+   formula announcement and exit, inside that window, the gaps the change will close. E1 is the historical analog of
+   the Orderly clamp gap (R620): funding followed the clamp formula coin by coin.
+5. **No forward-lane proposal**: the changes closed gaps; the half-life exceeds every window (one-event MDE 0.32 bp/day).
+
+## Limits and what was not checked
+- Not computed or read: OI and volume, Bybit (no data), OKX's 2026-10-28 change, rows from 2026-10-01, OKX's 2023
+  formula (S 0 throughout E1). Predictions use settled rates (mid premium for KuCoin's impact premium; E3 assumes in-band
+  prints unchanged; E4 uses post-period hours). Clusters are coins with 1 to 3 treatment dates per event, so shared
+  calendar shocks are absorbed only by the controls; cohort weights are treated as fixed; KuCoin chose its batches.
+  No second source for KuCoin's rates (in-band prints start on the announced dates: a consistency check only).
