@@ -265,3 +265,5 @@ F532,forecast,R567,2026-12-22,R567 parting_v1: PASS,0.2,experiments/parting_v1/P
 F533,forecast,R567-mean,2026-12-22,R567: mean at 3x costs above 0 given ten days or more,0.72,experiments/parting_v1/PREREG.md,,"the same rule made +313 bp a day of trades on 203 other coins, chosen after the fact"
 F536,resolve,R567,2026-12-22,R567 read,,experiments/parting_v1/FINDINGS.md,0,"NULL: +68 bp a day of trades at 3x, t 0.35 on 24 days; -282 at the worst prices"
 F537,resolve,R567-mean,2026-12-22,R567 mean,,experiments/parting_v1/FINDINGS.md,1,+68
+F538,resolve,BSTP1,2026-12-22,BSTP1 read against Hyperliquid,,docs/reviews/open_questions.md,0,net 0.06 bp a day of capital at 2x against 1.21; gap +0.03
+F539,resolve,BSTP1-gap,2026-12-22,BSTP1 gap,,docs/reviews/open_questions.md,0,"+0.03 bp a day, t 0.01, needs 2.08"
