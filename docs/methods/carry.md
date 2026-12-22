@@ -153,6 +153,8 @@ I checked myself on the PDF.
 | o2 | The same equation for the whole book against cash | held | measured once on seen books (CEQ4, `scripts/measure_book_band.py`): not established, t 1.84 at 7 bp and 2.07 at 14; switching on last month's yield alone loses (t −2.1); the gain is the Bitfinex leg's, and a plain ±0.7 bp band on a 50-day mean does as well |
 | p | What the funding formula hides: the option value of a pinned rate (CEQ3, `scripts/measure_capped_funding.py`), and the gap split into the formula's part and the premium's part (CEQ2, `scripts/measure_gap_split.py`) | held | the formula is checked hour by hour; both reads wait for the full Hyperliquid set |
 | q | Slots chosen for a stake that venue failure limits, not variance (SLOT1, `scripts/measure_slots.py`) | held | open |
+| r | The two EU-regulated venues, One Trading against Bitstamp (`lab/eu_perps.py`; funding rules in `docs/reviews/venue_access_fr_20261110.md`, addendum of 2026-12-22) | held, 2026-01 to 2026-12-21 | climbed once: 7.0 bp a day in development, 3.5 with One Trading's halved rule, **0.90 on October-December (R566, NULL, under the bill)**. Both premiums had gone back inside their flat zones |
+| s | Price partings between venues in a crash (CB1, CB2, `scripts/run_parting.py`) | held | 100 bp partings do not pay (CB1). Those of 500 bp still open an hour later pay only while funding is calm on both venues; otherwise the gap is the funding to come. R567 tests it on 659 other coins |
 
 ## 6. Retained (one line each)
 - The funding rate is the venue's formula. Read the rule page before the data; most of the field's numbers are

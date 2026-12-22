@@ -149,3 +149,42 @@ Each lane was frozen before its own statistic. Excess is over a 4% hurdle on the
 - ESMA statement, 24 Feb 2026: https://www.esma.europa.eu/sites/default/files/2026-02/ESMA35-243228190-8024_-_Public_statement_on_derivatives_in_scope_of_the_CFD_product_intervention_measures.pdf
 - Binance and France (secondary): https://cointelegraph.com/news/binance-eu-service-limits-july-1-mica-effect and https://theblock.co/post/406766
 - Kohen Avocats, 7 Nov 2026: https://kohenavocats.fr/?p=2163381
+
+## Addendum of 2026-12-22: the AMF's decision on perpetuals, and two EU-regulated venues
+**What was read.** The AMF's product decision of 1 August 2019 as amended on 19 November 2026 (in force 3 December 2026),
+the PDF in full. One Trading's and Bitstamp's own pages. A Haiku reader looked for country lists; what only the press says
+is marked so. This is not legal advice.
+
+**The decision (articles 1 and 2, annex I).**
+- It names a new product, the "contrat perpétuel sur crypto-actif" (CPCA), and a "plateforme de négociation de CPCA": a
+  trading venue of the EU, or one of another country "offrant à la négociation des CPCA" when that country has an
+  investor-protection framework and a cooperation agreement with the AMF. It names no venue.
+- Minimum initial margin for a retail client on a crypto-asset: **10% (10x) for a CPCA traded on such a venue, 50% (2x) for
+  any other** (annex I, point 4). Shares 20% (point 5).
+- On such a venue the duties fall on the investment firm that gives the client access (article 2.2). Positions are closed
+  progressively at half the margin; losses cannot exceed the account.
+- **For the lab:** Kraken's contract list (2026-12-14) marks 189 of 195 perps `mtf: true`, and 134 carry a 10% retail
+  schedule. On the 55 others, count 2x. Hyperliquid was not on the AMF's blacklist export of 14 December; Aster and
+  ApeX were.
+
+**Two venues the lab had never compared.**
+
+| | One Trading (Amsterdam) | Bitstamp Financial Services (Ljubljana; owned by Robinhood) |
+|---|---|---|
+| Licence | OTF, supervised by the AFM, MiFID II | MTF, supervised by the ATVP |
+| Leverage, retail | up to 10x, after an appropriateness test | up to 10x |
+| Fees, maker / taker | −0.5 / +1.5 bp by API; 10 / 20 bp in the app | −0.5 / +1.5 bp ("introductory") |
+| Funding | every 4 h: r (0.179 bp) + the premium beyond ±5 bp, **halved on 2026-09-24 between 08:00 and 12:00 UTC**; its page gives the halved form without r outside the band | every 8 h: the premium beyond ±1 bp; no interest term |
+| France, on its own pages | not named, neither in nor out; terms §6.2 keep the right to refuse countries; published in English, Lithuanian, Polish, Portuguese and Romanian | not named; "some countries: professionals only", the list was not found; its key information document exists in French |
+| France, in the press | Revolut X, which routes to it, leaves France out at launch with Belgium, Germany, Spain and Italy (Cryptoast, The Paypers) | nothing found |
+
+**Status:** access from France is not established for either. R566 found nothing to hold there today (0.90 bp a day of
+capital, under the bill), so the question is not urgent.
+
+Sources, read 2026-12-22: [AMF decision](https://www.amf-france.org/sites/institutionnel/files/private/2026-12/D%C3%A9cision%20d%27intervention%20sur%20les%20CFD%20du%201er%20ao%C3%BBt%202019%20modifi%C3%A9e%20le%2019%20novembre%202026.pdf),
+[One Trading funding](https://docs.onetrading.com/futures/funding-rate-methodology), [fees](https://www.onetrading.com/fees),
+[eligibility](https://support.onetrading.com/hc/en-gb/articles/34863040867729-Am-I-eligible-to-trade-futures),
+[Bitstamp trading information](https://www.bitstamp.net/derivatives/perpetual-futures/trading-information/),
+[fees](https://www.bitstamp.net/legal/fee-schedule/perpetuals-related-services/),
+[Cryptoast on Revolut X](https://cryptoast.fr/revolut-x-futures-crypto-effet-levier-europe/),
+[The Paypers](https://thepaypers.com/crypto-web3-and-cbdc/news/revolut-x-launches-regulated-crypto-futures-in-europe-via-one-trading).
