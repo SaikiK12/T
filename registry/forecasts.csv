@@ -314,3 +314,6 @@ F583,forecast,R575-coins-age,2026-12-22,"R575: the same on coins since their lis
 F584,resolve,R575-fx-age,2026-12-22,R575 read,,experiments/trend_age_v1/FINDINGS.md,0,"OPEN: b -0.34 a month per doubling, t -1.36, needed -1.73"
 F585,resolve,R575-coins-age,2026-12-22,R575 read,,experiments/trend_age_v1/FINDINGS.md,0,"NOT AGE: b +0.08, t 0.49"
 F586,forecast,ONEX3,2026-12-22,"ONEX3: short One Trading and long trade.xyz on the 14 stock contracts not seen, net of costs, above cash and not through one contract",0.20,docs/reviews/open_questions.md,,"seen on one contract, 97 days; carry on stocks passes 25% here"
+F587,forecast,POINTS1-median,2026-12-22,"POINTS1: median value per dollar of volume above 5 bp over the launched programmes other than Hyperliquid and Lighter",0.40,docs/reviews/open_questions.md,,"two seen at 24 and 11 bp are the famous ones; the others are probably lower"
+F588,forecast,POINTS1-mean,2026-12-22,"POINTS1: mean with a zero for each programme two years old without a token above 5 bp",0.30,docs/reviews/open_questions.md,,"one or two large ones may carry a mean"
+F589,forecast,SEL1,2026-12-22,"SEL1: the formula's error is at least 10% under the better rival's on both Kraken and Gate",0.35,docs/reviews/open_questions.md,,"the shrinkage is surely real; a transferred slope beating the book's own past average on both is not"
