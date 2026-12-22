@@ -399,6 +399,7 @@ Read by task, not the whole list.
   - [House vaults reproduced from raw public data (HLP, LLP, JLP, GM, MLP), tails, haircut and a small stake's net, 2026-12-22](docs/reviews/vaults_repro_20261222.md)
   - [Pending power: which open rounds can decide, by when, and which bots to stop, 2026-12-22](docs/reviews/pending_power_20261222.md)
   - [Pooled structural carry: breadth does not help; the design gap is Kraken's long-side funding (2026-12-22)](docs/reviews/carrypool_20261222.md)
+  - [Edge campaign: state, findings and the ranked queue (2026-12-22)](docs/reviews/campaign_state_20261222.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

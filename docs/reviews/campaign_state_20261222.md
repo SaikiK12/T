@@ -1,0 +1,79 @@
+# Edge campaign: state, findings and the ranked queue (2026-12-22)
+
+This is the checkpoint of the campaign the owner asked Kiro to run on 2026-12-21/22. Campaign 1 ran four parallel
+tracks (A–D). Wave 2 then ran single units, one at a time, because sub-agent launches are throttled. Everything below
+is on `kiro/campaign-1` ([PR #107](https://github.com/SaikiK12/T/pull/107)). The workflow is in
+[`docs/guides/CAMPAIGN_WORKFLOW.md`](../guides/CAMPAIGN_WORKFLOW.md).
+
+## 1. What the evidence says now
+
+- **No strategy has passed the money gate.**
+- **The lab's one paying mechanism is Kraken's perpetual funding paying longs**
+  ([carrypool review](carrypool_20261222.md); [funding math](funding_math_20261222.md)).
+  - On the history before the forward windows (2026-01-01..10-21), every pair long Kraken pays after costs. Kraken >
+    Hyperliquid, the pair the owner can trade, nets 5.54 bp/day at 1x and 3.15 at 3x.
+  - Every other venue without an interest term (Deribit, Bitfinex, dYdX) nets −0.69 bp/day when used as the long leg.
+  - Pooling dilutes the edge: the six-pair EEA book only matches cash, and the all-venue book is below it.
+  - The "design gap" is therefore not mainly structural: the formula's 3 bp/day is real, but the money comes from
+    Kraken's discount.
+  - It is shrinking. Kraken > HL netted 12.1 bp/day in January and 3.4 in October.
+  - R510 (forward, 30 days) PASS at 3.97 bp/day net fits that recent level. R509's look 1 (about 2027-02-17) and its
+    180-day look decide.
+- **House vaults reproduce, but their excess is smaller than the headline** ([vaults review](vaults_repro_20261222.md)).
+  - HLP + LLP earn about 2.9 bp/day in 2026 to 11-10, which is about 1.9 bp/day over the T-bill.
+  - HLP's 2026 is one event: 700 of its 925 bp came in a single fortnight.
+  - What a stake keeps depends on a drain hazard nobody has measured. The 1-in-20-year loss is 0.5% if a drain is
+    rare, and 38–50% if it happens more than 5% a year.
+  - Vault returns are uncorrelated with carry day to day. The one shared crash day is 2025-10-11.
+- **Most forward tests cannot decide** ([power audit](pending_power_20261222.md)). Of 79 lane-books, 4 can decide on
+  time, 32 are monitors and 26 are kill candidates. The hourly flow-paper bot ticks 17 books, and none of them can
+  decide.
+- **The process review** ([process v2](process_v2_20261222.md)): the lab's tests are sound, but its search is
+  mis-aimed.
+  - Structural mechanisms pass 16% of the time, pattern searches 3.8%.
+  - 29% of cells with a positive gross are net ≤ 0 after costs.
+- **New verdicts this campaign** (costs at 1x / 2x / 3x are in each FINDINGS):
+  - R600–R602 carry: NULL / NULL / LEVER_NONE;
+  - R650–R652 forced flows: NULL;
+  - R700 maker at latency: NULL. The fill itself is the adverse event: the move after a fill is −1.4 bp, against a
+    half-spread of 0.2–0.8 bp;
+  - R701 lead-lag: BELOW_COST;
+  - R750 macro releases: PARTIAL, weak;
+  - R751 event-day straddle: NULL;
+  - R752 stablecoin lending: FAIL;
+  - R755 weekend straddles: PARTIAL, and they close at 2x;
+  - R800 trend: CONFIRMED on 2013–2019 only, with no alpha since 2021.
+- **Bugs confirmed, fixed in new versioned modules, frozen originals untouched:**
+  - `lab/xfund_v3.py`: reused tickers;
+  - `lab/dated_symbols.py`: BNBUSD parsing;
+  - `lab/liquidation.py`: documented liquidation formulas;
+  - `lab/tbill.py`: DTB3 is a discount rate, so the hurdle was about 2.5% too low, relative;
+  - `lab/stats_v2.py`: overlapping-horizon Newey-West t inflated by up to 1.22×;
+  - `lab/anytime_v2.py`: bandwidth off by one at cubes;
+  - `lab/policy.py`: ties in the IC;
+  - `lab/screen.py`: one holdout close leaked into validation;
+  - `lab/tearsheet.py`: constant-stream Sharpe;
+  - the integrity reader: four false errors, now zero.
+
+## 2. Ranked queue for the next session
+
+| # | Unit | Why | Where to resume |
+|---|---|---|---|
+| 1 | REAUDIT: do the bugs above flip any past CONFIRMED / DATA_PASS / PASS verdict? | The empirical truth of the lab's wins. The Newey-West overlap inflation applies to the FOUNDATION rule itself. | Worktree `wt-reaudit`, branch `kiro/w3-reaudit` (empty). Rounds R900–R909 are reserved for reruns. |
+| 2 | Owner account checks (no code) | Kraken EEA perps access and leverage. Do Kraken Earn balances and Hyperliquid USDC keep earning while posted as margin? That adds about +1.5 bp/day if so. | [funding math §4](funding_math_20261222.md) |
+| 3 | Kraken / Hyperliquid maker-fill study | Execution is the lever on the one paying edge. At 3x costs Kraken > HL keeps 3.15 bp/day, so cutting costs is worth more than adding pairs. | New unit; R498's Gate maker method is the template. |
+| 4 | R702 zero-fee maker, hedged | The only open microstructure route, using Lighter's 300 ms taker delay. The recording is complete (4.05 usable hours); write and lock the implementation, then run discovery and the holdout. | `T-micro`, handoff "MICRO2" (summarised in the PR) |
+| 5 | Vault drain hazard | Counting pool-years from DefiLlama's derivatives TVL replaces the assumed hazards, which drive the stake result. | `wt-vaults` |
+| 6 | Identity guard (BUGDATA work in progress) | Ticker reuse across venues (the NU case). The draft `lab/identity_guard.py` is unverified. | `wt-bug-data`, branch `kiro/w2-bug-data` |
+| 7 | STATUS rewrite + generated findings ledger | So the owner reads the state in one page. | `wt-findings-docs` (not started) |
+| 8 | Cost map, engine parity, ops health, frontier scan | Drafts exist for the cost map and the frontier scan; the other two are not started. | `wt-costwall`, `wt-frontier`, `wt-engine-parity`, `wt-ops-health` |
+
+## 3. Operational notes
+- **R754's forward workflow** (`.github/workflows/claude-d-macro-release-fwd.yml`) exists only on this branch.
+  Scheduled workflows run from the default branch, so PR #107 must be merged before R754's first event on
+  2027-01-08, or that event is lost.
+- **Id blocks Kiro uses:** rounds R600–R919, methods M900–M1199, forecasts F420–F459 (the default branch owns
+  F300/F301). This was posted on issue #7.
+- **Sub-agent launches:** the session allows one at a time, and about half of them were throttled. A throttled launch
+  sometimes starts, takes its lock and then dies. The `campaign/locks/<UNIT>` rule stops two instances from running at
+  once.
