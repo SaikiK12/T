@@ -200,6 +200,95 @@ class PublishedValues(unittest.TestCase):
 
 
 @unittest.skipUnless(HAS_KAT, "data/a_funding_kat_20261222 not present (gitignored)")
+class NewVenues(unittest.TestCase):
+    """NEWVENUES (2026-12-22): each venue's worked examples, plus one settled rate from its own public history
+    (fetched 2026-12-22 from the API named in the comment) reproduced by the formula."""
+
+    def test_extended_doc_examples_and_published_rates(self):
+        bp = 1e-4
+        self.assertAlmostEqual(fm.extended_rate(0.0003), 0.0000125, places=15)     # +0.03% -> +0.00125%
+        self.assertAlmostEqual(fm.extended_rate(0.0010), 0.0000625, places=15)     # +0.10% -> +0.00625%
+        self.assertAlmostEqual(fm.extended_rate(-0.0008), -0.0000375, places=15)   # -0.08% -> -0.00375%
+        rwa = dict(interest_8h=fm.EXTENDED_RWA_I8, scaling=fm.EXTENDED_RWA_SCALING, cap_h=0.01)
+        self.assertAlmostEqual(fm.extended_rate(0.0010, **rwa), 0.00003125, places=15)  # docs: +0.003125%
+        self.assertAlmostEqual(fm.extended_rate(0.0, **rwa), 0.0000021875, places=16)   # docs: "~0.00022%"
+        self.assertAlmostEqual(fm.extended_rate(0.5), 0.0025)                            # BTC/ETH hourly cap 0.25%
+        # published: BTC-USD prints and pays the neutral 0.00125% as 0.000013 (api/v1/info/BTC-USD/funding),
+        # XAU-USD (RWA order book) as 0.000002 on 375 of 384 hours 2026-12-06..22 (api/v1/info/XAU-USD/funding)
+        self.assertAlmostEqual(fm.published_round(fm.extended_rate(0.0)), 0.000013, places=15)
+        self.assertAlmostEqual(fm.published_round(fm.extended_rate(0.0, **rwa)), 0.000002, places=15)
+        self.assertAlmostEqual(-0.5 * 60_000 * 0.000013, -0.39)                 # docs: long 0.5 BTC pays $0.39
+        self.assertAlmostEqual(24 * fm.extended_rate(0.0, **rwa) / bp, 0.525)   # 0.525 bp/day neutral RWA
+
+    def test_extended_prime(self):
+        # docs example: OI limit $2M; +$300k -> 0.3 x 0.003% = 0.0009%; +$50k -> floor 0.0005%; -$1.5M -> -0.003%
+        self.assertAlmostEqual(fm.extended_prime_rate(300_000, 2_000_000), 0.000009, places=15)
+        self.assertAlmostEqual(fm.extended_prime_rate(50_000, 2_000_000), 0.000005, places=15)
+        self.assertAlmostEqual(fm.extended_prime_rate(-1_500_000, 2_000_000), -0.00003, places=15)
+        self.assertAlmostEqual(fm.extended_prime_rate(0.0, 2_000_000), 0.000005, places=15)
+        # published: SHOP-USD (Prime) paid +0.000005 on 359 of 384 hours (api/v1/info/SHOP-USD/funding)
+        self.assertAlmostEqual(fm.published_round(fm.extended_prime_rate(40_000, 2_000_000)), 0.000005, places=15)
+
+    def test_pacifica(self):
+        # published: BTC settled 0.0000125 on 411 of 1000 hours 2026-11-11..12-22 (api/v1/funding_rate/history)
+        self.assertAlmostEqual(fm.pacifica_rate(0.0), 0.0000125, places=15)
+        self.assertAlmostEqual(fm.pacifica_rate(0.0004), 0.0000125, places=15)    # inside the +-0.05% band
+        self.assertAlmostEqual(fm.pacifica_rate(-0.002), (-0.002 + 0.0005) / 8, places=15)
+        self.assertAlmostEqual(fm.pacifica_rate(1.0), 0.04)                        # +-4%/h cap
+
+    def test_apex(self):
+        self.assertAlmostEqual(fm.APEX_I_H, 0.0000125, places=15)                  # docs: (0.06% - 0.03%)/24
+        self.assertAlmostEqual(5 * 65_000 * 0.0001, 32.5)                          # docs: 5 BTC long pays 32.5 USDT
+        # published: BTC-USDT 0.00001250 every hour (api/v3/history-funding), the interest alone
+        self.assertAlmostEqual(fm.apex_rate(0.0, -0.0000625, 0.0000625), 0.0000125, places=15)
+        self.assertAlmostEqual(fm.apex_rate(0.01, -0.0000625, 0.0000625, cap_h=0.000469), 0.000469)
+
+    def test_orderly(self):
+        f = fm.orderly_premium_function
+        self.assertAlmostEqual(f(0.004), 0.004)
+        self.assertAlmostEqual(f(0.01), 0.005 + 0.005 * 2)          # medium: slope 2
+        self.assertAlmostEqual(f(0.02), 0.025 + 0.005 * 4)          # large: slope 4
+        self.assertAlmostEqual(f(-0.01), -0.015)
+        # published: PERP_BTC_USDC settled 0.00010000 at 2026-12-22 00:00 (v1/public/funding_rate_history): any average
+        # premium within cap_ir (+-0.04%) of the 0.01% interest gives the interest
+        self.assertAlmostEqual(fm.orderly_rate(0.0002, cap_ir=0.0004, floor_ir=-0.0004), 0.0001, places=15)
+        # most markets pull only +-0.01%: a -0.05% premium pays -0.04%, not HL's floor_band -0.0
+        self.assertAlmostEqual(fm.orderly_rate(-0.0005), -0.0004, places=15)
+        self.assertAlmostEqual(fm.floor_band(-0.0005), 0.0, places=15)
+        # published: PERP_BNB_USDC (interest 0 in v1/public/info) settled 0.0 on 47 of 48 periods 2026-12-06..22
+        self.assertEqual(fm.orderly_rate(0.0001, interest=0.0, cap_ir=0.0005, floor_ir=-0.0005), 0.0)
+        self.assertAlmostEqual(fm.orderly_rate(0.0, interval_h=4.0), 0.00005, places=15)   # 4 h: interest / 2
+
+    def test_aevo(self):
+        # docs: index 15,000, impact bid 15,500, ask 15,600 -> premium 3.33%, 8 h 3.283%, capped 3%, 0.375%/h; +8 BTC
+        # pays 0.00375 x 15,000 x 8 = 450 USDC
+        p = fm.impact_spread_premium(15_500, 15_600, 15_000)
+        self.assertAlmostEqual(fm.floor_band(p), 0.0333333333 - 0.0005, places=9)
+        self.assertAlmostEqual(fm.aevo_rate(p), 0.00375, places=12)
+        self.assertAlmostEqual(fm.aevo_rate(p) * 15_000 * 8, 450.0, places=6)
+        # published: BTC-PERP prints the neutral 0.00125%/h as 0.000012 (funding-history, 2026-12-22)
+        self.assertAlmostEqual(fm.aevo_paid_rate(fm.aevo_rate(0.0)), 0.000012, places=15)
+
+    def test_paradex_index(self):
+        # two published funding/data rows of BTC-USD-PERP 5 s apart (2026-12-22 17:09:38 and :43 UTC): the index grows
+        # by the funding premium x dt / 8 h; the mean of the two premia reproduces it to 2e-4 relative
+        i0, p0, i1, p1 = 25440.28789804893156, 2.86784570452739384, 25440.2883952287153, 2.858846154806227174
+        step = fm.paradex_index_step(i0, 0.5 * (p0 + p1), 5.0) - i0
+        self.assertAlmostEqual(step / (i1 - i0), 1.0, delta=2e-4)
+        self.assertEqual(fm.paradex_index_step(i0, p0, 31.0), i0)                   # a gap over 30 s accrues nothing
+        spot = p1 / 0.00006331156953
+        self.assertAlmostEqual(fm.paradex_funding_per_notional(i0, i1, spot) * 28_800 / 5.0, 0.0000633, delta=2e-7)
+        self.assertAlmostEqual(fm.daily_rate("paradex_tradfi", 0.0) / fm.BP, 1.5)
+
+    def test_new_structural_gaps(self):
+        self.assertAlmostEqual(fm.daily_rate("extended", 0.0) / fm.BP, 3.0)
+        self.assertAlmostEqual(fm.daily_rate("pacifica", 0.0) / fm.BP, 3.0)
+        self.assertAlmostEqual(fm.daily_rate("aevo", 0.0) / fm.BP, 3.0)
+        self.assertAlmostEqual(fm.daily_rate("orderly", 0.0) / fm.BP, 3.0)
+        self.assertAlmostEqual(fm.structural_gap("orderly_zero", "okx") / fm.BP, 3.0)
+        self.assertAlmostEqual(fm.structural_gap("extended_rwa", "extended") / fm.BP, 2.475)
+
+
 class FetchedSamples(unittest.TestCase):
     def _csv(self, name):
         with open(KAT / name, newline="") as f:
