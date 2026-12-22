@@ -1,0 +1,7 @@
+== verdict sample: events per year {'2024': 32, '2025': 30, '2026': 29}
+T1: events 91 gross 27.393 bp (t 1.33); net 1x 15.393 (t 0.75); net 2x 3.393 (t 0.17, boot t 0.16); net 3x -8.607; placebo diff 19.817 (t 0.88, n 91); without largest 8.308; bp/day 1x 1.315; rule PARTIAL
+T2: events 91 gross -27.393 bp (t -1.33); net 1x -39.393 (t -1.92); net 2x -51.393 (t -2.50, boot t -2.48); net 3x -63.393; placebo diff -19.817 (t -0.88, n 91); without largest -45.146; bp/day 1x -3.366; rule PARTIAL
+== discovery sample: events per year {'2021': 32, '2022': 32, '2023': 32}
+T1: events 96 gross -28.56 bp (t -1.04); net 1x -40.56 (t -1.48); net 2x -52.56 (t -1.92, boot t -1.99); net 3x -64.56; placebo diff -17.688 (t -0.54, n 96); without largest -45.677; bp/day 1x -3.556; rule PARTIAL
+T2: events 96 gross 28.56 bp (t 1.04); net 1x 16.56 (t 0.60); net 2x 4.56 (t 0.17, boot t 0.17); net 3x -7.44; placebo diff 17.688 (t 0.54, n 96); without largest 1.937; bp/day 1x 1.452; rule PARTIAL
+VERDICT T1 PARTIAL T2 PARTIAL

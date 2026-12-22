@@ -348,3 +348,8 @@ b_liqlag_v1,flow
 c_maker_lat_v1,micro
 c_leadlag_v1,micro
 c_zerofee_hedge_v1,micro
+d_macro_release_v1,events
+d_event_vol_v1,options
+d_defi_yield_v1,vaults
+d_macro_release_fwd,events
+d_macro_release_fwd_v2,events

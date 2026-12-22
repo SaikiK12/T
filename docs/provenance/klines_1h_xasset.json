@@ -1,0 +1,59 @@
+{
+"folder": "data/klines_1h",
+"source": "https://data.binance.vision data/futures/um monthly klines 1h (zip CRC checked), BTCUSDT/ETHUSDT through 2026-11-30",
+"script": "lab/data.py build('klines','1h',end='2026-11-30')",
+"recorded_utc": "2026-12-21T19:00:37Z",
+"excluded": [],
+"files": 3,
+"bytes": 9163204,
+"combined_sha256": "ed5772eeb98c7f2bc8e70e842536a40aad327d74b07aebba72f67b755cb71ba5",
+"subfolders": {
+".": {
+"files": 3,
+"bytes": 9163204
+}
+},
+"hourly_coverage": {
+"": {
+"files": 2,
+"bars": 121248,
+"files_with_holes": 0,
+"holes": 0,
+"first": 1577836800000,
+"last": 1796079600000
+}
+},
+"coverage": {
+"": {
+"BTCUSDT": {
+"first": 1577836800000,
+"last": 1796079600000,
+"bars": 60624,
+"holes": 0
+},
+"ETHUSDT": {
+"first": 1577836800000,
+"last": 1796079600000,
+"bars": 60624,
+"holes": 0
+}
+}
+},
+"file_hashes": [
+{
+"path": "BTCUSDT.parquet",
+"bytes": 4646094,
+"sha256": "106179b097819edfbf2f614c28dbe7e66dee27e286f71d7af9a98eee14f130f3"
+},
+{
+"path": "ETHUSDT.parquet",
+"bytes": 4516610,
+"sha256": "3ce4835159f1892257d3862d2ba31dc5230388534a9e4cbcec9a988bdb5eeddd"
+},
+{
+"path": "manifest.json",
+"bytes": 500,
+"sha256": "11b5c2201934ca0ea82b87ce58e333e0d807efbaba35daa1c6ea6bed9c0db3d9"
+}
+]
+}

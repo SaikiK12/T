@@ -1,0 +1,5 @@
+window ['2024-11-21', '2026-11-29'], calendar event days 62, events used 62, qualifying days {'BTC': 739, 'ETH': 734}
+half-spread (vol points) by year {'BTC': {'2024': {'half_iv': 0.5268869078205468, 'days': 41}, '2025': {'half_iv': 0.34659775284553795, 'days': 365}, '2026': {'half_iv': 0.481591931935368, 'days': 333}}, 'ETH': {'2024': {'half_iv': 1.2637895964775254, 'days': 41}, '2025': {'half_iv': 0.9018698285725398, 'days': 365}, '2026': {'half_iv': 1.051599736116409, 'days': 333}}}
+T1: events 62 gross 3.825 bp (t 0.18); net 1x -5.135 (t -0.24); net 2x -14.094 (t -0.66, boot t -0.82, p 0.790); net 3x -23.054; contrast 6.223 (t 0.26, n 62); without largest -9.814; bp/day 1x -0.431; rule NULL
+T2: events 62 gross -3.825 bp (t -0.18); net 1x -12.785 (t -0.60); net 2x -21.745 (t -1.03, boot t -1.27, p 0.899); net 3x -30.705; contrast -6.223 (t -0.26, n 62); without largest -24.302; bp/day 1x -1.073; rule NULL
+VERDICT T1 NULL T2 NULL

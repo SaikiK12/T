@@ -44,6 +44,8 @@ def main():
     ap.add_argument("--source", default="")
     ap.add_argument("--script", default="")
     ap.add_argument("--hourly", nargs="*", default=None, help="subfolders holding hourly parquet (default: *_1h)")
+    ap.add_argument("--name", default="", help="record name (default: the folder name); use a new name when a frozen "
+                    "PREREG hashes docs/provenance/<folder>.json")
     ap.add_argument("--exclude", nargs="*", default=[], help="subfolders left out of the record (say where their own "
                     "checksums are, in --source)")
     a = ap.parse_args()
@@ -82,7 +84,7 @@ def main():
            "recorded_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "excluded": a.exclude, "files": len(rows),
            "bytes": sum(r["bytes"] for r in rows), "combined_sha256": combined.hexdigest(),
            "subfolders": per_sub, "hourly_coverage": summary, "coverage": cov, "file_hashes": rows}
-    dest = ROOT / "docs" / "provenance" / f"{folder.name}.json"
+    dest = ROOT / "docs" / "provenance" / f"{a.name or folder.name}.json"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(out, indent=0) + "\n")
     print(json.dumps({k: out[k] for k in ("folder", "files", "bytes", "combined_sha256", "subfolders",

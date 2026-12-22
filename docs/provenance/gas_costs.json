@@ -1,0 +1,49 @@
+{
+"folder": "data/gas_costs",
+"source": "https://api.growthepie.com/v1/metrics/chains/<chain>/txcosts.json (ethereum, arbitrum, base; daily median tx cost USD/ETH)",
+"script": "scripts/fetch_gas_costs.py",
+"recorded_utc": "2026-12-21T20:18:17Z",
+"excluded": [],
+"files": 5,
+"bytes": 1161081,
+"combined_sha256": "72b91160d0645b4a49d743d2176416528f8e62090b1ad5ec295886e2e472a269",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 339816
+},
+"raw": {
+"files": 3,
+"bytes": 821265
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "gas.csv",
+"bytes": 338848,
+"sha256": "ba1504efec1158f92a2b69826988a03a2241a2c3f0dd0fa587da734b9a5bac94"
+},
+{
+"path": "manifest.json",
+"bytes": 968,
+"sha256": "53962ca28fb909e87d72587b8d8d5a5ed645dd0d712a92088da34044a4b7fa06"
+},
+{
+"path": "raw/arbitrum.json",
+"bytes": 287583,
+"sha256": "0c3ce869ec8680fa030cad822701f1d30ff791c15ebeb55f27f043308f43a97f"
+},
+{
+"path": "raw/base.json",
+"bytes": 186771,
+"sha256": "caff74b8f1559d88e34f77d0f82df55b0b2454d46d56ffe7cbb0780aa5687bc4"
+},
+{
+"path": "raw/ethereum.json",
+"bytes": 346911,
+"sha256": "535807a826cacdd819671122438e996311ec78602e0fc00582dfafcda7aab59e"
+}
+]
+}
