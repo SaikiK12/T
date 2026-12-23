@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (304)
+## Run: one lane's frozen measurement (307)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -463,10 +463,13 @@ line is the first line of the script's own docstring.
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
+- [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
+- [`run_x_stakealts.py`](run_x_stakealts.py): R872-R874 x_stakealts_v1: hedged staking on higher-yield coins (STAKEALTS).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
+- [`run_x_waitprice.py`](run_x_waitprice.py): WAITPRICE lane x_waitprice_v1 (R885-R889): the price of waiting on redeemable assets, seen data < 2026-10-01.
 - [`run_x_yieldtri.py`](run_x_yieldtri.py): R884 x_yieldtri_v1: the yield triangle (hedged staking).
 - [`run_xfund_bfx.py`](run_xfund_bfx.py): xfund_bfx_v1: R275's cross-venue funding carry book on a venue pair never read for carry, Binance + Bitfinex.
 - [`run_xfund_eea.py`](run_xfund_eea.py): xfund_eea_v1 (R508): R275's cross-venue funding carry book on Kraken + Hyperliquid, two venues reachable from France whose funding rules differ.
@@ -569,7 +572,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (244)
+## Tools and everything else (249)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -776,6 +779,7 @@ line is the first line of the script's own docstring.
 - [`seen_rounds.py`](seen_rounds.py): Which registered rounds could have read a window on given venues? (L071: the "seen" section is searched, not remembered.).
 - [`settlehop_rule.py`](settlehop_rule.py): R355 settlehop_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`settlelit_fwd_rule.py`](settlelit_fwd_rule.py): R364 settlelit_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
+- [`shortcon_fetch.py`](shortcon_fetch.py): SHORTCON static facts (x_shortcon_v1, R895): where can an EU-regulated trader short a coin? (2026-12-23).
 - [`snapshot_allvenue_books.py`](snapshot_allvenue_books.py): Executable cost from real order books for every contract of the all-venue panel (edge campaign 1, Track A).
 - [`snapshot_eea_books.py`](snapshot_eea_books.py): R508 diagnostic (after the frozen read): one snapshot of Kraken Futures and Hyperliquid order books for R508's 111 coins.
 - [`snapshot_route_costs.py`](snapshot_route_costs.py): One descriptive snapshot of what a taker order costs on the zero-fee and low-fee perp routes, for every coin Paradex lists: Paradex's retail (interactive) book, Paradex's public API book, Lighter ...
@@ -798,16 +802,20 @@ line is the first line of the script's own docstring.
 - [`vault_hazard.py`](vault_hazard.py): Drain hazard of perp-DEX house vaults and LP pools, measured on a pool-year denominator (VAULTHAZARD unit, 2026-12-22).
 - [`vault_repro.py`](vault_repro.py): Reproduce the lab's house-vault yields (HLP, LLP about 3 bp a day in 2026) from the raw public series that scripts/fetch_vault_nav.py saved, and measure tails, drawdowns, the excess over the ...
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
+- [`waitprice_fetch.py`](waitprice_fetch.py): Fetch the WAITPRICE inputs (R885-R889) into data/wait_price_20261223; every point at or after 2026-10-01 is dropped in memory before anything is written.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
 - [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
 - [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
+- [`x_shortcon_posthoc.py`](x_shortcon_posthoc.py): x_shortcon_v1 (R895) post hoc reads, labelled as such (SHORTCON, 2026-12-23).
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
+- [`x_stakealts_posthoc.py`](x_stakealts_posthoc.py): Post hoc checks for x_stakealts_v1 (R872-R874); they decide nothing.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).
+- [`x_waitprice_posthoc.py`](x_waitprice_posthoc.py): Post hoc for x_waitprice_v1 (labelled post hoc; no verdict changes).
 - [`x_yieldtri_posthoc.py`](x_yieldtri_posthoc.py): Post hoc diagnostics for R884 x_yieldtri_v1 (after the frozen read; they decide nothing).
 - [`xbook_archive.py`](xbook_archive.py): xbook_fwd (R285) archive context: the three families of the cross-family book (carry, flow, events) rebuilt as daily series from the archive results of the lanes that feed it.
 - [`xvenue_factors.py`](xvenue_factors.py): Cross-venue factors for qx factors (R276 xvfac_v1): what another venue says about a Binance perp at 00:00 UTC.

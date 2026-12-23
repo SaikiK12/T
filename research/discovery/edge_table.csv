@@ -588,6 +588,9 @@ M1241,time,lst,dex_spot,keyword:discount capture on stET,keyword:stETH,,TESTED,,
 M1242,segment,rwa,cex_spot,keyword:EEA,keyword:xStocks,,UNTESTED,,
 M1243,credit,lst,stable,keyword:credit,keyword:stETH,,TESTED,,R885
 M1244,none,launch,dex_perp,keyword:cost,keyword:TGE,,UNTESTED,,
+M1245,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,TESTED,,R876
+M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,UNTESTED,,
+M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,UNTESTED,,
 M1245,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,UNTESTED,,
 M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R872 R873
 M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,TESTED,,R872
@@ -605,6 +608,9 @@ M1104,financing,cex_spot,cex_perp,keyword:funding,keyword:spot,,TESTED,,R894
 M1105,design,cex_perp,,keyword:index composition,keyword:Kraken,,TESTED,,R894
 M1106,financing,cex_perp,,keyword:CARRY,keyword:Kraken,,UNTESTED,,R894
 M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
+M1224,design,dex_perp,,keyword:oracle,keyword:dYdX,,TESTED,,R876
+M1225,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,TESTED,,R876
+M1226,financing,dex_perp,cex_perp,keyword:Funding,keyword:dYdX,,TESTED,,R876
 M1218,protocol,lst,stable,keyword:LRT,keyword:stETH,,UNTESTED,,R885
 M1219,time,lst,dex_spot,keyword:discount series: archive,keyword:stETH,,TESTED,,R885
 M1220,protocol,lst,cex_perp,keyword:LRT,keyword:LRT,,UNTESTED,,R885

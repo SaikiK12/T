@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 96 | 9 | 6 | 13 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 99 | 9 | 7 | 15 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 30 | 1 | 3 | 13 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **391** | **16** | **49** | **142** | **74** | **110** |
+| **Total** | **394** | **16** | **50** | **144** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -142,6 +142,9 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R893 | [`x_stakehedge_v1`](../../experiments/x_stakehedge_v1) | Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers wh… | nul |
 | R884 | [`x_yieldtri_v1`](../../experiments/x_yieldtri_v1) | Gate-0 (seen data < 2026-10-01) yield triangle: S1 hedged staking (wstETH/jitoSOL long in a wallet, perp shor… | confirmé (historique) |
 | R894 | [`x_indexgap_v1`](../../experiments/x_indexgap_v1) | Index-vs-flow split of Kraken's funding discount (seen data < 2026-10-01): ln(mark/index) = ln(mark/G) - ln(i… | nul |
+| R885 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 (seen data < 2026-10-01) price of waiting on redeemable assets (M1241, M1243, M1213); PREREG labels R8… | nul |
+| R872 | [`x_stakealts_v1`](../../experiments/x_stakealts_v1) | Gate-0 (seen data < 2026-10-01) hedged staking beyond ETH/SOL, three tests in one lane: T1 S-A Kraken-staked… | partiel |
+| R895 | [`x_shortcon_v1`](../../experiments/x_shortcon_v1) | Short-constraint test of Kraken's funding discount (H-SHORT, M1214; seen data < 2026-10-01): 107 CARRY_KHL co… | nul |
 
 <a id="carry-tradfi"></a>
 
