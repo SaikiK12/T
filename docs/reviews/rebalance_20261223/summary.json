@@ -1,0 +1,180 @@
+{
+ "generated_utc": "2026-12-23T03:09:28Z",
+ "coins": [
+  "ADA",
+  "ATOM",
+  "AVAX",
+  "BCH",
+  "BTC",
+  "DOT",
+  "ETH",
+  "FIL",
+  "LINK",
+  "LTC",
+  "SOL",
+  "UNI",
+  "XMR",
+  "XRP",
+  "OP",
+  "APE",
+  "NEAR",
+  "DOGE",
+  "TRX",
+  "AAVE"
+ ],
+ "mm_kraken": 0.05,
+ "mm_hl_basket": 0.056625000000000016,
+ "first_day": "2022-06-28",
+ "last_day": "2026-09-30",
+ "days": 1556,
+ "worst_day": "2025-10-10",
+ "worst_day_basket_drop_pct": 28.65746303879978,
+ "daily_sd_pct": 3.4145433996938466,
+ "eurusd": 1.0706638097763062,
+ "fee_usd": 1.0,
+ "gas_usd": 0.0033,
+ "min_usd": 4.0,
+ "max_liq_rate": 0.05,
+ "n_boot": 200,
+ "block": 10,
+ "seed": 20261223,
+ "second_source_btc": {
+  "btc_days": 1653,
+  "btc_median_abs_bp": 5.99142719499568,
+  "btc_p99_abs_bp": 26.364374046259815
+ },
+ "second_source_hl": {
+  "coins": 20,
+  "up_mean_ratio_hl_over_kmark": 1.0064068886811748,
+  "down_mean_ratio_hl_over_kmark": 1.0115451135789755,
+  "up_corr_median": 0.9996935185404782,
+  "down_corr_median": 0.9990129758060888
+ },
+ "hurdle_pte": {
+  "2000": 0.6789408522704582,
+  "10000": 0.6789408522704582,
+  "25000": 0.6789408522704582,
+  "50000": 0.6679618475178722
+ },
+ "carry_net_capacity": {
+  "2000_1": 1.843,
+  "2000_1.5": 2.754,
+  "2000_2": 3.665,
+  "10000_1": 1.812,
+  "10000_1.5": 2.6955,
+  "10000_2": 3.579,
+  "25000_1": 1.781,
+  "25000_1.5": 2.6135,
+  "25000_2": 3.446,
+  "50000_1": 1.723,
+  "50000_1.5": 2.482,
+  "50000_2": 3.241
+ },
+ "coin_pairs": [
+  {
+   "L": 1.0,
+   "policy": "band_s0.5_r1",
+   "liq": 6,
+   "coins_liq": 5,
+   "transfers_yr": 2.382084919758527
+  },
+  {
+   "L": 1.0,
+   "policy": "band_s0.7_r1",
+   "liq": 5,
+   "coins_liq": 4,
+   "transfers_yr": 6.072292800967937
+  },
+  {
+   "L": 1.0,
+   "policy": "calendar_1d",
+   "liq": 5,
+   "coins_liq": 4,
+   "transfers_yr": 365.0
+  },
+  {
+   "L": 1.0,
+   "policy": "calendar_7d",
+   "liq": 6,
+   "coins_liq": 5,
+   "transfers_yr": 52.1113127646703
+  },
+  {
+   "L": 1.0,
+   "policy": "none",
+   "liq": 70,
+   "coins_liq": 20,
+   "transfers_yr": 0.8832425892317
+  },
+  {
+   "L": 1.5,
+   "policy": "band_s0.5_r1",
+   "liq": 17,
+   "coins_liq": 10,
+   "transfers_yr": 5.464637793402041
+  },
+  {
+   "L": 1.5,
+   "policy": "band_s0.7_r1",
+   "liq": 9,
+   "coins_liq": 7,
+   "transfers_yr": 14.194818819502261
+  },
+  {
+   "L": 1.5,
+   "policy": "calendar_1d",
+   "liq": 8,
+   "coins_liq": 7,
+   "transfers_yr": 365.0
+  },
+  {
+   "L": 1.5,
+   "policy": "calendar_7d",
+   "liq": 24,
+   "coins_liq": 11,
+   "transfers_yr": 52.210486836589794
+  },
+  {
+   "L": 1.5,
+   "policy": "none",
+   "liq": 178,
+   "coins_liq": 20,
+   "transfers_yr": 1.8768905021173623
+  },
+  {
+   "L": 2.0,
+   "policy": "band_s0.5_r1",
+   "liq": 33,
+   "coins_liq": 14,
+   "transfers_yr": 9.645102314990602
+  },
+  {
+   "L": 2.0,
+   "policy": "band_s0.7_r1",
+   "liq": 24,
+   "coins_liq": 13,
+   "transfers_yr": 25.503629764065337
+  },
+  {
+   "L": 2.0,
+   "policy": "calendar_1d",
+   "liq": 19,
+   "coins_liq": 11,
+   "transfers_yr": 365.0
+  },
+  {
+   "L": 2.0,
+   "policy": "calendar_7d",
+   "liq": 90,
+   "coins_liq": 19,
+   "transfers_yr": 52.7781372171702
+  },
+  {
+   "L": 2.0,
+   "policy": "none",
+   "liq": 342,
+   "coins_liq": 20,
+   "transfers_yr": 3.4225650332728375
+  }
+ ]
+}

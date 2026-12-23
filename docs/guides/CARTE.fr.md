@@ -22,13 +22,13 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 88 | 8 | 5 | 9 | 31 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 89 | 8 | 5 | 10 | 31 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 32 | 1 | 2 | 22 | 0 | 7 |
+| [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **377** | **14** | **48** | **135** | **72** | **108** |
+| **Total** | **379** | **15** | **48** | **136** | **72** | **108** |
 
 <a id="carry"></a>
 
@@ -133,6 +133,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R861 | [`ps_poststress_v1`](../../experiments/ps_poststress_v1) | Limits to arbitrage after dated stress days (M1181): event study k -10..+60 of cross-venue funding gaps, perp… | nul |
 | R862 | [`hd_hedgedemand_v1`](../../experiments/hd_hedgedemand_v1) | Hedging demand of locked/vesting supply as the payer of Kraken's perp discount (gate 0, seen 2026-01..09): we… | nul |
 | R630 | [`x_dynscreen_v1`](../../experiments/x_dynscreen_v1) | Gate-0 screen (seen data) of four adaptive carry rules against R275's static 14d/5%/2.5% rule on R565's ten p… | nul |
+| R810 | [`x_timing_v1`](../../experiments/x_timing_v1) | Gate-0 screen (seen data) of three state gauges for the Kraken-long / HL-short carry (R275 rule, K20, xfund_v… | nul |
 | R870 | [`x_cascade_v1`](../../experiments/x_cascade_v1) | Gate-0 (seen data) of real-time endogeneity gauges (exp-kernel Hawkes ML branching ratio and count estimator… | nul |
 
 <a id="carry-tradfi"></a>
@@ -334,6 +335,7 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R575 | [`trend_age_v1`](../../experiments/trend_age_v1) | AGE1: does following the move of one to eight weeks earn less as a market gets older, the month held fixed? T… | enregistré |
 | R577 | [`market_rule_v1`](../../experiments/market_rule_v1) | Holding the stock market always, or by the best of eight rules (volatility, trend, cushion) chosen on the Uni… | enregistré |
 | R890 | [`x_bubble_v1`](../../experiments/x_bubble_v1) | Gate-0 (seen data) of a real-time LPPLS confidence indicator (Filimonov-Sornette 2013 concentrated fit, 17 wi… | nul |
+| R881 | [`x_convex_v1`](../../experiments/x_convex_v1) | Gate-0 (seen data < 2026-10-01, 2020 reserved) convex sizing on R800's signals: Turtle pyramiding (+1 unit pe… | confirmé (historique) |
 
 <a id="calendar"></a>
 

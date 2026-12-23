@@ -1,0 +1,155 @@
+{
+ "generated_utc": "2026-12-23T03:11:00Z",
+ "note": "Static venue facts and open-copy citations read live for REBALANCE; raw pages not kept (sha256 of the body as fetched). Quotes are short extracts.",
+ "kraken_usdc_withdrawal": {
+  "url": "https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums",
+  "fetched_utc": "2026-12-23T02:51:04Z",
+  "http": 200,
+  "sha256": "e33a99305277de6c064705915d571df03161e2807f8df3f1eb826a839b26732e",
+  "bytes": 5250957,
+  "page_last_updated": "December 2, 2026",
+  "columns": "Withdrawal fee | Withdrawal minimum (including fee)",
+  "rows": {
+   "Arbitrum One (USDC)": [
+    1.0,
+    4.0
+   ],
+   "Arbitrum One (USDC.e)": [
+    1.0,
+    4.0
+   ],
+   "Base": [
+    1.0,
+    2.5
+   ],
+   "Ethereum": [
+    0.4068,
+    0.48816
+   ],
+   "Solana": [
+    0.5972,
+    0.71664
+   ],
+   "Polygon (USDC)": [
+    1.0,
+    2.0
+   ],
+   "Optimism (USDC)": [
+    1.0,
+    2.5
+   ],
+   "Avalanche C-Chain": [
+    1.0,
+    5.0
+   ]
+  },
+  "caveat": "Withdrawal fees are subject to change; the final fee is shown at confirmation (page text). Ethereum and Solana fees are dynamic (minimum = 1.2 x fee)."
+ },
+ "kraken_usdc_deposit_times": {
+  "url": "https://support.kraken.com/articles/203325283-cryptocurrency-deposit-processing-times",
+  "fetched_utc": "2026-12-23T02:52:32Z",
+  "http": 200,
+  "sha256": "9fd113d128775d6b1aea72f2e720a1d093f1d55b310232446a9e89882be555f0",
+  "bytes": 5193796,
+  "page_last_updated": "December 10, 2026",
+  "rows": {
+   "Arbitrum One": "~20 Minutes",
+   "Base": "~20 Minutes",
+   "Ethereum": "~20 Minutes",
+   "Solana": "Near-instant",
+   "Polygon": "250 Confirmations, ~25 Minutes",
+   "Optimism": "40 Confirmations, <20 Minutes"
+  }
+ },
+ "kraken_crypto_deposit_fees": {
+  "url": "https://support.kraken.com/articles/360001388206-cryptocurrency-deposit-fees-and-minimums",
+  "fetched_utc": "2026-12-23T02:51:05Z",
+  "http": 200,
+  "sha256": "6d5ce85cc233bf0f11508879c3e6f860e5865b5e99d4233fb2eb45a3a04ed7d3",
+  "bytes": 833804,
+  "page_last_updated": "December 15, 2026",
+  "usdc_listed": false,
+  "reading": "USDC has no row on the deposit fees and minimums page (assumed free with no minimum: owner check)."
+ },
+ "kraken_multi_collateral_fees": {
+  "url": "https://support.kraken.com/hc/en-us/articles/4844392809620-Fees-for-Multi-Collateral-Futures",
+  "fetched_utc": "2026-12-23T02:51:07Z",
+  "http": 200,
+  "sha256": "298560a9efecaae57b35dd9bf4c614825c28f4a1d040124e33f42d8fcb151530",
+  "bytes": 1016907,
+  "page_last_updated": "November 16, 2026",
+  "uncovered_loss_charge_hourly": {
+   "0-100,000": 2.5e-05,
+   "100,000-500,000": 5e-05,
+   "500,000-1,000,000": 7.5e-05,
+   "1,000,000-2,500,000": 0.0001,
+   "2,500,000-5,000,000": 0.000125
+  },
+  "effective": "26th of February, 2026",
+  "quote": "Charges can be avoided by ensuring the account is sufficiently collateralized with USD, USDC, USDG, and/or USDT",
+  "conversion": "USDC, USDG, and USDT have 0% conversion fees"
+ },
+ "kraken_fee_schedule": {
+  "url": "https://www.kraken.com/features/fee-schedule",
+  "fetched_utc": "2026-12-23T02:51:06Z",
+  "http": 200,
+  "sha256": "42a104a58873fd05b2d74c12bdd6b44d0793bab4c05e3c34faaf256d6a4c310a",
+  "bytes": 597003,
+  "reading": "Page rendered by script; the spot EUR/USDC fee was not readable from the HTML (owner check)."
+ },
+ "hyperliquid_withdrawal": {
+  "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint",
+  "fetched_utc": "2026-12-23T02:52:33Z",
+  "http": 200,
+  "sha256": "f80e9713ccc7353ac1b9b9c204ca8673dd275591fc63c5503c1a5b416a7baecf",
+  "bytes": 1948545,
+  "fee_usd": 1.0,
+  "time": "approximately 5 minutes to finalize",
+  "destination": "withdraw3 takes any 42-character destination address",
+  "quote": "There is a $1 fee for withdrawing at the time of this writing"
+ },
+ "hyperliquid_deposit": {
+  "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading",
+  "fetched_utc": "2026-12-23T02:50:10Z",
+  "http": 200,
+  "sha256": "f16cefa63983c263a1cae67bef3682b9946c19ff181c91c0f5ca0848c5672402",
+  "bytes": 477236,
+  "reading": "USDC on Arbitrum/Ethereum/Base/Polygon can be sent to the deposit address shown, from a centralized exchange or another defi wallet; arrives as USDC on HyperCore. No minimum on the page."
+ },
+ "hyperliquid_usdc_bridge": {
+  "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/bridge",
+  "fetched_utc": "2026-12-23T02:50:08Z",
+  "http": 200,
+  "sha256": "9932e9e7c1bdc53e7410c6622f11b8b23df2d0b6b3c6f573e57f0546b1dca84b",
+  "bytes": 375495,
+  "reading": "USDC is natively minted on the Hyperliquid L1 (Circle CCTP); the legacy Arbitrum bridge holds less than 10% of HyperCore USDC. The old 5 USDC bridge minimum is not on the current page (not verified)."
+ },
+ "gas_2026_median_usd": {
+  "source": "data/gas_costs/gas.csv (growthepie txcosts, rows 2026-01-01..2026-09-30)",
+  "arbitrum": 0.0033,
+  "base": 0.0014,
+  "ethereum": 0.0162
+ },
+ "miller_orr_1966": {
+  "url": "https://campello.fearp.usp.br/1880728.pdf",
+  "fetched_utc": "2026-12-23T02:57:30Z",
+  "http": 200,
+  "sha256": "e86a7d43c907ddb7fef169808a7770389ae07416ab03d1770f50660635203be5",
+  "bytes": 625944,
+  "cite": "Miller and Orr, A Model of the Demand for Money by Firms, QJE 80(3), 1966: p. 423 eq. (10) expected cost, eq. (11) z* = (3 gamma m^2 t / (4 v))^(1/3), eq. (12) Z* = 2 z*, eq. (13) h* = 3 z*; p. 424 'z* always lies at 1/3 h*'; p. 425 sigma^2 = m^2 t, the variance of the daily change in the cash balance."
+ },
+ "control_band": {
+  "url": "https://arxiv.org/pdf/1410.7490",
+  "fetched_utc": "2026-12-23T02:57:34Z",
+  "http": 200,
+  "sha256": "16b3a20c7ab91ee2fc90812308dd4aa64a42b339c5fce3e0e76b09be7aa1d21d",
+  "bytes": 147789,
+  "cite": "Yamazaki, Cash management and control band policies for spectrally one-sided Levy processes, arXiv 1410.7490v4 (2015), p. 1: band (d, D, U, u); optimality for Brownian motion with linear holding cost solved by Constantinides and Richard, Harrison and Taylor, Harrison et al. (refs 9, 12, 11)."
+ },
+ "not_read_open_copy": [
+  "Baumol 1952 (QJE 66(4)): formula only, no open copy fetched",
+  "Eppen and Fama 1969 (IER 10(2)): not read",
+  "Constantinides 1976 (Management Science 22(12)): not read",
+  "Harrison, Sellke and Taylor 1983 (MOR 8(3)): DTIC copy ADA109811 answered 403; read only through Yamazaki p. 1"
+ ]
+}
