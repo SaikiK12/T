@@ -1,0 +1,90 @@
+{
+ "T1": {
+  "sd_dgap_within_month": 21.567831485777614,
+  "sd_z": 0.9631165532029453,
+  "mean_gap": 0.3068729437362251,
+  "mean_gap_next": 0.7486769192579135,
+  "slope_per_sd_outcome": -0.01280097426879259
+ },
+ "T2": {
+  "as_frozen": {
+   "n": 65,
+   "b_x": 1.1289942924595757,
+   "t_x": 3.0379685035422583
+  },
+  "with_last_month_carry": {
+   "n": 65,
+   "b_x": 0.8210101738915017,
+   "b_y_now": 0.27488230075521797,
+   "t_x": 2.218691272808315,
+   "t_y_now": 2.0848807059830095
+  },
+  "without_2021": {
+   "n": 56,
+   "b_x": 1.3925920276261001,
+   "t_x": 1.935305835407997
+  },
+  "corr_x_y_now": 0.36720452989729685
+ },
+ "T3": {
+  "by_pair": {
+   "deribit+binance": {
+    "timing": -0.4256296576126942,
+    "resizing_cost": 0.11669494006375584,
+    "days": 1490
+   },
+   "deribit+gate": {
+    "timing": -0.4379358551536374,
+    "resizing_cost": 0.11578592547263356,
+    "days": 1490
+   },
+   "deribit+hyperliquid": {
+    "timing": -0.08502386202621166,
+    "resizing_cost": 0.14390617644882603,
+    "days": 1064
+   },
+   "deribit+kucoin": {
+    "timing": -0.14129596780043235,
+    "resizing_cost": 0.12739092188043896,
+    "days": 1490
+   },
+   "binance+gate": {
+    "timing": -0.05495906750850671,
+    "resizing_cost": 0.22771989270465093,
+    "days": 1917
+   },
+   "binance+hyperliquid": {
+    "timing": -1.2612883751579893,
+    "resizing_cost": 0.30506272196493683,
+    "days": 1064
+   },
+   "binance+kucoin": {
+    "timing": -1.178306484636076,
+    "resizing_cost": 0.17115279737025185,
+    "days": 1917
+   },
+   "gate+hyperliquid": {
+    "timing": -1.442631340505156,
+    "resizing_cost": 0.26793884089157205,
+    "days": 1064
+   },
+   "gate+kucoin": {
+    "timing": -0.6057154392236375,
+    "resizing_cost": 0.2622125058927159,
+    "days": 1917
+   },
+   "hyperliquid+kucoin": {
+    "timing": -0.7601319809971497,
+    "resizing_cost": 0.2112619251935159,
+    "days": 1064
+   }
+  },
+  "timing_weighted": -0.6077769262236513,
+  "resizing_cost_weighted": 0.19279421198782734,
+  "next_month_net_on_log_rv_pair_demeaned": {
+   "n": 496,
+   "slope_bp_day_per_log_unit": 0.5478040900284729,
+   "t_month_clustered": 3.1882473752859304
+  }
+ }
+}
