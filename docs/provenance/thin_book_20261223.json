@@ -1,0 +1,41 @@
+{
+ "folder": "data/thin_book_20261223",
+ "source": "Kraken Futures public history https://futures.kraken.com/api/history/v3/market/<PF_>/orders?since=<ms>&before=<ms>&sort=asc&count=1000 (continuation token; raw pages gzipped as orders/<PF_>/<window start>/p<k>.json.gz, done.json per window) and charts v1 real-time index https://futures.kraken.com/api/charts/v1/spot/<PF_>/1m?from=<s>&to=<s> (spot_1m/<PF_>/<from ms>.json.gz); instruments endpoint https://futures.kraken.com/derivatives/api/v3/instruments live and 7 Wayback id_ captures 2024-02-09..2026-05-08 plus the CDX listing (docs/). Calibration phase only: 6 CARRY_KHL thin contracts (PF_CATIUSD PF_RSRUSD PF_BRETTUSD PF_SANDUSD PF_SNXUSD PF_RUNEUSD) on 2026-01-05 + 15k days, 90-minute windows [H - 30 min, H + 60 min), 80-page cap (2 windows capped), 2 probe windows (PF_TRBUSD, PF_ENSUSD 2026-01-20 11:30-13:00) and 2 twelve-hour warm-up windows (PF_BRETTUSD, PF_CATIUSD 2026-02-04 10:00-23:00). Every request bounded at request time (scripts/thinbook_fetch.py bounds_ok): since >= 2025-12-17T00:00Z and before <= 2026-06-02T00:00Z; no out-of-time request was made (R927 T0 failed); nothing at or after 2026-10-01; 0.55 s between requests; sha256 of each raw response in fetch_log.jsonl",
+ "script": "scripts/thinbook_fetch.py",
+ "recorded_utc": "2026-12-23T17:32Z",
+ "excluded": [],
+ "requests": {
+  "orders_pages": 867,
+  "spot_1m_pages": 56,
+  "spec_docs": 9
+ },
+ "fetch_utc_span": [
+  "2026-12-23T17:02:36.749268+00:00",
+  "2026-12-23T17:25:03.924769+00:00"
+ ],
+ "orders_since_min_ms": 1767612600000,
+ "orders_before_max_ms": 1779271200000,
+ "spot_to_max_ms": 1779271140000,
+ "files": 986,
+ "bytes": 42316993,
+ "combined_sha256": "3b6c8ed632ffa83e9fe2c58052b51372306661e3048aaccafd204f564c3350e1",
+ "subfolders": {
+  "docs": {
+   "files": 9,
+   "bytes": 5417805
+  },
+  ".": {
+   "files": 1,
+   "bytes": 419527
+  },
+  "orders": {
+   "files": 920,
+   "bytes": 36389824
+  },
+  "spot_1m": {
+   "files": 56,
+   "bytes": 89837
+  }
+ },
+ "manifest": "data/thin_book_20261223/manifest.json"
+}
