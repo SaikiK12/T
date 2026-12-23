@@ -1,0 +1,38 @@
+{
+ "prereg_sha256": "9558bc8adc89afc4e448c64f5ab9ec70e66a28edb3fe57dbc4ccdd661ffa99ab",
+ "parity": {
+  "static_1": {
+   "liq": 20,
+   "matches_interval_book": true
+  },
+  "static_2": {
+   "liq": 185,
+   "matches_interval_book": true
+  }
+ },
+ "verdicts": {
+  "g1": {
+   "a_logit": false,
+   "b_book": false,
+   "verdict": "NULL0"
+  },
+  "g1c": {
+   "a_logit": false,
+   "b_book": false,
+   "verdict": "NULL0"
+  },
+  "g2": {
+   "a_logit": false,
+   "b_book": false,
+   "verdict": "NULL0"
+  },
+  "g3": {
+   "a_logit": true,
+   "b_book": false,
+   "verdict": "NULL0"
+  }
+ },
+ "g1_days": 1011,
+ "g1_events_median": 122.0,
+ "program_trials": 9786598
+}

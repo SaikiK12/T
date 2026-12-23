@@ -1,15 +1,21 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-22T00:40:48.750778+00:00",
+ "updated": "2026-12-23T00:41:00.095995+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.958,
+  "gate": 1.094,
   "hyperliquid": 1.0,
   "mexc": 1.0
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -20,12 +26,6 @@
     "SXPUSDT"
    ]
   },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "mexc": {
    "files": 520,
    "failed": 0,
@@ -34,9 +34,11 @@
   },
   "hyperliquid": {
    "files": 216,
-   "failed": 0,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "SCR"
+   ]
   }
  },
  "A": {
@@ -167,13 +169,13 @@
     "spread_in": 0.2424
    }
   ],
-  "scored_days": 61,
+  "scored_days": 62,
   "late_days": 17,
-  "total": 0.011744985799999998,
-  "total_2x": 0.0082449858,
-  "total_3x": 0.0047449858000000004,
-  "total_close": 0.015675481699999997,
-  "nw_t": 1.2249550156523805,
+  "total": 0.013380613099999997,
+  "total_2x": 0.0098106131,
+  "total_3x": 0.0062406131,
+  "total_close": 0.017213399699999996,
+  "nw_t": 1.3878945386496826,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -234,12 +236,6 @@
     "spread_in": 0.1128
    },
    {
-    "coin": "OUSDT",
-    "long": "mexc",
-    "short": "binance",
-    "spread_in": 0.1195
-   },
-   {
     "coin": "BELUSDT",
     "long": "mexc",
     "short": "binance",
@@ -264,13 +260,13 @@
     "spread_in": 0.1101
    }
   ],
-  "scored_days": 61,
+  "scored_days": 62,
   "late_days": 17,
-  "total": 0.023471697000000003,
-  "total_2x": 0.022036697,
-  "total_3x": 0.020601697000000002,
-  "total_close": 0.0324601393,
-  "nw_t": 1.8910952305208242,
+  "total": 0.023299791900000002,
+  "total_2x": 0.0218647919,
+  "total_3x": 0.0204297919,
+  "total_close": 0.0322882342,
+  "nw_t": 1.908840599182995,
   "max_drawdown": -0.008930811,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -307,12 +303,6 @@
     "spread_in": 0.6213
    },
    {
-    "coin": "1000LUNCUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.5594
-   },
-   {
     "coin": "FIGHTUSDT",
     "long": "gate",
     "short": "mexc",
@@ -343,18 +333,6 @@
     "spread_in": 0.9576
    },
    {
-    "coin": "BULLAUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 0.885
-   },
-   {
-    "coin": "FLOWUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.8205
-   },
-   {
     "coin": "BTWUSDT",
     "long": "mexc",
     "short": "gate",
@@ -365,18 +343,6 @@
     "long": "gate",
     "short": "mexc",
     "spread_in": 0.7654
-   },
-   {
-    "coin": "HEIUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 3.3452
-   },
-   {
-    "coin": "EDENUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 2.8823
    },
    {
     "coin": "INITUSDT",
@@ -401,18 +367,48 @@
     "long": "mexc",
     "short": "gate",
     "spread_in": 0.7139
+   },
+   {
+    "coin": "TACUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.9427
+   },
+   {
+    "coin": "GOATUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.8052
+   },
+   {
+    "coin": "RUNEUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.7727
+   },
+   {
+    "coin": "B2USDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 0.7517
+   },
+   {
+    "coin": "ORDERUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.7341
    }
   ],
-  "scored_days": 61,
+  "scored_days": 62,
   "late_days": 17,
-  "total": 0.0211723794,
-  "total_2x": 0.015782379399999998,
-  "total_3x": 0.010392379400000002,
-  "total_close": 0.026425455999999996,
-  "nw_t": 2.112715571782769,
+  "total": 0.0232909192,
+  "total_2x": 0.017760919199999996,
+  "total_3x": 0.012230919200000002,
+  "total_close": 0.028457533699999996,
+  "nw_t": 2.231926009996847,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-22"
+ "last_day": "2026-12-23"
 }
