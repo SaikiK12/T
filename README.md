@@ -63,26 +63,33 @@ dashboard/                            10  the Control Room page served by server
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
 docs/                                711  reading guides, rules, method dossiers, reviews and provenance
+docs/                                713  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
-  methods/                             9  one dossier per method: definition, variants, lab tests, rungs not climbed
+  methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        111  one provenance record per data folder
   reviews/                           434  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4529  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+  reviews/                           435  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4527  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 143  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            462  received sources, research designs and prototypes
+research/                            466  received sources, research designs and prototypes
   allocator/                           5  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
   datasets/                           15  small tracked datasets
-  discovery/                          11  discovery notes
+  discovery/                          15  discovery notes
   fixtures/                            6  test fixtures
   intake/                            382  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             735  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               570  unittest suite, one module per script or lab module
+scripts/                             737  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+tests/                               571  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -188,6 +195,7 @@ Read by task, not the whole list.
 
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
   - [Dossier: adaptive policy, a strategy that keeps learning, and how the large firms earn (DYN1)](docs/methods/adaptive_policy.md)
+  - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)

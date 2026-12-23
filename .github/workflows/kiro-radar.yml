@@ -1,6 +1,8 @@
 name: Kiro radar (weekly venues, listings and funding-design monitor)
 # scripts/radar.py scan + report: new perp venues (DefiLlama, CoinGecko), new listings, funding-design and fee changes,
-# and live funding gaps on series no frozen lane reserves (research/discovery/radar/denylist.csv). Public endpoints
+# and live funding gaps on series no frozen lane reserves (research/discovery/radar/denylist.csv); then announce: the
+# venues' funding, fee and margin announcements and docs-page hashes, formula-predicted gap changes and the alarms the
+# allocator can read (research/discovery/radar/alarms.json; process facts only). Public endpoints
 # only: no key, no secret, no order. A monitor, not a lane: no round id, no decision. Single writer of
 # research/discovery/radar/, of experiments/a_orderly_clamp_fwd/results/ (R620's frozen reads, below) and of
 # research/allocator/ (scripts/allocate.py run: offline, published reads and committed series only), the only
@@ -53,6 +55,14 @@ jobs:
           set -euo pipefail
           timeout 1320 .venv/bin/python scripts/radar.py scan --budget 900
           .venv/bin/python scripts/radar.py report
+      - name: Announcements, docs hashes and alarms (appends its section to the day's report)
+        id: announce
+        if: always()
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          # Fails soft per venue (BLOCK lines in the report); writes only research/discovery/radar/.
+          timeout 900 .venv/bin/python scripts/radar.py announce --budget 600
       - name: Bayesian allocator after the reads (offline; information, not orders)
         id: allocator
         if: always()
@@ -62,10 +72,10 @@ jobs:
           # Default owner checks (all pending) and no ledger: the owner's P&L never enters the repository.
           timeout 900 .venv/bin/python scripts/allocate.py run
       - name: Commit the radar folder, R620's results and the allocator folder only
-        if: always() && (steps.radar.outcome == 'success' || steps.lane.outcome == 'success' || steps.allocator.outcome == 'success')
+        if: always() && (steps.radar.outcome == 'success' || steps.announce.outcome == 'success' || steps.lane.outcome == 'success' || steps.allocator.outcome == 'success')
         env:
           BR: ${{ github.event.repository.default_branch }}
-          RADAR_OK: ${{ steps.radar.outcome == 'success' }}
+          RADAR_OK: ${{ steps.radar.outcome == 'success' || steps.announce.outcome == 'success' }}
           ALLOC_OK: ${{ steps.allocator.outcome == 'success' }}
         run: |
           set -eu

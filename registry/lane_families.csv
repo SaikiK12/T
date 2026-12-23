@@ -368,5 +368,7 @@ kraken_fast_v1,carry
 noise_area_v1,charts
 big_trend_fwd_v1,charts
 trend_age_v1,charts
+rulebook_v1,portfolio
+market_rule_v1,charts
 ps_poststress_v1,carry
 x_dynscreen_v1,carry

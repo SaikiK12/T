@@ -46,7 +46,7 @@ No firm document that we reached says how often its models are retrained. Not re
 | c. thresholds computed from the gap's dynamics | R565 | PASS, but the calculation adds nothing over a plain threshold (CEQ5) |
 | d. choose the best pairs every Monday | R600 (Kiro) | 12 to 13% a year over the bill in history, −7% on the sealed quarter for the chosen cell: NULL |
 | **e. relearn the slopes of 8 to 14 signals all the time, against learning them once** | **DYN1, M600, below** | on the price, by the hour, learning wins at two fills out of three; on what is cashed, no lead is established |
-| f. choose among many books (`lab/policy.py`, planned 10-19 as `adaptive_selection_v1`) | never run | open |
+| f. choose among the lab's own books | a Bayesian allocator, 2026-12-22 (`docs/reviews/allocator_20261222.md`, `lab/allocator.py`; `lab/policy.py`, planned 10-19, was never run) | built, no live gain to show yet: 100% cash today; its first real decision is after R509's look of 2027-02-17 |
 | g. a deep model updated each day, on order-book data | never run: no such data held | open; its edge per trade must first beat the fee |
 
 ## DYN1: learned once against always learning (committed in ae1da83c6 before the read, `scripts/learnability.py days` and `hours`)
