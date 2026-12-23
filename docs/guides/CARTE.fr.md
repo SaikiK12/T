@@ -33,10 +33,10 @@
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 19 | 0 | 3 | 8 | 3 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **388** | **16** | **49** | **140** | **74** | **109** |
+| **Total** | **389** | **16** | **49** | **140** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -492,6 +492,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R331 | [`confidence_v1`](../../experiments/confidence_v1) | Frozen confidence family paused after training and calibration-fit; later stages unread | enregistré |
 | R576 | [`rulebook_v1`](../../experiments/rulebook_v1) | For each of six decisions about a strategy (size, hold, stop, retire, share, trust), does the rule with the l… | enregistré |
 | R579 | [`newest_free_model_v1`](../../experiments/newest_free_model_v1) | Between the day a version's free models can be copied and the day of the next version, is the mean originalit… | enregistré |
+| R580 | [`world_rules_v1`](../../experiments/world_rules_v1) | Outside America since 2013, do the published stock factors with the best record in the other foreign regions… | enregistré |
 
 <a id="reserved"></a>
 

@@ -241,6 +241,35 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 - **État :** rien n'est lancé. Prochaine saison en janvier 2027 (celle de 2026 avait commencé le 5 janvier).
 - **Ce qui dépend du propriétaire :** créer le compte et le robot, garder la clé secrète hors de la discussion, remplir les formulaires. **Ce que je ferais :** le programme, les prévisions, le suivi.
 
+## I. Des parts de fonds immobilier vendues loin sous leur valeur (SCPI1, lu le 23-12-2026 ; piste sur papier, relue par un critique)
+**Qui paie :** un associé pressé, dans un fonds qui ne rembourse plus. Il vend une fois par mois, sur un petit marché (252 parts, 177 000 € le 30 novembre). Le prix bas ne suffit pas : il faut une force qui le ramène vers la valeur, avec une date.
+
+| Novapierre Résidentiel (appartements, surtout à Paris), par part | |
+|---|---|
+| Payé par l'acheteur le 30-11-2026, frais compris (4,8 % de commission, 5 % de droits) | 770,01 € |
+| Valeur des immeubles moins les dettes, au 30-06-2026 | 1 248,84 € : le prix est 38 % en dessous |
+| La force | vote du 08-12-2026 : le fonds de rachat peut monter de 8 à 40 M€ (95,9 % des voix, 33 % des parts ayant voté). Le vote autorise à le remplir, il ne promet rien : il contenait 1,3 M€ fin 2025. Prix annoncé : entre la valeur et 10 % de moins, avec un maximum de parts par personne ; prix et nombre « précisés ultérieurement » |
+| Le précédent | fin 2024 : 1 757 parts rachetées à 1 227,42 €, 10 % sous la valeur, 16 au plus par personne ; 46 757 attendaient encore, et leur liste a été annulée en avril 2025 |
+| Achat minimum d'un nouvel associé | **5 parts, soit 3 850 € : presque deux fois les 2 000 € du propriétaire** |
+
+| Ce qui peut arriver, après impôt (36,2 % de la plus-value), si les 5 parts passent d'un coup | Par an | Sur 5 parts, en tout |
+|---|---:|---:|
+| Racheté dans un an à 1 124 € | +29 % | +1 129 € |
+| Racheté dans deux ans, immeubles en baisse de 5 % | +11 % | +921 € |
+| Racheté dans trois ans, immeubles en baisse de 10 % | +6 % | +713 € |
+| Jamais racheté, revendu dans trois ans au prix d'aujourd'hui | −3 % | −344 € |
+| Revendu dans trois ans 30 % moins cher | −14 % | −1 396 € |
+| Revendu dans trois ans 50 % moins cher | −23 % | −2 097 € |
+
+- **Ce fonds ne verse pas de loyers.** Il a versé une part de ses plus-values, 25 € bruts en 2025, 20 en 2024, rien en 2023. Si cela continue, 99 € net de plus par an sur 5 parts ; le tableau n'en compte pas.
+- **Forme du pari :** un gain limité si le plan tient, une perte de 9 % si rien ne bouge, une grosse perte si le prix décroche. Les immeubles peuvent perdre 27 % avant qu'un rachat à −10 % rende moins que le prix payé.
+- **La file d'attente :** à la réouverture, tout le monde s'inscrit en même temps, et chacun est servi dans l'ordre d'arrivée, par morceaux. 40 M€ paieraient 17 % des parts ; en 2024, 22 % des parts attendaient. Être servi dans l'année n'est donc pas le cas le plus probable.
+- **Ce que les cas passés disent :** dix fonds fiscaux français achetés pendant leur liquidation, six d'entre eux 14 à 26 % sous leur valeur : +15 % en tout (3,5 % par an) si le reste vaut ce que dit le gérant et arrive mi-2028 ; +1 % si l'on revend au prix d'aujourd'hui, pour les sept qui ont un prix. En Allemagne, rien à gagner sous 30 % de décote. Ici la décote est plus grande, et la force est un rachat, pas une liquidation.
+- **Ce qui peut tout arrêter :** la réouverture (« environ six mois », dit le gérant) peut glisser ou ne jamais venir ; l'argent des ventes sert aussi à la dette (10 M€ dus d'ici septembre 2027) ; la valeur est réexpertisée ; une perte ne se déduit d'aucun impôt.
+- **Maillon faible :** aucun cas passé d'achat avant un rachat de ce type n'a été mesuré. C'est la prochaine mesure.
+- **État :** papier. Trois prévisions écrites avant la première campagne (F638 à F640) ; la page du fonds est relue une fois par mois. Les autres fonds et les noms : [fund_discounts.md](methods/fund_discounts.md).
+- **Ce qui dépend du propriétaire :** rien pour l'instant. Ce n'est pas un conseil d'achat, et l'achat minimum dépasse le capital prévu.
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

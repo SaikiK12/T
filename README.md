@@ -69,7 +69,7 @@ docs/                                815  reading guides, rules, method dossiers
   provenance/                        125  one provenance record per data folder
   reviews/                           520  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4709  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4712  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 153  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -80,7 +80,7 @@ research/                            498  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             779  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             780  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               596  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
@@ -192,6 +192,7 @@ Read by task, not the whole list.
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
   - [Dossier: adaptive policy, a strategy that keeps learning, and how the large firms earn (DYN1)](docs/methods/adaptive_policy.md)
   - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
+- [`methods/fund_discounts.md`](docs/methods/fund_discounts.md): fund shares sold under the value of what they own (French and German property funds, trusts): who pays, what closes the gap, prices of autumn 2026.
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)

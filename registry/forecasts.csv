@@ -497,3 +497,9 @@ F368,forecast,R884-T3,2026-12-23,"R884 x_yieldtri_v1 T3 (M1197): the dynamic sho
 F369,resolve,R884-T1,2026-12-23,R884 read,,experiments/x_yieldtri_v1/FINDINGS.md,1,"T1 PASS: book 2x 2.89 bp/day, t 3.99 vs the 0.679 hurdle; all four conditions met (decay window 1.14 > 0.679); post hoc 2026 alone 0.48, below"
 F370,resolve,R884-T2,2026-12-23,R884 read,,experiments/x_yieldtri_v1/FINDINGS.md,1,"T2 PASS: increment +0.83 bp/day, t 7.62 (Holm first, needs 2.2414)"
 F371,resolve,R884-T3,2026-12-23,R884 read,,experiments/x_yieldtri_v1/FINDINGS.md,0,"T3 NULL: dynamic minus fixed HL +0.21 bp/day, t 1.06"
+F638,forecast,SCPI1-open,2026-12-23,Novapierre Résidentiel (PAREF Gestion) accepts withdrawal requests again (variable capital restored) on or before 2027-09-30,0.45,docs/methods/fund_discounts.md,,the manager says it plans about six months; plans of this kind slip; no base rate measured
+F639,forecast,SCPI1-pay,2026-12-23,Novapierre Résidentiel's buy-back fund pays at least one campaign at 90% or more of the realisation value on or before 2027-12-31,0.35,docs/methods/fund_discounts.md,,"needs the reopening, sales and the manager's choice of the date"
+F640,forecast,SCPI1-price,2026-12-23,the net execution price of Novapierre Résidentiel's last matching of June 2027 is above 701.28 euros (or the fund has reopened by then),0.5,docs/methods/fund_discounts.md,,"flat at about 700 since April 2026; the vote pushes up, tired sellers push down"
+F641,resolve,R580-abroad,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,"+0.131 (se 0.038, p 0.003): RULE WINS; recomputed by a critic without the code: +0.1311"
+F642,resolve,R580-trust,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,"fresh part +0.113 (se 0.022, p 0.0001): RULE WINS"
+F643,resolve,R580-level,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,0.257 abroad against 0.163 in America
