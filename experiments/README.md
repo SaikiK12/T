@@ -14,8 +14,9 @@ Verdict: CONFIRMED, PARTIAL, NULL, DATA_PASS (a measurement), PENDING.
 These are recorded statuses, not process-health or freshness checks. Running rounds can include a reserved
 batch or a measurement; this heading does not turn them into forward paper evidence.
 
-## Running or armed registered rounds (76)
+## Running or armed registered rounds (77)
 
+- **[x_stepdecay_v1](x_stepdecay_v1/)** R923, RUNNING PENDING, 19 trials. Step or decay of CARRY_KHL's 2026 compression at Kraken's 2026-06-02 PF_ funding formula change (H-STEP): break model with placebo dates on the persistent Kraken-minus-HL gap, the Kraken premium dispersion and an HL control (T1, gate 0), R275's book before/after and a decisive forward read 2026-10-01..2027-06-29 against the step vs 6.1-month-decay forecasts (T2), funding-to-premium slope by day (T3) ([PREREG](x_stepdecay_v1/PREREG.md), [FINDINGS](x_stepdecay_v1/FINDINGS.md))
 - **[passive_hl_touch_fwd](passive_hl_touch_fwd/)** R892, RUNNING PENDING, 1 trial. M1184 forward cost measurement: the passive-entry saving at Hyperliquid's touch, every hour, on the carry's 39 coins and both sides (l2Book snapshot, 5-minute trade-through fill within H, else taker at t + H); decided at H = 1 h on daily means by a sequential rule with a skew-calibrated Newey-West bar t >= 3.55 (days 30-90) ([PREREG](passive_hl_touch_fwd/PREREG.md), [journal](passive_hl_touch_fwd/journal/))
 - **[passive_hl_fwd](passive_hl_fwd/)** R882, RUNNING PENDING, 1 trial. M1183 forward cost measurement: R514's passive-entry saving on the Hyperliquid legs R509 and R512 trade, from Hyperliquid's live best quote at each ticket (l2Book) and its 5-minute trade candles; decided at H = 1 h on daily means as R514 (PASS at >= 30 days with NW t >= 2.0); monitor-grade power for 1-4 bp ([PREREG](passive_hl_fwd/PREREG.md))
 - **[x_euperps_v1](x_euperps_v1/)** R878, RUNNING PENDING, 6 trials. EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised): Bitstamp, One Trading and Coinbase EU against Hyperliquid; T0 feasibility, T1 gate 0 on seen rows (gap, persistence, R275 book 1x/2x/3x and venue fees, Kraken on the same coin-days, retail-launch label), T2 forward Bitstamp read from 2027-07-01, T3 design-feature table ([PREREG](x_euperps_v1/PREREG.md), [FINDINGS](x_euperps_v1/FINDINGS.md))
@@ -433,11 +434,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[x_stepdecay_v1](x_stepdecay_v1/)** No registry row; scope unclassified.
