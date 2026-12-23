@@ -412,7 +412,8 @@ not to add process.
      unmutated copy, a power simulation matches one scenario computed by hand (L122: my mutation check counted import
      failures as kills, and my simulated 5-minute marks drifted after day 1). Before a run-once freeze, mutate each
      formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass
-     gets a hand-computed test (L116: 9 of 11 passed R557's first suite).
+     gets a hand-computed test (L116: 9 of 11 passed R557's first suite). Then a reader who has only the protocol writes the rule again and runs it on the learning
+     years: tests check the code against my reading, this checks the words (L143: the cost tested on the evening before or on the close decided R582's word).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the

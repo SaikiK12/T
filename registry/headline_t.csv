@@ -290,3 +290,7 @@ R575,OTHER,,none,unclear,currencies OPEN; coins NOT AGE,,,,,
 R576,OTHER,,none,unclear,size and stop STATIC STAYS; hold and retire NO RULE; share and trust OPEN,,,,,
 R577,OTHER,0.5,primary,fresh,+0.051; error 0.109; t 0.5: OPEN,2.6,0.5,yes,0.301,0.051
 R579,OTHER,-0.14,primary,fresh,mean -0.0002; error 0.0015; t -0.1: OPEN,,,,,
+R580,PASS,3.4,primary,fresh,abroad +0.131; error 0.038; t 3.4: RULE WINS,,,,,
+R581,PASS,2.65,primary,fresh,+1.83 bp a day; error 0.69; t 2.65: PAYS against half of each class; t 0.74 against the liquid share,,,,,
+R582,PASS,3.61,primary,fresh,+2.76 bp a day of a whole place out; error 0.76; t 3.6: PAYS at the last look (first look t 1.89),1.6,3.61,yes,,
+R583,PASS,2.92,primary,fresh,+1.87; error 0.64; t 2.9: PAYS; no better than the average rare class (t 0.21),3.99,2.92,yes,2.95,1.87
