@@ -181,7 +181,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (294)
+## Run: one lane's frozen measurement (295)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -456,6 +456,7 @@ line is the first line of the script's own docstring.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_xfund_bfx.py`](run_xfund_bfx.py): xfund_bfx_v1: R275's cross-venue funding carry book on a venue pair never read for carry, Binance + Bitfinex.
 - [`run_xfund_eea.py`](run_xfund_eea.py): xfund_eea_v1 (R508): R275's cross-venue funding carry book on Kraken + Hyperliquid, two venues reachable from France whose funding rules differ.
 - [`run_xfund_kaster.py`](run_xfund_kaster.py): xfund_kaster_v1 (R511): R275's cross-venue funding carry book on Kraken + Aster, a pair never read.
@@ -556,7 +557,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (220)
+## Tools and everything else (224)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -575,6 +576,8 @@ line is the first line of the script's own docstring.
 - [`benchmark_evaluation.py`](benchmark_evaluation.py): Bounded synthetic engineering benchmark, never an edge/outcome search.
 - [`bls_calendar.py`](bls_calendar.py): Restricted BLS iCalendar reader: announced schedules, not actual releases.
 - [`boroslock_fwd_rule.py`](boroslock_fwd_rule.py): The rule of R413 boroslock_fwd: Boros funding locks on paper, priced from the live order book (pure functions only).
+- [`bubble_posthoc.py`](bubble_posthoc.py): Post hoc (after R890's frozen run, no verdict): why the frozen LPPLS filter almost never qualifies a fit, and one looser filter.
+- [`bubble_run.py`](bubble_run.py): R890-R896 x_bubble_v1: real-time LPPLS confidence indicator (lab/lppls.py) against 30-day crashes and rebounds of BTC, ETH and six alts (daily) and BTC, ETH (4-hour), vs volatility, run-up and ...
 - [`bug_impact.py`](bug_impact.py): Bug-impact re-audit (REAUDIT, 2026-12-22): do the wave-2 bugs flip past verdicts?.
 - [`c_fetch_micro.py`](c_fetch_micro.py): Track C (microstructure) bulk downloader with a provenance manifest per dataset.
 - [`c_impl_leadlag.py`](c_impl_leadlag.py): R701 c_leadlag_v1 implementation, called by the frozen entry point scripts/c_run_leadlag.py as run(CONFIG, files, out, prereg_sha=..., limit=None).
@@ -734,6 +737,7 @@ line is the first line of the script's own docstring.
 - [`read_xfund_eea3_fwd.py`](read_xfund_eea3_fwd.py): Read of xfund_eea3_fwd (R512), as its PREREG decides: the daily net with measured book costs, monitored every scored day by lab.anytime's HAC mixture rule.
 - [`read_xfund_eea_fast.py`](read_xfund_eea_fast.py): Fast read of R509's journal (R510 xfund_eea_fast), as experiments/xfund_eea_fast/PREREG.md decides.
 - [`read_xfund_eea_fwd.py`](read_xfund_eea_fwd.py): Read of xfund_eea_fwd (R509), as its PREREG decides: the daily net with measured book costs.
+- [`rebalance_run.py`](rebalance_run.py): REBALANCE replay (docs/reviews/rebalance_20261223.md): margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL on seen paths.
 - [`rebalance_sim.py`](rebalance_sim.py): Two margin accounts, not one pool: how often a levered design-gap book must move collateral between its venues, how much, and how close an account comes to liquidation between daily checks.
 - [`recording_segments.py`](recording_segments.py): Segment, verify or restore one explicit RECORDED file; never uploads or deletes originals.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
@@ -773,6 +777,7 @@ line is the first line of the script's own docstring.
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`xbook_archive.py`](xbook_archive.py): xbook_fwd (R285) archive context: the three families of the cross-family book (carry, flow, events) rebuilt as daily series from the archive results of the lanes that feed it.
 - [`xvenue_factors.py`](xvenue_factors.py): Cross-venue factors for qx factors (R276 xvfac_v1): what another venue says about a Binance perp at 00:00 UTC.
 - [`xvwknd_rule.py`](xvwknd_rule.py): R466 xvwknd_v1 rule, frozen in experiments/xvwknd_v1/PREREG.md: the same US stock trades as a perp on trade.xyz (Hyperliquid HIP-3) and on Lighter.
