@@ -574,46 +574,52 @@ M604,protocol,lst,tradfi,keyword:stakers,keyword:stakers,,TESTED,,
 M605,none,cex_perp,,keyword:costs,default:core venue,,TESTED,,
 M606,none,cex_perp,,fallback,default:core venue,,TESTED,,R579
 M607,classic,tradfi,,keyword:factor,keyword:stock,,TESTED,,R580
-M1190,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R893
-M1191,protocol,lst,dex_perp,keyword:LST,keyword:LST,,TESTED,,R893
-M1192,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R893
-M1193,protocol,lst,cex_perp,keyword:staking,keyword:staking,,TESTED,,R893
-M1194,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R893
+M1190,protocol,cex_perp,lst,override,override,"R893 H-STAKE: stakers' hedges on Kraken's perp funding; the money is the perp gap, not an LST",TESTED,,R893
+M1191,protocol,cex_perp,lst,override,override,R893 native-yield placebo on Kraken-minus-HL perp funding,TESTED,,R893
+M1192,protocol,cex_perp,lst,override,override,R893 within-coin staking changes on Kraken-minus-HL perp funding,TESTED,,R893
+M1193,protocol,cex_perp,lst,override,override,R893 large-short test on Kraken perp accounts,TESTED,,R893
+M1194,protocol,cex_perp,lst,override,override,R893 cross-venue placebo on CEX perp funding,TESTED,,R893
 M1195,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R884
 M1196,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R884
 M1197,protocol,lst,dex_perp,keyword:staker,keyword:staker,,TESTED,,R884
-M1198,forced,lst,dex_perp,keyword:liquidat,keyword:weETH,,TESTED,,R884
+M1198,protocol,lst,dex_perp,override,override,"R884 S2: liquidation is S2's risk, the payer is staking yield; 'liquidat' fired first",TESTED,,R884
 M1199,protocol,lst,cex_perp,keyword:LST,keyword:LST,,TESTED,,R884
 M1241,time,lst,dex_spot,keyword:discount capture on stET,keyword:stETH,,TESTED,,R885
 M1242,segment,rwa,cex_spot,keyword:EEA,keyword:xStocks,,UNTESTED,,
-M1243,credit,lst,stable,keyword:credit,keyword:stETH,,TESTED,,R885
+M1243,time,lst,stable,override,override,R885 discount on the stated wait (term structure of waiting); 'credit' only names a risk,TESTED,,R885
 M1244,none,launch,dex_perp,keyword:cost,keyword:TGE,,UNTESTED,,
-M1245,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,TESTED,,R876
+M1245,forced,dex_perp,cex_perp,override,override,R876 governance wind-down convergence: a delisting deadline,TESTED,,R876
 M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R872 R873
-M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,TESTED,,R872
+M1210,protocol,lst,dex_perp,override,override,"R872 S-A: the payer is staking issuance; 'unbond' names a cost, not the payer",TESTED,,R872
 M1211,design,rwa,tradfi,keyword:oracle,keyword:xyz,,UNTESTED,,
 M1212,financing,cex_perp,,keyword:Carry,keyword:funding,,UNTESTED,,
-M1213,none,lst,,fallback,keyword:ezETH,,PARTIAL,,R885
-M1214,segment,tradfi,dex_perp,keyword:Kraken's discount (no sp,keyword:CME,,TESTED,,R895
+M1213,forced,lst,,override,override,R885 label: points-season-end exit is a dated one-sided flow (round 1 put K05 there); fallback fired,PARTIAL,,R885
+M1214,segment,cex_perp,tradfi,override,override,R895 H-SHORT: the discount is Kraken's perp funding; 'CME' only names a short venue,TESTED,,R895
 M1188,financing,cex_perp,,keyword:funding,keyword:funding,,UNTESTED,,
 M1189,insurance,vault,,keyword:HLP,keyword:vault,,UNTESTED,,
 M1109,financing,stable,cex_perp,keyword:funding,keyword:Ethena,,UNTESTED,,
 M1114,forced,dated,,keyword:expir,keyword:expir,,UNTESTED,,
 M1119,financing,vault,stable,keyword:funding,keyword:vault,,UNTESTED,,
 M608,classic,tradfi,,keyword:factor,keyword:stock,,TESTED,,
-M1104,financing,cex_spot,cex_perp,keyword:funding,keyword:spot,,TESTED,,R894
+M1104,design,cex_perp,cex_spot,override,override,R894 H-INDEX: index-vs-flow split of Kraken's perp premium; spot is the reference G,TESTED,,R894
 M1105,design,cex_perp,,keyword:index composition,keyword:Kraken,,TESTED,,R894
-M1106,financing,cex_perp,,keyword:CARRY,keyword:Kraken,,UNTESTED,,R894
-M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
-M1224,design,dex_perp,,keyword:oracle,keyword:dYdX,,TESTED,,R876
-M1225,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,TESTED,,R876
-M1226,financing,dex_perp,cex_perp,keyword:Funding,keyword:dYdX,,TESTED,,R876
-M1218,protocol,lst,stable,keyword:LRT,keyword:stETH,,UNTESTED,,R885
+M1106,design,cex_perp,,override,override,R894 selector on Kraken's measured index bias (a design term),UNTESTED,,R894
+M1107,design,cex_perp,dated,override,override,R894 monthly index/flow split of Kraken's perp funding; 'dated' is the methodology dates,TESTED,,R894
+M1224,forced,dex_perp,,override,override,R876 wind-down = governance delisting: positions forced out at the oracle; 'oracle' fired first,TESTED,,R876
+M1225,forced,dex_perp,cex_perp,override,override,R876 capture rule on the forced settlement (a delisting deadline),TESTED,,R876
+M1226,forced,dex_perp,cex_perp,override,override,"R876 funding inside the forced wind-down window, not ordinary financing",TESTED,,R876
+M1218,time,lst,stable,override,override,R885 alarm on redeemable discounts: the payer is the seller who will not wait (liquidity for time),UNTESTED,,R885
 M1219,time,lst,dex_spot,keyword:discount series: archive,keyword:stETH,,TESTED,,R885
-M1220,protocol,lst,cex_perp,keyword:LRT,keyword:LRT,,UNTESTED,,R885
-M1221,time,lst,dex_perp,keyword:lockup,keyword:staked,,TESTED,,R872
+M1220,time,lst,cex_perp,override,override,"R885 LRT exit discount over the EigenLayer delay: liquidity for time, not protocol yield",UNTESTED,,R885
+M1221,protocol,lst,dex_perp,override,override,R872 bonded S-A: the lockup is charged as a cost; the payer is staking issuance,TESTED,,R872
 M1222,protocol,lst,dex_perp,keyword:LST,keyword:kHYPE,,TESTED,,R872 R873
-M1223,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R872 R874
-M1215,segment,dex_perp,cex_perp,keyword:regulated,keyword:HL,,TESTED,,R895
-M1216,segment,dex_perp,cex_perp,keyword:regulated,keyword:HL,,TESTED,,R895
-M1217,segment,dex_perp,cex_perp,keyword:Kraken-minus-HL,keyword:HL,,TESTED,,R895
+M1223,protocol,dex_perp,lst,override,override,R872 T3: staking yield passed through to Hyperliquid funding; the money is in HL perps,TESTED,,R872 R874
+M1215,segment,cex_perp,dex_perp,override,override,"R895 event DiD on Kraken-minus-HL funding: the money is Kraken's perp, HL is the reference",TESTED,,R895
+M1216,segment,cex_perp,dex_perp,override,override,R895 positioning on Kraken's perp accounts: HL is the reference,TESTED,,R895
+M1217,segment,cex_perp,dex_perp,override,override,R895 compression of Kraken's perp gap: HL is the reference,TESTED,,R895
+M1260,segment,cex_perp,dex_perp,override,override,K25: the money is Kraken's perp gap; HL is the reference leg,UNTESTED,,
+M1261,financing,dex_perp,cex_perp,keyword:funding,keyword:HL,,UNTESTED,,
+M1262,protocol,dex_perp,lst,override,override,K26: stakers' hedges depress HL perp funding; the staking leg is not traded,UNTESTED,,
+M1263,segment,cex_perp,dex_perp,override,override,K34: Bitstamp's perps are the CEX leg; HL is the reference,UNTESTED,,
+M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,UNTESTED,,
+M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",UNTESTED,,
