@@ -1,0 +1,89 @@
+{
+ "cut_utc": "2026-10-01T00:00:00Z",
+ "liq_days": 1369,
+ "liq_missing_price_rows": 308,
+ "LLP": {
+  "n": 622,
+  "n_lowL": 311,
+  "first_t0": "2025-01-16 21:00:00",
+  "last_t1": "2026-09-30 20:00:00",
+  "fe": "quarter",
+  "mean_days": 0.9999330117899249,
+  "corr_rvmkt_zL": 0.5346417515992643,
+  "corr_rvmkt_rvuniv": 0.8936589824177484,
+  "mean_rv_mkt_sigma_day": 0.02951303097244163,
+  "mean_n_coins": 103.19774919614147,
+  "rv_mkt_sd102": {
+   "partial_sd_rv_M1": 0.0008658013888540618,
+   "partial_sd_rv_M2_lowL": 0.00037536010728804383,
+   "mde_bRV_M1": 1.8698611034607713,
+   "mde_cpmm_multiple_M1": 14.95888882768617,
+   "mde_bRV_M2_lowL": 6.099503839023605,
+   "mde_cpmm_multiple_M2_lowL": 48.79603071218884,
+   "mde_bL_bp_day_per_sd": 20.126428038665587,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.0887737464753737
+  },
+  "rv_mkt_sd8": {
+   "partial_sd_rv_M1": 0.0008658013888540618,
+   "partial_sd_rv_M2_lowL": 0.00037536010728804383,
+   "mde_bRV_M1": 0.14739511754933787,
+   "mde_cpmm_multiple_M1": 1.179160940394703,
+   "mde_bRV_M2_lowL": 0.48080420715825817,
+   "mde_cpmm_multiple_M2_lowL": 3.8464336572660653,
+   "mde_bL_bp_day_per_sd": 1.586501382972717,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.0887737464753737
+  },
+  "rv_univ_sd102": {
+   "partial_sd_rv_M1": 0.0012258311456374747,
+   "partial_sd_rv_M2_lowL": 0.0004671841388520075,
+   "mde_bRV_M1": 1.320678093473164,
+   "mde_cpmm_multiple_M1": 10.565424747785311,
+   "mde_bRV_M2_lowL": 4.900659558018506,
+   "mde_cpmm_multiple_M2_lowL": 39.20527646414805,
+   "mde_bL_bp_day_per_sd": 20.256594209829295,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.7122056101592529
+  },
+  "rv_univ_sd8": {
+   "partial_sd_rv_M1": 0.0012258311456374747,
+   "partial_sd_rv_M2_lowL": 0.0004671841388520075,
+   "mde_bRV_M1": 0.10410479284906754,
+   "mde_cpmm_multiple_M1": 0.8328383427925403,
+   "mde_bRV_M2_lowL": 0.38630318064080643,
+   "mde_cpmm_multiple_M2_lowL": 3.0904254451264515,
+   "mde_bL_bp_day_per_sd": 1.5967619622553773,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.7122056101592529
+  }
+ },
+ "HLP": {
+  "n": 98,
+  "n_lowL": 49,
+  "first_t0": "2023-05-10 22:45:00.034000",
+  "last_t1": "2026-09-30 23:52:41.698000",
+  "fe": "half",
+  "mean_days": 12.643336836734694,
+  "corr_rvmkt_zL": 0.6943864509915086,
+  "corr_rvmkt_rvuniv": 0.9298244392923086,
+  "mean_rv_mkt_sigma_day": 0.028347584008361213,
+  "mean_n_coins": 79.73469387755102,
+  "rv_mkt_sd45": {
+   "partial_sd_rv_M1": 0.00035238271744907496,
+   "partial_sd_rv_M2_lowL": 0.00022619159584103587,
+   "mde_bRV_M1": 0.35325058999841347,
+   "mde_cpmm_multiple_M1": 2.8260047199873077,
+   "mde_bRV_M2_lowL": 0.7782802852763427,
+   "mde_cpmm_multiple_M2_lowL": 6.226242282210742,
+   "mde_bL_bp_day_per_sd": 2.1204314394292854,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.0044818988888706
+  },
+  "rv_univ_sd45": {
+   "partial_sd_rv_M1": 0.0004421379842072962,
+   "partial_sd_rv_M2_lowL": 0.00032219589099357916,
+   "mde_bRV_M1": 0.2815397167635519,
+   "mde_cpmm_multiple_M1": 2.252317734108415,
+   "mde_bRV_M2_lowL": 0.5463771098861743,
+   "mde_cpmm_multiple_M2_lowL": 4.371016879089394,
+   "mde_bL_bp_day_per_sd": 2.4365236074681107,
+   "lvr_cpmm_bp_day_at_mean_rv": 1.566196349183519
+  }
+ }
+}

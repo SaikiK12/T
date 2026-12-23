@@ -430,3 +430,9 @@ F338,resolve,R873-cap,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,1,"f* 3.0
 F339,resolve,R874-w,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,"sleeve 3.8% of 10k at 1.5x (q99 43%, venue failures)"
 F348,resolve,R871-gap,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,orchestrator resolve (SIZING had no id left): no floor breach at m 4 on the 297-day path
 F349,resolve,R871-netting,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,1,orchestrator resolve (SIZING had no id left): mixed-book p99 adverse excursion / one-direction = 0.40 (Kraken) and 0.39 (HL)
+F402,forecast,R891-llp-h1,2026-12-23,"R891: LLP H1 SUPPORTED (low-liquidation windows, quarter FE, b_RV on RV_mkt < 0 with t <= -1.96 and Holm p <= 0.05 over the four primary tests)",0.15,experiments/x_vaultlvr_v1/PREREG.md,,power: CPMM-sized LVR below the M2 MDE (multiple 3.9-49); pi 0.3 x power 0.4 + 0.7 x 0.025
+F403,forecast,R891-h2,2026-12-23,"R891: H2 SUPPORTED for at least one vault (M1, b_L on zL > 0 with t >= 1.96 and Holm p <= 0.05)",0.30,experiments/x_vaultlvr_v1/PREREG.md,,"HLP gained in crash fortnights (+970 bp 2025-10), LLP lost on crash days (-535 bp 2025-10-11)"
+F404,forecast,R891-deposit,2026-12-23,"R891: real-time deposit rule PASS0 at 2x costs for at least one vault (rule minus always-deposited > 0, NW t >= 1.96)",0.08,experiments/x_vaultlvr_v1/PREREG.md,,"timing rules of carry/vol were NULL or REVERSED (R630, R810); pi 0.15 x power 0.4 + 0.85 x 0.025"
+F405,resolve,R891-llp-h1,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NOT SUPPORTED: LLP low-liq b_RV +1.56, t +1.26 (wrong sign), Holm p 0.82"
+F406,resolve,R891-h2,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NOT SUPPORTED: b_L LLP t -0.56, HLP t -0.02"
+F407,resolve,R891-deposit,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NULL: rule minus always at 2x LLP -0.13 bp/day (t -1.07), HLP -0.68 (t -1.24)"

@@ -1,0 +1,8 @@
+# Test runner for the pytest-style modules under tests/ (module-level test functions, pytest.approx/raises/mark/fixture).
+# Kept apart from requirements-test.lock, which frozen PREREGs hash; installed after it, like requirements-net.lock.
+# scripts/check.py runs these modules with pytest when it is importable and reports them as SKIPPED when it is not.
+pytest==9.2.0
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.1

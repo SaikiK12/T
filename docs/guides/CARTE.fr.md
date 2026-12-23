@@ -32,7 +32,7 @@
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
-| [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
+| [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
@@ -458,6 +458,7 @@ Déposer dans les coffres HLP, LLP ou JLP, ou suivre leurs positions. Tests sur 
 | R556 | [`pendle_hazard_v1`](../../experiments/pendle_hazard_v1) | Durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in (R551's universe: 14… | enregistré |
 | R554 | [`pendle_exit2_v1`](../../experiments/pendle_exit2_v1) | A second exit price for R551's 29 unpriced Pendle PT exits: an executable $1,000 sale quote of the yield toke… | enregistré |
 | R752 | [`d_defi_yield_v1`](../../experiments/d_defi_yield_v1) | M1052 (stablecoin lending as a book): 26 DefiLlama blue-chip USD lending pools (Aave v3, Compound v3, Sky/Spa… | enregistré |
+| R891 | [`x_vaultlvr_v1`](../../experiments/x_vaultlvr_v1) | Gate-0 (seen data < 2026-10-01) of the market-making decomposition of house-vault returns (M1233): LLP daily… | nul |
 
 <a id="portfolio"></a>
 
