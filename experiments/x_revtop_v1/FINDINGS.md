@@ -38,8 +38,13 @@
     frais triplés.
   - Ces gains viennent surtout de la baisse du marché sur l'année testée : le BTC est passé de 114 000 à 83 600 $.
 - **Partir de rien ?** Sur 126 675 comptes qui ont commencé avec 1 000 $ ou moins, 9 sont entrés dans le top 1 % un an
-  plus tard, soit 0,007 % (environ 1 sur 14 000). Les comptes qui leur ressemblaient au départ n'ont pas mieux réussi
-  que les autres.
+  plus tard, soit 0,007 % (environ 1 sur 14 000).
+  - Ce test ne permet pas de savoir si les comptes qui leur ressemblaient au départ ont mieux réussi que les autres.
+    Avec 9 gagnants, il n'y a que 180 « sosies » à regarder. Un seul sosie gagnant aurait déjà voulu dire des chances
+    78 fois plus élevées que la moyenne. N'en trouver aucun reste compatible avec des chances jusqu'à environ 235 fois
+    plus élevées.
+  - Au départ, les 9 gagnants avaient plus de capital (100 $ contre 5,6 $ en médiane), plus de volume et plus de
+    levier (5 contre 2) que les autres petits comptes. C'est une description de 9 comptes, pas une recette.
 - **Ce que cela change pour vous :** rien à copier sur GMX. L'argent reste sur le Livret A et le carry du labo.
 
 ## Verdict
@@ -220,20 +225,31 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
 ## T4: from the bottom to the top (survivorship control)
 | Cohort | Small-start accounts | Reach TOP 1% | P(TOP given small), Wilson 95% | Survivor-only rate | P(small given TOP) | Reach 100k USD capital | Lookalike lift |
 |---|---|---|---|---|---|---|---|
-| Primary: pre (first month 2023-07..2024-07) -> formation | 126,675 | 9 of 350 slots | 0.0071% (0.0037-0.0135%) | 9 / 7,668 = 0.117% | 9 / 350 = 2.6% | 13 (0.010%) | 0.0 (0 of 20 neighbours, for each of the 9) |
+| Primary: pre (first month 2023-07..2024-07) -> formation | 126,675 | 9 of 350 slots | 0.0071% (0.0037-0.0135%) | 9 / 7,668 = 0.117% | 9 / 350 = 2.6% | 13 (0.010%) | 0.0 (0 of 20 neighbours, for each of the 9; uninformative, see below) |
 | Replication: new in formation (first record 2024-10..2025-06) -> evaluation | 11,130 | 0 of 186 slots | 0% (0-0.035%) | 0 / 1,094 | 0 / 186 | 3 (0.027%) | n/a |
 
 - **Survivorship.** A view of accounts still visible a year later gives a rate 16.5 times the honest base rate (0.117%
   against 0.0071%). 94% of small starters had no formation record at all (119,007 of 126,675).
-- **Lookalikes.** None of the 20 nearest small-start accounts of any small-start winner became a winner. Early
-  behaviour does not mark the future winners, so "they started from the bottom" carries no recipe.
-- **Early medians (primary).** Winners against all small starters:
+- **Lookalikes: uninformative at this base rate.** None of the 20 nearest small-start accounts of any of the 9
+  small-start winners became a winner (0 of 180 neighbour slots), so the frozen lift is 0. This does not show that
+  early behaviour fails to mark the future winners. With the base rate p0 = 9/126,675 = 7.1e-5:
+  - the lift can only be 0 or at least (1/180)/p0 = 78, so a single winning neighbour would already have read as a
+    78-fold lift;
+  - the chance of no winning neighbour in 180 slots at a true lift L, (1 - L * p0)^180, is 0.97 at L = 2, 0.88 at
+    L = 10 and 0.53 at L = 50;
+  - 0 of 180 is consistent with a lift up to about 235 (rule of three, 3/180 over p0; the exact one-sided 95% binomial
+    bound gives 232). The slots can repeat accounts, so the bound is if anything wider.
+
+  The PREREG gave no power for this statistic. The early medians below suggest that the winners did start
+  differently, but they describe 9 accounts.
+- **Early medians (primary; descriptive, 9 winners).** Winners against all small starters:
   - first capital: 100 against 5.6 USD;
   - first volume: 997 against 28 USD;
   - leverage: 5.0 against 2.0;
   - win share: 0.60 against 0.00.
 
-  The winners started larger and more levered within the "small" band.
+  The winners started larger and more levered within the "small" band. These are medians of 9 accounts, not a
+  tested marker and not a recipe.
 
 ## Forecasts (written at the freeze) and outcomes
 | Id | Event | p | Outcome | Resolve row |
@@ -244,7 +260,7 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
 | F953 | At least 50 UNKNOWN | 0.40 | 0 (9) | F961 |
 | F954 | At least one clone REPRODUCIBLE | 0.08 | 0 | F962 |
 | F955 | T4 base rate < 0.05% | 0.70 | 1 (0.0071%) | F963 |
-| F956 | Lookalike lift >= 2 | 0.55 | 0 (0.0) | F964 |
+| F956 | Lookalike lift >= 2 | 0.55 | 0 (0.0; the statistic had no power: 2.5% chance of resolving 1 at a true lift of 2) | F964 |
 | F957 | At least 5 BH discoveries | 0.30 | 0 (0) | F965 |
 
 ## Cost sensitivity (1x, 2x, 3x)
@@ -295,6 +311,11 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
   - the pre-cut fee schedule (REV-DATA's fee pages are live).
 - **Scope.** This covers GMX only. It has no order book, so maker strategies and fee-tier advantages are out of scope
   by construction. The Hyperliquid Wayback leaderboard captures (REV-MAP's secondary source) were not used.
+- **Post-read correction (REV-REVIEW finding 1, 2026-12-23).** The T4 lookalike sentences in the French summary and
+  the T4 section were rewritten after the independent review. The first text read the lift of 0 as showing that
+  early behaviour does not mark the winners, which this statistic cannot show. No number, verdict or forecast
+  resolution changed, and nothing was rerun. The power figures in the T4 section are arithmetic on
+  `results/t4.json` (k = 9, n = 126,675, 20 neighbours each).
 
 ## Next step
 REV-REVIEW: an independent review of look-ahead, survivorship, multiple testing and the data cut. Focus on:
