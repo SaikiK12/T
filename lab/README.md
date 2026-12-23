@@ -131,6 +131,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
 - [`registry`](registry.py): Append-only register of research rounds (the machine-readable ROADMAP).
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
+- [`revgmx`](revgmx.py): GMX v2 units and event decoding for the REVERSE track (REV-DATA, 2026-12-23; data/rev_gmx_20261223).
 - [`runtime`](runtime.py): Offline execution receipts and fail-closed checks around legacy paper writers.
 - [`runtime_takeover`](runtime_takeover.py): Durable operational state and honest task health for the Codex paper-lab takeover.
 - [`runtime_transport`](runtime_transport.py): Fail-closed public HTTP limits for the owner's operational takeover, without changing source bodies.
