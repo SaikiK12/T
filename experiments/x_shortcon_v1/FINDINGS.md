@@ -118,3 +118,11 @@ cell has the same sign (+2.75, t +0.73).
   - Keep OKX Europe's X-Perp list as context only.
   - The flow-side watch (KRAKENWHY's long/short accounts, open interest) stays the useful one. Short accounts
     multiply when Kraken longs pay more (t -4.89).
+
+## Note added by the orchestrator (2026-12-23): the label "R895" is used twice
+- This lane's registry row is R895, and its forecasts are F460-F465 (labels `R895-P1`, `R895-P2`, `R895-P3`).
+- `experiments/x_indexgap_v1` froze its PREREG earlier the same day with "R895" as the label of its T2. That test is
+  registered inside R894's row, and its forecasts F436 and F439 carry the label `R895-T2`. They belong to x_indexgap_v1,
+  not to this lane.
+- A filter on "R895" in `registry/forecasts.csv` therefore returns rows from both lanes. Split them by the `path`
+  column. Both PREREGs are frozen, so neither label can change. LESSONS L140 records the rule that prevents this.
