@@ -50,6 +50,11 @@ chain below.
   est-ce que ça passerait sur d'autres ?… lis des livres sur différentes pensées ou même la psyché humaine et vois quelle influence
   ça aura." (2026-12-22; rules 3 and 18)
 
+- "Moi je voulais que tu trouves justement la meilleure règle empirique pour chaque truc ou bien que soit dynamique ou autre… On veut
+  être profitable… il faudrait que même toi tu seras beaucoup plus technique et surtout que tu fasses des recherches web sur plein de
+  sujets différents en rapport au trading… et avoir les noms précis des personnes qui ont fait des recherches par rapport à des trucs
+  qu'on a jamais fait." (2026-12-22 23:09; rule 21)
+
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
 
@@ -270,6 +275,14 @@ not to add process.
       profit and loss; a price rule learns from the whole bill (price, funding), never from the price alone;
     - **the cost:** the gain per unit traded against the fee per unit traded, before any other statistic, at three fills (the last trade, the next one, the average of the next bar): DYN1's gap went from +12.7 to +1.5 bp with the fill.
     An idea the owner says in everyday words is first restated in the technical language, each term beside their own words, before it is tested.
+
+21. **For each decision, the best measured rule; for each new subject, the names** (owner 2026-12-22 23:09: "la meilleure règle empirique pour chaque truc…
+    les noms précis des personnes"). The decisions are: enter, size, hold, stop, retire, share the money, trust a backtest, refit, execute.
+    - The rule for each one, who measured it, on what and with which error is one line of [the rulebook](docs/methods/decision_rules.md). A line changes only by a contest frozen
+      before the read, against the rival "change nothing", with the choice made on one window and read once on a later one.
+    - Every breadth sweep goes to the web for subjects the lab has never done and brings back the authors' full names, the paper, the rule as a formula with units, and the number **after**
+      publication. A subject counts as new only after `seen_rounds.py --pages` with both names of the thing.
+    - Messages to the owner are technical: the formula, the unit, the error, each term said once in plain words beside it.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

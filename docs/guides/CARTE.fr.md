@@ -28,15 +28,15 @@
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 30 | 1 | 2 | 21 | 0 | 6 |
+| [Graphiques, niveaux et tendances](#charts) | 31 | 1 | 2 | 21 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 8 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 16 | 0 | 3 | 8 | 3 | 2 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **369** | **14** | **48** | **129** | **72** | **106** |
+| **Total** | **371** | **14** | **48** | **129** | **72** | **108** |
 
 <a id="carry"></a>
 
@@ -328,6 +328,7 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R573 | [`big_trend_v1`](../../experiments/big_trend_v1) | CTREND1: the move of 7, 14, 28 and 56 days followed on Bitcoin and Ether, long or short, sized by past volati… | enregistré |
 | R574 | [`big_trend_fwd_v1`](../../experiments/big_trend_fwd_v1) | R573's trend on Bitcoin and Ether on paper, Kraken perps, real funding, 7 bp a fill, from 2026-12-24; looks a… | enregistré |
 | R575 | [`trend_age_v1`](../../experiments/trend_age_v1) | AGE1: does following the move of one to eight weeks earn less as a market gets older, the month held fixed? T… | enregistré |
+| R577 | [`market_rule_v1`](../../experiments/market_rule_v1) | Holding the stock market always, or by the best of eight rules (volatility, trend, cushion) chosen on the Uni… | enregistré |
 
 <a id="calendar"></a>
 
@@ -473,6 +474,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R414 | [`famswitch_v1`](../../experiments/famswitch_v1) | Owner's blind-switch idea: exponential weights (HEDGE) and monthly follow-the-leader (FTL) across 12 lab stra… | nul |
 | R415 | [`paperacct_fwd`](../../experiments/paperacct_fwd) | Owner's paper account: $10,000 from 2026-11-07, one third each in R285's carry, flow and event families, neve… | en cours |
 | R331 | [`confidence_v1`](../../experiments/confidence_v1) | Frozen confidence family paused after training and calibration-fit; later stages unread | enregistré |
+| R576 | [`rulebook_v1`](../../experiments/rulebook_v1) | For each of six decisions about a strategy (size, hold, stop, retire, share, trust), does the rule with the l… | enregistré |
 
 <a id="reserved"></a>
 
