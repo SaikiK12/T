@@ -399,5 +399,6 @@ R868,x_hedgemap_v1,FAIL,registry NULL,protocol,dex_perp lst,protocol|dex_perp pr
 R865,x_thinmm_v1,FAIL,registry NULL,liquidity segment,cex_perp cex_spot dex_perp,liquidity|cex_perp liquidity|cex_spot segment|dex_perp,methods M1227 M1228 M1229
 R920,x_krakenhist_v1,PARTIAL,registry PARTIAL,design segment,cex_perp dex_perp,design|cex_perp segment|dex_perp,methods M1300 M1301 M1302
 R921,x_points_v1,FAIL,registry NULL,incentive,launch,incentive|launch,methods M1244 M1303 M1304 M1305
-R878,x_euperps_v1,OPEN,running/pending,design segment,cex_perp dated dex_perp,design|dated segment|cex_perp segment|dex_perp,methods M1263 M1277 M1278
+R878,x_euperps_v1,OPEN,running/pending,segment,cex_perp dex_perp,segment|cex_perp segment|dex_perp,methods M1263 M1277
 R877,x_shortsel_v1,OPEN,running/pending,none segment,cex_perp dex_perp,none|cex_perp segment|cex_perp segment|dex_perp,methods M1260 M1275 M1276
+R922,x_onetrade_fwd_v1,OPEN,running/pending,design,dated,design|dated,methods M1278
