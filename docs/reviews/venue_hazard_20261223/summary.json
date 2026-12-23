@@ -1,0 +1,391 @@
+{
+ "generated_utc": "2026-12-23T04:38:29Z",
+ "cut": "2026-10-01",
+ "classes": [
+  {
+   "class": "C1 EU/US-regulated CEX > 10 years",
+   "venue_years": 13.158110882956878,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.03799937578027466,
+   "garwood90": [
+    0.0,
+    0.22767191279974922
+   ],
+   "severities_event": [],
+   "severities_final": [],
+   "mean_event": null,
+   "mean_final": null,
+   "note": "members from their 10th year: Bitstamp 5.17, Coinbase 4.00, Kraken 3.06, Gemini 0.93"
+  },
+  {
+   "class": "C1b EU/US-regulated CEX, any age (top 20)",
+   "venue_years": 51.48528405201917,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.009711512895506513,
+   "garwood90": [
+    0.0,
+    0.05818618521220923
+   ],
+   "severities_event": [],
+   "severities_final": [],
+   "mean_event": null,
+   "mean_final": null,
+   "note": "the same venues since 2013 or launch; superset of C1 (allocator input for Kraken)"
+  },
+  {
+   "class": "C2 other CEXs (top 20)",
+   "venue_years": 223.44969199178644,
+   "events": 4,
+   "rate": 0.01790112111744165,
+   "jeffreys_mean": 0.020138761257121853,
+   "garwood90": [
+    0.006114657776301853,
+    0.040964563186661446
+   ],
+   "severities_event": [
+    1.0,
+    0.36067,
+    1.0,
+    1.0
+   ],
+   "severities_final": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "mean_event": 0.8401675,
+   "mean_final": 0.25,
+   "note": "20 slots x 2013-01..2026-09 minus the regulated venues' years"
+  },
+  {
+   "class": "all top-20 CEX (v2 input: 4 / 266.7)",
+   "venue_years": 274.9349760438056,
+   "events": 4,
+   "rate": 0.014548894642501494,
+   "jeffreys_mean": 0.01636750647281418,
+   "garwood90": [
+    0.004969605600606211,
+    0.03329339598167072
+   ],
+   "severities_event": [
+    1.0,
+    0.36067,
+    1.0,
+    1.0
+   ],
+   "severities_final": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "mean_event": 0.8401675,
+   "mean_final": 0.25,
+   "note": ""
+  },
+  {
+   "class": "C3 DEX > 2 years and TVL >= $1B",
+   "venue_years": 0.7173169062286106,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.6970419847328244,
+   "garwood90": [
+    0.0,
+    4.176302339372499
+   ],
+   "severities_event": [],
+   "severities_final": [],
+   "mean_event": null,
+   "mean_final": null,
+   "note": "C3: every venue, pool or house slug of vault_hazard_20261222 (TVL rows < 2026-10-01); C4: that review's 86.8 venue-years (hazard.csv:8) minus C3"
+  },
+  {
+   "class": "C4 other DEXs (TVL >= $10M)",
+   "venue_years": 86.10061636499607,
+   "events": 4,
+   "rate": 0.04645727485902397,
+   "jeffreys_mean": 0.05226443421640197,
+   "garwood90": [
+    0.015868857325686964,
+    0.10631188733695184
+   ],
+   "severities_event": [
+    1.0,
+    1.0,
+    0.9601626686111555,
+    1.0
+   ],
+   "severities_final": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "mean_event": 0.9900406671527888,
+   "mean_final": 0.4875392033603897,
+   "note": "C3: every venue, pool or house slug of vault_hazard_20261222 (TVL rows < 2026-10-01); C4: that review's 86.8 venue-years (hazard.csv:8) minus C3"
+  }
+ ],
+ "cex_members": [
+  {
+   "venue": "Bitstamp",
+   "since": "2011-08-01",
+   "regulator": "Luxembourg payment institution (CSSF), NYDFS BitLicense, MiCA"
+  },
+  {
+   "venue": "Coinbase",
+   "since": "2012-10-01",
+   "regulator": "US: state money transmitter licences, NYDFS; SEC-listed; MiCA (Luxembourg)"
+  },
+  {
+   "venue": "Kraken",
+   "since": "2013-09-10",
+   "regulator": "US FinCEN MSB and state licences; EU MiCA CASP (Ireland), MiFID (Cyprus)"
+  },
+  {
+   "venue": "Gemini",
+   "since": "2015-10-25",
+   "regulator": "NYDFS trust company; MiCA (Malta)"
+  }
+ ],
+ "cex_events": [
+  {
+   "date": "2014-02-28",
+   "venue": "Mt. Gox",
+   "class": "C2",
+   "customer_loss": true,
+   "sev_event": 1.0,
+   "sev_final": 0.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:23 [S]; trustee site www.mtgox.com fetched (repayments running, deadlines extended to 2027-10-31) [P]; final share in claim terms not found: 0 assumed as the reader"
+  },
+  {
+   "date": "2016-08-02",
+   "venue": "Bitfinex",
+   "class": "C2",
+   "customer_loss": true,
+   "sev_event": 0.36067,
+   "sev_final": 0.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:24 [S]: 36.067% haircut, BFX tokens redeemed at $1"
+  },
+  {
+   "date": "2017-07-26",
+   "venue": "BTC-e",
+   "class": "C2",
+   "customer_loss": true,
+   "sev_event": 1.0,
+   "sev_final": 1.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:25 [S]: funds seized, about 0% recovered"
+  },
+  {
+   "date": "2022-11-11",
+   "venue": "FTX",
+   "class": "C2",
+   "customer_loss": true,
+   "sev_event": 1.0,
+   "sev_final": 0.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:31 [S]: plan pays 100% + interest of petition-date claims; Kroll site HTTP 403 in this session"
+  },
+  {
+   "date": "2015-01-04",
+   "venue": "Bitstamp",
+   "class": "C2",
+   "customer_loss": false,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "source": "hot-wallet hack covered by the venue [K]"
+  },
+  {
+   "date": "2019-05-07",
+   "venue": "Binance",
+   "class": "C2",
+   "customer_loss": false,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:29 [P snippet]: SAFU covered in full"
+  },
+  {
+   "date": "2020-09-26",
+   "venue": "KuCoin",
+   "class": "C2",
+   "customer_loss": false,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:30 [S]: 84% recovered, rest from insurance"
+  },
+  {
+   "date": "2025-02-21",
+   "venue": "Bybit",
+   "class": "C2",
+   "customer_loss": false,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "source": "about $1.5B ETH stolen; customer balances covered [K]"
+  }
+ ],
+ "cex_outside_top20": [
+  {
+   "date": "2019-01-15",
+   "venue": "QuadrigaCX",
+   "sev_event": 1.0,
+   "sev_final": 0.869,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:26 [S] (13.1% paid)"
+  },
+  {
+   "date": "2019-01-14",
+   "venue": "Cryptopia",
+   "sev_event": 1.0,
+   "sev_final": null,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:27 [S]"
+  },
+  {
+   "date": "2018-09-14",
+   "venue": "Zaif",
+   "sev_event": 1.0,
+   "sev_final": null,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:28 [S] (partial)"
+  },
+  {
+   "date": "2021-04-21",
+   "venue": "Thodex",
+   "sev_event": 1.0,
+   "sev_final": 1.0,
+   "source": "docs/reviews/room_20261203/reader_venue_failures.md:33 [S]"
+  }
+ ],
+ "dex_events": [
+  {
+   "date": "2022-05-11",
+   "venue": "drift-trade",
+   "class": "C4",
+   "sev_event": 1.0,
+   "sev_final": 0.0,
+   "tvl_before_musd": 11.816789,
+   "cause": "bad debt (risk-parameter abuse in the LUNA crash)"
+  },
+  {
+   "date": "2022-10-11",
+   "venue": "mango-markets-v3",
+   "class": "C4",
+   "sev_event": 1.0,
+   "sev_final": 0.0,
+   "tvl_before_musd": 109.31314,
+   "cause": "oracle manipulation, bad debt"
+  },
+  {
+   "date": "2026-04-01",
+   "venue": "drift-trade",
+   "class": "C4",
+   "sev_event": 0.9601626686111555,
+   "sev_final": 0.9501568134415587,
+   "tvl_before_musd": 307.239606,
+   "cause": "venue failure (admin takeover, fake collateral)"
+  },
+  {
+   "date": "2026-07-22",
+   "venue": "afx-lp",
+   "class": "C4",
+   "sev_event": 1.0,
+   "sev_final": 1.0,
+   "tvl_before_musd": 22.687602,
+   "cause": "venue failure (bridge validator keys)"
+  }
+ ],
+ "dex_venues": [
+  {
+   "slug": "drift-trade",
+   "kind": "venue",
+   "years_c3": 0.07118412046543464,
+   "max_tvl_musd_before_cut": 1112.685617
+  },
+  {
+   "slug": "dydx-v3",
+   "kind": "venue",
+   "years_c3": 0.0,
+   "max_tvl_musd_before_cut": 1122.865037
+  },
+  {
+   "slug": "jupiter-perpetual-exchange",
+   "kind": "pool",
+   "years_c3": 0.02190280629705681,
+   "max_tvl_musd_before_cut": 2652.26291
+  },
+  {
+   "slug": "synthetix-v1+v2",
+   "kind": "pool",
+   "years_c3": 0.6242299794661191,
+   "max_tvl_musd_before_cut": 2966.823065
+  }
+ ],
+ "allocator_inputs": {
+  "kraken": {
+   "class": "C1 (estimated on C1b)",
+   "events": 0,
+   "venue_years": 51.48528405201917,
+   "severities": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "garwood90": [
+    0.0,
+    0.05818618521220923
+   ],
+   "why": "EU/US-regulated, customer service since 2013-09 (C1 from 2023-09); C1 alone has 13.2 venue-years, so its rate would be the prior's"
+  },
+  "hyperliquid": {
+   "class": "C4 (formally C3 on age)",
+   "events": 4,
+   "venue_years": 86.10061636499607,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.015868857325686964,
+    0.10631188733695184
+   ],
+   "why": "validator-signed bridge, validator vote settled JELLY, ADL; C3 has 0.72 venue-years and no data on HL's bridge TVL"
+  },
+  "dex_other": {
+   "class": "C4",
+   "events": 4,
+   "venue_years": 86.10061636499607,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.015868857325686964,
+    0.10631188733695184
+   ],
+   "why": "Lighter, Orderly, Extended: under two years or under $1B"
+  }
+ },
+ "v2_inputs": {
+  "cex": [
+   4,
+   266.6666666666667,
+   [
+    0.25
+   ]
+  ],
+  "dex": [
+   4,
+   86.81793327122467,
+   [
+    0.0,
+    0.0,
+    0.95,
+    1.0
+   ]
+  ]
+ }
+}
