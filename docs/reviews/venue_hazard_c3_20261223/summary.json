@@ -1,0 +1,1256 @@
+{
+ "generated_utc": "2026-12-23T05:33:41Z",
+ "cut": "2026-10-01",
+ "min_tvl_usd": 1000000000.0,
+ "min_age_years": 2.0,
+ "venues_checked": 627,
+ "venues_c3": 41,
+ "hyperliquid": {
+  "first": "2023-06-09",
+  "max_tvl_musd": 7449.135786,
+  "entry": "2025-06-09",
+  "years": 1.3114305270362765,
+  "years_strict": 1.3114305270362765
+ },
+ "classes": [
+  {
+   "family": "perp",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 8.323066392881588,
+   "venues": 4,
+   "events": 1,
+   "rate": 0.12014802631578948,
+   "jeffreys_mean": 0.18022203947368423,
+   "garwood90": [
+    0.006162788083898958,
+    0.569965958994131
+   ],
+   "severities_final": [
+    0.9501568134415587
+   ],
+   "mean_sev_final": 0.9501568134415587,
+   "event_list": [
+    "2026-04-01 drift-trade"
+   ]
+  },
+  {
+   "family": "perp",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 8.323066392881588,
+   "venues": 4,
+   "events": 1,
+   "rate": 0.12014802631578948,
+   "jeffreys_mean": 0.18022203947368423,
+   "garwood90": [
+    0.006162788083898958,
+    0.569965958994131
+   ],
+   "severities_final": [
+    0.9501568134415587
+   ],
+   "mean_sev_final": 0.9501568134415587,
+   "event_list": [
+    "2026-04-01 drift-trade"
+   ]
+  },
+  {
+   "family": "perp",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 2.0314852840520192,
+   "venues": 4,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.24612533692722371,
+   "garwood90": [
+    0.0,
+    1.4746512303444672
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "perp",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 2.0314852840520192,
+   "venues": 4,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.24612533692722371,
+   "garwood90": [
+    0.0,
+    1.4746512303444672
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "spot",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 72.77481177275838,
+   "venues": 25,
+   "events": 12,
+   "rate": 0.16489221624468606,
+   "jeffreys_mean": 0.17176272525488132,
+   "garwood90": [
+    0.09514572892618646,
+    0.2671606955250541
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.03191119331049733,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "spot",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 72.77481177275838,
+   "venues": 25,
+   "events": 12,
+   "rate": 0.16489221624468606,
+   "jeffreys_mean": 0.17176272525488132,
+   "garwood90": [
+    0.09514572892618646,
+    0.2671606955250541
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.03191119331049733,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "spot",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 56.648870636550306,
+   "venues": 25,
+   "events": 5,
+   "rate": 0.08826301290416123,
+   "jeffreys_mean": 0.09708931419457735,
+   "garwood90": [
+    0.03477826734975319,
+    0.1855824271624303
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  },
+  {
+   "family": "spot",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 56.648870636550306,
+   "venues": 25,
+   "events": 5,
+   "rate": 0.08826301290416123,
+   "jeffreys_mean": 0.09708931419457735,
+   "garwood90": [
+    0.03477826734975319,
+    0.1855824271624303
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  },
+  {
+   "family": "bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 19.81656399726215,
+   "venues": 9,
+   "events": 1,
+   "rate": 0.050462835037303116,
+   "jeffreys_mean": 0.07569425255595467,
+   "garwood90": [
+    0.0025884050531987885,
+    0.2393888526308591
+   ],
+   "severities_final": [
+    0.004231819126544396
+   ],
+   "mean_sev_final": 0.004231819126544396,
+   "event_list": [
+    "2026-03-06 solv-protocol"
+   ]
+  },
+  {
+   "family": "bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 19.81656399726215,
+   "venues": 9,
+   "events": 1,
+   "rate": 0.050462835037303116,
+   "jeffreys_mean": 0.07569425255595467,
+   "garwood90": [
+    0.0025884050531987885,
+    0.2393888526308591
+   ],
+   "severities_final": [
+    0.004231819126544396
+   ],
+   "mean_sev_final": 0.004231819126544396,
+   "event_list": [
+    "2026-03-06 solv-protocol"
+   ]
+  },
+  {
+   "family": "bridge",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 15.904175222450377,
+   "venues": 9,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.03143828541917714,
+   "garwood90": [
+    0.0,
+    0.18836137251086155
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "bridge",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 15.904175222450377,
+   "venues": 9,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.03143828541917714,
+   "garwood90": [
+    0.0,
+    0.18836137251086155
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "perp+bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 28.139630390143736,
+   "venues": 13,
+   "events": 2,
+   "rate": 0.07107413893753649,
+   "jeffreys_mean": 0.08884267367192061,
+   "garwood90": [
+    0.012628506692224779,
+    0.22373405530149287
+   ],
+   "severities_final": [
+    0.004231819126544396,
+    0.9501568134415587
+   ],
+   "mean_sev_final": 0.4771943162840515,
+   "event_list": [
+    "2026-03-06 solv-protocol",
+    "2026-04-01 drift-trade"
+   ]
+  },
+  {
+   "family": "perp+bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 28.139630390143736,
+   "venues": 13,
+   "events": 2,
+   "rate": 0.07107413893753649,
+   "jeffreys_mean": 0.08884267367192061,
+   "garwood90": [
+    0.012628506692224779,
+    0.22373405530149287
+   ],
+   "severities_final": [
+    0.004231819126544396,
+    0.9501568134415587
+   ],
+   "mean_sev_final": 0.4771943162840515,
+   "event_list": [
+    "2026-03-06 solv-protocol",
+    "2026-04-01 drift-trade"
+   ]
+  },
+  {
+   "family": "perp+bridge",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 17.935660506502394,
+   "venues": 13,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.027877423294153568,
+   "garwood90": [
+    0.0,
+    0.1670265933316432
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "perp+bridge",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 17.935660506502394,
+   "venues": 13,
+   "events": 0,
+   "rate": 0.0,
+   "jeffreys_mean": 0.027877423294153568,
+   "garwood90": [
+    0.0,
+    0.1670265933316432
+   ],
+   "severities_final": [],
+   "mean_sev_final": null,
+   "event_list": []
+  },
+  {
+   "family": "perp+spot",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 81.09787816563997,
+   "venues": 29,
+   "events": 13,
+   "rate": 0.16030012491138046,
+   "jeffreys_mean": 0.16646551433104892,
+   "garwood90": [
+    0.09481848928186666,
+    0.2548595541981846
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.9501568134415587,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.10254547178211745,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-01 drift-trade",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "perp+spot",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 81.09787816563997,
+   "venues": 29,
+   "events": 13,
+   "rate": 0.16030012491138046,
+   "jeffreys_mean": 0.16646551433104892,
+   "garwood90": [
+    0.09481848928186666,
+    0.2548595541981846
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.9501568134415587,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.10254547178211745,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-01 drift-trade",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "perp+spot",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 58.68035592060233,
+   "venues": 29,
+   "events": 5,
+   "rate": 0.08520739047263565,
+   "jeffreys_mean": 0.09372812951989921,
+   "garwood90": [
+    0.03357426070702857,
+    0.1791576541043179
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  },
+  {
+   "family": "perp+spot",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 58.68035592060233,
+   "venues": 29,
+   "events": 5,
+   "rate": 0.08520739047263565,
+   "jeffreys_mean": 0.09372812951989921,
+   "garwood90": [
+    0.03357426070702857,
+    0.1791576541043179
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  },
+  {
+   "family": "perp+spot+bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 100.91444216290212,
+   "venues": 38,
+   "events": 14,
+   "rate": 0.13873138175208227,
+   "jeffreys_mean": 0.14368607395751376,
+   "garwood90": [
+    0.0838724105371187,
+    0.2168816023135779
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.004231819126544396,
+    0.002930998854323246,
+    0.9501568134415587,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.09552306802100508,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-06 solv-protocol",
+    "2026-03-15 venus-core-pool",
+    "2026-04-01 drift-trade",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "perp+spot+bridge",
+   "definition": "absorbing",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 1,
+   "failure_list": [
+    "2026-04-01 drift-trade"
+   ],
+   "venue_years": 100.91444216290212,
+   "venues": 38,
+   "events": 14,
+   "rate": 0.13873138175208227,
+   "jeffreys_mean": 0.14368607395751376,
+   "garwood90": [
+    0.0838724105371187,
+    0.2168816023135779
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0011859701533532938,
+    0.00036058931453840056,
+    0.0005475036444470834,
+    0.16506747214812997,
+    0.00013053367084453848,
+    0.004231819126544396,
+    0.002930998854323246,
+    0.9501568134415587,
+    0.18408997791862078,
+    0.000243015155541839,
+    0.001665076189618126,
+    0.003729318419247108,
+    0.004017547942323632
+   ],
+   "mean_sev_final": 0.09552306802100508,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2023-08-27 balancer",
+    "2023-12-11 venus-core-pool",
+    "2025-03-29 venus-core-pool",
+    "2025-11-03 balancer",
+    "2026-03-02 curve-finance",
+    "2026-03-06 solv-protocol",
+    "2026-03-15 venus-core-pool",
+    "2026-04-01 drift-trade",
+    "2026-04-18 kelp",
+    "2026-05-31 fluid",
+    "2026-06-10 raydium",
+    "2026-08-30 balancer",
+    "2026-09-09 balancer"
+   ]
+  },
+  {
+   "family": "perp+spot+bridge",
+   "definition": "strict",
+   "events_hit": "deposits",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 74.5845311430527,
+   "venues": 38,
+   "events": 5,
+   "rate": 0.06703802951325159,
+   "jeffreys_mean": 0.07374183246457676,
+   "garwood90": [
+    0.026414988977818934,
+    0.14095462889721186
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  },
+  {
+   "family": "perp+spot+bridge",
+   "definition": "strict",
+   "events_hit": "deposits+house",
+   "failures_ge_20pct": 0,
+   "failure_list": [],
+   "venue_years": 74.5845311430527,
+   "venues": 38,
+   "events": 5,
+   "rate": 0.06703802951325159,
+   "jeffreys_mean": 0.07374183246457676,
+   "garwood90": [
+    0.026414988977818934,
+    0.14095462889721186
+   ],
+   "severities_final": [
+    0.018966316314979945,
+    0.0005475036444470834,
+    0.00013053367084453848,
+    0.002930998854323246,
+    0.18408997791862078
+   ],
+   "mean_sev_final": 0.04133306608064312,
+   "event_list": [
+    "2023-07-30 curve-finance",
+    "2025-03-29 venus-core-pool",
+    "2026-03-02 curve-finance",
+    "2026-03-15 venus-core-pool",
+    "2026-04-18 kelp"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "date": "2021-09-29",
+   "venue": "compound-finance",
+   "family": "spot",
+   "name": "Compound V2",
+   "child": "compound-v2",
+   "amount_musd": 147.0,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 9910.860479,
+   "tvl_venue_musd": 9910.860479,
+   "strict_in_c3": true,
+   "sev_event": 0.014832213641941231,
+   "sev_final": 0.0,
+   "hit": "treasury",
+   "classification": "Token & Share Accounting",
+   "technique": "Arithmetic Error",
+   "bridge_hack": false,
+   "source": "Proposal 062 COMP distribution bug: protocol-owned COMP over-paid as rewards; suppliers' assets untouched [K]"
+  },
+  {
+   "date": "2022-08-09",
+   "venue": "curve-finance",
+   "family": "spot",
+   "name": "Curve DEX",
+   "child": "curve-dex",
+   "amount_musd": 0.575,
+   "returned_musd": 0.575,
+   "tvl_hit_musd": 6075.356908,
+   "tvl_venue_musd": 6075.356908,
+   "strict_in_c3": true,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "hit": "users",
+   "classification": "Frontend & Infrastructure",
+   "technique": "DNS Hijack",
+   "bridge_hack": false,
+   "source": "front-end DNS hijack; returnedFunds = amount"
+  },
+  {
+   "date": "2023-04-13",
+   "venue": "yearn",
+   "family": "other",
+   "name": "Yearn Finance",
+   "child": "yearn-finance",
+   "amount_musd": 11.539,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 447.800745,
+   "tvl_venue_musd": 447.800745,
+   "strict_in_c3": false,
+   "sev_event": 0.02576815721912209,
+   "sev_final": 0.02576815721912209,
+   "hit": "unread",
+   "classification": "Oracle Manipulation",
+   "technique": "Oracle Misconfiguration",
+   "bridge_hack": false,
+   "source": "DefiLlama hack list (api.llama.fi/hacks)"
+  },
+  {
+   "date": "2023-07-30",
+   "venue": "curve-finance",
+   "family": "spot",
+   "name": "Curve DEX",
+   "child": "curve-dex",
+   "amount_musd": 61.7,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 3253.135663,
+   "tvl_venue_musd": 3253.135663,
+   "strict_in_c3": true,
+   "sev_event": 0.018966316314979945,
+   "sev_final": 0.018966316314979945,
+   "hit": "deposits",
+   "classification": "Reentrancy",
+   "technique": "Vyper Compiler Bug",
+   "bridge_hack": false,
+   "source": "Vyper re-entrancy, LPs of four ETH pools; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2023-08-27",
+   "venue": "balancer",
+   "family": "spot",
+   "name": "Balancer V2",
+   "child": "balancer-v2",
+   "amount_musd": 0.8,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 674.553232,
+   "tvl_venue_musd": 674.553232,
+   "strict_in_c3": false,
+   "sev_event": 0.0011859701533532938,
+   "sev_final": 0.0011859701533532938,
+   "hit": "deposits",
+   "classification": "Oracle Manipulation",
+   "technique": "Spot Price Manipulation",
+   "bridge_hack": false,
+   "source": "boosted-pool rate manipulation; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2023-09-19",
+   "venue": "balancer",
+   "family": "spot",
+   "name": "Balancer V2",
+   "child": "balancer-v2",
+   "amount_musd": 0.238,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 694.574027,
+   "tvl_venue_musd": 694.574027,
+   "strict_in_c3": false,
+   "sev_event": 0.00034265606076283643,
+   "sev_final": 0.0,
+   "hit": "users",
+   "classification": "Frontend & Infrastructure",
+   "technique": "Frontend Compromise",
+   "bridge_hack": false,
+   "source": "front-end compromise (users' approvals), not pool deposits"
+  },
+  {
+   "date": "2023-12-11",
+   "venue": "venus-core-pool",
+   "family": "spot",
+   "name": "Venus Protocol",
+   "child": "venus-core-pool",
+   "amount_musd": 0.274,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 759.86722,
+   "tvl_venue_musd": 759.86722,
+   "strict_in_c3": false,
+   "sev_event": 0.00036058931453840056,
+   "sev_final": 0.00036058931453840056,
+   "hit": "deposits",
+   "classification": "Oracle Manipulation",
+   "technique": "Oracle Misconfiguration",
+   "bridge_hack": false,
+   "source": "oracle misconfiguration; who paid not read: DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2025-03-29",
+   "venue": "venus-core-pool",
+   "family": "spot",
+   "name": "Venus Core Pool",
+   "child": "venus-core-pool",
+   "amount_musd": 0.902,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 1647.477618,
+   "tvl_venue_musd": 1647.477618,
+   "strict_in_c3": true,
+   "sev_event": 0.0005475036444470834,
+   "sev_final": 0.0005475036444470834,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Donation Attack",
+   "bridge_hack": false,
+   "source": "donation attack, lenders' bad debt; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2025-11-03",
+   "venue": "balancer",
+   "family": "spot",
+   "name": "Balancer V2",
+   "child": "balancer-v2",
+   "amount_musd": 128.0,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 775.440481,
+   "tvl_venue_musd": 775.440481,
+   "strict_in_c3": false,
+   "sev_event": 0.16506747214812997,
+   "sev_final": 0.16506747214812997,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Rounding Error",
+   "bridge_hack": false,
+   "source": "v2 composable stable pools rounding; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2025-11-21",
+   "venue": "aero-protocol",
+   "family": "spot",
+   "name": "Aerodrome V1",
+   "child": "aerodrome-v1",
+   "amount_musd": 0.7,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 469.574031,
+   "tvl_venue_musd": 469.574031,
+   "strict_in_c3": false,
+   "sev_event": 0.0014907127604763134,
+   "sev_final": 0.0,
+   "hit": "users",
+   "classification": "Frontend & Infrastructure",
+   "technique": "DNS Hijack",
+   "bridge_hack": false,
+   "source": "front-end DNS hijack"
+  },
+  {
+   "date": "2025-11-30",
+   "venue": "yearn",
+   "family": "other",
+   "name": "Yearn Ether",
+   "child": "yearn-ether",
+   "amount_musd": 9.0,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 617.424353,
+   "tvl_venue_musd": 617.424353,
+   "strict_in_c3": false,
+   "sev_event": 0.014576684505996479,
+   "sev_final": 0.014576684505996479,
+   "hit": "unread",
+   "classification": "Token & Share Accounting",
+   "technique": "Incorrect Share Accounting",
+   "bridge_hack": false,
+   "source": "DefiLlama hack list (api.llama.fi/hacks)"
+  },
+  {
+   "date": "2025-12-16",
+   "venue": "yearn",
+   "family": "other",
+   "name": "Yearn Finance",
+   "child": "yearn-finance",
+   "amount_musd": 0.3,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 583.002908,
+   "tvl_venue_musd": 583.002908,
+   "strict_in_c3": false,
+   "sev_event": 0.0005145771931552698,
+   "sev_final": 0.0005145771931552698,
+   "hit": "unread",
+   "classification": "Token & Share Accounting",
+   "technique": "Donation Attack",
+   "bridge_hack": false,
+   "source": "DefiLlama hack list (api.llama.fi/hacks)"
+  },
+  {
+   "date": "2026-03-02",
+   "venue": "curve-finance",
+   "family": "spot",
+   "name": "Curve LlamaLend",
+   "child": "curve-llamalend",
+   "amount_musd": 0.24,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 1838.6060734155901,
+   "tvl_venue_musd": 1838.6060734155901,
+   "strict_in_c3": true,
+   "sev_event": 0.00013053367084453848,
+   "sev_final": 0.00013053367084453848,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Donation Attack",
+   "bridge_hack": false,
+   "source": "LlamaLend donation attack; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-03-06",
+   "venue": "solv-protocol",
+   "family": "bridge",
+   "name": "SolvBTC",
+   "child": "solvbtc",
+   "amount_musd": 2.7,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 638.02348807019,
+   "tvl_venue_musd": 638.02348807019,
+   "strict_in_c3": false,
+   "sev_event": 0.004231819126544396,
+   "sev_final": 0.004231819126544396,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Infinite Mint",
+   "bridge_hack": false,
+   "source": "SolvBTC infinite mint; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-03-12",
+   "venue": "aave",
+   "family": "spot",
+   "name": "Aave V3",
+   "child": "aave-v3",
+   "amount_musd": 0.862,
+   "returned_musd": 0.862,
+   "tvl_hit_musd": 25072.054283,
+   "tvl_venue_musd": 25072.054283,
+   "strict_in_c3": true,
+   "sev_event": 0.0,
+   "sev_final": 0.0,
+   "hit": "covered",
+   "classification": "Oracle Manipulation",
+   "technique": "Oracle Misconfiguration",
+   "bridge_hack": false,
+   "source": "oracle misconfiguration; returnedFunds = amount"
+  },
+  {
+   "date": "2026-03-15",
+   "venue": "venus-core-pool",
+   "family": "spot",
+   "name": "Venus Core Pool",
+   "child": "venus-core-pool",
+   "amount_musd": 3.7,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 1262.368286,
+   "tvl_venue_musd": 1262.368286,
+   "strict_in_c3": true,
+   "sev_event": 0.002930998854323246,
+   "sev_final": 0.002930998854323246,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Donation Attack",
+   "bridge_hack": false,
+   "source": "donation attack; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-04-01",
+   "venue": "drift-trade",
+   "family": "perp",
+   "name": "Drift Trade",
+   "child": "drift-trade",
+   "amount_musd": 295.0,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 307.239606,
+   "tvl_venue_musd": 307.239606,
+   "strict_in_c3": false,
+   "sev_event": 0.9601626686111555,
+   "sev_final": 0.9501568134415587,
+   "hit": "deposits",
+   "classification": "Access Control",
+   "technique": "Proxy Upgrade Hijack",
+   "bridge_hack": false,
+   "source": "admin takeover by proxy-upgrade hijack, traders' collateral; final share docs/reviews/vault_hazard_20261222/events.csv:21 [P]"
+  },
+  {
+   "date": "2026-04-18",
+   "venue": "kelp",
+   "family": "spot",
+   "name": "Kelp",
+   "child": "kelp",
+   "amount_musd": 293.0,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 1591.612989,
+   "tvl_venue_musd": 1591.612989,
+   "strict_in_c3": true,
+   "sev_event": 0.18408997791862078,
+   "sev_final": 0.18408997791862078,
+   "hit": "deposits",
+   "classification": "Bridge & Cross-Chain",
+   "technique": "Cross-Chain Message Spoofing",
+   "bridge_hack": true,
+   "source": "rsETH cross-chain message spoofing; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-05-31",
+   "venue": "fluid",
+   "family": "spot",
+   "name": "Fluid Lending",
+   "child": "fluid-lending",
+   "amount_musd": 0.215,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 884.718484,
+   "tvl_venue_musd": 884.718484,
+   "strict_in_c3": false,
+   "sev_event": 0.000243015155541839,
+   "sev_final": 0.000243015155541839,
+   "hit": "deposits",
+   "classification": "Key Compromise",
+   "technique": "Private Key Compromised",
+   "bridge_hack": false,
+   "source": "key compromise; who paid not read: DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-06-10",
+   "venue": "raydium",
+   "family": "spot",
+   "name": "Raydium AMM",
+   "child": "raydium-amm",
+   "amount_musd": 1.34,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 804.767979,
+   "tvl_venue_musd": 804.767979,
+   "strict_in_c3": false,
+   "sev_event": 0.001665076189618126,
+   "sev_final": 0.001665076189618126,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Infinite Mint",
+   "bridge_hack": false,
+   "source": "AMM infinite mint; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-08-30",
+   "venue": "balancer",
+   "family": "spot",
+   "name": "Balancer V1",
+   "child": "balancer-v1",
+   "amount_musd": 0.234,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 62.74605,
+   "tvl_venue_musd": 62.74605,
+   "strict_in_c3": false,
+   "sev_event": 0.003729318419247108,
+   "sev_final": 0.003729318419247108,
+   "hit": "deposits",
+   "classification": "Token & Share Accounting",
+   "technique": "Rounding Error",
+   "bridge_hack": false,
+   "source": "v1 rounding; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  },
+  {
+   "date": "2026-09-09",
+   "venue": "balancer",
+   "family": "spot",
+   "name": "Balancer V1",
+   "child": "balancer-v1",
+   "amount_musd": 0.25,
+   "returned_musd": 0.0,
+   "tvl_hit_musd": 62.227011,
+   "tvl_venue_musd": 62.227011,
+   "strict_in_c3": false,
+   "sev_event": 0.004017547942323632,
+   "sev_final": 0.004017547942323632,
+   "hit": "deposits",
+   "classification": "Protocol Logic",
+   "technique": "Swap Logic Flaw",
+   "bridge_hack": false,
+   "source": "v1 swap logic; DefiLlama hack list net of returnedFunds (recoveries not in the list are not applied: conservative)"
+  }
+ ],
+ "robust_multichain": {
+  "multichain_entry": "2022-07-21",
+  "multichain_years_to_failure": 0.9609856262833676,
+  "multichain_tvl_before_musd": 1311.92033,
+  "events": 2,
+  "venue_years": 29.100616016427104,
+  "source": "Anyswap mainnet 2020-07 [K]; 2023-07-07 MPC drain ($126M, hack list, Validator Key Compromised) and the end of operations 2023-07-14 [K]: final share for the drained routes taken as 1.0 [K]; the hack list's amount / TVL is 9.6%"
+ },
+ "allocator_inputs": {
+  "hyperliquid": {
+   "class": "C3 perp+bridge, failures >= 20% at the event (absorbing)",
+   "events": 1,
+   "venue_years": 28.139630390143736,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.0018228133659323634,
+    0.16858304294047075
+   ],
+   "failures": [
+    "2026-04-01 drift-trade"
+   ]
+  },
+  "hyperliquid_c3_all": {
+   "class": "C3 perp+spot+bridge, failures >= 20% at the event (absorbing)",
+   "events": 1,
+   "venue_years": 100.91444216290212,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.0005082849717858008,
+    0.047008777105785785
+   ],
+   "failures": [
+    "2026-04-01 drift-trade"
+   ]
+  },
+  "hyperliquid_c3_perp": {
+   "class": "C3 perp, failures >= 20% at the event (absorbing)",
+   "events": 1,
+   "venue_years": 8.323066392881588,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.006162788083898958,
+    0.569965958994131
+   ],
+   "failures": [
+    "2026-04-01 drift-trade"
+   ]
+  },
+  "hyperliquid_multichain_launch": {
+   "class": "C3 perp+bridge with Multichain aged from its launch [K]",
+   "events": 2,
+   "venue_years": 29.100616016427104,
+   "severities": [
+    0.0,
+    0.0,
+    0.9501568134415587,
+    1.0
+   ],
+   "garwood90": [
+    0.012211477258696611,
+    0.2163457164727391
+   ]
+  }
+ }
+}

@@ -492,10 +492,14 @@ LEP, LEP_CAP = 0.025, 10_000.0                  # scripts/eur_base.py:53 (F2367;
 MMF_TER = 0.0010                                # scripts/eur_base.py:54 (an assumption there)
 KRAKEN_USDC_SHARE = 0.30   # scripts/eur_base.py:56: the USDC buffer's share of the Kraken account (the rest EUR margin)
 DECAY_DAYS = 3.9 * 365.25 / 12   # population.csv half_life_months of CARRY_KHL (a sensitivity, never the default)
+DECAY_BOOK_DAYS = 6.1 * 365.25 / 12   # experiments/x_segment_v1/results/posthoc.json (SEGMENT, PR #142): R508's net at
+                                      # 2x, 14.25 -> 3.61 bp/day Jan..Sep 2026 (a sensitivity, never the default)
 # ---- v3 (ALLOCATOR3, docs/reviews/allocator_v3_20261223.md) ----
 SIZING_RUNNER = ROOT / "scripts" / "run_x_sizing.py"                       # SIZING's code (cond_tail, liq_dist)
 SIZING_ACCOUNTS = ROOT / "experiments" / "x_sizing_v1" / "results" / "accounts_daily.csv"   # its mixed accounts
 VENUE_REVIEW = ROOT / "docs" / "reviews" / "venue_hazard_20261223" / "summary.json"      # scripts/venue_hazard_classes.py
+VENUE_C3 = ROOT / "docs" / "reviews" / "venue_hazard_c3_20261223" / "summary.json"   # venue_hazard_classes.py c3 (VENUEHAZ2)
+VENUE_HL_C3 = {"review": "hyperliquid", "c3all": "hyperliquid_c3_all"}   # Hyperliquid's input by mode (c4: ALLOCATOR3)
 NETTED_GRID = tuple(float(x) for x in np.exp(np.linspace(math.log(0.005), math.log(1.0), 160)))
 VENUE_SHOCK_KEY = {"kraken_failure": "kraken", "hyperliquid_failure": "hyperliquid", "lighter_failure": "dex_other",
                    "orderly_failure": "dex_other", "extended_failure": "dex_other"}
@@ -614,12 +618,18 @@ def netted_accounts(path=None):
 
 def venue_inputs(mode="review"):
     """Venue-failure shocks {key: ((events, venue_years), severities, (garwood90 lo, hi))} for the keys of
-    VENUE_SHOCK_KEY. 'v2': the values of allocator v1/v2 (CEX_VENUE, DEX_VENUE, ...); 'review': the class inputs of
-    docs/reviews/venue_hazard_20261223.md (summary.json allocator_inputs)."""
+    VENUE_SHOCK_KEY. 'v2': the values of allocator v1/v2 (CEX_VENUE, DEX_VENUE, ...); 'c4': the class inputs of
+    docs/reviews/venue_hazard_20261223.md (summary.json allocator_inputs; Hyperliquid at C4, ALLOCATOR3's v3 default);
+    'review' (default): the same with Hyperliquid at C3 perp DEXs + bridges (docs/reviews/venue_hazard_c3_20261223.md);
+    'c3all': Hyperliquid at C3 pooled over every family, spot AMMs and lenders included (a sensitivity)."""
     if mode == "v2":
         dex = (DEX_VENUE, DEX_SEV, HAZ_LOHI["dex"])
         return {"kraken": (CEX_VENUE, CEX_SEV, HAZ_LOHI["cex"]), "hyperliquid": dex, "dex_other": dex}
-    js = json.loads(VENUE_REVIEW.read_text())["allocator_inputs"]
+    js = dict(json.loads(VENUE_REVIEW.read_text())["allocator_inputs"])
+    if mode in VENUE_HL_C3:
+        js["hyperliquid"] = json.loads(VENUE_C3.read_text())["allocator_inputs"][VENUE_HL_C3[mode]]
+    elif mode != "c4":
+        raise ValueError(mode)
     return {k: ((v["events"], v["venue_years"]), v["severities"], tuple(v["garwood90"])) for k, v in js.items()}
 
 
@@ -820,9 +830,13 @@ def run_v2(args):
     for label, change in (("tail: current (legacy Pareto)", {"tail": "current"}), ("no capacity drag", {"capacity": False}),
                           ("no transfer costs", {"transfers": None}), ("bootstrap block 10 d (legacy)", {"block": 10}),
                           ("USD base before tax, T-bill cash", {"eur": False}),
-                          ("CARRY_KHL mean decays, half-life 3.9 months", {"decay": DECAY_DAYS}),
+                          ("CARRY_KHL mean decays, half-life 3.9 months (Kraken-long part)", {"decay": DECAY_DAYS}),
+                          ("CARRY_KHL mean decays, half-life 6.1 months (R508 two-direction book at 2x)",
+                           {"decay": DECAY_BOOK_DAYS}),
                           ("tail: evt (v2 per-side one-direction basket)", {"tail": "evt"}),
                           ("venue inputs: v2 (CEX 4 / 266.7 venue-years, sev 0.25; DEX 4 / 86.8)", {"venue": "v2"}),
+                          ("venue inputs: Hyperliquid C4 (ALLOCATOR3, 4 / 86.1 venue-years)", {"venue": "c4"}),
+                          ("venue inputs: Hyperliquid C3 pooled with spot AMMs and lenders (1 / 100.9)", {"venue": "c3all"}),
                           ("hazard low (venue Garwood 90% lower bounds)", {"_hazard": "low"}),
                           ("hazard high (venue Garwood 90% upper bounds)", {"_hazard": "high"})):
         if change.get("tail") == o["tail"] or change.get("venue") == o["venue"]:
@@ -1066,7 +1080,7 @@ def main(argv=None):
                    help="CARRY_KHL tail: netted = M1103's two mixed accounts, each with SIZING's conditional EVT and "
                    "its own liquidation distance (default, v3); evt = the v2 per-side one-direction basket; evt1 = "
                    "TAILEVT's one-index hook; current = the v1 Pareto")
-    r.add_argument("--venue-inputs", choices=("review", "v2"), default="review",
+    r.add_argument("--venue-inputs", choices=("review", "c4", "c3all", "v2"), default="review",
                    help="venue-failure hazards: review = docs/reviews/venue_hazard_20261223.md classes (default, v3); "
                    "v2 = the old CEX/DEX values")
     r.add_argument("--no-capacity", action="store_true", help="CAPACITY hook off (size-free carry mean)")

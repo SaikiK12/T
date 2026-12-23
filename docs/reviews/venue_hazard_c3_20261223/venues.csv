@@ -1,0 +1,74 @@
+slug,label,family,source,first,max_tvl_musd,entry,years,years_strict
+wbtc,WBTC,bridge,named [K],2019-01-31,15834.9010,2021-01-31,5.6646,5.6646
+polygon-bridge,Polygon PoS bridge,bridge,named [K],2021-03-25,14790.9518,2023-03-27,3.5154,3.5154
+portal,Wormhole Portal,bridge,named [K],2021-09-13,5493.0107,2023-12-28,2.7598,2.6995
+solv-protocol,solv-protocol,bridge,hack list,2022-04-20,3206.9022,2024-05-18,2.3710,1.6975
+stargate-finance,Stargate,bridge,named [K],2022-03-22,4165.2149,2025-02-06,1.6482,0.1588
+axelar-network,Axelar,bridge,named [K],2022-10-29,1051.1126,2025-07-12,1.2211,0.1259
+arbitrum-bridge,Arbitrum bridge,bridge,named [K],2023-11-14,13195.8171,2025-11-14,0.8789,0.8789
+base-bridge,Base bridge,bridge,named [K],2023-11-14,7017.0298,2025-11-14,0.8789,0.8789
+optimism-bridge,Optimism bridge,bridge,named [K],2023-11-14,5523.0524,2025-11-14,0.8789,0.2847
+layerzero,LayerZero,bridge,named [K],2026-05-02,8027.1526,,0.0000,0.0000
+multichain,Multichain,bridge,named [K],2021-09-25,10457.4269,,0.0000,0.0000
+ronin-bridge,Ronin bridge,bridge,named [K],2024-04-05,1497.0274,,0.0000,0.0000
+synapse,Synapse,bridge,named [K],2021-08-17,1160.8965,,0.0000,0.0000
+terra-bridge,Terra bridge,bridge,named [K],2022-03-16,1469.9845,,0.0000,0.0000
+yearn,yearn,other,hack list,2020-02-12,6905.4205,2022-02-12,4.6324,0.3313
+magpie-ecosystem,magpie-ecosystem,other,hack list,2022-11-11,1879.6460,2024-11-11,1.8864,0.1314
+tornado-cash,Tornado Cash,other,hack list,2019-12-17,1232.4636,2025-11-06,0.9008,0.1478
+1inch,1inch,other,hack list,2021-02-03,2320.0077,,0.0000,0.0000
+badger-dao,Badger DAO,other,hack list,2020-12-12,2321.3708,,0.0000,0.0000
+belt-finance,Belt Finance,other,hack list,2021-05-13,2415.9659,,0.0000,0.0000
+bunny,Bunny,other,hack list,2021-04-06,7545.1388,,0.0000,0.0000
+harvest-finance,Harvest Finance,other,hack list,2020-10-25,1031.4932,,0.0000,0.0000
+rari-capital,Rari Capital,other,hack list,2020-10-29,1302.8559,,0.0000,0.0000
+synthetix,Synthetix,perp,named [K],2019-08-09,2966.8231,2021-08-09,5.1444,0.6270
+hyperliquid-bridge,Hyperliquid bridge (USDC),perp,named [K],2023-06-09,7449.1358,2025-06-09,1.3114,1.3114
+drift-trade,Drift,perp,named [K],2021-12-04,1112.6856,2025-01-19,1.1964,0.0712
+jupiter-perpetual-exchange,Jupiter perps (JLP),perp,named [K],2024-01-29,2652.2629,2026-01-29,0.6708,0.0219
+dydx,dYdX (v3 + v4),perp,named [K],2020-11-09,1122.8650,,0.0000,0.0000
+mirror,Mirror,perp,vault_hazard_20261222 derivatives,2021-04-06,2206.6065,,0.0000,0.0000
+compound-finance,Compound,spot,named [K],2018-09-27,12314.3817,2020-10-23,5.9384,5.9384
+uniswap,Uniswap,spot,named [K],2018-11-03,10240.4383,2020-11-03,5.9083,5.9083
+sky-lending,MakerDAO / Sky,spot,named [K],2019-01-04,19820.0313,2021-01-04,5.7385,5.7385
+curve-finance,Curve,spot,named [K],2020-02-09,24297.9934,2022-02-09,4.6407,4.6407
+balancer,Balancer,spot,named [K],2020-02-29,3314.8587,2022-03-01,4.5859,1.3114
+aave,Aave,spot,named [K],2020-05-20,45808.9382,2022-05-21,4.3641,4.3641
+sun,SUN (SunSwap),spot,named [K],2020-08-18,2553.2158,2022-08-19,4.1177,0.3833
+venus-core-pool,Venus,spot,named [K],2020-11-24,7023.1999,2022-12-01,3.8330,2.6201
+lido,Lido,spot,named [K],2020-12-19,42520.2439,2022-12-20,3.7810,3.7810
+pancakeswap,PancakeSwap,spot,named [K],2021-04-22,7795.4044,2023-04-23,3.4415,3.4415
+rocket-pool,Rocket Pool,spot,named [K],2021-10-02,3172.2401,2023-10-03,2.9952,2.8227
+justlend,JustLend,spot,named [K],2021-11-01,9270.6103,2023-11-02,2.9131,2.9131
+marinade-liquid-staking,Marinade,spot,named [K],2021-08-26,1878.9882,2024-03-11,2.5572,0.4572
+raydium,Raydium,spot,named [K],2021-03-17,2968.9765,2024-07-16,2.2094,1.7194
+morpho,Morpho,spot,named [K],2022-08-19,11038.5960,2024-08-19,2.1164,2.1164
+aero-protocol,Aerodrome,spot,named [K],2022-06-02,1354.9711,2024-10-08,1.9795,0.2710
+jito,Jito,spot,named [K],2022-11-24,3909.9106,2024-11-24,1.8508,1.4456
+meteora,Meteora,spot,named [K],2021-07-06,1687.6292,2025-01-18,1.7002,0.1123
+ether.fi-stake,ether.fi stake,spot,named [K],2023-03-02,12426.2512,2025-03-02,1.5825,1.5825
+binance-staked-eth,Binance staked ETH,spot,named [K],2023-04-29,16538.0050,2025-04-29,1.4237,1.4237
+spark,Spark,spot,named [K],2023-05-01,8682.1940,2025-05-01,1.4182,1.4182
+euler,Euler,spot,named [K],2021-12-12,2202.2330,2025-06-05,1.3224,0.5722
+kamino-lend,Kamino,spot,named [K],2023-10-12,3372.5334,2025-10-12,0.9692,0.9665
+kelp,Kelp,spot,hack list,2023-12-21,2094.2440,2025-12-21,0.7775,0.5886
+fluid,Fluid,spot,named [K],2024-02-20,2683.6835,2026-02-20,0.6105,0.1123
+abracadabra,Abracadabra,spot,named [K],2021-06-05,6424.8747,,0.0000,0.0000
+alpaca-finance,Alpaca,spot,named [K],2021-06-04,1798.6506,,0.0000,0.0000
+anchor,Anchor (Terra),spot,named [K],2021-04-22,17152.7791,,0.0000,0.0000
+astroport-classic,Astroport classic,spot,named [K],2021-12-15,1887.1443,,0.0000,0.0000
+bancor,Bancor,spot,named [K],2020-11-19,2424.7539,,0.0000,0.0000
+benqi,Benqi,spot,named [K],2021-08-19,1734.7712,,0.0000,0.0000
+blizz-finance,Blizz Finance,spot,hack list,2021-11-08,1299.8964,,0.0000,0.0000
+cream-finance,Cream,spot,named [K],2020-10-26,2310.8341,,0.0000,0.0000
+geist-finance,Geist,spot,named [K],2021-10-06,3751.0973,,0.0000,0.0000
+joe-dex,Trader Joe / LFJ,spot,named [K],2021-08-10,2587.9696,,0.0000,0.0000
+liquity,Liquity,spot,named [K],2021-04-06,4523.3196,,0.0000,0.0000
+mm-finance,mm-finance,spot,hack list,2021-12-11,2009.1237,,0.0000,0.0000
+ooki,Ooki,spot,hack list,2021-02-17,1003.9801,,0.0000,0.0000
+orca,Orca,spot,named [K],2021-04-14,1407.5633,,0.0000,0.0000
+osmosis-dex,Osmosis,spot,named [K],2021-06-23,1831.7301,,0.0000,0.0000
+platypus-finance,Platypus Finance,spot,hack list,2021-11-27,1254.7191,,0.0000,0.0000
+quickswap,QuickSwap,spot,named [K],2020-10-08,1492.6010,,0.0000,0.0000
+spookyswap,SpookySwap,spot,named [K],2021-04-17,1664.5475,,0.0000,0.0000
+sushi,SushiSwap,spot,named [K],2020-09-04,7072.7860,,0.0000,0.0000

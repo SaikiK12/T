@@ -1,0 +1,25 @@
+family,definition,events_hit,venues,venue_years,events,failures_ge_20pct,rate,jeffreys_mean,garwood90_lo,garwood90_hi,mean_sev_final,events_listed
+perp,absorbing,deposits,4,8.323,1,1,0.12015,0.18022,0.00616,0.56997,0.950,2026-04-01 drift-trade
+perp,absorbing,deposits+house,4,8.323,1,1,0.12015,0.18022,0.00616,0.56997,0.950,2026-04-01 drift-trade
+perp,strict,deposits,4,2.031,0,0,0.00000,0.24613,0.00000,1.47465,,
+perp,strict,deposits+house,4,2.031,0,0,0.00000,0.24613,0.00000,1.47465,,
+spot,absorbing,deposits,25,72.775,12,0,0.16489,0.17176,0.09515,0.26716,0.032,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+spot,absorbing,deposits+house,25,72.775,12,0,0.16489,0.17176,0.09515,0.26716,0.032,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+spot,strict,deposits,25,56.649,5,0,0.08826,0.09709,0.03478,0.18558,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp
+spot,strict,deposits+house,25,56.649,5,0,0.08826,0.09709,0.03478,0.18558,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp
+bridge,absorbing,deposits,9,19.817,1,0,0.05046,0.07569,0.00259,0.23939,0.004,2026-03-06 solv-protocol
+bridge,absorbing,deposits+house,9,19.817,1,0,0.05046,0.07569,0.00259,0.23939,0.004,2026-03-06 solv-protocol
+bridge,strict,deposits,9,15.904,0,0,0.00000,0.03144,0.00000,0.18836,,
+bridge,strict,deposits+house,9,15.904,0,0,0.00000,0.03144,0.00000,0.18836,,
+perp+bridge,absorbing,deposits,13,28.140,2,1,0.07107,0.08884,0.01263,0.22373,0.477,2026-03-06 solv-protocol; 2026-04-01 drift-trade
+perp+bridge,absorbing,deposits+house,13,28.140,2,1,0.07107,0.08884,0.01263,0.22373,0.477,2026-03-06 solv-protocol; 2026-04-01 drift-trade
+perp+bridge,strict,deposits,13,17.936,0,0,0.00000,0.02788,0.00000,0.16703,,
+perp+bridge,strict,deposits+house,13,17.936,0,0,0.00000,0.02788,0.00000,0.16703,,
+perp+spot,absorbing,deposits,29,81.098,13,1,0.16030,0.16647,0.09482,0.25486,0.103,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-01 drift-trade; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+perp+spot,absorbing,deposits+house,29,81.098,13,1,0.16030,0.16647,0.09482,0.25486,0.103,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-01 drift-trade; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+perp+spot,strict,deposits,29,58.680,5,0,0.08521,0.09373,0.03357,0.17916,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp
+perp+spot,strict,deposits+house,29,58.680,5,0,0.08521,0.09373,0.03357,0.17916,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp
+perp+spot+bridge,absorbing,deposits,38,100.914,14,1,0.13873,0.14369,0.08387,0.21688,0.096,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-06 solv-protocol; 2026-03-15 venus-core-pool; 2026-04-01 drift-trade; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+perp+spot+bridge,absorbing,deposits+house,38,100.914,14,1,0.13873,0.14369,0.08387,0.21688,0.096,2023-07-30 curve-finance; 2023-08-27 balancer; 2023-12-11 venus-core-pool; 2025-03-29 venus-core-pool; 2025-11-03 balancer; 2026-03-02 curve-finance; 2026-03-06 solv-protocol; 2026-03-15 venus-core-pool; 2026-04-01 drift-trade; 2026-04-18 kelp; 2026-05-31 fluid; 2026-06-10 raydium; 2026-08-30 balancer; 2026-09-09 balancer
+perp+spot+bridge,strict,deposits,38,74.585,5,0,0.06704,0.07374,0.02641,0.14095,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp
+perp+spot+bridge,strict,deposits+house,38,74.585,5,0,0.06704,0.07374,0.02641,0.14095,0.041,2023-07-30 curve-finance; 2025-03-29 venus-core-pool; 2026-03-02 curve-finance; 2026-03-15 venus-core-pool; 2026-04-18 kelp

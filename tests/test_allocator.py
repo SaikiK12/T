@@ -555,11 +555,58 @@ class NettedTailV3(unittest.TestCase):
         (ev, yrs), _, (lo, hi) = vi["kraken"]
         self.assertEqual((ev, lo), (0, 0.0))
         self.assertAlmostEqual(hi * yrs, -math.log(0.05), places=6)
-        # 4 events: chi2(0.05, 8) / 2 = 1.366318, chi2(0.95, 10) / 2 = 9.153519
-        (ev4, y4), _, (lo4, hi4) = vi["hyperliquid"]
+        # 4 events (Hyperliquid at C4, ALLOCATOR3 = mode c4): chi2(0.05, 8) / 2 = 1.366318, chi2(0.95, 10) / 2 = 9.153519
+        vi4 = allocate.venue_inputs("c4")
+        (ev4, y4), _, (lo4, hi4) = vi4["hyperliquid"]
         self.assertEqual(ev4, 4)
         self.assertAlmostEqual(lo4 * y4, 1.366318, places=5)
         self.assertAlmostEqual(hi4 * y4, 9.153519, places=5)
+        self.assertEqual(vi4["kraken"], vi["kraken"])
+        self.assertEqual(vi4["dex_other"], vi["dex_other"])
+        # VENUEHAZ2 default: Hyperliquid at C3 perp DEXs + bridges, 1 failure; Garwood chi2(0.05, 2) / 2 = -ln(0.95)
+        # = 0.051293, chi2(0.95, 4) / 2 = 4.743865 per exposure
+        (e1, y1), sev1, (lo1, hi1) = vi["hyperliquid"]
+        self.assertEqual(e1, 1)
+        self.assertAlmostEqual(lo1 * y1, -math.log(0.95), places=6)
+        self.assertAlmostEqual(hi1 * y1, 4.743865, places=5)
+        self.assertEqual(sorted(sev1), [0.0, 0.0, 0.9501568134415587, 1.0])
+        self.assertGreater(y1, 20.0)
+        (ea, ya), _, _ = allocate.venue_inputs("c3all")["hyperliquid"]
+        self.assertEqual(ea, 1)
+        self.assertGreater(ya, y1)
+        with self.assertRaises(ValueError):
+            allocate.venue_inputs("c5")
+
+    def test_c3_class_functions(self):
+        """VENUEHAZ2 known answers for scripts/venue_hazard_classes.py's C3 helpers (hand-computed)."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("vhc", ROOT / "scripts" / "venue_hazard_classes.py")
+        vhc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(vhc)
+        Y = vhc.YEAR_S
+        t0 = 1.6e9                                          # 2020-09-13, everything before the 2026-10-01 cut
+        t = [t0, t0 + Y, t0 + 2 * Y, t0 + 2.5 * Y, t0 + 3 * Y]
+        v = [2e9, 5e8, 9e8, 1.2e9, 3e8]
+        # $2B at t0 is too young; $1.2B at 2.5 years is the first qualifying point
+        self.assertAlmostEqual(vhc.c3_entry(t, v), t0 + 2.5 * Y, places=3)
+        self.assertIsNone(vhc.c3_entry(t, [5e8] * 5))
+        # aged from an earlier launch (first_s one year before the series): $9e8 still too small, so 2.5 y again;
+        # with min_tvl 8e8 the 2-year point qualifies (age 3 y)
+        self.assertAlmostEqual(vhc.c3_entry(t, v, min_tvl=8e8, first_s=t0 - Y), t0 + 1 * Y + Y, places=3)
+        # absorbing: from 2.5 y to the last point + 7 days = 0.5 + 7 / 365.25 years
+        self.assertAlmostEqual(vhc.c3_exposure(t, v, t0 + 2.5 * Y), 0.5 + 7 / 365.25, places=9)
+        self.assertEqual(vhc.c3_exposure(t, v, None), 0.0)
+        # strict: only the $1.2B point counts, for at most the 7-day gap
+        self.assertAlmostEqual(vhc.c3_exposure_strict(vhc._vh(), t, v), 7 / 365.25, places=9)
+        # severity: (126 - 26) / 1000 = 10%; compensated in full -> 0; capped at 1
+        self.assertAlmostEqual(vhc.severity(126e6, 26e6, 1e9), 0.1, places=12)
+        self.assertEqual(vhc.severity(126e6, None, 1e9, compensated=126e6), 0.0)
+        self.assertEqual(vhc.severity(3e9, 0, 1e9), 1.0)
+        self.assertEqual(vhc.severity(1e6, 0, 0.0), 0.0)
+        self.assertEqual(vhc.tvl_before(t, v, t0 + 2.5 * Y), 9e8)
+        # the cut: a point at 2026-10-01 00:00 UTC is dropped
+        kept, dropped = vhc.c3_cut([{"date": vhc.CUT_S - 1, "totalLiquidityUSD": 5}, {"date": vhc.CUT_S, "totalLiquidityUSD": 7}])
+        self.assertEqual((kept, dropped), ([(vhc.CUT_S - 1, 5.0)], 1))
 
     def test_lep_is_the_first_rung(self):
         import json
