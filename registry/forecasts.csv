@@ -424,3 +424,7 @@ F332,forecast,R872-pass,2026-12-23,"R872 T2 PASS0: G3 pre-positioning cuts near-
 F333,forecast,R873-cap,2026-12-23,R873 T3 CAP: exact Kelly f*/2 < 2 at the posterior level (1.69 bp/day) with the spliced per-side tail,0.20,experiments/x_sizing_v1/PREREG.md,,mu/sigma^2 is tens of x for a hedged carry; only liquidation jumps can bind below 3x
 F334,forecast,R874-w,2026-12-23,R874 M934: the barbell sleeve share at 10k EUR is >= 20% of the stake,0.15,experiments/x_sizing_v1/PREREG.md,,q99 of the carry at 2x likely 10-25% vs 1.7% core interest gives w 6-15%
 F335,forecast,R871-netting,2026-12-23,Step 0: the 99th percentile daily adverse excursion of the mixed Kraken account is at most half that of the one-direction (all Kraken-long) counterfactual on the same coins and days,0.70,experiments/x_sizing_v1/PREREG.md,,about 120 vs 118 trades each way: the accounts are nearly balanced long/short
+F336,resolve,R871-pass,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,CPPI minus matched constant -0.012/-0.022 bp/day at 2x costs (NW t -5.5); NULL0
+F337,resolve,R872-pass,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,0 near-liquidation days at 2x with or without G3 on both books; +8.6 / +35.6 transfers a year
+F338,resolve,R873-cap,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,1,"f* 3.0 at the venue cap, f*/2 1.5 < 2 (the frozen rule); nothing below 3x binds in the seen data"
+F339,resolve,R874-w,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,"sleeve 3.8% of 10k at 1.5x (q99 43%, venue failures)"
