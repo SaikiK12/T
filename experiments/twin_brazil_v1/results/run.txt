@@ -1,0 +1,45 @@
+1. EVERY CALL ITS OWN PLACE, net, bp a day of a whole place out    +1.80 (error 0.95, t +1.89) | 80 quarters -> UNDECIDED
+   without the days when a right goes off                          +1.35 (error 0.98, t +1.37) -> UNDECIDED
+   by year, gain in bp of a place and whole places times days out: {'1995': (131, 100), '1996': (-155, 536), '1997': (-1533, 900), '1998': (-8943, 1467), '1999': (8064, 980), '2000': (6968, 537), '2001': (2118, 174), '2002': (-2961, 543), '2008': (1035, 1633), '2009': (5571, 1684), '2010': (518, 1066), '2011': (-419, 533), '2012': (3663, 368), '2013': (1903, 938), '2014': (3467, 622), '2015': (389, 773), '2016': (4698, 935), '2017': (4479, 873), '2018': (1634, 700), '2019': (-1767, 686)}
+   without its best year, 1999                                     +1.38 (error 0.97, t +1.42)
+   without the moves above 1500 bp in one day                      +1.49 (error 0.92, t +1.62) | 94 days with one, +4910 bp of a place in all
+   before costs                                                    +4.24 (error 0.98, t +4.34)
+   the average rare class, always held, before costs               +0.40 (error 0.64, t +0.63)
+   the rule less that average on the same days, before costs       +3.98 (error 1.11, t +3.58)
+   trades: {'n': 302, 'mean': 239.47, 'median': 403.1, 'winners': 0.66, 'days': 112.53, 'part': 0.46, 'skew': -1.75, 'companies': 82, 'weighted': 209.64} | ends, with the sum of what they made in bp of a place: {'back': (271, 42194), 'still held': (18, -7471), 'no quotes': (13, -5863)}
+   without its best company, GUAR (+3842 of +28860 bp)             +1.58 (error 0.95, t +1.67)
+      BBAS3/BBAS4 first class, 1997-06-11 to 1998-09-10, -1051 bp from its habit, part 0.70: net -2389 bp of the part (back)
+      TLSP3/TLSP4 first class, 1997-07-11 to 1999-06-28, -883 bp from its habit, part 0.84: net -1918 bp of the part (back)
+      GETI3/GETI4 second class, 2002-01-04 to 2002-12-30, -2822 bp from its habit, part 0.22: net -6512 bp of the part (still held)
+      BRAP3/BRAP4 first class, 2013-04-09 to 2014-04-22, -820 bp from its habit, part 0.96: net -1456 bp of the part (back)
+      TEPR3/TEPR4 first class, 1997-12-03 to 1998-08-31, -1155 bp from its habit, part 0.56: net -2378 bp of the part (back)
+      BBDC3/BBDC4 first class, 1999-02-11 to 2000-04-18, -843 bp from its habit, part 0.79: net -1642 bp of the part (back)
+      GGBR3/GGBR4 first class, 2015-11-25 to 2017-03-10, -1002 bp from its habit, part 0.71: net +2624 bp of the part (back)
+      CESP3/CESP4 first class, 2000-02-14 to 2000-05-18, -1144 bp from its habit, part 0.46: net +3437 bp of the part (back)
+      OIBR3/OIBR4 first class, 2013-01-10 to 2013-02-01, -866 bp from its habit, part 0.89: net +1670 bp of the part (back)
+      PMAM3/PMAM4 second class, 2008-06-10 to 2008-06-20, -1029 bp from its habit, part 0.54: net +2615 bp of the part (back)
+      ELPL5/ELPL6 first class, 2008-05-09 to 2008-08-18, -1208 bp from its habit, part 0.91: net +1476 bp of the part (back)
+      ELET3/ELET6 second class, 2012-11-22 to 2012-12-12, -982 bp from its habit, part 0.64: net +1890 bp of the part (back)
+2. whole places, whatever the swing                                +2.35 (error 1.13, t +2.08)
+3. habit = mean of all the past, the rule that does not learn      +2.95 (error 0.74, t +3.99)
+in at 600 bp                                                       +1.26 (error 0.79, t +1.60)
+in at 1,000 bp                                                     +2.23 (error 1.09, t +2.05)
+two days late                                                      +1.28 (error 0.95, t +1.35)
+five days late                                                     +0.63 (error 0.87, t +0.72)
+costs of the quotes x2                                             +1.48 (error 0.95, t +1.56)
+costs of the quotes x3                                             +1.66 (error 1.04, t +1.60)
+What a holder lives: bp a day of all the money in the places, out or not
+4. 5 places of 2,000 euros, the part 300 / swing                   +0.98 (error 0.43, t +2.27) | out 38% | 8.8 trades a year | deepest fall against the ordinary shares -1641 bp
+4. 5 places of 2,000 euros, whole places                           +2.68 (error 1.02, t +2.61) | out 84% | 8.9 trades a year | deepest fall against the ordinary shares -3648 bp
+4. 1 place of 2,000 euros, the part 300 / swing                    +1.79 (error 0.93, t +1.92) | out 34% | 2.0 trades a year | deepest fall against the ordinary shares -5256 bp
+4. 1 place of 2,000 euros, whole places                            +5.67 (error 2.39, t +2.37) | out 97% | 1.9 trades a year | deepest fall against the ordinary shares -6931 bp
+To paper on the owner's pairs (PAYS, better than the average rare class before costs, five places above zero): no
+5. What the rare class does in the 20 days that follow, one day skipped, before costs, by its distance (its premium over the most traded class, bp a day)
+      at  -2380 bp: +12.93 a day, 6390 line-days, 69 lines
+      at  -1128 bp:  +3.31 a day, 11448 line-days, 91 lines
+      at   -575 bp:  +2.46 a day, 13966 line-days, 99 lines
+      at   -191 bp:  +0.47 a day, 25249 line-days, 99 lines
+      at   +187 bp:  +0.88 a day, 20919 line-days, 100 lines
+      at   +578 bp:  -0.98 a day, 12278 line-days, 95 lines
+      at  +1140 bp:  -1.44 a day, 11390 line-days, 89 lines
+      at  +2851 bp:  -8.24 a day, 8161 line-days, 75 lines
