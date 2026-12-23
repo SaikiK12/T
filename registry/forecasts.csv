@@ -543,3 +543,5 @@ F386,forecast,R878-G0-GAP,2026-12-23,"R878 x_euperps_v1 gate 0 (seen rows < 2026
 F387,forecast,R878-G0-BOOK,2026-12-23,"R878 gate 0: R275's rule (L14 th5%, K 3) on Bitstamp + Hyperliquid nets > 0 at 2x (14 bp per leg-side)",0.4,experiments/x_euperps_v1/PREREG.md,,"written after the freeze, before any Bitstamp statistic; Kraken + HL book calibration seen (power.json)"
 F388,forecast,R878-T2,2026-12-23,"R878 T2 (forward 2026-10-01..2027-06-30, read once from 2027-07-01): CONFIRMED (|G| >= 1, |t| >= 2.5, gate-0 sign, 2x book net > 0 with NW t >= 2.5)",0.12,experiments/x_euperps_v1/PREREG.md,,MDE80 0.50 bp/day for G and 1.04 for the 2x book if Bitstamp's noise is Kraken-like
 F391,forecast,R878-T2-ANY,2026-12-23,R878 T2: CONFIRMED or PARTIAL,0.3,experiments/x_euperps_v1/PREREG.md,,written with F388
+F389,resolve,R878-G0-GAP,2026-12-23,,,experiments/x_euperps_v1/FINDINGS.md,0,"EUPERPS resolve of F386: Bitstamp gate-0 G +0.15 bp/day (NW t 0.03), |G| < 1"
+F390,resolve,R878-G0-BOOK,2026-12-23,,,experiments/x_euperps_v1/FINDINGS.md,1,"EUPERPS resolve of F387: Bitstamp + HL R275 book 2x net +1.28 bp/day (NW t 4.67), 474 days"
