@@ -325,6 +325,37 @@ Running at 16:15 UTC: ONETRADE (R922), STEPDECAY (R923), EUEU (R924), THINHIST (
 - **For the owner:** no change to the paper allocation yet. ALLOCATOR4 will fold in R920, R510 look 1, the regime
   change and STEPDECAY/EUEU when they finish.
 
+## 1i. Wave 12, second half (2026-12-23, 16:15-18:10 UTC): the carry's history, its decay, its risk
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| ONETRADE (#172) | R922 | forward | One Trading-long / HL-short carry on rows from 2026-12-24, read on or after 2027-06-30; the design-only book makes 0.67 bp/day, under cash |
+| EUEU (#173) | R924 | gate 0, forward | Kraken - One Trading +3.03 bp/day at 2x (1.51 in September), Kraken - Bitstamp +1.59; both legs in C1 cut the 1-in-100 loss from 15.58% to 4.38% |
+| STEPDECAY (#174) | R923 | gate 0 NOT_STEP, forward | Kraken's 2026-06-02 formula change stepped the premium, not the carry's gap; the book fell from 6.79 to 4.31 bp/day at 2x from April; post-hoc half-life 5.1 months |
+| THINHIST (#175) | R925 | NULL at T0 | Thin-coin funding cannot be rebuilt from free candles (validation corr -0.075) |
+| POSITION (#176) | R926 | gate 0, forward | Kraken long/short accounts predict next-week D weakly (t -2.05; z form t -6.1); the side rule loses to R275 by 0.31 bp/day |
+| ALLOCATOR4 (#177), ALLOCATOR4B (#182) | none | model | v4: decay mixture as default (74/26 after R510), netted tail on priced days, 28-day freeze stress, EU-EU rows; v4.1: tail fitted on SIZING2's 297 priced days, summer fit as a stress row |
+| THINBOOK (#178) | R927 | NULL at T0 | Not from public order events either (corr -0.04): Kraken's thin-coin impact mid uses liquidity absent from the public order stream |
+| SIZING2 (#180) | R928 | NULL (T1 HOLD) | Half-Kelly stays at 1.5x on 297 priced days (about 1.1x in the summer regime); liquidation at 2x about 0.06%/yr (Kraken), 0.04%/yr (HL) |
+| FWDREADS (#181) | none | operations | `kiro-forward-reads.yml` runs the 2027 reads of R877, R878, R922, R923, R924 and R926, restoring R509's cache read-only |
+| #179 | none | guide | DECOUVERTE gains the wave-12 lessons and an eighth question: when was the gap born, and what will kill it? |
+
+**Paper allocation now** (v4.1, `research/allocator/2026-12-23.md`; EUR after the 31.4% flat tax, over the Livret A /
+LDDS ladder): at 10k EUR, CARRY_KHL 39% @2x, +139 EUR/yr, 1-in-20 loss 2.7%, 1-in-100 loss 16.0% (Hyperliquid's
+failure); at 2k +23, at 50k +658 (all cash at 50k if size costs double). Real money stays at 100% cash.
+
+**What it means**
+- The carry's paying half (97% of R508's return, coins under $100k a day) cannot be tested before 2026 with public
+  data. Its out-of-sample evidence is the forward paper book (R509/R510) and the 2027 reads.
+- The carry decays (half-life about 5-6 months in 2026), and the allocator now prices that.
+- An EU-EU version (Kraken against One Trading or Bitstamp) keeps part of the income with a much smaller tail; it is
+  information only until R924's forward read.
+- The REVERSE track (the owner's top-trader question) runs as its own workflow: GMX v2 on Arbitrum as the primary
+  dataset (formation 2024-10-01..2025-09-30, evaluation 2025-10-01..2026-09-30), Hyperliquid's pre-cut Wayback
+  leaderboard captures as a cross-check.
+- Open for the other session: R508's MEW and CHILLGUY trades after Hyperliquid's candles stop (#7); R509's forward
+  root durability (#7); the `test_rule_check` 151 != 149 failure and the twin_shares_v1 sidecar.
+
 ## 2. Ranked queue for the next session
 
 **After wave 12 (2026-12-23 16:15 UTC)**, in order:
