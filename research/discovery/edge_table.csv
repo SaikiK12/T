@@ -619,7 +619,10 @@ M1216,segment,cex_perp,dex_perp,override,override,R895 positioning on Kraken's p
 M1217,segment,cex_perp,dex_perp,override,override,R895 compression of Kraken's perp gap: HL is the reference,TESTED,,R895
 M1260,segment,cex_perp,dex_perp,override,override,K25: the money is Kraken's perp gap; HL is the reference leg,UNTESTED,,
 M1261,financing,dex_perp,cex_perp,keyword:funding,keyword:HL,,UNTESTED,,
-M1262,protocol,dex_perp,lst,override,override,K26: stakers' hedges depress HL perp funding; the staking leg is not traded,UNTESTED,,
+M1262,protocol,dex_perp,lst,override,override,K26: stakers' hedges depress HL perp funding; the staking leg is not traded,TESTED,,R868
 M1263,segment,cex_perp,dex_perp,override,override,K34: Bitstamp's perps are the CEX leg; HL is the reference,UNTESTED,,
 M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,UNTESTED,,
 M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",UNTESTED,,
+M1272,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
+M1273,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R868
+M1274,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
