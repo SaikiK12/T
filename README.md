@@ -162,6 +162,7 @@ Read by task, not the whole list.
 
 ### 1. Live: status, rules and operations
 - [`STATUS.md`](docs/STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
+  Its entries of 2026-11-17 to 2026-12-18 moved to [`archive/status_entries_202612.md`](docs/archive/status_entries_202612.md) (2026-12-23).
 - [`methods/README.md`](docs/methods/README.md) **live**: ladder dossiers covering all 13 research families (`vaults`, `flow`, `calendar_weekend`, `forced_flows`, `carry`, `gex`, `xsec_micro`).
 - [`QUANT_PLAYBOOK.md`](docs/QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
 - [`STRATEGY_BOOK.md`](docs/STRATEGY_BOOK.md) **live**: every strategy card, in French.
