@@ -87,6 +87,13 @@ Fills are bucketed by the world's move over the quote minute, signed for our sid
 - Fees, read live 2026-12-23: the Kraken Futures fee-schedule API (`data/thinmm_20261223/fees/feeschedules.json`,
   sha256 fb027e00...68a80) gives a first tier of maker 0.02% and taker 0.05% on the linear (PF_) schedules. The
   "Consumer" schedules (0.25%/0.25%, the plain app per OWNERCHECKS) would make every cell worse.
+- Fast suite on 904dcdd52 (`python -m lab check --suite fast`): 5,282 tests ran, with 1 failure and 2 errors, all
+  outside this diff.
+  - The failure is `tests/test_rule_check.py:49`, which expects 149 headline t rows. `registry/headline_t.csv`
+    already has 151 at BASE 4d8596214, and this lane does not touch it.
+  - The errors are the two openssl baselines (`test_m090_capture`, `test_record_m090_content`).
+  - Six pytest-style modules were skipped (no pytest). `lab integrity` shows 1 error, the baseline `parting_v1`
+    SIDECAR_INVALID.
 - KATs: `tests/test_thinmm.py`, 9 tests. They hand-compute a netted bid and ask with a forced short unwind, the
   strict and taker-side fill rule, the no-cross void and its 10-minute window, the size and inventory caps, entry and
   markouts, CR1 clustered mean and difference, Holm, cost scaling, and a smoke run of the runner.
