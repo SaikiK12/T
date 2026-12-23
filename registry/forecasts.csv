@@ -402,3 +402,7 @@ F322,forecast,R881-pass,2026-12-23,"R881 x_convex_v1 PASS0: pyramided minus fixe
 F323,forecast,R881-skew,2026-12-23,"R881 G4: skew of the pyramided book's calendar-month net returns exceeds the fixed-size book's (BTC+ETH, spot, 2x, WHOLE)",0.70,experiments/x_convex_v1/PREREG.md,,adding to winners is convex by construction; the trailing 2N stop can cut the right tail
 F324,forecast,R881-cheap,2026-12-23,R881 M1101 CHEAP_PREDICTS: any of Z1 (ln RV30/DVOL) or Z2 (trailing ln range/lookback price) predicts month-ahead R800 or pyramided coin-book returns with slope > 0 and t >= 2.50,0.07,experiments/x_convex_v1/PREREG.md,,MDE 3% a month per sd; no prior option-implied timing hit in the lab
 F325,forecast,R881-loading,2026-12-23,"R881 M935 loading: R800 coin book month return on realised range minus GSG lookback price (pooled BTC+ETH, month-clustered) slope > 0 with t >= 2.0",0.45,experiments/x_convex_v1/PREREG.md,,long/flat collects only the up leg of the range
+F326,resolve,R881-pass,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"PASS0: G1 +2.25 bp/day t 4.47, G2 W2 +0.12, G3 3x +2.38, G4 skew 3.21 > 2.59 (results/decision.json)"
+F327,resolve,R881-skew,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"monthly skew P 3.21 vs F 2.59 (WHOLE, 2x)"
+F328,resolve,R881-cheap,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,0,all four ex ante slopes |t| <= 0.19 (results/m935_tests.csv)
+F329,resolve,R881-loading,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"R800 coin book on X: b 0.344, t 3.33 (66 month clusters)"
