@@ -68,7 +68,9 @@ class WindDownTest(unittest.TestCase):
         props = [{"id": "1", "title": "Wind down AAA-USD and BBB-USD markets", "voting_end_time": "2026-09-04T10:00Z",
                   "status": "PASSED"},
                  {"id": "2", "title": "Wind down CCC-USD", "voting_end_time": "2026-10-29T10:00Z", "status": "PASSED"},
-                 {"id": "3", "title": "Community pool spend", "voting_end_time": "2026-05-01T10:00Z", "status": "PASSED"}]
+                 {"id": "3", "title": "Community pool spend", "voting_end_time": "2026-05-01T10:00Z", "status": "PASSED"},
+                 {"id": "4", "title": "Wind down DDD-USD", "voting_end_time": "2026-05-01T10:00Z",
+                  "status": "PROPOSAL_STATUS_REJECTED"}]
         out = mc.wind_down_events(props, cut="2026-10-01")
         self.assertEqual([(e["id"], e["markets_in_title"]) for e in out], [("1", 2)])
 

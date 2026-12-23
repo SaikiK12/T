@@ -1,10 +1,10 @@
 {
- "run_utc": "2026-12-23T11:53:18Z",
+ "run_utc": "2026-12-23T11:57:37Z",
  "cut": "2026-10-01",
  "sources": {
   "queue": {
    "url": "https://raw.githubusercontent.com/etheralpha/validatorqueue-com/main/historical_data.json",
-   "fetched_utc": "2026-12-23T11:53:18Z",
+   "fetched_utc": "2026-12-23T11:57:37Z",
    "http_status": "200",
    "bytes": 342605,
    "sha256": "7899bece9d37e1a39086ac68622b54a9bd6a39e9beef2d1f7980280e12faeda9",
@@ -14,7 +14,7 @@
   },
   "dydx_gov": {
    "url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals?pagination.reverse=true&pagination.limit=200",
-   "fetched_utc": "2026-12-23T11:53:18Z",
+   "fetched_utc": "2026-12-23T11:57:38Z",
    "http_status": "200",
    "bytes": 11101818,
    "sha256": "b18936829c6672f51be92d0cc1a67e7cf39de62dccaf6377df0e02f8e60daa42",
@@ -82,9 +82,9 @@
    "mde80_ratio": 2.2
   },
   "M1245": {
-   "unit": "market wound down (proposal submit to FINAL_SETTLEMENT), clustered by proposal",
-   "proposals_seen": 25,
-   "markets_seen": 196,
+   "unit": "market wound down by a passed proposal (submit to FINAL_SETTLEMENT), clustered by proposal; markets counted from '-USD' names in titles (a lower bound)",
+   "proposals_seen": 24,
+   "markets_seen": 186,
    "events": [
     {
      "id": "394",
@@ -192,13 +192,6 @@
      "markets_in_title": 10
     },
     {
-     "id": "347",
-     "voting_end": "2026-02-25",
-     "status": "PROPOSAL_STATUS_REJECTED",
-     "title": "Wind down SAGA-USD, NC-USD, BOME-USD, B3-USD, BABYDOGE-USD, SOPH-USD, MICHI-USD, NIL-USD, AR-USD and XAI-USD markets",
-     "markets_in_title": 10
-    },
-    {
      "id": "305",
      "voting_end": "2025-11-06",
      "status": "PROPOSAL_STATUS_PASSED",
@@ -263,8 +256,8 @@
     }
    ],
    "sigma_assumed_bp": 80.0,
-   "mde80_bp_by_market": 14.2,
-   "mde80_bp_by_proposal": 39.8
+   "mde80_bp_by_market": 14.6,
+   "mde80_bp_by_proposal": 40.6
   }
  },
  "z_sum": 2.486

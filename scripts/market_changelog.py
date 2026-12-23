@@ -70,7 +70,7 @@ def read_rows(path: Path = CSV_PATH) -> list[dict]:
 
 def write_rows(rows: list[dict], path: Path = CSV_PATH) -> None:
     with open(path, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -211,12 +211,13 @@ def queue_episodes(rows: list[dict], min_wait: float = 5.0, gap_days: int = 14) 
 
 
 def wind_down_events(proposals: list[dict], cut: str = CUT) -> list[dict]:
-    """dYdX gov proposals whose title winds down or delists markets, voting ended before `cut`."""
+    """Passed dYdX gov proposals whose title winds down or delists markets, voting ended before `cut`."""
     out = []
     for p in proposals:
         title = (p.get("title") or "")
         end = (p.get("voting_end_time") or "")[:10]
-        if re.search(r"wind[\s-]?down|delist|final settlement", title, re.I) and end and end < cut:
+        passed = str(p.get("status", "")).endswith("PASSED")
+        if passed and re.search(r"wind[\s-]?down|delist|final settlement", title, re.I) and end and end < cut:
             mk = re.findall(r"\b[A-Z0-9]{2,12}-USD\b", title)
             out.append({"id": p.get("id"), "voting_end": end, "status": p.get("status"), "title": title[:160],
                         "markets_in_title": len(set(mk))})
@@ -275,7 +276,8 @@ def power() -> dict:
         "mde80_log": round(pw.mde(1.0, n4), 2), "mde80_ratio": round(2.718281828 ** pw.mde(1.0, n4), 2)}
     n5 = sum(e["markets_in_title"] for e in wd)
     res["candidates"]["M1245"] = {
-        "unit": "market wound down (proposal submit to FINAL_SETTLEMENT), clustered by proposal",
+        "unit": "market wound down by a passed proposal (submit to FINAL_SETTLEMENT), clustered by proposal; "
+                "markets counted from '-USD' names in titles (a lower bound)",
         "proposals_seen": len(wd), "markets_seen": n5, "events": wd,
         "sigma_assumed_bp": 80.0,
         "mde80_bp_by_market": round(pw.mde(80.0, n5), 1) if n5 else None,
