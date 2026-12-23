@@ -47,6 +47,39 @@ qu'une surveillance).
 4. Taille du portage selon la volatilité passée (M1212).
 5. Rabais des jetons de restaking quand une saison de points se termine (M1213).
 
+## Ce que la journée du 23 décembre a appris
+
+Sept expériences ont été jugées ce jour-là ([tableau, deuxième tour](../reviews/edge_table_round2_20261223.md)). Une
+seule réussit nettement : le staking couvert sur ETH et SOL (R884), et seulement sur l'historique. HYPE staké et
+couvert réussit, mais faiblement en 2026 (R872). Cinq autres échouent.
+
+1. **Un payeur qu'on sait nommer ne suffit pas : il faut aussi qu'il ait peu de concurrents en face.**
+   - Le vendeur pressé de stETH existe. Mais des millions de détenteurs d'ETH, qui stakent de toute façon, rachètent
+     son stETH sans rien attendre. Le marché ne paie donc que 0,12 pb par jour d'attente (R885).
+   - Le rendement du staking des petites cryptos chez Kraken existe. Mais les couvreurs se bousculent sur
+     Hyperliquid, où le financement est déjà 2,26 pb par jour plus bas (R872).
+   - Les traders obligés de sortir avant la fermeture d'un marché dYdX existent en théorie. Mais il n'y a plus
+     personne dans le carnet d'ordres (R876).
+   - Ce qui marche a peu de concurrents. Le portage Kraken + Hyperliquid demande un compte réglementé dans l'UE et
+     l'accès à la DeFi, et peu de gens ont les deux. HYPE se couvre sur sa propre plateforme.
+
+   Ajoute donc une septième question : **combien d'autres peuvent prendre la même place que moi, et à quel coût ?**
+2. **Chaque résultat nul rétrécit la recherche.** Un échec élimine une explication et désigne la suivante :
+   - l'interdiction de vendre à découvert n'explique pas l'écart de Kraken (R895). L'écart va dans les deux sens :
+     c'est l'isolement de la clientèle de Kraken ;
+   - les couvreurs des cryptos stakées ne vont pas sur Kraken (R893, avec le mauvais signe). Ils vont sur
+     Hyperliquid ;
+   - attendre ne rapporte presque rien là où il y a beaucoup de détenteurs naturels (R885). Il faut chercher là où
+     ils sont rares ;
+   - une date limite ne paie que si le marché est encore vivant (R876).
+
+   Le tableau le montre aussi en chiffres : les familles jugées sur une ou trois expériences sont retombées vers la
+   moyenne (staking 67 % -> 50 %, temps d'attente 100 % -> 50 %). Une famille n'est sûre qu'après une dizaine
+   d'expériences.
+
+Des cinq pistes de la section précédente, trois ont été testées le jour même : M1209 (HYPE, réussite faible), M1210
+(petites cryptos, échec) et M1213 (seulement décrit). Les six pistes suivantes sont M1260 à M1265.
+
 ## Trois garde-fous
 
 - **Pas d'argent réel** tant que les vérifications du propriétaire et la porte du labo (`lab.gate.go_real`) ne sont pas

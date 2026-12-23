@@ -1,0 +1,824 @@
+{
+ "prereg_sha256": "0d8e4c288b4f65ac008ff1115f25ff03bb91ea80ab082faffd2bc9b054e0d87c",
+ "w0": "2025-12-31",
+ "sets": {
+  "all": {
+   "n": 106,
+   "k": 19,
+   "coins": [
+    "PF_XBTUSD",
+    "PF_ETHUSD",
+    "PF_ADAUSD",
+    "PF_XRPUSD",
+    "PF_SOLUSD",
+    "PF_UNIUSD",
+    "PF_ATOMUSD",
+    "PF_BCHUSD",
+    "PF_DOTUSD",
+    "PF_FILUSD",
+    "PF_LINKUSD",
+    "PF_LTCUSD",
+    "PF_AVAXUSD",
+    "PF_XMRUSD",
+    "PF_OPUSD",
+    "PF_NEARUSD",
+    "PF_APEUSD",
+    "PF_DOGEUSD",
+    "PF_TRXUSD",
+    "PF_CRVUSD",
+    "PF_AAVEUSD",
+    "PF_SNXUSD",
+    "PF_XLMUSD",
+    "PF_ALGOUSD",
+    "PF_SANDUSD",
+    "PF_COMPUSD",
+    "PF_AXSUSD",
+    "PF_GALAUSD",
+    "PF_ETCUSD",
+    "PF_ZECUSD",
+    "PF_DASHUSD",
+    "PF_SUSHIUSD",
+    "PF_RUNEUSD",
+    "PF_DYDXUSD",
+    "PF_ICPUSD",
+    "PF_ENSUSD",
+    "PF_IMXUSD",
+    "PF_APTUSD",
+    "PF_LDOUSD",
+    "PF_ARBUSD",
+    "PF_FETUSD",
+    "PF_STXUSD",
+    "PF_INJUSD",
+    "PF_SUIUSD",
+    "PF_PEPEUSD",
+    "PF_SHIBUSD",
+    "PF_WLDUSD",
+    "PF_CFXUSD",
+    "PF_SEIUSD",
+    "PF_BNBUSD",
+    "PF_PYTHUSD",
+    "PF_TIAUSD",
+    "PF_JTOUSD",
+    "PF_BONKUSD",
+    "PF_KASUSD",
+    "PF_WIFUSD",
+    "PF_ORDIUSD",
+    "PF_JUPUSD",
+    "PF_STRKUSD",
+    "PF_WUSD",
+    "PF_ONDOUSD",
+    "PF_SAGAUSD",
+    "PF_BOMEUSD",
+    "PF_ENAUSD",
+    "PF_SUPERUSD",
+    "PF_ETHFIUSD",
+    "PF_FLOKIUSD",
+    "PF_PENDLEUSD",
+    "PF_TURBOUSD",
+    "PF_BRETTUSD",
+    "PF_POPCATUSD",
+    "PF_MEWUSD",
+    "PF_TRBUSD",
+    "PF_ZROUSD",
+    "PF_HBARUSD",
+    "PF_TAOUSD",
+    "PF_NOTUSD",
+    "PF_RENDERUSD",
+    "PF_ZKUSD",
+    "PF_POLUSD",
+    "PF_RSRUSD",
+    "PF_EIGENUSD",
+    "PF_NEIROUSD",
+    "PF_CATIUSD",
+    "PF_GOATUSD",
+    "PF_MOODENGUSD",
+    "PF_GRASSUSD",
+    "PF_CAKEUSD",
+    "PF_MORPHOUSD",
+    "PF_ZENUSD",
+    "PF_SPXUSD",
+    "PF_PENGUUSD",
+    "PF_CHILLGUYUSD",
+    "PF_TRUMPUSD",
+    "PF_MELANIAUSD",
+    "PF_FARTCOINUSD",
+    "PF_VIRTUALUSD",
+    "PF_HYPEUSD",
+    "PF_BIOUSD",
+    "PF_KAITOUSD",
+    "PF_SYRUPUSD",
+    "PF_PUMPUSD",
+    "PF_WLFIUSD",
+    "PF_ASTERUSD",
+    "PF_XPLUSD",
+    "PF_MONUSD"
+   ],
+   "trades": 166,
+   "held_share": 1.0
+  },
+  "only_k": {
+   "n": 25,
+   "k": 5,
+   "coins": [
+    "PF_WLDUSD",
+    "PF_CFXUSD",
+    "PF_JTOUSD",
+    "PF_ORDIUSD",
+    "PF_WUSD",
+    "PF_BOMEUSD",
+    "PF_SUPERUSD",
+    "PF_ETHFIUSD",
+    "PF_PENDLEUSD",
+    "PF_BRETTUSD",
+    "PF_TRBUSD",
+    "PF_NOTUSD",
+    "PF_RSRUSD",
+    "PF_NEIROUSD",
+    "PF_CATIUSD",
+    "PF_GRASSUSD",
+    "PF_CAKEUSD",
+    "PF_ZENUSD",
+    "PF_CHILLGUYUSD",
+    "PF_MELANIAUSD",
+    "PF_HYPEUSD",
+    "PF_BIOUSD",
+    "PF_WLFIUSD",
+    "PF_ASTERUSD",
+    "PF_MONUSD"
+   ],
+   "trades": 48,
+   "held_share": 1.0
+  },
+  "not_only_k": {
+   "n": 81,
+   "k": 15,
+   "coins": [
+    "PF_XBTUSD",
+    "PF_ETHUSD",
+    "PF_ADAUSD",
+    "PF_XRPUSD",
+    "PF_SOLUSD",
+    "PF_UNIUSD",
+    "PF_ATOMUSD",
+    "PF_BCHUSD",
+    "PF_DOTUSD",
+    "PF_FILUSD",
+    "PF_LINKUSD",
+    "PF_LTCUSD",
+    "PF_AVAXUSD",
+    "PF_XMRUSD",
+    "PF_OPUSD",
+    "PF_NEARUSD",
+    "PF_APEUSD",
+    "PF_DOGEUSD",
+    "PF_TRXUSD",
+    "PF_CRVUSD",
+    "PF_AAVEUSD",
+    "PF_SNXUSD",
+    "PF_XLMUSD",
+    "PF_ALGOUSD",
+    "PF_SANDUSD",
+    "PF_COMPUSD",
+    "PF_AXSUSD",
+    "PF_GALAUSD",
+    "PF_ETCUSD",
+    "PF_ZECUSD",
+    "PF_DASHUSD",
+    "PF_SUSHIUSD",
+    "PF_RUNEUSD",
+    "PF_DYDXUSD",
+    "PF_ICPUSD",
+    "PF_ENSUSD",
+    "PF_IMXUSD",
+    "PF_APTUSD",
+    "PF_LDOUSD",
+    "PF_ARBUSD",
+    "PF_FETUSD",
+    "PF_STXUSD",
+    "PF_INJUSD",
+    "PF_SUIUSD",
+    "PF_PEPEUSD",
+    "PF_SHIBUSD",
+    "PF_SEIUSD",
+    "PF_BNBUSD",
+    "PF_PYTHUSD",
+    "PF_TIAUSD",
+    "PF_BONKUSD",
+    "PF_KASUSD",
+    "PF_WIFUSD",
+    "PF_JUPUSD",
+    "PF_STRKUSD",
+    "PF_ONDOUSD",
+    "PF_SAGAUSD",
+    "PF_ENAUSD",
+    "PF_FLOKIUSD",
+    "PF_TURBOUSD",
+    "PF_POPCATUSD",
+    "PF_MEWUSD",
+    "PF_ZROUSD",
+    "PF_HBARUSD",
+    "PF_TAOUSD",
+    "PF_RENDERUSD",
+    "PF_ZKUSD",
+    "PF_POLUSD",
+    "PF_EIGENUSD",
+    "PF_GOATUSD",
+    "PF_MOODENGUSD",
+    "PF_MORPHOUSD",
+    "PF_SPXUSD",
+    "PF_PENGUUSD",
+    "PF_TRUMPUSD",
+    "PF_FARTCOINUSD",
+    "PF_VIRTUALUSD",
+    "PF_KAITOUSD",
+    "PF_SYRUPUSD",
+    "PF_PUMPUSD",
+    "PF_XPLUSD"
+   ],
+   "trades": 111,
+   "held_share": 1.0
+  },
+  "only_k_sep": {
+   "n": 11,
+   "k": 2,
+   "coins": [
+    "PF_CFXUSD",
+    "PF_WUSD",
+    "PF_BOMEUSD",
+    "PF_SUPERUSD",
+    "PF_BRETTUSD",
+    "PF_RSRUSD",
+    "PF_NEIROUSD",
+    "PF_CATIUSD",
+    "PF_CAKEUSD",
+    "PF_CHILLGUYUSD",
+    "PF_MELANIAUSD"
+   ],
+   "trades": 21,
+   "held_share": 1.0
+  },
+  "matched": {
+   "n": 25,
+   "k": 5,
+   "coins": [
+    "PF_OPUSD",
+    "PF_AAVEUSD",
+    "PF_SANDUSD",
+    "PF_AXSUSD",
+    "PF_ETCUSD",
+    "PF_RUNEUSD",
+    "PF_DYDXUSD",
+    "PF_ENSUSD",
+    "PF_IMXUSD",
+    "PF_STXUSD",
+    "PF_PYTHUSD",
+    "PF_JUPUSD",
+    "PF_SAGAUSD",
+    "PF_FLOKIUSD",
+    "PF_POPCATUSD",
+    "PF_MEWUSD",
+    "PF_ZROUSD",
+    "PF_RENDERUSD",
+    "PF_ZKUSD",
+    "PF_EIGENUSD",
+    "PF_MORPHOUSD",
+    "PF_TRUMPUSD",
+    "PF_KAITOUSD",
+    "PF_SYRUPUSD",
+    "PF_XPLUSD"
+   ],
+   "trades": 56,
+   "held_share": 1.0
+  }
+ },
+ "T1": {
+  "levels": {
+   "all": {
+    "whole": {
+     "1x": [
+      6.390620905174705,
+      0.9451012862004026,
+      6.761837062847479,
+      40
+     ],
+     "2x": [
+      5.942577720289413,
+      0.9521844594764011,
+      6.240994232942208,
+      40
+     ],
+     "3x": [
+      5.494534535404124,
+      0.9613193713061629,
+      5.715618242393885,
+      40
+     ]
+    },
+    "y2026": {
+     "1x": [
+      6.387097468892417,
+      0.948760992582384,
+      6.732040544276281,
+      40
+     ],
+     "2x": [
+      5.9631423605332845,
+      0.9544773270478705,
+      6.2475474184146975,
+      40
+     ],
+     "3x": [
+      5.539187252174151,
+      0.9619633580317639,
+      5.758210233191905,
+      40
+     ]
+    },
+    "last3": {
+     "1x": [
+      4.235710748513678,
+      0.9397311362191905,
+      4.507364484649476,
+      14
+     ],
+     "2x": [
+      3.689152044060236,
+      0.9822121760397295,
+      3.755962442794044,
+      14
+     ],
+     "3x": [
+      3.142593339606795,
+      1.0316708218695858,
+      3.0461202090719324,
+      14
+     ]
+    }
+   },
+   "only_k": {
+    "whole": {
+     "1x": [
+      7.521848731909193,
+      2.006647647853807,
+      3.7484651278734074,
+      40
+     ],
+     "2x": [
+      7.029541039601501,
+      2.02796161813482,
+      3.46630871942576,
+      40
+     ],
+     "3x": [
+      6.537233347293807,
+      2.0517879105931263,
+      3.1861155402772785,
+      40
+     ]
+    },
+    "y2026": {
+     "1x": [
+      7.317297995486098,
+      2.013275881547388,
+      3.6345232476843066,
+      40
+     ],
+     "2x": [
+      6.848915642544921,
+      2.035250839639037,
+      3.365145715286679,
+      40
+     ],
+     "3x": [
+      6.380533289603744,
+      2.0596068396951748,
+      3.0979375124565394,
+      40
+     ]
+    },
+    "last3": {
+     "1x": [
+      4.410088734507401,
+      1.542057474616417,
+      2.8598731286616923,
+      14
+     ],
+     "2x": [
+      3.871627196045862,
+      1.5668878588974975,
+      2.470902543574521,
+      14
+     ],
+     "3x": [
+      3.3331656575843236,
+      1.6039414218671515,
+      2.078109344981052,
+      14
+     ]
+    }
+   },
+   "not_only_k": {
+    "whole": {
+     "1x": [
+      4.043153736075689,
+      0.484980542006448,
+      8.33673392204245,
+      40
+     ],
+     "2x": [
+      3.6636665565885087,
+      0.49452087709219816,
+      7.4085174687285384,
+      40
+     ],
+     "3x": [
+      3.2841793771013292,
+      0.5075555277128067,
+      6.4705814394354055,
+      40
+     ]
+    },
+    "y2026": {
+     "1x": [
+      4.099486889227177,
+      0.4801939480917176,
+      8.537148178394306,
+      40
+     ],
+     "2x": [
+      3.744339830403648,
+      0.4858417005941215,
+      7.706913230842073,
+      40
+     ],
+     "3x": [
+      3.389192771580119,
+      0.49448004270360596,
+      6.854053710741203,
+      40
+     ]
+    },
+    "last3": {
+     "1x": [
+      4.1537956970015735,
+      0.8586735125535373,
+      4.8374564211826545,
+      14
+     ],
+     "2x": [
+      3.656359799565676,
+      0.8760144711785052,
+      4.1738577613298595,
+      14
+     ],
+     "3x": [
+      3.15892390212978,
+      0.9024905118277659,
+      3.500229487988943,
+      14
+     ]
+    }
+   }
+  },
+  "only_k_minus_all": {
+   "whole": {
+    "1x": [
+     1.1312278267344886,
+     1.7584577185319719,
+     0.643306810742587,
+     40
+    ],
+    "2x": [
+     1.0869633193120865,
+     1.7628403891123394,
+     0.6165976942809983,
+     40
+    ],
+    "3x": [
+     1.042698811889684,
+     1.7688153439342116,
+     0.5894899179077144,
+     40
+    ]
+   },
+   "y2026": {
+    "1x": [
+     0.9302005265936806,
+     1.7583949642838852,
+     0.5290054541145193,
+     40
+    ],
+    "2x": [
+     0.8857732820116375,
+     1.7627172416675607,
+     0.5025044636051105,
+     40
+    ],
+    "3x": [
+     0.8413460374295939,
+     1.7686439300658965,
+     0.47570119860035753,
+     40
+    ]
+   },
+   "last3": {
+    "1x": [
+     0.17437798599372367,
+     1.231408553052618,
+     0.14160855514723106,
+     14
+    ],
+    "2x": [
+     0.18247515198562694,
+     1.1968301307480165,
+     0.15246537273554464,
+     14
+    ],
+    "3x": [
+     0.19057231797753002,
+     1.1686248684309302,
+     0.16307398817672303,
+     14
+    ]
+   }
+  },
+  "only_k_minus_not": {
+   "whole": {
+    "1x": [
+     3.4786949958335045,
+     2.02753773446318,
+     1.7157239230147,
+     40
+    ],
+    "2x": [
+     3.365874483012992,
+     2.037467492729028,
+     1.6519892930928026,
+     40
+    ],
+    "3x": [
+     3.2530539701924783,
+     2.049757589729121,
+     1.5870432613557854,
+     40
+    ]
+   },
+   "y2026": {
+    "1x": [
+     3.2178111062589214,
+     2.0268016709707037,
+     1.5876299848903337,
+     40
+    ],
+    "2x": [
+     3.1045758121412743,
+     2.0365359934395255,
+     1.5244394511770578,
+     40
+    ],
+    "3x": [
+     2.991340518023627,
+     2.0486507527251745,
+     1.46015152365256,
+     40
+    ]
+   },
+   "last3": {
+    "1x": [
+     0.2562930375058267,
+     1.3884943144444173,
+     0.18458342597418417,
+     14
+    ],
+    "2x": [
+     0.21526739648018564,
+     1.344009611712855,
+     0.16016804835632165,
+     14
+    ],
+    "3x": [
+     0.17424175545454437,
+     1.3100000734431272,
+     0.13300896617248087,
+     14
+    ]
+   }
+  },
+  "gate0": "FAIL0",
+  "m1260_book_rule": "beats"
+ },
+ "labels": {
+  "only_k_minus_matched_2x": {
+   "whole": [
+    2.5151431488818417,
+    2.176154878999942,
+    1.155773963127883,
+    40
+   ],
+   "y2026": [
+    2.1804880763701737,
+    2.1689218901925997,
+    1.0053326891253547,
+    40
+   ],
+   "last3": [
+    0.2221987008438786,
+    2.0285092413482766,
+    0.10953792879750017,
+    14
+   ]
+  },
+  "only_k_sep_level_whole": {
+   "1x": [
+    10.246868040767078,
+    3.724930561816159,
+    2.7508883375723996,
+    40
+   ],
+   "2x": [
+    9.70840650230554,
+    3.760307393116552,
+    2.5818119338002283,
+    40
+   ],
+   "3x": [
+    9.169944963844001,
+    3.797956617710083,
+    2.414441734559062,
+    40
+   ]
+  },
+  "per_position_2x": {
+   "all": 5.942577720289414,
+   "only_k": 7.029541039601499,
+   "not_only_k": 3.6636665565885087
+  },
+  "decay_book_only_k_minus_all_2x": {
+   "2026Q1": [
+    -2.688598732131518,
+    3.9715300129238806,
+    -0.6769680005898141,
+    14
+   ],
+   "2026Q2": [
+    5.124164612838572,
+    3.099062318753407,
+    1.6534564606302462,
+    14
+   ],
+   "2026Q3": [
+    0.18247515198562694,
+    1.1968301307480165,
+    0.15246537273554464,
+    14
+   ]
+  },
+  "cost_asym_only_k_3x_minus_all_2x": {
+   "whole": [
+    0.5946556270043939,
+    1.7783387637815535,
+    0.3343882724233524,
+    40
+   ],
+   "y2026": [
+    0.41739092907046094,
+    1.7796578790692976,
+    0.2345343641491041,
+    40
+   ],
+   "last3": [
+    -0.3559863864759113,
+    1.1899392411025291,
+    -0.2991634985884446,
+    14
+   ]
+  }
+ },
+ "match": {
+  "pairs": {
+   "PF_MONUSD": "PF_SYRUPUSD",
+   "PF_CATIUSD": "PF_KAITOUSD",
+   "PF_BIOUSD": "PF_XPLUSD",
+   "PF_CAKEUSD": "PF_SAGAUSD",
+   "PF_RSRUSD": "PF_MORPHOUSD",
+   "PF_BOMEUSD": "PF_IMXUSD",
+   "PF_CHILLGUYUSD": "PF_EIGENUSD",
+   "PF_TRBUSD": "PF_MEWUSD",
+   "PF_CFXUSD": "PF_ZROUSD",
+   "PF_GRASSUSD": "PF_AXSUSD",
+   "PF_MELANIAUSD": "PF_ENSUSD",
+   "PF_ETHFIUSD": "PF_SANDUSD",
+   "PF_JTOUSD": "PF_ETCUSD",
+   "PF_NOTUSD": "PF_JUPUSD",
+   "PF_SUPERUSD": "PF_STXUSD",
+   "PF_WLFIUSD": "PF_RUNEUSD",
+   "PF_PENDLEUSD": "PF_DYDXUSD",
+   "PF_BRETTUSD": "PF_RENDERUSD",
+   "PF_WUSD": "PF_PYTHUSD",
+   "PF_ZENUSD": "PF_TRUMPUSD",
+   "PF_ASTERUSD": "PF_FLOKIUSD",
+   "PF_ORDIUSD": "PF_ZKUSD",
+   "PF_NEIROUSD": "PF_OPUSD",
+   "PF_WLDUSD": "PF_POPCATUSD",
+   "PF_HYPEUSD": "PF_AAVEUSD"
+  },
+  "mean_logvol_treated": 10.451178498653745,
+  "mean_logvol_matched": 11.16387464584802
+ },
+ "T3": {
+  "coin_months": 961,
+  "coins": 107,
+  "absD_only_k": {
+   "b_se_t": [
+    8.925424483784832,
+    1.906005755872208,
+    4.682789889949973
+   ],
+   "n": 961,
+   "clusters": 107
+  },
+  "absD_only_k_volume_controls": {
+   "b_se_t": [
+    3.166946421268678,
+    2.055109915191099,
+    1.5410107254405379
+   ],
+   "log_kvol": [
+    -2.261208657320944,
+    0.5390144912591408,
+    -4.1950795275257775
+   ],
+   "log_hvol": [
+    0.511740880114084,
+    0.43449932355906357,
+    1.1777714080710662
+   ],
+   "n": 935,
+   "clusters": 105
+  },
+  "robust_mean_daily_absD": {
+   "no_controls": [
+    19.831851275740625,
+    4.066407066420133,
+    4.876996068472708
+   ],
+   "volume_controls": [
+    8.884240434278855,
+    3.977606895283972,
+    2.2335642179252067
+   ]
+  },
+  "incremental": {
+   "carry_on_s14_only_k": {
+    "only_k": [
+     1.5272521658312377,
+     1.3494032530497084,
+     1.1317981947794946
+    ],
+    "s14": [
+     0.20147051426417342,
+     0.04736910985026223,
+     4.253204565191088
+    ],
+    "n": 959,
+    "clusters": 107
+   },
+   "robust_raw": {
+    "only_k": [
+     1.2349278505481585,
+     1.741045196388587,
+     0.7093025804900086
+    ],
+    "s14": [
+     0.31813612642553,
+     0.10103164932208615,
+     3.148875907304262
+    ]
+   }
+  },
+  "monthly_absD_gap": {
+   "2026-01": 15.707618642894085,
+   "2026-02": 9.162661109625503,
+   "2026-03": 11.288182299567332,
+   "2026-04": 5.2193361811248975,
+   "2026-05": 5.5563135818789915,
+   "2026-06": 7.895658303267655,
+   "2026-07": 9.066176157632109,
+   "2026-08": 8.063407756217511,
+   "2026-09": 7.232307721377961
+  },
+  "half_life": {
+   "A": 12.1962496875748,
+   "lambda_per_month": 0.08930456701729454,
+   "se": 0.04125712825858842,
+   "half_life_months": 7.761609553806042,
+   "fitted": true
+  },
+  "verdicts": {
+   "T3a_absD": "SUPPORTED",
+   "T3a_beyond_thinness": "NULL",
+   "T3b_incremental": "NULL"
+  }
+ },
+ "trials": 74
+}

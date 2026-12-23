@@ -1,0 +1,12 @@
+{
+ "updated_utc": "2026-12-23T16:45Z",
+ "events_in_window": 32,
+ "events_ticketed": 0,
+ "events_waiting": 0,
+ "events_waiting_on_a_file_error": 0,
+ "events_to_come": 32,
+ "files": {},
+ "releases_dropped": [],
+ "read_at": "2027-12-20T00:00:00Z",
+ "note": "counts only; tickets in journal/tickets.csv"
+}

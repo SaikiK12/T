@@ -1,0 +1,189 @@
+{
+ "label": "power before the freeze: counts and dispersion only, no mean or t computed for output",
+ "hurdle_bp": 0.6789408522704582,
+ "rule": "t >= 2 one-sided; MDE80 = (2 + 0.8416) x SE",
+ "counts": {
+  "BNBUSDT": {
+   "days": 638,
+   "first": "2025-01-01",
+   "last": "2026-09-30",
+   "days_2026": 273,
+   "n20_min": 20,
+   "days_b": 638,
+   "days_did": 638,
+   "ref_venues_mean": 1.0
+  },
+  "DYDXUSDT": {
+   "days": 638,
+   "first": "2025-01-01",
+   "last": "2026-09-30",
+   "days_2026": 273,
+   "n20_min": 20,
+   "days_b": 638,
+   "days_did": 638,
+   "ref_venues_mean": 2.0
+  },
+  "HYPEUSDT": {
+   "days": 587,
+   "first": "2025-02-21",
+   "last": "2026-09-30",
+   "days_2026": 273,
+   "n20_min": 20,
+   "days_b": 587,
+   "days_did": 587,
+   "ref_venues_mean": 1.831
+  },
+  "LITUSDT": {
+   "days": 271,
+   "first": "2026-01-03",
+   "last": "2026-09-30",
+   "days_2026": 271,
+   "n20_min": 20,
+   "days_b": 271,
+   "days_did": 271,
+   "ref_venues_mean": 2.0
+  }
+ },
+ "symbols": {
+  "HYPEUSDT": {
+   "binance": "HYPEUSDT",
+   "dydx": "HYPE-USD",
+   "hyperliquid": "HYPE",
+   "lighter": "HYPE",
+   "okx": "HYPE-USDT-SWAP"
+  },
+  "LITUSDT": {
+   "binance": "LITUSDT",
+   "dydx": "LIT-USD",
+   "hyperliquid": "LIT",
+   "lighter": "LIT",
+   "okx": "LIT-USDT-SWAP"
+  },
+  "DYDXUSDT": {
+   "binance": "DYDXUSDT",
+   "dydx": "DYDX-USD",
+   "hyperliquid": "DYDX",
+   "lighter": "DYDX",
+   "okx": "DYDX-USDT-SWAP"
+  },
+  "BNBUSDT": {
+   "binance": "BNBUSDT",
+   "dydx": "BNB-USD",
+   "hyperliquid": "BNB",
+   "lighter": "BNB",
+   "okx": "BNB-USDT-SWAP"
+  }
+ },
+ "T1_y_a": {
+  "n": 2134,
+  "se": 0.7801,
+  "se_g1": 0.7769,
+  "se_g2": 0.4072,
+  "g1": 4,
+  "g2": 92,
+  "g12": 309,
+  "fallback": false,
+  "mde80_bp_day": 2.2167
+ },
+ "T1_y_a_2026": {
+  "n": 1090,
+  "se": 1.6327,
+  "se_g1": 1.6401,
+  "se_g2": 0.7298,
+  "g1": 4,
+  "g2": 40,
+  "g12": 160,
+  "fallback": false,
+  "mde80_bp_day": 4.6395
+ },
+ "T1_y_b": {
+  "n": 2134,
+  "se": 1.1728,
+  "se_g1": 1.1843,
+  "se_g2": 0.3723,
+  "g1": 4,
+  "g2": 92,
+  "g12": 309,
+  "fallback": false,
+  "mde80_bp_day": 3.3327
+ },
+ "T1_y_b_2026": {
+  "n": 1090,
+  "se": 1.9605,
+  "se_g1": 1.9899,
+  "se_g2": 0.6726,
+  "g1": 4,
+  "g2": 40,
+  "g12": 160,
+  "fallback": false,
+  "mde80_bp_day": 5.571
+ },
+ "T1_y_did": {
+  "n": 2134,
+  "se": 0.9714,
+  "se_g1": 0.9743,
+  "se_g2": 0.3949,
+  "g1": 4,
+  "g2": 92,
+  "g12": 309,
+  "fallback": false,
+  "mde80_bp_day": 2.7604
+ },
+ "T1_y_did_2026": {
+  "n": 1090,
+  "se": 1.8424,
+  "se_g1": 1.8622,
+  "se_g2": 0.7052,
+  "g1": 4,
+  "g2": 40,
+  "g12": 160,
+  "fallback": false,
+  "mde80_bp_day": 5.2354
+ },
+ "T1_counts_only_K38": {
+  "sigma": 8,
+  "n": 1500,
+  "deff": 10,
+  "mde80_bp_day": 1.83,
+  "crit": 1.96
+ },
+ "ftt_crash": {
+  "close_2022_11_05": 24.075,
+  "close_2022_11_14": 1.59,
+  "crash": 0.934,
+  "days": [
+   "2022-11-05",
+   "2022-11-14"
+  ]
+ },
+ "T2_owner_L1_2x": {
+  "se": 0.313,
+  "n": 637,
+  "lag": 14,
+  "first": "2025-01-02",
+  "last": "2026-09-30",
+  "mde80_bp_day": 0.8769
+ },
+ "T2_owner_L1_2x_2026": {
+  "se": 0.655,
+  "n": 273,
+  "lag": 14,
+  "first": "2026-01-01",
+  "last": "2026-09-30"
+ },
+ "T2_owner_L2_2x": {
+  "se": 2.4204,
+  "n": 637,
+  "lag": 14,
+  "first": "2025-01-02",
+  "last": "2026-09-30",
+  "mde80_bp_day": 6.781
+ },
+ "T2_owner_L2_2x_2026": {
+  "se": 5.5795,
+  "n": 273,
+  "lag": 14,
+  "first": "2026-01-01",
+  "last": "2026-09-30"
+ }
+}

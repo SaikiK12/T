@@ -50,6 +50,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
 - [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
+- [`eueu`](eueu.py): x_eueu_v1 (R924): pure functions of the EU-EU carry lane (Kraken against Bitstamp, Kraken against One Trading).
 - [`eur_base`](eur_base.py): EUR-base returns, currency hedges and French after-tax conversions for the lab's USD strategies (EURBASE, 2026-12-23).
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
@@ -60,6 +61,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`features`](features.py): Feature library.
 - [`fee_evidence`](fee_evidence.py): Offline redacted fee statements and persistent paper quota reservations.
 - [`fee_routes`](fee_routes.py): Source-labelled conditional taker costs, never owner-effective fee evidence.
+- [`feeyield`](feeyield.py): Fee and issuance yield helpers for FEESTAKE (R867, experiments/x_feestake_v1).
 - [`flow`](flow.py): Order-flow datasets streamed from the public archive and reduced to hourly bars on the fly (raw files are not kept).
 - [`flowfeat`](flowfeat.py): Order-flow features from the hourly metrics and bookDepth tables written by lab/flow.py, binned the same way as lab/features.py (cross-sectional rank buckets, trailing 30-day z-score buckets, or ...
 - [`formula_space`](formula_space.py): Bounded rational formula discovery with units and definition domains.
@@ -72,6 +74,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
 - [`gate`](gate.py): The go-real screen: one input to the owner's decision, never an order.
 - [`hawkes`](hawkes.py): Self-exciting (Hawkes) point processes: likelihood, fit, simulation and a count estimator of the branching ratio n, plus a logit with day-clustered errors, for lane x_cascade_v1 (R870, ...
+- [`hometoken`](hometoken.py): R866 x_hometoken_v1 (HOMETOKEN, 2026-12-23): formulas for the home-venue token funding premium (M1261).
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
 - [`identity_guard`](identity_guard.py): Symbol identity over time: ticker reuse, renames, redenominations and contract-multiplier changes.
 - [`indexgap`](indexgap.py): INDEXGAP (R894-R896, experiments/x_indexgap_v1): split Kraken's perp premium over its own real-time index into a perp term and an index term against a global reference price G.
@@ -80,6 +83,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`inverse_cash`](inverse_cash.py): Exact simulated inverse-futures COIN cash, separate from linear futures.
 - [`kraken`](kraken.py): Kraken Futures public clients for forward carry lanes (linear `PF_*` perps), plus order-book walking.
 - [`kraken_carry`](kraken_carry.py): Fixed-quantity spot/perp carry screen with funded cash and unknown funding intervals.
+- [`krakenhist`](krakenhist.py): Kraken PF_ hourly funding rebuilt from charts v1 1h candles of the mark price and the real-time index (KRAKENHIST, R920, experiments/x_krakenhist_v1).
 - [`levcarry`](levcarry.py): Leverage and liquidation on cross-venue carry books (method M265): R275's rule, run with lab.xfund, where each leg sits on its venue at leverage L and can be liquidated by an intraday move.
 - [`level_features`](level_features.py): Receipt-bound retained candle features; no invented order-flow inputs.
 - [`level_probability`](level_probability.py): Causal close-level probabilities and common-capital research accounting.
@@ -142,6 +146,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`spot_quote_costs`](spot_quote_costs.py): Source-specific MEXC spot rules and conditional spot/perpetual quote costs.
 - [`stats`](stats.py): Reference statistics.
 - [`stats_v2`](stats_v2.py): Versioned successor of lab/stats.py (frozen: lanes that pinned it keep it).
+- [`stepdecay`](stepdecay.py): Break model for a dated venue rule change (STEPDECAY, R923, M1307) and the step-versus-decay forward rule (M1308).
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
@@ -149,6 +154,8 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`tape`](tape.py): Top-of-book and trade tape, one row per (venue, coin, second), for order-flow research on 1-60 s horizons (M264).
 - [`tbill`](tbill.py): The 3-month T-bill hurdle on an investment basis: DTB3 is a bank-discount rate, not a 365-day yield.
 - [`tearsheet`](tearsheet.py): Performance tear sheet for a daily return stream: quantstats' core metrics, plus the lab's honesty terms.
+- [`thinhist`](thinhist.py): Thin-coin Kraken PF_ funding proxies from charts v1 1h candles (THINHIST, R925, experiments/x_thinhist_v1).
+- [`thinmm`](thinmm.py): Thin-book passive quoting on Kraken Futures, hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`vault_lvr`](vault_lvr.py): Vault return decomposition (VAULTLVR unit, R891, 2026-12-23): loss-versus-rebalancing, liquidation premium and a real-time deposit rule.
 - [`vault_nav`](vault_nav.py): House-vault and LP-token return arithmetic (VAULTS unit, 2026-12-22): pure functions with known-answer tests in tests/test_vault_nav.py.
 - [`venues`](venues.py): One symbol map from each Binance USD-M perp to the same coin on every other venue and data source the lab holds.

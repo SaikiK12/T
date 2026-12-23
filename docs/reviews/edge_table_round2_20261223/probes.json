@@ -1,0 +1,229 @@
+[
+ {
+  "probe": "Q25",
+  "candidate": "K25",
+  "method": "GET",
+  "url": "https://futures.kraken.com/derivatives/api/v3/instruments",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:26Z",
+  "http": 200,
+  "bytes": 806404,
+  "sha256": "8c048a2c01cf997eabbf854afefcb453b1eca7a7c10f0911db150cdac790730f",
+  "summary": "213 Kraken Futures instruments, 195 PF_ perpetuals; static contract list",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q26",
+  "candidate": "K26",
+  "method": "POST",
+  "url": "https://api.hyperliquid.xyz/info",
+  "payload": {
+   "type": "fundingHistory",
+   "coin": "ATOM",
+   "startTime": 1788220800000,
+   "endTime": 1788307200000
+  },
+  "fetched_utc": "2026-12-23T13:40:26Z",
+  "http": 200,
+  "bytes": 2190,
+  "sha256": "3b8445278e8145f1f1194087d7db0f93ea7bdcd5a17eb4d336155b9b3efeb23b",
+  "summary": "24 funding rows, last 2026-09-01T23:00Z",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q27",
+  "candidate": "K27",
+  "method": "GET",
+  "url": "https://dydx-rest.publicnode.com/cosmos/staking/v1beta1/params",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:26Z",
+  "http": 200,
+  "bytes": 169,
+  "sha256": "e3ca5e2ffe3a080a2e2b4d97765356892536e0f63038716143dc3c7c032cee53",
+  "summary": "chain staking params: {\"unbonding_time\": \"1814400s\", \"max_validators\": 21, \"max_entries\": 7, \"historical_entries\": 10000, \"bond_denom\": \"adydx\", \"min_commission_rate\": \"0.0; static fact",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q28",
+  "candidate": "K28",
+  "method": "GET",
+  "url": "https://cosmos-rest.publicnode.com/cosmos/mint/v1beta1/inflation",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:26Z",
+  "http": 200,
+  "bytes": 36,
+  "sha256": "13057a12b272014fa6e1b27ecf29360db1fbc78962f4dd624b01c119c1c3df89",
+  "summary": "chain mint inflation 0.100000000000000000; protocol parameter, not a market row",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q29",
+  "candidate": "K29",
+  "method": "GET",
+  "url": "https://coins.llama.fi/chart/coingecko:kelp-dao-restaked-eth,coingecko:ethereum?start=1775779200&span=30&period=1d",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:26Z",
+  "http": 200,
+  "bytes": 3250,
+  "sha256": "fbf695f8331be9cf7b85b6dad97cf6a6f4ae58d172cc11c70d5eddc139ec1dbf",
+  "summary": "coingecko:kelp-dao-restaked-eth: 30 daily points, last 2026-05-08; coingecko:ethereum: 30 daily points, last 2026-05-09",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q30",
+  "candidate": "K30",
+  "method": "POST",
+  "url": "https://api.hyperliquid.xyz/info",
+  "payload": {
+   "type": "meta"
+  },
+  "fetched_utc": "2026-12-23T13:40:27Z",
+  "http": 200,
+  "bytes": 17725,
+  "sha256": "8198558b3eeb84798e59eaece4d70d92b4766f9e9b6030acdc606d61b38a03be",
+  "summary": "235 perps in the main-dex universe, 58 flagged isDelisted (e.g. ['MATIC', 'RNDR', 'FTM', 'MKR', 'FXS', 'HPOS', 'RLB', 'UNIBOT']); static fact",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q31",
+  "candidate": "K31",
+  "method": "GET",
+  "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-08.zip.CHECKSUM",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:27Z",
+  "http": 200,
+  "bytes": 98,
+  "sha256": "d6627a40174fc8ba4a7943985995bf51df098efe53a2f190ec86a3bca846a96f",
+  "summary": "7c108b3a02bd6dc7345ca7323e3a49664edcea0afdcf780ffb3b44762c45a964 BTCUSDT-fundingRate-2026-08.zip",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q32",
+  "candidate": "K32",
+  "method": "GET",
+  "url": "https://governance.aave.com/t/25535.json",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:27Z",
+  "http": 200,
+  "bytes": 40902,
+  "sha256": "df8e091f013a619f9ec1ebb8c4a27e3693e6b08898b15287d30471e56edaf5d4",
+  "summary": "Aave governance topic '[Risk Stewards] August 2026 - WETH Interest Rate Adjustment', created 2026-08-27; static text",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q33",
+  "candidate": "K33",
+  "method": "POST",
+  "url": "https://api.hyperliquid.xyz/info",
+  "payload": {
+   "type": "fundingHistory",
+   "coin": "PUMP",
+   "startTime": 1788220800000,
+   "endTime": 1788307200000
+  },
+  "fetched_utc": "2026-12-23T13:40:28Z",
+  "http": 200,
+  "bytes": 2121,
+  "sha256": "ed23d6a660d48cb149fe7539aafdbce14041c4a77f6d32419c7029a162c7bbf9",
+  "summary": "24 funding rows, last 2026-09-01T23:00Z",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q34",
+  "candidate": "K34",
+  "method": "GET",
+  "url": "https://www.bitstamp.net/api/v2/markets/",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:28Z",
+  "http": 200,
+  "bytes": 107972,
+  "sha256": "6fcefa7887908fd7c7884d9e5467eb29a00839f52c605580d510d8d07b1f3c4f",
+  "summary": "278 Bitstamp markets, 24 mention perp; static market list",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q35",
+  "candidate": "K35",
+  "method": "GET",
+  "url": "https://futures.kraken.com/api/charts/v1/analytics/PF_SOLUSD/long-short-info?interval=86400&since=1788220800&to=1788393600",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:29Z",
+  "http": 200,
+  "bytes": 261,
+  "sha256": "651905c2ce17cbf908ad42ca4df2683b026555ce8555d23fb56fa44e01a51263",
+  "summary": "3 daily long-short points, keys ['errors', 'result']",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q36",
+  "candidate": "K36",
+  "method": "GET",
+  "url": "https://api.kraken.com/0/public/AssetPairs?pair=JITOSOLSOL,LSETHETH,METHETH",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:30Z",
+  "http": 200,
+  "bytes": 1403,
+  "sha256": "24eec140b427eacd5807582544a816ae1ae7578c9c3a65b3362c971db95e0801",
+  "summary": "3 LST/base spot pairs, first-tier fees: JITOSOL/SOL online: maker not listed, taker not listed; LSETH/ETH online: maker not listed, taker not listed; METH/ETH online: maker not listed, taker not listed; static fact",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q37",
+  "candidate": "K37",
+  "method": "GET",
+  "url": "https://coins.llama.fi/chart/coingecko:renzo-restaked-eth,coingecko:ethereum?start=1785542400&span=30&period=1d",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:30Z",
+  "http": 200,
+  "bytes": 3260,
+  "sha256": "2445886e271434666939d824ac27a26f1442db6965e8e4f368ca86faadfa4dfb",
+  "summary": "coingecko:renzo-restaked-eth: 30 daily points, last 2026-08-29; coingecko:ethereum: 30 daily points, last 2026-08-30",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q38",
+  "candidate": "K38",
+  "method": "POST",
+  "url": "https://api.hyperliquid.xyz/info",
+  "payload": {
+   "type": "fundingHistory",
+   "coin": "HYPE",
+   "startTime": 1788220800000,
+   "endTime": 1788307200000
+  },
+  "fetched_utc": "2026-12-23T13:40:30Z",
+  "http": 200,
+  "bytes": 2132,
+  "sha256": "845bdf8eb57dc154ea67a270d194f85672e220e86026b393cc2e12fbe07986c3",
+  "summary": "24 funding rows, last 2026-09-01T23:00Z",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q39",
+  "candidate": "K39",
+  "method": "POST",
+  "url": "https://api.hyperliquid.xyz/info",
+  "payload": {
+   "type": "spotMeta"
+  },
+  "fetched_utc": "2026-12-23T13:40:30Z",
+  "http": 200,
+  "bytes": 145932,
+  "sha256": "845f17e969a95698262016cee9fcc5999978a5c59cc37297d12e57ccf6e69250",
+  "summary": "526 spot tokens; HYPE/ETH/SOL derivatives listed: ['STHYPE', 'KHYPE', 'SOLV', 'ETHC', 'UETH', 'DHYPE', 'USOL', 'HWHYPE', 'MHYPE']; static fact",
+  "rows_before_2026_10_01_only": true
+ },
+ {
+  "probe": "Q40",
+  "candidate": "K40",
+  "method": "GET",
+  "url": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1785542400000&end_timestamp=1785628800000&resolution=3600",
+  "payload": null,
+  "fetched_utc": "2026-12-23T13:40:31Z",
+  "http": 200,
+  "bytes": 1126,
+  "sha256": "6c40bbe09c1350140fef470cfe4c08b540f2db79d66eaddd1315c4d2b36468d3",
+  "summary": "25 hourly DVOL rows, last 2026-08-02T00:00Z",
+  "rows_before_2026_10_01_only": true
+ }
+]

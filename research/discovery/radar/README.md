@@ -16,6 +16,9 @@ python scripts/radar.py scan      # about 6 min cold, 30 s from the same day's c
 python scripts/radar.py report    # writes <YYYY-MM-DD>.md from scan.json (--name for another stem)
 python scripts/radar.py history --long orderly --short extended   # served history of one venue pair, basket + power
 python scripts/radar.py announce  # about 2 min: announcements, docs hashes, alarms.json; appends to <YYYY-MM-DD>.md
+python scripts/edge_table.py      # offline: the edge-table view the machinery step reads (research/discovery/)
+python scripts/radar.py machinery # about 2 min: machinery diff, M1218 alarm, dYdX wind-downs; appends to <YYYY-MM-DD>.md
+python scripts/radar.py machinery --out /tmp/radar_dry   # dry run: every output goes to that folder
 ```
 
 ## What it scans
@@ -162,6 +165,55 @@ rows attached to a capped book (`attach_to` in population.csv: the margin yields
 `predicted` row, the posterior mean could also move by the formula change times the slope range before the gap closes
 on the effective date. Not applied: a change in how the allocator weighs books is the owner's call.
 
+## Machinery changes, redeemable discounts and dYdX wind-downs (`machinery`, RADAR2, 2026-12-23)
+Why: each edge wears out (the carry book's net halves in about 6 months), and a new instance starts when a rule of the
+market changes ([market_changelog](../../../docs/reviews/market_changelog_20261223.md)). This step turns that day's
+method into a weekly one. Code: [scripts/radar_machinery.py](../../../scripts/radar_machinery.py), mounted as
+`scripts/radar.py machinery`; known-answer tests [tests/test_radar_machinery.py](../../../tests/test_radar_machinery.py);
+review [radar_machinery](../../../docs/reviews/radar_machinery_20261223.md). The weekly job runs
+`scripts/edge_table.py` first, then this step, then the allocator. Each source fails soft; errors are listed at the end
+of the section. At most 2 requests a second per host (CHANGELOG's own fetcher keeps 1 a second), 20 s timeouts.
+
+| Step | Reads | Writes |
+|---|---|---|
+| edge view (`scripts/edge_table.py`) | `registry/methods.csv`, `rounds.csv`, `edge_map_links.csv`, `lane_families.csv`, `research/discovery/edge_candidates.csv` (offline) | `research/discovery/edge_table.csv`, `edge_rounds.csv`, `edge_table.md` |
+| `machinery` | CHANGELOG's 43 distinct source URLs (`research/discovery/changelog_20261223.csv`, via `market_changelog.get_source`; Binance pages through its CMS API); Discourse `latest.json` of governance.aave.com, research.lido.fi, dydx.forum; DefiLlama `api.llama.fi/protocols` (watched categories, TVL >= 1 M USD) and `yields.llama.fi/pools` (TVL >= 10 M USD; identity and TVL only, no APY); CoinGecko `derivatives/exchanges/list`; Kraken Futures `instruments` (perps only); `research/discovery/edge_rounds.csv`; `registry/methods.csv`; [venues.csv](venues.csv) | `machinery_state.json` (page hashes, list ids), `machinery.json` (the run), `alarms.json` key `machinery` |
+| `redeemable` (M1218) | eth_call at one block on ethereum-rpc.publicnode.com (else cloudflare-eth.com): Curve `get_dy` (ETH/stETH, stETH-ng, weETH/WETH-ng), Balancer V2 `getPoolTokens` + `queryBatchSwap` (ezETH/WETH, rsETH/WETH), rates (weETH `getRate`, Renzo `getRate`, Kelp `rsETHPrice`), Chainlink ETH/USD; Lido `wq-api.lido.fi/v2/request-time/calculate`; validatorqueue `historical_data.json` (fallback, if its last row is at most 3 days old); growthepie Ethereum median tx cost | `alarms.json` key `redeemable` |
+| `winddown` | dYdX gov REST, proposals in `PROPOSAL_STATUS_VOTING_PERIOD` (messages only; no book, no price) | `alarms.json` key `machinery.dydx_winddown` |
+| section | the three records above | "Nouvelles pistes de la semaine" at the end of `<YYYY-MM-DD>.md` (replaced on a rerun the same day) |
+
+**Diff.** A page is `baseline` (never hashed), `same`, `changed` (sha256 of its normalised text: JSON re-dumped with
+sorted keys, HTML reduced to visible text by `radar_announce.page_text`) or `error`. A failed week keeps last week's
+hash, so it never turns into a false `changed`. A list item is new when its id was not in last week's list and, when
+dated, it is dated after the previous run less one day; on the first run (no state) only items dated within 7 days
+count, so undated lists (yield pools, CoinGecko) start as a baseline.
+
+**Cell.** A changed CHANGELOG page keeps its row's own mechanism (first term, mapped one to one onto MENDELEEV's rows)
+and gets `edge_table.locate()` on the row's text; a new list item gets `edge_table.classify()` and `locate()` on its
+text. Both are MENDELEEV's rules, imported, not copied.
+
+**New instance** (`new_instance: true`) needs all three: the payer row passes at least 20% of its decided rounds in
+`edge_rounds.csv` (PARTIAL counts as a non-pass; 2026-12-23: financing 27%, design 22%, segmentation 32%, protocol cash
+flow 40%, liquidity-for-time 33%); no method in `registry/methods.csv` names the item (whole word, keys of 3+
+characters: protocol name and slug, pool project and tokens, venue name, coin; a forum topic's tickers, else its
+protocol); the owner reaches both sides (CHANGELOG's `owner_reach`; DeFi assumed reachable unless the text says KYC or
+permissioned; a venue needs `yes` in venues.csv; Kraken stock perps need the EEA check). Every other item is listed
+with the reasons it was not flagged.
+
+**Redeemable alarm.** d = 1e4 x (q x rate - 1) bp of notional, q the tokens bought with 1 ETH at the block, rate the
+redemption value in ETH (stETH 1). W: Lido's API for stETH (finalisation of a new request), 7 days for the LRTs (the
+frozen PREREG definition; d/W at 14 days, EigenLayer's minimum delay, is shown too). The level is `ALARM` when
+`lab.waitprice.entry_signal(d, W, 0.679, cost, f, 0.593, 1.5)` holds, with cost = 12 bp + 10 x the median L1 tx over a
+10,000 USD ticket and **f = 0**: the frozen rule's Hyperliquid funding is reserved, so the alarm fires only when the
+discount alone pays the Livret A hurdle. `NO_MARKET`: a Balancer pool holds under 10 of either token; `NO_QUOTE`: the
+call failed; `RESERVED`: a denylist row covers the series. Each quote passes `radar.guard()` first; the comment row at
+the end of [denylist.csv](denylist.csv) records that these series are monitored.
+
+**alarms.json keys.** `machinery` (level REVIEW when there is a new instance, else OK; pages, new instances, changed
+pages, errors, `dydx_winddown`) and `redeemable` (level ALARM or OK; inputs with block, URLs and sha256; one row per
+market). `strategies`, `schema` and `generated_utc` are left as `announce` wrote them, so `lab/allocator.py`
+`radar_caps()` reads exactly what it read before.
+
 ## Runs
 - [2026-12-22.md](2026-12-22.md): first run (RADAR unit).
 - [2026-12-22b.md](2026-12-22b.md): the six new perp DEXs, their due diligence, and the Orderly clamp-gap proposal
@@ -180,3 +232,9 @@ on the effective date. Not applied: a change in how the allocator weighs books i
   items per venue and run. The parameter reader knows interval, interest, clamp/cap_ir and cap phrases only; other
   changes are linked to their function and left for the owner to read. Bybit and Gate answer HTTP 403 from the lab's
   host.
+- `machinery`: a weekly snapshot, not M1218's three hourly checks. News pages of CHANGELOG may change for reasons
+  that are not a rule change (sidebars); the flag ignores them unless the row is uncovered, and all its rows are
+  covered or registered. The cell rules are keywords (MENDELEEV measured about 10% debatable rows). Coverage by name
+  misses a known mechanism under a new name and can over-match a short ticker. The Balancer V2 ezETH and rsETH pools
+  were empty on 2026-12-23 and Balancer's API did not answer this host, so those two assets have no executable exit
+  quote until a deeper pool is added to `MARKETS`.

@@ -22,6 +22,7 @@ Outputs (generated, never edited by hand): `research/discovery/edge_table.csv` (
     python scripts/edge_table.py            # rewrite the three generated files
     python scripts/edge_table.py --check    # exit 1 if a committed file is stale
     python scripts/edge_table.py probe      # network: free-API probes, writes docs/reviews/edge_table_20261223/probes.json
+    python scripts/edge_table.py probe2     # network: round-2 probes (MENDELEEV2), docs/reviews/edge_table_round2_20261223/probes.json
 """
 import argparse
 import csv
@@ -154,7 +155,51 @@ OVERRIDES = {
     "M557": ("forced", "dex_perp", "R516 listing phase: the young contract's one-sided flow before arbitrage capital arrives"),
     "M1100": ("classic", "cex_spot", "R800 time-series momentum on Bitstamp spot history"),
     "M581": ("forced", "dex_perp", "R570 young contracts: same listing-phase cell as R516 (M557)"),
+    # Round 2 (MENDELEEV2, 2026-12-23): the day's rounds R872/R876/R884/R885/R893/R894/R895 checked cell by cell.
+    "M1214": ("segment", "cex_perp", "R895 H-SHORT: the discount is Kraken's perp funding; 'CME' only names a short venue"),
+    "M1215": ("segment", "cex_perp", "R895 event DiD on Kraken-minus-HL funding: the money is Kraken's perp, HL is the reference"),
+    "M1216": ("segment", "cex_perp", "R895 positioning on Kraken's perp accounts: HL is the reference"),
+    "M1217": ("segment", "cex_perp", "R895 compression of Kraken's perp gap: HL is the reference"),
+    "M1213": ("forced", "lst", "R885 label: points-season-end exit is a dated one-sided flow (round 1 put K05 there); fallback fired"),
+    "M1218": ("time", "lst", "R885 alarm on redeemable discounts: the payer is the seller who will not wait (liquidity for time)"),
+    "M1220": ("time", "lst", "R885 LRT exit discount over the EigenLayer delay: liquidity for time, not protocol yield"),
+    "M1243": ("time", "lst", "R885 discount on the stated wait (term structure of waiting); 'credit' only names a risk"),
+    "M1210": ("protocol", "lst", "R872 S-A: the payer is staking issuance; 'unbond' names a cost, not the payer"),
+    "M1221": ("protocol", "lst", "R872 bonded S-A: the lockup is charged as a cost; the payer is staking issuance"),
+    "M1223": ("protocol", "dex_perp", "R872 T3: staking yield passed through to Hyperliquid funding; the money is in HL perps"),
+    "M1224": ("forced", "dex_perp", "R876 wind-down = governance delisting: positions forced out at the oracle; 'oracle' fired first"),
+    "M1225": ("forced", "dex_perp", "R876 capture rule on the forced settlement (a delisting deadline)"),
+    "M1226": ("forced", "dex_perp", "R876 funding inside the forced wind-down window, not ordinary financing"),
+    "M1245": ("forced", "dex_perp", "R876 governance wind-down convergence: a delisting deadline"),
+    "M1190": ("protocol", "cex_perp", "R893 H-STAKE: stakers' hedges on Kraken's perp funding; the money is the perp gap, not an LST"),
+    "M1191": ("protocol", "cex_perp", "R893 native-yield placebo on Kraken-minus-HL perp funding"),
+    "M1192": ("protocol", "cex_perp", "R893 within-coin staking changes on Kraken-minus-HL perp funding"),
+    "M1193": ("protocol", "cex_perp", "R893 large-short test on Kraken perp accounts"),
+    "M1194": ("protocol", "cex_perp", "R893 cross-venue placebo on CEX perp funding"),
+    "M1104": ("design", "cex_perp", "R894 H-INDEX: index-vs-flow split of Kraken's perp premium; spot is the reference G"),
+    "M1106": ("design", "cex_perp", "R894 selector on Kraken's measured index bias (a design term)"),
+    "M1107": ("design", "cex_perp", "R894 monthly index/flow split of Kraken's perp funding; 'dated' is the methodology dates"),
+    "M1198": ("protocol", "lst", "R884 S2: liquidation is S2's risk, the payer is staking yield; 'liquidat' fired first"),
+    # Round-2 rows registered from research/discovery/edge_candidates.csv keep their candidate's cell.
+    "M1260": ("segment", "cex_perp", "K25: the money is Kraken's perp gap; HL is the reference leg"),
+    "M1262": ("protocol", "dex_perp", "K26: stakers' hedges depress HL perp funding; the staking leg is not traded"),
+    "M1263": ("segment", "cex_perp", "K34: Bitstamp's perps are the CEX leg; HL is the reference"),
+    "M1264": ("protocol", "dex_perp", "K28: issuance pass-through into HL funding; 'funding' fired first"),
+    "M1265": ("protocol", "lst", "K27: staked governance tokens; 'AAVE' is a token here, not the lending market"),
+    # POINTS (2026-12-23): points programmes pay traders in future tokens (dilution); classify() reads financing/none.
+    "M1244": ("incentive", "launch", "R921 points-season base rate: the payer is future token holders through dilution"),
+    "M1303": ("incentive", "launch", "R921 T1 frame test of the points base rate"),
+    "M1304": ("incentive", "launch", "R921 equal-cost points book and the best programme's share"),
+    "M1305": ("incentive", "launch", "R921 points crowding by TGE cohort"),
 }
+# Round-level overrides: round id -> (cells, reason), for a round whose linked methods include a label that the
+# round did not test (one registry row per lane folder carries every label of the lane).
+ROUND_OVERRIDES = {
+    "R885": ("time|lst", "R885's verdict is T1-T4 on the price of waiting; the M1213 label (R889) described 3 season ends, no test"),
+    "R872": ("protocol|lst", "R872's verdict is T1 and T2, hedged staking (R884's cell); the T3 label (M1223) is descriptive"),
+}
+# The day's rounds (2026-12-23 waves 8-10): the view reports how they moved each row's and column's rate.
+DAY_ROUNDS = ("R872", "R876", "R884", "R885", "R893", "R894", "R895")
 ROUND_FINDINGS_HEAD = 8   # lines of a FINDINGS file read for a verdict word
 OUTCOME_WORD = {"PASS": "PASS", "CONFIRMED": "PASS", "FAIL": "FAIL", "NULL": "FAIL", "REVERSED": "FAIL",
                 "PARTIAL": "PARTIAL"}
@@ -175,7 +220,7 @@ BEST = [
 ]
 CAND_FIELDS = ["id", "name", "mechanism", "location", "origin", "who_pays", "why_keep_paying", "friction", "access",
                "data", "test", "size_bp_day", "test_cost", "sigma_bp", "n_planned", "deff", "novelty", "prior_art",
-               "probe", "dedupe", "unit", "registry_dup", "registered"]
+               "probe", "dedupe", "unit", "registry_dup", "registered", "round"]
 
 OUT_TABLE = ROOT / "research" / "discovery" / "edge_table.csv"
 OUT_ROUNDS = ROOT / "research" / "discovery" / "edge_rounds.csv"
@@ -320,7 +365,10 @@ def build(root=ROOT):
         head = findings_headline(root, path) if per_path[path] == 1 and path else None
         out, orule = round_outcome(r, votes.get(r["id"], ()), head)
         ms = sorted(links.get(r["id"], ()), key=lambda s: int(s[1:]))
-        if ms:
+        if r["id"] in ROUND_OVERRIDES:
+            cells = sorted(tuple(c.split("|")) for c in ROUND_OVERRIDES[r["id"]][0].split())
+            via = "override: " + ROUND_OVERRIDES[r["id"]][1]
+        elif ms:
             cells = sorted({(by_id[x]["mechanism"], by_id[x]["location"]) for x in ms})
             via = "methods " + " ".join(ms)
         else:
@@ -361,6 +409,33 @@ def fmt_rate(c):
         return k, n, "–", "–"
     lo, hi = jeffreys(k, n)
     return k, n, f"{k / n:.0%}", f"{lo:.0%}–{hi:.0%}"
+
+
+def half_rate(c):
+    """Sensitivity (round 2): a PARTIAL counts as half a pass, (PASS + PARTIAL / 2) / decided; None if none decided."""
+    n = c["PASS"] + c["FAIL"] + c["PARTIAL"]
+    return (c["PASS"] + 0.5 * c["PARTIAL"]) / n if n else None
+
+
+def fmt_pct(x):
+    return "–" if x is None else f"{x:.0%}"
+
+
+def day_delta(round_rows, key, day=DAY_ROUNDS):
+    """Per row (key='mechanism') or column (key='location'): counts without the day's rounds and with them."""
+    before = rates([r for r in round_rows if r["id"] not in day], key)
+    after = rates(round_rows, key)
+    day_rounds = defaultdict(list)
+    for r in round_rows:
+        if r["id"] in day:
+            for c in {c.split("|")[0 if key == "mechanism" else 1] for c in r["cells"].split()}:
+                day_rounds[c].append(f"{r['id']} {r['outcome']}")
+    return before, after, day_rounds
+
+
+def strict_rate(c):
+    n = c["PASS"] + c["FAIL"] + c["PARTIAL"]
+    return c["PASS"] / n if n else None
 
 
 def best_by(key):
@@ -417,25 +492,47 @@ def render(table, round_rows, cands):
          f"- Mechanism rules used: {', '.join(f'{k} {v}' for k, v in rules.most_common())}. Location rules: "
          f"{', '.join(f'{k} {v}' for k, v in lrules.most_common())}.", "",
          "## Rows: who pays", "",
-         "| Mechanism | Methods | Rounds decided | PASS | PARTIAL | FAIL | Rate | Jeffreys 95% | Best net bp/day (source) |",
-         "|---|---|---|---|---|---|---|---|---|"]
+         "| Mechanism | Methods | Rounds decided | PASS | PARTIAL | FAIL | Rate | Jeffreys 95% | Rate, PARTIAL = 1/2 "
+         "| Best net bp/day (source) |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
     mrow = Counter(t["mechanism"] for t in table)
     for k, label in MECHS.items():
         c = rr.get(k, Counter())
         kk, n, rate, ci = fmt_rate(c)
         b = bm.get(k)
         L.append(f"| {label} | {mrow[k]} | {n} | {kk} | {c['PARTIAL']} | {c['FAIL']} | {rate} | {ci} | "
+                 f"{fmt_pct(half_rate(c))} | "
                  + (f"{b[0]:+.2f}: {b[1]} (`{b[2]}`)" if b else "none measured") + " |")
     L += ["", "## Columns: where", "",
-          "| Location | Methods | Rounds decided | PASS | PARTIAL | FAIL | Rate | Jeffreys 95% | Best net bp/day |",
-          "|---|---|---|---|---|---|---|---|---|"]
+          "| Location | Methods | Rounds decided | PASS | PARTIAL | FAIL | Rate | Jeffreys 95% | Rate, PARTIAL = 1/2 "
+          "| Best net bp/day |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     mcol = Counter(t["location"] for t in table)
     for k, label in LOCS.items():
         c = cr.get(k, Counter())
         kk, n, rate, ci = fmt_rate(c)
         b = bl.get(k)
         L.append(f"| {label} | {mcol[k]} | {n} | {kk} | {c['PARTIAL']} | {c['FAIL']} | {rate} | {ci} | "
+                 f"{fmt_pct(half_rate(c))} | "
                  + (f"{b[0]:+.2f}" if b else "–") + " |")
+    for key, labels, title in (("mechanism", MECHS, "row"), ("location", LOCS, "column")):
+        before, after, day = day_delta(round_rows, key)
+        L += ["", f"## The day's rounds ({', '.join(DAY_ROUNDS)}): how they moved each {title}", "",
+              f"Before = the same table without the day's rounds; after = with them. Strict rate counts PARTIAL as a "
+              f"non-pass; the sensitivity counts it as half a pass. Only {title}s the day's rounds touch are listed.", "",
+              f"| {title.capitalize()} | Day's rounds | Before PASS/decided | Before rate | After PASS/decided | After rate "
+              "| Change (pp) | Before, PARTIAL = 1/2 | After, PARTIAL = 1/2 | Change (pp) |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
+        for k, label in labels.items():
+            if k not in day:
+                continue
+            b, a = before.get(k, Counter()), after.get(k, Counter())
+            nb, na = sum(b[o] for o in ("PASS", "PARTIAL", "FAIL")), sum(a[o] for o in ("PASS", "PARTIAL", "FAIL"))
+            sb, sa, hb, ha = strict_rate(b), strict_rate(a), half_rate(b), half_rate(a)
+            ch = "–" if sb is None else f"{100 * (sa - sb):+.1f}"
+            chh = "–" if hb is None else f"{100 * (ha - hb):+.1f}"
+            L.append(f"| {label} | {', '.join(day[k])} | {b['PASS']}/{nb} | {fmt_pct(sb)} | {a['PASS']}/{na} | "
+                     f"{fmt_pct(sa)} | {ch} | {fmt_pct(hb)} | {fmt_pct(ha)} | {chh} |")
     keys = list(LOCS)
     L += ["", "## The table", "",
           "Each cell: methods / rounds PASS of decided. `·` = empty cell (no method). Column codes: "
@@ -480,10 +577,10 @@ def render(table, round_rows, cands):
               f"score = prior x size / test cost x access; prior = mean of the row and column pass rates, each shrunk "
               f"toward the lab-wide rate {p0:.3f} with 10 pseudo-rounds; MDE = `lab.power.mde(sigma, n, deff)` at "
               "one-sided 5% and 80% power, in the unit given.", "",
-              "| Rank | Id | Candidate | Cell | Prior | Size bp/day | Cost | Access | Score | MDE (unit) | Novelty | Duplicate of | Row |",
-              "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+              "| Rank | Id | Round | Candidate | Cell | Prior | Size bp/day | Cost | Access | Score | MDE (unit) | Novelty | Duplicate of | Row |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for i, c in enumerate(sc, 1):
-            L.append(f"| {i} | {c['id']} | {c['name']} | {c['mechanism']} x {c['location']} | {c['prior']:.3f} | "
+            L.append(f"| {i} | {c['id']} | {c.get('round') or '1'} | {c['name']} | {c['mechanism']} x {c['location']} | {c['prior']:.3f} | "
                      f"{float(c['size_bp_day']):.2f} | {c['test_cost']} | {c['access']} | {c['score']:.3f} | "
                      f"{c['mde']:.2f} ({c.get('unit', 'bp/day')}) | {c['novelty']} | {c.get('registry_dup') or '–'} | "
                      f"{c.get('registered') or '–'} |")
@@ -530,6 +627,111 @@ HELD = [
     ("H06", "K10", "experiments/x_timing_v1/PREREG.md"),
     ("H07", "K24", "data/kraken_impact_20261223/fetch_log.jsonl"),
 ]
+
+
+# Round 2 (MENDELEEV2): one free-API probe per round-2 candidate. kind selects the cutoff check of the summary:
+# market rows are bounded before 2026-10-01 by the request itself; "static" bodies are contract lists or parameters.
+PROBES2 = ROOT / "docs" / "reviews" / "edge_table_round2_20261223" / "probes.json"
+PROBE2_LIST = [
+    ("Q25", "GET", "https://futures.kraken.com/derivatives/api/v3/instruments", None, "static"),
+    ("Q26", "POST", "https://api.hyperliquid.xyz/info", {"type": "fundingHistory", "coin": "ATOM", "startTime": 1788220800000, "endTime": 1788307200000}, "hl_funding"),
+    ("Q27", "GET", "https://dydx-rest.publicnode.com/cosmos/staking/v1beta1/params", None, "static"),
+    ("Q28", "GET", "https://cosmos-rest.publicnode.com/cosmos/mint/v1beta1/inflation", None, "static"),
+    ("Q29", "GET", "https://coins.llama.fi/chart/coingecko:kelp-dao-restaked-eth,coingecko:ethereum?start=1775779200&span=30&period=1d", None, "llama_chart"),
+    ("Q30", "POST", "https://api.hyperliquid.xyz/info", {"type": "meta"}, "hl_meta"),
+    ("Q31", "GET", "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-08.zip.CHECKSUM", None, "static"),
+    ("Q32", "GET", "https://governance.aave.com/t/25535.json", None, "static"),
+    ("Q33", "POST", "https://api.hyperliquid.xyz/info", {"type": "fundingHistory", "coin": "PUMP", "startTime": 1788220800000, "endTime": 1788307200000}, "hl_funding"),
+    ("Q34", "GET", "https://www.bitstamp.net/api/v2/markets/", None, "static"),
+    ("Q35", "GET", "https://futures.kraken.com/api/charts/v1/analytics/PF_SOLUSD/long-short-info?interval=86400&since=1788220800&to=1788393600", None, "kraken_analytics"),
+    ("Q36", "GET", "https://api.kraken.com/0/public/AssetPairs?pair=JITOSOLSOL,LSETHETH,METHETH", None, "kraken_pairs"),
+    ("Q37", "GET", "https://coins.llama.fi/chart/coingecko:renzo-restaked-eth,coingecko:ethereum?start=1785542400&span=30&period=1d", None, "llama_chart"),
+    ("Q38", "POST", "https://api.hyperliquid.xyz/info", {"type": "fundingHistory", "coin": "HYPE", "startTime": 1788220800000, "endTime": 1788307200000}, "hl_funding"),
+    ("Q39", "POST", "https://api.hyperliquid.xyz/info", {"type": "spotMeta"}, "hl_spotmeta"),
+    ("Q40", "GET", "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=ETH&start_timestamp=1785542400000&end_timestamp=1785628800000&resolution=3600", None, "dvol"),
+]
+
+
+def summarize2(kind, body):
+    """Cutoff-checked summary of a round-2 probe body (never prints a price dated on or after 2026-10-01)."""
+    try:
+        js = json.loads(body)
+    except Exception:
+        js = None
+    if kind == "hl_funding" and isinstance(js, list):
+        return summarize("P05", body)
+    if kind == "llama_chart" and js:
+        return summarize("P01", body)
+    if kind == "dvol" and js:
+        return summarize("P09", body)
+    if kind == "hl_meta" and js:
+        uni = js.get("universe", [])
+        dl = [u["name"] for u in uni if u.get("isDelisted")]
+        return f"{len(uni)} perps in the main-dex universe, {len(dl)} flagged isDelisted (e.g. {dl[:8]}); static fact", True
+    if kind == "hl_spotmeta" and js:
+        toks = [t.get("name", "") for t in js.get("tokens", [])]
+        lst = [t for t in toks if re.search(r"HYPE|ETH|SOL", t, I) and t not in ("HYPE", "ETH", "SOL")]
+        return f"{len(toks)} spot tokens; HYPE/ETH/SOL derivatives listed: {lst[:12]}; static fact", True
+    if kind == "kraken_pairs" and js:
+        res = js.get("result", {})
+        def tier(v, k):
+            t = v.get(k) or []
+            return f"{t[0][1]}%" if t else "not listed"
+        parts = [f"{v.get('wsname')} {v.get('status')}: maker {tier(v, 'fees_maker')}, taker {tier(v, 'fees')}"
+                 for v in res.values()]
+        return f"{len(res)} LST/base spot pairs, first-tier fees: {'; '.join(parts)}; static fact", True
+    if kind == "kraken_analytics" and js:
+        ts = js.get("timestamp") or js.get("result", {}).get("timestamp") or []
+        ok = all(int(t) * (1 if int(t) > 1e12 else 1000) < CUTOFF_MS for t in ts) if ts else None
+        return f"{len(ts)} daily long-short points, keys {sorted(js)[:6]}", ok
+    if kind == "static" and js is not None:
+        if isinstance(js, dict) and "instruments" in js:
+            ins = js["instruments"]
+            pf = [i for i in ins if str(i.get("symbol", "")).startswith("PF_")]
+            return f"{len(ins)} Kraken Futures instruments, {len(pf)} PF_ perpetuals; static contract list", True
+        if isinstance(js, dict) and "params" in js:
+            return f"chain staking params: {json.dumps(js['params'])[:150]}; static fact", True
+        if isinstance(js, dict) and "inflation" in js:
+            return f"chain mint inflation {js['inflation']}; protocol parameter, not a market row", True
+        if isinstance(js, dict) and "post_stream" in js:
+            return f"Aave governance topic '{js.get('title', '')[:80]}', created {js.get('created_at', '')[:10]}; static text", True
+        if isinstance(js, list):
+            perps = [m for m in js if "perp" in json.dumps(m).lower()]
+            return f"{len(js)} Bitstamp markets, {len(perps)} mention perp; static market list", True
+    text = body[:200].decode("utf-8", "replace") if isinstance(body, bytes) else str(body)[:200]
+    return " ".join(text.split())[:160], True
+
+
+def probe2(out=PROBES2):
+    """Round-2 probes, same record format as probe(); throttled per host, failures recorded, not raised."""
+    import urllib.request
+    rec, last_host = [], {}
+    for pid, method, url, payload, kind in PROBE2_LIST:
+        host = url.split("/")[2]
+        wait = 0.6 - (time.time() - last_host.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+        data = json.dumps(payload).encode() if payload else None
+        req = urllib.request.Request(url, data=data, method=method,
+                                     headers={"Content-Type": "application/json", "User-Agent": "edge-table-probe/2"})
+        t0 = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body, status = r.read(), r.status
+        except Exception as e:
+            body, status = str(e).encode(), getattr(e, "code", 0)
+        last_host[host] = time.time()
+        try:
+            summ, before = summarize2(kind, body) if status == 200 else (body[:160].decode("utf-8", "replace"), None)
+        except Exception as e:
+            summ, before = f"summary failed: {e}", None
+        rec.append({"probe": pid, "candidate": "K" + pid[1:], "method": method, "url": url, "payload": payload,
+                    "fetched_utc": t0, "http": status, "bytes": len(body), "sha256": hashlib.sha256(body).hexdigest(),
+                    "summary": summ, "rows_before_2026_10_01_only": before})
+        print(pid, status, len(body), summ[:140])
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    Path(out).write_text(json.dumps(rec, indent=1) + "\n", encoding="utf-8")
+    return rec
 
 
 def summarize(pid, body):
@@ -615,11 +817,14 @@ def probe(out=PROBES):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("cmd", nargs="?", default="build", choices=["build", "probe"])
+    ap.add_argument("cmd", nargs="?", default="build", choices=["build", "probe", "probe2"])
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args(argv)
     if args.cmd == "probe":
         probe()
+        return 0
+    if args.cmd == "probe2":
+        probe2()
         return 0
     table, round_rows, view = build()
     want = {OUT_TABLE: to_csv(table), OUT_ROUNDS: to_csv(round_rows), OUT_VIEW: view}

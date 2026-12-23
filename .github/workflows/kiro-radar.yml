@@ -8,7 +8,12 @@ name: Kiro radar (weekly venues, listings and funding-design monitor)
 # research/allocator/ (scripts/allocate.py run: offline, published reads and committed series only), the only
 # paths it commits. Since 2026-12-23 it also runs scripts/lane_health.py (read-only GitHub REST on this repository's
 # workflow runs, hence actions: read) and writes a lane_health key into alarms.json when a forward lane goes stale or
-# its writer keeps failing (docs/reviews/lane_health_20261223.md).
+# its writer keeps failing (docs/reviews/lane_health_20261223.md). Since 2026-12-23 (RADAR2) it also rebuilds the
+# edge-table view (scripts/edge_table.py: research/discovery/edge_table.csv, edge_rounds.csv, edge_table.md, generated
+# from the registry, offline) and runs scripts/radar.py machinery: CHANGELOG's sources and the DeFi, CoinGecko, Kraken
+# and governance lists diffed against last week, new instances flagged in MENDELEEV's table, the redeemable-asset
+# discount alarm (M1218, public RPC eth_call) and the dYdX wind-downs in their voting period; it adds the machinery and
+# redeemable keys to alarms.json, never the strategies key the allocator reads (docs/reviews/radar_machinery_20261223.md).
 on:
   schedule:
     - cron: '23 6 * * 1'
@@ -78,6 +83,23 @@ jobs:
           rc=$?
           if [ "$rc" -eq 1 ]; then echo "::warning::lane health alarm (see research/discovery/radar/alarms.json)"; exit 0; fi
           exit "$rc"
+      - name: Edge-table view (offline; the generated files only)
+        id: edge
+        if: always()
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          # Rebuilds research/discovery/edge_table.csv, edge_rounds.csv and edge_table.md from the registry, so the
+          # machinery step below reads this week's pass rates.
+          timeout 300 .venv/bin/python scripts/edge_table.py
+      - name: Machinery changes, redeemable-asset discounts and dYdX wind-downs (appends its section to the day's report)
+        id: machinery
+        if: always()
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          # Fails soft per source (errors listed in the section); writes only research/discovery/radar/.
+          timeout 600 .venv/bin/python scripts/radar.py machinery --budget 420
       - name: Bayesian allocator after the reads (offline; information, not orders)
         id: allocator
         if: always()
@@ -86,20 +108,24 @@ jobs:
           set -euo pipefail
           # Default owner checks (all pending) and no ledger: the owner's P&L never enters the repository.
           timeout 900 .venv/bin/python scripts/allocate.py run
-      - name: Commit the radar folder, R620's results and the allocator folder only
-        if: always() && (steps.radar.outcome == 'success' || steps.announce.outcome == 'success' || steps.health.outcome == 'success' || steps.lane.outcome == 'success' || steps.allocator.outcome == 'success')
+      - name: Commit the radar folder, R620's results, the allocator folder and the edge-table view only
+        if: always() && (steps.radar.outcome == 'success' || steps.announce.outcome == 'success' || steps.health.outcome == 'success' || steps.machinery.outcome == 'success' || steps.edge.outcome == 'success' || steps.lane.outcome == 'success' || steps.allocator.outcome == 'success')
         env:
           BR: ${{ github.event.repository.default_branch }}
-          RADAR_OK: ${{ steps.radar.outcome == 'success' || steps.announce.outcome == 'success' || steps.health.outcome == 'success' }}
+          RADAR_OK: ${{ steps.radar.outcome == 'success' || steps.announce.outcome == 'success' || steps.health.outcome == 'success' || steps.machinery.outcome == 'success' }}
           ALLOC_OK: ${{ steps.allocator.outcome == 'success' }}
+          EDGE_OK: ${{ steps.edge.outcome == 'success' }}
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if [ "$RADAR_OK" = "true" ]; then git add -- research/discovery/radar/; fi
           if [ "$ALLOC_OK" = "true" ]; then git add -- research/allocator/; fi
+          if [ "$EDGE_OK" = "true" ]; then
+            git add -- research/discovery/edge_table.csv research/discovery/edge_rounds.csv research/discovery/edge_table.md
+          fi
           if [ -d experiments/a_orderly_clamp_fwd/results ]; then git add -- experiments/a_orderly_clamp_fwd/results/; fi
-          if git diff --cached --quiet; then echo "no radar, R620 or allocator change"; exit 0; fi
+          if git diff --cached --quiet; then echo "no radar, R620, allocator or edge-table change"; exit 0; fi
           git commit -q -m "Kiro radar: weekly scan ${GITHUB_RUN_ID}"
           for i in 1 2 3 4 5; do
             if git pull -q --rebase --autostash origin "$BR" && git push -q origin "HEAD:$BR"; then

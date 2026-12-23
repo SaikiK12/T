@@ -1,0 +1,69 @@
+{
+ "kraken_1m_vs_tape": [
+  {
+   "symbol": "PF_SANDUSD",
+   "day": "2026-02-09",
+   "minutes_compared": 219,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.982,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-05-12",
+   "minutes_compared": 98,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.888,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-05-16",
+   "minutes_compared": 77,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.935,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-06-01",
+   "minutes_compared": 66,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.879,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-06-05",
+   "minutes_compared": 257,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.949,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-07-08",
+   "minutes_compared": 33,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.818,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-09-15",
+   "minutes_compared": 29,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.966,
+   "volume_ratio_candles_over_tape": 1.0
+  },
+  {
+   "symbol": "PF_SNXUSD",
+   "day": "2026-09-22",
+   "minutes_compared": 121,
+   "median_abs_close_diff_bp": 0.0,
+   "share_exact": 0.826,
+   "volume_ratio_candles_over_tape": 1.0
+  }
+ ],
+ "world_vs_kraken_index": {}
+}
