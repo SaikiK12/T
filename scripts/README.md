@@ -586,7 +586,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (275)
+## Tools and everything else (278)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -679,6 +679,9 @@ line is the first line of the script's own docstring.
 - [`indexgap_fetch.py`](indexgap_fetch.py): Fetch Kraken Futures charts v1 candles of the real-time index (tick type ``spot``) and the mark price at 1h for CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv), for INDEXGAP ...
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
+- [`kiro_forward_reads.py`](kiro_forward_reads.py): Forward reads of 2027 (FWDREADS, wave 12): which frozen lane read is due, its exact commands, its skip markers.
+- [`kiro_forward_rebuild.py`](kiro_forward_rebuild.py): Rebuild, at a 2027 forward read, the inputs a GitHub runner lacks (FWDREADS, wave 12; kiro-forward-reads.yml).
+- [`kiro_forward_registry.py`](kiro_forward_registry.py): Registry rows for the 2027 forward reads (FWDREADS, wave 12): prints them, never writes the registry.
 - [`kraken_impact.py`](kraken_impact.py): Market impact and capacity of the Kraken-long / Hyperliquid-short carry (M1240, M1232; descriptive, no round id).
 - [`kraken_who_pays.py`](kraken_who_pays.py): Who pays Kraken's perp longs? Positioning against funding on seen history (KRAKENWHY unit, 2026-12-22).
 - [`krakenhist_fetch.py`](krakenhist_fetch.py): Fetch Kraken Futures charts v1 1h candles of the real-time index (tick type ``spot``) and the mark price for CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv) over the ...

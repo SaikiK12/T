@@ -57,15 +57,15 @@ states. This page does not copy changing returns, observation counts or process-
 .essaim/                               3  settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
-.github/                              44  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
+.github/                              45  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                855  reading guides, rules, method dossiers, reviews and provenance
+docs/                                856  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
-  guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            12  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        138  one provenance record per data folder
   reviews/                           545  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             834  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             837  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               621  unittest suite, one module per script or lab module
+tests/                               623  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -208,6 +208,7 @@ Read by task, not the whole list.
   - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
   - [Mode d'emploi du carry Kraken + Hyperliquid (CARRY_KHL)](docs/guides/MODE_EMPLOI_CARRY.fr.md)
   - [Découverte : trouver un nouvel edge en six questions (qui paie, pourquoi, quelle règle, quel frottement, les deux côtés, la prochaine copie)](docs/guides/DECOUVERTE.fr.md)
+  - [Lectures de 2027 : quelles lectures, quand, et ce que tu verras (R877, R878, R922, R923, R924, R926)](docs/guides/LECTURES_2027.fr.md)
 
 ### 2. Venues, costs and execution
 - [Fee map and cost method, 2026-11-16](research/intake/fee_map_20261116.md):
