@@ -62,9 +62,9 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                785  reading guides, rules, method dossiers, reviews and provenance
+docs/                                786  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
-  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        118  one provenance record per data folder
   reviews/                           500  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
@@ -202,6 +202,7 @@ Read by task, not the whole list.
   - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
   - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/archive/GEMINI_BRIEF.md)
   - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
+  - [Mode d'emploi du carry Kraken + Hyperliquid (CARRY_KHL)](docs/guides/MODE_EMPLOI_CARRY.fr.md)
 
 ### 2. Venues, costs and execution
 - [Fee map and cost method, 2026-11-16](research/intake/fee_map_20261116.md):
