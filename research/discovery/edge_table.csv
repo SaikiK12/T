@@ -629,8 +629,6 @@ M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AA
 M1269,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R867
 M1270,incentive,lending,lst,keyword:emission,keyword:AAVE,,TESTED,,R867
 M1271,incentive,lst,dated,keyword:emission,keyword:staking,,TESTED,,R867
-M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,UNTESTED,,
-M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",UNTESTED,,
 M1272,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1273,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1274,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
