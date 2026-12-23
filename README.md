@@ -192,7 +192,6 @@ Read by task, not the whole list.
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
   - [Dossier: adaptive policy, a strategy that keeps learning, and how the large firms earn (DYN1)](docs/methods/adaptive_policy.md)
   - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
-- [`methods/fund_discounts.md`](docs/methods/fund_discounts.md): fund shares sold under the value of what they own (French and German property funds, trusts): who pays, what closes the gap, prices of autumn 2026.
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
