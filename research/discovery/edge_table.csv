@@ -584,16 +584,16 @@ M1196,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R884
 M1197,protocol,lst,dex_perp,keyword:staker,keyword:staker,,TESTED,,R884
 M1198,forced,lst,dex_perp,keyword:liquidat,keyword:weETH,,TESTED,,R884
 M1199,protocol,lst,cex_perp,keyword:LST,keyword:LST,,TESTED,,R884
-M1241,time,lst,dex_spot,keyword:discount capture on stET,keyword:stETH,,UNTESTED,,
+M1241,time,lst,dex_spot,keyword:discount capture on stET,keyword:stETH,,TESTED,,R885
 M1242,segment,rwa,cex_spot,keyword:EEA,keyword:xStocks,,UNTESTED,,
-M1243,credit,lst,stable,keyword:credit,keyword:stETH,,UNTESTED,,
+M1243,credit,lst,stable,keyword:credit,keyword:stETH,,TESTED,,R887
 M1244,none,launch,dex_perp,keyword:cost,keyword:TGE,,UNTESTED,,
 M1245,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,UNTESTED,,
 M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,UNTESTED,,
 M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,UNTESTED,,
 M1211,design,rwa,tradfi,keyword:oracle,keyword:xyz,,UNTESTED,,
 M1212,financing,cex_perp,,keyword:Carry,keyword:funding,,UNTESTED,,
-M1213,none,lst,,fallback,keyword:ezETH,,UNTESTED,,
+M1213,none,lst,,fallback,keyword:ezETH,,PARTIAL,,R889
 M1214,segment,dex_perp,cex_spot,keyword:Kraken's discount (no sp,keyword:HL,,UNTESTED,,
 M1188,financing,cex_perp,,keyword:funding,keyword:funding,,UNTESTED,,
 M1189,insurance,vault,,keyword:HLP,keyword:vault,,UNTESTED,,
@@ -605,3 +605,6 @@ M1104,financing,cex_spot,cex_perp,keyword:funding,keyword:spot,,TESTED,,R894
 M1105,design,cex_perp,,keyword:index composition,keyword:Kraken,,TESTED,,R894
 M1106,financing,cex_perp,,keyword:CARRY,keyword:Kraken,,UNTESTED,,R894
 M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
+M1218,protocol,lst,stable,keyword:LRT,keyword:stETH,,UNTESTED,,R886
+M1219,time,lst,dex_spot,keyword:discount series: archive,keyword:stETH,,TESTED,,R885
+M1220,protocol,lst,cex_perp,keyword:LRT,keyword:LRT,,UNTESTED,,R887

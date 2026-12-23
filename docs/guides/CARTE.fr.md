@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 96 | 9 | 6 | 13 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 101 | 9 | 6 | 18 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **390** | **16** | **49** | **141** | **74** | **110** |
+| **Total** | **395** | **16** | **49** | **146** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -142,6 +142,11 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R893 | [`x_stakehedge_v1`](../../experiments/x_stakehedge_v1) | Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers wh… | nul |
 | R884 | [`x_yieldtri_v1`](../../experiments/x_yieldtri_v1) | Gate-0 (seen data < 2026-10-01) yield triangle: S1 hedged staking (wstETH/jitoSOL long in a wallet, perp shor… | confirmé (historique) |
 | R894 | [`x_indexgap_v1`](../../experiments/x_indexgap_v1) | Index-vs-flow split of Kraken's funding discount (seen data < 2026-10-01): ln(mark/index) = ln(mark/G) - ln(i… | nul |
+| R885 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 (seen data < 2026-10-01) T1 stETH price of waiting (M1241): daily stETH discount to ETH on Lido's pred… | nul |
+| R886 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 T2 money test (M1241), descriptive (4 episode clusters, MDE80 2.8 bp/capital-day): buy stETH on Curve… | nul |
+| R887 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 T3 pooled redemption term structure (M1243): discount on stated wait over stETH, wstETH (queue W), weE… | nul |
+| R888 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 T4 sUSDe cooldown 7 d -> dynamic 1-7 d on 2026-03-13 (M1243): DiD of the sUSDe discount to convertToAs… | nul |
+| R889 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 M1213 points-season ends, description only (3 events < 10): discount 14 days before vs days 0-14 after… | nul |
 
 <a id="carry-tradfi"></a>
 
