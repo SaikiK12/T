@@ -1,0 +1,3051 @@
+{
+"folder": "data/tail_evt_20261222",
+"source": "https://futures.kraken.com/api/charts/v1 (mark 1d 2022-01-01..2026-09-30, trade 1h 2026-06-01..2026-09-30, PF_ contracts of experiments/xfund_eea_v1/symbols.csv) and https://api.hyperliquid.xyz/info (candleSnapshot 1h 2026-06-01..2026-09-30; meta maxLeverage retrieved 2026-12-22), 0.6 s between requests, 444 requests all HTTP 200; every request ends at 2026-09-30T23:59:59Z and rows >= 2026-10-01 are dropped before writing (Kraken/Hyperliquid reserved from 2026-10-01, research/discovery/radar/denylist.csv). derived/: walk-forward forecasts from data/allvenue_funding/panel_bars_daily.parquet rows < 2026-10-01",
+"script": "scripts/tail_evt_run.py",
+"recorded_utc": "2026-12-23T00:13:13Z",
+"excluded": [],
+"files": 337,
+"bytes": 89876808,
+"combined_sha256": "850ae9250caba7b22b52b224b5c6d43d0a58c2092c229536ac32d46657997898",
+"subfolders": {
+"derived": {
+"files": 6,
+"bytes": 59415492
+},
+".": {
+"files": 2,
+"bytes": 64756
+},
+"hl_1h": {
+"files": 107,
+"bytes": 13609834
+},
+"kraken_mark_1d": {
+"files": 111,
+"bytes": 5763990
+},
+"kraken_trade_1h": {
+"files": 111,
+"bytes": 11022736
+}
+},
+"hourly_coverage": {
+"hl_1h": {
+"files": 107,
+"bars": 313296,
+"files_with_holes": 0,
+"holes": 0,
+"first": 1780272000000,
+"last": 1790809200000
+},
+"kraken_trade_1h": {
+"files": 111,
+"bars": 325008,
+"files_with_holes": 0,
+"holes": 0,
+"first": 1780272000000,
+"last": 1790809200000
+}
+},
+"coverage": {
+"hl_1h": {
+"AAVE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ACE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ADA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ALGO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"APE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"APT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ARB": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ASTER": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ATOM": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"AVAX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"AXS": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BCH": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BIO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BNB": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BOME": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BRETT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"BTC": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"CAKE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"CFX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"COMP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"CRV": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"DASH": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"DOGE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"DOT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"DYDX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"EIGEN": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ENA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ENS": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ETC": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ETH": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ETHFI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"FARTCOIN": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"FET": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"FIL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"GALA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"GOAT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"GRASS": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"HBAR": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"HYPE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ICP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"IMX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"INJ": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"JTO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"JUP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"KAITO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"KAS": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"LDO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"LINK": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"LTC": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"MELANIA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"MON": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"MOODENG": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"MORPHO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"NEAR": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"NOT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ONDO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"OP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ORDI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PENDLE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PENGU": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PEOPLE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PNUT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"POL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"POPCAT": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PUMP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PYTH": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"RENDER": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"RSR": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"RUNE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SAGA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SAND": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SEI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SNX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SOL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SPX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"STRK": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"STX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SUI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SUPER": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SUSHI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"SYRUP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TAO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TIA": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TRB": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TRUMP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TRX": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"TURBO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"UNI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"USUAL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"VIRTUAL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"W": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"WIF": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"WLD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"WLFI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"XLM": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"XMR": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"XPL": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"XRP": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ZEC": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ZEN": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ZK": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"ZRO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"kBONK": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"kFLOKI": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"kNEIRO": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"kPEPE": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"kSHIB": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+}
+},
+"kraken_trade_1h": {
+"PF_AAVEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ACEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ADAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ALGOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_APEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_APTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ARBUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ASTERUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ATOMUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_AVAXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_AXSUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BCHUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BIOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BNBUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BOMEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BONKUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_BRETTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_CAKEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_CATIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_CFXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_CHILLGUYUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_COMPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_CRVUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_DASHUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_DOGEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_DOTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_DYDXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_EIGENUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ENAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ENSUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ETCUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ETHFIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ETHUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_FARTCOINUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_FETUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_FILUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_FLOKIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_GALAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_GOATUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_GRASSUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_HBARUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_HYPEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ICPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_IMXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_INJUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_JTOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_JUPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_KAITOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_KASUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_LDOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_LINKUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_LTCUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_MELANIAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_MEWUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_MONUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_MOODENGUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_MORPHOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_NEARUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_NEIROUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_NOTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ONDOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_OPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ORDIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PENDLEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PENGUUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PEOPLEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PEPEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PIXELUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PNUTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_POLUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_POPCATUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PUMPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_PYTHUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_RENDERUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_RSRUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_RUNEUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SAGAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SANDUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SEIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SHIBUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SNXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SOLUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SPXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_STRKUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_STXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SUIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SUPERUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SUSHIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_SYRUPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TAOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TIAUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TRBUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TRUMPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TRXUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_TURBOUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_UNIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_USUALUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_VIRTUALUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_WIFUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_WLDUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_WLFIUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_WUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_XBTUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_XLMUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_XMRUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_XPLUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_XRPUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ZECUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ZENUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ZKUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+},
+"PF_ZROUSD": {
+"first": 1780272000000,
+"last": 1790809200000,
+"bars": 2928,
+"holes": 0
+}
+}
+},
+"file_hashes": [
+{
+"path": "derived/forecasts_k1.parquet",
+"bytes": 38265651,
+"sha256": "ea6c0a61ead0f7915fe577b1482cd0f96144c8cc2808d5268535b6df3ef9ad12"
+},
+{
+"path": "derived/forecasts_k3.parquet",
+"bytes": 11295541,
+"sha256": "d8d773d96c73ede345c0885ad1e69f4aeca4cc315483800dd5e4981d710fd778"
+},
+{
+"path": "derived/forecasts_k7.parquet",
+"bytes": 5029050,
+"sha256": "69a88c33c8b0007b7d0b17b2aa4d864618a68d147564c5263563b64fedc1245b"
+},
+{
+"path": "derived/meta.json",
+"bytes": 2051,
+"sha256": "cccf89da476792fdbca7f42e1ad5f9416cb3f1dabadd38ca52d3b06775ca3753"
+},
+{
+"path": "derived/pooled_w.npz",
+"bytes": 4710422,
+"sha256": "72b6f6f12b6712a29f8f1486d8a80454d0a457bdcdf23a76eabf6f8209a4d59b"
+},
+{
+"path": "derived/refit_params.csv",
+"bytes": 112777,
+"sha256": "7d1dc894c7bf2a0529cc342d8a478493e94ace7ca7f9208b106040191948c2b8"
+},
+{
+"path": "fetch_log.json",
+"bytes": 47937,
+"sha256": "4d85b9bb6f24f6cb4ea56f1014ae882608080be66bdf3fdf41669c95eba3a3be"
+},
+{
+"path": "hl_1h/AAVE.parquet",
+"bytes": 115533,
+"sha256": "ec87cb7b45b730f2151f2b325247fcfce498dd2bdee9b9968de50699158cfc07"
+},
+{
+"path": "hl_1h/ACE.parquet",
+"bytes": 95126,
+"sha256": "1020cb3dd9412f2b4fd3e35e954237b1479b89244eb06d0dbf21d50abf9513ec"
+},
+{
+"path": "hl_1h/ADA.parquet",
+"bytes": 141918,
+"sha256": "4e5d9345151b568151da96ebe1893f7bee6f49caa1212c7084651bf5e9bfdb2c"
+},
+{
+"path": "hl_1h/ALGO.parquet",
+"bytes": 150179,
+"sha256": "f84a89eaa86ac627737155669a51f79afe97653959c84346d2e5f167d1a020b6"
+},
+{
+"path": "hl_1h/APE.parquet",
+"bytes": 126810,
+"sha256": "3fd534ab3f8f750aa9955a3f88db0e54cd0f375b9db5f473574c71c695218266"
+},
+{
+"path": "hl_1h/APT.parquet",
+"bytes": 103698,
+"sha256": "4a3ef17dfc5c3644e6e60e330cb3eedf83e5639e993f47302f0f09db2385b6f6"
+},
+{
+"path": "hl_1h/ARB.parquet",
+"bytes": 134029,
+"sha256": "fc6be87ff67534449ce8d36c541ec95a0f6d78c1ad33b8e75155231a19a03550"
+},
+{
+"path": "hl_1h/ASTER.parquet",
+"bytes": 142312,
+"sha256": "65bc0657fee57869d654f9a97b6f83e2e6a4c9f967aa15903d500eb47f8cfbd5"
+},
+{
+"path": "hl_1h/ATOM.parquet",
+"bytes": 117550,
+"sha256": "00b63c9b1f66b917cb9bc1a09e6e45e669eb5cc39d93951dacfceeda26dc6f27"
+},
+{
+"path": "hl_1h/AVAX.parquet",
+"bytes": 128305,
+"sha256": "9e8540d5920bef6a8b57030b70a46e41d7957b8577a8dc2633de2d68979b9fc5"
+},
+{
+"path": "hl_1h/AXS.parquet",
+"bytes": 137958,
+"sha256": "3481bdf905cff331ffc8e63c4694d8ebdf38ede5eedb17ff6c8a685cdbe65831"
+},
+{
+"path": "hl_1h/BCH.parquet",
+"bytes": 105992,
+"sha256": "179580c3c3122b25d76e3a167d45ec57ed633bb41943f58166eb8a78244c3972"
+},
+{
+"path": "hl_1h/BIO.parquet",
+"bytes": 144912,
+"sha256": "117529ae8c4f22b7438426e7a820765a36f01c5fa1f8dd48b5d41434d99bc993"
+},
+{
+"path": "hl_1h/BNB.parquet",
+"bytes": 107227,
+"sha256": "7626aeb1f52c23727068a3b67b57f66424cb241c30f8c91c1d961faa6732856f"
+},
+{
+"path": "hl_1h/BOME.parquet",
+"bytes": 83754,
+"sha256": "f4cd99bd9b361f325b36305be46adbfa425fd2cc49c822e1b56ca7a9a09b6863"
+},
+{
+"path": "hl_1h/BRETT.parquet",
+"bytes": 114464,
+"sha256": "adcc756483d36640ec67c488e9e78fcc7f00c0c1226ea8d0867319f637ee0ec3"
+},
+{
+"path": "hl_1h/BTC.parquet",
+"bytes": 117349,
+"sha256": "7ca493b4b6bdbe386e89b43c6e3e01e340e755a3b2f77383a43198bd0f98614e"
+},
+{
+"path": "hl_1h/CAKE.parquet",
+"bytes": 113253,
+"sha256": "2fb5bafacebfff06b3f696e7283e118d3bdedb3a81de6e5ddf0a62b0213beffe"
+},
+{
+"path": "hl_1h/CFX.parquet",
+"bytes": 146221,
+"sha256": "308c8f8d84728fb8b3e0ef9b323538c9f21d332f351d7360adbe9adba6b25108"
+},
+{
+"path": "hl_1h/COMP.parquet",
+"bytes": 106164,
+"sha256": "6fc1cc7c44477b76a83a3db845f2237116b1912bcd0f448a331afbc0f058e112"
+},
+{
+"path": "hl_1h/CRV.parquet",
+"bytes": 141930,
+"sha256": "bfc2f90ed5bf83ca9bef1c7ae45192800f048f2044404286a4a7a46f6a158a48"
+},
+{
+"path": "hl_1h/DASH.parquet",
+"bytes": 114875,
+"sha256": "8b6dcfb343311b412a512e2e8b2e41b29367a3d268c66b00a2f6d2f3035a540c"
+},
+{
+"path": "hl_1h/DOGE.parquet",
+"bytes": 151177,
+"sha256": "5a9bb89b8898ccc5221ebaf8c24a2a938c35426605844a5602de5f02cdb5241e"
+},
+{
+"path": "hl_1h/DOT.parquet",
+"bytes": 141718,
+"sha256": "3f773db9797093d9cdacc6526e196608f4125234741c3a2635a525173b68b862"
+},
+{
+"path": "hl_1h/DYDX.parquet",
+"bytes": 131970,
+"sha256": "4f4acf08a5c7ae8205c3d2548529edade102a97c40c5f6b580e9055e09de309b"
+},
+{
+"path": "hl_1h/EIGEN.parquet",
+"bytes": 90378,
+"sha256": "ef7f2cc8ca1c184ebb9273223f4227a94431609e27bcaee67d72dfff720378a1"
+},
+{
+"path": "hl_1h/ENA.parquet",
+"bytes": 153402,
+"sha256": "78fc78d489a0da47e64afb0b8f63d9ac8f1c7466004668277abd4ff9236d53c5"
+},
+{
+"path": "hl_1h/ENS.parquet",
+"bytes": 129131,
+"sha256": "55f908d02ea6b453acde851adcbce04a6c2db968615209d2137499c308a540f4"
+},
+{
+"path": "hl_1h/ETC.parquet",
+"bytes": 134451,
+"sha256": "1d7fb07959718c54a1ccbdce21e6017ed91b3f29c85572cbaab509310738f867"
+},
+{
+"path": "hl_1h/ETH.parquet",
+"bytes": 107041,
+"sha256": "77ecbb156e54d0aabcafe3efd11889f037b04ea8311d80e0610c44e8db44c5c0"
+},
+{
+"path": "hl_1h/ETHFI.parquet",
+"bytes": 150007,
+"sha256": "58a2e08380dca7dcbb7d984fdb4f9975ef80565f605e33dba9daa0a0de4b87bc"
+},
+{
+"path": "hl_1h/FARTCOIN.parquet",
+"bytes": 143197,
+"sha256": "cfcf4215a1748f87b60eb243b95d57e544a18dabbacfc014de171cf409648e24"
+},
+{
+"path": "hl_1h/FET.parquet",
+"bytes": 142210,
+"sha256": "edcc901451863dc37bcedead599af660965b593a75e128224330aa5994f41d00"
+},
+{
+"path": "hl_1h/FIL.parquet",
+"bytes": 148666,
+"sha256": "3b008e94361e9c9548f5a605b3e850acf632e0339e418e3e5605bcc0048fb05e"
+},
+{
+"path": "hl_1h/GALA.parquet",
+"bytes": 97055,
+"sha256": "44ec79344feb5e5c3edcfa13e3e78e38804adf5f0fc87199dd96b4ba81171fe9"
+},
+{
+"path": "hl_1h/GOAT.parquet",
+"bytes": 131351,
+"sha256": "aeabf3ee4bf11eeb211bc91b76966e09a766e7ab0c34fb837eccc3c9ca66c9b2"
+},
+{
+"path": "hl_1h/GRASS.parquet",
+"bytes": 150154,
+"sha256": "7756973a9f0afd533a6144ddf616e1051204ce9fb325df60ad98f7133c6ed607"
+},
+{
+"path": "hl_1h/HBAR.parquet",
+"bytes": 150905,
+"sha256": "57e2ba839054ed5c0ed992facf294228eaf293a6bd7e48941c4f68edc779f79e"
+},
+{
+"path": "hl_1h/HYPE.parquet",
+"bytes": 121081,
+"sha256": "a2fdc8c690942ca09cdfeb87aeaa08b4455faedb47d7e395f76057c2b8e05113"
+},
+{
+"path": "hl_1h/ICP.parquet",
+"bytes": 122002,
+"sha256": "0a7b449948ec4ba0bfd0aab7b5ccc33a0f28e317d66dc89d44ad04617d0cf4ab"
+},
+{
+"path": "hl_1h/IMX.parquet",
+"bytes": 132877,
+"sha256": "9bf553285c2652fc87ee57d16168c4df1d34066c6848d3019745e0f3f440ff5d"
+},
+{
+"path": "hl_1h/INJ.parquet",
+"bytes": 128616,
+"sha256": "9bce6f8c41f8cce9f110a0dcf0447c61adaf87831e92e7e89926db395f304e7d"
+},
+{
+"path": "hl_1h/JTO.parquet",
+"bytes": 152373,
+"sha256": "07431894f15f80d355c7bfb0eb562848fba8905015defdb13819fe88e04200e8"
+},
+{
+"path": "hl_1h/JUP.parquet",
+"bytes": 142645,
+"sha256": "3c414379d86a5b04d8c0af8f92e0f23c144129bedda1feee12c45ab43fc1eb4b"
+},
+{
+"path": "hl_1h/KAITO.parquet",
+"bytes": 150025,
+"sha256": "0e092c26b2d5ea8fabc149363d968f8a9bddc288fcc69dd165eb653693e02c3c"
+},
+{
+"path": "hl_1h/KAS.parquet",
+"bytes": 143595,
+"sha256": "2ff6590cf870fd90c515d7ad20fd91d5bc0407550b23192dd059dd5661916083"
+},
+{
+"path": "hl_1h/LDO.parquet",
+"bytes": 150274,
+"sha256": "54e7ee020e1b4ad99486c2f7eed78aa14fdbd2ec14775634725953588cecd81a"
+},
+{
+"path": "hl_1h/LINK.parquet",
+"bytes": 124756,
+"sha256": "383d49ba05580e1edbd92fa21455730641b37c3c8964eea2758ee530217f5714"
+},
+{
+"path": "hl_1h/LTC.parquet",
+"bytes": 114244,
+"sha256": "d704c5bbfedad07e640edc6e6de7acec77bca44a2eac33dd7cb88b23f204b809"
+},
+{
+"path": "hl_1h/MELANIA.parquet",
+"bytes": 121441,
+"sha256": "3e02115f8bbec1ec77875df39222eca99863ed264d804a74f6db2807f6067468"
+},
+{
+"path": "hl_1h/MON.parquet",
+"bytes": 140977,
+"sha256": "495a1da3c6397dee128d2734eecca76ab828ae43fcea1c262edbd65f76296224"
+},
+{
+"path": "hl_1h/MOODENG.parquet",
+"bytes": 146148,
+"sha256": "ff416a3ce8915c1799ff821d45184d2c0f4e0650a36f4183d3ee3a1dd077776c"
+},
+{
+"path": "hl_1h/MORPHO.parquet",
+"bytes": 122227,
+"sha256": "d07fd94f9df7baa7ea6f5457a0c976429a9bb3c211367bd3ea9235574cddc68c"
+},
+{
+"path": "hl_1h/NEAR.parquet",
+"bytes": 125143,
+"sha256": "63e4579c64d4b7184cdc8574087dbca263cf8c09723ef0d6bc4c1c995be1a5c8"
+},
+{
+"path": "hl_1h/NOT.parquet",
+"bytes": 64900,
+"sha256": "e5b36154ca5a1dc7731a5d72cbf8a06e8d839d6f28b4bcc575484cdcb16a8891"
+},
+{
+"path": "hl_1h/ONDO.parquet",
+"bytes": 145095,
+"sha256": "b383728a56fe009ee6e11de86ecd5e8b1d0d2810390aa59d5bdf39d92732bcba"
+},
+{
+"path": "hl_1h/OP.parquet",
+"bytes": 127302,
+"sha256": "df31f9de5d4c85b50c30b3f88f9a333a9164e3b874fc7d8ab50e42bc5f1c93c5"
+},
+{
+"path": "hl_1h/ORDI.parquet",
+"bytes": 127787,
+"sha256": "f8d71ae16bdf76eec167e888e7d251bf7d4ee8a8e91415048e2c4fdf0d2d314c"
+},
+{
+"path": "hl_1h/PENDLE.parquet",
+"bytes": 118629,
+"sha256": "c6077a254bd6fbd15dd2f245d583e6354c17134f289e7a4f4b1f98bbb820056c"
+},
+{
+"path": "hl_1h/PENGU.parquet",
+"bytes": 121257,
+"sha256": "cd253695cc5c7f309c2b3dd39f961a4ed5f2f2cafb31ed2248f3d5efdb3b5605"
+},
+{
+"path": "hl_1h/PEOPLE.parquet",
+"bytes": 124292,
+"sha256": "b3513038c99f9a507993d19e35a6cdd93517e255aaf512187b83babbf188deb0"
+},
+{
+"path": "hl_1h/PNUT.parquet",
+"bytes": 105363,
+"sha256": "4a7d71f4b3c154f5667d4fc392d2570713ee71c6aca9a94434fe4633e3b33ff4"
+},
+{
+"path": "hl_1h/POL.parquet",
+"bytes": 149992,
+"sha256": "7ff83586ce62ec18c3f8b8ad654fd40e036a51f5b009fd9e05184e409e60586c"
+},
+{
+"path": "hl_1h/POPCAT.parquet",
+"bytes": 148085,
+"sha256": "d5be08093b3a0ad1a36e6c08caf1303e0b271c189565270ab25d27901ed733d1"
+},
+{
+"path": "hl_1h/PUMP.parquet",
+"bytes": 120397,
+"sha256": "377e19ff44711d906eb883204659af86cc00220164cd28e91844832c463694a9"
+},
+{
+"path": "hl_1h/PYTH.parquet",
+"bytes": 151173,
+"sha256": "c1328bb15fad325ed80b8df4479cd4a251861e07579a61e1124202cfb3a4c032"
+},
+{
+"path": "hl_1h/RENDER.parquet",
+"bytes": 116791,
+"sha256": "26a4f9de25008b8ce62489efe4ce4c6e0a429b2cf823bb589fb5c24d922eaa96"
+},
+{
+"path": "hl_1h/RSR.parquet",
+"bytes": 80842,
+"sha256": "75635736db487a8011fb8dccaaf4a75fcc2683d879f905758332b10cdbae1b65"
+},
+{
+"path": "hl_1h/RUNE.parquet",
+"bytes": 146626,
+"sha256": "df1da785de8506416c593bf9f41f3f64d59996cbf998176a1cb9efb48b78a9c3"
+},
+{
+"path": "hl_1h/SAGA.parquet",
+"bytes": 89920,
+"sha256": "8ca0519cb9330789793f80630865e3cdc4050e0d7cf9254972fbfd804510ddf3"
+},
+{
+"path": "hl_1h/SAND.parquet",
+"bytes": 149351,
+"sha256": "c2dc00a5bc462e76daa7eab5874fcfbb7fcbefadf50ec3a0345eb0c34e1e8439"
+},
+{
+"path": "hl_1h/SEI.parquet",
+"bytes": 148932,
+"sha256": "63821a4f75c64bb63693cdaedffc2d2cf1a968ea322e565e729b44c73866a3a6"
+},
+{
+"path": "hl_1h/SNX.parquet",
+"bytes": 136928,
+"sha256": "8de84f1812431596c8c1066288c0e9bf3383bab61a3b8009ad9341e7125f329b"
+},
+{
+"path": "hl_1h/SOL.parquet",
+"bytes": 115477,
+"sha256": "540cd2ed4d22e47dd2a5bdeb23f8297eac206a77524ad935add070b98d23b33c"
+},
+{
+"path": "hl_1h/SPX.parquet",
+"bytes": 148362,
+"sha256": "fc9e43801c0971ef96866debda6aeb109700ccb9bcdaf736c20823640eb45616"
+},
+{
+"path": "hl_1h/STRK.parquet",
+"bytes": 107597,
+"sha256": "29f29e0cc3fdef0488f9302de0f2d036e2d40f2eb7fe09f67219a84eb311baaf"
+},
+{
+"path": "hl_1h/STX.parquet",
+"bytes": 143457,
+"sha256": "cec4f5651071fd5b44595f66ef4745cab45fb25738e7884168df494e1f5d0e12"
+},
+{
+"path": "hl_1h/SUI.parquet",
+"bytes": 147083,
+"sha256": "fe273904f3e2a3f1fd08824b04a479000f56a9d52c72cdec667f365f866236cc"
+},
+{
+"path": "hl_1h/SUPER.parquet",
+"bytes": 147796,
+"sha256": "c11d67e6c4eb4e45882e31dbc0b0ed00d6636666c8d051e0d7506ccdc7163652"
+},
+{
+"path": "hl_1h/SUSHI.parquet",
+"bytes": 140753,
+"sha256": "b214c4a7a2b17b2a5f543d5bd9aee80e7084e2ed5009efdce46eb853e1d82473"
+},
+{
+"path": "hl_1h/SYRUP.parquet",
+"bytes": 142927,
+"sha256": "dc6102161a4e43fd4753cf12cc48d3536beca35cc424f6d1c7bb8d019fbec902"
+},
+{
+"path": "hl_1h/TAO.parquet",
+"bytes": 106531,
+"sha256": "ed27c99abc04b73ac555939fc17ab9c898b77feff99781187fac9a77b4869f78"
+},
+{
+"path": "hl_1h/TIA.parquet",
+"bytes": 145433,
+"sha256": "ae36fd3d3c3b655853b76428dca5594a23d3861e4255a092bba7ea2f156320a1"
+},
+{
+"path": "hl_1h/TRB.parquet",
+"bytes": 104934,
+"sha256": "5397b485568473c9832bff1fbb33bd1a4c73a5a68d34429996014c1ee73e0d94"
+},
+{
+"path": "hl_1h/TRUMP.parquet",
+"bytes": 122383,
+"sha256": "a930a7898bb21969575fb13aed21d9b8df69d610c4c040adfabb88381464a743"
+},
+{
+"path": "hl_1h/TRX.parquet",
+"bytes": 119472,
+"sha256": "401c71aa6ce46912d3f355f07aa04cc1f1e5c5dd13c6b6c620771656694fc548"
+},
+{
+"path": "hl_1h/TURBO.parquet",
+"bytes": 72309,
+"sha256": "2899d404d48e1fea13833f4807d6eac64cba7f4670a01a9fc46d79722ede1237"
+},
+{
+"path": "hl_1h/UNI.parquet",
+"bytes": 136069,
+"sha256": "c3954e7e1726a6678676e12870ea596b3f105d9fa66c11d6fae7ead74d62c0a1"
+},
+{
+"path": "hl_1h/USUAL.parquet",
+"bytes": 82311,
+"sha256": "fbbbb05fbbe8b31fae1351c00e83fa313c73748715ebc018c68680d408978ad4"
+},
+{
+"path": "hl_1h/VIRTUAL.parquet",
+"bytes": 149174,
+"sha256": "d4f01cafcae3de4b3425547ed3514fd08f933197c3dbeebb55a95744159fa8db"
+},
+{
+"path": "hl_1h/W.parquet",
+"bytes": 79973,
+"sha256": "6e1cb4093754fdb9705aaa314570e21dbbb7a734cc497a226ee33d0f8e39cdd0"
+},
+{
+"path": "hl_1h/WIF.parquet",
+"bytes": 140371,
+"sha256": "70d9dbf8775d4dd467e8e302250ce605f54080568744ea99f9868181898cc06d"
+},
+{
+"path": "hl_1h/WLD.parquet",
+"bytes": 146832,
+"sha256": "750f57375545c7e4a36448b1b3e5152e52f4f49d8b230828eac1559c43e5f84b"
+},
+{
+"path": "hl_1h/WLFI.parquet",
+"bytes": 138285,
+"sha256": "329997d0c120080ada0c65219b9c6b8f669864da215caa9ba0f0b7c8c7112e67"
+},
+{
+"path": "hl_1h/XLM.parquet",
+"bytes": 136698,
+"sha256": "050b083be9aa937a3faed310a0cc5e30894eecea7acb508a95c9ee09f7ee84c1"
+},
+{
+"path": "hl_1h/XMR.parquet",
+"bytes": 109477,
+"sha256": "cfb8b3fed1381ee9a4679b11ba92acbbddff146a4fca31acebb3136eb3c0a399"
+},
+{
+"path": "hl_1h/XPL.parquet",
+"bytes": 152953,
+"sha256": "83cde3e3b10b19db91f5d96537ec247030e673065fbfbff65de0c5a22daa5f06"
+},
+{
+"path": "hl_1h/XRP.parquet",
+"bytes": 112356,
+"sha256": "1a86562a65911f5b2b66f58a9c040b2b7c6b00aa00332ce80481d87a73993633"
+},
+{
+"path": "hl_1h/ZEC.parquet",
+"bytes": 112801,
+"sha256": "e070b66b59a86296b9967b80e0bdb7fc3dc02924bf7690007a8065a44ba24b45"
+},
+{
+"path": "hl_1h/ZEN.parquet",
+"bytes": 127790,
+"sha256": "1b0240ec3945157a5f53be59ee8a46ab990673afbbaa2fa603d6137d78b51e53"
+},
+{
+"path": "hl_1h/ZK.parquet",
+"bytes": 132999,
+"sha256": "d1ce8d0678369ba8da13d096885abd4a882db8434304c4927ce2b0bf3be03e16"
+},
+{
+"path": "hl_1h/ZRO.parquet",
+"bytes": 139916,
+"sha256": "5d1ec157456989bb252fb0a1d57629454613f347c58cfb71fba6e9c2d35b85f0"
+},
+{
+"path": "hl_1h/kBONK.parquet",
+"bytes": 116946,
+"sha256": "5958d4599e991b04496d44f1139d41ab576671a9a7bef34eecf967d6c5d97fe5"
+},
+{
+"path": "hl_1h/kFLOKI.parquet",
+"bytes": 141898,
+"sha256": "df329d9710ab2ffea719463b08ca51011185935a43a8b99b3fb467f01af41724"
+},
+{
+"path": "hl_1h/kNEIRO.parquet",
+"bytes": 120138,
+"sha256": "9d3e9e0cefcdc29291c8c44e6722f71dd23d61ffa517f2394dcca582113ede80"
+},
+{
+"path": "hl_1h/kPEPE.parquet",
+"bytes": 105739,
+"sha256": "62eb5dd4e14f4391006633a4c1d57a84ca3b0eff81054db6b8cfb276840f05d7"
+},
+{
+"path": "hl_1h/kSHIB.parquet",
+"bytes": 108136,
+"sha256": "378fdc677cf90d0dd028b91b2c0ea549c90c4cbfa5d305c3ba490e8022661a65"
+},
+{
+"path": "hl_meta.json",
+"bytes": 16819,
+"sha256": "87fa217d6c79af2872dba38e298df8ab093be36827ac0b3573ab6d57f8c2ff94"
+},
+{
+"path": "kraken_mark_1d/PF_AAVEUSD.parquet",
+"bytes": 72093,
+"sha256": "8c65d475e7b83e5caffc67ba1041825333fcd39a99ee5f2de358e127867ed4f1"
+},
+{
+"path": "kraken_mark_1d/PF_ACEUSD.parquet",
+"bytes": 35920,
+"sha256": "9edb101a7ca1c607cb221835051e5e606d63416e6c8eb18d02e057d7f4a4b0f8"
+},
+{
+"path": "kraken_mark_1d/PF_ADAUSD.parquet",
+"bytes": 78215,
+"sha256": "6d41f41648ff3b7c88480d1864caf59ed94db830c99274024751a830911e60d4"
+},
+{
+"path": "kraken_mark_1d/PF_ALGOUSD.parquet",
+"bytes": 73450,
+"sha256": "1ce6862b02b613aba9d129e89a7fbc863d9aed2ebdd01eb3fd9cdd8706a3bd9b"
+},
+{
+"path": "kraken_mark_1d/PF_APEUSD.parquet",
+"bytes": 74376,
+"sha256": "50ac8393ab3db6c83f8b4f511e18e67d5852c38a74f93de54d975a83a8147884"
+},
+{
+"path": "kraken_mark_1d/PF_APTUSD.parquet",
+"bytes": 68763,
+"sha256": "ddda5660a4cea16b6dd077b34d9ac0a5bc48c6ba5f53cfecfd74aee6e5b67a63"
+},
+{
+"path": "kraken_mark_1d/PF_ARBUSD.parquet",
+"bytes": 61769,
+"sha256": "6f70df6cc91724f15fd6d01bf35d4c46cbbfb65dceff3d2c67383ebc3648cf1d"
+},
+{
+"path": "kraken_mark_1d/PF_ASTERUSD.parquet",
+"bytes": 20133,
+"sha256": "53bf21b78404d3b08d3683e4925447499713fb552cb95f42dd54b311755ac462"
+},
+{
+"path": "kraken_mark_1d/PF_ATOMUSD.parquet",
+"bytes": 76351,
+"sha256": "476f27ab0fa63bc6f545b10db73d00f2e23428c7e1086c7b4351e33ee6d897cf"
+},
+{
+"path": "kraken_mark_1d/PF_AVAXUSD.parquet",
+"bytes": 75117,
+"sha256": "e43a4b69399075524a4cfc3c7e707c8703383dacb1909a17e5a53f641821b19e"
+},
+{
+"path": "kraken_mark_1d/PF_AXSUSD.parquet",
+"bytes": 71662,
+"sha256": "269ca4d4f33d88535a4053594f448a39bde692942176e92f71bd8eb37e2c90bc"
+},
+{
+"path": "kraken_mark_1d/PF_BCHUSD.parquet",
+"bytes": 75208,
+"sha256": "42992f57c34a8a459f337f0e0799c21f74c137638167703750abadf1e7cb54c0"
+},
+{
+"path": "kraken_mark_1d/PF_BIOUSD.parquet",
+"bytes": 31000,
+"sha256": "f8c27606477d864b26b986a0d903ce907508c8b99470d1a3af08590b3d0f1f02"
+},
+{
+"path": "kraken_mark_1d/PF_BNBUSD.parquet",
+"bytes": 50841,
+"sha256": "7aa21a3fd6296689cfbade2d157f8c6ed1b524dacde3774421c39051b8988954"
+},
+{
+"path": "kraken_mark_1d/PF_BOMEUSD.parquet",
+"bytes": 43366,
+"sha256": "8ab0306dc847111a7a12fdb7d7ccb15315c47efb4ac50f83ac79a506ca77017c"
+},
+{
+"path": "kraken_mark_1d/PF_BONKUSD.parquet",
+"bytes": 48866,
+"sha256": "13eddc3c562b3c5ad2d205d6d7de841e9c2a23a1a2ecae4ff95f8eb4687ff846"
+},
+{
+"path": "kraken_mark_1d/PF_BRETTUSD.parquet",
+"bytes": 40908,
+"sha256": "860c252a8c1a9cb69546c0480f1515ee9e5a347965ff71ae55636cc4259cdb25"
+},
+{
+"path": "kraken_mark_1d/PF_CAKEUSD.parquet",
+"bytes": 34111,
+"sha256": "d4bd291fce4db623a738a84b5c71cff2d57a46bf9874c036060fc07ae47840e1"
+},
+{
+"path": "kraken_mark_1d/PF_CATIUSD.parquet",
+"bytes": 35642,
+"sha256": "aae6ab3c5760441160de73b336eaab6d8ce2cf67e3b17cc5c3d0601960809cdf"
+},
+{
+"path": "kraken_mark_1d/PF_CFXUSD.parquet",
+"bytes": 55550,
+"sha256": "18319032c6f80062688b782181f06797ef0209be32246963e744cb461c437029"
+},
+{
+"path": "kraken_mark_1d/PF_CHILLGUYUSD.parquet",
+"bytes": 31544,
+"sha256": "3befe0bb90b637a23ec85704d22461fb0ea21325c5dd2cc4228cc886cd591142"
+},
+{
+"path": "kraken_mark_1d/PF_COMPUSD.parquet",
+"bytes": 72473,
+"sha256": "48d90b0bc37e7ce848514594e78549e9f38b9ea16410fdcabf0fdd51363db85c"
+},
+{
+"path": "kraken_mark_1d/PF_CRVUSD.parquet",
+"bytes": 73810,
+"sha256": "bbb4e192df8a5505eb7e178bef4a7e6bed9691ad2a222722ed054d4da1d514da"
+},
+{
+"path": "kraken_mark_1d/PF_DASHUSD.parquet",
+"bytes": 71014,
+"sha256": "3a7cdb7fc832222d073c65fd50e1009c71558f6e0a23b8bee55f9aa9ae962520"
+},
+{
+"path": "kraken_mark_1d/PF_DOGEUSD.parquet",
+"bytes": 74195,
+"sha256": "ebbe6d0182bd67f0b6dceb7802bd99b4f783d326c16e3ce9de7858b64442a650"
+},
+{
+"path": "kraken_mark_1d/PF_DOTUSD.parquet",
+"bytes": 76522,
+"sha256": "3d422b7a840cc79fdf61c04823c8b768235066e7bdb811e587bc449a1d0de999"
+},
+{
+"path": "kraken_mark_1d/PF_DYDXUSD.parquet",
+"bytes": 70548,
+"sha256": "b96cda1c9c49f274b08fbc9b31c5fb216800cc7398e31dcd5dd3dcef544de842"
+},
+{
+"path": "kraken_mark_1d/PF_EIGENUSD.parquet",
+"bytes": 35920,
+"sha256": "a4dce23e965b935e68caab87b33b13f2ff34a8e0c767e545e73637db4d4eab4d"
+},
+{
+"path": "kraken_mark_1d/PF_ENAUSD.parquet",
+"bytes": 43366,
+"sha256": "0c42ad64504f115c99bb54d1313aa769456142bc5107bead204d5ff5f95aa9da"
+},
+{
+"path": "kraken_mark_1d/PF_ENSUSD.parquet",
+"bytes": 69538,
+"sha256": "cd5cca8a99a91783a5a439f6f7aaf38858f981970006fdcbf88febb101fa9887"
+},
+{
+"path": "kraken_mark_1d/PF_ETCUSD.parquet",
+"bytes": 71728,
+"sha256": "a0a6e3e89060a0c38ba2cd5ba5212f392e44e870578ce9513c8bf68c06e842b8"
+},
+{
+"path": "kraken_mark_1d/PF_ETHFIUSD.parquet",
+"bytes": 42696,
+"sha256": "162c36986ae5b9061fec5fa1e6a23c19c50e4b5f35fb329ed41d51ed63806927"
+},
+{
+"path": "kraken_mark_1d/PF_ETHUSD.parquet",
+"bytes": 74751,
+"sha256": "1c839c907dee21f1f960b87b12db4a61f7459a77f82f3680d4463acda38d7418"
+},
+{
+"path": "kraken_mark_1d/PF_FARTCOINUSD.parquet",
+"bytes": 31354,
+"sha256": "36e5fd56a1b5465f3531ef2199d3952082367be87da384ea965860c077909d5c"
+},
+{
+"path": "kraken_mark_1d/PF_FETUSD.parquet",
+"bytes": 55333,
+"sha256": "1332ea992ee4b4cb4d3eef1a773c7511db4789cf56576ff12abad218ff2f4641"
+},
+{
+"path": "kraken_mark_1d/PF_FILUSD.parquet",
+"bytes": 76419,
+"sha256": "ba7e7dd4401b39c0ac01d73e4a0376fac458c3e325148e10a102e9ae2319d08f"
+},
+{
+"path": "kraken_mark_1d/PF_FLOKIUSD.parquet",
+"bytes": 42409,
+"sha256": "0a73a12bf073f9c09de9d1754ca833f78ac48050993a6737d5ac9b598dcf02b8"
+},
+{
+"path": "kraken_mark_1d/PF_GALAUSD.parquet",
+"bytes": 72160,
+"sha256": "519f6af39e5025271cca6da0499ef832af976d6ef473f66624cb2cf62ef775ba"
+},
+{
+"path": "kraken_mark_1d/PF_GOATUSD.parquet",
+"bytes": 35250,
+"sha256": "4578120cc36d4e6308e5538ca4a863a80a659d6596617b8d443547babe28b3d5"
+},
+{
+"path": "kraken_mark_1d/PF_GRASSUSD.parquet",
+"bytes": 34301,
+"sha256": "7fa3f24f634fd0692c985e03f402645d7cdf5797b8c973e443a23425663b0062"
+},
+{
+"path": "kraken_mark_1d/PF_HBARUSD.parquet",
+"bytes": 40600,
+"sha256": "13b6c48398821a20e413db746cdf07260d18d8841ec90a164be2f5e594d7be60"
+},
+{
+"path": "kraken_mark_1d/PF_HYPEUSD.parquet",
+"bytes": 31152,
+"sha256": "1b162cde1e52fef7c8bb8ca618a9081c30888392e3b946fc28465bb5a228caa7"
+},
+{
+"path": "kraken_mark_1d/PF_ICPUSD.parquet",
+"bytes": 70042,
+"sha256": "5bab8d9b00912b740da4a19d975a70acfaa96b4310d524a2468c0e0fa329cd98"
+},
+{
+"path": "kraken_mark_1d/PF_IMXUSD.parquet",
+"bytes": 69086,
+"sha256": "4a28ed9903fe7775538cb539e2dfe1387f7d3a1f6ec82f5ac637482ed9dab7c7"
+},
+{
+"path": "kraken_mark_1d/PF_INJUSD.parquet",
+"bytes": 61220,
+"sha256": "8dcd38e4efa0cdedd6b147bef0c84988e6559273a6c2733cab7c711beb66e01c"
+},
+{
+"path": "kraken_mark_1d/PF_JTOUSD.parquet",
+"bytes": 48874,
+"sha256": "30b8e9e661cc5fdf23ed103c8c99256b4089d3e1024027f4642ccafed872d384"
+},
+{
+"path": "kraken_mark_1d/PF_JUPUSD.parquet",
+"bytes": 47022,
+"sha256": "33dd1533d90baea7fc6fb8347ed035df0d80218f909d6d0c1df1eb541d8c12c1"
+},
+{
+"path": "kraken_mark_1d/PF_KAITOUSD.parquet",
+"bytes": 29153,
+"sha256": "c63170bc243a09af3cb2ef01a191c0a21b6ece332f76ec659d9413d39439f25f"
+},
+{
+"path": "kraken_mark_1d/PF_KASUSD.parquet",
+"bytes": 48047,
+"sha256": "723f5cc453ede7ab5ec283bc5933a0a30833c5981a8037b5a4a630eafd1cd499"
+},
+{
+"path": "kraken_mark_1d/PF_LDOUSD.parquet",
+"bytes": 62450,
+"sha256": "3760d3cc1d487a35db1535bb113ec02d709dfe82ee2ada5b61fa41ff89687738"
+},
+{
+"path": "kraken_mark_1d/PF_LINKUSD.parquet",
+"bytes": 76377,
+"sha256": "b356aee943c0d9c6e92186038f00b1bd693e5242716bf827ec5c1e2765e50429"
+},
+{
+"path": "kraken_mark_1d/PF_LTCUSD.parquet",
+"bytes": 75046,
+"sha256": "79d938252b46c5a4c684739e372a10e49d20c26da23e1d08a0486106372addd1"
+},
+{
+"path": "kraken_mark_1d/PF_MELANIAUSD.parquet",
+"bytes": 31350,
+"sha256": "39361a7352b14918cbf4f2d72b2ca35f606e2e10695edefe625b21f1722642e8"
+},
+{
+"path": "kraken_mark_1d/PF_MEWUSD.parquet",
+"bytes": 40916,
+"sha256": "33343461ea422a6983447ea28f6407954544a73da1d6031cf656b649c703d53a"
+},
+{
+"path": "kraken_mark_1d/PF_MONUSD.parquet",
+"bytes": 16274,
+"sha256": "18634a38741ef0b4a74731f77834682432a015238e4d0d832d992e9656d861fa"
+},
+{
+"path": "kraken_mark_1d/PF_MOODENGUSD.parquet",
+"bytes": 34934,
+"sha256": "6533c878cf36ce01bb6ee173c6209554696293bf0ef07362c8c891da154c9999"
+},
+{
+"path": "kraken_mark_1d/PF_MORPHOUSD.parquet",
+"bytes": 33795,
+"sha256": "98cf9943e6dbaf66b4ec232a86901cf542282b18f468a0b5af20bfd289e876ec"
+},
+{
+"path": "kraken_mark_1d/PF_NEARUSD.parquet",
+"bytes": 74477,
+"sha256": "dfee624c040e9abc18946c29423ffed1138e6d6ba3051792a03fabaa51bd4c14"
+},
+{
+"path": "kraken_mark_1d/PF_NEIROUSD.parquet",
+"bytes": 35880,
+"sha256": "503ce1debdf28ccc24fd2537d7137ba34fb3a4621d8dba041ee0d8cee23c2722"
+},
+{
+"path": "kraken_mark_1d/PF_NOTUSD.parquet",
+"bytes": 39968,
+"sha256": "174fe39e3c743a0aa1fe87a7300ca33108c1dbb16d737c4f29792a2c4fe3ad8a"
+},
+{
+"path": "kraken_mark_1d/PF_ONDOUSD.parquet",
+"bytes": 43911,
+"sha256": "fe120205c8899f1ad9cfeb5e9b535d9b42e511c0b677e72da6bc029484433a38"
+},
+{
+"path": "kraken_mark_1d/PF_OPUSD.parquet",
+"bytes": 74739,
+"sha256": "9ddfe992bc271e061845828019f4b4a47f5d6cc47e7551d938fb04f9f2bfbb80"
+},
+{
+"path": "kraken_mark_1d/PF_ORDIUSD.parquet",
+"bytes": 47376,
+"sha256": "773f5a73b65b52d7eb969ca14a7a62a731c13f0f6fabed48b2a09ffc1f4c61de"
+},
+{
+"path": "kraken_mark_1d/PF_PENDLEUSD.parquet",
+"bytes": 41777,
+"sha256": "6deb99b9979301f7d68236b24cac9fd2336e03a2762befae265419b00b3b351a"
+},
+{
+"path": "kraken_mark_1d/PF_PENGUUSD.parquet",
+"bytes": 32733,
+"sha256": "0043cb9b9e72cd7ae74a24b5972562b9abf70a9efb272fcb23b060410819d5c2"
+},
+{
+"path": "kraken_mark_1d/PF_PEOPLEUSD.parquet",
+"bytes": 41232,
+"sha256": "d81cd37540ec6f1cbd269edd37bf9715ae25f151cc3aeb2e4aad2bbdee1b2bc7"
+},
+{
+"path": "kraken_mark_1d/PF_PEPEUSD.parquet",
+"bytes": 58981,
+"sha256": "1cf52d141fef427292ca12c601614c5b9f94e2404ee6463bab026b32af0c205b"
+},
+{
+"path": "kraken_mark_1d/PF_PIXELUSD.parquet",
+"bytes": 41271,
+"sha256": "4a159640690fb061630353f174cbd9728543a45749cb29d13028c0075537c716"
+},
+{
+"path": "kraken_mark_1d/PF_PNUTUSD.parquet",
+"bytes": 33787,
+"sha256": "a4fbb302f5fdd4e71df61d92f80384a4c1352047e3fa9fad344fa1e60c93d228"
+},
+{
+"path": "kraken_mark_1d/PF_POLUSD.parquet",
+"bytes": 36780,
+"sha256": "701701ee0e41806086c251787f4f70c30600f6e28411cb40a5555d100afe92ee"
+},
+{
+"path": "kraken_mark_1d/PF_POPCATUSD.parquet",
+"bytes": 40916,
+"sha256": "eb21e723525424dab8741a0a4fdb2054b6ef02d0eaae2427bf4a1701a383d8ce"
+},
+{
+"path": "kraken_mark_1d/PF_PUMPUSD.parquet",
+"bytes": 23313,
+"sha256": "09adb65fd0479eb871945c31b105c2558b4c9d235b56c98591abaa0050817c23"
+},
+{
+"path": "kraken_mark_1d/PF_PYTHUSD.parquet",
+"bytes": 50519,
+"sha256": "f4a35726c5465aee1fed8aed922e28605399ae52cdc992319eab714a18b88e08"
+},
+{
+"path": "kraken_mark_1d/PF_RENDERUSD.parquet",
+"bytes": 39069,
+"sha256": "aa50a313365f5c579a31978ed220d3be173b079d02ace7a05815cc84b68cd07c"
+},
+{
+"path": "kraken_mark_1d/PF_RSRUSD.parquet",
+"bytes": 36502,
+"sha256": "2abf4868c20e48a8cd5636d3d0a084aff1760b1e332866f1a1c0f463e0327ac3"
+},
+{
+"path": "kraken_mark_1d/PF_RUNEUSD.parquet",
+"bytes": 70608,
+"sha256": "1a19803220473474cefd00a3ef1cf309acf7b294f00190644882b3e86f0a321a"
+},
+{
+"path": "kraken_mark_1d/PF_SAGAUSD.parquet",
+"bytes": 43865,
+"sha256": "e6c5e4450830e3a4f2bf74312ebdbb53093f6abdf3b3d8f996730f018269e1da"
+},
+{
+"path": "kraken_mark_1d/PF_SANDUSD.parquet",
+"bytes": 73088,
+"sha256": "4699ec9cd4e8a4fe6c0c0fb1c3c5f836e17ae62e06700be0b2bbe6776b9f8d9c"
+},
+{
+"path": "kraken_mark_1d/PF_SEIUSD.parquet",
+"bytes": 48268,
+"sha256": "a3227a56196c437132a1f615d8f21c58cd6e919bb987a8a2640fc6df519ae891"
+},
+{
+"path": "kraken_mark_1d/PF_SHIBUSD.parquet",
+"bytes": 58736,
+"sha256": "74db4219280200912d5fc40bc24ddc444d01f8ecaa5a6509ed51cbb79ab5f6b2"
+},
+{
+"path": "kraken_mark_1d/PF_SNXUSD.parquet",
+"bytes": 73453,
+"sha256": "ed31b6d6e745e01d6a037cdca3750e75a222922de1746e8c03bca98dcb2d9eb7"
+},
+{
+"path": "kraken_mark_1d/PF_SOLUSD.parquet",
+"bytes": 75150,
+"sha256": "bb05802f824e6b66ebe24ae1b088e25d6b6b7920f21fa6a770c22eac4bf56d6b"
+},
+{
+"path": "kraken_mark_1d/PF_SPXUSD.parquet",
+"bytes": 32771,
+"sha256": "3996b127cce725edeb05ecbc4f4a1dad0df9bbe2a6c8b60900b5c4f0627f31c2"
+},
+{
+"path": "kraken_mark_1d/PF_STRKUSD.parquet",
+"bytes": 46162,
+"sha256": "d72035ce0c5152a487f910b69163f2f2055d5dcdd0cd042ddf8fc8cb3702d89e"
+},
+{
+"path": "kraken_mark_1d/PF_STXUSD.parquet",
+"bytes": 61503,
+"sha256": "b3e46dc815f4c38649bef49e9f196771683c92c7ccc1aad57d34e28d82541e74"
+},
+{
+"path": "kraken_mark_1d/PF_SUIUSD.parquet",
+"bytes": 59936,
+"sha256": "9bbabaf0f123262b579f861c6d5108dfbe44dd5453669b730ae82450cc53f402"
+},
+{
+"path": "kraken_mark_1d/PF_SUPERUSD.parquet",
+"bytes": 43328,
+"sha256": "2d5ea1125ff131c6d5a464a85713e04a9e22432b8ab9d9553af5fad845ad34e8"
+},
+{
+"path": "kraken_mark_1d/PF_SUSHIUSD.parquet",
+"bytes": 70921,
+"sha256": "745975df75112c574225bc6cccd8aef2cc12b2a134af8a3a101abab3512c8030"
+},
+{
+"path": "kraken_mark_1d/PF_SYRUPUSD.parquet",
+"bytes": 25743,
+"sha256": "26ef7a85aa7a4170f9771850d82ccb773693377b901493b7c4b7f8e1c6cbff08"
+},
+{
+"path": "kraken_mark_1d/PF_TAOUSD.parquet",
+"bytes": 40524,
+"sha256": "a410872b6ebdd10ca0b13523b19aff75656e839544b25ded8da6543873068370"
+},
+{
+"path": "kraken_mark_1d/PF_TIAUSD.parquet",
+"bytes": 50519,
+"sha256": "861b03c21550fcb6bc5efa78233697b254fed745c0b553b5de596c319bac7639"
+},
+{
+"path": "kraken_mark_1d/PF_TRBUSD.parquet",
+"bytes": 40840,
+"sha256": "c8fa60f122052fb7c58bdb9888dce33d2c6fc49dcf2680ec2d8f8bbc827b2469"
+},
+{
+"path": "kraken_mark_1d/PF_TRUMPUSD.parquet",
+"bytes": 31427,
+"sha256": "69c6ae771eea45ee5d80548bd055b35b5aea724585803113180684abbcc8cf39"
+},
+{
+"path": "kraken_mark_1d/PF_TRXUSD.parquet",
+"bytes": 74187,
+"sha256": "47f05db4db9fee704b52f5b83553909da4908b5d6cec79e5ee000c01b1a8e0f5"
+},
+{
+"path": "kraken_mark_1d/PF_TURBOUSD.parquet",
+"bytes": 41461,
+"sha256": "cda6638bee62c9c857df348889d709fd5c32bf94bceed859d1526fd662cf9cfa"
+},
+{
+"path": "kraken_mark_1d/PF_UNIUSD.parquet",
+"bytes": 76362,
+"sha256": "296f5324bb9084e60bcb859ee2b75c65f430a9af26f569cf72e27b92cf77ee5f"
+},
+{
+"path": "kraken_mark_1d/PF_USUALUSD.parquet",
+"bytes": 31544,
+"sha256": "7e92e9c91588680bbfdfb8fae467d08c06ea75639e2f7c1c3c0f619e26a55624"
+},
+{
+"path": "kraken_mark_1d/PF_VIRTUALUSD.parquet",
+"bytes": 31354,
+"sha256": "c593feba88bc5c82340c72023b9e442b069ebe7c95a0a3c69f24c3ef077d707b"
+},
+{
+"path": "kraken_mark_1d/PF_WIFUSD.parquet",
+"bytes": 47452,
+"sha256": "c5eaa77df39eb37c9beccc34028a15a9e3c9ed79f3c383f108624a0eca418021"
+},
+{
+"path": "kraken_mark_1d/PF_WLDUSD.parquet",
+"bytes": 55871,
+"sha256": "d7009465788fa6150ca26a723889edd44244be758a73a7996ddc67c0f833e102"
+},
+{
+"path": "kraken_mark_1d/PF_WLFIUSD.parquet",
+"bytes": 21180,
+"sha256": "1bcfe25d9233cd929796b9b06e7d9a2d0c55c8ecf2570ee009eb2fdefb43729e"
+},
+{
+"path": "kraken_mark_1d/PF_WUSD.parquet",
+"bytes": 44067,
+"sha256": "6a72db8d3961c7f4329a28f88096f941c0d309fed774ceadfb094b5fcf8f8090"
+},
+{
+"path": "kraken_mark_1d/PF_XBTUSD.parquet",
+"bytes": 75147,
+"sha256": "a1a69ef1f4c669c4fd836ae012369044bc9a81c16f4b4bde2664f315e0e5fc39"
+},
+{
+"path": "kraken_mark_1d/PF_XLMUSD.parquet",
+"bytes": 73437,
+"sha256": "20ac7f97d6d911e363c67ef676c43debcba349156e886c9c2555eb728428695c"
+},
+{
+"path": "kraken_mark_1d/PF_XMRUSD.parquet",
+"bytes": 75195,
+"sha256": "6b51621f0df0beded9fbb34c3bb5b69b4c23b24b83f0b3b41a119ef4aac28f65"
+},
+{
+"path": "kraken_mark_1d/PF_XPLUSD.parquet",
+"bytes": 20095,
+"sha256": "7a77837d52f1fef19dbc551c932b1d59f94bf69a332028591e1a0b151c823324"
+},
+{
+"path": "kraken_mark_1d/PF_XRPUSD.parquet",
+"bytes": 78181,
+"sha256": "f888ad143ad1bf775b1928143ea52473bbc7fe0ab615f0cb24f29c8e17c1afef"
+},
+{
+"path": "kraken_mark_1d/PF_ZECUSD.parquet",
+"bytes": 70276,
+"sha256": "834841480cc5b979ebcb804d2fe40150d41837bd6eb22701d89ad2571702ba59"
+},
+{
+"path": "kraken_mark_1d/PF_ZENUSD.parquet",
+"bytes": 33403,
+"sha256": "2fd39cff35bd8e731731afdd88e4c7dbf224ea61e029220ac4cafcec77cfd3cc"
+},
+{
+"path": "kraken_mark_1d/PF_ZKUSD.parquet",
+"bytes": 38943,
+"sha256": "9626e58fbef9c3d465c078ba87fc6dbf9ecffe947126eee500a932d5fb368799"
+},
+{
+"path": "kraken_mark_1d/PF_ZROUSD.parquet",
+"bytes": 40752,
+"sha256": "fcb5eb1af10ba353c831635d91ac8f3a88a74741b677fb76471b7e8ce5431128"
+},
+{
+"path": "kraken_trade_1h/PF_AAVEUSD.parquet",
+"bytes": 101113,
+"sha256": "c2dec09c5aa84f9ca40d08e72a776785bf62ecfabd27935468a49cf487b29846"
+},
+{
+"path": "kraken_trade_1h/PF_ACEUSD.parquet",
+"bytes": 115287,
+"sha256": "d34e91c600b74ee2c9d73b4a46c279c967619a48327bac65de9698aa32605fd0"
+},
+{
+"path": "kraken_trade_1h/PF_ADAUSD.parquet",
+"bytes": 140875,
+"sha256": "03a40803ce41bd5f732af866da4dc53d518f66e6e031122752fa34601ca10b9b"
+},
+{
+"path": "kraken_trade_1h/PF_ALGOUSD.parquet",
+"bytes": 118058,
+"sha256": "f1cee2cd3276e81c8bcc62bae9357afe0473fadbaab0508e8e57c95e627b6278"
+},
+{
+"path": "kraken_trade_1h/PF_APEUSD.parquet",
+"bytes": 71998,
+"sha256": "a2ffc1374cc1515481577de85267cdc9b3ef5000d60ecda3bb252f8a84b557b4"
+},
+{
+"path": "kraken_trade_1h/PF_APTUSD.parquet",
+"bytes": 103761,
+"sha256": "ca237f17cd55dafcda94c2cd93dc6d227fe6e4f32f4059a8fa31240a3864d3c6"
+},
+{
+"path": "kraken_trade_1h/PF_ARBUSD.parquet",
+"bytes": 127798,
+"sha256": "3c076dedf866d9bb75219b96f75f6ecd7701b242172621ea7adf0747bb75eb60"
+},
+{
+"path": "kraken_trade_1h/PF_ASTERUSD.parquet",
+"bytes": 85644,
+"sha256": "72f0b8694f0c8a2b7f2c64a4898b46f6a9a18f1f4f9dbf993c73767edf37cc21"
+},
+{
+"path": "kraken_trade_1h/PF_ATOMUSD.parquet",
+"bytes": 73641,
+"sha256": "f6ed2e0e8f7fbdd6f3c9b21f5f152143b2483a6972ed8740a5a28cf28dae4320"
+},
+{
+"path": "kraken_trade_1h/PF_AVAXUSD.parquet",
+"bytes": 94313,
+"sha256": "c556196a22eff54625942f1b55dad0902c8f75ba0c2c653dee0c3cbf46c31bb7"
+},
+{
+"path": "kraken_trade_1h/PF_AXSUSD.parquet",
+"bytes": 103460,
+"sha256": "2faa887fd1495e76d4136dc17ebb6106c9d7caa81a555fe647f4ebe7bc0df516"
+},
+{
+"path": "kraken_trade_1h/PF_BCHUSD.parquet",
+"bytes": 104537,
+"sha256": "e6e1ee258b31a13a04a916288a4bfb285537ecd6d7bdf789a4828429d7893ce4"
+},
+{
+"path": "kraken_trade_1h/PF_BIOUSD.parquet",
+"bytes": 74430,
+"sha256": "70872739a2a17fffdc26369d4e5e3f50f7bb5e0f2cf45e906243ff2e67f3b600"
+},
+{
+"path": "kraken_trade_1h/PF_BNBUSD.parquet",
+"bytes": 104267,
+"sha256": "82181f9e068344e038acb8d442abac4b93c2124bb9918a67438ede3b331e89f0"
+},
+{
+"path": "kraken_trade_1h/PF_BOMEUSD.parquet",
+"bytes": 122317,
+"sha256": "546eb10e4d512cbdbc3f19dde731374b19b56ba267ebf9271b98e3bc2e34d127"
+},
+{
+"path": "kraken_trade_1h/PF_BONKUSD.parquet",
+"bytes": 112085,
+"sha256": "63de6fc1ab1b0ddbd5e5522bd598d6665a9d196102f4659581b911d8dc305264"
+},
+{
+"path": "kraken_trade_1h/PF_BRETTUSD.parquet",
+"bytes": 95472,
+"sha256": "56ef0f6506926962a89b0e174d00217e9032f640ddaba7750afde3cf977c3280"
+},
+{
+"path": "kraken_trade_1h/PF_CAKEUSD.parquet",
+"bytes": 79395,
+"sha256": "bf885f253c2006cd33c341a481c47c455377d4c0c86344cc8bb493189620094e"
+},
+{
+"path": "kraken_trade_1h/PF_CATIUSD.parquet",
+"bytes": 83637,
+"sha256": "88e78fd31a844cec61bcbcdb7a984ad937068f0fa9018f03c311d9077a8640ff"
+},
+{
+"path": "kraken_trade_1h/PF_CFXUSD.parquet",
+"bytes": 80679,
+"sha256": "332d2a94a6e131431239d76593945325394347042cd742fd554b4b6298a5c0b9"
+},
+{
+"path": "kraken_trade_1h/PF_CHILLGUYUSD.parquet",
+"bytes": 84859,
+"sha256": "22786478bf516555b1afd21bb022f8820f7e534e46be69b17180e8e36e5746d2"
+},
+{
+"path": "kraken_trade_1h/PF_COMPUSD.parquet",
+"bytes": 93059,
+"sha256": "26413254df4437ea0e4553c37193017e6ed69cf7a3b4e52fe4c2e719efd97bae"
+},
+{
+"path": "kraken_trade_1h/PF_CRVUSD.parquet",
+"bytes": 93627,
+"sha256": "56212f8c686c13afe1f887dac5c247f7a5426e3f69f5f0340e3bc03c64d14ca3"
+},
+{
+"path": "kraken_trade_1h/PF_DASHUSD.parquet",
+"bytes": 108377,
+"sha256": "839669a3eca8ef418fa60cb952607f21de4fa00f8aa1c9056de159bf4da0d64c"
+},
+{
+"path": "kraken_trade_1h/PF_DOGEUSD.parquet",
+"bytes": 145009,
+"sha256": "4e7d2f25c6622b4b61e2729c42da660c67c4e9cc05ee06563977805901e53a91"
+},
+{
+"path": "kraken_trade_1h/PF_DOTUSD.parquet",
+"bytes": 106941,
+"sha256": "c99b565afbef6bacf706a0d9a401a184f984c5f56d178f443152f0fe7c454cd1"
+},
+{
+"path": "kraken_trade_1h/PF_DYDXUSD.parquet",
+"bytes": 102940,
+"sha256": "7b12b47a0fde7f48e699cb56ccd26fc1d75fa787e15750f80ef083c19bd97ac3"
+},
+{
+"path": "kraken_trade_1h/PF_EIGENUSD.parquet",
+"bytes": 85397,
+"sha256": "b0846c76a7ee94feb2547c5801994017cb4a93860d1d3d9ed3795eb131a2eb20"
+},
+{
+"path": "kraken_trade_1h/PF_ENAUSD.parquet",
+"bytes": 133610,
+"sha256": "0b51a9cfb07894005a0a52f1265a816c04d071ed36c75b11ead9d39bfd3ebda8"
+},
+{
+"path": "kraken_trade_1h/PF_ENSUSD.parquet",
+"bytes": 85691,
+"sha256": "dd67a93dd999f825df5c84947b524ea427cf822752af4b2c1b5fbf37042e49ce"
+},
+{
+"path": "kraken_trade_1h/PF_ETCUSD.parquet",
+"bytes": 90222,
+"sha256": "6fc4145efa6184e25bf426bc5636c54ded27e2bb4d864a15970d7796efdb44c7"
+},
+{
+"path": "kraken_trade_1h/PF_ETHFIUSD.parquet",
+"bytes": 98136,
+"sha256": "42f6b8c9688c4ee5bcba4b52f041e0171cfd57a7728f53595be29db6d17b7c56"
+},
+{
+"path": "kraken_trade_1h/PF_ETHUSD.parquet",
+"bytes": 102531,
+"sha256": "f983d0d64ae5f2bd5ee98cde9c063d0326aeda3404ce93b7e8e7640eee327cca"
+},
+{
+"path": "kraken_trade_1h/PF_FARTCOINUSD.parquet",
+"bytes": 84873,
+"sha256": "d30692272be70eabf5f4c72864c93e9bb89f29b893f1838b7bd0fc67a57ee023"
+},
+{
+"path": "kraken_trade_1h/PF_FETUSD.parquet",
+"bytes": 137552,
+"sha256": "798f0537f86681397377f5c99b976e1358f7729160d2420ec2cfe34bbaa524ac"
+},
+{
+"path": "kraken_trade_1h/PF_FILUSD.parquet",
+"bytes": 102531,
+"sha256": "e646f2b3bb82ff3ba5aec1e992221afddc002c59be184fa805eaf907f5f443be"
+},
+{
+"path": "kraken_trade_1h/PF_FLOKIUSD.parquet",
+"bytes": 77492,
+"sha256": "6fc03c5c993333693b11af0e6d8df89f9a314e8c060143db83f37360f306ff03"
+},
+{
+"path": "kraken_trade_1h/PF_GALAUSD.parquet",
+"bytes": 98043,
+"sha256": "71c9f50dabe5e74292e7daf6db137e694b7a1501b5252c74f47fe92061374c68"
+},
+{
+"path": "kraken_trade_1h/PF_GOATUSD.parquet",
+"bytes": 73800,
+"sha256": "4396e9504a3651c8cf0564459ea8f6afefb208c2729ae41ef20719be6b714d9b"
+},
+{
+"path": "kraken_trade_1h/PF_GRASSUSD.parquet",
+"bytes": 98777,
+"sha256": "8dd004742b93269ca15c6a5428a70b1954de9bb05171446939ab7d274a8d5159"
+},
+{
+"path": "kraken_trade_1h/PF_HBARUSD.parquet",
+"bytes": 114696,
+"sha256": "dcd8c11dcf5c1080e9fac95af7c0c8b1339c37cbc589c86e77cec40af826a300"
+},
+{
+"path": "kraken_trade_1h/PF_HYPEUSD.parquet",
+"bytes": 119404,
+"sha256": "5323ad4e930c071c88cbeba9539b1ddb8a724557637bc5049dad3a95ecab36f3"
+},
+{
+"path": "kraken_trade_1h/PF_ICPUSD.parquet",
+"bytes": 76816,
+"sha256": "4d5710d320acf1b651c8df1cad52eb127c9155c6726809e16d11a8bd14952eba"
+},
+{
+"path": "kraken_trade_1h/PF_IMXUSD.parquet",
+"bytes": 86575,
+"sha256": "5346abfde9ad26df15aa97ab6d2ccc590c002669ffc1653c84efb548c4e51e96"
+},
+{
+"path": "kraken_trade_1h/PF_INJUSD.parquet",
+"bytes": 93518,
+"sha256": "1fe63c1269a33be14f4094f0eb79c19919d15483ef23546e8e0ad9ab56661959"
+},
+{
+"path": "kraken_trade_1h/PF_JTOUSD.parquet",
+"bytes": 104803,
+"sha256": "f5b6fb619032f06f4a0ace0359e80ac354295e7f968b2eda813b81fe7e6470d8"
+},
+{
+"path": "kraken_trade_1h/PF_JUPUSD.parquet",
+"bytes": 91494,
+"sha256": "c239cf520c65af6a6755b7582b373570c5feb3e08ec994aa4efe887230d4f0cc"
+},
+{
+"path": "kraken_trade_1h/PF_KAITOUSD.parquet",
+"bytes": 106123,
+"sha256": "04220b98a1a2c56c2597f308ee7774c7019fb51d50230f60223b4790096b56b0"
+},
+{
+"path": "kraken_trade_1h/PF_KASUSD.parquet",
+"bytes": 97404,
+"sha256": "0f751f5414b59182a855039c7d602e22675c051a4a6681865c5cd77fc7a37d7d"
+},
+{
+"path": "kraken_trade_1h/PF_LDOUSD.parquet",
+"bytes": 95079,
+"sha256": "5bddad268865bb13aaf074dabe687e2283dc10f9576d884e5d52cd50b59248b6"
+},
+{
+"path": "kraken_trade_1h/PF_LINKUSD.parquet",
+"bytes": 100511,
+"sha256": "b97bd14501776244f49dfe87a40f0d237f183278c3e670c074836c916e4ee313"
+},
+{
+"path": "kraken_trade_1h/PF_LTCUSD.parquet",
+"bytes": 85297,
+"sha256": "8ab774b872a376511b3b78f26fc7c1de4f333bf0c16e40780d5eee2000cee46a"
+},
+{
+"path": "kraken_trade_1h/PF_MELANIAUSD.parquet",
+"bytes": 84594,
+"sha256": "aee81b303453c7ab5e13725ef00b23c0a0df1020220123ae2ab7b0112ac52ddf"
+},
+{
+"path": "kraken_trade_1h/PF_MEWUSD.parquet",
+"bytes": 101815,
+"sha256": "449dee536f5226d01484e5fa3e79bdbb33eb1a1a32c22de461b303e97303e32e"
+},
+{
+"path": "kraken_trade_1h/PF_MONUSD.parquet",
+"bytes": 84365,
+"sha256": "37486e69d655b9d0d3c3c3f2288f8ed784fe060c85ed0893879b7850a280fe3e"
+},
+{
+"path": "kraken_trade_1h/PF_MOODENGUSD.parquet",
+"bytes": 97890,
+"sha256": "18cda1e286c33f45b6d27db5e27979b8dcbf68a574e12d8b6de7631c8372d955"
+},
+{
+"path": "kraken_trade_1h/PF_MORPHOUSD.parquet",
+"bytes": 100853,
+"sha256": "2092661821eac78beff56fca02d38525885536b7fd4b9311992f1daa5a91e400"
+},
+{
+"path": "kraken_trade_1h/PF_NEARUSD.parquet",
+"bytes": 128216,
+"sha256": "7329eba44cb04545eb0e38accd335821a4a99097a9bc98410769617bc88e7d99"
+},
+{
+"path": "kraken_trade_1h/PF_NEIROUSD.parquet",
+"bytes": 89171,
+"sha256": "598a29b865536c8d212b843f8ded58ddeb3b1778a19bd9172ef4c2673515c065"
+},
+{
+"path": "kraken_trade_1h/PF_NOTUSD.parquet",
+"bytes": 81584,
+"sha256": "a45facbd8117e43ef489c534e7727889f98696c8bb7d19b896a190bdf0a194cb"
+},
+{
+"path": "kraken_trade_1h/PF_ONDOUSD.parquet",
+"bytes": 92819,
+"sha256": "b63f100183241cd2ca1ca89f2304733b08edb57273b5b6d0de0b08b98bd11526"
+},
+{
+"path": "kraken_trade_1h/PF_OPUSD.parquet",
+"bytes": 125093,
+"sha256": "0bd2dab9d8f6f619988ee4bd5960d25d2fb8cec415df7b9abcbb8660ca2353b4"
+},
+{
+"path": "kraken_trade_1h/PF_ORDIUSD.parquet",
+"bytes": 83031,
+"sha256": "1233c84ccb949e1fb4396365d0e2c50ca091243268b734e496266a923e223ccb"
+},
+{
+"path": "kraken_trade_1h/PF_PENDLEUSD.parquet",
+"bytes": 77158,
+"sha256": "059687622e38254619012c8a4bf8445203bfb2635568ef77838fabaa9595eabf"
+},
+{
+"path": "kraken_trade_1h/PF_PENGUUSD.parquet",
+"bytes": 119152,
+"sha256": "1f233ec31318bb25922dcc0140293ca539c9c28a3f10b508eef0ab5c2b8c153e"
+},
+{
+"path": "kraken_trade_1h/PF_PEOPLEUSD.parquet",
+"bytes": 68477,
+"sha256": "4213373f7751d56d765ddeb943644673702a81e78dfc99da739f9e6d10865de3"
+},
+{
+"path": "kraken_trade_1h/PF_PEPEUSD.parquet",
+"bytes": 149573,
+"sha256": "32df17969f487413822d6c9ac34e5ac9eb6e6ece861bce19e5a8820bd7a6784d"
+},
+{
+"path": "kraken_trade_1h/PF_PIXELUSD.parquet",
+"bytes": 69693,
+"sha256": "7d012cacfd2696820b47d853b5c49c3f9b86fae0b533caf6ff979aa1fc23d620"
+},
+{
+"path": "kraken_trade_1h/PF_PNUTUSD.parquet",
+"bytes": 88149,
+"sha256": "e52b6912cf2a0a5aa53e10b28d0ea5f916dfab409f3ef47dcce03d7a9ae1a533"
+},
+{
+"path": "kraken_trade_1h/PF_POLUSD.parquet",
+"bytes": 119723,
+"sha256": "b12fc4766fc4e915fe2241b6bef6022a3a99dbb925dace83cfeec9a6c0ddc3db"
+},
+{
+"path": "kraken_trade_1h/PF_POPCATUSD.parquet",
+"bytes": 102331,
+"sha256": "1626a1b5cbfdf476eff4048b359056688dc83ac6ef2a3ba8961e58c50345c680"
+},
+{
+"path": "kraken_trade_1h/PF_PUMPUSD.parquet",
+"bytes": 117709,
+"sha256": "1b35bbd824106a3fbbbb361332cd21fb51e505f0404dcdcd645761e548d92067"
+},
+{
+"path": "kraken_trade_1h/PF_PYTHUSD.parquet",
+"bytes": 117722,
+"sha256": "4515133973b9de8dd59cb4bbbe4c46cd5c7c67cfbd9af21712276db3100e3fc8"
+},
+{
+"path": "kraken_trade_1h/PF_RENDERUSD.parquet",
+"bytes": 113494,
+"sha256": "310c09dec63ee4a87a2aaf4622907a60854ddc6ddd72b1d74d19ac9a44eb73e6"
+},
+{
+"path": "kraken_trade_1h/PF_RSRUSD.parquet",
+"bytes": 73962,
+"sha256": "d2419875e0dc38f4497f73ed41b094d2084820d05e1fbf68c4bfcf9dcb44a805"
+},
+{
+"path": "kraken_trade_1h/PF_RUNEUSD.parquet",
+"bytes": 91107,
+"sha256": "b55f5c52f58a8a0f5589ab16f91cdecbe6bf389d387b888d5b6ced0f364885c7"
+},
+{
+"path": "kraken_trade_1h/PF_SAGAUSD.parquet",
+"bytes": 81216,
+"sha256": "f328257995ac964055b2b624b11cab1a8e9599ad67214b4dc683b9e1f3923e3b"
+},
+{
+"path": "kraken_trade_1h/PF_SANDUSD.parquet",
+"bytes": 105579,
+"sha256": "8f2adddcd79c172b1459c81576b275ab695f6891516b5d19fbdd451ae9028633"
+},
+{
+"path": "kraken_trade_1h/PF_SEIUSD.parquet",
+"bytes": 108513,
+"sha256": "e187a861a9030740e03db4302fc43ff84d7159e7ba716e565ef01c205c41e6cc"
+},
+{
+"path": "kraken_trade_1h/PF_SHIBUSD.parquet",
+"bytes": 109166,
+"sha256": "52c73a228cc2734406057f92b39b23e6bb869e5dcdaf765d74ab917268f49af1"
+},
+{
+"path": "kraken_trade_1h/PF_SNXUSD.parquet",
+"bytes": 75734,
+"sha256": "36a868f895b1266e28c5a234ffb0892dde0131ad9c31d434ccdddb2c3f2841ed"
+},
+{
+"path": "kraken_trade_1h/PF_SOLUSD.parquet",
+"bytes": 97170,
+"sha256": "c022f5f4765185addc864e8ed8f2b4bf079462afb237e7330f16c5365da18a2c"
+},
+{
+"path": "kraken_trade_1h/PF_SPXUSD.parquet",
+"bytes": 98789,
+"sha256": "18f32b9feb7b8c27d74d299a7b4a90a62c2c1f027ed64be607226569b275dc1e"
+},
+{
+"path": "kraken_trade_1h/PF_STRKUSD.parquet",
+"bytes": 103212,
+"sha256": "de7a17526b9168045667609040621b58894b903ab2058d37b47e64ef714e7271"
+},
+{
+"path": "kraken_trade_1h/PF_STXUSD.parquet",
+"bytes": 100517,
+"sha256": "7b9e6271363ca73fd0d9ef9df83f74eb8a532afd8265259c8b9eeaedcc9408c6"
+},
+{
+"path": "kraken_trade_1h/PF_SUIUSD.parquet",
+"bytes": 98251,
+"sha256": "32018ef62ae60e958600a78fbdd8d2fe4a7345b954613a731a9231f1134aadfa"
+},
+{
+"path": "kraken_trade_1h/PF_SUPERUSD.parquet",
+"bytes": 72326,
+"sha256": "11eb7b70d6a284683dcb63ffc826fe71106d34e7736c9a823ce135d6be6dd5e2"
+},
+{
+"path": "kraken_trade_1h/PF_SUSHIUSD.parquet",
+"bytes": 84708,
+"sha256": "546b0ba15d5affcbd2e58e3cb12ec7e3470f0dbc88f470ee8f95299fc612c3e5"
+},
+{
+"path": "kraken_trade_1h/PF_SYRUPUSD.parquet",
+"bytes": 93193,
+"sha256": "c961ee56606538261c1337d75f8478e96a50173a04e7e06c6f1c873e1fd6b494"
+},
+{
+"path": "kraken_trade_1h/PF_TAOUSD.parquet",
+"bytes": 104036,
+"sha256": "01874d87c942be2f354917935a6d393643386ddcb08bd25faeb35f947fe6bf8b"
+},
+{
+"path": "kraken_trade_1h/PF_TIAUSD.parquet",
+"bytes": 94909,
+"sha256": "774168fb528292d588d1327e4284e5a0af9d4c334e452777f085715d45657208"
+},
+{
+"path": "kraken_trade_1h/PF_TRBUSD.parquet",
+"bytes": 53370,
+"sha256": "8573ebfa5aaee9d31ff3be663754724e11d8890e8a0482d506e3aba175cb558a"
+},
+{
+"path": "kraken_trade_1h/PF_TRUMPUSD.parquet",
+"bytes": 81001,
+"sha256": "220885affeda4499f0928f2af31b909fab7ffe6358bbe8a3fe06a14171cd733b"
+},
+{
+"path": "kraken_trade_1h/PF_TRXUSD.parquet",
+"bytes": 142459,
+"sha256": "103546f410ee6e99aaac719d566186cb323341bd3ba688295d119f9540db4025"
+},
+{
+"path": "kraken_trade_1h/PF_TURBOUSD.parquet",
+"bytes": 109745,
+"sha256": "d8ccf083931f0ca6e4b01d6dbf1f0639a979bb1ea42b455c4a7920a41576968c"
+},
+{
+"path": "kraken_trade_1h/PF_UNIUSD.parquet",
+"bytes": 97583,
+"sha256": "a6038f561ad6cb498e7358edb9de8ea882f11cdbd5e56a698c3871c22d229a7b"
+},
+{
+"path": "kraken_trade_1h/PF_USUALUSD.parquet",
+"bytes": 65290,
+"sha256": "67c95adaf2f18dd45d24e5c14cbcddc26bf1b9bbf7271af9ed8f769b8ab3d268"
+},
+{
+"path": "kraken_trade_1h/PF_VIRTUALUSD.parquet",
+"bytes": 100473,
+"sha256": "509c56f4e2927c50c832f4d5540eab7433c21d64b88482d2ea5711aff012d4f0"
+},
+{
+"path": "kraken_trade_1h/PF_WIFUSD.parquet",
+"bytes": 88011,
+"sha256": "7540cc1e830477c50457c0ae2a96c4bc11739023494cb57d7bc915f6b28adde2"
+},
+{
+"path": "kraken_trade_1h/PF_WLDUSD.parquet",
+"bytes": 101133,
+"sha256": "810eb1d93aa728e05c2d73c7e595d2c83084e66927b9d9f33b4933d4b141b1fa"
+},
+{
+"path": "kraken_trade_1h/PF_WLFIUSD.parquet",
+"bytes": 84555,
+"sha256": "8856dea29bd6f5269431bd9507e6a6f5eade747f7500496dcf635bfae5a0fb5e"
+},
+{
+"path": "kraken_trade_1h/PF_WUSD.parquet",
+"bytes": 96917,
+"sha256": "401cfc790b31ada9c4280f8121586769bae6cddf6c9bfb01ffe52fbb5517fd40"
+},
+{
+"path": "kraken_trade_1h/PF_XBTUSD.parquet",
+"bytes": 117443,
+"sha256": "0e2aa69de5bb0d22090bf81ae120a5fa4c0f65638c717588b771d787b2c9f012"
+},
+{
+"path": "kraken_trade_1h/PF_XLMUSD.parquet",
+"bytes": 136607,
+"sha256": "bc9f3c71ffecd69ba3f7a47e55cc492fe42533397a115a5f30d3e5237f853ced"
+},
+{
+"path": "kraken_trade_1h/PF_XMRUSD.parquet",
+"bytes": 107028,
+"sha256": "913e2b84a3cea1c07fcaa939bc040d842df7a97fcdfdc41d01a4f873615145b8"
+},
+{
+"path": "kraken_trade_1h/PF_XPLUSD.parquet",
+"bytes": 114379,
+"sha256": "471519ad6d0d6f59c3e1986074060c9ef1d0af7e87ba49827f57391cf88fd47e"
+},
+{
+"path": "kraken_trade_1h/PF_XRPUSD.parquet",
+"bytes": 146190,
+"sha256": "d8590e692dc7a01795078f6f42e24c453716b424a0ce3ee773b75d4d9f6ee0d7"
+},
+{
+"path": "kraken_trade_1h/PF_ZECUSD.parquet",
+"bytes": 113048,
+"sha256": "d61af452d6e0530f101222ee43e5f0fedd1d4460cd783837ed5e35795576d73b"
+},
+{
+"path": "kraken_trade_1h/PF_ZENUSD.parquet",
+"bytes": 81972,
+"sha256": "0f00e81ba2f6e3792cdd5ad27a18c9ac26001ae78b167adca8091c80c46ee521"
+},
+{
+"path": "kraken_trade_1h/PF_ZKUSD.parquet",
+"bytes": 105552,
+"sha256": "fc16fe470a80b1a480144b7725d6b58520d0a7533ca341de230344f59fb53b8f"
+},
+{
+"path": "kraken_trade_1h/PF_ZROUSD.parquet",
+"bytes": 107026,
+"sha256": "c27c944a8240420fa6235c432e05931c34fa5400a4e135afb149c4e7f959f09e"
+}
+]
+}
