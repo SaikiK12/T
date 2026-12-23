@@ -1,0 +1,16 @@
+{
+ "comparator_blocks": 42,
+ "L_2026": 33.71744656702509,
+ "L_2026_ci95": [
+  18.145111089040586,
+  53.695497457572316
+ ],
+ "L_2026_boot_se": 9.289263743809562,
+ "signflip_floor_2026": 27.3853713498,
+ "signflip_floor97_2026": 34.18970963205325,
+ "sd_S": 60.16346669467502,
+ "oot_coin_blocks": 19,
+ "oot_windows": 133,
+ "mde80_level_bp_day": 38.64684841907671,
+ "note": "one-sided 5% / 80% power: MDE = 2.8 x sd(S) / sqrt(out-of-time coin-blocks); the T1 pass bar is 0.5 x L_2026, so T1 can tell half the 2026 level from the sign-flip floor only if 0.5 L_2026 - floor >= MDE"
+}
