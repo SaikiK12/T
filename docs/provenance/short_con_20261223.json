@@ -1,0 +1,134 @@
+{
+"folder": "data/short_con_20261223",
+"source": "https://api.kraken.com/0/public/AssetPairs (live 2026-12-23) and its Wayback snapshots 2025-02..2026-08 (web.archive.org CDX + id_, all before 2026-10-01); support.kraken.com margin eligibility, EEA margin conversion, EEA changes, margin pairs and leverage limits (live); https://www.bitstamp.net/api/v2/markets/ (live, contract list); CME press release 2026-01-15 on ADA/LINK/XLM futures (Wayback; live cmegroup.com timed out); static facts only, no market rows",
+"script": "scripts/shortcon_fetch.py",
+"recorded_utc": "2026-12-23T12:37:24Z",
+"excluded": [],
+"files": 22,
+"bytes": 11189843,
+"combined_sha256": "951ef902b48d71848a2427fd1ad4bb3f7e7cdf2fbe13c14c9d9a90f147a921b1",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 596949
+},
+"raw": {
+"files": 20,
+"bytes": 10592894
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "fetch_log.jsonl",
+"bytes": 6158,
+"sha256": "850226c726a9bf88a2a2f7b9f95003384ad5ad1938e76971b8c8a518bba3dfc2"
+},
+{
+"path": "kraken_margin_pairs.csv",
+"bytes": 590791,
+"sha256": "6889299e584dc14045863e68039f3918e94b119ba8a7af6f5b98652101a2978a"
+},
+{
+"path": "raw/bitstamp_markets.json",
+"bytes": 107972,
+"sha256": "6fcefa7887908fd7c7884d9e5467eb29a00839f52c605580d510d8d07b1f3c4f"
+},
+{
+"path": "raw/cme_ada_link_xlm_announce.html",
+"bytes": 28,
+"sha256": "693919be92a592d0ab39d3a80a50801930732ee20d6dee5aaf1c0eb0cda7c5ff"
+},
+{
+"path": "raw/cme_ada_link_xlm_announce_wayback.html",
+"bytes": 139016,
+"sha256": "7554775a7b4fd2460fb36dbad2bf564994107ebcc781259054f4d604112915cc"
+},
+{
+"path": "raw/cme_ada_link_xlm_first_trades.html",
+"bytes": 28,
+"sha256": "693919be92a592d0ab39d3a80a50801930732ee20d6dee5aaf1c0eb0cda7c5ff"
+},
+{
+"path": "raw/cme_ada_link_xlm_first_trades_wayback.html",
+"bytes": 28349,
+"sha256": "7e7a7d90df56058df3cd25962dcabf7905e21bf01699b753b398c7b599b435ea"
+},
+{
+"path": "raw/kraken_assetpairs_live.json",
+"bytes": 671160,
+"sha256": "a1256b82152bebf86e5003a33283b84971ca61286d4d73878a0dbda31c681c1c"
+},
+{
+"path": "raw/kraken_eea_changes.html",
+"bytes": 899467,
+"sha256": "d8b6e7f0c60a84e53950098de8f74794395a53f154acf47052a6963734251b6a"
+},
+{
+"path": "raw/kraken_margin_conversion_eea.html",
+"bytes": 872138,
+"sha256": "345caba7e9bd0a97fb72eb3c1a00daedeeae5d7cb77df67601ead461f0167325"
+},
+{
+"path": "raw/kraken_margin_eligibility.html",
+"bytes": 838119,
+"sha256": "6ac82fdfc2856dc3c8f3679bce0c43ea5cd21ef232fa8ad24f0021faa0e708a7"
+},
+{
+"path": "raw/kraken_margin_pairs_limits.html",
+"bytes": 1539286,
+"sha256": "a8537ca604d9cafd4de6a78e74e70cd57b9e0cca21dd41c979ff71edadcd28b7"
+},
+{
+"path": "raw/wayback_assetpairs_20250214200030.json",
+"bytes": 616424,
+"sha256": "e54fef71eb2e0511ea3452117d036afdc7ff154a4de59ac2bccb16be290ee898"
+},
+{
+"path": "raw/wayback_assetpairs_20250624122009.json",
+"bytes": 733300,
+"sha256": "06206b40d51cf5da9e5f35e615354f6f62205fe2b9720127f56121f0078fde5a"
+},
+{
+"path": "raw/wayback_assetpairs_20250906141410.json",
+"bytes": 25963,
+"sha256": "be58687df29c33c75443eb9fb40dcf344bd7a08c744203c6389821ec16f6bed7"
+},
+{
+"path": "raw/wayback_assetpairs_20251015135216.json",
+"bytes": 658092,
+"sha256": "decb9f233803d7988a3c85a3a90035008b22fd566c84cb9d3c4d577377b36085"
+},
+{
+"path": "raw/wayback_assetpairs_20251113042623.json",
+"bytes": 946666,
+"sha256": "815ae6a656bf9c9b29ef6c4eda6ae3f4784573092cc953a50310a82cdd144a3e"
+},
+{
+"path": "raw/wayback_assetpairs_20260506150319.json",
+"bytes": 16705,
+"sha256": "a6a177b640c8c07a4bb5e72bd805b9e413bf37d7f999122aa59ab7bf1c1100ea"
+},
+{
+"path": "raw/wayback_assetpairs_20260612133916.json",
+"bytes": 1229931,
+"sha256": "d476d59ff5d5416a0eba8d77b8b6e2db32686f5fa618e4e1006f72893e3e41d6"
+},
+{
+"path": "raw/wayback_assetpairs_20260725143115.json",
+"bytes": 1203943,
+"sha256": "466b36cc108a50e05fb17ffde417a66eee4f0e08857a21b83bc8a791651dc351"
+},
+{
+"path": "raw/wayback_assetpairs_20260827123234.json",
+"bytes": 64847,
+"sha256": "7141680490bc3a32cc684dcd1d83753cf29847902bda679c3458b026a5371c72"
+},
+{
+"path": "raw/wayback_cdx_assetpairs.json",
+"bytes": 1460,
+"sha256": "ff1b3649f46de6fa7f0937d272c129e90bf7a22017dc214a8a848620747e15a3"
+}
+]
+}
