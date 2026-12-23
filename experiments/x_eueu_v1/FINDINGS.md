@@ -17,8 +17,9 @@
   hour (settle_ms - 1 h), so a filter on `hour` < cut alone admits the hour settled at 2026-10-01 00:00; this lane
   filters on both. **Disclosure:** before the offset was found, the first panel checks (pre-freeze, Kraken only) used
   the `hour` filter alone and so loaded three Kraken rows settled at 2026-10-01 00:00 (one each for BTC, SOL and TAO,
-  the funding hour 2026-09-30 23:00-24:00). No value of them was printed or entered any statistic (they had no
-  match in the per-venue files); every gate-0 read uses both filters.
+  the funding hour 2026-09-30 23:00-24:00). None was printed on its own; they entered the three max-|diff| figures
+  of that first Kraken-only data check (matched on `hour`, the wrong key) and no carry, gap or book statistic. Every
+  gate-0 read uses both filters.
 
 ## T1, gate 0 (seen rows < 2026-10-01; decides nothing)
 D = Kraken minus the other venue, bp/day of notional, full days only. Book: R275's rule, K 3, bp/day of capital.
