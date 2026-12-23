@@ -10,6 +10,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`__main__`](__main__.py): Common entry point over existing tools; default is help, never a live tick.
 - [`acquisition_budget`](acquisition_budget.py): Durable conservative acquisition reservations; no network or permission grant.
 - [`allocator`](allocator.py): Bayesian allocator (brick 4 of the adaptive meta-strategy, docs/reviews/dynamic_strategy_20261222.md section 4).
+- [`allocv4`](allocv4.py): Allocator v4 helpers (ALLOCATOR4, docs/reviews/allocator_v4_20261223.md).
 - [`allvenue`](allvenue.py): All-venue funding panel (edge campaign 1): symbol identity across venues.
 - [`anytime`](anytime.py): Sequential monitoring of a daily P&L mean, checked every day without a fixed sample size.
 - [`anytime_v2`](anytime_v2.py): lab.anytime v2: identical to the frozen lab/anytime.py except that long_run_sd uses the exact integer bandwidth floor(n^(1/3)) its docstring states.
@@ -157,6 +158,8 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`tape`](tape.py): Top-of-book and trade tape, one row per (venue, coin, second), for order-flow research on 1-60 s horizons (M264).
 - [`tbill`](tbill.py): The 3-month T-bill hurdle on an investment basis: DTB3 is a bank-discount rate, not a 365-day yield.
 - [`tearsheet`](tearsheet.py): Performance tear sheet for a daily return stream: quantstats' core metrics, plus the lab's honesty terms.
+- [`thinbook`](thinbook.py): Kraken PF_ funding rebuilt from public order events: resting book, impact mid, minutely premium, hourly rate (THINBOOK, R927, experiments/x_thinbook_v1).
+- [`thinhist`](thinhist.py): Thin-coin Kraken PF_ funding proxies from charts v1 1h candles (THINHIST, R925, experiments/x_thinhist_v1).
 - [`thinmm`](thinmm.py): Thin-book passive quoting on Kraken Futures, hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`vault_lvr`](vault_lvr.py): Vault return decomposition (VAULTLVR unit, R891, 2026-12-23): loss-versus-rebalancing, liquidation premium and a real-time deposit rule.
 - [`vault_nav`](vault_nav.py): House-vault and LP-token return arithmetic (VAULTS unit, 2026-12-22): pure functions with known-answer tests in tests/test_vault_nav.py.

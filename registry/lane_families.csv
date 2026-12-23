@@ -401,7 +401,14 @@ x_krakenhist_v1,carry
 x_points_v1,events
 x_euperps_v1,carry
 x_shortsel_v1,carry
+x_thinhist_v1,carry
 x_stepdecay_v1,carry
 x_eueu_v1,carry
 x_onetrade_fwd_v1,carry
 x_revtop_v1,xsec
+x_thinbook_v1,carry
+x_position_v1,carry
+twin_shares_v1,xsec
+x_sizing_v2,carry
+twin_brazil_v1,xsec
+twin_memory_v1,xsec

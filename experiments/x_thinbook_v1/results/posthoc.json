@@ -1,0 +1,471 @@
+{
+ "rows": [
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": -7.036396009377407,
+   "book_mid_bp": -7.45980524682303,
+   "mark_bp": -22.011819332354005,
+   "published_bp": -4.99372699999992
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-01-20",
+   "fit": false,
+   "book_frozen_bp": -32.50605791518872,
+   "book_mid_bp": -29.309792892196434,
+   "mark_bp": -31.976430283517303,
+   "published_bp": -25.25757266666664
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-02-04",
+   "fit": true,
+   "book_frozen_bp": 14.181155744658614,
+   "book_mid_bp": 13.650021126911419,
+   "mark_bp": -29.697824816658212,
+   "published_bp": -12.617770333333441
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-02-19",
+   "fit": false,
+   "book_frozen_bp": 1515.75491257543,
+   "book_mid_bp": 1056.0968044761014,
+   "mark_bp": -26.317322746736544,
+   "published_bp": -4.153780000000079
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-03-06",
+   "fit": true,
+   "book_frozen_bp": -3.8467466987802954,
+   "book_mid_bp": -11.669185333637552,
+   "mark_bp": 11.343002620336689,
+   "published_bp": 0.70052266666656
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-03-21",
+   "fit": false,
+   "book_frozen_bp": -7.703301357029763,
+   "book_mid_bp": -3.615015199679772,
+   "mark_bp": -7.374010223367654,
+   "published_bp": -1.6094063333332802
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-04-05",
+   "fit": true,
+   "book_frozen_bp": -16.97896417437429,
+   "book_mid_bp": -4.041637191564251,
+   "mark_bp": -25.804908558114633,
+   "published_bp": -5.4345810000000006
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-04-20",
+   "fit": false,
+   "book_frozen_bp": -17.752083327155706,
+   "book_mid_bp": -14.854180415089346,
+   "mark_bp": -15.985426582486369,
+   "published_bp": -19.24785499999992
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-05-05",
+   "fit": true,
+   "book_frozen_bp": -37.27391657194878,
+   "book_mid_bp": -35.92541186802981,
+   "mark_bp": -26.763776227990366,
+   "published_bp": -24.903872999999997
+  },
+  {
+   "sym": "PF_CATIUSD",
+   "day": "2026-05-20",
+   "fit": false,
+   "book_frozen_bp": -17.652836299775,
+   "book_mid_bp": -18.669208245829775,
+   "mark_bp": -19.367124863073837,
+   "published_bp": -24.31743
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": -4.954492393935278,
+   "book_mid_bp": -0.6935124725759856,
+   "mark_bp": -0.23669056790722165,
+   "published_bp": -3.82842
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-02-04",
+   "fit": true,
+   "book_frozen_bp": 19.06265055770906,
+   "book_mid_bp": 17.24319677959074,
+   "mark_bp": 27.405014535557477,
+   "published_bp": 29.71699000000008
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-02-19",
+   "fit": false,
+   "book_frozen_bp": 3.0092852235848873,
+   "book_mid_bp": 3.1093800083129195,
+   "mark_bp": 10.08716259318778,
+   "published_bp": 7.10514833333328
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-03-06",
+   "fit": true,
+   "book_frozen_bp": -21.086058441094206,
+   "book_mid_bp": -16.32178165646292,
+   "mark_bp": -42.33073922016373,
+   "published_bp": -25.18141806451608
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-03-21",
+   "fit": false,
+   "book_frozen_bp": -10.504428560991762,
+   "book_mid_bp": -9.440071749789299,
+   "mark_bp": -44.09372155945113,
+   "published_bp": -35.76730799999999
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-04-20",
+   "fit": false,
+   "book_frozen_bp": -19.19406838550748,
+   "book_mid_bp": -14.744717026733301,
+   "mark_bp": -11.36850760863852,
+   "published_bp": -8.228100666666721
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-05-05",
+   "fit": true,
+   "book_frozen_bp": -17.535736125347395,
+   "book_mid_bp": -19.670449495462297,
+   "mark_bp": -21.64585727889551,
+   "published_bp": -20.611379999999997
+  },
+  {
+   "sym": "PF_RSRUSD",
+   "day": "2026-05-20",
+   "fit": false,
+   "book_frozen_bp": -6.480032993192234,
+   "book_mid_bp": -6.876181530431939,
+   "mark_bp": 2.864391469497922,
+   "published_bp": 0.25604633333328003
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": 1.2746714856653325,
+   "book_mid_bp": 3.4082837734035936,
+   "mark_bp": -14.628582737965296,
+   "published_bp": -4.652679
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-01-20",
+   "fit": false,
+   "book_frozen_bp": -80.18889646282702,
+   "book_mid_bp": -65.708605637452,
+   "mark_bp": -72.8751885829761,
+   "published_bp": -46.352137666666565
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-02-04",
+   "fit": true,
+   "book_frozen_bp": 11.225040940573278,
+   "book_mid_bp": 9.607245923507405,
+   "mark_bp": -77.9166477448739,
+   "published_bp": -56.80091433333336
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-02-19",
+   "fit": false,
+   "book_frozen_bp": 0.3862732778338318,
+   "book_mid_bp": -4.517799580464129,
+   "mark_bp": -2.9633306038488407,
+   "published_bp": -1.3784561290322401
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-03-06",
+   "fit": true,
+   "book_frozen_bp": 35.50446632841597,
+   "book_mid_bp": 40.12612257372172,
+   "mark_bp": -60.058242373270765,
+   "published_bp": -43.035877000000085
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-03-21",
+   "fit": false,
+   "book_frozen_bp": -25.732470486389893,
+   "book_mid_bp": -8.53682151585004,
+   "mark_bp": -42.38286024876012,
+   "published_bp": 600.0
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-04-05",
+   "fit": true,
+   "book_frozen_bp": NaN,
+   "book_mid_bp": -211.74489656323982,
+   "mark_bp": -100.5033585350145,
+   "published_bp": -120.96404931034488
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-04-20",
+   "fit": false,
+   "book_frozen_bp": -30.094977500139606,
+   "book_mid_bp": 15.89687176842632,
+   "mark_bp": -32.45558243381465,
+   "published_bp": -4.6383649999999195
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-05-05",
+   "fit": true,
+   "book_frozen_bp": -21.43304342354366,
+   "book_mid_bp": -21.977156943301306,
+   "mark_bp": -36.87429483127403,
+   "published_bp": 4.910932333333441
+  },
+  {
+   "sym": "PF_BRETTUSD",
+   "day": "2026-05-20",
+   "fit": false,
+   "book_frozen_bp": 3.749187458690489,
+   "book_mid_bp": 6.403274674218565,
+   "mark_bp": 3.9348418005368426,
+   "published_bp": 2.9516423333332797
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": -5.270971695426479,
+   "book_mid_bp": -4.427547962479979,
+   "mark_bp": -9.2928333916263,
+   "published_bp": -7.7476073333332796
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-01-20",
+   "fit": false,
+   "book_frozen_bp": -4.503135883053844,
+   "book_mid_bp": -4.838237148498329,
+   "mark_bp": -6.026144953296976,
+   "published_bp": -1.216356
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-02-04",
+   "fit": true,
+   "book_frozen_bp": -0.5233165662080902,
+   "book_mid_bp": -1.6529052559831614,
+   "mark_bp": -5.636799059215397,
+   "published_bp": -5.52174133333344
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-02-19",
+   "fit": false,
+   "book_frozen_bp": -5.86309456077308,
+   "book_mid_bp": -7.425930959988669,
+   "mark_bp": -8.372019000981938,
+   "published_bp": -6.73730233333344
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-03-21",
+   "fit": false,
+   "book_frozen_bp": -13.992364112911659,
+   "book_mid_bp": -4.793171055861116,
+   "mark_bp": -16.287586640237425,
+   "published_bp": -16.84964899999992
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-04-05",
+   "fit": true,
+   "book_frozen_bp": -4.532038924804915,
+   "book_mid_bp": -5.684036517578798,
+   "mark_bp": -4.217858508624711,
+   "published_bp": -7.30640666666664
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-04-20",
+   "fit": false,
+   "book_frozen_bp": -2.0226988615898445,
+   "book_mid_bp": -4.284276432769851,
+   "mark_bp": 3.45425072895512,
+   "published_bp": -1.07970533333328
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-05-05",
+   "fit": true,
+   "book_frozen_bp": -2.947643656067353,
+   "book_mid_bp": -1.1755421233758576,
+   "mark_bp": 4.088295202873739,
+   "published_bp": 0.40667233333344
+  },
+  {
+   "sym": "PF_SANDUSD",
+   "day": "2026-05-20",
+   "fit": false,
+   "book_frozen_bp": -1.6439834473233605,
+   "book_mid_bp": -4.105713317729132,
+   "mark_bp": -0.7466478482419389,
+   "published_bp": -1.16941566666672
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": -6.803894456177822,
+   "book_mid_bp": -6.800629276963159,
+   "mark_bp": -7.8184730010491394,
+   "published_bp": -1.0158580000000799
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-01-20",
+   "fit": false,
+   "book_frozen_bp": -15.261465788202825,
+   "book_mid_bp": -14.167128382793548,
+   "mark_bp": -17.418449144227104,
+   "published_bp": -6.989815999999919
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-02-04",
+   "fit": true,
+   "book_frozen_bp": -17.451480287256,
+   "book_mid_bp": -4.291118307436115,
+   "mark_bp": -8.148564756590648,
+   "published_bp": -8.681038000000079
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-02-19",
+   "fit": false,
+   "book_frozen_bp": -21.948090070007392,
+   "book_mid_bp": -23.04001198272184,
+   "mark_bp": -23.472512370332378,
+   "published_bp": -26.96479999999992
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-03-06",
+   "fit": true,
+   "book_frozen_bp": 10.460311088743707,
+   "book_mid_bp": 9.837602164464831,
+   "mark_bp": 3.4431710442021966,
+   "published_bp": 4.86639566666664
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-03-21",
+   "fit": false,
+   "book_frozen_bp": 15.581138975983567,
+   "book_mid_bp": 0.43938278656481994,
+   "mark_bp": 11.458719651029785,
+   "published_bp": 4.745113999999921
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-04-05",
+   "fit": true,
+   "book_frozen_bp": -7.417501564350171,
+   "book_mid_bp": -5.863477108726478,
+   "mark_bp": 5.9676457586766665,
+   "published_bp": -2.14038033333336
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-04-20",
+   "fit": false,
+   "book_frozen_bp": 0.42109497368207627,
+   "book_mid_bp": -6.0679214524146,
+   "mark_bp": -5.2688938237719425,
+   "published_bp": -8.336561666666642
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-05-05",
+   "fit": true,
+   "book_frozen_bp": -10.612427557764315,
+   "book_mid_bp": -12.465961289312396,
+   "mark_bp": -5.310771333647379,
+   "published_bp": -5.60284399999992
+  },
+  {
+   "sym": "PF_SNXUSD",
+   "day": "2026-05-20",
+   "fit": false,
+   "book_frozen_bp": -3.5086541254832766,
+   "book_mid_bp": -4.544107834684137,
+   "mark_bp": -4.752163971155894,
+   "published_bp": -7.753662
+  },
+  {
+   "sym": "PF_RUNEUSD",
+   "day": "2026-01-05",
+   "fit": true,
+   "book_frozen_bp": -4.6096051522422075,
+   "book_mid_bp": -4.409799246732238,
+   "mark_bp": -7.6984038467936,
+   "published_bp": -2.39860066666656
+  },
+  {
+   "sym": "PF_RUNEUSD",
+   "day": "2026-01-20",
+   "fit": false,
+   "book_frozen_bp": 6.10871650994299,
+   "book_mid_bp": 7.323044641862619,
+   "mark_bp": 2.651063253196482,
+   "published_bp": 5.350119
+  }
+ ],
+ "book_mid~mark": {
+  "n": 49,
+  "corr": 0.05863889431083705,
+  "median_abs_diff_bp": 6.3944311202626345,
+  "share_within_5bp": 0.46938775510204084
+ },
+ "book_mid~published": {
+  "n": 49,
+  "corr": 0.03186817067428596,
+  "median_abs_diff_bp": 4.389919692563964,
+  "share_within_5bp": 0.5510204081632653
+ },
+ "mark~published": {
+  "n": 49,
+  "corr": 0.06239789203065285,
+  "median_abs_diff_bp": 4.5339560622884,
+  "share_within_5bp": 0.5510204081632653
+ },
+ "book_frozen~published": {
+  "n": 48,
+  "corr": -0.019632724192636328,
+  "median_abs_diff_bp": 5.435518326546939,
+  "share_within_5bp": 0.4375
+ },
+ "published_abs_median_bp": 6.73730233333344,
+ "book_mid_abs_median_bp": 7.425930959988669
+}

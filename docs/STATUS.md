@@ -12,11 +12,15 @@
 
 ## En bref (pour le propriétaire)
 - **Où on en est (23-12-2026).**
-  - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v3_20261223.md)).
-  - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,69 pb par jour (erreur 0,70), soit 39 € par an de plus que le Livret A sur 2 000 €, après impôt ; une année sur cent, il perd 311 €. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
+  - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v4_20261223.md)).
+  - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,33 pb par jour (erreur 0,86), parce que ce gain fond peut-être avec les mois ; soit 23 € par an de plus que les livrets sur 2 000 €, après impôt, et 317 € de perte une année sur cent. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **23-12-2026 (soir), écarts de prix et stratégie dynamique : deux actions d'une même société (TWIN1, R581, [résultat](../experiments/twin_shares_v1/FINDINGS.md)).** Demande du propriétaire du 23-12. Relu par un critique, deux points bloquants corrigés.
+  - **La règle :** 56 sociétés cotées sous deux actions ; toujours tenir celle qui est bon marché par rapport à son écart habituel, sans vente à découvert. Lue une fois, de 2020 à septembre 2026 : +1,83 bp par jour après frais (erreur 0,69) contre « moitié de chaque ».
+  - **Contre l'action courante, celle que l'on aurait de toute façon : +0,67 (erreur 0,91), pas prouvé.** Avec une seule place de 2 000 €, rien de visible. Pas de mise.
+  - **L'écart se referme, lentement :** un dixième en un mois. Ce qui pourrait payer est l'action rare très en dessous de son habitude : à lire une fois au Brésil, aux vrais prix acheteur et vendeur (TWIN2).
 - **23-12-2026 (midi), une première règle gagne sur des données jamais ouvertes.** Relu par trois critiques.
   - **Croire une stratégie à la force de sa preuve d'origine (R580, [résultat](../experiments/world_rules_v1/FINDINGS.md)) :** hors des États-Unis, 2013-2025, les stratégies d'actions publiées dont l'étude était la plus nette gagnent plus ensuite : +0,15 de Sharpe par an (erreur 0,03) ; une confirmation sur d'autres marchés : +0,13 (0,04).
     Le partage optimisé de l'argent perd 0,10 : risque égal. Avant frais, actions seulement ; pour nos stratégies crypto, c'est supposé.

@@ -1,0 +1,342 @@
+{
+"folder": "data/sizing2_candles_20261223",
+"source": "https://api.hyperliquid.xyz/info candleSnapshot (public, no key): 4h trade candles of the 46 CARRY_KHL coins R508 holds before 2026-06-01, candle starts 2025-12-07 20:00..2026-05-31 20:00 UTC, one bounded request per coin (startTime 2025-12-07T20:00Z, endTime 2026-05-31T23:59:59.999Z); Hyperliquid serves only its latest 5,000 candles per interval, so 1h candles before 2026-05-29 09:00 are not served (probe/: BTC 1h 2025-12-07..09 returned [], BTC 4h 8 candles, BTC 1h 2026-05-25..06-01 first candle 2026-05-29 09:00); trade candles only (candleSnapshot serves no mark candles). https://futures.kraken.com/api/charts/v1/mark/<PF_>/1h (public): 1h mark candles 2025-12-07 23:00..2025-12-16 23:00 of the 12 coins held 2025-12-08..16 that data/kraken_hist_20261223 lacks (ACE BIO CAKE GRASS MORPHO NOT PEOPLE PNUT RSR SAGA SUPER USUAL); seam with data/index_gap_20261223 0.0 bp at 12 joins. 61 requests (60 scripted + 1 manual probe), all HTTP 200, 0.6 s apart, every request ending before 2026-06-01 (rows >= 2026-10-01 reserved, research/discovery/radar/denylist.csv); raw bodies as received, sha256 of each in fetch_log.jsonl",
+"script": "scripts/sizing2_fetch.py",
+"recorded_utc": "2026-12-23T17:42:21Z",
+"excluded": [],
+"files": 62,
+"bytes": 7005483,
+"combined_sha256": "04ec02349c0d82e502b1d3f8e350c4ce146fefc480e0721193c3f2d422ef09d8",
+"subfolders": {
+".": {
+"files": 1,
+"bytes": 21067
+},
+"hl_4h": {
+"files": 46,
+"bytes": 6639923
+},
+"kraken_mark_1h": {
+"files": 12,
+"bytes": 331155
+},
+"probe": {
+"files": 3,
+"bytes": 13338
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "fetch_log.jsonl",
+"bytes": 21067,
+"sha256": "05d6ef1938a8f3d99ad51193244b334c2f580eca65eb0ae137bbdba19c099d8d"
+},
+{
+"path": "hl_4h/ACE.json",
+"bytes": 139163,
+"sha256": "6a22e948ad182fa83381c1338b049bb3bb62ce96b834183c4587ece709f0db94"
+},
+{
+"path": "hl_4h/AXS.json",
+"bytes": 135555,
+"sha256": "8fb0954d9d33e127157864a62c1980b90b229b52b4540527922d3c19e52974ea"
+},
+{
+"path": "hl_4h/BIO.json",
+"bytes": 147475,
+"sha256": "66ef3636a1773c39d3f42c4aeda634f15425ceb331ba02e78159ba95c793e509"
+},
+{
+"path": "hl_4h/BOME.json",
+"bytes": 148597,
+"sha256": "f2e5bc4f929dcf19d5f6967b59ff86c90208163e4725ff6b8c0fd6b6c66ee8bf"
+},
+{
+"path": "hl_4h/BRETT.json",
+"bytes": 150117,
+"sha256": "bbdbe1bc062007b35abc0e98aca547b90ecbce6266ad990fe497ee6f55f6c6fd"
+},
+{
+"path": "hl_4h/CAKE.json",
+"bytes": 138244,
+"sha256": "b568e03e759df68d8065d985f117d8265f67d1c3db365d1f7128d9b675a42ca1"
+},
+{
+"path": "hl_4h/CFX.json",
+"bytes": 146896,
+"sha256": "e0cd556a99a6e225e35b58a44572d08377896ecd278026d3e59eef8582a401c1"
+},
+{
+"path": "hl_4h/CHILLGUY.json",
+"bytes": 146950,
+"sha256": "1dd0339986808f628a5781d592ee0b532abf5f06bb2533aa4dfd121880ea69b4"
+},
+{
+"path": "hl_4h/COMP.json",
+"bytes": 137752,
+"sha256": "fe04c97ada8ed3a1384eae386238eb73249fe38bdf7311eee46221493e19f657"
+},
+{
+"path": "hl_4h/DYDX.json",
+"bytes": 144422,
+"sha256": "e6b4fd496ca7cb294cca8c437a91391ac42582c05df900aa4daac3bb3c770a9a"
+},
+{
+"path": "hl_4h/EIGEN.json",
+"bytes": 142327,
+"sha256": "4461d9dd0ae7e2461f0f9917104a932a137f3509f84146950ac455263d632b43"
+},
+{
+"path": "hl_4h/ENS.json",
+"bytes": 136976,
+"sha256": "9746ed8e7885e1d8edd466d24f80bbfa5c9cf6e70885e83fae9cd6b38fa6dcf8"
+},
+{
+"path": "hl_4h/ETHFI.json",
+"bytes": 144281,
+"sha256": "423e0fde76b42a302109993344d5271ddc9d769010c18731ed9292cdbc7471ff"
+},
+{
+"path": "hl_4h/FET.json",
+"bytes": 142983,
+"sha256": "26d7f780136e277cc96e9463cfd633d176f1b3d0beabfcba1026de59d523e071"
+},
+{
+"path": "hl_4h/GOAT.json",
+"bytes": 148128,
+"sha256": "e45e34f147c7aa1bb9d5d7356e6a5dfff4109a3a3be5048da99c8e05c5ad0733"
+},
+{
+"path": "hl_4h/GRASS.json",
+"bytes": 144679,
+"sha256": "c15d10050b8f453bf0eef5a8c99baf904db86d62c556600a847394d5027043bf"
+},
+{
+"path": "hl_4h/IMX.json",
+"bytes": 142192,
+"sha256": "c3e590adb96696a9f9226eed901c2ba1e8ef98eb77a57bbfa6edcfd07ba1c028"
+},
+{
+"path": "hl_4h/INJ.json",
+"bytes": 137378,
+"sha256": "b46264017f829131b4b4ff6783d7d99332e542265e758c963c7f877f8a0e42ff"
+},
+{
+"path": "hl_4h/JTO.json",
+"bytes": 142458,
+"sha256": "e4a86dcd59330d9dacaa87afdbb4b5ae1a127a0f645d22272d27978ffbea8aff"
+},
+{
+"path": "hl_4h/KAITO.json",
+"bytes": 144115,
+"sha256": "c952744f83321dc841c80f00814963dd06024fab5ac628c3301151b55c814b54"
+},
+{
+"path": "hl_4h/MELANIA.json",
+"bytes": 147227,
+"sha256": "797b60b1806d824e26485b0312016f4fb8ac77ab28880d30869ccf6aabf0c0eb"
+},
+{
+"path": "hl_4h/MEW.json",
+"bytes": 125016,
+"sha256": "626351ba9537c7f45770378240da2b02bc002d3025c3e50fe8e3fad85f6742fb"
+},
+{
+"path": "hl_4h/MON.json",
+"bytes": 149535,
+"sha256": "2bb4bc118115197cfc538549711514ec34b93b386de03fa05dc31f5e5ba2da43"
+},
+{
+"path": "hl_4h/MOODENG.json",
+"bytes": 151356,
+"sha256": "b651ad56633ead3d9274bbb90f20e9a14a0d4693e020f945e80da177fe50ce19"
+},
+{
+"path": "hl_4h/MORPHO.json",
+"bytes": 141194,
+"sha256": "82f1fc6b42c1a78257302fc48dc9ae6348fbaac5c34e7b7e6a11f379fd348848"
+},
+{
+"path": "hl_4h/NOT.json",
+"bytes": 146986,
+"sha256": "9d1068cf2de31ec45b167c4869174a0591be54f67ad0808f288691383772b9bc"
+},
+{
+"path": "hl_4h/PENDLE.json",
+"bytes": 141219,
+"sha256": "294096747b4dbf6903502f0988f636a9dcbcb0087b25781255ca32f18774132e"
+},
+{
+"path": "hl_4h/PEOPLE.json",
+"bytes": 150756,
+"sha256": "a141b0f5d04322b1ed03f6c5f39adab7a43b0a38435caa61c28144aac29b54a3"
+},
+{
+"path": "hl_4h/PNUT.json",
+"bytes": 145442,
+"sha256": "df0076d29c14fdfd2f708ace5635d21d64c587b85134ce6fc6e7bda1712569d9"
+},
+{
+"path": "hl_4h/POPCAT.json",
+"bytes": 150250,
+"sha256": "75cbd63ab4c3f5723a488a1707a178d7d0be899aa59e112b6d45df2f3bb25177"
+},
+{
+"path": "hl_4h/RSR.json",
+"bytes": 147047,
+"sha256": "3996007359eaffec4bc13a412ad4ed2d4307ebf65932613df0ee41447ef826a9"
+},
+{
+"path": "hl_4h/RUNE.json",
+"bytes": 142698,
+"sha256": "6de95ea95777f0e25879cd5a44b0f20d15123f616ecb35a1c6778d82a2c7ce87"
+},
+{
+"path": "hl_4h/SAGA.json",
+"bytes": 145917,
+"sha256": "0ba13f520bd89dfde3a1310b691d21ddf188e2fe9a6eead820583275a661855a"
+},
+{
+"path": "hl_4h/SNX.json",
+"bytes": 141929,
+"sha256": "d302f13610b7a21f3c251282e9288675d7b79f91ca0211e4f48f76d18c7c9d04"
+},
+{
+"path": "hl_4h/STRK.json",
+"bytes": 149114,
+"sha256": "19239e07134d2b581d202dbe9adb46c2ac61a159c9c1556dbdb0735d40c45ddf"
+},
+{
+"path": "hl_4h/SUPER.json",
+"bytes": 144275,
+"sha256": "836228aa0a168a6ff98ad6f63e3cb3a50bf73902fb34d81c347f251e0d5c83c6"
+},
+{
+"path": "hl_4h/TRB.json",
+"bytes": 136527,
+"sha256": "a5dfd476f36c442e9913e5940921c82860e53cf06ce514fa094c4136613b3b54"
+},
+{
+"path": "hl_4h/TURBO.json",
+"bytes": 150620,
+"sha256": "129caed111b3beaaf3e58272d65b4a8ac6d382f38b3cf4af8aded58add836d7b"
+},
+{
+"path": "hl_4h/USUAL.json",
+"bytes": 146522,
+"sha256": "46592b96e2df7543e41b252d2b5c4f3ddabbd5a10f0d1e299c0acf84c3155f75"
+},
+{
+"path": "hl_4h/W.json",
+"bytes": 145397,
+"sha256": "c9feb7f6a9e28a54d4ea24192b00aae00409e03d0e20885592f61d956caff2eb"
+},
+{
+"path": "hl_4h/XPL.json",
+"bytes": 146702,
+"sha256": "1e904d2037368cfe1b45f7265ace0fc0b9dee8001cbd22d9394d39298ce89212"
+},
+{
+"path": "hl_4h/ZK.json",
+"bytes": 146677,
+"sha256": "1a33b403349fe4b80a05c084091d2f7ce72af63bafba9bd2fcc12f21bf8a674f"
+},
+{
+"path": "hl_4h/ZRO.json",
+"bytes": 139499,
+"sha256": "ae7ef3ec21a9e400c2ca58a1e87069292ba2e93401d18ad27a64bfd731d5a5d0"
+},
+{
+"path": "hl_4h/kBONK.json",
+"bytes": 151091,
+"sha256": "06319bf50a786a5954c5f18feb6a22776c2b121924e252a3e552a476d1a9ef76"
+},
+{
+"path": "hl_4h/kFLOKI.json",
+"bytes": 150373,
+"sha256": "9e6b71b6c137860a5cfb41ba8cb03a98a98363a088aae4d0ff17f6841a5bab8d"
+},
+{
+"path": "hl_4h/kNEIRO.json",
+"bytes": 145866,
+"sha256": "ea32803fd48e1698f7d91e9b569eaa8d15ac4d323675333319652e9265e6597b"
+},
+{
+"path": "kraken_mark_1h/PF_ACEUSD.json",
+"bytes": 27302,
+"sha256": "b8b1b69082dd7aa308da2e9a93897ef977c6e56614d0c4e996ac167c1c71c82f"
+},
+{
+"path": "kraken_mark_1h/PF_BIOUSD.json",
+"bytes": 27707,
+"sha256": "b3010e7c1bd99657f099d103253492fbe1f9451afa99ecf74659b957ee29f016"
+},
+{
+"path": "kraken_mark_1h/PF_CAKEUSD.json",
+"bytes": 27691,
+"sha256": "3dbfe303096e2372807a01eb462245a6d5c6c780c7beaf28952c455e86c83093"
+},
+{
+"path": "kraken_mark_1h/PF_GRASSUSD.json",
+"bytes": 27714,
+"sha256": "2d8b13795987b483a94c2ed541be605c5740068cc9d48a58ca37299ab2e1b3a1"
+},
+{
+"path": "kraken_mark_1h/PF_MORPHOUSD.json",
+"bytes": 27671,
+"sha256": "12f4edd3ff57949ac88ce81841bfbeaabc9f730fb8eb1e600f87b90b73568a13"
+},
+{
+"path": "kraken_mark_1h/PF_NOTUSD.json",
+"bytes": 27659,
+"sha256": "982184edd70ec6d722f5d70f7baaf3d17d14f1cc0d0daf647aeface11e4031fa"
+},
+{
+"path": "kraken_mark_1h/PF_PEOPLEUSD.json",
+"bytes": 27667,
+"sha256": "03288ff349e88f4e9d99a0e3855b5b7a767fea114f5424ec7971d972c4a94866"
+},
+{
+"path": "kraken_mark_1h/PF_PNUTUSD.json",
+"bytes": 27679,
+"sha256": "478c477d73f43e8359a764eb92bed1aab33574af942576299ddc54f06f751569"
+},
+{
+"path": "kraken_mark_1h/PF_RSRUSD.json",
+"bytes": 27702,
+"sha256": "1570be87c42499f9a56b1fac772a61d741927b9bd9725fc17d0f853021c0d235"
+},
+{
+"path": "kraken_mark_1h/PF_SAGAUSD.json",
+"bytes": 27615,
+"sha256": "90d64d4a023e213f20901f1ca02813b4502edb6cfacb78109446afdb6d221d41"
+},
+{
+"path": "kraken_mark_1h/PF_SUPERUSD.json",
+"bytes": 27116,
+"sha256": "0b10ac64ab1ea0f030b45c0a770e542b04a31735c5c1e2ae0d3aaffa16ddfeb6"
+},
+{
+"path": "kraken_mark_1h/PF_USUALUSD.json",
+"bytes": 27632,
+"sha256": "5860c974d6dd90a36d138ed8a8954bd427757f33c34a5ca42b70fa6fc7c26818"
+},
+{
+"path": "probe/BTC_1h.json",
+"bytes": 2,
+"sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+},
+{
+"path": "probe/BTC_1h_20260525_20260601.json",
+"bytes": 12213,
+"sha256": "d887f5fbaf6446b7dfadfbb04b1d4ffb4dc57c1f10c8f6e6112055ddc2476b37"
+},
+{
+"path": "probe/BTC_4h.json",
+"bytes": 1123,
+"sha256": "56f3bf2162780519b556d41cfcf2952f31310ab28be6a66a32a81e61a6edbc96"
+}
+]
+}

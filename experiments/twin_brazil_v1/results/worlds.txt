@@ -1,0 +1,11 @@
+nothing comes back: 400 worlds, 311 trades, 80 quarters; bp a day of a whole place: net -1.09, spread 0.86, error given 0.93, before costs +0.63; first look: PAYS 0%, UNDECIDED 47%, DOES NOT PAY 53%
+nothing comes back, one draw a line: 400 worlds, 311 trades, 80 quarters; bp a day of a whole place: net -1.10, spread 0.77, error given 0.83, before costs +0.62; first look: PAYS 0%, UNDECIDED 34%, DOES NOT PAY 66%
+0.25% of the distance comes back a day: 133 worlds, 332 trades, 80 quarters; bp a day of a whole place: net +1.47, spread 0.76, error given 0.97, before costs +3.53; first look: PAYS 19%, UNDECIDED 81%, DOES NOT PAY 0%
+0.50% of the distance comes back a day: 133 worlds, 347 trades, 80 quarters; bp a day of a whole place: net +3.52, spread 0.76, error given 1.02, before costs +5.90; first look: PAYS 95%, UNDECIDED 5%, DOES NOT PAY 0%
+0.75% of the distance comes back a day: 133 worlds, 359 trades, 80 quarters; bp a day of a whole place: net +5.33, spread 0.82, error given 1.06, before costs +8.02; first look: PAYS 100%, UNDECIDED 0%, DOES NOT PAY 0%
+marks found: 1.85 at the first look, 1.90 at the last; in the code: (2.1, 1.85)
+   false alarms at a net gain of zero, one draw for all lines: first look 2.0%, the two together 4.1%
+   false alarms at a net gain of zero, one draw a line: first look 1.5%, the two together 4.7%
+   0.25% a day, the two looks together: PAYS 42%, UNDECIDED 58%, DOES NOT PAY 0%
+   0.50% a day, the two looks together: PAYS 100%, UNDECIDED 0%, DOES NOT PAY 0%
+   0.75% a day, the two looks together: PAYS 100%, UNDECIDED 0%, DOES NOT PAY 0%

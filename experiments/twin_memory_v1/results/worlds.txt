@@ -1,0 +1,2 @@
+nothing comes back, one draw for all lines: 300 worlds of 27 quarters; net -0.24, spread 1.04, error given 0.99; at a net gain of zero, t under 1.67 in 95% of them, under 2.09 in 97.5%; above the mark 2.1: 2.7%
+nothing comes back, one draw a line: 300 worlds of 27 quarters; net -0.20, spread 0.94, error given 0.94; at a net gain of zero, t under 1.77 in 95% of them, under 1.90 in 97.5%; above the mark 2.1: 2.0%

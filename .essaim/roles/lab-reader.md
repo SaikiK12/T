@@ -17,3 +17,4 @@ Limits of this lab, which no brief can lift:
 - No login, no account, no payment, no CAPTCHA, no way around a site's refusal or robots.txt. No Yahoo, onvista or investisseurs-heureux.fr.
 - Never put the owner's name, e-mail or project in a request.
 - Start no other agent or session.
+- Commands: only those that read (`sed -n`, `grep`, `git log`). Python and anything that computes or writes is refused, and three refusals in a row pause you: write the computation you want in your report, the coordinator runs it.
