@@ -1,0 +1,2990 @@
+{
+ "folder": "data/venue_hazard_c3_20261223",
+ "source": "https://api.llama.fi/hacks (1 request) and https://api.llama.fi/protocol/<slug> for 305 DefiLlama protocols or parents (scripts/venue_hazard_classes.py C3_NAMED, plus every venue on the hack list with at least $1M stolen), at most 2 requests a second, 2026-12-23T05:15Z..05:27Z. The API has no end-date parameter: each body was parsed in memory and every TVL point, hallmark and hack row dated at or after 2026-10-01T00:00:00Z was dropped before writing; no current TVL, token balance or mcap was saved. The raw body's sha256, byte count and kept/dropped counts are in fetch_log.json; 10 parent slugs answered HTTP 400 and are logged (their main child was fetched instead).",
+ "script": "scripts/venue_hazard_classes.py c3-fetch",
+ "recorded_utc": "2026-12-23T05:41:26Z",
+ "cut": "2026-10-01T00:00:00Z",
+ "requests": 306,
+ "errors": 10,
+ "raw_bytes_fetched": 1529368762,
+ "second_source": "Hyperliquid bridge, Uniswap, Aave, Curve and Drift series checked against data/vault_hazard_20261222/tvl where both exist (see docs/reviews/venue_hazard_c3_20261223.md)",
+ "files": 592,
+ "bytes": 9526572,
+ "combined_sha256": "30617f2b569b857ce61a48d1fe230d4eadaceae91a4aef5fdc2f3b3c44b699e8",
+ "subfolders": {
+  ".": {
+   "files": 2,
+   "bytes": 857486
+  },
+  "info": {
+   "files": 295,
+   "bytes": 65952
+  },
+  "tvl": {
+   "files": 295,
+   "bytes": 8603134
+  }
+ },
+ "file_hashes": [
+  {
+   "path": "fetch_log.json",
+   "bytes": 69835,
+   "sha256": "654e516073c207a67b97d8e59fe39d4ba6aa2507336d056e821a0c37466955db"
+  },
+  {
+   "path": "hacks.json",
+   "bytes": 787651,
+   "sha256": "bc8935489f5163f453c1a94232bd03b64ba42b3a07f85f81c165738f28c3c8ad"
+  },
+  {
+   "path": "info/0vix.json",
+   "bytes": 217,
+   "sha256": "2b9530b11cbdadff31bff4b0845f6704bad8cefc4e410ae3b65e35d7ced2dcdf"
+  },
+  {
+   "path": "info/1inch.json",
+   "bytes": 195,
+   "sha256": "3f10edd6a00a05a494984314b3deb0a1765ec0968f032674da635150d4909cfe"
+  },
+  {
+   "path": "info/8ightdao.json",
+   "bytes": 173,
+   "sha256": "d893ed4ab7c8bed7613c7a6ee6ba4e7ea20a0a0ad9f99a84fa197ee890372498"
+  },
+  {
+   "path": "info/aave.json",
+   "bytes": 688,
+   "sha256": "93f8c4fa4876b638b0f9a6fe3a4dbbb1ed8189dba7257aa849cfb64384705f0d"
+  },
+  {
+   "path": "info/abracadabra.json",
+   "bytes": 393,
+   "sha256": "a7371502023f86216432ddc4505ca2c3856419336f15159e1bd9485f2059621e"
+  },
+  {
+   "path": "info/across.json",
+   "bytes": 171,
+   "sha256": "be5d21d95b619358d580918d1a39264af191c7d7308ca39122930b4dbd1546e5"
+  },
+  {
+   "path": "info/aero-protocol.json",
+   "bytes": 495,
+   "sha256": "a6fdfb12767d57996e87fe2022c186f30488f98a60537e56f61811b9fd7a1c88"
+  },
+  {
+   "path": "info/aftermath-finance.json",
+   "bytes": 306,
+   "sha256": "1229512e3b0f41b2bc09214f29ded0c69a4852f717e7c3b90307f4eff61d1fb0"
+  },
+  {
+   "path": "info/afx-protocol.json",
+   "bytes": 227,
+   "sha256": "8f8fdaf1bf8dba0bd8847a4108e4ed6bbdebb6fa7d422c3a951eeb971a223781"
+  },
+  {
+   "path": "info/agave.json",
+   "bytes": 158,
+   "sha256": "79a9fa233e669a0b18c74588ba2fe33da6be5e36e1d553135af9fcec631518f2"
+  },
+  {
+   "path": "info/alchemix.json",
+   "bytes": 260,
+   "sha256": "0424cc728ead79fd533966e56338f1c391ce9147cbca822ecc580edbd2eea6f2"
+  },
+  {
+   "path": "info/alex.json",
+   "bytes": 153,
+   "sha256": "24cd405f6323d80185e8feff58a51947172a2e11b79e6f553dd08ba1f2b2383c"
+  },
+  {
+   "path": "info/allbridge.json",
+   "bytes": 278,
+   "sha256": "0669ec67a664a28171b28ab02c5c5647ea8dbd90b26f730af7f31e468792a6a9"
+  },
+  {
+   "path": "info/alpaca-finance.json",
+   "bytes": 289,
+   "sha256": "463d8b0d99fc24d7f22ff8296b9a90996b39aa31b8a297d0c9d7cfad8069af8f"
+  },
+  {
+   "path": "info/anchor.json",
+   "bytes": 200,
+   "sha256": "7d5d3f83da3ca4851035f26156d7616c201894b7d94a831cdf9aec570beea2d7"
+  },
+  {
+   "path": "info/ankr.json",
+   "bytes": 163,
+   "sha256": "ed52e4c5396c596be80267144bf28a71250cb4567c9d505188e4364e45d6ded2"
+  },
+  {
+   "path": "info/aperocket.json",
+   "bytes": 164,
+   "sha256": "7bade487faae260de8b7d6fa8bdc985e8f3c2988673068544843b5d3ea4a969e"
+  },
+  {
+   "path": "info/aperture-finance.json",
+   "bytes": 271,
+   "sha256": "12c51cddacc6e18382d5520c832bda92b0b64fedcf2d971deec899ca4350ded8"
+  },
+  {
+   "path": "info/aquifer.json",
+   "bytes": 159,
+   "sha256": "7108f5fefd5771c4a94758d84de7d16cc1c1d7f80b87a2dd5a21a9680ce07dbe"
+  },
+  {
+   "path": "info/arbitrum-bridge.json",
+   "bytes": 300,
+   "sha256": "6b1028a1c2280141ed362d859f85d1a6774b3b6d4bd648b135eef529a0806005"
+  },
+  {
+   "path": "info/arcadia-finance.json",
+   "bytes": 281,
+   "sha256": "a921a91f9ce0d051fd5aa2c3c2b42bc72ce3908665ddd0eaddd18abc5db56890"
+  },
+  {
+   "path": "info/aster-perps.json",
+   "bytes": 337,
+   "sha256": "d381af77bbf5271e1ca9c464ef930aa010ec8c0238b27870d9d506de2e54389a"
+  },
+  {
+   "path": "info/astroport-classic.json",
+   "bytes": 219,
+   "sha256": "63118e687ccdd1c2be07cb52772b5c69b9f74fa9b2c4683f04e899cb4fda749a"
+  },
+  {
+   "path": "info/astroport.json",
+   "bytes": 163,
+   "sha256": "42ba1dd53ed52cb790e827d752de37a221dd8df4d5515b78d1943b8cfdebb0cf"
+  },
+  {
+   "path": "info/atlantis-loans.json",
+   "bytes": 244,
+   "sha256": "96f8b90fbfb33aa4aa052c836f0ff6da4d5f18979ef92fe55c229bdd9ceb522e"
+  },
+  {
+   "path": "info/avalanche-core-bridge.json",
+   "bytes": 199,
+   "sha256": "b956595315c49902045a01c3cd3b49a5dbe822d09d1d0449d2935e29e7c09913"
+  },
+  {
+   "path": "info/axelar-network.json",
+   "bytes": 226,
+   "sha256": "282bb4c7ab0fcce8ca44cd21cec4e0bc04859d887926e1d2027f438503095102"
+  },
+  {
+   "path": "info/aztec-connect.json",
+   "bytes": 280,
+   "sha256": "555d59b4606dc47955cdb66720226aa52b4be45edf96ef02c95932ad1f4047b9"
+  },
+  {
+   "path": "info/badger-dao.json",
+   "bytes": 177,
+   "sha256": "a2846a3cb0e85b5b756053f61d73dc51717f02723284e41e161cd2c03ad0c542"
+  },
+  {
+   "path": "info/balancer.json",
+   "bytes": 245,
+   "sha256": "dff2a3c78fb54295809040b8f519736b50541096164c59544515b92d64806f11"
+  },
+  {
+   "path": "info/banana-gun.json",
+   "bytes": 173,
+   "sha256": "3aa2868869cbaac6a5cfde3487af944604c284fe9476e4e5a49b2580e2dbf0af"
+  },
+  {
+   "path": "info/bancor.json",
+   "bytes": 362,
+   "sha256": "9e8940dcfa0e0c7b49fd70e547c5e407d85f93dcfb264bffb999f009f526bf4c"
+  },
+  {
+   "path": "info/base-bridge.json",
+   "bytes": 179,
+   "sha256": "f54a1beac872fe89f7c8cf6cab81e1b14bf8aef7e2e5101b003b1e0b04f7c1b2"
+  },
+  {
+   "path": "info/basketdao.json",
+   "bytes": 166,
+   "sha256": "92dd034530eb4a3145ce066d9383e3a3b6a77ab7517888769c708e7ead2b22ef"
+  },
+  {
+   "path": "info/beanstalk.json",
+   "bytes": 329,
+   "sha256": "b3505c83cecad45e247961280c64585e0b317cde312b295ec0206295bb0c0bba"
+  },
+  {
+   "path": "info/bearnfi.json",
+   "bytes": 160,
+   "sha256": "4928c6af9abb1b17ac625cfbc7dffa9d102f2688a1b5985d07357e6b962fc367"
+  },
+  {
+   "path": "info/belt-finance.json",
+   "bytes": 170,
+   "sha256": "7e084734b0338038704949b0dad18b2c8f88b768d7089419d2a53bbab04b826b"
+  },
+  {
+   "path": "info/benqi.json",
+   "bytes": 256,
+   "sha256": "a8b7dd65caa447ace12ace9efe49f87e06f467283bf1be9d7ce6f678d7c9d517"
+  },
+  {
+   "path": "info/betterbank.json",
+   "bytes": 168,
+   "sha256": "8918e8c837b9e3b177c2fba1ad9923c5ac7479aaaf464fc2453de35b168fdc70"
+  },
+  {
+   "path": "info/bigone.json",
+   "bytes": 156,
+   "sha256": "03065c1c48a06b7edd6fca69f110caeb9f545db27d2d62c6ec7fa5156f6b7c1f"
+  },
+  {
+   "path": "info/binance-cex.json",
+   "bytes": 166,
+   "sha256": "ed1b28b1ce1556433cf53adbd3384df62153d84bacea964249efe9fac47ee67a"
+  },
+  {
+   "path": "info/binance-staked-eth.json",
+   "bytes": 191,
+   "sha256": "854547b0c95067a343c36f30ae8ef039ff145d81c896c8865d35ba357d123965"
+  },
+  {
+   "path": "info/bingx.json",
+   "bytes": 154,
+   "sha256": "b77cf5a0ff274b48770c7bb1a8274b789f2fea7619319f1c3f275bdaffb45e7d"
+  },
+  {
+   "path": "info/bitfinex.json",
+   "bytes": 160,
+   "sha256": "8a1ecd21fe8efb2ecd8e3047cd17ae1b4257df9ca79c707d1c90f70abad36ba6"
+  },
+  {
+   "path": "info/bitget.json",
+   "bytes": 156,
+   "sha256": "689126edf5c7c15ba3ac4950eba835c41e8717c9d880b0017cf2ec5f97be82a7"
+  },
+  {
+   "path": "info/bithumb.json",
+   "bytes": 158,
+   "sha256": "9782f8e357811413c67504a08009b409939dac44855fbcbe5e7b9e8f5eda7351"
+  },
+  {
+   "path": "info/bitmart.json",
+   "bytes": 158,
+   "sha256": "9ecdfee50fe5260908d1fdad41b332f7064cc6fa364e6e26e7b15b599b3d87dc"
+  },
+  {
+   "path": "info/bitrue.json",
+   "bytes": 156,
+   "sha256": "02f4aee5ab1b25a8cb614476326fe667a2b3b30280ac90788f804e1dd14d9bc2"
+  },
+  {
+   "path": "info/bitstamp.json",
+   "bytes": 160,
+   "sha256": "514b1ae21a90ef1ee8fd656ef795062284dc8d40469bc6447594a6c123f9280a"
+  },
+  {
+   "path": "info/blend.json",
+   "bytes": 443,
+   "sha256": "c7c1b11de4c69e89e8e08ec66bddf511af236b6be5e923bebc8c67a32ea8323e"
+  },
+  {
+   "path": "info/blizz-finance.json",
+   "bytes": 174,
+   "sha256": "ea86e591c53dc993b30de4e703043807b6981ef67679c862204f69c590478627"
+  },
+  {
+   "path": "info/bogged-finance.json",
+   "bytes": 173,
+   "sha256": "0d52e423f53d72075ae95911c6f6288b89303a3c8f821355096ee1c89f1e2a04"
+  },
+  {
+   "path": "info/bonqdao.json",
+   "bytes": 162,
+   "sha256": "6afb29f18643d2dbdefb85be63b45be81e1ba50a0380b12db0dde698b0ee1ead"
+  },
+  {
+   "path": "info/bonzo-finance.json",
+   "bytes": 221,
+   "sha256": "861db4f5ea426d78301c58e0899fdb5c7f106adffaada25ea05d38fcf5a0a3b1"
+  },
+  {
+   "path": "info/bunni.json",
+   "bytes": 241,
+   "sha256": "b8db4ebb3ce5ad2e60fe39ed0f1e1c5451f6ed331b3bc488bec2af98427c30f3"
+  },
+  {
+   "path": "info/bunny.json",
+   "bytes": 156,
+   "sha256": "64280880fb6980abdede8a6e6ba1e0a524d13cd6c06a4890f75ac627d8ed459d"
+  },
+  {
+   "path": "info/burgerswap.json",
+   "bytes": 165,
+   "sha256": "7e87e29ed65061c7dff00c83f98f4b93568632e020476363eda5c6192c325894"
+  },
+  {
+   "path": "info/bxh.json",
+   "bytes": 151,
+   "sha256": "9905c3dc946d180a940218e52b45f685ea1792e6558602ff2e3f4cc26740e4ad"
+  },
+  {
+   "path": "info/bybit.json",
+   "bytes": 154,
+   "sha256": "ed305700154332e8720ee02f9ec3f13132fcaa197a052d2cc78bd7247e87243c"
+  },
+  {
+   "path": "info/camelot.json",
+   "bytes": 217,
+   "sha256": "16c1ec9b1e039448dfe45b19ee977eab5a43dbcf9f09cdf9b164e267cd778a6b"
+  },
+  {
+   "path": "info/cashio.json",
+   "bytes": 156,
+   "sha256": "991614d1128d102dfd6fdd151e69b6b6fd50bd08412fd43ce3abdb0ea067d697"
+  },
+  {
+   "path": "info/cetus.json",
+   "bytes": 217,
+   "sha256": "b9534df43f57efecbcc912b8f66b4a1935106d8eead01a758b1075acb09d9293"
+  },
+  {
+   "path": "info/chain-fusion.json",
+   "bytes": 182,
+   "sha256": "801f223080e23ddf4c0cc1cca86019afe4ca8591e84563376850635bbd989ab9"
+  },
+  {
+   "path": "info/coindcx.json",
+   "bytes": 218,
+   "sha256": "8d5b508efa482f567c1750d0b79ff5307596bad0f2d1508be8524bc1a08b0eaa"
+  },
+  {
+   "path": "info/coinex.json",
+   "bytes": 156,
+   "sha256": "95ecefc5be0c48dcd4073d69ca077ef0d9cae82c9dd54de6dd5cf09c9a7250b0"
+  },
+  {
+   "path": "info/compound-finance.json",
+   "bytes": 302,
+   "sha256": "550713b3104b8a0663c0a6ebde870fa8987c0d1643613a1eaf514dd8da62821a"
+  },
+  {
+   "path": "info/conic-finance.json",
+   "bytes": 240,
+   "sha256": "ee979411e96e80728d41fad0ad095fea7ff4ed00b5b03654284646999b2f31c6"
+  },
+  {
+   "path": "info/cork-protocol.json",
+   "bytes": 218,
+   "sha256": "9ded745b4cb55325571eeef99008bba75a0151eb498eb8bb626972b1cd9eb43d"
+  },
+  {
+   "path": "info/cover-protocol.json",
+   "bytes": 178,
+   "sha256": "3fa1aa3a61030ba773e46c2bf1dcbd58909b888a2fe7f302c031f6afeb58c63a"
+  },
+  {
+   "path": "info/cream-finance.json",
+   "bytes": 233,
+   "sha256": "56e6c05fd47864ae724832d719324f5a9a5c8280e7100c14479a891888f530c7"
+  },
+  {
+   "path": "info/crema-finance.json",
+   "bytes": 171,
+   "sha256": "45806d8ce5fd3809b32c8d1abb81b02acc0e4dcaae0058394ac4a75216cf25c5"
+  },
+  {
+   "path": "info/crosscurve.json",
+   "bytes": 179,
+   "sha256": "39cab9df98a86428e6f1b4a20ad969648a163a5751e745dc5ebf26c2d735aa4e"
+  },
+  {
+   "path": "info/crypto.com.json",
+   "bytes": 258,
+   "sha256": "a00d5eab412e92db91c90fd75e616769d801aba7864d42bb70cd5d7d5530880f"
+  },
+  {
+   "path": "info/curve-finance.json",
+   "bytes": 735,
+   "sha256": "278a965c822bb6070d52422a68afb60a8c75b5f19867d5e4e27b10e57e1e5cb2"
+  },
+  {
+   "path": "info/cypher.json",
+   "bytes": 164,
+   "sha256": "664e3c9d7a82c46f3944eb17689f6335086d73d43d2ae0dffdb1d2ca95c5b695"
+  },
+  {
+   "path": "info/dao-maker.json",
+   "bytes": 212,
+   "sha256": "3fce70f1ce64fb07e4c634e6c0b3cf91589e0a62f5df9088ccbb9db39f93a4f2"
+  },
+  {
+   "path": "info/defrost.json",
+   "bytes": 158,
+   "sha256": "12b8566c064ed72d80c40eb0de28932ca58a16b02a6b5722f5a7e237377f6771"
+  },
+  {
+   "path": "info/deltaprime.json",
+   "bytes": 178,
+   "sha256": "03fd8c7533f32bf2d8aeb83a7978d705b65a0a41b0608ddd4cd0e1bec089b1d5"
+  },
+  {
+   "path": "info/deribit.json",
+   "bytes": 158,
+   "sha256": "3b5bc2b26fc5062ae837cc8d3228371568857d9f56edcdcdf12006bc21d11027"
+  },
+  {
+   "path": "info/deus-finance.json",
+   "bytes": 168,
+   "sha256": "4547e5bfa14a3a423a3cf71a4c739c9da84605195cb4c4a1e3d80b5e670e4999"
+  },
+  {
+   "path": "info/dexible-v2.json",
+   "bytes": 175,
+   "sha256": "785b1ad4f086a20ead91f30710dd2b2d4f43040b7c6afdbe31557d8eb49474f5"
+  },
+  {
+   "path": "info/dforce.json",
+   "bytes": 257,
+   "sha256": "38e8b4495cc242770068e650fab14745cf16ec02c423defbb8e95e39c03eb72d"
+  },
+  {
+   "path": "info/dfx-finance.json",
+   "bytes": 216,
+   "sha256": "f847cffd00cd43adae5c302f12221b00515a2e53869070233a7010cae75f782b"
+  },
+  {
+   "path": "info/dodo.json",
+   "bytes": 188,
+   "sha256": "4640636d5bf60e7b948bec3ee198dbe1eec24701ea60ca044a50092259551a6c"
+  },
+  {
+   "path": "info/dough-finance.json",
+   "bytes": 174,
+   "sha256": "260e0d0b4bf1871709a03ccdf7d8d56ce5860d71b4808fa2943fc3c84d74f78c"
+  },
+  {
+   "path": "info/drift-trade.json",
+   "bytes": 262,
+   "sha256": "70d9c962efedfa0260a6f8e142f61ea573257a71d3c949b9b0e31867dc42ca77"
+  },
+  {
+   "path": "info/drift.json",
+   "bytes": 231,
+   "sha256": "9925be397b6b1c64d8ce9fa64cf2d3ac9be62cc52fab75745f073e6edcebe8f7"
+  },
+  {
+   "path": "info/drop.json",
+   "bytes": 163,
+   "sha256": "f5f52b90a0367e4fd1cb24bd94735a37a64c6139196da292b257eba1ca701142"
+  },
+  {
+   "path": "info/dxsale.json",
+   "bytes": 162,
+   "sha256": "eeca3f4423b23fa6035c0990503d62dda0ca1e8dbf27be0738c06cc9739ba040"
+  },
+  {
+   "path": "info/dydx.json",
+   "bytes": 278,
+   "sha256": "03fb78ccf0cc33dc15c07db1f1e2f08bd03b93c98b196d85d2e70c94e8b4bbed"
+  },
+  {
+   "path": "info/ekubo.json",
+   "bytes": 206,
+   "sha256": "49ed13af5094ab79d1fc20e26fc861f8a19c5476b7252a915051202128f79e01"
+  },
+  {
+   "path": "info/elephant-money.json",
+   "bytes": 174,
+   "sha256": "d277648c456a0f72c3ad898370e3852c150d2258ca7ed97a93b522bcc16690a0"
+  },
+  {
+   "path": "info/eralend.json",
+   "bytes": 162,
+   "sha256": "14e644d66aea69f696acbf03425a2212b3cdb1e07df65ddc73a3398b2a6e2989"
+  },
+  {
+   "path": "info/ether.fi-stake.json",
+   "bytes": 329,
+   "sha256": "790e3a493ad3cd4a9c6d601219a0557f4972bea894f346375656d0c844694d60"
+  },
+  {
+   "path": "info/euler.json",
+   "bytes": 325,
+   "sha256": "b2abc2a1f8d875b6b44020f7e703281567e0bdc48fe714cb5d5fe90faa018f5c"
+  },
+  {
+   "path": "info/exactly.json",
+   "bytes": 162,
+   "sha256": "cbfebee011bde1405419bd782ec6da6b7495390228ae3e852fda04035b44fc62"
+  },
+  {
+   "path": "info/exmo.json",
+   "bytes": 152,
+   "sha256": "1874d60ec86e7f736706582d2bb63fe55ab452343403dd14ba756996fe0c05db"
+  },
+  {
+   "path": "info/fegex.json",
+   "bytes": 159,
+   "sha256": "2f458461abcc4ec7631a351078c39d07ded1d881441b1316f73615bc382aadb2"
+  },
+  {
+   "path": "info/finnexus.json",
+   "bytes": 228,
+   "sha256": "0c3c925bc780b2531eb5f77d14564b9fa0ad237be9e89e3b3bf3ada740ff7111"
+  },
+  {
+   "path": "info/float-protocol.json",
+   "bytes": 174,
+   "sha256": "55b1a6337385f9bc0f5442f699ed87cd2b7184cb58c51ae061467ad96c8857f0"
+  },
+  {
+   "path": "info/flooring-protocol.json",
+   "bytes": 190,
+   "sha256": "496f90251e384de10a0f8a071015b13dc66e96bdac6716dfad68ff95b224c96a"
+  },
+  {
+   "path": "info/florence-finance.json",
+   "bytes": 176,
+   "sha256": "96c807d0216fca49172fd49ca5eb055c4f61c32760ff7fcf32ed861aa8481f80"
+  },
+  {
+   "path": "info/fluid.json",
+   "bytes": 233,
+   "sha256": "3161c2e6696892120ee5dda73973478b691991488ad7ddc3150dd4342a74e137"
+  },
+  {
+   "path": "info/foom-cash.json",
+   "bytes": 166,
+   "sha256": "cfd14daa7002e2a0ebe9419b8a769be8e5938277e7366358a3b383072c4abc14"
+  },
+  {
+   "path": "info/fortress-loans.json",
+   "bytes": 176,
+   "sha256": "b4d3e84661c2fa89a8d2fd4cb3cf5e3dcde0519600602e9dca9906f784733252"
+  },
+  {
+   "path": "info/frax-finance.json",
+   "bytes": 303,
+   "sha256": "f47df51cdbc1fb4569a83e6030781b485a7b8f4e1b0fa1f23ef1f242e5a366bf"
+  },
+  {
+   "path": "info/furucombo.json",
+   "bytes": 167,
+   "sha256": "ce4bede9f8b0132f392ade2e689eca083a27f5777873287a62bb7aa0efd49ae7"
+  },
+  {
+   "path": "info/gains-network.json",
+   "bytes": 419,
+   "sha256": "1a53a3e1df0535bed9fd5443f5d0e1ea343ca6e9e491ac5273eedaee7b100928"
+  },
+  {
+   "path": "info/gamma.json",
+   "bytes": 168,
+   "sha256": "380d442d64104e77e2806a470ee42753c4cfc120544ca8b5802d07a6ebf11edc"
+  },
+  {
+   "path": "info/garden.json",
+   "bytes": 216,
+   "sha256": "20105d8d1785c8e759b9158e3d6c6f58f5011a243d3034814e34ce26e6843964"
+  },
+  {
+   "path": "info/gate.json",
+   "bytes": 152,
+   "sha256": "2e23aa3f8f7ae52df140f2be27809e82fb190536c7a7a661b5f9614d6546465a"
+  },
+  {
+   "path": "info/geist-finance.json",
+   "bytes": 237,
+   "sha256": "9a0601c3963325042c2a34772e37797baacaab10641e7645611a5fe32674213e"
+  },
+  {
+   "path": "info/gmx.json",
+   "bytes": 282,
+   "sha256": "1ad4aa02f6e6c00b317b926997f1c3496b177a4c9fe7f248b489e43124b0d118"
+  },
+  {
+   "path": "info/gnosis-pay.json",
+   "bytes": 179,
+   "sha256": "76935a31c964331d597588f0b224894665b45a0c2a22e36215e1c79c3d88be5d"
+  },
+  {
+   "path": "info/goledo.json",
+   "bytes": 216,
+   "sha256": "b039e28aa4f4bfd706484a1b4d9c48fdf04196a95ac069346b4b806979d724f0"
+  },
+  {
+   "path": "info/gooddollar.json",
+   "bytes": 166,
+   "sha256": "ccc1688b332a2b84c603db74330e8fb78444b669fc5bc9aa192b7ec21e2f46cf"
+  },
+  {
+   "path": "info/gravity-bridge.json",
+   "bytes": 175,
+   "sha256": "276f7780456b6f59835a820592ee4fd67cd7b66d18c7e9ed9d672225c44c5dcf"
+  },
+  {
+   "path": "info/grim-finance.json",
+   "bytes": 170,
+   "sha256": "2ccc4c05d6a6de6958d07d6f0cc60059381ce1d47f1abd49b6ff3f18f883a806"
+  },
+  {
+   "path": "info/growth-defi.json",
+   "bytes": 168,
+   "sha256": "a025ed04f9f4d695ce99952223949a8f70f200c691ae3e5f234430b7dca157ed"
+  },
+  {
+   "path": "info/harvest-finance.json",
+   "bytes": 187,
+   "sha256": "d106e995a8cd1addc8090ba8e3192fe9bc5de2f64f6af0645521a1b4fc7257f9"
+  },
+  {
+   "path": "info/hop-protocol.json",
+   "bytes": 183,
+   "sha256": "672c14c6be5363b8326a90984f089f5367118999ab6b90e75d788655aa2d980c"
+  },
+  {
+   "path": "info/htx.json",
+   "bytes": 203,
+   "sha256": "a588eb94ef200177e78dc99d7c3b91e46a0475dbf7789247e3357c91462fd87f"
+  },
+  {
+   "path": "info/humanity.json",
+   "bytes": 178,
+   "sha256": "a1fcff3e0dc4069a9484b7d981ec9cdc4b4805c99ae0c5900f603905f915c83a"
+  },
+  {
+   "path": "info/hundred-finance.json",
+   "bytes": 238,
+   "sha256": "052e7e4cd7fa4cf5ff7d303daf8050b2e17e58f92a9cb4ef7787679c0447e847"
+  },
+  {
+   "path": "info/hyperliquid-bridge.json",
+   "bytes": 363,
+   "sha256": "29df977b3765ec2f13d66fc6fc86ac7ba5c684072119fbbd1957c05f84a9a3a4"
+  },
+  {
+   "path": "info/hyperliquid-hlp.json",
+   "bytes": 362,
+   "sha256": "3ba2dd80e12612aa856dbbd2e424e0107684d346a2e0ee9d2bedc05b629522ac"
+  },
+  {
+   "path": "info/hyperliquid.json",
+   "bytes": 329,
+   "sha256": "ae78fd7dcd30d5233ab0b08626658001bdf82ef3a8f803bf876d08f07eb4de3d"
+  },
+  {
+   "path": "info/hypervault.json",
+   "bytes": 216,
+   "sha256": "b3f8249a886a04e32d570a159e2f13426daf36beff7dcd7c57ff9e82f57f71eb"
+  },
+  {
+   "path": "info/indexed-finance.json",
+   "bytes": 228,
+   "sha256": "a31e806e6bb34fb55e42ae3a2b4ad21df954bcb87ae1527cd304c0cebbc56357"
+  },
+  {
+   "path": "info/indodax.json",
+   "bytes": 158,
+   "sha256": "e4e1293dd15f9d1f8b5735d0fcf01aff7ec7f7fce14055c935339f5c6cb7163a"
+  },
+  {
+   "path": "info/inverse-finance.json",
+   "bytes": 397,
+   "sha256": "5fee7fbd62f05afc050c6d5a88160847f6722f435add9d09f529644647988460"
+  },
+  {
+   "path": "info/ionic-protocol.json",
+   "bytes": 176,
+   "sha256": "8870e8cf7de9957cb3162033b541b34df177703bfcda7da67ed11f5f58516858"
+  },
+  {
+   "path": "info/iotube.json",
+   "bytes": 199,
+   "sha256": "d8f92649fce3ea5ff3e257800f63599570d7ebcf73e0d0880d6800a7b8574c54"
+  },
+  {
+   "path": "info/jito.json",
+   "bytes": 238,
+   "sha256": "3f2fa7deeb7ef11b2ee4e60972e017580b9be7cdec7d816d3e6f31988b76f3e5"
+  },
+  {
+   "path": "info/joe-dex.json",
+   "bytes": 312,
+   "sha256": "68412fbcc512529974ec54e94e3d48f0cd88e88c3106c22849b3560078ad5b3b"
+  },
+  {
+   "path": "info/jupiter-perpetual-exchange.json",
+   "bytes": 706,
+   "sha256": "77d5931aac94ffc04491b04beea59863a441c29920d105932099415caf1c47c1"
+  },
+  {
+   "path": "info/justlend.json",
+   "bytes": 295,
+   "sha256": "46e6303ea07a6be5bf723cdd7cd8c2963236f7fd9a01ae0e839f8717fc34a08a"
+  },
+  {
+   "path": "info/kamino-lend.json",
+   "bytes": 271,
+   "sha256": "4dc1b6572fa22fd72a43928857278a8baebcb934328356a4aa718def4e0dcba4"
+  },
+  {
+   "path": "info/kelp.json",
+   "bytes": 224,
+   "sha256": "771c44097559b8f90e974f488ae538a86756f1874bfa53b99b477c57e11fb159"
+  },
+  {
+   "path": "info/kiloex.json",
+   "bytes": 164,
+   "sha256": "6e9950f54070c483de991fbfbc70a452171ccb408665f56d1e5629a5d916acc2"
+  },
+  {
+   "path": "info/kinto.json",
+   "bytes": 204,
+   "sha256": "91b5e5173f0975ab3685d00012aa1fa77631779e88fa6fd9c313c7b087e0812d"
+  },
+  {
+   "path": "info/kraken.json",
+   "bytes": 156,
+   "sha256": "716f7d56bfed8a4f3ed5d4795a34adad85744e9781de1b87b581cedc54d9924d"
+  },
+  {
+   "path": "info/kucoin.json",
+   "bytes": 156,
+   "sha256": "1b98cdabcacba88592dba89afd26b2633b0d8e7cafb16c2deb778d3aa7f52863"
+  },
+  {
+   "path": "info/kyberswap.json",
+   "bytes": 330,
+   "sha256": "85f0561ba6b895c4123dbb108bc480f31bdabc3a20d96487331be06743c57702"
+  },
+  {
+   "path": "info/layerzero.json",
+   "bytes": 258,
+   "sha256": "66576f211db0651824407a47a99892f8638d16e17af2eba805f73cb68bc66fde"
+  },
+  {
+   "path": "info/lendhub.json",
+   "bytes": 162,
+   "sha256": "eb867f3c14c9b8348fd6d0f63ab4cb79a3c91c4d7ae64b275ed06f6c4777ec98"
+  },
+  {
+   "path": "info/levana-perps.json",
+   "bytes": 224,
+   "sha256": "b1e9f2d15631542a84af82268eb27e7df23a58a60f038124b0d174c47f3269b8"
+  },
+  {
+   "path": "info/level-finance.json",
+   "bytes": 219,
+   "sha256": "338701d533b4238cb9f6644d4154fa1225da1672e134c8b8be91341306121f8a"
+  },
+  {
+   "path": "info/lido.json",
+   "bytes": 442,
+   "sha256": "83c283adff9cf05847839fe5b742184c446c48a2157db59b07187e4d0a71da07"
+  },
+  {
+   "path": "info/liquity.json",
+   "bytes": 305,
+   "sha256": "ed5118c1851dc5f3cb0c48a2a1db1ea66330d98311119f2a0df2536b9749c4ea"
+  },
+  {
+   "path": "info/lnd.json",
+   "bytes": 154,
+   "sha256": "65f6ca973201b653e67f88df59e76a4236f24c9af4012ce6debe4f81b8a4b820"
+  },
+  {
+   "path": "info/lodestar-finance.json",
+   "bytes": 230,
+   "sha256": "4f4dbc0a5cd4650dc0a8edbe869c1468a0b8ebd7a94f9dadd13ceb029ffd4f9c"
+  },
+  {
+   "path": "info/loopring.json",
+   "bytes": 161,
+   "sha256": "00ec9a14a3fbccc135b216a44e5df2d931b924695ed68e52b219ca1ac4234166"
+  },
+  {
+   "path": "info/lympo.json",
+   "bytes": 157,
+   "sha256": "c8368547516187e9fead7af29ca723d417ee69fe471447202e8a434b8d86cf32"
+  },
+  {
+   "path": "info/magnate-finance.json",
+   "bytes": 178,
+   "sha256": "42f0ea782052f76fd9c35f347cd2104922c802a4d2a9759a744d20eb4b93d890"
+  },
+  {
+   "path": "info/magpie-ecosystem.json",
+   "bytes": 273,
+   "sha256": "b392b2903ae4a1603ea0502d1847a98a893e21bf7b6c75d8f8a9e265fe8e55ee"
+  },
+  {
+   "path": "info/makina.json",
+   "bytes": 178,
+   "sha256": "bd9cd5a3c4b118b489eed0fd502d82366150e016b731a257a948ed18e40b5969"
+  },
+  {
+   "path": "info/mango-markets.json",
+   "bytes": 263,
+   "sha256": "df626541dc536c21e0f205a69921191ca367e6836785e1e26901c5372ceb38e9"
+  },
+  {
+   "path": "info/marginfi.json",
+   "bytes": 194,
+   "sha256": "29fd27c62d36551711b47b30d9ac71fc9c80c923085c70d2547454d8344a39bf"
+  },
+  {
+   "path": "info/marinade-liquid-staking.json",
+   "bytes": 349,
+   "sha256": "95d5833b166011a115515f72ed5318843e3b895a79440175f2cfe6ac8c55d952"
+  },
+  {
+   "path": "info/matcha.json",
+   "bytes": 164,
+   "sha256": "ef4c3118624f363fa454024562972e60a58c63ea4e15148eb38245df3929ea76"
+  },
+  {
+   "path": "info/maya-protocol.json",
+   "bytes": 185,
+   "sha256": "9449b7af15f8b768a1fc38f60e39d284338a890cf73bb64766992ee629b6db25"
+  },
+  {
+   "path": "info/merlin-dex.json",
+   "bytes": 165,
+   "sha256": "5665546b5115b85b2e5cdb3b21a20c69190d5fcd65f6bc88c50ff15a8e18d85a"
+  },
+  {
+   "path": "info/meteora.json",
+   "bytes": 306,
+   "sha256": "70375f0db8956e2d9ec4fb4a5b351bd678a6f72f4d647489d3e19f2fe5376fed"
+  },
+  {
+   "path": "info/mirror.json",
+   "bytes": 257,
+   "sha256": "7e397f89e3fc2a68a095af6243bc863496af12da06dd8c0e8bac70b90fd00a4a"
+  },
+  {
+   "path": "info/mm-finance.json",
+   "bytes": 419,
+   "sha256": "7ceed5ecf7d9bf9b32db01444cd9388287579739bff4c0b0d2b84d00a9ca020a"
+  },
+  {
+   "path": "info/moby.json",
+   "bytes": 200,
+   "sha256": "bb2e43460b89aece3cc6fcba95a0ea702c15c7ae12c19a3a84e132800e2ee205"
+  },
+  {
+   "path": "info/monox.json",
+   "bytes": 207,
+   "sha256": "665a7a6c290351df27d37ae3dc99042967ae7f1ea65cff4211069d6fe6c30fed"
+  },
+  {
+   "path": "info/moola-market.json",
+   "bytes": 172,
+   "sha256": "06ec448418429effa9b18d691212b8573a85edcb33f8f301f59e48d8f8191764"
+  },
+  {
+   "path": "info/moonwell.json",
+   "bytes": 266,
+   "sha256": "5caae50323ba1343f4f573f9fc3c7b459080d6e186722ef10275578132f26951"
+  },
+  {
+   "path": "info/morpho.json",
+   "bytes": 295,
+   "sha256": "4701c5575d6b6232a1dde4056295dbb6b4cd66889d36beaf54dc1fcfc5364ddf"
+  },
+  {
+   "path": "info/mozaic.json",
+   "bytes": 158,
+   "sha256": "1940022d58f72e0f1eceac00c9119233978ff7ca5dfe290a66687e9572ed845f"
+  },
+  {
+   "path": "info/multichain.json",
+   "bytes": 207,
+   "sha256": "b847aedab6a87a517ea3d2633c2911b1c400e2ff636f2c5fe93f9f405585e7e9"
+  },
+  {
+   "path": "info/munchables.json",
+   "bytes": 165,
+   "sha256": "f6b4a9a044daa25f2fee3d58b77925381ef200f90b56f5b7a03f3dc29b5b48cb"
+  },
+  {
+   "path": "info/navi-protocol.json",
+   "bytes": 253,
+   "sha256": "f60916c5fdb0a307af2745f21a7c9a3deb02a556e1e733f7022e6b49734ea1d4"
+  },
+  {
+   "path": "info/neko.json",
+   "bytes": 153,
+   "sha256": "11cbb36df55a199c7196dc27300eb8a6dbd776759c2d356dd96287c4eb3d1faa"
+  },
+  {
+   "path": "info/nemo.json",
+   "bytes": 200,
+   "sha256": "e97146bcf372ded2f8dca316ea1f981826e8b1ff82b49635274a9105cc37f740"
+  },
+  {
+   "path": "info/nfprompt.json",
+   "bytes": 172,
+   "sha256": "4994be36c2b7bbe1e7422098dc019047c838cc73d8a2937a426672bca9a4cee7"
+  },
+  {
+   "path": "info/nirvana.json",
+   "bytes": 214,
+   "sha256": "52933968b93179473847a855a6edc27d78c01a1cc3d5225883b986d359f4b977"
+  },
+  {
+   "path": "info/nomad.json",
+   "bytes": 157,
+   "sha256": "2d8a19c3a92272d976b3da36417bba9e0a1d4f73bf7983242d26e32a3bcf0879"
+  },
+  {
+   "path": "info/nostra.json",
+   "bytes": 365,
+   "sha256": "421e2102f3cd10bbad233789763c9441c00d35b4ead6d3e4f59f5c70720a9eb2"
+  },
+  {
+   "path": "info/notional.json",
+   "bytes": 384,
+   "sha256": "0663be1ca17adef103174301b2101bba4f745536a240cead2e50241462ee2922"
+  },
+  {
+   "path": "info/ocelotdex.json",
+   "bytes": 163,
+   "sha256": "82c05fd0d836139e745e2ea9acfd51ebb1f2c37c7d1989004674070e12ae436f"
+  },
+  {
+   "path": "info/omm.json",
+   "bytes": 154,
+   "sha256": "e62a20271e95e17de6b2abc6b9660d8bdff2aed3d4025aff7303c09198c417ae"
+  },
+  {
+   "path": "info/onyx.json",
+   "bytes": 205,
+   "sha256": "9ac622e2c8200369d3941408dc8415dbc2090a7481499ff18ec01773d1080a1a"
+  },
+  {
+   "path": "info/ooki.json",
+   "bytes": 156,
+   "sha256": "8981e855706300eccfff9452e3db64d06fa774e3a4f8e25746aae97fb4862a21"
+  },
+  {
+   "path": "info/optimism-bridge.json",
+   "bytes": 297,
+   "sha256": "5f753ae40c8ef63ebbb4b92ba1ff91587041606e4d875c831d178d5de51703d6"
+  },
+  {
+   "path": "info/orbit-bridge.json",
+   "bytes": 171,
+   "sha256": "732e8db7fc5555aaf1168ed35475154d94478af2d3caf4eaa9f9fda244a5faef"
+  },
+  {
+   "path": "info/orca.json",
+   "bytes": 282,
+   "sha256": "facb6758105f45f482159780c690c17e63f2b0bcb85bbe24ff7948a9952496d8"
+  },
+  {
+   "path": "info/osmosis-dex.json",
+   "bytes": 167,
+   "sha256": "5df2501fad62375065e0b4852a4fc5a5e21c39da9418c7d2378fd0c04b3c5e51"
+  },
+  {
+   "path": "info/ostium.json",
+   "bytes": 164,
+   "sha256": "832462f2f329adc19c282fb100774f52aff4a6dd40d17af55889c160910fa83a"
+  },
+  {
+   "path": "info/pancakeswap.json",
+   "bytes": 452,
+   "sha256": "e5f3fb22301269b9b60fd06cfc697ac061cd8ba8022c2e4d33d3c6720ec6d8d4"
+  },
+  {
+   "path": "info/pando.json",
+   "bytes": 207,
+   "sha256": "1df03f1022cf2e79cb9f9812f1a69f3f05ca9755f0fb37fc4407ae8293a3462c"
+  },
+  {
+   "path": "info/paraluni.json",
+   "bytes": 260,
+   "sha256": "94e97269896d6bb3c60fafddf73de1bbc5ab14867ba616e9ae4155e8aa3bb2c4"
+  },
+  {
+   "path": "info/paraspace-lending-v1.json",
+   "bytes": 231,
+   "sha256": "3f0fa5142d4bed8a1278929306f654f521bee467fb0f81aef2daa160711ac30b"
+  },
+  {
+   "path": "info/phemex.json",
+   "bytes": 156,
+   "sha256": "65b0aa5cbe042ca1a87447b7881d968d117e6d3008dc76285db8a2ce9c2bc663"
+  },
+  {
+   "path": "info/pickle.json",
+   "bytes": 169,
+   "sha256": "25985c185d6f1a7931e931ee78c996e7bc3f4bea6f10ac7a95c9c36128ef72b1"
+  },
+  {
+   "path": "info/pike.json",
+   "bytes": 186,
+   "sha256": "4c51b753d47ee871203bdfdcf7b5f6fcadeb31f3cadab230a737ca92a91ca848"
+  },
+  {
+   "path": "info/platypus-finance.json",
+   "bytes": 288,
+   "sha256": "86e5b604cfbeb206125d1a6ca22295a2b648eebf2c7fa101669cf2af1aff6856"
+  },
+  {
+   "path": "info/pnetwork.json",
+   "bytes": 163,
+   "sha256": "2b3c59bc46e7d3b2ce8facfd2c36d6c9548e08490d480b8268204a2f256cfc7c"
+  },
+  {
+   "path": "info/poloniex.json",
+   "bytes": 160,
+   "sha256": "2cfb6c8a479a9b631b93cd9bc592f0e185c189debf1c0affc38fcfdbb8a576d6"
+  },
+  {
+   "path": "info/polter-finance.json",
+   "bytes": 176,
+   "sha256": "64df8163b05833088546c6fe0e7bce48f120a20a997b438584da33dbeea36723"
+  },
+  {
+   "path": "info/poly-network.json",
+   "bytes": 171,
+   "sha256": "0b035db4e36e0778519cd1892e3d03a0f407dc04599791a93e824534d9ba61ee"
+  },
+  {
+   "path": "info/polygon-bridge.json",
+   "bytes": 185,
+   "sha256": "048ff372e38c5eadf523af9f290aa1822005edd3c9c4b19b77235bc8997f2afb"
+  },
+  {
+   "path": "info/polymarket.json",
+   "bytes": 528,
+   "sha256": "c3514326224855108ce9f8529be5cfb09dbac30f39a46fef4fa7c93997c21e87"
+  },
+  {
+   "path": "info/pond0x.json",
+   "bytes": 167,
+   "sha256": "069a6d45acb1a1701f2800531d0867abd4afff878e9854aab693bdda9a27253d"
+  },
+  {
+   "path": "info/popsicle-finance.json",
+   "bytes": 190,
+   "sha256": "f012558a94ed137ee5442bdda4f1bb410a057a5282ac6ef785303a1966f2a935"
+  },
+  {
+   "path": "info/portal.json",
+   "bytes": 199,
+   "sha256": "7abfd5b002cbb31e54e22bb528bc8930eb8d6dd617d325c3118b56a5e0a59be4"
+  },
+  {
+   "path": "info/prismalst.json",
+   "bytes": 272,
+   "sha256": "02f1c535ee72c55f25753a2da8f91a6025facdf2fe47a4fca03197deb40e589a"
+  },
+  {
+   "path": "info/pump.json",
+   "bytes": 247,
+   "sha256": "7964e1c642ef688e32832287d3ccb85a9fda3439b9ecdb42ac9d6b7b547d45a2"
+  },
+  {
+   "path": "info/purrlend.json",
+   "bytes": 164,
+   "sha256": "222c388a86e0c65a4dfde55e784be3e11184ac4db65a608625078b0f9154ff3c"
+  },
+  {
+   "path": "info/qubit.json",
+   "bytes": 158,
+   "sha256": "a3a3b9d57c2f85d7cf6ee767f4d63cc64ff82821a8ba0f6194c38c33f0856e3a"
+  },
+  {
+   "path": "info/quickswap.json",
+   "bytes": 634,
+   "sha256": "f93751efdbbd0dcfc506597116a7368bda616099822376c7d5cbb42583641856"
+  },
+  {
+   "path": "info/radiant.json",
+   "bytes": 249,
+   "sha256": "3b52de0f3d9f97e858e5ae80dd83c82bbf1c3209943df1d5de4e575a87466a70"
+  },
+  {
+   "path": "info/raft.json",
+   "bytes": 152,
+   "sha256": "6367034ce9029f136184e236eab4b29b866978925bbe2eee6c87ae7ba888c231"
+  },
+  {
+   "path": "info/rari-capital.json",
+   "bytes": 278,
+   "sha256": "3d0d6dd736c3a30f14ba14b88952cb33e8a585353597e9e476d1a1d34e26df6c"
+  },
+  {
+   "path": "info/raydium.json",
+   "bytes": 290,
+   "sha256": "e2f56fb12a92c5303df820e55571cac95b81ec77a23b0ecaeaf45c1e08d7e38b"
+  },
+  {
+   "path": "info/resolv.json",
+   "bytes": 200,
+   "sha256": "503c4a34f106cbc930b4087d6547cf5c36d1ca21597de57bbeaae62de75c9b16"
+  },
+  {
+   "path": "info/resupply.json",
+   "bytes": 164,
+   "sha256": "c9147d268789757b0946a70db538e2ae9b5757462a82305769cd0138b6c1cc73"
+  },
+  {
+   "path": "info/revest-finance.json",
+   "bytes": 180,
+   "sha256": "3b281925cd86a7b968d200e75de83853fe322b4fd7303e050354a6d1b064abdf"
+  },
+  {
+   "path": "info/rhea-finance.json",
+   "bytes": 356,
+   "sha256": "f5c3cf3c6dd19e2c366c2c6e8d943c671ca1a359a9eda3c7cb2648fc620f7ff0"
+  },
+  {
+   "path": "info/rho-markets.json",
+   "bytes": 170,
+   "sha256": "40a24619f1f093dbc390c929a8523f7888926d8f9692b439e1b4306830878311"
+  },
+  {
+   "path": "info/ribbon-finance.json",
+   "bytes": 236,
+   "sha256": "b13b312256c97985445543e1700f2173da6e439c6ac047fd1989e446ad01dea9"
+  },
+  {
+   "path": "info/rikkei-finance.json",
+   "bytes": 176,
+   "sha256": "d80ab36c36b190131ffd88c1c14b22ac1096b691a93d89a09050f65df7ff9160"
+  },
+  {
+   "path": "info/rocket-pool.json",
+   "bytes": 177,
+   "sha256": "cf329b16cb1abe966aec8f78f728e40676819c0423132347ce180f5768d44a8f"
+  },
+  {
+   "path": "info/ronin-bridge.json",
+   "bytes": 181,
+   "sha256": "0fc60e977b69a9b6dcc73a85094aea3047d857d02d1e1f9b4bcc6a63970b0d87"
+  },
+  {
+   "path": "info/rubic.json",
+   "bytes": 221,
+   "sha256": "9077e474d42f37c7643673a7b384b10e5d8860445d5d4e65b3a3040d5d37b829"
+  },
+  {
+   "path": "info/saddle-finance.json",
+   "bytes": 173,
+   "sha256": "4e0ac48ce3b4df0522beab3825d1dfb1896511da79e7f804fa55a5d0529917e6"
+  },
+  {
+   "path": "info/save-protocol.json",
+   "bytes": 317,
+   "sha256": "1af8f5b2467d796ac99a884860d86f67ee6b7d6b346a319f32e4999dc499029f"
+  },
+  {
+   "path": "info/seedify.json",
+   "bytes": 164,
+   "sha256": "a41d40c2e3e6a5170b244ffeb7a1183a22426d8a50128cf64757d14df496600a"
+  },
+  {
+   "path": "info/seneca.json",
+   "bytes": 156,
+   "sha256": "0e0a28686c78286ed8e17fd2d2ec278002ffad9099aedd2f404485c1a78fbe34"
+  },
+  {
+   "path": "info/sentiment.json",
+   "bytes": 226,
+   "sha256": "7e1ab245f20cf15d930921f7150953c27e2654579275f8a561b879177891698c"
+  },
+  {
+   "path": "info/siren.json",
+   "bytes": 158,
+   "sha256": "235b90a76484aea6ea98e45a612e7e72696766268a0d72b31061a75403cb61ec"
+  },
+  {
+   "path": "info/sirio-finance.json",
+   "bytes": 174,
+   "sha256": "3708c6d4fa6c77b6c5b816ad4f6bcc9c9205917781086cc539b56b31343ebde1"
+  },
+  {
+   "path": "info/sky-lending.json",
+   "bytes": 242,
+   "sha256": "0a74c8e7ef024dfe976ecd610b2bde6dc6198fd462b5d7e3de2592c63195d77e"
+  },
+  {
+   "path": "info/snowdog.json",
+   "bytes": 171,
+   "sha256": "d49c2544a91421e5bbbceb8c0108661a7ede58f3907936164192276d9164bf0f"
+  },
+  {
+   "path": "info/solrise-finance.json",
+   "bytes": 178,
+   "sha256": "ac856f6128872fac5b27be15bb9bc1a5d367d7e27b3cf0eecb175efbc5519752"
+  },
+  {
+   "path": "info/solv-protocol.json",
+   "bytes": 312,
+   "sha256": "1026d6df774838276ee90b99a7119e9a82d74654a95ddd430926ec10b87adfdf"
+  },
+  {
+   "path": "info/sonne-finance.json",
+   "bytes": 174,
+   "sha256": "b3b5171fd30c3cf53c1ea003f92077a1398d4f6f10e915d4119ad0646dc12416"
+  },
+  {
+   "path": "info/spark.json",
+   "bytes": 224,
+   "sha256": "2dff36dc828c75c089e93a7b20918a65f2e1ee9c88cdda6cf2c1d64ea82a2f0a"
+  },
+  {
+   "path": "info/spartan.json",
+   "bytes": 159,
+   "sha256": "0e94ff78bcbd46b361c57ab1ecc7a9026254df03d6096775338fc780caa81836"
+  },
+  {
+   "path": "info/spookyswap.json",
+   "bytes": 238,
+   "sha256": "2504082302809dd92e46dd407797f4749222b5a409438467a98046068461a27a"
+  },
+  {
+   "path": "info/stargate-finance.json",
+   "bytes": 230,
+   "sha256": "311d9742a549d2255f0d4708aca00489c011560c3579a31d23d920fb76ebda60"
+  },
+  {
+   "path": "info/starlay-finance.json",
+   "bytes": 178,
+   "sha256": "0890f6f5e026b400859c923c52a102e9eda0d042c560916ad4076f9b1e5ec443"
+  },
+  {
+   "path": "info/steadefi.json",
+   "bytes": 174,
+   "sha256": "072e02efa1d730018d1c2374c9aeb1b6a8db280b505c755d66bba2b8d183465c"
+  },
+  {
+   "path": "info/step-finance.json",
+   "bytes": 182,
+   "sha256": "424b36cb06ef5bb1601dd0ae7e1c07c9aecd6e621f2252d0effbf9c79e6bfc20"
+  },
+  {
+   "path": "info/summer.fi.json",
+   "bytes": 272,
+   "sha256": "7cb4434412cef27ddcf84da12a9b4ed334c9a5d5548bb965a88c02be232cabfe"
+  },
+  {
+   "path": "info/sun.json",
+   "bytes": 273,
+   "sha256": "022540214ed60ba41613ff6221be9835c3109e24ce7d0f4ad02fe15dd7890f07"
+  },
+  {
+   "path": "info/superfluid.json",
+   "bytes": 169,
+   "sha256": "3a4d2e6081e40cc944b28e74e8781b6a6e080a14b6762c0e1ac04f4ff9c9a9cf"
+  },
+  {
+   "path": "info/sushi.json",
+   "bytes": 395,
+   "sha256": "41abc132c6e924b557d5fd18f93bd3d062a228bc4432b41e15aca7b094ff2931"
+  },
+  {
+   "path": "info/swaprum.json",
+   "bytes": 159,
+   "sha256": "46c212208dedbdf6ff2409354d220c4d33bd516a7f2d037aa67fd77e9635ff44"
+  },
+  {
+   "path": "info/swerve.json",
+   "bytes": 157,
+   "sha256": "8a31501455e0c86a67e6c752f36f8a55e24f99ef3ed60ebfdeb095924cda346f"
+  },
+  {
+   "path": "info/swissborg.json",
+   "bytes": 162,
+   "sha256": "f3b6c8f76849358db64e8911921728813379ab5d38807e5e042a9e2ede113fb3"
+  },
+  {
+   "path": "info/synapse.json",
+   "bytes": 277,
+   "sha256": "0916c4c5586231bc40c71b56dc0d32d0274e2ada6826c2a27635a0f4baf0f51e"
+  },
+  {
+   "path": "info/synthetix.json",
+   "bytes": 232,
+   "sha256": "5d518dc66797213351548579f94f11e4797054c55a0430554bbf96b7f7a03014"
+  },
+  {
+   "path": "info/taiko-bridge.json",
+   "bytes": 181,
+   "sha256": "340e4c9bb0028b390474719c61cee7a83ab328ed5c1cd97d28cba2393f88501c"
+  },
+  {
+   "path": "info/team-finance.json",
+   "bytes": 177,
+   "sha256": "e7a62b51e711db56e93fa97c1be4b20ecfa20e657e5a38ada30cf6bb0e374d80"
+  },
+  {
+   "path": "info/tectonic.json",
+   "bytes": 164,
+   "sha256": "116793b7f98dd3852592bcc180a2de9cd2a981fae17cfa8e8000f862a9a04781"
+  },
+  {
+   "path": "info/temple-dao.json",
+   "bytes": 214,
+   "sha256": "431a33e1c356ebd66e3a5e828941f855c666cfa4eb4698d35c5c1dcbaeeb8dcf"
+  },
+  {
+   "path": "info/tender-finance.json",
+   "bytes": 176,
+   "sha256": "c91712e20b6d673629cfdd70d247790e0e5845106f01d5679a3b4e2b7373a28b"
+  },
+  {
+   "path": "info/termfinance.json",
+   "bytes": 251,
+   "sha256": "65da64ef70f47e873cca34d4edd54343ff9d696043b881c619068f74643effee"
+  },
+  {
+   "path": "info/terra-bridge.json",
+   "bytes": 211,
+   "sha256": "3433397763c7aadf94ba816174b5effb85b1c956553d711c47b96bd7f054f5b5"
+  },
+  {
+   "path": "info/terraport.json",
+   "bytes": 163,
+   "sha256": "c0be807b38ddd74c0da2f97c060303d5bc6eb504a64bf88ce65a3d3eb1fc182a"
+  },
+  {
+   "path": "info/tether.json",
+   "bytes": 170,
+   "sha256": "b1a4c52857c708287d1003f21f36506d7b5157a2b789860259df96b4ecc02c31"
+  },
+  {
+   "path": "info/thalaswap.json",
+   "bytes": 286,
+   "sha256": "1b2a87985bcecccf9ce21dd286c47fa02f2d71eb05d9426421f62cbaaadf7128"
+  },
+  {
+   "path": "info/the-arena.json",
+   "bytes": 245,
+   "sha256": "faf040f2ed22fcbb765c23a455a8ee34961c21a0a17fcde3b8a56dccae460ba5"
+  },
+  {
+   "path": "info/thorchain-dex.json",
+   "bytes": 218,
+   "sha256": "c7d9ea126276e8423a8c69fcb01141a3b83a73bdb9edb847ba7d7477ef2135a0"
+  },
+  {
+   "path": "info/tinyman.json",
+   "bytes": 206,
+   "sha256": "8c59983a694fd01c6cb002abe3d5341751e53af3789716240e5d97891af7a195"
+  },
+  {
+   "path": "info/tornado-cash.json",
+   "bytes": 172,
+   "sha256": "182fe8987288af8f45ca34f88cc1b71a87c644a88e192872866476b47b40ec2a"
+  },
+  {
+   "path": "info/treasure.json",
+   "bytes": 163,
+   "sha256": "a7af93c364e816e58ecd535a310ec6bc280698d59f8624f09a881d1bb638e12b"
+  },
+  {
+   "path": "info/trust-wallet.json",
+   "bytes": 233,
+   "sha256": "209e3082e2117335b44ecb0b4c72191223e2545702235fb51cbbdcf2802d8c68"
+  },
+  {
+   "path": "info/typus-finance.json",
+   "bytes": 234,
+   "sha256": "6729800ab817847aacda9f945eaa552a8e6bc288a979f80bc2189d7492ed92f1"
+  },
+  {
+   "path": "info/uniswap.json",
+   "bytes": 577,
+   "sha256": "044b02003a8abfbb0bf365d9b2920313874738bd6fb7cb6d39b354f68909a679"
+  },
+  {
+   "path": "info/unizen.json",
+   "bytes": 167,
+   "sha256": "ff772588f5aa04083ab204d487907df3a0f72171a5cc8260a6dda652a3868c3b"
+  },
+  {
+   "path": "info/unleash-protocol.json",
+   "bytes": 180,
+   "sha256": "1e177f4fa357b4aec77c9408b1908f39c6f973cb82320e07faf676a798d46a17"
+  },
+  {
+   "path": "info/upbit.json",
+   "bytes": 154,
+   "sha256": "7a81740e42b6da729d5369fdd647dc185cbb5fd523c44a7cdad104efd8adf2c1"
+  },
+  {
+   "path": "info/uwu-lend.json",
+   "bytes": 164,
+   "sha256": "7308694dbab1a4b015e10286f7c2f002e921c4d6d1f8dd422530018927b5204a"
+  },
+  {
+   "path": "info/uxlink.json",
+   "bytes": 157,
+   "sha256": "54c03736e9b2fd289edf6a3499626fddfad66e393f6f4e6577d64b5af7d169aa"
+  },
+  {
+   "path": "info/value-finance.json",
+   "bytes": 220,
+   "sha256": "55e4ee1d027daf6020756fff7deed7dc21ed285029b5890c77a73257a3e21fd4"
+  },
+  {
+   "path": "info/vee-finance.json",
+   "bytes": 170,
+   "sha256": "bec20a0081f2b4da8fbe0041c1b85f41ff11441121212fee2aa87415ce2b3c23"
+  },
+  {
+   "path": "info/velocore.json",
+   "bytes": 206,
+   "sha256": "5cb256172fb697f43a38835435a470af14857b441128e497073fa207c6643c75"
+  },
+  {
+   "path": "info/velodrome-v2.json",
+   "bytes": 412,
+   "sha256": "bd0bb509737a3b3063c1e2def07b550d21a314de591790af5e1302508702c4c2"
+  },
+  {
+   "path": "info/venus-core-pool.json",
+   "bytes": 269,
+   "sha256": "5bcd2e7443c21e2309ddb8f0d6e0bbe6fcdb48890854f9a3bf50fb7604c38945"
+  },
+  {
+   "path": "info/warp-protocol.json",
+   "bytes": 174,
+   "sha256": "101d220acc7ef14c47b20599d14d56bc846547c3638aab289d5da25496120849"
+  },
+  {
+   "path": "info/wasabi.json",
+   "bytes": 253,
+   "sha256": "b438b38bf6e5d004ae60b5d4a75b1f3ca5eeeb446377937bcde0b83104368c96"
+  },
+  {
+   "path": "info/wbtc.json",
+   "bytes": 155,
+   "sha256": "9c55d072eb62811e2a3f4ff962f41a5ecf2547ee12229619d0b1da7518640aa6"
+  },
+  {
+   "path": "info/woo-x.json",
+   "bytes": 154,
+   "sha256": "91508463efc259186d466017922e29173f19f3bfdfd2c86d7968239670116461"
+  },
+  {
+   "path": "info/woofi.json",
+   "bytes": 216,
+   "sha256": "82b5bd33eab38b3a116263551d5b2ceed20957456e2f1232261a3ec7dd9a6ab7"
+  },
+  {
+   "path": "info/xcarnival.json",
+   "bytes": 170,
+   "sha256": "56c5136d3096c92c00e2c373bd558fd40a17bbed4fd4c0815f76726e209da74b"
+  },
+  {
+   "path": "info/xtoken.json",
+   "bytes": 170,
+   "sha256": "51090a3d7d53253712b61d68e96938b90b79fea84032d8f034792dc2744f3f10"
+  },
+  {
+   "path": "info/yala.json",
+   "bytes": 152,
+   "sha256": "9450ea01b6366d8ed3b1a52528d5a9423293601809c5a00c238c026ba1c2a495"
+  },
+  {
+   "path": "info/yearn.json",
+   "bytes": 266,
+   "sha256": "7713d65907cbb27ba0b805888adac119baa20461ae6173750912bdbae49e860d"
+  },
+  {
+   "path": "info/zklend-finance.json",
+   "bytes": 218,
+   "sha256": "352489f5312b55114872b500fcc1afad136bbd453354a4adf68b4dfb1a10254b"
+  },
+  {
+   "path": "info/zoth.json",
+   "bytes": 252,
+   "sha256": "f42ebf7ff3efe41b0f98f67ad57ea989badaf4d8842f1efa9ed31ddfce1c717c"
+  },
+  {
+   "path": "info/zunami-protocol.json",
+   "bytes": 187,
+   "sha256": "c7becc9613d5ec357f4767b0a4d2f578830caaa0dbfa4e98c50f2e1c0abbeb3d"
+  },
+  {
+   "path": "tvl/0vix.csv",
+   "bytes": 12982,
+   "sha256": "e2235ca3372908c38444d31a2fcc53463482a4486be51297538d725024d81ed2"
+  },
+  {
+   "path": "tvl/1inch.csv",
+   "bytes": 44037,
+   "sha256": "b7024a5d923cfaf49dd366b47a6d9545bb761552870cd01eae6f03e31fb07bc6"
+  },
+  {
+   "path": "tvl/8ightdao.csv",
+   "bytes": 11199,
+   "sha256": "4f5d94b9a89939c98dce5a75d3d526e0bd0de6186461c8e1b76425350d629e37"
+  },
+  {
+   "path": "tvl/aave.csv",
+   "bytes": 56957,
+   "sha256": "fa0218c9c188ea600997a0ed355f72472a7ef53c60a87a3c684b38643ae639f5"
+  },
+  {
+   "path": "tvl/abracadabra.csv",
+   "bytes": 47864,
+   "sha256": "583a4a4e3bb0eeb35d4b0c6854577194256a00e589df8dfadac33ada4def2489"
+  },
+  {
+   "path": "tvl/across.csv",
+   "bytes": 38540,
+   "sha256": "c67f9f5b9782820c11e4dad046101bcc050d39c4647e3623c1bc1159286ac557"
+  },
+  {
+   "path": "tvl/aero-protocol.csv",
+   "bytes": 36283,
+   "sha256": "77306fdd0f4a66dfa9c09127504d4d9b82219d0c53f3b4d1399948e3d993a229"
+  },
+  {
+   "path": "tvl/aftermath-finance.csv",
+   "bytes": 29851,
+   "sha256": "163263493d0f6fba044df916c2804ac7855be4117686f3f6f9d6e9aadc0d83a0"
+  },
+  {
+   "path": "tvl/afx-protocol.csv",
+   "bytes": 2091,
+   "sha256": "5f3e81646d96f3d2d38f0e69736385eebf41333f91c84186ceb1f6ed1dd0d8d1"
+  },
+  {
+   "path": "tvl/agave.csv",
+   "bytes": 36984,
+   "sha256": "b0048418f25e05b8be2f95ad78f6a23b8b9f454cb477180d18f167a5ae1ec533"
+  },
+  {
+   "path": "tvl/alchemix.csv",
+   "bytes": 39373,
+   "sha256": "64322c589e329895a45094c0ef5d6fb7b040d04e9501a186f502bde66b1c55b4"
+  },
+  {
+   "path": "tvl/alex.csv",
+   "bytes": 33961,
+   "sha256": "22b12ec762ca46672634cda27c0d2e5171fd6b12f761a3ff81384f49774ba6fd"
+  },
+  {
+   "path": "tvl/allbridge.csv",
+   "bytes": 40078,
+   "sha256": "ba3e32d355152ebc1b76fee2b2f1102e87b2450ad9b45514ebe8db6aac61ee66"
+  },
+  {
+   "path": "tvl/alpaca-finance.csv",
+   "bytes": 43765,
+   "sha256": "a9fc7e58f118d098c912cce2e7f934779b123f5bfa4e139ab453389ef7ad928c"
+  },
+  {
+   "path": "tvl/anchor.csv",
+   "bytes": 18142,
+   "sha256": "6cc14f0f1b9769f2b135e3af4ab9d90dbcd5246ab71078fdfe9de6474ee565db"
+  },
+  {
+   "path": "tvl/ankr.csv",
+   "bytes": 47684,
+   "sha256": "a6fee6e8d8c1f5840568ac6d898b834533a4988ceeea1a3e510162b5420d4f3e"
+  },
+  {
+   "path": "tvl/aperocket.csv",
+   "bytes": 37233,
+   "sha256": "f5cdd44447c8ead76ec64e425b3cb9772e3b29147fd86d3123638111e018bf7b"
+  },
+  {
+   "path": "tvl/aperture-finance.csv",
+   "bytes": 33124,
+   "sha256": "7333b40bb493e5e524a70aa096e95f819263679d77c1d63d619a772a2415edce"
+  },
+  {
+   "path": "tvl/aquifer.csv",
+   "bytes": 586,
+   "sha256": "6706b57a4908478b52057c24d2c2890a55c7a5ee9f7e9e2c0dd4d8681e75e1e8"
+  },
+  {
+   "path": "tvl/arbitrum-bridge.csv",
+   "bytes": 25510,
+   "sha256": "844e80f0646d67a089e36a0bb6c21e00312f1d9b045900b39f9084ad25b15427"
+  },
+  {
+   "path": "tvl/arcadia-finance.csv",
+   "bytes": 24962,
+   "sha256": "6adfd67734966a6cecb58dbb68ad66a0d5506bdcbd66954ba054a6d1c6c792f3"
+  },
+  {
+   "path": "tvl/aster-perps.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/astroport-classic.csv",
+   "bytes": 21554,
+   "sha256": "8902bcdb1e5486245ab12c4aac6d6551bb183cd13595403818ad25533a1998ca"
+  },
+  {
+   "path": "tvl/astroport.csv",
+   "bytes": 23833,
+   "sha256": "787868f2fc73a7ad2f0ccd03762899df0f5f18a133b46ef4b89707d10bc0d194"
+  },
+  {
+   "path": "tvl/atlantis-loans.csv",
+   "bytes": 13928,
+   "sha256": "7b590cff0389ac128f36c1957b7408406f35730f8feb02c5d6cc9aba69cdc97e"
+  },
+  {
+   "path": "tvl/avalanche-core-bridge.csv",
+   "bytes": 24209,
+   "sha256": "8ff2be6a6c1d8062395b2f3cc48bbd43a4d05e5640fa3e5c3d82ce27fd240241"
+  },
+  {
+   "path": "tvl/axelar-network.csv",
+   "bytes": 32694,
+   "sha256": "1c129498cf1d3cb75d689e4b7bf2c082b16c0ed299f01df37f8f5c09f61ba316"
+  },
+  {
+   "path": "tvl/aztec-connect.csv",
+   "bytes": 40476,
+   "sha256": "78407123729e85168d0fb3d312b2f8830da6d3dc9d028eb0b7f220a4dcf34521"
+  },
+  {
+   "path": "tvl/badger-dao.csv",
+   "bytes": 47066,
+   "sha256": "d8f0cf3ef67ce10504bd8a32b7a16883b472eeb95a9758af656b3a675b24767c"
+  },
+  {
+   "path": "tvl/balancer.csv",
+   "bytes": 55741,
+   "sha256": "f64351e3ce281a641b855bbd80e6fd71373acf76398ace9de0a8286333f0b2e0"
+  },
+  {
+   "path": "tvl/banana-gun.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/bancor.csv",
+   "bytes": 48311,
+   "sha256": "56fd91c98209c4f1096e722a89d8a0ef30062ed85153d0235d10d9570f4500f9"
+  },
+  {
+   "path": "tvl/base-bridge.csv",
+   "bytes": 25138,
+   "sha256": "8e58a3cddfbe678092843e78617ccf3be64fb3e8fe2781640a7dc76951f1e62a"
+  },
+  {
+   "path": "tvl/basketdao.csv",
+   "bytes": 40760,
+   "sha256": "5bd1cb0dbf5f4961ee59756f7e82c3679f1509261ef0fd4a75d0f7161938aac0"
+  },
+  {
+   "path": "tvl/beanstalk.csv",
+   "bytes": 28897,
+   "sha256": "fb7cdcc92a5980191fe8a53309d967cceea1d739edf56379f3da7dc4f8d90eae"
+  },
+  {
+   "path": "tvl/bearnfi.csv",
+   "bytes": 38916,
+   "sha256": "bd63920f7fb5925afc4b20f8470ab80f88badd8b57aecc2428bcce8332a9e7eb"
+  },
+  {
+   "path": "tvl/belt-finance.csv",
+   "bytes": 42768,
+   "sha256": "b3b0ed1dd1e337b6699bb929c561c1a35094c6444a5556815daae18fa9cf2e3a"
+  },
+  {
+   "path": "tvl/benqi.csv",
+   "bytes": 51433,
+   "sha256": "abd88a4cdc8addaad1a153bcdd5a78f0094742837b9c863572fd93890625b86f"
+  },
+  {
+   "path": "tvl/betterbank.csv",
+   "bytes": 6647,
+   "sha256": "76913e02496665ca42ec20e4bf11a96ddc3f2408ae93f16995169d315c1ff163"
+  },
+  {
+   "path": "tvl/bigone.csv",
+   "bytes": 17653,
+   "sha256": "aa73ae6c58511acef7a90c2860671f5083bfe35d38f551532145a24e1fc5828b"
+  },
+  {
+   "path": "tvl/binance-cex.csv",
+   "bytes": 36308,
+   "sha256": "8264970b08c04df4aa7a6b893420db93ef7e4ea553177e77646b1dc318fce0b3"
+  },
+  {
+   "path": "tvl/binance-staked-eth.csv",
+   "bytes": 30088,
+   "sha256": "cc1a41983b576be770ea0df28001f8fefbcc10b84de1ac86821d4b697ca27d2c"
+  },
+  {
+   "path": "tvl/bingx.csv",
+   "bytes": 18897,
+   "sha256": "33198308dd7a34f4dc6383f6fa6cb74c57abdabfed2f84a4eabddb0d74db4bde"
+  },
+  {
+   "path": "tvl/bitfinex.csv",
+   "bytes": 35046,
+   "sha256": "c6611ea0988603b43e883ed9ce2feb7edf33fe0ed64a8861b9e3b552af45cd19"
+  },
+  {
+   "path": "tvl/bitget.csv",
+   "bytes": 32912,
+   "sha256": "87599bab991043f07623d3b99488638a68a82a639c947791f69b29b2266ddddb"
+  },
+  {
+   "path": "tvl/bithumb.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/bitmart.csv",
+   "bytes": 23637,
+   "sha256": "affc05c5c9c51829c2f6bc3dba1cf4f9c4c35bf6a7495953dc01ea82cd1da64a"
+  },
+  {
+   "path": "tvl/bitrue.csv",
+   "bytes": 13859,
+   "sha256": "c4c1696a694cde50ba29958e2aae8f47dde407f7b98ac3ca9df7775ce910f2ee"
+  },
+  {
+   "path": "tvl/bitstamp.csv",
+   "bytes": 26423,
+   "sha256": "6ae0ae5336c97ba93eef1e07c02698cbb7f91e8854a495183b6992475a3efa4f"
+  },
+  {
+   "path": "tvl/blend.csv",
+   "bytes": 18577,
+   "sha256": "0f6cb455db992bfe0f78d2d442e94530f1e223b5fcaf8ca5cc87435d0c19301e"
+  },
+  {
+   "path": "tvl/blizz-finance.csv",
+   "bytes": 11423,
+   "sha256": "3e0bb00244393daae1529e85f7c3fae5ef95d7d6737ba7b91176e020a66ae71c"
+  },
+  {
+   "path": "tvl/bogged-finance.csv",
+   "bytes": 27418,
+   "sha256": "956a382f5fb75a3d37e677721b5422200bce35e355dc2bd90d198c07a2b6ec30"
+  },
+  {
+   "path": "tvl/bonqdao.csv",
+   "bytes": 11493,
+   "sha256": "d98090373fd3d7f78064da4793a43e698942d30bb764e9f317a4059a5246e98f"
+  },
+  {
+   "path": "tvl/bonzo-finance.csv",
+   "bytes": 15388,
+   "sha256": "78fac77f1e7374f8773ef084eb51e37e73ffa799104e450eb1dab80b503bfe01"
+  },
+  {
+   "path": "tvl/bunni.csv",
+   "bytes": 30131,
+   "sha256": "73547c8dae63e33abaee21212cbe80721290ee1e27a945554a1e7bb64a07b45e"
+  },
+  {
+   "path": "tvl/bunny.csv",
+   "bytes": 43132,
+   "sha256": "3b909067860a1cd8988d00462830fa15bbd3b449a394383eb29ad7dd95c453ad"
+  },
+  {
+   "path": "tvl/burgerswap.csv",
+   "bytes": 34813,
+   "sha256": "17539b24f992c95067256a4ab64ec9122f57ed101d6dc02e190541df6f824d90"
+  },
+  {
+   "path": "tvl/bxh.csv",
+   "bytes": 31972,
+   "sha256": "b34b3c623f28a2f90ecd66fe02aa3933273e656112c081e46516264f9f07eeeb"
+  },
+  {
+   "path": "tvl/bybit.csv",
+   "bytes": 34637,
+   "sha256": "78dd87ddcfe3999e1d49a61ca05fd0f36b58299a78bbeea49d7dc8437b9395e4"
+  },
+  {
+   "path": "tvl/camelot.csv",
+   "bytes": 31375,
+   "sha256": "53991117cb731e527f5f9ac0d50457ec219497a5da58633bca9931f48c636d5f"
+  },
+  {
+   "path": "tvl/cashio.csv",
+   "bytes": 10889,
+   "sha256": "7cd8f27ac7764b97cf4fa0dce0bddc4d0aecc5790f5f1283250c294b2d6aadca"
+  },
+  {
+   "path": "tvl/cetus.csv",
+   "bytes": 31008,
+   "sha256": "5d00b7572827b41253f94d7967aa28d5e445eaf4ba8cc3158f5c71c04773a886"
+  },
+  {
+   "path": "tvl/chain-fusion.csv",
+   "bytes": 22207,
+   "sha256": "d5dc4e0d9e49c9c0cb02e8c3c4d940df42180a8800f8360cbb4e798c73daf21e"
+  },
+  {
+   "path": "tvl/coindcx.csv",
+   "bytes": 22688,
+   "sha256": "81420da1a22279d293c0212ce0cbbb9b8a1b56075572418796bacf6bb1791e8c"
+  },
+  {
+   "path": "tvl/coinex.csv",
+   "bytes": 23493,
+   "sha256": "57fd785f172ab364bfca0a2059331e5081ba9998ff58ec00710452ccd11463e4"
+  },
+  {
+   "path": "tvl/compound-finance.csv",
+   "bytes": 68962,
+   "sha256": "035dd06a7ff5035c0f30d8a7af84769ffb581f4f8104572f5ed9201335b5b608"
+  },
+  {
+   "path": "tvl/conic-finance.csv",
+   "bytes": 26820,
+   "sha256": "427e8db3c64b416fcb86f2ba30943ac3ab74fd2139cfa563e670be40e5dea215"
+  },
+  {
+   "path": "tvl/cork-protocol.csv",
+   "bytes": 9685,
+   "sha256": "eb94065846f648c4f02f66a24e0c5e0f88b0bff84c1aed458eb6b33c24f369f5"
+  },
+  {
+   "path": "tvl/cover-protocol.csv",
+   "bytes": 43039,
+   "sha256": "8190d3ea3cf450c1f14fe54efd84f4320448e2ed8fa1abdbd78e756bf7dbbdbf"
+  },
+  {
+   "path": "tvl/cream-finance.csv",
+   "bytes": 47743,
+   "sha256": "f0d1762167709f8b70dd400da7390ab8c349a6255073dc7a8672c1f01ff14288"
+  },
+  {
+   "path": "tvl/crema-finance.csv",
+   "bytes": 34189,
+   "sha256": "2b6f2fc3fa37816052aea006329e2c3a9e9c76b89d272e9ea38192a286d18a03"
+  },
+  {
+   "path": "tvl/crosscurve.csv",
+   "bytes": 15377,
+   "sha256": "cdd84870ff1c1aa66f80b0260b1871806c1ca4b1a9c075dfeab9819b856566c7"
+  },
+  {
+   "path": "tvl/crypto.com.csv",
+   "bytes": 34069,
+   "sha256": "02a41c2087e77af934c50064be10ffa0ba8167f64275cbafeaa5187455b7ba3f"
+  },
+  {
+   "path": "tvl/curve-finance.csv",
+   "bytes": 62056,
+   "sha256": "81f3e2ec0d40c2ce6b9b61994179371c5b8ff14d8d37b9d157d1d3d65f9ba8ce"
+  },
+  {
+   "path": "tvl/cypher.csv",
+   "bytes": 11491,
+   "sha256": "de1beb2833b1fe7558c7bc2a77ab3d7fa9e5058f59ed51e9d9b184cc3796d7b8"
+  },
+  {
+   "path": "tvl/dao-maker.csv",
+   "bytes": 34941,
+   "sha256": "7c8fe5360b7d1614b1a596f24c6d103f922155042320b437a8b59d3a6ede2d9f"
+  },
+  {
+   "path": "tvl/defrost.csv",
+   "bytes": 34898,
+   "sha256": "a51130a32b1f2dd0917b59bac60eba8fafd15fb593ae68ca5cd688c22648a36c"
+  },
+  {
+   "path": "tvl/deltaprime.csv",
+   "bytes": 27902,
+   "sha256": "90053f59246905cfbccd772409b644551585a0041005b952c1938dd8b15073d5"
+  },
+  {
+   "path": "tvl/deribit.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/deus-finance.csv",
+   "bytes": 31150,
+   "sha256": "08a976a928487011ddec97ffb44348f19f0fab3115283c8877a71c35c37e8513"
+  },
+  {
+   "path": "tvl/dexible-v2.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/dforce.csv",
+   "bytes": 47310,
+   "sha256": "648f376e47aa091bdede3eb5864663787eaf6feed3aec8f5128b8885aa8df133"
+  },
+  {
+   "path": "tvl/dfx-finance.csv",
+   "bytes": 43180,
+   "sha256": "b5e0a8d9b265bbc534fa551d7e22c2e3163c2db82ba9d9e4bce551bb7eb3551f"
+  },
+  {
+   "path": "tvl/dodo.csv",
+   "bytes": 47844,
+   "sha256": "c8e00511cd4a3639276e738229554d51cd612ebb018b2184a613c8f9f7b13f08"
+  },
+  {
+   "path": "tvl/dough-finance.csv",
+   "bytes": 16445,
+   "sha256": "e07aa0d94e6bb11322e67ecc0211c6aef6a8a6bd5f544284e118a1031ef2175c"
+  },
+  {
+   "path": "tvl/drift-trade.csv",
+   "bytes": 38822,
+   "sha256": "d86bf54394be0532e91ef3d46f44a2f5bc5a83740d30d5ddf5e411da9e5e8623"
+  },
+  {
+   "path": "tvl/drift.csv",
+   "bytes": 39492,
+   "sha256": "2854a1613d256eae725bac025ade871ba0d8d017203b395d07836c7100816ea4"
+  },
+  {
+   "path": "tvl/drop.csv",
+   "bytes": 13438,
+   "sha256": "f40314dcc8d6b504bfc6570157054c1dd0156204ab0a97a5770f61369abcbacc"
+  },
+  {
+   "path": "tvl/dxsale.csv",
+   "bytes": 30807,
+   "sha256": "2c04e2e1afb59d086883be845e9c880917d8cabb8711ba7a2d00d81c66041fc8"
+  },
+  {
+   "path": "tvl/dydx.csv",
+   "bytes": 49556,
+   "sha256": "3e1f5fb5dc54d82d6460fee38968671ab84d6e739dbfcdc97466cf8644ccc7fe"
+  },
+  {
+   "path": "tvl/ekubo.csv",
+   "bytes": 24298,
+   "sha256": "496b20e26cdb881773a9d7645a569693c5db4a42b09eef246deef5791234fa13"
+  },
+  {
+   "path": "tvl/elephant-money.csv",
+   "bytes": 28897,
+   "sha256": "48bb15d99fe5fe8ef4fcd139b34002a11e0f98e64b457d39506d90d24e7f0715"
+  },
+  {
+   "path": "tvl/eralend.csv",
+   "bytes": 25452,
+   "sha256": "5ee8c284839a02e5c273c6d218a4ed38f4946bf1c9fcda54b7b1c9fb5457a405"
+  },
+  {
+   "path": "tvl/ether.fi-stake.csv",
+   "bytes": 30642,
+   "sha256": "a9682f16a3afc28b88daf3751883cb1f55b61fa678d1152aed5e53a88b32dca4"
+  },
+  {
+   "path": "tvl/euler.csv",
+   "bytes": 38238,
+   "sha256": "1152013cfb0cfdb744d5ed604798c6938ce7745b95ebbfd80eba5985c717c2c5"
+  },
+  {
+   "path": "tvl/exactly.csv",
+   "bytes": 30178,
+   "sha256": "8544b7e8ae35ca7d5002da7ef1a94004fa861096c66dbb82ad2bc75bc482456a"
+  },
+  {
+   "path": "tvl/exmo.csv",
+   "bytes": 14665,
+   "sha256": "bf525083e389301f86293403762c8f158f10b23d48f02be2cd123594b3aa75ec"
+  },
+  {
+   "path": "tvl/fegex.csv",
+   "bytes": 27193,
+   "sha256": "2c6cf6c979c7f1fe5fc316ed29cabd4ab90e29e85fdc5a0ce14b91dc8d5b57f0"
+  },
+  {
+   "path": "tvl/finnexus.csv",
+   "bytes": 42739,
+   "sha256": "970833cd3e5f46c0577229b5830c6dabaef18dca694889550a270fe99b357c45"
+  },
+  {
+   "path": "tvl/float-protocol.csv",
+   "bytes": 39898,
+   "sha256": "4dc8e703dff00ac49ed3340aa0925793427c7840cb116ffb0c8c009e716d88a0"
+  },
+  {
+   "path": "tvl/flooring-protocol.csv",
+   "bytes": 19086,
+   "sha256": "7446447f1aa7633e969bbd3bed305fe2336b9ca9ec7ac87fc9e8caea5e3ec83d"
+  },
+  {
+   "path": "tvl/florence-finance.csv",
+   "bytes": 17788,
+   "sha256": "220adb9eb9a3c4ad92a184927b5325f1b83389a498e0a7e76b665684e64cd18d"
+  },
+  {
+   "path": "tvl/fluid.csv",
+   "bytes": 22238,
+   "sha256": "9a6022fce3ab1ac07994ed5627557f839c35f6628ebcd6fa910d23fb8b6a0716"
+  },
+  {
+   "path": "tvl/foom-cash.csv",
+   "bytes": 5143,
+   "sha256": "7a35793f7e778956cecb0c6d9541d94de84ff90ed2ffc001b7da265c8ad3a409"
+  },
+  {
+   "path": "tvl/fortress-loans.csv",
+   "bytes": 12848,
+   "sha256": "a7905cb408ecff84314cf789977f765ac2ee2521b27971ea7f203cf4c7098307"
+  },
+  {
+   "path": "tvl/frax-finance.csv",
+   "bytes": 54573,
+   "sha256": "f1fc9a4d21942c3cb3b246cc675c51b4f5c8ddda80a44e1bc833bd98277be691"
+  },
+  {
+   "path": "tvl/furucombo.csv",
+   "bytes": 22152,
+   "sha256": "3efd9b193639bb664988e09d318a5dc71211868bdb655e9412263da0c7d0e31a"
+  },
+  {
+   "path": "tvl/gains-network.csv",
+   "bytes": 38309,
+   "sha256": "bf486aa0495d6d0e63fba0792e32b513a7b9d2173694ea4c20b75879bc3363cd"
+  },
+  {
+   "path": "tvl/gamma.csv",
+   "bytes": 38531,
+   "sha256": "ef1fff7f790405b5e33caff0f2fc47d8c4d32ffbbe5874f7dbf2bdef6f524b47"
+  },
+  {
+   "path": "tvl/garden.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/gate.csv",
+   "bytes": 33539,
+   "sha256": "ce732e442df916cfd26a350db339b490a5a3d75e5bddec3720f0a5da05e19c93"
+  },
+  {
+   "path": "tvl/geist-finance.csv",
+   "bytes": 23058,
+   "sha256": "53c2c69744c772dea08b27f2544678133f03ebdb39999e8ccf0d6d2e7655eab3"
+  },
+  {
+   "path": "tvl/gmx.csv",
+   "bytes": 42613,
+   "sha256": "27a17d0203a8a69104a03b4ab5e9db00276f5ec063ac6ade5f039a33740cb2b4"
+  },
+  {
+   "path": "tvl/gnosis-pay.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/goledo.csv",
+   "bytes": 17204,
+   "sha256": "872862b9417a61b12d7001f1f0a7b9025f0a6bd03ca2fe0978c1134d023ed6cb"
+  },
+  {
+   "path": "tvl/gooddollar.csv",
+   "bytes": 33259,
+   "sha256": "518b16dba3abed5cebb207bd2a615e7800ec64e3ba70bec41f72495c1d8bbba1"
+  },
+  {
+   "path": "tvl/gravity-bridge.csv",
+   "bytes": 24696,
+   "sha256": "29aba1cedf3d36882c80a00585daba1a9a69d8e842df35b09d7dea1e9062b24b"
+  },
+  {
+   "path": "tvl/grim-finance.csv",
+   "bytes": 37040,
+   "sha256": "465852207ab83525e96fbea51bd10e7edabed68c3409a689edaed1331d3a7f25"
+  },
+  {
+   "path": "tvl/growth-defi.csv",
+   "bytes": 41412,
+   "sha256": "3b8b6ccbd8af05654470e5b6bee366287bd3e2a606ae36b2bd02410b9232d821"
+  },
+  {
+   "path": "tvl/harvest-finance.csv",
+   "bytes": 47728,
+   "sha256": "4e083413c1a9c2d683730b5b6182304cd987d63d11c34f903110139d498dd222"
+  },
+  {
+   "path": "tvl/hop-protocol.csv",
+   "bytes": 41432,
+   "sha256": "19ffa661ce9e9ed9e6b8c85a83e7a53f4651e4a45f258bad27ecb9f4f4e97b9e"
+  },
+  {
+   "path": "tvl/htx.csv",
+   "bytes": 33781,
+   "sha256": "8785a5ab252bfe9fcad9806af061c9c5fa7a4db040fa2685db0815376b068d43"
+  },
+  {
+   "path": "tvl/humanity.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/hundred-finance.csv",
+   "bytes": 37292,
+   "sha256": "09c36b25ab3f50f10ac216865512ce51e48ebc9fb1538513e775643e86812b66"
+  },
+  {
+   "path": "tvl/hyperliquid-bridge.csv",
+   "bytes": 28216,
+   "sha256": "bb883edf35a171bce0a9538e5dd7e9e045174fc66e74b0211039186a7a1d1d7a"
+  },
+  {
+   "path": "tvl/hyperliquid-hlp.csv",
+   "bytes": 15400,
+   "sha256": "3ccc743a972338e0e5196094ed8324d1563cbabde839fd9edb81d2f61438499a"
+  },
+  {
+   "path": "tvl/hyperliquid.csv",
+   "bytes": 28216,
+   "sha256": "a40e5208ac23c8050029f7e05c87a983d1d14762140051e7e1c81024d875a851"
+  },
+  {
+   "path": "tvl/hypervault.csv",
+   "bytes": 814,
+   "sha256": "67d22b73ea2d81068dfb90c71843b693424755af3cd57626355075892f7511ab"
+  },
+  {
+   "path": "tvl/indexed-finance.csv",
+   "bytes": 42565,
+   "sha256": "602a3d7bc174214e1a4fc0da41a8c468940c1b25296a4ceff8ed9bebcbcabaf0"
+  },
+  {
+   "path": "tvl/indodax.csv",
+   "bytes": 10179,
+   "sha256": "13ab4dcec3731fa83be96fef6a6e1e0aa7ecb8c5d6c46ce2653a5a0d845793bf"
+  },
+  {
+   "path": "tvl/inverse-finance.csv",
+   "bytes": 46374,
+   "sha256": "edcc75775fb22f41b7bf6b40feedf1325e1a3f02e9ac473d2c3393bb6b5379f1"
+  },
+  {
+   "path": "tvl/ionic-protocol.csv",
+   "bytes": 10853,
+   "sha256": "52cd5a11c3fd4c85cabebf0b966c75850fe01637264d1816cfc438be6552c522"
+  },
+  {
+   "path": "tvl/iotube.csv",
+   "bytes": 37063,
+   "sha256": "be2c1354adc24d2060779c2a007a3aeb45cbf025c2f74b174a01608058f5f9c6"
+  },
+  {
+   "path": "tvl/jito.csv",
+   "bytes": 34903,
+   "sha256": "cada76bff02a098a85d5a3dd070b446e7a71941a30dea3e9e5c134d52d1d14f5"
+  },
+  {
+   "path": "tvl/joe-dex.csv",
+   "bytes": 41590,
+   "sha256": "ee9e23d2db77a2e22c8f7e9f9ef7806fedbeb1d44088f18e2b560a098b98422a"
+  },
+  {
+   "path": "tvl/jupiter-perpetual-exchange.csv",
+   "bytes": 22907,
+   "sha256": "9217eee725727b0e7bd0756a45869e6f8106ff332d0b68e5700d68be975ab2b8"
+  },
+  {
+   "path": "tvl/justlend.csv",
+   "bytes": 43093,
+   "sha256": "642d6dd93773ef0db779a5cb5f3de89ebb1bbc0c768619105959aeab715f537e"
+  },
+  {
+   "path": "tvl/kamino-lend.csv",
+   "bytes": 25671,
+   "sha256": "3438c9c2eb7158e4f31e4d46466473066bd05edc681356f63cfb9680ca206505"
+  },
+  {
+   "path": "tvl/kelp.csv",
+   "bytes": 23978,
+   "sha256": "6e1b63fdce82d2cb962c9a01f5dcbadb014460330666c869e4d8ad362fdceeff"
+  },
+  {
+   "path": "tvl/kiloex.csv",
+   "bytes": 24680,
+   "sha256": "511e8cf94be98b9ff91e7419926c231523ebb6098632c8761f9cc5e5af57231b"
+  },
+  {
+   "path": "tvl/kinto.csv",
+   "bytes": 10871,
+   "sha256": "039e85c0bf4540580bfb31da3e6d23ac2631c827d1bcce138a99d9b1b91e8eaf"
+  },
+  {
+   "path": "tvl/kraken.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/kucoin.csv",
+   "bytes": 33037,
+   "sha256": "0604c18ec075963f4d7b1d28179a050af8699611d92e59ca3a4beed88eeef8f9"
+  },
+  {
+   "path": "tvl/kyberswap.csv",
+   "bytes": 46769,
+   "sha256": "0c06e30d82143546c58f186188d1b6ebda292672225a87bb4c3773a251b1556a"
+  },
+  {
+   "path": "tvl/layerzero.csv",
+   "bytes": 3661,
+   "sha256": "ffe1d19a6c9fe5335b4448e9f3ec77b8f803ddd75f4d1f537d51b2ccc158c7c1"
+  },
+  {
+   "path": "tvl/lendhub.csv",
+   "bytes": 26064,
+   "sha256": "f2654bba03394b2e8d2211b944ecbf92424cd50796718be060946189d2a4dc57"
+  },
+  {
+   "path": "tvl/levana-perps.csv",
+   "bytes": 22442,
+   "sha256": "75e3170aa6d7a48ec4fce63aff68ce7257ea3dc76beebb7fbae71f485ae49ffb"
+  },
+  {
+   "path": "tvl/level-finance.csv",
+   "bytes": 29003,
+   "sha256": "dd7ea5835fdcb7b405fcfa9b84c3745413238438f897cb222d3884ce9f5be5d2"
+  },
+  {
+   "path": "tvl/lido.csv",
+   "bytes": 51978,
+   "sha256": "e5889e3b131fa393e845a95db3eeccac3280545da9ad5151fbd9cf7007344476"
+  },
+  {
+   "path": "tvl/liquity.csv",
+   "bytes": 46472,
+   "sha256": "5714314f8c0fc2baa94d4f918dd95804a9ba36d1fc90e661787100b72ebd17cd"
+  },
+  {
+   "path": "tvl/lnd.csv",
+   "bytes": 2783,
+   "sha256": "38b8bfabfafaa39e6a58e9f5ea7d84ec2758ad2febc080d338549df141fffd8f"
+  },
+  {
+   "path": "tvl/lodestar-finance.csv",
+   "bytes": 28337,
+   "sha256": "b6c3cac8832660a39d08e381d5c1c7d7c7c82afb5521bf8d2eb6af4097662a74"
+  },
+  {
+   "path": "tvl/loopring.csv",
+   "bytes": 49371,
+   "sha256": "b6a022c5bb86f245d1b2aa035349cdcd5cae1d879636583691908de8b378c6e6"
+  },
+  {
+   "path": "tvl/lympo.csv",
+   "bytes": 21043,
+   "sha256": "089e26343bb44ced0af48d52c61864f42fdf27b05c42474ca37901f2d93c548d"
+  },
+  {
+   "path": "tvl/magnate-finance.csv",
+   "bytes": 6254,
+   "sha256": "1312747244b0b392d36031e8829eb55d621355480e494265ab14caf18e8ab154"
+  },
+  {
+   "path": "tvl/magpie-ecosystem.csv",
+   "bytes": 32173,
+   "sha256": "e9c78ea6a086ac71b89569896944913f6903131433069fe2e022de610ee64447"
+  },
+  {
+   "path": "tvl/makina.csv",
+   "bytes": 8106,
+   "sha256": "49128291f534aa5e6f86fc75549a0d8c50178240cf7f3fd1ef8611c1a40d139f"
+  },
+  {
+   "path": "tvl/mango-markets.csv",
+   "bytes": 41050,
+   "sha256": "a460b1eca26bd34f6c64b00bfdf615d69011fa3adf3b4724f0242f5a64d86dc5"
+  },
+  {
+   "path": "tvl/marginfi.csv",
+   "bytes": 33700,
+   "sha256": "5765bed3e63b34ec8ad5ae90c44f056323172764a68b2eec98ab4d8ed40dceb5"
+  },
+  {
+   "path": "tvl/marinade-liquid-staking.csv",
+   "bytes": 43018,
+   "sha256": "53a60e5e8db84f4778567b320a1b55bf1f86a6053940733c67a579a3e69b1769"
+  },
+  {
+   "path": "tvl/matcha.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/maya-protocol.csv",
+   "bytes": 22721,
+   "sha256": "f4e024570f8d596234b3faa399143cea4966d3239a203b0e5e0be4296b156193"
+  },
+  {
+   "path": "tvl/merlin-dex.csv",
+   "bytes": 2171,
+   "sha256": "09646cf2f19713b90bcbec286ca18faad23d0765238abc95367b519853c0addc"
+  },
+  {
+   "path": "tvl/meteora.csv",
+   "bytes": 43216,
+   "sha256": "9002d0f8407a06b1a00173c0eb863b77c4f818f17c35c19e19327656d0e9a468"
+  },
+  {
+   "path": "tvl/mirror.csv",
+   "bytes": 17998,
+   "sha256": "eac4a675cbb3e4fcf1aef1ddcd993216383dc92d2052f6a8b70f1638ecaf0925"
+  },
+  {
+   "path": "tvl/mm-finance.csv",
+   "bytes": 37991,
+   "sha256": "7f4512a9f3df9e3da7a01d81d9f14745c758e67cd57d9319e9aecb6e6b2146f5"
+  },
+  {
+   "path": "tvl/moby.csv",
+   "bytes": 16689,
+   "sha256": "84712badfb837452e558bfdaacbac70651ee9447ef1e1c41064243e5b90a06c3"
+  },
+  {
+   "path": "tvl/monox.csv",
+   "bytes": 34463,
+   "sha256": "44894a48acd0ffeea074025d01bcfaf05daf1a7a6fc5e1202c437bb14c3f5cec"
+  },
+  {
+   "path": "tvl/moola-market.csv",
+   "bytes": 42565,
+   "sha256": "3a9c6f6159ac9cd0c5874701855658c7b65fb624a2d140d9fba6d8cd076f74ef"
+  },
+  {
+   "path": "tvl/moonwell.csv",
+   "bytes": 34967,
+   "sha256": "d4fb1e57c3d224a7eaaca31c53c82cf562f6d4dbaec34eaa23a1ac9a7c6adbfc"
+  },
+  {
+   "path": "tvl/morpho.csv",
+   "bytes": 35470,
+   "sha256": "2b12d9416b3dfc555a080addc4c4c550064dd67df6a1ad359527f20595b70273"
+  },
+  {
+   "path": "tvl/mozaic.csv",
+   "bytes": 20589,
+   "sha256": "c32a9596b23e9ec301556e870f68f22b957ecd1debef28b8f2a1ba1189d52c99"
+  },
+  {
+   "path": "tvl/multichain.csv",
+   "bytes": 35015,
+   "sha256": "ea42ef91971cbffeb28cb4b067db33d525efa84d4a5eec0ec826816e81dbab50"
+  },
+  {
+   "path": "tvl/munchables.csv",
+   "bytes": 13812,
+   "sha256": "adfc7b91927540ea292a2705aa16c719ce389ae770a167b28da31e35ccd015d5"
+  },
+  {
+   "path": "tvl/navi-protocol.csv",
+   "bytes": 30667,
+   "sha256": "134b15397b6de192fb4cfcb3aa01a3bb3e242b6fe1e6ff0ff811fc974c4e4d5d"
+  },
+  {
+   "path": "tvl/neko.csv",
+   "bytes": 15418,
+   "sha256": "4d800f261ea9b5729aca7ca5896c554790d612d280eae318a75cee22cc4c112c"
+  },
+  {
+   "path": "tvl/nemo.csv",
+   "bytes": 9452,
+   "sha256": "e2e64e93592b30fcef3f60a165de5804f64b99b9f5ec2addfb0d9a8732ff1202"
+  },
+  {
+   "path": "tvl/nfprompt.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/nirvana.csv",
+   "bytes": 27604,
+   "sha256": "67cfb360b68f6b85bffe34981f34a888063a58197eac82c2d0f6346aff11a89e"
+  },
+  {
+   "path": "tvl/nomad.csv",
+   "bytes": 33414,
+   "sha256": "3a7735e63223cd00583c39659a55a1508d11f132888c245b58cf8518ffb0f85b"
+  },
+  {
+   "path": "tvl/nostra.csv",
+   "bytes": 27429,
+   "sha256": "50ea2a9bbea11a4d6be7b73be23833cbe9546aef38ea3878b9a0ba3cef70d310"
+  },
+  {
+   "path": "tvl/notional.csv",
+   "bytes": 43411,
+   "sha256": "10de6911c91857cfe0f82bf0870ef33debb01367a17967917e5e438b1996543a"
+  },
+  {
+   "path": "tvl/ocelotdex.csv",
+   "bytes": 15130,
+   "sha256": "1cbaade473d3324050a68ba01c05a00b2b33c4b85e99ca0b1aa5b3e88ca46c03"
+  },
+  {
+   "path": "tvl/omm.csv",
+   "bytes": 38221,
+   "sha256": "725d5c28b487870e56fcb30dc86a0a54caf86e3c6876a80afa2a876f7fdb52f5"
+  },
+  {
+   "path": "tvl/onyx.csv",
+   "bytes": 31013,
+   "sha256": "5888ca702964cc2572c6be0b4ad3d53a0494e750d969e1747aabaa91b5eef478"
+  },
+  {
+   "path": "tvl/ooki.csv",
+   "bytes": 31735,
+   "sha256": "e634cbdc67b839df186f083fab10e40eeda1b846e36d53400a90cb6acd6f45d8"
+  },
+  {
+   "path": "tvl/optimism-bridge.csv",
+   "bytes": 25044,
+   "sha256": "a20af3c2fa30b148de9bd2ea3576f77276f4fb8ba46838795dcffc38269837b1"
+  },
+  {
+   "path": "tvl/orbit-bridge.csv",
+   "bytes": 33072,
+   "sha256": "146b78d44024501f88d7e4d603a3e2ce8335be73e71bb937d65e238249a01cf0"
+  },
+  {
+   "path": "tvl/orca.csv",
+   "bytes": 45327,
+   "sha256": "312bb2821fc90133b1d04d8d3bbd336945c72e5df6029d3917b6b14f73bb9842"
+  },
+  {
+   "path": "tvl/osmosis-dex.csv",
+   "bytes": 43189,
+   "sha256": "bd3cb5fde6b56199636ebbad6a615bb70885287ab78d077a74484e178ade41fa"
+  },
+  {
+   "path": "tvl/ostium.csv",
+   "bytes": 17173,
+   "sha256": "d1c44319d7bc5a62f5be2e1e07b8c7088c4d480aaa57d45be3d409f6d1a1fd6b"
+  },
+  {
+   "path": "tvl/pancakeswap.csv",
+   "bytes": 47711,
+   "sha256": "d741f2713b7e1ac0c2eb11ba4c5223a4e95055eaeef846874a1094f4768cc660"
+  },
+  {
+   "path": "tvl/pando.csv",
+   "bytes": 39451,
+   "sha256": "0b5b938a8d068a1b93a9cef96ad58a4e9a252c44858ea3738027575bf0632982"
+  },
+  {
+   "path": "tvl/paraluni.csv",
+   "bytes": 35952,
+   "sha256": "37a6183cdf646b0bc2f74ef4d4bf977d108c2a0589881337ea0fca22f49987d6"
+  },
+  {
+   "path": "tvl/paraspace-lending-v1.csv",
+   "bytes": 28454,
+   "sha256": "53da453baf783c55f07454b7f6f4745047de0e2537c5e102b0068cc3a9bbcdac"
+  },
+  {
+   "path": "tvl/phemex.csv",
+   "bytes": 31728,
+   "sha256": "d1f4d7b2dc78012885294f3b75c10ee63d8b000b4045a9ed59ecf72684118712"
+  },
+  {
+   "path": "tvl/pickle.csv",
+   "bytes": 45433,
+   "sha256": "99ce838b6d7c49a56c11774786e0f50155c4569181b572240ef487198951ceba"
+  },
+  {
+   "path": "tvl/pike.csv",
+   "bytes": 16896,
+   "sha256": "d0d92b1d93940aab87b8628ae7edc90b1ae38d956778707c2646d584508a64e0"
+  },
+  {
+   "path": "tvl/platypus-finance.csv",
+   "bytes": 36407,
+   "sha256": "bf9ff575904a2c9da7aed93afab035f2f96015d9ba3b7f3d1b6ae2ca86614048"
+  },
+  {
+   "path": "tvl/pnetwork.csv",
+   "bytes": 19905,
+   "sha256": "71072f39eba468e462fa126f82bfa000ef2119d2a599e57d9b5371f5fdcce9d7"
+  },
+  {
+   "path": "tvl/poloniex.csv",
+   "bytes": 5173,
+   "sha256": "4d39eec12ffd6ddb73e6b26c3db3b0929d94336be632c88fb39b69760f342da7"
+  },
+  {
+   "path": "tvl/polter-finance.csv",
+   "bytes": 18704,
+   "sha256": "783e5a90add873f60f4758e57a103f8da4da2ef61700b1620eb7504b1fed35d2"
+  },
+  {
+   "path": "tvl/poly-network.csv",
+   "bytes": 22962,
+   "sha256": "98a065a65b324d046a7af3c87e0174e73e05482349ad1d640bfe480033c77257"
+  },
+  {
+   "path": "tvl/polygon-bridge.csv",
+   "bytes": 47214,
+   "sha256": "c9ea75e962de6d07f873ece7c7c14ea80778007e05b4201a1a4c59a1484813fa"
+  },
+  {
+   "path": "tvl/polymarket.csv",
+   "bytes": 39557,
+   "sha256": "3f925a857b75f6a2d95801ecb009558bf26ac3489aa45b5a8b411b719b5c4e8c"
+  },
+  {
+   "path": "tvl/pond0x.csv",
+   "bytes": 14173,
+   "sha256": "a0c397fe4ec3939b4b7541e1dcd29d55060392cfc490cc3158edabd686d7a0d8"
+  },
+  {
+   "path": "tvl/popsicle-finance.csv",
+   "bytes": 38228,
+   "sha256": "0558e294d6dc2a7dff2bcf712aa141415635b00277557fb44036aef936c29880"
+  },
+  {
+   "path": "tvl/portal.csv",
+   "bytes": 43487,
+   "sha256": "a31f04ed7365b304faafc2be60bc474490253179367beace4e00ac148ae6f618"
+  },
+  {
+   "path": "tvl/prismalst.csv",
+   "bytes": 23669,
+   "sha256": "50c58aa1d3a2a9d72ea55984b7b9cb0e2dfe4bc1b582cb7e8a94d62f77b33d5a"
+  },
+  {
+   "path": "tvl/pump.csv",
+   "bytes": 12820,
+   "sha256": "d30c1bc2caa74ae198759fb392d745ebe68d68766f022adc8a8679b29d6d9c92"
+  },
+  {
+   "path": "tvl/purrlend.csv",
+   "bytes": 3891,
+   "sha256": "03170a840b3e89eafc3fbc9c21c67d34d9f8d03d158811092b56cf2703afeca5"
+  },
+  {
+   "path": "tvl/qubit.csv",
+   "bytes": 36120,
+   "sha256": "cf9d540b017202b669264d045268639a573b7a76345a08f904afbd923efca0d7"
+  },
+  {
+   "path": "tvl/quickswap.csv",
+   "bytes": 49701,
+   "sha256": "f376224fb0191ac173399600a3df57834e9cc79cff1c7ab833d6265965a7ad2f"
+  },
+  {
+   "path": "tvl/radiant.csv",
+   "bytes": 33368,
+   "sha256": "501e0ce49c3273b096ad03ce6771cba1d1f43bec42082d6a1c02f87bbbb4c6bd"
+  },
+  {
+   "path": "tvl/raft.csv",
+   "bytes": 23915,
+   "sha256": "3b1bcfeaf1af557ecc20c6134145252a8aaf7ddf8f558a6220d873d01cbe7f69"
+  },
+  {
+   "path": "tvl/rari-capital.csv",
+   "bytes": 46136,
+   "sha256": "85dc2acd13077fc22ac1c02c1199192862f4de6c2608d82f25417aa3ae7fd0dd"
+  },
+  {
+   "path": "tvl/raydium.csv",
+   "bytes": 46932,
+   "sha256": "7ab0d4e9a20c8a61ae0f1197eb0aa8502232b4ec4f3b73ecf2ffac4c15480757"
+  },
+  {
+   "path": "tvl/resolv.csv",
+   "bytes": 16756,
+   "sha256": "57344b7683e3aca0473a67c8aafde98ec555cb42b2279147ae26edaa814a2314"
+  },
+  {
+   "path": "tvl/resupply.csv",
+   "bytes": 12225,
+   "sha256": "686336b645fcb17bac2c2f9e76d745bfe673acc32cee5e7a35d6b45fa8dee499"
+  },
+  {
+   "path": "tvl/revest-finance.csv",
+   "bytes": 35504,
+   "sha256": "191acb10545f09447622bf58e5701fdefa5c456ee7830d21e6e33afcbc260aef"
+  },
+  {
+   "path": "tvl/rhea-finance.csv",
+   "bytes": 42261,
+   "sha256": "de24a89f064415fa2e80b6ab2017dd126ab45237652755ea4f72fd9b6de7b155"
+  },
+  {
+   "path": "tvl/rho-markets.csv",
+   "bytes": 15406,
+   "sha256": "9bc31f605edd8f6ad79b31582d80ca815786599d2ea13292b2928c88841ea67a"
+  },
+  {
+   "path": "tvl/ribbon-finance.csv",
+   "bytes": 44141,
+   "sha256": "6daadbafd07afc1b5f9e06879e110429c03cb9fb6d83c5a1aba8b1e64f13e997"
+  },
+  {
+   "path": "tvl/rikkei-finance.csv",
+   "bytes": 21122,
+   "sha256": "0195b07f6702341baa3e3d08836212e60e88a2d29406d9ccf693bc53df1881ff"
+  },
+  {
+   "path": "tvl/rocket-pool.csv",
+   "bytes": 43141,
+   "sha256": "39d092376188b8d26596c2f8a5a06ec538e5ff33bc67c8604dfe9956c0c672a1"
+  },
+  {
+   "path": "tvl/ronin-bridge.csv",
+   "bytes": 19976,
+   "sha256": "16cb3a43733f694e394fa75ded04470b1640bb6baf0366e657519ceca192024c"
+  },
+  {
+   "path": "tvl/rubic.csv",
+   "bytes": 26761,
+   "sha256": "6e7f877d86f0b24d65d9936857d21e39c38adf3ab5560fa58fe153231753d7ba"
+  },
+  {
+   "path": "tvl/saddle-finance.csv",
+   "bytes": 43624,
+   "sha256": "34980afd8402936ad2d571ce2011f741e020b812da8ae0fee35f4c46c72b790c"
+  },
+  {
+   "path": "tvl/save-protocol.csv",
+   "bytes": 42479,
+   "sha256": "7661192fbeb202e3326b7c106aaffcc88eaa2c000ae8b45cd859952556b5ef1b"
+  },
+  {
+   "path": "tvl/seedify.csv",
+   "bytes": 25078,
+   "sha256": "32729c8655db9e8c7d999a939db209cdb6bac1eea0829dac1bb260485ab662ce"
+  },
+  {
+   "path": "tvl/seneca.csv",
+   "bytes": 18264,
+   "sha256": "38d993feb533c78f2c24d52a3bb56395b39e84aee135bf43715d7df63e4b6193"
+  },
+  {
+   "path": "tvl/sentiment.csv",
+   "bytes": 24106,
+   "sha256": "09074368ce867f3765aea623c81e4d007fcf9c999098023aee3cc040752f0510"
+  },
+  {
+   "path": "tvl/siren.csv",
+   "bytes": 43933,
+   "sha256": "98df4e15d128eabcaaa58e5c2ee726ed6a7d068144257e78063b26c8edcc3728"
+  },
+  {
+   "path": "tvl/sirio-finance.csv",
+   "bytes": 2302,
+   "sha256": "5c226aa51598f71c1e308cfaa5b23f12fa3f4b53b1e5a1cf908ae494e7a10a72"
+  },
+  {
+   "path": "tvl/sky-lending.csv",
+   "bytes": 67634,
+   "sha256": "0c3ece52a3a08608df5016eab8b5bcae2a171cb9ed3379c3264f1336b75e8e40"
+  },
+  {
+   "path": "tvl/snowdog.csv",
+   "bytes": 9895,
+   "sha256": "b2b40ecdfcd01f755247cb4db1a9c18b3661f68b584174cbe19eb349ebb8cc26"
+  },
+  {
+   "path": "tvl/solrise-finance.csv",
+   "bytes": 12711,
+   "sha256": "62246c9abdfbb8773228c180371120d8f0aad6da12a902d1c1a60ba620ae4c22"
+  },
+  {
+   "path": "tvl/solv-protocol.csv",
+   "bytes": 39222,
+   "sha256": "c9452e14a7b7c01172e07e51f95c52c1e51085734397563af17ef7ab5ef8e18f"
+  },
+  {
+   "path": "tvl/sonne-finance.csv",
+   "bytes": 30094,
+   "sha256": "d9e66ba93d394ad5e93a65db0520a8fb69e833331cc3c380574973ff1d6b3e70"
+  },
+  {
+   "path": "tvl/spark.csv",
+   "bytes": 31961,
+   "sha256": "a77204179bb63e244b9e722ca4a0a8784b19a42cdcda14216f02c201ddb7996e"
+  },
+  {
+   "path": "tvl/spartan.csv",
+   "bytes": 33678,
+   "sha256": "8470fa1dc1b2d9120664988d09f7b5c2c0fbd7b8bfd7fb93775e792e6ee39f6a"
+  },
+  {
+   "path": "tvl/spookyswap.csv",
+   "bytes": 43733,
+   "sha256": "1adc7d8f043c964b5cfd230cbd8e3b5cc59f75ab0bc3716ebabef1ec0f2ad3af"
+  },
+  {
+   "path": "tvl/stargate-finance.csv",
+   "bytes": 38060,
+   "sha256": "3b721bb850205d35cd55b7622f7539e1c64617927fff14c650fe142cc9766518"
+  },
+  {
+   "path": "tvl/starlay-finance.csv",
+   "bytes": 32076,
+   "sha256": "a80eb7b8da3753e0820a8b52a0a1cd5adcd689e984388dac80d0060044ab65b2"
+  },
+  {
+   "path": "tvl/steadefi.csv",
+   "bytes": 23233,
+   "sha256": "c2f0ae6d6be4d0eedefd962012bf6bef562ba4827dcdc2d3ad56e1ca45cd2529"
+  },
+  {
+   "path": "tvl/step-finance.csv",
+   "bytes": 9058,
+   "sha256": "e5a05d2e7169e9d11bcff59a14b85cad1f3789fcd0015e3c04766a38640771e3"
+  },
+  {
+   "path": "tvl/summer.fi.csv",
+   "bytes": 19233,
+   "sha256": "47afe010cae31db03db95eed20e4ffd6a1907935cc6bf682882da781044d2d52"
+  },
+  {
+   "path": "tvl/sun.csv",
+   "bytes": 51957,
+   "sha256": "abc5aa3d801f53d33fb73caeb4e69d177a94f41fd69bd0413d28af46312643c8"
+  },
+  {
+   "path": "tvl/superfluid.csv",
+   "bytes": 41393,
+   "sha256": "9fcfc69a0c61109ab6b7f810131ccb2a748a430f29258366e1ab27a26bcc5cd8"
+  },
+  {
+   "path": "tvl/sushi.csv",
+   "bytes": 51431,
+   "sha256": "1f8427ea26c027301fce97ca71c9aa6af4838d463a18fc2dad9b38134682b881"
+  },
+  {
+   "path": "tvl/swaprum.csv",
+   "bytes": 22884,
+   "sha256": "0df3497a4a9f6b96ff2b45c9413d4d67f4df008f52d78e097cebb335bdfbb2e1"
+  },
+  {
+   "path": "tvl/swerve.csv",
+   "bytes": 44156,
+   "sha256": "880559a5bfc1eaa63083d90eae2ff9b561167cc6dded5c076d30301316a1d2af"
+  },
+  {
+   "path": "tvl/swissborg.csv",
+   "bytes": 32708,
+   "sha256": "b38b9f11fa302e5b9e265994431e00b361d9328d50bc36e24a652f0a064dda5c"
+  },
+  {
+   "path": "tvl/synapse.csv",
+   "bytes": 42315,
+   "sha256": "f3d8fa9f73392e3af12385980567150227cb028ef69abfed6a5ddff755675dde"
+  },
+  {
+   "path": "tvl/synthetix.csv",
+   "bytes": 59721,
+   "sha256": "8a81026041d941e0ad326993939cc87359684b5108350824429579347c344f1e"
+  },
+  {
+   "path": "tvl/taiko-bridge.csv",
+   "bytes": 19028,
+   "sha256": "ba1da38c822b060969a8845927c778b2fff44f8d32444a2c6b41ab6707263199"
+  },
+  {
+   "path": "tvl/team-finance.csv",
+   "bytes": 30828,
+   "sha256": "76f1887bd65af0afd9003265702093e35d1bad5e28ddf60b338efb08c8d84922"
+  },
+  {
+   "path": "tvl/tectonic.csv",
+   "bytes": 39963,
+   "sha256": "cb27c2254391497c73ed68de219d22533dc763e504af9d5f8e9fa84995566322"
+  },
+  {
+   "path": "tvl/temple-dao.csv",
+   "bytes": 30409,
+   "sha256": "b52c4c92fc68b7321f0decac7020a382eb303ed05018e00656d8dd54c09490dd"
+  },
+  {
+   "path": "tvl/tender-finance.csv",
+   "bytes": 28141,
+   "sha256": "0e817c5a30fcf44dab19921c888f4a022395b6406f6a650dace5e29788d7fd2e"
+  },
+  {
+   "path": "tvl/termfinance.csv",
+   "bytes": 26274,
+   "sha256": "f9639bb1b15edc3cc117e41cbd0264bcf35ef679684171d69993cf9cd6970c20"
+  },
+  {
+   "path": "tvl/terra-bridge.csv",
+   "bytes": 32909,
+   "sha256": "ec4b90955e74508162b60ce97be30df91f070e77607db1f3c9b3abd76c6fa925"
+  },
+  {
+   "path": "tvl/terraport.csv",
+   "bytes": 4120,
+   "sha256": "b5478f593cd6cfd66bd5f7d2ed4805e33710da077f4aa911cd3d2f589750f184"
+  },
+  {
+   "path": "tvl/tether.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/thalaswap.csv",
+   "bytes": 27490,
+   "sha256": "2dada467baf88abc886ae8e4904621b431a62524cc7b57152125f93863b2759f"
+  },
+  {
+   "path": "tvl/the-arena.csv",
+   "bytes": 22676,
+   "sha256": "d0085de9ee1e415291eb644219b8585b04b747b6a1557496092a8c516f6f80f4"
+  },
+  {
+   "path": "tvl/thorchain-dex.csv",
+   "bytes": 44709,
+   "sha256": "a9030ddd72a1ddce5bb78e9ac668d065703bcd8bec722fde9f49e33fa1f88a30"
+  },
+  {
+   "path": "tvl/tinyman.csv",
+   "bytes": 39101,
+   "sha256": "41332a129b62449fa9561e140981d209bd24ca5a48ac8706ec08f929988043a0"
+  },
+  {
+   "path": "tvl/tornado-cash.csv",
+   "bytes": 56345,
+   "sha256": "37c82af1203f0ac5af68b468646875dfb16a65330663ec6c5a7c81077c629575"
+  },
+  {
+   "path": "tvl/treasure.csv",
+   "bytes": 25543,
+   "sha256": "37f85501f2c3dd6c8941ad383ede842abf61e5bd28e6b75475be59263ab2b7f9"
+  },
+  {
+   "path": "tvl/trust-wallet.csv",
+   "bytes": 12013,
+   "sha256": "ce8b058ff080e27b8c6aac210ffc7e369249fba062381c7b0c0d34bf7acaf154"
+  },
+  {
+   "path": "tvl/typus-finance.csv",
+   "bytes": 26175,
+   "sha256": "adecfe495284c843ef0efe69782f852740fecd31ab46094e5bd17a4fb1c5d28c"
+  },
+  {
+   "path": "tvl/uniswap.csv",
+   "bytes": 67782,
+   "sha256": "fc20169292b68e1351d3957e80480bcd4603231e16127fca3cf0ee5c4cb6ebc0"
+  },
+  {
+   "path": "tvl/unizen.csv",
+   "bytes": 25603,
+   "sha256": "c8b0551f2188f63034c6f05bee15161c647aa09b6b9b104823343d2415c89c07"
+  },
+  {
+   "path": "tvl/unleash-protocol.csv",
+   "bytes": 10895,
+   "sha256": "8270a2f0515a9b0db0ff8cc8a4cb04e1ede723db414d1d89d03fcb79ee0c079c"
+  },
+  {
+   "path": "tvl/upbit.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/uwu-lend.csv",
+   "bytes": 30806,
+   "sha256": "756d952c24304da437a2dbfcff9393872ba2a3be5ed78172fed58d8bee7b7e0d"
+  },
+  {
+   "path": "tvl/uxlink.csv",
+   "bytes": 13,
+   "sha256": "39010f910a746e15adf2ce982ce1c274558ce75bbd83cd3b8b305c7bb9f7662b"
+  },
+  {
+   "path": "tvl/value-finance.csv",
+   "bytes": 44169,
+   "sha256": "3b013149161c760b55528ae7b38114b035c03b450e0728260137e2e22e231639"
+  },
+  {
+   "path": "tvl/vee-finance.csv",
+   "bytes": 35287,
+   "sha256": "d756e2b318c9fef41de97d37c6c65659056ac21f0b36ddb658fbb6095a3dc6ad"
+  },
+  {
+   "path": "tvl/velocore.csv",
+   "bytes": 26171,
+   "sha256": "8414217b642407da6891330aa60d27289e1459ec21656fe82d891460e4c8082a"
+  },
+  {
+   "path": "tvl/velodrome-v2.csv",
+   "bytes": 26699,
+   "sha256": "f96e6427a0b41433c7436c25c6c79ec059d3268a9ef370e64366a30175225046"
+  },
+  {
+   "path": "tvl/venus-core-pool.csv",
+   "bytes": 50517,
+   "sha256": "3ee4039408f36014090cd9456980ab9fc44660cc2faa443079ec25bb0a60a2e9"
+  },
+  {
+   "path": "tvl/warp-protocol.csv",
+   "bytes": 35402,
+   "sha256": "48950fbd342514cd64273e9b48ecd891730a100ed4ea51d4471c2f70193ef37c"
+  },
+  {
+   "path": "tvl/wasabi.csv",
+   "bytes": 27020,
+   "sha256": "9f87a062b8875756b110fee61d99d0afc31ec5cf706c6080e36efc965d15b3f4"
+  },
+  {
+   "path": "tvl/wbtc.csv",
+   "bytes": 66292,
+   "sha256": "d1a5239a63e12a403bba4c412cf9fb882ae0f1d7e0d29ab2c20b51abfe0ee0e7"
+  },
+  {
+   "path": "tvl/woo-x.csv",
+   "bytes": 30342,
+   "sha256": "30f4861797166fc38cb76de5eae446cbeca0c8c379e9ede4ae61f25e73d665c7"
+  },
+  {
+   "path": "tvl/woofi.csv",
+   "bytes": 36616,
+   "sha256": "9d14956a789f9e634b8aff08c02ba7f2c005df6617ecb1a2c6311b7cf7efeb74"
+  },
+  {
+   "path": "tvl/xcarnival.csv",
+   "bytes": 26123,
+   "sha256": "808db560c9bb5673afe25072a12bf0312d50f0711545a9a9dc904f369f8ff50e"
+  },
+  {
+   "path": "tvl/xtoken.csv",
+   "bytes": 42286,
+   "sha256": "17104e67f0544470b1830e1604e99e4c6e9a86c7e73bff421711f80bf49496d0"
+  },
+  {
+   "path": "tvl/yala.csv",
+   "bytes": 11165,
+   "sha256": "4c54a55e62c8bf0fd79792be83387d2550a6d00c13967e94211ef129b7ab5f08"
+  },
+  {
+   "path": "tvl/yearn.csv",
+   "bytes": 55983,
+   "sha256": "4dd441f559a7300532323aaa50577dcd995e730a788d1a56adc48f09a7bea641"
+  },
+  {
+   "path": "tvl/zklend-finance.csv",
+   "bytes": 23996,
+   "sha256": "213318558e85bd1b99f25d419dc7ae914a760bb7061da0b1dc8fc4b5a368d6f1"
+  },
+  {
+   "path": "tvl/zoth.csv",
+   "bytes": 15766,
+   "sha256": "4c5c9339315b2922cdbb7e31d948bc610d47e21398890d9cf9d1c7d0c6f3e304"
+  },
+  {
+   "path": "tvl/zunami-protocol.csv",
+   "bytes": 34307,
+   "sha256": "1cd733a00a14bc01e8731c6be1b0e60eefc321db10f654185a310a644145c8dd"
+  }
+ ]
+}

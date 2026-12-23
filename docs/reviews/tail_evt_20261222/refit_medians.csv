@@ -1,0 +1,9 @@
+venue,side,refit,xi,a,b,phi
+hyperliquid,down,first,0.3288,0.1041,0.8399,-0.003143
+hyperliquid,down,last,0.3169,0.1153,0.8155,0.01329
+hyperliquid,up,first,0.09377,0.1041,0.8399,-0.003143
+hyperliquid,up,last,0.1862,0.1153,0.8155,0.01329
+kraken,down,first,0.1442,0.1081,0.7916,-0.02866
+kraken,down,last,0.2238,0.1239,0.8004,-0.002496
+kraken,up,first,0.1118,0.1081,0.7916,-0.02866
+kraken,up,last,0.1871,0.1239,0.8004,-0.002496

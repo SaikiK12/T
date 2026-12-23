@@ -547,7 +547,7 @@ def audit_repo_hygiene_and_catalog(catalog_path: Path | None = None) -> dict[str
             status_drift_detected = True
 
     # 4. 100-Enhancement Catalog structural check (if written)
-    cat_file = catalog_path or (REPO_ROOT / "docs" / "reviews" / "enhancements_100_all_axes_20261207.md")
+    cat_file = catalog_path or (REPO_ROOT / "docs" / "archive" / "enhancements_100_all_axes_20261207.md")
     catalog_summary: dict[str, Any] = {"present": cat_file.exists()}
     if cat_file.exists():
         ctext = cat_file.read_text(encoding="utf-8")

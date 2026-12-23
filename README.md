@@ -56,33 +56,33 @@ states. This page does not copy changing returns, observation counts or process-
 .claude/                               4  Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
-.github/                              42  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
+.github/                              44  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                713  reading guides, rules, method dossiers, reviews and provenance
+docs/                                805  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
-  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        111  one provenance record per data folder
-  reviews/                           435  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        119  one provenance record per data folder
+  reviews/                           518  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4533  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 143  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4678  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 152  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            462  received sources, research designs and prototypes
-  allocator/                           5  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
+research/                            498  received sources, research designs and prototypes
+  allocator/                          12  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
   datasets/                           15  small tracked datasets
-  discovery/                          11  discovery notes
+  discovery/                          15  discovery notes
   fixtures/                            6  test fixtures
-  intake/                            382  every received source, card and reel transcript
+  intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             736  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             769  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               570  unittest suite, one module per script or lab module
+tests/                               592  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -91,6 +91,8 @@ package.json                              Node scripts for server.ts
 README.md                                 this page: the index
 requirements-net.in                       network dependencies (source)
 requirements-net.lock                     network dependencies (hashed lock)
+requirements-pytest.in                    pytest for the pytest-style test modules (source)
+requirements-pytest.lock                  pytest for the pytest-style test modules (hashed lock, read by checks.yml)
 requirements-test.in                      test dependencies (source)
 requirements-test.lock                    test dependencies (hashed lock, read by the workflows)
 rust-toolchain.toml                       Rust toolchain for engine/
@@ -200,6 +202,7 @@ Read by task, not the whole list.
   - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
   - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/archive/GEMINI_BRIEF.md)
   - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
+  - [Mode d'emploi du carry Kraken + Hyperliquid (CARRY_KHL)](docs/guides/MODE_EMPLOI_CARRY.fr.md)
 
 ### 2. Venues, costs and execution
 - [Fee map and cost method, 2026-11-16](research/intake/fee_map_20261116.md):
@@ -448,6 +451,30 @@ Read by task, not the whole list.
   - [Method atlas, economic schools: why edges exist, who pays, when they compress and reopen; 29 sources, 8 checks, M1230-M1240 (2026-12-22, French summary)](docs/reviews/method_atlas_econ_20261222.md)
   - [Funding design changes as natural experiments: event-study DiD (2026-12-22)](docs/reviews/design_causal_20261222.md)
   - [Method atlas, mathematical schools: adaptive methods for a market that changes, 25 sources, ten equations checked, M1200-M1208 (2026-12-22, French summary)](docs/reviews/method_atlas_math_20261222.md)
+  - [Do token unlocks pay Kraken's perp longs? Hedging demand against the discount, R862 (2026-12-23, French summary)](docs/reviews/hedge_demand_20261223.md)
+  - [Conditional EVT for the carry legs and a time-varying leverage rule: GARCH-GPD VaR/ES backtests, liquidations at 1/1.5/2x, allocator hook (M1203, 2026-12-22, French summary)](docs/reviews/tail_evt_20261222.md)
+  - [EUR base: the right hurdle (Livret A, euro money market, CIP-hedged T-bill after the 31.4% flat tax) and currency implementation for the Kraken + Hyperliquid carry (2026-12-23, French summary)](docs/reviews/eur_base_20261223.md)
+  - [Capacity of the Kraken-long / Hyperliquid-short carry: measured Kraken taker impact (square-root fit by class), capacity curve 2k-100k EUR, M1240/M1232 (2026-12-23, French summary)](docs/reviews/kraken_capacity_20261223.md)
+  - [Dynamic rules against the static carry rule: R630 gate-0 screen of BOCPD, adaptive conformal, discounted Thompson and 60-day selection, NULL0 for all four (2026-12-23, French summary)](docs/reviews/dynscreen_20261223.md)
+  - [Margin transfers between the Kraken and Hyperliquid accounts of the carry: Miller-Orr band against daily, weekly and no transfers with real fees and latency, transfer-cost table for the allocator (2026-12-23, French summary)](docs/reviews/rebalance_20261223.md)
+  - [Allocator v2: TAILEVT/CAPACITY/EURBASE/EDGESURVIVAL/ANNOUNCE hooks and transfer costs wired in, the 1-day vs one-year tail reconciled, owner allocation in EUR after tax at 2k-50k (2026-12-23, French summary)](docs/reviews/allocator_v2_20261223.md)
+  - [State gauges for the Kraken-long / Hyperliquid-short carry: R810, HL below-floor share NULL0, cocarry and volatility management REVERSED, M1234/M1237 monitor specs (2026-12-23, French summary)](docs/reviews/timing_20261223.md)
+  - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 23 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
+  - [Self-exciting cascades and leverage build-up as a dynamic 2x cap: Hawkes branching ratio of extreme 1m moves, Kraken OI/volume and liquidation share vs EVT, R870 NULL0 (2026-12-23, French summary)](docs/reviews/cascade_20261223.md)
+  - [Bubble physics as a crash warning: Sornette's LPPLS confidence indicator on BTC, ETH and six alts (daily and 4h, 2019-2026) vs volatility, run-up and R800 trend, de-risking book and carry cap, R890 NULL0 (2026-12-23, French summary)](docs/reviews/bubble_lppls_20261223.md)
+  - [Deep resting bids on Kraken crash days inside the 20% collar, unhedged and Binance-hedged with trade-tape fills: R880 NULL, negative skew, worst day 2025-10-10 (2026-12-23, French summary)](docs/reviews/deepbid_20261223.md)
+  - [Convex sizing on the trend book: Turtle pyramiding on R800's BTC/ETH signals (R881 gate-0 PASS0 on 2013-2019, nothing since 2021-05) and the price of trend as a lookback straddle at Deribit DVOL (dear on BTC, not timeable) (2026-12-23, French summary)](docs/reviews/convex_sizing_20261223.md)
+  - [Owner checks from public documents: 8 allocator checks and 8 later ones with quotes, confidence and the account screen to confirm, check order, Kraken Pro vs app fees, the UK MTF behind the 10x question, French tax of perps (150 VH bis, 150 ter, BNC) (2026-12-23, French first)](docs/reviews/owner_checks_20261223.md)
+  - [Investor attention from Wikipedia pageviews (Liu-Tsyvinski with an unrevised input): 19 coin articles 2015-2026, next-week and 4-8 week returns, long/flat BTC/ETH perp book vs always-long and R800 trend, R863 NULL0 (2026-12-23, French summary)](docs/reviews/attention_20261223.md)
+  - [Sizing the real two-direction carry book: CPPI NULL0, G3 collateral pre-positioning NULL0, exact Kelly at the 3x cap (half Kelly 1.5x), the owner's barbell (about 4% of the stake, +9 EUR/yr at 10k) and the level-gap correction of CARRY_KHL (2026-12-23, French summary)](docs/reviews/sizing_20261223.md)
+  - [House vaults against market-making theory: HLP/LLP returns on realised variance (LVR) and liquidations, R891 NULL, real-time deposit rule NULL, LLP earns more and risks more on volatile days (2026-12-23, French summary)](docs/reviews/vault_lvr_20261223.md)
+  - [Venue failures by class, Mt. Gox to 2026: EU/US-regulated CEXs 0 events in 51.5 venue-years, other top-20 CEXs 4 in 223 (1.8%/yr), DEX classes, why Kraken is C1 and Hyperliquid is assigned C4 (validator-signed bridge, JELLY settlement vote, ADL) (2026-12-23, French summary)](docs/reviews/venue_hazard_20261223.md)
+  - [Allocator v3: M1103's netted two-direction CARRY_KHL tail as default (2x liquidations 2.3%/0.7% a year vs 13%/2%), venue inputs by class, the LEP rung, owner table and barbell at 2k-50k (2026-12-23, French summary)](docs/reviews/allocator_v3_20261223.md)
+  - [Passive entries on the Hyperliquid legs of the carry: forward lane R882 frozen before any snapshot, recorder workflow, and why it is a monitor (MDE 34 bp at 30 days vs a 4.1 bp martingale ceiling) (2026-12-23, French summary)](docs/reviews/passive_hl_fwd_20261223.md)
+  - [Hyperliquid's class for the carry leg from DefiLlama TVL histories and hacks: C3 (DEX > 2 years, > $1B) perp DEXs + bridges 1 failure (Drift 2026-04) in 28.1 venue-years, 5.3%/yr vs C4 5.2%; spot AMMs/lenders 12 partial losses, 0 failures in 72.8; allocator rerun, 10k +218 EUR/yr, 1-in-100 15.7% (2026-12-23, French summary)](docs/reviews/venue_hazard_c3_20261223.md)
+  - [Passive entries at Hyperliquid's touch, every hour, on the carry's 39 coins: forward lane R892 frozen with a skew-calibrated bar (t >= 3.55 keeps a false PASS under 5%; MDE80 4.0 bp by day 90) (2026-12-23, French summary)](docs/reviews/passive_hl_touch_fwd_20261223.md)
+  - [Lane health: every frozen lane's writer, cadence, last write, next read and last 10 bot runs (scripts/lane_health.py), 0 FAILING, 3 STALE explained, 4 orphaned reads before July 2027, and why workflow_run never fires after the clock-dispatched carry tick (R882 fix) (2026-12-23, French summary)](docs/reviews/lane_health_20261223.md)
+  - [Market segmentation and the Kraken-Hyperliquid funding gap: EU-hours contrast R883 gate-0 PASS0 on the gap (+0.65 bp/day, t 2.03) but not EU-specific, Kraken promotions and MiCA dates within placebo range, no decay in the two-direction gap's size (2026-12-23, French summary)](docs/reviews/segment_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

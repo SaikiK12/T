@@ -1,0 +1,89 @@
+name: Passive Hyperliquid legs (Kiro, R882)
+# Single writer of experiments/passive_hl_fwd/journal/ (R882 passive_hl_fwd, PREREG frozen 2026-12-23). For each new
+# completed R509/R512 ticket with a Hyperliquid leg it snapshots Hyperliquid's public l2Book, and it evaluates the
+# snapshots at least 6 h 5 min old from Hyperliquid's public candleSnapshot. Paper only: public market data, no key,
+# no order, no secret. It commits only experiments/passive_hl_fwd/journal/.
+# Timing: a snapshot more than 30 min after the ticket's run is `late` and not decided on. The carry tick
+# (claude-carry-paper.yml) makes the R509/R512 tickets at 01:17-01:20 UTC and commits them at 01:20-01:28 UTC (git log,
+# 2026-12-06..23), and GitHub starts this repository's scheduled runs 40-90 min late (claude-clock.yml).
+# workflow_run does not fire after the 00:31 carry tick: claude-clock.yml dispatches it with GITHUB_TOKEN, and events
+# that GITHUB_TOKEN causes start no workflow run (GitHub docs, "Triggering a workflow from a workflow"; community
+# discussion 48748; docs/reviews/lane_health_20261223.md). It fires after the carry runs the schedule starts (05-16 UTC),
+# too late for snapshots, in time for evaluations. So the 23:41 cron (and any run that starts before 01:50 UTC) waits
+# for the day's R509/R512 journal commit, then snapshots at once; the other crons and the dispatch catch up and evaluate.
+on:
+  workflow_run:
+    workflows: ['Carry paper lanes (Claude)']
+    types: [completed]
+  schedule:
+    - cron: '41 23 * * *'
+    - cron: '47 0-7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kiro-hl-passive-single-writer
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - name: Checkout the default branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 20
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Install locked runtime
+        run: |
+          python -m pip install uv==0.12.23
+          uv venv --python 3.12.14 .venv
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+      - name: Wait for the day's carry tick (a run starting 23:00-01:50 UTC)
+        if: github.event_name != 'workflow_run'
+        timeout-minutes: 140
+        run: |
+          set -eu
+          h=$((10#$(date -u +%H))); m=$((10#$(date -u +%M)))
+          if [ "$h" -ge 23 ]; then day=$(date -u -d tomorrow +%F); else day=$(date -u +%F); fi
+          if [ "$h" -lt 23 ] && [ $((h * 60 + m)) -ge 110 ]; then echo "after 01:50 UTC: no wait"; exit 0; fi
+          end=$(date -u -d "$day 01:50" +%s)
+          while [ "$(date -u +%s)" -lt "$end" ]; do
+            git fetch -q origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
+            c=$(git log -1 --format='%H %cI' --since="${day}T00:00:00Z" "origin/$BRANCH" -- \
+                  experiments/xfund_eea_fwd/journal experiments/xfund_eea3_fwd/journal)
+            if [ -n "$c" ]; then
+              git merge -q --ff-only "origin/$BRANCH"
+              echo "carry tick committed: $c"; exit 0
+            fi
+            sleep 30
+          done
+          echo "no carry tick committed by $day 01:50 UTC: snapshot what is there"
+      - name: Snapshot and evaluate (R882)
+        id: tick
+        run: timeout 1200 .venv/bin/python scripts/forward_passive_hl.py
+      - name: Commit the journal
+        if: always() && steps.tick.outcome != 'skipped'
+        run: |
+          set -eu
+          if [ ! -d experiments/passive_hl_fwd/journal ]; then echo "no journal yet"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A experiments/passive_hl_fwd/journal
+          if git diff --cached --quiet; then echo "no journal change"; exit 0; fi
+          git commit -q -m "Passive HL legs: GitHub tick ${GITHUB_RUN_ID} (R882)"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin "HEAD:$BRANCH"; then
+              echo "pushed"; exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1

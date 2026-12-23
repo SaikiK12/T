@@ -17,6 +17,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`artifact_io`](artifact_io.py): Content-bound local table cache and verified immutable Parquet export.
 - [`aster`](aster.py): Aster (asterdex.com) public clients for forward carry lanes: USDT perpetuals, Binance-style API.
 - [`atlas`](atlas.py): Edge atlas: what each feature bin says about future returns BEFORE fees, at several horizons, split by a grouping (market session, liquidity tier, BTC regime), with a placebo to say how much of it ...
+- [`attention`](attention.py): Investor attention from Wikipedia pageviews (lane x_attention_v1, R863; method M937).
 - [`auction`](auction.py): Auction-market levels from bars: anchored VWAP with standard-deviation bands, volume and TPO profiles, the point of control and value area, high- and low-volume nodes, and the initial balance ...
 - [`bitfinex`](bitfinex.py): Bitfinex public clients for forward carry lanes: USDt-margined perpetuals (`t<BASE>F0:USTF0`), no key.
 - [`c_bybit_ob`](c_bybit_ob.py): Bybit order-book archive (quote-saver.bycsi.com ob500 / ob200 `.data.zip`) to top of book.
@@ -25,6 +26,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`carry_band`](carry_band.py): Entry and exit thresholds of a carry pair from its costs and the dynamics of its spread, instead of fixed rates.
 - [`carry_control`](carry_control.py): Finite-deadline conditional carry control; no forecast calibration or orders.
 - [`carry_execution`](carry_execution.py): Conditional depth sweeps and segregated linear-perp cash accounting.
+- [`carry_sizing`](carry_sizing.py): Sizing rules for the two-direction Kraken/Hyperliquid carry book (SIZING, experiments/x_sizing_v1, R871-R874).
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
 - [`carrylane`](carrylane.py): Forward paper lanes for cross-venue funding carry books (R275's rule, run with lab.xfund), on any set of venues.
 - [`cde_carry_screen`](cde_carry_screen.py): Fixed-quantity segregated CDE/Kraken proxy accounting, never certified cash or fills.
@@ -32,6 +34,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`confidence_models`](confidence_models.py): Small finite multiclass family with disjoint-data calibration.
 - [`config`](config.py): Constants every lane shares.
 - [`continuation_paper`](continuation_paper.py): Freeze a2x model policy, replay identical actions in the common paper ledger.
+- [`convex`](convex.py): Convex sizing on daily trend signals (lane x_convex_v1, R881): Turtle pyramiding, the Goldman-Sosin-Gatto lookback straddle (Fung-Hsieh's price of trend) and the owner's risk profile.
 - [`coverage`](coverage.py): Which daily-panel columns leak survival through their coverage (found in R299's audit).
 - [`daily`](daily.py): Daily point-in-time panel: one row per (day, Binance USD-M perp) with what every source the lab holds had said about that coin by 00:00 UTC of that day, plus one row per day of market-wide series.
 - [`data`](data.py): Binance public-archive fetcher (data.binance.vision).
@@ -47,6 +50,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
 - [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
+- [`eur_base`](eur_base.py): EUR-base returns, currency hedges and French after-tax conversions for the lab's USD strategies (EURBASE, 2026-12-23).
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
 - [`executable_quotes`](executable_quotes.py): First-seen REST book contract and conditional two-venue crossing costs.
@@ -67,6 +71,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`funding_prefix`](funding_prefix.py): Bounded model of pinned Lighter encoded funding, never an API cash decoder.
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
 - [`gate`](gate.py): The go-real screen: one input to the owner's decision, never an order.
+- [`hawkes`](hawkes.py): Self-exciting (Hawkes) point processes: likelihood, fit, simulation and a count estimator of the branching ratio n, plus a logit with day-clustered errors, for lane x_cascade_v1 (R870, ...
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
 - [`identity_guard`](identity_guard.py): Symbol identity over time: ticker reuse, renames, redenominations and contract-multiplier changes.
 - [`inference`](inference.py): Honest statistics for a program that tries thousands of strategies.
@@ -82,6 +87,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`liquidation`](liquidation.py): Venue-documented liquidation arithmetic (Binance USD-M, Hyperliquid), for checking the lab's leverage code.
 - [`live`](live.py): Public live data from Binance USD-M futures, for paper trading only: no keys, no orders, nothing private.
 - [`locked_carry`](locked_carry.py): Fee-aware fixed-quantity inverse carry, with conditional terminal bounds.
+- [`lppls`](lppls.py): LPPLS (log-periodic power law singularity) fits and the LPPLS confidence indicator.
 - [`m090_capture`](m090_capture.py): Bounded, durable M090 content capture; never qualifies a forecast clock.
 - [`maker`](maker.py): Maker entries: trade a signal with a resting limit order instead of a market order, so the entry pays the maker fee and earns the distance to the reference price instead of paying spread and ...
 - [`maker_pilot`](maker_pilot.py): Conditional two-sided quoting on recorded BBO/trades; never actual fill/queue proof.
@@ -116,6 +122,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`power`](power.py): Power, minimum detectable effect (MDE) and sample size for a day-clustered mean with autocorrelation.
 - [`prereg`](prereg.py): Pre-registration: the spec is hashed before any statistic runs, and every run re-checks the hash.
 - [`propfirm`](propfirm.py): Prop-firm economics: what a strategy's return stream is worth inside an evaluation and a funded account.
+- [`rebalance`](rebalance.py): Margin transfers between the two accounts of the Kraken-long / Hyperliquid-short carry (CARRY_KHL): cash management with a fixed plus proportional cost per transfer and a latency (REBALANCE, ...
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
 - [`registry`](registry.py): Append-only register of research rounds (the machine-readable ROADMAP).
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
@@ -137,9 +144,11 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
+- [`tail_evt`](tail_evt.py): Conditional extreme-value theory for the carry legs (method M1203; docs/reviews/tail_evt_20261222.md).
 - [`tape`](tape.py): Top-of-book and trade tape, one row per (venue, coin, second), for order-flow research on 1-60 s horizons (M264).
 - [`tbill`](tbill.py): The 3-month T-bill hurdle on an investment basis: DTB3 is a bank-discount rate, not a 365-day yield.
 - [`tearsheet`](tearsheet.py): Performance tear sheet for a daily return stream: quantstats' core metrics, plus the lab's honesty terms.
+- [`vault_lvr`](vault_lvr.py): Vault return decomposition (VAULTLVR unit, R891, 2026-12-23): loss-versus-rebalancing, liquidation premium and a real-time deposit rule.
 - [`vault_nav`](vault_nav.py): House-vault and LP-token return arithmetic (VAULTS unit, 2026-12-22): pure functions with known-answer tests in tests/test_vault_nav.py.
 - [`venues`](venues.py): One symbol map from each Binance USD-M perp to the same coin on every other venue and data source the lab holds.
 - [`volatility_validation`](volatility_validation.py): Finite causal RV forecast controls; risk skill, not direction or net alpha.

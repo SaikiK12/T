@@ -371,3 +371,16 @@ trend_age_v1,charts
 rulebook_v1,portfolio
 market_rule_v1,charts
 ps_poststress_v1,carry
+hd_hedgedemand_v1,carry
+x_dynscreen_v1,carry
+x_timing_v1,carry
+x_cascade_v1,carry
+x_bubble_v1,charts
+x_deepbid_v1,micro
+x_convex_v1,charts
+x_attention_v1,flow
+x_sizing_v1,carry
+x_vaultlvr_v1,vaults
+passive_hl_fwd,carry
+passive_hl_touch_fwd,carry
+x_segment_v1,carry

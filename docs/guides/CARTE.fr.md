@@ -22,21 +22,21 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 85 | 8 | 5 | 6 | 31 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 93 | 8 | 6 | 11 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
-| [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
+| [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 31 | 1 | 2 | 21 | 0 | 7 |
+| [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
-| [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 8 | 1 | 12 |
-| [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
+| [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
+| [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **372** | **14** | **48** | **130** | **72** | **108** |
+| **Total** | **385** | **15** | **49** | **139** | **74** | **108** |
 
 <a id="carry"></a>
 
@@ -131,6 +131,14 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R569 | [`kraken_fast_v1`](../../experiments/kraken_fast_v1) | On Kraken's four pairs, 2026-10-01 to 2027-06-30, unread: does R565's monthly-fitted carry rule beat R275's f… | enregistré |
 | R620 | [`a_orderly_clamp_fwd`](../../experiments/a_orderly_clamp_fwd) | Forward paper lane (M920): long Orderly / short Extended on Orderly's narrow funding clamp (cap_ir +-0.01% vs… | enregistré |
 | R861 | [`ps_poststress_v1`](../../experiments/ps_poststress_v1) | Limits to arbitrage after dated stress days (M1181): event study k -10..+60 of cross-venue funding gaps, perp… | nul |
+| R862 | [`hd_hedgedemand_v1`](../../experiments/hd_hedgedemand_v1) | Hedging demand of locked/vesting supply as the payer of Kraken's perp discount (gate 0, seen 2026-01..09): we… | nul |
+| R630 | [`x_dynscreen_v1`](../../experiments/x_dynscreen_v1) | Gate-0 screen (seen data) of four adaptive carry rules against R275's static 14d/5%/2.5% rule on R565's ten p… | nul |
+| R810 | [`x_timing_v1`](../../experiments/x_timing_v1) | Gate-0 screen (seen data) of three state gauges for the Kraken-long / HL-short carry (R275 rule, K20, xfund_v… | nul |
+| R870 | [`x_cascade_v1`](../../experiments/x_cascade_v1) | Gate-0 (seen data) of real-time endogeneity gauges (exp-kernel Hawkes ML branching ratio and count estimator… | nul |
+| R871 | [`x_sizing_v1`](../../experiments/x_sizing_v1) | Gate-0 (seen data < 2026-10-01) sizing of the real two-direction Kraken/Hyperliquid carry book (R508's commit… | nul |
+| R882 | [`passive_hl_fwd`](../../experiments/passive_hl_fwd) | M1183 forward cost measurement: R514's passive-entry saving on the Hyperliquid legs R509 and R512 trade, from… | en cours |
+| R892 | [`passive_hl_touch_fwd`](../../experiments/passive_hl_touch_fwd) | M1184 forward cost measurement: the passive-entry saving at Hyperliquid's touch, every hour, on the carry's 3… | en cours |
+| R883 | [`x_segment_v1`](../../experiments/x_segment_v1) | Gate-0 (seen data < 2026-10-01) market-segmentation test of CARRY_KHL's Kraken-minus-Hyperliquid funding leve… | partiel |
 
 <a id="carry-tradfi"></a>
 
@@ -250,6 +258,7 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R458 | [`flow_hl_mc_v1`](../../experiments/flow_hl_mc_v1) | M126/M127 R448's flow books on Hyperliquid's main-dex crypto perps re-priced at measured costs: Hyperliquid t… | en cours |
 | R650 | [`b_liqflow_v1`](../../experiments/b_liqflow_v1) | M950 gate 0/1: fade a burst of forced-liquidation prints (Tardis free first-of-month files, Binance USDT-M, B… | en cours |
 | R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
+| R863 | [`x_attention_v1`](../../experiments/x_attention_v1) | Gate-0 (seen prices < 2026-10-01, 2020 reserved) of investor attention from Wikipedia pageviews (M937, Liu-Ts… | nul |
 
 <a id="xsec"></a>
 
@@ -330,6 +339,8 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R574 | [`big_trend_fwd_v1`](../../experiments/big_trend_fwd_v1) | R573's trend on Bitcoin and Ether on paper, Kraken perps, real funding, 7 bp a fill, from 2026-12-24; looks a… | enregistré |
 | R575 | [`trend_age_v1`](../../experiments/trend_age_v1) | AGE1: does following the move of one to eight weeks earn less as a market gets older, the month held fixed? T… | enregistré |
 | R577 | [`market_rule_v1`](../../experiments/market_rule_v1) | Holding the stock market always, or by the best of eight rules (volatility, trend, cushion) chosen on the Uni… | enregistré |
+| R890 | [`x_bubble_v1`](../../experiments/x_bubble_v1) | Gate-0 (seen data) of a real-time LPPLS confidence indicator (Filimonov-Sornette 2013 concentrated fit, 17 wi… | nul |
+| R881 | [`x_convex_v1`](../../experiments/x_convex_v1) | Gate-0 (seen data < 2026-10-01, 2020 reserved) convex sizing on R800's signals: Turtle pyramiding (+1 unit pe… | confirmé (historique) |
 
 <a id="calendar"></a>
 
@@ -424,6 +435,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R700 | [`c_maker_lat_v1`](../../experiments/c_maker_lat_v1) | Binance USD-M alt-perp passive touch order at latency L (0.25-5 s, decided 2 s), gated by L1 queue imbalance… | enregistré |
 | R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | nul |
 | R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
+| R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
 
 <a id="vaults"></a>
 
@@ -450,6 +462,7 @@ Déposer dans les coffres HLP, LLP ou JLP, ou suivre leurs positions. Tests sur 
 | R556 | [`pendle_hazard_v1`](../../experiments/pendle_hazard_v1) | Durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in (R551's universe: 14… | enregistré |
 | R554 | [`pendle_exit2_v1`](../../experiments/pendle_exit2_v1) | A second exit price for R551's 29 unpriced Pendle PT exits: an executable $1,000 sale quote of the yield toke… | enregistré |
 | R752 | [`d_defi_yield_v1`](../../experiments/d_defi_yield_v1) | M1052 (stablecoin lending as a book): 26 DefiLlama blue-chip USD lending pools (Aave v3, Compound v3, Sky/Spa… | enregistré |
+| R891 | [`x_vaultlvr_v1`](../../experiments/x_vaultlvr_v1) | Gate-0 (seen data < 2026-10-01) of the market-making decomposition of house-vault returns (M1233): LLP daily… | nul |
 
 <a id="portfolio"></a>
 

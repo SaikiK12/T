@@ -1,0 +1,40 @@
+{
+ "book_costs_v1": {
+  "claude-book-costs-recorder.yml": {
+   "run": 46456460250,
+   "job": 141980700813,
+   "conclusion": "success",
+   "step": "",
+   "lines": [
+    "\u001b[36;1m  echo \"R404 window closed at 2026-11-18T00:00:00Z; nothing to do\"\u001b[0m",
+    "R404 window closed at 2026-11-18T00:00:00Z; nothing to do"
+   ]
+  }
+ },
+ "mexc_seq": {
+  "claude-flow-paper.yml": {
+   "run": 51249020998,
+   "job": 158303567270,
+   "conclusion": "success",
+   "step": "",
+   "lines": [
+    "  LANES: flow72_fwd2 flow72_fwd3 mexc_fwd mexc_fwd_sq carry_fwd mexc_seq vt_fwd flow_hl_v1 jlphedge_v1 flow_hlstock_v1",
+    "  LANES: flow72_fwd2 flow72_fwd3 mexc_fwd mexc_fwd_sq carry_fwd mexc_seq vt_fwd flow_hl_v1 jlphedge_v1 flow_hlstock_v1",
+    "  LANES: flow72_fwd2 flow72_fwd3 mexc_fwd mexc_fwd_sq carry_fwd mexc_seq vt_fwd flow_hl_v1 jlphedge_v1 flow_hlstock_v1"
+   ]
+  }
+ },
+ "passive_kraken_fwd": {
+  "claude-carry-paper.yml": {
+   "run": 51228813086,
+   "job": 158236789591,
+   "conclusion": "success",
+   "step": "",
+   "lines": [
+    "snapshots 0",
+    "evaluations 0",
+    "R514 exit 0 after 1 s"
+   ]
+  }
+ }
+}

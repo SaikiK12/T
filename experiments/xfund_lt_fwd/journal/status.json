@@ -1,11 +1,11 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-22T01:01:14.490893+00:00",
+ "updated": "2026-12-23T01:01:19.061736+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 1.036
+  "lighter": 1.042
  },
  "data": {
   "lighter": {
@@ -57,12 +57,6 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.0722
-   },
-   {
-    "coin": "WLFIUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.0796
    },
    {
     "coin": "ETHFIUSDT",
@@ -147,18 +141,24 @@
     "long": "lighter",
     "short": "mexc",
     "spread_in": 1.0261
+   },
+   {
+    "coin": "ICPUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.1093
    }
   ],
-  "scored_days": 60,
+  "scored_days": 61,
   "late_days": 19,
-  "total": 0.0006939003,
-  "total_2x": -0.0026610997000000003,
-  "total_3x": -0.006016099699999999,
-  "total_close": 0.0016820267000000003,
-  "nw_t": 0.27483200911845046,
+  "total": 0.0008495525999999999,
+  "total_2x": -0.0025054474,
+  "total_3x": -0.0058604474,
+  "total_close": 0.0018376790000000003,
+  "nw_t": 0.32876448947066633,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-22"
+ "last_day": "2026-12-23"
 }

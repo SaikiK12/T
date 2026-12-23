@@ -46,6 +46,7 @@ nohup.out
 # Reproducible test dependency lock is source, unlike runtime lock files.
 !requirements-test.lock
 !requirements-net.lock
+!requirements-pytest.lock
 # The engine's lock is tracked: CI runs `cargo test --locked` and 11 frozen PREREGs hash it.
 !engine/Cargo.lock
 # Compact lane results named in their FINDINGS.md are tracked evidence, not bulk outputs.

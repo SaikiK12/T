@@ -1,0 +1,18 @@
+{
+ "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+ "fetched_utc": "2026-12-23T04:24:29Z",
+ "http": 200,
+ "bytes": 586482,
+ "sha256": "b086a4121ace4303d020882fbc9052296ca2720ab235514b8999c4103cbe4f11",
+ "perps_tier0_taker_pct": "0.045",
+ "perps_tier0_maker_pct": "0.015",
+ "excerpt": "Perps fee tiers Base rate Diamond Platinum Gold Silver Bronze Wood Tier 14d weighted volume ($) Taker Maker Taker Maker Taker Maker Taker Maker Taker Maker Taker Maker Taker Maker 0 0.045% 0.015% 0.0270% 0.0090% 0.0315% 0.0105% 0.0360% 0.0120% 0.0383% 0.0128% 0.0405% 0.0135% 0.0428% 0.0143% 1 >5M 0.040% 0.012% 0.0240% 0.0072% 0.0280% 0.0084% 0.0320% 0.0096% 0.0340% 0.0102% 0.0360% 0.0108% 0.0380% 0.0114% 2 >25M 0.035",
+ "earlier_fetch": {
+  "fetched_utc": "2026-12-23T04:16:24Z",
+  "http": 200,
+  "bytes": 586482,
+  "sha256": "b086a4121ace4303d020882fbc9052296ca2720ab235514b8999c4103cbe4f11",
+  "tool": "curl 200, same URL; same tier-0 row read from its text"
+ },
+ "note": "Static docs page (GitBook). Two fetches 8 minutes apart returned the same bytes (sha256 above). Base rate, tier 0 (14-day weighted volume up to $5M): taker 0.045%, maker 0.015%. No Hyperliquid API was called."
+}

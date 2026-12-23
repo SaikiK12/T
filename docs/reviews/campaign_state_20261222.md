@@ -139,6 +139,115 @@ Honest sum for 2k€ (80% carry, 20% LLP), in bp/day of the stake:
 That is **about 2.3 bp/day, about 8% a year, about 170 € a year against about 80 € for cash**. The range is wide
 (carry 0.4–2.0 bp/day), and there are tail risks: a vault drain, a liquidation, a venue failure.
 
+## 1d. Wave 5 (2026-12-22/23): dynamic methods, literature atlases, causal and survival studies
+
+**The owner's thesis, tested.** The thesis was that no static strategy works and the strategy must be dynamic. On this
+lab's edges, the evidence splits it in two:
+- **Pattern rules do decay.** DYN1 (the other session): relearned signal slopes beat slopes learned once, on price.
+- **On the carry, adaptive trading rules lose to the static rule after costs.**
+  - R630 (DYNSCREEN), at 2x costs against R275: Bayesian change-point exit −0.97 bp/day (t −6.3); adaptive conformal
+    hold −0.73 (t −5.4); nonstationary Thompson selection −0.88 (t −4.0); 60-day slow selection +0.15 (t 1.2, not
+    significant).
+  - The reason is measured: money is lost at ENTRY, paying round trips on 3-day spikes, not by holding too long
+    (EDGESURVIVAL, 279,592 episodes: median life 5–7 days, the hazard falls with age, and a hazard exit never fires).
+- **Design edges are static by construction.**
+  - A venue's formula sets them. They take full effect at the first settlement and do not fade for 10–13 weeks; only
+    the next rule change ends them (DESIGNCAUSAL; formula slopes 1.04 and 0.74).
+  - Venues announce changes 5–11 days ahead.
+  - After a crash, arbitrage capital comes back within 1–2 days, so there is no slow post-stress premium (R861, NULL).
+- **So the dynamic part belongs at the meta level, not in the trading rule:**
+  - a generator: the radar, plus the announcement monitor, with invalidation alarms (ANNOUNCE);
+  - a Bayesian allocator with pre-committed decisions and an anytime stop;
+  - each edge's rule stays simple and cheap to trade.
+
+  This is the adaptive meta-strategy of `dynamic_strategy_20261222.md` §4, with its brick 4 in place.
+- **Literature:**
+  - [method_atlas_math_20261222.md](method_atlas_math_20261222.md): 25 sources, 6 schools, M1200–M1208;
+  - [method_atlas_econ_20261222.md](method_atlas_econ_20261222.md): 29 sources, 7 schools, M1230–M1240.
+  - Their consensus: a premium exists because someone must trade and arbitrage capital is limited; it compresses
+    where arbitrage is cheap.
+  - The hours where Hyperliquid's leg pays below its floor rose from 17% (2024) to 41% (2025) and 47% (2026).
+
+## 1e. Wave 5, last units (2026-12-23): size, the EUR hurdle, tail risk
+
+- **Size does not limit the carry; its return level does** ([capacity](kraken_capacity_20261223.md)).
+  - Kraken's measured taker impact is Y ≈ 0.08 on thin coins (390,556 taker orders), against 1.28 for the
+    Binance-calibrated square-root law.
+  - At 1x, the Kraken-long / Hyperliquid-short carry's excess over cash is 0.62 bp/day at 2k EUR, 0.50 at 50k and
+    0.40 at 100k. It reaches zero near 0.74 MEUR (extrapolated). At 2x it falls from 2.45 to 1.78.
+  - With doubled costs, 1x is already at −0.01 at 2k EUR. Maker entry on Kraken adds +0.14.
+- **The owner's hurdle is in EUR, after tax** ([EUR base](eur_base_20261223.md)).
+  - After the 31.4% flat tax: Livret A 1.70% tax-free (cap 22,950 EUR), LDDS 1.70% (cap 12,000), LEP 2.50% if
+    eligible, an ESTR money-market fund 1.61%, a CIP-hedged T-bill 1.73–1.87%.
+  - Best setup: EUR margin on Kraken plus a USDC buffer, the Hyperliquid leg in USDC, no currency hedge (h* = 0).
+  - Paper, with the carry at 39% of the stake at 1.5x: 2k EUR gives 50.8 EUR/yr after tax, against 34 for the
+    Livret A. 50k gives 1,269, against 836 for the cash ladder (before CAPACITY's impact at 50k).
+- **Tail risk and leverage** ([tail EVT](tail_evt_20261222.md)).
+  - Conditional EVT is calibrated: 0.70% and 1.53% one-day 99% violations on the basket's legs, against 2.70% and
+    3.76% for the allocator's current tail.
+  - It does not foresee the jumps that liquidate. On the eve of 2025-10-10 it forecast an ES of 21.4%; the realized
+    move was 46.4%.
+  - On the seen path, 2x survived only as a broad cross-margin basket with daily transfers: 0 liquidations
+    2024-06..2026-09, but 0.979 of the liquidation distance on 2025-10-10. With weekly transfers there were 4
+    liquidations in 2.3 years. Isolated per coin, there were 1.06–2.80 per pair-year, net below cash.
+  - Transfers between venues were charged nothing. Wave 6's REBALANCE prices them.
+
+### Wave 6 (started 2026-12-23 00:57 UTC; briefs in `campaign/briefs/`)
+
+| Unit | Question | Ids |
+|---|---|---|
+| ALLOCATOR2 | Wire the wave-5 hooks (EVT tail, size-dependent cost, EUR after tax, alarms) into the allocator; the owner's paper allocation for 2k–50k EUR | none |
+| REBALANCE | Margin transfers between Kraken and Hyperliquid as a cash-management problem (Miller-Orr, impulse control) with real fees and latency: is 2x worth it at 2k EUR once transfers are paid? | M1209–M1214 |
+| TIMING | Do state variables time the carry: Hyperliquid below-floor share (M1230), cocarry crowding (M1231), volatility-managed scaling (M1238); power for M1234 and M1237 | R810–R819, F430–F439, M1241–M1245 |
+| CASCADE | Self-exciting point processes (Hawkes, ETAS branching ratio) and leverage build-up as a dynamic 2x cap, beyond EVT | R870–R879, F440–F449, M1250–M1254 |
+| HEDGEDEMAND (wave 5, still running) | Do token unlocks drive Kraken's discount? | R862–R869, M1182–M1199, F400–F419 |
+
+## 1f. Waves 6 and 7 (2026-12-23): the night's tests and what they change
+
+All on seen data (every venue row before 2026-10-01); no reserved sample read.
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| HEDGEDEMAND (#123) | R862 | NULL, reversed | Unlock-heavy coins pay Kraken longs less: −2.24 bp/day per sd (NW t −4.82) |
+| CASCADE (#124) | R870 | NULL0 | The Kraken liquidation share predicts near-liquidation days (t 6.00), but a 2x/1x cap loses 4.18 bp/day to switching costs |
+| TIMING (#128) | R810 | NULL0 | Below-floor share t −0.35. Cocarry is reversed (+1.13 bp/day per sd); vol-managed scaling is reversed (−0.72 at 2x) |
+| DEEPBID (#126) | R880 | NULL | Deep bids on Kraken Futures: +1.88 bp/day (t 0.99 against the Livret A), skew −15.5 |
+| BUBBLE (#127) | R890 | NULL0 | LPPLS crash AUC 0.502, against 0.668 for 30-day volatility |
+| CONVEX (#131) | R881 | PASS0, all before 2020 | Turtle pyramiding +2.25 bp/day over fixed size; +0.12 since 2021-05 (t 0.24) |
+| ATLAS-T (#125) | none | reading | Positive skew comes from trend, bought options or convex sizing. The crypto anomaly zoo fails its 2026 replications. Quantum offers nothing usable |
+
+**What it changes**
+- The carry is still the only measured edge. No gauge times it. Cutting exposure in volatile months loses, because
+  the carry pays more in those months.
+- The carry's book trades both directions: Kraken long / Hyperliquid short, and Hyperliquid long / Kraken short.
+  Together they made 4.41 bp/day at 2x, against 1.84 for Kraken long alone (2026-03..09). The wave-5 tail and
+  transfer models assumed one direction; SIZING rebuilds them on the real book.
+- Allocator v2 (#129) counts in EUR after the 31.4% flat tax, against the Livret A / LDDS ladder. With REBALANCE's
+  band rule (#130), the paper results are:
+
+  | Stake | Over the ladder | Carry |
+  |---|---|---|
+  | 2k EUR | +36 EUR/yr | 41% @2x |
+  | 10k | +201 | 42% @2x |
+  | 25k | +502 | 42% @2x |
+  | 50k | +956 | 41% @2x |
+
+  The 1-in-20 loss is about 3% of the stake, and P(beat the ladder in a year) is 77–79%. This assumes the carry keeps
+  its level. If the Kraken part kept decaying (3.9-month half-life), every stake would go back to cash. R509, around
+  2027-02-17, decides.
+- How to run it by hand ([rebalance](rebalance_20261223.md)):
+  - keep 47% on Kraken and 53% on Hyperliquid;
+  - transfer when Kraken falls below 30% of the total, or Hyperliquid below 33–34%, which happens 2.6–8.9 times a
+    year;
+  - move the money as USDC on Arbitrum One.
+- Kraken's fee API lists "Consumer" schedules at 0.25% beside the 0.02% / 0.05% tier-1 schedules. At 0.25% the carry
+  dies, so this is an owner check (OWNERCHECKS).
+- CI's Python gate is green again (#132). Its integrity step waits on R567's sidecar, the other session's frozen file;
+  the fix is posted on #7.
+
+**Still running (wave 7):** SIZING (CPPI, exact Kelly and the barbell on the real two-direction book), OWNERCHECKS
+(public evidence for every owner check, including how France taxes perps), VAULTLVR (M1233) and ATTENTION (M937).
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
@@ -153,11 +262,12 @@ That is **about 2.3 bp/day, about 8% a year, about 170 € a year against about 
 | 8 | Cost map, engine parity, ops health, frontier scan | Drafts exist for the cost map and the frontier scan; the other two are not started. | `wt-costwall`, `wt-frontier`, `wt-engine-parity`, `wt-ops-health` |
 
 ## 3. Operational notes
-- **R754's forward workflow** (`.github/workflows/claude-d-macro-release-fwd.yml`) exists only on this branch.
-  Scheduled workflows run from the default branch, so PR #107 must be merged before R754's first event on
-  2027-01-08, or that event is lost.
+- **R754's forward workflow** (`.github/workflows/claude-d-macro-release-fwd.yml`) is on the default branch since PR
+  #108, before R754's first event on 2027-01-08.
+- **Model-service pauses are silent.** On 2026-12-23 three units sat paused for about 1 h 50 with no notification.
+  Inspect every running workflow at each wake-up and about every 30 minutes (`docs/guides/CAMPAIGN_WORKFLOW.md`).
 - **Id blocks Kiro uses:** rounds R600–R919, methods M900–M1199, forecasts F420–F459 (the default branch owns
   F300/F301). This was posted on issue #7.
-- **Sub-agent launches:** the session allows one at a time, and about half of them were throttled. A throttled launch
-  sometimes starts, takes its lock and then dies. The `campaign/locks/<UNIT>` rule stops two instances from running at
-  once.
+- **Sub-agent launches:** in campaign 1 the session allowed one at a time, and about half were throttled. Since wave 5,
+  units run as `agent://wf-coder` workflows, up to 5 at once (the owner's limit). The `campaign/locks/<UNIT>` rule
+  still stops two instances of one unit from running at once.

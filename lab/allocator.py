@@ -177,6 +177,7 @@ class Book:
     crash_bp: float = 0.0                # loss on a crash day, bp of capital at 1x (scaled by L when levered)
     yield_bp: float = 0.0                # attached collateral yield, bp/day of capital, any leverage
     real_ok: bool = False                # gate passed AND owner checks done
+    netted: bool = False                 # M1103: liquidations from the netted accounts' own tails (base['acct_*'])
 
 
 def scenario_base(books, shocks, crash, basket, S=20_000, seed=20261222, horizon=DAYS, fx_sd_annual=None):
@@ -200,15 +201,65 @@ def scenario_base(books, shocks, crash, basket, S=20_000, seed=20261222, horizon
         np.full(S, crash["rate"])
     base["crash_n"] = rng.poisson(lam * horizon / DAYS)
     p0 = rng.gamma(basket["events"] + 0.5, 1.0 / basket["days"], S)
-    down = annual_max_move(p0, basket["down"], basket["alpha"], rng, S, horizon)
-    up = annual_max_move(p0, basket["up"], basket["alpha"], rng, S, horizon)
+    # one tail index for both sides unless the basket gives one per side (side_tail, the v2 TAILEVT hook)
+    down = annual_max_move(p0, basket["down"], basket.get("alpha_down", basket["alpha"]), rng, S, horizon)
+    up = annual_max_move(p0, basket["up"], basket.get("alpha_up", basket["alpha"]), rng, S, horizon)
     hit = base["crash_n"] > 0  # a crash year holds at least the crash day's measured basket move (its mark wick)
     base["move_down"] = np.where(hit, np.maximum(down, basket.get("crash_down", basket["down"])), down)
     base["move_up"] = np.where(hit, np.maximum(up, basket.get("crash_up", basket["up"])), up)
     base["fx"] = (np.exp(fx_sd_annual * rng.standard_normal(S) - 0.5 * fx_sd_annual ** 2) - 1.0
                   if fx_sd_annual else np.zeros(S))
+    acc = basket.get("accounts")
+    if acc:   # M1103 netted accounts: drawn after every other draw, so the rest of the scenarios is unchanged
+        k = acc.get("events", 1)
+        g = rng.gamma(k + 0.5, 1.0 / (k + 0.5), S)       # rate multiplier, mean 1 (the basket's Jeffreys device)
+        mk = annual_max_from_freq(acc["x"], acc["f_kraken"], rng, S, horizon, g)
+        mh = annual_max_from_freq(acc["x"], acc["f_hl"], rng, S, horizon, g)
+        s = np.asarray(acc["net_share"], float)[rng.integers(0, len(acc["net_share"]), S)]
+        floor_k, floor_h = netted_crash_floor(s, basket.get("crash_down", basket["down"]),
+                                              basket.get("crash_up", basket["up"]))
+        base["acct_kraken"] = np.where(hit, np.maximum(mk, floor_k), mk)
+        base["acct_hl"] = np.where(hit, np.maximum(mh, floor_h), mh)
     base["horizon"] = horizon
     return base
+
+
+def mixed_liq_moves(leverage, mm_k, mm_h):
+    """M1103 (SIZING, scripts/run_x_sizing.py liq_dist): liquidation distances (d_kraken, d_hl), as a fraction of each
+    account's gross notional, of a two-direction book at leverage L. Capital 1, gross notional N = L / 2 on each
+    account, equities at REBALANCE's centre split (lab.rebalance.centre_split); each account holds longs and shorts,
+    so its distance is the short-side formula (e / N - mm) / (1 + mm), the smaller of the two one-leg distances."""
+    from .rebalance import centre_split, distance
+    N = leverage / 2.0
+    e_k, e_h = centre_split(1.0, N, mm_k, mm_h)
+    return distance(e_k, N, mm_k, -1), distance(e_h, N, mm_h, -1)
+
+
+def annual_max_from_freq(x_grid, freq, rng, n, days=DAYS, g=None, u=None):
+    """Annual maximum M of a daily adverse excursion whose per-day exceedance frequency f(x) is tabulated on an
+    increasing grid (non-increasing f): P(M >= x) = 1 - exp(-days g f(x)), g a per-scenario rate multiplier (None: 1).
+    Inverts at u ~ U(0, 1): M solves f(M) = -ln(u) / (days g), log-log interpolation between grid points. Targets above
+    the largest frequency give the first grid point; targets below the smallest positive frequency give the last x
+    with a positive frequency (a bounded tail ends there)."""
+    x, f = np.asarray(x_grid, float), np.asarray(freq, float)
+    ok = f > 0
+    x, f = x[ok], np.minimum.accumulate(f[ok])
+    u = rng.random(n) if u is None else np.asarray(u, float)
+    g = np.ones(n) if g is None else np.asarray(g, float)
+    t = -np.log(np.clip(u, 1e-300, 1.0)) / (days * g)
+    lt = np.log(np.clip(t, f[-1], f[0]))
+    # np.interp needs increasing abscissae: log f decreases along the grid, so reverse both
+    return np.exp(np.interp(lt, np.log(f[::-1]), np.log(x[::-1])))
+
+
+def netted_crash_floor(net_share, wick_down, wick_up):
+    """Adverse move of each mixed account on a crash day (SIZING post hoc (a)): the Kraken account's net long share s
+    of its gross notional (the Hyperliquid account holds the other legs, net -s) times the market wick. A down wick
+    hurts the net long side, an up wick the net short side. Returns (kraken, hl) per scenario."""
+    s = np.asarray(net_share, float)
+    k = np.maximum(wick_down * np.maximum(s, 0.0), wick_up * np.maximum(-s, 0.0))
+    h = np.maximum(wick_down * np.maximum(-s, 0.0), wick_up * np.maximum(s, 0.0))
+    return k, h
 
 
 def book_returns(b, base, leverage=1.0, m=None, v=None):
@@ -220,7 +271,14 @@ def book_returns(b, base, leverage=1.0, m=None, v=None):
     mu = m + math.sqrt(max(v, 0.0)) * base["z"][b.id]
     r = L * (h * mu + base["noise"][b.id]) * BP + h * b.yield_bp * BP
     r = r - base["crash_n"] * b.crash_bp * L * BP
-    if b.levered:
+    if b.levered and b.netted:
+        # M1103: two mixed accounts, each liquidated by its own annual maximum adverse excursion (base['acct_*'])
+        if "acct_kraken" not in base:
+            raise ValueError(f"{b.id} is netted: the basket needs 'accounts' (lab.allocator.scenario_base)")
+        d_k, d_h = mixed_liq_moves(L, b.mm[0], b.mm[1])
+        r = r - (base["acct_kraken"] >= d_k) * b.venue_share[0] * L * (b.mm[0] * (1 + d_k) + b.liq_extra)
+        r = r - (base["acct_hl"] >= d_h) * b.venue_share[1] * L * (b.mm[1] * (1 + d_h) + b.liq_extra)
+    elif b.levered:
         # cross-margin venue accounts: long account liquidated by a down move, short account by an up move
         x_long = account_liq_move(L, b.mm[0], +1)
         x_short = account_liq_move(L, b.mm[1], -1)
@@ -360,10 +418,13 @@ def rck_weights(R, cash, drawdown=0.20, prob=0.05, ub=None, budget=1.0):
 
 
 def allocate(books, base, cash_annual, c=0.10, venue_caps=None, hl_cap=None, hl_share=None, gated=False,
-             leverage_cap=2.0, posteriors=None, alpha=0.05):
+             leverage_cap=2.0, posteriors=None, alpha=0.05, mean_fn=None, transform=None):
     """Best risk-constrained Kelly allocation over the leverage grid of each levered book (<= leverage_cap).
     venue_caps: {book id: max weight}; hl_cap with hl_share {book id: share of its capital on Hyperliquid} adds
-    sum(share x w) <= hl_cap. gated: only books with real_ok may get weight. posteriors: {id: (m, v)} overrides."""
+    sum(share x w) <= hl_cap. gated: only books with real_ok may get weight. posteriors: {id: (m, v)} overrides.
+    mean_fn(book, leverage) -> (m, v) or None: a leverage-dependent mean (the CAPACITY and transfer-cost hooks);
+    transform(R) -> R: applied to each leverage combination's matrix before the optimisation (the EUR after-tax
+    hook, cash_annual then being the EUR cash rate). Both None reproduce the original allocator exactly."""
     posteriors = posteriors or {}
     ids = [b.id for b in books]
     ub = np.ones(len(books))
@@ -380,8 +441,13 @@ def allocate(books, base, cash_annual, c=0.10, venue_caps=None, hl_cap=None, hl_
              for b in books]
     best = None
     for combo in np.array(np.meshgrid(*grids)).T.reshape(-1, len(books)):
-        R = np.column_stack([book_returns(b, base, lev, *posteriors.get(b.id, (None, None)))
-                             for b, lev in zip(books, combo)])
+        cols = []
+        for bk, lev in zip(books, combo):
+            mv = mean_fn(bk, float(lev)) if mean_fn is not None else None
+            cols.append(book_returns(bk, base, lev, *(mv if mv is not None else posteriors.get(bk.id, (None, None)))))
+        R = np.column_stack(cols)
+        if transform is not None:
+            R = transform(R)
         w, info = kelly_cvar(R, cash_annual, c=c, alpha=alpha, ub=ub, A=A, b=bvec)
         if info.get("p_loss20", 0) > 0.05:
             w = _scale_to(R, w, cash_annual, lambda s: s["p_loss20"] <= 0.05 and (c is None or s["cvar95"] <= c),
@@ -429,3 +495,173 @@ def stop_rule(daily_pnl, stake, hurdle_bp=0.0, drawdown_stop=0.25, **monitor_kw)
     dd_hit = bool(cum.size and cum.min() <= -drawdown_stop * stake)
     word = "STOP" if (res["first_cross"] is not None or dd_hit) else "CONTINUE"
     return {"decision": word, "e_value": float(math.exp(min(log_e, 700.0)))}
+
+
+# ---- v2 hooks (ALLOCATOR2, docs/reviews/allocator_v2_20261223.md) -------------------------------------------------
+# Each hook is an explicit input; scripts/allocate.py run makes them the defaults and `run --legacy` uses none.
+
+def size_adjusted_mean(m, netted_bp, drag_bp_day, leverage):
+    """CAPACITY hook (docs/reviews/kraken_capacity_20261223.md, 'Proposed allocator change'): the mean per unit
+    leverage at a size, m(S, L) = m + netted - drag(S, L) / L, so that L m(S, L) = L (m + netted) - drag(S, L).
+    m is the posterior (bp/day at 1x), which nets the costs measured at R510's walk size (netted, bp/day at 1x);
+    drag(S, L) is the size-dependent cost in bp/day of the book's capital at leverage L."""
+    if leverage <= 0:
+        raise ValueError("leverage must be positive")
+    return m + netted_bp - drag_bp_day / leverage
+
+
+def _interp_log(points, x, below="flat"):
+    """Linear interpolation in log x on sorted (x, y) points; flat above the last point; below the first point flat
+    (below='flat') or y x x0 / x (below='inverse', a fixed cost spread over less capital)."""
+    pts = sorted(points)
+    if x <= pts[0][0]:
+        return pts[0][1] * (pts[0][0] / x if below == "inverse" else 1.0)
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        if x <= x1:
+            t = (math.log(x) - math.log(x0)) / (math.log(x1) - math.log(x0))
+            return y0 + t * (y1 - y0)
+    return pts[-1][1]
+
+
+def grid_cost(table, capital_eur, leverage, below="flat"):
+    """bp/day of the book's capital from {leverage: [(capital_eur, bp_day), ...]}: linear in log capital between the
+    table's sizes (outside them: see _interp_log), linear in leverage between the table's leverages and extrapolated
+    along the last (or first) segment outside them, floored at 0 (drag grows about linearly with L)."""
+    levs = sorted(table)
+    vals = [_interp_log(table[x], capital_eur, below) for x in levs]
+    if len(levs) == 1:
+        return vals[0]
+    i = 0 if leverage <= levs[0] else len(levs) - 2
+    for j in range(len(levs) - 1):
+        if levs[j] <= leverage <= levs[j + 1]:
+            i = j
+            break
+    t = (leverage - levs[i]) / (levs[i + 1] - levs[i])
+    return max(0.0, vals[i] + t * (vals[i + 1] - vals[i]))
+
+
+def fixed_transfer_bp_day(usd_per_week, capital_eur, eurusd, weeks=52.0):
+    """Transfer-cost default: a fixed USD amount a week (withdrawal fees) over a year, in bp/day of the book's EUR
+    capital: usd_per_week x weeks / (eurusd x capital) / 365 / 1e-4 (eurusd = USD per EUR)."""
+    return usd_per_week * weeks / (eurusd * capital_eur) / DAYS / BP
+
+
+def transfer_cost_fn(spec, eurusd):
+    """transfer_cost_bp_day(stake_eur, L) from a parsed research/allocator/transfer_costs.json (REBALANCE's table) or
+    the default spec {'usd_per_week': x}. A table is {'rows': [{'stake_eur', 'leverage', 'bp_day'}, ...]} (bp/day of
+    the book's capital); below its smallest stake the cost scales as 1 / stake (fixed fees), above its largest flat."""
+    if spec.get("rows"):
+        table = {}
+        for r in spec["rows"]:
+            table.setdefault(float(r["leverage"]), []).append((float(r["stake_eur"]), float(r["bp_day"])))
+        return lambda stake_eur, L: grid_cost(table, stake_eur, L, below="inverse")
+    usd = float(spec["usd_per_week"])
+    return lambda stake_eur, L: fixed_transfer_bp_day(usd, stake_eur, eurusd)
+
+
+def weibull_mean_life(median_days, k):
+    """EDGESURVIVAL hook: mean of a Weibull life from its median and shape k, lambda = median / ln(2)^(1/k),
+    mean = lambda Gamma(1 + 1/k). Used where the allocator needs an episode life: the bootstrap block length."""
+    lam = median_days / math.log(2.0) ** (1.0 / k)
+    return lam * math.gamma(1.0 + 1.0 / k)
+
+
+def decay_factor(half_life_days, horizon_days=DAYS):
+    """Mean of 2^(-t / H) over t in [0, horizon]: H / (T ln 2) (1 - 2^(-T / H)). The share of today's level a
+    mechanism keeps on average over the horizon if its level decays with half-life H (a sensitivity only)."""
+    T, H = float(horizon_days), float(half_life_days)
+    return H / (T * math.log(2.0)) * (1.0 - 2.0 ** (-T / H))
+
+
+def radar_caps(alarms, now, max_age_days=10, attached=None):
+    """ANNOUNCE hook (research/discovery/radar/README.md, 'Proposed allocator hook'): {book id: 0.0} for every book
+    whose radar level is KILL or ALARM, plus the rows attached to it (attached: {row id: book id}, population.csv
+    attach_to). A wrong schema, a missing or unparsable generated_utc, or a file older than max_age_days returns {}
+    and changes nothing. alarms: the parsed alarms.json; now: a timezone-aware datetime."""
+    import datetime as _dt
+    if not isinstance(alarms, dict) or alarms.get("schema") != "radar-alarms/1":
+        return {}
+    try:
+        t = _dt.datetime.strptime(alarms["generated_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=_dt.timezone.utc)
+    except (KeyError, TypeError, ValueError):
+        return {}
+    if not _dt.timedelta(0) <= now - t <= _dt.timedelta(days=max_age_days):
+        return {}
+    caps = {e["id"]: 0.0 for e in alarms.get("strategies", []) if e.get("level") in ("KILL", "ALARM")}
+    for row, book in (attached or {}).items():
+        if book in caps:
+            caps[row] = 0.0
+    return caps
+
+
+def eur_after_tax(R_usd, s, usd_share, tax):
+    """EURBASE hook: (S, K) annual returns in EUR after the flat tax of the allocator's USD book matrix, unhedged
+    (h* = 0, docs/reviews/eur_base_20261223.md section 6): R_EUR = r + (u + r) s per book (lab.eur_base.eur_return),
+    then gains x (1 - tax), losses kept whole (no refund). usd_share: per book share of its capital held in USD."""
+    from . import eur_base
+    K = np.asarray(R_usd).shape[1]
+    return eur_base.eur_matrix(R_usd, s, list(usd_share), [0.0] * K, [0.0] * K, tax=tax)
+
+
+def beat_probability(R, w, cash):
+    """P(portfolio return over the horizon > cash): the share of scenarios where weights w on R, the rest at the
+    cash rate, beat cash alone."""
+    w = np.asarray(w, float)
+    rp = cash + (np.asarray(R, float) - cash) @ w
+    return float((rp > cash).mean())
+
+
+def side_tail(x_grid, freq, days, events=1, x_min=0.15):
+    """TAILEVT hook, one side at a time: the Pareto P(X >= x) = p0 (x / x0)^-alpha per day, p0 = (events + 0.5) /
+    days (the allocator's posterior-mean rate), fitted by least squares of ln f on ln x over the grid points
+    x >= x_min with this side's own slope (lab.tail_evt.allocator_basket forces the heavier side's slope on both):
+    alpha = -slope, x0 = exp(mean(ln x) + (mean(ln f) - ln p0) / alpha). Returns (alpha, x0)."""
+    x, f = np.asarray(x_grid, float), np.asarray(freq, float)
+    ok = (x >= x_min) & (f > 0)
+    if ok.sum() < 2:
+        raise ValueError(f"need two positive frequencies at x >= {x_min}")
+    a, b = np.log(x[ok]), np.log(f[ok])
+    alpha = float(-np.polyfit(a, b, 1)[0])
+    p0 = (events + 0.5) / days
+    return alpha, float(math.exp(a.mean() + (b.mean() - math.log(p0)) / alpha))
+
+
+def ladder_interest(amount, ladder):
+    """Yearly after-tax interest (EUR) of `amount` placed down the EUR cash ladder [(name, gross, tax, cap)]
+    (lab.eur_base.cash_ladder order); 0 for amount <= 0."""
+    if amount <= 0:
+        return 0.0
+    from . import eur_base
+    return float(amount) * eur_base.cash_ladder(amount, ladder)[0]
+
+
+def barbell_weight(q99, stake, core_interest, w_max=1.0, tol=1e-10):
+    """M934 barbell (SIZING, x_sizing_v1 R874): the largest sleeve share w in [0, w_max] with
+    w x stake x q99 <= core_interest((1 - w) x stake), i.e. the sleeve's 99% one-year loss (q99 per unit of its
+    capital) at most the core's yearly interest. q99 <= 0 (no loss at the 99% level) gives w_max. Bisection: the
+    left side rises and the right side falls with w."""
+    if q99 <= 0:
+        return float(w_max)
+    gap = lambda w: core_interest((1.0 - w) * stake) - w * stake * q99  # noqa: E731
+    if gap(w_max) >= 0:
+        return float(w_max)
+    lo, hi = 0.0, float(w_max)
+    while hi - lo > tol:
+        mid = 0.5 * (lo + hi)
+        lo, hi = (mid, hi) if gap(mid) >= 0 else (lo, mid)
+    return lo
+
+
+def barbell_stats(R_sleeve, w, stake, core_interest):
+    """Owner figures of a barbell over one year (EUR): the sleeve's share w of the stake on scenario returns
+    R_sleeve (per unit of its capital, after tax), the rest in the core. Losses are positive numbers."""
+    R = np.asarray(R_sleeve, float)
+    core = core_interest((1.0 - w) * stake)
+    alone = core_interest(stake)
+    total = w * stake * R + core
+    loss = -total
+    return {"w": float(w), "sleeve_eur": float(w * stake), "core_eur": float((1.0 - w) * stake),
+            "core_interest_eur": float(core), "ladder_alone_eur": float(alone), "eur_yr": float(total.mean()),
+            "over_ladder_eur_yr": float(total.mean() - alone), "p_loss_1y": float((total < 0).mean()),
+            "one_in_20_loss_eur": float(np.quantile(loss, 0.95)), "one_in_100_loss_eur": float(np.quantile(loss, 0.99)),
+            "p_beat_ladder": float((total > alone).mean())}

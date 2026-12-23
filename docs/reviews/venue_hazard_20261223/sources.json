@@ -1,0 +1,95 @@
+{
+ "fetched_by": "ALLOCATOR3 (curl, one request per page)",
+ "pages": [
+  {
+   "name": "hlp",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults",
+   "http": 200,
+   "bytes": 378107,
+   "sha256": "a6588b72c62e72793c60a0bccbd4e351d31691504ca35a239d471da6f5a63668",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": true
+  },
+  {
+   "name": "adl",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/auto-deleveraging",
+   "http": 200,
+   "bytes": 379834,
+   "sha256": "920ad69827784e982ae876655cb27fe842725cc34580ab898ecb72e07914fda3",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": true
+  },
+  {
+   "name": "liquidations",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations",
+   "http": 200,
+   "bytes": 418285,
+   "sha256": "92521b27a7394544361b256a61447d2b62d0474d8cfced38d3a33aa5db2bf6a3",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": true
+  },
+  {
+   "name": "staking",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/staking",
+   "http": 200,
+   "bytes": 391370,
+   "sha256": "11f082d53d062d5201c0e62936c78f73c9e61d0cd3dbac0b4bf82223f64a4318",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": true
+  },
+  {
+   "name": "jelly",
+   "url": "https://hyperliquid-co.gitbook.io/wiki/introduction/roadmap/incident/2025-26-03",
+   "http": 200,
+   "bytes": 839103,
+   "sha256": "6a50e340c23f6b5cd7ecd3b7718dfdf19b9e90506729226963c08397592f7a87",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": true
+  },
+  {
+   "name": "kraken_mica",
+   "url": "https://blog.kraken.com/news/kraken-secures-mica-license",
+   "http": 404,
+   "bytes": 587306,
+   "sha256": "0e7af349c7ce2270a18db2806c16011297a4dc56641f47c13197c2dbbbf196bc",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": false
+  },
+  {
+   "name": "kraken_mifid",
+   "url": "https://blog.kraken.com/news/kraken-secures-mifid-license",
+   "http": 404,
+   "bytes": 587305,
+   "sha256": "a0a29a9aaf671c3d51e1e753402902186d267b1e7ffbc6b30bf1b82d89b5aadb",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": false
+  },
+  {
+   "name": "ftx_kroll",
+   "url": "https://restructuring.ra.kroll.com/FTX/",
+   "http": 403,
+   "bytes": 5211,
+   "sha256": "378ca048ed30889bc0ffc3eae87dd628052d5037501843d67a49117362638f5d",
+   "fetched_utc": "2026-12-23T04:29:29Z",
+   "used": false
+  },
+  {
+   "name": "bridge2",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/bridge2",
+   "http": 200,
+   "bytes": 599263,
+   "sha256": "ef63260306da2076e683b16017b9e10a732b650487e45077b77ac6e938a6c06d",
+   "fetched_utc": "2026-12-23T04:29:30Z",
+   "used": true
+  },
+  {
+   "name": "mtgox",
+   "url": "https://www.mtgox.com/",
+   "http": 200,
+   "bytes": 144539,
+   "sha256": "e1e4939cf090c1f8eea347b74eec822334c5e93d68a40708ee1b1bf1af9b4bfd",
+   "fetched_utc": "2026-12-23T04:29:30Z",
+   "used": true
+  }
+ ]
+}

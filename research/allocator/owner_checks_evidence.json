@@ -1,0 +1,803 @@
+{
+ "schema": "owner-checks-evidence/1",
+ "generated_utc": "2026-12-23T04:00:16Z",
+ "unit": "OWNERCHECKS",
+ "note": "Public evidence only, read without login. This file never changes the booleans in owner_checks.example.json: only the owner sets those. Confidence: answered = a public page states it; likely = public pages point to it but only the account shows it; unknown = pages conflict or say nothing.",
+ "review": "docs/reviews/owner_checks_20261223.md",
+ "sources": "docs/reviews/owner_checks_20261223/sources.json",
+ "checks": {
+  "kraken_eea_derivatives_access": {
+   "in_allocator": true,
+   "gates": "CARRY_KHL (with money_losable_half_at_once and go_real; CARRY_KHL go_real_pass = y)",
+   "confidence": "likely",
+   "public_answer": "Kraken offers K-Perps to EEA residents (France is in Kraken's EEA list) through PEDSL-CY, a CySEC MiFID firm (licence 342/17). New clients need full verification, an appropriateness questionnaire and a tax identification number; existing clients are contacted by Kraken. No page bars France.",
+   "evidence": [
+    {
+     "source": "k_regulated",
+     "url": "https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated",
+     "fetched_utc": "2026-12-23T03:54:07Z",
+     "sha256": "5af0dd4589b8d16fce005dd0978934e56c6a0a116618a8b6fda4c598fa0ae14c",
+     "quote": "Payward Europe Digital Solutions (CY) Limited is regulated by CYSEC as an Investment Firm (MiFID) with licence number 342/17"
+    },
+    {
+     "source": "k_eligibility_eea",
+     "url": "https://support.kraken.com/articles/derivatives-eligibility-requirements-eea",
+     "fetched_utc": "2026-12-23T03:54:09Z",
+     "sha256": "94ffcddbda944fec572d73e7a63be9c651ba3239d3948ba5efd012c76225be29",
+     "quote": "An account must fulfill both the verification and geographic requirements to unlock Kraken Derivatives."
+    },
+    {
+     "source": "k_eligibility_eea",
+     "url": "https://support.kraken.com/articles/derivatives-eligibility-requirements-eea",
+     "fetched_utc": "2026-12-23T03:54:09Z",
+     "sha256": "94ffcddbda944fec572d73e7a63be9c651ba3239d3948ba5efd012c76225be29",
+     "quote": "Personal clients: Fully verified"
+    },
+    {
+     "source": "k_unlock_eea",
+     "url": "https://support.kraken.com/articles/unlock-derivatives-eea",
+     "fetched_utc": "2026-12-23T03:54:09Z",
+     "sha256": "16f51a1d6d5e5c427bc459e67d9ec418e2b78c0fb270a6aaed8d7bd3772a07f3",
+     "quote": "If you select any MiFID II licensed products, you will be prompted to complete the appropriateness questionnaire and provide your TIN."
+    },
+    {
+     "source": "k_changes_eea",
+     "url": "https://support.kraken.com/articles/overview-of-changes-for-eea-clients",
+     "fetched_utc": "2026-12-23T03:54:08Z",
+     "sha256": "b7e6c58b5cbe1be65ec59402c234c62de94300351b56b076638d2d0379ab7acb",
+     "quote": "new Futures clients residing within the EEA will need to complete a brief questionnaire to assess their suitability for trading these financial instruments."
+    },
+    {
+     "source": "k_changes_eea",
+     "url": "https://support.kraken.com/articles/overview-of-changes-for-eea-clients",
+     "fetched_utc": "2026-12-23T03:54:08Z",
+     "sha256": "b7e6c58b5cbe1be65ec59402c234c62de94300351b56b076638d2d0379ab7acb",
+     "quote": "you will be required to provide your Tax Identification Number (TIN) to comply with EEA regulatory standards."
+    }
+   ],
+   "owner_confirms": "Kraken Pro: account shown as fully verified; when you select the Derivatives (MiFID II) product, complete the appropriateness questionnaire and enter your French tax number (on your avis d'impot). Confirmed when a perp order ticket (e.g. BTC perp) opens without a blocking prompt. Place no order.",
+   "unblocks": "With money_losable_half_at_once: all of CARRY_KHL in the gated allocation. 2026-12-23 run, case a (yields off, 2x cap, the same as these two checks passing): +36 EUR/yr at 2k, +201 at 10k, +502 at 25k, +956 at 50k over the Livret A/LDDS ladder, paper. All checks (case b): +41/+226/+563/+1,347."
+  },
+  "leverage_cap_10x_pcca": {
+   "in_allocator": true,
+   "gates": "leverage cap 2x -> 10x (not part of any go_real gate)",
+   "confidence": "unknown",
+   "public_answer": "Kraken's EEA pages start initial margin at 10% (10x). The AMF decision allows 10% only for a PCCA traded on a 'PCCA trading platform' (EU, or third country with an investor-protection framework and an AMF cooperation agreement), else 50% (2x). PEDSL routes crypto futures to the MTF of Crypto Facilities Ltd in the UK (FCA), a third-country venue; no page read says whether it qualifies.",
+   "evidence": [
+    {
+     "source": "k_portfolio_eea",
+     "url": "https://support.kraken.com/articles/portfolio-management-eea",
+     "fetched_utc": "2026-12-23T03:54:11Z",
+     "sha256": "22837894eaad45d1ce18d88bc5f0ae8914e03990d60870808c658b875c738eda",
+     "quote": "The initial margin required to open a position starts from 10%, which represents a maximum leverage level of 10x."
+    },
+    {
+     "source": "amf_decision",
+     "url": "https://www.amf-france.org/sites/institutionnel/files/private/2026-12/AMF%E2%80%99s%20decision%20of%201%20August%202019,%20amended%20on%2019%20November%202026.pdf",
+     "fetched_utc": "2026-12-23T03:54:23Z",
+     "sha256": "b9e6735f4e73fc3804df5d399ea5d116c4f7a7bc78f4001fe389b8ec83b6ebb9",
+     "quote": "10% of the notional value of the PCCA for those traded on a PCCA trading platform, or 50% of the notional value for other PCCA"
+    },
+    {
+     "source": "amf_decision",
+     "url": "https://www.amf-france.org/sites/institutionnel/files/private/2026-12/AMF%E2%80%99s%20decision%20of%201%20August%202019,%20amended%20on%2019%20November%202026.pdf",
+     "fetched_utc": "2026-12-23T03:54:23Z",
+     "sha256": "b9e6735f4e73fc3804df5d399ea5d116c4f7a7bc78f4001fe389b8ec83b6ebb9",
+     "quote": "'PCCA trading platform' means a trading platform in the European Union or a trading platform in a third country that offers PCCAs for trading,"
+    },
+    {
+     "source": "amf_decision",
+     "url": "https://www.amf-france.org/sites/institutionnel/files/private/2026-12/AMF%E2%80%99s%20decision%20of%201%20August%202019,%20amended%20on%2019%20November%202026.pdf",
+     "fetched_utc": "2026-12-23T03:54:23Z",
+     "sha256": "b9e6735f4e73fc3804df5d399ea5d116c4f7a7bc78f4001fe389b8ec83b6ebb9",
+     "quote": "subject to a regulatory framework for investor protection and a cooperation agreement"
+    },
+    {
+     "source": "k_exec_policy_pdf",
+     "url": "https://assets-cms.kraken.com/files/51n36hrp/facade/c86e7deafbed5d4b179ea73d093fab83a35714b6.pdf",
+     "fetched_utc": "2026-12-23T03:54:10Z",
+     "sha256": "68ddfdf07eac4ab334318012b8a368de47ba7fb9b9f8b4ee37f49eaa73add5b0",
+     "quote": "For futures on crypto assets, PEDSL will route orders received by clients for execution on the Multilateral Trading Facility"
+    },
+    {
+     "source": "k_exec_policy_pdf",
+     "url": "https://assets-cms.kraken.com/files/51n36hrp/facade/c86e7deafbed5d4b179ea73d093fab83a35714b6.pdf",
+     "fetched_utc": "2026-12-23T03:54:10Z",
+     "sha256": "68ddfdf07eac4ab334318012b8a368de47ba7fb9b9f8b4ee37f49eaa73add5b0",
+     "quote": "operated by Crypto Facilities Ltd in the UK and supervised by the Financial Conduct Authority"
+    }
+   ],
+   "owner_confirms": "Kraken Pro, a perp order ticket: the maximum of the leverage selector (10x or 2x) shown to your account.",
+   "unblocks": "Nothing at today's numbers: the allocator picks 2x even when 10x is allowed (allocation 2026-12-23, case b). Leave it false."
+  },
+  "money_losable_half_at_once": {
+   "in_allocator": true,
+   "gates": "CARRY_KHL",
+   "confidence": "unknown",
+   "public_answer": "No public document can answer this: it is the owner's own risk tolerance. Lab context: the allocator's 1-in-20 one-year loss is about 3% of the stake (2.9% at 10k), but one Hyperliquid short liquidation at 2x costs 21.6% of the carry's capital (ALLOCATOR2) and Kraken may settle any contract without warning (card A1 row 12).",
+   "evidence": [],
+   "owner_confirms": "No account screen. Decide the euro amount you could lose half of in one day without changing your plans; the real stake must not exceed it. Only you set the flag.",
+   "unblocks": "All of CARRY_KHL (same gate and amounts as kraken_eea_derivatives_access)."
+  },
+  "kraken_auto_earn_accrues_while_posted": {
+   "in_allocator": true,
+   "gates": "MARGIN_YIELD_KRAKEN (yield on the carry's Kraken USDC)",
+   "confidence": "unknown",
+   "public_answer": "Pages conflict. Auto Earn assets stay tradable (spot and margin) and the EEA Unified Wallet pools spot, margin, Earn and futures balances as collateral; but the Opt-In page says opted-in USDC is removed from trading and equity balances, and Kraken's EEA post says stablecoins are lent to PTL (outside PESL custody) as soon as contributed. EEA Auto Earn on USDC (4.25%) went live on 2026-12-16; Kraken's licences page (2026-12-01) still says EEA Opt-In is Bitcoin-only. No page says rewards keep accruing on USDC that backs open futures.",
+   "evidence": [
+    {
+     "source": "k_auto_earn",
+     "url": "https://support.kraken.com/hc/en-us/articles/overview-of-rewards-on-kraken",
+     "fetched_utc": "2026-12-23T03:54:14Z",
+     "sha256": "bb40789ed6d5d09544d052c04630fcad83f3a4c3f2f1dc5497c0486f24b2ec69",
+     "quote": "Assets enabled in Auto Earn are still available to trade (including spot and margin trades on Kraken Pro) or withdraw at any time."
+    },
+    {
+     "source": "k_eea_blog",
+     "url": "https://blog.kraken.com/product/kraken-derivatives/now-available-in-the-eea",
+     "fetched_utc": "2026-12-23T03:54:07Z",
+     "sha256": "4a17aa0d5e329527da3669d5a9cb3b848c596ac59d1e37aa0da91b80e05112e0",
+     "quote": "Enabling Unified Wallet brings your spot, margin, Earn, and futures balances together into one smart, flexible wallet."
+    },
+    {
+     "source": "k_opt_in",
+     "url": "https://support.kraken.com/articles/360044886311-overview-of-opt-in-rewards-on-kraken",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "f914723cc601205a4e004baf6e21300f834c5e860e19358143c5b7b7535fbfff",
+     "quote": "Opt-In Rewards of BTC, USDG, USDC and USDT can also impact your equity for margin trading"
+    },
+    {
+     "source": "k_opt_in",
+     "url": "https://support.kraken.com/articles/360044886311-overview-of-opt-in-rewards-on-kraken",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "f914723cc601205a4e004baf6e21300f834c5e860e19358143c5b7b7535fbfff",
+     "quote": "while opted In, will be removed from your trading and equity balances."
+    },
+    {
+     "source": "k_oir_europe_blog",
+     "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "cd0af426c26b490bae4633ff15ccb12e44f528d8dab3efe7fb6936be293aebb0",
+     "quote": "Until now, Opt-In Rewards in Europe was a Bitcoin-only club. Now USDC, USDG and EURC are in."
+    },
+    {
+     "source": "k_oir_europe_blog",
+     "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "cd0af426c26b490bae4633ff15ccb12e44f528d8dab3efe7fb6936be293aebb0",
+     "quote": "Stablecoins are utilised by PTL as soon as they are contributed."
+    },
+    {
+     "source": "k_oir_europe_blog",
+     "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "cd0af426c26b490bae4633ff15ccb12e44f528d8dab3efe7fb6936be293aebb0",
+     "quote": "Once utilised, your assets will no longer be held under regulated custody by Payward Europe Solutions Limited in the EEA."
+    },
+    {
+     "source": "k_regulated",
+     "url": "https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated",
+     "fetched_utc": "2026-12-23T03:54:07Z",
+     "sha256": "5af0dd4589b8d16fce005dd0978934e56c6a0a116618a8b6fda4c598fa0ae14c",
+     "quote": "Opt-in Rewards (OIR) in the EEA is only available for Bitcoin."
+    }
+   ],
+   "owner_confirms": "Kraken Pro with Unified Wallet switched on (account settings) and Auto Earn on for USDC, with one small perp position open: (1) the available margin counts the USDC (0.50% haircut); (2) History > ledger shows the weekly USDC reward while the position stays open.",
+   "unblocks": "+0.58 bp/day of stake if the whole Kraken half were USDC (EEAYIELD); allocator v2 counts it on the 30% USDC buffer only: about +25 EUR/yr at 10k (case b minus case a, where only this yield applies)."
+  },
+  "hl_pm_idle_usdc_earns_as_margin": {
+   "in_allocator": true,
+   "gates": "MARGIN_YIELD_HL",
+   "confidence": "unknown",
+   "public_answer": "Under Hyperliquid portfolio margin, idle USDC is supplied and earns the supply rate. PM needs account value above $10k (or $5M weighted volume) and no open positions or orders when enabled. The docs do not say whether USDC that backs open perps counts as idle.",
+   "evidence": [
+    {
+     "source": "hl_pm_faq",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/portfolio-margin.md",
+     "fetched_utc": "2026-12-23T03:54:28Z",
+     "sha256": "31a694fef29ba691bd4cc13aea6dc5615ef8e635b367fddb81eace6f6cec9b52",
+     "quote": "Under PM, any idle USDC balance is automatically supplied to earn yield."
+    },
+    {
+     "source": "hl_pm_faq",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/portfolio-margin.md",
+     "fetched_utc": "2026-12-23T03:54:28Z",
+     "sha256": "31a694fef29ba691bd4cc13aea6dc5615ef8e635b367fddb81eace6f6cec9b52",
+     "quote": "Account must have no open positions, open orders, or active TWAP orders before enabling"
+    },
+    {
+     "source": "hl_pm_faq",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/support/faq/portfolio-margin.md",
+     "fetched_utc": "2026-12-23T03:54:28Z",
+     "sha256": "31a694fef29ba691bd4cc13aea6dc5615ef8e635b367fddb81eace6f6cec9b52",
+     "quote": "Interest accrues continuously and is shown on the interest tab every hour."
+    },
+    {
+     "source": "hl_pm",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin",
+     "fetched_utc": "2026-12-23T03:54:27Z",
+     "sha256": "64242cbec5d4ec463bb1c697c8983a6e4a40e6cab42b7366cf74c213c3d4e77d",
+     "quote": "Portfolio margin users pay interest on borrowed assets and earn interest on idle assets according to the same rate."
+    },
+    {
+     "source": "hl_pm",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin",
+     "fetched_utc": "2026-12-23T03:54:27Z",
+     "sha256": "64242cbec5d4ec463bb1c697c8983a6e4a40e6cab42b7366cf74c213c3d4e77d",
+     "quote": "Master account >$5M in weighted volume or account value >$10k"
+    }
+   ],
+   "owner_confirms": "app.hyperliquid.xyz Portfolio page: enable portfolio margin before opening the shorts; then the interest tab (updated hourly) shows supply interest while the shorts are open, or not.",
+   "unblocks": "+0.37 bp/day of stake (EEAYIELD), only once the HL account exceeds $10k (stake of about 19,000 EUR or more). With the Kraken yield: +391 EUR/yr at 50k (case b minus case a), mostly this one."
+  },
+  "lighter_llp_deposit_access": {
+   "in_allocator": true,
+   "gates": "VAULT_LLP",
+   "confidence": "likely",
+   "public_answer": "Lighter's terms (2026-12-21) bar the US, Canada, the UK, China, North Korea, Russia, Ukraine, Cuba, Iran, Venezuela, Syria, Turkey and sanctioned places; France is not named. LLP is open only to LIT stakers, 10 USDC per LIT staked, with a 3-day unstaking lock-up.",
+   "evidence": [
+    {
+     "source": "lt_terms",
+     "url": "https://lighter.xyz/terms",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "e818bc5f0472b0428dd9083c5e99c7a88712f518edd311bacf0040ffdb2870b6",
+     "quote": "Last updated December 21, 2026"
+    },
+    {
+     "source": "lt_terms",
+     "url": "https://lighter.xyz/terms",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "e818bc5f0472b0428dd9083c5e99c7a88712f518edd311bacf0040ffdb2870b6",
+     "quote": "located in, a resident of, or organized in the United States, Canada, the UK, China, North Korea, Russia, Ukraine, Cuba, Iran, Venezuela, Syria, Turkey"
+    },
+    {
+     "source": "lt_lit_utility",
+     "url": "https://docs.lighter.xyz/about-lighter/lit-utility",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "c5c6bb7b4a35d7b763e68b46e816e6563b175cdf47feded1ccbf3e54b176fe64",
+     "quote": "the Lighter Liquidity Pool (LLP) is now exclusively accessible to LIT stakers."
+    },
+    {
+     "source": "lt_lit_utility",
+     "url": "https://docs.lighter.xyz/about-lighter/lit-utility",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "c5c6bb7b4a35d7b763e68b46e816e6563b175cdf47feded1ccbf3e54b176fe64",
+     "quote": "For every 1 LIT staked, participants may deposit up to 10 USDC into the LLP."
+    },
+    {
+     "source": "lt_lit_utility",
+     "url": "https://docs.lighter.xyz/about-lighter/lit-utility",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "c5c6bb7b4a35d7b763e68b46e816e6563b175cdf47feded1ccbf3e54b176fe64",
+     "quote": "Unstaking is subject to a 3-day lockup period."
+    }
+   ],
+   "owner_confirms": "app.lighter.xyz with your own wallet: the Staking page shows the LLP deposit limit (10 USDC per LIT staked) and the LLP deposit button is active. Deposit nothing.",
+   "unblocks": "Nothing today: LLP after tax is 0.56 bp/day, below the 0.68 bp/day ladder hurdle (EURBASE); weight 0 until R446/R447 (2027-02-08)."
+  },
+  "hlp_deposit_access": {
+   "in_allocator": true,
+   "gates": "VAULT_HLP",
+   "confidence": "likely",
+   "public_answer": "HLP is a community vault with a 4-day deposit lock-up. Hyperliquid's terms page did not render here (JavaScript app); the lab read it in a browser on 2026-12-14 (card A1 row 14): Restricted Persons are the US, Ontario and sanctioned territories, France not named, and no regulator licenses the interface.",
+   "evidence": [
+    {
+     "source": "hl_protocol_vaults",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults",
+     "fetched_utc": "2026-12-23T03:54:28Z",
+     "sha256": "a6588b72c62e72793c60a0bccbd4e351d31691504ca35a239d471da6f5a63668",
+     "quote": "The community can provide liquidity for the vault and share its pnl."
+    },
+    {
+     "source": "hl_protocol_vaults",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults",
+     "fetched_utc": "2026-12-23T03:54:28Z",
+     "sha256": "a6588b72c62e72793c60a0bccbd4e351d31691504ca35a239d471da6f5a63668",
+     "quote": "The deposit lock-up period is 4 days."
+    },
+    {
+     "source": "hl_vault_depositors",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/for-vault-depositors",
+     "fetched_utc": "2026-12-23T03:54:29Z",
+     "sha256": "c504d63085f1aaba71ad8429066116355fc2efc4ee33a1738d493f3b3258e4e8",
+     "quote": "HLP has a lock-up period of 4 days."
+    }
+   ],
+   "owner_confirms": "app.hyperliquid.xyz > Vaults > HLP: the Deposit button is active for your wallet. Deposit nothing.",
+   "unblocks": "Nothing today: HLP after tax is 0.53 bp/day, below the ladder; weight 0 until R446 (2027-02-08)."
+  },
+  "orderly_extended_access_france": {
+   "in_allocator": true,
+   "gates": "ORDERLY_CLAMP",
+   "confidence": "likely",
+   "public_answer": "Orderly's default geoblock list (API, read today) and WOOFi Pro's restricted territories (terms of 2026-11-12) do not name France. Extended's interface terms (2026-10-30) list (A) does not name France, but (B) bars anyone whose use would be contrary to applicable law, which is the open legal question for a French resident.",
+   "evidence": [
+    {
+     "source": "or_restricted_api",
+     "url": "https://api-evm.orderly.org/v1/restricted_areas",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "92eddfa59b67a276f614eb14f6a8183e797125e49e621bce82115ba78175f7c7",
+     "quote": "\"invalid_web_country\": \"Afghanistan, American Samoa, Bahamas, Canada, Cuba, Democratic Republic of the Congo, Guam, Iran, Libya, Mali, Myanmar, North Korea"
+    },
+    {
+     "source": "or_woofi_terms",
+     "url": "https://learn.woo.org/legal/terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "eb58bacfde4ecfe2e79833931f356ea8f94c22e85f5cb8c117f014c487826b77",
+     "quote": "Terms of Use updated on Nov 12, 2026"
+    },
+    {
+     "source": "or_woofi_terms",
+     "url": "https://learn.woo.org/legal/terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "eb58bacfde4ecfe2e79833931f356ea8f94c22e85f5cb8c117f014c487826b77",
+     "quote": "Iran North Korea Cuba Syria Crimea and Sevastopol Afghanistan Libya Mali South Sudan Sudan Donetsk Luhansk US and its territories China"
+    },
+    {
+     "source": "ex_restricted",
+     "url": "https://docs.extended.exchange/legal/restricted-countries",
+     "fetched_utc": "2026-12-23T03:54:33Z",
+     "sha256": "52f2b48d613eb0316dfdf48097cbeb509b586b7e3e2a1041bab829a1b983b99b",
+     "quote": "Extended Interface (Perpetual Contracts), provided by X10 Ltd: see Terms of Use."
+    },
+    {
+     "source": "ex_interface_tou",
+     "url": "https://docs.extended.exchange/legal/terms-of-use/interface-terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:35Z",
+     "sha256": "fe17beb575a3f25a980d711344dcc51b99be8df2ca1bdecd188399824fda8872",
+     "quote": "Interface Terms of Use Last updated on 30 October 2026"
+    },
+    {
+     "source": "ex_interface_tou",
+     "url": "https://docs.extended.exchange/legal/terms-of-use/interface-terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:35Z",
+     "sha256": "fe17beb575a3f25a980d711344dcc51b99be8df2ca1bdecd188399824fda8872",
+     "quote": "Afghanistan, Canada, China (Hong Kong), Cuba, Iran, Iraq, Myanmar, Yemen, North Korea, Russia, Syria, Seychelles"
+    },
+    {
+     "source": "ex_interface_tou",
+     "url": "https://docs.extended.exchange/legal/terms-of-use/interface-terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:35Z",
+     "sha256": "fe17beb575a3f25a980d711344dcc51b99be8df2ca1bdecd188399824fda8872",
+     "quote": "Panama, the United Kingdom and the United States of America"
+    },
+    {
+     "source": "ex_interface_tou",
+     "url": "https://docs.extended.exchange/legal/terms-of-use/interface-terms-of-use",
+     "fetched_utc": "2026-12-23T03:54:35Z",
+     "sha256": "fe17beb575a3f25a980d711344dcc51b99be8df2ca1bdecd188399824fda8872",
+     "quote": "any other individual or entity whose access to or use of the Extended Protocol, website, API, and services would be contrary to any applicable law"
+    }
+   ],
+   "owner_confirms": "Connect your wallet on WOOFi Pro and on Extended: no restriction message and the deposit screen opens. Deposit nothing.",
+   "unblocks": "Nothing today: ORDERLY_CLAMP is 0.13-0.14 bp/day; weight 0 until R620 (2027-03-23)."
+  },
+  "eur_savings_room_and_lep": {
+   "in_allocator": false,
+   "source_unit": "EURBASE",
+   "gates": "the EUR hurdle (Livret A / LDDS / LEP ladder)",
+   "confidence": "answered",
+   "public_answer": "Rules answered: Livret A cap 22,950 EUR, LDDS 12,000 EUR, LEP 10,000 EUR if the 2026 reference tax income is at most 23,028 EUR for one part (higher per part). The room left is only in the owner's bank.",
+   "evidence": [
+    {
+     "source": "sp_livret_a",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365",
+     "fetched_utc": "2026-12-23T03:54:45Z",
+     "sha256": "3aef54c0268e1f12627a264b1225b3f6b3c1b0c4d328fbf641a8499022c35604",
+     "quote": "Le montant maximum d'épargne inscrit sur le livret A est de 22 950 €"
+    },
+    {
+     "source": "sp_ldds",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2368",
+     "fetched_utc": "2026-12-23T03:54:47Z",
+     "sha256": "498262795fa143a5621c8836e6186f686e93fdaceb7f1e401bf54fe78739f416",
+     "quote": "Le plafond du LDDS est de 12 000 €"
+    },
+    {
+     "source": "sp_lep",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+     "fetched_utc": "2026-12-23T03:54:48Z",
+     "sha256": "d51f53ae22d5aff567e02364ca8bb6ebc6c876c5776863f546fc5c182cc56942",
+     "quote": "Le plafond des versements sur le LEP est fixé à 10 000 €"
+    },
+    {
+     "source": "sp_lep",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2367",
+     "fetched_utc": "2026-12-23T03:54:48Z",
+     "sha256": "d51f53ae22d5aff567e02364ca8bb6ebc6c876c5776863f546fc5c182cc56942",
+     "quote": "Nombre de parts de quotient familial Plafond de RFR 1 23 028 €"
+    }
+   ],
+   "owner_confirms": "Your bank app: Livret A and LDDS balances. Your avis d'impot (2026 on 2025 income, or 2025): 'revenu fiscal de reference' and number of parts for the LEP.",
+   "unblocks": "The hurdle for every euro. With the LEP the first 10,000 EUR earn 2.5% tax-free (50 EUR/yr on 2,000) instead of 1.7%, which shrinks the carry's lead; the allocator's ladder assumes no LEP unless run with --lep."
+  },
+  "kraken_futures_fee_schedule_pro_vs_app": {
+   "in_allocator": false,
+   "source_unit": "DEEPBID",
+   "gates": "CARRY_KHL cost model",
+   "confidence": "answered",
+   "public_answer": "Kraken's futures fee API lists 'Consumer' schedules at 0.25%/0.25%. Kraken's app-only EEA futures page charges 0.25% at entry and at exit on the leveraged size; Kraken Pro tier 1 is 0.02% maker / 0.05% taker. The EEA fee waiver ended 2026-07-19 and was for new accounts only; Futures Rewards are not offered in the EEA.",
+   "evidence": [
+    {
+     "source": "k_futures_feeschedules",
+     "url": "https://futures.kraken.com/derivatives/api/v3/feeschedules",
+     "fetched_utc": "2026-12-23T03:54:22Z",
+     "sha256": "d25d64418e0d42e522a1cf47ea3b2ecc7ae3803eb07f9484e1934774adc463df",
+     "quote": "\"name\": \"Consumer MTF Linear Fees\", \"tiers\": [{\"makerFee\": 0.25, \"takerFee\": 0.25, \"usdVolume\": 0.0}]"
+    },
+    {
+     "source": "k_futures_feeschedules",
+     "url": "https://futures.kraken.com/derivatives/api/v3/feeschedules",
+     "fetched_utc": "2026-12-23T03:54:22Z",
+     "sha256": "d25d64418e0d42e522a1cf47ea3b2ecc7ae3803eb07f9484e1934774adc463df",
+     "quote": "\"name\": \"Consumer Linear Fees\", \"tiers\": [{\"makerFee\": 0.25, \"takerFee\": 0.25, \"usdVolume\": 0.0}]"
+    },
+    {
+     "source": "k_futures_app_eea",
+     "url": "https://support.kraken.com/articles/futures-on-the-kraken-app-eea",
+     "fetched_utc": "2026-12-23T03:54:13Z",
+     "sha256": "edb21f4e632f406e58aea84cfdfe44577c9cd09cf78eedc39836d641fd6e6f52",
+     "quote": "App only: This article is for clients residing in the European Economic Area (EEA)."
+    },
+    {
+     "source": "k_futures_app_eea",
+     "url": "https://support.kraken.com/articles/futures-on-the-kraken-app-eea",
+     "fetched_utc": "2026-12-23T03:54:13Z",
+     "sha256": "edb21f4e632f406e58aea84cfdfe44577c9cd09cf78eedc39836d641fd6e6f52",
+     "quote": "Entry: 0.25% fee applied to $1,000 = $2.50"
+    },
+    {
+     "source": "k_futures_app_eea",
+     "url": "https://support.kraken.com/articles/futures-on-the-kraken-app-eea",
+     "fetched_utc": "2026-12-23T03:54:13Z",
+     "sha256": "edb21f4e632f406e58aea84cfdfe44577c9cd09cf78eedc39836d641fd6e6f52",
+     "quote": "Besides funding rates, no other fees apply."
+    },
+    {
+     "source": "k_pro_fees",
+     "url": "https://www.kraken.com/pro/fees",
+     "fetched_utc": "2026-12-23T03:54:20Z",
+     "sha256": "4b3740a6aa00d74f6c6c20576c0172d29a38812c78c2dc8bed20ec0101f467ca",
+     "quote": "Tier 1 ($0+ spot or $0+ fut.) Maker Taker Spot 0.40% 0.80% Futures 0.02% 0.05%"
+    },
+    {
+     "source": "k_fee_waiver_terms",
+     "url": "https://www.kraken.com/legal/eea-futures-fee-waiver-promotion-terms",
+     "fetched_utc": "2026-12-23T03:54:13Z",
+     "sha256": "47d8edf2d412f8ffb016f6ba0bc013773e3ea1e5f98f7d7f32a9158c957c1d9d",
+     "quote": "ends on July 19, 2026"
+    },
+    {
+     "source": "k_fee_waiver_terms",
+     "url": "https://www.kraken.com/legal/eea-futures-fee-waiver-promotion-terms",
+     "fetched_utc": "2026-12-23T03:54:13Z",
+     "sha256": "47d8edf2d412f8ffb016f6ba0bc013773e3ea1e5f98f7d7f32a9158c957c1d9d",
+     "quote": "have no prior or existing Kraken account at the time of registration"
+    },
+    {
+     "source": "k_futures_rewards",
+     "url": "https://support.kraken.com/articles/futures-rewards-on-kraken",
+     "fetched_utc": "2026-12-23T03:54:14Z",
+     "sha256": "0e4f883bc8e56487fec1652e8b8d085e98b12a7cce3effa5380fb11a998daba1",
+     "quote": "Futures Rewards are not available for clients located in the United States, United Kingdom, Australia, Canada, and the EEA."
+    }
+   ],
+   "owner_confirms": "Trade only in Kraken Pro. After a first small trade: History > 'Derivatives ledger' shows the fee, 0.05% of notional for a taker order (0.25% would mean the consumer schedule).",
+   "unblocks": "The carry's cost model: the app's 0.25% is 0.20 point (20 bp) more per side than Pro's 0.05% taker, above the 18 bp per leg-side measured for Kraken in R510."
+  },
+  "kraken_usdc_arbitrum_for_fr": {
+   "in_allocator": false,
+   "source_unit": "REBALANCE",
+   "gates": "margin transfers (band rule)",
+   "confidence": "likely",
+   "public_answer": "Kraken's withdrawal page lists USDC on Arbitrum One at 1 USDC fee, 4 USDC minimum, and warns some currencies are unavailable in some countries. Its EEA restricted list (2026-12-01) names USDT, USDe, USDS and others but not USDC, and Kraken pays USDC rewards in Europe. No page lists networks by country.",
+   "evidence": [
+    {
+     "source": "k_withdraw_fees",
+     "url": "https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums",
+     "fetched_utc": "2026-12-23T03:54:21Z",
+     "sha256": "5abb46f73e4ddd49eca501c454800b2298e5ac84a64357f5c3e6e11cf662a269",
+     "quote": "Some currencies listed below are not available in specific countries"
+    },
+    {
+     "source": "k_withdraw_fees",
+     "url": "https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums",
+     "fetched_utc": "2026-12-23T03:54:21Z",
+     "sha256": "5abb46f73e4ddd49eca501c454800b2298e5ac84a64357f5c3e6e11cf662a269",
+     "quote": "USDC (Arbitrum One (USDC)) * 1 USDC 4 USDC"
+    },
+    {
+     "source": "k_withdraw_fees",
+     "url": "https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums",
+     "fetched_utc": "2026-12-23T03:54:21Z",
+     "sha256": "5abb46f73e4ddd49eca501c454800b2298e5ac84a64357f5c3e6e11cf662a269",
+     "quote": "USDC (Base) 1 USDC 2.5 USDC"
+    },
+    {
+     "source": "k_regulated",
+     "url": "https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated",
+     "fetched_utc": "2026-12-23T03:54:07Z",
+     "sha256": "5af0dd4589b8d16fce005dd0978934e56c6a0a116618a8b6fda4c598fa0ae14c",
+     "quote": "Last updated: December 1, 2026"
+    },
+    {
+     "source": "k_regulated",
+     "url": "https://support.kraken.com/articles/where-is-kraken-licensed-or-regulated",
+     "fetched_utc": "2026-12-23T03:54:07Z",
+     "sha256": "5af0dd4589b8d16fce005dd0978934e56c6a0a116618a8b6fda4c598fa0ae14c",
+     "quote": "USDE, USDGO, USDPT, USDS, USDSUI, USDT, USTABLES"
+    }
+   ],
+   "owner_confirms": "Kraken > Deposit > USDC: the network list shows 'Arbitrum One (USDC)' with an address; Withdraw > USDC shows Arbitrum One, fee 1 USDC, minimum 4.",
+   "unblocks": "The REBALANCE band rule (2.6-8.9 transfers a year)."
+  },
+  "hl_withdrawal_to_kraken_deposit_address": {
+   "in_allocator": false,
+   "source_unit": "REBALANCE",
+   "gates": "margin transfers",
+   "confidence": "likely",
+   "public_answer": "Hyperliquid's withdraw3 takes any 42-character destination address, costs $1 and takes about 5 minutes; Hyperliquid accepts USDC deposits on Arbitrum from a centralized exchange. Whether Kraken credits a deposit sent by Hyperliquid's bridge contract is not stated anywhere.",
+   "evidence": [
+    {
+     "source": "hl_exchange_endpoint",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint",
+     "fetched_utc": "2026-12-23T03:54:30Z",
+     "sha256": "f80e9713ccc7353ac1b9b9c204ca8673dd275591fc63c5503c1a5b416a7baecf",
+     "quote": "There is a $1 fee for withdrawing at the time of this writing and withdrawals take approximately 5 minutes to finalize."
+    },
+    {
+     "source": "hl_exchange_endpoint",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint",
+     "fetched_utc": "2026-12-23T03:54:30Z",
+     "sha256": "f80e9713ccc7353ac1b9b9c204ca8673dd275591fc63c5503c1a5b416a7baecf",
+     "quote": "\"destination\": address in 42-character hexadecimal format"
+    },
+    {
+     "source": "hl_deposit",
+     "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/how-to-start-trading",
+     "fetched_utc": "2026-12-23T03:54:32Z",
+     "sha256": "f16cefa63983c263a1cae67bef3682b9946c19ff181c91c0f5ca0848c5672402",
+     "quote": "You can send USDC on Arbitrum/Ethereum/Base/Polygon to the deposit address shown (or scan the QR code) from a centralized exchange or another defi wallet."
+    }
+   ],
+   "owner_confirms": "Withdraw 10 USDC from Hyperliquid to your Kraken USDC Arbitrum One address; check Kraken History > deposits after about 25 minutes. Then send at least 4 USDC back from Kraken to the Hyperliquid deposit address. Cost about 2 USD.",
+   "unblocks": "The REBALANCE band rule."
+  },
+  "kraken_spot_eur_usdc_fee": {
+   "in_allocator": false,
+   "source_unit": "REBALANCE",
+   "gates": "USDC buffer on Kraken",
+   "confidence": "answered",
+   "public_answer": "Kraken Pro charges symmetric fees on FX and stablecoin-base pairs, 0.20%/0.20% at tier 1; a pair with the stablecoin as base uses that schedule. USD converts to USDC 1:1 and EUR to EURC with no fee (limits apply). EUR itself is EEA collateral with a 0% haircut and 0% conversion fee, so only the USDC buffer needs converting. The plain-app conversion price was not found.",
+   "evidence": [
+    {
+     "source": "k_pro_fees",
+     "url": "https://www.kraken.com/pro/fees",
+     "fetched_utc": "2026-12-23T03:54:20Z",
+     "sha256": "4b3740a6aa00d74f6c6c20576c0172d29a38812c78c2dc8bed20ec0101f467ca",
+     "quote": "Symmetric maker and taker fees for FX, stablecoin-base and pegged-token pairs on Kraken Pro, by 30-day spot crypto trading volume tier."
+    },
+    {
+     "source": "k_pro_fees",
+     "url": "https://www.kraken.com/pro/fees",
+     "fetched_utc": "2026-12-23T03:54:20Z",
+     "sha256": "4b3740a6aa00d74f6c6c20576c0172d29a38812c78c2dc8bed20ec0101f467ca",
+     "quote": "1 $0+ 0.20% 0.20% USDT/USD"
+    },
+    {
+     "source": "k_stablecoin_fx_fees",
+     "url": "https://support.kraken.com/articles/360039299431-how-do-stablecoin-fx-fees-work-",
+     "fetched_utc": "2026-12-23T03:54:19Z",
+     "sha256": "8b4fdb058142139312f957a0f74852011f32a8133f99e7084107d5c70b11c384",
+     "quote": "How do stablecoin/FX fees work? Last updated: December 15, 2026"
+    },
+    {
+     "source": "k_stablecoin_fx_fees",
+     "url": "https://support.kraken.com/articles/360039299431-how-do-stablecoin-fx-fees-work-",
+     "fetched_utc": "2026-12-23T03:54:19Z",
+     "sha256": "8b4fdb058142139312f957a0f74852011f32a8133f99e7084107d5c70b11c384",
+     "quote": "If the stablecoin is the base currency (e.g. USDT /USD): • The stablecoin fee schedule applies."
+    },
+    {
+     "source": "k_oir_europe_blog",
+     "url": "https://blog.kraken.com/product/fixed-rate-rewards/oir-is-live-in-europe",
+     "fetched_utc": "2026-12-23T03:54:15Z",
+     "sha256": "cd0af426c26b490bae4633ff15ccb12e44f528d8dab3efe7fb6936be293aebb0",
+     "quote": "Every euro converts to one EURC with no fees, and every dollar converts to one USDC or USDG the same way"
+    },
+    {
+     "source": "k_collateral_eea",
+     "url": "https://support.kraken.com/articles/collateral-currencies-eea",
+     "fetched_utc": "2026-12-23T03:54:19Z",
+     "sha256": "ef58055a01a6986a945a95edf804a4d85d813c50940774a1e11aa00cf984d052",
+     "quote": "Euro EUR 0% 0.0%"
+    },
+    {
+     "source": "k_collateral_eea",
+     "url": "https://support.kraken.com/articles/collateral-currencies-eea",
+     "fetched_utc": "2026-12-23T03:54:19Z",
+     "sha256": "ef58055a01a6986a945a95edf804a4d85d813c50940774a1e11aa00cf984d052",
+     "quote": "USDC USDC 0.50% 0.0%"
+    }
+   ],
+   "owner_confirms": "Kraken Pro, USDC/EUR market order ticket: the estimated fee before you confirm (0.20% expected at tier 1).",
+   "unblocks": "Cost of the USDC buffer (about 20-30% of the Kraken account)."
+  },
+  "kraken_uncovered_loss_interest_rate": {
+   "in_allocator": false,
+   "source_unit": "EURBASE",
+   "gates": "cost of EUR margin on Kraken",
+   "confidence": "likely",
+   "public_answer": "The derivatives fees page charges 0.0025%/h on non-USD-backed losses up to 100,000 USD (tiered to 0.0125%), avoidable with USD, USDC, USDG or USDT collateral; Kraken's EEA fee page links to it. The Unified Wallet FAQ's 'Typical Rate: 0.01% per hour' sits in a generic FAQ whose 'typical' USDC haircut (1-2%) does not match the EEA table (0.50%).",
+   "evidence": [
+    {
+     "source": "k_mc_fees",
+     "url": "https://support.kraken.com/hc/en-us/articles/4844392809620-Fees-for-Multi-Collateral-Futures",
+     "fetched_utc": "2026-12-23T03:54:18Z",
+     "sha256": "a0f03eec0651c2e5a77774d362b469ce5795bd91be17146f22f90ef50b883ac9",
+     "quote": "Non-USD backed losses will incur a charge at a rate starting at 0.0025% per hour"
+    },
+    {
+     "source": "k_mc_fees",
+     "url": "https://support.kraken.com/hc/en-us/articles/4844392809620-Fees-for-Multi-Collateral-Futures",
+     "fetched_utc": "2026-12-23T03:54:18Z",
+     "sha256": "a0f03eec0651c2e5a77774d362b469ce5795bd91be17146f22f90ef50b883ac9",
+     "quote": "Charges can be avoided by ensuring the account is sufficiently collateralized with USD, USDC, USDG, and/or USDT"
+    },
+    {
+     "source": "k_fees_deriv_eea",
+     "url": "https://support.kraken.com/articles/fees-for-derivatives-trading-eea",
+     "fetched_utc": "2026-12-23T03:54:12Z",
+     "sha256": "eff6fef0032f84217e99fa6da849ee870da5b5ab0064547d6365174d3d05a709",
+     "quote": "Unrealized losses uncovered by USD or equivalent stablecoins are charged hourly."
+    },
+    {
+     "source": "k_unified_faq",
+     "url": "https://support.kraken.com/articles/unified-wallet-faq",
+     "fetched_utc": "2026-12-23T03:54:17Z",
+     "sha256": "567fdceba2ae48891d19373a28e61195ffcb1875ffa8df2ffb44708223d30f79",
+     "quote": "Typical Rate: 0.01% per hour (~87.6% APR if sustained)"
+    },
+    {
+     "source": "k_unified_faq",
+     "url": "https://support.kraken.com/articles/unified-wallet-faq",
+     "fetched_utc": "2026-12-23T03:54:17Z",
+     "sha256": "567fdceba2ae48891d19373a28e61195ffcb1875ffa8df2ffb44708223d30f79",
+     "quote": "USDC: 1-2% haircut"
+    },
+    {
+     "source": "k_collateral_eea",
+     "url": "https://support.kraken.com/articles/collateral-currencies-eea",
+     "fetched_utc": "2026-12-23T03:54:19Z",
+     "sha256": "ef58055a01a6986a945a95edf804a4d85d813c50940774a1e11aa00cf984d052",
+     "quote": "USDC USDC 0.50% 0.0%"
+    }
+   ],
+   "owner_confirms": "History > 'Derivatives ledger': hourly interest lines while a Kraken loss is not covered by USD. With the USDC buffer there is no charge, so the question is moot.",
+   "unblocks": "Nothing if the USDC buffer is kept (EURBASE B2, REBALANCE)."
+  },
+  "fr_tax_regime_perps": {
+   "in_allocator": false,
+   "source_unit": "EURBASE",
+   "gates": "after-tax figures (lab uses 31.4% with no loss relief)",
+   "confidence": "unknown",
+   "public_answer": "No text read classifies crypto perpetuals. 150 VH bis covers disposals of digital assets or rights on them (31.4% PFU in 2026, losses same-year only, form 2086). 150 ter covers forward financial instruments incl. 'contrats financiers avec paiement d'un differentiel' (flat rate of art. 200 A + social levies; losses carried 10 years; form 2074). Habitual or professional-like trading goes to BNC. ESMA treats perps as likely CFDs, which points to 150 ter: the lab's reading, not a ruling.",
+   "evidence": [
+    {
+     "source": "t_pvbmc30",
+     "url": "https://bofip.impots.gouv.fr/bofip/11966-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:35Z",
+     "sha256": "e3d77723c0a76aae13f69c21a6df537557a1266106594ad8f72ab6ac3de7a4f8",
+     "quote": "relèvent du régime d'imposition des plus-values des particuliers prévu à l'article 150 VH bis du code général des impôts lorsqu'elles sont réalisées à titre occasionnel"
+    },
+    {
+     "source": "t_pvbmc30_10",
+     "url": "https://bofip.impots.gouv.fr/bofip/11967-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:36Z",
+     "sha256": "de8a96d30138d39755088348041f290185b66403e3354de8fa6a6172f195a64b",
+     "quote": "les plus-values imposables sont celles qui proviennent de la cession à titre onéreux d'actifs numériques ou de droits relatifs à ces biens."
+    },
+    {
+     "source": "t_pvbmc30_10",
+     "url": "https://bofip.impots.gouv.fr/bofip/11967-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:36Z",
+     "sha256": "de8a96d30138d39755088348041f290185b66403e3354de8fa6a6172f195a64b",
+     "quote": "à l'exclusion de ceux répondant aux caractéristiques des instruments financiers mentionnés à l'article L. 211-1 du CoMoFi"
+    },
+    {
+     "source": "t_pvbmi70_10",
+     "url": "https://bofip.impots.gouv.fr/bofip/9589-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:39Z",
+     "sha256": "7b0c4335248d5c28317f260d43f01f70bf05c4129551bacb0a2d93dedcebd45e",
+     "quote": "vise l'ensemble des instruments financiers à terme tels que définis par le code monétaire et financier (CoMoFi)."
+    },
+    {
+     "source": "t_pvbmi70_10",
+     "url": "https://bofip.impots.gouv.fr/bofip/9589-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:39Z",
+     "sha256": "7b0c4335248d5c28317f260d43f01f70bf05c4129551bacb0a2d93dedcebd45e",
+     "quote": "des contrats financiers avec paiement d'un différentiel"
+    },
+    {
+     "source": "t_pvbmi70_10",
+     "url": "https://bofip.impots.gouv.fr/bofip/9589-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:39Z",
+     "sha256": "7b0c4335248d5c28317f260d43f01f70bf05c4129551bacb0a2d93dedcebd45e",
+     "quote": "les profits retirés d'opérations réalisées à titre habituel qui sont soumis aux régimes d'imposition définis au BOI-BNC-SECT-50-20"
+    },
+    {
+     "source": "t_pvbmi70_20",
+     "url": "https://bofip.impots.gouv.fr/bofip/9588-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:41Z",
+     "sha256": "96de64506e610040aedb861e4dbc76b385680072e6844e5efd8d9148c38bddb7",
+     "quote": "Le profit (ou la perte) est égal, pour chaque contrat, à la différence entre les sommes reçues et les sommes versées"
+    },
+    {
+     "source": "t_pvbmi70_20",
+     "url": "https://bofip.impots.gouv.fr/bofip/9588-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:41Z",
+     "sha256": "96de64506e610040aedb861e4dbc76b385680072e6844e5efd8d9148c38bddb7",
+     "quote": "ces pertes s'imputent sur les profits et plus-values de même nature réalisées au cours de la même année ou des dix années suivantes."
+    },
+    {
+     "source": "t_pvbmi70_20",
+     "url": "https://bofip.impots.gouv.fr/bofip/9588-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:41Z",
+     "sha256": "96de64506e610040aedb861e4dbc76b385680072e6844e5efd8d9148c38bddb7",
+     "quote": "soumis à l'impôt sur le revenu à un taux forfaitaire en application du 1 de l'article 200 A du CGI"
+    },
+    {
+     "source": "t_pvbmi70_20",
+     "url": "https://bofip.impots.gouv.fr/bofip/9588-PGP.html",
+     "fetched_utc": "2026-12-23T03:54:41Z",
+     "sha256": "96de64506e610040aedb861e4dbc76b385680072e6844e5efd8d9148c38bddb7",
+     "quote": "sont tenus de produire une déclaration des plus ou moins-values n° 2074"
+    },
+    {
+     "source": "t_impots_crypto",
+     "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
+     "fetched_utc": "2026-12-23T03:54:42Z",
+     "sha256": "b04cbb43cce543dc42a7242d84b934b9be24abe8bf33d4255bf7eb738bcfa886",
+     "quote": "imposées au prélèvement forfaitaire unique (PFU) de 31,4 % (12,8 % d'impôt + 18,6 % de prélèvements sociaux), quel que soit le nombre de transactions"
+    },
+    {
+     "source": "t_impots_crypto",
+     "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
+     "fetched_utc": "2026-12-23T03:54:42Z",
+     "sha256": "b04cbb43cce543dc42a7242d84b934b9be24abe8bf33d4255bf7eb738bcfa886",
+     "quote": "Cela concerne notamment les investisseurs réalisant des opérations nombreuses et sophistiquées sur cryptomonnaies tout au long de l'année"
+    },
+    {
+     "source": "t_impots_crypto",
+     "url": "https://www.impots.gouv.fr/particulier/questions/comment-declarer-les-plus-ou-moins-values-sur-cessions-dactifs-numeriques",
+     "fetched_utc": "2026-12-23T03:54:42Z",
+     "sha256": "b04cbb43cce543dc42a7242d84b934b9be24abe8bf33d4255bf7eb738bcfa886",
+     "quote": "elle n'est pas imputable sur les plus-values de cession d'autres biens et elle ne se reporte pas sur les années suivantes"
+    },
+    {
+     "source": "t_actu_bnc_2023",
+     "url": "https://bofip.impots.gouv.fr/bofip/13985-PGP.html/ACTU-2023-00099",
+     "fetched_utc": "2026-12-23T03:54:42Z",
+     "sha256": "07b3ffb9d7d827fe3c838c5753f3769ed0e1176481f5d3a450ae31b43eb97a18",
+     "quote": "dans des conditions analogues à celles qui caractérisent une activité professionnelle"
+    },
+    {
+     "source": "t_actu_bnc_2023",
+     "url": "https://bofip.impots.gouv.fr/bofip/13985-PGP.html/ACTU-2023-00099",
+     "fetched_utc": "2026-12-23T03:54:42Z",
+     "sha256": "07b3ffb9d7d827fe3c838c5753f3769ed0e1176481f5d3a450ae31b43eb97a18",
+     "quote": "ce régime subsidiaire n'a vocation à s'appliquer que dans des cas d'espèce exceptionnels."
+    },
+    {
+     "source": "t_impots_3916bis",
+     "url": "https://www.impots.gouv.fr/actualite/modalites-de-declaration-des-comptes-dactifs-numeriques-detenus-letranger",
+     "fetched_utc": "2026-12-23T03:54:43Z",
+     "sha256": "2d3194983425e93378b209c030e79b24f3437a2d5b1b12aa8e4065ccce1807c7",
+     "quote": "les références des comptes d'actifs numériques qu'ils détiennent à l'étranger"
+    }
+   ],
+   "owner_confirms": "Not an account screen: ask your tax office in writing before the 2027 return; at filing, form 2086 or 2074, and 3916-bis for the Kraken account.",
+   "unblocks": "Loss relief only (10-year carry under 150 ter vs none under 150 VH bis); the allocator already assumes the worse case."
+  }
+ }
+}

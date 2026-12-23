@@ -1,0 +1,1899 @@
+{
+"folder": "data/hedge_demand_20261223",
+"source": "https://defillama-datasets.llama.fi (emissions, fetched 2026-12-23 00:34-00:37 UTC, 370/370 protocols, <=2 req/s); derived panels from data/kraken_analytics_20261222 and data/allvenue_funding rows t < 2026-10-01 (Kraken, Hyperliquid, 14 perp venues' listings)",
+"script": "scripts/fetch_unlocks.py (unchanged; data.ROOT pointed at data/hedge_demand_20261223) + scripts/hedge_demand.py",
+"recorded_utc": "2026-12-23T00:57:09Z",
+"excluded": [],
+"files": 375,
+"bytes": 46125150,
+"combined_sha256": "0d51157b381dc1051a6905881877f890e7558c7b10ec589f6d091a30046571c9",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 2148132
+},
+"unlocks": {
+"files": 373,
+"bytes": 43977018
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "panel_day.csv.gz",
+"bytes": 1853794,
+"sha256": "706556a1081c04cdcf97b1d4502d5cd9ae0a9968350bf7884d600201d21d172d"
+},
+{
+"path": "panel_week.csv.gz",
+"bytes": 294338,
+"sha256": "1a63bc0435eda4eff6d2a3b905bb556c930ba472dff7aba39d88de6bd240f37e"
+},
+{
+"path": "unlocks/2026-12-23/emissionsIndex.json.gz",
+"bytes": 1473421,
+"sha256": "ebec5fa2ba500fb7379cd6d7ca8c922e185535b43f10050131368628856e1311"
+},
+{
+"path": "unlocks/2026-12-23/emissionsProtocolsList.json.gz",
+"bytes": 1963,
+"sha256": "9fb4e2794ad9e8624251b94d9eb8d642ee63ee136dfb1f3a0a0465a520282f0f"
+},
+{
+"path": "unlocks/2026-12-23/manifest.json",
+"bytes": 52281,
+"sha256": "5a3bd9d1d7a61a54358ec6dc4144173d3d7a609f940f00e47a37d10081fe4d5b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aave.json.gz",
+"bytes": 291985,
+"sha256": "3bb5b29c77cca4cbfd2dc4c906177dbc9e0f4265b3cf9b4502e822f6b4bf1e1f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/abracadabra.json.gz",
+"bytes": 55126,
+"sha256": "2814026cbc32dcc9a3d25b8f6029ee7f9228e8c7a532926de40657ae2a619186"
+},
+{
+"path": "unlocks/2026-12-23/protocols/acala.json.gz",
+"bytes": 164411,
+"sha256": "54f368191d19ecada1d37e106c4f707c124dae05d72b429ff0493b5f1470d804"
+},
+{
+"path": "unlocks/2026-12-23/protocols/across.json.gz",
+"bytes": 108921,
+"sha256": "31d8934ebc94e1ae99cb14c289bcbf734b3f09a4d40638075a1a734d985f6ea4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aeon.json.gz",
+"bytes": 1123,
+"sha256": "9445c14bebb2fc94f65325e3435d2f69aefefa33f272d130e35166f15c046eaa"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aero.json.gz",
+"bytes": 6603,
+"sha256": "4cd0ff319ceb5c348ff07ad2b52a7e1cc0bc0ec0d3e54036f299ae01b1dbff63"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aerodrome-slipstream.json.gz",
+"bytes": 44233,
+"sha256": "4622dd4fe763b8f1a5371e4b2f394e8e4652872bc3da57b2300c8834c497531c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aethir.json.gz",
+"bytes": 152525,
+"sha256": "04fe4bf06082ba989c3609beae7f9ca370c4d5beff5ca400fb4ef616ab3ce55f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/agility-lsd.json.gz",
+"bytes": 46114,
+"sha256": "e93e73bbd6f7d203c2fc4a352688ba426243dbf986ba6e7d6396ff9b9877cc7c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/alaya-ai.json.gz",
+"bytes": 85088,
+"sha256": "0a2cc4ecf7285f27933991b54f8eb3edaaae4bf7d27ef43699a064d0faf7cccf"
+},
+{
+"path": "unlocks/2026-12-23/protocols/alex.json.gz",
+"bytes": 49658,
+"sha256": "61fd5e46828a2881de058266e39aa6bf11bdf0d2ad089d9fec1e2f31c8a31c6c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/altlayer.json.gz",
+"bytes": 60205,
+"sha256": "4645746551f27f022da66c8bac36378f673070f14726a227ce8cb7c6a49b1728"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ankr.json.gz",
+"bytes": 93155,
+"sha256": "97b0e3fa3eeb5344a6354273648585c390ee7a936dbe2e5b216f1827dd147810"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ant.json.gz",
+"bytes": 11690,
+"sha256": "278dff250f9400267474ecd6c1c15c5b13685a14116a15433b869eedaa1fb5fb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/apecoin.json.gz",
+"bytes": 38976,
+"sha256": "b2fcf603bbb2973823c24d5ce60850563ff995aeaa88b51a651069e977f3606b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/api3.json.gz",
+"bytes": 128064,
+"sha256": "35fadfc775835cb5ce38880e829654e768eb1f80a7e2a4b0bcad29a1b681fbcc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/apriori.json.gz",
+"bytes": 46480,
+"sha256": "2639079497c91b514bf0b51bd17b7e70209646358eff19e853b2ba61e1078709"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aptos.json.gz",
+"bytes": 113701,
+"sha256": "317ad6ff4e2ed942ce28fd7d77d6e50b9d1415e88c2962146cda8a88641d61ed"
+},
+{
+"path": "unlocks/2026-12-23/protocols/arbitrum-exchange.json.gz",
+"bytes": 55997,
+"sha256": "f148a62a6e68f25ec7b9974a0f482abf5800f65355aa41baef60abde858afca2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/arbitrum-foundation.json.gz",
+"bytes": 61786,
+"sha256": "9b4906e067c773ff981fa098559a7264ee6e2eab4e6071460b71fbd8f3457828"
+},
+{
+"path": "unlocks/2026-12-23/protocols/arcium.json.gz",
+"bytes": 121849,
+"sha256": "eeca0acd8168e6163eae92a15460e0629b786d1f68ca0c290c8b12052a3d13db"
+},
+{
+"path": "unlocks/2026-12-23/protocols/arkham.json.gz",
+"bytes": 167032,
+"sha256": "7ab69d609c54570e877194b213b6eb24e5a99db4e73212c98ffcdc9c8b6474c4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aster.json.gz",
+"bytes": 48685,
+"sha256": "7e406a03555abf4a1e4ea432a0fd53331aa2528670af164f057c8101b0995410"
+},
+{
+"path": "unlocks/2026-12-23/protocols/asymetrix-protocol.json.gz",
+"bytes": 65179,
+"sha256": "741cce42fb8d25b29ffe30edd8a7e39570f51fcf444541d68b83816e1d0f2c54"
+},
+{
+"path": "unlocks/2026-12-23/protocols/auki.json.gz",
+"bytes": 333353,
+"sha256": "8fa6b7097167b431240c6c09dea13495c732a73b930bb652c1a442d49353f160"
+},
+{
+"path": "unlocks/2026-12-23/protocols/aura.json.gz",
+"bytes": 150182,
+"sha256": "dbde1b6ad1d35a3da7be1e0df93d4f9d675eef865dfa6d98ab724708119ed295"
+},
+{
+"path": "unlocks/2026-12-23/protocols/avalanche.json.gz",
+"bytes": 250547,
+"sha256": "cb42eba8a414ade84cbc60be8cc4785e0faf546b0427a102825d356574eb6544"
+},
+{
+"path": "unlocks/2026-12-23/protocols/axelar-network.json.gz",
+"bytes": 145429,
+"sha256": "399e41c45c43b44c919d72ef2f394f8c45e0174b49fb125ea72700653d47192f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/axie-infinity.json.gz",
+"bytes": 96357,
+"sha256": "34dcbc95d58f12d38fbf7d610bda0f446fd527de4b7ea0bf7ff05c15e45928df"
+},
+{
+"path": "unlocks/2026-12-23/protocols/b2-buzz.json.gz",
+"bytes": 124899,
+"sha256": "5a883adf0a43725a1c335dd950faba07c6085d396c20cea32f2cde80634d1ecd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/babylon-protocol.json.gz",
+"bytes": 124584,
+"sha256": "2b37591cba306587786b752f33deb476bba0a1798d3fee3c0991f812713bb80d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/backpack.json.gz",
+"bytes": 1000,
+"sha256": "58ec9459ffcaa9b95dd6006d00ee813707e42e56a3528d914f7f51e91e462b97"
+},
+{
+"path": "unlocks/2026-12-23/protocols/balancer.json.gz",
+"bytes": 192481,
+"sha256": "626baae429ca3e549ad2464fc3f7ca694b3b51646023c7a97baad634d4a5e559"
+},
+{
+"path": "unlocks/2026-12-23/protocols/based.json.gz",
+"bytes": 27891,
+"sha256": "69e1eec93d29dbd609f774531f8e04836bbc6576934eb04e503ebcaaac6b2936"
+},
+{
+"path": "unlocks/2026-12-23/protocols/baseswap.json.gz",
+"bytes": 38305,
+"sha256": "36c041137689baf70f8e1e5ba0823135790f1d7fb2a1dcf42175737fd1acf0a1"
+},
+{
+"path": "unlocks/2026-12-23/protocols/basic-attention.json.gz",
+"bytes": 39957,
+"sha256": "4f0df9c340e163e500050b39318a73106e4220a3741eca493de09a36a699123f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/beam.json.gz",
+"bytes": 119273,
+"sha256": "8a95ce0af43f2ff683a960b56fadd1c230e13031f21ec7f09e5551f378bf8f90"
+},
+{
+"path": "unlocks/2026-12-23/protocols/benddao.json.gz",
+"bytes": 103495,
+"sha256": "f33c25535bc06a455403f5c07a3234b89601ad98ea47f784e8103c8c1818eea6"
+},
+{
+"path": "unlocks/2026-12-23/protocols/benqi.json.gz",
+"bytes": 93437,
+"sha256": "a2373f9b4ed1875270d080af69f8f56f0cae4e9f317df88082d0e6dffb8394ff"
+},
+{
+"path": "unlocks/2026-12-23/protocols/berachain.json.gz",
+"bytes": 181174,
+"sha256": "4f067896cc03a7a07e8a70d1d91696d7254d0b70040df0e066b3e08aff38ddfa"
+},
+{
+"path": "unlocks/2026-12-23/protocols/bidgrid.json.gz",
+"bytes": 2147,
+"sha256": "70a1487c51f46ff977992ee02f883ccf83516772d3521004ffaa6d72b0c7a09e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/big-time.json.gz",
+"bytes": 53272,
+"sha256": "94ae29759c0f6aa5b2ad9d41971f783b41a962a851c409b335d08899258fc5ed"
+},
+{
+"path": "unlocks/2026-12-23/protocols/billions-network.json.gz",
+"bytes": 91343,
+"sha256": "6df4e1a764d4216b7aa4c94fa821ccabfcca1ea3e21ad56e1c3228a9580ada21"
+},
+{
+"path": "unlocks/2026-12-23/protocols/binance-smart-chain.json.gz",
+"bytes": 220058,
+"sha256": "d1c397eee0d00f5e6c982b4a4c8bcfdf174cd582021b00020d2129322d78420e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/bitcoin.json.gz",
+"bytes": 148994,
+"sha256": "c7e7c53a9e356dfc57d02f543f74573bd99082cd8d8a988103353481c99f9320"
+},
+{
+"path": "unlocks/2026-12-23/protocols/bittensor.json.gz",
+"bytes": 180786,
+"sha256": "c975bf2dae26402273351813c8e2e4df800225cb2b6d3348d5c28842e833b410"
+},
+{
+"path": "unlocks/2026-12-23/protocols/blast-l2.json.gz",
+"bytes": 104772,
+"sha256": "5c62711c200420e1f7bd909b57e3acfe6e3f4da2437a66f861586f11b4f7576e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/bluefin.json.gz",
+"bytes": 114562,
+"sha256": "7bcfb7d6f03b6b1941025d4c960deaf875c2ca69692a6aeddac2f96472dfcdb0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/blur.json.gz",
+"bytes": 111680,
+"sha256": "6452b663eee596b7e646c0a1949fa0ee197236c443641802f6a6a4aa212e522c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/bouncebit.json.gz",
+"bytes": 175131,
+"sha256": "220bdcc83086de0ee15bbc8a88d77623dfe6c1ed5d3d264f5f3c54d9fb1d7acf"
+},
+{
+"path": "unlocks/2026-12-23/protocols/camelot.json.gz",
+"bytes": 119058,
+"sha256": "22417f1edcf1a3dbd021249519e8f955b1f1d31f8031840053c75c7fd0068d03"
+},
+{
+"path": "unlocks/2026-12-23/protocols/canto.json.gz",
+"bytes": 170606,
+"sha256": "13053786007dc8c9f3380b7d43819e809ddb38bb4012d32c37d5c81e60522bac"
+},
+{
+"path": "unlocks/2026-12-23/protocols/canton.json.gz",
+"bytes": 245787,
+"sha256": "95515414676fef110b24dca5a5e7b2e3a2def4bbd9e99eab9af927ae47e183a3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cap.json.gz",
+"bytes": 42964,
+"sha256": "79a52b8912d74aa6941676769550d55b46dee578b6d0458750b4a298a98ad083"
+},
+{
+"path": "unlocks/2026-12-23/protocols/carv.json.gz",
+"bytes": 50067,
+"sha256": "c563614e2fdda8aea9d3e6d324d5ceadd367dfd3134c1280a582b7cf23b50ee2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cbrs.json.gz",
+"bytes": 5393,
+"sha256": "1f2198e8cfb4ced980231e9403ef297c301e6855921f2806b1dd18fed8184582"
+},
+{
+"path": "unlocks/2026-12-23/protocols/celestia.json.gz",
+"bytes": 189284,
+"sha256": "926f4ebceef6281d0cf20862391635e1857412b853710865c6096ebdea75cc89"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cellana-finance.json.gz",
+"bytes": 28759,
+"sha256": "f4309f9555c4a629587c336c47523797122408358605e816f7765d07779df19f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/celo.json.gz",
+"bytes": 436197,
+"sha256": "ba5b254de3566da3d122b577c616dd2c42d036d240516c53000ace6d6cee15e8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/centrifuge.json.gz",
+"bytes": 92892,
+"sha256": "c9716c97b0892d6e1c57ef5bcc4415dfb3030bd9596f6df7eb276775660efd86"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cetus.json.gz",
+"bytes": 43756,
+"sha256": "f34690e7a2032cfe62719be721d04ceb90a770a1c1f793c93a838f997400b3e2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/chainflip.json.gz",
+"bytes": 71954,
+"sha256": "2dcd23fa308d6d40798e011181c9f1092f0f7ed07e8c5da7e5577b553b45cd4f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/chainlink.json.gz",
+"bytes": 33342,
+"sha256": "c3fc1ff93689d99db7beab13584704546aacb125832d9f327e3ed2f7d1600b71"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cheelee.json.gz",
+"bytes": 105593,
+"sha256": "8f1c8da79041883740f8b8c61009796373a84b0b8cc658778b324c320f0880f0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/citrea-staking.json.gz",
+"bytes": 53841,
+"sha256": "43cb49a38c786b1ff5bf3bb09619852677f8a0eecdc07359ed4d6648eecc0279"
+},
+{
+"path": "unlocks/2026-12-23/protocols/claimrush.json.gz",
+"bytes": 7122,
+"sha256": "4566912c227f08b2191ffd151c71ed7c562c8de0852865e0b63e068cda0f4b1c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/clearpool.json.gz",
+"bytes": 147180,
+"sha256": "f8d7f6ca609a1858059c09c3212565d2eaeb4491d89643202edd734d05d944e4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/clever.json.gz",
+"bytes": 190959,
+"sha256": "6a5ddb12fb5949499796891313af3e50dbd626b3092334648ad8377997db0fe8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/common-wealth.json.gz",
+"bytes": 157751,
+"sha256": "07579a0aecf31826a8cae690b8b28c5cd8bfbab0f803214c10b898f7ed4ec33b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/compound-finance.json.gz",
+"bytes": 64142,
+"sha256": "92f4958f55e075eb3cf598d51be09c09b5dcea121e5e550a1b054734f7ed8ad8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/concrete.json.gz",
+"bytes": 55865,
+"sha256": "f3d089658a750103acebe4714c76f17cc52c646bf844174d446bef99681608c2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/connex.json.gz",
+"bytes": 40965,
+"sha256": "8339a56710fb1e36d76a186959feb7b5e8fcaa2fe98268e6c2f271aad8d47e8c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/contango.json.gz",
+"bytes": 62996,
+"sha256": "4e6d0e98d6ce7218fe59ae9039d42dee84db53fa6c2ed43ca9dfec3207a6a1e4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/convex-finance.json.gz",
+"bytes": 361519,
+"sha256": "a1698cfc0fd4c715111e12cbb9c9bbe7fdc0d37c3b16384db9d4a0a5bcedc34f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/core-bridge.json.gz",
+"bytes": 1515707,
+"sha256": "3fd5fdb1dabbfd59cc3ab6cae86db75d1de774aacd14c5ab3bca72a55774f2c9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cowswap.json.gz",
+"bytes": 135849,
+"sha256": "132aa9c7109270beb84c4310fc0976d665e832fac90b2b3829f8ab7af819abb3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/credbull.json.gz",
+"bytes": 72440,
+"sha256": "308bd310ad502aec187504eee8f719ccb00588d61c340d8fe6edf794fdf0f592"
+},
+{
+"path": "unlocks/2026-12-23/protocols/curve-finance.json.gz",
+"bytes": 198118,
+"sha256": "df0d6d4735f7454f237b8ffa4db98b748c11c3f7dccf004ca1a46759493367fa"
+},
+{
+"path": "unlocks/2026-12-23/protocols/cyberconnect.json.gz",
+"bytes": 79292,
+"sha256": "8b2599b817fe23006501567f7d242a4c6c324e41874e36c608248b01adb4aa7e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/data-network.json.gz",
+"bytes": 90057,
+"sha256": "5ffa0b611a4e0b7dd42f0c4ccbf6409af1135305b1c882a1549c68a5d6e89a4f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/debridge.json.gz",
+"bytes": 36379,
+"sha256": "ba486fbd24537b563b53a4d90e3dc9be2227a42baf558aa3810729d3cb73db53"
+},
+{
+"path": "unlocks/2026-12-23/protocols/deepbook.json.gz",
+"bytes": 127057,
+"sha256": "7b70487d2fe5b4d76f0c5672de950067a0b011c0417133816088541363e52560"
+},
+{
+"path": "unlocks/2026-12-23/protocols/delysium.json.gz",
+"bytes": 42483,
+"sha256": "6d709d88c6cf230c291d7b7482d71a9a90a5d7b78fb89b06d2c85a744a8087ef"
+},
+{
+"path": "unlocks/2026-12-23/protocols/desk.json.gz",
+"bytes": 105074,
+"sha256": "f3169bd9e974b40b68091927b694e443e69f4ffd4b24b6ddd060f8c5e6fcc962"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dfx-finance.json.gz",
+"bytes": 216732,
+"sha256": "e1f2e0908f86e9f0394799a082eb6218f75d7983559ea9a5ba315317f7155757"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dinero.json.gz",
+"bytes": 123276,
+"sha256": "c2253ff30ce5db9e6cb566c01b1c3b8a539544550128c783fe836b3b46ca900b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dodo.json.gz",
+"bytes": 51065,
+"sha256": "75e746c8661c79404dcdfae02cc7f2f207a19dc5b9609f8b21b2fc1ef24bde47"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dogecoin.json.gz",
+"bytes": 224467,
+"sha256": "2ed05a46097965b278a2a0f69f4f8f22aba333bd37cb10742ded537e944af2f5"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dolomite.json.gz",
+"bytes": 96548,
+"sha256": "0233be94898b4d5549ba87528fafee3dd526fa8a5cb7677a2ee92346cb261c2d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/doublezero.json.gz",
+"bytes": 120640,
+"sha256": "382afaa900f072ddfe91daf0735cd25f5dd5ec61c2f1b3d15b7cc0d391f76a4b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/drift.json.gz",
+"bytes": 86562,
+"sha256": "5b856dcbf86066378e9e0998650435752349938fdbabe0be2cfff675ccd218fe"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dydx.json.gz",
+"bytes": 160149,
+"sha256": "c59a36cfcef810fc24a8fc7abeea523273de820dae2fdfa3c74bb9b16a4b369a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/dymension.json.gz",
+"bytes": 58817,
+"sha256": "8c5e4f721bb931c4985e3362e63eefe2ab458662633c9c352ce53c56e54c1081"
+},
+{
+"path": "unlocks/2026-12-23/protocols/echelon-prime.json.gz",
+"bytes": 45467,
+"sha256": "1dc83122cc2178d4630a7b374654e7e7e2044e513add95f7b288fa1497a1df64"
+},
+{
+"path": "unlocks/2026-12-23/protocols/edgex.json.gz",
+"bytes": 47823,
+"sha256": "1e010f12a525f5db0b7aaa2d11fd8d9f45d7838e2c480a624fa1cb927a4beecd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/eigencloud.json.gz",
+"bytes": 49838,
+"sha256": "56d8ee0a6c37d9efbb5311141187dab1f50cc2b40f9afa9cccfbc3bc16d1bd47"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ens.json.gz",
+"bytes": 65904,
+"sha256": "3118ac06737cc37785e2086b85f4572e78a4f428f6a08cd759578c42fbc158bb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/equilibre.json.gz",
+"bytes": 105510,
+"sha256": "7eeef889df73a5cb9045ddb0e5a9700c05712106b0ef3a0d7ea5e5ab0e824f9b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ethena.json.gz",
+"bytes": 48614,
+"sha256": "0a4bf84b1fcf385a557f2ab3a6bed6ae3b9a87d9bb216362f9348c0088310a54"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ether.fi.json.gz",
+"bytes": 48594,
+"sha256": "790894b194c1180fdcb97e164bcd8ccffc1cf36db4b613f61f300a5a1e0202d6"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ethereum.json.gz",
+"bytes": 256057,
+"sha256": "35766c6fe2ca34b3fb0f39de4f663fc1c88d683c36283277e4ae88dd123e7be3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/etherex.json.gz",
+"bytes": 36032,
+"sha256": "34a551eb19662d27ceb5cc30ce9dc52c12a0d1845641147392503e33649ce6f8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/euler.json.gz",
+"bytes": 111536,
+"sha256": "eb80b5222409f628c49ee91c891b894a701cd2129e5bfc168b400f55096d5434"
+},
+{
+"path": "unlocks/2026-12-23/protocols/exactly.json.gz",
+"bytes": 133334,
+"sha256": "3d28b63070e0c2cb0c603da098906dada2ceacdd7c0b6dc0279688385637b531"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fake-world-assets.json.gz",
+"bytes": 7549,
+"sha256": "938166bb6f804667eb1e8d888c1d8fc4a198196c6765a1e66e4c8a4c5c3afa34"
+},
+{
+"path": "unlocks/2026-12-23/protocols/falcon-finance.json.gz",
+"bytes": 54800,
+"sha256": "cab8e96c419af3a0f811516819c80ea671f4c165ac519cd870cead059ef19575"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fantom.json.gz",
+"bytes": 232271,
+"sha256": "e05af5eac4968d314a5bacc4d7440cec778011938266d731da6d8848f64f382a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fast-token.json.gz",
+"bytes": 41579,
+"sha256": "969fd37d03bb2cc57073916917de79e1d33d3fd3d4db6ba128493790c478d666"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fei-protocol.json.gz",
+"bytes": 84915,
+"sha256": "ac7baa02479e699e43e926861aa0a822666c86b73d1261bf0de8bcef402be77f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/filecoin.json.gz",
+"bytes": 845287,
+"sha256": "8502241691548db3e393dce9dcfc4a4532c1c5a4bc07dfe1d313b9eb1a10694d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/flare.json.gz",
+"bytes": 207439,
+"sha256": "a861ca0cc0072e2d9e3f599ea62f239a086bacdaed945538ec617b8d8e7388df"
+},
+{
+"path": "unlocks/2026-12-23/protocols/flashstake.json.gz",
+"bytes": 37973,
+"sha256": "6ce7639585ecdc0198fb4534cb07fe36f2f34ff7a8f109b258e1b7de705080a4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/flowr.json.gz",
+"bytes": 2119,
+"sha256": "ec61660389cc43ad5124bc04df9f9d0a2bb7c076096b8d6938fa1211c140ee1e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/flowswap.json.gz",
+"bytes": 154805,
+"sha256": "ae341bd6d75527eb9eb32d4c7321a18ff5884c3dfff14757d214dcc77974a9ca"
+},
+{
+"path": "unlocks/2026-12-23/protocols/flowx-finance.json.gz",
+"bytes": 89776,
+"sha256": "ed5cfb117a65f71db579c4d3e032533826ea249e3e6faf5a11ca1912430e73a8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fluid.json.gz",
+"bytes": 162686,
+"sha256": "f2df0ba68518bf7d9b3f3b67859c8bb66e9b7a53510d3259eeefb1ea7c9705b0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/forta.json.gz",
+"bytes": 113427,
+"sha256": "a99e20f09c2f78e59866e09dce6dfd5b6a4c6077f5a78489e0e23b49b2e93ae4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/frax-finance.json.gz",
+"bytes": 84141,
+"sha256": "337a824326b7533193b26af4432c5767b570309f35bac1244516502ffd965919"
+},
+{
+"path": "unlocks/2026-12-23/protocols/fx-protocol.json.gz",
+"bytes": 124730,
+"sha256": "4960643a9e15f66f6f907a320b5eb7aa9d2ab3dcc4ab93bd6131b76cd909bba9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gaib.json.gz",
+"bytes": 106504,
+"sha256": "7b10632d72064feaf7f2e122bb65d5da967b30d2a7c87224b9289b921744fd33"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gearbox.json.gz",
+"bytes": 61694,
+"sha256": "0432e57eab389249bd2bc304497cbab3c43b6425d00fa264f9ea2187c1bb0093"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gensyn.json.gz",
+"bytes": 54925,
+"sha256": "919d13a902bbfb409665e6e5d15bbca94a6d0f5323963bfdf049b5c04aaea507"
+},
+{
+"path": "unlocks/2026-12-23/protocols/geodnet.json.gz",
+"bytes": 195518,
+"sha256": "65777b1e665ed539bac45b87bcf8ec19bfbe78591886d28a89d8853d4b1453f1"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gmx.json.gz",
+"bytes": 197035,
+"sha256": "4d916a5be6cefeb1ed6e9063e9be9b40a39cd66e47a5decaae9d6f2c80179e0e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gnd-protocol.json.gz",
+"bytes": 63051,
+"sha256": "7026a679cb8b148c846ca8bfd9180bbfab4a31ea37ba983ab27f799efa9d9d74"
+},
+{
+"path": "unlocks/2026-12-23/protocols/godl-protocol.json.gz",
+"bytes": 11009,
+"sha256": "b10e0331cda858d2d888e0c61a76f37445d3b365a59cad383d9acdb605ba2982"
+},
+{
+"path": "unlocks/2026-12-23/protocols/goldfinch.json.gz",
+"bytes": 141856,
+"sha256": "b9aadcebca23c92aa7d3502368f90618778ec2e74ae216f8843fd1d9934ba482"
+},
+{
+"path": "unlocks/2026-12-23/protocols/golem-network.json.gz",
+"bytes": 41685,
+"sha256": "4106668ea8cdebb6164eb8a5bb99a989fe9381632897f4cd76cddc1a733e1e79"
+},
+{
+"path": "unlocks/2026-12-23/protocols/grass.json.gz",
+"bytes": 33669,
+"sha256": "14b21d4e370f419fcaa8fdb860c061ab538f0e5010e04587108fe8472a84b871"
+},
+{
+"path": "unlocks/2026-12-23/protocols/grvt.json.gz",
+"bytes": 36341,
+"sha256": "8ceb549bfe847853a92b74f119fadb5fcec0ec1c6ef5aa8380fed33316d2b5c7"
+},
+{
+"path": "unlocks/2026-12-23/protocols/gunz.json.gz",
+"bytes": 76634,
+"sha256": "51c6b3aa3573da2636e485bb274994217575344500b03a910d0005012c407a66"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hashflow.json.gz",
+"bytes": 46320,
+"sha256": "cbb34e415fc78136b0e05c32415f67cf89442587b73ebde8d57511f61ef8d3a8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hedera.json.gz",
+"bytes": 45345,
+"sha256": "52273bfba36ab3b6138504d589be70cfec766b76eab7dd2e96fa437418bed340"
+},
+{
+"path": "unlocks/2026-12-23/protocols/helium-network.json.gz",
+"bytes": 1048627,
+"sha256": "c186a4697872786ac9e73e16b28f05044901ae7b285eccd653cf4cd05daf6a1b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/heyelsa.json.gz",
+"bytes": 80646,
+"sha256": "bd0cc770e2a4ea014909cc80a11a94c815a9e83e539009636634ee2927db10c0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/holdstation.json.gz",
+"bytes": 103344,
+"sha256": "730b0c23a08bc7e76aa773f7138a9ce48cc8a98c0ee7810e8f236a95e9321b84"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hop-protocol.json.gz",
+"bytes": 57302,
+"sha256": "affcb404bc00e1ffac5925d9af2b09fd0341a621893000d0a664f72c5269e8a9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/humanity.json.gz",
+"bytes": 58366,
+"sha256": "1e4170c4e39ffe8acfbaa4ab67d9e709342b2c5b80796d8e77da3a8e945d412a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/humidifi.json.gz",
+"bytes": 13516,
+"sha256": "76ad270c091a845848ab05bdf10d5068fd2510ab8b0cbc220550cd2ae9f61f57"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hybra.json.gz",
+"bytes": 33383,
+"sha256": "4754bd33a83365b041d6a6cee120ba8df2d46cadb050b39b3202eb36b1f2fd9b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hyperliquid.json.gz",
+"bytes": 38453,
+"sha256": "3795ce1a2e961b02e866fbd3e2caded79ca158dd3a5732e441e4fbbdf3730fb7"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hyperswap.json.gz",
+"bytes": 29192,
+"sha256": "beb4229fd97be562fb178b34b327ff0dae931a13f71652f61ce2693689de154a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hypha.json.gz",
+"bytes": 49449,
+"sha256": "3c81660fb126f35c8a8d2b2c8f09195b377ae9731f3d57a35ea78fa1c3c0f2d8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/hyphen.json.gz",
+"bytes": 115909,
+"sha256": "566214e1c5f06f07a4e76f8b59283d43a3c32c09aa43633bb001d613958b50d8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ignore-fud.json.gz",
+"bytes": 940,
+"sha256": "e781c08d476cb51c78bcde68295a0e248ac3b169b048d9912b3726a617952d40"
+},
+{
+"path": "unlocks/2026-12-23/protocols/immutablex.json.gz",
+"bytes": 62433,
+"sha256": "e195cfe7553256a65046d6dca655141e7ae77109fc2280c09865262845a0fa96"
+},
+{
+"path": "unlocks/2026-12-23/protocols/infrared-finance.json.gz",
+"bytes": 74877,
+"sha256": "1e1d31de3d454d1af331b75d25e9acb5a71e4804926797839c807aeee8405ee3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/initia.json.gz",
+"bytes": 415360,
+"sha256": "6b54691db42f13609a9b266b11c1b848f53e8753c69cfcf95690e543b9e0a072"
+},
+{
+"path": "unlocks/2026-12-23/protocols/injective-orderbook.json.gz",
+"bytes": 38685,
+"sha256": "4996773f61d276b50dd4fdc95e5c84d601441180e0233434ae76b28ded0763f1"
+},
+{
+"path": "unlocks/2026-12-23/protocols/internet-computer.json.gz",
+"bytes": 150826,
+"sha256": "224d9b132db702cac7220d24fc8e4d130feea61ae7e8f47f9fb98323ca5a04bf"
+},
+{
+"path": "unlocks/2026-12-23/protocols/iota.json.gz",
+"bytes": 87367,
+"sha256": "18bdc4e530b20e7bbb91184fdfb8a452ebb1874c3eb19e2433f86155efa964bd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ipor-protocol.json.gz",
+"bytes": 107366,
+"sha256": "afc6bd0b26c051bc7608854c033f862977cf612ea6474d9f916bd74b005e6069"
+},
+{
+"path": "unlocks/2026-12-23/protocols/jito.json.gz",
+"bytes": 63412,
+"sha256": "55ba2c4ab6af6f91687724fac38fdef854f27fabb6eb2d723de0746766ff9edb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/jones-dao.json.gz",
+"bytes": 41874,
+"sha256": "7e11693c23d42e92348c508653c46798dcff302ee3737b46a87646d7c6aac3e6"
+},
+{
+"path": "unlocks/2026-12-23/protocols/jpegd.json.gz",
+"bytes": 37781,
+"sha256": "ace71ee70f309eb01225d3cb725e130ce8f42d346100811b50029edb835cc7a0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/jupiter.json.gz",
+"bytes": 30259,
+"sha256": "efaa4b5744dba69050a4c1c37bb943e82737d560693ca018d310efad9663258e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/justlend.json.gz",
+"bytes": 119548,
+"sha256": "f1afff11aa4ec006d5f4bedeede02d78d0e74556b40b5ccef80843c882dbc5c2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kaito.json.gz",
+"bytes": 55272,
+"sha256": "51fd781b07bd0677c179f2a048911abd72538ccf61c1498bac81079ecf3eb779"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kamino.json.gz",
+"bytes": 65840,
+"sha256": "a1fb39dc140fdaf550ca60278bbbc2f24c8d3bf82fd567922a4d748000a7f74b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/katana.json.gz",
+"bytes": 46976,
+"sha256": "6c6b509518c81657faff392ac1a0f0c8e548c4ef4a4b3c7a58ac97e8569e2864"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kinetiq.json.gz",
+"bytes": 25771,
+"sha256": "8745d081b5d44d209d483d00631245ec11ea9a8a9736386eeb6bf78900939fcb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kodiak.json.gz",
+"bytes": 84271,
+"sha256": "42536468514ca57a1b88f5f62a3e05cb1b05a5f2b39232a5734f18bc4ba8f3ee"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kwenta.json.gz",
+"bytes": 86733,
+"sha256": "0bff8741da1cac0b63e6b10dbb802d4b0614040fb8d1065eb34a5980637bdd95"
+},
+{
+"path": "unlocks/2026-12-23/protocols/kyan.json.gz",
+"bytes": 189751,
+"sha256": "f9203f9a05a743ec5ba940373e9864d475e06ca03fd4b20b6096268269b91e9d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/land-bid.json.gz",
+"bytes": 3187,
+"sha256": "d5f16063e5fee45fde2b5ce5ef62e90d18a5a27bcdf261151fb47569dbad46ff"
+},
+{
+"path": "unlocks/2026-12-23/protocols/layer3.json.gz",
+"bytes": 62761,
+"sha256": "4c2cd2c798999f19247476d6f64e84b6558aa67a94820f87ae34c3d65d2dcc86"
+},
+{
+"path": "unlocks/2026-12-23/protocols/layerbank.json.gz",
+"bytes": 126820,
+"sha256": "c9ccbaf1ddb2f71b5d5cd3784498b426a461cc7864d8d55a460516a67ffaea46"
+},
+{
+"path": "unlocks/2026-12-23/protocols/layerzero.json.gz",
+"bytes": 21629,
+"sha256": "55a08295c98c2b093597e1514b5b1292f2966fe5c7b236a2e3e363b94329df29"
+},
+{
+"path": "unlocks/2026-12-23/protocols/legacy-network.json.gz",
+"bytes": 187544,
+"sha256": "f2a0eafad47c32fda643deb1c78cca346da06db9ccc9ec8587820641e673fa2f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/level-finance.json.gz",
+"bytes": 121882,
+"sha256": "b488cef8313b0739ab0b1e3e7b417194d6f180e8875f601f9a54dbd79b94cf12"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lfj.json.gz",
+"bytes": 108598,
+"sha256": "9cbc0c8d0c0730aa87fd47aa6709cd694eb178c489c77ff5a7f26541be2f0bfc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lido.json.gz",
+"bytes": 74690,
+"sha256": "fea46ca19083970bcb4f6a05e0612e6e568b037c8cb0e6bc73856882d1459c60"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lighter.json.gz",
+"bytes": 50687,
+"sha256": "a8e4a43d886fe815a4f3b3aaef3293039f57adb3fba50cd2def280ef3b45f3bf"
+},
+{
+"path": "unlocks/2026-12-23/protocols/limitless-exchange.json.gz",
+"bytes": 50511,
+"sha256": "44afd497b2398f654bcd6208451d33bb9870222b84c4ff46bd0266905f574a26"
+},
+{
+"path": "unlocks/2026-12-23/protocols/liquity.json.gz",
+"bytes": 218326,
+"sha256": "fe70063b737913d7a89d2a07bca7f851e64ad6fc8ebfe6c5596c971c266d7139"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lista-dao.json.gz",
+"bytes": 307281,
+"sha256": "54eabb460063da87da9c95ab462a8440cf3432f0e46e6d7c9ee36a3e1a5cd796"
+},
+{
+"path": "unlocks/2026-12-23/protocols/litecoin.json.gz",
+"bytes": 160584,
+"sha256": "d56e17da262d6ca188ef2a1f419d0f2628e70b307d10fcf7bf024060689d177e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lombard.json.gz",
+"bytes": 86342,
+"sha256": "06fe10900745de1e74ba6bbf29233d8f8820bdc31be72fc61e73249deed57164"
+},
+{
+"path": "unlocks/2026-12-23/protocols/looksrare.json.gz",
+"bytes": 84244,
+"sha256": "2dae70c51df01f3bbebb4ed7533818bbe8d73c449588ed8ade545a0c17edc8cc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/lybra-finance.json.gz",
+"bytes": 82340,
+"sha256": "9b0bb2670db415277e20daf5436f5c2e98c23b2a59ebd3803fed06f371ed22a4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/magic-eden.json.gz",
+"bytes": 30528,
+"sha256": "42dbec7718610d983cfd6a21ae0735b0109490d3d53e0cb7d46d6ab15224fdc4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/magpie-ecosystem.json.gz",
+"bytes": 102164,
+"sha256": "12831bb875ec99fc45fc5e0388ec72a7a1c454d762b261e864c9337a5726cd8b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/maha.xyz.json.gz",
+"bytes": 199055,
+"sha256": "b71d8bbf321009fa8600ea6de650132d3cb18158988dc4ff64b64e4aa125a38e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/maia-dao-ecosystem.json.gz",
+"bytes": 69877,
+"sha256": "de2b187b7f1e369a7ffc91df49877b90db7e2f1009707c432b2dda3c55e33b65"
+},
+{
+"path": "unlocks/2026-12-23/protocols/manta-pacific.json.gz",
+"bytes": 207696,
+"sha256": "416429dc5e534b79e7c9f4fe61cb3f9e552009ca64921e41b8e1c9b60b607cae"
+},
+{
+"path": "unlocks/2026-12-23/protocols/mantle-bridge.json.gz",
+"bytes": 12077,
+"sha256": "fa138e494038d920eef479161c673533af93ab8a02cc38ce1cfeee3df784a0c3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/mantra-dao.json.gz",
+"bytes": 112949,
+"sha256": "3bf79d50a27c93289691587a8c6dfb7df28b2fbedbd7429b9dff2a8ff8aa88e4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/maple-finance.json.gz",
+"bytes": 26831,
+"sha256": "ce66bd13bb9b2fd7ec55c0e1897334a4e4b1b753bb09cd2929dbca489515d83d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/maverick-protocol.json.gz",
+"bytes": 126552,
+"sha256": "59d24b80383df25cd0d9a304b7f18946a575b4c7db95c9ab285af035baced2dd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/megaeth-bridge.json.gz",
+"bytes": 87451,
+"sha256": "c097e5307764f7709c1c81e3c2705bf22ea088641edb3033001f855f50f6d6b9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/melania-meme.json.gz",
+"bytes": 8991,
+"sha256": "07f5b44179416f40ff1819308706cbf8890edd63e0f0640d91056cc6051b0671"
+},
+{
+"path": "unlocks/2026-12-23/protocols/memecoin.json.gz",
+"bytes": 75264,
+"sha256": "71cda2620b1cd5c406455792a6dd343d1c147cc3ebd8fb759f63ad2653dd1230"
+},
+{
+"path": "unlocks/2026-12-23/protocols/memecore.json.gz",
+"bytes": 58560,
+"sha256": "00551f798a9b9b532ece45b8e3884f318f091e2283b041cb368865723b26b7d9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/mercury.json.gz",
+"bytes": 1121,
+"sha256": "3f65a16a58a2c10690745785def38a948e4d3441ed4489d91585d42486d2be65"
+},
+{
+"path": "unlocks/2026-12-23/protocols/meridian.json.gz",
+"bytes": 64811,
+"sha256": "25d7785668d7446805156d23610efe9703a3b8ccb2174c071b0bd7f215c37728"
+},
+{
+"path": "unlocks/2026-12-23/protocols/merit-circle.json.gz",
+"bytes": 120529,
+"sha256": "539045230ad00da89f7e8e21853e135a279520000eb6f9cc7d643ffa093d805a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/metars-go.json.gz",
+"bytes": 67716,
+"sha256": "a78e56b512fae3bd67f5de7fc4b52fd00f9aaea84fd887aca1f4aeb42d747032"
+},
+{
+"path": "unlocks/2026-12-23/protocols/meteora.json.gz",
+"bytes": 122844,
+"sha256": "3c8f6d048d03a8ab4295ae1769ff0ceafb33d61cd9d0da3c169987c70af6dbc7"
+},
+{
+"path": "unlocks/2026-12-23/protocols/metis.json.gz",
+"bytes": 264159,
+"sha256": "eedf9312702d866736863ab0ae848f0b4411f3525a36b070aa9cb5754aef7dc4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/moca-network.json.gz",
+"bytes": 131495,
+"sha256": "cfacef86839920f300811fbdd788a0683a77d7fee77bfe2eff92cbc51fbc14a2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/mode-bridge.json.gz",
+"bytes": 61936,
+"sha256": "889f97bc428e79ac22dba3729af1b42d1ef70bfa04c635b60cf1d68f21264a23"
+},
+{
+"path": "unlocks/2026-12-23/protocols/monad.json.gz",
+"bytes": 98328,
+"sha256": "4a9635448016ef16f154bb461d8a191ff4ac63902ea5bd7faf8f49251d4e5607"
+},
+{
+"path": "unlocks/2026-12-23/protocols/moonbeam.json.gz",
+"bytes": 352489,
+"sha256": "0b65cf849e0eee824f96deedddd48f502a89dd47b6b238b583661620b65327e8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/moonwell.json.gz",
+"bytes": 95093,
+"sha256": "f1c824cefea4e66dda71660bdd8cf072b9d5b7d277053229d69eb4374c102018"
+},
+{
+"path": "unlocks/2026-12-23/protocols/morpheusai.json.gz",
+"bytes": 541431,
+"sha256": "77ca1f0ac1d5b8f502ed18599b5ea544f2cf97aa8ceb70856c1caa04ce03e30d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/morpho.json.gz",
+"bytes": 196524,
+"sha256": "42ed44516e65543f7ecfc22e9753303c1d043316667293ee1c33dfbdae2a8485"
+},
+{
+"path": "unlocks/2026-12-23/protocols/movement.json.gz",
+"bytes": 45529,
+"sha256": "84b8ff55e930e84f44b34b34af2859e82349f1fe1e5cc0f0caed96c43e08a90b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/murasaki.json.gz",
+"bytes": 91150,
+"sha256": "b17c272ac0b32946c66edeb09d7dbfef4746dd2101f3876f5db0fd7689a46600"
+},
+{
+"path": "unlocks/2026-12-23/protocols/myria.json.gz",
+"bytes": 185690,
+"sha256": "95f7ba1a6915ec26ba388f0f5428a5efdc668dbbcd8e2e53d8ca1912d3ac420c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/myshell.json.gz",
+"bytes": 163402,
+"sha256": "4fb3fd9a755835877bccd1a19856aa52032dc7c2dfd8d648b5f8c531c6834738"
+},
+{
+"path": "unlocks/2026-12-23/protocols/navi-protocol.json.gz",
+"bytes": 86215,
+"sha256": "121eb5cdfa8a9a87c0dbb64a22e8afec2320e15aed8203834970299bb2aa45ab"
+},
+{
+"path": "unlocks/2026-12-23/protocols/near-protocol.json.gz",
+"bytes": 269751,
+"sha256": "f1ac8290cf1ca9ca39865b464c50e1d1c0869078f3a8cecef8a792dc4097c72a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/nest.json.gz",
+"bytes": 12721,
+"sha256": "a74436cd1fb772ddeb259c13568a450de6439df58603da712330d1899e36624d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/neverland.json.gz",
+"bytes": 78312,
+"sha256": "45964450831bebe7603281d66a43a3f078b328e65f0ace94baba5103090e01d4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/numbers-protocol.json.gz",
+"bytes": 66485,
+"sha256": "d4214793514b1131a5b3566f7739dc63302a9844197fb021298d579672a19d60"
+},
+{
+"path": "unlocks/2026-12-23/protocols/o1.exchange.json.gz",
+"bytes": 53727,
+"sha256": "598d58e8e80e0bc78b6d959400c314fe9d230fa792dfae25083b8bde4a03191b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/oasys.json.gz",
+"bytes": 138569,
+"sha256": "e7316278fb8e7d62bc5b24e0a7b2daa7f992b8a6573719edb7f3a156a6985f16"
+},
+{
+"path": "unlocks/2026-12-23/protocols/official-trump.json.gz",
+"bytes": 101104,
+"sha256": "af2270e1fd3543a3c6d7f62e713372fd4248205975b0bd6722710aa3598ea185"
+},
+{
+"path": "unlocks/2026-12-23/protocols/omni-network.json.gz",
+"bytes": 30715,
+"sha256": "0e1ba68baac0cc439bf6691ba7a1ed7282f4e90247589da3bbda93eb1c94502e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/onchain-trade.json.gz",
+"bytes": 88541,
+"sha256": "2427371a382726b44dce1e55d2fd9b645d575dbe550fbe9c7073f5ffa18a0c38"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ondo-finance.json.gz",
+"bytes": 39405,
+"sha256": "103014eb88b799faecd309515adb88323924292675c6bd727e7abbd6117dddf9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/opinion.json.gz",
+"bytes": 38602,
+"sha256": "2abf6f2ed1ebabceb567490bfa9318b02814d41d7f8d96d4a6052b6587ca1436"
+},
+{
+"path": "unlocks/2026-12-23/protocols/optimism-foundation.json.gz",
+"bytes": 96783,
+"sha256": "4bbae132c74f3060a72e4e3f52e662e161a08617cbbbce46429aefe1a84f01f8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/orca.json.gz",
+"bytes": 196120,
+"sha256": "edd97f9d93bfbc5a66e91607dd18f7fc298f9194bb3640cfe593ec75a28b958a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/orderly.json.gz",
+"bytes": 146550,
+"sha256": "b1e1913d46bdbcdfcb862190cb22ec769e9c95515736c17538820a18a6e7b1ab"
+},
+{
+"path": "unlocks/2026-12-23/protocols/osmosis-dex.json.gz",
+"bytes": 768906,
+"sha256": "6c97934037370a854921c7bf86c182bcc8cb7f2fb5578f3d29d92da62f6d72b7"
+},
+{
+"path": "unlocks/2026-12-23/protocols/overnight.json.gz",
+"bytes": 47589,
+"sha256": "d64e89091bbd3adcfeeb2608f498e52542429e1450cd3e98b00cf8d792b332fe"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pareto.json.gz",
+"bytes": 97529,
+"sha256": "f50b2a09bc696be7ea8093844599d804656b19cc3f43d61c27c2e75f954d9957"
+},
+{
+"path": "unlocks/2026-12-23/protocols/peaq.json.gz",
+"bytes": 430724,
+"sha256": "88928dab8b123625fcbfd490659547089f2f38e8fde9e83fdb498f254ea541ca"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pearl.json.gz",
+"bytes": 43681,
+"sha256": "312aea8019fd0b77dbb0a7bbe46b850a108b5e60cdbdb6c65fc1a187877d3c42"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pendle.json.gz",
+"bytes": 263777,
+"sha256": "b0cccc8c0f0e2e969cb8e71a8e4886e4c6a245387ae7c97ce8f53a9a1e71b334"
+},
+{
+"path": "unlocks/2026-12-23/protocols/perpetual-protocol.json.gz",
+"bytes": 39674,
+"sha256": "f58b951f948c29ec37914df6cf771e97ce5ffa9fa1ad7ad1f7fee19f7e6cc8c8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pharaoh-legacy.json.gz",
+"bytes": 40812,
+"sha256": "f118722170759d2214354dcf47438cc09de7e676c20e2ffb70eae3a804fafa10"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pharos.json.gz",
+"bytes": 155197,
+"sha256": "5464d3edf63104834c4c64844463cb0feedce7a293ac7292a4c75bd72a3cc7ce"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pheasant-network.json.gz",
+"bytes": 52093,
+"sha256": "51fa1a53340765ee95a1d83b6b8ea23eed8a1d5e3a0e34c45e2bacf3db7aea7c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pike.json.gz",
+"bytes": 1121,
+"sha256": "9835b3cb245c5359e97e004408f5d4238704a9df1eef324d67f2ef5685f64f26"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pinksale.json.gz",
+"bytes": 143729,
+"sha256": "b72032e622d5288d45770458a3ac1f72473e4490c03ac448947d94876e852523"
+},
+{
+"path": "unlocks/2026-12-23/protocols/plasma.json.gz",
+"bytes": 23444,
+"sha256": "572d66ecbd18718d9fb3728fc4920cd4b7909b63c9d5a9785216a95b19a5b7cb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/plexus.json.gz",
+"bytes": 183132,
+"sha256": "6df94a9c7f07731d4d33ccec205a263036347223ee1d8d797d12c10880ed4afb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/plume-mainnet.json.gz",
+"bytes": 67649,
+"sha256": "295b30cc1a0a5e9ec07ea9ad25c40a56fabb591d095e02fddbd64d860366e1b0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/polkadot-treasury.json.gz",
+"bytes": 290964,
+"sha256": "f891cbca5dd4307d0fd81c15a35e47fa3536e28f013647ef901f170e964ec7a2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/polygon-bridge.json.gz",
+"bytes": 176668,
+"sha256": "45a1a81b7eb922a15da985d14d34096d2e6ca2a97953f34d71a995ef8044c2c5"
+},
+{
+"path": "unlocks/2026-12-23/protocols/polyhedra-network.json.gz",
+"bytes": 154671,
+"sha256": "bf8a609e1db306e1f1c40d48e8e9395c149068be46aa49a14b70ae508b73b150"
+},
+{
+"path": "unlocks/2026-12-23/protocols/portal.json.gz",
+"bytes": 72998,
+"sha256": "d0add4f8080b0d53588e4219bc1dcd7e651c64fcb699f75dba5d6c7c26bb60e9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/predict-fun.json.gz",
+"bytes": 45442,
+"sha256": "fd4bc2125392914707090df204e23e42b078ef8b7bfdc1513fe9e10a9210c1f2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/prisma-finance.json.gz",
+"bytes": 70019,
+"sha256": "0d80481f9c719512d4821952c01daed24617ca355bed13bead742b7bc7d770e2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pudgy-penguins.json.gz",
+"bytes": 88207,
+"sha256": "edde598d05e6fbc50e61063f0b84ee54efd8d02d9d67676b16cd1e00677b31b0"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pump.json.gz",
+"bytes": 48671,
+"sha256": "2f75de8c267675d6424b9e2823c5df441096b2f19a76a5b7bcdc794a7c4f0903"
+},
+{
+"path": "unlocks/2026-12-23/protocols/pyth.json.gz",
+"bytes": 28345,
+"sha256": "e49e274f904cd0eb52fe5880a7592a2ed2d68e34f72cdfa3483fbc1ed3c8c582"
+},
+{
+"path": "unlocks/2026-12-23/protocols/qidao.json.gz",
+"bytes": 53070,
+"sha256": "e1e83594e43b8649b78de5823a238394ca3770c60fe6e415cbd7dc885564ee97"
+},
+{
+"path": "unlocks/2026-12-23/protocols/quai-network.json.gz",
+"bytes": 136545,
+"sha256": "ecc88dd0f1801a17c49708b2aa30bfca78cd643bfec5392685a096e09525326f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/quantixai.json.gz",
+"bytes": 19604,
+"sha256": "1a0d88fb51be36bf7a5d145f30eb007c7d379d2bd10dad2936091569f62c0d6d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/quickswap.json.gz",
+"bytes": 103104,
+"sha256": "4778f2bc21779d4ccbf0efddbec0eef5e3c8cf76c463d72d023d484ccba2fb92"
+},
+{
+"path": "unlocks/2026-12-23/protocols/radiant.json.gz",
+"bytes": 134870,
+"sha256": "b452463ca0a66f6190c543dece376a69638e58111fe703bea9e1f7668d5a35de"
+},
+{
+"path": "unlocks/2026-12-23/protocols/rain.json.gz",
+"bytes": 46835,
+"sha256": "dc6965b5a22e3f9b4a228fd5fb6b1b7c9eb237f1c6d6a3bd6e5405df14232277"
+},
+{
+"path": "unlocks/2026-12-23/protocols/rainbow.json.gz",
+"bytes": 34376,
+"sha256": "4fc9f1ae60cfea4cac4ed7d45d0da4a11731dc63891fcffa66002f5f6a4e3776"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ramsesx.json.gz",
+"bytes": 30895,
+"sha256": "730bc1c5ea464418502391ff313624b5493c0b850ba9077741eeb6d6ab78d3bc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/rarible.json.gz",
+"bytes": 34383,
+"sha256": "0335f9c497d4a9a93a872b7755fe088cbbf360b9c4fcdc240db7e45e77654398"
+},
+{
+"path": "unlocks/2026-12-23/protocols/raydium.json.gz",
+"bytes": 62747,
+"sha256": "ec23024cdbe1febf6ce5c07fa2c0a985443ab1df8e8e14034f2ea3c5f1d13e91"
+},
+{
+"path": "unlocks/2026-12-23/protocols/re.json.gz",
+"bytes": 24131,
+"sha256": "b89b262401b409529de49268e8918e9375561fffe45037df3690de9b9485d89b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/redbelly-network.json.gz",
+"bytes": 88640,
+"sha256": "65cbf5dd4dc305505a536c264f8d54d34302d83222e6cd33ff40f026182f3db1"
+},
+{
+"path": "unlocks/2026-12-23/protocols/redstone-finance.json.gz",
+"bytes": 76221,
+"sha256": "891e630d847e0566603559aa206b7178a866359a975fc1ae5883b486b14d2fa9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/renzo.json.gz",
+"bytes": 43692,
+"sha256": "35a4aa473e202b2b7b3abe9f1672d541757644ade8d862752f12c93fd1a94796"
+},
+{
+"path": "unlocks/2026-12-23/protocols/resolv.json.gz",
+"bytes": 43741,
+"sha256": "5865f282196f270d71a5d11feb241774d08ccf2ad1bc149f295c52142139c177"
+},
+{
+"path": "unlocks/2026-12-23/protocols/resupply.json.gz",
+"bytes": 205281,
+"sha256": "73e2cf8e76d69a5639c67fa615f705e433a25ff7d193e89e02a9f1cfe08678fa"
+},
+{
+"path": "unlocks/2026-12-23/protocols/rhea-finance.json.gz",
+"bytes": 57477,
+"sha256": "e656ee1ef418412a703477176b74664553609ed2b27e425c987568b18e128e36"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ribbon-finance.json.gz",
+"bytes": 77336,
+"sha256": "9501e3353a7fdf74d10af39a2bdf79d89ed485cc1ac56d9f4facd05d2a14fbdf"
+},
+{
+"path": "unlocks/2026-12-23/protocols/river.json.gz",
+"bytes": 145061,
+"sha256": "bc4fb2d90ee1c93308fd433ef7d3d5561b3599ce5cb8be9a655b906f1c44c1e9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/rocket-pool.json.gz",
+"bytes": 103354,
+"sha256": "09ab194a6cf02c46424146d928bb2355e442fcf160afe8c31e5fd7f4317a7a42"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ronin-bridge.json.gz",
+"bytes": 212040,
+"sha256": "2d41c46c76ac2980f042f20b09a9ac578d12a77f2313e17ee1e58df261c0da28"
+},
+{
+"path": "unlocks/2026-12-23/protocols/safe.json.gz",
+"bytes": 239260,
+"sha256": "5e758e5cce330a0fdec12728aabc8dcb9e6988ec741d9438d3b0c3979596af4f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/saga.json.gz",
+"bytes": 48091,
+"sha256": "ba9eb75a8386dc4ba5920d6a347aefed9533102b64b96721bfb24d2a6840e898"
+},
+{
+"path": "unlocks/2026-12-23/protocols/salty.io.json.gz",
+"bytes": 552277,
+"sha256": "9cc30d5c82a4e684402eecbf046e9b2bc88a13b7abb5ab10bd64491fda937853"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sanctum.json.gz",
+"bytes": 51861,
+"sha256": "e04e559c31c5c9c68501f1cf62a4f09a05cd9a150cefccb6c80553d5b6218784"
+},
+{
+"path": "unlocks/2026-12-23/protocols/saturn.json.gz",
+"bytes": 23421,
+"sha256": "ebb01d621385cdfe0b00a479c999d7aac7f8f75d3abf89dfb0d0a09ed3b73425"
+},
+{
+"path": "unlocks/2026-12-23/protocols/saucerswap.json.gz",
+"bytes": 242414,
+"sha256": "35ea52779fd9dfae949eabce111196a397fe5bfbc486009a52b763463967ca8c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/scallop.json.gz",
+"bytes": 188569,
+"sha256": "1030a12e24693bf9b4d5d3646d761c04fb95967654719b1f489ddbc84ba33518"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sei.json.gz",
+"bytes": 132184,
+"sha256": "c6e407e825022ca07d3429f210143f1a3b9eee5888e2316d75c5e4c9f8ee9f5f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/shadow-exchange.json.gz",
+"bytes": 58283,
+"sha256": "07b0761cb10f50bf6dd4b652ac9ac54d1fde66f61fd12d26cc0694a8923c0c01"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sign.json.gz",
+"bytes": 68380,
+"sha256": "c62f41a22c19f279bf75b8c963fb8e3f221ed774b58b1d0944eec0a982fe944f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/silo-finance.json.gz",
+"bytes": 125027,
+"sha256": "1a1cffd4ac4eaf8e3ba3bd111c193e8b81547d571e7ad43d96899254e2cc4b00"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sky.json.gz",
+"bytes": 49901,
+"sha256": "c6c3a6d4561628c25c773189e47c7817d5c2f2d057e4d2610478936cb03529b9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/slvr.json.gz",
+"bytes": 9505,
+"sha256": "ba8610a70816acb110b7b3086c630c995262224680581380d50d896c6eded17a"
+},
+{
+"path": "unlocks/2026-12-23/protocols/smardex-ecosystem.json.gz",
+"bytes": 96892,
+"sha256": "3fdacbd01903c4dfe930a1707203934929fdb573c2b6e0e4faa29d59ac2fc20e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/solana.json.gz",
+"bytes": 229320,
+"sha256": "c358ca7777d9c2f6c7e18132a7f233a7c0d3809edc409f3b1fcf668a269f0117"
+},
+{
+"path": "unlocks/2026-12-23/protocols/solayer.json.gz",
+"bytes": 64931,
+"sha256": "72eed1bc0b81098bc1fee2255631c04da80fa32d1f0664b828569908f8a3cc01"
+},
+{
+"path": "unlocks/2026-12-23/protocols/solstice.json.gz",
+"bytes": 62090,
+"sha256": "969a40cf5bf019af73a928e962f08b1aa80ece050cf5b70ae02b6123a212621c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/solv-protocol.json.gz",
+"bytes": 78154,
+"sha256": "fab9199fdf1d0c8f4eb1b2e56abd4f44758f0e829da03710800b9481c1026afe"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sonic.json.gz",
+"bytes": 248596,
+"sha256": "9fef07ab6f3cca73432de2a0fb336344b2d9ad69a8064bed95bf65a708a74797"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sophon-bridge.json.gz",
+"bytes": 130921,
+"sha256": "a574b80fbb13175e9ae12e86ff3787313de404f27136dd0ed64ee52467cca8b5"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sosovalue.json.gz",
+"bytes": 94740,
+"sha256": "95acfa4d3a6990f0e9fe9272a8c7d31015eefc3f097792d424eb0e9d0007579c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/spacefi.json.gz",
+"bytes": 173377,
+"sha256": "826a85133625d450f5fa7c1b1439a6d6bc3dfbd4e727aaae2d6f8b3c788dbedd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/spark.json.gz",
+"bytes": 39524,
+"sha256": "0bced31321b4635efd24e0dc7136104a85f68241b6a649f40050eafd6d56f339"
+},
+{
+"path": "unlocks/2026-12-23/protocols/spcx.json.gz",
+"bytes": 10964,
+"sha256": "695ba392021de8806679eedef3bf7c155cf27dd8764895a9bbc25f853fc26072"
+},
+{
+"path": "unlocks/2026-12-23/protocols/spectra.json.gz",
+"bytes": 110660,
+"sha256": "073b68a34dca1d6b734985f87ad5d14ca55c439276051318d691888c89b37c6f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stable.json.gz",
+"bytes": 30082,
+"sha256": "c5b3bc2a48f4ac2f7cdf57adb81ab2f3f0c3ae4ef10fdd55b7ec12cbf70eed9e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stader.json.gz",
+"bytes": 84870,
+"sha256": "dbe984c83cb274f1542ccee9227c437723bc7f86acbc1bc906b1d9d2217473e2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stakestone.json.gz",
+"bytes": 71939,
+"sha256": "e0bb4421349677669e0d1f2c22fd2662323daec95b34045f90622740aaf79202"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stakewise.json.gz",
+"bytes": 72533,
+"sha256": "5fb4710c4d565c15bbb37cfdf817602942e7734f92ee132e3566a44718a7d18b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stargate-finance.json.gz",
+"bytes": 272610,
+"sha256": "3dd436dc05f2ab10ee16e132262328044df636bdf2a8142fb46a847c44a40395"
+},
+{
+"path": "unlocks/2026-12-23/protocols/starknet-bridge.json.gz",
+"bytes": 125440,
+"sha256": "6f65c100a195893b1081444690e649abaf04316311d6732fb201abd660ae4276"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stella.json.gz",
+"bytes": 58070,
+"sha256": "b3c938051e0a2924810b6af42491ce44eff46f2a66395e00b083b5cc9e76b1c2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stepn.json.gz",
+"bytes": 89192,
+"sha256": "b370e302a7892469cd59f61106f8e11490a40f37d14cadc561ff45d7ac2d3b82"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stonx.json.gz",
+"bytes": 5120,
+"sha256": "ecf78a3b3285c08703015158b075098015944e38b73b1cb41dab3a830b1f7738"
+},
+{
+"path": "unlocks/2026-12-23/protocols/streamflow.json.gz",
+"bytes": 74932,
+"sha256": "9bb87cfba525c087a277eba05e60213214624d3bddf263d06ebb9af9d76410c3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/stryke.json.gz",
+"bytes": 49297,
+"sha256": "5902044f756279401064b87c04a162de3cc3e549b33c8f7195b79ab44c020ac2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sui-foundation.json.gz",
+"bytes": 95334,
+"sha256": "23782eb19a2952becd1b3713e3813f68402430c65172c72c3faf98dc8e197d25"
+},
+{
+"path": "unlocks/2026-12-23/protocols/suilend-protocol.json.gz",
+"bytes": 55538,
+"sha256": "44f3e5d93c2aaf887ff22261237d2cbb156f6afaab433495dce7c39cab277a44"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sun.json.gz",
+"bytes": 70288,
+"sha256": "2072a605a87cdb7e64568b960a5863733e765b87afa18eb7cfe264f2590da68c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/superfarm.json.gz",
+"bytes": 103616,
+"sha256": "3c4f8bb67b49d017f1cc71590ba89d307185d7ec2167ec712ffafafb9f30a3dc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/superrare.json.gz",
+"bytes": 29667,
+"sha256": "a84d8c26f23fb9383518e27dd12330b55eaad54283ca1b62783a628376615490"
+},
+{
+"path": "unlocks/2026-12-23/protocols/sushi.json.gz",
+"bytes": 115555,
+"sha256": "5f76428e8d35ccba2e02662c92b06b46088cc78fcfdcbf78e4eda72f62d19f83"
+},
+{
+"path": "unlocks/2026-12-23/protocols/swell.json.gz",
+"bytes": 85202,
+"sha256": "1ec7ed768b6730f3e513d48dcb8b11eeac37ed5b4a4a6cf05780aa88763c3f4d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/synfutures.json.gz",
+"bytes": 135782,
+"sha256": "971350b94a080dd8fbd6a72a0b72167f33a14aec6c7da880468ac21d77838577"
+},
+{
+"path": "unlocks/2026-12-23/protocols/synthetix.json.gz",
+"bytes": 154332,
+"sha256": "e1e482f98bf8fc358c13feba6eac89b91c643d6af50159c3abd347ed4e5d4773"
+},
+{
+"path": "unlocks/2026-12-23/protocols/synthswap.json.gz",
+"bytes": 94789,
+"sha256": "d469bc79622ba9a7a8985686ac5027dd08dae40db0fbdd15fbd45db090dc23ae"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tangible.json.gz",
+"bytes": 67159,
+"sha256": "fac21e8c64c0b520e7b090b047b9a28e722c5b6ac0d4f9e4e8dff67ae9d9b1a2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tectonic.json.gz",
+"bytes": 125831,
+"sha256": "6e91c0d2f930ca9bd6db802919d22095f16104e7db3c38c3e70af09ac585717b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tensor.json.gz",
+"bytes": 72987,
+"sha256": "ea1e6411b67b7422c760036970eb6f3b85626fe8a0cc8e11de16511c64b65351"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tezos.json.gz",
+"bytes": 160383,
+"sha256": "4b93fca0f36cbda9b90c53a9dad79f5ffbff3b8324d746f938c75b0454a97a3d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/thala.json.gz",
+"bytes": 252771,
+"sha256": "a5d647d452f8978b012ea80d7853079c5e79e1f9c34b2fc1a1702d9c60889534"
+},
+{
+"path": "unlocks/2026-12-23/protocols/the-graph.json.gz",
+"bytes": 326972,
+"sha256": "1aa32e791dfae473b09679e11c245c5cf98e7e5dc7809c27bc4022cf24609636"
+},
+{
+"path": "unlocks/2026-12-23/protocols/thena.json.gz",
+"bytes": 103356,
+"sha256": "d1b07911b2d64b9d4efc28902f04be23825c7197fbb312c8621b8247a2663fc2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/thorchain-dex.json.gz",
+"bytes": 132087,
+"sha256": "bcc160c33fdf4150e64a1d38778a6cccaf766839266d00024d61f59e61010a99"
+},
+{
+"path": "unlocks/2026-12-23/protocols/thorswap.json.gz",
+"bytes": 97468,
+"sha256": "929be29a4264af7e91bb627d4a566b1b8bf7a8a81bcfa143be0dd7e1c4dc3990"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tokenlon.json.gz",
+"bytes": 146520,
+"sha256": "75f19c4c7813625ee0a4160292793a7703e4cf299a1e43c8df683f3af41ef86e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/ton.json.gz",
+"bytes": 83975,
+"sha256": "6433bf995f65880f556da86e34d0032a4932d351768c3ad2ae7a296b4c2a8395"
+},
+{
+"path": "unlocks/2026-12-23/protocols/topaz.json.gz",
+"bytes": 8129,
+"sha256": "195f5bf39254487d5f4dec796d5e144f4f4e6bd2f12d2cd185f32ce41973e493"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tornado-cash.json.gz",
+"bytes": 40121,
+"sha256": "623bdda7a786238267a1f1cfe9661884e869f6a33d96711277e72e582acee492"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tranchess.json.gz",
+"bytes": 63212,
+"sha256": "697c8d4cff4aabdb34fa03a8233fa402e81dc63a8c16d2dfe66c1188eeae88a2"
+},
+{
+"path": "unlocks/2026-12-23/protocols/tron.json.gz",
+"bytes": 231264,
+"sha256": "96e62754016076784af1ace38fd9bc4d6eddf42250a0862987fd46c73d63f5da"
+},
+{
+"path": "unlocks/2026-12-23/protocols/truefi.json.gz",
+"bytes": 61947,
+"sha256": "1deb59cfe5885aa24e7ac41d29c6b4517f9c51c95716931ca9e7e31e5c9f8d7d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/turtle-club.json.gz",
+"bytes": 56847,
+"sha256": "42c97226d30400f67f9862a8195d40438fe8cbcb0ab5959857d6e1a2a0185809"
+},
+{
+"path": "unlocks/2026-12-23/protocols/uniswap.json.gz",
+"bytes": 214722,
+"sha256": "fbf26e13dddfd3f4a123dc686d20329eab815af6d965192dc603fa440e40ebd8"
+},
+{
+"path": "unlocks/2026-12-23/protocols/up.json.gz",
+"bytes": 6555,
+"sha256": "e4d6fcc830bbc482a0afd9c8d2e3d4d1f3bcb65b414cb31b90738cdc1b6355a5"
+},
+{
+"path": "unlocks/2026-12-23/protocols/usd-ai.json.gz",
+"bytes": 59892,
+"sha256": "4af42c00e0e6ea5d3b972b62d6ebf78673045a433072a8ea203a8cb26e528646"
+},
+{
+"path": "unlocks/2026-12-23/protocols/usual.json.gz",
+"bytes": 98931,
+"sha256": "e8c7808b875e633f1b8e6fb73f898affa84f126470cbf03d48964b330ec2db3d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/uwu-lend.json.gz",
+"bytes": 58153,
+"sha256": "bb27780502079cdd1dce2617e54e612da5a94295f6c5052fee7b02097cfe3e59"
+},
+{
+"path": "unlocks/2026-12-23/protocols/uxd.json.gz",
+"bytes": 27205,
+"sha256": "3173ad01b20a4eead675aaafaa56dd53f0831dcd0e78d99aff1955077509fdc3"
+},
+{
+"path": "unlocks/2026-12-23/protocols/uxlink.json.gz",
+"bytes": 21245,
+"sha256": "e67a173d8de63bc5070f8295c990e5e28405f02df3fa5b50eb346870ae9390af"
+},
+{
+"path": "unlocks/2026-12-23/protocols/valas-finance.json.gz",
+"bytes": 51538,
+"sha256": "0d303a4b3166083a7e7b8cdd3e47b63453f24b3ba8b37cb3b4e715c243df5d3f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/vana.json.gz",
+"bytes": 38236,
+"sha256": "72e73e8fe1015ee4f1fa5aad88cc987a4999b87ed57f4b416a792906999b02ce"
+},
+{
+"path": "unlocks/2026-12-23/protocols/vector-finance.json.gz",
+"bytes": 161250,
+"sha256": "822aa40a941e814ca44128f6f54fa6b4fa900b9b79303e933ed7487550c6322d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/vela-exchange.json.gz",
+"bytes": 522066,
+"sha256": "667c2b3f198a4eef91e236761839e09045cf2e7a34eb93612b7a5d04ce2700fc"
+},
+{
+"path": "unlocks/2026-12-23/protocols/velo-finance.json.gz",
+"bytes": 105970,
+"sha256": "367078f6c888bfa18c39666f7faf99823f842783677cfeafffdc33c1d73a8a7f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/velodrome-v3.json.gz",
+"bytes": 110643,
+"sha256": "ba02bde153ad279c81df478ba76c36b9abf31cdfce28ef8c8846b88d27232cb9"
+},
+{
+"path": "unlocks/2026-12-23/protocols/velora.json.gz",
+"bytes": 85652,
+"sha256": "e4b47700e3247bad53e5a061100cc0f66cc42cb58f6b5650380005b50d769b08"
+},
+{
+"path": "unlocks/2026-12-23/protocols/venice.json.gz",
+"bytes": 86037,
+"sha256": "1722bfff5ef6dbdcdb75f2648d8e2617013669a163328beb06fbd07dc6693f80"
+},
+{
+"path": "unlocks/2026-12-23/protocols/venus.json.gz",
+"bytes": 180846,
+"sha256": "a58d441b705d6e921740e7037bd99b6861534797e396d9386e35cba2443231ca"
+},
+{
+"path": "unlocks/2026-12-23/protocols/virtuals-protocol.json.gz",
+"bytes": 760,
+"sha256": "9cccef4bfe5bd0b90b06b78d9bc52609736793326fa180be57a330e0d0be40de"
+},
+{
+"path": "unlocks/2026-12-23/protocols/vvs-finance.json.gz",
+"bytes": 107204,
+"sha256": "d9484e6c6cf8b6ae5a4f9b634b9fb7baaabbc8091c0c38c510fbf564a6a0b15d"
+},
+{
+"path": "unlocks/2026-12-23/protocols/walrus-protocol.json.gz",
+"bytes": 85070,
+"sha256": "134adad299196385b14045cd5f7132a8ae27ad1049794f9301fa98e21a26b410"
+},
+{
+"path": "unlocks/2026-12-23/protocols/whitebit.json.gz",
+"bytes": 38175,
+"sha256": "efad4e9e582cf6e2cb6154fc54d6f7d1ceba8696999b477c600009a86c67aade"
+},
+{
+"path": "unlocks/2026-12-23/protocols/wombex-finance.json.gz",
+"bytes": 237982,
+"sha256": "114edc3ae74ed148a78b939ec9123bb661124114f5fec5d4a387605654dd7a6f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/woofi.json.gz",
+"bytes": 184331,
+"sha256": "9a38c64376a354bcdbabaac244ce45908d92ecf050cd8edbaa4307ad90bb3aeb"
+},
+{
+"path": "unlocks/2026-12-23/protocols/world-of-dypians.json.gz",
+"bytes": 127153,
+"sha256": "0fc03ae690ba2d4f2f66ed98694c6aea211e0ba1db0064cb6182d89b6331ac16"
+},
+{
+"path": "unlocks/2026-12-23/protocols/worldcoin.json.gz",
+"bytes": 242275,
+"sha256": "b762d423d4a984dea017a96c9ed48712362db2acb124c0236175b698608097cd"
+},
+{
+"path": "unlocks/2026-12-23/protocols/x2y2.json.gz",
+"bytes": 46886,
+"sha256": "8dc759cf17f6fbe1f670577b11ae1b9a88e43abd3a3ec20d11b79db2e9457342"
+},
+{
+"path": "unlocks/2026-12-23/protocols/xai-bridge.json.gz",
+"bytes": 170374,
+"sha256": "ac0b3d310e2bbb6c9b1ca3fc9263d2544e8c708b48a8530bc5b9db7c9695576c"
+},
+{
+"path": "unlocks/2026-12-23/protocols/xdc-network.json.gz",
+"bytes": 84239,
+"sha256": "116537a9b34b54b32b19c5c7e878704d132b9590632ae65dc9200722e62998aa"
+},
+{
+"path": "unlocks/2026-12-23/protocols/y2k-finance.json.gz",
+"bytes": 123482,
+"sha256": "1d8102bb6dbeeebbd6f210a66a4f692d27325403ca5066d5fadd0157d5e27b6f"
+},
+{
+"path": "unlocks/2026-12-23/protocols/yearn.json.gz",
+"bytes": 35771,
+"sha256": "3e81f7786b4c8b552b19c788dd2f5de647601fb895376a177f0a0ad73b6dfed4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/yield-basis.json.gz",
+"bytes": 107327,
+"sha256": "f720ea47b969316ae837bdce0e555a5202cdf7448410c9b4a4aaa366e1deddfe"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zealousswap.json.gz",
+"bytes": 260184,
+"sha256": "4cf3a0d2a732497874f091cad47d58d800185bd47c6fd26ff65e3ca9834369e1"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zest.json.gz",
+"bytes": 70072,
+"sha256": "623cec933fed8a86bf9236294ed99a1fdccf6e1152e16d8695729e6a00032ec4"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zetachain.json.gz",
+"bytes": 72894,
+"sha256": "8e4459f0e3ad8434ab2ae2b2186a54879ce3f7794b9061123716142bccdf8a1e"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zkswap-finance.json.gz",
+"bytes": 181618,
+"sha256": "966648cf639e4cad012c9a47b28e6214a9830a629ad017a945187a6676185459"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zksync-era.json.gz",
+"bytes": 22437,
+"sha256": "e0effeafd86c76f4112f10be73ab5ab215529f877e664c367ed3a4f155efe03b"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zora-protocol.json.gz",
+"bytes": 46879,
+"sha256": "603de68878d88e5645fa41d73094a66f3b670c42841dda200fcea1bec9f51951"
+},
+{
+"path": "unlocks/2026-12-23/protocols/zyberswap.json.gz",
+"bytes": 79307,
+"sha256": "8b712056d8e3b0c5729a2b381c92696b5f8f63090c8c689aef5e92a1bfe0d2f6"
+}
+]
+}

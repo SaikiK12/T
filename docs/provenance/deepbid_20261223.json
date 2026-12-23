@@ -1,0 +1,20 @@
+{
+ "folder": "data/deepbid_20261223",
+ "source": "futures.kraken.com charts v1 (1h and 1m trade candles), futures.kraken.com history v3 executions, data.binance.vision futures/um daily aggTrades, venue rule pages (support.kraken.com, www.kraken.com/legal, hyperliquid.gitbook.io, www.okx.com public API, futures.kraken.com derivatives/api/v3 feeschedules and instruments; developers.binance.com 202 empty, fapi.binance.com 451)",
+ "script": "scripts/deepbid_fetch.py",
+ "recorded_utc": "2026-12-23T02:30:00Z",
+ "lane": "experiments/x_deepbid_v1 (R880)",
+ "reserved_rule": "no row at or after 2026-10-01: request end dates stop before the cut and rows are filtered again on write",
+ "contents": {
+  "kraken_trade_1h": "111 PF_ contracts, listing (first TAILEVT mark candle) .. 2026-09-30T23:00Z",
+  "kraken_trade_1m": "48 tape-plan coin-days, fill hour + 25 h",
+  "kraken_exec": "48 windows of 10 minutes from the first 1m low below the 10% bid (<= 10 pages each)",
+  "binance_aggtrades": "25 daily zips for 22 hedge coin-days",
+  "rules": "rules.json (URL, UTC, HTTP, sha256, matched sentences) and raw pages",
+  "fetch_log.jsonl": "one line per request"
+ },
+ "files": 252,
+ "bytes": 303621074,
+ "tree_sha256": "dc253f7c7e134a49b2802eadc18d253d6626e58f8a0a253f7b5431b66f69c8b9",
+ "throttle": "<= 2 requests per second per host"
+}
