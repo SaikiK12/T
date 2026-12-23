@@ -627,7 +627,7 @@ M1263,segment,cex_perp,dex_perp,override,override,K34: Bitstamp's perps are the 
 M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,TESTED,,R867
 M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",TESTED,,R867
 M1277,segment,dex_perp,cex_perp,keyword:regulated,keyword:Hyperliquid,,UNTESTED,,R878
-M1278,design,dated,dex_perp,keyword:interest term,keyword:dated,,UNTESTED,,R878
+M1278,design,dated,dex_perp,keyword:interest term,keyword:dated,,REGISTERED,,R922
 M1275,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R877
 M1276,segment,dex_perp,cex_perp,keyword:Kraken and HL,keyword:HL,,TESTED,,R877
 M1266,none,dex_perp,cex_spot,fallback,keyword:Hyperliquid,,TESTED,,R866
@@ -647,3 +647,7 @@ M1304,incentive,launch,,override,override,R921 equal-cost points book and the be
 M1305,incentive,launch,,override,override,R921 points crowding by TGE cohort,TESTED,,R921
 M1311,design,cex_perp,,keyword:clamp,keyword:Kraken,,TESTED,,R925
 M1312,segment,dex_perp,cex_perp,keyword:kraken+hyperliquid,keyword:hyperliquid,,BLOCKED,,R925
+M1307,financing,dex_perp,cex_spot,keyword:funding,keyword:HL,,TESTED,,R923
+M1308,financing,cex_perp,,keyword:carry,default:core venue,,REGISTERED,,R923
+M1309,segment,dated,dex_perp,keyword:regulated,keyword:dated,,REGISTERED,,R924
+M1310,segment,dex_perp,,keyword:regulated,keyword:Hyperliquid,,TESTED,,R924

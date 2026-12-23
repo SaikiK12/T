@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 106 | 9 | 8 | 19 | 35 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 109 | 9 | 8 | 19 | 38 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 31 | 1 | 3 | 14 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **403** | **16** | **51** | **150** | **76** | **110** |
+| **Total** | **406** | **16** | **51** | **150** | **79** | **110** |
 
 <a id="carry"></a>
 
@@ -152,6 +152,9 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R878 | [`x_euperps_v1`](../../experiments/x_euperps_v1) | EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised): Bitstamp, One Trading and Coin… | en cours |
 | R877 | [`x_shortsel_v1`](../../experiments/x_shortsel_v1) | Short-scarcity selector for CARRY_KHL (H-SCARCE, M1260 = MENDELEEV2 K25): R275's carry book restricted to coi… | en cours |
 | R925 | [`x_thinhist_v1`](../../experiments/x_thinhist_v1) | Thin-coin Kraken PF_ funding rebuilt from charts v1 1h trade/mark/index candles (thin coin-days = trailing 30… | nul |
+| R923 | [`x_stepdecay_v1`](../../experiments/x_stepdecay_v1) | Step or decay of CARRY_KHL's 2026 compression at Kraken's 2026-06-02 PF_ funding formula change (H-STEP): bre… | en cours |
+| R924 | [`x_eueu_v1`](../../experiments/x_eueu_v1) | Carry with both legs on EU-regulated venues (H-EUEU): R275's rule on Kraken against Bitstamp and Kraken again… | en cours |
+| R922 | [`x_onetrade_fwd_v1`](../../experiments/x_onetrade_fwd_v1) | One Trading-long / Hyperliquid-short carry forward (M1278): R275's book K3 on R878's 10 One Trading USD dated… | en cours |
 
 <a id="carry-tradfi"></a>
 

@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (315)
+## Run: one lane's frozen measurement (318)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -461,12 +461,14 @@ line is the first line of the script's own docstring.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_eueu.py`](run_x_eueu.py): x_eueu_v1 (R924): a carry with both legs on EU-regulated venues (H-EUEU).
 - [`run_x_euperps.py`](run_x_euperps.py): x_euperps_v1 (R878): EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised).
 - [`run_x_feestake.py`](run_x_feestake.py): R867 x_feestake_v1: fee-yield staking hedged on Hyperliquid (T1, M1265/M1269/M1270) and fee-versus-issuance pass-through into HL funding (T2, M1264/M1271).
 - [`run_x_hedgemap.py`](run_x_hedgemap.py): R868 x_hedgemap_v1 (HEDGEMAP unit, 2026-12-23): out-of-time hedge-venue map and a fixed-direction carry on Kraken-staked coins.
 - [`run_x_hometoken.py`](run_x_hometoken.py): R866 x_hometoken_v1: home-venue token funding premium (HOMETOKEN, M1261, MENDELEEV2's K38).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
 - [`run_x_krakenhist.py`](run_x_krakenhist.py): R920 x_krakenhist_v1 (KRAKENHIST unit, 2026-12-23): Kraken PF_ hourly funding rebuilt from charts v1 1h mark and index candles, then CARRY_KHL (R275's L14d th5% K20 on Kraken + Hyperliquid, R508) ...
+- [`run_x_onetrade_fwd.py`](run_x_onetrade_fwd.py): x_onetrade_fwd_v1 (R922): One Trading-long / Hyperliquid-short carry on rows nobody has seen (ONETRADE, 2026-12-23).
 - [`run_x_points.py`](run_x_points.py): x_points_v1 (R921, POINTS): did farming perp-DEX points programmes pay more than a hedged farm cost?.
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
@@ -474,6 +476,7 @@ line is the first line of the script's own docstring.
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
 - [`run_x_stakealts.py`](run_x_stakealts.py): R872-R874 x_stakealts_v1: hedged staking on higher-yield coins (STAKEALTS).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
+- [`run_x_stepdecay.py`](run_x_stepdecay.py): x_stepdecay_v1 (R923): is CARRY_KHL's 2026 compression a step at Kraken's 2026-06-02 PF_ funding formula change, or a smooth decay? (STEPDECAY, 2026-12-23; H-STEP; methods M1307 break model, M1308 ...
 - [`run_x_thinhist.py`](run_x_thinhist.py): R925 x_thinhist_v1 (THINHIST unit, 2026-12-23): Kraken PF_ funding on thin coin-days rebuilt from charts v1 1h trade, mark and index candles, then the whole CARRY_KHL book (thin coins included) ...
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
@@ -580,7 +583,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (265)
+## Tools and everything else (270)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -647,6 +650,7 @@ line is the first line of the script's own docstring.
 - [`edge_survival.py`](edge_survival.py): Edge survival: the life cycle of cross-venue funding-gap episodes (EDGESURVIVAL, 2026-12-22).
 - [`edge_table.py`](edge_table.py): The lab's periodic table of edges (MENDELEEV, 2026-12-23): rows = who pays and why, columns = where.
 - [`eea_yield_uplift.py`](eea_yield_uplift.py): Collateral yield on an R510-type carry book (Kraken EEA long + Hyperliquid short), from official terms (EEAYIELD unit, 2026-12-22; docs/reviews/eea_yield_20261222.md).
+- [`eueu_fetch.py`](eueu_fetch.py): x_eueu_v1 (R924) T3: fetch the forward window once, on or after 2027-06-30T01:00Z, with bounded requests.
 - [`euperps_fetch.py`](euperps_fetch.py): EUPERPS fetcher (x_euperps_v1, R878): EU-regulated perp venues as the next instance of CARRY_KHL (2026-12-23).
 - [`eur_base.py`](eur_base.py): EUR-base hurdle and currency implementation for a French resident (EURBASE, 2026-12-23; lab/eur_base.py).
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).
@@ -713,6 +717,7 @@ line is the first line of the script's own docstring.
 - [`measure_weekly_trend.py`](measure_weekly_trend.py): M590: does following a move of one to several weeks pay on the largest perps, dead coins included, funding and costs counted? Seen data only (Binance, 2020-01 to 2026-09).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...
 - [`offer_monitor.py`](offer_monitor.py): Daily monitor of the locked cash-and-carry offer on Binance COIN-M quarterlies (R335 rule, R536 coins).
+- [`onetrade_fwd_fetch.py`](onetrade_fwd_fetch.py): ONETRADE forward fetch (x_onetrade_fwd_v1, R922): the window 2026-12-24..2027-06-30, fetched once at the read.
 - [`orchestrate_forward.py`](orchestrate_forward.py): Plan or run the existing paper collectors with explicit dependencies.
 - [`owner_checks_fetch.py`](owner_checks_fetch.py): Fetch the public pages behind the owner checks and verify each quote (OWNERCHECKS, 2026-12-23).
 - [`owner_ledger.py`](owner_ledger.py): Append to docs/OWNER_LEDGER.md every message the owner typed that it does not hold yet, verbatim, from the session transcript, with secrets redacted and notifications, hooks, summaries and ...
@@ -823,6 +828,7 @@ line is the first line of the script's own docstring.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
 - [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
+- [`x_eueu_posthoc.py`](x_eueu_posthoc.py): x_eueu_v1 (R924) post hoc labels (not in the frozen PREREG; reported as post hoc, decide nothing).
 - [`x_euperps_posthoc.py`](x_euperps_posthoc.py): x_euperps_v1 (R878) post hoc checks after gate 0 (labelled post hoc; nothing here changes a frozen rule).
 - [`x_feestake_posthoc.py`](x_feestake_posthoc.py): R867 x_feestake_v1 post hoc (results/posthoc.json).
 - [`x_hometoken_posthoc.py`](x_hometoken_posthoc.py): R866 x_hometoken_v1 post hoc (decides nothing; after the frozen read).
@@ -834,6 +840,8 @@ line is the first line of the script's own docstring.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
 - [`x_stakealts_posthoc.py`](x_stakealts_posthoc.py): Post hoc checks for x_stakealts_v1 (R872-R874); they decide nothing.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
+- [`x_stepdecay_forward_label.py`](x_stepdecay_forward_label.py): x_stepdecay_v1 (R923) T2 label, added after the freeze at the orchestrator's request (2026-12-23); not frozen.
+- [`x_stepdecay_posthoc.py`](x_stepdecay_posthoc.py): Post hoc labels for x_stepdecay_v1 (R923), not in the frozen PREREG; reads only the lane's committed results.
 - [`x_thinhist_posthoc.py`](x_thinhist_posthoc.py): R925 x_thinhist_v1 post hoc (after T0; not decisive, no carry P&L): where the frozen proxy's T0 failure comes from.
 - [`x_thinhist_read.py`](x_thinhist_read.py): R925 x_thinhist_v1 read (written after the freeze, before the read; PREREG section "Order" steps 3-5).
 - [`x_thinmm_posthoc.py`](x_thinmm_posthoc.py): Post-hoc reads of x_thinmm_v1 (R865), after the frozen read; none of this changes the verdict.
