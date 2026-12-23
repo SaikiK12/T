@@ -202,6 +202,52 @@ lab's edges, the evidence splits it in two:
 | CASCADE | Self-exciting point processes (Hawkes, ETAS branching ratio) and leverage build-up as a dynamic 2x cap, beyond EVT | R870–R879, F440–F449, M1250–M1254 |
 | HEDGEDEMAND (wave 5, still running) | Do token unlocks drive Kraken's discount? | R862–R869, M1182–M1199, F400–F419 |
 
+## 1f. Waves 6 and 7 (2026-12-23): the night's tests and what they change
+
+All on seen data (every venue row before 2026-10-01); no reserved sample read.
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| HEDGEDEMAND (#123) | R862 | NULL, reversed | Unlock-heavy coins pay Kraken longs less: −2.24 bp/day per sd (NW t −4.82) |
+| CASCADE (#124) | R870 | NULL0 | The Kraken liquidation share predicts near-liquidation days (t 6.00), but a 2x/1x cap loses 4.18 bp/day to switching costs |
+| TIMING (#128) | R810 | NULL0 | Below-floor share t −0.35. Cocarry is reversed (+1.13 bp/day per sd); vol-managed scaling is reversed (−0.72 at 2x) |
+| DEEPBID (#126) | R880 | NULL | Deep bids on Kraken Futures: +1.88 bp/day (t 0.99 against the Livret A), skew −15.5 |
+| BUBBLE (#127) | R890 | NULL0 | LPPLS crash AUC 0.502, against 0.668 for 30-day volatility |
+| CONVEX (#131) | R881 | PASS0, all before 2020 | Turtle pyramiding +2.25 bp/day over fixed size; +0.12 since 2021-05 (t 0.24) |
+| ATLAS-T (#125) | none | reading | Positive skew comes from trend, bought options or convex sizing. The crypto anomaly zoo fails its 2026 replications. Quantum offers nothing usable |
+
+**What it changes**
+- The carry is still the only measured edge. No gauge times it. Cutting exposure in volatile months loses, because
+  the carry pays more in those months.
+- The carry's book trades both directions: Kraken long / Hyperliquid short, and Hyperliquid long / Kraken short.
+  Together they made 4.41 bp/day at 2x, against 1.84 for Kraken long alone (2026-03..09). The wave-5 tail and
+  transfer models assumed one direction; SIZING rebuilds them on the real book.
+- Allocator v2 (#129) counts in EUR after the 31.4% flat tax, against the Livret A / LDDS ladder. With REBALANCE's
+  band rule (#130), the paper results are:
+
+  | Stake | Over the ladder | Carry |
+  |---|---|---|
+  | 2k EUR | +36 EUR/yr | 41% @2x |
+  | 10k | +201 | 42% @2x |
+  | 25k | +502 | 42% @2x |
+  | 50k | +956 | 41% @2x |
+
+  The 1-in-20 loss is about 3% of the stake, and P(beat the ladder in a year) is 77–79%. This assumes the carry keeps
+  its level. If the Kraken part kept decaying (3.9-month half-life), every stake would go back to cash. R509, around
+  2027-02-17, decides.
+- How to run it by hand ([rebalance](rebalance_20261223.md)):
+  - keep 47% on Kraken and 53% on Hyperliquid;
+  - transfer when Kraken falls below 30% of the total, or Hyperliquid below 33–34%, which happens 2.6–8.9 times a
+    year;
+  - move the money as USDC on Arbitrum One.
+- Kraken's fee API lists "Consumer" schedules at 0.25% beside the 0.02% / 0.05% tier-1 schedules. At 0.25% the carry
+  dies, so this is an owner check (OWNERCHECKS).
+- CI's Python gate is green again (#132). Its integrity step waits on R567's sidecar, the other session's frozen file;
+  the fix is posted on #7.
+
+**Still running (wave 7):** SIZING (CPPI, exact Kelly and the barbell on the real two-direction book), OWNERCHECKS
+(public evidence for every owner check, including how France taxes perps), VAULTLVR (M1233) and ATTENTION (M937).
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |
@@ -216,11 +262,12 @@ lab's edges, the evidence splits it in two:
 | 8 | Cost map, engine parity, ops health, frontier scan | Drafts exist for the cost map and the frontier scan; the other two are not started. | `wt-costwall`, `wt-frontier`, `wt-engine-parity`, `wt-ops-health` |
 
 ## 3. Operational notes
-- **R754's forward workflow** (`.github/workflows/claude-d-macro-release-fwd.yml`) exists only on this branch.
-  Scheduled workflows run from the default branch, so PR #107 must be merged before R754's first event on
-  2027-01-08, or that event is lost.
+- **R754's forward workflow** (`.github/workflows/claude-d-macro-release-fwd.yml`) is on the default branch since PR
+  #108, before R754's first event on 2027-01-08.
+- **Model-service pauses are silent.** On 2026-12-23 three units sat paused for about 1 h 50 with no notification.
+  Inspect every running workflow at each wake-up and about every 30 minutes (`docs/guides/CAMPAIGN_WORKFLOW.md`).
 - **Id blocks Kiro uses:** rounds R600–R919, methods M900–M1199, forecasts F420–F459 (the default branch owns
   F300/F301). This was posted on issue #7.
-- **Sub-agent launches:** the session allows one at a time, and about half of them were throttled. A throttled launch
-  sometimes starts, takes its lock and then dies. The `campaign/locks/<UNIT>` rule stops two instances from running at
-  once.
+- **Sub-agent launches:** in campaign 1 the session allowed one at a time, and about half were throttled. Since wave 5,
+  units run as `agent://wf-coder` workflows, up to 5 at once (the owner's limit). The `campaign/locks/<UNIT>` rule
+  still stops two instances of one unit from running at once.
