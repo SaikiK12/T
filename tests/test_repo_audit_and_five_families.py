@@ -11,7 +11,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 AUDIT_JSON = REPO_ROOT / "paper_ledger" / "repo_completeness_audit.json"
 EXT_JSON = REPO_ROOT / "paper_ledger" / "five_family_extension_report.json"
 MASTER_MD = REPO_ROOT / "docs" / "archive" / "MASTER_REPO_CATALOG_20261208.md"
-MONOGRAPH_MD = REPO_ROOT / "docs" / "reviews" / "five_family_research_extensions_20261208.md"
+MONOGRAPH_MD = REPO_ROOT / "docs" / "archive" / "five_family_research_extensions_20261208.md"
 
 
 class TestFiveFamilyPureMath(unittest.TestCase):

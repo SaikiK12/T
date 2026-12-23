@@ -1,0 +1,125 @@
+{
+ "note": "R874 sensitivity (post hoc): CARRY_KHL posterior set to the allocator's R509 look-1 preposterior means (se 0.67) or to 0.41 x the posterior (3.9-month half-life over a year); 1.5x; scripts/allocate.py run_barbell",
+ "rows": {
+  "FAIL": [
+   {
+    "stake_eur": 2000.0,
+    "w": 0.031116648169700056,
+    "over_ladder_eur_yr": -3.2766372872986196,
+    "p_beat_ladder": 0.28885,
+    "q99_sleeve": 0.5293313369396189
+   },
+   {
+    "stake_eur": 10000.0,
+    "w": 0.03582552744774148,
+    "over_ladder_eur_yr": 2.1891792751917194,
+    "p_beat_ladder": 0.62195,
+    "q99_sleeve": 0.45752197344283807
+   },
+   {
+    "stake_eur": 25000.0,
+    "w": 0.036565057875122875,
+    "over_ladder_eur_yr": 11.878490066628842,
+    "p_beat_ladder": 0.66195,
+    "q99_sleeve": 0.447924738592596
+   },
+   {
+    "stake_eur": 50000.0,
+    "w": 0.036288704723119736,
+    "over_ladder_eur_yr": 29.260889713368442,
+    "p_beat_ladder": 0.68145,
+    "q99_sleeve": 0.44480317799761526
+   }
+  ],
+  "NOT_YET": [
+   {
+    "stake_eur": 2000.0,
+    "w": 0.03257257939549163,
+    "over_ladder_eur_yr": -1.9983701519689916,
+    "p_beat_ladder": 0.407,
+    "q99_sleeve": 0.5049113836743859
+   },
+   {
+    "stake_eur": 10000.0,
+    "w": 0.037688159791287035,
+    "over_ladder_eur_yr": 8.725569494700153,
+    "p_beat_ladder": 0.719,
+    "q99_sleeve": 0.43407004628465445
+   },
+   {
+    "stake_eur": 25000.0,
+    "w": 0.038402240024879575,
+    "over_ladder_eur_yr": 28.341694864802264,
+    "p_beat_ladder": 0.7514,
+    "q99_sleeve": 0.425682509483521
+   },
+   {
+    "stake_eur": 50000.0,
+    "w": 0.03808337601367384,
+    "over_ladder_eur_yr": 61.87399037087107,
+    "p_beat_ladder": 0.76565,
+    "q99_sleeve": 0.4230838366772893
+   }
+  ],
+  "PASS": [
+   {
+    "stake_eur": 2000.0,
+    "w": 0.03416220308281481,
+    "over_ladder_eur_yr": -0.7908966498907688,
+    "p_beat_ladder": 0.5187,
+    "q99_sleeve": 0.48062598547062535
+   },
+   {
+    "stake_eur": 10000.0,
+    "w": 0.03948327078251168,
+    "over_ladder_eur_yr": 15.05390171402496,
+    "p_beat_ladder": 0.79115,
+    "q99_sleeve": 0.41356209986927733
+   },
+   {
+    "stake_eur": 25000.0,
+    "w": 0.04032499936874956,
+    "over_ladder_eur_yr": 44.43762854203732,
+    "p_beat_ladder": 0.81445,
+    "q99_sleeve": 0.40457471199856876
+   },
+   {
+    "stake_eur": 50000.0,
+    "w": 0.04001534322742373,
+    "over_ladder_eur_yr": 93.86992166874768,
+    "p_beat_ladder": 0.827,
+    "q99_sleeve": 0.40188039299308953
+   }
+  ],
+  "decay_x0.41": [
+   {
+    "stake_eur": 2000.0,
+    "w": 0.029100495798047632,
+    "over_ladder_eur_yr": -4.9999865784339015,
+    "p_beat_ladder": 0.15105,
+    "q99_sleeve": 0.567182486677745
+   },
+   {
+    "stake_eur": 10000.0,
+    "w": 0.03349716181401163,
+    "over_ladder_eur_yr": -6.46658920323182,
+    "p_beat_ladder": 0.4724,
+    "q99_sleeve": 0.4905056833278479
+   },
+   {
+    "stake_eur": 25000.0,
+    "w": 0.03416272607864812,
+    "over_ladder_eur_yr": -9.855511082936573,
+    "p_beat_ladder": 0.5191,
+    "q99_sleeve": 0.480618367772711
+   },
+   {
+    "stake_eur": 50000.0,
+    "w": 0.03391542751342058,
+    "over_ladder_eur_yr": -13.784732355247343,
+    "p_beat_ladder": 0.53925,
+    "q99_sleeve": 0.4770545612440541
+   }
+  ]
+ }
+}
