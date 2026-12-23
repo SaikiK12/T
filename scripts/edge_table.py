@@ -186,6 +186,11 @@ OVERRIDES = {
     "M1263": ("segment", "cex_perp", "K34: Bitstamp's perps are the CEX leg; HL is the reference"),
     "M1264": ("protocol", "dex_perp", "K28: issuance pass-through into HL funding; 'funding' fired first"),
     "M1265": ("protocol", "lst", "K27: staked governance tokens; 'AAVE' is a token here, not the lending market"),
+    # POINTS (2026-12-23): points programmes pay traders in future tokens (dilution); classify() reads financing/none.
+    "M1244": ("incentive", "launch", "R921 points-season base rate: the payer is future token holders through dilution"),
+    "M1303": ("incentive", "launch", "R921 T1 frame test of the points base rate"),
+    "M1304": ("incentive", "launch", "R921 equal-cost points book and the best programme's share"),
+    "M1305": ("incentive", "launch", "R921 points crowding by TGE cohort"),
 }
 # Round-level overrides: round id -> (cells, reason), for a round whose linked methods include a label that the
 # round did not test (one registry row per lane folder carries every label of the lane).

@@ -1,0 +1,414 @@
+{
+"folder": "data/points_20261223",
+"source": "Wayback captures (web.archive.org id_) of defillama.com/airdrops 2024-05-21/2025-03-28, api.llama.fi/overview/derivatives 2026-03-01 and api.llama.fi/protocols 2026-09-14; coins.llama.fi point prices at TGE+0/30/90 (all < 2026-10-01); protocol docs/blog/terms pages and BOFiP read live; HL candleSnapshot and Binance USD-M daily klines for the second-source check; URL/UTC/status/bytes/sha256 per request in fetch_log.jsonl",
+"script": "scripts/points_fetch.py",
+"recorded_utc": "2026-12-23T15:29:17Z",
+"excluded": [],
+"files": 78,
+"bytes": 9999845,
+"combined_sha256": "9b3d639cf738a9d758ff59bc6ae0563aa15735d8dfc99d39683d64f6fc76d45e",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 21989
+},
+"raw": {
+"files": 76,
+"bytes": 9977856
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "fetch_log.jsonl",
+"bytes": 20253,
+"sha256": "f0f89e126fe7448c7729184a9241bd63553ab2ebea99c504334e4f6656b0e214"
+},
+{
+"path": "primary_urls.tsv",
+"bytes": 1736,
+"sha256": "4013266189386dfdada4cd583e5d70e8a3f19b75f5efb6bf715c7fd925f52889"
+},
+{
+"path": "raw/bn_ASTERUSDT_1d_2025-10-17.zip",
+"bytes": 354,
+"sha256": "c83ce71850eef204441923f03df0af5e7797d43a9f4310a00bc8b0026f35eee1"
+},
+{
+"path": "raw/bn_AVNTUSDT_1d_2025-10-09.zip",
+"bytes": 351,
+"sha256": "a8294ded813ba170d656173c6ac1cec4856e7bd6a3886e906bd9314db00b8da4"
+},
+{
+"path": "raw/bn_MYXUSDT_1d_2025-06-05.zip",
+"bytes": 356,
+"sha256": "439c9b6f2997ffb5c3ba1580ec0615c60629e72c05e74ef601a6c43592d7c3ad"
+},
+{
+"path": "raw/cg_aster-2_17-10-2025.json",
+"bytes": 335,
+"sha256": "a36989eacc213afa7a49258fe57c720cc3b7f5bd434729bd0de4fc33e688bbd5"
+},
+{
+"path": "raw/cg_avantis_09-10-2025.json",
+"bytes": 335,
+"sha256": "b447e98b803a8649caa3e64372b0b692363ffd102d15590cbd5f94d28e83016b"
+},
+{
+"path": "raw/cg_drift-protocol_15-06-2024.json",
+"bytes": 335,
+"sha256": "a6bf9cfe01de402207dfb8ea12928fc06f604dd75bc7b35ae18bc83802ff8997"
+},
+{
+"path": "raw/cg_hyperliquid_29-12-2024.json",
+"bytes": 335,
+"sha256": "9b59348001b7dd3b10c0a7bafaa501de5e29ec15342ef2c209c241c48bad25dd"
+},
+{
+"path": "raw/doc_aster_tge.html",
+"bytes": 487203,
+"sha256": "951c2d1b751d920a2cf420899df91a1bced784020958cb068cd61a149f8a1286"
+},
+{
+"path": "raw/doc_aster_tokenomics.html",
+"bytes": 579306,
+"sha256": "b27aa242de55fe8bc1efff7c935ea6440178ae3461f8ce62f9b57219817d673e"
+},
+{
+"path": "raw/doc_avantis_tokenomics.html",
+"bytes": 181335,
+"sha256": "873b005641fbd6c578bf40eac2fae4f9279f7e95968f7b88513c54a26a8562a4"
+},
+{
+"path": "raw/doc_bluefin_airdrop.html",
+"bytes": 585404,
+"sha256": "07c2f8135568bb9108b4ff6f83cfbd9f8349b4b3889c7f9e5dbe94e0b89a0126"
+},
+{
+"path": "raw/doc_bluefin_claim.html",
+"bytes": 474221,
+"sha256": "48c4bf79886435a75176137c49b7ac6aa3ede7fed458c1b8cb287a4fbc33bc95"
+},
+{
+"path": "raw/doc_contango_otango.html",
+"bytes": 5523,
+"sha256": "6b21e2da1a309fb812dc9eb82d86b514d16727c6dcdc8a75226d713476cf186b"
+},
+{
+"path": "raw/doc_drift_airdrop.html",
+"bytes": 768699,
+"sha256": "a5885af113cb98404455439dace4eb6ed12d189f8c8e09bdc262bb564c86fb2a"
+},
+{
+"path": "raw/doc_ethereal_s0.html",
+"bytes": 123892,
+"sha256": "e2528f32f40d4a66b1bd40cdfa2b98101c64fa7cc86ce969cd85e8e363c03d80"
+},
+{
+"path": "raw/doc_hl_fees.html",
+"bytes": 586525,
+"sha256": "b11051ef2ed40d0e729e66afda40681c68f1174b43e29573e97e7ace774ddce8"
+},
+{
+"path": "raw/doc_hl_points.html",
+"bytes": 353772,
+"sha256": "4ccc7992bb406fdb811ff6b16947064d58777be137c4b9f13838a87a5af71ffb"
+},
+{
+"path": "raw/doc_kilo_pioneer.html",
+"bytes": 421626,
+"sha256": "39313dba8efb186d4105fe51bc67731bc7875cc298eae6d4725dc66483ef92b0"
+},
+{
+"path": "raw/doc_kilo_tokenomics.html",
+"bytes": 428183,
+"sha256": "de1f1ba20dd1621e31b1ceba34a093955425adf0e0a701bf4164f9b3de5d40b3"
+},
+{
+"path": "raw/doc_myx_airdrop.html",
+"bytes": 5571,
+"sha256": "26c457923f08a806722fc74a96dec92747da6a08afa202ad448800f070f01fae"
+},
+{
+"path": "raw/doc_o1_n1.html",
+"bytes": 78,
+"sha256": "b0ab798b91036acbc6118289b424b996facf9571fae920fb784eec44579c7f77"
+},
+{
+"path": "raw/doc_orderly_alloc.html",
+"bytes": 94076,
+"sha256": "9e69d586803f5c76403c7e650ddf399941f9c076324fdb04f98072deba4eac54"
+},
+{
+"path": "raw/doc_orderly_token.html",
+"bytes": 101446,
+"sha256": "c096de51f4af012178c13449663d7db62d2c6ba74086176075b5e4f95d47e6f7"
+},
+{
+"path": "raw/doc_paradex_pr.html",
+"bytes": 5894,
+"sha256": "0c6d42bc39be1aafa8b60e62f15d04ebc41041fe61f3ad0e7fda2f26efd8ce3c"
+},
+{
+"path": "raw/doc_particle_ptc.html",
+"bytes": 5519,
+"sha256": "1a9c03889a3646dbf6a5d02a94d242d375891c27a7055b1291d0e8c3ad2ade28"
+},
+{
+"path": "raw/doc_reya_dist.html",
+"bytes": 32646,
+"sha256": "1dd460dda6b17b9301068fe4f559b6722dc33824aa9ae8624b5d2140d4faeccc"
+},
+{
+"path": "raw/doc_synf_airdrop.html",
+"bytes": 38940,
+"sha256": "1bae257f671f325ec23e687cb27f637121842945e3dac9766470a85907b14776"
+},
+{
+"path": "raw/doc_tracker_c44.html",
+"bytes": 169445,
+"sha256": "ce2d0b5127712fa2ad01e2b0399eaa5d4eba8ec8609e659c6c40a2ee4b5fa128"
+},
+{
+"path": "raw/doc_zeta_zs1.html",
+"bytes": 487540,
+"sha256": "8c2398c4230b761d5fad8aa2e565bcac1ccdfd611147f68aadea734151dce55d"
+},
+{
+"path": "raw/hl_candle_HYPE_20241229.json",
+"bytes": 290,
+"sha256": "8a1f6cd6254f371470d838ed146fabed8d63db9dafcb3ff4e6000fabc838ee86"
+},
+{
+"path": "raw/px_coingecko_aster-2_0.json",
+"bytes": 108,
+"sha256": "151824610bd92482fd841767d6979fd60d4ceaa4cc2ff4ce0c8578b3bc3a5264"
+},
+{
+"path": "raw/px_coingecko_aster-2_30.json",
+"bytes": 118,
+"sha256": "e23cc6e27f29831b079fd7a84959291a1644e799b01eb0a27e8d41b9f5a7963e"
+},
+{
+"path": "raw/px_coingecko_aster-2_90.json",
+"bytes": 118,
+"sha256": "6b8ad8145a4a6871407326cac840d7d588a0c734ec824e34de74157fd3c1abf1"
+},
+{
+"path": "raw/px_coingecko_avantis_0.json",
+"bytes": 107,
+"sha256": "5cf8bbb2c1d6c69eb77d0f54825ab27c541cc4dbd1046354bc83a3f519862655"
+},
+{
+"path": "raw/px_coingecko_avantis_30.json",
+"bytes": 117,
+"sha256": "4302abd2947d51d158bd0cbff0f1a3caecd7b3df7a8a362144332343b3e40f52"
+},
+{
+"path": "raw/px_coingecko_avantis_90.json",
+"bytes": 117,
+"sha256": "6f5c67f0295b78ff2d05c9b088426b86a78f54bcfe9346412ca1e58057d911f3"
+},
+{
+"path": "raw/px_coingecko_bluefin_0.json",
+"bytes": 107,
+"sha256": "2f66478d5ac3ddd02f925db361e90722c69fec464e5c48b4614efde6bbc51be6"
+},
+{
+"path": "raw/px_coingecko_bluefin_30.json",
+"bytes": 107,
+"sha256": "93658394517d5bb9f7af5975dad2e7c5585754beb771d6526b66c4fb54269fb2"
+},
+{
+"path": "raw/px_coingecko_bluefin_90.json",
+"bytes": 107,
+"sha256": "38ad3bbb22bc1fd4add1e9ede4cad0c1215061765ce1e68eda2b5c3310340acc"
+},
+{
+"path": "raw/px_coingecko_drift-protocol_0.json",
+"bytes": 115,
+"sha256": "e409697d41d91e1aa0122a1a4c441225eea5fa3f2d06faaa462c0a9e8e919bfa"
+},
+{
+"path": "raw/px_coingecko_drift-protocol_30.json",
+"bytes": 115,
+"sha256": "0a8c6d7c84c25d6e7da1fe0b474b65d1ac4c54c642cb0a4ac4e289ac2fd22a6e"
+},
+{
+"path": "raw/px_coingecko_drift-protocol_90.json",
+"bytes": 115,
+"sha256": "fb4f6f6bdb7bad5ed0bd8525d35cc0b73bae6bef08db4dd045d4f16b7f23cf19"
+},
+{
+"path": "raw/px_coingecko_hyperliquid_0.json",
+"bytes": 107,
+"sha256": "73f0dc2dc0677d26dbefd77f1a431e82bd00b99625bb52d741442b71d3c5ce0c"
+},
+{
+"path": "raw/px_coingecko_hyperliquid_30.json",
+"bytes": 108,
+"sha256": "d0b80d6926f6080ae790024b77ecc7ff3e462d90cc512c3b1680aea428f4abda"
+},
+{
+"path": "raw/px_coingecko_hyperliquid_90.json",
+"bytes": 108,
+"sha256": "d5564bb587f4ef71b8562049e6ffbcdb04a99d2e105a25e1efa4b683a7c0f4eb"
+},
+{
+"path": "raw/px_coingecko_kiloex_0.json",
+"bytes": 106,
+"sha256": "2c0bab59c75bb00a29bdde4be6e7df9ad502b5386cd385297e82fc91b36e9273"
+},
+{
+"path": "raw/px_coingecko_kiloex_30.json",
+"bytes": 108,
+"sha256": "e22c6f088a1e365a08d8ebd05d2edf945089b6c6f9a769fe9ab050d36e8abc62"
+},
+{
+"path": "raw/px_coingecko_kiloex_90.json",
+"bytes": 106,
+"sha256": "3ff4f57151f1ce3c67a6fd707aabb61ddff908afd080258e2c63efc70fcf5362"
+},
+{
+"path": "raw/px_coingecko_myx-finance_0.json",
+"bytes": 110,
+"sha256": "1db79e5f1b04887dec091c5dbf66e687b3cfe2ec241d65a96559ed5dd5ae0bbc"
+},
+{
+"path": "raw/px_coingecko_myx-finance_30.json",
+"bytes": 110,
+"sha256": "889c5ea98bfa9de5c1cf825b147f23172da4a18bcf40d9390fac1eb5812bade0"
+},
+{
+"path": "raw/px_coingecko_myx-finance_90.json",
+"bytes": 110,
+"sha256": "7820935621b6085cc88e0995f8cba3f18c367a0fe9bee7921956a09c400913b6"
+},
+{
+"path": "raw/px_coingecko_orderly-network_0.json",
+"bytes": 116,
+"sha256": "9d9d6ad6657b27aba86ade578c43d690ce9a9908ce90053308aaaacb62d12c45"
+},
+{
+"path": "raw/px_coingecko_orderly-network_30.json",
+"bytes": 116,
+"sha256": "53f14b73ab948011800688aa1d3086efa87b69dc3f1ffcd2d154f41fbc593fbe"
+},
+{
+"path": "raw/px_coingecko_orderly-network_90.json",
+"bytes": 116,
+"sha256": "fc245a8242e61358a759216c50b55913b296db84479088bef4a75094d7fa2b12"
+},
+{
+"path": "raw/px_coingecko_paradex_0.json",
+"bytes": 106,
+"sha256": "bd87dd6e84bf7d0d48d878af5b03efa86000c3cb1d860e9825c566c850fb5660"
+},
+{
+"path": "raw/px_coingecko_paradex_30.json",
+"bytes": 118,
+"sha256": "6f0d162ec3c76461f1a60cd2c8ea250f62ac9ca590a860168f84c45621f74bc7"
+},
+{
+"path": "raw/px_coingecko_paradex_90.json",
+"bytes": 119,
+"sha256": "a3847460a51bbc39856a5288257784cf3139549a96cbc7ce8e857f1966f29235"
+},
+{
+"path": "raw/px_coingecko_synfutures_0.json",
+"bytes": 107,
+"sha256": "cf93841fb6477af71c93db1867481a9e5a3e7b2d27fc5fb55c30165c972e07c1"
+},
+{
+"path": "raw/px_coingecko_synfutures_30.json",
+"bytes": 107,
+"sha256": "6e1294971fd18206ecb45042c9be22ba42a31762532fb24e84ef2c1e8c3f4427"
+},
+{
+"path": "raw/px_coingecko_synfutures_90.json",
+"bytes": 109,
+"sha256": "83a0e1c9b7bbbb56c1b5ccf48d7be888ca83f39c280b5065a2f504fc657366da"
+},
+{
+"path": "raw/px_coingecko_zeta_0.json",
+"bytes": 103,
+"sha256": "502e67a4cc4d6775ba6974b28476e468b7a4358ca5409225b49521ac8d9d5130"
+},
+{
+"path": "raw/px_coingecko_zeta_30.json",
+"bytes": 105,
+"sha256": "8d0bf2cff6f464246d288877255f1b6320b0eb6e12e4871ba4ce61e7ffb63630"
+},
+{
+"path": "raw/px_coingecko_zeta_90.json",
+"bytes": 105,
+"sha256": "7d10cfd0c47efd021cb0ab4a6836c3f9f129f70e3588f636f3198cef7d7a06e7"
+},
+{
+"path": "raw/t3_aster_terms.html",
+"bytes": 198025,
+"sha256": "e99efa70114a86ec6ced467feceb1855aaf5cfa63a915de79f3eb9e8dd35d0d4"
+},
+{
+"path": "raw/t3_bofip_pvbmc30.html",
+"bytes": 29745,
+"sha256": "2876c91cc02eab6fad26cc80f3f5c7df13ebcec5e9a9a664213c9096e4a3e17a"
+},
+{
+"path": "raw/t3_bofip_pvbmc30_10.html",
+"bytes": 29861,
+"sha256": "b7e11723450bb79d61522547832bd8d2b778a64920e893822b213b6b9261b948"
+},
+{
+"path": "raw/t3_bofip_pvbmc30_20.html",
+"bytes": 76341,
+"sha256": "7fce9c7db775df2493f9a8c412de3d04f93643aabc7e55c18c38da7ca8a0983b"
+},
+{
+"path": "raw/t3_ethereal_terms.html",
+"bytes": 2812,
+"sha256": "ef3f0601b85c672e3bf3a7cd2d042438d28a2d3b82c876a0ac8881ba789f6694"
+},
+{
+"path": "raw/t3_impots_actifs_num.html",
+"bytes": 36082,
+"sha256": "bfd613b9ab86db80b1a82a40bd65273fbed234bd3a80bf3123c06432ebfb8e6f"
+},
+{
+"path": "raw/t3_lighter_terms.html",
+"bytes": 97105,
+"sha256": "e818bc5f0472b0428dd9083c5e99c7a88712f518edd311bacf0040ffdb2870b6"
+},
+{
+"path": "raw/t3_paradex_terms.html",
+"bytes": 96333,
+"sha256": "1964c555b991a45e5511fb487b9806e769ad6eed59485b3bfc343f9b4cb0595a"
+},
+{
+"path": "raw/t3_variational_terms.html",
+"bytes": 0,
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+},
+{
+"path": "raw/wb_airdrops_20240521000426.html",
+"bytes": 241137,
+"sha256": "483c0c28856db7c7d394956ddf14c09048304e7987463d573f52ddfb805f65bd"
+},
+{
+"path": "raw/wb_airdrops_20250328090335.html",
+"bytes": 352425,
+"sha256": "3f1f462128b01db224a9581d5726d4a30da842b9e214dcc176e1ef770505a68b"
+},
+{
+"path": "raw/wb_overview_derivatives_20260301062912.json",
+"bytes": 568498,
+"sha256": "8a00f5524d9344e00fea0a0911fd12a2902746583fde4669af4c88c85d2db9f0"
+},
+{
+"path": "raw/wb_protocols_20260914042454.json",
+"bytes": 2306306,
+"sha256": "c853b8da31adf3d2f3a983f52abc4fef9a05515d41f670d7ad2fd326ed22c969"
+}
+]
+}
