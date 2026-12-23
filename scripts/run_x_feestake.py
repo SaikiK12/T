@@ -6,7 +6,8 @@ pass-through into HL funding (T2, M1264/M1271). Modes:
 Book: coin bought on Kraken spot, withdrawn and staked on-chain (DYDX on the dYdX chain, GMX on Arbitrum, AAVE in the
 Safety Module), hedged by the same coin's perp short on Hyperliquid. Daily replay, band resets and liquidations reuse
 STAKEALTS' simulate() (scripts/run_x_stakealts.py, R872) and lab/yieldtri.py; FEESTAKE's yield and gas formulas are
-the new lab/yieldtri.py functions. Data rule: HL funding and bars filtered hour/day < 2026-10-01 inside pyarrow;
+in lab/feeyield.py (first added to lab/yieldtri.py, moved there on 2026-12-23). Data rule: HL funding and bars
+filtered hour/day < 2026-10-01 inside pyarrow;
 DefiLlama charts were cut before writing (scripts/feestake_fetch.py); stkAAVE read at blocks before 2026-10-01.
 Usage: OMP_NUM_THREADS=1 python scripts/run_x_feestake.py power|run
 """
@@ -27,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from lab import prereg  # noqa: E402
 from lab import yieldtri as yt  # noqa: E402
+from lab import feeyield as fy  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("sa", ROOT / "scripts" / "run_x_stakealts.py")
 sa = importlib.util.module_from_spec(_spec)
@@ -79,7 +81,7 @@ def yields(perp_close: dict) -> pd.DataFrame:
     px = _monthly(perp_close["DYDXUSDT"])
     rev = _monthly(hr["dydx-v4"].fillna(0.0))
     for m in MONTHS:
-        up = yt.fee_yield_bp_day(rev.get(m, np.nan), DYDX_BONDED * px.get(m, np.nan))
+        up = fy.fee_yield_bp_day(rev.get(m, np.nan), DYDX_BONDED * px.get(m, np.nan))
         rows.append(("DYDXUSDT", m, up * DYDX_STAKER_SHARE_LOW, up, 0.0))
     # GMX: V1 30% of fees to stakers (lower) + V2 27% buyback GMX (upper) / DefiLlama staked GMX (USD)
     v1 = _monthly(hr["gmx-v1-perps"].fillna(0.0))
@@ -87,12 +89,12 @@ def yields(perp_close: dict) -> pd.DataFrame:
     st = _monthly(gmx_st)
     for m in MONTHS:
         s = st.get(m, np.nan)
-        rows.append(("GMXUSDT", m, yt.fee_yield_bp_day(v1.get(m, 0.0), s),
-                     yt.fee_yield_bp_day(v1.get(m, 0.0) + v2.get(m, 0.0), s), 0.0))
+        rows.append(("GMXUSDT", m, fy.fee_yield_bp_day(v1.get(m, 0.0), s),
+                     fy.fee_yield_bp_day(v1.get(m, 0.0) + v2.get(m, 0.0), s), 0.0))
     # AAVE: fee 0 (DefiLlama: no revenue shared to holders; buybacks to the treasury); issuance = stkAAVE emission
     a = pd.read_csv(DATA / "stkaave_onchain.csv")
     a["month"] = pd.to_datetime(a.block_ts, unit="s").dt.strftime("%Y-%m")
-    a["iss"] = [yt.emission_yield_bp_day(float(e) / 1e18, float(s) / 1e18)
+    a["iss"] = [fy.emission_yield_bp_day(float(e) / 1e18, float(s) / 1e18)
                 for e, s in zip(a.emission_per_second, a.total_supply)]
     ia = a.groupby("month").iss.mean()
     last = np.nan
@@ -132,7 +134,7 @@ def coin_book(df, ytab, asset, L, mult, bound, mlev, gas, k, wait):
     first[0] = True
     last[-1] = True
     ntx = TX_SPELL_SIDE * (first.astype(float) + last.astype(float)) + TX_CLAIM_PER_MONTH / 30.4
-    r["gas"] = [yt.gas_bp(u * n_ * mult, cap_coin) for u, n_ in zip(usd, ntx)]
+    r["gas"] = [fy.gas_bp(u * n_ * mult, cap_coin) for u, n_ in zip(usd, ntx)]
     r["net"] = r["net"] - r["gas"]
     r["asset"] = asset
     return r
@@ -206,8 +208,8 @@ def t2_fit(p, null_resid=False, cluster="month"):
         se = float(np.sqrt(V[1, 1] + V[2, 2] - 2 * V[1, 2]))
         return {"n": int(len(y)), "clusters": int(G), "se_gap": round(se, 4), "mde80_gap": round(yt.mde80(se), 4),
                 "se_fee": round(float(np.sqrt(V[1, 1])), 4), "se_iss": round(float(np.sqrt(V[2, 2])), 4)}
-    beta, V, n, G = yt.ols_cluster(X, y, p[cluster].to_numpy())
-    d, se, t = yt.slope_gap(beta, V, 1, 2)
+    beta, V, n, G = fy.ols_cluster(X, y, p[cluster].to_numpy())
+    d, se, t = fy.slope_gap(beta, V, 1, 2)
     return {"n": n, "clusters": G, "b_fee": round(float(beta[1]), 4), "se_fee": round(float(np.sqrt(V[1, 1])), 4),
             "b_iss": round(float(beta[2]), 4), "se_iss": round(float(np.sqrt(V[2, 2])), 4),
             "gap_fee_minus_iss": round(d, 4), "se_gap": round(se, 4), "t_gap": round(t, 3),
