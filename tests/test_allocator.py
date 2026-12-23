@@ -229,5 +229,191 @@ class Population(unittest.TestCase):
         self.assertFalse(any(ex.values()))
 
 
+class V2Hooks(unittest.TestCase):
+    """Known answers for the v2 hooks (docs/reviews/allocator_v2_20261223.md): units and signs by hand."""
+
+    def test_capacity_mean_by_hand(self):
+        # m 1.69, R510 netted 1.06, drag 0.904 at 2k/1x: m(S, 1) = 1.69 + 1.06 - 0.904 = 1.846 (+0.156)
+        self.assertAlmostEqual(al.size_adjusted_mean(1.69, 1.06, 0.904, 1.0), 1.846, places=12)
+        # at 2x the drag is per unit leverage: L m(S, L) = L (m + netted) - drag
+        m2 = al.size_adjusted_mean(1.69, 1.06, 1.829, 2.0)
+        self.assertAlmostEqual(2.0 * m2, 2.0 * (1.69 + 1.06) - 1.829, places=12)
+        with self.assertRaises(ValueError):
+            al.size_adjusted_mean(1.0, 1.0, 1.0, 0.0)
+
+    def test_capacity_table_reproduces_capacity_review(self):
+        t = allocate.capacity_table()
+        self.assertEqual(sorted(t), [1.0, 2.0])
+        d = lambda s, L: al.grid_cost(t, s, L)  # noqa: E731
+        self.assertAlmostEqual(d(2000, 1.0), 0.904)
+        # kraken_capacity_20261223.md:128-129: m rises by 0.16 at 2k and 0.04 at 50k (1x), +0.15 and -0.07 at 2x
+        self.assertAlmostEqual(allocate.R510_NETTED - d(2000, 1.0), 0.16, delta=0.005)
+        self.assertAlmostEqual(allocate.R510_NETTED - d(50000, 1.0), 0.04, delta=0.005)
+        self.assertAlmostEqual(allocate.R510_NETTED - d(2000, 2.0) / 2, 0.15, delta=0.005)
+        self.assertAlmostEqual(allocate.R510_NETTED - d(50000, 2.0) / 2, -0.07, delta=0.01)
+
+    def test_grid_cost_interpolation(self):
+        t = {1.0: [(2000, 0.9), (50000, 1.0)], 2.0: [(2000, 1.8), (50000, 2.0)]}
+        self.assertAlmostEqual(al.grid_cost(t, 2000, 1.0), 0.9)
+        self.assertAlmostEqual(al.grid_cost(t, 10000, 1.0), 0.95)            # 10k is the log midpoint
+        self.assertAlmostEqual(al.grid_cost(t, 2000, 1.5), 1.35)
+        self.assertAlmostEqual(al.grid_cost(t, 2000, 3.0), 2.7)              # extrapolated along 1x -> 2x
+        self.assertAlmostEqual(al.grid_cost(t, 500, 1.0), 0.9)               # flat below the table
+        self.assertAlmostEqual(al.grid_cost(t, 1000, 1.0, below="inverse"), 1.8)   # fixed cost on half the capital
+        self.assertAlmostEqual(al.grid_cost(t, 1e6, 2.0), 2.0)               # flat above
+
+    def test_transfer_cost_default_by_hand(self):
+        # 2 USD a week, 52 weeks = 104 USD = 97.196 EUR at 1.07 on 10,000 EUR: 0.97196 %/yr = 0.26629 bp/day
+        self.assertAlmostEqual(al.fixed_transfer_bp_day(2.0, 10_000, 1.07), 104 / 1.07 / 10_000 / 365 / 1e-4, places=12)
+        self.assertAlmostEqual(al.fixed_transfer_bp_day(2.0, 10_000, 1.07), 0.26629, places=5)
+        f = al.transfer_cost_fn({"usd_per_week": 2.0}, 1.07)
+        self.assertAlmostEqual(f(10_000, 1.0), f(10_000, 2.0))              # the default ignores L
+        self.assertAlmostEqual(f(2_000, 1.0), 5 * f(10_000, 1.0))           # a fixed cost: 1 / capital
+        g = al.transfer_cost_fn({"rows": [{"stake_eur": 2000, "leverage": 1, "bp_day": 1.0},
+                                          {"stake_eur": 50000, "leverage": 1, "bp_day": 0.1}]}, 1.07)
+        self.assertAlmostEqual(g(2000, 1.0), 1.0)
+        self.assertAlmostEqual(g(1000, 1.0), 2.0)                            # 1 / stake below the table
+
+    def test_default_transfer_spec_is_the_fee_pages(self):
+        self.assertEqual(allocate.DEFAULT_TRANSFERS["usd_per_week"], 1.0 + 1.0)   # HL 1 USDC + Kraken 1.00 USDC
+
+    def test_weibull_mean_and_decay(self):
+        self.assertAlmostEqual(al.weibull_mean_life(7.0, 1.0), 7.0 / math.log(2.0), places=12)   # exponential
+        lam = 7.48484 / math.log(2) ** (1 / 0.825949)
+        self.assertAlmostEqual(al.weibull_mean_life(7.48484, 0.825949), lam * math.gamma(1 + 1 / 0.825949), places=12)
+        self.assertAlmostEqual(al.weibull_mean_life(7.48484, 0.825949), 12.93, delta=0.005)
+        self.assertAlmostEqual(al.decay_factor(365.0, 365.0), 0.5 / math.log(2.0), places=12)
+        self.assertAlmostEqual(al.decay_factor(1e9, 365.0), 1.0, places=6)
+
+    def test_radar_caps(self):
+        import datetime as dt
+        now = dt.datetime(2026, 12, 23, 3, 0, tzinfo=dt.timezone.utc)
+        doc = {"schema": "radar-alarms/1", "generated_utc": "2026-12-23T00:14:29Z",
+               "strategies": [{"id": "CARRY_KHL", "level": "ALARM"}, {"id": "ORDERLY_CLAMP", "level": "REVIEW"}]}
+        att = {"MARGIN_YIELD_KRAKEN": "CARRY_KHL", "MARGIN_YIELD_HL": "CARRY_KHL"}
+        self.assertEqual(al.radar_caps(doc, now, attached=att),
+                         {"CARRY_KHL": 0.0, "MARGIN_YIELD_KRAKEN": 0.0, "MARGIN_YIELD_HL": 0.0})
+        self.assertEqual(al.radar_caps({**doc, "strategies": [{"id": "CARRY_KHL", "level": "KILL"}]}, now),
+                         {"CARRY_KHL": 0.0})
+        self.assertEqual(al.radar_caps({**doc, "strategies": [{"id": "CARRY_KHL", "level": "OK"}]}, now), {})
+        self.assertEqual(al.radar_caps(doc, now + dt.timedelta(days=11)), {})          # stale
+        self.assertEqual(al.radar_caps(doc, now - dt.timedelta(days=1)), {})           # from the future
+        self.assertEqual(al.radar_caps({**doc, "schema": "x"}, now), {})
+        self.assertEqual(al.radar_caps({**doc, "generated_utc": "bad"}, now), {})
+
+    def test_eur_after_tax_by_hand(self):
+        # +10% in USD while USD gains 5% on EUR: 0.10 + 1.10 x 0.05 = 0.155 in EUR, x 0.686 after the PFU
+        R = al.eur_after_tax(np.array([[0.10, -0.10, 0.10]]), np.array([0.05]), [1.0, 1.0, 0.65], 0.314)
+        self.assertAlmostEqual(R[0, 0], 0.155 * 0.686, places=12)
+        self.assertAlmostEqual(R[0, 1], -0.10 + 0.90 * 0.05, places=12)               # a loss is not taxed
+        self.assertAlmostEqual(R[0, 2], (0.10 + 0.75 * 0.05) * 0.686, places=12)      # EUR margin: u = 0.65
+
+    def test_ladder_matches_eurbase(self):
+        from lab import eur_base as eb
+        rates = {"eur_cash": {"livret_a_pct": 1.7, "estr_pct": 2.445}}
+        rate, placed = eb.cash_ladder(50_000, allocate.ladder_spec(rates))
+        self.assertAlmostEqual(rate * 50_000, 22_950 * 0.017 + 12_000 * 0.017 + 15_050 * 0.02345 * 0.686, places=6)
+        self.assertAlmostEqual(rate * 50_000, 836.25, delta=0.01)          # eur_base_20261223.md:50 (836 EUR/yr)
+        self.assertAlmostEqual(eb.cash_ladder(2_000, allocate.ladder_spec(rates))[0], 0.017)
+        lep = eb.cash_ladder(10_000, allocate.ladder_spec(rates, lep=True))[0]
+        self.assertAlmostEqual(lep, 0.025)
+
+    def test_beat_probability(self):
+        R = np.array([[0.05], [-0.01]])
+        self.assertAlmostEqual(al.beat_probability(R, [1.0], 0.017), 0.5)
+        self.assertAlmostEqual(al.beat_probability(R, [0.0], 0.017), 0.0)              # cash ties cash
+
+    def test_side_tail_recovers_a_pareto(self):
+        grid = [0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8]
+        p0 = 1.5 / 1268
+        f = [p0 * (x / 0.2) ** -4.0 if x >= 0.15 else 1.0 for x in grid]          # the 10% point is ignored
+        a, x0 = al.side_tail(grid, f, 1268)
+        self.assertAlmostEqual(a, 4.0, places=9)
+        self.assertAlmostEqual(x0, 0.2, places=9)
+
+    def test_tail_hooks_reproduce_tailevt(self):
+        one = allocate.tail_hook("evt1")      # docs/reviews/tail_evt_20261222/summary.json hook
+        self.assertAlmostEqual(one["alpha"], 3.3570894522066355, places=9)
+        self.assertAlmostEqual(one["down"], 0.34366676141271196, places=9)
+        self.assertAlmostEqual(one["up"], 0.0876412142855557, places=9)
+        two = allocate.tail_hook("evt")
+        self.assertAlmostEqual(two["alpha_down"], one["alpha_by_side"]["down"], places=9)
+        self.assertAlmostEqual(two["alpha_up"], one["alpha_by_side"]["up"], places=9)
+        self.assertAlmostEqual(two["down"], one["down"], places=9)          # same slope on the down side
+
+    def test_side_alphas_in_scenarios(self):
+        b = al.Book("C", 0.0, 1e-12, noise_sum_sd=0.0)
+        crash = {"events": 0, "exposure_years": 10.0, "rate": 0.0}
+        basket = {"events": 1e7, "days": 1e10, "down": 0.2, "up": 0.2, "alpha": 3.0, "alpha_up": 8.0}
+        base = al.scenario_base([b], [], crash, basket, S=100_000, seed=3)
+        p0 = (1e7 + 0.5) / 1e10
+        for key, a in (("move_down", 3.0), ("move_up", 8.0)):
+            expect = 1 - math.exp(-365 * p0 * (0.3 / 0.2) ** -a)     # P(annual max >= 30%)
+            self.assertAlmostEqual((base[key] >= 0.3).mean(), expect, delta=0.005)
+
+    def test_allocate_hooks_off_is_identical(self):
+        books = [al.Book("A", 3.0, 0.5, noise_sum_sd=300.0), al.Book("B", 1.0, 0.1, noise_sum_sd=100.0)]
+        base = al.scenario_base(books, [], {"events": 0, "exposure_years": 10.0, "rate": 0.0},
+                                {"events": 0, "days": 1000, "down": 0.2, "up": 0.2, "alpha": 3.0}, S=3000, seed=12)
+        a = al.allocate(books, base, 0.04)
+        b = al.allocate(books, base, 0.04, mean_fn=lambda bk, L: None, transform=None)
+        np.testing.assert_array_equal(a["w"], b["w"])
+        c = al.allocate(books, base, 0.04, transform=lambda R: R - 0.5)    # every book loses half: all cash
+        self.assertEqual(float(c["w"].sum()), 0.0)
+        d = al.allocate(books, base, 0.04, mean_fn=lambda bk, L: (bk.m - 50.0, bk.v) if bk.id == "A" else None)
+        self.assertEqual(float(d["w"][0]), 0.0)                            # a -50 bp/day mean gets no weight
+
+    def test_population_hook_columns_cite_sources(self):
+        pop = allocate.load_population()
+        for k in ("CARRY_KHL", "VAULT_LLP", "VAULT_HLP", "ORDERLY_CLAMP"):
+            self.assertTrue(0 < float(pop[k]["usd_share"]) <= 1, k)
+            self.assertRegex(pop[k]["usd_share_source"], r"[\w/.-]+(:\d+| usd_share)", k)
+        self.assertRegex(pop["CARRY_KHL"]["episode_life_source"], r"halflife_by_class\.csv:2")
+        self.assertAlmostEqual(float(pop["CARRY_KHL"]["episode_life_days"]),
+                               al.weibull_mean_life(7.48484, 0.825949), delta=0.005)
+
+
+class LegacyAndV2Runs(unittest.TestCase):
+    def test_legacy_reproduces_the_v1_output(self):
+        # tests/fixtures/allocator_legacy_s800.json: the v1 code at ebd122196, run --S 800, generated_utc removed
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            allocate.main(["run", "--legacy", "--S", "800", "--out-dir", d])
+            got = json.loads((Path(d) / "allocation.json").read_text())
+        got.pop("generated_utc")
+        want = json.loads((ROOT / "tests/fixtures/allocator_legacy_s800.json").read_text())
+
+        def same(a, b, path=""):
+            if isinstance(a, dict):
+                self.assertEqual(set(a), set(b), path)
+                for k in a:
+                    same(a[k], b[k], f"{path}/{k}")
+            elif isinstance(a, list):
+                self.assertEqual(len(a), len(b), path)
+                for i, (x, y) in enumerate(zip(a, b)):
+                    same(x, y, f"{path}[{i}]")
+            elif isinstance(a, float) and isinstance(b, float):
+                self.assertAlmostEqual(a, b, delta=1e-9 * max(1.0, abs(b)), msg=path)   # BLAS summation order only
+            else:
+                self.assertEqual(a, b, path)
+        same(got, want)
+
+    def test_v2_run_end_to_end(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            allocate.main(["run", "--S", "300", "--out-dir", d])
+            js = json.loads((Path(d) / "allocation.json").read_text())
+            md = next(Path(d).glob("*.md")).read_text().splitlines()
+        self.assertEqual(js["schema"], "allocator/2")
+        self.assertEqual({(r["stake_eur"], r["case"]) for r in js["owner_table"]},
+                         {(s, c) for s in (2000.0, 10000.0, 25000.0, 50000.0) for c in "ab"})
+        for r in js["owner_table"]:
+            self.assertLessEqual(sum(r["1.0"]["weights"].values()), 1.0 + 1e-6)
+            if r["case"] == "b":     # gated: only go_real passes (CARRY_KHL) may hold
+                self.assertEqual(sum(v for k, v in r["1.0"]["weights"].items() if k != "CARRY_KHL"), 0.0)
+        self.assertEqual(md[2], "## Résumé pour le propriétaire")
+        self.assertLessEqual(len(md), 90)
+
+
 if __name__ == "__main__":
     unittest.main()

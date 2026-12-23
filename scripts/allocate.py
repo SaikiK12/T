@@ -266,8 +266,9 @@ def summarize(best, stake_eur, rates):
     return out
 
 
-def calendar(pop, post, checks, rates, S):
-    """Pre-committed decision calendar: each pending read's outcomes, probability and the paper allocation after."""
+def calendar(pop, post, checks, rates, S, runner=None, summarize_fn=None):
+    """Pre-committed decision calendar: each pending read's outcomes, probability and the paper allocation after.
+    runner(posteriors) -> best replaces the legacy 2k paper run (v2); summarize_fn(best) adds a 'v2' field."""
     rows = []
     m, v = post["CARRY_KHL"][:2]
     # R509 look 1: 90-day NW t of net_book >= 2.5 (sd 18), FAIL if mean <= 0; its first 30 days are R510's
@@ -296,12 +297,15 @@ def calendar(pop, post, checks, rates, S):
                      {"ORDERLY_CLAMP": orderly_capital(*al.normal_update(mg, vg, [(ex, se_)]))}))
     res = []
     for date, read, k, name, p, ex, upd in rows:
-        best = run_alloc(pop, post, checks, rates, STAKES[0], gated=False, S=S, posts=upd)
+        best = (run_alloc(pop, post, checks, rates, STAKES[0], gated=False, S=S, posts=upd) if runner is None
+                else runner(upd))
         res.append({"date": date, "read": read, "row": k, "outcome": name, "prob": p, "read_mean_bp": ex,
                     "posterior_m": upd[k][0], "posterior_s": math.sqrt(upd[k][1]),
                     "paper_weights": {i: round(float(w), 4) for i, w in zip(best["ids"], best["w"])},
                     "leverage": best["leverage"],
                     "exp_bp_day": best["info"]["mean"] / al.DAYS / al.BP, "cvar95_pct": 100 * best["info"]["cvar95"]})
+        if summarize_fn is not None:
+            res[-1]["v2"] = summarize_fn(best)
     return res
 
 
@@ -468,6 +472,368 @@ def report(js, today, rates):
     return "\n".join(L)
 
 
+# ---- v2: the wave-5 hooks as defaults (ALLOCATOR2, docs/reviews/allocator_v2_20261223.md) ------------------------
+STAKES_V2 = (2000.0, 10000.0, 25000.0, 50000.0)
+TAIL_SUMMARY = ROOT / "docs/reviews/tail_evt_20261222/summary.json"
+CAPACITY_SUMMARY = ROOT / "docs/reviews/kraken_capacity_20261223/summary.json"
+TRANSFERS = OUT / "transfer_costs.json"
+ALARMS = ROOT / "research" / "discovery" / "radar" / "alarms.json"
+R510_NETTED = 4.72 - 3.66     # experiments/xfund_eea_fast/FINDINGS.md:18-19 (funding - fund_book): costs m already nets
+# Transfer-cost default: one Hyperliquid withdrawal and one Kraken USDC withdrawal a week (REBALANCE replaces it with
+# research/allocator/transfer_costs.json). Kraken: support.kraken.com/articles/360000767986, 'USDC - Arbitrum One'
+# fee 1.00 USDC (minimum 4.00), fetched 2026-12-23T02:54:00Z, sha256 45a31070937633d49e4fb1135f15e037e61874d3b2f4b
+# 247e2de295f56346eb6. Hyperliquid: 1 USDC assumed (its bridge withdrawal fee); not stated on the two docs pages read
+# (for-developers/api/bridge2 sha256 ef632603..., trading/fees sha256 b086a412..., 2026-12-23T02:54Z).
+DEFAULT_TRANSFERS = {"usd_per_week": 2.0, "source": "default: 1 Hyperliquid withdrawal (1 USDC, assumed) + 1 Kraken "
+                     "USDC withdrawal on Arbitrum One (1.00 USDC, support.kraken.com 360000767986) a week"}
+LIVRET_A_CAP, LDDS_CAP = 22_950.0, 12_000.0     # scripts/eur_base.py:51-52 (service-public F2365, F2368)
+LEP, LEP_CAP = 0.025, 10_000.0                  # scripts/eur_base.py:53 (F2367; RFR <= 23,028 EUR for one part)
+MMF_TER = 0.0010                                # scripts/eur_base.py:54 (an assumption there)
+KRAKEN_USDC_SHARE = 0.30   # scripts/eur_base.py:56: the USDC buffer's share of the Kraken account (the rest EUR margin)
+DECAY_DAYS = 3.9 * 365.25 / 12   # population.csv half_life_months of CARRY_KHL (a sensitivity, never the default)
+
+
+def v2_options(args):
+    """The hooks as explicit options; the defaults switch every hook on. --legacy bypasses all of them."""
+    o = {"tail": getattr(args, "tail", "evt"), "capacity": not getattr(args, "no_capacity", False),
+         "eur": not getattr(args, "usd_base", False), "radar": not getattr(args, "no_radar", False),
+         "lep": bool(getattr(args, "lep", False)), "decay": None}
+    pop = load_population()
+    blk = getattr(args, "block", None)
+    o["block"] = int(blk) if blk else int(math.ceil(fnum(pop["CARRY_KHL"]["episode_life_days"])))
+    o["usd_share"] = {k: fnum(pop[k]["usd_share"]) for k in ("CARRY_KHL", "VAULT_LLP", "VAULT_HLP", "ORDERLY_CLAMP")}
+    if getattr(args, "no_transfer_costs", False):
+        o["transfers"] = None
+    else:
+        p = Path(args.transfer_costs) if getattr(args, "transfer_costs", None) else TRANSFERS
+        o["transfers"] = json.loads(p.read_text()) if p.exists() else dict(DEFAULT_TRANSFERS)
+        o["transfers"].setdefault("source", str(p))
+    o["radar_caps"] = radar_caps_now() if o["radar"] else {}
+    return o
+
+
+def radar_caps_now(path=None, now=None):
+    """lab.allocator.radar_caps on research/discovery/radar/alarms.json; missing or unparsable -> {}."""
+    try:
+        alarms = json.loads(Path(path or ALARMS).read_text())
+    except (OSError, ValueError):
+        return {}
+    pop = load_population()
+    attached = {k: r["attach_to"] for k, r in pop.items() if r.get("attach_to")}
+    return al.radar_caps(alarms, now or dt.datetime.now(dt.timezone.utc), attached=attached)
+
+
+def tail_hook(mode="evt"):
+    """TAILEVT hook: the basket tail fitted to the conditional EVT model's average daily exceedance frequencies of
+    the Kraken long (down moves) and the Hyperliquid short (up moves), docs/reviews/tail_evt_20261222/summary.json
+    hook.grid_freq, moves >= 15%. mode 'evt' (default): each side its own tail index and scale (al.side_tail), the
+    fit that matches the realized exceedances on both sides (allocate.py tails); 'evt1': TAILEVT's proposal,
+    lab.tail_evt.allocator_basket, the heavier side's index on both sides. The crash keys stay the caller's."""
+    from lab import tail_evt
+    d = json.loads(TAIL_SUMMARY.read_text())
+    g = d["hook"]["grid_freq"]
+    one = tail_evt.allocator_basket(d["grid_x"], g["kraken"]["down"], g["hyperliquid"]["up"], STRESS_DAYS)
+    if mode == "evt1":
+        return one
+    a_dn, x_dn = al.side_tail(d["grid_x"], g["kraken"]["down"], STRESS_DAYS)
+    a_up, x_up = al.side_tail(d["grid_x"], g["hyperliquid"]["up"], STRESS_DAYS)
+    return {"events": 1, "days": STRESS_DAYS, "alpha": min(a_dn, a_up), "alpha_down": a_dn, "alpha_up": a_up,
+            "down": x_dn, "up": x_up}
+
+
+def capacity_table():
+    """CAPACITY's calibrated main case (costs x1, taker): {leverage: [(stake_eur, drag bp/day of the stake)]} from
+    docs/reviews/kraken_capacity_20261223/summary.json capacity_calibrated (class thin_calibrated_R510)."""
+    rows = json.loads(CAPACITY_SUMMARY.read_text())["capacity_calibrated"]["rows"]
+    return {r["lev"]: [(x["stake_eur"], x["drag_bp_day"]) for x in r["rows"]] for r in rows
+            if r["mult"] == 1.0 and r["maker"] == 0.0 and r.get("class") == "thin_calibrated_R510"}
+
+
+def ladder_spec(rates, lep=False):
+    """The French cash ladder after tax (lab.eur_base.cash_ladder order): Livret A and LDDS tax-free to their caps,
+    LEP if eligible, then a euro money-market fund at ESTR minus fees after the 31.4% PFU."""
+    la = rates["eur_cash"]["livret_a_pct"] / 100
+    lad = [("livret_a", la, 0.0, LIVRET_A_CAP), ("ldds", la, 0.0, LDDS_CAP)]
+    if lep:
+        lad.append(("lep", LEP, 0.0, LEP_CAP))
+    return lad + [("mmf", rates["eur_cash"]["estr_pct"] / 100 - MMF_TER, FLAT_TAX, None)]
+
+
+def build_v2(pop, post, checks, rates, stake_eur, o, hazard="central"):
+    books, shocks, crash, basket, hl_yield, w_hl10k = build(pop, post, checks, rates, stake_eur, hazard)
+    if o["tail"] in ("evt", "evt1"):
+        basket = {**basket, **tail_hook(o["tail"])}
+    books[0].noise_block = o["block"]
+    if o["eur"] and checks["kraken_auto_earn_accrues_while_posted"]:
+        # EUR margin on Kraken: the USDC Auto Earn accrues on the USDC buffer only
+        k = 0.5 * fnum(pop["MARGIN_YIELD_KRAKEN"]["is_effect"]) / 100 / al.DAYS / al.BP
+        books[0].yield_bp -= k * (1.0 - KRAKEN_USDC_SHARE)
+    return books, shocks, crash, basket, hl_yield, w_hl10k
+
+
+def run_alloc_v2(pop, post, checks, rates, stake_eur, gated, S, o, posts=None, cap=None, hazard="central"):
+    """One v2 allocation: EUR after tax against the ladder (o['eur']), the EVT tail, the size-dependent cost and the
+    transfer cost of CARRY_KHL evaluated at its own capital (fixed point on w x stake, at most 4 passes), the
+    radar caps and the episode-life bootstrap block."""
+    books, shocks, crash, basket, hl_yield, w_hl10k = build_v2(pop, post, checks, rates, stake_eur, o, hazard)
+    fx_sd = rates["eurusd"]["daily_sd"] * math.sqrt(rates["eurusd"]["days_per_year"])
+    base = al.scenario_base(books, shocks, crash, basket, S=S, seed=SEED, fx_sd_annual=fx_sd)
+    ladder = ladder_spec(rates, o["lep"])
+    if o["eur"]:
+        from lab import eur_base as eb
+        cash = eb.cash_ladder(stake_eur, ladder)[0]
+        u = [o["usd_share"][b.id] for b in books]
+        transform = lambda R: al.eur_after_tax(R, base["fx"], u, FLAT_TAX)  # noqa: E731
+    else:
+        cash, transform = al.DAYS * tbill.daily_from_discount(TBILL_DISCOUNT), None
+    cap = cap or (10.0 if checks["leverage_cap_10x_pcca"] else 2.0)
+    caps = {"VAULT_LLP": 0.20, "VAULT_HLP": 0.20}
+    caps.update({k: v for k, v in o["radar_caps"].items() if k in {b.id for b in books}})
+    kw = dict(c=0.10, venue_caps=caps, hl_cap=0.50, hl_share={"CARRY_KHL": 0.5, "VAULT_HLP": 1.0}, gated=gated,
+              leverage_cap=cap, transform=transform)
+    posts = posts or {}
+    table = capacity_table() if o["capacity"] else None
+    tc = al.transfer_cost_fn(o["transfers"], rates["eurusd"]["last_close"]) if o["transfers"] else None
+
+    def mean_at(capital):
+        def f(b, L):
+            if b.id != "CARRY_KHL":
+                return posts.get(b.id)
+            m, v = posts.get("CARRY_KHL", (b.m, b.v))
+            if o["decay"]:
+                m = m * al.decay_factor(o["decay"])
+            if table:
+                m = al.size_adjusted_mean(m, R510_NETTED, al.grid_cost(table, capital, L), L)
+            if tc:
+                m = m - tc(capital, L) / L
+            return m, v
+        return f
+
+    frac, passes = 1.0, 0
+    for passes in range(1, 5):
+        capital = max(frac, 0.05) * stake_eur
+        best = al.allocate(books, base, cash, mean_fn=mean_at(capital), **kw)
+        new = float(best["w"][0])
+        if not (table or tc) or abs(new - frac) < 0.005:
+            break
+        frac = new
+    if hl_yield and best["w"][0] >= w_hl10k:     # the HL yield needs > $10k on the HL account
+        books[0].yield_bp += hl_yield
+        alt = al.allocate(books, base, cash, mean_fn=mean_at(capital), **kw)
+        if alt["w"][0] >= w_hl10k and alt["info"]["growth"] > best["info"]["growth"]:
+            best = alt
+    best.update(ids=[b.id for b in books], cash=cash, base=base, capital_eur=capital, passes=passes,
+                ladder=ladder, eur=o["eur"],
+                carry_m_at_1x=mean_at(capital)(books[0], 1.0)[0] if (table or tc or o["decay"]) else books[0].m)
+    return best
+
+
+def summarize_v2(best, stake_eur):
+    """Owner figures of one v2 allocation (full and half Kelly): EUR/yr after tax, the ladder alone, the 1-in-20
+    loss, CVaR95, P(beat the ladder over one year). The cash left sits in the ladder at its own blended rate."""
+    from lab import eur_base as eb
+    lad = best["ladder"]
+    alone = eb.cash_ladder(stake_eur, lad)[0] if best["eur"] else best["cash"]
+    out = {}
+    for f in (1.0, 0.5):
+        w = best["w"] * f
+        left = (1.0 - w.sum()) * stake_eur
+        r_left = (eb.cash_ladder(left, lad)[0] if left > 0 else 0.0) if best["eur"] else best["cash"]
+        rp = best["R"] @ w + (1.0 - w.sum()) * r_left
+        loss = -rp
+        out[str(f)] = {"weights": {i: round(float(x), 4) for i, x in zip(best["ids"], w)},
+                       "leverage": best["leverage"], "eur_yr": float(rp.mean() * stake_eur),
+                       "ladder_eur_yr": float(alone * stake_eur), "over_ladder_eur_yr": float((rp.mean() - alone) * stake_eur),
+                       "one_in_20_loss_pct": 100 * float(np.quantile(loss, 0.95)),
+                       "one_in_20_loss_eur": float(np.quantile(loss, 0.95) * stake_eur),
+                       "cvar95_pct": 100 * al._cvar(loss), "p_beat_ladder": float((rp > alone).mean()),
+                       "p_loss20": float((loss >= 0.20).mean()), "carry_capital_eur": float(best["capital_eur"]),
+                       "carry_m_at_1x_bp_day": float(best["carry_m_at_1x"]), "passes": best["passes"]}
+    return out
+
+
+def tails(_args):
+    """Hook 1 reconciliation (offline, needs data/tail_evt_20261222): why the v1 Pareto tail is too thin at 1 day
+    but heavier at one year. Realized basket exceedances (852 out-of-sample days to 2026-09-30) against each tail's
+    expected count, and CARRY_KHL alone in the allocator's scenarios (with its venue shocks and crash days) at 1, 1.5
+    and 2x. Writes docs/reviews/allocator_v2_20261223/tails.json."""
+    import pyarrow.parquet as pq
+    d = json.loads(TAIL_SUMMARY.read_text())
+    tails_ = {"current": {"alpha": d["alloc_alpha"], "down": BASKET["down"], "up": BASKET["up"]},
+              "evt1": tail_hook("evt1"), "evt": tail_hook("evt")}
+    p0 = 1.5 / STRESS_DAYS
+    t_cut = (dt.date(2026, 10, 1) - dt.date(1970, 1, 1)).days       # filter at read time: rows < 2026-10-01 only
+    f = pq.read_table(ROOT / "data/tail_evt_20261222/derived/forecasts_k1.parquet", columns=["t", "side", "x", "venue"],
+                      filters=[("kind", "==", "basket"), ("t", "<", t_cut)]).to_pandas()
+    legs = {"kraken_long": ("kraken", "down", 0.05), "hl_short": ("hyperliquid", "up", liquidation.hl_maintenance_rate(3))}
+    out = {"p0": p0, "tails": tails_, "window": [str(dt.date(1970, 1, 1) + dt.timedelta(days=int(f.t.min()))),
+                                                 str(dt.date(1970, 1, 1) + dt.timedelta(days=int(f.t.max())))],
+           "exceedances": [], "one_year": []}
+    gx = d["grid_x"]
+    for leg, (venue, side, mm) in legs.items():
+        x = f[(f.venue == venue) & (f.side == side)].x.to_numpy()
+        n = len(x)
+        sgn = +1 if side == "down" else -1
+        for thr in (0.10, 0.15, 0.20, 0.30) + tuple(round(al.account_liq_move(L, mm, sgn), 4) for L in (1.5, 2.0)):
+            row = {"leg": leg, "x": thr, "days": n, "observed": int((x >= thr).sum())}
+            for name, tl in tails_.items():
+                a = tl.get("alpha_" + side, tl["alpha"])
+                row["expected_" + name] = n * p0 * (thr / tl[side]) ** -a
+            gf = d["hook"]["grid_freq"][venue][side]
+            row["expected_conditional_evt"] = n * gf[gx.index(thr)] if thr in gx else None
+            out["exceedances"].append(row)
+    pop = load_population()
+    post = posteriors(pop)
+    rates = json.loads(RATES.read_text())
+    books, shocks, crash, b0, *_ = build(pop, post, load_checks(None), rates, 2000.0)
+    carry = books[0]
+    variants = [("current", b0, shocks, True), ("current, no venue shocks", b0, [], True),
+                ("current, no bootstrap noise", b0, shocks, False),
+                ("current, no crash floor", {**b0, "crash_down": 0.0, "crash_up": 0.0}, shocks, True),
+                ("current, p0 fixed at its mean", {**b0, "events": 1.5e6 - 0.5, "days": STRESS_DAYS * 1e6}, shocks, True),
+                ("evt1 (TAILEVT one index)", {**b0, **tails_["evt1"]}, shocks, True),
+                ("evt (one index per side)", {**b0, **tails_["evt"]}, shocks, True)]
+    for name, bk, shk, noise in variants:
+        bb = al.Book(**{**carry.__dict__, "noise": carry.noise if noise else None, "noise_sum_sd": None})
+        base = al.scenario_base([bb], shk, crash, bk, S=20_000, seed=SEED)
+        for L in (1.0, 1.5, 2.0):
+            r = al.book_returns(bb, base, L)
+            xl, xs = al.account_liq_move(L, bb.mm[0], +1), al.account_liq_move(L, bb.mm[1], -1)
+            out["one_year"].append({"tail": name, "L": L, "mean_pct": 100 * float(r.mean()),
+                                    "one_in_20_loss_pct": 100 * float(np.quantile(-r, 0.95)),
+                                    "p_liq_long": float((base["move_down"] >= xl).mean()),
+                                    "p_liq_short": float((base["move_up"] >= xs).mean()),
+                                    "short_liq_loss_pct": 100 * bb.venue_share[1] * L * (bb.mm[1] * (1 + xs) + bb.liq_extra),
+                                    "x_liq_long": xl, "x_liq_short": xs})
+    dest = ROOT / "docs/reviews/allocator_v2_20261223"
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "tails.json").write_text(json.dumps(out, indent=1, default=float) + "\n")
+    print(out["window"], {k: {kk: round(vv, 4) for kk, vv in v.items() if isinstance(vv, float)} for k, v in tails_.items()})
+    for r in out["exceedances"]:
+        print({k: (round(v, 3) if isinstance(v, float) else v) for k, v in r.items()})
+    for r in out["one_year"]:
+        print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items() if k not in ("x_liq_long",)})
+
+
+def run_v2(args):
+    o = v2_options(args)
+    pop = load_population()
+    rates = json.loads(RATES.read_text())
+    checks = load_checks(args.owner_checks)
+    S = args.S
+    post = posteriors(pop)
+    cash_bp = tbill.daily_from_discount(TBILL_DISCOUNT) / al.BP
+    table = [{"id": k, "prior_m": m0, "prior_s": math.sqrt(v0), "m": m, "s": math.sqrt(v),
+              "p_gt_cash": al.p_above(m, v, cash_bp), "p_gt_lab_hurdle": al.p_above(m, v, LAB_HURDLE_BP),
+              "p_gt_bar": al.p_above(m, v, STAKE_BAR_BP)} for k, (m, v, m0, v0) in post.items()]
+    done = {k: True for k in checks}
+    owner = []
+    for stake in sorted(set(STAKES_V2) | set(args.stake or [])):
+        for case, ch, gated in (("a", checks, False), ("b", done, True)):
+            best = run_alloc_v2(pop, post, ch, rates, stake, gated, S, o)
+            owner.append({"stake_eur": stake, "case": case, "gated": gated, **summarize_v2(best, stake)})
+    ref = 10000.0
+    summ = lambda b: summarize_v2(b, ref)["1.0"]  # noqa: E731
+    cal = calendar(pop, post, checks, rates, S, runner=lambda upd: run_alloc_v2(pop, post, checks, rates, ref, False,
+                                                                                 S, o, posts=upd), summarize_fn=summ)
+    sens = {}
+    for label, change in (("tail: current (legacy Pareto)", {"tail": "current"}), ("no capacity drag", {"capacity": False}),
+                          ("no transfer costs", {"transfers": None}), ("bootstrap block 10 d (legacy)", {"block": 10}),
+                          ("USD base before tax, T-bill cash", {"eur": False}),
+                          ("CARRY_KHL mean decays, half-life 3.9 months", {"decay": DECAY_DAYS})):
+        sens[label] = summ(run_alloc_v2(pop, post, checks, rates, ref, False, S, {**o, **change}))
+    stop = None
+    if args.ledger:
+        led = pd.read_csv(outside_repo(args.ledger))
+        stop = al.stop_rule(led["pnl"].to_numpy(float), float(args.ledger_stake or STAKES[0]),
+                            hurdle_bp=rates["eur_cash"]["livret_a_pct"] / 100 / al.DAYS / al.BP)
+    hooks = {"tail": o["tail"], "tail_basket": tail_hook(o["tail"]) if o["tail"] != "current" else None,
+             "capacity": capacity_table() if o["capacity"] else None, "r510_netted_bp_day": R510_NETTED,
+             "transfers": o["transfers"], "eur_after_tax": o["eur"], "pfu": FLAT_TAX, "usd_share": o["usd_share"],
+             "ladder": ladder_spec(rates, o["lep"]), "bootstrap_block_days": o["block"], "radar": o["radar"],
+             "radar_caps": o["radar_caps"]}
+    today = dt.date.today().isoformat()
+    js = {"schema": "allocator/2", "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+          "seed": SEED, "S": S, "hooks": hooks, "owner_checks": checks, "r510_go_real": r510_gate(),
+          "posterior": table, "owner_table": owner, "calendar_stake_eur": ref, "calendar": cal,
+          "sensitivity_10k_paper": sens, "stop_rule": stop}
+    out = Path(args.out_dir) if args.out_dir else OUT
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "allocation.json").write_text(json.dumps(js, indent=1, default=float) + "\n")
+    (out / f"{today}.md").write_text(report_v2(js, today))
+    print(f"wrote {out}/{today}.md and allocation.json")
+
+
+def fmt_w2(w, lev):
+    parts = [f"{k.replace('VAULT_', '').replace('_CLAMP', '')} {100 * v:.0f}%" +
+             (f" @{lev[k]:g}x" if k in ("CARRY_KHL", "ORDERLY_CLAMP") else "") for k, v in w.items() if v > 0.0005]
+    return ", ".join(parts) or "cash 100%"
+
+
+def report_v2(js, today):
+    P = {r["id"]: r for r in js["posterior"]}
+    c = P["CARRY_KHL"]
+    rows = {(r["stake_eur"], r["case"]): r for r in js["owner_table"]}
+    a10, b10 = rows[(10000.0, "a")]["1.0"], rows[(10000.0, "b")]["1.0"]
+    h = js["hooks"]
+    L = [f"# Allocateur bayésien v2, sortie du {today} (information, pas des ordres)", "",
+         "## Résumé pour le propriétaire",
+         f"- **Argent réel aujourd'hui : 100 % cash** (Livret A puis LDDS). Contrôles propriétaire faits : "
+         f"{sum(js['owner_checks'].values())}/{len(js['owner_checks'])}.",
+         f"- Tout est compté **en euros, après la flat tax de 31,4 %**, contre l'échelle Livret A / LDDS / fonds "
+         f"monétaire. Le carry Kraken + Hyperliquid vaut a posteriori {c['m']:.2f} ± {c['s']:.2f} pb/jour avant coûts de "
+         "taille et de virements.",
+         f"- **Sur 10 000 € (papier, contrôles d'aujourd'hui) :** {fmt_w2(a10['weights'], a10['leverage'])} ; "
+         f"{a10['eur_yr']:.0f} €/an après impôt contre {a10['ladder_eur_yr']:.0f} € pour l'échelle seule "
+         f"({a10['over_ladder_eur_yr']:+.0f} €), perte 1 année sur 20 {a10['one_in_20_loss_pct']:.1f} %, "
+         f"P(battre l'échelle) {100 * a10['p_beat_ladder']:.0f} %.",
+         f"- **Si tous les contrôles passent (10 000 €, seul CARRY_KHL autorisé) :** "
+         f"{fmt_w2(b10['weights'], b10['leverage'])} ; {b10['over_ladder_eur_yr']:+.0f} €/an sur l'échelle.",
+         (f"- Les virements entre comptes coûtent par défaut {h['transfers']['usd_per_week']} $ par semaine "
+          "(frais de retrait publics) : à 2 000 € c'est l'essentiel du gain. Le tableau de REBALANCE remplacera ce défaut."
+          if "usd_per_week" in h["transfers"] else
+          "- Les virements entre comptes suivent le tableau de REBALANCE (`research/allocator/transfer_costs.json`, "
+          "règle de bande vérifiée chaque jour) ; à 2 000 € ils coûtent "
+          + ", ".join(f"{r['bp_day']:.2f} pb/jour à {r['leverage']:g}x"
+                      for r in sorted(h["transfers"].get("rows", []), key=lambda r: r["leverage"])
+                      if r.get("stake_eur") == 2000)
+          + "."),
+         "", "## Owner table (EUR after the 31.4%% PFU; paper; S %d, seed %d)" % (js["S"], js["seed"]),
+         "(a) today's owner checks, ungated paper; (b) all owner checks pass, gated (only go_real passes may hold).",
+         "| Stake | Case | Weights | €/yr after tax | Ladder alone | Over ladder | 1-in-20 loss | P(beat ladder) | Half Kelly over ladder |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    for (stake, case), r in sorted(rows.items()):
+        f1, f2 = r["1.0"], r["0.5"]
+        L.append(f"| {stake / 1000:g}k | {case} | {fmt_w2(f1['weights'], f1['leverage'])} | {f1['eur_yr']:.0f} | "
+                 f"{f1['ladder_eur_yr']:.0f} | {f1['over_ladder_eur_yr']:+.0f} | {f1['one_in_20_loss_pct']:.1f}% "
+                 f"({f1['one_in_20_loss_eur']:.0f} €) | {100 * f1['p_beat_ladder']:.0f}% | {f2['over_ladder_eur_yr']:+.0f} |")
+    L += ["", "## Decision calendar (paper allocation on 10k after each outcome, case a)",
+          "| Date | Read | Outcome | P | Posterior m ± s | Allocation after | Over ladder €/yr |", "|---|---|---|---|---|---|---|",
+          "| 2027-01-08 | R754 first event (macro monitor) | any | 1 | - | no change: R754 has no row here | - |"]
+    for r in js["calendar"]:
+        v = r["v2"]
+        L.append(f"| {r['date']} | {r['read']} | {r['outcome']} | {r['prob']:.2f} | {r['posterior_m']:.2f} ± "
+                 f"{r['posterior_s']:.2f} | {fmt_w2(v['weights'], v['leverage'])} | {v['over_ladder_eur_yr']:+.0f} |")
+    L += ["", "## Sensitivity (10k, case a): one hook off at a time",
+          "| Case | Weights | Over ladder €/yr | 1-in-20 loss | P(beat ladder) |", "|---|---|---|---|---|"]
+    for k, s in js["sensitivity_10k_paper"].items():
+        L.append(f"| {k} | {fmt_w2(s['weights'], s['leverage'])} | {s['over_ladder_eur_yr']:+.0f} | "
+                 f"{s['one_in_20_loss_pct']:.1f}% | {100 * s['p_beat_ladder']:.0f}% |")
+    tb = h["tail_basket"] or {}
+    L += ["", "Hooks: TAILEVT tail '%s' (alpha down %.2f / up %.2f, x0 down %.3f / up %.3f), CAPACITY drag at the "
+          "carry's own capital, transfer costs (%s), EURBASE EUR after tax with the French ladder (CARRY_KHL USD share "
+          "%.2f, h = 0), EDGESURVIVAL bootstrap block %d d, ANNOUNCE radar caps %s. `run --legacy` reproduces the v1 "
+          "output. Review: docs/reviews/allocator_v2_20261223.md." % (
+              h["tail"], tb.get("alpha_down", tb.get("alpha", float("nan"))),
+              tb.get("alpha_up", tb.get("alpha", float("nan"))), tb.get("down", float("nan")), tb.get("up", float("nan")),
+              (h["transfers"] or {}).get("source", "off"), h["usd_share"]["CARRY_KHL"], h["bootstrap_block_days"],
+              h["radar_caps"] or "none")]
+    if js["stop_rule"]:
+        L.append(f"- Owner ledger: **{js['stop_rule']['decision']}** (e-value {js['stop_rule']['e_value']:.3g}).")
+    L.append("")
+    return "\n".join(L)
+
+
 # ---- rates (network) -----------------------------------------------------------------------------------------------
 
 def rates(_args):
@@ -508,17 +874,42 @@ def rates(_args):
     print(json.dumps(out, indent=1))
 
 
+def run_cmd(args):
+    global OUT
+    if args.legacy:
+        if args.out_dir:
+            OUT = Path(args.out_dir)
+            OUT.mkdir(parents=True, exist_ok=True)
+        return run(args)
+    return run_v2(args)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
-    r.add_argument("--stake", type=float, nargs="*", help="stake(s) in EUR; 2k and 50k are always reported")
+    r.add_argument("--stake", type=float, nargs="*", help="stake(s) in EUR; 2k, 10k, 25k and 50k are always reported "
+                   "(2k and 50k with --legacy)")
     r.add_argument("--owner-checks", help="JSON of owner checks (research/allocator/owner_checks.example.json)")
     r.add_argument("--ledger", help="owner's daily P&L CSV (columns date,pnl in EUR), outside the repository")
     r.add_argument("--ledger-stake", type=float, help="the real stake behind the ledger, EUR (default 2000)")
     r.add_argument("--S", type=int, default=20_000)
-    r.set_defaults(fn=run)
+    r.add_argument("--out-dir", help="output folder (default research/allocator)")
+    r.add_argument("--legacy", action="store_true", help="the v1 allocator of 2026-12-22, no hook (USD, T-bill cash)")
+    r.add_argument("--tail", choices=("evt", "evt1", "current"), default="evt",
+                   help="basket tail: evt = conditional EVT per side (default), evt1 = TAILEVT's one-index hook, "
+                   "current = the v1 Pareto")
+    r.add_argument("--no-capacity", action="store_true", help="CAPACITY hook off (size-free carry mean)")
+    r.add_argument("--transfer-costs", help="transfer-cost table (default research/allocator/transfer_costs.json "
+                   "when present, else 2 USD a week)")
+    r.add_argument("--no-transfer-costs", action="store_true", help="transfer costs off")
+    r.add_argument("--usd-base", action="store_true", help="EURBASE hook off: USD before tax, T-bill cash")
+    r.add_argument("--lep", action="store_true", help="the owner is LEP-eligible (2.5%% tax-free to 10,000 EUR)")
+    r.add_argument("--block", type=int, help="bootstrap block of CARRY_KHL in days (default: its episode life)")
+    r.add_argument("--no-radar", action="store_true", help="ANNOUNCE hook off (no radar caps)")
+    r.set_defaults(fn=run_cmd)
     sub.add_parser("rates").set_defaults(fn=rates)
+    sub.add_parser("tails").set_defaults(fn=tails)
     args = ap.parse_args(argv)
     args.fn(args)
 

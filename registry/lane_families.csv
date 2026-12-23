@@ -373,6 +373,8 @@ market_rule_v1,charts
 ps_poststress_v1,carry
 hd_hedgedemand_v1,carry
 x_dynscreen_v1,carry
+x_timing_v1,carry
 x_cascade_v1,carry
+x_bubble_v1,charts
 x_deepbid_v1,micro
 x_convex_v1,charts
