@@ -591,6 +591,7 @@ line is the first line of the script's own docstring.
 - [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
 - [`carry_timing.py`](carry_timing.py): Timing budget of the forward carry books: how many more `late` days each can take before its frozen read is labelled "degraded timing".
 - [`carte.py`](carte.py): Generate the owner's French map of every registered experiment, grouped by family (docs/guides/CARTE.fr.md).
+- [`cascade_run.py`](cascade_run.py): R870 x_cascade_v1: Hawkes endogeneity (G1, G1c) and Kraken leverage gauges (G2, G3) against the days that bring a 2x carry leg near liquidation, beyond TAILEVT's EVT forecast, and a dynamic 2x/1x ...
 - [`catalog.py`](catalog.py): Plain-language catalogs of the repository's folders, rebuilt from what the files already say.
 - [`check.py`](check.py): One offline unittest entry point: full release gate or bounded feedback.
 - [`clock_check.py`](clock_check.py): Local clock check against three public exchange clocks, and a gradual correction (data collection support only).

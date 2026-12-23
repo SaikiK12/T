@@ -63,14 +63,16 @@ dashboard/                            10  the Control Room page served by server
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
 docs/                                758  reading guides, rules, method dossiers, reviews and provenance
+docs/                                757  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        115  one provenance record per data folder
   reviews/                           476  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           475  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4538  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 145  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4549  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 146  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            490  received sources, research designs and prototypes
@@ -454,6 +456,7 @@ Read by task, not the whole list.
   - [Capacity of the Kraken-long / Hyperliquid-short carry: measured Kraken taker impact (square-root fit by class), capacity curve 2k-100k EUR, M1240/M1232 (2026-12-23, French summary)](docs/reviews/kraken_capacity_20261223.md)
   - [Dynamic rules against the static carry rule: R630 gate-0 screen of BOCPD, adaptive conformal, discounted Thompson and 60-day selection, NULL0 for all four (2026-12-23, French summary)](docs/reviews/dynscreen_20261223.md)
   - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 23 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
+  - [Self-exciting cascades and leverage build-up as a dynamic 2x cap: Hawkes branching ratio of extreme 1m moves, Kraken OI/volume and liquidation share vs EVT, R870 NULL0 (2026-12-23, French summary)](docs/reviews/cascade_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
