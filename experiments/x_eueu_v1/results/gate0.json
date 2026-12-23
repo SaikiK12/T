@@ -1,0 +1,772 @@
+{
+ "made_utc": "2026-12-23T16:06:24Z",
+ "cut_ms": 1790812800000,
+ "kraken_bitstamp": {
+  "gap_kraken_minus_venue": {
+   "coins": 14,
+   "coin_days": 3482,
+   "days": 284,
+   "first": "2025-12-19",
+   "last": "2026-09-30",
+   "mean_bp": -0.08774409164531648,
+   "mean_abs_bp": 4.4430666135642545,
+   "sd_coin_day_bp": 7.047035080774296,
+   "day_mean_bp": 0.06440289386614675,
+   "t_nw10": 0.11656914113346417,
+   "t_day_cluster": 0.32609816000461883,
+   "abs_mean_of_coin_means_bp": 2.2291696108601817,
+   "mean_run_days": 5.031791907514451,
+   "median_coin_ar1": 0.7459026271086484,
+   "pooled_ar1": 0.8712252800208002,
+   "per_coin": [
+    {
+     "coin": "ADA",
+     "days": 267,
+     "mean_bp": 2.643871225412825,
+     "mean_abs_bp": 3.9440762922491848,
+     "ar1": 0.7301429889158862,
+     "mean_run": 7.416666666666667,
+     "share_pos": 0.7640449438202247
+    },
+    {
+     "coin": "ASTER",
+     "days": 173,
+     "mean_bp": -1.0266333813145403,
+     "mean_abs_bp": 8.301368713472637,
+     "ar1": 0.7135368342410937,
+     "mean_run": 4.119047619047619,
+     "share_pos": 0.5086705202312138
+    },
+    {
+     "coin": "AVAX",
+     "days": 279,
+     "mean_bp": 0.6931121005655249,
+     "mean_abs_bp": 3.025706695479785,
+     "ar1": 0.7616622653014105,
+     "mean_run": 4.359375,
+     "share_pos": 0.6344086021505376
+    },
+    {
+     "coin": "BTC",
+     "days": 283,
+     "mean_bp": -1.3144804708085656,
+     "mean_abs_bp": 2.3668432812359583,
+     "ar1": 0.8859568866929705,
+     "mean_run": 4.716666666666667,
+     "share_pos": 0.47703180212014135
+    },
+    {
+     "coin": "DOGE",
+     "days": 281,
+     "mean_bp": 1.7603002336538152,
+     "mean_abs_bp": 2.4812549576420992,
+     "ar1": 0.6616699197858962,
+     "mean_run": 7.205128205128205,
+     "share_pos": 0.8505338078291815
+    },
+    {
+     "coin": "ENA",
+     "days": 272,
+     "mean_bp": -0.34531320398780935,
+     "mean_abs_bp": 3.1080804769804087,
+     "ar1": 0.5122649505646745,
+     "mean_run": 3.8309859154929575,
+     "share_pos": 0.39705882352941174
+    },
+    {
+     "coin": "ETH",
+     "days": 281,
+     "mean_bp": 0.2503740272022919,
+     "mean_abs_bp": 3.369608123046729,
+     "ar1": 0.8760559521029682,
+     "mean_run": 8.515151515151516,
+     "share_pos": 0.6298932384341637
+    },
+    {
+     "coin": "HYPE",
+     "days": 207,
+     "mean_bp": 4.2099338204033225,
+     "mean_abs_bp": 8.62842612395491,
+     "ar1": 0.6450160360904565,
+     "mean_run": 4.813953488372093,
+     "share_pos": 0.714975845410628
+    },
+    {
+     "coin": "LINK",
+     "days": 267,
+     "mean_bp": 0.9718175309473088,
+     "mean_abs_bp": 4.428418476731083,
+     "ar1": 0.77695333507199,
+     "mean_run": 5.134615384615385,
+     "share_pos": 0.7453183520599251
+    },
+    {
+     "coin": "PAXG",
+     "days": 152,
+     "mean_bp": 4.555019448099386,
+     "mean_abs_bp": 5.397683425661566,
+     "ar1": 0.6213978972034333,
+     "mean_run": 7.238095238095238,
+     "share_pos": 0.8486842105263158
+    },
+    {
+     "coin": "SOL",
+     "days": 280,
+     "mean_bp": -3.8973606278409885,
+     "mean_abs_bp": 5.81336336371078,
+     "ar1": 0.9079746982837695,
+     "mean_run": 5.714285714285714,
+     "share_pos": 0.46785714285714286
+    },
+    {
+     "coin": "SUI",
+     "days": 280,
+     "mean_bp": -1.6122856057247898,
+     "mean_abs_bp": 3.8310843363124376,
+     "ar1": 0.8201638121358383,
+     "mean_run": 3.888888888888889,
+     "share_pos": 0.45
+    },
+    {
+     "coin": "TAO",
+     "days": 180,
+     "mean_bp": -7.8840946642685505,
+     "mean_abs_bp": 9.813060703881956,
+     "ar1": 0.8825110904075532,
+     "mean_run": 4.285714285714286,
+     "share_pos": 0.2833333333333333
+    },
+    {
+     "coin": "XRP",
+     "days": 280,
+     "mean_bp": 0.043778211812823285,
+     "mean_abs_bp": 2.5798480520603264,
+     "ar1": 0.6177313458460612,
+     "mean_run": 4.117647058823529,
+     "share_pos": 0.6571428571428571
+    }
+   ]
+  },
+  "coins_book": [
+   "BTC",
+   "ETH",
+   "SOL",
+   "XRP",
+   "DOGE",
+   "ADA",
+   "LINK",
+   "HYPE",
+   "SUI",
+   "AVAX",
+   "ENA",
+   "TAO",
+   "ASTER",
+   "PAXG"
+  ],
+  "book_r275": {
+   "k": 3,
+   "w0": "2025-12-31",
+   "days": 273,
+   "trades": 15,
+   "net_1x_bp": 1.8412268094027542,
+   "net_1x_t": 5.667959550909087,
+   "net_2x_bp": 1.5848165529924976,
+   "net_2x_t": 4.457325219184863,
+   "net_3x_bp": 1.328406296582241,
+   "net_3x_t": 3.321630953595671,
+   "net_fees_bp": 1.9785894467653915,
+   "net_fees_t": 6.2716007475599005,
+   "fee_bp_per_leg_side": 3.25,
+   "funding_bp": 2.1194563239390063,
+   "held_mean": 2.9963369963369964,
+   "mean_hold_days": 54.53333333333333,
+   "short_first_venue_share": 0.6,
+   "halves_net_2x_bp": [
+    0.9313439236186892,
+    2.2335193091591976
+   ],
+   "top10_day_share_2x": 0.4275494230961223
+  },
+  "khl_same_coins_book": {
+   "k": 3,
+   "w0": "2025-12-31",
+   "days": 273,
+   "trades": 17,
+   "net_1x_bp": 1.060248279540205,
+   "net_1x_t": 4.136934755837595,
+   "net_2x_bp": 0.7696499889419144,
+   "net_2x_t": 2.6160924821397873,
+   "net_3x_bp": 0.4790516983436241,
+   "net_3x_t": 1.3977648252576604,
+   "net_fees_bp": 1.1536548729467986,
+   "net_fees_t": 4.666877610189637,
+   "fee_bp_per_leg_side": 4.75,
+   "funding_bp": 1.3092033342778473,
+   "held_mean": 2.9926739926739927,
+   "mean_hold_days": 48.05882352941177,
+   "short_first_venue_share": 0.29411764705882354
+  },
+  "vs_carry_khl_same_days": {
+   "1x": {
+    "pair_bp": 1.8412268094027542,
+    "khl_same_days_bp": 1.060248279540205,
+    "share_kept": 1.7365996672036421,
+    "pair_minus_khl_bp": 0.7809785298625488,
+    "pair_minus_khl_t": 1.9652440336443804
+   },
+   "2x": {
+    "pair_bp": 1.5848165529924976,
+    "khl_same_days_bp": 0.7696499889419144,
+    "share_kept": 2.059139317563355,
+    "pair_minus_khl_bp": 0.8151665640505833,
+    "pair_minus_khl_t": 1.9750711243296926
+   },
+   "3x": {
+    "pair_bp": 1.328406296582241,
+    "khl_same_days_bp": 0.4790516983436241,
+    "share_kept": 2.772991518818026,
+    "pair_minus_khl_bp": 0.8493545982386171,
+    "pair_minus_khl_t": 1.932273075942315
+   },
+   "fees": {
+    "pair_bp": 1.9785894467653915,
+    "khl_same_days_bp": 1.1536548729467986,
+    "share_kept": 1.7150618379580451,
+    "pair_minus_khl_bp": 0.8249345738185928,
+    "pair_minus_khl_t": 2.0965325403887327
+   }
+  },
+  "vs_cash": {
+   "1x": {
+    "days": 273,
+    "net_bp": 1.841226809402754,
+    "t_excess_over_cash": 2.1894123888650925
+   },
+   "2x": {
+    "days": 273,
+    "net_bp": 1.5848165529924974,
+    "t_excess_over_cash": 1.2791797813622314
+   },
+   "3x": {
+    "days": 273,
+    "net_bp": 1.328406296582241,
+    "t_excess_over_cash": 0.4961076274716789
+   },
+   "fees": {
+    "days": 273,
+    "net_bp": 1.9785894467653913,
+    "t_excess_over_cash": 2.6898021807433206
+   }
+  },
+  "trades": [
+   {
+    "coin": "DOGE",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 30,
+    "exit_day": 153,
+    "spread_in": 0.16535770226438054,
+    "reason": "spread",
+    "price_pnl": 0.0005076628170348063,
+    "funding_pnl": 0.028913836306826427,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "SUI",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 30,
+    "exit_day": 68,
+    "spread_in": 0.05134123469859914,
+    "reason": "spread",
+    "price_pnl": -0.00036914352474612215,
+    "funding_pnl": 0.007127932099024432,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ETH",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 31,
+    "exit_day": 50,
+    "spread_in": 0.055523673302067054,
+    "reason": "spread",
+    "price_pnl": -0.0011165746417486767,
+    "funding_pnl": 0.0019432108839841384,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "XRP",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 50,
+    "exit_day": 133,
+    "spread_in": 0.05146756275152951,
+    "reason": "spread",
+    "price_pnl": -0.0010758493073192543,
+    "funding_pnl": 0.012319261514077319,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "SOL",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 68,
+    "exit_day": 107,
+    "spread_in": 0.10616429843508568,
+    "reason": "spread",
+    "price_pnl": 0.00025338669172150774,
+    "funding_pnl": 0.00563765137768433,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ETH",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 107,
+    "exit_day": 183,
+    "spread_in": 0.12736514889928116,
+    "reason": "spread",
+    "price_pnl": -0.0018369754336670502,
+    "funding_pnl": 0.02361799130091959,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "HYPE",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 133,
+    "exit_day": 264,
+    "spread_in": 0.49026064310985185,
+    "reason": "spread",
+    "price_pnl": 0.003048708346899621,
+    "funding_pnl": 0.09078506859934274,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ADA",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 153,
+    "exit_day": 267,
+    "spread_in": 0.13848712456279333,
+    "reason": "spread",
+    "price_pnl": -0.0005206899957383667,
+    "funding_pnl": 0.03321171431363416,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "PAXG",
+    "long": "bitstamp",
+    "short": "kraken",
+    "entry_day": 183,
+    "exit_day": 269,
+    "spread_in": 0.2547056682837095,
+    "reason": "spread",
+    "price_pnl": -0.004504759790236813,
+    "funding_pnl": 0.0380155547858043,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "SOL",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 264,
+    "exit_day": 297,
+    "spread_in": 0.5312918914363138,
+    "reason": "spread",
+    "price_pnl": 0.002103458112132599,
+    "funding_pnl": 0.018143692815609815,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "TAO",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 267,
+    "exit_day": 303,
+    "spread_in": 0.859790741809218,
+    "reason": "end",
+    "price_pnl": 0.0028391092055537583,
+    "funding_pnl": 0.07818845453718383,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "HYPE",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 269,
+    "exit_day": 293,
+    "spread_in": 0.4487023059469088,
+    "reason": "spread",
+    "price_pnl": 0.0009823701912135227,
+    "funding_pnl": 0.007621544437258167,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "SUI",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 293,
+    "exit_day": 300,
+    "spread_in": 0.29386186652564955,
+    "reason": "spread",
+    "price_pnl": 0.00022372632027143485,
+    "funding_pnl": -0.0014802477392324073,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ASTER",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 297,
+    "exit_day": 303,
+    "spread_in": 0.31965866219265987,
+    "reason": "end",
+    "price_pnl": -0.00369349741625649,
+    "funding_pnl": -0.0003327111957453331,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "LINK",
+    "long": "kraken",
+    "short": "bitstamp",
+    "entry_day": 300,
+    "exit_day": 303,
+    "spread_in": 0.3063320957683036,
+    "reason": "end",
+    "price_pnl": -0.00041492605615270003,
+    "funding_pnl": 0.003453991824837744,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   }
+  ]
+ },
+ "kraken_onetrading": {
+  "gap_kraken_minus_venue": {
+   "coins": 10,
+   "coin_days": 2535,
+   "days": 279,
+   "first": "2025-12-19",
+   "last": "2026-09-30",
+   "mean_bp": 7.1407318178998,
+   "mean_abs_bp": 8.089248769081808,
+   "sd_coin_day_bp": 9.069929394293775,
+   "day_mean_bp": 6.904834425179824,
+   "t_nw10": 12.417522558309463,
+   "t_day_cluster": 24.01755676388366,
+   "abs_mean_of_coin_means_bp": 7.2005731175088314,
+   "mean_run_days": 4.036624203821656,
+   "median_coin_ar1": 0.2557121984621765,
+   "pooled_ar1": 0.4155991986219382,
+   "per_coin": [
+    {
+     "coin": "ADA",
+     "days": 239,
+     "mean_bp": 9.597530412075274,
+     "mean_abs_bp": 10.712708274932876,
+     "ar1": 0.2525275805417686,
+     "mean_run": 4.192982456140351,
+     "share_pos": 0.8200836820083682
+    },
+    {
+     "coin": "BTC",
+     "days": 277,
+     "mean_bp": 5.395887107290819,
+     "mean_abs_bp": 5.69526692670441,
+     "ar1": 0.5870522569821698,
+     "mean_run": 5.326923076923077,
+     "share_pos": 0.8736462093862816
+    },
+    {
+     "coin": "DOGE",
+     "days": 238,
+     "mean_bp": 6.68683825466425,
+     "mean_abs_bp": 7.075100694340517,
+     "ar1": 0.19932924757228465,
+     "mean_run": 3.901639344262295,
+     "share_pos": 0.8487394957983193
+    },
+    {
+     "coin": "ETH",
+     "days": 277,
+     "mean_bp": 5.218095506675565,
+     "mean_abs_bp": 5.697266272427873,
+     "ar1": 0.5002688938051782,
+     "mean_run": 5.12962962962963,
+     "share_pos": 0.8664259927797834
+    },
+    {
+     "coin": "LINK",
+     "days": 246,
+     "mean_bp": 7.152903342426252,
+     "mean_abs_bp": 8.665865133241333,
+     "ar1": 0.20992601438583072,
+     "mean_run": 3.28,
+     "share_pos": 0.7804878048780488
+    },
+    {
+     "coin": "LTC",
+     "days": 246,
+     "mean_bp": 10.467562659417895,
+     "mean_abs_bp": 12.718068093567334,
+     "ar1": 0.3319472864655566,
+     "mean_run": 4.169491525423729,
+     "share_pos": 0.8211382113821138
+    },
+    {
+     "coin": "SOL",
+     "days": 247,
+     "mean_bp": 5.520652237994791,
+     "mean_abs_bp": 6.428608448610813,
+     "ar1": 0.34247693882181784,
+     "mean_run": 3.3835616438356166,
+     "share_pos": 0.8016194331983806
+    },
+    {
+     "coin": "SUI",
+     "days": 245,
+     "mean_bp": 8.194858751325505,
+     "mean_abs_bp": 8.77843382561914,
+     "ar1": 0.24995898246516388,
+     "mean_run": 4.298245614035087,
+     "share_pos": 0.8571428571428571
+    },
+    {
+     "coin": "TAO",
+     "days": 245,
+     "mean_bp": 7.223574349561229,
+     "mean_abs_bp": 8.837786786760116,
+     "ar1": 0.14186756453374189,
+     "mean_run": 3.1818181818181817,
+     "share_pos": 0.8204081632653061
+    },
+    {
+     "coin": "XRP",
+     "days": 275,
+     "mean_bp": 6.547828553656723,
+     "mean_abs_bp": 7.061871926785531,
+     "ar1": 0.25889681638258444,
+     "mean_run": 4.365079365079365,
+     "share_pos": 0.8654545454545455
+    }
+   ]
+  },
+  "coins_book": [
+   "BTC",
+   "ETH",
+   "XRP",
+   "SOL",
+   "LTC",
+   "SUI",
+   "TAO",
+   "DOGE",
+   "LINK",
+   "ADA"
+  ],
+  "book_r275": {
+   "k": 3,
+   "w0": "2026-02-09",
+   "days": 233,
+   "trades": 5,
+   "net_1x_bp": 3.125752351729319,
+   "net_1x_t": 9.176683325210458,
+   "net_2x_bp": 3.025609290212867,
+   "net_2x_t": 8.391975693790048,
+   "net_3x_bp": 2.925466228696415,
+   "net_3x_t": 7.585936390746921,
+   "net_fees_bp": 3.047068517680678,
+   "net_fees_t": 8.564041584173967,
+   "fee_bp_per_leg_side": 12.5,
+   "funding_bp": 3.3267051850549616,
+   "held_mean": 3.0,
+   "mean_hold_days": 139.8,
+   "short_first_venue_share": 1.0,
+   "halves_net_2x_bp": [
+    3.0258367137724433,
+    3.0253838104443975
+   ],
+   "top10_day_share_2x": 0.19574121113829226
+  },
+  "khl_same_coins_book": {
+   "k": 3,
+   "w0": "2025-12-31",
+   "days": 273,
+   "trades": 16,
+   "net_1x_bp": 0.8173096616948535,
+   "net_1x_t": 4.374825746432474,
+   "net_2x_bp": 0.5438053881905799,
+   "net_2x_t": 2.172531956099323,
+   "net_3x_bp": 0.27030111468630663,
+   "net_3x_t": 0.8390025471183749,
+   "net_fees_bp": 0.9052217496069415,
+   "net_fees_t": 5.331817450342449,
+   "fee_bp_per_leg_side": 4.75,
+   "funding_bp": 1.1205520781012304,
+   "held_mean": 2.9413919413919416,
+   "mean_hold_days": 50.1875,
+   "short_first_venue_share": 0.3125
+  },
+  "vs_carry_khl_same_days": {
+   "1x": {
+    "pair_bp": 3.125752351729319,
+    "khl_same_days_bp": 1.044464601330016,
+    "share_kept": 2.9926838571158862,
+    "pair_minus_khl_bp": 2.081287750399303,
+    "pair_minus_khl_t": 5.505594554567882
+   },
+   "2x": {
+    "pair_bp": 3.025609290212867,
+    "khl_same_days_bp": 0.8742213967520477,
+    "share_kept": 3.46091882611632,
+    "pair_minus_khl_bp": 2.1513878934608193,
+    "pair_minus_khl_t": 5.43189423499677
+   },
+   "3x": {
+    "pair_bp": 2.925466228696415,
+    "khl_same_days_bp": 0.7039781921740791,
+    "share_kept": 4.15562053088856,
+    "pair_minus_khl_bp": 2.2214880365223357,
+    "pair_minus_khl_t": 5.248109078489002
+   },
+   "fees": {
+    "pair_bp": 3.047068517680678,
+    "khl_same_days_bp": 1.0991856313729345,
+    "share_kept": 2.772114582570322,
+    "pair_minus_khl_bp": 1.9478828863077435,
+    "pair_minus_khl_t": 4.978991922463803
+   }
+  },
+  "vs_cash": {
+   "1x": {
+    "days": 233,
+    "net_bp": 3.1257523517293193,
+    "t_excess_over_cash": 5.859193329001765
+   },
+   "2x": {
+    "days": 233,
+    "net_bp": 3.0256092902128673,
+    "t_excess_over_cash": 5.257753253153775
+   },
+   "3x": {
+    "days": 233,
+    "net_bp": 2.925466228696415,
+    "t_excess_over_cash": 4.655768187997322
+   },
+   "fees": {
+    "days": 233,
+    "net_bp": 3.047068517680678,
+    "t_excess_over_cash": 5.388081826799475
+   }
+  },
+  "trades": [
+   {
+    "coin": "SOL",
+    "long": "onetrading",
+    "short": "kraken",
+    "entry_day": 70,
+    "exit_day": 186,
+    "spread_in": 0.3968518148178278,
+    "reason": "spread",
+    "price_pnl": -0.0014766013914562135,
+    "funding_pnl": 0.08379095085724936,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "XRP",
+    "long": "onetrading",
+    "short": "kraken",
+    "entry_day": 70,
+    "exit_day": 288,
+    "spread_in": 0.13342290553178485,
+    "reason": "spread",
+    "price_pnl": -0.0038554471655834633,
+    "funding_pnl": 0.12957169624508993,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ETH",
+    "long": "onetrading",
+    "short": "kraken",
+    "entry_day": 70,
+    "exit_day": 303,
+    "spread_in": 0.06689053005671683,
+    "reason": "end",
+    "price_pnl": -0.008415285946870509,
+    "funding_pnl": 0.12765908869387832,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "ADA",
+    "long": "onetrading",
+    "short": "kraken",
+    "entry_day": 186,
+    "exit_day": 303,
+    "spread_in": 0.5054063052627099,
+    "reason": "end",
+    "price_pnl": -0.0006253149495121088,
+    "funding_pnl": 0.1126140073586303,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   },
+   {
+    "coin": "LTC",
+    "long": "onetrading",
+    "short": "kraken",
+    "entry_day": 288,
+    "exit_day": 303,
+    "spread_in": 0.36646587624782806,
+    "reason": "end",
+    "price_pnl": 0.00027944335449752236,
+    "funding_pnl": 0.011437641715835733,
+    "unobserved": 0,
+    "jump_pnl": 0.0
+   }
+  ]
+ },
+ "pick_input_net_2x": {
+  "kraken_bitstamp": 1.5848165529924976,
+  "kraken_onetrading": 3.025609290212867
+ },
+ "t3_pair": "kraken_onetrading",
+ "panel_check": {
+  "BTC": {
+   "file_rows": 6900,
+   "panel_settled_rows": 6900,
+   "matched": 6900,
+   "hour_is_settle_minus_1h": true,
+   "max_abs_diff": 0.0
+  },
+  "SOL": {
+   "file_rows": 6901,
+   "panel_settled_rows": 6901,
+   "matched": 6901,
+   "hour_is_settle_minus_1h": true,
+   "max_abs_diff": 0.0
+  },
+  "TAO": {
+   "file_rows": 6901,
+   "panel_settled_rows": 6901,
+   "matched": 6901,
+   "hour_is_settle_minus_1h": true,
+   "max_abs_diff": 0.0
+  }
+ }
+}
