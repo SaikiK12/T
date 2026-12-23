@@ -3,6 +3,8 @@
     python scripts/twin_brazil_posthoc.py seen > experiments/twin_memory_v1/results/seen.txt         # a minute and a half; needs data/b3_twins/ and data/twin_shares/ (private quotes)
     python scripts/twin_brazil_posthoc.py pieces >> experiments/twin_memory_v1/results/seen.txt      # a minute and a half
     python scripts/twin_brazil_posthoc.py after > experiments/twin_brazil_v1/results/after.txt       # a minute and a half; written after the last look, opens 2020 to 2026
+    python scripts/twin_brazil_posthoc.py formula > experiments/twin_memory_v1/results/formula.txt   # a minute; the same
+    python scripts/twin_brazil_posthoc.py fills > experiments/twin_brazil_v1/results/fills.txt       # a minute; asked by the readers of the results: four ways to pass the order
 
 Net gain of a day out = what the gap gives back in a day, less the cost of a call spread over the days it lasts: net(N) = g(N) - C / H(N), N closes of memory. A habit that forgets
 walks towards the price and closes the call without a gain, so H grows with N; a habit that never forgets waits for a level that may be gone, so g can fall with N.
@@ -279,5 +281,133 @@ def after() -> None:
         print("5. 2,000 EUROS, on top of what the most traded shares do. The 56 pairs: middle quotes, spreads of 2026-12-23, years on which the line of 800 bp was found", *b, sep="\n")
 
 
+def one_formula(a: tuple) -> str:
+    """The memory the formula asks for on some years, beside what the two habits made on the same years."""
+    lab, start, end = a
+    if lab == "Brazil":
+        G, years, books = B.HERE.gap, np.array([d[:4] for d in B.HERE.days]), [[B.play(X, start, end)] for X in (B.HERE, R583.recalls(B.HERE))]
+    else:
+        T = P.Thin()
+        G, years, books = one_unit(T), T.year, [[europe(P.ALL, start, end, w)] for w in ((125, 250, 500), (10 ** 6,))]
+    Q = travel(G, (years >= start[:4]) & (years <= end[:4]))
+    again, (q, z) = np.sort([wanders(Q, s)[2] for s in range(12)]), (R583.by_quarter(b) for b in books)
+    return (f"   {lab} {start[:4]}-{end[:4]}, {len(Q)} lines: least error at {wanders(Q)[2]:.0f} closes (lines drawn again 12 times, least / middle / most: {' / '.join(f'{x:.0f}' for x in again[[0, 6, 11]])}) | "
+            f"habit of 125, 250, 500 closes {mean(books[0])}, all the past {mean(books[1])}, second less first {B.say(R583.paired(z, q))}")
+
+
+def formula() -> None:
+    print("Looked at on 2026-12-23 after the reads of R582 and R583. It decides nothing. DOES THE FORMULA SAY WHICH MEMORY EARNS MORE? Least-error memory sqrt(3 (2 T X + E) / P), beside the net of the two habits on the same years, bp a day of a whole place out")
+    B.HERE = B.Market(r for r in B.rows(1994, 2026) if r["date"] <= R583.SPAN[0][1])
+    spans = [("Brazil", *q) for q in (("1995-01-03", "2002-12-31"), ("2008-01-02", "2019-12-31"), *R583.SPAN)] + [("The owner's pairs", "2010-01-01", R.LEARN_END), ("The owner's pairs", *P.READ)]
+    with ProcessPoolExecutor(3) as ex:
+        print(*ex.map(one_formula, spans), sep="\n")
+
+HOW = {"screen": "as frozen: the quotes of the close are read, then traded", "limit": "decided the evening before, worst price written on the order", "ceiling": "decided the evening before, nothing done above 500 bp of cost",
+       "blind": "decided the evening before, traded at any price"}
+
+
+def orders(M, start: str, end: str, how: str, dist=None, places: int | None = None, fee: float = B.FEE) -> dict:
+    """R582's rule with four ways to pass the order. The distance is always the evening's before; what changes is when the cost is tested. "limit": the pair is bought no dearer, against the price
+    of the evening before, than what lets half of the distance pay, and sold at 500 bp under that price at worst."""
+    D, F, most = M.dist if dist is None else dist, B.filled(M.gap), places or len(M.lines)
+    a, z = next(i for i, d in enumerate(M.days) if d >= start), sum(d <= end for d in M.days)
+    quotes = lambda t, j, s, way, w: fee / w + (way[0] if s > 0 else way[1])[t, j]
+    into, home, usually = (M.to_a, M.to_b), (M.to_b, M.to_a), (M.usual_b, M.usual_a)
+    gain, gross, out, off, leap, held, trades = *(np.zeros(z) for _ in range(5)), {}, []
+    for t in range(max(a, 1), z - 1):
+        y = t - 1
+        for j, h in list(held.items()):
+            s = h["side"]
+            c, was, since = quotes(t, j, s, home, h["part"]), quotes(y, j, s, home, h["part"]), s * (F[t, j] - F[y, j])
+            h["quiet"] = 0 if not np.isnan(c) else h["quiet"] + 1
+            gone = h["quiet"] > 60
+            good = c <= {"screen": B.FAR, "limit": B.FAR + since, "ceiling": B.FAR if was <= B.FAR else -1, "blind": np.inf if was <= B.FAR else -1}[how]
+            if gone or (s * D[y, j] >= 0 and good):
+                c = B.FAR if gone else c
+                gain[t - 1] -= h["part"] * c
+                trades.append({**h, "line": M.lines[j], "to": M.days[t], "net": h["gross"] - h["paid"] - c, "end": "no quotes" if gone else "back"})
+                del held[j]
+        can = []
+        for j in np.where(M.fit[y] & (M.side[y] * D[y] <= -B.ENTER))[0]:
+            s, w = int(M.side[y, j]), min(1.0, B.CALM / max(M.swing[y, j], 1.0))
+            x, c, was, u = s * D[y, j], quotes(t, j, s, into, w), quotes(y, j, s, into, w), quotes(t, j, s, usually, w)
+            pays, dearer = min(B.FAR, -x / 2 - u), s * (F[t, j] - F[y, j])
+            good = c < {"screen": pays, "limit": pays - dearer, "ceiling": B.FAR if was < pays else -1, "blind": np.inf if was < pays else -1}[how]
+            if j not in held and good:
+                can.append((c + u + x / 2, j, c, s, w, x))
+        for _, j, c, s, w, x in sorted(can):
+            if len(held) < most and M.firm[j] not in {M.firm[k] for k in held}:
+                held[j] = dict(side=s, since=M.days[t], at=float(x), part=w, gross=0.0, paid=c, quiet=0)
+                gain[t] -= w * c
+        for j, h in held.items():
+            g = h["side"] * (F[t + 1, j] - F[t, j])
+            h["gross"] += g
+            gain[t], gross[t], out[t] = gain[t] + h["part"] * g, gross[t] + h["part"] * g, out[t] + h["part"]
+            off[t] += h["part"] * g if M.right[t + 1, j] else 0.0
+            leap[t] += h["part"] * g if abs(g) > B.JUMP else 0.0
+    for j, h in held.items():
+        c = float(np.nan_to_num(quotes(z - 1, j, h["side"], usually, h["part"]), nan=B.FAR))
+        gain[z - 2] -= h["part"] * c
+        trades.append({**h, "line": M.lines[j], "to": M.days[z - 1], "net": h["gross"] - h["paid"] - c, "end": "still held"})
+    on = np.zeros(z, bool)
+    on[max(a, 1):z - 1] = True
+    return dict(days=M.days[:z], gain=gain, gross=gross, out=out, off=off, leap=leap, on=on, trades=trades)
+
+
+def one_way(a: tuple) -> str:
+    how, lab, spans, mark, never = a
+    M, dist = B.HERE, R583.never(B.HERE) if never else None
+    b, five = ([orders(M, *q, how, dist, *k) for q in spans] for k in ((None,), (5, 50.0)))
+    if how == "screen":                                                                                  # the control: the frozen function gives the same books, call by call
+        for x, y in zip(b, (B.play(M, *q, dist=dist) for q in spans)):
+            assert len(x["trades"]) == len(y["trades"]) and np.allclose(x["gain"], y["gain"]) and np.allclose(x["out"], y["out"]), "the control differs from the frozen rule"
+    w, every, plain = B.verdict(b, mark)
+    n = sum(len(x["trades"]) for x in b)
+    return (f"   {lab}, {how:7s} {B.say(every)}, without right days {B.say(plain)} -> {w} | without moves above 1500 bp {mean(B.less(b, 'leap'))} | before costs {mean(b, 'gross')} | {n} calls, "
+            f"mean cost of a call {(sum(x['gross'].sum() for x in b) - sum(x['gain'].sum() for x in b)) / n:.0f} bp of a place | 5 places of 400 euros {mean(five, places=5)}")
+
+
+def one_memory(name: str) -> str:
+    M = B.HERE
+    D = B.kept(np.column_stack([B.distance(M.gap[:, j], windows=MEMORY[name]) for j in range(M.gap.shape[1])]))
+    b = [B.play(M, *q, dist=D) for q in R583.SPAN]
+    return f"   {name:20s} {channels(b, sum(len(x['trades']) for x in b))}"
+
+
+def fills() -> None:
+    """Asked by the two readers of the results (2026-12-23), after every read: it decides nothing. Does the word survive another way to pass the order?"""
+    print("Looked at on 2026-12-23 after the reads, asked by the two people who checked them. It decides nothing. bp a day of a whole place out, above the most traded class; errors: quarters as pieces.")
+    source = [r for r in B.rows(1994, 2026) if r["date"] <= R583.SPAN[0][1]]
+    B.HERE = M = B.Market(source)
+    todo = [(h, lab, spans, mark, never) for lab, spans, mark, never in (("all years read", B.LAST_LOOK, B.MARKS[1], False), ("first look", B.FIRST_LOOK, B.MARKS[0], False), ("2020-2026", R583.SPAN, R583.MARK, False),
+                                                                        ("2020-2026, never forgets", R583.SPAN, R583.MARK, True)) for h in HOW]
+    with ProcessPoolExecutor(3) as ex:
+        ways, single = ex.map(one_way, todo), ex.map(one_memory, MEMORY)
+        print("1. FOUR WAYS TO PASS THE ORDER", *(f"   {k}: {v}" for k, v in HOW.items()), *ways, sep="\n")
+        print("2. ONE WINDOW AT A TIME, Brazil 2020-2026", *single, sep="\n")
+    b = [B.play(M, *q) for q in R583.SPAN]
+    rare = B.average(M)
+    print("3. R582's habit, 2020-2026, less the average rare class on the same days, before costs:", B.say(R583.paired(R583.by_quarter([dict(x, gain=x["gross"]) for x in b]), R583.by_quarter([dict(x, gain=rare[:len(x["out"])] * x["out"]) for x in b]))))
+    every = [B.play(M, *q) for q in B.LAST_LOOK]
+    print("4. WITHOUT TELEBRAS, whose break-up of 1998 the file does not follow:", mean([B.play(B.without(M, "TELB"), *q) for q in B.LAST_LOOK]))
+    day = {(r["date"], r["code"]): float(r["value"]) for r in source}
+    calls = [h for x in every for h in x["trades"]]
+    rare_of = lambda h: h["line"][0 if h["side"] > 0 else 1]
+    v = np.array([(day.get((h["since"], rare_of(h)), 0.0), day.get((h["to"], rare_of(h)), 0.0), h["part"]) for h in calls])
+    print("5. REAIS TRADED BY THE RARE CLASS on the day of the way in and of the way out, 10% / 50% / 90% of the calls:", *(" / ".join(f"{q:,.0f}" for q in np.percentile(v[:, k], [10, 50, 90])) for k in (0, 1)),
+          "| calls whose part of a place of 12,000 reais is more than a tenth of that day's trade:", *(f"{np.mean(v[:, 2] * 12_000 > v[:, k] / 10):.0%}" for k in (0, 1)))
+    net = np.array([h["net"] for h in calls])
+    print(f"6. THE CALLS, all years read: mean {net.mean():+.0f}, middle {np.median(net):+.0f}, best {net.max():+.0f}, worst {net.min():+.0f}; {np.mean(net > 0):.0%} above zero; {len(calls) / sum(x['on'].sum() for x in every) * 252:.1f} a year, "
+          f"{sum(len(x['trades']) for x in b) / sum(x['on'].sum() for x in b) * 252:.1f} since 2020")
+    at = {d: i for i, d in enumerate(M.days)}
+    print("7. THE THREE MOVES NEAR A TRIPLING, which the protocol prints apart, and what the rule made of them")
+    for c, d in (("ARCZ3", "2009-11-17"), ("CTAX3", "2010-06-24"), ("CTAX3", "2010-06-25")):
+        for j in (j for j, x in enumerate(M.lines) if c in x and not np.isnan(M.gap[at[d], j])):
+            was = max(i for i in range(at[d]) if not np.isnan(M.gap[i, j]))
+            in_hand = [h for h in calls if h["line"] == M.lines[j] and at[h["since"]] <= was and at[h["to"]] >= at[d]]
+            print(f"   {'/'.join(M.lines[j])}, {M.days[was]} to {d}: the gap moved by {M.gap[at[d], j] - M.gap[was, j]:+.0f} bp;",
+                  "; ".join(f"held since {h['since']}, part {h['part']:.2f}, {h['part'] * h['side'] * (M.gap[at[d], j] - M.gap[was, j]):+.0f} bp of a place" for h in in_hand) or "not held")
+
+
 if __name__ == "__main__":
-    {"seen": seen, "pieces": pieces, "after": after}[sys.argv[1]]()
+    {"seen": seen, "pieces": pieces, "after": after, "formula": formula, "fills": fills}[sys.argv[1]]()

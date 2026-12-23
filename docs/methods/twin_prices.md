@@ -1,8 +1,8 @@
 # Twin prices: one company, two listed shares (dossier, opened 2026-12-23)
 
-**In one line:** the gap between two shares of one company wanders and comes slowly back, a tenth of it in a month; most of what a switch earns is only not holding the rare share while it is dear.
+**In one line:** the gap between two shares of one company wanders and comes slowly back, a tenth of it in a month. Near its habit nothing pays; far under it (800 bp or more) the rare share paid after costs, in one market, Brazil, mostly in shares that trade little, for whoever writes a price on the order.
 
-Register rows TWIN1 and TWIN2, method M609, lane R581 ([findings](../../experiments/twin_shares_v1/FINDINGS.md)). An adaptive policy in the sense of [adaptive_policy.md](adaptive_policy.md): what is understood (the gap comes back), what is believed and renewed each day (its habit), what a move costs.
+Register rows TWIN1 to TWIN3, methods M609 to M611, lanes R581 ([findings](../../experiments/twin_shares_v1/FINDINGS.md)), R582 ([findings](../../experiments/twin_brazil_v1/FINDINGS.md)), R583 ([findings](../../experiments/twin_memory_v1/FINDINGS.md)). An adaptive policy in the sense of [adaptive_policy.md](adaptive_policy.md): what is understood (the gap comes back), what is believed and renewed each day (its habit), what a move costs.
 
 ## The mechanism
 - **The two shares** carry the same company and nearly the same dividend (Volkswagen 5.20 and 5.26 €, KSB 26.50 and 26.76 €, Schindler equal, Swatch 5 for 1: company pages, read by a reader on 2026-12-23); they differ by votes, by index membership and by how much is traded.
@@ -30,8 +30,9 @@ Against holding half of each, one change earns 2zS / 2 − c, and the mean wait 
 | Paul Schultz, Sophie Shive, 2010 ([abstract](https://ideas.repec.org/a/eee/jfinec/v98y2010i3p524-549.html)) | American pairs | "appears to create abnormal profits after transactions costs" | abstract |
 | Fabio Braggion, Mariassunta Giannetti, 2017 ([paper](https://www.ecgi.global/sites/default/files/2026-10/fin-375-2013_changing_corporate_governance_norms_evidence_from_dual_class.pdf), table 7) | British shares with and without votes, 1955-1970, 191 months | per point of premium, the voting class earns 0.082 less a month over the next quarter (error 0.020): the premium closes by about a twelfth a month | table read |
 | John Paul Broussard, Mika Vaihekoski, 2022 ([paper](https://njb.fi/wp-content/uploads/2022/05/2_Broussard_Vaihekoski_1-22.pdf)) | Finnish gaps 1982-2018 | from 1993 "clearly lower and more stable" | parts |
+| Hang Seng Indexes, live since 22 July 2013 ([factsheet](https://www.hsi.com.hk/static/uploads/contents/en/dl_centre/factsheets/hscahsie.pdf), [note of 2021](https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/blog/content/20210914T000000.pdf)) | 163 Chinese companies listed in Shanghai or Shenzhen (A) and Hong Kong (H); each month the index moves to the cheaper class when the price ratio leaves 0.97 to 1.03: **parity as the habit, nothing learned** | 22 December 2021 to 30 September 2026, dollars, no dividend, no cost: +28.3%; the same companies in both classes by size +13.7%, H alone +26.3%, A alone +15.5% (probably counted in yuan). Against both classes +1.1 bp a day (error 1.4) | read; levels from the chart of [its page](https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscahsi) |
 
-None of the texts read says what someone gains who never sells short.
+None of the papers read says what someone gains who never sells short. The Hong Kong index does, for a rule whose habit is fixed at parity: the A shares have cost 20 to 40% more than the H shares since 2015 (note of 2021), so it holds H nearly all the time and earned what H earned. A habit that is learned is what makes it a strategy.
 
 ## What R581 taught (2020 to September 2026, read once)
 - **The gap comes back** in 87% of 52 pairs over 20 days, a tenth of the distance; half of it takes six to eleven months.
@@ -39,7 +40,21 @@ None of the texts read says what someone gains who never sells short.
 - **The pay is at the far end, not at the very end.** Seen from the liquid share, since 2020, the rare one earned 13 bp a day over the next month when it stood about 1,000 bp under its habit, nothing within 300 bp of it, and lost 11 a day under −1,600 (five pairs that kept falling). A round trip costs 127 bp in the middle pair.
 - **The gap of a rare class can also jump for good reasons:** Kelly's voting share tripled in a day when a buyer took control, Gray's swung by thousands of bp in 2025 and 2026.
 
+## What R582 and R583 taught (Brazil, the exchange's own bid and ask, read 2026-12-23)
+- **Far under its habit, the rare share paid after costs:** +2.76 bp a day of a whole place out (error 0.76) on 1995-2002 and 2008 to September 2026; +4.27 (0.88) before costs above the average rare class. The gain falls all along the distance, from +17 bp a day at −2,700 bp to −7 at +3,100.
+- **The order needs a price.** Decided the evening before with the worst price written on it: +2.95 (0.72). Traded at any price: +1.92 (0.84), and the word falls to UNDECIDED. Quotes in these shares can be 1,000 bp apart.
+- **Mostly in shares that trade little:** above 1 million reais a day for the rare class, +0.98 (0.90) only. A third of the sum comes from days when a gap jumped by more than 1,500 bp. The rare class was a preference share in a fifth of the calls, and these made 37% of the sum (+9.46, 2.64); the votes +1.94 (0.80).
+- **Memory of the habit.** On 2020 to 2026, years nobody had opened, the mean of three windows (125, 250, 500 closes) made +5.47 (1.03), never forgetting +1.87 (0.64), no more than the average rare share. On Brazil's older years never forgetting was ahead, unproven. One window at a time the order also turns over between the two periods: no single window is the good one.
+  The formula of the best memory, N = √(3·(2·T·X + E)/P) closes (P: variance a day of what stays for good; X, T: variance and mean life of what comes back; E: noise of the quotes), does not tell which one earns more.
+- **Cut the place when the gap moves a lot** (300 bp ÷ its usual move in 20 closes): one place of 2,000 € fell behind the common shares by 218% of its size at the worst in Brazil when never cut, 53% when cut; on the owner's pairs 65% and 19%.
+- **Left for 2,000 €:** on the owner's pairs, in sample, +1.7% a year on top of the shares with five places of 400 € (error 0.6), +3.2% with two of 1,000 € (1.1), in 2 to 3 calls a year. **The number of chances is the limit:** since 2020, 6 calls a year on 56 pairs, 21 in Brazil.
+
 ## Data and access
+- **Brazil:** the exchange's yearly files since 1986, free, bid and ask of the close, dead companies included (`scripts/run_twin_brazil.py fetch`). Interactive Brokers opened the market on 2025-12-11: 0.07% a trade, and a monthly fee that its pages do not agree on: 5 dollars on the Irish branch's [price list](https://www.interactivebrokers.ie/en/pricing/other-fees.php), 20 on a [help page](https://www.interactivebrokers.co.uk/support/faq/content/trade-stocks-b3-brasil-bolsa-1187290199).
+  That is 53 or 211 € a year: too much for 2,000 €, 0.5 or 2.1% of 10,000 €.
+- **Korea:** 114 preference shares listed, 79 of them under their ordinary share, by 41% on average ([Asia Business Daily, September 2026](https://view.asiae.co.kr/en/article/2026091616445516646)). Interactive Brokers opened it on 2026-05-07 ([release](https://www.interactivebrokers.ie/en/general/about/mediaRelations/5-7-26.php)): preference shares allowed, no short sale, no won kept on the account ([help page](https://www.interactivebrokers.co.uk/support/faq/content/trade-stocks-korea-stock-exchange-28216713)).
+  0.06% a trade, 4,000 won at least (2.60 €), custody 0.019% a year and no monthly fee on the same price list. Tax of 0.20% on each sale in 2026 ([EY](https://taxnews.ey.com/news/2026-0126-korea-enacts-2026-tax-reform-bill)). A call costs 144 bp of a place of 1,000 €, 300 bp of one of 400 €, before the spreads.
+  Prices: [aikstockdata.com](https://aikstockdata.com) gives each share's daily close, high, low and volume, about 1,700 days to today, free, no account, licence for non-profit use with the source named; no bid and ask. The exchange's own site and the state's portal need an account.
 - **Lang & Schwarz TradeCenter** (ls-tc.de): one value a day per line since 2008 to 2025 by line, the middle of its bid and ask, both classes from the same maker. Private use only: the quotes stay in `data/twin_shares/`, ignored by git. `scripts/run_twin_shares.py fetch`, `spread`, `count`.
   - Do they carry the real gap? Against New York's closing prices to 2019 (`newyork`): Alphabet 0.96, News Corp 0.90, same day; what differs is a noise of one day, 10 to 18 bp to 2017, 27 to 64 in 2018 and 2019.
   - On seven year ends printed in the companies' own reports (Carlsberg, Dräger, 2019 to 2025) the site's gap is −123 to +240 bp away from the home exchange's. The American rare lines were compared with nothing.
@@ -52,7 +67,11 @@ None of the texts read says what someone gains who never sells short.
 | Rung | State |
 |---|---|
 | a. Always in one of the two, places given to the pairs furthest from their habit, no short sale | **done, R581:** PAYS against half of each class, not proven against the liquid share |
-| a2. The rare class only when it is far under its habit (800 bp), against the ordinary share | **next, TWIN2:** a lead seen on R581's years; to be read once in Brazil, at the exchange's bid and ask |
+| a2. The rare class only when it is far under its habit (800 bp), against the most traded share | **done, R582 in Brazil:** PAYS after costs with a price on the order, mostly in shares that trade little |
+| a3. The same with a habit that never forgets | **done, R583:** PAYS, but 3.60 bp a day (error 1.10) less than the habit that learns on the same new years |
+| a4. a2 and a3 side by side on the owner's pairs, on paper, at the bid and ask of the day | **next, TWIN4;** more pairs first: the site has both classes of a dozen companies outside the 56 |
+| a5. a2 in Korea, about 115 preference shares, 2020 to September 2026 | **open, TWIN5:** data found (closes, no bid and ask), broker open, no monthly fee |
+| a6. a2 between Shanghai and Hong Kong, 163 companies | not started; Hong Kong's index shows the version that learns nothing |
 | b. The dear class sold short: twice the gain, the company's risk gone, a loan to pay | not started; needs the cost of borrowing by line |
 | c. Orders that wait inside the spread instead of paying it | not started; needs a venue with a book (Xetra, Stockholm) |
 | d. Classes about to merge: the discount, the vote, the date | not started; five cases found since 2013, one a year at most |
