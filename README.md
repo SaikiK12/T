@@ -82,7 +82,7 @@ research/                            493  received sources, research designs and
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             754  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               584  unittest suite, one module per script or lab module
+tests/                               585  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -91,6 +91,8 @@ package.json                              Node scripts for server.ts
 README.md                                 this page: the index
 requirements-net.in                       network dependencies (source)
 requirements-net.lock                     network dependencies (hashed lock)
+requirements-pytest.in                    pytest for the pytest-style test modules (source)
+requirements-pytest.lock                  pytest for the pytest-style test modules (hashed lock, read by checks.yml)
 requirements-test.in                      test dependencies (source)
 requirements-test.lock                    test dependencies (hashed lock, read by the workflows)
 rust-toolchain.toml                       Rust toolchain for engine/

@@ -36,13 +36,16 @@ jobs:
           uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
           # requests for the fetch scripts that tests import; its own lock, since a frozen PREREG hashes the one above
           uv pip install --require-hashes --python .venv/bin/python -r requirements-net.lock
+          # pytest for the pytest-style test modules, which scripts/check.py runs apart from unittest; its own lock too
+          uv pip install --require-hashes --python .venv/bin/python -r requirements-pytest.lock
       - name: Build and bind qx
         run: |
           rustup toolchain install 1.90.0 --profile minimal
           .venv/bin/python -m lab engine --execute --state-dir "$RUNNER_TEMP/quant-builds" --run-id "build_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}"
           cargo test --locked --release --manifest-path engine/Cargo.toml
       - name: Full Python gate
-        run: .venv/bin/python -m lab check --suite full --report "$RUNNER_TEMP/quant-full.json"
+        # --require-pytest: a missing pytest fails the gate instead of skipping the pytest-style modules
+        run: .venv/bin/python -m lab check --suite full --require-pytest --report "$RUNNER_TEMP/quant-full.json"
       - name: Canonical metadata integrity
         run: |
           .venv/bin/python -m lab integrity
