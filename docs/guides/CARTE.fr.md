@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 92 | 8 | 5 | 11 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 93 | 8 | 6 | 11 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **384** | **15** | **48** | **139** | **74** | **108** |
+| **Total** | **385** | **15** | **49** | **139** | **74** | **108** |
 
 <a id="carry"></a>
 
@@ -138,6 +138,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R871 | [`x_sizing_v1`](../../experiments/x_sizing_v1) | Gate-0 (seen data < 2026-10-01) sizing of the real two-direction Kraken/Hyperliquid carry book (R508's commit… | nul |
 | R882 | [`passive_hl_fwd`](../../experiments/passive_hl_fwd) | M1183 forward cost measurement: R514's passive-entry saving on the Hyperliquid legs R509 and R512 trade, from… | en cours |
 | R892 | [`passive_hl_touch_fwd`](../../experiments/passive_hl_touch_fwd) | M1184 forward cost measurement: the passive-entry saving at Hyperliquid's touch, every hour, on the carry's 3… | en cours |
+| R883 | [`x_segment_v1`](../../experiments/x_segment_v1) | Gate-0 (seen data < 2026-10-01) market-segmentation test of CARRY_KHL's Kraken-minus-Hyperliquid funding leve… | partiel |
 
 <a id="carry-tradfi"></a>
 
