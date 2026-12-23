@@ -138,6 +138,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
+- [`tail_evt`](tail_evt.py): Conditional extreme-value theory for the carry legs (method M1203; docs/reviews/tail_evt_20261222.md).
 - [`tape`](tape.py): Top-of-book and trade tape, one row per (venue, coin, second), for order-flow research on 1-60 s horizons (M264).
 - [`tbill`](tbill.py): The 3-month T-bill hurdle on an investment basis: DTB3 is a bank-discount rate, not a 365-day yield.
 - [`tearsheet`](tearsheet.py): Performance tear sheet for a daily return stream: quantstats' core metrics, plus the lab's honesty terms.
