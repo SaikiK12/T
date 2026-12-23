@@ -384,4 +384,5 @@ x_vaultlvr_v1,vaults
 passive_hl_fwd,carry
 passive_hl_touch_fwd,carry
 x_segment_v1,carry
+x_yieldtri_v1,carry
 newest_free_model_v1,portfolio

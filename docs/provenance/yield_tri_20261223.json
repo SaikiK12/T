@@ -1,0 +1,416 @@
+{
+ "folder": "data/yield_tri_20261223",
+ "source": "https://coins.llama.fi/chart/coingecko:<id>?start=..&span=<=500&period=1d for ethereum, solana, wrapped-steth, staked-ether, wrapped-eeth, rocket-pool-eth, coinbase-wrapped-staked-eth, jito-staked-sol, jupiter-staked-sol, msol (2021-01-01..2026-09-30, 500-day chunks) and https://yields.llama.fi/chart/<pool> for lido STETH 747c1d2a, ether.fi-stake WEETH 46bd2bdf, rocket-pool RETH d4b3c522, coinbase CBETH 0f45d730, jito JITOSOL 0e7d0722, jupiter JUPSOL 52bd72a7, marinade MSOL b3f93865 (pool ids from data/defi_yields/raw/pools_2026-12-21.json). At most 2 requests a second. Neither API filters by end date for every case: each body was parsed in memory and every point at or after 2026-10-01T00:00:00Z was dropped before writing; fetch_log.json keeps the sha256 of each body as received and of the cut file as written.",
+ "script": "scripts/yieldtri_fetch.py",
+ "recorded_utc": "2026-12-23T10:30:00Z",
+ "cut": "2026-10-01T00:00:00Z",
+ "requests": 57,
+ "errors": 0,
+ "second_source": "ETH and SOL coingecko daily points vs Binance spot 00:00 UTC open (data/allvenue_funding/panel_bars_daily.parquet): median |log diff| 7.4 / 9.9 bp, p95 49 / 62 bp (stamps near midnight on either side), experiments/x_yieldtri_v1/power.json; realised LST/underlying drift vs DefiLlama apyBase in experiments/x_yieldtri_v1/results/summary.json (second_source_yield)",
+ "prices": {
+  "ETH": {
+   "rows": 2096,
+   "first": "2021-01-01",
+   "last": "2026-09-30"
+  },
+  "SOL": {
+   "rows": 2097,
+   "first": "2021-01-01",
+   "last": "2026-09-30"
+  },
+  "WSTETH": {
+   "rows": 1817,
+   "first": "2021-10-07",
+   "last": "2026-09-30"
+  },
+  "STETH": {
+   "rows": 2089,
+   "first": "2021-01-01",
+   "last": "2026-09-30"
+  },
+  "WEETH": {
+   "rows": 998,
+   "first": "2024-01-06",
+   "last": "2026-09-30"
+  },
+  "RETH": {
+   "rows": 1763,
+   "first": "2021-11-24",
+   "last": "2026-09-30"
+  },
+  "CBETH": {
+   "rows": 1494,
+   "first": "2022-08-25",
+   "last": "2026-09-30"
+  },
+  "JITOSOL": {
+   "rows": 1426,
+   "first": "2022-11-02",
+   "last": "2026-09-30"
+  },
+  "JUPSOL": {
+   "rows": 880,
+   "first": "2024-05-01",
+   "last": "2026-09-30"
+  },
+  "MSOL": {
+   "rows": 1828,
+   "first": "2021-08-18",
+   "last": "2026-09-30"
+  }
+ },
+ "yields": {
+  "WSTETH": {
+   "rows": 1612,
+   "first": "2022-05-03",
+   "last": "2026-09-30",
+   "pool": "747c1d2a-c668-4682-b9f9-296708a3dd90"
+  },
+  "WEETH": {
+   "rows": 848,
+   "first": "2024-06-05",
+   "last": "2026-09-30",
+   "pool": "46bd2bdf-6d92-4066-b482-e885ee172264"
+  },
+  "RETH": {
+   "rows": 1354,
+   "first": "2023-01-16",
+   "last": "2026-09-30",
+   "pool": "d4b3c522-6127-4b89-bedf-83641cdcd2eb"
+  },
+  "CBETH": {
+   "rows": 1353,
+   "first": "2023-01-16",
+   "last": "2026-09-30",
+   "pool": "0f45d730-b279-4629-8e11-ccb5cc3038b4"
+  },
+  "JITOSOL": {
+   "rows": 554,
+   "first": "2025-03-26",
+   "last": "2026-09-30",
+   "pool": "0e7d0722-9054-4907-8593-567b353c0900"
+  },
+  "JUPSOL": {
+   "rows": 582,
+   "first": "2025-02-26",
+   "last": "2026-09-30",
+   "pool": "52bd72a7-9e81-4112-abb4-71673e8de9bf"
+  },
+  "MSOL": {
+   "rows": 582,
+   "first": "2025-02-26",
+   "last": "2026-09-30",
+   "pool": "b3f93865-5ec8-4662-90a0-11808e0aa2bd"
+  }
+ },
+ "files": 61,
+ "bytes": 2526154,
+ "combined_sha256": "3423b26094fb1b58d3c1af3202dfabce8d349f9a7ded8d34f9a4d54d01210620",
+ "file_hashes": [
+  {
+   "path": "fetch_log.json",
+   "bytes": 20090,
+   "sha256": "739ab9435b9d424f1ae985d81dcfec2b90cdc3ca2d57e4fdf9ad594a35ca3044"
+  },
+  {
+   "path": "manifest.json",
+   "bytes": 8276,
+   "sha256": "b0629090ffed4ca86c5832c88552a45179c9ee91d2a2736885de5ec348e2c6aa"
+  },
+  {
+   "path": "prices.parquet",
+   "bytes": 279284,
+   "sha256": "f3451f5a6e9ac7fb0e7f1d3befe1cc5ca5a75f48ae084662cd27ebc5cf87a993"
+  },
+  {
+   "path": "raw/chart_CBETH_0f45d730-b279-4629-8e11-ccb5cc3038b4.json",
+   "bytes": 240558,
+   "sha256": "617016f6a16e76d0dd4599619cc00ce75d4ca38b32b3717f93c4f145d2ce87b7"
+  },
+  {
+   "path": "raw/chart_JITOSOL_0e7d0722-9054-4907-8593-567b353c0900.json",
+   "bytes": 93910,
+   "sha256": "d1a47364a88d880fdb6c85b4f28e3f8f9ae10802017ed96bbc34f6a5116ccb7e"
+  },
+  {
+   "path": "raw/chart_JUPSOL_52bd72a7-9e81-4112-abb4-71673e8de9bf.json",
+   "bytes": 101862,
+   "sha256": "224cf9f3f2a630378672d2fa90b0c976744c37ec64033837d26a1b516c2775a1"
+  },
+  {
+   "path": "raw/chart_MSOL_b3f93865-5ec8-4662-90a0-11808e0aa2bd.json",
+   "bytes": 101811,
+   "sha256": "b342174566943a5060d19ad1aab6c78eb64d9ad60ca399450b588fd6c768c039"
+  },
+  {
+   "path": "raw/chart_RETH_d4b3c522-6127-4b89-bedf-83641cdcd2eb.json",
+   "bytes": 237879,
+   "sha256": "9c5af7d5e1bdafa4c500ba2fc3923e5381312b3d5f46c1f402e1ab137065a3aa"
+  },
+  {
+   "path": "raw/chart_WEETH_46bd2bdf-6d92-4066-b482-e885ee172264.json",
+   "bytes": 155928,
+   "sha256": "5c9f7daf0f54caf8f5997570b4f625241e9129f5798c52bb80377fb6e8566aa2"
+  },
+  {
+   "path": "raw/chart_WSTETH_747c1d2a-c668-4682-b9f9-296708a3dd90.json",
+   "bytes": 275311,
+   "sha256": "173f11a521bf48690dd9fb00458c9785e880c2db68b97256db48367f6b424fd1"
+  },
+  {
+   "path": "raw/price_CBETH_20210101.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_CBETH_20220516.json",
+   "bytes": 19157,
+   "sha256": "6528c0faf8c2ba5f685a19515becfe69765666255dfdf641bc9f9bd3083d608f"
+  },
+  {
+   "path": "raw/price_CBETH_20230928.json",
+   "bytes": 22749,
+   "sha256": "c8285f60d984c33ff5aafe81f03ef56f7b2a284cf603b3a506559091ef236e6f"
+  },
+  {
+   "path": "raw/price_CBETH_20250209.json",
+   "bytes": 25346,
+   "sha256": "b861bed129ec66c0132360e0872ef6972f1796ae269fb326e87b4fa853c1a52a"
+  },
+  {
+   "path": "raw/price_CBETH_20260624.json",
+   "bytes": 5607,
+   "sha256": "74b13db12f844a2e1cf64dfa563565acbca2e29eb86aa704f7b55704f65e256a"
+  },
+  {
+   "path": "raw/price_ETH_20210101.json",
+   "bytes": 27805,
+   "sha256": "58ed4fee6fd6ad9e0f18bebb37987afcf65eb2c7746ef129cc1ad223501f7555"
+  },
+  {
+   "path": "raw/price_ETH_20220516.json",
+   "bytes": 25386,
+   "sha256": "b16d9925046bb81034b664dc0383457bdda37c299a549430436d04030b611910"
+  },
+  {
+   "path": "raw/price_ETH_20230928.json",
+   "bytes": 23378,
+   "sha256": "1a17a0e02a0a057d535a394e61cd3b481ce6e5698ccd562e590a1b756cb0b9bc"
+  },
+  {
+   "path": "raw/price_ETH_20250209.json",
+   "bytes": 25348,
+   "sha256": "9f177bf48783c6b21f77fffa3ddb4aa12b49fb0664d94111a4eb8ee061a2d1ad"
+  },
+  {
+   "path": "raw/price_ETH_20260624.json",
+   "bytes": 5593,
+   "sha256": "2ee6ec83ff66846788e28ee133dc0ae1667b06f3c1345244a5c7372a8224a18b"
+  },
+  {
+   "path": "raw/price_JITOSOL_20210101.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_JITOSOL_20220516.json",
+   "bytes": 14798,
+   "sha256": "11c881207a15c585e699d2f79f3f55f8785dbd365a27b10195417810e500c096"
+  },
+  {
+   "path": "raw/price_JITOSOL_20230928.json",
+   "bytes": 21850,
+   "sha256": "5b23edd55d334826a05382d23d050f48a71275a5538c40e4952efb4e1c8f9c22"
+  },
+  {
+   "path": "raw/price_JITOSOL_20250209.json",
+   "bytes": 25128,
+   "sha256": "ccac5de06d7b36f1325d58d065004d245523a9245bb727c76eb7654694525043"
+  },
+  {
+   "path": "raw/price_JITOSOL_20260624.json",
+   "bytes": 5576,
+   "sha256": "0d269da5c77805b1db0d4c2a4e71200d193df12a4ca36895ec546d99a9f56d08"
+  },
+  {
+   "path": "raw/price_JUPSOL_20210101.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_JUPSOL_20220516.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_JUPSOL_20230928.json",
+   "bytes": 12480,
+   "sha256": "35d89c92b2388f9336a3a68bb34ac5c9418b3fed3741204931ac6e9e68c2f888"
+  },
+  {
+   "path": "raw/price_JUPSOL_20250209.json",
+   "bytes": 25052,
+   "sha256": "234a198ba06d3d99cee808f45bac5d32e490a3104f43d307dacf4e3144436d88"
+  },
+  {
+   "path": "raw/price_JUPSOL_20260624.json",
+   "bytes": 5569,
+   "sha256": "29381ccba18d861d2959ffbe1c7e005a2537939d13bbc741b934f101f8ca4164"
+  },
+  {
+   "path": "raw/price_MSOL_20210101.json",
+   "bytes": 13106,
+   "sha256": "2d74d117cdf9019cb1132aa397a65b18bd5de732f28a6b2b39d2ced02290db7b"
+  },
+  {
+   "path": "raw/price_MSOL_20220516.json",
+   "bytes": 23842,
+   "sha256": "021f6aeab28dba315fddc512a26cd9f6d91b43c0cc5923ef64c78b5ee0804114"
+  },
+  {
+   "path": "raw/price_MSOL_20230928.json",
+   "bytes": 22366,
+   "sha256": "cbd9ba0ae412fcc586ff811b3ec2a0afb6d024352f86fe77b3390e49dddc41f2"
+  },
+  {
+   "path": "raw/price_MSOL_20250209.json",
+   "bytes": 25076,
+   "sha256": "b4da6cb351e44fdaeccb95b66b68c3c5c3ef642e2e78d25061fd95d16581aba2"
+  },
+  {
+   "path": "raw/price_MSOL_20260624.json",
+   "bytes": 5595,
+   "sha256": "e37a314c9468227206f1418c4be0d653db2e57423231bd8c8f8194a2aa09b07b"
+  },
+  {
+   "path": "raw/price_RETH_20210101.json",
+   "bytes": 9610,
+   "sha256": "7dd75cf9fdc46bb4c4158cc2f30f37dbd7203838b00dad528c48fcb16b47e049"
+  },
+  {
+   "path": "raw/price_RETH_20220516.json",
+   "bytes": 24388,
+   "sha256": "c66adbba206eb2d8b21d159c92661866a48de0d6a9ba6b1642199ce3c4737a7c"
+  },
+  {
+   "path": "raw/price_RETH_20230928.json",
+   "bytes": 23119,
+   "sha256": "f9bda7bd1712058e500e5ad3189eb92f3137d5a55a1a33d3a4448a8d1986c4fd"
+  },
+  {
+   "path": "raw/price_RETH_20250209.json",
+   "bytes": 25325,
+   "sha256": "b8fbb04282f13972bea9dbf9d374ebfc7cb1ca639d8d81173b5f39d10e4780de"
+  },
+  {
+   "path": "raw/price_RETH_20260624.json",
+   "bytes": 5587,
+   "sha256": "a34553ca43d19165acea8ebea132d47a9b2a0a0c89f6021e76eb749328c5b06e"
+  },
+  {
+   "path": "raw/price_SOL_20210101.json",
+   "bytes": 27773,
+   "sha256": "0cd1a007e23cf113b5f1a8825ed0b7b004075d53d6820e17ec27939918a142f7"
+  },
+  {
+   "path": "raw/price_SOL_20220516.json",
+   "bytes": 24834,
+   "sha256": "b43f6ce11039a6a8a9f88c2dc00305b34cfc6edc718bcdfc5c4205c61e509323"
+  },
+  {
+   "path": "raw/price_SOL_20230928.json",
+   "bytes": 22730,
+   "sha256": "787cdd7f1c4c46d34a7bb2cd65b644bbeb75cda2f33c5f8a0aa3d4c3345869a0"
+  },
+  {
+   "path": "raw/price_SOL_20250209.json",
+   "bytes": 25079,
+   "sha256": "a4fa962aee0cea064f8c29611247d891fd32170ac242bf11dfe0178340fca18f"
+  },
+  {
+   "path": "raw/price_SOL_20260624.json",
+   "bytes": 5533,
+   "sha256": "47f9835ecffa884a7c85727f35626b87d72a53aef5370cccabd9ceeedddfdd9b"
+  },
+  {
+   "path": "raw/price_STETH_20210101.json",
+   "bytes": 27641,
+   "sha256": "19607696a90662ad0215dd3f6c21e620f8cd8026d2c6cd49a40305b086477412"
+  },
+  {
+   "path": "raw/price_STETH_20220516.json",
+   "bytes": 24500,
+   "sha256": "0e76b96719e3b748b77259df803ddd6eab5065b808de9a104c71dce55cd25ecf"
+  },
+  {
+   "path": "raw/price_STETH_20230928.json",
+   "bytes": 23252,
+   "sha256": "6c1554e158236a37baa3633c48be10d7de4e7f3a844c69ba7362d3748b687900"
+  },
+  {
+   "path": "raw/price_STETH_20250209.json",
+   "bytes": 25356,
+   "sha256": "7e2fbc7b89d92d4d96105efc7feb4a17d5f08b63e3fdb49372bed24b0d4ce0ba"
+  },
+  {
+   "path": "raw/price_STETH_20260624.json",
+   "bytes": 5594,
+   "sha256": "dead6d0f7dc3552c571b8a178e362b49f84f39673280848e1e8c41a32e83d458"
+  },
+  {
+   "path": "raw/price_WEETH_20210101.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_WEETH_20220516.json",
+   "bytes": 13,
+   "sha256": "119226bc2ac8b612288eaa884ec3c857113f954a0660b2fc5f40b5fc95cca0ff"
+  },
+  {
+   "path": "raw/price_WEETH_20230928.json",
+   "bytes": 18174,
+   "sha256": "0807b61edf65aa9f1a3589d38abed19d180d4ed25311b183cc61f64b19ce2636"
+  },
+  {
+   "path": "raw/price_WEETH_20250209.json",
+   "bytes": 25326,
+   "sha256": "d115c1f7e11cda91a97eb8c76d014d00c276ccea5edf751da90ae3d9ce64af80"
+  },
+  {
+   "path": "raw/price_WEETH_20260624.json",
+   "bytes": 5600,
+   "sha256": "9ac9177ac0985fa3eb2a552616f167e35adaf2b1cdebdba9876b58024802f743"
+  },
+  {
+   "path": "raw/price_WSTETH_20210101.json",
+   "bytes": 12326,
+   "sha256": "b48e52b96c594d024c6e3c39ae1e09c3fb4742eab8d7c48eb6a6f4adbaeb29d8"
+  },
+  {
+   "path": "raw/price_WSTETH_20220516.json",
+   "bytes": 24933,
+   "sha256": "e80526f96caba4b296fe9ee73c2c0798219537722834fb608487f02a6703b430"
+  },
+  {
+   "path": "raw/price_WSTETH_20230928.json",
+   "bytes": 22582,
+   "sha256": "466b63df03690c76297e48c3a46d0039dc2a8307e569f7c6e0806add789ca266"
+  },
+  {
+   "path": "raw/price_WSTETH_20250209.json",
+   "bytes": 25323,
+   "sha256": "4a09e30563cb1ad92f60ccff558e29fe3ad9b3cbb4e7dd643516e036f7a50502"
+  },
+  {
+   "path": "raw/price_WSTETH_20260624.json",
+   "bytes": 5591,
+   "sha256": "021aa44acb568ae53a62e45fe1a54afef1b2f4b1d3ac07827f6c4a649c4038e8"
+  },
+  {
+   "path": "yields.parquet",
+   "bytes": 190184,
+   "sha256": "5ca0ea82b9eb834fdebbaf59d70f9df1a3db245f4d97846c79a4f87ec711eee1"
+  }
+ ]
+}
