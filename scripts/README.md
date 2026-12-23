@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (301)
+## Run: one lane's frozen measurement (302)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -462,6 +462,7 @@ line is the first line of the script's own docstring.
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
+- [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
 - [`run_x_yieldtri.py`](run_x_yieldtri.py): R884 x_yieldtri_v1: the yield triangle (hedged staking).
@@ -566,7 +567,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (236)
+## Tools and everything else (238)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -775,6 +776,7 @@ line is the first line of the script's own docstring.
 - [`snapshot_route_costs.py`](snapshot_route_costs.py): One descriptive snapshot of what a taker order costs on the zero-fee and low-fee perp routes, for every coin Paradex lists: Paradex's retail (interactive) book, Paradex's public API book, Lighter ...
 - [`speed_test.py`](speed_test.py): Timing check for lab.search on the research universe: how long the condition catalog, the single-condition rules and a 512-rule evaluation take on the discovery rows.
 - [`squeeze_events.py`](squeeze_events.py): Negative-funding onsets on two venues, as event legs for the qx engine (R274 squeeze_v1).
+- [`stake_hedge_fetch.py`](stake_hedge_fetch.py): Kraken staking list and rates over time from Wayback snapshots (STAKEHEDGE unit, 2026-12-23).
 - [`stake_kelly.py`](stake_kelly.py): How much of the owner's investable money a design-gap stake should take, by Thorp's growth-optimal (Kelly) rule with the jump that matters here: a venue failing and keeping its deposit.
 - [`stake_ticket.py`](stake_ticket.py): Order ticket for a small stake on the design-gap lanes: what the owner would place, venue by venue, after a forward PASS. Paper only: nothing here can place an order, move money or read a key.
 - [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
@@ -795,6 +797,7 @@ line is the first line of the script's own docstring.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
+- [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).
 - [`x_yieldtri_posthoc.py`](x_yieldtri_posthoc.py): Post hoc diagnostics for R884 x_yieldtri_v1 (after the frozen read; they decide nothing).

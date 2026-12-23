@@ -1,0 +1,13 @@
+{
+ "matched_coin_days": 29167,
+ "coins": 108,
+ "median_abs_diff_bp": 0.28451972222220956,
+ "p99_abs_diff_bp": 24.95263137138888,
+ "max_abs_diff_bp": 100.59517897619037,
+ "share_within_0.01bp": 0.024548290876675694,
+ "coin_month_median_abs_diff_bp": 0.013179973288490743,
+ "coin_month_p99_abs_diff_bp": 0.8948613098679408,
+ "coin_month_corr": 0.999967010911677,
+ "coin_months": 964,
+ "reason": "KRAKENWHY sums per-venue files by settlement time t (day = t // 86400000); the hourly panel sums by covered hour (settle - 1 h), so one hourly settlement per venue moves across midnight"
+}
