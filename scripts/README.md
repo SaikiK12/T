@@ -181,7 +181,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (294)
+## Run: one lane's frozen measurement (295)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -454,6 +454,7 @@ line is the first line of the script's own docstring.
 - [`run_weekendlink.py`](run_weekendlink.py): weekendlink_v1 (R244): BTC's weekend move sets long/short on QQQ and SPY for the first session of the week, as set out in experiments/weekendlink_v1/PREREG.md.
 - [`run_weekly_rotation.py`](run_weekly_rotation.py): R230: finite, registered weekly spot rotation search; no network access.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
+- [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_xfund_bfx.py`](run_xfund_bfx.py): xfund_bfx_v1: R275's cross-venue funding carry book on a venue pair never read for carry, Binance + Bitfinex.
@@ -556,7 +557,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (222)
+## Tools and everything else (224)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -599,6 +600,7 @@ line is the first line of the script's own docstring.
 - [`check.py`](check.py): One offline unittest entry point: full release gate or bounded feedback.
 - [`clock_check.py`](clock_check.py): Local clock check against three public exchange clocks, and a gradual correction (data collection support only).
 - [`cmelead_rule.py`](cmelead_rule.py): R370 cmelead_v1 rule, frozen in experiments/cmelead_v1/PREREG.md: when an EIA release moves CME's front-month crude or natural-gas future by a lot, does Binance's TradFi perp still trade at the ...
+- [`convex_fetch_dvol.py`](convex_fetch_dvol.py): Fetch Deribit DVOL at each month start (00:00 UTC) for BTC and ETH, 2021-04..2026-09, for lane x_convex_v1.
 - [`dashboard_data.py`](dashboard_data.py): Export the lab's state as the dashboard's datasets: dashboard/data/<id>.json, one array of row objects each.
 - [`dashboard_jobs.py`](dashboard_jobs.py): Read-only operational job metadata for the control room.
 - [`dashboard_perf.py`](dashboard_perf.py): The control room's performance and coverage datasets (docs/archive/BENCHMARK.md build items 2-3), used by dashboard_data.py.
@@ -615,6 +617,7 @@ line is the first line of the script's own docstring.
 - [`describe_hlp_llp_lit.py`](describe_hlp_llp_lit.py): Describe the large moves in HLP, LLP and LIT series the lab has already read (R446, R447), plus Lighter's exchange-level daily metrics (buybacks, fees, liquidations).
 - [`design_causal.py`](design_causal.py): Funding design changes as natural experiments: event-study difference-in-differences (DESIGNCAUSAL, 2026-12-22).
 - [`diag_e_tsmom_long.py`](diag_e_tsmom_long.py): Post-run diagnostics for e_tsmom_long (R800).
+- [`diag_x_convex.py`](diag_x_convex.py): Post-run diagnostics for lane x_convex_v1 (R881).
 - [`earnperp_rule.py`](earnperp_rule.py): R461 earnperp_v1 rule, frozen in experiments/earnperp_v1/PREREG.md: when a US company files its earnings release (SEC 8-K, Item 2.02) outside cash hours, its 24/7 stock perpetual reacts while the ...
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
 - [`edge_survival.py`](edge_survival.py): Edge survival: the life cycle of cross-venue funding-gap episodes (EDGESURVIVAL, 2026-12-22).
