@@ -442,3 +442,9 @@ F404,forecast,R891-deposit,2026-12-23,"R891: real-time deposit rule PASS0 at 2x 
 F405,resolve,R891-llp-h1,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NOT SUPPORTED: LLP low-liq b_RV +1.56, t +1.26 (wrong sign), Holm p 0.82"
 F406,resolve,R891-h2,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NOT SUPPORTED: b_L LLP t -0.56, HLP t -0.02"
 F407,resolve,R891-deposit,2026-12-23,,,experiments/x_vaultlvr_v1/FINDINGS.md,0,"NULL: rule minus always at 2x LLP -0.13 bp/day (t -1.07), HLP -0.68 (t -1.24)"
+F414,forecast,R882-30d,2026-12-23,R882: the lane reaches 30 on-time snapshot days by 2027-06-30,0.50,experiments/passive_hl_fwd/PREREG.md:124,,power.json: 30 days median 2027-05-07 if every ticket day is on time (P 0.69 by 2027-05-18); workflow_run timing unchecked
+F415,forecast,R882-pass,2026-12-23,R882: the H = 1 h verdict is PASS,0.15,experiments/passive_hl_fwd/PREREG.md:125,,"power.json: P(PASS at 30 d) 15.9% at a zero saving, 23.2% at +4 bp (skewed daily means)"
+F416,forecast,R882-mean,2026-12-23,R882: the mean saving at H = 1 h over on-time snapshots is above 0 at the decision,0.35,experiments/passive_hl_fwd/PREREG.md:126,,martingale benchmark +4.1 bp is an upper bound; adverse selection on misses lowers it
+F417,forecast,R882-fill,2026-12-23,R882: the H = 1 h fill rate over on-time snapshots is at least 60% at the decision,0.65,experiments/passive_hl_fwd/PREREG.md:127,,"Kraken 1h proxy 68% at a 2 bp touch, 64% at 10 bp"
+F418,forecast,R882-late,2026-12-23,R882: at most 20% of the snapshots of the first 10 ticket days are late,0.60,experiments/passive_hl_fwd/PREREG.md:128,,depends on workflow_run firing after the clock-dispatched carry ticks (not checked)
+F419,forecast,R882-h6,2026-12-23,R882: the mean saving at H = 6 h is below the one at H = 1 h at the decision,0.70,experiments/passive_hl_fwd/PREREG.md:129,,"R513 on Kraken: +8.23 bp at 1 h, +4.91 at 6 h; longer waits leave larger drifts on misses"
