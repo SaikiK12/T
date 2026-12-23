@@ -146,7 +146,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R872 | [`x_stakealts_v1`](../../experiments/x_stakealts_v1) | Gate-0 (seen data < 2026-10-01) hedged staking beyond ETH/SOL, three tests in one lane: T1 S-A Kraken-staked… | partiel |
 | R895 | [`x_shortcon_v1`](../../experiments/x_shortcon_v1) | Short-constraint test of Kraken's funding discount (H-SHORT, M1214; seen data < 2026-10-01): 107 CARRY_KHL co… | nul |
 | R868 | [`x_hedgemap_v1`](../../experiments/x_hedgemap_v1) | Out-of-time replication (2023-06..2025-11, seen data < 2026-10-01) of the hedge-venue reading K26/M1262: T1 p… | nul |
-| R920 | [`x_krakenhist_v1`](../../experiments/x_krakenhist_v1/PREREG.md) | Kraken PF_ hourly funding rebuilt 2024-01..2025-12-16 from charts v1 1h mark/index candles (n=24 regime; cali… | partiel |
+| R920 | [`x_krakenhist_v1`](../../experiments/x_krakenhist_v1) | Kraken PF_ hourly funding rebuilt 2024-01..2025-12-16 from charts v1 1h mark/index candles (n=24 regime; cali… | partiel |
 
 <a id="carry-tradfi"></a>
 
