@@ -1,0 +1,339 @@
+{
+"folder": "data/numerai_202612",
+"source": "Numerai public GraphQL interface (https://api-tournament.numer.ai) without an account, 2026-12-23: rounds, accounts, model tables of the stock contest, scores of the site's free models to round 1362, coin price in dollars (NMR/USD) cut at 2026-09-30. The crypto-contest files first ran to 2026-12-21; a few rows after 2026-09-30 were printed once, and the files were cut at once to 2026-08-31. The licence keeps the tables confidential: only sums are in the repository. Creation dates of the free models need a login, so release days come from the site's own announcements. nmr_funding/: 40 monthly funding files of the NMRUSDT contract, 2023-06 to 2026-09, from https://data.binance.vision (public archive)",
+"script": "scripts/measure_skill_pay.py",
+"recorded_utc": "2026-12-23T07:45:29Z",
+"excluded": [],
+"files": 63,
+"bytes": 101953081,
+"combined_sha256": "d7d8d5372014712821302706992825d6aebcca718045f5aed34e6201db6cdf40",
+"subfolders": {
+".": {
+"files": 23,
+"bytes": 101903479
+},
+"nmr_funding": {
+"files": 40,
+"bytes": 49602
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "accounts_11.json",
+"bytes": 140313,
+"sha256": "da817906e468fe1b3bc967b6e6b8253c1e38ab7fd1a74d9a4908bcc3b83fdd04"
+},
+{
+"path": "accounts_12.json",
+"bytes": 86179,
+"sha256": "e7416f8517e64992eae6ee90851279b3819dd3e753dcbac4a2e1dc09465be804"
+},
+{
+"path": "accounts_8.json",
+"bytes": 811929,
+"sha256": "49358058799dc2abd6c4a3011eaf40e486fee60c32ecd3e7c142802b60f954af"
+},
+{
+"path": "bench.json",
+"bytes": 16918902,
+"sha256": "ccf593a8c36061de169796c9abfce8d20b7f1c5fd400cff3fee18f272ec93fad"
+},
+{
+"path": "crypto_historical_meta_models.parquet",
+"bytes": 1641871,
+"sha256": "59d4f91f0551c03ae4d447c260f6804fe08b75018a5e47c67944befbeeb7e755"
+},
+{
+"path": "crypto_train.parquet",
+"bytes": 4754986,
+"sha256": "acbcf9990aa242360f944405549876cfa4abb8827e4157e93a77aa303db84b16"
+},
+{
+"path": "models_1000.json",
+"bytes": 3136117,
+"sha256": "e0a5e034c7cf7e8bc9ba5ea46c0fc5de657bc5a4a606929e383ea5cc8244f65f"
+},
+{
+"path": "models_1050.json",
+"bytes": 3398245,
+"sha256": "6b52ab27756e912dadc943d8e95c5a9de9b6a307f811e2ec069e90774e69088c"
+},
+{
+"path": "models_1100.json",
+"bytes": 3790040,
+"sha256": "f491a821084c49042f17f4f1dd57f91970a9b64f2fb34997c9864395c160cfa9"
+},
+{
+"path": "models_1150.json",
+"bytes": 3970088,
+"sha256": "7fc9919e4a9b6a282bfc8e0da75ba302974fec0f83bd63a806c3f6521c4c8e9a"
+},
+{
+"path": "models_1200.json",
+"bytes": 4411878,
+"sha256": "47a859887f94756f74312a16437efeaa9e2db7ffd74283424612c61e4d0de5a0"
+},
+{
+"path": "models_1250.json",
+"bytes": 5113867,
+"sha256": "5a101a0288974b137194c4c7a174e5a8a50b0c93d288f0b0df54d334d1d612fa"
+},
+{
+"path": "models_1300.json",
+"bytes": 5494352,
+"sha256": "e6f4a206e2ce67c9b686b344270852ca4a07da7771336186a97a4d6564fe4b82"
+},
+{
+"path": "models_1325.json",
+"bytes": 5842530,
+"sha256": "7b8617289b4a28606975cc5730fb86653a9933970998992c98ded9dc407e4732"
+},
+{
+"path": "models_1343.json",
+"bytes": 5976745,
+"sha256": "d02317f5647ad1f3cb1aeeefb74241a848a40b993ec938f53da34580fa865d98"
+},
+{
+"path": "models_1350.json",
+"bytes": 6082197,
+"sha256": "cbc10d316b557b1c767d48431cbaf8e1868aa3d711d4fa89d913d32a5e433c07"
+},
+{
+"path": "models_1356.json",
+"bytes": 6046428,
+"sha256": "b7d757707f4f73107fda2568a3e45889b93f74dc06fc060e82f2e093899cab98"
+},
+{
+"path": "models_1362.json",
+"bytes": 6121689,
+"sha256": "f683711c5fc02a7ef4dbad63443243246c9429c2c943ef22e80d49afbc23ab45"
+},
+{
+"path": "models_1393.json",
+"bytes": 968075,
+"sha256": "f8cd9df0d5bf2e725fb4c01000801cfdb1eb25a4a124e3017872d77029921713"
+},
+{
+"path": "models_1400.json",
+"bytes": 1637880,
+"sha256": "1443b7eb8ebde0b3d2ed467cfca5473e5c5f4d67ebc12f1106cf83dd56b7319d"
+},
+{
+"path": "newest_free.json",
+"bytes": 15099551,
+"sha256": "c4deccb6b8f4f7e34836f290cd76d7f9fee4b43a618b605fbc1ff17df981d3be"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-06.zip",
+"bytes": 483,
+"sha256": "9aa08cfd381d024df57a5134b8902868f5814083de12e0aea7cb8b02ff3339ff"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-07.zip",
+"bytes": 852,
+"sha256": "8b1efd9cfe415674b285ae7ffad66644122e5ff51b0faf8cb5fab873afe5c515"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-08.zip",
+"bytes": 772,
+"sha256": "72dac126cd2fd744a417b231ef1b29db836b383c47d9ba50488bbe7d00aaf51b"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-09.zip",
+"bytes": 963,
+"sha256": "1fc4b392a87b374e09832c78f7d7437a223f6b24651c9a1ed41f53e39aba8a8e"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-10.zip",
+"bytes": 926,
+"sha256": "59afcb0cd704fdfb3b2f194dbb0fdc98eb8431a7394d5b89c5dd14be64e41011"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-11.zip",
+"bytes": 1236,
+"sha256": "877c5da9dba181d4e3675c6bc43e4f3bf750b20d8d4a81a0ebd90a3505fbe659"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2023-12.zip",
+"bytes": 1447,
+"sha256": "2852f16466c97877cffe21652e0a7b8f06225776478af2aee65ca9c05c1bf500"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-01.zip",
+"bytes": 1207,
+"sha256": "8cb09974bba8cfdbaaa7335c872a09970fc795936bb4ed2d5023b794b48055c8"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-02.zip",
+"bytes": 1266,
+"sha256": "480051691200e259828054044c2e43d2e7e1e5205617a9d77074e6cc6dedd646"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-03.zip",
+"bytes": 1424,
+"sha256": "272f63faebcc2b922b0b1f0af6e6a7bb9d3710401eec17cb10118806cab26ed2"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-04.zip",
+"bytes": 1139,
+"sha256": "5a962e895a20f37149d1d595fa1f90feb4344cdb11eadad5bd8929a1066ebe9b"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-05.zip",
+"bytes": 1063,
+"sha256": "f028e234ba35c206f074d3324741b615439b7f271cfce5d1dba079f4fdacda59"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-06.zip",
+"bytes": 1065,
+"sha256": "197b4af8e7d0b64448918eb670cea14d5c2d997e82fdb7367fe6b8eb2a5d7b67"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-07.zip",
+"bytes": 1112,
+"sha256": "4b83423b5f0836bd82295fc83c5e9199a022686200ac9c2c05e9c59eaea0f772"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-08.zip",
+"bytes": 1317,
+"sha256": "de0f8c4f60e78f05f438381abe9eaa9fa8cb54e282cf02b18996aefc086ebf99"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-09.zip",
+"bytes": 1198,
+"sha256": "e39703ed219963af23f3cf24e99489e48fb1bbf4a5632356eca95ae0c647701c"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-10.zip",
+"bytes": 1146,
+"sha256": "718886db2c1fbe0734a8d4d30f87af4ab0197d552a85b5dd61c44f377b3b8f52"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-11.zip",
+"bytes": 1177,
+"sha256": "f19be76cfa55ebd1f8b503db3769f8d80f110287a44a5587258e59a593accd86"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2024-12.zip",
+"bytes": 1177,
+"sha256": "4be3c5b7882741eebc62700de66ad5852e9ab5d15c975dbd403627232393f703"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-01.zip",
+"bytes": 1039,
+"sha256": "fe5e6f80c3cad40cffe8dc2d586fff02d4aa373e8c05830a737dbf26325e7493"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-02.zip",
+"bytes": 1327,
+"sha256": "e07638432b27fbeb4760baa71b43c06504515dcbbccbc2d772117be336454f85"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-03.zip",
+"bytes": 1303,
+"sha256": "5b06719aecbe934cba72ae6bd36f44e5d96c7059a029c783eaae5799e4354fac"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-04.zip",
+"bytes": 1196,
+"sha256": "242460201e2c416101e91aaa8ae622b2215654a7b4032672421c6b084519c28a"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-05.zip",
+"bytes": 1137,
+"sha256": "f788971e78e40124683dca77f96689bc076d60b4d7eab88ffd2c746906c4abea"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-06.zip",
+"bytes": 1452,
+"sha256": "b85ada39bcfaac4cb6991131fbcfa67d04851eb56cdb6f848da56a385d45eecb"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-07.zip",
+"bytes": 1323,
+"sha256": "039c87340dc1571ab90a22a7e24fd8b7c84d92fe0c730c597373a1aade4ae6e1"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-08.zip",
+"bytes": 1261,
+"sha256": "4ef73cefdd371c00c956cd5f99b4ad709f28d3f05c33f524d85dd1b0af017746"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-09.zip",
+"bytes": 1621,
+"sha256": "f222fff961ed2ed8c45b6a21a4fafafac960045b634dc5cbaec4315330bbe1c8"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-10.zip",
+"bytes": 1753,
+"sha256": "f5b0b641c3f799cca2b531272ff453dc1b8d11fdb0cad3c7781069b96194dc9b"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-11.zip",
+"bytes": 1713,
+"sha256": "8dedfce5f810f6beb5430bd2e7e409c441db601469bf3a1680d9c81ace4a2bd8"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2025-12.zip",
+"bytes": 1699,
+"sha256": "50fde2114946ad06158241d3712cdd07e7bdbd280728038093c47094d9f879cc"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-01.zip",
+"bytes": 1452,
+"sha256": "0b3d1b5d7315f27d91ad4f2159a432f6d6cf2a921e8c4034e17d554e243f838a"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-02.zip",
+"bytes": 1338,
+"sha256": "28b97aa952fd40ca78231a20a22c0e4030b9a0e7dbd71b9fdcf3bf9933c3e873"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-03.zip",
+"bytes": 1316,
+"sha256": "6d6630b7a9235302a47cce97657a8916a8eab67b312fe128c03447d308dac869"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-04.zip",
+"bytes": 1374,
+"sha256": "a9ab9b51e38c4c187e5d1f8fca01cf9e3ad9ac3cd061231eb011089594e15c95"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-05.zip",
+"bytes": 1365,
+"sha256": "2d8435fea4c5059c6ce0dba4476e6f67fe7bb10bc2990f3ca916c7292e736a8d"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-06.zip",
+"bytes": 1319,
+"sha256": "c5c802a47f1a35063d0898014e83b6fc95b772e99e3aca5af809756212220bb3"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-07.zip",
+"bytes": 1314,
+"sha256": "c41d5b754bb9e6f9556b5227eb601da502444dd738db039b685d4ae2f27b0c7f"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-08.zip",
+"bytes": 1229,
+"sha256": "3e98d1df681fcebb33c54597a78459731869ba74256728e53068c11e8532341a"
+},
+{
+"path": "nmr_funding/NMRUSDT-fundingRate-2026-09.zip",
+"bytes": 1101,
+"sha256": "290a520db79f13cf669c28ee5d163adcf10b6cce05801c5e7cb82e62bfc7a864"
+},
+{
+"path": "nmr_usd.json",
+"bytes": 59255,
+"sha256": "ac05037637c08cba1d7915a6e30d3ae2740ae584474bfe008421d10a3fa636a8"
+},
+{
+"path": "rounds_8.json",
+"bytes": 400362,
+"sha256": "cc9d9fc639b600aac1f375a41ef829827c7a3f369ff482d03ed45c1086c91c74"
+}
+]
+}

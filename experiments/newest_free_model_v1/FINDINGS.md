@@ -1,4 +1,4 @@
-# R579 findings: being the first to copy the newest free model was not paid, on average (read once, 2026-12-23)
+# R579 findings: copying the newest free model at once, nothing found on average, not settled (read once, 2026-12-23)
 
 **Word: OPEN.** Mean originality (MMC) of the newest version's free models, rounds from 2024-01-02 to number 999: **−0.0002 a round (error 0.0015, t −0.1)**, above zero in 50% of 349 rounds. Paid as it was, −0.0002 is nothing; the read could still hide up to +0.0037 (12% of the stake
 a round at January's multiplier) or as much on the other side.
@@ -16,11 +16,23 @@ a round at January's multiplier) or as much on the other side.
 - By fifth of the read: +0.0026, +0.0055, −0.0027, −0.0053, −0.0012. Without the best fifth: −0.0017.
 - When everybody had to change on the same day (Atlas), the free models did worst: 3.1 errors below zero over the whole of their time as the newest. That is the case nearest to Unity, forced on everybody on 2026-11-06.
 
-## Where my first impression came from (measured after the read)
-I had looked at twelve tables, one round in fifty, and found these models above zero almost every time, at +0.3 to +0.6 of the stake a round. Three things made it:
-1. **Rounds before the model existed.** The site fills in past scores. Atlas before its day: BMC +0.0140, every round above zero; after it: −0.0001. Faith II: +0.0082 before, +0.0014 after. A free model's published past is a backtest, not a record.
-2. **A part a copier will not get.** Half of that figure was BMC, what the model adds to the free model of its time; from January a copy gets zero there.
-3. **Twelve draws.** On the twelve tables MMC was +0.005 to +0.009; over all the rounds after release, about zero to +0.005.
+## Where my first impression came from (measured after the read; rewritten after a critic found it told only the half that suited it)
+I had looked at twelve tables, one round in fifty, and found these models above zero almost every time, at +0.3 to +0.6 of the stake a round.
+1. **Twelve draws, and I chose them.** On the twelve tables originality was +0.005 to +0.009. On all the rounds after release it runs, by version, from −0.0037 (Atlas) to +0.0072 (Quantum) as it was paid.
+2. **A part a copier will not get.** Half of my figure was BMC, what the model adds to the free model of its time; from January a copy gets zero there.
+3. **Scores filled in before the first day: true for one measure, not for the other.** The site scores a new model on rounds from before it could be copied. Mean of each version's free models, before and after its first day (all rounds after, also once it is no longer the newest):
+
+| Version | Originality at 20 days, before → after | At 60 days, before → after | BMC, before → after |
+|---|---|---|---|
+| Rain | +0.0073 → −0.0016 | no score before | no score before |
+| Teager | +0.0036 → −0.0001 | none | none |
+| Midnight | +0.0044 → +0.0022 | none | none |
+| Atlas | +0.0038 → −0.0027 (11 rounds before; one of them makes most of it) | +0.0067 → −0.0018 | +0.0140 → −0.0001 (10 rounds before) |
+| Faith | −0.0003 → +0.0001 | −0.0007 → +0.0053 | +0.0035 → +0.0036 |
+| Faith II | +0.0028 → −0.0004 | +0.0039 → +0.0046 | +0.0082 → +0.0014 |
+| Quantum | +0.0045 → +0.0042 | +0.0069 → +0.0122 | +0.0073 → +0.0007 |
+
+At twenty days, six versions of seven did worse once they could be copied (+0.0037 before, +0.0002 after, mean of the seven). At sixty days, three of four did better. So a free model's published past is not a record one can count on, but it is not shown to be flattered in general either.
 
 ## What stays open (post hoc, for the forward read)
 Over sixty days, which is what is paid now, the newest free models were below zero as long as Atlas and Faith were the newest (−0.0036, −0.0040), then +0.0030 for Faith II and +0.0122 for Quantum (51 rounds in ten weeks, all above zero, but they overlap: one or two separate looks). Unity's
@@ -31,4 +43,4 @@ first eight rounds, in progress, are above zero too. Something may have changed 
 - Forecasts: EARLY PAYS 0.22 → no; NOT WORTH 0.12 → no; newest above the one before, all rounds, 0.75 → yes (+0.0009, on 427 rounds, far inside the noise); later rounds with t over 2, 0.70 → **no** (t −0.2). The last one was my dearest error: I had taken twelve chosen tables for a record.
 
 ## What could invalidate it
-Two versions only; the lists of models are assumed complete from the first day; the old MMC is not January's NMMC; the coin is not in it.
+Two versions carry the read; the lists of models are assumed complete from the first day; the old MMC is not January's NMMC; the coin is not in it. The protocol announced nine rounds for Teager, there are ten.

@@ -2,7 +2,7 @@
 
 > **Passation (09-12-2026) :** l'abonnement de Claude finit le 10-12. Ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-22, "Où on en est" 2026-11-30, the rest 2026-11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-11-18 by Claude; "En bref" updated 2026-12-23, "Où on en est" 2026-11-30, the rest 2026-11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -224,6 +224,14 @@
     - Le skew est de +1,55, mais de +0,90 sans le meilleur trade. Rien ne paie cette forme.
   - Reste ouvert : RPLAY2 (moi contre le momentum, contraste figé d'avance), pas planifié faute de puissance.
   - [FINDINGS](../experiments/llm_replay_v1/FINDINGS.md).
+- **23-12-2026 (nuit), la meilleure règle pour chaque décision, et d'autres payeurs que le carry.** Demande du propriétaire du 22-12, 23:09. Chaque chiffre relu par un critique, qui a trouvé dix-huit erreurs ; toutes corrigées.
+  - **Règles ([page](methods/decision_rules.md), R576 et R577) :** 44 règles publiées, choisies sur les années d'avant, lues une fois sur les suivantes. Aucune règle qui bouge n'a battu « ne rien changer » de façon prouvée. Deux restent ouvertes : partager l'argent (+0,12 de Sharpe, erreur 0,20) et choisir quel backtest croire (+0,08, erreur 0,05).
+    Ce qui est mesuré : une stratégie publiée garde 39 % de son gain.
+  - **La formule :** entrer et sortir ne paie que si la part du gain gardée dépasse la racine carrée de la part d'agitation gardée. Garder 90 % du gain demande d'éviter au moins 19 % de l'agitation (la somme des mouvements au carré).
+  - **Un fonds d'actions du monde entier dans un PEA (EURO1, fiche G) :** 1,48 pb par jour au-dessus du cash en euros de 1999 à 2026 (erreur 0,91), soit 0,30 € par jour sur 2 000 € ; chute la plus profonde 57 %, presque treize ans pour revenir.
+  - **Vendre des prédictions au lieu de placer de l'argent :** sur Numerai (SKILL1), on est payé dans une monnaie qui a perdu 39 % en un an : pas de mise. Copier leur modèle gratuit le plus neuf (R579) : rien en moyenne, pas tranché. Les concours pour robots (CONTEST1, fiche H) : sans mise et l'IA offerte, mais les rivaux sérieux sont passés de 58 à 233 en une
+    saison et le prix d'un même score a baissé de 79 %.
+  - **Deux lectures gratuites :** 05-04-2027 et 05-07-2027 (R579).
 - **22-12-2026 (soir), trois demandes du propriétaire.** Chacune relue par un critique.
   - **Une stratégie « dynamique » (DYN1) :** le nom est *politique adaptative* ; l'idée, reformulée en langage technique, la formule et les sources des grandes firmes sont dans [le dossier](methods/adaptive_policy.md).
     Test sur 862 monnaies, 2022 à septembre 2026 : à l'heure et sur le prix, apprendre en continu bat la règle figée de 12,7 pb par jour au dernier prix échangé, de 1,5 seulement au prix moyen de l'heure ; financement compté, aucune avance établie.
@@ -872,6 +880,7 @@
 | 2027-02-08 | first frozen look of the R441-R447 reads (`claude-xperp-reads.yml`) |
 | 2027-02-09 | R440 five-venue carry, first look |
 | 2027-02-13 | R474 and R479 futility reads (a NULL stops them; no PASS is possible here) |
+| 2027-04-05 and 2027-07-05 | R579 `newest_free_model_v1`, two paper reads on Numerai's public scores, no account: NMMC of `v6_lgbm_jupiter60`, rounds 1393 to 1432, then January's rule ([FINDINGS](../experiments/newest_free_model_v1/FINDINGS.md)); its scores stay closed until then |
 | 2027-04-20 / 04-21 | Second looks (PASS or FAIL) of R278, R279, R294 |
 | 2027-05-03 / 05-10 | Second looks of R390 and R440 |
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |

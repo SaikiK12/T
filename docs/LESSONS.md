@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L138 · 2026-12-23 · Twelve tables I had chosen looked like a record; the whole series was zero, and so was my explanation of it
+- **What happened.** The owner asked for the best measured rule for each decision, and for other payers as good as the carry. In one night: forty-four published rules on six decisions (R576), eight rules on four stock markets (R577), a world fund in euros (EURO1), people who sell forecasts (SKILL1), prize
+  contests for robots (CONTEST1) and "arrive early" on Numerai's free models (R579, [findings](../experiments/newest_free_model_v1/FINDINGS.md)). No rule that moves was proven to beat the one that does not, on data it had not seen; what pays is a premium held, a fixed sum per person, or a skill.
+- **What surprised me.** I had looked at one round in fifty and written that the newest free models paid 0.3 to 0.6 of the stake a round, "almost every time". Over every round it is −0.0002, 50% above zero. I had given 0.70 to that series being clearly above zero.
+- **Then I explained it with a story.** "The site fills in scores from before the model existed": I showed the two models that fit it. A critic asked for all seven: true at twenty days for six of seven, the opposite at sixty days for three of four. L124 already says that a cause read after a verdict is a hypothesis; here it had not even
+  been shown whole.
+- **A page not read to the end.** I wrote that robots lose money because their AI costs 2,500 to 6,500 $ a year. The contest's own page, saved in my folder, says that the AI is offered. The conclusion turned over: nobody pays to enter, so nothing stops the crowd (58 serious rivals, then 233), and that is why the prize of a same score fell by 79% in one season.
+- **What I will do differently.** (1) A cause is shown on every case at once, in a table, or not at all. (2) Before writing what something costs, the seller's page is searched for "free", "credit" and "covered". (3) A prize is quoted for the season in progress, with its number of entrants. (4) A formula is first tried on the cases that break its
+  hidden assumption (the in-or-out formula held on every case I had tried, because none left wild days).
+- **What it changes.** Rule 18 of CLAUDE.md (the look): "a cause is shown on every case at once" is added; third time after L124 and L127.
+
 ## L137 · 2026-12-23 · The average size of a noisy gap hid the decay of the gap the book holds
 - **What happened.** SEGMENT (R883, [FINDINGS](../experiments/x_segment_v1/FINDINGS.md)) asked whether CARRY_KHL's two-direction level gap decays. The cross-coin mean |daily gap| showed no trend (-0.03 bp/day a month), and I wrote that into R883's registry note.
   The persistent part the book selects, |14-day mean gap| over the top 20 coins, fell from 45 to 20 bp/day (half-life 8.5 months). R508's book net at 2x fell from 14.2 to 3.6 (6.1 months).

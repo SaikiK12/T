@@ -1,4 +1,4 @@
-# Le livre des stratégies (précis, vérifié ; mis à jour le 2026-11-26)
+# Le livre des stratégies (précis, vérifié ; mis à jour le 2026-12-23)
 
 - **Pourquoi ce livre.** Le propriétaire, 2026-11-25 : « sois plus précise dans les stratégies, framework directement
   ou ML ». Chaque stratégie est une fiche : instrument, plateforme, règle d'entrée et de sortie, taille, coût, résultat
@@ -206,6 +206,40 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 - **Pas vérifié :** l'impôt (aucune page officielle ne parle de ces primes ; 31,4 % est le taux plein des placements en 2026, pris au plus prudent), l'acceptation des dossiers, le nombre de places restantes chez Bitpanda, et si la clause de Fortuneo contre le cumul touche ses propres 30 €.
 - **Risque :** pendant 30 jours, l'argent est chez Bitpanda (plateforme agréée) et dans un euro stable (émis par Société Générale-Forge pour EURCV, par Circle pour EURC), sans garantie des dépôts. Oublier de fermer une carte payante, ou fermer trop tôt un compte à garder, mange la prime.
 - **Ce qui dépend du propriétaire :** ouvrir les comptes et déplacer l'argent. Rien à faire côté labo.
+
+## G. Un fonds d'actions du monde entier, dans un PEA (EURO1, mesuré le 23-12-2026)
+**Qui paie :** les entreprises paient ceux qui portent le risque de les voir chuter. N'importe qui peut le toucher ; aucune plateforme à surveiller, aucune règle à suivre.
+
+| Sur 2 000 €, après frais du fonds et impôt retenu sur les dividendes | Mesuré, 1999 à septembre 2026 |
+|---|---|
+| Au-dessus du cash en euros, avant l'impôt sur le gain | **1,48 pb par jour (erreur 0,91), soit 0,30 € par jour** |
+| Mois au-dessus de zéro ; pire mois ; meilleur mois | 62 % ; −13,4 % ; +11,6 % |
+| Chute la plus profonde | 57 % (2000 à 2003), retour au sommet en 2013 |
+| Gardé cinq ans, impôt du PEA payé (18,6 % du gain) | sous le Livret A dans 30 % des départs passés ; 1 fois sur 20, −421 € ou pire ; au milieu +905 € |
+| À partir de maintenant, si la prime est de 3 % par an (supposé) | en moyenne +0,25 € par jour de plus que le Livret A ; sous lui 30 % du temps |
+
+- **Instrument :** un fonds coté « Monde » éligible au PEA, par exemple Amundi PEA Monde (DCAM, FR001400U5Q4, 0,20 % par an).
+- **Entrée :** tout d'un coup bat douze parts mensuelles dans 67 % des départs (+59 € en moyenne) ; les parts adoucissent la pire première année (−303 € au lieu de −545 €).
+- **Sortie :** aucune règle d'entrée et de sortie n'a fait mieux de façon prouvée (R577). On garde.
+- **Taille :** par la chute qu'on supporte. Part dans le fonds, le reste en cash : 20 % → chute 8 % ; 35 % → 17 % ; 50 % → 27 % ; 100 % → 53 % (par mois).
+- **Maillon faible :** une seule histoire de 27 ans, cinq périodes de cinq ans qui ne se recouvrent pas ; la prime à venir n'est pas connue. Il faut cinq ans au moins, ou l'impôt passe à 31,4 %.
+- **Ce qui dépend du propriétaire :** ouvrir le PEA, choisir la somme. Ce n'est pas un conseil : c'est une mesure.
+
+## H. Un robot dans les concours de prévision (CONTEST1, mesuré le 23-12-2026)
+**Qui paie :** Metaculus distribue 50 000 $ par saison (trois par an) et 1 000 $ toutes les deux semaines aux robots qui prévoient le mieux. Pas de mise. L'IA est offerte pour le concours de la saison, sur demande.
+
+| Saison | Rivaux sérieux (au moins la moitié des questions) | Prix d'un robot à 15 points par question |
+|---|---:|---:|
+| automne 2025 | 48 | 3 825 $ |
+| printemps 2026 | 50 | 3 041 $ |
+| été 2026 | 58 | 2 301 $ |
+| automne 2026, menée à son terme par le calcul | 233 | 486 $ |
+
+- **La formule :** part du prix = score² ÷ somme des carrés des scores payés. Entrer ne coûte rien à personne : rien n'arrête la foule. Le prix d'un même score a baissé de 79 % en une saison ; les 36 robots du site présents aux deux saisons auraient touché 6 369 $ puis 2 167, et neuf des douze payés en été ne gagnent plus rien.
+- **Attendu en 2027, un robot simple sur Claude, trois saisons, avant impôt :** 1 860 $ par an face à la foule d'aujourd'hui, **980 si elle double, 530 si elle quadruple** (supposé ; mesuré sur les robots du site, pas sur le nôtre). Les rangs durent : corrélation de 0,55 à 0,80 d'une saison à l'autre.
+- **Pas vérifié :** que le prix arrive en argent à un particulier français (les règles générales permettent des cartes prépayées et demandent des formulaires fiscaux américains) ; l'impôt.
+- **État :** rien n'est lancé. Prochaine saison en janvier 2027 (celle de 2026 avait commencé le 5 janvier).
+- **Ce qui dépend du propriétaire :** créer le compte et le robot, garder la clé secrète hors de la discussion, remplir les formulaires. **Ce que je ferais :** le programme, les prévisions, le suivi.
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |

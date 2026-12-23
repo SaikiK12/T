@@ -23,6 +23,46 @@ class Contests(unittest.TestCase):
         rows = [row(30), row(40), row(500, site=True), row(500, out=True)]
         self.assertAlmostEqual(sk.one_more(rows, 50, 1000), 1000 * 2500 / 5000)       # the site's robot and the excluded one take nothing
         self.assertEqual(sk.one_more(rows, -3, 1000), 0)
+        self.assertAlmostEqual(sk.one_more(rows, 50, 1000, crowd=2), 1000 * 2500 / 7500)       # each rival twice
+
+    def test_rule_against_real_prizes(self):
+        real = [dict(s=30, prize=360.0), dict(s=40, prize=640.0), dict(s=-5, prize=0.0)]
+        self.assertEqual(sk.rule_gap(real, 1000), (0, 0.0))
+        self.assertEqual(sk.rule_gap(real + [dict(s=50, prize=0.0)], 1000), (1, 0.0))          # a good score left unpaid is set apart
+        self.assertEqual(sk.rule_gap([dict(s=30, prize=300.0), dict(s=40, prize=700.0)], 1000), (0, 60.0))
+        self.assertIsNone(sk.rule_gap([dict(s=30, prize=0.0)], 1000))
+
+    def test_season_carried_to_its_end(self):
+        rows = [dict(name=str(k), s=s, n=100, cover=100, se=.001, site=False, out=False) for k, s in enumerate((3000, 4000, -500))]
+        self.assertEqual(sk.at_the_end(rows, 50, 1000, 200, draws=50), [500, 500, 500])        # no error: 10000^2 / (6000^2 + 8000^2 + 10000^2)
+
+    def test_rank_lasts(self):
+        season = lambda scores, n: [dict(name=k, s=s, n=n, cover=n, site=k == "metac-x", out=False) for k, s in scores.items()]
+        a, b = season(dict(p=1, q=2, r=3, late=9), 10), season({"p": 10, "q": 20, "r": 30, "metac-x": 5}, 20)
+        self.assertEqual(sk.lasting_rank(a, b), (3, 1.0))
+
+    def test_same_robots(self):
+        site = lambda name, s, cover=100: dict(name=name, s=s, n=cover, cover=cover, site=True, out=False)
+        real = lambda s: dict(name="r", s=s, n=100, cover=100, site=False, out=False)
+        got = sk.same_robots([site("a", 40), site("b", 15, 50), site("gone", 90), real(30)], [site("a", 40), site("b", 1), real(120)], 1000)
+        self.assertEqual(got, dict(robots=2, paid=[2, 1], dollars=[640 + 500, 100]))          # b's 15 on half the questions counts as 30
+
+
+class Numerai(unittest.TestCase):
+    def test_months_in_dollars(self):
+        coin = lambda day: {"2026-01-31": 10.0, "2026-02-28": 20.0, "2026-03-31": 10.0}[day]
+        got = sk.by_month([("2026-01-31", 9.0), ("2026-02-10", 0.1), ("2026-02-28", 0.1), ("2026-03-05", 0.0)], coin, "2026-01-31", "2026-03-31")
+        self.assertEqual((got["months"], got["best"], got["worst"], got["above_zero"]), (2, 142.0, -50.0, 50))      # 1.1 x 1.1 x 2; the first day's round is before
+        self.assertEqual(got["bp_a_day"], round(1e4 * np.log(1.21) / 59, 1))
+        self.assertEqual(got["bp_a_day_without_best"], round(1e4 * np.log(0.5) / 59, 1))
+
+    def test_hedge(self):
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "nmr_funding").mkdir()
+            ms = lambda day: int(pd.Timestamp(day).timestamp() * 1000)
+            pd.DataFrame(dict(calc_time=[ms("2025-01-01"), ms("2025-01-02"), ms("2026-01-01")], last_funding_rate=[9., .01, -.03])).to_csv(
+                Path(d) / "nmr_funding" / "x.zip", index=False)
+            self.assertAlmostEqual(sk.hedge(Path(d), "2025-01-01", "2026-01-01"), round(-2 / 365 * 365.25, 1))          # the first day is out
 
 
 class NewestFree(unittest.TestCase):
