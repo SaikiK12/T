@@ -1,0 +1,24 @@
+{
+ "folder": "data/convex_dvol_20261223",
+ "script": "scripts/convex_fetch_dvol.py",
+ "recorded_utc": "2026-12-23T02:58:40Z",
+ "source": "Deribit public API get_volatility_index_data, resolution 3600 (hourly DVOL OHLC), BTC and ETH",
+ "url_pattern": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency={c}&start_timestamp={t}&end_timestamp={t}&resolution=3600",
+ "definition": "dvol at month start d = close of the hourly bar opening at d - 1 h",
+ "months": "2021-04-01..2026-09-01",
+ "request_end_max_utc": "2026-08-31T23:00:00Z",
+ "data_rule": "no request reaches 2026-10-01 (research/discovery/radar/denylist.csv)",
+ "missing": [],
+ "files": [
+  {
+   "path": "dvol_month_start.csv",
+   "bytes": 4657,
+   "sha256": "4af8c4f35ee396c3b0be21b21b2bda5c328f886305664f3ad998ad014b252116"
+  },
+  {
+   "path": "raw.jsonl",
+   "bytes": 48497,
+   "sha256": "58f97a096864aefc3c60698d9b29b850ff266ffc865a820b9d0cee2b646336f0"
+  }
+ ]
+}
