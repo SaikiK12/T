@@ -202,6 +202,7 @@ Read by task, not the whole list.
   - [GitHub Sync Readiness & Conflict Resolution Report (2026-12-08)](docs/archive/GITHUB_SYNC_AND_CONFLICT_REPORT_20261208.md)
   - [Brief for the Gemini agent: a long session of work, 2026-12-08](docs/archive/GEMINI_BRIEF.md)
   - [GATES addenda: dated amendments and the reserved-sample reads table](docs/GATES_ADDENDA.md)
+  - [Mode d'emploi du carry Kraken + Hyperliquid (CARRY_KHL)](docs/guides/MODE_EMPLOI_CARRY.fr.md)
 
 ### 2. Venues, costs and execution
 - [Fee map and cost method, 2026-11-16](research/intake/fee_map_20261116.md):
