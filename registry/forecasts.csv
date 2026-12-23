@@ -482,3 +482,9 @@ F362,forecast,R893-P3events,2026-12-23,R893 x_stakehedge_v1 P3 (M1192): at least
 F363,forecast,R893-P4,2026-12-23,R893 x_stakehedge_v1 P4 (M1193): staked dummy on log(long/short accounts) t >= 1.645,0.20,experiments/x_stakehedge_v1/PREREG.md,,accounts follow funding (KRAKENWHY)
 F364,forecast,R893-P5,2026-12-23,R893 x_stakehedge_v1 P5 (M1194): mean slope over Earn venues below the mean over dYdX/Lighter,0.45,experiments/x_stakehedge_v1/PREREG.md,,Kraken rate as yield proxy
 F365,forecast,R893-P1ci,2026-12-23,R893 x_stakehedge_v1 P1 (M1190): CI95 of the P1 slope excludes -1 (full pass-through rejected),0.20,experiments/x_stakehedge_v1/PREREG.md,,MDE80 3.73 makes a wide CI likely
+F372,resolve,R893-P1,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,0,"orchestrator resolve (STAKEHEDGE had no id left): P1 not CONSISTENT; slope +0.59 per bp/day, t +0.97, coin-permutation p 0.78"
+F373,resolve,R893-P1sign,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,0,"orchestrator resolve: pooled slope point estimate +0.59, not below 0"
+F374,resolve,R893-P3events,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,0,orchestrator resolve: 4 of 13 in-window Kraken staking events moved the gap with the predicted sign
+F375,resolve,R893-P4,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,0,orchestrator resolve: staked dummy on log(long/short accounts) t -0.68
+F376,resolve,R893-P5,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,0,"orchestrator resolve: mean slope over Earn venues +0.25 vs dYdX/Lighter +0.12, not below"
+F377,resolve,R893-P1ci,2026-12-23,,,experiments/x_stakehedge_v1/FINDINGS.md,1,orchestrator resolve: CI95 of the P1 slope -0.60..+1.78 excludes -1 (full pass-through rejected)
