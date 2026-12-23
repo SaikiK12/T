@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 85 | 8 | 5 | 6 | 31 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 86 | 8 | 5 | 7 | 31 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **372** | **14** | **48** | **130** | **72** | **108** |
+| **Total** | **373** | **14** | **48** | **131** | **72** | **108** |
 
 <a id="carry"></a>
 
@@ -131,6 +131,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R569 | [`kraken_fast_v1`](../../experiments/kraken_fast_v1) | On Kraken's four pairs, 2026-10-01 to 2027-06-30, unread: does R565's monthly-fitted carry rule beat R275's f… | enregistré |
 | R620 | [`a_orderly_clamp_fwd`](../../experiments/a_orderly_clamp_fwd) | Forward paper lane (M920): long Orderly / short Extended on Orderly's narrow funding clamp (cap_ir +-0.01% vs… | enregistré |
 | R861 | [`ps_poststress_v1`](../../experiments/ps_poststress_v1) | Limits to arbitrage after dated stress days (M1181): event study k -10..+60 of cross-venue funding gaps, perp… | nul |
+| R630 | [`x_dynscreen_v1`](../../experiments/x_dynscreen_v1) | Gate-0 screen (seen data) of four adaptive carry rules against R275's static 14d/5%/2.5% rule on R565's ten p… | nul |
 
 <a id="carry-tradfi"></a>
 
