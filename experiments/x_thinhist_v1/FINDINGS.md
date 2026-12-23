@@ -97,6 +97,11 @@ No carry P&L was computed, because T1 was not run. The power step put the 2x pas
 
 ## Caveats
 - Thin coin-days are defined by R920's V* = $250k. The tercile cut points come from the fit window.
+- R920's `usd_volume_trailing` fills days before a contract's first daily bar with zero volume. That classes a new
+  contract as thin for up to 30 days after listing. It does not affect T0, whose coin-days need published rates.
+- T2 was run twice. The first run also counted days before a contract listed (40,269 coin-days, median V $43k). The
+  read script now starts each contract 30 days after its first daily bar (25,490 coin-days, $111k). Only the second
+  run is reported. T2 is a label and decides nothing.
 - Only the n = 24 regime was calibrated, which is the out-of-time regime. The 2026-06..09 months (n = 8) were not used.
 - Untried: minute-level mark candles, and any order-book source.
   - Whether charts v1 serves 1m candles for 2024-25 was not checked. At 2,000 candles a request, 166 days take about
