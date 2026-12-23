@@ -137,7 +137,7 @@ line is the first line of the script's own docstring.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
-## Forward: paper lanes and the loops that run them (42)
+## Forward: paper lanes and the loops that run them (43)
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
 - [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
@@ -159,6 +159,7 @@ line is the first line of the script's own docstring.
 - [`forward_montag.py`](forward_montag.py): R270 montag_fwd: the Monitoring Tag short at +24 h, forward on MEXC paper (experiments/montag_fwd/PREREG.md).
 - [`forward_paperacct.py`](forward_paperacct.py): paperacct_fwd (R415): a $10,000 paper account run like a real one, as set out in experiments/paperacct_fwd/PREREG.md.
 - [`forward_passive_hl.py`](forward_passive_hl.py): passive_hl_fwd (R882): R514's passive-entry measure, forward, on the Hyperliquid legs R509 and R512 actually trade.
+- [`forward_passive_hl_touch.py`](forward_passive_hl_touch.py): passive_hl_touch_fwd (R892): the passive-entry saving at Hyperliquid's touch, every hour, on the carry's 39 coins, both sides, decided on daily means with a skew-calibrated bar.
 - [`forward_passive_kraken.py`](forward_passive_kraken.py): passive_kraken_fwd (R514): R513's passive-entry measure, forward, on the Kraken legs R509 and R512 actually trade.
 - [`forward_seq.py`](forward_seq.py): mexc_seq (R221): the sequential decision for the MEXC flow books A, X2 and B, as set out in experiments/mexc_seq/PREREG.md.
 - [`forward_settlehop.py`](forward_settlehop.py): R355 settlehop_fwd: R354's settlement hop, forward on paper, on the funding rate a trader sees, hedged on Lighter.
@@ -182,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (298)
+## Run: one lane's frozen measurement (299)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -458,6 +459,7 @@ line is the first line of the script's own docstring.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
@@ -562,7 +564,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (229)
+## Tools and everything else (232)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -653,6 +655,7 @@ line is the first line of the script's own docstring.
 - [`kraken_who_pays.py`](kraken_who_pays.py): Who pays Kraken's perp longs? Positioning against funding on seen history (KRAKENWHY unit, 2026-12-22).
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
+- [`lane_health.py`](lane_health.py): Lane health: is every forward lane still being written by its bot before its read date?.
 - [`lane_scan.py`](lane_scan.py): Cross-lane scan: every committed lane summary table normalized into one table of cells, to choose what to refine.
 - [`learnability.py`](learnability.py): Does a strategy that keeps learning beat one learned once? (DYN1, M600, 2026-12-22; read in docs/methods/adaptive_policy.md).
 - [`lighter_table.py`](lighter_table.py): qx spread symbol table with a Lighter column, for the Lighter carry lane (docs/VENUE_STRUCTURE.md, plan item 4).
@@ -694,6 +697,7 @@ line is the first line of the script's own docstring.
 - [`paper_status.py`](paper_status.py): Read-only paper/account view over registered evidence; no runner is started.
 - [`parallel_paper_arena.py`](parallel_paper_arena.py): Parallel Multi-Lane Live Paper Trading Arena (12 Concurrent Lanes on Real Live Markets).
 - [`passive_hl_power.py`](passive_hl_power.py): passive_hl_fwd (R882) power, computed before the freeze: how many snapshot days the Hyperliquid legs of R509 and R512 give, and which saving the lane's rule can detect.
+- [`passive_hl_touch_power.py`](passive_hl_touch_power.py): passive_hl_touch_fwd (R892): the universe, the power and the skew-calibrated decision bar, computed before the freeze.
 - [`pending_power.py`](pending_power.py): Which pending experiments can ever decide anything, and when: power at the read date for every open round.
 - [`pendle_accounting_assets.py`](pendle_accounting_assets.py): The accounting asset of every Pendle market in the census, read on chain (docs/methods/pendle_pt.md, GE2).
 - [`pendle_census.py`](pendle_census.py): Census of every Pendle V2 market created on Ethereum: the frozen universe for rungs a and b of docs/methods/pendle_pt.md (GE2, M508).
@@ -785,6 +789,7 @@ line is the first line of the script's own docstring.
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).

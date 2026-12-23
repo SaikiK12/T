@@ -1,0 +1,1263 @@
+{
+ "fetched_utc": "2026-12-23T05:04:20Z",
+ "repo": "SaikiK12/T",
+ "runs": {
+  "claude-asiaclose-c.yml": [],
+  "claude-book-costs-recorder.yml": [
+   {
+    "id": 46456460250,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T15:58:31Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46427933343,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T13:23:38Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46342204512,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T02:39:14Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46335264825,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T01:30:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46306371580,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T20:24:55Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46297364251,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T18:49:06Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46259030192,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T11:48:12Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46245847782,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T09:07:36Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46213594844,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T01:58:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46207967822,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-29T00:46:00Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-carry-paper.yml": [
+   {
+    "id": 51228813086,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T02:31:07Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51208961848,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T00:31:11Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51091372238,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T15:08:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50994454064,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T06:52:23Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50954678543,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T02:31:03Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50935765874,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T00:31:09Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50839023465,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T15:52:18Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50739071935,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T05:56:58Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50714841058,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T02:31:19Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50701367657,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T00:31:15Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-d-macro-release-fwd.yml": [],
+  "claude-flow-paper.yml": [
+   {
+    "id": 51249020998,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T04:40:11Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51245038034,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T04:14:20Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51239793451,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T03:40:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51239226802,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T03:36:37Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51235665599,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T03:14:13Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51230265563,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T02:40:10Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51226013521,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T02:14:05Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51220544025,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T01:40:01Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51216325612,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T01:14:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51210530668,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T00:40:14Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-futroll.yml": [
+   {
+    "id": 43845901618,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-16T10:07:02Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43695033433,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-15T08:33:05Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43576190797,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-14T08:31:02Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43395089724,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-13T08:40:42Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43190621685,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-12T09:20:39Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-gatefill.yml": [
+   {
+    "id": 51232831463,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T02:56:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51177132759,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T21:41:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51105884296,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T16:11:41Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50996358730,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T07:04:12Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50923129412,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T23:15:47Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50843926016,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T16:16:39Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50742377437,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T06:22:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50697164643,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T23:52:01Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50665738753,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T18:51:43Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50627712590,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T12:53:31Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-hip3carry.yml": [
+   {
+    "id": 43187101115,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-12T08:56:35Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-lst-fwd-read.yml": [
+   {
+    "id": 51125714299,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T17:39:49Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50885790634,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T19:55:46Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50646034688,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T15:47:56Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50505657255,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T15:34:57Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50338331188,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T16:28:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50106602311,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T16:53:14Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49891466528,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T20:00:37Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49721514766,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T04:50:52Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49492379178,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T07:55:22Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49492235938,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T07:54:27Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-ltwknd-tick.yml": [
+   {
+    "id": 50735035286,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T05:24:59Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50712365273,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T02:10:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50706356863,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T01:16:23Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50692917266,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T23:10:05Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49302583997,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T13:55:43Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49260044101,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T09:59:22Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49196568193,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T02:10:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49176994722,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T23:10:04Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 47775901639,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-07T07:56:12Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 47742846293,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-07T03:30:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-ltwknd.yml": [
+   {
+    "id": 51083715385,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T14:34:13Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50842093615,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T16:07:39Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50627301865,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T12:49:25Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50488821349,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T12:43:22Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50303446500,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T13:18:22Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50066812060,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T13:43:03Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49860392983,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T17:32:31Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49703092867,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T02:37:08Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49448184878,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T02:36:42Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49170863039,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T22:11:59Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-oilwknd.yml": [
+   {
+    "id": 51063137405,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T12:57:01Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50811488828,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T13:30:00Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50617177327,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T11:07:20Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50479049890,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T10:58:49Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50287141068,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T11:36:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50046758419,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T11:54:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49844126294,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T16:18:00Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49693472076,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T01:31:22Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49418689160,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T23:22:41Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49158901663,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T20:20:10Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-tltcarry.yml": [
+   {
+    "id": 43160548249,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-12T05:18:52Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-usopen-dex.yml": [
+   {
+    "id": 51029527990,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T10:05:01Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50780352600,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T10:27:33Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50606512967,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T09:16:43Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50468788837,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T09:06:27Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50266680635,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T09:29:37Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50023315939,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T09:42:31Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49817430147,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T14:16:25Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49668743642,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T22:57:46Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49367501518,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T19:02:10Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49140960413,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T17:31:27Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-usopen.yml": [
+   {
+    "id": 51154166448,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T19:51:52Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 51080598913,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T14:20:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50996587388,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T07:05:30Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50904856930,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T21:36:19Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50820775072,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T14:20:07Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50742957428,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T06:26:45Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50587308891,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T05:42:41Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50450576616,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T05:45:41Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50355799806,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T18:01:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50314074348,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T14:20:05Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-xperp-reads.yml": [
+   {
+    "id": 50795214380,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T11:56:23Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49392021643,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T21:02:32Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 47856009609,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-07T15:35:51Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 46452709260,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-30T15:38:46Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 45118694368,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-23T05:35:06Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43811959906,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-16T05:42:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 42982336830,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-11T07:49:39Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 42973866586,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-11T06:38:38Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 42973242805,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-11T06:33:17Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-xvroll.yml": [
+   {
+    "id": 43848857619,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-16T10:26:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43699486294,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-15T09:29:26Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43580696302,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-14T09:28:18Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43403406807,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-13T09:41:24Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 43236690995,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-11-12T14:23:33Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-xyzbal.yml": [
+   {
+    "id": 51084597992,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T14:38:10Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50843508404,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T16:14:40Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50627618529,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T12:52:33Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50489120480,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T12:46:31Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50304286017,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T13:23:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50067548458,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T13:46:50Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49861278157,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T17:36:37Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49703406920,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T02:39:25Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49449261221,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T02:44:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49171452988,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T22:17:27Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-xyzwknd-tick.yml": [
+   {
+    "id": 50734916154,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T05:24:02Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50712362166,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T02:10:15Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50705505888,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T01:08:58Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50692914511,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T23:10:03Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49302344622,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T13:54:30Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49259678219,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T09:57:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49196564978,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-14T02:10:16Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49176991914,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T23:10:03Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 47775800967,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-07T07:55:28Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 47741577092,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-07T03:19:23Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "claude-xyzwknd.yml": [
+   {
+    "id": 51078264938,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T14:09:46Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50835120126,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T15:32:49Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50624945929,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-20T12:26:19Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50486461618,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T12:18:42Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50299232877,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-18T12:52:51Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 50061379584,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T13:14:39Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49857449132,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T17:18:52Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49701214593,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-16T02:24:19Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49442490495,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-15T01:56:09Z",
+    "head_branch": "claude/yo-9a1k5w"
+   },
+   {
+    "id": 49168004498,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T21:45:05Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ],
+  "kiro-hl-passive.yml": [],
+  "kiro-radar.yml": [
+   {
+    "id": 51153722433,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-22T19:49:44Z",
+    "head_branch": "claude/yo-9a1k5w"
+   }
+  ]
+ }
+}

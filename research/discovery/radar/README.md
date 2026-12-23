@@ -8,8 +8,8 @@ level ([truth_math](../../../docs/reviews/truth_math_20261222.md)).
 
 Code: [scripts/radar.py](../../../scripts/radar.py). Known-answer tests: [tests/test_radar.py](../../../tests/test_radar.py).
 Workflow: [.github/workflows/kiro-radar.yml](../../../.github/workflows/kiro-radar.yml), Mondays 06:23 UTC and by
-hand. **It only starts running after the owner merges PR #107**, which brings the script and the workflow to the
-default branch. Until then, run it by hand:
+hand. It is on the default branch since PR #108 (2026-12-22); since 2026-12-23 it also runs `scripts/lane_health.py`
+and adds a `lane_health` key to `alarms.json` ([lane health](../../../docs/reviews/lane_health_20261223.md)). By hand:
 
 ```sh
 python scripts/radar.py scan      # about 6 min cold, 30 s from the same day's cache (.cache/radar/<day>/)
