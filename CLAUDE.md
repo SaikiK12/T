@@ -54,6 +54,10 @@ chain below.
   être profitable… il faudrait que même toi tu seras beaucoup plus technique et surtout que tu fasses des recherches web sur plein de
   sujets différents en rapport au trading… et avoir les noms précis des personnes qui ont fait des recherches par rapport à des trucs
   qu'on a jamais fait." (2026-12-22 23:09; rule 21)
+- "Mais pourquoi tu me parles justement d'argent ? Rajouter de prime par rapport à certaines banques… on parlait pas de stratégie de dynamique
+  et tout… ou bien même des [é]carts de prix ?… Je comprends pas." Then: "j'ai créé du coup un outil [SaikiK12/G]… que tu connectes à ton
+  cloud. Si tu as des améliorations à faire dessus, fais-les… en tant que plugin… que tu puisses l'utiliser à peu près quand tu veux."
+  (2026-12-23 12:25; rule 22)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -285,6 +289,14 @@ not to add process.
       publication. A subject counts as new only after `seen_rounds.py --pages` with both names of the thing.
     - Messages to the owner are technical: the formula, the unit, the error, each term said once in plain words beside it.
 
+22. **Stay on the subject the owner is on: trading** (owner 2026-12-23; I had been asked about dynamic strategies and price gaps, and my message was about bank bonuses,
+    savings accounts and contests).
+    - The subject is strategies, dynamic ones first (rule 20), and price gaps between venues. Household money (bonuses, savings, property funds, contests) never leads a message
+      and never takes a cycle's first lane unless the owner asks for it; what the repo already holds on it stays where it is.
+    - A message opens with one or two sentences that restate the request, the owner's words beside the technical ones, so that a misreading shows at once. This is the `intent`
+      step of their own tool, Essaim ([SaikiK12/G](https://github.com/SaikiK12/G)): I use it for a request said in everyday words, and its swarm for work that splits into
+      pieces that can be checked apart, within rule 3's two agents at once and with members that never approve everything on their own.
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).
@@ -447,7 +459,7 @@ not to add process.
 - **Follow the plumbing.** Index rules, settlement clocks, liquidation engines and listing rules make flows that do
   not depend on anyone's opinion.
 - **The owner's reach.** What can a French retail client do this month, with which money, on which venue?
-  And what pays a fixed sum per person, so more to 2,000 € than to a fund? (L134: bank and exchange welcome bonuses, 252 to 471 € in the first year.)
+  And what trading rule pays a fixed sum per person, so more to 2,000 € than to a fund? (L134; bank bonuses are not the subject, rule 22.)
 - **The crowd's beliefs** (owner 2026-12-01). Folk rules (ICT levels, round numbers, pivots, chart patterns,
   "Malaysian" support and resistance, calendar sayings, liquidation fades) went 0 for 10 here (R206, R239,
   R243, R246-R249, R251, R252, R306). A belief

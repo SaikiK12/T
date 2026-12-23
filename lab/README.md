@@ -153,6 +153,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`vault_nav`](vault_nav.py): House-vault and LP-token return arithmetic (VAULTS unit, 2026-12-22): pure functions with known-answer tests in tests/test_vault_nav.py.
 - [`venues`](venues.py): One symbol map from each Binance USD-M perp to the same coin on every other venue and data source the lab holds.
 - [`volatility_validation`](volatility_validation.py): Finite causal RV forecast controls; risk skill, not direction or net alpha.
+- [`waitprice`](waitprice.py): Price of waiting on redeemable assets (WAITPRICE, R885-R889): money formulas and small helpers.
 - [`websearch`](websearch.py): Append-only web search ledger (registry/web_searches.csv): validate, append, and look up prior searches.
 - [`winddown`](winddown.py): dYdX v4 governance wind-downs (x_winddown_v1, R876): pure functions for the gap, the capture trade and clustering.
 - [`xfund`](xfund.py): Cross-venue funding carry books (R275's rule) one day at a time, for forward paper.

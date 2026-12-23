@@ -1,0 +1,19 @@
+{
+ "folder": "data/wait_price_20261223",
+ "script": "scripts/waitprice_fetch.py",
+ "recorded_utc": "2026-12-23T12:52:00Z",
+ "cut": "2026-10-01T00:00:00Z",
+ "rule": "every point at or after the cut dropped in memory before writing (queue rows by date, DefiLlama points by timestamp, on-chain calls only at blocks interpolated to 00:00 UTC of days before the cut)",
+ "source": {
+  "queue": "https://raw.githubusercontent.com/etheralpha/validatorqueue-com/main/historical_data.json -> queue.csv (date, validators, exit_queue, exit_wait, entry_queue, entry_wait)",
+  "blocks": "https://cloudflare-eth.com eth_getBlockByNumber every 100,000 blocks from 17.2M; daily 00:00 UTC block by linear interpolation -> blocks.csv",
+  "onchain": "https://cloudflare-eth.com eth_call (archive state, batches <= 10, 2 req/s): Curve stETH pools get_dy(0,1,1e18) daily; wstETH stEthPerToken, weETH getRate, sUSDe convertToAssets(1e18), Kelp LRTOracle rsETHPrice, Renzo ezETH rate provider getRate every 3rd day -> onchain.csv (date,name,block,value; value in 1e18 units, NaN before deployment)",
+  "prices": "https://coins.llama.fi/chart/<coin>?start&span<=400&period=1d for coingecko:ethena-staked-usde, ethena-usde, usd-coin, kelp-dao-restaked-eth, renzo-restaked-eth, hyperliquid, hyperliquid:0xfD73...296D (kHYPE), ethereum:0xFa2B...CeC2 (USDf) -> prices.csv",
+  "docs": "Lido help + docs, ether.fi FAQ, Renzo withdrawals, Kinetiq docs, Falcon redemptions (HTML kept in docs/, sha256 in fetch_log.json); Ethena and Kelp pages 404, EigenLayer 403"
+ },
+ "requests": 44,
+ "fetch_log": "fetch_log.json (URL, UTC, HTTP status, bytes, sha256 of each body as received)",
+ "second_source": "stETH coingecko discount vs Curve executable buy quote; on-chain wstETH/weETH rate growth vs DefiLlama apyBase integrated (results in experiments/x_waitprice_v1/results/summary.json checks)",
+ "manifest_sha256": "ae143c0310a3a3083fed981e326924f9230e5f7c847b3bc3a4e3d617e030d665",
+ "size_bytes": 2218731
+}

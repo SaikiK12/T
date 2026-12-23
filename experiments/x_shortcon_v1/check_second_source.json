@@ -1,0 +1,32 @@
+{
+ "page_pairs": 626,
+ "page_bases": 132,
+ "api_live_bases": 120,
+ "both": 119,
+ "page_only": [
+  "0G",
+  "AERO",
+  "AVNT",
+  "CAKE",
+  "DOG",
+  "MELANIA",
+  "MNT",
+  "RIZE",
+  "SKY",
+  "STBL",
+  "USELESS",
+  "W",
+  "XDC"
+ ],
+ "api_only": [
+  "AKT"
+ ],
+ "universe_agree": 105,
+ "universe": 109,
+ "universe_disagree": [
+  "CAKE",
+  "MELANIA",
+  "MNT",
+  "W"
+ ]
+}
