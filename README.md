@@ -71,6 +71,15 @@ docs/                                736  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        4546  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 146  the Python library (`python -m lab`): engines, gates, registry, statistics
+docs/                                756  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                        115  one provenance record per data folder
+  reviews/                           474  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4538  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 145  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            466  received sources, research designs and prototypes
@@ -448,6 +457,7 @@ Read by task, not the whole list.
   - [Method atlas, economic schools: why edges exist, who pays, when they compress and reopen; 29 sources, 8 checks, M1230-M1240 (2026-12-22, French summary)](docs/reviews/method_atlas_econ_20261222.md)
   - [Funding design changes as natural experiments: event-study DiD (2026-12-22)](docs/reviews/design_causal_20261222.md)
   - [Method atlas, mathematical schools: adaptive methods for a market that changes, 25 sources, ten equations checked, M1200-M1208 (2026-12-22, French summary)](docs/reviews/method_atlas_math_20261222.md)
+  - [Do token unlocks pay Kraken's perp longs? Hedging demand against the discount, R862 (2026-12-23, French summary)](docs/reviews/hedge_demand_20261223.md)
   - [Conditional EVT for the carry legs and a time-varying leverage rule: GARCH-GPD VaR/ES backtests, liquidations at 1/1.5/2x, allocator hook (M1203, 2026-12-22, French summary)](docs/reviews/tail_evt_20261222.md)
   - [EUR base: the right hurdle (Livret A, euro money market, CIP-hedged T-bill after the 31.4% flat tax) and currency implementation for the Kraken + Hyperliquid carry (2026-12-23, French summary)](docs/reviews/eur_base_20261223.md)
   - [Capacity of the Kraken-long / Hyperliquid-short carry: measured Kraken taker impact (square-root fit by class), capacity curve 2k-100k EUR, M1240/M1232 (2026-12-23, French summary)](docs/reviews/kraken_capacity_20261223.md)

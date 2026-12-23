@@ -131,6 +131,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R569 | [`kraken_fast_v1`](../../experiments/kraken_fast_v1) | On Kraken's four pairs, 2026-10-01 to 2027-06-30, unread: does R565's monthly-fitted carry rule beat R275's f… | enregistré |
 | R620 | [`a_orderly_clamp_fwd`](../../experiments/a_orderly_clamp_fwd) | Forward paper lane (M920): long Orderly / short Extended on Orderly's narrow funding clamp (cap_ir +-0.01% vs… | enregistré |
 | R861 | [`ps_poststress_v1`](../../experiments/ps_poststress_v1) | Limits to arbitrage after dated stress days (M1181): event study k -10..+60 of cross-venue funding gaps, perp… | nul |
+| R862 | [`hd_hedgedemand_v1`](../../experiments/hd_hedgedemand_v1) | Hedging demand of locked/vesting supply as the payer of Kraken's perp discount (gate 0, seen 2026-01..09): we… | nul |
 | R630 | [`x_dynscreen_v1`](../../experiments/x_dynscreen_v1) | Gate-0 screen (seen data) of four adaptive carry rules against R275's static 14d/5%/2.5% rule on R565's ten p… | nul |
 | R870 | [`x_cascade_v1`](../../experiments/x_cascade_v1) | Gate-0 (seen data) of real-time endogeneity gauges (exp-kernel Hawkes ML branching ratio and count estimator… | nul |
 
