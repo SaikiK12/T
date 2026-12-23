@@ -1,0 +1,455 @@
+{
+ "run_utc": "2026-12-23T11:53:18Z",
+ "rows": [
+  {
+   "cid": "C01",
+   "source_url": "https://oakresearch.io/fr/analyses/innovations/kinetiq-khype-catalyseur-liquid-staking-hyperliquid",
+   "fetched_utc": "2026-12-23T11:53:01Z",
+   "http_status": "200",
+   "bytes": "525019",
+   "sha256": "5a3f99d51fee1b7ce80d945df82dd62b1fc2c85116bb29fe291feae91b63fbc4",
+   "read_url": "https://oakresearch.io/fr/analyses/innovations/kinetiq-khype-catalyseur-liquid-staking-hyperliquid"
+  },
+  {
+   "cid": "C02",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-07-29-ethereum-validator-exit-queue-reaches-highest-point-ever-364436",
+   "fetched_utc": "2026-12-23T11:53:01Z",
+   "http_status": "200",
+   "bytes": "685092",
+   "sha256": "9797b6def7602ed07b5d4fe8587a377f163e6f074358a2a054433daae27447ff",
+   "read_url": "https://www.theblock.co/news/ecosystems/2025-07-29-ethereum-validator-exit-queue-reaches-highest-point-ever-364436"
+  },
+  {
+   "cid": "C03",
+   "source_url": "https://p2p.org/economy/validator-playbook-exit-queue-dynamics-institutional-validators/",
+   "fetched_utc": "2026-12-23T11:53:02Z",
+   "http_status": "200",
+   "bytes": "137593",
+   "sha256": "533c490614023ede510d7bf39995d90ef799a08680eabc1adc1f25747bb61af1",
+   "read_url": "https://p2p.org/economy/validator-playbook-exit-queue-dynamics-institutional-validators/"
+  },
+  {
+   "cid": "C04",
+   "source_url": "https://cryptonews.net/news/ethereum/33937699/",
+   "fetched_utc": "2026-12-23T11:53:02Z",
+   "http_status": "200",
+   "bytes": "56293",
+   "sha256": "bf0c82a43f83c2a8491e7536cc68e52026abbbe1d7a3c2ce94948eb92367f3eb",
+   "read_url": "https://cryptonews.net/news/ethereum/33937699/"
+  },
+  {
+   "cid": "C05",
+   "source_url": "https://investor.pendle.finance/blog/boros-introducing-funding-futures",
+   "fetched_utc": "2026-12-23T11:53:02Z",
+   "http_status": "200",
+   "bytes": "13105",
+   "sha256": "95af359589150a72d217e3b0cb1c9f78bdec0f99c59d3ca776df2174f7b3b360",
+   "read_url": "https://investor.pendle.finance/blog/boros-introducing-funding-futures"
+  },
+  {
+   "cid": "C06",
+   "source_url": "https://www.tradingview.com/news/cryptobriefing:3c8a44498094b:0-boros-launches-spread-markets-to-trade-funding-rate-gaps/",
+   "fetched_utc": "2026-12-23T11:53:02Z",
+   "http_status": "200",
+   "bytes": "225181",
+   "sha256": "bea7544c8776f407d6ca266c014707180f4a593053bce9cf973bda514ac3e0fe",
+   "read_url": "https://www.tradingview.com/news/cryptobriefing:3c8a44498094b:0-boros-launches-spread-markets-to-trade-funding-rate-gaps/"
+  },
+  {
+   "cid": "C07",
+   "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/aligned-quote-assets",
+   "fetched_utc": "2026-12-23T11:53:02Z",
+   "http_status": "200",
+   "bytes": "417528",
+   "sha256": "231e89de7b1a7b88d5acc9c0194ade126c02587aa919cc940fb74e0749a45cc3",
+   "read_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/aligned-quote-assets"
+  },
+  {
+   "cid": "C08",
+   "source_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-takes-over-usdh-hyperliquid-122337248.html",
+   "fetched_utc": "2026-12-23T11:53:03Z",
+   "http_status": "200",
+   "bytes": "875657",
+   "sha256": "46ff79334fa7c2c5e0d9e3107093b50597edb1b025739a1dca84defb1d748e14",
+   "read_url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-takes-over-usdh-hyperliquid-122337248.html"
+  },
+  {
+   "cid": "C09",
+   "source_url": "https://hyperliquid.xyz/article/hip-3",
+   "fetched_utc": "2026-12-23T11:53:03Z",
+   "http_status": "200",
+   "bytes": "314175",
+   "sha256": "7067fe47ca198eb4fe6c4a3cc9b83f127a1f8df3206887cdd0baa5fc60afe120",
+   "read_url": "https://hyperliquid.xyz/article/hip-3"
+  },
+  {
+   "cid": "C10",
+   "source_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+   "fetched_utc": "2026-12-23T11:53:03Z",
+   "http_status": "200",
+   "bytes": "586525",
+   "sha256": "b11051ef2ed40d0e729e66afda40681c68f1174b43e29573e97e7ace774ddce8",
+   "read_url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
+  },
+  {
+   "cid": "C11",
+   "source_url": "https://www.kucoin.com/news/flash/hyperliquid-announces-3x-fee-hike-for-hip-3-market",
+   "fetched_utc": "2026-12-23T11:53:03Z",
+   "http_status": "200",
+   "bytes": "231753",
+   "sha256": "134977d9dcea44663a7e9c3032e9bb79b80e4030af420c32f031e9b36b5924bc",
+   "read_url": "https://www.kucoin.com/news/flash/hyperliquid-announces-3x-fee-hike-for-hip-3-market"
+  },
+  {
+   "cid": "C12",
+   "source_url": "https://arxiv.org/abs/2512.01112",
+   "fetched_utc": "2026-12-23T11:53:03Z",
+   "http_status": "200",
+   "bytes": "42575",
+   "sha256": "50b0e81671c0459040a59766f51b3c355e44f0bed4870bb0aaff9110bbf25913",
+   "read_url": "https://arxiv.org/abs/2512.01112"
+  },
+  {
+   "cid": "C13",
+   "source_url": "https://www.bitget.com/it/news/detail/12560605086836",
+   "fetched_utc": "2026-12-23T11:53:04Z",
+   "http_status": "200",
+   "bytes": "168918",
+   "sha256": "1f5dc3fe5b267bed52027d5d4e0da99771ff003dfaae0be543fbeef01f2675ea",
+   "read_url": "https://www.bitget.com/it/news/detail/12560605086836"
+  },
+  {
+   "cid": "C14",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/0989d6c7f32545bfb019e3249eaabc3f",
+   "fetched_utc": "2026-12-23T11:53:04Z",
+   "http_status": "200-cms",
+   "bytes": "33896",
+   "sha256": "9e80430da3dd5e31d7b97e55b4121b3bd1da6ebb7b4bfa7a9be66f61403eb958",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=0989d6c7f32545bfb019e3249eaabc3f"
+  },
+  {
+   "cid": "C15",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/d6deec042d784b6ba5d8710a8c69d79d",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200-cms",
+   "bytes": "54198",
+   "sha256": "c8ac690291967c9ea7f669569c7db44389ce7128a084f86eac8eb17cda14ff60",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=d6deec042d784b6ba5d8710a8c69d79d"
+  },
+  {
+   "cid": "C16",
+   "source_url": "https://www.kucoin.com/news/flash/ethena-adjusts-susde-unstaking-mechanism-to-dynamic-cooling-period-shortest-at-1-day",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200",
+   "bytes": "214301",
+   "sha256": "cde4dda37a702cd56c54bb4837dc1c6693ffd995a6ba3a776c0947ca19c5930d",
+   "read_url": "https://www.kucoin.com/news/flash/ethena-adjusts-susde-unstaking-mechanism-to-dynamic-cooling-period-shortest-at-1-day"
+  },
+  {
+   "cid": "C17",
+   "source_url": "https://pro.edgex.exchange/en-US/news/article/ethena-removes-susde-withdrawal-cooldown",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200",
+   "bytes": "125469",
+   "sha256": "8c29fb58bf6b5a5371437c5861d95af29cce06394a8bf1d29643e6e254ff4b4b",
+   "read_url": "https://pro.edgex.exchange/en-US/news/article/ethena-removes-susde-withdrawal-cooldown"
+  },
+  {
+   "cid": "C18",
+   "source_url": "https://docs.falcon.finance/mechanism/redemptions/",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200",
+   "bytes": "148526",
+   "sha256": "01270911df68b1b877d2ec4561ac23bfc0d39f8ba2e76553879f1bdc4a1f82f9",
+   "read_url": "https://docs.falcon.finance/mechanism/redemptions/"
+  },
+  {
+   "cid": "C19",
+   "source_url": "https://futures.kraken.com/derivatives/api/v3/instruments",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200",
+   "bytes": "806404",
+   "sha256": "629ce40cfb9e634afa8d4dcde5754123b022f94a57933c5c35205fbe8e1e0bdb",
+   "read_url": "https://futures.kraken.com/derivatives/api/v3/instruments"
+  },
+  {
+   "cid": "C20",
+   "source_url": "https://www.kraken.com/ca/learn/futures-trading-sp500-nasdaq-gold-oil",
+   "fetched_utc": "2026-12-23T11:53:05Z",
+   "http_status": "200",
+   "bytes": "702495",
+   "sha256": "81d4efafe2dfd159f0ade60612b65dea5528ef87d783f543a17ac7172d7cd3ec",
+   "read_url": "https://www.kraken.com/ca/learn/futures-trading-sp500-nasdaq-gold-oil"
+  },
+  {
+   "cid": "C21",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/0e19c1abd2b744f08b6be784a6484dc8",
+   "fetched_utc": "2026-12-23T11:53:06Z",
+   "http_status": "200-cms",
+   "bytes": "152532",
+   "sha256": "4e1ecca4132694cb95435c3e9152414b933b78c2fe2c0f65f6145b44848b133a",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=0e19c1abd2b744f08b6be784a6484dc8"
+  },
+  {
+   "cid": "C22",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/bdd7d1dc164844eeabcda225b709a9d1",
+   "fetched_utc": "2026-12-23T11:53:07Z",
+   "http_status": "200-cms",
+   "bytes": "54168",
+   "sha256": "ae45d155bb5ed75570dc3a4d7cce7b04ffddfbc20250e637d75ece8fe0d762cd",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=bdd7d1dc164844eeabcda225b709a9d1"
+  },
+  {
+   "cid": "C23",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/3f180bddad424ea5b7a00148433721dc",
+   "fetched_utc": "2026-12-23T11:53:08Z",
+   "http_status": "200-cms",
+   "bytes": "66784",
+   "sha256": "038f07c3e838c494b20f1c5e1af61999ccd2d4126d23904c717e0be4e5860d05",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=3f180bddad424ea5b7a00148433721dc"
+  },
+  {
+   "cid": "C24",
+   "source_url": "https://www.bitget.com/en/support/articles/12560603903959",
+   "fetched_utc": "2026-12-23T11:53:08Z",
+   "http_status": "200",
+   "bytes": "110457",
+   "sha256": "e15fa79ce3cbfb6954a72b60612782479e8c2aa743fe39b6a52fc415e99a6b15",
+   "read_url": "https://www.bitget.com/en/support/articles/12560603903959"
+  },
+  {
+   "cid": "C25",
+   "source_url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-11-25?lang=en_US",
+   "fetched_utc": "2026-12-23T11:53:09Z",
+   "http_status": "200",
+   "bytes": "165670",
+   "sha256": "da8a48df42a1c2a0ab5c86f4d9b5c9976f4a345e377e4b570424a02852c1609b",
+   "read_url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-11-25?lang=en_US"
+  },
+  {
+   "cid": "C26",
+   "source_url": "https://mainnet.zklighter.elliot.ai/api/v1/announcement",
+   "fetched_utc": "2026-12-23T11:53:09Z",
+   "http_status": "200",
+   "bytes": "44444",
+   "sha256": "d2d593b1d22d519da90785385700f1a5dce4288ebd7d3eef707822cdec035fd1",
+   "read_url": "https://mainnet.zklighter.elliot.ai/api/v1/announcement"
+  },
+  {
+   "cid": "C27",
+   "source_url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals/409",
+   "fetched_utc": "2026-12-23T11:53:09Z",
+   "http_status": "200",
+   "bytes": "23506",
+   "sha256": "be2e41fd81d06ff91646dc9aff1c20c29674108d3cb9dd59fb3871d2c2bd7f23",
+   "read_url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals/409"
+  },
+  {
+   "cid": "C28",
+   "source_url": "https://dydx.forum/t/drc-delist-mkr-usd/3880",
+   "fetched_utc": "2026-12-23T11:53:09Z",
+   "http_status": "200",
+   "bytes": "26872",
+   "sha256": "477b00dd599356d548443e8c9bdc5277870eecd206da2e5435531789527df28b",
+   "read_url": "https://dydx.forum/t/drc-delist-mkr-usd/3880"
+  },
+  {
+   "cid": "C29",
+   "source_url": "https://dydx.forum/t/dcr-wind-down-ton-usd-market-due-to-ton-rebrand-to-gram/5103",
+   "fetched_utc": "2026-12-23T11:53:10Z",
+   "http_status": "200",
+   "bytes": "28371",
+   "sha256": "b4afbee52c8dedf206c4ceca1861da35a4c3a107fe98497d03b7dd99199fb896",
+   "read_url": "https://dydx.forum/t/dcr-wind-down-ton-usd-market-due-to-ton-rebrand-to-gram/5103"
+  },
+  {
+   "cid": "C30",
+   "source_url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals/405",
+   "fetched_utc": "2026-12-23T11:53:10Z",
+   "http_status": "200",
+   "bytes": "6993",
+   "sha256": "10447db2610895866f7b69414c0be16a3800a31141aeb3a16ad3d198a1e2fd76",
+   "read_url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals/405"
+  },
+  {
+   "cid": "C31",
+   "source_url": "https://www.bitget.com/en/support/articles/12560603903933",
+   "fetched_utc": "2026-12-23T11:53:11Z",
+   "http_status": "200",
+   "bytes": "115632",
+   "sha256": "67e25d6c2a02f0b56b2e64a266eb65ded13b83ff41d31bdd1e304334eb873e70",
+   "read_url": "https://www.bitget.com/en/support/articles/12560603903933"
+  },
+  {
+   "cid": "C32",
+   "source_url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-adjust-the-maximum-leverage-and-risk-limit-of-multiple-perpetual-contracts-2026-12-15?lang=en_US",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "200",
+   "bytes": "457123",
+   "sha256": "144ddbca5b4c981a5c4f46959bec7a017f4736b4bcf1a3a4d0da019f7fd65e21",
+   "read_url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-adjust-the-maximum-leverage-and-risk-limit-of-multiple-perpetual-contracts-2026-12-15?lang=en_US"
+  },
+  {
+   "cid": "C33",
+   "source_url": "https://www.binance.com/en/support/announcement/detail/8942ca923eba46439382bc389f9d3667",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "200-cms",
+   "bytes": "88869",
+   "sha256": "c9011869123202286da22c3b857144fd2d405251b337a189a5088b56a6831614",
+   "read_url": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=8942ca923eba46439382bc389f9d3667"
+  },
+  {
+   "cid": "C34",
+   "source_url": "docs/reviews/design_causal_20261222/events.csv",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "file",
+   "bytes": "5624",
+   "sha256": "37c4cf3e89e9042dd19026c02fab553c8be57fe0799bd0c26c5a528e20dabb89",
+   "read_url": "docs/reviews/design_causal_20261222/events.csv"
+  },
+  {
+   "cid": "C35",
+   "source_url": "docs/reviews/design_causal_20261222/events.csv",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "file",
+   "bytes": "5624",
+   "sha256": "37c4cf3e89e9042dd19026c02fab553c8be57fe0799bd0c26c5a528e20dabb89",
+   "read_url": "docs/reviews/design_causal_20261222/events.csv"
+  },
+  {
+   "cid": "C36",
+   "source_url": "docs/reviews/design_causal_20261222/events.csv",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "file",
+   "bytes": "5624",
+   "sha256": "37c4cf3e89e9042dd19026c02fab553c8be57fe0799bd0c26c5a528e20dabb89",
+   "read_url": "docs/reviews/design_causal_20261222/events.csv"
+  },
+  {
+   "cid": "C37",
+   "source_url": "docs/reviews/design_causal_20261222/events.csv",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "file",
+   "bytes": "5624",
+   "sha256": "37c4cf3e89e9042dd19026c02fab553c8be57fe0799bd0c26c5a528e20dabb89",
+   "read_url": "docs/reviews/design_causal_20261222/events.csv"
+  },
+  {
+   "cid": "C38",
+   "source_url": "https://www.stocktitan.net/news/CME/cme-group-to-launch-24-7-cryptocurrency-futures-and-options-trading-amgj7j1ld9jd.html",
+   "fetched_utc": "2026-12-23T11:53:12Z",
+   "http_status": "200",
+   "bytes": "135727",
+   "sha256": "cb6a3335a1087871a694ad82a1c4f53d324902f154e6d7dea8af5cbffe384d56",
+   "read_url": "https://www.stocktitan.net/news/CME/cme-group-to-launch-24-7-cryptocurrency-futures-and-options-trading-amgj7j1ld9jd.html"
+  },
+  {
+   "cid": "C39",
+   "source_url": "https://www.amf-france.org/fr/actualites-publications/actualites/lamf-rappelle-que-la-periode-transitoire-pour-les-psan-pour-continuer-de-fournir-des-services-sur",
+   "fetched_utc": "2026-12-23T11:53:13Z",
+   "http_status": "200",
+   "bytes": "80647",
+   "sha256": "8dc9d90dc9d28d1cd06188168efcb5f772f0c4639bffb917ee9ee01c5107ae73",
+   "read_url": "https://www.amf-france.org/fr/actualites-publications/actualites/lamf-rappelle-que-la-periode-transitoire-pour-les-psan-pour-continuer-de-fournir-des-services-sur"
+  },
+  {
+   "cid": "C40",
+   "source_url": "https://www.amf-france.org/sites/institutionnel/files/pdf/78689/en/End_of_the_MiCA_transitional_period_ESMA_sets_out_its_expectations_of_professionals_and_warns_retail_investors.pdf",
+   "fetched_utc": "2026-12-23T11:53:14Z",
+   "http_status": "200",
+   "bytes": "576116",
+   "sha256": "ae11b7a6f3cce5a93c73625de0478de54a530fc9ae3f29dde8c3d10c749ce79f",
+   "read_url": "https://www.amf-france.org/sites/institutionnel/files/pdf/78689/en/End_of_the_MiCA_transitional_period_ESMA_sets_out_its_expectations_of_professionals_and_warns_retail_investors.pdf"
+  },
+  {
+   "cid": "C41",
+   "source_url": "https://www.kucoin.com/news/flash/lighter-launches-native-token-lit-25-allocated-for-future-airdrop-seasons",
+   "fetched_utc": "2026-12-23T11:53:14Z",
+   "http_status": "200",
+   "bytes": "214443",
+   "sha256": "f5d8db740708fdd4cd283e4484fb58193ad05751e2c4e771b29604704faa2743",
+   "read_url": "https://www.kucoin.com/news/flash/lighter-launches-native-token-lit-25-allocated-for-future-airdrop-seasons"
+  },
+  {
+   "cid": "C42",
+   "source_url": "https://airdrops.io/lighter/",
+   "fetched_utc": "2026-12-23T11:53:14Z",
+   "http_status": "403",
+   "bytes": "0",
+   "sha256": "",
+   "read_url": "https://airdrops.io/lighter/"
+  },
+  {
+   "cid": "C43",
+   "source_url": "https://docs.asterdex.com/program-and-rewards/points-and-campaigns/aster-convergence-stage-6",
+   "fetched_utc": "2026-12-23T11:53:15Z",
+   "http_status": "200",
+   "bytes": "560773",
+   "sha256": "57610217363b4a0c99faf7db3a03675ee2eefe4120744fc2b50e8b378e3e76d8",
+   "read_url": "https://docs.asterdex.com/program-and-rewards/points-and-campaigns/aster-convergence-stage-6"
+  },
+  {
+   "cid": "C44",
+   "source_url": "https://perpdexairdrops.com/",
+   "fetched_utc": "2026-12-23T11:53:15Z",
+   "http_status": "200",
+   "bytes": "169445",
+   "sha256": "fcd190b4e01118fb427677eff2ec070cea469c135748cb1fadf5cd98eae9f9ca",
+   "read_url": "https://perpdexairdrops.com/"
+  },
+  {
+   "cid": "C45",
+   "source_url": "https://docs.lighter.xyz/trading/trading-fees",
+   "fetched_utc": "2026-12-23T11:53:15Z",
+   "http_status": "200",
+   "bytes": "508714",
+   "sha256": "3b50620618df6c89c022507bdde482f5d8f56c493ff6873c81a33ea4dccf9d5c",
+   "read_url": "https://docs.lighter.xyz/trading/trading-fees"
+  },
+  {
+   "cid": "C46",
+   "source_url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18/26439",
+   "fetched_utc": "2026-12-23T11:53:16Z",
+   "http_status": "200",
+   "bytes": "48987",
+   "sha256": "782aa78c2c345c2d8064bceb86bbd6404dcd23565fd8eda9fa1438ec2bbfe820",
+   "read_url": "https://governance.aave.com/t/risk-stewards-cap-and-irm-changes-on-aave-v3-2026-11-18/26439"
+  },
+  {
+   "cid": "C47",
+   "source_url": "https://aavescan.com/base-v3/eurc",
+   "fetched_utc": "2026-12-23T11:53:16Z",
+   "http_status": "200",
+   "bytes": "148966",
+   "sha256": "7f4f4f26451c64541fb336c1dd8dd5669138f748b2bfccd4d8278d8c611a70cf",
+   "read_url": "https://aavescan.com/base-v3/eurc"
+  },
+  {
+   "cid": "C48",
+   "source_url": "docs/provenance/venue_hazard_c3_20261223.json",
+   "fetched_utc": "2026-12-23T11:53:16Z",
+   "http_status": "file",
+   "bytes": "84419",
+   "sha256": "d397b5b7975971371bd15059e984f37c0d855328d2a25c70b83d7ae869845a53",
+   "read_url": "docs/provenance/venue_hazard_c3_20261223.json"
+  },
+  {
+   "cid": "C49",
+   "source_url": "https://futures.kraken.com/derivatives/api/v3/instruments",
+   "fetched_utc": "2026-12-23T11:53:17Z",
+   "http_status": "200",
+   "bytes": "806404",
+   "sha256": "e547d5b89c8976f8253893b7c35e9f00a28d12521a6792d50648ceb9766288b5",
+   "read_url": "https://futures.kraken.com/derivatives/api/v3/instruments"
+  },
+  {
+   "cid": "C50",
+   "source_url": "https://futures.kraken.com/derivatives/api/v3/instruments",
+   "fetched_utc": "2026-12-23T11:53:18Z",
+   "http_status": "200",
+   "bytes": "806404",
+   "sha256": "59c560db8743767e1aad22603468e310bbb1f1d87c74412ba2c12400f3374335",
+   "read_url": "https://futures.kraken.com/derivatives/api/v3/instruments"
+  }
+ ]
+}

@@ -567,7 +567,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (238)
+## Tools and everything else (239)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -669,6 +669,7 @@ line is the first line of the script's own docstring.
 - [`m322_account_rule.py`](m322_account_rule.py): Synthetic-safe cash and inventory primitives for a proposed M322 paper book.
 - [`m322_calendar_rule.py`](m322_calendar_rule.py): Calendar coverage gate for a proposed M322 paper comparison.
 - [`m322_signal_rule.py`](m322_signal_rule.py): Prospective M322 signal and fixed-capital ticket construction.
+- [`market_changelog.py`](market_changelog.py): Market-machinery changelog 2025-07-01..2026-12-23 (CHANGELOG unit, wave 9, 2026-12-23).
 - [`measure_arb_capital.py`](measure_arb_capital.py): CAP1 (docs/reviews/open_questions.md): does the leveraged funds' net short share of CME bitcoin futures forecast the next 28 days of the carry book, given its trailing 28 days? Weekly regressions, ...
 - [`measure_book_band.py`](measure_book_band.py): CEQ4 (docs/reviews/open_questions.md): open and close a whole carry book at thresholds computed from the persistence of its own yield over cash and the cost of opening it (lab/carry_band.py), ...
 - [`measure_capped_funding.py`](measure_capped_funding.py): CEQ3: a capped funding rate is a constant plus a call minus a put on the venue's premium.

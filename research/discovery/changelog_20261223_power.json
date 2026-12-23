@@ -1,0 +1,271 @@
+{
+ "run_utc": "2026-12-23T11:53:18Z",
+ "cut": "2026-10-01",
+ "sources": {
+  "queue": {
+   "url": "https://raw.githubusercontent.com/etheralpha/validatorqueue-com/main/historical_data.json",
+   "fetched_utc": "2026-12-23T11:53:18Z",
+   "http_status": "200",
+   "bytes": 342605,
+   "sha256": "7899bece9d37e1a39086ac68622b54a9bd6a39e9beef2d1f7980280e12faeda9",
+   "rows_kept": 1218,
+   "first": "2023-05-21",
+   "last": "2026-09-30"
+  },
+  "dydx_gov": {
+   "url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals?pagination.reverse=true&pagination.limit=200",
+   "fetched_utc": "2026-12-23T11:53:18Z",
+   "http_status": "200",
+   "bytes": 11101818,
+   "sha256": "b18936829c6672f51be92d0cc1a67e7cf39de62dccaf6377df0e02f8e60daa42",
+   "proposals_read": 200,
+   "oldest_read": "2025-02-12"
+  }
+ },
+ "candidates": {
+  "M1241": {
+   "unit": "exit-queue episode (exit_wait >= 5 days, 14-day gap), clustered by episode",
+   "n_seen": 4,
+   "hot_days": 176,
+   "episodes": [
+    {
+     "start": "2024-01-05",
+     "end": "2024-01-05",
+     "days": 1,
+     "max_wait": 5.6
+    },
+    {
+     "start": "2025-07-20",
+     "end": "2025-12-30",
+     "days": 161,
+     "max_wait": 46.41
+    },
+    {
+     "start": "2026-04-25",
+     "end": "2026-05-06",
+     "days": 12,
+     "max_wait": 9.22
+    },
+    {
+     "start": "2026-06-20",
+     "end": "2026-06-21",
+     "days": 2,
+     "max_wait": 6.66
+    }
+   ],
+   "sigma_assumed_bp_day": 2.0,
+   "sigma_basis": "reported stETH discounts of 30-60 bp over 9-15 day waits (Blockworks, The Block, 2025-07) span about 2-6.7 bp/day; sigma set to 2.0",
+   "mde80_bp_day": 2.49
+  },
+  "M1242": {
+   "unit": "weekly book return, Kraken xStocks perps short + xStocks spot long, 2026-02-06..2026-09-30 (single names; the GLDx/QQQx/SPYx trio from 2025-12-17)",
+   "n_seen": 34,
+   "sigma_assumed_pct_week": 0.72,
+   "sigma_basis": "R475 weekly sd 0.72% of the trade.xyz stock-perp carry book (registry M530)",
+   "mde80_pct_week": 0.307,
+   "mde80_bp_day": 4.39
+  },
+  "M1243": {
+   "unit": "daily sUSDe discount to NAV, 90 days before vs after the 2026-03-13 cooldown change, USDe peg control",
+   "n_seen_per_side": 90,
+   "sigma_assumed_bp": 10.0,
+   "ar1_phi_assumed": 0.9,
+   "design_effect": 17.0,
+   "mde80_bp_two_sided": 17.2,
+   "expected_bp": "r x delta-wait: at 5%/yr, a 6-day cut is about 8 bp"
+  },
+  "M1244": {
+   "unit": "completed points season (log of reward value at TGE+30d over fees + hedge cost)",
+   "n_seen": 10,
+   "sigma_assumed_log": 1.0,
+   "mde80_log": 0.79,
+   "mde80_ratio": 2.2
+  },
+  "M1245": {
+   "unit": "market wound down (proposal submit to FINAL_SETTLEMENT), clustered by proposal",
+   "proposals_seen": 25,
+   "markets_seen": 196,
+   "events": [
+    {
+     "id": "394",
+     "voting_end": "2026-09-04",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down 2Z-USD, AXL-USD, BLAST-USD, CRO-USD, ETHFI-USD, EUR-USD, GRT-USD, IO-USD, MANA-USD, MNT-USD, MORPHO-USD, MOVE-USD, PI-USD, SNX-USD, SPX-USD, STX-USD, ",
+     "markets_in_title": 20
+    },
+    {
+     "id": "393",
+     "voting_end": "2026-08-07",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down ASTR-USD, AVNT-USD, AXS-USD, BEAM-USD, BERA-USD, CAKE-USD, DRIFT-USD, ENS-USD, FARTCOIN, FLOKI-USD, MET-USD, PEOPLE-USD, POPCAT-USD, SYRUP-USD and XDC",
+     "markets_in_title": 14
+    },
+    {
+     "id": "388",
+     "voting_end": "2026-07-03",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down AEVO-USD, KAITO-USD, SKY-USD, S-USD and XAUT-USD markets",
+     "markets_in_title": 4
+    },
+    {
+     "id": "387",
+     "voting_end": "2026-06-18",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down TON-USD market",
+     "markets_in_title": 1
+    },
+    {
+     "id": "386",
+     "voting_end": "2026-06-05",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down KAS-USD and USELESS-USD markets",
+     "markets_in_title": 2
+    },
+    {
+     "id": "382",
+     "voting_end": "2026-05-02",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down AKT-USD, GNO-USD, MNRY-USD and MOG-USD markets",
+     "markets_in_title": 4
+    },
+    {
+     "id": "374",
+     "voting_end": "2026-04-04",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down JASMY-USD, KOMA-USD, LINEA-USD, ME-USD, NEIRO-USD, PIPPIN-USD, RAY-USD, TRB-USD, TRY-USD, USDE-USD, YFI-USD and ZEREBRO-USD markets",
+     "markets_in_title": 12
+    },
+    {
+     "id": "373",
+     "voting_end": "2026-04-04",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down AERO-USD, ANIME-USD, BANANA-USD, CORE-USD, CVX-USD, DASH-USD, DEGEN-USD, FLR-USD, GOAT-USD, HNT-USD, IOTA-USD, IOTX-USD and IP-USD markets",
+     "markets_in_title": 13
+    },
+    {
+     "id": "361",
+     "voting_end": "2026-03-13",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down PROVE-USD, BRETT-USD, ES-USD, PROMPT-USD, TREE-USD, AERGO-USD, ID-USD, LUNC-USD, ENJ-USD, GALA-USD, THETA-USD, AIXBT-USD, XTZ-USD, STEEM-USD, GAS-USD ",
+     "markets_in_title": 16
+    },
+    {
+     "id": "354",
+     "voting_end": "2026-03-06",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down OM-USD, ORDER-USD, OSMO-USD, PEAQ-USD, PERP-USD, PRIME-USD, QTUM-USD, SAFE-USD, SIGN-USD, VOXEL-USD, WSTETH-USD and XYO-USD markets",
+     "markets_in_title": 12
+    },
+    {
+     "id": "353",
+     "voting_end": "2026-03-06",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down ACX-USD, BABY-USD, ERA-USD, G-USD, HUMA-USD, KSM-USD, LA-USD, LPT-USD, MELANIA-USD, MOCA-USD, MOODENG-USD and NEO-USD markets",
+     "markets_in_title": 11
+    },
+    {
+     "id": "351",
+     "voting_end": "2026-03-04",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down SDM-USD, SKL-USD, SSV-USD, SUNDOG-USD, SUSHI-USD, TAIKO-USD, THE-USD, TLOS-USD, TROY-USD, TURBO-USD, UMA-USD, VET-USD, VINE-USD, VIRTUAL-USD, WCT-USD,",
+     "markets_in_title": 17
+    },
+    {
+     "id": "350",
+     "voting_end": "2026-02-27",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down KERNEL-USD, KRL-USD, LAYER-USD, MAGIC-USD, MAJOR-USD, MASK-USD, MEW-USD, NEWT-USD, NFT-USD, NMR-USD, ONT-USD, ORCA-USD, PIRATE-USD, PIXEL-USD, PNUT-US",
+     "markets_in_title": 18
+    },
+    {
+     "id": "349",
+     "voting_end": "2026-02-27",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down AITECH-USD, ALPACA-USD, ALT-USD, API3-USD, BADGER-USD, BICO-USD, CETUS-USD, CLV-USD, COOKIE-USD, DAI-USD, EGLD-USD, ELX-USD, FORTH-USD, GLMR-USD, GMX-",
+     "markets_in_title": 18
+    },
+    {
+     "id": "348",
+     "voting_end": "2026-02-25",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down SAGA-USD, NC-USD, BOME-USD, B3-USD, BABYDOGE-USD, SOPH-USD, MICHI-USD, NIL-USD, AR-USD and XAI-USD markets",
+     "markets_in_title": 10
+    },
+    {
+     "id": "347",
+     "voting_end": "2026-02-25",
+     "status": "PROPOSAL_STATUS_REJECTED",
+     "title": "Wind down SAGA-USD, NC-USD, BOME-USD, B3-USD, BABYDOGE-USD, SOPH-USD, MICHI-USD, NIL-USD, AR-USD and XAI-USD markets",
+     "markets_in_title": 10
+    },
+    {
+     "id": "305",
+     "voting_end": "2025-11-06",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down AI16Z-USD and DODGERSWIN-USD markets",
+     "markets_in_title": 2
+    },
+    {
+     "id": "291",
+     "voting_end": "2025-10-04",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down GOONER-USD market",
+     "markets_in_title": 1
+    },
+    {
+     "id": "288",
+     "voting_end": "2025-09-27",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down OMNI-USD markets",
+     "markets_in_title": 1
+    },
+    {
+     "id": "274",
+     "voting_end": "2025-09-06",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down MKR-USD markets",
+     "markets_in_title": 1
+    },
+    {
+     "id": "263",
+     "voting_end": "2025-07-23",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down TIBBIR-USD and DAKU-USD markets",
+     "markets_in_title": 2
+    },
+    {
+     "id": "249",
+     "voting_end": "2025-05-24",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Wind down DINNER-USD market",
+     "markets_in_title": 1
+    },
+    {
+     "id": "247",
+     "voting_end": "2025-05-23",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Delist EOS, BTRUMP, and SKITTEN markets",
+     "markets_in_title": 0
+    },
+    {
+     "id": "214",
+     "voting_end": "2025-02-23",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Delist DMAIL-USD and disable them in the marketmap",
+     "markets_in_title": 1
+    },
+    {
+     "id": "213",
+     "voting_end": "2025-02-18",
+     "status": "PROPOSAL_STATUS_PASSED",
+     "title": "Delist FOXY-USD, MAVIA-USD, VRTX-USD, SCRT-USD, PAIN-USD and disable them in the marketmap",
+     "markets_in_title": 5
+    }
+   ],
+   "sigma_assumed_bp": 80.0,
+   "mde80_bp_by_market": 14.2,
+   "mde80_bp_by_proposal": 39.8
+  }
+ },
+ "z_sum": 2.486
+}
