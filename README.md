@@ -62,12 +62,12 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                828  reading guides, rules, method dossiers, reviews and provenance
+docs/                                829  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        129  one provenance record per data folder
-  reviews/                           528  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           529  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4769  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 156  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -487,6 +487,7 @@ Read by task, not the whole list.
   - [The price of waiting on redeemable assets: stETH exit queue, LRTs, sUSDe cooldown, R885-R889 all NULL; the Curve quote priced a day of waiting at 0.12 bp (0.44%/yr), the buy-redeem-hedge book at 2x costs 0.04 bp/day after tax vs the Livret A 0.466, coingecko ratios are stamp noise, radar alarm spec, 2026-12-23](docs/reviews/price_of_waiting_20261223.md)
   - [Hedged staking beyond ETH/SOL: R872 FAIL for Kraken-staked alts + Hyperliquid short (-1.58 bp/day of capital at L 1, 2x; HL funding on staked coins sits 2.26 bp/day below unstaked coins, slope -0.69 per bp of yield, R874), R873 gate-0 PASS for HYPE staked + HYPE perp on Hyperliquid (1.77 bp/day, 4.4%/yr after tax vs Livret A 1.70%; 2026 alone 0.80, about 2.0%/yr) (2026-12-23, French summary)](docs/reviews/stake_alts_20261223.md)
   - [Short constraint behind Kraken's discount? R895 H-SHORT NULL: coins whose only EU-regulated short is Kraken's perp carry no larger discount (+2.21 bp/day, t 0.92, wrong sign; -4 rejected), 66 OKX Europe X-Perp listings did not shrink it (DiD -0.78, t -1.40), accounts show more and smaller shorts (t -2.87) (2026-12-23, French summary)](docs/reviews/short_constraint_20261223.md)
+  - [Edge table, round 2: the day's seven verdicts folded in (protocol 67% -> 50%, time 100% -> 50%, named-payer rows 29 of 100 vs 10 of 81), overrides for misclassified cells, a PARTIAL-as-half sensitivity, abduction on seven new anomalies, 16 candidates with power >= 0.8 and the top 6 registered UNTESTED (M1260-M1265) (2026-12-23)](docs/reviews/edge_table_round2_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
