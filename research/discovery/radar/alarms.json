@@ -1,0 +1,103 @@
+{
+ "schema": "radar-alarms/1",
+ "generated_utc": "2026-12-23T00:14:29Z",
+ "source": "scripts/radar_announce.py",
+ "levels": {
+  "KILL": "a frozen kill rule is met: stop the book",
+  "ALARM": "the formula predicts the strategy's gap falls by half or more, or a leg's docs no longer state the design",
+  "REVIEW": "a new funding, fee or margin item or a changed docs page touches a leg: the owner reads it",
+  "OK": "nothing new"
+ },
+ "strategies": [
+  {
+   "id": "CARRY_KHL",
+   "lanes": "R509/R510",
+   "legs": [
+    {
+     "venue": "kraken",
+     "side": "long"
+    },
+    {
+     "venue": "hyperliquid",
+     "side": "short"
+    }
+   ],
+   "mechanism": "design gap",
+   "gap_now_bp_day": 3.0,
+   "premium_8h": 0.0,
+   "level": "OK",
+   "reasons": [],
+   "touching": [],
+   "kill_rule": null
+  },
+  {
+   "id": "ORDERLY_CLAMP",
+   "lanes": "R620",
+   "legs": [
+    {
+     "venue": "orderly",
+     "side": "long"
+    },
+    {
+     "venue": "extended",
+     "side": "short"
+    }
+   ],
+   "mechanism": "clamp gap",
+   "gap_now_bp_day": 6.0,
+   "premium_8h": -0.0002,
+   "level": "OK",
+   "reasons": [],
+   "touching": [],
+   "kill_rule": {
+    "rule": "cap_ir >= 0.025% on most basket coins still listed on Orderly (experiments/a_orderly_clamp_fwd/PREREG.md:167)",
+    "threshold": 0.00025,
+    "basket": 25,
+    "listed": 25,
+    "basket_symbols": [
+     "PERP_AAVE_USDC",
+     "PERP_ASTER_USDC",
+     "PERP_AVAX_USDC",
+     "PERP_CRV_USDC",
+     "PERP_DOGE_USDC",
+     "PERP_ENA_USDC",
+     "PERP_HYPE_USDC",
+     "PERP_JUP_USDC",
+     "PERP_LINK_USDC",
+     "PERP_LIT_USDC",
+     "PERP_LTC_USDC",
+     "PERP_NEAR_USDC",
+     "PERP_ONDO_USDC",
+     "PERP_PUMP_USDC",
+     "PERP_SOL_USDC",
+     "PERP_SUI_USDC",
+     "PERP_TAO_USDC",
+     "PERP_TIA_USDC",
+     "PERP_UNI_USDC",
+     "PERP_WLD_USDC",
+     "PERP_XMR_USDC",
+     "PERP_XPL_USDC",
+     "PERP_XRP_USDC",
+     "PERP_ZEC_USDC",
+     "PERP_ZRO_USDC"
+    ],
+    "widened": [],
+    "unknown": [],
+    "met": false,
+    "cap_ir_counts": {
+     "0.0001": 24,
+     "0.0002": 1
+    },
+    "docs_check": {
+     "compared": 25,
+     "agree": 25,
+     "disagree": []
+    },
+    "read_utc": "2026-12-23T00:14:55Z",
+    "basket_last_spec_update": "2026-12-11",
+    "spec_status": "baseline"
+   }
+  }
+ ],
+ "opportunities": []
+}

@@ -1,0 +1,69 @@
+{
+"folder": "data/eur_base_20261223",
+"source": "https://markets.newyorkfed.org/api/rates/secured/sofr (SOFR), https://data-api.ecb.europa.eu EST.B.EU000A2X2A25.WT (ESTR), https://api-evm.orderly.org/v1/public (PERP_EURUSD_USDC info, market stats, settled funding 2026-06-15..2026-09-30 only), https://futures.kraken.com/derivatives/api/v3/instruments (PF_EURUSD spec only), https://api.hyperliquid.xyz/info (perpDexs, meta xyz/km, spotMeta: specs only); fetched 2026-12-23; no Kraken or Hyperliquid price or funding after 2026-10-01 fetched",
+"script": "scripts/eur_base.py",
+"recorded_utc": "2026-12-23T00:17:50Z",
+"excluded": [],
+"files": 9,
+"bytes": 219163,
+"combined_sha256": "33a4254316162bae604146630496b89769db20796d0d4d34124ccc825217291c",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 27762
+},
+"raw": {
+"files": 5,
+"bytes": 191401
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "estr.csv",
+"bytes": 4555,
+"sha256": "a03e0f502bef434fe260467a285f7d70692d3ac83a87db5305f066d74b44ccfd"
+},
+{
+"path": "orderly_eurusd_funding.csv",
+"bytes": 10329,
+"sha256": "8f464cdf5eac1c6704500550f947d2c101ca800b538b74123e289d853ad6d94e"
+},
+{
+"path": "raw/estr.csv",
+"bytes": 83986,
+"sha256": "f96b014e83fb1b8b18b17648b200d795a1e4b82caba709d5aead2eb1ee88f62a"
+},
+{
+"path": "raw/orderly_funding_page1.json",
+"bytes": 42965,
+"sha256": "cb321567af15911c38b09a21ddcf9016fa69d685eec4033a04c760191bfc2883"
+},
+{
+"path": "raw/orderly_futures_PERP_EURUSD_USDC.json",
+"bytes": 526,
+"sha256": "ce618f3e46e501161ec68a33e728a09233f4575287ada6f6133f3f8a63c8a8ab"
+},
+{
+"path": "raw/orderly_info_PERP_EURUSD_USDC.json",
+"bytes": 1074,
+"sha256": "8ee116bb34d07e56a421bfa981684c244f63589abbee6de06f2b9f2b9606f562"
+},
+{
+"path": "raw/sofr.json",
+"bytes": 62850,
+"sha256": "ec44d6532e141073f2893be9f099d4211b603d4710573ace8594e2970c007424"
+},
+{
+"path": "sofr.csv",
+"bytes": 4212,
+"sha256": "7501f3d748fbb0f26d61f1d28d17caed705085f3be4b18d6ffccef336f4ef2aa"
+},
+{
+"path": "specs.json",
+"bytes": 8666,
+"sha256": "ec59706253ded4bc4a20624f51344d70138b1fb2702a9cac54b4aeb6f3c17c32"
+}
+]
+}
