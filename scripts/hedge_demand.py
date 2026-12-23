@@ -308,8 +308,9 @@ def kraken_base(sym):
     return "BTC" if b == "XBT" else b
 
 
-def coin_map(snap, uni, last_close):
-    """Kraken coin -> DefiLlama schedule by ticker, with the [1/3, 3] price check; nearest ratio wins."""
+def coin_map(snap, uni, last_close, ratio_max=3.0):
+    """Kraken coin -> DefiLlama schedule by ticker, with the [1/ratio_max, ratio_max] price check (frozen: 3);
+    nearest ratio wins."""
     idx = ue.index_rows(snap)
     cand = []
     for f in sorted((snap / "protocols").glob("*.json.gz")):
@@ -330,7 +331,7 @@ def coin_map(snap, uni, last_close):
         close = last_close.get(r["symbol"], np.nan)
         if len(c):
             c["ratio"] = close / pd.to_numeric(c["index_price"], errors="coerce")
-            c = c[(c["ratio"] >= 1 / 3) & (c["ratio"] <= 3)]
+            c = c[(c["ratio"] >= 1 / ratio_max) & (c["ratio"] <= ratio_max)]
             if len(c):
                 best = c.iloc[np.argmin(np.abs(np.log(c["ratio"].to_numpy())))]
                 row.update(slug=best["slug"], check="kept", ratio=best["ratio"], max_supply=best["max_supply"])
@@ -381,14 +382,14 @@ def daily_vol30(sym):
     return r.shift(1).rolling(30, min_periods=10).std()
 
 
-def build(snap=SNAP):
+def build(snap=SNAP, ratio_max=3.0):
     pan, kchecks = kw.build_panel()
     pan = pan[(pan["day"] >= START_DAY) & (pan["day"] <= END_DAY)].copy()
     import csv
     with open(kw.ANA / "universe.csv") as f:
         uni = list(csv.DictReader(f))
     last_close = pan.dropna(subset=["close"]).groupby("coin")["close"].last().to_dict()
-    cmap = coin_map(snap, uni, last_close)
+    cmap = coin_map(snap, uni, last_close, ratio_max)
     kept = cmap[cmap["check"] == "kept"]
     asset = {r["symbol"]: r["asset"] for r in uni}
     vw = venue_weeks(uni)
@@ -617,14 +618,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--placebos", type=int, default=200)
     ap.add_argument("--cache", action="store_true", help="reuse a temporary pickle of the built panels")
+    ap.add_argument("--ratio-max", type=float, default=3.0,
+                    help="sensitivity only (decides nothing): widen the frozen [1/3, 3] price check; outputs go to "
+                         "docs/reviews/hedge_demand_20261223/sens_ratio<x>/ and no panel is written")
     a = ap.parse_args()
     sha = prereg.verify(PREREG)
-    OUT.mkdir(parents=True, exist_ok=True)
-    cache = DATA / "_cache_build.pkl"                      # temporary; deleted when the run completes
+    sens = a.ratio_max != 3.0
+    out = OUT / f"sens_ratio{a.ratio_max:g}" if sens else OUT
+    out.mkdir(parents=True, exist_ok=True)
+    cache = DATA / f"_cache_build_{a.ratio_max:g}.pkl"                      # temporary; deleted when the run completes
     if a.cache and cache.exists():
         day, cmap, events, kchecks = pd.read_pickle(cache)
     else:
-        day, cmap, events, kchecks = build()
+        day, cmap, events, kchecks = build(ratio_max=a.ratio_max)
         if a.cache:
             pd.to_pickle((day, cmap, events, kchecks), cache)
     w = weekly(day)
@@ -661,22 +667,23 @@ def main():
                "ci90_post": ci(k["beta_post"], k["se_post"], 1.645)},
         "t3": t3res, "power": pw, "verdicts": verdicts, "kraken_panel_checks": kchecks,
     }
-    (OUT / "summary.json").write_text(json.dumps(_clean(summary), indent=1))
-    fm_tab.to_csv(OUT / "fm.csv", index=False, float_format="%.6g")
-    fm_betas.to_csv(OUT / "fm_betas.csv", index=False, float_format="%.6g")
-    es.to_csv(OUT / "event_study.csv", index=False, float_format="%.6g")
-    pl.to_csv(OUT / "placebo.csv", index=False, float_format="%.6g")
-    held_mon.to_csv(OUT / "compression_held.csv", index=False, float_format="%.6g")
-    disp.to_csv(OUT / "dispersion.csv", index=False, float_format="%.6g")
-    cmap.to_csv(OUT / "coin_map.csv", index=False, float_format="%.6g")
+    (out / "summary.json").write_text(json.dumps(_clean(summary), indent=1))
+    fm_tab.to_csv(out / "fm.csv", index=False, float_format="%.6g")
+    fm_betas.to_csv(out / "fm_betas.csv", index=False, float_format="%.6g")
+    es.to_csv(out / "event_study.csv", index=False, float_format="%.6g")
+    pl.to_csv(out / "placebo.csv", index=False, float_format="%.6g")
+    held_mon.to_csv(out / "compression_held.csv", index=False, float_format="%.6g")
+    disp.to_csv(out / "dispersion.csv", index=False, float_format="%.6g")
+    cmap.to_csv(out / "coin_map.csv", index=False, float_format="%.6g")
     events.assign(date=pd.to_datetime(events["day"] * DAY_S, unit="s").dt.strftime("%Y-%m-%d")).to_csv(
-        OUT / "events.csv", index=False, float_format="%.6g")
-    DATA.mkdir(parents=True, exist_ok=True)
-    w.to_csv(DATA / "panel_week.csv.gz", index=False, float_format="%.8g")
-    cols = ["coin", "day", "week", "kept", "k_long_bp", "hl_short_bp", "gap_bp", "hl_prem_bp8", "top_net",
-            "net_short", "oi_usd", "short_acc", "long_acc", "vol_usd", "close", "log_age", "n_venues", "vol30",
-            "circ", "x_fwd90"] + [c for c in day.columns if c.startswith(("fwd_", "rec_"))]
-    day[cols].to_csv(DATA / "panel_day.csv.gz", index=False, float_format="%.8g")
+        out / "events.csv", index=False, float_format="%.6g")
+    if not sens:
+        DATA.mkdir(parents=True, exist_ok=True)
+        w.to_csv(DATA / "panel_week.csv.gz", index=False, float_format="%.8g")
+        cols = ["coin", "day", "week", "kept", "k_long_bp", "hl_short_bp", "gap_bp", "hl_prem_bp8", "top_net",
+                "net_short", "oi_usd", "short_acc", "long_acc", "vol_usd", "close", "log_age", "n_venues", "vol30",
+                "circ", "x_fwd90"] + [c for c in day.columns if c.startswith(("fwd_", "rec_"))]
+        day[cols].to_csv(DATA / "panel_day.csv.gz", index=False, float_format="%.8g")
     if cache.exists():
         cache.unlink()
     print(json.dumps(_clean({"verdicts": verdicts, "t1": summary["t1_primary"], "t2": k, "t2b": t2out["t2b"],

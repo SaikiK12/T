@@ -375,3 +375,4 @@ F614,forecast,R577-rule,2026-12-23,"R577: the rule picked on the United States 1
 F615,forecast,R577-pick,2026-12-23,R577: the rule picked is average200 or faber_vol,0.65,experiments/market_rule_v1/PREREG.md,,trend rules avoided 1929-1932
 F616,forecast,R577-hold,2026-12-23,"R577: holding since July 1991, mean of the four markets, pays 1.0 to 2.5 bp a calendar day over the bill",0.85,experiments/market_rule_v1/PREREG.md,,Japan pulls the mean down
 F400,forecast,R862-pass,2026-12-23,"R862: H1 (weekly FM slope of the Kraken discount on upcoming insider unlocks > 0, NW t >= 2) and H2 (discount deeper before insider cliffs, recovery after, placebo p <= 0.05) both SUPPORTED",0.12,experiments/hd_hedgedemand_v1/PREREG.md,,pi 0.15 x power 0.5 + 0.85 x 0.05
+F401,resolve,R862-pass,2026-12-23,,,experiments/hd_hedgedemand_v1/FINDINGS.md,0,"NULL: H1 REVERSED (t -4.82), H2 NOT SUPPORTED (placebo p 0.52/0.84)"
