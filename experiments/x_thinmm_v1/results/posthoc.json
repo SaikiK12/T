@@ -1,0 +1,108 @@
+{
+ "note": "post hoc, after the frozen read; does not change R865's verdict",
+ "world_vs_kraken_index_1h": {
+  "thin": {
+   "n_hours": 10656,
+   "median_bp": -14.28,
+   "median_abs_bp": 14.67,
+   "p95_abs_bp": 31.87,
+   "share_abs_gt_100bp": 0.0024
+  },
+  "liquid": {
+   "n_hours": 4440,
+   "median_bp": -8.3,
+   "median_abs_bp": 8.56,
+   "p95_abs_bp": 19.74,
+   "share_abs_gt_100bp": 0.0
+  }
+ },
+ "loss_buckets_thin": {
+  "10": {
+   "with_us": {
+    "share_fills": 0.238,
+    "mean_net_bp_1x": -2.37,
+    "t": -1.58,
+    "mean_entry_bp": 21.24
+   },
+   "against_lt_k": {
+    "share_fills": 0.268,
+    "mean_net_bp_1x": -19.11,
+    "t": -20.36,
+    "mean_entry_bp": 5.25
+   },
+   "against_gt_k": {
+    "share_fills": 0.494,
+    "mean_net_bp_1x": -48.5,
+    "t": -34.45,
+    "mean_entry_bp": -27.96
+   },
+   "netted_fully": {
+    "share_fills": 0.394,
+    "mean_net_bp_1x": -20.91
+   },
+   "force_unwound": {
+    "share_fills": 0.606,
+    "mean_net_bp_1x": -39.75,
+    "mean_unwind_basis_bp": -9.6
+   }
+  },
+  "20": {
+   "with_us": {
+    "share_fills": 0.217,
+    "mean_net_bp_1x": 4.95,
+    "t": 2.63,
+    "mean_entry_bp": 32.14
+   },
+   "against_lt_k": {
+    "share_fills": 0.41,
+    "mean_net_bp_1x": -17.46,
+    "t": -14.82,
+    "mean_entry_bp": 10.56
+   },
+   "against_gt_k": {
+    "share_fills": 0.373,
+    "mean_net_bp_1x": -52.57,
+    "t": -20.39,
+    "mean_entry_bp": -29.83
+   },
+   "netted_fully": {
+    "share_fills": 0.327,
+    "mean_net_bp_1x": -15.68
+   },
+   "force_unwound": {
+    "share_fills": 0.673,
+    "mean_net_bp_1x": -36.34,
+    "mean_unwind_basis_bp": -12.47
+   }
+  },
+  "40": {
+   "with_us": {
+    "share_fills": 0.182,
+    "mean_net_bp_1x": 20.89,
+    "t": 6.55,
+    "mean_entry_bp": 53.21
+   },
+   "against_lt_k": {
+    "share_fills": 0.533,
+    "mean_net_bp_1x": -11.2,
+    "t": -5.07,
+    "mean_entry_bp": 21.02
+   },
+   "against_gt_k": {
+    "share_fills": 0.285,
+    "mean_net_bp_1x": -60.78,
+    "t": -23.71,
+    "mean_entry_bp": -38.11
+   },
+   "netted_fully": {
+    "share_fills": 0.259,
+    "mean_net_bp_1x": -12.75
+   },
+   "force_unwound": {
+    "share_fills": 0.741,
+    "mean_net_bp_1x": -28.33,
+    "mean_unwind_basis_bp": -13.9
+   }
+  }
+ }
+}

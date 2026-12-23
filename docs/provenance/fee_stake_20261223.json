@@ -1,0 +1,89 @@
+{
+"folder": "data/fee_stake_20261223",
+"source": "https://api.llama.fi/summary/fees/<slug>?dataType=<daily*> (dydx-v4, gmx, gmx-v1-perps, gmx-v2-perps, aave, jupiter) and https://api.llama.fi/protocol/<slug> staking TVL (gmx, aave), every chart point < 2026-10-01 cut in memory before writing; cloudflare-eth.com eth_call stkAAVE assets()/totalSupply() at blocks < 2026-10-01; dydx-api.polkachu.com live chain params 2026-12-23 (static); docs pages docs.dydx.xyz, docs.gmx.io, aave.com, support.jup.ag (static, sha256 in fetch_log.jsonl)",
+"script": "scripts/feestake_fetch.py",
+"recorded_utc": "2026-12-23T14:25:39Z",
+"excluded": [],
+"files": 13,
+"bytes": 2699045,
+"combined_sha256": "8cedccb2d16a42cdafa08004cec3f90aa4ffb5eb93cd9d113a3953c73bbb3cce",
+"subfolders": {
+".": {
+"files": 6,
+"bytes": 1752998
+},
+"docs": {
+"files": 7,
+"bytes": 946047
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "defillama_fees.csv",
+"bytes": 1372365,
+"sha256": "7f4b9d03a62596cc5e379fa18af75e914df0ad3c7e974fcbc01ddd865fd68c5d"
+},
+{
+"path": "defillama_fees_methodology.json",
+"bytes": 26004,
+"sha256": "26feee7d26d79c7f32b32126e1c3b17c5f1f2b7221b85758d193a638dba657e0"
+},
+{
+"path": "defillama_staking_tvl.csv",
+"bytes": 285023,
+"sha256": "4aa8b91b58037b26d12ee34b1b017c52822c659a291a3e3d01598f464d082698"
+},
+{
+"path": "docs/aave_safety_module.html",
+"bytes": 269577,
+"sha256": "a8109303a79a1127083540d3007685718b1cd85ddbb6be279fc3ed08eebd1861"
+},
+{
+"path": "docs/aave_umbrella.html",
+"bytes": 403479,
+"sha256": "ac63f7dcf03892f8f52763f50ce89fad97a3c89bb097b9aa7a11e558c554abd4"
+},
+{
+"path": "docs/dydx_staking_faq.html",
+"bytes": 47932,
+"sha256": "f93d3a3e69e1e0e00c34c7c0b68601ac769e21e2fb73fb49f078d9b541c80863"
+},
+{
+"path": "docs/dydx_staking_rewards.html",
+"bytes": 29297,
+"sha256": "418cd5b207a3fc0d9ee127589a0b4b4e0c77ba21aa9d035d12d4177e111d659a"
+},
+{
+"path": "docs/gmx_rewards.html",
+"bytes": 42133,
+"sha256": "c16267c6e19859a9b2738113dd0bb9531aa97cab46bd48b9cb3275f5770a87c2"
+},
+{
+"path": "docs/gmx_token.html",
+"bytes": 30219,
+"sha256": "43c2984efbb48c61dc781f7db12782e4eac232cb87ecd6cfc8342b600bd62494"
+},
+{
+"path": "docs/jup_asr.html",
+"bytes": 123410,
+"sha256": "4f76d402cdafce9e0b45b491c80e0670de09bf74888e3f131dcb9b214ffa3b7d"
+},
+{
+"path": "dydx_chain_live.json",
+"bytes": 1342,
+"sha256": "f6ce2ddffaafb8e9f389e039a9641170c7f7587732e0b56d5e3e58b7e2f56d41"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 65769,
+"sha256": "ddad71f9b70a00574e46920883eee1fb73254eeab391f2e17794dd6c1b9c98a2"
+},
+{
+"path": "stkaave_onchain.csv",
+"bytes": 2495,
+"sha256": "17bc7cd26007fee7625d092cc7fbf36936878843f6ec195994692ba1f0ef5d7f"
+}
+]
+}

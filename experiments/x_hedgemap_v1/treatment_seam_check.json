@@ -1,0 +1,57 @@
+{
+ "cms_2025_09_01": [
+  "ADAUSDT",
+  "ATOMUSDT",
+  "DOTUSDT",
+  "DYMUSDT",
+  "ETHUSDT",
+  "FLOWUSDT",
+  "GRTUSDT",
+  "INJUSDT",
+  "KAVAUSDT",
+  "KSMUSDT",
+  "MATICUSDT",
+  "MINAUSDT",
+  "POLUSDT",
+  "SCRTUSDT",
+  "SEIUSDT",
+  "SOLUSDT",
+  "SUIUSDT",
+  "TAOUSDT",
+  "TIAUSDT",
+  "TRXUSDT",
+  "XTZUSDT"
+ ],
+ "earn_2025_10_05": [
+  "ADAUSDT",
+  "ATOMUSDT",
+  "BNBUSDT",
+  "BTCUSDT",
+  "DOTUSDT",
+  "DYMUSDT",
+  "ETHUSDT",
+  "FLOWUSDT",
+  "GRTUSDT",
+  "INJUSDT",
+  "KAVAUSDT",
+  "KSMUSDT",
+  "MINAUSDT",
+  "POLUSDT",
+  "SCRTUSDT",
+  "SEIUSDT",
+  "SOLUSDT",
+  "SUIUSDT",
+  "TAOUSDT",
+  "TIAUSDT",
+  "TRXUSDT",
+  "XTZUSDT"
+ ],
+ "both": 20,
+ "only_cms": [
+  "MATICUSDT"
+ ],
+ "only_earn": [
+  "BNBUSDT",
+  "BTCUSDT"
+ ]
+}

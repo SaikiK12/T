@@ -1,0 +1,14 @@
+{
+ "label": "sample check of the panel's daily funding against the venues' own published values (after the read; feeds T1/T2 inputs)",
+ "fetched_utc": "2026-12-23T14:33:46Z",
+ "requests": [
+  {"url": "https://api.hyperliquid.xyz/info POST {\"type\":\"fundingHistory\",\"coin\":\"SOL\",\"startTime\":1719792000000,\"endTime\":1722470399999}", "sha256": "577871a41279aa97323eb672744068e0bd7bd0d18b2a341407643ff42506e7ed", "note": "500-row page: 2024-07-01..07-21"},
+  {"url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2024-07.zip", "sha256": "2585a0db933c70b62c87cac509de42ac09b98d370238c0d8c68249a20bd2b9a3"}
+ ],
+ "method": "panel: 1e4 x sum of the UTC day's rate_per_hour (guard pass|ref, HL main dex); venue: 1e4 x sum of settlements whose time minus 1 ms falls in the day",
+ "result": {
+  "hyperliquid_SOL_2024_07": {"days": 21, "corr": 0.944, "mean_panel_bp_day": 3.961, "mean_venue_bp_day": 3.719, "max_abs_diff_bp_day": 4.674},
+  "binance_SOL_2024_07": {"days": 31, "corr": 0.9075, "mean_panel_bp_day": 1.908, "mean_venue_bp_day": 1.878, "max_abs_diff_bp_day": 1.0}
+ },
+ "reading": "levels agree within 0.03 (Binance) and 0.24 (HL) bp/day over the month; daily differences come from which day a settlement hour is booked to (the panel spreads 8h settlements over their hours). Not checked: other coins, other venues, other months."
+}

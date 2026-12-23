@@ -187,3 +187,50 @@ def pass_through(offset_bp: float, stake_bp: float) -> float:
     """pi = 1 + offset / stake: the share of the staking yield a hedged staker keeps when the short's funding sits
     offset_bp (bp/day; negative = below an unstaked reference) away from it. NaN when stake <= 0."""
     return 1.0 + offset_bp / stake_bp if stake_bp > 0 else float("nan")
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# FEESTAKE additions (R867, experiments/x_feestake_v1, 2026-12-23). New functions only; everything above is unchanged.
+def fee_yield_bp_day(paid_usd_per_day: float, staked_usd: float) -> float:
+    """Fee yield of a stake, bp/day: USD paid to stakers per day / USD value staked x 1e4 (NaN when staked <= 0)."""
+    return paid_usd_per_day / staked_usd * BP if staked_usd > 0 else float("nan")
+
+
+def emission_yield_bp_day(emission_per_second: float, total_staked: float) -> float:
+    """Issuance yield, bp/day: tokens emitted to stakers per second x 86,400 / tokens staked x 1e4 (same units)."""
+    return emission_per_second * 86400.0 / total_staked * BP if total_staked > 0 else float("nan")
+
+
+def gas_bp(cost_usd: float, notional_usd: float) -> float:
+    """A fixed USD cost (gas, a claim transaction) as bp of a notional."""
+    return cost_usd / notional_usd * BP
+
+
+def ols_cluster(X, y, groups):
+    """OLS of y on the columns of X (the caller adds the intercept column) with the CR1 cluster-robust covariance
+    (G/(G-1) on the sum of outer products of group scores). Rows with a non-finite value are dropped.
+    Returns (beta, V, n, G)."""
+    X = np.asarray(X, float)
+    y = np.asarray(y, float)
+    g = np.asarray(groups)
+    ok = np.isfinite(y) & np.isfinite(X).all(axis=1)
+    X, y, g = X[ok], y[ok], g[ok]
+    beta = np.linalg.lstsq(X, y, rcond=None)[0]
+    u = y - X @ beta
+    bread = np.linalg.pinv(X.T @ X)
+    keys = np.unique(g)
+    meat = np.zeros((X.shape[1], X.shape[1]))
+    for k in keys:
+        s = X[g == k].T @ u[g == k]
+        meat += np.outer(s, s)
+    G = keys.size
+    V = bread @ meat @ bread * (G / (G - 1) if G > 1 else float("nan"))
+    return beta, V, int(y.size), int(G)
+
+
+def slope_gap(beta, V, i: int, j: int):
+    """beta[i] - beta[j], its standard error from the covariance V and the t ratio."""
+    d = float(beta[i] - beta[j])
+    var = float(V[i, i] + V[j, j] - 2.0 * V[i, j])
+    se = math.sqrt(var) if var > 0 else float("nan")
+    return d, se, (d / se if se == se and se > 0 else float("nan"))
