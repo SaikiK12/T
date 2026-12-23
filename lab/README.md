@@ -50,6 +50,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
 - [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
+- [`eueu`](eueu.py): x_eueu_v1 (R924): pure functions of the EU-EU carry lane (Kraken against Bitstamp, Kraken against One Trading).
 - [`eur_base`](eur_base.py): EUR-base returns, currency hedges and French after-tax conversions for the lab's USD strategies (EURBASE, 2026-12-23).
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
@@ -82,6 +83,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`inverse_cash`](inverse_cash.py): Exact simulated inverse-futures COIN cash, separate from linear futures.
 - [`kraken`](kraken.py): Kraken Futures public clients for forward carry lanes (linear `PF_*` perps), plus order-book walking.
 - [`kraken_carry`](kraken_carry.py): Fixed-quantity spot/perp carry screen with funded cash and unknown funding intervals.
+- [`krakenhist`](krakenhist.py): Kraken PF_ hourly funding rebuilt from charts v1 1h candles of the mark price and the real-time index (KRAKENHIST, R920, experiments/x_krakenhist_v1).
 - [`levcarry`](levcarry.py): Leverage and liquidation on cross-venue carry books (method M265): R275's rule, run with lab.xfund, where each leg sits on its venue at leverage L and can be liquidated by an intraday move.
 - [`level_features`](level_features.py): Receipt-bound retained candle features; no invented order-flow inputs.
 - [`level_probability`](level_probability.py): Causal close-level probabilities and common-capital research accounting.

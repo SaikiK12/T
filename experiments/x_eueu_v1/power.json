@@ -1,0 +1,296 @@
+{
+ "made_utc": "2026-12-23T15:57:03Z",
+ "note": "counts only for Bitstamp and One Trading; calibration on Kraken + Hyperliquid (read by R508/R878)",
+ "pairs": {
+  "kraken_bitstamp": {
+   "coins_with_kraken": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "DOGE",
+    "ADA",
+    "LINK",
+    "HYPE",
+    "SUI",
+    "AVAX",
+    "ENA",
+    "TAO",
+    "ASTER",
+    "PAXG",
+    "NEAR",
+    "ZEC"
+   ],
+   "coins_book": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "DOGE",
+    "ADA",
+    "LINK",
+    "HYPE",
+    "SUI",
+    "AVAX",
+    "ENA",
+    "TAO",
+    "ASTER",
+    "PAXG"
+   ],
+   "k": 3,
+   "gap_coin_days": 3482,
+   "book_coin_days": 3482,
+   "per_coin": {
+    "BTC": {
+     "kraken_symbol": "PF_XBTUSD",
+     "kraken_full_days": 283,
+     "venue_full_days": 303,
+     "gap_coin_days": 283,
+     "book_coin_days": 283
+    },
+    "ETH": {
+     "kraken_symbol": "PF_ETHUSD",
+     "kraken_full_days": 283,
+     "venue_full_days": 301,
+     "gap_coin_days": 281,
+     "book_coin_days": 281
+    },
+    "SOL": {
+     "kraken_symbol": "PF_SOLUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 299,
+     "gap_coin_days": 280,
+     "book_coin_days": 280
+    },
+    "XRP": {
+     "kraken_symbol": "PF_XRPUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 299,
+     "gap_coin_days": 280,
+     "book_coin_days": 280
+    },
+    "DOGE": {
+     "kraken_symbol": "PF_DOGEUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 300,
+     "gap_coin_days": 281,
+     "book_coin_days": 281
+    },
+    "ADA": {
+     "kraken_symbol": "PF_ADAUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 282,
+     "gap_coin_days": 267,
+     "book_coin_days": 267
+    },
+    "LINK": {
+     "kraken_symbol": "PF_LINKUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 282,
+     "gap_coin_days": 267,
+     "book_coin_days": 267
+    },
+    "HYPE": {
+     "kraken_symbol": "PF_HYPEUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 207,
+     "gap_coin_days": 207,
+     "book_coin_days": 207
+    },
+    "SUI": {
+     "kraken_symbol": "PF_SUIUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 299,
+     "gap_coin_days": 280,
+     "book_coin_days": 280
+    },
+    "AVAX": {
+     "kraken_symbol": "PF_AVAXUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 294,
+     "gap_coin_days": 279,
+     "book_coin_days": 279
+    },
+    "ENA": {
+     "kraken_symbol": "PF_ENAUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 287,
+     "gap_coin_days": 272,
+     "book_coin_days": 272
+    },
+    "TAO": {
+     "kraken_symbol": "PF_TAOUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 180,
+     "gap_coin_days": 180,
+     "book_coin_days": 180
+    },
+    "ASTER": {
+     "kraken_symbol": "PF_ASTERUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 173,
+     "gap_coin_days": 173,
+     "book_coin_days": 173
+    },
+    "PAXG": {
+     "kraken_symbol": "PF_PAXGUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 152,
+     "gap_coin_days": 152,
+     "book_coin_days": 152
+    },
+    "NEAR": {
+     "kraken_symbol": "PF_NEARUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 0,
+     "gap_coin_days": 0,
+     "book_coin_days": 0
+    },
+    "ZEC": {
+     "kraken_symbol": "PF_ZECUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 0,
+     "gap_coin_days": 0,
+     "book_coin_days": 0
+    }
+   },
+   "calibration_khl_book": {
+    "days": 273,
+    "w0": "2025-12-31",
+    "net_2x_lr_sd_bp": 4.860953853605848
+   },
+   "t3_scored_days": 188,
+   "t3_crit": 2.0,
+   "mde80_excess_over_cash_bp_day": 1.007415811541645,
+   "mde80_net_2x_bp_day": 2.137415811541645,
+   "power_if_net_2x_is": {
+    "1.5": 0.16945031145345618,
+    "2.0": 0.6750898989180916,
+    "2.5": 0.968864676340768,
+    "3.0": 0.9994711576679947,
+    "4.0": 0.9999999994542437
+   }
+  },
+  "kraken_onetrading": {
+   "coins_with_kraken": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "SOL",
+    "LTC",
+    "SUI",
+    "TAO",
+    "DOGE",
+    "LINK",
+    "ADA"
+   ],
+   "coins_book": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "SOL",
+    "LTC",
+    "SUI",
+    "TAO",
+    "DOGE",
+    "LINK",
+    "ADA"
+   ],
+   "k": 3,
+   "gap_coin_days": 2535,
+   "book_coin_days": 2445,
+   "per_coin": {
+    "BTC": {
+     "kraken_symbol": "PF_XBTUSD",
+     "kraken_full_days": 283,
+     "venue_full_days": 297,
+     "gap_coin_days": 277,
+     "book_coin_days": 246
+    },
+    "ETH": {
+     "kraken_symbol": "PF_ETHUSD",
+     "kraken_full_days": 283,
+     "venue_full_days": 297,
+     "gap_coin_days": 277,
+     "book_coin_days": 246
+    },
+    "XRP": {
+     "kraken_symbol": "PF_XRPUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 294,
+     "gap_coin_days": 275,
+     "book_coin_days": 247
+    },
+    "SOL": {
+     "kraken_symbol": "PF_SOLUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 249,
+     "gap_coin_days": 247,
+     "book_coin_days": 247
+    },
+    "LTC": {
+     "kraken_symbol": "PF_LTCUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 248,
+     "gap_coin_days": 246,
+     "book_coin_days": 246
+    },
+    "SUI": {
+     "kraken_symbol": "PF_SUIUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 247,
+     "gap_coin_days": 245,
+     "book_coin_days": 245
+    },
+    "TAO": {
+     "kraken_symbol": "PF_TAOUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 247,
+     "gap_coin_days": 245,
+     "book_coin_days": 245
+    },
+    "DOGE": {
+     "kraken_symbol": "PF_DOGEUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 240,
+     "gap_coin_days": 238,
+     "book_coin_days": 238
+    },
+    "LINK": {
+     "kraken_symbol": "PF_LINKUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 248,
+     "gap_coin_days": 246,
+     "book_coin_days": 246
+    },
+    "ADA": {
+     "kraken_symbol": "PF_ADAUSD",
+     "kraken_full_days": 284,
+     "venue_full_days": 241,
+     "gap_coin_days": 239,
+     "book_coin_days": 239
+    }
+   },
+   "calibration_khl_book": {
+    "days": 273,
+    "w0": "2025-12-31",
+    "net_2x_lr_sd_bp": 4.135791693713062
+   },
+   "t3_scored_days": 188,
+   "t3_crit": 2.0,
+   "mde80_excess_over_cash_bp_day": 0.857128471276983,
+   "mde80_net_2x_bp_day": 1.987128471276983,
+   "power_if_net_2x_is": {
+    "1.5": 0.219658746513674,
+    "2.0": 0.8117312262065897,
+    "2.5": 0.9944879532470068,
+    "3.0": 0.9999866291409163,
+    "4.0": 0.9999999999999716
+   }
+  }
+ },
+ "r878_books_net_2x_lr_sd_bp": {
+  "bitstamp": 5.970273714914529,
+  "onetrading": 4.893370366163818
+ }
+}

@@ -1,0 +1,834 @@
+{
+ "read_script_sha256": "39fc372aab65caf269831573decf0dad76fdd0d4963e08a2daa3eb38bc50b010",
+ "prereg_sha256": "77730b46d60665a4b746fe53ecaf9465e27cdd15ff37c745a1250f9da7ac58cd",
+ "v_star": 250000,
+ "coins": 92,
+ "coins_used": [
+  {
+   "key": "BTC",
+   "kraken": "PF_XBTUSD",
+   "hyperliquid": "BTC",
+   "recon_hours": 17183,
+   "pub_hours": 6900
+  },
+  {
+   "key": "ETH",
+   "kraken": "PF_ETHUSD",
+   "hyperliquid": "ETH",
+   "recon_hours": 17183,
+   "pub_hours": 6900
+  },
+  {
+   "key": "ADA",
+   "kraken": "PF_ADAUSD",
+   "hyperliquid": "ADA",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "XRP",
+   "kraken": "PF_XRPUSD",
+   "hyperliquid": "XRP",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SOL",
+   "kraken": "PF_SOLUSD",
+   "hyperliquid": "SOL",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "UNI",
+   "kraken": "PF_UNIUSD",
+   "hyperliquid": "UNI",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ATOM",
+   "kraken": "PF_ATOMUSD",
+   "hyperliquid": "ATOM",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "BCH",
+   "kraken": "PF_BCHUSD",
+   "hyperliquid": "BCH",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "DOT",
+   "kraken": "PF_DOTUSD",
+   "hyperliquid": "DOT",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "FIL",
+   "kraken": "PF_FILUSD",
+   "hyperliquid": "FIL",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "LINK",
+   "kraken": "PF_LINKUSD",
+   "hyperliquid": "LINK",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "LTC",
+   "kraken": "PF_LTCUSD",
+   "hyperliquid": "LTC",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "AVAX",
+   "kraken": "PF_AVAXUSD",
+   "hyperliquid": "AVAX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "XMR",
+   "kraken": "PF_XMRUSD",
+   "hyperliquid": "XMR",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "OP",
+   "kraken": "PF_OPUSD",
+   "hyperliquid": "OP",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "NEAR",
+   "kraken": "PF_NEARUSD",
+   "hyperliquid": "NEAR",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "APE",
+   "kraken": "PF_APEUSD",
+   "hyperliquid": "APE",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "DOGE",
+   "kraken": "PF_DOGEUSD",
+   "hyperliquid": "DOGE",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "TRX",
+   "kraken": "PF_TRXUSD",
+   "hyperliquid": "TRX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "CRV",
+   "kraken": "PF_CRVUSD",
+   "hyperliquid": "CRV",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "AAVE",
+   "kraken": "PF_AAVEUSD",
+   "hyperliquid": "AAVE",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SNX",
+   "kraken": "PF_SNXUSD",
+   "hyperliquid": "SNX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "XLM",
+   "kraken": "PF_XLMUSD",
+   "hyperliquid": "XLM",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ALGO",
+   "kraken": "PF_ALGOUSD",
+   "hyperliquid": "ALGO",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SAND",
+   "kraken": "PF_SANDUSD",
+   "hyperliquid": "SAND",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "COMP",
+   "kraken": "PF_COMPUSD",
+   "hyperliquid": "COMP",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "AXS",
+   "kraken": "PF_AXSUSD",
+   "hyperliquid": "AXS",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "GALA",
+   "kraken": "PF_GALAUSD",
+   "hyperliquid": "GALA",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ETC",
+   "kraken": "PF_ETCUSD",
+   "hyperliquid": "ETC",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ZEC",
+   "kraken": "PF_ZECUSD",
+   "hyperliquid": "ZEC",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "DASH",
+   "kraken": "PF_DASHUSD",
+   "hyperliquid": "DASH",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SUSHI",
+   "kraken": "PF_SUSHIUSD",
+   "hyperliquid": "SUSHI",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "RUNE",
+   "kraken": "PF_RUNEUSD",
+   "hyperliquid": "RUNE",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "DYDX",
+   "kraken": "PF_DYDXUSD",
+   "hyperliquid": "DYDX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ICP",
+   "kraken": "PF_ICPUSD",
+   "hyperliquid": "ICP",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ENS",
+   "kraken": "PF_ENSUSD",
+   "hyperliquid": "ENS",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "IMX",
+   "kraken": "PF_IMXUSD",
+   "hyperliquid": "IMX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "APT",
+   "kraken": "PF_APTUSD",
+   "hyperliquid": "APT",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "LDO",
+   "kraken": "PF_LDOUSD",
+   "hyperliquid": "LDO",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ARB",
+   "kraken": "PF_ARBUSD",
+   "hyperliquid": "ARB",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "FET",
+   "kraken": "PF_FETUSD",
+   "hyperliquid": "FET",
+   "recon_hours": 13203,
+   "pub_hours": 6901
+  },
+  {
+   "key": "STX",
+   "kraken": "PF_STXUSD",
+   "hyperliquid": "STX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "INJ",
+   "kraken": "PF_INJUSD",
+   "hyperliquid": "INJ",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SUI",
+   "kraken": "PF_SUIUSD",
+   "hyperliquid": "SUI",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "PEPE",
+   "kraken": "PF_PEPEUSD",
+   "hyperliquid": "kPEPE",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SHIB",
+   "kraken": "PF_SHIBUSD",
+   "hyperliquid": "kSHIB",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "WLD",
+   "kraken": "PF_WLDUSD",
+   "hyperliquid": "WLD",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "CFX",
+   "kraken": "PF_CFXUSD",
+   "hyperliquid": "CFX",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SEI",
+   "kraken": "PF_SEIUSD",
+   "hyperliquid": "SEI",
+   "recon_hours": 15444,
+   "pub_hours": 6901
+  },
+  {
+   "key": "BNB",
+   "kraken": "PF_BNBUSD",
+   "hyperliquid": "BNB",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "PYTH",
+   "kraken": "PF_PYTHUSD",
+   "hyperliquid": "PYTH",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "TIA",
+   "kraken": "PF_TIAUSD",
+   "hyperliquid": "TIA",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "JTO",
+   "kraken": "PF_JTOUSD",
+   "hyperliquid": "JTO",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "BONK",
+   "kraken": "PF_BONKUSD",
+   "hyperliquid": "kBONK",
+   "recon_hours": 17183,
+   "pub_hours": 6901
+  },
+  {
+   "key": "KAS",
+   "kraken": "PF_KASUSD",
+   "hyperliquid": "KAS",
+   "recon_hours": 16967,
+   "pub_hours": 6901
+  },
+  {
+   "key": "WIF",
+   "kraken": "PF_WIFUSD",
+   "hyperliquid": "WIF",
+   "recon_hours": 16667,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ORDI",
+   "kraken": "PF_ORDIUSD",
+   "hyperliquid": "ORDI",
+   "recon_hours": 16619,
+   "pub_hours": 6901
+  },
+  {
+   "key": "JUP",
+   "kraken": "PF_JUPUSD",
+   "hyperliquid": "JUP",
+   "recon_hours": 16426,
+   "pub_hours": 6901
+  },
+  {
+   "key": "STRK",
+   "kraken": "PF_STRKUSD",
+   "hyperliquid": "STRK",
+   "recon_hours": 15948,
+   "pub_hours": 6901
+  },
+  {
+   "key": "W",
+   "kraken": "PF_WUSD",
+   "hyperliquid": "W",
+   "recon_hours": 14818,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ONDO",
+   "kraken": "PF_ONDOUSD",
+   "hyperliquid": "ONDO",
+   "recon_hours": 14744,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ENA",
+   "kraken": "PF_ENAUSD",
+   "hyperliquid": "ENA",
+   "recon_hours": 14434,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ETHFI",
+   "kraken": "PF_ETHFIUSD",
+   "hyperliquid": "ETHFI",
+   "recon_hours": 14072,
+   "pub_hours": 6901
+  },
+  {
+   "key": "FLOKI",
+   "kraken": "PF_FLOKIUSD",
+   "hyperliquid": "kFLOKI",
+   "recon_hours": 13930,
+   "pub_hours": 6901
+  },
+  {
+   "key": "PENDLE",
+   "kraken": "PF_PENDLEUSD",
+   "hyperliquid": "PENDLE",
+   "recon_hours": 13594,
+   "pub_hours": 6901
+  },
+  {
+   "key": "TURBO",
+   "kraken": "PF_TURBOUSD",
+   "hyperliquid": "TURBO",
+   "recon_hours": 13427,
+   "pub_hours": 6901
+  },
+  {
+   "key": "BRETT",
+   "kraken": "PF_BRETTUSD",
+   "hyperliquid": "BRETT",
+   "recon_hours": 13114,
+   "pub_hours": 6901
+  },
+  {
+   "key": "POPCAT",
+   "kraken": "PF_POPCATUSD",
+   "hyperliquid": "POPCAT",
+   "recon_hours": 13114,
+   "pub_hours": 6901
+  },
+  {
+   "key": "MEW",
+   "kraken": "PF_MEWUSD",
+   "hyperliquid": "MEW",
+   "recon_hours": 13114,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ZRO",
+   "kraken": "PF_ZROUSD",
+   "hyperliquid": "ZRO",
+   "recon_hours": 13045,
+   "pub_hours": 6901
+  },
+  {
+   "key": "HBAR",
+   "kraken": "PF_HBARUSD",
+   "hyperliquid": "HBAR",
+   "recon_hours": 12948,
+   "pub_hours": 6901
+  },
+  {
+   "key": "TAO",
+   "kraken": "PF_TAOUSD",
+   "hyperliquid": "TAO",
+   "recon_hours": 12900,
+   "pub_hours": 6901
+  },
+  {
+   "key": "RENDER",
+   "kraken": "PF_RENDERUSD",
+   "hyperliquid": "RENDER",
+   "recon_hours": 12106,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ZK",
+   "kraken": "PF_ZKUSD",
+   "hyperliquid": "ZK",
+   "recon_hours": 12056,
+   "pub_hours": 6901
+  },
+  {
+   "key": "POL",
+   "kraken": "PF_POLUSD",
+   "hyperliquid": "POL",
+   "recon_hours": 10882,
+   "pub_hours": 6901
+  },
+  {
+   "key": "EIGEN",
+   "kraken": "PF_EIGENUSD",
+   "hyperliquid": "EIGEN",
+   "recon_hours": 10403,
+   "pub_hours": 6901
+  },
+  {
+   "key": "NEIRO",
+   "kraken": "PF_NEIROUSD",
+   "hyperliquid": "kNEIRO",
+   "recon_hours": 10403,
+   "pub_hours": 6901
+  },
+  {
+   "key": "GOAT",
+   "kraken": "PF_GOATUSD",
+   "hyperliquid": "GOAT",
+   "recon_hours": 10035,
+   "pub_hours": 6901
+  },
+  {
+   "key": "MOODENG",
+   "kraken": "PF_MOODENGUSD",
+   "hyperliquid": "MOODENG",
+   "recon_hours": 9871,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ZEN",
+   "kraken": "PF_ZENUSD",
+   "hyperliquid": "ZEN",
+   "recon_hours": 9036,
+   "pub_hours": 6901
+  },
+  {
+   "key": "SPX",
+   "kraken": "PF_SPXUSD",
+   "hyperliquid": "SPX",
+   "recon_hours": 8695,
+   "pub_hours": 6901
+  },
+  {
+   "key": "PENGU",
+   "kraken": "PF_PENGUUSD",
+   "hyperliquid": "PENGU",
+   "recon_hours": 8671,
+   "pub_hours": 6901
+  },
+  {
+   "key": "TRUMP",
+   "kraken": "PF_TRUMPUSD",
+   "hyperliquid": "TRUMP",
+   "recon_hours": 7977,
+   "pub_hours": 6901
+  },
+  {
+   "key": "MELANIA",
+   "kraken": "PF_MELANIAUSD",
+   "hyperliquid": "MELANIA",
+   "recon_hours": 7932,
+   "pub_hours": 6901
+  },
+  {
+   "key": "FARTCOIN",
+   "kraken": "PF_FARTCOINUSD",
+   "hyperliquid": "FARTCOIN",
+   "recon_hours": 7926,
+   "pub_hours": 6901
+  },
+  {
+   "key": "VIRTUAL",
+   "kraken": "PF_VIRTUALUSD",
+   "hyperliquid": "VIRTUAL",
+   "recon_hours": 7926,
+   "pub_hours": 6901
+  },
+  {
+   "key": "HYPE",
+   "kraken": "PF_HYPEUSD",
+   "hyperliquid": "HYPE",
+   "recon_hours": 7832,
+   "pub_hours": 6901
+  },
+  {
+   "key": "KAITO",
+   "kraken": "PF_KAITOUSD",
+   "hyperliquid": "KAITO",
+   "recon_hours": 6731,
+   "pub_hours": 6901
+  },
+  {
+   "key": "PUMP",
+   "kraken": "PF_PUMPUSD",
+   "hyperliquid": "PUMP",
+   "recon_hours": 3725,
+   "pub_hours": 6901
+  },
+  {
+   "key": "WLFI",
+   "kraken": "PF_WLFIUSD",
+   "hyperliquid": "WLFI",
+   "recon_hours": 2550,
+   "pub_hours": 6901
+  },
+  {
+   "key": "ASTER",
+   "kraken": "PF_ASTERUSD",
+   "hyperliquid": "ASTER",
+   "recon_hours": 1973,
+   "pub_hours": 6901
+  },
+  {
+   "key": "XPL",
+   "kraken": "PF_XPLUSD",
+   "hyperliquid": "XPL",
+   "recon_hours": 1953,
+   "pub_hours": 6901
+  }
+ ],
+ "book_start": "2024-01-22",
+ "admitted_coin_days_oos": 34911,
+ "T1": {
+  "oos": {
+   "1x": {
+    "n": 695,
+    "mean_bp_day": 1.093591958165864,
+    "nw_t": 8.634567673082493,
+    "ann_pct": 3.9916106473054036
+   },
+   "2x": {
+    "n": 695,
+    "mean_bp_day": 0.6151746919788137,
+    "nw_t": 4.1840026451098,
+    "ann_pct": 2.2453876257226697
+   },
+   "3x": {
+    "n": 695,
+    "mean_bp_day": 0.13675742579176337,
+    "nw_t": 0.8015623247471965,
+    "ann_pct": 0.49916460413993624
+   },
+   "held_mean": 19.94388489208633,
+   "funding_share": 0.9687156600003142,
+   "days_with_positions": 695
+  },
+  "2024": {
+   "1x": {
+    "n": 345,
+    "mean_bp_day": 1.00584491869817,
+    "nw_t": 4.674460715063252,
+    "ann_pct": 3.67133395324832
+   },
+   "2x": {
+    "n": 345,
+    "mean_bp_day": 0.42961303464019895,
+    "nw_t": 1.7369892212626596,
+    "ann_pct": 1.5680875764367261
+   },
+   "3x": {
+    "n": 345,
+    "mean_bp_day": -0.14661884941777198,
+    "nw_t": -0.516686563757627,
+    "ann_pct": -0.5351588003748677
+   },
+   "held_mean": 19.88695652173913,
+   "funding_share": 0.9475430581169048,
+   "days_with_positions": 345
+  },
+  "2025": {
+   "1x": {
+    "n": 350,
+    "mean_bp_day": 1.1800854684983053,
+    "nw_t": 8.718685139847233,
+    "ann_pct": 4.307311960018814
+   },
+   "2x": {
+    "n": 350,
+    "mean_bp_day": 0.7980854684983053,
+    "nw_t": 5.127540691737604,
+    "ann_pct": 2.9130119600188147
+   },
+   "3x": {
+    "n": 350,
+    "mean_bp_day": 0.41608546849830547,
+    "nw_t": 2.3185787669123834,
+    "ann_pct": 1.5187119600188148
+   },
+   "held_mean": 20.0,
+   "funding_share": 0.9898528889975903,
+   "days_with_positions": 350
+  },
+  "published_2025-12-17_2026-09-30": {
+   "1x": {
+    "n": 287,
+    "mean_bp_day": 1.1637784324568716,
+    "nw_t": 7.1618967627265,
+    "ann_pct": 4.247791278467581
+   },
+   "2x": {
+    "n": 287,
+    "mean_bp_day": 0.7686564812373594,
+    "nw_t": 3.953445919874138,
+    "ann_pct": 2.805596156516362
+   },
+   "3x": {
+    "n": 287,
+    "mean_bp_day": 0.37353453001784737,
+    "nw_t": 1.610196639654444,
+    "ann_pct": 1.363401034565143
+   },
+   "held_mean": 19.972125435540068,
+   "funding_share": 1.0062293891150624,
+   "days_with_positions": 287
+  }
+ },
+ "T1_verdict": "PASS",
+ "T1_trades": {
+  "oos": 485,
+  "long_kraken_oos": 313
+ },
+ "T2": {
+  "absD": {
+   "contrast": -0.29792734345301675,
+   "before": 4.099989510214817,
+   "after": 3.8020621667618,
+   "placebos": 358,
+   "placebo_p_one_sided": 0.41620111731843573,
+   "placebo_mean": -0.457600013114914,
+   "placebo_sd": 1.1362864509696555
+  },
+  "D": {
+   "contrast": 0.1861533574801837,
+   "before": -2.3467675033596294,
+   "after": -2.1606141458794457,
+   "placebos": 358,
+   "placebo_p_one_sided": 0.20949720670391062,
+   "placebo_mean": -0.262868389024538,
+   "placebo_sd": 0.9061725603903145
+  },
+  "net_2x": {
+   "contrast": -0.4159889240631188,
+   "before": 1.2021394684632538,
+   "after": 0.786150544400135,
+   "placebos": 358,
+   "placebo_p_one_sided": 0.835195530726257,
+   "placebo_mean": 0.22478598880597367,
+   "placebo_sd": 0.7510657723084485
+  },
+  "coins_per_day_mean": 45.98882681564246
+ },
+ "T2_reading": "no widening beyond placebo",
+ "T3": {
+  "monthly_net_2x_bp_day": {
+   "2024-01": -1.4103827477856368,
+   "2024-02": -0.03807138552196998,
+   "2024-03": 2.7783170354849673,
+   "2024-04": -0.7079324653204458,
+   "2024-05": -0.5340383581779603,
+   "2024-06": -0.2874013637758711,
+   "2024-07": 0.3498603590063804,
+   "2024-08": -0.13801290626381965,
+   "2024-09": 0.3891519606231281,
+   "2024-10": -0.24443492806321035,
+   "2024-11": 2.403982029628324,
+   "2024-12": 1.3202568552461618,
+   "2025-01": 0.4333918603060912,
+   "2025-02": 0.9663904931065035,
+   "2025-03": 0.9640615624327888,
+   "2025-04": 1.5138418986427291,
+   "2025-05": 2.095924492811648,
+   "2025-06": 1.30466808113597,
+   "2025-07": 1.1434640995262817,
+   "2025-08": 0.09272737016842356,
+   "2025-09": -0.2966103233008879,
+   "2025-10": 0.11596988479486364,
+   "2025-11": 0.6160216422354501,
+   "2025-12": 0.6212732350241913,
+   "2026-01": -0.20349440712518363,
+   "2026-02": 1.7204362715096186,
+   "2026-03": 0.1497082162538371,
+   "2026-04": 1.4359176057083067,
+   "2026-05": 1.114953523303305,
+   "2026-06": 1.5857028422459716,
+   "2026-07": 1.2535656908827209,
+   "2026-08": 0.3805086895790942,
+   "2026-09": -0.45195718884305297
+  },
+  "half_life_months": 43.391352490039935,
+  "slope_ln_per_month": -0.01597431609717744,
+  "slope_se": 0.025077768257784665,
+  "slope_t": -0.6369911362514755,
+  "half_life_ci95": [
+   10.643050159198681,
+   Infinity
+  ],
+  "nonpositive_months": 10,
+  "months": 33,
+  "segment_half_life": 6.1
+ },
+ "cash_bp_day": 1.13,
+ "stake_bar_bp_day": 1.52
+}

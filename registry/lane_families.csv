@@ -397,7 +397,10 @@ x_hometoken_v1,carry
 x_feestake_v1,carry
 x_hedgemap_v1,carry
 x_thinmm_v1,micro
+x_krakenhist_v1,carry
 x_points_v1,events
 x_euperps_v1,carry
 x_shortsel_v1,carry
 x_stepdecay_v1,carry
+x_eueu_v1,carry
+x_onetrade_fwd_v1,carry
