@@ -1,0 +1,144 @@
+{
+ "primary": {
+  "small_start": 126675,
+  "top_slots": 350,
+  "small_with_later_record": 7668,
+  "p_top_given_small": {
+   "k": 9,
+   "n": 126675,
+   "p": 7.104795737122558e-05,
+   "wilson95": [
+    3.7380138935534563e-05,
+    0.00013503585910929695
+   ]
+  },
+  "p_large_given_small": {
+   "k": 13,
+   "n": 126675,
+   "p": 0.0001026248273139925,
+   "wilson95": [
+    5.997808143918653e-05,
+    0.00017558974139239694
+   ]
+  },
+  "p_top_given_small_survivor": {
+   "k": 9,
+   "n": 7668,
+   "p": 0.0011737089201877935,
+   "wilson95": [
+    0.0006176294317647334,
+    0.002229334885519387
+   ]
+  },
+  "p_large_given_small_survivor": {
+   "k": 13,
+   "n": 7668,
+   "p": 0.001695357329160146,
+   "wilson95": [
+    0.000991077160103332,
+    0.0028986615735810137
+   ]
+  },
+  "p_small_given_top": {
+   "k": 9,
+   "n": 350,
+   "p": 0.025714285714285714,
+   "wilson95": [
+    0.013586192513601585,
+    0.04814048855523044
+   ]
+  },
+  "lookalike_rate": 0.0,
+  "lookalike_lift": 0.0,
+  "early_median_small_top": {
+   "early_cap": 99.967338,
+   "early_volume": 997.0665291297632,
+   "early_closed": 1.0,
+   "win_share": 0.6,
+   "leverage": 4.987359703620552,
+   "early_ret": -0.04663578201187301
+  },
+  "early_median_small_all": {
+   "early_cap": 5.6364872550248,
+   "early_volume": 27.663076277733733,
+   "early_closed": 1.0,
+   "win_share": 0.0,
+   "leverage": 1.9976989625437536,
+   "early_ret": -0.004107668381194026
+  },
+  "lookalike_rate_large": 0.0,
+  "lookalike_lift_large": 0.0,
+  "cohort_first_month_le_2024_07": 137145
+ },
+ "replication": {
+  "small_start": 11130,
+  "top_slots": 186,
+  "small_with_later_record": 1094,
+  "p_top_given_small": {
+   "k": 0,
+   "n": 11130,
+   "p": 0.0,
+   "wilson95": [
+    0.0,
+    0.00034502546991377597
+   ]
+  },
+  "p_large_given_small": {
+   "k": 3,
+   "n": 11130,
+   "p": 0.00026954177897574127,
+   "wilson95": [
+    9.167266674447072e-05,
+    0.0007922503635628827
+   ]
+  },
+  "p_top_given_small_survivor": {
+   "k": 0,
+   "n": 1094,
+   "p": 0.0,
+   "wilson95": [
+    0.0,
+    0.003499101669206826
+   ]
+  },
+  "p_large_given_small_survivor": {
+   "k": 3,
+   "n": 1094,
+   "p": 0.002742230347349177,
+   "wilson95": [
+    0.0009330344956643868,
+    0.008031337182669275
+   ]
+  },
+  "p_small_given_top": {
+   "k": 0,
+   "n": 186,
+   "p": 0.0,
+   "wilson95": [
+    -1.734723475976807e-18,
+    0.020235089342091422
+   ]
+  },
+  "lookalike_rate": NaN,
+  "lookalike_lift": NaN,
+  "early_median_small_top": {
+   "early_cap": null,
+   "early_volume": null,
+   "early_closed": null,
+   "win_share": null,
+   "leverage": null,
+   "early_ret": null
+  },
+  "early_median_small_all": {
+   "early_cap": 86.18293210305285,
+   "early_volume": 2793.1285983412754,
+   "early_closed": 2.0,
+   "win_share": 0.5,
+   "leverage": 14.388954839552625,
+   "early_ret": -0.07906775488478932
+  },
+  "lookalike_rate_large": 0.0,
+  "lookalike_lift_large": 0.0,
+  "cohort_new_first_le_2025_06": 16484
+ }
+}
