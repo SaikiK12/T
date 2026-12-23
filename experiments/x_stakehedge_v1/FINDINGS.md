@@ -46,6 +46,12 @@ weeks earlier, which blurs P3.
 - Frozen spec bug (P5 Binance): the frozen filter `guard == "pass"` drops all Binance rows because Binance is the
   identity guard's reference venue (`guard == "ref"`). Post hoc rerun with pass or ref: +0.17 (t 1.61, 108
   clusters). No verdict depends on it.
+- Repo checks on cbcb87a58: `tests.test_x_stakehedge` 8 KATs OK; frozen-inputs, append-only and precommit guards
+  clean; `catalog.py --check` OK; `lab integrity` 1 error (baseline SIDECAR_INVALID parting_v1); fast suite 5,204
+  run, 3 failures and 3 errors, all baseline classes untouched here: no openssl (test_m090_capture,
+  test_record_m090_content), R579 without a lane family (test_carte x2; `carte.py --check` fails the same at BASE),
+  `docs/archive/status_entries_202612.md` not indexed (test_doc_indexes), `registry/headline_t.csv` 151 vs 149 rows
+  (test_rule_check).
 - Not checked: Kraken's exact launch and rate-change dates (announcements were not fetched); staking demand outside
   Kraken Earn (on-chain stakers who hedge on Kraken Futures are in P1 only through Kraken's rate as a proxy).
 
