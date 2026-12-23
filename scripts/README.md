@@ -590,7 +590,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (285)
+## Tools and everything else (286)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -803,6 +803,7 @@ line is the first line of the script's own docstring.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).
 - [`reserved_venue_table.py`](reserved_venue_table.py): qx spread symbol table for reserved batch 2 (R391): the long-tail contracts in the KuCoin, dYdX and Lighter `reserved/` folders (docs/GATES.md), matched with each other and with MEXC by base name.
 - [`rev_gmx_fetch.py`](rev_gmx_fetch.py): Bounded collection of GMX v2 (Arbitrum) per-trader histories for the REVERSE track, step 2 (REV-DATA, 2026-12-23).
+- [`rev_hl_fetch.py`](rev_hl_fetch.py): Bounded collection of Hyperliquid's pre-cut leaderboard captures for REVERSE-2, step 1 (REV2-DATA, 2026-12-23).
 - [`rev_map_probe.py`](rev_map_probe.py): Feasibility probes for the REVERSE track, step 1 (REV-MAP, 2026-12-23).
 - [`rule_check.py`](rule_check.py): Are the lab's own rules too strict, too loose or biased? (RULE1, M599, 2026-12-22; read in docs/GATES_ADDENDA.md).
 - [`score_forecasts.py`](score_forecasts.py): Score the lab's written probability forecasts (register Q25; docs/archive/reflection_20261125_calibration.md).
