@@ -101,3 +101,8 @@ PREREG `df655dda` frozen in 837780d30 after the power step and before any refere
   indices page on the ANNOUNCE watch list as context, since constituents change often. The pages that matter for the
   edge are on the flow side: Kraken's long/short positioning (KRAKENWHY's analytics), open interest and funding
   dispersion.
+
+## Note added by the orchestrator (2026-12-23): the label "R895" is used twice
+This lane's T2 carries the PREREG label R895 (forecasts F436 and F439, label `R895-T2`), registered inside R894's row.
+The registry row R895 belongs to `experiments/x_shortcon_v1` (forecasts F460-F465, labels `R895-P1..P3`). Split the
+forecast rows by their `path` column. The frozen PREREG keeps the label; LESSONS L140 records the rule.
