@@ -1,0 +1,34 @@
+[
+ {
+  "programme": "Hyperliquid Perp",
+  "day": "2024-12-29",
+  "second_source": "HL HYPE perp 1d close",
+  "second": 27.49,
+  "llama": 27.84,
+  "diff_pct": -1.26
+ },
+ {
+  "programme": "Aster",
+  "day": "2025-10-17",
+  "second_source": "Binance USD-M ASTERUSDT 1d (open+close)/2",
+  "second": 1.2075,
+  "llama": 1.0810092280033705,
+  "diff_pct": 11.7
+ },
+ {
+  "programme": "Avantis",
+  "day": "2025-10-09",
+  "second_source": "Binance USD-M AVNTUSDT 1d (open+close)/2",
+  "second": 0.8715999999999999,
+  "llama": 0.8226995014309553,
+  "diff_pct": 5.94
+ },
+ {
+  "programme": "MYX Finance",
+  "day": "2025-06-05",
+  "second_source": "Binance USD-M MYXUSDT 1d (open+close)/2",
+  "second": null,
+  "llama": 0.075151,
+  "diff_pct": null
+ }
+]

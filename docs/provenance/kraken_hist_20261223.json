@@ -1,0 +1,23 @@
+{
+ "folder": "data/kraken_hist_20261223",
+ "source": "https://futures.kraken.com/api/charts/v1/{spot,mark}/<PF_symbol>/1h?from&to (spot = Kraken's real-time index, mark = mark price; volume 0), candle starts from 2024-01-01T00:00Z (or one day before the contract's first daily trade bar) to 2025-12-16T23:00Z, 92 PF_ contracts of experiments/xfund_eea_v1/symbols.csv whose trailing 30-day median Kraken USD volume reaches V*=$250k in the window (R920 PREREG admission), in R508's 2026 Kraken volume order; 2000-candle pages, 0.55 s between requests; every request's 'to' is at most the 2025-12-16 23:00 candle start and any candle at or after 2025-12-17 is refused (the overlap is INDEXGAP's data/index_gap_20261223; Kraken reserved from 2026-10-01 by R569). docs/: Kraken linear-perpetual specification pages (live gb + EEA, fetched 2026-12-23T15:11Z) and Wayback id_ captures 2023-12-10..2025-05-23 of support.kraken.com article 4844359082772, static facts read live",
+ "script": "scripts/krakenhist_fetch.py",
+ "recorded_utc": "2026-12-23T15:55:00Z",
+ "requests": 1426,
+ "requests_sha256_in": "fetch_log.jsonl (url, utc, n or bytes, sha256 of each response body)",
+ "files": 192,
+ "bytes": 361825302,
+ "combined_sha256": "4d6cd2fcf7b4f6e3e97a5c61c2607cdd298e9635bf0ce7f2467cf9f6f5f96bdc",
+ "candles_at_or_after_2025_12_17": 0,
+ "rows_at_or_after_2026_10_01": 0,
+ "seam_check": {
+  "what": "|ln(INDEXGAP first open 2025-12-17 00:00 / KRAKENHIST last close 2025-12-16 23:00)| in bp, mark and spot",
+  "n": 184,
+  "median_bp": 0.0,
+  "p95_bp": 0.0,
+  "max_bp": 0.0
+ },
+ "second_source": "the reconstruction is checked against Kraken's own published rates on the overlap (experiments/x_krakenhist_v1/calibration.json); no published Kraken rate exists before 2025-12-17 in the lab",
+ "pool_link": "/projects/sandbox/data-pool/kraken_hist_20261223",
+ "lane": "experiments/x_krakenhist_v1 (R920)"
+}
