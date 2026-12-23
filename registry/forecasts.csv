@@ -476,3 +476,9 @@ F631,resolve,R579-pays,2026-12-23,R579 read,,experiments/newest_free_model_v1/FI
 F632,resolve,R579-not,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,0,"high +0.0037 at 2.5 errors, above 0.0015: OPEN"
 F633,resolve,R579-newer,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,1,"+0.0009 over 427 rounds, inside the noise"
 F634,resolve,R579-later,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,0,"mean -0.0006, t -0.2"
+F360,forecast,R893-P1,2026-12-23,"R893 x_stakehedge_v1 P1 (M1190): Kraken-minus-HL funding falls with Kraken's posted staking rate, label CONSISTENT (cluster t <= -1.645 and coin-permutation p < 0.05)",0.10,experiments/x_stakehedge_v1/PREREG.md,,power 0.16 at full pass-through; ex ante bound ~1.2 bp/day
+F361,forecast,R893-P1sign,2026-12-23,R893 x_stakehedge_v1 P1 (M1190): the pooled slope point estimate is below 0,0.55,experiments/x_stakehedge_v1/PREREG.md,,sign only
+F362,forecast,R893-P3events,2026-12-23,R893 x_stakehedge_v1 P3 (M1192): at least 60% of in-window Kraken staking events move the gap with the predicted sign,0.35,experiments/x_stakehedge_v1/PREREG.md,,event dates blurred by monthly snapshots
+F363,forecast,R893-P4,2026-12-23,R893 x_stakehedge_v1 P4 (M1193): staked dummy on log(long/short accounts) t >= 1.645,0.20,experiments/x_stakehedge_v1/PREREG.md,,accounts follow funding (KRAKENWHY)
+F364,forecast,R893-P5,2026-12-23,R893 x_stakehedge_v1 P5 (M1194): mean slope over Earn venues below the mean over dYdX/Lighter,0.45,experiments/x_stakehedge_v1/PREREG.md,,Kraken rate as yield proxy
+F365,forecast,R893-P1ci,2026-12-23,R893 x_stakehedge_v1 P1 (M1190): CI95 of the P1 slope excludes -1 (full pass-through rejected),0.20,experiments/x_stakehedge_v1/PREREG.md,,MDE80 3.73 makes a wide CI likely

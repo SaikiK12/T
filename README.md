@@ -475,6 +475,7 @@ Read by task, not the whole list.
   - [Passive entries at Hyperliquid's touch, every hour, on the carry's 39 coins: forward lane R892 frozen with a skew-calibrated bar (t >= 3.55 keeps a false PASS under 5%; MDE80 4.0 bp by day 90) (2026-12-23, French summary)](docs/reviews/passive_hl_touch_fwd_20261223.md)
   - [Lane health: every frozen lane's writer, cadence, last write, next read and last 10 bot runs (scripts/lane_health.py), 0 FAILING, 3 STALE explained, 4 orphaned reads before July 2027, and why workflow_run never fires after the clock-dispatched carry tick (R882 fix) (2026-12-23, French summary)](docs/reviews/lane_health_20261223.md)
   - [Market segmentation and the Kraken-Hyperliquid funding gap: EU-hours contrast R883 gate-0 PASS0 on the gap (+0.65 bp/day, t 2.03) but not EU-specific, Kraken promotions and MiCA dates within placebo range, no decay in the two-direction gap's size (2026-12-23, French summary)](docs/reviews/segment_20261223.md)
+  - [Do stakers' hedges pay the Kraken-HL carry? H-STAKE R893 NULL: Kraken's posted staking rate (13 Wayback snapshots) does not lower Kraken-minus-HL funding (slope +0.59, t 0.97, -1 rejected), full pass-through would explain 2.2% of the discount, DOT's rate cut moved nothing (2026-12-23, French summary)](docs/reviews/stake_hedge_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
