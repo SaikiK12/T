@@ -1,0 +1,14 @@
+{
+  "autonomy": "edits",
+  "allowCommands": [".venv/bin/python scripts/seen_rounds.py --pages *", ".venv/bin/python -m lab check --suite fast"],
+  "maxActive": 2,
+  "maxMembers": 4,
+  "maxTurns": 40,
+  "maxCostUsd": 3,
+  "hosts": {
+    "claude": {
+      "args": ["--strict-mcp-config", "--tools", "Bash,Read,Edit,Write,Glob,Grep,WebSearch,WebFetch"],
+      "models": { "coordinator": "sonnet", "worker": "sonnet", "executor": "sonnet", "verifier": "haiku", "challenger": "haiku" }
+    }
+  }
+}
