@@ -1,6 +1,9 @@
 # Allocator v4: a decay prior on the carry's level, the netted tail on priced days, a transfer-freeze stress, EU-EU rows (2026-12-23)
 
 ## Résumé pour le propriétaire
+- **Mise à jour v4.1 (soir du 2026-12-23).** La queue de risque du carry utilise maintenant les 297 jours avec de vrais
+  prix de SIZING2 (R928) : à 10 000 €, +139 €/an sur l'échelle au lieu de +114 €. Voir la section « v4.1 » en fin de
+  document ; le tableau ci-dessous est celui de v4.
 - **Argent réel : toujours 100 % cash.** Tout ce qui suit est du papier, en euros après la flat tax de 31,4 %, contre
   l'échelle Livret A / LDDS / fonds monétaire. Ce sont des informations, pas des ordres.
 - **Ce qui change, en mots simples.**
@@ -219,3 +222,114 @@ row "netted tail: v3 fit" (with the mixture) gives +126 against the default's +1
 - Freeze liquidations at 3x were not run.
 - The EU-EU rows reuse a post-hoc share. No EU-EU lane has passed.
 - The capacity row at costs x2 uses CAPACITY's table, not THINHIST's impact estimates.
+
+## v4.1 (2026-12-23 evening): the netted tail on SIZING2's 297 priced days
+
+**En bref, pour le propriétaire.** L'argent réel reste à 100 % en cash ; ce sont des informations, pas des ordres.
+v4 estimait le risque de liquidation des deux comptes du carry sur 122 jours de l'été 2026, les seuls jours avec des
+prix dans le fichier de SIZING. SIZING2 (R928) a refait les 297 jours vus avec de vrais prix : aucun compte ne s'est
+approché de la liquidation, et le modèle donne à 2x environ 0,06 % (Kraken) et 0,04 % (Hyperliquid) de liquidation par
+an, au lieu de 2,3 % et 1,7 %, soit environ 40 fois moins. Le calcul par défaut prend maintenant ces 297 jours. Le calcul
+de v4 reste comme scénario de stress « été 2026 ».
+
+| Mise | v4 : poids, gain sur l'échelle, perte 1 an sur 100 | v4.1 : poids | €/an après impôt | Gain sur l'échelle | Perte 1 an sur 20 | Perte 1 an sur 100 | P(battre l'échelle) |
+|---|---|---|---|---|---|---|---|
+| 2 000 € | 36 % @2x, +18 €, 14,8 % | 39 % @2x | 57 | +23 € | 2,9 % (58 €) | 15,9 % (317 €) | 71 % |
+| 10 000 € | 37 % @2x, +114 €, 14,9 % | 39 % @2x | 309 | +139 € | 2,7 % (274 €) | 16,0 % (1 598 €) | 73 % |
+| 50 000 € | 36 % @2x, +539 €, 14,9 % | 39 % @2x | 1 494 | +658 € | 2,8 % (1 397 €) | 15,9 % (7 948 €) | 72 % |
+| Stress « été 2026 », 10 000 € | - | 37 % @2x | 284 | +114 € | 3,2 % (319 €) | 14,9 % (1 492 €) | 71 % |
+
+- **Ce qui a bougé, et pourquoi.** Avec moins de liquidations dans le modèle, le gain attendu monte un peu et la perte
+  d'une année sur 20 baisse (3,2 % -> 2,7 % à 10 000 €). Le calcul met donc un peu plus dans le carry (37 % -> 39 %) et
+  gagne 25 € de plus par an à 10 000 €. La perte d'une année sur 100 monte de 14,9 % à 16,0 % : elle vient de la
+  faillite d'Hyperliquid, qui emporte une part fixe de l'argent du carry, et il y a plus d'argent dans le carry.
+- Le gel des retraits de 28 jours ne coûte presque plus rien : un compte est liquidé dans 0,06 % ou 0,03 % des cas, au
+  lieu de 0,9 % ou 0,6 %. Avec le LEP, à 10 000 € : +112 € au lieu de +88 €. Le barbell reste à 3,6 % à 1,5x (+3 €).
+  Si tous vos contrôles passent, à 10 000 € : 38 % @3x, +255 € (v4 : +142 €), car c'est à 3x que le risque de
+  liquidation baisse le plus.
+- **Le scénario « été 2026 »** redonne exactement le résultat de v4. Si l'été 2026 devient la norme, on revient aux
+  chiffres de ce matin.
+- **Le levier.** Le demi-Kelly de 1,5x (la poche du barbell) tient sur les 297 jours. Sur l'été 2026 seul, le même
+  calcul donne environ 1,1x. L'allocateur choisit 2x dans les deux cas, avec une autre règle (le meilleur gain sous une
+  limite de perte, faillites des plateformes comprises).
+- Les 297 jours ne contiennent aucun krach. Ce risque reste porté par le scénario de krach (mèche de -43,8 %) et par
+  la faillite des plateformes, qui fixent la perte d'une année sur 100.
+
+### What changed
+- `scripts/allocate.py`: `--tail-fit priced` (still the default) now fits M1315 on SIZING2's
+  `experiments/x_sizing_v2/results/accounts_daily.csv` (R928: 297 priced days 2025-12-08..2026-09-30, 0 dropped). The
+  new `--tail-fit summer` is v4's fit: SIZING's `experiments/x_sizing_v1/results/accounts_daily.csv`, its 122 priced
+  days 2026-06-01..09-30, with 175 zero-filled days dropped. `--tail-fit v3` is unchanged. The help text gives the
+  switch and the reason.
+- `netted_priced()` defaults to SIZING2's file, so the transfer-freeze stress takes its 28-day windows from the
+  297 priced days too.
+- The sensitivity table gains the row "stress, summer 2026 regime". `allocation.json` gains `hooks.netted_accounts_summer`
+  (the stress fit's window, GPD and P(liq)). The report gains one French bullet and one sentence in its tail line. That
+  line now prints P(liq) with 2 significant figures, because the new rates are below 0.001.
+- `lab/allocator.py` and `lab/allocv4.py` are unchanged. Before any edit, `scripts/frozen_inputs_check.py --list` showed
+  no PREREG hashing an edited file.
+
+| Fit | Input | Days | Pooled GPD xi (k of n) | p99 X Kraken / HL | P(liq)/yr Kraken 1 / 1.5 / 2 / 3x | HL 1 / 1.5 / 2 / 3x |
+|---|---|---|---|---|---|---|
+| **v4.1 default** | x_sizing_v2, all rows | 297 | 0.216 (59 of 592) | 3.49% / 4.14% | 0.00002 / 0.00013 / 0.00064 / 0.0072 | 0.00001 / 0.00009 / 0.00042 / 0.0049 |
+| stress "summer 2026 regime" (v4) | x_sizing_v1, priced rows | 122 | 0.404 (24 of 242) | 3.78% / 4.48% | 0.0029 / 0.0095 / 0.023 / 0.097 | 0.0021 / 0.0068 / 0.017 / 0.070 |
+| v3 (option) | x_sizing_v1, all rows | 297, 175 zero | per account | 2.97% / 3.45% | 0.0031 / 0.0097 / 0.023 / 0.084 | 0.0006 / 0.0023 / 0.0064 / 0.031 |
+
+The first two rows reproduce R928's T3 table (`experiments/x_sizing_v2/FINDINGS.md`) to its printed digits.
+
+**Why the default moves.**
+- The 297-day fit uses every seen day with real prices, 2.4 times the points of the 122-day fit.
+- The 122 days were not a chosen regime. They were the only priced rows of a zero-filled file.
+- Both fits are in sample. The summer was the more agitated part: Hyperliquid's p99 excursion was 4.48% against 3.19%
+  on December-May (R928 T2).
+- The tail shape is unstable across windows: Hyperliquid's per-account xi is 0.26 / 0.10 / 0.70 on 297 / 175 / 122
+  days (R928 T2). So the summer fit stays as a named stress row, as SIZING2's handoff proposed.
+
+### Allocation, v4 against v4.1 (10k, case a unless stated; S 20,000, seed 20261222)
+| Row | v4 | v4.1 |
+|---|---|---|
+| default | 37% @2x, +114, 1-in-20 3.2%, 1-in-100 14.9%, P(beat) 71% | 39% @2x, +139, 2.7%, 16.0%, 73% |
+| stress, summer 2026 regime | - | 37% @2x, +114, 3.2%, 14.9%, 71% |
+| v3 default | 42% @2x, +218, 15.7% | the same |
+| netted tail: v3 fit | 38% @2x, +126, 15.5% | the same |
+| no decay | 40% @2x, +201, 15.0% | 43% @2x, +235, 16.2% |
+| case b (all checks pass) | 31% @3x, +142, 12.7% | 38% @3x, +255, 14.8% |
+| LEP | 38% @2x, +88 | 41% @2x, +112 |
+| barbell at 1.5x | 3.6%, +2.7 | 3.6%, +3.3 |
+| EU-EU info, seen income | 59% @2x, +77, 13.0% | 71% @2x, +127, 9.9% |
+| 50k at CAPACITY costs x2 | cash (default +539) | cash (default +658) |
+| R509 look 1: FAIL / NOT YET / PASS | 24% +8 / 37% +112 / 41% +239 | 36% +28 / 39% +138 / 44% +276 |
+| freeze 28 d, band edge | P(liq) Kraken / HL account 0.89% / 0.56%, +1 EUR at 1-in-100, 5.1 EUR/yr | 0.06% / 0.03%, +2 EUR, 0.3 EUR/yr |
+
+- Only the default's tail input moved. The stress row reproduces v4's published default exactly, and the rows "v3
+  default" and "netted tail: v3 fit" are unchanged to the euro.
+- The 1-in-100 loss is the Hyperliquid failure, not a liquidation, so it scales with the carry's weight:
+  14.92% x 39.36 / 36.69 = 16.0%.
+- Case b moves most, because the 3x rates fall the most in absolute terms (Kraken 0.097 -> 0.0072 a year).
+- The freeze's 99th percentile of Y falls from 19.4% / 18.8% to 15.1% / 15.1%, below the band-edge distances
+  (20.1% / 22.2%).
+
+### Leverage caveat
+R928's T1 runs the exact Kelly step on 297 priced days. It stops at the 3x cap, so the half-Kelly is 1.50x (HOLD). With
+tails fitted on the 122 summer days alone, f* is 2.27 and f*/2 is 1.14, about 1.1x. The barbell's 1.5x
+(`--barbell-leverage`) therefore holds on the full window, and it is too high in a summer-2026 regime. The allocator
+picks 2x under both tails, by a different rule (growth under a loss limit, with venue failures).
+`docs/guides/MODE_EMPLOI_CARRY.fr.md` now carries this caveat next to both of its 1.5x lines.
+
+### Registry, guide, tests
+- `registry/methods.csv`. The M938 and M1103 notes now point to R928's corrected numbers. Their old text stays, and
+  says it was computed on x_sizing_v1's file, which has 175 zero-filled days. M1314 and M1315, both rerun here, get a
+  v4.1 sentence and the new input in data_held.
+- The guide gets the two 1.5x caveats. In §3.3, R928's figure of about 1 transfer a year at 2x replaces R871's 0.
+- `tests/test_allocv4.py`. The priced-window test now targets `fit="summer"`, with the same assertions. A new
+  known-answer test checks three things:
+  - the default reads SIZING2's file: 297 days, 0 dropped, xi 0.216 on 59 of 592, 2x 0.00064 / 0.00042;
+  - the summer fit is v4's: 24 of 242, xi 0.404, 0.023 / 0.017;
+  - `build_v2` gives CARRY_KHL SIZING2's tail by default and the summer fit under the stress row's change.
+
+### Not checked (v4.1)
+- The 297 days hold no crash day. The crash floor and the venue failures carry that risk, as before.
+- Before June, Hyperliquid is priced from 4h anchors times Kraken's hourly mark (M1322), not from its own 1h prices.
+- R508's book holds MEW and CHILLGUY after Hyperliquid stopped trading them (SIZING2's note). That was not audited.
+- Both fits are in sample, and neither is validated out of time. The calendar's outcome probabilities are still v3's.
+- README's index line for this review still quotes v4's +114.

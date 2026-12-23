@@ -51,7 +51,7 @@ de Kraken (+7,51 pb/jour), la règle de funding d'Hyperliquid n'apporte que +0,1
 |---|---|---|---|
 | [Mapping de décembre](../archive/december_decision_20261125.md) §1, §3 | 1re mise : au plus le plus petit de 2 000 $ (plafond des PREREG) et 2 000 € (page des lectures, ligne R510) ; 10 000 € seulement avec un avantage mesuré en avant d'au moins 5 %/an après décroissance | 1x sur les deux comptes (resserré le 2026-12-22) | une calibration, pas un revenu |
 | Allocateur v2 | à jour dans la sortie de l'allocateur | à jour dans la sortie de l'allocateur | « gains plus gros » : Kelly sous une limite de perte (sizing §3) |
-| Barbell de SIZING | 3 à 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1,5x (demi-Kelly) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
+| Barbell de SIZING | 3 à 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1,5x (demi-Kelly). Sur l'été 2026 seul (juin à septembre), le même calcul donne environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
 
 **Les deux contrôles qui débloquent le carry** : ton accès aux dérivés Kraken depuis la France
 (`kraken_eea_derivatives_access`) et le montant dont tu acceptes de perdre la moitié d'un coup
@@ -106,16 +106,19 @@ d'intérêt horaires apparaissent dans le « Derivatives ledger » (contrôle 7)
 
 **3.3 La répartition 47 / 53.** *Quoi.* Au départ, 47 % du capital du carry sur Kraken, 53 % sur Hyperliquid.
 *Pourquoi.* Ce partage égalise la distance à la liquidation des deux comptes à 1x, 1,5x et 2x (rebalance §8, point 1).
-*Limite.* Il vient d'un livre à sens unique ; le vrai livre se compense en partie dans chaque compte et n'a demandé aucun
-virement par an à 2x (sizing §2.2) : 47 / 53 est prudent.
+*Limite.* Il vient d'un livre à sens unique ; le vrai livre se compense en partie dans chaque compte et n'a demandé
+qu'environ un virement par an à 2x sur les 297 jours avec de vrais prix ([sizing_v2](../reviews/sizing_v2_20261223.md),
+T2 ; sizing §2.2 en comptait 0 sur des jours sans prix) : 47 / 53 est prudent.
 
 **3.4 Le levier, choisi une fois.** *Quoi.* Un levier fixe, 2x au plus. *Pourquoi.* À 3x, la mèche du 10 octobre 2025
 liquide un compte sur 19 % des jours de départ, contre 0 % à 2x (sizing §2.5) ; ce jour-là, à 2x, le compte Kraken d'un
 panier large est passé à 1 point du seuil sur les plus bas des transactions, environ 5 sur le prix « mark » (tail_evt,
-« Is 2x defensible? »). Le Kelly exact bute sur le plafond de 3x, d'où le demi-Kelly à 1,5x (sizing §2.5). *Pas de
-bascule au jour le jour.* Sur des paires isolées, un plafond 2x/1x piloté par la part des liquidations Kraken (G3, t 6,00
-pour prédire les jours dangereux) perd 3,96 pb/jour aux coûts doublés, contre −0,29 en 2x fixe et +1,38 en 1x fixe ; les
-bascules coûtent à elles seules 4,18 pb/jour ([x_cascade_v1](../../experiments/x_cascade_v1/FINDINGS.md), « Dynamic 2x/1x book »).
+« Is 2x defensible? »). Le Kelly exact bute sur le plafond de 3x, d'où le demi-Kelly à 1,5x (sizing §2.5). SIZING2
+(R928) le garde sur les 297 jours avec de vrais prix, mais sur l'été 2026 seul (juin à septembre), le même calcul donne
+environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1). *Pas de bascule au jour le jour.* Sur des paires
+isolées, un plafond 2x/1x piloté par la part des liquidations Kraken (G3, t 6,00 pour prédire les jours dangereux)
+perd 3,96 pb/jour aux coûts doublés, contre −0,29 en 2x fixe et +1,38 en 1x fixe ; les bascules coûtent à elles seules
+4,18 pb/jour ([x_cascade_v1](../../experiments/x_cascade_v1/FINDINGS.md), « Dynamic 2x/1x book »).
 
 **3.5 La taille d'une jambe.** *Quoi.* Une jambe = capital du carry × levier ÷ 40 (deux comptes, 20 emplacements) :
 4 000 € de carry à 2x donnent 200 € par jambe. *Pourquoi.* C'est la taille que CAPACITY a mesurée, et la taille ne limite
