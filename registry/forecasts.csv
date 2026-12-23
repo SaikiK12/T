@@ -418,3 +418,6 @@ F326,resolve,R881-pass,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"PASS0
 F327,resolve,R881-skew,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"monthly skew P 3.21 vs F 2.59 (WHOLE, 2x)"
 F328,resolve,R881-cheap,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,0,all four ex ante slopes |t| <= 0.19 (results/m935_tests.csv)
 F329,resolve,R881-loading,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"R800 coin book on X: b 0.344, t 3.33 (66 month clusters)"
+F408,forecast,R863-H1c,2026-12-23,R863 x_attention_v1 H1c: pooled 19-coin slope of next-week log return on real-time abnormal Wikipedia pageview growth z > 0 with week-clustered t >= 2 (M937),0.15,experiments/x_attention_v1/PREREG.md,,Liu-Tsyvinski sign; ATLAS-T: the crypto anomaly zoo fails 2026 replications; MDE 1.11%/week per sd
+F409,forecast,R863-H2c,2026-12-23,R863 x_attention_v1 H2c: pooled slope of the weeks 4-8 log return on z < 0 with Driscoll-Kraay t <= -2 (M1116),0.10,experiments/x_attention_v1/PREREG.md,,"attention-driven buying reverses (Barber-Odean, Da-Engelberg-Gao); MDE 4.2% per sd over 5 weeks"
+F410,forecast,R863-H3,2026-12-23,R863 x_attention_v1 H3: BTC+ETH long/flat perp book on sign(z) at 2x costs: NW alpha on always-long t >= 2 and net mean > 1.13 bp/day (M1115),0.05,experiments/x_attention_v1/PREREG.md,,futility screen: alpha MDE about 10.4 bp/day
