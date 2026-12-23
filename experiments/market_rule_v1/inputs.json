@@ -1,0 +1,11 @@
+{
+ "sources": {
+  "french": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/ (Kenneth French's data library, <name>_CSV.zip, downloaded 2026-12-22)"
+ },
+ "sha256": {
+  "french/F-F_Research_Data_Factors_daily.csv": "f163a4c7445a82739131913ef6ce4e214f314bf4f8ccd9cdf34deddfc896dab1",
+  "french/Europe_5_Factors_Daily.csv": "6c69e24f78afd8a09dac2551ba87ee4f39f4f76a510a0cf104dd256af3843991",
+  "french/Japan_5_Factors_Daily.csv": "f43c3042c63af353e4059688d74abfac6c6efc800504441cec109c227e11f3c1",
+  "french/Asia_Pacific_ex_Japan_5_Factors_Daily.csv": "04d372f9e99f8518f1a0c2b86f025a93266b94343b98b71907fbe17e6905793e"
+ }
+}

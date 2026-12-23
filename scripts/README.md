@@ -181,7 +181,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (290)
+## Run: one lane's frozen measurement (292)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -349,6 +349,7 @@ line is the first line of the script's own docstring.
 - [`run_maker_latency.py`](run_maker_latency.py): R543 maker_latency_v1: does R513's resting-order saving on Kraken's thin perps rest on fills in the first minutes after the decision, where a stale decision price or latency would act? And is the ...
 - [`run_maker_pilot.py`](run_maker_pilot.py): R426 sole registered partial-fill/inventory diagnostic on fixed archived Lighter fragments.
 - [`run_maker_seconds.py`](run_maker_seconds.py): R544 maker_seconds_v1: R543 found that R513's resting-order saving on Kraken's thin perps rests on fills in the first five-minute candle.
+- [`run_market_rule.py`](run_market_rule.py): R577 market_rule_v1: how to hold the stock market: always, or by one of eight rules made from published ones?.
 - [`run_mechanism_placebo.py`](run_mechanism_placebo.py): R533 mechanism_placebo_v1: is the funding floor what makes cross-venue carry pay? (plan step 1, L068).
 - [`run_merge.py`](run_merge.py): merge_v1 (R186): walk-forward merge of many signals into one forecast, traded only where it clears costs, as set out in experiments/merge_v1/PREREG.md.
 - [`run_merge_v2.py`](run_merge_v2.py): merge_v2 (R187): trade-consistent, faster, session-aware merge, as set out in experiments/merge_v2/PREREG.md.
@@ -406,6 +407,7 @@ line is the first line of the script's own docstring.
 - [`run_roll_frontrun.py`](run_roll_frontrun.py): R529 roll_frontrun_v1: front-running the commodity index roll in CME energy calendar spreads, as set out in experiments/roll_frontrun_v1/PREREG.md.
 - [`run_rollcarry.py`](run_rollcarry.py): rollcarry_v1 (M532), frozen in experiments/rollcarry_v1/PREREG.md: does the funding on trade.xyz's futures-priced perps exceed the futures roll its oracle passes to longs?.
 - [`run_rrskew.py`](run_rrskew.py): R307 rrskew_v1: does the Deribit 25-delta risk reversal time BTC and ETH perps week by week (M174), as set out in experiments/rrskew_v1/PREREG.md.
+- [`run_rulebook.py`](run_rulebook.py): R576 rulebook_v1: for each decision of somebody who holds a strategy, does the best published rule beat "never change anything"? 212 published stock strategies (Open Source Asset Pricing, October ...
 - [`run_seesaw.py`](run_seesaw.py): seesaw_v1 (R219): do the five most liquid coins' last hours predict the altcoins (lead-lag and catch-up), as set out in experiments/seesaw_v1/PREREG.md.
 - [`run_settle.py`](run_settle.py): settle_v1 (R223): hold across one funding settlement to collect an extreme rate, as set out in experiments/settle_v1/PREREG.md.
 - [`run_settlehop.py`](run_settlehop.py): R353 settlehop_v1: M267's settlement-window hop on hourly bars, frozen in experiments/settlehop_v1/PREREG.md.
@@ -607,6 +609,7 @@ line is the first line of the script's own docstring.
 - [`diag_e_tsmom_long.py`](diag_e_tsmom_long.py): Post-run diagnostics for e_tsmom_long (R800).
 - [`earnperp_rule.py`](earnperp_rule.py): R461 earnperp_v1 rule, frozen in experiments/earnperp_v1/PREREG.md: when a US company files its earnings release (SEC 8-K, Item 2.02) outside cash hours, its 24/7 stock perpetual reacts while the ...
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
+- [`edge_survival.py`](edge_survival.py): Edge survival: the life cycle of cross-venue funding-gap episodes (EDGESURVIVAL, 2026-12-22).
 - [`eea_yield_uplift.py`](eea_yield_uplift.py): Collateral yield on an R510-type carry book (Kraken EEA long + Hyperliquid short), from official terms (EEAYIELD unit, 2026-12-22; docs/reviews/eea_yield_20261222.md).
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).
 - [`eventdrift_calendar.py`](eventdrift_calendar.py): EIA release calendar for R368 eventdrift_v1: the Weekly Petroleum Status Report (crude) and the Weekly Natural Gas Storage Report, as release instants in UTC. Built from the rules on EIA's two ...

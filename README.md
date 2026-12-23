@@ -62,14 +62,14 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                699  reading guides, rules, method dossiers, reviews and provenance
+docs/                                713  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
-  methods/                             9  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        110  one provenance record per data folder
-  reviews/                           423  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                        111  one provenance record per data folder
+  reviews/                           435  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4521  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4527  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 143  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -83,6 +83,9 @@ research/                            466  received sources, research designs and
 scripts/                             734  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               569  unittest suite, one module per script or lab module
+scripts/                             736  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
+tests/                               570  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -188,6 +191,7 @@ Read by task, not the whole list.
 
 - **Not yet sorted into the groups above (added 2026-12-09, titles from each page):**
   - [Dossier: adaptive policy, a strategy that keeps learning, and how the large firms earn (DYN1)](docs/methods/adaptive_policy.md)
+  - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
@@ -442,6 +446,7 @@ Read by task, not the whole list.
   - [Truth math: effective number of trials, in-sample to new-data shrinkage (beta 0.18 for carry), forecast calibration (2026-12-22)](docs/reviews/truth_math_20261222.md)
   - [Static vs dynamic strategy: the owner's idea restated in technical terms, with how market makers earn (2026-12-22, French)](docs/reviews/dynamic_strategy_20261222.md)
   - [Bayesian allocator: brick 4 of the adaptive meta-strategy, CVaR-constrained Kelly over the lab's published reads, decision calendar and e-process stop (2026-12-22, French)](docs/reviews/allocator_20261222.md)
+  - [Edge survival: life cycle of cross-venue funding-gap episodes, Kaplan-Meier, Cox, Weibull and competing risks on the 2021-2026 panel (2026-12-22)](docs/reviews/edge_survival_20261222.md)
   - [After a crash: is there a days-to-weeks limits-to-arbitrage premium in perp carry? R861, NULL0 (2026-12-22, French summary)](docs/reviews/post_stress_20261222.md)
   - [Method atlas, economic schools: why edges exist, who pays, when they compress and reopen; 29 sources, 8 checks, M1230-M1240 (2026-12-22, French summary)](docs/reviews/method_atlas_econ_20261222.md)
   - [Funding design changes as natural experiments: event-study DiD (2026-12-22)](docs/reviews/design_causal_20261222.md)
