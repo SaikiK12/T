@@ -1,0 +1,269 @@
+{
+ "made_utc": "2026-12-23T14:47:27Z",
+ "venues": {
+  "bitstamp": {
+   "entity": "Bitstamp Financial Services (BFS), MiFID II MTF; Bitstamp Europe S.A. (CSSF) for crypto custody",
+   "product": "perpetual (no expiry), linear, USD-settled; 24 perps: 17 crypto (market_type PERPETUAL, has_market_hours false) and 7 FX/ETF/commodity (has_market_hours true)",
+   "funding_interval": "8 h, settlements stamped 00:00, 08:00, 16:00 UTC (FAQ; the stamps of the history)",
+   "formula": "premium of the perp over the index plus an interest term (FAQ 'How is the funding rate calculated?'); index = median of several index providers (trading information); clamp and cap not read (pages behind an Incapsula wall for scripts, Wayback holds only the wall)",
+   "not_applied": "trading information section 1.5: funding frequency 'every 8 hours (see Section 1.5 for applicability outside of Index Publishing Hours)': payments are not applied outside index publishing hours, i.e. on the market-hours perps (FX, ETF, commodities); the 17 crypto perps have 24/7 indices (has_market_hours false)",
+   "fees_eea_retail": "-0.5 bp maker (rebate) / 1.5 bp taker, no tiers (perpetual-futures page, search extract)",
+   "leverage": "max_leverage 10 on BTC/ETH in api/v2/markets; up to 10x depending on contract",
+   "france": "general launch 2026-04-09 for EU retail and institutions under MiFID II (launch blog); French residency not checked against a register",
+   "history_endpoint": "GET /api/v2/funding_rate_history/{market}/?since_timestamp&until_timestamp&limit; span per request at most 30 days (docs: 'max 30 days'), limit <= 100 (1000 -> HTTP 400); full history served in 30-day windows (BTC/ETH/SOL/XRP from 2025-02-21); bounded by until_timestamp"
+  },
+  "onetrading": {
+   "entity": "One Trading (ONEX), EU-regulated; 'Countries' API: France allowedResidency true, retail products SPOT, EQUITY_FUTURE, EQUITY_INDEX_FUTURE, DATED_FUTURE",
+   "product": "five-year dated futures with funding (expiry 2031-04-20) on 10 crypto coins; positions opened before 2026-04-23 11:00 UTC are legacy PERP; EUR perps BTC/ETH/SOL/XRP_EUR_P CLOSED",
+   "funding_interval": "4 h (00, 04, 08, 12, 16, 20 UTC), 24/7",
+   "formula": "fr = (pd/480) [Pbar + clamp(r' - Pbar, -beta, beta)], Pbar = linearly time-weighted 1-minute premium (settlement - index)/index, r = per-market annual interest differential converted to the period, final cap +-tau (funding-rate methodology doc)",
+   "fees_eea_retail": "futures tier 0 (< $10k 30-day volume): maker 10 bp, taker 20 bp; 4/8 bp from $10k",
+   "history_endpoint": "GET /fast/v1/funding-rate/history?instrument_code&from&to&limit<=100&cursor&order; public (security: []); from >= 2024-01-01, to exclusive, span <= 366 days"
+  },
+  "coinbase_eu": {
+   "entity": "Coinbase's MiFID entity, Coinbase Advanced users in 26 European countries incl. France (blog 2026-03-09)",
+   "product": "perpetual-style futures: 5-year expiry, hourly funding, settled once per day; also dated futures",
+   "leverage": "up to 10x on BTC, ETH and equity indices, 4-5x on others",
+   "fees": "as low as 0.02% per contract, exclusive of NFA, exchange and clearing fees",
+   "history_endpoint": "Coinbase Derivatives Exchange GET /rest/funding-rate (api.exchange.fairx.net) needs CB-ACCESS-KEY/TIMESTAMP/PASSPHRASE/SIGNATURE headers: no credentials, not called; no public bounded history found"
+  }
+ },
+ "sources": [
+  {
+   "utc": "2026-12-23T14:28:32Z",
+   "url": "https://www.bitstamp.net/api/",
+   "status": 200,
+   "bytes": 2129452,
+   "sha256": "a8cfd38f766db45a7ae943971815a05ed87a2744a5d10dc852d5d903a81dd9c4",
+   "file": "raw/bs_api_docs.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:33Z",
+   "url": "https://www.bitstamp.net/derivatives/perpetual-futures/trading-information/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_trading_information.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:33Z",
+   "url": "https://www.bitstamp.net/derivatives/perpetual-futures/contract-specifications/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_contract_specifications.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:34Z",
+   "url": "https://www.bitstamp.net/faq/pricing-index-and-funding-mechanism/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_faq_pricing_index_funding.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:35Z",
+   "url": "https://www.bitstamp.net/faq/how-is-the-funding-rate-calculated/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_faq_funding_calc.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:35Z",
+   "url": "https://www.bitstamp.net/perpetual-futures/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_perpetual_futures.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:36Z",
+   "url": "https://www.bitstamp.net/fee-schedule/",
+   "status": 200,
+   "bytes": 212,
+   "sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+   "file": "raw/bs_fee_schedule.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:36Z",
+   "url": "https://blog.bitstamp.net/post/bitstamp-by-robinhood-announces-general-launch-for-crypto-perpetual-futures-for-institutional-and-retail-investors/",
+   "status": 200,
+   "bytes": 152060,
+   "sha256": "2dcb14837782369d19641bcff1a5c6845cf0d811a90a6125c25d71611020cabc",
+   "file": "raw/bs_launch_blog.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:37Z",
+   "url": "https://www.bitstamp.net/api/v2/markets/",
+   "status": 200,
+   "bytes": 107972,
+   "sha256": "6fcefa7887908fd7c7884d9e5467eb29a00839f52c605580d510d8d07b1f3c4f",
+   "file": "raw/bs_markets.json"
+  },
+  {
+   "utc": "2026-12-23T14:28:37Z",
+   "url": "https://docs.onetrading.com/llms.txt",
+   "status": 200,
+   "bytes": 61336,
+   "sha256": "4d8077e78fab4dcd98b56f45ec692f08df28ff2ec3524ba96fdbf1dc1b1230d3",
+   "file": "raw/ot_llms.txt"
+  },
+  {
+   "utc": "2026-12-23T14:28:38Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/funding-rate-methodology.md",
+   "status": 200,
+   "bytes": 5709,
+   "sha256": "368781e711425feeb80ff1a1775527892498f397a41e3af1c14a8cfea3915cf1",
+   "file": "raw/ot_funding_methodology.md"
+  },
+  {
+   "utc": "2026-12-23T14:28:39Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/futures/funding-rate-history.md",
+   "status": 200,
+   "bytes": 10279,
+   "sha256": "bb69ba1ca69417c74ec32f2c5ab74e06d5cfd9827fbd7153721cc38d9d406ede",
+   "file": "raw/ot_funding_rate_history.md"
+  },
+  {
+   "utc": "2026-12-23T14:28:39Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/futures/funding-schedule.md",
+   "status": 200,
+   "bytes": 11209,
+   "sha256": "4b1211663faf301b8777b9d4e96db1473515fafa00509bcc30ac98d385d891c5",
+   "file": "raw/ot_funding_schedule.md"
+  },
+  {
+   "utc": "2026-12-23T14:28:40Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/futures/positions.md",
+   "status": 200,
+   "bytes": 34856,
+   "sha256": "ed9030494eefe2701c46b05853b3558f59d2d208634a3322b87db2d60f8ad2ce",
+   "file": "raw/ot_futures_positions.md"
+  },
+  {
+   "utc": "2026-12-23T14:28:41Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/futures-introduction.md",
+   "status": 200,
+   "bytes": 3222,
+   "sha256": "2051e4bc45437b4ab40bfdbf4bc370a69b27f973cb9784b81119012df25433ef",
+   "file": "raw/ot_futures_introduction.md"
+  },
+  {
+   "utc": "2026-12-23T14:28:41Z",
+   "url": "https://support.onetrading.com/hc/en-gb/articles/45990421711505-FAQs-From-Perpetual-Futures-to-Dated-Futures",
+   "status": 403,
+   "bytes": 5526,
+   "sha256": "ce843ce2b807cbb3ed356d9c4e9691092a032022f17bec02cfd99f9857a56085",
+   "file": "raw/ot_faq_perp_to_dated.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:41Z",
+   "url": "https://support.onetrading.com/hc/en-gb/articles/34862729268241-What-are-5-Year-Crypto-Dated-Futures",
+   "status": 403,
+   "bytes": 5492,
+   "sha256": "49db59d6230f4b7c4c91da223be34198a75a1c9ceed0151423fcb6c3ac66a14c",
+   "file": "raw/ot_faq_five_year.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:41Z",
+   "url": "https://www.coinbase.com/blog/futures-contracts-europe",
+   "status": 403,
+   "bytes": 5307,
+   "sha256": "0c883498cdfc17ff0016ca2c022dd193f9c985b0a0132c12f7365cdf81bc4800",
+   "file": "raw/cb_blog_eu_futures.html"
+  },
+  {
+   "utc": "2026-12-23T14:28:41Z",
+   "url": "https://help.coinbase.com/derivatives/perpetual-style-futures/funding-rate",
+   "status": 403,
+   "bytes": 5413,
+   "sha256": "375672d0ab39a55ccf7de6d096d6a7b8b4c4ebda23ab494c50c88988b2052865",
+   "file": "raw/cb_help_funding_rate.html"
+  },
+  {
+   "utc": "2026-12-23T14:29:07Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/public/instruments.md",
+   "status": 200,
+   "bytes": 39102,
+   "sha256": "83aa46cfd7cafa937a8f91fdb1b0563ece3660788b38ce1f180d42e262a8fb2d",
+   "file": "raw/ot_doc_instruments.md"
+  },
+  {
+   "utc": "2026-12-23T14:29:08Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/public/fee-groups.md",
+   "status": 200,
+   "bytes": 8571,
+   "sha256": "d7bbef0922d6efae0373a74e331271e9d48830809069f560efe8398b94c764a0",
+   "file": "raw/ot_doc_fee_groups.md"
+  },
+  {
+   "utc": "2026-12-23T14:29:08Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/public/countries.md",
+   "status": 200,
+   "bytes": 10289,
+   "sha256": "66a3dd7ff8eab91215d5423c63d6251536ef3a37bd9ff4a0cafe66640e09ddf7",
+   "file": "raw/ot_doc_countries.md"
+  },
+  {
+   "utc": "2026-12-23T14:29:09Z",
+   "url": "https://docs.onetrading.com/llms.mdx/docs/exchange/rest/public/mark-prices.md",
+   "status": 200,
+   "bytes": 9400,
+   "sha256": "63e6b1a7f7649dc5fe92b971fdc201f927972402ba8653019bb0ebf6eac93265",
+   "file": "raw/ot_doc_mark_prices.md"
+  },
+  {
+   "utc": "2026-12-23T14:29:17Z",
+   "url": "https://api.onetrading.com/fast/v1/instruments",
+   "status": 200,
+   "bytes": 20188,
+   "sha256": "e0e2887ec8e7a04087f2f1e18b8bfaab70a7189493c0cfa32ccac0537f72a33a",
+   "file": "raw/ot_instruments_live.json"
+  },
+  {
+   "utc": "2026-12-23T14:29:18Z",
+   "url": "https://api.onetrading.com/fast/v1/fees",
+   "status": 200,
+   "bytes": 1923,
+   "sha256": "05b7a3bec0af9731cc1624126a2695441c73750f84117890fb36e7d5afce8f4c",
+   "file": "raw/ot_fees_live.json"
+  },
+  {
+   "utc": "2026-12-23T14:29:19Z",
+   "url": "https://api.onetrading.com/fast/v1/countries",
+   "status": 200,
+   "bytes": 90257,
+   "sha256": "4959258cb0532ff69e18d4904274931d1e7c590a9b3a0eb0a2249f7aee4b4016",
+   "file": "raw/ot_countries_live.json"
+  },
+  {
+   "utc": "2026-12-23T14:46:19Z",
+   "url": "https://docs.cdp.coinbase.com/api-reference/derivatives-api/rest-api/funding-rate/get-historical-funding-rates.md",
+   "status": 200,
+   "bytes": 3980,
+   "sha256": "347e3f205083a869d0df1aa56772943fe58567680502d15c0bdae924be591f39",
+   "file": "raw/cb_doc_cde_funding_history.md"
+  }
+ ],
+ "sources_not_hashable": [
+  {
+   "utc": "2026-12-23T14:43Z",
+   "url": "https://www.coinbase.com/en-es/blog/futures-contracts-europe",
+   "via": "web fetch tool (text extract)",
+   "note": "urllib got HTTP 403"
+  },
+  {
+   "utc": "2026-12-23T14:35Z",
+   "url": "https://www.bitstamp.net/perpetual-futures/",
+   "via": "web search extract",
+   "note": "fees, funding, leverage lines; script fetch HTTP 200 Incapsula stub"
+  },
+  {
+   "utc": "2026-12-23T14:36Z",
+   "url": "https://www.bitstamp.net/derivatives/perpetual-futures/trading-information/",
+   "via": "web search extract",
+   "note": "section 1.5 lines; script and fetch tool blocked"
+  }
+ ]
+}

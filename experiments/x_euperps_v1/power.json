@@ -1,0 +1,183 @@
+{
+ "made_utc": "2026-12-23T14:47:52Z",
+ "note": "Calibration on Kraken - Hyperliquid only (venues already read by the lab); new venues: counts only",
+ "kraken_hl_gap": {
+  "coins": 16,
+  "coin_days": 4542,
+  "days": 284,
+  "first": "2025-12-19",
+  "last": "2026-09-30",
+  "sd_coin_day_bp": 4.090952579790369
+ },
+ "kraken_hl_day_mean_lr_sd_bp": 2.4731215533605537,
+ "forward_days": 273,
+ "crit": 2.5,
+ "mde80_gap_bp_day": 0.5001742844768163,
+ "mendeleev2_expected_bp_day": 1.5,
+ "falsifier_bp_day": 1.0,
+ "power_at_1p5": 0.9999999999999729,
+ "power_at_1p0": 0.999985482996776,
+ "book_calibration": {
+  "k": 3,
+  "venue_pair": "kraken+hyperliquid",
+  "net_2x_lr_sd_bp": 5.0265340449052465,
+  "scored_days": 259,
+  "mde80_book_2x_bp_day": 1.0437006843796615,
+  "days": 273,
+  "w0": "2025-12-31"
+ },
+ "counts": {
+  "bitstamp:BTC": {
+   "settlements": 1759,
+   "first": "2025-02-21 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 734
+  },
+  "bitstamp:ETH": {
+   "settlements": 1757,
+   "first": "2025-02-21 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 472
+  },
+  "bitstamp:SOL": {
+   "settlements": 1754,
+   "first": "2025-02-21 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 381
+  },
+  "bitstamp:XRP": {
+   "settlements": 1754,
+   "first": "2025-02-21 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 381
+  },
+  "bitstamp:DOGE": {
+   "settlements": 1001,
+   "first": "2025-10-30 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 332
+  },
+  "bitstamp:ADA": {
+   "settlements": 855,
+   "first": "2025-12-05 08:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 238
+  },
+  "bitstamp:LINK": {
+   "settlements": 856,
+   "first": "2025-12-05 08:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 238
+  },
+  "bitstamp:HYPE": {
+   "settlements": 629,
+   "first": "2026-03-04 08:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 211
+  },
+  "bitstamp:SUI": {
+   "settlements": 1002,
+   "first": "2025-10-30 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 332
+  },
+  "bitstamp:AVAX": {
+   "settlements": 893,
+   "first": "2025-12-05 08:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 238
+  },
+  "bitstamp:ENA": {
+   "settlements": 877,
+   "first": "2025-12-05 08:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 0
+  },
+  "bitstamp:TAO": {
+   "settlements": 544,
+   "first": "2026-04-02 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 181
+  },
+  "bitstamp:ASTER": {
+   "settlements": 536,
+   "first": "2026-04-02 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 181
+  },
+  "bitstamp:PAXG": {
+   "settlements": 462,
+   "first": "2026-04-29 16:00:00",
+   "last": "2026-09-30 16:00:00",
+   "bars": 155
+  },
+  "bitstamp:NEAR": {
+   "settlements": 0,
+   "first": null,
+   "last": null,
+   "bars": 0
+  },
+  "bitstamp:ZEC": {
+   "settlements": 0,
+   "first": null,
+   "last": null,
+   "bars": 0
+  },
+  "bitstamp:LIT": {
+   "settlements": 0,
+   "first": null,
+   "last": null,
+   "bars": 0
+  },
+  "onetrading:ADA": {
+   "settlements": 1462,
+   "first": "2026-01-28 20:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:BTC": {
+   "settlements": 3203,
+   "first": "2025-03-27 00:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:DOGE": {
+   "settlements": 1456,
+   "first": "2026-01-28 20:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:ETH": {
+   "settlements": 3208,
+   "first": "2025-03-27 00:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:LINK": {
+   "settlements": 1510,
+   "first": "2026-01-20 16:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:LTC": {
+   "settlements": 1510,
+   "first": "2026-01-20 16:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:SOL": {
+   "settlements": 1514,
+   "first": "2026-01-20 00:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:SUI": {
+   "settlements": 1507,
+   "first": "2026-01-20 16:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:TAO": {
+   "settlements": 1509,
+   "first": "2026-01-20 16:00:00",
+   "last": "2026-09-30 20:00:00"
+  },
+  "onetrading:XRP": {
+   "settlements": 2422,
+   "first": "2025-08-18 16:00:00",
+   "last": "2026-09-30 20:00:00"
+  }
+ }
+}
