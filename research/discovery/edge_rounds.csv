@@ -1,0 +1,389 @@
+id,lane,outcome,outcome_rule,mechanisms,locations,cells,via
+R143,funded,PARTIAL,registry PARTIAL,none,options,none|options,methods M028
+R144,challengeoption,PARTIAL,registry PARTIAL,none,options,none|options,methods M028
+R180,unlocks_sf,OPEN,armed/pending,forced,cex_perp,forced|cex_perp,own title
+R181,unlocks_deep,PASS,registry CONFIRMED,forced,cex_perp,forced|cex_perp,methods M156
+R182,hypermine,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M157
+R183,hypermine_expand,OPEN,done/data_pass,none,cex_perp,none|cex_perp,own title
+R188,listings_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M015 M061 M155
+R189,listings_holdout,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M015 M061 M155
+R190,carry_v1,PASS,registry CONFIRMED,design financing,cex_perp cex_spot,design|cex_perp financing|cex_spot,methods M047 M090 M134
+R191,carry_holdout,PASS,registry CONFIRMED,design financing,cex_perp cex_spot,design|cex_perp financing|cex_spot,methods M047 M090 M134
+R193,maker_v1,FAIL,registry NULL,behaviour info insurance liquidity,cex_perp options vault,behaviour|cex_perp info|cex_perp insurance|vault liquidity|cex_perp liquidity|options,methods M008 M049 M058 M087 M153
+R194,pack_v1,FAIL,registry NULL,insurance liquidity,cex_perp options vault,insurance|vault liquidity|cex_perp liquidity|options,methods M049 M058 M153
+R185,atlas_v1,PASS,registry CONFIRMED,behaviour financing forced info none,cex_perp cex_spot dated,behaviour|cex_perp behaviour|dated financing|cex_spot forced|cex_perp info|cex_perp none|cex_perp,methods M008 M013 M016 M019 M020 M021 M023 M024 M032 M047 M055 M076 M077 M084 M110 M111 M112 M113 M114 M115 M116 M117 M118 M119 M120 M121
+R196,flow72_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M126
+R197,flow72_v2,PASS,registry CONFIRMED,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M126 M127
+R198,flow72_holdout,FAIL,registry NULL,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M126 M127
+R186,merge_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M032 M125
+R187,merge_v2,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M125
+R184,battery_v1,OPEN,planned/pending,behaviour none,cex_perp,behaviour|cex_perp none|cex_perp,methods M075 M108
+R199,flow72_fwd,OPEN,registered/pending,behaviour,cex_perp,behaviour|cex_perp,own title
+R200,flow72_fwd2,OPEN,registered/pending,info,cex_perp,info|cex_perp,methods M126
+R192,atlas_ctx,PASS,registry CONFIRMED,behaviour none,cex_perp,behaviour|cex_perp none|cex_perp,methods M020 M121 M122
+R195,atlas_mtf,PASS,registry CONFIRMED,behaviour,cex_perp,behaviour|cex_perp,methods M022 M123
+R202,propfirm_v1,PARTIAL,registry PARTIAL,none,options,none|options,methods M028
+R203,itsm_v1,FAIL,registry NULL,classic,cex_perp,classic|cex_perp,methods M139
+R201,ctxslice_v1,FAIL,registry NULL,behaviour none,cex_perp,behaviour|cex_perp none|cex_perp,methods M022 M124
+R204,ctxslice_v2,FAIL,registry NULL,behaviour none,cex_perp,behaviour|cex_perp none|cex_perp,methods M022 M124
+R205,xvenue_v1,FAIL,registry NULL,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M048 M050 M064 M141
+R206,liq_v1,FAIL,registry NULL,behaviour forced,cex_perp,behaviour|cex_perp forced|cex_perp,methods M050 M070 M140
+R207,carrycrash_v1,FAIL,registry NULL,forced insurance,cex_perp,forced|cex_perp insurance|cex_perp,methods M021 M136
+R208,daylimit_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M133
+R209,vrp_v1,FAIL,registry NULL,insurance,options,insurance|options,methods M099 M138
+R210,cbprem_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M137
+R211,posfam_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M129
+R212,posfam_v2,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M129
+R213,delay_v1,FAIL,registry NULL,info none,cex_perp,info|cex_perp none|cex_perp,methods M067 M088 M154
+R214,flow72_fwd3,OPEN,running/pending,info,cex_perp,info|cex_perp,methods M126
+R215,mexc_fwd,OPEN,running/pending,info segment,cex_perp,info|cex_perp segment|cex_perp,methods M056 M126
+R216,venue_gap_v1,OPEN,done/data_pass,behaviour segment,cex_perp rwa,behaviour|cex_perp segment|cex_perp segment|rwa,methods M051 M056 M127 M128
+R217,sizing_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M018 M038 M130 M131 M132
+R218,mexc_fwd_sq,OPEN,running/pending,info,cex_perp,info|cex_perp,methods M126
+R219,seesaw_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M033 M142
+R220,carry_fwd,OPEN,running/pending,financing,cex_spot,financing|cex_spot,methods M134
+R221,mexc_seq,OPEN,running/pending,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M126 M127
+R222,xsalt_v1,FAIL,registry NULL,behaviour classic,cex_perp,behaviour|cex_perp classic|cex_perp,methods M017 M034 M143 M144 M145 M146
+R223,settle_v1,FAIL,registry NULL,design,cex_perp,design|cex_perp,methods M135
+R224,mexc_costs,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M052
+R225,vt_fwd,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M131
+R226,tradesize_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M081 M152
+R228,allocation_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M026 M027 M151
+R229,slow_trend_v1,FAIL,registry NULL,classic,cex_perp cex_spot,classic|cex_perp classic|cex_spot,methods M035 M148
+R230,weekly_rotation_v1,FAIL,registry NULL,classic,cex_perp cex_spot,classic|cex_perp classic|cex_spot,methods M034 M147
+R231,partial_execution_v1,FAIL,registry NULL,none,cex_spot dex_perp,none|cex_spot none|dex_perp,methods M036 M149
+R232,rebalancing_v1,FAIL,registry NULL,classic none,cex_perp cex_spot dex_perp,classic|cex_perp none|cex_spot none|dex_perp,methods M034 M037 M150
+R233,regime_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M026 M158
+R234,posimpulse_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M001
+R235,usindex_calendar_v1,FAIL,registry NULL,behaviour,cex_perp tradfi,behaviour|cex_perp behaviour|tradfi,methods M195 M196
+R236,amihud_v1,FAIL,registry NULL,classic,cex_perp,classic|cex_perp,methods M002
+R237,tsmom_v1,FAIL,registry NULL,classic,rwa,classic|rwa,methods M194
+R238,xsbattery_v1,FAIL,registry NULL,behaviour classic,cex_perp options,behaviour|cex_perp classic|cex_perp classic|options,methods M034 M171 M178 M180 M182
+R239,fxindex_v1,FAIL,registry NULL,behaviour classic insurance,tradfi,behaviour|tradfi classic|tradfi insurance|tradfi,methods M193 M197 M215 M216 M218 M219
+R240,posimpulse_v2,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M223
+R241,volrisk_v1,FAIL,registry NULL,insurance,tradfi,insurance|tradfi,methods M197 M214 M224 M226
+R242,tsbattery_v1,FAIL,registry NULL,behaviour classic info,cex_perp dex_perp,behaviour|cex_perp classic|cex_perp info|dex_perp,methods M009 M013 M184 M191
+R243,chartist_v1,FAIL,registry NULL,behaviour,cex_perp tradfi,behaviour|cex_perp behaviour|tradfi,methods M005 M019 M200 M202 M203 M210
+R244,weekendlink_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M198
+R245,xsrev_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M008 M181
+R246,ictlevels_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M010 M011 M012
+R247,chartxm_v1,FAIL,registry NULL,behaviour,cex_perp tradfi,behaviour|cex_perp behaviour|tradfi,methods M200 M202 M203 M210
+R248,pivotfade_v1,FAIL,registry NULL,behaviour,cex_perp tradfi,behaviour|cex_perp behaviour|tradfi,methods M203 M231
+R249,rnfade_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M011 M230
+R250,pairs_v1,FAIL,registry NULL,liquidity,cex_perp,liquidity|cex_perp,methods M045
+R251,lmw_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M201
+R252,oiwick_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M176
+R253,optimizer_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M027
+R255,cascmkt_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M233
+R256,dow_v1,FAIL,registry NULL,behaviour,tradfi,behaviour|tradfi,methods M219
+R260,dispgate_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M003
+R261,tradlead_v1,FAIL,registry NULL,info,rwa,info|rwa,methods M004
+R262,impact_v1,OPEN,done/data_pass,none,cex_perp,none|cex_perp,methods M006
+R264,accounting_v1,OPEN,done/data_pass,none,bridge,none|bridge,own title
+R265,unlocks_v1,PARTIAL,registry PARTIAL,forced,cex_perp,forced|cex_perp,methods M057 M156
+R266,unlocks_fwd,OPEN,running/pending,forced,cex_perp,forced|cex_perp,methods M057
+R267,delist_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M060
+R268,delist_fwd,OPEN,running/pending,forced,cex_spot,forced|cex_spot,own title
+R263,brute5k_v1,FAIL,registry NULL,behaviour none,cex_perp,behaviour|cex_perp none|cex_perp,methods M204 M207 M228
+R269,montag_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M260
+R270,montag_fwd,OPEN,running/pending,none,cex_perp,none|cex_perp,own title
+R271,announce_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,own title
+R273,fundext_v1,FAIL,registry NULL,financing,cex_perp,financing|cex_perp,own title
+R272,announce_fwd,OPEN,running/pending,forced,cex_perp,forced|cex_perp,own title
+R274,squeeze_v1,FAIL,registry NULL,design,cex_perp,design|cex_perp,methods M261
+R275,xfund_v1,PARTIAL,registry PARTIAL,design financing,dex_perp,design|dex_perp financing|dex_perp,methods M059 M559 M560
+R276,xvfac_v1,PARTIAL,registry PARTIAL,behaviour,cex_perp dex_perp,behaviour|cex_perp behaviour|dex_perp,methods M262 M274
+R278,xfund_fwd,OPEN,running/pending,financing,dex_perp,financing|dex_perp,own title
+R277,xfund_kd_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M059
+R279,xfund_kc_fwd,OPEN,running/pending,financing,cex_perp,financing|cex_perp,own title
+R280,levcarry_v1,OPEN,done/data_pass,none,dex_perp,none|dex_perp,methods M265
+R281,sizecarry_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M266
+R282,pitfac_v1,PARTIAL,registry PARTIAL,behaviour classic design segment,cex_perp,behaviour|cex_perp classic|cex_perp design|cex_perp segment|cex_perp,methods M093 M268 M269 M270 M271 M272 M273 M274 M275
+R283,vixpanic_v1,FAIL,registry NULL,insurance,tradfi,insurance|tradfi,methods M278
+R284,trendpull_v1,FAIL,registry NULL,classic,etp,classic|etp,methods M277
+R285,xbook_fwd,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M281
+R286,reserved_batch1,PASS,FINDINGS headline,forced,cex_perp,forced|cex_perp,own title
+R287,pcares_v1,FAIL,registry NULL,liquidity,cex_perp,liquidity|cex_perp,methods M298
+R289,clockflow_v1,FAIL,registry NULL,behaviour forced,cex_perp dated,behaviour|cex_perp forced|dated,methods M301 M303
+R290,auction_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M207 M305
+R291,vpin_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M085
+R293,er_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M314
+R288,xfund_lt_v1,PASS,registry CONFIRMED,financing,dex_perp,financing|dex_perp,methods M059
+R292,dealerflow_v1,FAIL,registry NULL,insurance,options,insurance|options,methods M308
+R294,xfund_lt_fwd,OPEN,running/pending,financing,dex_perp,financing|dex_perp,own title
+R295,optflow_v1,FAIL,registry NULL,forced,options,forced|options,methods M311 M313
+R296,charm_expiry_v1,FAIL,registry NULL,forced,dated options,forced|dated forced|options,methods M303 M309 M317
+R297,fundgate_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M295
+R298,lotcap_v1,FAIL,registry NULL,classic,cex_perp,classic|cex_perp,methods M276
+R299,mlrank_v1,PARTIAL,registry PARTIAL,none,cex_perp,none|cex_perp,methods M042
+R300,intrars_v1,FAIL,registry NULL,classic,cex_perp,classic|cex_perp,methods M318
+R301,qbasis_v1,FAIL,registry NULL,behaviour,dated,behaviour|dated,methods M170
+R302,fundxs_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M263
+R303,capit_v1,FAIL,registry NULL,behaviour forced,cex_perp,behaviour|cex_perp forced|cex_perp,methods M286 M302
+R304,mlrank_v2,PARTIAL,registry PARTIAL,none,cex_perp,none|cex_perp,methods M042
+R305,mlaudit_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M042
+R306,msnr_v1,FAIL,registry NULL,behaviour,tradfi,behaviour|tradfi,methods M323
+R307,rrskew_v1,FAIL,registry NULL,forced,options,forced|options,methods M174
+R308,nagel_v1,FAIL,registry NULL,liquidity,cex_perp,liquidity|cex_perp,methods M325
+R258,unlocks_daily_v1,PARTIAL,registry PARTIAL,forced,cex_perp,forced|cex_perp,methods M057
+R259,unlocks_funding_bounds_v1,PARTIAL,registry PARTIAL,forced,cex_perp,forced|cex_perp,methods M057
+R309,capital_mix_v1,FAIL,registry NULL,none,dex_perp,none|dex_perp,methods M403
+R310,equations_v1,OPEN,done/pending,financing,dex_perp,financing|dex_perp,methods M409
+R311,equations_v2,OPEN,done/pending,financing,dex_perp,financing|dex_perp,methods M409
+R312,pair_quotes_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R313,stream_quotes_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R314,depth_quotes_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R315,funding_values_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R316,warm_values_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R317,fee_routes_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R318,paper_account_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R319,paired_execution_v1,PARTIAL,registry PARTIAL,behaviour financing liquidity segment,cex_perp dex_perp,behaviour|cex_perp financing|cex_perp financing|dex_perp liquidity|cex_perp segment|cex_perp,methods M239 M240 M241 M245 M409
+R320,owner_acceptance_v1,PARTIAL,registry PARTIAL,none,cex_perp,none|cex_perp,methods M018 M185
+R321,dependent_null_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M018 M185
+R322,funding_prefix_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M409
+R323,continuation_control_v1,PARTIAL,registry PARTIAL,financing,cex_perp,financing|cex_perp,methods M410
+R324,spot_perp_inputs_v1,PARTIAL,registry PARTIAL,financing,cex_spot,financing|cex_spot,methods M047 M134
+R325,spot_perp_costs_v1,PARTIAL,registry PARTIAL,financing,cex_spot,financing|cex_spot,methods M047 M134
+R326,spot_perp_costs_v2,PARTIAL,registry PARTIAL,financing,cex_spot,financing|cex_spot,methods M047 M134
+R327,dated_carry_v1,PARTIAL,registry PARTIAL,financing,dated,financing|dated,methods M244
+R328,dated_carry_v2,PARTIAL,registry PARTIAL,financing,dated,financing|dated,methods M244
+R330,level_probability_v1,PARTIAL,registry PARTIAL,behaviour,cex_perp,behaviour|cex_perp,methods M412
+R335,locked_carry_v1,OPEN,done/data_pass,financing,dated,financing|dated,methods M244
+R333,level_probability_v2,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M412
+R336,levels_mexc0_v1,PARTIAL,registry PARTIAL,behaviour,cex_perp,behaviour|cex_perp,methods M412
+R337,levels_lighter_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M412
+R347,tapelag_lighter_v1,OPEN,abandoned/pending,info,dex_perp,info|dex_perp,methods M425
+R348,tapelag_lighter_v2,FAIL,registry NULL,info,dex_perp,info|dex_perp,methods M425
+R349,minflow_v1,PASS,registry notes: frozen gate-0 PASS,behaviour info,cex_perp dex_perp,behaviour|dex_perp info|cex_perp,methods M306 M426
+R351,minflow_alts_v1,FAIL,registry NULL,behaviour,dex_perp,behaviour|dex_perp,methods M426
+R353,settlehop_v1,FAIL,registry NULL,design,dex_perp,design|dex_perp,methods M267
+R354,settlehop_pred_v1,PASS,registry notes: frozen gate-0 PASS,design,dex_perp,design|dex_perp,methods M267
+R355,settlehop_fwd,OPEN,running/pending,design,dex_perp,design|dex_perp,methods M267
+R356,settlehop_exit_v1,PASS,registry notes: frozen gate-0 PASS,design,dex_perp,design|dex_perp,methods M267
+R362,settleticks_v1,FAIL,registry NULL,design,dex_perp,design|dex_perp,methods M267
+R363,settlelit_v1,PASS,registry notes: frozen gate-0 PASS,design,dex_perp,design|dex_perp,methods M267
+R364,settlelit_fwd,OPEN,running/pending,design,dex_perp,design|dex_perp,methods M267
+R367,hftlead_v1,OPEN,done/pending,liquidity,dex_perp,liquidity|dex_perp,methods M427
+R368,eventdrift_v1,FAIL,registry NULL,info,rwa,info|rwa,methods M444
+R369,eventlag_fwd,OPEN,registered/pending,info segment,rwa,info|rwa segment|rwa,methods M443 M444
+R370,cmelead_v1,FAIL,FINDINGS headline,info segment,rwa,info|rwa segment|rwa,methods M443 M444
+R371,usopen_fwd,OPEN,registered/pending,classic,cex_perp,classic|cex_perp,methods M318
+R257,mixed_signals_v1,FAIL,registry NULL,none,cex_spot,none|cex_spot,methods M234
+R372,orb_index_v1,FAIL,FINDINGS headline,behaviour,cex_perp,behaviour|cex_perp,methods M206
+R332,mlrank_v3,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M042
+R382,fundvol_v1,FAIL,registry NULL,none,cex_spot,none|cex_spot,methods M455
+R385,dvolbeta_v1,FAIL,registry NULL,none,options,none|options,methods M456
+R380,hvrev_v1,FAIL,registry NULL,behaviour,cex_perp,behaviour|cex_perp,methods M457
+R384,xfundint_v1,PARTIAL,registry PARTIAL,financing,cex_perp,financing|cex_perp,own title
+R373,m090_publication_v1,PARTIAL,registry PARTIAL,none,cex_perp,none|cex_perp,own title
+R374,m090_content_v2,OPEN,registered/pending,none,cex_perp,none|cex_perp,own title
+R386,atlas_tape_v1,FAIL,registry NULL,none,dex_perp,none|dex_perp,own title
+R390,xfund_bg_fwd,OPEN,running/pending,financing,cex_perp,financing|cex_perp,own title
+R387,settlelit_1h_v1,FAIL,registry NULL,design,dex_perp,design|dex_perp,methods M267 M460
+R400,path_response_v1,OPEN,registered/pending,info,cex_perp,info|cex_perp,own title
+R389,lighter_roll_fwd,OPEN,abandoned/pending,forced,rwa,forced|rwa,methods M462
+R388,forcedswitch_v1,FAIL,registry NULL,design,cex_perp,design|cex_perp,methods M461
+R391,reserved_batch2,PASS,registry CONFIRMED,financing,dex_perp,financing|dex_perp,own title
+R401,carry_cost_qualification_v1,PARTIAL,registry PARTIAL,financing,cex_perp,financing|cex_perp,own title
+R402,carry_targeted_costs_v1,PARTIAL,registry PARTIAL,financing,cex_perp,financing|cex_perp,own title
+R403,metrics_archive_qualification_v1,OPEN,done/data_pass,none,cex_perp,none|cex_perp,own title
+R404,book_costs_v1,OPEN,running/pending,none,dex_perp,none|dex_perp,own title
+R405,lockcarry_fwd,FAIL,registry NULL,financing,cex_perp,financing|cex_perp,own title
+R406,lockcarry_fwd2,OPEN,running/pending,financing,cex_perp,financing|cex_perp,own title
+R407,locked_carry_mechanics_v1,OPEN,done/data_pass,financing,dated,financing|dated,methods M244
+R408,vrpsell_v1,FAIL,registry NULL,insurance,options,insurance|options,methods M477
+R409,vrpsell_v2,FAIL,registry NULL,insurance,options,insurance|options,methods M477
+R411,dvolvrp_v1,OPEN,done/data_pass,insurance,options,insurance|options,methods M477
+R410,vrpexec_v1,FAIL,registry NULL,insurance,options,insurance|options,methods M477
+R412,boroslock_v1,OPEN,done/data_pass,financing,cex_perp,financing|cex_perp,methods M480
+R413,boroslock_fwd,OPEN,running/pending,financing,cex_perp,financing|cex_perp,methods M480
+R414,famswitch_v1,FAIL,registry NULL,none,cex_perp,none|cex_perp,methods M482
+R415,paperacct_fwd,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M483
+R416,gexfilter_v1,FAIL,registry NULL,none,options,none|options,methods M486
+R417,carry_execution_v1,PARTIAL,FINDINGS headline,forced,dex_perp,forced|dex_perp,methods M485
+R418,kraken_carry_v1,OPEN,registered/pending,segment,cex_spot,segment|cex_spot,methods M487
+R419,eea_pair_capture_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,own title
+R420,ops_takeover_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,own title
+R421,eea_execution_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,own title
+R422,paper_priority_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,own title
+R423,cde_rate_contract_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,own title
+R424,cde_carry_screen_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,methods M488
+R425,atomic_v2_routes_v1,FAIL,FINDINGS headline,none,stable,none|stable,methods M489
+R426,maker_pilot_v1,OPEN,registered/pending,liquidity,rwa,liquidity|rwa,methods M474
+R427,lighter_trade_contract_v1,OPEN,registered/pending,liquidity,rwa,liquidity|rwa,methods M474
+R428,participant_capture_v1,OPEN,registered/pending,liquidity,rwa,liquidity|rwa,methods M474
+R429,paper_quote_scope_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,own title
+R430,okxcarry_v1,FAIL,registry NULL,segment,dated,segment|dated,methods M484
+R431,rawlead_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M430 M431
+R432,weekend_reopen_v1,FAIL,registry NULL,segment,rwa,segment|rwa,methods M188 M321
+R433,lighter_flow_v1,FAIL,registry NULL,info,rwa,info|rwa,methods M441
+R434,wti_residual_v1,FAIL,registry NULL,segment,rwa,segment|rwa,methods M443
+R435,stock_tugofwar_v1,FAIL,registry NULL,none,rwa,none|rwa,methods M492
+R436,stock_carry_v1,FAIL,registry NULL,segment,rwa,segment|rwa,methods M493
+R392,reserved_batch3,PARTIAL,registry PARTIAL,financing,cex_perp,financing|cex_perp,own title
+R437,carry_v2_audit_v1,PASS,registry CONFIRMED,financing,cex_perp dex_perp,financing|cex_perp financing|dex_perp,methods M468 M470 M497
+R438,carry_v2_audit_kc_v1,PASS,registry CONFIRMED,financing,cex_perp dex_perp,financing|cex_perp financing|dex_perp,methods M468 M470 M497
+R439,carry5_v1,PASS,registry CONFIRMED,financing,dex_perp,financing|dex_perp,methods M498
+R440,xfund5_fwd,OPEN,running/pending,financing,dex_perp,financing|dex_perp,methods M498
+R441,xperp_carry_v1,OPEN,running/pending,segment,cex_spot,segment|cex_spot,methods M490
+R442,xperp_stock_v1,FAIL,registry NULL,segment,tradfi,segment|tradfi,methods M501
+R443,xperp_hl_v1,OPEN,running/pending,financing,dex_perp,financing|dex_perp,methods M502
+R444,hlspot_carry_v1,FAIL,registry NULL,financing,bridge,financing|bridge,methods M503
+R445,hlspot_pm_v1,OPEN,running/pending,financing,dex_perp,financing|dex_perp,methods M504
+R446,dexvault_v1,OPEN,running/pending,insurance,vault,insurance|vault,methods M505
+R447,llpstake_v1,OPEN,running/pending,insurance,vault,insurance|vault,methods M506
+R448,flow_hl_v1,OPEN,running/pending,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M126 M127
+R449,jlphedge_v1,OPEN,running/pending,insurance,vault,insurance|vault,methods M509
+R451,flow_hlstock_v1,OPEN,running/pending,financing,rwa,financing|rwa,own title
+R452,litpoolsel_v1,FAIL,registry NULL,none,vault,none|vault,methods M507
+R450,hlvaultsel_v1,FAIL,registry NULL,none,vault,none|vault,methods M507
+R453,flow_hlstock_mc_v1,OPEN,running/pending,none,rwa,none|rwa,own title
+R454,hlpinv_v1,OPEN,running/pending,insurance,vault,insurance|vault,methods M510
+R455,llpinv_v1,OPEN,running/pending,insurance,vault,insurance|vault,methods M511
+R456,invcost_v1,OPEN,running/pending,insurance,vault,insurance|vault,own title
+R457,usopen_dex_fwd,OPEN,running/pending,classic,cex_perp,classic|cex_perp,methods M318
+R458,flow_hl_mc_v1,OPEN,running/pending,behaviour info,cex_perp,behaviour|cex_perp info|cex_perp,methods M126 M127
+R459,oilwknd_fwd,OPEN,running/pending,segment,rwa,segment|rwa,methods M188 M321
+R460,usdtmint_v1,FAIL,registry NULL,none,dex_perp,none|dex_perp,methods M512
+R461,earnperp_v1,FAIL,registry NULL,financing,rwa,financing|rwa,methods M513
+R462,xyzwknd_v1,PASS,registry notes: frozen gate-0 PASS,behaviour,rwa,behaviour|rwa,methods M515
+R463,xyzwknd_fwd,OPEN,running/pending,behaviour,rwa,behaviour|rwa,own title
+R464,xyzns_wknd_v1,FAIL,registry NULL,behaviour,rwa,behaviour|rwa,methods M520
+R465,ltwknd_v1,PARTIAL,registry PARTIAL,behaviour,rwa,behaviour|rwa,own title
+R466,xvwknd_v1,OPEN,done/pending,behaviour,rwa,behaviour|rwa,methods M524
+R467,ltwknd_fwd,OPEN,running/pending,behaviour,dex_perp,behaviour|dex_perp,own title
+R468,asiaclose_v1,PASS,registry notes: frozen gate-0 PASS,behaviour,rwa,behaviour|rwa,methods M526
+R469,asiaclose_c,OPEN,running/pending,behaviour,rwa,behaviour|rwa,methods M526
+R470,xvfund_v1,FAIL,registry NULL,financing,rwa,financing|rwa,methods M527
+R471,cryptomon_v1,FAIL,registry NULL,behaviour,rwa,behaviour|rwa,methods M521
+R472,rebalfront_v1,FAIL,registry NULL,forced,etp,forced|etp,methods M522
+R473,tlteom_v1,PARTIAL,registry PARTIAL,none,rwa,none|rwa,methods M528
+R474,tltcarry_fwd,OPEN,running/pending,financing,etp,financing|etp,methods M529
+R475,hip3stock_v1,PASS,registry notes: frozen gate-0 PASS,financing,rwa,financing|rwa,methods M530
+R476,hip3other_v1,PASS,registry notes: frozen gate-0 PASS,financing,rwa,financing|rwa,methods M530
+R477,xyztwin_v1,PARTIAL,registry PARTIAL,financing,etp,financing|etp,methods M531
+R478,rollcarry_v1,PARTIAL,registry PARTIAL,financing,rwa,financing|rwa,methods M532
+R479,hip3carry_fwd,OPEN,running/pending,financing,etp rwa,financing|etp financing|rwa,methods M530 M531
+R480,futroll_fwd,OPEN,running/pending,financing,rwa,financing|rwa,methods M532
+R481,ltroll_v1,FAIL,registry NULL,financing,rwa,financing|rwa,methods M532
+R482,xvroll_fwd,OPEN,running/pending,design,rwa,design|rwa,methods M533
+R483,carryhurdle_v1,PASS,registry CONFIRMED,financing protocol,lending lst,financing|lending protocol|lst,methods M478 M481
+R484,llphouse_v1,FAIL,registry NULL,insurance,vault,insurance|vault,methods M536
+R485,linstart_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M538
+R486,litbuyback_v1,FAIL,registry NULL,forced,dex_perp,forced|dex_perp,methods M537
+R487,adlstress_v1,PARTIAL,registry PARTIAL,financing,dex_perp,financing|dex_perp,methods M534
+R488,usdeflow_v1,FAIL,registry NULL,forced,stable,forced|stable,methods M535
+R331,confidence_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,own title
+R497,gatemaker_v1,OPEN,done/data_pass,liquidity,cex_perp,liquidity|cex_perp,methods M546
+R498,gatefill_fwd,OPEN,running/pending,liquidity,cex_perp,liquidity|cex_perp,methods M546
+R499,carrycost_hist_v1,OPEN,registered/pending,financing,dex_perp,financing|dex_perp,methods M547
+R500,carrycost_hist_v2,OPEN,registered/pending,financing,dex_perp,financing|dex_perp,methods M547
+R501,cmecarry_v1,OPEN,registered/pending,segment,dated,segment|dated,methods M548
+R502,cmecarry_v2,OPEN,registered/pending,segment,dated,segment|dated,methods M548
+R503,cmeterm_v1,OPEN,registered/pending,forced,rwa,forced|rwa,methods M549
+R504,cmeterm_v2,OPEN,registered/pending,forced,rwa,forced|rwa,methods M549
+R505,cmeterm_v3,OPEN,registered/pending,forced,rwa,forced|rwa,methods M549
+R506,cmeterm_grid_v1,OPEN,registered/pending,forced,rwa,forced|rwa,methods M551
+R507,xfund_bfx_v1,PASS,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M552
+R508,xfund_eea_v1,PASS,methods rid annotation,segment,cex_perp dex_perp,segment|cex_perp segment|dex_perp,methods M553 M554 M556
+R509,xfund_eea_fwd,OPEN,running/pending,liquidity segment,cex_perp,liquidity|cex_perp segment|cex_perp,methods M553 M555
+R510,xfund_eea_fast,PASS,FINDINGS headline,segment,cex_perp,segment|cex_perp,methods M553
+R511,xfund_kaster_v1,PASS,methods rid annotation,segment,dex_perp,segment|dex_perp,methods M554
+R512,xfund_eea3_fwd,OPEN,running/pending,liquidity segment,cex_perp dex_perp,liquidity|cex_perp segment|dex_perp,methods M554 M555
+R513,passive_kraken_v1,PASS,methods rid annotation,liquidity,cex_perp,liquidity|cex_perp,methods M555
+R514,passive_kraken_fwd,OPEN,running/pending,liquidity,cex_perp,liquidity|cex_perp,methods M555
+R515,xfund_kokx_v1,PASS,methods rid annotation,segment,cex_perp,segment|cex_perp,methods M556
+R516,xfund_listing_v1,PASS,methods rid annotation,forced,dex_perp,forced|dex_perp,methods M557
+R517,hip3list_v1,FAIL,methods rid annotation,forced,dex_perp,forced|dex_perp,methods M558
+R518,hip3gap_v1,FAIL,methods rid annotation,design,dex_perp,design|dex_perp,methods M559
+R519,deribitgap_v1,FAIL,methods rid annotation,design,dex_perp,design|dex_perp,methods M560
+R520,xfund_dhl_fwd,OPEN,running/pending,design,dex_perp,design|dex_perp,methods M560
+R521,xfund_dhl_fast,FAIL,FINDINGS headline,design,dex_perp,design|dex_perp,methods M560
+R522,dmake_v1,FAIL,methods rid annotation,liquidity,dex_perp,liquidity|dex_perp,methods M561
+R523,gap_combo_fast,PASS,FINDINGS headline,segment,dex_perp,segment|dex_perp,own title
+R524,xfund_bfx_fwd,OPEN,running/pending,financing,cex_perp,financing|cex_perp,methods M552
+R525,gap_breadth_v1,PASS,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M552
+R526,risk_limits_v1,PASS,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M552
+R527,gap_combo3_fast,PASS,FINDINGS headline,segment,dex_perp,segment|dex_perp,own title
+R528,closing_momentum_v1,FAIL,methods rid annotation,forced,etp,forced|etp,methods M523
+R529,roll_frontrun_v1,FAIL,methods rid annotation,forced,rwa,forced|rwa,methods M562
+R530,xyzbal_fwd,OPEN,running/pending,behaviour,rwa,behaviour|rwa,methods M563
+R531,carry_meta_v1,FAIL,methods rid annotation,design,cex_perp,design|cex_perp,methods M564
+R532,closeclock_v2,FAIL,methods rid annotation,forced,etp,forced|etp,methods M565
+R533,mechanism_placebo_v1,FAIL,methods rid annotation,design,cex_perp,design|cex_perp,methods M566
+R534,hft_ofi_v1,OPEN,registered/pending,info none,cex_perp,info|cex_perp none|cex_perp,methods M084 M567
+R535,gap_breadth_ext_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,methods M552
+R536,locked_carry_alts_v1,OPEN,registered/pending,financing,dated,financing|dated,own title
+R537,xyz_div_premium_v1,OPEN,registered/pending,behaviour,rwa,behaviour|rwa,own title
+R538,kappa_amplify_v1,OPEN,registered/pending,insurance,options,insurance|options,own title
+R539,gex_close_v1,OPEN,registered/pending,forced,options,forced|options,own title
+R540,gex_autocorr_v1,FAIL,FINDINGS headline,none,options,none|options,own title
+R541,carry_reselect_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,own title
+R542,pick_costs_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,own title
+R543,maker_latency_v1,OPEN,registered/pending,info,cex_perp,info|cex_perp,own title
+R544,maker_seconds_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,own title
+R545,maker_exec_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,own title
+R546,maker_fwd_exec_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,own title
+R547,stockperp_gap_v1,FAIL,FINDINGS headline,design,rwa,design|rwa,own title
+R549,pendle_pt_v1,OPEN,registered/pending,insurance,stable,insurance|stable,own title
+R551,pendle_pt_fix_v1,OPEN,registered/pending,insurance,cex_perp,insurance|cex_perp,own title
+R550,stable_failure_v1,OPEN,registered/pending,liquidity,stable,liquidity|stable,own title
+R553,lst_discount_v1,PASS,FINDINGS headline,time,lst,time|lst,own title
+R556,pendle_hazard_v1,OPEN,registered/pending,financing,stable,financing|stable,own title
+R554,pendle_exit2_v1,OPEN,registered/pending,liquidity,dex_spot,liquidity|dex_spot,own title
+R555,lst_fwd_v1,OPEN,registered/pending,protocol,lst,protocol|lst,own title
+R557,borrow_carry_v1,OPEN,registered/pending,financing,lending,financing|lending,own title
+R558,nq_absorb_v1,OPEN,registered/pending,info,tradfi,info|tradfi,own title
+R559,nq_absorb_conf_v1,FAIL,FINDINGS headline,info,cex_perp,info|cex_perp,own title
+R560,hl_winners_v1,OPEN,registered/pending,financing,tradfi,financing|tradfi,own title
+R561,okx_leads_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,own title
+R562,nq_round_v1,FAIL,FINDINGS headline,info,cex_perp,info|cex_perp,own title
+R563,llm_replay_v1,OPEN,registered/pending,behaviour,cex_perp,behaviour|cex_perp,own title
+R600,a_wfcarry_v1,FAIL,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M900
+R601,a_cashbasis_v1,OPEN,registered/pending,financing,dated,financing|dated,methods M901
+R602,a_levbook_v1,OPEN,registered/pending,financing,cex_perp,financing|cex_perp,methods M902
+R650,b_liqflow_v1,FAIL,methods rid annotation,forced,cex_perp,forced|cex_perp,methods M435 M950
+R651,b_etffix_v1,FAIL,registry NULL,forced,etp,forced|etp,methods M304 M951
+R652,b_liqlag_v1,FAIL,registry NULL,forced,cex_perp,forced|cex_perp,methods M435 M952
+R700,c_maker_lat_v1,FAIL,FINDINGS headline,info,cex_perp,info|cex_perp,methods M1000
+R701,c_leadlag_v1,FAIL,registry NULL,info,cex_perp,info|cex_perp,methods M1001
+R702,c_zerofee_hedge_v1,FAIL,FINDINGS headline,info,dex_perp,info|dex_perp,methods M1002
+R750,d_macro_release_v1,PARTIAL,methods rid annotation,info,cex_perp,info|cex_perp,methods M290 M1050
+R751,d_event_vol_v1,FAIL,methods rid annotation,insurance,options,insurance|options,methods M1051
+R752,d_defi_yield_v1,FAIL,methods rid annotation,financing,lending,financing|lending,methods M1052
+R753,d_macro_release_fwd,OPEN,registered/pending,info,cex_perp,info|cex_perp,methods M1050
+R754,d_macro_release_fwd_v2,OPEN,registered/pending,info,cex_perp,info|cex_perp,methods M1050
+R755,d_weekday_vol_v1,PARTIAL,registry PARTIAL,insurance,options,insurance|options,methods M1053
+R800,e_tsmom_long,PASS,registry CONFIRMED,classic,cex_spot,classic|cex_spot,methods M1100
+R565,carry_band_v1,PASS,methods rid annotation,financing,dex_perp,financing|dex_perp,methods M576
+R566,eu_carry_v1,FAIL,methods rid annotation,segment,cex_perp,segment|cex_perp,methods M577
+R567,parting_v1,FAIL,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M578
+R568,carry_habits_v1,FAIL,methods rid annotation,financing,cex_perp,financing|cex_perp,methods M579
+R569,kraken_fast_v1,OPEN,registered/pending,financing,dex_perp,financing|dex_perp,methods M580
+R860,f_frontier_probe_v1,OPEN,done/data_pass,credit,stable,credit|stable,own title
+R620,a_orderly_clamp_fwd,OPEN,registered/pending,design,dex_perp,design|dex_perp,methods M920
+R570,listing_young_v1,FAIL,FINDINGS headline,forced,dex_perp,forced|dex_perp,methods M581
+R571,squeeze_up_v1,OPEN,registered/pending,forced,cex_perp,forced|cex_perp,own title
+R572,noise_area_v1,FAIL,FINDINGS headline,classic,tradfi,classic|tradfi,own title
+R573,big_trend_v1,PASS,FINDINGS headline,classic,cex_perp,classic|cex_perp,own title
+R574,big_trend_fwd_v1,OPEN,registered/pending,classic,cex_perp,classic|cex_perp,own title
+R575,trend_age_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M593
+R576,rulebook_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M601
+R577,market_rule_v1,OPEN,registered/pending,classic,tradfi,classic|tradfi,methods M602
+R861,ps_poststress_v1,FAIL,registry NULL,financing,vault,financing|vault,methods M1181
+R862,hd_hedgedemand_v1,FAIL,registry NULL,incentive,cex_perp,incentive|cex_perp,methods M1182
+R630,x_dynscreen_v1,FAIL,registry NULL,financing,cex_perp,financing|cex_perp,methods M1200 M1204 M1208 M1239
+R810,x_timing_v1,FAIL,registry NULL,design financing segment,cex_perp dex_perp lending options,design|cex_perp design|options financing|cex_perp financing|lending segment|dex_perp,methods M1230 M1231 M1234 M1237 M1238
+R870,x_cascade_v1,FAIL,registry NULL,forced none,cex_perp,forced|cex_perp none|cex_perp,methods M1250 M1251 M1252 M1253 M1254
+R890,x_bubble_v1,FAIL,registry NULL,behaviour classic forced none segment,cex_perp cex_spot dex_perp,behaviour|cex_perp classic|cex_spot forced|cex_perp none|cex_perp segment|dex_perp,methods M1255 M1256 M1257 M1258 M1259
+R880,x_deepbid_v1,FAIL,registry NULL,design none,cex_perp dex_perp,design|dex_perp none|cex_perp,methods M1246 M1247 M1248 M1249
+R881,x_convex_v1,PASS,registry CONFIRMED,classic insurance none,cex_perp options,classic|options insurance|options none|cex_perp,methods M931 M935 M939 M1101
+R863,x_attention_v1,FAIL,registry NULL,classic info,cex_perp,classic|cex_perp info|cex_perp,methods M937 M1115 M1116 M1117 M1118
+R871,x_sizing_v1,FAIL,registry NULL,classic financing forced,cex_perp,classic|cex_perp financing|cex_perp forced|cex_perp,methods M930 M934 M938 M1102 M1103
+R891,x_vaultlvr_v1,FAIL,registry NULL,insurance,vault,insurance|vault,methods M1110 M1111 M1233
+R882,passive_hl_fwd,OPEN,running/pending,liquidity,dex_perp,liquidity|dex_perp,methods M1183
+R892,passive_hl_touch_fwd,OPEN,running/pending,liquidity none,dex_perp options,liquidity|dex_perp none|options,methods M1112 M1113 M1184
+R883,x_segment_v1,PARTIAL,registry PARTIAL,credit segment,dated dex_perp,credit|dated segment|dex_perp,methods M1185 M1186 M1187
+R579,newest_free_model_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M606
+R893,x_stakehedge_v1,FAIL,registry NULL,protocol,lst,protocol|lst,methods M1190 M1191 M1192 M1193 M1194
+R884,x_yieldtri_v1,PASS,registry CONFIRMED,forced protocol,lst,forced|lst protocol|lst,methods M1195 M1196 M1197 M1198 M1199

@@ -1,0 +1,596 @@
+id,mechanism,location,location2,mech_rule,loc_rule,override,status,family,rounds
+M001,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R234
+M002,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R236
+M003,none,cex_perp,,family:M3,keyword:gate,,TESTED,M3,R260
+M004,info,rwa,tradfi,family:L1,keyword:commodit,,TESTED,L1,R261
+M005,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R178 R243
+M006,none,cex_perp,,family:M1,default:core venue,,TESTED,M1,R262
+M007,none,cex_perp,,family:M2,default:core venue,,UNTESTED,M2,
+M008,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R169 R170 R185 R193 R245
+M009,classic,cex_perp,,family:B2,default:core venue,,TESTED,B2,R242
+M010,behaviour,cex_perp,,family:B3,default:core venue,,TESTED,B3,R246
+M011,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R246 R249
+M012,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R246
+M013,behaviour,cex_perp,,family:B3,default:core venue,,TESTED,B3,R185 R242
+M014,behaviour,cex_perp,,family:B1,default:core venue,,UNTESTED,B1,
+M015,forced,cex_perp,,family:E4,keyword:MEXC,,PARTIAL,E4,R188 R189
+M016,info,cex_perp,,family:F1,keyword:funding,,PARTIAL,F1,R185
+M017,classic,cex_perp,,family:B2,default:core venue,,PARTIAL,B2,R222
+M018,none,cex_perp,,family:M2,default:core venue,,PARTIAL,M2,R217 R320 R321
+M019,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R185 R243
+M020,behaviour,cex_perp,,family:F2,default:core venue,,PARTIAL,F2,R185 R192
+M021,forced,cex_perp,,family:E2,default:core venue,,PARTIAL,E2,R185 R207
+M022,behaviour,cex_perp,,family:B4,default:core venue,,PARTIAL,B4,R195 R201 R204
+M023,behaviour,cex_perp,,family:B3,default:core venue,,PARTIAL,B3,R185
+M024,behaviour,cex_perp,,family:F2,default:core venue,,PARTIAL,F2,R185
+M025,info,cex_perp,,family:F4,keyword:Binance,,UNTESTED,F4,
+M026,none,cex_perp,,family:M3,default:core venue,,PARTIAL,M3,R228 R233
+M027,none,cex_perp,,family:M3,default:core venue,,PARTIAL,M3,R228 R253
+M028,none,options,,family:M4,keyword:call option,,PARTIAL,M4,R143 R144 R202
+M029,none,cex_perp,,family:X0,default:core venue,,UNTESTED,X0,
+M030,behaviour,cex_perp,,family:B4,default:core venue,,UNTESTED,B4,
+M031,none,cex_perp,,family:M2,keyword:MEXC,,UNTESTED,M2,
+M032,none,cex_perp,,family:M3,default:core venue,,PARTIAL,M3,R185 R186
+M033,info,cex_perp,,family:L1,default:core venue,,PARTIAL,L1,R219
+M034,classic,cex_perp,,family:B2,keyword:perp,,TESTED,B2,R222 R230 R232 R238
+M035,classic,cex_perp,,family:B2,keyword:Futures,,PARTIAL,B2,R229
+M036,none,dex_perp,,family:M1,keyword:drift,,PARTIAL,M1,R231
+M037,none,dex_perp,cex_perp,family:M2,keyword:drift,,PARTIAL,M2,R232
+M038,none,cex_perp,,family:M2,default:core venue,,PARTIAL,M2,R217
+M039,none,cex_perp,,family:M2,default:core venue,,UNTESTED,M2,
+M040,none,cex_perp,,family:M3,default:core venue,,UNTESTED,M3,
+M041,none,dex_perp,,family:M3,keyword:drift,,UNTESTED,M3,
+M042,none,cex_perp,,family:M3,keyword:funding,,TESTED,M3,R142 R161 R162 R299 R304 R305 R332
+M043,none,cex_perp,,family:M3,default:core venue,,UNTESTED,M3,
+M044,none,cex_perp,,family:M3,default:core venue,,UNTESTED,M3,
+M045,liquidity,cex_perp,,family:R3,default:core venue,,TESTED,R3,R250
+M046,classic,cex_perp,,family:B2,default:core venue,,UNTESTED,B2,
+M047,financing,cex_spot,cex_perp,family:P2,keyword:spot,,BLOCKED,P2,R185 R190 R191 R324 R325 R326
+M048,behaviour,cex_perp,,family:F2,keyword:OKX,,PARTIAL,F2,R205
+M049,liquidity,cex_perp,,family:P4,keyword:MEXC,,PARTIAL,P4,R193 R194
+M050,behaviour,cex_perp,,family:F2,keyword:Gate,,PARTIAL,F2,R205 R206
+M051,segment,rwa,tradfi,family:R2,keyword:commodit,,BLOCKED,R2,R216
+M052,none,cex_perp,,family:M1,keyword:MEXC,,PARTIAL,M1,R224
+M053,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M054,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,R227
+M055,info,cex_perp,,family:F1,default:core venue,,BLOCKED,F1,R185
+M056,segment,cex_perp,,family:R1,keyword:Binance,,BLOCKED,R1,R215 R216
+M057,forced,cex_perp,,family:E3,keyword:funding,,PARTIAL,E3,R179 R258 R259 R265 R266
+M058,liquidity,options,,family:P4,keyword:skew,,BLOCKED,P4,R168 R193 R194
+M059,financing,dex_perp,cex_perp,family:P1,keyword:Hyperliquid,,TESTED,P1,R275 R277 R288
+M060,forced,cex_perp,,family:E4,keyword:Binance,,PARTIAL,E4,R267
+M061,forced,cex_perp,,family:E4,default:core venue,,BLOCKED,E4,R188 R189
+M062,forced,cex_spot,cex_perp,family:E4,keyword:spot,,BLOCKED,E4,R166
+M063,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,
+M064,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,R205
+M065,info,dex_perp,,family:F4,keyword:Hyperliquid,,BLOCKED,F4,
+M066,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,
+M067,none,cex_perp,,family:M1,default:core venue,,BLOCKED,M1,R153 R155 R156 R213
+M068,behaviour,cex_perp,,family:B4,keyword:perp,,BLOCKED,B4,R157
+M069,forced,cex_perp,,family:E2,keyword:Gate,,BLOCKED,E2,
+M070,forced,cex_perp,,family:E2,keyword:liquidat,,BLOCKED,E2,R158 R206
+M071,behaviour,cex_perp,,family:F2,default:core venue,,BLOCKED,F2,R160
+M072,forced,cex_perp,,family:E3,default:core venue,,BLOCKED,E3,R159
+M073,liquidity,cex_perp,,family:P4,default:core venue,,BLOCKED,P4,
+M074,behaviour,cex_perp,,family:B4,default:core venue,,BLOCKED,B4,
+M075,behaviour,cex_perp,,family:B4,default:core venue,,BLOCKED,B4,R174 R184
+M076,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,R176 R185
+M077,behaviour,cex_perp,,family:B3,default:core venue,,BLOCKED,B3,R177 R185
+M078,behaviour,cex_perp,,family:B4,default:core venue,,BLOCKED,B4,
+M079,none,cex_perp,,family:M2,keyword:perp,,BLOCKED,M2,
+M080,none,cex_perp,,family:M3,keyword:gate,,BLOCKED,M3,R153
+M081,info,cex_perp,,family:F1,default:core venue,,BLOCKED,F1,R226
+M082,info,cex_perp,,family:F1,default:core venue,,BLOCKED,F1,
+M083,info,cex_perp,,family:L2,default:core venue,,BLOCKED,L2,
+M084,info,cex_perp,,family:F1,default:core venue,,TESTED,F1,R185 R534
+M085,info,cex_perp,,family:F1,default:core venue,,TESTED,F1,R291
+M086,info,cex_perp,,family:F1,default:core venue,,BLOCKED,F1,
+M087,info,cex_perp,,family:L2,default:core venue,,BLOCKED,L2,R193
+M088,info,cex_perp,,family:L2,default:core venue,,BLOCKED,L2,R213
+M089,behaviour,cex_perp,,family:F2,keyword:MEXC,,BLOCKED,F2,
+M090,design,cex_perp,,family:E1,keyword:MEXC,,BLOCKED,E1,R190 R191
+M091,info,cex_perp,,family:L3,default:core venue,,BLOCKED,L3,
+M092,info,cex_perp,,family:L3,default:core venue,,BLOCKED,L3,
+M093,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R282
+M094,info,tradfi,,family:L3,keyword:equit,,BLOCKED,L3,
+M095,info,tradfi,,family:L3,keyword:Equit,,BLOCKED,L3,
+M096,info,cex_perp,,family:E6,default:core venue,,BLOCKED,E6,
+M097,info,cex_perp,,family:L3,default:core venue,,BLOCKED,L3,
+M098,info,cex_perp,,family:L3,default:core venue,,BLOCKED,L3,
+M099,insurance,options,cex_perp,family:P5,keyword:IV,,QUEUED,P5,R209
+M100,behaviour,cex_perp,,family:F2,default:core venue,,BLOCKED,F2,
+M101,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M102,none,dated,,family:M3,keyword:dated,,BLOCKED,M3,
+M103,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M104,none,cex_perp,,family:M3,keyword:perp,,BLOCKED,M3,
+M105,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M106,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M107,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M108,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,R184
+M109,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M110,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R185
+M111,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R185
+M112,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R185
+M113,behaviour,cex_perp,,family:B3,default:core venue,,TESTED,B3,R185
+M114,behaviour,dated,tradfi,family:B3,keyword:expir,,TESTED,B3,R185
+M115,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R185
+M116,info,cex_perp,,family:F1,keyword:funding,,TESTED,F1,R185
+M117,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R185
+M118,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R185
+M119,info,cex_perp,,family:F1,default:core venue,,TESTED,F1,R185
+M120,none,cex_perp,,family:M3,default:core venue,,TESTED,M3,R185
+M121,none,cex_perp,,family:M3,default:core venue,,TESTED,M3,R185 R192
+M122,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R192
+M123,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R195
+M124,none,cex_perp,,family:M3,default:core venue,,TESTED,M3,R201 R204
+M125,none,cex_perp,,family:M3,default:core venue,,TESTED,M3,R186 R187
+M126,info,cex_perp,,family:F1,default:core venue,,TESTED,F1,R196 R197 R198 R200 R214 R215 R218 R221 R448 R458
+M127,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R197 R198 R216 R221 R448 R458
+M128,segment,cex_perp,,family:R2,keyword:perp,,TESTED,R2,R216
+M129,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R211 R212
+M130,none,cex_perp,,family:M2,default:core venue,,TESTED,M2,R217
+M131,none,cex_perp,,family:M2,default:core venue,,TESTED,M2,R217 R225
+M132,none,cex_perp,,family:M2,default:core venue,,TESTED,M2,R217
+M133,none,cex_perp,,family:M2,default:core venue,,TESTED,M2,R208
+M134,financing,cex_spot,cex_perp,family:P2,keyword:spot,,TESTED,P2,R190 R191 R220 R324 R325 R326
+M135,design,cex_perp,,family:E1,keyword:Funding,,TESTED,E1,R223
+M136,insurance,cex_perp,,family:P5,keyword:funding,,TESTED,P5,R207
+M137,info,cex_perp,,family:L3,default:core venue,,TESTED,L3,R210
+M138,insurance,options,,family:P5,keyword:DVOL,,TESTED,P5,R209
+M139,classic,cex_perp,,family:B2,default:core venue,,TESTED,B2,R203
+M140,forced,cex_perp,,family:E2,keyword:Liquidat,,TESTED,E2,R206
+M141,behaviour,cex_perp,,family:F2,keyword:Gate,,TESTED,F2,R205
+M142,info,cex_perp,,family:L1,default:core venue,,TESTED,L1,R219
+M143,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R222
+M144,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R222
+M145,behaviour,cex_perp,,family:P3,keyword:funding,,TESTED,P3,R222
+M146,classic,cex_perp,,family:B2,default:core venue,,TESTED,B2,R222
+M147,classic,cex_spot,cex_perp,family:B2,keyword:spot,,TESTED,B2,R230
+M148,classic,cex_spot,,family:B2,keyword:spot,,TESTED,B2,R229
+M149,none,cex_spot,,family:M1,keyword:spot,,TESTED,M1,R231
+M150,none,cex_spot,,family:M2,keyword:spot,,TESTED,M2,R232
+M151,none,cex_perp,,family:M3,default:core venue,,TESTED,M3,R228
+M152,info,cex_perp,,family:F1,keyword:MEXC,,TESTED,F1,R226
+M153,insurance,vault,,keyword:HLP,keyword:HLP,,TESTED,P4,R193 R194
+M154,none,cex_perp,,family:M1,default:core venue,,TESTED,M1,R213
+M155,forced,cex_perp,,family:E4,keyword:perp,,TESTED,E4,R188 R189
+M156,forced,cex_perp,,family:E3,default:core venue,,PARTIAL,E3,R181 R265
+M157,behaviour,cex_perp,,family:B4,keyword:perp,,TESTED,B4,R182
+M158,none,cex_perp,,family:M3,keyword:gate,,TESTED,M3,R233
+M159,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M160,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M161,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M162,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M163,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M164,incentive,cex_perp,,keyword:promo,keyword:Bitget,,N/A,X0,
+M165,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M166,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M167,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M168,none,cex_perp,,family:X0,keyword:MEXC,,N/A,X0,
+M169,none,cex_perp,,family:X0,default:core venue,,N/A,X0,
+M170,behaviour,dated,cex_perp,family:P3,keyword:Dated,,TESTED,P3,R301
+M171,behaviour,cex_perp,,family:P3,keyword:Funding,,TESTED,P3,R238
+M172,design,cex_perp,,family:E1,keyword:funding,,UNTESTED,E1,
+M173,segment,cex_perp,,family:R1,keyword:MEXC,,BLOCKED,R1,
+M174,forced,options,cex_perp,family:F3,keyword:IV,,TESTED,F3,R307
+M175,forced,options,dated,family:E5,keyword:gamma exposure,,QUEUED,E5,
+M176,forced,cex_perp,,family:E2,keyword:Liquidat,,TESTED,E2,R252
+M177,insurance,cex_perp,,keyword:Insurance fund,keyword:MEXC,,BLOCKED,E2,
+M178,behaviour,cex_perp,,family:B1,default:core venue,,PARTIAL,B1,R238
+M179,info,cex_perp,,family:F1,default:core venue,,QUEUED,F1,
+M180,classic,options,,family:P6,keyword:skew,,PARTIAL,P6,R238
+M181,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R245
+M182,classic,cex_perp,,family:B2,default:core venue,,TESTED,B2,R238
+M183,liquidity,cex_perp,,family:R3,default:core venue,,UNTESTED,R3,
+M184,classic,cex_perp,,family:B2,keyword:perp,,TESTED,B2,R242
+M185,none,cex_perp,,family:M2,default:core venue,,PARTIAL,M2,R320 R321
+M186,info,cex_perp,,family:L1,default:core venue,,UNTESTED,L1,
+M187,segment,cex_perp,,family:R1,keyword:MEXC,,BLOCKED,R1,
+M188,segment,rwa,cex_perp,family:R2,keyword:NVDA,,PARTIAL,R2,R432 R459
+M189,info,cex_perp,,family:L3,default:core venue,,UNTESTED,L3,
+M190,forced,cex_perp,,family:E4,keyword:Binance,,BLOCKED,E4,
+M191,info,dex_perp,,family:E6,keyword:drift,,TESTED,E6,R242
+M192,info,stable,,family:L3,keyword:Stablecoin,,BLOCKED,L3,
+M193,classic,tradfi,,family:P6,keyword:forex,,PARTIAL,P6,R239
+M194,classic,rwa,tradfi,family:B2,keyword:commodit,,TESTED,B2,R237
+M195,behaviour,tradfi,,family:B3,keyword:NASDAQ,,TESTED,B3,R235
+M196,behaviour,cex_perp,,family:B3,keyword:futures,,TESTED,B3,R235
+M197,insurance,tradfi,,family:P5,keyword:VIX,,TESTED,P5,R239 R241
+M198,info,cex_perp,,family:L1,default:core venue,,TESTED,L1,R244
+M199,none,cex_perp,,family:M4,keyword:futures,,UNTESTED,M4,
+M200,behaviour,cex_perp,,family:B4,default:core venue,,PARTIAL,B4,R243 R247
+M201,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R251
+M202,behaviour,cex_perp,,family:B4,default:core venue,,PARTIAL,B4,R243 R247
+M203,behaviour,cex_perp,,family:B1,default:core venue,,PARTIAL,B1,R243 R247 R248
+M204,behaviour,cex_perp,,family:B4,default:core venue,,TESTED,B4,R263
+M205,behaviour,cex_perp,,family:B4,default:core venue,,UNTESTED,B4,
+M206,behaviour,cex_perp,,family:B3,keyword:MEXC,,PARTIAL,B3,R372
+M207,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R263 R290
+M208,behaviour,cex_perp,,family:B4,default:core venue,,UNTESTED,B4,
+M209,none,cex_perp,,family:M2,keyword:liquidat,,UNTESTED,M2,
+M210,behaviour,tradfi,,family:B4,keyword:FX,,PARTIAL,B4,R243 R247
+M211,none,cex_perp,,family:M4,default:core venue,,PARTIAL,M4,
+M212,classic,cex_perp,,family:B2,default:core venue,,BLOCKED,B2,
+M213,behaviour,cex_perp,,family:B3,default:core venue,,BLOCKED,B3,
+M214,insurance,tradfi,,keyword:short vol,keyword:VIX,,TESTED,P5,R241
+M215,insurance,tradfi,,family:P5,keyword:VIX,,TESTED,P5,R239
+M216,classic,tradfi,,family:B2,keyword:FX,,TESTED,B2,R239
+M217,classic,tradfi,,family:P6,keyword:FX,,BLOCKED,P6,
+M218,behaviour,tradfi,,family:B1,keyword:VIX,,TESTED,B1,R239
+M219,behaviour,tradfi,,family:B3,keyword:FX,,PARTIAL,B3,R239 R256
+M220,behaviour,tradfi,,family:F2,keyword:FX,,BLOCKED,F2,
+M221,forced,cex_perp,,family:E5,default:core venue,,BLOCKED,E5,
+M222,none,options,dex_perp,family:X0,keyword:0DTE,,N/A,X0,
+M223,behaviour,cex_perp,,family:F2,default:core venue,,TESTED,F2,R240
+M224,insurance,tradfi,,family:P5,keyword:VIX,,TESTED,P5,R241
+M225,classic,cex_perp,,family:P6,keyword:funding,,UNTESTED,P6,
+M226,insurance,tradfi,,family:P5,keyword:VIX,,TESTED,P5,R241
+M227,none,cex_perp,,family:M1,keyword:MEXC,,BLOCKED,M1,
+M228,none,cex_perp,,family:M2,default:core venue,,PARTIAL,M2,R263
+M229,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M230,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R249
+M231,behaviour,tradfi,,family:B1,keyword:forex,,TESTED,B1,R248
+M232,behaviour,cex_perp,,family:B1,default:core venue,,UNTESTED,B1,
+M233,forced,cex_perp,,family:E2,keyword:perp,,TESTED,E2,R255
+M260,forced,cex_perp,,family:E4,keyword:Binance,,PARTIAL,E4,R269
+M261,design,cex_perp,,family:E1,keyword:funding,,TESTED,E1,R274
+M262,behaviour,dex_perp,cex_perp,family:P3,keyword:Hyperliquid,,TESTED,P3,R276
+M263,behaviour,cex_perp,,family:P3,keyword:Binance,,TESTED,P3,R302
+M264,info,options,cex_perp,family:F1,keyword:skew,,QUEUED,F1,
+M265,none,dex_perp,cex_perp,family:M2,keyword:Hyperliquid,,TESTED,M2,R280
+M266,none,cex_perp,,family:M2,default:core venue,,TESTED,M2,R281
+M267,design,dex_perp,cex_perp,family:E1,keyword:dYdX,,PARTIAL,E1,R353 R354 R355 R356 R362 R363 R364 R387
+M268,segment,cex_perp,,keyword:kimchi,keyword:Binance,,TESTED,L3,R282
+M269,design,cex_perp,,keyword:mark price,default:core venue,,TESTED,P6,R282
+M270,classic,cex_perp,,family:P6,default:core venue,,PARTIAL,P6,R282
+M271,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R282
+M272,behaviour,cex_perp,,family:F2,keyword:Open interest,,TESTED,F2,R282
+M273,classic,cex_perp,,family:P6,keyword:Binance,,TESTED,P6,R282
+M274,behaviour,cex_perp,,family:P3,keyword:Binance,,TESTED,P3,R276 R282
+M275,classic,cex_perp,,family:P6,default:core venue,,PARTIAL,P6,R282
+M276,classic,cex_perp,,family:P6,default:core venue,,TESTED,P6,R298
+M277,classic,etp,,family:B2,keyword:ETFs,,TESTED,B2,R284
+M278,insurance,tradfi,cex_perp,family:P5,keyword:VIX,,TESTED,P5,R283
+M279,info,etp,cex_perp,family:E6,keyword:ETF,,BLOCKED,E6,
+M280,forced,cex_perp,,family:E4,keyword:OKX,,BLOCKED,E4,
+M281,none,cex_perp,,family:M3,default:core venue,,QUEUED,M3,R285
+M285,insurance,vault,dex_perp,keyword:HLP,keyword:vault,,N/A,P4,
+M286,forced,cex_perp,,family:E2,keyword:liquidat,,TESTED,E2,R303
+M287,none,cex_perp,,family:M3,keyword:funding,,UNTESTED,M3,
+M288,segment,dex_spot,cex_perp,family:R1,keyword:AMM,,QUEUED,R1,
+M289,forced,options,dated,family:E5,keyword:IV,,QUEUED,E5,
+M290,info,cex_perp,,family:E6,keyword:perp,,PARTIAL,E6,R750
+M291,info,cex_perp,,family:L3,default:core venue,,BLOCKED,L3,
+M292,incentive,dex_perp,cex_perp,keyword:rebate,keyword:Hyperliquid,,UNTESTED,M1,
+M293,info,cex_spot,cex_perp,family:L1,keyword:spot,,UNTESTED,L1,
+M294,forced,dex_perp,cex_perp,family:E4,keyword:drift,,UNTESTED,E4,
+M295,behaviour,cex_perp,,family:P3,keyword:Funding,,TESTED,P3,R297
+M296,info,launch,dex_perp,family:L1,keyword:Pre-market,,UNTESTED,L1,
+M297,forced,launch,cex_perp,family:E3,keyword:airdrop,,UNTESTED,E3,
+M298,liquidity,cex_perp,,family:R3,keyword:perp,,TESTED,R3,R287
+M299,none,cex_perp,,family:M3,default:core venue,,UNTESTED,M3,
+M300,forced,options,cex_perp,family:F3,keyword:Dealer gamma,,QUEUED,F3,
+M301,behaviour,cex_perp,,family:B3,keyword:perp,,TESTED,B3,R289
+M302,behaviour,cex_perp,,family:B1,keyword:perp,,TESTED,B1,R303
+M303,forced,dated,cex_perp,family:E5,keyword:expir,,TESTED,E5,R289 R296
+M304,forced,etp,tradfi,family:E5,keyword:ETF,,TESTED,E5,R651
+M305,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R290
+M306,info,cex_perp,,family:F1,default:core venue,,TESTED,F1,R349
+M307,behaviour,cex_perp,,family:B1,keyword:MEXC,,QUEUED,B1,
+M308,insurance,options,,keyword:short gamma,keyword:Dealer,,TESTED,F3,R292
+M309,forced,dated,,family:F3,keyword:expir,,TESTED,F3,R296
+M310,forced,options,dex_perp,family:F3,keyword:Vanna,,QUEUED,F3,
+M311,forced,options,cex_perp,family:F3,keyword:option flow,,TESTED,F3,R295
+M312,none,cex_perp,,family:M3,default:core venue,,BLOCKED,M3,
+M313,forced,options,dex_perp,family:F3,keyword:option premium,,TESTED,F3,R295
+M314,none,cex_perp,,family:M3,keyword:gate,,TESTED,M3,R293
+M315,behaviour,cex_perp,,family:B3,keyword:perp,,QUEUED,B3,
+M316,insurance,options,cex_perp,keyword:short gamma,keyword:short gamma,,QUEUED,F3,
+M317,forced,options,dated,family:F3,keyword:dealer,,TESTED,F3,R296
+M318,classic,cex_perp,,family:B2,keyword:perp,,TESTED,B2,R300 R371 R457
+M319,classic,cex_perp,,family:B2,keyword:perp,,QUEUED,B2,
+M320,behaviour,vault,cex_perp,family:B1,keyword:vault,,QUEUED,B1,
+M321,segment,rwa,tradfi,family:R2,keyword:NATGAS,,PARTIAL,R2,R432 R459
+M322,liquidity,dex_perp,cex_perp,family:P4,keyword:drift,,QUEUED,P4,
+M323,behaviour,tradfi,cex_perp,family:B1,keyword:FX,,TESTED,B1,R306
+M324,insurance,cex_perp,,keyword:short vol,default:core venue,,TESTED,X0,
+M325,liquidity,cex_perp,,family:P4,keyword:open interest,,TESTED,P4,R308
+M284,insurance,options,,family:P5,keyword:option chain,,BLOCKED,P5,
+M235,forced,options,,family:F3,keyword:GEX,,BLOCKED,F3,
+M236,insurance,options,tradfi,keyword:straddle,keyword:straddle,,BLOCKED,P5,
+M237,forced,options,,family:F3,keyword:0DTE,,BLOCKED,F3,
+M238,info,cex_perp,,family:F1,default:core venue,,BLOCKED,F1,
+M239,segment,cex_perp,,family:R1,default:core venue,,BLOCKED,R1,R319
+M240,liquidity,cex_perp,,family:P4,default:core venue,,BLOCKED,P4,R319
+M241,financing,cex_perp,,family:P1,keyword:perp,,BLOCKED,P1,R319
+M242,liquidity,dex_spot,,family:P4,keyword:AMM,,BLOCKED,P4,
+M243,liquidity,dex_spot,cex_spot,family:P4,keyword:DEX spot,,BLOCKED,P4,
+M244,financing,dated,cex_spot,family:P2,keyword:Dated,,PARTIAL,P2,R327 R328 R335 R407
+M245,behaviour,cex_perp,,family:B4,keyword:perp,,BLOCKED,B4,R319
+M246,classic,cex_perp,,family:B2,default:core venue,,BLOCKED,B2,
+M247,segment,cex_spot,,family:R1,keyword:spot,,BLOCKED,R1,
+M248,segment,options,cex_spot,family:R1,keyword:put,,BLOCKED,R1,
+M249,insurance,options,,keyword:straddle,keyword:straddle,,BLOCKED,P5,
+M250,classic,cex_spot,cex_perp,family:B2,keyword:spot,,BLOCKED,B2,
+M251,behaviour,dated,cex_perp,family:P3,keyword:dated,,BLOCKED,P3,
+M400,forced,cex_perp,,family:E4,keyword:MEXC,,BLOCKED,E4,
+M401,none,cex_perp,,family:M1,keyword:MEXC,,BLOCKED,M1,
+M282,forced,cex_perp,,family:E4,keyword:MEXC,,BLOCKED,E4,
+M283,classic,cex_perp,,family:B2,default:core venue,,BLOCKED,B2,
+M402,segment,tradfi,cex_perp,family:R1,keyword:SPY,,BLOCKED,R1,
+M403,none,dex_perp,cex_spot,family:M2,keyword:Lighter,,TESTED,M2,R309
+M404,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M405,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M406,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M407,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M408,behaviour,cex_perp,,family:B1,default:core venue,,BLOCKED,B1,
+M409,financing,dex_perp,cex_perp,family:P1,keyword:Lighter,,PARTIAL,P1,R310 R311 R312 R313 R314 R315 R316 R317 R318 R319 R322
+M410,financing,cex_perp,,family:P1,default:core venue,,PARTIAL,P1,R323
+M411,liquidity,cex_perp,,family:R3,keyword:liquidat,,BLOCKED,R3,
+M412,behaviour,cex_perp,,family:B1,keyword:MEXC,,PARTIAL,B1,R330 R333 R336 R337
+M425,info,dex_perp,cex_perp,family:L2,keyword:Lighter,,TESTED,L2,R347 R348
+M426,behaviour,dex_perp,,family:B1,keyword:Lighter,,PARTIAL,B1,R349 R351
+M427,liquidity,dex_perp,cex_perp,family:P4,keyword:Hyperliquid,,BLOCKED,P4,R367
+M428,liquidity,dex_perp,,family:P4,keyword:Hyperliquid,,BLOCKED,P4,
+M429,info,dex_perp,,family:F4,keyword:Hyperliquid,,UNTESTED,F4,
+M430,info,cex_perp,,family:L2,keyword:Binance,,TESTED,L2,R431
+M431,info,cex_perp,,family:L2,keyword:Binance,,TESTED,L2,R431
+M432,info,cex_perp,,family:L2,keyword:Binance,,UNTESTED,L2,
+M433,liquidity,cex_perp,,family:P4,default:core venue,,BLOCKED,P4,
+M434,segment,tradfi,cex_spot,family:R1,keyword:FX,,UNTESTED,R1,
+M435,forced,cex_perp,,family:E2,keyword:liquidat,,TESTED,E2,R650 R652
+M436,info,cex_spot,cex_perp,family:L2,keyword:spot,,UNTESTED,L2,
+M437,info,cex_perp,,family:L2,keyword:Kraken,,UNTESTED,L2,
+M438,info,tradfi,cex_perp,family:L2,keyword:fx,,UNTESTED,L2,
+M439,segment,stable,cex_perp,keyword:EEA,keyword:stablecoin,,UNTESTED,M1,
+M440,forced,options,dated,family:E5,keyword:option expiry,,UNTESTED,E5,
+M441,info,rwa,dex_perp,family:L2,keyword:commodit,,PARTIAL,L2,R433
+M442,none,tradfi,dex_perp,family:X0,keyword:CME,,N/A,X0,
+M443,segment,rwa,tradfi,"keyword:Hyperliquid XYZ, Kraken",keyword:XYZ,,PARTIAL,R2,R369 R370 R434
+M444,info,rwa,tradfi,family:E6,keyword:natural gas,,PARTIAL,E6,R368 R369 R370
+M445,info,tradfi,,family:E6,keyword:stocks,,BLOCKED,E6,
+M446,forced,options,tradfi,family:F3,keyword:0DTE,,BLOCKED,F3,
+M447,segment,rwa,tradfi,family:R2,keyword:commodit,,UNTESTED,R2,
+M448,classic,tradfi,cex_perp,family:B2,keyword:CME,,BLOCKED,B2,
+M449,segment,rwa,dex_perp,"keyword:Hyperliquid xyz, Lighter",keyword:tokenised,,UNTESTED,P1,
+M450,info,tradfi,dex_perp,family:E6,keyword:CME,,BLOCKED,E6,
+M451,classic,options,tradfi,family:B2,keyword:dealer gamma,,BLOCKED,B2,
+M452,none,cex_perp,,family:M4,keyword:Futures,,BLOCKED,M4,
+M453,info,tradfi,,family:E6,keyword:CME,,PARTIAL,E6,
+M454,info,rwa,tradfi,family:L1,keyword:NATGAS,,UNTESTED,L1,
+M234,none,cex_spot,cex_perp,family:M3,keyword:spot,,TESTED,M3,R257
+M455,none,cex_spot,cex_perp,family:M2,keyword:spot,,PARTIAL,M2,R382
+M456,none,options,dated,family:M3,keyword:DVOL,,PARTIAL,M3,R385
+M457,behaviour,cex_perp,,family:B1,default:core venue,,TESTED,B1,R380
+M458,design,cex_perp,,family:E1,keyword:funding,,UNTESTED,E1,
+M459,none,cex_perp,,family:X0,default:core venue,,UNTESTED,X0,
+M460,design,dex_perp,cex_perp,family:E1,keyword:Lighter,,TESTED,E1,R387
+M461,design,cex_perp,,family:E1,keyword:Binance,,TESTED,E1,R388
+M462,forced,rwa,dex_perp,family:E5,keyword:Commodit,,BLOCKED,E5,R389
+M463,forced,rwa,tradfi,family:E5,keyword:equity perp,,BLOCKED,E5,
+M464,behaviour,cex_perp,,family:B3,keyword:Binance,,UNTESTED,B3,
+M465,forced,cex_perp,,family:E4,keyword:perp,,UNTESTED,E4,
+M466,insurance,vault,dex_perp,keyword:HLP,keyword:vault,,BLOCKED,F4,
+M467,info,tradfi,dex_perp,family:F4,keyword:equit,,BLOCKED,F4,
+M468,financing,dex_perp,cex_perp,family:P1,keyword:dydx,,TESTED,P1,R437 R438
+M469,financing,dex_perp,cex_perp,family:P1,keyword:dYdX,,QUEUED,P1,
+M470,financing,cex_perp,,family:P1,default:core venue,,PARTIAL,P1,R437 R438
+M471,design,dex_perp,,family:E1,keyword:Lighter,,QUEUED,E1,
+M472,forced,dex_perp,,family:E5,keyword:Lighter,,QUEUED,E5,
+M473,none,cex_perp,,family:X0,default:core venue,,QUEUED,X0,
+M474,liquidity,rwa,options,family:P4,keyword:commodit,,PARTIAL,P4,R426 R427 R428
+M475,incentive,cex_perp,,keyword:incentives,default:core venue,,PARTIAL,V1,
+M476,forced,cex_perp,,keyword:liquidat,keyword:liquidat,,UNTESTED,,
+M477,insurance,options,,keyword:variance risk premium,keyword:variance risk,,PARTIAL,,R408 R409 R410 R411
+M478,financing,lending,cex_perp,keyword:borrow,keyword:lending,,TESTED,,R483
+M479,none,cex_perp,,keyword:monitor,default:core venue,,UNTESTED,,
+M480,financing,cex_perp,,keyword:Funding,keyword:Funding,,PARTIAL,,R412 R413
+M481,protocol,lst,stable,keyword:staking,keyword:staking,,TESTED,,R483
+M482,none,cex_perp,,fallback,default:core venue,,TESTED,,R414
+M483,none,cex_perp,,keyword:stop,default:core venue,,PARTIAL,,R415
+M484,segment,dated,cex_spot,keyword:EEA,keyword:expir,,TESTED,,R430
+M485,forced,dex_perp,cex_perp,keyword:liquidat,keyword:Lighter,,PARTIAL,,R417
+M486,none,options,tradfi,fallback,keyword:dealer gamma,,PARTIAL,,R416
+M487,segment,cex_spot,cex_perp,keyword:EEA,keyword:spot,,TESTED,,R418
+M488,financing,cex_perp,,keyword:funding,keyword:perp,,PARTIAL,,R424
+M489,none,stable,dex_spot,keyword:execution,keyword:stablecoin,,BLOCKED,,R425
+M490,segment,cex_spot,cex_perp,keyword:EEA,keyword:spot,,PARTIAL,,R441
+M491,segment,etp,cex_perp,keyword:EEA,keyword:ETP,,BLOCKED,,
+M492,none,rwa,tradfi,keyword:costs,keyword:stock perp,,TESTED,,R435
+M493,segment,rwa,tradfi,keyword:EEA,keyword:stock perp,,TESTED,,R436
+M494,info,cex_perp,,keyword:announce,keyword:perp,,BLOCKED,,
+M495,liquidity,cex_perp,,keyword:maker,keyword:futures,,BLOCKED,,
+M496,incentive,cex_perp,,keyword:rebate,default:core venue,,BLOCKED,,
+M497,financing,dex_perp,cex_perp,keyword:carry,keyword:hyperliquid,,TESTED,,R437 R438
+M498,financing,dex_perp,cex_perp,keyword:carry,keyword:Hyperliquid,,TESTED,,R439 R440
+M499,forced,cex_perp,,keyword:Squeeze,keyword:MEXC,,QUEUED,,
+M500,none,options,cex_perp,keyword:costs,keyword:SKEW,,QUEUED,,
+M501,segment,tradfi,cex_perp,keyword:EEA,keyword:Stock,,TESTED,,R442
+M502,financing,dex_perp,cex_perp,keyword:funding,keyword:Hyperliquid,,PARTIAL,,R443
+M503,financing,bridge,dex_perp,keyword:Cash-and-carry,keyword:bridge,,TESTED,,R444
+M504,financing,dex_perp,cex_spot,keyword:cash-and-carry,keyword:Hyperliquid,,PARTIAL,,R445
+M505,insurance,vault,dex_perp,keyword:liquidity vault,keyword:vault,,PARTIAL,,R446
+M506,insurance,vault,lst,keyword:LLP,keyword:LLP,,PARTIAL,,R447
+M507,none,vault,dex_perp,fallback,keyword:vault,,TESTED,,R450 R452
+M508,none,stable,,fallback,keyword:stablecoin,,BLOCKED,,
+M509,insurance,vault,dex_perp,keyword:JLP,keyword:JLP,,PARTIAL,,R449
+M510,insurance,vault,rwa,keyword:HLP,keyword:HLP,,QUEUED,,R454
+M511,insurance,vault,rwa,keyword:LLP,keyword:LLP,,QUEUED,,R455
+M512,none,dex_perp,cex_perp,fallback,keyword:Hyperliquid,,TESTED,,R460
+M513,financing,rwa,tradfi,keyword:funding,keyword:stock perp,,TESTED,,R461
+M514,none,etp,cex_spot,fallback,keyword:ETF,,BLOCKED,,
+M515,behaviour,rwa,tradfi,keyword:weekend,keyword:trade.xyz,,PARTIAL,,R462
+M516,info,rwa,tradfi,keyword:announce,keyword:stock perp,,QUEUED,,
+M517,none,dex_perp,,keyword:costs,keyword:Hyperliquid,,BLOCKED,,
+M518,incentive,dex_perp,cex_perp,keyword:emissions,keyword:Hyperliquid,,BLOCKED,,
+M519,info,rwa,tradfi,keyword:announce,keyword:stock perp,,BLOCKED,,
+M520,behaviour,rwa,tradfi,keyword:weekend,keyword:trade.xyz,,TESTED,,R464
+M521,behaviour,rwa,tradfi,keyword:weekend,keyword:stock perp,,TESTED,,R471
+M522,forced,etp,rwa,keyword:Month-end,keyword:ETF,,TESTED,,R472
+M523,forced,etp,rwa,keyword:rebalanc,keyword:ETF,,TESTED,,R528
+M524,behaviour,rwa,tradfi,keyword:weekend,keyword:trade.xyz,,TESTED,,R466
+M525,behaviour,rwa,tradfi,keyword:weekend,keyword:stock perp,,UNTESTED,,
+M526,behaviour,rwa,tradfi,keyword:session,keyword:stock perp,,TESTED,,R468 R469
+M527,financing,rwa,tradfi,keyword:funding,keyword:stock perp,,TESTED,,R470
+M528,none,rwa,tradfi,fallback,keyword:xyz,,TESTED,,R473
+M529,financing,etp,rwa,keyword:carry,keyword:ETF,,UNTESTED,,R474
+M530,financing,rwa,tradfi,keyword:funding,keyword:stock perp,,PARTIAL,,R475 R476 R479
+M531,financing,etp,rwa,keyword:funding,keyword:ETF,,PARTIAL,,R477 R479
+M532,financing,rwa,cex_perp,keyword:funding,keyword:xyz,,PARTIAL,,R478 R480 R481
+M533,design,rwa,dex_perp,keyword:oracle,keyword:commodit,,PARTIAL,,R482
+M534,financing,dex_perp,,keyword:carry,keyword:Hyperliquid,,TESTED,,R487
+M535,forced,stable,dex_perp,keyword:redemption,keyword:USDe,,TESTED,,R488
+M536,insurance,vault,dex_perp,keyword:LLP,keyword:LLP,,TESTED,,R484
+M537,forced,dex_perp,cex_spot,keyword:buyback,keyword:Lighter,,TESTED,,R486
+M538,forced,cex_perp,,keyword:unlock,keyword:perp,,TESTED,,R485
+M546,liquidity,cex_perp,,keyword:maker,keyword:Gate,,TESTED,,R497 R498
+M547,financing,dex_perp,cex_perp,keyword:carry,keyword:hyperliquid,,TESTED,,R499 R500
+M548,segment,dated,tradfi,keyword:regulated,keyword:Dated,,TESTED,,R501 R502
+M549,forced,rwa,tradfi,keyword:rebalanc,keyword:Commodit,,TESTED,,R503 R504 R505
+M550,financing,tradfi,cex_perp,keyword:funding,keyword:CME,,QUEUED,,
+M551,forced,rwa,tradfi,keyword:rebalanc,keyword:commodit,,TESTED,,R506
+M552,financing,cex_perp,,keyword:funding,keyword:funding,,TESTED,,R507 R524 R525 R526 R535
+M553,segment,cex_perp,dex_perp,override,override,CARRY_KHL: SIZING R871 puts the gain in Kraken's level (+7.51) not HL's design (+0.14),TESTED,,R508 R509 R510
+M554,segment,dex_perp,cex_perp,keyword:Kraken's thin coins that,keyword:Aster,,TESTED,,R508 R511 R512
+M555,liquidity,cex_perp,,keyword:Passive,keyword:perp,,TESTED,,R509 R512 R513 R514
+M556,segment,cex_perp,,override,override,CARRY_KHL on two EEA-regulated venues: a segmentation test by construction,TESTED,,R508 R515
+M557,forced,dex_perp,cex_perp,override,override,R516 listing phase: the young contract's one-sided flow before arbitrage capital arrives,TESTED,,R516
+M558,forced,dex_perp,cex_perp,keyword:Listing,keyword:HIP-3,,TESTED,,R517
+M559,design,dex_perp,cex_perp,keyword:Funding-design,keyword:HIP-3,,TESTED,,R275 R518
+M560,design,dex_perp,cex_perp,keyword:Funding-design,keyword:Hyperliquid,,TESTED,,R275 R519 R520 R521
+M561,liquidity,dex_perp,cex_perp,keyword:market mak,keyword:Hyperliquid,,TESTED,,R522
+M562,forced,rwa,dated,keyword:index roll,keyword:commodit,,TESTED,,R529
+M563,behaviour,rwa,tradfi,keyword:weekend,keyword:stock perp,,QUEUED,,R530
+M564,design,cex_perp,,keyword:floorless,keyword:funding,,TESTED,,R531
+M565,forced,etp,cex_perp,keyword:rebalanc,keyword:ETF,,TESTED,,R532
+M566,design,cex_perp,,keyword:floorless,keyword:funding,,TESTED,,R533
+M567,none,cex_perp,,fallback,default:core venue,,TESTED,,R534
+M900,financing,cex_perp,,keyword:funding,keyword:perp,,TESTED,,R600
+M901,financing,dated,cex_spot,keyword:cash-and-carry,keyword:dated,,TESTED,,R601
+M902,financing,cex_perp,,keyword:carry,default:core venue,,TESTED,,R602
+M950,forced,cex_perp,,keyword:liquidat,keyword:liquidat,,TESTED,,R650
+M951,forced,etp,cex_spot,keyword:fixing,keyword:ETF,,TESTED,,R651
+M952,forced,cex_perp,,keyword:liquidat,keyword:liquidat,,TESTED,,R652
+M1000,info,cex_perp,,keyword:latency,keyword:Binance,,QUEUED,,R700
+M1001,info,cex_perp,,keyword:latency,keyword:Binance,,TESTED,,R701
+M1002,info,dex_perp,cex_perp,keyword:latency,keyword:Lighter,,QUEUED,,R702
+M1050,info,cex_perp,,keyword:release,keyword:Binance,,TESTED,,R750 R753 R754
+M1051,insurance,options,dated,keyword:straddle,keyword:option premium,,TESTED,,R751
+M1052,financing,lending,vault,keyword:lending,keyword:lending,,TESTED,,R752
+M1053,insurance,options,dated,keyword:straddle,keyword:option premium,,TESTED,,R755
+M1100,classic,cex_spot,cex_perp,override,override,R800 time-series momentum on Bitstamp spot history,TESTED,,R800
+M576,financing,dex_perp,cex_perp,keyword:Carry,keyword:Hyperliquid,,TESTED,,R565
+M577,segment,cex_perp,,keyword:regulated,keyword:perp,,TESTED,,R566
+M578,financing,cex_perp,,keyword:funding,keyword:funding,,TESTED,,R567
+M579,financing,cex_perp,,keyword:Carry,keyword:funding,,TESTED,,R568
+M580,financing,dex_perp,cex_perp,keyword:carry,keyword:aster,,REGISTERED,,R569
+M920,design,dex_perp,cex_perp,keyword:Clamp,keyword:Orderly,,QUEUED,,R620
+M581,forced,dex_perp,cex_perp,override,override,R570 young contracts: same listing-phase cell as R516 (M557),TESTED,,R570
+M582,none,options,tradfi,keyword:cost,keyword:put,,TESTED,,
+M583,none,cex_perp,,keyword:cost,default:core venue,,TESTED,,
+M584,behaviour,cex_perp,,keyword:chart,default:core venue,,TESTED,,
+M585,none,cex_perp,,fallback,default:core venue,,TESTED,,
+M586,classic,cex_perp,,keyword:trend,default:core venue,,TESTED,,
+M587,classic,tradfi,,keyword:trend,keyword:S&P,,TESTED,,
+M588,none,tradfi,,keyword:costs,keyword:Nasdaq,,REGISTERED,,
+M589,none,cex_perp,,keyword:costs,default:core venue,,TESTED,,
+M590,financing,cex_perp,,keyword:funding,keyword:perp,,TESTED,,
+M591,none,cex_perp,,fallback,default:core venue,,TESTED,,
+M592,classic,cex_perp,,keyword:trend,default:core venue,,TESTED,,
+M593,none,cex_perp,,fallback,keyword:Binance,,TESTED,,R575
+M594,none,rwa,tradfi,fallback,keyword:trade.xyz,,TESTED,,
+M595,none,cex_perp,,keyword:costs,keyword:open interest,,TESTED,,
+M596,financing,cex_perp,,keyword:funding,keyword:Binance,,TESTED,,
+M597,incentive,cex_perp,,keyword:bonus,default:core venue,,TESTED,,
+M598,incentive,stable,,keyword:first transfer,keyword:stablecoin,,TESTED,,
+M599,none,cex_perp,,fallback,keyword:gate,,TESTED,,
+M600,none,cex_perp,,fallback,keyword:funding,,TESTED,,
+M601,none,cex_perp,,fallback,default:core venue,,TESTED,,R576
+M602,classic,tradfi,,keyword:trend,keyword:stock,,TESTED,,R577
+M1181,financing,vault,dated,keyword:carry,keyword:vault,,TESTED,,R861
+M1230,segment,dex_perp,cex_perp,keyword:Kraken/HL,keyword:Hyperliquid,,TESTED,,R810
+M1231,design,options,dex_perp,keyword:design gap,keyword:skew,,TESTED,,R810
+M1232,segment,dex_perp,cex_perp,keyword:Kraken/HL,keyword:HL,,TESTED,,
+M1233,insurance,vault,cex_perp,keyword:HLP,keyword:HLP,,TESTED,,R891
+M1234,design,cex_perp,,keyword:design gap,keyword:funding,,UNTESTED,,R810
+M1235,none,dex_perp,cex_perp,keyword:cost,keyword:perp DEX,,UNTESTED,,
+M1236,info,cex_perp,,keyword:latency,keyword:binance,,UNTESTED,,
+M1237,financing,lending,options,keyword:funding,keyword:Aave,,UNTESTED,,R810
+M1238,financing,cex_perp,,keyword:carry,keyword:funding,,TESTED,,R810
+M1239,financing,cex_perp,,keyword:carry,keyword:funding,,TESTED,,R630
+M1240,segment,dex_perp,cex_perp,keyword:Kraken/HL,keyword:HL,,TESTED,,
+M1200,financing,cex_perp,,keyword:carry,keyword:funding,,TESTED,,R630
+M1201,financing,cex_perp,,keyword:funding,keyword:funding,,UNTESTED,,
+M1202,classic,cex_perp,,keyword:factor,default:core venue,,UNTESTED,,
+M1203,financing,cex_perp,,keyword:carry,keyword:funding,,TESTED,,
+M1204,financing,cex_perp,,keyword:carry,default:core venue,,PARTIAL,,R630
+M1205,none,cex_perp,,keyword:combination,default:core venue,,UNTESTED,,
+M1206,none,cex_perp,,fallback,default:core venue,,UNTESTED,,
+M1207,financing,cex_perp,,keyword:funding,keyword:perp,,UNTESTED,,
+M1208,financing,cex_perp,,keyword:carry,default:core venue,,TESTED,,R630
+M1250,forced,cex_perp,,keyword:liquidat,keyword:liquidat,,TESTED,,R870
+M1251,none,cex_perp,,fallback,default:core venue,,TESTED,,R870
+M1252,forced,cex_perp,,keyword:liquidat,keyword:Kraken,,TESTED,,R870
+M1253,forced,cex_perp,,keyword:liquidat,keyword:Kraken,,TESTED,,R870
+M1254,forced,cex_perp,,keyword:rebalanc,default:core venue,,TESTED,,R870
+M1182,incentive,cex_perp,,keyword:emissions,keyword:perp,,TESTED,,R862
+M1246,none,cex_perp,,fallback,keyword:Kraken,,TESTED,,R880
+M1247,none,cex_perp,,fallback,keyword:Binance,,TESTED,,R880
+M1248,none,cex_perp,,fallback,keyword:Kraken,,TESTED,,R880
+M1249,design,dex_perp,cex_spot,keyword:Oracle,keyword:Hyperliquid,,PARTIAL,,R880
+M930,forced,cex_perp,,keyword:rebalanc,keyword:funding,,TESTED,,R871
+M931,classic,options,cex_spot,keyword:trend,keyword:skew,,TESTED,,R881
+M932,financing,cex_perp,,keyword:carry,default:core venue,,UNTESTED,,
+M933,time,lst,stable,keyword:redemption value,keyword:BNSOL,,UNTESTED,,
+M934,classic,cex_perp,,keyword:trend,default:core venue,,TESTED,,R871
+M935,insurance,options,cex_spot,keyword:straddle,keyword:straddle,,TESTED,,R881
+M936,financing,cex_perp,,keyword:funding,keyword:Binance,,UNTESTED,,
+M937,info,cex_perp,,keyword:Attention,default:core venue,,TESTED,,R863
+M938,financing,cex_perp,,keyword:carry,default:core venue,,TESTED,,R871
+M939,none,cex_perp,,keyword:stop,keyword:Binance,,TESTED,,R881
+M1101,insurance,options,,keyword:straddle,keyword:DVOL,,TESTED,,R881
+M1255,behaviour,cex_perp,,keyword:indicator,default:core venue,,TESTED,,R890
+M1256,none,cex_perp,,fallback,keyword:Binance,,TESTED,,R890
+M1257,forced,cex_perp,,keyword:squeeze,default:core venue,,TESTED,,R890
+M1258,classic,cex_spot,,keyword:trend,keyword:spot,,TESTED,,R890
+M1259,segment,dex_perp,cex_perp,keyword:Kraken-long/HL,keyword:HL,,TESTED,,R890
+M1115,classic,cex_perp,,keyword:trend,keyword:perp,,TESTED,,R863
+M1116,info,cex_perp,,keyword:Attention,default:core venue,,TESTED,,R863
+M1117,info,cex_perp,,keyword:attention,default:core venue,,TESTED,,R863
+M1118,info,cex_perp,,keyword:attention,default:core venue,,TESTED,,R863
+M1102,forced,cex_perp,,keyword:CASCADE,keyword:Kraken,,TESTED,,R871
+M1103,forced,cex_perp,,keyword:liquidat,keyword:Kraken,,TESTED,,R871
+M1110,insurance,vault,cex_perp,keyword:HLP,keyword:vault,,TESTED,,R891
+M1111,insurance,vault,tradfi,keyword:liquidity vault,keyword:vault,,TESTED,,R891
+M1112,none,options,cex_perp,keyword:cost,keyword:Skew,,REGISTERED,,R892
+M1113,liquidity,dex_perp,,keyword:quote,keyword:Hyperliquid,,REGISTERED,,R892
+M1183,liquidity,dex_perp,,keyword:Passive,keyword:Hyperliquid,,REGISTERED,,R882
+M1184,liquidity,dex_perp,,keyword:passive,keyword:Hyperliquid,,REGISTERED,,R892
+M1185,segment,dex_perp,cex_perp,keyword:segmentation,keyword:Hyperliquid,,TESTED,,R883
+M1186,credit,dated,dex_perp,keyword:credit,keyword:dated,,TESTED,,R883
+M1187,segment,dex_perp,cex_perp,keyword:Kraken-HL,keyword:HL,,TESTED,,R883
+M603,classic,cex_perp,,keyword:trend,default:core venue,,TESTED,,
+M604,protocol,lst,tradfi,keyword:stakers,keyword:stakers,,TESTED,,
+M605,none,cex_perp,,keyword:costs,default:core venue,,TESTED,,
+M606,none,cex_perp,,fallback,default:core venue,,TESTED,,R579
+M1190,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R893
+M1191,protocol,lst,dex_perp,keyword:LST,keyword:LST,,TESTED,,R893
+M1192,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R893
+M1193,protocol,lst,cex_perp,keyword:staking,keyword:staking,,TESTED,,R893
+M1194,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R893
+M1195,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R884
+M1196,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R884
+M1197,protocol,lst,dex_perp,keyword:staker,keyword:staker,,TESTED,,R884
+M1198,forced,lst,dex_perp,keyword:liquidat,keyword:weETH,,TESTED,,R884
+M1199,protocol,lst,cex_perp,keyword:LST,keyword:LST,,TESTED,,R884
+M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,UNTESTED,,
+M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,UNTESTED,,
+M1211,design,rwa,tradfi,keyword:oracle,keyword:xyz,,UNTESTED,,
+M1212,financing,cex_perp,,keyword:Carry,keyword:funding,,UNTESTED,,
+M1213,none,lst,,fallback,keyword:ezETH,,UNTESTED,,
+M1214,segment,dex_perp,cex_spot,keyword:Kraken's discount (no sp,keyword:HL,,UNTESTED,,
+M1188,financing,cex_perp,,keyword:funding,keyword:funding,,UNTESTED,,
+M1189,insurance,vault,,keyword:HLP,keyword:vault,,UNTESTED,,
+M1109,financing,stable,cex_perp,keyword:funding,keyword:Ethena,,UNTESTED,,
+M1114,forced,dated,,keyword:expir,keyword:expir,,UNTESTED,,
+M1119,financing,vault,stable,keyword:funding,keyword:vault,,UNTESTED,,

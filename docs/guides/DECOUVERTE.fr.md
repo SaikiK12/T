@@ -1,0 +1,57 @@
+# Découverte : trouver un nouvel edge en six questions
+
+[Accueil](../../README.md) · [Tableau des edges](../reviews/edge_table_20261223.md) · [Carte du projet](CARTE.fr.md)
+
+Une page pour toi. Elle vient du tableau du 2026-12-23 : les 595 idées et les 388 expériences du labo rangées par
+« qui paie » et « où ». Les familles qui ont un payeur nommé (financement, segmentation, règles, staking, temps
+d'attente) réussissent environ 30 % du temps ; celles qui essaient de prédire le prix, environ 12 %. Aucun gain du
+labo ne vient d'une prédiction. Tous viennent de quelqu'un qui paie pour une raison qui ne disparaît pas.
+
+## Les six questions, dans l'ordre
+
+1. **Qui paie ?** Donne-lui un nom : un acheteur à levier, un trader liquidé, un vendeur pressé, un protocole, un
+   couvreur qui a l'obligation de rester couvert. Si tu ne trouves personne, il n'y a pas d'edge : il y a un pari.
+2. **Pourquoi continue-t-il de payer ?** Une obligation, une règle, l'impatience, une loi, un programme de points.
+   « Il se trompe » ne dure pas.
+3. **Quelle règle pousse le prix hors de sa juste valeur ?** Une formule de financement, un plancher, une file de
+   retrait, un délai de déblocage, une heure d'enchère fixe, un prix de référence figé le week-end, une date limite.
+4. **Quel frottement éloigne les concurrents ?** Les vérifications d'identité, la réglementation, l'argent bloqué, le
+   risque de la plateforme, le fait de devoir tenir deux comptes dans deux mondes. Sans frottement, l'écart est déjà
+   refermé.
+5. **Est-ce que tu atteins les deux côtés ?** Toi, résident français, tu as accès aux plateformes réglementées de l'UE
+   (Kraken) et à la finance décentralisée. Les grands fonds européens ne vont presque pas en DeFi, et les habitués de
+   la DeFi évitent les plateformes avec vérification d'identité. Ta place entre les deux est un avantage.
+6. **Où est la prochaine copie de la même case ?** Un nouveau jeton de staking, une nouvelle plateforme, un nouveau
+   contrat, une nouvelle saison de points, une nouvelle règle. Le même payeur réapparaît ailleurs.
+
+Puis deux vérifications du labo : **l'idée est-elle déjà dans le registre ?** (`python -m lab find MOT`) et **le
+test le moins cher peut-il trancher ?** (si l'effet attendu est plus petit que ce que le test peut voir, ce n'est
+qu'une surveillance).
+
+## Comment le labo aurait pu trouver ses propres gains
+
+| Gain | Qui paie | La question qui y mène |
+|---|---|---|
+| Portage Kraken + Hyperliquid | Les traders des petits contrats de Kraken, dont le prix reste sous le prix mondial | 5 : « mêmes contrats, clientèles qui ne se croisent pas » |
+| Coffres HLP / LLP | Les traders liquidés | 1 : « qui absorbe les liquidations, et puis-je en posséder une part ? » |
+| BNSOL sous sa valeur | Les vendeurs qui ne veulent pas attendre le retrait | 3 : « un droit remboursable à prix connu, mais après une attente » |
+| Staking couvert | Le protocole (et les acheteurs à levier quand le financement est positif) | 1 et 2 : « un revenu versé quel que soit le prix ; je couvre le prix » |
+| Nouveaux contrats (épuisé) | La demande d'un seul côté, avant l'arrivée des arbitragistes | 4 : le frottement a disparu, l'écart aussi |
+| Tendance (affaibli) | Des investisseurs lents | Une idée publiée et connue de tous : peu de chances pour un petit acteur |
+
+## Ce que le tableau propose ensuite (rien n'est testé)
+
+1. Staking de HYPE couvert par une vente du perpétuel HYPE (M1209).
+2. Staking chez Kraken de petites cryptos, couvert par une vente sur Hyperliquid (M1210).
+3. Financement des perpétuels d'actions de Hyperliquid le week-end, quand le prix de référence est figé (M1211).
+4. Taille du portage selon la volatilité passée (M1212).
+5. Rabais des jetons de restaking quand une saison de points se termine (M1213).
+
+## Trois garde-fous
+
+- **Pas d'argent réel** tant que les vérifications du propriétaire et la porte du labo (`lab.gate.go_real`) ne sont pas
+  passées.
+- **Ne jamais chercher à déplacer un prix** avec ses propres ordres pour toucher un financement : c'est de la
+  manipulation de marché.
+- **Une idée connue de tous** (guides, vidéos, coffres tout faits) a déjà ses concurrents : demande-toi quel frottement
+  te reste.
