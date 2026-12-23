@@ -617,6 +617,7 @@ M1223,protocol,dex_perp,lst,override,override,R872 T3: staking yield passed thro
 M1215,segment,cex_perp,dex_perp,override,override,"R895 event DiD on Kraken-minus-HL funding: the money is Kraken's perp, HL is the reference",TESTED,,R895
 M1216,segment,cex_perp,dex_perp,override,override,R895 positioning on Kraken's perp accounts: HL is the reference,TESTED,,R895
 M1217,segment,cex_perp,dex_perp,override,override,R895 compression of Kraken's perp gap: HL is the reference,TESTED,,R895
+M609,none,cex_perp,,keyword:cost,default:core venue,,RUNNING,,R581
 M1227,liquidity,cex_spot,cex_perp,keyword:passive,keyword:spot,,TESTED,,R865
 M1228,segment,dex_perp,cex_perp,keyword:HL-minus-Kraken,keyword:HL,,TESTED,,R865
 M1229,liquidity,cex_perp,,keyword:passive,keyword:Kraken,,TESTED,,R865
@@ -651,3 +652,8 @@ M1307,financing,dex_perp,cex_spot,keyword:funding,keyword:HL,,TESTED,,R923
 M1308,financing,cex_perp,,keyword:carry,default:core venue,,REGISTERED,,R923
 M1309,segment,dated,dex_perp,keyword:regulated,keyword:dated,,REGISTERED,,R924
 M1310,segment,dex_perp,,keyword:regulated,keyword:Hyperliquid,,TESTED,,R924
+M1313,financing,cex_perp,,keyword:carry,default:core venue,,TESTED,,
+M1314,forced,dex_perp,cex_perp,keyword:liquidat,keyword:drift,,TESTED,,
+M1315,none,cex_perp,,fallback,default:core venue,,TESTED,,
+M1316,segment,dex_perp,cex_perp,keyword:Kraken-minus-Hyperliquid,keyword:Hyperliquid,,TESTED,,R926
+M1317,behaviour,cex_perp,,keyword:Positioning,keyword:Kraken,,TESTED,,R926
