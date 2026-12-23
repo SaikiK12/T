@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                843  reading guides, rules, method dossiers, reviews and provenance
+docs/                                844  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        134  one provenance record per data folder
-  reviews/                           538  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           539  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4849  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 159  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4858  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 160  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             811  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             814  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               611  unittest suite, one module per script or lab module
+tests/                               613  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -497,6 +497,7 @@ Read by task, not the whole list.
   - [Fee-yield staking hedged on Hyperliquid: R867 T1 NULL with a negative estimate (DYDX + GMX book -3.80 bp/day of capital at L 1, 2x; GMX's 2025-08-09 squeeze liquidates the short; 2026 +0.14 to +0.78 vs Livret A 0.679), T2 NULL (fee slope -1.15 vs issuance -0.93 per bp/day); HYPE's staking is emission-funded per HL docs; dYdX sends 75% of fees to buybacks (R867)](docs/reviews/fee_staking_20261223.md)
   - [Hedge-venue map out of time: R868, HL's staked-coin funding discount is a large-cap composition effect seen on every CEX (raw -0.95 bp/day on HL vs -2.42 Binance; venue-relative HL +0.81, t +3.65), and the fixed long-HL / short-CEX book on staked coins loses (-1.48 bp/day vs R275 at 2x, t -4.23; HARM0) (2026-12-23, French summary)](docs/reviews/hedge_venue_map_20261223.md)
   - [Points seasons on perp DEXs, R921 NULL: on a point-in-time frame of 24 tokenless perp venues, the 11 that reached a token paid a hedged farm 0.80x its cost (geometric mean; Hyperliquid 19x, Paradex 0.03x), 0.17x once the 6 that never launched count; the equal-cost book's 2.1x rests on Hyperliquid (1.03x without it)](docs/reviews/points_base_rate_20261223.md)
+  - [Step or decay for the Kraken/Hyperliquid carry: R923 T1 NOT_STEP, Kraken's 2026-06-02 funding formula change (n 24 -> 8) cut the premium dispersion by 3.81 bp (placebo p 0.035) and raised the rate's slope on the premium 2.67-fold, but the persistent funding gap the carry earns did not step (+0.71 bp/day, placebo rank 148/148; flat to June, then declining); R275's book 6.79 -> 4.31 bp/day at 2x, the fall began in April; keep the 5-6-month half-life; forward read 2027-06-30 at 3.225 bp/day (2026-12-23, French summary)](docs/reviews/carry_step_or_decay_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

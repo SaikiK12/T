@@ -642,3 +642,5 @@ M1274,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1303,incentive,launch,dex_perp,override,override,R921 T1 frame test of the points base rate,TESTED,,R921
 M1304,incentive,launch,,override,override,R921 equal-cost points book and the best programme's share,TESTED,,R921
 M1305,incentive,launch,,override,override,R921 points crowding by TGE cohort,TESTED,,R921
+M1307,financing,dex_perp,cex_spot,keyword:funding,keyword:HL,,TESTED,,R923
+M1308,financing,cex_perp,,keyword:carry,default:core venue,,REGISTERED,,R923
