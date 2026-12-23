@@ -1,0 +1,38 @@
+{
+ "run_utc": "2026-12-23T13:02:55Z",
+ "note": "counts only: no gap, price, funding or PnL statistic was computed",
+ "proposals": 30,
+ "coverage": {
+  "rows": 203,
+  "with_W_mid_and_oracle": 197,
+  "with_settlement_tick": 200,
+  "with_binance_symbol": 154,
+  "with_binance_klines": 153
+ },
+ "proposals_with_W_data": 27,
+ "voting_end_days_with_W_data": 24,
+ "test": "one-sided 2.5%, 80% power, Student-t df = clusters - 1",
+ "sigma_basis": "per-market net bp sd unknown before the freeze; 80 bp is CHANGELOG's assumption (research/discovery/changelog_20261223_power.json), 40 and 160 bracket it",
+ "mde80": {
+  "sigma_40bp": {
+   "mde80_by_market": 8.0,
+   "mde80_by_proposal": 22.3,
+   "mde80_by_day": 23.8
+  },
+  "sigma_80bp": {
+   "mde80_by_market": 16.0,
+   "mde80_by_proposal": 44.6,
+   "mde80_by_day": 47.5
+  },
+  "sigma_160bp": {
+   "mde80_by_market": 31.9,
+   "mde80_by_proposal": 89.2,
+   "mde80_by_day": 95.0
+  }
+ },
+ "cost_round_trip_bp": {
+  "1": 19.0,
+  "2": 38.0,
+  "3": 57.0
+ }
+}

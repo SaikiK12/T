@@ -1,0 +1,18 @@
+{
+ "folder": "data/wind_down_20261223",
+ "unit": "WINDDOWN (Kiro wave 10), lane x_winddown_v1, R876",
+ "script": "scripts/winddown.py (events, fetch dydx, fetch binance)",
+ "recorded_utc": "2026-12-23T13:05:48Z",
+ "cut": "every request ends before 2026-10-01; rows cut again at read time",
+ "sources": {
+  "gov": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals?pagination.reverse=true&pagination.limit=200 (offsets 0 and 200; raw/gov_proposals*.json; static facts)",
+  "candles": "https://indexer.dydx.trade/v4/candles/perpetualMarkets/<TICKER>?resolution=1HOUR&fromISO&toISO&limit=1000",
+  "funding": "https://indexer.dydx.trade/v4/historicalFunding/<TICKER>?effectiveBeforeOrAt&limit=1000 (rate, oracle price)",
+  "binance": "https://data.binance.vision/data/futures/um/monthly/klines/<SYM>/1h/<SYM>-1h-<YYYY-MM>.zip (months <= 2026-09)",
+  "fees": "https://dydx-rest.publicnode.com/dydxprotocol/v4/feetiers/perpetual_fee_params (raw/)"
+ },
+ "fetch_log": "fetch_log.jsonl (url, utc, status, bytes, sha256 per request)",
+ "files": 681,
+ "bytes": 77803099,
+ "combined_sha256": "cba2de2acee289bfcd245528f9b885d2e0fb45dccdb581d55c46ff30c4685bd5"
+}

@@ -389,6 +389,7 @@ x_yieldtri_v1,carry
 newest_free_model_v1,portfolio
 x_indexgap_v1,carry
 world_rules_v1,xsec
+x_winddown_v1,events
 x_waitprice_v1,carry
 x_stakealts_v1,carry
 x_shortcon_v1,carry

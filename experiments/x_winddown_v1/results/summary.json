@@ -1,0 +1,264 @@
+{
+ "prereg_sha256": "4535a10706478a125baa8c505b68a56f169f7fcea0310a2b61595b9764c80728",
+ "run_utc": "2026-12-23T13:03:51Z",
+ "markets": 203,
+ "T1": {
+  "markets_with_W": 197,
+  "mean_gap_W_by_day": {
+   "n": 197,
+   "clusters": 24,
+   "mean": 20036982.712296735,
+   "se": 18078181.69192718,
+   "t": 1.1083516613423716
+  },
+  "mean_gap_W_by_proposal": {
+   "n": 197,
+   "clusters": 27,
+   "mean": 20036982.712296735,
+   "se": 17659135.798396546,
+   "t": 1.1346525074073046
+  },
+  "share_markets_negative": 0.27411167512690354,
+  "mean_absgap_W_by_day": {
+   "n": 197,
+   "clusters": 24,
+   "mean": 20037185.170991786,
+   "se": 18078195.86320527,
+   "t": 1.1083619915731562
+  },
+  "W_minus_N_by_day": {
+   "n": 194,
+   "clusters": 22,
+   "mean": -413712.974876606,
+   "se": 425288.608995065,
+   "t": -0.9727816972436398
+  },
+  "absW_minus_absN_by_day": {
+   "n": 194,
+   "clusters": 22,
+   "mean": -413685.5103449187,
+   "se": 425269.0766230034,
+   "t": -0.9727617950261795
+  },
+  "by_time_to_settlement": {
+   "0-24h": {
+    "n": 197,
+    "clusters": 24,
+    "mean": 44197028.4317869,
+    "se": 41695153.28075953,
+    "t": 1.0600039801791994
+   },
+   "24-48h": {
+    "n": 188,
+    "clusters": 19,
+    "mean": 33811210.923923165,
+    "se": 31073753.552289795,
+    "t": 1.0880954844102395
+   },
+   "48-72h": {
+    "n": 83,
+    "clusters": 12,
+    "mean": 7702843.847277991,
+    "se": 8588225.691274576,
+    "t": 0.8969074782354507
+   },
+   ">72h": {
+    "n": 12,
+    "clusters": 6,
+    "mean": 6915869.374349081,
+    "se": 4971274.279427461,
+    "t": 1.3911663258993583
+   }
+  },
+  "by_liquidity_tercile": {
+   "cuts_usd_per_hour": [
+    0.0,
+    0.0
+   ],
+   "low": {
+    "n": 0,
+    "clusters": 0,
+    "mean": NaN,
+    "se": NaN,
+    "t": NaN
+   },
+   "mid": {
+    "n": 0,
+    "clusters": 0,
+    "mean": NaN,
+    "se": NaN,
+    "t": NaN
+   },
+   "high": {
+    "n": 194,
+    "clusters": 22,
+    "mean": 1167.6954200383218,
+    "se": 624.4398618591908,
+    "t": 1.869988595157356
+   }
+  },
+  "persistence_ar1_hourly": {
+   "phi": 0.9719758794408928,
+   "pairs": 11290,
+   "half_life_steps": 24.38573400440389
+  },
+  "settlement_oracle_frozen_share": 0.985
+ },
+ "T2": {
+  "1x": {
+   "trades": 11,
+   "clusters_day": 8,
+   "net_bp_by_day": {
+    "n": 11,
+    "clusters": 8,
+    "mean": 608.308346672924,
+    "se": 499.90310612099637,
+    "t": 1.2168525044645138
+   },
+   "net_bp_by_proposal": {
+    "n": 11,
+    "clusters": 8,
+    "mean": 608.308346672924,
+    "se": 499.90310612099637,
+    "t": 1.2168525044645138
+   },
+   "excess_over_cash_bp_by_day": {
+    "n": 11,
+    "clusters": 8,
+    "mean": 606.6433066016698,
+    "se": 500.0475292378965,
+    "t": 1.2131712909895422
+   },
+   "net_bp_per_capital_day_ratio": 412.8359693004996,
+   "median_hold_days": 1.6250047453703704,
+   "leg_bp_mean": 596.4839650240941,
+   "hedge_bp_mean": 18.77668619428439,
+   "funding_bp_mean": 12.047695454545453,
+   "oracle_hedge_upper_bound": {
+    "trades": 17,
+    "net_bp_by_day": {
+     "n": 17,
+     "clusters": 9,
+     "mean": 1013.4110977082299,
+     "se": 639.9317310015504,
+     "t": 1.583623765807254
+    }
+   }
+  },
+  "2x": {
+   "trades": 10,
+   "clusters_day": 7,
+   "net_bp_by_day": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 642.9136777636785,
+    "se": 554.7794873209708,
+    "t": 1.1588634627936725
+   },
+   "net_bp_by_proposal": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 642.9136777636785,
+    "se": 554.7794873209708,
+    "t": 1.1588634627936725
+   },
+   "excess_over_cash_bp_by_day": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 641.195133835704,
+    "se": 554.9542610221977,
+    "t": 1.1554017670837504
+   },
+   "net_bp_per_capital_day_ratio": 422.73720447122656,
+   "median_hold_days": 1.6875024768518518,
+   "leg_bp_mean": 651.7068579499658,
+   "hedge_bp_mean": 20.654354813712832,
+   "funding_bp_mean": 8.552465,
+   "oracle_hedge_upper_bound": {
+    "trades": 16,
+    "net_bp_by_day": {
+     "n": 16,
+     "clusters": 8,
+     "mean": 1066.380100672531,
+     "se": 691.4397826985345,
+     "t": 1.5422602623625277
+    }
+   }
+  },
+  "3x": {
+   "trades": 10,
+   "clusters_day": 7,
+   "net_bp_by_day": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 621.1906982664912,
+    "se": 555.0914345632299,
+    "t": 1.1190781546742314
+   },
+   "net_bp_by_proposal": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 621.1906982664912,
+    "se": 555.0914345632299,
+    "t": 1.1190781546742314
+   },
+   "excess_over_cash_bp_by_day": {
+    "n": 10,
+    "clusters": 7,
+    "mean": 619.5992793385166,
+    "se": 555.251162850201,
+    "t": 1.1158901066645326
+   },
+   "net_bp_per_capital_day_ratio": 441.08152586480116,
+   "median_hold_days": 1.3958357349537036,
+   "leg_bp_mean": 625.0597989574037,
+   "hedge_bp_mean": 44.27568430908729,
+   "funding_bp_mean": 8.855214999999998,
+   "oracle_hedge_upper_bound": {
+    "trades": 16,
+    "net_bp_by_day": {
+     "n": 16,
+     "clusters": 8,
+     "mean": 1050.7194059452795,
+     "se": 690.9060264921944,
+     "t": 1.5207848327505509
+    }
+   }
+  },
+  "verdict": "INCONCLUSIVE (fewer than 10 day clusters at 2x)",
+  "hedge_vs_oracle_abs_bp_at_entry": {
+   "n": 31,
+   "median": 11.516796235319093,
+   "p90": 67.77108433734912
+  }
+ },
+ "T3": {
+  "markets": 197,
+  "W_minus_N_bp_per_hour_by_day": {
+   "n": 197,
+   "clusters": 24,
+   "mean": -0.01327683733180245,
+   "se": 0.018011253788990184,
+   "t": -0.7371412055677234
+  },
+  "absW_minus_absN_bp_per_hour_by_day": {
+   "n": 197,
+   "clusters": 24,
+   "mean": -0.03160817520747725,
+   "se": 0.02345022039389388,
+   "t": -1.3478839293001952
+  },
+  "mean_W_bp_per_hour": 0.10333699062323745,
+  "mean_N_bp_per_hour": 0.1166138279550399
+ },
+ "capacity_2x": {
+  "trades": 10,
+  "cap_usd_median": 38.6663525628,
+  "cap_usd_p75": 207.4404028851,
+  "share_cap_ge_2300usd": 0.1,
+  "share_cap_ge_58000usd": 0.0,
+  "oi_usd_median": 3646.6606186575,
+  "usd_volume_h_median": 13780.224900000001
+ },
+ "trials": 22
+}

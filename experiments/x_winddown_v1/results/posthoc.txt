@@ -1,0 +1,9 @@
+POST HOC (not in the PREREG): per-market mean W gap, n 197
+ median 23.9 bp, p10 -24.3, p25 -0.4, p75 2473.1, p90 4659.5
+ |gap| > 57 bp: 107 of 197; > 1000 bp: 64
+ markets with zero median hourly USD volume in N: 190 of 194
+ T2 2x net bp per trade, sorted: [-1070, -143, 37, 112, 117, 240, 337, 364, 1156, 5280]
+ T2 2x median net 178 bp; without the largest trade mean 128
+   350_NMR-USD 2026-02-27T14:00 gap 11741 net 5280 oi_usd 0 vol_h 31940
+   394_ETHFI-USD 2026-09-02T08:00 gap -974 net 1156 oi_usd 13201 vol_h 11273
+   213_SCRT-USD 2025-02-18T06:00 gap 238 net 364 oi_usd 10 vol_h 2
