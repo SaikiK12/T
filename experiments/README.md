@@ -96,8 +96,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (320)
+## Other registered rounds (done, registered or planned) (321)
 
+- **[x_thinbook_v1](x_thinbook_v1/)** R927, DONE NULL, 178 trials. Thin-coin Kraken PF_ funding rebuilt from public order events (history/v3 market orders: resting book after a warm-up, impact mid at the published impactMidSize, minutely premium over the 1m index, middle-30 mean / 24, n=24 regime); 6 thinnest of 10 selected CARRY_KHL contracts (CATI RSR BRETT SAND SNX RUNE, all < $100k/day), 2026-01-05 + 15k days, fit even k / validation odd k; 126 calibration variants, chosen by fit MAE; T0 gate validation corr >= 0.90 and sign D >= 0.85 on thin coin-days; T1 out-of-time |trailing 14-day mean D| on 3-week blocks 2024-2025 vs 2026 (underpowered on budget, label); T2 label ([PREREG](x_thinbook_v1/PREREG.md), [FINDINGS](x_thinbook_v1/FINDINGS.md))
 - **[x_thinhist_v1](x_thinhist_v1/)** R925, DONE NULL, 44 trials. Thin-coin Kraken PF_ funding rebuilt from charts v1 1h trade/mark/index candles (thin coin-days = trailing 30-day median Kraken USD volume < $250k, n=24 regime, fit 2025-12-17..03-31, 11 candidates, chosen raw_mark by fit MAE); T0 gate on validation 2026-04-01..06-01 (daily corr >= 0.90, sign D >= 0.85, |ME| <= 1.37) pooled and by liquidity tercile; T1 whole CARRY_KHL R275 book out of time vs cash only if T0 passes; label T2 capacity ([PREREG](x_thinhist_v1/PREREG.md), [FINDINGS](x_thinhist_v1/FINDINGS.md))
 - **[x_points_v1](x_points_v1/)** R921, DONE NULL, 22 trials. Perp-DEX points-season base rate (M1244, seen data < 2026-10-01): point-in-time frame of 24 tokenless Derivatives protocols (TVL >= $10M) from Wayback captures of DefiLlama's airdrops page 2024-05-21 / 2025-03-28; T1 mean ln(reward at TGE+30 / hedged-farm cost per $ of volume) under C (censored) and Z (no TGE = reward 0) (M1303); labels: costs 2x/3x, maker case, TGE+0/+90, both-sides volume, crowding by TGE cohort (M1305), fee level, earning basis, best-programme share and equal-cost book (M1304), primary-only subset ([PREREG](x_points_v1/PREREG.md), [FINDINGS](x_points_v1/FINDINGS.md))
 - **[x_krakenhist_v1](x_krakenhist_v1/)** R920, DONE PARTIAL, 31 trials. Kraken PF_ hourly funding rebuilt 2024-01..2025-12-16 from charts v1 1h mark/index candles (n=24 regime; calibrated on the 2025-12-17..2026-09 overlap, liquidity admission V*=$250k trailing 30-day median USD volume; T0 gate PASS at freeze); T1 CARRY_KHL R275 L14d th5% K20 kraken+hyperliquid out of time at 14 bp/leg (NW t>=2); labels T2 EEA launch 2025-05-20 |D| event study with placebo, T3 monthly net decay 2024-01..2026-09 vs SEGMENT 6.1 months ([PREREG](x_krakenhist_v1/PREREG.md), [FINDINGS](x_krakenhist_v1/FINDINGS.md))
@@ -438,11 +439,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[x_thinbook_v1](x_thinbook_v1/)** No registry row; scope unclassified.

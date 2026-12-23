@@ -584,7 +584,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (271)
+## Tools and everything else (272)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -844,6 +844,7 @@ line is the first line of the script's own docstring.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
 - [`x_stepdecay_forward_label.py`](x_stepdecay_forward_label.py): x_stepdecay_v1 (R923) T2 label, added after the freeze at the orchestrator's request (2026-12-23); not frozen.
 - [`x_stepdecay_posthoc.py`](x_stepdecay_posthoc.py): Post hoc labels for x_stepdecay_v1 (R923), not in the frozen PREREG; reads only the lane's committed results.
+- [`x_thinbook_posthoc.py`](x_thinbook_posthoc.py): THINBOOK (R927) post hoc, after T0 failed: does Kraken's own mark agree with the rebuilt public book?.
 - [`x_thinhist_posthoc.py`](x_thinhist_posthoc.py): R925 x_thinhist_v1 post hoc (after T0; not decisive, no carry P&L): where the frozen proxy's T0 failure comes from.
 - [`x_thinhist_read.py`](x_thinhist_read.py): R925 x_thinhist_v1 read (written after the freeze, before the read; PREREG section "Order" steps 3-5).
 - [`x_thinmm_posthoc.py`](x_thinmm_posthoc.py): Post-hoc reads of x_thinmm_v1 (R865), after the frozen read; none of this changes the verdict.
