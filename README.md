@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                845  reading guides, rules, method dossiers, reviews and provenance
+docs/                                847  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        135  one provenance record per data folder
-  reviews/                           539  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        136  one provenance record per data folder
+  reviews/                           540  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4860  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 160  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4870  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 161  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             814  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             818  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               612  unittest suite, one module per script or lab module
+tests/                               613  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -498,6 +498,7 @@ Read by task, not the whole list.
   - [Hedge-venue map out of time: R868, HL's staked-coin funding discount is a large-cap composition effect seen on every CEX (raw -0.95 bp/day on HL vs -2.42 Binance; venue-relative HL +0.81, t +3.65), and the fixed long-HL / short-CEX book on staked coins loses (-1.48 bp/day vs R275 at 2x, t -4.23; HARM0) (2026-12-23, French summary)](docs/reviews/hedge_venue_map_20261223.md)
   - [Kraken funding history 2024-2025 rebuilt from charts v1 candles: R920, CARRY_KHL's liquid half paid out of time (+0.62 bp/day at 2x, NW t 4.18) but below cash, no EEA-launch effect (|D| 4.10 -> 3.80, placebo p 0.42), no decay (half-life 43 months), Kraken formula n 24 -> 8 on 2026-06-02 (2026-12-23, French summary)](docs/reviews/kraken_history_20261223.md)
   - [Points seasons on perp DEXs, R921 NULL: on a point-in-time frame of 24 tokenless perp venues, the 11 that reached a token paid a hedged farm 0.80x its cost (geometric mean; Hyperliquid 19x, Paradex 0.03x), 0.17x once the 6 that never launched count; the equal-cost book's 2.1x rests on Hyperliquid (1.03x without it)](docs/reviews/points_base_rate_20261223.md)
+  - [Thin-coin Kraken funding history: R925 NULL, no proxy from Kraken's free 1h trade, mark and index candles tracks thin-coin funding (validation daily corr -0.075 against a 0.90 gate; terciles -0.17 / 0.70 / 0.67), so the thin coins that pay CARRY_KHL in 2026 cannot be tested in 2024-2025 with free data (2026-12-23, French summary)](docs/reviews/thin_coin_history_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
