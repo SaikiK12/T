@@ -1,0 +1,51 @@
+event,date,kind,predicted_sign,outcome,change,placebo_pct,placebo_p_two_sided,placebo_n,placebo_sd,sign_as_predicted,label
+E1,2025-11-18,promo_start,1,gap,,,,159,3.76992,,EU launch KFEE credit promotion starts (crypto-collateral perps EU launch)
+E2,2025-12-17,promo_end,-1,gap,,,,159,3.76992,,EU launch KFEE credit promotion ended 2025-12-16
+E3,2026-06-19,promo_start,1,gap,4.36882,86.16352,0.31447,159,3.76992,True,Europe Switch: EEA deposit sweepstakes and new-account futures fee waiver
+E4,2026-06-29,promo_start,1,gap,2.72259,77.98742,0.49057,159,3.76992,True,"TradingView launch KFEE credit (EEA, US, CA and others)"
+E5,2026-07-20,promo_end,-1,gap,-1.74590,38.99371,0.66038,159,3.76992,True,EEA futures fee waiver for new accounts ended 2026-07-19
+E6,2026-08-01,promo_end,-1,gap,3.19869,81.13208,0.45283,159,3.76992,False,Europe Switch deposit sweepstakes ended 2026-07-31
+E7,2026-09-01,promo_end,-1,gap,-2.24768,29.55975,0.52830,159,3.76992,True,TradingView KFEE credit ended 2026-08-31
+G1,2024-12-30,regulatory,1,gap,,,,159,3.76992,,MiCA applies in full (CASP regime)
+G2,2025-05-20,regulatory,1,gap,,,,159,3.76992,,Kraken launches MiFID II derivatives for EEA clients
+G3,2026-07-01,regulatory,1,gap,1.40810,71.06918,0.74214,159,3.76992,True,"MiCA transition ends EEA-wide, France included"
+E1,2025-11-18,promo_start,1,kraken,,,,159,3.79667,,EU launch KFEE credit promotion starts (crypto-collateral perps EU launch)
+E2,2025-12-17,promo_end,-1,kraken,,,,159,3.79667,,EU launch KFEE credit promotion ended 2025-12-16
+E3,2026-06-19,promo_start,1,kraken,4.85116,86.79245,0.30189,159,3.79667,True,Europe Switch: EEA deposit sweepstakes and new-account futures fee waiver
+E4,2026-06-29,promo_start,1,kraken,4.25699,85.53459,0.35849,159,3.79667,True,"TradingView launch KFEE credit (EEA, US, CA and others)"
+E5,2026-07-20,promo_end,-1,kraken,-1.80992,33.33333,0.57233,159,3.79667,True,EEA futures fee waiver for new accounts ended 2026-07-19
+E6,2026-08-01,promo_end,-1,kraken,1.55645,76.10063,0.60377,159,3.79667,False,Europe Switch deposit sweepstakes ended 2026-07-31
+E7,2026-09-01,promo_end,-1,kraken,-3.02266,27.67296,0.47170,159,3.79667,True,TradingView KFEE credit ended 2026-08-31
+G1,2024-12-30,regulatory,1,kraken,,,,159,3.79667,,MiCA applies in full (CASP regime)
+G2,2025-05-20,regulatory,1,kraken,,,,159,3.79667,,Kraken launches MiFID II derivatives for EEA clients
+G3,2026-07-01,regulatory,1,kraken,2.93765,80.50314,0.47799,159,3.79667,True,"MiCA transition ends EEA-wide, France included"
+E1,2025-11-18,promo_start,1,log_accounts,0.01236,43.17949,0.87385,975,0.08202,True,EU launch KFEE credit promotion starts (crypto-collateral perps EU launch)
+E2,2025-12-17,promo_end,-1,log_accounts,-0.02686,24.92308,0.69846,975,0.08202,True,EU launch KFEE credit promotion ended 2025-12-16
+E3,2026-06-19,promo_start,1,log_accounts,0.02806,56.10256,0.68205,975,0.08202,True,Europe Switch: EEA deposit sweepstakes and new-account futures fee waiver
+E4,2026-06-29,promo_start,1,log_accounts,0.07176,78.97436,0.33333,975,0.08202,True,"TradingView launch KFEE credit (EEA, US, CA and others)"
+E5,2026-07-20,promo_end,-1,log_accounts,0.03581,61.64103,0.60923,975,0.08202,False,EEA futures fee waiver for new accounts ended 2026-07-19
+E6,2026-08-01,promo_end,-1,log_accounts,0.02488,53.84615,0.71897,975,0.08202,False,Europe Switch deposit sweepstakes ended 2026-07-31
+E7,2026-09-01,promo_end,-1,log_accounts,0.08955,85.53846,0.24821,975,0.08202,False,TradingView KFEE credit ended 2026-08-31
+G1,2024-12-30,regulatory,1,log_accounts,0.02289,52.30769,0.74359,975,0.08202,True,MiCA applies in full (CASP regime)
+G2,2025-05-20,regulatory,1,log_accounts,0.05482,72.82051,0.42974,975,0.08202,True,Kraken launches MiFID II derivatives for EEA clients
+G3,2026-07-01,regulatory,1,log_accounts,0.07794,81.64103,0.29949,975,0.08202,True,"MiCA transition ends EEA-wide, France included"
+E1,2025-11-18,promo_start,1,long_share,-0.00482,35.58974,0.72410,975,0.01580,False,EU launch KFEE credit promotion starts (crypto-collateral perps EU launch)
+E2,2025-12-17,promo_end,-1,long_share,-0.00615,32.51282,0.65333,975,0.01580,True,EU launch KFEE credit promotion ended 2025-12-16
+E3,2026-06-19,promo_start,1,long_share,-0.00727,29.94872,0.59897,975,0.01580,False,Europe Switch: EEA deposit sweepstakes and new-account futures fee waiver
+E4,2026-06-29,promo_start,1,long_share,0.01054,77.74359,0.42359,975,0.01580,True,"TradingView launch KFEE credit (EEA, US, CA and others)"
+E5,2026-07-20,promo_end,-1,long_share,-0.00882,24.51282,0.50256,975,0.01580,True,EEA futures fee waiver for new accounts ended 2026-07-19
+E6,2026-08-01,promo_end,-1,long_share,-0.00399,37.74359,0.76205,975,0.01580,True,Europe Switch deposit sweepstakes ended 2026-07-31
+E7,2026-09-01,promo_end,-1,long_share,0.00941,76.00000,0.46462,975,0.01580,False,TradingView KFEE credit ended 2026-08-31
+G1,2024-12-30,regulatory,1,long_share,0.01292,81.23077,0.34154,975,0.01580,True,MiCA applies in full (CASP regime)
+G2,2025-05-20,regulatory,1,long_share,0.00372,60.92308,0.77436,975,0.01580,True,Kraken launches MiFID II derivatives for EEA clients
+G3,2026-07-01,regulatory,1,long_share,0.01255,80.82051,0.35179,975,0.01580,True,"MiCA transition ends EEA-wide, France included"
+E1,2025-11-18,promo_start,1,log_usd,-0.24907,21.43590,0.45641,975,0.37867,False,EU launch KFEE credit promotion starts (crypto-collateral perps EU launch)
+E2,2025-12-17,promo_end,-1,log_usd,-0.62656,0.92308,0.09538,975,0.37867,True,EU launch KFEE credit promotion ended 2025-12-16
+E3,2026-06-19,promo_start,1,log_usd,-0.01109,49.64103,0.96923,975,0.37867,False,Europe Switch: EEA deposit sweepstakes and new-account futures fee waiver
+E4,2026-06-29,promo_start,1,log_usd,0.11989,64.82051,0.71590,975,0.37867,True,"TradingView launch KFEE credit (EEA, US, CA and others)"
+E5,2026-07-20,promo_end,-1,log_usd,-0.12454,36.10256,0.70872,975,0.37867,True,EEA futures fee waiver for new accounts ended 2026-07-19
+E6,2026-08-01,promo_end,-1,log_usd,-0.06462,43.69231,0.84308,975,0.37867,True,Europe Switch deposit sweepstakes ended 2026-07-31
+E7,2026-09-01,promo_end,-1,log_usd,-0.21008,25.84615,0.53128,975,0.37867,True,TradingView KFEE credit ended 2026-08-31
+G1,2024-12-30,regulatory,1,log_usd,-0.40760,10.46154,0.25333,975,0.37867,False,MiCA applies in full (CASP regime)
+G2,2025-05-20,regulatory,1,log_usd,-0.28426,18.56410,0.39897,975,0.37867,False,Kraken launches MiFID II derivatives for EEA clients
+G3,2026-07-01,regulatory,1,log_usd,0.18878,69.74359,0.58359,975,0.37867,True,"MiCA transition ends EEA-wide, France included"
