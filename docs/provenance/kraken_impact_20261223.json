@@ -1,0 +1,3986 @@
+{
+"folder": "data/kraken_impact_20261223",
+"source": "Kraken Futures public history https://futures.kraken.com/api/history/v3/market/<PF_>/executions and .../orders (no key; count 1000, continuation token), charts https://futures.kraken.com/api/charts/v1/trade/<PF_>/1d; Hyperliquid info candleSnapshot 1d (https://api.hyperliquid.xyz/info); R275 universe experiments/xfund_eea_v1/symbols.csv (111 coins); executions on 5 seeded random days per coin in 2026-01-01..2026-09-30 (seed 20261223, at most 2 pages = 2,000 executions per coin-day from 00:00 UTC; 172 of 555 coin-days capped), order events for 5 validation windows (10-min warm-up + 20 min, 12-page cap), daily candles 2025-11-01..2026-09-30; every request bounded before 2026-10-01T00:00Z (R569, R509 and other forward lanes reserve Kraken from 2026-10-01); taker_orders.parquet derived (one row per taker order); HL S3 archive answered 403 requester-pays (hl_s3_status.json)",
+"script": "scripts/kraken_impact.py",
+"recorded_utc": "2026-12-23T00:23:35Z",
+"excluded": [],
+"files": 790,
+"bytes": 55732373,
+"combined_sha256": "1eaf255e5319bf138af44f8a366daac3c865a74358aff51955e9ad4897650f48",
+"subfolders": {
+"candles": {
+"files": 111,
+"bytes": 4452258
+},
+"executions": {
+"files": 555,
+"bytes": 34769650
+},
+".": {
+"files": 3,
+"bytes": 9853727
+},
+"hl_candles": {
+"files": 111,
+"bytes": 5794622
+},
+"orders": {
+"files": 10,
+"bytes": 862116
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "candles/PF_AAVEUSD.json",
+"bytes": 39204,
+"sha256": "159b92ef51ee7dd0cf585f2f9e713c0c712c0da1185b007d54c6b4e6198d64fd"
+},
+{
+"path": "candles/PF_ACEUSD.json",
+"bytes": 38997,
+"sha256": "09fa53f19bc0c79cd8183aa268919fd01180f4755d4959e752f92538bbb5fcdf"
+},
+{
+"path": "candles/PF_ADAUSD.json",
+"bytes": 40945,
+"sha256": "da90f25ca3f767db352ed7736e62bff52a5e55a28c4d8c24691da4e79071f80c"
+},
+{
+"path": "candles/PF_ALGOUSD.json",
+"bytes": 40564,
+"sha256": "f426ade4ecc0e8e689fa516ace3d8c797e144f68162e17068bf2034fa8321661"
+},
+{
+"path": "candles/PF_APEUSD.json",
+"bytes": 39148,
+"sha256": "b1d1901f580a2fbc055ca0bb38f48f3d4cc9370a5f2e040638ee31d5b5bf6253"
+},
+{
+"path": "candles/PF_APTUSD.json",
+"bytes": 39754,
+"sha256": "fcd44547ad53da88ebc17355076896ed97c9f983218b1479f1c43f49395e5809"
+},
+{
+"path": "candles/PF_ARBUSD.json",
+"bytes": 39837,
+"sha256": "756338ad4e769698ec43ae878a1088ac99ef7cb38bc3a502069343b1e48448a5"
+},
+{
+"path": "candles/PF_ASTERUSD.json",
+"bytes": 38797,
+"sha256": "ca468c9d39c004ad1ce7045a3a88a9da31ece688f373ec0e4ce87f4a0ba9fa76"
+},
+{
+"path": "candles/PF_ATOMUSD.json",
+"bytes": 38250,
+"sha256": "2f55f39fa0f76271357e111a769a778b9b3c81bdc51f1a0a07b2a8cfba7950e5"
+},
+{
+"path": "candles/PF_AVAXUSD.json",
+"bytes": 39439,
+"sha256": "3285f22e51a2acd85d8f341ced4d6b3f6ed9d9b7a57ab7a9c6770de3600c7d76"
+},
+{
+"path": "candles/PF_AXSUSD.json",
+"bytes": 39562,
+"sha256": "ab2867f8e0902ef83e92ac44f24f537a67426f7e8e6bc4e27fa3f5cb53dd5026"
+},
+{
+"path": "candles/PF_BCHUSD.json",
+"bytes": 39564,
+"sha256": "7d507db2652c10fa18eef031f84eed8653497e1a687a1a9af8e51d77dac106c5"
+},
+{
+"path": "candles/PF_BIOUSD.json",
+"bytes": 40113,
+"sha256": "96d476c268ef47b56d7beb0f1911708178108fe3ab19ce53e019237411a6e5dc"
+},
+{
+"path": "candles/PF_BNBUSD.json",
+"bytes": 39795,
+"sha256": "a462db32f5cf626e93c8a523677dde78be609125d91c1284b1aa40f34091078e"
+},
+{
+"path": "candles/PF_BOMEUSD.json",
+"bytes": 43668,
+"sha256": "0ec8266ca0c5a304408e766b4c5e83daa753fe504675131ded45a1f6672e5949"
+},
+{
+"path": "candles/PF_BONKUSD.json",
+"bytes": 47072,
+"sha256": "0a48b05bfea806f65bbd2f01ad5954a0fa6c56980d4a90e589b47466828ec0d5"
+},
+{
+"path": "candles/PF_BRETTUSD.json",
+"bytes": 40971,
+"sha256": "dde7f299f0119848164508dfa9c73b88869142e82b8e53142c7768ceea081389"
+},
+{
+"path": "candles/PF_CAKEUSD.json",
+"bytes": 38093,
+"sha256": "c6c8169fccdafc38fa57b81c99fae7461ae78ce9e7c23e0304791fcbed8deab0"
+},
+{
+"path": "candles/PF_CATIUSD.json",
+"bytes": 39577,
+"sha256": "e3080b88971e61029599e429a3ffa7d73afbef75fd84f0bf48e129c30e7560e9"
+},
+{
+"path": "candles/PF_CFXUSD.json",
+"bytes": 40205,
+"sha256": "0a99c176d08482f9031b3fbb7718629283a61c6cecd30c43673d9b2ab23a7d4c"
+},
+{
+"path": "candles/PF_CHILLGUYUSD.json",
+"bytes": 40685,
+"sha256": "087cc931749cc0c1def3f415b5534df2031e8fa085429d33c9c67ccb91fbe6e7"
+},
+{
+"path": "candles/PF_COMPUSD.json",
+"bytes": 39024,
+"sha256": "bfa74aaf48df3c82d749bb94fdb8393d28621408e3341913607440f043182b3e"
+},
+{
+"path": "candles/PF_CRVUSD.json",
+"bytes": 39280,
+"sha256": "3f10974d315677a85a84a9a1e1085536ce861206981968bd5bb837688d3306da"
+},
+{
+"path": "candles/PF_DASHUSD.json",
+"bytes": 39122,
+"sha256": "e3bc3cbf0007d450bd651293bc230d0535dad9eea8b27ec0fc538b6e7662612c"
+},
+{
+"path": "candles/PF_DOGEUSD.json",
+"bytes": 42216,
+"sha256": "c08a0b02cd6baacb19d587b4beac489d31119a316008b766822f9ee5ed052ed7"
+},
+{
+"path": "candles/PF_DOTUSD.json",
+"bytes": 39049,
+"sha256": "316d0c17abc998e34750f86784f0cb468009b7ba6829bbbd44ed64084f355d67"
+},
+{
+"path": "candles/PF_DYDXUSD.json",
+"bytes": 39264,
+"sha256": "0c125bcecb4dbe0ed5dfcb6b85321c2f042cded8489f0f24a6353c60c64b3500"
+},
+{
+"path": "candles/PF_EIGENUSD.json",
+"bytes": 38764,
+"sha256": "de7e0df3dfee786e4a515fc03fa142aee31230b0459cbce7afdc8766e95b2530"
+},
+{
+"path": "candles/PF_ENAUSD.json",
+"bytes": 40640,
+"sha256": "5ceca4ad8e4a30de6b8a60e5d01a3ae93e8a7737359e851fb53b66b48b4cc5b0"
+},
+{
+"path": "candles/PF_ENSUSD.json",
+"bytes": 38153,
+"sha256": "9cb119030e246864f63b7afa44b5e5fb57751760c4255f649f2ff44670c9c4e5"
+},
+{
+"path": "candles/PF_ETCUSD.json",
+"bytes": 38243,
+"sha256": "ebd0d9d85e84df12ed075639433736f5ab614a128affcef4dad3960925e2a120"
+},
+{
+"path": "candles/PF_ETHFIUSD.json",
+"bytes": 39417,
+"sha256": "fbb13ee617a17547f5b418ba43a3ee4f9a627bfd8ffb9612de2317ee845489d7"
+},
+{
+"path": "candles/PF_ETHUSD.json",
+"bytes": 40488,
+"sha256": "27b16726743aee0dc38c4d36cebb60e1be9ba44c64eb2349e72735afc3ffb88e"
+},
+{
+"path": "candles/PF_FARTCOINUSD.json",
+"bytes": 39405,
+"sha256": "5113c5772fcbd8c96a2b544466ae14904e60f38c7d1142598250ab6418ae4ba7"
+},
+{
+"path": "candles/PF_FETUSD.json",
+"bytes": 40520,
+"sha256": "c328d76681bd79c535566963efe05c4f3b4603510040b1364897f88181f40173"
+},
+{
+"path": "candles/PF_FILUSD.json",
+"bytes": 39935,
+"sha256": "951368adaf04109a5253ead0d7d8c4a88cccbcf2c28e3bb4814a205f660c99a5"
+},
+{
+"path": "candles/PF_FLOKIUSD.json",
+"bytes": 45470,
+"sha256": "c2b071faca95bdb13b080986d6e68ced97c06af588149b3b69beab9419b12e3e"
+},
+{
+"path": "candles/PF_GALAUSD.json",
+"bytes": 42458,
+"sha256": "62cf153805c10b949e2b2a4f22c2b491086c4771d4f915c43bf9c1b02b43fcaf"
+},
+{
+"path": "candles/PF_GOATUSD.json",
+"bytes": 40581,
+"sha256": "98e9e73bb0aeb73e070bfa42e4bb4f19f192f2b05f438a89d19cc014c38a3119"
+},
+{
+"path": "candles/PF_GRASSUSD.json",
+"bytes": 38822,
+"sha256": "4e12de11fffe8baa76786e5b37059f55ea4eb7448bc2132b241cd6ebde1a2df8"
+},
+{
+"path": "candles/PF_HBARUSD.json",
+"bytes": 40638,
+"sha256": "8e6a8a97454d4edeecd51c760e5a8d77aca24d6beffbe63393ae35b263359e57"
+},
+{
+"path": "candles/PF_HYPEUSD.json",
+"bytes": 39758,
+"sha256": "8d6ea73c7ed1e8187af19922e2903982581602235b228427f55108ce695d6cbc"
+},
+{
+"path": "candles/PF_ICPUSD.json",
+"bytes": 38437,
+"sha256": "436ac6e0a66c59c4e92cac2916fc5c980411e17621221569b6864f8977f5ef8a"
+},
+{
+"path": "candles/PF_IMXUSD.json",
+"bytes": 38865,
+"sha256": "8cf6d2449e4054f30aceefbc9ba6074769ff0924352c026e20ef92dc13d117f3"
+},
+{
+"path": "candles/PF_INJUSD.json",
+"bytes": 38334,
+"sha256": "fa8662b5e9aba8d584484ce47281c6a1af4d3a744f5330cd2925ec982ef4e077"
+},
+{
+"path": "candles/PF_JTOUSD.json",
+"bytes": 38899,
+"sha256": "38cb02832884fec61f288abc860c84633da5cdd76bad9e5255866173df25929b"
+},
+{
+"path": "candles/PF_JUPUSD.json",
+"bytes": 38971,
+"sha256": "10579bc5f4ffd8ff6b91954088ba6b8fdebb3a66adc3e2355d25e0edc4c30c8e"
+},
+{
+"path": "candles/PF_KAITOUSD.json",
+"bytes": 38578,
+"sha256": "0ef5ba58c15b4afe2bf69f0661e6626805f2f5f6e7c322ed0b4344d6e8584433"
+},
+{
+"path": "candles/PF_KASUSD.json",
+"bytes": 40656,
+"sha256": "84c7375215ef8347383de40d61eeb2a0c4524979a0a642185935f0af31271ca9"
+},
+{
+"path": "candles/PF_LDOUSD.json",
+"bytes": 38974,
+"sha256": "494ebd61fcbbed1ea6c11f4d879d5c1f4042aa6f68549136fcb3f77200bb0af9"
+},
+{
+"path": "candles/PF_LINKUSD.json",
+"bytes": 39117,
+"sha256": "a851e5725fb7302491ad55328be50b0a5c674b1316f55ba988d9671fb1d0d2ad"
+},
+{
+"path": "candles/PF_LTCUSD.json",
+"bytes": 38651,
+"sha256": "29b4846404f05bd758aaaff753e4c1f830c2a6a3062613ed65cb6377da7ab855"
+},
+{
+"path": "candles/PF_MELANIAUSD.json",
+"bytes": 39942,
+"sha256": "19cc395c1ed9c68e4d4726f23db346a67424dff20ce5252859f52a9a46709e9b"
+},
+{
+"path": "candles/PF_MEWUSD.json",
+"bytes": 43853,
+"sha256": "d022dfaa6e944f83f7a783c36fde44b4407ceadc90ba546df267ea948f8d7bd7"
+},
+{
+"path": "candles/PF_MONUSD.json",
+"bytes": 34058,
+"sha256": "7fc320510a65f47654ccdc3f776843c68dfbf4d04c4692795df76e804abb75f7"
+},
+{
+"path": "candles/PF_MOODENGUSD.json",
+"bytes": 40549,
+"sha256": "8493737e40bf9f69ee5f828849c9f76da78812eaf690a3f40d5a2f051b6e7441"
+},
+{
+"path": "candles/PF_MORPHOUSD.json",
+"bytes": 38423,
+"sha256": "1c39b3d08dba630bbe099d1a88dd0c341fe260017c0f378fbf3c73ed779cb3c5"
+},
+{
+"path": "candles/PF_NEARUSD.json",
+"bytes": 39210,
+"sha256": "639ad4891e899fedc63f97f56f35c977718857c88858c500cf254dbc6f807052"
+},
+{
+"path": "candles/PF_NEIROUSD.json",
+"bytes": 44969,
+"sha256": "d7c958723691a201b4156cc42638bd5230c8d512aa1a38137ad91762d34e7330"
+},
+{
+"path": "candles/PF_NOTUSD.json",
+"bytes": 43406,
+"sha256": "db8366d7ff2dec53d9462bec41d3ed646f0ec5bd0d078102fcd6c9a8c69dfd1b"
+},
+{
+"path": "candles/PF_ONDOUSD.json",
+"bytes": 39241,
+"sha256": "a77fc9e9f17f5996cdbda91b60108f67810ac4956557530908c1eb77fd93f543"
+},
+{
+"path": "candles/PF_OPUSD.json",
+"bytes": 39626,
+"sha256": "23a7cb1999091e3f5280f20bb2658da9eba59f2803c16c48375d89982b4b897d"
+},
+{
+"path": "candles/PF_ORDIUSD.json",
+"bytes": 38346,
+"sha256": "f3a8ce3cd05f50260a12d98b42e0b3d9b87b77eda2ac5a4f757a1b5906f61736"
+},
+{
+"path": "candles/PF_PENDLEUSD.json",
+"bytes": 38013,
+"sha256": "a9541ff867fb05fe0b0d176e3712356f382292988676806f52b3b3701b03885c"
+},
+{
+"path": "candles/PF_PENGUUSD.json",
+"bytes": 42352,
+"sha256": "051283de0a19677df4846a6a254acbff11178fd0c12075dbc3cd1a6c85033a34"
+},
+{
+"path": "candles/PF_PEOPLEUSD.json",
+"bytes": 41492,
+"sha256": "667a6fe95daf257235ca5f4df0e8a76679376ce44ce06296411142a524949e72"
+},
+{
+"path": "candles/PF_PEPEUSD.json",
+"bytes": 48993,
+"sha256": "4813d5cf46f96952abe580d4ade3da74267ac979f1b9f2e525be76055b11c6fb"
+},
+{
+"path": "candles/PF_PIXELUSD.json",
+"bytes": 40671,
+"sha256": "db8a22d28b14433c12b19879c513d46d419f099c55db790c6ab0c3d3829fd5c6"
+},
+{
+"path": "candles/PF_PNUTUSD.json",
+"bytes": 40422,
+"sha256": "80798ce38578a3fa02262524bf98e9d9ad59c927ff90037c7cbd7ad9ea766046"
+},
+{
+"path": "candles/PF_POLUSD.json",
+"bytes": 40597,
+"sha256": "b851b152386635ad908de5bb547c5a362d8b4c4114a07995ae48ac0c596253e0"
+},
+{
+"path": "candles/PF_POPCATUSD.json",
+"bytes": 40626,
+"sha256": "e42707e0351365aa98204b77b98d3e8b320c7473f9d6a4ac38a9fcec544819f7"
+},
+{
+"path": "candles/PF_PUMPUSD.json",
+"bytes": 42441,
+"sha256": "04aacf5d07c0b3112e52cbe5a60542faebe35c86463fb07f48170c1eb1bbf996"
+},
+{
+"path": "candles/PF_PYTHUSD.json",
+"bytes": 40567,
+"sha256": "cb9b851b5552564feaa4dcead7abcdadd3828ba0d41bbd80f649c5f06b56ca44"
+},
+{
+"path": "candles/PF_RENDERUSD.json",
+"bytes": 39719,
+"sha256": "f2daeb507d56d2b7ed76bbffaea1b0769acc2d6549b0d21e1d2db6e23deb444b"
+},
+{
+"path": "candles/PF_RSRUSD.json",
+"bytes": 42036,
+"sha256": "8825dc03f9234922557d578096170f2e5a69946455cfeba9362da0b66ad8de6c"
+},
+{
+"path": "candles/PF_RUNEUSD.json",
+"bytes": 38850,
+"sha256": "23fcb8d78b51663a0274d18c8ea225062a9405d7aa45d0ddc690f9735660e4ce"
+},
+{
+"path": "candles/PF_SAGAUSD.json",
+"bytes": 40163,
+"sha256": "d2f8771c215fa2d240e702c7e42a2a640bcba27e008eda5323cd1763e8120678"
+},
+{
+"path": "candles/PF_SANDUSD.json",
+"bytes": 39470,
+"sha256": "f5b4814b8826534c6bb01ebcac7794bfa5d2e2597917c41e79834f2f682415b6"
+},
+{
+"path": "candles/PF_SEIUSD.json",
+"bytes": 40574,
+"sha256": "560aceda1c3ffeb806caf94aadaf92b2eab4369b81198f6a828c81e4c6bd1f93"
+},
+{
+"path": "candles/PF_SHIBUSD.json",
+"bytes": 47361,
+"sha256": "877626177bac53962ee4f708c33f5c82f7dc66985746731c79c8e5e3cfabd58f"
+},
+{
+"path": "candles/PF_SNXUSD.json",
+"bytes": 38890,
+"sha256": "1e39caaabcb6f59aaa7b803bfc4903fecf913565dc95094e13588f8812e3142a"
+},
+{
+"path": "candles/PF_SOLUSD.json",
+"bytes": 39612,
+"sha256": "cea827b99659244bdb82ce03eeaf6b339da9d28afc19f3651524a7bdf87720b4"
+},
+{
+"path": "candles/PF_SPXUSD.json",
+"bytes": 39008,
+"sha256": "0959cf632c553eb5ee1d105c7229b5886618c44231c8d41b1c5b5c46e726f5db"
+},
+{
+"path": "candles/PF_STRKUSD.json",
+"bytes": 40657,
+"sha256": "767d44eacbb88858b9467f303cfbc563e94f281b689c691aceb7c4ca732679b1"
+},
+{
+"path": "candles/PF_STXUSD.json",
+"bytes": 39079,
+"sha256": "0c2b07d53c872ef4a62fd7f2b0c32258cd749e8c068af31dd4c48e4acca23c7f"
+},
+{
+"path": "candles/PF_SUIUSD.json",
+"bytes": 39365,
+"sha256": "da539eade372f9b0bc1b70f82fb2bb88b7642aff77ab2090a152e7fcda0bf40b"
+},
+{
+"path": "candles/PF_SUPERUSD.json",
+"bytes": 39036,
+"sha256": "2b1da64d9505cb2f6cebcf1f56ede0c78b17a02db9a74608e7ebc7ef368e9cb3"
+},
+{
+"path": "candles/PF_SUSHIUSD.json",
+"bytes": 39039,
+"sha256": "9657d3365266697c4985f1264d75e9cca36976d12a7fc5ed765e3e7002911499"
+},
+{
+"path": "candles/PF_SYRUPUSD.json",
+"bytes": 39527,
+"sha256": "5f3b04c984993dd16d093f23d2103c82fc2eb373b9230d13882f8a75bc6fb517"
+},
+{
+"path": "candles/PF_TAOUSD.json",
+"bytes": 39771,
+"sha256": "10273b76642c2d83c22f306e59bf676cb8db621a5c42c8dabf6992d2df87704d"
+},
+{
+"path": "candles/PF_TIAUSD.json",
+"bytes": 39891,
+"sha256": "64e1ad9140fee1d5984e3c6455388657c16ccb35393bb7ff700d940403928495"
+},
+{
+"path": "candles/PF_TRBUSD.json",
+"bytes": 37624,
+"sha256": "8f096459606285bd3d1ed8e6e74c7a8bb0316ca64b9d895301c40e4818f771e4"
+},
+{
+"path": "candles/PF_TRUMPUSD.json",
+"bytes": 38543,
+"sha256": "2b5bf45758125f73a010f9b6e83073643bb614c62d8023059d525ff119939564"
+},
+{
+"path": "candles/PF_TRXUSD.json",
+"bytes": 41633,
+"sha256": "462d8f4315e7d31cd143df6a4fb86ab023bf92c5c2f9c9dad2a156c5b4868b93"
+},
+{
+"path": "candles/PF_TURBOUSD.json",
+"bytes": 43695,
+"sha256": "c150ecf4a5aa2ebc09a97e93b51a37ebffa2d3dc64c3ee4aba907342198ee00a"
+},
+{
+"path": "candles/PF_UNIUSD.json",
+"bytes": 38587,
+"sha256": "da92675488de84cb730ae912bbcc904f1f1b26316855737f00ed8713599822f9"
+},
+{
+"path": "candles/PF_USUALUSD.json",
+"bytes": 40313,
+"sha256": "d6007bdc4a4b7dad30e3c939436728843326de5720382241d3ebd7436c319893"
+},
+{
+"path": "candles/PF_VIRTUALUSD.json",
+"bytes": 38993,
+"sha256": "760e71c8dba1632e2689ec3a7d44796fe448fe95d6b3c6891a312d8644036999"
+},
+{
+"path": "candles/PF_WIFUSD.json",
+"bytes": 39387,
+"sha256": "10294d802cd7b7ad2b211968e48ed3f257c2f046ef550c793d3c3375efcaf49b"
+},
+{
+"path": "candles/PF_WLDUSD.json",
+"bytes": 39152,
+"sha256": "3693999001c8cfe918b31dd4b859eac65ed480b1b35bb9bfe2dd2634526460e8"
+},
+{
+"path": "candles/PF_WLFIUSD.json",
+"bytes": 40453,
+"sha256": "f71f075bfac95d8a909a8ca9866ff4766e94cf5a93c8056f97054e0a9e2fcb6f"
+},
+{
+"path": "candles/PF_WUSD.json",
+"bytes": 40735,
+"sha256": "5d9559d4868fd5dd94aed8a4137dd404eea92ac4a8f493931a86c0e29d3faec0"
+},
+{
+"path": "candles/PF_XBTUSD.json",
+"bytes": 39621,
+"sha256": "a0fb1ad1ab2acaee647a7c574e20afded53c5faec8734fed4cedd82aa11c1694"
+},
+{
+"path": "candles/PF_XLMUSD.json",
+"bytes": 40709,
+"sha256": "576772b609d62d4782fc292c1e2b0ede5b70eaaf6d35f391ea3b13f842a8adfd"
+},
+{
+"path": "candles/PF_XMRUSD.json",
+"bytes": 39455,
+"sha256": "4a82b83adeb562fbaa343bfdc397a0f3dd46401d7999988d29e1b1a2f5cf4861"
+},
+{
+"path": "candles/PF_XPLUSD.json",
+"bytes": 39049,
+"sha256": "a459dd808be678a068546a49e53ad9c8e42b5e3263f03699a76af3ae40d55360"
+},
+{
+"path": "candles/PF_XRPUSD.json",
+"bytes": 40660,
+"sha256": "beda4760e110391fa93c8c17acf41356e751246f2a66724fe4ba47555624d85d"
+},
+{
+"path": "candles/PF_ZECUSD.json",
+"bytes": 40239,
+"sha256": "1c97664832f201363b2a31a749f90c322060d32fe2ff00c709c79158eab1fce1"
+},
+{
+"path": "candles/PF_ZENUSD.json",
+"bytes": 37975,
+"sha256": "bb7639fbc2cb21e33ebe21f079ab55e80bc012f2cc47f8d090cb05b7d6106e30"
+},
+{
+"path": "candles/PF_ZKUSD.json",
+"bytes": 41877,
+"sha256": "ab1f81ac0dc4642d0da6afd259dd03a668f5d77aa3b58bf4e5fcc24f5d84d9c3"
+},
+{
+"path": "candles/PF_ZROUSD.json",
+"bytes": 38744,
+"sha256": "16a693d8be79e943aa1b5a639bcc593c59347d7a66635ae37f8ea2c471ac56e6"
+},
+{
+"path": "executions/PF_AAVEUSD/2026-01-22.csv.gz",
+"bytes": 99233,
+"sha256": "940ab55f3db6a7c36f4b38ad0a1079c6833238484e898814c90513ee927f3aeb"
+},
+{
+"path": "executions/PF_AAVEUSD/2026-05-02.csv.gz",
+"bytes": 125334,
+"sha256": "93ad1fb817687b3eba0b118d53b9f0a584558efde1513139959da0b833f20c5b"
+},
+{
+"path": "executions/PF_AAVEUSD/2026-07-03.csv.gz",
+"bytes": 140676,
+"sha256": "1bd0467f12970943e7d851b6e389f4c4e94e09a8c0907a3d62f28ab9371cc181"
+},
+{
+"path": "executions/PF_AAVEUSD/2026-08-05.csv.gz",
+"bytes": 133925,
+"sha256": "caee371a6328f2ceacb9653f280637f2488c048c5a18c02c5cc5eee4c8d0a36c"
+},
+{
+"path": "executions/PF_AAVEUSD/2026-09-29.csv.gz",
+"bytes": 132427,
+"sha256": "afb8ed204027cc8c0f815cc121f38cda1f527a3d880a9495728c08f7014b9335"
+},
+{
+"path": "executions/PF_ACEUSD/2026-03-14.csv.gz",
+"bytes": 1482,
+"sha256": "2d7b8ea196fbff4138fe6934e119022ffd117b4be3eb17a416ea6f618c1148f9"
+},
+{
+"path": "executions/PF_ACEUSD/2026-05-24.csv.gz",
+"bytes": 545,
+"sha256": "107d293989e6fc52691a3ca4ffe5d309376d021f946522c423035973175e3775"
+},
+{
+"path": "executions/PF_ACEUSD/2026-05-27.csv.gz",
+"bytes": 219,
+"sha256": "c7128d18058e12e4bf56ed81bf1c59000d46baf1e33c1241c27d4ac77410513f"
+},
+{
+"path": "executions/PF_ACEUSD/2026-06-10.csv.gz",
+"bytes": 520,
+"sha256": "b6dfa18c0f9b8797ea277ac7f9931cd0528a2934ed8919ea346e99b459a5c55a"
+},
+{
+"path": "executions/PF_ACEUSD/2026-06-21.csv.gz",
+"bytes": 18730,
+"sha256": "7f28b089a9b3b2d51cc87ee4027b0704617fc833ab61ff605c26ea4effe40286"
+},
+{
+"path": "executions/PF_ADAUSD/2026-03-13.csv.gz",
+"bytes": 127841,
+"sha256": "f2f7c78797d7ca2df8fe453fbcd005b369947fac64bc571bf1151716f1959efe"
+},
+{
+"path": "executions/PF_ADAUSD/2026-04-14.csv.gz",
+"bytes": 134010,
+"sha256": "249f7928b6dba902fa1c31d7bc66c56773351597044bd2b227ed6dc0fba7793b"
+},
+{
+"path": "executions/PF_ADAUSD/2026-04-21.csv.gz",
+"bytes": 135624,
+"sha256": "22c9803f1ff4e494211e27ce4603391a1e9e76b4eccca80ea4371917dfb3b3b0"
+},
+{
+"path": "executions/PF_ADAUSD/2026-05-13.csv.gz",
+"bytes": 132186,
+"sha256": "ffdeb2267f190c185adf8816c433e35c1ea6426252a8a20619191e56631b2ed7"
+},
+{
+"path": "executions/PF_ADAUSD/2026-06-04.csv.gz",
+"bytes": 100083,
+"sha256": "12523a3d8084bc040802e93a442d1903f1be043e501a5003fb3cf1e827766ef5"
+},
+{
+"path": "executions/PF_ALGOUSD/2026-03-15.csv.gz",
+"bytes": 45838,
+"sha256": "144122ec9af539a348346f243d692676dccd6b01e4e1588f426941c3d5c477b4"
+},
+{
+"path": "executions/PF_ALGOUSD/2026-04-08.csv.gz",
+"bytes": 136021,
+"sha256": "809bf95fc6b98f9a509d9957633cc6f8dda582a79f640eee104481b3f524f606"
+},
+{
+"path": "executions/PF_ALGOUSD/2026-05-30.csv.gz",
+"bytes": 117564,
+"sha256": "d444fcc138243d261b9b3f182553621375ccee09b9f47bca5f558ec159e4ea35"
+},
+{
+"path": "executions/PF_ALGOUSD/2026-07-05.csv.gz",
+"bytes": 53604,
+"sha256": "7d8e885653bfb68d4cbb164ccb61c0bba98f640b3eea9259fd61ef4aefb0c42f"
+},
+{
+"path": "executions/PF_ALGOUSD/2026-07-26.csv.gz",
+"bytes": 22435,
+"sha256": "b1a4a02b562ec9b9d62eaf2641c8ff2d9315d851b9723038def6ee8b9d758a87"
+},
+{
+"path": "executions/PF_APEUSD/2026-04-18.csv.gz",
+"bytes": 108889,
+"sha256": "3cf0bccfba57338ce58ef1b5d907604886d097b3fee45b095ff8a8c1ff37e962"
+},
+{
+"path": "executions/PF_APEUSD/2026-06-09.csv.gz",
+"bytes": 45315,
+"sha256": "28696ffd9be337a15513a39b3483bb9423cf56158cc58103dfcf957a2b20b525"
+},
+{
+"path": "executions/PF_APEUSD/2026-07-15.csv.gz",
+"bytes": 131248,
+"sha256": "5ae532f56480ef0f11032547c0533df7d31cca1863c94a3fbf6030c2c97cfd7d"
+},
+{
+"path": "executions/PF_APEUSD/2026-08-03.csv.gz",
+"bytes": 5625,
+"sha256": "b7aad3f53635885e2ac4c05525d970a91544fdc4c631eca96b2fd1a495da999e"
+},
+{
+"path": "executions/PF_APEUSD/2026-08-11.csv.gz",
+"bytes": 42428,
+"sha256": "da9c42e51107c19ca7eb7d3f80451685c57152f6df4c92173d0262ac9b6412a0"
+},
+{
+"path": "executions/PF_APTUSD/2026-01-10.csv.gz",
+"bytes": 21534,
+"sha256": "2f5f2fbbf4d5f06550d7f2512b8a0e3b50a8b945e77e6dbca70cc5d87b979e7e"
+},
+{
+"path": "executions/PF_APTUSD/2026-01-14.csv.gz",
+"bytes": 79653,
+"sha256": "3d3cba677d991de53793e97f04f6afeb7047ab410d765ef395eb9628caccab4a"
+},
+{
+"path": "executions/PF_APTUSD/2026-02-26.csv.gz",
+"bytes": 130957,
+"sha256": "7755fe5b55efe8281d1c6a076aad16c1331a50c4408cb9aac9aafdba7f5e6973"
+},
+{
+"path": "executions/PF_APTUSD/2026-03-01.csv.gz",
+"bytes": 132863,
+"sha256": "cc347ac471dfc1383450ba6510e7a9eb450d2d95c2646a85b9be6a0b9c2b15a0"
+},
+{
+"path": "executions/PF_APTUSD/2026-08-12.csv.gz",
+"bytes": 82061,
+"sha256": "1f122c0ea0a67f1f1b728102e9bd4a248459b8e6a94f832aa08936b9ad2c496c"
+},
+{
+"path": "executions/PF_ARBUSD/2026-01-30.csv.gz",
+"bytes": 139592,
+"sha256": "f82948eac0cb2e3864c2f20d480d6ab0e93c24024790bf41fa0dbe4645cbe603"
+},
+{
+"path": "executions/PF_ARBUSD/2026-03-22.csv.gz",
+"bytes": 88492,
+"sha256": "70d34ee9727e218d6535e2412fcb302948a41f59bb396245011c3cdee40d965a"
+},
+{
+"path": "executions/PF_ARBUSD/2026-04-13.csv.gz",
+"bytes": 81469,
+"sha256": "bc261c2ccdeacff112b99ff9603736ae0fa3df8ef2b65efc693389bf6ca11249"
+},
+{
+"path": "executions/PF_ARBUSD/2026-07-13.csv.gz",
+"bytes": 129257,
+"sha256": "a93f8dd85b5dcd606f7642151f3431b63bff1399f8271d65853228cc148a7b5e"
+},
+{
+"path": "executions/PF_ARBUSD/2026-09-09.csv.gz",
+"bytes": 129608,
+"sha256": "5200de814d2cc1c55e4ae1b75ada24fed11929c6027a83a50aa229cad0ec6788"
+},
+{
+"path": "executions/PF_ASTERUSD/2026-01-04.csv.gz",
+"bytes": 7411,
+"sha256": "de8c63bd3a9e836e19f5eb48dd137e7f549dcf904b3b3658100c583ef5bdfdae"
+},
+{
+"path": "executions/PF_ASTERUSD/2026-02-03.csv.gz",
+"bytes": 27702,
+"sha256": "4c3294e673e498f158c9743a1eb1c2647b6b47a4ab461f1106e2abed81406474"
+},
+{
+"path": "executions/PF_ASTERUSD/2026-05-10.csv.gz",
+"bytes": 20952,
+"sha256": "18ae62e0834b627023928e812c974b46350bfed161ff5c385aac1f78889542f8"
+},
+{
+"path": "executions/PF_ASTERUSD/2026-05-27.csv.gz",
+"bytes": 6837,
+"sha256": "2e42f4a752b7e7bb0c2f86328b3ff28f5f7d30ae2956beb35fd96c4f4c760c31"
+},
+{
+"path": "executions/PF_ASTERUSD/2026-08-12.csv.gz",
+"bytes": 2990,
+"sha256": "c0ac58bf6cb6fb9a590b482b4c0c2bdf1885ea881b514328ab65e48cba7da075"
+},
+{
+"path": "executions/PF_ATOMUSD/2026-02-28.csv.gz",
+"bytes": 136181,
+"sha256": "822dc6769e517aa332fbd922f7aa820c32917f4118d14892f7d6772e778766e7"
+},
+{
+"path": "executions/PF_ATOMUSD/2026-03-06.csv.gz",
+"bytes": 38202,
+"sha256": "479fd99e9c8cc30cd1a835be323e2a7a3533b7d0adab32a7cedc489106e03c5f"
+},
+{
+"path": "executions/PF_ATOMUSD/2026-04-07.csv.gz",
+"bytes": 49168,
+"sha256": "97f587a2c4140310b9f2ca94437d378852b13ffe3609cc7684442b6674e8462e"
+},
+{
+"path": "executions/PF_ATOMUSD/2026-05-20.csv.gz",
+"bytes": 58581,
+"sha256": "61f60893baac4e48732055d7d5c6c337b614d405f070ffc438c94ecdbebff039"
+},
+{
+"path": "executions/PF_ATOMUSD/2026-08-18.csv.gz",
+"bytes": 65972,
+"sha256": "2de8496f82472b9cc1625e6c7c3bb51bf32c06e1dbe4f97ef1a6ae90d0daa816"
+},
+{
+"path": "executions/PF_AVAXUSD/2026-01-13.csv.gz",
+"bytes": 135175,
+"sha256": "d3fbad3fd90a807253cb357939d61dc6c8cbdf261e5310b9d45eb3549f98fd34"
+},
+{
+"path": "executions/PF_AVAXUSD/2026-02-23.csv.gz",
+"bytes": 130598,
+"sha256": "a5221f10e9005f2c3fee3fdad64bc93539055d9162e3b28ddec7cfdb741cc622"
+},
+{
+"path": "executions/PF_AVAXUSD/2026-06-17.csv.gz",
+"bytes": 140785,
+"sha256": "a9205c87784708f349d2f34ddfadf25bbdcd3bf1f0546872c45fd8e3375085af"
+},
+{
+"path": "executions/PF_AVAXUSD/2026-07-07.csv.gz",
+"bytes": 136651,
+"sha256": "136e5df3656fca508739a6bc565f7c7d93bf597e7dc6f1a549879bdb675e3946"
+},
+{
+"path": "executions/PF_AVAXUSD/2026-07-24.csv.gz",
+"bytes": 128179,
+"sha256": "c0cd419d1704faf816b0a9515f82187230040e98f5f4887aa9a5067eacf12002"
+},
+{
+"path": "executions/PF_AXSUSD/2026-01-22.csv.gz",
+"bytes": 119306,
+"sha256": "987b0fda9a65886cf92a891ddcf340c13363248685f790668ea191257055d3da"
+},
+{
+"path": "executions/PF_AXSUSD/2026-01-29.csv.gz",
+"bytes": 113418,
+"sha256": "59d0d77e26b8878dc31cf2c5c8a99d4452954f2deae0811bf390d71b5be91a68"
+},
+{
+"path": "executions/PF_AXSUSD/2026-05-29.csv.gz",
+"bytes": 13401,
+"sha256": "ea04508acfa26e2456478162c3f0afe9c4fae2a5f6c483013fae73b8ea326afb"
+},
+{
+"path": "executions/PF_AXSUSD/2026-07-22.csv.gz",
+"bytes": 44469,
+"sha256": "b3f5fae874c15c105e3429a24b4301609c72e71821e4f4cae33e6f0b98df9415"
+},
+{
+"path": "executions/PF_AXSUSD/2026-08-23.csv.gz",
+"bytes": 56960,
+"sha256": "b574c2579a9a295a093b57e3821a711511ebf9444196fb9996f75592cd334711"
+},
+{
+"path": "executions/PF_BCHUSD/2026-01-16.csv.gz",
+"bytes": 131856,
+"sha256": "9b6fd0cdb4160718cdd57a52e9972ba5bc84d50add0bbac1c30c8a37b07077fc"
+},
+{
+"path": "executions/PF_BCHUSD/2026-01-20.csv.gz",
+"bytes": 132021,
+"sha256": "b634747b1c4ecfdb00b20ad80a1c330026c061adf35680e606b92dbe4b46f63e"
+},
+{
+"path": "executions/PF_BCHUSD/2026-01-23.csv.gz",
+"bytes": 132875,
+"sha256": "891587930274aeba0e39644258719bd3657c0c954992deb735ee4593536b64a3"
+},
+{
+"path": "executions/PF_BCHUSD/2026-02-17.csv.gz",
+"bytes": 123269,
+"sha256": "4db6f44a32674bddcb6fb8ead9e67c2aca28596061a99d5d9ef658374c540865"
+},
+{
+"path": "executions/PF_BCHUSD/2026-07-01.csv.gz",
+"bytes": 135761,
+"sha256": "6689991f64495398644be1d322a3e20793f97d5d23d59fd808bd8cd29b17bcb3"
+},
+{
+"path": "executions/PF_BIOUSD/2026-02-13.csv.gz",
+"bytes": 1589,
+"sha256": "aa7fa7c92f869ca061f7f3e606472de5a5d4a00141c4583e7b16ef9afdbe0cf4"
+},
+{
+"path": "executions/PF_BIOUSD/2026-06-01.csv.gz",
+"bytes": 6552,
+"sha256": "775c2bea51fbde3c2001da9d243f96709aeb589d60cd705c302ab96ebf0002d9"
+},
+{
+"path": "executions/PF_BIOUSD/2026-08-19.csv.gz",
+"bytes": 8056,
+"sha256": "356d00cbd7fc6be41b1284fbe77d03d95c4e8bc67035b1d9a84de7ab82a95435"
+},
+{
+"path": "executions/PF_BIOUSD/2026-08-24.csv.gz",
+"bytes": 1233,
+"sha256": "d5ba9eec8140abd9d7e6f1348bb1755dadd7af9acdbe46c5c6a7fa8edda4483f"
+},
+{
+"path": "executions/PF_BIOUSD/2026-09-11.csv.gz",
+"bytes": 1506,
+"sha256": "fc3f238d29b21b8388873fa51fd5a32e1c9d449afbf7d812992551e00cdcdc8f"
+},
+{
+"path": "executions/PF_BNBUSD/2026-03-03.csv.gz",
+"bytes": 123274,
+"sha256": "a3dc79b3344b97892f04196143be40ba6526a76fadd62f5e8a9a1428c025d34b"
+},
+{
+"path": "executions/PF_BNBUSD/2026-03-10.csv.gz",
+"bytes": 121175,
+"sha256": "89e3dfff7e29e584adcb801cc55f0b15cd50980ffc831330b8d6c9d33bc0566e"
+},
+{
+"path": "executions/PF_BNBUSD/2026-05-12.csv.gz",
+"bytes": 136580,
+"sha256": "746b67dc41400912f3a3eba59f20087b982577de176f5feae238eeb37bf8c1e8"
+},
+{
+"path": "executions/PF_BNBUSD/2026-05-26.csv.gz",
+"bytes": 125751,
+"sha256": "14ff3b7fbb3cbf3d673ae9cbcd93e3557b07b4a13c37684cf1383b732534f1d9"
+},
+{
+"path": "executions/PF_BNBUSD/2026-08-04.csv.gz",
+"bytes": 124862,
+"sha256": "b1e52f6f9bb1e31c33a7b14cfc83b82116f0f30886e433f70b71fbf11f6a5971"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-03-19.csv.gz",
+"bytes": 10864,
+"sha256": "5f7ee1a4a21ead1a8fd4a34276c758a71b1878a29d3f10a3d70cab305f07e1b0"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-04-05.csv.gz",
+"bytes": 4317,
+"sha256": "d251ca632f45a6b235f1a1bc6d3f62d574330d75568b2cfcc05e60eed9248021"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-04-24.csv.gz",
+"bytes": 17150,
+"sha256": "82ac6663f9fbdc14a7afc3cd66902a074e7dc7772ff93905b3394bbc210da1f7"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-06-09.csv.gz",
+"bytes": 9244,
+"sha256": "989197ffbe9adabf061687efc7050e7f9e67ada8192f09ed97731933c4c74808"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-08-01.csv.gz",
+"bytes": 103495,
+"sha256": "d2b9ba8a3e383902a1bca616af2aeb2a51aec0572978f9cda28a2af901a178b2"
+},
+{
+"path": "executions/PF_BONKUSD/2026-01-07.csv.gz",
+"bytes": 91285,
+"sha256": "67425873bf33e4e44daff73421d235ff6d19257a70ac16d81af95335d520a5f0"
+},
+{
+"path": "executions/PF_BONKUSD/2026-01-08.csv.gz",
+"bytes": 70009,
+"sha256": "4724e4c0881995200185120ae74704fc41af4235c9271403ec9c04e8c3ee7404"
+},
+{
+"path": "executions/PF_BONKUSD/2026-04-01.csv.gz",
+"bytes": 10602,
+"sha256": "752be713b0637f2c48f4605a2c18f40198e3924a08c288b1fc9d1948eed0b081"
+},
+{
+"path": "executions/PF_BONKUSD/2026-04-09.csv.gz",
+"bytes": 26035,
+"sha256": "7f5074dada20b0af2526517048f100eb2f3dc370c6e0cf846927824b28f2062f"
+},
+{
+"path": "executions/PF_BONKUSD/2026-09-28.csv.gz",
+"bytes": 40890,
+"sha256": "7c90c49fd11a361233150ba9fbe77bab6aff9ce3649b266ec7f8724dc48a6b2e"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-01-08.csv.gz",
+"bytes": 6564,
+"sha256": "a906d0a18a31d8fa719cce70a99824a53c73966103f7b4f090f6b21284c59f00"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-03-29.csv.gz",
+"bytes": 4219,
+"sha256": "4cc4ee4fa43718d1340cfd602b3bf3b2259e2af8d253aefd2c2d0f28a0e6495c"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-05-18.csv.gz",
+"bytes": 3536,
+"sha256": "073b7533a2e23128fe63601521ea30f626b1d1744e03687a3d049fee32854fd6"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-08-28.csv.gz",
+"bytes": 5958,
+"sha256": "b4e0e11c5b53fffe76ff010a8e4b05f41fdf09bfb8af667035ffb1a003fd8dd4"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-09-17.csv.gz",
+"bytes": 4345,
+"sha256": "b6f55041bd26ab99d5778bf1c310219ac8d796246c485b0efc9395692b45190c"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-02-03.csv.gz",
+"bytes": 95,
+"sha256": "ed566441729d95b39ae8304eb607205c5695ef7098aa48a254acc1ca9270eb47"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-06-11.csv.gz",
+"bytes": 2785,
+"sha256": "96440ae64cb030f004aade1cf6fec86edf7c03824dd5961fcd153b11e2eab633"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-07-28.csv.gz",
+"bytes": 2509,
+"sha256": "9d5fb7bf6e2b450212fe0c390a3a5c8e7550d86b50ffa613690c446c3bb29421"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-07-31.csv.gz",
+"bytes": 2856,
+"sha256": "2e64ee18e8093476c2bab9e9d0f37a4524260b04b9244848366b1512fa6da5f0"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-08-14.csv.gz",
+"bytes": 990,
+"sha256": "19f8342facc5fea33648b3180bf3091fadda7a7681bf699752b390b7e272d075"
+},
+{
+"path": "executions/PF_CATIUSD/2026-01-11.csv.gz",
+"bytes": 95,
+"sha256": "08c8a16ce954b89ea6e1020401d129529cadf1b1b2dc54aa568f108696b6d109"
+},
+{
+"path": "executions/PF_CATIUSD/2026-05-23.csv.gz",
+"bytes": 211,
+"sha256": "95d06025183304db8ffaf896f9e664761972c301487805098e3864803108e0f7"
+},
+{
+"path": "executions/PF_CATIUSD/2026-05-25.csv.gz",
+"bytes": 212,
+"sha256": "47af524fff3ef9169eb61c93266fed9232a2f4feea594be563f7c53ebd92d840"
+},
+{
+"path": "executions/PF_CATIUSD/2026-06-18.csv.gz",
+"bytes": 10484,
+"sha256": "2e0d095fe794ee0b22ecae8506a4fe466488386d4ecb917b6cd2d8cee1bc0a35"
+},
+{
+"path": "executions/PF_CATIUSD/2026-08-05.csv.gz",
+"bytes": 655,
+"sha256": "3c09dfa44b6881cf92c6fcbeb39f523592b42cf0b707bcd345c58c4848ed287b"
+},
+{
+"path": "executions/PF_CFXUSD/2026-01-24.csv.gz",
+"bytes": 10813,
+"sha256": "585e086f2c23afee86f8c2b4e725e3bbf35250a76d7069163a3f75313a4f3b00"
+},
+{
+"path": "executions/PF_CFXUSD/2026-04-22.csv.gz",
+"bytes": 1360,
+"sha256": "828ce3744b179444a2e1049ece1593d8b016ae76f77816c0eafed00be3f6ef7e"
+},
+{
+"path": "executions/PF_CFXUSD/2026-06-11.csv.gz",
+"bytes": 6897,
+"sha256": "d2b15f9a0cc213a42dff2475d7d891c32c0e0d39be92c850bebdad87e5d5d37b"
+},
+{
+"path": "executions/PF_CFXUSD/2026-07-04.csv.gz",
+"bytes": 8936,
+"sha256": "b70efd91caa278b8fe8bcb8ec9e1ac371e498e38106a1edd5abc9b08e4565632"
+},
+{
+"path": "executions/PF_CFXUSD/2026-07-27.csv.gz",
+"bytes": 1364,
+"sha256": "943db961649db5dc5b65732da1e9d801ed2d6c6be43928eba357002867bf64a4"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-01-27.csv.gz",
+"bytes": 502,
+"sha256": "3f9c19804ee60a97171b06b8abe29f1bb2e655e25485399e4f5aae4707916530"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-06-16.csv.gz",
+"bytes": 3102,
+"sha256": "51cd90fe58764a4b93eace0a138bb71e3d41265148777b8deb296d65e31922ae"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-07-02.csv.gz",
+"bytes": 3235,
+"sha256": "7349569f757302c24f2223d4fd6cb4face69fb16ba56fbec1388fc8a39e41039"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-08-12.csv.gz",
+"bytes": 1458,
+"sha256": "e414bd03a193441cc639e02ae7587e24c31abe52305e49a2896e8e14b44b1b21"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-09-21.csv.gz",
+"bytes": 12975,
+"sha256": "40ec58332968ac63f0e007c97ca4dcb8f62b9a0f02244c127aef4ac2417dc1a9"
+},
+{
+"path": "executions/PF_COMPUSD/2026-01-30.csv.gz",
+"bytes": 2238,
+"sha256": "b824eb7530539903d77d797f46c784932e44ecf58b0909eda456cca6715c14eb"
+},
+{
+"path": "executions/PF_COMPUSD/2026-03-30.csv.gz",
+"bytes": 6764,
+"sha256": "d100376ac89c2f2efcdc215b98fb8331f1dc6cbd2a4bc1eac4b9c81420296657"
+},
+{
+"path": "executions/PF_COMPUSD/2026-04-04.csv.gz",
+"bytes": 9920,
+"sha256": "c1e98222a6dde709e12726ba759da0b2a07f3fbbc30ce87be28086222de34b77"
+},
+{
+"path": "executions/PF_COMPUSD/2026-04-28.csv.gz",
+"bytes": 37014,
+"sha256": "9f43337114ab8ebc8eb8d73111a907f7afa15a82e8f123cf88fb3078cbef443c"
+},
+{
+"path": "executions/PF_COMPUSD/2026-06-25.csv.gz",
+"bytes": 19194,
+"sha256": "27bbab01d4bdec54b37933abe5cdad45d8487b37617756a4b3ef4fb0b125e7d9"
+},
+{
+"path": "executions/PF_CRVUSD/2026-01-11.csv.gz",
+"bytes": 130261,
+"sha256": "0780fe2d63fe3bebe0883dfc03788b0f6fba035a9550f601aaf000b97ec0a834"
+},
+{
+"path": "executions/PF_CRVUSD/2026-04-18.csv.gz",
+"bytes": 130251,
+"sha256": "206eab296b6fe07010af92445fcd6441053a7116332044fa0b8f7c1b2152f383"
+},
+{
+"path": "executions/PF_CRVUSD/2026-04-21.csv.gz",
+"bytes": 128380,
+"sha256": "6ce43adb01490ff93e998156f02d8833983db6cd3e7a2bf4666c2f2fc46e2fab"
+},
+{
+"path": "executions/PF_CRVUSD/2026-05-22.csv.gz",
+"bytes": 135143,
+"sha256": "8c429ddc3076659e8b3eaf0c8c3c25985c04c7c3fae3d9170c9835b5fc2307df"
+},
+{
+"path": "executions/PF_CRVUSD/2026-09-29.csv.gz",
+"bytes": 127056,
+"sha256": "03928262eee5a0a6a0ebcf5733b27a9896efe430e3110684838279181af253c0"
+},
+{
+"path": "executions/PF_DASHUSD/2026-06-06.csv.gz",
+"bytes": 97159,
+"sha256": "c7968d3832b7a9f5074f85e48dab301d4c2beb58aeff7e559d0cc0b58dedeecf"
+},
+{
+"path": "executions/PF_DASHUSD/2026-06-28.csv.gz",
+"bytes": 73394,
+"sha256": "36e8702e232b0adcd308cec8dac91fdb01e28d72d6ff4fbdeb2868eee5ca2878"
+},
+{
+"path": "executions/PF_DASHUSD/2026-07-26.csv.gz",
+"bytes": 22212,
+"sha256": "e78120d196f2ceb18cfa0303d88e75379ecaf39cbdcffc7df66ebf778501b596"
+},
+{
+"path": "executions/PF_DASHUSD/2026-08-03.csv.gz",
+"bytes": 64223,
+"sha256": "45bd9df25396792b4c69c74159edb0e8d1bccddbedeefd33d2f26ee1775687ba"
+},
+{
+"path": "executions/PF_DASHUSD/2026-09-06.csv.gz",
+"bytes": 121762,
+"sha256": "22f8003715e30e9fc42ac841a5cefe28e6cccafc6a759468fc4a1f08d8817579"
+},
+{
+"path": "executions/PF_DOGEUSD/2026-01-22.csv.gz",
+"bytes": 133839,
+"sha256": "018cbd2cc80b2a74a975cf6b23c3230fa089ac3112da7b873217737f9b2cfa50"
+},
+{
+"path": "executions/PF_DOGEUSD/2026-04-06.csv.gz",
+"bytes": 126316,
+"sha256": "abdc3ecd4b0c7294ad72aa1ae6e3fd090c1f7496e6681ef5fdf43506a961036b"
+},
+{
+"path": "executions/PF_DOGEUSD/2026-04-09.csv.gz",
+"bytes": 126777,
+"sha256": "0bdb6ac399293c72dd4d4f7d8e7b7b486ca31ab0a94d6a4d9c21bdcd29289d92"
+},
+{
+"path": "executions/PF_DOGEUSD/2026-06-04.csv.gz",
+"bytes": 132650,
+"sha256": "b14b5e7dd301772c49dbdf2dbe5e48da305e17b112a0a86d1d778c80c12bc507"
+},
+{
+"path": "executions/PF_DOGEUSD/2026-09-28.csv.gz",
+"bytes": 131692,
+"sha256": "7b395032baefdf6231c294a69bd997f42e82361f788d6fd1a66a2c4095353830"
+},
+{
+"path": "executions/PF_DOTUSD/2026-01-15.csv.gz",
+"bytes": 137994,
+"sha256": "f176552074c025e3f0a0ec29dd9952cd01c4dab6b145db358902f3e4f50987b0"
+},
+{
+"path": "executions/PF_DOTUSD/2026-01-16.csv.gz",
+"bytes": 133684,
+"sha256": "da3ab91366dfc5750ab185d1da7b0f1f2cc09d96633c0219e06ec35020d0b213"
+},
+{
+"path": "executions/PF_DOTUSD/2026-02-03.csv.gz",
+"bytes": 134019,
+"sha256": "1556a8f8f49acbbe34aa0bca04740ad2670575ac079b5657a19a7ae024711348"
+},
+{
+"path": "executions/PF_DOTUSD/2026-07-15.csv.gz",
+"bytes": 133921,
+"sha256": "b8292fca34fdd6cf6a34e277cbe8b9093aa971e07a5f4abcdc94e9cff779efe3"
+},
+{
+"path": "executions/PF_DOTUSD/2026-07-26.csv.gz",
+"bytes": 134184,
+"sha256": "970582c618671c4cabfd4a63f737e7a29c9e14f038ca62f156148a5063d9b284"
+},
+{
+"path": "executions/PF_DYDXUSD/2026-02-11.csv.gz",
+"bytes": 83255,
+"sha256": "dfdd21919e65a9989b82ebe89ce4ca766ad95ead2ae4db1f17d898625b076429"
+},
+{
+"path": "executions/PF_DYDXUSD/2026-05-20.csv.gz",
+"bytes": 79269,
+"sha256": "508c8e8e8eebffa0c259fb2b13739f0dbbc67ae9a419a3509b30a1e82bfb6d2c"
+},
+{
+"path": "executions/PF_DYDXUSD/2026-05-25.csv.gz",
+"bytes": 65449,
+"sha256": "5e76882d445919a082db79ba87fe9fac44621369ccdc9f70cb3ecbd7c6bfa780"
+},
+{
+"path": "executions/PF_DYDXUSD/2026-06-27.csv.gz",
+"bytes": 116562,
+"sha256": "fee9d2531b3876719a31578d6d6f1455b9fb0c5768de65523f0baad7889db1a2"
+},
+{
+"path": "executions/PF_DYDXUSD/2026-08-01.csv.gz",
+"bytes": 50809,
+"sha256": "67c309a926c99fdd74076aa5f593af87dc4d3f5a09b6c9aca82dd07b15768ed2"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-01-05.csv.gz",
+"bytes": 8327,
+"sha256": "fbae811f600074762105e1b0a1ae8a7db3db8335ba059557434492954552354d"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-01-09.csv.gz",
+"bytes": 3009,
+"sha256": "60e90563e0fcf954270a78f0da773270dba71d84fe6959434b268b61130dcf18"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-03-19.csv.gz",
+"bytes": 9756,
+"sha256": "b09659f85e03f05819a4cdb6fde5ff932750f29b13e0654f7df45b7267ae739a"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-05-02.csv.gz",
+"bytes": 549,
+"sha256": "de6bc63bde044c071a83df69dc70dbd8fca20af7f1a67b431eeeeb0f43755a77"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-09-21.csv.gz",
+"bytes": 24037,
+"sha256": "1fd3af33c1fb520a79d60cee1f3d2213fd650b6e9c9c00de126c033735dfebbd"
+},
+{
+"path": "executions/PF_ENAUSD/2026-01-16.csv.gz",
+"bytes": 41009,
+"sha256": "ab26094670f6385561503d9efc1c9506d79307021f4806d05ac27d1dc50ad780"
+},
+{
+"path": "executions/PF_ENAUSD/2026-02-14.csv.gz",
+"bytes": 61501,
+"sha256": "3b921e721e46f5249c6cd976c3406e08b2444c213edf021f1e9e32192886b642"
+},
+{
+"path": "executions/PF_ENAUSD/2026-03-15.csv.gz",
+"bytes": 18292,
+"sha256": "f003b64ed3ef1d37ce8f8fe93eeb330c37dd978f817c85c8d67ae6b40653af02"
+},
+{
+"path": "executions/PF_ENAUSD/2026-05-17.csv.gz",
+"bytes": 84337,
+"sha256": "ce5cdcb818a1575fe3345f7cd5fef0c084dc30e724e0b0f58c887949029c7dd6"
+},
+{
+"path": "executions/PF_ENAUSD/2026-09-06.csv.gz",
+"bytes": 125542,
+"sha256": "21f6ba95137a66f5c296b194f1b0482e91a0dd56b53a2547b1ec0a5d5dcadefe"
+},
+{
+"path": "executions/PF_ENSUSD/2026-01-28.csv.gz",
+"bytes": 15182,
+"sha256": "621b6e53c596f08c544f76791f6f87aec50a343245c96cf88a5e44f5023ae747"
+},
+{
+"path": "executions/PF_ENSUSD/2026-06-11.csv.gz",
+"bytes": 31923,
+"sha256": "a267e0784cbb87d2b80a99a5421ca6184e2bfb6d825fc14c31149403e07b92f8"
+},
+{
+"path": "executions/PF_ENSUSD/2026-07-08.csv.gz",
+"bytes": 16871,
+"sha256": "2add8ead2bcaaed9e057d7e64a3da00047d78e4048c2c2d38cf6afa7e2800082"
+},
+{
+"path": "executions/PF_ENSUSD/2026-07-25.csv.gz",
+"bytes": 9936,
+"sha256": "ccc21392c68c78756b4c6e28a65e5d7aa7d6e75a6365de0c63b81c5a64946a5d"
+},
+{
+"path": "executions/PF_ENSUSD/2026-08-07.csv.gz",
+"bytes": 7948,
+"sha256": "e5c85bb0dc01f7c1cec40005a68eeb94bff91edafe0fa3b79627380152274932"
+},
+{
+"path": "executions/PF_ETCUSD/2026-06-01.csv.gz",
+"bytes": 41985,
+"sha256": "61f2ff0dc0b38f295c0c786bdf8ad1e6bed8528b645097d2f4c854148ceff2c7"
+},
+{
+"path": "executions/PF_ETCUSD/2026-06-16.csv.gz",
+"bytes": 19856,
+"sha256": "f165d82f3e60bd9897c4654a4ad68632a273d8a3bc4fe2ae29d46396722a7f5d"
+},
+{
+"path": "executions/PF_ETCUSD/2026-07-24.csv.gz",
+"bytes": 119798,
+"sha256": "4cfc110df24682c30d715952baef99df8bf16fa9a48496c15a35f69af32129b7"
+},
+{
+"path": "executions/PF_ETCUSD/2026-08-22.csv.gz",
+"bytes": 139965,
+"sha256": "a8bdb7dff0c660668dde545892431ff97aa763f11d714aaadb374f95076a5f17"
+},
+{
+"path": "executions/PF_ETCUSD/2026-09-14.csv.gz",
+"bytes": 49339,
+"sha256": "f444903c85358b178dba550b847ba9738acdc78883c40b3b44888a573bd893ca"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-01-18.csv.gz",
+"bytes": 952,
+"sha256": "c3a9b6f3db73c64977d97309fe032165ec412b0402cf278132b3791c0e075975"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-05-01.csv.gz",
+"bytes": 1040,
+"sha256": "d3dedecd354aa0683a9c82d24aa6ca75c5209425e2c46f23fac086640cfd7083"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-05-22.csv.gz",
+"bytes": 2790,
+"sha256": "f935bd428f28c023b63a357a962c509864dda0066a9700cecafe319cc5c4f07b"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-08-07.csv.gz",
+"bytes": 35030,
+"sha256": "0fe95e96a8d776e9e770da6dd0011e352e0b954e86eebffb2c8a7a18ce2f312a"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-09-04.csv.gz",
+"bytes": 18964,
+"sha256": "a6998e6ba7ef1653dc5551b30b6f8c12fc399adc957b3ebdad29a50a39a6c212"
+},
+{
+"path": "executions/PF_ETHUSD/2026-01-29.csv.gz",
+"bytes": 121548,
+"sha256": "347e81555136eea776f7652f775266a6fc5d05f3cc92d51018134f3f144ae109"
+},
+{
+"path": "executions/PF_ETHUSD/2026-05-16.csv.gz",
+"bytes": 129246,
+"sha256": "11870e63460c5a6538ab97b5623bf8b33e9c2485284d29bf32b137e9e2d52124"
+},
+{
+"path": "executions/PF_ETHUSD/2026-05-29.csv.gz",
+"bytes": 134586,
+"sha256": "c8c3fa44b2d5834dc11cb10a0233ef44acd36513bfe2b4c55f8b6f2260391ee0"
+},
+{
+"path": "executions/PF_ETHUSD/2026-06-24.csv.gz",
+"bytes": 122870,
+"sha256": "c90af2f9896238b20fa86aef6185e0f75b7d353dc70baa490b781cd5d037eee1"
+},
+{
+"path": "executions/PF_ETHUSD/2026-07-24.csv.gz",
+"bytes": 119896,
+"sha256": "125efbb329476239e074cf578911468e20fecfc9507746273368530dfefe8ba0"
+},
+{
+"path": "executions/PF_FARTCOINUSD/2026-01-20.csv.gz",
+"bytes": 128845,
+"sha256": "1d2618d2ea29d57cf93e597bd44d2dc7247f039c7981a643ea9631b8971d8f4f"
+},
+{
+"path": "executions/PF_FARTCOINUSD/2026-03-22.csv.gz",
+"bytes": 124163,
+"sha256": "864d923fc39f3a8d9ccc768083075290ac489eef598aecf414fb360457da1f2a"
+},
+{
+"path": "executions/PF_FARTCOINUSD/2026-05-22.csv.gz",
+"bytes": 128437,
+"sha256": "f4dc69bc4d5329b78c12e41a69a39d3f2e3423bdb7899bc02832687e273e737d"
+},
+{
+"path": "executions/PF_FARTCOINUSD/2026-06-01.csv.gz",
+"bytes": 133475,
+"sha256": "88ae9091aa421b1905c4f32342d2530434ae47f4adb130c15394d602f8ade85f"
+},
+{
+"path": "executions/PF_FARTCOINUSD/2026-09-08.csv.gz",
+"bytes": 131973,
+"sha256": "383c0cc7a4a4782093fc93219df25708a0cfa76524a13b95e784a515374d92f7"
+},
+{
+"path": "executions/PF_FETUSD/2026-02-10.csv.gz",
+"bytes": 25766,
+"sha256": "172b214e8c86717d1e368c5594fafc25fdf35aae41ceccf5dca50abaf72a419d"
+},
+{
+"path": "executions/PF_FETUSD/2026-04-18.csv.gz",
+"bytes": 71907,
+"sha256": "a1d679f725ebe09060421aadf49f89f4fdb58d4f98a30963536f48822de0e082"
+},
+{
+"path": "executions/PF_FETUSD/2026-05-09.csv.gz",
+"bytes": 48492,
+"sha256": "65cab931b3f06c1555231106b93053d9d56a7b40aff7898d8354b0b3b0babcc0"
+},
+{
+"path": "executions/PF_FETUSD/2026-07-05.csv.gz",
+"bytes": 119201,
+"sha256": "7b5c373e33b8426891eb4b44c6f5fd3af022d3dd002e9b3e4b6d52ef56636e50"
+},
+{
+"path": "executions/PF_FETUSD/2026-09-06.csv.gz",
+"bytes": 130356,
+"sha256": "e1d5c85aa7eb857b50c12681500559efbbff63de4ba280de164e70c086a30e14"
+},
+{
+"path": "executions/PF_FILUSD/2026-01-12.csv.gz",
+"bytes": 145823,
+"sha256": "c3d2126016e82748f81284e7c1f80bb96160ecfb0a0ada3d7e6b19e8fde3778c"
+},
+{
+"path": "executions/PF_FILUSD/2026-01-23.csv.gz",
+"bytes": 143093,
+"sha256": "0d69d6ff480027d06c39fc9fdfc92057e792686d270448e72bc4b6b2a5dfa1b7"
+},
+{
+"path": "executions/PF_FILUSD/2026-02-19.csv.gz",
+"bytes": 134192,
+"sha256": "30559ceffaf9792d7cdbdfd2590eaa6d659100cfafbfbb7698ce72c6cd5722a6"
+},
+{
+"path": "executions/PF_FILUSD/2026-05-31.csv.gz",
+"bytes": 126875,
+"sha256": "d30e2eb67b32ede0fd8379a05a5212a758b5ab6c32193f584c90b9396102ed38"
+},
+{
+"path": "executions/PF_FILUSD/2026-07-23.csv.gz",
+"bytes": 120425,
+"sha256": "34b69d1bf23bdd8e2c64a88759bd0ce10f99bc48a041809a4104b58f767c1b74"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-06-12.csv.gz",
+"bytes": 3169,
+"sha256": "0bb669f45a5013845e80b506a90677ab141891ebe350cedb783973446cd52998"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-08-17.csv.gz",
+"bytes": 441,
+"sha256": "5a9bc693a6d4c2cfd6baaec1f5814701a0a86041442ed1bce3263893316dcb8b"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-08-31.csv.gz",
+"bytes": 2558,
+"sha256": "e4ec8c23ee6c6dc7ee19dbb8caf404d2dfe87d7da402b77c43dac760df8cbadf"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-09-18.csv.gz",
+"bytes": 5564,
+"sha256": "2a2bc9a7cb531ae7e2c7ab0b1193f48d18e1ed420d99d09a9eb28908ed360825"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-09-21.csv.gz",
+"bytes": 9641,
+"sha256": "5b96161e184a2b8b20683a8d30a654d214742ea1e67fefb8ac25bbae995c70a1"
+},
+{
+"path": "executions/PF_GALAUSD/2026-03-29.csv.gz",
+"bytes": 131849,
+"sha256": "e8c61416c88792f2b6119d1dc3740186b92ddff67afdfbe6445860fd01bc66cd"
+},
+{
+"path": "executions/PF_GALAUSD/2026-04-04.csv.gz",
+"bytes": 90409,
+"sha256": "0e17378cf7ff070e442843346e79a8b463aa17b6ff301fb1ec6443c6de0a9acd"
+},
+{
+"path": "executions/PF_GALAUSD/2026-07-03.csv.gz",
+"bytes": 107617,
+"sha256": "11567b818dce091147edc7772f412ea278a91abf61b0afb950bd940e72c0e6a5"
+},
+{
+"path": "executions/PF_GALAUSD/2026-08-28.csv.gz",
+"bytes": 107455,
+"sha256": "2774c3a7b2d648d30b08b508043ad4b467731decaf864e5bf250d7c6bd84f283"
+},
+{
+"path": "executions/PF_GALAUSD/2026-09-16.csv.gz",
+"bytes": 35501,
+"sha256": "d960494b478f082d89163a22261ce7d43a4819e9f254f5966b1d6bd6fddf3dbb"
+},
+{
+"path": "executions/PF_GOATUSD/2026-01-21.csv.gz",
+"bytes": 68996,
+"sha256": "042ac8950fd33f30c3692b821c27877bc04485d41027c6b347a2d92779678fba"
+},
+{
+"path": "executions/PF_GOATUSD/2026-04-24.csv.gz",
+"bytes": 5088,
+"sha256": "fb3fa1793361f1efe2db713a47ba6368f54dd9ce6ca24796e2282cf19fff5401"
+},
+{
+"path": "executions/PF_GOATUSD/2026-07-01.csv.gz",
+"bytes": 29695,
+"sha256": "dfe29fdaac91fd9f87f4f1af55324c7831e47668e830e964b25e538e06a641bd"
+},
+{
+"path": "executions/PF_GOATUSD/2026-07-14.csv.gz",
+"bytes": 2711,
+"sha256": "7b4961ba96f01a1dcf377d4eb88bd8f5f97c2db529f054f02f684507d4cbb703"
+},
+{
+"path": "executions/PF_GOATUSD/2026-08-07.csv.gz",
+"bytes": 4508,
+"sha256": "36ced32ae404bef02a44e6960eb2f2f4c928cfab7c5aed6185ca8ca5c3b49b11"
+},
+{
+"path": "executions/PF_GRASSUSD/2026-01-19.csv.gz",
+"bytes": 7875,
+"sha256": "d027cb6ff26553e4e8de45312e0b5ed4aa4fa2ae8e3674bdeee3685681804b54"
+},
+{
+"path": "executions/PF_GRASSUSD/2026-03-28.csv.gz",
+"bytes": 1820,
+"sha256": "5fa8c6f327b6bc3b692e64e8cc1c885d8c8ff7701aa36b6cccb1d82c7b43593d"
+},
+{
+"path": "executions/PF_GRASSUSD/2026-04-15.csv.gz",
+"bytes": 3257,
+"sha256": "6cb249187de510090aed983098b678dc1f248f33d1da63f332fe336357837ea9"
+},
+{
+"path": "executions/PF_GRASSUSD/2026-07-04.csv.gz",
+"bytes": 67227,
+"sha256": "d87706641a6d6a9f0b658e4dffb653e0c3c6e6e766527c79a5aa707a217daf59"
+},
+{
+"path": "executions/PF_GRASSUSD/2026-09-06.csv.gz",
+"bytes": 32771,
+"sha256": "c2a69ef99a6bb6e3755e0fc760ab298454db62f121a2439e6c790da0b7a22283"
+},
+{
+"path": "executions/PF_HBARUSD/2026-03-15.csv.gz",
+"bytes": 130831,
+"sha256": "d2afe66389cfe0f7da1520a7967e445b11a17d638a51ae31a90f9c3a3e1476ff"
+},
+{
+"path": "executions/PF_HBARUSD/2026-05-19.csv.gz",
+"bytes": 47818,
+"sha256": "d155f55d308bb3e1dfac9da8a555b5626269f01437d1e8d5c69758590cef7984"
+},
+{
+"path": "executions/PF_HBARUSD/2026-06-18.csv.gz",
+"bytes": 80041,
+"sha256": "7cc79187e6dd4db5a03a9b3d883ba6c12a8801531d0375c61f65461e5d8cdeb3"
+},
+{
+"path": "executions/PF_HBARUSD/2026-07-14.csv.gz",
+"bytes": 80023,
+"sha256": "50c66d7710cebb5f6f2010a95d446d680f75ca1a45c74ab50fc5a6025d93f6d7"
+},
+{
+"path": "executions/PF_HBARUSD/2026-07-27.csv.gz",
+"bytes": 54832,
+"sha256": "3d7e1b24e1d94ba6d1934445e2cb3f0213834b6c75973f9a22b8768552aa5f40"
+},
+{
+"path": "executions/PF_HYPEUSD/2026-01-23.csv.gz",
+"bytes": 79435,
+"sha256": "323ef6c44488fab5803a5eee6da9af6cc6f2ece4b4613e3693d13d3d2338e588"
+},
+{
+"path": "executions/PF_HYPEUSD/2026-02-03.csv.gz",
+"bytes": 123276,
+"sha256": "3b0feb5690936af346a54d6baf1ad00faa994213ba7d0b0bc1aa900ec8b98e75"
+},
+{
+"path": "executions/PF_HYPEUSD/2026-03-04.csv.gz",
+"bytes": 123618,
+"sha256": "7f77e6fc18d9ad5be77b11da7e5a9a76b8e7453e7fa04906e34428c3ac4659fc"
+},
+{
+"path": "executions/PF_HYPEUSD/2026-07-05.csv.gz",
+"bytes": 124229,
+"sha256": "0f7fbf620894ae06bfd1bd707e4b6ccfd3ca0f1e690fd5e4f6fd00517fea0f4a"
+},
+{
+"path": "executions/PF_HYPEUSD/2026-08-23.csv.gz",
+"bytes": 130931,
+"sha256": "1a606bac358500d6e1a083f8a45b007d791f25f6daf930b8f7f34803ad1f25d8"
+},
+{
+"path": "executions/PF_ICPUSD/2026-01-05.csv.gz",
+"bytes": 127770,
+"sha256": "b9c8159b6baa647d1b94731ddc54bb9422c3e387c30c5f2da5d7bb5f939039a1"
+},
+{
+"path": "executions/PF_ICPUSD/2026-03-19.csv.gz",
+"bytes": 114234,
+"sha256": "7ece6f32e15b2711ba24ab533f8d9234e70aa5e1dfdec098c81137c5ef1f904b"
+},
+{
+"path": "executions/PF_ICPUSD/2026-05-11.csv.gz",
+"bytes": 128717,
+"sha256": "6ce4a07372e5c4255e4a79d79445c3f25d2ec67ffa002b8ae8c56bc90ea8219c"
+},
+{
+"path": "executions/PF_ICPUSD/2026-05-20.csv.gz",
+"bytes": 50216,
+"sha256": "0780c98cb7a3ff764a652d945c6511102d88d3e5710b985b1f7d265d27bb41f3"
+},
+{
+"path": "executions/PF_ICPUSD/2026-05-22.csv.gz",
+"bytes": 130881,
+"sha256": "70b9b44f7464a9b6bceca8741c8c208d048fa198f3121317832f937df90889de"
+},
+{
+"path": "executions/PF_IMXUSD/2026-03-29.csv.gz",
+"bytes": 5263,
+"sha256": "2d4e39c75df20fea6884d00480344572058705957fee950aa2e951dbfc3bae27"
+},
+{
+"path": "executions/PF_IMXUSD/2026-04-17.csv.gz",
+"bytes": 3579,
+"sha256": "d929656fb9d5a8867eb5d908623e0f16755574f44576f76b3136e116a4938158"
+},
+{
+"path": "executions/PF_IMXUSD/2026-07-05.csv.gz",
+"bytes": 5640,
+"sha256": "a943a8d53322a47f39c6124960214d84c53ce6950a2abb675e2e03702d01f795"
+},
+{
+"path": "executions/PF_IMXUSD/2026-07-26.csv.gz",
+"bytes": 2115,
+"sha256": "2cb69e8df74ad060405c926b21e4ad0c1d8b6672a74b22ff9e6b9b4e39f246e6"
+},
+{
+"path": "executions/PF_IMXUSD/2026-08-18.csv.gz",
+"bytes": 8853,
+"sha256": "c194efbdaa4cfffd75e6eca44d05bbe0a82e78b65aa30f4a7025ff4da0b760da"
+},
+{
+"path": "executions/PF_INJUSD/2026-04-02.csv.gz",
+"bytes": 82040,
+"sha256": "4e24c5a46ddb07e49485fb1e30819526423265ae8de1bae25c87b176f752299c"
+},
+{
+"path": "executions/PF_INJUSD/2026-04-27.csv.gz",
+"bytes": 116576,
+"sha256": "a554eeac7c0b8b00c4aa3e6aa30cc2a092b9fdf72351ac35b27f2f871764e34a"
+},
+{
+"path": "executions/PF_INJUSD/2026-05-10.csv.gz",
+"bytes": 90036,
+"sha256": "e1d37b2df96e1a13e74af061052b1275ca65e61574ff3b7687f3faf17317cdac"
+},
+{
+"path": "executions/PF_INJUSD/2026-05-25.csv.gz",
+"bytes": 127595,
+"sha256": "2980ebf4010ebacdb47190a37a344cc6392ccf3b0cc0dfd3e4b8ac80594e7a47"
+},
+{
+"path": "executions/PF_INJUSD/2026-09-12.csv.gz",
+"bytes": 130271,
+"sha256": "84cd65f7870d82c00fe668bc325afcfe935698a27ad223e2c613286163cbd939"
+},
+{
+"path": "executions/PF_JTOUSD/2026-05-24.csv.gz",
+"bytes": 82019,
+"sha256": "f695f5c070a0775c664f9addc0d618a40b225716019b036976d1fffbad843524"
+},
+{
+"path": "executions/PF_JTOUSD/2026-06-30.csv.gz",
+"bytes": 133304,
+"sha256": "2f61d4b043b0b2f954a0052eb072a6a1210692d7c3af838a5fe0fe4a3da45f20"
+},
+{
+"path": "executions/PF_JTOUSD/2026-07-20.csv.gz",
+"bytes": 132514,
+"sha256": "8268a9c5d06ea4b8168b563e0ff16d3e296f04c15122fd9a73760e3984ea47d6"
+},
+{
+"path": "executions/PF_JTOUSD/2026-08-30.csv.gz",
+"bytes": 32831,
+"sha256": "1337593a87348e68545db05e0737ef5ac1fca32088ac19ce2b28e6ec8432b326"
+},
+{
+"path": "executions/PF_JTOUSD/2026-09-18.csv.gz",
+"bytes": 58048,
+"sha256": "7dcd5d797649678a6fbb2716825295932d03f3fbbedec621f5cc09a08983bb9e"
+},
+{
+"path": "executions/PF_JUPUSD/2026-01-26.csv.gz",
+"bytes": 46416,
+"sha256": "38b040935eb1524550f4a962397e2082873d8fe7d19fe08aa0fd3df3a1863c1b"
+},
+{
+"path": "executions/PF_JUPUSD/2026-02-28.csv.gz",
+"bytes": 78708,
+"sha256": "1a9bd4d8dfb1176f534e1cc8226f53f654ec8a657faf9af3867f22955153293c"
+},
+{
+"path": "executions/PF_JUPUSD/2026-05-01.csv.gz",
+"bytes": 12320,
+"sha256": "56eef8c316016bed6cbdbe0257e4dc3f9d8b44c1aaf5d271b56dde6444ed4c8b"
+},
+{
+"path": "executions/PF_JUPUSD/2026-06-14.csv.gz",
+"bytes": 13367,
+"sha256": "cba06daf97fd54eaee46e0838c39d8518247ba9024454fe33ee369377400dc7a"
+},
+{
+"path": "executions/PF_JUPUSD/2026-06-24.csv.gz",
+"bytes": 91948,
+"sha256": "863d917c71593bdfbf09ef823cf2b9c6ccb40321998a4bff25ce3d0c0a1a1ef2"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-03-02.csv.gz",
+"bytes": 212,
+"sha256": "373925aca28915da13e0390b05f4c74505c1e98339da9d4dc0f49a5de52adb0e"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-03-18.csv.gz",
+"bytes": 10584,
+"sha256": "1a365feb583ecf80fbf6798e0e14799e47b20875b1d769a15c36f0b8eef82e11"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-04-19.csv.gz",
+"bytes": 3816,
+"sha256": "96b41665ca646396b42671cf7ae84ae1c1b7e4c28186edfc60a28365fab63543"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-06-03.csv.gz",
+"bytes": 6609,
+"sha256": "66c3f4cd4c2863df8ad7ae2621fe0867127e5b2339b26ee6a799d5e815f6c067"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-09-04.csv.gz",
+"bytes": 30147,
+"sha256": "4337676fe2d09d728ceb754d101d358522266dfba77a22b9422fea84f00d2682"
+},
+{
+"path": "executions/PF_KASUSD/2026-01-01.csv.gz",
+"bytes": 31989,
+"sha256": "eb8321478c3abfafa64dc0b700c081e0fbd6483a96040b83cbf455626dd3edfa"
+},
+{
+"path": "executions/PF_KASUSD/2026-08-28.csv.gz",
+"bytes": 57872,
+"sha256": "24f60691d85892005661afc63885d892226097b8f8fb29f980fe7dec1648afbb"
+},
+{
+"path": "executions/PF_KASUSD/2026-08-29.csv.gz",
+"bytes": 20118,
+"sha256": "a8a714f256b7751dce99a515263b5eef98b662bca33b8fa3d35db2c45c61ce07"
+},
+{
+"path": "executions/PF_KASUSD/2026-09-04.csv.gz",
+"bytes": 51206,
+"sha256": "65e855b77172cd3bb7f0938465a4c89c7bb89e156e0652412505cf4dc7d21127"
+},
+{
+"path": "executions/PF_KASUSD/2026-09-17.csv.gz",
+"bytes": 55459,
+"sha256": "6a384c38a1170413ba7a940bae17d0af0236812f210db5839a26aeffda2b2b0c"
+},
+{
+"path": "executions/PF_LDOUSD/2026-01-11.csv.gz",
+"bytes": 14222,
+"sha256": "8feda12319fba8caf79288a0a74225e8bc2b2a03358e8a39339ca342fdbfe5d8"
+},
+{
+"path": "executions/PF_LDOUSD/2026-01-13.csv.gz",
+"bytes": 36817,
+"sha256": "54ba4ca8724b255c58d828dcdba19cacb79474bae6595a9126ebf0c8cc2698a9"
+},
+{
+"path": "executions/PF_LDOUSD/2026-05-07.csv.gz",
+"bytes": 31292,
+"sha256": "e2a0c97024610090f5c2bd4178ca0e7fec999ff69803fcb14dfbf7b6ae1807ec"
+},
+{
+"path": "executions/PF_LDOUSD/2026-08-04.csv.gz",
+"bytes": 133152,
+"sha256": "613188588b77dbe48f4e5c8146b42f294cb2542eb5e3d3293ba7e897cbb195a9"
+},
+{
+"path": "executions/PF_LDOUSD/2026-09-10.csv.gz",
+"bytes": 115185,
+"sha256": "877d9a3498e46e216dbb83d8303640d8e6e35f1e85cf75c395f1cf1c60d515ce"
+},
+{
+"path": "executions/PF_LINKUSD/2026-02-03.csv.gz",
+"bytes": 133796,
+"sha256": "47f8d59ca0bf851a9e9b326137ecdf341d99443a8cc6621a1533b4cbf986fb72"
+},
+{
+"path": "executions/PF_LINKUSD/2026-02-27.csv.gz",
+"bytes": 125078,
+"sha256": "7524e9317c840a24347c309f202cdffd6d3e60168d9594214eaabc66920213ec"
+},
+{
+"path": "executions/PF_LINKUSD/2026-04-16.csv.gz",
+"bytes": 128652,
+"sha256": "7b66e3c27c5548b635729077ee8f50a8b4ab1973a1ff602484f3c67912948c7d"
+},
+{
+"path": "executions/PF_LINKUSD/2026-05-07.csv.gz",
+"bytes": 134632,
+"sha256": "1aecc1b41fcc65b5ca0401a49a51fc24dd3362d20b9a1583e016ab895c38a605"
+},
+{
+"path": "executions/PF_LINKUSD/2026-09-08.csv.gz",
+"bytes": 128275,
+"sha256": "132f759ed25fd794b0628eb0c9f9762fd6fa60caef51f96fe300f22b6f1c511c"
+},
+{
+"path": "executions/PF_LTCUSD/2026-01-04.csv.gz",
+"bytes": 135860,
+"sha256": "3f1d373859f2a517c7320b70e15c4f0cfd0c93b7e5846a59c1e7a0b0d40b44b5"
+},
+{
+"path": "executions/PF_LTCUSD/2026-08-05.csv.gz",
+"bytes": 125977,
+"sha256": "ba85b8f7114b035dfbef6ed669b02ea5bb7c092e0b9847b15352cede1adfe71b"
+},
+{
+"path": "executions/PF_LTCUSD/2026-08-19.csv.gz",
+"bytes": 130928,
+"sha256": "167c29930fb6ddbe6120a0328e5b6513a9b6fbb59c1e5723668cad45002b38e1"
+},
+{
+"path": "executions/PF_LTCUSD/2026-09-22.csv.gz",
+"bytes": 133575,
+"sha256": "b49ac42da11aea92ab45cd2fc15353810b6770e466b0ff2ad42863dc82f17e17"
+},
+{
+"path": "executions/PF_LTCUSD/2026-09-29.csv.gz",
+"bytes": 138127,
+"sha256": "cf973ad2c5a897225577971f75b6b774ed6ad9904173b44a5e9bcb7cd49807d3"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-02-13.csv.gz",
+"bytes": 7911,
+"sha256": "215ab34997a1f229fa1ba1215a6ccf69de515384f31cdc8507b7bee83085f8cc"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-04-07.csv.gz",
+"bytes": 15214,
+"sha256": "b755adf15a346949d79f093e5647a534d8a5a604bdae914ff0264b9606960ac0"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-05-12.csv.gz",
+"bytes": 1270,
+"sha256": "7780cca85171ee34ee6834cd0ae67be6b39f5bb6412b86b6b6fd1097dc15cc15"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-05-29.csv.gz",
+"bytes": 6700,
+"sha256": "135ec3ebf9c69b5bbd9a7ed14df2f3c0a9790e26b03941ff9f424b8aff018fc7"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-08-18.csv.gz",
+"bytes": 1292,
+"sha256": "086f0d2bb1168d289eaccd9aefa29be1bc6d40f96fac2fb7e2fb0c7afdc536e6"
+},
+{
+"path": "executions/PF_MEWUSD/2026-01-25.csv.gz",
+"bytes": 32754,
+"sha256": "6aea303379834541b132225e0fc10e34dd9e77518dac984157fd788974ea2bd6"
+},
+{
+"path": "executions/PF_MEWUSD/2026-06-22.csv.gz",
+"bytes": 36754,
+"sha256": "c8c1d7aa9184d85fd967cd18cb0b6cb31c023f8e477e36c6a6e23a1441d97692"
+},
+{
+"path": "executions/PF_MEWUSD/2026-08-05.csv.gz",
+"bytes": 8025,
+"sha256": "662cfe113d8bcc3c0773602f2433d54fb281f28ee675c33e4680686fa4085310"
+},
+{
+"path": "executions/PF_MEWUSD/2026-09-08.csv.gz",
+"bytes": 51671,
+"sha256": "44c07863de40e81b13608da97e439bc7f887aec584eebfc774a3d0a94e63d60e"
+},
+{
+"path": "executions/PF_MEWUSD/2026-09-21.csv.gz",
+"bytes": 34815,
+"sha256": "eef52c881b8d1f09b0d1a3b72a7ebc0299bfc75f7ca923c75f59065d7a216d94"
+},
+{
+"path": "executions/PF_MONUSD/2026-01-21.csv.gz",
+"bytes": 95,
+"sha256": "0aeaf20c1415da71d84dd2c4aa8b497b42a1205b03b5ff5cb27f43fc25a6aae9"
+},
+{
+"path": "executions/PF_MONUSD/2026-05-09.csv.gz",
+"bytes": 14181,
+"sha256": "2354fc4107c8c0a2be14e5a1ead52b825dd5864062b470e3c0022f7afe53c99e"
+},
+{
+"path": "executions/PF_MONUSD/2026-06-03.csv.gz",
+"bytes": 6548,
+"sha256": "c3365aec01435162a8af0b47c7012f524847198d228cd6f8651c72eea0a49c4b"
+},
+{
+"path": "executions/PF_MONUSD/2026-06-20.csv.gz",
+"bytes": 9935,
+"sha256": "fa1b426fb99e7f80cd12ca914695b38d4415eec337356cda5ce77257266887d1"
+},
+{
+"path": "executions/PF_MONUSD/2026-09-19.csv.gz",
+"bytes": 24456,
+"sha256": "1bb1a7eda5eae250ba8e5047fcf48af23750977596b908a8eaccf9ebe8ed79a6"
+},
+{
+"path": "executions/PF_MOODENGUSD/2026-01-17.csv.gz",
+"bytes": 14220,
+"sha256": "ecb7595715b9820707ed7f98a1df8475dfdeacd0e094d1d94cf0681e7a86fe26"
+},
+{
+"path": "executions/PF_MOODENGUSD/2026-02-22.csv.gz",
+"bytes": 35052,
+"sha256": "260bed92873e7c6ef2e2c738448f1de31b4b6eb08ce27a24bfce11df437bdad4"
+},
+{
+"path": "executions/PF_MOODENGUSD/2026-06-24.csv.gz",
+"bytes": 45046,
+"sha256": "396b73765b676ddb8b442700096488c8a98e26db758e61b9745e6e08cfafde1e"
+},
+{
+"path": "executions/PF_MOODENGUSD/2026-07-07.csv.gz",
+"bytes": 14848,
+"sha256": "8ea10418f29da8381bd27942c3b656a502273867aad9a7494bd584b78c106dca"
+},
+{
+"path": "executions/PF_MOODENGUSD/2026-09-22.csv.gz",
+"bytes": 49268,
+"sha256": "22c22b27e5350c0135aa384f1d92de7b3557780d63c8c728215772b916e8923a"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-01-01.csv.gz",
+"bytes": 1017,
+"sha256": "b132b993727c36a58a8b6aa51bc179287c5c49bfaa585a8139630e21b7408f66"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-06-08.csv.gz",
+"bytes": 14808,
+"sha256": "73ec2f6053878a55626a3a30f00dec1763bd94cdf523dc497166f77b80dfc7c8"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-07-23.csv.gz",
+"bytes": 10422,
+"sha256": "1746f52df1876ecb47fdd251cccdcc62e866a1040f1aced51a385f2ff05a2f5d"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-08-07.csv.gz",
+"bytes": 10170,
+"sha256": "56fecb80077441c46b13c68ab4d754d96d12888649f04f4bb139ba91b2a96097"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-09-08.csv.gz",
+"bytes": 34939,
+"sha256": "325a2b84267f4c9524e69840443458317e11fb3f1feeb99032668a7051d5d170"
+},
+{
+"path": "executions/PF_NEARUSD/2026-04-16.csv.gz",
+"bytes": 132935,
+"sha256": "18081118934c196e3bcc1ad25c499680123fe5e6c4e8e42b90811a15d1ee2285"
+},
+{
+"path": "executions/PF_NEARUSD/2026-04-29.csv.gz",
+"bytes": 133717,
+"sha256": "5606edb371450f6b2d623d72ba885e502cdb0153a35bc443010a6e1e934cd7cd"
+},
+{
+"path": "executions/PF_NEARUSD/2026-05-06.csv.gz",
+"bytes": 134029,
+"sha256": "fc491d6d3092e583bd88726cedb5f5dd4043d852dae372b84b12b43677c5a0f1"
+},
+{
+"path": "executions/PF_NEARUSD/2026-06-12.csv.gz",
+"bytes": 132620,
+"sha256": "296c3eecccb6213fd9e862f2b1cb2c82f84e6b96034dbd8cf3d8fc4c7fad3da3"
+},
+{
+"path": "executions/PF_NEARUSD/2026-07-21.csv.gz",
+"bytes": 130332,
+"sha256": "37e2fbf7732057fff80d14e13d2038a09b68adb9cd39826ed13cad07690c26c7"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-04-28.csv.gz",
+"bytes": 1393,
+"sha256": "1ae5321626ee83ef00a96e382ca5e057b3122a2c2988f6b5e84671f38e650f7d"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-05-10.csv.gz",
+"bytes": 2092,
+"sha256": "d32b31c3260bccd3c06fef15ac51e27716aabf93ab6dd17ad01bbe2b8281c6ed"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-05-13.csv.gz",
+"bytes": 16073,
+"sha256": "18b0244e0d892a896859f3feaa50c7f8620895e6b03ccdc783ddb3dc1401f146"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-06-01.csv.gz",
+"bytes": 3010,
+"sha256": "02faaa15c7832348ca703eea43d192e9350702e21b3d59f542bb104a3d3131a0"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-08-03.csv.gz",
+"bytes": 4077,
+"sha256": "c335674b1190cf674ec9e9b2771ccb644550d52c27ff8653786c7ac7ff5c10ac"
+},
+{
+"path": "executions/PF_NOTUSD/2026-01-01.csv.gz",
+"bytes": 2779,
+"sha256": "05f9b534d16168cfd0da51a43d32e4c59bee0f58d6a5ac4b0710812ba4d6c12f"
+},
+{
+"path": "executions/PF_NOTUSD/2026-03-20.csv.gz",
+"bytes": 4030,
+"sha256": "f540efda4180145a7d65599ac89bfac931cb5d4c99f59a27e5e3a8b6a5bf9c97"
+},
+{
+"path": "executions/PF_NOTUSD/2026-07-01.csv.gz",
+"bytes": 1391,
+"sha256": "1a76b66074f73fbf1fefe850ba495c1d36f22e15c315b49badb1d4040a599e2c"
+},
+{
+"path": "executions/PF_NOTUSD/2026-07-30.csv.gz",
+"bytes": 1388,
+"sha256": "0dafff21fdbedca75df73a5a2bba47267682a5b89db8459dc1d5ac4439a92d7b"
+},
+{
+"path": "executions/PF_NOTUSD/2026-08-15.csv.gz",
+"bytes": 10643,
+"sha256": "71227988317174744822f711947c17961c6411e9453ca1aac84e712dc5d91804"
+},
+{
+"path": "executions/PF_ONDOUSD/2026-04-07.csv.gz",
+"bytes": 86996,
+"sha256": "c2b846197a52c07dd45b582eaa884baf3ed55a8ba42cb2603e1162ceb68dfe67"
+},
+{
+"path": "executions/PF_ONDOUSD/2026-05-24.csv.gz",
+"bytes": 134202,
+"sha256": "d6eabd8ef2d5b5ba15e1e3773779eb344170c4aa902c5d657e874a09e8dfddad"
+},
+{
+"path": "executions/PF_ONDOUSD/2026-07-11.csv.gz",
+"bytes": 78647,
+"sha256": "462414397ff33d3fb9992c2a737e0dd5452c998afc7eb0c08b5959d6d55e8a0a"
+},
+{
+"path": "executions/PF_ONDOUSD/2026-08-25.csv.gz",
+"bytes": 126401,
+"sha256": "04d3eb25778c2ae3986805456433e6514982bd8ba858c02fc8f451239e1300b1"
+},
+{
+"path": "executions/PF_ONDOUSD/2026-09-24.csv.gz",
+"bytes": 132257,
+"sha256": "9b5e35a3cf9da467645018f481d698918a9f6843186672fe2e497fd3199006f9"
+},
+{
+"path": "executions/PF_OPUSD/2026-01-12.csv.gz",
+"bytes": 33471,
+"sha256": "be5c3a472f181a27eb4a01be5a395c25e371d7c8a4343c43cc684bc4bb6bd0d1"
+},
+{
+"path": "executions/PF_OPUSD/2026-01-31.csv.gz",
+"bytes": 127899,
+"sha256": "fb1eb96996270d1efa10c522430d8e17aece8a6473b27f7a044b762a07be6934"
+},
+{
+"path": "executions/PF_OPUSD/2026-05-09.csv.gz",
+"bytes": 117498,
+"sha256": "a0678d9ad1c028e68c38dd937bfdd4237f0ad7a5a5dc331389da6b5c1a598f14"
+},
+{
+"path": "executions/PF_OPUSD/2026-08-14.csv.gz",
+"bytes": 78105,
+"sha256": "ef126c06dfd55e3ec23f83393017e5cbafbed71ee2bf03c28ac5eb48675211b6"
+},
+{
+"path": "executions/PF_OPUSD/2026-09-22.csv.gz",
+"bytes": 139603,
+"sha256": "1c9a22ea290c36cb293809bf8062e2adc5f6bb3934653c059d6d953dab681101"
+},
+{
+"path": "executions/PF_ORDIUSD/2026-03-16.csv.gz",
+"bytes": 906,
+"sha256": "aab5aa40f5344cb2d478a69264f1633b7ceff2a32f6bcd1f181f1f287aebc8e7"
+},
+{
+"path": "executions/PF_ORDIUSD/2026-03-25.csv.gz",
+"bytes": 8949,
+"sha256": "69c0ee5ca3d06a48931c79252ddcdaf9f461af5043305fa3ce6e8ac70ce5f930"
+},
+{
+"path": "executions/PF_ORDIUSD/2026-07-21.csv.gz",
+"bytes": 40237,
+"sha256": "8366a901491cf33b5278cd768680b0c264c05b8ac32bf2758b73d87094bae7bb"
+},
+{
+"path": "executions/PF_ORDIUSD/2026-08-09.csv.gz",
+"bytes": 84842,
+"sha256": "69647aa4d7cd54468cd72bf41d490ee177ce9c1e98bb756a2a6e713055281ae9"
+},
+{
+"path": "executions/PF_ORDIUSD/2026-08-16.csv.gz",
+"bytes": 27783,
+"sha256": "74ac8814a26bf04dcae6196090f1b505ebcc7f276c4e0beb4efd809dc01ff851"
+},
+{
+"path": "executions/PF_PENDLEUSD/2026-03-02.csv.gz",
+"bytes": 20344,
+"sha256": "eb336d8adab2811ffe78ddd0aead00f4f7a001b91cfe43c59c8bbc9656d85fec"
+},
+{
+"path": "executions/PF_PENDLEUSD/2026-04-29.csv.gz",
+"bytes": 17823,
+"sha256": "7e67db49cc6a0659470044b16128e521172e2eada9bf01e6ac429eb97df03b97"
+},
+{
+"path": "executions/PF_PENDLEUSD/2026-07-15.csv.gz",
+"bytes": 30702,
+"sha256": "01cf2901ec05dff0d05697717a6d68fcb8103d2ad9194f353f84f82ba5a68e56"
+},
+{
+"path": "executions/PF_PENDLEUSD/2026-07-18.csv.gz",
+"bytes": 23921,
+"sha256": "4da355de80fe9148fccf15c7d08ea998b50559b554eaedcf1e0fbfec2002f60c"
+},
+{
+"path": "executions/PF_PENDLEUSD/2026-08-18.csv.gz",
+"bytes": 19943,
+"sha256": "91778caaab06c9383c570b04808e970faf32954edca8936e55a3c118e403c0ee"
+},
+{
+"path": "executions/PF_PENGUUSD/2026-01-22.csv.gz",
+"bytes": 128211,
+"sha256": "673a7b0016c6316eb5e765f21677ab8e8e52263d07393c6c6da4bb912131628e"
+},
+{
+"path": "executions/PF_PENGUUSD/2026-04-03.csv.gz",
+"bytes": 30375,
+"sha256": "08a05cf915943ffe2aca45ad878592770dcef4a9de655c39e177170036e467db"
+},
+{
+"path": "executions/PF_PENGUUSD/2026-05-20.csv.gz",
+"bytes": 124113,
+"sha256": "9c24da3cdb22b0a7f374eadc982059e4af9579d7f9d010bb974548ba48ac96f4"
+},
+{
+"path": "executions/PF_PENGUUSD/2026-07-14.csv.gz",
+"bytes": 48535,
+"sha256": "661869cf68c2570660fd3d2a27f3c188dde7a0f2fff24b97e627d0eb44609aae"
+},
+{
+"path": "executions/PF_PENGUUSD/2026-08-26.csv.gz",
+"bytes": 132058,
+"sha256": "d4bbc491f1766140e0f2fe7bf9e15faeef5402bf82702bc9b67f66e738e97a39"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-04-20.csv.gz",
+"bytes": 5098,
+"sha256": "7457a1ae637508a94d0d5b4c960c9a54ae2cc0ab99ec61045b89e4681a6b9d28"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-05-31.csv.gz",
+"bytes": 2105,
+"sha256": "ad263b16afd8f0a72ed6264bd8b360146039ae1fc73c66e2a93ce1bc9eb5a329"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-06-01.csv.gz",
+"bytes": 305,
+"sha256": "38aa60baefd0fd5057af0799c56ca1dd5a8ebbe376d6be70f24fb663f896a4e8"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-07-15.csv.gz",
+"bytes": 95,
+"sha256": "7969ae2e27dce2c880f0d850e29284aed3b57b187c83360bc486abe2ade39783"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-09-14.csv.gz",
+"bytes": 1050,
+"sha256": "b5fbe293dc53bfeb63169eff57b27eadfd8cac2235da9205a8be9c67abb2c313"
+},
+{
+"path": "executions/PF_PEPEUSD/2026-01-17.csv.gz",
+"bytes": 127495,
+"sha256": "9ddd4b0c4bfdb78369b934a7fa6b233d7fdf982b27e5f6cecdc41bbfcb14c323"
+},
+{
+"path": "executions/PF_PEPEUSD/2026-01-27.csv.gz",
+"bytes": 126094,
+"sha256": "d144646701f81fec5a6bd2cd3010c4688f6af780b20d3321981b530ede16267e"
+},
+{
+"path": "executions/PF_PEPEUSD/2026-07-21.csv.gz",
+"bytes": 124082,
+"sha256": "26c8c6919b256f54d19152f02606a12144ee914171364a25c872e25fcb262165"
+},
+{
+"path": "executions/PF_PEPEUSD/2026-08-17.csv.gz",
+"bytes": 132514,
+"sha256": "3de62c3154ab61e48f1d9b46bbc28b58275e0be89b3845b3323a45a7d17bff44"
+},
+{
+"path": "executions/PF_PEPEUSD/2026-09-24.csv.gz",
+"bytes": 124839,
+"sha256": "18b0eabecabb44379481fb45fa00ec2d47b624c34f5e5192343846a90d4dd9be"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-01-02.csv.gz",
+"bytes": 2580,
+"sha256": "9a93385073ee7255b02259f8f8c9a96041d6c7491af3b7a299035a4d314f1443"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-01-19.csv.gz",
+"bytes": 4592,
+"sha256": "fa41798352db54499bbefd3d6b2d764bd50c38a9cea8e7c5621174c49d6247c5"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-02-12.csv.gz",
+"bytes": 211,
+"sha256": "06f67a000b7ec49429c78192788d16c57b85ff7f1eb2380d03e0e0e675c3f9d9"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-05-31.csv.gz",
+"bytes": 2880,
+"sha256": "1654f942d8fa9c830296d656744633e7fd3ecdadf809625269ef94789dcb75bb"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-07-23.csv.gz",
+"bytes": 662,
+"sha256": "b368cffa4459fa2ed68fed3c384582c648032822b03d7a892b3bad7dc945734f"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-04-05.csv.gz",
+"bytes": 95,
+"sha256": "9a4984ebb10121d61b87332085469aeb7ea308cce9f002279411ac768b281966"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-04-08.csv.gz",
+"bytes": 6546,
+"sha256": "826d036d23d38348529452a770103d1413aed0791db9c2ff104d52279c52bebb"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-05-13.csv.gz",
+"bytes": 16053,
+"sha256": "b93946400664a68125009b091cbfce328a028a2e79e359a887870a1abae1c37f"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-05-15.csv.gz",
+"bytes": 28498,
+"sha256": "a54d0e529082ab514e495e1c0067ae64153c6b564f3819e531fe018fce6c8050"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-05-16.csv.gz",
+"bytes": 15659,
+"sha256": "74ddeeb5b4269e1f368f4f9ef43da02d2cd7d2833236d97b1543fcc8cb57d786"
+},
+{
+"path": "executions/PF_POLUSD/2026-01-03.csv.gz",
+"bytes": 30738,
+"sha256": "5752d5f56715711c1f6a2d2f4aceabcb5f870ed99e2bb05c31121fe9d23561a1"
+},
+{
+"path": "executions/PF_POLUSD/2026-03-22.csv.gz",
+"bytes": 56544,
+"sha256": "1e0b1280a114f50f667bb1c0d4bb05f1ca33f656994873460207b3043d5a0479"
+},
+{
+"path": "executions/PF_POLUSD/2026-05-26.csv.gz",
+"bytes": 21250,
+"sha256": "2494121dc72ecd50bd8781ee0e0110b591c2ea2c9b08e0efdbf896b9e38695b9"
+},
+{
+"path": "executions/PF_POLUSD/2026-06-07.csv.gz",
+"bytes": 76205,
+"sha256": "d1ce272fcd55826adc2eab9c77e5233fe0dfda9eca6a631ee4cb7cb369034c48"
+},
+{
+"path": "executions/PF_POLUSD/2026-09-17.csv.gz",
+"bytes": 138686,
+"sha256": "89ce9756a6025bc7c0e938765b5d10ccf229520a841ea99f0e51ceda7483b87a"
+},
+{
+"path": "executions/PF_POPCATUSD/2026-04-11.csv.gz",
+"bytes": 79369,
+"sha256": "33b2bc486180d0e822ed125e6a5f98e2259cb9ae3ebfb6e6bd08afb076209c58"
+},
+{
+"path": "executions/PF_POPCATUSD/2026-06-03.csv.gz",
+"bytes": 139359,
+"sha256": "bb9b34ea6613630413309e1b7aa75f33ca89558c732825048fb722eabfcc2aaf"
+},
+{
+"path": "executions/PF_POPCATUSD/2026-06-07.csv.gz",
+"bytes": 134931,
+"sha256": "9debc70fe6f8cac0e1fd2663f6e9f0cc8aea76c80f63d3a0c0394e0bae7fd6ee"
+},
+{
+"path": "executions/PF_POPCATUSD/2026-06-12.csv.gz",
+"bytes": 134753,
+"sha256": "74259bab6add2c7df9beb5a97d6d0d609babae5194becc1eea8a6af684f1bf91"
+},
+{
+"path": "executions/PF_POPCATUSD/2026-07-05.csv.gz",
+"bytes": 23663,
+"sha256": "aa3b626535fcd0a4844111162e627d26e8481b6a6b56d5a364af368538da94df"
+},
+{
+"path": "executions/PF_PUMPUSD/2026-06-02.csv.gz",
+"bytes": 53619,
+"sha256": "d13b00e16d6a1f4b5f136f59aa30a237db8ca7d43d3d1c0468cad79e25372f47"
+},
+{
+"path": "executions/PF_PUMPUSD/2026-09-01.csv.gz",
+"bytes": 132354,
+"sha256": "d3526a8963e7a142c8528397bbf6afb84ea7cd831a6eb884e5a48c9248f48925"
+},
+{
+"path": "executions/PF_PUMPUSD/2026-09-02.csv.gz",
+"bytes": 128619,
+"sha256": "5516ea39f14a224b39cf11e4fc47217719816f8ff4256ecb613f0d876e3ac10d"
+},
+{
+"path": "executions/PF_PUMPUSD/2026-09-05.csv.gz",
+"bytes": 127992,
+"sha256": "958789685be21757503908606898bbb279f449edb0c46e7248d24cf6f772baff"
+},
+{
+"path": "executions/PF_PUMPUSD/2026-09-12.csv.gz",
+"bytes": 131937,
+"sha256": "03376be32841b247f5df4e283ed28e9180bf6a3ca65b38d3576efcd3711b72f4"
+},
+{
+"path": "executions/PF_PYTHUSD/2026-04-14.csv.gz",
+"bytes": 55669,
+"sha256": "a4f966e11d540b6f3da1a5bdd8d8d3fff4ed6ce6dab58737d8572b8710c2530c"
+},
+{
+"path": "executions/PF_PYTHUSD/2026-05-16.csv.gz",
+"bytes": 68920,
+"sha256": "ae4dd5dbb223c214dbf5fbf67b1ef440c80b106a8abee48f3c1f9677019cbc75"
+},
+{
+"path": "executions/PF_PYTHUSD/2026-06-02.csv.gz",
+"bytes": 86355,
+"sha256": "38bd6dd818d2632c325132fd2dc0a0d27229a2dc3e026cb7e32f10dd93116f9d"
+},
+{
+"path": "executions/PF_PYTHUSD/2026-06-27.csv.gz",
+"bytes": 46836,
+"sha256": "325db4ed01e3be2468d3f496d7da8bf9da8f0bc501171ab4216cb364d7a6427f"
+},
+{
+"path": "executions/PF_PYTHUSD/2026-08-19.csv.gz",
+"bytes": 43112,
+"sha256": "e97e266e75a8ff090632ad3bade1b2d16a4ba346d390dd237699b4a07152049d"
+},
+{
+"path": "executions/PF_RENDERUSD/2026-03-21.csv.gz",
+"bytes": 98009,
+"sha256": "0b27e84e44f85530eefb07fbedd262b395e6d249c95c70e60eb94c75df624330"
+},
+{
+"path": "executions/PF_RENDERUSD/2026-03-31.csv.gz",
+"bytes": 42206,
+"sha256": "dc8f59c813c18e8d07f161e3883810f2d2d45130255289b969ec94a1270a9622"
+},
+{
+"path": "executions/PF_RENDERUSD/2026-06-28.csv.gz",
+"bytes": 28712,
+"sha256": "24d57d4d37df854c9fa36ab3360d5bde6f9f1ff74887f944e4d9c368489030be"
+},
+{
+"path": "executions/PF_RENDERUSD/2026-08-05.csv.gz",
+"bytes": 58864,
+"sha256": "d9b475f6383aeafc71b71fe391ca46cb323d18299eacdd5ce1400025cd5eafdf"
+},
+{
+"path": "executions/PF_RENDERUSD/2026-08-08.csv.gz",
+"bytes": 64090,
+"sha256": "09c3d0abc6c3a9a7b0a8ade5cfebf36b781efc8bcf4bb0fea794c7d652fb5a0d"
+},
+{
+"path": "executions/PF_RSRUSD/2026-01-09.csv.gz",
+"bytes": 312,
+"sha256": "77d69aa0cecdb6bec0093855b6467f7e8de60dad43266c1a52ea06c66cfdaa5e"
+},
+{
+"path": "executions/PF_RSRUSD/2026-03-02.csv.gz",
+"bytes": 279,
+"sha256": "591a80c053ca59c8f026eb28468632e7a2cdf2043a5b112c7fa2002c1061cf5a"
+},
+{
+"path": "executions/PF_RSRUSD/2026-05-18.csv.gz",
+"bytes": 2660,
+"sha256": "401daa636f120e3377637360310ba1a23710cdd38d49abf31f1b21a1392431cc"
+},
+{
+"path": "executions/PF_RSRUSD/2026-07-26.csv.gz",
+"bytes": 5506,
+"sha256": "cf36b4a2d716cbd83e6f9e77e73660e43d974b2c4d63cd2cc36f8faf79e1eee9"
+},
+{
+"path": "executions/PF_RSRUSD/2026-08-13.csv.gz",
+"bytes": 856,
+"sha256": "6d71be6335a967f76fb54c153a742ed1a7aaa1b5caaa589dde4927f5ca04aef6"
+},
+{
+"path": "executions/PF_RUNEUSD/2026-03-14.csv.gz",
+"bytes": 8050,
+"sha256": "0e5cac46fd5a520f7fbbed8446d279641f80336632389323c20e639b41f1fc30"
+},
+{
+"path": "executions/PF_RUNEUSD/2026-04-03.csv.gz",
+"bytes": 29069,
+"sha256": "a46983a159fed50cd68ae4a682c72361c80ca5df6a09896501639b092b89aaa7"
+},
+{
+"path": "executions/PF_RUNEUSD/2026-05-04.csv.gz",
+"bytes": 46167,
+"sha256": "cc3334403877b2fb7dae8b91046b31a63e8c35596c6298088499f14e656dbebb"
+},
+{
+"path": "executions/PF_RUNEUSD/2026-08-25.csv.gz",
+"bytes": 19565,
+"sha256": "791d8a63df732fe41c8c9c08d52ee840ad1b56d4aebd5568b38778ed79191c7e"
+},
+{
+"path": "executions/PF_RUNEUSD/2026-09-30.csv.gz",
+"bytes": 74706,
+"sha256": "a7d65a101094c16f00c5a4b5272660436656113b82487542c2cfde6af69647a7"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-04-06.csv.gz",
+"bytes": 10607,
+"sha256": "f0043d4124f134d2f622f3b7bf9e71670771699bcf2ceb1ecb2bc754760c7d00"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-04-13.csv.gz",
+"bytes": 3630,
+"sha256": "7cf5f60ad3029ca25209cf9b43b5c25ca36d970339da3d7114b6658599acb47c"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-05-23.csv.gz",
+"bytes": 8130,
+"sha256": "b585b49e11ff3af17695158bc6997a36d195ca39bf36f0eedc15ddadb71f109f"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-05-29.csv.gz",
+"bytes": 45007,
+"sha256": "aa99aab0b5f1cd0f2b80e99079abf9e18dd7b349ff25a79e4724d6401682b107"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-06-11.csv.gz",
+"bytes": 955,
+"sha256": "97afd3e21bc732ae7e5cfda83241144725ceefb34c6aae705c469232bc1eacb7"
+},
+{
+"path": "executions/PF_SANDUSD/2026-02-07.csv.gz",
+"bytes": 66166,
+"sha256": "dfafcda29fc66346ba2c0f19a0d3a803ec1084065fc05effcb553ca37010d924"
+},
+{
+"path": "executions/PF_SANDUSD/2026-04-18.csv.gz",
+"bytes": 8783,
+"sha256": "34e2aea34ed6979bfcf7da423b9b3d7266d5359a71341e50a3e8dea5c30c99fe"
+},
+{
+"path": "executions/PF_SANDUSD/2026-05-13.csv.gz",
+"bytes": 9981,
+"sha256": "635ebd2d229d1a6a97c24045b36d582a6852d8e12cee5db1ed938633c5d70ca2"
+},
+{
+"path": "executions/PF_SANDUSD/2026-09-08.csv.gz",
+"bytes": 33226,
+"sha256": "b9a0366ed1f92c4104ff5a488ec40d890ec4be1ddb2671d11c33098ec064c198"
+},
+{
+"path": "executions/PF_SANDUSD/2026-09-30.csv.gz",
+"bytes": 26449,
+"sha256": "aefcb799f04daabee23f180df2ddc76d8867fea4157bebc680c3ee0c464a0158"
+},
+{
+"path": "executions/PF_SEIUSD/2026-02-18.csv.gz",
+"bytes": 24020,
+"sha256": "b6f791f2e5153f2e98af289e0e1f637c7215b928138cc5c40634e1941aa8b9ba"
+},
+{
+"path": "executions/PF_SEIUSD/2026-05-03.csv.gz",
+"bytes": 26781,
+"sha256": "90b22c4a0eeb8ef985a910fba22a715c2cb07fd3d8085bf0001a7acda3adc94d"
+},
+{
+"path": "executions/PF_SEIUSD/2026-06-08.csv.gz",
+"bytes": 34933,
+"sha256": "96b37627f19c2a06ff0624570450807c895534d18775795f17838c4a831fdb93"
+},
+{
+"path": "executions/PF_SEIUSD/2026-08-09.csv.gz",
+"bytes": 15365,
+"sha256": "a7d2254659215f72ce321f672ce0729ab0a6191dc404798febf233df52bc31e6"
+},
+{
+"path": "executions/PF_SEIUSD/2026-09-22.csv.gz",
+"bytes": 133548,
+"sha256": "981d697dbd486960efca026f4afa4a6b24c082ab485434ebcb10b38ffb6f9224"
+},
+{
+"path": "executions/PF_SHIBUSD/2026-04-14.csv.gz",
+"bytes": 84022,
+"sha256": "0fff95eecf7ac026e17f4d7e55ab9487d5d229334d2beee5b43013537ef262f1"
+},
+{
+"path": "executions/PF_SHIBUSD/2026-04-23.csv.gz",
+"bytes": 70542,
+"sha256": "80c982726afb02bda713d93b4b27b4f267089a64d6551315b3b080d06c7d5b42"
+},
+{
+"path": "executions/PF_SHIBUSD/2026-05-21.csv.gz",
+"bytes": 36017,
+"sha256": "eac4fc91dfb97f891568bf638f99a1459202c588078d1b680932c592ef06109e"
+},
+{
+"path": "executions/PF_SHIBUSD/2026-06-01.csv.gz",
+"bytes": 94622,
+"sha256": "07e8a14f89dca85e7faa2c967af3eb0e2173b9f47055b5773eec9a7e91175b35"
+},
+{
+"path": "executions/PF_SHIBUSD/2026-06-29.csv.gz",
+"bytes": 112818,
+"sha256": "31396d10f21408f2a8ca06239439496c6baf3b9adc87852cbe09518e0e697245"
+},
+{
+"path": "executions/PF_SNXUSD/2026-01-07.csv.gz",
+"bytes": 65465,
+"sha256": "b07e893e85e48073ee5f94e4d7255faeb648c62135ca4026df1b8a4c6dbca939"
+},
+{
+"path": "executions/PF_SNXUSD/2026-04-10.csv.gz",
+"bytes": 6034,
+"sha256": "c2696583d448c9a421ab1bacb6e2618bc2cacf3daa5992e6d81935dcf8c03149"
+},
+{
+"path": "executions/PF_SNXUSD/2026-05-18.csv.gz",
+"bytes": 17100,
+"sha256": "b321fac9315b809a4082dd79f4ef1c518c2b8bddc6b1a15d1ec1f07c2cd9c892"
+},
+{
+"path": "executions/PF_SNXUSD/2026-06-23.csv.gz",
+"bytes": 19263,
+"sha256": "35a02007451d0f623cf7b505aeb631ecb679b96059d43f2148c6bec4dd12744d"
+},
+{
+"path": "executions/PF_SNXUSD/2026-07-05.csv.gz",
+"bytes": 7931,
+"sha256": "3d0ec4271ac71b266fd71b7c32931464f592856affc6e09d1aec629cddc144b6"
+},
+{
+"path": "executions/PF_SOLUSD/2026-01-19.csv.gz",
+"bytes": 119991,
+"sha256": "7b0f0544a6e988ec7889dc8ae219ffa02a9030284b3e3e79394e20be4f981170"
+},
+{
+"path": "executions/PF_SOLUSD/2026-03-23.csv.gz",
+"bytes": 126976,
+"sha256": "a2f54f5debdcb994a5c6045efa90ac01565cce66c42a7d6727f95f0a4b0b335c"
+},
+{
+"path": "executions/PF_SOLUSD/2026-04-07.csv.gz",
+"bytes": 124221,
+"sha256": "31321ffbec56b5da80104e7f6ef1b313d8c2716b5f54638d6a751fb139c7166f"
+},
+{
+"path": "executions/PF_SOLUSD/2026-04-11.csv.gz",
+"bytes": 129193,
+"sha256": "c728c101e923c7a6154cafcb5dd011d05486d4de6bcc847cd86eb3a3ce73842a"
+},
+{
+"path": "executions/PF_SOLUSD/2026-06-27.csv.gz",
+"bytes": 125876,
+"sha256": "cd36034160c557043085555dada39048c7add60ceb8164dccdd15bea6ae6353f"
+},
+{
+"path": "executions/PF_SPXUSD/2026-01-26.csv.gz",
+"bytes": 91883,
+"sha256": "e019096bc03acfea462b36daa04f1cbd325149ecbaf6ff9a7bcabd4e9507746e"
+},
+{
+"path": "executions/PF_SPXUSD/2026-04-02.csv.gz",
+"bytes": 53073,
+"sha256": "0e9457b860b60f7491f740328f26c671c7f8dfcb41dad11df005b6d3ab906a30"
+},
+{
+"path": "executions/PF_SPXUSD/2026-04-28.csv.gz",
+"bytes": 48074,
+"sha256": "7e2f69977808b31001e58ebe35389aa5347433cb103f6811ed9ce44154c98b50"
+},
+{
+"path": "executions/PF_SPXUSD/2026-06-18.csv.gz",
+"bytes": 130972,
+"sha256": "5fb3c9bcf9a696c50521441bcd95c99b6ee24b2169b19a8bfa4b8650f049501b"
+},
+{
+"path": "executions/PF_SPXUSD/2026-09-25.csv.gz",
+"bytes": 133321,
+"sha256": "07bd00d790500028deff2eadb6ecc8ba3dd89a8dabb071c8dcbf68e6ac0963cc"
+},
+{
+"path": "executions/PF_STRKUSD/2026-01-25.csv.gz",
+"bytes": 79630,
+"sha256": "4035fcb7c5d437fb4f9edc25ec4a86114fa96a21cedecaec1c468efcf3769eff"
+},
+{
+"path": "executions/PF_STRKUSD/2026-03-06.csv.gz",
+"bytes": 10626,
+"sha256": "e6c9d7d59658e15ae99e463106a629d0bf72e07911ed7ae634753ab0ecae3759"
+},
+{
+"path": "executions/PF_STRKUSD/2026-05-09.csv.gz",
+"bytes": 133557,
+"sha256": "52c3fe95382bc960b0ce8738d9fa7a7aaa6ed1ff7bcc3723fe8c690630a828e3"
+},
+{
+"path": "executions/PF_STRKUSD/2026-05-26.csv.gz",
+"bytes": 48636,
+"sha256": "92cfe0908baf0b2024f106eee01b33cd8809ea5860e039fbfb5658f84a7e5490"
+},
+{
+"path": "executions/PF_STRKUSD/2026-06-19.csv.gz",
+"bytes": 35249,
+"sha256": "878ea608a6593a80f3993aae61301b01e50a35e914af09321f121401016c5407"
+},
+{
+"path": "executions/PF_STXUSD/2026-04-19.csv.gz",
+"bytes": 12831,
+"sha256": "138c191c46cb9617152d8962aa37fee082e996dbeedf4604677bacecaa77ded8"
+},
+{
+"path": "executions/PF_STXUSD/2026-04-20.csv.gz",
+"bytes": 10323,
+"sha256": "96cd9714d4e993cec7dbaab5707e21351fdd83ea6dc6d007f6fc88ca9d869d22"
+},
+{
+"path": "executions/PF_STXUSD/2026-05-25.csv.gz",
+"bytes": 7691,
+"sha256": "2750e0769e60158adf494ef302d9a67d94f771035fa0428a9595c0cc88ee0f6f"
+},
+{
+"path": "executions/PF_STXUSD/2026-09-07.csv.gz",
+"bytes": 37697,
+"sha256": "01bd93976426b91fcc052a1dc2a0b055574c9b57f29b1522fab441d19f7eba42"
+},
+{
+"path": "executions/PF_STXUSD/2026-09-28.csv.gz",
+"bytes": 26573,
+"sha256": "44f1da0f8831cb077446735d9f91960b6e0a92d0cad4a30d6acefe410da09772"
+},
+{
+"path": "executions/PF_SUIUSD/2026-01-20.csv.gz",
+"bytes": 112620,
+"sha256": "403b94fd1e9ce0420f46330a272e7e4df2a675cfb300da43f679699b2df7b2af"
+},
+{
+"path": "executions/PF_SUIUSD/2026-01-24.csv.gz",
+"bytes": 129498,
+"sha256": "2ede5c4bcb7e3358bc78990ed0afea8fb8607e923a9a0129ecf2d94f8ddd25bc"
+},
+{
+"path": "executions/PF_SUIUSD/2026-04-21.csv.gz",
+"bytes": 128294,
+"sha256": "56fcf0276bdb30623bca6eff22decaaacbb561b7dfe858d6b38f2c5283a169a2"
+},
+{
+"path": "executions/PF_SUIUSD/2026-05-26.csv.gz",
+"bytes": 129972,
+"sha256": "1712bb0bd32fd88aa0307a6b3ed030d4d4c3db11fa05645d4d36377d310fbc65"
+},
+{
+"path": "executions/PF_SUIUSD/2026-06-13.csv.gz",
+"bytes": 130294,
+"sha256": "c60d95961d00103c95dd5cd1c25ae8ba725625bc978b78590e84cc0c2c587528"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-03-20.csv.gz",
+"bytes": 2381,
+"sha256": "501d247e88cdd4f4ce73db570d5a7a5691860ed117abe72e7abdb8b20fdc0e87"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-04-01.csv.gz",
+"bytes": 209,
+"sha256": "3e131b71a4a48fa888ef152f99c3cc9068ed08e2f09964faa394ce22d308efc0"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-07-18.csv.gz",
+"bytes": 805,
+"sha256": "cbc2adad466294cd773798fcfecd6b1d0f5a428cbaa3d5a6965a594e1a69b390"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-09-20.csv.gz",
+"bytes": 5121,
+"sha256": "0836c8472dca27fd0958579c53756f1af8c687cfdd91f814951df53663a3848c"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-09-27.csv.gz",
+"bytes": 11780,
+"sha256": "c6bfddb1fe1952ee725651b2a2cab72f0f9d98bca5ae26b8698f53b06b2f1f70"
+},
+{
+"path": "executions/PF_SUSHIUSD/2026-01-25.csv.gz",
+"bytes": 45152,
+"sha256": "e75559007154c6ba543d77c431965a45896b75faffffbd3ed802579c408a6efd"
+},
+{
+"path": "executions/PF_SUSHIUSD/2026-04-16.csv.gz",
+"bytes": 38775,
+"sha256": "c62656f2699a04f36d5d4dbfe0c2b9b7df851c3d6e172b5636c308c3f92d1dd9"
+},
+{
+"path": "executions/PF_SUSHIUSD/2026-05-22.csv.gz",
+"bytes": 30540,
+"sha256": "72a578b0e1f936cd05d589adbde226ccd0c487a923b01099e6aef488aaa044ae"
+},
+{
+"path": "executions/PF_SUSHIUSD/2026-08-05.csv.gz",
+"bytes": 42996,
+"sha256": "33a9586c9f203a942817fad1c048934aed73f8edc0b311d5d4d739debcf6e294"
+},
+{
+"path": "executions/PF_SUSHIUSD/2026-08-24.csv.gz",
+"bytes": 81486,
+"sha256": "61501258b31f59b3880c77df7a702f01e43d906dc8b1d7575ce232ffb08594b2"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-01-01.csv.gz",
+"bytes": 1770,
+"sha256": "0bc96bb690f061ea9cac82a84a8036cd275de0755abf5f8a8219c47cace68215"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-02-13.csv.gz",
+"bytes": 210,
+"sha256": "48be468bc89173909586a4a92954ddd5369252c4a654b3ac97659c70f0e78a1d"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-06-16.csv.gz",
+"bytes": 4018,
+"sha256": "1ef6c67f6cfd3d7744214b439db7d24e898a7218a85b55c68d7e1033a2707fab"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-08-28.csv.gz",
+"bytes": 7327,
+"sha256": "e58ccff82451cb95d368f030f84e87c6687ab838bddf1f8163b5c2968d4dfc00"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-08-30.csv.gz",
+"bytes": 4958,
+"sha256": "9cf325c1c88bbe2166bcdac4a03b19f5664ed5e77aa00fb765946f3ab48b769e"
+},
+{
+"path": "executions/PF_TAOUSD/2026-05-04.csv.gz",
+"bytes": 131799,
+"sha256": "70093a221a11afe24b4922af5e3189dc259c5a5b4359d3e3cccc0f0f04394ec8"
+},
+{
+"path": "executions/PF_TAOUSD/2026-06-27.csv.gz",
+"bytes": 72433,
+"sha256": "0e3e99f7d632dac7357c408bf4f7cae35663ae8e9411e8043abffedc8e7177c8"
+},
+{
+"path": "executions/PF_TAOUSD/2026-06-30.csv.gz",
+"bytes": 121919,
+"sha256": "c96b16bc8ad613a0cc2310bbd5b32528198bf39dbd70073a5d00a89725faba74"
+},
+{
+"path": "executions/PF_TAOUSD/2026-07-16.csv.gz",
+"bytes": 132309,
+"sha256": "f66801596c71f80ce14b6c8334888a0b70f516c999ac8552e2a1d22c8f77e969"
+},
+{
+"path": "executions/PF_TAOUSD/2026-08-22.csv.gz",
+"bytes": 130094,
+"sha256": "c611e6083c9f8f98d9a282576a16b674a53b70cbe1f9f7d2f9358d051e7c235b"
+},
+{
+"path": "executions/PF_TIAUSD/2026-03-01.csv.gz",
+"bytes": 77403,
+"sha256": "acddb45e52630e6ad68a2b2fa315aa8adf0c982087d67ce7642c5d62db7e3fb0"
+},
+{
+"path": "executions/PF_TIAUSD/2026-03-06.csv.gz",
+"bytes": 100854,
+"sha256": "dab46db5a323cf0a93d046f528cbd78725a429e7497bbb041624470b2d2834eb"
+},
+{
+"path": "executions/PF_TIAUSD/2026-04-23.csv.gz",
+"bytes": 46791,
+"sha256": "423814303a8d9214a1d60b68d928e66badd52de0eb2bdc875b5d1e41bd04e77b"
+},
+{
+"path": "executions/PF_TIAUSD/2026-05-30.csv.gz",
+"bytes": 34756,
+"sha256": "8f323521a7747410a608b6b28a9a39103981a8cf006bcd8f33b14f706fcc346a"
+},
+{
+"path": "executions/PF_TIAUSD/2026-08-13.csv.gz",
+"bytes": 26554,
+"sha256": "19e567b8c7083e6afc14c71978511facac94def247a576b841f0ef5b3b13a95a"
+},
+{
+"path": "executions/PF_TRBUSD/2026-01-16.csv.gz",
+"bytes": 895,
+"sha256": "c168ee35e71b26b86c5dd07e914526b55a84d9d259fb9f11408e24164131218e"
+},
+{
+"path": "executions/PF_TRBUSD/2026-02-28.csv.gz",
+"bytes": 6110,
+"sha256": "9afaf1d5222695d24aa0152438fb74cd0356e554eab4e6c8305fb6191998a9be"
+},
+{
+"path": "executions/PF_TRBUSD/2026-03-14.csv.gz",
+"bytes": 211,
+"sha256": "38073e2ab293121df5983fd34b921b358b73b41cdb96e4ed0bf1879952b34591"
+},
+{
+"path": "executions/PF_TRBUSD/2026-04-29.csv.gz",
+"bytes": 4524,
+"sha256": "1075354f9a3c4e9673f7251e38caccb8aa61de1c580ec1fc3a592d7d066467c8"
+},
+{
+"path": "executions/PF_TRBUSD/2026-05-06.csv.gz",
+"bytes": 3575,
+"sha256": "5b1da140ab24156dfe5b7c3fddd75970196f13d0f76ebb5a5b9be414695e6872"
+},
+{
+"path": "executions/PF_TRUMPUSD/2026-01-21.csv.gz",
+"bytes": 31226,
+"sha256": "e88003cf88b0234f8fe95fc1c2e421f981f01fbf32b0a043971ce595e8d49f12"
+},
+{
+"path": "executions/PF_TRUMPUSD/2026-03-24.csv.gz",
+"bytes": 129474,
+"sha256": "462d1638c19d3a611f64a0494fba9f5350a6e2a9911a095570dd3bdbd353b436"
+},
+{
+"path": "executions/PF_TRUMPUSD/2026-07-01.csv.gz",
+"bytes": 125796,
+"sha256": "52d592701a69eb387c3f50ed38ea0abe407b88ed8402749197935e3edab0d74c"
+},
+{
+"path": "executions/PF_TRUMPUSD/2026-08-05.csv.gz",
+"bytes": 122556,
+"sha256": "9336a248e66622743c9b32f1d061da2226899cc974e1a596ecb4bc487263bf13"
+},
+{
+"path": "executions/PF_TRUMPUSD/2026-08-09.csv.gz",
+"bytes": 72508,
+"sha256": "dd5b0f75db95ee23bf7d132920a8f9f9399238cbec32dc287f10e9873966f9c3"
+},
+{
+"path": "executions/PF_TRXUSD/2026-03-22.csv.gz",
+"bytes": 74305,
+"sha256": "aab2f1e7fb30438f17602b12a160dacfcce7a51817c2431976b3d2f7e147a46b"
+},
+{
+"path": "executions/PF_TRXUSD/2026-05-02.csv.gz",
+"bytes": 57260,
+"sha256": "5300345ab64ad42ffd290d0b1c21d63d3807b13fc7dbad73f1409c53373ddf83"
+},
+{
+"path": "executions/PF_TRXUSD/2026-08-01.csv.gz",
+"bytes": 81509,
+"sha256": "5c28168693bdaffa6a698b210b9aa9c825d0e4d95d8c2a31fff2ae216aac814e"
+},
+{
+"path": "executions/PF_TRXUSD/2026-08-26.csv.gz",
+"bytes": 139482,
+"sha256": "386789112064609edb6ef81efa57b274d2f36723b1c14867268d20db0f93b279"
+},
+{
+"path": "executions/PF_TRXUSD/2026-09-08.csv.gz",
+"bytes": 125021,
+"sha256": "c4c8df53cab5a626c481c02a16ec6bf408a83b1cf01bd69d51b3f8bbae2a3b75"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-03-07.csv.gz",
+"bytes": 2584,
+"sha256": "6cc32a1f12978661d074807fd6ad156ec9ddeec4c4d92f8d9eb247cff65f1737"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-07-08.csv.gz",
+"bytes": 16038,
+"sha256": "107cbe6ea57d5277c1932b9f2513a419bf646c164ab9ab652b8abae63ce515bd"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-07-19.csv.gz",
+"bytes": 7090,
+"sha256": "cd5e1ed4285967d1a8aeef24ae8a7f014a13681ea7646362e7466d1904d8f13a"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-08-30.csv.gz",
+"bytes": 17084,
+"sha256": "3d82f44eef63a7986d26df94dbca647646938b6507beed4bf621dc121d633c0d"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-09-08.csv.gz",
+"bytes": 8692,
+"sha256": "aa935acbe6747141c8d7c0a6990d37484b91a0b946ccdcc891dd858f5acc92b6"
+},
+{
+"path": "executions/PF_UNIUSD/2026-02-15.csv.gz",
+"bytes": 133185,
+"sha256": "cdb9c95f21e4f33d78b61b2558563db7a90865e197eac7631718a27887fc35c6"
+},
+{
+"path": "executions/PF_UNIUSD/2026-08-02.csv.gz",
+"bytes": 133013,
+"sha256": "d9ca222c5ddd1ec5b3c8f52342dfd0564705b71ec00cbd2e608910b97ce38140"
+},
+{
+"path": "executions/PF_UNIUSD/2026-08-03.csv.gz",
+"bytes": 127887,
+"sha256": "56d63ac14f0b82550a658a8f382b260bbac3138f2bc50cf2d3c0e532bd7c73ab"
+},
+{
+"path": "executions/PF_UNIUSD/2026-08-16.csv.gz",
+"bytes": 126979,
+"sha256": "513be853528d7b922753bc5f1c4a42ce4d4944f146235ac2ff8df6b5337e1837"
+},
+{
+"path": "executions/PF_UNIUSD/2026-09-16.csv.gz",
+"bytes": 130588,
+"sha256": "e52c54a1e31766fcbef72242406e051dea29743634b6fde937d7da73c2b045c4"
+},
+{
+"path": "executions/PF_USUALUSD/2026-01-19.csv.gz",
+"bytes": 10791,
+"sha256": "fb72118ff98a07275878e4d268c0c8b28858714c8427633bc8309a0d4322662f"
+},
+{
+"path": "executions/PF_USUALUSD/2026-04-14.csv.gz",
+"bytes": 4247,
+"sha256": "ce9864e68a3b3f8a9e570eaf4ea9b0e61e72e30a3e32046e399eaa807bd81536"
+},
+{
+"path": "executions/PF_USUALUSD/2026-07-04.csv.gz",
+"bytes": 3236,
+"sha256": "e49d4e4f221f1cd564398fe17e36609b7d43fe5649b92f5137155e5c91d175e2"
+},
+{
+"path": "executions/PF_USUALUSD/2026-08-04.csv.gz",
+"bytes": 786,
+"sha256": "3cf2eceb941ae48f36b4f05e690b462fd01d73b6327a19d16e0e4238ceedab62"
+},
+{
+"path": "executions/PF_USUALUSD/2026-09-19.csv.gz",
+"bytes": 4809,
+"sha256": "30a8fcf8adf4c56d38860ff26e77b6bd003f9d6a7cb91f908af33819f2329bd1"
+},
+{
+"path": "executions/PF_VIRTUALUSD/2026-01-10.csv.gz",
+"bytes": 129448,
+"sha256": "55f6ab8a92d9139b50c3c82b40664828b9fe7656227a8697985eeda76f162826"
+},
+{
+"path": "executions/PF_VIRTUALUSD/2026-02-21.csv.gz",
+"bytes": 28656,
+"sha256": "1beb92e89c91f8e4ba0c1ebf8edfd7b7fc68a0362d99fe7f37147f1ddcdfaea6"
+},
+{
+"path": "executions/PF_VIRTUALUSD/2026-03-19.csv.gz",
+"bytes": 44518,
+"sha256": "1f1d28aa4ebf19b2a06e0ee63fbc01f664db6084baf5529a08d83e68855d58a7"
+},
+{
+"path": "executions/PF_VIRTUALUSD/2026-06-12.csv.gz",
+"bytes": 109243,
+"sha256": "65531a97536544a9d3d946deafe7125473805f73a085a8ad33907adba6493022"
+},
+{
+"path": "executions/PF_VIRTUALUSD/2026-07-12.csv.gz",
+"bytes": 104714,
+"sha256": "6212dee5caa75e44027913c698782a021f3e70f7ca6aa5dedede557b311cd60d"
+},
+{
+"path": "executions/PF_WIFUSD/2026-02-14.csv.gz",
+"bytes": 131498,
+"sha256": "a29e47a44265aaa06b7460a0a1137e1fed0f2f1585cdf3ce3f9151b4307d5953"
+},
+{
+"path": "executions/PF_WIFUSD/2026-03-05.csv.gz",
+"bytes": 137338,
+"sha256": "21940828c95e604fc7cb10392ad18e8412f748a7ec4ec1e75b512acd12bed2c4"
+},
+{
+"path": "executions/PF_WIFUSD/2026-07-07.csv.gz",
+"bytes": 63938,
+"sha256": "75362331527b6f3d1f1cd15b79fbb3fd3299b5f77c664eca862273209eb321b6"
+},
+{
+"path": "executions/PF_WIFUSD/2026-07-08.csv.gz",
+"bytes": 139663,
+"sha256": "41079b83fe3d8ac473d6e00afa3debe83e99430e48bbb844cf6704eb6e4bbe0a"
+},
+{
+"path": "executions/PF_WIFUSD/2026-08-07.csv.gz",
+"bytes": 55706,
+"sha256": "8e90dba6d50a13953d459896987d9a532842cea2e33561fb0d6c58e112b9a635"
+},
+{
+"path": "executions/PF_WLDUSD/2026-01-22.csv.gz",
+"bytes": 25704,
+"sha256": "fb635c655f8f25f906053109c843d3b74157e1d09ab67b6f7342e28da4351bf3"
+},
+{
+"path": "executions/PF_WLDUSD/2026-02-01.csv.gz",
+"bytes": 107329,
+"sha256": "b705d6ce0f584bda0eab0c79a9e8167d903f9f98eb2d863d56911ea3d2685977"
+},
+{
+"path": "executions/PF_WLDUSD/2026-03-18.csv.gz",
+"bytes": 100438,
+"sha256": "5533655aade157a8df3378f9959cf2bf696a094e93eb98edd2aa9c304aea0df2"
+},
+{
+"path": "executions/PF_WLDUSD/2026-07-13.csv.gz",
+"bytes": 133042,
+"sha256": "ffd28f5e7a2d4095bbdf03db593ab0aa54651a99830608dbb158a15594a92cbc"
+},
+{
+"path": "executions/PF_WLDUSD/2026-09-19.csv.gz",
+"bytes": 135120,
+"sha256": "06b6b0ac2d99d9f6cbe2e3363d5e07061bfed088a4fd7725b576b32070863910"
+},
+{
+"path": "executions/PF_WLFIUSD/2026-01-14.csv.gz",
+"bytes": 64606,
+"sha256": "cdad2b357a81cb6aeeaf5eb3365c2951adcf451b777ca5cb52d21653beb4a0f3"
+},
+{
+"path": "executions/PF_WLFIUSD/2026-04-26.csv.gz",
+"bytes": 6704,
+"sha256": "b665600f8628556a9bea206e916b9528a500efdd870a1174cae425d5b2c43982"
+},
+{
+"path": "executions/PF_WLFIUSD/2026-07-24.csv.gz",
+"bytes": 87380,
+"sha256": "51276fc1a9bdf76eeacbe861ea3c3af5ccea71c8d2eaebcbab67213a3a7b003f"
+},
+{
+"path": "executions/PF_WLFIUSD/2026-08-20.csv.gz",
+"bytes": 45356,
+"sha256": "ba5d92e10ff8adc00240db4688b207888d1f832a053558aa381a7ae9f270b13a"
+},
+{
+"path": "executions/PF_WLFIUSD/2026-08-28.csv.gz",
+"bytes": 45221,
+"sha256": "9ce159b4d8a2547d4f0f24a2857d9df6432415503508c19781c3f8b7801a62e2"
+},
+{
+"path": "executions/PF_WUSD/2026-01-14.csv.gz",
+"bytes": 8361,
+"sha256": "1ad053c3a6788056b884729e248410cc3c3f48b5f0a7c6aef898be3f833a0d16"
+},
+{
+"path": "executions/PF_WUSD/2026-02-24.csv.gz",
+"bytes": 5475,
+"sha256": "e4fddcf78fdb18c8670655237e83c09405f78eff815048f8d5abe745dc6c46d3"
+},
+{
+"path": "executions/PF_WUSD/2026-03-14.csv.gz",
+"bytes": 5002,
+"sha256": "ed06a547c37734ee189f773a6197a72d2363e3e47702b540135c07ecd0a05b8d"
+},
+{
+"path": "executions/PF_WUSD/2026-08-04.csv.gz",
+"bytes": 24291,
+"sha256": "60b2c0f99a4341a0d01e1d1c53d37872fd80f42dacd89c34106283e2232f6a24"
+},
+{
+"path": "executions/PF_WUSD/2026-08-23.csv.gz",
+"bytes": 38007,
+"sha256": "97c4b1c93a257b09b991294c0d210af99a54802e2f292bf466c3f1ec33864820"
+},
+{
+"path": "executions/PF_XBTUSD/2026-02-12.csv.gz",
+"bytes": 120913,
+"sha256": "9387493d1c6a31c95b18640a25cc2d7199dc6c1b10ec794404fdf7f28fd19478"
+},
+{
+"path": "executions/PF_XBTUSD/2026-05-20.csv.gz",
+"bytes": 126025,
+"sha256": "007ea396b22cb6e6dcb2b7bee8534981c58117da83507a64fd9ae7b37b4bfb2a"
+},
+{
+"path": "executions/PF_XBTUSD/2026-07-25.csv.gz",
+"bytes": 112272,
+"sha256": "699b08720ec105d4ae4d761ad7f9520e044dee22107f648ae0af6bc356be54f1"
+},
+{
+"path": "executions/PF_XBTUSD/2026-07-28.csv.gz",
+"bytes": 119639,
+"sha256": "7a43fc7b8fde2697ac88fe511f2c731c98d576c4933c8e1581cc150ae2102782"
+},
+{
+"path": "executions/PF_XBTUSD/2026-08-27.csv.gz",
+"bytes": 123527,
+"sha256": "605b7ad05edba93f0158a5eb1f40f57374973ece6184f55150f77611dcb023e1"
+},
+{
+"path": "executions/PF_XLMUSD/2026-04-19.csv.gz",
+"bytes": 96762,
+"sha256": "eb0213e919317d3178418cbc05320fc8108088d905dfe40bed21b751ace1ac4a"
+},
+{
+"path": "executions/PF_XLMUSD/2026-05-27.csv.gz",
+"bytes": 129336,
+"sha256": "3a446da221756a3f16df09af450a806a5d00121a55795b6fc4519dffc20eb71a"
+},
+{
+"path": "executions/PF_XLMUSD/2026-06-17.csv.gz",
+"bytes": 114890,
+"sha256": "39e22242dbf6feb58e7bce76217f7e935881f7f8721a5334089aed6870210ed6"
+},
+{
+"path": "executions/PF_XLMUSD/2026-06-30.csv.gz",
+"bytes": 131634,
+"sha256": "bd8c6630bb69168618d573b325b7569a3ab33cc14c079712e5bdb872e52bf407"
+},
+{
+"path": "executions/PF_XLMUSD/2026-07-22.csv.gz",
+"bytes": 130089,
+"sha256": "c35d655c6e10e4a48fcf8b26359bccde85074fa7205c7e8c87b2740f47198e54"
+},
+{
+"path": "executions/PF_XMRUSD/2026-01-13.csv.gz",
+"bytes": 132949,
+"sha256": "0320920ebcf27baec3153f6688b01a82a02d63fde6d38ad7dd7d41c28ba3daae"
+},
+{
+"path": "executions/PF_XMRUSD/2026-02-15.csv.gz",
+"bytes": 124380,
+"sha256": "ae742d6933a2b08ea0f00b4ec886888029efb872dd19595c25bdcfa2a1c17e10"
+},
+{
+"path": "executions/PF_XMRUSD/2026-03-01.csv.gz",
+"bytes": 128228,
+"sha256": "8f37965b8b267be0fd6316bde4a0a1c67122bd85b4eb7e3bd87f6e9f045ad2a7"
+},
+{
+"path": "executions/PF_XMRUSD/2026-08-18.csv.gz",
+"bytes": 129107,
+"sha256": "32bc1dc2d06b362e786f9074eabf671437701f9bba5ba1427150c20732f86084"
+},
+{
+"path": "executions/PF_XMRUSD/2026-09-22.csv.gz",
+"bytes": 125059,
+"sha256": "b52a841ea1cffa56b641634e957bd65712501866c725c9c7c89a18500c417d26"
+},
+{
+"path": "executions/PF_XPLUSD/2026-01-26.csv.gz",
+"bytes": 95,
+"sha256": "f902628aeab2a628cc600bdc61e87737171b6ad1280fba3ba96d77725b3c14be"
+},
+{
+"path": "executions/PF_XPLUSD/2026-02-06.csv.gz",
+"bytes": 95,
+"sha256": "adb183464b453e0a744a385d59b0c31cf4ba59e9cd3978d7ef5860ffb7e456d8"
+},
+{
+"path": "executions/PF_XPLUSD/2026-02-12.csv.gz",
+"bytes": 754,
+"sha256": "f998d92d7088e5e4bcad07fe10c4c9a16cc9f86a72185f88658ddaa5f27c80e9"
+},
+{
+"path": "executions/PF_XPLUSD/2026-02-18.csv.gz",
+"bytes": 703,
+"sha256": "318280f56c2756c1a64ce792c1f45d374e6d605a19b850945a63876e027b03a8"
+},
+{
+"path": "executions/PF_XPLUSD/2026-04-03.csv.gz",
+"bytes": 25779,
+"sha256": "df2fbf206525a7b71a6915fa896a3bbd45bd79ac11544ef25281b651f45c7ded"
+},
+{
+"path": "executions/PF_XRPUSD/2026-01-12.csv.gz",
+"bytes": 134803,
+"sha256": "ef71ce7335b7b88f941443302908cae1e54602e41d3df2428c5e481fe38fff56"
+},
+{
+"path": "executions/PF_XRPUSD/2026-02-13.csv.gz",
+"bytes": 126522,
+"sha256": "817b1f1eaae94cd158c959c9eef07dafc3420690a35dd9f95e2372706c836b6a"
+},
+{
+"path": "executions/PF_XRPUSD/2026-04-13.csv.gz",
+"bytes": 129312,
+"sha256": "f2b3dc119fba5047ebc758d616f99ed5ebdb5025a099ec62cf8549faf8a2088d"
+},
+{
+"path": "executions/PF_XRPUSD/2026-05-06.csv.gz",
+"bytes": 130021,
+"sha256": "2a2202d8f947d65a0cea03082ebde4ab87e125114090ac351513dba70bff2aa5"
+},
+{
+"path": "executions/PF_XRPUSD/2026-05-15.csv.gz",
+"bytes": 131039,
+"sha256": "63137d983d2b6f01e6550cbc17482224f80c64b8b75fe737cb145e68784db996"
+},
+{
+"path": "executions/PF_ZECUSD/2026-01-24.csv.gz",
+"bytes": 129016,
+"sha256": "7359e12e147dda1d2d48fc0ccdbbe791e4cd7f2f5d74c0b60283a2545ad0de7d"
+},
+{
+"path": "executions/PF_ZECUSD/2026-07-11.csv.gz",
+"bytes": 128412,
+"sha256": "40fa2717b715ec0413b565bdecaeaf2e06f048f7e0bf7daed55b5861e53dfe91"
+},
+{
+"path": "executions/PF_ZECUSD/2026-08-24.csv.gz",
+"bytes": 130248,
+"sha256": "8fd937f37fb935ebb48664e02fb38475bad66007744a19b63fd9a0cca1e4f094"
+},
+{
+"path": "executions/PF_ZECUSD/2026-09-12.csv.gz",
+"bytes": 130224,
+"sha256": "ccd226ed2e4deb6fd5ca205d49c14f8a38d2d09a3cdca95fd66acffc7c538ea4"
+},
+{
+"path": "executions/PF_ZECUSD/2026-09-27.csv.gz",
+"bytes": 133571,
+"sha256": "c93e1702b87c9f4a525b6ed905a4a7b8f0192f14f460816e63e96f9e49bde037"
+},
+{
+"path": "executions/PF_ZENUSD/2026-03-08.csv.gz",
+"bytes": 3783,
+"sha256": "45e3fd82251dd581754176249f336cbfebe263f97d3fa6871e629c00a4b159f7"
+},
+{
+"path": "executions/PF_ZENUSD/2026-03-30.csv.gz",
+"bytes": 2760,
+"sha256": "d9727679512fe69763eeab33f7df74e276f35391e5eedba0ab4207d1102e39a9"
+},
+{
+"path": "executions/PF_ZENUSD/2026-05-11.csv.gz",
+"bytes": 31702,
+"sha256": "b4519ec992693ba4927ed950effb6f15e219b090b757e2687c5db517fea7b9da"
+},
+{
+"path": "executions/PF_ZENUSD/2026-07-17.csv.gz",
+"bytes": 6432,
+"sha256": "0348358b9b00697ec519cab1b6b084a5a88cd4469547ef444c605a89225d88ce"
+},
+{
+"path": "executions/PF_ZENUSD/2026-08-16.csv.gz",
+"bytes": 2991,
+"sha256": "b743ae191a4eb07e3951ebcbebdebadab4b18a75b965f7f0c507f625f1e4c5c4"
+},
+{
+"path": "executions/PF_ZKUSD/2026-02-16.csv.gz",
+"bytes": 8017,
+"sha256": "2b7bbbf94218f6068a0bc13bdd2b1f4382e87627d833d9485d3fb69d995230f8"
+},
+{
+"path": "executions/PF_ZKUSD/2026-05-27.csv.gz",
+"bytes": 7594,
+"sha256": "11d7aeb67577105e9d552ba5415953c4db07c9d2607930aacdcd1fb5cd131616"
+},
+{
+"path": "executions/PF_ZKUSD/2026-07-08.csv.gz",
+"bytes": 13061,
+"sha256": "b66648f605ba24faedf801f6da9e0e713452ba3d892e0f1ceb234845ef5799af"
+},
+{
+"path": "executions/PF_ZKUSD/2026-07-15.csv.gz",
+"bytes": 4500,
+"sha256": "3958c989b9e4c0e5f43a00a847c52d89d01c85aa878f82f3131498df951b945b"
+},
+{
+"path": "executions/PF_ZKUSD/2026-09-22.csv.gz",
+"bytes": 14776,
+"sha256": "d538d399172eb4a1663220e075441ee5fb0a055ae220b65d772b5a8a7574b541"
+},
+{
+"path": "executions/PF_ZROUSD/2026-02-01.csv.gz",
+"bytes": 43555,
+"sha256": "b0512433975c84df4aeed03415f1e308e10bf9194c15ff2bf5c6fc354af4d519"
+},
+{
+"path": "executions/PF_ZROUSD/2026-03-18.csv.gz",
+"bytes": 34700,
+"sha256": "6f366b9f0d59dd885b6eceae73b2073b8cb71ce6b8f14d222ce1a039d89846f1"
+},
+{
+"path": "executions/PF_ZROUSD/2026-05-05.csv.gz",
+"bytes": 42618,
+"sha256": "a5d1decad3fe4fd363ccbf314febbf218f549627d5f5cb444796c538ffc83903"
+},
+{
+"path": "executions/PF_ZROUSD/2026-06-11.csv.gz",
+"bytes": 33307,
+"sha256": "6cad285b60b254a659f5b21bac3e45683034999c4c9675c5043a7825a1641d75"
+},
+{
+"path": "executions/PF_ZROUSD/2026-09-17.csv.gz",
+"bytes": 45011,
+"sha256": "edb6578ebdef1b3f9dbc929cd2466f2475c6b78ffeda32add222ffcb9ea844bd"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 94975,
+"sha256": "db6daa5aac74205e5200c9c4fd261a19a4319f7e70d21d7c0dbb9c6d05bb2099"
+},
+{
+"path": "hl_candles/AAVE.json",
+"bytes": 51601,
+"sha256": "f49eb935bd96a9f880a925826bc7ce0ea883424dcdab67979ee008f77438e462"
+},
+{
+"path": "hl_candles/ACE.json",
+"bytes": 52892,
+"sha256": "68c91f7659db3e73b2e1f35a901069f385659dc262fcf86f126ffcf2af5cd9af"
+},
+{
+"path": "hl_candles/ADA.json",
+"bytes": 53086,
+"sha256": "6ec0c5d4334f06efa586acc7b17a995d95f33f34621479c72a36ae7d923c7736"
+},
+{
+"path": "hl_candles/ALGO.json",
+"bytes": 53639,
+"sha256": "c355730c33604a6d195e1d8b5d3269a57c489f0fd13269a1c31e5d7576f19678"
+},
+{
+"path": "hl_candles/APE.json",
+"bytes": 54041,
+"sha256": "a18413a18f90dd0f969390159cb2356dca074e172661b730eb7774434c0b1b9f"
+},
+{
+"path": "hl_candles/APT.json",
+"bytes": 53306,
+"sha256": "8dbaae191fdc9c7ea01748a55b212b942d214a7e622c1f181c75211ac5ef84f0"
+},
+{
+"path": "hl_candles/ARB.json",
+"bytes": 55513,
+"sha256": "aea4ff1cefc1d2b6b9c4169f2d908c5d7e36e613a091e7f84e22e6efa3c91da8"
+},
+{
+"path": "hl_candles/ASTER.json",
+"bytes": 53439,
+"sha256": "5ec684a773894bbc07eec028332a936f9a35607e4efbab09087470b0d1df31ab"
+},
+{
+"path": "hl_candles/ATOM.json",
+"bytes": 51731,
+"sha256": "d979ca81cfa46655bb8845fbc8d6bf621f6af3dcf8a7bc84d3b8f7ace053f31d"
+},
+{
+"path": "hl_candles/AVAX.json",
+"bytes": 52155,
+"sha256": "bcba9dea2fc20ac0ce10dc21e4c41e5b95cb0d6b099d8f6b5ef11dddd72c9157"
+},
+{
+"path": "hl_candles/AXS.json",
+"bytes": 50731,
+"sha256": "8ac1f8b6dbfa04d4d83d7726bf8cec50bfe9e814069b5a2fb7897f2feec0a88c"
+},
+{
+"path": "hl_candles/BCH.json",
+"bytes": 51133,
+"sha256": "16c3dcc63524b94941e7319fe4b74eb4a693a27a2e16a892dab562876f3f2757"
+},
+{
+"path": "hl_candles/BIO.json",
+"bytes": 54158,
+"sha256": "fcb892d5aa94a7df74d151ed565d668c67c62934786b6daaeee1d76d0e3fbfe8"
+},
+{
+"path": "hl_candles/BNB.json",
+"bytes": 51296,
+"sha256": "f4024e0aaa896f2220591117d331eed58cb2ccfe75cdf3592daf160aecba2bef"
+},
+{
+"path": "hl_candles/BOME.json",
+"bytes": 54659,
+"sha256": "e5ee3ba5e6a17fa5c7aa3b0053c80106eb060bcbecc72478bbc56b72721b11fe"
+},
+{
+"path": "hl_candles/BRETT.json",
+"bytes": 55038,
+"sha256": "2893e59716bb9ab27c951ab62584a865fea35e23e9178b2e8471d4f9ce1ef902"
+},
+{
+"path": "hl_candles/BTC.json",
+"bytes": 54127,
+"sha256": "3e29fe2294d72bcb5ba43a00c83868a42c7fccfbd3e6675533f4d78cced283ac"
+},
+{
+"path": "hl_candles/CAKE.json",
+"bytes": 51335,
+"sha256": "5c0b2e6f7f7510df696908de9ef89288cbab4efc409517a04eb1241c5971974a"
+},
+{
+"path": "hl_candles/CATI.json",
+"bytes": 31,
+"sha256": "6dd5dfcfae4146643e62f4ac9d26331ba0c653a0c246035bd311424406f493c0"
+},
+{
+"path": "hl_candles/CFX.json",
+"bytes": 53995,
+"sha256": "22b23f1fdd5e9fdc4ed8002f0904899cc33d5c669cd90ea95b0a6427c3dca3de"
+},
+{
+"path": "hl_candles/CHILLGUY.json",
+"bytes": 34416,
+"sha256": "c454e79a25f1a52a0a866446ee989fd9c269de2bf78d79d63e98439293194ecd"
+},
+{
+"path": "hl_candles/COMP.json",
+"bytes": 51067,
+"sha256": "5c50750d07b24d91c44be9a5140a9b60d419a73aba8abc9c30b871801166edb6"
+},
+{
+"path": "hl_candles/CRV.json",
+"bytes": 55179,
+"sha256": "24509ae19220bb7b3960a4c262a5b73d8ebf51ace02dd6e947804c174ffa2f60"
+},
+{
+"path": "hl_candles/DASH.json",
+"bytes": 50338,
+"sha256": "244e58913944856c3f03c801c9bbb871b69d6c60f5e1c4a2fb02f7fc32cfaff6"
+},
+{
+"path": "hl_candles/DOGE.json",
+"bytes": 54475,
+"sha256": "47b2cd0f54226d01d1061a5a91d56d4d7269565df39c9c78855a3741ea3a30cf"
+},
+{
+"path": "hl_candles/DOT.json",
+"bytes": 52402,
+"sha256": "18fd2594d9c293c1c9852fd166ed49e4aa726861cc8a3b27709914df3ed1b645"
+},
+{
+"path": "hl_candles/DYDX.json",
+"bytes": 54871,
+"sha256": "4df0e13ab9a218686013a29467c4eb632061b3d1c8066aa8289b2244cac0f0f9"
+},
+{
+"path": "hl_candles/EIGEN.json",
+"bytes": 54209,
+"sha256": "b014fe9ee62a80a405639351cd20946e7c361cad860c90b90b7ded9a3be1b762"
+},
+{
+"path": "hl_candles/ENA.json",
+"bytes": 53680,
+"sha256": "fe81be3334d035e0a16f6e4254c11b379188f7314e07b0ace1e8763e5f82310f"
+},
+{
+"path": "hl_candles/ENS.json",
+"bytes": 50915,
+"sha256": "f14650393edc1a7f7779a8f603d2f6cae533179c4d97b635935300bc194c71ae"
+},
+{
+"path": "hl_candles/ETC.json",
+"bytes": 50925,
+"sha256": "303d11ffaf3b2d89db375d2f4b60f5ae01002ae56cd7d7b8575b2a83812a3f03"
+},
+{
+"path": "hl_candles/ETH.json",
+"bytes": 52862,
+"sha256": "5d0731f900e787b803685df519da2b182cd51784406f15230adccb68edce6bf2"
+},
+{
+"path": "hl_candles/ETHFI.json",
+"bytes": 54654,
+"sha256": "81bc9087eee987324a3c9dc7911634045d11c18485502089bb41bdea1e2f4362"
+},
+{
+"path": "hl_candles/FARTCOIN.json",
+"bytes": 57364,
+"sha256": "0b7028055e76ece93a6bb1599f85bbb78f73842ff096be2c01e0a5c1da597466"
+},
+{
+"path": "hl_candles/FET.json",
+"bytes": 52764,
+"sha256": "a3abf491e9106f637bbf63652280c6b0954ea97158172199c8a834e6988260ab"
+},
+{
+"path": "hl_candles/FIL.json",
+"bytes": 52341,
+"sha256": "b303291cc967c6c2090ac5aeedeba8cc99802abd934eb30c49c52a457c661d52"
+},
+{
+"path": "hl_candles/GALA.json",
+"bytes": 54660,
+"sha256": "98c84531a7d486a388a8703f8d8ca38b8f41921c03791dbef2c5e0d66f5829da"
+},
+{
+"path": "hl_candles/GOAT.json",
+"bytes": 54425,
+"sha256": "a115f7896f1a19a628c25ad7c655e84d1bccaf79ca1467972d281d9a445caaa3"
+},
+{
+"path": "hl_candles/GRASS.json",
+"bytes": 54736,
+"sha256": "67ce9599534b2d24a2eb6c6956d21304aeb1afc1774d6bf72c128e6f89fb6af6"
+},
+{
+"path": "hl_candles/HBAR.json",
+"bytes": 54048,
+"sha256": "242f0c294f95b05af067fadbc0dab2347b2929a3765842b7174229f1ebe1ab4f"
+},
+{
+"path": "hl_candles/HYPE.json",
+"bytes": 54980,
+"sha256": "131be38bbd602bd5d87ca019f2b56f0e887df9d37375d814f7ed683b4c6f89d8"
+},
+{
+"path": "hl_candles/ICP.json",
+"bytes": 51129,
+"sha256": "c5d14e34ff1c86103fa17a6b1600a67dd894d894b4c3320237d3ec2e5a602dd1"
+},
+{
+"path": "hl_candles/IMX.json",
+"bytes": 53553,
+"sha256": "2bc5e1d0ed08291e6d52de8742b8a38798e2be77ed617358d429d536e67bae77"
+},
+{
+"path": "hl_candles/INJ.json",
+"bytes": 51072,
+"sha256": "8321d0cfc08b767a164952dc74a2ee4c877e9de5c7e0971791152b0f906e90b1"
+},
+{
+"path": "hl_candles/JTO.json",
+"bytes": 52682,
+"sha256": "1c14f0b291a27154753c00df7d011c142c820baa54f59d1f2b6c610e457cb3aa"
+},
+{
+"path": "hl_candles/JUP.json",
+"bytes": 52843,
+"sha256": "a42da559803af9cc169b93d2a8c7b151633a8cf8855f7aa6d7ee106ef6408f4f"
+},
+{
+"path": "hl_candles/KAITO.json",
+"bytes": 53123,
+"sha256": "2ee0edfb4eb03fecf63affbb6b46947016c9015d8c7d971824be72e2ef8aad27"
+},
+{
+"path": "hl_candles/KAS.json",
+"bytes": 54069,
+"sha256": "5ff99988a3d91e2af1d6b8c8878580e317e2ab931c17d3b84c02de065f4e34a7"
+},
+{
+"path": "hl_candles/LDO.json",
+"bytes": 54533,
+"sha256": "aa3489e5139e169f3a02100970d9513caf3d4700ead8be5fa65e76ecd96577a8"
+},
+{
+"path": "hl_candles/LINK.json",
+"bytes": 51829,
+"sha256": "3a285b41cde10cd0bd4745a85a0b84a9986a2bba24c1519b5bcf361b2d9af054"
+},
+{
+"path": "hl_candles/LTC.json",
+"bytes": 51058,
+"sha256": "7812b588f9c6e23a913f84f8d4675615b431373476d9025a20630178b16e0a00"
+},
+{
+"path": "hl_candles/MELANIA.json",
+"bytes": 55833,
+"sha256": "beef33f2192b9880d5f8df9129cedecec03bdc4f5561b6ea91eabdf485fd6aca"
+},
+{
+"path": "hl_candles/MEW.json",
+"bytes": 30188,
+"sha256": "38a6604dc9d89fa4bbf248dc4b0e287cb954e980c98acd5e10ac4b9a9b094e81"
+},
+{
+"path": "hl_candles/MON.json",
+"bytes": 54690,
+"sha256": "a3a6d97d7d971217646cf861d6e4bcacdb4f98a47b528e2b31f847b890e07363"
+},
+{
+"path": "hl_candles/MOODENG.json",
+"bytes": 55387,
+"sha256": "dc963fc4b1bf25f06fae9f6d5ec4ffd2e381669c9a13f9a688d1ef3fd5aa6f85"
+},
+{
+"path": "hl_candles/MORPHO.json",
+"bytes": 52471,
+"sha256": "7c6f1aef0a9ac1e597e0297f483ea1a8a46a5f9eb84498d5a6386263e08e1bd4"
+},
+{
+"path": "hl_candles/NEAR.json",
+"bytes": 53830,
+"sha256": "97fbe1f7308aae09ac554210825df83788ebe5c4001fff24300dcebf7de98384"
+},
+{
+"path": "hl_candles/NOT.json",
+"bytes": 54114,
+"sha256": "365250a08756fc21abf80dc29ffa6ca510e7a3763eb15a2d0c1ed5429f959c01"
+},
+{
+"path": "hl_candles/ONDO.json",
+"bytes": 53194,
+"sha256": "7a74a70a742e9eec1ac769def8754a3f55102c80d27e38e6961a70d9b45a9593"
+},
+{
+"path": "hl_candles/OP.json",
+"bytes": 54595,
+"sha256": "9617cb78d2c1f357ca376449e1dd1694c8a31888a48107b337d6bbf375cd8372"
+},
+{
+"path": "hl_candles/ORDI.json",
+"bytes": 51378,
+"sha256": "1726f124eab69ca3c8a10e1e8bde4a6322179b4826e014219ccb06a242648524"
+},
+{
+"path": "hl_candles/PENDLE.json",
+"bytes": 52143,
+"sha256": "a5d42d8e2c87545ea04a48890730d3d34a58d1f988ab0447515c2871ea1904df"
+},
+{
+"path": "hl_candles/PENGU.json",
+"bytes": 55409,
+"sha256": "be9d834cbef5dc2fca3edd19da8f5a5500b146c241acfa88f47bcf284a3de5d4"
+},
+{
+"path": "hl_candles/PEOPLE.json",
+"bytes": 55277,
+"sha256": "c2c203c68214ef4e88177a36cc0711568d66c1984d0cf795a1fa4f7f370c19fc"
+},
+{
+"path": "hl_candles/PIXEL.json",
+"bytes": 32,
+"sha256": "58eb84013c8526a9f0fd80006ba170fa0ef6531e488d4744b32f7bbb294b832d"
+},
+{
+"path": "hl_candles/PNUT.json",
+"bytes": 55323,
+"sha256": "09c1df97148d348a3d7f112fbe296a68ec98e88f82f605cc0c3d22907eab02e0"
+},
+{
+"path": "hl_candles/POL.json",
+"bytes": 53484,
+"sha256": "ac4a4b928b11604625831842e281eeb6466cc0889802529d66fc74bd87a1c851"
+},
+{
+"path": "hl_candles/POPCAT.json",
+"bytes": 54970,
+"sha256": "d86dd3b8af8bae01c2e68ac63e3a6f5c2a465a30f11d7c7d424173d3880fd089"
+},
+{
+"path": "hl_candles/PUMP.json",
+"bytes": 55781,
+"sha256": "b904e7ed2de178e4e7680f01afdb1599f0d8a84a45e610edd1b89ddbd89036d4"
+},
+{
+"path": "hl_candles/PYTH.json",
+"bytes": 54402,
+"sha256": "a318c39b3f2c7dd585b2320ff893371ac7392d9bcc8cb99a608b05002a21ca89"
+},
+{
+"path": "hl_candles/RENDER.json",
+"bytes": 52146,
+"sha256": "330086f7c1976f19f43538ee3944df7c2d4d55ef09e3bfeb549ffd4ec8fbecee"
+},
+{
+"path": "hl_candles/RSR.json",
+"bytes": 54150,
+"sha256": "3942da40ce4c6859525d94d90b14320d1bd76fce82cbdaf3cc6a43f51abb7f97"
+},
+{
+"path": "hl_candles/RUNE.json",
+"bytes": 52837,
+"sha256": "3859cb52029ae5e93da6d915bac561249d339508c822234ff9229bea671962b6"
+},
+{
+"path": "hl_candles/SAGA.json",
+"bytes": 55307,
+"sha256": "48b3c2686900008d8f0d7c2e4698929b7665a77e8a695ab51752566db6650d54"
+},
+{
+"path": "hl_candles/SAND.json",
+"bytes": 53927,
+"sha256": "624f94b4193738e903b38cf5ddf7f32400b0d346ab979c581bdb825936c1cb39"
+},
+{
+"path": "hl_candles/SEI.json",
+"bytes": 53844,
+"sha256": "dce8fc99f7f294bb0de1e5c22cab67ba5545b06cffb62ed0be16190c6f2c5f09"
+},
+{
+"path": "hl_candles/SNX.json",
+"bytes": 52821,
+"sha256": "5144bc912be49e67589f985426b0ec1f47e09ca8dfe2bb7f5b0d8676c5a9a9dc"
+},
+{
+"path": "hl_candles/SOL.json",
+"bytes": 53921,
+"sha256": "5016dede9da6160763872aec584aa7e53e45e9b10582620019bbdb2c2d222868"
+},
+{
+"path": "hl_candles/SPX.json",
+"bytes": 54975,
+"sha256": "833cec0e3a22dabd5d0b2ae60209f6b107a39bc4f14f2318c846bb622ae567ee"
+},
+{
+"path": "hl_candles/STRK.json",
+"bytes": 55784,
+"sha256": "1fb164c1d6d4e544cab084ed00593779c62405fd0b7315702a9465cab228b16a"
+},
+{
+"path": "hl_candles/STX.json",
+"bytes": 53400,
+"sha256": "5953aa136f739c82900a2053a43d20af0f699b718447ae002b03deaf7fce480e"
+},
+{
+"path": "hl_candles/SUI.json",
+"bytes": 55024,
+"sha256": "93e74c24be8df1af70ab73f7cbffaa3057602fbb556b89851debd2826aec86aa"
+},
+{
+"path": "hl_candles/SUPER.json",
+"bytes": 53460,
+"sha256": "2ae8d364fd3038325ed8a9fd50b37f3debb6d51e60f19a747f05223f92f7ad07"
+},
+{
+"path": "hl_candles/SUSHI.json",
+"bytes": 53588,
+"sha256": "27e715b09f4425bf81276421edd40ecefc283d41091c7777daaa999c5a606ecd"
+},
+{
+"path": "hl_candles/SYRUP.json",
+"bytes": 53247,
+"sha256": "f95ef6632847d5bd8f183ab6460da2c1da943d903ee68669d74d7ed2fdb893f5"
+},
+{
+"path": "hl_candles/TAO.json",
+"bytes": 51621,
+"sha256": "367f42765aef71c113602383bcf63c7327279dc3233161e12e3858252cdb8273"
+},
+{
+"path": "hl_candles/TIA.json",
+"bytes": 54347,
+"sha256": "087fd834745a1c31a9ff8d61730ef5652ca5ee66e399a2666d2451cc1645b4a8"
+},
+{
+"path": "hl_candles/TRB.json",
+"bytes": 50680,
+"sha256": "433ad22b61ff786f8d011012e660bdb638b2fb001f9de946b055d15f9a27a855"
+},
+{
+"path": "hl_candles/TRUMP.json",
+"bytes": 52925,
+"sha256": "2bc29b3128acaf069c4e44973521e1e33c9dc0b759421064c7f2c094d275cf2a"
+},
+{
+"path": "hl_candles/TRX.json",
+"bytes": 52730,
+"sha256": "c1a2c0c69c4319d3a97ed03fedf2bd47b7fed85c66bd30944f5c0b12ad1f14cb"
+},
+{
+"path": "hl_candles/TURBO.json",
+"bytes": 55190,
+"sha256": "39b61501b23baad06ee04fa5c4c571e4ca76c25765bbcb92e6463baa5347e0f4"
+},
+{
+"path": "hl_candles/UNI.json",
+"bytes": 52310,
+"sha256": "3c8621d0b4f5f142c07a3dca6409d6e1770bcbff3a524c998ab0d93e4a0c12f9"
+},
+{
+"path": "hl_candles/USUAL.json",
+"bytes": 55634,
+"sha256": "cf5d23255e270f425f15c4703b10f7754f9044d9da7b86b38db77dd235a414bf"
+},
+{
+"path": "hl_candles/VIRTUAL.json",
+"bytes": 55856,
+"sha256": "87acdef02ac8814eec2f698e00a9e60dc687398d50435299d13a68a4398948f4"
+},
+{
+"path": "hl_candles/W.json",
+"bytes": 54615,
+"sha256": "8ef9c80654b22839528922301681c3ccb6d656f8e8a60e0f88c4ac45bdd41bff"
+},
+{
+"path": "hl_candles/WIF.json",
+"bytes": 52762,
+"sha256": "8673ea8ec35fc9020897c6c02633bb5caa13aa04ecc59f42ac3f4b3ceac5cc44"
+},
+{
+"path": "hl_candles/WLD.json",
+"bytes": 55230,
+"sha256": "f82d298ad9e0205da3926c3c9310db81e24a3c2e2a7384b8a55bfdf13ede4853"
+},
+{
+"path": "hl_candles/WLFI.json",
+"bytes": 54138,
+"sha256": "5304aa010b86a42671385d5e4cba0a3a40b2d6d9303fe435ea679cf21b34e820"
+},
+{
+"path": "hl_candles/XLM.json",
+"bytes": 52781,
+"sha256": "fc775965f5c8555040304b7c35c38d4da3102d66b8bb72d3d1e51b6fdff6878a"
+},
+{
+"path": "hl_candles/XMR.json",
+"bytes": 50702,
+"sha256": "23aa1150daabbed6a57ad0690201a718c8986500f1711093ac4950638dc65d5a"
+},
+{
+"path": "hl_candles/XPL.json",
+"bytes": 54075,
+"sha256": "8cde94d1a2583d4edab22feebf906efab84a35584a127b5c4763fb39992b159d"
+},
+{
+"path": "hl_candles/XRP.json",
+"bytes": 51997,
+"sha256": "3e6e1b802de3b7b2e2ef43a9415604aee8f3f702cc880c0de0b61dc1ecae09ed"
+},
+{
+"path": "hl_candles/ZEC.json",
+"bytes": 51804,
+"sha256": "3ebb5bc11be3f35b2ccfc210422644e0c40a97bd4f6279fccc1aa7cf94b650c1"
+},
+{
+"path": "hl_candles/ZEN.json",
+"bytes": 51052,
+"sha256": "7a5e73ac2bfed50d8976e1cf6f8e2422550e6633d29995e79b3e0b61dd962b37"
+},
+{
+"path": "hl_candles/ZK.json",
+"bytes": 53967,
+"sha256": "37517fb07155cf985c7c716253c6745862066f47bff90f6f3e86a8e636b90155"
+},
+{
+"path": "hl_candles/ZRO.json",
+"bytes": 53380,
+"sha256": "dbfe41b6e689abb29ed93f203af8d9dad62933ed9f92b76f34362185719c9643"
+},
+{
+"path": "hl_candles/kBONK.json",
+"bytes": 55355,
+"sha256": "75d3332f8a4faae8cd2cb207832f72054e99e400146b6bb0677d3cb2f04cc35f"
+},
+{
+"path": "hl_candles/kFLOKI.json",
+"bytes": 55089,
+"sha256": "bfeb6bccd3c94df6bc3b6513c41cbc02c4f35c139b5b7b15491848f2d293d3f4"
+},
+{
+"path": "hl_candles/kNEIRO.json",
+"bytes": 55330,
+"sha256": "995e0a6e087616fa5d60dc8983456fb42ff9cdc054078d9ac1ffa90c3cdf9ebd"
+},
+{
+"path": "hl_candles/kPEPE.json",
+"bytes": 55772,
+"sha256": "a63d2ac577628ab0c72ca9f196032269a3dbc473fef5ecb39f1f161605fb2bff"
+},
+{
+"path": "hl_candles/kSHIB.json",
+"bytes": 55240,
+"sha256": "7f2e0a8d361b9196dda0338108af9b5ec8e2ef5d7c05f49dc284d02c0a42aa66"
+},
+{
+"path": "hl_s3_status.json",
+"bytes": 841,
+"sha256": "7bea6eb78f2b375214668ffb1b7e9a6dfd8da03e9a20125355a6d6caa58841ce"
+},
+{
+"path": "orders/PF_ATOMUSD_2026-05-12.csv.gz",
+"bytes": 140429,
+"sha256": "dec142bbb41458ef307555ae38c3849bba2a902a7ce85e3e2ac89f7440a4dc74"
+},
+{
+"path": "orders/PF_ATOMUSD_2026-05-12_executions.csv.gz",
+"bytes": 821,
+"sha256": "922c37f768d12832b43b637e3903e6a36df0663a4e7fe0e9b078861ad79fae47"
+},
+{
+"path": "orders/PF_GALAUSD_2026-08-20.csv.gz",
+"bytes": 102939,
+"sha256": "b8314db3780c50cc006f19ff6624c0057d828f322ab6d56bd44044e128f19f86"
+},
+{
+"path": "orders/PF_GALAUSD_2026-08-20_executions.csv.gz",
+"bytes": 1685,
+"sha256": "b0230cca957af7a9ecb6d2ce40d1b18b75e52d05af15fe93c2d7e4b0f4e07ac3"
+},
+{
+"path": "orders/PF_NEARUSD_2026-03-18.csv.gz",
+"bytes": 177611,
+"sha256": "7367d8d6469e031f5de6fb960d26cf321cd9d3f144d102de64aa1b849da55c75"
+},
+{
+"path": "orders/PF_NEARUSD_2026-03-18_executions.csv.gz",
+"bytes": 8075,
+"sha256": "35e196bb8d19d482f41597db3ed9076b9b7ceeae65815fe6e88734bc8bd1a376"
+},
+{
+"path": "orders/PF_SANDUSD_2026-07-07.csv.gz",
+"bytes": 207564,
+"sha256": "6170ed61689547cd686c22941989c3b6c89cf3b022762cf93b599ab67fa8a9e3"
+},
+{
+"path": "orders/PF_SANDUSD_2026-07-07_executions.csv.gz",
+"bytes": 117,
+"sha256": "4eecedca3aeea8982c9e84d29656d7edef1b9e22ffc0e016447450ae64f4e073"
+},
+{
+"path": "orders/PF_XRPUSD_2026-02-10.csv.gz",
+"bytes": 167628,
+"sha256": "8f312608032516cbe989edf13de1cea4a4637371fdf849003724e68deb9beb96"
+},
+{
+"path": "orders/PF_XRPUSD_2026-02-10_executions.csv.gz",
+"bytes": 55247,
+"sha256": "ce7232024c185cfa5cc5d4574ad904114f7ea52633c6231052c18be6c85b66df"
+},
+{
+"path": "taker_orders.parquet",
+"bytes": 9757911,
+"sha256": "04ffb3597eb6a5d44d78d86b55a2d8b72b374459f6b2ab9968c2e5b6b51e589e"
+}
+]
+}

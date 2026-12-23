@@ -549,3 +549,7 @@
 
 > Continue
 
+## 2026-12-22 23:09 UTC
+
+> Justement c'est pour ça. Moi je voulais que tu trouves justement la meilleure règle empirique pour chaque truc ou bien que soit dynamique ou autre mais le statistique mais jamais bon! Et du coup? Oui en langage technique ben du coup fait des recherches par rapport à ça tu vois genre c'est ça qu'on veut? En fait on veut être profitable genre tu as trouvé le truc par rapport au cash? Ok c'est peut-être le seul peut-être l'unique ou peut-être un parmi plusieurs mais s'il y a autre chose qui peut être aussi bénéfique donc voilà c'est pour ça aujourd'hui dans les grandes lignes tu comprends ce que je veux dire mais il faudrait que même toi tu seras beaucoup plus technique et surtout que tu fasses des recherches web sur plein de sujets différents en rapport au trading genre et avoir les noms précis des personnes qui ont fait des recherches par rapport à des trucs qu'on a jamais fait ou autre
+
