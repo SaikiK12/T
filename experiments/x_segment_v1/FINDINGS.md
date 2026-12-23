@@ -55,12 +55,23 @@
   coin-level difference that changes sign. Coin-days with Kraken above HL ran 25-42% by month, and the signed
   cross-coin gap went from +4.96 (Jan) to -5.07 (Jun) to +0.71 (Sep) bp/day (posthoc P3). The data fit two
   segmented populations whose net demand drifts. EU-hours flow is not what sets the level.
-- **The decay:** the cross-coin mean |gap| on the 106 coins has no trend (12.9 in Dec, 21.8 in Jun, 12.1 in Sep; OLS
-  slope -0.03 bp/day per month, posthoc P3). The 3.9-month half-life measures the Kraken-long direction only
-  (KRAKENWHY's held proxy 12.2 -> 2.9). The SIZING book earns both directions, and the HL-long side earns twice as much.
-  So the allocator's "half-life 3.9 months -> cash" sensitivity row is the wrong decay to apply to CARRY_KHL as
-  booked. The right input is the two-direction book's own net, or the held coins' |gap|. Caveat: the mean |gap| over
-  all coins includes noise and coins the book does not hold. It is a description, not the book's PnL.
+- **The decay (post hoc, `results/posthoc.json`).**
+  - The mean |daily gap| over coins has no trend (12.9 Dec, 21.8 Jun, 12.1 Sep; slope -0.03 bp/day per month, P3).
+    That statistic is dominated by day-to-day noise.
+  - The persistent part the book selects does decay (P5). Per coin, |trailing 14-day mean gap| over the top 20 coins
+    runs 45.3 (Dec), 49.3 (Mar), 36.7 (Apr), 30.2 (Jul), 20.1 (Sep) bp/day: a log-linear half-life of **8.5 months**.
+    Over all coins it falls from 10.5 to 6.4, a half-life of 13.9 months.
+  - R508's committed two-direction book (P4, streamed and stopped at the cut) nets at 2x 7.25 (Dec), 14.25 (Jan),
+    9.44, 7.43, 5.52, 5.16, 8.26 (Jun), 3.68, 4.60, 3.61 (Sep) bp/day: a half-life of **6.1 months**.
+  - The 3.9-month half-life measures the Kraken-long direction only (KRAKENWHY's held proxy 12.2 -> 2.9). CARRY_KHL as
+    booked decays more slowly: 6.1 months on its own net, 8.5 on the gap it selects.
+  - The allocator's "half-life 3.9 months -> cash" sensitivity row is too fast for this book. A 6-8.5-month half-life
+    is the better input.
+  - It still declines. At 6.1 months, September's 3.61 bp/day at 2x would reach the stake bar (1.52) in about 7.6
+    months (May 2027) and cash (1.13) in about 10 months. That is an extrapolation of an in-sample backtest, not a
+    forecast.
+  - Segmentation gives no reason to expect a reversal: Kraken's 2026 EU recruitment drive added a small intraday
+    component while the persistent gap kept shrinking.
 - **Timing input:** none. Promotions are public in advance, but none moved the gap beyond the placebo range. The
   intraday cycle cannot be traded. Holding the pair for the 9 EU hours earns about 0.65 x 9/24 = 0.24 bp of notional
   a day. A daily in-and-out round trip costs 2 x (18 + 7.6) = 51 bp at 1x measured costs (R510), 102 at 2x and 154 at
