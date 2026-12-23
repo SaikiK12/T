@@ -68,3 +68,9 @@ orchestrator before merge from Kiro's F900-F949 block).
 - Costs: R275's 7/14/21 bp per leg; Kraken's measured costs in 2026 were 18 bp per leg side (R510).
 - No second source for the out-of-time rates exists in the lab; the check is the overlap validation and a
   candle seam (0.0 bp at all 184 joins with INDEXGAP's files).
+
+## Note added by the orchestrator (2026-12-23): why the registry says PARTIAL
+The frozen T1 passed. The registry records a passed decisive test as CONFIRMED (as for R884). This lane stays PARTIAL
+because T0 admits only liquid coin-days. So the question "did CARRY_KHL pay out of time?" is answered for the
+carry's liquid half only. The thin coins that earn 97% of R508's return could not be rebuilt and are untested out of
+time.
