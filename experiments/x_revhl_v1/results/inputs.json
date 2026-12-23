@@ -1,0 +1,114 @@
+{
+ "prereg_sha256": "def25bad6b3dcdc0eaf4f744b7c969981ed6fe4f2c989e7d045e386422d2dfba",
+ "prereg_table": {
+  "rows": 13,
+  "all_match": true
+ },
+ "rev_hl_files_checked": 80,
+ "rev_hl_combined_sha256": "314c930d4b0334bc3fd147400d2a992d0f3597230658ca77c444f711f290212b",
+ "btc_1h_file": {
+  "path": "data/klines_1h/BTCUSDT.parquet",
+  "sha256": "106179b097819edfbf2f614c28dbe7e66dee27e286f71d7af9a98eee14f130f3",
+  "bytes": 4646094,
+  "provenance_sha256": "ee2577fa45bdbb6b8582ab86c63958bf53717db638ae2fe4a76d32000f45cb3b",
+  "provenance_bytes": 4534008,
+  "matches_provenance": false,
+  "use": "L8 label only; rows t < 1790812800000; node closes cross-checked on klines_1m"
+ },
+ "btc_1m_file": {
+  "path": "data/klines_1m/BTCUSDT.parquet",
+  "sha256": "d6c85a10fd182d9469756c14083059bb97cb9b12e0741ab26aebc79f829579ff"
+ },
+ "formation_check": {
+  "matches_power_json": true,
+  "present_all_formation_nodes": 10928,
+  "eligible": 4899,
+  "control_pool": 4649,
+  "smd": {
+   "log_volume": -0.0049,
+   "log_cap_scale": -0.0143,
+   "active_sub": -0.0066
+  },
+  "retail_subset": 2760,
+  "retail_top_overlap_with_top100": 27,
+  "pre_rows": 45397,
+  "small_start_le_1000usd": 13335,
+  "replication_small_le_1000usd": 12445
+ },
+ "evaluation_rows_by_node": {
+  "20251112215736": 27028,
+  "20260126175041": 29111,
+  "20260130210457": 29888,
+  "20260201175917": 29838,
+  "20260206183705": 30609,
+  "20260220230857": 30860,
+  "20260311115629": 32064,
+  "20260325160123": 33137,
+  "20260403153852": 33253,
+  "20260627082610": 39512,
+  "20260703095529": 40036,
+  "20260914031920": 45028
+ },
+ "evaluation_rows_match_captures_csv": true,
+ "evaluation_max_ts": "20260914031920",
+ "btc": {
+  "closes": [
+   101494.9,
+   87579.4,
+   83890.3,
+   77459.2,
+   70707.3,
+   68049.8,
+   69570.5,
+   70792.4,
+   66900.0,
+   60522.3,
+   61553.5,
+   77583.6
+  ],
+  "bar_open_ms": [
+   1762977600000,
+   1769443200000,
+   1769803200000,
+   1769961600000,
+   1770397200000,
+   1771624800000,
+   1773223200000,
+   1774450800000,
+   1775224800000,
+   1782543600000,
+   1783065600000,
+   1789351200000
+  ],
+  "node_minus_bar_close_s": [
+   3456.0,
+   3041.0,
+   297.0,
+   3557.0,
+   2225.0,
+   537.0,
+   3389.0,
+   83.0,
+   2332.0,
+   1570.0,
+   3329.0,
+   1160.0
+  ],
+  "close_1m_second_source": [
+   101494.9,
+   87579.4,
+   83890.3,
+   77459.2,
+   70707.3,
+   68049.8,
+   69570.5,
+   70792.4,
+   66900.0,
+   60522.3,
+   61553.5,
+   77583.6
+  ],
+  "max_rel_diff_1m": 0.0,
+  "missing_1m": 0
+ }
+}
