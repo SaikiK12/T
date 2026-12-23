@@ -1,0 +1,155 @@
+1. THE DAY LEFT OUT AS A SPLIT (Kelly, 2026-02-05, -11,174 bp of a gap held) put back: net, bp a day, as frozen | every move counted, and the word it would have
+   all 56 pairs: +2.48 (error 1.05, t +2.37) | +1.83 (error 0.69, t +2.65) PAYS
+   25 ordinary pairs: +0.86 (error 0.40, t +2.15) | +0.86 (error 0.40, t +2.15) PAYS (no day was left out)
+   other 31: +1.74 (error 1.02, t +1.71) | +1.09 (error 0.76, t +1.43) UNDECIDED
+   without Gray: +1.85 (error 0.69, t +2.68) | +1.20 (error 0.62, t +1.94) PAYS
+   without Gray and Kelly: +1.32 (error 0.57, t +2.30) | +1.32 (error 0.57, t +2.30) PAYS (no day was left out)
+   decided and filled at the same close: +3.14 (error 1.06, t +2.97) | +2.49 (error 0.75, t +3.32) PAYS
+   2 days late: +2.53 (error 1.25, t +2.02) | +1.88 (error 0.84, t +2.24) PAYS
+   5 days late: +1.58 (error 1.08, t +1.46) | +0.93 (error 0.70, t +1.33) UNDECIDED
+   spreads x2: +2.70 (error 1.17, t +2.31) | +2.05 (error 0.70, t +2.94) PAYS
+   spreads x3: +1.99 (error 0.84, t +2.37) | +1.34 (error 0.59, t +2.26) PAYS
+   spreads of closed hours: +2.27 (error 1.17, t +1.94) | +1.62 (error 0.72, t +2.25) PAYS
+   habit over 125 closes: +3.03 (error 1.16, t +2.62) | +2.38 (error 0.75, t +3.16) PAYS
+   habit over 500: +1.86 (error 0.61, t +3.02) | +1.21 (error 0.88, t +1.37) UNDECIDED
+   habit of all the past: +2.15 (error 0.65, t +3.31) | +1.50 (error 0.83, t +1.81) PAYS
+   3 places: +3.41 (error 1.52, t +2.24) | +2.33 (error 1.08, t +2.15) PAYS
+   10 places: +1.12 (error 0.51, t +2.20) | +0.79 (error 0.39, t +2.03) PAYS
+   1 place: +7.69 (error 2.51, t +3.07) | +7.69 (error 2.51, t +3.07) PAYS (no day was left out)
+   3 places of 666 euros: +3.05 (error 1.26, t +2.43) | +1.97 (error 1.06, t +1.85) PAYS
+   25 pairs, 3 places of 666 euros: +1.04 (error 0.56, t +1.86) | +1.04 (error 0.56, t +1.86) PAYS (no day was left out)
+   all pairs, every move counted: before costs +2.55 (error 0.72, t +3.53); by year {'2020': 2.67, '2021': -0.46, '2022': 3.7, '2023': 1.27, '2024': 1.22, '2025': 1.12, '2026': 3.8}
+   days: 53% above zero, best +643, worst -1190, skew -3.6; months: 56% of 81 above zero, worst 2024-12 -300, best 2026-01 +608, 19% of the total
+   habit that moves less habit fixed, every move counted: +0.33 (error 0.92, t +0.36)
+   25 pairs before costs +1.25, of which {'Carlsberg': 0.68, 'SEB': 0.15, 'SSAB': 0.12, 'Atlas Copco': 0.09}
+   the rule played again with no split known at all: +1.99 (error 0.68, t +2.94) -> PAYS
+2. AGAINST WHAT? Net gain of the rule, bp a day, every move counted; before costs, what is made while it holds each class
+   all 56 pairs, learning: thin class held 60% of the time; before costs +0.27 (error 0.29, t +0.94) there, +1.13 (error 0.60, t +1.89) in the liquid class
+      net against half of each +0.97 (error 0.65, t +1.49); against the liquid class +0.11 (error 0.61, t +0.19); against the thin class +1.83 (error 1.16, t +1.57)
+   all 56 pairs, read: thin class held 35% of the time; before costs +0.69 (error 0.45, t +1.55) there, +1.86 (error 0.67, t +2.77) in the liquid class
+      net against half of each +1.83 (error 0.69, t +2.65); against the liquid class +0.67 (error 0.91, t +0.74); against the thin class +3.00 (error 1.30, t +2.30)
+   without Gray and Kelly, read: thin class held 38% of the time; before costs +0.69 (error 0.21, t +3.22) there, +1.26 (error 0.54, t +2.33) in the liquid class
+      net against half of each +1.32 (error 0.57, t +2.30); against the liquid class +0.74 (error 0.41, t +1.82); against the thin class +1.90 (error 1.05, t +1.80)
+   25 ordinary pairs, read: thin class held 42% of the time; before costs +0.54 (error 0.17, t +3.11) there, +0.71 (error 0.32, t +2.19) in the liquid class
+      net against half of each +0.86 (error 0.40, t +2.15); against the liquid class +0.68 (error 0.34, t +2.02); against the thin class +1.03 (error 0.65, t +1.59)
+   25 without Carlsberg, read: thin class held 44% of the time; before costs +0.28 (error 0.13, t +2.11) there, +0.27 (error 0.23, t +1.19) in the liquid class
+      net against half of each +0.28 (error 0.24, t +1.19); against the liquid class +0.30 (error 0.26, t +1.16); against the thin class +0.27 (error 0.45, t +0.59)
+   all, 1 place of 2,000 euros, read: thin class held 23% of the time; before costs -0.56 (error 1.32, t -0.43) there, +9.74 (error 2.19, t +4.45) in the liquid class
+      net against half of each +7.69 (error 2.51, t +3.07); against the liquid class -2.61 (error 2.73, t -0.96); against the thin class +17.98 (error 4.28, t +4.20)
+   25, 1 place of 2,000 euros, read: thin class held 18% of the time; before costs +0.46 (error 0.28, t +1.64) there, +2.60 (error 1.21, t +2.15) in the liquid class
+      net against half of each +2.40 (error 1.17, t +2.05); against the liquid class +0.26 (error 0.52, t +0.49); against the thin class +4.55 (error 2.42, t +1.88)
+   all, 3 places of 666 euros, read: thin class held 26% of the time; before costs +0.94 (error 0.76, t +1.24) there, +2.01 (error 1.29, t +1.56) in the liquid class
+      net against half of each +1.97 (error 1.06, t +1.85); against the liquid class +0.90 (error 1.52, t +0.59); against the thin class +3.04 (error 2.56, t +1.19)
+   25, 3 places of 666 euros, read: thin class held 38% of the time; before costs +0.26 (error 0.22, t +1.22) there, +1.26 (error 0.48, t +2.62) in the liquid class
+      net against half of each +1.04 (error 0.56, t +1.86); against the liquid class +0.05 (error 0.41, t +0.12); against the thin class +2.04 (error 0.94, t +2.17)
+3. THE SECOND NUMBER, its neighbours
+   as frozen: +0.86 (error 0.40, t +2.15); without Carlsberg +0.28 (error 0.24, t +1.19)
+   decided and filled at the same close: +1.52 (error 0.38, t +3.98); without Carlsberg +0.79 (error 0.30, t +2.66)
+   2 days late: +0.87 (error 0.42, t +2.09); without Carlsberg +0.31 (error 0.26, t +1.20)
+   5 days late: +1.07 (error 0.39, t +2.72); without Carlsberg +0.31 (error 0.30, t +1.02)
+   spreads x2: +0.82 (error 0.32, t +2.54); without Carlsberg +0.35 (error 0.29, t +1.19)
+   spreads x3: +0.55 (error 0.29, t +1.88); without Carlsberg +0.21 (error 0.23, t +0.91)
+   spreads of closed hours: +0.44 (error 0.26, t +1.71); without Carlsberg +0.08 (error 0.25, t +0.31)
+   3 places: +1.10 (error 0.53, t +2.08); without Carlsberg +0.59 (error 0.44, t +1.34)
+   8 places: +0.57 (error 0.28, t +2.03); without Carlsberg +0.14 (error 0.19, t +0.73)
+4. THE SITE'S GAP AGAINST THE HOME EXCHANGE, last day of the year, bp
+   Carlsberg 2019-12-30: home -388, site -510, difference -123
+   Carlsberg 2021-12-30: home +730, site +696, difference -33
+   Carlsberg 2022-12-30: home +1977, site +1978, difference +1
+   Carlsberg 2023-12-29: home +2796, site +3036, difference +240
+   Carlsberg 2025-12-30: home +1184, site +1136, difference -48
+   Draegerwerk 2023-12-29: home -1474, site -1517, difference -43
+   Draegerwerk 2024-12-30: home -1210, site -1261, difference -51
+5. WHAT THE THIN CLASS DOES AFTER A GIVEN DISTANCE, against the liquid one, 20 days, before costs
+   2010-2019, thin class at   -997:  +5.17 bp a day, middle pair  +6.82, 6 pairs, 633 pair-days
+   2010-2019, thin class at   -549:  +3.37 bp a day, middle pair  +1.96, 11 pairs, 1561 pair-days
+   2010-2019, thin class at   -284:  +1.85 bp a day, middle pair  +0.42, 21 pairs, 2831 pair-days
+   2010-2019, thin class at    -77:  +0.30 bp a day, middle pair  +0.40, 26 pairs, 9150 pair-days
+   2010-2019, thin class at    +77:  -0.41 bp a day, middle pair  -0.82, 25 pairs, 8019 pair-days
+   2010-2019, thin class at   +280:  -0.21 bp a day, middle pair  -1.03, 18 pairs, 2481 pair-days
+   2010-2019, thin class at   +561:  -5.66 bp a day, middle pair  -3.73, 10 pairs, 1247 pair-days
+   2010-2019, thin class at  +1083: -17.35 bp a day, middle pair -19.45, 7 pairs, 407 pair-days
+   2010-2019, thin class at  +1898: -41.28 bp a day, middle pair -46.37, 5 pairs, 76 pair-days
+   2020-2026, thin class at  -3058: -11.15 bp a day, middle pair  -7.76, 5 pairs, 270 pair-days
+   2020-2026, thin class at  -1024: +12.81 bp a day, middle pair +11.52, 19 pairs, 1053 pair-days
+   2020-2026, thin class at   -544:  +3.27 bp a day, middle pair  +2.41, 39 pairs, 4328 pair-days
+   2020-2026, thin class at   -283:  +0.34 bp a day, middle pair  +1.37, 51 pairs, 7766 pair-days
+   2020-2026, thin class at    -80:  +0.32 bp a day, middle pair  +0.39, 55 pairs, 23000 pair-days
+   2020-2026, thin class at    +79:  -0.02 bp a day, middle pair  -0.35, 55 pairs, 18472 pair-days
+   2020-2026, thin class at   +288:  -0.64 bp a day, middle pair  -1.16, 48 pairs, 6144 pair-days
+   2020-2026, thin class at   +559:  -2.26 bp a day, middle pair  -3.10, 39 pairs, 4136 pair-days
+   2020-2026, thin class at  +1112:  -3.87 bp a day, middle pair  -8.47, 21 pairs, 1961 pair-days
+   2020-2026, thin class at  +2264: -18.25 bp a day, middle pair -13.42, 10 pairs, 589 pair-days
+   usual distance, middle of all pair-days since 2020: 142 bp; days to close half of a gap, from the shares that came back: {'all, 20, 60, 120 days': [136, 169, 232], '25 pairs': [125, 156, 128]}
+   there and back costs, middle pair: 127 bp of all, 84 of the 25
+6. THE LEAD, chosen on these same years: sit in the liquid class, go to the thin one only when it is far under its habit. Net against the liquid class, bp a day over all places
+   all, in at 400: 2010-2019 +0.72 (error 0.35, t +2.08), 47 trades of +196, worst -2242, in use 35%; 2020-2026 +1.49 (error 1.20, t +1.25), 64 trades of +200, worst -5691, in use 93%
+   all, in at 600: 2010-2019 +0.27 (error 0.31, t +0.84), 22 trades of +153, worst -2242, in use 21%; 2020-2026 +2.48 (error 1.38, t +1.79), 60 trades of +356, worst -5425, in use 76%
+   all, in at 800: 2010-2019 +0.40 (error 0.31, t +1.28), 16 trades of +314, worst -2242, in use 15%; 2020-2026 +2.10 (error 1.31, t +1.60), 39 trades of +462, worst -5854, in use 45%
+   all, in at 1000: 2010-2019 +0.23 (error 0.26, t +0.86), 9 trades of +323, worst -2242, in use 10%; 2020-2026 +1.57 (error 1.08, t +1.44), 23 trades of +585, worst -4352, in use 24%
+   all, 2 days late: 2010-2019 +0.39 (error 0.31, t +1.26), 16 trades of +310, worst -2354, in use 15%; 2020-2026 +1.32 (error 1.30, t +1.02), 39 trades of +291, worst -5581, in use 45%
+   all, 5 days late: 2010-2019 +0.25 (error 0.32, t +0.79), 16 trades of +201, worst -2518, in use 15%; 2020-2026 +0.53 (error 1.21, t +0.44), 39 trades of +116, worst -5938, in use 45%
+   all, spreads x2: 2010-2019 +0.33 (error 0.27, t +1.25), 15 trades of +283, worst -2284, in use 13%; 2020-2026 +1.34 (error 1.28, t +1.05), 37 trades of +312, worst -6050, in use 44%
+   all, spreads x3: 2010-2019 +0.23 (error 0.25, t +0.92), 14 trades of +212, worst -2327, in use 13%; 2020-2026 +0.89 (error 1.01, t +0.88), 27 trades of +285, worst -4356, in use 36%
+   all, spreads of closed hours: 2010-2019 +0.36 (error 0.30, t +1.20), 16 trades of +287, worst -2328, in use 16%; 2020-2026 +1.22 (error 1.25, t +0.98), 32 trades of +327, worst -5932, in use 41%
+   all, one place: 2010-2019 +1.59 (error 1.24, t +1.28), 12 trades of +337, worst -2242, in use 54%; 2020-2026 +3.62 (error 5.20, t +0.70), 15 trades of +415, worst -5854, in use 88%
+   without Gray and Kelly, in at 400: 2010-2019 +0.72 (error 0.35, t +2.08), 47 trades of +196, worst -2242, in use 35%; 2020-2026 +0.91 (error 0.63, t +1.45), 57 trades of +137, worst -1406, in use 92%
+   without Gray and Kelly, in at 600: 2010-2019 +0.27 (error 0.31, t +0.84), 22 trades of +153, worst -2242, in use 21%; 2020-2026 +1.75 (error 0.90, t +1.95), 53 trades of +285, worst -2374, in use 75%
+   without Gray and Kelly, in at 800: 2010-2019 +0.40 (error 0.31, t +1.28), 16 trades of +314, worst -2242, in use 15%; 2020-2026 +1.76 (error 0.75, t +2.36), 35 trades of +433, worst -2374, in use 44%
+   without Gray and Kelly, in at 1000: 2010-2019 +0.23 (error 0.26, t +0.86), 9 trades of +323, worst -2242, in use 10%; 2020-2026 +1.24 (error 0.53, t +2.33), 20 trades of +535, worst -2374, in use 23%
+   without Gray and Kelly, 2 days late: 2010-2019 +0.39 (error 0.31, t +1.26), 16 trades of +310, worst -2354, in use 15%; 2020-2026 +1.47 (error 0.69, t +2.13), 35 trades of +360, worst -2231, in use 44%
+   without Gray and Kelly, 5 days late: 2010-2019 +0.25 (error 0.32, t +0.79), 16 trades of +201, worst -2518, in use 15%; 2020-2026 +0.97 (error 0.57, t +1.68), 35 trades of +237, worst -1894, in use 44%
+   without Gray and Kelly, spreads x2: 2010-2019 +0.33 (error 0.27, t +1.25), 15 trades of +283, worst -2284, in use 13%; 2020-2026 +1.10 (error 0.72, t +1.52), 33 trades of +287, worst -3432, in use 43%
+   without Gray and Kelly, spreads x3: 2010-2019 +0.23 (error 0.25, t +0.92), 14 trades of +212, worst -2327, in use 13%; 2020-2026 +0.73 (error 0.50, t +1.46), 25 trades of +250, worst -1066, in use 35%
+   without Gray and Kelly, spreads of closed hours: 2010-2019 +0.36 (error 0.30, t +1.20), 16 trades of +287, worst -2328, in use 16%; 2020-2026 +0.92 (error 0.78, t +1.18), 28 trades of +283, worst -2575, in use 40%
+   without Gray and Kelly, one place: 2010-2019 +1.59 (error 1.24, t +1.28), 12 trades of +337, worst -2242, in use 54%; 2020-2026 +2.90 (error 1.81, t +1.60), 13 trades of +383, worst -1223, in use 86%
+   25 ordinary pairs, in at 400: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.68 (error 0.36, t +1.89), 31 trades of +187, worst -1032, in use 49%
+   25 ordinary pairs, in at 600: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.52 (error 0.31, t +1.65), 17 trades of +262, worst -301, in use 27%
+   25 ordinary pairs, in at 800: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.48 (error 0.28, t +1.67), 6 trades of +682, worst -310, in use 5%
+   25 ordinary pairs, in at 1000: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.44 (error 0.22, t +1.99), 4 trades of +954, worst +412, in use 3%
+   25 ordinary pairs, 2 days late: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.37 (error 0.27, t +1.36), 6 trades of +533, worst -252, in use 5%
+   25 ordinary pairs, 5 days late: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.35 (error 0.28, t +1.23), 6 trades of +495, worst -145, in use 5%
+   25 ordinary pairs, spreads x2: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.36 (error 0.26, t +1.37), 6 trades of +518, worst -493, in use 5%
+   25 ordinary pairs, spreads x3: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.08 (error 0.12, t +0.68), 2 trades of +341, worst +161, in use 2%
+   25 ordinary pairs, spreads of closed hours: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +0.21 (error 0.25, t +0.87), 4 trades of +456, worst -535, in use 4%
+   25 ordinary pairs, one place: 2010-2019 +0.00 (error 0.00, t +nan), 0 trades of +nan, worst +nan, in use 0%; 2020-2026 +2.00 (error 1.32, t +1.51), 5 trades of +687, worst -310, in use 21%
+   every trade since 2020, in at 800, five places, all pairs:
+      Draegerwerk, 2020-01-06 to 2020-02-03: +392
+      Petrobras, 2020-03-19 to 2020-05-06: +978
+      Liberty F1, 2020-03-20 to 2020-04-14: +1031
+      Draegerwerk, 2020-03-20 to 2020-04-24: +1683
+      Lindt, 2020-03-20 to 2020-07-24: +617
+      Sartorius, 2020-07-01 to 2020-11-02: +854
+      Sixt, 2020-08-18 to 2022-05-17: -930
+      KSB, 2021-04-06 to 2021-06-04: +811
+      Sartorius, 2021-11-24 to 2022-05-17: +273
+      Carlsberg, 2021-12-15 to 2022-03-14: +1592
+      Draegerwerk, 2022-05-23 to 2022-09-28: +650
+      Sartorius, 2022-10-06 to 2022-12-22: +775
+      Sartorius, 2023-02-01 to 2023-10-25: +297
+      Roche, 2023-02-21 to 2024-05-03: +197
+      KSB, 2023-03-13 to 2023-03-31: +547
+      Volkswagen, 2023-05-08 to 2024-03-21: -540
+      Draegerwerk, 2023-05-11 to 2023-06-05: +612
+      KSB, 2023-05-23 to 2023-08-03: +418
+      Rush, 2023-10-30 to 2025-03-17: -2374
+      Carlsberg, 2023-11-08 to 2023-12-04: +392
+      Carlsberg, 2024-03-27 to 2024-06-26: +738
+      Sartorius, 2024-03-28 to 2024-06-04: +777
+      Volkswagen, 2024-07-03 to 2026-03-27: -350
+      Bel Fuse, 2024-08-07 to 2024-11-20: +25
+      Carlsberg, 2024-11-26 to 2025-08-19: -310
+      Draegerwerk, 2025-01-27 to 2025-11-10: +335
+      News Corp, 2025-02-07 to 2025-09-12: +382
+      Gray, 2025-03-21 to 2025-03-27: +1605
+      KSB, 2025-04-08 to 2025-05-09: +592
+      Sixt, 2025-07-23 to 2025-10-17: +779
+      Gray, 2025-12-01 to 2025-12-05: +268
+      Gray, 2025-12-12 to 2026-01-12: +6841
+      Draegerwerk, 2026-01-22 to 2026-06-23: +395
+      KSB, 2026-01-27 to 2026-03-02: +1046
+      Carlsberg, 2026-02-20 to 2026-04-23: +1025
+      Wilhelmsen, 2026-03-04 to 2026-05-29: +655
+      Grifols, 2026-04-15 to 2026-05-28: +794
+      Gray, 2026-07-06 to still held: -5854
+      Draegerwerk, 2026-08-05 to still held: +12
