@@ -408,3 +408,4 @@ R924,x_eueu_v1,OPEN,running/pending,segment,dated dex_perp,segment|dated segment
 R922,x_onetrade_fwd_v1,OPEN,running/pending,design,dated,design|dated,methods M1278
 R927,x_thinbook_v1,FAIL,registry NULL,design financing segment,cex_perp cex_spot dex_perp,design|cex_spot financing|cex_perp segment|dex_perp,methods M1318 M1319 M1320
 R926,x_position_v1,OPEN,running/pending,behaviour segment,cex_perp dex_perp,behaviour|cex_perp segment|dex_perp,methods M1316 M1317
+R928,x_sizing_v2,FAIL,registry NULL,financing segment,dex_perp,financing|dex_perp segment|dex_perp,methods M1321 M1322
