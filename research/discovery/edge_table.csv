@@ -652,5 +652,8 @@ M1307,financing,dex_perp,cex_spot,keyword:funding,keyword:HL,,TESTED,,R923
 M1308,financing,cex_perp,,keyword:carry,default:core venue,,REGISTERED,,R923
 M1309,segment,dated,dex_perp,keyword:regulated,keyword:dated,,REGISTERED,,R924
 M1310,segment,dex_perp,,keyword:regulated,keyword:Hyperliquid,,TESTED,,R924
+M1313,financing,cex_perp,,keyword:carry,default:core venue,,TESTED,,
+M1314,forced,dex_perp,cex_perp,keyword:liquidat,keyword:drift,,TESTED,,
+M1315,none,cex_perp,,fallback,default:core venue,,TESTED,,
 M1316,segment,dex_perp,cex_perp,keyword:Kraken-minus-Hyperliquid,keyword:Hyperliquid,,TESTED,,R926
 M1317,behaviour,cex_perp,,keyword:Positioning,keyword:Kraken,,TESTED,,R926
