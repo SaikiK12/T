@@ -81,3 +81,13 @@ In the T1 table: -3.52 / -3.80 / -4.09 bp/day (lower bound, L 1). Cash 1.13 bp/d
 DYDX's staked amount and buyback share are not dated (bounds); GMX's suspension date is not pinned; no order-book
 depth on Kraken DYDX/GMX/AAVE; AAVE's slashing design is not priced; price risk during unbonding after a liquidation
 is not modelled; French tax on USDC/ETH staking rewards is open (review, section 5).
+
+## Note added by the orchestrator (2026-12-23): FEESTAKE's functions moved to `lab/feeyield.py`
+- FEESTAKE appended five functions (`fee_yield_bp_day`, `emission_yield_bp_day`, `gas_bp`, `ols_cluster`,
+  `slope_gap`) to `lab/yieldtri.py`. HOMETOKEN (R866), frozen the same afternoon on another branch, hashes
+  `lab/yieldtri.py` at the version before that addition (sha256 62d0c36d). The lab's rule keeps a frozen file at its
+  frozen version (`scripts/frozen_inputs_check.py`), so the two lanes could not both be merged as they were.
+- The fix: `lab/yieldtri.py` is back at 62d0c36d, and the five functions live verbatim in `lab/feeyield.py`.
+  `scripts/run_x_feestake.py` and `tests/test_x_feestake.py` import them from there (`fy.`). No function body changed.
+- This lane's frozen read ran on `lab/yieldtri.py` sha256 f655a1cb (recorded in `results/summary.json`), which held
+  the unchanged yieldtri code followed by these same bodies. The KATs pass on the moved code.
