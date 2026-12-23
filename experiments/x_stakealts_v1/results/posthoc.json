@@ -1,0 +1,200 @@
+{
+ "label": "post hoc, decides nothing",
+ "P1_T1_book_L1_2x_without_worst": {
+  "without_DYM": {
+   "net": {
+    "mean": -0.7527,
+    "se": 0.2857,
+    "t": -2.6342,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -1.4316,
+    "se": 0.2857,
+    "t": -5.0103,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.8761,
+    "se": 0.3727,
+    "t": -2.3505,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   }
+  },
+  "without_DYM_MINA": {
+   "net": {
+    "mean": -0.6713,
+    "se": 0.2776,
+    "t": -2.4187,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -1.3503,
+    "se": 0.2776,
+    "t": -4.8648,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.7808,
+    "se": 0.3551,
+    "t": -2.1986,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   }
+  }
+ },
+ "P2_T3_leave_one_out": {
+  "without_none": {
+   "book_offset": {
+    "mean": -2.263,
+    "se": 0.4033,
+    "t": -5.6107,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "slope_on_s_best": -0.6939,
+   "slope_t": -4.619
+  },
+  "without_ATOM": {
+   "book_offset": {
+    "mean": -2.0721,
+    "se": 0.4289,
+    "t": -4.8308,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "slope_on_s_best": -0.6194,
+   "slope_t": -3.51
+  },
+  "without_DYM": {
+   "book_offset": {
+    "mean": -1.5783,
+    "se": 0.272,
+    "t": -5.8029,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "slope_on_s_best": -1.1272,
+   "slope_t": -7.458
+  },
+  "without_MINA": {
+   "book_offset": {
+    "mean": -1.9881,
+    "se": 0.4171,
+    "t": -4.7665,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "slope_on_s_best": -0.5166,
+   "slope_t": -2.829
+  },
+  "without_ATOM_DYM_MINA": {
+   "book_offset": {
+    "mean": -0.9399,
+    "se": 0.308,
+    "t": -3.052,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "slope_on_s_best": -0.7164,
+   "slope_t": -2.818
+  },
+  "book_minus_BTC_on_HL": {
+   "mean": -3.1186,
+   "se": 0.6207,
+   "t": -5.0246,
+   "n": 365,
+   "clusters": 12,
+   "first": "2025-10-01",
+   "last": "2026-09-30"
+  }
+ },
+ "P3_SB_by_period": {
+  "2025": {
+   "net": {
+    "mean": 2.4959,
+    "se": 0.3754,
+    "t": 6.6482,
+    "n": 365,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2025-12-31"
+   },
+   "funding": 3.0025
+  },
+  "2026": {
+   "net": {
+    "mean": 0.7995,
+    "se": 0.1308,
+    "t": 6.1128,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "funding": 1.2967
+  },
+  "native_on_khype_days": {
+   "net": {
+    "mean": 0.8079,
+    "se": 0.1567,
+    "t": 5.1559,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "days": 213
+  },
+  "quarterly_net_L1_2x": {
+   "2025Q1": 4.098,
+   "2025Q2": 2.775,
+   "2025Q3": 2.253,
+   "2025Q4": 0.895,
+   "2026Q1": 0.659,
+   "2026Q2": 0.862,
+   "2026Q3": 0.875
+  },
+  "funding_share_of_gross": 0.875
+ },
+ "P4_hl_fundingHistory_HYPE_2025_06_01_07": {
+  "url": "https://api.hyperliquid.xyz/info fundingHistory HYPE",
+  "sha256": "4ba842e7c4451ee989f6a0f7ccc878c29ad2d0d7b185a419e858240bcc7aadbf",
+  "fetched_utc": "2026-12-23T12:40:25Z",
+  "api_rows": 168,
+  "matched_hours": 168,
+  "max_abs_diff": 0.00010920939999999999,
+  "median_abs_diff": 9.4301e-06,
+  "max_abs_diff_api_hour_minus_1h": 0.0,
+  "api_mean_bp_day": 7.5074,
+  "panel_mean_bp_day": 7.54
+ },
+ "seconds": 8.8
+}

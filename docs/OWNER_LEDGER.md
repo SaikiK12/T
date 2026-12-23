@@ -553,3 +553,11 @@
 
 > Justement c'est pour ça. Moi je voulais que tu trouves justement la meilleure règle empirique pour chaque truc ou bien que soit dynamique ou autre mais le statistique mais jamais bon! Et du coup? Oui en langage technique ben du coup fait des recherches par rapport à ça tu vois genre c'est ça qu'on veut? En fait on veut être profitable genre tu as trouvé le truc par rapport au cash? Ok c'est peut-être le seul peut-être l'unique ou peut-être un parmi plusieurs mais s'il y a autre chose qui peut être aussi bénéfique donc voilà c'est pour ça aujourd'hui dans les grandes lignes tu comprends ce que je veux dire mais il faudrait que même toi tu seras beaucoup plus technique et surtout que tu fasses des recherches web sur plein de sujets différents en rapport au trading genre et avoir les noms précis des personnes qui ont fait des recherches par rapport à des trucs qu'on a jamais fait ou autre
 
+## 2026-12-23 11:20 UTC
+
+> Hmm
+
+## 2026-12-23 12:28 UTC
+
+> Mais pourquoi tu me parles justement d'argent? Rajouter de prime par rapport à certaines« banque qui parle de crypto genre de façon on parlait pas de stratégie de dynamique et tout et cetera ou bien même des quarts de prix et tout je crois. Je comprends pas en fait ce que tu. Est-ce que tu veux https://github.com/SaikiK12/G d'ailleurs ici j'ai créé du coup un outil qui faudrait que tu connectes à ton cloud. Si tu as des améliorations à faire dessus, fais -les mais il faudrait que tu le mettes en tant que plugin ou autre. Je ne sais pas quoi mettre que tu puisses l'utiliser à peu près quand tu veux parce que je pense
+

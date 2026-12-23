@@ -11,6 +11,20 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L140 · 2026-12-23 · An id used as a label inside a frozen PREREG is a used id
+- **What happened.** Kiro's orchestrator gave STAKEALTS the rounds R872-R875 because no registry row held them. But
+  R871's frozen PREREG (`experiments/x_sizing_v1`) already used "R872"-"R874" as labels for its own parts, with
+  forecasts F332-F334 and F337-F339. STAKEALTS then appended R872-R874 as three rows for one lane folder. That broke
+  `lab integrity` (DUPLICATE_LANE, REGISTRY_ID_MISMATCH) and made the labels collide.
+- **What surprised me.** A free-id scan over every branch's registry rows missed it, because the labels sit only in
+  PREREG text and forecast ids.
+- **What I will do differently.** An id counts as used if it appears anywhere: as a registry row, a forecast id, or a
+  label inside any PREREG or FINDINGS. Before assigning a block I grep `experiments/*/PREREG.md` and
+  `registry/forecasts.csv`, not only `registry/rounds.csv`. One lane folder gets one registry row; its other tests
+  are labels inside it.
+- **Instruction changed.** `campaign/UNIT_RULES.md` (ids) and the orchestrator's id check. The STAKEALTS rows were
+  folded into R872 before merge (`experiments/x_stakealts_v1/FINDINGS.md`, registry note).
+
 ## L139 · 2026-12-23 · The first rule that won on unopened data was the one I believed least, and a payout I called rent was not one
 - **What happened.** R580 ([findings](../experiments/world_rules_v1/FINDINGS.md)) read the two rules R576 had left open on 121 published strategies in six regions outside America. Believing the strongest original record wins (+0.15 of yearly Sharpe, error 0.03), so does a confirmation in other markets (+0.13, error 0.04); the optimiser loses.
   The same day I sized a property-fund case (SCPI1) and a critic found that my "rent, 19.88 € a year" was a one-off share of capital gains: the fund pays no rent. "Nothing happens" went from −1% to −9%.
