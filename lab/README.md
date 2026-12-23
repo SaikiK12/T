@@ -50,6 +50,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
 - [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
+- [`eueu`](eueu.py): x_eueu_v1 (R924): pure functions of the EU-EU carry lane (Kraken against Bitstamp, Kraken against One Trading).
 - [`eur_base`](eur_base.py): EUR-base returns, currency hedges and French after-tax conversions for the lab's USD strategies (EURBASE, 2026-12-23).
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
