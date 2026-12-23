@@ -60,6 +60,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`features`](features.py): Feature library.
 - [`fee_evidence`](fee_evidence.py): Offline redacted fee statements and persistent paper quota reservations.
 - [`fee_routes`](fee_routes.py): Source-labelled conditional taker costs, never owner-effective fee evidence.
+- [`feeyield`](feeyield.py): Fee and issuance yield helpers for FEESTAKE (R867, experiments/x_feestake_v1).
 - [`flow`](flow.py): Order-flow datasets streamed from the public archive and reduced to hourly bars on the fly (raw files are not kept).
 - [`flowfeat`](flowfeat.py): Order-flow features from the hourly metrics and bookDepth tables written by lab/flow.py, binned the same way as lab/features.py (cross-sectional rank buckets, trailing 30-day z-score buckets, or ...
 - [`formula_space`](formula_space.py): Bounded rational formula discovery with units and definition domains.
@@ -72,6 +73,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
 - [`gate`](gate.py): The go-real screen: one input to the owner's decision, never an order.
 - [`hawkes`](hawkes.py): Self-exciting (Hawkes) point processes: likelihood, fit, simulation and a count estimator of the branching ratio n, plus a logit with day-clustered errors, for lane x_cascade_v1 (R870, ...
+- [`hometoken`](hometoken.py): R866 x_hometoken_v1 (HOMETOKEN, 2026-12-23): formulas for the home-venue token funding premium (M1261).
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
 - [`identity_guard`](identity_guard.py): Symbol identity over time: ticker reuse, renames, redenominations and contract-multiplier changes.
 - [`indexgap`](indexgap.py): INDEXGAP (R894-R896, experiments/x_indexgap_v1): split Kraken's perp premium over its own real-time index into a perp term and an index term against a global reference price G.

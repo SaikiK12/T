@@ -1,0 +1,173 @@
+{
+"folder": "data/hedge_map_20261223",
+"source": "Wayback Machine (web.archive.org CDX + id_ raw captures) of https://www.kraken.com/features/staking-coins (2023-01..2025-04) and https://www.kraken.com/features/staking (2025-05..2025-09): 25 monthly captures, all dated before 2026-10-01; parsed from each page's __NEXT_DATA__ CMS coin records (field_crypto_shortcode, field_staking_type On-chain/Off-chain, field_apy, field_bonded_apy); fetch_log.jsonl has URL, UTC, status, bytes, sha256 per request",
+"script": "scripts/hedge_map_fetch.py",
+"recorded_utc": "2026-12-23T14:28:25Z",
+"excluded": [],
+"files": 29,
+"bytes": 7379119,
+"combined_sha256": "4819bbaf612c8948c3d43dea07acf60ead41c2964f0a2db95bc25f819d48468a",
+"subfolders": {
+"cdx": {
+"files": 2,
+"bytes": 4271
+},
+".": {
+"files": 2,
+"bytes": 56596
+},
+"wayback": {
+"files": 25,
+"bytes": 7318252
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "cdx/staking-coins_2023_2025.json",
+"bytes": 3418,
+"sha256": "9d74636f10cdaf77432d38d072dcbb5be1b3b15120f4acaa469b5369d761f362"
+},
+{
+"path": "cdx/staking_2023_2025.json",
+"bytes": 853,
+"sha256": "4836981ce4a9ea8f0b93ebcc3e5900982ee7a2d56946427388a60b2a9d6fb044"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 7424,
+"sha256": "515625ee283274911c2d4832e3bb4a12bb2e08dfb695e9fbdfbff0609330a606"
+},
+{
+"path": "staking_snapshots_2023_2025.csv",
+"bytes": 49172,
+"sha256": "89ff32bb07a47597f1a5eb47448e1bfc6c6fe12478d641b9a0c757c38dabb5c9"
+},
+{
+"path": "wayback/staking-coins_20230101231644.bin",
+"bytes": 395036,
+"sha256": "ac92577cef2e924e45f00880a9dba99acda049688aecba4e038504f63395e298"
+},
+{
+"path": "wayback/staking-coins_20230204084015.bin",
+"bytes": 311687,
+"sha256": "01c12ddaf80b510e3b995960e6f226b0e21fddae5aae034ff51cbea35ebb5a61"
+},
+{
+"path": "wayback/staking-coins_20230621101520.bin",
+"bytes": 583953,
+"sha256": "848f6ad010cd73780818dd8f63c1f400db59823236f1bcb6b1611a4f9499f9db"
+},
+{
+"path": "wayback/staking-coins_20230705003942.bin",
+"bytes": 592770,
+"sha256": "32bc34652ef8a957ff09d7df45d8a2fa356676c8d3f264d9455b034584b6c4b6"
+},
+{
+"path": "wayback/staking-coins_20230801022109.bin",
+"bytes": 597552,
+"sha256": "bc5816e24bbc641417e0f696dd5369c893ff14abfc4e3c473510655aea4bacb1"
+},
+{
+"path": "wayback/staking-coins_20230912232635.bin",
+"bytes": 655361,
+"sha256": "4faba54bf1517fe5382e40891f57aedffd614b304ec20e2abd5db040dfe8ea40"
+},
+{
+"path": "wayback/staking-coins_20231030153642.bin",
+"bytes": 767167,
+"sha256": "7991bf986671524f64465d589de4ba7d9396c20745894adf1a260fb8c90340f4"
+},
+{
+"path": "wayback/staking-coins_20231204033917.bin",
+"bytes": 379043,
+"sha256": "fdca7664c3180a7d9fae2f3e44aa38be3ee0cd1eb76d274715eceb4cfd861b37"
+},
+{
+"path": "wayback/staking-coins_20240105135047.bin",
+"bytes": 669994,
+"sha256": "498ad345db2dbb1f0ca2630caaca09ffdcc6d97928dce8620a4f8d7877dae113"
+},
+{
+"path": "wayback/staking-coins_20240307230257.bin",
+"bytes": 128250,
+"sha256": "3fbd1337ba264ef77f0e203b973bb16858200526e5de192621ce29b09830a1af"
+},
+{
+"path": "wayback/staking-coins_20240523024428.bin",
+"bytes": 161811,
+"sha256": "f546173d268ce84b60078e3fa9b52e5a990a498538e2fec6e322b072fa7cc6b3"
+},
+{
+"path": "wayback/staking-coins_20240715122344.bin",
+"bytes": 164938,
+"sha256": "a36c1e8df061d187a2743e2fb2b6f50a54c5e8471c24ffebd664fbe011fe1197"
+},
+{
+"path": "wayback/staking-coins_20240901114115.bin",
+"bytes": 128171,
+"sha256": "e5345eb72d12b943801b36b0044fb9446f2cdc7e71730e0a17b1a00038201a48"
+},
+{
+"path": "wayback/staking-coins_20241002170937.bin",
+"bytes": 128679,
+"sha256": "1136fbd53c9c2714b35706a3af1cdb8d42786c6eed5c69a05569fb680c058251"
+},
+{
+"path": "wayback/staking-coins_20241108230007.bin",
+"bytes": 127254,
+"sha256": "fe59586934fa78fb7daa20bac28c016a7f6f1af3d9a5833efeb7ac8341eaa08e"
+},
+{
+"path": "wayback/staking-coins_20241202232934.bin",
+"bytes": 171211,
+"sha256": "d4c50737687b085efed928aa8d56008c8ca3e90c179eebe941c84407db6b9f83"
+},
+{
+"path": "wayback/staking-coins_20250112225529.bin",
+"bytes": 179739,
+"sha256": "d358bc09c61384485c0a8f350fd9bd952346add973c81482fb94f731d0febde5"
+},
+{
+"path": "wayback/staking-coins_20250203162150.bin",
+"bytes": 146464,
+"sha256": "35b4527fe65e2309d0d47f45e45a9e2a3d6b4fd2a38f5ba7669197167b7ee69d"
+},
+{
+"path": "wayback/staking-coins_20250307173411.bin",
+"bytes": 129256,
+"sha256": "bbc7c852e11fbc7cd21e6f0e972815c72a5e4ec742143c617b41207135fdc2bf"
+},
+{
+"path": "wayback/staking-coins_20250404001251.bin",
+"bytes": 146524,
+"sha256": "e360eabbcc7cdd47ef683e0d7d388817b9b41189aa76481a3256bff6b3e01be9"
+},
+{
+"path": "wayback/staking_20250520151344.bin",
+"bytes": 177276,
+"sha256": "e6bf2a06208f194f6a1523a53211b3bf13e780bc85836743a1eba340cfe14013"
+},
+{
+"path": "wayback/staking_20250616012819.bin",
+"bytes": 221406,
+"sha256": "4398730a66edb8a7ec4fcae094e76a1d81113656307d4f09010ca751101ffed6"
+},
+{
+"path": "wayback/staking_20250731195603.bin",
+"bytes": 117838,
+"sha256": "fc6045e9e114051a9892cb8b5c98967a93e45327bab935758a482a445c59fb0f"
+},
+{
+"path": "wayback/staking_20250801124323.bin",
+"bytes": 117838,
+"sha256": "fc6045e9e114051a9892cb8b5c98967a93e45327bab935758a482a445c59fb0f"
+},
+{
+"path": "wayback/staking_20250901235249.bin",
+"bytes": 119034,
+"sha256": "5450141f3a458a3abef2ee49149bddbfee2e48cbbb94c2c233351b947684ba2f"
+}
+]
+}
