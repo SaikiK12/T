@@ -1,6 +1,6 @@
 {
  "schema": "allocator/3",
- "generated_utc": "2026-12-23T04:41:27Z",
+ "generated_utc": "2026-12-23T05:39:45Z",
  "seed": 20261222,
  "S": 20000,
  "hooks": {
@@ -80,8 +80,8 @@
     ]
    },
    "hyperliquid": {
-    "events": 4,
-    "venue_years": 86.10061636499607,
+    "events": 1,
+    "venue_years": 28.139630390143736,
     "severities": [
      0.0,
      0.0,
@@ -89,8 +89,8 @@
      1.0
     ],
     "garwood90": [
-     0.015868857325686964,
-     0.10631188733695184
+     0.0018228133659323634,
+     0.16858304294047075
     ]
    },
    "dex_other": {
@@ -454,7 +454,7 @@
    "gated": false,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.4232,
+     "CARRY_KHL": 0.4088,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -465,23 +465,23 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 75.02902210055656,
+    "eur_yr": 72.94611238919879,
     "ladder_eur_yr": 34.0,
-    "over_ladder_eur_yr": 41.02902210055656,
-    "one_in_20_loss_pct": 2.1960520095151606,
-    "one_in_20_loss_eur": 43.92104019030321,
-    "one_in_100_loss_pct": 16.05104906125874,
-    "one_in_100_loss_eur": 321.0209812251748,
-    "cvar95_pct": 10.000000000000018,
-    "p_beat_ladder": 0.79525,
-    "p_loss20": 0.002,
-    "carry_capital_eur": 846.9440688845712,
-    "carry_m_at_1x_bp_day": 1.7645455624733648,
+    "over_ladder_eur_yr": 38.94611238919879,
+    "one_in_20_loss_pct": 2.3047398643488988,
+    "one_in_20_loss_eur": 46.09479728697798,
+    "one_in_100_loss_pct": 15.532181490900571,
+    "one_in_100_loss_eur": 310.6436298180114,
+    "cvar95_pct": 10.000000000000044,
+    "p_beat_ladder": 0.7916,
+    "p_loss20": 0.00155,
+    "carry_capital_eur": 818.1980407547494,
+    "carry_m_at_1x_bp_day": 1.761799422502709,
     "passes": 3
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.2116,
+     "CARRY_KHL": 0.2044,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -492,18 +492,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 54.51451105027828,
+    "eur_yr": 53.473056194599394,
     "ladder_eur_yr": 34.0,
-    "over_ladder_eur_yr": 20.51451105027828,
-    "one_in_20_loss_pct": 0.24802600475758002,
-    "one_in_20_loss_eur": 4.9605200951516,
-    "one_in_100_loss_pct": 7.175524530629369,
-    "one_in_100_loss_eur": 143.51049061258738,
-    "cvar95_pct": 4.150000000000008,
-    "p_beat_ladder": 0.79525,
+    "over_ladder_eur_yr": 19.473056194599394,
+    "one_in_20_loss_pct": 0.30236993217444935,
+    "one_in_20_loss_eur": 6.047398643488987,
+    "one_in_100_loss_pct": 6.916090745450286,
+    "one_in_100_loss_eur": 138.32181490900572,
+    "cvar95_pct": 4.150000000000023,
+    "p_beat_ladder": 0.7916,
     "p_loss20": 0.0,
-    "carry_capital_eur": 846.9440688845712,
-    "carry_m_at_1x_bp_day": 1.7645455624733648,
+    "carry_capital_eur": 818.1980407547494,
+    "carry_m_at_1x_bp_day": 1.761799422502709,
     "passes": 3
    }
   },
@@ -513,7 +513,7 @@
    "gated": true,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.3768,
+     "CARRY_KHL": 0.3701,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -524,23 +524,141 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 91.36166526856684,
+    "eur_yr": 89.458871861775,
     "ladder_eur_yr": 34.0,
-    "over_ladder_eur_yr": 57.36166526856684,
-    "one_in_20_loss_pct": 4.503118670593068,
-    "one_in_20_loss_eur": 90.06237341186137,
-    "one_in_100_loss_pct": 13.642707117684857,
-    "one_in_100_loss_eur": 272.85414235369717,
+    "over_ladder_eur_yr": 55.458871861774995,
+    "one_in_20_loss_pct": 4.579259602092124,
+    "one_in_20_loss_eur": 91.58519204184249,
+    "one_in_100_loss_pct": 13.269704536687463,
+    "one_in_100_loss_eur": 265.39409073374924,
+    "cvar95_pct": 9.999999999999991,
+    "p_beat_ladder": 0.7988,
+    "p_loss20": 0.0013,
+    "carry_capital_eur": 741.7419455515687,
+    "carry_m_at_1x_bp_day": 1.7534595611840331,
+    "passes": 3
+   },
+   "0.5": {
+    "weights": {
+     "CARRY_KHL": 0.1851,
+     "VAULT_LLP": 0.0,
+     "VAULT_HLP": 0.0,
+     "ORDERLY_CLAMP": 0.0
+    },
+    "leverage": {
+     "CARRY_KHL": 3.0,
+     "VAULT_LLP": 1.0,
+     "VAULT_HLP": 1.0,
+     "ORDERLY_CLAMP": 1.0
+    },
+    "eur_yr": 61.7294359308875,
+    "ladder_eur_yr": 34.0,
+    "over_ladder_eur_yr": 27.729435930887497,
+    "one_in_20_loss_pct": 1.4396298010460622,
+    "one_in_20_loss_eur": 28.792596020921245,
+    "one_in_100_loss_pct": 5.784852268343731,
+    "one_in_100_loss_eur": 115.69704536687463,
+    "cvar95_pct": 4.149999999999996,
+    "p_beat_ladder": 0.7988,
+    "p_loss20": 0.0,
+    "carry_capital_eur": 741.7419455515687,
+    "carry_m_at_1x_bp_day": 1.7534595611840331,
+    "passes": 3
+   }
+  },
+  {
+   "stake_eur": 10000.0,
+   "case": "a",
+   "gated": false,
+   "1.0": {
+    "weights": {
+     "CARRY_KHL": 0.4175,
+     "VAULT_LLP": 0.0,
+     "VAULT_HLP": 0.0,
+     "ORDERLY_CLAMP": 0.0
+    },
+    "leverage": {
+     "CARRY_KHL": 2.0,
+     "VAULT_LLP": 1.0,
+     "VAULT_HLP": 1.0,
+     "ORDERLY_CLAMP": 1.0
+    },
+    "eur_yr": 387.5266271813102,
+    "ladder_eur_yr": 170.0,
+    "over_ladder_eur_yr": 217.52662718131018,
+    "one_in_20_loss_pct": 2.1535711168795277,
+    "one_in_20_loss_eur": 215.3571116879528,
+    "one_in_100_loss_pct": 15.656550954045173,
+    "one_in_100_loss_eur": 1565.6550954045174,
+    "cvar95_pct": 10.000000000000055,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184563,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
+    "passes": 2
+   },
+   "0.5": {
+    "weights": {
+     "CARRY_KHL": 0.2087,
+     "VAULT_LLP": 0.0,
+     "VAULT_HLP": 0.0,
+     "ORDERLY_CLAMP": 0.0
+    },
+    "leverage": {
+     "CARRY_KHL": 2.0,
+     "VAULT_LLP": 1.0,
+     "VAULT_HLP": 1.0,
+     "ORDERLY_CLAMP": 1.0
+    },
+    "eur_yr": 278.7633135906551,
+    "ladder_eur_yr": 170.0,
+    "over_ladder_eur_yr": 108.76331359065509,
+    "one_in_20_loss_pct": 0.2267855584397641,
+    "one_in_20_loss_eur": 22.67855584397641,
+    "one_in_100_loss_pct": 6.978275477022587,
+    "one_in_100_loss_eur": 697.8275477022587,
+    "cvar95_pct": 4.150000000000027,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.0,
+    "carry_capital_eur": 4176.849021184563,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
+    "passes": 2
+   }
+  },
+  {
+   "stake_eur": 10000.0,
+   "case": "b",
+   "gated": true,
+   "1.0": {
+    "weights": {
+     "CARRY_KHL": 0.3846,
+     "VAULT_LLP": 0.0,
+     "VAULT_HLP": 0.0,
+     "ORDERLY_CLAMP": 0.0
+    },
+    "leverage": {
+     "CARRY_KHL": 3.0,
+     "VAULT_LLP": 1.0,
+     "VAULT_HLP": 1.0,
+     "ORDERLY_CLAMP": 1.0
+    },
+    "eur_yr": 492.32038894157665,
+    "ladder_eur_yr": 170.0,
+    "over_ladder_eur_yr": 322.3203889415766,
+    "one_in_20_loss_pct": 4.39097995915888,
+    "one_in_20_loss_eur": 439.0979959158881,
+    "one_in_100_loss_pct": 13.442774963976072,
+    "one_in_100_loss_eur": 1344.2774963976074,
     "cvar95_pct": 9.999999999999973,
-    "p_beat_ladder": 0.80005,
-    "p_loss20": 0.0017,
-    "carry_capital_eur": 755.1915150576572,
-    "carry_m_at_1x_bp_day": 1.755049046178108,
-    "passes": 3
+    "p_beat_ladder": 0.81855,
+    "p_loss20": 0.0014,
+    "carry_capital_eur": 3849.667297053523,
+    "carry_m_at_1x_bp_day": 1.808184867967146,
+    "passes": 2
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.1884,
+     "CARRY_KHL": 0.1923,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -551,136 +669,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 62.680832634283426,
-    "ladder_eur_yr": 34.0,
-    "over_ladder_eur_yr": 28.68083263428342,
-    "one_in_20_loss_pct": 1.401559335296534,
-    "one_in_20_loss_eur": 28.031186705930683,
-    "one_in_100_loss_pct": 5.971353558842429,
-    "one_in_100_loss_eur": 119.42707117684857,
-    "cvar95_pct": 4.149999999999985,
-    "p_beat_ladder": 0.80005,
+    "eur_yr": 331.16019447078827,
+    "ladder_eur_yr": 170.0,
+    "over_ladder_eur_yr": 161.16019447078827,
+    "one_in_20_loss_pct": 1.3454899795794406,
+    "one_in_20_loss_eur": 134.54899795794407,
+    "one_in_100_loss_pct": 5.871387481988036,
+    "one_in_100_loss_eur": 587.1387481988036,
+    "cvar95_pct": 4.149999999999987,
+    "p_beat_ladder": 0.81855,
     "p_loss20": 0.0,
-    "carry_capital_eur": 755.1915150576572,
-    "carry_m_at_1x_bp_day": 1.755049046178108,
-    "passes": 3
-   }
-  },
-  {
-   "stake_eur": 10000.0,
-   "case": "a",
-   "gated": false,
-   "1.0": {
-    "weights": {
-     "CARRY_KHL": 0.432,
-     "VAULT_LLP": 0.0,
-     "VAULT_HLP": 0.0,
-     "ORDERLY_CLAMP": 0.0
-    },
-    "leverage": {
-     "CARRY_KHL": 2.0,
-     "VAULT_LLP": 1.0,
-     "VAULT_HLP": 1.0,
-     "ORDERLY_CLAMP": 1.0
-    },
-    "eur_yr": 397.6118130235745,
-    "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.6118130235745,
-    "one_in_20_loss_pct": 2.042334961122277,
-    "one_in_20_loss_eur": 204.23349611222775,
-    "one_in_100_loss_pct": 16.17373511898731,
-    "one_in_100_loss_eur": 1617.3735118987308,
-    "cvar95_pct": 10.00000000000006,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.56969472728,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
-    "passes": 2
-   },
-   "0.5": {
-    "weights": {
-     "CARRY_KHL": 0.216,
-     "VAULT_LLP": 0.0,
-     "VAULT_HLP": 0.0,
-     "ORDERLY_CLAMP": 0.0
-    },
-    "leverage": {
-     "CARRY_KHL": 2.0,
-     "VAULT_LLP": 1.0,
-     "VAULT_HLP": 1.0,
-     "ORDERLY_CLAMP": 1.0
-    },
-    "eur_yr": 283.80590651178727,
-    "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 113.80590651178726,
-    "one_in_20_loss_pct": 0.17116748056113865,
-    "one_in_20_loss_eur": 17.116748056113863,
-    "one_in_100_loss_pct": 7.236867559493655,
-    "one_in_100_loss_eur": 723.6867559493655,
-    "cvar95_pct": 4.15000000000003,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.0,
-    "carry_capital_eur": 4321.56969472728,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
-    "passes": 2
-   }
-  },
-  {
-   "stake_eur": 10000.0,
-   "case": "b",
-   "gated": true,
-   "1.0": {
-    "weights": {
-     "CARRY_KHL": 0.3915,
-     "VAULT_LLP": 0.0,
-     "VAULT_HLP": 0.0,
-     "ORDERLY_CLAMP": 0.0
-    },
-    "leverage": {
-     "CARRY_KHL": 3.0,
-     "VAULT_LLP": 1.0,
-     "VAULT_HLP": 1.0,
-     "ORDERLY_CLAMP": 1.0
-    },
-    "eur_yr": 501.79974905454685,
-    "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 331.79974905454685,
-    "one_in_20_loss_pct": 4.273445237693575,
-    "one_in_20_loss_eur": 427.34452376935747,
-    "one_in_100_loss_pct": 13.762376796245032,
-    "one_in_100_loss_eur": 1376.2376796245032,
-    "cvar95_pct": 10.000000000000021,
-    "p_beat_ladder": 0.81905,
-    "p_loss20": 0.0019,
-    "carry_capital_eur": 3918.7680248793954,
-    "carry_m_at_1x_bp_day": 1.8081461792495515,
-    "passes": 2
-   },
-   "0.5": {
-    "weights": {
-     "CARRY_KHL": 0.1957,
-     "VAULT_LLP": 0.0,
-     "VAULT_HLP": 0.0,
-     "ORDERLY_CLAMP": 0.0
-    },
-    "leverage": {
-     "CARRY_KHL": 3.0,
-     "VAULT_LLP": 1.0,
-     "VAULT_HLP": 1.0,
-     "ORDERLY_CLAMP": 1.0
-    },
-    "eur_yr": 335.8998745272734,
-    "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 165.89987452727343,
-    "one_in_20_loss_pct": 1.2867226188467873,
-    "one_in_20_loss_eur": 128.67226188467873,
-    "one_in_100_loss_pct": 6.031188398122516,
-    "one_in_100_loss_eur": 603.1188398122516,
-    "cvar95_pct": 4.15000000000001,
-    "p_beat_ladder": 0.81905,
-    "p_loss20": 0.0,
-    "carry_capital_eur": 3918.7680248793954,
-    "carry_m_at_1x_bp_day": 1.8081461792495515,
+    "carry_capital_eur": 3849.667297053523,
+    "carry_m_at_1x_bp_day": 1.808184867967146,
     "passes": 2
    }
   },
@@ -690,7 +690,7 @@
    "gated": false,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.4316,
+     "CARRY_KHL": 0.4174,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -701,23 +701,23 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 991.6746014274269,
+    "eur_yr": 968.1102294188801,
     "ladder_eur_yr": 425.00000000000006,
-    "over_ladder_eur_yr": 566.6746014274268,
-    "one_in_20_loss_pct": 2.0490223498235176,
-    "one_in_20_loss_eur": 512.2555874558794,
-    "one_in_100_loss_pct": 16.167534429000344,
-    "one_in_100_loss_eur": 4041.883607250086,
-    "cvar95_pct": 10.000000000000023,
-    "p_beat_ladder": 0.809,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 10792.575198328252,
-    "carry_m_at_1x_bp_day": 1.8037781701810685,
+    "over_ladder_eur_yr": 543.1102294188801,
+    "one_in_20_loss_pct": 2.155409447828983,
+    "one_in_20_loss_eur": 538.8523619572458,
+    "one_in_100_loss_pct": 15.65500781475428,
+    "one_in_100_loss_eur": 3913.7519536885698,
+    "cvar95_pct": 10.000000000000044,
+    "p_beat_ladder": 0.8066,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 10437.264790722762,
+    "carry_m_at_1x_bp_day": 1.8048011251014726,
     "passes": 3
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.2158,
+     "CARRY_KHL": 0.2087,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -728,18 +728,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 708.3373007137135,
+    "eur_yr": 696.5551147094402,
     "ladder_eur_yr": 425.00000000000006,
-    "over_ladder_eur_yr": 283.3373007137135,
-    "one_in_20_loss_pct": 0.17451117491175883,
-    "one_in_20_loss_eur": 43.627793727939704,
-    "one_in_100_loss_pct": 7.233767214500173,
-    "one_in_100_loss_eur": 1808.4418036250431,
-    "cvar95_pct": 4.150000000000011,
-    "p_beat_ladder": 0.809,
+    "over_ladder_eur_yr": 271.5551147094402,
+    "one_in_20_loss_pct": 0.2277047239144914,
+    "one_in_20_loss_eur": 56.926180978622845,
+    "one_in_100_loss_pct": 6.977503907377139,
+    "one_in_100_loss_eur": 1744.3759768442847,
+    "cvar95_pct": 4.150000000000023,
+    "p_beat_ladder": 0.8066,
     "p_loss20": 0.0,
-    "carry_capital_eur": 10792.575198328252,
-    "carry_m_at_1x_bp_day": 1.8037781701810685,
+    "carry_capital_eur": 10437.264790722762,
+    "carry_m_at_1x_bp_day": 1.8048011251014726,
     "passes": 3
    }
   },
@@ -749,7 +749,7 @@
    "gated": true,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.3919,
+     "CARRY_KHL": 0.385,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -760,23 +760,23 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 1257.3964095406666,
+    "eur_yr": 1233.620990532496,
     "ladder_eur_yr": 425.00000000000006,
-    "over_ladder_eur_yr": 832.3964095406665,
-    "one_in_20_loss_pct": 4.268783373165093,
-    "one_in_20_loss_eur": 1067.1958432912731,
-    "one_in_100_loss_pct": 13.76587162254217,
-    "one_in_100_loss_eur": 3441.4679056355426,
-    "cvar95_pct": 10.000000000000004,
-    "p_beat_ladder": 0.81945,
-    "p_loss20": 0.0019,
-    "carry_capital_eur": 9796.448076960147,
-    "carry_m_at_1x_bp_day": 1.8061536519743004,
+    "over_ladder_eur_yr": 808.6209905324961,
+    "one_in_20_loss_pct": 4.386614113810532,
+    "one_in_20_loss_eur": 1096.653528452633,
+    "one_in_100_loss_pct": 13.447762149811442,
+    "one_in_100_loss_eur": 3361.9405374528606,
+    "cvar95_pct": 9.999999999999984,
+    "p_beat_ladder": 0.8189,
+    "p_loss20": 0.0014,
+    "carry_capital_eur": 9623.543803710398,
+    "carry_m_at_1x_bp_day": 1.8061923770228892,
     "passes": 3
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.1959,
+     "CARRY_KHL": 0.1925,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -787,18 +787,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 841.1982047703333,
+    "eur_yr": 829.310495266248,
     "ladder_eur_yr": 425.00000000000006,
-    "over_ladder_eur_yr": 416.19820477033323,
-    "one_in_20_loss_pct": 1.2843916865825467,
-    "one_in_20_loss_eur": 321.09792164563663,
-    "one_in_100_loss_pct": 6.032935811271085,
-    "one_in_100_loss_eur": 1508.233952817771,
-    "cvar95_pct": 4.150000000000001,
-    "p_beat_ladder": 0.81945,
+    "over_ladder_eur_yr": 404.31049526624804,
+    "one_in_20_loss_pct": 1.343307056905266,
+    "one_in_20_loss_eur": 335.8267642263165,
+    "one_in_100_loss_pct": 5.873881074905722,
+    "one_in_100_loss_eur": 1468.4702687264305,
+    "cvar95_pct": 4.1499999999999915,
+    "p_beat_ladder": 0.8189,
     "p_loss20": 0.0,
-    "carry_capital_eur": 9796.448076960147,
-    "carry_m_at_1x_bp_day": 1.8061536519743004,
+    "carry_capital_eur": 9623.543803710398,
+    "carry_m_at_1x_bp_day": 1.8061923770228892,
     "passes": 3
    }
   },
@@ -808,7 +808,7 @@
    "gated": false,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.4261,
+     "CARRY_KHL": 0.4122,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -819,23 +819,23 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 1918.834478023419,
+    "eur_yr": 1874.2280686161957,
     "ladder_eur_yr": 836.2548350000001,
-    "over_ladder_eur_yr": 1082.5796430234188,
-    "one_in_20_loss_pct": 2.1301474315800504,
-    "one_in_20_loss_eur": 1065.0737157900253,
-    "one_in_100_loss_pct": 16.07187668382828,
-    "one_in_100_loss_eur": 8035.9383419141395,
-    "cvar95_pct": 9.984223063512664,
-    "p_beat_ladder": 0.8033,
-    "p_loss20": 0.00205,
-    "carry_capital_eur": 21314.871296584053,
-    "carry_m_at_1x_bp_day": 1.7829820363512439,
+    "over_ladder_eur_yr": 1037.9732336161958,
+    "one_in_20_loss_pct": 2.2287132098062727,
+    "one_in_20_loss_eur": 1114.3566049031363,
+    "one_in_100_loss_pct": 15.565031740871365,
+    "one_in_100_loss_eur": 7782.515870435683,
+    "cvar95_pct": 9.983841302883974,
+    "p_beat_ladder": 0.8016,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 20619.725312646788,
+    "carry_m_at_1x_bp_day": 1.7839952430836292,
     "passes": 3
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.213,
+     "CARRY_KHL": 0.2061,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -846,18 +846,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 1380.4008061650225,
+    "eur_yr": 1357.7805245273055,
     "ladder_eur_yr": 836.2548350000001,
-    "over_ladder_eur_yr": 544.1459711650224,
-    "one_in_20_loss_pct": 0.22310658148339932,
-    "one_in_20_loss_eur": 111.55329074169966,
-    "one_in_100_loss_pct": 7.193971207607514,
-    "one_in_100_loss_eur": 3596.985603803757,
-    "cvar95_pct": 4.150144397449706,
-    "p_beat_ladder": 0.8043,
+    "over_ladder_eur_yr": 521.5256895273055,
+    "one_in_20_loss_pct": 0.27302362446472095,
+    "one_in_20_loss_eur": 136.51181223236048,
+    "one_in_100_loss_pct": 6.941182889997267,
+    "one_in_100_loss_eur": 3470.5914449986335,
+    "cvar95_pct": 4.150587671003572,
+    "p_beat_ladder": 0.8024,
     "p_loss20": 0.0,
-    "carry_capital_eur": 21314.871296584053,
-    "carry_m_at_1x_bp_day": 1.7829820363512439,
+    "carry_capital_eur": 20619.725312646788,
+    "carry_m_at_1x_bp_day": 1.7839952430836292,
     "passes": 3
    }
   },
@@ -867,7 +867,7 @@
    "gated": true,
    "1.0": {
     "weights": {
-     "CARRY_KHL": 0.402,
+     "CARRY_KHL": 0.3948,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -878,23 +878,23 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 2675.364107814206,
+    "eur_yr": 2626.447685534173,
     "ladder_eur_yr": 836.2548350000001,
-    "over_ladder_eur_yr": 1839.1092728142057,
-    "one_in_20_loss_pct": 4.10298717219913,
-    "one_in_20_loss_eur": 2051.493586099565,
-    "one_in_100_loss_pct": 13.832350307504912,
-    "one_in_100_loss_eur": 6916.175153752456,
-    "cvar95_pct": 9.983560255946655,
-    "p_beat_ladder": 0.83405,
-    "p_loss20": 0.002,
-    "carry_capital_eur": 19241.71554108174,
-    "carry_m_at_1x_bp_day": 1.7861088641719278,
+    "over_ladder_eur_yr": 1790.1928505341732,
+    "one_in_20_loss_pct": 4.223845287554829,
+    "one_in_20_loss_eur": 2111.922643777414,
+    "one_in_100_loss_pct": 13.52926902420856,
+    "one_in_100_loss_eur": 6764.63451210428,
+    "cvar95_pct": 9.98336375187437,
+    "p_beat_ladder": 0.8332,
+    "p_loss20": 0.0015,
+    "carry_capital_eur": 18917.43436264322,
+    "carry_m_at_1x_bp_day": 1.7866282477808082,
     "passes": 3
    },
    "0.5": {
     "weights": {
-     "CARRY_KHL": 0.201,
+     "CARRY_KHL": 0.1974,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -905,18 +905,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 1758.1151164375167,
+    "eur_yr": 1733.4936959351437,
     "ladder_eur_yr": 836.2548350000001,
-    "over_ladder_eur_yr": 921.8602814375165,
-    "one_in_20_loss_pct": 1.2106274610387375,
-    "one_in_20_loss_eur": 605.3137305193687,
-    "one_in_100_loss_pct": 6.075309028691628,
-    "one_in_100_loss_eur": 3037.654514345814,
-    "cvar95_pct": 4.1509140029125,
-    "p_beat_ladder": 0.8344,
+    "over_ladder_eur_yr": 897.2388609351436,
+    "one_in_20_loss_pct": 1.271382937441299,
+    "one_in_20_loss_eur": 635.6914687206496,
+    "one_in_100_loss_pct": 5.924094805768165,
+    "one_in_100_loss_eur": 2962.0474028840827,
+    "cvar95_pct": 4.15114216960107,
+    "p_beat_ladder": 0.83335,
     "p_loss20": 0.0,
-    "carry_capital_eur": 19241.71554108174,
-    "carry_m_at_1x_bp_day": 1.7861088641719278,
+    "carry_capital_eur": 18917.43436264322,
+    "carry_m_at_1x_bp_day": 1.7866282477808082,
     "passes": 3
    }
   }
@@ -933,7 +933,7 @@
    "posterior_m": 1.2619234644670356,
    "posterior_s": 0.6659738783927421,
    "paper_weights": {
-    "CARRY_KHL": 0.3902,
+    "CARRY_KHL": 0.3783,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -944,11 +944,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 0.7864174018887073,
-   "cvar95_pct": 10.000000000000014,
+   "exp_bp_day": 0.7703095555377348,
+   "cvar95_pct": 9.999999999999995,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.3902,
+     "CARRY_KHL": 0.3783,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -959,18 +959,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 287.0423516893782,
+    "eur_yr": 281.16298777127327,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 117.04235168937822,
-    "one_in_20_loss_pct": 2.7446853717234188,
-    "one_in_20_loss_eur": 274.4685371723419,
-    "one_in_100_loss_pct": 15.614461626760182,
-    "one_in_100_loss_eur": 1561.446162676018,
-    "cvar95_pct": 10.000000000000014,
-    "p_beat_ladder": 0.72325,
-    "p_loss20": 0.0013,
-    "carry_capital_eur": 3903.5332040845637,
-    "carry_m_at_1x_bp_day": 1.383369185196817,
+    "over_ladder_eur_yr": 111.16298777127325,
+    "one_in_20_loss_pct": 2.7968662230724903,
+    "one_in_20_loss_eur": 279.686622307249,
+    "one_in_100_loss_pct": 15.153815507214038,
+    "one_in_100_loss_eur": 1515.3815507214038,
+    "cvar95_pct": 9.999999999999995,
+    "p_beat_ladder": 0.72425,
+    "p_loss20": 0.001,
+    "carry_capital_eur": 3784.7292419749206,
+    "carry_m_at_1x_bp_day": 1.3834363994083252,
     "passes": 2
    }
   },
@@ -984,7 +984,7 @@
    "posterior_m": 1.6625876170963225,
    "posterior_s": 0.6659738783927421,
    "paper_weights": {
-    "CARRY_KHL": 0.4309,
+    "CARRY_KHL": 0.4165,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -995,11 +995,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0739070855006676,
-   "cvar95_pct": 10.000000000000032,
+   "exp_bp_day": 1.0467998236312381,
+   "cvar95_pct": 10.000000000000046,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.4309,
+     "CARRY_KHL": 0.4165,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1010,18 +1010,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 391.9760862077437,
+    "eur_yr": 382.0819356254019,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 221.9760862077437,
-    "one_in_20_loss_pct": 2.039114560068443,
-    "one_in_20_loss_eur": 203.91145600684428,
-    "one_in_100_loss_pct": 16.193009739982624,
-    "one_in_100_loss_eur": 1619.3009739982624,
-    "cvar95_pct": 10.000000000000032,
-    "p_beat_ladder": 0.80735,
-    "p_loss20": 0.0021,
-    "carry_capital_eur": 4311.1249775533415,
-    "carry_m_at_1x_bp_day": 1.7838173563504252,
+    "over_ladder_eur_yr": 212.08193562540188,
+    "one_in_20_loss_pct": 2.138813388962331,
+    "one_in_20_loss_eur": 213.88133889623313,
+    "one_in_100_loss_pct": 15.66503383900589,
+    "one_in_100_loss_eur": 1566.503383900589,
+    "cvar95_pct": 10.000000000000044,
+    "p_beat_ladder": 0.8051,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4166.729057705813,
+    "carry_m_at_1x_bp_day": 1.7838914421205658,
     "passes": 2
    }
   },
@@ -1035,7 +1035,7 @@
    "posterior_m": 2.0242361555381523,
    "posterior_s": 0.6659738783927421,
    "paper_weights": {
-    "CARRY_KHL": 0.4757,
+    "CARRY_KHL": 0.4582,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1046,11 +1046,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.3847220842549541,
-   "cvar95_pct": 10.000000000000044,
+   "exp_bp_day": 1.3434730103575179,
+   "cvar95_pct": 10.000000000000034,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.4757,
+     "CARRY_KHL": 0.4582,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1061,18 +1061,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 505.42356075305827,
+    "eur_yr": 490.36764878049405,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 335.42356075305827,
-    "one_in_20_loss_pct": 1.2767739215123266,
-    "one_in_20_loss_eur": 127.67739215123267,
-    "one_in_100_loss_pct": 16.841026214154123,
-    "one_in_100_loss_eur": 1684.1026214154124,
-    "cvar95_pct": 10.000000000000044,
-    "p_beat_ladder": 0.8667,
-    "p_loss20": 0.0034,
-    "carry_capital_eur": 4758.973445895017,
-    "carry_m_at_1x_bp_day": 2.145250965197567,
+    "over_ladder_eur_yr": 320.36764878049405,
+    "one_in_20_loss_pct": 1.4125963288489458,
+    "one_in_20_loss_eur": 141.2596328848946,
+    "one_in_100_loss_pct": 16.184154305390024,
+    "one_in_100_loss_eur": 1618.4154305390025,
+    "cvar95_pct": 10.000000000000034,
+    "p_beat_ladder": 0.86505,
+    "p_loss20": 0.0027,
+    "carry_capital_eur": 4583.974166259771,
+    "carry_m_at_1x_bp_day": 2.145332440682931,
     "passes": 2
    }
   },
@@ -1086,7 +1086,7 @@
    "posterior_m": 0.46890131250157824,
    "posterior_s": 0.3737604387008795,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1097,11 +1097,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329412973,
-   "cvar95_pct": 9.99999999999998,
+   "exp_bp_day": 1.0617167867981068,
+   "cvar95_pct": 9.999999999999998,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1112,18 +1112,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.6118130235735,
+    "eur_yr": 387.5266271813089,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.61181302357352,
-    "one_in_20_loss_pct": 2.0423349611222523,
-    "one_in_20_loss_eur": 204.23349611222525,
-    "one_in_100_loss_pct": 16.17373511898719,
-    "one_in_100_loss_eur": 1617.3735118987188,
-    "cvar95_pct": 9.99999999999998,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.569694727292,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.52662718130895,
+    "one_in_20_loss_pct": 2.153571116879508,
+    "one_in_20_loss_eur": 215.3571116879508,
+    "one_in_100_loss_pct": 15.65655095404509,
+    "one_in_100_loss_eur": 1565.655095404509,
+    "cvar95_pct": 9.999999999999998,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184565,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1137,7 +1137,7 @@
    "posterior_m": 0.7663749792909325,
    "posterior_s": 0.3737604387008795,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1148,11 +1148,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329412975,
-   "cvar95_pct": 9.999999999999986,
+   "exp_bp_day": 1.0617167867981072,
+   "cvar95_pct": 10.000000000000002,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1163,18 +1163,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.61181302357363,
+    "eur_yr": 387.5266271813091,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.6118130235736,
-    "one_in_20_loss_pct": 2.0423349611222545,
-    "one_in_20_loss_eur": 204.23349611222545,
-    "one_in_100_loss_pct": 16.1737351189872,
-    "one_in_100_loss_eur": 1617.3735118987197,
-    "cvar95_pct": 9.999999999999986,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.569694727278,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.52662718130907,
+    "one_in_20_loss_pct": 2.1535711168795086,
+    "one_in_20_loss_eur": 215.3571116879509,
+    "one_in_100_loss_pct": 15.656550954045098,
+    "one_in_100_loss_eur": 1565.65509540451,
+    "cvar95_pct": 10.000000000000002,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184576,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1188,7 +1188,7 @@
    "posterior_m": 1.052606668530866,
    "posterior_s": 0.3737604387008795,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1199,11 +1199,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.089347432941299,
-   "cvar95_pct": 10.000000000000021,
+   "exp_bp_day": 1.061716786798109,
+   "cvar95_pct": 10.00000000000003,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1214,18 +1214,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.61181302357426,
+    "eur_yr": 387.5266271813098,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.61181302357423,
-    "one_in_20_loss_pct": 2.0423349611222656,
-    "one_in_20_loss_eur": 204.23349611222656,
-    "one_in_100_loss_pct": 16.17373511898725,
-    "one_in_100_loss_eur": 1617.3735118987247,
-    "cvar95_pct": 10.000000000000021,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.569694727289,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.52662718130978,
+    "one_in_20_loss_pct": 2.1535711168795197,
+    "one_in_20_loss_eur": 215.35711168795194,
+    "one_in_100_loss_pct": 15.656550954045143,
+    "one_in_100_loss_eur": 1565.6550954045142,
+    "cvar95_pct": 10.00000000000003,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184569,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1239,7 +1239,7 @@
    "posterior_m": 0.4820661514030759,
    "posterior_s": 0.5331026242054422,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1250,11 +1250,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329412982,
-   "cvar95_pct": 10.000000000000007,
+   "exp_bp_day": 1.0617167867981068,
+   "cvar95_pct": 10.000000000000002,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1265,18 +1265,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.6118130235738,
+    "eur_yr": 387.52662718130904,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.6118130235738,
-    "one_in_20_loss_pct": 2.0423349611222625,
-    "one_in_20_loss_eur": 204.23349611222625,
-    "one_in_100_loss_pct": 16.173735118987242,
-    "one_in_100_loss_eur": 1617.3735118987242,
-    "cvar95_pct": 10.000000000000005,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.569694727293,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.526627181309,
+    "one_in_20_loss_pct": 2.1535711168795104,
+    "one_in_20_loss_eur": 215.35711168795106,
+    "one_in_100_loss_pct": 15.656550954045095,
+    "one_in_100_loss_eur": 1565.6550954045094,
+    "cvar95_pct": 10.000000000000002,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184567,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1290,7 +1290,7 @@
    "posterior_m": 0.5890686956760436,
    "posterior_s": 0.5331026242054422,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1301,11 +1301,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329412982,
-   "cvar95_pct": 10.000000000000009,
+   "exp_bp_day": 1.0617167867981077,
+   "cvar95_pct": 10.000000000000004,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1316,18 +1316,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.61181302357386,
+    "eur_yr": 387.5266271813093,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.6118130235739,
-    "one_in_20_loss_pct": 2.0423349611222616,
-    "one_in_20_loss_eur": 204.23349611222613,
-    "one_in_100_loss_pct": 16.173735118987228,
-    "one_in_100_loss_eur": 1617.3735118987229,
-    "cvar95_pct": 10.000000000000009,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.5696947272845,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.5266271813093,
+    "one_in_20_loss_pct": 2.1535711168795113,
+    "one_in_20_loss_eur": 215.35711168795112,
+    "one_in_100_loss_pct": 15.656550954045098,
+    "one_in_100_loss_eur": 1565.65509540451,
+    "cvar95_pct": 10.000000000000004,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184575,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1341,7 +1341,7 @@
    "posterior_m": 0.7043921375767391,
    "posterior_s": 0.5331026242054422,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1352,11 +1352,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329412967,
-   "cvar95_pct": 9.999999999999977,
+   "exp_bp_day": 1.061716786798111,
+   "cvar95_pct": 10.000000000000073,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1367,18 +1367,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.6118130235733,
+    "eur_yr": 387.5266271813106,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.61181302357326,
-    "one_in_20_loss_pct": 2.042334961122252,
-    "one_in_20_loss_eur": 204.23349611222517,
-    "one_in_100_loss_pct": 16.17373511898718,
-    "one_in_100_loss_eur": 1617.373511898718,
-    "cvar95_pct": 9.999999999999977,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.5696947273,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.52662718131054,
+    "one_in_20_loss_pct": 2.153571116879534,
+    "one_in_20_loss_eur": 215.35711168795342,
+    "one_in_100_loss_pct": 15.656550954045203,
+    "one_in_100_loss_eur": 1565.6550954045204,
+    "cvar95_pct": 10.000000000000073,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.8490211845665,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1392,7 +1392,7 @@
    "posterior_m": 0.1101573269597811,
    "posterior_s": 0.08246545666961858,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1403,11 +1403,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.0893474329413007,
-   "cvar95_pct": 10.000000000000048,
+   "exp_bp_day": 1.0617167867981077,
+   "cvar95_pct": 10.000000000000009,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1418,18 +1418,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.61181302357477,
+    "eur_yr": 387.5266271813093,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.61181302357477,
-    "one_in_20_loss_pct": 2.042334961122273,
-    "one_in_20_loss_eur": 204.23349611222733,
-    "one_in_100_loss_pct": 16.173735118987288,
-    "one_in_100_loss_eur": 1617.373511898729,
-    "cvar95_pct": 10.000000000000048,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.569694727297,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.5266271813093,
+    "one_in_20_loss_pct": 2.1535711168795135,
+    "one_in_20_loss_eur": 215.35711168795137,
+    "one_in_100_loss_pct": 15.656550954045104,
+    "one_in_100_loss_eur": 1565.6550954045103,
+    "cvar95_pct": 10.000000000000009,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.84902118458,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   },
@@ -1443,7 +1443,7 @@
    "posterior_m": 0.32651121866411364,
    "posterior_s": 0.08246545666961858,
    "paper_weights": {
-    "CARRY_KHL": 0.432,
+    "CARRY_KHL": 0.4175,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1454,11 +1454,11 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "exp_bp_day": 1.089347432941299,
-   "cvar95_pct": 10.000000000000018,
+   "exp_bp_day": 1.0617167867981068,
+   "cvar95_pct": 9.999999999999991,
    "v2": {
     "weights": {
-     "CARRY_KHL": 0.432,
+     "CARRY_KHL": 0.4175,
      "VAULT_LLP": 0.0,
      "VAULT_HLP": 0.0,
      "ORDERLY_CLAMP": 0.0
@@ -1469,18 +1469,18 @@
      "VAULT_HLP": 1.0,
      "ORDERLY_CLAMP": 1.0
     },
-    "eur_yr": 397.61181302357414,
+    "eur_yr": 387.5266271813089,
     "ladder_eur_yr": 170.0,
-    "over_ladder_eur_yr": 227.61181302357414,
-    "one_in_20_loss_pct": 2.0423349611222648,
-    "one_in_20_loss_eur": 204.23349611222645,
-    "one_in_100_loss_pct": 16.173735118987242,
-    "one_in_100_loss_eur": 1617.3735118987242,
-    "cvar95_pct": 10.000000000000018,
-    "p_beat_ladder": 0.8094,
-    "p_loss20": 0.00215,
-    "carry_capital_eur": 4321.5696947273,
-    "carry_m_at_1x_bp_day": 1.807933406342913,
+    "over_ladder_eur_yr": 217.52662718130895,
+    "one_in_20_loss_pct": 2.1535711168795086,
+    "one_in_20_loss_eur": 215.35711168795083,
+    "one_in_100_loss_pct": 15.656550954045082,
+    "one_in_100_loss_eur": 1565.655095404508,
+    "cvar95_pct": 9.999999999999991,
+    "p_beat_ladder": 0.80685,
+    "p_loss20": 0.00165,
+    "carry_capital_eur": 4176.849021184586,
+    "carry_m_at_1x_bp_day": 1.808007479055408,
     "passes": 2
    }
   }
@@ -1488,7 +1488,7 @@
  "sensitivity_10k_paper": {
   "tail: current (legacy Pareto)": {
    "weights": {
-    "CARRY_KHL": 0.3766,
+    "CARRY_KHL": 0.3665,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1499,23 +1499,23 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 269.2150244680409,
+   "eur_yr": 263.63792691342974,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 99.2150244680409,
-   "one_in_20_loss_pct": 2.9253620730511374,
-   "one_in_20_loss_eur": 292.53620730511375,
-   "one_in_100_loss_pct": 14.955896536765204,
-   "one_in_100_loss_eur": 1495.5896536765204,
-   "cvar95_pct": 10.000000000000012,
-   "p_beat_ladder": 0.7417,
-   "p_loss20": 0.00135,
-   "carry_capital_eur": 3766.5107505200313,
-   "carry_m_at_1x_bp_day": 1.8082323577766772,
+   "over_ladder_eur_yr": 93.63792691342972,
+   "one_in_20_loss_pct": 3.0288230262740825,
+   "one_in_20_loss_eur": 302.88230262740825,
+   "one_in_100_loss_pct": 14.487541354122316,
+   "one_in_100_loss_eur": 1448.7541354122316,
+   "cvar95_pct": 10.000000000000005,
+   "p_beat_ladder": 0.73965,
+   "p_loss20": 0.00085,
+   "carry_capital_eur": 3665.8461343525873,
+   "carry_m_at_1x_bp_day": 1.808291269354871,
    "passes": 2
   },
   "no capacity drag": {
    "weights": {
-    "CARRY_KHL": 0.4182,
+    "CARRY_KHL": 0.4046,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1526,23 +1526,23 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 362.3784657875645,
+   "eur_yr": 353.4845956633103,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 192.3784657875645,
-   "one_in_20_loss_pct": 2.282870623465134,
-   "one_in_20_loss_eur": 228.2870623465134,
-   "one_in_100_loss_pct": 15.98694170809357,
-   "one_in_100_loss_eur": 1598.6941708093568,
-   "cvar95_pct": 10.000000000000023,
-   "p_beat_ladder": 0.7851,
-   "p_loss20": 0.00185,
-   "carry_capital_eur": 4208.352983957339,
-   "carry_m_at_1x_bp_day": 1.665857920462239,
+   "over_ladder_eur_yr": 183.48459566331027,
+   "one_in_20_loss_pct": 2.374350512750325,
+   "one_in_20_loss_eur": 237.4350512750325,
+   "one_in_100_loss_pct": 15.47094953226336,
+   "one_in_100_loss_eur": 1547.094953226336,
+   "cvar95_pct": 10.000000000000046,
+   "p_beat_ladder": 0.7836,
+   "p_loss20": 0.00145,
+   "carry_capital_eur": 4070.957783951381,
+   "carry_m_at_1x_bp_day": 1.6653113843155305,
    "passes": 2
   },
   "no transfer costs": {
    "weights": {
-    "CARRY_KHL": 0.436,
+    "CARRY_KHL": 0.4213,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1553,23 +1553,23 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 407.8492072498077,
+   "eur_yr": 397.6064163482196,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 237.8492072498077,
-   "one_in_20_loss_pct": 1.9696033096594339,
-   "one_in_20_loss_eur": 196.96033096594337,
-   "one_in_100_loss_pct": 16.241164427530023,
-   "one_in_100_loss_eur": 1624.1164427530023,
+   "over_ladder_eur_yr": 227.60641634821965,
+   "one_in_20_loss_pct": 2.0917617758315816,
+   "one_in_20_loss_eur": 209.17617758315816,
+   "one_in_100_loss_pct": 15.711651384650164,
+   "one_in_100_loss_eur": 1571.1651384650163,
    "cvar95_pct": 10.000000000000014,
-   "p_beat_ladder": 0.81505,
-   "p_loss20": 0.0022,
-   "carry_capital_eur": 4334.528322911172,
-   "carry_m_at_1x_bp_day": 1.8282914931168848,
+   "p_beat_ladder": 0.8132,
+   "p_loss20": 0.0018,
+   "carry_capital_eur": 4188.9608955507865,
+   "carry_m_at_1x_bp_day": 1.8289282388487185,
    "passes": 2
   },
   "bootstrap block 10 d (legacy)": {
    "weights": {
-    "CARRY_KHL": 0.4324,
+    "CARRY_KHL": 0.4391,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1580,23 +1580,23 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 399.9350487152875,
+   "eur_yr": 404.74912639437935,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 229.9350487152875,
-   "one_in_20_loss_pct": 2.078388869741546,
-   "one_in_20_loss_eur": 207.8388869741546,
-   "one_in_100_loss_pct": 16.284738387705996,
-   "one_in_100_loss_eur": 1628.4738387705997,
-   "cvar95_pct": 10.000000000000025,
+   "over_ladder_eur_yr": 234.74912639437935,
+   "one_in_20_loss_pct": 1.9686796182348771,
+   "one_in_20_loss_eur": 196.86796182348772,
+   "one_in_100_loss_pct": 16.345647162839967,
+   "one_in_100_loss_eur": 1634.5647162839969,
+   "cvar95_pct": 9.99999999999999,
    "p_beat_ladder": 0.8131,
-   "p_loss20": 0.0019,
-   "carry_capital_eur": 4325.914275473593,
-   "carry_m_at_1x_bp_day": 1.8079312211893805,
+   "p_loss20": 0.00235,
+   "carry_capital_eur": 4392.485757058945,
+   "carry_m_at_1x_bp_day": 1.807898010057015,
    "passes": 2
   },
   "USD base before tax, T-bill cash": {
    "weights": {
-    "CARRY_KHL": 0.5004,
+    "CARRY_KHL": 0.485,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1607,21 +1607,21 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 766.8068579188711,
+   "eur_yr": 753.7830684825872,
    "ladder_eur_yr": 444.9086730930941,
-   "over_ladder_eur_yr": 321.89818482577704,
-   "one_in_20_loss_pct": 0.12962416654651207,
-   "one_in_20_loss_eur": 12.962416654651207,
-   "one_in_100_loss_pct": 17.600311909559384,
-   "one_in_100_loss_eur": 1760.0311909559382,
-   "cvar95_pct": 10.000000000000036,
-   "p_beat_ladder": 0.8036,
-   "p_loss20": 0.0048,
-   "carry_capital_eur": 5005.736461456158,
-   "carry_m_at_1x_bp_day": 1.8076138037720293,
+   "over_ladder_eur_yr": 308.8743953894931,
+   "one_in_20_loss_pct": -0.0014087311671464378,
+   "one_in_20_loss_eur": -0.14087311671464378,
+   "one_in_100_loss_pct": 16.83035720005063,
+   "one_in_100_loss_eur": 1683.035720005063,
+   "cvar95_pct": 10.00000000000005,
+   "p_beat_ladder": 0.8024,
+   "p_loss20": 0.00385,
+   "carry_capital_eur": 4851.299466373384,
+   "carry_m_at_1x_bp_day": 1.8076819535359974,
    "passes": 2
   },
-  "CARRY_KHL mean decays, half-life 3.9 months": {
+  "CARRY_KHL mean decays, half-life 3.9 months (Kraken-long part)": {
    "weights": {
     "CARRY_KHL": 0.0,
     "VAULT_LLP": 0.0,
@@ -1634,23 +1634,23 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 170.00000000000006,
+   "eur_yr": 170.0,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 3.469446951953614e-14,
-   "one_in_20_loss_pct": -1.7000000000000002,
-   "one_in_20_loss_eur": -170.0,
-   "one_in_100_loss_pct": -1.7000000000000002,
-   "one_in_100_loss_eur": -170.0,
-   "cvar95_pct": -1.7000000000000004,
-   "p_beat_ladder": 0.0,
+   "over_ladder_eur_yr": 0.0,
+   "one_in_20_loss_pct": -1.6999999999999997,
+   "one_in_20_loss_eur": -169.99999999999997,
+   "one_in_100_loss_pct": -1.699999999999998,
+   "one_in_100_loss_eur": -169.9999999999998,
+   "cvar95_pct": -1.6999999999999995,
+   "p_beat_ladder": 0.0741,
    "p_loss20": 0.0,
    "carry_capital_eur": 500.0,
    "carry_m_at_1x_bp_day": 0.7210733891463168,
    "passes": 2
   },
-  "tail: evt (v2 per-side one-direction basket)": {
+  "CARRY_KHL mean decays, half-life 6.1 months (R508 two-direction book at 2x)": {
    "weights": {
-    "CARRY_KHL": 0.4072,
+    "CARRY_KHL": 0.3498,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1661,18 +1661,45 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 368.64742481021483,
+   "eur_yr": 206.32187817079995,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 198.64742481021483,
-   "one_in_20_loss_pct": 2.445605269593585,
-   "one_in_20_loss_eur": 244.56052695935847,
-   "one_in_100_loss_pct": 15.333561317276148,
-   "one_in_100_loss_eur": 1533.3561317276149,
+   "over_ladder_eur_yr": 36.32187817079993,
+   "one_in_20_loss_pct": 3.3444508660656895,
+   "one_in_20_loss_eur": 334.44508660656896,
+   "one_in_100_loss_pct": 14.794709089887226,
+   "one_in_100_loss_eur": 1479.4709089887226,
+   "cvar95_pct": 9.999999999999998,
+   "p_beat_ladder": 0.63595,
+   "p_loss20": 0.0007,
+   "carry_capital_eur": 3499.447702924412,
+   "carry_m_at_1x_bp_day": 1.042646180237783,
+   "passes": 2
+  },
+  "tail: evt (v2 per-side one-direction basket)": {
+   "weights": {
+    "CARRY_KHL": 0.3936,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "leverage": {
+    "CARRY_KHL": 2.0,
+    "VAULT_LLP": 1.0,
+    "VAULT_HLP": 1.0,
+    "ORDERLY_CLAMP": 1.0
+   },
+   "eur_yr": 358.9325265478717,
+   "ladder_eur_yr": 170.0,
+   "over_ladder_eur_yr": 188.93252654787167,
+   "one_in_20_loss_pct": 2.675113886208011,
+   "one_in_20_loss_eur": 267.5113886208011,
+   "one_in_100_loss_pct": 14.71529266068989,
+   "one_in_100_loss_eur": 1471.529266068989,
    "cvar95_pct": 10.000000000000032,
-   "p_beat_ladder": 0.7953,
-   "p_loss20": 0.00125,
-   "carry_capital_eur": 4073.3584888532587,
-   "carry_m_at_1x_bp_day": 1.8080620400579592,
+   "p_beat_ladder": 0.79335,
+   "p_loss20": 0.0011,
+   "carry_capital_eur": 3938.2493632886485,
+   "carry_m_at_1x_bp_day": 1.8081353951030579,
    "passes": 2
   },
   "venue inputs: v2 (CEX 4 / 266.7 venue-years, sev 0.25; DEX 4 / 86.8)": {
@@ -1702,9 +1729,9 @@
    "carry_m_at_1x_bp_day": 1.8078490468401323,
    "passes": 2
   },
-  "hazard low (venue Garwood 90% lower bounds)": {
+  "venue inputs: Hyperliquid C4 (ALLOCATOR3, 4 / 86.1 venue-years)": {
    "weights": {
-    "CARRY_KHL": 0.785,
+    "CARRY_KHL": 0.432,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1715,23 +1742,77 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 668.241818022197,
+   "eur_yr": 397.6118130235745,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 498.24181802219704,
-   "one_in_20_loss_pct": 2.9921911213331955,
-   "one_in_20_loss_eur": 299.2191121333195,
-   "one_in_100_loss_pct": 14.83510079949902,
-   "one_in_100_loss_eur": 1483.510079949902,
-   "cvar95_pct": 10.000000000000062,
-   "p_beat_ladder": 0.83355,
-   "p_loss20": 0.00795,
-   "carry_capital_eur": 7852.206052215362,
-   "carry_m_at_1x_bp_day": 1.8066347446320183,
+   "over_ladder_eur_yr": 227.6118130235745,
+   "one_in_20_loss_pct": 2.042334961122277,
+   "one_in_20_loss_eur": 204.23349611222775,
+   "one_in_100_loss_pct": 16.17373511898731,
+   "one_in_100_loss_eur": 1617.3735118987308,
+   "cvar95_pct": 10.00000000000006,
+   "p_beat_ladder": 0.8094,
+   "p_loss20": 0.00215,
+   "carry_capital_eur": 4321.56969472728,
+   "carry_m_at_1x_bp_day": 1.807933406342913,
    "passes": 2
+  },
+  "venue inputs: Hyperliquid C3 pooled with spot AMMs and lenders (1 / 100.9)": {
+   "weights": {
+    "CARRY_KHL": 0.7052,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "leverage": {
+    "CARRY_KHL": 2.0,
+    "VAULT_LLP": 1.0,
+    "VAULT_HLP": 1.0,
+    "ORDERLY_CLAMP": 1.0
+   },
+   "eur_yr": 597.2741463714999,
+   "ladder_eur_yr": 170.0,
+   "over_ladder_eur_yr": 427.2741463714999,
+   "one_in_20_loss_pct": 2.9071142148281255,
+   "one_in_20_loss_eur": 290.71142148281257,
+   "one_in_100_loss_pct": 17.19464558606798,
+   "one_in_100_loss_eur": 1719.464558606798,
+   "cvar95_pct": 9.999999999999968,
+   "p_beat_ladder": 0.82265,
+   "p_loss20": 0.0089,
+   "carry_capital_eur": 7054.391812147983,
+   "carry_m_at_1x_bp_day": 1.8068677480290705,
+   "passes": 2
+  },
+  "hazard low (venue Garwood 90% lower bounds)": {
+   "weights": {
+    "CARRY_KHL": 1.0,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "leverage": {
+    "CARRY_KHL": 2.0,
+    "VAULT_LLP": 1.0,
+    "VAULT_HLP": 1.0,
+    "ORDERLY_CLAMP": 1.0
+   },
+   "eur_yr": 840.8087585811246,
+   "ladder_eur_yr": 170.0,
+   "over_ladder_eur_yr": 670.8087585811245,
+   "one_in_20_loss_pct": 3.5417973959750855,
+   "one_in_20_loss_eur": 354.17973959750856,
+   "one_in_100_loss_pct": 10.126468496940817,
+   "one_in_100_loss_eur": 1012.6468496940818,
+   "cvar95_pct": 8.073463758803019,
+   "p_beat_ladder": 0.8419,
+   "p_loss20": 0.0016,
+   "carry_capital_eur": 10000.0,
+   "carry_m_at_1x_bp_day": 1.8061089293733603,
+   "passes": 1
   },
   "hazard high (venue Garwood 90% upper bounds)": {
    "weights": {
-    "CARRY_KHL": 0.2725,
+    "CARRY_KHL": 0.2513,
     "VAULT_LLP": 0.0,
     "VAULT_HLP": 0.0,
     "ORDERLY_CLAMP": 0.0
@@ -1742,18 +1823,18 @@
     "VAULT_HLP": 1.0,
     "ORDERLY_CLAMP": 1.0
    },
-   "eur_yr": 258.7364144900986,
+   "eur_yr": 218.0078722541954,
    "ladder_eur_yr": 170.0,
-   "over_ladder_eur_yr": 88.73641449009858,
-   "one_in_20_loss_pct": 7.289440997857502,
-   "one_in_20_loss_eur": 728.9440997857502,
-   "one_in_100_loss_pct": 11.313636623926548,
-   "one_in_100_loss_eur": 1131.3636623926548,
-   "cvar95_pct": 10.000000000000005,
-   "p_beat_ladder": 0.7701,
-   "p_loss20": 0.00045,
-   "carry_capital_eur": 2726.2861801910476,
-   "carry_m_at_1x_bp_day": 1.8089352308461375,
+   "over_ladder_eur_yr": 48.00787225419538,
+   "one_in_20_loss_pct": 8.074995972830372,
+   "one_in_20_loss_eur": 807.4995972830372,
+   "one_in_100_loss_pct": 10.839144700734998,
+   "one_in_100_loss_eur": 1083.9144700734998,
+   "cvar95_pct": 10.0,
+   "p_beat_ladder": 0.74695,
+   "p_loss20": 0.0008,
+   "carry_capital_eur": 2513.896406582438,
+   "carry_m_at_1x_bp_day": 1.8091116106999663,
    "passes": 2
   }
  },

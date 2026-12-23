@@ -8,29 +8,35 @@
   ventes, donc ses mouvements sont 2,5 fois plus petits. À 2x, une liquidation arrive environ 2 % des années côté
   Kraken et 0,7 % côté Hyperliquid, contre 13 % et 2 % avec l'ancien panier à sens unique. La faillite de Kraken est
   revue à environ 1 % par an (classe des bourses régulées), celle d'Hyperliquid reste vers 5 % par an.
-- **Le tableau (Kelly sous contrainte, papier, contrôles d'aujourd'hui) :**
+- **Mise à jour du 2026-12-23 (VENUEHAZ2, `docs/reviews/venue_hazard_c3_20261223.md`).**
+  - Hyperliquid est maintenant classé C3 (gros DEX ancien) à partir des historiques DefiLlama : 1 faillite (Drift,
+    2026-04) en 28,1 années de plateforme parmi les DEX de perpétuels et les ponts, soit 5,3 % par an en moyenne.
+  - Le tableau ci-dessous est celui de la nouvelle exécution. Les anciens chiffres (Hyperliquid en C4) sont la ligne de
+    sensibilité « venue inputs: Hyperliquid C4 » : à 10 000 €, +228 €, perte 1 an sur 100 de 16,2 %.
+- **Le tableau (Kelly sous contrainte, papier, contrôles d'aujourd'hui ; réexécuté le 2026-12-23 avec Hyperliquid
+  en C3) :**
 
 | Mise | Poids, levier | €/an après impôt | Gain sur l'échelle | Perte 1 an sur 20 | Perte 1 an sur 100 | P(battre l'échelle) | Barbell : poche à 1,5x, gain, P(battre) |
 |---|---|---|---|---|---|---|---|
-| 2 000 € | carry 42 % @2x | 75 | +41 € | 2,2 % (44 €) | 16,1 % (321 €) | 80 % | 3,3 %, −2 €, 42 % |
-| 10 000 € | carry 43 % @2x | 398 | +228 € | 2,0 % (204 €) | 16,2 % (1 617 €) | 81 % | 3,8 %, +9 €, 73 % |
-| 25 000 € | carry 43 % @2x | 992 | +567 € | 2,0 % (512 €) | 16,2 % (4 042 €) | 81 % | 3,9 %, +30 €, 76 % |
-| 50 000 € | carry 43 % @2x | 1 919 | +1 083 € | 2,1 % (1 065 €) | 16,1 % (8 036 €) | 80 % | 3,8 %, +64 €, 77 % |
-| **Avec LEP** 2 000 € | carry 44 % @2x | 86 | +36 € | 1,9 % (38 €) | 16,3 % (326 €) | 76 % | 5,1 %, −1 €, 49 % |
-| 10 000 € | carry 45 % @2x | 450 | +200 € | 1,7 % (174 €) | 16,4 % (1 641 €) | 78 % | 5,5 %, +11 €, 70 % |
-| 25 000 € | carry 44 % @2x | 1 080 | +575 € | 1,8 % (447 €) | 16,1 % (4 030 €) | 81 % | 4,6 %, +36 €, 76 % |
-| 50 000 € | carry 43 % @2x | 2 007 | +1 082 € | 2,0 % (1 002 €) | 16,1 % (8 033 €) | 80 % | 4,2 %, +72 €, 78 % |
+| 2 000 € | carry 41 % @2x | 73 | +39 € | 2,3 % (46 €) | 15,5 % (311 €) | 79 % | 3,3 %, −2 €, 42 % |
+| 10 000 € | carry 42 % @2x | 388 | +218 € | 2,2 % (215 €) | 15,7 % (1 566 €) | 81 % | 3,8 %, +9 €, 73 % |
+| 25 000 € | carry 42 % @2x | 968 | +543 € | 2,2 % (539 €) | 15,7 % (3 914 €) | 81 % | 3,9 %, +29 €, 76 % |
+| 50 000 € | carry 41 % @2x | 1 874 | +1 038 € | 2,2 % (1 114 €) | 15,6 % (7 783 €) | 80 % | 3,8 %, +63 €, 77 % |
+| **Avec LEP** 2 000 € | carry 43 % @2x | 84 | +34 € | 2,0 % (40 €) | 15,8 % (315 €) | 76 % | 5,0 %, −2 €, 50 % |
+| 10 000 € | carry 43 % @2x | 441 | +191 € | 1,8 % (185 €) | 15,9 % (1 588 €) | 78 % | 5,5 %, +10 €, 70 % |
+| 25 000 € | carry 42 % @2x | 1 056 | +551 € | 1,9 % (474 €) | 15,6 % (3 902 €) | 81 % | 4,6 %, +35 €, 76 % |
+| 50 000 € | carry 42 % @2x | 1 963 | +1 037 € | 2,1 % (1 052 €) | 15,6 % (7 779 €) | 80 % | 4,2 %, +70 €, 77 % |
 
 - **Comment le lire.**
-  - Le Kelly sous contrainte gagne nettement plus que le barbell (+228 € contre +9 € à 10 000 €).
-  - En échange, une année sur cent, il perd environ 16 % de la mise : c'est la faillite d'Hyperliquid avec la moitié du
+  - Le Kelly sous contrainte gagne nettement plus que le barbell (+218 € contre +9 € à 10 000 € ; +228 € avant la mise à jour).
+  - En échange, une année sur cent, il perd environ 16 % de la mise (15,7 % depuis la mise à jour) : c'est la faillite d'Hyperliquid avec la moitié du
     carry dessus.
   - Le barbell, lui, ne perd jamais plus que les intérêts de l'année une fois sur cent, par construction : sa perte
     1 an sur 100 est 0 € et sa perte 1 an sur 20 est un gain.
   - Si vous avez droit au LEP (10 000 € à 2,5 % net), l'échelle seule rapporte 80 € de plus à 10 000 €. Le gain du
-    carry sur l'échelle baisse donc un peu (+200 € au lieu de +228 €).
-- **Si tous vos contrôles passent** (dont le plafond 10x), le calcul choisit maintenant **3x** : +332 € à 10 000 €,
-  perte 1 an sur 20 de 4,3 %. La règle de SIZING (demi-Kelly) dit 1,5x, et la faillite de plateforme reste la raison
+    carry sur l'échelle baisse donc un peu (+191 € au lieu de +218 €).
+- **Si tous vos contrôles passent** (dont le plafond 10x), le calcul choisit maintenant **3x** : +322 € à 10 000 €,
+  perte 1 an sur 20 de 4,4 % (avant la mise à jour : +332 €, 4,3 %). La règle de SIZING (demi-Kelly) dit 1,5x, et la faillite de plateforme reste la raison
   de ne pas aller à 3x.
 
 ## What changed against v2 (`docs/reviews/allocator_v2_20261223.md`)

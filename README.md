@@ -471,6 +471,7 @@ Read by task, not the whole list.
   - [Venue failures by class, Mt. Gox to 2026: EU/US-regulated CEXs 0 events in 51.5 venue-years, other top-20 CEXs 4 in 223 (1.8%/yr), DEX classes, why Kraken is C1 and Hyperliquid is assigned C4 (validator-signed bridge, JELLY settlement vote, ADL) (2026-12-23, French summary)](docs/reviews/venue_hazard_20261223.md)
   - [Allocator v3: M1103's netted two-direction CARRY_KHL tail as default (2x liquidations 2.3%/0.7% a year vs 13%/2%), venue inputs by class, the LEP rung, owner table and barbell at 2k-50k (2026-12-23, French summary)](docs/reviews/allocator_v3_20261223.md)
   - [Passive entries on the Hyperliquid legs of the carry: forward lane R882 frozen before any snapshot, recorder workflow, and why it is a monitor (MDE 34 bp at 30 days vs a 4.1 bp martingale ceiling) (2026-12-23, French summary)](docs/reviews/passive_hl_fwd_20261223.md)
+  - [Hyperliquid's class for the carry leg from DefiLlama TVL histories and hacks: C3 (DEX > 2 years, > $1B) perp DEXs + bridges 1 failure (Drift 2026-04) in 28.1 venue-years, 5.3%/yr vs C4 5.2%; spot AMMs/lenders 12 partial losses, 0 failures in 72.8; allocator rerun, 10k +218 EUR/yr, 1-in-100 15.7% (2026-12-23, French summary)](docs/reviews/venue_hazard_c3_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
