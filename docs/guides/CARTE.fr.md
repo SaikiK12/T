@@ -224,7 +224,7 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R860 | [`f_frontier_probe_v1`](../../docs/reviews/frontier_scan_20261222.md) | FRONTIER descriptive probes on seen data, no trade and no PREREG (split declared in f480f3e3d before any stat… | mesure faite |
 | R570 | [`listing_young_v1`](../../experiments/listing_young_v1) | EARLY1: does carry pay more in a contract's first weeks? R516's rule unchanged (younger contract 3 to 21 days… | enregistré |
 | R571 | [`squeeze_up_v1`](../../experiments/squeeze_up_v1) | SQ1: a crypto coin up more than 20% in 30 days whose shorts pay more than 5 bp a day; long 72 hours against a… | enregistré |
-| R876 | [`x_winddown_v1`](../../experiments/x_winddown_v1/FINDINGS.md) | Gate-0 (seen data < 2026-10-01) dYdX v4 governance wind-downs: orderbook mid minus oracle into FINAL_SETTLEME… | nul |
+| R876 | [`x_winddown_v1`](../../experiments/x_winddown_v1) | Gate-0 (seen data < 2026-10-01) dYdX v4 governance wind-downs: orderbook mid minus oracle into FINAL_SETTLEME… | nul |
 
 <a id="flow"></a>
 
