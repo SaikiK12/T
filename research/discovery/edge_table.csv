@@ -594,7 +594,7 @@ M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,TESTED,,R872
 M1211,design,rwa,tradfi,keyword:oracle,keyword:xyz,,UNTESTED,,
 M1212,financing,cex_perp,,keyword:Carry,keyword:funding,,UNTESTED,,
 M1213,none,lst,,fallback,keyword:ezETH,,UNTESTED,,
-M1214,segment,dex_perp,cex_spot,keyword:Kraken's discount (no sp,keyword:HL,,UNTESTED,,
+M1214,segment,tradfi,dex_perp,keyword:Kraken's discount (no sp,keyword:CME,,TESTED,,R895
 M1188,financing,cex_perp,,keyword:funding,keyword:funding,,UNTESTED,,
 M1189,insurance,vault,,keyword:HLP,keyword:vault,,UNTESTED,,
 M1109,financing,stable,cex_perp,keyword:funding,keyword:Ethena,,UNTESTED,,
@@ -608,3 +608,6 @@ M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
 M1221,time,lst,dex_perp,keyword:lockup,keyword:staked,,TESTED,,R872
 M1222,protocol,lst,dex_perp,keyword:LST,keyword:kHYPE,,TESTED,,R872 R873
 M1223,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R872 R874
+M1215,segment,dex_perp,cex_perp,keyword:regulated,keyword:HL,,TESTED,,R895
+M1216,segment,dex_perp,cex_perp,keyword:regulated,keyword:HL,,TESTED,,R895
+M1217,segment,dex_perp,cex_perp,keyword:Kraken-minus-HL,keyword:HL,,TESTED,,R895
