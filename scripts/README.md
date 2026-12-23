@@ -573,7 +573,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (253)
+## Tools and everything else (254)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -811,6 +811,7 @@ line is the first line of the script's own docstring.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
 - [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
+- [`x_euperps_posthoc.py`](x_euperps_posthoc.py): x_euperps_v1 (R878) post hoc checks after gate 0 (labelled post hoc; nothing here changes a frozen rule).
 - [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
 - [`x_shortcon_posthoc.py`](x_shortcon_posthoc.py): x_shortcon_v1 (R895) post hoc reads, labelled as such (SHORTCON, 2026-12-23).
