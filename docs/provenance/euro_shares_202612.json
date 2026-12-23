@@ -1,0 +1,50 @@
+{
+"folder": "data/euro_shares_202612",
+"source": "Kenneth French data library (Developed_3_Factors_Daily), https://data-api.ecb.europa.eu (EXR USD/EUR, EONIA, EST.B.EU000A2X2A25.WT), https://baremes.ipp.eu Livret A table and service-public.gouv.fr for 2026, AQR time series momentum factors (monthly file); fetched 2026-12-23, every series cut at 2026-09-30 in the script",
+"script": "scripts/measure_euro_shares.py",
+"recorded_utc": "2026-12-23T07:22:00Z",
+"excluded": [],
+"files": 6,
+"bytes": 1282130,
+"combined_sha256": "d559b584d15d33085c187b89fa65d233ea8bcc9e55e128196da816752bca5b78",
+"subfolders": {
+".": {
+"files": 6,
+"bytes": 1282130
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "Developed_3_Factors_Daily.csv",
+"bytes": 436207,
+"sha256": "8794adf4447a986f5b139d1c9aac28ea4d744bd0c075ee042e48b4ba71af2708"
+},
+{
+"path": "eonia.csv",
+"bytes": 317149,
+"sha256": "7066b8e4a2ce61633eefe73ca56abd00c2eb19e5520ed55f42a309762b234fe7"
+},
+{
+"path": "estr.csv",
+"bytes": 107954,
+"sha256": "82dcee47d94cbfa208aa2868042527126fc30d539fb0c90e316da1e4379f84ab"
+},
+{
+"path": "eurusd.csv",
+"bytes": 410751,
+"sha256": "5a5a822130ed70eb4f21f23ce3c04f83d0219d73eb2eaddd194dd4970a402467"
+},
+{
+"path": "livret_a.csv",
+"bytes": 421,
+"sha256": "8b9b3f562bba21c0ea90e12611dfbd0c61faa3959198f3ca39bc6838a7d105dd"
+},
+{
+"path": "tsmom.csv",
+"bytes": 9648,
+"sha256": "1fc96e6c0389cfce2a7129243215adbe5d23c7f17b8f21d8edf4e82273c1a3d3"
+}
+]
+}

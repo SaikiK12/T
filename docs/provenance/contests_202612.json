@@ -1,0 +1,195 @@
+{
+"folder": "data/contests_202612",
+"source": "https://www.metaculus.com public data interface (leaderboards of six bot tournaments and 27 two-week contests), fetched 2026-12-23 at one plain request every four seconds; terms of use of 2026-12-03 forbid republishing the tables: only sums and formulas are written in the repo",
+"script": "scripts/measure_skill_pay.py",
+"recorded_utc": "2026-12-23T07:22:00Z",
+"excluded": [],
+"files": 35,
+"bytes": 3941600,
+"combined_sha256": "85f14f6a11d6a32916924aae8d907415bcb3831c8a766fc92b2c5ed6fb7cd8a3",
+"subfolders": {
+".": {
+"files": 35,
+"bytes": 3941600
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "board_32627.json",
+"bytes": 24567,
+"sha256": "c450557e5c4dc2b902c449caed623ab0a7647d2e245af8715727b66ac3da3188"
+},
+{
+"path": "board_32721.json",
+"bytes": 52966,
+"sha256": "2aaa587f250e01cc0ca17754cb2743923c94b92fa3bbd00b0c2475f0c54ee610"
+},
+{
+"path": "board_32813.json",
+"bytes": 75940,
+"sha256": "c71aadefd2af11c1f724e2ede4f49e78c809ec8efe5cb766e88dedf772ebfd44"
+},
+{
+"path": "board_32916.json",
+"bytes": 94676,
+"sha256": "c46868e280afd82a5d46865984614aeab3a505370a203453d03457717db0b29b"
+},
+{
+"path": "board_33022.json",
+"bytes": 148223,
+"sha256": "b4829f4564eeb97665798c5d27048303a7c1f085e4af44a9282c58f9dbac738c"
+},
+{
+"path": "board_33121.json",
+"bytes": 567427,
+"sha256": "4e2491f7f94a3124a1c59c2cece80a4e943413e52d352771fdcadf2ddbea370c"
+},
+{
+"path": "contests.json",
+"bytes": 231469,
+"sha256": "39cc05b95d544afed540d1bff531b2719b3543e97f802cb20efa0bfa85ce5beb"
+},
+{
+"path": "mini_32843.json",
+"bytes": 52622,
+"sha256": "9bded4bb0a56bb603011b76ce99ce4277f34b401ce1642de6c0f9062c34aae5a"
+},
+{
+"path": "mini_32846.json",
+"bytes": 55130,
+"sha256": "66938cc5179e27455c3a867189ede2c9e498c92fb3678c22f486e11a2c2c823c"
+},
+{
+"path": "mini_32882.json",
+"bytes": 55541,
+"sha256": "01f81b1467c2f0cfddc2ed36b0c098fb6403df30ece4b7d74147928da9fa0018"
+},
+{
+"path": "mini_32922.json",
+"bytes": 54251,
+"sha256": "1222bef0100e4bcfae8618289310a2593afb3254d831b5b8c3c3939a79e3a13c"
+},
+{
+"path": "mini_32931.json",
+"bytes": 55531,
+"sha256": "6dad28405494eb9b15605640c10376de62b72444c25ab1df88b10fb20d35eb90"
+},
+{
+"path": "mini_32933.json",
+"bytes": 59831,
+"sha256": "c8865ed0e06eaf8ed61c3a187dedb58f2c4b110e3e268fda3963d8411ced7f7f"
+},
+{
+"path": "mini_32937.json",
+"bytes": 68357,
+"sha256": "7eb07e323d32fe44fdffeb0734d6b26f3050ed1b65cf49e95939c6ff167b187f"
+},
+{
+"path": "mini_32941.json",
+"bytes": 66349,
+"sha256": "7bc7778f634277756c19981685c86beb2dfbcfe6dfc52433d4b84fbcfead13cc"
+},
+{
+"path": "mini_32978.json",
+"bytes": 65629,
+"sha256": "99dbb695792623d5265eec3b8f014484543a5035d91340268630125a318e11d6"
+},
+{
+"path": "mini_33014.json",
+"bytes": 63382,
+"sha256": "f6c2de921102caf42f128cb773b9954768b597579a8890ad2a91a055f6105070"
+},
+{
+"path": "mini_33018.json",
+"bytes": 65181,
+"sha256": "5f2cc5a74a7774d960082ef330014324f0eb2333ae9cb223d87e6e969919d812"
+},
+{
+"path": "mini_33023.json",
+"bytes": 63091,
+"sha256": "92347852e4af52e9b3f6a8cb2cc419403239134d7b956fd3bf4a901472fe8ea7"
+},
+{
+"path": "mini_33026.json",
+"bytes": 59520,
+"sha256": "8c765ac30d10619dc3e0c0bbf45c92b14a541ddb26fe6d3a93d23a63fbd04b41"
+},
+{
+"path": "mini_33029.json",
+"bytes": 58903,
+"sha256": "1d766b82376ecfe6dbd4f9fae0e3c07a742c95bf8cc1fcf37059345bc0a8791a"
+},
+{
+"path": "mini_33063.json",
+"bytes": 63755,
+"sha256": "15bcf0ef8861392d011fb0fd88b38e52fe8005c8fb19e7edee258d70c51756be"
+},
+{
+"path": "mini_33064.json",
+"bytes": 71943,
+"sha256": "89d7839b16d3cd6a6b6189018bf46d74b2b00a73a183a382c16b54ce54f822e1"
+},
+{
+"path": "mini_33067.json",
+"bytes": 78665,
+"sha256": "66aabb2ce7ed9b0d536922303f27e2b3e6bcab13b27eb9470f513c6857bb8861"
+},
+{
+"path": "mini_33069.json",
+"bytes": 86418,
+"sha256": "4d1d62f45cd5763f8e73f558a8fbca30ecd473e8ad4c26596f86306780e4abf5"
+},
+{
+"path": "mini_33074.json",
+"bytes": 93093,
+"sha256": "c1777635acd0fa3da4970541475c6e6d29f4b2e6f86b440e4db805c0534c06fc"
+},
+{
+"path": "mini_33075.json",
+"bytes": 96190,
+"sha256": "ca4cf6c966553b0ed66175f0b6899dd607aa5fb8e1d07538033fabe3026e2703"
+},
+{
+"path": "mini_33122.json",
+"bytes": 106682,
+"sha256": "0d6129c634d0fa8212acc5b9619672ae59bfcf00b2f51655242ebd7cc4305639"
+},
+{
+"path": "mini_33125.json",
+"bytes": 124357,
+"sha256": "9c6ba4b8672ee5986aff07358096a898a06d0669b97df04b93d43467171ce9b9"
+},
+{
+"path": "mini_33129.json",
+"bytes": 154068,
+"sha256": "f92495fb26902ec526d491b79230bb91d0ba9ca3c633548e5dfe4dd51c5c13ff"
+},
+{
+"path": "mini_33132.json",
+"bytes": 197333,
+"sha256": "f6c112eb62570f75ccdbfb35814dcb300079c4fd6228181616df5a21d5b25b14"
+},
+{
+"path": "mini_33135.json",
+"bytes": 207159,
+"sha256": "e983946fc69822844160ca770eb2234cc35abc0b9847a0572dc7c2343431f446"
+},
+{
+"path": "mini_33169.json",
+"bytes": 267146,
+"sha256": "b45a04b7b715a8154af47461fd45b164a7efe456d9ae49366784f49123c22270"
+},
+{
+"path": "mini_33204.json",
+"bytes": 322588,
+"sha256": "f1f8d65240de8808fe44d16425db60dbfd30805b65eb488c428b7dd98e73a5c3"
+},
+{
+"path": "mini_list.json",
+"bytes": 33617,
+"sha256": "892c979790ab3b893fa71c00375a74cd7dd825c06efe587f376edeb8ad47246b"
+}
+]
+}

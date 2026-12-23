@@ -468,3 +468,11 @@ F623,resolve,R576-cut,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,
 F624,resolve,R577-rule,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,0,"average200 +0.051 (se 0.109, t 0.5): OPEN"
 F625,resolve,R577-pick,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,1,the pick was average200
 F626,resolve,R577-hold,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,1,mean of the four 1.90 bp a day over the bill (se 0.69)
+F627,forecast,R579-pays,2026-12-23,R579: EARLY PAYS: mean MMC of the newest free models more than 2.5 errors above zero on the rounds from 2024-01-02 to 999,0.22,experiments/newest_free_model_v1/PREREG.md,,power 0.3 to 0.6; two versions
+F628,forecast,R579-not,2026-12-23,R579: NOT WORTH COPYING: a mean of 0.0015 more than 2.5 errors above the measured one,0.12,experiments/newest_free_model_v1/PREREG.md,,beginners copy the free models
+F629,forecast,R579-newer,2026-12-23,"R579: in the same rounds, over all rounds where both exist, the newest version's mean MMC is above that of the version before",0.75,experiments/newest_free_model_v1/PREREG.md,,the mechanism itself
+F630,forecast,R579-later,2026-12-23,R579: rounds 1000 to 1362: mean above zero with t over 2,0.7,experiments/newest_free_model_v1/PREREG.md,,partly seen
+F631,resolve,R579-pays,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,0,"mean -0.0002 (se 0.0015, t -0.1): OPEN"
+F632,resolve,R579-not,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,0,"high +0.0037 at 2.5 errors, above 0.0015: OPEN"
+F633,resolve,R579-newer,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,1,"+0.0009 over 427 rounds, inside the noise"
+F634,resolve,R579-later,2026-12-23,R579 read,,experiments/newest_free_model_v1/FINDINGS.md,0,"mean -0.0006, t -0.2"

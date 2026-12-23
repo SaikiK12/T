@@ -1,0 +1,8 @@
+{
+ "sources": {
+  "numerai_202612": "https://api-tournament.numer.ai (public interface, no account), v2RoundModelPerformances of 31 free models, fetched 2026-12-23; confidential by the site's licence: never committed nor quoted, only sums"
+ },
+ "sha256": {
+  "numerai_202612/newest_free.json": "c4deccb6b8f4f7e34836f290cd76d7f9fee4b43a618b605fbc1ff17df981d3be"
+ }
+}

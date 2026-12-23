@@ -1,0 +1,435 @@
+{
+ "verdict": "OPEN",
+ "fresh": {
+  "rounds": 349,
+  "mean": -0.00021,
+  "above_zero": 50,
+  "se": 0.00154,
+  "t": -0.14
+ },
+ "seen": {
+  "rounds": 363,
+  "mean": -0.00061,
+  "above_zero": 44,
+  "se": 0.00247,
+  "t": -0.25
+ },
+ "fifths": [
+  0.00262,
+  0.00551,
+  -0.00271,
+  -0.00525,
+  -0.00123
+ ],
+ "largest_fifth_share": -5.26,
+ "without_best_fifth": -0.00165,
+ "by_version": {
+  "Rain": {
+   "rounds": 0,
+   "without_score": 0,
+   "models": []
+  },
+  "Teager": {
+   "rounds": 10,
+   "mean": 0.0123,
+   "above_zero": 100,
+   "without_score": 0,
+   "models": [
+    6
+   ]
+  },
+  "Midnight": {
+   "rounds": 183,
+   "mean": 0.00224,
+   "above_zero": 70,
+   "se": 0.00157,
+   "t": 1.43,
+   "without_score": 1,
+   "models": [
+    5
+   ]
+  },
+  "Atlas": {
+   "rounds": 285,
+   "mean": -0.00371,
+   "above_zero": 26,
+   "se": 0.00119,
+   "t": -3.12,
+   "without_score": 0,
+   "models": [
+    4
+   ]
+  },
+  "Faith": {
+   "rounds": 31,
+   "mean": -0.00111,
+   "above_zero": 45,
+   "without_score": 0,
+   "models": [
+    4
+   ]
+  },
+  "Faith II": {
+   "rounds": 152,
+   "mean": -0.00067,
+   "above_zero": 45,
+   "se": 0.00318,
+   "t": -0.21,
+   "without_score": 0,
+   "models": [
+    8
+   ]
+  },
+  "Quantum": {
+   "rounds": 51,
+   "mean": 0.00716,
+   "above_zero": 76,
+   "without_score": 0,
+   "models": [
+    2
+   ]
+  }
+ },
+ "by_age_fresh": {
+  "0 to 90": {
+   "rounds": 138,
+   "mean": -0.00162,
+   "above_zero": 43,
+   "se": 0.00232,
+   "t": -0.7
+  },
+  "90 to 180": {
+   "rounds": 128,
+   "mean": 0.00024,
+   "above_zero": 50,
+   "se": 0.00289,
+   "t": 0.08
+  },
+  "180 to 9999": {
+   "rounds": 83,
+   "mean": 0.00143,
+   "above_zero": 63,
+   "se": 0.00196,
+   "t": 0.73
+  }
+ },
+ "by_age_seen": {
+  "0 to 90": {
+   "rounds": 147,
+   "mean": 0.00112,
+   "above_zero": 56,
+   "se": 0.00342,
+   "t": 0.33
+  },
+  "90 to 180": {
+   "rounds": 65,
+   "mean": -0.00356,
+   "above_zero": 26
+  },
+  "180 to 9999": {
+   "rounds": 151,
+   "mean": -0.00103,
+   "above_zero": 39,
+   "se": 0.00127,
+   "t": -0.81
+  }
+ },
+ "newest_less_the_one_before": {
+  "fresh": {
+   "rounds": 193,
+   "mean": 0.00299,
+   "above_zero": 66,
+   "se": 0.00125,
+   "t": 2.4
+  },
+  "seen": {
+   "rounds": 234,
+   "mean": -0.00077,
+   "above_zero": 41,
+   "se": 0.00135,
+   "t": -0.57
+  },
+  "by_version": {
+   "Rain": {
+    "rounds": 0
+   },
+   "Teager": {
+    "rounds": 10,
+    "mean": 0.01741,
+    "above_zero": 100
+   },
+   "Midnight": {
+    "rounds": 183,
+    "mean": 0.0022,
+    "above_zero": 64,
+    "se": 0.00151,
+    "t": 1.46
+   },
+   "Atlas": {
+    "rounds": 0
+   },
+   "Faith": {
+    "rounds": 31,
+    "mean": -0.00625,
+    "above_zero": 6
+   },
+   "Faith II": {
+    "rounds": 152,
+    "mean": -0.00119,
+    "above_zero": 43,
+    "se": 0.00148,
+    "t": -0.8
+   },
+   "Quantum": {
+    "rounds": 51,
+    "mean": 0.00381,
+    "above_zero": 55
+   }
+  }
+ },
+ "sixty_days": {
+  "under 1000": {
+   "rounds": 156,
+   "mean": -0.0034,
+   "above_zero": 17,
+   "se": 0.00111,
+   "t": -3.07
+  },
+  "from 1000": {
+   "rounds": 363,
+   "mean": 0.00123,
+   "above_zero": 45,
+   "se": 0.00197,
+   "t": 0.63
+  }
+ },
+ "each_model": {
+  "Rain": {
+   "v42_example_preds": {
+    "rounds": 199,
+    "mean": -0.00147,
+    "above_zero": 36,
+    "se": 0.00112,
+    "t": -1.31
+   },
+   "v42_rain_ensemble": {
+    "rounds": 193,
+    "mean": -0.00202,
+    "above_zero": 31,
+    "se": 0.00117,
+    "t": -1.73
+   }
+  },
+  "Teager": {
+   "v42_lgbm_agnes20": {
+    "rounds": 193,
+    "mean": -0.00224,
+    "above_zero": 37,
+    "se": 0.00165,
+    "t": -1.36
+   },
+   "v42_lgbm_claudia20": {
+    "rounds": 193,
+    "mean": 0.00263,
+    "above_zero": 60,
+    "se": 0.00195,
+    "t": 1.35
+   },
+   "v42_lgbm_ct_blend": {
+    "rounds": 193,
+    "mean": -0.0006,
+    "above_zero": 48,
+    "se": 0.0012,
+    "t": -0.5
+   },
+   "v42_lgbm_rowan20": {
+    "rounds": 193,
+    "mean": 0.00032,
+    "above_zero": 51,
+    "se": 0.00268,
+    "t": 0.12
+   },
+   "v42_lgbm_teager20": {
+    "rounds": 193,
+    "mean": 0.00039,
+    "above_zero": 53,
+    "se": 0.00223,
+    "t": 0.17
+   },
+   "v42_lgbm_teager60": {
+    "rounds": 193,
+    "mean": 0.00356,
+    "above_zero": 61,
+    "se": 0.00105,
+    "t": 3.39
+   }
+  },
+  "Midnight": {
+   "v43_lgbm_ct_blend": {
+    "rounds": 183,
+    "mean": 0.00169,
+    "above_zero": 64,
+    "se": 0.00173,
+    "t": 0.97
+   },
+   "v43_lgbm_cyrus20": {
+    "rounds": 183,
+    "mean": -0.00035,
+    "above_zero": 42,
+    "se": 0.00114,
+    "t": -0.3
+   },
+   "v43_lgbm_cyrus60": {
+    "rounds": 183,
+    "mean": 0.00085,
+    "above_zero": 52,
+    "se": 0.00177,
+    "t": 0.48
+   },
+   "v43_lgbm_teager20": {
+    "rounds": 183,
+    "mean": 0.00347,
+    "above_zero": 69,
+    "se": 0.00294,
+    "t": 1.18
+   },
+   "v43_lgbm_teager60": {
+    "rounds": 183,
+    "mean": 0.00553,
+    "above_zero": 67,
+    "se": 0.00295,
+    "t": 1.88
+   }
+  },
+  "Atlas": {
+   "v5_example_preds": {
+    "rounds": 519,
+    "mean": -0.00227,
+    "above_zero": 34,
+    "se": 0.00182,
+    "t": -1.25
+   },
+   "v5_lgbm_ct_blend": {
+    "rounds": 519,
+    "mean": -0.00225,
+    "above_zero": 34,
+    "se": 0.00182,
+    "t": -1.24
+   },
+   "v5_lgbm_cyrusd": {
+    "rounds": 519,
+    "mean": -0.00247,
+    "above_zero": 34,
+    "se": 0.00205,
+    "t": -1.2
+   },
+   "v5_lgbm_teager2b": {
+    "rounds": 519,
+    "mean": -0.00181,
+    "above_zero": 40,
+    "se": 0.00171,
+    "t": -1.06
+   }
+  },
+  "Faith": {
+   "v51_lgbm_cyrus20": {
+    "rounds": 234,
+    "mean": 0.00019,
+    "above_zero": 43,
+    "se": 0.00377,
+    "t": 0.05
+   },
+   "v51_lgbm_cyrus60": {
+    "rounds": 234,
+    "mean": 0.00257,
+    "above_zero": 47,
+    "se": 0.00361,
+    "t": 0.71
+   },
+   "v51_lgbm_teager20": {
+    "rounds": 234,
+    "mean": -2e-05,
+    "above_zero": 43,
+    "se": 0.00252,
+    "t": -0.01
+   },
+   "v51_lgbm_teager60": {
+    "rounds": 234,
+    "mean": 0.00264,
+    "above_zero": 53,
+    "se": 0.00217,
+    "t": 1.22
+   }
+  },
+  "Faith II": {
+   "v52_lgbm_cyrusd20": {
+    "rounds": 203,
+    "mean": -0.00031,
+    "above_zero": 44,
+    "se": 0.00512,
+    "t": -0.06
+   },
+   "v52_lgbm_cyrusd60": {
+    "rounds": 203,
+    "mean": 0.00209,
+    "above_zero": 53,
+    "se": 0.00471,
+    "t": 0.44
+   },
+   "v52_lgbm_ender20": {
+    "rounds": 203,
+    "mean": -0.00127,
+    "above_zero": 46,
+    "se": 0.00438,
+    "t": -0.29
+   },
+   "v52_lgbm_ender60": {
+    "rounds": 203,
+    "mean": 0.00111,
+    "above_zero": 51,
+    "se": 0.00415,
+    "t": 0.27
+   },
+   "v52_lgbm_jasper20": {
+    "rounds": 203,
+    "mean": -0.00199,
+    "above_zero": 43,
+    "se": 0.00309,
+    "t": -0.64
+   },
+   "v52_lgbm_jasper60": {
+    "rounds": 203,
+    "mean": 0.00136,
+    "above_zero": 58,
+    "se": 0.00284,
+    "t": 0.48
+   },
+   "v52_lgbm_teager2b20": {
+    "rounds": 203,
+    "mean": -0.00099,
+    "above_zero": 40,
+    "se": 0.00474,
+    "t": -0.21
+   },
+   "v52_lgbm_teager2b60": {
+    "rounds": 203,
+    "mean": 0.00271,
+    "above_zero": 48,
+    "se": 0.00467,
+    "t": 0.58
+   }
+  },
+  "Quantum": {
+   "v53_lgbm_ender20": {
+    "rounds": 51,
+    "mean": 0.00632,
+    "above_zero": 75
+   },
+   "v53_lgbm_ender60": {
+    "rounds": 51,
+    "mean": 0.008,
+    "above_zero": 76
+   }
+  }
+ }
+}

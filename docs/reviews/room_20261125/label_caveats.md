@@ -205,3 +205,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R575 trend_age_v1** (2026-12-22): coins NOT AGE, currencies OPEN (`experiments/trend_age_v1/FINDINGS.md:1`).
 - **R576 rulebook_v1** (2026-12-23): `size` and `stop` STATIC STAYS, `hold` and `retire` NO RULE (`retire` could not win by construction), `share` and `trust` OPEN (`experiments/rulebook_v1/FINDINGS.md:1`).
 - **R577 market_rule_v1** (2026-12-23): OPEN; in the years that share nothing with the choice +0.015 of yearly Sharpe (`experiments/market_rule_v1/FINDINGS.md:1`).
+- **R579 newest_free_model_v1** (2026-12-23): OPEN; mean originality of the newest free models −0.0002 (error 0.0015) on 349 rounds never looked at; free paper reads on 2027-04-05 and 2027-07-05 (`experiments/newest_free_model_v1/FINDINGS.md:1`).

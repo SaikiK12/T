@@ -289,3 +289,4 @@ R573,PASS,2.54,primary,unclear,(t 2.54; needed 1.66),1.4,2.54,yes,,
 R575,OTHER,,none,unclear,currencies OPEN; coins NOT AGE,,,,,
 R576,OTHER,,none,unclear,size and stop STATIC STAYS; hold and retire NO RULE; share and trust OPEN,,,,,
 R577,OTHER,0.5,primary,fresh,+0.051; error 0.109; t 0.5: OPEN,2.6,0.5,,0.301,0.051
+R579,OTHER,-0.14,primary,fresh,mean -0.0002; error 0.0015; t -0.1: OPEN,,,,,
