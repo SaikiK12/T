@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 93 | 8 | 6 | 11 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 95 | 9 | 6 | 12 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
@@ -33,10 +33,10 @@
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **385** | **15** | **49** | **139** | **74** | **108** |
+| **Total** | **388** | **16** | **49** | **140** | **74** | **109** |
 
 <a id="carry"></a>
 
@@ -139,6 +139,8 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R882 | [`passive_hl_fwd`](../../experiments/passive_hl_fwd) | M1183 forward cost measurement: R514's passive-entry saving on the Hyperliquid legs R509 and R512 trade, from… | en cours |
 | R892 | [`passive_hl_touch_fwd`](../../experiments/passive_hl_touch_fwd) | M1184 forward cost measurement: the passive-entry saving at Hyperliquid's touch, every hour, on the carry's 3… | en cours |
 | R883 | [`x_segment_v1`](../../experiments/x_segment_v1) | Gate-0 (seen data < 2026-10-01) market-segmentation test of CARRY_KHL's Kraken-minus-Hyperliquid funding leve… | partiel |
+| R893 | [`x_stakehedge_v1`](../../experiments/x_stakehedge_v1) | Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers wh… | nul |
+| R884 | [`x_yieldtri_v1`](../../experiments/x_yieldtri_v1) | Gate-0 (seen data < 2026-10-01) yield triangle: S1 hedged staking (wstETH/jitoSOL long in a wallet, perp shor… | confirmé (historique) |
 
 <a id="carry-tradfi"></a>
 
@@ -489,6 +491,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R415 | [`paperacct_fwd`](../../experiments/paperacct_fwd) | Owner's paper account: $10,000 from 2026-11-07, one third each in R285's carry, flow and event families, neve… | en cours |
 | R331 | [`confidence_v1`](../../experiments/confidence_v1) | Frozen confidence family paused after training and calibration-fit; later stages unread | enregistré |
 | R576 | [`rulebook_v1`](../../experiments/rulebook_v1) | For each of six decisions about a strategy (size, hold, stop, retire, share, trust), does the rule with the l… | enregistré |
+| R579 | [`newest_free_model_v1`](../../experiments/newest_free_model_v1) | Between the day a version's free models can be copied and the day of the next version, is the mean originalit… | enregistré |
 
 <a id="reserved"></a>
 

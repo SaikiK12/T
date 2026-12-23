@@ -1,0 +1,147 @@
+{
+"folder": "data/stake_hedge_20261223",
+"source": "https://web.archive.org (CDX + id_ snapshots of https://www.kraken.com/features/staking, 2025-09..2026-09, before 2026-10-01); https://yields.llama.fi/chart/<pool> (4 LST pools, points < 2026-10-01)",
+"script": "scripts/stake_hedge_fetch.py",
+"recorded_utc": "2026-12-23T10:38:33Z",
+"excluded": [],
+"files": 23,
+"bytes": 2369720,
+"combined_sha256": "1c0fd49151c0e2bdea4b1a165048775544eab9aefa80c1d72d2f39e11177b1f1",
+"subfolders": {
+"cdx": {
+"files": 1,
+"bytes": 2093
+},
+"defillama": {
+"files": 5,
+"bytes": 418222
+},
+".": {
+"files": 4,
+"bytes": 102606
+},
+"wayback": {
+"files": 13,
+"bytes": 1846799
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "cdx/features_staking_from202509.json",
+"bytes": 2093,
+"sha256": "9a72cd0d1c111bfe41ccd811199eb2cb5c49fbcde208d744f2cde40d45311e98"
+},
+{
+"path": "defillama/chart_3790c3e5-8644-4f6b-8feb-12434d8b99f9.json",
+"bytes": 143940,
+"sha256": "e2d493d00cad3e574a0272753257bda5242ba63c5509e4ac195db36e5dff7c86"
+},
+{
+"path": "defillama/chart_4f5deb26-5f61-45a3-8f61-0edca3a86809.json",
+"bytes": 232262,
+"sha256": "eebb614a6a304d81f14807c0ef18da7f718282461e4d074d963442457af5264b"
+},
+{
+"path": "defillama/chart_9f25a954-db87-4bb2-a8b2-4be0b843a44c.json",
+"bytes": 38564,
+"sha256": "d2a4155437bf8b8ca1cc58ed15960c0e8e8228d795c021bac4d05cbbe67e4c79"
+},
+{
+"path": "defillama/chart_b5b80cad-b4bc-5c49-b9c1-52e16856ce26.json",
+"bytes": 2326,
+"sha256": "953d6a4b693041f43c4dd2b97272ab509dc586ffa3197156b0b8e3a5851bb6ee"
+},
+{
+"path": "defillama/pools.json",
+"bytes": 1130,
+"sha256": "b403b97af946289bc3f62da81f94ac5c9e1e71bbe213e2e6988fad6a7f5356a1"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 4653,
+"sha256": "1afdbeac34489cf8479fa932565068042e92ecc6c5869af8d4fe53379a48de78"
+},
+{
+"path": "llama_selection.json",
+"bytes": 563,
+"sha256": "45b6561dfec7b9ab17993ceb4742940e20e71c5bfecb2f459a3625ecf4106a2f"
+},
+{
+"path": "staking_snapshots.csv",
+"bytes": 79414,
+"sha256": "bceffc33a04685e96b221ad5532366d0ecdfc118313b5413b91913714b5a368a"
+},
+{
+"path": "staking_table.csv",
+"bytes": 17976,
+"sha256": "f212512c736825fb12dc63128832922438c3d9d1e11ab40c612c3339bce3c86e"
+},
+{
+"path": "wayback/features_staking_20250901235249.bin",
+"bytes": 119034,
+"sha256": "5450141f3a458a3abef2ee49149bddbfee2e48cbbb94c2c233351b947684ba2f"
+},
+{
+"path": "wayback/features_staking_20251005232237.bin",
+"bytes": 112877,
+"sha256": "9d4ad957cf7b683f7d68be34d3d0b45ee02d06e883e33e4993fcc6bdafab4263"
+},
+{
+"path": "wayback/features_staking_20251112204816.bin",
+"bytes": 118349,
+"sha256": "0eb58912134b8ac2814c764df3a97ad45bf93e2440220fe91c5598ff83e6d897"
+},
+{
+"path": "wayback/features_staking_20251227051608.bin",
+"bytes": 122810,
+"sha256": "9dbd25a11c09bd3609a38d922b4eeae6e67bb38712b420f93e1d41c2045b31c2"
+},
+{
+"path": "wayback/features_staking_20260110185853.bin",
+"bytes": 123731,
+"sha256": "d8380ee6003bff668a1376fa7c54f43860ff0bb779e6b810c28f5a9b32b16b39"
+},
+{
+"path": "wayback/features_staking_20260203021133.bin",
+"bytes": 119637,
+"sha256": "a266f26327e44ba12c431de5af21162bc8384129cc4c106b47d30c30b724f726"
+},
+{
+"path": "wayback/features_staking_20260306140309.bin",
+"bytes": 105768,
+"sha256": "bff1918d653e4d7430c1abd3b7d1e23ffc00cfcea692dcdd97f569095a3b4733"
+},
+{
+"path": "wayback/features_staking_20260406160908.bin",
+"bytes": 151656,
+"sha256": "83b698e77b9069c70339b6dbe35171db1ad45f555ab8133acab371ca37247513"
+},
+{
+"path": "wayback/features_staking_20260514005305.bin",
+"bytes": 154064,
+"sha256": "49e1ff0dd1685f983701f8181bc32ad679ca985d492ad51d777c30d9dee21172"
+},
+{
+"path": "wayback/features_staking_20260610150707.bin",
+"bytes": 195436,
+"sha256": "6318d148e7f0782f73c80e3734e98fc4e9775bf0fe5d4da739459509c71e376e"
+},
+{
+"path": "wayback/features_staking_20260717163007.bin",
+"bytes": 185306,
+"sha256": "b5599e8ffa1af9879dce3df6d5e389980137941fdc11af9190ed2f26608bab08"
+},
+{
+"path": "wayback/features_staking_20260804061542.bin",
+"bytes": 145829,
+"sha256": "8ac76efeedca34e61d4c039daf2e54b462990eb4658113f1269ad350d218b377"
+},
+{
+"path": "wayback/features_staking_20260909001934.bin",
+"bytes": 192302,
+"sha256": "bf09acc1325c09031121ef514933171f8056798a1589a8e3c94fda106fd88684"
+}
+]
+}

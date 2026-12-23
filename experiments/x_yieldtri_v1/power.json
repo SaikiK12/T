@@ -1,0 +1,122 @@
+{
+ "label": "power before the freeze: dispersion only, no mean computed for output",
+ "hurdle_bp": 0.6789408522704582,
+ "T1_book_hl_fixed_1x": {
+  "se": 0.544,
+  "n": 1192,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 1.5241
+ },
+ "T1_book_decay_2025_01": {
+  "se": 0.3635,
+  "n": 633,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-29",
+  "mde80_bp_day": 1.0184
+ },
+ "T1_ETH": {
+  "se": 0.4386,
+  "n": 1198,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 1.2288
+ },
+ "T2_ETH_stake_leg": {
+  "se": 0.0732,
+  "n": 1198,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 0.2051
+ },
+ "T1_SOL": {
+  "se": 0.6845,
+  "n": 1192,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 1.9177
+ },
+ "T2_SOL_stake_leg": {
+  "se": 0.18,
+  "n": 1192,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 0.5043
+ },
+ "T3_ETH_dyn_minus_hl": {
+  "se": 0.2208,
+  "n": 1198,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 0.6186
+ },
+ "T3_SOL_dyn_minus_hl": {
+  "se": 0.2207,
+  "n": 1192,
+  "clusters": 40,
+  "first": "2023-06-20",
+  "last": "2026-09-29",
+  "mde80_bp_day": 0.6183
+ },
+ "T4_S2_lighter_weeth": {
+  "se": 0.4283,
+  "n": 620,
+  "clusters": 21,
+  "first": "2025-01-18",
+  "last": "2026-09-29",
+  "mde80_bp_day": 1.1999
+ },
+ "second_source_prices_vs_binance_spot_open": {
+  "ETH": {
+   "days": 2096,
+   "median_abs_bp": 7.38,
+   "p95_abs_bp": 49.36,
+   "max_abs_bp": 418.5
+  },
+  "SOL": {
+   "days": 2097,
+   "median_abs_bp": 9.9,
+   "p95_abs_bp": 62.31,
+   "max_abs_bp": 708.4
+  }
+ },
+ "gas_usd_per_tx_median": {
+  "arbitrum": 0.05778813724737395,
+  "ethereum": 1.2465664685138456,
+  "solana": 0.01
+ },
+ "sample_days": {
+  "ETH": {
+   "first": "2023-06-20",
+   "last": "2026-09-29",
+   "days": 1198
+  },
+  "SOL": {
+   "first": "2023-06-20",
+   "last": "2026-09-29",
+   "days": 1192
+  }
+ },
+ "venue_days_owner": {
+  "ETH": {
+   "hyperliquid": 1210,
+   "kraken": 286,
+   "lighter": 620,
+   "dydx": 1068
+  },
+  "SOL": {
+   "hyperliquid": 1210,
+   "kraken": 286,
+   "lighter": 620,
+   "dydx": 1068
+  }
+ },
+ "seconds": 10.5
+}
