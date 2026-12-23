@@ -20,8 +20,14 @@ and the listing and contract-spec endpoints of the denylisted venues. Fees: lab/
 (experiments/xfund_kaster_v1/PREREG.md:105). Book walks: data/allvenue_books (2026-12-21) or a fresh $1,000 walk.
 At most 2 requests a second per host, 20 s timeouts, responses cached under .cache/radar/<day>/ so a rerun resumes.
 
+A third command, `announce` (scripts/radar_announce.py), reads the venues' funding, fee and margin announcements and
+hashes their docs pages, links each funding-design change to lab/funding_math.py, predicts the design-gap change from
+the formula, and writes research/discovery/radar/{announce_state.json, announce.json, alarms.json} and its section at
+the end of the day's report.
+
 usage: python scripts/radar.py scan [--budget 1200] [--max-coins 0] [--cache DIR]
        python scripts/radar.py report
+       python scripts/radar.py announce [--venues kraken,orderly] [--days 60] [--budget 600]
 """
 from __future__ import annotations
 
@@ -1789,8 +1795,10 @@ def main():
     h.add_argument("--since", default="2026-06-01")
     h.add_argument("--read-days", type=int, default=90)
     h.add_argument("--walk-bp", type=float, default=None, help="round-trip walk of both legs, bp (default 21/leg-side)")
+    import radar_announce  # noqa: E402  (scripts/radar_announce.py: announcements, docs hashes, alarms.json)
+    radar_announce.add_parser(sub)
     a = ap.parse_args()
-    {"scan": cmd_scan, "report": cmd_report, "history": cmd_history}[a.cmd](a)
+    {"scan": cmd_scan, "report": cmd_report, "history": cmd_history, "announce": radar_announce.cmd_announce}[a.cmd](a)
 
 
 if __name__ == "__main__":

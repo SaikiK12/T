@@ -1,0 +1,20 @@
+{
+ "sources": {
+  "osap": "https://huggingface.co/datasets/OpenSourceAP/CrossSection/resolve/Data-Release-2026.10/ (Open Source Asset Pricing, Andrew Chen and Tom Zimmermann, release 2026.10)",
+  "french": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/ (Kenneth French's data library, <name>_CSV.zip, downloaded 2026-12-22)"
+ },
+ "sha256": {
+  "osap/PredictorAltPorts_LiqScreen_ME_gt_NYSE20pct.parquet": "fcd2ae4053d7262868f5531be051ab6039161f7422091651116cf4a6990f3734",
+  "osap/PredictorAltPorts_LiqScreen_VWforce.parquet": "e64df0fc189f1a4f4ce3ba39fdbba2ee83dfce871c6bf60f5660cbc9222158db",
+  "osap/PredictorLSretWide.parquet": "fc01df25d4383153cb3ae9e0dd730cc34b6d15a5207abeff09f34beda45bca58",
+  "osap/SignalDoc.csv": "0ceb11020c2138c2477b732948beaac2e67ccaad8428753e3a79af2bb5ea0178",
+  "french/Europe_5_Factors.csv": "133d257233d1fef47532c9be1990a260935f086b85740a1cdc9c40bd0277693e",
+  "french/Europe_MOM_Factor.csv": "b75b3d84716f53f9c258eb793a0ba7e07e6462c961ec2ec55f9b822c82dc8b5e",
+  "french/Japan_5_Factors.csv": "d30dcf67779cda5b4ceb0c6cff2acd44c924e1f2da2149823f7687a9214b9164",
+  "french/Japan_MOM_Factor.csv": "b1d3530bc3d9a2cce9da0900368c53de8509728ce01f79de8bde879ca397ca50",
+  "french/Asia_Pacific_ex_Japan_5_Factors.csv": "9656c212f85b4478811d580539f71ec316cfd51eeeef39fa21afa912a639dbdd",
+  "french/Asia_Pacific_ex_Japan_MOM_Factor.csv": "7ed4fa1669358aa117e20555b578397cb544a79b512bb0c0c0d0ca2eca32da9c",
+  "french/Emerging_5_Factors.csv": "b3bf465931690631fe7d20066164846a86f07d290d301f577f1039e6283565db",
+  "french/Emerging_MOM_Factor.csv": "4e57c855a36e142f4658b97d4736688aa894f25cc3ef5f6222688731bb6a8fae"
+ }
+}

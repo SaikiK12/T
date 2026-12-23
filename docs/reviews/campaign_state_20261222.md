@@ -139,6 +139,35 @@ Honest sum for 2k€ (80% carry, 20% LLP), in bp/day of the stake:
 That is **about 2.3 bp/day, about 8% a year, about 170 € a year against about 80 € for cash**. The range is wide
 (carry 0.4–2.0 bp/day), and there are tail risks: a vault drain, a liquidation, a venue failure.
 
+## 1d. Wave 5 (2026-12-22/23): dynamic methods, literature atlases, causal and survival studies
+
+**The owner's thesis, tested.** The thesis was that no static strategy works and the strategy must be dynamic. On this
+lab's edges, the evidence splits it in two:
+- **Pattern rules do decay.** DYN1 (the other session): relearned signal slopes beat slopes learned once, on price.
+- **On the carry, adaptive trading rules lose to the static rule after costs.**
+  - R630 (DYNSCREEN), at 2x costs against R275: Bayesian change-point exit −0.97 bp/day (t −6.3); adaptive conformal
+    hold −0.73 (t −5.4); nonstationary Thompson selection −0.88 (t −4.0); 60-day slow selection +0.15 (t 1.2, not
+    significant).
+  - The reason is measured: money is lost at ENTRY, paying round trips on 3-day spikes, not by holding too long
+    (EDGESURVIVAL, 279,592 episodes: median life 5–7 days, the hazard falls with age, and a hazard exit never fires).
+- **Design edges are static by construction.**
+  - A venue's formula sets them. They take full effect at the first settlement and do not fade for 10–13 weeks; only
+    the next rule change ends them (DESIGNCAUSAL; formula slopes 1.04 and 0.74).
+  - Venues announce changes 5–11 days ahead.
+  - After a crash, arbitrage capital comes back within 1–2 days, so there is no slow post-stress premium (R861, NULL).
+- **So the dynamic part belongs at the meta level, not in the trading rule:**
+  - a generator: the radar, plus the announcement monitor, with invalidation alarms (ANNOUNCE);
+  - a Bayesian allocator with pre-committed decisions and an anytime stop;
+  - each edge's rule stays simple and cheap to trade.
+
+  This is the adaptive meta-strategy of `dynamic_strategy_20261222.md` §4, with its brick 4 in place.
+- **Literature:**
+  - [method_atlas_math_20261222.md](method_atlas_math_20261222.md): 25 sources, 6 schools, M1200–M1208;
+  - [method_atlas_econ_20261222.md](method_atlas_econ_20261222.md): 29 sources, 7 schools, M1230–M1240.
+  - Their consensus: a premium exists because someone must trade and arbitrage capital is limited; it compresses
+    where arbitrage is cheap.
+  - The hours where Hyperliquid's leg pays below its floor rose from 17% (2024) to 41% (2025) and 47% (2026).
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |

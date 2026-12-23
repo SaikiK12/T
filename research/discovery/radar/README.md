@@ -15,6 +15,7 @@ default branch. Until then, run it by hand:
 python scripts/radar.py scan      # about 6 min cold, 30 s from the same day's cache (.cache/radar/<day>/)
 python scripts/radar.py report    # writes <YYYY-MM-DD>.md from scan.json (--name for another stem)
 python scripts/radar.py history --long orderly --short extended   # served history of one venue pair, basket + power
+python scripts/radar.py announce  # about 2 min: announcements, docs hashes, alarms.json; appends to <YYYY-MM-DD>.md
 ```
 
 ## What it scans
@@ -88,10 +89,84 @@ venue enters the scan by itself. When a new lane freezes, add its rows to denyli
   abruptly, with price risk on two venues. The first run is a baseline, so the 'new since last state' flags start
   with the second run.
 
+## Announcements and alarms (`announce`, ANNOUNCE unit, 2026-12-23)
+Why: a funding-design change does what the venue's formula says, at the first settlement, and the gap then persists
+until the next rule change; venues announced their changes 5 to 11 days ahead
+([design_causal](../../../docs/reviews/design_causal_20261222.md)). So the announcement is the signal: an opportunity
+(a gap known before it exists) or a kill signal (a change that ends an edge we hold). Code:
+[scripts/radar_announce.py](../../../scripts/radar_announce.py), tests
+[tests/test_radar_announce.py](../../../tests/test_radar_announce.py). The weekly job runs it after `report`.
+
+**Sources** (`SOURCES` in the script; at most 1 request a second per host, 20 s timeouts, each venue fails soft):
+- feeds: Kraken blog RSS and status page (scheduled maintenances, incidents); Binance CMS article lists (catalogs 48,
+  49, 161, 157, 51); OKX `/api/v5/support/announcements`; Bybit `/v5/announcements/index` (HTTP 403 from the lab's
+  host; GitHub runners may pass); Bitget `/api/v2/public/annoucements` (latest and product updates); KuCoin
+  `/api/v3/announcements` (futures); Lighter `/api/v1/announcement`; dYdX governance proposals
+  (`/cosmos/gov/v1/proposals` on publicnode; effective date = end of voting);
+- docs pages, text-hashed: Kraken support derivatives pages (contract specs incl. EEA, fees, margin schedule,
+  collateral, margining; the hash covers each page's ld+json headline, update date and summary), Hyperliquid gitbook
+  `.md` (funding, fees, margin tiers, portfolio margin, margining), OKX and Bitget funding pages, MEXC announcements
+  and funding pages, Gate announcements and funding pages (HTTP 403 here), Lighter, Extended, Pacifica, Orderly,
+  Paradex, Aevo and dYdX docs (funding, fees, margin, changelogs);
+- contract specs (process facts): Orderly `/v1/public/info` (cap_ir, floor_ir, interest, interval: R620's kill rule)
+  and Kraken's PF_ instruments (the funding field names: an interest field would show).
+
+**Classifier.** Four categories: funding formula (interest rate, premium index, clamp, cap_ir, cap/floor, interval,
+impact notional, dYdX `MsgUpdatePerpetualParams`), fees and rebates, margin tiers and collateral, listings and
+delistings of contracts. The title decides; the body only when the title names none (a listing notice's spec table
+mentions funding and margin). Spot-only titles (spot, P2P, Earn...) get no category. It extracts the effective date (a
+cued date in the body, else the title's date), the notice period (publication to effect, same day = 0) and the
+contracts. A funding item names its `lab/funding_math.py` function and parameter (`FM_LINK`) and the values it states
+(interval from/to, interest, clamp, cap).
+
+**Predictions** come from the formulas, never from reserved data: `venue_daily()` runs the venue's
+`lab/funding_math.py` function with the announced parameters, and `predict()` returns, for each pair with a leg on the
+venue (CARRY_KHL, ORDERLY_CLAMP and one pair per mechanism class), the gap before, after and the change, at a zero
+premium (structural part, the design-gap measure) and at -0.02%/8h (the clamp-gap measure, R620 PREREG.md:44), with
+the realised range 0.74-1.04 x the change (design_causal's coin-level slopes). Two known answers: Kraken adding
+0.01%/8h takes CARRY_KHL's structural part from 3.0 to 0 bp/day; Orderly's cap_ir at 0.05% takes R620's gap at
+-0.02%/8h from 6.0 to 0.
+
+**State and report.** [announce_state.json](announce_state.json) keeps the seen ids per feed and the page and spec
+hashes, so a run reports only what is new; the first run is the baseline (the last 60 days). [announce.json](announce.json)
+holds the run's classified items. The section (at most 80 lines, French summary first) is appended to the day's
+`<YYYY-MM-DD>.md`, or starts that file.
+
+### How to read alarms.json
+[alarms.json](alarms.json) (`schema: radar-alarms/1`) has one entry per population strategy
+([population.csv](../../allocator/population.csv)): `legs` (venue, side), `mechanism`, `gap_now_bp_day` (the formula
+gap at `premium_8h`, per unit notional of one leg), `level`, `reasons`, `touching` (each new item or changed page on a
+leg, with its `funding_math` link and `predicted` row) and `kill_rule` (R620: listed basket coins, cap_ir counts,
+widened coins, `met`). Levels:
+- **KILL**: a frozen kill rule is met (R620: cap_ir >= 0.025% on most listed basket coins). Stop the book; the lane's
+  own read records KILLED.
+- **ALARM**: an announcement's stated parameters make the formula gap fall by half or more (`predicted.closes`), a
+  leg's docs page no longer states its design (`ASSERTS`: Hyperliquid 0.01%/8h interest, +-0.05% clamp, 0.5%/h cap;
+  Extended 0.01%/8h; Orderly's clamp(I - P, cap_ir, floor_ir)), or Kraken's instruments gain an interest field. Read
+  the item; the effective date says how many days are left to exit.
+- **REVIEW**: a new funding, fee or margin item, a listing of a universe coin or a changed docs page touches a leg,
+  without a stated value the formula can use. The owner reads it.
+- **OK**: nothing new on the legs.
+
+**Proposed allocator hook (not applied).** `lab/allocator.py` could read the file before `allocate()`:
+
+```python
+def radar_caps(path="research/discovery/radar/alarms.json", max_age_days=10, now=None):
+    """{book id: weight cap} from the radar: KILL and ALARM -> 0 until the owner re-reads; REVIEW and OK -> no cap.
+    A missing, unparsable or stale file (older than max_age_days) returns {} and changes nothing."""
+    ...  # json.load; check schema == "radar-alarms/1" and generated_utc; {e["id"]: 0.0 for e in strategies if level in (KILL, ALARM)}
+```
+
+`scripts/allocate.py run` would then pass `venue_caps={**venue_caps, **radar_caps()}` and apply the same cap to the
+rows attached to a capped book (`attach_to` in population.csv: the margin yields of CARRY_KHL). For an ALARM with a
+`predicted` row, the posterior mean could also move by the formula change times the slope range before the gap closes
+on the effective date. Not applied: a change in how the allocator weighs books is the owner's call.
+
 ## Runs
 - [2026-12-22.md](2026-12-22.md): first run (RADAR unit).
 - [2026-12-22b.md](2026-12-22b.md): the six new perp DEXs, their due diligence, and the Orderly clamp-gap proposal
   ([history_orderly_extended.json](history_orderly_extended.json)).
+- [2026-12-23.md](2026-12-23.md): first `announce` run, the baseline (ANNOUNCE unit).
 
 ## Limits (not checked)
 - Venue access from France is the lab's note (`lab/allvenue.py`, venues.csv), not legal advice.
@@ -99,3 +174,9 @@ venue enters the scan by itself. When a new lane freezes, add its rows to denyli
   scan labels a mechanism.
 - Probe URLs for new venues are best guesses at public endpoints. A failed probe does not prove that no API exists.
 - Venues that refuse GitHub's US runners show under `errors` in the report.
+- `announce`: venues without an announcement feed (Hyperliquid, Extended, Pacifica, Orderly, Paradex, Aevo, Gate,
+  MEXC) are watched by page hashes only, so the baseline cannot list their past changes. Kraken's support pages are
+  hashed on their ld+json summary and update date, not the full text. Bodies are fetched for at most 10 classified
+  items per venue and run. The parameter reader knows interval, interest, clamp/cap_ir and cap phrases only; other
+  changes are linked to their function and left for the owner to read. Bybit and Gate answer HTTP 403 from the lab's
+  host.
