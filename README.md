@@ -54,6 +54,7 @@ states. This page does not copy changing returns, observation counts or process-
 
 ```
 .claude/                               4  Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)
+.essaim/                               3  settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
 .github/                              44  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
