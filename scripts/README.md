@@ -572,7 +572,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (251)
+## Tools and everything else (252)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -751,6 +751,7 @@ line is the first line of the script's own docstring.
 - [`quant_runtime_v4.py`](quant_runtime_v4.py): R429 selected paper runtime with the same native 400-day DTB3 view and inherited limits.
 - [`radar.py`](radar.py): Radar: a weekly monitor for the next funding design gap (RADAR unit, 2026-12-22).
 - [`radar_announce.py`](radar_announce.py): Announcement radar: venues' funding, fee and margin announcements and docs pages (ANNOUNCE unit, 2026-12-22).
+- [`radar_machinery.py`](radar_machinery.py): Weekly discovery machine (RADAR2, wave 11, 2026-12-23): machinery changes, redeemable discounts, dYdX wind-downs.
 - [`read_combined_gap3_fast.py`](read_combined_gap3_fast.py): Combined fast read of the three floorless venues' design-gap forward lanes (R527), as experiments/gap_combo3_fast/PREREG.md decides: R509 (Kraken + Hyperliquid), R520 (Deribit + Hyperliquid) and ...
 - [`read_combined_gap_fast.py`](read_combined_gap_fast.py): Combined fast read of two independent design-gap forward lanes (R523), as experiments/gap_combo_fast/PREREG.md decides: R509 (Kraken + Hyperliquid) and R520 (Deribit + Hyperliquid), equal weight ...
 - [`read_gap3_fast_30d.py`](read_gap3_fast_30d.py): R527's 30-day look, as the December mapping decides (`docs/archive/december_decision_20261125.md`, addendum 2026-11-26b: "R527 at 20 days (10.9%): blocked; at 30 days its own row decides"; ...
