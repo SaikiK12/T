@@ -555,7 +555,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (216)
+## Tools and everything else (218)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -602,6 +602,8 @@ line is the first line of the script's own docstring.
 - [`data_provenance.py`](data_provenance.py): Provenance record for a downloaded data folder (docs/archive/DATA_PROVENANCE_AUDIT.md): every file's size and sha256, a combined digest, file counts per subfolder, and for hourly parquet folders ...
 - [`december_reads_backup.py`](december_reads_backup.py): Backup runner of the December forward reads (audit plan P0-6), so that a read happens on time even if the session that holds the scheduled check-ins is gone.
 - [`decide_reserved_batch2.py`](decide_reserved_batch2.py): R391 reserved batch 2: the decision on qx spread's tables (experiments/reserved_batch2/PREREG.md).
+- [`deepbid_fetch.py`](deepbid_fetch.py): Data fetch for x_deepbid_v1 (R880): Kraken Futures public 1h trade candles, executions tape on fill windows, Binance USD-M aggTrades on hedge days, and live venue-rule pages (URL, UTC time, sha256).
+- [`deepbid_run.py`](deepbid_run.py): Runner for x_deepbid_v1 (R880): crash-window rule, 1h-tier deep-bid ladder on Kraken PF_ coins, daily book, tape-tier plan and tape-tier/hedge analysis.
 - [`deepened_edges_lab.py`](deepened_edges_lab.py): Deepened Edges Empirical Proof Lab: - 4-Venue EEA (Hyperliquid, Kraken Futures EEA, Lighter 0%-fee, dYdX v4) x 12-Coin Carry - R526 Mandatory 4-Venue Funding Unit, Sign & Price-Alignment Audit - ...
 - [`delist_events.py`](delist_events.py): Legs for the delisting-notice short (E03, docs/archive/OLD_SESSION_EDGES.md S2) from the Binance delisting catalog (data/recorders/notices/binance_delisting.csv, scripts/record_notices.py) and the ...
 - [`demo_formula_discovery.py`](demo_formula_discovery.py): Invented-world formula discovery and chart information-loss demonstration.

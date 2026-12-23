@@ -62,14 +62,14 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                759  reading guides, rules, method dossiers, reviews and provenance
+docs/                                761  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        115  one provenance record per data folder
-  reviews/                           477  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        116  one provenance record per data folder
+  reviews/                           478  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4549  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4566  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 146  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -80,9 +80,9 @@ research/                            491  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             744  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             746  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               578  unittest suite, one module per script or lab module
+tests/                               579  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -455,6 +455,7 @@ Read by task, not the whole list.
   - [Dynamic rules against the static carry rule: R630 gate-0 screen of BOCPD, adaptive conformal, discounted Thompson and 60-day selection, NULL0 for all four (2026-12-23, French summary)](docs/reviews/dynscreen_20261223.md)
   - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 23 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
   - [Self-exciting cascades and leverage build-up as a dynamic 2x cap: Hawkes branching ratio of extreme 1m moves, Kraken OI/volume and liquidation share vs EVT, R870 NULL0 (2026-12-23, French summary)](docs/reviews/cascade_20261223.md)
+  - [Deep resting bids on Kraken crash days inside the 20% collar, unhedged and Binance-hedged with trade-tape fills: R880 NULL, negative skew, worst day 2025-10-10 (2026-12-23, French summary)](docs/reviews/deepbid_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
