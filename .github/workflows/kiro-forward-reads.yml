@@ -1,0 +1,189 @@
+name: Forward reads 2027 (Kiro)
+# The decisive forward reads of Kiro's wave-12 lanes, on or after their read dates, when no session may be running:
+# R877 x_shortsel_v1, R922 x_onetrade_fwd_v1, R923 x_stepdecay_v1, R924 x_eueu_v1, R926 x_position_v1 from
+# 2027-06-30T01:00Z and R878 x_euperps_v1 from 2027-07-01. scripts/kiro_forward_reads.py holds each lane's frozen
+# commands and skip markers: a lane already read is skipped (the daily cron is idempotent), and a read step starts only
+# when its inputs cover the window (a frozen read marks itself started before it loads a row, so a read on an empty
+# root would burn the lane's only read). R877, R923 and R926 read R509's forward root data/xfund_eea_fwd: restored
+# read-only from claude-carry-paper.yml's cache (this workflow never saves a cache), then extended to 2027-06-30 00:00,
+# or rebuilt from 2026-10-01 with lab.carrylane when the restore misses (scripts/kiro_forward_rebuild.py). The
+# runner has no data/allvenue_funding, so the same script rebuilds the rows 2026-08-15..09-30 R877 and R923 splice in
+# front of the root (Kraken's funding history keeps one year: run before 2027-08-14) and R924's Kraken symbol list.
+# Each lane job commits only its results/ and docs/provenance/ manifests, [skip ci]. The notify job comments on issue
+# #7 (GITHUB_TOKEN, issues: write) or, if that is refused, commits the notice into each read lane's results/.
+# Registry rows are printed by scripts/kiro_forward_registry.py for the orchestrator; nothing here edits registry/.
+# Paper only: public market data, no key, no order, no secret.
+on:
+  schedule:
+    - cron: '53 9 30 6 *'      # 2027-06-30: five reads are due from 01:00Z
+    - cron: '53 9 * 7 *'       # 2027-07-01..31: R878 from 07-01, retries; after 2027-07-31 the plan finds nothing due
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kiro-forward-reads-single-writer
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      include: ${{ steps.plan.outputs.include }}
+      lanes: ${{ steps.plan.outputs.lanes }}
+      broken: ${{ steps.plan.outputs.broken }}
+    steps:
+      - name: Checkout the default branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Which reads are due
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+        run: python3 scripts/kiro_forward_reads.py plan --event "$EVENT" --github-output
+
+  read:
+    needs: plan
+    if: needs.plan.outputs.lanes != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.include) }}
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      NUMBA_NUM_THREADS: '1'
+      BRANCH: ${{ github.event.repository.default_branch }}
+      LANE: ${{ matrix.lane }}
+    steps:
+      - name: Checkout the default branch
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 50
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version-file: .python-version
+      - name: Install locked runtime
+        run: |
+          python -m pip install uv==0.12.23
+          uv venv --python 3.12.14 .venv
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+      # Read-only: the same path list and key pattern as claude-carry-paper.yml's save (a cache's version is its path
+      # list), so the newest carry-eea-data-* entry of the default branch is restored. No save step exists here.
+      - name: Restore R509's data root (claude-carry-paper.yml's cache, read-only)
+        id: restore
+        if: matrix.root
+        continue-on-error: true
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4, resolved 2026-12-23
+        with:
+          path: data/xfund_eea_fwd
+          key: carry-eea-data-${{ github.run_id }}
+          restore-keys: carry-eea-data-
+      - name: Extend R509's root to 2027-06-30 00:00, or rebuild it with lab.carrylane
+        if: matrix.root
+        env:
+          MATCHED: ${{ steps.restore.outputs.cache-matched-key }}
+        run: |
+          echo "R509 cache: ${MATCHED:-none, restore missed: rebuilding from 2026-10-01}"
+          timeout 5400 .venv/bin/python scripts/kiro_forward_rebuild.py root
+      - name: Rebuild the warm-up archive rows 2026-08-15..09-30 (R877, R923)
+        if: matrix.warm
+        run: timeout 3600 .venv/bin/python scripts/kiro_forward_rebuild.py warm
+      - name: Write the Kraken contracts list of R924's frozen pair
+        if: matrix.contracts
+        run: .venv/bin/python scripts/kiro_forward_rebuild.py contracts
+      - name: Fetch and read the lane
+        id: read
+        env:
+          R509_CACHE_KEY: ${{ steps.restore.outputs.cache-matched-key }}
+        run: timeout 9000 .venv/bin/python scripts/kiro_forward_reads.py run --lane "$LANE"
+      - name: Commit the lane's results and data manifests
+        if: always() && steps.read.outcome != 'skipped'
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mapfile -t files < <(python3 scripts/kiro_forward_reads.py paths --lane "$LANE")
+          if [ "${#files[@]}" -eq 0 ]; then echo "nothing to commit"; exit 0; fi
+          git add -A -- "${files[@]}"
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "Forward read ${LANE}: GitHub run ${GITHUB_RUN_ID} [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin "HEAD:$BRANCH"; then
+              echo "pushed"; exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1
+
+  notify:
+    needs: [plan, read]
+    if: always() && (needs.plan.outputs.lanes != '' || needs.plan.outputs.broken != '')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+    env:
+      BRANCH: ${{ github.event.repository.default_branch }}
+      LANES: ${{ needs.plan.outputs.lanes }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Checkout the default branch (with the lane jobs' commits)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved 2026-10-23
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 20
+      - name: Write the notice
+        id: notice
+        if: env.LANES != ''
+        run: |
+          python3 scripts/kiro_forward_reads.py notice --lanes "$LANES" --out "$RUNNER_TEMP/notice.md" --run-url "$RUN_URL"
+          cat "$RUNNER_TEMP/notice.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Comment on issue 7
+        id: comment
+        if: steps.notice.outputs.read != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: gh api "repos/$REPO/issues/7/comments" -F body=@"$RUNNER_TEMP/notice.md" --silent
+      - name: Commit the notice into the read lanes' results when the comment was refused
+        if: steps.notice.outputs.read != '' && steps.comment.outcome == 'failure'
+        env:
+          READ: ${{ steps.notice.outputs.read }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for rid in ${READ//,/ }; do
+            d=$(python3 scripts/kiro_forward_reads.py paths --lane "$rid" | head -n 1)
+            cp "$RUNNER_TEMP/notice.md" "$d/forward_read_notice.md"
+            git add "$d/forward_read_notice.md"
+          done
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "Forward reads notice: GitHub run ${GITHUB_RUN_ID} (issue comment refused) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin "HEAD:$BRANCH"; then
+              echo "pushed"; exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1
+      - name: Fail the run when a lane failed or a lane is broken
+        if: needs.read.result == 'failure' || needs.plan.outputs.broken != ''
+        env:
+          BROKEN: ${{ needs.plan.outputs.broken }}
+          READ_RESULT: ${{ needs.read.result }}
+        run: |
+          echo "lane jobs: $READ_RESULT; broken lanes (start marker without output): ${BROKEN:-none}"
+          exit 1
