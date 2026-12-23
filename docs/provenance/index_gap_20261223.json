@@ -1,0 +1,41 @@
+{
+ "folder": "data/index_gap_20261223",
+ "source": "https://futures.kraken.com/api/charts/v1/{spot,mark}/<PF_symbol>/1h (spot = Kraken's real-time index, mark = mark price; volume 0), 2025-12-17T00:00Z..2026-09-30T23:00Z candle starts, 111 PF_ contracts of experiments/xfund_eea_v1/symbols.csv, 2000-candle pages, 0.55 s between requests; every request's 'to' is the 2026-09-30 23:00 candle start and any candle at or after 2026-10-01 is refused (Kraken reserved from 2026-10-01 by R569). docs/: Kraken index-constituents pages (live https://support.kraken.com/articles/index-constituents-eea fetched 2026-12-23T11:05:50Z; Wayback id_ snapshots 20260718113951 of the same URL and 20251008122434 of https://support.kraken.com/articles/9551424898964-index-constituents-derivatives, fetched 2026-12-23T11:16Z; Kraken MTF 'Indices Update for Certain Contracts' https://support.mtf.kraken.com/hc/en-us/articles/33784478815389), static docs read live",
+ "script": "scripts/indexgap_fetch.py",
+ "recorded_utc": "2026-12-23T11:35:00Z",
+ "requests": 890,
+ "requests_sha256_in": "fetch_log.jsonl (url, utc, n, sha256 of each response body)",
+ "files": 230,
+ "bytes": 203036321,
+ "combined_sha256": "ad85a2f3adc957b614ac0f8dc5056ee75be2d064b46594efb6e3742bd2dd5ab2",
+ "subfolders": {
+  "docs": {
+   "files": 7,
+   "bytes": 4585607
+  },
+  ".": {
+   "files": 1,
+   "bytes": 242488
+  },
+  "kraken_mark_1h": {
+   "files": 111,
+   "bytes": 107505054
+  },
+  "kraken_spot_1h": {
+   "files": 111,
+   "bytes": 90703172
+  }
+ },
+ "docs_sha256": {
+  "docs/cdx.json": "e084d527921708642a79724e9f0210da659bbc0905c6ce9a3a1f416e4628091c",
+  "docs/cdx_tmp.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "docs/eea_live.html": "00aa319aa80b19f11863d6735da905142e85884a967932740b34baab8ae9a7fc",
+  "docs/mtf_indices_update.html": "407fc3e683cbe50b413f4b807dd18b55e29a07b6ce5ea14773a23b9c810d3bcc",
+  "docs/wb_20250711044859.html": "66a1104aa29bac6dfd08b0129caf08f9122443047ef0087a20417a749906607a",
+  "docs/wb_20251008122434.html": "d5936296ec18b51456c409e6b176e28cc377cef6c6564a3035995f26ae92cae2",
+  "docs/wb_20260718113951.html": "41aa732fd6d44449ef84ff3f631baed81870fdd21f825e05f8cc8450686070cc"
+ },
+ "rows_at_or_after_2026_10_01": 0,
+ "pool_link": "/projects/sandbox/data-pool/index_gap_20261223",
+ "note": "The 2025-10-08 Wayback page renders differently and parses to 0 rows (used only for the change count); the 2025-07-11 Wayback snapshot of the EEA page has no table (client-side render)."
+}

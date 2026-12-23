@@ -1,0 +1,35 @@
+{
+ "computed_before_freeze": true,
+ "what": "Kraken-only (mark, index) and Kraken-funding-only statistics; no reference price G is read",
+ "coins_total": 111,
+ "coins_ok": 106,
+ "min_snap": 150,
+ "sd_coin_mean_premium_snap_bp": 5.402780525224533,
+ "mean_coin_premium_snap_bp": -3.849543368313849,
+ "mean_coin_premium_hour_bp": -3.160483687681803,
+ "median_se_coin_mean_snap_bp": 0.6884543991729812,
+ "noise_share_of_var_snap": 0.08135685722435697,
+ "corr_snap_vs_hour_coin_means": 0.9540600770105256,
+ "second_source_funding_vs_3x_hour_premium": {
+  "slope": -0.07703257544542795,
+  "corr": -0.12004731725209027,
+  "mean_fund_bp_day": -0.266757623978443,
+  "mean_3p_hour_bp_day": -9.481451063045409
+ },
+ "discount_coin_months": 628,
+ "mde_var_share": {
+  "k0.5": {
+   "se": 0.04902903378454601,
+   "mde80_two_sided_5pct": 0.13728129459672883
+  },
+  "k1": {
+   "se": 0.09805806756909202,
+   "mde80_two_sided_5pct": 0.27456258919345766
+  },
+  "k2": {
+   "se": 0.19611613513818404,
+   "mde80_two_sided_5pct": 0.5491251783869153
+  }
+ },
+ "note": "var_share = Cov(pbar, cbar)/Var(pbar) is the OLS slope of cbar on pbar; with cbar = S pbar + e and sd(e) = k sd(pbar), SE(S) ~ k / sqrt(N - 2). k is unknown before G is read; k = 1 is the planning case."
+}

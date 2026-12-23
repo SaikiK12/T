@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L139 · 2026-12-23 · The first rule that won on unopened data was the one I believed least, and a payout I called rent was not one
+- **What happened.** R580 ([findings](../experiments/world_rules_v1/FINDINGS.md)) read the two rules R576 had left open on 121 published strategies in six regions outside America. Believing the strongest original record wins (+0.15 of yearly Sharpe, error 0.03), so does a confirmation in other markets (+0.13, error 0.04); the optimiser loses.
+  The same day I sized a property-fund case (SCPI1) and a critic found that my "rent, 19.88 € a year" was a one-off share of capital gains: the fund pays no rent. "Nothing happens" went from −1% to −9%.
+- **What surprised me.** I had written 0.30 and 0.12 for the two wins, while the protocol itself quoted the field's own slopes at t 3.5 to 5.3. I had taken the pass rate of new strategies (14%) for a question about the order of old ones.
+- **What the design got right.** The error of R576 counted months only. This one also counts the strategies the rule will be used on, was tried on made-up worlds of the real shape before the freeze, and the order of the two reads was written down first. The critic's own program gave the same gains to the third decimal.
+- **What I will do differently.** (1) A forecast's prior comes from the family of the *question*: for the order of known things, the published slope and its error; the pass rate only for a new strategy. (2) An error covers the units the rule will be applied to, not only other months. (3) A yearly income in a scenario is copied from the seller's own label
+  ("exceptional", "not guaranteed", "none in 2023") before it is multiplied by years. (4) No figure goes into a progress line before a critic has read it: I had told the owner "8 to 13% of rent a year" (8 to 14%, and none at all for the very fund we look at).
+- **What it changes.** Nothing in CLAUDE.md yet; (3) is close to L138's "read the seller's page to the end": a third time makes it a rule.
+
 ## L138 · 2026-12-23 · Twelve tables I had chosen looked like a record; the whole series was zero, and so was my explanation of it
 - **What happened.** The owner asked for the best measured rule for each decision, and for other payers as good as the carry. In one night: forty-four published rules on six decisions (R576), eight rules on four stock markets (R577), a world fund in euros (EURO1), people who sell forecasts (SKILL1), prize
   contests for robots (CONTEST1) and "arrive early" on Numerai's free models (R579, [findings](../experiments/newest_free_model_v1/FINDINGS.md)). No rule that moves was proven to beat the one that does not, on data it had not seen; what pays is a premium held, a fixed sum per person, or a skill.
