@@ -789,8 +789,15 @@ def report_v2(js, today):
          f"P(battre l'échelle) {100 * a10['p_beat_ladder']:.0f} %.",
          f"- **Si tous les contrôles passent (10 000 €, seul CARRY_KHL autorisé) :** "
          f"{fmt_w2(b10['weights'], b10['leverage'])} ; {b10['over_ladder_eur_yr']:+.0f} €/an sur l'échelle.",
-         f"- Les virements entre comptes coûtent par défaut {h['transfers'].get('usd_per_week', 'table')} $ par semaine "
-         "(frais de retrait publics) : à 2 000 € c'est l'essentiel du gain. Le tableau de REBALANCE remplacera ce défaut.",
+         (f"- Les virements entre comptes coûtent par défaut {h['transfers']['usd_per_week']} $ par semaine "
+          "(frais de retrait publics) : à 2 000 € c'est l'essentiel du gain. Le tableau de REBALANCE remplacera ce défaut."
+          if "usd_per_week" in h["transfers"] else
+          "- Les virements entre comptes suivent le tableau de REBALANCE (`research/allocator/transfer_costs.json`, "
+          "règle de bande vérifiée chaque jour) ; à 2 000 € ils coûtent "
+          + ", ".join(f"{r['bp_day']:.2f} pb/jour à {r['leverage']:g}x"
+                      for r in sorted(h["transfers"].get("rows", []), key=lambda r: r["leverage"])
+                      if r.get("stake_eur") == 2000)
+          + "."),
          "", "## Owner table (EUR after the 31.4%% PFU; paper; S %d, seed %d)" % (js["S"], js["seed"]),
          "(a) today's owner checks, ungated paper; (b) all owner checks pass, gated (only go_real passes may hold).",
          "| Stake | Case | Weights | €/yr after tax | Ladder alone | Over ladder | 1-in-20 loss | P(beat ladder) | Half Kelly over ladder |",

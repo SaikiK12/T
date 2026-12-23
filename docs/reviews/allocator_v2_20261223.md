@@ -9,6 +9,11 @@
   Gain attendu au-dessus de l'échelle Livret A/LDDS, après impôt : **0 € à 2 000 €, +123 €/an à 10 000 €, +423 €/an
   à 25 000 €, +879 €/an à 50 000 €.** Une année sur 20, la perte dépasse environ 3 % de la mise (345 € à 10 000 €,
   1 561 € à 50 000 €). Probabilité de faire mieux que l'échelle sur un an : 73 % à 77 %.
+- **Mise à jour du 2026-12-23, après REBALANCE** (`research/allocator/2026-12-23.md`, même graine) : avec la règle de
+  bande de REBALANCE au lieu de 2 $ par semaine, les virements coûtent 0,03 à 0,11 pb/jour à 2 000 €. Le gain
+  au-dessus de l'échelle devient **+36 €/an à 2 000 €, +201 €/an à 10 000 €, +502 €/an à 25 000 €, +956 €/an à
+  50 000 €** (carry environ 41-42 % de la mise à 2x ; perte 1 année sur 20 environ 3 % ; P(battre l'échelle) 77-79 %).
+  Les deux paragraphes suivants décrivent le premier calcul, avec le défaut de 2 $ par semaine.
 - **À 2 000 €, mieux vaut ne rien faire.** Les virements entre Kraken et Hyperliquid coûtent environ 2 $ par semaine
   (frais de retrait publiés), soit près de 100 €/an : sur 2 000 € cela mange tout le gain. Le calcul de l'unité
   REBALANCE (virements seulement quand il le faut) pourra réduire ce coût ; il se branchera sans toucher au code.

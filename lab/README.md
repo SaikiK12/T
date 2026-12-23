@@ -119,6 +119,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`power`](power.py): Power, minimum detectable effect (MDE) and sample size for a day-clustered mean with autocorrelation.
 - [`prereg`](prereg.py): Pre-registration: the spec is hashed before any statistic runs, and every run re-checks the hash.
 - [`propfirm`](propfirm.py): Prop-firm economics: what a strategy's return stream is worth inside an evaluation and a funded account.
+- [`rebalance`](rebalance.py): Margin transfers between the two accounts of the Kraken-long / Hyperliquid-short carry (CARRY_KHL): cash management with a fixed plus proportional cost per transfer and a latency (REBALANCE, ...
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
 - [`registry`](registry.py): Append-only register of research rounds (the machine-readable ROADMAP).
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
