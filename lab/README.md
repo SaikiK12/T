@@ -17,6 +17,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`artifact_io`](artifact_io.py): Content-bound local table cache and verified immutable Parquet export.
 - [`aster`](aster.py): Aster (asterdex.com) public clients for forward carry lanes: USDT perpetuals, Binance-style API.
 - [`atlas`](atlas.py): Edge atlas: what each feature bin says about future returns BEFORE fees, at several horizons, split by a grouping (market session, liquidity tier, BTC regime), with a placebo to say how much of it ...
+- [`attention`](attention.py): Investor attention from Wikipedia pageviews (lane x_attention_v1, R863; method M937).
 - [`auction`](auction.py): Auction-market levels from bars: anchored VWAP with standard-deviation bands, volume and TPO profiles, the point of control and value area, high- and low-volume nodes, and the initial balance ...
 - [`bitfinex`](bitfinex.py): Bitfinex public clients for forward carry lanes: USDt-margined perpetuals (`t<BASE>F0:USTF0`), no key.
 - [`c_bybit_ob`](c_bybit_ob.py): Bybit order-book archive (quote-saver.bycsi.com ob500 / ob200 `.data.zip`) to top of book.

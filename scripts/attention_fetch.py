@@ -139,6 +139,16 @@ def views():
     print(f"views_daily.csv.gz: {len(rows)} rows from {len(pairs)} titles ({done} new requests)")
 
 
+def second_source():
+    f = OUT / "check" / "second_source_20240304.csv"
+    if not f.exists():
+        return None
+    rows = [ln.split(",") for ln in f.read_text().splitlines()[1:] if ln]
+    return {"source": "dumps.wikimedia.org/other/pageview_complete/2024/2024-03/pageviews-20240304-user.bz2",
+            "day": "2024-03-04", "titles": len(rows), "exact_matches": sum(r[-1] == "0" for r in rows),
+            "detail": "check/second_source_20240304.csv, check/README.txt"}
+
+
 def manifest():
     files = sorted(p for p in OUT.rglob("*") if p.is_file())
     recs = [{"path": str(p.relative_to(OUT)), "bytes": p.stat().st_size,
@@ -157,8 +167,10 @@ def manifest():
         "data_rule": "pageviews are not a venue series; every request ends 2026-09-30 (< 2026-10-01)",
         "titles_fetched_utc": spec["fetched_utc"], "http_status_counts": statuses,
         "coins_missing_article": [c for c, v in spec["coins"].items() if v.get("missing")],
-        "revisions": "Wikimedia does not revise published daily pageview counts (no vintage problem, unlike Google "
-                     "Trends, which re-scales each download: M092)",
+        "revisions": "stated as not revised (campaign brief; not verified beyond one day): the 2024-03-04 counts served "
+                     "by the API in 2026-12 equal the daily dump on 13/13 articles. Google Trends re-scales every "
+                     "download (M092), these counts are absolute",
+        "second_source": second_source(),
         "files": len(recs), "bytes": sum(r["bytes"] for r in recs), "combined_sha256": comb, "file_hashes": recs,
     }, indent=1) + "\n")
     print(f"provenance: {len(recs)} files, combined {comb[:12]}")
