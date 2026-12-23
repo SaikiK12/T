@@ -556,7 +556,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (214)
+## Tools and everything else (221)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -570,10 +570,13 @@ line is the first line of the script's own docstring.
 - [`atlas_checks.py`](atlas_checks.py): Method atlas, mathematical schools (2026-12-22): independent checks of the material equations read at the source.
 - [`atlas_econ_checks.py`](atlas_econ_checks.py): Independent checks of material equations and claims from the economic / market-structure / practitioner schools (ATLAS-E unit, 2026-12-22).
 - [`atlas_replication.py`](atlas_replication.py): atlas_v1 (R185): score the frozen discovery lists on validation (same sign and |t| >= 2), as the PREREG says.
+- [`atlas_traders_checks.py`](atlas_traders_checks.py): Known-answer checks for the formulas the traders' canon atlas relies on (ATLAS-T unit, 2026-12-23).
 - [`base_rates.py`](base_rates.py): The lab's outside view: how often a registered test in each family passed, from every experiment's FINDINGS, and the prior chance that the next one passes (Ioannidis 2005, "Why most published ...
 - [`benchmark_evaluation.py`](benchmark_evaluation.py): Bounded synthetic engineering benchmark, never an edge/outcome search.
 - [`bls_calendar.py`](bls_calendar.py): Restricted BLS iCalendar reader: announced schedules, not actual releases.
 - [`boroslock_fwd_rule.py`](boroslock_fwd_rule.py): The rule of R413 boroslock_fwd: Boros funding locks on paper, priced from the live order book (pure functions only).
+- [`bubble_posthoc.py`](bubble_posthoc.py): Post hoc (after R890's frozen run, no verdict): why the frozen LPPLS filter almost never qualifies a fit, and one looser filter.
+- [`bubble_run.py`](bubble_run.py): R890-R896 x_bubble_v1: real-time LPPLS confidence indicator (lab/lppls.py) against 30-day crashes and rebounds of BTC, ETH and six alts (daily) and BTC, ETH (4-hour), vs volatility, run-up and ...
 - [`bug_impact.py`](bug_impact.py): Bug-impact re-audit (REAUDIT, 2026-12-22): do the wave-2 bugs flip past verdicts?.
 - [`c_fetch_micro.py`](c_fetch_micro.py): Track C (microstructure) bulk downloader with a provenance manifest per dataset.
 - [`c_impl_leadlag.py`](c_impl_leadlag.py): R701 c_leadlag_v1 implementation, called by the frozen entry point scripts/c_run_leadlag.py as run(CONFIG, files, out, prereg_sha=..., limit=None).
@@ -591,6 +594,7 @@ line is the first line of the script's own docstring.
 - [`carry_cleanroom.py`](carry_cleanroom.py): Clean-room funding cash for one carry pair-leg, rebuilt from raw settlements and daily prices (CARRYAUDIT, 2026-12-22).
 - [`carry_timing.py`](carry_timing.py): Timing budget of the forward carry books: how many more `late` days each can take before its frozen read is labelled "degraded timing".
 - [`carte.py`](carte.py): Generate the owner's French map of every registered experiment, grouped by family (docs/guides/CARTE.fr.md).
+- [`cascade_run.py`](cascade_run.py): R870 x_cascade_v1: Hawkes endogeneity (G1, G1c) and Kraken leverage gauges (G2, G3) against the days that bring a 2x carry leg near liquidation, beyond TAILEVT's EVT forecast, and a dynamic 2x/1x ...
 - [`catalog.py`](catalog.py): Plain-language catalogs of the repository's folders, rebuilt from what the files already say.
 - [`check.py`](check.py): One offline unittest entry point: full release gate or bounded feedback.
 - [`clock_check.py`](clock_check.py): Local clock check against three public exchange clocks, and a gradual correction (data collection support only).
@@ -601,6 +605,8 @@ line is the first line of the script's own docstring.
 - [`data_provenance.py`](data_provenance.py): Provenance record for a downloaded data folder (docs/archive/DATA_PROVENANCE_AUDIT.md): every file's size and sha256, a combined digest, file counts per subfolder, and for hourly parquet folders ...
 - [`december_reads_backup.py`](december_reads_backup.py): Backup runner of the December forward reads (audit plan P0-6), so that a read happens on time even if the session that holds the scheduled check-ins is gone.
 - [`decide_reserved_batch2.py`](decide_reserved_batch2.py): R391 reserved batch 2: the decision on qx spread's tables (experiments/reserved_batch2/PREREG.md).
+- [`deepbid_fetch.py`](deepbid_fetch.py): Data fetch for x_deepbid_v1 (R880): Kraken Futures public 1h trade candles, executions tape on fill windows, Binance USD-M aggTrades on hedge days, and live venue-rule pages (URL, UTC time, sha256).
+- [`deepbid_run.py`](deepbid_run.py): Runner for x_deepbid_v1 (R880): crash-window rule, 1h-tier deep-bid ladder on Kraken PF_ coins, daily book, tape-tier plan and tape-tier/hedge analysis.
 - [`deepened_edges_lab.py`](deepened_edges_lab.py): Deepened Edges Empirical Proof Lab: - 4-Venue EEA (Hyperliquid, Kraken Futures EEA, Lighter 0%-fee, dYdX v4) x 12-Coin Carry - R526 Mandatory 4-Venue Funding Unit, Sign & Price-Alignment Audit - ...
 - [`delist_events.py`](delist_events.py): Legs for the delisting-notice short (E03, docs/archive/OLD_SESSION_EDGES.md S2) from the Binance delisting catalog (data/recorders/notices/binance_delisting.csv, scripts/record_notices.py) and the ...
 - [`demo_formula_discovery.py`](demo_formula_discovery.py): Invented-world formula discovery and chart information-loss demonstration.
@@ -630,6 +636,7 @@ line is the first line of the script's own docstring.
 - [`funding_gap_map.py`](funding_gap_map.py): Design-gap map on the 2021-2026 funding panel (FUNDMATH, 2026-12-22).
 - [`gemini_intake.py`](gemini_intake.py): Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
+- [`hedge_demand.py`](hedge_demand.py): Does insider unlock supply predict Kraken's perp discount? R862 hd_hedgedemand_v1 (HEDGEDEMAND unit, 2026-12-23).
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
