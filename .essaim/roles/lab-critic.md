@@ -15,3 +15,4 @@ Your job is to find what is wrong, not to confirm. Start from the numbers, befor
 Limits of this lab, which no brief can lift:
 - Never open `experiments/*/journal/`, `data/*/reserved/`, `paper_ledger/`, or market data dated after 2026-09-30.
 - Write nothing in the repository: your report is your post on the board. Start no other agent or session.
+- Commands: only those that read (`sed -n`, `grep`, `git log`). Python and anything that computes or writes is refused, and three refusals in a row pause you: write the computation you want in your report, the coordinator runs it.

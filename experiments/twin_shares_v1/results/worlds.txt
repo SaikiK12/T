@@ -1,0 +1,8 @@
+half-life never, net: -0.45 bp/day, spread of the reads 0.31, error given 0.38 | PAYS 0.0%, UNDECIDED 15.5%, DOES NOT PAY 84.5%
+half-life never, before costs: +0.00 bp/day, spread of the reads 0.34, error given 0.39 | PAYS 2.0%, UNDECIDED 66.0%, DOES NOT PAY 32.0%
+half-life never, common shocks, net: -0.43 bp/day, spread of the reads 0.34, error given 0.39 | PAYS 0.5%, UNDECIDED 21.0%, DOES NOT PAY 78.5%
+half-life never, common shocks, before costs: +0.03 bp/day, spread of the reads 0.37, error given 0.40 | PAYS 3.5%, UNDECIDED 67.0%, DOES NOT PAY 29.5%
+half-life 250, net: +0.05 bp/day, spread of the reads 0.19, error given 0.27 | PAYS 0.0%, UNDECIDED 50.0%, DOES NOT PAY 50.0%
+half-life 120, net: +0.70 bp/day, spread of the reads 0.25, error given 0.33 | PAYS 70.0%, UNDECIDED 30.0%, DOES NOT PAY 0.0%
+half-life 90, net: +1.28 bp/day, spread of the reads 0.29, error given 0.36 | PAYS 100.0%, UNDECIDED 0.0%, DOES NOT PAY 0.0%
+half-life 60, net: +2.29 bp/day, spread of the reads 0.34, error given 0.41 | PAYS 100.0%, UNDECIDED 0.0%, DOES NOT PAY 0.0%

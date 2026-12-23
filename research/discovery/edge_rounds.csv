@@ -393,6 +393,7 @@ R876,x_winddown_v1,FAIL,registry NULL,forced,dex_perp,forced|dex_perp,methods M1
 R885,x_waitprice_v1,FAIL,registry NULL,time,lst,time|lst,"override: R885's verdict is T1-T4 on the price of waiting; the M1213 label (R889) described 3 season ends, no test"
 R872,x_stakealts_v1,PARTIAL,registry PARTIAL,protocol,lst,protocol|lst,"override: R872's verdict is T1 and T2, hedged staking (R884's cell); the T3 label (M1223) is descriptive"
 R895,x_shortcon_v1,FAIL,registry NULL,segment,cex_perp,segment|cex_perp,methods M1214 M1215 M1216 M1217
+R581,twin_shares_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M609
 R866,x_hometoken_v1,FAIL,registry NULL,financing forced none,cex_perp dex_perp launch,financing|cex_perp financing|dex_perp forced|launch none|dex_perp,methods M1261 M1266 M1267 M1268
 R867,x_feestake_v1,FAIL,registry NULL,incentive protocol,dex_perp lending lst,incentive|lending incentive|lst protocol|dex_perp protocol|lst,methods M1264 M1265 M1269 M1270 M1271
 R868,x_hedgemap_v1,FAIL,registry NULL,protocol,dex_perp lst,protocol|dex_perp protocol|lst,methods M1262 M1272 M1273 M1274
@@ -401,6 +402,8 @@ R920,x_krakenhist_v1,PARTIAL,registry PARTIAL,design segment,cex_perp dex_perp,d
 R921,x_points_v1,FAIL,registry NULL,incentive,launch,incentive|launch,methods M1244 M1303 M1304 M1305
 R878,x_euperps_v1,OPEN,running/pending,segment,cex_perp dex_perp,segment|cex_perp segment|dex_perp,methods M1263 M1277
 R877,x_shortsel_v1,OPEN,running/pending,none segment,cex_perp dex_perp,none|cex_perp segment|cex_perp segment|dex_perp,methods M1260 M1275 M1276
+R925,x_thinhist_v1,FAIL,registry NULL,design segment,cex_perp dex_perp,design|cex_perp segment|dex_perp,methods M1311 M1312
 R923,x_stepdecay_v1,OPEN,running/pending,financing,cex_perp dex_perp,financing|cex_perp financing|dex_perp,methods M1307 M1308
 R924,x_eueu_v1,OPEN,running/pending,segment,dated dex_perp,segment|dated segment|dex_perp,methods M1309 M1310
 R922,x_onetrade_fwd_v1,OPEN,running/pending,design,dated,design|dated,methods M1278
+R926,x_position_v1,OPEN,running/pending,behaviour segment,cex_perp dex_perp,behaviour|cex_perp segment|dex_perp,methods M1316 M1317
