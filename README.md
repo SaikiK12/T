@@ -71,6 +71,15 @@ docs/                                760  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        4580  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 147  the Python library (`python -m lab`): engines, gates, registry, statistics
+docs/                                761  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                        116  one provenance record per data folder
+  reviews/                           478  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4566  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 146  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            491  received sources, research designs and prototypes
@@ -456,6 +465,7 @@ Read by task, not the whole list.
   - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 23 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
   - [Self-exciting cascades and leverage build-up as a dynamic 2x cap: Hawkes branching ratio of extreme 1m moves, Kraken OI/volume and liquidation share vs EVT, R870 NULL0 (2026-12-23, French summary)](docs/reviews/cascade_20261223.md)
   - [Bubble physics as a crash warning: Sornette's LPPLS confidence indicator on BTC, ETH and six alts (daily and 4h, 2019-2026) vs volatility, run-up and R800 trend, de-risking book and carry cap, R890 NULL0 (2026-12-23, French summary)](docs/reviews/bubble_lppls_20261223.md)
+  - [Deep resting bids on Kraken crash days inside the 20% collar, unhedged and Binance-hedged with trade-tape fills: R880 NULL, negative skew, worst day 2025-10-10 (2026-12-23, French summary)](docs/reviews/deepbid_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

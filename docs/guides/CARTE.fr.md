@@ -31,7 +31,7 @@
 | [Graphiques, niveaux et tendances](#charts) | 32 | 1 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
-| [Très court terme (secondes, minutes)](#micro) | 22 | 0 | 1 | 8 | 1 | 12 |
+| [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 17 | 0 | 1 | 4 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
@@ -428,6 +428,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R700 | [`c_maker_lat_v1`](../../experiments/c_maker_lat_v1) | Binance USD-M alt-perp passive touch order at latency L (0.25-5 s, decided 2 s), gated by L1 queue imbalance… | enregistré |
 | R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | nul |
 | R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
+| R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
 
 <a id="vaults"></a>
 
