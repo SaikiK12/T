@@ -448,6 +448,7 @@ Read by task, not the whole list.
   - [Method atlas, economic schools: why edges exist, who pays, when they compress and reopen; 29 sources, 8 checks, M1230-M1240 (2026-12-22, French summary)](docs/reviews/method_atlas_econ_20261222.md)
   - [Funding design changes as natural experiments: event-study DiD (2026-12-22)](docs/reviews/design_causal_20261222.md)
   - [Method atlas, mathematical schools: adaptive methods for a market that changes, 25 sources, ten equations checked, M1200-M1208 (2026-12-22, French summary)](docs/reviews/method_atlas_math_20261222.md)
+  - [Do token unlocks pay Kraken's perp longs? Hedging demand against the discount, R862 (2026-12-23, French summary)](docs/reviews/hedge_demand_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
