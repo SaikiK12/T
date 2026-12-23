@@ -146,3 +146,10 @@ forward deliverables inside the unit's time. It is the only test that can break 
 - `lab integrity`: 1 error, the baseline SIDECAR_INVALID of `experiments/parting_v1` (another session's).
 - Fast suite: 5,316 run, 1 failure (`tests.test_rule_check` 151 != 149, stale count present at BASE) and 2 errors
   (no `openssl`: `test_m090_capture`, `test_record_m090_content`), the known baseline.
+
+## Note added by the orchestrator (2026-12-23): part of T2's forward window was seen by the lab before the freeze
+The other session's R510 (`experiments/xfund_eea_fast/FINDINGS.md`) ran look 1 on 2026-12-19. It read R509's journal
+for 2026-11-20..2026-12-19, the all-coin R275 book: a net of 3.97 bp/day of two-leg capital at 1x with measured costs.
+This lane froze afterwards (2026-12-23). So the all-coin side of T2's comparison was partly seen by the lab for about
+30 days of the forward window (2026-10-01..2027-06-29). The `only_k` split was not. At the read, report T2 on the
+frozen window and, as a label, on 2026-12-20..2027-06-29.
