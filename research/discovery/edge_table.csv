@@ -652,6 +652,10 @@ M1307,financing,dex_perp,cex_spot,keyword:funding,keyword:HL,,TESTED,,R923
 M1308,financing,cex_perp,,keyword:carry,default:core venue,,REGISTERED,,R923
 M1309,segment,dated,dex_perp,keyword:regulated,keyword:dated,,REGISTERED,,R924
 M1310,segment,dex_perp,,keyword:regulated,keyword:Hyperliquid,,TESTED,,R924
+M1330,none,dex_perp,,keyword:costs,keyword:GMX,,TESTED,,R930
+M1331,design,dex_perp,cex_perp,keyword:oracle,keyword:GMX,,TESTED,,R930
+M1332,behaviour,cex_perp,,keyword:Retail,keyword:Binance,,TESTED,,R930
+M1333,none,dex_perp,,fallback,keyword:GMX,,TESTED,,R930
 M1318,design,cex_spot,cex_perp,keyword:clamp,keyword:spot,,TESTED,,R927
 M1319,segment,dex_perp,cex_perp,keyword:Kraken-minus-HL,keyword:HL,,BLOCKED,,R927
 M1320,financing,cex_perp,,keyword:carry,default:core venue,,BLOCKED,,R927
@@ -662,3 +666,5 @@ M1316,segment,dex_perp,cex_perp,keyword:Kraken-minus-Hyperliquid,keyword:Hyperli
 M1317,behaviour,cex_perp,,keyword:Positioning,keyword:Kraken,,TESTED,,R926
 M1321,segment,dex_perp,cex_perp,keyword:Kraken on its 1h mark (t,keyword:Hyperliquid,,TESTED,,R928
 M1322,financing,dex_perp,,keyword:basis,keyword:Hyperliquid,,TESTED,,R928
+M610,none,cex_perp,,fallback,default:core venue,,RUNNING,,R582
+M611,none,cex_perp,,fallback,default:core venue,,RUNNING,,R583
