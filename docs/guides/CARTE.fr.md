@@ -22,11 +22,11 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 90 | 8 | 5 | 10 | 32 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 91 | 8 | 5 | 11 | 32 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
-| [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
+| [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **381** | **15** | **48** | **137** | **73** | **108** |
+| **Total** | **383** | **15** | **48** | **139** | **73** | **108** |
 
 <a id="carry"></a>
 
@@ -135,6 +135,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R630 | [`x_dynscreen_v1`](../../experiments/x_dynscreen_v1) | Gate-0 screen (seen data) of four adaptive carry rules against R275's static 14d/5%/2.5% rule on R565's ten p… | nul |
 | R810 | [`x_timing_v1`](../../experiments/x_timing_v1) | Gate-0 screen (seen data) of three state gauges for the Kraken-long / HL-short carry (R275 rule, K20, xfund_v… | nul |
 | R870 | [`x_cascade_v1`](../../experiments/x_cascade_v1) | Gate-0 (seen data) of real-time endogeneity gauges (exp-kernel Hawkes ML branching ratio and count estimator… | nul |
+| R871 | [`x_sizing_v1`](../../experiments/x_sizing_v1) | Gate-0 (seen data < 2026-10-01) sizing of the real two-direction Kraken/Hyperliquid carry book (R508's commit… | nul |
 | R882 | [`passive_hl_fwd`](../../experiments/passive_hl_fwd) | M1183 forward cost measurement: R514's passive-entry saving on the Hyperliquid legs R509 and R512 trade, from… | en cours |
 
 <a id="carry-tradfi"></a>
@@ -255,6 +256,7 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R458 | [`flow_hl_mc_v1`](../../experiments/flow_hl_mc_v1) | M126/M127 R448's flow books on Hyperliquid's main-dex crypto perps re-priced at measured costs: Hyperliquid t… | en cours |
 | R650 | [`b_liqflow_v1`](../../experiments/b_liqflow_v1) | M950 gate 0/1: fade a burst of forced-liquidation prints (Tardis free first-of-month files, Binance USDT-M, B… | en cours |
 | R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
+| R863 | [`x_attention_v1`](../../experiments/x_attention_v1) | Gate-0 (seen prices < 2026-10-01, 2020 reserved) of investor attention from Wikipedia pageviews (M937, Liu-Ts… | nul |
 
 <a id="xsec"></a>
 
