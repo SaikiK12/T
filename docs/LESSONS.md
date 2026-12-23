@@ -11,6 +11,21 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L141 · 2026-12-23 · Two branches froze against one shared module, and a forecast left unwritten was lost
+- **What happened.** Two of Kiro's wave-12 units ran at the same time. FEESTAKE (R867) appended five functions to
+  `lab/yieldtri.py`. HOMETOKEN (R866), on its own branch, froze a PREREG that hashes `lab/yieldtri.py` at the version
+  before that append (62d0c36d). FEESTAKE merged first (#163). HOMETOKEN's integration then failed
+  `scripts/frozen_inputs_check.py`. #164 restored the frozen version and moved the five functions verbatim to
+  `lab/feeyield.py`. Separately, HEDGEMAP (R868) named its forecasts F498-F499 in its PREREG but never wrote their
+  probabilities before the read. Writing them afterwards would have biased the Brier record, so they are void.
+- **What surprised me.** Each branch passed every guard on its own. The conflict exists only between branches, and
+  only the second merge sees it.
+- **What I will do differently.** A unit never appends to a shared `lab/` module; new helpers go in a new module named
+  for the lane. A unit writes every forecast probability in its freeze commit. The orchestrator checks both before
+  merging.
+- **Instruction changed.** `campaign/UNIT_RULES.md` section 3 (two new rules) and the briefs' id paragraphs. Notes in
+  `experiments/x_feestake_v1/FINDINGS.md` and `experiments/x_hedgemap_v1/FINDINGS.md`.
+
 ## L140 · 2026-12-23 · An id used as a label inside a frozen PREREG is a used id
 - **What happened.** Kiro's orchestrator gave STAKEALTS the rounds R872-R875 because no registry row held them. But
   R871's frozen PREREG (`experiments/x_sizing_v1`) already used "R872"-"R874" as labels for its own parts, with

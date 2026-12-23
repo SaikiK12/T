@@ -1,0 +1,75 @@
+{
+ "label": "post hoc, not in the PREREG",
+ "k": 19,
+ "trades": 166,
+ "check_sum_attribution_minus_book_bp": 0.0,
+ "only_k_coins_share_of_universe": 0.2358490566037736,
+ "by_window": {
+  "whole": {
+   "net_bp_total": 1622.3237176390098,
+   "only_k_net_bp": 962.3118673532858,
+   "only_k_share_of_net": 0.5931688336244949,
+   "only_k_share_of_pair_days": 0.44144144144144143
+  },
+  "2026Q1": {
+   "net_bp_total": 842.1173817807872,
+   "only_k_net_bp": 571.8161713646944,
+   "only_k_share_of_net": 0.6790219317828362,
+   "only_k_share_of_pair_days": 0.48973774230330674
+  },
+  "2026Q2": {
+   "net_bp_total": 444.1445042747849,
+   "only_k_net_bp": 267.77551693310244,
+   "only_k_share_of_net": 0.6029017906465733,
+   "only_k_share_of_pair_days": 0.4429378531073446
+  },
+  "2026Q3": {
+   "net_bp_total": 335.7128360094814,
+   "only_k_net_bp": 108.20037762003938,
+   "only_k_share_of_net": 0.322300388946056,
+   "only_k_share_of_pair_days": 0.39327731092436974
+  }
+ },
+ "top10_coins_net_bp": {
+  "NEIRO": [
+   215.21876664315744,
+   true
+  ],
+  "KAITO": [
+   154.00979347391035,
+   false
+  ],
+  "BOME": [
+   135.21786082466616,
+   true
+  ],
+  "GOAT": [
+   127.34101492840932,
+   false
+  ],
+  "BRETT": [
+   121.6426304416079,
+   true
+  ],
+  "MELANIA": [
+   117.92109328055265,
+   true
+  ],
+  "BIO": [
+   97.65704364707712,
+   true
+  ],
+  "CFX": [
+   93.65411469052536,
+   true
+  ],
+  "ZK": [
+   87.25119566123902,
+   false
+  ],
+  "TRB": [
+   54.76362289560097,
+   true
+  ]
+ }
+}

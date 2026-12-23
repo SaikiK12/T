@@ -1,0 +1,109 @@
+{
+ "label": "post hoc, decides nothing (after the frozen read of 2026-12-23T14:39:34Z)",
+ "dydx_DYDX": {
+  "url": "indexer.dydx.trade/v4/historicalFunding/DYDX-USD?limit=100&effectiveBeforeOrAt=2025-06-08T00:00:00.000Z",
+  "fetched_utc": "2026-12-23T14:40:52Z",
+  "sha256": "44a6acfd935e1de5102cc9d4ae528e8c756b5571b61e6c9a29dee4d69702558a",
+  "rows": 100,
+  "shift_0h": {
+   "n": 100,
+   "max_abs_diff_bp_per_h": 0.06625,
+   "median_abs_diff_bp_per_h": 0.0025,
+   "sign_agree": 0.68
+  },
+  "shift_-1h": {
+   "n": 100,
+   "max_abs_diff_bp_per_h": 0.0,
+   "median_abs_diff_bp_per_h": 0.0,
+   "sign_agree": 1.0
+  },
+  "shift_1h": {
+   "n": 100,
+   "max_abs_diff_bp_per_h": 0.09125,
+   "median_abs_diff_bp_per_h": 0.0025,
+   "sign_agree": 0.65
+  }
+ },
+ "lighter_LIT": {
+  "url": "mainnet.zklighter.elliot.ai/api/v1/fundings?market_id=120&resolution=1h&start_timestamp=1772323200&end_timestamp=1772668800",
+  "fetched_utc": "2026-12-23T14:40:53Z",
+  "sha256": "c74bc7656723346b64110bb42070d9e164d50b6e50c5630650faaa3e3cf88cd9",
+  "rows": 95,
+  "directions": [
+   "long",
+   "short"
+  ],
+  "shift_0h": {
+   "n": 94,
+   "max_abs_diff_bp_per_h": 0.37,
+   "median_abs_diff_bp_per_h": 0.0,
+   "sign_agree": 0.8723
+  },
+  "shift_-1h": {
+   "n": 94,
+   "max_abs_diff_bp_per_h": 0.0,
+   "median_abs_diff_bp_per_h": 0.0,
+   "sign_agree": 1.0
+  },
+  "shift_1h": {
+   "n": 94,
+   "max_abs_diff_bp_per_h": 0.37,
+   "median_abs_diff_bp_per_h": 0.0,
+   "sign_agree": 0.8191
+  }
+ },
+ "btc_sign_check": {
+  "lighter": {
+   "days": 621,
+   "corr_with_binance": 0.3212
+  },
+  "dydx": {
+   "days": 638,
+   "corr_with_binance": 0.4151
+  },
+  "hyperliquid": {
+   "days": 638,
+   "corr_with_binance": 0.5368
+  },
+  "okx": {
+   "days": 638,
+   "corr_with_binance": 0.6361
+  }
+ },
+ "T1_y_a_ex_BNB": {
+  "n": 1496,
+  "mean": 1.946,
+  "se": 0.4837,
+  "t": 4.0235,
+  "se_g1": 0.4674,
+  "se_g2": 0.5769,
+  "g1": 3,
+  "g2": 92,
+  "g12": 217,
+  "fallback": false
+ },
+ "T1_y_b_ex_BNB": {
+  "n": 1496,
+  "mean": 2.4868,
+  "se": 0.9213,
+  "t": 2.6992,
+  "se_g1": 0.9483,
+  "se_g2": 0.5164,
+  "g1": 3,
+  "g2": 92,
+  "g12": 217,
+  "fallback": false
+ },
+ "T1_y_did_ex_BNB": {
+  "n": 1496,
+  "mean": 1.5364,
+  "se": 1.1695,
+  "t": 1.3137,
+  "se_g1": 1.1729,
+  "se_g2": 0.5608,
+  "g1": 3,
+  "g2": 92,
+  "g12": 217,
+  "fallback": false
+ }
+}

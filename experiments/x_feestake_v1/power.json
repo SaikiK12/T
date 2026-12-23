@@ -1,0 +1,238 @@
+{
+ "label": "power before the freeze: dispersion only, no mean or slope computed for output",
+ "hurdle_bp": 0.6789408522704582,
+ "inputs_only": {
+  "yield_bp_day_mean": {
+   "AAVEUSDT": {
+    "fee_low": 0.0,
+    "fee_up": 0.0,
+    "iss": 0.9816
+   },
+   "DYDXUSDT": {
+    "fee_low": 0.2872,
+    "fee_up": 1.7233,
+    "iss": 0.0
+   },
+   "GMXUSDT": {
+    "fee_low": 0.9474,
+    "fee_up": 5.8422,
+    "iss": 0.0
+   },
+   "HYPEUSDT": {
+    "fee_low": 0.0,
+    "fee_up": 0.0,
+    "iss": 0.6493
+   }
+  },
+  "yield_months": {
+   "AAVEUSDT": 21,
+   "DYDXUSDT": 21,
+   "GMXUSDT": 21,
+   "HYPEUSDT": 21
+  },
+  "kraken_alt_coin_months_2025_10_on": 167
+ },
+ "T1_fee_low_L1_2x": {
+  "se": 2.7736,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.7705
+ },
+ "T1_fee_low_L1_2x_2026": {
+  "se": 2.6922,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.5425
+ },
+ "T1_all3_low_L1_2x": {
+  "se": 1.8859,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.2835
+ },
+ "T1_all3_low_L1_2x_2026": {
+  "se": 1.9062,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.3404
+ },
+ "T1_fee_up_L1_2x": {
+  "se": 2.7763,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.7781
+ },
+ "T1_fee_up_L1_2x_2026": {
+  "se": 2.6846,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.5212
+ },
+ "T1_all3_up_L1_2x": {
+  "se": 1.8918,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.3001
+ },
+ "T1_all3_up_L1_2x_2026": {
+  "se": 1.9017,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.3278
+ },
+ "T1nb_fee_low_L1_2x": {
+  "se": 2.8124,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.8792
+ },
+ "T1nb_fee_low_L1_2x_2026": {
+  "se": 0.2937,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 0.8228
+ },
+ "T1nb_all3_low_L1_2x": {
+  "se": 1.8712,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.2424
+ },
+ "T1nb_all3_low_L1_2x_2026": {
+  "se": 0.2806,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 0.7861
+ },
+ "T1nb_fee_up_L1_2x": {
+  "se": 2.8189,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 7.8974
+ },
+ "T1nb_fee_up_L1_2x_2026": {
+  "se": 0.5053,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 1.4156
+ },
+ "T1nb_all3_up_L1_2x": {
+  "se": 1.8778,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 5.2608
+ },
+ "T1nb_all3_up_L1_2x_2026": {
+  "se": 0.3902,
+  "n": 273,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 1.0932
+ },
+ "T1_component_se_fee_low_L1_2x": {
+  "stake": 0.1928,
+  "basis": 1.3525,
+  "funding": 0.2971,
+  "liq_pnl": 2.6933,
+  "event_cost": 0.6929,
+  "hazard": 0.0,
+  "gas": 0.0001
+ },
+ "T1_component_se_fee_low_L1_2x:nobasis": {
+  "stake": 0.1928,
+  "basis": 0.0,
+  "funding": 0.2971,
+  "liq_pnl": 2.6933,
+  "event_cost": 0.6929,
+  "hazard": 0.0,
+  "gas": 0.0001
+ },
+ "T1_fee_low_L2_2x": {
+  "se": 3.2379,
+  "n": 638,
+  "clusters": 21,
+  "first": "2025-01-01",
+  "last": "2026-09-30",
+  "mde80_bp_day": 9.0713
+ },
+ "T1_coin_months": 63,
+ "T1_guards": {
+  "DYDXUSDT": "pass",
+  "GMXUSDT": "pass",
+  "AAVEUSDT": "pass"
+ },
+ "T1_max_leverage": {
+  "DYDXUSDT": 5.0,
+  "GMXUSDT": 3.0,
+  "AAVEUSDT": 10.0
+ },
+ "T2_fee_low_with_alts": {
+  "n": 251,
+  "clusters": 21,
+  "se_gap": 1.0775,
+  "mde80_gap": 3.0187,
+  "se_fee": 1.0898,
+  "se_iss": 0.2667
+ },
+ "T2_fee_low_instances_only": {
+  "n": 84,
+  "clusters": 21,
+  "se_gap": 1.2961,
+  "mde80_gap": 3.6312,
+  "se_fee": 1.2595,
+  "se_iss": 0.8862
+ },
+ "T2_fee_up_with_alts": {
+  "n": 251,
+  "clusters": 21,
+  "se_gap": 0.3706,
+  "mde80_gap": 1.0382,
+  "se_fee": 0.406,
+  "se_iss": 0.3004
+ },
+ "T2_fee_up_instances_only": {
+  "n": 84,
+  "clusters": 21,
+  "se_gap": 1.6422,
+  "mde80_gap": 4.6009,
+  "se_fee": 0.6864,
+  "se_iss": 2.269
+ },
+ "check_hl_perp_vs_kraken_spot_daily_move_abs_bp": {
+  "coin_days": 1914,
+  "median": 22.19,
+  "p95": 151.58
+ },
+ "seconds": 7.9
+}
