@@ -157,3 +157,4 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`xfund_v1_guard`](xfund_v1_guard.py): Dead-leg and reused-ticker guard for lab.xfund (v1) books.
 - [`xfund_v2`](xfund_v2.py): Venue-neutral carry books (M468): R275's rule with the three accounting fixes of the 2026-11-04 audit.
 - [`xfund_v3`](xfund_v3.py): Venue-neutral carry books, v3: lab.xfund_v2 with the reused-ticker fix of the Track A review.
+- [`yieldtri`](yieldtri.py): Yield triangle (YIELDTRI, R884): a staker's LST held long against a perp short, per day and per unit of capital.
