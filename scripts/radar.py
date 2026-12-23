@@ -25,9 +25,14 @@ hashes their docs pages, links each funding-design change to lab/funding_math.py
 the formula, and writes research/discovery/radar/{announce_state.json, announce.json, alarms.json} and its section at
 the end of the day's report.
 
+A fourth command, `machinery` (scripts/radar_machinery.py), diffs CHANGELOG's sources and the DeFi, CoinGecko,
+Kraken and governance lists against last week, flags new instances in MENDELEEV's edge table, checks the
+redeemable-asset discount alarm (M1218) and lists dYdX wind-downs in their voting period.
+
 usage: python scripts/radar.py scan [--budget 1200] [--max-coins 0] [--cache DIR]
        python scripts/radar.py report
        python scripts/radar.py announce [--venues kraken,orderly] [--days 60] [--budget 600]
+       python scripts/radar.py machinery [--steps machinery,redeemable,winddown] [--budget 600] [--out DIR]
 """
 from __future__ import annotations
 
@@ -1797,8 +1802,11 @@ def main():
     h.add_argument("--walk-bp", type=float, default=None, help="round-trip walk of both legs, bp (default 21/leg-side)")
     import radar_announce  # noqa: E402  (scripts/radar_announce.py: announcements, docs hashes, alarms.json)
     radar_announce.add_parser(sub)
+    import radar_machinery  # noqa: E402  (scripts/radar_machinery.py: machinery diff, M1218 alarm, dYdX wind-downs)
+    radar_machinery.add_parser(sub)
     a = ap.parse_args()
-    {"scan": cmd_scan, "report": cmd_report, "history": cmd_history, "announce": radar_announce.cmd_announce}[a.cmd](a)
+    {"scan": cmd_scan, "report": cmd_report, "history": cmd_history, "announce": radar_announce.cmd_announce,
+     "machinery": radar_machinery.cmd_machinery}[a.cmd](a)
 
 
 if __name__ == "__main__":
