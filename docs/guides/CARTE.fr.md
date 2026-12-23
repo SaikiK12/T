@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
-| [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
+| [Très court terme (secondes, minutes)](#micro) | 24 | 0 | 1 | 10 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **394** | **16** | **50** | **144** | **74** | **110** |
+| **Total** | **395** | **16** | **50** | **145** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -444,6 +444,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | nul |
 | R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
 | R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
+| R865 | [`x_thinmm_v1`](../../experiments/x_thinmm_v1) | Thin-book passive quotes on Kraken Futures hedged on a deep venue (M1227-M1229; seen rows < 2026-10-01, no Kr… | nul |
 
 <a id="vaults"></a>
 

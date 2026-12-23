@@ -1,0 +1,4536 @@
+{
+"folder": "data/thinmm_20261223",
+"source": "Kraken Futures public executions https://futures.kraken.com/api/history/v3/market/<PF_>/executions (since/before < 2026-10-01); Kraken charts v1 1m trade candles; Binance USD-M 1m daily zips https://data.binance.vision/data/futures/um/daily/klines/<SYM>/1m/; Kraken fee pages and fee-schedule API (live 2026-12-23, sha256 in fetch_log.jsonl)",
+"script": "scripts/thinmm.py",
+"recorded_utc": "2026-12-23T13:51:50Z",
+"excluded": [],
+"files": 900,
+"bytes": 17974316,
+"combined_sha256": "0c28317c73c46fcab54ac0c4022f83757ebc99cbed44b7a94f087c3ca1c16b92",
+"subfolders": {
+"binance_um_1m": {
+"files": 629,
+"bytes": 11015508
+},
+"executions": {
+"files": 259,
+"bytes": 3866182
+},
+"fees": {
+"files": 3,
+"bytes": 1564163
+},
+".": {
+"files": 1,
+"bytes": 239639
+},
+"kraken_trade_1m": {
+"files": 8,
+"bytes": 1288824
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-01-24.csv.gz",
+"bytes": 15464,
+"sha256": "cc0cd0468cc8f8ef0851c4f7f6bb0d1ed856570d524fe1fed4e82d18d6fb74a4"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-05-08.csv.gz",
+"bytes": 17951,
+"sha256": "cf9230eb02795f3a168c3e2d33701dd74709b4cc7564a85d54279930ab353a1d"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-05-20.csv.gz",
+"bytes": 15750,
+"sha256": "b45286e31e7e9facb1b9579a06c0cd3f31a12e13dd803d748e406bd322ae0680"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-06-12.csv.gz",
+"bytes": 15695,
+"sha256": "3273fa4241d405cdc3f4b9936cf73ca288ba9f63d1268685f1bc937b8b702dbc"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-06-28.csv.gz",
+"bytes": 14433,
+"sha256": "eed57b4c5c8c3e284dcf213038ab6c8ff280a7f283e2889b919ca7395b3c34f3"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-07-11.csv.gz",
+"bytes": 13769,
+"sha256": "a26d8c10c54dc789b929139324e700384461aaf0c409f7dec4e9342b375cfb8c"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-08-17.csv.gz",
+"bytes": 12085,
+"sha256": "2461ac484b7c809620148a308c9fb4363f140fd18ede6d6c491824b7a81bba0c"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-08-27.csv.gz",
+"bytes": 16274,
+"sha256": "8e496fb9ac29e93b443123778e0881b91fda18fd1529627f82875a9c2bb98376"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-08-31.csv.gz",
+"bytes": 14960,
+"sha256": "898882568270dab08e92460967a9c6d65152c23ab6a7a4c18cb76b2edf0ea397"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-09-18.csv.gz",
+"bytes": 16268,
+"sha256": "ac1bc6a0808390a1c068ea563d7f4efb92133517966254cf73b009a5210ff6ef"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-09-20.csv.gz",
+"bytes": 16129,
+"sha256": "fce45a0901622bf931b91cb77766fa6c9ede56916cfdacc274a97fcb83519c37"
+},
+{
+"path": "binance_um_1m/1000FLOKIUSDT/2026-09-21.csv.gz",
+"bytes": 18435,
+"sha256": "5900c6ec446084d114768b9dda826f4abc793c6fcc04da9fc28fd9951aea68e2"
+},
+{
+"path": "binance_um_1m/1000PEPEUSDT/2026-01-17.csv.gz",
+"bytes": 23504,
+"sha256": "9215ae45ef47198dcde21ca55207b095e4cf134f3bcea65ca0edda979fa147ad"
+},
+{
+"path": "binance_um_1m/1000PEPEUSDT/2026-01-27.csv.gz",
+"bytes": 24850,
+"sha256": "de00ddac9049a5655a74aafe28c7291ba64587bd7d28489969c440b100f13e48"
+},
+{
+"path": "binance_um_1m/1000PEPEUSDT/2026-07-21.csv.gz",
+"bytes": 22740,
+"sha256": "db36d38b600ea8e5caebfe51a70dfd2b2282d305f23b8d7bf34c6c20b8ef302c"
+},
+{
+"path": "binance_um_1m/1000PEPEUSDT/2026-08-17.csv.gz",
+"bytes": 21910,
+"sha256": "d9a9cadaa9411f471a8ac1126204858f8c91d1a416a0e83beee967901e8ea86a"
+},
+{
+"path": "binance_um_1m/1000PEPEUSDT/2026-09-24.csv.gz",
+"bytes": 25111,
+"sha256": "3065b6807832c4ce4604c247ff51c5e54ffde5bf0e2827242e0a71dc98097e89"
+},
+{
+"path": "binance_um_1m/AAVEUSDT/2026-01-22.csv.gz",
+"bytes": 17597,
+"sha256": "cab3124b7dee53cc1d2c872e3c4b7a914f3b474476b72538280754f7884696f2"
+},
+{
+"path": "binance_um_1m/AAVEUSDT/2026-05-02.csv.gz",
+"bytes": 15456,
+"sha256": "516421f1edcc880d37cb2d8e5be4db0917855e7fb4b5ea9b321d11cd1e9dbed0"
+},
+{
+"path": "binance_um_1m/AAVEUSDT/2026-07-03.csv.gz",
+"bytes": 17364,
+"sha256": "04f672b40e89b9de0de8174152604987b5afb631011352a2e7906dcb6c3be84b"
+},
+{
+"path": "binance_um_1m/AAVEUSDT/2026-08-05.csv.gz",
+"bytes": 16660,
+"sha256": "c9f77178656da1768a1c849b79399b7e8fbfa0881a348e9b1a74501e2cab05be"
+},
+{
+"path": "binance_um_1m/AAVEUSDT/2026-09-29.csv.gz",
+"bytes": 20600,
+"sha256": "d0b2c14f62a2d914e9e79cd9f20d9e94e797550b8689bf3d7f44abbfd9f1be92"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-01-08.csv.gz",
+"bytes": 17662,
+"sha256": "4e4d1d221e83c5598023e9cebf6ceb1c8907ab2c2fb81de28a201d250b3bddbe"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-01-30.csv.gz",
+"bytes": 16914,
+"sha256": "89df82fb5dac20a3eb3f5a6306cf553ad75e8d8ac65794b238fb17a4ef58f8fe"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-02-24.csv.gz",
+"bytes": 16210,
+"sha256": "3c0d91f849fc4d235283aa53b49eaaedeb8c650af8d5ff0b62884bad9be486d3"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-03-14.csv.gz",
+"bytes": 14780,
+"sha256": "82d9a78d587ae650381ca1bd9579360bf8578daf88a9ad32c59127cfe1bf8a59"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-03-20.csv.gz",
+"bytes": 14667,
+"sha256": "8a139b28a5e3dee48d6d7ddf95dfeec6124a488706d190cabd81db23da8bbf7d"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-05-24.csv.gz",
+"bytes": 13925,
+"sha256": "31870666c2bc3f3f26b8fe8d6c3e40b658d37dc233ee9e8aafcc36653942236b"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-05-27.csv.gz",
+"bytes": 14109,
+"sha256": "b24739be2132cde5984a1982b53f68c04a289f14c43d5ba98b6b1588d71c9ad2"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-06-10.csv.gz",
+"bytes": 15500,
+"sha256": "2b3367c0331a6d5d9253da42f2d79357608433c7ceffc6184afec3a9752cf3d9"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-06-13.csv.gz",
+"bytes": 17497,
+"sha256": "fac63726110ad47aa33527baf8462e3d0c52ca12c3991db1247b7658a9494023"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-06-21.csv.gz",
+"bytes": 24342,
+"sha256": "a4d7190a0754b4cf3589319ba38a9c99a3c040243368d3629ba571cb187b7b66"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-07-10.csv.gz",
+"bytes": 17831,
+"sha256": "f7b6fff4923f129892be943699829aa3ae09ed6ee41d3a193e0257699b05e561"
+},
+{
+"path": "binance_um_1m/ACEUSDT/2026-08-31.csv.gz",
+"bytes": 23331,
+"sha256": "3339b111e054144614a068cf58763c3d0abde7faaf7b66665b0f910e4f9dfde3"
+},
+{
+"path": "binance_um_1m/ADAUSDT/2026-03-13.csv.gz",
+"bytes": 16983,
+"sha256": "a3835fc9bb6fd4db5ee6f009c608c13efa111e263b0f7e956790eb80df49de97"
+},
+{
+"path": "binance_um_1m/ADAUSDT/2026-04-14.csv.gz",
+"bytes": 15999,
+"sha256": "09b40b9a89ebd37680843d1860f7a70485842e1120f5cecd12b8c8769870cdec"
+},
+{
+"path": "binance_um_1m/ADAUSDT/2026-04-21.csv.gz",
+"bytes": 15680,
+"sha256": "77bff4de6550e7ac11f88b300bb8d954c297a7401da838c65f27e52ee1b72384"
+},
+{
+"path": "binance_um_1m/ADAUSDT/2026-05-13.csv.gz",
+"bytes": 15781,
+"sha256": "a8ff4864b0d4d6ceb5ce4b66b3bf146b1ad1136f4fc12182f774b04a57e5c8ca"
+},
+{
+"path": "binance_um_1m/ADAUSDT/2026-06-04.csv.gz",
+"bytes": 18121,
+"sha256": "34ba9e578af144438bd278b668451326c5d54902b08fcaf5ae9cf27757e2520f"
+},
+{
+"path": "binance_um_1m/ARBUSDT/2026-01-30.csv.gz",
+"bytes": 17009,
+"sha256": "dab5a1beb1e46b94e94882f58a55ca86f76d21d74ce5ab42feb20ca5b1a3a544"
+},
+{
+"path": "binance_um_1m/ARBUSDT/2026-03-22.csv.gz",
+"bytes": 14985,
+"sha256": "36b2853337763812d56513cd4942cd9d9ef54febbd6b33137bb3789f10d5dcc0"
+},
+{
+"path": "binance_um_1m/ARBUSDT/2026-04-13.csv.gz",
+"bytes": 14947,
+"sha256": "f25593220a041f4b97a7cab5072578116dbbda176e1e888e8147a200ceb4edda"
+},
+{
+"path": "binance_um_1m/ARBUSDT/2026-07-13.csv.gz",
+"bytes": 21231,
+"sha256": "ff1b32b48bbad2cd8c5c10740e494d2fa205435f4eb2853fc3558893794df46a"
+},
+{
+"path": "binance_um_1m/ARBUSDT/2026-09-09.csv.gz",
+"bytes": 23357,
+"sha256": "6186870ee573a3867a62397e805ab5b1581577b5c4cb23172e6610e9763ff069"
+},
+{
+"path": "binance_um_1m/AVAXUSDT/2026-01-13.csv.gz",
+"bytes": 18033,
+"sha256": "7bf5262daf1dc612dc596a9465bee5b3dbd20cc6f7a32ef17ef397adcd2051e9"
+},
+{
+"path": "binance_um_1m/AVAXUSDT/2026-02-23.csv.gz",
+"bytes": 17905,
+"sha256": "2c761e0467f3474d4d25169c50f29139be86822fad716a7ee2fbd07df2e56a63"
+},
+{
+"path": "binance_um_1m/AVAXUSDT/2026-06-17.csv.gz",
+"bytes": 16959,
+"sha256": "1d6fede34fc2a1040ff03846cc0539f7f99670c5ae797ab416be2a82bd02fefb"
+},
+{
+"path": "binance_um_1m/AVAXUSDT/2026-07-07.csv.gz",
+"bytes": 16096,
+"sha256": "7fc2c558dfa3b35dca68c4c4cb69b69bfa4d2ade6e7039e77d679060974699b6"
+},
+{
+"path": "binance_um_1m/AVAXUSDT/2026-07-24.csv.gz",
+"bytes": 15376,
+"sha256": "ce289ac3d12af67e36d9804701d1e374a98acaeb3dd97e582e33418fce5d056a"
+},
+{
+"path": "binance_um_1m/BCHUSDT/2026-01-16.csv.gz",
+"bytes": 20723,
+"sha256": "1c9a78001dc861f0d4f500e84818d88faa7edacd160997c444cdc5cdd54dcab4"
+},
+{
+"path": "binance_um_1m/BCHUSDT/2026-01-20.csv.gz",
+"bytes": 21235,
+"sha256": "36b8d759b84b3fd2b6431166434538572713b08a60cd2811e6619544ddcd6f0a"
+},
+{
+"path": "binance_um_1m/BCHUSDT/2026-01-23.csv.gz",
+"bytes": 20797,
+"sha256": "44d04048f44f4828fbba06f7dcb4f2381b4fe5802b6a27a58733ed533253b206"
+},
+{
+"path": "binance_um_1m/BCHUSDT/2026-02-17.csv.gz",
+"bytes": 21805,
+"sha256": "4f79832e1cbb2d9c9c042a3bf0a363aae69f2a3b4a81ed93dd5dde98905abd5e"
+},
+{
+"path": "binance_um_1m/BCHUSDT/2026-07-01.csv.gz",
+"bytes": 21701,
+"sha256": "d0435c51277748bce2db1fd26e11a13946b5fce0f14ae0c7429ab0b4234cd822"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-01-09.csv.gz",
+"bytes": 17230,
+"sha256": "8444a131f0310feaccbffd6d96366e99eb5f4f3e30c56906c0e94106874ec5ef"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-01-17.csv.gz",
+"bytes": 18284,
+"sha256": "61579c81fb6ec12093bc8b9401029a9fc6a73748843bf9f5151b252b30034362"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-02-08.csv.gz",
+"bytes": 16379,
+"sha256": "74df6345a975bafc438807f05f6314af4f2c1d4e1dc066759e52d34ebc0d8401"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-02-13.csv.gz",
+"bytes": 16215,
+"sha256": "255b83ae4bd8caf9ae9956d0a312c24d1c3652e51101cf2eda6ff39b67837b7c"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-06-01.csv.gz",
+"bytes": 17919,
+"sha256": "e7a7c4913d143d992b6dfc8a1597fb013a3bff3b7f3f7d1003ea27110877edd4"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-07-26.csv.gz",
+"bytes": 15001,
+"sha256": "27e4b414ba5174aad562bfa514a0246ee8ef29f2c3bf0762ebb82c4ad9430025"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-08-18.csv.gz",
+"bytes": 14092,
+"sha256": "7ba6150f43fceed58a3e3a12f0fab9e79f1f2aac0abe2261a0638978eceea574"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-08-19.csv.gz",
+"bytes": 17561,
+"sha256": "bf1163a4e02d02652b12aaae3f980028f9fcf80fa45137b76b1197ba1466cff1"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-08-24.csv.gz",
+"bytes": 17219,
+"sha256": "99628b87ece6912e185b3eb4adb72a5b4e5eee4d27acffec557338d14e38432e"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-09-02.csv.gz",
+"bytes": 15648,
+"sha256": "80a0be67d26063ceb0b2f245a534b59386e37fb603daf3ce3315204550354601"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-09-11.csv.gz",
+"bytes": 15931,
+"sha256": "5ee2594c8113a85f144ccdd2b5f338572d4bb27187be0964866abbf25407ce5f"
+},
+{
+"path": "binance_um_1m/BIOUSDT/2026-09-20.csv.gz",
+"bytes": 16456,
+"sha256": "abacf15e149112fcc6049f3e788417bb3a74bdcb21df651804d91170239897d9"
+},
+{
+"path": "binance_um_1m/BNBUSDT/2026-03-03.csv.gz",
+"bytes": 21784,
+"sha256": "fead19366b94088cd703695160bffbbe8afc0b4886dce10f9c058132d1c0bc94"
+},
+{
+"path": "binance_um_1m/BNBUSDT/2026-03-10.csv.gz",
+"bytes": 21151,
+"sha256": "b38f12e94714fae399390da454e303d8e083063f6f38d60a902fcba66465a167"
+},
+{
+"path": "binance_um_1m/BNBUSDT/2026-05-12.csv.gz",
+"bytes": 21077,
+"sha256": "d70702c3cbb79c22620ea4a5468ba92aa36f665059ed83f33642042c4c99005d"
+},
+{
+"path": "binance_um_1m/BNBUSDT/2026-05-26.csv.gz",
+"bytes": 20256,
+"sha256": "1f48162d4b814f8c246dfb20a583525163a07fdf6ffb2a4c66b7ce180872fdf4"
+},
+{
+"path": "binance_um_1m/BNBUSDT/2026-08-04.csv.gz",
+"bytes": 18822,
+"sha256": "e763b91cf664ff1ff458f7cacb830325fc7ca0258994881408827be6535250b7"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-03-19.csv.gz",
+"bytes": 18885,
+"sha256": "0d0b8ed01c0c8eb5aefa378de6e278fc32e96f985e8daa7d316e6ce53a02f67c"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-04-05.csv.gz",
+"bytes": 17272,
+"sha256": "af79e6ec16f09b5961c11d4d33d3ede7ff0d087aa556ec1aa1aa309e6d6d6f9f"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-04-12.csv.gz",
+"bytes": 17757,
+"sha256": "2ed5c609e5e9c9e568412f5610130c43eb10e032bc9c2c525c5cf0c08fa86b59"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-04-24.csv.gz",
+"bytes": 20491,
+"sha256": "0a59b77352e4ed9ea58b0dd2b7c67cdf7247acb210f33a35d0ecd4e017be4284"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-04-30.csv.gz",
+"bytes": 20088,
+"sha256": "cb15e4eb78301754582021a2da4ebe7461262194e6f45288f63094eabcfaa183"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-06-09.csv.gz",
+"bytes": 19520,
+"sha256": "4d9f65cc6af53ed476f9728f27994c9a079741c4a53fa59f142f288221f840b1"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-07-26.csv.gz",
+"bytes": 22357,
+"sha256": "e471e314a57be5eccee62920e19b5ef4456fe44502888eb47c5c19137ba71b3a"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-08-01.csv.gz",
+"bytes": 20433,
+"sha256": "c7d344aa52ecfd5d3cc8d157cb0bae9449b367c4afce6c8218decb6e4a14b75d"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-08-12.csv.gz",
+"bytes": 21687,
+"sha256": "86fe02f003b34bfd61d452f116e689713e86923e20456675121c1ef51eaf69da"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-08-13.csv.gz",
+"bytes": 21953,
+"sha256": "eb6b23357cd1e02ae20524d57aca6b92a56b38e98a53dcf5393ecea3fa195662"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-08-25.csv.gz",
+"bytes": 22138,
+"sha256": "7b4129a91bdd86044855d24b7be70f12313028b7b237247e1067355d710c610b"
+},
+{
+"path": "binance_um_1m/BOMEUSDT/2026-09-10.csv.gz",
+"bytes": 20763,
+"sha256": "c3e40bc72f5023b89d844657851612b214125cdf375831cf2d5026c53a5375f4"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-01-08.csv.gz",
+"bytes": 16784,
+"sha256": "73565a6434af6830338ec1d844a0480037c400feb8cb3e8f3dc56b479d5b538c"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-03-11.csv.gz",
+"bytes": 18312,
+"sha256": "f72687bf21e4506b408cfce60aae04ae62356ccf6789652767916054c59d274a"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-03-29.csv.gz",
+"bytes": 16962,
+"sha256": "cd3acf3d1e8f6af218c21be0b129993ab139baa648deb4c71f061519d6133506"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-05-17.csv.gz",
+"bytes": 18686,
+"sha256": "a841605db1ab6983bd9fc6a03a2ee205d5fedbfffdefd6e87c92c185d99c4fd8"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-05-18.csv.gz",
+"bytes": 19037,
+"sha256": "c3a680f956d79e3eac76cab8c2c5895c978c4ed4e826253cc3b0c7d801f3c374"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-06-05.csv.gz",
+"bytes": 20469,
+"sha256": "9c4715857e679c385ff5d01c213bb71b97af84f6c8fb56ddd7cf449a9418d079"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-06-13.csv.gz",
+"bytes": 19848,
+"sha256": "864b0387203524b2851f71470e50afee24820337c6e793f104acfd13789b58c0"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-06-23.csv.gz",
+"bytes": 17745,
+"sha256": "8604fe814879361afa2a2236d95a0728b6f14e3a4a6e3ef21d00182bb786d603"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-07-19.csv.gz",
+"bytes": 15276,
+"sha256": "0104bd1c00208122c0d3820a76b3cd42d15b895721eef6ebec31992ddf006288"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-08-28.csv.gz",
+"bytes": 17922,
+"sha256": "7022e0f5e22bf5e29166c81eea572b2f5acfc5122368e6953d6d7e474e464ba4"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-09-17.csv.gz",
+"bytes": 18103,
+"sha256": "270aca9a602b8ad96a84e54a5f9332d844ce7b3b5f8b806b5d7a9ec0078cfa19"
+},
+{
+"path": "binance_um_1m/BRETTUSDT/2026-09-24.csv.gz",
+"bytes": 18908,
+"sha256": "483c6f8aeb196394b20e3d01b573deed73926f3a5ee0d939b892b4a36c83b049"
+},
+{
+"path": "binance_um_1m/BTCUSDT/2026-02-12.csv.gz",
+"bytes": 26033,
+"sha256": "b6ec0d743e5768f5070078285d68618976a16cb44cc344359c0a96480319ab95"
+},
+{
+"path": "binance_um_1m/BTCUSDT/2026-05-20.csv.gz",
+"bytes": 23815,
+"sha256": "240bc179938bb4a0132dac49eed0853784d3fbbe171c8ccb52046de553581b74"
+},
+{
+"path": "binance_um_1m/BTCUSDT/2026-07-25.csv.gz",
+"bytes": 20395,
+"sha256": "d7cc3c01de2b2aec11ea463e5a5fb3780556b0d83146b0071dd5087fc9b06f44"
+},
+{
+"path": "binance_um_1m/BTCUSDT/2026-07-28.csv.gz",
+"bytes": 24080,
+"sha256": "39812b9003c9ecad66d9a9f675afb1e52c49b1ec2cf771f94f0e0ce65904fdfe"
+},
+{
+"path": "binance_um_1m/BTCUSDT/2026-08-27.csv.gz",
+"bytes": 24846,
+"sha256": "a2d25f71fb05256724c7fc939fb2748cfe0980c708f10c492df7b2d024cf6a27"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-01-06.csv.gz",
+"bytes": 18784,
+"sha256": "886b9e414decc436a8dc87c7252a27f96be86ef165e7d4299e5f7d6351571c70"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-02-03.csv.gz",
+"bytes": 18809,
+"sha256": "d1be5cd84df4097948c2ec1d71b3147dd91107df4bc11490ce7a5d5a7ca356e0"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-04-20.csv.gz",
+"bytes": 16480,
+"sha256": "d5c87e8c0bd6d6f9d32460b1afe52a3b23399b0b0986916e49e09af9024ef0cf"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-05-09.csv.gz",
+"bytes": 16196,
+"sha256": "15dce278e9e1fc8a832dead8ded712d483fa3e1d0694f8dd2df99b6cda5d5e67"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-06-11.csv.gz",
+"bytes": 17029,
+"sha256": "aecd6971ee47e7632971f5199dab0118f9c9adf21472a20136f38a73a36c7a11"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-06-14.csv.gz",
+"bytes": 16490,
+"sha256": "af89e9d4af9cf88634c4e801820154bd3b6d52ccef6c69958190ec6e3087151e"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-07-28.csv.gz",
+"bytes": 15825,
+"sha256": "4aa608f0d9a92af846f4548e1df5c486aa496c4bbe2176119d55cf7ca402802c"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-07-31.csv.gz",
+"bytes": 16758,
+"sha256": "adcd34a5eb870846ddbdd79bbc5c442a6ebb2f5d5fe0f2d65aba92f7bfbc1695"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-08-14.csv.gz",
+"bytes": 15547,
+"sha256": "a77c5026f1b192efefd14bf6b7667e9ba1e563c1202cdec82bb06d13cf1d1d17"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-08-18.csv.gz",
+"bytes": 16060,
+"sha256": "375c8d68eda4ec4116c7279cba82a296c9c86f239e526e083e1d50cf28556fa5"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-08-25.csv.gz",
+"bytes": 17915,
+"sha256": "384b2343786da35ea86cd4d25890675c09850c3adcc023bf7584838981886e0e"
+},
+{
+"path": "binance_um_1m/CAKEUSDT/2026-08-27.csv.gz",
+"bytes": 17129,
+"sha256": "3afc6929e9578f8fb06e073e78afbff6d25e2b7755a03f7d19fed9690defb867"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-01-11.csv.gz",
+"bytes": 12284,
+"sha256": "ccb3d9edf6073b0c170f0dcaed0b0121f00b4b344dbc90483374036755131f61"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-03-26.csv.gz",
+"bytes": 15103,
+"sha256": "b1008cb4bd25821091388f61fa6752e19c34f4147a39ebefbaf796c16548c877"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-03-30.csv.gz",
+"bytes": 18057,
+"sha256": "4a7a1f3e101d0c97df7eea2c41fd65b1fbd4b36e7b44f1f86ccbbcffd5937e91"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-05-23.csv.gz",
+"bytes": 18769,
+"sha256": "d796360acb66ff365d7dea6bc2568009c32258f403a24551b7c03c1646701f86"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-05-25.csv.gz",
+"bytes": 18534,
+"sha256": "2c7858d11a301b881fdf571dd31bce7a66d5cd52090c8b02d1b1a4c08b2117e9"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-06-18.csv.gz",
+"bytes": 14543,
+"sha256": "6953764998eaacdba59bf0656418de71724319a94195ffc1ddadcd88856aa3ab"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-07-17.csv.gz",
+"bytes": 16636,
+"sha256": "dd654cc713c0182c53d7a6a8d42cc840048b1e86d3d441b2fca5be77f87814d6"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-08-05.csv.gz",
+"bytes": 15482,
+"sha256": "960286447caad41fc10f9c3118fc3910c64d035f97cc9f1c0bd85ff2ce13f663"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-08-23.csv.gz",
+"bytes": 16668,
+"sha256": "9253bd64e1340c86c1ff31ad0cebb70fcb117ad3df6dcbeedb8439ab3fb8d50a"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-09-17.csv.gz",
+"bytes": 15897,
+"sha256": "0b1011cba3cb15aa80397c156649ca3deb720fa1f61b372fdd2775d6c304368b"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-09-18.csv.gz",
+"bytes": 17317,
+"sha256": "e59bafa854a7f036f68d038c643953618a44802620b687b8e85ab588cf9180fe"
+},
+{
+"path": "binance_um_1m/CATIUSDT/2026-09-27.csv.gz",
+"bytes": 16772,
+"sha256": "4f090edb99dbf65cd8bfca8537363e8b9745b6ad2414c55789d56ae9a25b00fd"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-01-24.csv.gz",
+"bytes": 16134,
+"sha256": "c01f4cc97c0aac721f01ad395ea8d5c160e3b140cb5afa0f0c191c59c98a0195"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-01-30.csv.gz",
+"bytes": 18587,
+"sha256": "657862721e018718fb3e3ff778c1bd0ff11c2778921eb04559b7007a62e25800"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-03-03.csv.gz",
+"bytes": 17524,
+"sha256": "463d2ec6b5ce5743fe1d4cddbfcc39b988a9e5e08e6602aa2deec0d3ecd57001"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-04-22.csv.gz",
+"bytes": 17890,
+"sha256": "8b9367ad9b94b11586eed0f6379c73fd52cc946f41e630cae4218bad567c5364"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-05-21.csv.gz",
+"bytes": 17886,
+"sha256": "3f80f39ded9e629fa91ba1a238b8aca6bc73b001e489d28563ee160d496bcb22"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-05-29.csv.gz",
+"bytes": 17882,
+"sha256": "8b59aedab7218cd8e424830be4f75e89da8e1e61bd8a3ed5ef1c3c501b069052"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-06-11.csv.gz",
+"bytes": 16923,
+"sha256": "a0e989355d3c4e7c16a296329a2fcd42c90c8258132293aa4648c5d0dcae9001"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-06-17.csv.gz",
+"bytes": 18967,
+"sha256": "3bf3bcda053fe44a0cfbc2d4629254c5e1548baeb4c2e3b0155120dcf82d58b8"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-07-04.csv.gz",
+"bytes": 14838,
+"sha256": "177b610f2f464187f0be0dc0ef5b633abaabe9c72e938c726a431e1f86cc9072"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-07-19.csv.gz",
+"bytes": 14844,
+"sha256": "29d7924226402750b2b5738ccc6a739010c329e129f74d87a2cdc28ddd0074ce"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-07-27.csv.gz",
+"bytes": 15134,
+"sha256": "04e66698bbbbcd3e6d477ddc158a6b9a570ed175f2997ca4ea542d1aff8ccca2"
+},
+{
+"path": "binance_um_1m/CFXUSDT/2026-08-06.csv.gz",
+"bytes": 17074,
+"sha256": "d3243e4b16f0d306bd3be92386f9a2be06dc2cdd5035e1f0cd0bc1798a5b2161"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-01-02.csv.gz",
+"bytes": 18317,
+"sha256": "a390c6c3e00a3921334e4cfa77b386cda3e478e903d09148def24afd911ddbaa"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-01-27.csv.gz",
+"bytes": 14575,
+"sha256": "e99481fb3f799904b8c4d1d3c8db7d490f62c32ee8a527be2708bcb403a84ef6"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-02-06.csv.gz",
+"bytes": 15724,
+"sha256": "d9e2ee6c413688f7c2a61ce727cd8b645a5a6f7f6f5c6a28019a61c9816cdaf4"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-02-26.csv.gz",
+"bytes": 13931,
+"sha256": "18917acd7f39bb86e1ded6db3fae8459b521c696d6d0e2af693118e7a50d7711"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-03-26.csv.gz",
+"bytes": 13686,
+"sha256": "b4a78654dc7b0c7b4a562f3388f8047a9f9cf1de64d99a63931fbfde88775a55"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-06-16.csv.gz",
+"bytes": 18732,
+"sha256": "9a77be0a49391fa0f71ba562ba97ea23c257f1870a1ee83ab71df6de1904eb13"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-06-29.csv.gz",
+"bytes": 19127,
+"sha256": "761226c338829144631a2539d061df96ffa166519df15579a181739e80492aa0"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-07-02.csv.gz",
+"bytes": 18485,
+"sha256": "db20b5498b2a751ac6f1b9083da3430b51f3f3cfa03067565dea41b9af4bde5b"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-07-07.csv.gz",
+"bytes": 20091,
+"sha256": "c11a3fe6f9308c7878c3c571e54fc39a5b3901393d2287d74d0a3f1773083b18"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-08-05.csv.gz",
+"bytes": 18306,
+"sha256": "565a487cc0bdf88bd18b04e4287d7c82265f0cb1bd098083f65f7a8124fa7f5c"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-08-12.csv.gz",
+"bytes": 19356,
+"sha256": "68a4dabb19e2092a471de610a131f3f53ebdb9f76194491b44c9b51a8e565d2a"
+},
+{
+"path": "binance_um_1m/CHILLGUYUSDT/2026-09-21.csv.gz",
+"bytes": 20549,
+"sha256": "f48d3aee6e8755fb95a414d633bb1c25db575d326d9e41c50fa6179f23b8d787"
+},
+{
+"path": "binance_um_1m/CRVUSDT/2026-01-11.csv.gz",
+"bytes": 11899,
+"sha256": "1011bce5653176f67d6fd4f15da5059def6e12cafaf050cbc50ad8fcbba72283"
+},
+{
+"path": "binance_um_1m/CRVUSDT/2026-04-18.csv.gz",
+"bytes": 12103,
+"sha256": "177b60f0f21dedc896a552ab874159afb8806f85f1540f8b7cdea4b744a6f203"
+},
+{
+"path": "binance_um_1m/CRVUSDT/2026-04-21.csv.gz",
+"bytes": 11935,
+"sha256": "528b4133b97c0a9745c82190d52180e28fc2e3d411f0258f090cac859c71e3f0"
+},
+{
+"path": "binance_um_1m/CRVUSDT/2026-05-22.csv.gz",
+"bytes": 17079,
+"sha256": "7840a12064c82d631475135bbac0c1ac4e4c5c0238bdb5fd1827a4b1cfdb3504"
+},
+{
+"path": "binance_um_1m/CRVUSDT/2026-09-29.csv.gz",
+"bytes": 20751,
+"sha256": "68a85da4b0e0332f16dde77b47fa3b858097d8dd1b0a999dc94c8455d26db7b0"
+},
+{
+"path": "binance_um_1m/DASHUSDT/2026-06-06.csv.gz",
+"bytes": 18511,
+"sha256": "b94be58ef751cdfdad05d3760424d0ddc56b009dd4725527d8521d080f538fee"
+},
+{
+"path": "binance_um_1m/DASHUSDT/2026-06-28.csv.gz",
+"bytes": 16773,
+"sha256": "b53e026ec01b5dff5faf0a39e01db83261ffd7cf0fc0fee1604dcf6c4d6beba2"
+},
+{
+"path": "binance_um_1m/DASHUSDT/2026-07-26.csv.gz",
+"bytes": 14481,
+"sha256": "11a936d32cc221c94109af62e057f49c50cdd67b92a81c93389b47686e0deafb"
+},
+{
+"path": "binance_um_1m/DASHUSDT/2026-08-03.csv.gz",
+"bytes": 15399,
+"sha256": "063d140dcf106d3d88abc2935bb96ad68184ba9959f0959bb48323612e73be25"
+},
+{
+"path": "binance_um_1m/DASHUSDT/2026-09-06.csv.gz",
+"bytes": 21821,
+"sha256": "042ee05e4203b5808e7d76b2b08bb7ce440b1517a53f66e1b8496af3c8657762"
+},
+{
+"path": "binance_um_1m/DOGEUSDT/2026-01-22.csv.gz",
+"bytes": 20052,
+"sha256": "dc58148de978a44c1e714d00e8f85899d91f0048da0c216e7c0dfbbe7a0ffa18"
+},
+{
+"path": "binance_um_1m/DOGEUSDT/2026-04-06.csv.gz",
+"bytes": 19527,
+"sha256": "4016dea6d9a8bbe7c12a4e362baf7fb7bcdc52ebeab6d7ecde70c79bed5a1692"
+},
+{
+"path": "binance_um_1m/DOGEUSDT/2026-04-09.csv.gz",
+"bytes": 19412,
+"sha256": "0346cd05e60653d2a082a13b6fb0f0aee39227aeea22bcc3fcbd0d1840fcccca"
+},
+{
+"path": "binance_um_1m/DOGEUSDT/2026-06-04.csv.gz",
+"bytes": 21415,
+"sha256": "646b8066479a30f2b5b12fbe46043ec8ce0d0a6a3d5a8d36f48a9ed56d3d64fe"
+},
+{
+"path": "binance_um_1m/DOGEUSDT/2026-09-28.csv.gz",
+"bytes": 21014,
+"sha256": "210eb442c2e895afcf692ab48ab13641191b41e7a2fba7ce67878a19f5fa9596"
+},
+{
+"path": "binance_um_1m/DOTUSDT/2026-01-15.csv.gz",
+"bytes": 16073,
+"sha256": "1c64ab2c6447c2212069a2d4a8f5ad4969088af2f614a86180575e64c0d01bb4"
+},
+{
+"path": "binance_um_1m/DOTUSDT/2026-01-16.csv.gz",
+"bytes": 15287,
+"sha256": "aa287086f2368fc17ec7c6129486ac263ccf5923cd0f281dee04fdc8bf6e7a18"
+},
+{
+"path": "binance_um_1m/DOTUSDT/2026-02-03.csv.gz",
+"bytes": 15888,
+"sha256": "25ad74119246d0304fe3df5453a3a622b3aabe23581537f1cea29fe65fb9180d"
+},
+{
+"path": "binance_um_1m/DOTUSDT/2026-07-15.csv.gz",
+"bytes": 12708,
+"sha256": "c4e4ef1b96a5920d686691eff0de3f3c243782a18d8796f7967151955daaa411"
+},
+{
+"path": "binance_um_1m/DOTUSDT/2026-07-26.csv.gz",
+"bytes": 17487,
+"sha256": "274f12134b64b9b456e8df7e908bd22bb356605449fc8b884bb73aa64771656f"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-01-05.csv.gz",
+"bytes": 19344,
+"sha256": "64e9d7c46fe57a3291862a80ab9adc1a94176004edb352e4b849ba525c260131"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-01-09.csv.gz",
+"bytes": 18657,
+"sha256": "8f56c63a0abac9f4b323ef4b69c2e75789ad6584447f6cc7f59c697a1d106d7e"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-01-26.csv.gz",
+"bytes": 17669,
+"sha256": "1499558252888efd85eb0d9fac686be491793caca3fa40588a74be6bb38defaf"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-03-19.csv.gz",
+"bytes": 16137,
+"sha256": "bfe405bbbeb9693efa56c6c0cabee155aede90a8aa6dd53063330f6e807603e0"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-04-03.csv.gz",
+"bytes": 14548,
+"sha256": "34ae26a8cbc951d0af702d93cf74eb2b6215a977fde3f2a89ac707e35cbce281"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-04-28.csv.gz",
+"bytes": 15259,
+"sha256": "f725ebbbd6f0981131557105cbe028f97bf857eb2da5665c84630845a85ad22e"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-05-02.csv.gz",
+"bytes": 14796,
+"sha256": "5dd83719dbeb4d45b2159e5379827f569535a88e000a1161f84a857e83c4b244"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-06-07.csv.gz",
+"bytes": 17668,
+"sha256": "0e59641b066f971b2aa5989386be3c9e1c26085a4d7e943ad35465147237dd2c"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-06-12.csv.gz",
+"bytes": 16781,
+"sha256": "c0b71507d579f5ce1950e2791e247a5da1d186f437ef186ca07c32bbec5f7855"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-08-06.csv.gz",
+"bytes": 14841,
+"sha256": "b5f320c2147f56858654a57b30ef352356054d4790e4f8eb73dc499e6bbe7fd0"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-09-10.csv.gz",
+"bytes": 18056,
+"sha256": "826ed045dc26b01bdfef368b82813ced35504f0f6752c60c68e13415e2a68044"
+},
+{
+"path": "binance_um_1m/EIGENUSDT/2026-09-21.csv.gz",
+"bytes": 18395,
+"sha256": "bdce93da5c7d2c65511ad550e119e76307f3a0f2bca2b370d2be86801135ea71"
+},
+{
+"path": "binance_um_1m/ENAUSDT/2026-01-16.csv.gz",
+"bytes": 16128,
+"sha256": "7f26dbbdb1b60eb7d6656a4a74be613cf1be312383d3ca97c4f3103f25f0bc8c"
+},
+{
+"path": "binance_um_1m/ENAUSDT/2026-02-14.csv.gz",
+"bytes": 15057,
+"sha256": "8e6ed0d3f04d3ae35db6ff84e1765cf13bdb4e15f6931ed7ebfa7db377bb6e64"
+},
+{
+"path": "binance_um_1m/ENAUSDT/2026-03-15.csv.gz",
+"bytes": 13947,
+"sha256": "edd1b6efb0fa62d17d5afc5f420efbd9508008d1fa36c35a740da4f4fcc1b5be"
+},
+{
+"path": "binance_um_1m/ENAUSDT/2026-05-17.csv.gz",
+"bytes": 19140,
+"sha256": "a14d9eae8ca260f4ffe85d7910fb18342d5d0a9cda72973f5afe03512ff7b8c7"
+},
+{
+"path": "binance_um_1m/ENAUSDT/2026-09-06.csv.gz",
+"bytes": 22289,
+"sha256": "b55c55651d8d66c6b5d84e50994991bd2d4ceecf6a350f1aca377a1307ee3a29"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-01-28.csv.gz",
+"bytes": 16507,
+"sha256": "88b1d1908089c955173d566222f2e731071c85f946faf3f09a8dd86c327c5ae4"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-03-05.csv.gz",
+"bytes": 16590,
+"sha256": "408b19471d6280a6193b9a0b15c35567e062a998ddd88a49e3335a2ddc1b7037"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-03-10.csv.gz",
+"bytes": 16500,
+"sha256": "5536cb74150f4dfc134d2a118fec34ca02c76c3cdc70f08a4c5d174b6b8493ed"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-03-29.csv.gz",
+"bytes": 14535,
+"sha256": "83cd1b5898efcc29982431a9347acd5f4387edfc47154c9800ded369e7348288"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-05-04.csv.gz",
+"bytes": 15997,
+"sha256": "4fab7307a78ccda01df0adcea454cf4c43af95d86f7091a06b1d399e56113a5d"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-06-08.csv.gz",
+"bytes": 15869,
+"sha256": "629cbdf5d7eaa09604eb52e2c4f6765f7588ae26b3d7e8b8f6bc5940dfc3aa79"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-06-11.csv.gz",
+"bytes": 15503,
+"sha256": "03c481bb02918c4853d0670e6c1f8179d42482f72ce6658b5d1fd72b3f2019e8"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-06-23.csv.gz",
+"bytes": 15620,
+"sha256": "c2af0c9aee4fe27c1f715515aaf566412d4d3061edc954cd9457f87efe8971e3"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-07-08.csv.gz",
+"bytes": 15092,
+"sha256": "dd46aa56d3fcd3af2ac5cfc94bd462cc5ef47ba1b84f64e8fefe54efde9bb7b0"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-07-17.csv.gz",
+"bytes": 17472,
+"sha256": "ec9d6b42b9129300a10677e56c204f930d369f4e5a992990955b9a7de770edb3"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-07-25.csv.gz",
+"bytes": 12883,
+"sha256": "526430cc2eeb8d1879eee5fa8a0602197932c49f2d3e484bceda8f09527c6a88"
+},
+{
+"path": "binance_um_1m/ENSUSDT/2026-08-07.csv.gz",
+"bytes": 12963,
+"sha256": "1ad499a30088dc083f0a86d414fa277a923508549facad0c7671a76e58a997b7"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-01-18.csv.gz",
+"bytes": 18244,
+"sha256": "51a413cfcd5df0556cc4391e3ac34096105c3f461b4419d30c20c8b86ac58ec4"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-01-30.csv.gz",
+"bytes": 19597,
+"sha256": "c64e8f20c831cd652a80c5d1810d4f2d912835fa4645f3444b8ba102e211950d"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-04-11.csv.gz",
+"bytes": 15672,
+"sha256": "dc6e2cc5ccbce83ecef9c1ba9d2eac9b8ab51bcce0e04e6b9eab6ba4a4bf9b49"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-04-14.csv.gz",
+"bytes": 17957,
+"sha256": "f64e2e6b97bdc52eac4fa0137956a647e73cb3e45f7a93e9edaecd589463211d"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-05-01.csv.gz",
+"bytes": 16379,
+"sha256": "ed9f730c0b09499c9667701396ef96e6b4538d66b975508cc96b20fcf8011b03"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-05-22.csv.gz",
+"bytes": 17644,
+"sha256": "36ae7eaefaf1968d1f425b8bd0888ddcdb739b9605b39b57320c00e4cfea76d7"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-05-31.csv.gz",
+"bytes": 17234,
+"sha256": "8e75036dd80f613d32cd60dd4da76544686a3d532389e89af7c380293676c239"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-06-10.csv.gz",
+"bytes": 17885,
+"sha256": "91c0041c763c61f71d726d2350551c98206cc1aa37df43f09bd9cca7d324fdc6"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-07-18.csv.gz",
+"bytes": 18547,
+"sha256": "0bd197aba3bb68c4620a6fe71dedeee9920d8cecc49adaa35eb91e93a9b58123"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-08-07.csv.gz",
+"bytes": 17684,
+"sha256": "1cf0a383183d09e4caefe88c732d0de6e9000c46ce5a3a102aa2c2e102865857"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-09-04.csv.gz",
+"bytes": 19088,
+"sha256": "6ea3cf16e648142ccb023233176def7157578336daf138673c3bad22def3ec98"
+},
+{
+"path": "binance_um_1m/ETHFIUSDT/2026-09-06.csv.gz",
+"bytes": 19166,
+"sha256": "5ec91d6dc7d59728695dfdb7bfde1056c2fe2a9c961097c2768e8f092eba1e56"
+},
+{
+"path": "binance_um_1m/ETHUSDT/2026-01-29.csv.gz",
+"bytes": 25604,
+"sha256": "b6bcc23529ee52311e6e396b42d855e14c9928d592f1b6cc31811d52eacb8d57"
+},
+{
+"path": "binance_um_1m/ETHUSDT/2026-05-16.csv.gz",
+"bytes": 22717,
+"sha256": "3d506be7fff183d8808704cf299af36971bd286d2bfadc2ec010b22268f76e3e"
+},
+{
+"path": "binance_um_1m/ETHUSDT/2026-05-29.csv.gz",
+"bytes": 24552,
+"sha256": "1dbcbb50ad0873b9b017eaaa63f6ac3e23c9659ec07ddaf4bff67281efa756b4"
+},
+{
+"path": "binance_um_1m/ETHUSDT/2026-06-24.csv.gz",
+"bytes": 25274,
+"sha256": "a8eec08663dc9dd69e1036cb71e5c5a01a230cfc7d200b5aac43305a7ce039ae"
+},
+{
+"path": "binance_um_1m/ETHUSDT/2026-07-24.csv.gz",
+"bytes": 23908,
+"sha256": "828c42605dad570ccf81bb579b1b05affef4b53abc8b12806d172bf604a99f45"
+},
+{
+"path": "binance_um_1m/FARTCOINUSDT/2026-01-20.csv.gz",
+"bytes": 19592,
+"sha256": "ff47c7db056df5d600f5281ec2b00e0c77611f7c78562ed4e9fcb884405026a3"
+},
+{
+"path": "binance_um_1m/FARTCOINUSDT/2026-03-22.csv.gz",
+"bytes": 17680,
+"sha256": "32191ceb4cef29cccd80adf2e4090be61d7ed5d36666a47795c88cc4f7309761"
+},
+{
+"path": "binance_um_1m/FARTCOINUSDT/2026-05-22.csv.gz",
+"bytes": 17478,
+"sha256": "acfca634f85db5abab6d0ec9a75ed3ba111fbc441d3b18c54ea7038ec6b81e74"
+},
+{
+"path": "binance_um_1m/FARTCOINUSDT/2026-06-01.csv.gz",
+"bytes": 17360,
+"sha256": "083177f10eb122ae6fbf536ce4d4fa0956e97caabf403810545675ba4676a74b"
+},
+{
+"path": "binance_um_1m/FARTCOINUSDT/2026-09-08.csv.gz",
+"bytes": 17611,
+"sha256": "7ddd740ed552a331bc332b3a07a9c700066d2bf69ba47b1310056ca80f5a6533"
+},
+{
+"path": "binance_um_1m/FETUSDT/2026-02-10.csv.gz",
+"bytes": 14517,
+"sha256": "471b7ab5c8f39f6b9b5b102231c99bca53528b52d1c810d7dc3d98042ca1ea68"
+},
+{
+"path": "binance_um_1m/FETUSDT/2026-04-18.csv.gz",
+"bytes": 16220,
+"sha256": "27fc27b7b5e5a6ec46c3343e3812f6e31e0fb2b4510e62ba4b26e3a573865586"
+},
+{
+"path": "binance_um_1m/FETUSDT/2026-05-09.csv.gz",
+"bytes": 16216,
+"sha256": "e03dff8922cec9951b66dfe174536ae7418f26310a9657188accc3dfeb2ce04b"
+},
+{
+"path": "binance_um_1m/FETUSDT/2026-07-05.csv.gz",
+"bytes": 15085,
+"sha256": "e2b2c7d0ff2afbc4e537c630f2fada7a44b5884c4ed6799ed8566ba5309eca7c"
+},
+{
+"path": "binance_um_1m/FETUSDT/2026-09-06.csv.gz",
+"bytes": 16035,
+"sha256": "963166cbf7019297bc86093201abab13124eef0f951be27e1643cb07f780a688"
+},
+{
+"path": "binance_um_1m/FILUSDT/2026-01-12.csv.gz",
+"bytes": 15469,
+"sha256": "13da3f9c20f542b6ac4dd5185b889d9eca4ae79ac5ea573e17bdb042776da380"
+},
+{
+"path": "binance_um_1m/FILUSDT/2026-01-23.csv.gz",
+"bytes": 15162,
+"sha256": "5985978d96a9d6211401e0d1a48b9b7a28c8d587e7b966564d8e247ca9dce3ca"
+},
+{
+"path": "binance_um_1m/FILUSDT/2026-02-19.csv.gz",
+"bytes": 13817,
+"sha256": "745631cd1d9bd0ec37f5256315879431647a3295895877d55531cdc13ab18bc2"
+},
+{
+"path": "binance_um_1m/FILUSDT/2026-05-31.csv.gz",
+"bytes": 14103,
+"sha256": "a99bb912be617a536c95b9a72eff548a7987e364a8af4ffba7f8dff40a3f2618"
+},
+{
+"path": "binance_um_1m/FILUSDT/2026-07-23.csv.gz",
+"bytes": 18289,
+"sha256": "e89730997986da4d14a259f82db74f6f53f4c17927eaa841f9aaaaef439655bf"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-01-21.csv.gz",
+"bytes": 16214,
+"sha256": "58a4d1a1f077d5170a87dfd91a7bbdbc93ecb78067f2f2a6d1b740b0f9fe41e0"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-03-11.csv.gz",
+"bytes": 14590,
+"sha256": "dfb420d1f9cd8794c3430cab34348d2b98cce4260c64d4c99733c004ee09c060"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-03-24.csv.gz",
+"bytes": 12885,
+"sha256": "5142c0c31db95066ddc27407dd4bd7efd9bebb3f7578776ec85c0631f765df38"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-04-24.csv.gz",
+"bytes": 14468,
+"sha256": "f2b43df17af6fc2240db258f8efaf9db451dbe03e738a7d81f849b5bd5d2347b"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-05-20.csv.gz",
+"bytes": 15580,
+"sha256": "f34083dd7e465a665e68e338b5c1e086eb64bb0266b57528466715ddad03ca31"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-07-01.csv.gz",
+"bytes": 15493,
+"sha256": "cd1407a5a979543c35e04b4bfb828e6adf177fcaa14226762f678dfeb98dbf37"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-07-14.csv.gz",
+"bytes": 12606,
+"sha256": "80002fa8f2635907bcc5996e79348f9af96e974eee98f108b32b752ddf4427fe"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-07-24.csv.gz",
+"bytes": 12294,
+"sha256": "c9944ad92f99eca5868ce6fa1db3297ca1a5903ecfbe9df219a14cdf433fd18e"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-08-07.csv.gz",
+"bytes": 12155,
+"sha256": "0e2e1a8b946712eff2842ff8836cd1271e308e3a90b5308fa0b5912c43ca6819"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-08-26.csv.gz",
+"bytes": 14902,
+"sha256": "c26808f33fb9ba0d50c462a839df299899e464237faeb0881fb5d215402e9ebf"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-09-11.csv.gz",
+"bytes": 14139,
+"sha256": "a9faf8d4b2d3ae96e039b5dbbef53b67bb04ba3c4fef34b2df1fa976bc45636c"
+},
+{
+"path": "binance_um_1m/GOATUSDT/2026-09-28.csv.gz",
+"bytes": 15784,
+"sha256": "9828a2f5bc2b8064ae6e838c30525e5080e82cc6db2159dfdb90bad230d14d5e"
+},
+{
+"path": "binance_um_1m/HBARUSDT/2026-03-15.csv.gz",
+"bytes": 18650,
+"sha256": "74908b7c58eb714ca347347c5b6cc034498824de286e93294c6d62b0c8daa156"
+},
+{
+"path": "binance_um_1m/HBARUSDT/2026-05-19.csv.gz",
+"bytes": 17269,
+"sha256": "ed4412b0fa83973553259560c30868a30e74eef40bbc3aa85ee1ca93c4916c2c"
+},
+{
+"path": "binance_um_1m/HBARUSDT/2026-06-18.csv.gz",
+"bytes": 18338,
+"sha256": "1eb26d4e2d15b9ae6b0e078985f1eba49549f61e1883830690e7d9c84ed3c856"
+},
+{
+"path": "binance_um_1m/HBARUSDT/2026-07-14.csv.gz",
+"bytes": 17009,
+"sha256": "f7094396dffd88f8be054495adfa7cbdab466d7c09e2053082f7a80c4a6f1e0a"
+},
+{
+"path": "binance_um_1m/HBARUSDT/2026-07-27.csv.gz",
+"bytes": 16762,
+"sha256": "d4c1c607bb44aa125651488fa2571c50787e95a7e046c400e9ec44c63067d192"
+},
+{
+"path": "binance_um_1m/HYPEUSDT/2026-01-23.csv.gz",
+"bytes": 22622,
+"sha256": "f9fad68d16d5aae24262ca317781a92515e1effbceec6532924aa9de1717a2a4"
+},
+{
+"path": "binance_um_1m/HYPEUSDT/2026-02-03.csv.gz",
+"bytes": 25608,
+"sha256": "329ba01aef9ed1db67436bb2e9974ebb96ecd50a772ed80bbbd073f4c93a5400"
+},
+{
+"path": "binance_um_1m/HYPEUSDT/2026-03-04.csv.gz",
+"bytes": 23534,
+"sha256": "fec0aaa046984b40448eb18ab1b7b30c161e14e86477864398ae85bd5f0657ab"
+},
+{
+"path": "binance_um_1m/HYPEUSDT/2026-07-05.csv.gz",
+"bytes": 23201,
+"sha256": "a086e209d71307f027828ace35906673d44c257c4ba79823088049343fb6de5a"
+},
+{
+"path": "binance_um_1m/HYPEUSDT/2026-08-23.csv.gz",
+"bytes": 24780,
+"sha256": "f6193e60ab752b2499dbbfe8f90672d18acde534d6c51a9dfdba3a9752c5f98e"
+},
+{
+"path": "binance_um_1m/ICPUSDT/2026-01-05.csv.gz",
+"bytes": 16652,
+"sha256": "6e6744613917ae190792f0605d1718c38b36e6d74d285b3efab1355d3b0862cd"
+},
+{
+"path": "binance_um_1m/ICPUSDT/2026-03-19.csv.gz",
+"bytes": 14186,
+"sha256": "c20f088db45f7ddeced744f144b724a26448589a9243e2790004144ea965e3d1"
+},
+{
+"path": "binance_um_1m/ICPUSDT/2026-05-11.csv.gz",
+"bytes": 16845,
+"sha256": "e56adf4d6f31e18741b2c497c16e79ce365e3f905c2678faa5213d2b4678a2be"
+},
+{
+"path": "binance_um_1m/ICPUSDT/2026-05-20.csv.gz",
+"bytes": 14481,
+"sha256": "45afc1433d575a60fe74ad727cb9152349b9053252bbad18a34be88e8dd88224"
+},
+{
+"path": "binance_um_1m/ICPUSDT/2026-05-22.csv.gz",
+"bytes": 16870,
+"sha256": "48a98e5d16603fdc70ad22a7c7d0578ffa05ba575e2fe1511024f5ca5e34bcb1"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-01-01.csv.gz",
+"bytes": 14940,
+"sha256": "c91265f8ceed21e31592a5e260bf99aaa6519f2c06dcc54888965b6b5cc13b21"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-02-08.csv.gz",
+"bytes": 13014,
+"sha256": "c628e86d745d5bc7831e17156c5b4f9de4aa03a0c4d9cddc05f2a4bd1a6505e7"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-03-12.csv.gz",
+"bytes": 13917,
+"sha256": "055e2bec6dab217444a5ea78e417c50af1130f1a6b2645a57efe8928d62e60c7"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-03-22.csv.gz",
+"bytes": 15253,
+"sha256": "97a9cafa8af63cdfd3a499771c2067426ed0e2c463d329bce3f1605a382a2e7f"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-03-29.csv.gz",
+"bytes": 12177,
+"sha256": "874c48cb7b31bfb93d6caa0b20942196d130d86fcefff5d9e63fc918452a131b"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-04-17.csv.gz",
+"bytes": 13924,
+"sha256": "02937169575a6c7cfb69e975e036cbc8bf41b3dc36c48d879674c9323facfafa"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-05-06.csv.gz",
+"bytes": 13056,
+"sha256": "fd78f47842a084fb29b0a38331c4c98bab45d6713f0794e5b12151d20f0b7e36"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-06-27.csv.gz",
+"bytes": 10968,
+"sha256": "d6d83ac5c0232e455f590666b59bbb28188462298d9a05b250d3906d86d20d67"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-07-05.csv.gz",
+"bytes": 13237,
+"sha256": "d5bb9c81c628587148dbb71bf60be485e59cb21b647fd5e41240b160da6382ad"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-07-26.csv.gz",
+"bytes": 10334,
+"sha256": "53414dbeaf49e019c41bc34433fe2d871d88db8c449b5ce8cf8c44b32b12abce"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-08-18.csv.gz",
+"bytes": 11770,
+"sha256": "f41ca91bf794ab74dc718a0a7830d6f32b01a4a14ac1b3c3fe215f1e50050efb"
+},
+{
+"path": "binance_um_1m/IMXUSDT/2026-09-17.csv.gz",
+"bytes": 11268,
+"sha256": "beb7792effde4b1c6effe8c4fcc19a6ffd4dc270c0a48a0c91ae74b8201d4f6d"
+},
+{
+"path": "binance_um_1m/INJUSDT/2026-04-02.csv.gz",
+"bytes": 15294,
+"sha256": "ba6e7ccb693bdbf67c0b24eb0e24096f8cd01891d7a3208f03f922ab10ba2be6"
+},
+{
+"path": "binance_um_1m/INJUSDT/2026-04-27.csv.gz",
+"bytes": 17605,
+"sha256": "5b04f2fc83000a303f1143ce627aa71cb99586f649ec3e31aee4cb8341ee9fce"
+},
+{
+"path": "binance_um_1m/INJUSDT/2026-05-10.csv.gz",
+"bytes": 16907,
+"sha256": "d49f6f4962d6242804e6a7cbcd8c66a97d260bffe01b83d4752935438164d9b9"
+},
+{
+"path": "binance_um_1m/INJUSDT/2026-05-25.csv.gz",
+"bytes": 19492,
+"sha256": "45df26a23a8422c10a36e68aa9468e441d8f92f9a8e2926ee8ace92fbe415e31"
+},
+{
+"path": "binance_um_1m/INJUSDT/2026-09-12.csv.gz",
+"bytes": 17871,
+"sha256": "59d687a2d2385d4aac80baf0d936fef88b9bebddba4ca47e81ee80c979419a6a"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-01-18.csv.gz",
+"bytes": 18506,
+"sha256": "57674daacf1ec6fdc1e4a8803cbe6b1745b7f1b79559a1a1e45236178948ca1e"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-02-22.csv.gz",
+"bytes": 14974,
+"sha256": "596b7842914091e7d3f06a7e87b311f85902351c731a25532bd66255e9201d4d"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-03-02.csv.gz",
+"bytes": 17290,
+"sha256": "caa3439d9a470ff6d71177f42714e92b6af31b056191c9717b03b3622cf6740c"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-03-16.csv.gz",
+"bytes": 16122,
+"sha256": "634b91bff8497f4c671904f56e9b1fbc2cb168b0e7ba752399f73d70ed6028b0"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-03-18.csv.gz",
+"bytes": 16004,
+"sha256": "114c8f7380e3c40643ae4b5bace01c0cba1af6b12f6159e0a22ec4b86f6a010a"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-04-19.csv.gz",
+"bytes": 18048,
+"sha256": "95b03df0df0ae490c93193a73799a175fb1b819b5a09f561cc54f2d2fecb8545"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-05-07.csv.gz",
+"bytes": 17473,
+"sha256": "90acd82357aab58b789208d8d30c2dbcd5cb6a1127948525217eac1b044b84ef"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-06-03.csv.gz",
+"bytes": 17685,
+"sha256": "32538f9fb8cafa86acbd53e0fb7a1564b118861b83bd2f12a0fe25cd19d1669b"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-06-06.csv.gz",
+"bytes": 17384,
+"sha256": "347f4fc3f1b8a9213e18eade935973788c3e86f458798f82f0aecf34a6b9a30d"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-07-24.csv.gz",
+"bytes": 21202,
+"sha256": "76510f07ba03579c0ffa02737ecdf1484d05df3750079c0a61f975d01126b36b"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-09-04.csv.gz",
+"bytes": 16011,
+"sha256": "0b4ff5ca08c300637f18456f97f3027baba1c90010fc46fd495a4a3042cfe459"
+},
+{
+"path": "binance_um_1m/KAITOUSDT/2026-09-30.csv.gz",
+"bytes": 18189,
+"sha256": "5305690a42619c225a0df0d71a17ce841c4a1d8a92b13b93c3481b77364e36d0"
+},
+{
+"path": "binance_um_1m/LINKUSDT/2026-02-03.csv.gz",
+"bytes": 20725,
+"sha256": "e1149f34704ef709e068bfcb818cd3448554269e8fe645687007afc722c324b6"
+},
+{
+"path": "binance_um_1m/LINKUSDT/2026-02-27.csv.gz",
+"bytes": 19582,
+"sha256": "7b66b678fdf61105ad60be484bfc90267e99e599305497daffbb6a5462f4fb17"
+},
+{
+"path": "binance_um_1m/LINKUSDT/2026-04-16.csv.gz",
+"bytes": 19414,
+"sha256": "a084b95cbce90b22e5e83d47fa00ece2eec6ac0d3f1ea5a077dc79a965a64576"
+},
+{
+"path": "binance_um_1m/LINKUSDT/2026-05-07.csv.gz",
+"bytes": 19450,
+"sha256": "e4d8054b9a42eb7b52750afe2f7c7751f368086f72c954ee778e6d477d549b2e"
+},
+{
+"path": "binance_um_1m/LINKUSDT/2026-09-08.csv.gz",
+"bytes": 20151,
+"sha256": "c2ac3de465d2d9bcd5327548db1e733d40df170b7291eb63e89f2e21a1d04f0e"
+},
+{
+"path": "binance_um_1m/LTCUSDT/2026-01-04.csv.gz",
+"bytes": 18110,
+"sha256": "d18c516016e329c7adfd50418264dedef00f0dac9c0a6d66c880a829fee8d6eb"
+},
+{
+"path": "binance_um_1m/LTCUSDT/2026-08-05.csv.gz",
+"bytes": 15913,
+"sha256": "5f26de2aba51884d49f1be7d2bb66a60e3772c9c7f7982f2b0f799024acf80f2"
+},
+{
+"path": "binance_um_1m/LTCUSDT/2026-08-19.csv.gz",
+"bytes": 16676,
+"sha256": "ac25f9611b37237f7754907491f6380f0d6a5f831d8631153edf1abb96de4eef"
+},
+{
+"path": "binance_um_1m/LTCUSDT/2026-09-22.csv.gz",
+"bytes": 19830,
+"sha256": "d5cc525080c63f4650bd5326f2056cf6487bea40146c1e90810d954efac1aed1"
+},
+{
+"path": "binance_um_1m/LTCUSDT/2026-09-29.csv.gz",
+"bytes": 19087,
+"sha256": "51ba775c67de5ea5a3c0ea81eb435f6daa55558e8044877b22e9cac0853677d3"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-02-13.csv.gz",
+"bytes": 15111,
+"sha256": "b6f2c6f3163574b640e68b48cd645a151afbf0f81cfe49da11d9d70d77699e67"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-04-07.csv.gz",
+"bytes": 13958,
+"sha256": "bbf4a4d1b7ac521d7c00b6c7cc5eafd2670da43e30ac142ecbb8794acf9e2178"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-04-17.csv.gz",
+"bytes": 16792,
+"sha256": "7e33d7b33b615d19506ad58e29da55bdbe29a01a42158ee0ddfdbda015e15326"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-04-20.csv.gz",
+"bytes": 15188,
+"sha256": "d24bd5cbf00fa509bbdf461576b15afa9425c4eaa7c74f42708c1ff762173aa2"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-05-12.csv.gz",
+"bytes": 15052,
+"sha256": "d829f29cf8165bb3489cd44c21396dcdb548b7e8783f0038fda3e07805db4a67"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-05-29.csv.gz",
+"bytes": 13894,
+"sha256": "78d119ce2542687ab9de25a7125a35cd98a96ef18bc57d55b7301ea35e67fb10"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-06-03.csv.gz",
+"bytes": 14955,
+"sha256": "2c1b5f8ab195e406d2a43a3e20084a20c5c9c99c498bd5e7b493a00049d4f377"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-06-07.csv.gz",
+"bytes": 19894,
+"sha256": "0dd5838e3bfa91cc6620f62c4c6291bba8c6ffd59e524eb7ee6b09ae6238f04a"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-07-11.csv.gz",
+"bytes": 16992,
+"sha256": "2e01c14007615fcd153d7cd2f2001ed001189181a55829d484d372ebfa6655c4"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-08-18.csv.gz",
+"bytes": 15891,
+"sha256": "eaf0f407bcfc2e19f07951b9654c7ada3fd817dd7d83a2f82c09214406fb1bff"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-08-26.csv.gz",
+"bytes": 21923,
+"sha256": "84e7307acd8832f9409b6199ee457b88b35def70abba3b759a8e7fdb5f6093f5"
+},
+{
+"path": "binance_um_1m/MELANIAUSDT/2026-09-11.csv.gz",
+"bytes": 20689,
+"sha256": "154d40bf5933f8dd2c20d0f21cb40f860e94e11c9111cfe2f7a7b066c67f2c33"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-01-03.csv.gz",
+"bytes": 19836,
+"sha256": "a6a9b2698f62c01496476df3b8b898be176018e0a14121858afd324724792620"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-01-21.csv.gz",
+"bytes": 17259,
+"sha256": "71fb23e9a97957e8c2c1c767e79dd93a4c8cb89cf3c7a9339c012d6f4dfb253e"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-04-03.csv.gz",
+"bytes": 18977,
+"sha256": "1c3848a1793d6d39b6dd7d2ee5cfa531ab040ef3d3855e41bc17987733f148f6"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-05-09.csv.gz",
+"bytes": 17603,
+"sha256": "6cbfb80aa02d874c471d31575d5e9cb82a65b18f2bdeeec7a58263af0b095aad"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-05-26.csv.gz",
+"bytes": 17285,
+"sha256": "bab5ace9823bc77f0e76f5ac8c5e7b3c55e83b979236830600183cc112f22238"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-06-03.csv.gz",
+"bytes": 17318,
+"sha256": "00b26761e4d5a1086202ec39f5187a6ad3912639d91d77ffcfed88ebc70f7138"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-06-20.csv.gz",
+"bytes": 14216,
+"sha256": "5f4c3c8a85119840b7a29bd9d7e28a07b6350e30c539032b57c0d982358652a7"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-06-21.csv.gz",
+"bytes": 14905,
+"sha256": "56ed2a1ca0119241126dbccbca5a97f3bf70aec6efbdabca8ed6d11d60f4ac82"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-07-08.csv.gz",
+"bytes": 17952,
+"sha256": "b7ed98bcc8728c4a3e94256017292605e9eeaff0b6ab8355c33bda6075450734"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-07-26.csv.gz",
+"bytes": 14076,
+"sha256": "8776e20f0425e9f5d6f4adccaa7da375dd5356e5f76e9d92b29e7c9b7c3f517f"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-08-20.csv.gz",
+"bytes": 19295,
+"sha256": "0c7e64f6ba19648103b0ee9a5a17d6c9e2e8dd4324cc15cc51cd3c94813e0864"
+},
+{
+"path": "binance_um_1m/MONUSDT/2026-09-19.csv.gz",
+"bytes": 17679,
+"sha256": "43c9c5aff0d18b627c93a2839f805a67d1841d29611de115ce78ed7bac9f8809"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-01-01.csv.gz",
+"bytes": 16804,
+"sha256": "7cc8ef70d67d95b73cc0dbf6828c9b11e1aafb102352cab8561e52a4963c5613"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-01-25.csv.gz",
+"bytes": 16868,
+"sha256": "fe0ebd8ea2b027a44d2c9e24d20b49957f222e2db496b6a32f6319c26eeebee7"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-02-07.csv.gz",
+"bytes": 19270,
+"sha256": "ff4515cdf1fc527a1437ddedd5206b04e28881a65571f26447ed5a613d0f7933"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-04-01.csv.gz",
+"bytes": 20232,
+"sha256": "82802111452cba09b3e62ba51739681655b89f2d9c6deb92f10f2b4de02134f2"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-04-08.csv.gz",
+"bytes": 19803,
+"sha256": "adbb5d78e05abaefd778038781787ff59441a37157a53916aa2017f11c8a873d"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-06-01.csv.gz",
+"bytes": 20703,
+"sha256": "6971569805d5e1763d59d4a33cfcb767c300545e193141270604638f4555539a"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-06-06.csv.gz",
+"bytes": 19407,
+"sha256": "d08093d7888ee158fcb606bf6a95f1d382f75f4540bdeaf59957414c801e4e7a"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-06-08.csv.gz",
+"bytes": 20731,
+"sha256": "1d36b7918713517a41bd0c76d41ba5eb1fe9fd39ae5f7f6d2eb5b885f88e7082"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-07-17.csv.gz",
+"bytes": 19902,
+"sha256": "32194a14898baee589714aa1e909f972306c780de92b7a172fdf595f364c3437"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-07-23.csv.gz",
+"bytes": 19526,
+"sha256": "6897f7413b350e946d92fdd5d8c9ac14147d8bffbaa0c06896c3c18e00d99acc"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-08-07.csv.gz",
+"bytes": 18007,
+"sha256": "5a265b413b79fc48a45de178c8d5a07838582a5e271110c95180632264898b8d"
+},
+{
+"path": "binance_um_1m/MORPHOUSDT/2026-09-08.csv.gz",
+"bytes": 20341,
+"sha256": "e1ef8f04cf2225bfe875246f1a440b52a37ca20ceac236692fb95aa5bccc1f92"
+},
+{
+"path": "binance_um_1m/NEARUSDT/2026-04-16.csv.gz",
+"bytes": 14209,
+"sha256": "8cee3da533ba3464905834fbab5ba8fb1f530cf8a467c3bc2723d2fe97034248"
+},
+{
+"path": "binance_um_1m/NEARUSDT/2026-04-29.csv.gz",
+"bytes": 13108,
+"sha256": "0ec23f39197a6a437cad51c7cdb7653c2c96929c0fdc7dff76bef77a4cb873d5"
+},
+{
+"path": "binance_um_1m/NEARUSDT/2026-05-06.csv.gz",
+"bytes": 15956,
+"sha256": "7368a8bfa0c693f0bbd0c55c171b314afc93426f02fdd9a9aabaf18c94483b90"
+},
+{
+"path": "binance_um_1m/NEARUSDT/2026-06-12.csv.gz",
+"bytes": 16368,
+"sha256": "f2c698fca923b083c5b6c1830561799cb782a32d73fd432a9f5ac4c497b44dfe"
+},
+{
+"path": "binance_um_1m/NEARUSDT/2026-07-21.csv.gz",
+"bytes": 14532,
+"sha256": "2ebad95c41e31a82c65a11843fb69b211643fcfcdf6223389b8a13f1dd72981e"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-01-07.csv.gz",
+"bytes": 18300,
+"sha256": "416a9284e26fc23380193b72dca084755e8472e9abf49284edfe55110abf3236"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-04-28.csv.gz",
+"bytes": 22197,
+"sha256": "3782286de006f9a3ba788eb59ae8874f73e4c54802e206af655b9cbe7b2faeec"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-05-10.csv.gz",
+"bytes": 22347,
+"sha256": "03999e9299e0b9dfc8f35772e52944ae1b8143837b3c60ac9342e8d9a6776e31"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-05-13.csv.gz",
+"bytes": 22918,
+"sha256": "6422cb846d660b8542c4822ba0bd0ac76e83f4184fc4733d626fd35bd8f68325"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-06-01.csv.gz",
+"bytes": 22000,
+"sha256": "c2a3d8cbe12cd48182a05680bbc152d4ecc9f802c416e8f1bac4da42d93a3703"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-06-21.csv.gz",
+"bytes": 21520,
+"sha256": "a34b6359d07f8ee6cce07f539ed8bdfd657a4c27ed0cdee7417b5f435cf30b5d"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-07-14.csv.gz",
+"bytes": 18781,
+"sha256": "98874cd7caa81fa76050283590fef484a0df95b660b2c228936e044c9381bf91"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-08-03.csv.gz",
+"bytes": 19266,
+"sha256": "d66c7b286f88ead09dda32317fc96d2e979ae2ea15fc81119d336f1c11882a74"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-08-22.csv.gz",
+"bytes": 24720,
+"sha256": "621fd5050f1e6eeae95733d825935a1c9e394e0811f7aca9e9f6e748f9837f23"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-08-25.csv.gz",
+"bytes": 22556,
+"sha256": "8cdb6c3276eab52c8dc9297524452a3e892e622f2a1f3f311d870a53db430bc4"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-09-05.csv.gz",
+"bytes": 21456,
+"sha256": "85083b200ae679318c18a22248b120f84e294f428a8f6f9d1512470f87b1a25a"
+},
+{
+"path": "binance_um_1m/NEIROUSDT/2026-09-25.csv.gz",
+"bytes": 22042,
+"sha256": "9f685e49b226c4a82ed8bb4718577d5f6324f4c686a9efe91bacddcb4874fd1d"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-01-01.csv.gz",
+"bytes": 19722,
+"sha256": "14730eb5c66a0e91bb26e99166ac0d840072f66997fee0e05f32b68f1dabffee"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-01-09.csv.gz",
+"bytes": 19443,
+"sha256": "826fffce60892ca570db1d39fdf451d2611c7a7a735e0fc30154e5e0db2d4cd3"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-03-20.csv.gz",
+"bytes": 17771,
+"sha256": "d1021821764f67e0e9ddf978b16fc3fdb47d40a9ad39ae3c046d9403553b9f10"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-03-24.csv.gz",
+"bytes": 17827,
+"sha256": "f74831d173d9457559e9d18aefe2258eacc1173ab8e2350a5dd34b464cbf4b04"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-03-31.csv.gz",
+"bytes": 17345,
+"sha256": "a252c04be99a50dd3de6ed5c2b4b8b1d04d3488a730f40ae68213e8c2ace2a91"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-04-25.csv.gz",
+"bytes": 18497,
+"sha256": "14ccef4b6b3650a7d114266dd1e249884be31ead1dd76d301a71dacfc6c8c014"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-05-28.csv.gz",
+"bytes": 19547,
+"sha256": "999392b30fc9b4020792b4ba56241576023f8c62dd8f195ffe9e22d6d081aa26"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-06-20.csv.gz",
+"bytes": 17431,
+"sha256": "bea2be421f6b233fecf78adb7880f6da846986fbd03a81a59d8207f63d746c03"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-07-01.csv.gz",
+"bytes": 18538,
+"sha256": "93ec3a765f3557c02f72b4a8114ea69e67338a656f71c4815690e191238f2f1e"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-07-03.csv.gz",
+"bytes": 17810,
+"sha256": "513ef8a24757bcb21bdbdd40a21eab262f11cabf201a245dacd664331c6294c9"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-07-30.csv.gz",
+"bytes": 16471,
+"sha256": "1c4b203bb75bae911681d7f792d344f19bfeb1e9b7bc2d3e3c37f2b2f594ad99"
+},
+{
+"path": "binance_um_1m/NOTUSDT/2026-08-15.csv.gz",
+"bytes": 18880,
+"sha256": "2f4e7297538bb76dae57ec57250bb1f545b2b61b70325de93a247dbfc8d36b42"
+},
+{
+"path": "binance_um_1m/ONDOUSDT/2026-04-07.csv.gz",
+"bytes": 17187,
+"sha256": "1eee4e630af6a40f98e0a93a8f5b44b4405df8f05e9bcd35e345a27cb5e059ba"
+},
+{
+"path": "binance_um_1m/ONDOUSDT/2026-05-24.csv.gz",
+"bytes": 20779,
+"sha256": "833c5b482bf36cbb3b89b41559357ac2315d7cedff46df8138d1d6cf0dc172c6"
+},
+{
+"path": "binance_um_1m/ONDOUSDT/2026-07-11.csv.gz",
+"bytes": 16929,
+"sha256": "42ecdfa699af254ed09fc36f5b94c7223010e790e03aa1267362b8bfd03c1cd9"
+},
+{
+"path": "binance_um_1m/ONDOUSDT/2026-08-25.csv.gz",
+"bytes": 19506,
+"sha256": "7942b49cba4ebe2a989c603a3c444894a5d43c5a48fd4ebcf82901af9bfdb128"
+},
+{
+"path": "binance_um_1m/ONDOUSDT/2026-09-24.csv.gz",
+"bytes": 21921,
+"sha256": "73ef4bc91dbb37dcc96b3036f7f1e329955c925e3831721724e0b08707dbf1ba"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-02-06.csv.gz",
+"bytes": 15163,
+"sha256": "0c6d2e3848fc66736c842133233ed97eaee98bb0c7763dcf2c9840dd2811efe3"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-03-06.csv.gz",
+"bytes": 12969,
+"sha256": "37e6c0a9d75e7170b05b4d5a7e54f8e506a9dd4d693146bb282a5cfe6fb5f813"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-03-28.csv.gz",
+"bytes": 12876,
+"sha256": "d2e797b3eaba05aa42a2a8ebeeb17146ddbab17806c6a62571ce812952ecd5bb"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-04-20.csv.gz",
+"bytes": 12565,
+"sha256": "7138ebfe6e32bb8f0d7c535ec4538df07b4833ddd9ce7329fedaaedf5eaa9e06"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-05-31.csv.gz",
+"bytes": 11026,
+"sha256": "cc986df7ec3f619b4b184364db4d7a55599f3a2a8db88916980d0394a71e7254"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-06-01.csv.gz",
+"bytes": 12306,
+"sha256": "508835660326a53c187e57f4c06f1aa2c43c5234f27b3803ac7fe0520495f4e1"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-06-03.csv.gz",
+"bytes": 12903,
+"sha256": "3c5749ffed68fb43ea7e022b7f2c9f96d78699e577a0ae4f07d4fa7bd29711cc"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-06-17.csv.gz",
+"bytes": 18633,
+"sha256": "c178970804a3f95cff0fcd98ac8b70796e232de8a103403886d088fa83608818"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-06-27.csv.gz",
+"bytes": 16296,
+"sha256": "60edb6a336de0b1448af284bef2c915845a20b513e642ea2eef418cc20c4d146"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-07-15.csv.gz",
+"bytes": 17166,
+"sha256": "52b9b9d95bd81501bd2eeda8a21b4a037e902ca592c2ee4c25ca49de1d0b89c2"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-09-14.csv.gz",
+"bytes": 19735,
+"sha256": "8eb0a6cdf321d0db5659259450812a9e66f46d5cd16587129c62abb629be1715"
+},
+{
+"path": "binance_um_1m/PEOPLEUSDT/2026-09-15.csv.gz",
+"bytes": 19253,
+"sha256": "78d43ed181eac92adbf47ca50583424b1c2405e3c8e37d00e57da139a3772e2f"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-01-02.csv.gz",
+"bytes": 13494,
+"sha256": "39372739d5a053586ad1ce259adb502a929c4d3ec062fffbd22407ff2c2adfa6"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-01-06.csv.gz",
+"bytes": 14220,
+"sha256": "df069ff795eb1ab967e4a6b67058b118385eb0d0af70761efe279069272b0612"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-01-16.csv.gz",
+"bytes": 15743,
+"sha256": "a217a854c383c9eadd1515acfeeae469c2bc6574580ff1aff82eb293d4b16868"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-01-19.csv.gz",
+"bytes": 13974,
+"sha256": "8afd4556b20f0d2496fc91bc835abf66918fd6cf0bf26b5e1a0fc262cd863b81"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-02-08.csv.gz",
+"bytes": 12394,
+"sha256": "a5b790eb234a6ed9b569994d733ede1a3ef138374db8e7125c67b636df8cdee3"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-02-12.csv.gz",
+"bytes": 18127,
+"sha256": "65479fc7e5f82df3a873fa06a85f277b2ba3748a5a2d70519f9a8db54a47ef38"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-04-16.csv.gz",
+"bytes": 20939,
+"sha256": "e359bb0b4b87892b032891801e24d2c5ebf1feaaad06f6f8f86a36751902b112"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-04-24.csv.gz",
+"bytes": 19680,
+"sha256": "1b1e3950a17194e3693ef02ce858b5969027c02a914686d9c8c8d6d8c9a3c7f1"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-05-31.csv.gz",
+"bytes": 19156,
+"sha256": "4f284aff0ef19942b7f7be6b339cd09f461797e0cbe7842ef559d71fa86e236f"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-06-06.csv.gz",
+"bytes": 19409,
+"sha256": "cec691674736053b3262687dc623c2797107d7a3d7a3fb0b43c75fdbb67211c6"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-07-23.csv.gz",
+"bytes": 15830,
+"sha256": "bc49b728c4a669b77018c2a48e1966a0e398a7b76b6d321a2eb3159cf7c949af"
+},
+{
+"path": "binance_um_1m/PIXELUSDT/2026-09-13.csv.gz",
+"bytes": 17283,
+"sha256": "c3ee9b9eec090274c671958ea075defd27d8d8215815a4159b2ab8c0bb335a41"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-03-24.csv.gz",
+"bytes": 16801,
+"sha256": "d7596f10a661d3b1299fc3a0994a285cb4d57470664d5243e5703b0b1a7d6b94"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-04-05.csv.gz",
+"bytes": 15124,
+"sha256": "73e584cfcdc3e5d6d9d5440a0666fc7318161b06490a8c71de4e167e5410757d"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-04-08.csv.gz",
+"bytes": 16929,
+"sha256": "1db5a9f3b933269ec30923185d47f07e5b0d35193913c3e5f12490e8d6dd7f9a"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-05-07.csv.gz",
+"bytes": 19469,
+"sha256": "a6eee9678586910eba473b28a640716a358442fdfc6831695cdf502d5bef30d8"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-05-13.csv.gz",
+"bytes": 18802,
+"sha256": "ba88c98bac5bb3fbd4e87815f32356b4a82be0fa4460df51b36a4adf9d4bf53c"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-05-15.csv.gz",
+"bytes": 19694,
+"sha256": "caa5b6c14a41c3d868382225ef5cf1c38377beadabb20ffa2d9c6f6b2ec70fcb"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-05-16.csv.gz",
+"bytes": 18902,
+"sha256": "ece4bbaf22ed4fae65221395b941c0d44ca4b10abae05b502f00b5552c4ba2aa"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-05-25.csv.gz",
+"bytes": 18384,
+"sha256": "9421b2cbf879855cdcdd7cccd28db2c9eaa38eb8b51f8e932815b3f13c34f251"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-07-03.csv.gz",
+"bytes": 17562,
+"sha256": "52733be1a42a4c863dc4d7571e9cd186126f36b30c344c991a2f0213e1d20001"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-07-16.csv.gz",
+"bytes": 15176,
+"sha256": "f9bbae3d5d3a8c30a5380b0698c303954030b8c2ca7441015b4ad5bd3f29d760"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-08-24.csv.gz",
+"bytes": 18288,
+"sha256": "8ab4f3776e41c01c898c4c2b4f7affc9f812441f3a0ea00d8a241fc4d51050b7"
+},
+{
+"path": "binance_um_1m/PNUTUSDT/2026-08-31.csv.gz",
+"bytes": 16627,
+"sha256": "08d8b8b755fa1c3f6ec373c7afe2c3873957ca38d198317bfbea7372169456c8"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-01-09.csv.gz",
+"bytes": 16572,
+"sha256": "bd16e436b2f3b5fc7c518bb0760291c9c67ff32a6dedcc80939af89545ecefb2"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-02-16.csv.gz",
+"bytes": 15062,
+"sha256": "1f66694c4f1511ad2bc7a9e0ae2236517ffca13bc1f9fb1f4bb875ac6c26da23"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-03-02.csv.gz",
+"bytes": 16078,
+"sha256": "90e0902e29c320cab47686c41de1b5cc4a25c4aecc5534251b25ccce527d5d7f"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-03-14.csv.gz",
+"bytes": 17792,
+"sha256": "81464acae5a7b3dbd85a2f7cd2b8295adf56adbf341da404927c073c2503f266"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-04-11.csv.gz",
+"bytes": 13824,
+"sha256": "70cf1f07396bcccf01a400a917fe7d29f1be8da015bebeaaa2e3f13b26fe6c73"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-04-21.csv.gz",
+"bytes": 15743,
+"sha256": "21e23aaf77230b082eaca558c1afccc9b56625ab544e7d7e63a109732ac10cdf"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-05-18.csv.gz",
+"bytes": 15133,
+"sha256": "edcd3459cc7f1c26e86e3fca1cdf781f9001c3892e448d57afaf5e2f8896c0d8"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-05-27.csv.gz",
+"bytes": 16081,
+"sha256": "67ba6766e0b2fcbc3b1eceade72a1ec1dbcd03e75345773bf277e5bc1b69483d"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-06-11.csv.gz",
+"bytes": 14737,
+"sha256": "dd682c581bd374fcb6a473497c0c61f1a98ed495de70f6a46e56b73d8ebe7b0d"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-07-26.csv.gz",
+"bytes": 13633,
+"sha256": "f67f4c8c2945dc37fae27ad9e714f2775bf7ea4a1da8af1ec2753b6e904419fd"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-08-13.csv.gz",
+"bytes": 12238,
+"sha256": "d01a4a17f9d64e49956150ea1a3f52af074589900fff1fbe51f51896e68c5137"
+},
+{
+"path": "binance_um_1m/RSRUSDT/2026-08-16.csv.gz",
+"bytes": 10835,
+"sha256": "a4bd2acc02f8ad1ec6e4f88f59ef4d3b7d434532ebd5a447a45b86ab8abd066f"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-02-05.csv.gz",
+"bytes": 20114,
+"sha256": "e48a302d1faac680a6895cddc6fbdf5e14778b287749cd836ca37cacbab75452"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-04-06.csv.gz",
+"bytes": 17891,
+"sha256": "8b7524491bafda9b52d6d2beab65ccd2f3d3ce8d3d502ff8f5cf0f9c9da71998"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-04-13.csv.gz",
+"bytes": 16999,
+"sha256": "f5cd31d9d1a705cf64b99e1e90eeeccf72e2795b9eeaa88ba6b226fec767725a"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-05-03.csv.gz",
+"bytes": 16486,
+"sha256": "f1464e3e6f2801dd98d3401b13db32fd5d635325b7215623571223aa570d8aa6"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-05-23.csv.gz",
+"bytes": 18301,
+"sha256": "b219dcbc986f318867e999e7aa16921d4d32766459fd1db4f6a83a5470fa50e2"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-05-29.csv.gz",
+"bytes": 17998,
+"sha256": "0a3acb15c69324cc50660d2be3b4c1d461a6bed9b4ad97f23bec5e0a3b3e0710"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-06-11.csv.gz",
+"bytes": 17149,
+"sha256": "60538602d40868e394098ba4221d5e936b1b0306606ca99ddf7742b79b4951ee"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-06-17.csv.gz",
+"bytes": 18658,
+"sha256": "19d8c8def89d5b743badc28cc06d55e7f29c6c85b2e79185b0b9c0db39b1ffeb"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-08-23.csv.gz",
+"bytes": 18239,
+"sha256": "6b68e5acfb34eb1d8bcc8f9e10862a277c9bfd85857ee7cce8ba746e1f309c0a"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-09-08.csv.gz",
+"bytes": 16047,
+"sha256": "905afa3d6007c53478bbe1ccbe61f79e04b2ed867bb1201d7cac9ad55bada4d1"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-09-16.csv.gz",
+"bytes": 21315,
+"sha256": "3ea6ce5fe0e000e9602b33be1391859b54130f98b38f84afa140a31f998ae367"
+},
+{
+"path": "binance_um_1m/SAGAUSDT/2026-09-28.csv.gz",
+"bytes": 20743,
+"sha256": "f66587dd184d36d07619cef1a085674837c63122a01af09074c5e7e8e878b45a"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-02-07.csv.gz",
+"bytes": 20341,
+"sha256": "64e14d8064bbfbf91098025bd3d504477967944ecd8b7213c4f85bd0379c436f"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-02-09.csv.gz",
+"bytes": 19552,
+"sha256": "4777047b20bd8a199d940c6eb19dec444bfcde33075d216928171508fb544aca"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-03-15.csv.gz",
+"bytes": 17581,
+"sha256": "c3d1ef81b6d2aac4e42bfa4e0b9dc12057454857502d4da640e9ecee40ba4537"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-04-12.csv.gz",
+"bytes": 16971,
+"sha256": "71cf0556c0c08b72407e42d6e15691dfb9ddbe6a5642ab16bf3528f7120c33a4"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-04-18.csv.gz",
+"bytes": 18431,
+"sha256": "b5e5552e5473a662fa40e397278c953575ba3c93038192ac6539254e88dfe8d7"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-05-09.csv.gz",
+"bytes": 18080,
+"sha256": "f6ed48d24dd1c439f0b5b7f04b69a69fa49cca899a8e5f6a03c708df5b0ecd26"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-05-13.csv.gz",
+"bytes": 18295,
+"sha256": "8bee505ea153ee6a8df134ead4efc74f18a45849654ff91d598fa2266d7e62e8"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-07-29.csv.gz",
+"bytes": 16189,
+"sha256": "d2fcf9ccb83f41026130d1e6c9b44d946b17a3e950e1d35de9a82be50921f4eb"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-09-08.csv.gz",
+"bytes": 16843,
+"sha256": "076272e617f9ffeee36dd7fa5049dbda6035ba02e6a745e095cb8cb33e0eef35"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-09-10.csv.gz",
+"bytes": 17478,
+"sha256": "578eb83bbb577a33bce2e8e00e6f60f8e22675b2bc84e73b769a11020a469537"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-09-23.csv.gz",
+"bytes": 18762,
+"sha256": "3c9774631d4d7083136f920e0a6116c4323d5859da4c195d46c2eda07da8498a"
+},
+{
+"path": "binance_um_1m/SANDUSDT/2026-09-30.csv.gz",
+"bytes": 18179,
+"sha256": "5382b5cf569b7a6b7e81cb08fc1ba8d2811cb4db81187a5e62913ec2daa87145"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-01-07.csv.gz",
+"bytes": 12856,
+"sha256": "d9015060fae9727fc6bbe3746221d6ecf9ec070f3f42f290d9e6ddd0a29f691c"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-04-10.csv.gz",
+"bytes": 10528,
+"sha256": "21060865dbd386ff218cf816a3e7f3463fd628c7898747952fbf2e3cb1cc0b65"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-05-12.csv.gz",
+"bytes": 16019,
+"sha256": "12b56d9ebdb4590628ae4766f6b6a4125e8311d89fc570fd804d00b6b7e60a51"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-05-16.csv.gz",
+"bytes": 14480,
+"sha256": "73fae93480bd272059ba57151f0a9656816f552618370da99429293c79840c14"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-05-18.csv.gz",
+"bytes": 15804,
+"sha256": "6d9171db39bf9a1f59d553ee3c085f94df05e207f8e4e8001c6a12a80196feeb"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-06-01.csv.gz",
+"bytes": 16173,
+"sha256": "45549c6c6c0ec85545e8c8062405cef3875dfd0d14e890c5a7fe31b429d6662c"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-06-05.csv.gz",
+"bytes": 17963,
+"sha256": "20cc212253c74e5c65b8c759cc11daa0790d831a545b111a59ec5179cfed4668"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-06-23.csv.gz",
+"bytes": 16225,
+"sha256": "6d78822dd91350ca7969dc06d1e1fc063a428afecfe031d5d4ebc0813ca17198"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-07-05.csv.gz",
+"bytes": 14624,
+"sha256": "c0076f2d28473cf80f4d98ed9ea72f27fcdb0bea5e8590921e0f210763aef0cb"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-07-08.csv.gz",
+"bytes": 14457,
+"sha256": "1f9433c85b026b9254f75bced482d022ebf621b6719bf4777a75cb62839f6816"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-09-15.csv.gz",
+"bytes": 14547,
+"sha256": "b278ae7fefd6f780ffc204c16adeb1dc11b1d673a015f873ebe80b94a61a268a"
+},
+{
+"path": "binance_um_1m/SNXUSDT/2026-09-22.csv.gz",
+"bytes": 16293,
+"sha256": "31eacb2ae0c010e5d55fc7f08a274d0a51b9df4a3ef6e61fe9b372b1889d7c13"
+},
+{
+"path": "binance_um_1m/SOLUSDT/2026-01-19.csv.gz",
+"bytes": 19542,
+"sha256": "5d8779c259be2847443ec3f313903d074a5ab818be25258d0a88d5f83c6fae53"
+},
+{
+"path": "binance_um_1m/SOLUSDT/2026-03-23.csv.gz",
+"bytes": 20713,
+"sha256": "e40e334eb1495e61e4bce86d93a09bfe56fea7d6594d3351d7246ecb5a52cdf1"
+},
+{
+"path": "binance_um_1m/SOLUSDT/2026-04-07.csv.gz",
+"bytes": 20125,
+"sha256": "da07336316fed7d8f1e4e1f4ed551dfae9bc89a61c7284c2354456e8a4feb554"
+},
+{
+"path": "binance_um_1m/SOLUSDT/2026-04-11.csv.gz",
+"bytes": 18464,
+"sha256": "2b77a4a6e2b79fc61f9efa7a477909d530a48f8b1cdba35b5a915bd8dd5cebb6"
+},
+{
+"path": "binance_um_1m/SOLUSDT/2026-06-27.csv.gz",
+"bytes": 19066,
+"sha256": "bcc1377c55363490c2db1591e62352c88d17fd85e3ba2fef4def609aa2ea65f3"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-01-29.csv.gz",
+"bytes": 16015,
+"sha256": "04bfe11878ec3f9acab4e5f59d8e810b86300b53d9bdd801953c82603a138a3b"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-02-19.csv.gz",
+"bytes": 14611,
+"sha256": "20dc4339864b0fb8b366d4c91b31a164e5a2d111e85bbe74696ec3c465b9ffb9"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-03-31.csv.gz",
+"bytes": 14269,
+"sha256": "a0ed16f7b7747956882fbf8ee42cb5a52944c7d887f0aa188ebe31ebc82b664f"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-04-15.csv.gz",
+"bytes": 14783,
+"sha256": "2474cea1940714bfe9fbf8817d5d80bdd019e062c11cc4b5fefdfb4f378266a8"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-04-19.csv.gz",
+"bytes": 14448,
+"sha256": "b1be8e4459a926344566a5ae87923e6f7a40db7c62d2670a8bed8a40e25cae90"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-04-20.csv.gz",
+"bytes": 13587,
+"sha256": "0d6cd1f2511de36b15aae744fb918024cca7ad143985afc1fefb7d298456cf89"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-05-25.csv.gz",
+"bytes": 14176,
+"sha256": "119d9b9dd3a5191ab967ee5ecc7e283e851147daf9b0fcbcb7f4bc75d186d072"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-07-06.csv.gz",
+"bytes": 13295,
+"sha256": "38b6dfa678d7417c130bd9b99627900be7cfe9d76d4eef0d02ccf4a041adc921"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-07-17.csv.gz",
+"bytes": 12322,
+"sha256": "df96e49c88442766eb3b650208023aa4d1099d839afc552ba0db95b93021df91"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-09-07.csv.gz",
+"bytes": 17017,
+"sha256": "a76c5224994be83b8892f33397c1000888162075cd123cf4a41fe257b10f55f9"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-09-10.csv.gz",
+"bytes": 15698,
+"sha256": "830bc898b035022687cd915daf538ed166b7017f5a96db7c040bc9d67f228cc6"
+},
+{
+"path": "binance_um_1m/STXUSDT/2026-09-28.csv.gz",
+"bytes": 17037,
+"sha256": "1c82abbf914dc3ac7c253fad8bf286fa6578d0f747b8d1048eaf82827e8f1cbe"
+},
+{
+"path": "binance_um_1m/SUIUSDT/2026-01-20.csv.gz",
+"bytes": 21504,
+"sha256": "ca5d182476c00cfd1bb225f45e616f19edf6bf2faa5072bf4e5132a657191219"
+},
+{
+"path": "binance_um_1m/SUIUSDT/2026-01-24.csv.gz",
+"bytes": 18497,
+"sha256": "9a039a17cdffd9c3d2db9879bf6763059d9d1b8147ed32cfb39a8cfd113c4902"
+},
+{
+"path": "binance_um_1m/SUIUSDT/2026-04-21.csv.gz",
+"bytes": 19544,
+"sha256": "8af9ded79041e07b92d1f9222ca53f9debbecac3ea4f9c2ef0f56061d44d0025"
+},
+{
+"path": "binance_um_1m/SUIUSDT/2026-05-26.csv.gz",
+"bytes": 20923,
+"sha256": "0c74566a4636fa94df255e8e9892b02d6bb3edf7d60e2446e0f0cd0a38f9bb51"
+},
+{
+"path": "binance_um_1m/SUIUSDT/2026-06-13.csv.gz",
+"bytes": 18815,
+"sha256": "898a110f0dbcf74cf7bc1678ac2666af355736fcabad8ad69079af8284cbf042"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-02-04.csv.gz",
+"bytes": 14616,
+"sha256": "251627f9ed7c5fb64a1ba4eeeaabe917e2b52fe5e0d4dea6ff4a70c635c01b4c"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-03-09.csv.gz",
+"bytes": 12495,
+"sha256": "afd8c10f04e9904a2da682bb20a2984bead0e0b7af7e8a08f811e0a3d27a2f91"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-03-20.csv.gz",
+"bytes": 11044,
+"sha256": "a502a5d120bf6a6c587e455a100e1d044350751b2a5929d1aceffe479afe6bac"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-04-01.csv.gz",
+"bytes": 12500,
+"sha256": "2506bfd1f56d0ca794e28fdf5a10e8038989dda250839ec1dfae5aa55fcee356"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-04-07.csv.gz",
+"bytes": 17023,
+"sha256": "a039e459ad5fd05b68a26ec04c3558c27324ffcff385095c05828e0cc7082094"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-04-17.csv.gz",
+"bytes": 14095,
+"sha256": "5044d36005222ea5f50495d3a38e620797baae7e51684f7717a919d0885985ae"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-06-10.csv.gz",
+"bytes": 12917,
+"sha256": "01758835c5f8a06e96d5af8ef29eed42da9bd648236991e7db27bb8a64234edb"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-06-22.csv.gz",
+"bytes": 12881,
+"sha256": "12293970882d74e26b8c2c1b335639cd5c04078b4557ce64d29e050170481896"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-07-15.csv.gz",
+"bytes": 10454,
+"sha256": "0d9e99d5a9eb7a8bb986875fc2a423e73056b283a3f10cd68cb4f294a392df53"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-07-18.csv.gz",
+"bytes": 9036,
+"sha256": "a4bb550ede32d1e3d1a2577af46eaa461b70a747d6be49142fe31ecfc2e32cca"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-09-20.csv.gz",
+"bytes": 19099,
+"sha256": "6d8b5860dc0ef2f3a5f656d4722571b724c07dd3eecf3393b40b7a966260d08d"
+},
+{
+"path": "binance_um_1m/SUPERUSDT/2026-09-27.csv.gz",
+"bytes": 21730,
+"sha256": "c5d9fb8f46656aae9ae4e0552e12171b71596bfa6583b4e9b7b92fd39028ec8f"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-01-01.csv.gz",
+"bytes": 21775,
+"sha256": "1c2374e0ed145c139fcd5de09a5101f0469558f47d134eba710a0c4344f307d6"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-01-05.csv.gz",
+"bytes": 21605,
+"sha256": "4efee75998c3012c71cdf1c532171b9d62c8d19df0261812c039e23c18104867"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-02-13.csv.gz",
+"bytes": 20305,
+"sha256": "3ad5d4d2783c615f6e0e7b58ff74d588e07f7685dbcb505f8d656d2f428f446d"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-03-09.csv.gz",
+"bytes": 20058,
+"sha256": "e6001dfb0e3d2bcd6ad1d8ecd631fe67f9e92d9d75f874258cf88870e445071b"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-05-03.csv.gz",
+"bytes": 17265,
+"sha256": "666f146549faea7a83cde6a98755cfcfb37a32d8c6a8d313580cce2f9d995cd0"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-05-11.csv.gz",
+"bytes": 19086,
+"sha256": "2a6ad6e727667c2c00d64216f60b8f5a0b790ab7705a221856989c89f02538c7"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-06-09.csv.gz",
+"bytes": 18390,
+"sha256": "b75b7992dee96a6e4af96e8805785fd5f54cb72a8c9aadea725215daf5799acd"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-06-16.csv.gz",
+"bytes": 18850,
+"sha256": "fabd8a679d5c37412666bb1cf9b3118c5d1799420189b26f812b18b66180f31c"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-08-13.csv.gz",
+"bytes": 16981,
+"sha256": "72de4aff41e6ffd8e7af8c6bc10c82f2a6a3f38ca3fce980c05d3a4d1344ccce"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-08-15.csv.gz",
+"bytes": 17026,
+"sha256": "8f89eef3c380f7795981c1273129e671002a9176071697559e53afddf2e4dbed"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-08-28.csv.gz",
+"bytes": 19199,
+"sha256": "ea811189acc5a0294d63c3a30ec8c907e461191844e64e0a99f37964bafe5b7e"
+},
+{
+"path": "binance_um_1m/SYRUPUSDT/2026-08-30.csv.gz",
+"bytes": 17605,
+"sha256": "ddc95b74b4fe49764f3e315f4a67c92d7dfc74a6a10424f2b25c91f5a0fd4f55"
+},
+{
+"path": "binance_um_1m/TAOUSDT/2026-05-04.csv.gz",
+"bytes": 21921,
+"sha256": "e87480a678642a16eb931a2a47d8f034d5786eee28da024d03acf29f9b9bf737"
+},
+{
+"path": "binance_um_1m/TAOUSDT/2026-06-27.csv.gz",
+"bytes": 20065,
+"sha256": "8957d3d8e2cb953126d8b34e3242aa17703a7db775246a99317247932d9ba9a1"
+},
+{
+"path": "binance_um_1m/TAOUSDT/2026-06-30.csv.gz",
+"bytes": 20487,
+"sha256": "fedee8fe910f163515a9ee94dd620f3579f195f340ea242bd19f2b72b529d8d3"
+},
+{
+"path": "binance_um_1m/TAOUSDT/2026-07-16.csv.gz",
+"bytes": 20852,
+"sha256": "5993a1c4e1342a067c8a66b9883398d3294fb0b8c50a5a427592c373c09b1d51"
+},
+{
+"path": "binance_um_1m/TAOUSDT/2026-08-22.csv.gz",
+"bytes": 22799,
+"sha256": "008668e2c3a483f570fb3aa37be7c2a4b8af9f2c7bc817d53a1a741c409e7482"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-01-11.csv.gz",
+"bytes": 16908,
+"sha256": "ed9ed5eaa5668c3b232e1436870b131c5f5a860429101a5f4ac35597e582284f"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-01-16.csv.gz",
+"bytes": 18579,
+"sha256": "255c4e8c6520cbfcf5ed092fc89604cc56674e44c0b912bc16874468bce105bd"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-02-28.csv.gz",
+"bytes": 18512,
+"sha256": "22a0c9aa1c641a87cdfac7dc19728fac771b97b7e6ceb03aad68b3486e77b3e7"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-03-14.csv.gz",
+"bytes": 16412,
+"sha256": "a838f879d69675ec01ed197a298f9a5bf20fdd593a88ea2ed03287cad786c989"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-03-30.csv.gz",
+"bytes": 17307,
+"sha256": "bd40e69248a6651d06b9f53a9a2d1e190ca0f23464ff8739cbbe82553ebc192c"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-04-16.csv.gz",
+"bytes": 21811,
+"sha256": "d2922b0cd2767cad74763e219d8e9de8a5f5119afeffbaab877990768fd8f395"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-04-29.csv.gz",
+"bytes": 18605,
+"sha256": "93bb92ece7810bedeb6e62a8f256e20e74ffcf28bd2dd751d7c8108b68126f7c"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-05-06.csv.gz",
+"bytes": 18644,
+"sha256": "44ce13ad34fa41d204ea87acff1421df9b6e9f38f826e707a073a9788e4255bc"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-05-26.csv.gz",
+"bytes": 17704,
+"sha256": "8c00881f43b1045a19b87f82a22b082cfab634ac96a2ab486d7724393908534a"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-06-21.csv.gz",
+"bytes": 15668,
+"sha256": "c3590609e27965daf3a935f2631703984544065043ac7f6618734e18fe33831d"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-07-16.csv.gz",
+"bytes": 16748,
+"sha256": "baea0fa037b7e4408ae8fe1f18e6e60d68bb49d79e7f0f17160ae3c8fdd24be8"
+},
+{
+"path": "binance_um_1m/TRBUSDT/2026-08-25.csv.gz",
+"bytes": 18992,
+"sha256": "95be32db06ec72d38b133f7bbcabeb11d75fab48ab169c946f7f94a8b647797c"
+},
+{
+"path": "binance_um_1m/TRUMPUSDT/2026-01-21.csv.gz",
+"bytes": 18216,
+"sha256": "57bc0c77cc77959cd54f112db3b39347f599511aeb0d0c9c0d723cd5c4342bf8"
+},
+{
+"path": "binance_um_1m/TRUMPUSDT/2026-03-24.csv.gz",
+"bytes": 17377,
+"sha256": "888ee484864e7f444c18adad60706cd1f78a3c5745ab21e27dc50c5e9a2043e5"
+},
+{
+"path": "binance_um_1m/TRUMPUSDT/2026-07-01.csv.gz",
+"bytes": 16794,
+"sha256": "b93ab7adf537939fa3d7af144302e7883d258d62b0897c367bc66e5c20ea0565"
+},
+{
+"path": "binance_um_1m/TRUMPUSDT/2026-08-05.csv.gz",
+"bytes": 14357,
+"sha256": "e08cc872044d37f9f3a7f2d73c3603edf010b3a5dd4ca22e4f990f6e81c45bcc"
+},
+{
+"path": "binance_um_1m/TRUMPUSDT/2026-08-09.csv.gz",
+"bytes": 14664,
+"sha256": "bc1dd1055670086ae38f30ab56a28e7a2ed777397e20045cafd4fae50db764ad"
+},
+{
+"path": "binance_um_1m/TRXUSDT/2026-03-22.csv.gz",
+"bytes": 19503,
+"sha256": "d85ae2fead2ae9c733ca761238776cb1777e581583e8cb34e9d96547cad658ec"
+},
+{
+"path": "binance_um_1m/TRXUSDT/2026-05-02.csv.gz",
+"bytes": 17145,
+"sha256": "bdbec700c0cb14de4fac000a6f54d5492195c9ba89c5320921aa4de0c28c6e67"
+},
+{
+"path": "binance_um_1m/TRXUSDT/2026-08-01.csv.gz",
+"bytes": 14751,
+"sha256": "ac2a164181f3815010a0f761cd3e1041235a518014502f180f5b23e4cf2dc9b5"
+},
+{
+"path": "binance_um_1m/TRXUSDT/2026-08-26.csv.gz",
+"bytes": 17845,
+"sha256": "849a0ec738c7e740179dab8d97f88364c05e31e0b84ea6eb874cbf427606a508"
+},
+{
+"path": "binance_um_1m/TRXUSDT/2026-09-08.csv.gz",
+"bytes": 16851,
+"sha256": "e8fda832764dace359904a5326d739655766adbdec505802b3ac94940568b2dc"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-01-25.csv.gz",
+"bytes": 21238,
+"sha256": "1662636f97011fd4e11c8f8d759cf99441b265c8c473f3737e44d1c777bd0203"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-02-08.csv.gz",
+"bytes": 20718,
+"sha256": "b7cb46d2a17766355562a25693fd560382e44fc3ca774aa2b6d96d7989c7df49"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-02-23.csv.gz",
+"bytes": 21028,
+"sha256": "a15309f18fad64c294b84d415163997fb80db4556f8e69eb1da51f335a27ded9"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-03-07.csv.gz",
+"bytes": 19430,
+"sha256": "a8ab04ffaafb6fbd8422fc9a11ba3e9ddc13018d38208f4a5db81305b4fc0ecb"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-04-08.csv.gz",
+"bytes": 20629,
+"sha256": "0ef578d33ca938ff38cc712a768780cabad96cb0b639dd41323bcbb70173b18c"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-05-06.csv.gz",
+"bytes": 21701,
+"sha256": "109e7d353afa3d56435eedc66aed79331f9ac64f2f5665a2fdfffc55e5add9d0"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-05-10.csv.gz",
+"bytes": 21446,
+"sha256": "64fc7c8ee10832203aced679390aa33e321e37373bd3940cc304abf602b3731d"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-07-08.csv.gz",
+"bytes": 19344,
+"sha256": "b859df7d088efcc1340822801c6692a881b8564269703d7b64ccfee0687cb399"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-07-19.csv.gz",
+"bytes": 18037,
+"sha256": "9457d0f6f5d36d967d3c3ce4f1878db73a67c3386789dbde5913faca00eee1ff"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-08-30.csv.gz",
+"bytes": 20271,
+"sha256": "1511b6e0a497759a61c4239c33eb128648cb0e9d6fbb0394e3550f58ed8b329c"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-09-08.csv.gz",
+"bytes": 20037,
+"sha256": "9c65ac56e02537265cc35575633c5fd4dde65f1bf14f16a0f83a2eab01d93db9"
+},
+{
+"path": "binance_um_1m/TURBOUSDT/2026-09-18.csv.gz",
+"bytes": 20170,
+"sha256": "943a8a0ee575da9ea44cd33630124d41d24967302c583eaaa4baa00af326870f"
+},
+{
+"path": "binance_um_1m/UNIUSDT/2026-02-15.csv.gz",
+"bytes": 16247,
+"sha256": "b570042d45a58a814b9857a2e98ad819057ff1e24926e13fda8f63fca114f22c"
+},
+{
+"path": "binance_um_1m/UNIUSDT/2026-08-02.csv.gz",
+"bytes": 15769,
+"sha256": "da55603caffbcb3dbdd78390207f07c367d8b3b1fd4baa97f40eaa8ac9c250da"
+},
+{
+"path": "binance_um_1m/UNIUSDT/2026-08-03.csv.gz",
+"bytes": 15836,
+"sha256": "db582db85187983a2f74d81b8ffcb51b1c2651df9d5b42cd3500e1dddc05cbc4"
+},
+{
+"path": "binance_um_1m/UNIUSDT/2026-08-16.csv.gz",
+"bytes": 14171,
+"sha256": "837c6dc466121e4a1cc8ea134deebe029e074ed8a17f4fa033adeedc6d4f6f57"
+},
+{
+"path": "binance_um_1m/UNIUSDT/2026-09-16.csv.gz",
+"bytes": 18694,
+"sha256": "6c1186a35d777613d7e0612d224117091567ee2f0876d0377745f57466971cf3"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-01-04.csv.gz",
+"bytes": 16112,
+"sha256": "f0fd5d5ca07b669005f04641fcfeff4ce2830a354aebf544b6f5774d6eb3d9e2"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-01-16.csv.gz",
+"bytes": 17456,
+"sha256": "f50b285c85e7c7861d2d1137c0a7b7ccc2afd3d3e9448d5a98f9cb4a55c15ea8"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-01-19.csv.gz",
+"bytes": 17232,
+"sha256": "b86cda07f2c17cef1e149f2ccef9b931f086e8827c282ce52e6a2972e7881d87"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-02-08.csv.gz",
+"bytes": 14710,
+"sha256": "1e2fb57deed1246895fe046a53885b693a7024f24bbb661793cbcdc6ac328562"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-03-04.csv.gz",
+"bytes": 17906,
+"sha256": "24b6549ab5b7657ccaf7c148552d704008687fb5ece5391213ea4104fda84a77"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-03-26.csv.gz",
+"bytes": 13156,
+"sha256": "b1decd1b714fd5a3d8195db022e2aa5d81c6f1a6e784f98046cefd910ee87243"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-04-14.csv.gz",
+"bytes": 13273,
+"sha256": "fde724a89b19a53ebc5b4ef73f75724e3d3e7d0da1951215f53792f44bf8c88d"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-05-26.csv.gz",
+"bytes": 13707,
+"sha256": "9a0b11103b1b598517fea355dadba703eb6f4e45c65ed6ec3b12997c3d5fdf8e"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-07-04.csv.gz",
+"bytes": 12438,
+"sha256": "842341c6488b05a80550157986b6a281632adcba726a6c2e5f91029242f4da48"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-07-18.csv.gz",
+"bytes": 13112,
+"sha256": "0cb5eaa31b49350e0c8c81ded547f856dbd8f3c35daa28a9d25b5728436cb463"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-08-04.csv.gz",
+"bytes": 16723,
+"sha256": "aa3c01ac5a4304d72df96e05edba2dd5927ce71b417950b4605f01874e50e35f"
+},
+{
+"path": "binance_um_1m/USUALUSDT/2026-09-19.csv.gz",
+"bytes": 19686,
+"sha256": "9ffe36f71a57656e00395e44dbf4ce741ef5920078cd13c7d213d3d05abcefb3"
+},
+{
+"path": "binance_um_1m/WIFUSDT/2026-02-14.csv.gz",
+"bytes": 18559,
+"sha256": "a381a54b2aec38738b35ca9f9cee292e6607022c4f3e92804e2a825e9671e9be"
+},
+{
+"path": "binance_um_1m/WIFUSDT/2026-03-05.csv.gz",
+"bytes": 17990,
+"sha256": "e8bedbbd12df897af168a1a768e8f3f2fa6982b36271fbe2bba556e7109d4732"
+},
+{
+"path": "binance_um_1m/WIFUSDT/2026-07-07.csv.gz",
+"bytes": 16035,
+"sha256": "42ed832644d498792cdffe369d46d4d665b5691b26262d8fc506860a8f71de41"
+},
+{
+"path": "binance_um_1m/WIFUSDT/2026-07-08.csv.gz",
+"bytes": 16310,
+"sha256": "700d7393452a9e26996ab0b7f2a87454c964f21ad4bf4d40184fd7d350584981"
+},
+{
+"path": "binance_um_1m/WIFUSDT/2026-08-07.csv.gz",
+"bytes": 14295,
+"sha256": "5ff34bf4e3b0c1d7af8922628228824b74fb0fc92a721a1f643e4e2e3f73b448"
+},
+{
+"path": "binance_um_1m/WLDUSDT/2026-01-22.csv.gz",
+"bytes": 17107,
+"sha256": "3f112590a455d30c623a0cab7de55fe39b2189eb1ea588c148467731d05e5ed3"
+},
+{
+"path": "binance_um_1m/WLDUSDT/2026-02-01.csv.gz",
+"bytes": 18139,
+"sha256": "b06337417e5f991029a626c9a0688634582f23a6e0183d81a62869e46caaf5ef"
+},
+{
+"path": "binance_um_1m/WLDUSDT/2026-03-18.csv.gz",
+"bytes": 17654,
+"sha256": "83285c611cd1f085ee0dfcbfb207d3db13e93d0046fecfef9e3a950e601b1193"
+},
+{
+"path": "binance_um_1m/WLDUSDT/2026-07-13.csv.gz",
+"bytes": 19144,
+"sha256": "36239bf524b780dfb181a5ae81bb341c6185b614ffb3e22f6078eea010769a7b"
+},
+{
+"path": "binance_um_1m/WLDUSDT/2026-09-19.csv.gz",
+"bytes": 18785,
+"sha256": "d72673116bcd4b4960019b3b36ffe093d8a3bcb911bfe9644a5145dfa01274e2"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-01-14.csv.gz",
+"bytes": 18516,
+"sha256": "4f1e06b293ff5f83bbb3b6ff633a90ebbfca421630ec2c771223bdb3cea189d3"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-02-02.csv.gz",
+"bytes": 18784,
+"sha256": "808e6b93632f506756593b722a19907e2039146a3ba0ac583b445cc588f199ee"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-02-24.csv.gz",
+"bytes": 16851,
+"sha256": "1db3f3a159b7d88c5abb963df98a0a0ab14f7733cf6dad2f5f6a111ffe4722a7"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-03-14.csv.gz",
+"bytes": 16565,
+"sha256": "6f469ca9672fa4a5def4f6402a243d9fa1e13b8e1698090dbdf3fd6baf4b3f89"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-03-16.csv.gz",
+"bytes": 17877,
+"sha256": "78ccd3ed22e23d576e9f70fcf015969553bfbe1f07e08fe995c508251b97bbf6"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-04-20.csv.gz",
+"bytes": 16958,
+"sha256": "2b0b0a1189e47145e180a86be08a1cd42a40dcdcb37487a98d5bfe092f189e27"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-06-18.csv.gz",
+"bytes": 15966,
+"sha256": "4c78d1d00387e02d8d43a5261e3e55ae1fb566c53aa25a3c6338c467a6c378d1"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-07-07.csv.gz",
+"bytes": 15447,
+"sha256": "3a49d33b99f007f4fcf890b305eb747f4498ebfae151488c231aac10a68639fc"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-08-04.csv.gz",
+"bytes": 12743,
+"sha256": "adee1aeabbb47ec33951b37fa170679794fe131495f040f4cb913814014e3d9c"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-08-23.csv.gz",
+"bytes": 21903,
+"sha256": "fb4fe17cae2540d5884c9f62992ecbc5129f02367ffc73b5b504f643b3a75585"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-08-25.csv.gz",
+"bytes": 20821,
+"sha256": "aa82bc45d84074825038b44b0dcd2e3bfc5343b2f6ca8a09e77dd1c1a2369848"
+},
+{
+"path": "binance_um_1m/WUSDT/2026-09-02.csv.gz",
+"bytes": 20881,
+"sha256": "68a10a278ba9f6bba2c7dcd28c81e3690c82bc2cdf181d8910dfbe4c066047d9"
+},
+{
+"path": "binance_um_1m/XLMUSDT/2026-04-19.csv.gz",
+"bytes": 19599,
+"sha256": "bf0d4332a6432e7aeca9d5a5905a8e646c3330ce184b03e80841a8a6ea7a84eb"
+},
+{
+"path": "binance_um_1m/XLMUSDT/2026-05-27.csv.gz",
+"bytes": 20913,
+"sha256": "ba18bafc2bfd08be92f4217176851b40949b51b47015f3139c3f6a166caee9f3"
+},
+{
+"path": "binance_um_1m/XLMUSDT/2026-06-17.csv.gz",
+"bytes": 22572,
+"sha256": "443055b294b781b991a330d8732e5d6178620e2d19bc792254530ab56b161068"
+},
+{
+"path": "binance_um_1m/XLMUSDT/2026-06-30.csv.gz",
+"bytes": 22157,
+"sha256": "9c0e3c5ea5a15a350f38981598afa817db51af6e4db2de2dc3d9fc0bb55bd725"
+},
+{
+"path": "binance_um_1m/XLMUSDT/2026-07-22.csv.gz",
+"bytes": 19856,
+"sha256": "9fb7c18b8b7ebdc11e343250979b614a32cac7dd91462f17ec63fbc7ca165bdb"
+},
+{
+"path": "binance_um_1m/XMRUSDT/2026-01-13.csv.gz",
+"bytes": 24633,
+"sha256": "ab1080a4a96242b35e16506e89421be57a0a6f7319b186da74e24bf2055d5d31"
+},
+{
+"path": "binance_um_1m/XMRUSDT/2026-02-15.csv.gz",
+"bytes": 21551,
+"sha256": "9e148cd16a4789fd1c2c00ec5363319bb8d8ab503b64f14fd184ab854c3ce25c"
+},
+{
+"path": "binance_um_1m/XMRUSDT/2026-03-01.csv.gz",
+"bytes": 21233,
+"sha256": "afa3734bd7752d028a5da1aea5dd1fbd11c01ff0e8238f1fc9057c005321c849"
+},
+{
+"path": "binance_um_1m/XMRUSDT/2026-08-18.csv.gz",
+"bytes": 19952,
+"sha256": "6943c4d04805af3ac5baee00d877856e9fa3b79a0c471b61d350d521e8313c7d"
+},
+{
+"path": "binance_um_1m/XMRUSDT/2026-09-22.csv.gz",
+"bytes": 22377,
+"sha256": "0999b8810015d8518fa55ac0036294743a775e092f97895a44e529cb3f44438d"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-01-26.csv.gz",
+"bytes": 15378,
+"sha256": "45d1d340d98bbdd8ad713db0374c556dc4453f5827cbb35220be573378f3a808"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-01-29.csv.gz",
+"bytes": 17048,
+"sha256": "f157661104588ff9d3e2636785f309a3b284397e4abe76f2f3c9c5386f2d604e"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-02-06.csv.gz",
+"bytes": 16443,
+"sha256": "2012628ef7a303c1925985f8e7da1bf84ae2df119cf98f29771d1b1549a47503"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-02-12.csv.gz",
+"bytes": 16953,
+"sha256": "bf08a22162b1e4ccebebced319af7f42d0e16a02808fff002d8ef6093b1d73f8"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-02-18.csv.gz",
+"bytes": 14705,
+"sha256": "911cdfc1530a166570121e45d2bc6b9e4568d6e7d3150f5bbc40b98cde2f6dbf"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-02-26.csv.gz",
+"bytes": 15776,
+"sha256": "aed142d5725a917fcc785d7abf4a0ee3a086d038ba7d7379aff832d238fb5455"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-03-16.csv.gz",
+"bytes": 16393,
+"sha256": "e4723ab1806b11803ffbbf1c8590208ade70bb457d1ec6073435e569f3f0d45e"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-04-03.csv.gz",
+"bytes": 17622,
+"sha256": "337915701a87790b7728878e8f72e1a5e3b175425f7dbbc5903d44afba96788c"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-04-26.csv.gz",
+"bytes": 13212,
+"sha256": "1d20cc05ebd306b9f93d54bef9fe1cd7a1a6fd040feb505d592d326972512f95"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-05-13.csv.gz",
+"bytes": 14710,
+"sha256": "73aae53b3d066acfaeaf379d81cba0bbb1f99ce977b64449763014856bb9aa20"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-08-08.csv.gz",
+"bytes": 17084,
+"sha256": "2c579636898032bbbcbbd422dddc030765da7cbc6820099d562928686fbe6c24"
+},
+{
+"path": "binance_um_1m/XPLUSDT/2026-08-19.csv.gz",
+"bytes": 18946,
+"sha256": "5f80c3cb898ab18a2c327aaa94b2bf51bd84c4c6802a85e581d98a0bebf5953a"
+},
+{
+"path": "binance_um_1m/XRPUSDT/2026-01-12.csv.gz",
+"bytes": 21631,
+"sha256": "76726cf71d935f712e97c3b5228bb9aea8ad967323bde10a1ed5746e3b87f92f"
+},
+{
+"path": "binance_um_1m/XRPUSDT/2026-02-13.csv.gz",
+"bytes": 20791,
+"sha256": "ceeae0d679c4ac3096b7a0a6db4c81dc6fe11be0a06d122754a2bd4a5fe8afa9"
+},
+{
+"path": "binance_um_1m/XRPUSDT/2026-04-13.csv.gz",
+"bytes": 19547,
+"sha256": "7405c9ce37d4b8dfceeabcd1110567a901637d7c3ee73790b4776c892f25b531"
+},
+{
+"path": "binance_um_1m/XRPUSDT/2026-05-06.csv.gz",
+"bytes": 19919,
+"sha256": "ee700709912c02408cf8b87aaf702b884cddd580f3e604bf2ec083ede083a679"
+},
+{
+"path": "binance_um_1m/XRPUSDT/2026-05-15.csv.gz",
+"bytes": 20595,
+"sha256": "4649bce109f245f74c9c24ed334d7c32bbf2d96e56887d2e63b41a45dfbcf60f"
+},
+{
+"path": "binance_um_1m/ZECUSDT/2026-01-24.csv.gz",
+"bytes": 22051,
+"sha256": "53c83798be53cef52a0b891b9016b330b9a5f6bbefaf6d5d551c4f9fa54f711f"
+},
+{
+"path": "binance_um_1m/ZECUSDT/2026-07-11.csv.gz",
+"bytes": 22747,
+"sha256": "800e4ac5774cf570c98d621f4368e6f8335f0bd05af4564718bbd05e0d2b0c5b"
+},
+{
+"path": "binance_um_1m/ZECUSDT/2026-08-24.csv.gz",
+"bytes": 24991,
+"sha256": "00822bb51060a6d81f3008403553f84e5dd2a1d38f126be8814942494b0c8c53"
+},
+{
+"path": "binance_um_1m/ZECUSDT/2026-09-12.csv.gz",
+"bytes": 24409,
+"sha256": "b2033d1d1d1e604b31d4466bcd0167a39551e50c0333d6e17df45b6f08de3d81"
+},
+{
+"path": "binance_um_1m/ZECUSDT/2026-09-27.csv.gz",
+"bytes": 24683,
+"sha256": "8e2495adee40b6777894658454fea0adce681b4f271e228f03d27340155ea4e9"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-01-08.csv.gz",
+"bytes": 19659,
+"sha256": "4a86790069929cf5f9420c7443b54d40a979bac7219f7b40b0c0be332941a98c"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-01-16.csv.gz",
+"bytes": 21432,
+"sha256": "b8827d3e08e4ea1dff977e274d58ab0e8d6d21e718f0357ccaa4ddffe29e77a6"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-02-19.csv.gz",
+"bytes": 16485,
+"sha256": "be3a63105f8752ad113852aa8e7f244c149eb19f3dba38fecd896a7d0f2c6a84"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-03-08.csv.gz",
+"bytes": 15987,
+"sha256": "ef0715ff28090908fbf585f8a6672fa60250173e6b2b5b31a130245af19835bb"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-03-30.csv.gz",
+"bytes": 15684,
+"sha256": "10b7be4d262e24f7a1c7865c5560fd3510a498e837161a04dbb1ac7cd0f58579"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-05-11.csv.gz",
+"bytes": 17037,
+"sha256": "da95b3b527ff4885e2c65f987f807b79cd0ebcc5652a3ad34cd8d4b27e8f1f3e"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-05-12.csv.gz",
+"bytes": 16939,
+"sha256": "33400bbf844867f524c56c36ef1daeae7c5cea5ae7794ae637d100320f12ccd4"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-06-01.csv.gz",
+"bytes": 16847,
+"sha256": "ca2d28a198eb7be41867fdeb8121b299061a2f652b93bbd1a2e52ab1043283f1"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-07-17.csv.gz",
+"bytes": 14351,
+"sha256": "e80f88b52b5ecaebd37e9ea4da2a8aed7a4f433191a5ba2dacd86fd4831d757d"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-08-16.csv.gz",
+"bytes": 11856,
+"sha256": "e9e88bc364d7fef8e47c3d1c6266f67dfd6bcb01871a4608be70a57c06e49a6f"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-08-18.csv.gz",
+"bytes": 14429,
+"sha256": "43db9da9663747a189bb9548e820214bea97ef19e33b2e2797974d2f10ded958"
+},
+{
+"path": "binance_um_1m/ZENUSDT/2026-09-02.csv.gz",
+"bytes": 16502,
+"sha256": "25fe3ef6757bac853d2f4f96ee7024f2490682c6d2fd9fb6c8fee7bfdcb35205"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-01-10.csv.gz",
+"bytes": 17719,
+"sha256": "af70329bb199d062e7e6b6b9a160c8748c8a98b7fc144cfb357d7f464b26e51e"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-01-30.csv.gz",
+"bytes": 17247,
+"sha256": "eabd39394ae31198a330f60de14d0068e44d73f91402656b1246867723bcc971"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-02-07.csv.gz",
+"bytes": 17912,
+"sha256": "33274e19089389b942bfbfa0b8f6e1c60118210a7f608efcd6bf3f6e46300759"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-02-16.csv.gz",
+"bytes": 16322,
+"sha256": "61c2b4839c5f0c23bd21ec5d07d1e6bffb4362d443ca034973c29c738a949bc7"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-02-18.csv.gz",
+"bytes": 16073,
+"sha256": "c4ade0b3b5e2d0fc4ab72444911e5dfd6f4c2aeb19c93d8de610971562ce79ee"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-04-28.csv.gz",
+"bytes": 15310,
+"sha256": "760c28434f1888fd947bfd01b0cf6e444788a6a15c6a5959269a76a273f77aa7"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-05-27.csv.gz",
+"bytes": 15387,
+"sha256": "3eace82be35e417473558b95c33577eba3266e25a0843782f8868bccc7579eb4"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-07-08.csv.gz",
+"bytes": 14370,
+"sha256": "a0a773353b01b94cc9bfb259603fdd1758ea8c9cd6aa46019a9664951d1c0518"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-07-15.csv.gz",
+"bytes": 13070,
+"sha256": "1ea9b17b8e449d3989e8137c6f227f9b84a55a7702038f8f5a24af8502cf63f4"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-08-25.csv.gz",
+"bytes": 19531,
+"sha256": "21ba663dda5250fc0735a81ac94e87ce7b773fb2af8fb8e99b1077f975274b22"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-09-21.csv.gz",
+"bytes": 21016,
+"sha256": "883727019c33c5750e7ea74d7948e6f7832684f92aa9cd1bdf83830bcc5d66c6"
+},
+{
+"path": "binance_um_1m/ZKUSDT/2026-09-22.csv.gz",
+"bytes": 20659,
+"sha256": "5cf4cbbfbd924a5768c0b8e65d015a24b3aa28e9f6d7552df7c88ee0983ae569"
+},
+{
+"path": "executions/PF_ACEUSD/2026-01-08.csv.gz",
+"bytes": 398,
+"sha256": "f761b26b2522fa0abf1f6d8ab1d1d34d01154c4f90e5f3c7a6cb2d12516fab42"
+},
+{
+"path": "executions/PF_ACEUSD/2026-01-30.csv.gz",
+"bytes": 301,
+"sha256": "6b5e10b9308d5ed3f6e3b91ef4f4ad26b9453e15e6f0eb7e4fd2e6f341daa1c8"
+},
+{
+"path": "executions/PF_ACEUSD/2026-02-24.csv.gz",
+"bytes": 4322,
+"sha256": "854ced8c6358ff8d2605f04af66b8cc3583b222ffcfbcafa8e1163d9bcaec657"
+},
+{
+"path": "executions/PF_ACEUSD/2026-03-20.csv.gz",
+"bytes": 296,
+"sha256": "d0af5012096eb225b9760b389ec5be70dd19a048060f23d094948f28bb02604d"
+},
+{
+"path": "executions/PF_ACEUSD/2026-06-13.csv.gz",
+"bytes": 757,
+"sha256": "a9c34240c16abd7dde1b0d797fec24a804fb924bafbcc59588c4fa6866561907"
+},
+{
+"path": "executions/PF_ACEUSD/2026-07-10.csv.gz",
+"bytes": 1258,
+"sha256": "d9277b80fa5b85dca535a1a36fc1893b3244cc3372bd2f065e71bb2f86523344"
+},
+{
+"path": "executions/PF_ACEUSD/2026-08-31.csv.gz",
+"bytes": 60161,
+"sha256": "4caeaba69c3b13a433612d74c578a518ed4a965ecf46f5db946789e25e8af184"
+},
+{
+"path": "executions/PF_BIOUSD/2026-01-09.csv.gz",
+"bytes": 210,
+"sha256": "8961dfe3755ddb3cef92e9171e0855d0f86c962894c594bb08404fa89575a726"
+},
+{
+"path": "executions/PF_BIOUSD/2026-01-17.csv.gz",
+"bytes": 1274,
+"sha256": "aa89c5e420a2dd30b8f0fdb54434ca6bfe8496a2fbd04621089b4e52b9d88875"
+},
+{
+"path": "executions/PF_BIOUSD/2026-02-08.csv.gz",
+"bytes": 575,
+"sha256": "14f75456e197f68f3c0f659ee8391c060db7dcbc6cba3eedc6df093f5c53b132"
+},
+{
+"path": "executions/PF_BIOUSD/2026-07-26.csv.gz",
+"bytes": 3390,
+"sha256": "00a8b9980c6b5e9a59796e6f2832ab1da4f100df9e9a7641cb96dc5a028464a3"
+},
+{
+"path": "executions/PF_BIOUSD/2026-08-18.csv.gz",
+"bytes": 4780,
+"sha256": "8ca5870c0ef16a242046c039d050902d59426b723c67aff98692bb1cc943dece"
+},
+{
+"path": "executions/PF_BIOUSD/2026-09-02.csv.gz",
+"bytes": 1146,
+"sha256": "68e57ddff351fe778ab42860074257576f2d47e1921aa7aad2bdc7a7eafd55d4"
+},
+{
+"path": "executions/PF_BIOUSD/2026-09-20.csv.gz",
+"bytes": 653,
+"sha256": "04008b965417aaad14686671573d4ba103c271c4de65e354c8683e189f9a9781"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-04-12.csv.gz",
+"bytes": 3857,
+"sha256": "c1b89dc593d6950c552ccef70943be7d892b8fe081c68dce692f8b230bbdd95c"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-04-30.csv.gz",
+"bytes": 24431,
+"sha256": "28294335a801e7a91ce160d2f2bd13b32c7a91d78aa7dbee9136eeafcb2e5ae6"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-07-26.csv.gz",
+"bytes": 31739,
+"sha256": "79f7913aa9ad78493fc7550b1e6926d82e38ce99e094bf5447e7eef5a5cebc16"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-08-12.csv.gz",
+"bytes": 102108,
+"sha256": "33abf587124e4dd9754699f5599d5fc3463de9210ac6f9471553a3dbb7c287bd"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-08-13.csv.gz",
+"bytes": 124101,
+"sha256": "f35e3152734b1b93b9efb370367bcace523673b56bdf124f5f2d994d6572fd22"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-08-25.csv.gz",
+"bytes": 50430,
+"sha256": "13cadb747f12ff3b3fe20815fac85c0c7c3764994b174ba3d0ecd7becc7d2031"
+},
+{
+"path": "executions/PF_BOMEUSD/2026-09-10.csv.gz",
+"bytes": 35072,
+"sha256": "5841df139e02843c5999b1784d6125d7ceb5527c66c7ac9527c7a79971fa9eaf"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-03-11.csv.gz",
+"bytes": 95,
+"sha256": "af79331c0f843a2d54ec5233d26e4543839bcb339037378823246c307b774c89"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-05-17.csv.gz",
+"bytes": 4402,
+"sha256": "dc64af973759cfc2244c3f86cfee3285d94f75c640417aa9d5f80be625d01493"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-06-05.csv.gz",
+"bytes": 27861,
+"sha256": "ba78cdba0b9d293818a2603e9e60ff309368d2e7d6c3fe261678616f9ac5171a"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-06-13.csv.gz",
+"bytes": 30583,
+"sha256": "998f04fe4d109175298f54c6b1059cd21ba0d91c21d71f4f070d3ab497dc4c94"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-06-23.csv.gz",
+"bytes": 20325,
+"sha256": "58e34f608eac90f0d3ff44402f419dfd1c586035f437b5c73a0d706c7f71c21f"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-07-19.csv.gz",
+"bytes": 2362,
+"sha256": "c630b6e9163cd589b76ca377804e140067d085cfb1b5e7ce1a8b4e4b98094d7b"
+},
+{
+"path": "executions/PF_BRETTUSD/2026-09-24.csv.gz",
+"bytes": 2953,
+"sha256": "faf1c08b480fa74c40b811e4738fe73d2ebfd5a4d66f45a74d10ef02ef946500"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-01-06.csv.gz",
+"bytes": 95,
+"sha256": "c410134c5dac9083c0401d24d95caabc8101819763ebf9a65b560ccb2b0d40f7"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-04-20.csv.gz",
+"bytes": 1033,
+"sha256": "d53fcef5404bfc454b00730f0a6e373db4c707c844333f8f0dab0d23763f9879"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-05-09.csv.gz",
+"bytes": 1875,
+"sha256": "143a3452930477d437e207ce366fd92bd4bde97b27eab46800f27191d29e8c5d"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-06-14.csv.gz",
+"bytes": 1809,
+"sha256": "b6d0a9ccf3c13dd82a8571190c22855054ed97547e58b41a2ef6f3bfc6543be8"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-08-18.csv.gz",
+"bytes": 10377,
+"sha256": "545c713c9fd1d21cef4e1ad0fa01a4ff1677985a78a75374e0194902caee1fc5"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-08-25.csv.gz",
+"bytes": 4633,
+"sha256": "38a586915acb66a2f2f4aef52a289d31e4586139a84a020e75ed26f3cfd3c446"
+},
+{
+"path": "executions/PF_CAKEUSD/2026-08-27.csv.gz",
+"bytes": 4049,
+"sha256": "00bd48e3bf4907b1d4aa99f4c003cfe4edb6e317894d0865ff31e8eafbe58009"
+},
+{
+"path": "executions/PF_CATIUSD/2026-03-26.csv.gz",
+"bytes": 216,
+"sha256": "b0dca45af9272f16f20b8e180215174bd567ef1e5b521174db2e15f82495c21b"
+},
+{
+"path": "executions/PF_CATIUSD/2026-03-30.csv.gz",
+"bytes": 214,
+"sha256": "5fb95b1525edaa91859dc446d9813e6f60e4e933741a4ef5983b812c2a5b9368"
+},
+{
+"path": "executions/PF_CATIUSD/2026-07-17.csv.gz",
+"bytes": 1207,
+"sha256": "084623c550554b07a759de1ee6243ec85517306751f572957db7c16f13d2902c"
+},
+{
+"path": "executions/PF_CATIUSD/2026-08-23.csv.gz",
+"bytes": 5530,
+"sha256": "cc408483910af8a8457a449f0788b931cb9960e8ce0d71a4015a3bf96ea3f386"
+},
+{
+"path": "executions/PF_CATIUSD/2026-09-17.csv.gz",
+"bytes": 3896,
+"sha256": "f75f3d7758e9e7615714467f73379246c61250599e4acf8be3aab9d409f0df5a"
+},
+{
+"path": "executions/PF_CATIUSD/2026-09-18.csv.gz",
+"bytes": 7685,
+"sha256": "c14c93a740fa3f5e8ff106d0a2be180c746b2a868c6cfb6d55d0b1eb6c8675ce"
+},
+{
+"path": "executions/PF_CATIUSD/2026-09-27.csv.gz",
+"bytes": 398,
+"sha256": "29bc50445be29cb53d566d185217625ea2f23b5fafa2da257192afbbc8fd4245"
+},
+{
+"path": "executions/PF_CFXUSD/2026-01-30.csv.gz",
+"bytes": 7828,
+"sha256": "f1f4e8d3645c8baabc11f7a4540393264c3cbd7f7a7264635d1d3991ecfb59af"
+},
+{
+"path": "executions/PF_CFXUSD/2026-03-03.csv.gz",
+"bytes": 7518,
+"sha256": "b97e55faf7345972d23f3b402dac2ebdd1df1b3d134c3c2bb4428af7af8f379b"
+},
+{
+"path": "executions/PF_CFXUSD/2026-05-21.csv.gz",
+"bytes": 21991,
+"sha256": "c46a26ad0a8fd9b8dd13869a0e6cf20d4037a21d7697cb6a8bdb4dd636a36d2c"
+},
+{
+"path": "executions/PF_CFXUSD/2026-05-29.csv.gz",
+"bytes": 13319,
+"sha256": "20ed1a1214d6353632c77c7773899bb53d69265ddcf7486ce3472d875f0dffd4"
+},
+{
+"path": "executions/PF_CFXUSD/2026-06-17.csv.gz",
+"bytes": 10208,
+"sha256": "c9703bab8c9a847f332c013353c7d3387c6653d8fca71db7ed4ceca80395aedf"
+},
+{
+"path": "executions/PF_CFXUSD/2026-07-19.csv.gz",
+"bytes": 4919,
+"sha256": "3ecb51351771150f7954564c1312676801b7ec8984fb48cbff395f8aa42d6a72"
+},
+{
+"path": "executions/PF_CFXUSD/2026-08-06.csv.gz",
+"bytes": 6651,
+"sha256": "c4d80040a46f0a4ed0e605614019c48cf6d1ebb3783e2af6b9941b07dd0d7c59"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-01-02.csv.gz",
+"bytes": 14242,
+"sha256": "a240f7dbac4f68eb5da1ba0badc08c156c91fb797f2dd4ced081361a80ba57c1"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-02-06.csv.gz",
+"bytes": 4235,
+"sha256": "7827921b0f3fc59ebee115b9e58f00e254d47c9911f2c971e036d1e912f45f33"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-02-26.csv.gz",
+"bytes": 730,
+"sha256": "5b41b762f4aeff38a342e03282d50cbb795494b38568a5e4f7e435f35ff20160"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-03-26.csv.gz",
+"bytes": 222,
+"sha256": "0a43a29206a29dde9708ac205393875584d14e1cc1d5ecc7207cbc20d2307e61"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-06-29.csv.gz",
+"bytes": 1603,
+"sha256": "e762f0578c6f55a8a67f29d25ca30b4430fa240abb45634d1ccd01fe379f7959"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-07-07.csv.gz",
+"bytes": 3294,
+"sha256": "2fb8905956b9bd28b28a78710c8327262e6b3575fdea7ecb5810cda617f92315"
+},
+{
+"path": "executions/PF_CHILLGUYUSD/2026-08-05.csv.gz",
+"bytes": 2904,
+"sha256": "36dc2aca2bc0e691b85218371b25919393868506ad3b142a65437b180393d603"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-01-26.csv.gz",
+"bytes": 2094,
+"sha256": "3702544bef7a4e25db70567ea38ce06e4467923344414cbcc1932d29100dd6ed"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-04-03.csv.gz",
+"bytes": 829,
+"sha256": "2fd03aa2d7eec70823487b243d3c40555feaa4826901d6069782595f6c249c37"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-04-28.csv.gz",
+"bytes": 95,
+"sha256": "1e6ec86cebd72e6118b00e9af8057aa03ef1e8e97f648a7b9a4b234d9f9a4229"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-06-07.csv.gz",
+"bytes": 5609,
+"sha256": "559fbea02ff950d8fd6b71d03effed3d5584caaeb498f249ceb2edf87da109db"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-06-12.csv.gz",
+"bytes": 38588,
+"sha256": "513476f8f97ea81dcf6cc7fa12f035253c5d0d8027839c1ae987090599657c3a"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-08-06.csv.gz",
+"bytes": 11678,
+"sha256": "7eb09ccc0d9b96b2dd2463fd0c743d3ae4f7109db0a4a2e41eaceb98a54f36bf"
+},
+{
+"path": "executions/PF_EIGENUSD/2026-09-10.csv.gz",
+"bytes": 78085,
+"sha256": "f0e1fcede3c9baa1ddaf2383629698125b6a93986de2ca7c4abc98e674a22a33"
+},
+{
+"path": "executions/PF_ENSUSD/2026-03-05.csv.gz",
+"bytes": 7755,
+"sha256": "9989821bcfb259b11dab4179d3ffa02c6887e3775acae854a653527ef28f3729"
+},
+{
+"path": "executions/PF_ENSUSD/2026-03-10.csv.gz",
+"bytes": 11686,
+"sha256": "b2fe4e4844572e0cebd6dd5f6cf6e8ea4548565c0541f07d801752d3ebe2fc52"
+},
+{
+"path": "executions/PF_ENSUSD/2026-03-29.csv.gz",
+"bytes": 805,
+"sha256": "a27166f8a07f096b2baef5d33bf2ea0434fddfbada9b14f22e440472ff2f7758"
+},
+{
+"path": "executions/PF_ENSUSD/2026-05-04.csv.gz",
+"bytes": 7253,
+"sha256": "9385308a305ff2ad23a651127d4a283b05d791c52af5f6433eb39ba0c8b456f5"
+},
+{
+"path": "executions/PF_ENSUSD/2026-06-08.csv.gz",
+"bytes": 13564,
+"sha256": "f22943ac6f8981a0a8b0f56e3618357ba508715dad68557c7aa197c59399735e"
+},
+{
+"path": "executions/PF_ENSUSD/2026-06-23.csv.gz",
+"bytes": 33006,
+"sha256": "264ebee1a003b82f06a5b32205302224ff86a7ae2d10455c2dc1719f4159933f"
+},
+{
+"path": "executions/PF_ENSUSD/2026-07-17.csv.gz",
+"bytes": 99964,
+"sha256": "fe65d57e0e9a87ba89f9f3be852c976ecccd908d2b9b65ab7ed85f8d4dcc94e0"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-01-30.csv.gz",
+"bytes": 4733,
+"sha256": "f4457c09f9c0438302a65940e4e2bc35095f766efbcd006fa68baa5e3deca885"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-04-11.csv.gz",
+"bytes": 1677,
+"sha256": "c9fce02f5047f9d1f5f123903844fd9df18f03dcf8197dc49497e43785018e63"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-04-14.csv.gz",
+"bytes": 876,
+"sha256": "5630568f50dc4d3c1d474cd074c3e2e4bca68c276c3edaea700b223d21e1ba0e"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-05-31.csv.gz",
+"bytes": 421,
+"sha256": "a3a8021db13ca7926e2a9faba1660f9dc88b09e6554f988c9d958ff9e1439f93"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-06-10.csv.gz",
+"bytes": 1123,
+"sha256": "bd08f443d2743372e662d655d58f9c3bd060f04ff7115abb22aaea97183be6e0"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-07-18.csv.gz",
+"bytes": 34630,
+"sha256": "68bea791b83a3f2f42bb77fabba678f68a69a1921b3f83504ac99933471c992e"
+},
+{
+"path": "executions/PF_ETHFIUSD/2026-09-06.csv.gz",
+"bytes": 14864,
+"sha256": "ff17ae3760ea0a4b7c61d28a6082117e4d9c1dcc420962ee7085a50d5ea3121f"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-01-24.csv.gz",
+"bytes": 4909,
+"sha256": "909d3aa3d2a5d942308a7ffb52e372283466c4bd007c8d6b71c8a36f0d55a274"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-05-08.csv.gz",
+"bytes": 9102,
+"sha256": "98e8439b2dd7d7926a0492a22f8a0c737c29ef8d0405e828f9fdfa254b400edf"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-05-20.csv.gz",
+"bytes": 2017,
+"sha256": "b585b4e7b2976093bd0a908d4041bbb259f44e90a8a82217c435b31bb6253823"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-06-28.csv.gz",
+"bytes": 1978,
+"sha256": "ccf7eb17ca1fd9f6568125a4a20942b5c15704bc510b9567986daedc9ca58485"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-07-11.csv.gz",
+"bytes": 4317,
+"sha256": "8f9d0b872405a77125f76eb3fda55e74f3ee97ac3748ea99e437f541f4b61510"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-08-27.csv.gz",
+"bytes": 5643,
+"sha256": "8d137db2d418983470b914ad0ea04f500ace80aa37c34ee218ff8e97e72c6d15"
+},
+{
+"path": "executions/PF_FLOKIUSD/2026-09-20.csv.gz",
+"bytes": 11396,
+"sha256": "d90c393ea9bf9aa02879b5373a9e809bf97c48b78de0438d9b8e6bc71a4593e0"
+},
+{
+"path": "executions/PF_GOATUSD/2026-03-11.csv.gz",
+"bytes": 24043,
+"sha256": "ece0d01c10cfa3ba3a01a26fa81b0dfc9cb808241b9324cb8af4c71c6cfff6e1"
+},
+{
+"path": "executions/PF_GOATUSD/2026-03-24.csv.gz",
+"bytes": 8339,
+"sha256": "ae0a264ba9aeb9ca67754cd34a26e5ea67acb847899df3ae1e6ed39b5326966b"
+},
+{
+"path": "executions/PF_GOATUSD/2026-05-20.csv.gz",
+"bytes": 18063,
+"sha256": "f54a6e53ccc4021885195457980b7dca8c55a589d4708834d66bc646e06dd0b8"
+},
+{
+"path": "executions/PF_GOATUSD/2026-07-24.csv.gz",
+"bytes": 3691,
+"sha256": "3b9830f6a34cd2ea81cea340e02b666c8ffa2dac3156e3275a39e2e9e868ce7a"
+},
+{
+"path": "executions/PF_GOATUSD/2026-08-26.csv.gz",
+"bytes": 12095,
+"sha256": "03a9741891954aab0f5a7c461346823d92f53c15194f2d51b7a277878e14bf48"
+},
+{
+"path": "executions/PF_GOATUSD/2026-09-11.csv.gz",
+"bytes": 7765,
+"sha256": "08fd315de2d45ed618ab797301cc7d1bd505529d7e36dbb2523369a7535bd6c9"
+},
+{
+"path": "executions/PF_GOATUSD/2026-09-28.csv.gz",
+"bytes": 5078,
+"sha256": "673b6e23075721ccd5c3cb56c779a20d7820f027582cc68490fb75cd91c1020e"
+},
+{
+"path": "executions/PF_IMXUSD/2026-01-01.csv.gz",
+"bytes": 12996,
+"sha256": "294bc4c5bdc45744362b735cb1bff254059c88017488e284fde1a9dca4bf1747"
+},
+{
+"path": "executions/PF_IMXUSD/2026-02-08.csv.gz",
+"bytes": 12637,
+"sha256": "d324d832d11019eb767871000dfc516ca24a6c07af6f783bc44e4a262e48c227"
+},
+{
+"path": "executions/PF_IMXUSD/2026-03-12.csv.gz",
+"bytes": 4614,
+"sha256": "7ad81585f5301a9df744c44df8be6d1f41baa1c2a4bc48d78ba4d95211b234ab"
+},
+{
+"path": "executions/PF_IMXUSD/2026-03-22.csv.gz",
+"bytes": 16316,
+"sha256": "09faeb5f69454fdda4d373701d99d0550ca77d483e90e2aab7bad21b120e5ea1"
+},
+{
+"path": "executions/PF_IMXUSD/2026-05-06.csv.gz",
+"bytes": 1912,
+"sha256": "0cb4b96654c4687de51e72d024a7c93a5de5d268be533e06aefd1d689ab94968"
+},
+{
+"path": "executions/PF_IMXUSD/2026-06-27.csv.gz",
+"bytes": 1880,
+"sha256": "844eaf0771d31dc91666430f00207871116be9e3634912bc0e8ca87c80a59da9"
+},
+{
+"path": "executions/PF_IMXUSD/2026-09-17.csv.gz",
+"bytes": 3930,
+"sha256": "66a9d06c84a3b404cf1104ed148c361d772f1f1fc8719da8162068a595f0fde6"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-01-18.csv.gz",
+"bytes": 3381,
+"sha256": "dcea8da26c002c4e9485ea8ef1c1ee6d6612d40f3a5393365ab9b4dd30507f05"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-02-22.csv.gz",
+"bytes": 3541,
+"sha256": "2c453a401b2f245075ea6c63b8eb4b304dd6917c7ce577aa4b1be4e8b8ef79ea"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-03-16.csv.gz",
+"bytes": 475,
+"sha256": "e2f3056d9513d55330643f1ddc5a4788200142d448bf958de5054e0593930a36"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-05-07.csv.gz",
+"bytes": 2225,
+"sha256": "602d17f8a7ec0465ce60c403fdf48349afcb09c0c0f6d396c707cabfb083728d"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-06-06.csv.gz",
+"bytes": 5776,
+"sha256": "9ac89bf65eba4c1ee87de26f6fdc7bdfbde8a354c1556f1178d95b4fd25fb084"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-07-24.csv.gz",
+"bytes": 96252,
+"sha256": "5b0f7fcd78c8fd87dcaede89e25e727b1f7e6b2cdfa8e4d0bd82bab54e6c7a3b"
+},
+{
+"path": "executions/PF_KAITOUSD/2026-09-30.csv.gz",
+"bytes": 29322,
+"sha256": "6dd871277562e9a223801210521590892b49fdfce5760869a257165433cb5b83"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-04-17.csv.gz",
+"bytes": 1479,
+"sha256": "fe6f35908185d81dd7e5ed0e4cf3c4b84f5b6c64da9dfd1e4c458d8731f19887"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-04-20.csv.gz",
+"bytes": 3089,
+"sha256": "e21b9a5fb975c9a4a3bb8f21e46333cac3e6178bcec26f6eb0934d855c36ae7b"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-06-03.csv.gz",
+"bytes": 1091,
+"sha256": "e4901a60d1b11561cdb3081d9f09f8d3f53c0913896cd4b694f631563447a9da"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-06-07.csv.gz",
+"bytes": 17547,
+"sha256": "744952e19092a16b0eea7b71fa6ab2244f4133b6fbeb6dec8fa6822e0d82fa68"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-07-11.csv.gz",
+"bytes": 3174,
+"sha256": "950bb4a3f1121dd49cf688a651b0fd6894e4dca18f588e84f3461062f7f71588"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-08-26.csv.gz",
+"bytes": 6021,
+"sha256": "aa023af3d3c9c93e2f35ceabef2e4d2136230d5e21c31b38a555ab4d5972bb9e"
+},
+{
+"path": "executions/PF_MELANIAUSD/2026-09-11.csv.gz",
+"bytes": 1433,
+"sha256": "fae194d426673faf41cd058f4809ba6a76c049b3f17a1354d9816e439359f6a4"
+},
+{
+"path": "executions/PF_MONUSD/2026-01-03.csv.gz",
+"bytes": 212,
+"sha256": "2e105ee44cc57fabdb9827d75f9bdf6dabc4b9ee632ba53148f5b2f6630f9dd5"
+},
+{
+"path": "executions/PF_MONUSD/2026-04-03.csv.gz",
+"bytes": 6998,
+"sha256": "dabd2b92871b2c2976a67c236e0d5222e1f90bb313cdf54164f2abedcb88eda9"
+},
+{
+"path": "executions/PF_MONUSD/2026-05-26.csv.gz",
+"bytes": 8981,
+"sha256": "8dc18c68a782fd6bf747180e46afde898fe6f2cab8b3d66ca32d7b0354f82acb"
+},
+{
+"path": "executions/PF_MONUSD/2026-06-21.csv.gz",
+"bytes": 2605,
+"sha256": "ba185dec3a6b469a900c4881b775f195c8957c4e836a84b1faec3c9415a3da37"
+},
+{
+"path": "executions/PF_MONUSD/2026-07-08.csv.gz",
+"bytes": 21975,
+"sha256": "911f454a38928a7e8c994b0241154c89c3be2b3eedabdf664bd7b5ce2f017b88"
+},
+{
+"path": "executions/PF_MONUSD/2026-07-26.csv.gz",
+"bytes": 3926,
+"sha256": "e500cee0ae8d516c502299d4cf397396eef40c2c9a9765fec1029d5302546ee0"
+},
+{
+"path": "executions/PF_MONUSD/2026-08-20.csv.gz",
+"bytes": 107796,
+"sha256": "2527a8808d5e79f007f0f7e004a421bfe8fcebf01a38fb07bd6cd8541b945eaa"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-01-25.csv.gz",
+"bytes": 740,
+"sha256": "4a5d7b6f90c94f7667984d2d491aa3e5f1e9f8575e7d56d7519fc3099a72c8b4"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-02-07.csv.gz",
+"bytes": 3157,
+"sha256": "56db16793822c22a39e53530d22389c9a694866044999a27174b38833a002414"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-04-01.csv.gz",
+"bytes": 17063,
+"sha256": "82a4f139b66bab0f33d2fd95ee80e85b0338c9d0c1f99bd81819e3f347d3acff"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-04-08.csv.gz",
+"bytes": 7724,
+"sha256": "c03c19739b2182c64e59dfb29cc372f0cccbd94ebaeeeffb7f10f47a0d5f619b"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-06-01.csv.gz",
+"bytes": 15654,
+"sha256": "c24bfddf207b40c32de5d52525391f864cdc9a3c19628ad0a1e811001435f47c"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-06-06.csv.gz",
+"bytes": 2414,
+"sha256": "8552ba83ada8f9d5f5a6050a7db2dbb06774af6097109d3ba2e9131b62d29f10"
+},
+{
+"path": "executions/PF_MORPHOUSD/2026-07-17.csv.gz",
+"bytes": 17174,
+"sha256": "71d88d3878b3cdd3320523ad3c929f7b57c981282f938c0f95ce0a67c248840a"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-01-07.csv.gz",
+"bytes": 5009,
+"sha256": "84d8865a010a70ce7dd88fba39447d35163053f7591922f7100d59cdf04b2ca7"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-06-21.csv.gz",
+"bytes": 11289,
+"sha256": "c0fc3ad7d20c7a4d1b9451c0f81d0df02cb05085f6ca928435e7a0f927bd80b9"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-07-14.csv.gz",
+"bytes": 559,
+"sha256": "6301b2d038819afa681a45b2221866876ddb523922ece0c35e98ae9f34990a6a"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-08-22.csv.gz",
+"bytes": 60347,
+"sha256": "0c8d8e5c4db58fb373bf3c8d9bf281c966e1deaf038e9717a25e56d1f140ffdc"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-08-25.csv.gz",
+"bytes": 10307,
+"sha256": "b281380f246e88aea74e7fb6066a0df2c41e79c77f6f6c0dca59e56ccd533994"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-09-05.csv.gz",
+"bytes": 14749,
+"sha256": "23a6bf356f6066ceb415975bd61fcf8f83bb789cae31831bc37b28c6ae02b5a1"
+},
+{
+"path": "executions/PF_NEIROUSD/2026-09-25.csv.gz",
+"bytes": 2844,
+"sha256": "3899976a62a0c1a671b5be1039a89f773e4fb3058f5e18e2624f45fa52a8c54a"
+},
+{
+"path": "executions/PF_NOTUSD/2026-01-09.csv.gz",
+"bytes": 976,
+"sha256": "0d54e5bba1b398d423703fe8518322dd08ac2f5e0b166cd66f15e2f1a700d9e5"
+},
+{
+"path": "executions/PF_NOTUSD/2026-03-24.csv.gz",
+"bytes": 211,
+"sha256": "3e27e405ea5b637a49f9e7488b55b6c8c4879d84b2e141edd5843f41784390e1"
+},
+{
+"path": "executions/PF_NOTUSD/2026-03-31.csv.gz",
+"bytes": 662,
+"sha256": "b65b46692e888326f3b7fc1102f9a8d69fa822e6e24d0c2435aa83c52cea90f9"
+},
+{
+"path": "executions/PF_NOTUSD/2026-04-25.csv.gz",
+"bytes": 2999,
+"sha256": "6c6cc6077721dcaf50b704a73eda8d69ad6ba21557e6e056a95ca737890955a1"
+},
+{
+"path": "executions/PF_NOTUSD/2026-05-28.csv.gz",
+"bytes": 2235,
+"sha256": "13559d6a122024079e519fd3b90811c14ffed6087bec2daaeb73947b27f28770"
+},
+{
+"path": "executions/PF_NOTUSD/2026-06-20.csv.gz",
+"bytes": 1442,
+"sha256": "91b507f3a1c96773956caf40f4a7e8062668d46cb88eb3217eac39ebdaa95240"
+},
+{
+"path": "executions/PF_NOTUSD/2026-07-03.csv.gz",
+"bytes": 2054,
+"sha256": "00fc1c65b90e795d22d46098051221a1f711f96458d066837f34b08fc0a5c158"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-02-06.csv.gz",
+"bytes": 1264,
+"sha256": "4223d472be1e0673e6faf2885c72cd6eb6e827c7409f9540e59746b0e5162fc8"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-03-06.csv.gz",
+"bytes": 538,
+"sha256": "4f86580fda90aa04db054c934dfffdb5fe560a124df5ca92cabfaeca8749aeaf"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-03-28.csv.gz",
+"bytes": 474,
+"sha256": "5fdd4ea94695d975a1273779e06780d73c64ee554c49c82dbce14179a9062616"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-06-03.csv.gz",
+"bytes": 472,
+"sha256": "311b6f32a37af70999ae2bba332b22a675b9c5bb379b5233d1aa0534fd0d9552"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-06-17.csv.gz",
+"bytes": 303,
+"sha256": "9d4255a54cca6d77d989442dc9c53706fba544c479c32ecaa2f768c5d08871f0"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-06-27.csv.gz",
+"bytes": 1598,
+"sha256": "2035f40f036cef0cd7047b79590a2f2a60c6a42f1a117f0b9d97e7946c4089b3"
+},
+{
+"path": "executions/PF_PEOPLEUSD/2026-09-15.csv.gz",
+"bytes": 791,
+"sha256": "f4c0a4cb7e66132e78a49d2f7c30069f900e6a97341f3b6e9802163767abad2c"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-01-06.csv.gz",
+"bytes": 2300,
+"sha256": "f2b4d4a708e2609ed27a95caa566701b1e6cb3453680ceebb39de8baccc3cc54"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-01-16.csv.gz",
+"bytes": 2888,
+"sha256": "77349b23bb3f81f0e660b1791045a39f6e483c6c4f94ea4616d47a5a5afb0bd0"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-02-08.csv.gz",
+"bytes": 1509,
+"sha256": "33fb05635410d84f8774b69c9640c2c2ba8d2ba72a784ee59b5312f792798eb7"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-04-16.csv.gz",
+"bytes": 6553,
+"sha256": "34b14738096df99eebb1d136fab694f7bea7ff0b3f9fe8cb09d9d7dc054bbc6d"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-04-24.csv.gz",
+"bytes": 907,
+"sha256": "3b29cc60cc064efa64fc630716285d7234f45fbf79cbfc173d7f4dcf7d7c22cc"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-06-06.csv.gz",
+"bytes": 1106,
+"sha256": "d711d1b63785ff8c4a476c22e2d4d2e7fd84ba376e5fc9339bf249be6ee37e5c"
+},
+{
+"path": "executions/PF_PIXELUSD/2026-09-13.csv.gz",
+"bytes": 2157,
+"sha256": "53bcad062c4e80da0692d5143408b2cdaf61789580918179bfc5fb0b20d43569"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-03-24.csv.gz",
+"bytes": 7121,
+"sha256": "ddc81a635b7b1f4c48ed3ad7ca3b549d4513f3321277f5224b1cd29771b2bae4"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-05-07.csv.gz",
+"bytes": 26285,
+"sha256": "24827ccbda224d7af6cf0f42335c1af68cd1275328d9b7a69b8c31123274cabf"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-05-25.csv.gz",
+"bytes": 9333,
+"sha256": "5abd84a8a588575065bb64d25448f3fff3c173406e6a1cb051868b264bd8ecad"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-07-03.csv.gz",
+"bytes": 11569,
+"sha256": "730a5cac638c9fe45b91fdd41b62c709b07c53b369c3caee89bb66a680063b85"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-07-16.csv.gz",
+"bytes": 1077,
+"sha256": "a0912dbd53f294493c5cb92ad33bb0cad94b380364d890953076e5f3e1593a51"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-08-24.csv.gz",
+"bytes": 20895,
+"sha256": "b5b5112b9e4bb4109632265b980317d09458ba57dbdb0c8f422ead965482bdf6"
+},
+{
+"path": "executions/PF_PNUTUSD/2026-08-31.csv.gz",
+"bytes": 7945,
+"sha256": "20e59dc56c7712ba6675439f8243da24a6eef23af81b6d253a271cef3ada7301"
+},
+{
+"path": "executions/PF_RSRUSD/2026-02-16.csv.gz",
+"bytes": 95,
+"sha256": "62e23aee3ea7c028127123087c41b7c1b09e75f82cceaa1c3c6f7ba6163aa6e2"
+},
+{
+"path": "executions/PF_RSRUSD/2026-03-14.csv.gz",
+"bytes": 5492,
+"sha256": "923307de2697f991ccfdc01fb05e7341d1b626f367f5a618d596cd1f1bdabaa6"
+},
+{
+"path": "executions/PF_RSRUSD/2026-04-11.csv.gz",
+"bytes": 3683,
+"sha256": "b01bb22bada3bb218dea0cb061f5ab1a8cc80deb83ac34010500ff49ee6518e7"
+},
+{
+"path": "executions/PF_RSRUSD/2026-04-21.csv.gz",
+"bytes": 788,
+"sha256": "454c28b7d35bd470137195d504561252afed971690b6e1f9e14758d16549b2dc"
+},
+{
+"path": "executions/PF_RSRUSD/2026-05-27.csv.gz",
+"bytes": 4011,
+"sha256": "389f94641f8143fa4c1a8c0c78bada40cce024706554c41018e145ad5da041ea"
+},
+{
+"path": "executions/PF_RSRUSD/2026-06-11.csv.gz",
+"bytes": 4919,
+"sha256": "86ba9a2225a265505dce15f1c17e4691b9ae3390263948233c91601a0729aafd"
+},
+{
+"path": "executions/PF_RSRUSD/2026-08-16.csv.gz",
+"bytes": 894,
+"sha256": "b163a9d3a3b21f38bad9abb1fd32717bca36d43d66167612bd2389264b1d43df"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-02-05.csv.gz",
+"bytes": 8317,
+"sha256": "2d6103a76dec8232f7cff446eeac8d4c77d4a90e990db136bad15f4930ad37d1"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-05-03.csv.gz",
+"bytes": 1137,
+"sha256": "61dee02637a8f94103df0c69905355e131a1b7186df38a625d72bcd40fc38ef9"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-06-17.csv.gz",
+"bytes": 6151,
+"sha256": "912058e61a1d333d61394fa15d07d14e18009541de6e30fbad87c9efe9952041"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-08-23.csv.gz",
+"bytes": 32505,
+"sha256": "0846e4b9c3efa285d393b54412b83bf384affbdcda8e7c81384238c8c93ed64c"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-09-08.csv.gz",
+"bytes": 10278,
+"sha256": "83e95de7e4e41f27de936e13417cb4f8b577e1734daf9787f91ec7e6cb60b890"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-09-16.csv.gz",
+"bytes": 94655,
+"sha256": "4307497063d3f107602df7fd94fe1d648d2ba313f2ce4c0c3d778f13d4762de8"
+},
+{
+"path": "executions/PF_SAGAUSD/2026-09-28.csv.gz",
+"bytes": 91567,
+"sha256": "9f8c298732659c97dc355971528367fb2b257e23d59547494205b4719ebe897c"
+},
+{
+"path": "executions/PF_SANDUSD/2026-02-09.csv.gz",
+"bytes": 32876,
+"sha256": "39af693c3900f0bf568ab55ceed6af0c932178cd29662d409bd83810b1ce0a3f"
+},
+{
+"path": "executions/PF_SANDUSD/2026-03-15.csv.gz",
+"bytes": 4864,
+"sha256": "cb9c483e56085ba77fcfacf3ed9a454746cd8b0dcf636eacd34dce683ddefc3b"
+},
+{
+"path": "executions/PF_SANDUSD/2026-04-12.csv.gz",
+"bytes": 5529,
+"sha256": "40c521ec14f21de8c4d85470c06ed0e127d0f8cec0c1d4693dd47c8a4904ab93"
+},
+{
+"path": "executions/PF_SANDUSD/2026-05-09.csv.gz",
+"bytes": 4857,
+"sha256": "ceab6fff45bc744ea450d5ce3bb97927afc7fd151b316c941164c5e2883b6a9e"
+},
+{
+"path": "executions/PF_SANDUSD/2026-07-29.csv.gz",
+"bytes": 6640,
+"sha256": "6a766347e0077fb1fa0eddeb9c2a872af4b9e06a6038559ae675d72ecd0fd072"
+},
+{
+"path": "executions/PF_SANDUSD/2026-09-10.csv.gz",
+"bytes": 58272,
+"sha256": "d9b2365b57c2c0d653fd29f5aa76145c845dd3a5da80141aa46409303d0c5e5e"
+},
+{
+"path": "executions/PF_SANDUSD/2026-09-23.csv.gz",
+"bytes": 82861,
+"sha256": "678b1f884eaad324632c36b6470863661d52926e51bc46406827bc2962d0a4b4"
+},
+{
+"path": "executions/PF_SNXUSD/2026-05-12.csv.gz",
+"bytes": 16468,
+"sha256": "147f847f263420964f4790ac522a287f0b1da2ec404932697fa272a1df2fbc5c"
+},
+{
+"path": "executions/PF_SNXUSD/2026-05-16.csv.gz",
+"bytes": 15739,
+"sha256": "1aeee8553f11f456532427a258e2505c600be40c0ba23c3767404eaa3102c72e"
+},
+{
+"path": "executions/PF_SNXUSD/2026-06-01.csv.gz",
+"bytes": 16740,
+"sha256": "791f7c3c7e322b105607da0ef0ea350cec8947b2a341524f286a975a5e6de6d9"
+},
+{
+"path": "executions/PF_SNXUSD/2026-06-05.csv.gz",
+"bytes": 39707,
+"sha256": "e7a7c71ff07bb0204a441377c0c6b3ed15cb46645df4ff0565d3fdf2be22e760"
+},
+{
+"path": "executions/PF_SNXUSD/2026-07-08.csv.gz",
+"bytes": 5039,
+"sha256": "f49837f7c516de122327b6b63598a4221dc0300544536c979058a45007b95c62"
+},
+{
+"path": "executions/PF_SNXUSD/2026-09-15.csv.gz",
+"bytes": 3865,
+"sha256": "a650d258b4639f47dd5d40e2bd1f208791514a3692994499c1744b3a77815df3"
+},
+{
+"path": "executions/PF_SNXUSD/2026-09-22.csv.gz",
+"bytes": 19019,
+"sha256": "7c30ffc98df9dc0571f27114d39c85ed2f831b87e45af58c0cc35327e116a611"
+},
+{
+"path": "executions/PF_STXUSD/2026-01-29.csv.gz",
+"bytes": 95249,
+"sha256": "46cc27fdd7c3361e21c7c32366e3b9ddbfb9c772575f176f87b9d679a4c43135"
+},
+{
+"path": "executions/PF_STXUSD/2026-02-19.csv.gz",
+"bytes": 26883,
+"sha256": "7a533b5a30247f8959b9027808efe900bf1caaa1eabfded71ea6eac3032abd79"
+},
+{
+"path": "executions/PF_STXUSD/2026-03-31.csv.gz",
+"bytes": 4620,
+"sha256": "579b577a94ed94336134946eef2f8a6536c8e6990afe024cf6bda3bda9ecd544"
+},
+{
+"path": "executions/PF_STXUSD/2026-04-15.csv.gz",
+"bytes": 24835,
+"sha256": "24550b8ac60a0b36418324fbd9e0b7bfd4e8ce94a604bd01f290e7dbad0bd0db"
+},
+{
+"path": "executions/PF_STXUSD/2026-07-06.csv.gz",
+"bytes": 8153,
+"sha256": "954deec7d1c8a238b34a412ee9f0db45395a1cf510db908d27cd8a7b9b6e4d7b"
+},
+{
+"path": "executions/PF_STXUSD/2026-07-17.csv.gz",
+"bytes": 12889,
+"sha256": "457a0f20521cd713ee46c2d682ed11048fb6c98dc6a152e765f2d373892ca415"
+},
+{
+"path": "executions/PF_STXUSD/2026-09-10.csv.gz",
+"bytes": 10618,
+"sha256": "f8eb79f11d73a38ddef5d5b2d4da86af2d1f2103d6f2661f4d9abf77779ff6a9"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-02-04.csv.gz",
+"bytes": 2554,
+"sha256": "0295db7d63fc13d273ba8d04f6f5ae9f4389dbbfff976068cde57ae0efb7d05e"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-03-09.csv.gz",
+"bytes": 709,
+"sha256": "5358d8cf83be82b1c5ee37f6abb528514ff74bcb0ed7bf84e89cfc15b8f75d40"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-04-07.csv.gz",
+"bytes": 34199,
+"sha256": "f1e1c800d4b972262ddd903a4481a5ed256db2ec29bdebda789b9a3217246376"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-04-17.csv.gz",
+"bytes": 650,
+"sha256": "af6ec502ebcfbe5854285e724fb00bc5a2a4f5ab09f9bb3c3bc0de05e52b2679"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-06-10.csv.gz",
+"bytes": 3215,
+"sha256": "77b000f86b49ca37131bd199b9cf7e8753666613efd69274326ef4d28bce6a58"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-06-22.csv.gz",
+"bytes": 609,
+"sha256": "6af7d451a7cf7116897655d910da5fd3229134ecb61ca979563b29b7ae8af52e"
+},
+{
+"path": "executions/PF_SUPERUSD/2026-07-15.csv.gz",
+"bytes": 1049,
+"sha256": "4cad8ab6611db02a2a4a23f868ac7342aed940caaa09a03309044fb992e7444b"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-01-05.csv.gz",
+"bytes": 3421,
+"sha256": "7f03cec9af49abf0da004136f97e9dc56de4245409b24dc47934e468156dad67"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-03-09.csv.gz",
+"bytes": 4330,
+"sha256": "ff784c5a57855bb6047f62bb51ec6ee7ab1a53fd0fad39d08765acb841180264"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-05-03.csv.gz",
+"bytes": 3158,
+"sha256": "a8b61591b23af671927f73259d4bf63972bdebea40ad57ec78882b92e07b27c7"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-05-11.csv.gz",
+"bytes": 622,
+"sha256": "f24fbf3c0352658f92bffa9b0e72aa09682fe76a6978e6e195e4c4a4368ca30c"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-06-09.csv.gz",
+"bytes": 2638,
+"sha256": "ca430a14cc550be191778df6c8a5e6e25b304cc3d4f71349a066724478cbef1b"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-08-13.csv.gz",
+"bytes": 3183,
+"sha256": "7620cd5e093786375877ced57d854d728af99894ed1aaade5574f033dba692fc"
+},
+{
+"path": "executions/PF_SYRUPUSD/2026-08-15.csv.gz",
+"bytes": 10749,
+"sha256": "23240ce82d0cde3bc77356d4c6322d688d9de2c59c37e542138701e766f493a1"
+},
+{
+"path": "executions/PF_TRBUSD/2026-01-11.csv.gz",
+"bytes": 602,
+"sha256": "2d516fa483831d509181c0b4cdf2e271957a3fdae02d3f7647c0070eb0943b08"
+},
+{
+"path": "executions/PF_TRBUSD/2026-03-30.csv.gz",
+"bytes": 4548,
+"sha256": "5b5e9bef067c19c89053ed306392c155ba9082326029e6ee6dd15d00b6e73d99"
+},
+{
+"path": "executions/PF_TRBUSD/2026-04-16.csv.gz",
+"bytes": 28588,
+"sha256": "97bfc3212e9f234b9c157bd0c492d72817f6987cf4d026ef7858582148bf88d0"
+},
+{
+"path": "executions/PF_TRBUSD/2026-05-26.csv.gz",
+"bytes": 95,
+"sha256": "0d1307d136f4819b26341283edbb17afdeb5c688f036d65af9aba8f35891160c"
+},
+{
+"path": "executions/PF_TRBUSD/2026-06-21.csv.gz",
+"bytes": 271,
+"sha256": "70e9c2cc4d9f055639c0d8e329203b489dc19073bcfad80be0470a86ddd594f1"
+},
+{
+"path": "executions/PF_TRBUSD/2026-07-16.csv.gz",
+"bytes": 881,
+"sha256": "433351329a6eecfb4e350e4c3acd4434da060aabc5224c8158cc1a4e7cfc0bc7"
+},
+{
+"path": "executions/PF_TRBUSD/2026-08-25.csv.gz",
+"bytes": 3147,
+"sha256": "1ceb81a6444a2ce7a8879c1109704de1bbdb65befa7080169862d1803df03bc9"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-01-25.csv.gz",
+"bytes": 13763,
+"sha256": "d6187751d5fa10ceac8beb5bec74107e61b3e0a8ea0f8e420964ad6bfd7de660"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-02-08.csv.gz",
+"bytes": 28816,
+"sha256": "0cb3fb520b3ddb1f0966f8b49e5e56fb6ba37fca44f56088771a36a8f0d55c04"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-02-23.csv.gz",
+"bytes": 40844,
+"sha256": "b09cc74bfab5a3eb0f1849d0df741ee5de6b6086295e02591d2453cfd7bc633e"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-04-08.csv.gz",
+"bytes": 8454,
+"sha256": "c7ae0cf9b775e4803d7f87d02bc4624f7a2d7296ecb52da2538ce7b1ea919349"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-05-06.csv.gz",
+"bytes": 27480,
+"sha256": "2e4a18e4de6837f5d11a9589f020335788eae40d8044eb8d99be3389881c32da"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-05-10.csv.gz",
+"bytes": 34720,
+"sha256": "94f1634576dbe91730a4636d97946eab09e0d32865d7846e1b940b7e7653b494"
+},
+{
+"path": "executions/PF_TURBOUSD/2026-09-18.csv.gz",
+"bytes": 3776,
+"sha256": "6b993dfee65257b8f58ef0f6aad68376ffb2f1dc0986e82f6de8b2c582f89d60"
+},
+{
+"path": "executions/PF_USUALUSD/2026-01-04.csv.gz",
+"bytes": 1770,
+"sha256": "9e8f45b759c4a1fc2f4e9b68437671b218c8c79b7ddd0225e7d7750ee77ea74f"
+},
+{
+"path": "executions/PF_USUALUSD/2026-01-16.csv.gz",
+"bytes": 2396,
+"sha256": "c83a3701dbf14f7213bc02ec93774793412cf96a1b78b1aae7afb6d5b54c1851"
+},
+{
+"path": "executions/PF_USUALUSD/2026-02-08.csv.gz",
+"bytes": 1415,
+"sha256": "c5a13acd55f4cc9eac0cfd1515a6d0f319b50500eb0dc9f09f2ada74b77dc345"
+},
+{
+"path": "executions/PF_USUALUSD/2026-03-04.csv.gz",
+"bytes": 2559,
+"sha256": "7e37a73f2576038734d17ed8e69db381c25bc3d587a212b01036ea7d557dc209"
+},
+{
+"path": "executions/PF_USUALUSD/2026-03-26.csv.gz",
+"bytes": 3143,
+"sha256": "0721bae5f060282f54c16b85cf1fc392c1716d6e4f5aa967631d2d7c6b19c968"
+},
+{
+"path": "executions/PF_USUALUSD/2026-05-26.csv.gz",
+"bytes": 8769,
+"sha256": "de505d4cb44f8df5b63c8573bef472940059d53ab3ce65a77cb698037ab4cdb8"
+},
+{
+"path": "executions/PF_USUALUSD/2026-07-18.csv.gz",
+"bytes": 736,
+"sha256": "e2069d16ac5b2fd2712a4048211107f3e8fd2606046ecf88067e16ba5704ed03"
+},
+{
+"path": "executions/PF_WUSD/2026-02-02.csv.gz",
+"bytes": 26129,
+"sha256": "fb80fdc4634d417d36f8fbf102fe5c89208e7ea995235aa03481f7c51ccc7891"
+},
+{
+"path": "executions/PF_WUSD/2026-03-16.csv.gz",
+"bytes": 3965,
+"sha256": "763d28bbf273b9265619cbe843722744b72021660226905736e5b0b0228771c4"
+},
+{
+"path": "executions/PF_WUSD/2026-04-20.csv.gz",
+"bytes": 24490,
+"sha256": "a095f0b31074fdfa6f1f267aa60408fe9d63b176ebda40b4c57a4aa86dd3d5dd"
+},
+{
+"path": "executions/PF_WUSD/2026-06-18.csv.gz",
+"bytes": 85646,
+"sha256": "16507f9c71335acba0a47714e641d0414e2254577e330eb945463664d78a6334"
+},
+{
+"path": "executions/PF_WUSD/2026-07-07.csv.gz",
+"bytes": 20799,
+"sha256": "890de82c5d00fd57672f860801a1873c97f0851673b7cd56bb68aa2e767d3f64"
+},
+{
+"path": "executions/PF_WUSD/2026-08-25.csv.gz",
+"bytes": 35654,
+"sha256": "27e52b7b581b15621c1fa605ce3139ede8a49483dbfa48ebc70b4fa5d2cef012"
+},
+{
+"path": "executions/PF_WUSD/2026-09-02.csv.gz",
+"bytes": 59450,
+"sha256": "d06e6fabad943afa4ae693f787addfb730b04cc217bc5562fb3adde56937b58e"
+},
+{
+"path": "executions/PF_XPLUSD/2026-01-29.csv.gz",
+"bytes": 95,
+"sha256": "efde82edee0e9dbf2db7c6f2a917c68e48997fee1fd34eba7423d186a3a74cd0"
+},
+{
+"path": "executions/PF_XPLUSD/2026-02-26.csv.gz",
+"bytes": 7855,
+"sha256": "03fb66a0ef3a3f1bc58c5ef71193eb1e93bdd35e88324b3e336cf5c1dcfbf8ac"
+},
+{
+"path": "executions/PF_XPLUSD/2026-03-16.csv.gz",
+"bytes": 9815,
+"sha256": "068f050b8bbf24b1e5622393b10ad7bdaad4b0a6ec8dcdc4c6e18e08f982e96c"
+},
+{
+"path": "executions/PF_XPLUSD/2026-04-26.csv.gz",
+"bytes": 2525,
+"sha256": "0f9d62bc8421bd6547b114814c9c751be85d347b937048b7872f75c90a1e93b7"
+},
+{
+"path": "executions/PF_XPLUSD/2026-05-13.csv.gz",
+"bytes": 1141,
+"sha256": "346481c5d5c733f80902c8a4364389fcf42f648a6bece241bbd8876e48e45476"
+},
+{
+"path": "executions/PF_XPLUSD/2026-08-08.csv.gz",
+"bytes": 11057,
+"sha256": "d9c114817a01a08b7c01a60ab4588be7af0f687cbc9f13fcbc31808d9b1e7def"
+},
+{
+"path": "executions/PF_XPLUSD/2026-08-19.csv.gz",
+"bytes": 4316,
+"sha256": "fd262febc18a34ec82932fec0e0eda39d61e74d6f50d4033fa3c289305e65c2c"
+},
+{
+"path": "executions/PF_ZENUSD/2026-01-08.csv.gz",
+"bytes": 109803,
+"sha256": "cdd3ff749abd016ce262f80b40dadbb77791bd4650365fc0df29703cf0794657"
+},
+{
+"path": "executions/PF_ZENUSD/2026-01-16.csv.gz",
+"bytes": 318970,
+"sha256": "25e786a31287f2e2f9dafe23b2678964ce23da9ccaa57e659aba01e5289c9cd9"
+},
+{
+"path": "executions/PF_ZENUSD/2026-02-19.csv.gz",
+"bytes": 62060,
+"sha256": "81f37a66a9ba6035d2ca041ae4cd56c8da34907ba3454c379397cd091430cf74"
+},
+{
+"path": "executions/PF_ZENUSD/2026-05-12.csv.gz",
+"bytes": 27032,
+"sha256": "81df7fb21e59005a6bd555a8187e109d469a91bc608099860761748efa60bdae"
+},
+{
+"path": "executions/PF_ZENUSD/2026-06-01.csv.gz",
+"bytes": 23407,
+"sha256": "26e9dd43958c20e1cb5700a3c2f2a3512a93f84e84ca00a9a753dc25de4edde1"
+},
+{
+"path": "executions/PF_ZENUSD/2026-08-18.csv.gz",
+"bytes": 11890,
+"sha256": "f9861b34d880657762771de6f8515c256c12e903d6fe1bd9a7cc7fdb742987b2"
+},
+{
+"path": "executions/PF_ZENUSD/2026-09-02.csv.gz",
+"bytes": 11594,
+"sha256": "e59ba26ee53bf31acb0e7973d8ce744e4c963c46a05508559052a9938d02c14d"
+},
+{
+"path": "executions/PF_ZKUSD/2026-01-10.csv.gz",
+"bytes": 10847,
+"sha256": "aca2dbd1db40e68d4ca7ecd69689a916845660fb69e1d9efcae584dba9b616c7"
+},
+{
+"path": "executions/PF_ZKUSD/2026-01-30.csv.gz",
+"bytes": 12832,
+"sha256": "310e2086e90ac7a121f0e5e37e4c86b77380d3985ea1f8c29e90ff583d04eb8c"
+},
+{
+"path": "executions/PF_ZKUSD/2026-02-07.csv.gz",
+"bytes": 54180,
+"sha256": "5ac43f09b319562dd0bf646336330a8d8eef79c1e1671a798c48aa66abd175fa"
+},
+{
+"path": "executions/PF_ZKUSD/2026-02-18.csv.gz",
+"bytes": 24306,
+"sha256": "c57588aedae5084a8ef03cd785506343c8be765749bf71f4cfae61f023ae93c0"
+},
+{
+"path": "executions/PF_ZKUSD/2026-04-28.csv.gz",
+"bytes": 3905,
+"sha256": "ffba0263df4829b3191fb062831b3b8ae257187e5fe6647b25eecbb5508a5233"
+},
+{
+"path": "executions/PF_ZKUSD/2026-08-25.csv.gz",
+"bytes": 4842,
+"sha256": "4cb9314dd59dc19ca07a62126a482ed218535f8cce3108ca0fd72f553397379a"
+},
+{
+"path": "executions/PF_ZKUSD/2026-09-21.csv.gz",
+"bytes": 10933,
+"sha256": "c21311e859977f20943e81bdeafbdd255fdbbc5a9163635ddbf74419ca16ba53"
+},
+{
+"path": "fees/fee-schedule.html",
+"bytes": 597003,
+"sha256": "39865c92ec05b13c069f9f0c361be6ead88cacbe1aaacef024d8599b9ff1a943"
+},
+{
+"path": "fees/fees-for-derivatives-trading-eea.html",
+"bytes": 962751,
+"sha256": "53887e5a82cc6902ae5244f0af201ffe8b1adddeea4b1515b7156e6af782cce6"
+},
+{
+"path": "fees/feeschedules.json",
+"bytes": 4409,
+"sha256": "fb027e00239e9616a40ee191d5a6fa8ebf6768b06c6f2cbe4f5398e3ce468a80"
+},
+{
+"path": "fetch_log.jsonl",
+"bytes": 239639,
+"sha256": "21793092d587cfb53901b774b0956268104bd7badbf71ad9aba51da0d4a694f8"
+},
+{
+"path": "kraken_trade_1m/PF_SANDUSD_2026-02-09.json",
+"bytes": 161627,
+"sha256": "d96880fed1134ba39999bff351506a0bb1cde27d8e1f441778c7c8e63232037e"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-05-12.json",
+"bytes": 161150,
+"sha256": "c42ccacab4c32b90def8a00a7f743774e4807a6c003e8a656450958d8feb62ff"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-05-16.json",
+"bytes": 160462,
+"sha256": "10ef4d863ca098ebacb8702e1f0b6b6435f9dc784efad396b412aaa361a9e54d"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-06-01.json",
+"bytes": 161077,
+"sha256": "f70461487471208244aaabf7a9ea18f2d15a85b38bc07148ac7b1b937e8746c6"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-06-05.json",
+"bytes": 161662,
+"sha256": "5102735e9185885842667ae7f753fc1b7aeabbe3a367daf5497f85e4d0915695"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-07-08.json",
+"bytes": 161322,
+"sha256": "736e83afa386fa817ac2551e094b6887db5509b4338f1cb1eee2c6f1d9cc5ebe"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-09-15.json",
+"bytes": 160460,
+"sha256": "1b9617a3bf6afa3ed067108fa81a0c08eb70de0d2dc31aba6fa3fde9c71e1c0e"
+},
+{
+"path": "kraken_trade_1m/PF_SNXUSD_2026-09-22.json",
+"bytes": 161064,
+"sha256": "9fab66bcb56c22458289db58fedbd404c615cb0c9d55dd93e2fe0506e251add8"
+}
+]
+}
