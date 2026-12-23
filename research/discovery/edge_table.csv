@@ -639,6 +639,9 @@ M1271,incentive,lst,dated,keyword:emission,keyword:staking,,TESTED,,R867
 M1272,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1273,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1274,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
+M1300,design,cex_perp,,keyword:clamp,keyword:Kraken,,TESTED,,R920
+M1301,segment,dex_perp,cex_perp,keyword:kraken+hyperliquid,keyword:hyperliquid,,TESTED,,R920
+M1302,segment,dex_perp,cex_perp,keyword:EEA,keyword:HL,,TESTED,,R920
 M1303,incentive,launch,dex_perp,override,override,R921 T1 frame test of the points base rate,TESTED,,R921
 M1304,incentive,launch,,override,override,R921 equal-cost points book and the best programme's share,TESTED,,R921
 M1305,incentive,launch,,override,override,R921 points crowding by TGE cohort,TESTED,,R921
