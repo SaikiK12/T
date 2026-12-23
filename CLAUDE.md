@@ -479,6 +479,8 @@ not to add process.
   The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
+  A rule that chooses between two things is counted against the one its holder would own without it, named in the PREREG
+  (L142: +1.83 bp a day against half of each share class, which nobody holds; +0.67, error 0.91, against the ordinary one).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
   - Does a file the lab holds already answer it, in under an hour of my own work?
   - What premise does it rest on, and has that premise been tested?

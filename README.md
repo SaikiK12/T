@@ -64,6 +64,7 @@ dashboard/                            10  the Control Room page served by server
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
 docs/                                854  reading guides, rules, method dossiers, reviews and provenance
+docs/                                855  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            12  one dossier per method: definition, variants, lab tests, rungs not climbed
@@ -72,6 +73,10 @@ docs/                                854  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        4918  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 164  the Python library (`python -m lab`): engines, gates, registry, statistics
+  reviews/                           545  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+engine/                               12  the Rust qx execution engine
+experiments/                        4926  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 165  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -82,8 +87,9 @@ research/                            505  received sources, research designs and
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             832  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             834  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               620  unittest suite, one module per script or lab module
+tests/                               621  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -502,6 +508,7 @@ Read by task, not the whole list.
   - [Thin-coin Kraken funding history: R925 NULL, no proxy from Kraken's free 1h trade, mark and index candles tracks thin-coin funding (validation daily corr -0.075 against a 0.90 gate; terciles -0.17 / 0.70 / 0.67), so the thin coins that pay CARRY_KHL in 2026 cannot be tested in 2024-2025 with free data (2026-12-23, French summary)](docs/reviews/thin_coin_history_20261223.md)
   - [Step or decay for the Kraken/Hyperliquid carry: R923 T1 NOT_STEP, Kraken's 2026-06-02 funding formula change (n 24 -> 8) cut the premium dispersion by 3.81 bp (placebo p 0.035) and raised the rate's slope on the premium 2.67-fold, but the persistent funding gap the carry earns did not step (+0.71 bp/day, placebo rank 148/148; flat to June, then declining); R275's book 6.79 -> 4.31 bp/day at 2x, the fall began in April; keep the 5-6-month half-life; forward read 2027-06-30 at 3.225 bp/day (2026-12-23, French summary)](docs/reviews/carry_step_or_decay_20261223.md)
   - [Carry with both legs on EU-regulated venues, R924 gate 0: Kraken against One Trading 2x +3.03 bp/day (59% of CARRY_KHL's whole book, falling to 1.5 in September), Kraken against Bitstamp +1.59 (27%); moving the Hyperliquid leg to a regulated venue cuts the 1-in-100 loss at the same size from 15.6% to 4.4-5.5%; T3 forward read 2027-06-30 (2026-12-23, French summary)](docs/reviews/eu_eu_carry_20261223.md)
+  - [Thin-coin Kraken funding rebuilt from public order events: R927 NULL, the public order stream's book does not reproduce Kraken's thin-coin funding (validation corr -0.04 against a 0.90 gate, sign of D 0.80; a 12-hour warm-up gives the same 6-7-order books, and Kraken's mark sits on the other side of the index where the book misses), so the small-coin gaps that pay CARRY_KHL still have no 2024-2025 measurement; impactMidSize and n 24 / cap 0.25% confirmed in instruments captures to 2026-05-08](docs/reviews/thin_book_rebuild_20261223.md)
   - [Allocator v4: CARRY_KHL's level as a BMA of no decay and a 5.6-month half-life (weights 0.74/0.26 after R510), the netted tail refitted on its 122 priced days (175 zero-filled days removed), a 28-day transfer-freeze stress (+1 EUR at 1-in-100, liquidation of the other leg 0.6-0.9%), EU-EU information rows; 10k paper over the ladder +218 -> +114 EUR/yr (2026-12-23, French summary)](docs/reviews/allocator_v4_20261223.md)
   - [Kraken's long/short head count and the carry's side, R926: positioning predicts next week's Kraken-minus-HL funding a little (-0.98 bp/day per sd, t -2.05; z form t -6.1), but a side rule that skips disagreeing entries earns 0.31 bp/day less than R275 at 2x; forward read 2027-06-30](docs/reviews/positioning_side_20261223.md)
   - [Sizing the Kraken/Hyperliquid carry again with a price on every day, R928: R871's exact Kelly step still stops at the 3x cap on 297 priced days (half-Kelly 1.5x stays; 1.1x on the June-September days alone), the accounts' p99 daily excursion is 3.49% / 4.14% (R871 2.97 / 3.45), no near-liquidation day at 1-3x, 1.2 band transfers a year at 2x, and the netted tail for allocator v4 is about 40 times lighter on 297 days than on its 122 summer days](docs/reviews/sizing_v2_20261223.md)

@@ -155,6 +155,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R923 | [`x_stepdecay_v1`](../../experiments/x_stepdecay_v1) | Step or decay of CARRY_KHL's 2026 compression at Kraken's 2026-06-02 PF_ funding formula change (H-STEP): bre… | en cours |
 | R924 | [`x_eueu_v1`](../../experiments/x_eueu_v1) | Carry with both legs on EU-regulated venues (H-EUEU): R275's rule on Kraken against Bitstamp and Kraken again… | en cours |
 | R922 | [`x_onetrade_fwd_v1`](../../experiments/x_onetrade_fwd_v1) | One Trading-long / Hyperliquid-short carry forward (M1278): R275's book K3 on R878's 10 One Trading USD dated… | en cours |
+| R927 | [`x_thinbook_v1`](../../experiments/x_thinbook_v1) | Thin-coin Kraken PF_ funding rebuilt from public order events (history/v3 market orders: resting book after a… | nul |
 | R926 | [`x_position_v1`](../../experiments/x_position_v1) | Positioning-signed CARRY_KHL side (H-POSITION, K35): T1 next-week Kraken-minus-HL funding D on Kraken's log(l… | en cours |
 | R928 | [`x_sizing_v2`](../../experiments/x_sizing_v2) | Gate-0 rerun of R871's sizing of the real two-direction Kraken/Hyperliquid carry book (R508's R275 book, 297… | nul |
 

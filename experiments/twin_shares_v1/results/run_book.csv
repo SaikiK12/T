@@ -1,0 +1,1721 @@
+date,gain_bp,cost_bp,held_to_the_next_close
+2020-01-02,-12.567,18.938,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-03,16.626,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-06,8.846,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-07,4.166,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-08,4.384,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-09,-19.275,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-10,3.314,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-13,33.498,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-14,9.614,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-15,12.566,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-16,14.137,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-17,-52.883,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-20,10.203,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-21,30.351,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-22,-11.764,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-23,-1.567,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-24,-3.827,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-27,34.625,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-28,10.87,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-29,3.48,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-30,26.057,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-01-31,-28.47,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-03,-55.145,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-04,30.02,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-05,29.76,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-06,-30.509,0.0,Sixt:St Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-07,4.074,5.174,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-10,-57.507,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-11,11.59,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-12,9.527,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-13,-21.489,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-14,-11.067,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-17,17.278,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-18,0.559,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-19,-9.962,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-20,8.729,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-21,-13.44,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-24,-0.012,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-25,92.383,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-26,-49.237,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-27,-36.022,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-02-28,49.973,0.0,Swatch:I Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-02,-26.95,5.444,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-03,-6.318,0.0,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-04,14.959,0.0,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-05,22.685,0.0,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-06,-94.855,0.0,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Roche:I
+2020-03-09,98.38,5.672,Carlsberg:B Draegerwerk:St Atlas Copco:B Heineken:Holding Sixt:St
+2020-03-10,25.343,3.314,Carlsberg:B Draegerwerk:St Sartorius:Vz Heineken:Holding Sixt:St
+2020-03-11,-111.426,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Heineken:Holding Sixt:St
+2020-03-12,68.946,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Heineken:Holding Sixt:St
+2020-03-13,-241.945,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Heineken:Holding Sixt:St
+2020-03-16,28.187,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Heineken:Holding Sixt:St
+2020-03-17,97.78,3.388,Carlsberg:B Draegerwerk:St Ericsson:B Heineken:Holding Sixt:St
+2020-03-18,12.039,3.346,Carlsberg:B Draegerwerk:St SSAB:A Heineken:Holding Sixt:St
+2020-03-19,22.52,3.84,Carlsberg:B Draegerwerk:St SSAB:A Volkswagen:Vz Sixt:St
+2020-03-20,-29.465,0.0,Carlsberg:B Draegerwerk:St SSAB:A Volkswagen:Vz Sixt:St
+2020-03-23,217.907,0.0,Carlsberg:B Draegerwerk:St SSAB:A Volkswagen:Vz Sixt:St
+2020-03-24,42.829,0.0,Carlsberg:B Draegerwerk:St SSAB:A Volkswagen:Vz Sixt:St
+2020-03-25,-78.533,6.764,Carlsberg:B Draegerwerk:St Henkel:St Volkswagen:Vz Sixt:St
+2020-03-26,-95.951,0.0,Carlsberg:B Draegerwerk:St Henkel:St Volkswagen:Vz Sixt:St
+2020-03-27,62.46,0.0,Carlsberg:B Draegerwerk:St Henkel:St Volkswagen:Vz Sixt:St
+2020-03-30,128.171,14.488,Carlsberg:B Draegerwerk:St Henkel:St Volkswagen:Vz Lindt:N
+2020-03-31,-33.731,6.806,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-01,-9.786,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-02,-0.655,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-03,148.211,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-06,-102.975,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-07,4.867,0.0,Carlsberg:B Draegerwerk:St Sartorius:Vz Volkswagen:Vz Lindt:N
+2020-04-08,-56.413,6.664,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-09,45.364,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-14,6.189,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-15,31.125,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-16,95.845,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-17,-49.098,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-20,22.423,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-21,23.343,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-22,4.274,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-23,8.247,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-24,-67.303,0.0,Carlsberg:B Draegerwerk:St KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-27,71.126,11.662,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-28,49.868,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-29,114.92,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-04-30,46.528,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-04,-88.391,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-05,9.171,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-06,-28.958,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-07,34.898,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-08,-62.069,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-11,17.618,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-12,-34.644,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-13,12.939,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-14,20.446,0.0,Carlsberg:B Sartorius:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-15,63.633,4.986,Carlsberg:B Draegerwerk:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-18,-9.626,0.0,Carlsberg:B Draegerwerk:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-19,60.902,0.0,Carlsberg:B Draegerwerk:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-20,-6.543,0.0,Carlsberg:B Draegerwerk:Vz KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-21,-31.676,4.402,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-22,-25.685,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-25,-12.27,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-26,-6.708,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-27,-3.777,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-28,-26.822,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-05-29,-27.652,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-01,52.899,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-02,42.86,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-03,-114.937,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-04,92.688,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-05,60.648,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-08,-31.431,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-09,8.62,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-10,-34.721,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-11,-12.79,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-12,-1.955,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-15,27.614,0.0,Carlsberg:B Ericsson:B KSB:Vz Volkswagen:Vz Lindt:N
+2020-06-16,-51.529,4.578,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-17,3.512,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-18,-49.459,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-19,43.564,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-22,-24.593,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-23,-36.616,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-24,73.846,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-25,-24.679,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-26,30.434,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-29,80.48,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-06-30,-42.46,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-01,19.35,0.0,Carlsberg:B Ericsson:B KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-02,28.279,8.518,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-03,-62.658,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-06,79.144,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-07,-67.165,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-08,-39.838,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-09,98.635,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-10,-36.697,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-13,36.123,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-14,-35.355,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-15,-0.416,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-16,27.869,0.0,Carlsberg:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-17,-7.33,4.578,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-20,-29.45,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-21,5.808,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-22,-42.404,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-23,31.066,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-24,2.785,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-27,-25.357,0.0,Ericsson:B Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-28,57.054,6.616,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-29,44.483,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-30,-25.603,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-07-31,-48.143,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-03,23.433,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-04,-5.798,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-05,-10.443,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-06,21.616,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-07,-69.312,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-10,-8.507,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-11,11.679,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-12,-69.99,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-13,67.082,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-14,-46.352,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-17,38.419,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-18,5.173,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-19,2.813,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-20,-39.552,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-21,34.246,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-24,18.922,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-25,-50.007,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-26,2.128,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-27,-3.856,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-28,-15.359,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-08-31,-7.18,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-01,7.606,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-02,149.696,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-03,-28.715,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-04,-54.159,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-07,-22.571,0.0,SEB:C Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-08,-20.892,11.088,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-09,-40.843,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-10,47.947,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-11,37.36,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-14,-55.798,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-15,-52.872,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-16,-7.596,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-17,-2.705,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-18,25.154,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-21,15.988,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-22,-21.436,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-23,2.262,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-24,-65.672,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-25,8.975,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-28,13.628,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-29,-6.966,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-09-30,-20.146,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-01,-10.442,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-02,42.923,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-05,40.184,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-06,-7.401,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-07,-43.77,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-08,-12.261,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-09,24.574,4.354,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-12,31.781,0.0,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-13,33.601,0.0,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-14,37.432,0.0,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-15,6.347,0.0,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-16,-1.234,0.0,Sixt:Vz Sartorius:St KSB:Vz Handelsbanken:A Lindt:N
+2020-10-19,5.428,4.354,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-20,53.868,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-21,-27.877,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-22,13.299,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-23,23.412,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-26,62.439,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-27,43.575,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-28,-115.328,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-29,-34.515,0.0,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Lindt:N
+2020-10-30,-41.346,12.936,Sixt:Vz Sartorius:St KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-02,56.896,9.378,Sixt:Vz Heineken:Holding KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-03,-4.227,0.0,Sixt:Vz Heineken:Holding KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-04,66.797,5.438,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-05,26.338,0.0,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-06,20.793,0.0,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-09,42.562,0.0,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-10,-2.614,0.0,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-11,38.175,0.0,Sixt:Vz Carlsberg:B KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-12,-57.961,5.162,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-13,-8.688,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz Handelsbanken:A
+2020-11-16,42.856,6.568,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-17,12.416,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-18,0.066,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-19,82.116,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-20,9.266,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-23,21.055,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-24,-47.62,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-25,58.004,0.0,Sixt:Vz Sartorius:Vz KSB:Vz Draegerwerk:Vz SEB:C
+2020-11-26,21.1,4.926,Sixt:Vz Sartorius:Vz KSB:Vz SSAB:B SEB:C
+2020-11-27,-25.76,0.0,Sixt:Vz Sartorius:Vz KSB:Vz SSAB:B SEB:C
+2020-11-30,25.986,4.986,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-01,-59.074,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-02,17.36,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-03,17.707,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-04,-25.986,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-07,8.98,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-08,23.129,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B SEB:C
+2020-12-09,16.282,7.2,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Sartorius:Vz
+2020-12-10,-8.989,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Sartorius:Vz
+2020-12-11,-25.641,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Sartorius:Vz
+2020-12-14,-1.321,5.933,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Brown-Forman:B
+2020-12-15,43.054,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Brown-Forman:B
+2020-12-16,51.946,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Brown-Forman:B
+2020-12-17,44.479,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Brown-Forman:B
+2020-12-18,-83.834,0.0,Sixt:Vz Draegerwerk:Vz KSB:Vz SSAB:B Brown-Forman:B
+2020-12-21,-14.019,6.664,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Brown-Forman:B
+2020-12-22,30.495,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Brown-Forman:B
+2020-12-23,35.245,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Brown-Forman:B
+2020-12-28,12.55,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Brown-Forman:B
+2020-12-29,-20.436,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Brown-Forman:B
+2020-12-30,4.864,5.525,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-04,4.446,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-05,-47.678,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-06,40.762,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-07,-43.59,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-08,29.993,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-11,52.18,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-12,-55.42,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-13,4.574,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-14,3.759,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-15,-14.084,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-18,63.54,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-19,14.386,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-20,22.325,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-21,14.739,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-22,-11.611,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Volkswagen:Vz
+2021-01-25,-34.231,3.192,Sixt:Vz Draegerwerk:Vz Sartorius:Vz SSAB:B Industrivarden:C
+2021-01-26,-21.584,4.248,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Industrivarden:C
+2021-01-27,33.72,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Industrivarden:C
+2021-01-28,-12.768,4.79,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Carlsberg:B
+2021-01-29,32.619,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Carlsberg:B
+2021-02-01,21.415,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Carlsberg:B
+2021-02-02,-0.838,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Carlsberg:B
+2021-02-03,10.159,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding SSAB:B Carlsberg:B
+2021-02-04,-7.443,3.328,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-05,26.791,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-08,-0.097,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-09,-63.865,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-10,31.726,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-11,12.837,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-12,-16.541,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-15,-19.732,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Ericsson:B Carlsberg:B
+2021-02-16,14.069,2.98,Sixt:Vz Draegerwerk:Vz Heineken:Holding Volkswagen:Vz Carlsberg:B
+2021-02-17,-39.08,0.0,Sixt:Vz Draegerwerk:Vz Heineken:Holding Volkswagen:Vz Carlsberg:B
+2021-02-18,-34.838,4.248,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-19,21.824,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-22,-16.269,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-23,41.271,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-24,15.293,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-25,37.833,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-02-26,-69.864,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-01,2.006,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-02,-4.254,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-03,36.565,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-04,19.79,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-05,-27.001,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-03-08,86.22,5.992,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-09,-100.305,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-10,30.353,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-11,-42.39,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-12,-48.248,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-15,26.012,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-16,-144.763,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-17,102.361,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-18,95.087,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-19,-112.902,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-22,17.037,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-23,31.299,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-24,114.409,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-25,-109.159,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-26,25.766,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-29,-104.422,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-30,17.504,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-03-31,-6.337,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-04-01,1.943,0.0,Sixt:Vz Draegerwerk:Vz Under Armour:C Volkswagen:Vz Carlsberg:B
+2021-04-06,-12.195,16.896,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-07,32.966,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-08,-9.3,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-09,-11.828,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-12,1.475,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-13,-5.082,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-14,-20.043,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-15,-83.028,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-16,36.318,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-19,20.466,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-20,21.128,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-21,29.025,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-22,11.015,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-23,-20.215,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-26,-33.918,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-27,-2.416,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-28,3.825,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-29,2.693,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-04-30,13.288,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-03,-0.298,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-04,-26.917,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-05,-14.867,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-06,0.412,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-07,17.138,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-10,22.036,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-11,-67.35,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-12,81.608,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-13,-55.831,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-14,-81.453,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-17,73.484,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-18,97.8,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-19,-9.737,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-20,-30.927,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-21,-20.023,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-24,-14.326,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-25,15.866,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-26,22.974,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-27,-45.274,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-28,-18.561,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-05-31,162.752,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-06-01,-40.976,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-06-02,20.437,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-06-03,26.88,0.0,Sixt:Vz Draegerwerk:Vz KSB:St Volkswagen:Vz Carlsberg:B
+2021-06-04,19.259,14.876,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-07,18.461,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-08,-7.9,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-09,-10.472,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-10,58.424,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-11,-50.446,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-14,-21.577,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-15,16.332,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-16,-7.798,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-17,-25.634,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-18,65.757,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-21,9.129,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-22,20.526,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-23,-6.626,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-24,10.625,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-25,10.432,0.0,Sixt:Vz Draegerwerk:Vz Sartorius:Vz Volkswagen:Vz Carlsberg:B
+2021-06-28,-5.388,3.326,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Carlsberg:B
+2021-06-29,-27.631,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Carlsberg:B
+2021-06-30,-15.552,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Carlsberg:B
+2021-07-01,-7.138,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Carlsberg:B
+2021-07-02,7.85,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Carlsberg:B
+2021-07-05,-85.643,5.162,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-06,-32.302,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-07,72.829,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-08,-22.141,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-09,-38.103,0.0,Sixt:Vz Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-12,48.966,9.05,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-13,-27.497,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-14,35.353,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-15,19.739,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-16,10.227,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-19,-71.676,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-20,-6.022,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-21,58.848,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-22,-27.108,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-23,3.761,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-26,-41.637,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-27,31.34,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-28,-20.344,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-29,4.704,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-07-30,-52.896,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-02,-110.917,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-03,56.346,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-04,11.991,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-05,-72.53,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-06,8.564,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-09,11.529,0.0,Carlsberg:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-10,-61.016,5.102,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-11,-16.498,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-12,32.449,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-13,-19.55,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-16,-22.923,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-17,43.546,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-18,-53.716,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-19,84.462,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-20,-28.664,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-23,-49.659,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-24,-5.893,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-25,-62.689,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-26,-8.451,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-27,51.706,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-30,29.747,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-08-31,-60.223,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-01,-37.397,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-02,0.328,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-03,-82.051,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-06,-15.907,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-07,4.623,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-08,50.463,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-09,17.773,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-10,65.037,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-13,104.136,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-14,-29.679,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-15,-49.004,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-16,31.161,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-17,-5.734,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-20,29.655,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-21,53.559,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-22,-42.738,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-23,32.002,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-24,-27.852,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-27,61.556,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-28,-38.493,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-29,-8.721,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-09-30,1.144,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-01,51.992,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-04,-8.018,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-05,49.725,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-06,-52.613,0.0,SSAB:B Draegerwerk:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-07,73.122,7.678,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-08,18.289,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-11,-46.102,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-12,17.14,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-13,51.27,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-14,-15.391,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-15,30.475,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-18,13.097,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-19,-1.478,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-20,23.352,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-21,-3.417,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-22,62.932,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-25,-22.591,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-26,30.031,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-27,-15.948,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-28,35.957,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-10-29,-44.958,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Sartorius:Vz
+2021-11-01,-25.753,3.68,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-02,-44.186,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-03,0.66,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-04,14.956,0.0,SSAB:B KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-05,18.675,7.8,Sixt:Vz KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-08,46.514,0.0,Sixt:Vz KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-09,-16.449,0.0,Sixt:Vz KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-10,1.593,0.0,Sixt:Vz KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-11,-1.974,0.0,Sixt:Vz KSB:Vz Roche:PS Volkswagen:Vz Henkel:Vz
+2021-11-12,4.734,2.612,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-15,28.717,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-16,-37.505,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-17,29.645,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-18,-35.455,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-19,25.714,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-22,-20.098,0.0,Sixt:Vz KSB:Vz SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-23,11.261,11.794,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-24,3.546,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-25,-34.082,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-26,3.305,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-29,78.916,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-11-30,-68.633,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-12-01,-13.652,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-12-02,13.403,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-12-03,36.689,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-12-06,15.51,0.0,Sixt:Vz Sartorius:St SEB:A Volkswagen:Vz Henkel:Vz
+2021-12-07,-25.647,5.95,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-08,2.138,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-09,-49.306,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-10,13.079,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-13,-15.874,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-14,-50.526,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-15,33.214,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-16,-60.166,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-17,56.214,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-20,-22.93,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-21,34.543,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-22,-36.977,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-23,-15.131,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-27,86.532,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-28,-37.159,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-29,-21.411,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2021-12-30,12.026,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-03,101.807,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-04,-34.961,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-05,-7.879,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-06,56.491,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-07,-11.465,0.0,Sixt:Vz Sartorius:St KSB:Vz Volkswagen:Vz Henkel:Vz
+2022-01-10,38.411,7.678,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-11,63.69,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-12,5.266,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-13,33.373,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-14,-56.182,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-17,14.694,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-18,-23.339,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-19,9.716,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-20,17.168,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-21,18.71,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-24,-12.263,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-25,41.646,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-26,13.292,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-27,-4.1,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-28,42.267,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz Volkswagen:Vz Henkel:Vz
+2022-01-31,-50.774,2.85,Sixt:Vz Sartorius:St Draegerwerk:Vz SEB:A Henkel:Vz
+2022-02-01,19.1,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz SEB:A Henkel:Vz
+2022-02-02,-53.187,0.0,Sixt:Vz Sartorius:St Draegerwerk:Vz SEB:A Henkel:Vz
+2022-02-03,22.458,4.354,Sixt:Vz Sartorius:St Handelsbanken:A SEB:A Henkel:Vz
+2022-02-04,-9.861,0.0,Sixt:Vz Sartorius:St Handelsbanken:A SEB:A Henkel:Vz
+2022-02-07,-36.408,0.0,Sixt:Vz Sartorius:St Handelsbanken:A SEB:A Henkel:Vz
+2022-02-08,23.77,2.76,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-09,65.951,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-10,9.785,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-11,-54.831,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-14,-4.72,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-15,-1.022,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-16,14.044,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-17,5.183,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-18,91.669,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-21,-47.649,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-02-22,9.003,2.404,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-02-23,-6.441,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-02-24,-29.082,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-02-25,29.219,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-02-28,-9.782,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-01,-50.742,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-02,51.532,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-03,-49.271,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-04,-35.366,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-07,-3.806,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-08,48.744,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-09,31.877,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-10,-0.237,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-11,6.044,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-14,-36.396,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-15,-74.7,0.0,Sixt:Vz Sartorius:St SKF:B Investor:B Henkel:Vz
+2022-03-16,11.653,4.308,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-17,50.042,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-18,-45.348,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-21,-19.696,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-22,-39.459,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-23,39.643,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-03-24,35.691,4.448,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-03-25,-43.613,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-03-28,99.199,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-03-29,-26.324,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-03-30,0.098,0.0,Sixt:Vz Sartorius:St SKF:B SEB:A Henkel:Vz
+2022-03-31,4.936,2.85,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-01,30.158,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-04,-60.203,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-05,46.101,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-06,-56.262,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-07,100.067,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-08,-20.204,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-11,32.123,0.0,Sixt:Vz Sartorius:St SKF:B Volkswagen:Vz Henkel:Vz
+2022-04-12,8.489,4.754,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-13,40.285,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-14,-13.335,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-19,19.697,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-20,-35.864,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-21,-32.544,0.0,Sixt:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-22,-23.304,8.26,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-25,46.501,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-26,-36.818,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-27,25.092,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-28,-41.088,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-04-29,-3.096,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-02,20.958,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-03,-6.101,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-04,33.746,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-05,-6.727,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-06,-12.743,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-09,30.159,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-10,43.756,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-11,13.338,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-12,-46.56,0.0,Fuchs:Vz Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-13,57.731,3.658,SEB:A Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-16,-5.101,0.0,SEB:A Sartorius:St SKF:B Carlsberg:B Henkel:Vz
+2022-05-17,-50.394,9.378,SEB:A Heineken:Holding SKF:B Carlsberg:B Henkel:Vz
+2022-05-18,-11.902,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Henkel:Vz
+2022-05-19,14.111,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Henkel:Vz
+2022-05-20,-21.508,4.08,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-23,-50.669,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-24,30.831,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-25,4.15,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-26,63.57,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-27,-16.866,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-30,-46.028,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-05-31,-74.491,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-06-01,-7.018,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-06-02,36.866,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-06-03,-3.222,0.0,SEB:A Heineken:Holding SKF:B Carlsberg:B Fuchs:Vz
+2022-06-06,52.214,3.394,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-07,2.259,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-08,15.015,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-09,-105.885,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-10,-17.488,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-13,33.344,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-14,-4.725,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-15,73.608,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-16,52.371,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-17,3.085,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-20,-74.759,0.0,SEB:A Investor:B SKF:B Carlsberg:B Fuchs:Vz
+2022-06-21,33.607,3.118,SEB:A Sartorius:Vz SKF:B Carlsberg:B Fuchs:Vz
+2022-06-22,7.831,4.308,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-23,29.036,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-24,-0.533,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-27,4.121,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-28,18.912,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-29,33.6,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-06-30,31.813,0.0,SEB:A Sartorius:Vz SKF:B Investor:B Fuchs:Vz
+2022-07-01,-5.214,4.038,SEB:A Sartorius:Vz SKF:B Sixt:St Fuchs:Vz
+2022-07-04,6.271,0.0,SEB:A Sartorius:Vz SKF:B Sixt:St Fuchs:Vz
+2022-07-05,5.774,0.0,SEB:A Sartorius:Vz SKF:B Sixt:St Fuchs:Vz
+2022-07-06,12.158,3.326,SEB:A Roche:PS SKF:B Sixt:St Fuchs:Vz
+2022-07-07,-38.532,11.016,SEB:A Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-08,22.891,0.0,SEB:A Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-11,48.947,0.0,SEB:A Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-12,-30.794,2.612,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-13,72.255,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-14,-24.553,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-15,-26.409,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-18,-23.398,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-07-19,46.571,4.308,Roche:PS Draegerwerk:St SKF:B Ericsson:B Fuchs:Vz
+2022-07-20,7.95,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B Fuchs:Vz
+2022-07-21,-15.409,3.658,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-22,9.083,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-25,2.35,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-26,-10.533,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-27,6.047,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-28,9.93,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-07-29,-1.111,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-08-01,-34.098,0.0,Roche:PS Draegerwerk:St SKF:B Ericsson:B SEB:A
+2022-08-02,0.003,4.578,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-03,-42.521,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-04,21.122,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-05,12.713,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-08,-21.289,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-09,58.851,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-10,-22.372,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-11,-7.041,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-12,-3.003,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-15,31.701,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-16,-17.302,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-17,63.269,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-18,-23.369,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-19,67.502,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-22,21.4,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-23,-14.846,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-24,26.924,0.0,Roche:PS Draegerwerk:St SKF:B Carlsberg:B SEB:A
+2022-08-25,-5.0,6.082,Roche:PS Draegerwerk:St SKF:B Sixt:St SEB:A
+2022-08-26,1.024,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St SEB:A
+2022-08-29,-10.56,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St SEB:A
+2022-08-30,4.414,3.658,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-08-31,61.033,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-01,-26.751,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-02,-6.422,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-05,40.015,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-06,43.164,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-07,21.558,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-08,2.45,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-09,31.639,0.0,Roche:PS Draegerwerk:St SKF:B Sixt:St Fuchs:Vz
+2022-09-12,-1.366,10.203,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Fuchs:Vz
+2022-09-13,-47.988,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Fuchs:Vz
+2022-09-14,-5.579,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Fuchs:Vz
+2022-09-15,-9.322,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Fuchs:Vz
+2022-09-16,28.531,4.79,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-19,1.092,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-20,-28.688,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-21,66.331,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-22,79.904,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-23,21.696,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-26,7.654,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-27,-21.505,0.0,Roche:PS Draegerwerk:St SSAB:A Brown-Forman:B Epiroc:A
+2022-09-28,-4.234,12.676,Roche:PS Draegerwerk:Vz SSAB:A Brown-Forman:B Epiroc:A
+2022-09-29,9.189,0.0,Roche:PS Draegerwerk:Vz SSAB:A Brown-Forman:B Epiroc:A
+2022-09-30,60.521,0.0,Roche:PS Draegerwerk:Vz SSAB:A Brown-Forman:B Epiroc:A
+2022-10-03,2.809,0.0,Roche:PS Draegerwerk:Vz SSAB:A Brown-Forman:B Epiroc:A
+2022-10-04,-3.048,3.758,Roche:PS Draegerwerk:Vz SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-05,-21.136,10.116,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-06,-12.226,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-07,17.624,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-10,15.332,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-11,-13.02,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-12,3.175,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-13,-36.105,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-14,52.081,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-17,-7.324,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-18,-5.28,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Handelsbanken:A
+2022-10-19,-6.748,4.388,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-20,29.111,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-21,24.349,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-24,31.287,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-25,-37.987,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-26,-1.167,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-27,19.268,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B SKF:A
+2022-10-28,-18.218,5.94,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Sixt:St
+2022-10-31,-16.988,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Sixt:St
+2022-11-01,6.823,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Sixt:St
+2022-11-02,31.015,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Sixt:St
+2022-11-03,8.925,0.0,Roche:PS Sartorius:St SSAB:A Brown-Forman:B Sixt:St
+2022-11-04,4.821,5.12,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-07,-41.867,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-08,-4.671,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-09,25.756,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-10,-39.24,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-11,22.421,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-14,10.083,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-15,59.955,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-16,-40.591,0.0,Roche:PS Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-17,22.458,4.374,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-18,15.294,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-21,32.324,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-22,-43.603,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-23,58.29,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-24,-36.055,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-25,-24.722,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-28,1.589,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-29,17.816,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-11-30,-7.318,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-01,56.282,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-02,-33.25,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-05,-11.497,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-06,-34.829,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-07,40.25,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-08,20.098,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-09,-12.69,0.0,SKF:A Sartorius:St Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-12,47.494,8.456,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-13,44.642,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-14,-94.848,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-15,-28.678,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-16,29.951,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-19,14.214,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-20,-7.784,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-21,11.615,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-22,5.994,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-23,11.921,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-27,-21.096,0.0,SKF:A Roche:PS Carlsberg:B Brown-Forman:B Sixt:St
+2022-12-28,35.682,5.301,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2022-12-29,18.137,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2022-12-30,-0.683,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2023-01-02,-11.574,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2023-01-03,15.845,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2023-01-04,25.038,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2023-01-05,11.763,0.0,SKF:A Roche:PS Carlsberg:B Handelsbanken:A Sixt:St
+2023-01-06,19.704,6.004,SKF:A Roche:PS Carlsberg:B Volkswagen:St Sixt:St
+2023-01-09,15.209,0.0,SKF:A Roche:PS Carlsberg:B Volkswagen:St Sixt:St
+2023-01-10,25.738,4.578,SKF:A Roche:PS Ericsson:B Volkswagen:St Sixt:St
+2023-01-11,14.597,0.0,SKF:A Roche:PS Ericsson:B Volkswagen:St Sixt:St
+2023-01-12,13.162,0.0,SKF:A Roche:PS Ericsson:B Volkswagen:St Sixt:St
+2023-01-13,-11.137,0.0,SKF:A Roche:PS Ericsson:B Volkswagen:St Sixt:St
+2023-01-16,-1.029,0.0,SKF:A Roche:PS Ericsson:B Volkswagen:St Sixt:St
+2023-01-17,-24.324,2.694,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-18,-1.689,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-19,13.558,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-20,-4.449,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-23,-0.324,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-24,-17.204,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-25,10.256,0.0,SKF:A Handelsbanken:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-26,6.653,2.626,SKF:A SEB:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-27,21.116,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-30,0.228,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sixt:St
+2023-01-31,5.338,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sixt:St
+2023-02-01,1.981,10.022,SKF:A SEB:A Ericsson:B Volkswagen:St Sartorius:St
+2023-02-02,43.313,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sartorius:St
+2023-02-03,-49.35,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sartorius:St
+2023-02-06,7.851,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sartorius:St
+2023-02-07,12.347,0.0,SKF:A SEB:A Ericsson:B Volkswagen:St Sartorius:St
+2023-02-08,6.65,4.448,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-09,15.167,0.0,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-10,22.645,0.0,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-13,-13.073,0.0,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-14,29.03,0.0,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-15,24.527,0.0,SKF:A Carlsberg:B Ericsson:B Volkswagen:St Sartorius:St
+2023-02-16,-24.011,4.168,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-17,4.377,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-20,-5.871,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-21,27.965,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-22,-5.782,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-23,6.085,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-24,16.927,0.0,SKF:A Carlsberg:B Roche:I Volkswagen:St Sartorius:St
+2023-02-27,36.744,4.662,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-02-28,-34.065,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-01,13.734,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-02,-21.285,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-03,-3.867,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-06,12.708,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-07,-12.595,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-08,51.779,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-09,-6.325,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-10,-25.225,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-13,-4.037,0.0,SKF:A Heineken:NV Roche:I Volkswagen:St Sartorius:St
+2023-03-14,13.773,2.84,SKF:A Handelsbanken:A Roche:I Volkswagen:St Sartorius:St
+2023-03-15,-1.135,0.0,SKF:A Handelsbanken:A Roche:I Volkswagen:St Sartorius:St
+2023-03-16,-13.546,5.922,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-17,-12.933,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-20,23.79,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-21,20.385,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-22,-24.888,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-23,-29.224,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-24,-39.925,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-27,-10.479,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-28,3.853,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-29,5.436,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-30,38.406,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-03-31,19.668,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-03,29.234,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-04,-35.268,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-05,16.731,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-06,-4.42,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-11,1.268,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-12,7.856,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-13,26.963,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-14,-17.655,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-17,7.031,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-18,12.962,0.0,SKF:A Handelsbanken:A Roche:I SEB:A Sartorius:St
+2023-04-19,-21.537,6.004,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-20,3.337,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-21,5.819,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-24,-0.622,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-25,-2.747,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-26,-20.333,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-27,20.677,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-04-28,-32.184,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-02,28.343,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-03,-10.447,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-04,-8.139,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-05,27.768,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-08,-0.632,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-09,30.449,0.0,SKF:A Volkswagen:St Roche:I SEB:A Sartorius:St
+2023-05-10,20.772,4.178,SKF:A Volkswagen:St Roche:I Sixt:St Sartorius:St
+2023-05-11,-14.859,0.0,SKF:A Volkswagen:St Roche:I Sixt:St Sartorius:St
+2023-05-12,26.454,0.0,SKF:A Volkswagen:St Roche:I Sixt:St Sartorius:St
+2023-05-15,-7.077,0.0,SKF:A Volkswagen:St Roche:I Sixt:St Sartorius:St
+2023-05-16,12.392,4.12,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-17,-14.258,0.0,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-18,12.003,0.0,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-19,0.823,0.0,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-22,28.088,0.0,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-23,17.519,0.0,SKF:A Volkswagen:St Handelsbanken:A Sixt:St Sartorius:St
+2023-05-24,-13.622,4.53,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-05-25,3.581,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-05-26,-31.399,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-05-29,9.494,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-05-30,-68.112,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-05-31,30.081,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-01,8.27,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-02,15.78,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-05,2.47,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-06,13.002,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-07,18.101,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-08,-29.566,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-09,3.068,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-12,20.05,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-13,-10.5,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-14,23.512,0.0,SKF:A Volkswagen:St Carlsberg:B Sixt:St Sartorius:St
+2023-06-15,1.147,7.726,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-16,8.772,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-19,5.588,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-20,-36.251,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-21,-18.352,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-22,16.259,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-23,-1.68,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-26,26.552,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-27,30.542,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-28,-39.583,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-29,0.939,0.0,SKF:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-06-30,35.567,5.94,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-03,1.212,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-04,28.878,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-05,-14.012,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-06,-1.313,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-07,32.876,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-10,7.434,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-11,-1.34,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-12,-9.084,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-13,-68.751,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-14,17.784,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-17,4.003,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-18,-15.426,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-19,-14.224,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-20,9.652,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-21,24.874,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-24,20.711,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-25,3.726,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-26,5.762,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-27,15.872,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-28,-41.228,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-07-31,21.892,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-01,10.982,0.0,Sixt:St Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-02,-8.167,4.26,Handelsbanken:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-03,-5.479,0.0,Handelsbanken:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-04,29.603,0.0,Handelsbanken:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-07,15.526,0.0,Handelsbanken:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-08,-41.467,0.0,Handelsbanken:A Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-09,39.107,4.12,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-10,-32.642,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-11,3.398,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-14,-20.113,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-15,-14.466,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-16,-5.05,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-17,-0.607,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-18,9.958,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-21,12.801,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-22,-0.516,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-23,-19.865,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-24,7.376,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-25,13.081,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-28,5.571,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-29,10.132,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-30,-32.768,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-08-31,18.876,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-01,2.065,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-04,35.026,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-05,7.172,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-06,-45.874,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-07,32.001,0.0,Roche:I Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-08,52.05,7.444,KSB:Vz Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-11,-1.884,0.0,KSB:Vz Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-12,-17.318,0.0,KSB:Vz Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-13,-53.72,0.0,KSB:Vz Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-14,-59.245,9.892,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-15,36.896,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-18,12.177,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-19,22.263,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-20,14.148,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-21,-15.148,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-22,-19.073,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-25,-1.697,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-26,-19.43,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-27,40.243,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-28,-24.497,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-09-29,-0.114,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-10-02,7.294,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sartorius:St
+2023-10-03,7.061,10.022,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-04,-30.203,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-05,-18.062,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-06,9.667,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-09,11.752,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-10,12.079,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-11,-1.382,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-12,-27.228,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-13,34.346,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-16,-18.75,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-17,19.362,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-18,-25.88,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-19,27.828,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-20,-5.417,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-23,7.765,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-24,53.09,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-25,-41.761,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-26,-18.513,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-27,4.544,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-30,26.453,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2023-10-31,16.133,5.942,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-01,11.266,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-02,0.286,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-03,15.201,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-06,-26.14,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-07,-2.621,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-08,10.01,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-09,-14.632,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-10,-5.784,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-13,-8.123,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-14,10.372,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-15,2.348,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-16,7.72,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-17,-2.562,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-20,0.896,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-21,-17.316,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-22,23.167,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-23,18.647,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-24,-20.364,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-27,-16.869,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-28,10.875,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-29,-2.749,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-11-30,-29.437,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-01,3.112,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-04,26.299,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-05,-23.835,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-06,-0.176,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-07,11.491,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-08,-19.548,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-11,24.176,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-12,-17.164,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-13,5.397,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-14,2.609,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-15,-9.698,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-18,12.565,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-19,6.143,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-20,4.395,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-21,-29.213,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-22,8.808,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-27,-11.467,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-28,4.557,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2023-12-29,-4.545,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2024-01-02,-14.886,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2024-01-03,-3.188,0.0,SEB:C Volkswagen:St Roche:I Henkel:St Sixt:St
+2024-01-04,-65.333,5.942,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-05,19.712,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-08,9.068,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-09,35.648,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-10,50.787,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-11,16.086,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-12,-54.716,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-15,-9.328,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-16,-4.932,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-17,11.395,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-18,-37.056,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-19,-6.955,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-22,61.65,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-23,-13.732,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-24,1.03,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-25,38.539,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-26,4.213,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-29,-9.214,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-30,-55.527,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-01-31,28.093,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-01,-1.499,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-02,13.87,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-05,35.121,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-06,4.953,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-07,0.834,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-08,24.119,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-09,16.692,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-12,-6.879,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-13,-5.721,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-14,25.137,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-15,5.059,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-16,41.669,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-19,22.981,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-20,-2.354,0.0,SEB:C Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-21,38.032,10.144,Under Armour:A Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-22,33.041,0.0,Under Armour:A Volkswagen:St Carlsberg:B Henkel:St Sixt:St
+2024-02-23,-1.052,5.58,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-02-26,28.798,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-02-27,-17.044,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-02-28,-21.159,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-02-29,20.393,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-03-01,25.292,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-03-04,-41.241,0.0,Under Armour:A Volkswagen:St Epiroc:A Henkel:St Sixt:St
+2024-03-05,13.481,6.174,Under Armour:A Volkswagen:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-06,25.455,5.922,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-07,-2.765,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-08,21.057,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-11,-14.759,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-12,-37.259,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-13,32.514,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-14,-11.328,0.0,Under Armour:A SEB:A Epiroc:A Handelsbanken:A Sixt:St
+2024-03-15,-0.799,8.388,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-18,0.3,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-19,33.38,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-20,-26.312,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-21,3.708,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-22,-37.718,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-25,13.981,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-26,-1.314,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-27,-6.153,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-03-28,-1.047,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-02,40.153,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-03,-0.148,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-04,-1.76,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-05,17.175,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-08,22.586,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-09,15.136,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-10,10.36,0.0,Under Armour:A Sartorius:St Epiroc:A Handelsbanken:A Sixt:St
+2024-04-11,-17.456,3.622,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-12,9.271,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-15,-18.949,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-16,-26.125,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-17,41.958,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-18,13.719,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-19,24.774,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-22,13.215,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-23,-32.269,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-24,-6.091,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-25,5.07,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-26,-7.142,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-29,-33.209,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-04-30,22.363,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-02,-44.478,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-03,-16.951,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-06,-15.933,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-07,1.25,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-08,7.788,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-09,-11.96,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-10,13.626,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-13,-1.286,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-14,7.108,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-15,-10.233,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-16,36.25,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-17,-10.104,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-20,5.284,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-21,-21.169,0.0,Under Armour:A Sartorius:St Epiroc:A Swatch:I Sixt:St
+2024-05-22,5.054,5.268,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-23,-6.502,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-24,-31.087,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-27,11.039,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-28,0.402,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-29,-12.635,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-30,50.29,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-05-31,33.71,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-03,20.466,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-04,-52.933,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-05,-17.008,0.0,Under Armour:A Sartorius:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-06,-37.189,10.772,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-07,25.875,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-10,-0.841,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-11,11.14,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-12,24.428,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-13,23.622,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-14,-12.726,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-17,-39.096,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-18,51.94,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-19,-39.714,0.0,Under Armour:A Fuchs:St Epiroc:A Draegerwerk:Vz Sixt:St
+2024-06-20,61.566,7.054,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-21,-17.894,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-24,-10.839,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-25,12.396,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-26,-13.283,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-27,13.389,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-06-28,9.542,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-07-01,-33.059,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-07-02,-3.891,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-07-03,25.774,0.0,Under Armour:A Fuchs:St Volkswagen:St Draegerwerk:Vz Sixt:St
+2024-07-04,-75.305,10.666,Under Armour:A Fuchs:St Volkswagen:St Gray:common Sixt:St
+2024-07-05,-78.089,0.0,Under Armour:A Fuchs:St Volkswagen:St Gray:common Sixt:St
+2024-07-08,65.056,7.613,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-09,199.168,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-10,-39.808,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-11,-2.385,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-12,-40.756,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-15,39.531,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-16,68.316,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-17,-21.999,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-18,10.215,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-19,39.043,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-22,49.625,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-23,1.576,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-24,84.755,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-25,63.137,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-26,-36.841,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-29,0.543,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-30,-38.63,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-07-31,-30.544,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-01,-50.783,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-02,-55.285,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-05,99.158,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-06,-43.307,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-07,-44.506,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-08,10.931,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-09,-173.02,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-12,94.476,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-13,61.729,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-14,-59.911,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-15,184.736,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-16,-151.324,0.0,Under Armour:A Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-19,-57.99,7.93,Draegerwerk:Vz Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-20,28.015,0.0,Draegerwerk:Vz Molson Coors:B Volkswagen:St Gray:common Sixt:St
+2024-08-21,13.568,7.133,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-22,66.555,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-23,45.082,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-26,26.475,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-27,-15.504,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-28,23.703,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-29,74.268,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-08-30,-72.24,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-02,39.606,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-03,59.379,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-04,-27.894,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-05,-153.144,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-06,-32.757,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-09,7.984,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-10,86.375,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-11,17.224,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-12,-16.121,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-13,-8.615,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-16,0.564,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-17,-6.232,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-18,23.224,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-19,-32.975,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-20,-4.666,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-23,23.681,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-24,-5.61,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-25,52.339,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-26,82.475,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-27,-54.681,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-09-30,-13.134,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-01,35.495,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-02,23.76,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-03,-15.322,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-04,15.076,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-07,-12.648,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-08,-6.333,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-09,-11.689,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-10,31.885,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-11,-28.679,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-14,9.653,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-15,-6.175,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-16,47.622,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-17,2.587,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-18,-17.102,0.0,Draegerwerk:Vz Carlsberg:B Volkswagen:St Gray:common Sixt:St
+2024-10-21,52.853,4.53,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-22,-28.151,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-23,7.138,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-24,8.277,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-25,10.207,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-28,19.864,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-29,-40.0,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-30,-44.77,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-10-31,37.144,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-01,-40.629,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-04,16.754,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-05,17.594,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-06,-12.934,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-07,2.647,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-08,38.146,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-11,-55.47,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-12,7.354,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-13,29.069,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-14,-2.46,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-15,-20.301,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Sixt:St
+2024-11-18,-3.936,6.912,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-19,2.771,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-20,11.947,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-21,-8.321,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-22,22.055,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-25,-6.914,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-26,12.808,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-27,-12.868,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-28,5.177,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-11-29,4.034,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-02,-19.993,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-03,-15.492,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-04,6.896,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-05,-14.16,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-06,8.441,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-09,14.466,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-10,-7.357,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-11,11.983,0.0,Draegerwerk:Vz Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-12,-11.423,7.947,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-13,22.957,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-16,-33.913,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-17,-48.534,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-18,35.376,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-19,-10.876,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-20,8.527,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-23,-306.841,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-27,24.558,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2024-12-30,43.372,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-02,1.536,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-03,74.091,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-06,-52.274,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-07,32.948,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-08,-118.486,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-09,75.07,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-10,-17.925,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-13,2.862,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-14,15.201,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-15,-49.148,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-16,19.855,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-17,-1.073,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-20,-9.424,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-21,-14.374,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-22,60.118,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-23,37.218,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-24,16.001,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-27,-45.108,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-28,-57.948,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-29,84.754,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-30,23.926,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-01-31,-54.97,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-03,115.589,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-04,67.404,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-05,-17.342,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-06,-14.403,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-07,15.802,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-10,-7.899,0.0,Lennar:A Handelsbanken:A Volkswagen:St Gray:common Under Armour:C
+2025-02-11,-55.762,13.038,Lennar:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-12,-13.802,28.643,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-13,54.847,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-14,7.814,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-17,11.387,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-18,64.512,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-19,-43.089,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-20,-88.518,0.0,Bel Fuse:A Handelsbanken:A Volkswagen:St Gray:common News Corp:A
+2025-02-21,96.135,21.754,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-02-24,-69.566,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-02-25,3.438,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-02-26,26.889,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-02-27,-52.329,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-02-28,61.473,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-03,-66.756,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-04,-108.217,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-05,-69.722,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-06,203.519,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-07,97.632,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-10,-24.542,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-11,43.679,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-12,12.937,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-13,-5.441,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-14,109.14,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-17,24.873,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-18,-20.675,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-19,46.632,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Gray:common News Corp:A
+2025-03-20,13.118,17.342,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-21,-8.254,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-24,-10.432,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-25,-30.813,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-26,-25.229,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-27,28.686,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-28,-32.925,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-03-31,-6.199,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-04-01,-34.639,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-04-02,244.805,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-04-03,-121.643,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St News Corp:A
+2025-04-04,-86.052,16.698,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-07,18.567,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-08,-132.956,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-09,140.243,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-10,-45.839,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-11,-51.361,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-14,42.699,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-15,-75.284,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-16,-11.639,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-17,-43.903,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-22,29.022,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-23,6.646,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-24,17.25,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-25,-0.737,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-28,-2.265,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-29,43.962,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-04-30,-64.31,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-02,-13.535,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-05,0.8,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-06,-31.7,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-07,13.154,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-08,7.533,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-09,13.128,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-12,142.919,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-13,-113.22,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-14,-38.846,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-15,8.751,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-16,-100.313,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-19,67.105,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-20,-34.58,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-21,-38.856,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-22,-155.692,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-23,-24.059,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-26,131.569,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-27,53.475,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-28,-53.274,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-29,-4.047,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-05-30,-44.548,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-02,100.807,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-03,-89.871,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-04,-1.663,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-05,32.95,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-06,44.305,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-09,-99.607,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-10,54.527,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-11,-134.996,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-12,110.579,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-13,92.05,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-16,64.058,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-17,-24.871,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-18,36.453,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-19,-28.572,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-20,-45.298,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-23,97.236,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-24,-37.403,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-25,-58.862,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-26,-133.965,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-27,132.407,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-06-30,27.472,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-01,-12.482,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-02,-101.223,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-03,12.224,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-04,-18.552,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-07,134.754,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-08,-11.282,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-09,12.635,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-10,-59.903,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-11,63.044,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-14,-1.681,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-15,-60.24,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-16,123.27,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-17,-46.191,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-18,-95.953,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-21,-170.276,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-22,153.652,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-23,25.697,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-24,14.883,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-25,-55.5,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-28,-47.215,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-29,33.124,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-30,-39.811,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-07-31,-19.244,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-01,-6.174,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-04,-3.713,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-05,-2.723,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-06,-31.308,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-07,-8.269,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-08,164.821,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-11,163.053,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-12,15.137,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-13,-31.265,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-14,185.062,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-15,-75.914,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-18,-110.832,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Gray:common
+2025-08-19,-8.68,13.54,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-20,9.759,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-21,11.151,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-22,-9.635,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-25,3.93,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-26,-26.139,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-27,68.682,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-28,2.309,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-08-29,-79.199,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:A Draegerwerk:St Sixt:Vz
+2025-09-01,12.182,20.28,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-02,-35.165,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-03,-20.513,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-04,-81.434,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-05,82.369,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-08,-18.249,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-09,-27.666,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-10,28.333,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-11,-28.414,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-12,-0.242,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-15,-20.845,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-16,41.938,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-17,-48.556,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-18,71.829,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-19,-28.638,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-22,7.351,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-23,-15.202,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-24,-0.289,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-25,9.089,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-26,-11.234,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-29,-25.38,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-09-30,-21.516,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-01,-20.807,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-02,10.02,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-03,-85.564,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-06,0.875,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-07,-26.443,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-08,64.026,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Sixt:Vz
+2025-10-09,-60.788,13.54,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-10,-46.408,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-13,149.206,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-14,-104.02,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-15,15.483,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-16,98.142,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-17,39.743,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-20,58.038,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-21,-37.877,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-22,-30.535,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-23,66.858,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-24,-51.994,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-27,86.347,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-28,4.631,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-29,59.301,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-30,18.012,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-10-31,-41.531,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-03,2.376,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-04,-35.41,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-05,70.273,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-06,56.714,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-07,40.611,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-10,-51.418,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Draegerwerk:St Gray:common
+2025-11-11,-19.314,19.808,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-12,-8.965,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-13,-19.994,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-14,73.078,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-17,-37.425,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-18,72.527,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-19,-84.219,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-20,132.559,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Gray:common
+2025-11-21,32.175,10.666,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Draegerwerk:Vz
+2025-11-24,-5.556,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Draegerwerk:Vz
+2025-11-25,-27.643,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Draegerwerk:Vz
+2025-11-26,2.285,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Kelly:A Draegerwerk:Vz
+2025-11-27,4.349,4.87,Bel Fuse:A Handelsbanken:A Henkel:Vz Kelly:A Draegerwerk:Vz
+2025-11-28,44.948,0.0,Bel Fuse:A Handelsbanken:A Henkel:Vz Kelly:A Draegerwerk:Vz
+2025-12-01,-17.652,15.598,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-02,-46.364,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-03,49.309,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-04,7.632,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-05,-296.047,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-08,201.082,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-09,-56.205,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-10,-46.368,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-11,39.73,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-12,39.57,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-15,-11.629,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-16,38.671,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-17,46.5,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-18,1.393,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-19,2.768,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-22,0.491,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Draegerwerk:Vz
+2025-12-23,23.52,4.486,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2025-12-29,42.605,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2025-12-30,-26.905,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2026-01-02,-0.258,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2026-01-05,18.539,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2026-01-06,475.064,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2026-01-07,82.799,0.0,Bel Fuse:A Handelsbanken:A Gray:A Kelly:A Heineken:NV
+2026-01-08,76.423,13.038,Bel Fuse:A Handelsbanken:A Gray:A Sixt:St Heineken:NV
+2026-01-09,25.669,0.0,Bel Fuse:A Handelsbanken:A Gray:A Sixt:St Heineken:NV
+2026-01-12,-79.441,21.57,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-01-13,12.484,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-01-14,31.826,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-01-15,39.059,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-01-16,-47.578,11.618,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-19,-216.359,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-20,175.444,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-21,-43.307,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-22,2.047,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-23,-40.523,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-26,-69.144,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-27,38.948,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-28,-25.921,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-29,222.666,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-01-30,-23.792,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-02,-145.843,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-03,246.067,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-04,-72.505,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-05,642.759,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-06,-77.221,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-09,120.995,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-10,-58.188,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-11,159.533,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-12,-61.19,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-13,98.16,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-16,85.291,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-17,129.132,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-18,23.543,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-19,35.019,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-20,-40.565,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-23,-184.754,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-24,89.606,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kelly:A
+2026-02-25,108.528,11.618,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-02-26,45.449,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-02-27,20.936,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-02,11.508,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-03,57.494,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-04,-105.174,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-05,28.217,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-06,-124.928,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-09,20.21,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-10,-11.655,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-11,-36.517,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-12,-9.502,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-13,46.401,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-16,-57.2,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Heineken:NV
+2026-03-17,-35.558,6.28,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-03-18,-33.409,3.74,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-19,-155.167,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-20,65.267,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-23,8.746,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-24,-108.65,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-25,57.743,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-26,27.695,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-27,-67.171,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-30,84.178,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-03-31,63.179,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-04-01,46.02,0.0,Bel Fuse:A Fuchs:Vz Gray:common Sixt:St Kinnevik:B
+2026-04-02,83.538,3.74,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-07,-6.862,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-08,8.06,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-09,90.558,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-10,-38.247,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-13,-66.747,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-14,67.246,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-15,-51.161,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-16,107.524,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-17,52.669,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-20,-37.633,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-21,-4.311,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-22,-23.947,0.0,Bel Fuse:A Handelsbanken:A Gray:common Sixt:St Kinnevik:B
+2026-04-23,-27.851,10.474,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-04-24,62.265,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-04-27,-37.31,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-04-28,-11.6,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-04-29,38.698,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-04-30,24.875,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-04,-33.839,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-05,-14.305,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-06,23.262,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-07,5.573,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-08,-15.943,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-11,24.461,0.0,Bel Fuse:A Handelsbanken:A Grifols:A Sixt:St Kinnevik:B
+2026-05-12,-45.105,9.02,Bel Fuse:A Gray:common Grifols:A Sixt:St Kinnevik:B
+2026-05-13,32.431,0.0,Bel Fuse:A Gray:common Grifols:A Sixt:St Kinnevik:B
+2026-05-14,60.811,0.0,Bel Fuse:A Gray:common Grifols:A Sixt:St Kinnevik:B
+2026-05-15,61.149,0.0,Bel Fuse:A Gray:common Grifols:A Sixt:St Kinnevik:B
+2026-05-18,90.128,0.0,Bel Fuse:A Gray:common Grifols:A Sixt:St Kinnevik:B
+2026-05-19,-62.001,5.984,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-20,94.344,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-21,61.478,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-22,-36.849,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-25,1.534,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-26,47.229,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-27,21.217,0.0,Bel Fuse:A Gray:common Carlsberg:B Sixt:St Kinnevik:B
+2026-05-28,-28.298,9.02,Bel Fuse:A Handelsbanken:A Carlsberg:B Sixt:St Kinnevik:B
+2026-05-29,2.565,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Sixt:St Kinnevik:B
+2026-06-01,47.636,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Sixt:St Kinnevik:B
+2026-06-02,-40.262,0.0,Bel Fuse:A Handelsbanken:A Carlsberg:B Sixt:St Kinnevik:B
+2026-06-03,-34.779,5.311,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-04,-44.836,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-05,46.264,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-08,32.049,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-09,-25.37,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-10,9.584,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-11,43.782,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-12,-62.731,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-15,-35.988,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-16,-36.142,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-17,103.251,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-18,-82.229,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-19,142.697,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-22,-99.85,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-23,56.061,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-24,-87.121,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-25,10.579,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-26,6.688,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-29,6.641,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-06-30,83.825,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-01,-24.154,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-02,-56.133,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-03,7.899,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-06,-5.539,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-07,12.37,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-08,-136.978,0.0,Bel Fuse:A Molson Coors:B Carlsberg:B Sixt:St Kinnevik:B
+2026-07-09,166.763,7.854,Bel Fuse:A Molson Coors:B KSB:Vz Sixt:St Kinnevik:B
+2026-07-10,43.757,0.0,Bel Fuse:A Molson Coors:B KSB:Vz Sixt:St Kinnevik:B
+2026-07-13,-131.667,0.0,Bel Fuse:A Molson Coors:B KSB:Vz Sixt:St Kinnevik:B
+2026-07-14,21.988,0.0,Bel Fuse:A Molson Coors:B KSB:Vz Sixt:St Kinnevik:B
+2026-07-15,55.048,0.0,Bel Fuse:A Molson Coors:B KSB:Vz Sixt:St Kinnevik:B
+2026-07-16,-4.15,6.343,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-17,54.998,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-20,-18.985,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-21,27.938,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-22,15.673,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-23,42.728,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-24,-16.305,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-27,39.873,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-28,14.775,0.0,Bel Fuse:A Fuchs:Vz KSB:Vz Sixt:St Kinnevik:B
+2026-07-29,79.25,16.29,Bel Fuse:A Gray:A KSB:Vz Sixt:St Kinnevik:B
+2026-07-30,-13.61,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Kinnevik:B
+2026-07-31,-74.249,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Kinnevik:B
+2026-08-03,-6.456,7.362,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-04,-87.931,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-05,96.855,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-06,-342.432,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-07,118.282,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-10,20.753,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-11,-32.966,0.0,Bel Fuse:A Gray:A KSB:Vz Sixt:St Grifols:B
+2026-08-12,29.172,7.064,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-13,-21.871,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-14,-36.945,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-17,58.08,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-18,-29.347,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-19,-62.576,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-20,23.201,0.0,Bel Fuse:A Gray:A Fuchs:Vz Sixt:St Grifols:B
+2026-08-21,25.039,12.582,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-08-24,6.432,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-08-25,176.32,7.246,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St KSB:Vz
+2026-08-26,57.678,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St KSB:Vz
+2026-08-27,-69.341,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St KSB:Vz
+2026-08-28,-94.576,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St KSB:Vz
+2026-08-31,4.337,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St KSB:Vz
+2026-09-01,-6.152,7.854,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Carlsberg:B
+2026-09-02,-58.921,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Carlsberg:B
+2026-09-03,52.945,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Carlsberg:B
+2026-09-04,-2.684,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Carlsberg:B
+2026-09-07,-58.392,7.133,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-08,84.781,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-09,-11.996,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-10,19.871,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-11,29.443,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-14,-2.675,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Molson Coors:B
+2026-09-15,3.524,6.525,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-16,48.918,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-17,-22.965,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-18,-81.429,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-21,-58.901,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-22,-45.621,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-23,90.11,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-24,29.411,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-25,-50.602,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-28,68.13,0.0,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
+2026-09-29,-20.912,52.23,Bel Fuse:A Gray:A Fuchs:Vz Draegerwerk:St Grifols:B
