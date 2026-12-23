@@ -86,16 +86,18 @@ def replay(bars, notional, total, mm_long, mm_short, policy, fixed=0.0, prop=0.0
     rho = 1 the book lands on the centre split of the reduced total. The notional stays N (re-hedged each bar, the
     convention of scripts/tail_evt_run.py). A liquidated account loses everything it holds at the liquidation price
     (the move plus its maintenance) and the leg is re-opened at the close for liq_extra * N, then the book is re-split
-    at once (one forced transfer); loss_liq is the shortfall against the same bar without liquidation. neg_rate is
+    at once (one forced transfer) with the notional re-sized to the initial leverage N / total on what is left;
+    loss_liq is the shortfall against the same bar without liquidation. neg_rate is
     Kraken's hourly charge on losses not backed by USD; eur_long is the USD value of the long account's non-USD
     collateral (0: all USDC, no charge)."""
     N = float(notional)
+    lev = N / float(total)
     e_l, e_s = centre_split(total, N, mm_long, mm_short)
     flight = []                                   # (arrival bar, +1 to the long / -1 to the short, amount)
     kind, rho = policy["kind"], float(policy.get("rho", 1.0))
     every = int(policy.get("every", 1))
     out = {"transfers": 0, "forced": 0, "moved": 0.0, "cost": 0.0, "liq_long": 0, "liq_short": 0, "liq_bars": [],
-           "loss_liq": 0.0, "charge": 0.0, "closest_long": 0.0, "closest_short": 0.0, "bars": 0}
+           "loss_liq": 0.0, "charge": 0.0, "closest_long": 0.0, "closest_short": 0.0, "bars": 0, "ruined": None}
 
     def move(t, to_long, forced=False):
         nonlocal e_l, e_s
@@ -148,6 +150,10 @@ def replay(bars, notional, total, mm_long, mm_short, policy, fixed=0.0, prop=0.0
             e_l, e_s = e_l + sum(a for a_, s_, a in flight if s_ > 0), e_s + sum(a for a_, s_, a in flight if s_ < 0)
             flight = []
             e_s -= reentry
+            if e_l + e_s <= 0:
+                out["ruined"] = t
+                break
+            N = lev * (e_l + e_s)
             tl, _ = centre_split(e_l + e_s, N, mm_long, mm_short)
             move(t, tl - e_l, forced=True)
         else:
