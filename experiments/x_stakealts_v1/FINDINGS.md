@@ -102,7 +102,11 @@ France) and a forward lane before any weight.
   median |diff| is 0.094 bp per hour: the panel stamps an hour by its start).
 - Kraken spot vs Binance spot daily closes on the book coin-days: median |log diff| 7.05 bp, p95 32.5 bp (6,577).
 - kHYPE apyBase median 1.95%/yr (p10 1.78, p90 2.21; net of Kinetiq's fee) against the docs' 2.37% anchor.
-- Repo checks: see the commit message of the final commit.
+- Repo checks on 1bdd50bbf: tests.test_x_stakealts (5 KATs) and tests.test_x_yieldtri (8) OK; frozen-inputs,
+  append-only and precommit guards clean; catalog, carte and edge_table --check OK; fast suite 5,249 run, 1 failure
+  (test_rule_check: registry/headline_t.csv 151 vs 149, present at BASE) and 2 errors (no openssl). `lab integrity`:
+  the baseline SIDECAR_INVALID plus 3 errors from this lane's three rounds sharing one folder (DUPLICATE_LANE, and
+  REGISTRY_ID_MISMATCH for R873/R874). The checker allows one row per lane; the rows were not hand-edited (handoff).
 
 ## Not checked
 - The EEA list: snapshots come from US/IN/LT/CA crawlers (one LT snapshot, 2026-01); French access to each coin's
