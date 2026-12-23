@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 100 | 9 | 7 | 16 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 102 | 9 | 7 | 18 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 30 | 1 | 3 | 13 | 4 | 9 |
@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
-| [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
+| [Très court terme (secondes, minutes)](#micro) | 24 | 0 | 1 | 10 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **395** | **16** | **50** | **145** | **74** | **110** |
+| **Total** | **398** | **16** | **50** | **148** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -146,6 +146,8 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R872 | [`x_stakealts_v1`](../../experiments/x_stakealts_v1) | Gate-0 (seen data < 2026-10-01) hedged staking beyond ETH/SOL, three tests in one lane: T1 S-A Kraken-staked… | partiel |
 | R895 | [`x_shortcon_v1`](../../experiments/x_shortcon_v1) | Short-constraint test of Kraken's funding discount (H-SHORT, M1214; seen data < 2026-10-01): 107 CARRY_KHL co… | nul |
 | R866 | [`x_hometoken_v1`](../../experiments/x_hometoken_v1) | Gate-0 (seen data < 2026-10-01) home-venue token funding premium (M1261, K38): T1 pooled HYPE/HL, LIT/Lighter… | nul |
+| R867 | [`x_feestake_v1`](../../experiments/x_feestake_v1) | Gate-0 (seen data < 2026-10-01) fee-yield staking hedged on Hyperliquid, two tests in one lane: T1 DYDX + GMX… | nul |
+| R868 | [`x_hedgemap_v1`](../../experiments/x_hedgemap_v1) | Out-of-time replication (2023-06..2025-11, seen data < 2026-10-01) of the hedge-venue reading K26/M1262: T1 p… | nul |
 
 <a id="carry-tradfi"></a>
 
@@ -445,6 +447,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R701 | [`c_leadlag_v1`](../../experiments/c_leadlag_v1) | Binance USD-M trade-mid leader into Bybit linear (reconstructed ob500/ob200 book) and OKX swap trades for SOL… | nul |
 | R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
 | R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
+| R865 | [`x_thinmm_v1`](../../experiments/x_thinmm_v1) | Thin-book passive quotes on Kraken Futures hedged on a deep venue (M1227-M1229; seen rows < 2026-10-01, no Kr… | nul |
 
 <a id="vaults"></a>
 

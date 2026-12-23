@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (308)
+## Run: one lane's frozen measurement (310)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -461,6 +461,8 @@ line is the first line of the script's own docstring.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_feestake.py`](run_x_feestake.py): R867 x_feestake_v1: fee-yield staking hedged on Hyperliquid (T1, M1265/M1269/M1270) and fee-versus-issuance pass-through into HL funding (T2, M1264/M1271).
+- [`run_x_hedgemap.py`](run_x_hedgemap.py): R868 x_hedgemap_v1 (HEDGEMAP unit, 2026-12-23): out-of-time hedge-venue map and a fixed-direction carry on Kraken-staked coins.
 - [`run_x_hometoken.py`](run_x_hometoken.py): R866 x_hometoken_v1: home-venue token funding premium (HOMETOKEN, M1261, MENDELEEV2's K38).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
@@ -573,7 +575,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (251)
+## Tools and everything else (256)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -647,6 +649,7 @@ line is the first line of the script's own docstring.
 - [`eventlag_calendar.py`](eventlag_calendar.py): EIA release calendar for R369 eventlag_fwd, from 2026-10-29 to 2026-12-31: the Weekly Natural Gas Storage Report ("ng", Thursdays) and the Weekly Petroleum Status Report ("wpsr", Wednesdays), as ...
 - [`eventlag_gaps.py`](eventlag_gaps.py): Websocket-gap check for R369 eventlag_fwd (a diagnostic; not one of the frozen inputs, it decides nothing).
 - [`eventlag_rule.py`](eventlag_rule.py): R369 eventlag_fwd rule, frozen in experiments/eventlag_fwd/PREREG.md: when a scheduled EIA release moves a lead venue by a lot, does a lagging venue still show the old price for long enough that a ...
+- [`feestake_fetch.py`](feestake_fetch.py): FEESTAKE (R867) data fetch -> data/fee_stake_20261223.
 - [`five_family_extension_lab.py`](five_family_extension_lab.py): Five-Family Quantitative Research Extension Lab & Unified Multi-Sleeve Allocator.
 - [`frontier_fetch_binance_airdrops.py`](frontier_fetch_binance_airdrops.py): Fetch Binance HODLer Airdrops / Launchpool / Megadrop announcements and listing prices (FRONTIER probe, wave 2).
 - [`frontier_fetch_stable_klines.py`](frontier_fetch_stable_klines.py): Fetch Binance spot daily klines of USD stablecoins against USDT, months before 2025-07-01 only (FRONTIER probe).
@@ -658,6 +661,7 @@ line is the first line of the script's own docstring.
 - [`gemini_intake.py`](gemini_intake.py): Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hedge_demand.py`](hedge_demand.py): Does insider unlock supply predict Kraken's perp discount? R862 hd_hedgedemand_v1 (HEDGEDEMAND unit, 2026-12-23).
+- [`hedge_map_fetch.py`](hedge_map_fetch.py): Kraken staking list 2023-2025 from Wayback snapshots, for HEDGEMAP (R868, 2026-12-23).
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`indexgap_fetch.py`](indexgap_fetch.py): Fetch Kraken Futures charts v1 candles of the real-time index (tick type ``spot``) and the mark price at 1h for CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv), for INDEXGAP ...
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
@@ -793,6 +797,7 @@ line is the first line of the script's own docstring.
 - [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
 - [`stress_dhl.py`](stress_dhl.py): Stress for a levered Deribit + Hyperliquid design-gap book (R520's coins): worst 24-hour and 72-hour moves from Deribit's hourly closes, per coin and for an equal-weight basket, and the leverage ...
 - [`tail_evt_run.py`](tail_evt_run.py): M1203 conditional EVT on the Kraken-long / Hyperliquid-short carry legs (docs/reviews/tail_evt_20261222.md).
+- [`thinmm.py`](thinmm.py): Thin-book passive quotes on Kraken Futures hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
 - [`unlock_market_data.py`](unlock_market_data.py): Immutable public funding/mark archive acquisition and portable data bundle; no PnL.
@@ -809,6 +814,7 @@ line is the first line of the script's own docstring.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
 - [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
+- [`x_feestake_posthoc.py`](x_feestake_posthoc.py): R867 x_feestake_v1 post hoc (results/posthoc.json).
 - [`x_hometoken_posthoc.py`](x_hometoken_posthoc.py): R866 x_hometoken_v1 post hoc (decides nothing; after the frozen read).
 - [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
@@ -816,6 +822,7 @@ line is the first line of the script's own docstring.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
 - [`x_stakealts_posthoc.py`](x_stakealts_posthoc.py): Post hoc checks for x_stakealts_v1 (R872-R874); they decide nothing.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
+- [`x_thinmm_posthoc.py`](x_thinmm_posthoc.py): Post-hoc reads of x_thinmm_v1 (R865), after the frozen read; none of this changes the verdict.
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).
 - [`x_waitprice_posthoc.py`](x_waitprice_posthoc.py): Post hoc for x_waitprice_v1 (labelled post hoc; no verdict changes).

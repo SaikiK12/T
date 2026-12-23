@@ -394,3 +394,6 @@ R885,x_waitprice_v1,FAIL,registry NULL,time,lst,time|lst,"override: R885's verdi
 R872,x_stakealts_v1,PARTIAL,registry PARTIAL,protocol,lst,protocol|lst,"override: R872's verdict is T1 and T2, hedged staking (R884's cell); the T3 label (M1223) is descriptive"
 R895,x_shortcon_v1,FAIL,registry NULL,segment,cex_perp,segment|cex_perp,methods M1214 M1215 M1216 M1217
 R866,x_hometoken_v1,FAIL,registry NULL,financing forced none,cex_perp dex_perp launch,financing|cex_perp financing|dex_perp forced|launch none|dex_perp,methods M1261 M1266 M1267 M1268
+R867,x_feestake_v1,FAIL,registry NULL,incentive protocol,dex_perp lending lst,incentive|lending incentive|lst protocol|dex_perp protocol|lst,methods M1264 M1265 M1269 M1270 M1271
+R868,x_hedgemap_v1,FAIL,registry NULL,protocol,dex_perp lst,protocol|dex_perp protocol|lst,methods M1262 M1272 M1273 M1274
+R865,x_thinmm_v1,FAIL,registry NULL,liquidity segment,cex_perp cex_spot dex_perp,liquidity|cex_perp liquidity|cex_spot segment|dex_perp,methods M1227 M1228 M1229
