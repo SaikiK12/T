@@ -590,7 +590,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (286)
+## Tools and everything else (287)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -853,6 +853,7 @@ line is the first line of the script's own docstring.
 - [`x_krakenhist_read.py`](x_krakenhist_read.py): R920 x_krakenhist_v1 read (written after the freeze, before the read; PREREG section "Order" step 3).
 - [`x_position_posthoc.py`](x_position_posthoc.py): x_position_v1 (R926) post hoc labels, run after the gate-0 read (not in the frozen PREREG; counted as trials): - P1: T1d's z with D's recent path (c7, c1) as extra controls, and with week FE: is z ...
 - [`x_position_probe.py`](x_position_probe.py): x_position_v1 (R926) T3 feasibility probe: does Kraken's analytics endpoint keep long-short-info history, so that positioning for 2026-12-24..2027-06-29 can be fetched at the read (2027-06-30) ...
+- [`x_revhl_power.py`](x_revhl_power.py): Formation-only power and design checks for R931 x_revhl_v1 (REV2-PREREG, 2026-12-23).
 - [`x_revtop_posthoc.py`](x_revtop_posthoc.py): R930 x_revtop_v1 post hoc label (after the read; not in the PREREG): the T3 MIRROR clone split by T2 type.
 - [`x_revtop_power.py`](x_revtop_power.py): R930 x_revtop_v1 power and design checks from formation rows only (REV-PREREG, before the freeze).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.

@@ -134,6 +134,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
 - [`revgmx`](revgmx.py): GMX v2 units and event decoding for the REVERSE track (REV-DATA, 2026-12-23; data/rev_gmx_20261223).
 - [`revhl`](revhl.py): Hyperliquid leaderboard captures for the REVERSE-2 track (REV2-DATA, 2026-12-23; data/rev_hl_20261223).
+- [`revhltop`](revhltop.py): R931 x_revhl_v1 (REVERSE-2 track, REV2-PREREG 2026-12-23): frozen T1, label and T4 helpers on Hyperliquid leaderboard captures.
 - [`revtop`](revtop.py): R930 x_revtop_v1 (REVERSE track, REV-PREREG 2026-12-23): frozen T1 and T4 helpers on GMX v2 account frames.
 - [`revtop_clone`](revtop_clone.py): R930 x_revtop_v1 T2 and T3 (REV-READ 2026-12-23): cloning GMX v2 top traders against a closed rule library, and running each clone at retail costs.
 - [`runtime`](runtime.py): Offline execution receipts and fail-closed checks around legacy paper writers.
