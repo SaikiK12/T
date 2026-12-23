@@ -80,6 +80,46 @@ couvert réussit, mais faiblement en 2026 (R872). Cinq autres échouent.
 Des cinq pistes de la section précédente, trois ont été testées le jour même : M1209 (HYPE, réussite faible), M1210
 (petites cryptos, échec) et M1213 (seulement décrit). Les six pistes suivantes sont M1260 à M1265.
 
+## Ce que la vague 12 a appris (fin du 23 décembre)
+
+Les six meilleures pistes du tableau ont été testées, plus neuf tests de suivi
+([état de la campagne, section 1h](../reviews/campaign_state_20261222.md)). Aucune ne bat le portage Kraken +
+Hyperliquid. Mais la façon dont elles échouent apprend quatre choses sur la méthode.
+
+1. **Demander qui est en face quand un test échoue.**
+   - Poser des ordres en attente sur les petits marchés de Kraken perd 0,25 à 0,33 % par exécution (R865). Près de
+     la moitié des exécutions arrivent quand le prix mondial vient de bouger : un trader plus rapide prend l'ordre
+     périmé.
+   - Donc l'argent va à celui qui garde une position, pas à celui qui affiche des prix. Le portage est payé pour
+     tenir un écart pendant des jours.
+2. **Chercher la même forme ailleurs, puis chercher ce qui la fait durer.**
+   - Kraken est un petit marché européen régulé accroché au marché mondial. One Trading et Bitstamp ont la même
+     forme, et leur écart avec Hyperliquid existait aussi (R878). Il s'est refermé à l'automne 2026 (R566).
+   - Le portage entre deux plateformes européennes régulées garde une partie du gain avec un pire cas bien plus
+     petit : perte une année sur 100 de 4,4 % au lieu de 15,6 % (R924).
+   - Ce qui fixe le sens de l'écart est une règle de calcul : Hyperliquid ajoute un intérêt fixe de 10,95 % par an à
+     son financement, et les plateformes européennes non. Ce qui fixe sa taille, ce sont les ordres des clients, et
+     ça peut se refermer en un trimestre.
+3. **Vérifier hors de la période où l'idée est née, et dire franchement quand on ne peut pas.**
+   - Le portage a été reconstruit pour 2024-2025 (R920). Sur les cryptos assez échangées, il payait déjà, mais moins
+     que le placement sans risque, et sans s'user.
+   - Sur les petites cryptos, d'où vient 97 % du gain, ni les prix horaires (R925) ni les ordres publics (R927) ne
+     permettent de reconstruire le passé : Kraken calcule son taux avec une liquidité qui n'apparaît pas dans les
+     données publiques. La partie qui paie n'a de preuve que sur 2026 et sur le suivi papier en temps réel.
+4. **Distinguer une marche d'une fonte.**
+   - Kraken a changé sa formule le 2 juin 2026 : son taux réagit trois fois plus fort à l'écart de prix (R920). Ce
+     changement a bien fait bouger les prix, mais pas l'écart que le portage encaisse. Celui-ci fond depuis le
+     printemps, de moitié en 5 à 6 mois (R923).
+   - L'allocation papier tient maintenant compte de cette fonte. À 10 000 €, le gain au-delà du Livret A et du LDDS
+     passe de +218 à +114 € par an ([allocation v4](../reviews/allocator_v4_20261223.md)).
+
+Ajoute donc une huitième question : **quand cet écart est-il né, et qu'est-ce qui le fera mourir ?** Les écarts
+naissent quand une clientèle captive arrive sur un nouveau marché, et meurent quand les arbitragistes la suivent ou
+qu'une plateforme change sa règle. Le radar du lundi guette ces naissances.
+
+Les pistes suivantes : les traders du haut des classements, étudiés sur leurs trades publics (chantier REVERSE, en
+cours), et les tests sur données neuves déjà enregistrés (lectures à partir du 30 juin 2027).
+
 ## Trois garde-fous
 
 - **Pas d'argent réel** tant que les vérifications du propriétaire et la porte du labo (`lab.gate.go_real`) ne sont pas
