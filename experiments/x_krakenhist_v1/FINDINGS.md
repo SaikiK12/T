@@ -51,7 +51,8 @@ read. Fetch: `scripts/krakenhist_fetch.py fetch` (1,426 requests, all ending bef
 | F902 | \|D\| widens after 2025-05-20 (placebo p <= 0.10) | 0.20 | 0 |
 | F903 | monthly net slope < 0 with t <= -2 | 0.35 | 0 |
 
-Resolve rows F900R-F903R (my block has no spare id; see the handoff).
+Resolve rows F924-F927 (written as F900r-F903r by the unit, whose block had no spare id; renumbered by the
+orchestrator before merge from Kiro's F900-F949 block).
 
 ## Read against the program
 31 trials; program trials 9,787,234. T1's NW t 4.18 is far below the one-sided Bonferroni bar (z about 5.7); the
