@@ -22,21 +22,21 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 95 | 9 | 6 | 12 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 96 | 9 | 6 | 13 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 32 | 3 | 4 | 22 | 0 | 3 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 19 | 0 | 3 | 8 | 3 | 5 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **389** | **16** | **49** | **140** | **74** | **110** |
+| **Total** | **390** | **16** | **49** | **141** | **74** | **110** |
 
 <a id="carry"></a>
 
@@ -141,6 +141,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R883 | [`x_segment_v1`](../../experiments/x_segment_v1) | Gate-0 (seen data < 2026-10-01) market-segmentation test of CARRY_KHL's Kraken-minus-Hyperliquid funding leve… | partiel |
 | R893 | [`x_stakehedge_v1`](../../experiments/x_stakehedge_v1) | Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers wh… | nul |
 | R884 | [`x_yieldtri_v1`](../../experiments/x_yieldtri_v1) | Gate-0 (seen data < 2026-10-01) yield triangle: S1 hedged staking (wstETH/jitoSOL long in a wallet, perp shor… | confirmé (historique) |
+| R894 | [`x_indexgap_v1`](../../experiments/x_indexgap_v1) | Index-vs-flow split of Kraken's funding discount (seen data < 2026-10-01): ln(mark/index) = ln(mark/G) - ln(i… | nul |
 
 <a id="carry-tradfi"></a>
 
@@ -301,6 +302,7 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R380 | [`hvrev_v1`](../../experiments/hvrev_v1) | M457: weekly 8/9/10-week reversal inside the high-volatility tercile of the top-150 Binance perps, raw and re… | nul |
 | R560 | [`hl_winners_v1`](../../experiments/hl_winners_v1) | WIN1 description: what Hyperliquid's most profitable accounts hold and do. Part A: every account with equity… | enregistré |
 | R561 | [`okx_leads_v1`](../../experiments/okx_leads_v1) | WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fi… | enregistré |
+| R580 | [`world_rules_v1`](../../experiments/world_rules_v1) | Outside America since 2013, do the published stock factors with the best record in the other foreign regions… | enregistré |
 
 <a id="charts"></a>
 
@@ -492,7 +494,6 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R331 | [`confidence_v1`](../../experiments/confidence_v1) | Frozen confidence family paused after training and calibration-fit; later stages unread | enregistré |
 | R576 | [`rulebook_v1`](../../experiments/rulebook_v1) | For each of six decisions about a strategy (size, hold, stop, retire, share, trust), does the rule with the l… | enregistré |
 | R579 | [`newest_free_model_v1`](../../experiments/newest_free_model_v1) | Between the day a version's free models can be copied and the day of the next version, is the mean originalit… | enregistré |
-| R580 | [`world_rules_v1`](../../experiments/world_rules_v1) | Outside America since 2013, do the published stock factors with the best record in the other foreign regions… | enregistré |
 
 <a id="reserved"></a>
 

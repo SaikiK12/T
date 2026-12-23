@@ -1,0 +1,43 @@
+{
+ "BN": {
+  "demeaned_negative_coin_months": 446,
+  "demeaned_index_share_of_months": 0.35201793721973096,
+  "discount_months_demeaned_classes": {
+   "flow": 233,
+   "unclassified": 150,
+   "index": 136
+  },
+  "corr_coin_cbar_fbar": -0.5751332627760086,
+  "cov_P_c_over_var_P": 0.03072007516287068,
+  "cov_P_f_over_var_P": 0.9692799248371297
+ },
+ "HL": {
+  "demeaned_negative_coin_months": 543,
+  "demeaned_index_share_of_months": 0.49171270718232046,
+  "discount_months_demeaned_classes": {
+   "index": 223,
+   "flow": 208,
+   "unclassified": 125
+  },
+  "corr_coin_cbar_fbar": -0.850114154328628,
+  "cov_P_c_over_var_P": 0.45094243033728615,
+  "cov_P_f_over_var_P": 0.5490575696627136
+ },
+ "BN_level_if_usdt_at_par": {
+  "mean_usdtzusd_log_bp": -6.098650929799371,
+  "mean_cbar_bp_as_run": -3.92808864701021,
+  "mean_cbar_bp_at_par": 2.170562282789161
+ },
+ "constituents_2026_07_18_vs_live": {
+  "coins": 111,
+  "changed_count": 107,
+  "mean_change": -0.963963963963964
+ },
+ "HL_own_premium_vs_kraken_P": {
+  "coins": 91,
+  "corr": 0.2125561155919934,
+  "slope_h_on_P": 0.2954126006256815,
+  "sd_h_bp": 4.493248006632793,
+  "mean_h_bp": -2.595711016962458
+ }
+}

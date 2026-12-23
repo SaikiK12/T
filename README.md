@@ -62,15 +62,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                815  reading guides, rules, method dossiers, reviews and provenance
+docs/                                817  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        125  one provenance record per data folder
-  reviews/                           520  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        126  one provenance record per data folder
+  reviews/                           521  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4712  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 153  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4725  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 154  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            498  received sources, research designs and prototypes
@@ -80,9 +80,9 @@ research/                            498  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             780  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             783  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               596  unittest suite, one module per script or lab module
+tests/                               597  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -195,6 +195,7 @@ Read by task, not the whole list.
 - [`methods/fund_discounts.md`](docs/methods/fund_discounts.md): fund shares sold under the value of what they own (French and German property funds, trusts): who pays, what closes the gap, prices of autumn 2026.
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
+  - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
   - [Dossier: passive (maker) execution at latency and cross-venue leads, Track C (M1000-M1002)](docs/methods/c_micro_maker.md)
@@ -479,6 +480,7 @@ Read by task, not the whole list.
   - [Market segmentation and the Kraken-Hyperliquid funding gap: EU-hours contrast R883 gate-0 PASS0 on the gap (+0.65 bp/day, t 2.03) but not EU-specific, Kraken promotions and MiCA dates within placebo range, no decay in the two-direction gap's size (2026-12-23, French summary)](docs/reviews/segment_20261223.md)
   - [Do stakers' hedges pay the Kraken-HL carry? H-STAKE R893 NULL: Kraken's posted staking rate (13 Wayback snapshots) does not lower Kraken-minus-HL funding (slope +0.59, t 0.97, -1 rejected), full pass-through would explain 2.2% of the discount, DOT's rate cut moved nothing (2026-12-23, French summary)](docs/reviews/stake_hedge_20261223.md)
   - [The yield triangle, hedged staking with the best short venue: R884 T1 gate-0 PASS (wstETH/jitoSOL + perp short 2.89 bp/day of capital at 2x, 7.2%/yr after tax vs Livret A 1.70%, 2023-06..2026-09) but 2026 alone 0.48 bp/day (about 1.2%/yr after tax, below the Livret A); staking increment passed through (+0.83, t 7.6); venue switching NULL; weETH on Lighter 1.52 descriptive (2026-12-23, French summary)](docs/reviews/yield_triangle_20261223.md)
+  - [Kraken's discount: index or perp? R894 H-INDEX not supported: against Binance spot the index term carries 3% (CI -14..28%) of the cross-coin variance of Kraken's funding premium, the perp term the rest; composition predicts nothing, thin coins' perps follow their index; T3 not run (2026-12-23, French summary)](docs/reviews/kraken_index_gap_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

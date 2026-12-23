@@ -503,3 +503,9 @@ F640,forecast,SCPI1-price,2026-12-23,the net execution price of Novapierre Rési
 F641,resolve,R580-abroad,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,"+0.131 (se 0.038, p 0.003): RULE WINS; recomputed by a critic without the code: +0.1311"
 F642,resolve,R580-trust,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,"fresh part +0.113 (se 0.022, p 0.0001): RULE WINS"
 F643,resolve,R580-level,2026-12-23,R580 read,,experiments/world_rules_v1/FINDINGS.md,1,0.257 abroad against 0.163 in America
+F378,forecast,R894-T1index,2026-12-23,"R894 x_indexgap_v1 T1 (M1104): verdict INDEX (index share S >= 0.5 under both G, CI lower bounds > 0)",0.25,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
+F379,forecast,R894-T1flow,2026-12-23,R894 x_indexgap_v1 T1 (M1104): verdict FLOW (both CI upper bounds of S < 0.5),0.40,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
+F436,forecast,R895-T2,2026-12-23,"R895 x_indexgap_v1 T2 (M1105): at least one composition variable passes (Holm p < 0.05, same sign under both G)",0.30,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
+F437,resolve,R894-T1index,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,0,"INDEXGAP resolve of F378: verdict MIXED, not INDEX (S_BN 0.03, S_HL 0.45)"
+F438,resolve,R894-T1flow,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,0,"INDEXGAP resolve of F379: verdict MIXED, not FLOW (BN upper bound 0.28 < 0.5 but HL upper bound 1.50)"
+F439,resolve,R895-T2,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,1,"INDEXGAP resolve of F436: log10 Kraken perp volume passes (Holm p 3e-5, same sign both G); no composition variable passes"
