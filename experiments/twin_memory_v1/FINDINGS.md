@@ -25,7 +25,7 @@ Net, bp a day of a whole place out. Only the line in bold was new when this test
 | Years | Habit of 125, 250, 500 closes | All the past | Second less first, paired by quarter | Memory the formula asks for, in closes (12 redraws) |
 |---|---:|---:|---:|---:|
 | Brazil 1995-2002 | +0.70 (2.34) | +2.42 (1.90) | +1.71 (1.16) | for ever |
-| Brazil 2003-2007 | +2.04 (2.09) | +3.09 (1.75) | +1.05 (1.22) | too few years to ask |
+| Brazil 2003-2007 | +2.04 (2.09) | +3.09 (1.75) | +1.05 (1.22) | not computed |
 | Brazil 2008-2019 | +2.33 (0.81) | +3.16 (0.73) | +0.83 (0.87) | 627 (211 to ever) |
 | **Brazil 2020-2026** | **+5.47 (1.03)** | **+1.87 (0.64)** | **−3.60 (1.10)** | 341 (245 to ever) |
 | Owner's pairs 2010-2019 | +4.47 (2.09) | +1.12 (0.81) | −3.35 (1.64) | 132 (93 to ever) |
@@ -34,7 +34,7 @@ Net, bp a day of a whole place out. Only the line in bold was new when this test
 - **Never forgetting was ahead on the three older Brazilian windows, without proof (t 1.5, 0.9, 1.0). Learning was ahead on the new one with proof (t 3.3), and on the owner's pairs at t 2.0 and 2.3,** one just under the mark, one just above. Those two were known before this test; the last one covers the same years as the line in bold.
 - On the owner's 25 ordinary pairs since 2020, the same order (+10.74 against +0.59), on six calls and two: too few to count.
 - **One window at a time, Brazil** (after the read, `fills.txt` and `seen.txt`). On the new years each of the three beats never forgetting: 125 closes +5.85 (1.53), 250 +4.24 (0.91), 500 +3.64 (1.04), 1,000 +2.40 (0.69), 2,500 +1.37 (0.60), never +1.87. On 1995-2002 and 2008-2019 the order is the reverse: +1.22 (1.20), +1.39 (0.92), +2.34 (0.76), +2.32, +2.90, +2.95.
-  So no single window is the good one: the mean of the three is the only setting that was written before fresh years.
+  So no single window is the good one, and none was written before the new years were opened. Only two settings were: the mean of the three, and never forgetting.
 - **What makes the difference is not the cost.** On the new years a call of the long memory gives back 2.55 bp a day before costs, over 163 whole days out, and one of the learning habit 7.62, over 41. In Brazil's older years they gave back the same (4.18 and 4.24), and the long memory won by paying fewer changes. My reason for choosing the long memory did not survive; on the owner's pairs it was already false (1.65 against 5.74 in 2010-2019).
 - **The formula does not choose.** N = √(3·(2·T·X + E)/P) gives the memory with the least error on the habit. It asks for 1,171 closes on the owner's pairs since 2020, where the shorter habit made three times more, and its answer goes from a few hundred closes to "for ever" when the lines are drawn again. It is a way to think, not a setting.
 
@@ -51,7 +51,14 @@ Net, bp a day of a whole place out. Only the line in bold was new when this test
 
 - 79 calls in 42 companies, 68% above zero, middle one +726 bp of the money put in, mean +895, skew +1.1. The ten best calls make 67% of the sum, the ten worst −36%. 62 ended with the distance gone (+32,750 bp of a place), 15 were still held on the last day (−7,275), 2 lost their quotes (−1,391).
 - The worst: EUCA3 against EUCA4, bought in April 2021 at 2,000 bp under its habit with a fifth of a place, still held in September 2026 with a loss of 9,421 bp on that part, 1,922 bp of a place. A habit that never forgets waits for a level that may be gone.
-- **What a holder lives,** bp a day of all the money, idle or not, places of 2,000 €: five places, cut, +1.48 (0.76, t 1.9), out 36%, 2.4 calls a year, deepest fall −727 bp; never cut +5.35 (2.85), −2,521. One place, cut, +3.97 (2.15), −3,111; never cut +19.42 (9.68), −10,560. With five places of 400 € and orders at 1 €: +0.58 (0.63), against +1.40 (0.59) for R582's habit.
+- **What a holder lives,** bp a day of all the money, idle or not, places of 2,000 €: five places, cut, +1.48 (0.76, t 1.9), out 36%, 2.4 calls a year, deepest fall −727 bp; never cut +5.35 (2.85), −2,521. One place, cut, +3.97 (2.15), −3,111; never cut +19.42 (9.68), −10,560.
+- **With 2,000 € in all,** five places of 400 €, orders at 1 €, on top of the shares one must own (the three-month bill pays about 4.4% a year in dollars):
+
+  | | Net, bp a day of trading | € a day | A year | Months above zero | Worst month | Best month |
+  |---|---:|---:|---:|---:|---:|---:|
+  | Never forgets | +0.58 (0.63) | 0.12 | +1.5% | 49% | −199 bp (April 2026) | +408 (March 2020, 42% of the gain) |
+  | R582's habit | +1.40 (0.59) | 0.28 | +3.5% | 53% | −284 bp (April 2025) | +536 (March 2026, 23%) |
+
 - **Chance:** with the family's 14% as prior, the probability that this PAYS is nothing is at least 37%, and 56% with half of that prior; for the difference between the two habits, 23% and 39% (−e·p·ln p). One read of seven years does not settle it.
 
 ## What it changes

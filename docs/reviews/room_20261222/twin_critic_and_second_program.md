@@ -1,6 +1,6 @@
 # R582 and R583 read again by two others (2026-12-23, after the reads)
 
-Two Sonnet agents, neither of which wrote the test. One had the protocol and the prices and wrote its own program; the other compared the two result pages with their files. Every point below was checked on the source before the pages were changed.
+Two Sonnet agents, neither of which wrote the test. One had the protocol and the prices and wrote its own program; the other compared the two result pages with their files. The critic's points were checked on the source before the pages were changed. The second program's numbers are its own report; I ran again only the order at any price and the line without Telebras.
 
 ## 1. The second program (its own words, shortened)
 - **With its own reading of the words:** +2.17 bp a day of a whole place out (0.87), 438 calls; first look +0.90 (1.05); 2020-2026 alone +5.32 (1.37); never forgets, 2020-2026, +1.81 (0.59), 85 calls.

@@ -4,7 +4,7 @@
 Counted on all the money, idle days included, 2,000 € in five places made **+0.80 bp a day (0.35), 2.0% a year** on top of the shares.
 The first look, on 1995-2002 and 2008-2019 alone, had said UNDECIDED: +1.80 (0.95). The last look added 2020 to 2026, which R583 had read one minute before; rule and code were frozen before either.
 
-**The word holds for whoever writes a price on the order. For whoever trades at any price it falls to UNDECIDED** (point 1 below; found by the second reader, after the read).
+**The word holds for whoever reads both quotes before sending the orders, or puts one price on the pair. For whoever trades at any price it falls to UNDECIDED, and nothing shows before 2020** (point 1 below; found by the second reader, after the read).
 
 **With 2,000 €: no stake.** Brazil can be reached since December 2025, but the broker takes 5 dollars a month from whoever holds a share there by its price list, 20 by its help page: 2.6% or 10.6% a year of 2,000 €, against a gain of 2.0 to 3.5%.
 On the owner's 56 pairs the same rule made +1.7% a year on top of the shares with five places of 400 €, +3.2% with two of 1,000 € (the best t of eight sizes looked at), in 2 to 3 calls a year; but its 800 bp line and its cut places were chosen on those very years. The three conditions for paper hold (the code prints "yes"): it goes on paper first.
@@ -56,16 +56,17 @@ A call is a way in and a way back: two changes, four orders.
    | Decided the evening before, nothing done above 500 bp of cost | +2.62 (0.71) | +2.23 (0.75) | PAYS |
    | **Decided the evening before, traded at any price** | **+1.92 (0.84)** | **+1.52 (0.87), t 1.74** | **UNDECIDED** |
 
-   The protocol's sentence can be read both ways. The order needs a limit: quotes here can be 1,000 bp apart, and a day later they are others.
+   The protocol's sentence can be read both ways. **Traded at any price, nothing shows on 1995 to 2019: +0.71 (1.04), and +0.27 (1.09) without right days;** 2020 to 2026 make it up, +5.33 (1.05). Quotes here can be 1,000 bp apart, and a day later they are others.
+   The price written is one price for the difference between the two shares, both filled at the quotes of the close. Two orders with a price each, one of them filled alone, or an order filled during the day: not tested, and nobody knows on which side the error falls. With five places, the choice among several calls uses the quotes of the day of the trade: a small look ahead for the ways decided the evening before.
 2. **The gain sits in shares that trade little** (`results/after.txt`, after the read). By what the rare class trades a day, million reais: 0.1 to 0.3 +4.05 (1.41); 0.3 to 1 +2.48 (1.11); 1 to 5 −0.03 (1.10); above 5 +2.52 (1.54). **All above 1 million: +0.98 (0.90), not proven;** to 2019 −0.09 (1.02), since 2020 +4.42 (1.69).
-   A place of 2,000 € (11,800 reais), cut as the rule cuts it, is more than a tenth of the rare class's trade of that day in 15% of the ways in and 24% of the ways out. The file gives no size for the quotes. **This is the weakest point.**
+   A place of 2,000 € (12,000 reais), cut as the rule cuts it, is more than a tenth of the rare class's trade of that day in 15% of the ways in and 24% of the ways out; a place of 400 €, in 4% and 11%. The file gives no size for the quotes. **This is the weakest point.**
 3. **A third of the sum is made on 183 days when a gap moved by more than 1,500 bp** (+64,484 bp on 116 of them, −44,796 on 67). Without them +1.86 (0.73), t 2.55: still above zero.
    Three moves near a tripling, announced in the protocol: ARCZ3 on 2009-11-17, held, −708 bp of a place; CTAX3 on 2010-06-24 and 25, not held.
 4. **A few companies?** No. Without the best, OIBR, +2.51 (0.76); without the five best, 33% of the sum, +1.95 (0.78). Without Telebras, whose break-up of 1998 the file does not follow, +2.70 (0.78).
 5. **Late or dear.** Two days late +2.19 (0.77), five +1.64 (0.73). Costs of the quotes twice +2.31 (0.75), three times +2.51 (0.79): the number does not fall in line, perhaps because dearer quotes also refuse more calls (not checked). In at 600 bp +1.94 (0.62), at 1,000 +3.36 (0.91).
 6. **Whole places** +3.82 (1.07); **a habit that never forgets** +2.58 (0.53): see [R583](../twin_memory_v1/FINDINGS.md).
 7. **Chance.** Two looks let 4 to 5% of worthless worlds through. With the family's pass rate as prior (14%), the chance that this is nothing is at least 5.7%, and at least 26% on the weaker of the two numbers that had to pass (t 2.97); with half of that prior, 11.5% and 43% (Campbell Harvey's floor, −e·p·ln p). The result is likely, not certain.
-8. **Done again by somebody else.** An agent given the protocol and the prices wrote its own program. With its own reading of the words: +2.17 (0.87), 438 calls. With the code's reading: 434 calls of 434 the same, 432 within 1 bp, +2.76 (0.77). What moved it: the moment the cost is tested (+0.79, point 1); the swing as a root of a mean square rather than a middle value (−0.29); the rest under 0.15 each.
+8. **Done again by somebody else.** An agent given the protocol and the prices wrote its own program ([its report](../../docs/reviews/room_20261222/twin_critic_and_second_program.md); I ran again only the order at any price and the line without Telebras). With its own reading of the words: +2.17 (0.87), 438 calls. With the code's reading: 434 calls of 434 the same, 432 within 1 bp, +2.76 (0.77). What moved it: the moment the cost is tested (+0.79, point 1); the swing as a root of a mean square rather than a middle value (−0.29); the rest under 0.15 each.
    Of the thirty calls that weigh most, 26 could have been done, one is doubtful, three not: two losses without a trade or a quote at the end (GETI4 2002, TCSL 2010-11) and one gain larger than the day's trade (ALPA 2013, +1,096).
 
 ## What a holder lives
@@ -93,7 +94,7 @@ On top of what the shares do; bp a day of all the money in the places, idle or n
 - Residents outside tax havens pay no Brazilian tax on the gain; 10% is withheld on dividends since January 2026 ([FAQ](https://www.interactivebrokers.co.uk/support/faq/content/taxes-applicable-trading-activity-brazil-1199507998)). **French tax is not counted:** outside a PEA each change sells a share and brings forward the tax on its whole past gain.
 
 ## What it changes
-- **For money: nothing yet.** Paper first (AGENTS.md), on the owner's pairs, at the real bid and ask of the day, with a price on the order and the two habits side by side.
+- **For money: nothing yet.** Paper first (AGENTS.md), on the owner's pairs, at the bid and ask read just before the orders, with the two habits side by side.
 - **For the lab:** a gap between two classes of one company, far from its habit, paid whoever never sells short, in a market where only 2003-2007 had been looked at, on 27 years between 1995 and 2026. Best evidence so far for a rule that compares shares. The number of chances is what is missing: since 2020, 38 calls on the 56 pairs, 6 a year. More pairs and more markets come first.
 - **Forecasts:** F652 the first look PAYS, 0.17 → no. F653 the final word is PAYS, 0.29 → yes. F654 cut places have the higher t at the first look, 0.65 → no (1.89 against 2.08). F655 the habit that learns nets more than the fixed one at the first look, 0.40 → no (+1.80 against +2.95).
 

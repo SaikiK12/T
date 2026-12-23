@@ -395,7 +395,7 @@ def fills() -> None:
     rare_of = lambda h: h["line"][0 if h["side"] > 0 else 1]
     v = np.array([(day.get((h["since"], rare_of(h)), 0.0), day.get((h["to"], rare_of(h)), 0.0), h["part"]) for h in calls])
     print("5. REAIS TRADED BY THE RARE CLASS on the day of the way in and of the way out, 10% / 50% / 90% of the calls:", *(" / ".join(f"{q:,.0f}" for q in np.percentile(v[:, k], [10, 50, 90])) for k in (0, 1)),
-          "| calls whose part of a place of 12,000 reais is more than a tenth of that day's trade:", *(f"{np.mean(v[:, 2] * 12_000 > v[:, k] / 10):.0%}" for k in (0, 1)))
+          *(f"| calls whose part of a place of {place:,} reais ({euros} euros) is more than a tenth of that day's trade: " + " ".join(f"{np.mean(v[:, 2] * place > v[:, k] / 10):.0%}" for k in (0, 1)) for place, euros in ((12_000, "2,000"), (2_400, 400))))
     net = np.array([h["net"] for h in calls])
     print(f"6. THE CALLS, all years read: mean {net.mean():+.0f}, middle {np.median(net):+.0f}, best {net.max():+.0f}, worst {net.min():+.0f}; {np.mean(net > 0):.0%} above zero; {len(calls) / sum(x['on'].sum() for x in every) * 252:.1f} a year, "
           f"{sum(len(x['trades']) for x in b) / sum(x['on'].sum() for x in b) * 252:.1f} since 2020")
@@ -407,6 +407,10 @@ def fills() -> None:
             in_hand = [h for h in calls if h["line"] == M.lines[j] and at[h["since"]] <= was and at[h["to"]] >= at[d]]
             print(f"   {'/'.join(M.lines[j])}, {M.days[was]} to {d}: the gap moved by {M.gap[at[d], j] - M.gap[was, j]:+.0f} bp;",
                   "; ".join(f"held since {h['since']}, part {h['part']:.2f}, {h['part'] * h['side'] * (M.gap[at[d], j] - M.gap[was, j]):+.0f} bp of a place" for h in in_hand) or "not held")
+    print("8. WHAT A HOLDER LIVES, Brazil 2020-2026, five places of 400 euros, orders at 1 euro, on top of the shares")
+    for lab, D in (("R582's habit", None), ("never forgets", R583.never(M))):
+        five = [B.play(M, *q, places=5, fee=50.0, dist=D) for q in R583.SPAN]
+        print(f"   {lab}: {lived(five, 5)} | {shape(five, 5)}")
 
 
 if __name__ == "__main__":
