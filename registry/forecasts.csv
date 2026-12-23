@@ -368,3 +368,7 @@ F422,forecast,R630-C1,2026-12-23,"R630 x_dynscreen_v1 C1 (BOCPD exit and re-entr
 F423,forecast,R630-C2,2026-12-23,"R630 x_dynscreen_v1 C2 (adaptive conformal hold, gamma 0.005, M1204): gate 0 PASS0 on G10",0.06,experiments/x_dynscreen_v1/PREREG.md,,only the exit changes; a 90% lower bound below zero for small gaps exits earlier than R275 and pays more round trips
 F424,forecast,R630-C3,2026-12-23,"R630 x_dynscreen_v1 C3 (discounted Thompson sampling weekly, discount 0.95, M1208): gate 0 PASS0 on G10",0.05,experiments/x_dynscreen_v1/PREREG.md,,full-information gaps make sampling pure noise; weekly decisions miss 5-7 day episodes; R600 and R414 NULL
 F425,forecast,R630-C4,2026-12-23,"R630 x_dynscreen_v1 C4 (slow selection on a 60-day mean, M1239): gate 0 PASS0 on G10",0.15,experiments/x_dynscreen_v1/PREREG.md,,"fewer exits save round trips (R565, KMPV) but entries come late on episodes whose median life is 5-7 days"
+F426,resolve,R630-C1,2026-12-23,R630 read,,experiments/x_dynscreen_v1/FINDINGS.md,0,"C1 minus R275 at 2x -0.97 bp/day, t -6.33; own 2x net 0.41 < bill 0.96"
+F427,resolve,R630-C2,2026-12-23,R630 read,,experiments/x_dynscreen_v1/FINDINGS.md,0,"C2 minus R275 at 2x -0.73 bp/day, t -5.36; own 2x net 0.65 < bill"
+F428,resolve,R630-C3,2026-12-23,R630 read,,experiments/x_dynscreen_v1/FINDINGS.md,0,"C3 minus R275 at 2x -0.88 bp/day, t -4.02; own 2x net 0.50 < bill"
+F429,resolve,R630-C4,2026-12-23,R630 read,,experiments/x_dynscreen_v1/FINDINGS.md,0,"C4 minus R275 at 2x +0.15 bp/day, t 1.22 (< 2.0); own 2x net 1.53 > bill"
