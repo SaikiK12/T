@@ -1,0 +1,113 @@
+{
+ "basis": "tails on 2026-06-02..09-30 (121 days, Kraken mark, HL 1h); posterior level 1.69 bp/day",
+ "p_liq_per_year_122": {
+  "1.0": {
+   "kraken": 0.0,
+   "hl": 0.016973987016179286
+  },
+  "1.5": {
+   "kraken": 0.0,
+   "hl": 0.041806336379317736
+  },
+  "2.0": {
+   "kraken": 0.0,
+   "hl": 0.08325438209465384
+  },
+  "3.0": {
+   "kraken": 0.0,
+   "hl": 0.24881084897578776
+  }
+ },
+ "scan": [
+  {
+   "m": 0.02,
+   "f_star": 2.99,
+   "half_kelly": 1.495,
+   "jump_cost_bp_day_at_3x": 0.10985193953225474,
+   "p_liq_hl_per_year_3x": 0.004976216979515755,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.05,
+   "f_star": 3.0,
+   "half_kelly": 1.5,
+   "jump_cost_bp_day_at_3x": 0.18262325523066086,
+   "p_liq_hl_per_year_3x": 0.012440542448789388,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.1,
+   "f_star": 2.99,
+   "half_kelly": 1.495,
+   "jump_cost_bp_day_at_3x": 0.3651062553873633,
+   "p_liq_hl_per_year_3x": 0.024881084897578776,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.2,
+   "f_star": 3.0,
+   "half_kelly": 1.5,
+   "jump_cost_bp_day_at_3x": 0.565700933938612,
+   "p_liq_hl_per_year_3x": 0.04976216979515755,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.3,
+   "f_star": 2.93,
+   "half_kelly": 1.465,
+   "jump_cost_bp_day_at_3x": 0.857516273227092,
+   "p_liq_hl_per_year_3x": 0.07464325469273632,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.5,
+   "f_star": 2.91,
+   "half_kelly": 1.455,
+   "jump_cost_bp_day_at_3x": 1.3677280153174398,
+   "p_liq_hl_per_year_3x": 0.12440542448789388,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 0.7,
+   "f_star": 2.82,
+   "half_kelly": 1.41,
+   "jump_cost_bp_day_at_3x": 1.8795285720893196,
+   "p_liq_hl_per_year_3x": 0.17416759428305142,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 1,
+   "f_star": 2.48,
+   "half_kelly": 1.24,
+   "jump_cost_bp_day_at_3x": 2.4639147167050344,
+   "p_liq_hl_per_year_3x": 0.24881084897578776,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 2,
+   "f_star": 1.89,
+   "half_kelly": 0.945,
+   "jump_cost_bp_day_at_3x": 5.2202440527910134,
+   "p_liq_hl_per_year_3x": 0.4976216979515755,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 3,
+   "f_star": 1.6,
+   "half_kelly": 0.8,
+   "jump_cost_bp_day_at_3x": 7.703332514263307,
+   "p_liq_hl_per_year_3x": 0.7464325469273633,
+   "p_liq_k_per_year_3x": 0.0
+  },
+  {
+   "m": 5,
+   "f_star": 1.28,
+   "half_kelly": 0.64,
+   "jump_cost_bp_day_at_3x": 12.610459437284716,
+   "p_liq_hl_per_year_3x": 1.2440542448789387,
+   "p_liq_k_per_year_3x": 0.0
+  }
+ ],
+ "smallest_m_flipping_T1": 0.02,
+ "hl_p_liq_per_year_3x_at_flip": 0.004976216979515755
+}
