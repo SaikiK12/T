@@ -81,3 +81,12 @@ SUPPORTED, p 0.05) resolved 0 by F413.
 Liu-Tsyvinski's attention tables (not read); Google Trends and Twitter counts; intraday or daily timing; a short side;
 coin articles in other languages for the alts; pageview second-source days other than 2024-03-04; whether automated
 traffic misclassified as `user` inflates spikes.
+
+## Checks run (on 3a8e385cf)
+Guards `frozen_inputs_check`, `append_only_check`, `precommit_guard`, `catalog --check`, `carte --check`: clean.
+`tests.test_x_attention` (9 KATs) and `tests.test_doc_indexes`: OK. `python -m lab integrity`: 1 error, the baseline
+SIDECAR_INVALID of `experiments/parting_v1/PREREG.sha256`. Fast suite (`lab check --suite fast`, 5,087 tests, 738 s):
+3 failures (test_websearch, test_repo_audit_and_five_families, test_100_enhancements) and 7 errors (no pytest:
+test_big_trend, test_big_trend_fwd, test_noise_area, test_squeeze_up, test_rulebook; no openssl: test_m090_capture,
+test_record_m090_content), all baseline classes outside this diff. Frozen inputs re-hashed after the run: titles.json,
+views_daily.csv.gz and lab/attention.py equal the PREREG's sha256; `prereg.verify()` passes.
