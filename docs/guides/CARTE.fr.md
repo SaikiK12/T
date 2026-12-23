@@ -27,7 +27,7 @@
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 31 | 1 | 3 | 14 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 35 | 3 | 4 | 22 | 0 | 6 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 36 | 3 | 4 | 23 | 0 | 6 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **412** | **16** | **51** | **152** | **80** | **113** |
+| **Total** | **413** | **16** | **51** | **153** | **80** | **113** |
 
 <a id="carry"></a>
 
@@ -322,6 +322,7 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R561 | [`okx_leads_v1`](../../experiments/okx_leads_v1) | WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fi… | enregistré |
 | R580 | [`world_rules_v1`](../../experiments/world_rules_v1) | Outside America since 2013, do the published stock factors with the best record in the other foreign regions… | enregistré |
 | R581 | [`twin_shares_v1`](../../experiments/twin_shares_v1) | Companies with two listed shares: does always holding the class that is cheap against its own moving habit, n… | enregistré |
+| R930 | [`x_revtop_v1`](../../experiments/x_revtop_v1) | Do GMX v2 top traders keep winning, what do they do, can a retail trader copy it (REVERSE track): T1 decisive… | nul |
 | R582 | [`twin_brazil_v1`](../../experiments/twin_brazil_v1) | Brazil's companies with two shares: does the owner of the most traded one gain, after the closing bid and ask… | enregistré |
 | R583 | [`twin_memory_v1`](../../experiments/twin_memory_v1) | Brazil's companies with two shares, 2020 to 2026-09: the rule of R582 with a habit that never forgets (the me… | enregistré |
 

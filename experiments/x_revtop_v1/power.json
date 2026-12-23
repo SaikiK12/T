@@ -1,0 +1,62 @@
+{
+ "written_by": "scripts/x_revtop_power.py (formation rows only; no evaluation row opened)",
+ "formation_windows": 53,
+ "evaluation_scored_weeks": 52,
+ "mtm_consistency_vs_weekly_mtm": {
+  "rows": 318175,
+  "max_abs_diff_usd": 9.313225746154785e-10,
+  "nonzero_mtm_in_cells_without_row": 0
+ },
+ "formation_accounts": 34958,
+ "eligible_accounts": 4935,
+ "top_n": 100,
+ "control_pool": 4685,
+ "k_match": 5,
+ "top_in_sample_csv": {
+  "50": 50,
+  "100": 100,
+  "250": 250
+ },
+ "top250_equals_rev_data_top_t250": true,
+ "top100_plain_contracts": 2,
+ "top100_eip7702": 27,
+ "matching_std_mean_diff": {
+  "volume": 0.006722567343181935,
+  "cap_scale": 0.014784818461612451,
+  "active_weeks": 0.005352436325751108
+ },
+ "share_active_weeks_at_return_cap": 0.06289625966963824,
+ "lrsd_top_week": {
+  "in_sample_top100": 0.026282649449167715,
+  "random100_median": 0.0599393487160193,
+  "used": 0.0599393487160193
+ },
+ "lrsd_diff_week": {
+  "in_sample_top100": 0.0602189907064133,
+  "random100_median": 0.030077405806238272,
+  "used": 0.0602189907064133
+ },
+ "primary_mean_t": {
+  "se_top_in_sample": 0.12480625147414694,
+  "se_diff_in_sample": 0.25960272646861127,
+  "se_top_random100_median": 0.1454231225365252,
+  "se_diff_random100_median": 0.09070905964613946,
+  "se_top_used": 0.1454231225365252,
+  "se_diff_used": 0.25960272646861127,
+  "mde80_mean_t_top": 0.407415238751491,
+  "mde80_mean_t_diff": 0.7272991044335644,
+  "note": "mean account t over 52 weeks = mean annualized Sharpe of weekly pnl; MDE80 = (1.96+0.84) se"
+ },
+ "mde80_top_week": 0.023287032612087744,
+ "mde80_diff_week": 0.023395676304245078,
+ "mde80_top_year_simple": 1.2109256958285628,
+ "mde80_diff_year_simple": 1.2165751678207442,
+ "t4": {
+  "pre_accounts": 146951,
+  "cohort_first_month_le_2024_07": 137145,
+  "small_start": 126675,
+  "top_share": 0.01,
+  "top_count_formation": 350,
+  "small_start_with_formation_row": 7668
+ }
+}

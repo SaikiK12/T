@@ -406,6 +406,9 @@ R925,x_thinhist_v1,FAIL,registry NULL,design segment,cex_perp dex_perp,design|ce
 R923,x_stepdecay_v1,OPEN,running/pending,financing,cex_perp dex_perp,financing|cex_perp financing|dex_perp,methods M1307 M1308
 R924,x_eueu_v1,OPEN,running/pending,segment,dated dex_perp,segment|dated segment|dex_perp,methods M1309 M1310
 R922,x_onetrade_fwd_v1,OPEN,running/pending,design,dated,design|dated,methods M1278
+R930,x_revtop_v1,FAIL,registry NULL,behaviour design none,cex_perp dex_perp,behaviour|cex_perp design|dex_perp none|dex_perp,methods M1330 M1331 M1332 M1333
 R927,x_thinbook_v1,FAIL,registry NULL,design financing segment,cex_perp cex_spot dex_perp,design|cex_spot financing|cex_perp segment|dex_perp,methods M1318 M1319 M1320
 R926,x_position_v1,OPEN,running/pending,behaviour segment,cex_perp dex_perp,behaviour|cex_perp segment|dex_perp,methods M1316 M1317
 R928,x_sizing_v2,FAIL,registry NULL,financing segment,dex_perp,financing|dex_perp segment|dex_perp,methods M1321 M1322
+R582,twin_brazil_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M610
+R583,twin_memory_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M611
