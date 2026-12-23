@@ -1,0 +1,105 @@
+{
+ "coins_table": 111,
+ "coins_with_positioning": 106,
+ "wins_bp": [
+  -88.37121570069893,
+  159.46969324970638
+ ],
+ "panel_rows": 4016,
+ "panel_coins": 106,
+ "panel_weeks": 38,
+ "T1": {
+  "n": 4016,
+  "sd_resid_y_bp": 15.962679452245006,
+  "sd_resid_x_logpts": 0.2975503732801863,
+  "sd_within_x_raw": 0.32193750298541035,
+  "icc_week_y": 0.018391654578956237,
+  "icc_week_x": 0.050331418432192125,
+  "coins_per_week": 105.6842105263158,
+  "moulton_deff": 1.0969038771506614,
+  "mde80_slope_bp_per_logpt": 2.482508580487003,
+  "mde80_bp_per_sd_x": 0.7386713547951732,
+  "k35_expected_bp_per_sd": [
+   2.0,
+   0.99
+  ],
+  "power_at_2bp_per_sd": 0.9999999905170859,
+  "power_at_0.99bp_per_sd": 0.9634882479515223,
+  "y_c14_slope_outcome_only": 0.2817805434982617,
+  "x_on_c14_slope": -0.009183940206575432,
+  "z_autocorr_lag1": 0.8274118147627323
+ },
+ "replay_seconds": 0.5,
+ "r275_parity_max_abs_gross_diff": 0.0,
+ "r275_parity_legs_equal": true,
+ "r275_book": {
+  "w0": "2025-12-31",
+  "last": "2026-09-29",
+  "days": 273,
+  "trades": 180,
+  "net": {
+   "1x": [
+    6.213571299543286,
+    0.8806182812638257,
+    7.055919042046043,
+    40
+   ],
+   "2x": [
+    5.752032838004824,
+    0.8879390433505155,
+    6.477959135911313,
+    40
+   ],
+   "3x": [
+    5.290494376466362,
+    0.8976285060312035,
+    5.893857359608467,
+    40
+   ],
+   "m18": [
+    5.48829657426856,
+    0.8931903469460772,
+    6.144599068981982,
+    40
+   ]
+  }
+ },
+ "flag_rate": {
+  "r275_entries_with_z": 180,
+  "r275_entries_flagged_z1": 14,
+  "r275_entries_flagged_z05": 27,
+  "entries_short_kraken": 92,
+  "slot_decisions": 180
+ },
+ "entry_dispersion_2x": {
+  "trades": 180,
+  "sd_e7_bp": 242.77552747885122,
+  "sd_whole_bp": 406.55109704924257,
+  "mde80_flagged_minus_unflagged_e7_bp": 189.18257325143202,
+  "mde80_flagged_minus_unflagged_whole_bp": 316.8045127805084,
+  "book_effect_if_skips_save_mde_e7_bp_day": 0.4658373567790685
+ },
+ "placebo": {
+  "skip1": {
+   "draws": 100,
+   "phi": 0.8274118147627323,
+   "median_week_se_seen": 0.3475893084176823,
+   "mde80_seen_bp_day": 0.9732500635695104,
+   "sd_of_draw_means": 0.26102820617134803,
+   "median_week_se_188d": 0.2077296952473814,
+   "mde80_188d_bp_day": 0.5816431466926679,
+   "share_days_differing": 0.9560439560439561
+  },
+  "flip1": {
+   "draws": 100,
+   "phi": 0.8274118147627323,
+   "median_week_se_seen": 0.46862709073776887,
+   "mde80_seen_bp_day": 1.3121558540657527,
+   "sd_of_draw_means": 0.4417146112323136,
+   "median_week_se_188d": 0.38297935596233246,
+   "mde80_188d_bp_day": 1.0723421966945308,
+   "share_days_differing": 0.9560439560439561
+  }
+ },
+ "seconds": 31.6
+}

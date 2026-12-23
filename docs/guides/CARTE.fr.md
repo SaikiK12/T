@@ -22,12 +22,12 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 109 | 9 | 8 | 19 | 38 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 110 | 9 | 8 | 19 | 39 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 31 | 1 | 3 | 14 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 32 | 3 | 4 | 22 | 0 | 3 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 33 | 3 | 4 | 22 | 0 | 4 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **406** | **16** | **51** | **150** | **79** | **110** |
+| **Total** | **408** | **16** | **51** | **150** | **80** | **111** |
 
 <a id="carry"></a>
 
@@ -155,6 +155,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R923 | [`x_stepdecay_v1`](../../experiments/x_stepdecay_v1) | Step or decay of CARRY_KHL's 2026 compression at Kraken's 2026-06-02 PF_ funding formula change (H-STEP): bre… | en cours |
 | R924 | [`x_eueu_v1`](../../experiments/x_eueu_v1) | Carry with both legs on EU-regulated venues (H-EUEU): R275's rule on Kraken against Bitstamp and Kraken again… | en cours |
 | R922 | [`x_onetrade_fwd_v1`](../../experiments/x_onetrade_fwd_v1) | One Trading-long / Hyperliquid-short carry forward (M1278): R275's book K3 on R878's 10 One Trading USD dated… | en cours |
+| R926 | [`x_position_v1`](../../experiments/x_position_v1) | Positioning-signed CARRY_KHL side (H-POSITION, K35): T1 next-week Kraken-minus-HL funding D on Kraken's log(l… | en cours |
 
 <a id="carry-tradfi"></a>
 
@@ -318,6 +319,7 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R560 | [`hl_winners_v1`](../../experiments/hl_winners_v1) | WIN1 description: what Hyperliquid's most profitable accounts hold and do. Part A: every account with equity… | enregistré |
 | R561 | [`okx_leads_v1`](../../experiments/okx_leads_v1) | WIN1 follow-up: does an OKX copy-trading lead's style before 2026-10-26 (win rate, payoff, averaging down, fi… | enregistré |
 | R580 | [`world_rules_v1`](../../experiments/world_rules_v1) | Outside America since 2013, do the published stock factors with the best record in the other foreign regions… | enregistré |
+| R581 | [`twin_shares_v1`](../../experiments/twin_shares_v1) | Companies with two listed shares: does always holding the class that is cheap against its own moving habit, n… | enregistré |
 
 <a id="charts"></a>
 
