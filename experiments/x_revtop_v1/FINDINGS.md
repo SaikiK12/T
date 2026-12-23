@@ -20,12 +20,14 @@
     leur capital. Les « meilleurs » perdent donc moins que leurs semblables. C'est un résultat réel (z = 3,75), mais
     ce n'est pas un gain.
   - Le classement visible, celui du plus gros gain en dollars (le classement de GMX), choisit des traders qui
-    perdent ensuite (Sharpe -0,32, z = -3,1).
+    perdent ensuite (Sharpe -0,32, z = -3,1 ; p ajusté de Holm 0,006 unilatéral, 0,008 bilatéral).
   - 39 % des 100 meilleurs ont arrêté de trader l'année suivante.
 - **Ce qu'ils font.** La plupart parient dans un seul sens.
   - 59 des 71 traders qui ressemblent à une règle connue tiennent le même sens plus de 80 % du temps. 24 sont
-    presque toujours vendeurs, ce que la règle « carry » décrit aussi. 23 suivent la tendance (16 sur 30 jours), 20
-    d'entre eux à l'achat. 12 suivent les cassures de plus haut ou de plus bas sur 20 jours.
+    presque toujours vendeurs, ce que la règle « carry » décrit aussi. 23 ressemblent à la tendance (16 sur 30 jours),
+    20 d'entre eux à l'achat. 12 ressemblent aux cassures de plus haut ou de plus bas sur 20 jours. Ces étiquettes
+    désignent surtout des traders qui tiennent un seul sens : la méthode ne peut pas distinguer un trader qui suit une
+    règle d'un trader qui garde simplement sa position.
   - 15 sont simplement acheteurs (14) ou vendeurs (1). 9 restent inexpliqués. Aucun ne fait de tenue de marché
     (achat et vente dans la même heure).
   - Leurs gains de l'année de sélection ne se répètent pas. Les règles expliquent 2 % à 29 % de leurs positions (médiane
@@ -36,7 +38,9 @@
   - La règle « cassure » rapporte +46,8 %/an, le « carry » +24,5 %/an et la tendance +9,8 %/an. Mais ces chiffres
     sont trop instables pour être distingués du hasard (t de 0,2 à 1,2), et le « carry » tombe à -7,6 %/an avec des
     frais triplés.
-  - Ces gains viennent surtout de la baisse du marché sur l'année testée : le BTC est passé de 114 000 à 83 600 $.
+  - Ces gains viennent d'une seule année, une année de baisse (le BTC est passé de 114 000 à 83 600 $), et aucune copie
+    n'atteint un t de 2. La sensibilité au BTC explique la plus grande partie du gain du « carry » (environ 14,5 des
+    24,5 %/an), mais pas celui des cassures ni de la tendance.
 - **Partir de rien ?** Sur 126 675 comptes qui ont commencé avec 1 000 $ ou moins, 9 sont entrés dans le top 1 % un an
   plus tard, soit 0,007 % (environ 1 sur 14 000).
   - Ce test ne permet pas de savoir si les comptes qui leur ressemblaient au départ ont mieux réussi que les autres.
@@ -60,7 +64,10 @@ accounts matched to it on activity and size. Its persistence is "not losing" rat
     windows (asserted), and weeks 0..51 are scored.
   - The top 100's fills and position changes were read with `ts < 1790812800`.
   - Pool klines: `t < 1790812800000`. Binance funding: `hour` and `settle_ms` both below 1790812800000. Macro
-    releases: before 2026-10-01.
+    releases: `scripts/run_x_revtop.py` loads `data/macro_calendar/releases.csv` whole and drops the rows at or after
+    2026-10-01 in memory (16 of its 232 rows, up to 2027-11-17). This is load-then-drop, against the PREREG's wording.
+    The file holds only scheduled release times and source URLs, no venue rows or values, so nothing leaks (REV-REVIEW
+    finding 8a).
 - **Price data.** `data/rev_px_20261223` (new; `docs/provenance/rev_px_20261223.json`, combined sha256 2afcd2df…, 44 MB,
   1,282 files) holds Binance USD-M 1h monthly zips for 2024-08..2026-09 for 49 symbols.
   - Only month files up to 2026-09 were requested, so every row is before the cut.
@@ -68,7 +75,9 @@ accounts matched to it on activity and size. Its persistence is "not losing" rat
     UTC time, bytes and sha256.
   - BTC and ETH come from the pool (`klines_1h`, `klines_1m`, `binance_1m`), and SOL 1m comes from `klines_1m`.
 - **GMX market config.** `markets.ts` and `tokens.ts` from the gmx-interface release branch were fetched live on
-  2026-12-23T19:10Z (sha256 0e3585de…, 8268e708…; recorded in `results/inputs.json`).
+  2026-12-23T19:10Z (sha256 0e3585de…, 8268e708…; recorded in `results/inputs.json` and the manifest:
+  `config_markets` at 19:10:00Z, `config_tokens` at 19:10:01Z). The code that made these two requests is not in the
+  repo. `scripts/run_x_revtop.py fetch` only reads the saved `config/*.ts` files (REV-REVIEW finding 8b).
   - Of the 53 index symbols in the top 100's T2 markets, 51 map to Binance. CRO and SPX6900 do not.
   - The unmapped share of T2-market volume is 7.5% on average over the top 100. 4 traders have no mapped market and
     are reported as `NO_MAPPED_MARKET`.
@@ -107,10 +116,19 @@ account actually paid) over the 52 evaluation weeks. Standard errors come from a
   week 51.
 - **L8, BTC beta.** L2's difference has a beta of -0.12 to BTC's weekly return (NW t -2.74), and its alpha is
   1.07%/week (NW t 3.83).
+- **L4 flags are post-cut chain state.** The contract and EIP-7702 flags behind both L4 rows were read with
+  `eth_getCode` at the latest block on 2026-12-23 (`scripts/rev_gmx_fetch.py`). The free RPC keeps no historical
+  state. An EIP-7702 delegation can postdate 2026-10-01, and it also signals a wallet still in use after the cut. L4 is
+  a label that T1 does not use. Dropping the 27 EIP-7702 accounts moves TOP from -0.081 to -0.077 and DIFF from 0.258
+  to 0.266 (REV-REVIEW finding 2).
 - **Multiple testing.** Holm was run over the 10 label tests of the difference: L1 top 50 and top 250, L2's
   difference, L3 2x and 3x, both L4 variants, L8's alpha, L9 and L10. Against the one-sided bar of 0.0228 (t 2.0),
   Holm keeps L1 top 50 (adjusted p 0.006), L2 (0.002), L3 2x (0.001), L3 3x (0.005), both L4 variants (0.0006,
-  0.0002) and L8 (0.0006). It drops L1 top 250 (0.057), L10 (0.030) and L9 (0.93). The program has 9,788,811 trials
+  0.0002) and L8 (0.0006). It drops L1 top 250 (0.057), L10 (0.030) and L9 (0.93). These adjusted p values come
+  from no committed script. The formula: one-sided normal p from each z in `results/t1.json`, then Holm's step-down
+  over the 10 tests. REV-REVIEW reproduced all 10 exactly. Adding L9's TOP z (-3.11) to the family gives an adjusted
+  p of 0.0057 one-sided and 0.008 two-sided, so the claim that the USD-pnl leaderboard picks later losers survives
+  (finding 4). The program has 9,788,811 trials
   after this row (`registry.program_trials`). No result here is a money signal.
 - **Reading.** The formation ranking separates traders who lose a lot from traders who lose little or nothing. It
   does not pick traders who earn.
@@ -228,6 +246,10 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
 | Primary: pre (first month 2023-07..2024-07) -> formation | 126,675 | 9 of 350 slots | 0.0071% (0.0037-0.0135%) | 9 / 7,668 = 0.117% | 9 / 350 = 2.6% | 13 (0.010%) | 0.0 (0 of 20 neighbours, for each of the 9; uninformative, see below) |
 | Replication: new in formation (first record 2024-10..2025-06) -> evaluation | 11,130 | 0 of 186 slots | 0% (0-0.035%) | 0 / 1,094 | 0 / 186 | 3 (0.027%) | n/a |
 
+- **In-sample label.** The primary T4 cohort is scored on the formation window, which REV-DATA ranked by pnl to draw
+  its sample and REV-PREREG summarised before the T4 definitions and F955/F956 were written. It is an in-sample label
+  on an explored window. The replication cohort (0 of 11,130 on the evaluation window) is the out-of-sample check.
+  REV-REVIEW found no sign that the small-start x TOP link was computed before the freeze (finding 3).
 - **Survivorship.** A view of accounts still visible a year later gives a rate 16.5 times the honest base rate (0.117%
   against 0.0071%). 94% of small starters had no formation record at all (119,007 of 126,675).
 - **Lookalikes: uninformative at this base rate.** None of the 20 nearest small-start accounts of any of the 9
@@ -279,8 +301,8 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
 
   No evaluation row was opened before `.read_started`. The T2 typing is formation-only by design, so the read
   reproduced the same counts.
-- **Prices fetched before the read.** The price zips and the GMX config were fetched before the read
-  (`scripts/run_x_revtop.py fetch`), not inside it, so that the code could be tested on formation rows. No statistic
+- **Prices fetched before the read.** The price zips (`scripts/run_x_revtop.py fetch`) and the GMX config (a request
+  whose code is not in the repo, see the data section) were fetched before the read, not inside it, so that the code could be tested on formation rows. No statistic
   was computed on evaluation-window prices before the read.
 - **Oracle edge formula.** The frozen formula is wrong for decreases (it gives the average entry price). FINDINGS
   quotes the post hoc `oracle_exec` variant (GMX `executionPrice`) and the frozen formula on increases only. Both are
@@ -305,6 +327,13 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
   - T2 covered 96 typed traders, so 96 x 13 = 1,248;
   - T3 ran 7 families, so 7 x 3 cost levels = 21;
   - T1 counts 12 and T4 counts 4.
+  - Not in the 1,285 (the registry row is append-only and keeps 1,285; REV-REVIEW finding 5):
+    - the post hoc MIRROR by type, 13 groups x 3 cost levels = 39 cells (`results/posthoc_mirror_by_type.json`);
+    - the `oracle_exec` and increases-only oracle variants;
+    - the 1-minute latency label, 7 families x 2 latencies = 14 cells (`results/t3.json`);
+    - the 10-test label Holm.
+
+    Readers of `registry.program_trials` should add these 53 or more trials.
 - **Not checked:**
   - a second price source for the 49 fetched symbols (BTC/ETH come from the pool's verified folders);
   - each GMX market's index token against on-chain market data (the config file is the source);
@@ -316,6 +345,11 @@ taken across the 7 families run, and the pass bar is one-sided 0.0228 (t 2.0).
   early behaviour does not mark the winners, which this statistic cannot show. No number, verdict or forecast
   resolution changed, and nothing was rerun. The power figures in the T4 section are arithmetic on
   `results/t4.json` (k = 9, n = 126,675, 20 neighbours each).
+
+- **Post-read corrections (REV-REVIEW findings 2-8, orchestrator, 2026-12-23).** The L4 post-cut flags, the T4 in-sample
+  label, the Holm formula and L9's adjusted p, the trials left out of the count, the French wording on rule-following
+  and on the falling market, the macro calendar's load-then-drop, and the GMX config fetch are now stated above. No
+  number, verdict or forecast resolution changed, and nothing was rerun.
 
 ## Next step
 REV-REVIEW: an independent review of look-ahead, survivorship, multiple testing and the data cut. Focus on:
