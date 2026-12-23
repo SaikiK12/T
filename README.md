@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                831  reading guides, rules, method dossiers, reviews and provenance
+docs/                                832  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        129  one provenance record per data folder
-  reviews/                           531  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           532  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4769  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 156  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4781  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 157  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             795  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             797  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               604  unittest suite, one module per script or lab module
+tests/                               605  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -490,6 +490,7 @@ Read by task, not the whole list.
   - [Short constraint behind Kraken's discount? R895 H-SHORT NULL: coins whose only EU-regulated short is Kraken's perp carry no larger discount (+2.21 bp/day, t 0.92, wrong sign; -4 rejected), 66 OKX Europe X-Perp listings did not shrink it (DiD -0.78, t -1.40), accounts show more and smaller shorts (t -2.87) (2026-12-23, French summary)](docs/reviews/short_constraint_20261223.md)
   - [Edge table, round 2: the day's seven verdicts folded in (protocol 67% -> 50%, time 100% -> 50%, named-payer rows 29 of 100 vs 10 of 81), overrides for misclassified cells, a PARTIAL-as-half sensitivity, abduction on seven new anomalies, 16 candidates with power >= 0.8 and the top 6 registered UNTESTED (M1260-M1265) (2026-12-23)](docs/reviews/edge_table_round2_20261223.md)
   - [The weekly discovery machine: machinery changes, redeemable-asset discounts and dYdX wind-downs (RADAR2; scripts/radar.py machinery, 43 sources and 7 lists diffed weekly, new instances flagged in the edge table; stETH 0.33 bp per day of waiting vs a 2.15 threshold, ezETH/rsETH Balancer V2 pools empty)](docs/reviews/radar_machinery_20261223.md)
+  - [Home-venue token funding premium: R866 NULL (HYPE/HL, LIT/Lighter, DYDX/dYdX, BNB/Binance pooled +1.20 bp/day vs reference venues, t 1.53; HYPE's premium is Hyperliquid-wide, LIT's is its launch, BNB runs the other way); owner book short home perp + spot 0.63 bp/day = 1.58%/yr after tax vs Livret A 1.70% (2026-12-23, French summary)](docs/reviews/home_token_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

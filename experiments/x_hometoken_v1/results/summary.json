@@ -1,0 +1,566 @@
+{
+ "prereg_sha256": "11f91507ddbf0446514644b54e31b533d5a1602cbb2a7f6ef4f024d09e19fac7",
+ "script_sha256": "52dbbd0dd61174c83e0ea30e35e668454d831b1dc9e399d7d70664eee84d897c",
+ "lab_hometoken_sha256": "656d158f562d32f62ce651455bc37478d184dc780fb078dcda680253ab5f94a2",
+ "stakealts_sha256": "ffcd3c8622bb37a6d8aa43c35b88786191561b47149b958ac2ddd3bdef00231c",
+ "lab_yieldtri_sha256": "62d0c36d3c092a605b911573ce85545c41d2a6f659febac32f95d301a617493a",
+ "hurdle_bp": 0.6789408522704582,
+ "cells": [
+  {
+   "test": "T1",
+   "label": "y_a pooled",
+   "decisive": true,
+   "n": 2134,
+   "mean": 1.1972,
+   "se": 0.7801,
+   "t": 1.5346,
+   "se_g1": 0.7769,
+   "se_g2": 0.4072,
+   "g1": 4,
+   "g2": 92,
+   "g12": 309,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_a pooled 2026",
+   "decisive": false,
+   "n": 1090,
+   "mean": 2.595,
+   "se": 1.6327,
+   "t": 1.5894,
+   "se_g1": 1.6401,
+   "se_g2": 0.7298,
+   "g1": 4,
+   "g2": 40,
+   "g12": 160,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_a BNBUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": -0.5588,
+   "t_nw": -4.5989
+  },
+  {
+   "test": "T1",
+   "label": "y_a DYDXUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": 2.5574,
+   "t_nw": 1.5536
+  },
+  {
+   "test": "T1",
+   "label": "y_a HYPEUSDT",
+   "decisive": false,
+   "n": 587,
+   "mean": 1.2371,
+   "t_nw": 4.7003
+  },
+  {
+   "test": "T1",
+   "label": "y_a LITUSDT",
+   "decisive": false,
+   "n": 271,
+   "mean": 2.0424,
+   "t_nw": 3.0391
+  },
+  {
+   "test": "T1",
+   "label": "y_b pooled",
+   "decisive": true,
+   "n": 2134,
+   "mean": 1.4595,
+   "se": 1.1728,
+   "t": 1.2444,
+   "se_g1": 1.1843,
+   "se_g2": 0.3723,
+   "g1": 4,
+   "g2": 92,
+   "g12": 309,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_b pooled 2026",
+   "decisive": false,
+   "n": 1090,
+   "mean": 2.6759,
+   "se": 1.9605,
+   "t": 1.3649,
+   "se_g1": 1.9899,
+   "se_g2": 0.6726,
+   "g1": 4,
+   "g2": 40,
+   "g12": 160,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_b BNBUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": -0.9494,
+   "t_nw": -4.5387
+  },
+  {
+   "test": "T1",
+   "label": "y_b DYDXUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": 3.8921,
+   "t_nw": 2.3648
+  },
+  {
+   "test": "T1",
+   "label": "y_b HYPEUSDT",
+   "decisive": false,
+   "n": 587,
+   "mean": 1.279,
+   "t_nw": 4.0617
+  },
+  {
+   "test": "T1",
+   "label": "y_b LITUSDT",
+   "decisive": false,
+   "n": 271,
+   "mean": 1.7945,
+   "t_nw": 3.544
+  },
+  {
+   "test": "T1",
+   "label": "y_did pooled",
+   "decisive": false,
+   "n": 2134,
+   "mean": 0.9444,
+   "se": 0.9714,
+   "t": 0.9722,
+   "se_g1": 0.9743,
+   "se_g2": 0.3949,
+   "g1": 4,
+   "g2": 92,
+   "g12": 309,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_did pooled 2026",
+   "decisive": false,
+   "n": 1090,
+   "mean": 2.3046,
+   "se": 1.8424,
+   "t": 1.2509,
+   "se_g1": 1.8622,
+   "se_g2": 0.7052,
+   "g1": 4,
+   "g2": 40,
+   "g12": 160,
+   "fallback": false
+  },
+  {
+   "test": "T1",
+   "label": "y_did BNBUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": -0.4438,
+   "t_nw": -3.5988
+  },
+  {
+   "test": "T1",
+   "label": "y_did DYDXUSDT",
+   "decisive": false,
+   "n": 638,
+   "mean": 3.2209,
+   "t_nw": 1.9635
+  },
+  {
+   "test": "T1",
+   "label": "y_did HYPEUSDT",
+   "decisive": false,
+   "n": 587,
+   "mean": -0.0604,
+   "t_nw": -0.2732
+  },
+  {
+   "test": "T1",
+   "label": "y_did LITUSDT",
+   "decisive": false,
+   "n": 271,
+   "mean": 1.0292,
+   "t_nw": 1.6457
+  },
+  {
+   "test": "T2",
+   "label": "owner book L1 1x",
+   "decisive": false,
+   "mean": 0.7158,
+   "se": 0.3192,
+   "t": 2.2428,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": 0.1155,
+   "mean_2026": 1.348,
+   "se_2026": 0.6677
+  },
+  {
+   "test": "T2",
+   "label": "owner book L1 2x",
+   "decisive": true,
+   "mean": 0.6316,
+   "se": 0.313,
+   "t": 2.0179,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": -0.1514,
+   "mean_2026": 1.2513,
+   "se_2026": 0.655
+  },
+  {
+   "test": "T2",
+   "label": "owner DYDXUSDT L1 2x",
+   "decisive": false,
+   "n": 637,
+   "mean": 0.8415,
+   "t_nw": 0.943,
+   "first": "2025-01-02"
+  },
+  {
+   "test": "T2",
+   "label": "owner HYPEUSDT L1 2x",
+   "decisive": false,
+   "n": 587,
+   "mean": 0.7805,
+   "t_nw": 4.2274,
+   "first": "2025-02-21"
+  },
+  {
+   "test": "T2",
+   "label": "owner LITUSDT L1 2x",
+   "decisive": false,
+   "n": 258,
+   "mean": 0.4259,
+   "t_nw": 1.8046,
+   "first": "2026-01-16"
+  },
+  {
+   "test": "T2",
+   "label": "owner book L1 3x",
+   "decisive": false,
+   "mean": 0.5473,
+   "se": 0.308,
+   "t": 1.7771,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": -0.4274,
+   "mean_2026": 1.1546,
+   "se_2026": 0.6433
+  },
+  {
+   "test": "T2",
+   "label": "owner book L2 1x",
+   "decisive": false,
+   "mean": -1.3284,
+   "se": 2.4144,
+   "t": -0.5502,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": -0.8314,
+   "mean_2026": -3.7856,
+   "se_2026": 5.5642
+  },
+  {
+   "test": "T2",
+   "label": "owner book L2 2x",
+   "decisive": false,
+   "mean": -1.5408,
+   "se": 2.4204,
+   "t": -0.6366,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": -0.9171,
+   "mean_2026": -3.9987,
+   "se_2026": 5.5795
+  },
+  {
+   "test": "T2",
+   "label": "owner DYDXUSDT L2 2x",
+   "decisive": false,
+   "n": 637,
+   "mean": -6.2604,
+   "t_nw": -0.8614,
+   "first": "2025-01-02"
+  },
+  {
+   "test": "T2",
+   "label": "owner HYPEUSDT L2 2x",
+   "decisive": false,
+   "n": 587,
+   "mean": 1.1559,
+   "t_nw": 4.8422,
+   "first": "2025-02-21"
+  },
+  {
+   "test": "T2",
+   "label": "owner LITUSDT L2 2x",
+   "decisive": false,
+   "n": 258,
+   "mean": 0.6924,
+   "t_nw": 2.272,
+   "first": "2026-01-16"
+  },
+  {
+   "test": "T2",
+   "label": "owner book L2 3x",
+   "decisive": false,
+   "mean": -1.7532,
+   "se": 2.4267,
+   "t": -0.7224,
+   "n": 637,
+   "lag": 14,
+   "first": "2025-01-02",
+   "last": "2026-09-30",
+   "t_vs_H": -1.0022,
+   "mean_2026": -4.2117,
+   "se_2026": 5.5951
+  },
+  {
+   "test": "T2",
+   "label": "premium capture HYPEUSDT L1 2x",
+   "decisive": false,
+   "n": 587,
+   "mean": -0.3952,
+   "t_nw": -2.8505,
+   "funding": 0.7787,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture HYPEUSDT L2 2x",
+   "decisive": false,
+   "n": 587,
+   "mean": -0.3215,
+   "t_nw": -1.1078,
+   "funding": 1.5469,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture LITUSDT L1 2x",
+   "decisive": false,
+   "n": 271,
+   "mean": 0.1232,
+   "t_nw": 0.2773,
+   "funding": 1.3245,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture LITUSDT L2 2x",
+   "decisive": false,
+   "n": 271,
+   "mean": 0.7317,
+   "t_nw": 0.8777,
+   "funding": 2.5823,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture DYDXUSDT L1 2x",
+   "decisive": false,
+   "n": 638,
+   "mean": 0.3915,
+   "t_nw": 0.4457,
+   "funding": 1.5953,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture DYDXUSDT L2 2x",
+   "decisive": false,
+   "n": 638,
+   "mean": -9.8649,
+   "t_nw": -0.909,
+   "funding": 3.0087,
+   "liquidations": 1
+  },
+  {
+   "test": "T2",
+   "label": "premium capture BNBUSDT L1 2x",
+   "decisive": false,
+   "n": 638,
+   "mean": -1.4038,
+   "t_nw": -20.3179,
+   "funding": -0.2979,
+   "liquidations": 0
+  },
+  {
+   "test": "T2",
+   "label": "premium capture BNBUSDT L2 2x",
+   "decisive": false,
+   "n": 638,
+   "mean": -2.1121,
+   "t_nw": -15.847,
+   "funding": -0.5614,
+   "liquidations": 0
+  },
+  {
+   "test": "T3",
+   "label": "DYDXUSDT buyback y_a",
+   "decisive": false,
+   "n_in": 49,
+   "n_out": 589,
+   "mean_in": -1.3381,
+   "mean_out": 2.8815,
+   "diff": -4.2196,
+   "t": -2.9506
+  },
+  {
+   "test": "T3",
+   "label": "DYDXUSDT buyback y_b",
+   "decisive": false,
+   "n_in": 49,
+   "n_out": 589,
+   "mean_in": -0.768,
+   "mean_out": 4.2798,
+   "diff": -5.0478,
+   "t": -3.4684
+  },
+  {
+   "test": "T3",
+   "label": "DYDXUSDT points y_a",
+   "decisive": false,
+   "n_in": 90,
+   "n_out": 548,
+   "mean_in": 0.6701,
+   "mean_out": 2.8673,
+   "diff": -2.1973,
+   "t": -1.2727
+  },
+  {
+   "test": "T3",
+   "label": "DYDXUSDT points y_b",
+   "decisive": false,
+   "n_in": 90,
+   "n_out": 548,
+   "mean_in": 1.8555,
+   "mean_out": 4.2266,
+   "diff": -2.3711,
+   "t": -1.3847
+  },
+  {
+   "test": "T3",
+   "label": "LITUSDT points y_a",
+   "decisive": false,
+   "n_in": 11,
+   "n_out": 260,
+   "mean_in": 15.9218,
+   "mean_out": 1.4552,
+   "diff": 14.4666,
+   "t": 2.7453
+  },
+  {
+   "test": "T3",
+   "label": "LITUSDT points y_b",
+   "decisive": false,
+   "n_in": 11,
+   "n_out": 260,
+   "mean_in": 10.4441,
+   "mean_out": 1.4285,
+   "diff": 9.0155,
+   "t": 9.1862
+  }
+ ],
+ "T1_verdict": "NULL",
+ "T2_components_L1_2x": {
+  "DYDXUSDT": {
+   "funding": 2.073,
+   "basis": 0.0,
+   "gross": 2.073,
+   "liq_pnl": 0.0,
+   "event_cost": 0.174,
+   "transfer": 0.0132,
+   "hazard": 1.0443,
+   "net": 0.8415
+  },
+  "HYPEUSDT": {
+   "funding": 1.9319,
+   "basis": 0.0,
+   "gross": 1.9319,
+   "liq_pnl": 0.0,
+   "event_cost": 0.1071,
+   "transfer": 0.0,
+   "hazard": 1.0443,
+   "net": 0.7805
+  },
+  "LITUSDT": {
+   "funding": 1.7073,
+   "basis": 0.0,
+   "gross": 1.7073,
+   "liq_pnl": 0.0,
+   "event_cost": 0.2238,
+   "transfer": 0.0132,
+   "hazard": 1.0443,
+   "net": 0.4259
+  }
+ },
+ "T2_liquidations_L1": {
+  "DYDXUSDT": 0,
+  "HYPEUSDT": 0,
+  "LITUSDT": 0
+ },
+ "T2_components_L2_2x": {
+  "DYDXUSDT": {
+   "funding": 2.7156,
+   "basis": 0.0,
+   "gross": 2.7156,
+   "liq_pnl": -7.3446,
+   "event_cost": 0.4306,
+   "transfer": 0.0457,
+   "hazard": 1.1551,
+   "net": -6.2604
+  },
+  "HYPEUSDT": {
+   "funding": 2.5847,
+   "basis": 0.0,
+   "gross": 2.5847,
+   "liq_pnl": 0.0,
+   "event_cost": 0.2737,
+   "transfer": 0.0,
+   "hazard": 1.1551,
+   "net": 1.1559
+  },
+  "LITUSDT": {
+   "funding": 2.3503,
+   "basis": 0.0,
+   "gross": 2.3503,
+   "liq_pnl": 0.0,
+   "event_cost": 0.4571,
+   "transfer": 0.0457,
+   "hazard": 1.1551,
+   "net": 0.6924
+  }
+ },
+ "T2_liquidations_L2": {
+  "DYDXUSDT": 1,
+  "HYPEUSDT": 0,
+  "LITUSDT": 0
+ },
+ "T2_verdict": "NULL",
+ "T2_decisive_L": 1.0,
+ "trials": 44,
+ "runtime_s": 42.3,
+ "ran_utc": "2026-12-23T14:39:34Z"
+}
