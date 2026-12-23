@@ -168,6 +168,40 @@ lab's edges, the evidence splits it in two:
     where arbitrage is cheap.
   - The hours where Hyperliquid's leg pays below its floor rose from 17% (2024) to 41% (2025) and 47% (2026).
 
+## 1e. Wave 5, last units (2026-12-23): size, the EUR hurdle, tail risk
+
+- **Size does not limit the carry; its return level does** ([capacity](kraken_capacity_20261223.md)).
+  - Kraken's measured taker impact is Y ≈ 0.08 on thin coins (390,556 taker orders), against 1.28 for the
+    Binance-calibrated square-root law.
+  - At 1x, the Kraken-long / Hyperliquid-short carry's excess over cash is 0.62 bp/day at 2k EUR, 0.50 at 50k and
+    0.40 at 100k. It reaches zero near 0.74 MEUR (extrapolated). At 2x it falls from 2.45 to 1.78.
+  - With doubled costs, 1x is already at −0.01 at 2k EUR. Maker entry on Kraken adds +0.14.
+- **The owner's hurdle is in EUR, after tax** ([EUR base](eur_base_20261223.md)).
+  - After the 31.4% flat tax: Livret A 1.70% tax-free (cap 22,950 EUR), LDDS 1.70% (cap 12,000), LEP 2.50% if
+    eligible, an ESTR money-market fund 1.61%, a CIP-hedged T-bill 1.73–1.87%.
+  - Best setup: EUR margin on Kraken plus a USDC buffer, the Hyperliquid leg in USDC, no currency hedge (h* = 0).
+  - Paper, with the carry at 39% of the stake at 1.5x: 2k EUR gives 50.8 EUR/yr after tax, against 34 for the
+    Livret A. 50k gives 1,269, against 836 for the cash ladder (before CAPACITY's impact at 50k).
+- **Tail risk and leverage** ([tail EVT](tail_evt_20261222.md)).
+  - Conditional EVT is calibrated: 0.70% and 1.53% one-day 99% violations on the basket's legs, against 2.70% and
+    3.76% for the allocator's current tail.
+  - It does not foresee the jumps that liquidate. On the eve of 2025-10-10 it forecast an ES of 21.4%; the realized
+    move was 46.4%.
+  - On the seen path, 2x survived only as a broad cross-margin basket with daily transfers: 0 liquidations
+    2024-06..2026-09, but 0.979 of the liquidation distance on 2025-10-10. With weekly transfers there were 4
+    liquidations in 2.3 years. Isolated per coin, there were 1.06–2.80 per pair-year, net below cash.
+  - Transfers between venues were charged nothing. Wave 6's REBALANCE prices them.
+
+### Wave 6 (started 2026-12-23 00:57 UTC; briefs in `campaign/briefs/`)
+
+| Unit | Question | Ids |
+|---|---|---|
+| ALLOCATOR2 | Wire the wave-5 hooks (EVT tail, size-dependent cost, EUR after tax, alarms) into the allocator; the owner's paper allocation for 2k–50k EUR | none |
+| REBALANCE | Margin transfers between Kraken and Hyperliquid as a cash-management problem (Miller-Orr, impulse control) with real fees and latency: is 2x worth it at 2k EUR once transfers are paid? | M1209–M1214 |
+| TIMING | Do state variables time the carry: Hyperliquid below-floor share (M1230), cocarry crowding (M1231), volatility-managed scaling (M1238); power for M1234 and M1237 | R810–R819, F430–F439, M1241–M1245 |
+| CASCADE | Self-exciting point processes (Hawkes, ETAS branching ratio) and leverage build-up as a dynamic 2x cap, beyond EVT | R870–R879, F440–F449, M1250–M1254 |
+| HEDGEDEMAND (wave 5, still running) | Do token unlocks drive Kraken's discount? | R862–R869, M1182–M1199, F400–F419 |
+
 ## 2. Ranked queue for the next session
 
 | # | Unit | Why | Where to resume |

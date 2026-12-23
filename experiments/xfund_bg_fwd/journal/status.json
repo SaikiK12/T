@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-22T01:10:21.711197+00:00",
+ "updated": "2026-12-23T01:10:28.235680+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.958
+  "gate": 1.094
  },
  "data": {
   "binance": {
@@ -153,16 +153,16 @@
     "spread_in": 1.6098
    }
   ],
-  "scored_days": 48,
+  "scored_days": 49,
   "late_days": 8,
-  "total": 0.0140567608,
-  "total_2x": 0.0111167608,
-  "total_3x": 0.008176760800000002,
-  "total_close": 0.0150514044,
-  "nw_t": 2.3478114820219456,
+  "total": 0.0152063687,
+  "total_2x": 0.0122663687,
+  "total_3x": 0.009326368700000002,
+  "total_close": 0.016201012299999998,
+  "nw_t": 2.3372058397918316,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-22"
+ "last_day": "2026-12-23"
 }

@@ -105,3 +105,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T01:21:21Z,2026-12-18,A,enter,WLFI,deribit,hyperliquid,0.375749,false,ontime,0.00644,0.00644,0.006455,0.00646
 2026-12-22T01:21:21Z,2026-12-22,A,exit,FARTCOIN,deribit,hyperliquid,0.188552,true,ontime,0.0637,0.06375,0.063425,0.06343
 2026-12-22T01:21:21Z,2026-12-22,A,enter,DASH,hyperliquid,deribit,0.336363,false,ontime,27.749,27.75,27.599,27.61
+2026-12-23T01:21:33Z,2026-12-23,A,exit,WLD,deribit,hyperliquid,0.171329,false,ontime,0.2487,0.24877,0.245225,0.24539
+2026-12-23T01:21:33Z,2026-12-23,A,enter,PONS,deribit,hyperliquid,0.390733,false,ontime,0.1352,0.13482,0.13135,0.131525
