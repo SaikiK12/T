@@ -1,0 +1,298 @@
+{
+ "label": "power before the freeze: OOS availability without rates; dispersion from 2026-01..09 (in-sample, read by R872/R893)",
+ "venues": [
+  "binance",
+  "bitfinex",
+  "bitget",
+  "deribit",
+  "dydx",
+  "gate",
+  "hyperliquid",
+  "kraken",
+  "kucoin",
+  "lighter",
+  "mexc",
+  "okx",
+  "okx_xperp"
+ ],
+ "T1": {
+  "binance": {
+   "oos_days_eligible": 914,
+   "oos_months_eligible": 30,
+   "oos_staked_coins_median": 17.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 1.868049946629829,
+   "sd_daily_bp": 2.9323915806526664,
+   "mde80_oos_bp_day": 0.8480313923267948
+  },
+  "bitfinex": {
+   "oos_days_eligible": 0,
+   "oos_months_eligible": 0,
+   "oos_staked_coins_median": 0.0,
+   "is_days": 122,
+   "is_months": 4,
+   "sd_month_mean_bp": 0.3400019556338288,
+   "sd_daily_bp": 1.5580917698464198,
+   "mde80_oos_bp_day": Infinity
+  },
+  "bitget": {
+   "oos_days_eligible": 0,
+   "oos_months_eligible": 0,
+   "oos_staked_coins_median": 0.0
+  },
+  "deribit": {
+   "oos_days_eligible": 438,
+   "oos_months_eligible": 15,
+   "oos_staked_coins_median": 5.0,
+   "is_days": 194,
+   "is_months": 7,
+   "sd_month_mean_bp": 0.6357104863246624,
+   "sd_daily_bp": 1.8423234641135375,
+   "mde80_oos_bp_day": 0.4081293415232133
+  },
+  "dydx": {
+   "oos_days_eligible": 765,
+   "oos_months_eligible": 26,
+   "oos_staked_coins_median": 13.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 1.4819059615534942,
+   "sd_daily_bp": 2.3780407349280055,
+   "mde80_oos_bp_day": 0.7226334218257804
+  },
+  "gate": {
+   "oos_days_eligible": 914,
+   "oos_months_eligible": 30,
+   "oos_staked_coins_median": 18.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 2.807210001417078,
+   "sd_daily_bp": 4.222650350915721,
+   "mde80_oos_bp_day": 1.27437824151881
+  },
+  "hyperliquid": {
+   "oos_days_eligible": 907,
+   "oos_months_eligible": 30,
+   "oos_staked_coins_median": 11.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 1.2776057244375316,
+   "sd_daily_bp": 2.45089344209342,
+   "mde80_oos_bp_day": 0.579989717777144
+  },
+  "kraken": {
+   "oos_days_eligible": 0,
+   "oos_months_eligible": 0,
+   "oos_staked_coins_median": 0.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 2.4306884182086983,
+   "sd_daily_bp": 8.382851560222232,
+   "mde80_oos_bp_day": Infinity
+  },
+  "kucoin": {
+   "oos_days_eligible": 914,
+   "oos_months_eligible": 30,
+   "oos_staked_coins_median": 16.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 3.2759578274142567,
+   "sd_daily_bp": 6.179337757198275,
+   "mde80_oos_bp_day": 1.487173874873102
+  },
+  "lighter": {
+   "oos_days_eligible": 317,
+   "oos_months_eligible": 11,
+   "oos_staked_coins_median": 7.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 1.0687900181442587,
+   "sd_daily_bp": 1.659871175290569,
+   "mde80_oos_bp_day": 0.8012722810922273
+  },
+  "mexc": {
+   "oos_days_eligible": 153,
+   "oos_months_eligible": 5,
+   "oos_staked_coins_median": 18.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 1.7091807069527938,
+   "sd_daily_bp": 3.420129089651301,
+   "mde80_oos_bp_day": 1.90058392799099
+  },
+  "okx": {
+   "oos_days_eligible": 914,
+   "oos_months_eligible": 30,
+   "oos_staked_coins_median": 13.0,
+   "is_days": 273,
+   "is_months": 9,
+   "sd_month_mean_bp": 4.035229100338307,
+   "sd_daily_bp": 7.005530091435446,
+   "mde80_oos_bp_day": 1.8318573111447938
+  },
+  "okx_xperp": {
+   "oos_days_eligible": 0,
+   "oos_months_eligible": 0,
+   "oos_staked_coins_median": 0.0
+  }
+ },
+ "T2": {
+  "binance": {
+   "coins": [
+    "ADAUSDT",
+    "ALGOUSDT",
+    "ATOMUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "DYMUSDT",
+    "ETHUSDT",
+    "HYPEUSDT",
+    "INJUSDT",
+    "MATICUSDT",
+    "MINAUSDT",
+    "MONUSDT",
+    "NEARUSDT",
+    "POLUSDT",
+    "SEIUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "TAOUSDT",
+    "TIAUSDT",
+    "TRXUSDT"
+   ],
+   "1x": {
+    "sd_month_mean_bp": 0.45468042637905787,
+    "mde80_30_months_bp_day": 0.20640951048531042
+   },
+   "2x": {
+    "sd_month_mean_bp": 0.5074538800806796,
+    "mde80_30_months_bp_day": 0.23036687067325415
+   },
+   "3x": {
+    "sd_month_mean_bp": 0.5635419503459684,
+    "mde80_30_months_bp_day": 0.2558289544926978
+   },
+   "fix_held_mean": 17.330882352941178,
+   "r275_held_mean": 10.091911764705882
+  },
+  "okx": {
+   "coins": [
+    "ADAUSDT",
+    "ALGOUSDT",
+    "ATOMUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "ETHUSDT",
+    "HYPEUSDT",
+    "INJUSDT",
+    "MATICUSDT",
+    "MINAUSDT",
+    "MONUSDT",
+    "NEARUSDT",
+    "POLUSDT",
+    "SEIUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "TAOUSDT",
+    "TIAUSDT",
+    "TRXUSDT"
+   ],
+   "1x": {
+    "sd_month_mean_bp": 0.46630801289720447,
+    "mde80_30_months_bp_day": 0.21168804085981868
+   },
+   "2x": {
+    "sd_month_mean_bp": 0.46202004065326535,
+    "mde80_30_months_bp_day": 0.209741446723593
+   },
+   "3x": {
+    "sd_month_mean_bp": 0.46542176105916044,
+    "mde80_30_months_bp_day": 0.21128571254867018
+   },
+   "fix_held_mean": 16.330882352941178,
+   "r275_held_mean": 9.305147058823529
+  },
+  "gate": {
+   "coins": [
+    "ADAUSDT",
+    "ALGOUSDT",
+    "ATOMUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "DYMUSDT",
+    "ETHUSDT",
+    "HYPEUSDT",
+    "INJUSDT",
+    "MATICUSDT",
+    "MINAUSDT",
+    "MONUSDT",
+    "NEARUSDT",
+    "POLUSDT",
+    "SEIUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "TAOUSDT",
+    "TIAUSDT",
+    "TRXUSDT"
+   ],
+   "1x": {
+    "sd_month_mean_bp": 0.553035269145189,
+    "mde80_30_months_bp_day": 0.25105927715965576
+   },
+   "2x": {
+    "sd_month_mean_bp": 0.5829940335449518,
+    "mde80_30_months_bp_day": 0.264659541291863
+   },
+   "3x": {
+    "sd_month_mean_bp": 0.6169826323085548,
+    "mde80_30_months_bp_day": 0.2800892137076009
+   },
+   "fix_held_mean": 17.330882352941178,
+   "r275_held_mean": 10.613970588235293
+  },
+  "kraken": {
+   "coins": [
+    "ADAUSDT",
+    "ALGOUSDT",
+    "ATOMUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "ETHUSDT",
+    "HYPEUSDT",
+    "INJUSDT",
+    "MONUSDT",
+    "NEARUSDT",
+    "POLUSDT",
+    "SEIUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "TAOUSDT",
+    "TIAUSDT",
+    "TRXUSDT"
+   ],
+   "1x": {
+    "sd_month_mean_bp": 0.39487897149785545,
+    "mde80_30_months_bp_day": 0.17926167584760866
+   },
+   "2x": {
+    "sd_month_mean_bp": 0.40971950415208774,
+    "mde80_30_months_bp_day": 0.1859987749237576
+   },
+   "3x": {
+    "sd_month_mean_bp": 0.43706415266968346,
+    "mde80_30_months_bp_day": 0.19841231900318618
+   },
+   "fix_held_mean": 15.330882352941176,
+   "r275_held_mean": 9.375
+  }
+ }
+}
