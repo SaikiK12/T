@@ -11,6 +11,17 @@ class Learnability(unittest.TestCase):
         self.assertAlmostEqual(ln.captured(4.0), 0.5, places=12)                  # 1 - (3 - 1) / 4
         self.assertAlmostEqual(ln.captured(1e-4) / 1e-4, 0.5, places=3)
 
+    def test_price_of_being_out(self):
+        self.assertAlmostEqual(ln.out_gain(1.0, 0.36, 0.0, 12), -0.2, places=12)                  # 1 - sqrt(0.64)
+        self.assertAlmostEqual(ln.out_gain(0.0, 0.25, 0.1, 100), 0.5, places=12)                  # 10 x 0.1 x 0.5
+        self.assertAlmostEqual(ln.out_gain(2.0, 0.36, ln.out_needed(2.0, 0.36, 252), 252), 0.0, places=12)
+        rng = np.random.default_rng(3)                                                            # and on a long made-up record
+        on, z = rng.random(400_000) > 0.36, rng.normal(size=400_000)
+        r = 0.02 + 0.05 * (on - 0.64) / 0.48 + z * np.sqrt(1 - 0.05 ** 2)
+        S = r.mean() / r.std() * np.sqrt(252)
+        x = on * r
+        self.assertAlmostEqual(x.mean() / x.std() * np.sqrt(252) - S, ln.out_gain(S, 1 - on.mean(), np.corrcoef(on, r)[0, 1], 252), delta=0.01)
+
     def test_ewma_sees_only_the_past(self):
         b = np.array([[1., 2., 4., 100.]])
         self.assertTrue(np.allclose(ln.ewma(b, 1), [[0, 1, (0.5 + 2) / 1.5, (0.25 + 1 + 4) / 1.75]]))

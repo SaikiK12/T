@@ -1,0 +1,209 @@
+PREREG bc21795fb3188dfb8f5f3e701eda4b62e584589a773622047fe8b64246e5ef52
+chosen on the United States 1927-1999: average200 -> OPEN
+vol         first +0.075 (t +1.4)  second +0.021 (t +0.5, se 0.043, -0.011 without 2008)  United +0.08 Europe +0.02 Japan -0.04 Asia-P +0.03  held 84%
+variance    first -0.000 (t -0.0)  second +0.010 (t +0.2, se 0.056, -0.034 without 2008)  United +0.08 Europe +0.02 Japan -0.08 Asia-P +0.02  held 118%
+faber       first +0.071 (t +0.6)  second +0.108 (t +1.0, se 0.106, +0.029 without 2008)  United +0.12 Europe +0.10 Japan +0.16 Asia-P +0.06  held 68%
+momentum    first +0.110 (t +1.0)  second +0.055 (t +0.5, se 0.114, -0.032 without 2008)  United +0.06 Europe +0.00 Japan +0.17 Asia-P -0.01  held 65%
+two_speeds  first +0.171 (t +1.7)  second +0.077 (t +0.7, se 0.103, -0.005 without 2008)  United +0.06 Europe +0.03 Japan +0.16 Asia-P +0.06  held 61%
+cushion     first +0.093 (t +0.9)  second -0.047 (t -0.8, se 0.056, -0.079 without 2008)  United -0.00 Europe -0.02 Japan -0.09 Asia-P -0.07  held 73%
+faber_vol   first +0.096 (t +0.7)  second +0.110 (t +1.0, se 0.109, +0.030 without 2008)  United +0.12 Europe +0.11 Japan +0.14 Asia-P +0.07  held 61%
+average200  first +0.301 (t +2.6)  second +0.051 (t +0.5, se 0.109, -0.033 without 2008)  United -0.02 Europe +0.09 Japan -0.10 Asia-P +0.24  held 68%
+holding: {'United States': 0.46870697582244064} {'United States': 0.41851021781125325, 'Europe': 0.38812244959411935, 'Japan': 0.16210255522866515, 'Asia-Pacific': 0.43061575341145936}
+1991_1999 vol +0.03 (t +0.7), variance +0.01 (t +0.2), faber +0.10 (t +0.6), momentum +0.11 (t +0.8), two_speeds +0.09 (t +0.8), cushion -0.09 (t -1.3), faber_vol +0.13 (t +0.8), average200 +0.17 (t +1.0)
+2000_2012 vol +0.04 (t +0.5), variance +0.05 (t +0.5), faber +0.19 (t +1.1), momentum +0.16 (t +0.8), two_speeds +0.23 (t +1.4), cushion -0.14 (t -1.3), faber_vol +0.22 (t +1.2), average200 +0.10 (t +0.5)
+2013_2026 vol -0.06 (t -1.5), variance -0.09 (t -1.8), faber -0.04 (t -0.5), momentum -0.15 (t -1.6), two_speeds -0.16 (t -2.1), cushion -0.06 (t -2.6), faber_vol -0.08 (t -0.9), average200 -0.13 (t -1.3)
+2000_2026 vol +0.01 (t +0.2), variance -0.00 (t -0.0), faber +0.10 (t +0.8), momentum +0.03 (t +0.3), two_speeds +0.06 (t +0.5), cushion -0.05 (t -0.9), faber_vol +0.09 (t +0.8), average200 +0.02 (t +0.1)
+free average200 OPEN | dear average200 OPEN
+United States|hold|all                     growth +10.2% bill 3.2% vol 17.2% fall 84% over the bill +2.21 bp a calendar day (se 0.48) days up 55% months up 63% skew +0.1 best +39% worst -29%
+United States|vol|all                      growth +9.3% bill 3.2% vol 11.7% fall 56% over the bill +1.78 bp a calendar day (se 0.33) days up 55% months up 63% skew -0.6 best +18% worst -22%
+United States|variance|all                 growth +10.9% bill 3.2% vol 18.0% fall 80% over the bill +2.45 bp a calendar day (se 0.51) days up 55% months up 61% skew -0.6 best +37% worst -35%
+United States|faber|all                    growth +9.6% bill 3.2% vol 12.0% fall 45% over the bill +1.85 bp a calendar day (se 0.34) days up 57% months up 65% skew -0.7 best +21% worst -23%
+United States|momentum|all                 growth +9.8% bill 3.2% vol 12.3% fall 47% over the bill +1.91 bp a calendar day (se 0.34) days up 58% months up 65% skew -0.6 best +21% worst -23%
+United States|two_speeds|all               growth +9.4% bill 3.2% vol 10.3% fall 52% over the bill +1.74 bp a calendar day (se 0.29) days up 57% months up 66% skew -0.2 best +21% worst -22%
+United States|cushion|all                  growth +8.7% bill 3.2% vol 11.1% fall 42% over the bill +1.60 bp a calendar day (se 0.31) days up 53% months up 60% skew -0.6 best +12% worst -21%
+United States|faber_vol|all                growth +8.6% bill 3.2% vol 9.6% fall 48% over the bill +1.53 bp a calendar day (se 0.27) days up 57% months up 65% skew -0.8 best +12% worst -22%
+United States|average200|all               growth +10.9% bill 3.2% vol 11.3% fall 34% over the bill +2.15 bp a calendar day (se 0.32) days up 57% months up 63% skew +0.1 best +24% worst -19%
+United States|2x hold|all                  growth +12.9% bill 3.2% vol 34.3% fall 98% over the bill +4.14 bp a calendar day (se 0.96) days up 54% months up 61% skew +0.6 best +88% worst -51%
+United States|2x average200|all            growth +16.7% bill 3.2% vol 22.5% fall 61% over the bill +4.09 bp a calendar day (se 0.63) days up 56% months up 61% skew +0.3 best +50% worst -36%
+United States|2x faber|all                 growth +13.7% bill 3.2% vol 24.1% fall 76% over the bill +3.49 bp a calendar day (se 0.67) days up 57% months up 63% skew -0.5 best +46% worst -45%
+United States|hold|from_1991_07            growth +11.2% bill 2.5% vol 18.2% fall 55% over the bill +2.68 bp a calendar day (se 0.84) days up 54% months up 65% skew -0.6 best +14% worst -17%
+United States|vol|from_1991_07             growth +9.4% bill 2.5% vol 11.4% fall 29% over the bill +1.95 bp a calendar day (se 0.53) days up 54% months up 66% skew -0.5 best +8% worst -11%
+United States|variance|from_1991_07        growth +12.2% bill 2.5% vol 17.0% fall 41% over the bill +2.86 bp a calendar day (se 0.79) days up 54% months up 65% skew -0.5 best +13% worst -18%
+United States|faber|from_1991_07           growth +10.2% bill 2.5% vol 12.5% fall 26% over the bill +2.18 bp a calendar day (se 0.57) days up 57% months up 67% skew -0.4 best +12% worst -16%
+United States|momentum|from_1991_07        growth +10.3% bill 2.5% vol 13.9% fall 34% over the bill +2.26 bp a calendar day (se 0.64) days up 57% months up 66% skew -0.4 best +12% worst -16%
+United States|two_speeds|from_1991_07      growth +9.0% bill 2.5% vol 11.4% fall 21% over the bill +1.86 bp a calendar day (se 0.53) days up 56% months up 67% skew -0.4 best +8% worst -9%
+United States|cushion|from_1991_07         growth +9.6% bill 2.5% vol 13.5% fall 32% over the bill +2.07 bp a calendar day (se 0.62) days up 54% months up 65% skew -0.5 best +10% worst -14%
+United States|faber_vol|from_1991_07       growth +8.7% bill 2.5% vol 10.0% fall 18% over the bill +1.75 bp a calendar day (se 0.46) days up 57% months up 67% skew -0.5 best +8% worst -11%
+United States|average200|from_1991_07      growth +8.7% bill 2.5% vol 11.7% fall 32% over the bill +1.78 bp a calendar day (se 0.54) days up 56% months up 65% skew -0.4 best +12% worst -12%
+United States|2x hold|from_1991_07         growth +15.5% bill 2.5% vol 36.3% fall 87% over the bill +5.08 bp a calendar day (se 1.68) days up 54% months up 64% skew -0.5 best +27% worst -35%
+United States|2x average200|from_1991_07   growth +12.7% bill 2.5% vol 23.5% fall 60% over the bill +3.35 bp a calendar day (se 1.08) days up 56% months up 63% skew -0.3 best +26% worst -24%
+United States|2x faber|from_1991_07        growth +15.6% bill 2.5% vol 24.9% fall 48% over the bill +4.15 bp a calendar day (se 1.15) days up 57% months up 65% skew -0.3 best +26% worst -30%
+United States|hold|from_2000               growth +8.5% bill 1.9% vol 19.5% fall 55% over the bill +2.23 bp a calendar day (se 1.03) days up 54% months up 64% skew -0.5 best +14% worst -17%
+United States|vol|from_2000                growth +7.3% bill 1.9% vol 11.8% fall 29% over the bill +1.60 bp a calendar day (se 0.63) days up 54% months up 64% skew -0.4 best +7% worst -7%
+United States|variance|from_2000           growth +9.6% bill 1.9% vol 17.5% fall 41% over the bill +2.39 bp a calendar day (se 0.92) days up 54% months up 63% skew -0.4 best +12% worst -12%
+United States|faber|from_2000              growth +8.2% bill 1.9% vol 12.6% fall 26% over the bill +1.85 bp a calendar day (se 0.67) days up 56% months up 66% skew -0.2 best +12% worst -9%
+United States|momentum|from_2000           growth +8.2% bill 1.9% vol 14.4% fall 34% over the bill +1.91 bp a calendar day (se 0.76) days up 56% months up 65% skew -0.3 best +12% worst -13%
+United States|two_speeds|from_2000         growth +7.2% bill 1.9% vol 11.8% fall 21% over the bill +1.55 bp a calendar day (se 0.62) days up 55% months up 66% skew -0.6 best +8% worst -9%
+United States|cushion|from_2000            growth +6.9% bill 1.9% vol 13.9% fall 32% over the bill +1.57 bp a calendar day (se 0.73) days up 54% months up 64% skew -0.5 best +10% worst -9%
+United States|faber_vol|from_2000          growth +7.1% bill 1.9% vol 10.1% fall 18% over the bill +1.48 bp a calendar day (se 0.53) days up 57% months up 66% skew -0.4 best +7% worst -7%
+United States|average200|from_2000         growth +6.1% bill 1.9% vol 11.7% fall 32% over the bill +1.27 bp a calendar day (se 0.62) days up 55% months up 64% skew -0.5 best +12% worst -12%
+United States|2x hold|from_2000            growth +10.1% bill 1.9% vol 39.0% fall 87% over the bill +4.19 bp a calendar day (se 2.06) days up 54% months up 62% skew -0.5 best +27% worst -35%
+United States|2x average200|from_2000      growth +8.0% bill 1.9% vol 23.5% fall 60% over the bill +2.35 bp a calendar day (se 1.24) days up 55% months up 61% skew -0.3 best +26% worst -24%
+United States|2x faber|from_2000           growth +12.2% bill 1.9% vol 25.2% fall 48% over the bill +3.50 bp a calendar day (se 1.33) days up 56% months up 63% skew -0.2 best +26% worst -19%
+United States|hold|from_2013               growth +14.9% bill 1.8% vol 17.3% fall 34% over the bill +3.73 bp a calendar day (se 1.28) days up 55% months up 68% skew -0.3 best +14% worst -13%
+United States|vol|from_2013                growth +10.9% bill 1.8% vol 11.9% fall 22% over the bill +2.53 bp a calendar day (se 0.88) days up 55% months up 68% skew -0.6 best +7% worst -7%
+United States|variance|from_2013           growth +15.3% bill 1.8% vol 17.6% fall 28% over the bill +3.84 bp a calendar day (se 1.30) days up 55% months up 67% skew -0.4 best +12% worst -12%
+United States|faber|from_2013              growth +10.8% bill 1.8% vol 12.4% fall 22% over the bill +2.53 bp a calendar day (se 0.92) days up 54% months up 67% skew -0.3 best +12% worst -9%
+United States|momentum|from_2013           growth +10.3% bill 1.8% vol 15.3% fall 34% over the bill +2.51 bp a calendar day (se 1.13) days up 56% months up 66% skew -0.5 best +12% worst -13%
+United States|two_speeds|from_2013         growth +8.7% bill 1.8% vol 12.0% fall 21% over the bill +1.99 bp a calendar day (se 0.89) days up 54% months up 67% skew -0.8 best +8% worst -9%
+United States|cushion|from_2013            growth +13.0% bill 1.8% vol 14.7% fall 28% over the bill +3.14 bp a calendar day (se 1.08) days up 55% months up 68% skew -0.5 best +10% worst -9%
+United States|faber_vol|from_2013          growth +9.0% bill 1.8% vol 10.6% fall 18% over the bill +2.04 bp a calendar day (se 0.78) days up 54% months up 67% skew -0.5 best +7% worst -7%
+United States|average200|from_2013         growth +11.0% bill 1.8% vol 11.9% fall 19% over the bill +2.57 bp a calendar day (se 0.88) days up 54% months up 65% skew -0.2 best +12% worst -10%
+United States|2x hold|from_2013            growth +24.6% bill 1.8% vol 34.6% fall 60% over the bill +7.18 bp a calendar day (se 2.55) days up 55% months up 66% skew -0.3 best +27% worst -30%
+United States|2x average200|from_2013      growth +18.3% bill 1.8% vol 23.9% fall 38% over the bill +4.91 bp a calendar day (se 1.76) days up 53% months up 63% skew -0.1 best +26% worst -19%
+United States|2x faber|from_2013           growth +17.7% bill 1.8% vol 24.9% fall 40% over the bill +4.84 bp a calendar day (se 1.83) days up 54% months up 64% skew -0.2 best +26% worst -19%
+Europe|hold|all                            growth +8.3% bill 2.5% vol 17.8% fall 62% over the bill +1.96 bp a calendar day (se 0.83) days up 53% months up 61% skew -0.5 best +17% worst -22%
+Europe|vol|all                             growth +7.5% bill 2.5% vol 13.1% fall 41% over the bill +1.53 bp a calendar day (se 0.61) days up 53% months up 61% skew -0.5 best +11% worst -13%
+Europe|variance|all                        growth +8.6% bill 2.5% vol 17.6% fall 47% over the bill +2.02 bp a calendar day (se 0.83) days up 53% months up 60% skew -0.3 best +14% worst -16%
+Europe|faber|all                           growth +8.3% bill 2.5% vol 12.5% fall 33% over the bill +1.72 bp a calendar day (se 0.59) days up 54% months up 61% skew -0.2 best +17% worst -12%
+Europe|momentum|all                        growth +6.9% bill 2.5% vol 12.0% fall 38% over the bill +1.33 bp a calendar day (se 0.56) days up 54% months up 60% skew -0.3 best +12% worst -12%
+Europe|two_speeds|all                      growth +6.5% bill 2.5% vol 10.2% fall 28% over the bill +1.20 bp a calendar day (se 0.48) days up 53% months up 61% skew -0.3 best +10% worst -12%
+Europe|cushion|all                         growth +6.5% bill 2.5% vol 11.9% fall 37% over the bill +1.23 bp a calendar day (se 0.56) days up 53% months up 60% skew -0.4 best +13% worst -12%
+Europe|faber_vol|all                       growth +7.7% bill 2.5% vol 10.7% fall 28% over the bill +1.51 bp a calendar day (se 0.50) days up 54% months up 61% skew -0.2 best +11% worst -11%
+Europe|average200|all                      growth +7.9% bill 2.5% vol 11.6% fall 25% over the bill +1.58 bp a calendar day (se 0.55) days up 54% months up 59% skew +0.0 best +17% worst -12%
+Europe|2x hold|all                         growth +9.6% bill 2.5% vol 35.5% fall 89% over the bill +3.63 bp a calendar day (se 1.67) days up 53% months up 58% skew -0.4 best +35% worst -43%
+Europe|2x average200|all                   growth +11.0% bill 2.5% vol 23.3% fall 49% over the bill +2.95 bp a calendar day (se 1.09) days up 53% months up 57% skew +0.2 best +35% worst -24%
+Europe|2x faber|all                        growth +11.8% bill 2.5% vol 24.9% fall 63% over the bill +3.25 bp a calendar day (se 1.17) days up 54% months up 58% skew -0.1 best +35% worst -24%
+Europe|hold|from_1991_07                   growth +8.3% bill 2.5% vol 17.8% fall 62% over the bill +1.96 bp a calendar day (se 0.83) days up 53% months up 61% skew -0.5 best +17% worst -22%
+Europe|vol|from_1991_07                    growth +7.5% bill 2.5% vol 13.1% fall 41% over the bill +1.53 bp a calendar day (se 0.61) days up 53% months up 61% skew -0.5 best +11% worst -13%
+Europe|variance|from_1991_07               growth +8.6% bill 2.5% vol 17.6% fall 47% over the bill +2.02 bp a calendar day (se 0.83) days up 53% months up 60% skew -0.3 best +14% worst -16%
+Europe|faber|from_1991_07                  growth +8.3% bill 2.5% vol 12.5% fall 33% over the bill +1.72 bp a calendar day (se 0.59) days up 54% months up 61% skew -0.2 best +17% worst -12%
+Europe|momentum|from_1991_07               growth +6.9% bill 2.5% vol 12.0% fall 38% over the bill +1.33 bp a calendar day (se 0.56) days up 54% months up 60% skew -0.3 best +12% worst -12%
+Europe|two_speeds|from_1991_07             growth +6.5% bill 2.5% vol 10.2% fall 28% over the bill +1.20 bp a calendar day (se 0.48) days up 53% months up 61% skew -0.3 best +10% worst -12%
+Europe|cushion|from_1991_07                growth +6.5% bill 2.5% vol 11.9% fall 37% over the bill +1.23 bp a calendar day (se 0.56) days up 53% months up 60% skew -0.4 best +13% worst -12%
+Europe|faber_vol|from_1991_07              growth +7.7% bill 2.5% vol 10.7% fall 28% over the bill +1.51 bp a calendar day (se 0.50) days up 54% months up 61% skew -0.2 best +11% worst -11%
+Europe|average200|from_1991_07             growth +7.9% bill 2.5% vol 11.6% fall 25% over the bill +1.58 bp a calendar day (se 0.55) days up 54% months up 59% skew +0.0 best +17% worst -12%
+Europe|2x hold|from_1991_07                growth +9.6% bill 2.5% vol 35.5% fall 89% over the bill +3.63 bp a calendar day (se 1.67) days up 53% months up 58% skew -0.4 best +35% worst -43%
+Europe|2x average200|from_1991_07          growth +11.0% bill 2.5% vol 23.3% fall 49% over the bill +2.95 bp a calendar day (se 1.09) days up 53% months up 57% skew +0.2 best +35% worst -24%
+Europe|2x faber|from_1991_07               growth +11.8% bill 2.5% vol 24.9% fall 63% over the bill +3.25 bp a calendar day (se 1.17) days up 54% months up 58% skew -0.1 best +35% worst -24%
+Europe|hold|from_2000                      growth +5.9% bill 1.9% vol 19.0% fall 62% over the bill +1.55 bp a calendar day (se 1.02) days up 53% months up 58% skew -0.5 best +17% worst -22%
+Europe|vol|from_2000                       growth +5.0% bill 1.9% vol 13.5% fall 41% over the bill +1.07 bp a calendar day (se 0.73) days up 53% months up 58% skew -0.5 best +11% worst -13%
+Europe|variance|from_2000                  growth +5.4% bill 1.9% vol 18.1% fall 47% over the bill +1.38 bp a calendar day (se 0.98) days up 53% months up 58% skew -0.4 best +14% worst -16%
+Europe|faber|from_2000                     growth +6.9% bill 1.9% vol 12.8% fall 33% over the bill +1.53 bp a calendar day (se 0.69) days up 52% months up 57% skew -0.2 best +17% worst -12%
+Europe|momentum|from_2000                  growth +5.1% bill 1.9% vol 12.1% fall 38% over the bill +1.05 bp a calendar day (se 0.65) days up 50% months up 55% skew -0.3 best +12% worst -12%
+Europe|two_speeds|from_2000                growth +5.0% bill 1.9% vol 10.2% fall 28% over the bill +0.96 bp a calendar day (se 0.55) days up 51% months up 57% skew -0.3 best +7% worst -9%
+Europe|cushion|from_2000                   growth +3.9% bill 1.9% vol 12.0% fall 37% over the bill +0.74 bp a calendar day (se 0.65) days up 52% months up 57% skew -0.4 best +13% worst -12%
+Europe|faber_vol|from_2000                 growth +6.3% bill 1.9% vol 10.8% fall 28% over the bill +1.32 bp a calendar day (se 0.58) days up 52% months up 57% skew -0.3 best +11% worst -9%
+Europe|average200|from_2000                growth +7.0% bill 1.9% vol 11.8% fall 25% over the bill +1.53 bp a calendar day (se 0.63) days up 52% months up 57% skew +0.1 best +17% worst -12%
+Europe|2x hold|from_2000                   growth +4.8% bill 1.9% vol 38.0% fall 89% over the bill +2.82 bp a calendar day (se 2.05) days up 52% months up 56% skew -0.4 best +35% worst -43%
+Europe|2x average200|from_2000             growth +9.9% bill 1.9% vol 23.6% fall 49% over the bill +2.86 bp a calendar day (se 1.27) days up 52% months up 55% skew +0.2 best +35% worst -24%
+Europe|2x faber|from_2000                  growth +9.4% bill 1.9% vol 25.7% fall 63% over the bill +2.88 bp a calendar day (se 1.38) days up 52% months up 55% skew -0.1 best +35% worst -24%
+Europe|hold|from_2013                      growth +8.2% bill 1.7% vol 16.0% fall 36% over the bill +2.05 bp a calendar day (se 1.20) days up 53% months up 57% skew -0.2 best +17% worst -15%
+Europe|vol|from_2013                       growth +5.9% bill 1.7% vol 13.3% fall 27% over the bill +1.36 bp a calendar day (se 1.00) days up 53% months up 57% skew -0.3 best +11% worst -9%
+Europe|variance|from_2013                  growth +5.8% bill 1.7% vol 19.1% fall 40% over the bill +1.60 bp a calendar day (se 1.43) days up 53% months up 57% skew -0.2 best +14% worst -14%
+Europe|faber|from_2013                     growth +7.7% bill 1.7% vol 11.5% fall 22% over the bill +1.76 bp a calendar day (se 0.86) days up 49% months up 54% skew +0.4 best +17% worst -9%
+Europe|momentum|from_2013                  growth +5.2% bill 1.7% vol 10.8% fall 24% over the bill +1.07 bp a calendar day (se 0.81) days up 49% months up 52% skew -0.1 best +10% worst -9%
+Europe|two_speeds|from_2013                growth +3.7% bill 1.7% vol 9.3% fall 23% over the bill +0.64 bp a calendar day (se 0.70) days up 49% months up 53% skew -0.3 best +6% worst -9%
+Europe|cushion|from_2013                   growth +5.8% bill 1.7% vol 12.7% fall 30% over the bill +1.31 bp a calendar day (se 0.96) days up 53% months up 57% skew -0.4 best +13% worst -12%
+Europe|faber_vol|from_2013                 growth +6.5% bill 1.7% vol 10.7% fall 22% over the bill +1.41 bp a calendar day (se 0.81) days up 49% months up 54% skew -0.1 best +11% worst -9%
+Europe|average200|from_2013                growth +5.5% bill 1.7% vol 11.1% fall 25% over the bill +1.18 bp a calendar day (se 0.84) days up 49% months up 53% skew +0.2 best +17% worst -12%
+Europe|2x hold|from_2013                   growth +10.8% bill 1.7% vol 32.1% fall 63% over the bill +3.81 bp a calendar day (se 2.41) days up 53% months up 56% skew -0.1 best +35% worst -31%
+Europe|2x average200|from_2013             growth +7.3% bill 1.7% vol 22.3% fall 49% over the bill +2.16 bp a calendar day (se 1.67) days up 48% months up 52% skew +0.4 best +35% worst -24%
+Europe|2x faber|from_2013                  growth +11.7% bill 1.7% vol 22.9% fall 42% over the bill +3.32 bp a calendar day (se 1.72) days up 49% months up 53% skew +0.6 best +35% worst -18%
+Japan|hold|all                             growth +3.8% bill 2.5% vol 21.1% fall 60% over the bill +0.97 bp a calendar day (se 0.99) days up 51% months up 55% skew +0.2 best +17% worst -16%
+Japan|vol|all                              growth +3.1% bill 2.5% vol 18.4% fall 57% over the bill +0.63 bp a calendar day (se 0.86) days up 51% months up 56% skew +0.1 best +16% worst -16%
+Japan|variance|all                         growth +1.4% bill 2.5% vol 24.9% fall 79% over the bill +0.57 bp a calendar day (se 1.17) days up 51% months up 55% skew +0.1 best +25% worst -23%
+Japan|faber|all                            growth +6.4% bill 2.5% vol 14.6% fall 28% over the bill +1.32 bp a calendar day (se 0.68) days up 59% months up 64% skew +0.4 best +17% worst -16%
+Japan|momentum|all                         growth +6.5% bill 2.5% vol 14.1% fall 27% over the bill +1.32 bp a calendar day (se 0.66) days up 61% months up 66% skew +0.3 best +17% worst -16%
+Japan|two_speeds|all                       growth +6.1% bill 2.5% vol 12.7% fall 26% over the bill +1.17 bp a calendar day (se 0.60) days up 57% months up 63% skew +0.4 best +17% worst -12%
+Japan|cushion|all                          growth +2.6% bill 2.5% vol 13.2% fall 30% over the bill +0.25 bp a calendar day (se 0.62) days up 52% months up 57% skew -0.3 best +10% worst -13%
+Japan|faber_vol|all                        growth +5.9% bill 2.5% vol 13.4% fall 28% over the bill +1.13 bp a calendar day (se 0.63) days up 59% months up 64% skew +0.3 best +16% worst -16%
+Japan|average200|all                       growth +2.4% bill 2.5% vol 13.7% fall 59% over the bill +0.23 bp a calendar day (se 0.64) days up 58% months up 57% skew +0.2 best +17% worst -20%
+Japan|2x hold|all                          growth -0.7% bill 2.5% vol 42.3% fall 94% over the bill +1.66 bp a calendar day (se 1.98) days up 51% months up 53% skew +0.3 best +36% worst -30%
+Japan|2x average200|all                    growth -0.3% bill 2.5% vol 27.4% fall 91% over the bill +0.29 bp a calendar day (se 1.29) days up 58% months up 55% skew +0.4 best +36% worst -36%
+Japan|2x faber|all                         growth +7.4% bill 2.5% vol 29.2% fall 60% over the bill +2.47 bp a calendar day (se 1.37) days up 59% months up 62% skew +0.5 best +36% worst -30%
+Japan|hold|from_1991_07                    growth +3.8% bill 2.5% vol 21.1% fall 60% over the bill +0.97 bp a calendar day (se 0.99) days up 51% months up 55% skew +0.2 best +17% worst -16%
+Japan|vol|from_1991_07                     growth +3.1% bill 2.5% vol 18.4% fall 57% over the bill +0.63 bp a calendar day (se 0.86) days up 51% months up 56% skew +0.1 best +16% worst -16%
+Japan|variance|from_1991_07                growth +1.4% bill 2.5% vol 24.9% fall 79% over the bill +0.57 bp a calendar day (se 1.17) days up 51% months up 55% skew +0.1 best +25% worst -23%
+Japan|faber|from_1991_07                   growth +6.4% bill 2.5% vol 14.6% fall 28% over the bill +1.32 bp a calendar day (se 0.68) days up 59% months up 64% skew +0.4 best +17% worst -16%
+Japan|momentum|from_1991_07                growth +6.5% bill 2.5% vol 14.1% fall 27% over the bill +1.32 bp a calendar day (se 0.66) days up 61% months up 66% skew +0.3 best +17% worst -16%
+Japan|two_speeds|from_1991_07              growth +6.1% bill 2.5% vol 12.7% fall 26% over the bill +1.17 bp a calendar day (se 0.60) days up 57% months up 63% skew +0.4 best +17% worst -12%
+Japan|cushion|from_1991_07                 growth +2.6% bill 2.5% vol 13.2% fall 30% over the bill +0.25 bp a calendar day (se 0.62) days up 52% months up 57% skew -0.3 best +10% worst -13%
+Japan|faber_vol|from_1991_07               growth +5.9% bill 2.5% vol 13.4% fall 28% over the bill +1.13 bp a calendar day (se 0.63) days up 59% months up 64% skew +0.3 best +16% worst -16%
+Japan|average200|from_1991_07              growth +2.4% bill 2.5% vol 13.7% fall 59% over the bill +0.23 bp a calendar day (se 0.64) days up 58% months up 57% skew +0.2 best +17% worst -20%
+Japan|2x hold|from_1991_07                 growth -0.7% bill 2.5% vol 42.3% fall 94% over the bill +1.66 bp a calendar day (se 1.98) days up 51% months up 53% skew +0.3 best +36% worst -30%
+Japan|2x average200|from_1991_07           growth -0.3% bill 2.5% vol 27.4% fall 91% over the bill +0.29 bp a calendar day (se 1.29) days up 58% months up 55% skew +0.4 best +36% worst -36%
+Japan|2x faber|from_1991_07                growth +7.4% bill 2.5% vol 29.2% fall 60% over the bill +2.47 bp a calendar day (se 1.37) days up 59% months up 62% skew +0.5 best +36% worst -30%
+Japan|hold|from_2000                       growth +3.8% bill 1.9% vol 20.8% fall 60% over the bill +1.13 bp a calendar day (se 1.12) days up 51% months up 57% skew -0.2 best +15% worst -14%
+Japan|vol|from_2000                        growth +3.5% bill 1.9% vol 18.2% fall 57% over the bill +0.90 bp a calendar day (se 0.98) days up 51% months up 57% skew -0.1 best +15% worst -10%
+Japan|variance|from_2000                   growth +2.9% bill 1.9% vol 24.9% fall 70% over the bill +1.14 bp a calendar day (se 1.34) days up 52% months up 56% skew +0.1 best +23% worst -15%
+Japan|faber|from_2000                      growth +5.2% bill 1.9% vol 15.1% fall 24% over the bill +1.19 bp a calendar day (se 0.81) days up 54% months up 58% skew +0.1 best +15% worst -12%
+Japan|momentum|from_2000                   growth +5.0% bill 1.9% vol 14.7% fall 27% over the bill +1.11 bp a calendar day (se 0.79) days up 55% months up 59% skew +0.0 best +15% worst -12%
+Japan|two_speeds|from_2000                 growth +5.1% bill 1.9% vol 13.0% fall 26% over the bill +1.08 bp a calendar day (se 0.70) days up 54% months up 60% skew -0.5 best +10% worst -12%
+Japan|cushion|from_2000                    growth +2.9% bill 1.9% vol 13.7% fall 29% over the bill +0.52 bp a calendar day (se 0.74) days up 52% months up 58% skew -0.4 best +10% worst -12%
+Japan|faber_vol|from_2000                  growth +5.1% bill 1.9% vol 14.0% fall 23% over the bill +1.13 bp a calendar day (se 0.75) days up 54% months up 59% skew +0.3 best +15% worst -10%
+Japan|average200|from_2000                 growth -0.3% bill 1.9% vol 13.9% fall 59% over the bill -0.32 bp a calendar day (se 0.75) days up 52% months up 52% skew -0.3 best +15% worst -20%
+Japan|2x hold|from_2000                    growth +0.1% bill 1.9% vol 41.6% fall 90% over the bill +1.97 bp a calendar day (se 2.24) days up 51% months up 55% skew -0.1 best +32% worst -30%
+Japan|2x average200|from_2000              growth -5.0% bill 1.9% vol 27.9% fall 91% over the bill -0.82 bp a calendar day (se 1.50) days up 52% months up 50% skew -0.1 best +32% worst -36%
+Japan|2x faber|from_2000                   growth +5.4% bill 1.9% vol 30.2% fall 50% over the bill +2.21 bp a calendar day (se 1.62) days up 54% months up 57% skew +0.3 best +32% worst -23%
+Japan|hold|from_2013                       growth +9.8% bill 1.7% vol 18.8% fall 33% over the bill +2.58 bp a calendar day (se 1.41) days up 52% months up 62% skew -0.2 best +11% worst -12%
+Japan|vol|from_2013                        growth +8.4% bill 1.7% vol 17.0% fall 31% over the bill +2.15 bp a calendar day (se 1.28) days up 52% months up 62% skew -0.3 best +11% worst -10%
+Japan|variance|from_2013                   growth +8.9% bill 1.7% vol 23.9% fall 44% over the bill +2.68 bp a calendar day (se 1.80) days up 52% months up 61% skew -0.2 best +17% worst -15%
+Japan|faber|from_2013                      growth +7.4% bill 1.7% vol 16.0% fall 24% over the bill +1.85 bp a calendar day (se 1.20) days up 51% months up 59% skew -0.2 best +11% worst -12%
+Japan|momentum|from_2013                   growth +7.2% bill 1.7% vol 15.4% fall 27% over the bill +1.77 bp a calendar day (se 1.15) days up 53% months up 61% skew -0.1 best +11% worst -12%
+Japan|two_speeds|from_2013                 growth +6.3% bill 1.7% vol 13.4% fall 22% over the bill +1.45 bp a calendar day (se 1.01) days up 50% months up 59% skew -0.5 best +9% worst -12%
+Japan|cushion|from_2013                    growth +7.8% bill 1.7% vol 15.8% fall 24% over the bill +1.94 bp a calendar day (se 1.18) days up 52% months up 62% skew -0.4 best +10% worst -12%
+Japan|faber_vol|from_2013                  growth +7.0% bill 1.7% vol 14.6% fall 23% over the bill +1.69 bp a calendar day (se 1.10) days up 51% months up 59% skew -0.1 best +11% worst -10%
+Japan|average200|from_2013                 growth +1.8% bill 1.7% vol 14.4% fall 40% over the bill +0.31 bp a calendar day (se 1.08) days up 48% months up 55% skew -0.3 best +11% worst -12%
+Japan|2x hold|from_2013                    growth +13.0% bill 1.7% vol 37.5% fall 57% over the bill +4.87 bp a calendar day (se 2.82) days up 52% months up 59% skew -0.1 best +23% worst -23%
+Japan|2x average200|from_2013              growth -1.1% bill 1.7% vol 28.9% fall 74% over the bill +0.42 bp a calendar day (se 2.17) days up 48% months up 53% skew -0.2 best +23% worst -23%
+Japan|2x faber|from_2013                   growth +9.6% bill 1.7% vol 31.9% fall 45% over the bill +3.49 bp a calendar day (se 2.40) days up 51% months up 56% skew -0.0 best +23% worst -23%
+Asia-Pacific|hold|all                      growth +8.8% bill 2.5% vol 16.4% fall 62% over the bill +2.00 bp a calendar day (se 0.77) days up 53% months up 61% skew -0.4 best +20% worst -26%
+Asia-Pacific|vol|all                       growth +7.8% bill 2.5% vol 12.3% fall 41% over the bill +1.59 bp a calendar day (se 0.58) days up 53% months up 61% skew -0.3 best +16% worst -14%
+Asia-Pacific|variance|all                  growth +9.4% bill 2.5% vol 17.1% fall 51% over the bill +2.20 bp a calendar day (se 0.80) days up 54% months up 61% skew -0.2 best +25% worst -21%
+Asia-Pacific|faber|all                     growth +7.9% bill 2.5% vol 11.4% fall 35% over the bill +1.58 bp a calendar day (se 0.54) days up 56% months up 62% skew +0.1 best +20% worst -22%
+Asia-Pacific|momentum|all                  growth +6.9% bill 2.5% vol 11.2% fall 32% over the bill +1.32 bp a calendar day (se 0.53) days up 57% months up 62% skew -0.3 best +20% worst -22%
+Asia-Pacific|two_speeds|all                growth +7.3% bill 2.5% vol 10.1% fall 33% over the bill +1.39 bp a calendar day (se 0.47) days up 56% months up 63% skew -0.6 best +16% worst -22%
+Asia-Pacific|cushion|all                   growth +6.4% bill 2.5% vol 11.6% fall 35% over the bill +1.20 bp a calendar day (se 0.54) days up 53% months up 60% skew -0.4 best +19% worst -20%
+Asia-Pacific|faber_vol|all                 growth +7.3% bill 2.5% vol 9.8% fall 28% over the bill +1.39 bp a calendar day (se 0.46) days up 56% months up 62% skew +0.3 best +16% worst -12%
+Asia-Pacific|average200|all                growth +9.8% bill 2.5% vol 10.7% fall 23% over the bill +2.03 bp a calendar day (se 0.50) days up 55% months up 60% skew +0.8 best +20% worst -11%
+Asia-Pacific|2x hold|all                   growth +11.0% bill 2.5% vol 32.7% fall 89% over the bill +3.71 bp a calendar day (se 1.54) days up 53% months up 59% skew -0.1 best +44% worst -49%
+Asia-Pacific|2x average200|all             growth +15.3% bill 2.5% vol 21.4% fall 44% over the bill +3.86 bp a calendar day (se 1.01) days up 55% months up 58% skew +1.1 best +44% worst -21%
+Asia-Pacific|2x faber|all                  growth +11.2% bill 2.5% vol 22.8% fall 62% over the bill +2.96 bp a calendar day (se 1.07) days up 56% months up 60% skew +0.4 best +44% worst -41%
+Asia-Pacific|hold|from_1991_07             growth +8.8% bill 2.5% vol 16.4% fall 62% over the bill +2.00 bp a calendar day (se 0.77) days up 53% months up 61% skew -0.4 best +20% worst -26%
+Asia-Pacific|vol|from_1991_07              growth +7.8% bill 2.5% vol 12.3% fall 41% over the bill +1.59 bp a calendar day (se 0.58) days up 53% months up 61% skew -0.3 best +16% worst -14%
+Asia-Pacific|variance|from_1991_07         growth +9.4% bill 2.5% vol 17.1% fall 51% over the bill +2.20 bp a calendar day (se 0.80) days up 54% months up 61% skew -0.2 best +25% worst -21%
+Asia-Pacific|faber|from_1991_07            growth +7.9% bill 2.5% vol 11.4% fall 35% over the bill +1.58 bp a calendar day (se 0.54) days up 56% months up 62% skew +0.1 best +20% worst -22%
+Asia-Pacific|momentum|from_1991_07         growth +6.9% bill 2.5% vol 11.2% fall 32% over the bill +1.32 bp a calendar day (se 0.53) days up 57% months up 62% skew -0.3 best +20% worst -22%
+Asia-Pacific|two_speeds|from_1991_07       growth +7.3% bill 2.5% vol 10.1% fall 33% over the bill +1.39 bp a calendar day (se 0.47) days up 56% months up 63% skew -0.6 best +16% worst -22%
+Asia-Pacific|cushion|from_1991_07          growth +6.4% bill 2.5% vol 11.6% fall 35% over the bill +1.20 bp a calendar day (se 0.54) days up 53% months up 60% skew -0.4 best +19% worst -20%
+Asia-Pacific|faber_vol|from_1991_07        growth +7.3% bill 2.5% vol 9.8% fall 28% over the bill +1.39 bp a calendar day (se 0.46) days up 56% months up 62% skew +0.3 best +16% worst -12%
+Asia-Pacific|average200|from_1991_07       growth +9.8% bill 2.5% vol 10.7% fall 23% over the bill +2.03 bp a calendar day (se 0.50) days up 55% months up 60% skew +0.8 best +20% worst -11%
+Asia-Pacific|2x hold|from_1991_07          growth +11.0% bill 2.5% vol 32.7% fall 89% over the bill +3.71 bp a calendar day (se 1.54) days up 53% months up 59% skew -0.1 best +44% worst -49%
+Asia-Pacific|2x average200|from_1991_07    growth +15.3% bill 2.5% vol 21.4% fall 44% over the bill +3.86 bp a calendar day (se 1.01) days up 55% months up 58% skew +1.1 best +44% worst -21%
+Asia-Pacific|2x faber|from_1991_07         growth +11.2% bill 2.5% vol 22.8% fall 62% over the bill +2.96 bp a calendar day (se 1.07) days up 56% months up 60% skew +0.4 best +44% worst -41%
+Asia-Pacific|hold|from_2000                growth +7.4% bill 1.9% vol 16.3% fall 62% over the bill +1.81 bp a calendar day (se 0.88) days up 54% months up 61% skew -0.6 best +18% worst -26%
+Asia-Pacific|vol|from_2000                 growth +6.1% bill 1.9% vol 12.5% fall 41% over the bill +1.33 bp a calendar day (se 0.67) days up 54% months up 62% skew -0.6 best +13% worst -14%
+Asia-Pacific|variance|from_2000            growth +7.0% bill 1.9% vol 17.6% fall 51% over the bill +1.78 bp a calendar day (se 0.95) days up 54% months up 61% skew -0.5 best +21% worst -21%
+Asia-Pacific|faber|from_2000               growth +6.6% bill 1.9% vol 11.0% fall 29% over the bill +1.40 bp a calendar day (se 0.59) days up 52% months up 58% skew +0.0 best +14% worst -12%
+Asia-Pacific|momentum|from_2000            growth +5.5% bill 1.9% vol 10.9% fall 32% over the bill +1.12 bp a calendar day (se 0.59) days up 53% months up 58% skew -0.4 best +13% worst -16%
+Asia-Pacific|two_speeds|from_2000          growth +5.9% bill 1.9% vol 9.8% fall 24% over the bill +1.19 bp a calendar day (se 0.53) days up 54% months up 61% skew -0.4 best +9% worst -12%
+Asia-Pacific|cushion|from_2000             growth +5.0% bill 1.9% vol 11.5% fall 35% over the bill +0.99 bp a calendar day (se 0.62) days up 53% months up 60% skew -0.6 best +11% worst -14%
+Asia-Pacific|faber_vol|from_2000           growth +5.6% bill 1.9% vol 9.7% fall 28% over the bill +1.11 bp a calendar day (se 0.52) days up 52% months up 59% skew -0.2 best +13% worst -12%
+Asia-Pacific|average200|from_2000          growth +7.9% bill 1.9% vol 10.4% fall 21% over the bill +1.71 bp a calendar day (se 0.56) days up 52% months up 57% skew +0.5 best +18% worst -11%
+Asia-Pacific|2x hold|from_2000             growth +8.8% bill 1.9% vol 32.7% fall 89% over the bill +3.33 bp a calendar day (se 1.76) days up 53% months up 59% skew -0.4 best +39% worst -49%
+Asia-Pacific|2x average200|from_2000       growth +12.1% bill 1.9% vol 20.9% fall 40% over the bill +3.23 bp a calendar day (se 1.13) days up 52% months up 56% skew +0.7 best +38% worst -21%
+Asia-Pacific|2x faber|from_2000            growth +9.3% bill 1.9% vol 22.0% fall 53% over the bill +2.62 bp a calendar day (se 1.19) days up 52% months up 57% skew +0.1 best +28% worst -24%
+Asia-Pacific|hold|from_2013                growth +5.2% bill 1.7% vol 13.6% fall 37% over the bill +1.18 bp a calendar day (se 1.02) days up 54% months up 58% skew -0.4 best +14% worst -19%
+Asia-Pacific|vol|from_2013                 growth +3.7% bill 1.7% vol 11.8% fall 31% over the bill +0.71 bp a calendar day (se 0.89) days up 53% months up 58% skew -0.3 best +13% worst -13%
+Asia-Pacific|variance|from_2013            growth +3.4% bill 1.7% vol 17.3% fall 43% over the bill +0.88 bp a calendar day (se 1.30) days up 53% months up 58% skew -0.2 best +21% worst -17%
+Asia-Pacific|faber|from_2013               growth +2.9% bill 1.7% vol 9.2% fall 26% over the bill +0.44 bp a calendar day (se 0.69) days up 49% months up 52% skew +0.1 best +14% worst -9%
+Asia-Pacific|momentum|from_2013            growth +1.9% bill 1.7% vol 8.8% fall 32% over the bill +0.16 bp a calendar day (se 0.66) days up 53% months up 53% skew -0.4 best +8% worst -9%
+Asia-Pacific|two_speeds|from_2013          growth +2.6% bill 1.7% vol 7.9% fall 23% over the bill +0.33 bp a calendar day (se 0.59) days up 52% months up 55% skew -0.3 best +8% worst -9%
+Asia-Pacific|cushion|from_2013             growth +3.3% bill 1.7% vol 10.8% fall 32% over the bill +0.58 bp a calendar day (se 0.81) days up 54% months up 58% skew -0.7 best +10% worst -14%
+Asia-Pacific|faber_vol|from_2013           growth +2.4% bill 1.7% vol 8.7% fall 26% over the bill +0.29 bp a calendar day (se 0.66) days up 49% months up 52% skew +0.2 best +13% worst -8%
+Asia-Pacific|average200|from_2013          growth +3.9% bill 1.7% vol 9.0% fall 21% over the bill +0.68 bp a calendar day (se 0.68) days up 49% months up 52% skew +0.3 best +14% worst -9%
+Asia-Pacific|2x hold|from_2013             growth +5.6% bill 1.7% vol 27.2% fall 65% over the bill +2.08 bp a calendar day (se 2.04) days up 53% months up 58% skew -0.2 best +30% worst -36%
+Asia-Pacific|2x average200|from_2013       growth +4.4% bill 1.7% vol 18.0% fall 40% over the bill +1.18 bp a calendar day (se 1.35) days up 49% months up 52% skew +0.4 best +28% worst -17%
+Asia-Pacific|2x faber|from_2013            growth +2.5% bill 1.7% vol 18.4% fall 49% over the bill +0.69 bp a calendar day (se 1.39) days up 49% months up 52% skew +0.3 best +28% worst -17%
+holding since July 1991, mean of the four markets, over the bill: 1.9 bp a calendar day

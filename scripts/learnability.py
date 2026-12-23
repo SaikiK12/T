@@ -6,6 +6,7 @@ usage: python scripts/learnability.py certify            the formula and the est
        python scripts/learnability.py hours --cache DIR  the same every hour on the 50 most traded coins
        python scripts/learnability.py fees --cache DIR   written after the read: the hourly rule filled at the next hour's average price,
                                                          slowed 1 to 72 hours, funding paid, net at fees of 0.5 to 5 bp
+       python scripts/learnability.py out --data DIR     the price of being out, checked on R576's 201 strategies after its read (2026-12-23)
        (add --placebo SEED to deal each day's or hour's returns to the coins at random: every rule must then earn nothing)
 
 Formula. An edge m moves: mean mbar, standard deviation tau, half-life H days, dm = -k (m - mbar) dt + tau sqrt(2k) dW with
@@ -58,6 +59,45 @@ def fit_edge(b, lives=(5, 10, 20, 40, 80, 160, 320, 640), ratio=np.geomspace(.01
     i, j = np.unravel_index(ll.argmax(), ll.shape)
     flat = (z.size * -.5)                                       # the same likelihood with no moving edge
     return lives[i], ratio[j], ll[i, j] - flat, ll
+
+
+def out_gain(S, q, rho, N):
+    """Yearly Sharpe gained by a rule that is out a share q of the time (cash counts for zero), before its trades. S: yearly Sharpe held;
+    rho: correlation between being in (1 or 0) and the gain of the same period; N: periods a year. Exact when the periods in and out are
+    equally wild and the mean of one period is small beside its deviation; it says the Sharpe while in must exceed S / sqrt(1 - q)."""
+    return np.sqrt(N) * rho * np.sqrt(q) - S * (1 - np.sqrt(1 - q))
+
+
+def out_needed(S, q, N):
+    """The correlation at which such a rule gains nothing."""
+    return S * (1 - np.sqrt(1 - q)) / np.sqrt(N * q)
+
+
+def out_table(folder):
+    """Formula against measure, before charges, for the sixteen in-or-out rules of R576."""
+    from run_rulebook import FIRST, MIN_LIVE, RULES, load as published, prepare
+    strats, real, said = prepare(published(folder)), [], []
+    rules = [(k, f) for d in ("hold", "stop", "retire") for k, f in RULES[d].items() if k.startswith(("past", "mean", "sum", "fall", "month", "live", "pen", "cus"))]
+    for label, (lo, hi) in {"live months to 2012": FIRST, "2013-2025": (2013 * 12, 2026 * 12)}.items():
+        print(f"{label}: share of months out | price of being out, what the rule knows (rho a month) | formula, measured")
+        for name, rule in rules:
+            rows = []
+            for s in strats:
+                k = (np.arange(len(s["r"])) >= s["n0"]) & (s["m"] >= lo) & (s["m"] < hi)
+                if k.sum() < MIN_LIVE:
+                    continue
+                r, on = s["r"][k], np.asarray(rule(s), float)[k]
+                q, S, x = 1 - on.mean(), r.mean() / r.std(ddof=1) * np.sqrt(12), on * r
+                rho = np.corrcoef(on, r)[0, 1] if 0 < q < 1 else 0.
+                rows.append((q, rho, -S * (1 - np.sqrt(1 - q)), out_gain(S, q, rho, 12), (x.mean() / x.std(ddof=1) * np.sqrt(12) if x.any() else 0.) - S))
+            a = np.array(rows)
+            said, real = said + list(a[:, 3]), real + list(a[:, 4])
+            q, rho, price, f, g = a.mean(0)
+            print(f"  {name:8s} {q:4.0%} | {price:+.3f} {f - price:+.3f} ({rho:+.3f}) | {f:+.3f} {g:+.3f}")
+    print(f"one strategy, one rule, one window at a time ({len(said)}): correlation of formula and measure {np.corrcoef(said, real)[0, 1]:.2f}, mean gap {np.mean(np.array(real) - said):+.4f}")
+    print("correlation needed to gain nothing, by yearly Sharpe held (0.2, 0.5, 1, 3), out a quarter / a half of the time")
+    for N, word in ((12, "a month"), (252, "a day")):
+        print(f"  {word}: " + "; ".join(f"{S:g}: {out_needed(S, .25, N):.3f} / {out_needed(S, .5, N):.3f}" for S in (.2, .5, 1, 3)))
 
 
 def certify():
@@ -350,7 +390,8 @@ def fees(cache, fill, total):
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
-    a.add_argument("do", choices=("certify", "panel", "days", "hours", "fees"))
+    a.add_argument("do", choices=("certify", "panel", "days", "hours", "fees", "out"))
+    a.add_argument("--data", type=Path, default=ROOT / "data/osap_202610")
     a.add_argument("--cache", type=Path)
     a.add_argument("--placebo", type=int, default=0, help="a seed; 0 reads the true returns")
     a.add_argument("--fill", choices=("close", "skip", "average"), default="average", help="fees: at the close, at the next close, at the next hour's average")
@@ -358,6 +399,8 @@ if __name__ == "__main__":
     a = a.parse_args()
     if a.do == "certify":
         certify()
+    elif a.do == "out":
+        out_table(a.data)
     elif a.do == "panel":
         panel(a.cache)
     elif a.do == "fees":

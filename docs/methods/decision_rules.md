@@ -23,13 +23,37 @@ risk-free rate divided by its volatility, per year unless said.
 | **12. Execute a small order** | depends on the market; on a liquid perpetual the resting order that fills is the bad one | Jakob Albers, Mihai Cucuringu, Sam Howison, Alexander Shestopaloff, 2025 ([paper](https://arxiv.org/pdf/2502.18625)) | 232,897 minimum orders in a week on Binance's bitcoin perpetual (read) | adaptive | resting orders lose 1.4 to 2.6 bp at the fill against 0.2 to 1.3 bp saved (R700-R702) |
 | **13. In or out of the stock market** | two states with a cost for each change of mind ("jump model"), refitted | Yizhan Shu, Chenyu Yu, John Mulvey, 2024 ([paper](https://arxiv.org/pdf/2402.05272)) | S&P 500, 1990-2023, 0.10% a trade: Sharpe 0.68 against 0.48 held, deepest fall 27% against 55% (read); the authors' own method, chosen on the same years | adaptive | R577 below reads eight simpler rules |
 
-**The sentence to keep:** almost no rule in this table is shown on new data, after costs and after its own publication at once. That is what R576 and R577 measure.
+**The sentence to keep:** almost no rule in this table is shown on new data, after costs and after its own publication at once. That is what R576 and R577 measured.
 
-## R576: the rules above on 201 published strategies, months after publication
-Frozen, not read yet: [protocol](../../experiments/rulebook_v1/PREREG.md).
+## What we measured ourselves (read 2026-12-23): the rule to use today
+R576: 201 published stock strategies, only the months after their papers; the rule picked on the months to 2012, read once in 2013-2025 ([findings](../../experiments/rulebook_v1/FINDINGS.md)). R577: four stock markets
+([findings](../../experiments/market_rule_v1/FINDINGS.md)). Gains in yearly Sharpe, after the rule's own trades.
 
-## R577: eight rules to hold the stock market, against holding it
-Frozen, not read yet: [protocol](../../experiments/market_rule_v1/PREREG.md).
+| Decision | Best rule before 2013 | Its gain after (error) | Word | **Do** |
+|---|---|---:|---|---|
+| Size of one strategy | less when the last 12 months are wild | −0.03 (0.03) | static stays | **keep one size** |
+| Hold or leave, on its past gains | none of 15 | not read | no rule | **stay** |
+| Stop after a bad month | out one month | −0.01 (0.01) | static stays | **no stop on the strategy's own gain** |
+| Retire on its own record | none of 5 | not read | no rule | **retire when the payer goes, not when it loses** |
+| Share the money | mean-variance, shrunk inputs | +0.12 (0.20) | open | **equal risk** by default; not decided |
+| Which backtest to believe | the third with the highest t | +0.08 (0.05) | open | **the higher t** by default; not decided |
+| What is left of a backtest | | 39% of the paper's gain (firms of some size), 42% (all) | measured | **cut a published gain by 60%** before any cost |
+| Hold the stock market | in above the 200-day mean | +0.05 (0.11) | open | **hold; choose the size by the fall you can bear** |
+
+## The formula: what a switch must know
+A rule that is out a share q of the time gains, in yearly Sharpe and before its trades, **√N · ρ · √q − S · (1 − √(1 − q))**. S: yearly Sharpe held; ρ: correlation between being in (1 or 0) and the gain of the same period; N: periods a year.
+Said otherwise, the Sharpe while in must exceed S ÷ √(1 − q).
+- Checked on 5,632 cases of R576 (correlation of formula and measure 0.96; `python scripts/learnability.py out`, printed in [the outputs](adaptive_policy_outputs.txt)). Simple algebra; the nearest named works are William Sharpe, 1975, and Winfried Hallerbach, 2014, on the skill a
+  timer needs (neither read in full).
+- **ρ needed to gain nothing,** for a switch read each day that is out a quarter, then half of the time:
+
+| Yearly Sharpe held | 0.2 | 0.5 | 1 | 3 |
+|---|---:|---:|---:|---:|
+| Out a quarter | 0.003 | 0.008 | 0.017 | 0.051 |
+| Out half | 0.005 | 0.013 | 0.026 | 0.078 |
+
+- **So a dynamic rule is cheap on a weak strategy and dear on a good one.** Before any regime filter, stop or "stand aside" rule is tested here, its q and the S of the book give the ρ it needs; the last month of a published strategy gave 0.08 a month before 2013 and 0.03 since.
+- It is why the carry keeps a static rule and learns only from the payment, which is known in advance.
 
 ## Subjects this lab had never opened, with the names
 The full notes (22 subjects, formulas, sources) are in [scout_names.md](../reviews/room_20261222/scout_names.md); the readings behind the table above in [reader_rules.md](../reviews/room_20261222/reader_rules.md).
@@ -40,7 +64,7 @@ The full notes (22 subjects, formulas, sources) are in [scout_names.md](../revie
 | Split-off exchange offers, holders of under 100 shares served first | no paper found; deals logged by the My Money Blog | swap 99 shares of the parent for about 107 $ of the subsidiary per 100 $ | +7.4% to +18.3% on three deals in 10 to 23 days (read; the blogger chose the deals) | **closed, by access:** in 2024 a holder outside America had to certify an exemption at home; the 2026 offer is not open to retail holders of the European Economic Area (prospectus and offer page read) |
 | Rights issues: shareholders forget or sell cheap | Clifford Holderness, Jeffrey Pontiff, 2016; Massimo Massa, Theo Vermaelen, Moqi Xu, 2013; Elias Rantapuska, Samuli Knüpfer, 2008 | right = (S − K)/(N + 1); buy it below, subscribe | rights 15% too cheap in Finland, 1995-2002 (read); no later measure of the buyer's gain | open to us; needs the price history of French rights |
 | Dividend in new shares at up to 10% off | Isabel Feito-Ruiz, Luc Renneboog, Cara Vansteenkiste, 2020 | take shares when S > K at the end of the window | 3% dividend × 10% off = 0.3% of the position (a guess) | open, small: 5 to 20 € a year |
-| Catastrophe bonds | no paper; index makers | spread − expected loss − fee | 5.5 − 2.3 − 1.3 = 1.9% a year over cash (summary); one hurricane takes 10% or more | the documents are to be read |
+| Catastrophe bonds | no paper; index makers | spread − expected loss − fee | a fund hedged in euros, 2021-2026: +4.2% a year over cash after its fee, that is 1.15 bp a day (error 0.6 on six years); from now about 0.4 (computed from the fund's page and the ECB's rate) | **closed at 2,000 €, by access:** the hedged classes start at 10,000 €; the one listed fund carries the dollar. Opens with more capital (CATB1, [register](../reviews/open_questions.md)) |
 | Insiders who do not trade by the calendar | Lauren Cohen, Christopher Malloy, Lukasz Pomorski, 2012 | follow their buys, skip those who trade the same month each year | 0.82% a month, long and short, in the paper (summary); nothing found after | open to us; the scout expects zero |
 | Big short sellers' public declarations | Charles Jones, Adam Reed, William Waller, 2016; Stephan Jank, Christoph Roling, Esad Smajlbegovic, 2021 | avoid a stock after a declaration | −5.2% over 90 days (summary) | as a filter for a holder only |
 | Even weeks after a Federal Reserve meeting | Anna Cieslak, Adair Morse, Annette Vissing-Jorgensen, 2019 | hold shares in weeks 0, 2, 4, 6 | 2014-2016 +19 bp a day (t 3.0); **2017-2026 −4 bp (t −0.9)** (computed) | dead |
