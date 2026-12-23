@@ -1,0 +1,9 @@
+{
+ "note": "post hoc, not in PREREG: G3 primary logit plus log of the previous day adverse move over ES99",
+ "rows": 136640,
+ "events": 397,
+ "g3_coef": 0.22516043307234002,
+ "g3_t": 5.8672084878998225,
+ "xprev_coef": 0.5415505075037599,
+ "xprev_t": 3.8978859619516846
+}
