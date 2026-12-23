@@ -1,0 +1,31 @@
+{
+ "T1": {
+  "r508_net_2x_mean_bp_day": 6.165134613047996,
+  "r508_nw_se": 0.9142455325927183,
+  "r508_days": 343,
+  "sd_eff_bp_day": 16.932064215444907,
+  "oos_book_days_planned": 696,
+  "mde80_excess_over_cash_bp_day_t2": 1.8237622884587608,
+  "mde80_bp_day_t2_half": 2.579189362882972,
+  "pass_needs_mean_at_least_bp_day": 2.413616475548114,
+  "note": "R508's all-coin variance (thin coins included), seen 2026 data"
+ },
+ "T0": {
+  "validation_thin_coin_days_by_tercile": {
+   "1": 1442,
+   "2": 1597,
+   "3": 1092
+  },
+  "coins_by_tercile": {
+   "1": 32,
+   "2": 48,
+   "3": 40
+  },
+  "se_corr_approx_at_0.9_per_tercile": {
+   "1": 0.013237927271540733,
+   "2": 0.012579117183036772,
+   "3": 0.015212174611483274
+  },
+  "note": "counts only (no rate read); SE of a correlation near 0.9 with an effective n of coin-days/7"
+ }
+}

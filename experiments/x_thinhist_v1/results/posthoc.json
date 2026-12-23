@@ -1,0 +1,47 @@
+{
+ "prereg_sha256": "b993f26f504e5fc8abaca4c68754bbee99d624684ebfb82b65beeace1919d8ff",
+ "script_sha256": "b7232e1e764fb1adf621e7d4654eda6377ebb9d74b3d1110541ad8a506820a23",
+ "coin_days": 4089,
+ "coins": 71,
+ "days_with_a_capped_hour_share": 0.08412814869161164,
+ "pooled_without_capped_days": {
+  "n": 3745,
+  "corr": 0.39693873817622416,
+  "me": 0.04944619322390869,
+  "mae": 3.6092107080246034,
+  "days": 3745
+ },
+ "pooled_within_coin_demeaned": {
+  "n": 4089,
+  "corr": -0.0346161212424251,
+  "me": -3.1452246312687244e-16,
+  "mae": 15.660040897211324
+ },
+ "coin_level_means_corr": {
+  "n": 71,
+  "corr": -0.23417017036809712,
+  "me": -1.949322926715614,
+  "mae": 7.529196468740416
+ },
+ "worst5_coins_abs_error_share": 0.6101687683482833,
+ "worst5": [
+  "NEIRO",
+  "KAITO",
+  "BRETT",
+  "MELANIA",
+  "RSR"
+ ],
+ "worst5_pub_minus_rec_mean_bp_day": {
+  "NEIRO": 116.73362348382133,
+  "KAITO": -138.23578982051848,
+  "BRETT": 65.71895278776059,
+  "MELANIA": -9.887087595449483,
+  "RSR": 44.380363837268504
+ },
+ "pooled_without_worst5": {
+  "n": 3779,
+  "corr": 0.4616748063979576,
+  "me": -0.9995822211545008,
+  "mae": 5.99228491680953
+ }
+}

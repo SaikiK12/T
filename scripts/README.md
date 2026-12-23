@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (317)
+## Run: one lane's frozen measurement (318)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -477,6 +477,7 @@ line is the first line of the script's own docstring.
 - [`run_x_stakealts.py`](run_x_stakealts.py): R872-R874 x_stakealts_v1: hedged staking on higher-yield coins (STAKEALTS).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
 - [`run_x_stepdecay.py`](run_x_stepdecay.py): x_stepdecay_v1 (R923): is CARRY_KHL's 2026 compression a step at Kraken's 2026-06-02 PF_ funding formula change, or a smooth decay? (STEPDECAY, 2026-12-23; H-STEP; methods M1307 break model, M1308 ...
+- [`run_x_thinhist.py`](run_x_thinhist.py): R925 x_thinhist_v1 (THINHIST unit, 2026-12-23): Kraken PF_ funding on thin coin-days rebuilt from charts v1 1h trade, mark and index candles, then the whole CARRY_KHL book (thin coins included) ...
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
 - [`run_x_waitprice.py`](run_x_waitprice.py): WAITPRICE lane x_waitprice_v1 (R885-R889): the price of waiting on redeemable assets, seen data < 2026-10-01.
@@ -582,7 +583,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (267)
+## Tools and everything else (270)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -809,6 +810,7 @@ line is the first line of the script's own docstring.
 - [`stake_watch.py`](stake_watch.py): Stake 1 watch (register T1; docs/archive/reflection_20261126_tail.md): the tail events a daily check cannot catch.
 - [`stress_dhl.py`](stress_dhl.py): Stress for a levered Deribit + Hyperliquid design-gap book (R520's coins): worst 24-hour and 72-hour moves from Deribit's hourly closes, per coin and for an equal-weight basket, and the leverage ...
 - [`tail_evt_run.py`](tail_evt_run.py): M1203 conditional EVT on the Kraken-long / Hyperliquid-short carry legs (docs/reviews/tail_evt_20261222.md).
+- [`thinhist_fetch.py`](thinhist_fetch.py): Fetch Kraken Futures charts v1 1h candles for THINHIST (experiments/x_thinhist_v1, R925): the ``trade`` candles of CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv) for the ...
 - [`thinmm.py`](thinmm.py): Thin-book passive quotes on Kraken Futures hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
@@ -840,6 +842,8 @@ line is the first line of the script's own docstring.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
 - [`x_stepdecay_forward_label.py`](x_stepdecay_forward_label.py): x_stepdecay_v1 (R923) T2 label, added after the freeze at the orchestrator's request (2026-12-23); not frozen.
 - [`x_stepdecay_posthoc.py`](x_stepdecay_posthoc.py): Post hoc labels for x_stepdecay_v1 (R923), not in the frozen PREREG; reads only the lane's committed results.
+- [`x_thinhist_posthoc.py`](x_thinhist_posthoc.py): R925 x_thinhist_v1 post hoc (after T0; not decisive, no carry P&L): where the frozen proxy's T0 failure comes from.
+- [`x_thinhist_read.py`](x_thinhist_read.py): R925 x_thinhist_v1 read (written after the freeze, before the read; PREREG section "Order" steps 3-5).
 - [`x_thinmm_posthoc.py`](x_thinmm_posthoc.py): Post-hoc reads of x_thinmm_v1 (R865), after the frozen read; none of this changes the verdict.
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).
