@@ -137,7 +137,7 @@ line is the first line of the script's own docstring.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
-## Forward: paper lanes and the loops that run them (41)
+## Forward: paper lanes and the loops that run them (42)
 
 - [`archive_recordings.sh`](archive_recordings.sh): Pack the live recordings into the `data-archive` branch and push it (the owner chose this place on 2026-10-29).
 - [`forward_a_orderly_clamp.py`](forward_a_orderly_clamp.py): Forward paper lane a_orderly_clamp_fwd (R620, ORDERLYFWD 2026-12-22): long Orderly / short Extended, clamp gap.
@@ -158,6 +158,7 @@ line is the first line of the script's own docstring.
 - [`forward_mexc_sq.py`](forward_mexc_sq.py): mexc_fwd_sq (R218): the agreement-squared flow book on MEXC prices and funding, one bar late, as set out in experiments/mexc_fwd_sq/PREREG.md.
 - [`forward_montag.py`](forward_montag.py): R270 montag_fwd: the Monitoring Tag short at +24 h, forward on MEXC paper (experiments/montag_fwd/PREREG.md).
 - [`forward_paperacct.py`](forward_paperacct.py): paperacct_fwd (R415): a $10,000 paper account run like a real one, as set out in experiments/paperacct_fwd/PREREG.md.
+- [`forward_passive_hl.py`](forward_passive_hl.py): passive_hl_fwd (R882): R514's passive-entry measure, forward, on the Hyperliquid legs R509 and R512 actually trade.
 - [`forward_passive_kraken.py`](forward_passive_kraken.py): passive_kraken_fwd (R514): R513's passive-entry measure, forward, on the Kraken legs R509 and R512 actually trade.
 - [`forward_seq.py`](forward_seq.py): mexc_seq (R221): the sequential decision for the MEXC flow books A, X2 and B, as set out in experiments/mexc_seq/PREREG.md.
 - [`forward_settlehop.py`](forward_settlehop.py): R355 settlehop_fwd: R354's settlement hop, forward on paper, on the funding rate a trader sees, hedged on Lighter.
@@ -560,7 +561,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (228)
+## Tools and everything else (229)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -691,6 +692,7 @@ line is the first line of the script's own docstring.
 - [`paper_account_view.py`](paper_account_view.py): Offline French view of an explicit simulated-account report; no calculations or orders.
 - [`paper_status.py`](paper_status.py): Read-only paper/account view over registered evidence; no runner is started.
 - [`parallel_paper_arena.py`](parallel_paper_arena.py): Parallel Multi-Lane Live Paper Trading Arena (12 Concurrent Lanes on Real Live Markets).
+- [`passive_hl_power.py`](passive_hl_power.py): passive_hl_fwd (R882) power, computed before the freeze: how many snapshot days the Hyperliquid legs of R509 and R512 give, and which saving the lane's rule can detect.
 - [`pending_power.py`](pending_power.py): Which pending experiments can ever decide anything, and when: power at the read date for every open round.
 - [`pendle_accounting_assets.py`](pendle_accounting_assets.py): The accounting asset of every Pendle market in the census, read on chain (docs/methods/pendle_pt.md, GE2).
 - [`pendle_census.py`](pendle_census.py): Census of every Pendle V2 market created on Ethereum: the frozen universe for rungs a and b of docs/methods/pendle_pt.md (GE2, M508).
