@@ -146,6 +146,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`spot_quote_costs`](spot_quote_costs.py): Source-specific MEXC spot rules and conditional spot/perpetual quote costs.
 - [`stats`](stats.py): Reference statistics.
 - [`stats_v2`](stats_v2.py): Versioned successor of lab/stats.py (frozen: lanes that pinned it keep it).
+- [`stepdecay`](stepdecay.py): Break model for a dated venue rule change (STEPDECAY, R923, M1307) and the step-versus-decay forward rule (M1308).
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.
