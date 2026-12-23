@@ -116,8 +116,9 @@ panier large est passé à 1 point du seuil sur les plus bas des transactions, e
 « Is 2x defensible? »). Le Kelly exact bute sur le plafond de 3x, d'où le demi-Kelly à 1,5x (sizing §2.5). SIZING2
 (R928) le garde sur les 297 jours avec de vrais prix, mais sur l'été 2026 seul (juin à septembre), le même calcul donne
 environ 1,1x ([sizing_v2](../reviews/sizing_v2_20261223.md), T1). *Pas de bascule au jour le jour.* Sur des paires
-isolées, un plafond 2x/1x piloté par la part des liquidations Kraken (G3, t 6,00 pour prédire les jours dangereux) perd 3,96 pb/jour aux coûts doublés, contre −0,29 en 2x fixe et +1,38 en 1x fixe ; les
-bascules coûtent à elles seules 4,18 pb/jour ([x_cascade_v1](../../experiments/x_cascade_v1/FINDINGS.md), « Dynamic 2x/1x book »).
+isolées, un plafond 2x/1x piloté par la part des liquidations Kraken (G3, t 6,00 pour prédire les jours dangereux)
+perd 3,96 pb/jour aux coûts doublés, contre −0,29 en 2x fixe et +1,38 en 1x fixe ; les bascules coûtent à elles seules
+4,18 pb/jour ([x_cascade_v1](../../experiments/x_cascade_v1/FINDINGS.md), « Dynamic 2x/1x book »).
 
 **3.5 La taille d'une jambe.** *Quoi.* Une jambe = capital du carry × levier ÷ 40 (deux comptes, 20 emplacements) :
 4 000 € de carry à 2x donnent 200 € par jambe. *Pourquoi.* C'est la taille que CAPACITY a mesurée, et la taille ne limite
