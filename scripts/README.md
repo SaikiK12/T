@@ -572,7 +572,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (248)
+## Tools and everything else (249)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -805,6 +805,7 @@ line is the first line of the script's own docstring.
 - [`waitprice_fetch.py`](waitprice_fetch.py): Fetch the WAITPRICE inputs (R885-R889) into data/wait_price_20261223; every point at or after 2026-10-01 is dropped in memory before anything is written.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`winddown.py`](winddown.py): x_winddown_v1 (R876): dYdX v4 governance wind-downs, orderbook mid against the oracle into FINAL_SETTLEMENT.
 - [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
 - [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
