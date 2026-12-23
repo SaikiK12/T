@@ -161,6 +161,25 @@ def candles(a):
     return 0
 
 
+def m1(a):
+    """Kraken 1m trade candles for tape-plan rows (symbol, start_s, end_s), one request each (<= 2000 candles)."""
+    plan = list(csv.DictReader(open(a.plan)))
+    out = OUT / "kraken_trade_1m"
+    out.mkdir(parents=True, exist_ok=True)
+    for r in plan:
+        s, e = int(r["start_s"]) // 60 * 60, min(int(r["end_s"]), CUT_S - 60)
+        p = out / f"{r['symbol']}_{r['start_s']}.json"
+        if p.exists():
+            continue
+        body, _ = ki.http_json(f"{KCHART}/{r['symbol']}/1m?from={s}&to={e}")
+        c = [x for x in body.get("candles", []) if x["time"] < CUT_MS]
+        p.write_text(json.dumps({"symbol": r["symbol"], "from": s, "to": e, "candles": c}))
+        ki.log(OUT / "fetch_log.jsonl", {"what": "trade_1m", "symbol": r["symbol"], "from": s, "n": len(c),
+                                         "utc": datetime.now(timezone.utc).isoformat()})
+    print("m1 complete")
+    return 0
+
+
 def tape(a):
     """Executions for each plan row (symbol, start_ms, end_ms), capped pages; end clipped to the cut."""
     t0 = time.time()
@@ -222,11 +241,13 @@ def main(argv=None):
     t.add_argument("--plan", required=True)
     t.add_argument("--budget", type=float, default=840)
     t.add_argument("--max-pages", type=int, default=40)
+    m = sub.add_parser("m1")
+    m.add_argument("--plan", required=True)
     g = sub.add_parser("aggtrades")
     g.add_argument("--plan", required=True)
     g.add_argument("--budget", type=float, default=840)
     a = ap.parse_args(argv)
-    return {"candles": candles, "rules": rules, "tape": tape, "aggtrades": aggtrades}[a.cmd](a)
+    return {"candles": candles, "rules": rules, "tape": tape, "aggtrades": aggtrades, "m1": m1}[a.cmd](a)
 
 
 if __name__ == "__main__":
