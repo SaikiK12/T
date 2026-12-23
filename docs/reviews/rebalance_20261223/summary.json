@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T03:05:53Z",
+ "generated_utc": "2026-12-23T03:09:28Z",
  "coins": [
   "ADA",
   "ATOM",
@@ -38,6 +38,18 @@
  "n_boot": 200,
  "block": 10,
  "seed": 20261223,
+ "second_source_btc": {
+  "btc_days": 1653,
+  "btc_median_abs_bp": 5.99142719499568,
+  "btc_p99_abs_bp": 26.364374046259815
+ },
+ "second_source_hl": {
+  "coins": 20,
+  "up_mean_ratio_hl_over_kmark": 1.0064068886811748,
+  "down_mean_ratio_hl_over_kmark": 1.0115451135789755,
+  "up_corr_median": 0.9996935185404782,
+  "down_corr_median": 0.9990129758060888
+ },
  "hurdle_pte": {
   "2000": 0.6789408522704582,
   "10000": 0.6789408522704582,

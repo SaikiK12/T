@@ -268,6 +268,43 @@ def coin_pairs(marks, mmh, coins):
     return pd.DataFrame(rows)
 
 
+def second_source(marks, coins):
+    """The short leg's excursion is read from Kraken's daily mark. Check it against Hyperliquid's own 1h candles
+    (2026-06..09, data/tail_evt_20261222/hl_1h) aggregated to UTC days, and Kraken's BTC mark close against Binance's
+    BTCUSDT 1h close at 00:00 UTC (2022-06..2026-09)."""
+    rows = []
+    for c in coins:
+        f = TEVT / "hl_1h" / f"{c}.parquet"
+        if not f.exists():
+            continue
+        h = pq.read_table(f, columns=["t", "high", "low", "close"], filters=[("t", "<", CUT_MS)]).to_pandas()
+        assert h.t.max() < CUT_MS
+        h["d"] = h.t // DAY_MS * DAY_MS
+        g = h.sort_values("t").groupby("d").agg(high=("high", "max"), low=("low", "min"), close=("close", "last"))
+        k = marks[c].set_index("t")[["high", "low", "close"]]
+        j = g.join(k, how="inner", lsuffix="_hl", rsuffix="_k").sort_index()
+        if len(j) < 30:
+            continue
+        up_hl = (j.high_hl / j.close_hl.shift(1) - 1).clip(lower=0).dropna()
+        up_k = (j.high_k / j.close_k.shift(1) - 1).clip(lower=0).dropna()
+        dn_hl = (1 - j.low_hl / j.close_hl.shift(1)).clip(lower=0).dropna()
+        dn_k = (1 - j.low_k / j.close_k.shift(1)).clip(lower=0).dropna()
+        rows.append({"coin": c, "days": len(up_hl), "up_mean_hl": up_hl.mean(), "up_mean_kmark": up_k.mean(),
+                     "up_max_hl": up_hl.max(), "up_max_kmark": up_k.max(), "up_corr": up_hl.corr(up_k),
+                     "down_mean_hl": dn_hl.mean(), "down_mean_kmark": dn_k.mean(), "down_max_hl": dn_hl.max(),
+                     "down_max_kmark": dn_k.max(), "down_corr": dn_hl.corr(dn_k)})
+    b = pq.read_table(KLINES / "BTCUSDT.parquet", columns=["t", "open"], filters=[("t", "<", CUT_MS)]).to_pandas()
+    b = b[b.t % DAY_MS == 0].set_index("t").open
+    k = marks["BTC"].set_index("t").close
+    jj = pd.concat([b.rename("binance_open_00utc"), k.rename("kraken_mark_close")], axis=1, join="inner")
+    jj.index = jj.index + 0
+    k_prev = marks["BTC"].assign(t=marks["BTC"].t + DAY_MS).set_index("t").close
+    jj = pd.concat([b.rename("binance_open_00utc"), k_prev.rename("kraken_mark_close_prev_day")], axis=1, join="inner")
+    diff_bp = 1e4 * (jj.kraken_mark_close_prev_day / jj.binance_open_00utc - 1)
+    return pd.DataFrame(rows), {"btc_days": int(len(diff_bp)), "btc_median_abs_bp": float(diff_bp.abs().median()),
+                                "btc_p99_abs_bp": float(diff_bp.abs().quantile(0.99))}
+
+
 def eur_charge(bars, mm_s):
     """Kraken's charge on losses not backed by USD (0.0025%/h up to 100k USD, facts.json) when part of the Kraken
     account is EUR: share 0.7 (EURBASE's B2, 30% USDC buffer) or 1.0 (all EUR), band s 0.6 and no transfers."""
@@ -283,20 +320,30 @@ def eur_charge(bars, mm_s):
     return pd.DataFrame(rows)
 
 
-def table_json(bst, generated):
+RULE = "band_s0.6_r1"                     # the operating rule of the review: one band for every leverage
+
+
+def table_json(bst, ps, generated):
+    """research/allocator/transfer_costs.json: the operating rule's fee cost (bp_day, read by ALLOCATOR2's
+    lab/allocator.py transfer_cost_fn) and the cost-minimising feasible band beside it."""
     rows = []
     for r in bst.itertuples():
-        rows.append({"stake_eur": int(r.stake_eur), "leverage": float(r.L), "bp_day": round(float(r.cost_bp_day), 4),
-                     "bp_day_fee_2x": round(float(r.cost_bp_day_2x), 4), "bp_day_fee_3x": round(float(r.cost_bp_day_3x), 4),
-                     "liq_bp_day_model": round(float(r.liq_bp_day_model), 4), "policy": r.policy,
-                     "transfers_per_year": round(float(r.transfers_yr), 2), "liq_seen": int(r.liq_seen),
-                     "liq_model_per_year": round(float(r.liq_model_yr), 4), "feasible": bool(r.any_feasible),
-                     "source": "docs/reviews/rebalance_20261223/best.csv (scripts/rebalance_run.py)"})
+        rule = ps[(ps.stake_eur == r.stake_eur) & (ps.L == r.L) & (ps.policy == RULE)].iloc[0]
+        rows.append({"stake_eur": int(r.stake_eur), "leverage": float(r.L), "bp_day": round(float(rule.cost_bp_day), 4),
+                     "bp_day_fee_2x": round(float(rule.cost_bp_day_2x), 4),
+                     "bp_day_fee_3x": round(float(rule.cost_bp_day_3x), 4), "policy": RULE,
+                     "transfers_per_year": round(float(rule.transfers_yr), 2), "liq_seen": int(rule.liq_seen),
+                     "liq_model_per_year": round(float(rule.liq_model_yr), 4),
+                     "liq_bp_day_model": round(float(rule.liq_bp_day_model), 4),
+                     "policy_cost_min": r.policy, "bp_day_cost_min": round(float(r.cost_bp_day), 4),
+                     "liq_model_per_year_cost_min": round(float(r.liq_model_yr), 4),
+                     "source": "docs/reviews/rebalance_20261223/per_stake.csv (scripts/rebalance_run.py)"})
     return {"schema": "transfer-costs/1", "generated_utc": generated, "units": "bp/day of the carry book's capital",
-            "note": ("Margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL; bp_day = "
-                     "transfer fees only (1 USD per transfer + gas, the best policy per row under <= 0.05 model "
-                     "liquidations a year and none on the 2022-03..2026-09 basket path); liq_bp_day_model = the "
-                     "policy's expected liquidation loss (block bootstrap), not included in bp_day."),
+            "note": ("Margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL (20-coin "
+                     "basket, daily check, 2022-06..2026-09 marks). bp_day = fees of the review's operating rule "
+                     "(band s 0.6: move to the centre split when either account has used 40% of its distance; "
+                     "1 USD per transfer + gas); policy_cost_min = the cheapest band with no liquidation on the path "
+                     "and <= 0.05 model liquidations a year. Liquidation losses are not in bp_day."),
             "source": "docs/reviews/rebalance_20261223.md", "rows": rows}
 
 
@@ -323,6 +370,8 @@ def main():
     hp.to_csv(OUT / "pairs_hourly.csv", index=False)
     print(f"hourly pairs {time.time() - t0:.0f}s", flush=True)
     eur_charge(bars, mm_s).to_csv(OUT / "eur_charge.csv", index=False)
+    ss, btc = second_source(marks, coins)
+    ss.to_csv(OUT / "second_source.csv", index=False)
     cp = coin_pairs(marks, mmh, coins)
     cp.to_csv(OUT / "coins_daily.csv", index=False)
     generated = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -333,14 +382,19 @@ def main():
                "worst_day_basket_drop_pct": 100 * float(bars[worst, 1]),
                "daily_sd_pct": 100 * float(np.std(bars[:, 0])), "eurusd": EURUSD, "fee_usd": FEE_USD,
                "gas_usd": GAS_USD, "min_usd": MIN_USD, "max_liq_rate": MAX_LIQ_RATE, "n_boot": N_BOOT,
-               "block": BLOCK, "seed": SEED,
+               "block": BLOCK, "seed": SEED, "second_source_btc": btc,
+               "second_source_hl": {"coins": int(len(ss)), "up_mean_ratio_hl_over_kmark":
+                                    float(ss.up_mean_hl.sum() / ss.up_mean_kmark.sum()),
+                                    "down_mean_ratio_hl_over_kmark": float(ss.down_mean_hl.sum() / ss.down_mean_kmark.sum()),
+                                    "up_corr_median": float(ss.up_corr.median()),
+                                    "down_corr_median": float(ss.down_corr.median())},
                "hurdle_pte": {s: hurdle_pte(s) for s in STAKES},
                "carry_net_capacity": {f"{s}_{L:g}": carry_net(s, L) for s in STAKES for L in LEVS},
                "coin_pairs": cp.groupby(["L", "policy"]).agg(liq=("liq", "sum"), coins_liq=("liq", lambda x: int((x > 0).sum())),
                                                              transfers_yr=("transfers_yr", "median")).reset_index()
                .to_dict(orient="records")}
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1, default=float) + "\n")
-    TABLE.write_text(json.dumps(table_json(bst, generated), indent=1) + "\n")
+    TABLE.write_text(json.dumps(table_json(bst, ps, generated), indent=1) + "\n")
     print(bst[["stake_eur", "L", "policy", "transfers_yr", "cost_bp_day", "liq_seen", "liq_model_yr",
                "liq_bp_day_model", "carry_net_capacity", "excess_vs_ladder", "any_feasible"]].to_string(index=False))
     print(f"done {time.time() - t0:.0f}s")

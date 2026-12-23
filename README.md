@@ -62,27 +62,27 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                735  reading guides, rules, method dossiers, reviews and provenance
+docs/                                744  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        114  one provenance record per data folder
-  reviews/                           454  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           463  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4535  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 145  the Python library (`python -m lab`): engines, gates, registry, statistics
+lab/                                 146  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
-research/                            466  received sources, research designs and prototypes
-  allocator/                           5  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
+research/                            467  received sources, research designs and prototypes
+  allocator/                           6  the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)
   datasets/                           15  small tracked datasets
   discovery/                          15  discovery notes
   fixtures/                            6  test fixtures
   intake/                            382  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             741  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             742  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               575  unittest suite, one module per script or lab module
+tests/                               576  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -452,6 +452,7 @@ Read by task, not the whole list.
   - [EUR base: the right hurdle (Livret A, euro money market, CIP-hedged T-bill after the 31.4% flat tax) and currency implementation for the Kraken + Hyperliquid carry (2026-12-23, French summary)](docs/reviews/eur_base_20261223.md)
   - [Capacity of the Kraken-long / Hyperliquid-short carry: measured Kraken taker impact (square-root fit by class), capacity curve 2k-100k EUR, M1240/M1232 (2026-12-23, French summary)](docs/reviews/kraken_capacity_20261223.md)
   - [Dynamic rules against the static carry rule: R630 gate-0 screen of BOCPD, adaptive conformal, discounted Thompson and 60-day selection, NULL0 for all four (2026-12-23, French summary)](docs/reviews/dynscreen_20261223.md)
+  - [Margin transfers between the Kraken and Hyperliquid accounts of the carry: Miller-Orr band against daily, weekly and no transfers with real fees and latency, transfer-cost table for the allocator (2026-12-23, French summary)](docs/reviews/rebalance_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
