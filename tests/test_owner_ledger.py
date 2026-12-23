@@ -28,12 +28,16 @@ class AppendOnly(unittest.TestCase):
             a = self.run_on(d, [row("2026-01-01T10:00:00Z", "Continue"), row("2026-01-02T10:00:00Z", "ligne 1\nligne 2")])
             b = self.run_on(d, [row("2026-01-03T10:00:00Z", "Continue"), row("2026-01-04T10:00:00Z", "kiro", True),
                                 row("2026-01-04T10:01:00Z", "<local-command-stdout>x</local-command-stdout>"),
-                                {**row("2026-01-04T10:02:00Z", "a skill's guide"), "sourceToolUseID": "toolu_1"}])
+                                {**row("2026-01-04T10:02:00Z", "a skill's guide"), "sourceToolUseID": "toolu_1"},
+                                {**row("2026-01-04T10:03:00Z", "You are @critic in the swarm"), "promptSource": "sdk"},
+                                {**row("2026-01-04T10:04:00Z", "from the app"), "promptSource": "sdk", "origin": {"kind": "human"}}])
             self.assertTrue(b.startswith(a.rstrip("\n")))
             self.assertEqual(b.count("> Continue"), 2)
             self.assertIn("> kiro", b)
             self.assertNotIn("local-command", b)
             self.assertNotIn("skill's guide", b)
+            self.assertNotIn("in the swarm", b)
+            self.assertIn("> from the app", b)
             again = self.run_on(d, [row("2026-01-04T10:00:00Z", "kiro", True)])
             self.assertEqual(again, b)
 
