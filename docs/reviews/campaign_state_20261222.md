@@ -248,7 +248,55 @@ All on seen data (every venue row before 2026-10-01); no reserved sample read.
 **Still running (wave 7):** SIZING (CPPI, exact Kelly and the barbell on the real two-direction book), OWNERCHECKS
 (public evidence for every owner check, including how France taxes perps), VAULTLVR (M1233) and ATTENTION (M937).
 
+## 1g. Wave 7, second half (2026-12-23, 04:00–06:10 UTC): sizing, the owner's checks, the manual, allocator v3
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| SIZING (#135) | R871 | CPPI NULL0; collateral pre-positioning NULL0; half Kelly 1.5x | The real book is a two-direction *level* gap: the design part nets +0.14 of +6.43 bp/day. Netting cuts the 99th-percentile adverse day 2.5x. The barbell sleeve is about 4% |
+| ATTENTION (#136) | R863 | NULL0 | Wikipedia attention helped in 2016–2019 and is about 0 since 2021 |
+| VAULTLVR (#134) | R891 | NULL | HLP/LLP returns do not decompose as adverse selection plus liquidations; the deposit rule makes −0.13 / −0.68 bp/day |
+| SEGMENT (#142) | R883 | PARTIAL | The EU-hours gap is +0.65 bp/day (t 2.03) but not EU-specific; promotions and MiCA dates show nothing. The two-direction book's net halves in 6.1 months |
+| OWNERCHECKS (#138) | none | desk check | Use Kraken Pro, not the app (0.25% against 0.02/0.05%). The LEP comes first. 10x is probably not available (UK-routed MTF). PFU 31.4%; 150 VH bis or 150 ter is open; form 3916-bis |
+| ALLOCATOR3 (#141), VENUEHAZ2 (#146) | none | model | The netted tail is the default. Kraken is C1, about 1%/yr. Hyperliquid is C3: perp DEXs and bridges have 1 failure in 28.1 venue-years (Drift 2026-04), 5.3%/yr |
+| MANUEL (#140) | none | guide | [MODE_EMPLOI_CARRY.fr.md](../guides/MODE_EMPLOI_CARRY.fr.md) |
+| HLPASSIVE (#139), HLTOUCH (#145) | R882, R892 | forward | Passive entries on the Hyperliquid legs. R882 is a monitor. R892 is decisive: t ≥ 3.55, MDE80 4.0 bp by day 90 |
+| CIFIX (#132), OPSHEALTH (#143), #144 | none | operations | CI's Python gate is green; lane health runs weekly into `alarms.json`; 0 failing writers; 4 of the other session's reads have no writer |
+
+**Paper allocation now** (`research/allocator/2026-12-23.md`; EUR after the 31.4% flat tax, over the Livret A / LDDS
+ladder; today's owner checks):
+
+| Stake | Carry | Over the ladder | 1-in-20 loss | 1-in-100 loss | P(beat the ladder) |
+|---|---|---|---|---|---|
+| 2k EUR | 41% @2x | +39 EUR/yr | 2.3% | 15.5% | 79% |
+| 10k | 42% @2x | +218 | 2.2% | 15.7% | 81% |
+| 50k | 41% @2x | +1,038 | 2.2% | 15.6% | 80% |
+
+**What it means**
+- The carry is still the only measured edge. It is a level gap between two venues' trader populations, and it
+  halves in about 6 months.
+- At today's level, at about 42% of the stake and 2x, it adds about 2% a year over the Livret A, after tax.
+- Its worst case is a venue failure, Hyperliquid's, not the market.
+- The barbell sleeve that makes the 1-in-100 loss zero holds only 3–4% of the stake, for a few euros a year.
+- Real money stays 100% cash until the owner gives his two answers: the amount he accepts to lose half of at once,
+  and his access to Kraken derivatives.
+
 ## 2. Ranked queue for the next session
+
+**After wave 7 (2026-12-23 06:10 UTC)**, in order:
+1. The owner's two answers (no code).
+2. The dated reads:
+   - R754 on 2027-01-08;
+   - R446/R447 on 2027-02-08;
+   - R509 look 1 around 2027-02-17, which moves the carry's weight;
+   - R620 on 2027-03-23;
+   - R892 by about 2027-03-23 (day 90).
+3. Check that the recorders write. The R882 timing fix and R892's first runs were dispatched by hand on 2026-12-23
+   06:09 UTC.
+4. Low-prior cards: M932 (a Kaminski-Lo stop on carry pairs), M933 (redeemable-wrapper bids), M936 (crypto value),
+   attention as a volatility gauge (R864–R869 free), and the Multichain row and the Drift/Kelp post-mortems
+   (VENUEHAZ2).
+
+The table below is the queue as it stood after wave 3.
 
 | # | Unit | Why | Where to resume |
 |---|---|---|---|
