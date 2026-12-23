@@ -89,7 +89,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (294)
+## Other registered rounds (done, registered or planned) (295)
 
 - **[hd_hedgedemand_v1](hd_hedgedemand_v1/)** R862, DONE NULL, 34 trials. Hedging demand of locked/vesting supply as the payer of Kraken's perp discount (gate 0, seen 2026-01..09): weekly Fama-MacBeth of Kraken funding to longs on upcoming insider unlocks (DefiLlama, % circ, 30/60/90 d) with controls; event study -60..+30 around R179 insider cliffs with coin and day FE, two-way clusters and placebo dates; the 2026 compression; short size before cliffs ([PREREG](hd_hedgedemand_v1/PREREG.md), [FINDINGS](hd_hedgedemand_v1/FINDINGS.md))
 - **[ps_poststress_v1](ps_poststress_v1/)** R861, DONE NULL, 6 trials. Limits to arbitrage after dated stress days (M1181): event study k -10..+60 of cross-venue funding gaps, perp-spot basis, R275-rule carry on lab.xfund_v3 and LLP/HLP around 18 events (EW BTC/ETH 24 h fall >= 10%, 30-day declustering, 2021-01..2026-09), and V_open(N) = R275's book opened only N in {14,30,60} days after a stress day vs always-on and cash; gate 0 on seen data ([PREREG](ps_poststress_v1/PREREG.md), [FINDINGS](ps_poststress_v1/FINDINGS.md))
