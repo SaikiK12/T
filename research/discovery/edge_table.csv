@@ -666,5 +666,5 @@ M1316,segment,dex_perp,cex_perp,keyword:Kraken-minus-Hyperliquid,keyword:Hyperli
 M1317,behaviour,cex_perp,,keyword:Positioning,keyword:Kraken,,TESTED,,R926
 M1321,segment,dex_perp,cex_perp,keyword:Kraken on its 1h mark (t,keyword:Hyperliquid,,TESTED,,R928
 M1322,financing,dex_perp,,keyword:basis,keyword:Hyperliquid,,TESTED,,R928
-M610,none,cex_perp,,fallback,default:core venue,,RUNNING,,R582
-M611,none,cex_perp,,fallback,default:core venue,,RUNNING,,R583
+M610,none,cex_perp,,fallback,default:core venue,,TESTED,,R582
+M611,none,cex_perp,,fallback,default:core venue,,TESTED,,R583
