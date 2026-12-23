@@ -15,7 +15,8 @@
    il faudrait au moins 2), et les autres perdent, y compris la copie des 100 meilleurs avec une heure de retard
    (-2,4 %/an).
 3. Partir du bas pour arriver en haut reste exceptionnel (9 comptes sur 126 675 partis de 1 000 $ ou moins, environ
-   1 sur 14 000), donc rien de ce que font ces traders ne justifie d'y mettre votre argent, qui reste au Livret A.
+   1 sur 14 000), et au total rien de ce que font ces traders ne justifie d'y mettre votre argent, qui reste au
+   Livret A.
 
 **Ce qu'on a fait.**
 - **La source.** GMX est une plateforme de contrats perpétuels sur la blockchain Arbitrum, ouverte aux résidents
@@ -113,8 +114,8 @@
   - la cassure aurait rapporté environ 4 700 € avant impôt, mais l'incertitude est énorme : son vrai rendement
     pourrait se situer n'importe où entre environ -31 % et +125 % par an.
 - **Une seule année de test.** Les gains de la cassure, du carry et de la tendance viennent tous de l'année testée,
-  pendant laquelle le bitcoin est passé de 114 000 à 83 600 $. Il faudrait plusieurs années comme celle-là pour
-  savoir si ces règles gagnent vraiment.
+  pendant laquelle le bitcoin est passé de 114 000 à 83 600 $. Il faudrait plusieurs années de test pour savoir si
+  ces règles gagnent vraiment.
 - **Le piège du copy-trading.** Copier ces mêmes 100 traders pendant l'année qui a servi à les choisir donne
   +19,2 %/an. L'année suivante, la même copie donne -2,4 %/an. Une page qui affiche le passé des « top traders »
   montre justement l'année qui les a fait choisir.
@@ -130,8 +131,8 @@
   0,117 %, 16,5 fois plus. 94 % des petits comptes avaient disparu entre-temps.
 - **La génération suivante.** Sur 11 130 nouveaux petits comptes apparus entre octobre 2024 et juin 2025, aucun
   n'est entré dans le top 1 % de l'année suivante.
-- **Le profil des 9 gagnants.** Ils avaient démarré un peu plus gros que les autres petits comptes (100 $ contre
-  5,60 $ en médiane), avec plus de volume (997 $ contre 28 $) et plus de levier (5 contre 2). C'est une description
+- **Le profil des 9 gagnants.** Ils avaient démarré plus gros que les autres petits comptes (100 $ contre 5,60 $ en
+  médiane), avec plus de volume (997 $ contre 28 $) et plus de levier (5 contre 2). C'est une description
   de 9 comptes, pas une recette.
 - **Ce que ce test ne dit pas.** Il ne permet pas de savoir si les comptes qui leur ressemblaient au départ ont mieux
   réussi que les autres : avec 9 gagnants seulement, il n'y a pas assez de données pour trancher.
