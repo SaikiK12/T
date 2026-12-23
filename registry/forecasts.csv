@@ -512,3 +512,6 @@ F439,resolve,R895-T2,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,1,"INDEX
 F478,forecast,R876-T1sign,2026-12-23,R876 x_winddown_v1 T1 (M1224): the cross-market mean wind-down-window gap (mid minus oracle) is negative,0.55,experiments/x_winddown_v1/PREREG.md,,"written after power, before any gap statistic"
 F479,forecast,R876-T2pass,2026-12-23,R876 x_winddown_v1 T2 (M1225): the frozen capture rule is PASS at 2x costs,0.15,experiments/x_winddown_v1/PREREG.md,,"written after power, before any gap statistic"
 F480,forecast,R876-T3abs,2026-12-23,R876 x_winddown_v1 T3 (M1226): mean |funding| in the wind-down window exceeds the normal window (t >= 1.96),0.40,experiments/x_winddown_v1/PREREG.md,,"written after power, before any gap statistic"
+F481,resolve,R876-T1sign,2026-12-23,,,experiments/x_winddown_v1/FINDINGS.md,0,WINDDOWN resolve of F478: mean W gap positive (+20.0M bp t 1.11; median +23.9 bp; 27.4% of markets negative)
+F482,resolve,R876-T2pass,2026-12-23,,,experiments/x_winddown_v1/FINDINGS.md,0,"WINDDOWN resolve of F479: T2 INCONCLUSIVE (7 day clusters at 2x < 10), not PASS"
+F483,resolve,R876-T3abs,2026-12-23,,,experiments/x_winddown_v1/FINDINGS.md,0,WINDDOWN resolve of F480: |funding| W minus N -0.03 bp/h (t -1.35)

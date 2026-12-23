@@ -154,6 +154,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`venues`](venues.py): One symbol map from each Binance USD-M perp to the same coin on every other venue and data source the lab holds.
 - [`volatility_validation`](volatility_validation.py): Finite causal RV forecast controls; risk skill, not direction or net alpha.
 - [`websearch`](websearch.py): Append-only web search ledger (registry/web_searches.csv): validate, append, and look up prior searches.
+- [`winddown`](winddown.py): dYdX v4 governance wind-downs (x_winddown_v1, R876): pure functions for the gap, the capture trade and clustering.
 - [`xfund`](xfund.py): Cross-venue funding carry books (R275's rule) one day at a time, for forward paper.
 - [`xfund_v1_guard`](xfund_v1_guard.py): Dead-leg and reused-ticker guard for lab.xfund (v1) books.
 - [`xfund_v2`](xfund_v2.py): Venue-neutral carry books (M468): R275's rule with the three accounting fixes of the 2026-11-04 audit.
