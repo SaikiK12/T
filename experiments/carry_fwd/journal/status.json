@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-22T23:00:00+00:00",
+ "last_scored_hour": "2026-12-23T00:00:00+00:00",
  "days_ticketed": 83,
  "BIN": {
   "coverage": {
@@ -7,11 +7,11 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.7546616849052414,
+  "market_mean_apr_now": -0.6969885208292067,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.35849934678481077,
+    "apr": 0.35941428106525564,
     "spot": false
    },
    {
@@ -21,7 +21,7 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.188959281786083,
+    "apr": 0.1704318816397669,
     "spot": false
    },
    {
@@ -74,32 +74,32 @@
   "held_now": [
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.18979999852490437
+    "apr": 0.17106333082665515
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3584299960796974
+    "apr": 0.35903832873373176
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.24199500136698288
+    "apr": 0.24211666807483806
    }
   ],
-  "market_mean_apr_now": -1.7075640073452611,
+  "market_mean_apr_now": -1.586079839349376,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3584299960796974,
+    "apr": 0.35903832873373176,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.24199500136698288,
+    "apr": 0.24211666807483806,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.18979999852490437,
+    "apr": 0.17106333082665515,
     "spot": true
    },
    {
