@@ -138,3 +138,11 @@ forward deliverables inside the unit's time. It is the only test that can break 
 - **For the edge's life:** the `only_k` |D| gap halves in about 7.8 months, and those coins' share of the book's net
   fell from 68% (Q1) to 32% (Q3). This agrees with SEGMENT's 6.1-month half-life of the carry's net (R883): the
   isolated thin coins that paid most are converging first.
+
+## Checks run (on f91e04475)
+- `tests.test_x_shortsel` 6 KATs OK (also `tests.test_x_shortcon`, `tests.test_doc_indexes`).
+- Guards clean: `frozen_inputs_check`, `append_only_check`, `precommit_guard`, `catalog --check`, `carte --check`;
+  `edge_table.py --check` matches after the rebuild.
+- `lab integrity`: 1 error, the baseline SIDECAR_INVALID of `experiments/parting_v1` (another session's).
+- Fast suite: 5,316 run, 1 failure (`tests.test_rule_check` 151 != 149, stale count present at BASE) and 2 errors
+  (no `openssl`: `test_m090_capture`, `test_record_m090_content`), the known baseline.
