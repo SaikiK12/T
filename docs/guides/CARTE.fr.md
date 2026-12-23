@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 99 | 9 | 7 | 15 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 100 | 9 | 7 | 15 | 34 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 30 | 1 | 3 | 13 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **395** | **16** | **50** | **145** | **74** | **110** |
+| **Total** | **396** | **16** | **50** | **145** | **75** | **110** |
 
 <a id="carry"></a>
 
@@ -145,6 +145,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R885 | [`x_waitprice_v1`](../../experiments/x_waitprice_v1) | Gate-0 (seen data < 2026-10-01) price of waiting on redeemable assets (M1241, M1243, M1213); PREREG labels R8… | nul |
 | R872 | [`x_stakealts_v1`](../../experiments/x_stakealts_v1) | Gate-0 (seen data < 2026-10-01) hedged staking beyond ETH/SOL, three tests in one lane: T1 S-A Kraken-staked… | partiel |
 | R895 | [`x_shortcon_v1`](../../experiments/x_shortcon_v1) | Short-constraint test of Kraken's funding discount (H-SHORT, M1214; seen data < 2026-10-01): 107 CARRY_KHL co… | nul |
+| R878 | [`x_euperps_v1`](../../experiments/x_euperps_v1) | EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised): Bitstamp, One Trading and Coin… | en cours |
 
 <a id="carry-tradfi"></a>
 
