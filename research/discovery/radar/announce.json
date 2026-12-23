@@ -1,0 +1,2832 @@
+{
+ "run_utc": "2026-12-23T00:11:01Z",
+ "baseline": true,
+ "since": "2026-10-24T00:11:01Z",
+ "status": {
+  "kraken": {
+   "feeds_ok": 3,
+   "feeds": 3,
+   "pages_ok": 7,
+   "pages": 7,
+   "errors": [],
+   "status": "OK"
+  },
+  "hyperliquid": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 5,
+   "pages": 5,
+   "errors": [],
+   "status": "OK"
+  },
+  "binance": {
+   "feeds_ok": 5,
+   "feeds": 5,
+   "pages_ok": 0,
+   "pages": 0,
+   "errors": [],
+   "status": "OK"
+  },
+  "okx": {
+   "feeds_ok": 1,
+   "feeds": 1,
+   "pages_ok": 1,
+   "pages": 1,
+   "errors": [],
+   "status": "OK"
+  },
+  "bybit": {
+   "feeds_ok": 0,
+   "feeds": 1,
+   "pages_ok": 0,
+   "pages": 0,
+   "errors": [
+    "bybit api.bybit.com: HttpFail: HTTP 403: { error:The Amazon CloudFront distribution is configured to block access from y"
+   ],
+   "status": "BLOCK"
+  },
+  "bitget": {
+   "feeds_ok": 2,
+   "feeds": 2,
+   "pages_ok": 1,
+   "pages": 1,
+   "errors": [],
+   "status": "OK"
+  },
+  "kucoin": {
+   "feeds_ok": 1,
+   "feeds": 1,
+   "pages_ok": 0,
+   "pages": 0,
+   "errors": [],
+   "status": "OK"
+  },
+  "gate": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 0,
+   "pages": 2,
+   "errors": [
+    "page www.gate.com: HttpFail: HTTP 403: Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#",
+    "page www.gate.com: HttpFail: HTTP 403: Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#"
+   ],
+   "status": "BLOCK"
+  },
+  "mexc": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 2,
+   "pages": 2,
+   "errors": [],
+   "status": "OK"
+  },
+  "lighter": {
+   "feeds_ok": 1,
+   "feeds": 1,
+   "pages_ok": 5,
+   "pages": 5,
+   "errors": [],
+   "status": "OK"
+  },
+  "extended": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 4,
+   "pages": 4,
+   "errors": [],
+   "status": "OK"
+  },
+  "pacifica": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 5,
+   "pages": 5,
+   "errors": [],
+   "status": "OK"
+  },
+  "orderly": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 2,
+   "pages": 2,
+   "errors": [],
+   "status": "OK"
+  },
+  "paradex": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 2,
+   "pages": 2,
+   "errors": [],
+   "status": "OK"
+  },
+  "aevo": {
+   "feeds_ok": 0,
+   "feeds": 0,
+   "pages_ok": 4,
+   "pages": 4,
+   "errors": [],
+   "status": "OK"
+  },
+  "dydx": {
+   "feeds_ok": 1,
+   "feeds": 1,
+   "pages_ok": 2,
+   "pages": 2,
+   "errors": [],
+   "status": "OK"
+  }
+ },
+ "items": [
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "5ef55cf8358e4a48b2512a156e89c8e5",
+   "title": "Binance Futures Will Launch USD\u24c8-Margined PREDICTUSDT Perpetual Contract Pre-Market Trading (2026-10-25)",
+   "url": "https://www.binance.com/en/support/announcement/detail/5ef55cf8358e4a48b2512a156e89c8e5",
+   "published": "2026-10-25T07:05:15Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-10-25T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "PREDICTUSDT"
+   ],
+   "coins": [
+    "PREDICT"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "02d204fc963f4f8687599fc22a13d538",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-10-26)",
+   "url": "https://www.binance.com/en/support/announcement/detail/02d204fc963f4f8687599fc22a13d538",
+   "published": "2026-10-26T06:15:01Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-10-26T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "dydx",
+   "source": "gov",
+   "id": "399",
+   "title": "dYdX proposal 399: Wind down APE-USD, ATH-USD, BLUR-USD, CHZ-USD, DYM-USD, ENA-USD, ENA-USD, LIT-USD, ONDO-USD, ORDI-USD, TRUMP-USD, WIF-USD, WLFI-USD, WTI-USD, XAG-USD, ZEN-USD and ZORA-USD markets",
+   "url": "https://www.mintscan.io/dydx/proposals/399",
+   "published": "2026-10-26T12:40:10Z",
+   "body": "Wind down APE-USD, ATH-USD, BLUR-USD, CHZ-USD, DYM-USD, ENA-USD, ENA-USD, LIT-USD, ONDO-USD, ORDI-USD, TRUMP-USD, WIF-USD, WLFI-USD, WTI-USD, XAG-USD, ZEN-USD and ZORA-USD markets Messages: MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMar",
+   "tags": "PROPOSAL_STATUS_PASSED",
+   "effective": "2026-10-29T12:40Z",
+   "categories": [
+    "listing"
+   ],
+   "notice_days": 3.0,
+   "contracts": [
+    "APE-USD",
+    "ATH-USD",
+    "BLUR-USD",
+    "CHZ-USD",
+    "DYM-USD",
+    "ENA-USD",
+    "LIT-USD",
+    "ONDO-USD",
+    "ORDI-USD",
+    "TRUMP-USD",
+    "WIF-USD",
+    "WLFI-USD",
+    "WTI-USD",
+    "XAG-USD",
+    "ZEN-USD",
+    "ZORA-USD"
+   ],
+   "coins": [
+    "APE",
+    "ATH",
+    "BLUR",
+    "CHZ",
+    "DYM",
+    "ENA",
+    "LIT",
+    "ONDO",
+    "ORDI",
+    "TRUMP",
+    "WIF",
+    "WLFI",
+    "WTI",
+    "XAG",
+    "ZEN",
+    "ZORA"
+   ]
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "496290164607beea",
+   "title": "New Perp Listing",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-10-26T14:39:58Z",
+   "body": "$XTEN trading at up to 5x leverage",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "5b6849270abd4e41a98d94abbf7b28f0",
+   "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-10-30)",
+   "url": "https://www.binance.com/en/support/announcement/detail/5b6849270abd4e41a98d94abbf7b28f0",
+   "published": "2026-10-27T09:00:07Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-10-30T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "3693d7539690aac6",
+   "title": "Market Delisting",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-10-27T12:57:02Z",
+   "body": "The $PROVE and $EDGE markets are now reduce-only and will be delisted on October 28 at 13:00 UTC.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "3f180bddad424ea5b7a00148433721dc",
+   "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-10-28",
+   "url": "https://www.binance.com/en/support/announcement/detail/3f180bddad424ea5b7a00148433721dc",
+   "published": "2026-10-28T03:30:13Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-10-28T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "4f406308840549ffb8fdaac9873c25a8",
+   "title": "Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-11-05)",
+   "url": "https://www.binance.com/en/support/announcement/detail/4f406308840549ffb8fdaac9873c25a8",
+   "published": "2026-10-28T06:00:10Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "fees"
+   ],
+   "effective": "2026-11-05T00:00Z",
+   "notice_days": 7.7,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "784c65be33d44de0b2099cadf8742846",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-10-29)",
+   "url": "https://www.binance.com/en/support/announcement/detail/784c65be33d44de0b2099cadf8742846",
+   "published": "2026-10-29T08:45:10Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-10-29T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "09a06ef04ab76a3b",
+   "title": "New RWA Perp Listing",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-11-02T14:16:31Z",
+   "body": "$TUR30 perp trading is now live at up to 3x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "e3424d3a781841eb8b507bc694c0ca3a",
+   "title": "Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-11-04)",
+   "url": "https://www.binance.com/en/support/announcement/detail/e3424d3a781841eb8b507bc694c0ca3a",
+   "published": "2026-11-04T06:00:00Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "fees"
+   ],
+   "effective": "2026-11-04T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "f317f2599241d559",
+   "title": "New RWA Perp Listings",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-11-04T18:19:04Z",
+   "body": "$KORU, $KIOXIA, $AAOI, and $IREN perp trading is now live at up to 10x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "6f1577ea7d824586a93cb721344c98e2",
+   "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-11-13)",
+   "url": "https://www.binance.com/en/support/announcement/detail/6f1577ea7d824586a93cb721344c98e2",
+   "published": "2026-11-10T09:00:01Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-13T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "2d89a5966b174a2689ab2c2a15db1757",
+   "title": "Binance Futures Will Launch USD\u24c8-Margined HYPEUSDC and TRXUSDC Perpetual Contracts (2026-11-16)",
+   "url": "https://www.binance.com/en/support/announcement/detail/2d89a5966b174a2689ab2c2a15db1757",
+   "published": "2026-11-11T05:00:31Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-16T00:00Z",
+   "notice_days": 4.8,
+   "contracts": [
+    "HYPEUSDC",
+    "TRXUSDC"
+   ],
+   "coins": [
+    "HYPE",
+    "TRX"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "e7a88ff576b541608d0845f3b666ec66",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-11-12)",
+   "url": "https://www.binance.com/en/support/announcement/detail/e7a88ff576b541608d0845f3b666ec66",
+   "published": "2026-11-11T09:45:18Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-12T00:00Z",
+   "notice_days": 0.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "80c1ee6650507abe",
+   "title": "New Perp Listings",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-11-12T19:32:25Z",
+   "body": "$BE, $AVGO, and $GME perp trading is now live at up to 10x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "e559d54271c748e080ba4180d453ea1b",
+   "title": "Binance Will Add 7 bStocks Tokenized Securities as Collateral Asset - 2026-11-18",
+   "url": "https://www.binance.com/en/support/announcement/detail/e559d54271c748e080ba4180d453ea1b",
+   "published": "2026-11-18T03:45:27Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-18T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "e881bca4de484755b172ec53141bd422",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-11-18)",
+   "url": "https://www.binance.com/en/support/announcement/detail/e881bca4de484755b172ec53141bd422",
+   "published": "2026-11-18T06:15:24Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-18T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "5e470b2979a4991b",
+   "title": "New Perp Listing",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-11-19T13:21:55Z",
+   "body": "$VARIATIONAL (pre-market) perp trading is now live at up to 5x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "c4a6afb79b32434a88e826b9632242c0",
+   "title": "Binance Will Add Anthropic (ANTB) bStocks Tokenized Securities as Collateral Asset - 2026-11-19",
+   "url": "https://www.binance.com/en/support/announcement/detail/c4a6afb79b32434a88e826b9632242c0",
+   "published": "2026-11-19T17:10:04Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-19T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "5947f1c3a2904daab60fa896fe0fafea",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-11-20)",
+   "url": "https://www.binance.com/en/support/announcement/detail/5947f1c3a2904daab60fa896fe0fafea",
+   "published": "2026-11-20T06:15:30Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-20T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "78b6f0bed8de4ce7be1583ce1c27b7cf",
+   "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-11-27)",
+   "url": "https://www.binance.com/en/support/announcement/detail/78b6f0bed8de4ce7be1583ce1c27b7cf",
+   "published": "2026-11-24T10:00:04Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-27T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "6c580eb861774e5aaf99d1736c8f582e",
+   "title": "Introducing Lowered Binance U.S. Stock Trading Fees With VIP Tiers - 2026-11-25",
+   "url": "https://www.binance.com/en/support/announcement/detail/6c580eb861774e5aaf99d1736c8f582e",
+   "published": "2026-11-25T02:00:28Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "fees"
+   ],
+   "effective": "2026-11-25T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "bbad3eb0d13f4a90954a38797b9077de",
+   "title": "Binance Will Add 5 bStocks Tokenized Securities as Collateral Asset - 2026-11-25",
+   "url": "https://www.binance.com/en/support/announcement/detail/bbad3eb0d13f4a90954a38797b9077de",
+   "published": "2026-11-25T03:30:04Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-25T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "360576",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-11-25)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-11-25?lang=en_US",
+   "published": "2026-11-25T10:42:00Z",
+   "body": "",
+   "tags": "latest-announcements,new-listings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-25T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "99689dfd1da6f39f",
+   "title": "OURA Market Delisting",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-11-25T18:52:58Z",
+   "body": "The $OURA pre-IPO perp market will be delisted on November 30 at 13:00 UTC. Please manage your positions accordingly.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "81280e617df24bf7a35ac5f109b1065a",
+   "title": "Binance Futures Will Launch Multiple USD\u24c8-Margined TradFi Perpetual Contracts (2026-11-27)",
+   "url": "https://www.binance.com/en/support/announcement/detail/81280e617df24bf7a35ac5f109b1065a",
+   "published": "2026-11-26T06:15:09Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-11-27T00:00Z",
+   "notice_days": 0.7,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "361588",
+   "title": "KuCoin Futures Will Adjust the Maximum Leverage and Risk Limit of Multiple Perpetual Contracts (2026-11-30)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-adjust-the-maximum-leverage-and-risk-limit-of-multiple-perpetual-contracts-2026-11-30?lang=en_US",
+   "published": "2026-11-27T09:28:00Z",
+   "body": "",
+   "tags": "latest-announcements,futures-announcements",
+   "body_error": "HttpFail: HTTP 404: Error Cannot GET /404 (function(){function c(){var b=a.contentDocument||(a.conte",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-30T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "af27d587264a480d85166b57f3460868",
+   "title": "Binance Will Add TTWOB bStocks Tokenized Securities as Collateral Asset - 2026-11-30",
+   "url": "https://www.binance.com/en/support/announcement/detail/af27d587264a480d85166b57f3460868",
+   "published": "2026-11-30T03:30:18Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction. No public offer is made outside of the ADGM. Tokenized Securities are available only to eligible users in permitted jurisdictions on a secondary market basis only. Find more about bStocks from this announcement . Fellow Binancians, Binance C",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-11-30T12:00Z",
+   "notice_days": 0.4,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "6656520f1f3444b1a29716254ea2c41d",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-01",
+   "url": "https://www.binance.com/en/support/announcement/detail/6656520f1f3444b1a29716254ea2c41d",
+   "published": "2026-12-01T02:30:09Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction. No public offer is made outside of the ADGM. Tokenized Securities are available only to eligible users in permitted jurisdictions on a secondary market basis only. Find more about bStocks from this announcement . Fellow Binancians, Binance C",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-01T05:00Z",
+   "notice_days": 0.1,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "3db378a829204bf492a7461998d58f5f",
+   "title": "Update on the Margin Tiers of USD\u24c8-M Perpetual Contracts (2026-12-04)",
+   "url": "https://www.binance.com/en/support/announcement/detail/3db378a829204bf492a7461998d58f5f",
+   "published": "2026-12-01T07:00:13Z",
+   "body": " This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures will update the leverage and margin tiers of the following USD\u24c8-M Perpetual Contracts as per the tables below. The update will be completed within approximately one hour. Please note: Existing positions opened before the update will be affected ; Futures running grid might expire due to updates on the leverage and margin tiers, users are advised to adjus",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-04T00:00Z",
+   "notice_days": 2.7,
+   "contracts": [
+    "DOSUSDT",
+    "KAVAUSDT",
+    "STOUSDT",
+    "XPLUSDT"
+   ],
+   "coins": [
+    "DOS",
+    "KAVA",
+    "STO",
+    "XPL"
+   ]
+  },
+  {
+   "venue": "dydx",
+   "source": "gov",
+   "id": "402",
+   "title": "dYdX proposal 402: Wind down 1INCH-USD, COMP-USD, EIGEN-USD, JTO-USD, MON-USD, OP-USD, PENDLE-USD, PENGU-USD, RUNE-USD and STRK-USD markets",
+   "url": "https://www.mintscan.io/dydx/proposals/402",
+   "published": "2026-12-01T08:01:32Z",
+   "body": "Wind down 1INCH-USD, COMP-USD, EIGEN-USD, JTO-USD, MON-USD, OP-USD, PENDLE-USD, PENGU-USD, RUNE-USD and STRK-USD markets Messages: MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets. Status PROPOSAL_ST",
+   "tags": "PROPOSAL_STATUS_PASSED",
+   "effective": "2026-12-04T08:01Z",
+   "categories": [
+    "listing"
+   ],
+   "notice_days": 3.0,
+   "contracts": [
+    "1INCH-USD",
+    "COMP-USD",
+    "EIGEN-USD",
+    "JTO-USD",
+    "MON-USD",
+    "OP-USD",
+    "PENDLE-USD",
+    "PENGU-USD",
+    "RUNE-USD",
+    "STRK-USD"
+   ],
+   "coins": [
+    "1INCH",
+    "COMP",
+    "EIGEN",
+    "JTO",
+    "MON",
+    "OP",
+    "PENDLE",
+    "PENGU",
+    "RUNE",
+    "STRK"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "8942ca923eba46439382bc389f9d3667",
+   "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-04)",
+   "url": "https://www.binance.com/en/support/announcement/detail/8942ca923eba46439382bc389f9d3667",
+   "published": "2026-12-01T09:00:10Z",
+   "body": " This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance will update the Cross Margin Borrow and Transfer-out collateral ratio , Portfolio Margin collateral ratio , and Tiered Collateral Ratio for Portfolio Margin Pro for the following assets from 2026-12-04 06:00 (UTC). The update will be completed within approximately 30 minutes . Assets (Portfolio Margin/Cross Margin) Collateral Ratio (Before) Collateral Ratio (Aft",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-04T06:00Z",
+   "notice_days": 2.9,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "bdd7d1dc164844eeabcda225b709a9d1",
+   "title": "Important Updates on Funding Rate Calculation of TradFi Perpetual Contracts During Off-Hours Trading Period (2026-12-03)",
+   "url": "https://www.binance.com/en/support/announcement/detail/bdd7d1dc164844eeabcda225b709a9d1",
+   "published": "2026-12-01T13:31:13Z",
+   "body": " This is a Notice for the purposes of the Clearing Rules. Capitalised terms used in this Notice have the meanings given to them in the Clearing Rules (including the Clearing Procedures), which prevail in the event of any inconsistency with this Notice. Products and services referred to here may not be available in your region. Fellow Binancians, Binance constantly reviews its product and service offerings to ensure the best user experience for all users. Effective from 2026-12-03 03:30 (UTC), Bi",
+   "tags": "Latest Binance News",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-03T03:30Z",
+   "notice_days": 1.6,
+   "contracts": [],
+   "coins": [],
+   "funding_math": {
+    "function": "binance_rate",
+    "parameter": "premium input, impact notional",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "7e2c085fd2e1881e",
+   "title": "New Perp Listings",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-12-01T16:08:01Z",
+   "body": "$INJ perp trading is now live at 5x leverage and $SOXS at 20x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "363082",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-12-02)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-02?lang=en_US",
+   "published": "2026-12-02T06:14:00Z",
+   "body": "",
+   "tags": "latest-announcements,new-listings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-02T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "3a0a137ca77d4871a5be98734ae76653",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-12-03)",
+   "url": "https://www.binance.com/en/support/announcement/detail/3a0a137ca77d4871a5be98734ae76653",
+   "published": "2026-12-02T09:30:15Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-03T00:00Z",
+   "notice_days": 0.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "363679",
+   "title": "KuCoin Futures Will Delist And Relist the SNXXUSDT Stock Index Perpetual Contract (2026-12-07)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-and-relist-the-snxxusdt-stock-index-perpetual-contract-2026-12-07?lang=en_US",
+   "published": "2026-12-03T10:28:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-07T00:00Z",
+   "notice_days": 3.6,
+   "contracts": [
+    "SNXXUSDT"
+   ],
+   "coins": [
+    "SNXX"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "13229760a8d2412eb063f6005c3229f8",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-12-08)",
+   "url": "https://www.binance.com/en/support/announcement/detail/13229760a8d2412eb063f6005c3229f8",
+   "published": "2026-12-07T09:45:04Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-08T00:00Z",
+   "notice_days": 0.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "4ac62a4fbc444662a667fc6912feb82d",
+   "title": "Binance Margin And Loans Will Delist GLMR, PORTO on 2026-12-11",
+   "url": "https://www.binance.com/en/support/announcement/detail/4ac62a4fbc444662a667fc6912feb82d",
+   "published": "2026-12-07T11:00:04Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-11T00:00Z",
+   "notice_days": 3.5,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "9535a98c0401d0f2",
+   "title": "New Perp Listings",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-12-07T23:09:39Z",
+   "body": "$ALGO perp trading is now live at 5x leverage, $TQQQ, $NFLX, and $PURRDAT at 10x leverage, and $NIGHT at 3x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "title": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
+   "url": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "published": "2026-12-08T03:00:11Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-22T00:00Z",
+   "notice_days": 13.9,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "94d1122c75c741aca623fb9aebf68c72",
+   "title": "Binance Margin and Loans Delisting of GLMR and PORTO Postponed to 2026-12-14",
+   "url": "https://www.binance.com/en/support/announcement/detail/94d1122c75c741aca623fb9aebf68c72",
+   "published": "2026-12-08T08:00:01Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-14T00:00Z",
+   "notice_days": 5.7,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "f06c83e4cb8c49b49920120335584004",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+   "url": "https://www.binance.com/en/support/announcement/detail/f06c83e4cb8c49b49920120335584004",
+   "published": "2026-12-08T09:30:05Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction. No public offer is made outside of the ADGM. Tokenized Securities are available only to eligible users in permitted jurisdictions on a secondary market basis only. Find more about bStocks from this announcement . Fellow Binancians, Binance C",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-09T12:00Z",
+   "notice_days": 1.1,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "365709",
+   "title": "KuCoin Futures Will Delist the HEIUSDT and MOVRUSDT Perpetual Contracts and Related Services (2026-12-14)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-the-heiusdt-and-movrusdt-perpetual-contracts-and-related-services-2026-12-14?lang=en_US",
+   "published": "2026-12-09T12:34:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-14T00:00Z",
+   "notice_days": 4.5,
+   "contracts": [
+    "HEIUSDT",
+    "MOVRUSDT"
+   ],
+   "coins": [
+    "HEI",
+    "MOVR"
+   ]
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "365872",
+   "title": "KuCoin Futures Will Delist And Relist the CYPHUSDT Stock Index Perpetual Contract (2026-12-10)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-and-relist-the-cyphusdt-stock-index-perpetual-contract-2026-12-10?lang=en_US",
+   "published": "2026-12-10T02:30:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-10T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "CYPHUSDT"
+   ],
+   "coins": [
+    "CYPH"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902881",
+   "title": "[Important] Bitget to delist MOVRUSDT futures and related services",
+   "url": "https://www.bitget.com/en/support/articles/12560603902881",
+   "published": "2026-12-10T09:48:07Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "MOVRUSDT"
+   ],
+   "coins": [
+    "MOVR"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902917",
+   "title": "Announcement on adjustment of leverage, position tiers and maintenance margin rate for HYPEUSDT  perpetual futures trading pair",
+   "url": "https://www.bitget.com/en/support/articles/12560603902917",
+   "published": "2026-12-11T04:25:46Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "HYPEUSDT"
+   ],
+   "coins": [
+    "HYPE"
+   ]
+  },
+  {
+   "venue": "dydx",
+   "source": "gov",
+   "id": "405",
+   "title": "dYdX proposal 405: Pause permissionless market listings, rate-limit leverage updates and harden oracle sources for five markets",
+   "url": "https://www.mintscan.io/dydx/proposals/405",
+   "published": "2026-12-11T06:47:11Z",
+   "body": "This proposal makes three parameter changes.\n\n1. Sets the markets hard cap in x/listing to 0.\n2. Adds a rate limit for leverage updates in the x/clob block rate limit configuration: at most 20 MsgUpdateLeverage messages per account in any 100 blocks.\n3. Hardens the oracle configuration of five markets. Messages: MsgSetMarketsHardCap MsgUpdateBlockRateLimitConfiguration MsgUpdateMarkets. Status PROPOSAL_STATUS_PASSED.",
+   "tags": "PROPOSAL_STATUS_PASSED",
+   "effective": "2026-12-14T06:47Z",
+   "categories": [
+    "listing"
+   ],
+   "notice_days": 3.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "3e410365968b47348e988ea97ccfc9f4",
+   "title": "Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures",
+   "url": "https://www.binance.com/en/support/announcement/detail/3e410365968b47348e988ea97ccfc9f4",
+   "published": "2026-12-11T09:45:05Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902960",
+   "title": "Bitget to adjust funding rate interval for BARDUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603902960",
+   "published": "2026-12-11T12:11:35Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "BARDUSDT"
+   ],
+   "coins": [
+    "BARD"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "lighter",
+   "source": "lighter",
+   "id": "b0eef76d1a78045b",
+   "title": "New Perp Listing",
+   "url": "https://app.lighter.xyz",
+   "published": "2026-12-11T19:28:17Z",
+   "body": "$PFG perp trading is now live at 10x leverage.",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902975",
+   "title": "Bitget to adjust funding rate interval for MEMEUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603902975",
+   "published": "2026-12-12T05:07:00Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "MEMEUSDT"
+   ],
+   "coins": [
+    "MEME"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902976",
+   "title": "Bitget to adjust funding rate interval for EULUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603902976",
+   "published": "2026-12-12T05:07:15Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "EULUSDT"
+   ],
+   "coins": [
+    "EUL"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902978",
+   "title": "Bitget to adjust funding rate interval and maximum/minimum limits for BTWUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603902978",
+   "published": "2026-12-12T08:21:30Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "BTWUSDT"
+   ],
+   "coins": [
+    "BTW"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603902998",
+   "title": "Bitget to adjust funding rate interval for ZETAUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603902998",
+   "published": "2026-12-13T06:02:40Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "ZETAUSDT"
+   ],
+   "coins": [
+    "ZETA"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903036",
+   "title": "Bitget to adjust funding rate interval for TAIKOUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903036",
+   "published": "2026-12-14T04:11:05Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "TAIKOUSDT"
+   ],
+   "coins": [
+    "TAIKO"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h",
+    "stated": {}
+   }
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903090",
+   "title": "Bitget to adjust the leverage, positions, and maintenance margin rate for the EWTUSDT,ARTYUSDT perpetual futures pairs",
+   "url": "https://www.bitget.com/en/support/articles/12560603903090",
+   "published": "2026-12-14T08:42:06Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "ARTYUSDT",
+    "EWTUSDT"
+   ],
+   "coins": [
+    "ARTY",
+    "EWT"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903091",
+   "title": "Announcement on adjustment of leverage, position tiers and maintenance margin rate for EWYUSDT  perpetual futures trading pair",
+   "url": "https://www.bitget.com/en/support/articles/12560603903091",
+   "published": "2026-12-14T08:45:13Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "EWYUSDT"
+   ],
+   "coins": [
+    "EWY"
+   ]
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "367276",
+   "title": "KuCoin Futures Will Adjust the Maximum Leverage and Risk Limit of Multiple Perpetual Contracts (2026-12-15)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-adjust-the-maximum-leverage-and-risk-limit-of-multiple-perpetual-contracts-2026-12-15?lang=en_US",
+   "published": "2026-12-14T09:05:00Z",
+   "body": "",
+   "tags": "latest-announcements,futures-announcements",
+   "body_error": "HttpFail: HTTP 404: Error Cannot GET /404 (function(){function c(){var b=a.contentDocument||(a.conte",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-15T00:00Z",
+   "notice_days": 0.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903092",
+   "title": "Bitget to update PI,ALGO,SEI,STRK,LIT,MORPHO,APT,TIA collateral ratio for UTA",
+   "url": "https://www.bitget.com/en/support/articles/12560603903092",
+   "published": "2026-12-14T09:14:06Z",
+   "body": "",
+   "tags": "product_updates/uta",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903228",
+   "title": "Bitget to adjust funding rate interval for MEMEUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903228",
+   "published": "2026-12-15T04:10:45Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for MEMEUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tra",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-15T05:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "MEMEUSDT"
+   ],
+   "coins": [
+    "MEME"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "830529c225544fd793055a17c7cce514",
+   "title": "Binance Portfolio Margin Account Conditional Order Service Maintenance (2026-12-16)",
+   "url": "https://www.binance.com/en/support/announcement/detail/830529c225544fd793055a17c7cce514",
+   "published": "2026-12-15T06:00:20Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, To enhance system performance and improve user experience, Binance will perform a maintenance upgrade for the Portfolio Margin Account COIN-M conditional order service at 2026-12-16 09:00 (UTC) , the maintenance is expected to last for 8 hours. Key Highlights: The maintenance is related to Portfolio Margin Account COIN-M conditional orders on",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-16T09:00Z",
+   "notice_days": 1.1,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "fb1d142e0ac148b29bfde744e5f50928",
+   "title": "Binance Futures Will Launch Multiple USD\u24c8-Margined TradFi Perpetual Contract (2026-12-18)",
+   "url": "https://www.binance.com/en/support/announcement/detail/fb1d142e0ac148b29bfde744e5f50928",
+   "published": "2026-12-15T08:15:30Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-18T00:00Z",
+   "notice_days": 2.7,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903300",
+   "title": "Bitget to adjust the leverage, positions, and maintenance margin rate for the EWYUSDT,EWTUSDT,ARTYUSDT perpetual futures pairs",
+   "url": "https://www.bitget.com/en/support/articles/12560603903300",
+   "published": "2026-12-15T08:51:40Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "ARTYUSDT",
+    "EWTUSDT",
+    "EWYUSDT"
+   ],
+   "coins": [
+    "ARTY",
+    "EWT",
+    "EWY"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903301",
+   "title": "[Important] Bitget to delist FLEXUSDT futures and related services",
+   "url": "https://www.bitget.com/en/support/articles/12560603903301",
+   "published": "2026-12-15T08:56:21Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "FLEXUSDT"
+   ],
+   "coins": [
+    "FLEX"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "6c4e4c32a51e47b58d939aa3a2f94908",
+   "title": "Binance Margin And Loans Will Delist ADX, DCR, MBL and SC on 2026-12-18",
+   "url": "https://www.binance.com/en/support/announcement/detail/6c4e4c32a51e47b58d939aa3a2f94908",
+   "published": "2026-12-15T09:30:02Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-18T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "5509303d02154d9295146ce0a4a3177f",
+   "title": "Binance Futures Will Delist Multiple USD\u24c8-M Perpetual Contracts",
+   "url": "https://www.binance.com/en/support/announcement/detail/5509303d02154d9295146ce0a4a3177f",
+   "published": "2026-12-15T11:14:51Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "2f39c62edfab485c8b9127b7ea4d14a9",
+   "title": "Binance Margin Will Delist PNUT on 2026-12-16",
+   "url": "https://www.binance.com/en/support/announcement/detail/2f39c62edfab485c8b9127b7ea4d14a9",
+   "published": "2026-12-15T11:45:14Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-16T00:00Z",
+   "notice_days": 0.5,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "367831",
+   "title": "KuCoin Futures Will Delist Multiple Perpetual Contracts and Related Services",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-multiple-perpetual-contracts-and-related-services?lang=en_US",
+   "published": "2026-12-15T13:00:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903314",
+   "title": "Bitget to adjust the leverage, positions, and maintenance margin rate for the XAGUSDT,CLUSDT perpetual futures pairs",
+   "url": "https://www.bitget.com/en/support/articles/12560603903314",
+   "published": "2026-12-15T13:35:14Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "CLUSDT",
+    "XAGUSDT"
+   ],
+   "coins": [
+    "CL",
+    "XAG"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903320",
+   "title": "Bitget to adjust funding rate interval for ARKUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903320",
+   "published": "2026-12-15T16:11:00Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for ARKUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API trad",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-15T17:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "ARKUSDT"
+   ],
+   "coins": [
+    "ARK"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "dydx",
+   "source": "gov",
+   "id": "409",
+   "title": "dYdX proposal 409: Wind down APT-USD, ARB-USD, ATOM-USD, BCH-USD, BONK-USD, CRV-USD, DOT-USD, DYDX-USD, ETC-USD, FIL-USD, HBAR-USD, ICP-USD, IMX-USD, INJ-USD and JUP-USD markets",
+   "url": "https://www.mintscan.io/dydx/proposals/409",
+   "published": "2026-12-15T16:52:08Z",
+   "body": "Wind down APT-USD, ARB-USD, ATOM-USD, BCH-USD, BONK-USD, CRV-USD, DOT-USD, DYDX-USD, ETC-USD, FIL-USD, HBAR-USD, ICP-USD, IMX-USD, INJ-USD and JUP-USD markets Messages: MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPai",
+   "tags": "PROPOSAL_STATUS_PASSED",
+   "effective": "2026-12-18T16:52Z",
+   "categories": [
+    "listing"
+   ],
+   "notice_days": 3.0,
+   "contracts": [
+    "APT-USD",
+    "ARB-USD",
+    "ATOM-USD",
+    "BCH-USD",
+    "BONK-USD",
+    "CRV-USD",
+    "DOT-USD",
+    "DYDX-USD",
+    "ETC-USD",
+    "FIL-USD",
+    "HBAR-USD",
+    "ICP-USD",
+    "IMX-USD",
+    "INJ-USD",
+    "JUP-USD"
+   ],
+   "coins": [
+    "APT",
+    "ARB",
+    "ATOM",
+    "BCH",
+    "BONK",
+    "CRV",
+    "DOT",
+    "DYDX",
+    "ETC",
+    "FIL",
+    "HBAR",
+    "ICP",
+    "IMX",
+    "INJ",
+    "JUP"
+   ]
+  },
+  {
+   "venue": "dydx",
+   "source": "gov",
+   "id": "410",
+   "title": "dYdX proposal 410: Wind down LDO-USD, PEPE-USD, POL-USD, PUMP-USD, PYTH-USD, RENDER-USD, SEI-USD, SUI-USD, TAO-USD, TIA-USD, WLD-USD and XLM-USD markets",
+   "url": "https://www.mintscan.io/dydx/proposals/410",
+   "published": "2026-12-15T16:52:18Z",
+   "body": "Wind down LDO-USD, PEPE-USD, POL-USD, PUMP-USD, PYTH-USD, RENDER-USD, SEI-USD, SUI-USD, TAO-USD, TIA-USD, WLD-USD and XLM-USD markets Messages: MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpdateClobPair MsgUpdateMarkets MsgUpd",
+   "tags": "PROPOSAL_STATUS_PASSED",
+   "effective": "2026-12-18T16:52Z",
+   "categories": [
+    "listing"
+   ],
+   "notice_days": 3.0,
+   "contracts": [
+    "LDO-USD",
+    "PEPE-USD",
+    "POL-USD",
+    "PUMP-USD",
+    "PYTH-USD",
+    "RENDER-USD",
+    "SEI-USD",
+    "SUI-USD",
+    "TAO-USD",
+    "TIA-USD",
+    "WLD-USD",
+    "XLM-USD"
+   ],
+   "coins": [
+    "LDO",
+    "PEPE",
+    "POL",
+    "PUMP",
+    "PYTH",
+    "RENDER",
+    "SEI",
+    "SUI",
+    "TAO",
+    "TIA",
+    "WLD",
+    "XLM"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "22be6a6edc4a482987fb477e2d33b6da",
+   "title": "Binance Will Delist PNUT on 2026-12-16",
+   "url": "https://www.binance.com/en/support/announcement/detail/22be6a6edc4a482987fb477e2d33b6da",
+   "published": "2026-12-15T17:13:02Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-16T00:00Z",
+   "notice_days": 0.3,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "026dbe76b4b54807b7b0d24f280fefa9",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16",
+   "url": "https://www.binance.com/en/support/announcement/detail/026dbe76b4b54807b7b0d24f280fefa9",
+   "published": "2026-12-16T01:30:10Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction. No public offer is made outside of the ADGM. Tokenized Securities are available only to eligible users in permitted jurisdictions on a secondary market basis only. Find more about bStocks from this announcement . Fellow Binancians, Binance C",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-16T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903349",
+   "title": "Announcement on adjustment of leverage, position tiers and maintenance margin rate for BZUSDT  perpetual futures trading pair",
+   "url": "https://www.bitget.com/en/support/articles/12560603903349",
+   "published": "2026-12-16T03:35:53Z",
+   "body": "",
+   "tags": "product_updates/futures",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "BZUSDT"
+   ],
+   "coins": [
+    "BZ"
+   ]
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "367553",
+   "title": "KuCoin Futures Will List Multiple Stock Index Perpetual Contracts (2026-12-16)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-list-multiple-stock-index-perpetual-contracts-2026-12-16?lang=en_US",
+   "published": "2026-12-16T04:02:00Z",
+   "body": "",
+   "tags": "latest-announcements,new-listings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-16T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903358",
+   "title": "Bitget to update STETH,FET,XPL,POL,QNT collateral ratio for UTA",
+   "url": "https://www.bitget.com/en/support/articles/12560603903358",
+   "published": "2026-12-16T06:09:20Z",
+   "body": "",
+   "tags": "product_updates/uta",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "345f8f7f1f024beba91ca112fc3ace7d",
+   "title": "Binance Futures Will Launch Multiple TradFi USD\u24c8-Margined Perpetual Contracts (2026-12-17)",
+   "url": "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d",
+   "published": "2026-12-16T08:45:08Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-17T00:00Z",
+   "notice_days": 0.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903439",
+   "title": "Bitget to adjust funding rate interval for TAIKOUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903439",
+   "published": "2026-12-16T13:12:15Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for TAIKOUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tr",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-16T16:00Z",
+   "notice_days": 0.1,
+   "contracts": [
+    "TAIKOUSDT"
+   ],
+   "coins": [
+    "TAIKO"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 1.0,
+     "interval_h": 4.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "368316",
+   "title": "KuCoin Futures Will Launch the COIN-Margined BTC Quarterly 0326 Delivery Contract",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-launch-the-coin-margined-btc-quarterly-0326-delivery-contract?lang=en_US",
+   "published": "2026-12-17T09:27:00Z",
+   "body": "",
+   "tags": "latest-announcements,new-listings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "90f7cb4e9bbb44b68611c6cd3e257b26",
+   "title": "Binance Futures Will Launch Multiple USD\u24c8-Margined TradFi Perpetual Contracts (2026-12-21)",
+   "url": "https://www.binance.com/en/support/announcement/detail/90f7cb4e9bbb44b68611c6cd3e257b26",
+   "published": "2026-12-18T09:44:55Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-21T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903755",
+   "title": "Bitget to adjust funding rate interval and maximum/minimum limits for OUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903755",
+   "published": "2026-12-19T00:23:35Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval and maximum/minimum limits for OUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Instit",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-19T01:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "OUSDT"
+   ],
+   "coins": [
+    "O"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "kraken",
+   "source": "status",
+   "id": "7szt804285n6",
+   "title": "Notice of scheduled asset delistings - August 2026",
+   "url": "https://stspg.io/hkd2zps0m337",
+   "published": "2026-12-19T00:41:31Z",
+   "body": "Scheduled for 2026-12-19T00:45:00.000Z. Scheduled maintenance is currently in progress. We will provide updates as necessary. The scheduled liquidation period of the August delisting batch has been extended through end of day Jan 15th, 2027. Impacted assets will be removed from your account during this period if not already removed. When applicable, liquidation proceeds will be credited.\n\nFor more information, please see: https://support.kraken.com/articles/asset-delistings-august-2026",
+   "tags": "",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-19T00:45Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903767",
+   "title": "Bitget to adjust funding rate interval for MEMEUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903767",
+   "published": "2026-12-19T15:12:45Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for MEMEUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tra",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-19T16:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "MEMEUSDT"
+   ],
+   "coins": [
+    "MEME"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 1.0,
+     "interval_h": 4.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903770",
+   "title": "Bitget to adjust funding rate interval for IOTXUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903770",
+   "published": "2026-12-19T16:33:55Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for IOTXUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tra",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-19T20:00Z",
+   "notice_days": 0.1,
+   "contracts": [
+    "IOTXUSDT"
+   ],
+   "coins": [
+    "IOTX"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 1.0,
+     "interval_h": 4.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903775",
+   "title": "Bitget to adjust funding rate interval for ARKUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903775",
+   "published": "2026-12-20T02:11:20Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for ARKUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API trad",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-20T04:00Z",
+   "notice_days": 0.1,
+   "contracts": [
+    "ARKUSDT"
+   ],
+   "coins": [
+    "ARK"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 1.0,
+     "interval_h": 4.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903832",
+   "title": "\u3010Important\u3011Bitget to disable margin and loan functions for selected coins in unified trading account",
+   "url": "https://www.bitget.com/en/support/articles/12560603903832",
+   "published": "2026-12-21T05:42:47Z",
+   "body": "",
+   "tags": "symbol_delisting/trading_pair_delisting",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "369497",
+   "title": "KuCoin Futures Will Delist Multiple Perpetual Contracts and Related Services (2026-12-25)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-multiple-perpetual-contracts-and-related-services-2026-12-25?lang=en_US",
+   "published": "2026-12-21T06:24:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-25T00:00Z",
+   "notice_days": 3.7,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903874",
+   "title": "FETUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903874",
+   "published": "2026-12-21T06:58:33Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "FETUSDC"
+   ],
+   "coins": [
+    "FET"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903875",
+   "title": "QNTUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903875",
+   "published": "2026-12-21T06:58:37Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "QNTUSDC"
+   ],
+   "coins": [
+    "QNT"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903876",
+   "title": "INJUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903876",
+   "published": "2026-12-21T06:58:40Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "INJUSDC"
+   ],
+   "coins": [
+    "INJ"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903877",
+   "title": "TAOUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903877",
+   "published": "2026-12-21T06:58:47Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "TAOUSDC"
+   ],
+   "coins": [
+    "TAO"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903878",
+   "title": "ALGOUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903878",
+   "published": "2026-12-21T06:58:50Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "ALGOUSDC"
+   ],
+   "coins": [
+    "ALGO"
+   ]
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903879",
+   "title": "PUMPUSDC now launched for futures trading and trading bots",
+   "url": "https://www.bitget.com/en/support/articles/12560603903879",
+   "published": "2026-12-21T06:58:56Z",
+   "body": "",
+   "tags": "coin_listings/futures",
+   "categories": [
+    "listing"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [
+    "PUMPUSDC"
+   ],
+   "coins": [
+    "PUMP"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "0e19c1abd2b744f08b6be784a6484dc8",
+   "title": "Binance Futures Will Launch Multiple USD\u24c8-Margined TradFi Perpetual Contracts (2026-12-23)",
+   "url": "https://www.binance.com/en/support/announcement/detail/0e19c1abd2b744f08b6be784a6484dc8",
+   "published": "2026-12-21T09:45:35Z",
+   "body": "",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-23T00:00Z",
+   "notice_days": 1.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903921",
+   "title": "Bitget to adjust funding rate interval for INITUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903921",
+   "published": "2026-12-21T13:00:45Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for INITUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tra",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-21T14:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "INITUSDT"
+   ],
+   "coins": [
+    "INIT"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903933",
+   "title": "Bitget to adjust funding rate interval for KATUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603903933",
+   "published": "2026-12-21T16:17:35Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for KATUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API trad",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-21T16:17Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "KATUSDT"
+   ],
+   "coins": [
+    "KAT"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603903959",
+   "title": "Bitget to support margin functions for select stock tokens in unified account",
+   "url": "https://www.bitget.com/en/support/articles/12560603903959",
+   "published": "2026-12-22T03:15:17Z",
+   "body": "",
+   "tags": "product_updates/uta",
+   "categories": [
+    "margin"
+   ],
+   "effective": null,
+   "notice_days": null,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "cd2f306457db4a4b8e713d11ff570a88",
+   "title": "Binance Futures Will List USD\u24c8-M & COIN-M Quarterly 0625 Delivery Contracts (2026-12-25)",
+   "url": "https://www.binance.com/en/support/announcement/detail/cd2f306457db4a4b8e713d11ff570a88",
+   "published": "2026-12-22T03:30:02Z",
+   "body": "",
+   "tags": "Latest Binance News",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-25T00:00Z",
+   "notice_days": 2.9,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms49",
+   "id": "a51df68922034bd39a4dc1fe1bfca4f2",
+   "title": "Update on the Margin Tiers of USD\u24c8-M Perpetual Contracts (2026-12-26)",
+   "url": "https://www.binance.com/en/support/announcement/detail/a51df68922034bd39a4dc1fe1bfca4f2",
+   "published": "2026-12-22T07:00:02Z",
+   "body": " This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures will update the leverage and margin tiers of the following USD\u24c8-M Perpetual Contracts as per the tables below. The update will be completed within approximately one hour. Please note: Existing positions opened before the update will be affected ; Futures running grid might expire due to updates on the leverage and margin tiers, users are advised to adjus",
+   "tags": "Latest Binance News",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-26T00:00Z",
+   "notice_days": 3.7,
+   "contracts": [
+    "ALICEUSDT",
+    "BANKUSDT",
+    "BBUSDT",
+    "ENSOUSDT",
+    "FOGOUSDT",
+    "HYPERUSDT",
+    "KNCUSDT",
+    "MANTAUSDT",
+    "MANTRAUSDT",
+    "PROMUSDT",
+    "RVNUSDT",
+    "SKLUSDT"
+   ],
+   "coins": [
+    "ALICE",
+    "BANK",
+    "BB",
+    "ENSO",
+    "FOGO",
+    "HYPER",
+    "KNC",
+    "MANTA",
+    "MANTRA",
+    "PROM",
+    "RVN",
+    "SKL"
+   ]
+  },
+  {
+   "venue": "binance",
+   "source": "cms161",
+   "id": "90398ab833ac40a19203b2f75474c107",
+   "title": "Binance Margin Will Delist INIT on 2026-12-22",
+   "url": "https://www.binance.com/en/support/announcement/detail/90398ab833ac40a19203b2f75474c107",
+   "published": "2026-12-22T07:40:03Z",
+   "body": "",
+   "tags": "Delisting",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-22T00:00Z",
+   "notice_days": 0.0,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "kucoin",
+   "source": "kucoin",
+   "id": "369838",
+   "title": "KuCoin Futures Will Delist 5 Perpetual Contracts and Related Services (2026-12-25)",
+   "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-5-perpetual-contracts-and-related-services-2026-12-25?lang=en_US",
+   "published": "2026-12-22T09:06:00Z",
+   "body": "",
+   "tags": "latest-announcements,delistings,futures-announcements",
+   "categories": [
+    "listing"
+   ],
+   "effective": "2026-12-25T00:00Z",
+   "notice_days": 2.6,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "binance",
+   "source": "cms48",
+   "id": "6ab64c7ee5a64b669ace680e9ec652ce",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23",
+   "url": "https://www.binance.com/en/support/announcement/detail/6ab64c7ee5a64b669ace680e9ec652ce",
+   "published": "2026-12-22T12:30:06Z",
+   "body": " This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: bStocks are offered through an Approved Prospectus in the ADGM and are not offered in any other jurisdiction. No public offer is made outside of the ADGM. Tokenized Securities are available only to eligible users in permitted jurisdictions on a secondary market basis only. Find more about bStocks from this announcement . Fellow Binancians, Binance C",
+   "tags": "New Cryptocurrency Listing",
+   "categories": [
+    "margin"
+   ],
+   "effective": "2026-12-23T00:00Z",
+   "notice_days": 0.5,
+   "contracts": [],
+   "coins": []
+  },
+  {
+   "venue": "bitget",
+   "source": "bitget",
+   "id": "12560603904038",
+   "title": "Bitget to adjust funding rate interval for MIRAUSDT perpetual futures",
+   "url": "https://www.bitget.com/en/support/articles/12560603904038",
+   "published": "2026-12-22T16:10:30Z",
+   "body": " Bitget App Trade smarter Buy crypto Markets Trade Futures Stocks Earn Institution AI & more Bitget / Help Center / Announcement Center / Product updates / Futures / Article / Bitget to adjust funding rate interval for MIRAUSDT perpetual futures Latest news New listings Product updates Futures Spot CFD Stock options Stock futures Unified trading account Margin Copy trading Bots Earn Crypto Loans Bitget Swap Competitions and promotions Delisting information Security Institutional Services API tra",
+   "tags": "product_updates/futures",
+   "categories": [
+    "funding"
+   ],
+   "effective": "2026-12-22T17:00Z",
+   "notice_days": 0.0,
+   "contracts": [
+    "MIRAUSDT"
+   ],
+   "coins": [
+    "MIRA"
+   ],
+   "funding_math": {
+    "function": "scaled_floor_rate (bitget_rate)",
+    "parameter": "interval_h, cap/floor",
+    "stated": {
+     "interval_from_h": 4.0,
+     "interval_h": 1.0
+    }
+   },
+   "predicted": []
+  }
+ ],
+ "pages": [
+  {
+   "venue": "kraken",
+   "category": "funding",
+   "url": "https://support.kraken.com/articles/4844359082772-linear-multi-collateral-derivatives-contract-specifications",
+   "sha256": "56e12f3d19e761efb133559a8c56ae786367b1b14b96b0d2e55e8c6a10f1da32",
+   "chars": 1415,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "funding",
+   "url": "https://support.kraken.com/articles/perpetual-contract-specifications-for-clients-in-the-eea",
+   "sha256": "dc47d71bafee01697d4f8c2281c34aa97406e541a3b7417c5ef2eac88ea369ab",
+   "chars": 1459,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "fees",
+   "url": "https://support.kraken.com/articles/fees-for-derivatives-trading-eea",
+   "sha256": "56a22e227687f94cbfed0efeeef27e4786de6e7d584dc255088167b5a782d390",
+   "chars": 129,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "fees",
+   "url": "https://support.kraken.com/articles/4844392809620-fees-charges-for-multi-collateral-derivatives",
+   "sha256": "66851dd146d96ffa07505425ec8b61c8cc9d89a88b6e826a35a6d6381b121d77",
+   "chars": 327,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "margin",
+   "url": "https://support.kraken.com/articles/360022632452-derivatives-margin-schedule-maximum-leverage",
+   "sha256": "c6fd54f288fbaaf4dc7c17d918df562bd2490e1548c273fd89640e2d6d7a6aaf",
+   "chars": 421,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "margin",
+   "url": "https://support.kraken.com/articles/4843323030164-derivatives-collateral-currencies",
+   "sha256": "d51926ca42730a790ae63522b1a94e7f1d8b93a73ad1c79f69c66eb56073cd55",
+   "chars": 1433,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "kraken",
+   "category": "margin",
+   "url": "https://support.kraken.com/articles/4844463246100-margining-liquidations-multi-collateral-derivatives",
+   "sha256": "78262da3e4635c901a177f51f230e9b170bf5c1e502d3f1326ee21d2a33bb7a7",
+   "chars": 10637,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "hyperliquid",
+   "category": "funding",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding.md",
+   "sha256": "439fdb49c2bf64bbff9fda1d417bfe847ebbffa6515f2885070c3b68554d2a50",
+   "chars": 4914,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "hyperliquid",
+   "category": "fees",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees.md",
+   "sha256": "b5b618db946b84c77b3477d0851512e3ff999b0ecc2a5ce6cf3d92b61f7b0bf7",
+   "chars": 11233,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "hyperliquid",
+   "category": "margin",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers.md",
+   "sha256": "e7bea216a91ae480e4634e27bec4b393a7eaabd8c1739914887d137813159fdc",
+   "chars": 3601,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "hyperliquid",
+   "category": "margin",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin.md",
+   "sha256": "a51c3c2818686ef8e9d1de5bb937b3751ca103791ada5aa1b604a9db64477fd5",
+   "chars": 8046,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "hyperliquid",
+   "category": "margin",
+   "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margining.md",
+   "sha256": "3849e635d13804023b0e86e7db3a104b5d062605c9bccadcef81835ecd721553",
+   "chars": 3974,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "okx",
+   "category": "funding",
+   "url": "https://www.okx.com/help/iv-introduction-to-perpetual-swap-funding-fee",
+   "sha256": "c920a81892089f8767a1118cd7a99570cea35945582d03d1afb4a3bfc47b7720",
+   "chars": 14356,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "bitget",
+   "category": "funding",
+   "url": "https://www.bitget.com/support/articles/12560603817108",
+   "sha256": "deb72c3d3353961f23edcf2848abd3b54c1c7b28fc4e294cddace8db9365febe",
+   "chars": 13776,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "mexc",
+   "category": "listing",
+   "url": "https://www.mexc.com/support/sections/360000547811",
+   "sha256": "73577e18c3124a4b86f40ace03f5658cf02a4860830caa70176fcf4f1999ea79",
+   "chars": 83095,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "mexc",
+   "category": "funding",
+   "url": "https://www.mexc.com/support/article/mexc-futures-funding-rate-305432020820705280",
+   "sha256": "fe366b7c380e964e214ca8038c43d9f093cb80f10392f2e2153337ecef974a01",
+   "chars": 14325,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "lighter",
+   "category": "funding",
+   "url": "https://docs.lighter.xyz/trading/funding.md",
+   "sha256": "dd47f0e58cdd0f8ed4b6004979ee7936e40a74a62a617db09dc440919afb513a",
+   "chars": 6930,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "lighter",
+   "category": "fees",
+   "url": "https://docs.lighter.xyz/trading/trading-fees.md",
+   "sha256": "baee1a03fc51bdd6f2c7954dc385083c73a238a58a328fe950b2331343ca272f",
+   "chars": 6131,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "lighter",
+   "category": "margin",
+   "url": "https://docs.lighter.xyz/trading/multi-asset-margin.md",
+   "sha256": "6677c354eb6980abf9695c7694293be8e10717a4565a4e59233cdeba0ba9117d",
+   "chars": 11262,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "lighter",
+   "category": "margin",
+   "url": "https://docs.lighter.xyz/trading/contract-specifications.md",
+   "sha256": "60a81a824729079cb282c06c5959d2f8984d8f357611d4167f94f26755be5520",
+   "chars": 40510,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "lighter",
+   "category": "changelog",
+   "url": "https://docs.lighter.xyz/evm/changelog.md",
+   "sha256": "546d7f8e7020b87cb740b6a343d497354a8647665d0d490dd3f48fe986b6112b",
+   "chars": 11863,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "extended",
+   "category": "funding",
+   "url": "https://docs.extended.exchange/trading/funding-payments.md",
+   "sha256": "ef62c3caf9733c88b8a49838e226b5e8f8532b9012973f0001197481d5193e0f",
+   "chars": 13618,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "extended",
+   "category": "fees",
+   "url": "https://docs.extended.exchange/trading/trading-fees-and-rebates.md",
+   "sha256": "22ee21d4fde70bf05f1d6932ff9dfba0337d372ebe9f039d78a182c8838a571e",
+   "chars": 10806,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "extended",
+   "category": "margin",
+   "url": "https://docs.extended.exchange/markets/crypto-markets/margin-schedule.md",
+   "sha256": "6ba605c53a6e439c41787c61a572eb669a4f88b54610f3ba2a15f5897d1aab5a",
+   "chars": 15910,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "extended",
+   "category": "margin",
+   "url": "https://docs.extended.exchange/trading/unified-margin-and-balances.md",
+   "sha256": "df19b0a28e09d30954988a913cad62d400e995fdd455bd5cad7924e204c3fef8",
+   "chars": 18704,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "pacifica",
+   "category": "funding",
+   "url": "https://docs.pacifica.fi/trading-on-pacifica/funding-rates.md",
+   "sha256": "e503bfef0ab1c3ff7f645d65be16a7be076416929a26fe19fceb1f610b874e22",
+   "chars": 2988,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "pacifica",
+   "category": "fees",
+   "url": "https://docs.pacifica.fi/trading-on-pacifica/trading-fees.md",
+   "sha256": "929db4304584e7f4ef9673df7c37b5665e7a8386ef9e36a312e7e360cf156dc4",
+   "chars": 1514,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "pacifica",
+   "category": "margin",
+   "url": "https://docs.pacifica.fi/trading-on-pacifica/margin-and-leverage.md",
+   "sha256": "c3c32c846b45c0d2fa9b55d049487a84b9331977b9335c4dd338ba499a9d6ba8",
+   "chars": 2671,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "pacifica",
+   "category": "margin",
+   "url": "https://docs.pacifica.fi/trading-on-pacifica/contract-specifications.md",
+   "sha256": "ea26d7f408d60a0273c420a2bc36ce26aafd29a21811dacc7b05718d7bc70445",
+   "chars": 3042,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "pacifica",
+   "category": "changelog",
+   "url": "https://docs.pacifica.fi/api-documentation/changelog.md",
+   "sha256": "f8f23d10cf8373a5524d89e6d40421a8afbd1bf33828fc4515f539c47e59ae9f",
+   "chars": 23356,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "orderly",
+   "category": "funding",
+   "url": "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/funding-rate.md",
+   "sha256": "cb7eb1f09bf7cd2fefeb3c4b39892f42f89954c1604fae9c0213731178095de1",
+   "chars": 10195,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "orderly",
+   "category": "margin",
+   "url": "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/isolated-margin.md",
+   "sha256": "9e2bf0ac0a0e4612be41c124fcfcee6352160bb554e6c3fd7b2d336204c91389",
+   "chars": 5183,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "paradex",
+   "category": "funding",
+   "url": "https://docs.paradex.trade/risk/funding-mechanism.md",
+   "sha256": "5867e12edbaaa754938b0946e55fcc096f1c4f23ef690c34e5023783adc899b5",
+   "chars": 9474,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "paradex",
+   "category": "changelog",
+   "url": "https://docs.paradex.trade/releases/changelog.md",
+   "sha256": "6f96621c6b82eb1179eae83d711977c85697728aac28995a902d02cb1df51e86",
+   "chars": 12374,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "aevo",
+   "category": "funding",
+   "url": "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/perpetual-futures-funding-rate.md",
+   "sha256": "91b91904c8bf335e61618ea8d0d945231ffab233c8e22f3a1d54e1074e68849f",
+   "chars": 9004,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "aevo",
+   "category": "fees",
+   "url": "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/fees/perpetuals-fees.md",
+   "sha256": "b2272707ec0a222ce8ee13e5277ca6f40d32584b85b22ee7f6e17c1fcffe5f51",
+   "chars": 3097,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "aevo",
+   "category": "margin",
+   "url": "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/margin-framework/standard-margin.md",
+   "sha256": "64534ac8953bfcec262bee1264683120c4a63f039a98294fc7ad64301a82eee1",
+   "chars": 2641,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "aevo",
+   "category": "margin",
+   "url": "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/collateral-framework.md",
+   "sha256": "0920f0a1ac61476e1677a86ea2405927dfb8580ef2783e407588af9c44ef29d6",
+   "chars": 4027,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "dydx",
+   "category": "funding",
+   "url": "https://docs.dydx.xyz/concepts/trading/funding",
+   "sha256": "f97891df83d1d18833f7e03182769622c87524365d221b256943522045c0634d",
+   "chars": 5609,
+   "status": "baseline",
+   "asserts_failed": []
+  },
+  {
+   "venue": "dydx",
+   "category": "margin",
+   "url": "https://docs.dydx.xyz/concepts/trading/margin",
+   "sha256": "42bd15af46fcc286c67f5c72cb8b432ea9b7fac131cb76435bab1fe066ddffcc",
+   "chars": 3565,
+   "status": "baseline",
+   "asserts_failed": []
+  }
+ ],
+ "kill_rule": {
+  "rule": "cap_ir >= 0.025% on most basket coins still listed on Orderly (experiments/a_orderly_clamp_fwd/PREREG.md:167)",
+  "threshold": 0.00025,
+  "basket": 25,
+  "listed": 25,
+  "basket_symbols": [
+   "PERP_AAVE_USDC",
+   "PERP_ASTER_USDC",
+   "PERP_AVAX_USDC",
+   "PERP_CRV_USDC",
+   "PERP_DOGE_USDC",
+   "PERP_ENA_USDC",
+   "PERP_HYPE_USDC",
+   "PERP_JUP_USDC",
+   "PERP_LINK_USDC",
+   "PERP_LIT_USDC",
+   "PERP_LTC_USDC",
+   "PERP_NEAR_USDC",
+   "PERP_ONDO_USDC",
+   "PERP_PUMP_USDC",
+   "PERP_SOL_USDC",
+   "PERP_SUI_USDC",
+   "PERP_TAO_USDC",
+   "PERP_TIA_USDC",
+   "PERP_UNI_USDC",
+   "PERP_WLD_USDC",
+   "PERP_XMR_USDC",
+   "PERP_XPL_USDC",
+   "PERP_XRP_USDC",
+   "PERP_ZEC_USDC",
+   "PERP_ZRO_USDC"
+  ],
+  "widened": [],
+  "unknown": [],
+  "met": false,
+  "cap_ir_counts": {
+   "0.0001": 24,
+   "0.0002": 1
+  },
+  "read_utc": "2026-12-23T00:11:27Z",
+  "basket_last_spec_update": "2026-12-11",
+  "spec_status": "baseline"
+ },
+ "kraken_specs": {
+  "n": 195,
+  "funding_fields": [
+   "fundingRateCoefficient",
+   "maxOpenInterestUsd",
+   "maxRelativeFundingRate",
+   "minRelativeFundingRate"
+  ],
+  "interest_fields": [],
+  "max_relative_funding": {
+   "0.005": 186,
+   "0.001": 3,
+   "7e-06": 3,
+   "0.01": 2,
+   "0.02": 1
+  },
+  "spec_status": "baseline"
+ },
+ "spec_errors": {},
+ "calls": {
+  "blog.kraken.com": 1,
+  "hyperliquid.gitbook.io": 5,
+  "www.binance.com": 17,
+  "www.okx.com": 2,
+  "api.bybit.com": 1,
+  "api.bitget.com": 15,
+  "api.kucoin.com": 2,
+  "status.kraken.com": 2,
+  "support.kraken.com": 7,
+  "www.gate.com": 2,
+  "www.mexc.com": 2,
+  "mainnet.zklighter.elliot.ai": 1,
+  "docs.lighter.xyz": 5,
+  "docs.extended.exchange": 4,
+  "docs.pacifica.fi": 5,
+  "orderly.network": 2,
+  "docs.paradex.trade": 2,
+  "www.aevo.xyz": 4,
+  "dydx-rest.publicnode.com": 1,
+  "docs.dydx.xyz": 2,
+  "www.bitget.com": 11,
+  "www.kucoin.com": 2,
+  "api-evm.orderly.org": 1,
+  "futures.kraken.com": 1
+ },
+ "unclassified_by_venue": {
+  "binance": 138,
+  "lighter": 11,
+  "kraken": 117,
+  "dydx": 7,
+  "kucoin": 3,
+  "okx": 6,
+  "bitget": 94
+ }
+}
