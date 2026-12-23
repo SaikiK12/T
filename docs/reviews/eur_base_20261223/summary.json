@@ -1,0 +1,1343 @@
+{
+ "generated_utc": "2026-12-23T00:21:55Z",
+ "S": 20000,
+ "seed": 20261222,
+ "rates": {
+  "sofr_pct": 4.17,
+  "sofr_date": "2026-12-21",
+  "estr_pct": 2.445,
+  "estr_date": "2026-12-21",
+  "tbill_discount_pct": 4.34,
+  "tbill_coupon_equiv_pct": 4.449086730930941,
+  "fx_sd_annual": 0.07414198310077191,
+  "cip_points_1y_pct": -1.6559470096956908,
+  "pfu": 0.314
+ },
+ "fx_perp_funding": {
+  "kraken": {
+   "first": "2025-12-17 09:00:00+00:00",
+   "last": "2026-09-30 23:00:00+00:00",
+   "days": 288,
+   "prints": 6901,
+   "mean_bp_day": 7.630517508479798,
+   "se_bp_day": 1.8857529911243633,
+   "t": 4.046403502682591,
+   "median_bp_day": 0.0,
+   "trimmed_bp_day": 7.562108018617388,
+   "share_hours_long_pays": 0.4141428778437908,
+   "share_hours_zero": 0.17852485147080133,
+   "month_min": -10.37599480457994,
+   "month_max": 65.05475417652053,
+   "annual_pct": 27.851388905951264,
+   "cip_sofr_minus_estr_pct": 1.6142569444444446,
+   "cip_bp_day": 0.44226217656012173,
+   "funding_minus_cip_bp_day": 7.1882553319196765,
+   "fee_bp_side": 5.0,
+   "hedge_carry_pct_1x_2x_3x": [
+    -27.97138890595126,
+    -28.091388905951263,
+    -28.211388905951264
+   ]
+  },
+  "hl_xyz": {
+   "first": "2025-12-23 17:00:00.118000+00:00",
+   "last": "2026-09-30 23:00:00.017000+00:00",
+   "days": 282,
+   "prints": 6751,
+   "mean_bp_day": 0.8017438368794326,
+   "se_bp_day": 0.07910540702123153,
+   "t": 10.135133198470848,
+   "median_bp_day": 0.20378400000000002,
+   "trimmed_bp_day": 0.8128354128277292,
+   "share_hours_long_pays": 0.52110798400237,
+   "share_hours_zero": 0.43267664049770405,
+   "month_min": -0.4258044333333333,
+   "month_max": 2.187555533333333,
+   "annual_pct": 2.9263650046099294,
+   "cip_sofr_minus_estr_pct": 1.6116666666666668,
+   "cip_bp_day": 0.4415525114155251,
+   "funding_minus_cip_bp_day": 0.36019132546390753,
+   "fee_bp_side": 0.9,
+   "hedge_carry_pct_1x_2x_3x": [
+    -2.9643650046099297,
+    -3.0023650046099295,
+    -3.0403650046099293
+   ]
+  },
+  "hl_km": {
+   "first": "2026-04-30 12:00:00.065000+00:00",
+   "last": "2026-09-30 23:00:00.017000+00:00",
+   "days": 154,
+   "prints": 3684,
+   "mean_bp_day": 1.0042871688311688,
+   "se_bp_day": 0.44494625376575975,
+   "t": 2.257097706366738,
+   "median_bp_day": 0.0,
+   "trimmed_bp_day": 0.9100918800651467,
+   "share_hours_long_pays": 0.08143322475570032,
+   "share_hours_zero": 0.8808360477741585,
+   "month_min": -0.3044023,
+   "month_max": 5.2804009999999995,
+   "annual_pct": 3.6656481662337663,
+   "cip_sofr_minus_estr_pct": 1.513051948051948,
+   "cip_bp_day": 0.4145347802882049,
+   "funding_minus_cip_bp_day": 0.5897523885429639,
+   "fee_bp_side": 0.9,
+   "hedge_carry_pct_1x_2x_3x": [
+    -3.703648166233766,
+    -3.7416481662337664,
+    -3.7796481662337658
+   ]
+  },
+  "deribit": {
+   "first": "2026-09-22 09:00:00+00:00",
+   "last": "2026-09-30 23:00:00+00:00",
+   "days": 9,
+   "prints": 207,
+   "mean_bp_day": 0.5169375054584859,
+   "se_bp_day": 1.0679181240139455,
+   "t": 0.4840609910387994,
+   "median_bp_day": 0.10879340076339039,
+   "trimmed_bp_day": 0.542978317710757,
+   "share_hours_long_pays": 0.6859903381642513,
+   "share_hours_zero": 0.1497584541062802,
+   "month_min": 0.516937505458486,
+   "month_max": 0.516937505458486,
+   "annual_pct": 1.8868218949234739,
+   "cip_sofr_minus_estr_pct": 1.4494444444444445,
+   "cip_bp_day": 0.3971080669710807,
+   "funding_minus_cip_bp_day": 0.11982943848740524,
+   "fee_bp_side": 5.0,
+   "hedge_carry_pct_1x_2x_3x": [
+    -2.006821894923474,
+    -2.1268218949234736,
+    -2.2468218949234737
+   ]
+  },
+  "orderly": {
+   "first": "2026-06-15 08:00:00+00:00",
+   "last": "2026-09-30 16:00:00+00:00",
+   "days": 108,
+   "prints": 323,
+   "mean_bp_day": -0.31957314814814847,
+   "se_bp_day": 1.0199796732839521,
+   "t": -0.3133132517427948,
+   "median_bp_day": 0.0,
+   "trimmed_bp_day": -0.690432482972138,
+   "share_hours_long_pays": 0.18575851393188855,
+   "share_hours_zero": 0.6253869969040248,
+   "month_min": -3.7524633333333335,
+   "month_max": 2.5656624999999997,
+   "annual_pct": -1.166441990740742,
+   "cip_sofr_minus_estr_pct": 1.4461574074074075,
+   "cip_bp_day": 0.39620750887874173,
+   "funding_minus_cip_bp_day": -0.7157806570268902,
+   "fee_bp_side": 5.0,
+   "hedge_carry_pct_1x_2x_3x": [
+    1.0464419907407418,
+    0.926441990740742,
+    0.806441990740742
+   ]
+  }
+ },
+ "hedge_carry_live_1x": {
+  "kraken": -0.2797138890595126,
+  "hl_xyz": -0.0296436500460993,
+  "orderly": 0.01046441990740742,
+  "orderly_band_zero_funding": -0.0012000000000000001
+ },
+ "hurdle": [
+  {
+   "product": "Livret A",
+   "gross_pct": 1.7000000000000002,
+   "tax": 0.0,
+   "after_tax_pct": 1.7000000000000002,
+   "note": "22,950 EUR cap; anyone; tax-free",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 34.0,
+   "eur_yr_50k": 850.0000000000001
+  },
+  {
+   "product": "LDDS",
+   "gross_pct": 1.7000000000000002,
+   "tax": 0.0,
+   "after_tax_pct": 1.7000000000000002,
+   "note": "12,000 EUR cap; French tax domicile; tax-free",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 34.0,
+   "eur_yr_50k": 850.0000000000001
+  },
+  {
+   "product": "LEP",
+   "gross_pct": 2.5,
+   "tax": 0.0,
+   "after_tax_pct": 2.5,
+   "note": "10,000 EUR cap; RFR <= 23,028 EUR (1 part); tax-free",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 50.0,
+   "eur_yr_50k": 1250.0
+  },
+  {
+   "product": "ESTR money-market fund",
+   "gross_pct": 2.3449999999999998,
+   "tax": 0.314,
+   "after_tax_pct": 1.6086699999999998,
+   "note": "ESTR 2.445% - 0.10% fees",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 32.1734,
+   "eur_yr_50k": 804.3349999999999
+  },
+  {
+   "product": "USD T-bill hedged (CIP, basis 0)",
+   "gross_pct": 2.722895587078522,
+   "tax": 0.314,
+   "after_tax_pct": 1.8679063727358658,
+   "note": "3-month forward priced off SOFR and ESTR",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 37.35812745471732,
+   "eur_yr_50k": 933.953186367933
+  },
+  {
+   "product": "USD T-bill hedged (CIP, basis -20 bp)",
+   "gross_pct": 2.5227574834434385,
+   "tax": 0.314,
+   "after_tax_pct": 1.7306116336421988,
+   "note": "basis not measured",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": 34.61223267284397,
+   "eur_yr_50k": 865.3058168210994
+  },
+  {
+   "product": "USD T-bill unhedged (E[s] = 0)",
+   "gross_pct": 4.449086730930941,
+   "tax": 0.314,
+   "after_tax_pct": 2.6217857429904217,
+   "note": "EUR/USD sd 7.4%/yr",
+   "one_in_20_loss_pct": 7.860742702961621,
+   "eur_yr_2k": 52.435714859808435,
+   "eur_yr_50k": 1310.8928714952108
+  },
+  {
+   "product": "USD T-bill unhedged (UIP: E[s] = CIP points)",
+   "gross_pct": 2.7931397212352502,
+   "tax": 0.314,
+   "after_tax_pct": null,
+   "note": "same as hedged in expectation, with the FX risk",
+   "one_in_20_loss_pct": null,
+   "eur_yr_2k": null,
+   "eur_yr_50k": null
+  }
+ ],
+ "strategies": [
+  {
+   "id": "CARRY_KHL",
+   "m": 1.6867089293733606,
+   "s": 0.6951322678876364,
+   "usd_share_eur_margin": 0.5,
+   "usd_excess_over_bill": 0.46778105788543156,
+   "unhedged_after_tax_excess_vs_livret_a": 0.6913289008925909,
+   "unhedged_p_gt_livret_a": 0.9264358908238696,
+   "unhedged_after_tax_excess_vs_mmf_after_tax": 0.7163508187008103,
+   "unhedged_p_gt_mmf_after_tax": 0.9334801428495583,
+   "hedged_xyz_after_tax_excess_vs_livret_a": 0.41275980593883604,
+   "hedged_xyz_p_gt_livret_a": 0.8066389829848588,
+   "hedged_xyz_after_tax_excess_vs_mmf_after_tax": 0.4377817237470553,
+   "hedged_xyz_p_gt_mmf_after_tax": 0.8207035043177151,
+   "hedged_orderly_band_after_tax_excess_vs_livret_a": 0.6800521885638238,
+   "hedged_orderly_band_p_gt_livret_a": 0.9230805914465798,
+   "hedged_orderly_band_after_tax_excess_vs_mmf_after_tax": 0.7050741063720432,
+   "hedged_orderly_band_p_gt_mmf_after_tax": 0.9303729589828184,
+   "hedged_cip_after_tax_excess_vs_livret_a": 0.5357152503924205,
+   "hedged_cip_p_gt_livret_a": 0.8693705816043034,
+   "hedged_cip_after_tax_excess_vs_mmf_after_tax": 0.5607371682006399,
+   "hedged_cip_p_gt_mmf_after_tax": 0.8801811679571618
+  },
+  {
+   "id": "VAULT_LLP",
+   "m": 0.555816691,
+   "s": 0.4165376949675949,
+   "usd_share_eur_margin": 1.0,
+   "usd_excess_over_bill": -0.663111180487929,
+   "unhedged_after_tax_excess_vs_livret_a": -0.0844631746315343,
+   "unhedged_p_gt_livret_a": 0.3837718037200466,
+   "unhedged_after_tax_excess_vs_mmf_after_tax": -0.059441256823315025,
+   "unhedged_p_gt_mmf_after_tax": 0.417605840385256,
+   "hedged_xyz_after_tax_excess_vs_livret_a": -0.6416013645390444,
+   "hedged_xyz_p_gt_livret_a": 0.012372370926551057,
+   "hedged_xyz_after_tax_excess_vs_mmf_after_tax": -0.6165794467308251,
+   "hedged_xyz_p_gt_mmf_after_tax": 0.015471802621328226,
+   "hedged_orderly_band_after_tax_excess_vs_livret_a": -0.10701659928906854,
+   "hedged_orderly_band_p_gt_livret_a": 0.35400947550012296,
+   "hedged_orderly_band_after_tax_excess_vs_mmf_after_tax": -0.08199468148084926,
+   "hedged_orderly_band_p_gt_mmf_after_tax": 0.3870750422625495,
+   "hedged_cip_after_tax_excess_vs_livret_a": -0.39569047563187504,
+   "hedged_cip_p_gt_livret_a": 0.08306163491322847,
+   "hedged_cip_after_tax_excess_vs_mmf_after_tax": -0.37066855782365576,
+   "hedged_cip_p_gt_mmf_after_tax": 0.09728099351122774
+  },
+  {
+   "id": "VAULT_HLP",
+   "m": 0.531748576,
+   "s": 0.537631968994453,
+   "usd_share_eur_margin": 1.0,
+   "usd_excess_over_bill": -0.687179295487929,
+   "unhedged_after_tax_excess_vs_livret_a": -0.10097390152153429,
+   "unhedged_p_gt_livret_a": 0.39212727898582456,
+   "unhedged_after_tax_excess_vs_mmf_after_tax": -0.07595198371331502,
+   "unhedged_p_gt_mmf_after_tax": 0.41842088777868647,
+   "hedged_xyz_after_tax_excess_vs_livret_a": -0.6581120914290444,
+   "hedged_xyz_p_gt_livret_a": 0.037179861009343604,
+   "hedged_xyz_after_tax_excess_vs_mmf_after_tax": -0.6330901736208251,
+   "hedged_xyz_p_gt_mmf_after_tax": 0.04303074356879205,
+   "hedged_orderly_band_after_tax_excess_vs_livret_a": -0.12352732617906853,
+   "hedged_orderly_band_p_gt_livret_a": 0.368839006414434,
+   "hedged_orderly_band_after_tax_excess_vs_mmf_after_tax": -0.09850540837084926,
+   "hedged_orderly_band_p_gt_mmf_after_tax": 0.3947015322212113,
+   "hedged_cip_after_tax_excess_vs_livret_a": -0.41220120252187503,
+   "hedged_cip_p_gt_livret_a": 0.1318614241494674,
+   "hedged_cip_after_tax_excess_vs_mmf_after_tax": -0.38717928471365576,
+   "hedged_cip_p_gt_mmf_after_tax": 0.14690706967578931
+  },
+  {
+   "id": "ORDERLY_CLAMP",
+   "m": 0.1348262434246575,
+   "s": 0.14012417961007984,
+   "usd_share_eur_margin": 1.0,
+   "usd_excess_over_bill": -1.0841016280632716,
+   "unhedged_after_tax_excess_vs_livret_a": -0.3732626216682192,
+   "unhedged_p_gt_livret_a": 5.156897595825794e-05,
+   "unhedged_after_tax_excess_vs_mmf_after_tax": -0.34824070385999994,
+   "unhedged_p_gt_mmf_after_tax": 0.00014572510088762823,
+   "hedged_xyz_after_tax_excess_vs_livret_a": -0.9304008115757294,
+   "hedged_xyz_p_gt_livret_a": 1.850636494723587e-22,
+   "hedged_xyz_after_tax_excess_vs_mmf_after_tax": -0.90537889376751,
+   "hedged_xyz_p_gt_mmf_after_tax": 2.2824977584102536e-21,
+   "hedged_orderly_band_after_tax_excess_vs_livret_a": -0.3958160463257535,
+   "hedged_orderly_band_p_gt_livret_a": 1.9132442745359234e-05,
+   "hedged_orderly_band_after_tax_excess_vs_mmf_after_tax": -0.37079412851753424,
+   "hedged_orderly_band_p_gt_mmf_after_tax": 5.7297743085362255e-05,
+   "hedged_cip_after_tax_excess_vs_livret_a": -0.6844899226685599,
+   "hedged_cip_p_gt_livret_a": 5.364435881938337e-13,
+   "hedged_cip_after_tax_excess_vs_mmf_after_tax": -0.6594680048603407,
+   "hedged_cip_p_gt_mmf_after_tax": 3.4307078516332128e-12
+  }
+ ],
+ "implementations": [
+  {
+   "stake": 2000.0,
+   "label": "A",
+   "implementation": "all USDC, unhedged",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3668,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 48.554193390222835,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 14.554193390222835,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 4.042118927548354,
+   "one_in_20_loss_eur": 80.84237855096708,
+   "cvar95_pct": 9.999999999999995,
+   "p_loss20": 0.0011,
+   "pre_tax_eur_yr": 69.4018639347535,
+   "growth_by_h": {
+    "0.0": 0.023148759292936878
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3668055845206173,
+     "after_tax_eur_yr": 48.554193390222835,
+     "one_in_20_loss_pct": 4.042118927548354,
+     "cvar95_pct": 9.999999999999995
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "B",
+   "implementation": "EUR margin on Kraken, HL half unhedged",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3859,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 50.77052085085604,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 16.770520850856037,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.2340866743303907,
+   "one_in_20_loss_eur": 64.68173348660781,
+   "cvar95_pct": 10.0,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 71.2739355774196,
+   "growth_by_h": {
+    "0.0": 0.024335060070918936
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38585362488847424,
+     "after_tax_eur_yr": 50.770520850856045,
+     "one_in_20_loss_pct": 3.2340866743303907,
+     "cvar95_pct": 10.0
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "B2",
+   "implementation": "B with a USD buffer of 20% of the Kraken notional (no interest on uncovered losses)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3814,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 50.24743379242317,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 16.247433792423173,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.4083301683897482,
+   "one_in_20_loss_eur": 68.16660336779496,
+   "cvar95_pct": 10.000000000000039,
+   "p_loss20": 0.00115,
+   "pre_tax_eur_yr": 70.83649583159169,
+   "growth_by_h": {
+    "0.0": 0.024053278675630084
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.381428684433769,
+     "after_tax_eur_yr": 50.24743379242317,
+     "one_in_20_loss_pct": 3.4083301683897482,
+     "cvar95_pct": 10.000000000000039
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "C",
+   "implementation": "B + long xyz:EUR on Hyperliquid (measured funding + fees)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3859,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 50.77052085085604,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 16.770520850856037,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.2340866743303907,
+   "one_in_20_loss_eur": 64.68173348660781,
+   "cvar95_pct": 10.0,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 71.2739355774196,
+   "growth_by_h": {
+    "0.0": 0.024335060070918936,
+    "0.25": 0.023393569630438635,
+    "0.5": 0.022418051743485632,
+    "0.75": 0.02141323830677,
+    "1.0": 0.020387458638108962
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38585362488847424,
+     "after_tax_eur_yr": 50.770520850856045,
+     "one_in_20_loss_pct": 3.2340866743303907,
+     "cvar95_pct": 10.0
+    },
+    "0.25": {
+     "w_carry": 0.3837985387430686,
+     "after_tax_eur_yr": 48.7783601303605,
+     "one_in_20_loss_pct": 3.232313908607038,
+     "cvar95_pct": 10.00000000000002
+    },
+    "0.5": {
+     "w_carry": 0.38089404869268206,
+     "after_tax_eur_yr": 46.72790570402208,
+     "one_in_20_loss_pct": 3.2001050959997253,
+     "cvar95_pct": 10.000000000000004
+    },
+    "0.75": {
+     "w_carry": 0.3770778157363639,
+     "after_tax_eur_yr": 44.628360444804144,
+     "one_in_20_loss_pct": 3.3036331909752277,
+     "cvar95_pct": 10.000000000000005
+    },
+    "1.0": {
+     "w_carry": 0.3726601980408099,
+     "after_tax_eur_yr": 42.49876910323248,
+     "one_in_20_loss_pct": 3.3957656038604496,
+     "cvar95_pct": 10.0
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "D",
+   "implementation": "B + long EURUSD at the CIP cost (forward-equivalent)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3859,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 50.77052085085604,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 16.770520850856037,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.2340866743303907,
+   "one_in_20_loss_eur": 64.68173348660781,
+   "cvar95_pct": 10.0,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 71.2739355774196,
+   "growth_by_h": {
+    "0.0": 0.024335060070918936,
+    "0.25": 0.02388388818504648,
+    "0.5": 0.023385060018679748,
+    "0.75": 0.02284199276509971,
+    "1.0": 0.022262208004606304
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38585362488847424,
+     "after_tax_eur_yr": 50.770520850856045,
+     "one_in_20_loss_pct": 3.2340866743303907,
+     "cvar95_pct": 10.0
+    },
+    "0.25": {
+     "w_carry": 0.38586874481924854,
+     "after_tax_eur_yr": 49.793760496580546,
+     "one_in_20_loss_pct": 3.1958090669941277,
+     "cvar95_pct": 10.000000000000014
+    },
+    "0.5": {
+     "w_carry": 0.38499381016176193,
+     "after_tax_eur_yr": 48.728446471413704,
+     "one_in_20_loss_pct": 3.126914277668761,
+     "cvar95_pct": 10.000000000000009
+    },
+    "0.75": {
+     "w_carry": 0.38313647312503357,
+     "after_tax_eur_yr": 47.58109140766865,
+     "one_in_20_loss_pct": 3.1960400349962383,
+     "cvar95_pct": 10.000000000000005
+    },
+    "1.0": {
+     "w_carry": 0.38059072156752727,
+     "after_tax_eur_yr": 46.36928396708152,
+     "one_in_20_loss_pct": 3.2552219221635923,
+     "cvar95_pct": 10.000000000000016
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "E",
+   "implementation": "B + long Orderly EURUSD, zero funding in its band (fees + spread)",
+   "leverage": 1.5,
+   "h": 0.75,
+   "weights": {
+    "CARRY_KHL": 0.3905,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 51.1498958031743,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 17.149895803174303,
+   "hedge_cost_eur_yr_pre_tax": 0.35145171567864697,
+   "hedge_notional_eur": 292.87642973220574,
+   "one_in_20_loss_pct": 3.065240395630102,
+   "one_in_20_loss_eur": 61.304807912602044,
+   "cvar95_pct": 9.999999999999968,
+   "p_loss20": 0.00135,
+   "pre_tax_eur_yr": 71.39706998630719,
+   "growth_by_h": {
+    "0.0": 0.024335060070918936,
+    "0.25": 0.02446465390337058,
+    "0.5": 0.024541393047266057,
+    "0.75": 0.024565625409227233,
+    "1.0": 0.024543754527776053
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38585362488847424,
+     "after_tax_eur_yr": 50.770520850856045,
+     "one_in_20_loss_pct": 3.2340866743303907,
+     "cvar95_pct": 10.0
+    },
+    "0.25": {
+     "w_carry": 0.38832763016563493,
+     "after_tax_eur_yr": 50.9972411823546,
+     "one_in_20_loss_pct": 3.152450475235076,
+     "cvar95_pct": 9.999999999999986
+    },
+    "0.5": {
+     "w_carry": 0.3899205571429825,
+     "after_tax_eur_yr": 51.123671229324295,
+     "one_in_20_loss_pct": 3.0389597354387488,
+     "cvar95_pct": 10.000000000000009
+    },
+    "0.75": {
+     "w_carry": 0.3905019063096077,
+     "after_tax_eur_yr": 51.14989580317429,
+     "one_in_20_loss_pct": 3.065240395630102,
+     "cvar95_pct": 9.999999999999968
+    },
+    "1.0": {
+     "w_carry": 0.39034205290860213,
+     "after_tax_eur_yr": 51.091254742573945,
+     "one_in_20_loss_pct": 3.082410126888833,
+     "cvar95_pct": 10.000000000000004
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "G",
+   "implementation": "D under UIP (E[s] = CIP points)",
+   "leverage": 1.5,
+   "h": 1.0,
+   "weights": {
+    "CARRY_KHL": 0.3865,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 46.05640444519644,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 12.056404445196442,
+   "hedge_cost_eur_yr_pre_tax": 6.399640744052722,
+   "hedge_notional_eur": 386.46410220751983,
+   "one_in_20_loss_pct": 3.26454823363668,
+   "one_in_20_loss_eur": 65.2909646727336,
+   "cvar95_pct": 10.000000000000014,
+   "p_loss20": 0.00135,
+   "pre_tax_eur_yr": 64.1306311725104,
+   "growth_by_h": {
+    "0.0": 0.021723775203595197,
+    "0.25": 0.021892859475900823,
+    "0.5": 0.02201272708106763,
+    "0.75": 0.02208349158063672,
+    "1.0": 0.02211083282427456
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3814009164784475,
+     "after_tax_eur_yr": 45.365681173020114,
+     "one_in_20_loss_pct": 3.42291158106863,
+     "cvar95_pct": 10.000000000000005
+    },
+    "0.25": {
+     "w_carry": 0.383963488633579,
+     "after_tax_eur_yr": 45.674146462732125,
+     "one_in_20_loss_pct": 3.341522736523555,
+     "cvar95_pct": 9.999999999999988
+    },
+    "0.5": {
+     "w_carry": 0.3856823083629295,
+     "after_tax_eur_yr": 45.889995444670376,
+     "one_in_20_loss_pct": 3.2286410889507393,
+     "cvar95_pct": 10.00000000000002
+    },
+    "0.75": {
+     "w_carry": 0.38642983106329487,
+     "after_tax_eur_yr": 46.012870064211995,
+     "one_in_20_loss_pct": 3.251193130574386,
+     "cvar95_pct": 10.000000000000012
+    },
+    "1.0": {
+     "w_carry": 0.38646410220751976,
+     "after_tax_eur_yr": 46.05640444519644,
+     "one_in_20_loss_pct": 3.26454823363668,
+     "cvar95_pct": 10.000000000000014
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 2000.0,
+   "label": "H",
+   "implementation": "C under UIP (E[s] = CIP points)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3814,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 45.36568117302012,
+   "cash_after_tax_eur_yr": 34.0,
+   "over_cash_eur_yr": 11.365681173020121,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.42291158106863,
+   "one_in_20_loss_eur": 68.4582316213726,
+   "cvar95_pct": 10.000000000000005,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 63.7031505081547,
+   "growth_by_h": {
+    "0.0": 0.021723775203595197,
+    "0.25": 0.021410806143309393,
+    "0.5": 0.02105226060785434,
+    "0.75": 0.02064979790568227,
+    "1.0": 0.020210153373573455
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3814009164784475,
+     "after_tax_eur_yr": 45.365681173020114,
+     "one_in_20_loss_pct": 3.42291158106863,
+     "cvar95_pct": 10.000000000000005
+    },
+    "0.25": {
+     "w_carry": 0.3819136213837266,
+     "after_tax_eur_yr": 44.67821618805598,
+     "one_in_20_loss_pct": 3.377070372901353,
+     "cvar95_pct": 10.000000000000014
+    },
+    "0.5": {
+     "w_carry": 0.38156794863516424,
+     "after_tax_eur_yr": 43.90620150524113,
+     "one_in_20_loss_pct": 3.3008762052673606,
+     "cvar95_pct": 10.000000000000004
+    },
+    "0.75": {
+     "w_carry": 0.3802674058536951,
+     "after_tax_eur_yr": 43.05257172005063,
+     "one_in_20_loss_pct": 3.358816854841287,
+     "cvar95_pct": 9.999999999999993
+    },
+    "1.0": {
+     "w_carry": 0.37828954662802194,
+     "after_tax_eur_yr": 42.133079753942944,
+     "one_in_20_loss_pct": 3.4070176751777046,
+     "cvar95_pct": 10.000000000000005
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     2000.0,
+     1.7000000000000002
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "A",
+   "implementation": "all USDC, unhedged",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3663,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1213.313041275947,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 377.0582062759469,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 4.050990435658478,
+   "one_in_20_loss_eur": 2025.495217829239,
+   "cvar95_pct": 10.00000000000002,
+   "p_loss20": 0.00105,
+   "pre_tax_eur_yr": 1725.0178616765827,
+   "growth_by_h": {
+    "0.0": 0.022970338393688085
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3662593972640523,
+     "after_tax_eur_yr": 1204.602172124142,
+     "one_in_20_loss_pct": 4.050990435658478,
+     "cvar95_pct": 10.00000000000002
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "B",
+   "implementation": "EUR margin on Kraken, HL half unhedged",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3853,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1268.657476226398,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 432.40264122639803,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.243858738837449,
+   "one_in_20_loss_eur": 1621.9293694187245,
+   "cvar95_pct": 10.000000000000043,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 1772.0533097842163,
+   "growth_by_h": {
+    "0.0": 0.02416036914425351
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38529633331065066,
+     "after_tax_eur_yr": 1260.2082729016481,
+     "one_in_20_loss_pct": 3.243858738837449,
+     "cvar95_pct": 10.000000000000043
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "B2",
+   "implementation": "B with a USD buffer of 20% of the Kraken notional (no interest on uncovered losses)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3809,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1255.5949665054968,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 419.34013150549674,
+   "hedge_cost_eur_yr_pre_tax": -0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.41791906654446,
+   "one_in_20_loss_eur": 1708.95953327223,
+   "cvar95_pct": 10.000000000000018,
+   "p_loss20": 0.00115,
+   "pre_tax_eur_yr": 1761.062753584353,
+   "growth_by_h": {
+    "0.0": 0.02387772251079425
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3808738203550518,
+     "after_tax_eur_yr": 1247.0849750104576,
+     "one_in_20_loss_pct": 3.41791906654446,
+     "cvar95_pct": 10.000000000000018
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "C",
+   "implementation": "B + long xyz:EUR on Hyperliquid (measured funding + fees)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3853,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1268.657476226398,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 432.40264122639803,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.243858738837449,
+   "one_in_20_loss_eur": 1621.9293694187245,
+   "cvar95_pct": 10.000000000000043,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 1772.0533097842163,
+   "growth_by_h": {
+    "0.0": 0.02416036914425351,
+    "0.25": 0.0232194560247869,
+    "0.5": 0.022244335341729093,
+    "0.75": 0.021239720933463397,
+    "1.0": 0.020214024857843203
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38529633331065066,
+     "after_tax_eur_yr": 1260.2082729016481,
+     "one_in_20_loss_pct": 3.243858738837449,
+     "cvar95_pct": 10.000000000000043
+    },
+    "0.25": {
+     "w_carry": 0.38324236312751586,
+     "after_tax_eur_yr": 1210.4461720719332,
+     "one_in_20_loss_pct": 3.2421211944556694,
+     "cvar95_pct": 10.000000000000012
+    },
+    "0.5": {
+     "w_carry": 0.3803394841446095,
+     "after_tax_eur_yr": 1159.2170251563239,
+     "one_in_20_loss_pct": 3.210005436152906,
+     "cvar95_pct": 10.000000000000012
+    },
+    "0.75": {
+     "w_carry": 0.37652542826505564,
+     "after_tax_eur_yr": 1106.7500087738365,
+     "one_in_20_loss_pct": 3.3134428084446657,
+     "cvar95_pct": 9.999999999999991
+    },
+    "1.0": {
+     "w_carry": 0.37211041621349444,
+     "after_tax_eur_yr": 1053.5253279437964,
+     "one_in_20_loss_pct": 3.405508764180296,
+     "cvar95_pct": 10.000000000000023
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "D",
+   "implementation": "B + long EURUSD at the CIP cost (forward-equivalent)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3853,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1268.657476226398,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 432.40264122639803,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.243858738837449,
+   "one_in_20_loss_eur": 1621.9293694187245,
+   "cvar95_pct": 10.000000000000043,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 1772.0533097842163,
+   "growth_by_h": {
+    "0.0": 0.02416036914425351,
+    "0.25": 0.02370974326158053,
+    "0.5": 0.023211275661935905,
+    "0.75": 0.022668355767289854,
+    "1.0": 0.022088583133127494
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38529633331065066,
+     "after_tax_eur_yr": 1260.2082729016481,
+     "one_in_20_loss_pct": 3.243858738837449,
+     "cvar95_pct": 10.000000000000043
+    },
+    "0.25": {
+     "w_carry": 0.3853114451045022,
+     "after_tax_eur_yr": 1235.8247543546697,
+     "one_in_20_loss_pct": 3.2056361745713886,
+     "cvar95_pct": 10.000000000000009
+    },
+    "0.5": {
+     "w_carry": 0.384436983068874,
+     "after_tax_eur_yr": 1209.2175926608743,
+     "one_in_20_loss_pct": 3.1368550098076273,
+     "cvar95_pct": 10.00000000000002
+    },
+    "0.75": {
+     "w_carry": 0.3825806612556647,
+     "after_tax_eur_yr": 1180.548206006612,
+     "one_in_20_loss_pct": 3.2059104649148837,
+     "cvar95_pct": 10.000000000000004
+    },
+    "1.0": {
+     "w_carry": 0.3800363275564395,
+     "after_tax_eur_yr": 1150.2601479570724,
+     "one_in_20_loss_pct": 3.2650468189899065,
+     "cvar95_pct": 9.999999999999977
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "E",
+   "implementation": "B + long Orderly EURUSD, zero funding in its band (fees + spread)",
+   "leverage": 1.5,
+   "h": 0.75,
+   "weights": {
+    "CARRY_KHL": 0.3899,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1278.1328318160477,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 441.8779968160476,
+   "hedge_cost_eur_yr_pre_tax": 8.773698686394216,
+   "hedge_notional_eur": 7311.415571995178,
+   "one_in_20_loss_pct": 3.075180627434814,
+   "one_in_20_loss_eur": 1537.5903137174068,
+   "cvar95_pct": 10.000000000000034,
+   "p_loss20": 0.0013,
+   "pre_tax_eur_yr": 1775.2012871302052,
+   "growth_by_h": {
+    "0.0": 0.02416036914425351,
+    "0.25": 0.024290479657395975,
+    "0.5": 0.024367557481919933,
+    "0.75": 0.024391911386287875,
+    "1.0": 0.024370014880386093
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.38529633331065066,
+     "after_tax_eur_yr": 1260.2082729016481,
+     "one_in_20_loss_pct": 3.243858738837449,
+     "cvar95_pct": 10.000000000000043
+    },
+    "0.25": {
+     "w_carry": 0.38776902147915837,
+     "after_tax_eur_yr": 1265.9045511219333,
+     "one_in_20_loss_pct": 3.162300664478588,
+     "cvar95_pct": 9.999999999999998
+    },
+    "0.5": {
+     "w_carry": 0.38936111564283554,
+     "after_tax_eur_yr": 1269.0842405572057,
+     "one_in_20_loss_pct": 3.048947141172694,
+     "cvar95_pct": 10.000000000000018
+    },
+    "0.75": {
+     "w_carry": 0.3899421638397423,
+     "after_tax_eur_yr": 1269.747486198482,
+     "one_in_20_loss_pct": 3.075180627434814,
+     "cvar95_pct": 10.000000000000034
+    },
+    "1.0": {
+     "w_carry": 0.3897823930379132,
+     "after_tax_eur_yr": 1268.2812045983187,
+     "one_in_20_loss_pct": 3.0923283445777017,
+     "cvar95_pct": 10.000000000000025
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "G",
+   "implementation": "D under UIP (E[s] = CIP points)",
+   "leverage": 1.5,
+   "h": 1.0,
+   "weights": {
+    "CARRY_KHL": 0.3859,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1150.9752141205463,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 314.7203791205462,
+   "hedge_cost_eur_yr_pre_tax": 159.76017161594612,
+   "hedge_notional_eur": 9647.662073758318,
+   "one_in_20_loss_pct": 3.2742666462636683,
+   "one_in_20_loss_eur": 1637.1333231318342,
+   "cvar95_pct": 9.999999999999998,
+   "p_loss20": 0.00135,
+   "pre_tax_eur_yr": 1593.7380944958957,
+   "growth_by_h": {
+    "0.0": 0.021551123187156192,
+    "0.25": 0.021720684288469322,
+    "0.5": 0.021840862251761597,
+    "0.75": 0.021911733098114717,
+    "1.0": 0.021939042276780008
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3808460679236968,
+     "after_tax_eur_yr": 1125.2182966008083,
+     "one_in_20_loss_pct": 3.4324796965241613,
+     "cvar95_pct": 10.000000000000009
+    },
+    "0.25": {
+     "w_carry": 0.3834072227133668,
+     "after_tax_eur_yr": 1132.955670014419,
+     "one_in_20_loss_pct": 3.351169184927704,
+     "cvar95_pct": 9.999999999999995
+    },
+    "0.5": {
+     "w_carry": 0.38512510905564645,
+     "after_tax_eur_yr": 1138.368889234177,
+     "one_in_20_loss_pct": 3.2384237427380307,
+     "cvar95_pct": 10.000000000000012
+    },
+    "0.75": {
+     "w_carry": 0.3858722301550472,
+     "after_tax_eur_yr": 1141.4471132646918,
+     "one_in_20_loss_pct": 3.2609313560877253,
+     "cvar95_pct": 10.0
+    },
+    "1.0": {
+     "w_carry": 0.3859064829503327,
+     "after_tax_eur_yr": 1142.5343974032683,
+     "one_in_20_loss_pct": 3.2742666462636683,
+     "cvar95_pct": 9.999999999999998
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  },
+  {
+   "stake": 50000.0,
+   "label": "H",
+   "implementation": "C under UIP (E[s] = CIP points)",
+   "leverage": 1.5,
+   "h": 0.0,
+   "weights": {
+    "CARRY_KHL": 0.3808,
+    "VAULT_LLP": 0.0,
+    "VAULT_HLP": 0.0,
+    "ORDERLY_CLAMP": 0.0
+   },
+   "after_tax_eur_yr": 1133.7286695575958,
+   "cash_after_tax_eur_yr": 836.2548350000001,
+   "over_cash_eur_yr": 297.47383455759575,
+   "hedge_cost_eur_yr_pre_tax": 0.0,
+   "hedge_notional_eur": 0.0,
+   "one_in_20_loss_pct": 3.4324796965241613,
+   "one_in_20_loss_eur": 1716.2398482620806,
+   "cvar95_pct": 10.000000000000009,
+   "p_loss20": 0.00125,
+   "pre_tax_eur_yr": 1582.988112444448,
+   "growth_by_h": {
+    "0.0": 0.021551123187156192,
+    "0.25": 0.021238669274550592,
+    "0.5": 0.02088046353000323,
+    "0.75": 0.020478137998093653,
+    "1.0": 0.02003849997212123
+   },
+   "by_h": {
+    "0.0": {
+     "w_carry": 0.3808460679236968,
+     "after_tax_eur_yr": 1125.2182966008083,
+     "one_in_20_loss_pct": 3.4324796965241613,
+     "cvar95_pct": 10.000000000000009
+    },
+    "0.25": {
+     "w_carry": 0.38135848678030404,
+     "after_tax_eur_yr": 1108.0640391605816,
+     "one_in_20_loss_pct": 3.386697202650734,
+     "cvar95_pct": 10.000000000000004
+    },
+    "0.5": {
+     "w_carry": 0.38101300675401006,
+     "after_tax_eur_yr": 1088.7867766323877,
+     "one_in_20_loss_pct": 3.310619225806774,
+     "cvar95_pct": 10.000000000000005
+    },
+    "0.75": {
+     "w_carry": 0.3797131940938019,
+     "after_tax_eur_yr": 1067.4585120793365,
+     "one_in_20_loss_pct": 3.3684958905461566,
+     "cvar95_pct": 10.000000000000002
+    },
+    "1.0": {
+     "w_carry": 0.37773646047335663,
+     "after_tax_eur_yr": 1044.4766003343937,
+     "one_in_20_loss_pct": 3.416657083071248,
+     "cvar95_pct": 10.0
+    }
+   },
+   "cash_ladder": [
+    [
+     "livret_a",
+     22950.0,
+     1.7000000000000002
+    ],
+    [
+     "ldds",
+     12000.0,
+     1.7000000000000002
+    ],
+    [
+     "mmf",
+     15050.0,
+     1.6086699999999998
+    ]
+   ]
+  }
+ ]
+}
