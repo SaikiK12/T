@@ -428,3 +428,5 @@ F336,resolve,R871-pass,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,CPPI m
 F337,resolve,R872-pass,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,0 near-liquidation days at 2x with or without G3 on both books; +8.6 / +35.6 transfers a year
 F338,resolve,R873-cap,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,1,"f* 3.0 at the venue cap, f*/2 1.5 < 2 (the frozen rule); nothing below 3x binds in the seen data"
 F339,resolve,R874-w,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,"sleeve 3.8% of 10k at 1.5x (q99 43%, venue failures)"
+F348,resolve,R871-gap,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,0,orchestrator resolve (SIZING had no id left): no floor breach at m 4 on the 297-day path
+F349,resolve,R871-netting,2026-12-23,,,experiments/x_sizing_v1/FINDINGS.md,1,orchestrator resolve (SIZING had no id left): mixed-book p99 adverse excursion / one-direction = 0.40 (Kraken) and 0.39 (HL)
