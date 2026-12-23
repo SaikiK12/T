@@ -150,3 +150,16 @@ The core is the ladder after tax. The sleeve is CARRY_KHL alone at 1.5x (T3's ru
 - The allocator's CARRY_KHL tail is still the one-direction basket's. Wiring M1103's netted tail in would change the
   v2 defaults, so it is proposed, not done.
 - Rows at or after 2026-10-01 were never parsed; nothing places orders.
+
+## Note added by the orchestrator (2026-12-23): the account paths are zero-filled before 2026-06-01
+ALLOCATOR4 found the bug (`docs/reviews/allocator_v4_20261223.md`). `scripts/run_x_sizing.py` (lines 128 and 131)
+reindexes the hourly candles with `ffill().bfill()`, but its candle inputs (`data/tail_evt_20261222`, Kraken trade and
+HL 1h) start in 2026-06. `results/accounts_daily.csv` therefore shows zero account moves on 175 of its 297 days
+(2025-12-08..2026-05-31). Every account-path statistic above was computed with those artificial zeros: the daily sd,
+the p99 adverse excursion, the near-liquidation counts, transfers a year and the Kelly step's per-side jumps. Their
+daily exceedance frequencies are diluted by about 297/122.
+
+On the 122 priced days, allocator v4 puts the Hyperliquid account's liquidation at 2x in about 1.7% of years instead of
+0.6%. This lane's frozen files stay as they are. A corrected SIZING needs a new lane with hourly candles from
+2025-12 (rows before 2026-10-01). Until then, read this lane's tail and leverage numbers as understated. The
+allocator's numbers are fitted on priced days only (`--tail-fit priced`, M1315).
