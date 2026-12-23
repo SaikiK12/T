@@ -1,0 +1,289 @@
+{
+ "label": "post hoc (after the frozen read; not deciding)",
+ "P1_book_by_year": {
+  "2023": {
+   "mean": 3.5806,
+   "se": 1.8953,
+   "t": 1.8892,
+   "n": 195,
+   "clusters": 7,
+   "first": "2023-06-20",
+   "last": "2023-12-31"
+  },
+  "2024": {
+   "mean": 5.5575,
+   "se": 1.0659,
+   "t": 5.2137,
+   "n": 364,
+   "clusters": 12,
+   "first": "2024-01-01",
+   "last": "2024-12-31"
+  },
+  "2025": {
+   "mean": 1.6477,
+   "se": 0.4047,
+   "t": 4.0714,
+   "n": 361,
+   "clusters": 12,
+   "first": "2025-01-01",
+   "last": "2025-12-31"
+  },
+  "2026": {
+   "mean": 0.4752,
+   "se": 0.2576,
+   "t": 1.8444,
+   "n": 272,
+   "clusters": 9,
+   "first": "2026-01-01",
+   "last": "2026-09-29"
+  }
+ },
+ "P1_book_2026_vs_hurdle": {
+  "mean": -0.2038,
+  "se": 0.2576,
+  "t": -0.791,
+  "n": 272,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-29"
+ },
+ "P1_book_2026": {
+  "mean": 0.4752,
+  "se": 0.2576,
+  "t": 1.8444,
+  "n": 272,
+  "clusters": 9,
+  "first": "2026-01-01",
+  "last": "2026-09-29"
+ },
+ "P2_quarterly_means": {
+  "2023Q2": 2.305,
+  "2023Q3": 1.869,
+  "2023Q4": 5.445,
+  "2024Q1": 9.862,
+  "2024Q2": 4.441,
+  "2024Q3": 1.678,
+  "2024Q4": 6.377,
+  "2025Q1": 2.159,
+  "2025Q2": 1.664,
+  "2025Q3": 2.903,
+  "2025Q4": -0.085,
+  "2026Q1": -0.105,
+  "2026Q2": 0.191,
+  "2026Q3": 1.333
+ },
+ "P2_half_life_months": 14.89,
+ "P3_profile_2025_on": {
+  "months": 21,
+  "month_mean_bp": 34.48,
+  "month_skew": -0.361,
+  "worst_month_bp": -55.6,
+  "worst_month": "2025-11",
+  "best_month_bp": 106.9,
+  "year_after_tax_p05_pct": 1.318,
+  "p_beat_livret_a": 0.8951,
+  "p_loss_year": 0.0009
+ },
+ "P3_profile_2026": {
+  "months": 9,
+  "month_mean_bp": 14.36,
+  "month_skew": -0.518,
+  "worst_month_bp": -31.2,
+  "worst_month": "2026-02",
+  "best_month_bp": 43.3,
+  "year_after_tax_p05_pct": 0.288,
+  "p_beat_livret_a": 0.1641,
+  "p_loss_year": 0.0162
+ },
+ "P4_ETH_staking_only_floor": {
+  "full": {
+   "mean": -0.1892,
+   "se": 0.1109,
+   "t": -1.7055,
+   "n": 1198,
+   "clusters": 40,
+   "first": "2023-06-20",
+   "last": "2026-09-29"
+  },
+  "from_2025": {
+   "mean": -0.2633,
+   "se": 0.14,
+   "t": -1.8798,
+   "n": 637,
+   "clusters": 21,
+   "first": "2025-01-01",
+   "last": "2026-09-29"
+  }
+ },
+ "P1_ETH_2026_components": {
+  "stake": 0.4515,
+  "basis": 0.1108,
+  "funding": 0.8751,
+  "liq_pnl": 0.0,
+  "event_cost": 0.3674,
+  "amort": 0.0811,
+  "hazard": 0.391,
+  "net": 0.5979
+ },
+ "P4_SOL_staking_only_floor": {
+  "full": {
+   "mean": 0.2331,
+   "se": 0.2366,
+   "t": 0.9853,
+   "n": 1192,
+   "clusters": 40,
+   "first": "2023-06-20",
+   "last": "2026-09-29"
+  },
+  "from_2025": {
+   "mean": 0.1226,
+   "se": 0.1799,
+   "t": 0.6814,
+   "n": 633,
+   "clusters": 21,
+   "first": "2025-01-01",
+   "last": "2026-09-29"
+  }
+ },
+ "P1_SOL_2026_components": {
+  "stake": 1.0197,
+  "basis": 0.1568,
+  "funding": 0.1636,
+  "liq_pnl": 0.0,
+  "event_cost": 0.5334,
+  "amort": 0.0967,
+  "hazard": 0.3576,
+  "net": 0.3524
+ },
+ "P5_drift_vs_apybase_same_days": {
+  "WSTETH": {
+   "days": 1198,
+   "first": "2023-06-20",
+   "ratio_drift_pct_yr": 3.007,
+   "apybase_pct_yr": 2.978
+  },
+  "WEETH": {
+   "days": 846,
+   "first": "2024-06-05",
+   "ratio_drift_pct_yr": 2.615,
+   "apybase_pct_yr": 2.579
+  },
+  "RETH": {
+   "days": 1197,
+   "first": "2023-06-20",
+   "ratio_drift_pct_yr": 2.6,
+   "apybase_pct_yr": 2.682
+  },
+  "CBETH": {
+   "days": 1197,
+   "first": "2023-06-20",
+   "ratio_drift_pct_yr": 2.829,
+   "apybase_pct_yr": 2.768
+  },
+  "JITOSOL": {
+   "days": 552,
+   "first": "2025-03-26",
+   "ratio_drift_pct_yr": 6.043,
+   "apybase_pct_yr": 6.244
+  },
+  "JUPSOL": {
+   "days": 580,
+   "first": "2025-02-26",
+   "ratio_drift_pct_yr": 6.797,
+   "apybase_pct_yr": 6.939
+  },
+  "MSOL": {
+   "days": 580,
+   "first": "2025-02-26",
+   "ratio_drift_pct_yr": 6.451,
+   "apybase_pct_yr": 6.766
+  }
+ },
+ "P6_below_floor_share": {
+  "hyperliquid": {
+   "all_coins": {
+    "2023": 0.414,
+    "2024": 0.173,
+    "2025": 0.414,
+    "2026": 0.466
+   },
+   "coins": 233,
+   "ETHUSDT": {
+    "2023": 0.257,
+    "2024": 0.127,
+    "2025": 0.347,
+    "2026": 0.491
+   },
+   "SOLUSDT": {
+    "2023": 0.441,
+    "2024": 0.106,
+    "2025": 0.401,
+    "2026": 0.649
+   },
+   "BTCUSDT": {
+    "2023": 0.328,
+    "2024": 0.073,
+    "2025": 0.237,
+    "2026": 0.561
+   }
+  },
+  "lighter": {
+   "all_coins": {
+    "2025": 0.326,
+    "2026": 0.445
+   },
+   "coins": 195,
+   "ETHUSDT": {
+    "2025": 0.297,
+    "2026": 0.535
+   },
+   "SOLUSDT": {
+    "2025": 0.461,
+    "2026": 0.617
+   },
+   "BTCUSDT": {
+    "2025": 0.227,
+    "2026": 0.627
+   }
+  }
+ },
+ "P7_s3_sol_worst_month": {
+  "month": "2022-11",
+  "stake": 18.9,
+  "basis": -665.0,
+  "funding": -2467.7,
+  "liq_pnl": 33.9,
+  "event_cost": 118.9,
+  "net": -3201.8,
+  "venues": {
+   "gate": 14,
+   "binance": 8,
+   "deribit": 6,
+   "okx": 1
+  },
+  "liquidations": 1,
+  "worst_days": [
+   {
+    "date": "2022-11-10",
+    "venue": "binance",
+    "stake": "-30.81556133598639",
+    "basis": "-1223.1346124220427",
+    "net": "-2380.995453373008"
+   },
+   {
+    "date": "2022-11-11",
+    "venue": "gate",
+    "stake": "-44.303641690688536",
+    "basis": "4.1892758955852205",
+    "net": "-272.19686807820835"
+   },
+   {
+    "date": "2022-11-09",
+    "venue": "okx",
+    "stake": "-234.3106662671311",
+    "basis": "549.2090774682977",
+    "net": "-213.34363907748428"
+   }
+  ]
+ }
+}

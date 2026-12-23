@@ -62,15 +62,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                810  reading guides, rules, method dossiers, reviews and provenance
+docs/                                812  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        123  one provenance record per data folder
-  reviews/                           518  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        124  one provenance record per data folder
+  reviews/                           519  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4683  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 152  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4696  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 153  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            498  received sources, research designs and prototypes
@@ -80,9 +80,9 @@ research/                            498  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             772  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             775  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               593  unittest suite, one module per script or lab module
+tests/                               594  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -162,6 +162,7 @@ Read by task, not the whole list.
 
 ### 1. Live: status, rules and operations
 - [`STATUS.md`](docs/STATUS.md) **live**: money, what runs, dates, and the charter of 2026-11-16.
+  Its entries of 2026-11-17 to 2026-12-18 moved to [`archive/status_entries_202612.md`](docs/archive/status_entries_202612.md) (2026-12-23).
 - [`methods/README.md`](docs/methods/README.md) **live**: ladder dossiers covering all 13 research families (`vaults`, `flow`, `calendar_weekend`, `forced_flows`, `carry`, `gex`, `xsec_micro`).
 - [`QUANT_PLAYBOOK.md`](docs/QUANT_PLAYBOOK.md) **live**: 30 steps before, right after and while a discovery lives, each tied to a check.
 - [`STRATEGY_BOOK.md`](docs/STRATEGY_BOOK.md) **live**: every strategy card, in French.
@@ -476,6 +477,7 @@ Read by task, not the whole list.
   - [Lane health: every frozen lane's writer, cadence, last write, next read and last 10 bot runs (scripts/lane_health.py), 0 FAILING, 3 STALE explained, 4 orphaned reads before July 2027, and why workflow_run never fires after the clock-dispatched carry tick (R882 fix) (2026-12-23, French summary)](docs/reviews/lane_health_20261223.md)
   - [Market segmentation and the Kraken-Hyperliquid funding gap: EU-hours contrast R883 gate-0 PASS0 on the gap (+0.65 bp/day, t 2.03) but not EU-specific, Kraken promotions and MiCA dates within placebo range, no decay in the two-direction gap's size (2026-12-23, French summary)](docs/reviews/segment_20261223.md)
   - [Do stakers' hedges pay the Kraken-HL carry? H-STAKE R893 NULL: Kraken's posted staking rate (13 Wayback snapshots) does not lower Kraken-minus-HL funding (slope +0.59, t 0.97, -1 rejected), full pass-through would explain 2.2% of the discount, DOT's rate cut moved nothing (2026-12-23, French summary)](docs/reviews/stake_hedge_20261223.md)
+  - [The yield triangle, hedged staking with the best short venue: R884 T1 gate-0 PASS (wstETH/jitoSOL + perp short 2.89 bp/day of capital at 2x, 7.2%/yr after tax vs Livret A 1.70%, 2023-06..2026-09) but 2026 alone 0.48 bp/day (about 1.2%/yr after tax, below the Livret A); staking increment passed through (+0.83, t 7.6); venue switching NULL; weETH on Lighter 1.52 descriptive (2026-12-23, French summary)](docs/reviews/yield_triangle_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
