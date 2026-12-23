@@ -12,8 +12,8 @@
 
 ## En bref (pour le propriétaire)
 - **Où on en est (23-12-2026).**
-  - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v3_20261223.md)).
-  - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,69 pb par jour (erreur 0,70), soit 39 € par an de plus que le Livret A sur 2 000 €, après impôt ; une année sur cent, il perd 311 €. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
+  - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v4_20261223.md)).
+  - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,33 pb par jour (erreur 0,86), parce que ce gain fond peut-être avec les mois ; soit 23 € par an de plus que les livrets sur 2 000 €, après impôt, et 317 € de perte une année sur cent. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).

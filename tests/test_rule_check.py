@@ -46,7 +46,7 @@ class RuleCheck(unittest.TestCase):
     def test_table_is_whole(self):
         t = list(csv.DictReader(open(rc.ROOT / "registry/headline_t.csv")))
         self.assertEqual(len(t), len({r["id"] for r in t}))
-        self.assertEqual(sum(bool(r["t"]) for r in t), 149)
+        self.assertGreaterEqual(sum(bool(r["t"]) for r in t), 149)   # on 2026-12-22; each new round adds a row
         self.assertTrue(all(r["pair_clean"] in ("yes", "no") for r in t if r["t_first"]))
 
 

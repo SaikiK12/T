@@ -1,0 +1,37 @@
+Side measurements on data already seen (Brazil 2003-2007, and the owner's pairs read by R581), made before the freeze by scripts not kept here; each uses run_twin_brazil.py.
+
+1. SPEED on the learning years: what a gap gives back of its distance, one day skipped
+5 days: middle line gives back 3.5%, 81% of 54 lines above zero; rare class 800 bp or more under: gains 58 bp of 2000 (2.9%)
+20 days: middle line gives back 8.3%, 79% of 52 lines above zero; rare class 800 bp or more under: gains 173 bp of 2011 (8.6%)
+60 days: middle line gives back 9.9%, 75% of 51 lines above zero; rare class 800 bp or more under: gains 409 bp of 2063 (19.8%)
+120 days: middle line gives back 20.6%, 61% of 46 lines above zero; rare class 800 bp or more under: gains 816 bp of 2108 (38.7%)
+
+2. SIZE of a place, all calls, net in bp a day of a whole place out. In this table the fee is cut like the place.
+Brazil 2003-2007 75 trades; swing 10/50/90%: [ 400.  837. 1562.]; corr of swing with size of net 0.29
+   equal                  +2.62 (3.38) t +0.78, 19 quarters; per trade +250 (weighted), days of a full place 7139
+   1/swing                +3.62 (2.82) t +1.28, 19 quarters; per trade +310 (weighted), days of a full place 2765
+   min(1, 300/swing)      +3.53 (2.87) t +1.23, 19 quarters; per trade +303 (weighted), days of a full place 2742
+   1/swing^2              +4.77 (2.49) t +1.92, 19 quarters; per trade +371 (weighted), days of a full place 1427
+   min(1,(300/swing)^2)   +4.36 (2.52) t +1.73, 19 quarters; per trade +347 (weighted), days of a full place 1378
+Europe and America 2010 16 trades; swing 10/50/90%: [278. 572. 860.]; corr of swing with size of net 0.78
+   equal                  +2.64 (2.16) t +1.22, 27 quarters; per trade +314 (weighted), days of a full place 1902
+   1/swing                +4.32 (1.91) t +2.26, 27 quarters; per trade +465 (weighted), days of a full place 1142
+   min(1, 300/swing)      +4.40 (2.17) t +2.03, 27 quarters; per trade +470 (weighted), days of a full place 1026
+   1/swing^2              +4.38 (1.42) t +3.09, 27 quarters; per trade +484 (weighted), days of a full place 1050
+   min(1,(300/swing)^2)   +4.69 (2.02) t +2.32, 27 quarters; per trade +511 (weighted), days of a full place 742
+Europe and America 2020 39 trades; swing 10/50/90%: [ 200.  452. 1060.]; corr of swing with size of net 0.66
+   equal                  +4.66 (2.91) t +1.60, 27 quarters; per trade +462 (weighted), days of a full place 3871
+   1/swing                +5.35 (2.23) t +2.40, 27 quarters; per trade +531 (weighted), days of a full place 3212
+   min(1, 300/swing)      +4.52 (1.89) t +2.39, 27 quarters; per trade +481 (weighted), days of a full place 2814
+   1/swing^2              +7.28 (3.68) t +1.98, 27 quarters; per trade +630 (weighted), days of a full place 3487
+   min(1,(300/swing)^2)   +4.61 (1.86) t +2.48, 27 quarters; per trade +496 (weighted), days of a full place 2209
+
+3. IS THE ERROR BY QUARTER HONEST? Learning years: the real book, then 200 worlds with the direction of the moves drawn at random by blocks of 20, 60 or 125 days
+real book, learning years: two quarters that follow go together at -0.34 (19 quarters)
+years as pieces: +3.01 (error 2.39, t +1.26)
+blocks of 20 one draw for all | trades 102 | net -1.79, spread 1.50, error given 1.74 | centred t: 95% under 1.42, 97.5% under 1.80 | quarters together -0.13
+blocks of 20 one draw a line | trades 100 | net -1.68, spread 1.40, error given 1.45 | centred t: 95% under 1.69, 97.5% under 2.07 | quarters together -0.08
+blocks of 60 one draw for all | trades 101 | net -0.56, spread 1.83, error given 1.84 | centred t: 95% under 1.73, 97.5% under 1.94 | quarters together -0.09
+blocks of 60 one draw a line | trades 99 | net -0.79, spread 1.35, error given 1.57 | centred t: 95% under 1.44, 97.5% under 1.62 | quarters together -0.06
+blocks of 125 one draw for all | trades 97 | net -1.24, spread 2.07, error given 1.89 | centred t: 95% under 1.97, 97.5% under 2.12 | quarters together -0.02
+blocks of 125 one draw a line | trades 96 | net -1.57, spread 1.34, error given 1.61 | centred t: 95% under 1.34, 97.5% under 1.55 | quarters together -0.07
