@@ -453,7 +453,7 @@ Read by task, not the whole list.
   - [EUR base: the right hurdle (Livret A, euro money market, CIP-hedged T-bill after the 31.4% flat tax) and currency implementation for the Kraken + Hyperliquid carry (2026-12-23, French summary)](docs/reviews/eur_base_20261223.md)
   - [Capacity of the Kraken-long / Hyperliquid-short carry: measured Kraken taker impact (square-root fit by class), capacity curve 2k-100k EUR, M1240/M1232 (2026-12-23, French summary)](docs/reviews/kraken_capacity_20261223.md)
   - [Dynamic rules against the static carry rule: R630 gate-0 screen of BOCPD, adaptive conformal, discounted Thompson and 60-day selection, NULL0 for all four (2026-12-23, French summary)](docs/reviews/dynscreen_20261223.md)
-  - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 22 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
+  - [Method atlas, traders' canon and the crypto anomaly zoo: asymmetric payoffs (trend as a lookback straddle, stops, CPPI, Kelly under skew), replication status of crypto anomalies, quantum evidence; 23 sources, 4 checks, M930-M938 (2026-12-23, French summary)](docs/reviews/method_atlas_traders_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

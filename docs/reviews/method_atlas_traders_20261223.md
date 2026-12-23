@@ -3,14 +3,14 @@
 Unit ATLAS-T (Kiro research campaign, wave 7). Reading and checks only: no market test, no round, no lane, no
 forecast. Earlier atlases: [ATLAS-M](method_atlas_math_20261222.md) (mathematical schools) and
 [ATLAS-E](method_atlas_econ_20261222.md) (economic schools). Sources: [intake bundle](../../research/intake/method_atlas_traders_20261223/README.md)
-(22 cards with exact pages and sha256, plus the cited-only list). Checks: `scripts/atlas_traders_checks.py` (tests
+(23 cards with exact pages and sha256, plus the cited-only list). Checks: `scripts/atlas_traders_checks.py` (tests
 `tests/test_atlas_traders_checks.py`, 15 known-answer tests), output in
 [method_atlas_traders_20261223/checks.json](method_atlas_traders_20261223/checks.json). New queue rows: M930-M938.
 
 ## Résumé pour le propriétaire
 
 **Votre demande :** trouver dans les livres et les recherches de traders ce qui donne « de gros gains avec de petites
-pertes », que ce soit connu, puis le tester. J'ai ouvert 22 sources (règles originales des Turtles, Fung-Hsieh sur la
+pertes », que ce soit connu, puis le tester. J'ai ouvert 22 sources et lu par extraits un règlement Binance (règles originales des Turtles, Fung-Hsieh sur la
 tendance vue comme une option, AQR sur la couverture des krachs, Thorp et MacLean-Thorp-Ziemba sur Kelly, la BIS sur
 le carry crypto, Liu-Tsyvinski et Cong et al. sur les anomalies crypto, trois études de réplication de 2026, Galaxy et
 Kaiko sur le krach du 10 octobre 2025, HSBC-IBM sur le quantique et sa critique). Les livres (Taleb, Spitznagel,
@@ -49,11 +49,12 @@ purge cette fuite, le gain disparaît. **Rien d'utilisable** pour 2 000-50 000 E
 
 **Une piste asymétrique concrète (M933).** Le 10 octobre 2025, l'USDe s'est échangé vers 0,65 $ sur Binance alors que
 le rachat à 1 $ fonctionnait chez Ethena, et wBETH et BNSOL ont fait des mèches très basses. Des ordres d'achat posés
-très bas sur des actifs rachetables donnent une perte bornée et un gain rare mais gros. À rejouer sur les données
-Binance d'avant octobre 2026.
+très bas sur des actifs rachetables donnent une perte bornée et un gain rare mais gros. Mais Binance a corrigé la cause
+dès le 11 octobre 2025 : ces actifs sont désormais valorisés au prix de rachat, ce qui supprime les ventes forcées sur
+Binance. À rejouer sur les données d'avant octobre 2026, en séparant l'avant et l'après correction.
 
-**Les 5 meilleures fiches non testées** (à tester sur des données déjà vues) : M933 (ordres bas sur actifs
-rachetables), M938 (Kelly exact pour le carry), M934 (barbell : Livret A + petite poche convexe), M932 (diagnostic
+**Les 5 meilleures fiches non testées** (à tester sur des données déjà vues) : M938 (Kelly exact pour le carry), M933
+(ordres bas sur actifs rachetables), M934 (barbell : Livret A + petite poche convexe), M932 (diagnostic
 stop-loss sur les paires de carry), M935 (prix de la tendance vu comme une option).
 
 **Ce que ça change pour vous :** rien à acheter maintenant ; l'argent réel reste à 100 % en cash ou sur le Livret A.
@@ -134,6 +135,14 @@ used as a gate here because the book was not read.
   - **Asymmetric payoff:** a resting bid far below a *redemption value* loses little (it is only the opportunity cost of
     the parked capital) and gains 20-35% when filled, provided redemption works. That is M933.
   - It differs from M073's ladder, which anchors to the last price and is positive only beyond Binance's 5% band.
+- **Binance's fix of 2025-10-11** (announcements, search snippets only: the pages answered HTTP 202 with an empty body).
+  - Collateral users liquidated in the depeg window (2025-10-10 21:36-22:16 UTC) were compensated.
+  - The redemption price now enters the index weights of BNSOL, WBETH and USDE, and the USDE index has a minimum price.
+  - Binance Margin moved WBETH/ETH and BNSOL/SOL pricing from Binance spot to the staking conversion ratio from
+    2025-10-11 14:00 UTC. A 2025-10-06 post had pre-announced that change for 2025-10-14, so the weakness was known.
+  - For M933 this closes Binance's own forced-selling channel after 2025-10-11. The replay must split at that date, and
+    a forward case needs venues whose collateral index still uses their own book. It also lowers M933's probability in
+    section 8 from 0.3 to 0.2.
 - **Crypto carry** (Schmeling-Schrimpf-Todorov, BIS WP 1087).
   - Carry reached 60% a year.
   - Cash-and-carry on 1-month CME futures has a Sharpe of about 0.59 before costs.
@@ -141,7 +150,7 @@ used as a gate here because the book was not read.
     because the short leg is margined apart from the spot leg.
   - This is the same no-cross-margin mechanism as the lab's Kraken/HL legs (ATLAS-E, Gromb-Vayanos). It adds no new
     rule: it maps to M244 (PARTIAL), M170 (R301), R601 (fades from 2025) and the squeeze lanes.
-- **Not read in this unit:** exchange rulebooks (price collars, mark price, ADL, insurance funds), the Amberdata,
+- **Not read in this unit** beyond Binance's fix: exchange rulebooks (price collars, mark price, ADL, insurance funds), the Amberdata,
   BitMEX Research, Glassnode, Paradigm and Wintermute desks, and the 2021-05-19, LUNA, FTX and 2024-08-05
   post-mortems. Existing lab notes: `research/intake/adl_venues_20261113.md` and `crash_data_access_20261108.md`.
 
@@ -149,10 +158,10 @@ used as a gate here because the book was not read.
 
 | Anomaly | Source (scope) | Sign, horizon | Size, t | Sample | Out of sample / replication | Cost sensitivity | Lab |
 |---|---|---|---|---|---|---|---|
-| Time-series momentum | Liu-Tsyvinski (pp. 2-3, 8) | + , 1-4 weeks | tables not read; BTC weekly mean 3.79%, sd 16.64% | BTC/XRP/ETH 2011-2018 | lab R800: t 3.58 on 2013-2019, t 0.51 on 2021-2026 | low (13-15 turns a year) | M1100/R800 |
-| Attention | Liu-Tsyvinski | + , 1 week | not read | same | none read | low | M092 BLOCKED → **M937** |
+| Time-series momentum | Liu-Tsyvinski (pp. 2-3, 8) | + , weekly (horizon tables not read) | tables not read; BTC weekly mean 3.79%, sd 16.64% | BTC/XRP/ETH 2011-2018 | lab R800: t 3.58 on 2013-2019, t 0.51 on 2021-2026 | low (13-15 turns a year) | M1100/R800 |
+| Attention | Liu-Tsyvinski | + , weekly (tables not read) | not read | same | none read | low | M092 BLOCKED → **M937** |
 | Size (CSMB) | Liu-Tsyvinski-Wu slides; Cong et al. (pp. 1-3) | small > big, weekly | Cong et al.: size long-short −47.1% (gross) | 2014-2021, 4,007 tokens | Ballis-Ioannidis 2026: 27.5% a week on paper, **zero among traded assets**, capacity $293k | extreme (microcaps) | M093/R282 |
-| Momentum (CMOM) | LTW slides; Cong et al. | + only in the largest caps, 1-4 weeks | not read | 2014-2018 | lab R230 NULL | moderate | M034 |
+| Momentum (CMOM) | LTW slides; Cong et al. | + only in the largest caps, weekly | not read | not read | lab R230 NULL | moderate | M034 |
 | Short-term reversal | Cong et al.; Kitron-Wengrowicz 2026 | −, 1-4 weeks: −4.1/−2.4/−2.5/−1.2%; 15-min reversal in 90% of 183 Binance pairs | 1.3 bp gross per trade vs 5 bp round trip | 2014-2021; 2021-2026 | gross only | **below cost** (1.3 bp < 5 bp round trip) | M008, M055 |
 | Value (−52-week return) | Cong et al. | + , weekly | 5.7% a week, t 2.7 | 2014-2021 | authors' out-of-sample C-5 claim not read; the size and CTREND replications argue against | likely high | **M936** |
 | Network adoption | Cong et al. | + , weekly | 4.0% (t 2.8), 2.8% (t 2.0) | 616 core tokens | none read | unknown | M092 BLOCKED |
@@ -213,7 +222,7 @@ nothing the lab's ML nulls (M042) have not covered.
 | 14 Cong-Karolyi-Tang-Zhao | M457 (R380), M008, M092 BLOCKED | M936 |
 | 15 Pang-Wang, 16 Ballis-Ioannidis | M042, M093, M276 (context: replication) | – |
 | 17 Kitron-Wengrowicz | M055 BLOCKED, R185 | – |
-| 18 Galaxy, 19 Kaiko (10/10) | M073 BLOCKED, R553/R555, M485, R861 NULL | M933 |
+| 18 Galaxy, 19 Kaiko (10/10), 23 Binance fix | M073 BLOCKED, R553/R555, M485, R861 NULL | M933 |
 | 20 HSBC-IBM, 21 Faryad | none (context) | – |
 | 22 Boyd et al. | M1201 | – |
 
@@ -230,8 +239,8 @@ scout); costs at 1x, 2x and 3x enter each test, not the score.
 
 | Rank | Card | Net bp/day if real | P | Hours | Score | Cheapest decisive test on seen data (rows < 2026-10-01) |
 |---|---|---|---|---|---|---|
-| 1 | M933 wrapper dislocation bids | 0.6 per unit of bid capital (one event per 2 years, half the size filled 25% below redemption, idle capital at 1.13 bp/day) | 0.3 | 3 | 0.060 | download Binance spot 1m USDEUSDT, WBETHETH, BNSOLSOL for 2023-01..2026-09 from data.binance.vision; replay bids at −10/−20/−35% of redemption value with fills only on trades through the price; mark to redemption at T+1 and T+7; list every fill and whether redemption was open |
-| 2 | M938 exact Kelly cap | 0.3 (growth kept by not over-levering) | 0.3 | 2 | 0.045 | on `pair_daily.csv.gz` and the R510 ledger, compute argmax E log(1 + fX) with the GPD tail from `data/tail_evt_20261222`; compare f*/2 with μ/σ² and with the allocator's leverage; no new data |
+| 1 | M938 exact Kelly cap | 0.3 (growth kept by not over-levering) | 0.3 | 2 | 0.045 | on `pair_daily.csv.gz` and the R510 ledger, compute argmax E log(1 + fX) with the GPD tail from `data/tail_evt_20261222`; compare f*/2 with μ/σ² and with the allocator's leverage; no new data |
+| 2 | M933 wrapper dislocation bids | 0.6 per unit of bid capital (one event per 2 years, half the size filled 25% below redemption, idle capital at 1.13 bp/day) | 0.2 (Binance's 2025-10-11 fix, section 3) | 3 | 0.040 | download Binance spot 1m USDEUSDT, WBETHETH, BNSOLSOL for 2023-01..2026-09 from data.binance.vision; replay bids at −10/−20/−35% of redemption value with fills only on trades through the price; mark to redemption at T+1 and T+7; list every fill and whether redemption was open; split at 2025-10-11 |
 | 3 | M934 owner barbell | 0.16 of total capital (10% sleeve × about 1.6 bp/day excess) | 0.4 | 2 | 0.032 | allocator run: Livret A core plus an R800-type sleeve sized to its 99% one-year loss ≤ the core's interest; after-tax median and 5th percentile against a constant blend (EURBASE inputs) |
 | 4 | M932 stop diagnostic on carry pairs | 0.3 | 0.15 | 2 | 0.023 | first-order autocorrelation and E[r ∣ trailing J-day loss < −γ] of daily pair P&L for R630's G10 pairs; the identity gives the stop premium before any rule is run |
 | 5 | M935 price of trend | 0.5 (better choice between trend and options for the convex sleeve) | 0.15 | 6 | 0.013 | monthly GSG straddle at DVOL vs realised range on BTC/ETH 2021-03..2026-09, then regress the R800 W2 monthly return on realised-minus-implied range |
@@ -242,7 +251,7 @@ already read by R800).
 
 ## 9. What was not read or checked
 
-- Kaminski-Lo: abstract only (MIT DSpace answered HTTP 429 four times). Zarattini et al.: search snippets only.
+- Kaminski-Lo: abstract only (MIT DSpace answered HTTP 429 five times). Binance announcements: search snippets only. Zarattini et al.: search snippets only.
   Liu-Tsyvinski-Wu: slides, not the paper (NBER 403). Cover: a scan.
 - Every book in the cited-only list of the intake README.
 - Spitznagel's rebuttals of AQR were not read, nor any research desk beyond Galaxy and Kaiko.

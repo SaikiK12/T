@@ -30,6 +30,7 @@ paywall or login was bypassed. Hashes are of the bytes received on 2026-12-23. C
 | [SRC1223T-20](SRC1223T-20.md) | [HSBC-IBM](https://arxiv.org/pdf/2509.17715v1) | PDF p. 1 (abstract: European corporate-bond RFQ fill probability; features transformed on IBM Heron processors | CONTEXT |
 | [SRC1223T-21](SRC1223T-21.md) | [Faryad null circuit](https://arxiv.org/pdf/2610.41268v1) | PDF p. 1 (abstract and intro opening: five-step protocol with a data-free circuit run in the same jobs; under  | CONTEXT |
 | [SRC1223T-22](SRC1223T-22.md) | [Boyd et al. MPC](https://arxiv.org/pdf/1705.00109v1) | PDF pp. 1-2 (title, contents: model with transaction and holding costs, single-period and multi-period (MPC) o | M1201 |
+| [SRC1223T-23](SRC1223T-23.md) | [Binance depeg fix](https://www.binance.com/en/support/announcement/detail/0989d6c7f32545bfb019e3249eaabc3f) | search snippets only: collateral users liquidated in the depeg window 2025-10-10 21:36-22:16 UTC compensated ( | M933;M073 |
 
 ## Opened but not read
 - Cover, 'Universal Portfolios', Mathematical Finance 1(1) 1991, https://isl.stanford.edu/~cover/papers/paper93.pdf:
