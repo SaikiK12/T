@@ -56,7 +56,7 @@ states. This page does not copy changing returns, observation counts or process-
 .claude/                               4  Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
-.github/                              43  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
+.github/                              44  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts
@@ -69,7 +69,7 @@ docs/                                786  reading guides, rules, method dossiers
   provenance/                        118  one provenance record per data folder
   reviews/                           500  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4656  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4660  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 152  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -80,9 +80,9 @@ research/                            495  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             763  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             765  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               589  unittest suite, one module per script or lab module
+tests/                               590  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -469,6 +469,7 @@ Read by task, not the whole list.
   - [Sizing the real two-direction carry book: CPPI NULL0, G3 collateral pre-positioning NULL0, exact Kelly at the 3x cap (half Kelly 1.5x), the owner's barbell (about 4% of the stake, +9 EUR/yr at 10k) and the level-gap correction of CARRY_KHL (2026-12-23, French summary)](docs/reviews/sizing_20261223.md)
   - [House vaults against market-making theory: HLP/LLP returns on realised variance (LVR) and liquidations, R891 NULL, real-time deposit rule NULL, LLP earns more and risks more on volatile days (2026-12-23, French summary)](docs/reviews/vault_lvr_20261223.md)
   - [Passive entries on the Hyperliquid legs of the carry: forward lane R882 frozen before any snapshot, recorder workflow, and why it is a monitor (MDE 34 bp at 30 days vs a 4.1 bp martingale ceiling) (2026-12-23, French summary)](docs/reviews/passive_hl_fwd_20261223.md)
+  - [Passive entries at Hyperliquid's touch, every hour, on the carry's 39 coins: forward lane R892 frozen with a skew-calibrated bar (t >= 3.55 keeps a false PASS under 5%; MDE80 4.0 bp by day 90) (2026-12-23, French summary)](docs/reviews/passive_hl_touch_fwd_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
