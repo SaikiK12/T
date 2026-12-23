@@ -91,8 +91,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (308)
+## Other registered rounds (done, registered or planned) (309)
 
+- **[x_indexgap_v1](x_indexgap_v1/)** R894, DONE NULL, 20 trials. Index-vs-flow split of Kraken's funding discount (seen data < 2026-10-01): ln(mark/index) = ln(mark/G) - ln(index/G), 111 CARRY_KHL contracts 2025-12-17..2026-09-30, G = Binance spot x USDT/USD and Hyperliquid perp x USDC/USD. T1 (M1104) cross-coin variance share S = Cov(P,c)/Var(P) of the index term, coin bootstrap; T2 (PREREG label R895, M1105) index bias vs index composition; T4 (label R896, M1107) monthly decomposition of the 2026 compression; T3 (label R897, M1106) gated on S >= 0.5 ([PREREG](x_indexgap_v1/PREREG.md), [FINDINGS](x_indexgap_v1/FINDINGS.md))
 - **[x_stakehedge_v1](x_stakehedge_v1/)** R893, DONE NULL, 35 trials. Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers who hedge depress Kraken-minus-Hyperliquid funding on coins Kraken stakes. 107 Kraken PF_/HL coins, 961 coin-months 2026-01..09, 18 staked; P1 (M1190) pooled dose-response on Kraken's posted staking rate (13 Wayback snapshots) with month FE and coin clusters + coin permutation; P2 (M1191) native LST yield; P3 (M1192) within-coin FE and 13 rate events vs placebo dates; P4 (M1193) long/short account ratio; P5 (M1194) other venues ([PREREG](x_stakehedge_v1/PREREG.md), [FINDINGS](x_stakehedge_v1/FINDINGS.md))
 - **[x_vaultlvr_v1](x_vaultlvr_v1/)** R891, DONE NULL, 22 trials. Gate-0 (seen data < 2026-10-01) of the market-making decomposition of house-vault returns (M1233): LLP daily (622 windows 2025-01..2026-09) and HLP 14-day steps (97, 2023-05..2026-09) regressed on BTC/ETH and HL-universe realised variance (LVR slope -1/8 per unit variance for a CPMM) and Kraken universe liquidation USD, period FE, max(HC1, NW) errors, Holm over four; real-time deposit rule (expanding OLS, deposit iff predicted return > 1.679 bp/day = VAULTHAZARD 1.00 + Livret A after the 31.4% tax) vs always-deposited at 1x, switch costs 6/12/18 bp ([PREREG](x_vaultlvr_v1/PREREG.md), [FINDINGS](x_vaultlvr_v1/FINDINGS.md))
 - **[x_bubble_v1](x_bubble_v1/)** R890, DONE NULL, 7 trials. Gate-0 (seen data) of a real-time LPPLS confidence indicator (Filimonov-Sornette 2013 concentrated fit, 17 windows, frozen filter) against 20%/30-day crashes and 25% rebounds of BTC, ETH and six alts (daily, 2019-2026) and BTC/ETH (4h), vs vol, run-up and R800 trend; de-risking long book; BTC-warning 2x/1x carry cap on CASCADE's book ([PREREG](x_bubble_v1/PREREG.md), [FINDINGS](x_bubble_v1/FINDINGS.md))
@@ -421,11 +422,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[x_indexgap_v1](x_indexgap_v1/)** No registry row; scope unclassified.
