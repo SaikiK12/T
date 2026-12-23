@@ -1,0 +1,50 @@
+{
+"folder": "data/design_causal_20261222",
+"source": "derived, no network: scripts/design_causal.py over data/allvenue_funding (read-only pool; per-venue funding parquet, pyarrow filter t < 2026-10-01 00:00 UTC at read time) for hyperliquid, binance, okx, gate, bitget, kucoin, mexc and kraken; events.csv and kucoin_batches.csv are copies of docs/reviews/design_causal_20261222/ (KuCoin announcement lists fetched 2026-12-22, URLs in events.csv)",
+"script": "scripts/design_causal.py",
+"recorded_utc": "2026-12-22T23:17:36Z",
+"excluded": [],
+"files": 6,
+"bytes": 1636146,
+"combined_sha256": "b5bf2ca6c50bd3a7686fe098aca8beab9c0f2c088415b31497fc5a942cf6df86",
+"subfolders": {
+".": {
+"files": 6,
+"bytes": 1636146
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "events.csv",
+"bytes": 5624,
+"sha256": "37c4cf3e89e9042dd19026c02fab553c8be57fe0799bd0c26c5a528e20dabb89"
+},
+{
+"path": "kucoin_batches.csv",
+"bytes": 13744,
+"sha256": "2e6891760809b9015ee88fd86e92133201e7775efc10f581808fc8410cf40155"
+},
+{
+"path": "panel_E1.parquet",
+"bytes": 269516,
+"sha256": "3f8d066b582d7892a5f19c88fdf39acbd67760446c46476f8f338ab6d5bcbc96"
+},
+{
+"path": "panel_E2.parquet",
+"bytes": 279293,
+"sha256": "474f827f2bf903a759d39611a0cafb17d67473a451056d43cad3f5c866a1d504"
+},
+{
+"path": "panel_E3.parquet",
+"bytes": 539748,
+"sha256": "d3c385e0516f4c0e5ecbd80c67a87a6a6fdd312f3096da224f29cddd817d6f4a"
+},
+{
+"path": "panel_E4.parquet",
+"bytes": 528221,
+"sha256": "a7c27a17327e3211d7cf6598d4443649140d2daf8b5d826fc55eb589266f7ea4"
+}
+]
+}

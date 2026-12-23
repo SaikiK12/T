@@ -1,0 +1,1076 @@
+{
+ "cut_utc": "2026-10-01T00:00:00Z",
+ "boot": 1999,
+ "seed": 20261222,
+ "E1": {
+  "outcomes": {
+   "G": {
+    "y": "G",
+    "control": "never",
+    "avg_post": -4.2498,
+    "avg_post_ci": [
+     -6.1383,
+     -2.3614
+    ],
+    "avg_post_premean": 0.1885,
+    "avg_post_premean_ci": [
+     -1.3063,
+     1.6833
+    ],
+    "pretrend_W": 53.354,
+    "pretrend_p": 0.0005,
+    "pretrend_k": 7,
+    "crit_sup": 2.785,
+    "n_clusters": 110,
+    "n_treated_units": 110,
+    "n_control_units": 282
+   },
+   "F": {
+    "y": "F",
+    "control": "never",
+    "avg_post": -6.6579,
+    "avg_post_ci": [
+     -11.7562,
+     -1.5596
+    ],
+    "avg_post_premean": -2.0375,
+    "avg_post_premean_ci": [
+     -7.0742,
+     2.9992
+    ],
+    "pretrend_W": 40.691,
+    "pretrend_p": 0.0005,
+    "pretrend_k": 7,
+    "crit_sup": 2.483,
+    "n_clusters": 110,
+    "n_treated_units": 110,
+    "n_control_units": 282
+   },
+   "S": {
+    "y": "S",
+    "control": "never",
+    "avg_post": 0.2393,
+    "avg_post_ci": [
+     0.2056,
+     0.273
+    ],
+    "avg_post_premean": 0.1878,
+    "avg_post_premean_ci": [
+     0.1643,
+     0.2113
+    ],
+    "pretrend_W": 82.898,
+    "pretrend_p": 0.0005,
+    "pretrend_k": 7,
+    "crit_sup": 2.943,
+    "n_clusters": 110,
+    "n_treated_units": 110,
+    "n_control_units": 282
+   },
+   "AG": {
+    "y": "AG",
+    "control": "never",
+    "avg_post": -4.9442,
+    "avg_post_ci": [
+     -6.3725,
+     -3.5159
+    ],
+    "avg_post_premean": -2.0483,
+    "avg_post_premean_ci": [
+     -3.0949,
+     -1.0016
+    ],
+    "pretrend_W": 45.269,
+    "pretrend_p": 0.0005,
+    "pretrend_k": 7,
+    "crit_sup": 2.868,
+    "n_clusters": 110,
+    "n_treated_units": 110,
+    "n_control_units": 282
+   }
+  },
+  "mech_bp_day": -2.851,
+  "unit_days": 7.0,
+  "mech_S": 0.18410785584601852,
+  "mech_post": {
+   "point_in_band_zero": -3.2185508481146132,
+   "lo": -5.303066885302452,
+   "hi": -1.1340348109267753,
+   "post_in_band_share": 0.3408779852950018
+  },
+  "mech_bp_day_median_coin": -2.8565795474559694,
+  "n_assets": 111,
+  "half_life": {
+   "G": {
+    "h_periods": 1.3187142401493015,
+    "h_days": 9.23099968104511,
+    "theta_0": -0.8550877378251274,
+    "theta_inf": -4.820320432827539,
+    "no_fade": false,
+    "h_days_ci95": [
+     7.251230335346839,
+     13.082176648193503
+    ],
+    "share_draws_no_fade": 0.0050025012506253125
+   },
+   "F": {
+    "h_periods": 1.39138659487685,
+    "h_days": 9.73970616413795,
+    "theta_0": -3.7950721701124337,
+    "theta_inf": -7.162705070841586,
+    "no_fade": false,
+    "h_days_ci95": [
+     7.059324425592873,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.15157578789394696
+   },
+   "AG": {
+    "h_periods": 1.507972748864226,
+    "h_days": 10.555809242049582,
+    "theta_0": -2.3809342323871565,
+    "theta_inf": -5.430873187496102,
+    "no_fade": false,
+    "h_days_ci95": [
+     7.448353157651951,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.1660830415207604
+   }
+  },
+  "coin_slope": {
+   "G": {
+    "slope": 1.0445,
+    "slope_se": 0.1712,
+    "intercept": 1.8192,
+    "intercept_se": 0.5984,
+    "n_coins": 77,
+    "r2": 0.2186,
+    "mean_did": -0.661,
+    "mean_mech": -2.3745,
+    "mech_sd": 2.4349,
+    "by_cohort": {
+     "0": {
+      "n": 77,
+      "did": -0.661,
+      "mech": -2.3745
+     }
+    }
+   },
+   "F": {
+    "slope": 1.2245,
+    "slope_se": 0.2591,
+    "intercept": 1.8173,
+    "intercept_se": 0.7312,
+    "n_coins": 78,
+    "r2": 0.221,
+    "mean_did": -1.1308,
+    "mean_mech": -2.4077,
+    "mech_sd": 2.4367,
+    "by_cohort": {
+     "0": {
+      "n": 78,
+      "did": -1.1308,
+      "mech": -2.4077
+     }
+    }
+   }
+  },
+  "pre_level": {
+   "G": 7.564,
+   "F": 10.7545,
+   "S": 0.2306,
+   "AG": 9.6401
+  },
+  "synth": {
+   "post_gap": 3.1802,
+   "p_placebo": 0.5,
+   "weights": {
+    "kucoin": 1.0
+   },
+   "n_units": 4
+  }
+ },
+ "E2": {
+  "outcomes": {
+   "G": {
+    "y": "G",
+    "control": "never",
+    "avg_post": 1.6943,
+    "avg_post_ci": [
+     0.8241,
+     2.5644
+    ],
+    "avg_post_premean": 0.9577,
+    "avg_post_premean_ci": [
+     0.287,
+     1.6284
+    ],
+    "pretrend_W": 19.839,
+    "pretrend_p": 0.0025,
+    "pretrend_k": 7,
+    "crit_sup": 2.797,
+    "n_clusters": 130,
+    "n_treated_units": 131,
+    "n_control_units": 357
+   },
+   "F": {
+    "y": "F",
+    "control": "never",
+    "avg_post": 2.7516,
+    "avg_post_ci": [
+     1.4539,
+     4.0494
+    ],
+    "avg_post_premean": 0.9006,
+    "avg_post_premean_ci": [
+     0.1892,
+     1.612
+    ],
+    "pretrend_W": 23.845,
+    "pretrend_p": 0.001,
+    "pretrend_k": 7,
+    "crit_sup": 2.728,
+    "n_clusters": 131,
+    "n_treated_units": 131,
+    "n_control_units": 357
+   },
+   "S": {
+    "y": "S",
+    "control": "never",
+    "avg_post": 0.6333,
+    "avg_post_ci": [
+     0.59,
+     0.6766
+    ],
+    "avg_post_premean": 0.6205,
+    "avg_post_premean_ci": [
+     0.5815,
+     0.6594
+    ],
+    "pretrend_W": 73.399,
+    "pretrend_p": 0.0005,
+    "pretrend_k": 7,
+    "crit_sup": 2.954,
+    "n_clusters": 131,
+    "n_treated_units": 131,
+    "n_control_units": 357
+   },
+   "AG": {
+    "y": "AG",
+    "control": "never",
+    "avg_post": -2.1205,
+    "avg_post_ci": [
+     -2.7088,
+     -1.5322
+    ],
+    "avg_post_premean": -2.0566,
+    "avg_post_premean_ci": [
+     -2.4475,
+     -1.6657
+    ],
+    "pretrend_W": 12.739,
+    "pretrend_p": 0.0715,
+    "pretrend_k": 7,
+    "crit_sup": 2.798,
+    "n_clusters": 130,
+    "n_treated_units": 131,
+    "n_control_units": 357
+   }
+  },
+  "mech_bp_day": 1.1979,
+  "unit_days": 7.0,
+  "mech_S": 0.7389403646402308,
+  "cohort_sizes": {
+   "0.0": 45,
+   "3.0": 54,
+   "6.0": 32
+  },
+  "notyet": {
+   "G": {
+    "y": "G",
+    "control": "notyet",
+    "avg_post": 1.0523,
+    "avg_post_ci": [
+     -1.4326,
+     3.5371
+    ],
+    "avg_post_premean": 1.25,
+    "avg_post_premean_ci": [
+     -0.8181,
+     3.3182
+    ],
+    "pretrend_W": 3.433,
+    "pretrend_p": 0.8755,
+    "pretrend_k": 7,
+    "crit_sup": 2.666,
+    "n_clusters": 130,
+    "n_treated_units": 131,
+    "n_control_units": 0
+   },
+   "F": {
+    "y": "F",
+    "control": "notyet",
+    "avg_post": 1.9991,
+    "avg_post_ci": [
+     -1.3306,
+     5.3287
+    ],
+    "avg_post_premean": 0.5402,
+    "avg_post_premean_ci": [
+     -2.4526,
+     3.533
+    ],
+    "pretrend_W": 5.427,
+    "pretrend_p": 0.6465,
+    "pretrend_k": 7,
+    "crit_sup": 2.602,
+    "n_clusters": 131,
+    "n_treated_units": 131,
+    "n_control_units": 0
+   },
+   "S": {
+    "y": "S",
+    "control": "notyet",
+    "avg_post": 0.6127,
+    "avg_post_ci": [
+     0.5395,
+     0.686
+    ],
+    "avg_post_premean": 0.6125,
+    "avg_post_premean_ci": [
+     0.5391,
+     0.6859
+    ],
+    "pretrend_W": 8.736,
+    "pretrend_p": 0.263,
+    "pretrend_k": 7,
+    "crit_sup": 2.682,
+    "n_clusters": 131,
+    "n_treated_units": 131,
+    "n_control_units": 0
+   }
+  },
+  "twfe_static": {
+   "G": 1.3881,
+   "F": 1.2485,
+   "S": 0.6272
+  },
+  "half_life": {
+   "G": {
+    "h_periods": 52.00000000000001,
+    "h_days": 364.00000000000006,
+    "theta_0": 2.585013188730204,
+    "theta_inf": -6.3914276214231895,
+    "no_fade": true,
+    "h_days_ci95": [
+     364.00000000000006,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.9889944972486243
+   },
+   "F": {
+    "h_periods": 52.00000000000001,
+    "h_days": 364.00000000000006,
+    "theta_0": 3.6021166388025545,
+    "theta_inf": -4.968438860147899,
+    "no_fade": true,
+    "h_days_ci95": [
+     2.988368645767448,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.9294647323661831
+   },
+   "AG": {
+    "h_periods": 2.443810710211489,
+    "h_days": 17.106674971480423,
+    "theta_0": -1.5972715235584198,
+    "theta_inf": -2.2823416332030155,
+    "no_fade": false,
+    "h_days_ci95": [
+     2.3474542439735977,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.09254627313656828
+   }
+  },
+  "coin_slope": {
+   "G": {
+    "slope": 0.7414,
+    "slope_se": 0.0762,
+    "intercept": 0.2307,
+    "intercept_se": 0.2611,
+    "n_coins": 130,
+    "r2": 0.5172,
+    "mean_did": 1.1344,
+    "mean_mech": 1.2188,
+    "mech_sd": 3.7698,
+    "by_cohort": {
+     "0": {
+      "n": 45,
+      "did": 0.1537,
+      "mech": 0.8424
+     },
+     "3": {
+      "n": 53,
+      "did": 1.2762,
+      "mech": 0.9964
+     },
+     "6": {
+      "n": 32,
+      "did": 2.2786,
+      "mech": 2.1166
+     }
+    }
+   },
+   "F": {
+    "slope": 0.8607,
+    "slope_se": 0.0885,
+    "intercept": -0.0881,
+    "intercept_se": 0.3097,
+    "n_coins": 131,
+    "r2": 0.5165,
+    "mean_did": 0.9428,
+    "mean_mech": 1.1979,
+    "mech_sd": 3.7629,
+    "by_cohort": {
+     "0": {
+      "n": 45,
+      "did": 0.1537,
+      "mech": 0.8424
+     },
+     "3": {
+      "n": 54,
+      "did": 0.7002,
+      "mech": 0.9496
+     },
+     "6": {
+      "n": 32,
+      "did": 2.462,
+      "mech": 2.1166
+     }
+    }
+   }
+  },
+  "pre_level": {
+   "G": 0.0379,
+   "F": 0.5124,
+   "S": 0.0055,
+   "AG": 4.332
+  },
+  "att_G_by_cohort_mean_post": {
+   "0": 0.2492,
+   "3": 3.523,
+   "6": 2.0005
+  }
+ },
+ "E3": {
+  "outcomes": {
+   "G": {
+    "y": "G",
+    "control": "never",
+    "avg_post": 1.5063,
+    "avg_post_ci": [
+     0.5093,
+     2.5034
+    ],
+    "avg_post_premean": 1.2002,
+    "avg_post_premean_ci": [
+     0.3287,
+     2.0717
+    ],
+    "pretrend_W": 14.313,
+    "pretrend_p": 0.4325,
+    "pretrend_k": 14,
+    "crit_sup": 3.187,
+    "n_clusters": 309,
+    "n_treated_units": 210,
+    "n_control_units": 103
+   },
+   "F": {
+    "y": "F",
+    "control": "never",
+    "avg_post": 1.48,
+    "avg_post_ci": [
+     -1.8798,
+     4.8398
+    ],
+    "avg_post_premean": 1.6275,
+    "avg_post_premean_ci": [
+     -0.4986,
+     3.7536
+    ],
+    "pretrend_W": 13.657,
+    "pretrend_p": 0.507,
+    "pretrend_k": 14,
+    "crit_sup": 2.601,
+    "n_clusters": 313,
+    "n_treated_units": 210,
+    "n_control_units": 103
+   },
+   "S": {
+    "y": "S",
+    "control": "never",
+    "avg_post": -0.0262,
+    "avg_post_ci": [
+     -0.1006,
+     0.0482
+    ],
+    "avg_post_premean": -0.0415,
+    "avg_post_premean_ci": [
+     -0.0963,
+     0.0134
+    ],
+    "pretrend_W": 34.261,
+    "pretrend_p": 0.0025,
+    "pretrend_k": 14,
+    "crit_sup": 3.202,
+    "n_clusters": 313,
+    "n_treated_units": 210,
+    "n_control_units": 103
+   },
+   "AG": {
+    "y": "AG",
+    "control": "never",
+    "avg_post": 0.2325,
+    "avg_post_ci": [
+     -0.5939,
+     1.059
+    ],
+    "avg_post_premean": -0.0634,
+    "avg_post_premean_ci": [
+     -0.8196,
+     0.6929
+    ],
+    "pretrend_W": 16.083,
+    "pretrend_p": 0.296,
+    "pretrend_k": 14,
+    "crit_sup": 3.211,
+    "n_clusters": 309,
+    "n_treated_units": 210,
+    "n_control_units": 103
+   }
+  },
+  "mech_bp_day": 1.4587,
+  "unit_days": 1.0,
+  "cohort_sizes": {
+   "0.0": 7,
+   "10.0": 203
+  },
+  "n_controls": 103,
+  "half_life": {
+   "G": {
+    "h_periods": 52.00000000000001,
+    "h_days": 52.00000000000001,
+    "theta_0": 0.48869489749125794,
+    "theta_inf": 3.23443612842539,
+    "no_fade": true,
+    "h_days_ci95": [
+     2.6450761231690403,
+     52.00000000000001
+    ],
+    "share_draws_no_fade": 0.64032016008004
+   },
+   "F": {
+    "h_periods": 52.00000000000001,
+    "h_days": 52.00000000000001,
+    "theta_0": 0.34568038587076266,
+    "theta_inf": 3.406203613678321,
+    "no_fade": true,
+    "h_days_ci95": [
+     1.2151501658567083,
+     52.00000000000001
+    ],
+    "share_draws_no_fade": 0.5947973986993497
+   },
+   "AG": {
+    "h_periods": 2.794540198461971,
+    "h_days": 2.794540198461971,
+    "theta_0": -1.0613987909050386,
+    "theta_inf": 0.31382567261954697,
+    "no_fade": false,
+    "h_days_ci95": [
+     1.0929763875610574,
+     52.00000000000001
+    ],
+    "share_draws_no_fade": 0.5467733866933466
+   }
+  },
+  "coin_slope": {
+   "G": {
+    "slope": 0.089,
+    "slope_se": 0.0467,
+    "intercept": 0.6893,
+    "intercept_se": 0.2425,
+    "n_coins": 207,
+    "r2": 0.0187,
+    "mean_did": 0.8204,
+    "mean_mech": 1.4741,
+    "mech_sd": 5.5326,
+    "by_cohort": {
+     "0": {
+      "n": 7,
+      "did": 2.8791,
+      "mech": 1.4163
+     },
+     "10": {
+      "n": 200,
+      "did": 0.7483,
+      "mech": 1.4761
+     }
+    }
+   },
+   "F": {
+    "slope": 1.4353,
+    "slope_se": 0.2409,
+    "intercept": -0.8041,
+    "intercept_se": 0.5156,
+    "n_coins": 210,
+    "r2": 0.4639,
+    "mean_did": 1.2896,
+    "mean_mech": 1.4587,
+    "mech_sd": 5.4962,
+    "by_cohort": {
+     "0": {
+      "n": 7,
+      "did": 2.9881,
+      "mech": 1.4163
+     },
+     "10": {
+      "n": 203,
+      "did": 1.231,
+      "mech": 1.4602
+     }
+    }
+   }
+  },
+  "pre_level": {
+   "G": -0.1882,
+   "F": -0.5795,
+   "S": 0.798,
+   "AG": 3.6748
+  }
+ },
+ "E4": {
+  "outcomes": {
+   "G": {
+    "y": "G",
+    "control": "never",
+    "avg_post": 1.615,
+    "avg_post_ci": [
+     -1.177,
+     4.407
+    ],
+    "avg_post_premean": 2.3072,
+    "avg_post_premean_ci": [
+     -0.9006,
+     5.515
+    ],
+    "pretrend_W": 5.352,
+    "pretrend_p": 0.6895,
+    "pretrend_k": 7,
+    "crit_sup": 2.872,
+    "n_clusters": 158,
+    "n_treated_units": 158,
+    "n_control_units": 672
+   },
+   "F": {
+    "y": "F",
+    "control": "never",
+    "avg_post": 1.1159,
+    "avg_post_ci": [
+     -1.7649,
+     3.9966
+    ],
+    "avg_post_premean": 1.8259,
+    "avg_post_premean_ci": [
+     -1.3412,
+     4.9931
+    ],
+    "pretrend_W": 5.415,
+    "pretrend_p": 0.6695,
+    "pretrend_k": 7,
+    "crit_sup": 2.865,
+    "n_clusters": 158,
+    "n_treated_units": 158,
+    "n_control_units": 672
+   },
+   "X": {
+    "y": "X",
+    "control": "never",
+    "avg_post": 0.0004,
+    "avg_post_ci": [
+     -0.0049,
+     0.0057
+    ],
+    "avg_post_premean": -0.0082,
+    "avg_post_premean_ci": [
+     -0.015,
+     -0.0014
+    ],
+    "pretrend_W": 17.795,
+    "pretrend_p": 0.0025,
+    "pretrend_k": 7,
+    "crit_sup": 2.437,
+    "n_clusters": 158,
+    "n_treated_units": 158,
+    "n_control_units": 672
+   },
+   "AG": {
+    "y": "AG",
+    "control": "never",
+    "avg_post": 5.4711,
+    "avg_post_ci": [
+     3.4268,
+     7.5154
+    ],
+    "avg_post_premean": 0.4849,
+    "avg_post_premean_ci": [
+     -2.5478,
+     3.5175
+    ],
+    "pretrend_W": 9.122,
+    "pretrend_p": 0.2275,
+    "pretrend_k": 7,
+    "crit_sup": 2.822,
+    "n_clusters": 158,
+    "n_treated_units": 158,
+    "n_control_units": 672
+   }
+  },
+  "mech_bp_day": 0.7807,
+  "unit_days": 7.0,
+  "n_assets": 158,
+  "t0": "2026-06-02T00:00:00+00:00",
+  "first_hit": "2026-04-15T17:00:00+00:00",
+  "last_exact_025": "2026-06-02T06:00:00+00:00",
+  "dropped_early_cap": [
+   "MELANIAUSDT"
+  ],
+  "pre_share_at_cap": 0.01671066445148862,
+  "post_share_beyond_old_cap": 0.008425109225271094,
+  "half_life": {
+   "G": {
+    "h_periods": 4.908288819414968,
+    "h_days": 34.35802173590477,
+    "theta_0": -8.60542061872693,
+    "theta_inf": 8.6051368667193,
+    "no_fade": false,
+    "h_days_ci95": [
+     17.54846348183665,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.029514757378689346
+   },
+   "F": {
+    "h_periods": 8.855200897830597,
+    "h_days": 61.98640628481418,
+    "theta_0": -8.19372475779549,
+    "theta_inf": 13.700659764991848,
+    "no_fade": false,
+    "h_days_ci95": [
+     20.639801685776742,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.19109554777388693
+   },
+   "AG": {
+    "h_periods": 6.248375852251792,
+    "h_days": 43.738630965762546,
+    "theta_0": 12.099816965841757,
+    "theta_inf": -0.5319621629962342,
+    "no_fade": false,
+    "h_days_ci95": [
+     21.77723005649427,
+     364.00000000000006
+    ],
+    "share_draws_no_fade": 0.054527263631815905
+   }
+  },
+  "coin_slope": {
+   "G": {
+    "slope": 0.1579,
+    "slope_se": 0.9957,
+    "intercept": 2.1622,
+    "intercept_se": 1.8951,
+    "n_coins": 146,
+    "r2": 0.0016,
+    "mean_did": 2.2908,
+    "mean_mech": 0.8146,
+    "mech_sd": 4.9458,
+    "by_cohort": {
+     "0": {
+      "n": 146,
+      "did": 2.2908,
+      "mech": 0.8146
+     }
+    }
+   },
+   "F": {
+    "slope": 0.1506,
+    "slope_se": 0.995,
+    "intercept": 2.0763,
+    "intercept_se": 1.9081,
+    "n_coins": 146,
+    "r2": 0.0014,
+    "mean_did": 2.1989,
+    "mean_mech": 0.8146,
+    "mech_sd": 4.9458,
+    "by_cohort": {
+     "0": {
+      "n": 146,
+      "did": 2.1989,
+      "mech": 0.8146
+     }
+    }
+   }
+  },
+  "pre_level": {
+   "G": -4.1322,
+   "F": -4.3765,
+   "X": 0.0167,
+   "AG": 14.1672
+  },
+  "synth": {
+   "post_gap": -1.8239,
+   "p_placebo": 0.6,
+   "weights": {
+    "mexc": 1.0
+   },
+   "n_units": 5
+  }
+ },
+ "select_E2": {
+  "1.0": {
+   "n_coins": 116,
+   "n_days": 122,
+   "post_mean_bp_day": 0.1436,
+   "pre_mean_bp_day": -2.7517,
+   "sd_daily": 0.7295,
+   "phi": 0.4539,
+   "mean_mech": 3.7963,
+   "mde_90": 0.312,
+   "mde_180": 0.2206,
+   "power_90_at_post_mean": 0.3085
+  },
+  "3.0": {
+   "n_coins": 70,
+   "n_days": 122,
+   "post_mean_bp_day": 0.0651,
+   "pre_mean_bp_day": -3.5446,
+   "sd_daily": 0.8608,
+   "phi": 0.322,
+   "mean_mech": 4.812,
+   "mde_90": 0.315,
+   "mde_180": 0.2228,
+   "power_90_at_post_mean": 0.129
+  },
+  "5.0": {
+   "n_coins": 26,
+   "n_days": 122,
+   "post_mean_bp_day": -0.1307,
+   "pre_mean_bp_day": -5.2646,
+   "sd_daily": 1.6477,
+   "phi": 0.2404,
+   "mean_mech": 6.369,
+   "mde_90": 0.5519,
+   "mde_180": 0.3902,
+   "power_90_at_post_mean": 0.0128
+  }
+ },
+ "radar": {
+  "rows": [
+   {
+    "theta0": 1.2,
+    "h_days": 91.0,
+    "cost_bp": 20.0,
+    "value_bp_at_entry": 157.54,
+    "z_max_days": 271.0,
+    "net_90d_bp_per_day": 0.978
+   },
+   {
+    "theta0": 1.2,
+    "h_days": 91.0,
+    "cost_bp": 30.0,
+    "value_bp_at_entry": 157.54,
+    "z_max_days": 217.7,
+    "net_90d_bp_per_day": 0.867
+   },
+   {
+    "theta0": 1.2,
+    "h_days": 91.0,
+    "cost_bp": 40.0,
+    "value_bp_at_entry": 157.54,
+    "z_max_days": 180.0,
+    "net_90d_bp_per_day": 0.756
+   },
+   {
+    "theta0": 3.0,
+    "h_days": 91.0,
+    "cost_bp": 20.0,
+    "value_bp_at_entry": 393.86,
+    "z_max_days": 391.3,
+    "net_90d_bp_per_day": 2.778
+   },
+   {
+    "theta0": 3.0,
+    "h_days": 91.0,
+    "cost_bp": 30.0,
+    "value_bp_at_entry": 393.86,
+    "z_max_days": 338.0,
+    "net_90d_bp_per_day": 2.667
+   },
+   {
+    "theta0": 3.0,
+    "h_days": 91.0,
+    "cost_bp": 40.0,
+    "value_bp_at_entry": 393.86,
+    "z_max_days": 300.3,
+    "net_90d_bp_per_day": 2.556
+   }
+  ],
+  "notice_days": {
+   "E2a": 11.2,
+   "E2b": 9.9,
+   "E2c": 10.2,
+   "E3a": 6.9,
+   "E3b": 5.1
+  },
+  "one_event_power_90d": {
+   "0.3": 0.7651,
+   "0.6": 0.999,
+   "1.2": 1.0
+  },
+  "one_event_mde_90d": 0.315,
+  "sd": 0.8608,
+  "phi": 0.322
+ },
+ "breaks": [
+  {
+   "venue": "hyperliquid",
+   "series": "S",
+   "break_week": "2024-01-01T23:00",
+   "mean_before": 0.19026000518154024,
+   "mean_after": 0.5042308620928682,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "hyperliquid",
+   "series": "F",
+   "break_week": "2023-10-23T23:00",
+   "mean_before": -7.1115599684373505,
+   "mean_after": 12.1931873162528,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "kucoin",
+   "series": "S",
+   "break_week": "2026-06-22T08:00",
+   "mean_before": 0.02623436798401863,
+   "mean_after": 0.6736378994082111,
+   "matched_event": "E2b",
+   "used": true
+  },
+  {
+   "venue": "kucoin",
+   "series": "F",
+   "break_week": "2026-04-20T08:00",
+   "mean_before": -11.588930049036778,
+   "mean_after": -0.558951005490427,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "kraken",
+   "series": "X",
+   "break_week": "2026-06-16T00:00",
+   "mean_before": 0.020806470236269015,
+   "mean_after": 0.008656951572529844,
+   "matched_event": "E4",
+   "used": true
+  },
+  {
+   "venue": "kraken",
+   "series": "F",
+   "break_week": "",
+   "mean_before": NaN,
+   "mean_after": NaN,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "gate",
+   "series": "S",
+   "break_week": "",
+   "mean_before": NaN,
+   "mean_after": NaN,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "gate",
+   "series": "F",
+   "break_week": "2026-04-13T08:00",
+   "mean_before": -8.043528675980365,
+   "mean_after": -2.103969505384978,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "okx",
+   "series": "S",
+   "break_week": "2026-06-08T08:00",
+   "mean_before": 0.5159574876006379,
+   "mean_after": 0.4214432535095356,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "okx",
+   "series": "F",
+   "break_week": "2026-04-20T08:00",
+   "mean_before": -10.302169731963637,
+   "mean_after": -0.811161815884583,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "bitget",
+   "series": "S",
+   "break_week": "",
+   "mean_before": NaN,
+   "mean_after": NaN,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "bitget",
+   "series": "F",
+   "break_week": "",
+   "mean_before": NaN,
+   "mean_after": NaN,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "binance",
+   "series": "S",
+   "break_week": "",
+   "mean_before": NaN,
+   "mean_after": NaN,
+   "matched_event": "",
+   "used": false
+  },
+  {
+   "venue": "binance",
+   "series": "F",
+   "break_week": "2026-04-13T08:00",
+   "mean_before": -6.851563897743909,
+   "mean_after": -1.1128918100008123,
+   "matched_event": "",
+   "used": false
+  }
+ ]
+}

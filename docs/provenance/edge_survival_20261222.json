@@ -1,0 +1,30 @@
+{
+ "folder": "data/edge_survival_20261222",
+ "source": "derived, no network: scripts/edge_survival.py over Track A's hourly funding panel (data/allvenue_funding/panel_funding_hourly.parquet, read-only) and daily bars (BTCUSDT on Binance only, for 30-day volatility), identity flags data/identity_guard_20261222/flags.csv, Kraken listing dates data/allvenue_funding/kraken/contracts.csv",
+ "script": "scripts/edge_survival.py",
+ "script_sha256": "e3f01295018df9f9ffb3a4a9187853f280ae8452c54a87f8f203481d4fbb55d8",
+ "commit_at_run": "8d80006d3f5eed5f4be9a2a05fd8051e711f8b8b",
+ "recorded_utc": "2026-12-22T23:34:11Z",
+ "input_provenance": "docs/provenance/allvenue_funding.json (combined_sha256 7c16c793a59bb60a...; panel_funding_hourly sha256 3bfa6577b73de710..., panel_bars_daily sha256 4c0c76f61c78d6b9...); docs/provenance/identity_guard_20261222.json",
+ "cut": "2026-10-01",
+ "point_in_time": "funding rows with hour >= 2026-10-01T00:00Z dropped at read time (last hour read 2026-09-30T23:00:00+00:00); Binance BTCUSDT bars dated >= 2026-09-30 never read (R200 reserves Binance prices from 2026-09-30, research/discovery/radar/denylist.csv); assets limited to Binance USDT-M perps, so no reserved long-tail contract (docs/GATES.md, docs/GATES_ADDENDA.md) and no 2020 row is read",
+ "definition": "docs/reviews/edge_survival_20261222.md, section Definition (committed 8d80006d3 before any statistic)",
+ "counts": {
+  "episodes": 279592,
+  "ordered_pairs": 28998,
+  "left_censored_dropped": 21272,
+  "zero_life_dropped": 2415,
+  "series": 4924,
+  "complete_series_days": 2499777
+ },
+ "columns": "pair_id, asset, long, short, cls (design/inverse/level, scripts/radar.py mechanism()), open_day/open_date, close_day/close_date (close or censoring day), life (days), event (1 closed), cause (convergence/reversal/censored), censor (end/break), theta and rt_bp (bp per unit leg notional), m_open/m_close (3-day mean differential, bp/day), carry_bp (sum of g on days open+1..close), younger_venue, venue_age_y (+ _bound: lower bound), coin_age_days (+ _bound), mkt_funding_open (median Binance daily funding, bp/day), btc_vol_open (annualised), other_venues_open, year",
+ "files": [
+  {
+   "path": "data/edge_survival_20261222/episodes.csv.gz",
+   "bytes": 9784017,
+   "sha256": "1b1e3cc7a04835263346e63092ad489d7c21ad3db131afa73a3c450a6f2d2d6a"
+  }
+ ],
+ "combined_sha256": "6de34d57057a15b59dff7a2b27e23cb2484c55d7048cc11776bd174073aa373f",
+ "seconds": 477.8
+}
