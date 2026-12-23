@@ -5,6 +5,9 @@ read: `scripts/run_x_waitprice.py run` (`results/summary.json`, input sha256s in
 `scripts/x_waitprice_posthoc.py` (`results/posthoc.json`). Seen data only (< 2026-10-01); R555's BNSOL/SOL not read.
 
 ## Verdicts
+One registry row, R885 (verdict NULL, 22 trials); R886-R889 are the PREREG's labels for T2-T4 and M1213 inside it
+(one row per lane folder, as `lab integrity` requires).
+
 | Round | Test | Result | Verdict |
 |---|---|---|---|
 | R885 | T1 stETH discount on Lido's predicted wait (coingecko, NW 30) | +0.70 bp per wait-day, t 1.26, n 838 | NULL |

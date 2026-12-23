@@ -26,6 +26,8 @@ kHYPE, USDf, docs hashed. Every point at or after 2026-10-01 was cut in memory b
 from `panel_funding_hourly.parquet` (pyarrow filter hour < 2026-10-01). Full numbers: `experiments/x_waitprice_v1/FINDINGS.md`.
 
 ## Results
+Registry row R885 (NULL, 22 trials); R886-R889 are PREREG labels inside it.
+
 | Round | Test | Result | Verdict |
 |---|---|---|---|
 | R885 | T1 stETH discount on predicted wait | coingecko +0.70 bp/wait-day (t 1.26); Curve post hoc +0.12 (t 1.68) | NULL |
