@@ -1,0 +1,3971 @@
+{
+ "generated_utc": "2026-12-23T00:21:14.328432+00:00",
+ "orders": 390556,
+ "coin_days": 548,
+ "coins": 111,
+ "coins_by_class": {
+  "liquid": 18,
+  "mid": 39,
+  "thin": 54
+ },
+ "replay": [
+  {
+   "symbol": "PF_ATOMUSD",
+   "start": "2026-05-12T01:00:00",
+   "orders": 3,
+   "scored": 3,
+   "crossed_or_empty": 0,
+   "first_fill_at_replayed_touch": 1.0,
+   "median_mark_minus_mid_bp": 2.74,
+   "median_abs_mark_minus_mid_bp": 2.74,
+   "median_abs_tmid_minus_mid_bp": null,
+   "mean_cost_vs_replayed_mid_bp": 3.27,
+   "mean_cost_vs_mark_bp": 0.91
+  },
+  {
+   "symbol": "PF_NEARUSD",
+   "start": "2026-03-18T01:00:00",
+   "orders": 0
+  },
+  {
+   "symbol": "PF_SANDUSD",
+   "start": "2026-07-07T01:00:00",
+   "orders": 0
+  },
+  {
+   "symbol": "PF_GALAUSD",
+   "start": "2026-08-20T01:00:00",
+   "orders": 16,
+   "scored": 16,
+   "crossed_or_empty": 0,
+   "first_fill_at_replayed_touch": 1.0,
+   "median_mark_minus_mid_bp": 4.37,
+   "median_abs_mark_minus_mid_bp": 4.37,
+   "median_abs_tmid_minus_mid_bp": null,
+   "mean_cost_vs_replayed_mid_bp": 3.7,
+   "mean_cost_vs_mark_bp": 1.5
+  },
+  {
+   "symbol": "PF_XRPUSD",
+   "start": "2026-02-10T01:00:00",
+   "orders": 0
+  }
+ ],
+ "fit": {
+  "mark": {
+   "thin": {
+    "orders": 66592,
+    "coins": 54,
+    "days": 164,
+    "Y": 0.076,
+    "Y_ci95": [
+     0.02,
+     0.139
+    ],
+    "delta": 0.6,
+    "delta_ci95": [
+     0.32,
+     1.5
+    ],
+    "Y_at_delta": 0.094,
+    "sse_sqrt": 0.6968448164512313,
+    "sse_power": 0.6967970951776133,
+    "sse_linear": 0.6972483254538235,
+    "a_median_bp": 9.62,
+    "sigma_median": 0.0442,
+    "adv_median_usd": 76340.0,
+    "x_p50_p99_max": [
+     0.0007691149167862955,
+     0.06856274564262096,
+     1.8484650699156586
+    ],
+    "usd_p50_p99_max": [
+     84.1,
+     2741.6,
+     91875.4
+    ]
+   },
+   "mid": {
+    "orders": 199455,
+    "coins": 39,
+    "days": 136,
+    "Y": 0.082,
+    "Y_ci95": [
+     0.037,
+     0.137
+    ],
+    "delta": 0.7,
+    "delta_ci95": [
+     0.17,
+     0.8
+    ],
+    "Y_at_delta": 0.196,
+    "sse_sqrt": 0.3434553865691431,
+    "sse_power": 0.34324883401228756,
+    "sse_linear": 0.3436151940431152,
+    "a_median_bp": 5.0,
+    "sigma_median": 0.0441,
+    "adv_median_usd": 590836.0,
+    "x_p50_p99_max": [
+     0.0001459314500521679,
+     0.008504558665967978,
+     0.41323013183243157
+    ],
+    "usd_p50_p99_max": [
+     100.0,
+     4538.0,
+     308393.1
+    ]
+   },
+   "liquid": {
+    "orders": 124509,
+    "coins": 18,
+    "days": 76,
+    "Y": 0.2,
+    "Y_ci95": [
+     0.119,
+     0.3
+    ],
+    "delta": 0.35,
+    "delta_ci95": [
+     0.1,
+     0.5
+    ],
+    "Y_at_delta": 0.086,
+    "sse_sqrt": 0.08749487217770485,
+    "sse_power": 0.08743465108924883,
+    "sse_linear": 0.08803537738678024,
+    "a_median_bp": 1.91,
+    "sigma_median": 0.0329,
+    "adv_median_usd": 3729222.0,
+    "x_p50_p99_max": [
+     1.720476278657601e-05,
+     0.0021404427734137512,
+     0.13664219746791545
+    ],
+    "usd_p50_p99_max": [
+     108.3,
+     12408.3,
+     2753765.1
+    ]
+   }
+  },
+  "tmid": {
+   "thin": {
+    "orders": 10497,
+    "coins": 54,
+    "days": 131,
+    "Y": 0.041,
+    "Y_ci95": [
+     -0.069,
+     0.105
+    ],
+    "delta": 0.05,
+    "delta_ci95": [
+     0.05,
+     1.5
+    ],
+    "Y_at_delta": 0.018,
+    "sse_sqrt": 0.10364227242633517,
+    "sse_power": 0.10353731692508122,
+    "sse_linear": 0.10367225113423212,
+    "a_median_bp": 9.58,
+    "sigma_median": 0.0457,
+    "adv_median_usd": 93987.0,
+    "x_p50_p99_max": [
+     0.0006355474877932943,
+     0.04793711790545059,
+     0.5510848995698244
+    ],
+    "usd_p50_p99_max": [
+     72.7,
+     2653.7,
+     35439.5
+    ]
+   },
+   "mid": {
+    "orders": 62434,
+    "coins": 39,
+    "days": 131,
+    "Y": 0.094,
+    "Y_ci95": [
+     0.052,
+     0.144
+    ],
+    "delta": 0.75,
+    "delta_ci95": [
+     0.05,
+     0.93
+    ],
+    "Y_at_delta": 0.287,
+    "sse_sqrt": 0.09327709275206847,
+    "sse_power": 0.09319556958100211,
+    "sse_linear": 0.09325289847469267,
+    "a_median_bp": 5.43,
+    "sigma_median": 0.0496,
+    "adv_median_usd": 723764.0,
+    "x_p50_p99_max": [
+     0.00011246797427287011,
+     0.007000735020508969,
+     0.31023259685617083
+    ],
+    "usd_p50_p99_max": [
+     99.1,
+     4751.2,
+     308393.1
+    ]
+   },
+   "liquid": {
+    "orders": 62675,
+    "coins": 18,
+    "days": 76,
+    "Y": 0.248,
+    "Y_ci95": [
+     0.163,
+     0.348
+    ],
+    "delta": 0.35,
+    "delta_ci95": [
+     0.15,
+     0.5
+    ],
+    "Y_at_delta": 0.104,
+    "sse_sqrt": 0.030371476603206955,
+    "sse_power": 0.030320227647697456,
+    "sse_linear": 0.030747771754748836,
+    "a_median_bp": 2.32,
+    "sigma_median": 0.034,
+    "adv_median_usd": 5009015.0,
+    "x_p50_p99_max": [
+     1.184964261496776e-05,
+     0.0015167453416107118,
+     0.08525353403790094
+    ],
+    "usd_p50_p99_max": [
+     104.5,
+     14149.8,
+     2753765.1
+    ]
+   }
+  }
+ },
+ "binned_mark": [
+  {
+   "class": "thin",
+   "x_lo": 1e-07,
+   "x_hi": 3.162277660168379e-07,
+   "orders": 1534,
+   "usd_median": 0.0,
+   "cost_mean_bp": 5.87,
+   "cost_se_bp": 0.21,
+   "cost_over_sigma": 0.0186
+  },
+  {
+   "class": "thin",
+   "x_lo": 3.162277660168379e-07,
+   "x_hi": 1e-06,
+   "orders": 254,
+   "usd_median": 0.1,
+   "cost_mean_bp": 10.65,
+   "cost_se_bp": 1.16,
+   "cost_over_sigma": 0.0242
+  },
+  {
+   "class": "thin",
+   "x_lo": 1e-06,
+   "x_hi": 3.162277660168379e-06,
+   "orders": 374,
+   "usd_median": 0.2,
+   "cost_mean_bp": 10.91,
+   "cost_se_bp": 1.19,
+   "cost_over_sigma": 0.0231
+  },
+  {
+   "class": "thin",
+   "x_lo": 3.162277660168379e-06,
+   "x_hi": 9.999999999999999e-06,
+   "orders": 506,
+   "usd_median": 1.0,
+   "cost_mean_bp": 8.69,
+   "cost_se_bp": 1.38,
+   "cost_over_sigma": 0.0168
+  },
+  {
+   "class": "thin",
+   "x_lo": 9.999999999999999e-06,
+   "x_hi": 3.1622776601683795e-05,
+   "orders": 758,
+   "usd_median": 3.1,
+   "cost_mean_bp": 13.62,
+   "cost_se_bp": 0.79,
+   "cost_over_sigma": 0.0294
+  },
+  {
+   "class": "thin",
+   "x_lo": 3.1622776601683795e-05,
+   "x_hi": 0.0001,
+   "orders": 4048,
+   "usd_median": 11.3,
+   "cost_mean_bp": 13.53,
+   "cost_se_bp": 0.48,
+   "cost_over_sigma": 0.0305
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.0001,
+   "x_hi": 0.00031622776601683794,
+   "orders": 10459,
+   "usd_median": 48.6,
+   "cost_mean_bp": 7.83,
+   "cost_se_bp": 0.33,
+   "cost_over_sigma": 0.0175
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.00031622776601683794,
+   "x_hi": 0.001,
+   "orders": 19436,
+   "usd_median": 66.5,
+   "cost_mean_bp": 8.08,
+   "cost_se_bp": 0.18,
+   "cost_over_sigma": 0.0185
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.001,
+   "x_hi": 0.0031622776601683794,
+   "orders": 14934,
+   "usd_median": 199.7,
+   "cost_mean_bp": 10.58,
+   "cost_se_bp": 0.26,
+   "cost_over_sigma": 0.0258
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.0031622776601683794,
+   "x_hi": 0.01,
+   "orders": 9024,
+   "usd_median": 427.6,
+   "cost_mean_bp": 11.6,
+   "cost_se_bp": 0.39,
+   "cost_over_sigma": 0.0286
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.01,
+   "x_hi": 0.03162277660168379,
+   "orders": 3486,
+   "usd_median": 839.5,
+   "cost_mean_bp": 15.42,
+   "cost_se_bp": 0.84,
+   "cost_over_sigma": 0.04
+  },
+  {
+   "class": "thin",
+   "x_lo": 0.03162277660168379,
+   "x_hi": 0.1,
+   "orders": 1326,
+   "usd_median": 1108.4,
+   "cost_mean_bp": 20.81,
+   "cost_se_bp": 1.6,
+   "cost_over_sigma": 0.0542
+  },
+  {
+   "class": "mid",
+   "x_lo": 1e-08,
+   "x_hi": 3.162277660168379e-08,
+   "orders": 118,
+   "usd_median": 0.0,
+   "cost_mean_bp": 11.74,
+   "cost_se_bp": 3.59,
+   "cost_over_sigma": 0.0185
+  },
+  {
+   "class": "mid",
+   "x_lo": 3.162277660168379e-08,
+   "x_hi": 1e-07,
+   "orders": 95,
+   "usd_median": 0.1,
+   "cost_mean_bp": 1.59,
+   "cost_se_bp": 1.75,
+   "cost_over_sigma": 0.0028
+  },
+  {
+   "class": "mid",
+   "x_lo": 1e-07,
+   "x_hi": 3.162277660168379e-07,
+   "orders": 1955,
+   "usd_median": 0.1,
+   "cost_mean_bp": 16.12,
+   "cost_se_bp": 0.51,
+   "cost_over_sigma": 0.0299
+  },
+  {
+   "class": "mid",
+   "x_lo": 3.162277660168379e-07,
+   "x_hi": 1e-06,
+   "orders": 4617,
+   "usd_median": 0.6,
+   "cost_mean_bp": 4.66,
+   "cost_se_bp": 0.12,
+   "cost_over_sigma": 0.014
+  },
+  {
+   "class": "mid",
+   "x_lo": 1e-06,
+   "x_hi": 3.162277660168379e-06,
+   "orders": 6729,
+   "usd_median": 2.2,
+   "cost_mean_bp": 7.87,
+   "cost_se_bp": 0.21,
+   "cost_over_sigma": 0.0159
+  },
+  {
+   "class": "mid",
+   "x_lo": 3.162277660168379e-06,
+   "x_hi": 9.999999999999999e-06,
+   "orders": 8502,
+   "usd_median": 8.9,
+   "cost_mean_bp": 3.81,
+   "cost_se_bp": 0.14,
+   "cost_over_sigma": 0.0083
+  },
+  {
+   "class": "mid",
+   "x_lo": 9.999999999999999e-06,
+   "x_hi": 3.1622776601683795e-05,
+   "orders": 24187,
+   "usd_median": 28.5,
+   "cost_mean_bp": 2.99,
+   "cost_se_bp": 0.09,
+   "cost_over_sigma": 0.0062
+  },
+  {
+   "class": "mid",
+   "x_lo": 3.1622776601683795e-05,
+   "x_hi": 0.0001,
+   "orders": 37192,
+   "usd_median": 58.1,
+   "cost_mean_bp": 4.58,
+   "cost_se_bp": 0.07,
+   "cost_over_sigma": 0.0103
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.0001,
+   "x_hi": 0.00031622776601683794,
+   "orders": 50433,
+   "usd_median": 105.2,
+   "cost_mean_bp": 4.98,
+   "cost_se_bp": 0.06,
+   "cost_over_sigma": 0.0111
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.00031622776601683794,
+   "x_hi": 0.001,
+   "orders": 36841,
+   "usd_median": 274.2,
+   "cost_mean_bp": 6.04,
+   "cost_se_bp": 0.06,
+   "cost_over_sigma": 0.0139
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.001,
+   "x_hi": 0.0031622776601683794,
+   "orders": 20875,
+   "usd_median": 568.1,
+   "cost_mean_bp": 6.94,
+   "cost_se_bp": 0.09,
+   "cost_over_sigma": 0.0163
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.0031622776601683794,
+   "x_hi": 0.01,
+   "orders": 6281,
+   "usd_median": 1559.4,
+   "cost_mean_bp": 8.97,
+   "cost_se_bp": 0.19,
+   "cost_over_sigma": 0.0219
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.01,
+   "x_hi": 0.03162277660168379,
+   "orders": 1331,
+   "usd_median": 4512.9,
+   "cost_mean_bp": 12.65,
+   "cost_se_bp": 0.51,
+   "cost_over_sigma": 0.0283
+  },
+  {
+   "class": "mid",
+   "x_lo": 0.03162277660168379,
+   "x_hi": 0.1,
+   "orders": 259,
+   "usd_median": 13027.1,
+   "cost_mean_bp": 22.53,
+   "cost_se_bp": 2.44,
+   "cost_over_sigma": 0.051
+  },
+  {
+   "class": "liquid",
+   "x_lo": 1e-08,
+   "x_hi": 3.162277660168379e-08,
+   "orders": 1381,
+   "usd_median": 2.2,
+   "cost_mean_bp": 2.2,
+   "cost_se_bp": 0.13,
+   "cost_over_sigma": 0.0093
+  },
+  {
+   "class": "liquid",
+   "x_lo": 3.162277660168379e-08,
+   "x_hi": 1e-07,
+   "orders": 2764,
+   "usd_median": 1.7,
+   "cost_mean_bp": 7.89,
+   "cost_se_bp": 0.35,
+   "cost_over_sigma": 0.0287
+  },
+  {
+   "class": "liquid",
+   "x_lo": 1e-07,
+   "x_hi": 3.162277660168379e-07,
+   "orders": 7279,
+   "usd_median": 4.8,
+   "cost_mean_bp": 1.65,
+   "cost_se_bp": 0.05,
+   "cost_over_sigma": 0.0043
+  },
+  {
+   "class": "liquid",
+   "x_lo": 3.162277660168379e-07,
+   "x_hi": 1e-06,
+   "orders": 7194,
+   "usd_median": 8.5,
+   "cost_mean_bp": 1.57,
+   "cost_se_bp": 0.08,
+   "cost_over_sigma": 0.0054
+  },
+  {
+   "class": "liquid",
+   "x_lo": 1e-06,
+   "x_hi": 3.162277660168379e-06,
+   "orders": 12195,
+   "usd_median": 24.4,
+   "cost_mean_bp": 1.56,
+   "cost_se_bp": 0.06,
+   "cost_over_sigma": 0.004
+  },
+  {
+   "class": "liquid",
+   "x_lo": 3.162277660168379e-06,
+   "x_hi": 9.999999999999999e-06,
+   "orders": 19804,
+   "usd_median": 49.8,
+   "cost_mean_bp": 2.51,
+   "cost_se_bp": 0.07,
+   "cost_over_sigma": 0.0064
+  },
+  {
+   "class": "liquid",
+   "x_lo": 9.999999999999999e-06,
+   "x_hi": 3.1622776601683795e-05,
+   "orders": 25112,
+   "usd_median": 92.4,
+   "cost_mean_bp": 2.0,
+   "cost_se_bp": 0.05,
+   "cost_over_sigma": 0.0047
+  },
+  {
+   "class": "liquid",
+   "x_lo": 3.1622776601683795e-05,
+   "x_hi": 0.0001,
+   "orders": 24044,
+   "usd_median": 227.8,
+   "cost_mean_bp": 2.97,
+   "cost_se_bp": 0.05,
+   "cost_over_sigma": 0.007
+  },
+  {
+   "class": "liquid",
+   "x_lo": 0.0001,
+   "x_hi": 0.00031622776601683794,
+   "orders": 14464,
+   "usd_median": 506.4,
+   "cost_mean_bp": 4.26,
+   "cost_se_bp": 0.07,
+   "cost_over_sigma": 0.0104
+  },
+  {
+   "class": "liquid",
+   "x_lo": 0.00031622776601683794,
+   "x_hi": 0.001,
+   "orders": 7220,
+   "usd_median": 1227.1,
+   "cost_mean_bp": 5.42,
+   "cost_se_bp": 0.11,
+   "cost_over_sigma": 0.0142
+  },
+  {
+   "class": "liquid",
+   "x_lo": 0.001,
+   "x_hi": 0.0031622776601683794,
+   "orders": 2260,
+   "usd_median": 3057.1,
+   "cost_mean_bp": 6.38,
+   "cost_se_bp": 0.18,
+   "cost_over_sigma": 0.0176
+  },
+  {
+   "class": "liquid",
+   "x_lo": 0.0031622776601683794,
+   "x_hi": 0.01,
+   "orders": 616,
+   "usd_median": 7436.9,
+   "cost_mean_bp": 6.68,
+   "cost_se_bp": 0.48,
+   "cost_over_sigma": 0.018
+  },
+  {
+   "class": "liquid",
+   "x_lo": 0.01,
+   "x_hi": 0.03162277660168379,
+   "orders": 93,
+   "usd_median": 20004.9,
+   "cost_mean_bp": 9.6,
+   "cost_se_bp": 1.09,
+   "cost_over_sigma": 0.0229
+  }
+ ],
+ "hl_book": {
+  "snapshots": 4,
+  "coins": 106,
+  "half_spread_bp": 1.61,
+  "1k": 3.08,
+  "10k": 8.99,
+  "50k": 9.33,
+  "250k": 12.39
+ },
+ "prediction": [
+  {
+   "class": "thin",
+   "stake_eur": 2000,
+   "lev": 1.0,
+   "leg_usd": 53.5,
+   "measured_fit_bp": 10.5,
+   "atlas_e_bp": 15.0
+  },
+  {
+   "class": "thin",
+   "stake_eur": 2000,
+   "lev": 2.0,
+   "leg_usd": 107.0,
+   "measured_fit_bp": 10.9,
+   "atlas_e_bp": 21.2
+  },
+  {
+   "class": "thin",
+   "stake_eur": 10000,
+   "lev": 1.0,
+   "leg_usd": 267.5,
+   "measured_fit_bp": 11.6,
+   "atlas_e_bp": 33.5
+  },
+  {
+   "class": "thin",
+   "stake_eur": 10000,
+   "lev": 2.0,
+   "leg_usd": 535.0,
+   "measured_fit_bp": 12.4,
+   "atlas_e_bp": 47.4
+  },
+  {
+   "class": "thin",
+   "stake_eur": 25000,
+   "lev": 1.0,
+   "leg_usd": 668.7,
+   "measured_fit_bp": 12.8,
+   "atlas_e_bp": 53.0
+  },
+  {
+   "class": "thin",
+   "stake_eur": 25000,
+   "lev": 2.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 14.1,
+   "atlas_e_bp": 74.9
+  },
+  {
+   "class": "thin",
+   "stake_eur": 50000,
+   "lev": 1.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 14.1,
+   "atlas_e_bp": 74.9
+  },
+  {
+   "class": "thin",
+   "stake_eur": 50000,
+   "lev": 2.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 15.9,
+   "atlas_e_bp": 105.9
+  },
+  {
+   "class": "thin",
+   "stake_eur": 100000,
+   "lev": 1.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 15.9,
+   "atlas_e_bp": 105.9
+  },
+  {
+   "class": "thin",
+   "stake_eur": 100000,
+   "lev": 2.0,
+   "leg_usd": 5349.5,
+   "measured_fit_bp": 18.5,
+   "atlas_e_bp": 149.8
+  },
+  {
+   "class": "mid",
+   "stake_eur": 2000,
+   "lev": 1.0,
+   "leg_usd": 53.5,
+   "measured_fit_bp": 5.3,
+   "atlas_e_bp": 5.4
+  },
+  {
+   "class": "mid",
+   "stake_eur": 2000,
+   "lev": 2.0,
+   "leg_usd": 107.0,
+   "measured_fit_bp": 5.5,
+   "atlas_e_bp": 7.6
+  },
+  {
+   "class": "mid",
+   "stake_eur": 10000,
+   "lev": 1.0,
+   "leg_usd": 267.5,
+   "measured_fit_bp": 5.8,
+   "atlas_e_bp": 12.0
+  },
+  {
+   "class": "mid",
+   "stake_eur": 10000,
+   "lev": 2.0,
+   "leg_usd": 535.0,
+   "measured_fit_bp": 6.1,
+   "atlas_e_bp": 17.0
+  },
+  {
+   "class": "mid",
+   "stake_eur": 25000,
+   "lev": 1.0,
+   "leg_usd": 668.7,
+   "measured_fit_bp": 6.2,
+   "atlas_e_bp": 19.0
+  },
+  {
+   "class": "mid",
+   "stake_eur": 25000,
+   "lev": 2.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 6.7,
+   "atlas_e_bp": 26.9
+  },
+  {
+   "class": "mid",
+   "stake_eur": 50000,
+   "lev": 1.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 6.7,
+   "atlas_e_bp": 26.9
+  },
+  {
+   "class": "mid",
+   "stake_eur": 50000,
+   "lev": 2.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 7.4,
+   "atlas_e_bp": 38.0
+  },
+  {
+   "class": "mid",
+   "stake_eur": 100000,
+   "lev": 1.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 7.4,
+   "atlas_e_bp": 38.0
+  },
+  {
+   "class": "mid",
+   "stake_eur": 100000,
+   "lev": 2.0,
+   "leg_usd": 5349.5,
+   "measured_fit_bp": 8.4,
+   "atlas_e_bp": 53.7
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 2000,
+   "lev": 1.0,
+   "leg_usd": 53.5,
+   "measured_fit_bp": 2.2,
+   "atlas_e_bp": 1.6
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 2000,
+   "lev": 2.0,
+   "leg_usd": 107.0,
+   "measured_fit_bp": 2.3,
+   "atlas_e_bp": 2.3
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 10000,
+   "lev": 1.0,
+   "leg_usd": 267.5,
+   "measured_fit_bp": 2.5,
+   "atlas_e_bp": 3.6
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 10000,
+   "lev": 2.0,
+   "leg_usd": 535.0,
+   "measured_fit_bp": 2.7,
+   "atlas_e_bp": 5.0
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 25000,
+   "lev": 1.0,
+   "leg_usd": 668.7,
+   "measured_fit_bp": 2.8,
+   "atlas_e_bp": 5.6
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 25000,
+   "lev": 2.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 3.2,
+   "atlas_e_bp": 8.0
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 50000,
+   "lev": 1.0,
+   "leg_usd": 1337.4,
+   "measured_fit_bp": 3.2,
+   "atlas_e_bp": 8.0
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 50000,
+   "lev": 2.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 3.7,
+   "atlas_e_bp": 11.3
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 100000,
+   "lev": 1.0,
+   "leg_usd": 2674.8,
+   "measured_fit_bp": 3.7,
+   "atlas_e_bp": 11.3
+  },
+  {
+   "class": "liquid",
+   "stake_eur": 100000,
+   "lev": 2.0,
+   "leg_usd": 5349.5,
+   "measured_fit_bp": 4.4,
+   "atlas_e_bp": 15.9
+  }
+ ],
+ "capacity": [
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 15.5,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.648,
+     "net_bp_day": 2.099,
+     "excess_over_cash": 0.88
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 16.6,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.678,
+     "net_bp_day": 2.069,
+     "excess_over_cash": 0.85
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 17.8,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.71,
+     "net_bp_day": 2.037,
+     "excess_over_cash": 0.818
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 19.1,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.767,
+     "net_bp_day": 1.98,
+     "excess_over_cash": 0.761
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 20.9,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.87,
+     "net_bp_day": 1.877,
+     "excess_over_cash": 0.658
+    }
+   ],
+   "breakeven_eur": 1747300.0,
+   "drag_at_r510_walk": 0.729,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 10.6,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.513,
+     "net_bp_day": 2.234,
+     "excess_over_cash": 1.015
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 11.7,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.543,
+     "net_bp_day": 2.204,
+     "excess_over_cash": 0.985
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 12.9,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.575,
+     "net_bp_day": 2.172,
+     "excess_over_cash": 0.953
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 14.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.632,
+     "net_bp_day": 2.115,
+     "excess_over_cash": 0.896
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 16.0,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.735,
+     "net_bp_day": 2.012,
+     "excess_over_cash": 0.793
+    }
+   ],
+   "breakeven_eur": 2382200.0,
+   "drag_at_r510_walk": 0.594,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 26.0,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.026,
+     "net_bp_day": 1.72,
+     "excess_over_cash": 0.501
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 28.2,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.087,
+     "net_bp_day": 1.66,
+     "excess_over_cash": 0.441
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 30.5,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.15,
+     "net_bp_day": 1.596,
+     "excess_over_cash": 0.377
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 33.1,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.266,
+     "net_bp_day": 1.481,
+     "excess_over_cash": 0.262
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 36.8,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.471,
+     "net_bp_day": 1.276,
+     "excess_over_cash": 0.057
+    }
+   ],
+   "breakeven_eur": 118900.0,
+   "drag_at_r510_walk": 1.189,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 21.1,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.891,
+     "net_bp_day": 1.855,
+     "excess_over_cash": 0.636
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 23.3,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.952,
+     "net_bp_day": 1.795,
+     "excess_over_cash": 0.576
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 25.6,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.015,
+     "net_bp_day": 1.731,
+     "excess_over_cash": 0.512
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 28.2,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.131,
+     "net_bp_day": 1.616,
+     "excess_over_cash": 0.397
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 31.9,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.336,
+     "net_bp_day": 1.411,
+     "excess_over_cash": 0.192
+    }
+   ],
+   "breakeven_eur": 173500.0,
+   "drag_at_r510_walk": 1.054,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 36.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.405,
+     "net_bp_day": 1.341,
+     "excess_over_cash": 0.123
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 39.8,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.496,
+     "net_bp_day": 1.251,
+     "excess_over_cash": 0.032
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 43.3,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.591,
+     "net_bp_day": 1.155,
+     "excess_over_cash": -0.063
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 47.2,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.764,
+     "net_bp_day": 0.983,
+     "excess_over_cash": -0.236
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 52.7,
+     "hl_bp": 21.3,
+     "drag_bp_day": 2.072,
+     "net_bp_day": 0.675,
+     "excess_over_cash": -0.544
+    }
+   ],
+   "breakeven_eur": 14300.0,
+   "drag_at_r510_walk": 1.649,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 31.6,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.27,
+     "net_bp_day": 1.476,
+     "excess_over_cash": 0.258
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 34.9,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.361,
+     "net_bp_day": 1.386,
+     "excess_over_cash": 0.167
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 38.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.456,
+     "net_bp_day": 1.29,
+     "excess_over_cash": 0.072
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 42.3,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.629,
+     "net_bp_day": 1.118,
+     "excess_over_cash": -0.101
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 47.8,
+     "hl_bp": 21.3,
+     "drag_bp_day": 1.937,
+     "net_bp_day": 0.81,
+     "excess_over_cash": -0.409
+    }
+   ],
+   "breakeven_eur": 38700.0,
+   "drag_at_r510_walk": 1.514,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 15.9,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.315,
+     "net_bp_day": 4.178,
+     "excess_over_cash": 2.959
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 17.4,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.401,
+     "net_bp_day": 4.092,
+     "excess_over_cash": 2.874
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 19.1,
+     "hl_bp": 8.3,
+     "drag_bp_day": 1.534,
+     "net_bp_day": 3.959,
+     "excess_over_cash": 2.74
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 20.9,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.739,
+     "net_bp_day": 3.754,
+     "excess_over_cash": 2.535
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 23.5,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.986,
+     "net_bp_day": 3.507,
+     "excess_over_cash": 2.288
+    }
+   ],
+   "breakeven_eur": 2709100.0,
+   "drag_at_r510_walk": 1.458,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 11.0,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.045,
+     "net_bp_day": 4.448,
+     "excess_over_cash": 3.229
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 12.5,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.131,
+     "net_bp_day": 4.363,
+     "excess_over_cash": 3.144
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 14.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 1.264,
+     "net_bp_day": 4.229,
+     "excess_over_cash": 3.01
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 16.0,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.469,
+     "net_bp_day": 4.024,
+     "excess_over_cash": 2.805
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 18.6,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.716,
+     "net_bp_day": 3.777,
+     "excess_over_cash": 2.558
+    }
+   ],
+   "breakeven_eur": 3265800.0,
+   "drag_at_r510_walk": 1.188,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 26.8,
+     "hl_bp": 10.7,
+     "drag_bp_day": 2.093,
+     "net_bp_day": 3.4,
+     "excess_over_cash": 2.181
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 29.9,
+     "hl_bp": 10.7,
+     "drag_bp_day": 2.264,
+     "net_bp_day": 3.229,
+     "excess_over_cash": 2.01
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 33.1,
+     "hl_bp": 12.2,
+     "drag_bp_day": 2.531,
+     "net_bp_day": 2.962,
+     "excess_over_cash": 1.743
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 36.8,
+     "hl_bp": 15.7,
+     "drag_bp_day": 2.941,
+     "net_bp_day": 2.552,
+     "excess_over_cash": 1.333
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 42.0,
+     "hl_bp": 19.3,
+     "drag_bp_day": 3.435,
+     "net_bp_day": 2.058,
+     "excess_over_cash": 0.839
+    }
+   ],
+   "breakeven_eur": 274500.0,
+   "drag_at_r510_walk": 2.378,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 21.8,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.823,
+     "net_bp_day": 3.67,
+     "excess_over_cash": 2.451
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 25.0,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.994,
+     "net_bp_day": 3.499,
+     "excess_over_cash": 2.28
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 28.2,
+     "hl_bp": 12.2,
+     "drag_bp_day": 2.261,
+     "net_bp_day": 3.232,
+     "excess_over_cash": 2.013
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 31.9,
+     "hl_bp": 15.7,
+     "drag_bp_day": 2.671,
+     "net_bp_day": 2.822,
+     "excess_over_cash": 1.603
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 37.1,
+     "hl_bp": 19.3,
+     "drag_bp_day": 3.165,
+     "net_bp_day": 2.328,
+     "excess_over_cash": 1.109
+    }
+   ],
+   "breakeven_eur": 370600.0,
+   "drag_at_r510_walk": 2.108,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 37.6,
+     "hl_bp": 13.7,
+     "drag_bp_day": 2.871,
+     "net_bp_day": 2.622,
+     "excess_over_cash": 1.403
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 42.3,
+     "hl_bp": 13.7,
+     "drag_bp_day": 3.128,
+     "net_bp_day": 2.366,
+     "excess_over_cash": 1.147
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 47.2,
+     "hl_bp": 16.0,
+     "drag_bp_day": 3.528,
+     "net_bp_day": 1.965,
+     "excess_over_cash": 0.747
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 52.7,
+     "hl_bp": 21.3,
+     "drag_bp_day": 4.143,
+     "net_bp_day": 1.35,
+     "excess_over_cash": 0.131
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 60.5,
+     "hl_bp": 26.7,
+     "drag_bp_day": 4.884,
+     "net_bp_day": 0.609,
+     "excess_over_cash": -0.61
+    }
+   ],
+   "breakeven_eur": 57100.0,
+   "drag_at_r510_walk": 3.298,
+   "class": "thin"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 32.7,
+     "hl_bp": 13.7,
+     "drag_bp_day": 2.601,
+     "net_bp_day": 2.892,
+     "excess_over_cash": 1.673
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 37.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 2.858,
+     "net_bp_day": 2.636,
+     "excess_over_cash": 1.417
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 42.3,
+     "hl_bp": 16.0,
+     "drag_bp_day": 3.258,
+     "net_bp_day": 2.235,
+     "excess_over_cash": 1.017
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 47.8,
+     "hl_bp": 21.3,
+     "drag_bp_day": 3.873,
+     "net_bp_day": 1.62,
+     "excess_over_cash": 0.401
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 55.6,
+     "hl_bp": 26.7,
+     "drag_bp_day": 4.614,
+     "net_bp_day": 0.879,
+     "excess_over_cash": -0.34
+    }
+   ],
+   "breakeven_eur": 74000.0,
+   "drag_at_r510_walk": 3.028,
+   "class": "thin"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 10.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.506,
+     "net_bp_day": 2.241,
+     "excess_over_cash": 1.022
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 10.8,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.517,
+     "net_bp_day": 2.229,
+     "excess_over_cash": 1.011
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 11.2,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.53,
+     "net_bp_day": 2.217,
+     "excess_over_cash": 0.998
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 11.7,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.565,
+     "net_bp_day": 2.182,
+     "excess_over_cash": 0.963
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 12.4,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.637,
+     "net_bp_day": 2.11,
+     "excess_over_cash": 0.891
+    }
+   ],
+   "breakeven_eur": 12383100.0,
+   "drag_at_r510_walk": 0.537,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 5.4,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.371,
+     "net_bp_day": 2.376,
+     "excess_over_cash": 1.157
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 5.9,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.382,
+     "net_bp_day": 2.364,
+     "excess_over_cash": 1.146
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 6.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.395,
+     "net_bp_day": 2.352,
+     "excess_over_cash": 1.133
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 6.8,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.43,
+     "net_bp_day": 2.317,
+     "excess_over_cash": 1.098
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 7.5,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.502,
+     "net_bp_day": 2.245,
+     "excess_over_cash": 1.026
+    }
+   ],
+   "breakeven_eur": 16643300.0,
+   "drag_at_r510_walk": 0.402,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 15.7,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.742,
+     "net_bp_day": 2.004,
+     "excess_over_cash": 0.785
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 16.5,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.766,
+     "net_bp_day": 1.981,
+     "excess_over_cash": 0.762
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 17.4,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.79,
+     "net_bp_day": 1.956,
+     "excess_over_cash": 0.737
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 18.4,
+     "hl_bp": 12.2,
+     "drag_bp_day": 0.862,
+     "net_bp_day": 1.885,
+     "excess_over_cash": 0.666
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 19.9,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.005,
+     "net_bp_day": 1.742,
+     "excess_over_cash": 0.523
+    }
+   ],
+   "breakeven_eur": 1111800.0,
+   "drag_at_r510_walk": 0.805,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 10.8,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.607,
+     "net_bp_day": 2.139,
+     "excess_over_cash": 0.92
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 11.6,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.631,
+     "net_bp_day": 2.116,
+     "excess_over_cash": 0.897
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 12.5,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.655,
+     "net_bp_day": 2.091,
+     "excess_over_cash": 0.872
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 13.5,
+     "hl_bp": 12.2,
+     "drag_bp_day": 0.727,
+     "net_bp_day": 2.02,
+     "excess_over_cash": 0.801
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 15.0,
+     "hl_bp": 15.7,
+     "drag_bp_day": 0.87,
+     "net_bp_day": 1.877,
+     "excess_over_cash": 0.658
+    }
+   ],
+   "breakeven_eur": 1846100.0,
+   "drag_at_r510_walk": 0.67,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 21.0,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.979,
+     "net_bp_day": 1.768,
+     "excess_over_cash": 0.549
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 22.3,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.014,
+     "net_bp_day": 1.732,
+     "excess_over_cash": 0.514
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 23.6,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.051,
+     "net_bp_day": 1.696,
+     "excess_over_cash": 0.477
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 25.2,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.158,
+     "net_bp_day": 1.589,
+     "excess_over_cash": 0.37
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 27.3,
+     "hl_bp": 21.3,
+     "drag_bp_day": 1.372,
+     "net_bp_day": 1.374,
+     "excess_over_cash": 0.155
+    }
+   ],
+   "breakeven_eur": 158500.0,
+   "drag_at_r510_walk": 1.073,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 16.1,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.844,
+     "net_bp_day": 1.903,
+     "excess_over_cash": 0.684
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 17.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.879,
+     "net_bp_day": 1.867,
+     "excess_over_cash": 0.649
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 18.7,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.916,
+     "net_bp_day": 1.831,
+     "excess_over_cash": 0.612
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 20.3,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.023,
+     "net_bp_day": 1.724,
+     "excess_over_cash": 0.505
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 22.4,
+     "hl_bp": 21.3,
+     "drag_bp_day": 1.237,
+     "net_bp_day": 1.509,
+     "excess_over_cash": 0.29
+    }
+   ],
+   "breakeven_eur": 229800.0,
+   "drag_at_r510_walk": 0.938,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 10.5,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.019,
+     "net_bp_day": 4.474,
+     "excess_over_cash": 3.256
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 11.1,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.052,
+     "net_bp_day": 4.441,
+     "excess_over_cash": 3.222
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 11.7,
+     "hl_bp": 8.3,
+     "drag_bp_day": 1.13,
+     "net_bp_day": 4.363,
+     "excess_over_cash": 3.144
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 12.4,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.273,
+     "net_bp_day": 4.22,
+     "excess_over_cash": 3.001
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 13.4,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.433,
+     "net_bp_day": 4.061,
+     "excess_over_cash": 2.842
+    }
+   ],
+   "breakeven_eur": 18666600.0,
+   "drag_at_r510_walk": 1.074,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 5.6,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.749,
+     "net_bp_day": 4.745,
+     "excess_over_cash": 3.526
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 6.2,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.782,
+     "net_bp_day": 4.711,
+     "excess_over_cash": 3.493
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 6.8,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.86,
+     "net_bp_day": 4.633,
+     "excess_over_cash": 3.414
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 7.5,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.003,
+     "net_bp_day": 4.49,
+     "excess_over_cash": 3.271
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 8.5,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.162,
+     "net_bp_day": 4.331,
+     "excess_over_cash": 3.112
+    }
+   ],
+   "breakeven_eur": 22444600.0,
+   "drag_at_r510_walk": 0.804,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 16.0,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.5,
+     "net_bp_day": 3.993,
+     "excess_over_cash": 2.774
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 17.2,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.567,
+     "net_bp_day": 3.927,
+     "excess_over_cash": 2.708
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 18.4,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.723,
+     "net_bp_day": 3.77,
+     "excess_over_cash": 2.551
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 19.9,
+     "hl_bp": 15.7,
+     "drag_bp_day": 2.009,
+     "net_bp_day": 3.484,
+     "excess_over_cash": 2.265
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 21.9,
+     "hl_bp": 19.3,
+     "drag_bp_day": 2.328,
+     "net_bp_day": 3.166,
+     "excess_over_cash": 1.947
+    }
+   ],
+   "breakeven_eur": 2473900.0,
+   "drag_at_r510_walk": 1.61,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 11.1,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.23,
+     "net_bp_day": 4.263,
+     "excess_over_cash": 3.044
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 12.3,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.296,
+     "net_bp_day": 4.197,
+     "excess_over_cash": 2.978
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 13.5,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.453,
+     "net_bp_day": 4.04,
+     "excess_over_cash": 2.821
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 15.0,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.739,
+     "net_bp_day": 3.754,
+     "excess_over_cash": 2.535
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 17.0,
+     "hl_bp": 19.3,
+     "drag_bp_day": 2.057,
+     "net_bp_day": 3.436,
+     "excess_over_cash": 2.217
+    }
+   ],
+   "breakeven_eur": 3088300.0,
+   "drag_at_r510_walk": 1.34,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 21.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.982,
+     "net_bp_day": 3.512,
+     "excess_over_cash": 2.293
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 23.3,
+     "hl_bp": 13.7,
+     "drag_bp_day": 2.081,
+     "net_bp_day": 3.412,
+     "excess_over_cash": 2.193
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 25.2,
+     "hl_bp": 16.0,
+     "drag_bp_day": 2.316,
+     "net_bp_day": 3.177,
+     "excess_over_cash": 1.959
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 27.3,
+     "hl_bp": 21.3,
+     "drag_bp_day": 2.745,
+     "net_bp_day": 2.749,
+     "excess_over_cash": 1.53
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 30.3,
+     "hl_bp": 26.7,
+     "drag_bp_day": 3.223,
+     "net_bp_day": 2.271,
+     "excess_over_cash": 1.052
+    }
+   ],
+   "breakeven_eur": 524800.0,
+   "drag_at_r510_walk": 2.147,
+   "class": "mid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 16.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.712,
+     "net_bp_day": 3.782,
+     "excess_over_cash": 2.563
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 18.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.811,
+     "net_bp_day": 3.682,
+     "excess_over_cash": 2.464
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 20.3,
+     "hl_bp": 16.0,
+     "drag_bp_day": 2.046,
+     "net_bp_day": 3.447,
+     "excess_over_cash": 2.229
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 22.4,
+     "hl_bp": 21.3,
+     "drag_bp_day": 2.475,
+     "net_bp_day": 3.019,
+     "excess_over_cash": 1.8
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 25.4,
+     "hl_bp": 26.7,
+     "drag_bp_day": 2.952,
+     "net_bp_day": 2.541,
+     "excess_over_cash": 1.322
+    }
+   ],
+   "breakeven_eur": 752400.0,
+   "drag_at_r510_walk": 1.877,
+   "class": "mid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 7.2,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.418,
+     "net_bp_day": 2.329,
+     "excess_over_cash": 1.11
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 7.5,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.426,
+     "net_bp_day": 2.32,
+     "excess_over_cash": 1.101
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 7.8,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.435,
+     "net_bp_day": 2.311,
+     "excess_over_cash": 1.092
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 8.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.467,
+     "net_bp_day": 2.28,
+     "excess_over_cash": 1.061
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 8.7,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.533,
+     "net_bp_day": 2.213,
+     "excess_over_cash": 0.995
+    }
+   ],
+   "breakeven_eur": 26410200.0,
+   "drag_at_r510_walk": 0.441,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 2.2,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.283,
+     "net_bp_day": 2.464,
+     "excess_over_cash": 1.245
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 2.6,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.291,
+     "net_bp_day": 2.455,
+     "excess_over_cash": 1.236
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 2.9,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.3,
+     "net_bp_day": 2.446,
+     "excess_over_cash": 1.227
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 3.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.332,
+     "net_bp_day": 2.415,
+     "excess_over_cash": 1.196
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 3.8,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.398,
+     "net_bp_day": 2.349,
+     "excess_over_cash": 1.13
+    }
+   ],
+   "breakeven_eur": 35023200.0,
+   "drag_at_r510_walk": 0.306,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 9.3,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.567,
+     "net_bp_day": 2.18,
+     "excess_over_cash": 0.961
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 9.9,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.584,
+     "net_bp_day": 2.163,
+     "excess_over_cash": 0.944
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 10.6,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.602,
+     "net_bp_day": 2.145,
+     "excess_over_cash": 0.926
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 11.3,
+     "hl_bp": 12.2,
+     "drag_bp_day": 0.666,
+     "net_bp_day": 2.081,
+     "excess_over_cash": 0.862
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 12.3,
+     "hl_bp": 15.7,
+     "drag_bp_day": 0.798,
+     "net_bp_day": 1.949,
+     "excess_over_cash": 0.73
+    }
+   ],
+   "breakeven_eur": 3215500.0,
+   "drag_at_r510_walk": 0.613,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 4.4,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.432,
+     "net_bp_day": 2.315,
+     "excess_over_cash": 1.096
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 5.0,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.449,
+     "net_bp_day": 2.298,
+     "excess_over_cash": 1.079
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 5.7,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.467,
+     "net_bp_day": 2.28,
+     "excess_over_cash": 1.061
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 6.4,
+     "hl_bp": 12.2,
+     "drag_bp_day": 0.531,
+     "net_bp_day": 2.216,
+     "excess_over_cash": 0.997
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 7.4,
+     "hl_bp": 15.7,
+     "drag_bp_day": 0.663,
+     "net_bp_day": 2.084,
+     "excess_over_cash": 0.865
+    }
+   ],
+   "breakeven_eur": 4470900.0,
+   "drag_at_r510_walk": 0.478,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 11.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.716,
+     "net_bp_day": 2.03,
+     "excess_over_cash": 0.811
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 12.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.742,
+     "net_bp_day": 2.005,
+     "excess_over_cash": 0.786
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 13.4,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.769,
+     "net_bp_day": 1.978,
+     "excess_over_cash": 0.759
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 14.5,
+     "hl_bp": 16.0,
+     "drag_bp_day": 0.864,
+     "net_bp_day": 1.883,
+     "excess_over_cash": 0.664
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 16.0,
+     "hl_bp": 21.3,
+     "drag_bp_day": 1.062,
+     "net_bp_day": 1.685,
+     "excess_over_cash": 0.466
+    }
+   ],
+   "breakeven_eur": 457900.0,
+   "drag_at_r510_walk": 0.785,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 6.6,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.581,
+     "net_bp_day": 2.165,
+     "excess_over_cash": 0.946
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 7.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.607,
+     "net_bp_day": 2.14,
+     "excess_over_cash": 0.921
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 8.5,
+     "hl_bp": 13.7,
+     "drag_bp_day": 0.633,
+     "net_bp_day": 2.113,
+     "excess_over_cash": 0.894
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 9.6,
+     "hl_bp": 16.0,
+     "drag_bp_day": 0.729,
+     "net_bp_day": 2.018,
+     "excess_over_cash": 0.799
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 11.1,
+     "hl_bp": 21.3,
+     "drag_bp_day": 0.927,
+     "net_bp_day": 1.82,
+     "excess_over_cash": 0.601
+    }
+   ],
+   "breakeven_eur": 890500.0,
+   "drag_at_r510_walk": 0.65,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 7.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.842,
+     "net_bp_day": 4.652,
+     "excess_over_cash": 3.433
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 7.7,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.866,
+     "net_bp_day": 4.628,
+     "excess_over_cash": 3.409
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 8.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.934,
+     "net_bp_day": 4.559,
+     "excess_over_cash": 3.34
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 8.7,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.066,
+     "net_bp_day": 4.427,
+     "excess_over_cash": 3.208
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 9.4,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.21,
+     "net_bp_day": 4.283,
+     "excess_over_cash": 3.064
+    }
+   ],
+   "breakeven_eur": 38126700.0,
+   "drag_at_r510_walk": 0.881,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 2.4,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.572,
+     "net_bp_day": 4.922,
+     "excess_over_cash": 3.703
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 2.8,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.596,
+     "net_bp_day": 4.898,
+     "excess_over_cash": 3.679
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 3.2,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.664,
+     "net_bp_day": 4.829,
+     "excess_over_cash": 3.61
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 3.8,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.796,
+     "net_bp_day": 4.697,
+     "excess_over_cash": 3.478
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 4.5,
+     "hl_bp": 11.9,
+     "drag_bp_day": 0.94,
+     "net_bp_day": 4.553,
+     "excess_over_cash": 3.334
+    }
+   ],
+   "breakeven_eur": 45589200.0,
+   "drag_at_r510_walk": 0.611,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 9.5,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.146,
+     "net_bp_day": 4.348,
+     "excess_over_cash": 3.129
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 10.4,
+     "hl_bp": 10.7,
+     "drag_bp_day": 1.194,
+     "net_bp_day": 4.3,
+     "excess_over_cash": 3.081
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 11.3,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.331,
+     "net_bp_day": 4.162,
+     "excess_over_cash": 2.943
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 12.3,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.595,
+     "net_bp_day": 3.898,
+     "excess_over_cash": 2.679
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 13.8,
+     "hl_bp": 19.3,
+     "drag_bp_day": 1.883,
+     "net_bp_day": 3.61,
+     "excess_over_cash": 2.391
+    }
+   ],
+   "breakeven_eur": 5554500.0,
+   "drag_at_r510_walk": 1.225,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 2.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 4.6,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.876,
+     "net_bp_day": 4.618,
+     "excess_over_cash": 3.399
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 5.5,
+     "hl_bp": 10.7,
+     "drag_bp_day": 0.924,
+     "net_bp_day": 4.57,
+     "excess_over_cash": 3.351
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 6.4,
+     "hl_bp": 12.2,
+     "drag_bp_day": 1.061,
+     "net_bp_day": 4.432,
+     "excess_over_cash": 3.213
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 7.4,
+     "hl_bp": 15.7,
+     "drag_bp_day": 1.325,
+     "net_bp_day": 4.168,
+     "excess_over_cash": 2.949
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 8.9,
+     "hl_bp": 19.3,
+     "drag_bp_day": 1.613,
+     "net_bp_day": 3.88,
+     "excess_over_cash": 2.661
+    }
+   ],
+   "breakeven_eur": 6838700.0,
+   "drag_at_r510_walk": 0.955,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 11.8,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.45,
+     "net_bp_day": 4.044,
+     "excess_over_cash": 2.825
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 13.1,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.522,
+     "net_bp_day": 3.972,
+     "excess_over_cash": 2.753
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 14.5,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.728,
+     "net_bp_day": 3.766,
+     "excess_over_cash": 2.547
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 16.0,
+     "hl_bp": 21.3,
+     "drag_bp_day": 2.124,
+     "net_bp_day": 3.369,
+     "excess_over_cash": 2.15
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 18.2,
+     "hl_bp": 26.7,
+     "drag_bp_day": 2.556,
+     "net_bp_day": 2.937,
+     "excess_over_cash": 1.718
+    }
+   ],
+   "breakeven_eur": 1552600.0,
+   "drag_at_r510_walk": 1.569,
+   "class": "liquid"
+  },
+  {
+   "lev": 2.0,
+   "mult": 3.0,
+   "maker": 4.91,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 6.9,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.18,
+     "net_bp_day": 4.314,
+     "excess_over_cash": 3.095
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 8.2,
+     "hl_bp": 13.7,
+     "drag_bp_day": 1.252,
+     "net_bp_day": 4.242,
+     "excess_over_cash": 3.023
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 9.6,
+     "hl_bp": 16.0,
+     "drag_bp_day": 1.458,
+     "net_bp_day": 4.036,
+     "excess_over_cash": 2.817
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 11.1,
+     "hl_bp": 21.3,
+     "drag_bp_day": 1.854,
+     "net_bp_day": 3.639,
+     "excess_over_cash": 2.42
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 13.3,
+     "hl_bp": 26.7,
+     "drag_bp_day": 2.286,
+     "net_bp_day": 3.207,
+     "excess_over_cash": 1.988
+    }
+   ],
+   "breakeven_eur": 1947900.0,
+   "drag_at_r510_walk": 1.299,
+   "class": "liquid"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 15.1,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.637,
+     "net_bp_day": 2.11,
+     "excess_over_cash": 0.891
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 15.7,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.653,
+     "net_bp_day": 2.094,
+     "excess_over_cash": 0.875
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 16.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.671,
+     "net_bp_day": 2.076,
+     "excess_over_cash": 0.857
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 17.1,
+     "hl_bp": 8.3,
+     "drag_bp_day": 0.712,
+     "net_bp_day": 2.035,
+     "excess_over_cash": 0.816
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 18.1,
+     "hl_bp": 10.1,
+     "drag_bp_day": 0.792,
+     "net_bp_day": 1.955,
+     "excess_over_cash": 0.736
+    }
+   ],
+   "breakeven_eur": 4947100.0,
+   "drag_at_r510_walk": 0.681,
+   "class": "atlas_median_coin_measured_Y"
+  },
+  {
+   "lev": 1.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 2.747,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 53.5,
+     "kraken_bp": 22.9,
+     "hl_bp": 7.6,
+     "drag_bp_day": 0.849,
+     "net_bp_day": 1.897,
+     "excess_over_cash": 0.678
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 267.5,
+     "kraken_bp": 33.0,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.129,
+     "net_bp_day": 1.617,
+     "excess_over_cash": 0.399
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 668.7,
+     "kraken_bp": 43.7,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.423,
+     "net_bp_day": 1.323,
+     "excess_over_cash": 0.104
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 55.8,
+     "hl_bp": 8.3,
+     "drag_bp_day": 1.777,
+     "net_bp_day": 0.97,
+     "excess_over_cash": -0.249
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 72.8,
+     "hl_bp": 10.1,
+     "drag_bp_day": 2.297,
+     "net_bp_day": 0.449,
+     "excess_over_cash": -0.769
+    }
+   ],
+   "breakeven_eur": 31900.0,
+   "drag_at_r510_walk": 1.602,
+   "class": "atlas_median_coin_Y1.28"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 15.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.284,
+     "net_bp_day": 4.209,
+     "excess_over_cash": 2.99
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 16.2,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.331,
+     "net_bp_day": 4.162,
+     "excess_over_cash": 2.943
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 17.1,
+     "hl_bp": 8.3,
+     "drag_bp_day": 1.424,
+     "net_bp_day": 4.069,
+     "excess_over_cash": 2.85
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 18.1,
+     "hl_bp": 10.1,
+     "drag_bp_day": 1.584,
+     "net_bp_day": 3.91,
+     "excess_over_cash": 2.691
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 19.5,
+     "hl_bp": 11.9,
+     "drag_bp_day": 1.766,
+     "net_bp_day": 3.727,
+     "excess_over_cash": 2.508
+    }
+   ],
+   "breakeven_eur": 8131100.0,
+   "drag_at_r510_walk": 1.362,
+   "class": "atlas_median_coin_measured_Y"
+  },
+  {
+   "lev": 2.0,
+   "mult": 1.0,
+   "maker": 0.0,
+   "gross_bp_day": 5.493,
+   "rows": [
+    {
+     "stake_eur": 2000,
+     "leg_usd": 107.0,
+     "kraken_bp": 26.3,
+     "hl_bp": 7.6,
+     "drag_bp_day": 1.886,
+     "net_bp_day": 3.607,
+     "excess_over_cash": 2.388
+    },
+    {
+     "stake_eur": 10000,
+     "leg_usd": 535.0,
+     "kraken_bp": 40.6,
+     "hl_bp": 7.6,
+     "drag_bp_day": 2.678,
+     "net_bp_day": 2.816,
+     "excess_over_cash": 1.597
+    },
+    {
+     "stake_eur": 25000,
+     "leg_usd": 1337.4,
+     "kraken_bp": 55.8,
+     "hl_bp": 8.3,
+     "drag_bp_day": 3.553,
+     "net_bp_day": 1.94,
+     "excess_over_cash": 0.721
+    },
+    {
+     "stake_eur": 50000,
+     "leg_usd": 2674.8,
+     "kraken_bp": 72.8,
+     "hl_bp": 10.1,
+     "drag_bp_day": 4.595,
+     "net_bp_day": 0.899,
+     "excess_over_cash": -0.32
+    },
+    {
+     "stake_eur": 100000,
+     "leg_usd": 5349.5,
+     "kraken_bp": 96.9,
+     "hl_bp": 11.9,
+     "drag_bp_day": 6.024,
+     "net_bp_day": -0.531,
+     "excess_over_cash": -1.75
+    }
+   ],
+   "breakeven_eur": 41300.0,
+   "drag_at_r510_walk": 3.204,
+   "class": "atlas_median_coin_Y1.28"
+  }
+ ],
+ "m1232": {
+  "coins": 106,
+  "coef_per_sd": {
+   "const": 4.289,
+   "cost_1k": -1.139,
+   "log_adv": 1.655,
+   "abs_gap_q1": 19.217
+  },
+  "t_hc1": {
+   "cost_1k": -0.68,
+   "log_adv": 1.36,
+   "abs_gap_q1": 28.87
+  },
+  "spearman_compression_cost": 0.211,
+  "terciles": [
+   {
+    "cost_1k_bp": "cheap",
+    "gap_q1": 1.44,
+    "gap_q3": 1.436,
+    "abs_gap_q1": 1.748,
+    "compression": 0.198
+   },
+   {
+    "cost_1k_bp": "middle",
+    "gap_q1": -2.897,
+    "gap_q3": 0.902,
+    "abs_gap_q1": 6.262,
+    "compression": 2.265
+   },
+   {
+    "cost_1k_bp": "costly",
+    "gap_q1": -10.702,
+    "gap_q3": -1.202,
+    "abs_gap_q1": 19.86,
+    "compression": 10.522
+   }
+  ],
+  "gap_q1_mean": -4.001,
+  "gap_q3_mean": 0.389
+ },
+ "volume_check": {
+  "pairs": 35016,
+  "median_ratio_candle_over_analytics": 1.0
+ },
+ "capacity_calibrated": {
+  "a_cal_bp": 14.16,
+  "hl_add_bp": 4.52,
+  "rows": [
+   {
+    "lev": 1.0,
+    "mult": 1.0,
+    "maker": 0.0,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 20.0,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.904,
+      "net_bp_day": 1.843,
+      "excess_over_cash": 0.624
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 21.1,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.934,
+      "net_bp_day": 1.812,
+      "excess_over_cash": 0.593
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 22.3,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.966,
+      "net_bp_day": 1.781,
+      "excess_over_cash": 0.562
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 23.6,
+      "hl_bp": 12.8,
+      "drag_bp_day": 1.024,
+      "net_bp_day": 1.723,
+      "excess_over_cash": 0.504
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 25.4,
+      "hl_bp": 14.6,
+      "drag_bp_day": 1.126,
+      "net_bp_day": 1.62,
+      "excess_over_cash": 0.402
+     }
+    ],
+    "breakeven_eur": 743500.0,
+    "drag_at_r510_walk": 0.985,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 1.0,
+    "maker": 4.91,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 15.1,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.769,
+      "net_bp_day": 1.978,
+      "excess_over_cash": 0.759
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 16.2,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.799,
+      "net_bp_day": 1.947,
+      "excess_over_cash": 0.728
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 17.4,
+      "hl_bp": 12.1,
+      "drag_bp_day": 0.831,
+      "net_bp_day": 1.916,
+      "excess_over_cash": 0.697
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 18.7,
+      "hl_bp": 12.8,
+      "drag_bp_day": 0.889,
+      "net_bp_day": 1.858,
+      "excess_over_cash": 0.639
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 20.5,
+      "hl_bp": 14.6,
+      "drag_bp_day": 0.991,
+      "net_bp_day": 1.755,
+      "excess_over_cash": 0.537
+     }
+    ],
+    "breakeven_eur": 1218000.0,
+    "drag_at_r510_walk": 0.85,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 2.0,
+    "maker": 0.0,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 35.1,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.54,
+      "net_bp_day": 1.207,
+      "excess_over_cash": -0.012
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 37.3,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.6,
+      "net_bp_day": 1.147,
+      "excess_over_cash": -0.072
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 39.6,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.664,
+      "net_bp_day": 1.083,
+      "excess_over_cash": -0.136
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 42.2,
+      "hl_bp": 21.2,
+      "drag_bp_day": 1.779,
+      "net_bp_day": 0.968,
+      "excess_over_cash": -0.251
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 45.9,
+      "hl_bp": 24.8,
+      "drag_bp_day": 1.984,
+      "net_bp_day": 0.763,
+      "excess_over_cash": -0.456
+     }
+    ],
+    "breakeven_eur": 1200.0,
+    "drag_at_r510_walk": 1.702,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 2.0,
+    "maker": 4.91,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 30.2,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.405,
+      "net_bp_day": 1.342,
+      "excess_over_cash": 0.123
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 32.4,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.465,
+      "net_bp_day": 1.282,
+      "excess_over_cash": 0.063
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 34.7,
+      "hl_bp": 19.7,
+      "drag_bp_day": 1.529,
+      "net_bp_day": 1.218,
+      "excess_over_cash": -0.001
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 37.3,
+      "hl_bp": 21.2,
+      "drag_bp_day": 1.644,
+      "net_bp_day": 1.103,
+      "excess_over_cash": -0.116
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 41.0,
+      "hl_bp": 24.8,
+      "drag_bp_day": 1.849,
+      "net_bp_day": 0.898,
+      "excess_over_cash": -0.321
+     }
+    ],
+    "breakeven_eur": 24800.0,
+    "drag_at_r510_walk": 1.567,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 3.0,
+    "maker": 0.0,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 50.1,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.175,
+      "net_bp_day": 0.572,
+      "excess_over_cash": -0.647
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 53.4,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.266,
+      "net_bp_day": 0.481,
+      "excess_over_cash": -0.738
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 56.9,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.361,
+      "net_bp_day": 0.386,
+      "excess_over_cash": -0.833
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 60.8,
+      "hl_bp": 29.5,
+      "drag_bp_day": 2.534,
+      "net_bp_day": 0.213,
+      "excess_over_cash": -1.006
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 66.3,
+      "hl_bp": 34.9,
+      "drag_bp_day": 2.841,
+      "net_bp_day": -0.095,
+      "excess_over_cash": -1.313
+     }
+    ],
+    "breakeven_eur": null,
+    "drag_at_r510_walk": 2.419,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 3.0,
+    "maker": 4.91,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 45.2,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.04,
+      "net_bp_day": 0.707,
+      "excess_over_cash": -0.512
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 48.5,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.131,
+      "net_bp_day": 0.616,
+      "excess_over_cash": -0.603
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 52.0,
+      "hl_bp": 27.3,
+      "drag_bp_day": 2.226,
+      "net_bp_day": 0.521,
+      "excess_over_cash": -0.698
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 55.9,
+      "hl_bp": 29.5,
+      "drag_bp_day": 2.399,
+      "net_bp_day": 0.348,
+      "excess_over_cash": -0.871
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 61.4,
+      "hl_bp": 34.9,
+      "drag_bp_day": 2.706,
+      "net_bp_day": 0.04,
+      "excess_over_cash": -1.178
+     }
+    ],
+    "breakeven_eur": null,
+    "drag_at_r510_walk": 2.284,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 1.0,
+    "maker": 0.0,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 20.4,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.829,
+      "net_bp_day": 3.665,
+      "excess_over_cash": 2.446
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 22.0,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.914,
+      "net_bp_day": 3.579,
+      "excess_over_cash": 2.36
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 23.6,
+      "hl_bp": 12.8,
+      "drag_bp_day": 2.047,
+      "net_bp_day": 3.446,
+      "excess_over_cash": 2.227
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 25.4,
+      "hl_bp": 14.6,
+      "drag_bp_day": 2.253,
+      "net_bp_day": 3.241,
+      "excess_over_cash": 2.022
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 28.0,
+      "hl_bp": 16.4,
+      "drag_bp_day": 2.5,
+      "net_bp_day": 2.994,
+      "excess_over_cash": 1.775
+     }
+    ],
+    "breakeven_eur": 1804500.0,
+    "drag_at_r510_walk": 1.971,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 1.0,
+    "maker": 4.91,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 15.5,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.558,
+      "net_bp_day": 3.935,
+      "excess_over_cash": 2.716
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 17.1,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.644,
+      "net_bp_day": 3.849,
+      "excess_over_cash": 2.631
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 18.7,
+      "hl_bp": 12.8,
+      "drag_bp_day": 1.777,
+      "net_bp_day": 3.716,
+      "excess_over_cash": 2.497
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 20.5,
+      "hl_bp": 14.6,
+      "drag_bp_day": 1.982,
+      "net_bp_day": 3.511,
+      "excess_over_cash": 2.292
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 23.1,
+      "hl_bp": 16.4,
+      "drag_bp_day": 2.229,
+      "net_bp_day": 3.264,
+      "excess_over_cash": 2.045
+     }
+    ],
+    "breakeven_eur": 2255800.0,
+    "drag_at_r510_walk": 1.701,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 2.0,
+    "maker": 0.0,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 35.8,
+      "hl_bp": 19.7,
+      "drag_bp_day": 3.12,
+      "net_bp_day": 2.374,
+      "excess_over_cash": 1.155
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 38.9,
+      "hl_bp": 19.7,
+      "drag_bp_day": 3.291,
+      "net_bp_day": 2.203,
+      "excess_over_cash": 0.984
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 42.2,
+      "hl_bp": 21.2,
+      "drag_bp_day": 3.557,
+      "net_bp_day": 1.936,
+      "excess_over_cash": 0.717
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 45.9,
+      "hl_bp": 24.8,
+      "drag_bp_day": 3.968,
+      "net_bp_day": 1.526,
+      "excess_over_cash": 0.307
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 51.1,
+      "hl_bp": 28.3,
+      "drag_bp_day": 4.462,
+      "net_bp_day": 1.032,
+      "excess_over_cash": -0.187
+     }
+    ],
+    "breakeven_eur": 78200.0,
+    "drag_at_r510_walk": 3.404,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 2.0,
+    "maker": 4.91,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 30.9,
+      "hl_bp": 19.7,
+      "drag_bp_day": 2.85,
+      "net_bp_day": 2.644,
+      "excess_over_cash": 1.425
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 34.0,
+      "hl_bp": 19.7,
+      "drag_bp_day": 3.021,
+      "net_bp_day": 2.473,
+      "excess_over_cash": 1.254
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 37.3,
+      "hl_bp": 21.2,
+      "drag_bp_day": 3.287,
+      "net_bp_day": 2.206,
+      "excess_over_cash": 0.987
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 41.0,
+      "hl_bp": 24.8,
+      "drag_bp_day": 3.697,
+      "net_bp_day": 1.796,
+      "excess_over_cash": 0.577
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 46.2,
+      "hl_bp": 28.3,
+      "drag_bp_day": 4.192,
+      "net_bp_day": 1.302,
+      "excess_over_cash": 0.083
+     }
+    ],
+    "breakeven_eur": 110900.0,
+    "drag_at_r510_walk": 3.134,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 3.0,
+    "maker": 0.0,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 51.2,
+      "hl_bp": 27.3,
+      "drag_bp_day": 4.411,
+      "net_bp_day": 1.083,
+      "excess_over_cash": -0.136
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 55.9,
+      "hl_bp": 27.3,
+      "drag_bp_day": 4.667,
+      "net_bp_day": 0.826,
+      "excess_over_cash": -0.393
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 60.8,
+      "hl_bp": 29.5,
+      "drag_bp_day": 5.067,
+      "net_bp_day": 0.426,
+      "excess_over_cash": -0.793
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 66.3,
+      "hl_bp": 34.9,
+      "drag_bp_day": 5.683,
+      "net_bp_day": -0.189,
+      "excess_over_cash": -1.408
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 74.1,
+      "hl_bp": 40.2,
+      "drag_bp_day": 6.424,
+      "net_bp_day": -0.93,
+      "excess_over_cash": -2.149
+     }
+    ],
+    "breakeven_eur": 200.0,
+    "drag_at_r510_walk": 4.838,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 2.0,
+    "mult": 3.0,
+    "maker": 4.91,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 46.3,
+      "hl_bp": 27.3,
+      "drag_bp_day": 4.141,
+      "net_bp_day": 1.353,
+      "excess_over_cash": 0.134
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 51.0,
+      "hl_bp": 27.3,
+      "drag_bp_day": 4.397,
+      "net_bp_day": 1.096,
+      "excess_over_cash": -0.123
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 55.9,
+      "hl_bp": 29.5,
+      "drag_bp_day": 4.797,
+      "net_bp_day": 0.696,
+      "excess_over_cash": -0.523
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 61.4,
+      "hl_bp": 34.9,
+      "drag_bp_day": 5.412,
+      "net_bp_day": 0.081,
+      "excess_over_cash": -1.138
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 69.2,
+      "hl_bp": 40.2,
+      "drag_bp_day": 6.154,
+      "net_bp_day": -0.66,
+      "excess_over_cash": -1.879
+     }
+    ],
+    "breakeven_eur": 5400.0,
+    "drag_at_r510_walk": 4.567,
+    "class": "thin_calibrated_R510"
+   },
+   {
+    "lev": 1.0,
+    "mult": 1.0,
+    "maker": 0.0,
+    "gross_bp_day": 2.747,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 53.5,
+      "kraken_bp": 34.1,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.292,
+      "net_bp_day": 1.455,
+      "excess_over_cash": 0.236
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 267.5,
+      "kraken_bp": 52.6,
+      "hl_bp": 12.1,
+      "drag_bp_day": 1.801,
+      "net_bp_day": 0.946,
+      "excess_over_cash": -0.273
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 668.7,
+      "kraken_bp": 72.1,
+      "hl_bp": 12.1,
+      "drag_bp_day": 2.336,
+      "net_bp_day": 0.411,
+      "excess_over_cash": -0.808
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 94.0,
+      "hl_bp": 12.8,
+      "drag_bp_day": 2.961,
+      "net_bp_day": -0.214,
+      "excess_over_cash": -1.433
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 125.1,
+      "hl_bp": 14.6,
+      "drag_bp_day": 3.866,
+      "net_bp_day": -1.119,
+      "excess_over_cash": -2.338
+     }
+    ],
+    "breakeven_eur": 5000.0,
+    "drag_at_r510_walk": 2.66,
+    "class": "thin_calibrated_Y1.28"
+   },
+   {
+    "lev": 2.0,
+    "mult": 1.0,
+    "maker": 0.0,
+    "gross_bp_day": 5.493,
+    "rows": [
+     {
+      "stake_eur": 2000,
+      "leg_usd": 107.0,
+      "kraken_bp": 40.3,
+      "hl_bp": 12.1,
+      "drag_bp_day": 2.924,
+      "net_bp_day": 2.569,
+      "excess_over_cash": 1.35
+     },
+     {
+      "stake_eur": 10000,
+      "leg_usd": 535.0,
+      "kraken_bp": 66.5,
+      "hl_bp": 12.1,
+      "drag_bp_day": 4.364,
+      "net_bp_day": 1.129,
+      "excess_over_cash": -0.09
+     },
+     {
+      "stake_eur": 25000,
+      "leg_usd": 1337.4,
+      "kraken_bp": 94.0,
+      "hl_bp": 12.8,
+      "drag_bp_day": 5.921,
+      "net_bp_day": -0.428,
+      "excess_over_cash": -1.647
+     },
+     {
+      "stake_eur": 50000,
+      "leg_usd": 2674.8,
+      "kraken_bp": 125.1,
+      "hl_bp": 14.6,
+      "drag_bp_day": 7.731,
+      "net_bp_day": -2.238,
+      "excess_over_cash": -3.457
+     },
+     {
+      "stake_eur": 100000,
+      "leg_usd": 5349.5,
+      "kraken_bp": 168.9,
+      "hl_bp": 16.4,
+      "drag_bp_day": 10.248,
+      "net_bp_day": -4.754,
+      "excess_over_cash": -5.973
+     }
+    ],
+    "breakeven_eur": 9300.0,
+    "drag_at_r510_walk": 5.321,
+    "class": "thin_calibrated_Y1.28"
+   }
+  ]
+ }
+}
