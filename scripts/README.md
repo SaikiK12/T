@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (302)
+## Run: one lane's frozen measurement (303)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -460,6 +460,7 @@ line is the first line of the script's own docstring.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
@@ -567,7 +568,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (238)
+## Tools and everything else (239)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -652,6 +653,7 @@ line is the first line of the script's own docstring.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hedge_demand.py`](hedge_demand.py): Does insider unlock supply predict Kraken's perp discount? R862 hd_hedgedemand_v1 (HEDGEDEMAND unit, 2026-12-23).
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
+- [`indexgap_fetch.py`](indexgap_fetch.py): Fetch Kraken Futures charts v1 candles of the real-time index (tick type ``spot``) and the mark price at 1h for CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv), for INDEXGAP ...
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
 - [`kraken_impact.py`](kraken_impact.py): Market impact and capacity of the Kraken-long / Hyperliquid-short carry (M1240, M1232; descriptive, no round id).

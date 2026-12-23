@@ -243,7 +243,7 @@ def ols_hc1(y, X, names):
     b, *_ = np.linalg.lstsq(X, y, rcond=None)
     e = y - X @ b
     n, k = X.shape
-    XtXi = np.linalg.inv(X.T @ X)
+    XtXi = np.linalg.pinv(X.T @ X)
     V = XtXi @ (X.T * e ** 2) @ X @ XtXi * n / (n - k)
     se = np.sqrt(np.diag(V))
     r2 = 1 - (e ** 2).sum() / ((y - y.mean()) ** 2).sum()
@@ -304,7 +304,7 @@ def run():
             coin_rows.append({"key": s["key"], "symbol": s["kraken"], "G": gname, "n": len(j), "Pbar": P.mean(),
                               "fbar": (P - c).mean(), "pbar": p.mean(), "abar": a.mean(), "cbar": c.mean(),
                               "fund_bp_day": 3 * P.mean()})
-            mm = pd.DataFrame({"month": month_of(j.index), "P": P, "p": p.values, "a": a.values, "c": c.values})
+            mm = pd.DataFrame({"month": month_of(j.index), "P": P, "p": p, "a": a, "c": c})
             for m, g in mm.groupby("month"):
                 if len(g) >= MIN_MONTH:
                     f = 3 * g.P.mean()
@@ -327,14 +327,10 @@ def run():
         mlo, mhi, msd = ig.boot(d.pbar.values, d.cbar.values, n=N_BOOT, seed=SEED)
         disc = cm[(cm.G == gname) & cm.discount]
         ls = ig.level_share(disc.P, disc.c)
-        dk = disc.key.values
-        ukeys = np.unique(dk)
+        sums = disc.groupby("key")[["P", "c"]].sum()          # mean(c)/mean(P) over rows = sum(c)/sum(P)
         rng = np.random.default_rng(SEED)
-        lvals = []
-        for _ in range(N_BOOT):
-            pick = rng.choice(ukeys, len(ukeys))
-            sub = pd.concat([disc[disc.key == k_] for k_ in pick])
-            lvals.append(ig.level_share(sub.P, sub.c))
+        pick = rng.integers(0, len(sums), size=(N_BOOT, len(sums)))
+        lvals = sums.c.values[pick].sum(1) / sums.P.values[pick].sum(1)
         cls = disc.cls.value_counts().to_dict()
         clm = disc.cls_mark.value_counts().to_dict()
         t1[gname] = {"coins": len(d), "var_share_index": sv, "ci95": [lo, hi], "boot_sd": sd,
@@ -389,12 +385,15 @@ def run():
     t1["verdict"] = verdict
     t1["t3_runs"] = bool(len(sv) == 2 and all(v >= 0.5 for v in sv.values()))
     out["T1"] = t1
+    (RES / "summary.json").write_text(json.dumps(out, indent=1, default=float))
+    print(json.dumps(out, indent=1, default=float), flush=True)
     # T2: index bias (bp of index above G = -cbar) on composition
     thin = {s["kraken"]: thin_proxy(s["kraken"]) for s in symbols()}
     t2 = {}
     names = ["n_const", "usd_fiat_share", "has_kraken", "has_binance", "log10_vol_usd"]
     for gname, d in coin.groupby("G"):
         m = d.merge(comp, on="symbol").assign(log10_vol_usd=lambda x: x.symbol.map(thin)).dropna(subset=names)
+        print("T2", gname, len(m), m[names].std().round(3).to_dict(), flush=True)
         r = ols_hc1((-m.cbar).values, m[names].values.astype(float), names)
         rho = float(pd.Series(-m.cbar.values).corr(pd.Series(m.n_const.values), method="spearman"))
         t2[gname] = r | {"spearman_bias_n_const": rho}

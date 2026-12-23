@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 95 | 9 | 6 | 12 | 33 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 96 | 9 | 6 | 13 | 33 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **388** | **16** | **49** | **140** | **74** | **109** |
+| **Total** | **389** | **16** | **49** | **141** | **74** | **109** |
 
 <a id="carry"></a>
 
@@ -141,6 +141,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R883 | [`x_segment_v1`](../../experiments/x_segment_v1) | Gate-0 (seen data < 2026-10-01) market-segmentation test of CARRY_KHL's Kraken-minus-Hyperliquid funding leve… | partiel |
 | R893 | [`x_stakehedge_v1`](../../experiments/x_stakehedge_v1) | Descriptive (seen data < 2026-10-01; power at full pass-through 0.16, MDE80 3.73) test of H-STAKE: stakers wh… | nul |
 | R884 | [`x_yieldtri_v1`](../../experiments/x_yieldtri_v1) | Gate-0 (seen data < 2026-10-01) yield triangle: S1 hedged staking (wstETH/jitoSOL long in a wallet, perp shor… | confirmé (historique) |
+| R894 | [`x_indexgap_v1`](../../experiments/x_indexgap_v1) | Index-vs-flow split of Kraken's funding discount (seen data < 2026-10-01): ln(mark/index) = ln(mark/G) - ln(i… | nul |
 
 <a id="carry-tradfi"></a>
 

@@ -497,3 +497,6 @@ F371,resolve,R884-T3,2026-12-23,R884 read,,experiments/x_yieldtri_v1/FINDINGS.md
 F378,forecast,R894-T1index,2026-12-23,"R894 x_indexgap_v1 T1 (M1104): verdict INDEX (index share S >= 0.5 under both G, CI lower bounds > 0)",0.25,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
 F379,forecast,R894-T1flow,2026-12-23,R894 x_indexgap_v1 T1 (M1104): verdict FLOW (both CI upper bounds of S < 0.5),0.40,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
 F436,forecast,R895-T2,2026-12-23,"R895 x_indexgap_v1 T2 (M1105): at least one composition variable passes (Holm p < 0.05, same sign under both G)",0.30,experiments/x_indexgap_v1/PREREG.md,,"written after power, before any G was read"
+F437,resolve,R894-T1index,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,0,"INDEXGAP resolve of F378: verdict MIXED, not INDEX (S_BN 0.03, S_HL 0.45)"
+F438,resolve,R894-T1flow,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,0,"INDEXGAP resolve of F379: verdict MIXED, not FLOW (BN upper bound 0.28 < 0.5 but HL upper bound 1.50)"
+F439,resolve,R895-T2,2026-12-23,,,experiments/x_indexgap_v1/FINDINGS.md,1,"INDEXGAP resolve of F436: log10 Kraken perp volume passes (Holm p 3e-5, same sign both G); no composition variable passes"
