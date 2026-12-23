@@ -32,6 +32,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`confidence_models`](confidence_models.py): Small finite multiclass family with disjoint-data calibration.
 - [`config`](config.py): Constants every lane shares.
 - [`continuation_paper`](continuation_paper.py): Freeze a2x model policy, replay identical actions in the common paper ledger.
+- [`convex`](convex.py): Convex sizing on daily trend signals (lane x_convex_v1, R881): Turtle pyramiding, the Goldman-Sosin-Gatto lookback straddle (Fung-Hsieh's price of trend) and the owner's risk profile.
 - [`coverage`](coverage.py): Which daily-panel columns leak survival through their coverage (found in R299's audit).
 - [`daily`](daily.py): Daily point-in-time panel: one row per (day, Binance USD-M perp) with what every source the lab holds had said about that coin by 00:00 UTC of that day, plus one row per day of market-wide series.
 - [`data`](data.py): Binance public-archive fetcher (data.binance.vision).

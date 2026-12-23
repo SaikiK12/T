@@ -28,7 +28,7 @@
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
-| [Graphiques, niveaux et tendances](#charts) | 31 | 1 | 2 | 21 | 0 | 7 |
+| [Graphiques, niveaux et tendances](#charts) | 32 | 2 | 2 | 21 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
 | [Très court terme (secondes, minutes)](#micro) | 23 | 0 | 1 | 9 | 1 | 12 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **376** | **14** | **48** | **134** | **72** | **108** |
+| **Total** | **377** | **15** | **48** | **134** | **72** | **108** |
 
 <a id="carry"></a>
 
@@ -333,6 +333,7 @@ Règles de chartistes, niveaux, supports et résistances, tendances : plus de 5 
 | R574 | [`big_trend_fwd_v1`](../../experiments/big_trend_fwd_v1) | R573's trend on Bitcoin and Ether on paper, Kraken perps, real funding, 7 bp a fill, from 2026-12-24; looks a… | enregistré |
 | R575 | [`trend_age_v1`](../../experiments/trend_age_v1) | AGE1: does following the move of one to eight weeks earn less as a market gets older, the month held fixed? T… | enregistré |
 | R577 | [`market_rule_v1`](../../experiments/market_rule_v1) | Holding the stock market always, or by the best of eight rules (volatility, trend, cushion) chosen on the Uni… | enregistré |
+| R881 | [`x_convex_v1`](../../experiments/x_convex_v1) | Gate-0 (seen data < 2026-10-01, 2020 reserved) convex sizing on R800's signals: Turtle pyramiding (+1 unit pe… | confirmé (historique) |
 
 <a id="calendar"></a>
 
