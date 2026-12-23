@@ -194,6 +194,7 @@ Read by task, not the whole list.
   - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
+  - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
   - [Dossier: passive (maker) execution at latency and cross-venue leads, Track C (M1000-M1002)](docs/methods/c_micro_maker.md)
