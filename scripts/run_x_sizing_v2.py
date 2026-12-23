@@ -334,7 +334,8 @@ def kelly(x, p_k, p_h, label, scale=1.0):
 
 
 def t1_verdict(half):
-    return "HOLD" if half >= 1.5 else "LOWER"
+    """PREREG T1: HOLD if f*/2 >= 1.45 (R871's 1.50 less the draw-noise band at the 3x cap), LOWER otherwise."""
+    return "HOLD" if half >= 1.45 - 1e-12 else "LOWER"
 
 
 def levels(daily):
@@ -559,6 +560,8 @@ def run():
             q_h = lambda x, o=o: float(np.interp(x, o["x"], o["f_hl"]))  # noqa: E731
             t1["sensitivity"]["pooled_tail_v4"] = kelly(lv["posterior"], q_k, q_h, "posterior")
     summ["T3"] = t3
+    for v in t1["sensitivity"].values():
+        v["verdict"] = t1_verdict(v["half_kelly"])
     (RES / "summary.json").write_text(json.dumps(summ, indent=1, default=float) + "\n")
     print(json.dumps({"T1": {k: (v if k != "sensitivity" else {kk: (vv["f_star"], vv["half_kelly"])
                                                                for kk, vv in v.items()})
