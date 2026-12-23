@@ -245,6 +245,40 @@ class KillAndAlarms(unittest.TestCase):
         self.check_schema(json.loads(ra.ALARMS.read_text()))
 
 
+class ReportSection(unittest.TestCase):
+    def test_section_is_appended_once_after_the_weekly_report(self):
+        import tempfile
+        old = ra.OUT
+        with tempfile.TemporaryDirectory() as d:
+            ra.OUT = Path(d)
+            try:
+                day = ra.OUT / "2027-01-04.md"
+                day.write_text("# Radar 2027-01-04\n\nweekly report lines\n")
+                sec = ["## Annonces des venues (radar announce, 2027-01-04T06:40:00Z)", "", "- first"]
+                ra.write_section(sec, "2027-01-04")
+                ra.write_section(sec[:2] + ["- second"], "2027-01-04")          # a rerun replaces the section
+                txt = day.read_text()
+                self.assertTrue(txt.startswith("# Radar 2027-01-04\n\nweekly report lines\n\n## Annonces"))
+                self.assertEqual(txt.count("## Annonces des venues"), 1)
+                self.assertIn("- second", txt)
+                self.assertNotIn("- first", txt)
+                ra.write_section(sec, "2027-01-05")                              # no weekly report: starts the file
+                self.assertTrue((ra.OUT / "2027-01-05.md").read_text().startswith("# Radar 2027-01-05: announcements"))
+            finally:
+                ra.OUT = old
+
+    def test_section_fits_80_lines_with_french_summary_first(self):
+        items = [ra.enrich({"venue": "binance", "source": "cms", "id": str(i), "url": "u", "tags": "",
+                            "published": f"2026-12-{1 + i % 20:02d}T00:00:00Z", "body": "",
+                            "title": f"Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-{2 + i % 20:02d})"})
+                 for i in range(150)]
+        rec = {"run_utc": "2026-12-23T00:00:00Z", "baseline": True, "items": items, "pages": [], "kill_rule": None,
+               "kraken_specs": None, "status": {"binance": {"status": "OK", "errors": []}}}
+        lines = ra.section(rec, ra.alarms(items, [], None, None, "now"))
+        self.assertLessEqual(len(lines), ra.MAX_LINES)
+        self.assertEqual(lines[2], "### Résumé (FR)")
+
+
 class Parsers(unittest.TestCase):
     def test_dydx_gov_effective_is_voting_end(self):
         d = {"proposals": [{"id": "410", "title": "Wind down LDO-USD and SUI-USD markets", "summary": "s",

@@ -1072,7 +1072,7 @@ def write_section(lines, day):
     else:
         out.write_text(f"# Radar {day}: announcements\n\nMonitor, not a test: no lane, no id. "
                        "`scripts/radar.py announce`.\n\n" + "\n".join(lines) + "\n")
-    log(f"wrote {out.relative_to(ROOT)} ({marker[:40]}..., {len(lines)} lines)")
+    log(f"wrote {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out} ({marker[:40]}..., {len(lines)} lines)")
     return out
 
 
