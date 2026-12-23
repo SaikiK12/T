@@ -64,6 +64,7 @@ P_REF = -0.0002           # -0.02% per 8 h: the clamp-gap reference premium (exp
 SLOPES = (0.74, 1.04)     # realised / predicted coin-level gap change (docs/reviews/design_causal_20261222.md:131)
 KILL_CAP_IR = 0.00025     # R620 kill rule: cap_ir >= 0.025% on most listed basket coins (PREREG.md:167)
 SCHEMA = "radar-alarms/1"
+OPP_REF = "hyperliquid"   # the floor venue a new design gap is priced against (open to French residents)
 log = lambda *a: print(time.strftime("%H:%M:%S"), *a, flush=True)  # noqa: E731
 
 HL = "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/"
@@ -409,8 +410,12 @@ def pair_gap(long_v: str, short_v: str, p8: float, prm_long=None, prm_short=None
 def predict(venue: str, prm: dict, pairs=PAIRS) -> list[dict]:
     """Predicted design-gap change on every pair with a leg on `venue` when its parameters become prm: structural
     (premium 0) and at the clamp-gap reference premium P_REF, before, after and the change, with the realised range
-    DESIGNCAUSAL's coin-level slopes imply."""
+    DESIGNCAUSAL's coin-level slopes imply. A venue no listed pair uses is set against Hyperliquid (France-open floor
+    venue) both ways, so a change that opens a gap shows as an opportunity (`opens`: +1 bp/day or more)."""
     out = []
+    if not any(venue in (p[1], p[2]) for p in pairs) and venue != OPP_REF and venue in FM_LINK:
+        pairs = tuple(pairs) + ((f"opportunity: long {venue} / short {OPP_REF}", venue, OPP_REF, "design gap", "formula"),
+                                (f"opportunity: long {OPP_REF} / short {venue}", OPP_REF, venue, "design gap", "formula"))
     for pid, lo, sh, mech, src in pairs:
         if venue not in (lo, sh):
             continue
@@ -429,6 +434,34 @@ def predict(venue: str, prm: dict, pairs=PAIRS) -> list[dict]:
 
 
 # ---------------------------------------------------------------- R620 kill rule
+ORDERLY_FUNDING_MD = "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/funding-rate.md"
+_ORDERLY_ROW = re.compile(r"\|\s*([A-Z0-9]+)\s*\|\s*(\d+)\s*hours?\s*\|\s*(-?[\d.]+)%\s*\|\s*(-?[\d.]+)%\s*\|\s*"
+                          r"(-?[\d.]+)%\s*\|\s*(-?[\d.]+)%\s*\|\s*(-?[\d.]+)%\s*\|")
+
+
+def orderly_docs_cap_ir(text: str) -> dict:
+    """{market: cap_ir as a fraction} from the docs table 'Perp Market | Interval | Cap Funding | Floor Funding |
+    Interest Rate | Cap IR | Floor IR' (a second source for the kill rule's input)."""
+    return {m.group(1): float(m.group(6)) / 100.0 for m in _ORDERLY_ROW.finditer(text or "")}
+
+
+def docs_check(rows, basket_syms, docs):
+    """API cap_ir against the docs table on the basket coins: compared, agree, and the disagreements."""
+    by = {r.get("symbol"): r for r in rows}
+    out = {"compared": 0, "agree": 0, "disagree": []}
+    for s in basket_syms:
+        coin = s.split("_")[1] if s.count("_") >= 2 else s
+        api = by.get(s, {}).get("cap_ir")
+        if api is None or coin not in docs:
+            continue
+        out["compared"] += 1
+        if abs(float(api) - docs[coin]) < 1e-9:
+            out["agree"] += 1
+        else:
+            out["disagree"].append([coin, float(api), docs[coin]])
+    return out
+
+
 def kill_rule(rows, basket_syms, threshold=KILL_CAP_IR):
     """R620 (PREREG.md:167): met when cap_ir >= 0.025% on most (> half) of the basket coins still listed on Orderly.
     A row without cap_ir counts as unknown, never as widened (PREREG.md:109). rows: /v1/public/info rows."""
@@ -746,7 +779,11 @@ def alarms(items, pages, kill, kraken, now):
            "levels": {"KILL": "a frozen kill rule is met: stop the book", "ALARM": "the formula predicts the strategy's "
                       "gap falls by half or more, or a leg's docs no longer state the design", "REVIEW": "a new funding,"
                       " fee or margin item or a changed docs page touches a leg: the owner reads it", "OK": "nothing new"},
-           "strategies": []}
+           "strategies": [],
+           "opportunities": [{"venue": it["venue"], "title": it["title"], "url": it["url"], "effective": it["effective"],
+                              "notice_days": it["notice_days"], "pair": r["pair"],
+                              "gap_bp_day": {k: r[r["measure"]][k] for k in ("before", "after", "delta")}}
+                             for it in items for r in it.get("predicted", []) if r["opens"]]}
     for sid, s in STRATEGIES.items():
         lo, sh = (v for v, _ in s["legs"])
         mech = next(p[3] for p in PAIRS if p[0] == sid)
@@ -799,6 +836,7 @@ def run(http, prev, now_dt, venues=None, days=BASELINE_DAYS):
              "specs": dict(prev.get("specs", {})) if prev else {}}
     status, items, pages = {}, [], []
     budget = {v: DETAIL_CAP for v in SOURCES}
+    docs_cap = [None]
 
     def one(v):
         st = {"feeds_ok": 0, "feeds": 0, "pages_ok": 0, "pages": 0, "errors": []}
@@ -821,6 +859,8 @@ def run(http, prev, now_dt, venues=None, days=BASELINE_DAYS):
                 pg.append({"venue": v, "category": cat, "url": url, "sha256": h, "chars": len(txt),
                            "status": page_diff(prev.get("pages", {}).get(url) if prev else None, h),
                            "asserts_failed": failed})
+                if url == ORDERLY_FUNDING_MD:
+                    docs_cap[0] = orderly_docs_cap_ir(txt)
                 st["pages_ok"] += 1
             except Exception as e:  # noqa: BLE001
                 st["errors"].append(_clean(f"page {url.split('/')[2]}: {type(e).__name__}: {e}")[:120])
@@ -859,7 +899,10 @@ def run(http, prev, now_dt, venues=None, days=BASELINE_DAYS):
     try:
         rows = orderly_specs(http)
         with open(BASKET) as f:
-            kill = kill_rule(rows, [r["orderly"] for r in csv.DictReader(f)])
+            syms = [r["orderly"] for r in csv.DictReader(f)]
+        kill = kill_rule(rows, syms)
+        if docs_cap[0]:
+            kill["docs_check"] = docs_check(rows, syms, docs_cap[0])
         kill["read_utc"] = datetime.now(timezone.utc).isoformat()[:19] + "Z"
         bs = set(kill["basket_symbols"]) if "basket_symbols" in kill else None
         upd = [r.get("updated_time") for r in rows if r.get("updated_time") and (bs is None or r["symbol"] in bs)]
@@ -915,6 +958,9 @@ def section(rec, al) -> list[str]:
              f"{c} {_fr_n(m)} j (n={n})" for c in ("funding", "fees", "margin", "listing")
              for xs in [[x["notice_days"] for x in rec["items"] if c in x["categories"] and x["notice_days"] is not None]]
              for m, n in [(_median(xs), len(xs))] if n) + ".",
+         "- Opportunités (la formule ouvre un écart d'au moins 1 pb/jour) : "
+         + ("; ".join(f"{o['venue']} {o['pair']} {o['gap_bp_day']['before']} → {o['gap_bp_day']['after']} pb/jour "
+                      f"(effet {o['effective'] or '?'})" for o in al.get("opportunities", [])[:3]) or "aucune") + ".",
          f"- Alarmes : CARRY_KHL {lvl.get('CARRY_KHL')}, ORDERLY_CLAMP {lvl.get('ORDERLY_CLAMP')}. Règle d'arrêt R620 "
          f"(cap_ir ≥ 0,025 % sur la plupart des coins listés) : "
          + (f"{len(kill.get('widened', []))} sur {kill.get('listed')} coins listés → "
@@ -931,7 +977,10 @@ def section(rec, al) -> list[str]:
     if kill:
         L.append(f"R620 kill rule: {kill['listed']} of {kill['basket']} basket coins listed on Orderly, cap_ir counts "
                  f"{kill['cap_ir_counts']}, widened {kill['widened'] or 'none'} (read {kill.get('read_utc')}; latest "
-                 f"spec update of a basket market {kill.get('basket_last_spec_update')}).")
+                 f"spec update of a basket market {kill.get('basket_last_spec_update')}). Second source, Orderly's docs "
+                 "table: " + (f"agrees on {kill['docs_check']['agree']} of {kill['docs_check']['compared']} basket coins"
+                              f"{', differs on ' + str(kill['docs_check']['disagree']) if kill['docs_check']['disagree'] else ''}"
+                              if kill.get("docs_check") else "not read") + ".")
     kr = rec.get("kraken_specs")
     if kr:
         L.append(f"Kraken PF_ specs: {kr['n']} perps, funding fields {kr['funding_fields']}, interest fields "
@@ -957,8 +1006,9 @@ def section(rec, al) -> list[str]:
                       else "; no new value stated")))
     if not fund:
         L.append("- none")
-    L.append(f"({sum(1 for x in fund if x['funding_math']['stated'])} of {len(fund)} state a new value; {len(pred)} "
-             "move a pair the lab holds or a mechanism class.)")
+    moved = [x for x in pred if any(abs(r[r["measure"]]["delta"]) >= 0.5 for r in x["predicted"])]
+    L.append(f"({sum(1 for x in fund if x['funding_math']['stated'])} of {len(fund)} state a new value; {len(moved)} "
+             "move a formula gap by 0.5 bp/day or more.)")
     L += ["", f"### Funding, fee and margin items by venue ({'baseline, last ' + str(BASELINE_DAYS) + ' days' if rec['baseline'] else 'new since the last state'})"]
     room = MAX_LINES - len(L) - 8
     by = {}

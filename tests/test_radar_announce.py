@@ -161,6 +161,15 @@ class Predictions(unittest.TestCase):
         pr = {x["pair"]: x for x in it["predicted"]}
         self.assertTrue(pr["CARRY_KHL"]["closes"])
 
+    def test_a_venue_dropping_its_interest_opens_a_design_gap(self):
+        r = {x["pair"]: x for x in ra.predict("bitget", {"interest_8h": 0.0})}
+        o = r["opportunity: long bitget / short hyperliquid"]
+        self.assertEqual((o["structural"]["before"], o["structural"]["after"], o["opens"]), (0.0, 3.0, True))
+        self.assertFalse(r["opportunity: long hyperliquid / short bitget"]["closes"])
+        al = ra.alarms([{"venue": "bitget", "title": "t", "url": "u", "effective": None, "notice_days": None,
+                         "categories": ["funding"], "predicted": list(r.values())}], [], None, None, "now")
+        self.assertEqual([o["pair"] for o in al["opportunities"]], ["opportunity: long bitget / short hyperliquid"])
+
     def test_interval_change_on_a_scaled_venue_moves_nothing_at_the_floor(self):
         self.assertAlmostEqual(ra.venue_daily("okx", 0.0, {"interval_h": 4.0}), ra.venue_daily("okx", 0.0), places=12)
 
@@ -189,9 +198,20 @@ class KillAndAlarms(unittest.TestCase):
         k = ra.kill_rule(delisted, self.BASKET)
         self.assertEqual((k["listed"], len(k["widened"]), k["met"]), (5, 5, True))
 
+    def test_orderly_docs_table_second_source(self):
+        md = ("| Perp Market | Interval | Cap Funding | Floor Funding | Interest Rate | Cap IR | Floor IR |\n| - | - |\n"
+              "| AAVE | 8 hours | 0.7500% | -0.7500% | 0.01000% | 0.01% | -0.01% |\n"
+              "| UNI | 8 hours | 2.00% | -2.00% | 0.01000% | 0.02% | -0.02% |\n")
+        docs = ra.orderly_docs_cap_ir(ra.page_text(md))
+        self.assertEqual(docs, {"AAVE": 0.0001, "UNI": 0.0002})
+        rows = [{"symbol": "PERP_AAVE_USDC", "cap_ir": 0.0001}, {"symbol": "PERP_UNI_USDC", "cap_ir": 0.0005}]
+        self.assertEqual(ra.docs_check(rows, ["PERP_AAVE_USDC", "PERP_UNI_USDC", "PERP_XYZ_USDC"], docs),
+                         {"compared": 2, "agree": 1, "disagree": [["UNI", 0.0005, 0.0002]]})
+
     def check_schema(self, al):
         self.assertEqual(al["schema"], ra.SCHEMA)
         self.assertEqual(set(al["levels"]), {"KILL", "ALARM", "REVIEW", "OK"})
+        self.assertIsInstance(al["opportunities"], list)
         self.assertEqual([e["id"] for e in al["strategies"]], ["CARRY_KHL", "ORDERLY_CLAMP"])
         for e in al["strategies"]:
             self.assertTrue({"id", "lanes", "legs", "mechanism", "gap_now_bp_day", "premium_8h", "level", "reasons",

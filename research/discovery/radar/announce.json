@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-23T00:11:01Z",
+ "run_utc": "2026-12-23T00:14:29Z",
  "baseline": true,
- "since": "2026-10-24T00:11:01Z",
+ "since": "2026-10-24T00:14:29Z",
  "status": {
   "kraken": {
    "feeds_ok": 3,
@@ -1372,7 +1372,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "binance",
@@ -1573,7 +1640,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "dydx",
@@ -1801,7 +1935,74 @@
      "interval_h": 4.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "kucoin",
@@ -1865,7 +2066,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "kraken",
@@ -1912,7 +2180,74 @@
      "interval_h": 4.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "bitget",
@@ -1942,7 +2277,74 @@
      "interval_h": 4.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "bitget",
@@ -1972,7 +2374,74 @@
      "interval_h": 4.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 4.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "bitget",
@@ -2179,7 +2648,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "bitget",
@@ -2209,7 +2745,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   },
   {
    "venue": "bitget",
@@ -2367,7 +2970,74 @@
      "interval_h": 1.0
     }
    },
-   "predicted": []
+   "predicted": [
+    {
+     "pair": "opportunity: long bitget / short hyperliquid",
+     "long": "bitget",
+     "short": "hyperliquid",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    },
+    {
+     "pair": "opportunity: long hyperliquid / short bitget",
+     "long": "hyperliquid",
+     "short": "bitget",
+     "mechanism": "design gap",
+     "source": "formula",
+     "params": {
+      "interval_h": 1.0
+     },
+     "structural": {
+      "premium_8h": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "ref": {
+      "premium_8h": -0.0002,
+      "before": 0.0,
+      "after": 0.0,
+      "delta": 0.0,
+      "realised_range": [
+       0.0,
+       0.0
+      ]
+     },
+     "measure": "structural",
+     "closes": false,
+     "opens": false
+    }
+   ]
   }
  ],
  "pages": [
@@ -2501,7 +3171,7 @@
    "venue": "mexc",
    "category": "listing",
    "url": "https://www.mexc.com/support/sections/360000547811",
-   "sha256": "73577e18c3124a4b86f40ace03f5658cf02a4860830caa70176fcf4f1999ea79",
+   "sha256": "d408480af49e6d6b4e5aadd44f76a89daef7feac4ee2961f19aa7e216bc39863",
    "chars": 83095,
    "status": "baseline",
    "asserts_failed": []
@@ -2771,7 +3441,12 @@
    "0.0001": 24,
    "0.0002": 1
   },
-  "read_utc": "2026-12-23T00:11:27Z",
+  "docs_check": {
+   "compared": 25,
+   "agree": 25,
+   "disagree": []
+  },
+  "read_utc": "2026-12-23T00:14:55Z",
   "basket_last_spec_update": "2026-12-11",
   "spec_status": "baseline"
  },
@@ -2801,8 +3476,8 @@
   "www.okx.com": 2,
   "api.bybit.com": 1,
   "api.bitget.com": 15,
-  "api.kucoin.com": 2,
   "status.kraken.com": 2,
+  "api.kucoin.com": 2,
   "support.kraken.com": 7,
   "www.gate.com": 2,
   "www.mexc.com": 2,

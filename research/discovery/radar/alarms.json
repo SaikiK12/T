@@ -1,6 +1,6 @@
 {
  "schema": "radar-alarms/1",
- "generated_utc": "2026-12-23T00:11:01Z",
+ "generated_utc": "2026-12-23T00:14:29Z",
  "source": "scripts/radar_announce.py",
  "levels": {
   "KILL": "a frozen kill rule is met: stop the book",
@@ -88,10 +88,16 @@
      "0.0001": 24,
      "0.0002": 1
     },
-    "read_utc": "2026-12-23T00:11:27Z",
+    "docs_check": {
+     "compared": 25,
+     "agree": 25,
+     "disagree": []
+    },
+    "read_utc": "2026-12-23T00:14:55Z",
     "basket_last_spec_update": "2026-12-11",
     "spec_status": "baseline"
    }
   }
- ]
+ ],
+ "opportunities": []
 }

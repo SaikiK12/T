@@ -3,7 +3,7 @@
   "https://docs.dydx.xyz/concepts/trading/funding": {
    "category": "funding",
    "chars": 5609,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "f97891df83d1d18833f7e03182769622c87524365d221b256943522045c0634d",
    "venue": "dydx"
@@ -11,7 +11,7 @@
   "https://docs.dydx.xyz/concepts/trading/margin": {
    "category": "margin",
    "chars": 3565,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "42bd15af46fcc286c67f5c72cb8b432ea9b7fac131cb76435bab1fe066ddffcc",
    "venue": "dydx"
@@ -19,7 +19,7 @@
   "https://docs.extended.exchange/markets/crypto-markets/margin-schedule.md": {
    "category": "margin",
    "chars": 15910,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "6ba605c53a6e439c41787c61a572eb669a4f88b54610f3ba2a15f5897d1aab5a",
    "venue": "extended"
@@ -27,7 +27,7 @@
   "https://docs.extended.exchange/trading/funding-payments.md": {
    "category": "funding",
    "chars": 13618,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "ef62c3caf9733c88b8a49838e226b5e8f8532b9012973f0001197481d5193e0f",
    "venue": "extended"
@@ -35,7 +35,7 @@
   "https://docs.extended.exchange/trading/trading-fees-and-rebates.md": {
    "category": "fees",
    "chars": 10806,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "22ee21d4fde70bf05f1d6932ff9dfba0337d372ebe9f039d78a182c8838a571e",
    "venue": "extended"
@@ -43,7 +43,7 @@
   "https://docs.extended.exchange/trading/unified-margin-and-balances.md": {
    "category": "margin",
    "chars": 18704,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "df19b0a28e09d30954988a913cad62d400e995fdd455bd5cad7924e204c3fef8",
    "venue": "extended"
@@ -51,7 +51,7 @@
   "https://docs.lighter.xyz/evm/changelog.md": {
    "category": "changelog",
    "chars": 11863,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "546d7f8e7020b87cb740b6a343d497354a8647665d0d490dd3f48fe986b6112b",
    "venue": "lighter"
@@ -59,7 +59,7 @@
   "https://docs.lighter.xyz/trading/contract-specifications.md": {
    "category": "margin",
    "chars": 40510,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "60a81a824729079cb282c06c5959d2f8984d8f357611d4167f94f26755be5520",
    "venue": "lighter"
@@ -67,7 +67,7 @@
   "https://docs.lighter.xyz/trading/funding.md": {
    "category": "funding",
    "chars": 6930,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "dd47f0e58cdd0f8ed4b6004979ee7936e40a74a62a617db09dc440919afb513a",
    "venue": "lighter"
@@ -75,7 +75,7 @@
   "https://docs.lighter.xyz/trading/multi-asset-margin.md": {
    "category": "margin",
    "chars": 11262,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "6677c354eb6980abf9695c7694293be8e10717a4565a4e59233cdeba0ba9117d",
    "venue": "lighter"
@@ -83,7 +83,7 @@
   "https://docs.lighter.xyz/trading/trading-fees.md": {
    "category": "fees",
    "chars": 6131,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "baee1a03fc51bdd6f2c7954dc385083c73a238a58a328fe950b2331343ca272f",
    "venue": "lighter"
@@ -91,7 +91,7 @@
   "https://docs.pacifica.fi/api-documentation/changelog.md": {
    "category": "changelog",
    "chars": 23356,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "f8f23d10cf8373a5524d89e6d40421a8afbd1bf33828fc4515f539c47e59ae9f",
    "venue": "pacifica"
@@ -99,7 +99,7 @@
   "https://docs.pacifica.fi/trading-on-pacifica/contract-specifications.md": {
    "category": "margin",
    "chars": 3042,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "ea26d7f408d60a0273c420a2bc36ce26aafd29a21811dacc7b05718d7bc70445",
    "venue": "pacifica"
@@ -107,7 +107,7 @@
   "https://docs.pacifica.fi/trading-on-pacifica/funding-rates.md": {
    "category": "funding",
    "chars": 2988,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "e503bfef0ab1c3ff7f645d65be16a7be076416929a26fe19fceb1f610b874e22",
    "venue": "pacifica"
@@ -115,7 +115,7 @@
   "https://docs.pacifica.fi/trading-on-pacifica/margin-and-leverage.md": {
    "category": "margin",
    "chars": 2671,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "c3c32c846b45c0d2fa9b55d049487a84b9331977b9335c4dd338ba499a9d6ba8",
    "venue": "pacifica"
@@ -123,7 +123,7 @@
   "https://docs.pacifica.fi/trading-on-pacifica/trading-fees.md": {
    "category": "fees",
    "chars": 1514,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "929db4304584e7f4ef9673df7c37b5665e7a8386ef9e36a312e7e360cf156dc4",
    "venue": "pacifica"
@@ -131,7 +131,7 @@
   "https://docs.paradex.trade/releases/changelog.md": {
    "category": "changelog",
    "chars": 12374,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "6f96621c6b82eb1179eae83d711977c85697728aac28995a902d02cb1df51e86",
    "venue": "paradex"
@@ -139,7 +139,7 @@
   "https://docs.paradex.trade/risk/funding-mechanism.md": {
    "category": "funding",
    "chars": 9474,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "5867e12edbaaa754938b0946e55fcc096f1c4f23ef690c34e5023783adc899b5",
    "venue": "paradex"
@@ -147,7 +147,7 @@
   "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees.md": {
    "category": "fees",
    "chars": 11233,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "b5b618db946b84c77b3477d0851512e3ff999b0ecc2a5ce6cf3d92b61f7b0bf7",
    "venue": "hyperliquid"
@@ -155,7 +155,7 @@
   "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding.md": {
    "category": "funding",
    "chars": 4914,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "439fdb49c2bf64bbff9fda1d417bfe847ebbffa6515f2885070c3b68554d2a50",
    "venue": "hyperliquid"
@@ -163,7 +163,7 @@
   "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margin-tiers.md": {
    "category": "margin",
    "chars": 3601,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "e7bea216a91ae480e4634e27bec4b393a7eaabd8c1739914887d137813159fdc",
    "venue": "hyperliquid"
@@ -171,7 +171,7 @@
   "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/margining.md": {
    "category": "margin",
    "chars": 3974,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "3849e635d13804023b0e86e7db3a104b5d062605c9bccadcef81835ecd721553",
    "venue": "hyperliquid"
@@ -179,7 +179,7 @@
   "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/portfolio-margin.md": {
    "category": "margin",
    "chars": 8046,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "a51c3c2818686ef8e9d1de5bb937b3751ca103791ada5aa1b604a9db64477fd5",
    "venue": "hyperliquid"
@@ -187,7 +187,7 @@
   "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/funding-rate.md": {
    "category": "funding",
    "chars": 10195,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "cb7eb1f09bf7cd2fefeb3c4b39892f42f89954c1604fae9c0213731178095de1",
    "venue": "orderly"
@@ -195,7 +195,7 @@
   "https://orderly.network/docs/introduction/trade-on-orderly/perpetual-futures/isolated-margin.md": {
    "category": "margin",
    "chars": 5183,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "9e2bf0ac0a0e4612be41c124fcfcee6352160bb554e6c3fd7b2d336204c91389",
    "venue": "orderly"
@@ -203,7 +203,7 @@
   "https://support.kraken.com/articles/360022632452-derivatives-margin-schedule-maximum-leverage": {
    "category": "margin",
    "chars": 421,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "c6fd54f288fbaaf4dc7c17d918df562bd2490e1548c273fd89640e2d6d7a6aaf",
    "venue": "kraken"
@@ -211,7 +211,7 @@
   "https://support.kraken.com/articles/4843323030164-derivatives-collateral-currencies": {
    "category": "margin",
    "chars": 1433,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "d51926ca42730a790ae63522b1a94e7f1d8b93a73ad1c79f69c66eb56073cd55",
    "venue": "kraken"
@@ -219,7 +219,7 @@
   "https://support.kraken.com/articles/4844359082772-linear-multi-collateral-derivatives-contract-specifications": {
    "category": "funding",
    "chars": 1415,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "56e12f3d19e761efb133559a8c56ae786367b1b14b96b0d2e55e8c6a10f1da32",
    "venue": "kraken"
@@ -227,7 +227,7 @@
   "https://support.kraken.com/articles/4844392809620-fees-charges-for-multi-collateral-derivatives": {
    "category": "fees",
    "chars": 327,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "66851dd146d96ffa07505425ec8b61c8cc9d89a88b6e826a35a6d6381b121d77",
    "venue": "kraken"
@@ -235,7 +235,7 @@
   "https://support.kraken.com/articles/4844463246100-margining-liquidations-multi-collateral-derivatives": {
    "category": "margin",
    "chars": 10637,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "78262da3e4635c901a177f51f230e9b170bf5c1e502d3f1326ee21d2a33bb7a7",
    "venue": "kraken"
@@ -243,7 +243,7 @@
   "https://support.kraken.com/articles/fees-for-derivatives-trading-eea": {
    "category": "fees",
    "chars": 129,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "56a22e227687f94cbfed0efeeef27e4786de6e7d584dc255088167b5a782d390",
    "venue": "kraken"
@@ -251,7 +251,7 @@
   "https://support.kraken.com/articles/perpetual-contract-specifications-for-clients-in-the-eea": {
    "category": "funding",
    "chars": 1459,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "dc47d71bafee01697d4f8c2281c34aa97406e541a3b7417c5ef2eac88ea369ab",
    "venue": "kraken"
@@ -259,7 +259,7 @@
   "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/fees/perpetuals-fees.md": {
    "category": "fees",
    "chars": 3097,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "b2272707ec0a222ce8ee13e5277ca6f40d32584b85b22ee7f6e17c1fcffe5f51",
    "venue": "aevo"
@@ -267,7 +267,7 @@
   "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/collateral-framework.md": {
    "category": "margin",
    "chars": 4027,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "0920f0a1ac61476e1677a86ea2405927dfb8580ef2783e407588af9c44ef29d6",
    "venue": "aevo"
@@ -275,7 +275,7 @@
   "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/margin-framework/standard-margin.md": {
    "category": "margin",
    "chars": 2641,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "64534ac8953bfcec262bee1264683120c4a63f039a98294fc7ad64301a82eee1",
    "venue": "aevo"
@@ -283,7 +283,7 @@
   "https://www.aevo.xyz/docs/aevo-products/aevo-exchange/technical-architecture/perpetual-futures-funding-rate.md": {
    "category": "funding",
    "chars": 9004,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "91b91904c8bf335e61618ea8d0d945231ffab233c8e22f3a1d54e1074e68849f",
    "venue": "aevo"
@@ -291,7 +291,7 @@
   "https://www.bitget.com/support/articles/12560603817108": {
    "category": "funding",
    "chars": 13776,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "deb72c3d3353961f23edcf2848abd3b54c1c7b28fc4e294cddace8db9365febe",
    "venue": "bitget"
@@ -299,7 +299,7 @@
   "https://www.mexc.com/support/article/mexc-futures-funding-rate-305432020820705280": {
    "category": "funding",
    "chars": 14325,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "fe366b7c380e964e214ca8038c43d9f093cb80f10392f2e2153337ecef974a01",
    "venue": "mexc"
@@ -307,15 +307,15 @@
   "https://www.mexc.com/support/sections/360000547811": {
    "category": "listing",
    "chars": 83095,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
-   "sha256": "73577e18c3124a4b86f40ace03f5658cf02a4860830caa70176fcf4f1999ea79",
+   "sha256": "d408480af49e6d6b4e5aadd44f76a89daef7feac4ee2961f19aa7e216bc39863",
    "venue": "mexc"
   },
   "https://www.okx.com/help/iv-introduction-to-perpetual-swap-funding-fee": {
    "category": "funding",
    "chars": 14356,
-   "first_seen": "2026-12-23T00:11:01Z",
+   "first_seen": "2026-12-23T00:14:29Z",
    "last_changed": null,
    "sha256": "c920a81892089f8767a1118cd7a99570cea35945582d03d1afb4a3bfc47b7720",
    "venue": "okx"
@@ -1291,6 +1291,6 @@
    "sha256": "8fe09e247b02474196ac3184e7a0747148b724d8b926940324d60c7b504445dd"
   }
  },
- "updated_utc": "2026-12-23T00:11:01Z",
+ "updated_utc": "2026-12-23T00:14:29Z",
  "version": 1
 }
