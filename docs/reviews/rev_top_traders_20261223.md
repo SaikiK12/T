@@ -408,7 +408,8 @@ The resolve rows are F958-F965 in `registry/forecasts.csv`.
   survivorship handling all held.
 - **Finding 1 (blocking): fixed.** The T4 lookalike lift was reported as a negative result. Commit cb907e363 rewrote
   it in FINDINGS as uninformative. No number, verdict or forecast resolution changed.
-- **Findings 2-8 (non-blocking): still open in FINDINGS.** This page handles them as follows:
+- **Findings 2-8 (non-blocking): applied to FINDINGS by the orchestrator before merge** (commit on `kiro/rev-track`,
+  merged in #184; no number, verdict or resolution changed). This page handled them as follows:
   - **2. L4 flags are post-cut state.** The contract and EIP-7702 flags come from `eth_getCode` at the latest block, on
     2026-12-23, so they are post-cut chain state, and EIP-7702 status can date from after 2026-10-01. L4 is a label.
     Dropping the 27 EIP-7702 accounts moves TOP from -0.081 to -0.077.
@@ -419,9 +420,9 @@ The resolve rows are F958-F965 in `registry/forecasts.csv`.
     cells), the two oracle variants, the 1-minute latency label (14 cells) and the 10-test label Holm. Readers of
     `registry.program_trials()` should add them. `rounds.csv` is append-only, so the row stays as written.
   - **6. French T2 wording.** This page describes the RULE labels as one-side holding (section 4 and the French
-    summary). The French bullets of FINDINGS still say the traders follow trends and breakouts.
+    summary). FINDINGS' French bullets now say the same.
   - **7. Market-fall attribution.** This page says only that the gains came in one falling year, and quotes the
-    review's beta regression with its source (section 6). FINDINGS still says the gains came mostly from the fall.
+    review's beta regression with its source (section 6). FINDINGS now says the same.
   - **8. Data handling.**
     - (a) `scripts/run_x_revtop.py` loads `data/macro_calendar/releases.csv` whole, then drops rows at or after the
       cut in memory. 16 of its 232 rows are scheduled release times and URLs after the cut; they hold no venue rows
