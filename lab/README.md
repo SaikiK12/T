@@ -84,6 +84,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`liquidation`](liquidation.py): Venue-documented liquidation arithmetic (Binance USD-M, Hyperliquid), for checking the lab's leverage code.
 - [`live`](live.py): Public live data from Binance USD-M futures, for paper trading only: no keys, no orders, nothing private.
 - [`locked_carry`](locked_carry.py): Fee-aware fixed-quantity inverse carry, with conditional terminal bounds.
+- [`lppls`](lppls.py): LPPLS (log-periodic power law singularity) fits and the LPPLS confidence indicator.
 - [`m090_capture`](m090_capture.py): Bounded, durable M090 content capture; never qualifies a forecast clock.
 - [`maker`](maker.py): Maker entries: trade a signal with a resting limit order instead of a market order, so the entry pays the maker fee and earns the distance to the reference price instead of paying spread and ...
 - [`maker_pilot`](maker_pilot.py): Conditional two-sided quoting on recorded BBO/trades; never actual fill/queue proof.
