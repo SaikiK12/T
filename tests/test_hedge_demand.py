@@ -1,6 +1,6 @@
 """Known-answer tests for scripts/hedge_demand.py (R862): unlock windowing on a hand-built emission schedule, R179
 event spacing, the Fama-MacBeth step and Newey-West error, event-time alignment and placebo dates, the two-way
-fixed-effects event regression, and the share-of-gap arithmetic."""
+fixed-effects event regression, the share-of-gap arithmetic and the coin-week cells."""
 import sys
 import unittest
 from pathlib import Path
@@ -170,6 +170,38 @@ class TestGapShare(unittest.TestCase):
         self.assertAlmostEqual(share, -2 / 3)          # Kraken charges longs: the HL part carries the gap
         _, _, _, share = hd.gap_split([-2.0], [1.0])
         self.assertTrue(np.isnan(share))               # no positive gap, no share
+
+    def test_cell_share_vector(self):
+        s = hd.kraken_share([3.0, -2.0, 1.0, 2.0], [4.0, 3.0, 0.0, -1.0])
+        np.testing.assert_allclose(s[:2], [0.75, -2 / 3])
+        self.assertTrue(np.all(np.isnan(s[2:])))
+
+
+class TestWeekly(unittest.TestCase):
+    def test_cells(self):
+        """One coin-week of 4 days (Mon 2026-01-05 = day 20458) is kept, a 3-day one is dropped; the share is the
+        ratio of the week's sums (4 / 8), not a mean of daily ratios; unlock variables come from the first day."""
+        rows = []
+        for coin, n in (("A", 4), ("B", 3)):
+            for i in range(n):
+                rows.append({"coin": coin, "day": 20458 + i, "week": 20458, "kept": True,
+                             "k_long_bp": [3.0, -1.0, 2.0, 0.0][i], "hl_short_bp": 1.0,
+                             "gap_bp": [3.0, -1.0, 2.0, 0.0][i] + 1.0, "hl_prem_bp8": 1.0, "top_net": 0.1,
+                             "net_short": -0.3, "oi_usd": 2e6, "short_acc": 100.0, "vol_usd": 5e6, "log_age": 6.0,
+                             "n_venues": 9, "close": [2.0, 3.0, 3.0, 3.0][i], "circ": 1e6 - i, "vol30": 0.05,
+                             "fwd_insider_30": 1.0, "fwd_insider_60": 2.0, "fwd_insider_90": 5.0 - i,
+                             "fwd_treasury_90": 0.0, "fwd_community_90": 0.5, "tok_insider_90": 5e4 - i,
+                             "rec_insider_30": 0.0})
+        w = hd.weekly(pd.DataFrame(rows))
+        self.assertEqual(w["coin"].tolist(), ["A"])
+        r = w.iloc[0]
+        self.assertEqual(r["days"], 4)
+        self.assertAlmostEqual(r["k_long_bp"], 1.0)
+        self.assertAlmostEqual(r["kraken_share"], 0.5)
+        self.assertAlmostEqual(r["x_fwd90"], np.log1p(5.0))
+        self.assertAlmostEqual(r["x_usd90"], np.log1p(5e4 * 2.0))
+        self.assertAlmostEqual(r["log_mcap"], np.log(1e6 * 2.0))
+        self.assertAlmostEqual(r["log_short_size"], np.log(2e6 / 100.0))
 
 
 if __name__ == "__main__":

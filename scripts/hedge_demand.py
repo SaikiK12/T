@@ -128,15 +128,21 @@ def spaced_events(cliffs, min_frac=ue.MIN_FRAC, spacing=ue.SPACING_DAYS):
 
 
 # ---------------------------------------------------------------- gap arithmetic
+def kraken_share(k_sum, gap_sum):
+    """Kraken's share of the gap per cell from the cell's sums: k_sum / gap_sum where gap_sum > 0, else NaN."""
+    k = np.asarray(k_sum, float)
+    g = np.asarray(gap_sum, float)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        return np.where(g > 0, k / np.where(g > 0, g, 1.0), np.nan)
+
+
 def gap_split(k_long_bp, hl_short_bp):
     """Kraken-HL gap of long Kraken / short HL and its two parts, bp/day: (gap, Kraken part, HL part, Kraken share).
     The share is the ratio of sums, sum k_long / sum gap, and is NaN unless sum gap > 0."""
     k = np.asarray(k_long_bp, float)
     h = np.asarray(hl_short_bp, float)
     gap = k + h
-    tot = np.nansum(gap)
-    share = float(np.nansum(k) / tot) if tot > 0 else float("nan")
-    return gap, k, h, share
+    return gap, k, h, float(kraken_share(np.nansum(k), np.nansum(gap)))
 
 
 # ---------------------------------------------------------------- regressions
@@ -443,7 +449,7 @@ def weekly(day):
     w = w.join(first[unl_cols], how="left").reset_index()
     w = w[w["days"] >= MIN_WEEK_DAYS].copy()
     with np.errstate(divide="ignore", invalid="ignore"):
-        w["kraken_share"] = np.where(w["gap_sum"] > 0, w["k_sum"] / w["gap_sum"], np.nan)
+        w["kraken_share"] = kraken_share(w["k_sum"], w["gap_sum"])
         w["log_short_size"] = np.log(w["oi_usd"] / w["short_acc"].where(w["short_acc"] > 0))
         w["log_mcap"] = np.log((w["circ"] * w["close_first"]).where(w["circ"] * w["close_first"] > 0))
         w["log_vol"] = np.log(w["vol_usd"].where(w["vol_usd"] > 0))
@@ -651,7 +657,8 @@ def main():
     ci = lambda b, s, z: [b - z * s, b + z * s]  # noqa: E731
     summary = {
         "prereg_sha256": sha, "trials": TRIALS,
-        "program_trials_before": registry.program_trials(ROOT / "registry" / "rounds.csv"),
+        "program_trials_before": sum(int(r["trials"]) for r in registry.rows(ROOT / "registry" / "rounds.csv")
+                                     if r["trials"] and r["id"] != "R862"),   # the program sum without this round
         "coins": {"universe": int(len(cmap)), "kept": int((cmap["check"] == "kept").sum()),
                   "no_schedule": int((cmap["check"] == "no_schedule").sum()),
                   "price_mismatch": int((cmap["check"] == "price_mismatch").sum())},

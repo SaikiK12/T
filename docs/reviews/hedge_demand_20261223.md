@@ -2,15 +2,15 @@
 
 Unit HEDGEDEMAND of the Kiro edge campaign. Round R862 `hd_hedgedemand_v1` (gate 0, seen data): PREREG frozen in
 its own commit (d99eca46b) and this Design section committed (9c507bbc9) before any statistic. Code
-`scripts/hedge_demand.py` (16 known-answer tests in `tests/test_hedge_demand.py`); outputs
+`scripts/hedge_demand.py` (18 known-answer tests in `tests/test_hedge_demand.py`); outputs
 `docs/reviews/hedge_demand_20261223/`; lane record `experiments/hd_hedgedemand_v1/FINDINGS.md`.
 
 ## Résumé pour le propriétaire
 
 - **L'hypothèse ne tient pas.** Rien ne montre que les détenteurs de jetons bloqués (équipes, fonds, fondations)
-  paient les longs de Kraken en se couvrant. Le signe est même inverse : plus une pièce va débloquer de jetons
-  d'initiés dans les 90 jours, MOINS ses longs reçoivent sur Kraken. L'écart est de -2,2 bp/jour par écart-type
-  (IC95 -3,2 à -1,3), négatif 35 semaines sur 39. Le tiers le plus exposé reçoit -0,6 bp/jour, le moins exposé +3,2.
+  paient les longs de Kraken en se couvrant. Le signe est inverse : plus une pièce va débloquer de jetons d'initiés
+  dans les 90 jours, MOINS ses longs reçoivent sur Kraken (-2,2 bp/jour par écart-type, IC95 -3,2 à -1,3, négatif
+  35 semaines sur 39). Les 19 pièces les plus exposées reçoivent -0,6 bp/jour, les 26 moins exposées +3,2.
 - **Rien avant les déblocages.** Autour de 70 déblocages d'initiés (11 pièces), la décote ne se creuse pas avant
   (-1,4 bp/jour, t -0,6) et ne se reprend pas après ; les placebos donnent p 0,52 et 0,84. Ce test est faible : il
   ne verrait pas un effet de moins de 6 bp/jour.
@@ -58,11 +58,10 @@ its own commit (d99eca46b) and this Design section committed (9c507bbc9) before 
 - **Panel.** 2,142 coin-weeks over 39 weeks (about 55 coins a week), 14,998 coin-days; KRAKENWHY's panel unchanged,
   rows before 2026-10-01 only. 43.6% of coin-weeks have a positive 90-day insider unlock (90th percentile 7.9% of
   circulating supply, maximum 46%).
-- **Checks.** On the 70 cliff days, the jump of the documented insider series over the cliff's token count has a
-  median of 1.00. Second source: CoinGecko's circulating supply (2026-12-23) over DefiLlama's documented supply has
-  a median of 1.005, with 41 of 55 coins within 0.8-1.25. DefiLlama counts 1.47-2.37 times more on 13 coins (UNI,
-  SUPER, VIRTUAL, CRV, AXS, WLD, PUMP, PENDLE, HYPE, IMX, TRUMP, SAGA, ENS) and 0.65 on ZK (`supply_check.csv`), so
-  the % of circulating supply is understated there, which attenuates slopes.
+- **Checks.** On the 70 cliff days the documented insider series jumps by the cliff's token count (median ratio 1.00).
+  Second source (`supply_check.csv`): CoinGecko's circulating supply (2026-12-23) over DefiLlama's documented supply
+  has a median of 1.005, 41 of 55 coins within 0.8-1.25. DefiLlama counts 1.47-2.37 times more on 13 coins (UNI,
+  SUPER, VIRTUAL, CRV, AXS, WLD, PUMP, PENDLE, HYPE, IMX, TRUMP, SAGA, ENS), so their unlock % is understated.
 
 ## T1. Cross-section: unlock-heavy coins get less from Kraken shorts
 
@@ -76,15 +75,15 @@ slope out of 39 (`fm.csv`). The primary spec holds log mcap +1.40 (t 3.9), log v
 | Next 30 / 60 days | -2.00 / -2.14 | -4.73 / -4.91 | 4 / 4 |
 | Raw % / USD value (log1p) | -1.74 / -1.39 | -2.93 / -4.67 | 9 / 7 |
 | Outcome: the whole gap | -2.04 | -4.74 | 4 |
-| Outcome: Kraken share of the gap (a ratio, with outliers where the gap is near 0) | +16.0 | +1.28 | 21 |
+| Outcome: Kraken share of the gap (a ratio, not bp; outliers where the gap is near 0) | +16.0 | +1.28 | 21 |
 | Classes together: insider / treasury / community | -2.30 / +0.09 / +0.08 | -4.80 / +0.26 / +0.87 | 5 / 23 / 19 |
 | Last 30 days' insider unlocks (next 90 days in the same spec) | -0.38 (-1.92) | -0.39 (-1.75) | 16 |
 | With top-20% net short (-3.52, t -7.47) and log short size (+0.02, t 0.02) | -1.27 | -3.51 | 11 |
 
 - Per log1p-% unit, the primary slope is -2.46 bp/day (CI90 -3.29..-1.62); without controls -2.15 (t -8.41, 1/39).
-  By coin, the top tercile of exposure averages -0.6 bp/day to longs, the bottom tercile +3.2.
-- The sign is the opposite of hedging. It survives the HL premium, age, size and volume controls, so it is not only
-  "young coins with long demand everywhere". Treasury and community unlocks carry nothing. **Sensitivity** (8 coins
+  By coin, the 19 most exposed coins (top third) average -0.6 bp/day to longs, the 26 least exposed (most at 0) +3.2.
+- The sign is the opposite of hedging. It holds with the HL premium (demand common to both venues), Kraken listing
+  age, market cap and volume as controls. Treasury and community unlocks carry nothing. **Sensitivity** (8 coins
   added, 63 coins): -1.18 (t -2.64, 12/39), weaker with the same sign.
 
 ## T2. Event study: no deepening before insider cliffs
@@ -103,7 +102,7 @@ slope out of 39 (`fm.csv`). The primary spec holds log mcap +1.40 (t 3.9), log v
 
 | Month 2026 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep |
 |---|---|---|---|---|---|---|---|---|---|
-| Held proxy, Kraken part, bp/day | 12.2 | 7.1 | 9.4 | 12.6 | 20.9 | 18.1 | 8.1 | 9.2 | 2.9 |
+| Held proxy, Kraken part, bp/day (= KRAKENWHY §3) | 12.2 | 7.1 | 9.4 | 12.6 | 20.9 | 18.1 | 8.1 | 9.2 | 2.9 |
 | Held coins with a schedule (27-59% of held coin-days): 90-day insider unlocks, % circ | 6.0 | 3.7 | 1.4 | 0.4 | 0.5 | 1.2 | 1.4 | 0.9 | 0.9 |
 
 - Both fall from January to September, but not together: exposure bottoms in April-May, when the Kraken part peaks.
@@ -124,14 +123,15 @@ slope out of 39 (`fm.csv`). The primary spec holds log mcap +1.40 (t 3.9), log v
   17 in the sensitivity rerun) against 9,786,592 program trials; forecast F400 (P 0.12) resolves 0.
 - **Who pays, narrowed.** The few large Kraken shorts (KRAKENWHY) do not sit on unlock coins and do not grow before
   cliffs. Market makers or basis traders hedging longs held elsewhere remain candidates, untested here.
-- **No unlock filter for the carry and no decay forecast from the calendar** (avoiding unlock-heavy coins adds nothing
-  tested beyond the trailing gap). KRAKENWHY's alarm (held coins' 30-day Kraken part < about 2 bp/day) stays.
+- **No unlock filter for the carry and no decay forecast from the calendar.** Whether avoiding unlock-heavy coins adds
+  to the carry's trailing-gap ranking was not tested. KRAKENWHY's alarm (held coins' 30-day Kraken part < 2) stays.
 - **Proposal, not registered, nothing frozen:** a monitor of the reversed sign on Kraken after R569's window. Weekly
   FM 2027-07-05..2027-12-27 (26 weeks), the primary spec plus the trailing 4-week Kraken part, one read in January
   2028, calendar snapshot frozen before 2027-07-01. Power (`lab.power`, NW SE scaled to 26 weeks, MDE 1.42 bp/day
   per sd): 0.99 at the in-sample effect, 0.63 at half, 0.17 at the carry shrinkage of 0.18 (`truth_math_20261222.md`),
   so a monitor unless the effect holds. No clean non-reserved venue: `venues.csv` has no One Trading or Bitstamp row,
-  OKX EEA X-Perps uses HL's floor design, and Deribit (no interest term) is reserved by R520/R521/R523/R527.
+  OKX EEA X-Perps has an interest term (HL's floor design), and Deribit (no interest term, EEA entity) is reserved by
+  R520 on its coins to 2027-05-21 (all coins by R523 to 2026-12-23); whether Deribit has a discount was not checked.
 
 ## What was not checked
 
