@@ -296,6 +296,7 @@ not to add process.
     - A message opens with one or two sentences that restate the request, the owner's words beside the technical ones, so that a misreading shows at once. This is the `intent`
       step of their own tool, Essaim ([SaikiK12/G](https://github.com/SaikiK12/G)): I use it for a request said in everyday words, and its swarm for work that splits into
       pieces that can be checked apart, within rule 3's two agents at once and with members that never approve everything on their own.
+      Its settings here are `.essaim/config.json` (two at once, a cost cap, `edits`) and the roles `lab-reader` and `lab-critic`.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
