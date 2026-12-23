@@ -86,8 +86,12 @@ A gate-0 pass on seen history is not a money decision (`docs/GATES.md`).
   paid 2023-2024's shorts binds less every year.
 
 ## Not checked
-- dYdX's taker fee (0.05%) was not verified this run. Kraken Pro spot 0.40% is the lab's figure, not re-read from the
-  fee page. The 1 bp half-spread on ETH/SOL perps and the 8 bp DEX cost are assumptions (2x and 3x cover them).
+- dYdX's taker fee (0.05%) was not verified this run (docs.dydx.xyz/concepts/trading/fees and
+  docs.dydx.exchange/concepts-trading/fees answered HTTP 404 at 10:29 UTC). Kraken Pro spot 0.40% is the lab's figure
+  (`docs/reviews/mechanism_map.md:11`): www.kraken.com/features/fee-schedule redirects to /app/fees (200, sha256
+  d0344ec6... at 10:29:02Z and 9de18e52... a minute later, a dynamic page), which gives only the app's 0.25% and says
+  "Kraken Pro fees are priced separately"; the Pro tiers were not read. Route B is a sensitivity, so no verdict
+  depends on it. The 1 bp half-spread on ETH/SOL perps and the 8 bp DEX cost are assumptions (2x and 3x cover them).
 - The USDC margin is assumed to earn nothing. Hyperliquid's idle-USDC lending (2.7%, accounts above $10k) is not
   counted.
 - Coingecko daily points are near midnight, not exact. LST withdrawal queues and the depth of DEX exits in a stress are

@@ -36,11 +36,6 @@
   bon candidat de réserve quand le financement remonte. Un scanner hebdomadaire est proposé (spécification
   ci-dessous) pour savoir quand ce sera le cas.
 
-**Pour le propriétaire, en une phrase :** de mi-2023 à septembre 2026, le staking couvert aurait battu le Livret A
-après impôt d'environ 5,5 points par an (7,2 % contre 1,7 %), mais en 2026 il a fait environ 1,2 % (moins que le
-Livret A), et le risque principal est un krach où les vendeurs de perpétuels paient le financement, en plus d'une
-faillite de plateforme.
-
 ## What was tested
 Pre-registered lane `experiments/x_yieldtri_v1` (PREREG `5e446564…`, frozen in 24b40c1c8 after the power run and
 before any outcome). Gate 0 on data before 2026-10-01; full numbers in `experiments/x_yieldtri_v1/FINDINGS.md`.
@@ -121,3 +116,8 @@ French tax treatment. I used the decay window rather than the full sample, becau
 - Code: `lab/yieldtri.py`, `tests/test_x_yieldtri.py`, `scripts/run_x_yieldtri.py`, `scripts/x_yieldtri_posthoc.py`,
   `scripts/yieldtri_fetch.py`.
 - Data: `data/yield_tri_20261223` (`docs/provenance/yield_tri_20261223.json`).
+
+**Pour le propriétaire, en une phrase :** de mi-2023 à septembre 2026, le staking couvert aurait battu le Livret A
+après impôt d'environ 5,5 points par an (7,2 % contre 1,7 %), mais en 2026 il a fait environ 1,2 % (moins que le
+Livret A), et le risque principal est un krach où les vendeurs de perpétuels paient le financement, en plus d'une
+faillite de plateforme.
