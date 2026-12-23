@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (323)
+## Run: one lane's frozen measurement (324)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -441,6 +441,7 @@ line is the first line of the script's own docstring.
 - [`run_tsbattery.py`](run_tsbattery.py): tsbattery_v1 (R242): week-open bias, pre-FOMC drift, ETH/BTC regime and vol-managed trend on the top-50 perps, as set out in experiments/tsbattery_v1/PREREG.md.
 - [`run_tsmom.py`](run_tsmom.py): tsmom_v1 (R237): cross-asset time-series momentum on equity ETFs, FX, metals and bond futures, as set out in experiments/tsmom_v1/PREREG.md.
 - [`run_twin_brazil.py`](run_twin_brazil.py): R582 `twin_brazil_v1` (TWIN2, M610): the rare share of a company bought in place of the ordinary one, only when it is far under its habit, at the exchange's own bid and ask.
+- [`run_twin_memory.py`](run_twin_memory.py): R583 `twin_memory_v1` (TWIN3, M611): the rule of R582 with a habit that never forgets, read on years nobody here had opened, 2020 to September 2026.
 - [`run_twin_shares.py`](run_twin_shares.py): R581 `twin_shares_v1` (TWIN1, M609): two share classes of one company, one of them cheap against its usual gap.
 - [`run_unlocks.py`](run_unlocks.py): unlocks_v1 (R265): the old session's unlock short (E01, S1) on 2021-26 Binance perps, as set out in experiments/unlocks_v1/PREREG.md.
 - [`run_usdeflow.py`](run_usdeflow.py): usdeflow_v1 (R488, M535): does the weekly change in USDe circulating supply rank-correlate with the next week's change in Hyperliquid BTC and ETH funding, beyond a circular-shift null? Gate 0 on ...
@@ -588,7 +589,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (280)
+## Tools and everything else (281)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -823,6 +824,7 @@ line is the first line of the script's own docstring.
 - [`thinhist_fetch.py`](thinhist_fetch.py): Fetch Kraken Futures charts v1 1h candles for THINHIST (experiments/x_thinhist_v1, R925): the ``trade`` candles of CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv) for the ...
 - [`thinmm.py`](thinmm.py): Thin-book passive quotes on Kraken Futures hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
+- [`twin_brazil_posthoc.py`](twin_brazil_posthoc.py): How long should a habit remember? Looked at after the first look of R582, on years already read only (Brazil 1994-2019, the owner's pairs as R581 read them).
 - [`twin_shares_posthoc.py`](twin_shares_posthoc.py): After R581's single read: what could make it false, and what it opens.
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
 - [`unlock_market_data.py`](unlock_market_data.py): Immutable public funding/mark archive acquisition and portable data bundle; no PnL.

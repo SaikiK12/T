@@ -35,8 +35,8 @@ None of the texts read says what someone gains who never sells short.
 
 ## What R581 taught (2020 to September 2026, read once)
 - **The gap comes back** in 87% of 52 pairs over 20 days, a tenth of the distance; half of it takes six to eleven months.
-- **The yardstick decides.** Against half of each class +1.83 bp a day net (error 0.69). Against the class that trades a lot, the one most holders own, +0.67 (0.91). A place earns something there only while it holds the rare class.
-- **The pay is at the far end.** Seen from the ordinary share, the rare one earned 13 bp a day over the next month when it stood about 1,000 bp under its habit, and nothing within 300 bp of it. A round trip costs 127 bp in the middle pair.
+- **The yardstick decides.** Against half of each class +1.83 bp a day net (error 0.69). Against the class that is easier to trade, the natural one to own, +0.67 (0.91). A place earns something there only while it holds the rare class.
+- **The pay is at the far end, not at the very end.** Seen from the liquid share, since 2020, the rare one earned 13 bp a day over the next month when it stood about 1,000 bp under its habit, nothing within 300 bp of it, and lost 11 a day under −1,600 (five pairs that kept falling). A round trip costs 127 bp in the middle pair.
 - **The gap of a rare class can also jump for good reasons:** Kelly's voting share tripled in a day when a buyer took control, Gray's swung by thousands of bp in 2025 and 2026.
 
 ## Data and access
@@ -51,7 +51,7 @@ None of the texts read says what someone gains who never sells short.
 ## Lab tests and next rungs
 | Rung | State |
 |---|---|
-| a. Always in one of the two, places given to the pairs furthest from their habit, no short sale | **done, R581:** PAYS against half of each class, not proven against the ordinary share |
+| a. Always in one of the two, places given to the pairs furthest from their habit, no short sale | **done, R581:** PAYS against half of each class, not proven against the liquid share |
 | a2. The rare class only when it is far under its habit (800 bp), against the ordinary share | **next, TWIN2:** a lead seen on R581's years; to be read once in Brazil, at the exchange's bid and ask |
 | b. The dear class sold short: twice the gain, the company's risk gone, a loan to pay | not started; needs the cost of borrowing by line |
 | c. Orders that wait inside the spread instead of paying it | not started; needs a venue with a book (Xetra, Stockholm) |

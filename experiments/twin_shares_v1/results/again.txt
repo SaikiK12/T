@@ -1,0 +1,50 @@
+R581 done again by an agent (Sonnet) with a program of its own, written from the protocol's words before it opened my code; run again on 2026-12-23 to keep what it prints. The program is not in the repository.
+net, gross: against half of each class; netl, grossl: against the liquid class (its own choice of Volvo's liquid class). Mean, then (error by quarters), bp a day.
+
+1. Its own reading of the words
+all 56 pairs net +2.465 (1.012) | gross +3.181 (1.043) | netl +0.659 (0.905) | grossl +1.375 (0.895) days 1721 moves 168
+25 pairs net +0.842 (0.364) | gross +1.221 (0.369) | netl +0.535 (0.410) | grossl +0.913 (0.415) days 1721 moves 132
+without the middle of five closes, all 56 pairs +1.750 (1.161)
+
+2. Against the frozen code ("lab"), its choices replaced by mine one at a time, then all three (the 25 pairs stop at the time limit)
+all lab 2.484 1720 2020-01-02 2026-09-29
+  mine                         mean(all days) +2.465 | on lab days +2.466  total diff bp -30.5 {'2020': 2.62, '2021': -0.46, '2022': 3.7, '2023': 1.28, '2024': 1.22, '2025': 1.21, '2026': 9.48}
+  +drop4 medians               mean(all days) +2.482 | on lab days +2.483  total diff bp -0.8 {'2020': 2.66, '2021': -0.46, '2022': 3.7, '2023': 1.28, '2024': 1.22, '2025': 1.12, '2026': 9.68}
+  +force 5 places at start     mean(all days) +2.466 | on lab days +2.467  total diff bp -28.9 {'2020': 2.62, '2021': -0.46, '2022': 3.7, '2023': 1.28, '2024': 1.22, '2025': 1.21, '2026': 9.48}
+  +pick on fill day (lab)      mean(all days) +2.464 | on lab days +2.466  total diff bp -31.2 {'2020': 2.62, '2021': -0.46, '2022': 3.7, '2023': 1.27, '2024': 1.22, '2025': 1.21, '2026': 9.48}
+  all three                    mean(all days) +2.482 | on lab days +2.484  total diff bp +0.0 {'2020': 2.67, '2021': -0.46, '2022': 3.7, '2023': 1.27, '2024': 1.22, '2025': 1.12, '2026': 9.68}
+  lab years {'2020': 2.67, '2021': -0.46, '2022': 3.7, '2023': 1.27, '2024': 1.22, '2025': 1.12, '2026': 9.68}
+pl lab 0.858 1665 2020-03-17 2026-09-29
+  mine                         mean(all days) +0.842 | on lab days +0.870  total diff bp +20.1 {'2020': 0.95, '2021': 0.08, '2022': 0.88, '2023': 0.89, '2024': 2.31, '2025': -0.5, '2026': 1.7}
+  +drop4 medians               mean(all days) +0.830 | on lab days +0.858  total diff bp -0.0 {'2020': 0.95, '2021': -0.0, '2022': 0.88, '2023': 0.89, '2024': 2.31, '2025': -0.5, '2026': 1.7}
+  +force 5 places at start     mean(all days) +0.842 | on lab days +0.870  total diff bp +20.1 {'2020': 0.95, '2021': 0.08, '2022': 0.88, '2023': 0.89, '2024': 2.31, '2025': -0.5, '2026': 1.7}
+  +pick on fill day (lab)      mean(all days) +0.842 | on lab days +0.870  total diff bp +20.1 {'2020': 0.95, '2021': 0.08, '2022': 0.88, '2023': 0.89, '2024': 2.31, '2025': -0.5, '2026': 1.7}
+
+3. Where the words leave a choice (all: 56 pairs; pl: the 25)
+ties ['Volvo']
+Grifols pair closes 273 2025-09-03 2026-09-30 [('2025-09-03', 10520), ('2025-09-04', 10563), ('2025-09-05', 3547), ('2025-09-08', 3614), ('2025-09-09', 3567), ('2025-09-10', 3571)]
+split: no restart, move still not counted all 2.638 1.118 
+split: no restart, move still not counted pl 0.83 0.365 
+split band 100bp all 2.011 0.681 
+split band 100bp pl 0.83 0.365 
+split band 600bp all 2.482 1.005 
+split band 600bp pl 0.83 0.365 
+stale in calendar days (10) all 2.482 1.005
+
+4. One place; Kelly's day put back; first day of the 25 pairs
+all 1place mine 7.41 liq -2.544
+all 1place drop4 only 7.401 liq -2.553
+all 1place minpairs2 only 7.41 liq -2.544
+all 1place drop4+minpairs2 7.401 liq -2.553
+pl 1place mine 2.17 liq 0.072
+pl 1place drop4 only 2.205 liq 0.109
+pl 1place minpairs2 only 2.365 liq 0.218
+pl 1place drop4+minpairs2 2.401 liq 0.256
+mine kelly same places 2.465 -> 1.815 0.692
+mine nosplit replay [1.880, 0.661]
+mine PL first active 2020-03-17 gross 1.221 from first day 0.869
+drop4 kelly same places 2.482 -> 1.833 0.682
+drop4 nosplit replay [1.988, 0.681]
+drop4 PL first active 2020-03-17 gross 1.205 from first day 0.857
+all start-dated (2.483, 1.047) end-dated (2.482, 1.005)
+pl shifted, from 03-17 (0.863, 0.396) end-dated, same days (0.857, 0.367)

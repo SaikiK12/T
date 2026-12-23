@@ -42,6 +42,10 @@
       net against half of each +1.97 (error 1.06, t +1.85); against the liquid class +0.90 (error 1.52, t +0.59); against the thin class +3.04 (error 2.56, t +1.19)
    25, 3 places of 666 euros, read: thin class held 38% of the time; before costs +0.26 (error 0.22, t +1.22) there, +1.26 (error 0.48, t +2.62) in the liquid class
       net against half of each +1.04 (error 0.56, t +1.86); against the liquid class +0.05 (error 0.41, t +0.12); against the thin class +2.04 (error 0.94, t +2.17)
+2b. ASKED BY THE PAGE'S READER, every move counted, net, bp a day
+   25 ordinary pairs against the liquid class, Volvo's other class called the liquid one: +0.56 (error 0.38, t +1.46)
+   25 ordinary pairs by year {'2020': 0.95, '2021': -0.0, '2022': 0.88, '2023': 0.9, '2024': 2.31, '2025': -0.5, '2026': 1.7} ; without its best year, 2024: +0.60 (error 0.45, t +1.32) UNDECIDED
+   all but Gray and Kelly by year {'2020': 2.67, '2021': -0.46, '2022': 3.7, '2023': 1.27, '2024': 2.17, '2025': -0.89, '2026': 0.55} ; without its best year, 2022: +0.90 (error 0.61, t +1.47) UNDECIDED
 3. THE SECOND NUMBER, its neighbours
    as frozen: +0.86 (error 0.40, t +2.15); without Carlsberg +0.28 (error 0.24, t +1.19)
    decided and filled at the same close: +1.52 (error 0.38, t +3.98); without Carlsberg +0.79 (error 0.30, t +2.66)

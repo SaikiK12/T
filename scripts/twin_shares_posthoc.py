@@ -86,6 +86,22 @@ def yardsticks() -> None:
             print(f"      net against half of each {s(in_thin + in_liquid - b['cost'])}; against the liquid class {s(2 * in_thin - b['cost'])}; against the thin class {s(2 * in_liquid - b['cost'])}")
 
 
+def asked_for() -> None:
+    """What the reader of the finished page asked for (2026-12-23)."""
+    print("2b. ASKED BY THE PAGE'S READER, every move counted, net, bp a day")
+    b = R.read(PLAIN, *READ)
+    thin, other = thin_side(b), np.isin(b["who"], [PLAIN.index("Volvo")])
+    flip = np.where(other, ~thin, thin)                                                              # Volvo's two classes have the same spread: the other one called thin
+    print(f"   25 ordinary pairs against the liquid class, Volvo's other class called the liquid one: {say(R.score(b['days'], 2 * np.where(flip, whole(b), 0).sum(axis=1) - b['cost'], b['on']))}")
+    for lab, names in (("25 ordinary pairs", PLAIN), ("all but Gray and Kelly", without(ALL, "Gray", "Kelly"))):
+        b = R.read(names, *READ)
+        x, year = whole(b).sum(axis=1) - b["cost"], np.array([t[:4] for t in b["days"]])
+        by = {str(y): float(x[b["on"] & (year == y)].mean()) for y in sorted(set(year[b["on"]]))}
+        best = max(by, key=by.get)
+        s = R.score(b["days"], x, b["on"] & (year != best))
+        print(f"   {lab} by year", {y: round(v, 2) for y, v in by.items()}, f"; without its best year, {best}: {say(s)} {R.word(s)}")
+
+
 def second_number() -> None:
     print("3. THE SECOND NUMBER, its neighbours")
     for lab, kw in (("as frozen", {}), ("decided and filled at the same close", dict(delay=0)), ("2 days late", dict(delay=2)), ("5 days late", dict(delay=5)), ("spreads x2", dict(mult=2.0)), ("spreads x3", dict(mult=3.0)),
@@ -188,5 +204,5 @@ def lead() -> None:
 
 
 if __name__ == "__main__":
-    for part in (split_day, yardsticks, second_number, official, lead):
+    for part in (split_day, yardsticks, asked_for, second_number, official, lead):
         part()

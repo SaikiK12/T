@@ -1,0 +1,93 @@
+Looked at on 2026-12-23 after R582's first look, on years already read. It decides nothing. Errors: quarters as pieces. Gains in bp of a whole place, above the most traded class.
+1. BRAZIL, R582's rule, by the number of closes its habit remembers
+   1995-2002 and 2008-2019
+      60                   net +1.31 (error 1.48, t +0.88) | gross +7.73 less 112 bp a call over 17 days | 347 calls, 6041 place-days, sum +7908 | no right days +0.89 (error 1.62, t +0.55) | of all the money: 5 places -0.00 (error 0.32, t -0.01), 1 place +1.40 (error 1.10, t +1.27)
+      125                  net +1.22 (error 1.20, t +1.01) | gross +4.78 less 120 bp a call over 34 days | 339 calls, 11441 place-days, sum +13970 | no right days +0.82 (error 1.30, t +0.63) | of all the money: 5 places +0.53 (error 0.46, t +1.16), 1 place +1.87 (error 0.89, t +2.10)
+      250                  net +1.39 (error 0.92, t +1.51) | gross +3.64 less 126 bp a call over 56 days | 306 calls, 17179 place-days, sum +23955 | no right days +1.02 (error 0.95, t +1.08) | of all the money: 5 places +1.06 (error 0.43, t +2.48), 1 place +1.11 (error 0.70, t +1.58)
+      500                  net +2.34 (error 0.76, t +3.08) | gross +4.01 less 131 bp a call over 78 days | 280 calls, 21963 place-days, sum +51414 | no right days +2.03 (error 0.78, t +2.62) | of all the money: 5 places +1.01 (error 0.41, t +2.48), 1 place +1.01 (error 1.02, t +0.99)
+      1,000                net +2.32 (error 0.67, t +3.48) | gross +3.61 less 131 bp a call over 102 days | 253 calls, 25912 place-days, sum +60230 | no right days +1.93 (error 0.69, t +2.79) | of all the money: 5 places +1.35 (error 0.42, t +3.22), 1 place +2.05 (error 1.11, t +1.85)
+      1,500                net +2.73 (error 0.69, t +3.98) | gross +4.02 less 135 bp a call over 105 days | 251 calls, 26274 place-days, sum +71708 | no right days +2.38 (error 0.71, t +3.35) | of all the money: 5 places +1.66 (error 0.47, t +3.56), 1 place +1.96 (error 1.03, t +1.90)
+      2,500                net +2.90 (error 0.71, t +4.07) | gross +4.12 less 129 bp a call over 105 days | 246 calls, 25936 place-days, sum +75245 | no right days +2.57 (error 0.75, t +3.44) | of all the money: 5 places +1.64 (error 0.49, t +3.37), 1 place +2.64 (error 0.97, t +2.72)
+      all the past         net +2.95 (error 0.74, t +3.99) | gross +4.18 less 131 bp a call over 107 days | 240 calls, 25705 place-days, sum +75937 | no right days +2.63 (error 0.78, t +3.39) | of all the money: 5 places +1.88 (error 0.55, t +3.41), 1 place +2.15 (error 1.12, t +1.93)
+      R582: 125, 250, 500  net +1.80 (error 0.95, t +1.89) | gross +4.24 less 130 bp a call over 53 days | 302 calls, 16047 place-days, sum +28860 | no right days +1.35 (error 0.98, t +1.37) | of all the money: 5 places +0.98 (error 0.43, t +2.27), 1 place +1.79 (error 0.93, t +1.92)
+   1995-2002
+      all the past         net +2.42 (error 1.90, t +1.27) | gross +4.58 less 145 bp a call over 67 days | 105 calls, 7045 place-days, sum +17025 | no right days +1.55 (error 1.93, t +0.80) | of all the money: 5 places +1.33 (error 0.80, t +1.67), 1 place +3.05 (error 1.34, t +2.29)
+      R582: 125, 250, 500  net +0.70 (error 2.34, t +0.30) | gross +4.11 less 143 bp a call over 42 days | 125 calls, 5237 place-days, sum +3689 | no right days -0.35 (error 2.44, t -0.14) | of all the money: 5 places +0.56 (error 0.68, t +0.82), 1 place +0.82 (error 1.83, t +0.45)
+   2003-2007
+      60                   net -1.31 (error 2.71, t -0.49) | gross +5.25 less 98 bp a call over 15 days | 103 calls, 1545 place-days, sum -2031 | no right days -1.67 (error 2.60, t -0.64) | of all the money: 5 places -0.03 (error 0.62, t -0.05), 1 place -4.45 (error 1.99, t -2.23)
+      125                  net +0.43 (error 1.80, t +0.24) | gross +4.57 less 117 bp a call over 28 days | 98 calls, 2778 place-days, sum +1197 | no right days +0.19 (error 1.83, t +0.10) | of all the money: 5 places +0.29 (error 0.66, t +0.44), 1 place +1.67 (error 1.26, t +1.33)
+      250                  net +1.19 (error 1.83, t +0.65) | gross +4.38 less 140 bp a call over 44 days | 88 calls, 3864 place-days, sum +4595 | no right days +0.76 (error 1.87, t +0.41) | of all the money: 5 places +0.65 (error 0.91, t +0.71), 1 place +2.07 (error 1.71, t +1.21)
+      500                  net +3.30 (error 1.92, t +1.72) | gross +5.47 less 135 bp a call over 62 days | 76 calls, 4737 place-days, sum +15624 | no right days +3.52 (error 2.04, t +1.72) | of all the money: 5 places +2.58 (error 1.13, t +2.29), 1 place -0.48 (error 1.16, t -0.42)
+      1,000                net +3.19 (error 1.78, t +1.79) | gross +4.87 less 133 bp a call over 79 days | 60 calls, 4723 place-days, sum +15063 | no right days +3.84 (error 1.85, t +2.07) | of all the money: 5 places +1.46 (error 0.82, t +1.78), 1 place +1.77 (error 1.73, t +1.02)
+      1,500                net +3.31 (error 1.88, t +1.76) | gross +5.26 less 139 bp a call over 71 days | 57 calls, 4049 place-days, sum +13391 | no right days +3.79 (error 1.85, t +2.05) | of all the money: 5 places +1.20 (error 0.79, t +1.51), 1 place -0.55 (error 1.21, t -0.45)
+      2,500                net +3.30 (error 1.76, t +1.88) | gross +5.25 less 146 bp a call over 75 days | 57 calls, 4257 place-days, sum +14067 | no right days +3.56 (error 1.74, t +2.04) | of all the money: 5 places +1.24 (error 0.72, t +1.72), 1 place +2.06 (error 1.39, t +1.48)
+      all the past         net +3.09 (error 1.75, t +1.76) | gross +4.97 less 141 bp a call over 75 days | 57 calls, 4288 place-days, sum +13249 | no right days +3.34 (error 1.74, t +1.92) | of all the money: 5 places +1.27 (error 0.73, t +1.72), 1 place +2.06 (error 1.39, t +1.48)
+      R582: 125, 250, 500  net +2.04 (error 2.09, t +0.98) | gross +5.38 less 148 bp a call over 44 days | 81 calls, 3603 place-days, sum +7363 | no right days +1.54 (error 2.02, t +0.76) | of all the money: 5 places +1.34 (error 1.02, t +1.31), 1 place +0.35 (error 1.40, t +0.25)
+   2008-2012
+      all the past         net +3.35 (error 0.97, t +3.43) | gross +4.81 less 155 bp a call over 106 days | 72 calls, 7618 place-days, sum +25495 | no right days +3.15 (error 1.02, t +3.09) | of all the money: 5 places +2.27 (error 0.96, t +2.37), 1 place +0.97 (error 2.11, t +0.46)
+      R582: 125, 250, 500  net +1.75 (error 0.78, t +2.24) | gross +4.31 less 147 bp a call over 57 days | 92 calls, 5281 place-days, sum +9260 | no right days +1.72 (error 0.85, t +2.03) | of all the money: 5 places +0.93 (error 0.61, t +1.53), 1 place +1.91 (error 1.30, t +1.47)
+   2013-2019
+      all the past         net +3.03 (error 1.01, t +3.00) | gross +3.70 less 101 bp a call over 152 days | 68 calls, 10343 place-days, sum +31346 | no right days +3.13 (error 1.04, t +2.99) | of all the money: 5 places +1.83 (error 1.02, t +1.80), 1 place +0.72 (error 1.20, t +0.60)
+      R582: 125, 250, 500  net +2.72 (error 1.43, t +1.90) | gross +4.25 less 93 bp a call over 61 days | 89 calls, 5421 place-days, sum +14750 | no right days +2.40 (error 1.40, t +1.72) | of all the money: 5 places +1.52 (error 0.93, t +1.62), 1 place +2.78 (error 1.40, t +1.98)
+   2008-2019
+      all the past         net +3.16 (error 0.73, t +4.31) | gross +4.03 less 120 bp a call over 138 days | 135 calls, 18660 place-days, sum +58913 | no right days +3.05 (error 0.78, t +3.88) | of all the money: 5 places +2.24 (error 0.75, t +2.99), 1 place +1.55 (error 1.64, t +0.95)
+      R582: 125, 250, 500  net +2.33 (error 0.81, t +2.87) | gross +4.31 less 121 bp a call over 61 days | 177 calls, 10811 place-days, sum +25171 | no right days +2.17 (error 0.79, t +2.73) | of all the money: 5 places +1.27 (error 0.56, t +2.25), 1 place +2.44 (error 0.97, t +2.52)
+2. BRAZIL, all the past less R582's habit, paired by quarter
+   1995-2002 and 2008-2019: +1.16 (error 0.73, t +1.59)
+   1995-2002: +1.71 (error 1.16, t +1.48)
+   2003-2007: +1.05 (error 1.22, t +0.86)
+   2008-2012: +1.59 (error 1.19, t +1.34)
+   2013-2019: +0.31 (error 1.22, t +0.25)
+   2008-2019: +0.83 (error 0.87, t +0.95)
+   all the past, by year (gain, place-days): {'1995': (165, 100), '1996': (3445, 662), '1997': (-738, 993), '1998': (-9843, 1684), '1999': (12412, 1458), '2000': (8528, 1276), '2001': (2112, 496), '2002': (943, 375), '2008': (7858, 1214), '2009': (4142, 1573), '2010': (5199, 1870), '2011': (4686, 1306), '2012': (5096, 1660), '2013': (-449, 1599), '2014': (3964, 2270), '2015': (3695, 2136), '2016': (9975, 1406), '2017': (7215, 1265), '2018': (6580, 1176), '2019': (949, 1185)} | 80 companies, best GUAR 8% of the sum
+3. THE OWNER'S PAIRS, middle quotes and spreads of 2026-12-23, against the liquid class
+   56 pairs, from 2010, 60                   net +4.14 (error 2.68, t +1.54) | gross +7.34 less 90 bp a call over 28 days | 11 calls, 311 place-days, sum +1286, 6 companies
+   56 pairs, from 2010, 125                  net +2.31 (error 3.45, t +0.67) | gross +4.43 less 84 bp a call over 40 days | 12 calls, 476 place-days, sum +1102, 6 companies
+   56 pairs, from 2010, 250                  net +1.75 (error 2.12, t +0.83) | gross +2.67 less 85 bp a call over 92 days | 12 calls, 1109 place-days, sum +1939, 6 companies
+   56 pairs, from 2010, 500                  net +1.95 (error 1.46, t +1.33) | gross +2.92 less 107 bp a call over 109 days | 13 calls, 1422 place-days, sum +2768, 6 companies
+   56 pairs, from 2010, 1,000                net +1.52 (error 0.99, t +1.54) | gross +2.17 less 114 bp a call over 175 days | 12 calls, 2097 place-days, sum +3185, 6 companies
+   56 pairs, from 2010, 1,500                net +1.44 (error 0.98, t +1.46) | gross +2.10 less 114 bp a call over 173 days | 12 calls, 2074 place-days, sum +2983, 6 companies
+   56 pairs, from 2010, 2,500                net +1.30 (error 0.84, t +1.54) | gross +1.85 less 109 bp a call over 198 days | 13 calls, 2580 place-days, sum +3350, 6 companies
+   56 pairs, from 2010, all the past         net +1.12 (error 0.81, t +1.39) | gross +1.65 less 109 bp a call over 208 days | 13 calls, 2700 place-days, sum +3034, 6 companies
+   56 pairs, from 2010, R582: 125, 250, 500  net +4.47 (error 2.09, t +2.13) | gross +5.74 less 81 bp a call over 64 days | 16 calls, 1024 place-days, sum +4577, 6 companies
+   56 pairs, from 2020, 60                   net +8.96 (error 5.58, t +1.61) | gross +13.66 less 99 bp a call over 21 days | 38 calls, 801 place-days, sum +7170, 13 companies
+   56 pairs, from 2020, 125                  net +5.27 (error 3.18, t +1.66) | gross +8.58 less 119 bp a call over 36 days | 43 calls, 1547 place-days, sum +8149, 16 companies
+   56 pairs, from 2020, 250                  net +5.85 (error 2.06, t +2.84) | gross +7.59 less 102 bp a call over 59 days | 41 calls, 2406 place-days, sum +14084, 17 companies
+   56 pairs, from 2020, 500                  net +2.30 (error 1.34, t +1.72) | gross +3.20 less 117 bp a call over 130 days | 31 calls, 4024 place-days, sum +9260, 15 companies
+   56 pairs, from 2020, 1,000                net +0.97 (error 0.87, t +1.11) | gross +1.46 less 124 bp a call over 256 days | 24 calls, 6139 place-days, sum +5956, 16 companies
+   56 pairs, from 2020, 1,500                net +1.41 (error 0.80, t +1.75) | gross +1.88 less 117 bp a call over 250 days | 28 calls, 7000 place-days, sum +9858, 16 companies
+   56 pairs, from 2020, 2,500                net +1.48 (error 0.79, t +1.88) | gross +1.95 less 118 bp a call over 253 days | 27 calls, 6841 place-days, sum +10150, 15 companies
+   56 pairs, from 2020, all the past         net +1.81 (error 0.96, t +1.89) | gross +2.27 less 110 bp a call over 244 days | 29 calls, 7069 place-days, sum +12827, 15 companies
+   56 pairs, from 2020, R582: 125, 250, 500  net +5.38 (error 1.96, t +2.75) | gross +6.98 less 110 bp a call over 68 days | 38 calls, 2595 place-days, sum +13951, 15 companies
+   25 ordinary pairs, from 2010, 60                   no call
+   25 ordinary pairs, from 2010, 125                  no call
+   25 ordinary pairs, from 2010, 250                  no call
+   25 ordinary pairs, from 2010, 500                  no call
+   25 ordinary pairs, from 2010, 1,000                no call
+   25 ordinary pairs, from 2010, 1,500                no call
+   25 ordinary pairs, from 2010, 2,500                no call
+   25 ordinary pairs, from 2010, all the past         no call
+   25 ordinary pairs, from 2010, R582: 125, 250, 500  no call
+   25 ordinary pairs, from 2020, 60                   net +1.18 (error 3.19, t +0.37) | gross +5.45 less 124 bp a call over 29 days | 10 calls, 290 place-days, sum +340, 3 companies
+   25 ordinary pairs, from 2020, 125                  net +2.61 (error 3.17, t +0.83) | gross +5.16 less 115 bp a call over 45 days | 10 calls, 451 place-days, sum +1179, 3 companies
+   25 ordinary pairs, from 2020, 250                  net +2.33 (error 2.19, t +1.06) | gross +3.54 less 91 bp a call over 75 days | 8 calls, 601 place-days, sum +1401, 4 companies
+   25 ordinary pairs, from 2020, 500                  net +6.04 (error 2.76, t +2.19) | gross +7.28 less 98 bp a call over 79 days | 6 calls, 472 place-days, sum +2854, 3 companies
+   25 ordinary pairs, from 2020, 1,000                net +1.50 (error 1.54, t +0.97) | gross +1.90 less 98 bp a call over 244 days | 4 calls, 974 place-days, sum +1463, 3 companies
+   25 ordinary pairs, from 2020, 1,500                net +1.37 (error 1.23, t +1.11) | gross +1.67 less 96 bp a call over 313 days | 4 calls, 1254 place-days, sum +1713, 3 companies
+   25 ordinary pairs, from 2020, 2,500                net +0.59 (error 1.16, t +0.51) | gross +0.69 less 62 bp a call over 619 days | 2 calls, 1238 place-days, sum +731, 2 companies
+   25 ordinary pairs, from 2020, all the past         net +0.59 (error 1.16, t +0.51) | gross +0.69 less 62 bp a call over 619 days | 2 calls, 1238 place-days, sum +731, 2 companies
+   25 ordinary pairs, from 2020, R582: 125, 250, 500  net +10.74 (error 4.90, t +2.19) | gross +13.53 less 108 bp a call over 39 days | 6 calls, 232 place-days, sum +2495, 2 companies
+4. HOW FAR A GAP TRAVELS: mean squared move over k closes, middle line, over that of 20 closes (a price that wanders freely: k / 20)
+   Brazil 1995-2019, 104 lines: {1: 0.15, 2: 0.25, 3: 0.32, 5: 0.43, 10: 0.65, 20: 1.0, 40: 1.56, 60: 1.96, 90: 2.44, 125: 2.94, 180: 3.56, 250: 4.39, 350: 5.52, 500: 5.9, 700: 7.78, 1000: 7.79, 1400: 8.38}
+      fitted: 55% of the travel over 1,000 closes never comes back, half of the rest comes back in 60 closes; least error at 448 closes of memory; lines drawn again 30 times, 10% / 50% / 90%: 42% / 62% / 76% and 198 / 344 / 569 closes
+   Brazil 1995-2006, 64 lines: {1: 0.14, 2: 0.24, 3: 0.3, 5: 0.42, 10: 0.65, 20: 1.0, 40: 1.55, 60: 2.04, 90: 2.46, 125: 2.92, 180: 3.69, 250: 4.71, 350: 6.17, 500: 7.74, 700: 9.53, 1000: 9.05, 1400: 9.37}
+      fitted: 70% of the travel over 1,000 closes never comes back, half of the rest comes back in 45 closes; least error at 285 closes of memory; lines drawn again 30 times, 10% / 50% / 90%: 3% / 77% / 86% and 116 / 235 / 4999 closes
+   Brazil 2007-2019, 58 lines: {1: 0.16, 2: 0.25, 3: 0.32, 5: 0.42, 10: 0.65, 20: 1.0, 40: 1.58, 60: 2.02, 90: 2.56, 125: 3.12, 180: 3.82, 250: 4.46, 350: 5.28, 500: 5.78, 700: 6.63, 1000: 6.42, 1400: 5.35}
+      fitted: 6% of the travel over 1,000 closes never comes back, half of the rest comes back in 90 closes; least error at 2354 closes of memory; lines drawn again 30 times, 10% / 50% / 90%: 0% / 18% / 58% and 375 / 1095 / inf closes
+   the owner's pairs 2010-2026, 41 lines: {1: 0.36, 2: 0.41, 3: 0.45, 5: 0.53, 10: 0.7, 20: 1.0, 40: 1.44, 60: 1.79, 90: 2.42, 125: 2.89, 180: 3.25, 250: 3.95, 350: 5.05, 500: 5.36, 700: 6.18, 1000: 7.74, 1400: 7.71}
+5. ARE QUARTERS INDEPENDENT PIECES, when a place is held a year?
+   all the past, 1995-2002 and 2008-2019: link of the residuals 1, 2, 3, 4 quarters apart [-0.06, 0.2, 0.06, -0.01]; error with quarters 0.74, half-years 0.74, years 0.84
+   all the past, 2013-2019: link of the residuals 1, 2, 3, 4 quarters apart [-0.24, 0.2, -0.26, -0.0]; error with quarters 1.01, half-years 0.75, years 0.80
+   R582's habit, 1995-2002 and 2008-2019: link of the residuals 1, 2, 3, 4 quarters apart [0.12, 0.09, 0.14, 0.03]; error with quarters 0.95, half-years 1.06, years 1.10
+   R582's habit, 2013-2019: link of the residuals 1, 2, 3, 4 quarters apart [-0.37, -0.07, -0.03, 0.14]; error with quarters 1.43, half-years 1.12, years 1.06
+   150 worlds where nothing comes back, all the past, 2013-2019: true spread of the net 0.89; error given with quarters, half-years, years: 1.01, 0.99, 0.97
