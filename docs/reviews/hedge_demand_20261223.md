@@ -129,12 +129,12 @@ slope out of 39 (`fm.csv`). The primary spec holds log mcap +1.40 (t 3.9), log v
   FM 2027-07-05..2027-12-27 (26 weeks), the primary spec plus the trailing 4-week Kraken part, one read in January
   2028, calendar snapshot frozen before 2027-07-01. Power (`lab.power`, NW SE scaled to 26 weeks, MDE 1.42 bp/day
   per sd): 0.99 at the in-sample effect, 0.63 at half, 0.17 at the carry shrinkage of 0.18 (`truth_math_20261222.md`),
-  so a monitor unless the effect holds. No clean non-reserved venue: `venues.csv` has no One Trading or Bitstamp row,
-  OKX EEA X-Perps has an interest term (HL's floor design), and Deribit (no interest term, EEA entity) is reserved by
-  R520 on its coins to 2027-05-21 (all coins by R523 to 2026-12-23); whether Deribit has a discount was not checked.
+  so a monitor unless the effect holds. Other EEA venues (R566 PREREG §3; no `venues.csv` row): One Trading's shorts
+  pay too, 5-10 bp under the index, and Bitstamp's longs pay; both are R566's lane (2026-10-01..12-21, nine coins, too
+  few for a weekly FM of >= 15). OKX EEA X-Perps has HL's floor design; Deribit is reserved by R520 to 2027-05-21.
 
 ## What was not checked
 
 Point-in-time calendar (2026-12-23 vintage, revised after the fact); survivor-only universe (listings of 2026-12-21);
 nine months of one regime, all seen before for other questions; rows from 2026-10-01 (not read); who the large
-shorts are; hedges on other venues, OTC or with options; hourly timing; linear vesting as events.
+shorts are; hedges on other venues, OTC or with options; hourly timing; linear vesting as events; Deribit's discount.
