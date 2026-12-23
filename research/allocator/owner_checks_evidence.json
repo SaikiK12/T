@@ -409,7 +409,7 @@
     }
    ],
    "owner_confirms": "Your bank app: Livret A and LDDS balances. Your avis d'impot (2026 on 2025 income, or 2025): 'revenu fiscal de reference' and number of parts for the LEP.",
-   "unblocks": "The hurdle for every euro; with the LEP (2.5% tax-free) 2,000 EUR earn 50 EUR/yr, as much as the carry's 50.8 (EURBASE case B)."
+   "unblocks": "The hurdle for every euro. With the LEP the first 10,000 EUR earn 2.5% tax-free (50 EUR/yr on 2,000) instead of 1.7%, which shrinks the carry's lead; the allocator's ladder assumes no LEP unless run with --lep."
   },
   "kraken_futures_fee_schedule_pro_vs_app": {
    "in_allocator": false,

@@ -25,8 +25,9 @@ checked verbatim against the page as fetched on 2026-12-23 by [`scripts/owner_ch
   - Changer des euros en USDC coûte 0,20 % dans Kraken Pro au premier palier. Tu n'en as besoin que pour le coussin
     USDC : l'euro sert lui-même de marge (décote 0 %, conversion 0 %).
   - Plafonds : Livret A 22 950 €, LDDS 12 000 €, LEP 10 000 € si ton revenu fiscal de référence 2026 ne dépasse pas
-    23 028 € pour une part. **Si tu as droit au LEP, à 2 000 € il rapporte 50 €/an sans risque, autant que le carry
-    (50,8 €/an selon EURBASE).**
+    23 028 € pour une part. **Si tu as droit au LEP, tes 10 000 premiers euros rapportent 2,5 % net sans risque**
+    (50 €/an sur 2 000 €) au lieu de 1,7 % au Livret A. C'est le premier placement à remplir, et il réduit l'avance du
+    carry, que l'allocateur calcule aujourd'hui contre le Livret A.
 - **Deux points que le labo croyait réglés et qui ne le sont pas :**
   - **Le levier 10x.** D'après sa politique d'exécution (document daté 2025), Kraken envoie les ordres de perps des
     clients EEE sur un marché situé au Royaume-Uni (le MTF de Crypto Facilities Ltd, surveillé par la FCA). La règle de l'AMF n'autorise 10x que sur une plateforme de l'UE, ou
