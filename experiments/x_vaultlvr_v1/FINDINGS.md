@@ -84,3 +84,14 @@ Deposit iff the expanding-OLS prediction of next period's return beats 1.679 bp/
   no history fetched); HLP inside its 14-day steps; LLP's LIT staking cost (R447); the EUR hedge cost; anything at or
   after 2026-10-01. The 2026 tercile pattern is post hoc on 273 days.
 - Forecasts: F402 (LLP H1) 0, F403 (H2 any vault) 0, F404 (deposit PASS0) 0; resolved by F405-F407.
+
+## Checks run (on 5a2d0b01c)
+- `python -m unittest tests.test_vault_lvr tests.test_doc_indexes tests.test_vault_nav`: 27 OK (15 new KATs: LVR 3.125
+  bp/day at sigma 5%/day, slope -1/8 and CPMM multiple, Livret A after-tax hurdle 0.679 and 1.679 with the hazard, HC1
+  and Newey-West hand case, overlap weights, Holm, deposit score hand case, real-time predictions, cut-at-read reader).
+- Guards: frozen_inputs_check (BASE..HEAD and tree), append_only_check, precommit_guard, catalog/carte `--check`: clean.
+- `lab integrity`: 1 error, the baseline SIDECAR_INVALID on `experiments/parting_v1/PREREG.sha256`; 33 warnings, none
+  on this lane.
+- Fast suite once: 5,093 tests, 3 failures (test_websearch, test_repo_audit_and_five_families, test_100_enhancements)
+  and 7 errors (no pytest: test_big_trend, test_big_trend_fwd, test_noise_area, test_squeeze_up, test_rulebook; no
+  openssl: test_m090_capture, test_record_m090_content); all baseline classes, none in this diff.
