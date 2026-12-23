@@ -589,7 +589,7 @@ M1242,segment,rwa,cex_spot,keyword:EEA,keyword:xStocks,,UNTESTED,,
 M1243,credit,lst,stable,keyword:credit,keyword:stETH,,UNTESTED,,
 M1244,none,launch,dex_perp,keyword:cost,keyword:TGE,,UNTESTED,,
 M1245,design,dex_perp,cex_perp,keyword:oracle,keyword:dYdX,,UNTESTED,,
-M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R873
+M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R872 R873
 M1210,time,lst,dex_perp,keyword:unbond,keyword:staked,,TESTED,,R872
 M1211,design,rwa,tradfi,keyword:oracle,keyword:xyz,,UNTESTED,,
 M1212,financing,cex_perp,,keyword:Carry,keyword:funding,,UNTESTED,,
@@ -606,5 +606,5 @@ M1105,design,cex_perp,,keyword:index composition,keyword:Kraken,,TESTED,,R894
 M1106,financing,cex_perp,,keyword:CARRY,keyword:Kraken,,UNTESTED,,R894
 M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
 M1221,time,lst,dex_perp,keyword:lockup,keyword:staked,,TESTED,,R872
-M1222,protocol,lst,dex_perp,keyword:LST,keyword:kHYPE,,TESTED,,R873
-M1223,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R874
+M1222,protocol,lst,dex_perp,keyword:LST,keyword:kHYPE,,TESTED,,R872 R873
+M1223,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R872 R874

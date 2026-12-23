@@ -115,3 +115,12 @@ France) and a forward lane before any weight.
   S-B's basis term is 0. Hyperliquid spot and staking access for a French resident was not checked.
 - Maximum leverage is today's contract spec applied to the whole sample. Kraken spot half-spreads and book depth are
   not modelled beyond the 2x/3x rows. No EUR/USD move, no French tax treatment of staking rewards.
+
+## Registry note (orchestrator, 2026-12-23, before merge)
+- `lab integrity` allows one registry row per lane folder, so T2 and T3 are recorded as labels R873 and R874 inside
+  the single row R872. That row now carries 111 trials (58 + 19 + 34) and the summary verdict PARTIAL: T1 FAIL, T2
+  PASS gate 0, T3 holds. The rows R873 and R874 had been appended only on this unmerged branch and never reached
+  `claude/yo-9a1k5w`. M1209, M1222 and M1223 now cite R872 with their labels.
+- Label collision: R871's frozen PREREG (`experiments/x_sizing_v1`) already used "R872"-"R874" as internal labels for
+  its own parts (forecasts F332-F334 and F337-F339). Those labels belong to R871. The orchestrator assigned this block
+  without noticing them.
