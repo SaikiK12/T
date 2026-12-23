@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (321)
+## Run: one lane's frozen measurement (322)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -476,6 +476,7 @@ line is the first line of the script's own docstring.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_shortsel.py`](run_x_shortsel.py): x_shortsel_v1 (R877): does R275's carry book earn more on coins whose only EU-regulated short is Kraken's perp? (SHORTSEL, 2026-12-23; H-SCARCE, M1260 = MENDELEEV2's candidate K25).
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
+- [`run_x_sizing_v2.py`](run_x_sizing_v2.py): x_sizing_v2 (R928): R871's account-path method (scripts/run_x_sizing.py, copied, CPPI and G3 left out) on all 297 seen days with real hourly prices on every day.
 - [`run_x_stakealts.py`](run_x_stakealts.py): R872-R874 x_stakealts_v1: hedged staking on higher-yield coins (STAKEALTS).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
 - [`run_x_stepdecay.py`](run_x_stepdecay.py): x_stepdecay_v1 (R923): is CARRY_KHL's 2026 compression a step at Kraken's 2026-06-02 PF_ funding formula change, or a smooth decay? (STEPDECAY, 2026-12-23; H-STEP; methods M1307 break model, M1308 ...
@@ -586,7 +587,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (278)
+## Tools and everything else (280)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -805,6 +806,7 @@ line is the first line of the script's own docstring.
 - [`settlehop_rule.py`](settlehop_rule.py): R355 settlehop_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`settlelit_fwd_rule.py`](settlelit_fwd_rule.py): R364 settlelit_fwd's rule, accounting and decision: constants and pure functions, fixed at the freeze.
 - [`shortcon_fetch.py`](shortcon_fetch.py): SHORTCON static facts (x_shortcon_v1, R895): where can an EU-regulated trader short a coin? (2026-12-23).
+- [`sizing2_fetch.py`](sizing2_fetch.py): x_sizing_v2 (R928) data: the hourly prices R871's account paths lacked before 2026-06-01.
 - [`snapshot_allvenue_books.py`](snapshot_allvenue_books.py): Executable cost from real order books for every contract of the all-venue panel (edge campaign 1, Track A).
 - [`snapshot_eea_books.py`](snapshot_eea_books.py): R508 diagnostic (after the frozen read): one snapshot of Kraken Futures and Hyperliquid order books for R508's 111 coins.
 - [`snapshot_route_costs.py`](snapshot_route_costs.py): One descriptive snapshot of what a taker order costs on the zero-fee and low-fee perp routes, for every coin Paradex lists: Paradex's retail (interactive) book, Paradex's public API book, Lighter ...
@@ -848,6 +850,7 @@ line is the first line of the script's own docstring.
 - [`x_shortcon_posthoc.py`](x_shortcon_posthoc.py): x_shortcon_v1 (R895) post hoc reads, labelled as such (SHORTCON, 2026-12-23).
 - [`x_shortsel_posthoc.py`](x_shortsel_posthoc.py): x_shortsel_v1 (R877) post hoc, labelled (not in the PREREG): where does the all-coins book's money come from?.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
+- [`x_sizing_v2_posthoc.py`](x_sizing_v2_posthoc.py): x_sizing_v2 (R928) post hoc labels, run after `scripts/run_x_sizing_v2.py run` (not in the frozen PREREG).
 - [`x_stakealts_posthoc.py`](x_stakealts_posthoc.py): Post hoc checks for x_stakealts_v1 (R872-R874); they decide nothing.
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
 - [`x_stepdecay_forward_label.py`](x_stepdecay_forward_label.py): x_stepdecay_v1 (R923) T2 label, added after the freeze at the orchestrator's request (2026-12-23); not frozen.
