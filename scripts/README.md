@@ -824,7 +824,7 @@ line is the first line of the script's own docstring.
 - [`thinhist_fetch.py`](thinhist_fetch.py): Fetch Kraken Futures charts v1 1h candles for THINHIST (experiments/x_thinhist_v1, R925): the ``trade`` candles of CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv) for the ...
 - [`thinmm.py`](thinmm.py): Thin-book passive quotes on Kraken Futures hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
 - [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
-- [`twin_brazil_posthoc.py`](twin_brazil_posthoc.py): How long should a habit remember? Looked at after the first look of R582, on years already read only (Brazil 1994-2019, the owner's pairs as R581 read them).
+- [`twin_brazil_posthoc.py`](twin_brazil_posthoc.py): How long should a habit remember, and what is left of the gain for 2,000 euros? Looked at after the reads of R582 and R583, on years already read.
 - [`twin_shares_posthoc.py`](twin_shares_posthoc.py): After R581's single read: what could make it false, and what it opens.
 - [`unlock_events.py`](unlock_events.py): Unlock events for the unlock-short lane (E01, docs/OLD_SESSION_EDGES.md S1) from a DefiLlama emissions snapshot (scripts/fetch_unlocks.py).
 - [`unlock_market_data.py`](unlock_market_data.py): Immutable public funding/mark archive acquisition and portable data bundle; no PnL.
