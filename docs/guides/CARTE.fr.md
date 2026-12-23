@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 18 | 0 | 3 | 8 | 3 | 4 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **395** | **16** | **50** | **145** | **74** | **110** |
+| **Total** | **396** | **16** | **50** | **146** | **74** | **110** |
 
 <a id="carry"></a>
 
