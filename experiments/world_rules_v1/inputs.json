@@ -1,0 +1,10 @@
+{
+ "sources": {
+  "jkp": "https://jkpfactors.com (Theis Jensen, Bryan Kelly, Lasse Pedersen, Global Factor Data): [all_countries]_[all_factors]_[monthly]_[vw_cap].zip of 2026-08-04, with the authors' tables of papers (factor_details.xlsx) and themes (cluster_labels.csv), downloaded 2026-12-23"
+ },
+ "sha256": {
+  "jkp/all_countries_vw_cap.zip": "c0c68ebfc6122a3b1f6e937fa2e55a55dd869b822e70399a1ae689c054f90d8e",
+  "jkp/factor_details.xlsx": "4c579e4dcb93eed0897941d8f5f84e9cc784a2d3fc696be68a29a24e68206141",
+  "jkp/cluster_labels.csv": "22c7fdd214218d1210ab9922efed59bf607538098cc06b6f2c5f326d2e6cf64b"
+ }
+}

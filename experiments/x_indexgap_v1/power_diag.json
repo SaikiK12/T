@@ -1,0 +1,43 @@
+{
+ "coins": 106,
+ "sd_coin_mean_funding_bp_day": 9.698741609284202,
+ "mean_coin_funding_bp_day": -0.26675762397844305,
+ "mean_3p_mark_bp_day": -9.481451063045412,
+ "corr_all": -0.12004731725209024,
+ "spearman_all": 0.48592588860619196,
+ "corr_low_noise_half": 0.9663433325951845,
+ "n_low_noise": 53,
+ "corr_high_noise_half": -0.13642850626920397,
+ "largest_mark_minus_funding": [
+  {
+   "key": "NEIRO",
+   "p3": -62.9,
+   "fund_bp_day": 63.9
+  },
+  {
+   "key": "BRETT",
+   "p3": -63.3,
+   "fund_bp_day": 27.4
+  },
+  {
+   "key": "SYRUP",
+   "p3": -72.2,
+   "fund_bp_day": 12.6
+  },
+  {
+   "key": "BIO",
+   "p3": -43.0,
+   "fund_bp_day": 11.6
+  },
+  {
+   "key": "RSR",
+   "p3": -23.6,
+   "fund_bp_day": 15.0
+  },
+  {
+   "key": "NOT",
+   "p3": -25.6,
+   "fund_bp_day": 7.5
+  }
+ ]
+}

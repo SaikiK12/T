@@ -2,15 +2,15 @@
 "folder": "data/jkp_202612",
 "source": "Global Factor Data (Theis Jensen, Bryan Kelly, Lasse Pedersen), all countries, all factors, monthly, capped value weights, file of 2026-08-04, fetched with curl on 2026-12-23 from https://jkpfactors-data.s3.amazonaws.com/public/[all_countries]_[all_factors]_[monthly]_[vw_cap].zip . Only countries, dates and stock counts read so far, no return",
 "script": "",
-"recorded_utc": "2026-12-23T07:48:15Z",
+"recorded_utc": "2026-12-23T11:38:41Z",
 "excluded": [],
-"files": 1,
-"bytes": 45548226,
-"combined_sha256": "9e522f7f7910485dbbc6e6fe92937dae0755533424a5d56534aa6c371a44845f",
+"files": 3,
+"bytes": 45591763,
+"combined_sha256": "f8f92cc38a72cf9a99ed82630f36c81428b65063047e03796dd27154cf9ef577",
 "subfolders": {
 ".": {
-"files": 1,
-"bytes": 45548226
+"files": 3,
+"bytes": 45591763
 }
 },
 "hourly_coverage": {},
@@ -20,6 +20,16 @@
 "path": "all_countries_vw_cap.zip",
 "bytes": 45548226,
 "sha256": "c0c68ebfc6122a3b1f6e937fa2e55a55dd869b822e70399a1ae689c054f90d8e"
+},
+{
+"path": "cluster_labels.csv",
+"bytes": 3207,
+"sha256": "22c7fdd214218d1210ab9922efed59bf607538098cc06b6f2c5f326d2e6cf64b"
+},
+{
+"path": "factor_details.xlsx",
+"bytes": 40330,
+"sha256": "4c579e4dcb93eed0897941d8f5f84e9cc784a2d3fc696be68a29a24e68206141"
 }
 ]
 }

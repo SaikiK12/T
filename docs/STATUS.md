@@ -17,6 +17,11 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **23-12-2026 (midi), une première règle gagne sur des données jamais ouvertes.** Relu par trois critiques.
+  - **Croire une stratégie à la force de sa preuve d'origine (R580, [résultat](../experiments/world_rules_v1/FINDINGS.md)) :** hors des États-Unis, 2013-2025, les stratégies d'actions publiées dont l'étude était la plus nette gagnent plus ensuite : +0,15 de Sharpe par an (erreur 0,03) ; une confirmation sur d'autres marchés : +0,13 (0,04).
+    Le partage optimisé de l'argent perd 0,10 : risque égal. Avant frais, actions seulement ; pour nos stratégies crypto, c'est supposé.
+  - **Parts de fonds immobilier vendues sous leur valeur (SCPI1, [fiche I](STRATEGY_BOOK.md)) :** un cas daté, Novapierre Résidentiel, 38 % sous sa valeur, 3 850 € au moins. Piste sur papier, trois prévisions écrites (F638 à F640).
+  - **Fonds européens « à style » (FUND1) :** le momentum fait +2,1 points par an de mieux que le fonds européen simple depuis 2017 (erreur 2,2) : pas prouvé, pas mieux que le fonds monde, et absent des PEA.
 - **23-12-2026 (nuit), la meilleure règle pour chaque décision, et d'autres payeurs que le carry.** Demande du propriétaire du 22-12, 23:09. Chaque chiffre relu par un critique, qui a trouvé dix-huit erreurs ; toutes corrigées.
   - **Règles ([page](methods/decision_rules.md), R576 et R577) :** 44 règles publiées, choisies sur les années d'avant, lues une fois sur les suivantes. Aucune règle qui bouge n'a battu « ne rien changer » de façon prouvée. Deux restent ouvertes : partager l'argent (+0,12 de Sharpe, erreur 0,20) et choisir quel backtest croire (+0,08, erreur 0,05).
     Ce qui est mesuré : une stratégie publiée garde 39 % de son gain.

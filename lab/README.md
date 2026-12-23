@@ -74,6 +74,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`hawkes`](hawkes.py): Self-exciting (Hawkes) point processes: likelihood, fit, simulation and a count estimator of the branching ratio n, plus a logit with day-clustered errors, for lane x_cascade_v1 (R870, ...
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
 - [`identity_guard`](identity_guard.py): Symbol identity over time: ticker reuse, renames, redenominations and contract-multiplier changes.
+- [`indexgap`](indexgap.py): INDEXGAP (R894-R896, experiments/x_indexgap_v1): split Kraken's perp premium over its own real-time index into a perp term and an index term against a global reference price G.
 - [`inference`](inference.py): Honest statistics for a program that tries thousands of strategies.
 - [`input_contracts`](input_contracts.py): Check consistency of caller-declared equation-input metadata, without values.
 - [`inverse_cash`](inverse_cash.py): Exact simulated inverse-futures COIN cash, separate from linear futures.
