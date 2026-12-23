@@ -62,8 +62,8 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                809  reading guides, rules, method dossiers, reviews and provenance
-  archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+docs/                                810  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        123  one provenance record per data folder

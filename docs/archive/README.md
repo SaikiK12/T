@@ -16,7 +16,7 @@
   paths rewritten (paths only). Basenames are unchanged except the two loop pages and the five old reports,
   renamed without spaces.
 
-## What is here (129 pages)
+## What is here (130 pages)
 
 | Page | Title |
 |---|---|
@@ -142,6 +142,7 @@
 | [SIZING_EVIDENCE.md](SIZING_EVIDENCE.md) | Confidence-scaled sizing: what the evidence supports (2026-10-19) |
 | [SOURCES.md](SOURCES.md) | Sources: who makes money, where it shows, and what the research says |
 | [stake_dhl_20261123.md](stake_dhl_20261123.md) | Leverage and margin for a Deribit + Hyperliquid design-gap stake, 2026-11-23 |
+| [status_entries_202612.md](status_entries_202612.md) | Status entries of 2026-11-17 to 2026-12-18, moved out of the state page |
 | [STEPBACK_ROOM_20261116.md](STEPBACK_ROOM_20261116.md) | The seven reports behind the step back of 2026-11-16 |
 | [TARGET_INTEGRITY_FIX.md](TARGET_INTEGRITY_FIX.md) | Opt-in gap-aware labels and protected holdout prices |
 | [TRADER_TALKS.md](TRADER_TALKS.md) | What proven traders let slip about how they make money (2026-10-21) |
