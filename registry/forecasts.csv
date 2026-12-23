@@ -543,3 +543,7 @@ F900,forecast,R920-T1,2026-12-23,"R920 x_krakenhist_v1 T1 (M1301): CARRY_KHL out
 F901,forecast,R920-T1h,2026-12-23,R920 x_krakenhist_v1 T1 halves: 2x mean daily net > 0 in both the 2024 and the 2025 half,0.35,experiments/x_krakenhist_v1/PREREG.md,,"written at the freeze after the power step, before any carry P&L or out-of-time statistic"
 F902,forecast,R920-T2,2026-12-23,"R920 x_krakenhist_v1 T2 (M1302): |D| (Kraken minus HL, admitted coins) 120 days after 2025-05-20 minus 120 days before > 0 with one-sided placebo p <= 0.10",0.2,experiments/x_krakenhist_v1/PREREG.md,,"written at the freeze after the power step, before any carry P&L or out-of-time statistic"
 F903,forecast,R920-T3,2026-12-23,R920 x_krakenhist_v1 T3: log-linear slope of the monthly 2x net 2024-01..2026-09 < 0 with t <= -2 (finite half-life),0.35,experiments/x_krakenhist_v1/PREREG.md,,"written at the freeze after the power step, before any carry P&L or out-of-time statistic"
+F900r,resolve,R920-T1,2026-12-23,,,experiments/x_krakenhist_v1/FINDINGS.md,1,"KRAKENHIST resolve of F900: T1 PASS, 2x +0.62 bp/day (NW t 4.18)"
+F901r,resolve,R920-T1h,2026-12-23,,,experiments/x_krakenhist_v1/FINDINGS.md,1,"KRAKENHIST resolve of F901: 2024 +0.43, 2025 +0.80 at 2x"
+F902r,resolve,R920-T2,2026-12-23,,,experiments/x_krakenhist_v1/FINDINGS.md,0,"KRAKENHIST resolve of F902: |D| contrast -0.30 bp/day, placebo p 0.42"
+F903r,resolve,R920-T3,2026-12-23,,,experiments/x_krakenhist_v1/FINDINGS.md,0,"KRAKENHIST resolve of F903: slope -0.016/month, t -0.64"

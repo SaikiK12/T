@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                835  reading guides, rules, method dossiers, reviews and provenance
+docs/                                837  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        131  one provenance record per data folder
-  reviews/                           533  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        132  one provenance record per data folder
+  reviews/                           534  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4797  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 157  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4808  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 158  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             799  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             802  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               606  unittest suite, one module per script or lab module
+tests/                               607  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -492,6 +492,7 @@ Read by task, not the whole list.
   - [Edge table, round 2: the day's seven verdicts folded in (protocol 67% -> 50%, time 100% -> 50%, named-payer rows 29 of 100 vs 10 of 81), overrides for misclassified cells, a PARTIAL-as-half sensitivity, abduction on seven new anomalies, 16 candidates with power >= 0.8 and the top 6 registered UNTESTED (M1260-M1265) (2026-12-23)](docs/reviews/edge_table_round2_20261223.md)
   - [The weekly discovery machine: machinery changes, redeemable-asset discounts and dYdX wind-downs (RADAR2; scripts/radar.py machinery, 43 sources and 7 lists diffed weekly, new instances flagged in the edge table; stETH 0.33 bp per day of waiting vs a 2.15 threshold, ezETH/rsETH Balancer V2 pools empty)](docs/reviews/radar_machinery_20261223.md)
   - [Hedge-venue map out of time: R868, HL's staked-coin funding discount is a large-cap composition effect seen on every CEX (raw -0.95 bp/day on HL vs -2.42 Binance; venue-relative HL +0.81, t +3.65), and the fixed long-HL / short-CEX book on staked coins loses (-1.48 bp/day vs R275 at 2x, t -4.23; HARM0) (2026-12-23, French summary)](docs/reviews/hedge_venue_map_20261223.md)
+  - [Kraken funding history 2024-2025 rebuilt from charts v1 candles: R920, CARRY_KHL's liquid half paid out of time (+0.62 bp/day at 2x, NW t 4.18) but below cash, no EEA-launch effect (|D| 4.10 -> 3.80, placebo p 0.42), no decay (half-life 43 months), Kraken formula n 24 -> 8 on 2026-06-02 (2026-12-23, French summary)](docs/reviews/kraken_history_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
