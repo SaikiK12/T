@@ -404,7 +404,8 @@ class LegacyAndV2Runs(unittest.TestCase):
             allocate.main(["run", "--S", "300", "--out-dir", d])
             js = json.loads((Path(d) / "allocation.json").read_text())
             md = next(Path(d).glob("*.md")).read_text().splitlines()
-        self.assertEqual(js["schema"], "allocator/2")
+        self.assertEqual(js["schema"], "allocator/3")
+        self.assertEqual(js["hooks"]["tail"], "netted")
         self.assertEqual({(r["stake_eur"], r["case"]) for r in js["owner_table"]},
                          {(s, c) for s in (2000.0, 10000.0, 25000.0, 50000.0) for c in "ab"})
         for r in js["owner_table"]:
@@ -448,6 +449,129 @@ class Barbell(unittest.TestCase):
         self.assertAlmostEqual(st["p_beat_ladder"], 0.75, places=12)
         self.assertAlmostEqual(st["one_in_20_loss_eur"], 23.0, places=9)  # sorted -28 x 3, 32: -28 + 0.85 x 60
         self.assertAlmostEqual(st["one_in_100_loss_eur"], 30.2, places=9)  # -28 + 0.97 x 60
+
+
+class NettedTailV3(unittest.TestCase):
+    """M1103 netted account tail and the v3 venue inputs (ALLOCATOR3, docs/reviews/allocator_v3_20261223.md)."""
+
+    def test_mixed_liq_moves_by_hand(self):
+        # L 2: N = 1 a side. Centre split (lab.rebalance): x = (0.95 (1 - 1/6) + (7/6) 0.05) / (0.95 + 7/6)
+        # = 0.85 / 2.116667 = 0.401575 = e_k; d_k = (0.401575 - 0.05) / 1.05 = 0.334833 (short-side formula, mixed);
+        # e_h = 0.598425, d_h = (0.598425 - 1/6) / (7/6) = 0.370079. SIZING printed 33.5% / 37.0% at 2x.
+        dk, dh = al.mixed_liq_moves(2.0, 0.05, 1 / 6)
+        e_k = 0.85 / (0.95 + 7 / 6)
+        self.assertAlmostEqual(dk, (e_k - 0.05) / 1.05, places=12)
+        self.assertAlmostEqual(dh, (1 - e_k - 1 / 6) / (7 / 6), places=12)
+        self.assertAlmostEqual(dk, 0.334833, places=6)
+        self.assertAlmostEqual(dh, 0.370079, places=6)
+        # 3x: N = 1.5, x = (0.95 (2/3 - 1/6) + (7/6) 0.05) / (0.95 + 7/6) = 0.533333 / 2.116667 = 0.251969 of N
+        dk3, _ = al.mixed_liq_moves(3.0, 0.05, 1 / 6)
+        self.assertAlmostEqual(dk3, (1.5 * 0.5333333333333333 / 2.1166666666666667 / 1.5 - 0.05) / 1.05, places=9)
+        self.assertLess(dk3, dk)
+
+    def test_annual_max_inversion_by_hand(self):
+        x, f = [0.1, 0.2, 0.4], [1e-2, 1e-3, 1e-4]
+        rng = np.random.default_rng(0)
+        # u = exp(-365 f(0.2)) with g = 1: P(M >= 0.2) = 1 - u exactly, so the draw is 0.2
+        u = np.array([math.exp(-365 * 1e-3), math.exp(-365 * 1e-2), 1.0 - 1e-15, 1e-300])
+        m = al.annual_max_from_freq(x, f, rng, 4, 365, None, u)
+        self.assertAlmostEqual(m[0], 0.2, places=12)
+        self.assertAlmostEqual(m[1], 0.1, places=12)
+        self.assertAlmostEqual(m[2], 0.4, places=12)     # target below the smallest frequency: last grid point
+        self.assertAlmostEqual(m[3], 0.1, places=12)     # target above the largest: first grid point
+        # between points: log-log interpolation; f(M) = sqrt(1e-3 x 1e-4) gives M = sqrt(0.2 x 0.4)
+        t = math.sqrt(1e-3 * 1e-4)
+        m2 = al.annual_max_from_freq(x, f, rng, 1, 365, np.array([2.0]), np.array([math.exp(-365 * 2.0 * t)]))
+        self.assertAlmostEqual(m2[0], math.sqrt(0.08), places=12)
+
+    def test_crash_floor_by_hand(self):
+        k, h = al.netted_crash_floor([0.7, -0.3, 0.0], 0.438, 0.209)
+        np.testing.assert_allclose(k, [0.7 * 0.438, 0.3 * 0.209, 0.0], atol=1e-15)
+        np.testing.assert_allclose(h, [0.7 * 0.209, 0.3 * 0.438, 0.0], atol=1e-15)
+
+    def test_book_returns_netted_by_hand(self):
+        b = al.Book("C", 0.0, 0.0, levered=True, mm=(0.05, 1 / 6), venue_share=(0.5, 0.5), liq_extra=0.00175,
+                    netted=True)
+        base = {"z": {"C": np.zeros(2)}, "noise": {"C": np.zeros(2)}, "crash_n": np.zeros(2), "shock": {},
+                "horizon": 365, "acct_kraken": np.array([0.40, 0.10]), "acct_hl": np.array([0.0, 0.38]),
+                "move_down": np.array([0.9, 0.9]), "move_up": np.array([0.9, 0.9])}
+        r = al.book_returns(b, base, 2.0)
+        dk, dh = al.mixed_liq_moves(2.0, 0.05, 1 / 6)
+        # scenario 0: Kraken liquidated, 0.5 x 2 x (0.05 (1 + d_k) + 0.00175); scenario 1: HL at 0.38 >= 0.370
+        self.assertAlmostEqual(r[0], -(0.05 * (1 + dk) + 0.00175), places=12)
+        self.assertAlmostEqual(r[1], -((1 / 6) * (1 + dh) + 0.00175), places=12)
+        self.assertAlmostEqual(r[0], -0.0684917, places=6)
+        base["acct_hl"] = np.array([0.0, 0.36])                       # below d_h: nothing at 2x
+        self.assertEqual(al.book_returns(b, base, 2.0)[1], 0.0)
+        del base["acct_kraken"]
+        with self.assertRaises(ValueError):
+            al.book_returns(b, base, 2.0)
+
+    def test_scenario_base_unchanged_without_accounts(self):
+        books = [al.Book("A", 1.0, 0.1, noise=np.arange(50.0), levered=True)]
+        sh = [al.Shock("s", 2, 50.0, [0.5], {"A": 0.5})]
+        crash = {"events": 1, "exposure_years": 3.0}
+        bk = {"events": 1, "days": 1000, "alpha": 3.0, "down": 0.2, "up": 0.2}
+        acc = {"x": [0.05, 0.5], "f_kraken": [1e-2, 1e-6], "f_hl": [1e-2, 1e-6], "net_share": [0.1, -0.2]}
+        b0 = al.scenario_base(books, sh, crash, bk, S=300, seed=1, fx_sd_annual=0.08)
+        b1 = al.scenario_base(books, sh, crash, {**bk, "accounts": acc}, S=300, seed=1, fx_sd_annual=0.08)
+        for k in ("crash_n", "move_down", "move_up", "fx"):
+            np.testing.assert_array_equal(b0[k], b1[k])
+        np.testing.assert_array_equal(b0["noise"]["A"], b1["noise"]["A"])
+        self.assertNotIn("acct_kraken", b0)
+        self.assertTrue((b1["acct_kraken"] >= 0.05 - 1e-12).all())
+
+    def test_netted_accounts_match_sizing(self):
+        import json
+        na = allocate.netted_accounts()
+        s = json.loads((ROOT / "experiments/x_sizing_v1/results/summary.json").read_text())["tails"]["mixed"]
+        self.assertEqual(na["days"], 297)
+        self.assertLess(na["window"][1], "2026-10-01")
+        for k in ("kraken", "hl"):
+            self.assertAlmostEqual(na["x99"][k], s["x99"][k], places=7)
+            for L in ("1.5", "2.0", "3.0"):   # the CSV's 8 digits move the GARCH fit a little: within a factor 1.4
+                self.assertLess(abs(math.log(na["p_liq_per_year"][L][k] / s["p_liq_per_year"][L][k])), math.log(1.4))
+
+    def test_tail_switch_and_venue_inputs(self):
+        import json
+        pop = allocate.load_population()
+        post = allocate.posteriors(pop)
+        rates = json.loads(allocate.RATES.read_text())
+        checks = allocate.load_checks(None)
+        args = type("A", (), {})()
+        o = allocate.v2_options(args)
+        self.assertEqual((o["tail"], o["venue"]), ("netted", "review"))
+        books, shocks, _, basket, *_ = allocate.build_v2(pop, post, checks, rates, 10000.0, o)
+        self.assertTrue(books[0].netted and "accounts" in basket)
+        kr = next(x for x in shocks if x.name == "kraken_failure")
+        self.assertEqual(kr.events, 0)
+        books2, shocks2, _, basket2, *_ = allocate.build_v2(pop, post, checks, rates, 10000.0,
+                                                             {**o, "tail": "evt", "venue": "v2"})
+        self.assertFalse(books2[0].netted or "accounts" in basket2)
+        kr2 = next(x for x in shocks2 if x.name == "kraken_failure")
+        self.assertEqual((kr2.events, kr2.exposure_years, kr2.severities), (4, 4 / 0.015, [0.25]))
+        # Garwood 90% for 0 events: upper chi2(0.95, 2) / 2 = -ln(0.05) = 2.995732 per exposure
+        vi = allocate.venue_inputs("review")
+        (ev, yrs), _, (lo, hi) = vi["kraken"]
+        self.assertEqual((ev, lo), (0, 0.0))
+        self.assertAlmostEqual(hi * yrs, -math.log(0.05), places=6)
+        # 4 events: chi2(0.05, 8) / 2 = 1.366318, chi2(0.95, 10) / 2 = 9.153519
+        (ev4, y4), _, (lo4, hi4) = vi["hyperliquid"]
+        self.assertEqual(ev4, 4)
+        self.assertAlmostEqual(lo4 * y4, 1.366318, places=5)
+        self.assertAlmostEqual(hi4 * y4, 9.153519, places=5)
+
+    def test_lep_is_the_first_rung(self):
+        import json
+        from lab import eur_base as eb
+        rates = json.loads(allocate.RATES.read_text())
+        lad = allocate.ladder_spec(rates, lep=True)
+        self.assertEqual(lad[0][0], "lep")
+        # 10,000 EUR all in the LEP at 2.5% tax-free; 12,000: 10,000 at 2.5% + 2,000 in the Livret A
+        self.assertAlmostEqual(eb.cash_ladder(10000.0, lad)[0], 0.025, places=12)
+        la = rates["eur_cash"]["livret_a_pct"] / 100
+        self.assertAlmostEqual(eb.cash_ladder(12000.0, lad)[0], (250.0 + 2000.0 * la) / 12000.0, places=12)
+        self.assertEqual([x[0] for x in allocate.ladder_spec(rates)], ["livret_a", "ldds", "mmf"])
 
 
 if __name__ == "__main__":

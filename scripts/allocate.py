@@ -22,6 +22,7 @@ import csv
 import datetime as dt
 import hashlib
 import html
+import importlib.util
 import json
 import math
 import re
@@ -491,13 +492,21 @@ LEP, LEP_CAP = 0.025, 10_000.0                  # scripts/eur_base.py:53 (F2367;
 MMF_TER = 0.0010                                # scripts/eur_base.py:54 (an assumption there)
 KRAKEN_USDC_SHARE = 0.30   # scripts/eur_base.py:56: the USDC buffer's share of the Kraken account (the rest EUR margin)
 DECAY_DAYS = 3.9 * 365.25 / 12   # population.csv half_life_months of CARRY_KHL (a sensitivity, never the default)
+# ---- v3 (ALLOCATOR3, docs/reviews/allocator_v3_20261223.md) ----
+SIZING_RUNNER = ROOT / "scripts" / "run_x_sizing.py"                       # SIZING's code (cond_tail, liq_dist)
+SIZING_ACCOUNTS = ROOT / "experiments" / "x_sizing_v1" / "results" / "accounts_daily.csv"   # its mixed accounts
+VENUE_REVIEW = ROOT / "docs" / "reviews" / "venue_hazard_20261223" / "summary.json"      # scripts/venue_hazard_classes.py
+NETTED_GRID = tuple(float(x) for x in np.exp(np.linspace(math.log(0.005), math.log(1.0), 160)))
+VENUE_SHOCK_KEY = {"kraken_failure": "kraken", "hyperliquid_failure": "hyperliquid", "lighter_failure": "dex_other",
+                   "orderly_failure": "dex_other", "extended_failure": "dex_other"}
+_NETTED = {}
 
 
 def v2_options(args):
     """The hooks as explicit options; the defaults switch every hook on. --legacy bypasses all of them."""
-    o = {"tail": getattr(args, "tail", "evt"), "capacity": not getattr(args, "no_capacity", False),
+    o = {"tail": getattr(args, "tail", "netted"), "capacity": not getattr(args, "no_capacity", False),
          "eur": not getattr(args, "usd_base", False), "radar": not getattr(args, "no_radar", False),
-         "lep": bool(getattr(args, "lep", False)), "decay": None}
+         "lep": bool(getattr(args, "lep", False)), "decay": None, "venue": getattr(args, "venue_inputs", "review")}
     pop = load_population()
     blk = getattr(args, "block", None)
     o["block"] = int(blk) if blk else int(math.ceil(fnum(pop["CARRY_KHL"]["episode_life_days"])))
@@ -553,16 +562,85 @@ def ladder_spec(rates, lep=False):
     """The French cash ladder after tax (lab.eur_base.cash_ladder order): Livret A and LDDS tax-free to their caps,
     LEP if eligible, then a euro money-market fund at ESTR minus fees after the 31.4% PFU."""
     la = rates["eur_cash"]["livret_a_pct"] / 100
-    lad = [("livret_a", la, 0.0, LIVRET_A_CAP), ("ldds", la, 0.0, LDDS_CAP)]
-    if lep:
-        lad.append(("lep", LEP, 0.0, LEP_CAP))
+    lad = [("lep", LEP, 0.0, LEP_CAP)] if lep else []      # the first rung when eligible (highest after-tax rate)
+    lad += [("livret_a", la, 0.0, LIVRET_A_CAP), ("ldds", la, 0.0, LDDS_CAP)]
     return lad + [("mmf", rates["eur_cash"]["estr_pct"] / 100 - MMF_TER, FLAT_TAX, None)]
+
+
+def _sizing_runner():
+    spec = importlib.util.spec_from_file_location("run_x_sizing", SIZING_RUNNER)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def netted_accounts(path=None):
+    """M1103 netted account tail (SIZING, experiments/x_sizing_v1 Step 0): the mixed Kraken and Hyperliquid accounts'
+    daily (R, X) per unit of gross notional from SIZING's committed accounts_daily.csv, streamed and stopped at the
+    first row on or after 2026-10-01 (nothing later is parsed), each fitted by SIZING's own conditional EVT
+    (scripts/run_x_sizing.py cond_tail: AR(1)-GARCH(1,1), GPD on standardized excursions) and tabulated on
+    NETTED_GRID as a daily exceedance frequency. net_share: the Kraken account's daily net long share of gross
+    (2 longs - open) / 20 slots, for the crash floor. Cached per path."""
+    p = Path(path or SIZING_ACCOUNTS)
+    if str(p) in _NETTED:
+        return _NETTED[str(p)]
+    cols = ("R_kraken", "X_kraken", "R_hl", "X_hl", "kraken_longs", "open")
+    rows, dates = [], []
+    with open(p, newline="") as fh:
+        rd = csv.reader(fh)
+        h = next(rd)
+        ix = [h.index(c) for c in cols]
+        for row in rd:
+            if row[h.index("date")] >= "2026-10-01":
+                break                                   # sorted by date: no reserved row is parsed
+            dates.append(row[h.index("date")])
+            rows.append([float(row[i]) for i in ix])
+    a = np.array(rows, float)
+    rx = _sizing_runner()
+    p_k, fit_k = rx.cond_tail(a[:, 0], a[:, 1])
+    p_h, fit_h = rx.cond_tail(a[:, 2], a[:, 3])
+    out = {"events": 1, "x": list(NETTED_GRID), "f_kraken": [p_k(x) for x in NETTED_GRID],
+           "f_hl": [p_h(x) for x in NETTED_GRID], "net_share": list((2 * a[:, 4] - a[:, 5]) / rx.SLOTS),
+           "source": str(p.relative_to(ROOT)) if ROOT in p.parents else str(p), "window": [dates[0], dates[-1]],
+           "days": len(dates), "x99": {"kraken": float(np.quantile(a[:, 1], 0.99)), "hl": float(np.quantile(a[:, 3], 0.99))},
+           "fit": {"kraken": {k: v for k, v in fit_k.items() if k != "garch"}, "hl": {k: v for k, v in fit_h.items()
+                                                                                      if k != "garch"}},
+           "p_liq_per_year": {str(L): {"kraken": 365 * p_k(d[0]), "hl": 365 * p_h(d[1])}
+                              for L in (1.0, 1.5, 2.0, 3.0) for d in [al.mixed_liq_moves(L, 0.05,
+                                                                                         liquidation.hl_maintenance_rate(3))]}}
+    _NETTED[str(p)] = out
+    return out
+
+
+def venue_inputs(mode="review"):
+    """Venue-failure shocks {key: ((events, venue_years), severities, (garwood90 lo, hi))} for the keys of
+    VENUE_SHOCK_KEY. 'v2': the values of allocator v1/v2 (CEX_VENUE, DEX_VENUE, ...); 'review': the class inputs of
+    docs/reviews/venue_hazard_20261223.md (summary.json allocator_inputs)."""
+    if mode == "v2":
+        dex = (DEX_VENUE, DEX_SEV, HAZ_LOHI["dex"])
+        return {"kraken": (CEX_VENUE, CEX_SEV, HAZ_LOHI["cex"]), "hyperliquid": dex, "dex_other": dex}
+    js = json.loads(VENUE_REVIEW.read_text())["allocator_inputs"]
+    return {k: ((v["events"], v["venue_years"]), v["severities"], tuple(v["garwood90"])) for k, v in js.items()}
 
 
 def build_v2(pop, post, checks, rates, stake_eur, o, hazard="central"):
     books, shocks, crash, basket, hl_yield, w_hl10k = build(pop, post, checks, rates, stake_eur, hazard)
-    if o["tail"] in ("evt", "evt1"):
-        basket = {**basket, **tail_hook(o["tail"])}
+    if o["tail"] in ("evt", "evt1", "netted"):
+        basket = {**basket, **tail_hook("evt" if o["tail"] == "netted" else o["tail"])}
+    if o["tail"] == "netted":     # CARRY_KHL from its netted accounts; the basket stays for ORDERLY_CLAMP
+        basket["accounts"] = netted_accounts()
+        books[0].netted = True
+    if o.get("venue", "v2") != "v2":
+        vi = venue_inputs(o["venue"])
+        new = []
+        for sh in shocks:
+            key = VENUE_SHOCK_KEY.get(sh.name)
+            if key:
+                (ev, yrs), sev, lohi = vi[key]
+                rate = None if hazard == "central" else lohi[0 if hazard == "low" else 1]
+                sh = al.Shock(sh.name, ev, yrs, list(sev), dict(sh.hits), rate)
+            new.append(sh)
+        shocks = new
     books[0].noise_block = o["block"]
     if o["eur"] and checks["kraken_auto_earn_accrues_while_posted"]:
         # EUR margin on Kraken: the USDC Auto Earn accrues on the USDC buffer only
@@ -646,6 +724,8 @@ def summarize_v2(best, stake_eur):
                        "ladder_eur_yr": float(alone * stake_eur), "over_ladder_eur_yr": float((rp.mean() - alone) * stake_eur),
                        "one_in_20_loss_pct": 100 * float(np.quantile(loss, 0.95)),
                        "one_in_20_loss_eur": float(np.quantile(loss, 0.95) * stake_eur),
+                       "one_in_100_loss_pct": 100 * float(np.quantile(loss, 0.99)),
+                       "one_in_100_loss_eur": float(np.quantile(loss, 0.99) * stake_eur),
                        "cvar95_pct": 100 * al._cvar(loss), "p_beat_ladder": float((rp > alone).mean()),
                        "p_loss20": float((loss >= 0.20).mean()), "carry_capital_eur": float(best["capital_eur"]),
                        "carry_m_at_1x_bp_day": float(best["carry_m_at_1x"]), "passes": best["passes"]}
@@ -740,20 +820,33 @@ def run_v2(args):
     for label, change in (("tail: current (legacy Pareto)", {"tail": "current"}), ("no capacity drag", {"capacity": False}),
                           ("no transfer costs", {"transfers": None}), ("bootstrap block 10 d (legacy)", {"block": 10}),
                           ("USD base before tax, T-bill cash", {"eur": False}),
-                          ("CARRY_KHL mean decays, half-life 3.9 months", {"decay": DECAY_DAYS})):
-        sens[label] = summ(run_alloc_v2(pop, post, checks, rates, ref, False, S, {**o, **change}))
+                          ("CARRY_KHL mean decays, half-life 3.9 months", {"decay": DECAY_DAYS}),
+                          ("tail: evt (v2 per-side one-direction basket)", {"tail": "evt"}),
+                          ("venue inputs: v2 (CEX 4 / 266.7 venue-years, sev 0.25; DEX 4 / 86.8)", {"venue": "v2"}),
+                          ("hazard low (venue Garwood 90% lower bounds)", {"_hazard": "low"}),
+                          ("hazard high (venue Garwood 90% upper bounds)", {"_hazard": "high"})):
+        if change.get("tail") == o["tail"] or change.get("venue") == o["venue"]:
+            continue                                     # the default already
+        hz = change.pop("_hazard", "central")
+        sens[label] = summ(run_alloc_v2(pop, post, checks, rates, ref, False, S, {**o, **change}, hazard=hz))
     stop = None
     if args.ledger:
         led = pd.read_csv(outside_repo(args.ledger))
         stop = al.stop_rule(led["pnl"].to_numpy(float), float(args.ledger_stake or STAKES[0]),
                             hurdle_bp=rates["eur_cash"]["livret_a_pct"] / 100 / al.DAYS / al.BP)
-    hooks = {"tail": o["tail"], "tail_basket": tail_hook(o["tail"]) if o["tail"] != "current" else None,
+    net = netted_accounts() if o["tail"] == "netted" else None
+    hooks = {"tail": o["tail"], "tail_basket": tail_hook("evt" if o["tail"] == "netted" else o["tail"])
+             if o["tail"] != "current" else None,
+             "netted_accounts": {k: v for k, v in net.items() if k not in ("x", "f_kraken", "f_hl", "net_share")}
+             if net else None,
+             "venue_inputs": {"mode": o["venue"], **{k: {"events": v[0][0], "venue_years": v[0][1], "severities": v[1],
+                                                         "garwood90": v[2]} for k, v in venue_inputs(o["venue"]).items()}},
              "capacity": capacity_table() if o["capacity"] else None, "r510_netted_bp_day": R510_NETTED,
              "transfers": o["transfers"], "eur_after_tax": o["eur"], "pfu": FLAT_TAX, "usd_share": o["usd_share"],
              "ladder": ladder_spec(rates, o["lep"]), "bootstrap_block_days": o["block"], "radar": o["radar"],
              "radar_caps": o["radar_caps"]}
     today = dt.date.today().isoformat()
-    js = {"schema": "allocator/2", "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    js = {"schema": "allocator/3", "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
           "seed": SEED, "S": S, "hooks": hooks, "owner_checks": checks, "r510_go_real": r510_gate(),
           "posterior": table, "owner_table": owner, "calendar_stake_eur": ref, "calendar": cal,
           "sensitivity_10k_paper": sens, "stop_rule": stop}
@@ -776,7 +869,8 @@ def report_v2(js, today):
     rows = {(r["stake_eur"], r["case"]): r for r in js["owner_table"]}
     a10, b10 = rows[(10000.0, "a")]["1.0"], rows[(10000.0, "b")]["1.0"]
     h = js["hooks"]
-    L = [f"# Allocateur bayésien v2, sortie du {today} (information, pas des ordres)", "",
+    L = [f"# Allocateur bayésien {'v3' if js['schema'] == 'allocator/3' else 'v2'}, sortie du {today} "
+         "(information, pas des ordres)", "",
          "## Résumé pour le propriétaire",
          f"- **Argent réel aujourd'hui : 100 % cash** (Livret A puis LDDS). Contrôles propriétaire faits : "
          f"{sum(js['owner_checks'].values())}/{len(js['owner_checks'])}.",
@@ -800,13 +894,15 @@ def report_v2(js, today):
           + "."),
          "", "## Owner table (EUR after the 31.4%% PFU; paper; S %d, seed %d)" % (js["S"], js["seed"]),
          "(a) today's owner checks, ungated paper; (b) all owner checks pass, gated (only go_real passes may hold).",
-         "| Stake | Case | Weights | €/yr after tax | Ladder alone | Over ladder | 1-in-20 loss | P(beat ladder) | Half Kelly over ladder |",
-         "|---|---|---|---|---|---|---|---|---|"]
+         "| Stake | Case | Weights | €/yr after tax | Ladder alone | Over ladder | 1-in-20 loss | 1-in-100 loss | P(beat ladder) | Half Kelly over ladder |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
     for (stake, case), r in sorted(rows.items()):
         f1, f2 = r["1.0"], r["0.5"]
         L.append(f"| {stake / 1000:g}k | {case} | {fmt_w2(f1['weights'], f1['leverage'])} | {f1['eur_yr']:.0f} | "
                  f"{f1['ladder_eur_yr']:.0f} | {f1['over_ladder_eur_yr']:+.0f} | {f1['one_in_20_loss_pct']:.1f}% "
-                 f"({f1['one_in_20_loss_eur']:.0f} €) | {100 * f1['p_beat_ladder']:.0f}% | {f2['over_ladder_eur_yr']:+.0f} |")
+                 f"({f1['one_in_20_loss_eur']:.0f} €) | {f1.get('one_in_100_loss_pct', float('nan')):.1f}% "
+                 f"({f1.get('one_in_100_loss_eur', float('nan')):.0f} €) | {100 * f1['p_beat_ladder']:.0f}% | "
+                 f"{f2['over_ladder_eur_yr']:+.0f} |")
     L += ["", "## Decision calendar (paper allocation on 10k after each outcome, case a)",
           "| Date | Read | Outcome | P | Posterior m ± s | Allocation after | Over ladder €/yr |", "|---|---|---|---|---|---|---|",
           "| 2027-01-08 | R754 first event (macro monitor) | any | 1 | - | no change: R754 has no row here | - |"]
@@ -820,6 +916,19 @@ def report_v2(js, today):
         L.append(f"| {k} | {fmt_w2(s['weights'], s['leverage'])} | {s['over_ladder_eur_yr']:+.0f} | "
                  f"{s['one_in_20_loss_pct']:.1f}% | {100 * s['p_beat_ladder']:.0f}% |")
     tb = h["tail_basket"] or {}
+    na = h.get("netted_accounts")
+    if na:
+        pl = na["p_liq_per_year"]
+        L += ["", "CARRY_KHL tail (M1103, netted accounts from %s, %s..%s, %d days): daily adverse excursion p99 "
+              "Kraken %.1f%% / Hyperliquid %.1f%%; model liquidations a year at 1 / 1.5 / 2 / 3x: Kraken %s, "
+              "Hyperliquid %s; crash years apply the %.1f%% wick to a sampled day's net exposure. Venue inputs: %s "
+              "(Kraken %g events / %.1f venue-years, Hyperliquid %g / %.1f)." % (
+                  na["source"], na["window"][0], na["window"][1], na["days"], 100 * na["x99"]["kraken"],
+                  100 * na["x99"]["hl"], " / ".join(f"{pl[k]['kraken']:.3f}" for k in ("1.0", "1.5", "2.0", "3.0")),
+                  " / ".join(f"{pl[k]['hl']:.3f}" for k in ("1.0", "1.5", "2.0", "3.0")), 100 * CRASH_WICK,
+                  h["venue_inputs"]["mode"], h["venue_inputs"]["kraken"]["events"],
+                  h["venue_inputs"]["kraken"]["venue_years"], h["venue_inputs"]["hyperliquid"]["events"],
+                  h["venue_inputs"]["hyperliquid"]["venue_years"])]
     L += ["", "Hooks: TAILEVT tail '%s' (alpha down %.2f / up %.2f, x0 down %.3f / up %.3f), CAPACITY drag at the "
           "carry's own capital, transfer costs (%s), EURBASE EUR after tax with the French ladder (CARRY_KHL USD share "
           "%.2f, h = 0), EDGESURVIVAL bootstrap block %d d, ANNOUNCE radar caps %s. `run --legacy` reproduces the v1 "
@@ -953,9 +1062,13 @@ def main(argv=None):
     r.add_argument("--S", type=int, default=20_000)
     r.add_argument("--out-dir", help="output folder (default research/allocator)")
     r.add_argument("--legacy", action="store_true", help="the v1 allocator of 2026-12-22, no hook (USD, T-bill cash)")
-    r.add_argument("--tail", choices=("evt", "evt1", "current"), default="evt",
-                   help="basket tail: evt = conditional EVT per side (default), evt1 = TAILEVT's one-index hook, "
-                   "current = the v1 Pareto")
+    r.add_argument("--tail", choices=("netted", "evt", "evt1", "current"), default="netted",
+                   help="CARRY_KHL tail: netted = M1103's two mixed accounts, each with SIZING's conditional EVT and "
+                   "its own liquidation distance (default, v3); evt = the v2 per-side one-direction basket; evt1 = "
+                   "TAILEVT's one-index hook; current = the v1 Pareto")
+    r.add_argument("--venue-inputs", choices=("review", "v2"), default="review",
+                   help="venue-failure hazards: review = docs/reviews/venue_hazard_20261223.md classes (default, v3); "
+                   "v2 = the old CEX/DEX values")
     r.add_argument("--no-capacity", action="store_true", help="CAPACITY hook off (size-free carry mean)")
     r.add_argument("--transfer-costs", help="transfer-cost table (default research/allocator/transfer_costs.json "
                    "when present, else 2 USD a week)")

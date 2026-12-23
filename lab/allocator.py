@@ -177,6 +177,7 @@ class Book:
     crash_bp: float = 0.0                # loss on a crash day, bp of capital at 1x (scaled by L when levered)
     yield_bp: float = 0.0                # attached collateral yield, bp/day of capital, any leverage
     real_ok: bool = False                # gate passed AND owner checks done
+    netted: bool = False                 # M1103: liquidations from the netted accounts' own tails (base['acct_*'])
 
 
 def scenario_base(books, shocks, crash, basket, S=20_000, seed=20261222, horizon=DAYS, fx_sd_annual=None):
@@ -208,8 +209,57 @@ def scenario_base(books, shocks, crash, basket, S=20_000, seed=20261222, horizon
     base["move_up"] = np.where(hit, np.maximum(up, basket.get("crash_up", basket["up"])), up)
     base["fx"] = (np.exp(fx_sd_annual * rng.standard_normal(S) - 0.5 * fx_sd_annual ** 2) - 1.0
                   if fx_sd_annual else np.zeros(S))
+    acc = basket.get("accounts")
+    if acc:   # M1103 netted accounts: drawn after every other draw, so the rest of the scenarios is unchanged
+        k = acc.get("events", 1)
+        g = rng.gamma(k + 0.5, 1.0 / (k + 0.5), S)       # rate multiplier, mean 1 (the basket's Jeffreys device)
+        mk = annual_max_from_freq(acc["x"], acc["f_kraken"], rng, S, horizon, g)
+        mh = annual_max_from_freq(acc["x"], acc["f_hl"], rng, S, horizon, g)
+        s = np.asarray(acc["net_share"], float)[rng.integers(0, len(acc["net_share"]), S)]
+        floor_k, floor_h = netted_crash_floor(s, basket.get("crash_down", basket["down"]),
+                                              basket.get("crash_up", basket["up"]))
+        base["acct_kraken"] = np.where(hit, np.maximum(mk, floor_k), mk)
+        base["acct_hl"] = np.where(hit, np.maximum(mh, floor_h), mh)
     base["horizon"] = horizon
     return base
+
+
+def mixed_liq_moves(leverage, mm_k, mm_h):
+    """M1103 (SIZING, scripts/run_x_sizing.py liq_dist): liquidation distances (d_kraken, d_hl), as a fraction of each
+    account's gross notional, of a two-direction book at leverage L. Capital 1, gross notional N = L / 2 on each
+    account, equities at REBALANCE's centre split (lab.rebalance.centre_split); each account holds longs and shorts,
+    so its distance is the short-side formula (e / N - mm) / (1 + mm), the smaller of the two one-leg distances."""
+    from .rebalance import centre_split, distance
+    N = leverage / 2.0
+    e_k, e_h = centre_split(1.0, N, mm_k, mm_h)
+    return distance(e_k, N, mm_k, -1), distance(e_h, N, mm_h, -1)
+
+
+def annual_max_from_freq(x_grid, freq, rng, n, days=DAYS, g=None, u=None):
+    """Annual maximum M of a daily adverse excursion whose per-day exceedance frequency f(x) is tabulated on an
+    increasing grid (non-increasing f): P(M >= x) = 1 - exp(-days g f(x)), g a per-scenario rate multiplier (None: 1).
+    Inverts at u ~ U(0, 1): M solves f(M) = -ln(u) / (days g), log-log interpolation between grid points. Targets above
+    the largest frequency give the first grid point; targets below the smallest positive frequency give the last x
+    with a positive frequency (a bounded tail ends there)."""
+    x, f = np.asarray(x_grid, float), np.asarray(freq, float)
+    ok = f > 0
+    x, f = x[ok], np.minimum.accumulate(f[ok])
+    u = rng.random(n) if u is None else np.asarray(u, float)
+    g = np.ones(n) if g is None else np.asarray(g, float)
+    t = -np.log(np.clip(u, 1e-300, 1.0)) / (days * g)
+    lt = np.log(np.clip(t, f[-1], f[0]))
+    # np.interp needs increasing abscissae: log f decreases along the grid, so reverse both
+    return np.exp(np.interp(lt, np.log(f[::-1]), np.log(x[::-1])))
+
+
+def netted_crash_floor(net_share, wick_down, wick_up):
+    """Adverse move of each mixed account on a crash day (SIZING post hoc (a)): the Kraken account's net long share s
+    of its gross notional (the Hyperliquid account holds the other legs, net -s) times the market wick. A down wick
+    hurts the net long side, an up wick the net short side. Returns (kraken, hl) per scenario."""
+    s = np.asarray(net_share, float)
+    k = np.maximum(wick_down * np.maximum(s, 0.0), wick_up * np.maximum(-s, 0.0))
+    h = np.maximum(wick_down * np.maximum(-s, 0.0), wick_up * np.maximum(s, 0.0))
+    return k, h
 
 
 def book_returns(b, base, leverage=1.0, m=None, v=None):
@@ -221,7 +271,14 @@ def book_returns(b, base, leverage=1.0, m=None, v=None):
     mu = m + math.sqrt(max(v, 0.0)) * base["z"][b.id]
     r = L * (h * mu + base["noise"][b.id]) * BP + h * b.yield_bp * BP
     r = r - base["crash_n"] * b.crash_bp * L * BP
-    if b.levered:
+    if b.levered and b.netted:
+        # M1103: two mixed accounts, each liquidated by its own annual maximum adverse excursion (base['acct_*'])
+        if "acct_kraken" not in base:
+            raise ValueError(f"{b.id} is netted: the basket needs 'accounts' (lab.allocator.scenario_base)")
+        d_k, d_h = mixed_liq_moves(L, b.mm[0], b.mm[1])
+        r = r - (base["acct_kraken"] >= d_k) * b.venue_share[0] * L * (b.mm[0] * (1 + d_k) + b.liq_extra)
+        r = r - (base["acct_hl"] >= d_h) * b.venue_share[1] * L * (b.mm[1] * (1 + d_h) + b.liq_extra)
+    elif b.levered:
         # cross-margin venue accounts: long account liquidated by a down move, short account by an up move
         x_long = account_liq_move(L, b.mm[0], +1)
         x_short = account_liq_move(L, b.mm[1], -1)
