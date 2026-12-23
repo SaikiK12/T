@@ -26,7 +26,7 @@
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 29 | 1 | 3 | 12 | 4 | 9 |
-| [Flux d'ordres et positionnement des traders](#flow) | 28 | 1 | 0 | 15 | 9 | 3 |
+| [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 31 | 3 | 4 | 22 | 0 | 2 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 17 | 0 | 3 | 8 | 3 | 3 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **381** | **15** | **48** | **138** | **72** | **108** |
+| **Total** | **382** | **15** | **48** | **139** | **72** | **108** |
 
 <a id="carry"></a>
 
@@ -255,6 +255,7 @@ Suivre ou contrer les gros comptes et le flux acheteur ou vendeur. Un livre a pa
 | R458 | [`flow_hl_mc_v1`](../../experiments/flow_hl_mc_v1) | M126/M127 R448's flow books on Hyperliquid's main-dex crypto perps re-priced at measured costs: Hyperliquid t… | en cours |
 | R650 | [`b_liqflow_v1`](../../experiments/b_liqflow_v1) | M950 gate 0/1: fade a burst of forced-liquidation prints (Tardis free first-of-month files, Binance USDT-M, B… | en cours |
 | R652 | [`b_liqlag_v1`](../../experiments/b_liqlag_v1) | M952 gate 0/1: after R650's liquidation burst on venue A (imported detector; Tardis free first-of-month files… | nul |
+| R863 | [`x_attention_v1`](../../experiments/x_attention_v1) | Gate-0 (seen prices < 2026-10-01, 2020 reserved) of investor attention from Wikipedia pageviews (M937, Liu-Ts… | nul |
 
 <a id="xsec"></a>
 
