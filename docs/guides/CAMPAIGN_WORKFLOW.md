@@ -68,3 +68,9 @@ the evidence the last one produced.
   step it would take.
 - **Shared files.** Only append to the registries, caveats and addenda; never rewrite another unit's rows. A new
   document goes into the README index, which the doc-index test checks.
+
+## Operational notes
+
+- A model-service pause (5xx or throttling) does not notify the orchestrator, so inspect running workflows every
+  30 minutes (wave 6: ALLOCATOR2, REBALANCE and TIMING stopped soon after their 00:58 UTC START and were found at
+  02:47 UTC).

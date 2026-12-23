@@ -56,6 +56,12 @@ def _queue_ids(root):
     return ids
 
 
+def _moved_paths(root):
+    """{old path: new path} from the "Moved paths" table of docs/archive/README.md, read by the doc-link checker."""
+    from scripts.check_doc_links import moved_paths
+    return moved_paths(Path(root))
+
+
 def validate(rows, root=None):
     """Return a list of problem strings (empty when valid). With ``root`` also check the header, paths and queue ids."""
     problems = []
@@ -65,6 +71,7 @@ def validate(rows, root=None):
             problems.append(f"header: columns {found} differ from {COLUMNS}")
     seen_ids = set()
     known = _queue_ids(root) if root is not None else None
+    moved = _moved_paths(root) if root is not None else {}
     for number, row in enumerate(rows, 1):
         tag = row.get("search_id") or f"row {number}"
         for column in _REQUIRED:
@@ -89,8 +96,11 @@ def validate(rows, root=None):
         if root is not None:
             for target in _items(row.get("routed_to"), r"[;]+"):
                 target = target.strip()
-                if "/" in target and not (Path(root) / target.split("#")[0]).exists():
-                    problems.append(f"{tag}: routed_to path does not exist: {target}")
+                path = target.split("#")[0]
+                if "/" in target and not (Path(root) / path).exists():
+                    # Earlier rows are never rewritten: a page moved to the archive resolves through its table.
+                    if not (path in moved and (Path(root) / moved[path]).exists()):
+                        problems.append(f"{tag}: routed_to path does not exist: {target}")
             for queue_id in _items(row.get("queue_ids")):
                 if queue_id not in known:
                     problems.append(f"{tag}: queue id {queue_id} not in registry/methods.csv or aliases")

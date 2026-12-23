@@ -31,6 +31,8 @@ WHAT = {
     ".python-version": "Python version read by the workflows",
     "rust-toolchain.toml": "Rust toolchain for engine/",
     "requirements-net.in": "network dependencies (source)", "requirements-net.lock": "network dependencies (hashed lock)",
+    "requirements-pytest.in": "pytest for the pytest-style test modules (source)",
+    "requirements-pytest.lock": "pytest for the pytest-style test modules (hashed lock, read by checks.yml)",
     "requirements-test.in": "test dependencies (source)", "requirements-test.lock": "test dependencies (hashed lock, read by the workflows)",
     "server.ts": "Node control room (Express), serves dashboard/ and launches the paper bots",
     "package.json": "Node scripts for server.ts", "tsconfig.json": "TypeScript config (server.ts, dashboard/lib)",
