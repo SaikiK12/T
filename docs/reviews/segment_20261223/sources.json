@@ -1,0 +1,109 @@
+{
+ "https://www.kraken.com/legal/tradingview-promotion": {
+  "fetched_utc": "2026-12-23T04:51:49Z",
+  "http_status": 200,
+  "bytes": 583497,
+  "sha256_raw_html": "d422437dc15be5f197c37aa1468e331cc5e0f80cc5afaf4a2c9411055ecb5085",
+  "quotes": [
+   "The Promotion begins on June 29, 2026 00:00 UTC and ends on August 31, 2026 23:59 UTC",
+   "open to eligible customers residing in the European Economic Area (\"EEA\"), the United States (excluding Maine and New York), Canada"
+  ],
+  "used_for": ""
+ },
+ "https://support.kraken.com/articles/eu-launch-giveaway": {
+  "fetched_utc": "2026-12-23T04:51:50Z",
+  "http_status": 404,
+  "bytes": 9816,
+  "sha256_raw_html": "620ce656b69bda64a12e0b546914c3b3631594f361001f3b16c4919ad7648085",
+  "quotes": [],
+  "used_for": ""
+ },
+ "https://www.kraken.com/pro/futures-eea-fee-waiver": {
+  "fetched_utc": "2026-12-23T04:51:51Z",
+  "http_status": 200,
+  "bytes": 573539,
+  "sha256_raw_html": "bafbf3f3cd3d1eed19893d1d76d5c0afb702248a9c33abeae410de943c60636a",
+  "quotes": [
+   "Trade K-Perps with $0 maker and $0 taker fees"
+  ],
+  "used_for": ""
+ },
+ "https://support.kraken.com/articles/derivatives-offerings-for-eea-clients": {
+  "fetched_utc": "2026-12-23T04:51:51Z",
+  "http_status": 200,
+  "bytes": 891040,
+  "sha256_raw_html": "6b457c318b58303361c94641370e54d99ca62feb2271ed56e4fba105d79d80d9",
+  "quotes": [
+   "Last updated: December 11, 2026"
+  ],
+  "used_for": ""
+ },
+ "https://www.businesswire.com/news/home/20250520169459/en/": {
+  "fetched_utc": "2026-12-23T04:51:52Z",
+  "http_status": 403,
+  "bytes": 418,
+  "sha256_raw_html": "da3278f0961c61e97c50c09b51ef68c13ca96eab6ab93b10c056a59c697c84fb",
+  "quotes": [],
+  "used_for": ""
+ },
+ "https://www.cointribune.com/en/mica-kraken-offers-e1m-to-newcomers-before-july-1st/": {
+  "fetched_utc": "2026-12-23T04:51:53Z",
+  "http_status": 200,
+  "bytes": 285627,
+  "sha256_raw_html": "613ee3fe1d001addcf596c31987c384c79fc3378475f21b56fca12e9002607a9",
+  "quotes": [
+   "Mon 29 Jun 2026",
+   "Every euro deposited (crypto or fiat) between June 19 and July 31 counts as an entry.",
+   "New registrants on Kraken Pro enjoy 0 Maker and Taker fees on Futures for 30 days, up to the first $10M volume."
+  ],
+  "used_for": ""
+ },
+ "https://www.kraken.com/en-fr/europe-switch": {
+  "fetched_utc": "2026-12-23T04:54:30Z",
+  "http_status": 200,
+  "bytes": 874040,
+  "sha256_raw_html": "1f50e58f99f6ac67fb8ddfd3c97474b51e7a7b2fcbb9688e5f24904d7d523d01",
+  "quotes": [
+   "Draw closes July 31, 2026. One entry per €1 deposited.",
+   "From July 1, 2026, all crypto exchanges operating in EU member states must hold a MiCA CASP licence."
+  ],
+  "used_for": ""
+ },
+ "https://support.kraken.com/hi/articles/eu-launch-giveaway": {
+  "fetched_utc": "2026-12-23T04:54:30Z",
+  "http_status": 404,
+  "bytes": 9816,
+  "sha256_raw_html": "620ce656b69bda64a12e0b546914c3b3631594f361001f3b16c4919ad7648085",
+  "quotes": [],
+  "used_for": ""
+ },
+ "https://www.kraken.com/legal/eu-launch-giveaway": {
+  "fetched_utc": "2026-12-23T04:54:31Z",
+  "http_status": 404,
+  "bytes": 629322,
+  "sha256_raw_html": "f259f0817fd6766dc409fbecdc3e54fffde33047ab833135c8b1ac2f19f1f9f2",
+  "quotes": [],
+  "used_for": ""
+ },
+ "https://www.kraken.com/legal/promotions": {
+  "fetched_utc": "2026-12-23T04:51:15Z",
+  "http_status": 200,
+  "bytes": 574057,
+  "sha256_raw_html": "a66f5288330c517c1aae74e37d72bcc59c9c3d063a7029c250d2081231b3758e",
+  "quotes": [
+   "The Promotion starts at 04:00:00 UTC on 1 November 2026 (00:00 US Eastern Time) and ends at 23:59:59 UTC on 30 April 2027"
+  ],
+  "used_for": ""
+ },
+ "https://www.kraken.com/legal/eea-futures-fee-waiver-promotion-terms": {
+  "fetched_utc": "2026-12-23T04:51:15Z",
+  "http_status": 200,
+  "bytes": 561338,
+  "sha256_raw_html": "d433350c0fa54f65e75688b101d1b181ff73028afb08ad838e79bbddca242f0c",
+  "quotes": [
+   "The Promotion begins on the date communicated by Kraken and ends on July 19, 2026",
+   "create a new Kraken account during the Promotion Period"
+  ],
+  "used_for": ""
+ }
+}

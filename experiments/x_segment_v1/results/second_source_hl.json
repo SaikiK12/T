@@ -1,0 +1,24 @@
+{
+ "check": "Hyperliquid fundingHistory API vs data/allvenue_funding/hyperliquid/funding, 2026-03-02 UTC",
+ "fetched_utc": "2026-12-23T05:04:26Z",
+ "result": {
+  "BTC": {
+   "api_rows": 24,
+   "file_rows": 24,
+   "matched": 24,
+   "max_abs_diff": 0.0
+  },
+  "SOL": {
+   "api_rows": 24,
+   "file_rows": 24,
+   "matched": 24,
+   "max_abs_diff": 0.0
+  },
+  "DOGE": {
+   "api_rows": 24,
+   "file_rows": 24,
+   "matched": 24,
+   "max_abs_diff": 0.0
+  }
+ }
+}
