@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (302)
+## Run: one lane's frozen measurement (304)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -456,10 +456,12 @@ line is the first line of the script's own docstring.
 - [`run_weekend_reopen.py`](run_weekend_reopen.py): R432 weekend_reopen_v1 (M321 + M188): do Binance's 24/7 TradFi perps continue or reverse their weekend move when the CME Globex week reopens on Sunday at 18:00 New York? Gate 0, files only, no orders.
 - [`run_weekendlink.py`](run_weekendlink.py): weekendlink_v1 (R244): BTC's weekend move sets long/short on QQQ and SPY for the first session of the week, as set out in experiments/weekendlink_v1/PREREG.md.
 - [`run_weekly_rotation.py`](run_weekly_rotation.py): R230: finite, registered weekly spot rotation search; no network access.
+- [`run_world_rules.py`](run_world_rules.py): R580 world_rules_v1: which backtest to believe and how to share the money, read once outside America.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
 - [`run_x_stakehedge.py`](run_x_stakehedge.py): x_stakehedge_v1 (R893): do stakers' hedges set Kraken's funding discount? (STAKEHEDGE unit, 2026-12-23).
@@ -567,7 +569,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (239)
+## Tools and everything else (243)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -632,6 +634,7 @@ line is the first line of the script's own docstring.
 - [`earnperp_rule.py`](earnperp_rule.py): R461 earnperp_v1 rule, frozen in experiments/earnperp_v1/PREREG.md: when a US company files its earnings release (SEC 8-K, Item 2.02) outside cash hours, its 24/7 stock perpetual reacts while the ...
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
 - [`edge_survival.py`](edge_survival.py): Edge survival: the life cycle of cross-venue funding-gap episodes (EDGESURVIVAL, 2026-12-22).
+- [`edge_table.py`](edge_table.py): The lab's periodic table of edges (MENDELEEV, 2026-12-23): rows = who pays and why, columns = where.
 - [`eea_yield_uplift.py`](eea_yield_uplift.py): Collateral yield on an R510-type carry book (Kraken EEA long + Hyperliquid short), from official terms (EEAYIELD unit, 2026-12-22; docs/reviews/eea_yield_20261222.md).
 - [`eur_base.py`](eur_base.py): EUR-base hurdle and currency implementation for a French resident (EURBASE, 2026-12-23; lab/eur_base.py).
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).
@@ -652,6 +655,7 @@ line is the first line of the script's own docstring.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hedge_demand.py`](hedge_demand.py): Does insider unlock supply predict Kraken's perp discount? R862 hd_hedgedemand_v1 (HEDGEDEMAND unit, 2026-12-23).
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
+- [`indexgap_fetch.py`](indexgap_fetch.py): Fetch Kraken Futures charts v1 candles of the real-time index (tick type ``spot``) and the mark price at 1h for CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv), for INDEXGAP ...
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
 - [`kraken_impact.py`](kraken_impact.py): Market impact and capacity of the Kraken-long / Hyperliquid-short carry (M1240, M1232; descriptive, no round id).
@@ -796,6 +800,8 @@ line is the first line of the script's own docstring.
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`world_rules_posthoc.py`](world_rules_posthoc.py): R580, after the read (it decides nothing): is the gain more than the luck of how the marks fall on the factors, do the two marks say the same thing, and what does a backtest's Sharpe leave later.
+- [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
 - [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
 - [`x_stakehedge_posthoc.py`](x_stakehedge_posthoc.py): Post hoc checks for x_stakehedge_v1 (R893), written after the frozen read; not part of the PREREG.
