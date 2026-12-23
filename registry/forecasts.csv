@@ -418,3 +418,6 @@ F326,resolve,R881-pass,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"PASS0
 F327,resolve,R881-skew,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"monthly skew P 3.21 vs F 2.59 (WHOLE, 2x)"
 F328,resolve,R881-cheap,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,0,all four ex ante slopes |t| <= 0.19 (results/m935_tests.csv)
 F329,resolve,R881-loading,2026-12-23,,,experiments/x_convex_v1/FINDINGS.md,1,"R800 coin book on X: b 0.344, t 3.33 (66 month clusters)"
+F402,forecast,R891-llp-h1,2026-12-23,"R891: LLP H1 SUPPORTED (low-liquidation windows, quarter FE, b_RV on RV_mkt < 0 with t <= -1.96 and Holm p <= 0.05 over the four primary tests)",0.15,experiments/x_vaultlvr_v1/PREREG.md,,power: CPMM-sized LVR below the M2 MDE (multiple 3.9-49); pi 0.3 x power 0.4 + 0.7 x 0.025
+F403,forecast,R891-h2,2026-12-23,"R891: H2 SUPPORTED for at least one vault (M1, b_L on zL > 0 with t >= 1.96 and Holm p <= 0.05)",0.30,experiments/x_vaultlvr_v1/PREREG.md,,"HLP gained in crash fortnights (+970 bp 2025-10), LLP lost on crash days (-535 bp 2025-10-11)"
+F404,forecast,R891-deposit,2026-12-23,"R891: real-time deposit rule PASS0 at 2x costs for at least one vault (rule minus always-deposited > 0, NW t >= 1.96)",0.08,experiments/x_vaultlvr_v1/PREREG.md,,"timing rules of carry/vol were NULL or REVERSED (R630, R810); pi 0.15 x power 0.4 + 0.85 x 0.025"
