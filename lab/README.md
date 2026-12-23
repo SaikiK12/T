@@ -50,6 +50,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`equation_data`](equation_data.py): Input adapters for the frozen equation family; no network and no hidden gap fill.
 - [`equations`](equations.py): Causal funding/basis forecasts and a fixed-quantity, segregated pair-PnL model.
 - [`eu_perps`](eu_perps.py): Public funding histories of the EU-regulated perpetual venues, and the daily table of a two-venue position.
+- [`eueu`](eueu.py): x_eueu_v1 (R924): pure functions of the EU-EU carry lane (Kraken against Bitstamp, Kraken against One Trading).
 - [`eur_base`](eur_base.py): EUR-base returns, currency hedges and French after-tax conversions for the lab's USD strategies (EURBASE, 2026-12-23).
 - [`evaluation`](evaluation.py): Bounded evaluation API for future registered lanes; legacy APIs stay intact.
 - [`events`](events.py): Event studies on the hourly panel: per-event returns over a holding window, clustered statistics, and the daily PnL of a book that takes every event with a fixed stake.
@@ -145,6 +146,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`spot_quote_costs`](spot_quote_costs.py): Source-specific MEXC spot rules and conditional spot/perpetual quote costs.
 - [`stats`](stats.py): Reference statistics.
 - [`stats_v2`](stats_v2.py): Versioned successor of lab/stats.py (frozen: lanes that pinned it keep it).
+- [`stepdecay`](stepdecay.py): Break model for a dated venue rule change (STEPDECAY, R923, M1307) and the step-versus-decay forward rule (M1308).
 - [`stream_quotes`](stream_quotes.py): Causal full-snapshot/BBO replay with separate source and first-seen clocks.
 - [`stream_recovery`](stream_recovery.py): Bounded explicit Lighter subscription epochs; no network/reconnect loop.
 - [`stress`](stress.py): Stress-day report (M324): what a book earned on the market's worst days, beside its mean.

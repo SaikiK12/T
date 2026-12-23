@@ -1,0 +1,27 @@
+{
+ "made_utc": "2026-12-23T16:09:43Z",
+ "source": "experiments/x_euperps_v1/results/gate0_books.csv (venue onetrading, seen rows < 2026-10-01)",
+ "gate0_days": 233,
+ "gate0_first": "2026-02-09",
+ "gate0_last": "2026-09-29",
+ "gate0_net_2x_at_24p5_minus_cash_bp": 1.6389878717571071,
+ "sd_nw10_bp": 5.511665179838798,
+ "sd_week_bp": 5.356793041120633,
+ "sd_used_bp": 5.511665179838798,
+ "forward_scored_days": 167,
+ "crit": 2.0,
+ "mde80_excess_bp_day": 1.2119669617401603,
+ "mde80_net_2x_bp_day": 2.34196696174016,
+ "power_at_gate0_level": 0.967323066642467,
+ "power_at_half_gate0_level": 0.4686813165239335,
+ "design": {
+  "r_period": 1.7909161806883844e-05,
+  "onetrading_design_bp_day": 1.0745497084130307,
+  "hl_floor_bp_day": 3.0000000000000004,
+  "design_gap_bp_day": -1.9254502915869696,
+  "design_only_book_funding_bp_capital_day": 0.9627251457934848,
+  "cost_2x_one_round_trip_per_slot_bp_capital_day": 0.2934131736526946,
+  "design_only_net_2x_bp_capital_day": 0.6693119721407902,
+  "design_only_excess_vs_cash": -0.4606880278592097
+ }
+}

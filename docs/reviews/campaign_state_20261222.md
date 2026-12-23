@@ -280,7 +280,62 @@ ladder; today's owner checks):
 - Real money stays 100% cash until the owner gives his two answers: the amount he accepts to lose half of at once,
   and his access to Kraken derivatives.
 
+## 1h. Waves 8-12 (2026-12-23, 06:10-16:15 UTC): who pays the carry, a discovery method, the top six tested
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| YIELDTRI (#149) | R884 | CONFIRMED at gate 0 | ETH-SOL staked-and-hedged book 2.89 bp/day at 2x, 0.48 in 2026; HL's below-floor share 17% -> 41% -> 47% |
+| STAKEHEDGE (#150) | R893 | NULL | Staked coins sit +2.65 bp/day higher on Kraken than on HL (t 2.01): the wrong sign for staking hedgers paying Kraken's discount |
+| INDEXGAP (#151) | R894 | NULL | Kraken's index carries 0.03 of the variance; the 2026 compression is in the perp-vs-index (flow) term, SD 32.5 -> 11.7 |
+| MENDELEEV (#152), CHANGELOG (#153) | none | method | The "who pays x where" table with base rates (segmentation 33%, financing 28%, design 24%, behaviour 13%, information 11%); a dated market changelog (M1240-M1249) |
+| SHORTCON (#154) | R895 | NULL | No discount where Kraken is the only EU-regulated short (+2.21, t 0.92); OKX X-Perp listings do not shrink it |
+| STAKEALTS (#155) | R872 | PARTIAL | HYPE staked and hedged 1.77 bp/day at 2x (0.80 in 2026); Kraken-staked alts fail; HL funding on staked coins -2.26 bp/day |
+| WAITPRICE (#156) | R885 | NULL | stETH's exit wait is priced at 0.12 bp/day |
+| WINDDOWN (#157) | R876 | NULL | dYdX wind-down books are dead (about 39 USD of capacity per market) |
+| RADAR2 (#158), MENDELEEV2 (#159) | none | method | Weekly machinery diff in the Monday radar (first run 2026-12-28); round-2 table, 16 candidates, top 6 registered as M1260-M1265 |
+| THINMM (#160) | R865 | NULL (FAIL by its rule) | Passive quotes on thin Kraken perps lose 25-33 bp per fill at 1x; 49% of k = 10 bp fills are run over by the world price |
+| HEDGEMAP (#162) | R868 | NULL | Out of time, HL's staked-coin discount is a large-cap composition effect; a fixed direction is HARM0 (-1.48 bp/day vs R275) |
+| FEESTAKE (#163) | R867 | NULL / NULL | Fee book -3.80 bp/day; fee slope -1.15 vs issuance -0.93; HYPE's staking is issuance |
+| HOMETOKEN (#165) | R866 | NULL | Home premium +1.20 bp/day (t 1.53); the owner's book makes 1.58%/yr after tax, under the Livret A |
+| SHORTSEL (#166) | R877 | gate 0 FAIL0, forward | `only_k` minus all +1.09 (t 0.62); the |D| gap is thinness; read on or after 2027-06-30 |
+| EUPERPS (#167) | R878 | gate 0, forward | One Trading -6.13 bp/day under HL, book +2.92 at 2x over 233 days; Bitstamp book +1.28; R566 saw both gaps close in Q4 2026 |
+| POINTS (#169) | R921 | NULL | Hedged points farms returned 0.80x cost on launched programmes, 0.17x counting the 6 without a token; Hyperliquid carries 54% of the sum |
+| KRAKENHIST (#170) | R920 | PARTIAL | Kraken funding rebuilt for 2024-2025 on liquid coin-days: the liquid half of CARRY_KHL paid out of time, +0.62 bp/day at 2x (t 4.18), below cash, no decay (half-life 43 months). Kraken's formula changed on 2026-06-02 (rate = premium / 8 instead of / 24) |
+| #161, #164, #168 | none | process | The R895 label collision; `lab/yieldtri.py` kept at HOMETOKEN's frozen version, FEESTAKE's functions moved to `lab/feeyield.py`; LESSONS L141 |
+
+Running at 16:15 UTC: ONETRADE (R922), STEPDECAY (R923), EUEU (R924), THINHIST (R925).
+
+**What it means**
+- **Who pays CARRY_KHL.** Kraken's thin, segmented EU perp books are pushed away from world prices by local flow, in
+  both directions. The carry is paid for tying them to a deep book. It is harvested by holding the gap, not by
+  quoting it (THINMM). R275's trailing-mean rule already picks the right coins and sides. A scarcity selector, a fixed
+  side on staked coins and staking overlays add nothing or lose.
+- **Where the money is.** 97% of R508's return comes from coins trading under $100k a day. The liquid half pays, out
+  of time too, but below cash. The paying half has evidence only in 2026's seen window and in the forward paper book:
+  R510 look 1 (the other session, 2026-12-19) read 30 days of R509's journal, a net of 3.97 bp/day of two-leg capital
+  at 1x with measured costs.
+- **Siblings.** One Trading and Bitstamp carried the same kind of gap against HL on seen data, and R566 saw both close
+  in Q4 2026. EUPERPS's reading is that HL's 10.95%/yr funding floor fixes the gap's sign, while local flow sets its
+  size, which can close within a quarter.
+- **Regimes.** Kraken's formula change on 2026-06-02 made its funding three times as sensitive to the premium. Every
+  2026 history of the carry mixes two regimes, including SEGMENT's 6.1-month half-life. STEPDECAY tests whether the
+  2026 compression was a step at the change.
+- **Points farming and staking overlays** are not the owner's large-gain, small-loss payoff: their averages rest on one
+  outlier (Hyperliquid) or are negative.
+- **For the owner:** no change to the paper allocation yet. ALLOCATOR4 will fold in R920, R510 look 1, the regime
+  change and STEPDECAY/EUEU when they finish.
+
 ## 2. Ranked queue for the next session
+
+**After wave 12 (2026-12-23 16:15 UTC)**, in order:
+1. Merge the running units (ONETRADE, STEPDECAY, EUEU, THINHIST), then ALLOCATOR4: the paper allocation with R920's
+   out-of-time level, R510 look 1, the 2026-06-02 regime change and the step-or-decay answer.
+2. If THINHIST's gate passes, the full CARRY_KHL book out of time is the most important number in the lab.
+3. Dated reads, in addition to the list below: R510 look 2 about 2027-01-03; R877 (SHORTSEL), R922 (ONETRADE), R923
+   (STEPDECAY) and R924 (EUEU) on or after 2027-06-30; R878's Bitstamp T2 from 2027-07-01. R509's forward root
+   (Actions cache of `claude-carry-paper.yml`) must survive until then, or be rebuilt from the public APIs between
+   2027-06-30 and 2027-09-30 (`campaign/handoffs/SHORTSEL.md`).
+4. Round-2 candidates left: K32, K35, K40 and K31 (scores 0.087-0.102).
 
 **After wave 7 (2026-12-23 06:10 UTC)**, in order:
 1. The owner's two answers (no code).
@@ -314,7 +369,8 @@ The table below is the queue as it stood after wave 3.
   #108, before R754's first event on 2027-01-08.
 - **Model-service pauses are silent.** On 2026-12-23 three units sat paused for about 1 h 50 with no notification.
   Inspect every running workflow at each wake-up and about every 30 minutes (`docs/guides/CAMPAIGN_WORKFLOW.md`).
-- **Id blocks Kiro uses:** rounds R600–R919, methods M900–M1199, forecasts F420–F459 (the default branch owns
+- **Id blocks Kiro uses (from 2026-12-23 15:00 UTC, issue #7):** rounds R920–R939, methods M1300–M1349, forecasts
+  F900–F949. Earlier blocks: rounds R600–R919, methods M900–M1199, forecasts F420–F459 (the default branch owns
   F300/F301). This was posted on issue #7.
 - **Sub-agent launches:** in campaign 1 the session allowed one at a time, and about half were throttled. Since wave 5,
   units run as `agent://wf-coder` workflows, up to 5 at once (the owner's limit). The `campaign/locks/<UNIT>` rule
