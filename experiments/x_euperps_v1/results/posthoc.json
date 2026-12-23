@@ -1,0 +1,240 @@
+{
+ "bitstamp": {
+  "without_first_30_days": {
+   "coins": 14,
+   "coin_days": 4437,
+   "day_mean_bp": -4.016958081902973,
+   "t_nw10": -2.231666069277549,
+   "mean_abs_bp": 5.50364871872887,
+   "abs_mean_of_coin_means_bp": 3.1257831353798613,
+   "mean_run_days": 6.763719512195122,
+   "median_coin_ar1": 0.7188993237017429
+  },
+  "coin_means_without_first_30_days": {
+   "ADA": -3.15,
+   "ASTER": -0.93,
+   "AVAX": -2.76,
+   "BTC": -9.25,
+   "DOGE": -2.79,
+   "ENA": -1.89,
+   "ETH": -1.53,
+   "HYPE": -3.86,
+   "LINK": -3.49,
+   "PAXG": -3.88,
+   "SOL": 0.48,
+   "SUI": 0.29,
+   "TAO": 7.38,
+   "XRP": -2.07
+  },
+  "premium_vs_hl_close": {
+   "BTC": {
+    "days": 734,
+    "mean_premium_bp": -702.4161067933983,
+    "median_premium_bp": -2.830184782583456,
+    "corr_premium_D": 0.29125207039195616
+   },
+   "ETH": {
+    "days": 472,
+    "mean_premium_bp": -0.03334375382123583,
+    "median_premium_bp": -0.49438206593366285,
+    "corr_premium_D": -0.049418538599586455
+   },
+   "SOL": {
+    "days": 381,
+    "mean_premium_bp": 1.0639470316903774,
+    "median_premium_bp": 0.43763676148778075,
+    "corr_premium_D": -0.0305785165710665
+   },
+   "XRP": {
+    "days": 381,
+    "mean_premium_bp": 0.8155498498617397,
+    "median_premium_bp": 0.5392289026695529,
+    "corr_premium_D": 0.006353830258876915
+   },
+   "DOGE": {
+    "days": 332,
+    "mean_premium_bp": -2.157306620999926,
+    "median_premium_bp": -2.954181459052241,
+    "corr_premium_D": -0.06254118262439144
+   },
+   "ADA": {
+    "days": 238,
+    "mean_premium_bp": 1.5088420382800944,
+    "median_premium_bp": -3.328608395456456,
+    "corr_premium_D": 0.013980978265566239
+   },
+   "LINK": {
+    "days": 238,
+    "mean_premium_bp": -0.5197342655864224,
+    "median_premium_bp": -6.034292012554454,
+    "corr_premium_D": 0.029966752393863507
+   },
+   "HYPE": {
+    "days": 211,
+    "mean_premium_bp": 16.450677276813767,
+    "median_premium_bp": 1.6178985808723567,
+    "corr_premium_D": 0.03620194186066961
+   },
+   "SUI": {
+    "days": 332,
+    "mean_premium_bp": -2.3674486762587224,
+    "median_premium_bp": -0.7741187968107743,
+    "corr_premium_D": 0.031788251942875975
+   },
+   "AVAX": {
+    "days": 238,
+    "mean_premium_bp": 1.4730580884071798,
+    "median_premium_bp": -4.358877883925416,
+    "corr_premium_D": 0.04661509135366691
+   },
+   "TAO": {
+    "days": 181,
+    "mean_premium_bp": -5.122592795149696,
+    "median_premium_bp": -2.5100401606414913,
+    "corr_premium_D": 0.07387549791839058
+   },
+   "ASTER": {
+    "days": 181,
+    "mean_premium_bp": -7.013251560140925,
+    "median_premium_bp": -7.265401826257456,
+    "corr_premium_D": 0.11486517030115737
+   },
+   "PAXG": {
+    "days": 155,
+    "mean_premium_bp": -6.727827528769559,
+    "median_premium_bp": -3.712383117936424,
+    "corr_premium_D": 0.015806297445350285
+   }
+  },
+  "premium_median_of_coin_means_bp": -0.5197342655864224,
+  "premium_median_corr": 0.029966752393863507
+ },
+ "onetrading": {
+  "without_first_30_days": {
+   "coins": 10,
+   "coin_days": 2914,
+   "day_mean_bp": -6.029781944730121,
+   "t_nw10": -6.676908500635329,
+   "mean_abs_bp": 8.943659098928173,
+   "abs_mean_of_coin_means_bp": 8.259391950571942,
+   "mean_run_days": 6.045643153526971,
+   "median_coin_ar1": 0.3172815014509224
+  },
+  "coin_means_without_first_30_days": {
+   "ADA": -10.34,
+   "BTC": -4.6,
+   "DOGE": -7.85,
+   "ETH": -5.07,
+   "LINK": -10.05,
+   "LTC": -12.89,
+   "SOL": -5.3,
+   "SUI": -9.71,
+   "TAO": -10.12,
+   "XRP": -6.65
+  },
+  "premium_vs_hl_close": {
+   "ADA": {
+    "days": 243,
+    "mean_premium_bp": -4.023271864838616,
+    "median_premium_bp": -4.823261903121878,
+    "corr_premium_D": 0.2049736840772719
+   },
+   "BTC": {
+    "days": 252,
+    "mean_premium_bp": -5.693339387655036,
+    "median_premium_bp": -6.721425271425385,
+    "corr_premium_D": 0.04620263686506886
+   },
+   "DOGE": {
+    "days": 242,
+    "mean_premium_bp": -5.434887351991345,
+    "median_premium_bp": -4.972810958952523,
+    "corr_premium_D": 0.023950834409484725
+   },
+   "ETH": {
+    "days": 252,
+    "mean_premium_bp": -5.554608189234759,
+    "median_premium_bp": -6.2791711420440155,
+    "corr_premium_D": 0.0559331721577478
+   },
+   "LINK": {
+    "days": 251,
+    "mean_premium_bp": -7.014563047063616,
+    "median_premium_bp": -6.950148480444618,
+    "corr_premium_D": 0.2588484659975261
+   },
+   "LTC": {
+    "days": 251,
+    "mean_premium_bp": -6.757339125083909,
+    "median_premium_bp": -6.390023817361978,
+    "corr_premium_D": 0.2415357366379925
+   },
+   "SOL": {
+    "days": 252,
+    "mean_premium_bp": -5.571846283255255,
+    "median_premium_bp": -5.0833841579822625,
+    "corr_premium_D": -0.03725391193426502
+   },
+   "SUI": {
+    "days": 250,
+    "mean_premium_bp": -6.825805545378395,
+    "median_premium_bp": -6.78839214037108,
+    "corr_premium_D": 0.0604118026867284
+   },
+   "TAO": {
+    "days": 251,
+    "mean_premium_bp": -9.451869752706807,
+    "median_premium_bp": -9.069085089356,
+    "corr_premium_D": 0.24760878449780016
+   },
+   "XRP": {
+    "days": 252,
+    "mean_premium_bp": -5.494577780705856,
+    "median_premium_bp": -5.507026680969251,
+    "corr_premium_D": 0.08453696397498434
+   }
+  },
+  "premium_median_of_coin_means_bp": -5.632592835455146,
+  "premium_median_corr": 0.07247438333085637
+ },
+ "bitstamp_retail_label_frozen": {
+  "before_2026-04-09": {
+   "coins": 13,
+   "coin_days": 2471,
+   "day_mean_bp": 0.37744494138268203,
+   "t_nw10": 0.06301277135505709,
+   "mean_abs_bp": 9.747164267503035,
+   "abs_mean_of_coin_means_bp": 3.5379023934168177,
+   "mean_run_days": 6.23989898989899,
+   "median_coin_ar1": 0.636535644952134
+  },
+  "from_2026-04-09": {
+   "coins": 14,
+   "coin_days": 2377,
+   "day_mean_bp": -0.39840807729199357,
+   "t_nw10": -0.5041077075949008,
+   "mean_abs_bp": 5.017787522507363,
+   "abs_mean_of_coin_means_bp": 2.6257850418435984,
+   "mean_run_days": 6.869942196531792,
+   "median_coin_ar1": 0.7457997984670246
+  }
+ },
+ "bitstamp_depth_frozen": {
+  "per_coin": {
+   "BTC": 7699423.66581,
+   "ETH": 4598535.1104,
+   "SOL": 4545963.412184999,
+   "XRP": 3285370.0978119997,
+   "DOGE": 1922932.5056999999,
+   "ADA": 455638.6402304,
+   "LINK": 353601.389342,
+   "HYPE": 2036912.67577,
+   "SUI": 822880.72832,
+   "AVAX": 304833.437,
+   "TAO": 910668.036,
+   "ASTER": 441489.70512,
+   "PAXG": 39833.55451
+  },
+  "median": 910668.036
+ }
+}

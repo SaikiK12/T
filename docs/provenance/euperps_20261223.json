@@ -1,0 +1,36 @@
+{
+ "folder": "data/euperps_20261223",
+ "source": "Bitstamp public API v2 (funding_rate_history in 30-day windows, ohlc daily, markets) and docs; One Trading public API (funding-rate/history, instruments, fees, countries) and docs (llms.mdx); Coinbase CDP docs page; every time-series request bounded to end before 2026-10-01 (until_timestamp / to exclusive / end)",
+ "script": "scripts/euperps_fetch.py (static, bitstamp_probe, bitstamp_funding, bitstamp_ohlc, onetrading)",
+ "lane": "experiments/x_euperps_v1 (R878)",
+ "recorded_utc": "2026-12-23T14:47:42Z",
+ "files": 665,
+ "bytes": 7321921,
+ "combined_sha256": "55e732664d66b1789497802af3084374a8504c8376174c55651451a283a2bd39",
+ "combined_rule": "sha256 over sorted 'relpath:sha256\\n' lines",
+ "subfolders": {
+  ".": {
+   "files": 1,
+   "bytes": 276620
+  },
+  "raw": {
+   "files": 42,
+   "bytes": 2746246
+  },
+  "raw/bs_frh": {
+   "files": 374,
+   "bytes": 820538
+  },
+  "raw/bs_ohlc": {
+   "files": 17,
+   "bytes": 503314
+  },
+  "raw/ot_frh": {
+   "files": 231,
+   "bytes": 2975203
+  }
+ },
+ "fetch_log": "fetch_log.jsonl: URL, params, UTC, HTTP status, bytes, sha256 per response; bound_violated never set (0 responses held a row at or after the cut)",
+ "cut": "no row at or after 2026-10-01 00:00 UTC requested or stored",
+ "terms": "raw venue responses kept out of git (/data/ is ignored)"
+}

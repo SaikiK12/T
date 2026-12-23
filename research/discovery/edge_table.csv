@@ -587,7 +587,7 @@ M1199,protocol,lst,cex_perp,keyword:LST,keyword:LST,,TESTED,,R884
 M1241,time,lst,dex_spot,keyword:discount capture on stET,keyword:stETH,,TESTED,,R885
 M1242,segment,rwa,cex_spot,keyword:EEA,keyword:xStocks,,UNTESTED,,
 M1243,time,lst,stable,override,override,R885 discount on the stated wait (term structure of waiting); 'credit' only names a risk,TESTED,,R885
-M1244,none,launch,dex_perp,keyword:cost,keyword:TGE,,UNTESTED,,
+M1244,incentive,launch,dex_perp,override,override,R921 points-season base rate: the payer is future token holders through dilution,TESTED,,R921
 M1245,forced,dex_perp,cex_perp,override,override,R876 governance wind-down convergence: a delisting deadline,TESTED,,R876
 M1209,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R872 R873
 M1210,protocol,lst,dex_perp,override,override,"R872 S-A: the payer is staking issuance; 'unbond' names a cost, not the payer",TESTED,,R872
@@ -620,12 +620,25 @@ M1217,segment,cex_perp,dex_perp,override,override,R895 compression of Kraken's p
 M1227,liquidity,cex_spot,cex_perp,keyword:passive,keyword:spot,,TESTED,,R865
 M1228,segment,dex_perp,cex_perp,keyword:HL-minus-Kraken,keyword:HL,,TESTED,,R865
 M1229,liquidity,cex_perp,,keyword:passive,keyword:Kraken,,TESTED,,R865
-M1260,segment,cex_perp,dex_perp,override,override,K25: the money is Kraken's perp gap; HL is the reference leg,UNTESTED,,
-M1261,financing,dex_perp,cex_perp,keyword:funding,keyword:HL,,UNTESTED,,
+M1260,segment,cex_perp,dex_perp,override,override,K25: the money is Kraken's perp gap; HL is the reference leg,PARTIAL,,R877
+M1261,financing,dex_perp,cex_perp,keyword:funding,keyword:HL,,TESTED,,R866
 M1262,protocol,dex_perp,lst,override,override,K26: stakers' hedges depress HL perp funding; the staking leg is not traded,TESTED,,R868
-M1263,segment,cex_perp,dex_perp,override,override,K34: Bitstamp's perps are the CEX leg; HL is the reference,UNTESTED,,
-M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,UNTESTED,,
-M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",UNTESTED,,
+M1263,segment,cex_perp,dex_perp,override,override,K34: Bitstamp's perps are the CEX leg; HL is the reference,TESTED,,R878
+M1264,protocol,dex_perp,cex_perp,override,override,K28: issuance pass-through into HL funding; 'funding' fired first,TESTED,,R867
+M1265,protocol,lst,lending,override,override,"K27: staked governance tokens; 'AAVE' is a token here, not the lending market",TESTED,,R867
+M1277,segment,dex_perp,cex_perp,keyword:regulated,keyword:Hyperliquid,,UNTESTED,,R878
+M1278,design,dated,dex_perp,keyword:interest term,keyword:dated,,UNTESTED,,R878
+M1275,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R877
+M1276,segment,dex_perp,cex_perp,keyword:Kraken and HL,keyword:HL,,TESTED,,R877
+M1266,none,dex_perp,cex_spot,fallback,keyword:Hyperliquid,,TESTED,,R866
+M1267,financing,cex_perp,,keyword:funding,keyword:perp,,TESTED,,R866
+M1268,forced,launch,dated,keyword:buyback,keyword:TGE,,TESTED,,R866
+M1269,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R867
+M1270,incentive,lending,lst,keyword:emission,keyword:AAVE,,TESTED,,R867
+M1271,incentive,lst,dated,keyword:emission,keyword:staking,,TESTED,,R867
 M1272,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1273,protocol,lst,dex_perp,keyword:staked,keyword:staked,,TESTED,,R868
 M1274,protocol,lst,cex_perp,keyword:staked,keyword:staked,,TESTED,,R868
+M1303,incentive,launch,dex_perp,override,override,R921 T1 frame test of the points base rate,TESTED,,R921
+M1304,incentive,launch,,override,override,R921 equal-cost points book and the best programme's share,TESTED,,R921
+M1305,incentive,launch,,override,override,R921 points crowding by TGE cohort,TESTED,,R921
