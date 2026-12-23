@@ -573,6 +573,7 @@ M603,classic,cex_perp,,keyword:trend,default:core venue,,TESTED,,
 M604,protocol,lst,tradfi,keyword:stakers,keyword:stakers,,TESTED,,
 M605,none,cex_perp,,keyword:costs,default:core venue,,TESTED,,
 M606,none,cex_perp,,fallback,default:core venue,,TESTED,,R579
+M607,classic,tradfi,,keyword:factor,keyword:stock,,TESTED,,R580
 M1190,protocol,lst,dex_perp,keyword:Staking,keyword:Staking,,TESTED,,R893
 M1191,protocol,lst,dex_perp,keyword:LST,keyword:LST,,TESTED,,R893
 M1192,protocol,lst,dex_perp,keyword:staking,keyword:staking,,TESTED,,R893
@@ -594,3 +595,8 @@ M1189,insurance,vault,,keyword:HLP,keyword:vault,,UNTESTED,,
 M1109,financing,stable,cex_perp,keyword:funding,keyword:Ethena,,UNTESTED,,
 M1114,forced,dated,,keyword:expir,keyword:expir,,UNTESTED,,
 M1119,financing,vault,stable,keyword:funding,keyword:vault,,UNTESTED,,
+M608,classic,tradfi,,keyword:factor,keyword:stock,,TESTED,,
+M1104,financing,cex_spot,cex_perp,keyword:funding,keyword:spot,,TESTED,,R894
+M1105,design,cex_perp,,keyword:index composition,keyword:Kraken,,TESTED,,R894
+M1106,financing,cex_perp,,keyword:CARRY,keyword:Kraken,,UNTESTED,,R894
+M1107,financing,dated,cex_perp,keyword:funding,keyword:dated,,TESTED,,R894
