@@ -458,3 +458,13 @@ F352,forecast,R883-H1promo,2026-12-23,"R883 x_segment_v1 H1 (M1186): at least 4 
 F353,resolve,R883-H2gap,2026-12-23,R883 read,,experiments/x_segment_v1/FINDINGS.md,1,"gap +0.652 bp/day, NW t 2.03, Holm p 0.042 (PASS0 by the frozen rule; EU block 5th of 24 blocks)"
 F354,resolve,R883-H2kraken,2026-12-23,R883 read,,experiments/x_segment_v1/FINDINGS.md,0,"Kraken level +0.456, t 1.41, Holm p 0.080"
 F355,resolve,R883-H1promo,2026-12-23,R883 read,,experiments/x_segment_v1/FINDINGS.md,1,"4 of 5 (E3 +, E4 +, E5 -, E7 - as predicted; E6 wrong); none beyond the placebo range (shares 0.31-0.66)"
+F617,resolve,R576-size,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"vol12 -0.028 (se 0.025, high +0.017): STATIC STAYS"
+F618,resolve,R576-hold,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"all 15 rules below zero to 2012: NO RULE, not read"
+F619,resolve,R576-stop,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"month -0.009 (se 0.010, high +0.007): STATIC STAYS"
+F620,resolve,R576-retire,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"all 5 rules below zero to 2012: NO RULE, not read; could not win by construction"
+F621,resolve,R576-share,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"mean_variance +0.124 (se 0.197, t 0.6): OPEN"
+F622,resolve,R576-trust,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,0,"best third by t +0.075 (se 0.053, t 1.4): OPEN"
+F623,resolve,R576-cut,2026-12-23,R576 read,,experiments/rulebook_v1/FINDINGS.md,1,live gain 0.387 of the sample gain
+F624,resolve,R577-rule,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,0,"average200 +0.051 (se 0.109, t 0.5): OPEN"
+F625,resolve,R577-pick,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,1,the pick was average200
+F626,resolve,R577-hold,2026-12-23,R577 read,,experiments/market_rule_v1/FINDINGS.md,1,mean of the four 1.90 bp a day over the bill (se 0.69)

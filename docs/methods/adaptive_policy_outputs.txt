@@ -229,3 +229,51 @@ one strategy, one rule, one window at a time (5632): correlation of formula and 
 correlation needed to gain nothing, by yearly Sharpe held (0.2, 0.5, 1, 3), out a quarter / a half of the time
   a month: 0.2: 0.015 / 0.024; 0.5: 0.039 / 0.060; 1: 0.077 / 0.120; 3: 0.232 / 0.359
   a day: 0.2: 0.003 / 0.005; 0.5: 0.008 / 0.013; 1: 0.017 / 0.026; 3: 0.051 / 0.078
+
+== out, corrected the same day after a critic: the periods out may be wilder than the periods in (`python scripts/learnability.py out`). The table above lacks that term; it is right only where the wildness is near 1
+live months to 2012, strategies in at least 12 months and out at least 12: number | share out, wildness out / in | price of being out, what the rule knows (rho), calm | formula, measured, after charges
+  past1    153 |  47% 1.06 | -0.044 +0.199 (+0.084) -0.000 | +0.155 +0.154, -0.015
+  past3    152 |  46% 1.09 | -0.040 +0.117 (+0.049) +0.003 | +0.081 +0.080, -0.009
+  past6    148 |  45% 1.06 | -0.027 +0.071 (+0.031) +0.002 | +0.046 +0.045, -0.014
+  past12   144 |  42% 1.06 | -0.020 -0.002 (-0.000) +0.005 | -0.017 -0.017, -0.058
+  past24   136 |  42% 1.14 | -0.017 -0.069 (-0.028) +0.012 | -0.074 -0.074, -0.106
+  past36   118 |  43% 1.21 | -0.016 -0.061 (-0.028) +0.025 | -0.052 -0.053, -0.082
+  past60    97 |  40% 1.24 | -0.007 -0.078 (-0.035) +0.006 | -0.079 -0.077, -0.098
+  past120   57 |  34% 1.09 | +0.010 -0.113 (-0.058) +0.020 | -0.083 -0.084, -0.099
+  sum12     82 |  18% 1.25 | -0.000 +0.024 (+0.018) +0.005 | +0.029 +0.029, +0.002
+  fall      78 |  15% 1.48 | -0.009 -0.038 (-0.023) +0.005 | -0.041 -0.042, -0.055
+  mean36   122 |  56% 1.00 | -0.046 -0.108 (-0.041) -0.005 | -0.159 -0.159, -0.164
+  mean60    78 |  46% 0.91 | -0.032 -0.055 (-0.022) -0.004 | -0.091 -0.092, -0.094
+  live_t    37 |  64% 1.25 | -0.003 -0.309 (-0.114) -0.022 | -0.334 -0.331, -0.336
+  penance   77 |  68% 1.27 | -0.093 -0.068 (-0.020) -0.032 | -0.193 -0.184, -0.192
+  cusum    101 |  65% 1.16 | -0.062 -0.151 (-0.050) -0.040 | -0.253 -0.237, -0.244
+2013-2025, strategies in at least 12 months and out at least 12: number | share out, wildness out / in | price of being out, what the rule knows (rho), calm | formula, measured, after charges
+  past1    198 |  48% 0.98 | -0.043 +0.065 (+0.027) -0.006 | +0.016 +0.016, -0.163
+  past3    198 |  47% 0.99 | -0.037 +0.034 (+0.013) -0.003 | -0.006 -0.007, -0.103
+  past6    198 |  45% 1.01 | -0.029 +0.071 (+0.030) -0.002 | +0.040 +0.040, -0.023
+  past12   198 |  42% 1.03 | -0.022 +0.054 (+0.022) +0.001 | +0.033 +0.033, -0.010
+  past24   191 |  40% 1.09 | -0.010 -0.003 (-0.002) +0.002 | -0.011 -0.011, -0.040
+  past36   174 |  40% 1.16 | -0.003 -0.043 (-0.019) -0.002 | -0.048 -0.045, -0.074
+  past60   160 |  39% 1.15 | -0.003 -0.066 (-0.033) -0.002 | -0.071 -0.070, -0.091
+  past120  115 |  39% 1.14 | +0.006 -0.109 (-0.052) -0.015 | -0.118 -0.116, -0.138
+  sum12    128 |  16% 1.13 | -0.001 +0.032 (+0.020) +0.001 | +0.032 +0.032, +0.007
+  fall     139 |  13% 1.12 | -0.004 +0.023 (+0.017) +0.002 | +0.022 +0.022, +0.009
+  mean36    54 |  64% 1.61 | -0.079 -0.053 (-0.016) +0.013 | -0.119 -0.118, -0.125
+  mean60    85 |  59% 1.64 | -0.069 -0.104 (-0.039) -0.002 | -0.175 -0.172, -0.178
+  live_t    20 |  51% 1.50 | -0.045 -0.304 (-0.120) -0.078 | -0.428 -0.425, -0.432
+  penance   55 |  54% 1.50 | -0.078 -0.087 (-0.034) +0.007 | -0.159 -0.160, -0.165
+  cusum     68 |  51% 1.49 | -0.058 -0.096 (-0.037) +0.003 | -0.151 -0.152, -0.157
+  one strategy, one rule, one window at a time (3561): correlation of formula and measure 0.998, mean distance 0.0029
+the 200-day rule on the stock market, by day: share out, wildness out / in | price of being out, what the rule knows (rho), calm | formula, measured; share of the gain kept, share of the squared moves borne
+  United States all the read |  26% 2.22 | -0.060 -0.038 (-0.005) +0.137 | +0.040 +0.040; 66%, 36%
+  United States 2013-2026    |  16% 2.39 | -0.066 -0.098 (-0.015) +0.204 | +0.040 +0.040; 73%, 48%
+  Europe        all the read |  29% 1.83 | -0.060 +0.088 (+0.010) +0.122 | +0.150 +0.150; 91%, 43%
+  Europe        2013-2026    |  28% 1.65 | -0.069 -0.020 (-0.002) +0.080 | -0.009 -0.009; 68%, 48%
+  Japan         all the read |  42% 1.39 | -0.038 -0.012 (-0.001) +0.020 | -0.031 -0.031; 52%, 42%
+  Japan         2013-2026    |  27% 1.38 | -0.069 -0.281 (-0.034) +0.015 | -0.335 -0.335; 24%, 59%
+  Asia-Pacific  all the read |  31% 1.71 | -0.074 +0.215 (+0.024) +0.152 | +0.293 +0.293; 110%, 43%
+  Asia-Pacific  2013-2026    |  33% 1.62 | -0.056 +0.029 (+0.003) +0.066 | +0.039 +0.039; 75%, 44%
+rho needed to gain nothing when the periods out are as wild as the others, by yearly Sharpe held (0.2, 0.5, 1, 3), out a quarter / a half of the time
+  a month: 0.2: 0.015 / 0.024; 0.5: 0.039 / 0.060; 1: 0.077 / 0.120; 3: 0.232 / 0.359
+  a day: 0.2: 0.003 / 0.005; 0.5: 0.008 / 0.013; 1: 0.017 / 0.026; 3: 0.051 / 0.078
+wildness needed when the rule knows nothing of the mean: out 5% 1.43, out 10% 1.45, out 25% 1.53, out 50% 1.73

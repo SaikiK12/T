@@ -287,3 +287,5 @@ R571,OTHER,-0.7,primary,fresh,(2x costs; 4;117 trades; 270 weeks; t −0.7),,,,,
 R572,OTHER,,none,fresh,On the 20 months after the paper it loses 3.3 a day,,,,,
 R573,PASS,2.54,primary,unclear,(t 2.54; needed 1.66),1.4,2.54,yes,,
 R575,OTHER,,none,unclear,currencies OPEN; coins NOT AGE,,,,,
+R576,OTHER,,none,unclear,size and stop STATIC STAYS; hold and retire NO RULE; share and trust OPEN,,,,,
+R577,OTHER,0.5,primary,fresh,+0.051; error 0.109; t 0.5: OPEN,2.6,0.5,,0.301,0.051

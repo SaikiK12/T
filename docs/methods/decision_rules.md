@@ -25,35 +25,39 @@ risk-free rate divided by its volatility, per year unless said.
 
 **The sentence to keep:** almost no rule in this table is shown on new data, after costs and after its own publication at once. That is what R576 and R577 measured.
 
-## What we measured ourselves (read 2026-12-23): the rule to use today
-R576: 201 published stock strategies, only the months after their papers; the rule picked on the months to 2012, read once in 2013-2025 ([findings](../../experiments/rulebook_v1/FINDINGS.md)). R577: four stock markets
-([findings](../../experiments/market_rule_v1/FINDINGS.md)). Gains in yearly Sharpe, after the rule's own trades.
+## What we measured ourselves (read 2026-12-23)
+R576: 201 published stock strategies, only the months after their papers; the rule picked on the months to 2012, read once in 2013-2025 ([findings](../../experiments/rulebook_v1/FINDINGS.md)). R577: four stock markets; the rule picked on the United States of 1927-1999, read once from 2000 there and from
+1991 in Europe, Japan and Asia-Pacific ([findings](../../experiments/market_rule_v1/FINDINGS.md)). Gains in yearly Sharpe, after the rule's own trades. **A word speaks of the picked rule only: the others are not ruled out, they wait for fresh data.**
 
-| Decision | Best rule before 2013 | Its gain after (error) | Word | **Do** |
-|---|---|---:|---|---|
-| Size of one strategy | less when the last 12 months are wild | −0.03 (0.03) | static stays | **keep one size** |
-| Hold or leave, on its past gains | none of 15 | not read | no rule | **stay** |
-| Stop after a bad month | out one month | −0.01 (0.01) | static stays | **no stop on the strategy's own gain** |
-| Retire on its own record | none of 5 | not read | no rule | **retire when the payer goes, not when it loses** |
-| Share the money | mean-variance, shrunk inputs | +0.12 (0.20) | open | **equal risk** by default; not decided |
-| Which backtest to believe | the third with the highest t | +0.08 (0.05) | open | **the higher t** by default; not decided |
-| What is left of a backtest | | 39% of the paper's gain (firms of some size), 42% (all) | measured | **cut a published gain by 60%** before any cost |
-| Hold the stock market | in above the 200-day mean | +0.05 (0.11) | open | **hold; choose the size by the fall you can bear** |
+| Decision | Rule picked | Its gain when read (error) | Largest gain that may still hide | Word | What we do until something better is shown |
+|---|---|---:|---:|---|---|
+| Size of one strategy | less when the last 12 months are wild | −0.03 (0.03) | +0.02 | static stays | one size |
+| Hold or leave, on its past gains | none: 15 rules lost to 2012 | not read | not known | no rule | stay; the test could see only a momentum of the published size |
+| Stop after a bad month | out one month | −0.01 (0.01) | +0.01 | static stays | no stop on the strategy's own gain; it acted in 3% of months, so it says little of harder stops |
+| Retire on its own record | none: 5 rules lost to 2012 | not read | not known | no rule | could not win here (a dead strategy that pays zero costs nothing). Our practice, not tested: retire when the payer goes |
+| Share the money | mean-variance, shrunk inputs | +0.12 (0.20) | +0.48 | open | equal risk |
+| Which backtest to believe | the third with the highest t | +0.08 (0.05) | +0.17 | open | all alike, after the cut below |
+| What is left of a backtest | | 39% of the paper's gain (firms of some size), 42% (all) | | measured | cut a published gain by 60%, before any cost |
+| Hold the stock market | in above the 200-day mean | +0.05 (0.11); from 2000 only, +0.02 (0.12) | +0.23 | open | hold; choose the size by the fall you can bear |
 
-## The formula: what a switch must know
-A rule that is out a share q of the time gains, in yearly Sharpe and before its trades, **√N · ρ · √q − S · (1 − √(1 − q))**. S: yearly Sharpe held; ρ: correlation between being in (1 or 0) and the gain of the same period; N: periods a year.
-Said otherwise, the Sharpe while in must exceed S ÷ √(1 − q).
-- Checked on 5,632 cases of R576 (correlation of formula and measure 0.96; `python scripts/learnability.py out`, printed in [the outputs](adaptive_policy_outputs.txt)). Simple algebra; the nearest named works are William Sharpe, 1975, and Winfried Hallerbach, 2014, on the skill a
-  timer needs (neither read in full).
-- **ρ needed to gain nothing,** for a switch read each day that is out a quarter, then half of the time:
+## The formula: what a switch must know, or avoid
+A rule that is out a share q of the time has, before its trades, the yearly Sharpe **k·(√N·ρ·√q + S·√(1 − q))**, with k = √(1 − q + q·x²). S: yearly Sharpe held; ρ: correlation between being in (1 or 0) and the gain of the same period; x: volatility of the periods out ÷ volatility of the periods in; N: periods a year.
+- **In one line, for any rule of size on something that gains:** it wins when the share of the gain it keeps is above the square root of the share of the squared moves it bears. Keep 90% of the gain, and the rule must avoid at least 19% of the squared moves.
+- **Three terms:** the price of being out, −S·(1 − √(1 − q)); what the rule knows of the mean, √N·ρ·√q; the calm it buys when it leaves periods wilder than the rest. It is bookkeeping, not a forecast. Against the measure: correlation 0.998 on 3,561 cases of R576, 0.0001 of distance on the 200-day rule
+  (`python scripts/learnability.py out`, printed in [the outputs](adaptive_policy_outputs.txt)). A critic found the third term missing in the first version, which was wrong by up to 0.2 on the stock market. Simple algebra; the nearest named works are William Sharpe, 1975, and Winfried Hallerbach, 2014 (neither read in full).
+- **What a rule needs to gain nothing,** if it knows only one thing:
 
-| Yearly Sharpe held | 0.2 | 0.5 | 1 | 3 |
-|---|---:|---:|---:|---:|
-| Out a quarter | 0.003 | 0.008 | 0.017 | 0.051 |
-| Out half | 0.005 | 0.013 | 0.026 | 0.078 |
+| | Out 10% | Out a quarter | Out half |
+|---|---:|---:|---:|
+| It knows the mean, not the wild days: ρ **a day**, yearly Sharpe held 0.2 | 0.002 | 0.003 | 0.005 |
+| … Sharpe 1 | 0.010 | 0.017 | 0.026 |
+| … Sharpe 3 | 0.031 | 0.051 | 0.078 |
+| It knows the wild days, not the mean: they must be wilder by | 1.45 | 1.53 | 1.73 |
 
-- **So a dynamic rule is cheap on a weak strategy and dear on a good one.** Before any regime filter, stop or "stand aside" rule is tested here, its q and the S of the book give the ρ it needs; the last month of a published strategy gave 0.08 a month before 2013 and 0.03 since.
-- It is why the carry keeps a static rule and learns only from the payment, which is known in advance.
+- Measured: the last month of a published strategy knew ρ = 0.08 **a month** before 2013 and 0.03 since (needed at a Sharpe of 0.2: 0.02), and nothing of the wild months: the charge took all of it. The 200-day rule on the stock market leaves days 1.4 to 2.2 times wilder than the others, and that calm is most of its gain
+  before trades; it knew nothing of the mean in the United States and Japan, something in Europe and Asia-Pacific, and nothing or next to nothing anywhere since 2013.
+- **So a rule that times the mean is cheap to try on a weak strategy and dear on a good one; a rule that leaves the wild days needs days that are 1.5 times wilder and no better paid.** Before a filter, a stop or a "stand aside" rule is tested here, its q, x and the book's S say what it must know. A book paid *because* the days are wild
+  (the funding carry: R810, less size in wild months cost 0.72 bp a day) fails on both.
 
 ## Subjects this lab had never opened, with the names
 The full notes (22 subjects, formulas, sources) are in [scout_names.md](../reviews/room_20261222/scout_names.md); the readings behind the table above in [reader_rules.md](../reviews/room_20261222/reader_rules.md).
@@ -64,7 +68,7 @@ The full notes (22 subjects, formulas, sources) are in [scout_names.md](../revie
 | Split-off exchange offers, holders of under 100 shares served first | no paper found; deals logged by the My Money Blog | swap 99 shares of the parent for about 107 $ of the subsidiary per 100 $ | +7.4% to +18.3% on three deals in 10 to 23 days (read; the blogger chose the deals) | **closed, by access:** in 2024 a holder outside America had to certify an exemption at home; the 2026 offer is not open to retail holders of the European Economic Area (prospectus and offer page read) |
 | Rights issues: shareholders forget or sell cheap | Clifford Holderness, Jeffrey Pontiff, 2016; Massimo Massa, Theo Vermaelen, Moqi Xu, 2013; Elias Rantapuska, Samuli Knüpfer, 2008 | right = (S − K)/(N + 1); buy it below, subscribe | rights 15% too cheap in Finland, 1995-2002 (read); no later measure of the buyer's gain | open to us; needs the price history of French rights |
 | Dividend in new shares at up to 10% off | Isabel Feito-Ruiz, Luc Renneboog, Cara Vansteenkiste, 2020 | take shares when S > K at the end of the window | 3% dividend × 10% off = 0.3% of the position (a guess) | open, small: 5 to 20 € a year |
-| Catastrophe bonds | no paper; index makers | spread − expected loss − fee | a fund hedged in euros, 2021-2026: +4.2% a year over cash after its fee, that is 1.15 bp a day (error 0.6 on six years); from now about 0.4 (computed from the fund's page and the ECB's rate) | **closed at 2,000 €, by access:** the hedged classes start at 10,000 €; the one listed fund carries the dollar. Opens with more capital (CATB1, [register](../reviews/open_questions.md)) |
+| Catastrophe bonds | no paper; index makers | spread − expected loss − fee | a fund hedged in euros, 2021-2026: +4.2% a year over cash after its fee, 1.15 bp a day (error 0.6 on six years); 2023 to 2025 make it, the three other years average 0.5%; from now about 0.4 (computed from the fund's page and the ECB's rate; one surviving fund, picked today) | **closed at 2,000 €, by access:** the hedged classes start at 10,000 €; the one listed fund carries the dollar. Opens with more capital (CATB1, [register](../reviews/open_questions.md)) |
 | Insiders who do not trade by the calendar | Lauren Cohen, Christopher Malloy, Lukasz Pomorski, 2012 | follow their buys, skip those who trade the same month each year | 0.82% a month, long and short, in the paper (summary); nothing found after | open to us; the scout expects zero |
 | Big short sellers' public declarations | Charles Jones, Adam Reed, William Waller, 2016; Stephan Jank, Christoph Roling, Esad Smajlbegovic, 2021 | avoid a stock after a declaration | −5.2% over 90 days (summary) | as a filter for a holder only |
 | Even weeks after a Federal Reserve meeting | Anna Cieslak, Adair Morse, Annette Vissing-Jorgensen, 2019 | hold shares in weeks 0, 2, 4, 6 | 2014-2016 +19 bp a day (t 3.0); **2017-2026 −4 bp (t −0.9)** (computed) | dead |

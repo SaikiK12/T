@@ -61,43 +61,69 @@ def fit_edge(b, lives=(5, 10, 20, 40, 80, 160, 320, 640), ratio=np.geomspace(.01
     return lives[i], ratio[j], ll[i, j] - flat, ll
 
 
-def out_gain(S, q, rho, N):
-    """Yearly Sharpe gained by a rule that is out a share q of the time (cash counts for zero), before its trades. S: yearly Sharpe held;
-    rho: correlation between being in (1 or 0) and the gain of the same period; N: periods a year. Exact when the periods in and out are
-    equally wild and the mean of one period is small beside its deviation; it says the Sharpe while in must exceed S / sqrt(1 - q)."""
-    return np.sqrt(N) * rho * np.sqrt(q) - S * (1 - np.sqrt(1 - q))
+def out_gain(S, q, rho, N, wild=1.0):
+    """Yearly Sharpe gained by a rule that is out a share q of the time (cash counts for zero), before its trades. S: yearly Sharpe held; rho:
+    correlation between being in (1 or 0) and the gain of the same period; N: periods a year; wild: volatility of the periods out / of the
+    periods in. Exact when the mean of one period is small beside its deviation. With wild = 1 it is sqrt(N) rho sqrt(q) - S (1 - sqrt(1 - q))."""
+    return np.sqrt(1 - q + q * wild ** 2) * (np.sqrt(N) * rho * np.sqrt(q) + S * np.sqrt(1 - q)) - S
 
 
 def out_needed(S, q, N):
-    """The correlation at which such a rule gains nothing."""
+    """The correlation at which such a rule gains nothing when the periods out are as wild as the others."""
     return S * (1 - np.sqrt(1 - q)) / np.sqrt(N * q)
 
 
-def out_table(folder):
-    """Formula against measure, before charges, for the sixteen in-or-out rules of R576."""
-    from run_rulebook import FIRST, MIN_LIVE, RULES, load as published, prepare
-    strats, real, said = prepare(published(folder)), [], []
+def wild_needed(q):
+    """How much wilder the periods out must be for a rule that knows nothing of the mean (rho = 0) to gain nothing."""
+    return np.sqrt((2 - q) / (1 - q))
+
+
+def parts(on, r, N):
+    """Share out, rho, wildness, Sharpe held, gain measured; then the gain cut in three: price of being out, what the rule knows, calm."""
+    on = np.asarray(on, float)
+    q, S, x = 1 - on.mean(), r.mean() / r.std() * np.sqrt(N), on * r
+    rho, wild = np.corrcoef(on, r)[0, 1], r[on == 0].std() / r[on > 0].std()
+    price, flat = -S * (1 - np.sqrt(1 - q)), out_gain(S, q, rho, N)
+    return q, rho, wild, S, x.mean() / x.std() * np.sqrt(N) - S, price, flat - price, out_gain(S, q, rho, N, wild) - flat
+
+
+def out_table(folder, stocks):
+    """Formula against measure, before charges: the sixteen in-or-out rules of R576 (months, strategies) and the 200-day rule of R577 (days)."""
+    import run_market_rule as market
+    from run_rulebook import FIRST, MIN_LIVE, RULES, load as published, net, prepare
+    head = "share out, wildness out / in | price of being out, what the rule knows (rho), calm | formula, measured"
+    strats, every = prepare(published(folder)), []
     rules = [(k, f) for d in ("hold", "stop", "retire") for k, f in RULES[d].items() if k.startswith(("past", "mean", "sum", "fall", "month", "live", "pen", "cus"))]
     for label, (lo, hi) in {"live months to 2012": FIRST, "2013-2025": (2013 * 12, 2026 * 12)}.items():
-        print(f"{label}: share of months out | price of being out, what the rule knows (rho a month) | formula, measured")
+        print(f"{label}, strategies in at least 12 months and out at least 12: number | {head}, after charges")
         for name, rule in rules:
             rows = []
             for s in strats:
                 k = (np.arange(len(s["r"])) >= s["n0"]) & (s["m"] >= lo) & (s["m"] < hi)
-                if k.sum() < MIN_LIVE:
+                w = np.asarray(rule(s), float)
+                if k.sum() < MIN_LIVE or min(w[k].sum(), (1 - w[k]).sum()) < 12:
                     continue
-                r, on = s["r"][k], np.asarray(rule(s), float)[k]
-                q, S, x = 1 - on.mean(), r.mean() / r.std(ddof=1) * np.sqrt(12), on * r
-                rho = np.corrcoef(on, r)[0, 1] if 0 < q < 1 else 0.
-                rows.append((q, rho, -S * (1 - np.sqrt(1 - q)), out_gain(S, q, rho, 12), (x.mean() / x.std(ddof=1) * np.sqrt(12) if x.any() else 0.) - S))
-            a = np.array(rows)
-            said, real = said + list(a[:, 3]), real + list(a[:, 4])
-            q, rho, price, f, g = a.mean(0)
-            print(f"  {name:8s} {q:4.0%} | {price:+.3f} {f - price:+.3f} ({rho:+.3f}) | {f:+.3f} {g:+.3f}")
-    print(f"one strategy, one rule, one window at a time ({len(said)}): correlation of formula and measure {np.corrcoef(said, real)[0, 1]:.2f}, mean gap {np.mean(np.array(real) - said):+.4f}")
-    print("correlation needed to gain nothing, by yearly Sharpe held (0.2, 0.5, 1, 3), out a quarter / a half of the time")
+                a, b = net(s, w)[k[s["n0"]:]], net(s, np.ones(len(w)))[k[s["n0"]:]]                     # net() starts at the first live month
+                rows.append((*parts(w[k], s["r"][k], 12), (a.mean() / a.std() - b.mean() / b.std()) * np.sqrt(12)))
+            if len(rows) < 20:
+                continue
+            every += rows
+            q, rho, wild, S, real, price, knows, calm, paid = np.mean(rows, 0)
+            print(f"  {name:8s} {len(rows):3d} | {q:4.0%} {wild:.2f} | {price:+.3f} {knows:+.3f} ({rho:+.3f}) {calm:+.3f} | {price + knows + calm:+.3f} {real:+.3f}, {paid:+.3f}")
+    a = np.array(every)
+    print(f"  one strategy, one rule, one window at a time ({len(a)}): correlation of formula and measure {np.corrcoef(a[:, 5:8].sum(1), a[:, 4])[0, 1]:.3f}, mean distance {np.abs(a[:, 5:8].sum(1) - a[:, 4]).mean():.4f}")
+    print(f"the 200-day rule on the stock market, by day: {head}; share of the gain kept, share of the squared moves borne")
+    for name in market.FILES:
+        d, e, f = market.load(stocks, name)
+        w = market.exposure("average200", e, f, d)
+        for label, lo, hi in (("all the read", 20000101 if name == "United States" else 19910701, 99999999), ("2013-2026", 20130101, 99999999)):
+            k = (d >= lo) & (d < hi)
+            q, rho, wild, S, real, price, knows, calm = parts(w[k], e[k], 252)
+            print(f"  {name:13s} {label:12s} | {q:4.0%} {wild:.2f} | {price:+.3f} {knows:+.3f} ({rho:+.3f}) {calm:+.3f} | {price + knows + calm:+.3f} {real:+.3f}; {(w[k] * e[k]).sum() / e[k].sum():.0%}, {(w[k] * e[k] ** 2).sum() / (e[k] ** 2).sum():.0%}")
+    print("rho needed to gain nothing when the periods out are as wild as the others, by yearly Sharpe held (0.2, 0.5, 1, 3), out a quarter / a half of the time")
     for N, word in ((12, "a month"), (252, "a day")):
         print(f"  {word}: " + "; ".join(f"{S:g}: {out_needed(S, .25, N):.3f} / {out_needed(S, .5, N):.3f}" for S in (.2, .5, 1, 3)))
+    print("wildness needed when the rule knows nothing of the mean: " + ", ".join(f"out {q:.0%} {wild_needed(q):.2f}" for q in (.05, .1, .25, .5)))
 
 
 def certify():
@@ -392,6 +418,7 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("do", choices=("certify", "panel", "days", "hours", "fees", "out"))
     a.add_argument("--data", type=Path, default=ROOT / "data/osap_202610")
+    a.add_argument("--stocks", type=Path, default=ROOT / "data/french_202610")
     a.add_argument("--cache", type=Path)
     a.add_argument("--placebo", type=int, default=0, help="a seed; 0 reads the true returns")
     a.add_argument("--fill", choices=("close", "skip", "average"), default="average", help="fees: at the close, at the next close, at the next hour's average")
@@ -400,7 +427,7 @@ if __name__ == "__main__":
     if a.do == "certify":
         certify()
     elif a.do == "out":
-        out_table(a.data)
+        out_table(a.data, a.stocks)
     elif a.do == "panel":
         panel(a.cache)
     elif a.do == "fees":

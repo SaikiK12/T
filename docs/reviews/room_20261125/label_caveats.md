@@ -203,3 +203,5 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R572 noise_area_v1** (2026-12-22): NULL and AGAINST (`experiments/noise_area_v1/FINDINGS.md:1`).
 - **R573 big_trend_v1** (2026-12-22): PASS on 2011-2019, not a new proof after Kiro's R800; worn since 2022 (`experiments/big_trend_v1/FINDINGS.md:1`).
 - **R575 trend_age_v1** (2026-12-22): coins NOT AGE, currencies OPEN (`experiments/trend_age_v1/FINDINGS.md:1`).
+- **R576 rulebook_v1** (2026-12-23): `size` and `stop` STATIC STAYS, `hold` and `retire` NO RULE (`retire` could not win by construction), `share` and `trust` OPEN (`experiments/rulebook_v1/FINDINGS.md:1`).
+- **R577 market_rule_v1** (2026-12-23): OPEN; in the years that share nothing with the choice +0.015 of yearly Sharpe (`experiments/market_rule_v1/FINDINGS.md:1`).
