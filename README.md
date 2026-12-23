@@ -68,9 +68,15 @@ docs/                                780  reading guides, rules, method dossiers
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        117  one provenance record per data folder
   reviews/                           496  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+docs/                                782  reading guides, rules, method dossiers, reviews and provenance
+  archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
+  guides/                             13  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
+  methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
+  provenance/                        118  one provenance record per data folder
+  reviews/                           497  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4622  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 149  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4652  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 152  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            494  received sources, research designs and prototypes
@@ -81,8 +87,9 @@ research/                            494  received sources, research designs and
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             755  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             760  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               584  unittest suite, one module per script or lab module
+tests/                               588  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -91,6 +98,8 @@ package.json                              Node scripts for server.ts
 README.md                                 this page: the index
 requirements-net.in                       network dependencies (source)
 requirements-net.lock                     network dependencies (hashed lock)
+requirements-pytest.in                    pytest for the pytest-style test modules (source)
+requirements-pytest.lock                  pytest for the pytest-style test modules (hashed lock, read by checks.yml)
 requirements-test.in                      test dependencies (source)
 requirements-test.lock                    test dependencies (hashed lock, read by the workflows)
 rust-toolchain.toml                       Rust toolchain for engine/
@@ -462,6 +471,9 @@ Read by task, not the whole list.
   - [Deep resting bids on Kraken crash days inside the 20% collar, unhedged and Binance-hedged with trade-tape fills: R880 NULL, negative skew, worst day 2025-10-10 (2026-12-23, French summary)](docs/reviews/deepbid_20261223.md)
   - [Convex sizing on the trend book: Turtle pyramiding on R800's BTC/ETH signals (R881 gate-0 PASS0 on 2013-2019, nothing since 2021-05) and the price of trend as a lookback straddle at Deribit DVOL (dear on BTC, not timeable) (2026-12-23, French summary)](docs/reviews/convex_sizing_20261223.md)
   - [Owner checks from public documents: 8 allocator checks and 8 later ones with quotes, confidence and the account screen to confirm, check order, Kraken Pro vs app fees, the UK MTF behind the 10x question, French tax of perps (150 VH bis, 150 ter, BNC) (2026-12-23, French first)](docs/reviews/owner_checks_20261223.md)
+  - [Investor attention from Wikipedia pageviews (Liu-Tsyvinski with an unrevised input): 19 coin articles 2015-2026, next-week and 4-8 week returns, long/flat BTC/ETH perp book vs always-long and R800 trend, R863 NULL0 (2026-12-23, French summary)](docs/reviews/attention_20261223.md)
+  - [Sizing the real two-direction carry book: CPPI NULL0, G3 collateral pre-positioning NULL0, exact Kelly at the 3x cap (half Kelly 1.5x), the owner's barbell (about 4% of the stake, +9 EUR/yr at 10k) and the level-gap correction of CARRY_KHL (2026-12-23, French summary)](docs/reviews/sizing_20261223.md)
+  - [House vaults against market-making theory: HLP/LLP returns on realised variance (LVR) and liquidations, R891 NULL, real-time deposit rule NULL, LLP earns more and risks more on volatile days (2026-12-23, French summary)](docs/reviews/vault_lvr_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

@@ -874,8 +874,65 @@ def rates(_args):
     print(json.dumps(out, indent=1))
 
 
+def run_barbell(args):
+    """M934, the owner's barbell (SIZING, experiments/x_sizing_v1 R874): core = the EUR ladder after tax, sleeve =
+    CARRY_KHL alone at --barbell-leverage in the v2 scenarios (EUR after tax, the same hooks as run), sized by
+    lab.allocator.barbell_weight so that its 99% one-year loss is at most the core's yearly interest. The carry mean
+    is evaluated at the sleeve's own capital (fixed point, at most 6 passes). Paper only. Writes barbell.json."""
+    o = v2_options(args)
+    pop = load_population()
+    rates = json.loads(RATES.read_text())
+    checks = load_checks(args.owner_checks)
+    post = posteriors(pop)
+    L = float(args.barbell_leverage)
+    ladder = ladder_spec(rates, o["lep"])
+    core = lambda a: al.ladder_interest(a, ladder)  # noqa: E731
+    table = capacity_table() if o["capacity"] else None
+    tc = al.transfer_cost_fn(o["transfers"], rates["eurusd"]["last_close"]) if o["transfers"] else None
+    rows = []
+    for stake in sorted(set(STAKES_V2) | set(args.stake or [])):
+        books, shocks, crash, basket, *_ = build_v2(pop, post, checks, rates, stake, o)
+        fx_sd = rates["eurusd"]["daily_sd"] * math.sqrt(rates["eurusd"]["days_per_year"])
+        base = al.scenario_base(books, shocks, crash, basket, S=args.S, seed=SEED, fx_sd_annual=fx_sd)
+        carry = books[0]
+        w, passes = 0.10, 0
+        for passes in range(1, 7):
+            m = carry.m
+            if table:
+                m = al.size_adjusted_mean(m, R510_NETTED, al.grid_cost(table, max(w, 0.01) * stake, L), L)
+            if tc:
+                m = m - tc(max(w, 0.01) * stake, L) / L
+            r = al.book_returns(carry, base, L, m, carry.v)
+            R = al.eur_after_tax(r[:, None], base["fx"], [o["usd_share"]["CARRY_KHL"]], FLAT_TAX)[:, 0] if o["eur"] \
+                else r
+            q99 = float(np.quantile(-R, 0.99))
+            new = al.barbell_weight(q99, stake, core)
+            done = abs(new - w) < 0.002
+            w = new
+            if done:
+                break
+        rows.append({"stake_eur": stake, "leverage": L, "q99_sleeve": q99, "q95_sleeve": float(np.quantile(-R, 0.95)),
+                     "carry_m_at_1x_bp_day": m, "passes": passes, **al.barbell_stats(R, w, stake, core)})
+    js = {"schema": "barbell/1", "generated_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+          "seed": SEED, "S": args.S, "sleeve": "CARRY_KHL", "leverage": L, "ladder": ladder, "rule":
+          "w x stake x q99(sleeve, 1 y) <= after-tax interest of the core (1 - w) x stake", "rows": rows,
+          "source": "experiments/x_sizing_v1 (R874); lab.allocator.barbell_weight / barbell_stats"}
+    out = Path(args.out_dir) if args.out_dir else OUT
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "barbell.json").write_text(json.dumps(js, indent=1, default=float) + "\n")
+    for x in rows:
+        print(f"{x['stake_eur']:>8,.0f} EUR  sleeve {100 * x['w']:5.1f}% @{L:g}x  q99 {100 * x['q99_sleeve']:5.1f}%  "
+              f"EUR/yr {x['eur_yr']:8.1f} (ladder {x['ladder_alone_eur']:7.1f}, +{x['over_ladder_eur_yr']:6.1f})  "
+              f"P(loss) {100 * x['p_loss_1y']:4.1f}%  1-in-20 {x['one_in_20_loss_eur']:7.1f}  "
+              f"1-in-100 {x['one_in_100_loss_eur']:7.1f}  P(beat) {100 * x['p_beat_ladder']:4.1f}%")
+    print(f"wrote {out}/barbell.json")
+    return js
+
+
 def run_cmd(args):
     global OUT
+    if getattr(args, "barbell", False):
+        return run_barbell(args)
     if args.legacy:
         if args.out_dir:
             OUT = Path(args.out_dir)
@@ -907,6 +964,10 @@ def main(argv=None):
     r.add_argument("--lep", action="store_true", help="the owner is LEP-eligible (2.5%% tax-free to 10,000 EUR)")
     r.add_argument("--block", type=int, help="bootstrap block of CARRY_KHL in days (default: its episode life)")
     r.add_argument("--no-radar", action="store_true", help="ANNOUNCE hook off (no radar caps)")
+    r.add_argument("--barbell", action="store_true", help="M934 barbell only: ladder core + CARRY_KHL sleeve sized so "
+                   "its 99%% one-year loss <= the core's yearly interest (writes barbell.json; run's outputs untouched)")
+    r.add_argument("--barbell-leverage", type=float, default=1.5,
+                   help="sleeve leverage (default 1.5 = T3's half Kelly at the 3x venue cap, x_sizing_v1)")
     r.set_defaults(fn=run_cmd)
     sub.add_parser("rates").set_defaults(fn=rates)
     sub.add_parser("tails").set_defaults(fn=tails)

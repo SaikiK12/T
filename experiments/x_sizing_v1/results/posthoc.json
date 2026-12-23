@@ -1,0 +1,140 @@
+{
+ "crash_stress": {
+  "wick": 0.438,
+  "net_kraken_share": {
+   "mean": 0.08855218855218855,
+   "p05": -0.3,
+   "p95": 0.6,
+   "max_abs": 0.7
+  },
+  "rows": [
+   {
+    "L": 1.5,
+    "dist_kraken": 0.4772935709298915,
+    "dist_hl": 0.5275349994488276,
+    "days_liquidated_share": 0.0,
+    "one_direction_liquidated": false
+   },
+   {
+    "L": 2.0,
+    "dist_kraken": 0.3348136249822838,
+    "dist_hl": 0.370057164454103,
+    "days_liquidated_share": 0.0,
+    "one_direction_liquidated": true
+   },
+   {
+    "L": 3.0,
+    "dist_kraken": 0.1923336790346759,
+    "dist_hl": 0.21257932945937857,
+    "days_liquidated_share": 0.18855218855218855,
+    "one_direction_liquidated": true
+   }
+  ]
+ },
+ "t1_posterior_level": [
+  {
+   "policy": "const_1",
+   "mean_1y": 0.061678949013579676,
+   "q95_loss_1y": -0.007308511811455706,
+   "q99_loss_1y": 0.012343136851864181,
+   "p_loss_1y": 0.0286,
+   "p_breach_1y": 0.00055,
+   "liq_per_year": 0.0034
+  },
+  {
+   "policy": "const_1.5",
+   "mean_1y": 0.09304872974402136,
+   "q95_loss_1y": -0.00943171714178353,
+   "q99_loss_1y": 0.02371790292705991,
+   "p_loss_1y": 0.03235,
+   "p_breach_1y": 0.0028,
+   "liq_per_year": 0.0096
+  },
+  {
+   "policy": "const_2",
+   "mean_1y": 0.12375916623781247,
+   "q95_loss_1y": -0.007674953182760292,
+   "q99_loss_1y": 0.05257020639001658,
+   "p_loss_1y": 0.0393,
+   "p_breach_1y": 0.01215,
+   "liq_per_year": 0.0264
+  },
+  {
+   "policy": "cppi_m3",
+   "mean_1y": 0.01730230953646654,
+   "q95_loss_1y": -0.0016017456435987551,
+   "q99_loss_1y": 0.003984482913934583,
+   "p_loss_1y": 0.0326,
+   "p_breach_1y": 5e-05,
+   "liq_per_year": 0.0002
+  },
+  {
+   "policy": "cppi_m4",
+   "mean_1y": 0.022725082307240883,
+   "q95_loss_1y": -0.0017033181318303677,
+   "q99_loss_1y": 0.0056733921395850425,
+   "p_loss_1y": 0.0353,
+   "p_breach_1y": 5e-05,
+   "liq_per_year": 0.00045
+  },
+  {
+   "policy": "cppi_m20.4",
+   "mean_1y": 0.08199603813479432,
+   "q95_loss_1y": 0.02354151761707393,
+   "q99_loss_1y": 0.056528426781622225,
+   "p_loss_1y": 0.1168,
+   "p_breach_1y": 0.00445,
+   "liq_per_year": 0.01805
+  }
+ ],
+ "barbell_q99_drivers": [
+  {
+   "L": 1.5,
+   "case": "all shocks",
+   "q95": 0.0678614539380387,
+   "q99": 0.42695877979368674,
+   "p_loss_gt_20pct": 0.02515,
+   "shock_names": [
+    "hyperliquid_failure",
+    "kraken_failure",
+    "lighter_failure",
+    "orderly_failure",
+    "extended_failure",
+    "llp_drain",
+    "hlp_drain"
+   ]
+  },
+  {
+   "L": 1.5,
+   "case": "no venue shocks",
+   "q95": 0.04106204094966475,
+   "q99": 0.08692380296940208,
+   "p_loss_gt_20pct": 0.0001,
+   "shock_names": []
+  },
+  {
+   "L": 2.0,
+   "case": "all shocks",
+   "q95": 0.09998514604582398,
+   "q99": 0.40994131138369655,
+   "p_loss_gt_20pct": 0.0274,
+   "shock_names": [
+    "hyperliquid_failure",
+    "kraken_failure",
+    "lighter_failure",
+    "orderly_failure",
+    "extended_failure",
+    "llp_drain",
+    "hlp_drain"
+   ]
+  },
+  {
+   "L": 2.0,
+   "case": "no venue shocks",
+   "q95": 0.056458589268101496,
+   "q99": 0.1371705088589189,
+   "p_loss_gt_20pct": 0.00335,
+   "shock_names": []
+  }
+ ]
+}
