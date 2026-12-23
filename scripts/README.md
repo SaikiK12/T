@@ -555,7 +555,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (211)
+## Tools and everything else (212)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -612,6 +612,7 @@ line is the first line of the script's own docstring.
 - [`edge_map.py`](edge_map.py): Generate docs/EDGE_MAP.md: every queued method and registered round placed in one edge family.
 - [`edge_survival.py`](edge_survival.py): Edge survival: the life cycle of cross-venue funding-gap episodes (EDGESURVIVAL, 2026-12-22).
 - [`eea_yield_uplift.py`](eea_yield_uplift.py): Collateral yield on an R510-type carry book (Kraken EEA long + Hyperliquid short), from official terms (EEAYIELD unit, 2026-12-22; docs/reviews/eea_yield_20261222.md).
+- [`eur_base.py`](eur_base.py): EUR-base hurdle and currency implementation for a French resident (EURBASE, 2026-12-23; lab/eur_base.py).
 - [`event_journal.py`](event_journal.py): Shared engine of the point-in-time event recorders (record_listings.py, record_tradfi_calendar.py).
 - [`eventdrift_calendar.py`](eventdrift_calendar.py): EIA release calendar for R368 eventdrift_v1: the Weekly Petroleum Status Report (crude) and the Weekly Natural Gas Storage Report, as release instants in UTC. Built from the rules on EIA's two ...
 - [`eventdrift_rule.py`](eventdrift_rule.py): R368 eventdrift_v1 rule, frozen in experiments/eventdrift_v1/PREREG.md: after an EIA release, does the market keep moving in the direction of its own first-minute reaction for long enough to pay a ...
