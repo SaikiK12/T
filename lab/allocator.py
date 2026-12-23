@@ -567,3 +567,44 @@ def side_tail(x_grid, freq, days, events=1, x_min=0.15):
     alpha = float(-np.polyfit(a, b, 1)[0])
     p0 = (events + 0.5) / days
     return alpha, float(math.exp(a.mean() + (b.mean() - math.log(p0)) / alpha))
+
+
+def ladder_interest(amount, ladder):
+    """Yearly after-tax interest (EUR) of `amount` placed down the EUR cash ladder [(name, gross, tax, cap)]
+    (lab.eur_base.cash_ladder order); 0 for amount <= 0."""
+    if amount <= 0:
+        return 0.0
+    from . import eur_base
+    return float(amount) * eur_base.cash_ladder(amount, ladder)[0]
+
+
+def barbell_weight(q99, stake, core_interest, w_max=1.0, tol=1e-10):
+    """M934 barbell (SIZING, x_sizing_v1 R874): the largest sleeve share w in [0, w_max] with
+    w x stake x q99 <= core_interest((1 - w) x stake), i.e. the sleeve's 99% one-year loss (q99 per unit of its
+    capital) at most the core's yearly interest. q99 <= 0 (no loss at the 99% level) gives w_max. Bisection: the
+    left side rises and the right side falls with w."""
+    if q99 <= 0:
+        return float(w_max)
+    gap = lambda w: core_interest((1.0 - w) * stake) - w * stake * q99  # noqa: E731
+    if gap(w_max) >= 0:
+        return float(w_max)
+    lo, hi = 0.0, float(w_max)
+    while hi - lo > tol:
+        mid = 0.5 * (lo + hi)
+        lo, hi = (mid, hi) if gap(mid) >= 0 else (lo, mid)
+    return lo
+
+
+def barbell_stats(R_sleeve, w, stake, core_interest):
+    """Owner figures of a barbell over one year (EUR): the sleeve's share w of the stake on scenario returns
+    R_sleeve (per unit of its capital, after tax), the rest in the core. Losses are positive numbers."""
+    R = np.asarray(R_sleeve, float)
+    core = core_interest((1.0 - w) * stake)
+    alone = core_interest(stake)
+    total = w * stake * R + core
+    loss = -total
+    return {"w": float(w), "sleeve_eur": float(w * stake), "core_eur": float((1.0 - w) * stake),
+            "core_interest_eur": float(core), "ladder_alone_eur": float(alone), "eur_yr": float(total.mean()),
+            "over_ladder_eur_yr": float(total.mean() - alone), "p_loss_1y": float((total < 0).mean()),
+            "one_in_20_loss_eur": float(np.quantile(loss, 0.95)), "one_in_100_loss_eur": float(np.quantile(loss, 0.99)),
+            "p_beat_ladder": float((total > alone).mean())}

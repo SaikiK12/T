@@ -1,0 +1,108 @@
+{
+ "schema": "barbell/1",
+ "generated_utc": "2026-12-23T03:48:14Z",
+ "seed": 20261222,
+ "S": 20000,
+ "sleeve": "CARRY_KHL",
+ "leverage": 2.0,
+ "ladder": [
+  [
+   "livret_a",
+   0.017,
+   0.0,
+   22950.0
+  ],
+  [
+   "ldds",
+   0.017,
+   0.0,
+   12000.0
+  ],
+  [
+   "mmf",
+   0.02345,
+   0.314,
+   null
+  ]
+ ],
+ "rule": "w x stake x q99(sleeve, 1 y) <= after-tax interest of the core (1 - w) x stake",
+ "rows": [
+  {
+   "stake_eur": 2000.0,
+   "leverage": 2.0,
+   "q99_sleeve": 0.5320240064103903,
+   "q95_sleeve": 0.21468394651990386,
+   "carry_m_at_1x_bp_day": 0.04664933099148927,
+   "passes": 3,
+   "w": 0.03096403763629496,
+   "sleeve_eur": 61.92807527258992,
+   "core_eur": 1938.07192472741,
+   "core_interest_eur": 32.94722272036597,
+   "ladder_alone_eur": 34.0,
+   "eur_yr": 30.804724331110663,
+   "over_ladder_eur_yr": -3.1952756688893373,
+   "p_loss_1y": 0.01,
+   "one_in_20_loss_eur": -19.652259120464695,
+   "one_in_100_loss_eur": -4.55846230887672e-09,
+   "p_beat_ladder": 0.34905
+  },
+  {
+   "stake_eur": 10000.0,
+   "leverage": 2.0,
+   "q99_sleeve": 0.420521307328357,
+   "q95_sleeve": 0.11011367143864909,
+   "carry_m_at_1x_bp_day": 1.5464815701671255,
+   "passes": 2,
+   "w": 0.03885525045916438,
+   "sleeve_eur": 388.5525045916438,
+   "core_eur": 9611.447495408356,
+   "core_interest_eur": 163.39460742194206,
+   "ladder_alone_eur": 170.0,
+   "eur_yr": 183.79694426641288,
+   "over_ladder_eur_yr": 13.79694426641288,
+   "p_loss_1y": 0.01,
+   "one_in_20_loss_eur": -120.6096645946736,
+   "one_in_100_loss_eur": -2.2535656894360698e-07,
+   "p_beat_ladder": 0.7418
+  },
+  {
+   "stake_eur": 25000.0,
+   "leverage": 2.0,
+   "q99_sleeve": 0.40749828554604794,
+   "q95_sleeve": 0.09792258461548627,
+   "carry_m_at_1x_bp_day": 1.7190888152899493,
+   "passes": 2,
+   "w": 0.040047275950200856,
+   "sleeve_eur": 1001.1818987550214,
+   "core_eur": 23998.81810124498,
+   "core_interest_eur": 407.9799077211647,
+   "ladder_alone_eur": 425.00000000000006,
+   "eur_yr": 469.881144123976,
+   "over_ladder_eur_yr": 44.88114412397596,
+   "p_loss_1y": 0.01,
+   "one_in_20_loss_eur": -309.9415885248329,
+   "one_in_100_loss_eur": -4.5875651802059284e-07,
+   "p_beat_ladder": 0.7742
+  },
+  {
+   "stake_eur": 50000.0,
+   "leverage": 2.0,
+   "q99_sleeve": 0.403290517841012,
+   "q95_sleeve": 0.09379986438145926,
+   "carry_m_at_1x_bp_day": 1.7748586054218876,
+   "passes": 2,
+   "w": 0.03988079458940774,
+   "sleeve_eur": 1994.039729470387,
+   "core_eur": 48005.96027052961,
+   "core_interest_eur": 804.1773160839288,
+   "ladder_alone_eur": 836.2548350000001,
+   "eur_yr": 933.425668973443,
+   "over_ladder_eur_yr": 97.17083397344288,
+   "p_loss_1y": 0.01,
+   "one_in_20_loss_eur": -617.1366598883648,
+   "one_in_100_loss_eur": -9.90264883983863e-07,
+   "p_beat_ladder": 0.78885
+  }
+ ],
+ "source": "experiments/x_sizing_v1 (R874); lab.allocator.barbell_weight / barbell_stats"
+}

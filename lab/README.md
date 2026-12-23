@@ -17,6 +17,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`artifact_io`](artifact_io.py): Content-bound local table cache and verified immutable Parquet export.
 - [`aster`](aster.py): Aster (asterdex.com) public clients for forward carry lanes: USDT perpetuals, Binance-style API.
 - [`atlas`](atlas.py): Edge atlas: what each feature bin says about future returns BEFORE fees, at several horizons, split by a grouping (market session, liquidity tier, BTC regime), with a placebo to say how much of it ...
+- [`attention`](attention.py): Investor attention from Wikipedia pageviews (lane x_attention_v1, R863; method M937).
 - [`auction`](auction.py): Auction-market levels from bars: anchored VWAP with standard-deviation bands, volume and TPO profiles, the point of control and value area, high- and low-volume nodes, and the initial balance ...
 - [`bitfinex`](bitfinex.py): Bitfinex public clients for forward carry lanes: USDt-margined perpetuals (`t<BASE>F0:USTF0`), no key.
 - [`c_bybit_ob`](c_bybit_ob.py): Bybit order-book archive (quote-saver.bycsi.com ob500 / ob200 `.data.zip`) to top of book.
@@ -25,6 +26,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`carry_band`](carry_band.py): Entry and exit thresholds of a carry pair from its costs and the dynamics of its spread, instead of fixed rates.
 - [`carry_control`](carry_control.py): Finite-deadline conditional carry control; no forecast calibration or orders.
 - [`carry_execution`](carry_execution.py): Conditional depth sweeps and segregated linear-perp cash accounting.
+- [`carry_sizing`](carry_sizing.py): Sizing rules for the two-direction Kraken/Hyperliquid carry book (SIZING, experiments/x_sizing_v1, R871-R874).
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
 - [`carrylane`](carrylane.py): Forward paper lanes for cross-venue funding carry books (R275's rule, run with lab.xfund), on any set of venues.
 - [`cde_carry_screen`](cde_carry_screen.py): Fixed-quantity segregated CDE/Kraken proxy accounting, never certified cash or fills.
