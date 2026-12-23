@@ -456,6 +456,7 @@ line is the first line of the script's own docstring.
 - [`run_weekend_reopen.py`](run_weekend_reopen.py): R432 weekend_reopen_v1 (M321 + M188): do Binance's 24/7 TradFi perps continue or reverse their weekend move when the CME Globex week reopens on Sunday at 18:00 New York? Gate 0, files only, no orders.
 - [`run_weekendlink.py`](run_weekendlink.py): weekendlink_v1 (R244): BTC's weekend move sets long/short on QQQ and SPY for the first session of the week, as set out in experiments/weekendlink_v1/PREREG.md.
 - [`run_weekly_rotation.py`](run_weekly_rotation.py): R230: finite, registered weekly spot rotation search; no network access.
+- [`run_world_rules.py`](run_world_rules.py): R580 world_rules_v1: which backtest to believe and how to share the money, read once outside America.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
