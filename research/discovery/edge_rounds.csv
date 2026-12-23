@@ -389,4 +389,5 @@ R580,world_rules_v1,OPEN,registered/pending,classic,tradfi,classic|tradfi,method
 R893,x_stakehedge_v1,FAIL,registry NULL,protocol,lst,protocol|lst,methods M1190 M1191 M1192 M1193 M1194
 R884,x_yieldtri_v1,PASS,registry CONFIRMED,forced protocol,lst,forced|lst protocol|lst,methods M1195 M1196 M1197 M1198 M1199
 R894,x_indexgap_v1,FAIL,registry NULL,design financing,cex_perp cex_spot dated,design|cex_perp financing|cex_perp financing|cex_spot financing|dated,methods M1104 M1105 M1106 M1107
+R872,x_stakealts_v1,PARTIAL,registry PARTIAL,protocol time,lst,protocol|lst time|lst,methods M1209 M1210 M1221 M1222 M1223
 R895,x_shortcon_v1,FAIL,registry NULL,segment,dex_perp tradfi,segment|dex_perp segment|tradfi,methods M1214 M1215 M1216 M1217

@@ -1,0 +1,114 @@
+{
+ "note": "Static facts read live by STAKEALTS on 2026-12-23 (fee schedules, contract specs, docs). Raw pages are not kept (sizes 0.4-2.6 MB); the sha256 identifies the body read. No market rows.",
+ "kraken_pro_fees": {
+  "url": "https://www.kraken.com/pro/fees",
+  "fetched_utc": "2026-12-23T12:27:54Z",
+  "bytes": 2577590,
+  "sha256": "c56048a0944cebda761124893855655f6d26787a0d37b41393e64540de17a447",
+  "extracted": {
+   "spot_tiers_1_7": [
+    {
+     "tier": 1,
+     "label": "Tier 1 ($0+ spot or $0+ fut.)",
+     "spot_vol": "$0+",
+     "assets": "\u2014",
+     "maker": "0.40%",
+     "taker": "0.80%"
+    },
+    {
+     "tier": 2,
+     "label": "Tier 2 ($2.5K+ spot or $5M+ fut.)",
+     "spot_vol": "$2.5K+",
+     "assets": "\u2014",
+     "maker": "0.30%",
+     "taker": "0.60%"
+    },
+    {
+     "tier": 3,
+     "label": "Tier 3 ($10K+ spot or $10M+ fut.)",
+     "spot_vol": "$10K+",
+     "assets": "$20K+",
+     "maker": "0.22%",
+     "taker": "0.38%"
+    },
+    {
+     "tier": 4,
+     "label": "Tier 4 ($25K+ spot or $15M+ fut.)",
+     "spot_vol": "$25K+",
+     "assets": "$50K+",
+     "maker": "0.20%",
+     "taker": "0.35%"
+    },
+    {
+     "tier": 5,
+     "label": "Tier 5 ($50K+ spot or $25M+ fut.)",
+     "spot_vol": "$50K+",
+     "assets": "$100K+",
+     "maker": "0.15%",
+     "taker": "0.30%"
+    },
+    {
+     "tier": 6,
+     "label": "Tier 6 ($100K+ spot or $40M+ fut.)",
+     "spot_vol": "$100K+",
+     "assets": "$200K+",
+     "maker": "0.12%",
+     "taker": "0.25%"
+    },
+    {
+     "tier": 7,
+     "label": "Tier 7 ($250K+ spot or $50M+ fut.)",
+     "spot_vol": "$250K+",
+     "assets": "$400K+",
+     "maker": "0.10%",
+     "taker": "0.22%"
+    }
+   ],
+   "stablecoin_fx_tier1": "0.20% maker, 0.20% taker (8 tiers by 30-day spot crypto volume)",
+   "summary_quote": "Spot fees, Tier 1: 0.40% maker, 0.80% taker; Futures (crypto and FX) Tier 1: 0.02% maker, 0.05% taker",
+   "used": "1x = Tier 1 spot maker 0.40% per side (2x = 0.80% = Tier 1 taker); EUR->USDC margin at the stablecoin Tier 1 0.20%"
+  }
+ },
+ "kraken_app_fees_redirect": {
+  "url": "https://www.kraken.com/features/fee-schedule (redirects to https://www.kraken.com/app/fees)",
+  "fetched_utc": "2026-12-23T12:25:38Z",
+  "bytes": 598125,
+  "sha256": "d8a5d8e5ce340c8f278b709fbca74e599309b88e229ef113004f42f2133ef163",
+  "extracted": {
+   "quote": "A 0.25% fee is applied to the notional value of the trade (Kraken app, not Pro)"
+  }
+ },
+ "hyperliquid_fees": {
+  "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+  "fetched_utc": "2026-12-23T12:25:33Z",
+  "bytes": 586525,
+  "sha256": "b11051ef2ed40d0e729e66afda40681c68f1174b43e29573e97e7ace774ddce8",
+  "extracted": {
+   "perp_base_tier": "taker 0.045%, maker 0.015%",
+   "spot_base_tier": "taker 0.070%, maker 0.040%",
+   "used": "perp 7.6 bp per leg-side (the carry's measured cost, R510, above the 4.5 bp taker fee); spot 4.0 bp (maker) at 1x"
+  }
+ },
+ "hyperliquid_staking": {
+  "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/staking",
+  "fetched_utc": "2026-12-23T12:25:34Z",
+  "bytes": 391370,
+  "sha256": "f756fdaabcf07498ed81cbdb2114d2a5fc3e75ffaa2243ddd0d020aff26cce65",
+  "extracted": {
+   "quote_rate": "the reward rate is inversely proportional to the square root of total HYPE staked. At 400M total HYPE staked, the reward rate is approximately 2.37% per year. Staking rewards come from the future emissions reserve.",
+   "quote_queue": "transfers from staking account to spot account have a 7 day unstaking queue",
+   "quote_lockup": "Delegations to a particular validator have a lockup duration of 1 day.",
+   "quote_slashing": "...currently no automatic slashing implemented.",
+   "used": "native HYPE staking 2.37%/yr (anchor), 7-day exit wait charged at the hurdle, no slashing allowance on S-B"
+  }
+ },
+ "hyperliquid_meta": {
+  "url": "https://api.hyperliquid.xyz/info POST {\"type\":\"meta\"} (copy in static/hl_meta.json)",
+  "fetched_utc": "2026-12-23T12:25:32Z",
+  "bytes": 17725,
+  "sha256": "8198558b3eeb84798e59eaece4d70d92b4766f9e9b6030acdc606d61b38a03be",
+  "extracted": {
+   "used": "maxLeverage per coin -> maintenance 1/(2 x maxLeverage) (lab/liquidation.py:35); today's spec applied to the whole sample"
+  }
+ }
+}

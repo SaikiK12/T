@@ -144,3 +144,46 @@ def band_replay(x_close: Sequence[float], x_high: Sequence[float], x_liq: float,
             moved.append(0.0)
             x = cl
     return np.array(xs), np.array(moved), np.array(liq, bool)
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# STAKEALTS additions (R872-R874, experiments/x_stakealts_v1, 2026-12-23). New functions only; the R884 API above is
+# unchanged. Same units: bp of notional per day unless a name says "cap".
+def apr_pct_bp_day(pct: float) -> float:
+    """A simple annual rate in % -> bp per day: pct / 100 / 365 x 1e4 (3.65% -> 1 bp/day)."""
+    return pct / 100.0 / DAYS * BP
+
+
+def cross_day_gross_cap(n_t: float, stake_bp: float, spot_ret_bp: float, perp_ret_bp: float, funding_bp: float):
+    """S-A/S-B day: spot coin long (staked) against a perp short, bp of capital: n_t x (stake + spot - perp + funding).
+    n_t is the notional share of capital that day; spot/perp returns are log moves in bp; funding is to the short."""
+    return n_t * (stake_bp + spot_ret_bp - perp_ret_bp + funding_bp)
+
+
+def cross_reset_cost_cap(moved: float, n: float, spot_side_bp: float, perp_side_bp: float) -> float:
+    """Band reset when the spot long and the perp short sit in different accounts: both legs trade `moved` x notional
+    (sell spot / buy back perp on a rally, the reverse on a fall), bp of capital (n = notional share of capital)."""
+    return (spot_side_bp + perp_side_bp) * n * moved
+
+
+def spell_cost_cap(n: float, leverage: float, spot_side_bp: float, perp_side_bp: float, margin_side_bp: float = 0.0):
+    """One side (entry or exit) of a hedged-staking spell, bp of capital: the spot leg and the perp leg trade the
+    notional n, and the perp margin n / L is converted (e.g. EUR -> USDC) at margin_side_bp."""
+    return n * (spot_side_bp + perp_side_bp) + (n / leverage) * margin_side_bp
+
+
+def unbond_charge_cap(days: float, hurdle_bp_day: float, share: float) -> float:
+    """Opportunity cost of an unbonding wait, bp of capital: the staked share earns nothing for `days` days, charged
+    at the hurdle rate (bp/day of capital)."""
+    return days * hurdle_bp_day * share
+
+
+def hl_maintenance(max_leverage: float) -> float:
+    """Hyperliquid maintenance margin fraction = 1 / (2 x max leverage) (lab/liquidation.py:35)."""
+    return 1.0 / (2.0 * max_leverage)
+
+
+def pass_through(offset_bp: float, stake_bp: float) -> float:
+    """pi = 1 + offset / stake: the share of the staking yield a hedged staker keeps when the short's funding sits
+    offset_bp (bp/day; negative = below an unstaked reference) away from it. NaN when stake <= 0."""
+    return 1.0 + offset_bp / stake_bp if stake_bp > 0 else float("nan")

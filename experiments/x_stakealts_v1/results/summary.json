@@ -1,0 +1,2132 @@
+{
+ "hurdle_bp": 0.6789,
+ "tbill_bp": 1.13,
+ "trials": 94,
+ "cells": {
+  "T1_s_flex_all_L1_1x": {
+   "net": {
+    "mean": -1.2069,
+    "se": 0.6547,
+    "t": -1.8434,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -1.8859,
+    "se": 0.6547,
+    "t": -2.8803,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.3369,
+    "se": 0.6547,
+    "t": -3.5692,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.757,
+    "se": 0.3303,
+    "t": -2.2918,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.4359,
+    "se": 0.3303,
+    "t": -4.3473,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4449,
+    "basis": 0.2185,
+    "funding": -0.5762,
+    "liq_pnl": -0.5229,
+    "event_cost": 0.3617,
+    "transfer": 0.0066,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 79,
+   "coin_months": 192
+  },
+  "T1_s_flex_all_L1_2x": {
+   "net": {
+    "mean": -1.5764,
+    "se": 0.6585,
+    "t": -2.394,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.2553,
+    "se": 0.6585,
+    "t": -3.4251,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.7064,
+    "se": 0.6585,
+    "t": -4.1101,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.0686,
+    "se": 0.4347,
+    "t": -2.458,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.7475,
+    "se": 0.4347,
+    "t": -4.0197,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4449,
+    "basis": 0.2185,
+    "funding": -0.5762,
+    "liq_pnl": -0.524,
+    "event_cost": 0.7234,
+    "transfer": 0.0132,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 79,
+   "coin_months": 192
+  },
+  "T1_s_flex_all_L1_3x": {
+   "net": {
+    "mean": -1.9458,
+    "se": 0.6884,
+    "t": -2.8264,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.6248,
+    "se": 0.6884,
+    "t": -3.8127,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -3.0758,
+    "se": 0.6884,
+    "t": -4.4678,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.3801,
+    "se": 0.5575,
+    "t": -2.4756,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -2.0591,
+    "se": 0.5575,
+    "t": -3.6934,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4449,
+    "basis": 0.2185,
+    "funding": -0.5762,
+    "liq_pnl": -0.5251,
+    "event_cost": 1.0852,
+    "transfer": 0.0198,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 79,
+   "coin_months": 192
+  },
+  "T1_s_flex_all_L2_1x": {
+   "net": {
+    "mean": -4.6746,
+    "se": 2.0676,
+    "t": -2.2609,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -5.3535,
+    "se": 2.0676,
+    "t": -2.5892,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -5.8046,
+    "se": 2.0676,
+    "t": -2.8074,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -3.0105,
+    "se": 1.2624,
+    "t": -2.3849,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -3.6895,
+    "se": 1.2624,
+    "t": -2.9227,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6286,
+    "basis": 0.2149,
+    "funding": -0.8241,
+    "liq_pnl": -3.7374,
+    "event_cost": 0.6338,
+    "transfer": 0.0229,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 319,
+   "coin_months": 192
+  },
+  "T1_s_flex_all_L2_2x": {
+   "net": {
+    "mean": -5.3459,
+    "se": 2.1107,
+    "t": -2.5328,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -6.0249,
+    "se": 2.1107,
+    "t": -2.8544,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -6.4759,
+    "se": 2.1107,
+    "t": -3.0681,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -3.5843,
+    "se": 1.3359,
+    "t": -2.683,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -4.2632,
+    "se": 1.3359,
+    "t": -3.1912,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6286,
+    "basis": 0.2149,
+    "funding": -0.8241,
+    "liq_pnl": -3.7522,
+    "event_cost": 1.2675,
+    "transfer": 0.0457,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 319,
+   "coin_months": 192
+  },
+  "T1_s_flex_all_L2_3x": {
+   "net": {
+    "mean": -6.0173,
+    "se": 2.1652,
+    "t": -2.7791,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -6.6962,
+    "se": 2.1652,
+    "t": -3.0927,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -7.1473,
+    "se": 2.1652,
+    "t": -3.301,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -4.1581,
+    "se": 1.4253,
+    "t": -2.9173,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -4.837,
+    "se": 1.4253,
+    "t": -3.3936,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6286,
+    "basis": 0.2149,
+    "funding": -0.8241,
+    "liq_pnl": -3.767,
+    "event_cost": 1.9013,
+    "transfer": 0.0685,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 319,
+   "coin_months": 192
+  },
+  "T1_s_flex_alts_L1_1x": {
+   "net": {
+    "mean": -1.4229,
+    "se": 0.8058,
+    "t": -1.7658,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.1018,
+    "se": 0.8058,
+    "t": -2.6084,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.5529,
+    "se": 0.8058,
+    "t": -3.1682,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.8517,
+    "se": 0.3436,
+    "t": -2.4785,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.5306,
+    "se": 0.3436,
+    "t": -4.4543,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4768,
+    "basis": 0.2905,
+    "funding": -0.7773,
+    "liq_pnl": -0.6436,
+    "event_cost": 0.3599,
+    "transfer": 0.0066,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 74,
+   "coin_months": 165
+  },
+  "T1_s_flex_alts_L1_2x": {
+   "net": {
+    "mean": -1.7907,
+    "se": 0.8055,
+    "t": -2.223,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.4697,
+    "se": 0.8055,
+    "t": -3.0658,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.9207,
+    "se": 0.8055,
+    "t": -3.6258,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.1507,
+    "se": 0.4465,
+    "t": -2.5773,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.8297,
+    "se": 0.4465,
+    "t": -4.0979,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4768,
+    "basis": 0.2905,
+    "funding": -0.7773,
+    "liq_pnl": -0.6449,
+    "event_cost": 0.7198,
+    "transfer": 0.0132,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 74,
+   "coin_months": 165
+  },
+  "T1_s_flex_alts_L1_3x": {
+   "net": {
+    "mean": -2.1586,
+    "se": 0.8282,
+    "t": -2.6064,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.8375,
+    "se": 0.8282,
+    "t": -3.4262,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -3.2886,
+    "se": 0.8282,
+    "t": -3.9708,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.4497,
+    "se": 0.5699,
+    "t": -2.5441,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -2.1287,
+    "se": 0.5699,
+    "t": -3.7355,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4768,
+    "basis": 0.2905,
+    "funding": -0.7773,
+    "liq_pnl": -0.6463,
+    "event_cost": 1.0797,
+    "transfer": 0.0198,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 74,
+   "coin_months": 165
+  },
+  "T1_s_flex_alts_L2_1x": {
+   "net": {
+    "mean": -5.5807,
+    "se": 2.5192,
+    "t": -2.2152,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -6.2596,
+    "se": 2.5192,
+    "t": -2.4847,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -6.7107,
+    "se": 2.5192,
+    "t": -2.6638,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -3.4534,
+    "se": 1.3881,
+    "t": -2.4879,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -4.1324,
+    "se": 1.3881,
+    "t": -2.977,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6771,
+    "basis": 0.293,
+    "funding": -1.1162,
+    "liq_pnl": -4.4508,
+    "event_cost": 0.661,
+    "transfer": 0.0229,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 303,
+   "coin_months": 165
+  },
+  "T1_s_flex_alts_L2_2x": {
+   "net": {
+    "mean": -6.2822,
+    "se": 2.571,
+    "t": -2.4435,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -6.9611,
+    "se": 2.571,
+    "t": -2.7076,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -7.4122,
+    "se": 2.571,
+    "t": -2.883,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -4.0344,
+    "se": 1.4663,
+    "t": -2.7514,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -4.7133,
+    "se": 1.4663,
+    "t": -3.2145,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6771,
+    "basis": 0.293,
+    "funding": -1.1162,
+    "liq_pnl": -4.4685,
+    "event_cost": 1.322,
+    "transfer": 0.0457,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 303,
+   "coin_months": 165
+  },
+  "T1_s_flex_alts_L2_3x": {
+   "net": {
+    "mean": -6.9837,
+    "se": 2.6328,
+    "t": -2.6525,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -7.6626,
+    "se": 2.6328,
+    "t": -2.9104,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -8.1137,
+    "se": 2.6328,
+    "t": -3.0817,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -4.6153,
+    "se": 1.5593,
+    "t": -2.9598,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -5.2942,
+    "se": 1.5593,
+    "t": -3.3953,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.6771,
+    "basis": 0.293,
+    "funding": -1.1162,
+    "liq_pnl": -4.4862,
+    "event_cost": 1.9831,
+    "transfer": 0.0685,
+    "hazard": 0.2999
+   },
+   "liquidations": 13,
+   "resets": 303,
+   "coin_months": 165
+  },
+  "T1_s_bond_all_L1_1x": {
+   "net": {
+    "mean": -0.9807,
+    "se": 0.7369,
+    "t": -1.331,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -1.6597,
+    "se": 0.7369,
+    "t": -2.2523,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.1107,
+    "se": 0.7369,
+    "t": -2.8645,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.3657,
+    "se": 0.3424,
+    "t": -1.0678,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.0446,
+    "se": 0.3424,
+    "t": -3.0505,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.7441,
+    "basis": 0.2132,
+    "funding": -0.5281,
+    "liq_pnl": -0.6436,
+    "event_cost": 0.3568,
+    "transfer": 0.0066,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 59,
+   "coin_months": 168
+  },
+  "T1_s_bond_all_L1_2x": {
+   "net": {
+    "mean": -1.3308,
+    "se": 0.7317,
+    "t": -1.8189,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.0098,
+    "se": 0.7317,
+    "t": -2.7469,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.4608,
+    "se": 0.7317,
+    "t": -3.3633,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.6575,
+    "se": 0.4173,
+    "t": -1.5757,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.3364,
+    "se": 0.4173,
+    "t": -3.2028,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.7441,
+    "basis": 0.2132,
+    "funding": -0.5281,
+    "liq_pnl": -0.6449,
+    "event_cost": 0.6989,
+    "transfer": 0.0132,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 59,
+   "coin_months": 168
+  },
+  "T1_s_bond_all_L1_3x": {
+   "net": {
+    "mean": -1.6809,
+    "se": 0.7504,
+    "t": -2.2401,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.3599,
+    "se": 0.7504,
+    "t": -3.1449,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.8109,
+    "se": 0.7504,
+    "t": -3.746,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.9492,
+    "se": 0.5225,
+    "t": -1.8167,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.6282,
+    "se": 0.5225,
+    "t": -3.1162,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.7441,
+    "basis": 0.2132,
+    "funding": -0.5281,
+    "liq_pnl": -0.6463,
+    "event_cost": 1.041,
+    "transfer": 0.0198,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 59,
+   "coin_months": 168
+  },
+  "T1_s_bond_all_L2_1x": {
+   "net": {
+    "mean": -2.8665,
+    "se": 1.577,
+    "t": -1.8178,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -3.5455,
+    "se": 1.577,
+    "t": -2.2483,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -3.9965,
+    "se": 1.577,
+    "t": -2.5343,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.9032,
+    "se": 1.3109,
+    "t": -1.4518,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -2.5821,
+    "se": 1.3109,
+    "t": -1.9698,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.0516,
+    "basis": 0.2261,
+    "funding": -0.753,
+    "liq_pnl": -2.4672,
+    "event_cost": 0.6012,
+    "transfer": 0.0229,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 253,
+   "coin_months": 168
+  },
+  "T1_s_bond_all_L2_2x": {
+   "net": {
+    "mean": -3.4807,
+    "se": 1.5943,
+    "t": -2.1832,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -4.1596,
+    "se": 1.5943,
+    "t": -2.6091,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -4.6107,
+    "se": 1.5943,
+    "t": -2.892,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -2.437,
+    "se": 1.3592,
+    "t": -1.793,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -3.1159,
+    "se": 1.3592,
+    "t": -2.2925,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.0516,
+    "basis": 0.2261,
+    "funding": -0.753,
+    "liq_pnl": -2.4768,
+    "event_cost": 1.183,
+    "transfer": 0.0457,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 253,
+   "coin_months": 168
+  },
+  "T1_s_bond_all_L2_3x": {
+   "net": {
+    "mean": -4.0949,
+    "se": 1.6265,
+    "t": -2.5176,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -4.7738,
+    "se": 1.6265,
+    "t": -2.935,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -5.2249,
+    "se": 1.6265,
+    "t": -3.2123,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -2.9708,
+    "se": 1.4256,
+    "t": -2.0838,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -3.6497,
+    "se": 1.4256,
+    "t": -2.5601,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.0516,
+    "basis": 0.2261,
+    "funding": -0.753,
+    "liq_pnl": -2.4864,
+    "event_cost": 1.7648,
+    "transfer": 0.0685,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 253,
+   "coin_months": 168
+  },
+  "T1_s_bond_alts_L1_1x": {
+   "net": {
+    "mean": -1.3047,
+    "se": 0.9584,
+    "t": -1.3614,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -1.9837,
+    "se": 0.9584,
+    "t": -2.0699,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.4347,
+    "se": 0.9584,
+    "t": -2.5405,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.4954,
+    "se": 0.3733,
+    "t": -1.3272,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.1743,
+    "se": 0.3733,
+    "t": -3.1461,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.8138,
+    "basis": 0.2966,
+    "funding": -0.8074,
+    "liq_pnl": -0.8366,
+    "event_cost": 0.3616,
+    "transfer": 0.0066,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 54,
+   "coin_months": 135
+  },
+  "T1_s_bond_alts_L1_2x": {
+   "net": {
+    "mean": -1.6627,
+    "se": 0.949,
+    "t": -1.7521,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.3416,
+    "se": 0.949,
+    "t": -2.4676,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -2.7927,
+    "se": 0.949,
+    "t": -2.9429,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -0.7859,
+    "se": 0.4393,
+    "t": -1.7891,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.4649,
+    "se": 0.4393,
+    "t": -3.3347,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.8138,
+    "basis": 0.2966,
+    "funding": -0.8074,
+    "liq_pnl": -0.8384,
+    "event_cost": 0.7112,
+    "transfer": 0.0132,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 54,
+   "coin_months": 135
+  },
+  "T1_s_bond_alts_L1_3x": {
+   "net": {
+    "mean": -2.0206,
+    "se": 0.959,
+    "t": -2.107,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -2.6996,
+    "se": 0.959,
+    "t": -2.815,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -3.1506,
+    "se": 0.959,
+    "t": -3.2853,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -1.0765,
+    "se": 0.5395,
+    "t": -1.9953,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -1.7554,
+    "se": 0.5395,
+    "t": -3.2538,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.8138,
+    "basis": 0.2966,
+    "funding": -0.8074,
+    "liq_pnl": -0.8402,
+    "event_cost": 1.0607,
+    "transfer": 0.0198,
+    "hazard": 0.4029
+   },
+   "liquidations": 1,
+   "resets": 54,
+   "coin_months": 135
+  },
+  "T1_s_bond_alts_L2_1x": {
+   "net": {
+    "mean": -3.7491,
+    "se": 2.0053,
+    "t": -1.8696,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -4.428,
+    "se": 2.0053,
+    "t": -2.2082,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -4.8791,
+    "se": 2.0053,
+    "t": -2.4331,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -2.4418,
+    "se": 1.5487,
+    "t": -1.5767,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -3.1207,
+    "se": 1.5487,
+    "t": -2.0151,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.1553,
+    "basis": 0.3198,
+    "funding": -1.1641,
+    "liq_pnl": -3.0989,
+    "event_cost": 0.6385,
+    "transfer": 0.0229,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 233,
+   "coin_months": 135
+  },
+  "T1_s_bond_alts_L2_2x": {
+   "net": {
+    "mean": -4.4065,
+    "se": 2.0287,
+    "t": -2.1721,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -5.0854,
+    "se": 2.0287,
+    "t": -2.5067,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -5.5365,
+    "se": 2.0287,
+    "t": -2.7291,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -3.0012,
+    "se": 1.6011,
+    "t": -1.8744,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -3.6801,
+    "se": 1.6011,
+    "t": -2.2984,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.1553,
+    "basis": 0.3198,
+    "funding": -1.1641,
+    "liq_pnl": -3.1111,
+    "event_cost": 1.2609,
+    "transfer": 0.0457,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 233,
+   "coin_months": 135
+  },
+  "T1_s_bond_alts_L2_3x": {
+   "net": {
+    "mean": -5.0639,
+    "se": 2.0648,
+    "t": -2.4525,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -5.7428,
+    "se": 2.0648,
+    "t": -2.7813,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": -6.1939,
+    "se": 2.0648,
+    "t": -2.9998,
+    "n": 365,
+    "clusters": 12,
+    "first": "2025-10-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": -3.5606,
+    "se": 1.6698,
+    "t": -2.1324,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026_minus_H": {
+    "mean": -4.2395,
+    "se": 1.6698,
+    "t": -2.539,
+    "n": 273,
+    "clusters": 9,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 1.1553,
+    "basis": 0.3198,
+    "funding": -1.1641,
+    "liq_pnl": -3.1232,
+    "event_cost": 1.8833,
+    "transfer": 0.0685,
+    "hazard": 0.2999
+   },
+   "liquidations": 7,
+   "resets": 233,
+   "coin_months": 135
+  },
+  "T2_native_L1_1x": {
+   "net": {
+    "mean": 1.8197,
+    "se": 0.257,
+    "t": 7.0796,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.1408,
+    "se": 0.257,
+    "t": 4.4381,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 0.6897,
+    "se": 0.257,
+    "t": 2.6833,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 0.8488,
+    "se": 0.1237,
+    "t": 6.8631,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 1.8197,
+    "se": 0.347,
+    "t": 5.2439,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.3244,
+    "basis": 0.0,
+    "funding": 2.2726,
+    "liq_pnl": 0.0,
+    "event_cost": 0.0654,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 8
+  },
+  "T2_native_L1_2x": {
+   "net": {
+    "mean": 1.77,
+    "se": 0.2553,
+    "t": 6.9321,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.0911,
+    "se": 0.2553,
+    "t": 4.2731,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 0.64,
+    "se": 0.2553,
+    "t": 2.5066,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 0.7995,
+    "se": 0.1308,
+    "t": 6.1128,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 1.77,
+    "se": 0.3402,
+    "t": 5.2036,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.3244,
+    "basis": 0.0,
+    "funding": 2.2726,
+    "liq_pnl": 0.0,
+    "event_cost": 0.115,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 8
+  },
+  "T2_native_L1_3x": {
+   "net": {
+    "mean": 1.7204,
+    "se": 0.2547,
+    "t": 6.7551,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.0414,
+    "se": 0.2547,
+    "t": 4.0892,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 0.5904,
+    "se": 0.2547,
+    "t": 2.3181,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 0.7502,
+    "se": 0.1425,
+    "t": 5.264,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 1.7204,
+    "se": 0.3339,
+    "t": 5.1529,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.3244,
+    "basis": 0.0,
+    "funding": 2.2726,
+    "liq_pnl": 0.0,
+    "event_cost": 0.1647,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 8
+  },
+  "T2_native_L2_1x": {
+   "net": {
+    "mean": 2.5721,
+    "se": 0.3351,
+    "t": 7.6751,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.8931,
+    "se": 0.3351,
+    "t": 5.6491,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 1.4421,
+    "se": 0.3351,
+    "t": 4.3032,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 1.2839,
+    "se": 0.1474,
+    "t": 8.7094,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 2.5721,
+    "se": 0.4547,
+    "t": 5.6569,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4358,
+    "basis": 0.0,
+    "funding": 3.0195,
+    "liq_pnl": 0.0,
+    "event_cost": 0.1713,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 40
+  },
+  "T2_native_L2_2x": {
+   "net": {
+    "mean": 2.446,
+    "se": 0.3356,
+    "t": 7.2879,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.7671,
+    "se": 0.3356,
+    "t": 5.265,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 1.316,
+    "se": 0.3356,
+    "t": 3.921,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 1.1755,
+    "se": 0.1522,
+    "t": 7.723,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 2.446,
+    "se": 0.4506,
+    "t": 5.4289,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4358,
+    "basis": 0.0,
+    "funding": 3.0195,
+    "liq_pnl": 0.0,
+    "event_cost": 0.2974,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 40
+  },
+  "T2_native_L2_3x": {
+   "net": {
+    "mean": 2.3199,
+    "se": 0.3375,
+    "t": 6.8746,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": 1.641,
+    "se": 0.3375,
+    "t": 4.8627,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_minus_cash": {
+    "mean": 1.1899,
+    "se": 0.3375,
+    "t": 3.526,
+    "n": 638,
+    "lag": 14,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "net_2026": {
+    "mean": 1.0672,
+    "se": 0.164,
+    "t": 6.509,
+    "n": 273,
+    "lag": 14,
+    "first": "2026-01-01",
+    "last": "2026-09-30"
+   },
+   "net_month_clustered": {
+    "mean": 2.3199,
+    "se": 0.4471,
+    "t": 5.1893,
+    "n": 638,
+    "clusters": 21,
+    "first": "2025-01-01",
+    "last": "2026-09-30"
+   },
+   "components": {
+    "stake": 0.4358,
+    "basis": 0.0,
+    "funding": 3.0195,
+    "liq_pnl": 0.0,
+    "event_cost": 0.4235,
+    "hazard": 0.7119
+   },
+   "liquidations": 0,
+   "resets": 40
+  },
+  "T2_khype_L1_1x": {
+   "net": {
+    "mean": 0.6439,
+    "se": 0.1594,
+    "t": 4.0381,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -0.0351,
+    "se": 0.1594,
+    "t": -0.22,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "liquidations": 0
+  },
+  "T2_khype_L1_2x": {
+   "net": {
+    "mean": 0.5248,
+    "se": 0.1942,
+    "t": 2.7026,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -0.1541,
+    "se": 0.1942,
+    "t": -0.7935,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "liquidations": 0
+  },
+  "T2_khype_L1_3x": {
+   "net": {
+    "mean": 0.4058,
+    "se": 0.2367,
+    "t": 1.7146,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "net_minus_H": {
+    "mean": -0.2731,
+    "se": 0.2367,
+    "t": -1.1539,
+    "n": 213,
+    "lag": 14,
+    "first": "2026-03-02",
+    "last": "2026-09-30"
+   },
+   "liquidations": 0
+  }
+ },
+ "T1": {
+  "i_t_vs_H_2x": -3.4251,
+  "ii_3x_net": -1.9458,
+  "iii_2026_2x_net": -1.0686,
+  "verdict": "FAIL",
+  "m1210_falsified": true
+ },
+ "T1_per_coin_main": [
+  {
+   "asset": "ADAUSDT",
+   "months": 12,
+   "net": -0.9066,
+   "stake": 0.3334,
+   "funding": -0.1287,
+   "flex_pct": 2.7025
+  },
+  {
+   "asset": "ATOMUSDT",
+   "months": 12,
+   "net": -0.4085,
+   "stake": 1.2563,
+   "funding": -1.7678,
+   "flex_pct": 9.4772
+  },
+  {
+   "asset": "AVAXUSDT",
+   "months": 4,
+   "net": -0.5809,
+   "stake": 0.3184,
+   "funding": 0.5091,
+   "flex_pct": 2.8807
+  },
+  {
+   "asset": "BNBUSDT",
+   "months": 12,
+   "net": 0.357,
+   "stake": 0.0411,
+   "funding": 0.7971,
+   "flex_pct": 0.2971
+  },
+  {
+   "asset": "BTCUSDT",
+   "months": 9,
+   "net": -0.5919,
+   "stake": 0.01,
+   "funding": 0.9492,
+   "flex_pct": 0.0784
+  },
+  {
+   "asset": "DOTUSDT",
+   "months": 12,
+   "net": -1.1084,
+   "stake": 0.432,
+   "funding": -0.6779,
+   "flex_pct": 3.5784
+  },
+  {
+   "asset": "DYMUSDT",
+   "months": 12,
+   "net": -14.4284,
+   "stake": 0.6046,
+   "funding": -5.237,
+   "flex_pct": 4.5827
+  },
+  {
+   "asset": "ETHUSDT",
+   "months": 6,
+   "net": -0.3854,
+   "stake": 0.1745,
+   "funding": 0.6722,
+   "flex_pct": 1.5358
+  },
+  {
+   "asset": "HYPEUSDT",
+   "months": 4,
+   "net": 0.13,
+   "stake": 0.1463,
+   "funding": 1.4754,
+   "flex_pct": 1.106
+  },
+  {
+   "asset": "INJUSDT",
+   "months": 12,
+   "net": -1.1686,
+   "stake": 0.5143,
+   "funding": -0.685,
+   "flex_pct": 4.0627
+  },
+  {
+   "asset": "MINAUSDT",
+   "months": 12,
+   "net": -2.0361,
+   "stake": 1.2397,
+   "funding": -2.8425,
+   "flex_pct": 10.0037
+  },
+  {
+   "asset": "MONUSDT",
+   "months": 2,
+   "net": -1.166,
+   "stake": 0.764,
+   "funding": 1.5722,
+   "flex_pct": 5.8784
+  },
+  {
+   "asset": "NEARUSDT",
+   "months": 5,
+   "net": -0.9108,
+   "stake": 0.3165,
+   "funding": 1.901,
+   "flex_pct": 2.4553
+  },
+  {
+   "asset": "POLUSDT",
+   "months": 12,
+   "net": -1.5487,
+   "stake": 0.1727,
+   "funding": -0.5237,
+   "flex_pct": 1.3373
+  },
+  {
+   "asset": "SEIUSDT",
+   "months": 12,
+   "net": -1.579,
+   "stake": 0.2676,
+   "funding": -1.109,
+   "flex_pct": 2.1184
+  },
+  {
+   "asset": "SOLUSDT",
+   "months": 12,
+   "net": -0.6543,
+   "stake": 0.4353,
+   "funding": -0.0249,
+   "flex_pct": 3.1673
+  },
+  {
+   "asset": "SUIUSDT",
+   "months": 6,
+   "net": -0.9099,
+   "stake": 0.1318,
+   "funding": 0.4297,
+   "flex_pct": 1.2025
+  },
+  {
+   "asset": "TAOUSDT",
+   "months": 12,
+   "net": 0.3729,
+   "stake": 0.6654,
+   "funding": 0.9271,
+   "flex_pct": 5.1487
+  },
+  {
+   "asset": "TIAUSDT",
+   "months": 12,
+   "net": -0.2932,
+   "stake": 0.3449,
+   "funding": -0.1905,
+   "flex_pct": 2.8127
+  },
+  {
+   "asset": "TRXUSDT",
+   "months": 12,
+   "net": -0.886,
+   "stake": 0.2286,
+   "funding": -0.468,
+   "flex_pct": 1.7998
+  }
+ ],
+ "T2": {
+  "i_t_vs_H_2x": 4.2731,
+  "ii_3x_net": 1.7204,
+  "iii_2026_2x_net": 0.7995,
+  "verdict": "PASS",
+  "m1209_falsified": false
+ },
+ "T3": {
+  "book_offset": {
+   "mean": -2.263,
+   "se": 0.4033,
+   "t": -5.6107,
+   "n": 365,
+   "clusters": 12,
+   "first": "2025-10-01",
+   "last": "2026-09-30"
+  },
+  "eaten_bp_day_capital_L1": 1.1315,
+  "eaten_bp_day_capital_L2": 1.5087,
+  "share_of_flex_yield_eaten": 2.295,
+  "share_of_best_yield_eaten": 1.3682,
+  "slope_offset_on_s_best": -0.6939,
+  "slope_se": 0.1502,
+  "slope_t": -4.619,
+  "coin_months": 204,
+  "clusters": 12,
+  "reading": "HL hedgers eat the yield"
+ },
+ "profile": {
+  "S-A_flex_L1_2x": {
+   "months": 12,
+   "month_mean_bp": -47.95,
+   "month_skew": -1.718,
+   "worst_month_bp": -228.1,
+   "worst_month": "2025-11",
+   "best_month_bp": 20.0,
+   "year_after_tax_p05_pct": -9.76,
+   "p_beat_livret_a": 0.0,
+   "p_loss_year": 0.9996
+  },
+  "S-A_flex_L1_2x_2026": {
+   "months": 9,
+   "month_mean_bp": -32.41,
+   "month_skew": -0.547,
+   "worst_month_bp": -106.4,
+   "worst_month": "2026-09",
+   "best_month_bp": 18.6,
+   "year_after_tax_p05_pct": -6.042,
+   "p_beat_livret_a": 0.0,
+   "p_loss_year": 0.9998
+  },
+  "S-B_native_L1_2x": {
+   "months": 21,
+   "month_mean_bp": 53.78,
+   "month_skew": 1.746,
+   "worst_month_bp": 8.4,
+   "worst_month": "2026-04",
+   "best_month_bp": 198.7,
+   "year_after_tax_p05_pct": 2.781,
+   "p_beat_livret_a": 0.9997,
+   "p_loss_year": 0.0
+  },
+  "S-B_native_L1_2x_2026": {
+   "months": 9,
+   "month_mean_bp": 24.25,
+   "month_skew": 1.077,
+   "worst_month_bp": 8.4,
+   "worst_month": "2026-04",
+   "best_month_bp": 54.3,
+   "year_after_tax_p05_pct": 1.483,
+   "p_beat_livret_a": 0.8162,
+   "p_loss_year": 0.0
+  },
+  "S-A_flex_L2_2x": {
+   "months": 12,
+   "month_mean_bp": -162.61,
+   "month_skew": -2.297,
+   "worst_month_bp": -784.3,
+   "worst_month": "2025-11",
+   "best_month_bp": 24.3,
+   "year_after_tax_p05_pct": -32.713,
+   "p_beat_livret_a": 0.0,
+   "p_loss_year": 1.0
+  },
+  "S-B_native_L2_2x": {
+   "months": 21,
+   "month_mean_bp": 74.31,
+   "month_skew": 1.918,
+   "worst_month_bp": 14.8,
+   "worst_month": "2026-04",
+   "best_month_bp": 272.3,
+   "year_after_tax_p05_pct": 3.948,
+   "p_beat_livret_a": 1.0,
+   "p_loss_year": 0.0
+  },
+  "S-A_2022_11_replay": {
+   "coins": [
+    "ADAUSDT",
+    "ATOMUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOTUSDT",
+    "ETHUSDT",
+    "INJUSDT",
+    "SOLUSDT",
+    "TRXUSDT"
+   ],
+   "book_month_bp_capital_L1": -225.7,
+   "funding_month_bp_notional": {
+    "ADAUSDT": 37.1,
+    "ATOMUSDT": -35.0,
+    "BNBUSDT": -247.0,
+    "BTCUSDT": -17.3,
+    "DOTUSDT": -130.8,
+    "ETHUSDT": -23.7,
+    "INJUSDT": -7.9,
+    "SOLUSDT": -3697.0,
+    "TRXUSDT": -211.0
+   },
+   "note": "Binance 2022-11 funding to shorts + 30 days of 2025-10 flexible staking, n at L 1; no costs, no hazards, no price legs"
+  },
+  "S-A_worst_HL_funding_month_2025_01_09": {
+   "month": "2025-03",
+   "bp_notional": -64.5
+  }
+ },
+ "inputs": {
+  "PREREG.md": "163828d0eaf3db02f072e0fb6e0a4f2061b5f0c57d4c68dd0b9f093eb07146ce",
+  "script": "ffcd3c8622bb37a6d8aa43c35b88786191561b47149b958ac2ddd3bdef00231c",
+  "lab/yieldtri.py": "62d0c36d3c092a605b911573ce85545c41d2a6f659febac32f95d301a617493a",
+  "staking_snapshots.csv": "bceffc33a04685e96b221ad5532366d0ecdfc118313b5413b91913714b5a368a",
+  "hl_meta.json": "8198558b3eeb84798e59eaece4d70d92b4766f9e9b6030acdc606d61b38a03be",
+  "transfer_costs.json": "732190bc65f12530c91bcb3ca72de8bf62cc4b3433bce850012f6f372a0f7cfe"
+ },
+ "seconds": 21.8
+}
