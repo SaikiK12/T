@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (317)
+## Run: one lane's frozen measurement (318)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -470,6 +470,7 @@ line is the first line of the script's own docstring.
 - [`run_x_krakenhist.py`](run_x_krakenhist.py): R920 x_krakenhist_v1 (KRAKENHIST unit, 2026-12-23): Kraken PF_ hourly funding rebuilt from charts v1 1h mark and index candles, then CARRY_KHL (R275's L14d th5% K20 on Kraken + Hyperliquid, R508) ...
 - [`run_x_onetrade_fwd.py`](run_x_onetrade_fwd.py): x_onetrade_fwd_v1 (R922): One Trading-long / Hyperliquid-short carry on rows nobody has seen (ONETRADE, 2026-12-23).
 - [`run_x_points.py`](run_x_points.py): x_points_v1 (R921, POINTS): did farming perp-DEX points programmes pay more than a hedged farm cost?.
+- [`run_x_revtop.py`](run_x_revtop.py): R930 x_revtop_v1 runner (REVERSE track, REV-READ 2026-12-23).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_shortsel.py`](run_x_shortsel.py): x_shortsel_v1 (R877): does R275's carry book earn more on coins whose only EU-regulated short is Kraken's perp? (SHORTSEL, 2026-12-23; H-SCARCE, M1260 = MENDELEEV2's candidate K25).
@@ -582,7 +583,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (270)
+## Tools and everything else (271)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -834,6 +835,7 @@ line is the first line of the script's own docstring.
 - [`x_hometoken_posthoc.py`](x_hometoken_posthoc.py): R866 x_hometoken_v1 post hoc (decides nothing; after the frozen read).
 - [`x_indexgap_posthoc.py`](x_indexgap_posthoc.py): Post hoc checks for x_indexgap_v1 (labelled post hoc in FINDINGS; no verdict changes).
 - [`x_krakenhist_read.py`](x_krakenhist_read.py): R920 x_krakenhist_v1 read (written after the freeze, before the read; PREREG section "Order" step 3).
+- [`x_revtop_posthoc.py`](x_revtop_posthoc.py): R930 x_revtop_v1 post hoc label (after the read; not in the PREREG): the T3 MIRROR clone split by T2 type.
 - [`x_revtop_power.py`](x_revtop_power.py): R930 x_revtop_v1 power and design checks from formation rows only (REV-PREREG, before the freeze).
 - [`x_segment_posthoc.py`](x_segment_posthoc.py): Post hoc reads for x_segment_v1 (R883), written after the frozen read; labeled post hoc, never deciding.
 - [`x_shortcon_posthoc.py`](x_shortcon_posthoc.py): x_shortcon_v1 (R895) post hoc reads, labelled as such (SHORTCON, 2026-12-23).

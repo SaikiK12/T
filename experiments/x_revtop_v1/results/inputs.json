@@ -1,0 +1,31 @@
+{
+ "prereg_sha256": "995a314de586183ab669301de47d5935077a92b753ab3183ebb7fd55244b2a81",
+ "prereg_table": {
+  "rows": 15,
+  "all_match": true
+ },
+ "rev_gmx_files_checked": 15,
+ "rev_px_files_checked": 1282,
+ "rev_px_combined_sha256": "2afcd2df73dd5bfd6f538f5ee7b5aea84d6d00fa411860fa0f6ab63ad3cf8a26",
+ "rev_px_requests": 1280,
+ "gmx_config": [
+  {
+   "key": "config_markets",
+   "url": "https://raw.githubusercontent.com/gmx-io/gmx-interface/release/sdk/src/configs/markets.ts",
+   "fetched_utc": "2026-12-23T19:10:00Z",
+   "status": 200,
+   "bytes": 92801,
+   "sha256": "0e3585de318b8548b03be7a00329dbf000612e0fc7491a68b78efb66110fdb34",
+   "file": "config/markets.ts"
+  },
+  {
+   "key": "config_tokens",
+   "url": "https://raw.githubusercontent.com/gmx-io/gmx-interface/release/sdk/src/configs/tokens.ts",
+   "fetched_utc": "2026-12-23T19:10:01Z",
+   "status": 200,
+   "bytes": 72188,
+   "sha256": "8268e708bc381cc2bda8520b561b336a8725148aaeb1a0f80d40c4617463551a",
+   "file": "config/tokens.ts"
+  }
+ ]
+}

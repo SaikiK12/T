@@ -96,8 +96,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (319)
+## Other registered rounds (done, registered or planned) (320)
 
+- **[x_revtop_v1](x_revtop_v1/)** R930, DONE NULL, 1,285 trials. Do GMX v2 top traders keep winning, what do they do, can a retail trader copy it (REVERSE track): T1 decisive skill persistence of the formation top 100 vs activity/size-matched controls; T2 cloning against a 10-rule library; T3 retail reproducibility at 4.5 bp/side vs Livret A; T4 small-to-top base rate ([PREREG](x_revtop_v1/PREREG.md), [FINDINGS](x_revtop_v1/FINDINGS.md))
 - **[x_points_v1](x_points_v1/)** R921, DONE NULL, 22 trials. Perp-DEX points-season base rate (M1244, seen data < 2026-10-01): point-in-time frame of 24 tokenless Derivatives protocols (TVL >= $10M) from Wayback captures of DefiLlama's airdrops page 2024-05-21 / 2025-03-28; T1 mean ln(reward at TGE+30 / hedged-farm cost per $ of volume) under C (censored) and Z (no TGE = reward 0) (M1303); labels: costs 2x/3x, maker case, TGE+0/+90, both-sides volume, crowding by TGE cohort (M1305), fee level, earning basis, best-programme share and equal-cost book (M1304), primary-only subset ([PREREG](x_points_v1/PREREG.md), [FINDINGS](x_points_v1/FINDINGS.md))
 - **[x_krakenhist_v1](x_krakenhist_v1/)** R920, DONE PARTIAL, 31 trials. Kraken PF_ hourly funding rebuilt 2024-01..2025-12-16 from charts v1 1h mark/index candles (n=24 regime; calibrated on the 2025-12-17..2026-09 overlap, liquidity admission V*=$250k trailing 30-day median USD volume; T0 gate PASS at freeze); T1 CARRY_KHL R275 L14d th5% K20 kraken+hyperliquid out of time at 14 bp/leg (NW t>=2); labels T2 EEA launch 2025-05-20 |D| event study with placebo, T3 monthly net decay 2024-01..2026-09 vs SEGMENT 6.1 months ([PREREG](x_krakenhist_v1/PREREG.md), [FINDINGS](x_krakenhist_v1/FINDINGS.md))
 - **[x_shortcon_v1](x_shortcon_v1/)** R895, DONE NULL, 26 trials. Short-constraint test of Kraken's funding discount (H-SHORT, M1214; seen data < 2026-10-01): 107 CARRY_KHL coins, 961 coin-months 2026-01..09; treatment = EU-reachable regulated short venues other than Kraken's perp (Kraken spot margin from 6 Wayback AssetPairs snapshots, OKX Europe X-Perps by first bar, One Trading, CME); P1 (M1214) cross-section only_k/N on Kraken-minus-HL funding and INDEXGAP's flow term, month FE, coin clusters, Fama-MacBeth; P2 (M1215) DiD around 66 X-Perp listings with matched controls and placebo dates; P3 (M1216) long/short accounts; P4 (M1217) compression by group ([PREREG](x_shortcon_v1/PREREG.md), [FINDINGS](x_shortcon_v1/FINDINGS.md))
@@ -437,11 +438,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[x_revtop_v1](x_revtop_v1/)** No registry row; scope unclassified.

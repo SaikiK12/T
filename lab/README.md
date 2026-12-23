@@ -133,6 +133,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
 - [`revgmx`](revgmx.py): GMX v2 units and event decoding for the REVERSE track (REV-DATA, 2026-12-23; data/rev_gmx_20261223).
 - [`revtop`](revtop.py): R930 x_revtop_v1 (REVERSE track, REV-PREREG 2026-12-23): frozen T1 and T4 helpers on GMX v2 account frames.
+- [`revtop_clone`](revtop_clone.py): R930 x_revtop_v1 T2 and T3 (REV-READ 2026-12-23): cloning GMX v2 top traders against a closed rule library, and running each clone at retail costs.
 - [`runtime`](runtime.py): Offline execution receipts and fail-closed checks around legacy paper writers.
 - [`runtime_takeover`](runtime_takeover.py): Durable operational state and honest task health for the Codex paper-lab takeover.
 - [`runtime_transport`](runtime_transport.py): Fail-closed public HTTP limits for the owner's operational takeover, without changing source bodies.
