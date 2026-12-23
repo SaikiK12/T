@@ -25,6 +25,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`carry_band`](carry_band.py): Entry and exit thresholds of a carry pair from its costs and the dynamics of its spread, instead of fixed rates.
 - [`carry_control`](carry_control.py): Finite-deadline conditional carry control; no forecast calibration or orders.
 - [`carry_execution`](carry_execution.py): Conditional depth sweeps and segregated linear-perp cash accounting.
+- [`carry_sizing`](carry_sizing.py): Sizing rules for the two-direction Kraken/Hyperliquid carry book (SIZING, experiments/x_sizing_v1, R871-R874).
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
 - [`carrylane`](carrylane.py): Forward paper lanes for cross-venue funding carry books (R275's rule, run with lab.xfund), on any set of venues.
 - [`cde_carry_screen`](cde_carry_screen.py): Fixed-quantity segregated CDE/Kraken proxy accounting, never certified cash or fills.

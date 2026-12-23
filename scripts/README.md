@@ -181,7 +181,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (296)
+## Run: one lane's frozen measurement (297)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -456,6 +456,7 @@ line is the first line of the script's own docstring.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
+- [`run_x_sizing.py`](run_x_sizing.py): x_sizing_v1 (R871-R873): sizing of the real two-direction Kraken/Hyperliquid carry book (R275's rule, R508's committed book).
 - [`run_x_timing.py`](run_x_timing.py): R810 x_timing_v1: do state-variable gauges time the Kraken-long / Hyperliquid-short design-gap carry (CARRY_KHL)?.
 - [`run_x_vaultlvr.py`](run_x_vaultlvr.py): R891 x_vaultlvr_v1: do HLP / LLP returns fall with realised variance (LVR, Glosten-Milgrom) and rise with liquidation volume? Plus a real-time deposit rule against Livret A after tax.
 - [`run_xfund_bfx.py`](run_xfund_bfx.py): xfund_bfx_v1: R275's cross-venue funding carry book on a venue pair never read for carry, Binance + Bitfinex.
@@ -558,7 +559,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (225)
+## Tools and everything else (226)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -778,6 +779,7 @@ line is the first line of the script's own docstring.
 - [`vrpexec_rule.py`](vrpexec_rule.py): R410 vrpexec_v1 (M477): the execution rule for R409's weekly short straddle with three cost levers, as set out in experiments/vrpexec_v1/PREREG.md.
 - [`watch_reel.py`](watch_reel.py): Watch a reel or short video the owner sends: the video, its speech and its frames, not only its caption.
 - [`web_search_ledger.py`](web_search_ledger.py): Check, query and append the web search ledger (registry/web_searches.csv) without any network access.
+- [`x_sizing_posthoc.py`](x_sizing_posthoc.py): x_sizing_v1 post hoc (not in the PREREG; labelled so in FINDINGS).
 - [`x_timing_posthoc.py`](x_timing_posthoc.py): Post-hoc diagnostics of R810 x_timing_v1 (not pre-registered; they explain the read and decide nothing).
 - [`x_vaultlvr_posthoc.py`](x_vaultlvr_posthoc.py): R891 post hoc (descriptive, not a test, no trial): HLP / LLP return level and tails by market-variance tercile, read from the frozen run's panels (experiments/x_vaultlvr_v1/results/panel_*.csv).
 - [`xbook_archive.py`](xbook_archive.py): xbook_fwd (R285) archive context: the three families of the cross-family book (carry, flow, events) rebuilt as daily series from the archive results of the lanes that feed it.
