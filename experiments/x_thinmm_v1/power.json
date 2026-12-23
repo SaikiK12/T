@@ -1,0 +1,180 @@
+{
+ "distinct_days": {
+  "thin": 214,
+  "liquid": 131
+ },
+ "coin_days": {
+  "thin": 444,
+  "liquid": 185
+ },
+ "median_world_1m_sd_bp": {
+  "thin": 11.948201761372681,
+  "liquid": 10.544658495674074
+ },
+ "alpha_holm_first_one_sided": 0.016666666666666666,
+ "table": [
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.802,
+   "mde80_bp": 2.39,
+   "mde80_t2_bp": 2.28
+  },
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.828,
+   "mde80_bp": 2.47,
+   "mde80_t2_bp": 2.35
+  },
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 2.406,
+   "mde80_bp": 7.18,
+   "mde80_t2_bp": 6.84
+  },
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 2.414,
+   "mde80_bp": 7.21,
+   "mde80_t2_bp": 6.86
+  },
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 4.811,
+   "mde80_bp": 14.36,
+   "mde80_t2_bp": 13.67
+  },
+  {
+   "fills_per_coin_day": 0.5,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 4.816,
+   "mde80_bp": 14.38,
+   "mde80_t2_bp": 13.68
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.401,
+   "mde80_bp": 1.2,
+   "mde80_t2_bp": 1.14
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.45,
+   "mde80_bp": 1.34,
+   "mde80_t2_bp": 1.28
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 1.203,
+   "mde80_bp": 3.59,
+   "mde80_t2_bp": 3.42
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 1.22,
+   "mde80_bp": 3.64,
+   "mde80_t2_bp": 3.47
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 2.406,
+   "mde80_bp": 7.18,
+   "mde80_t2_bp": 6.84
+  },
+  {
+   "fills_per_coin_day": 2.0,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 2.414,
+   "mde80_bp": 7.21,
+   "mde80_t2_bp": 6.86
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.179,
+   "mde80_bp": 0.54,
+   "mde80_t2_bp": 0.51
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 1.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 11.95,
+   "se_bp": 0.272,
+   "mde80_bp": 0.81,
+   "mde80_t2_bp": 0.77
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 0.538,
+   "mde80_bp": 1.61,
+   "mde80_t2_bp": 1.53
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 3.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 35.84,
+   "se_bp": 0.576,
+   "mde80_bp": 1.72,
+   "mde80_t2_bp": 1.64
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 0.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 1.076,
+   "mde80_bp": 3.21,
+   "mde80_t2_bp": 3.06
+  },
+  {
+   "fills_per_coin_day": 10.0,
+   "sd_mult_of_world_1m": 6.0,
+   "tau_bp": 3.0,
+   "per_fill_sd_bp": 71.69,
+   "se_bp": 1.095,
+   "mde80_bp": 3.27,
+   "mde80_t2_bp": 3.11
+  }
+ ],
+ "note": "per-fill noise as multiples of the world 1m sd (hedge slippage is <= 1m of world moves; the forced unwind adds the Kraken-world basis change, hence 3x and 6x); no fill or P&L statistic used"
+}

@@ -1,0 +1,22 @@
+{
+ "tercile_cuts_usd": [
+  54810.252,
+  371898.19409999996
+ ],
+ "n_universe": 111,
+ "n_with_volume": 111,
+ "thin": {
+  "coins": 37,
+  "on_binance_um": 37,
+  "excluded_not_on_binance": [],
+  "coin_days": 444,
+  "distinct_days": 214
+ },
+ "liquid": {
+  "coins": 37,
+  "on_binance_um": 37,
+  "excluded_not_on_binance": [],
+  "coin_days": 185,
+  "distinct_days": 131
+ }
+}
