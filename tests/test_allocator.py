@@ -415,5 +415,40 @@ class LegacyAndV2Runs(unittest.TestCase):
         self.assertLessEqual(len(md), 90)
 
 
+class Barbell(unittest.TestCase):
+    """M934 (SIZING, x_sizing_v1 R874): sleeve share with its 99% one-year loss at most the core's yearly interest."""
+
+    def test_flat_core_closed_form(self):
+        # flat 2% core, q99 10%: w 0.10 <= (1 - w) 0.02 -> w = 0.02 / 0.12 = 1/6
+        w = al.barbell_weight(0.10, 1000.0, lambda a: 0.02 * a)
+        self.assertAlmostEqual(w, 1 / 6, places=8)
+
+    def test_ladder_with_cap_by_hand(self):
+        # stake 10,000; 3% to 5,000 then 1%: core 10,000 (1 - w) earns 150 + 0.01 (10,000 (1 - w) - 5,000)
+        # = 200 - 100 w; the sleeve loses 2,000 w at q99 20%: 2,100 w = 200 -> w = 0.0952381
+        lad = [("a", 0.03, 0.0, 5000.0), ("m", 0.01, 0.0, None)]
+        self.assertAlmostEqual(al.ladder_interest(10000.0, lad), 200.0, places=9)
+        self.assertEqual(al.ladder_interest(0.0, lad), 0.0)
+        w = al.barbell_weight(0.20, 10000.0, lambda a: al.ladder_interest(a, lad))
+        self.assertAlmostEqual(w, 200.0 / 2100.0, places=8)
+        # after-tax rung: 2% taxed at 31.4% earns 1.372%
+        self.assertAlmostEqual(al.ladder_interest(1000.0, [("x", 0.02, 0.314, None)]), 13.72, places=9)
+
+    def test_no_loss_gives_w_max(self):
+        self.assertEqual(al.barbell_weight(0.0, 1000.0, lambda a: 0.02 * a, w_max=0.5), 0.5)
+        self.assertEqual(al.barbell_weight(-0.05, 1000.0, lambda a: 0.02 * a), 1.0)
+
+    def test_stats_by_hand(self):
+        # sleeve 10% of 1,000 on R = (-50%, +10%, +10%, +10%); core 900 at 2% = 18; ladder alone 20
+        st = al.barbell_stats([-0.5, 0.1, 0.1, 0.1], 0.1, 1000.0, lambda a: 0.02 * a)
+        self.assertAlmostEqual(st["core_interest_eur"], 18.0, places=9)
+        self.assertAlmostEqual(st["eur_yr"], 13.0, places=9)            # (-32 + 28 x 3) / 4
+        self.assertAlmostEqual(st["over_ladder_eur_yr"], -7.0, places=9)
+        self.assertAlmostEqual(st["p_loss_1y"], 0.25, places=12)
+        self.assertAlmostEqual(st["p_beat_ladder"], 0.75, places=12)
+        self.assertAlmostEqual(st["one_in_20_loss_eur"], 23.0, places=9)  # sorted -28 x 3, 32: -28 + 0.85 x 60
+        self.assertAlmostEqual(st["one_in_100_loss_eur"], 30.2, places=9)  # -28 + 0.97 x 60
+
+
 if __name__ == "__main__":
     unittest.main()
