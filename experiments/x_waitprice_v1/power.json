@@ -1,0 +1,74 @@
+{
+ "label": "power before the freeze: queue (predicted wait) only, no discount statistic computed",
+ "n_days": 1229,
+ "W_mean": 6.288812042310821,
+ "W_sd": 9.483355394175245,
+ "W_max": 47.41,
+ "W_ar1": 0.9949499488442193,
+ "days_exit_wait_ge5": 179,
+ "episodes": [
+  [
+   "2024-01-05",
+   "2024-01-05",
+   1
+  ],
+  [
+   "2025-07-20",
+   "2025-12-30",
+   164
+  ],
+  [
+   "2026-04-25",
+   "2026-05-06",
+   12
+  ],
+  [
+   "2026-06-20",
+   "2026-06-21",
+   2
+  ]
+ ],
+ "hurdle_bp_day_capital": 0.6789408522704582,
+ "hazard_bp_day_notional": 0.5926520485832703,
+ "k_capital_per_notional": 1.5,
+ "T1": {
+  "assumptions": "residual sd 10 or 20 bp, residual AR(1) 0.9 or 0.97; expected slope at r_req 5%/yr = 1.37 bp per day of wait",
+  "grid": {
+   "sigma10_phi0.9": {
+    "deff": 18.130509533956328,
+    "mde80_bp_per_wait_day": 0.3588171280138324
+   },
+   "sigma10_phi0.97": {
+    "deff": 56.30897191184024,
+    "mde80_bp_per_wait_day": 0.632349180453403
+   },
+   "sigma20_phi0.9": {
+    "deff": 18.130509533956328,
+    "mde80_bp_per_wait_day": 0.7176342560276648
+   },
+   "sigma20_phi0.97": {
+    "deff": 56.30897191184024,
+    "mde80_bp_per_wait_day": 1.264698360906806
+   }
+  }
+ },
+ "T2": {
+  "clusters": 4,
+  "sigma_assumed_bp_capital_day": 2.0,
+  "mde80_bp_capital_day": 2.8016,
+  "decision": "descriptive (clusters < 10 and MDE above the plausible 1-3 bp/capital-day)"
+ },
+ "T3": {
+  "pooled_W_sd": 5.815479044882645,
+  "deff": 9.526315789473687,
+  "mde80_bp_per_wait_day": 0.6362069925868512,
+  "assumptions": "effective n = calendar days (DK), residual sd 15 bp, AR(1) 0.9 for x and e"
+ },
+ "T4": {
+  "deff": 19.000000000000004,
+  "se_bp": 6.49786289653931,
+  "mde80_bp": 18.20441269094453,
+  "expected_bp": "-8 (r 5%/yr x 6-day cut)",
+  "decision": "underpowered: NULL unless |effect| >= MDE"
+ }
+}
