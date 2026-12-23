@@ -552,7 +552,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (207)
+## Tools and everything else (208)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -627,6 +627,7 @@ line is the first line of the script's own docstring.
 - [`hftlead_rule.py`](hftlead_rule.py): R367 hftlead_v1 rule: does a cross-venue lead make a passive quote on Binance's USDC perp worth posting?.
 - [`inspect_funding_schema.py`](inspect_funding_schema.py): Inspect one funding ZIP header or Parquet schema; never decode observation rows.
 - [`kappa_flow.py`](kappa_flow.py): The feedback number kappa and the dealers' hedge impulse, hourly, from Deribit taker-signed option flow.
+- [`kraken_impact.py`](kraken_impact.py): Market impact and capacity of the Kraken-long / Hyperliquid-short carry (M1240, M1232; descriptive, no round id).
 - [`kraken_who_pays.py`](kraken_who_pays.py): Who pays Kraken's perp longs? Positioning against funding on seen history (KRAKENWHY unit, 2026-12-22).
 - [`lab_board.py`](lab_board.py): The global board: one read-only screen of the whole lab, run at every cycle's open step (plan step 2, L068).
 - [`lane_census.py`](lane_census.py): Census of open registry rows: which RUNNING/REGISTERED/ARMED/PLANNED lanes still have a writer.
