@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (312)
+## Run: one lane's frozen measurement (313)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -466,6 +466,7 @@ line is the first line of the script's own docstring.
 - [`run_x_hedgemap.py`](run_x_hedgemap.py): R868 x_hedgemap_v1 (HEDGEMAP unit, 2026-12-23): out-of-time hedge-venue map and a fixed-direction carry on Kraken-staked coins.
 - [`run_x_hometoken.py`](run_x_hometoken.py): R866 x_hometoken_v1: home-venue token funding premium (HOMETOKEN, M1261, MENDELEEV2's K38).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
+- [`run_x_points.py`](run_x_points.py): x_points_v1 (R921, POINTS): did farming perp-DEX points programmes pay more than a hedged farm cost?.
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_shortsel.py`](run_x_shortsel.py): x_shortsel_v1 (R877): does R275's carry book earn more on coins whose only EU-regulated short is Kraken's perp? (SHORTSEL, 2026-12-23; H-SCARCE, M1260 = MENDELEEV2's candidate K25).
@@ -577,7 +578,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (259)
+## Tools and everything else (260)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -726,6 +727,7 @@ line is the first line of the script's own docstring.
 - [`pilot_kraken_orders.py`](pilot_kraken_orders.py): Completeness pilot for Kraken Futures' public order-event history (M437): one short window, hard request cap.
 - [`pilot_lst_discount.py`](pilot_lst_discount.py): GE1 pilot (unregistered, seen data to 2026-11-18): the LST discount on Binance (WBETH/ETH, BNSOL/SOL).
 - [`pitfac_factors.py`](pitfac_factors.py): Factors for qx factors (R282 pitfac_v1) from the daily point-in-time panel (lab/daily.py): what the panel's new sources say about a Binance perp at 00:00 UTC.
+- [`points_fetch.py`](points_fetch.py): POINTS (R921) data acquisition: static facts and bounded series for the perp-DEX points-season base rate.
 - [`post_stress.py`](post_stress.py): Limits to arbitrage after dated stress days (POSTSTRESS, R861; experiments/ps_poststress_v1/PREREG.md).
 - [`posthoc_adlstress_v1.py`](posthoc_adlstress_v1.py): Post hoc for adlstress_v1 (R487): the 21:00-24:00 UTC window check, the empty 1h series, the S1 pairs left unstressed by the close-versus-open rule, and the 1x-to-3x cost spread.
 - [`posthoc_usdeflow_v1.py`](posthoc_usdeflow_v1.py): Post hoc for usdeflow_v1 (R488): rank correlations of the USDe weekly supply change with this week's and next week's Hyperliquid funding, and the partial rank correlation of w(t) with f(t+1) given ...
