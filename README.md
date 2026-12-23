@@ -62,14 +62,14 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                791  reading guides, rules, method dossiers, reviews and provenance
+docs/                                793  reading guides, rules, method dossiers, reviews and provenance
   archive/                           130  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             14  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            10  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        118  one provenance record per data folder
-  reviews/                           505  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           507  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4656  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        4667  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 152  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -80,9 +80,9 @@ research/                            498  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             764  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             766  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               589  unittest suite, one module per script or lab module
+tests/                               590  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -471,6 +471,7 @@ Read by task, not the whole list.
   - [Venue failures by class, Mt. Gox to 2026: EU/US-regulated CEXs 0 events in 51.5 venue-years, other top-20 CEXs 4 in 223 (1.8%/yr), DEX classes, why Kraken is C1 and Hyperliquid is assigned C4 (validator-signed bridge, JELLY settlement vote, ADL) (2026-12-23, French summary)](docs/reviews/venue_hazard_20261223.md)
   - [Allocator v3: M1103's netted two-direction CARRY_KHL tail as default (2x liquidations 2.3%/0.7% a year vs 13%/2%), venue inputs by class, the LEP rung, owner table and barbell at 2k-50k (2026-12-23, French summary)](docs/reviews/allocator_v3_20261223.md)
   - [Passive entries on the Hyperliquid legs of the carry: forward lane R882 frozen before any snapshot, recorder workflow, and why it is a monitor (MDE 34 bp at 30 days vs a 4.1 bp martingale ceiling) (2026-12-23, French summary)](docs/reviews/passive_hl_fwd_20261223.md)
+  - [Market segmentation and the Kraken-Hyperliquid funding gap: EU-hours contrast R883 gate-0 PASS0 on the gap (+0.65 bp/day, t 2.03) but not EU-specific, Kraken promotions and MiCA dates within placebo range, no decay in the two-direction gap's size (2026-12-23, French summary)](docs/reviews/segment_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

@@ -11,6 +11,13 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L137 · 2026-12-23 · The average size of a noisy gap hid the decay of the gap the book holds
+- **What happened.** SEGMENT (R883, [FINDINGS](../experiments/x_segment_v1/FINDINGS.md)) asked whether CARRY_KHL's two-direction level gap decays. The cross-coin mean |daily gap| showed no trend (-0.03 bp/day a month), and I wrote that into R883's registry note.
+  The persistent part the book selects, |14-day mean gap| over the top 20 coins, fell from 45 to 20 bp/day (half-life 8.5 months). R508's book net at 2x fell from 14.2 to 3.6 (6.1 months).
+- **What surprised me.** The absolute value of a daily gap is mostly noise, and noise does not decay. A flat average said "no decay" while the earning part halved.
+- **What I will do differently.** I measure decay on what the book earns (its net, or the smoothed gap it selects), never on |daily level|. R883's registry note is incomplete on this point. FINDINGS and the review carry the corrected reading.
+- **What it changes.** Nothing in CLAUDE.md yet (first time).
+
 ## L136 · 2026-12-22 · My cleanest result of the evening was a choice of price
 - **What happened.** The owner said that no static strategy works and asked for the name and the technical words of a dynamic one. I restated it (an adaptive policy: understanding, belief, cost), derived when an edge can be learned at all, and tested a
   rule learned once against a rule that keeps learning on 862 coins (DYN1, [dossier](methods/adaptive_policy.md)). By the hour learning won by 12.7 bp a day, t 3.5, placebo at zero, plan committed before the read. Then the same books filled at the next hour's

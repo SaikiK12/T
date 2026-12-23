@@ -1,0 +1,41 @@
+{
+ "coins_with_hourly_pairs": 106,
+ "coin_hours": 729157,
+ "funding_days": [
+  "2025-12-17",
+  "2026-09-30"
+ ],
+ "contrast_coin_days": 30326,
+ "contrast_days": 287,
+ "coins_per_day_median": 106.0,
+ "daily_contrast_sd_bp_day": 5.2452,
+ "daily_contrast_ar1": 0.107,
+ "nw_se_bp_day": 0.3214,
+ "mde80_two_sided_5pct_bp_day": 0.8998,
+ "events_with_full_funding_windows": [
+  "E3",
+  "E4",
+  "E5",
+  "E6",
+  "E7",
+  "G3"
+ ],
+ "analytics_days": [
+  "2023-05-31",
+  "2026-09-30"
+ ],
+ "events_with_full_analytics_windows": [
+  "E1",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "E6",
+  "E7",
+  "G1",
+  "G2",
+  "G3"
+ ],
+ "promotion_events_in_funding_sample": 5,
+ "note": "dispersion of the daily cross-coin EU-hours contrast of the gap; its mean was not computed"
+}
