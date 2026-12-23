@@ -22,6 +22,11 @@ cheapness timer): NULL.** Nothing here is fresh evidence and nothing changes the
   cluster-robust OLS against a hand sandwich.
 - **Check of R800's code path:** this run's R800 BTC book reproduces R800's published `cells.csv` exactly (W1 20.0876
   bp/day, W2 3.58233, same turnover and exposure).
+- **Repo checks on `f147fd1bc`:** guards clean (frozen inputs, append-only, precommit, catalog and carte `--check`);
+  `lab integrity` 1 error, the known `experiments/parting_v1` sidecar; fast suite 5,029 tests, 3 failures and 7 errors,
+  all known classes outside this diff (no pytest in .venv: test_big_trend, test_big_trend_fwd, test_noise_area,
+  test_squeeze_up, test_rulebook; no openssl: test_m090_capture, test_record_m090_content; moved docs:
+  test_websearch, test_repo_audit_and_five_families, test_100_enhancements).
 
 ## M931: pyramided (P) against the same trades at a fixed size (F), BTC+ETH, spot
 
