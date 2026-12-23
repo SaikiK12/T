@@ -54,6 +54,7 @@ states. This page does not copy changing returns, observation counts or process-
 
 ```
 .claude/                               4  Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)
+.essaim/                               3  settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
 .github/                              44  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
@@ -63,11 +64,13 @@ dashboard/                            10  the Control Room page served by server
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
 docs/                                830  reading guides, rules, method dossiers, reviews and provenance
+docs/                                829  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             15  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            11  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        129  one provenance record per data folder
   reviews/                           530  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           529  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        4769  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 156  the Python library (`python -m lab`): engines, gates, registry, statistics
@@ -80,9 +83,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             794  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             795  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               603  unittest suite, one module per script or lab module
+tests/                               604  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -488,6 +491,7 @@ Read by task, not the whole list.
   - [Hedged staking beyond ETH/SOL: R872 FAIL for Kraken-staked alts + Hyperliquid short (-1.58 bp/day of capital at L 1, 2x; HL funding on staked coins sits 2.26 bp/day below unstaked coins, slope -0.69 per bp of yield, R874), R873 gate-0 PASS for HYPE staked + HYPE perp on Hyperliquid (1.77 bp/day, 4.4%/yr after tax vs Livret A 1.70%; 2026 alone 0.80, about 2.0%/yr) (2026-12-23, French summary)](docs/reviews/stake_alts_20261223.md)
   - [Short constraint behind Kraken's discount? R895 H-SHORT NULL: coins whose only EU-regulated short is Kraken's perp carry no larger discount (+2.21 bp/day, t 0.92, wrong sign; -4 rejected), 66 OKX Europe X-Perp listings did not shrink it (DiD -0.78, t -1.40), accounts show more and smaller shorts (t -2.87) (2026-12-23, French summary)](docs/reviews/short_constraint_20261223.md)
   - [Edge table, round 2: the day's seven verdicts folded in (protocol 67% -> 50%, time 100% -> 50%, named-payer rows 29 of 100 vs 10 of 81), overrides for misclassified cells, a PARTIAL-as-half sensitivity, abduction on seven new anomalies, 16 candidates with power >= 0.8 and the top 6 registered UNTESTED (M1260-M1265) (2026-12-23)](docs/reviews/edge_table_round2_20261223.md)
+  - [The weekly discovery machine: machinery changes, redeemable-asset discounts and dYdX wind-downs (RADAR2; scripts/radar.py machinery, 43 sources and 7 lists diffed weekly, new instances flagged in the edge table; stETH 0.33 bp per day of waiting vs a 2.15 threshold, ezETH/rsETH Balancer V2 pools empty)](docs/reviews/radar_machinery_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

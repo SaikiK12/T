@@ -25,6 +25,7 @@ WHAT = {
     "README.md": "this page: the index",
     ".github": "GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list",
     ".claude": "Claude Code subagents for the repo hygiene pipeline (docs/guides/REPO_HYGIENE.md)",
+    ".essaim": "settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)",
     ".githooks": "append-only, frozen-input and repo hygiene guards run before every commit",
     ".gitignore": "what Git never tracks (bulk data, caches)",
     ".gitattributes": "Git file attributes",
