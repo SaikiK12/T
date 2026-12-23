@@ -1,8 +1,10 @@
 """Known-answer tests for allocator v4 (ALLOCATOR4, lab/allocv4.py and its wiring in scripts/allocate.py).
 Hand-computed cases; no network, no reserved row."""
 import importlib.util
+import json
 import math
 import sys
+import types
 import unittest
 from pathlib import Path
 
@@ -160,7 +162,8 @@ class PricedTail(unittest.TestCase):
         self.assertTrue(fits[0]["ok"])
 
     def test_priced_accounts_drop_the_zero_filled_days(self):
-        na = allocate.netted_accounts(fit="priced")
+        # v4's fit, now the 'summer' stress fit: SIZING's file, 175 zero-filled days dropped
+        na = allocate.netted_accounts(fit="summer")
         self.assertEqual(na["zero_filled_days_dropped"], 175)
         self.assertEqual((na["window"][0], na["days"]), ("2026-06-01", 122))
         self.assertLess(na["window"][1], "2026-10-01")
@@ -168,6 +171,41 @@ class PricedTail(unittest.TestCase):
         self.assertTrue((np.asarray(na["rows"])[:, 0] != 0).any())
         v3 = allocate.netted_accounts()
         self.assertEqual(v3["days"], 297)                 # the v3 call is unchanged
+        with self.assertRaises(ValueError):
+            allocate.netted_accounts(fit="122")
+
+    def test_default_reads_sizing2_and_the_stress_row_reads_the_summer_fit(self):
+        # v4.1 default: SIZING2's file (R928), 297 priced days, none dropped; experiments/x_sizing_v2/FINDINGS.md T3:
+        # pooled xi 0.216 (59 of 592), P(liq)/yr at 2x Kraken 0.00064 / HL 0.00042
+        na = allocate.netted_accounts(fit="priced")
+        self.assertEqual(na["source"], "experiments/x_sizing_v2/results/accounts_daily.csv")
+        self.assertEqual((na["window"], na["days"], na["zero_filled_days_dropped"]),
+                         (["2025-12-08", "2026-09-30"], 297, 0))
+        self.assertIs(allocate.netted_priced(), na)       # the freeze's fallback reads the same default
+        g = na["fit"]["pooled_gpd"]
+        self.assertEqual((g["k"], g["n"]), (59, 592))
+        self.assertAlmostEqual(g["xi"], 0.216, places=3)
+        self.assertAlmostEqual(na["p_liq_per_year"]["2.0"]["kraken"], 0.00064, delta=0.000005)
+        self.assertAlmostEqual(na["p_liq_per_year"]["2.0"]["hl"], 0.00042, delta=0.000005)
+        # the stress row 'summer 2026 regime': v4's 122-day fit (docs/reviews/allocator_v4_20261223.md section 3:
+        # xi 0.40 on 242 points, 24 above u; 2x Kraken 0.023 / HL 0.017)
+        su = allocate.netted_accounts(fit="summer")
+        self.assertEqual(su["source"], "experiments/x_sizing_v1/results/accounts_daily.csv")
+        self.assertEqual((su["fit"]["pooled_gpd"]["k"], su["fit"]["pooled_gpd"]["n"]), (24, 242))
+        self.assertAlmostEqual(su["fit"]["pooled_gpd"]["xi"], 0.404, places=3)
+        self.assertAlmostEqual(su["p_liq_per_year"]["2.0"]["kraken"], 0.023, delta=0.0005)
+        self.assertAlmostEqual(su["p_liq_per_year"]["2.0"]["hl"], 0.017, delta=0.0005)
+        self.assertIn("summer 2026 regime", allocate.SUMMER_ROW)
+        # the wiring: run's default options give CARRY_KHL SIZING2's tail; the stress row's change gives the summer fit
+        pop = allocate.load_population()
+        post = allocate.posteriors(pop)
+        rates = json.loads(allocate.RATES.read_text())
+        checks = allocate.load_checks(None)
+        o = allocate.v2_options(types.SimpleNamespace())
+        self.assertEqual(o["tail_fit"], "priced")
+        for fit, want in (("priced", na), ("summer", su)):
+            basket = allocate.build_v2(pop, post, checks, rates, 10000.0, {**o, "tail_fit": fit})[3]
+            self.assertIs(basket["accounts"], want)
 
 
 class LevelInput(unittest.TestCase):

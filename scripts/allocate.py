@@ -502,6 +502,10 @@ DECAY_BOOK_DAYS = 6.1 * 365.25 / 12   # experiments/x_segment_v1/results/posthoc
 # ---- v3 (ALLOCATOR3, docs/reviews/allocator_v3_20261223.md) ----
 SIZING_RUNNER = ROOT / "scripts" / "run_x_sizing.py"                       # SIZING's code (cond_tail, liq_dist)
 SIZING_ACCOUNTS = ROOT / "experiments" / "x_sizing_v1" / "results" / "accounts_daily.csv"   # its mixed accounts
+# v4.1 (ALLOCATOR4B): the netted tail's default input. SIZING2 (R928) rebuilt R871's account paths on all 297 seen days
+# with real prices; SIZING's file above has R = X = 0 on its first 175 days (122 priced, kept as the 'summer' stress)
+SIZING2_ACCOUNTS = ROOT / "experiments" / "x_sizing_v2" / "results" / "accounts_daily.csv"
+SUMMER_ROW = "stress, summer 2026 regime: netted tail on the 122 priced days 2026-06-01..09-30 (v4's default fit)"
 VENUE_REVIEW = ROOT / "docs" / "reviews" / "venue_hazard_20261223" / "summary.json"      # scripts/venue_hazard_classes.py
 VENUE_C3 = ROOT / "docs" / "reviews" / "venue_hazard_c3_20261223" / "summary.json"   # venue_hazard_classes.py c3 (VENUEHAZ2)
 VENUE_HL_C3 = {"review": "hyperliquid", "c3all": "hyperliquid_c3_all"}   # Hyperliquid's input by mode (c4: ALLOCATOR3)
@@ -653,12 +657,18 @@ def netted_accounts(path=None, fit="v3"):
     (scripts/run_x_sizing.py cond_tail: AR(1)-GARCH(1,1), GPD on standardized excursions) and tabulated on
     NETTED_GRID as a daily exceedance frequency. net_share: the Kraken account's daily net long share of gross
     (2 longs - open) / 20 slots, for the crash floor. Cached per path and fit.
-    fit 'v3' (allocator v3, ALLOCATOR3): every row. fit 'priced' (v4 default, M1315): SIZING's hourly candles
-    (data/tail_evt_20261222) start in 2026-06, and account_paths fills the earlier hours backwards, so R = X = 0 on
-    every day before the first priced day (175 of 297); the GARCH filters and one pooled GPD use the priced days only.
-    net_share keeps every row (positions are known on every day; only prices were missing)."""
-    if fit != "v3":
+    fit 'v3' (allocator v3, ALLOCATOR3): every row of SIZING's file. fit 'summer' (v4's default, now the stress row
+    'summer 2026 regime'): SIZING's hourly candles (data/tail_evt_20261222) start in 2026-06, and account_paths fills
+    the earlier hours backwards, so R = X = 0 on every day before the first priced day (175 of 297); the GARCH filters
+    and one pooled GPD (M1315) use its 122 priced days 2026-06-01..09-30 only. fit 'priced' (v4.1 default): the same
+    M1315 fit on SIZING2's file (R928, 297 priced days, none zero-filled). net_share keeps every row (positions are
+    known on every day; only prices were missing)."""
+    if fit == "priced":
         return netted_priced(path)
+    if fit == "summer":
+        return netted_priced(path or SIZING_ACCOUNTS)
+    if fit != "v3":
+        raise ValueError(fit)
     p = Path(path or SIZING_ACCOUNTS)
     if str(p) in _NETTED:
         return _NETTED[str(p)]
@@ -691,11 +701,12 @@ def netted_accounts(path=None, fit="v3"):
 
 
 def netted_priced(path=None):
-    """M1315 (v4 default): netted_accounts' tail on the priced days only, one GPD on the two accounts' pooled
-    standardized excursions (lab.allocv4.pooled_tail with SIZING's lab.tail_evt pieces). 'rows' holds the priced
+    """M1315: netted_accounts' tail on the priced days only, one GPD on the two accounts' pooled standardized
+    excursions (lab.allocv4.pooled_tail with SIZING's lab.tail_evt pieces). Default input (v4.1): SIZING2's file
+    (297 priced days); v4 read SIZING's (122 priced days, the 'summer' fit). 'rows' holds the priced
     (R_k, X_k, R_h, X_h) for the transfer-freeze stress (not written to allocation.json)."""
     from lab import tail_evt
-    p = Path(path or SIZING_ACCOUNTS)
+    p = Path(path or SIZING2_ACCOUNTS)
     key = str(p) + "#priced"
     if key in _NETTED:
         return _NETTED[key]
@@ -1024,7 +1035,8 @@ def run_v2(args):
     eu_share = json.loads(EUEU_POSTHOC.read_text())["whole_book_share"]["kraken_onetrading"]["2x"]["share_kept"]
     for label, change in (("v3 default (no decay, whole-window level, v3 tail fit on 297 days)",
                            {"decay_mix": None, "tail_fit": "v3", "level": "whole"}),
-                          ("no decay, v4 tail (the v3 level model)", {"decay_mix": None}),
+                          (SUMMER_ROW, {"tail_fit": "summer"}),
+                          ("no decay, v4.1 tail (the v3 level model)", {"decay_mix": None}),
                           ("decay certain: half-life 5.6 months (prior P(no decay) 0)", {"decay_mix": 0.0}),
                           ("decay prior P(no decay) 0.25", {"decay_mix": 0.25}),
                           ("level: current regime (R508 net from 2026-06-02), mixture", {"level": "current"}),
@@ -1088,6 +1100,9 @@ def run_v2(args):
              "decay_mix_prior_no_decay": o["decay_mix"], "mix_half_life_days": o["mix_half_life"]}
     if net:
         hooks["netted_accounts"].pop("rows", None)
+        # v4.1: the fit behind the stress row 'summer 2026 regime' (M1315 on SIZING's 122 priced days)
+        hooks["netted_accounts_summer"] = {k: v for k, v in netted_accounts(fit="summer").items()
+                                           if k not in ("x", "f_kraken", "f_hl", "net_share", "rows")}
     today = dt.date.today().isoformat()
     js = {"schema": "allocator/3", "model": "v4", "generated_utc": dt.datetime.now(dt.timezone.utc).strftime(
           "%Y-%m-%dT%H:%M:%SZ"), "seed": SEED, "S": S, "hooks": hooks, "owner_checks": checks,
@@ -1163,6 +1178,13 @@ def report_v2(js, today):
                  f"({b['extra_one_in_100_eur']:+.0f} €) ; liquidation du compte Hyperliquid si Kraken gèle "
                  f"{100 * b['p_liq_hl_account']:.1f} %, du compte Kraken si Hyperliquid gèle "
                  f"{100 * b['p_liq_kraken_account']:.1f} %.")
+        st, na_ = js["sensitivity_10k_paper"].get(SUMMER_ROW), h.get("netted_accounts")
+        if st and na_:
+            L.append(f"- **v4.1 : la queue de risque du carry** vient des {na_['days']} jours avec de vrais prix "
+                     f"({na_['window'][0]}..{na_['window'][1]}, SIZING2 R928). Scénario de stress « été 2026 » (la "
+                     f"queue des 122 jours de juin à septembre, celle de v4) : {fmt_w2(st['weights'], st['leverage'])}, "
+                     f"{st['over_ladder_eur_yr']:+.0f} €/an sur l'échelle, perte 1 année sur 100 "
+                     f"{st['one_in_100_loss_pct']:.1f} %.")
     L += ["", "## Owner table (EUR after the 31.4%% PFU; paper; S %d, seed %d)" % (js["S"], js["seed"]),
          "(a) today's owner checks, ungated paper; (b) all owner checks pass, gated (only go_real passes may hold).",
          "| Stake | Case | Weights | €/yr after tax | Ladder alone | Over ladder | 1-in-20 loss | 1-in-100 loss | P(beat ladder) | Half Kelly over ladder |",
@@ -1219,11 +1241,19 @@ def report_v2(js, today):
               "Hyperliquid %s; crash years apply the %.1f%% wick to a sampled day's net exposure. Venue inputs: %s "
               "(Kraken %g events / %.1f venue-years, Hyperliquid %g / %.1f)." % (
                   na["source"], na["window"][0], na["window"][1], na["days"], 100 * na["x99"]["kraken"],
-                  100 * na["x99"]["hl"], " / ".join(f"{pl[k]['kraken']:.3f}" for k in ("1.0", "1.5", "2.0", "3.0")),
-                  " / ".join(f"{pl[k]['hl']:.3f}" for k in ("1.0", "1.5", "2.0", "3.0")), 100 * CRASH_WICK,
+                  100 * na["x99"]["hl"], " / ".join(f"{pl[k]['kraken']:.2g}" for k in ("1.0", "1.5", "2.0", "3.0")),
+                  " / ".join(f"{pl[k]['hl']:.2g}" for k in ("1.0", "1.5", "2.0", "3.0")), 100 * CRASH_WICK,
                   h["venue_inputs"]["mode"], h["venue_inputs"]["kraken"]["events"],
                   h["venue_inputs"]["kraken"]["venue_years"], h["venue_inputs"]["hyperliquid"]["events"],
                   h["venue_inputs"]["hyperliquid"]["venue_years"])]
+        su = h.get("netted_accounts_summer")
+        if su and h.get("tail_fit") != "summer":
+            ps = su["p_liq_per_year"]
+            L[-1] += (" Stress row 'summer 2026 regime' (%s, %s..%s, %d days, pooled xi %.2f): Kraken %s, "
+                      "Hyperliquid %s." % (su["source"], su["window"][0], su["window"][1], su["days"],
+                                           su["fit"]["pooled_gpd"]["xi"],
+                                           " / ".join(f"{ps[k]['kraken']:.2g}" for k in ("1.0", "1.5", "2.0", "3.0")),
+                                           " / ".join(f"{ps[k]['hl']:.2g}" for k in ("1.0", "1.5", "2.0", "3.0"))))
     L += ["", "Hooks: TAILEVT tail '%s' (alpha down %.2f / up %.2f, x0 down %.3f / up %.3f), CAPACITY drag at the "
           "carry's own capital, transfer costs (%s), EURBASE EUR after tax with the French ladder (CARRY_KHL USD share "
           "%.2f, h = 0), EDGESURVIVAL bootstrap block %d d, ANNOUNCE radar caps %s. `run --legacy` reproduces the v1 "
@@ -1380,9 +1410,14 @@ def main(argv=None):
     r.add_argument("--level", choices=("whole", "current"), default="whole",
                    help="CARRY_KHL level input: whole = R508's published window (default); current = R508's daily "
                    "net from 2026-06-02 to 2026-09-30 (v4)")
-    r.add_argument("--tail-fit", choices=("priced", "v3"), default="priced",
-                   help="netted tail fit: priced = the priced days only, one pooled GPD (v4 default, M1315); v3 = "
-                   "every row of accounts_daily.csv, 175 of them zero-filled")
+    r.add_argument("--tail-fit", choices=("priced", "summer", "v3"), default="priced",
+                   help="netted tail fit. priced (v4.1 default) = one pooled GPD on the priced days (M1315) of SIZING2's "
+                   "experiments/x_sizing_v2/results/accounts_daily.csv, 297 days 2025-12-08..2026-09-30. Why the "
+                   "switch (2026-12-23 evening): v4 fitted the same model on SIZING's file, whose first 175 days have no "
+                   "price (R = X = 0); SIZING2 (R928) rebuilt all 297 days with real prices, and its 297-day fit is "
+                   "about 40 times lighter at 2x than the 122 summer days. summer = v4's fit, the 122 priced days "
+                   "2026-06-01..09-30 of experiments/x_sizing_v1 (the stress row 'summer 2026 regime'). v3 = every row "
+                   "of x_sizing_v1's file, 175 of them zero-filled (allocator v3)")
     r.add_argument("--no-decay-mix", action="store_true",
                    help="v3's level model (no decay) instead of the v4 default BMA of no decay / half-life 5.6 "
                    "months (M1313)")
