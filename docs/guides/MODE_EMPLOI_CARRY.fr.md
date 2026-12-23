@@ -51,7 +51,7 @@ de Kraken (+7,51 pb/jour), la règle de funding d'Hyperliquid n'apporte que +0,1
 |---|---|---|---|
 | [Mapping de décembre](../archive/december_decision_20261125.md) §1, §3 | 1re mise : au plus le plus petit de 2 000 $ (plafond des PREREG) et 2 000 € (page des lectures, ligne R510) ; 10 000 € seulement avec un avantage mesuré en avant d'au moins 5 %/an après décroissance | 1x sur les deux comptes (resserré le 2026-12-22) | une calibration, pas un revenu |
 | Allocateur v2 | à jour dans la sortie de l'allocateur | à jour dans la sortie de l'allocateur | « gains plus gros » : Kelly sous une limite de perte (sizing §3) |
-| Barbell de SIZING | environ 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1,5x (demi-Kelly) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
+| Barbell de SIZING | 3 à 4 % (à jour dans la sortie de l'allocateur, [barbell.json](../../research/allocator/barbell.json)) | 1,5x (demi-Kelly) | « petites pertes » : la perte d'une année sur 100 de la poche ne dépasse pas les intérêts du reste |
 
 **Les deux contrôles qui débloquent le carry** : ton accès aux dérivés Kraken depuis la France
 (`kraken_eea_derivatives_access`) et le montant dont tu acceptes de perdre la moitié d'un coup
@@ -212,6 +212,8 @@ R446/R447 (8 février 2027) et R620 (23 mars 2027) ne changeaient pas le carry d
 demi-vie d'environ 3,9 mois ([dynamic_strategy](../reviews/dynamic_strategy_20261222.md) ligne 17). À ce rythme, il
 resterait en moyenne 41 % du niveau d'aujourd'hui sur un an (sizing §3) et l'allocateur repasserait à 100 % cash (ligne
 « decays » de la sensibilité, à jour dans la sortie de l'allocateur). Tu la vois dans ton réalisé mensuel et dans R509.
+Depuis l'allocateur v4 (2026-12-23), le calcul par défaut mélange « pas de déclin » et « demi-vie de 5,6 mois », pesés par
+la lecture R510 ([allocator_v4](../reviews/allocator_v4_20261223.md) §2).
 
 **Une limite de l'alarme.** Sa formule suit la partie « design » de l'écart (3,0 pb/jour à prime nulle dans alarms.json,
 paire décrite long Kraken / short Hyperliquid), alors que le vrai livre gagne surtout par l'écart de niveau, dans les deux

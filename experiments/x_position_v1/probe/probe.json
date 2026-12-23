@@ -1,0 +1,58 @@
+[
+ {
+  "name": "old_daily",
+  "url": "https://futures.kraken.com/api/charts/v1/analytics/PF_XBTUSD/long-short-info?since=1682899200&interval=86400&to=1688083200",
+  "fetched_utc": "2026-12-23T16:41:01Z",
+  "http": 200,
+  "sha256": "494058608de389244cd15eacd39f2d8e27094db846e62d4f726010540b65133c",
+  "bytes": 1434,
+  "buckets": 31,
+  "first": "2023-05-31T00:00:00+00:00",
+  "last": "2023-06-30T00:00:00+00:00",
+  "stored_buckets_in_window": 31,
+  "common_with_r862": 31,
+  "identical_with_r862": 31
+ },
+ {
+  "name": "recent_daily_sol",
+  "url": "https://futures.kraken.com/api/charts/v1/analytics/PF_SOLUSD/long-short-info?since=1788220800&interval=86400&to=1790553600",
+  "fetched_utc": "2026-12-23T16:41:02Z",
+  "http": 200,
+  "sha256": "11ae88294449118eacf828eb6d953f4e7637891443e4a88cda5e363448858592",
+  "bytes": 1336,
+  "buckets": 28,
+  "first": "2026-09-01T00:00:00+00:00",
+  "last": "2026-09-28T00:00:00+00:00",
+  "stored_buckets_in_window": 28,
+  "common_with_r862": 28,
+  "identical_with_r862": 28
+ },
+ {
+  "name": "recent_daily_btc",
+  "url": "https://futures.kraken.com/api/charts/v1/analytics/PF_XBTUSD/long-short-info?since=1788220800&interval=86400&to=1790553600",
+  "fetched_utc": "2026-12-23T16:41:03Z",
+  "http": 200,
+  "sha256": "438bf19f339b679110f7da5fa56b9370ccd40a9f97843d8e8c64da6fd407423b",
+  "bytes": 1364,
+  "buckets": 28,
+  "first": "2026-09-01T00:00:00+00:00",
+  "last": "2026-09-28T00:00:00+00:00",
+  "stored_buckets_in_window": 28,
+  "common_with_r862": 28,
+  "identical_with_r862": 28
+ },
+ {
+  "name": "old_hourly",
+  "url": "https://futures.kraken.com/api/charts/v1/analytics/PF_XBTUSD/long-short-info?since=1748736000&interval=3600&to=1748822400",
+  "fetched_utc": "2026-12-23T16:41:03Z",
+  "http": 200,
+  "sha256": "62ab66fbfcfcfff1cf0321cc08765a58558397ddba06e9b60d6fa8461bf53d40",
+  "bytes": 1207,
+  "buckets": 25,
+  "first": "2025-06-01T00:00:00+00:00",
+  "last": "2025-06-02T00:00:00+00:00",
+  "stored_buckets_in_window": 0,
+  "common_with_r862": 0,
+  "identical_with_r862": 0
+ }
+]

@@ -11,6 +11,13 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L142 · 2026-12-23 · Both numbers passed, measured against something nobody owns
+- **What happened.** R581 ([findings](../experiments/twin_shares_v1/FINDINGS.md)): of two shares of one company, always hold the one that is cheap against its habit. Both frozen numbers came out PAYS (I had written 0.21 and 0.05). They were counted against owning half of each class. Against the ordinary share, which is what a holder has, the gain is +0.67 bp a day with an error of 0.91.
+- **What surprised me.** Two readings of the protocol by a critic, seventy looks at the learning years and a formula with its simulation, and none of us asked what this person would own without the rule. I found it after the read, by splitting the gain by the class held.
+- **A guard threw away a real loss.** The code took a one-day move of −11,174 bp (a buyer taking control of Kelly) for a split and left it out, while the rebound of the next day counted. The headline became +1.83 instead of +2.48. My own table of the lead then left out the trades still open, one of them at −5,854.
+- **What I will do differently.** (1) The protocol names what the holder would own otherwise, and the frozen number is counted against that. (2) Every day or trade that a guard leaves out is printed with its value, and the headline is also given with it counted. (3) A list of trades holds the open ones, at the last price.
+- **What it changes.** CLAUDE.md, the habit "The yield first": second time that the yardstick made the result, after L098.
+
 ## L141 · 2026-12-23 · Two branches froze against one shared module, and a forecast left unwritten was lost
 - **What happened.** Two of Kiro's wave-12 units ran at the same time. FEESTAKE (R867) appended five functions to
   `lab/yieldtri.py`. HOMETOKEN (R866), on its own branch, froze a PREREG that hashes `lab/yieldtri.py` at the version
