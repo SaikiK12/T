@@ -1,0 +1,61 @@
+{
+ "note": "Static facts read live by HOMETOKEN on 2026-12-23 (contract specs; no market rows). Raw bodies not kept; sha256 identifies the body read.",
+ "lighter_order_book_details": {
+  "url": "https://mainnet.zklighter.elliot.ai/api/v1/orderBookDetails?filter=perp",
+  "fetched_utc": "2026-12-23T14:20:22Z",
+  "bytes": 426712,
+  "sha256": "d5aba6c86c0a1ba5a99da71ba1d5a85db30d355b20d11064507946933e920c7b",
+  "extracted": {
+   "LIT": {
+    "market_id": 120,
+    "taker_fee": "0.0000",
+    "maker_fee": "0.0000",
+    "min_initial_margin_fraction": 2000,
+    "maintenance_margin_fraction": 1200
+   },
+   "HYPE": {
+    "market_id": 24,
+    "maintenance_margin_fraction": 300
+   },
+   "DYDX": {
+    "market_id": 62,
+    "maintenance_margin_fraction": 1200
+   }
+  },
+  "used": "LIT on Lighter: maintenance 0.12 (fractions in 1/10000), fee 0 for Standard accounts; 3.0 bp per leg-side charged as a spread allowance (assumption)"
+ },
+ "dydx_perpetual_market": {
+  "url": "https://indexer.dydx.trade/v4/perpetualMarkets?ticker=DYDX-USD",
+  "fetched_utc": "2026-12-23T14:20:22Z",
+  "bytes": 558,
+  "sha256": "1041d60fa6a00e6a03b5ff83ddced799cb80a4a8858724ef963ebe4ff47b68d7",
+  "extracted": {
+   "status": "FINAL_SETTLEMENT",
+   "initialMarginFraction": "0.2",
+   "maintenanceMarginFraction": "0.1"
+  },
+  "used": "maintenance 0.10 applied to the whole sample; the DYDX-USD market itself is in final settlement today (after the 2026-10-01 cut)"
+ },
+ "hyperliquid_fees_and_meta": {
+  "source": "experiments/x_stakealts_v1/static/static_facts.json (hyperliquid_fees sha256 b11051ef..., hyperliquid_meta sha256 8198558b...)",
+  "used": "HL perp 7.6 bp per leg-side (R510 measured), HL spot maker 4.0 bp; HYPE maxLeverage 10 -> maintenance 0.05"
+ },
+ "dydx_gov_proposals": {
+  "path": "data/wind_down_20261223/raw/gov_proposals.json",
+  "sha256": "b18936829c6672f51be92d0cc1a67e7cf39de62dccaf6377df0e02f8e60daa42",
+  "used": "T3 events: PASSED proposals 225, 231 (DYDX buyback stages 1-2), 304 (80% of fees to buybacks, 3-month trial), 313 (protocol revenue sharing), 331, 352, 376, 383, 385, 390 (Surge rewards renewal and season distributions), voting end dates"
+ },
+ "lit_tge": {
+  "path": "research/discovery/changelog_20261223.csv row C41",
+  "sha256_of_source": "f5d8db740708fdd4cd283e4484fb58193ad05751e2c4e771b29604704faa2743",
+  "used": "LIT TGE 2025-12-30: 25% of supply airdropped for 2025 points seasons; window 0..+14 days"
+ },
+ "assumptions_no_source": {
+  "okx_perp_side_bp": 5.0,
+  "okx_spot_side_bp": 10.0,
+  "binance_perp_side_bp": 5.0,
+  "binance_bnb_maintenance": 0.005,
+  "dydx_perp_side_bp": 7.6,
+  "note": "OKX and Binance base-tier taker fees as commonly published (0.05% perp, 0.10% spot), not fetched; 2x and 3x rows carry the sensitivity"
+ }
+}
