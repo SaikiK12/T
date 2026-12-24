@@ -1,0 +1,46 @@
+1. FIVE WHOLE PLACES, net, bp a day of all the money                           +3.83 (error 1.58, t +2.42) | 143 quarters, alone PAYS -> PAYS
+   without the days on which a right goes off one of the two shares            +4.04 (error 1.58, t +2.56) -> PAYS
+   1990 to 1993                                                                +7.08 (error 3.98, t +1.78) | places out 62%, 53 opened, 21 companies
+   1995 to 2026                                                                +3.43 (error 1.71, t +2.01) | places out 62%, 262 opened, 110 companies
+   with the years as independent pieces                                        +3.83 (error 1.59, t +2.40)
+   a whole place out                                                           +6.22 (error 2.53, t +2.45)
+   before costs                                                                +5.64 (error 1.61, t +3.49)
+   without the moves of a gap above 1500 bp in one day                         +2.20 (error 1.54, t +1.43) | 327 days with one, +72202 bp of a place in all
+   by year, bp a day of all the money: {'1990': -1.1, '1991': -1.8, '1992': 14.0, '1993': 17.0, '1995': -0.5, '1996': 9.8, '1997': -1.5, '1998': 3.5, '1999': 51.3, '2000': 1.7, '2001': -0.6, '2002': 1.3, '2003': 1.2, '2004': 2.7, '2005': 2.3, '2006': 1.1, '2007': 2.7, '2008': 4.7, '2009': -2.9, '2010': 0.0, '2011': -4.7, '2012': 3.5, '2013': 1.6, '2014': -0.7, '2015': 2.3, '2016': -1.2, '2017': 11.7, '2018': 6.3, '2019': 0.3, '2020': 2.8, '2021': 11.5, '2022': 5.1, '2023': -1.2, '2024': 1.3, '2025': -5.9, '2026': -0.4}
+   without its best year, 1999                                                 +2.47 (error 0.86, t +2.87)
+   without its best company, EMBR (+59225 of +169417 bp of a place)            +2.35 (error 0.86, t +2.74)
+   the average rare share that may be chosen, before costs, a place held in it +0.31 (error 0.79, t +0.40)
+   the rule less that average on the same days, before costs, a place out      +8.97 (error 2.51, t +3.57)
+   the same, moves above 1500 bp left out of the rule and of the average       +6.23 (error 2.51, t +2.48)
+   trades: {'n': 315, 'mean': 537.83, 'median': 377.47, 'winners': 0.62, 'days': 49.0, 'skew': 12.56, 'best_ten': 0.62} | ends, with the sum of what they made: {'back': (249, 141193), 'looked at': (48, -22818), 'still held': (7, -4599), 'no quotes': (7, -140), 'one share alone': (4, 55781)}
+      EMBR3/EMBR5 first class, 1999-05-31 to 1999-08-31, -2525 bp from its habit, -4297 against the ordinary one: net +59225 (one share alone)
+      REA 3/REA 4 second class, 1992-11-11 to 1993-02-04, -10830 bp from its habit, -17064 against the ordinary one: net +8130 (back)
+      IENG3/IENG5 first class, 2011-05-02 to 2011-07-11, -2720 bp from its habit, -426 against the ordinary one: net +6178 (looked at)
+      GETI3/GETI4 second class, 2003-11-10 to 2004-01-12, -3308 bp from its habit, -5286 against the ordinary one: net +5687 (back)
+      MSAN3/MSAN4 first class, 1996-03-12 to 1996-05-16, -3288 bp from its habit, -2803 against the ordinary one: net +5105 (back)
+      RCSL3/RCSL4 first class, 2019-09-04 to 2020-01-16, -3927 bp from its habit, -134 against the ordinary one: net +4735 (looked at)
+      SNSY3/SNSY5 second class, 2024-07-08 to 2026-09-30, -1198 bp from its habit, -7382 against the ordinary one: net -8605 (still held)
+      BPAC3/BPAC5 second class, 2025-03-05 to 2026-03-13, -1097 bp from its habit, -7775 against the ordinary one: net -6429 (looked at)
+      BPAC3/BPAC5 second class, 2020-06-26 to 2020-07-28, -900 bp from its habit, -5678 against the ordinary one: net -5971 (looked at)
+      TIBR5/TIBR6 second class, 2008-11-28 to 2008-12-23, -3075 bp from its habit, -5108 against the ordinary one: net -4924 (back)
+      JBDU3/JBDU4 first class, 2011-05-24 to 2011-05-26, -1529 bp from its habit, -2231 against the ordinary one: net -4806 (back)
+      JBDU3/JBDU4 first class, 2011-03-14 to 2011-03-21, -1765 bp from its habit, -2231 against the ordinary one: net -4279 (back)
+2. Beside it, all the money, same shares
+   the rule as someone would have run it, days already looked at included      +6.06 (error 1.78, t +3.41) | not a test
+   every rare share 800 bp under its habit, under the ordinary one or not      +2.92 (error 1.65, t +1.77) | +5.72 (error 2.46, t +2.32), +2.58 (error 1.83, t +1.40)
+   only those that stand above the ordinary one                                -0.07 (error 0.74, t -0.09) | +1.78 (error 2.39, t +0.74), -0.30 (error 0.78, t -0.38)
+   a place leaves for a gap wider by 2.5 times the cost of the move            +3.80 (error 1.61, t +2.36) | +7.52 (error 6.02, t +1.25), +3.34 (error 1.66, t +2.01)
+   places cut by the swing                                                     +0.69 (error 0.28, t +2.48) | +1.10 (error 0.72, t +1.52), +0.64 (error 0.30, t +2.13)
+   three places                                                                +4.38 (error 2.47, t +1.77) | +4.29 (error 4.27, t +1.01), +4.39 (error 2.73, t +1.61)
+   ten places                                                                  +2.01 (error 0.88, t +2.30) | +2.80 (error 3.68, t +0.76), +1.91 (error 0.88, t +2.18)
+   in at 600 bp                                                                +3.78 (error 1.57, t +2.40) | +7.00 (error 4.02, t +1.74), +3.38 (error 1.70, t +1.99)
+   in at 1,200 bp                                                              +4.03 (error 1.71, t +2.35) | +5.04 (error 6.39, t +0.79), +3.91 (error 1.77, t +2.21)
+   two days late                                                               +3.77 (error 1.58, t +2.39) | +6.94 (error 3.61, t +1.92), +3.37 (error 1.72, t +1.96)
+   five days late                                                              +1.58 (error 1.05, t +1.50) | +3.72 (error 6.53, t +0.57), +1.32 (error 0.88, t +1.50)
+   costs of the quotes x2                                                      +3.12 (error 1.57, t +1.99) | +3.67 (error 5.52, t +0.67), +3.05 (error 1.63, t +1.87)
+   costs of the quotes x3                                                      +3.19 (error 1.66, t +1.92) | +7.45 (error 6.97, t +1.07), +2.66 (error 1.66, t +1.60)
+   shares without quotes for sixty days sold 5,000 bp under their last worth   +3.12 (error 1.62, t +1.93) | +5.24 (error 4.36, t +1.20), +2.85 (error 1.74, t +1.64)
+   the same, 10,000 bp under                                                   +2.33 (error 1.70, t +1.37) | +3.20 (error 5.12, t +0.62), +2.22 (error 1.81, t +1.23)
+   the ordinary share at its last trade, not at the middle of its quotes       +4.12 (error 1.59, t +2.60) | +8.25 (error 3.82, t +2.16), +3.61 (error 1.72, t +2.10)
+   four orders: the ordinary share sold for each purchase, bought back after   +0.09 (error 1.54, t +0.06) | -1.81 (error 3.42, t -0.53), +0.33 (error 1.69, t +0.20)
+   deepest fall against the ordinary shares: -5889 bp of all the money
