@@ -1,0 +1,11 @@
+R300's file: 1439 days, mean +70.6; here 1443; days in common 1439, same gain within 1 bp on 95.0%, correlation 0.9973, means +70.6 and +72.2
+1-50      1443 days: before costs +72.6 bp a day (t +4.18), cost +10.0, net +62.5 (t +3.60), at twice the cost +52.5 | deviation 648, middle day +31.4, days above zero 54%, skew +0.0, without the 10 best days +41.1, best +47%, worst -56%
+          long leg +48.8, short leg +23.8, all names -0.2 | before costs, by year 2021 +66.2 2022 +94.0 2023 +48.3 2024 +52.5 2025 +60.0 2026 +128.6 | net +55.9 +83.9 +37.8 +43.6 +50.7 +117.4
+small     365 days: before costs +25.2 bp a day (t +1.17), cost +10.0, net +15.1 (t +0.70), at twice the cost +5.1 | deviation 387, middle day +19.1, days above zero 54%, skew -0.8, without the 10 best days -11.0, best +13%, worst -23%
+          long leg +22.1, short leg +3.0, all names -0.8 | before costs, by year 2021 -10.2 2022 +52.7 2023 +8.7 2024 +45.9 2025 -19.7 2026 -30.2 | net -19.5 +42.4 -2.0 +36.9 -29.2 -40.9
+middle    346 days: before costs +74.5 bp a day (t +2.09), cost +10.0, net +64.4 (t +1.81), at twice the cost +54.4 | deviation 605, middle day +13.9, days above zero 52%, skew +0.8, without the 10 best days +5.4, best +31%, worst -32%
+          long leg +23.2, short leg +51.3, all names -12.9 | before costs, by year 2022 +141.5 2023 +27.5 2024 +42.9 2025 -25.6 2026 +205.3 | net +131.3 +16.8 +34.0 -34.7 +193.9
+large     482 days: before costs +110.1 bp a day (t +3.07), cost +9.9, net +100.2 (t +2.80), at twice the cost +90.3 | deviation 796, middle day +66.3, days above zero 57%, skew +0.3, without the 10 best days +44.3, best +47%, worst -39%
+          long leg +76.4, short leg +33.7, all names +7.4 | before costs, by year 2022 +153.0 2023 +83.9 2024 +69.8 2025 +113.1 2026 +151.7 | net +143.2 +73.5 +61.0 +103.8 +140.3
+1 h late  1443 days: before costs +73.9 bp a day (t +4.86), cost +10.0, net +63.9 (t +4.20), at twice the cost +53.9 | deviation 579, middle day +15.9, days above zero 52%, skew +0.7, without the 10 best days +43.4, best +37%, worst -37%
+          long leg +48.9, short leg +25.0, all names +4.2 | before costs, by year 2021 +81.9 2022 +85.3 2023 +46.2 2024 +52.7 2025 +38.9 2026 +160.8 | net +71.6 +75.1 +35.6 +43.8 +29.6 +149.6

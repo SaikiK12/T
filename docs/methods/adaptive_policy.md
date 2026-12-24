@@ -109,6 +109,10 @@ For each pair of venues, how much of the moving part of its daily level could be
 2. **Teach the model the fee** (trade only when the forecast exceeds it: Gârleanu and Pedersen's partial trading), then judge on coins and venues that DYN1 never read.
 3. `lab/policy.py`'s choice among the lab's own books.
 
+**2026-12-24, rung 2 climbed once (R589, [findings](../../experiments/zero_fee_book_v1/FINDINGS.md)):** 21 minute signals on five coins, a limit set by the cost, a venue without commission. +4.46 bp a day
+(error 2.28) from 2024 to September 2026, nothing since July 2025. Relearned less fixed: +2.50 (t 1.05), mostly because it trades a quarter as much; in 2026 the fixed one did better. The fee was a wall, not the only one: the gain at
+that speed is not seen any more on the largest coins.
+
 ## Weakest links
 The panel had been read by many earlier tests, one signal at a time. The hourly result depends on the fill, and the order book inside the hour is not held, so the bounce between bid and ask is not measured. At the last-trade fill, ten coins make 53% of the
 static hourly gain and 24% of the dynamic one, and without its best 1% of days the static rule makes 7.5 instead of 12.0 (critic). No market impact is charged. Five basis points is Binance's public taker fee, not what the owner's venue charges.

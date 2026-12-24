@@ -58,6 +58,8 @@ chain below.
   et tout… ou bien même des [é]carts de prix ?… Je comprends pas." Then: "j'ai créé du coup un outil [SaikiK12/G]… que tu connectes à ton
   cloud. Si tu as des améliorations à faire dessus, fais-les… en tant que plugin… que tu puisses l'utiliser à peu près quand tu veux."
   (2026-12-23 12:25; rule 22)
+- "Prendre un pied en arrière… plutôt visé à savoir ce qu'on a pas fait, ce qui pourrait être le plus judicieux à faire en ce moment… Qu'est-ce que les personnes qui
+  réussissent font justement ?… des frais qui sont hyper bas. Et au final, qu'est-ce qui marcherait ?" (2026-12-24 15:11; step 2 of the chain)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -354,7 +356,8 @@ not to add process.
    one included: P from the family's base rate (`scripts/base_rates.py`), never my own feel; the value in €/yr if
    true, as an assumed range; the cost in hours. I take the best P × value ÷ cost or write why not, and the table is
    kept so my choices can be scored against a naive pick later. A due read (a frozen date) is an obligation, not a
-   choice. Then (one sentence, written down):
+   choice. The table opens with what those who succeed do, what separates us from them (cost, speed, access, number of bets) and the cheapest thing that removes it; when a cost falls, with every
+   idea that costs had killed, its gain before costs in the last year beside the new cost (L148: I tested a fading idea while R300, which never faded, was in the same table). Then (one sentence, written down):
    - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea.
    - Pick the work that moves it.
    - Pick a lens from the list below that I did not use last session.

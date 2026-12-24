@@ -1,0 +1,36 @@
+After the read, looking back; nothing here was in the rule.
+relearned
+  2024 Jan-Jun: gain per unit traded +1.15 bp, cost 0.36, traded  13.27 x capital a day, net +10.48 bp a day
+  2024 Jul-Dec: gain per unit traded +1.45 bp, cost 0.36, traded   7.08 x capital a day, net +7.76 bp a day
+  2025 Jan-Jun: gain per unit traded +2.04 bp, cost 0.34, traded   4.69 x capital a day, net +7.98 bp a day
+  2025 Jul-Dec: gain per unit traded +0.42 bp, cost 0.33, traded   2.22 x capital a day, net +0.21 bp a day
+  2026 Jan-Jun: gain per unit traded -2.15 bp, cost 0.32, traded   0.23 x capital a day, net -0.56 bp a day
+  2026 Jul-Dec: gain per unit traded -5.36 bp, cost 0.33, traded   0.45 x capital a day, net -2.55 bp a day
+  from July 2025: gain per unit -0.27, cost 0.33, traded 1.07 a day, net -0.65
+  largest days: 2024-04-13 -7.55%, 2024-08-05 -6.20%, 2025-03-02 -6.16%, 2024-01-09 +5.60%, 2025-01-20 +5.54%, 2024-02-28 -4.96% | days with a trade 70%
+fixed
+  2024 Jan-Jun: gain per unit traded +0.86 bp, cost 0.33, traded  20.18 x capital a day, net +10.65 bp a day
+  2024 Jul-Dec: gain per unit traded +0.29 bp, cost 0.35, traded  22.83 x capital a day, net -1.35 bp a day
+  2025 Jan-Jun: gain per unit traded +0.46 bp, cost 0.34, traded  25.01 x capital a day, net +3.03 bp a day
+  2025 Jul-Dec: gain per unit traded +0.04 bp, cost 0.34, traded  16.99 x capital a day, net -4.95 bp a day
+  2026 Jan-Jun: gain per unit traded +0.26 bp, cost 0.33, traded  17.89 x capital a day, net -1.32 bp a day
+  2026 Jul-Dec: gain per unit traded +1.21 bp, cost 0.33, traded  10.98 x capital a day, net +9.63 bp a day
+  from July 2025: gain per unit +0.30, cost 0.33, traded 16.14 a day, net -0.58
+  largest days: 2025-10-10 -10.00%, 2024-08-05 -9.86%, 2024-04-13 -9.50%, 2026-02-06 -7.31%, 2024-01-09 +5.38%, 2024-03-19 +5.26% | days with a trade 100%
+one signal
+  2024 Jan-Jun: gain per unit traded +1.90 bp, cost 0.50, traded   4.96 x capital a day, net +6.97 bp a day
+  2024 Jul-Dec: gain per unit traded +0.22 bp, cost 0.50, traded   4.91 x capital a day, net -1.35 bp a day
+  2025 Jan-Jun: gain per unit traded -0.62 bp, cost 0.50, traded   4.98 x capital a day, net -5.60 bp a day
+  2025 Jul-Dec: gain per unit traded -0.32 bp, cost 0.51, traded   4.67 x capital a day, net -3.85 bp a day
+  2026 Jan-Jun: gain per unit traded -0.02 bp, cost 0.50, traded   4.57 x capital a day, net -2.40 bp a day
+  2026 Jul-Dec: gain per unit traded +1.36 bp, cost 0.51, traded   4.82 x capital a day, net +4.11 bp a day
+  from July 2025: gain per unit +0.15, cost 0.51, traded 4.66 a day, net -1.68
+  largest days: 2025-10-10 -8.78%, 2025-03-02 -4.53%, 2024-03-05 +4.32%, 2026-02-23 -2.80%, 2026-03-21 -2.71%, 2024-05-23 +2.20% | days with a trade 97%
+trades of the relearned book: 12644, middle length 8 min, net a trade +1.77 bp of the coin's stake (deviation 76), winners 60%, longs 53%; longs +4.40, shorts -1.22; from July 2025 1227 trades, -1.21
+  BTCUSDT: 2508 trades, +0.01 bp, from July 2025 251 trades -5.01
+  ETHUSDT: 3673 trades, +0.31 bp, from July 2025 436 trades -0.90
+  SOLUSDT: 5324 trades, +2.98 bp, from July 2025 493 trades -1.75
+  XRPUSDT: 770 trades, +0.52 bp, from July 2025 29 trades -37.59
+  BNBUSDT: 369 trades, +13.46 bp, from July 2025 18 trades +117.69
+filled at three minutes: net +3.14 (t +1.36)
+filled at six minutes: net -1.32 (t -0.74)

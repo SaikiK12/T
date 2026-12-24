@@ -1,0 +1,8 @@
+correlation 0.3, nothing               PAYS 0%, REAL 0%, UNDECIDED 22%, ABSENT 78%
+correlation 0.3, half of the seen gain PAYS 0%, REAL 36%, UNDECIDED 59%, ABSENT 4%
+correlation 0.3, two thirds            PAYS 3%, REAL 66%, UNDECIDED 31%, ABSENT 1%
+correlation 0.3, the seen gain         PAYS 49%, REAL 50%, UNDECIDED 1%, ABSENT 0%
+correlation 0.7, nothing               PAYS 0%, REAL 0%, UNDECIDED 32%, ABSENT 68%
+correlation 0.7, half of the seen gain PAYS 0%, REAL 25%, UNDECIDED 70%, ABSENT 4%
+correlation 0.7, two thirds            PAYS 3%, REAL 52%, UNDECIDED 45%, ABSENT 1%
+correlation 0.7, the seen gain         PAYS 35%, REAL 60%, UNDECIDED 5%, ABSENT 0%

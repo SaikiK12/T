@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L148 · 2026-12-24 · A lower fee does not bring back a gain that has gone: look first at what each killed idea still earns
+- **What happened.** R589 ([findings](../experiments/zero_fee_book_v1/FINDINGS.md)): the owner asked for a step back, towards what the successful do: programs that adapt, with tiny fees. I promised the test that could kill it fastest: 21 minute signals on five coins, relearned daily, at the cost of a venue without commission. +4.46 bp a day (error 2.28) from 2024 to September 2026, nothing since July 2025: UNDECIDED.
+- **What surprised me.** (1) The answer was half written in a file the lab held: R349's page says "+0.6 bp a trade since 2025-07". I read it after the design, not before. (2) The table of ideas killed by costs has one that never faded: R300, +49 to +126 bp a day before costs in each of six years, and +120 on 2020 read blind. It costs 34 at ordinary fees and about 10 on such a venue. I went first to the program I had just written, not to the best line of the table.
+- **The critic took down the sentence I liked.** "Learning saves the costs of a dead rule": the rule that learned nothing still earned +4.8 a day before costs over the same months, and did better in 2026.
+- **And I had told the owner a thing nobody had checked:** that the lab had never merged signals in one program. It had, twice (R186, R187). Corrected in the next message.
+- **What held.** From the page to the read in under an hour: a second program written from the page alone found +26.2 for +26.6 and four sentences that could be read two ways, 36 planted faults of 37 seen, one read.
+- **What I will do differently.** When a cost falls (a new venue, a lower fee), the first thing is one table: every idea that costs had killed, its gain before costs in the last year, its number of sides a day, the new cost. The test goes to the first line.
+- **What it changes.** CLAUDE.md, step 2 of the chain (the choice table), and the owner's words of 15:11.
+
 ## L147 · 2026-12-24 · A date closes a gap; it does not say which side moves
 - **What happened.** R587 ([findings](../experiments/new_shares_v1/FINDINGS.md)): new shares quoted apart in Warsaw until they are registered, 5 to 7% under the share they become, on a line whose last day the exchange names. Bought with cash on that last day: −27 bp a call (error 45). The ordinary share came down by 72% of the gap. UNDECIDED both ways, no stake.
 - **What surprised me.** (1) The first line of my own pre-mortem said it ("the ordinary share fell to the new one: the likeliest") and I still wrote 0.22 for a pass. The list of reasons had not moved the number. (2) On the last day, once the end is public, a quarter of the lines are still 3% apart: a gain without risk for any holder who swaps, and nobody takes it all.

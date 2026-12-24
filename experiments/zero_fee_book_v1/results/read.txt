@@ -1,0 +1,19 @@
+relearned   per unit traded: gain +1.24 bp, cost 0.35 | traded 5.04 x capital a day, coins held 2% of the time
+            net +4.46 bp a day (error 2.28, t +1.96; above cash t +1.43), before costs +6.25, at twice the cost +2.68, three times +0.90
+            by year 2024 +9.11 2025 +4.06 2026 -1.23 | days above zero 43%, skew -1.8, worst month -7.9%, best month +14.2%, without the 10 best days +1.24
+            by coin BTC +0.01 ETH +0.23 SOL +3.16 XRP +0.08 BNB +0.99
+fixed       per unit traded: gain +0.44 bp, cost 0.34 | traded 19.70 x capital a day, coins held 6% of the time
+            net +1.97 bp a day (error 3.20, t +0.61; above cash t +0.24), before costs +8.62, at twice the cost -4.69, three times -11.34
+            by year 2024 +4.62 2025 -0.99 2026 +2.37 | days above zero 58%, skew -2.6, worst month -10.3%, best month +12.5%, without the 10 best days -1.80
+            by coin BTC +0.87 ETH -2.18 SOL +2.13 XRP +0.74 BNB +0.41
+one signal  per unit traded: gain +0.34 bp, cost 0.50 | traded 4.82 x capital a day, coins held 1% of the time
+            net -0.76 bp a day (error 1.65, t -0.46; above cash t -1.19), before costs +1.66, at twice the cost -3.18, three times -5.59
+            by year 2024 +2.79 2025 -4.72 2026 -0.21 | days above zero 51%, skew -4.9, worst month -8.3%, best month +8.2%, without the 10 best days -2.73
+            by coin BTC +0.28 ETH +0.08 SOL +0.46 XRP -0.70 BNB -0.88
+ANSWER: UNDECIDED
+relearned: before July 2025 +8.74 (t +2.17), from July 2025 -0.65 (t -0.56)
+fixed: before July 2025 +4.09 (t +0.84), from July 2025 -0.58 (t -0.15)
+one signal: before July 2025 +0.01 (t +0.00), from July 2025 -1.68 (t -0.67)
+relearned less fixed: +2.50 bp a day (t +1.05)
+relearned less one signal: +5.22 bp a day (t +2.23)
+slopes on the last day: past 1 -0.0104, past 5 -0.0102, past 15 +0.0021, past 60 -0.0004, past 240 +0.0032, flow 1 -0.0038, flow 5 +0.0045, flow 15 -0.0036, flow 60 -0.0077, past 1 beyond 2 +0.0239, past 5 beyond 2 +0.0068, past 15 beyond 2 -0.0354, flow 5 beyond 2 -0.0146, flow 15 beyond 2 +0.0258, bitcoin 1 +0.0012, bitcoin 5 +0.0023, bitcoin 15 -0.0020, all five 1 +0.0098, all five 5 -0.0006, all five 15 -0.0021, past 5 x volume -0.0054
