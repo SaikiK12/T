@@ -573,3 +573,7 @@
 
 > Be faster
 
+## 2026-12-24 15:11 UTC
+
+> Moi je me demande aussi si on devrait pas du coup prendre un pied en arrière du coup et« plutôt visé à savoir« ce qu'on a pas fait ce qui pourrait être le plus judicieux à faire en ce moment. Moment si tu estimes que tata c'est la plus judicieuse alors continue mais je sais pas je me pose beaucoup de questions en fait sur les tenants et les aboutissants de notre travail parce qu'on a passé du temps du coup sur les stratégies« statiques et des écarts de prix et tout et cetera certes. Mais on savait que ça n'allait pas durer dans le temps alors que un truc qui est dynamique. Bah on sait mais qu'est-ce qu'il y a de plus haut en fait justement et genre? Qu'est-ce que les personnes qui réussissent« font justement? Justement parce que eux ils sont à base de stratégie algorithmique et tout et cetera avec des frais qui sont hyper bas. Et au final, qu'est-ce qui marcherait
+

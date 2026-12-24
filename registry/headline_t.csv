@@ -297,3 +297,4 @@ R583,PASS,2.92,primary,fresh,+1.87; error 0.64; t 2.9: PAYS; no better than the 
 R585,OTHER,1.15,primary,fresh,+2.70 bp a day of a whole place out; error 2.36; t 1.15: UNDECIDED (0.68 once the dead shares are paid),,,,,
 R586,PASS,2.94,primary,fresh,"+2.49 bp a day of all the money; error 0.85; t 2.94 once a false gain is taken out (as frozen +3.83, 1.58, t 2.42): PAYS",6.09,2.94,yes,5.98,2.49
 R587,OTHER,1.59,primary,fresh,+261 bp a call; error 164; t 1.6: UNDECIDED (the last day: -27; error 45; t -0.6: UNDECIDED),,,,,
+R588,OTHER,1.71,primary,fresh,"+83.7% a euro placed in 53 open sales; error 49.1; t 1.71: UNDECIDED (refund right +32.4, 14.8, t 2.18: PAYS, two sales make 62%; CoinTerminal since April 2025 -1.0: below cash)",,,,,

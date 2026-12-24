@@ -717,3 +717,8 @@ F691,forecast,R588-BELOW,2026-12-24T11:42Z,R588: CoinTerminal's money figure com
 F692,forecast,R588-ABOVE,2026-12-24T11:42Z,R588: CoinTerminal's money figure comes out CEILING ABOVE,0.03,experiments/token_sales_v1/PREREG.md:71,,
 F693,forecast,R588-PLAIN,2026-12-24T11:42Z,"R588: the open sales without a refund, sold four hours after the first price, come out PAYS (t 2 or more above cash)",0.45,experiments/token_sales_v1/PREREG.md:71,,
 F694,forecast,R588-LOSES,2026-12-24T11:42Z,R588: the open sales without a refund come out LOSES,0.05,experiments/token_sales_v1/PREREG.md:71,,
+F695,resolve,R588-FLOOR,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,1,"Resolve of F690; refund right PAYS, t 2.18"
+F696,resolve,R588-BELOW,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,1,Resolve of F691; CoinTerminal CEILING BELOW
+F697,resolve,R588-ABOVE,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,Resolve of F692; not above
+F698,resolve,R588-PLAIN,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F693; UNDECIDED, t 1.71"
+F699,resolve,R588-LOSES,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F694; UNDECIDED, mean above cash"
