@@ -1,0 +1,9 @@
+BVIV: 126 weeks, beta -0.10 (quarters -0.15 to -0.05); correlation of the week's gain with the cover's -0.47; the cover alone +8 bp a week (error 5)
+  bare         before costs +326 (t +4.27), after +106 (t +1.39), 2026 +1; deviation 876, worst week -3792, largest fall of the sum 7219
+  covered      before costs +334 (t +4.49), after +114 (t +1.53), 2026 +10; deviation 851, worst week -3755, largest fall of the sum 6282
+EVIV: 126 weeks, beta -0.07 (quarters -0.10 to -0.03); correlation of the week's gain with the cover's -0.25; the cover alone +3 bp a week (error 6)
+  bare         before costs +327 (t +5.39), after +107 (t +1.76), 2026 +89; deviation 638, worst week -1854, largest fall of the sum 5024
+  covered      before costs +330 (t +5.57), after +110 (t +1.86), 2026 +98; deviation 625, worst week -2064, largest fall of the sum 4590
+both, half each
+  bare         before costs +327 (t +5.38), after +107 (t +1.76), 2026 +45; deviation 677, worst week -2082, largest fall of the sum 4841
+  covered      before costs +332 (t +5.65), after +112 (t +1.91), 2026 +54; deviation 655, worst week -1942, largest fall of the sum 3990
