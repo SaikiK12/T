@@ -27,7 +27,7 @@
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 31 | 1 | 3 | 14 | 4 | 9 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 38 | 3 | 4 | 24 | 0 | 7 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 39 | 3 | 4 | 25 | 0 | 7 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 19 | 0 | 3 | 8 | 3 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **416** | **16** | **51** | **154** | **80** | **115** |
+| **Total** | **417** | **16** | **51** | **155** | **80** | **115** |
 
 <a id="carry"></a>
 
@@ -327,6 +327,7 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R583 | [`twin_memory_v1`](../../experiments/twin_memory_v1) | Brazil's companies with two shares, 2020 to 2026-09: the rule of R582 with a habit that never forgets (the me… | enregistré |
 | R931 | [`x_revhl_v1`](../../experiments/x_revhl_v1) | Do Hyperliquid top traders keep winning, and can a retail trader copy them (REVERSE-2, cross-check of R930 on… | nul |
 | R585 | [`twin_korea_v1`](../../experiments/twin_korea_v1) | Korea, preference share against ordinary share of the same company, 85 pairs, July 2020 to September 2026: do… | enregistré |
+| R932 | [`x_revclimb_v1`](../../experiments/x_revclimb_v1) | How GMX v2 traders climbed, what came before their entries, how long a climb lasts (REVERSE-3): T1 decisive w… | nul |
 
 <a id="charts"></a>
 

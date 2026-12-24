@@ -134,6 +134,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
 - [`rev3data`](rev3data.py): REVERSE-3 (REV3-DATA, 2026-12-24): fixed windows, weekly grid, point-in-time climbers and matched non-climbers.
 - [`revclimb`](revclimb.py): REVERSE-3 R932 (experiments/x_revclimb_v1): frozen T1 functions, weekly skill re-selection and its half-life.
+- [`revclimb_labels`](revclimb_labels.py): REVERSE-3 R932 (experiments/x_revclimb_v1): T1 labels and the T2-T4 functions, pure.
 - [`revdyn`](revdyn.py): REVERSE-3 R933 (experiments/x_revdyn_v1): frozen meta-policies, switching costs, selection rule, forward guards.
 - [`revgmx`](revgmx.py): GMX v2 units and event decoding for the REVERSE track (REV-DATA, 2026-12-23; data/rev_gmx_20261223).
 - [`revhl`](revhl.py): Hyperliquid leaderboard captures for the REVERSE-2 track (REV2-DATA, 2026-12-23; data/rev_hl_20261223).
