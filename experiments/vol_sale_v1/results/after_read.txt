@@ -1,0 +1,34 @@
+made-up weeks that move exactly as the volatility sold: +2.4 bp (error 1.0); must be 0
+the same on 40,000 weeks: -0.03 bp (error 0.28)
+SOL: before costs, written a second time                                     94 weeks   +36.3 (t +1.65)
+  hedged on prices one hour old                                              94 weeks   +29.5 (t +1.36)
+  hedged every 4 hours                                                       94 weeks   +26.3 (t +1.05)
+  hedged every 24 hours                                                      94 weeks   +29.2 (t +0.96)
+  sold 2 points of volatility lower                                          94 weeks   +15.3 (t +0.70)
+  at the middle price real sellers got, 08:00 to 12:00, sold at 12:00, fees off   94 weeks   +14.8 (t +0.65)
+  real sellers' volatility minus the one used: middle -1.42 points, mean -1.06; sold near the money in those 4 hours: middle 215,037 dollars of coin, 10% 26,022
+  volatility sold 72.5, realised 73.0, middle of each 70.3 and 68.4; weeks realised above sold 45%; smallest trade 10 coins
+  after costs, by quarter: 2024 Q4 +152, 2025 Q1 -32, 2025 Q2 -41, 2025 Q3 +61, 2025 Q4 +5, 2026 Q1 +79, 2026 Q2 -61, 2026 Q3 +51
+XRP: before costs, written a second time                                     93 weeks  +126.4 (t +5.06)
+  hedged on prices one hour old                                              93 weeks  +133.3 (t +4.38)
+  hedged every 4 hours                                                       93 weeks  +144.1 (t +4.28)
+  hedged every 24 hours                                                      93 weeks  +144.5 (t +3.46)
+  sold 2 points of volatility lower                                          93 weeks  +105.3 (t +4.29)
+  at the middle price real sellers got, 08:00 to 12:00, sold at 12:00, fees off   80 weeks  +106.3 (t +4.15)
+  real sellers' volatility minus the one used: middle -0.50 points, mean +0.32; sold near the money in those 4 hours: middle 38,670 dollars of coin, 10% 2,495
+  volatility sold 75.2, realised 71.4, middle of each 71.2 and 65.5; weeks realised above sold 29%; smallest trade 1000 coins
+  after costs, by quarter: 2024 Q4 +233, 2025 Q1 +189, 2025 Q2 +142, 2025 Q3 +78, 2025 Q4 +94, 2026 Q1 +141, 2026 Q2 +40, 2026 Q3 -24
+
+One account only: the hedge on Deribit's own perpetual, at 5 bp a side (its list says 3.5), option costs 19.5 bp; the hour of the hedge is that of the sale
+  SOL, hedged every 1 h, 8.1 coins traded a week                             94 weeks   -23.5 (t -1.05)
+  XRP, hedged every 1 h, 7.7 coins traded a week                             93 weeks   +68.2 (t +2.75)
+  half each, hedged every 1 h                                                94 weeks   +22.2 (t +1.14)
+    of which from April 2026 (worst week of all: -616)                       25 weeks   -34.9 (t -0.95)
+  SOL, hedged every 8 h, 3.6 coins traded a week                             94 weeks   -10.5 (t -0.38)
+  XRP, hedged every 8 h, 3.4 coins traded a week                             93 weeks  +109.0 (t +3.16)
+  half each, hedged every 8 h                                                94 weeks   +48.9 (t +1.85)
+    of which from April 2026 (worst week of all: -915)                       25 weeks    +5.3 (t +0.14)
+  SOL, hedged every 24 h, 2.2 coins traded a week                            94 weeks    -1.4 (t -0.05)
+  XRP, hedged every 24 h, 2.1 coins traded a week                            93 weeks  +114.6 (t +2.73)
+  half each, hedged every 24 h                                               94 weeks   +56.9 (t +1.83)
+    of which from April 2026 (worst week of all: -1031)                      25 weeks    -2.7 (t -0.05)

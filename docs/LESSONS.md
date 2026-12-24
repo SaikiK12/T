@@ -11,6 +11,17 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L149 · 2026-12-24 · The fee that killed an idea was a choice of mine: how often it trades
+- **What happened.** R300's rule, the best of the ideas killed by costs, held on neither of two fresh samples (R590, [R591](../experiments/leaders_early_v1/FINDINGS.md): −11.7 bp a day on 2017 to 2019). The next on the list was not on the list: R409's sale of volatility, +44 bp a week before costs, dead because
+  69% of its cost was a hedge remade every hour. Priced at a venue without fees and read on coins never read, it pays: +57.4 bp a week (t 2.97, [R592](../experiments/vol_sale_v1/FINDINGS.md)). My forecast for that word was 0.07.
+- **What surprised me.** (1) After the read, the hedge made once a day on the option's own venue, at ordinary fees, keeps the gain on XRP. The cost was the number of trades, chosen in November without a comparison, not the fee. R410 had shown it with its bands; I filed it as "helps, too small".
+  (2) "Dynamic" took money away: the option's price knows more about next week than the formula. I had announced that version to the owner before the ten-minute pilot that spoke against it.
+  (3) The server had thrown away what we had read in October: history older than two years is gone.
+- **The critics, again.** Before the freeze: the program chose the strike by each trade's own price, not the last one (10 weeks of 94 on SOL). After the read: "it fades" was not told from noise, and I had chosen the cut after seeing the figures; the real sellers' figure left out 13 good weeks.
+- **What I will do differently.** (1) For each idea that costs had killed, the first question is how many trades it needs, on a curve from every hour to once a week, before any cheaper venue. (2) A version is named to the owner after its pilot, not before. (3) A public server's history that matters is fetched when it is
+  first used, with its limit written in the manifest.
+- **What it changes.** CLAUDE.md, step 2 of the chain, the sentence on costs that fall (second time after L148).
+
 ## L148 · 2026-12-24 · A lower fee does not bring back a gain that has gone: look first at what each killed idea still earns
 - **What happened.** R589 ([findings](../experiments/zero_fee_book_v1/FINDINGS.md)): the owner asked for a step back, towards what the successful do: programs that adapt, with tiny fees. I promised the test that could kill it fastest: 21 minute signals on five coins, relearned daily, at the cost of a venue without commission. +4.46 bp a day (error 2.28) from 2024 to September 2026, nothing since July 2025: UNDECIDED.
 - **What surprised me.** (1) The answer was half written in a file the lab held: R349's page says "+0.6 bp a trade since 2025-07". I read it after the design, not before. (2) The table of ideas killed by costs has one that never faded: R300, +49 to +126 bp a day before costs in each of six years, and +120 on 2020 read blind. It costs 34 at ordinary fees and about 10 on such a venue. I went first to the program I had just written, not to the best line of the table.
