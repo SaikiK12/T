@@ -13,3 +13,12 @@ weeks without a value: {'carry': 0, 'weekend': 0, 'trend': 0, 'sale': 2}
   without the weekend: 5.38 bp a day, t less cash +3.10
   without the trend: 7.92 bp a day, t less cash +5.85
   without the sale: 6.78 bp a day, t less cash +3.52
+harder readings of the same weeks (asked by a critic), same shares
+  as above                                                       1.82 euros a day, t less cash +5.01; worst year 1.35 (2021), worst month -60, months above zero 77%
+  the week-end only since its contracts exist                    1.34 euros a day, t less cash +3.87; worst year 0.74 (2023), worst month -110, months above zero 70%
+  the sale's hedge at 5 bp a side                                1.09 euros a day, t less cash +2.67; worst year 0.58 (2025), worst month -87, months above zero 67%
+  the carry at twice its cost                                    1.72 euros a day, t less cash +4.70; worst year 1.24 (2021), worst month -63, months above zero 76%
+  the three together                                             0.52 euros a day, t less cash +0.96; worst year -0.05 (2023), worst month -136, months above zero 59%
+  without the sale and with the week-end since its contracts     0.88 euros a day, t less cash +2.67; worst year 0.05 (2022), worst month -53, months above zero 59%
+  since April 2024, when the contracts exist                     1.59 euros a day, t less cash +3.24; worst year 1.36 (2025), worst month -60, months above zero 77%
+  since April 2024, the sale at 5 bp and the carry at twice      0.72 euros a day, t less cash +1.14; worst year 0.47 (2025), worst month -90, months above zero 63%

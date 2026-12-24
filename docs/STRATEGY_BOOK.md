@@ -300,9 +300,11 @@ Quatre petits gains payés par des gens différents. Leurs semaines n'ont presqu
 | Après coûts, semaines déjà lues | **10,8 pb par jour, 2,17 € sur 2 000 €** (12/2025 à 09/2026, avec Kraken + Hyperliquid) ; 9,0 pb, 1,80 € (12/2024 à 09/2026, portage de quatre plateformes) ; cash 1,21 pb, 0,24 € |
 | Sans le meilleur mois de chaque livre (04/2024 à 09/2026) | 5,6 pb, 1,12 € ; pire mois −93 € |
 | Forme (12/2024 à 09/2026) | 86 % des mois positifs, pire mois −35 €, meilleur mois 18 % du total, pire semaine −89 €, asymétrie des semaines +1,8 |
+| Relu par un critique, les mêmes parts sur Bitcoin et Ether depuis 2021 ([sortie](../experiments/four_books_v1/results/long_past.txt)) | depuis avril 2024, quand les contrats de volatilité existent : 1,59 € par jour, pire mois −60 €, 77 % des mois positifs ; **avec la couverture de la vente à 5 pb par côté et le portage à coût double : 0,72 €** (t 1,1 au-delà du cash). Depuis avril 2021 avec les mêmes duretés : 0,52 € (t 1,0) |
+| Ce qui fait tenir le total | la couverture de la vente sur une plateforme sans frais (Lighter) : à 5 pb par côté, refaite chaque heure, elle coûte 0,73 € par jour sur les semaines depuis 2021 |
 | Ce que ce n'est pas | une preuve : chaque livre a été choisi sur une partie de ces semaines. Attendre la moitié ou moins |
 | Argent à déposer | environ 0,99 du capital sur cinq plateformes, en partie supposé ; à lire sur la page de chaque plateforme avant toute mise |
-| Taille minimum | environ 4 000 € pour vendre les options des quatre monnaies ; en dessous, la part « vente » ne peut pas être tenue |
+| Taille minimum | environ 4 000 € pour vendre les options des quatre monnaies ; avec 2 000 €, Bitcoin et Ether seulement (0,01 et 0,1 pièce, soit 491 et 156 $ le 24-12-2026) |
 | État | papier figé le 24-12-2026 ; aucune mise |
 | Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
 

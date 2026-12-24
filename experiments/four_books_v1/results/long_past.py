@@ -48,3 +48,26 @@ for k in b:                                                                     
     r = b.drop(columns=k)
     p = F.pooled(r)
     print(f"  without the {k}: {1e4 / 7 * (p[0] + F.CASH):.2f} bp a day, t less cash {p[0] / p[1]:+.2f}")
+print("harder readings of the same weeks (asked by a critic), same shares")
+r = pd.read_csv(ROOT / "experiments/vrpsell_v2/results/weeks.csv")
+r = r[r.entry_utc >= "2021"]
+five = r.r_1x.groupby(pd.to_datetime(r.entry_utc.str[:10]) + pd.Timedelta(days=7)).mean()     # the sale's hedge at 5 bp a side, an ordinary venue's fee
+dear = F.whole_weeks(c.net_1x - (c.net_1x - c.net_2x) / 7 * (31.6 - 7))                       # the carry at twice its cost
+real = b.weekend.where(b.index > before.index[-1], 0.0)                                       # nobody could buy the index before the contracts
+
+
+def hard(lab, x):
+    p, w = F.pooled(x), x.fillna(0.0) @ pd.Series(F.SHARE)
+    m, y = 2000 * w.groupby(w.index.to_period("M")).sum(), 2000 / 7 * w.groupby(w.index.year).mean()
+    print(f"  {lab:62s} {2000 / 7 * (p[0] + F.CASH):.2f} euros a day, t less cash {p[0] / p[1]:+.2f}; worst year {y.min():.2f} ({y.idxmin()}), worst month {m.min():.0f}, months above zero {(m > 0).mean():.0%}")
+
+
+hard("as above", b)
+hard("the week-end only since its contracts exist", b.assign(weekend=real))
+hard("the sale's hedge at 5 bp a side", b.assign(sale=five.reindex(b.index)))
+hard("the carry at twice its cost", b.assign(carry=dear))
+hard("the three together", b.assign(weekend=real, sale=five.reindex(b.index), carry=dear))
+hard("without the sale and with the week-end since its contracts", b.assign(weekend=real, sale=0.0))
+n = b[b.index > before.index[-1]]
+hard("since April 2024, when the contracts exist", n)
+hard("since April 2024, the sale at 5 bp and the carry at twice", n.assign(sale=five.reindex(n.index), carry=dear))

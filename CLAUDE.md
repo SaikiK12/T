@@ -384,7 +384,8 @@ not to add process.
    - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
-     look, change the rule or the horizon. The same holds for any money threshold a read will be compared with: write
+     look, change the rule or the horizon. Several weak books whose weeks are not linked are asked as one
+     sum, at shares fixed before: its error is smaller than any part's (L153). The same holds for any money threshold a read will be compared with: write
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
      simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6), and it starts
      where the read starts: the book opened on day 1, with every charge and default the code applies (L125: a promised
