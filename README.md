@@ -197,6 +197,7 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
+  - [Dossier: redeemable tokens (LSTs, LRTs) sold under their redemption value, bought from sellers in a hurry and redeemed after the queue (started 2026-12-24)](docs/methods/redemption_discounts.md)
   - [Dossier: selling volatility, an option sold and its price hedged away (VOL1; started 2026-12-24)](docs/methods/volatility_sale.md)
   - [Dossier: twin prices, one company with two listed shares (TWIN1; started 2026-12-23)](docs/methods/twin_prices.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
