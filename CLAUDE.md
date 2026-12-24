@@ -344,7 +344,7 @@ not to add process.
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - **Another agent may be writing here** (owner 2026-12-22: "I have currently kiro ai running too on the T repo so be
      careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*`; on 2026-12-22 it had used
-     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599 and F500 up (F300-F301 are taken).
+     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599, then R1400-R1439, and F500 up (F300-F301 are taken).
      Its blocks move, so before taking an id I search for it on every remote branch (`git grep` over
      `refs/remotes/origin`). I never write to its branches, and I merge its work only after reading it.
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).

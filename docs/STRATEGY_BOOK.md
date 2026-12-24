@@ -290,6 +290,22 @@ Petits gains fréquents, rares grosses pertes : l'inverse de la fiche E.
 | État | papier figé le 24-12-2026 (R593) ; aucune mise |
 | Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
 
+## K. Les quatre livres ensemble, sur le même argent (R599, papier)
+Quatre petits gains payés par des gens différents. Leurs semaines n'ont presque pas de lien, donc leurs hasards s'annulent en partie.
+
+| Champ | Valeur |
+|---|---|
+| Ce que l'on tient | le portage Kraken + Hyperliquid (fiche A1), l'achat du contrat de volatilité du samedi au lundi (R597), la tendance lente (fiche E), la vente d'assurance d'une semaine (fiche J) |
+| Parts du capital | 50 % / 23 % / 52 % / 69 %, soit 1,94 fois le capital ; les trois dernières bougent chacune d'environ 1 % du capital par semaine |
+| Après coûts, semaines déjà lues | **10,8 pb par jour, 2,17 € sur 2 000 €** (12/2025 à 09/2026, avec Kraken + Hyperliquid) ; 9,0 pb, 1,80 € (12/2024 à 09/2026, portage de quatre plateformes) ; cash 1,21 pb, 0,24 € |
+| Sans le meilleur mois de chaque livre (04/2024 à 09/2026) | 5,6 pb, 1,12 € ; pire mois −93 € |
+| Forme (12/2024 à 09/2026) | 86 % des mois positifs, pire mois −35 €, meilleur mois 18 % du total, pire semaine −89 €, asymétrie des semaines +1,8 |
+| Ce que ce n'est pas | une preuve : chaque livre a été choisi sur une partie de ces semaines. Attendre la moitié ou moins |
+| Argent à déposer | environ 0,99 du capital sur cinq plateformes, en partie supposé ; à lire sur la page de chaque plateforme avant toute mise |
+| Taille minimum | environ 4 000 € pour vendre les options des quatre monnaies ; en dessous, la part « vente » ne peut pas être tenue |
+| État | papier figé le 24-12-2026 ; aucune mise |
+| Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

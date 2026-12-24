@@ -1,0 +1,15 @@
+weeks without a value: {'carry': 0, 'weekend': 0, 'trend': 0, 'sale': 2}
+  April 2021 to September 2026: 9.10 bp a day = 1.82 euros on 2,000, less cash +7.89 (error 1.58, t +5.01); by book, bp a day: carry +1.88, weekend +3.72, trend +1.18, sale +2.31; 284 common weeks: worst -87 euros, best 238, above zero 68%, skew +1.6, largest fall 138
+  links between weeks: carry/weekend -0.01, carry/trend +0.04, carry/sale +0.01, weekend/trend +0.26, weekend/sale -0.34, trend/sale -0.06
+  links in the 15 worst weeks of the four together: each book's mean there, bp of capital: carry -4, weekend -51, trend -88, sale -157
+  months above zero 77% of 66, worst -60 euros (2025-10), best 8% of the total
+  euros a day on 2,000 by year: 2021 1.35 (carry 0.35 weekend 0.02 trend 0.03 sale 0.96), 2022 1.93 (carry -0.00 weekend 0.91 trend 0.05 sale 0.99), 2023 1.92 (carry 0.28 weekend 1.18 trend 0.37 sale 0.09), 2024 2.57 (carry 0.47 weekend 1.38 trend 0.45 sale 0.28), 2025 1.36 (carry 0.86 weekend 0.45 trend -0.07 sale 0.12), 2026 1.60 (carry 0.28 weekend 0.21 trend 0.63 sale 0.47)
+  the ten worst weeks, euros: 2021-05-28 -87, 2026-03-06 -78, 2025-03-07 -72, 2023-04-28 -68, 2021-07-02 -61, 2022-06-03 -57, 2023-03-17 -55, 2021-09-10 -53, 2022-11-11 -52, 2026-06-12 -51
+  Luna, May and June 2022: +205 euros (carry -3, weekend +94, trend +107, sale +6)
+  FTX, November 2022: +64 euros (carry -1, weekend +65, trend -25, sale +25)
+  5 August 2024: +131 euros (carry +2, weekend +122, trend +2, sale +5)
+  10 October 2025: -48 euros (carry +35, weekend -36, trend -31, sale -16)
+  without the carry: 7.22 bp a day, t less cash +4.02
+  without the weekend: 5.38 bp a day, t less cash +3.10
+  without the trend: 7.92 bp a day, t less cash +5.85
+  without the sale: 6.78 bp a day, t less cash +3.52
