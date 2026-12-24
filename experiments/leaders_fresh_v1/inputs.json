@@ -1,0 +1,11 @@
+{
+ "cache/dyn_close.npy": "1e540c061bfd299fe16de7ad7e138e76115c2fc09700860399ce60873fc475a4",
+ "cache/dyn_volume.npy": "861be077ebc06bd7980314f4530cc1439303abcc0d3dc12b26eec71c37fada1e",
+ "cache/dyn_funding.npy": "780c2ad4274389f263c13b0b5fb8a6f85ec4947fa9fb80ae537e31d2f8f1ee72",
+ "experiments/zero_fee_book_v1/costs.csv": "67defe355785d65edde26e53d38057831b7771ee203eb34c63c3d8b42f6629bb",
+ "scripts/run_leaders.py": "1904b9f0695b380e0859adf93b386d816c91f7850bc03376e49cd59ecb927448",
+ "tests/test_run_leaders.py": "4267bb26638bde8156925e90e9d2e9143d06000e3c46779b8bc1cb36862f4e1d",
+ "experiments/leaders_fresh_v1/results/seen.txt": "942934eee5d012a76e19d4a80f82f00c450383dcdc9e8f8637324a28068b5d67",
+ "experiments/leaders_fresh_v1/results/power.txt": "fea1d94b36f0f72ad0793079bbace8727bc8cbbe13796ab276312028163ea90b",
+ "experiments/leaders_fresh_v1/results/cost_movers.txt": "124bdc42a540d44653c8182381709b9e035b92bc6fd884df02e3497432ada168"
+}

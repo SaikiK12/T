@@ -74,7 +74,7 @@ def books(cache, groups, fill=0):
             move = np.array(c[i, e], float) / np.array(c[i, a], float) - 1 + rng.random(len(i)) * 1e-12
             s, r = np.argsort(move), end[i] / enter[i] - 1 - pay[i]
             top, bot, k = s[-N:], s[:N], cost_of(size[i] * 24)
-            out[g].append((d, r[top].mean() - r[bot].mean(), 2 * (k[top].mean() + k[bot].mean()), r[top].mean(), -r[bot].mean(), r.mean(), len(i), move[top].mean() - move[bot].mean(), tuple(i[top]), tuple(i[bot])))
+            out[g].append((d, r[top].mean() - r[bot].mean(), 2 * (k[top].mean() + k[bot].mean()), r[top].mean(), -r[bot].mean(), r.mean(), len(i), move[top].mean() - move[bot].mean(), tuple(i[top]), tuple(i[bot]), tuple(r[top]) + tuple(-r[bot])))
     return out
 
 
@@ -99,6 +99,8 @@ def word(g, k):
         return "PAYS"
     if nw(g) >= 2.8:
         return "REAL"
+    if nw(g) <= -2.8:
+        return "REVERSED"
     return "ABSENT" if g.mean() + 1.96 * se < 36e-4 else "UNDECIDED"
 
 
@@ -145,10 +147,34 @@ def power(cache, n=4000):
                 a, b, z = draw(), draw(), draw()
                 x = (c ** .5 * z + (1 - c) ** .5 * (a + b) / 2) + mean
                 w.append(word(x, np.full(T, k)))
-            print(f"correlation {c}, {lab:22s}" + ", ".join(f"{s} {np.mean(np.array(w) == s):.0%}" for s in ("PAYS", "REAL", "UNDECIDED", "ABSENT")))
+            print(f"correlation {c}, {lab:22s}" + ", ".join(f"{s} {np.mean(np.array(w) == s):.0%}" for s in ("PAYS", "REAL", "UNDECIDED", "ABSENT", "REVERSED")))
+
+
+def big_ones(b):
+    """What the largest single positions and the largest name make of the whole, and the gain without positions that moved by half or more."""
+    p = [(x / N / 2, i) for g in ("51-100", "101-150") for r in b[g] for x, i in zip(r[10], r[8] + r[9])]
+    x, i = np.array([a for a, _ in p]), np.array([a for _, a in p])
+    days, by = sum(len(b[g]) for g in ("51-100", "101-150")) / 2, np.bincount(i, x)
+    far = np.abs(x) * N * 2 >= .5
+    top = np.argsort(-np.abs(by))[:3]
+    print(f"positions: {len(x)}, of which {far.sum()} moved by half or more and make {1e4 * x[far].sum() / days:+.1f} bp a day; without them {1e4 * x[~far].sum() / days:+.1f}; the three largest names (by size): "
+          + ", ".join(f"number {k} {1e4 * by[k] / days:+.1f}" for k in top) + " bp a day (each group counted as half, every day)")
+
+
+def sealed(cache):
+    """The page, the program and the arrays are those of the freeze, and the read has not been made."""
+    import hashlib
+    import json
+    h = lambda f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
+    want = json.loads((LANE / "inputs.json").read_text())
+    for k, v in want.items():
+        assert h(cache / k[6:] if k.startswith("cache/") else ROOT / k) == v, k
+    assert h(LANE / "PREREG.md") == (LANE / "PREREG.sha256").read_text().split()[0], "PREREG.md"
+    assert not (LANE / "results/daily.csv").exists(), "already read"
 
 
 def run(cache):
+    sealed(cache)
     b = books(cache, list(GROUPS))
     r = together(b["51-100"], b["101-150"])
     say("51-150", r)
@@ -159,6 +185,7 @@ def run(cache):
         say(lab, [x for x in r if w(x[0])])
     for k, x in thirds(r).items():
         say(k, x)
+    big_ones(b)
     late = books(cache, ["51-100", "101-150"], 1)
     say("1 h late", together(late["51-100"], late["101-150"]))
     s = {x[0]: x[1] for x in b["1-50"]}

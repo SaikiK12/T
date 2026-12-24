@@ -44,6 +44,7 @@ class Leaders(unittest.TestCase):
         f[7, d + 14] = .5                                   # before the decision: not ours
         f[21, d + 23] = .002                                # received by shorts at 24:00
         c[60, d:] = 300                                     # outside the first 50
+        c[7, d + 24:] = c[21, d + 24:] = 500                # after 24:00: too late
         r = [x for x in self.go(c, v, f)["1-50"] if x[0] == 369][0]
         self.assertEqual((set(r[8]), set(r[9]), r[6]), ({3, 7, 11}, {20, 21, 22}, 50))
         self.assertAlmostEqual(r[3], (.03 - .001) / 3, 6)
@@ -107,7 +108,7 @@ class Leaders(unittest.TestCase):
         small = g * R.CASH / se                             # here cash is one error wide: 3.5 errors gross are 2.5 above it
         self.assertEqual([R.word(small + a * R.CASH, z) for a in (3.5, 4.)], ["REAL", "PAYS"])
         self.assertEqual(R.word(g + 2.6 * se, z), "UNDECIDED")
-        self.assertEqual(R.word(g - 3 * se, z), "ABSENT")
+        self.assertEqual([R.word(g - a * se, z) for a in (2.7, 2.9)], ["ABSENT", "REVERSED"])
         self.assertEqual(R.word(g + 36e-4 - 1.9 * se, z), "UNDECIDED")
         self.assertEqual(R.word(g + 36e-4 - 2.1 * se, z), "ABSENT")
 
@@ -115,6 +116,17 @@ class Leaders(unittest.TestCase):
         g = np.random.default_rng(3).normal(0, .001, 1400)
         self.assertEqual(R.word(g + .01, g * 0 + .004), "PAYS")
         self.assertEqual(R.word(g + .01, g * 0 + .006), "REAL")
+
+    def test_big_ones(self):
+        import contextlib
+        import io
+        row = lambda d, x: (d, 0, 0, 0, 0, 0, 50, .1, (1, 2, 3), (4, 5, 6), x)
+        b = {"51-100": [row(1, (.6, .06, 0, 0, 0, -.12)), row(2, (0,) * 6)], "101-150": [row(1, (0,) * 6), row(2, (0, 0, .03, 0, 0, 0))]}
+        s = io.StringIO()
+        with contextlib.redirect_stdout(s):
+            R.big_ones(b)
+        self.assertIn("positions: 24, of which 1 moved by half or more and make +500.0 bp a day; without them -25.0;", s.getvalue())
+        self.assertIn("number 1 +500.0, number 6 -100.0", s.getvalue())
 
     def test_halves(self):
         a = [(1, .01, .002, .01, 0, 0, 50, .1), (2, .03, .002, .03, 0, 0, 50, .3)]
