@@ -132,6 +132,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
 - [`registry`](registry.py): Append-only register of research rounds (the machine-readable ROADMAP).
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
+- [`rev3data`](rev3data.py): REVERSE-3 (REV3-DATA, 2026-12-24): fixed windows, weekly grid, point-in-time climbers and matched non-climbers.
 - [`revgmx`](revgmx.py): GMX v2 units and event decoding for the REVERSE track (REV-DATA, 2026-12-23; data/rev_gmx_20261223).
 - [`revhl`](revhl.py): Hyperliquid leaderboard captures for the REVERSE-2 track (REV2-DATA, 2026-12-23; data/rev_hl_20261223).
 - [`revhltop`](revhltop.py): R931 x_revhl_v1 (REVERSE-2 track, REV2-PREREG 2026-12-23): frozen T1, label and T4 helpers on Hyperliquid leaderboard captures.
