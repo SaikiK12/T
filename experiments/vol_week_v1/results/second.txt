@@ -1,0 +1,4 @@
+weeks used 129; contract-weeks left out {'BVIV': 1, 'EVIV': 1}; payments without rate {'BVIV': 0, 'EVIV': 0}
+gross mean 342.94 bp/week, t 5.559
+after costs mean 122.94 bp/week, t 1.993; 2026 mean 45.17 bp/week (n 39)
+words: UNDECIDED / LEFT

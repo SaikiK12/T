@@ -804,3 +804,7 @@ F765,forecast,R595-PAYS,2026-12-24T17:26Z,R595 answers PAYS,0.14,experiments/vol
 F766,forecast,R595-ABSENT,2026-12-24T17:26Z,R595 answers ABSENT,0.62,experiments/vol_week_v1/PREREG.md:41,,
 F767,forecast,R595-LEFT,2026-12-24T17:26Z,"R595 answers LEFT (gain before costs, t 2 or more)",0.50,experiments/vol_week_v1/PREREG.md:41,,
 F768,forecast,R595-INDEX,2026-12-24T17:26Z,"R595: Volmex's index itself, both contracts, more than 250 bp a week",0.70,experiments/vol_week_v1/PREREG.md:41,,
+F769,resolve,R595-PAYS,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,0,"Resolve of F765; +123 bp a week, t 1.99"
+F770,resolve,R595-ABSENT,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,0,Resolve of F766
+F771,resolve,R595-LEFT,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,1,"Resolve of F767; +343, t 5.56"
+F772,resolve,R595-INDEX,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,1,Resolve of F768; +385

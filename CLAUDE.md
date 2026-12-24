@@ -470,7 +470,8 @@ not to add process.
 - **Borrow a field.** Equities, rates, insurance, betting markets, energy: find their old anomalies with crypto
   plumbing.
 - **Follow the plumbing.** Index rules, settlement clocks, liquidation engines and listing rules make flows that do
-  not depend on anyone's opinion.
+  not depend on anyone's opinion. An index built on a moving window (30 days ahead, an average, a roll) has a calendar
+  of its own: its mean move by hour and by day is drawn before any model (L150).
 - **The owner's reach.** What can a French retail client do this month, with which money, on which venue?
   And what trading rule pays a fixed sum per person, so more to 2,000 € than to a fund? (L134; bank bonuses are not the subject, rule 22.)
 - **The crowd's beliefs** (owner 2026-12-01). Folk rules (ICT levels, round numbers, pivots, chart patterns,

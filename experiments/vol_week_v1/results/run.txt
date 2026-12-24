@@ -1,0 +1,18 @@
+both contracts, after costs                          129 weeks   +123 bp a week (t +1.99) = +17.6 a day; weeks above zero 58%, worst -2082, best +2377; months above zero 60%, worst -1822, best +4332
+ANSWER: UNDECIDED; the week in the contract's price: LEFT
+  weeks on one contract only: 0
+  before costs                                       129 weeks   +343 bp a week (t +5.56) = +49.0 a day; weeks above zero 74%, worst -1862, best +2597; months above zero 77%, worst -942, best +5432
+  costs twice                                        129 weeks    -97 bp a week (t -1.57) = -13.9 a day; weeks above zero 48%, worst -2302, best +2157; months above zero 27%, worst -2702, best +3232
+  2026                                                39 weeks    +45 bp a week (t +0.54) = +6.5 a day; weeks above zero 56%, worst -1637, best +910; months above zero 56%, worst -1602, best +2066
+  before 2026                                         90 weeks   +157 bp a week (t +1.97) = +22.4 a day; weeks above zero 59%, worst -2082, best +2377; months above zero 62%, worst -1822, best +4332
+  BVIV, after costs                                  129 weeks   +121 bp a week (t +1.58) = +17.3 a day; weeks above zero 60%, worst -3792, best +2814; months above zero 57%, worst -2325, best +5492
+    short Thursday to Saturday, before costs         129 weeks   +168 bp a week (t +3.15) = +24.0 a day; weeks above zero 68%, worst -1969, best +2579; months above zero 73%, worst -1670, best +3820
+    long Saturday to Monday, before costs            130 weeks   +181 bp a week (t +4.02) = +25.9 a day; weeks above zero 69%, worst -1748, best +3163; months above zero 73%, worst -793, best +4422
+  EVIV, after costs                                  129 weeks   +125 bp a week (t +2.03) = +17.8 a day; weeks above zero 64%, worst -1854, best +1940; months above zero 53%, worst -1891, best +3891
+    short Thursday to Saturday, before costs         129 weeks   +127 bp a week (t +2.99) = +18.1 a day; weeks above zero 67%, worst -1794, best +1499; months above zero 70%, worst -1306, best +3182
+    long Saturday to Monday, before costs            130 weeks   +221 bp a week (t +5.77) = +31.5 a day; weeks above zero 74%, worst -650, best +2652; months above zero 90%, worst -722, best +3326
+  payments read eight hours earlier, before costs    129 weeks   +338 bp a week (t +5.50) = +48.4 a day; weeks above zero 73%, worst -1865, best +2585; months above zero 73%, worst -940, best +5387
+  without the payments, before costs                 129 weeks   +346 bp a week (t +5.77) = +49.4 a day; weeks above zero 75%, worst -1815, best +2580; months above zero 83%, worst -954, best +5416
+  the index behind the contracts, before costs       129 weeks   +385 bp a week (t +6.35) = +55.0 a day; weeks above zero 75%, worst -1798, best +3188; months above zero 87%, worst -910, best +6004
+  Deribit's index, before costs                      130 weeks   +371 bp a week (t +6.18) = +53.0 a day; weeks above zero 77%, worst -1420, best +2923; months above zero 83%, worst -1007, best +5595
+  every starting hour (UTC), after costs, bp a week: 00h +141, 01h +140, 02h +157, 03h +168, 04h +158, 05h +153, 06h +143, 07h +159, 08h +155, 09h +123, 10h +120, 11h +94, 12h +116, 13h +159, 14h +140, 15h +72, 16h +91, 17h +57, 18h +15, 19h +18, 20h -10, 21h -15, 22h -28, 23h -39

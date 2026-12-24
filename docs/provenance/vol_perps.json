@@ -4,8 +4,8 @@
  "script": "scripts/fetch_bitfinex_vol_perps.py",
  "recorded_utc": "2026-12-24T17:25:00Z",
  "excluded": [],
- "files": 4,
- "bytes": 91535564,
- "combined_sha256": "2ec3cfa851615a4fda5e1635e01f2b1b1e14a4105d91c9e2a1dc57f275ac4309",
- "note": "Bitfinex's perpetuals on Volmex's 30-day implied volatility of bitcoin and ether: one status row a minute (middle of the book, index, mark, payment, open interest) and hourly trades, 2024-04-02 to 2026-09-30 (R595). combined_sha256 is over name+sha256 in name order."
+ "files": 6,
+ "bytes": 91951265,
+ "combined_sha256": "c1126e1d8ff1061bc6623d3392ff1ec00bc84abe257ebeffad2e74869f5685d7",
+ "note": "Bitfinex's perpetuals on Volmex's 30-day implied volatility of bitcoin and ether: one status row a minute (middle of the book, index, mark, payment, open interest) and hourly trades, and every trade (used after the read, for the costs), 2024-04-02 to 2026-09-30 (R595). combined_sha256 is over name+sha256 in name order."
 }

@@ -1,0 +1,9 @@
+first day of the rule, before costs, bp a week: Thursday +343, Friday +8, Saturday -295, Sunday -86, Monday +14, Tuesday -94, Wednesday +113
+one unit short all week: BVIV +27, EVIV -2 bp before payments
+after costs: the 5 best weeks make 49% of the total; without the 13 best -0 bp a week; by year 2024 +275 (t +2.48), 2025 +70 (t +0.66), 2026 +45 (t +0.54)
+by months, after costs: t +1.80; before +4.91; the cost a side that leaves nothing: 86 bp; largest fall of the sum after costs 4841 bp
+BVIV: largest rises of the index inside the short days, minute by minute: 2026-02-05 +68%, 2025-10-09 +61%, 2025-11-20 +23%, 2026-08-20 +22%; contract less index -75 bp a week (t -1.97)
+  first real trade after each hour, at most late by: {'6 hours': '12 weeks +674 (t +4.48)', '24 hours': '47 weeks +442 (t +6.12)'}; trades of 500 dollars or more in 2026: 459, middle distance to the middle price 30 bp; dollars traded a day, middle day 69
+EVIV: largest rises of the index inside the short days, minute by minute: 2026-05-07 +70%, 2026-02-05 +32%, 2025-10-09 +20%, 2025-05-08 +18%; contract less index -9 bp a week (t -0.50)
+  first real trade after each hour, at most late by: {'6 hours': '32 weeks +299 (t +3.13)', '24 hours': '60 weeks +307 (t +2.85)'}; trades of 500 dollars or more in 2026: 81, middle distance to the middle price 52 bp; dollars traded a day, middle day 51
+Deribit's index since April 2021: +458 bp a week (t +9.73); 2021 +295, 2022 +632, 2023 +553, 2024 +591, 2025 +299, 2026 +298

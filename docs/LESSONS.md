@@ -11,6 +11,14 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L150 · 2026-12-24 · An index built on a moving window has a calendar; draw it before modelling it
+- **What happened.** R594 asked a fine question (does the slope of volatility prices pay?) and answered "undecided". A table made only to check it, the index's move by day of the week, held far more: from Thursday to Saturday the index falls, from Saturday to Monday it rises, every year since 2021 (+458 bp a week, t 9.73).
+  The same evening R595 read it on real contracts never opened before: they leave it in their price (+343 bp a week, t 5.56), and crossing the book takes two thirds of it ([results](../experiments/vol_week_v1/FINDINGS.md)).
+- **What surprised me.** I had used this index in three rounds and never looked at its week. A quantity made by a recipe (30 days ahead, an average, a roll) moves by the recipe, without any news.
+- **Three faults caught before the freeze, one by the critic:** my power table shuffled the weeks without drawing them again, so its mean never moved and every answer was 0% or 100%; a payment field meant the eight hours that ended, not the ones to come, seen only because the design printed a check of the venue's own rule; and the largest day of the short was invisible in gains taken at the ends of two days (+68% inside).
+- **What I will do differently.** For every new series: its mean move by hour, day of the week and day of the month, drawn before any model. For every venue field a rule reads: the venue's formula recomputed on the whole file, with the share of rows that agree. For every short: the worst minute inside the holding time, beside the worst week.
+- **Line changed:** CLAUDE.md, the lens "Follow the plumbing".
+
 ## L149 · 2026-12-24 · The fee that killed an idea was a choice of mine: how often it trades
 - **What happened.** R300's rule, the best of the ideas killed by costs, held on neither of two fresh samples (R590, [R591](../experiments/leaders_early_v1/FINDINGS.md): −11.7 bp a day on 2017 to 2019). The next on the list was not on the list: R409's sale of volatility, +44 bp a week before costs, dead because
   69% of its cost was a hedge remade every hour. Priced at a venue without fees and read on coins never read, it pays: +57.4 bp a week (t 2.97, [R592](../experiments/vol_sale_v1/FINDINGS.md)). My forecast for that word was 0.07.
