@@ -9,6 +9,7 @@ once each, on or after their read date, by their own frozen scripts (never edite
 - R924 x_eueu_v1        eueu_fetch.py forward --pair kraken_onetrading, then run_x_eueu.py read from 2027-06-30T01:00Z
 - R926 x_position_v1    run_x_position.py forward-fetch, then forward (R509's root)             from 2027-06-30T01:00Z
 - R933 x_revdyn_v1      rev3_fwd.py fetch, then rev3_fwd.py read (needs the lab's held data)  from 2027-06-30T01:00Z
+- R941 x_dyn2_v1        rev3_fwd.py fetch (R933's), then run_x_dyn2.py forward (held data)   from 2027-06-30T01:00Z
 
 Skip logic (idempotent daily cron). A read step is pending while its frozen script's own start marker is absent,
 done when its output file exists, and BROKEN when the marker exists without the output (the frozen script refuses a
@@ -132,6 +133,12 @@ LANES = {
         Step("read", ["scripts/rev3_fwd.py", "read"], "read", "results/.fwd_read_started", "results/forward.json")],
         sources={"data/rev3_fwd_20270630": "data.binance.vision monthly zips (BTCUSDT, ETHUSDT), GMX Subsquid indexer"},
         needs=("data/rev3_gmx_20261224",)),
+    # R941 (DYN2LANE): after R933, whose fetch it reuses (the fetch skips files already saved)
+    "R941": Lane("R941", "x_dyn2_v1", READ_0630, [
+        Step("fetch", ["scripts/rev3_fwd.py", "fetch"], "fetch", fetched="data/rev3_fwd_20270630"),
+        Step("read", ["scripts/run_x_dyn2.py", "forward"], "read", "results/.fwd_read_started", "results/forward.json")],
+        sources={"data/rev3_fwd_20270630": "data.binance.vision monthly zips (BTCUSDT, ETHUSDT), GMX Subsquid indexer"},
+        needs=("data/rev3_gmx_20261224", "data/dyn2_experts_20261224")),
 }
 
 
@@ -258,7 +265,7 @@ def preflight(lane, step, root=ROOT):
                 bad.append(f"{s.fetched}: {n} logged requests, {share:.0%} answered (< {MIN_SHARE:.0%})")
             if lane.rid == "R922" and not (root / s.fetched / "fetch_done.json").exists():
                 bad.append(f"{s.fetched}/fetch_done.json missing")
-            if lane.rid == "R933":
+            if lane.rid in ("R933", "R941"):          # R941 reads R933's fetched frames
                 bad += r933_frames(root, s.fetched, lane.needs[0])
     return bad
 

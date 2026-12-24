@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                872  reading guides, rules, method dossiers, reviews and provenance
+docs/                                873  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            12  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        145  one provenance record per data folder
-  reviews/                           554  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           555  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5065  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 177  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        5072  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 178  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             865  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             866  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               645  unittest suite, one module per script or lab module
+tests/                               646  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -513,6 +513,7 @@ Read by task, not the whole list.
   - [How GMX traders climbed to the top, how long a climb lasts, and a weekly switch to the decoded strategy that is currently working (REVERSE-3 track, R932 NULL, R933 forward read on or after 2027-06-30T01:00Z): on fresh 2023-24 weeks the weekly top 100 do not beat matched look-alikes (h=1 -0.04 sd, t -0.64), in 2024-25 the edge fades in about a week, in 2025-26 the larger top accounts beat look-alikes in dollars for months (+93,223 USD over 26 weeks, t 3.99, half-life 12.5 weeks); climbers add to open positions and trade more with no more leverage (5.9x against 6.8x), and 49% of climbs hit a liquidation or a >50% drawdown within 13 weeks; public market state explains about 2% of their entries, and the 2024-25 pre-jump bets come from 5 climbs (information or luck, undecidable); the learned climber rule loses after costs (-1.8%/yr); TID13, which follows the climbing cohort's style mix (mostly long or short BTC/ETH), is the best of 6 switching rules on seen weeks (+50.8%/yr at 2x costs, +34.8% after tax against the Livret A's 1.70%, but t 0.55 against cash in 2025-26) (2026-12-24, French summary)](docs/reviews/rev_climb_dynamic_20261223.md)
   - [GMX v1 on Arbitrum 2021-08..2023-07, the out-of-time inputs for R933's TID (DYN2V1, data only): 1,808,727 position changes of 109,008 accounts from the public RPC, all blocks before 2023-08-01; weekly account panel in R933's format on a 100-week grid ending where R933's starts, top-1% membership and the TID cohort return series, no strategy statistic; realisedPnl reconstruction 99.7%, 20/20 receipts; weeks assigned by exact boundary blocks (5,799 changes, 0.32%, moved week), within-week timestamps interpolated (2026-12-24, French summary)](docs/reviews/gmxv1_data_20261224.md)
   - [Back to basics, 2026-12-24: the five durable sources of a return, the small patient investor's advantage (capacity, patience, EU access), how long an edge lives (cause, decay base rate, live alarm), six assumptions questioned, and the card every new idea fills before a test](docs/reviews/back_to_basics_20261224.md)
+  - [DYN2, a dynamic strategy against a well-executed fixed trend, and the climber detector out of time (R941; T1-T3 NULL, forward read on or after 2027-06-30T01:00Z): on unused 2021-2023 data TID13 fed by GMX v1 traders loses (-50.9%/yr at 2x in R933's accounting, -16.6%/yr executed) and trails strategy momentum (-34.5%/yr, t -0.95); netting, a 20% volatility target and a no-trade band raise the Sharpe by 0.1-0.2 (not significant) and cut drawdowns about 3x; DMA and TID13 trail the fixed trend ensemble; the frozen forward pick is the plain 30-day trend (+12.5%/yr at 2x, t 0.69 against cash) (2026-12-24, French summary)](docs/reviews/dyn2_20261224.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
