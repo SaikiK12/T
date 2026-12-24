@@ -4,6 +4,7 @@ name: Clock for time-bound paper runs (Claude)
 # workflow_dispatch starts within seconds. R200 must compute each hour within 60 minutes of its close for R448, R451,
 # R453 and R458 to count a day, and R371's daemon must be up before 10:00 New York. This job keeps one runner awake
 # for about 5 h 45 min and dispatches, on the clock:
+#   claude-vol-books.yml   at the start of each hour (the volatility contracts' books, and R596's record when due)
 #   claude-xyz-books.yml   at :07 and :35 each hour, with if_due (records only if the hour has no recording yet)
 #   claude-flow-paper.yml  at :14 and :40 each hour, with if_due (ticks only if R200 has an hour due; R200 computes
 #                          an hour 12 minutes after its close)
@@ -57,6 +58,7 @@ jobs:
           echo "clock from $(date -u +%FT%TZ) until $(date -u -d @$end +%FT%TZ)"
           while [ "$(date +%s)" -lt "$end" ]; do
             h=$(date -u +%Y%m%d%H); m=$((10#$(date -u +%M)))
+            if [ $m -lt 5 ]; then fire "v$h" claude-vol-books.yml; fi
             if [ $m -ge 7 ] && [ $m -lt 12 ]; then fire "x$h" claude-xyz-books.yml -f if_due=true; fi
             if [ $m -ge 14 ] && [ $m -lt 19 ]; then fire "f$h" claude-flow-paper.yml -f if_due=true; fi
             if [ $m -ge 35 ] && [ $m -lt 40 ]; then fire "y$h" claude-xyz-books.yml -f if_due=true; fi

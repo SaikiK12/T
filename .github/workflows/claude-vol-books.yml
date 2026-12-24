@@ -1,0 +1,93 @@
+name: Volatility contracts' books (Claude)
+# Owner 2026-12-24: "hésite pas à lancer sur GitHub workflow". Two recordings, public endpoints, no key, no order:
+#   1. every run, one row a contract of what the books of the volatility perpetuals cost (scripts/record_vol_books.py: Hyperliquid's
+#      mkts:BVIV, Bitfinex's BVIV and EVIV), appended to vol_books.csv on the data branch claude/vol-books-data;
+#   2. when R596's last record is 3.4 hours old or more, `python scripts/run_vol_cost.py record`, unchanged, committed to
+#      experiments/vol_cost_v1/journal on the default branch. This is R596's only writer (experiments/vol_cost_v1/DEVIATIONS.md).
+# Nothing is looked at: both programs print counts only. claude-clock.yml dispatches it at the start of each hour, because GitHub starts
+# crons late; the cron is the second path, and an extra run only adds a row.
+on:
+  schedule:
+    - cron: '4 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: claude-vol-books-single-writer
+  cancel-in-progress: false
+env:
+  BRANCH: ${{ github.event.repository.default_branch }}
+jobs:
+  record:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 20
+      - name: Check out the data branch, or start it
+        run: |
+          set -eu
+          rc=0; git ls-remote --exit-code --heads origin claude/vol-books-data > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch -q --depth 1 origin claude/vol-books-data
+            git worktree add -q -B claude/vol-books-data .vol-books-data FETCH_HEAD
+          elif [ "$rc" -eq 2 ]; then
+            git worktree add -q --orphan -b claude/vol-books-data .vol-books-data
+          else
+            echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Record the books
+        id: books
+        run: python3 scripts/record_vol_books.py --out .vol-books-data
+      - name: Keep the books
+        if: always() && steps.books.outcome != 'skipped'
+        run: |
+          set -eu
+          cd .vol-books-data
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Volatility books ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:claude/vol-books-data; then echo "pushed"; exit 0; fi
+            git pull -q --rebase origin claude/vol-books-data || true
+            sleep $((i * 10))
+          done
+          echo "push failed"; exit 1
+      - name: Is a record of R596 due?
+        id: due
+        if: always()
+        run: |
+          set -eu
+          last=$(tail -n 1 experiments/vol_cost_v1/journal/book.csv | cut -d, -f1)
+          age=$(( $(date +%s) - last / 1000 ))
+          if [ "$(date -u +%F)" \< "2027-04-06" ] && [ "$age" -ge 12240 ]; then echo "yes=true" >> "$GITHUB_OUTPUT"; fi
+          echo "last record $((age / 60)) minutes ago"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        if: always() && steps.due.outputs.yes == 'true'
+        with:
+          python-version-file: .python-version
+      - name: Record R596
+        id: r596
+        if: always() && steps.due.outputs.yes == 'true'
+        run: |
+          python -m pip install uv==0.12.23
+          uv venv --python 3.12.14 .venv
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+          .venv/bin/python scripts/run_vol_cost.py record
+      - name: Commit R596's journal
+        if: always() && steps.r596.outcome == 'success'
+        run: |
+          set -eu
+          git add experiments/vol_cost_v1/journal
+          if git diff --cached --quiet; then echo "no journal change"; exit 0; fi
+          git commit -q -m "R596: one record ${GITHUB_RUN_ID} [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin "HEAD:$BRANCH"; then echo "pushed"; exit 0; fi
+            sleep $((i * 10))
+          done
+          echo "push failed after 5 tries"; exit 1

@@ -57,7 +57,7 @@ states. This page does not copy changing returns, observation counts or process-
 .essaim/                               3  settings and roles of the owner's team tool, Essaim (CLAUDE.md rule 22)
 .gitattributes                            Git file attributes
 .githooks/                             1  append-only, frozen-input and repo hygiene guards run before every commit
-.github/                              45  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
+.github/                              46  GitHub workflows (forward lanes, recorders, December reads, CI), the PR template and the hygiene allow list
 .gitignore                                what Git never tracks (bulk data, caches)
 .python-version                           Python version read by the workflows
 dashboard/                            10  the Control Room page served by server.ts
@@ -70,7 +70,7 @@ docs/                                878  reading guides, rules, method dossiers
   provenance/                        149  one provenance record per data folder
   reviews/                           555  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5156  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5157  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 178  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             876  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             877  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               654  unittest suite, one module per script or lab module
+tests/                               655  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
