@@ -654,12 +654,17 @@ came out 1 more often than forecast.
 - **Items for the orchestrator.**
   1. **R932's trial count:** 141 (REV3-FIX) or 133 (REV3-REVIEW). The row is new on this branch and becomes protected
      after the merge.
-  2. **`lab integrity`** shows other lanes' SIDECAR_INVALID errors beyond the brief's four (parting_v1, twin_brazil_v1,
-     twin_memory_v1, twin_shares_v1): twin_korea_v1 is on BASE since 05f79680f, and the default branch's new
-     twin_twice_v1 may add another after integration. None is this track's file.
-  3. **R933's forward read** runs on the lab host only (section 8), in the order fetch, frame check, read.
-  4. **The GMX raw-log fallback** is not written, so the 2027 read depends on the Subsquid indexer.
-  5. **Locks** `campaign/locks/REV3-DATA` through `REV3-REPORT` are left for the orchestrator.
+  2. **`lab integrity`'s baseline is now 6 SIDECAR_INVALID errors**, all in other lanes' frozen sidecars: the brief's
+     four (parting_v1, twin_brazil_v1, twin_memory_v1, twin_shares_v1), twin_korea_v1 (on BASE since 05f79680f) and
+     twin_twice_v1 (R586, which came in with the default branch that integrate.py merged). None was edited.
+  3. **A lane family row for the other session's R586.** R586 `twin_twice_v1` was frozen on the default branch
+     (d6aa65f73) without a `registry/lane_families.csv` row. Without it, `scripts/carte.py --check` and
+     `tests/test_carte.py` fail and integrate.py cannot end clean. This branch adds `twin_twice_v1,xsec`, the family of
+     its four twin_* siblings, as was done for R581 in 41598d168 (#176). R586's session can reclassify it. If that
+     session adds its own row, keep only one after the union merge.
+  4. **R933's forward read** runs on the lab host only (section 8), in the order fetch, frame check, read.
+  5. **The GMX raw-log fallback** is not written, so the 2027 read depends on the Subsquid indexer.
+  6. **Locks** `campaign/locks/REV3-DATA` through `REV3-REPORT` are left for the orchestrator.
 
 ## 14. Records
 - **Ids used (the whole allocation):**
