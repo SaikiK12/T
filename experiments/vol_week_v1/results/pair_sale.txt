@@ -1,0 +1,7 @@
+93 weeks, 2024-12-06 to 2026-09-18; correlation -0.25 (95%: -0.46 to +0.00), by rank -0.18
+the sale's ten worst weeks (sale, purchase): 02-28 -589 +492, 08-21 -468 +431, 06-19 -461 -269, 04-04 -424 +1029, 10-10 -360 -368, 01-31 -216 +1195, 09-11 -165 +189, 07-11 -163 +118, 01-30 -157 +1276, 06-06 -155 -81
+  purchase in them +401 (error 188), in the other weeks +31
+  sale 1 + purchase 0   :   +57 bp a week, deviation 201, ratio a year 2.05, skew -0.4, worst week -589, largest fall of the sum 725, last 26 weeks +8
+  sale 1 + purchase 0.25:   +75 bp a week, deviation 200, ratio a year 2.71, skew -0.4, worst week -528, largest fall of the sum 1109, last 26 weeks -1
+  sale 1 + purchase 0.5 :   +93 bp a week, deviation 238, ratio a year 2.81, skew -0.3, worst week -595, largest fall of the sum 1498, last 26 weeks -11
+  sale 1 + purchase 1   :  +128 bp a week, deviation 376, ratio a year 2.45, skew -0.0, worst week -789, largest fall of the sum 2461, last 26 weeks -30

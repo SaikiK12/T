@@ -325,6 +325,9 @@
 | 2027-05-09 / 05-15 | second R441-R447 look; R474 and R479 final; R415 `paperacct_fwd`; R480 and R482 futility |
 | **2027-04-02** and 2027-12-17 | R574 `big_trend_fwd_v1`, the trend on Bitcoin and Ether on paper: `scripts/run_big_trend_fwd.py fetch`, then `look`. Each once; Kraken serves one year of funding ([PREREG](../experiments/big_trend_fwd_v1/PREREG.md)) |
 | **2027-07-01 to 07-05** | R569 `kraken_fast_v1`, its one read. Fetch Kraken, KuCoin, Gate, Hyperliquid and Binance in these first days: Kraken serves one year of funding only, each day late is lost ([PREREG](../experiments/kraken_fast_v1/PREREG.md) section 5). Beside the frozen result, give it without 2026-10-01..21: Kiro's CARRYPOOL and FUNDMATH studies (first committed 12-22 02:48 and 07:15, before this freeze at 07:40) had averaged Kraken funding on those 21 days of 273; their figures were not used to write R569 |
+| 2027-01-25 and 2027-04-05 | R596 `vol_cost_v1`, what a trade on Hyperliquid's volatility contract costs: `python scripts/run_vol_cost.py look 1\|2`; recorded by `claude-vol-books.yml` ([PREREG](../experiments/vol_cost_v1/PREREG.md)) |
+| **2027-07-05** and 2028-04-03 | R597 `vol_weekend_v1`, volatility bought for the week-end: `python scripts/run_vol_weekend.py look 1\|2` ([PREREG](../experiments/vol_weekend_v1/PREREG.md)) |
+| **2027-07-05** and 2028-04-05 | R593 `vol_paper_v1`, the sale of options on paper: `python scripts/run_vol_paper.py look 1\|2` ([PREREG](../experiments/vol_paper_v1/PREREG.md)) |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |
