@@ -585,3 +585,7 @@
 
 > Bah vasy et hésite pas à lancer sur GitHub workflow ou autre pour et oe ducoup ta eu une percé de 3.51 euro c bien base toi dessus j'imagine ou voit pk ta eu un aussi bon truc etc
 
+## 2026-12-24 21:09 UTC
+
+> Bah vas-y du coup pour le repos g  vas-y rassemble« merge même travail dessus en soit parce que la personne que j'ai mis dessus comprends pas très bien soit comment du coup bah faire lessaim du coup de anti gravity ou justement on avait pris tous les bons côtés des autres outils qui avaient une sorte de forme à séparer quoi c'est similaire comme grok bot donc voilà si tu vois d'autres problèmes dessus, vas-y va fixe et du coup ben vois en soit s'il y a pas des choses on va pas dire plus poussées à travailler mais sur le trading et tout exetera là. Ton meilleur cas était de 3 € par jour si je me trompe pas mais du coup ouais voici il y a pas mieux, tu vois mais qui ne serait pas Régis sur sur la chance tu vois. Je pense que tu ne pense que tu te mets des limitations dans la tête
+
