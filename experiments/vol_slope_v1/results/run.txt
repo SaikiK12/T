@@ -1,0 +1,35 @@
+BTC, the side that is paid, after costs        1767 days:   +6.7 bp a day (t +0.61), deviation 482, skew -0.5, worst day -36%, best +38%; months: above zero 61%, worst -6590, best +5541
+ANSWER: UNDECIDED
+  before costs                                 1767 days:  +14.3 bp a day (t +1.34), deviation 482, skew -0.4, worst day -36%, best +39%; months: above zero 64%, worst -6108, best +5626
+  costs twice                                  1767 days:   -1.0 bp a day (t -0.09), deviation 483, skew -0.5, worst day -36%, best +37%; months: above zero 58%, worst -7073, best +5457
+  slope from the options, December 2024 on     668 days:   -3.1 bp a day (t -0.22), deviation 393, skew -0.0, worst day -18%, best +29%; months: above zero 55%, worst -6590, best +3490
+  slope rebuilt, before                        1099 days:  +12.6 bp a day (t +0.82), deviation 528, skew -0.6, worst day -36%, best +38%; months: above zero 65%, worst -6186, best +5541
+  2021                                         34 days:  +74.9 bp a day (t +1.54), deviation 293, skew -0.2, worst day -9%, best +8%; months: above zero 50%, worst +0, best +2547
+  2022                                         365 days:  +26.9 bp a day (t +0.95), deviation 637, skew -0.3, worst day -36%, best +38%; months: above zero 67%, worst -4802, best +5541
+  2023                                         365 days:  +17.7 bp a day (t +0.65), deviation 485, skew -0.9, worst day -27%, best +13%; months: above zero 75%, worst -6186, best +4341
+  2024                                         366 days:  -12.4 bp a day (t -0.54), deviation 444, skew -1.0, worst day -21%, best +14%; months: above zero 58%, worst -4943, best +2969
+  2025                                         365 days:   +7.1 bp a day (t +0.39), deviation 365, skew -0.7, worst day -17%, best +9%; months: above zero 58%, worst -4207, best +3490
+  2026                                         272 days:  -18.6 bp a day (t -0.77), deviation 440, skew +0.5, worst day -18%, best +29%; months: above zero 44%, worst -6590, best +3484
+  days short                                   1464 days:  +17.9 bp a day (t +1.49), deviation 442, skew -1.4, worst day -36%, best +15%; months: above zero 64%, worst -4522, best +5541
+  days long                                    299 days:  -48.0 bp a day (t -1.63), deviation 642, skew +1.2, worst day -26%, best +38%; months: above zero 38%, worst -2683, best +3484
+  always short                                 1767 days:  +22.1 bp a day (t +1.98), deviation 481, skew -1.4, worst day -39%, best +26%; months: above zero 66%, worst -4725, best +5541
+  the rule less always short                   1763 days:  -15.3 bp a day (t -1.54), deviation 529, skew +2.8, worst day -52%, best +77%; months: above zero 21%, worst -5340, best +7289
+  the index's next move for 1 of slope (all): +1.16 (error 0.28); 1 if the slope tells the truth, 0 if it is all premium
+  the index's next move for 1 of slope (options): +1.63 (error 0.32); 1 if the slope tells the truth, 0 if it is all premium
+ETH, the side that is paid, after costs        1767 days:   +9.5 bp a day (t +0.94), deviation 462, skew +0.2, worst day -35%, best +55%; months: above zero 58%, worst -5831, best +4804
+  before costs                                 1767 days:  +18.2 bp a day (t +1.83), deviation 463, skew +0.3, worst day -35%, best +57%; months: above zero 59%, worst -5507, best +4865
+  costs twice                                  1767 days:   +0.8 bp a day (t +0.08), deviation 464, skew +0.1, worst day -35%, best +54%; months: above zero 54%, worst -6155, best +4744
+  slope from the options, December 2024 on     668 days:   +0.3 bp a day (t +0.02), deviation 338, skew -0.1, worst day -15%, best +19%; months: above zero 50%, worst -5831, best +3337
+  slope rebuilt, before                        1099 days:  +15.1 bp a day (t +1.06), deviation 524, skew +0.2, worst day -35%, best +55%; months: above zero 62%, worst -4509, best +4804
+  2021                                         34 days: +115.9 bp a day (t +2.18), deviation 359, skew +1.0, worst day -5%, best +12%; months: above zero 50%, worst +0, best +3940
+  2022                                         365 days:  +10.6 bp a day (t +0.40), deviation 625, skew +1.1, worst day -35%, best +55%; months: above zero 67%, worst -3255, best +4804
+  2023                                         365 days:  +38.4 bp a day (t +1.64), deviation 479, skew -0.9, worst day -26%, best +17%; months: above zero 75%, worst -2445, best +3756
+  2024                                         366 days:  -17.2 bp a day (t -0.75), deviation 447, skew -0.7, worst day -26%, best +16%; months: above zero 42%, worst -4509, best +4216
+  2025                                         365 days:   -9.1 bp a day (t -0.58), deviation 342, skew +0.2, worst day -14%, best +19%; months: above zero 33%, worst -2300, best +2657
+  2026                                         272 days:  +16.8 bp a day (t +0.71), deviation 339, skew -0.6, worst day -15%, best +15%; months: above zero 78%, worst -5831, best +3337
+  days short                                   1165 days:  +13.1 bp a day (t +1.03), deviation 421, skew -1.5, worst day -35%, best +16%; months: above zero 51%, worst -3976, best +4804
+  days long                                    598 days:   +2.5 bp a day (t +0.14), deviation 536, skew +1.9, worst day -22%, best +55%; months: above zero 49%, worst -2384, best +4576
+  always short                                 1767 days:   +6.0 bp a day (t +0.56), deviation 463, skew -1.9, worst day -57%, best +21%; months: above zero 56%, worst -5629, best +4804
+  the rule less always short                   1763 days:   +3.3 bp a day (t +0.26), deviation 625, skew +3.5, worst day -44%, best +112%; months: above zero 33%, worst -4823, best +9410
+  the index's next move for 1 of slope (all): +0.94 (error 0.25); 1 if the slope tells the truth, 0 if it is all premium
+  the index's next move for 1 of slope (options): +1.10 (error 0.32); 1 if the slope tells the truth, 0 if it is all premium
