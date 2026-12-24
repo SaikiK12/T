@@ -597,7 +597,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (292)
+## Tools and everything else (294)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -683,6 +683,8 @@ line is the first line of the script's own docstring.
 - [`funding_events.py`](funding_events.py): Extreme-funding events on every Binance USD-M perp, as event legs for the qx engine (R273 fundext_v1).
 - [`funding_gap_map.py`](funding_gap_map.py): Design-gap map on the 2021-2026 funding panel (FUNDMATH, 2026-12-22).
 - [`gemini_intake.py`](gemini_intake.py): Take the Gemini agent's work into this repo without a conflict and without overwriting Claude's files.
+- [`gmxv1_build.py`](gmxv1_build.py): DYN2V1 (2026-12-24): decode GMX v1 Arbitrum position events and build the weekly account panel and cohorts.
+- [`gmxv1_fetch.py`](gmxv1_fetch.py): DYN2V1 (2026-12-24): GMX v1 Arbitrum position events from the public Arbitrum RPC, bounded before 2023-08-01.
 - [`handover.py`](handover.py): Hand-over tooling: what lives outside git, and how to get it back without Claude.
 - [`hedge_demand.py`](hedge_demand.py): Does insider unlock supply predict Kraken's perp discount? R862 hd_hedgedemand_v1 (HEDGEDEMAND unit, 2026-12-23).
 - [`hedge_map_fetch.py`](hedge_map_fetch.py): Kraken staking list 2023-2025 from Wayback snapshots, for HEDGEMAP (R868, 2026-12-23).
