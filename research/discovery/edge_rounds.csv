@@ -419,3 +419,4 @@ R932,x_revclimb_v1,FAIL,registry NULL,behaviour forced none,cex_perp dex_perp,be
 R586,twin_twice_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M614
 R587,new_shares_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,methods M615
 R588,token_sales_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M616
+R941,x_dyn2_v1,OPEN,running/pending,classic,dex_perp,classic|dex_perp,own title
