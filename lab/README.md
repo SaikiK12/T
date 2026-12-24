@@ -44,6 +44,8 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`dependent_null`](dependent_null.py): Finite dependent-mean controls and Monte Carlo tolerance calibration.
 - [`depth_replay`](depth_replay.py): R314 paired-depth replay with a same-state top-level capacity control.
 - [`deribit`](deribit.py): Deribit public clients for forward carry lanes: linear USDC perpetuals (API v2, no key).
+- [`dyn2`](dyn2.py): DYN2 (DYN2BUILD, 2026-12-24): execution engine for weekly weight paths over R933's experts.
+- [`dyn2pol`](dyn2pol.py): DYN2 (DYN2BUILD, 2026-12-24): the lane's pre-specified weekly policies over R933's 12 experts.
 - [`e_tsmom`](e_tsmom.py): Vol-targeted time-series momentum book on daily bars (lane e_tsmom_long, R800).
 - [`eea_execution`](eea_execution.py): Conditional CDE/Kraken displayed-depth costs; never fills, funding or a return.
 - [`eea_pair_capture`](eea_pair_capture.py): Bounded raw Coinbase CDE/Kraken observations; no rate normalization, signal or PnL.
@@ -74,6 +76,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`funding_prefix`](funding_prefix.py): Bounded model of pinned Lighter encoded funding, never an API cash decoder.
 - [`funding_values`](funding_values.py): Source-typed value observations and conservative funding-cash evidence.
 - [`gate`](gate.py): The go-real screen: one input to the owner's decision, never an order.
+- [`gmxv1`](gmxv1.py): GMX v1 (Arbitrum Vault 0x489ee077) position events: topics, decoding, pnl reconstruction, weekly panel.
 - [`hawkes`](hawkes.py): Self-exciting (Hawkes) point processes: likelihood, fit, simulation and a count estimator of the branching ratio n, plus a logit with day-clustered errors, for lane x_cascade_v1 (R870, ...
 - [`hometoken`](hometoken.py): R866 x_hometoken_v1 (HOMETOKEN, 2026-12-23): formulas for the home-venue token funding premium (M1261).
 - [`ict`](ict.py): ICT / smart-money concepts as mechanical, causal detectors on [T, S] bar arrays (one timeframe at a time).
