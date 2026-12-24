@@ -1,3 +1,5 @@
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -25,6 +27,12 @@ class Board(unittest.TestCase):
         rows = [{"row_id": "F1", "kind": "forecast", "forecast_id": "a"}, {"row_id": "F2", "kind": "resolve", "forecast_id": "a"},
                 {"row_id": "F3", "kind": "forecast", "forecast_id": "b"}]
         self.assertEqual(b.open_forecasts(rows), ["F3 b"])
+
+    def test_the_whole_board_prints(self):
+        """The functions passed while a wrong name stopped main() at section 4 (2026-12-24)."""
+        out = subprocess.run([sys.executable, "scripts/lab_board.py"], cwd=b.ROOT, capture_output=True, text=True)
+        self.assertEqual((out.returncode, out.stderr), (0, ""))
+        self.assertIn("## 6. Refresh queue", out.stdout)
 
 
 if __name__ == "__main__":
