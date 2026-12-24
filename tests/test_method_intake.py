@@ -78,6 +78,14 @@ class MethodIntakeTests(unittest.TestCase):
         self.assertEqual(audit(self.root)['summary']['errors'], 0)
         self.assertEqual(self.payload['methods'][0]['status'], 'blocked')
 
+    def test_registered_waits_for_its_read_and_an_unknown_word_fails(self):
+        self.queue[0]['status'] = 'REGISTERED'
+        self.save()
+        self.assertEqual(audit(self.root)['summary']['errors'], 0)
+        self.queue[0]['status'] = 'FROZEN'
+        self.save()
+        self.assertIn('QUEUE_STATUS_INVALID', self.codes())
+
     def test_duplicate_and_dangling_ids_fail(self):
         self.queue.append(copy.deepcopy(self.queue[0]))
         self.aliases[0]['queue_id'] = 'M999'

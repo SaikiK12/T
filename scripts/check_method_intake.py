@@ -22,7 +22,7 @@ from urllib.parse import urlsplit
 QUEUE = "registry/methods.csv"
 ALIASES = "registry/methods_aliases.csv"
 INTAKE = "research/intake/source_methods_20261020.json"
-QUEUE_STATES = {"UNTESTED", "BLOCKED", "PARTIAL", "TESTED", "N/A", "QUEUED"}
+QUEUE_STATES = {"UNTESTED", "BLOCKED", "PARTIAL", "TESTED", "N/A", "QUEUED", "REGISTERED"}   # REGISTERED: a frozen protocol waits for its read
 INTAKE_STATES = {"untested", "blocked", "partial", "null", "forward", "confirmed_original"}
 
 
