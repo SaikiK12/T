@@ -1,0 +1,22 @@
+later parts keep: used before 2025-04-01 0.121, used after 0.299
+MECHANISM all default refund       n  106 mean  +32.36% error  14.84 t +2.18 middle   -0.58% above zero   15% without the best  +18.71% without the three best  +10.01%
+  before 2025-04-01                n   63 mean  +54.88% error  19.35 t +2.84 middle   -0.56% above zero   24% without the best  +32.12% without the three best  +17.63%
+  after 2025-04-01                 n   43 mean   -0.62% error   1.67 t -0.37 middle   -1.23% above zero    2% without the best   -1.99% without the three best   -2.06%
+  with an opening                  n   68 mean  +51.14% error  20.22 t +2.53 middle   -0.54% above zero   24% without the best  +30.02% without the three best  +16.58%
+CoinTerminal                       n   56 mean  +18.40% error   9.64 t +1.91 middle   -0.64% above zero   12% without the best  +13.60% without the three best   +5.20%
+  before                           n   30 mean  +35.18% error  13.07 t +2.69 middle   -0.55% above zero   23% without the best  +26.66% without the three best  +11.13%
+  MONEY after                      n   26 mean   -0.97% error   0.05 t -21.28 middle   -1.23% above zero    0% without the best   -0.98% without the three best   -1.02%
+  MONEY after, with an opening     n   10 mean   -0.55% error   0.01 t -52.14 middle   -0.54% above zero    0% without the best   -0.56% without the three best   -0.56%
+MONEY: full places of 500 euros, 26 sales, euros a year above cash: unopened refunded, over the whole period -84 (error 4); unopened like the others, over the months of the list -86 (error 2); claimed 0 of 10 opened
+claimed if the free part alone pays n  106 mean  +30.67% error  14.61 t +2.10 middle   -0.58% above zero   10% without the best  +17.00% without the three best   +8.26%
+opened, without the refund right   n   68 mean  +19.20% error  24.51 t +0.78 middle  -35.29% above zero   29% without the best   -2.39% without the three best  -16.83%
+PLAIN all                          n   53 mean  +83.72% error  49.08 t +1.71 middle   +3.17% above zero   53% without the best  +53.04% without the three best  +29.56%
+  2024                             n    2 mean  +82.97% error  64.04 t +1.30 middle  +18.93% above zero  100% without the best  +18.93% without the three best   +0.00%
+  2025                             n   30 mean +131.72% error  84.10 t +1.57 middle   +3.17% above zero   57% without the best  +78.36% without the three best  +36.75%
+  2026                             n   21 mean  +15.22% error  11.71 t +1.30 middle   -3.98% above zero   43% without the best   +5.18% without the three best  -13.42%
+  known share, a place each        n   14 mean +263.57% error 151.20 t +1.74 middle  +58.12% above zero   64% without the best +154.69% without the three best  +66.43%
+  known share, by the euro really received: +89.13% ; average share received 0.260
+  of each euro asked               n   14 mean  +23.14% error  19.92 t +1.16 middle   +2.21% above zero   64% without the best   +7.61% without the three best   -6.34%
+  asking 2000 euros in each of them: +3769 euros a year above cash, the largest one +2618
+  if the unopened lost everything  n   62 mean  +57.05% error  42.09 t +1.36 middle   -5.34% above zero   45% without the best  +30.46% without the three best   +9.79%
+WORDS mechanism: PAYS | money: CEILING BELOW | plain: UNDECIDED

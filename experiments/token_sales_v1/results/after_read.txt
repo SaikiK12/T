@@ -1,0 +1,38 @@
+prices taken from an exchange: 40 of 53
+host's prices (frozen)             n   53 mean  +83.72% error  49.08 t +1.71 middle   +3.17% above zero   53% without the best  +53.04% without the three best  +29.56%
+exchange prices where known        n   53 mean  +75.79% error  50.10 t +1.51 middle   -0.61% above zero   49% without the best  +40.01% without the three best  +23.57%
+  2024                             n    2 mean  +97.36% error  73.09 t +1.33 middle  +24.27% above zero  100% without the best  +24.27% without the three best   +0.00%
+  2025                             n   30 mean +116.06% error  86.16 t +1.35 middle  +10.67% above zero   53% without the best  +53.30% without the three best  +23.84%
+  2026                             n   21 mean  +16.20% error  13.41 t +1.21 middle  -10.88% above zero   38% without the best   +5.68% without the three best  -12.87%
+  2025-01 to 2025-06               n    9 mean   -9.37% error  17.18 t -0.55 middle  -33.63% above zero   33% without the best  -26.55% without the three best  -54.56%
+  2025-07 to 2025-12               n   21 mean +169.81% error 131.46 t +1.29 middle  +32.85% above zero   62% without the best  +81.50% without the three best  +40.44%
+  2026-01 to 2026-05               n   16 mean   +3.57% error  11.00 t +0.32 middle  -12.82% above zero   31% without the best   -8.86% without the three best  -21.68%
+  2026-06 to 2026-09               n    5 mean  +56.63% error   0.83 t +68.51 middle  +26.47% above zero   60% without the best  +14.11% without the three best  -62.61%
+largest changes: [(-490, 'WCT'), (257, 'XPL'), (-122, 'FF'), (-104, 'TRUST'), (-32, 'BARD'), (27, 'ALIGN'), (23, 'FUEL'), (20, 'MON')]
+by demand (asked / raised), gain of a euro placed and of a euro asked, exchange prices:
+   UMBRA  MetaDAO           51.6 times  placed   +297.7%  asked    +5.77%   sale 2025-10-09 opened 2025-10
+   LOYAL  MetaDAO           30.4 times  placed     -2.2%  asked    -0.07%   sale 2025-10-21 opened 2025-10
+   FF     Buidlpad          28.2 times  placed   +604.4%  asked   +21.43%   sale 2025-09-23 opened 2025-09
+   MEGA   Sonar             27.8 times  placed    +60.9%  asked    +2.19%   sale 2025-10-30 opened 2026-04
+   YB     Kraken Launch     25.5 times  placed   +228.0%  asked    +8.94%   sale 2025-10-08 opened 2025-10
+   SQUID  Kraken Launch     23.9 times  placed   +155.2%  asked    +6.50%   sale 2026-07-03 opened 2026-08
+   BARD   Buidlpad          14.1 times  placed   +131.9%  asked    +9.37%   sale 2025-08-29 opened 2025-09
+   XPL    Sonar              7.5 times  placed  +1936.0%  asked  +259.51%   sale 2025-07-28 opened 2025-09
+   FUN    Kraken Launch      4.4 times  placed    -10.9%  asked    -2.46%   sale 2025-12-22 opened 2026-01
+   WCT    CoinList           3.9 times  placed    +63.5%  asked   +16.39%   sale 2025-02-11 opened 2025-04
+   CORN   Legion             1.5 times  placed    -60.8%  asked   -39.74%   sale 2025-02-03 opened 2025-03
+   INX    Sonar              1.4 times  placed    -42.4%  asked   -29.47%   sale 2026-01-10 opened 2026-01
+   SLC    Legion             1.4 times  placed    -37.4%  asked   -26.04%   sale 2025-01-11 opened 2025-01
+   MON    Coinbase           1.4 times  placed    +23.2%  asked   +16.14%   sale 2025-11-22 opened 2025-11
+of each euro asked                 n   14 mean  +17.75% error  19.73 t +0.90 middle   +5.77% above zero   64% without the best   -0.85% without the three best   -4.44%
+by the euro received +68.3%
+span 1.72 years; 2,000 euros asked each time: +2890 a year; without the largest -128
+  demand 0 to 2: euro asked        n    4 mean  -19.78% error  12.32 t -1.61 middle  -29.47% above zero   25% without the best  -31.75% without the three best  -39.74%
+  demand 2 to 1000000000: euro asked n   10 mean  +32.76% error  23.75 t +1.38 middle   +6.50% above zero   80% without the best   +7.56% without the three best   +4.32%
+FLOOR claimed 19 of 68 opened; by half 16 3 | gains above zero 16
+share of the FLOOR total from Seedify 63% from the first half 101%
+FLOOR by month: {'2024-10': (3, '-1%'), '2024-11': (14, '+38%'), '2024-12': (18, '+73%'), '2025-01': (14, '+116%'), '2025-02': (5, '-1%'), '2025-03': (9, '-1%'), '2025-04': (1, '-1%'), '2025-05': (7, '-1%'), '2025-06': (7, '-2%'), '2025-07': (4, '-1%'), '2025-08': (3, '-1%'), '2025-09': (7, '-6%'), '2025-10': (3, '+18%'), '2025-11': (8, '-1%'), '2025-12': (2, '-1%'), '2026-01': (1, '-1%')}
+FLOOR before opened 46 price at 12 h over the sale price: middle 1.78 above 1: 37 above 1/k: 34
+FLOOR after opened 22 price at 12 h over the sale price: middle 0.98 above 1: 10 above 1/k: 7
+
+second program (written from sections 3 and 4 of the protocol alone, run on the real list after the read): 159 gains of 159 counted ones found again, largest distance 5.0e-09

@@ -730,3 +730,8 @@ F1029,resolve,R941-T2-TID13,2026-12-24,,,experiments/x_dyn2_v1/FINDINGS.md,0,"Re
 F1030,resolve,R941-T3-ANY,2026-12-24,,,experiments/x_dyn2_v1/FINDINGS.md,0,Resolve of F1023 (p 0.06): T3 NULL. DMA minus TREND_ENS EXEC -21.3%/yr (t -1.01); TID13 minus TREND_ENS EXEC -18.0%/yr (t -1.23)
 F1031,resolve,R941-PICK-DYN,2026-12-24,,,experiments/x_dyn2_v1/FINDINGS.md,0,"Resolve of F1025 (p 0.45): the pick is TSMOM_30d (static; 2x EXEC Sharpe 0.64 on weeks 43-129, next TREND_ENS 0.07)"
 F1032,resolve,R941-T1a-SIGN,2026-12-24,,,experiments/x_dyn2_v1/FINDINGS.md,0,Resolve of F1026 (p 0.55): TID13 minus SM13 RAW 2x weeks 43-129 mean -34.5%/yr (negative)
+F695,resolve,R588-FLOOR,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,1,"Resolve of F690; refund right PAYS, t 2.18"
+F696,resolve,R588-BELOW,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,1,Resolve of F691; CoinTerminal CEILING BELOW
+F697,resolve,R588-ABOVE,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,Resolve of F692; not above
+F698,resolve,R588-PLAIN,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F693; UNDECIDED, t 1.71"
+F699,resolve,R588-LOSES,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F694; UNDECIDED, mean above cash"
