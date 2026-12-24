@@ -1,0 +1,8 @@
+nothing comes back, one draw for all lines: 300 worlds, 314 calls, 25 quarters; net -0.99, spread 1.84, error given 1.77, before costs +1.15; PAYS 0%, UNDECIDED 84%, DOES NOT PAY 16%
+   at a net gain of zero, t under 2.02 in 95% of them, under 2.21 in 97.5%; above the mark 2.0: 6.0%; PAYS, with the dead lines paid: 0.3%
+nothing comes back, one draw a line: 300 worlds, 317 calls, 25 quarters; net -0.98, spread 0.96, error given 1.03, before costs +1.13; PAYS 0%, UNDECIDED 55%, DOES NOT PAY 45%
+   at a net gain of zero, t under 1.80 in 95% of them, under 2.12 in 97.5%; above the mark 2.0: 4.0%; PAYS, with the dead lines paid: 0.0%
+0.25% of the distance comes back a day, one draw for all lines: 100 worlds, 348 calls, 25 quarters; net +2.47, spread 1.78, error given 1.71, before costs +5.05; PAYS 15%, UNDECIDED 85%, DOES NOT PAY 0%
+0.50% of the distance comes back a day, one draw for all lines: 100 worlds, 372 calls, 25 quarters; net +5.07, spread 1.74, error given 1.72, before costs +8.04; PAYS 54%, UNDECIDED 46%, DOES NOT PAY 0%
+0.75% of the distance comes back a day, one draw for all lines: 100 worlds, 389 calls, 25 quarters; net +7.32, spread 1.75, error given 1.73, before costs +10.65; PAYS 94%, UNDECIDED 6%, DOES NOT PAY 0%
+1.00% of the distance comes back a day, one draw for all lines: 100 worlds, 403 calls, 25 quarters; net +9.39, spread 1.71, error given 1.76, before costs +13.07; PAYS 100%, UNDECIDED 0%, DOES NOT PAY 0%

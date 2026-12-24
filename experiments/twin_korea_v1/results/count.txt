@@ -1,0 +1,20 @@
+part of a place that would go, middle of the line-days that fit: 0.47
+1655 days, 85 lines of two classes
+year | lines that fit on some day | line-days that fit | both classes quoted | round trip, middle by line: 10%, 50%, 90% | line-days 800 bp under the habit | of these, half of it pays the round trip | in lines
+2020 | 84 | 14891 | 0.98 | [156. 210. 287.] | 2035 | 2005 | 46
+2021 | 85 | 20529 | 0.99 | [146. 200. 274.] | 5824 | 5782 | 62
+2022 | 82 | 17288 | 0.99 | [155. 213. 308.] | 2792 | 2775 | 48
+2023 | 76 | 15425 | 0.99 | [147. 209. 316.] | 4280 | 4249 | 54
+2024 | 75 | 16148 | 0.99 | [146. 216. 328.] | 2460 | 2423 | 40
+2025 | 78 | 16482 | 0.99 | [148. 206. 339.] | 3731 | 3698 | 58
+2026 | 76 | 13169 | 0.99 | [151. 223. 330.] | 6164 | 6093 | 64
+moves of a gap above 1500 bp from one day with both classes to the next, size only, on lines that fit: 694, on days a right goes off 13; by year {'2020': 233, '2021': 132, '2022': 52, '2023': 92, '2024': 51, '2025': 88, '2026': 46}
+of the size of a split or of a change of quotation, give or take 300 bp: [] | above 5,000 bp: []
+the spread guessed, middle and mean over the days with a trade, and its mean in steps of the price; a study of the exchange's books has 1.8 steps for the most traded shares of 2020, 2.2 to 2.5 for the others
+2020 | ordinary shares: 43 and 46 bp, 2.7 steps | preference shares: 87 and 99 bp, 5.3 steps
+2021 | ordinary shares: 33 and 34 bp, 1.9 steps | preference shares: 76 and 84 bp, 4.8 steps
+2022 | ordinary shares: 39 and 43 bp, 2.4 steps | preference shares: 95 and 109 bp, 6.0 steps
+2023 | ordinary shares: 38 and 41 bp, 3.5 steps | preference shares: 95 and 117 bp, 9.9 steps
+2024 | ordinary shares: 38 and 43 bp, 3.7 steps | preference shares: 92 and 116 bp, 10.3 steps
+2025 | ordinary shares: 40 and 43 bp, 3.7 steps | preference shares: 86 and 115 bp, 10.7 steps
+2026 | ordinary shares: 42 and 47 bp, 4.2 steps | preference shares: 97 and 122 bp, 10.9 steps

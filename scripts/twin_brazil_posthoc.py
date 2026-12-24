@@ -5,6 +5,7 @@
     python scripts/twin_brazil_posthoc.py after > experiments/twin_brazil_v1/results/after.txt       # a minute and a half; written after the last look, opens 2020 to 2026
     python scripts/twin_brazil_posthoc.py formula > experiments/twin_memory_v1/results/formula.txt   # a minute; the same
     python scripts/twin_brazil_posthoc.py fills > experiments/twin_brazil_v1/results/fills.txt       # a minute; asked by the readers of the results: four ways to pass the order
+    python scripts/twin_brazil_posthoc.py spread > experiments/twin_korea_v1/results/spread.txt      # half a minute; which formula guesses a spread where the quotes are real, for R585 where there are none
 
 Net gain of a day out = what the gap gives back in a day, less the cost of a call spread over the days it lasts: net(N) = g(N) - C / H(N), N closes of memory. A habit that forgets
 walks towards the price and closes the call without a gain, so H grows with N; a habit that never forgets waits for a level that may be gone, so g can fall with N.
@@ -413,5 +414,45 @@ def fills() -> None:
         print(f"   {lab}: {lived(five, 5)} | {shape(five, 5)}")
 
 
+REAIS = {2005: 3.04, 2008: 2.67, 2010: 2.33, 2012: 2.51, 2014: 3.12, 2016: 3.86, 2018: 4.31, 2020: 5.89, 2021: 6.38, 2022: 5.44, 2023: 5.40, 2024: 5.83, 2025: 6.30}      # for a euro, a year's average, from memory: 10% of error moves K by 3%
+
+
+def quoted(y: int) -> np.ndarray:
+    """By share and piece of 63 days it traded: mean closing spread (at most 50%), volatility, euros a day, and the share of days of the market without a move of its price."""
+    by = collections.defaultdict(dict)
+    for r in B.rows(y, y):
+        by[r["code"]][r["date"]] = [float(r[k]) for k in ("last", "bid", "ask", "value")]
+    days, out = sorted({d for q in by.values() for d in q}), []
+    for q in by.values():
+        at = sorted(q)
+        for s in range(0, len(at) - 40, 63):
+            w = np.array([q[d] for d in at[s:s + 63]])
+            ok = (w[:, 1] > 0) & (w[:, 2] >= w[:, 1])
+            if ok.sum() < 30 or w[:, 0].min() <= 0:
+                continue
+            move = np.clip(np.diff(np.log(w[:, 0])), -0.3, 0.3)
+            long = days.index(at[min(s + 62, len(at) - 1)]) - days.index(at[s])                      # days of the market between the first and the last
+            out.append((np.minimum(np.log(w[ok, 2] / w[ok, 1]), 0.5).mean(), np.sqrt((move ** 2).mean()), w[:, 3].sum() / len(w) / REAIS[y], 1 - np.count_nonzero(move) / long))
+    a = np.array(out)
+    return a[(a[:, 0] > 0) & (a[:, 1] > 0) & (a[:, 2] > 3000)]
+
+
+def spread() -> None:
+    """Kyle and Obizhaeva: spread = K x volatility x (volatility x euros a day)^(-1/3)? And Fong, Holden and Trzcinka: 2 x volatility x N^-1((1 + share of days without a move) / 2)?"""
+    from statistics import NormalDist
+    print("year | shares and pieces of 63 days | exponent fitted, usual error in logs, share explained | K when the exponent is 1/3 | the other formula ÷ the real spread, by mean: under 100,000 euros a day, above")
+    every = []
+    for y in REAIS:
+        s, vol, v, still = quoted(y).T
+        X = np.column_stack([np.ones(len(s)), np.log(vol * v)])
+        b, *_ = np.linalg.lstsq(X, np.log(s / vol), rcond=None)
+        e = np.log(s / vol) - X @ b
+        fht = 2 * vol * np.array([NormalDist().inv_cdf(min((1 + z) / 2, 0.9999)) for z in np.maximum(still, 0)])
+        every.append(len(s))
+        print(f"{y} | {len(s)} | {-b[1]:.2f}, {e.std():.2f}, {1 - e.var() / np.log(s / vol).var():.0%} | {np.exp(np.mean(np.log(s / vol) + np.log(vol * v) / 3)):.1f} | "
+              + ", ".join(f"{fht[m].mean() / s[m].mean():.2f}" for m in (v < 1e5, v >= 1e5)), flush=True)
+    print(sum(every), "shares and pieces in all")
+
+
 if __name__ == "__main__":
-    {"seen": seen, "pieces": pieces, "after": after, "formula": formula, "fills": fills}[sys.argv[1]]()
+    {"seen": seen, "pieces": pieces, "after": after, "formula": formula, "fills": fills, "spread": spread}[sys.argv[1]]()
