@@ -1,0 +1,111 @@
+# R586 `twin_twice_v1`: a rare share bought with cash when it is cheap twice, on Brazilian shares nobody here has looked at
+
+**Status: frozen when `PREREG.sha256` exists.** Written 2026-12-24, before any gain of these shares was computed; a critic and a second program, written from these words alone, come before the freeze (section 11).
+Code `scripts/run_twin_twice.py`, which uses the market of `scripts/run_twin_brazil.py` (R582, frozen); tests `tests/test_twin_twice.py`. Method M614, register row TWIN8, dossier [twin_prices.md](../../docs/methods/twin_prices.md).
+The owner's subject: strategies that move with the market, and price gaps.
+
+Names: a company with several listed classes has an **ordinary** share, the most traded one, and **rare** shares, the others. A **place** is a fifth of the money.
+
+## 0. What is already known
+- **The rule paid twice out of three, but little.** A rare share 800 bp or more under its habit, given back at the habit: Brazil +2.76 bp a day of a whole place out (error 0.76) on 1995-2002 and 2008-2026 ([R582](../twin_brazil_v1/FINDINGS.md)); a habit of 125, 250 and 500 closes beats all the past since 2020 ([R583](../twin_memory_v1/FINDINGS.md)); Korea undecided, +2.70 (2.36) ([R585](../twin_korea_v1/FINDINGS.md)).
+  On all the money of five places cut by the size of their moves, Brazil gives **+0.80 bp a day (0.35), 2.0% a year**: the places stand empty or half empty most of the time, and each call pays four orders.
+- **What I looked at to get more out of it, all on years already read** (Brazil 1995-2026, Korea 2020-2026, the owner's pairs 2010-2026): about 190 versions in eight scratch programs, on 2026-12-24. Four changes were kept: whole places instead of cut ones; money that comes from cash, so two orders a call and not four; a place held until the distance is gone; and **only rare shares that also stand under the ordinary one, "cheap twice".**
+  The version written down before the first look (cut places, moves to wider gaps, three markets together) made +4.99 (1.52). The rule below, by its own code (`results/learn.txt`):
+
+| Brazil, lines already read, bp a day of all the money (error) | |
+|---|---:|
+| **the rule: whole places, cheap twice, held to the end** | **+5.85 (0.98)** |
+| 1995-2002, 2003-2007, 2008-2019, 2020-2026 | +4.35 (1.73), +6.12 (1.62), +4.83 (1.17), +9.20 (3.34) |
+| every rare share 800 bp under its habit | +4.65 (1.12) |
+| only those that stand above the ordinary one | +0.02 (0.86) |
+| the average rare share, before costs | +1.07 (0.48) |
+
+  These numbers choose the rule; they prove nothing. "Cheap twice" was found by looking (a regression first, then the grid), so part of the step from 4.65 to 5.85 is luck.
+- **Why it can be true.** Two things pull a gap: its habit (0.34% of the distance a day, t 5.8, all markets read) and the price of the ordinary share (0.056%, t 3.9; 0.12% when the rare share is 400 bp or more under its habit). The two shares are paid nearly the same dividend. A rare share under both is pulled the same way twice; a rare share far above the ordinary one carries a premium for something else (votes, an offer, a craze), and that can die for good.
+- **In the field.** Ingolf Dittmann, 1998 ([paper](https://www.econstor.eu/bitstream/10419/77326/2/1998-40.pdf), read; published 2001): ten German companies with voting and non-voting shares; the gap has a long memory (d 0.5 to 0.8: it comes back, but around no fixed level); always holding the cheaper class of two companies, on years kept aside, beat the better class held by 43% in 6.4 years and 45% in 4.4 years, with 1% a change (14 and 15 changes; the narrower of two rules).
+  Jörg Breitung, Christian Wulff, 2001 ([abstract](https://ideas.repec.org/a/bla/germec/v2y2001i4p419-434.html)): little evidence that a wide gap comes back faster in proportion than a narrow one. Nobody found who splits the gaps by the side of the ordinary share.
+- **In the lab:** `seen_rounds.py --pages` (2026-12-24) on voting premium, dual class, parity, tag along, Novo Mercado, unification, 1986, COTAHIST: only the pages of R581 to R585.
+- **Seen of the shares to be read, before this page:** dates, numbers of lines, quotes, costs, sizes of moves without their sign, numbers of calls, how long places stay out and how many end back at the habit, shut, without quotes or still held (`results/count.txt`). No gain and no sign.
+  In 2003-2007 R582's learning had tried a lower limit of 30,000 reais: only errors were printed.
+
+## 1. Question, mechanism, worth
+- **Question.** On shares never looked at, do five whole places that buy with cash the rare shares cheap twice, and sell them at the habit, gain more than the ordinary shares of the same companies, after the two orders at the exchange's own closing quotes?
+- **Who pays (assumed):** holders of a share without market maker who sell in a hurry, on days when nobody is there. **Who brings it back:** the same company's holders who switch, and buyers who look at the dividend.
+- **What keeps others out:** the size. The rare share trades 15,000 to 100,000 reais a day here (2,500 to 17,000 €): nothing for a fund, room for places of 400 €.
+- **Size, from measured inputs.** Rare shares gave back 0.30 to 0.64% of their distance a day on every window read. Put at 0.5% in the real dates, costs and sizes of moves of these very shares, the rule makes **{W50} bp a day of all the money**; at 0.25%, {W25} (section 6).
+- **Worth.** 1 bp a day is 0.20 € on 2,000 €, beside 0.24 € for cash. Brazil at Interactive Brokers costs 0.10% an order in all, no minimum ([prices](https://www.interactivebrokers.ie/en/pricing/commissions-stocks.php)), and 5 or 20 dollars a month to keep shares there, its pages disagree ([other fees](https://www.interactivebrokers.ie/en/pricing/other-fees.php), [Brazil](https://www.interactivebrokers.ie/en/accounts/fees/B3Brazilstkfee.php)): 1.05 or 4.2 bp a day of 2,000 €. **It is not in the numbers below;** at 20 dollars it takes most of what a small account could gain.
+- **Why this one now** (P: my own, near the family's record; € a year on 2,000 €, assumed):
+
+| Work | P | € a year if true | hours | P × € ÷ hours |
+|---|---|---|---|---|
+| **This read** | 0.40 | 150 | 6 | 10 |
+| TWIN4, the paper lane with R582's small places | 0.30 | 40 | 6, then three years | 2 |
+| Scrip dividends with a discount in France (Isabel Feito-Ruiz, Luc Renneboog, Cara Vansteenkiste, 2020) | 0.15 | 60 | 7 | 1.3 |
+| Rights issues, the last days of trading of the right | 0.07 | 100 | 8, no data | 0.9 |
+
+  The lane needs its rule fixed first, and this read fixes it.
+
+## 2. Data
+- **Prices:** the Brazilian exchange's yearly files, 1986 to 1993 fetched on 2026-12-24, one every seven minutes, 1994 to 2026 held since R582: last trade, best bid and best ask at the close, value traded, number of the current dividend right. Private copy in the ignored folder `data/b3_twins/`; only statistics are committed. Companies that died are there.
+- **From a line of the file:** record 01, market 010 (cash), code of exactly five characters (inner spaces count, outer ones do not) ending in a digit from 3 to 8; prices are divided by the number of shares they are quoted for. The first word of the class field (a star read as a space) must be ON for 3, PN for 4, PNA for 5, PNB for 6, PNC for 7, PND for 8. A company is the first four characters. PETR is left out once the codes are linked (Petrobras, in R581's list); in set A its older code, PET, is kept.
+- **Two sets, never read:**
+  - **A, 1987-01-02 to 1993-12-31:** every line of two classes whose rare share trades at least 0.8 ten-thousandths of the market. Prices rose by 1 or 2% a day and the money of the country changed four times in those years, so in this set the **value** a share trades on a day is always its part, in ten-thousandths, of what all the kept shares trade that day (companies with one class included).
+    0.8 is 15,000 reais of 1995. The files of 1986 only teach the habits. Codes are those of the day, not linked.
+  - **B, 1995-01-03 to 2026-09-30:** the line-days on which the rare share trades from 15,000 reais a day to just under 100,000, below what R582 and all that followed asked for. The files of 1994 only teach. Codes of before 16 March 1998 are linked to today's by R582's `old_codes.csv`.
+- **Shut line-days.** A line read while it traded more than 100,000 reais may trade less later, with a place still in it. So a line of set B is shut from the day a place already looked at was opened to the eve of the day it was sold, for R582's two lists of trades and for every version printed by `learn` (`results/learn_seen.csv`). On a shut day nothing is bought, and a place already there is sold.
+- **What is missing:** dividends (a preference share under the ordinary one yields more, so this counts against the rule, 0.5 to 1 bp a day assumed); how many shares stand behind the closing quotes.
+
+## 3. The rule in full
+Each set is played alone, with its own five places, empty on its first day. Where these words and the code differ, the code holds. A **day** is any day on which a kept share has a line in the files.
+1. **Worth** of a share on a day it has a line: its last trade; raised to the bid if it is under it (when there is a bid), then lowered to the ask if it is above it (when there is an ask, not under the bid). A share has **quotes** when there is a bid and an ask not under it. **Cost to buy** = 10 bp + 10,000 × ln(ask ÷ worth); **to sell** = 10 bp + 10,000 × ln(worth ÷ bid).
+2. **Gap** of two classes of one company = 10,000 × ln(worth of one ÷ worth of the other), on days both have a line; between such days the last one holds.
+3. **Habit.** Every known gap gives the median of the last five. Habit = mean of three means of these medians, over the last 125, 250 and 500 (all there are when fewer), today's included. **Distance** = today's median less the habit, known from the 112th gap on; on a day without a gap the last one holds, ten days at most.
+4. **Which share, which line.** Over the last 125 days, today included (a day without a line counts as zero, the sum is always divided by 125), the ordinary share is the company's class that traded the most value (a tie: the lower digit). A line may be chosen when one of its two classes is the ordinary one, the other's value is in the limits of its set, and each of the two traded on 63 of those days at least, not always the same ones.
+5. **In,** at the close of day t, never on the last day: at the close of t − 1 the line may be chosen, the rare share's distance is −800 bp or less, and the last known gap, however old, has it **under the ordinary share** (at the same price is not under); on day t the line is not shut, the rare share has quotes, buying costs 500 bp at most, and half of the distance of t − 1 is more than that cost plus its usual cost to sell. **Usual cost,** on the last day it had quotes: the middle of the 125 known ones before that day (all there are when fewer, 20 at least).
+   The calls are taken from the one that leaves the most (half the distance less both costs) to the one that leaves the least (a tie: the order of the codes), while a place is free; one place a company at a time. It is a whole place, bought at the ask.
+6. **Out,** at the close of day t: at the close of t − 1 the distance, seen from the share held, is zero or more, and selling costs 500 bp at most on day t. The share held stays the same even if it becomes the ordinary one. On the 61st day in a row without quotes: sold at the last worth less 500 bp. On a shut day: sold at that day's bid, or at the usual cost without quotes, 500 bp if none is known. On the last day no order is sent: what is still held is closed at the usual cost, 500 bp if none is known.
+   Places are emptied before calls are taken, so a company sold on a day can be bought again that day.
+7. **Gain** of a day: the sum over the places held since the day before of the move of the gap in favour of the share held. The cost to buy is charged on the day it is bought, the cost to sell on the day it is sold.
+
+## 4. Measure and words
+- **The number:** bp a day of all the money = sum of the gains of both sets ÷ (5 × all their days, a place out or not). Error: the quarters of the year as independent pieces (ratio of sums, n ÷ (n − 1)).
+- **PAYS:** the number is above zero by {MARK} errors. **DOES NOT PAY:** +2 is excluded by the same margin (0.40 € a day on 2,000 €). **UNDECIDED:** neither. **The word must stand twice:** with every day, and without the move of the gap on the first day both classes trade after the number of the dividend right of either has changed; two different words make UNDECIDED. One look; the shares are then spent.
+- **What a PAYS would say:** the rule beats the ordinary shares of the same companies, at closing quotes, in sizes that a small account can trade. Not that it beats cash: the market's own move stays with whoever holds shares.
+
+## 5. Counts, no gain (`results/count.txt`)
+{COUNTS}
+
+## 6. False alarms and power
+The shares to be read, with the direction of every move of the gaps drawn at random by blocks of twenty days, one draw for all the lines (`results/worlds.txt`): dates, costs and sizes of moves are the real ones, what follows a distance is lost. In others, a share of the distance from the habit comes back each day.
+{WORLDS}
+
+- **What it cannot see.** Real errors can be larger than those of such worlds when gaps drift longer (1.6 times in Brazil's learning years). Coarse old prices, quotes for a few shares and a bonus given to one class only are in the worlds as sizes, not as traps.
+
+## 7. Read beside it, deciding nothing
+Each set alone; by year; without the best year, without the best company; before costs; a whole place out; the average rare share that may be chosen and the rule less that average; the trades, their ends and the six best and worst; every rare share under its habit; only those above the ordinary one; places that move to a wider gap; places cut by the swing; three and ten places; in at 600 and 1,200 bp; two and five days late; the quotes' costs twice and three times; the deepest fall; the rule without shut days, which is not a test.
+
+## 8. It failed because (written before)
+1. "Cheap twice" was luck: on these shares the ones above the ordinary share do as well.
+2. The quotes ate it: a thin share gives back its distance, and the bid of the way out takes half of it.
+3. Places filled up with shares that never came back: a company in trouble whose ordinary share is held up by its owner.
+4. In 1987-1993 prices have one or two figures and inflation ran at 1 to 2% a day: the gap is noise, the file has errors.
+5. Set B belongs to the same companies and years as the lines read: a common wave (1999, 2020 to 2022) would be in both, so it is less new than it looks. Set A alone is free of that.
+6. It passed, and nobody can trade it: the closing ask was for a hundred shares.
+
+## 9. Forecasts (`registry/forecasts.csv`)
+True gain near the measured speed (0.45), half of it (0.3), nothing (0.25); error a third larger than the worlds'.
+
+| Event | P | Why |
+|---|---|---|
+| F672: the read PAYS | 0.42 | 0.45 × 0.75 + 0.3 × 0.25 + 0.25 × 0.02; the family passes 14 to 43% of the time; what lifts it: four windows out of four above zero on the lines read, by the same code |
+| F673: the number is above zero | 0.84 | |
+| F674: the rule makes more than the same rule on the rare shares above the ordinary one | 0.75 | the second price is what is new here |
+| F675: before costs, the rule less the average rare share is above zero | 0.86 | it was at each look on three markets |
+
+## 10. What each answer changes
+- **PAYS:** the paper lane (TWIN4, R584) takes this rule as its main book on Brazil, Korea and the owner's pairs, thin lines included, and the owner reads its yield. No stake before paper proves it (AGENTS.md).
+- **UNDECIDED:** the lane still carries it beside R582's small places if the number is above zero (paper costs nothing); the dossier keeps the number and its error.
+- **DOES NOT PAY:** the lane keeps R582's rule; the dossier says that +5.85 was made by choosing.
+
+## 11. Before the freeze
+{BEFORE}
