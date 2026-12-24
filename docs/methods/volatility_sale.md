@@ -25,6 +25,9 @@
 | R751, R755 | one-day options over announcements; Saturday sold, Sunday bought | NULL; PARTIAL, small, 2026 reversed |
 | **R592** | R409's rule on SOL and XRP, hedge at the cost of a venue without fees; and only when dear by Corsi's formula | PAYS: +57.4 bp of the coins a week after costs (t 2.97, 94 weeks), XRP +101.0, SOL +14.2, nothing since April 2026; only when dear: −28.1 a week ([findings](../../experiments/vol_sale_v1/FINDINGS.md)) |
 | **R593** | the same on BTC, ETH, SOL, XRP, paper, Fridays from October 2026 | frozen; looks from 2027-07-05 and 2028-04-05 ([protocol](../../experiments/vol_paper_v1/PREREG.md)) |
+| **R594** | a contract on bitcoin's 30-day volatility paid the options' slope, held on the side that is paid | UNDECIDED: +6.7 bp a day of contract after costs (t 0.61), −3.1 since December 2024 ([findings](../../experiments/vol_slope_v1/FINDINGS.md)) |
+| **R595** | the index's week (sold Thursday to Saturday, held Saturday to Monday) on Bitfinex's two contracts | UNDECIDED after costs, +17.6 bp a day of contract (t 1.99), +6.5 in 2026; LEFT before costs, +49 (t 5.56) ([findings](../../experiments/vol_week_v1/FINDINGS.md)) |
+| **R596** | what a side costs on Hyperliquid's contract, crossing or waiting | recording; looks from 2027-01-25 and 2027-04-05 ([protocol](../../experiments/vol_cost_v1/PREREG.md)) |
 
 ## 4. The ladder
 | Rung | State |
@@ -49,3 +52,7 @@
   One look on R592's weeks, with takers' vega bought minus sold over 7 days: no help to a seller. On SOL and XRP (185 weeks) the gain before costs, as a share of the option's price, falls by 1.5% for +0.1 of net demand (t −2.11, all from XRP), while after costs the weeks of high demand make +64 bp against +45. Takers' orders of a week are not customers' positions: the paper's own variable was not tested.
 - The history server of Deribit keeps about two years (seen 2026-12-24): R409's option data can no longer be fetched again; its weekly rows are the record.
 - A sale is judged with its worst weeks: −628 (BTC) and −909 bp (ETH) of the coin in one week, that is −126 and −182 € for 2,000 € of coin.
+- **The week of a volatility index, and its formula** ([output](../../experiments/vol_week_v1/results/formula.txt), 2026-12-24). An index of constant length T loses a day at its near end and takes one at its far end: ln(index) moves by (variance that enters − variance that leaves) ÷ (2 × variance in the window). With 30 = 4 × 7 + 2, the day that enters is two weekdays later.
+  So the size falls as 1/T, hangs on T modulo 7, and lasts as long as week-ends stay quiet. Predicted before opening Cboe's files, and found: Friday to Monday the index of 9 days rises by 6.05% (error 0.50), that of 30 days by 1.62%, 93 days 0.46%, 180 days 0.15% (Monday × T: 54, 49, 43, 27; 80 if closed days were worth nothing).
+  On Deribit's index the seven days follow the coin's own quiet days (correlation 0.70 to 0.84); since 2024 the size is the formula's too (slope 0.91 and 0.99), before that about twice as large. Not explained: the fall of Thursday was three times the formula's in 2021-2023.
+  **Use:** a contract tied to such an index can be checked in one line: does its price know the day that enters? Bitfinex's did not ([R595](../../experiments/vol_week_v1/FINDINGS.md)). An option has a fixed date and no such week. Cost on Hyperliquid's contract: [R596](../../experiments/vol_cost_v1/PREREG.md).

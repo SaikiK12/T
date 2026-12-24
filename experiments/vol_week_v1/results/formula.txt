@@ -1,0 +1,10 @@
+Cboe's indices, 2011 to 2026-09-30, mean change of the log by day, % (error); Monday x T; the same predicted by A
+  VIX9D Mon +6.05 (0.50), Tue -0.69 (0.38), Wed -1.99 (0.42), Thu -0.58 (0.42), Fri -4.25 (0.44); +54; +80
+  VIX   Mon +1.62 (0.32), Tue -0.25 (0.25), Wed -0.52 (0.27), Thu +0.12 (0.27), Fri -1.34 (0.28); +49; +80
+  VIX3M Mon +0.46 (0.21), Tue -0.30 (0.16), Wed -0.17 (0.17), Thu +0.12 (0.17), Fri -0.39 (0.17); +43; +80
+  VIX6M Mon +0.15 (0.15), Tue -0.20 (0.11), Wed -0.09 (0.12), Thu +0.08 (0.12), Fri -0.11 (0.12); +27; +80
+Deribit's 30-day index, days that start at 09:00 UTC, bp; v is the coin's own squared hourly moves, the largest thousandth capped
+  BTC 2021-2023, Monday to Sunday: v 1.15 1.10 1.25 1.09 0.93 0.56 0.92; index +39 +38 -65 -299 -0 +85 +202 (error 42); A: -24 -17 -41 -14 +11 +73 +13 (slope 1.70, correlation 0.41); B: +17 -3 -52 -87 -2 +97 +31 (slope 2.12, correlation 0.81)
+  BTC 2024-2026, Monday to Sunday: v 1.28 1.14 1.13 1.21 0.95 0.37 0.91; index -25 -38 -34 -91 -80 +151 +116 (error 33); A: -46 -23 -22 -35 +8 +105 +14 (slope 1.46, correlation 0.79); B: -24 +12 -30 -140 -7 +151 +38 (slope 0.91, correlation 0.84)
+  ETH 2021-2023, Monday to Sunday: v 1.08 1.09 1.29 1.09 0.90 0.65 0.91; index +17 +25 -6 -241 -10 +48 +167 (error 41); A: -13 -14 -48 -14 +16 +58 +15 (slope 1.23, correlation 0.34); B: +35 +0 -64 -73 +1 +71 +29 (slope 1.62, correlation 0.70)
+  ETH 2024-2026, Monday to Sunday: v 1.22 1.09 1.08 1.18 0.94 0.47 1.02; index -72 -22 -25 -84 -43 +150 +96 (error 31); A: -37 -15 -14 -30 +11 +88 -3 (slope 1.73, correlation 0.82); B: -24 +16 -24 -118 +14 +125 +11 (slope 0.99, correlation 0.81)
