@@ -40,7 +40,7 @@ WORKFLOW = ROOT / ".github" / "workflows" / "kiro-forward-reads.yml"
 CARRY = ROOT / ".github" / "workflows" / "claude-carry-paper.yml"
 ACTIONLINT = Path("/projects/sandbox/tools/actionlint")
 LANE_DIRS = ["x_shortsel_v1", "x_euperps_v1", "x_onetrade_fwd_v1", "x_stepdecay_v1", "x_eueu_v1", "x_position_v1",
-             "x_revdyn_v1"]
+             "x_revdyn_v1", "x_dyn2_v1"]
 H, DAY = fr.H, fr.DAY
 
 SITECUSTOMIZE = '''
@@ -165,7 +165,8 @@ class TestPlanAndSkip(Scratch):
         st = fr.plan(self.root, now_ms=fr.utc_ms(2027, 6, 30, 1) - 1)
         self.assertEqual({s for s, _ in st.values()}, {"not_due"})
         st = fr.plan(self.root, now_ms=fr.utc_ms(2027, 6, 30, 1))
-        self.assertEqual([r for r, (s, _) in st.items() if s == "due"], ["R877", "R922", "R923", "R924", "R926", "R933"])
+        self.assertEqual([r for r, (s, _) in st.items() if s == "due"], ["R877", "R922", "R923", "R924", "R926", "R933",
+                                                                         "R941"])
         self.assertEqual(st["R878"][0], "not_due")
         st = fr.plan(self.root, now_ms=fr.utc_ms(2027, 7, 1), event="schedule")
         self.assertEqual({s for s, _ in st.values()}, {"due"})
@@ -175,8 +176,8 @@ class TestPlanAndSkip(Scratch):
 
     def test_plan_job_command_with_mocked_clock(self):
         out = self.tmp / "gh_output.txt"
-        for now, lanes in ((BEFORE, ""), (MID, "R877,R922,R923,R924,R926,R933"),
-                           (AFTER, "R877,R878,R922,R923,R924,R926,R933")):
+        for now, lanes in ((BEFORE, ""), (MID, "R877,R922,R923,R924,R926,R933,R941"),
+                           (AFTER, "R877,R878,R922,R923,R924,R926,R933,R941")):
             out.write_text("")
             r = self.sh(["scripts/kiro_forward_reads.py", "plan", "--event", "schedule", "--github-output"], now,
                         extra={"GITHUB_OUTPUT": str(out)})
@@ -190,7 +191,7 @@ class TestPlanAndSkip(Scratch):
                                  {"R877": (True, True, False), "R878": (False, False, False),
                                   "R922": (False, False, False), "R923": (True, True, False),
                                   "R924": (False, False, True), "R926": (True, False, False),
-                                  "R933": (False, False, False)}[x["lane"]])
+                                  "R933": (False, False, False), "R941": (False, False, False)}[x["lane"]])
             self.assertEqual(kv["broken"], "")
 
     def test_skip_logic(self):
@@ -227,7 +228,7 @@ class TestPlanAndSkip(Scratch):
             r = self.sh(["scripts/kiro_forward_reads.py", "plan", "--event", "schedule", "--github-output"], AFTER,
                         extra={"GITHUB_OUTPUT": str(out)})
             kv = dict(line.split("=", 1) for line in out.read_text().splitlines())
-            self.assertEqual((r.returncode, kv["lanes"], kv["broken"]), (0, "R923,R924,R926,R933", "R922"))
+            self.assertEqual((r.returncode, kv["lanes"], kv["broken"]), (0, "R923,R924,R926,R933,R941", "R922"))
         finally:
             for p in made:
                 p.unlink()
@@ -260,7 +261,8 @@ class TestFrozenCommands(Scratch):
         r = self.sh(["scripts/kiro_forward_rebuild.py", "contracts"], AFTER)   # the R924 job's step
         self.assertEqual(r.returncode, 0, r.stderr)
         expect = {"R877": fr.PREFLIGHT_EXIT, "R878": fr.PREFLIGHT_EXIT, "R922": fr.PREFLIGHT_EXIT,
-                  "R923": fr.PREFLIGHT_EXIT, "R924": fr.PREFLIGHT_EXIT, "R933": fr.PREFLIGHT_EXIT}
+                  "R923": fr.PREFLIGHT_EXIT, "R924": fr.PREFLIGHT_EXIT, "R933": fr.PREFLIGHT_EXIT,
+                  "R941": fr.PREFLIGHT_EXIT}
         for rid in fr.LANES:
             with self.subTest(lane=rid):
                 r = self.sh(["scripts/kiro_forward_reads.py", "run", "--lane", rid], AFTER)
