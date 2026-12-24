@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (328)
+## Run: one lane's frozen measurement (330)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -476,6 +476,8 @@ line is the first line of the script's own docstring.
 - [`run_x_onetrade_fwd.py`](run_x_onetrade_fwd.py): x_onetrade_fwd_v1 (R922): One Trading-long / Hyperliquid-short carry on rows nobody has seen (ONETRADE, 2026-12-23).
 - [`run_x_points.py`](run_x_points.py): x_points_v1 (R921, POINTS): did farming perp-DEX points programmes pay more than a hedged farm cost?.
 - [`run_x_position.py`](run_x_position.py): x_position_v1 (R926): does Kraken's long/short account count predict the Kraken-minus-Hyperliquid funding gap D, and does a side rule that uses it avoid CARRY_KHL's losing entries? (POSITION, ...
+- [`run_x_revclimb.py`](run_x_revclimb.py): R932 x_revclimb_v1 gate-0 read (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f5b61bc1).
+- [`run_x_revdyn.py`](run_x_revdyn.py): R933 x_revdyn_v1 gate 0 (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f0b8d8c8) and lab/revdyn.py.
 - [`run_x_revhl.py`](run_x_revhl.py): R931 x_revhl_v1 runner (REVERSE-2 track, REV2-READ 2026-12-23).
 - [`run_x_revtop.py`](run_x_revtop.py): R930 x_revtop_v1 runner (REVERSE track, REV-READ 2026-12-23).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
@@ -593,7 +595,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (288)
+## Tools and everything else (292)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -806,6 +808,10 @@ line is the first line of the script's own docstring.
 - [`repository_index.py`](repository_index.py): Query tracked repository metadata without importing runners or reading outcomes.
 - [`reserved_legs.py`](reserved_legs.py): Funding-onset event legs on the reserved 2020 rows, for reserved batch 1's R273 and R274 candidates (docs/GATES.md).
 - [`reserved_venue_table.py`](reserved_venue_table.py): qx spread symbol table for reserved batch 2 (R391): the long-tail contracts in the KuCoin, dYdX and Lighter `reserved/` folders (docs/GATES.md), matched with each other and with MEXC by base name.
+- [`rev3_data.py`](rev3_data.py): REVERSE-3 step 1 (REV3-DATA, 2026-12-24): bounded fetches and point-in-time panels for R932/R933.
+- [`rev3_fwd.py`](rev3_fwd.py): R933 x_revdyn_v1 forward T-FWD (REV3-PREREG, 2026-12-24): fetch and one-shot read, 2026-10-01..2027-06-29.
+- [`rev3_fwd_check.py`](rev3_fwd_check.py): R933 x_revdyn_v1: forward GMX frame check before the one-shot read (REV3-FIX, 2026-12-24; review finding 5).
+- [`rev3_power.py`](rev3_power.py): REVERSE-3 power before the freezes (REV3-PREREG, 2026-12-24): R932 T1 and R933 T-FWD.
 - [`rev_gmx_fetch.py`](rev_gmx_fetch.py): Bounded collection of GMX v2 (Arbitrum) per-trader histories for the REVERSE track, step 2 (REV-DATA, 2026-12-23).
 - [`rev_hl_fetch.py`](rev_hl_fetch.py): Bounded collection of Hyperliquid's pre-cut leaderboard captures for REVERSE-2, step 1 (REV2-DATA, 2026-12-23).
 - [`rev_map_probe.py`](rev_map_probe.py): Feasibility probes for the REVERSE track, step 1 (REV-MAP, 2026-12-23).

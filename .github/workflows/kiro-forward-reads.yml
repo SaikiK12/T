@@ -1,7 +1,9 @@
 name: Forward reads 2027 (Kiro)
 # The decisive forward reads of Kiro's wave-12 lanes, on or after their read dates, when no session may be running:
 # R877 x_shortsel_v1, R922 x_onetrade_fwd_v1, R923 x_stepdecay_v1, R924 x_eueu_v1, R926 x_position_v1 from
-# 2027-06-30T01:00Z and R878 x_euperps_v1 from 2027-07-01. scripts/kiro_forward_reads.py holds each lane's frozen
+# 2027-06-30T01:00Z and R878 x_euperps_v1 from 2027-07-01 (R933 x_revdyn_v1 is listed too, but it stops at its
+# preflight on a runner: its held inputs are in the lab's data pool, so its read runs on the lab host).
+# scripts/kiro_forward_reads.py holds each lane's frozen
 # commands and skip markers: a lane already read is skipped (the daily cron is idempotent), and a read step starts only
 # when its inputs cover the window (a frozen read marks itself started before it loads a row, so a read on an empty
 # root would burn the lane's only read). R877, R923 and R926 read R509's forward root data/xfund_eea_fwd: restored
