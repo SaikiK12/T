@@ -25,9 +25,9 @@
 | [Portage de financement crypto entre plateformes](#carry) | 112 | 9 | 8 | 21 | 39 | 35 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
-| [Événements et annonces](#events) | 31 | 1 | 3 | 14 | 4 | 9 |
+| [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 40 | 3 | 4 | 25 | 0 | 8 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 41 | 3 | 4 | 25 | 0 | 9 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
 | [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 19 | 0 | 3 | 8 | 3 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **418** | **16** | **51** | **155** | **80** | **116** |
+| **Total** | **420** | **16** | **51** | **155** | **80** | **118** |
 
 <a id="carry"></a>
 
@@ -242,6 +242,7 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R571 | [`squeeze_up_v1`](../../experiments/squeeze_up_v1) | SQ1: a crypto coin up more than 20% in 30 days whose shorts pay more than 5 bp a day; long 72 hours against a… | enregistré |
 | R876 | [`x_winddown_v1`](../../experiments/x_winddown_v1) | Gate-0 (seen data < 2026-10-01) dYdX v4 governance wind-downs: orderbook mid minus oracle into FINAL_SETTLEME… | nul |
 | R921 | [`x_points_v1`](../../experiments/x_points_v1) | Perp-DEX points-season base rate (M1244, seen data < 2026-10-01): point-in-time frame of 24 tokenless Derivat… | nul |
+| R588 | [`token_sales_v1`](../../experiments/token_sales_v1) | Public token sales, October 2024 to September 2026: does the right to be paid back after the opening make a p… | enregistré |
 
 <a id="flow"></a>
 
@@ -329,6 +330,7 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R585 | [`twin_korea_v1`](../../experiments/twin_korea_v1) | Korea, preference share against ordinary share of the same company, 85 pairs, July 2020 to September 2026: do… | enregistré |
 | R932 | [`x_revclimb_v1`](../../experiments/x_revclimb_v1) | How GMX v2 traders climbed, what came before their entries, how long a climb lasts (REVERSE-3): T1 decisive w… | nul |
 | R586 | [`twin_twice_v1`](../../experiments/twin_twice_v1) | Brazil, two classes of one company, on shares nobody here had looked at (1990-1993, and rare classes that tra… | enregistré |
+| R587 | [`new_shares_v1`](../../experiments/new_shares_v1) | Warsaw, 2002 to September 2026: the shares of a capital increase are quoted apart until they are registered,… | enregistré |
 
 <a id="charts"></a>
 

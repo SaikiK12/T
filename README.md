@@ -72,6 +72,7 @@ docs/                                870  reading guides, rules, method dossiers
 engine/                               12  the Rust qx execution engine
 experiments/                        5060  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 175  the Python library (`python -m lab`): engines, gates, registry, statistics
+lab/                                 176  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -82,6 +83,7 @@ research/                            505  received sources, research designs and
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
 scripts/                             864  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             863  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               644  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
@@ -512,6 +514,7 @@ Read by task, not the whole list.
   - [Hyperliquid top traders from 26 archived leaderboard captures, the GMX cross-check (REVERSE-2 track, R931 NULL): the top 100 by formation Sharpe stay positive but unproven the next year (mean +0.71, z 1.44, 95% interval -0.26 to +1.68, against GMX's -0.08 with -0.25 to +0.08) and beat matched look-alikes (+0.80, z 3.18) who were flat, not losing as on GMX; the dollar leaderboard did not pick later losers (+0.38, z 0.86; GMX -0.32); an extra 4.5 bp fee erases the margin of 10 unidentified accounts with 99% of the volume, not of the other 90 (+21.4M -> +20.2M USD); copy not tested; small start to top 1% 3 of 12,445 (2026-12-23, French summary)](docs/reviews/rev_hl_traders_20261223.md)
   - [How GMX traders climbed to the top, how long a climb lasts, and a weekly switch to the decoded strategy that is currently working (REVERSE-3 track, R932 NULL, R933 forward read on or after 2027-06-30T01:00Z): on fresh 2023-24 weeks the weekly top 100 do not beat matched look-alikes (h=1 -0.04 sd, t -0.64), in 2024-25 the edge fades in about a week, in 2025-26 the larger top accounts beat look-alikes in dollars for months (+93,223 USD over 26 weeks, t 3.99, half-life 12.5 weeks); climbers add to open positions and trade more with no more leverage (5.9x against 6.8x), and 49% of climbs hit a liquidation or a >50% drawdown within 13 weeks; public market state explains about 2% of their entries, and the 2024-25 pre-jump bets come from 5 climbs (information or luck, undecidable); the learned climber rule loses after costs (-1.8%/yr); TID13, which follows the climbing cohort's style mix (mostly long or short BTC/ETH), is the best of 6 switching rules on seen weeks (+50.8%/yr at 2x costs, +34.8% after tax against the Livret A's 1.70%, but t 0.55 against cash in 2025-26) (2026-12-24, French summary)](docs/reviews/rev_climb_dynamic_20261223.md)
   - [GMX v1 on Arbitrum 2021-08..2023-07, the out-of-time inputs for R933's TID (DYN2V1, data only): 1,808,727 position changes of 109,008 accounts from the public RPC, all blocks before 2023-08-01; weekly account panel in R933's format on a 100-week grid ending where R933's starts, top-1% membership and the TID cohort return series, no strategy statistic; realisedPnl reconstruction 99.7%, 20/20 receipts; weeks assigned by exact boundary blocks (5,799 changes, 0.32%, moved week), within-week timestamps interpolated (2026-12-24, French summary)](docs/reviews/gmxv1_data_20261224.md)
+  - [Back to basics, 2026-12-24: the five durable sources of a return, the small patient investor's advantage (capacity, patience, EU access), how long an edge lives (cause, decay base rate, live alarm), six assumptions questioned, and the card every new idea fills before a test](docs/reviews/back_to_basics_20261224.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

@@ -674,6 +674,7 @@ M1336,none,dex_perp,cex_perp,fallback,keyword:Hyperliquid,,TESTED,,R931
 M1337,liquidity,dex_perp,cex_perp,keyword:maker,keyword:Hyperliquid,,UNTESTED,,R931
 M1338,behaviour,dex_perp,cex_perp,keyword:Retail,keyword:Hyperliquid,,UNTESTED,,R931
 M613,none,cex_perp,,keyword:costs,default:core venue,,TESTED,,R585
+M614,none,cex_perp,,fallback,default:core venue,,TESTED,,R586
 M1344,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R933
 M1345,classic,cex_perp,,keyword:momentum,default:core venue,,REGISTERED,,R933
 M1346,none,dex_perp,,keyword:regime,keyword:GMX,,REGISTERED,,R933
@@ -684,4 +685,6 @@ M1340,none,dex_perp,cex_perp,keyword:SIZING,keyword:GMX,,TESTED,,R932
 M1341,forced,cex_perp,,keyword:liquidat,keyword:liquidat,,TESTED,,R932
 M1342,behaviour,cex_perp,,keyword:positioning,default:core venue,,TESTED,,R932
 M1343,behaviour,cex_perp,,keyword:retail,keyword:Binance,,TESTED,,R932
-M614,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R586
+M612,none,cex_perp,,fallback,default:core venue,,PARTIAL,,
+M615,liquidity,cex_perp,,keyword:quote,default:core venue,,TESTED,,R587
+M616,none,cex_perp,,fallback,default:core venue,,PARTIAL,,R588
