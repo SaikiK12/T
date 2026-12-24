@@ -1,7 +1,7 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-24T00:50:07.834337+00:00",
+ "updated": "2026-12-24T02:49:55.947072+00:00",
  "waiting": true,
  "ready": {
   "binance": 1.0,
@@ -9,6 +9,12 @@
   "kucoin": 0.998
  },
  "data": {
+  "kucoin": {
+   "files": 642,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 873,
    "failed": 3,
@@ -21,12 +27,6 @@
   },
   "gate": {
    "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "kucoin": {
-   "files": 642,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
