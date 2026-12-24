@@ -593,7 +593,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (287)
+## Tools and everything else (288)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -726,6 +726,7 @@ line is the first line of the script's own docstring.
 - [`measure_swap_drag.py`](measure_swap_drag.py): M586 (PROP2): what holding a position overnight at FTMO costs, in Sharpe, and what a slow trend book keeps after it.
 - [`measure_threshold_s1.py`](measure_threshold_s1.py): Register S1 (docs/reviews/open_questions.md, committed fc0d571f before this read): at 3x costs, does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs over ...
 - [`measure_trend_ticket.py`](measure_trend_ticket.py): PROP4: R573's trend book (Bitcoin and Ether, one to eight weeks) inside a prop firm's rules.
+- [`measure_twin_gap.py`](measure_twin_gap.py): The law of the gap between two shares of one company, on the three markets already read (Brazil 1995-2026, Korea 2020-2026, the owner's pairs 2010-2026).
 - [`measure_variance_ratio.py`](measure_variance_ratio.py): M589: on which horizon can following a move pay? Half of RV x (VR - 1) is what a book earns when it holds the move so far (docs/methods/same_day_trend.md).
 - [`measure_weekly_trend.py`](measure_weekly_trend.py): M590: does following a move of one to several weeks pay on the largest perps, dead coins included, funding and costs counted? Seen data only (Binance, 2020-01 to 2026-09).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...

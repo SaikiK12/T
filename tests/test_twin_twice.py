@@ -167,6 +167,37 @@ class Rule(unittest.TestCase):
         q = T.hold(M, D[0], D[-1])["trades"]
         self.assertNotIn("no quotes", [x["end"] for x in q])
 
+    def test_what_a_share_without_quotes_is_sold_for(self):
+        gone = {("AAAA3", t) for t in range(220, 330)}
+        M, D = shares({"AAAA3": FALL + [10.0] * 100, "AAAA4": [20.0] * (N + 100)}, hide=gone)
+        self.assertAlmostEqual(T.hold(M, D[0], D[-1], lost=5000.0)["trades"][0]["net"], -BUY - 5000, places=6)
+
+    def test_sixty_days_without_the_other_share(self):
+        """The ordinary share stops trading on day 220: days 220 to 280 are sixty-one without a gap of the day, and the rare one is sold at the bid of that day."""
+        gone = {("AAAA4", t) for t in range(220, 330)}
+        M, D = shares({"AAAA3": [10.0] * 200 + [8.0] * 130, "AAAA4": [20.0] * 330}, hide=gone, half=0.03)
+        q = T.hold(M, D[0], D[-1])["trades"]
+        self.assertEqual([(x["since"], x["to"], x["end"]) for x in q], [(D[203], D[280], "one share alone")])
+        self.assertAlmostEqual(q[0]["net"], -20 - ln(1.03, 1) - ln(1, 0.97), places=6)
+        back = {("AAAA4", t) for t in [*range(220, 260), *range(261, 300)]}                     # forty days, one day together, thirty-nine more: kept
+        M, D = shares({"AAAA3": [10.0] * 200 + [8.0] * 130, "AAAA4": [20.0] * 330}, hide=back)
+        self.assertEqual([x["end"] for x in T.hold(M, D[0], D[-1])["trades"]], ["still held"])
+
+    def test_bought_only_on_a_day_both_trade(self):
+        M, D = shares({"AAAA3": FALL, "AAAA4": [20.0] * N}, hide={("AAAA4", 203), ("AAAA4", 204)})
+        self.assertEqual([x["since"] for x in T.hold(M, D[0], D[-1])["trades"]], [D[205]])
+
+    def test_the_moves_above_1500_bp_are_kept_apart(self):
+        """Down on day 200, up by 2,231 bp on day 230 in one move, or in two of 1,116 and 1,115."""
+        b = T.hold(self.M, self.D[0], self.D[-1])
+        self.assertAlmostEqual(b["leap"].sum(), ln(10, 8), places=6)
+        self.assertEqual(list(np.where(b["leap"])[0]), [230])
+        self.assertAlmostEqual(T.money(B.less([b], "leap"))["mean"], (-BUY - SELL) / (5 * b["on"].sum()), places=9)
+        M, D = shares({"AAAA3": FALL[:230] + [80 ** 0.5] + [10.0] * (N - 231), "AAAA4": [20.0] * N})
+        self.assertEqual(T.hold(M, D[0], D[-1])["leap"].any(), False)
+        M, D = shares({"AAAA3": [10.0] * 200 + [8.0] * 20 + [6.0] * (N - 220), "AAAA4": [20.0] * N})
+        self.assertAlmostEqual(T.hold(M, D[0], D[-1])["leap"].sum(), ln(6, 8), places=6)          # a jump against the place is kept apart too
+
     def test_still_held_on_the_last_day(self):
         M, D = shares({"AAAA3": FALL[:225], "AAAA4": [20.0] * 225})
         b = T.hold(M, D[0], D[-1])
@@ -264,23 +295,50 @@ class Words(unittest.TestCase):
         try:
             T.word = lambda s: "PAYS" if s["mean"] > 0 else "UNDECIDED"
             w, s = T.verdict(b)
-            self.assertEqual(T.verdict([dict(b[0], off=0 * b[0]["off"])])[0], "PAYS")
+            self.assertEqual(T.decide(s[0], s[0], dict(s[0], t=1.0)), "PAYS")
         finally:
             T.word = keep
         self.assertEqual(w, "UNDECIDED")
         self.assertAlmostEqual(s[1]["mean"], (-BUY - SELL) / (5 * b[0]["on"].sum()), places=9)
         self.assertEqual(s[0], T.money(b))
 
+    def test_the_word_must_stand_twice_and_in_the_newest_set(self):
+        s = lambda m, e: dict(mean=m, se=e, t=m / e)
+        good, bad, low = s(5.0, 1.0), s(1.0, 1.0), s(-3.0, 1.0)
+        self.assertEqual([T.decide(*x) for x in ((good, good, s(1.01, 1.0)), (good, good, s(0.99, 1.0)), (good, bad, good), (bad, good, good), (bad, bad, good), (low, low, low), (low, low, good), (low, bad, good))],
+                         ["PAYS", "UNDECIDED", "UNDECIDED", "UNDECIDED", "UNDECIDED", "DOES NOT PAY", "DOES NOT PAY", "UNDECIDED"])
+
+    def test_three_numbers_by_hand(self):
+        """Two sets of one quarter-long book each: the third number is the second set alone, and every day of the five places counts."""
+        D = [f"2001-{m:02d}-0{d}" for m in (1, 4, 7) for d in (1, 2)]
+        one = dict(days=D, on=np.ones(6, bool), gain=np.array([10.0, 0, 20, 0, 30, 0]), off=np.array([10.0, 0, 0, 0, 0, 0]), out=np.ones(6), places=5)
+        two = dict(one, days=[d.replace("2001", "2002") for d in D], gain=np.array([1.0, 0, 2, 0, 3, 0]), off=np.zeros(6))
+        w, s = T.verdict([one, two])
+        self.assertEqual([round(x["mean"], 9) for x in s], [round(66 / 60, 9), round(56 / 60, 9), round(6 / 30, 9)])
+        self.assertEqual([x["quarters"] for x in s], [6, 6, 3])
+
     def test_what_was_already_looked_at(self):
         x = T.already()
         n = sum(map(len, x.values()))
         with open(T.LANE / "results" / "learn_seen.csv") as fh:
             mine = list(csv.DictReader(fh))
-        self.assertEqual(n, 506 + len(mine))
+        self.assertEqual(n, 302 + 434 + 72 + 79 + len(mine))
         self.assertTrue(all(a <= z for v in x.values() for a, z in v))
         with open(T.LANE / "results" / "learn_trades.csv") as fh:
             for r in csv.DictReader(fh):
                 self.assertIn((r["in"], r["out"]), x[r["first"], r["other"]])
+
+
+class Worlds(unittest.TestCase):
+    def test_made_up_gaps_start_where_the_real_ones_do(self):
+        """Same size of every move, same distance as R582's worlds, and the first gap is the real one."""
+        M, D = shares({"AAAA3": FALL, "AAAA4": [20.0] * N}, hide={("AAAA3", 0)})
+        W, V = (f(M, np.random.default_rng(5), 0.0, False) for f in (T.turned, B.turned))
+        self.assertAlmostEqual(W.gap[1, 0], ln(10, 20), places=9)
+        self.assertEqual(V.gap[1, 0], 0.0)
+        np.testing.assert_allclose(np.abs(np.diff(W.gap[1:, 0])), np.abs(np.diff(M.gap[1:, 0])), atol=1e-9)
+        np.testing.assert_allclose(W.dist, V.dist, atol=1e-6)
+        self.assertTrue(np.isnan(W.gap[0, 0]))
 
 
 class Average(unittest.TestCase):
@@ -292,6 +350,7 @@ class Average(unittest.TestCase):
             calls = np.array([[True, True], [False, True], [False, False], [True, True]])
             shut = np.zeros((4, 2), bool)
         self.assertEqual(list(T.average(M, None)), [0.0, 50.0, 40.0, 0.0])
+        self.assertEqual(list(T.average(M, None, 99.0)), [0.0, 0.0, 40.0, 0.0])                # the move of 100 left out: the other share alone, which did nothing
         M.shut[0, 0] = True
         self.assertEqual(list(T.average(M, None)), [0.0, 0.0, 40.0, 0.0])
 
