@@ -1,13 +1,14 @@
 """Forward reads of 2027 (FWDREADS, wave 12): which frozen lane read is due, its exact commands, its skip markers.
 
 .github/workflows/kiro-forward-reads.yml runs this daily from 2027-06-30 to 2027-07-31. Six frozen lanes are read
-once each, on or after their read date, by their own frozen scripts (never edited here):
+once each, on or after their read date, by their own frozen scripts (never edited here; R933 added by REV3-PREREG):
 - R877 x_shortsel_v1    run_x_shortsel.py forward (R509's root + warm-up archive rows)       from 2027-06-30T01:00Z
 - R878 x_euperps_v1     euperps_fetch.py forward, then run_x_euperps.py read                  from 2027-07-01T00:00Z
 - R922 x_onetrade_fwd_v1 onetrade_fwd_fetch.py, then run_x_onetrade_fwd.py read               from 2027-06-30T01:00Z
 - R923 x_stepdecay_v1   run_x_stepdecay.py forward, then x_stepdecay_forward_label.py          from 2027-06-30T01:00Z
 - R924 x_eueu_v1        eueu_fetch.py forward --pair kraken_onetrading, then run_x_eueu.py read from 2027-06-30T01:00Z
 - R926 x_position_v1    run_x_position.py forward-fetch, then forward (R509's root)             from 2027-06-30T01:00Z
+- R933 x_revdyn_v1      rev3_fwd.py fetch, then rev3_fwd.py read (needs the lab's held data)  from 2027-06-30T01:00Z
 
 Skip logic (idempotent daily cron). A read step is pending while its frozen script's own start marker is absent,
 done when its output file exists, and BROKEN when the marker exists without the output (the frozen script refuses a
@@ -88,6 +89,7 @@ class Lane:
     warm: bool = False                        # needs archive rows 2026-08-15..2026-09-30 under data/allvenue_funding
     contracts: bool = False                   # needs data/allvenue_funding/kraken/contracts.csv
     sources: dict = field(default_factory=dict)
+    needs: tuple = ()                         # data folders that must exist before any step (not on a runner)
 
     @property
     def path(self):
@@ -124,6 +126,11 @@ LANES = {
         Step("T3 read", ["scripts/run_x_position.py", "forward", *ROOT_ARGS, "--pos", "data/position_fwd_20270630",
                          "--layout", "carrylane"], "read", "results/.forward_read_started", "results/forward.json")],
         root=True, sources={"data/position_fwd_20270630": "Kraken futures analytics long-short-info (public)"}),
+    "R933": Lane("R933", "x_revdyn_v1", READ_0630, [
+        Step("fetch", ["scripts/rev3_fwd.py", "fetch"], "fetch", fetched="data/rev3_fwd_20270630"),
+        Step("read", ["scripts/rev3_fwd.py", "read"], "read", "results/.fwd_read_started", "results/forward.json")],
+        sources={"data/rev3_fwd_20270630": "data.binance.vision monthly zips (BTCUSDT, ETHUSDT), GMX Subsquid indexer"},
+        needs=("data/rev3_gmx_20261224",)),
 }
 
 
@@ -271,6 +278,10 @@ def run(rid, root=ROOT, now_ms=None, py=sys.executable, runner=subprocess.run, l
         log(f"{rid} SKIP {st}: {detail}")
         return 0 if st in ("read", "not_due", "expired") else 4
     pending = [s for s in lane.steps if s.kind == "read" and step_state(root, lane, s) == "pending"]
+    miss = [d for d in lane.needs if not (Path(root) / d).is_dir()]
+    if miss:                                  # e.g. R933 on a runner: its held inputs live in the lab's data pool
+        log(f"{rid} PREFLIGHT: missing {', '.join(miss)}; run this lane where they exist (no step started)")
+        return PREFLIGHT_EXIT
     first_read = lane.steps.index(pending[0])
     for i, s in enumerate(lane.steps):
         if s.kind == "fetch" and i > first_read:

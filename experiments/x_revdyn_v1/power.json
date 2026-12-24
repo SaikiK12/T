@@ -1,0 +1,29 @@
+{
+ "forward_weeks": 39,
+ "lane": "x_revdyn_v1",
+ "mde80_annualized_sharpe_of_difference": 3.3204302181136374,
+ "mde80_per_year_simple": {
+  "ew_minus_expert_median": 1.474032448468938,
+  "ew_minus_expert_p25": 1.2846988308157097,
+  "expert_minus_cash_median": 1.6782564244809093,
+  "pairwise_median": 2.154214612870584
+ },
+ "nw_lag": 4,
+ "rid": "R933",
+ "sd_week_ew_minus_expert": {
+  "median": 0.06156175816823716,
+  "p25": 0.053654394666713026,
+  "p75": 0.07295158691683802
+ },
+ "sd_week_expert_minus_cash": {
+  "median": 0.07009100529333515,
+  "p25": 0.055404269269133194,
+  "p75": 0.07506548998064391
+ },
+ "sd_week_pairwise_expert_diff": {
+  "median": 0.08996900928318753,
+  "p25": 0.0791733492351839,
+  "p75": 0.10573150193099282
+ },
+ "what": "T-FWD noise: sd of weekly differences at 2x costs on pre and formation weeks 0..112 (dispersion only; no expert mean, Sharpe or ranking)"
+}
