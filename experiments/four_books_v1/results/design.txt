@@ -1,0 +1,19 @@
+weeks already read; every book was chosen on part of them
+  four venues' carry, December 2024 to September 2026: 9.00 bp a day = 1.80 euros on 2,000, less cash +7.79 (error 2.63, t +2.96); by book, bp a day: carry +2.91, weekend +1.84, trend +0.86, sale +3.39; 94 common weeks: worst -89 euros, best 195, above zero 70%, skew +1.8, largest fall 120
+    links between weeks: carry/weekend +0.00, carry/trend +0.01, carry/sale -0.01, weekend/trend +0.12, weekend/sale -0.27, trend/sale -0.07; swing of a week at these shares, bp: carry 96, weekend 85, trend 111, sale 100
+  Kraken + Hyperliquid's carry, December 2025 to September 2026: 10.84 bp a day = 2.17 euros on 2,000, less cash +9.63 (error 4.02, t +2.40); by book, bp a day: carry +3.42, weekend +0.75, trend +3.00, sale +3.67; 41 common weeks: worst -54 euros, best 151, above zero 71%, skew +1.4, largest fall 121
+    links between weeks: carry/weekend +0.26, carry/trend +0.12, carry/sale +0.01, weekend/trend +0.27, weekend/sale -0.16, trend/sale -0.15; swing of a week at these shares, bp: carry 22, weekend 86, trend 145, sale 94
+chance of each word; the size seen since December 2025, Kraken + Hyperliquid's carry, bp a week at these shares: carry 24, weekend 5, trend 21, sale 26
+  the size seen                                                  PAYS at 1 60.8%, STOP 0.1%, PAYS at 2 37.3%, UNDECIDED 1.9%, GONE 0.0%
+  half                                                           PAYS at 1 14.8%, STOP 4.1%, PAYS at 2 37.9%, UNDECIDED 38.7%, GONE 4.4%
+  a quarter                                                      PAYS at 1 3.9%, STOP 13.6%, PAYS at 2 12.6%, UNDECIDED 49.3%, GONE 20.6%
+  only cash                                                      PAYS at 1 1.5%, STOP 23.7%, PAYS at 2 4.8%, UNDECIDED 37.8%, GONE 32.2%
+  nothing                                                        PAYS at 1 0.7%, STOP 33.4%, PAYS at 2 1.8%, UNDECIDED 26.5%, GONE 37.7%
+  only the week-end purchase pays, three times the size seen     PAYS at 1 2.9%, STOP 16.0%, PAYS at 2 9.8%, UNDECIDED 47.3%, GONE 24.1%
+chance of each word; the size seen since December 2024, four venues' carry, bp a week at these shares: carry 20, weekend 13, trend 6, sale 24
+  the size seen                                                  PAYS at 1 44.2%, STOP 0.3%, PAYS at 2 48.1%, UNDECIDED 7.2%, GONE 0.2%
+  half                                                           PAYS at 1 9.4%, STOP 6.2%, PAYS at 2 29.3%, UNDECIDED 46.7%, GONE 8.4%
+  a quarter                                                      PAYS at 1 3.0%, STOP 16.2%, PAYS at 2 9.9%, UNDECIDED 47.4%, GONE 23.5%
+  only cash                                                      PAYS at 1 1.7%, STOP 23.4%, PAYS at 2 4.7%, UNDECIDED 38.6%, GONE 31.7%
+  nothing                                                        PAYS at 1 0.9%, STOP 31.9%, PAYS at 2 1.7%, UNDECIDED 26.7%, GONE 38.8%
+  only the week-end purchase pays, three times the size seen     PAYS at 1 12.4%, STOP 3.6%, PAYS at 2 31.0%, UNDECIDED 48.6%, GONE 4.3%

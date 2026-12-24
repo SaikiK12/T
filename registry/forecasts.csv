@@ -822,3 +822,6 @@ F783,forecast,R598-GOLD2,2026-12-24T22:10Z,R598 look 2: gold answers PAYS,0.40,e
 F784,forecast,R598-SHARES,2026-12-24T22:10Z,R598 look 3: the six shares answer PAYS,0.20,experiments/one_account_v1/PREREG.md:65,,
 F785,resolve,R598-GOLD1,2026-12-24,R598 look 1 read,,experiments/one_account_v1/FINDINGS.md:3,0,"Resolve of F781; -1.25 bp a day, t -1.33"
 F786,resolve,R598-GOLD1-NOT,2026-12-24,R598 look 1 read,,experiments/one_account_v1/FINDINGS.md:3,1,Resolve of F782
+F787,forecast,R599-LOOK1,2026-12-24T23:33Z,R599 look 1 answers PAYS,0.15,experiments/four_books_v1/PREREG.md:76,,
+F788,forecast,R599-BY2,2026-12-24T23:33Z,R599 answers PAYS by look 2,0.34,experiments/four_books_v1/PREREG.md:76,,
+F789,forecast,R599-STOP,2026-12-24T23:33Z,R599 look 1 answers STOP,0.10,experiments/four_books_v1/PREREG.md:76,,
