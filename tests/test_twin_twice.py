@@ -18,15 +18,17 @@ from test_twin_brazil import FALL, N, days, ln  # noqa: E402
 VALUE = {"AAAA3": 200_000, "AAAA4": 900_000}
 
 
-def shares(paths, value=VALUE, worth=100_000.0, below=float("inf"), half=0.005, hide=(), mute=()):
-    """paths: code -> last prices; value: traded a day, or a list; quotes `half` around the last price; hide: (code, day) without a line in the file; mute: with a trade and no quote."""
+def shares(paths, value=VALUE, worth=100_000.0, below=float("inf"), half=0.005, hide=(), mute=(), quotes=()):
+    """paths: code -> last prices; value: traded a day, or a list; quotes `half` around the last price; hide: (code, day) without a line in the file; mute: with a trade and no quote; quotes: (code, day) ->
+    last, bid, ask of that day."""
     D, out = days(max(map(len, paths.values()))), []
     for c, p in paths.items():
         for t, x in enumerate(p):
             if (c, t) not in hide:
                 v = value[c]
                 h = 1.0 if (c, t) in mute else half                                             # a bid of zero is no quote
-                out.append(dict(date=D[t], code=c, last=repr(x), bid=repr(x * (1 - h)), ask=repr(x * (1 + h)), value=str(v[t] if isinstance(v, list) else v), issue="1"))
+                p_, b_, a_ = quotes[c, t] if (c, t) in quotes else (x, x * (1 - h), x * (1 + h))
+                out.append(dict(date=D[t], code=c, last=repr(p_), bid=repr(b_), ask=repr(a_), value=str(v[t] if isinstance(v, list) else v), issue="1"))
     return T.Shares(out, worth, below), D
 
 
@@ -52,6 +54,29 @@ class Rule(unittest.TestCase):
         self.assertAlmostEqual(b["gain"][230], ln(10, 8), places=6)
         self.assertEqual(b["off"].any(), False)
         self.assertAlmostEqual(b["gain"][233], -SELL, places=6)
+
+    def test_the_yardstick_sits_in_the_middle_of_its_quotes(self):
+        """The ordinary share trades last at its ask the day the rare one is bought, at its bid the day it is sold: its last trade fell by a spread that nobody gained."""
+        spread = ln(20.1, 19.9)
+        for rare, other in (("AAAA3", "AAAA4"), ("AAAA4", "AAAA3")):
+            v = {rare: 200_000, other: 900_000}
+            M, D = shares({rare: FALL, other: [20.0] * N}, value=v, quotes={(other, 203): (20.1, 19.9, 20.1), (other, 233): (19.9, 19.9, 20.1)})
+            net = [T.hold(M, D[0], D[-1], **kw)["trades"][0]["net"] for kw in ({}, dict(last=True), dict(four=True))]
+            self.assertAlmostEqual(net[0], ln(10, 8) - BUY - SELL, places=6)
+            self.assertAlmostEqual(net[1], ln(10, 8) - BUY - SELL + spread, places=6)
+            self.assertAlmostEqual(net[2], ln(10, 8) - BUY - SELL - 20 - spread, places=6)
+            b = T.hold(M, D[0], D[-1], four=True)
+            self.assertAlmostEqual(b["gain"].sum(), net[2], places=6)
+            self.assertAlmostEqual(sum(b["trades"][0]["path"]), net[2], places=6)
+
+    def test_quotes_too_far_apart_give_no_middle(self):
+        """An ask of one and a half times the bid still gives a middle; a wider one is a filler: the last trade stays, and the four orders pay 500 bp for it."""
+        first = (ln(20.1, 20) + ln(19.9, 20)) / 2                                              # the middle, by ratio, the day the rare share is bought
+        for ask, mid, four in ((30.0, ln(30, 20) / 2, 10 + ln(30, 20) / 2), (30.1, 0.0, 510.0)):
+            M, D = shares({"AAAA3": FALL, "AAAA4": [20.0] * N}, quotes={("AAAA4", 233): (20.0, 20.0, ask)})
+            net = [T.hold(M, D[0], D[-1], **kw)["trades"][0]["net"] for kw in ({}, dict(four=True))]
+            self.assertAlmostEqual(net[0], ln(10, 8) - BUY - SELL - mid + first, places=6)
+            self.assertAlmostEqual(net[1], net[0] - (10 + ln(20.1, 19.9) / 2) - four, places=6)
 
     def test_all_the_money_counts_every_day_of_the_five_places(self):
         b = T.hold(self.M, self.D[0], self.D[-1])
@@ -183,9 +208,24 @@ class Rule(unittest.TestCase):
         M, D = shares({"AAAA3": [10.0] * 200 + [8.0] * 130, "AAAA4": [20.0] * 330}, hide=back)
         self.assertEqual([x["end"] for x in T.hold(M, D[0], D[-1])["trades"]], ["still held"])
 
-    def test_bought_only_on_a_day_both_trade(self):
+    def test_what_a_share_left_alone_does_counts(self):
+        """The ordinary share stops on day 220; the rare one falls from 8 to 6 on day 250: the loss shows the day it is sold, against the last worth of the ordinary one, in whichever class it is."""
+        for rare, other in (("AAAA3", "AAAA4"), ("AAAA4", "AAAA3")):
+            M, D = shares({rare: [10.0] * 200 + [8.0] * 50 + [6.0] * 80, other: [20.0] * 330}, value={rare: 200_000, other: 900_000}, hide={(other, t) for t in range(220, 330)})
+            b = T.hold(M, D[0], D[-1])
+            q = b["trades"]
+            self.assertEqual([(x["since"], x["to"], x["end"]) for x in q], [(D[203], D[280], "one share alone")])
+            self.assertAlmostEqual(q[0]["net"], ln(6, 8) - BUY - SELL, places=6)
+            self.assertAlmostEqual(b["gross"][280], ln(6, 8), places=6)
+            self.assertAlmostEqual(b["gain"].sum(), q[0]["net"], places=6)
+            self.assertAlmostEqual(sum(q[0]["path"]), q[0]["net"], places=6)
+            self.assertEqual(b["leap"].any(), False)
+
+    def test_bought_and_sold_only_on_a_day_both_trade(self):
         M, D = shares({"AAAA3": FALL, "AAAA4": [20.0] * N}, hide={("AAAA4", 203), ("AAAA4", 204)})
         self.assertEqual([x["since"] for x in T.hold(M, D[0], D[-1])["trades"]], [D[205]])
+        M, D = shares({"AAAA3": FALL, "AAAA4": [20.0] * N}, hide={("AAAA4", 233), ("AAAA4", 234)})
+        self.assertEqual([(x["to"], x["end"]) for x in T.hold(M, D[0], D[-1])["trades"]], [(D[235], "back")])
 
     def test_the_moves_above_1500_bp_are_kept_apart(self):
         """Down on day 200, up by 2,231 bp on day 230 in one move, or in two of 1,116 and 1,115."""
@@ -317,6 +357,15 @@ class Words(unittest.TestCase):
         self.assertEqual([round(x["mean"], 9) for x in s], [round(66 / 60, 9), round(56 / 60, 9), round(6 / 30, 9)])
         self.assertEqual([x["quarters"] for x in s], [6, 6, 3])
 
+    def test_the_years_as_pieces_by_hand(self):
+        """Three years of 30 (six days, five places) that made 60, 6 and nothing: mean 66/90, error root of (38² + 16² + 22²) x 3/2, over 90."""
+        D = [f"2001-{m:02d}-0{d}" for m in (1, 4, 7) for d in (1, 2)]
+        x = [dict(days=["2000-12-29"] + [d.replace("2001", y) for d in D], on=np.array([False] + [True] * 6), gain=np.array([1000.0, *g]), places=5)
+             for y, g in (("2001", (10, 0, 20, 0, 30, 0)), ("2002", (1, 0, 2, 0, 3, 0)), ("2003", (5, -5, 0, 0, 0, 0)))]
+        s = T.yearly(x)
+        self.assertAlmostEqual(s["mean"], 66 / 90, places=9)
+        self.assertAlmostEqual(s["se"], (2184 * 1.5) ** 0.5 / 90, places=9)
+
     def test_what_was_already_looked_at(self):
         x = T.already()
         n = sum(map(len, x.values()))
@@ -339,6 +388,10 @@ class Worlds(unittest.TestCase):
         np.testing.assert_allclose(np.abs(np.diff(W.gap[1:, 0])), np.abs(np.diff(M.gap[1:, 0])), atol=1e-9)
         np.testing.assert_allclose(W.dist, V.dist, atol=1e-6)
         self.assertTrue(np.isnan(W.gap[0, 0]))
+        M.mid[1][:, 0] = 7.0
+        self.assertTrue(M.own[0].any())
+        W = T.turned(M, np.random.default_rng(5), 0.0, False)
+        self.assertFalse(any(x.any() for x in W.mid + W.own))
 
 
 class Average(unittest.TestCase):
@@ -349,8 +402,12 @@ class Average(unittest.TestCase):
             side = np.array([[1, -1]] * 4)
             calls = np.array([[True, True], [False, True], [False, False], [True, True]])
             shut = np.zeros((4, 2), bool)
+            mid = (np.zeros((4, 2)), np.zeros((4, 2)))
         self.assertEqual(list(T.average(M, None)), [0.0, 50.0, 40.0, 0.0])
         self.assertEqual(list(T.average(M, None, 99.0)), [0.0, 0.0, 40.0, 0.0])                # the move of 100 left out: the other share alone, which did nothing
+        M.mid[1][1, 0], M.mid[0][2, 1] = 30.0, 10.0                                           # the middle of the first line's ordinary share 30 bp above its last trade, of the second's 10 bp
+        self.assertEqual(list(T.average(M, None)), [0.0, 35.0, 30.0, 0.0])
+        M.mid[1][1, 0], M.mid[0][2, 1] = 0.0, 0.0
         M.shut[0, 0] = True
         self.assertEqual(list(T.average(M, None)), [0.0, 0.0, 40.0, 0.0])
 

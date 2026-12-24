@@ -1,14 +1,14 @@
 What a small account can reach in Brazil. The rule of run_twin_twice.py on the lines R582 already read, once with every rare share and once with only those in the broker's public list of Brazilian products
 (www.interactivebrokers.ie, products and exchanges, B3, stocks: 397 codes, read 2026-12-24). A list of today holds living shares only, so the second number is hindsight. bp a day of all the money.
 rare shares that could be chosen since July 2026: 34 | in the broker's list 26 | not in it ['AXIA6', 'AXIA7', 'AZEV4', 'BPAC5', 'BSLI4', 'CEBR5', 'CEBR6', 'RENT4']
-all 2020 2026 5 places: +9.27 (error 3.35, t +2.76) | opened 63 | out 76%
-all 2020 2026 3 places: +10.35 (error 4.96, t +2.09) | opened 44 | out 87%
-all 2008 2019 5 places: +4.96 (error 1.16, t +4.26) | opened 109 | out 80%
-all 2008 2019 3 places: +5.00 (error 1.48, t +3.39) | opened 69 | out 88%
-in the list 2020 2026 5 places: +2.94 (error 1.66, t +1.77) | opened 45 | out 60%
-in the list 2020 2026 3 places: +4.02 (error 2.79, t +1.44) | opened 34 | out 75%
-in the list 2008 2019 5 places: +2.29 (error 0.81, t +2.81) | opened 68 | out 60%
-in the list 2008 2019 3 places: +3.49 (error 1.38, t +2.52) | opened 55 | out 77%
+all 2020 2026 5 places: +9.35 (error 3.31, t +2.82) | opened 63 | out 76%
+all 2020 2026 3 places: +10.45 (error 4.91, t +2.13) | opened 44 | out 87%
+all 2008 2019 5 places: +4.72 (error 1.18, t +4.00) | opened 109 | out 80%
+all 2008 2019 3 places: +4.76 (error 1.51, t +3.15) | opened 69 | out 88%
+in the list 2020 2026 5 places: +3.01 (error 1.65, t +1.83) | opened 45 | out 60%
+in the list 2020 2026 3 places: +4.04 (error 2.77, t +1.46) | opened 34 | out 75%
+in the list 2008 2019 5 places: +2.28 (error 0.83, t +2.75) | opened 68 | out 60%
+in the list 2008 2019 3 places: +3.40 (error 1.39, t +2.45) | opened 55 | out 77%
 Thin rare shares (15,000 to 100,000 reais a day) that may be chosen, by year; no gain here:
 2024 rare shares that may be chosen 28 in the broker's list 15 | line-days 3424 in the list 1827 | cheap twice: shares 8 in the list 5 line-days 317 in the list 224
    not in it: ['BEES4', 'BPAC5', 'BRIV3', 'BSLI4', 'CEBR5', 'CRPG6', 'DEXP4', 'IGTI4', 'INEP4', 'PTNT3', 'SNSY5', 'TRPL3', 'UNIP5']

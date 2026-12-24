@@ -7,8 +7,8 @@
     python scripts/run_twin_twice.py freeze          # fingerprints of the protocol, the code and the data
     python scripts/run_twin_twice.py run             # the read (needs PREREG.sha256, refuses a second time)
 
-Gaps and gains are in basis points (bp). A gain is what the rare share does above the most traded share of the same company, less the orders. The number that decides counts all the money of the five
-places every day, whether a place is out or not. What a command prints is kept in experiments/twin_twice_v1/results/.
+Gaps and gains are in basis points (bp). A gain is what the rare share does above the most traded share of the same company, that one taken at the middle of its closing quotes, less the orders. The number
+that decides counts all the money of the five places every day, whether a place is out or not. What a command prints is kept in experiments/twin_twice_v1/results/.
 """
 from __future__ import annotations
 
@@ -34,8 +34,9 @@ RAW = B.DATA / "raw"
 
 PLACES, ENTER, FAR, FEE = 5, 800.0, 500.0, 10.0                # places; bp under its habit; most an order may cost; broker 0.07% and exchange 0.03% an order
 SMALL, READ = 15_000.0, 100_000.0                              # reais traded a day by the rare class: the smallest taken, and the smallest R582 looked at
+WIDE = 1.5                                                     # quotes give a middle when the ask is at most this many times the bid: one step of price at 0.02 real; wider, the bid is a filler
 PART = 0.8                                                     # the same 15,000 reais of 1995, in ten-thousandths of what all these shares trade in a day, for the years of the old moneys
-OLD, NEW = ("1987-01-02", "1993-12-31"), ("1995-01-03", "2026-09-30")
+OLD, NEW = ("1990-01-02", "1993-12-31"), ("1995-01-03", "2026-09-30")
 SPENT = (("1995-01-03", "2002-12-31"), ("2003-01-01", "2007-12-31"), ("2008-01-02", "2019-12-31"), ("2020-01-02", "2026-09-30"))
 MARK, LEAST = 1.75, 2.0                                        # errors above zero for PAYS (`worlds`); bp a day of all the money: 0.40 euro a day on 2,000
 
@@ -54,7 +55,7 @@ def old() -> None:
         print(y, len(kept), "lines kept", len({r[0] for r in kept}), "days", flush=True)
 
 
-def before(first: int = 1986, last: int = 1993) -> list[dict]:
+def before(first: int = 1989, last: int = 1993) -> list[dict]:
     """The shares of the old moneys, under their codes of the day; value: ten-thousandths of what all of them traded that day."""
     out, total = [], collections.Counter()
     for y in range(first, last + 1):
@@ -77,16 +78,21 @@ class Shares(B.Market):
             B.WORTH = keep
         at, (T, n) = {d: i for i, d in enumerate(self.days)}, self.gap.shape
         col = {c: k for k, c in enumerate(sorted({c for x in self.lines for c in x}))}
-        buy, sell, val = np.full((T, len(col)), np.nan), np.full((T, len(col)), np.nan), np.zeros((T, len(col)))
+        buy, sell, own, val = *(np.full((T, len(col)), np.nan) for _ in range(3)), np.zeros((T, len(col)))
         for r in source:
             if (k := col.get(r["code"])) is not None:
                 i, last, bid, ask = at[r["date"]], float(r["last"]), float(r["bid"]), float(r["ask"])
                 w, val[i, k] = B.worth(last, bid, ask), float(r["value"])
+                own[i, k] = 1e4 * np.log(w)
                 if bid > 0 and ask >= bid:
                     buy[i, k], sell[i, k] = 1e4 * np.log(ask / w), 1e4 * np.log(w / bid)
+        near = buy + sell <= 1e4 * np.log(WIDE) + 1e-6
+        mid, half = np.where(near, (buy - sell) / 2, 0.0), np.where(near, (buy + sell) / 2, np.nan)
         a, b = ([col[x[u]] for x in self.lines] for u in (0, 1))
         traded = B.back(val) / B.BACKWARD
         self.buy, self.sell = (buy[:, a], buy[:, b]), (sell[:, a], sell[:, b])
+        self.mid, self.half = (mid[:, a], mid[:, b]), (half[:, a], half[:, b])              # the middle of its quotes above its worth (nothing without quotes), and half of its spread
+        self.own = tuple(B.filled(own)[:, k] for k in (a, b))                                # its last worth, by ratio
         self.usually = tuple(np.column_stack([B.usual(x[:, j]) for j in range(n)]) for x in self.sell)
         self.traded = np.where(self.side > 0, traded[:, a], traded[:, b])
         self.calls = self.fit & (self.traded < below)                                      # line-days on which a place may be opened
@@ -104,29 +110,34 @@ def closed(M: Shares, seen: dict) -> Shares:
 
 
 def hold(M: Shares, start: str, end: str, places: int = PLACES, enter: float = ENTER, delay: int = 1, mult: float = 1.0, fee: float = FEE, which: str = "under", move: float | None = None,
-         sized: bool = False, lost: float = FAR) -> dict:
+         sized: bool = False, lost: float = FAR, last: bool = False, four: bool = False) -> dict:
     """The rule. At the close of a day, a place without a share takes the rare share that, at the close `delay` days before, stood `enter` bp or more under its habit and under the ordinary one
     (`which`: under, above, all), when both trade and half of the distance pays the closing ask and the usual bid of the way out; the one that leaves the most first, one a company. It is sold at the
-    closing bid when the distance is gone, when its line is shut, or when the two shares have not both traded for sixty days. move: a place also leaves for a gap wider by `move` times the cost of the
-    two orders. sized: only the part CALM / swing of a place goes in. lost: what a share without quotes for sixty days is sold for, under its last worth. leap: gain owed to moves above JUMP in a day."""
+    closing bid when the distance is gone, on a day both trade, when its line is shut, or when the two shares have not both traded for sixty days: what it did alone since then counts. move: a place also leaves for a gap wider by `move` times the cost of the
+    two orders. sized: only the part CALM / swing of a place goes in. lost: what a share without quotes for sixty days is sold for, under its last worth. leap: gain owed to moves above JUMP in a day. The ordinary share is the yardstick, at the middle of its quotes: its
+    last trade can sit at the ask the day a place is opened and at the bid the day it is sold, which nobody gains. last: at its worth, like the rare one. four: it is sold at its bid to buy the rare
+    share and bought back at its ask, 500 bp when it has no quotes."""
     F, X = B.filled(M.gap), M.side * M.dist
+    G = (F, F) if last else (B.filled(M.gap - M.mid[1]), B.filled(M.gap + M.mid[0]))         # what is held against the middle of the other's quotes: the first class held, the second
     low = {"under": M.side * F < 0, "above": M.side * F >= 0, "all": np.ones(F.shape, bool)}[which]
     a, z = next(i for i, d in enumerate(M.days) if d >= start), sum(d <= end for d in M.days)
     u = lambda s: 0 if s > 0 else 1                                                         # which class of the line is the rare one
     part = lambda t, j: min(1.0, B.CALM / max(M.swing[t, j], 1.0)) if sized else 1.0
+    swap = lambda t, j, s: fee + mult * float(np.nan_to_num(M.half[1 - u(s)][t, j], nan=FAR)) if four else 0.0
     gain, gross, out, off, leap, held, trades = *(np.zeros(z) for _ in range(5)), {}, []
     on = np.zeros(z, bool)
     on[max(a, delay):z] = True
 
     def leave(j: int, t: int, c: float, why: str) -> None:
         h = held.pop(j)
+        c += swap(t, j, h["side"])
         gain[t] -= h["part"] * c
         h["path"][-1] -= h["part"] * c
         trades.append({**h, "line": M.lines[j], "to": M.days[t], "net": h["gross"] - h["paid"] - c, "end": why})
 
     for t in range(max(a, delay), z):
         for j, h in held.items():
-            g = h["side"] * (F[t, j] - F[t - 1, j])
+            g = h["side"] * (G[u(h["side"])][t, j] - G[u(h["side"])][t - 1, j])
             h["gross"] += g
             gain[t] += h["part"] * g
             h["path"].append(h["part"] * g)
@@ -146,9 +157,15 @@ def hold(M: Shares, start: str, end: str, places: int = PLACES, enter: float = E
                 leave(j, t, now, "looked at")
             elif h["quiet"] > 60:                                                             # sixty days without two quotes: sold at the last worth, less `lost`
                 leave(j, t, lost, "no quotes")
-            elif h["alone"] > 60:                                                             # sixty days without a gap of the day: the other share is gone
+            elif h["alone"] > 60:                                                             # sixty days without a gap of the day: the other share is gone, its last worth stays the yardstick
+                x = M.own[u(h["side"])][:, j]
+                g = float(x[t] - x[t - h["alone"]])
+                h["gross"] += g
+                gain[t] += h["part"] * g
+                gross[t] += h["part"] * g
+                h["path"][-1] += h["part"] * g
                 leave(j, t, now, "one share alone")
-            elif h["side"] * M.dist[t - delay, j] >= 0 and c <= FAR:
+            elif h["side"] * M.dist[t - delay, j] >= 0 and c <= FAR and h["alone"] == 0:
                 leave(j, t, c, "back")
         can = []
         for j in np.where(M.calls[t - delay] & low[t - delay] & (X[t - delay] <= -enter) & ~M.shut[t] & ~np.isnan(M.gap[t]))[0]:
@@ -172,7 +189,7 @@ def hold(M: Shares, start: str, end: str, places: int = PLACES, enter: float = E
                     continue
                 _, k, o = min(old_)
                 leave(k, t, o, "moved")
-            w = part(t - delay, j)
+            w, c = part(t - delay, j), c + swap(t, j, s)
             held[j] = dict(side=s, since=M.days[t], at=float(X[t - delay, j]), premium=float(s * F[t - delay, j]), part=w, gross=0.0, paid=c, quiet=0, alone=0, first=t, path=[-w * c])
             gain[t] -= w * c
     for j in list(held):
@@ -210,6 +227,17 @@ def already() -> dict[tuple[str, str], list[tuple[str, str]]]:
     return out
 
 
+def yearly(b: list[dict]) -> dict:
+    """The number again, its error with the calendar years, not the quarters, as independent pieces."""
+    y = collections.OrderedDict()
+    for x in b:
+        for d, g in zip(np.array(x["days"])[x["on"]], x["gain"][x["on"]]):
+            v = y.setdefault(d[:4], [0.0, 0.0])
+            v[0] += g
+            v[1] += x["places"]
+    return B.ratio(np.array(list(y.values())))
+
+
 def decide(every: dict, quiet: dict, last: dict) -> str:
     """The word said both with every day and without the days on which a right goes off one of the two shares; PAYS also needs the newest set, alone, one error above zero."""
     w = {word(every), word(quiet)}
@@ -228,7 +256,7 @@ def verdict(b: list[dict]) -> tuple[str, list[dict]]:
 
 
 def fresh() -> list[tuple[Shares, tuple[str, str]]]:
-    """The shares nobody here has read: every line of 1987 to 1993, then the lines whose rare class trades less than R582 asked for, shut while a place already looked at sat in them."""
+    """The shares nobody here has read: every line of 1990 to 1993, then the lines whose rare class trades less than R582 asked for, shut while a place already looked at sat in them."""
     return [(Shares(before(), PART), OLD), (closed(Shares((r for r in B.rows(1994, 2026) if r["date"] <= NEW[1]), SMALL, READ), already()), NEW)]
 
 
@@ -258,6 +286,9 @@ def count() -> None:
         for d, x, on in zip(b["days"], b["out"], b["on"]):
             if on:
                 out[d[:4]].append(x)
+        ends = [(M.days.index(d), M.lines.index(q["line"]), int(q["side"] > 0)) for q in b["trades"] for d in (q["since"], q["to"])]
+        w = np.array([M.half[o][t, j] for t, j, o in ends])
+        print(f"the ordinary share on the days a place is opened or sold: a middle of its quotes in {np.mean(~np.isnan(w)):.0%}, half of its spread {np.nanmedian(w):.0f} bp in the middle, above 500 bp in {np.mean(np.nan_to_num(w) > 500):.0%}")
         print("places filled, average of the year:", {y: round(float(np.mean(v)), 1) for y, v in out.items()}, "| of all days:", round(float(b["out"][b["on"]].mean()), 2), "| places opened:", len(b["trades"]), "| companies:",
               len({q["line"][0][:4] for q in b["trades"]}), "| ends:", dict(collections.Counter(q["end"] for q in b["trades"])), "| line-days that may be chosen:", int(M.calls[[a <= d <= z for d in M.days]].sum()),
               "of them shut:", int((M.calls & M.shut)[[a <= d <= z for d in M.days]].sum()))
@@ -274,7 +305,8 @@ def line(key: str, s: dict, more: str = "") -> dict:
 NEAR = (("every rare share 800 bp under its habit, under the ordinary one or not", dict(which="all")), ("only those that stand above the ordinary one", dict(which="above")),
         ("a place leaves for a gap wider by 2.5 times the cost of the move", dict(move=2.5)), ("places cut by the swing", dict(sized=True)), ("three places", dict(places=3)), ("ten places", dict(places=10)),
         ("in at 600 bp", dict(enter=600.0)), ("in at 1,200 bp", dict(enter=1200.0)), ("two days late", dict(delay=2)), ("five days late", dict(delay=5)), ("costs of the quotes x2", dict(mult=2.0)), ("costs of the quotes x3", dict(mult=3.0)),
-        ("shares without quotes for sixty days sold 5,000 bp under their last worth", dict(lost=5000.0)), ("the same, 10,000 bp under", dict(lost=10000.0)))
+        ("shares without quotes for sixty days sold 5,000 bp under their last worth", dict(lost=5000.0)), ("the same, 10,000 bp under", dict(lost=10000.0)),
+        ("the ordinary share at its last trade, not at the middle of its quotes", dict(last=True)), ("four orders: the ordinary share sold for each purchase, bought back after", dict(four=True)))
 
 
 def reads(them, name: str) -> dict:
@@ -288,6 +320,7 @@ def reads(them, name: str) -> dict:
     save(dict(out, list=[]), name)
     for (M, q), x in zip(them, b):
         line(f"   {q[0][:4]} to {q[1][:4]}", money([x]), f" | places out {x['out'][x['on']].mean() / x['places']:.0%}, {len(x['trades'])} opened, {len({t['line'][0][:4] for t in x['trades']})} companies")
+    line("   with the years as independent pieces", yearly(b))
     line("   a whole place out", places_out(b))
     line("   before costs", money(b, "gross"))
     wild = np.concatenate([x["leap"][x["leap"] != 0] for x in b])
@@ -345,11 +378,12 @@ def reads(them, name: str) -> dict:
 
 
 def average(M: Shares, x: dict, most: float = float("inf")) -> np.ndarray:
-    """What the rare shares that may be chosen gain in a day over the ordinary ones, on average, before costs: from the close before to the day's, known the day before; moves above `most` left out."""
-    F = B.filled(M.gap)
-    step = np.vstack([np.zeros((1, F.shape[1])), np.diff(F, axis=0)])
-    ok = np.vstack([np.zeros((1, F.shape[1]), bool), (M.calls & ~M.shut)[:-1]]) & ~(np.abs(step) > most)
-    side = np.vstack([np.zeros((1, F.shape[1])), M.side[:-1]])
+    """What the rare shares that may be chosen gain in a day over the middle of the ordinary ones' quotes, on average, before costs: from the close before to the day's, known the day before; moves above
+    `most` left out."""
+    step = [np.vstack([np.zeros((1, x.shape[1])), np.diff(B.filled(x), axis=0)]) for x in (M.gap - M.mid[1], M.gap + M.mid[0])]
+    side = np.vstack([np.zeros((1, M.gap.shape[1])), M.side[:-1]])
+    step = np.where(side > 0, *step)
+    ok = np.vstack([np.zeros((1, M.gap.shape[1]), bool), (M.calls & ~M.shut)[:-1]]) & ~(np.abs(step) > most)
     n = ok.sum(axis=1)
     return np.where(n > 0, np.where(ok, side * np.nan_to_num(step), 0.0).sum(axis=1) / np.maximum(n, 1), 0.0)
 
@@ -367,6 +401,7 @@ def turned(M: Shares, rng: np.random.Generator, back: float, each: bool) -> Shar
     """R582's made-up gaps, each starting where the real one does: the side of the ordinary share it stands on is part of the rule."""
     W = B.turned(M, rng, back, each)
     W.gap = W.gap + np.array([v[~np.isnan(v)][0] for v in M.gap.T])
+    W.mid, W.own = (tuple(np.zeros_like(x) for x in M.mid) for _ in range(2))               # the real middles and worths go with the real moves
     return W
 
 
@@ -410,7 +445,7 @@ def save(out: dict, name: str) -> None:
 def freeze() -> None:
     if (LANE / "PREREG.sha256").exists():
         sys.exit("already frozen")
-    files = [f"data/b3_twins/{y}.csv.gz" for y in range(1986, 2027)]
+    files = [f"data/b3_twins/{y}.csv.gz" for y in range(1989, 2027)]
     (LANE / "inputs.json").write_text(json.dumps({f: B.sha(f) for f in files}, indent=1) + "\n")
     mine = ("experiments/twin_twice_v1/PREREG.md", "scripts/run_twin_twice.py", "tests/test_twin_twice.py", "scripts/run_twin_brazil.py", "scripts/run_twin_shares.py", "experiments/twin_brazil_v1/old_codes.csv",
             *LOOKED, "experiments/twin_twice_v1/inputs.json")
