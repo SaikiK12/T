@@ -97,7 +97,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (327)
+## Other registered rounds (done, registered or planned) (328)
 
 - **[x_revhl_v1](x_revhl_v1/)** R931, DONE NULL, 52 trials. Do Hyperliquid top traders keep winning, and can a retail trader copy them (REVERSE-2, cross-check of R930 on 26 pre-cut Wayback leaderboard captures): T1 decisive persistence of the formation top 100 by annualized Sharpe of node-to-node pnl vs 5 activity/size-matched controls; L9 USD-pnl leaderboard views; T4 small-to-top base rate with survivorship control; optional T2/T3 on complete-fill low-frequency top traders ([PREREG](x_revhl_v1/PREREG.md), [FINDINGS](x_revhl_v1/FINDINGS.md))
 - **[x_revtop_v1](x_revtop_v1/)** R930, DONE NULL, 1,285 trials. Do GMX v2 top traders keep winning, what do they do, can a retail trader copy it (REVERSE track): T1 decisive skill persistence of the formation top 100 vs activity/size-matched controls; T2 cloning against a 10-rule library; T3 retail reproducibility at 4.5 bp/side vs Livret A; T4 small-to-top base rate ([PREREG](x_revtop_v1/PREREG.md), [FINDINGS](x_revtop_v1/FINDINGS.md))
@@ -145,6 +145,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[a_levbook_v1](a_levbook_v1/)** R602, REGISTERED PENDING, 12 trials. Track A lane 3 (M902): capacity ($10k-$1M per leg on 2026-12-21 walk-the-book costs), leverage 1/2/3/5x isolated per venue with daily reset and 1% maintenance, and M476 shrunk-Kelly sizing with a 25% no-trade band, on R600's and R601's lead cells chosen by a frozen rule; a variant counts if its sealed 2x ROE beats the 1x book and the T-bill (p <= 0.05/12) with zero liquidations ([PREREG](a_levbook_v1/PREREG.md), [FINDINGS](a_levbook_v1/FINDINGS.md))
 - **[a_cashbasis_v1](a_cashbasis_v1/)** R601, REGISTERED PENDING, 6 trials. Track A lane 2 (M901): book A walk-forward cash-and-carry (long Binance/OKX/Kraken spot, short same-asset perp on any venue, positive funding only, L {7,30} x K {10,20}); book B dated futures basis vs same-venue trailing perp funding (Binance UM/CM, Deribit, Kraken incl. expired; L {7,30}, K 5); sealed 2026-09-01..11-30 at 2x, R600's gate, Bonferroni over 6 ([PREREG](a_cashbasis_v1/PREREG.md), [FINDINGS](a_cashbasis_v1/FINDINGS.md))
 - **[a_wfcarry_v1](a_wfcarry_v1/)** R600, REGISTERED PENDING, 6 trials. Track A lane 1 (M900): walk-forward cross-venue perp-perp funding design-gap carry over every same-asset venue pair of the all-venue panel (5,808 legs, 16,616 pairs, 13 venues); Mondays, trailing L-day differential from settlements before D net of measured round trip (taker + $10k walk-the-book) / 14 days, top K >= 5%/yr, lab.xfund_v2 marks; L {7,14,30} x K {10,20}; decided on the SEALED window 2026-09-01..11-30 at 2x: excess over T-bill > 0, block-bootstrap p <= 0.05/6, trimmed and leave-two-pairs-out > 0; PASS/WEAK/NULL ([PREREG](a_wfcarry_v1/PREREG.md), [FINDINGS](a_wfcarry_v1/FINDINGS.md))
+- **[twin_korea_v1](twin_korea_v1/)** R585, REGISTERED PENDING, 1 trial. Korea, preference share against ordinary share of the same company, 85 pairs, July 2020 to September 2026: does the owner of the most traded share gain, after guessed costs, by moving into the rare one when it is 800 bp or more under its habit and back when the distance is gone? ([PREREG](twin_korea_v1/PREREG.md))
 - **[twin_memory_v1](twin_memory_v1/)** R583, REGISTERED PENDING, 1 trial. Brazil's companies with two shares, 2020 to 2026-09: the rule of R582 with a habit that never forgets (the mean of all the past); does the owner of the most traded share gain after the closing bid and ask? ([PREREG](twin_memory_v1/PREREG.md), [FINDINGS](twin_memory_v1/FINDINGS.md))
 - **[twin_brazil_v1](twin_brazil_v1/)** R582, REGISTERED PENDING, 1 trial. Brazil's companies with two shares: does the owner of the most traded one gain, after the closing bid and ask, by moving into the rare one when it is 800 bp or more under its habit and back when the distance is gone? 1995-2002 and 2008-2019; 2020 to 2026-09 only if undecided ([PREREG](twin_brazil_v1/PREREG.md), [FINDINGS](twin_brazil_v1/FINDINGS.md))
 - **[twin_shares_v1](twin_shares_v1/)** R581, REGISTERED PENDING, 1 trial. Companies with two listed shares: does always holding the class that is cheap against its own moving habit, never short, five places among 56 pairs, gain after costs on 2020-01-01 to 2026-09-30? ([PREREG](twin_shares_v1/PREREG.md), [FINDINGS](twin_shares_v1/FINDINGS.md))
@@ -446,11 +447,10 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (3)
+## Unregistered folders (2)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
 
 - **[a_carrypool_fwd](a_carrypool_fwd/)** No registry row; scope unclassified.
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
-- **[twin_korea_v1](twin_korea_v1/)** No registry row; scope unclassified.

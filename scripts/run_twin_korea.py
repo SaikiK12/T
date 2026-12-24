@@ -28,6 +28,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import run_twin_brazil as B                                     # noqa: E402  R582: the rule, frozen
 import run_twin_memory as F                                     # noqa: E402  R583: the habit that never forgets, frozen
+import twin_brazil_posthoc as L                                 # noqa: E402  four ways to pass the order, read beside
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "twin_korea"
@@ -82,9 +83,9 @@ def fetch() -> None:
 
 
 # The market, as R582's rule reads it
-TAX, FEE, K, EURO, REAL = 20.0, 26.0, 6.0, 1400.0, 260.0          # bp of tax on a sale; bp of 2,000 euros for two orders of 4,000 won; level of the spread; won in a euro and in a real
+TAX, FEE, K, EURO, REAL = 20.0, 26.0, 6.0, 1400.0, 260.0          # bp of tax on a sale; bp of 2,000 euros for two orders of 4,000 won (at 1,539); level of the spread; won in a euro and in a real over these years
 BEFORE, KNOWN, LIMIT = 63, 20, 0.295                              # rows a spread is guessed from; rows needed; a close this far from the last one is at the daily limit of 30%
-DEAD = 1.1                                                        # bp a day taken off for the lines that died and are missing: 20 in 6.75 years among 105, nothing left of any
+DEAD, WORST = 1.1, 3.3                                            # bp a day for the lines that died and are missing: 20 in 6.75 years among 105, nothing left of any; held as often as the others, or each of them on its last day
 SPAN = (("2020-07-01", "2026-09-30"),)
 MARK = 2.00                                                       # errors above zero: 5% of false alarms (`worlds`), as for R582's two looks together
 OLD = ((1e3, 1), (5e3, 5), (1e4, 10), (5e4, 50), (1e5, 100), (5e5, 500), (np.inf, 1000))       # a price under so many won moves by steps of so many: until 2023-01-24
@@ -167,9 +168,9 @@ def shares(data: Path = DATA, scale: float = 1.0, free: str = ""):
                            value=x[i] * v[i] / REAL, issue=bisect.bisect(off, d) + bisect.bisect(cut, d))
 
 
-def word(s: dict, mark: float) -> str:
-    """R582's, with DEAD taken off before PAYS is said."""
-    if s["mean"] - DEAD - mark * s["se"] > 0:
+def word(s: dict, mark: float, dead: float = DEAD) -> str:
+    """R582's, with the dead lines paid before PAYS is said."""
+    if s["mean"] - dead - mark * s["se"] > 0:
         return "PAYS"
     return "DOES NOT PAY" if s["mean"] + mark * s["se"] < B.LEAST else "UNDECIDED"
 
@@ -216,14 +217,24 @@ def beside(M: B.Market, out: dict) -> None:
     """Read after the deciding number, without a word."""
     say = lambda key, books: (out.__setitem__(key, s := B.ratio(B.quarters(books))), print(f"{key}: {B.say(s)}; before costs {B.say(B.ratio(B.quarters(books, 'gross')))}; {sum(len(b['trades']) for b in books)} calls", flush=True))
     mine, never = [B.play(M, *q) for q in SPAN], [B.play(F.recalls(M), *q) for q in SPAN]
+    every, plain = (B.ratio(B.quarters(b)) for b in (mine, B.less(mine, "off")))
+    hard = [word(s, MARK, WORST) for s in (every, plain)]
+    out["word if each dead line was held on its last day"] = hard[0] if hard[0] == hard[1] else "UNDECIDED"
+    print(f"   {WORST} bp a day taken off, what the dead lines cost if each was held on its last day -> {out['word if each dead line was held on its last day']}")
+    better = out["   the rule less that average on the same days, before costs"]["mean"]
+    out["joins the paper lane"] = bool(every["mean"] > DEAD and better > 0)
+    print(f"   section 10: the number less {DEAD} is {every['mean'] - DEAD:+.2f}, the rule less the average rare share {better:+.2f} -> Korea {'joins' if out['joins the paper lane'] else 'stays out of'} the paper lane")
     say("6. a habit that never forgets (R583)", never)
     out["less the habit that never forgets"] = s = F.paired(F.by_quarter(mine), F.by_quarter(never))
     print(f"   the rule less that one: {B.say(s)}")
     say("7. orders that fill at the closing auction's price: tax and fee only", [B.play(B.Market(shares(scale=0.0)), *q) for q in SPAN])
     say("8. bought with cash and sold for cash, one order each way, gain above the ordinary share", [B.play(B.Market(shares(free="0")), *q, fee=FEE / 2) for q in SPAN])
+    for key, how in (("9. decided the evening before, worst price written on the order", "limit"), ("10. decided the evening before, traded at any price", "blind")):
+        say(key, [L.orders(M, *q, how, fee=FEE) for q in SPAN])
     traded = {(r["code"], r["date"]): r["value"] * REAL for r in shares()}
     size = [2000 * EURO * q["part"] / traded[q["line"][0 if q["side"] > 0 else 1], q[k]] for b in mine for q in b["trades"] for k in ("since", "to") if (q["line"][0 if q["side"] > 0 else 1], q[k]) in traded]
-    print(f"9. the order as a part of what the rare share trades that day, place of 2,000 euros: middle {np.median(size):.1%}, above a tenth in {np.mean(np.array(size) > 0.1):.0%} of the orders")
+    out["size of the orders"] = float(np.median(size)), float(np.mean(np.array(size) > 0.1))
+    print(f"11. the order as a part of what the rare share trades that day, place of 2,000 euros: middle {np.median(size):.1%}, above a tenth in {np.mean(np.array(size) > 0.1):.0%} of the orders")
 
 
 def count() -> None:
@@ -237,8 +248,8 @@ def count() -> None:
 
 
 def freeze() -> None:
-    if (LANE / "PREREG.sha256").exists():
-        sys.exit("already frozen")
+    if (LANE / "PREREG.sha256").exists() or "@@" in (LANE / "PREREG.md").read_text():
+        sys.exit("already frozen, or a hole is left in the protocol")
     files = sorted(str(f.relative_to(ROOT)) for f in DATA.iterdir())
     (LANE / "inputs.json").write_text(json.dumps({f: B.sha(f) for f in files}, indent=1) + "\n")
     mine = ("experiments/twin_korea_v1/PREREG.md", "scripts/run_twin_korea.py", "tests/test_twin_korea.py", "scripts/run_twin_brazil.py", "scripts/run_twin_memory.py", "scripts/run_twin_shares.py", "experiments/twin_korea_v1/inputs.json")
