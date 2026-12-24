@@ -1,0 +1,10 @@
+{
+ "scripts/run_vol_weekend.py": "9706ee55f0358d073d8a441cacaa551fe64728b0245b063d3ef0cce7b8474a83",
+ "tests/test_run_vol_weekend.py": "50e862828a085d4431ecf852ee266410d6c6abae3674da6b72a9c96d0259d23d",
+ "scripts/run_vol_week.py": "f3361b287a9fc7bf31c1e307ed7f2c81c8c97608c4c8b0a874536579ca11120c",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/fetch_bitfinex_vol_perps.py": "179a93801eeaab24764a64a4154a3c182e277b33de72de0163423e9330bce915",
+ "scripts/record_vol_books.py": "c2f82ed1b5a8efd06f6a225e844eeabb78a5ca2822001181987838a1ab19c1b4",
+ "experiments/vol_weekend_v1/results/design.txt": "c8037fe48fe290fc69c2304accfa9da8837b6fb67213edbb7ba0691565204f16",
+ "experiments/vol_weekend_v1/results/index_weeks.csv": "1e75bf64c94376926d7f33d15d94633aa67e173c742c875eb2837e86e9ba47a0"
+}

@@ -1,0 +1,23 @@
+cost a side 50.0
+BTC season half-life 20            gross +109.8  net  +81.1 bp a day (t +3.95), sides a week 4.01, long 70% short 30%, worst day -3869
+BTC mean half-life 20              gross  +19.5  net  +15.8 bp a day (t +0.76), sides a week 0.52, long 64% short 36%, worst day -3869
+BTC mean half-life 60              gross  +23.4  net  +20.8 bp a day (t +1.00), sides a week 0.37, long 70% short 30%, worst day -3869
+BTC season+mean half-life 20       gross  +91.3  net  +65.7 bp a day (t +3.19), sides a week 3.59, long 62% short 38%, worst day -3869
+BTC season+mean half-life 60       gross  +94.1  net  +68.7 bp a day (t +3.34), sides a week 3.56, long 64% short 36%, worst day -3869
+ETH season half-life 20            gross  +70.5  net  +41.8 bp a day (t +2.08), sides a week 4.01, long 76% short 24%, worst day -2716
+ETH mean half-life 20              gross   +7.7  net   +5.1 bp a day (t +0.25), sides a week 0.37, long 63% short 37%, worst day -5581
+ETH mean half-life 60              gross   +0.1  net   -1.2 bp a day (t -0.06), sides a week 0.18, long 63% short 37%, worst day -5681
+ETH season+mean half-life 20       gross  +53.1  net  +27.2 bp a day (t +1.35), sides a week 3.63, long 67% short 33%, worst day -2816
+ETH season+mean half-life 60       gross  +62.4  net  +35.7 bp a day (t +1.77), sides a week 3.75, long 67% short 33%, worst day -2816
+cost a side 25.0
+BTC season half-life 20            gross +109.8  net  +95.4 bp a day (t +4.68), sides a week 4.01, long 70% short 30%, worst day -3869
+BTC mean half-life 20              gross  +16.0  net  +13.9 bp a day (t +0.67), sides a week 0.60, long 63% short 37%, worst day -3869
+BTC mean half-life 60              gross  +16.5  net  +14.9 bp a day (t +0.72), sides a week 0.45, long 68% short 32%, worst day -3869
+BTC season+mean half-life 20       gross +101.3  net  +87.5 bp a day (t +4.28), sides a week 3.86, long 63% short 37%, worst day -3869
+BTC season+mean half-life 60       gross  +94.2  net  +80.6 bp a day (t +3.94), sides a week 3.82, long 65% short 35%, worst day -3869
+ETH season half-life 20            gross  +70.5  net  +56.1 bp a day (t +2.80), sides a week 4.01, long 76% short 24%, worst day -2716
+ETH mean half-life 20              gross   +7.4  net   +5.5 bp a day (t +0.27), sides a week 0.52, long 64% short 36%, worst day -5581
+ETH mean half-life 60              gross   -2.9  net   -3.5 bp a day (t -0.17), sides a week 0.18, long 64% short 36%, worst day -5631
+ETH season+mean half-life 20       gross  +43.1  net  +29.3 bp a day (t +1.45), sides a week 3.86, long 68% short 32%, worst day -5581
+ETH season+mean half-life 60       gross  +63.6  net  +49.5 bp a day (t +2.46), sides a week 3.94, long 67% short 33%, worst day -2766
+22 s

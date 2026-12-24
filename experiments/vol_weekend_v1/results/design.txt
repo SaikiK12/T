@@ -1,0 +1,11 @@
+  the leg on R595's weeks, before costs        130 weeks  +201 bp a week (t +5.34) = +28.7 a day; above zero 72%, skew +2.2, worst -680, best +2907, without the 5 best +148
+  the contracts less Deribit's index           129 weeks   -40 bp a week (t -2.91) = -5.7 a day; above zero 34%, skew -3.2, worst -1240, best +612, without the 5 best -53
+  Deribit's index since April 2021             285 weeks  +264 bp a week (t +9.02) = +37.7 a day; above zero 74%, skew +2.3, worst -1150, best +3767, without the 5 best +223
+Chance of each word, 2,000 draws of four weeks in a row; the index's past weeks are the real ones, the contract gives up 39 bp, cost as said
+  index +330 a week-end, cost 47: true net +244; look 1 PAYS 97%, ABSENT 0%, UNDECIDED 3%; by look 2 PAYS 100%, ABSENT 0%, UNDECIDED 0%
+  index +263 a week-end, cost 94: true net +130; look 1 PAYS 59%, ABSENT 0%, UNDECIDED 41%; by look 2 PAYS 70%, ABSENT 0%, UNDECIDED 29%
+  index +200 a week-end, cost 47: true net +114; look 1 PAYS 64%, ABSENT 0%, UNDECIDED 36%; by look 2 PAYS 84%, ABSENT 0%, UNDECIDED 16%
+  index +200 a week-end, cost 94: true net +67; look 1 PAYS 36%, ABSENT 0%, UNDECIDED 64%; by look 2 PAYS 38%, ABSENT 6%, UNDECIDED 56%
+  index +133 a week-end, cost 94: true net +0; look 1 PAYS 12%, ABSENT 0%, UNDECIDED 87%; by look 2 PAYS 12%, ABSENT 39%, UNDECIDED 48%
+  index +39 a week-end, cost 94: true net -94; look 1 PAYS 1%, ABSENT 4%, UNDECIDED 96%; by look 2 PAYS 1%, ABSENT 93%, UNDECIDED 6%
+  index +39 a week-end, cost 47: true net -47; look 1 PAYS 1%, ABSENT 0%, UNDECIDED 99%; by look 2 PAYS 2%, ABSENT 44%, UNDECIDED 54%

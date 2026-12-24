@@ -186,7 +186,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (341)
+## Run: one lane's frozen measurement (342)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -464,6 +464,7 @@ line is the first line of the script's own docstring.
 - [`run_vol_sale.py`](run_vol_sale.py): R592: is the price of a week's insurance too high on Solana and XRP too? One at-the-money straddle sold every Friday on Deribit's dollar-settled options, hedged every hour on a venue without fees.
 - [`run_vol_slope.py`](run_vol_slope.py): R594: does the slope of the price of volatility pay the side that receives it? A contract on 30-day implied volatility that pays the fair slope each day, held on the side that is paid.
 - [`run_vol_week.py`](run_vol_week.py): R595: a volatility index has a week (it falls from Thursday to Saturday and rises from Saturday to Monday).
+- [`run_vol_weekend.py`](run_vol_weekend.py): R597: does buying the contracts on 30-day implied volatility for the week-end (Saturday to Monday, 09:00 UTC) pay after what the books really cost, on weeks nobody has read? Protocol: ...
 - [`run_volrisk.py`](run_volrisk.py): volrisk_v1 (R241): SVXY in VIX contango, SVXY in contango with calm VIX, and R239's VIXREV-QQQ on 2013-2026, as set out in experiments/volrisk_v1/PREREG.md.
 - [`run_vpin.py`](run_vpin.py): vpin_v1 (R291): does VPIN, the order-flow toxicity measure of Easley, López de Prado and O'Hara, forecast the realized volatility of the BTC, ETH and SOL perps beyond volume and past volatility? ...
 - [`run_vrp.py`](run_vrp.py): vrp_v1 (R209): implied minus realized volatility as a BTC/ETH timing signal, as set out in experiments/vrp_v1/PREREG.md.

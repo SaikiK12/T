@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 25 | 0 | 4 | 10 | 7 | 4 |
+| [Week-ends, sessions et calendrier](#calendar) | 26 | 0 | 4 | 10 | 7 | 5 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 20 | 0 | 3 | 8 | 4 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **429** | **16** | **51** | **155** | **81** | **126** |
+| **Total** | **430** | **16** | **51** | **155** | **81** | **127** |
 
 <a id="carry"></a>
 
@@ -409,6 +409,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R532 | [`closeclock_v2`](../../experiments/closeclock_v2) | M565: leveraged-ETF reset at the 16:00 New York close in bitcoin's close hour: slope of the 15:00->16:00 retu… | enregistré |
 | R651 | [`b_etffix_v1`](../../experiments/b_etffix_v1) | M951 gate 0/1: US spot-ETF fixing hour on Binance USDT-M 1m closes, BTC and ETH: (a) long 15:00-16:00 New Yor… | nul |
 | R595 | [`vol_week_v1`](../../experiments/vol_week_v1) | Bitfinex's perpetuals on 30-day implied volatility (BVIV, EVIV): short from Thursday 09:00 UTC to Saturday, l… | enregistré |
+| R597 | [`vol_weekend_v1`](../../experiments/vol_weekend_v1) | Bitfinex's perpetuals on 30-day implied volatility, bought Saturday 09:00 UTC and sold Monday 09:00, on weeks… | enregistré |
 
 <a id="options"></a>
 

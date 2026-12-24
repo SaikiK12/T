@@ -812,3 +812,7 @@ F773,forecast,R596-CHEAP,2026-12-24T17:38Z,R596 look 1 answers CHEAP,0.12,experi
 F774,forecast,R596-DEAR,2026-12-24T17:38Z,R596 look 1 answers DEAR,0.40,experiments/vol_cost_v1/PREREG.md:33,,
 F775,forecast,R596-ABOVE,2026-12-24T17:38Z,R596 look 1: waiting costs more than crossing,0.45,experiments/vol_cost_v1/PREREG.md:33,,
 F776,forecast,R596-SERVED,2026-12-24T17:38Z,R596 look 1: at least half of the waiting orders served (sales and purchases together),0.70,experiments/vol_cost_v1/PREREG.md:33,,
+F777,forecast,R597-PAYS1,2026-12-24T20:15Z,R597 look 1 answers PAYS,0.20,experiments/vol_weekend_v1/PREREG.md:68,,
+F778,forecast,R597-PAYS,2026-12-24T20:15Z,R597 answers PAYS by look 2,0.25,experiments/vol_weekend_v1/PREREG.md:68,,
+F779,forecast,R597-LEFT,2026-12-24T20:15Z,"R597 look 1: before costs, t of 2 or more on the new weeks",0.45,experiments/vol_weekend_v1/PREREG.md:68,,
+F780,forecast,R597-COST,2026-12-24T20:15Z,R597 look 1: recorded cost of the two crossings above 94 bp,0.50,experiments/vol_weekend_v1/PREREG.md:68,,

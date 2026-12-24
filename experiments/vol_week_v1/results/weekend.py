@@ -46,3 +46,8 @@ for name in ("BVIV", "EVIV"):
             print(f"    lowest point inside the holding, from the entry: worst five " + " ".join(f"{1e2 * v:.0f}%" for v in low.sort_values()[:5]))
 for lab, g in both.items():
     line(f"both, {lab}", pd.concat(g, axis=1).mean(axis=1, skipna=False), 94e-4)
+g = {k: pd.concat(v, axis=1).mean(axis=1, skipna=False) for k, v in both.items()}
+short, long = (g[k] for k in ("sold Thursday 09:00 to Saturday 09:00", "bought Saturday 09:00 to Monday 09:00"))
+line("both, bought Saturday 09:00, 55 bp a side", long, 110e-4)
+line("both halves of the week, 94 bp a half", short + long, 188e-4)
+line("both, bought Saturday 09:00, last 26 weeks", long[-26:], 94e-4)
