@@ -1,0 +1,12 @@
+{
+ "scripts/run_vol_slope.py": "8ea84e4a522013d8c21e992d21e6856f2f4db5f49718c2d58c1b8d46f7588a56",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/fetch_deribit_usdc_options.py": "83ad4545cc4707f3bc956360e5a0762c74705f15429fdafd431f9b619df5fae2",
+ "tests/test_run_vol_slope.py": "3676a67ccce21716475257113009640e2ff17fe75ba3c8fbff9b05210ba94b16",
+ "experiments/vol_slope_v1/results/design.txt": "c55fd4c591adabc870a2b83746d68a211dd5ed0beea6879c10f812797dce8809",
+ "data/vol_index/BTC_1h.parquet": "e4816b72addf237ed1e94a608c3ff236e8f40aa93255829a842ee347932b7a89",
+ "data/vol_index/ETH_1h.parquet": "84bef5d43a1764528fdf3fb9312d8708169f366e92723481623eb4d8e3abe0a5",
+ "data/vol_index/options_0800.parquet": "59516365c2f55073280af796cfe95f6788c275c01411d063b029173acf96cb21",
+ "data/klines_1h/BTCUSDT.parquet": "14b28bd5257d0748ce8d4dd72f5f601af0fbe1045bb76e9899620dd2c6b939bf",
+ "data/klines_1h/ETHUSDT.parquet": "1ab2e04b6c61ee450b0559c4d2adea33cb7331a29b27843dd0037c00154eedaf"
+}

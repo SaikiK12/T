@@ -1,0 +1,11 @@
+{
+ "folder": "data/vol_index",
+ "source": "https://www.deribit.com/api/v2/public/get_volatility_index_data (hourly, BTC and ETH) and https://history.deribit.com/api/v2/public/get_last_trades_by_currency_and_time (options, 08:00 to 09:00 UTC each day); public, no key",
+ "script": "scripts/run_vol_slope.py fetch",
+ "recorded_utc": "2026-12-24T16:58:00Z",
+ "excluded": [],
+ "files": 3,
+ "bytes": 21185450,
+ "combined_sha256": "b59a5c225ebfff3a6d32411fe95a38bd084d5274df35b54ea4808dae1da4d03c",
+ "note": "Deribit's 30-day volatility index, hourly, 2021-03-24 to 2026-09-30, and one hour of option trades a day, 2024-12-01 to 2026-09-30 (R594). combined_sha256 is over name+sha256 in name order. The server keeps about two years of option trades."
+}

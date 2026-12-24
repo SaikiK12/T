@@ -30,13 +30,13 @@
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 23 | 0 | 1 | 14 | 0 | 8 |
+| [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 20 | 0 | 3 | 8 | 4 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **426** | **16** | **51** | **155** | **81** | **123** |
+| **Total** | **427** | **16** | **51** | **155** | **81** | **124** |
 
 <a id="carry"></a>
 
@@ -440,6 +440,7 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R755 | [`d_weekday_vol_v1`](../../experiments/d_weekday_vol_v1) | M1053 (rank 1 of the Track D campaign-1 summary): the Deribit BTC/ETH one-day ATM straddle on D 2024-11-21..2… | partiel |
 | R592 | [`vol_sale_v1`](../../experiments/vol_sale_v1) | Sell one at-the-money straddle a week on Deribit's dollar-settled SOL and XRP options, hedged every hour at t… | enregistré |
 | R593 | [`vol_paper_v1`](../../experiments/vol_paper_v1) | Paper: one at-the-money straddle a week sold on Deribit's dollar-settled BTC, ETH, SOL and XRP options, a qua… | enregistré |
+| R594 | [`vol_slope_v1`](../../experiments/vol_slope_v1) | A contract on bitcoin's 30-day implied volatility that pays the fair slope of the options each day, held on t… | enregistré |
 
 <a id="micro"></a>
 

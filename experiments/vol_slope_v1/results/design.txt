@@ -1,0 +1,13 @@
+BTC rebuilt: 1099 days from 2021-11-28; payment in bp a day: 5% -29, middle +36, 95% +95; short 85% of the days; turned 46 times; received +41 bp a day; the index's daily move: deviation 5.30%, largest +39%
+BTC from options: 669 days from 2024-12-01; payment in bp a day: 5% -56, middle +28, 95% +83; short 79% of the days; turned 28 times; received +34 bp a day; the index's daily move: deviation 3.96%, largest +28%
+BTC slope rebuilt, the second half from the first: link 0.69, same sign 78%
+BTC slope rebuilt, the first from the second: link 0.70, same sign 91%
+ETH rebuilt: 1099 days from 2021-11-28; payment in bp a day: 5% -65, middle +21, 95% +95; short 66% of the days; turned 49 times; received +40 bp a day; the index's daily move: deviation 5.27%, largest +56%
+ETH from options: 669 days from 2024-12-01; payment in bp a day: 5% -58, middle +10, 95% +68; short 66% of the days; turned 41 times; received +25 bp a day; the index's daily move: deviation 3.40%, largest +19%
+ETH slope rebuilt, the second half from the first: link 0.79, same sign 78%
+ETH slope rebuilt, the first from the second: link 0.77, same sign 75%
+power on BTC: the index's moves, mean kept (+7 bp a day), slid by at least 60 days against the payments, then moved by a share of the slope's distance to its own mean
+  the index does 0% of what the slope says: PAYS 73%, UNDECIDED 27%, ABSENT 0%
+  the index does 25% of what the slope says: PAYS 49%, UNDECIDED 51%, ABSENT 0%
+  the index does 50% of what the slope says: PAYS 26%, UNDECIDED 74%, ABSENT 0%
+  the index does 100% of what the slope says: PAYS 4%, UNDECIDED 96%, ABSENT 0%

@@ -86,3 +86,4 @@ data/okx_xperp,RECORDED,partial: scripts/fetch_okx_xperp.py serves only about 3 
 data/settlelit1h_1m,RECORDED,none byte-identical: scripts/run_settlelit_1h.py fetched Lighter minute windows (Lighter refuses some hosts),docs/provenance/settlelit1h_1m.json,R387's hashed Lighter minute windows around Binance 1h settlements.
 data/squeezemetrics,RECORDED,none byte-identical: the public file is rewritten daily,docs/provenance/squeezemetrics.json,"SqueezeMetrics DIX/GEX file of 2026-11-06, R416's hashed input."
 data/spot_btc_1h,REFETCH,python scripts/run_leaders_early.py fetch,docs/provenance/spot_btc_1h.json,"Hourly bars of Binance spot pairs quoted in bitcoin, 2017-07 to 2019-12 (R591)."
+data/vol_index,REFETCH,python scripts/run_vol_slope.py fetch,docs/provenance/vol_index.json,"Deribit's 30-day volatility index, hourly since 2021-03, BTC and ETH; option trades of 08:00 to 09:00 UTC, 2024-12 to 2026-09 (R594)."

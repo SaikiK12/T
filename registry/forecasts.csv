@@ -792,3 +792,7 @@ F753,resolve,R592-CHOICE,2026-12-24,R592 read,,experiments/vol_sale_v1/FINDINGS.
 F754,forecast,R593-PAYS,2026-12-24T16:43Z,R593 answers PAYS at the first or the second look,0.24,experiments/vol_paper_v1/PREREG.md:41,,
 F755,forecast,R593-STOP,2026-12-24T16:43Z,R593 answers STOP at the first look,0.11,experiments/vol_paper_v1/PREREG.md:41,,
 F756,forecast,R593-ABOVE,2026-12-24T16:43Z,R593: mean of the four coins after costs above zero at the last look taken,0.67,experiments/vol_paper_v1/PREREG.md:41,,
+F757,forecast,R594-PAYS,2026-12-24T17:07Z,R594 answers PAYS,0.33,experiments/vol_slope_v1/PREREG.md:39,,
+F758,forecast,R594-TURN,2026-12-24T17:07Z,"R594: bitcoin, the rule beats always short after costs",0.55,experiments/vol_slope_v1/PREREG.md:39,,
+F759,forecast,R594-COEF,2026-12-24T17:07Z,"R594: the index's next move for 1 of slope, days with options, under one half",0.55,experiments/vol_slope_v1/PREREG.md:39,,
+F760,forecast,R594-ETH,2026-12-24T17:07Z,"R594: ether, mean after costs above zero",0.70,experiments/vol_slope_v1/PREREG.md:39,,
