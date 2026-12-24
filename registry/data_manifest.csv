@@ -15,7 +15,8 @@ data/spot_symbols.json,DERIVED,python scripts/fetch_spot.py,,
 data/binance_spot,REFETCH,python scripts/fetch_extra.py,,"BTC and ETH spot, for the basis lanes."
 data/coinbase,REFETCH,python scripts/fetch_extra.py,,"BTC-USD, ETH-USD, USDT-USD candles for the Coinbase premium."
 data/deribit,REFETCH,python scripts/fetch_extra.py,,Deribit index and volatility series.
-data/deribit_trades,REFETCH,python scripts/fetch_deribit_trades.py,docs/provenance/deribit_trades.json,Deribit public trade history.
+data/deribit_trades,REFETCH,python scripts/fetch_deribit_trades.py,docs/provenance/deribit_trades.json,"Deribit public trade history. Checked 2026-12-24: the server now keeps about two years, so months before December 2024 cannot be fetched again."
+data/deribit_usdc_options,REFETCH,python scripts/fetch_deribit_usdc_options.py,docs/provenance/deribit_usdc_options.json,"Every trade of Deribit's dollar-settled options (SOL, XRP, BNB, PAXG, AVAX, TRX, HYPE, small BTC and ETH), 2024-12 to 2026-09 (R592). The server keeps about two years."
 data/binance_options,REFETCH,python scripts/fetch_binance_options.py,docs/provenance/binance_options.json,
 data/binance_recent,REFETCH,python scripts/fetch_binance_recent.py --end 2026-10-20 --unlock-post-archive,docs/provenance/binance_recent.json,
 data/coinm_1h,REFETCH,python scripts/fetch_coinm.py,docs/provenance/coinm_1h.json,

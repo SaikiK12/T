@@ -1,0 +1,7 @@
+R409's weeks brought to 73 points of volatility: 295, deviation 175
+deviation 175, fair price             PAYS 0%, UNDECIDED 23%, FAIR 77%; above zero after costs 12%; odds: middle 0.05, above 1 13%
+deviation 175, half as dear           PAYS 7%, UNDECIDED 62%, FAIR 31%; above zero after costs 51%; odds: middle 1.10, above 1 52%
+deviation 175, as dear as BTC and ETH PAYS 36%, UNDECIDED 60%, FAIR 4%; above zero after costs 88%; odds: middle 22.34, above 1 88%
+deviation 228, fair price             PAYS 1%, UNDECIDED 36%, FAIR 63%; above zero after costs 18%; odds: middle 0.18, above 1 19%
+deviation 228, half as dear           PAYS 8%, UNDECIDED 65%, FAIR 27%; above zero after costs 52%; odds: middle 1.13, above 1 53%
+deviation 228, as dear as BTC and ETH PAYS 28%, UNDECIDED 66%, FAIR 7%; above zero after costs 82%; odds: middle 6.95, above 1 83%

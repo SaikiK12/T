@@ -775,3 +775,10 @@ F736,resolve,R591-ABSENT,2026-12-24,R591 read,,experiments/leaders_early_v1/FIND
 F737,resolve,R591-REVERSED,2026-12-24,R591 read,,experiments/leaders_early_v1/FINDINGS.md:3,0,Resolve of F731
 F738,resolve,R591-ABOVE,2026-12-24,R591 read,,experiments/leaders_early_v1/FINDINGS.md:3,0,Resolve of F732; -11.7 bp a day
 F739,resolve,R591-ODDS,2026-12-24,R591 read,,experiments/leaders_early_v1/FINDINGS.md:3,0,Resolve of F733; 0.02 (2.44 one hour later)
+F740,forecast,R592-PAYS,2026-12-24T16:29Z,R592 answers PAYS,0.07,experiments/vol_sale_v1/PREREG.md:51,,
+F741,forecast,R592-FAIR,2026-12-24T16:29Z,R592 answers FAIR,0.53,experiments/vol_sale_v1/PREREG.md:51,,
+F742,forecast,R592-UNDECIDED,2026-12-24T16:29Z,R592 answers UNDECIDED,0.40,experiments/vol_sale_v1/PREREG.md:51,,
+F743,forecast,R592-ABOVE,2026-12-24T16:29Z,R592: mean after costs above zero,0.33,experiments/vol_sale_v1/PREREG.md:51,,
+F744,forecast,R592-GROSS,2026-12-24T16:29Z,R592: mean before costs above zero,0.62,experiments/vol_sale_v1/PREREG.md:51,,
+F745,forecast,R592-ODDS,2026-12-24T16:29Z,"R592: odds, as dear as BTC and ETH against a fair price, above 1",0.33,experiments/vol_sale_v1/PREREG.md:51,,
+F746,forecast,R592-CHOICE,2026-12-24T16:29Z,R592: selling only when dear adds to selling always,0.55,experiments/vol_sale_v1/PREREG.md:51,,

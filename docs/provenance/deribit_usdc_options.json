@@ -1,0 +1,11 @@
+{
+ "folder": "data/deribit_usdc_options",
+ "source": "https://history.deribit.com/api/v2/public/get_last_trades_by_currency_and_time (public, no key), currency USDC, kind option",
+ "script": "scripts/fetch_deribit_usdc_options.py",
+ "recorded_utc": "2026-12-24T16:30:00Z",
+ "excluded": [],
+ "files": 22,
+ "bytes": 41052677,
+ "combined_sha256": "8bf5749ea5549cf4296d8af34a5f18a2ca28b0a3bc4e06d7fdb461a8e6da88d9",
+ "note": "Every trade of Deribit's dollar-settled options, 2024-12 to 2026-09, 1,144,784 trades. combined_sha256 is over name+sha256 in name order. On 2026-12-24 the server answered nothing before late November 2024, for BTC and ETH too, although the lab had read trades from 2019 there in October 2026: months older than about two years can no longer be fetched again."
+}

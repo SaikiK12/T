@@ -1,0 +1,10 @@
+{
+ "data": "2ef602e161307467e160f5f8719eb8b5ef3f6ce13b550739391ccfb16fdca228",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/run_vrpsell2.py": "e3f3fd9aa244be01311755fe971b8091bd36f8bd2ee3b88ffe33e3d730a1821d",
+ "tests/test_run_vol_sale.py": "e42708899f70bffa78d37b6abff3ca7392e28d3fb8e5351701db9c84d716df83",
+ "experiments/vrpsell_v2/results/weeks.csv": "3e01043eda9e7cf3f2af5621ecd94e8170eb80beb15198100af71fa3939bd0af",
+ "experiments/vol_sale_v1/results/counts.txt": "c01a0bef7f77be050e6ecc2771d065a6ed7c02d0d443b0b946f348aa84c43bef",
+ "experiments/vol_sale_v1/results/power.txt": "d51332dacda2e35bf8cbb96007fcb6ea8a1f67f5686eb011c198357df4e031bc",
+ "docs/provenance/deribit_usdc_options.json": "dd69e9cafd4f92b51364972dc3db5d460df312d44a8febcd4cfc520f416599ea"
+}
