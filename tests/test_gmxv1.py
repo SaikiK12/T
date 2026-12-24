@@ -151,6 +151,10 @@ class TestGrid(unittest.TestCase):
         self.assertEqual(int(g["from"].iloc[0]), 1629158400)    # 2021-08-17, a Tuesday
         self.assertEqual(len(g), 102)
 
+    def test_week_of_block(self):
+        # first blocks of weeks 1 and 2 are 100 and 200: a block equal to a boundary's first block opens that week
+        self.assertEqual(list(g1.week_of_block([50, 99, 100, 150, 199, 200, 250], [100, 200])), [0, 0, 1, 1, 1, 2, 2])
+
     def test_interp(self):
         self.assertEqual(list(g1.interp_ts([5, 10, 15], [0, 10, 20], [100, 200, 400])), [150, 200, 300])
 

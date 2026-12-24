@@ -91,6 +91,21 @@ def cmd_decode():
     out.loc[hit, "timestamp"] = out.loc[hit, "block"].map(exact).astype(np.int64)
     out.loc[hit, "ts_method"] = "exact"
     assert (out.timestamp < END_S).all()
+    # week by block number against the exact first block of every boundary (boundaries.json), not by timestamp
+    gw = g1.v1_grid(GRID_FROM, END_S)
+    bb = boundary_blocks(gw)
+    out["week"] = g1.week_of_block(out.block.values, bb)
+    assert (out.block.values >= json.loads((OUT / "boundaries.json").read_text())[str(GRID_FROM)]).all()
+    week_ts = np.searchsorted(gw["from"].values, out.timestamp.values, side="right") - 1
+    changed = int((week_ts != out.week.values).sum())
+    lo = gw["from"].values[out.week.values]
+    hi = gw["to"].values[out.week.values] - 1
+    interp = (out.ts_method == "interpolated").values
+    clamp = interp & ((out.timestamp.values < lo) | (out.timestamp.values > hi))
+    out.loc[clamp, "timestamp"] = np.clip(out.timestamp.values[clamp], lo[clamp], hi[clamp])
+    out.loc[clamp, "ts_method"] = "interpolated_clamped_to_exact_week"
+    exact_ok = ~interp
+    assert ((out.timestamp.values[exact_ok] >= lo[exact_ok]) & (out.timestamp.values[exact_ok] <= hi[exact_ok])).all()
     (OUT / "decoded").mkdir(exist_ok=True)
     out.to_parquet(OUT / "decoded" / "position_changes.parquet", index=False)
     names = {t: tm[t][0] for t in by_topic}
@@ -100,9 +115,28 @@ def cmd_decode():
             "accounts": int(out.account.nunique()), "keys": int(out.key.nunique()),
             "index_tokens": out.index_token.value_counts().to_dict(),
             "collateral_tokens": out.collateral_token.value_counts().to_dict(),
-            "first_ts": int(out.timestamp.min()), "last_ts": int(out.timestamp.max())}
+            "first_ts": int(out.timestamp.min()), "last_ts": int(out.timestamp.max()),
+            "week_assignment": "by block number against the exact first block of each week boundary",
+            "events_changed_week_vs_interpolated_ts": changed, "events_changed_week_share": changed / len(out),
+            "timestamps_clamped_into_exact_week": int(clamp.sum()),
+            "rows_exact_ts": int((out.ts_method == "exact").sum())}
     (OUT / "decoded" / "decode_summary.json").write_text(json.dumps(info, indent=1))
     print(json.dumps(info, indent=1))
+
+
+GRID_FROM = 1630368000          # 2021-08-31T00:00Z: week 0 = the R933-aligned week of the first event by block number
+                                # (first event block 227,178 >= 226,911, the first block at 2021-08-31T00:00Z)
+
+
+def boundary_blocks(gw):
+    """Exact first block at or after the start of weeks 1..n-1 and at END_S (scripts/gmxv1_fetch.py boundaries)."""
+    d = {int(k): v for k, v in json.loads((OUT / "boundaries.json").read_text()).items()}
+    want = list(gw["from"].values[1:]) + [END_S]
+    assert set(int(t) for t in want) <= set(d), "boundaries.json incomplete: run scripts/gmxv1_fetch.py boundaries"
+    ex = exact_blocks()
+    for t, b in d.items():
+        assert ex[b] >= t and (b - 1 not in ex or ex[b - 1] < t), (t, b)
+    return np.array([d[int(t)] for t in want], dtype=np.int64)
 
 
 def _block_files():
@@ -156,13 +190,14 @@ def cum_rate_lookup(c):
     out = {}
     for tok, g in c[m].groupby("collateral_token"):
         g = g.sort_values(["block", "log_index"])
-        out[tok] = (g.timestamp.values, np.maximum.accumulate(g.after_entry_rate.values))
+        out[tok] = (g.block.values, np.maximum.accumulate(g.after_entry_rate.values))
     return out
 
 
-def rate_at(lookup, tok, ts):
+def rate_at(lookup, tok, blocks, side="right"):
+    """Last observed cumulative rate at blocks <= b (side right) or < b (side left: the state at a boundary block)."""
     t, r = lookup[tok]
-    i = np.searchsorted(t, ts, side="right") - 1
+    i = np.searchsorted(t, blocks, side=side) - 1
     return np.where(i >= 0, r[np.clip(i, 0, None)], 0.0)
 
 
@@ -174,14 +209,14 @@ def cmd_panel():
     liq = c.kind == "liquidation"
     for tok in c.loc[liq, "collateral_token"].unique():
         m = liq & (c.collateral_token == tok)
-        cum = rate_at(look, tok, c.loc[m, "timestamp"].values)
+        cum = rate_at(look, tok, c.loc[m, "block"].values)
         borrow = c.loc[m, "liq_size"] * np.maximum(cum - c.loc[m, "before_entry_rate"], 0) / g1.FUNDING_PRECISION
         c.loc[m, "fee_exact"] = np.minimum(c.loc[m, "liq_size"] * 0.001 + borrow, c.loc[m, "liq_collateral"])
-    first = int(c.timestamp.min())
-    grid_w = g1.v1_grid(first, END_S)
+    grid_w = g1.v1_grid(GRID_FROM, END_S)
     bounds = np.append(grid_w["from"].values, END_S)
-    c["week"] = np.searchsorted(grid_w["from"].values, c.timestamp.values, side="right") - 1
-    assert (c.week >= 0).all()
+    d0 = json.loads((OUT / "boundaries.json").read_text())[str(GRID_FROM)]
+    bblk = np.concatenate([[d0], boundary_blocks(grid_w)])                       # boundary k -> its first block
+    assert (c.week == g1.week_of_block(c.block.values, bblk[1:-1])).all() and (c.week >= 0).all()
     c["max_size"] = c.groupby(["key", "pos_seq"]).after_size.transform("max")
     c["volume"] = np.where(c.kind == "liquidation", 0.0, c.size_delta)
     c["win"] = c.is_close & (c.kind != "liquidation") & (c.realised_cum > 0)   # position's realised price pnl
@@ -193,10 +228,11 @@ def cmd_panel():
     sym = c.index_token.map(lambda a: TOKENS[a][1])
     assert sym.notna().all(), set(c.index_token) - set(TOKENS)
     # open state of every key at each boundary: the last change at or before T
-    c["next_ts"] = c.groupby("key").timestamp.shift(-1).fillna(np.inf)
+    c["next_block"] = c.groupby("key").block.shift(-1).fillna(np.inf)
     st = c[c.after_size > 0].copy()
-    st["b_from"] = np.searchsorted(bounds, st.timestamp.values, side="right")   # first boundary index after ts
-    st["b_to"] = np.searchsorted(bounds, st.next_ts.values, side="right")       # boundaries <= next change ts
+    # the state after a change at block b marks boundary k when b < first block of k <= the key's next change block
+    st["b_from"] = np.searchsorted(bblk, st.block.values, side="right")
+    st["b_to"] = np.searchsorted(bblk, st.next_block.values, side="right")
     st = st[st.b_to > st.b_from]
     rep = np.repeat(st.index.values, (st.b_to - st.b_from).values)
     bi = np.concatenate([np.arange(a, z) for a, z in zip(st.b_from.values, st.b_to.values)]) if len(st) else []
@@ -214,7 +250,7 @@ def cmd_panel():
     cum = np.zeros(len(U))
     for tok in U.collateral_token.unique():
         m = (U.collateral_token == tok).values
-        cum[m] = rate_at(look, tok, U.loc[m, "T"].values)
+        cum[m] = rate_at(look, tok, bblk[U.loc[m, "bi"].values], side="left")
     U["ufee"] = U.after_size * np.maximum(cum - U.after_entry_rate, 0) / g1.FUNDING_PRECISION
     U["u"] = np.maximum(U.upnl - U.ufee, -U.after_collateral)
     Ua = U.groupby(["account", "bi"]).u.sum()
@@ -393,8 +429,10 @@ def cmd_provenance():
         per_dir[top] = (n + 1, b + p.stat().st_size)
         total += p.stat().st_size
     man = [json.loads(x) for x in (OUT / "manifest.jsonl").read_text().splitlines()]
-    rec = {"folder": "data/gmxv1_20261224", "unit": "DYN2V1", "status": "PROVISIONAL (timestamps interpolated; "
-           "the exact-timestamp sample does not check out at the minute level: see checks)",
+    rec = {"folder": "data/gmxv1_20261224", "unit": "DYN2V1",
+           "status": "COMPLETE for Arbitrum: weeks assigned by block number against the exact first block of every "
+                     "week boundary (boundaries.json); within-week timestamps interpolated (sample median error "
+                     "1,281 s), used only for within-week fields such as holding time",
            "source": "GMX v1 Vault 0x489ee077994B6658eAfA855C308275EAd8097C4A on Arbitrum One, eth_getLogs and "
                      "eth_getBlockByNumber / eth_getTransactionReceipt on the keyless public RPC "
                      "https://arb1.arbitrum.io/rpc; Vault.sol from github.com/gmx-io/gmx-contracts (commit "

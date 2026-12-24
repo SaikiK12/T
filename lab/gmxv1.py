@@ -238,6 +238,13 @@ def reconstruct(ch):
     return c
 
 
+def week_of_block(blocks, boundary_blocks):
+    """Week index of each block: the number of week boundaries whose first block is <= the block (boundary_blocks:
+    the exact first block at or after the start of weeks 1, 2, ..., sorted). Block timestamps never decrease, so a
+    block at or after a boundary's first block is at or after the boundary."""
+    return np.searchsorted(np.asarray(boundary_blocks), np.asarray(blocks), side="right")
+
+
 def boundary_index(ts, bounds):
     """For each change at ts, the boundaries T it covers until the key's next change at ts_next: T in (ts, ts_next]."""
     return np.searchsorted(bounds, ts, side="right")
