@@ -18,7 +18,8 @@
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
 - **25-12-2026, quatre petits livres tenus ensemble sur le même argent (POOL4, R599, [protocole](../experiments/four_books_v1/PREREG.md), [fiche K](STRATEGY_BOOK.md)) : figé, pas de mise.** Portage, achat de la volatilité le week-end, tendance lente, vente d'assurance : leurs semaines n'ont presque pas de lien.
-  - **Sur des semaines déjà lues, donc trop belles :** 1,59 € par jour pour 2 000 € depuis avril 2024 aux coûts d'aujourd'hui, 0,72 € avec des coûts ordinaires ; cash 0,24 €. Pire mois −60 € et −90 €.
+  - **Sur des semaines déjà lues, donc trop belles :** 1,59 € par jour pour 2 000 € depuis avril 2024 aux coûts d'aujourd'hui, 0,72 € avec des coûts ordinaires ; cash 0,24 €. Pire mois −60 € et −90 €. La vente d'assurance n'y sert que couverte sur une plateforme sans frais.
+  - **Deux pistes laissées le même soir :** options d'un jour (la formule de durée dit qu'une semaine est presque la meilleure durée) et contrats oui/non de Hyperliquid (carnets trop larges).
   - **Lectures sur des semaines neuves :** 5 juillet 2027 et 5 avril 2028. À vérifier avant toute mise : la garantie demandée par chaque plateforme.
 - **24-12-2026 (nuit), « il y a pas mieux que 3 € par jour, sans la chance ? » : rien de régulier n'arrive à 3 € sur 2 000 €. Pas de mise.**
   - **Deux contrats sur l'or dans un seul compte (ONEACCT1, R598, [résultat](../experiments/one_account_v1/FINDINGS.md)) : non.** −0,25 € par jour pour 2 000 €, de janvier à septembre 2026. La marge commune a tenu, mais le loyer écrit dans la formule n'est pas le loyer payé. Six actions seront lues à partir du 5 avril 2027, l'or une seconde fois à partir du 20 janvier.
