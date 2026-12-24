@@ -295,3 +295,4 @@ R581,PASS,2.65,primary,fresh,+1.83 bp a day; error 0.69; t 2.65: PAYS against ha
 R582,PASS,3.61,primary,fresh,+2.76 bp a day of a whole place out; error 0.76; t 3.6: PAYS at the last look (first look t 1.89),1.6,3.61,yes,,
 R583,PASS,2.92,primary,fresh,+1.87; error 0.64; t 2.9: PAYS; no better than the average rare class (t 0.21),3.99,2.92,yes,2.95,1.87
 R585,OTHER,1.15,primary,fresh,+2.70 bp a day of a whole place out; error 2.36; t 1.15: UNDECIDED (0.68 once the dead shares are paid),,,,,
+R586,PASS,2.94,primary,fresh,"+2.49 bp a day of all the money; error 0.85; t 2.94 once a false gain is taken out (as frozen +3.83, 1.58, t 2.42): PAYS",6.09,2.94,yes,5.98,2.49

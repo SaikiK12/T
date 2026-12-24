@@ -7,6 +7,8 @@
        expected gap in h days = sum over the past of x(t - s) w(s), with w(s) proportional to 1 / ((s + h) s^(H + 1/2)),
    beside the rule's habit, the mean of 125, 250 and 500 closes. Slope of the real move on the expected one (1: exact), one day skipped, and the share of the moves it explains.
 3. Which level pulls a gap: its own habit, or the price of the ordinary share? Mean move a day over the next twenty days, one skipped, on both distances at once.
+    python scripts/measure_twin_gap.py after > experiments/twin_twice_v1/results/after.txt     # half a minute: R586 after its read, without its false gain
+
 Gaps in basis points; moves cut at 6,000 bp; errors with the quarters of the year as independent pieces. The line-days are those on which the rule could choose the line.
 """
 from __future__ import annotations
@@ -141,5 +143,57 @@ def main() -> None:
         print(f"   {title}: " + " | ".join(f"{100 * x:+.3f} ({t:+.1f}), above zero in {int((b[:, i] > 0).sum())} of {len(b)} windows" for i, (x, t) in enumerate(zip(pooled, pooled * np.sqrt(w.sum(axis=0))))))
 
 
+def after() -> None:
+    """R586 after its read. The protocol adds what a share left alone did since the last common day; on 1999-06-07 Embraer grouped 100 shares into one while its other class changed code, and the grouping came out as a gain."""
+    import copy
+    import run_twin_twice as T
+    warnings.filterwarnings("ignore")
+    them = T.fresh()
+
+    def fixed(way: str) -> list:
+        out = []
+        for M, q in them:
+            W, own = copy.copy(M), tuple(x.copy() for x in M.own)
+            if way == "nothing added":
+                own = tuple(np.zeros_like(x) for x in own)
+            elif way != "as frozen" and ("EMBR3", "EMBR5") in M.lines:
+                j = M.lines.index(("EMBR3", "EMBR5"))
+                own[0][M.days.index("1999-06-07"):, j] -= 1e4 * np.log(100)
+                if way == "less what the other class did under its new code":
+                    own[0][M.days.index("1999-08-31"):, j] -= 1e4 * np.log(5.32 / (100 * 0.02))
+            W.own = own
+            out.append((W, q))
+        return out
+    print("1. The frozen criteria with what is added for a share left alone, four ways: every day | without right days | 1995-2026 alone")
+    for way in ("as frozen", "nothing added", "less the grouping", "less what the other class did under its new code"):
+        b = T.books(fixed(way))
+        word, s = T.verdict(b)
+        print(f"   {way}: {word} | " + " | ".join(f"{x['mean']:+.2f} ({x['se']:.2f}), t {x['t']:+.2f}" for x in s), "| Embraer, net of the place", [round(q["net"]) for x in b for q in x["trades"] if q["line"] == ("EMBR3", "EMBR5") and q["end"] == "one share alone"])
+    raw, them = them, fixed("nothing added")
+    print("2. The whole read again, nothing added")
+    T.save = lambda *_: None
+    T.reads(them, "run")
+    b = T.books(them)
+    print("3. Windows, bp a day of all the money, nothing added")
+    for a, z in (("1990", "1993"), ("1995", "2002"), ("2003", "2007"), ("2008", "2019"), ("2020", "2026"), ("2023", "2026")):
+        cut = [x for x in (dict(x, on=x["on"] & np.array([a <= d[:4] <= z for d in x["days"]])) for x in b) if x["on"].any()]
+        print(f"   {a} to {z}: net {B.say(T.money(cut))} | before costs {B.say(T.money(cut, 'gross'))} | without the moves above {B.JUMP:.0f} bp {B.say(T.money(B.less(cut, 'leap')))}")
+    for lab, bs in (("both sets", b), ("1995 to 2026", b[1:])):
+        day, month = np.concatenate([(x["gain"] / x["places"])[x["on"]] for x in bs]), {}
+        for x in bs:
+            for d, g, o in zip(x["days"], x["gain"] / x["places"], x["on"]):
+                if o:
+                    month[d[:7]] = month.get(d[:7], 0.0) + g
+        v, k = np.array(list(month.values())), list(month)
+        print(f"   {lab}, by month: days above zero {np.mean(day > 0):.0%}, skew {((day - day.mean()) ** 3).mean() / day.std() ** 3:+.1f}; months above zero {np.mean(v > 0):.0%}, worst {v.min():+.0f} ({k[v.argmin()]}), best {v.max():+.0f} ({k[v.argmax()]}, {v.max() / v.sum():.0%} of the gain) | {day.mean() * 2.52:+.1f}% a year, {day.mean() * .2:+.2f} euros a day on 2,000")
+    print("4. Where the gain sits: net of a place, bp (error); both sets")
+    R = [dict(q, stay=M.days.index(q["to"]) - M.days.index(q["since"]), worth=float(np.exp(K.own[u][M.days.index(q["since"]), M.lines.index(q["line"])] / 1e4)))
+         for (M, _), (K, _), x in zip(them, raw, b) for q in x["trades"] for u in (0 if q["side"] > 0 else 1,)]
+    for lab, key, edges in (("distance from the habit at the purchase", "at", (-1e6, -3000, -2000, -1500, -1000, 0)), ("under the ordinary share by", "premium", (-1e6, -5000, -2500, -1000, -500, 0)), ("worth of a share since 1995, reais", "worth", (0, .1, 1, 5, 20, 1e6)), ("days held", "stay", (0, 10, 30, 60, 120, 250, 1e6))):
+        for a, z in zip(edges[:-1], edges[1:]):
+            v = np.array([q["net"] for q in R if a <= q[key] < z and (key != "worth" or q["since"] > "1995")])
+            print(f"   {lab}, {a:g} to {z:g}: {len(v)} places, {v.mean():+.0f} ({v.std(ddof=1) / len(v) ** .5:.0f}), sum {v.sum():+.0f}")
+
+
 if __name__ == "__main__":
-    main()
+    after() if sys.argv[1:] == ["after"] else main()

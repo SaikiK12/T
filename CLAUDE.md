@@ -299,6 +299,12 @@ not to add process.
       pieces that can be checked apart, within rule 3's two agents at once and with members that never approve everything on their own.
       Its settings here are `.essaim/config.json` (two at once, a cost cap, `edits`) and the roles `lab-reader` and `lab-critic`.
 
+23. **Be faster** (owner 2026-12-24: "Be faster"; R586 took two hours of polish for a read of 78 seconds, and the last repair put the only error in, L145).
+    - **The number first:** the owner gets it as soon as a critic has read it. Registers, lesson and dossier come after the message, not before.
+    - **A question has a clock:** ninety minutes from its page to its freeze. When it runs over, the design is cut to the part that decides, or the question goes back to the register.
+    - **One critic and one second program, launched together,** while I work on the next question. Each has five minutes and a word limit. After they have spoken nothing new enters the rule or the measure; a fault gets the smallest repair.
+    - Independent commands run side by side in one call, and a script that runs over a minute is split.
+
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**
   - Hunt bugs as hard when a result pleases as when it fails (Millikan's oil drop).
@@ -415,6 +421,7 @@ not to add process.
      formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass
      gets a hand-computed test (L116: 9 of 11 passed R557's first suite). Then a reader who has only the protocol writes the rule again and runs it on the learning
      years: tests check the code against my reading, this checks the words (L143: the cost tested on the evening before or on the close decided R582's word).
+     Any term of the measure prints, before the freeze, the size of what it adds on the real data, without its sign, largest first (L145: a grouping of 100 shares came out as a gain).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
      the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
      - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
