@@ -45,6 +45,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`depth_replay`](depth_replay.py): R314 paired-depth replay with a same-state top-level capacity control.
 - [`deribit`](deribit.py): Deribit public clients for forward carry lanes: linear USDC perpetuals (API v2, no key).
 - [`dyn2`](dyn2.py): DYN2 (DYN2BUILD, 2026-12-24): execution engine for weekly weight paths over R933's experts.
+- [`dyn2lane`](dyn2lane.py): DYN2LANE R941 (experiments/x_dyn2_v1, 2026-12-24): frozen tests, labels, forward pick rule and forward guards of the DYN2 lane.
 - [`dyn2pol`](dyn2pol.py): DYN2 (DYN2BUILD, 2026-12-24): the lane's pre-specified weekly policies over R933's 12 experts.
 - [`e_tsmom`](e_tsmom.py): Vol-targeted time-series momentum book on daily bars (lane e_tsmom_long, R800).
 - [`eea_execution`](eea_execution.py): Conditional CDE/Kraken displayed-depth costs; never fills, funding or a return.
