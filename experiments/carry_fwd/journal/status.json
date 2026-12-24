@@ -1,37 +1,37 @@
 {
- "last_scored_hour": "2026-12-23T18:00:00+00:00",
- "days_ticketed": 83,
+ "last_scored_hour": "2026-12-24T00:00:00+00:00",
+ "days_ticketed": 84,
  "BIN": {
   "coverage": {
    "symbols": 84,
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6313820345674904,
+  "market_mean_apr_now": -0.6162641482909134,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3604691321925202,
-    "spot": false
-   },
-   {
-    "symbol": "SAMSUNGUSDT",
-    "apr": 0.20675181993889663,
+    "apr": 0.3722184806550407,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.20450098097474742,
+    "apr": 0.21851333161976072,
+    "spot": false
+   },
+   {
+    "symbol": "EWYUSDT",
+    "apr": 0.21185329793074933,
+    "spot": false
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "apr": 0.20259568673888378,
     "spot": false
    },
    {
     "symbol": "SKHYNIXUSDT",
-    "apr": 0.17605774859210518,
-    "spot": false
-   },
-   {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.17028831494220262,
+    "apr": 0.17879403195214158,
     "spot": false
    }
   ],
@@ -50,7 +50,7 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 64,
+   "days": 65,
    "days_invested": 0,
    "total": 0.0,
    "total_2x": 0.0,
@@ -78,23 +78,23 @@
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3597683307513459
+    "apr": 0.3709616643330568
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.20391333420169153
+    "apr": 0.21766166687787822
    }
   ],
-  "market_mean_apr_now": -1.3847412268122887,
+  "market_mean_apr_now": -1.3549064445579622,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3597683307513459,
+    "apr": 0.3709616643330568,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.20391333420169153,
+    "apr": 0.21766166687787822,
     "spot": true
    },
    {
@@ -104,7 +104,7 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.11838166469412197,
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
@@ -143,25 +143,25 @@
    }
   },
   "ontime": {
-   "days": 64,
-   "days_invested": 56,
-   "total": 0.01244329803582124,
-   "total_2x": 0.005123298104068965,
-   "total_3x": -0.002196701827683242,
-   "total_spot5": 0.014493298035821188,
-   "total_r191_timing": 0.011467928251174908,
-   "funding": 0.012363899879116819,
-   "basis": 0.007399398088454306,
+   "days": 65,
+   "days_invested": 57,
+   "total": 0.01247433970626636,
+   "total_2x": 0.005154339774514086,
+   "total_3x": -0.0021656601572381216,
+   "total_spot5": 0.014524339706266308,
+   "total_r191_timing": 0.011498969921620028,
+   "funding": 0.012554699878953319,
+   "basis": 0.007239639759062906,
    "cost": 0.007319999931751599,
-   "avg_open": 2.0885416666666665,
-   "ann": 0.070965684110543,
-   "sharpe": 4.445102087627763,
-   "t_nw": 1.8861100304610812,
+   "avg_open": 2.102564102564102,
+   "ann": 0.07004821527364956,
+   "sharpe": 4.420999181470492,
+   "t_nw": 1.8876909555456807,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 56,
-    "mean": 0.00022220175063966498,
-    "hit": 0.6428571428571429,
+    "n": 57,
+    "mean": 0.00021884806502221683,
+    "hit": 0.6491228070175439,
     "worst": -0.001551788276204,
     "invalid_n": 0,
     "n_clusters": null,

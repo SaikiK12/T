@@ -1,0 +1,853 @@
+{
+"folder": "data/rev_hl_20261223",
+"source": "Wayback Machine captures of https://stats-data.hyperliquid.xyz/Mainnet/leaderboard (CDX listing bounded to=20260930235959; 26 captures 2025-01-26..2026-09-14 requested at their exact timestamps in id_ mode, redirects refused) and the Hyperliquid info API userNonFundingLedgerUpdates (40 addresses, startTime/endTime = the origin Date of two formation captures, 2025-07-04/08). Every response: manifest.jsonl (key, method, URL, body, UTC, status, headers, bytes, sha256 and SHA-1 of the body as received, sha256 of the saved .gz)",
+"script": "scripts/rev_hl_fetch.py (cdx, captures, build, describe, check, provenance); lab/revhl.py",
+"recorded_utc": "2026-12-23T21:42:40Z",
+"excluded": [],
+"files": 80,
+"bytes": 231589961,
+"combined_sha256": "314c930d4b0334bc3fd147400d2a992d0f3597230658ca77c444f711f290212b",
+"subfolders": {
+".": {
+"files": 5,
+"bytes": 83829
+},
+"evaluation": {
+"files": 3,
+"bytes": 96793078
+},
+"panel": {
+"files": 5,
+"bytes": 57246648
+},
+"raw": {
+"files": 67,
+"bytes": 77466406
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "captures.csv",
+"bytes": 10597,
+"sha256": "45715ec29a8b9cb75bd35cc98290df56f6fe9aa70ed931f8ed03a370c9034730"
+},
+{
+"path": "check_ledger.json",
+"bytes": 10953,
+"sha256": "9b161b29835d262afa0a40c8d75b85c14679e83d259f2b43460e09149edf5908"
+},
+{
+"path": "evaluation/evaluation_long.parquet",
+"bytes": 68378887,
+"sha256": "268cf8cfc075274eada43fb34cf8d19f6a5755abdbf2312aa5d1fd3fee93e60c"
+},
+{
+"path": "evaluation/evaluation_subperiods.parquet",
+"bytes": 24032508,
+"sha256": "c02933f1b1653ccd6041076cd04b2b2ac4f3e89476480a180c657c9615849a17"
+},
+{
+"path": "evaluation/evaluation_window.parquet",
+"bytes": 4381683,
+"sha256": "9341726206a45fe521487fcfc3309d129a937cb6eb875294082896e639b2fbf2"
+},
+{
+"path": "formation_structure.json",
+"bytes": 9673,
+"sha256": "502031d35d1a367d8c618b3fb86c9178fa1ef8e8d44cb3378111df6d9e0ca050"
+},
+{
+"path": "manifest.jsonl",
+"bytes": 50000,
+"sha256": "4fd83c8a1ef5f6c297d924414fc8cf02846bcd470b6dde6702dcd139f2f12c72"
+},
+{
+"path": "panel/formation_long.parquet",
+"bytes": 37960824,
+"sha256": "de6380733858d55bfb30a6d64033dd68d09b36e647f49bef3c5a7f9c7e1d258c"
+},
+{
+"path": "panel/formation_subperiods.parquet",
+"bytes": 10343589,
+"sha256": "2e3ee06f9be731d2eb586bb02241eb3d6a172db99322454de6820141217bd23b"
+},
+{
+"path": "panel/formation_window.parquet",
+"bytes": 2696342,
+"sha256": "bf0071f6d9bafa70f7dd657ca733a9828aea023a6f33275bd220323d7c762a14"
+},
+{
+"path": "panel/pre_subperiods.parquet",
+"bytes": 2621863,
+"sha256": "fea981843a8e25543ad5a826396889d19a937d2b512e51c8ccb8fa97bb1b4221"
+},
+{
+"path": "panel/pre_window.parquet",
+"bytes": 3624030,
+"sha256": "7c85d15697dbe38ee53c031a1ab00f662885b6db9695a5cbfed10dca32a9dce1"
+},
+{
+"path": "raw/cdx_listing.gz",
+"bytes": 1122,
+"sha256": "b9b1369d7fd564cbe6d6d5bfafb265094270097292f48bf8dee72fc21ebcbaed"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_00.gz",
+"bytes": 484,
+"sha256": "1853ef84d5c3243f2830f39489ef9933183a8adee01d0447b1df4000606851e5"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_01.gz",
+"bytes": 336,
+"sha256": "45930e47d3dc10184a40d9aba3fb603db6c907bae89a6c83a95340c1fc4207af"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_02.gz",
+"bytes": 142,
+"sha256": "ca50d29493145d60196ff5c4678ff1cad721937623ce630863de5cae396b86a5"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_03.gz",
+"bytes": 140,
+"sha256": "0e0a4d227c41f877ef5a6281510a89e0678be5bf46da951bfaebe27c76b0eeaa"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_04.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_05.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_06.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_07.gz",
+"bytes": 228,
+"sha256": "48b1841be909826f3eb3484a194424d993800a2fce4b1f21ec5ac9949083c353"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_08.gz",
+"bytes": 631,
+"sha256": "79c471a00bdb00326db33096115143e16a3157f8c3040576a7783a8b29fd0eb9"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_09.gz",
+"bytes": 352,
+"sha256": "cbd9d89e3385888dfedb92b0d7e166dc5dfd7ffd794f56c5ceaa17dffd13011b"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_10.gz",
+"bytes": 304,
+"sha256": "524aac256e82e116a3797067a83894052bbeabab83c0d62faf83a4610eac625a"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_11.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_12.gz",
+"bytes": 160,
+"sha256": "b17ccb85bb4f1daf4747385e33025247cee26d409bf28055ed68c022feb43dac"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_13.gz",
+"bytes": 708,
+"sha256": "83799b63a9108523b47ba3afe75924aa65722c3944151eb054431806c42fc7e4"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_14.gz",
+"bytes": 267,
+"sha256": "7c2b5dbb9e8829a15ee91e09e4cd8e43723955aad8bfcdf7eb3f1dba5dadf181"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_15.gz",
+"bytes": 973,
+"sha256": "0752fd3353fcba14c0e7ae9c1470010abbc70d9b8b595c2500b7362d8d686c4e"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_16.gz",
+"bytes": 660,
+"sha256": "ec422fb6e929ad28c67ce7495b57b584799366c0168c68e93d1d44ab18c5f5ec"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_17.gz",
+"bytes": 344,
+"sha256": "598a4bf704ab78ad9d98a45f788debda72b1f2e0e823f0510e8b09035353a113"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_18.gz",
+"bytes": 257,
+"sha256": "1b45983dde1c000b0422b26ddef30dd55c3f08a7e5b92dca0cdfbd841d3866fd"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_19.gz",
+"bytes": 138,
+"sha256": "cd3cc6d1eb888517915c981d5d1b1f105b550a8f71a34041df7de8ba4025ecb3"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_20.gz",
+"bytes": 629,
+"sha256": "c5a7496b2d4d3e84d21a198745bc5162cfb6dcbf49f2e9d4b0466419c87e7eac"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_21.gz",
+"bytes": 275,
+"sha256": "712e2ddf2c2006a87559704b2ae7f577197e730fdf706fddf4e172596997acd8"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_22.gz",
+"bytes": 809,
+"sha256": "546e4def092fbb802460abc1e9db7a0e2360a8de46c8e3a0f4d973455ba6c386"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_23.gz",
+"bytes": 430,
+"sha256": "b8a37a1e3de001b151357f16832ae690cbbe0863801994fa2b32a99820273c2e"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_24.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_25.gz",
+"bytes": 331,
+"sha256": "ae387344d5695cac74ab53e8d15918c53059eab1b72e4a676307a8cae2a9b210"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_26.gz",
+"bytes": 345,
+"sha256": "16b0aff2f12937dd12652f9a642998cbc195984b228a45633c846a03aa1a40ea"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_27.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_28.gz",
+"bytes": 680,
+"sha256": "df48cb4bc9f5d661dc00bef02949d119d1638d3d4bd9ba9d8f332f96772c5748"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_29.gz",
+"bytes": 333,
+"sha256": "6559853b378b637dc62dedbe993c18a75bbc46234c9da745475fa12f8ce0d9b3"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_30.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_31.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_32.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_33.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_34.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_35.gz",
+"bytes": 161,
+"sha256": "5415b86b6673aab61f308139640011420e4d78fadcf5c3260359b081e7f45a2f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_36.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_37.gz",
+"bytes": 164,
+"sha256": "34ae0e91b59d597fd82dea121b071fffab094c1ac6c12be9ad5636e5d8e770eb"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_38.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/ledger_20250704142206_20250708212755_39.gz",
+"bytes": 22,
+"sha256": "d15254cd9d142b950433cb8d1c0efb328352fa04db90c0f4d6eb2a68dead445f"
+},
+{
+"path": "raw/wb_20250126034319.gz",
+"bytes": 6505483,
+"sha256": "a31d33e11894cc55bd534306b1b8b93bf0cb245065863143643c25f8dff97e6f"
+},
+{
+"path": "raw/wb_20250227084305.gz",
+"bytes": 1358981,
+"sha256": "58da78f02198184a73b2d64c8eeeca0e25204d37b025f51279504730991dbd3b"
+},
+{
+"path": "raw/wb_20250519025102.gz",
+"bytes": 1776633,
+"sha256": "813bc4e8d383b9b14e8406c545724107fdc34c458c9ecfad160938f2d98a9f8a"
+},
+{
+"path": "raw/wb_20250519213338.gz",
+"bytes": 1791339,
+"sha256": "9065dce370473b37bbe7c1d5ba6c2c66beee273ec592b86f11c38b56b12b89c2"
+},
+{
+"path": "raw/wb_20250704142206.gz",
+"bytes": 1992774,
+"sha256": "72f49519604d65c439f3091858988256ca30086f1535bd80506f2411fa6facc7"
+},
+{
+"path": "raw/wb_20250708212755.gz",
+"bytes": 2039869,
+"sha256": "57f4568269dca2129bb5abf9e9eca334bfbfda6a7370e8d2cbe30ac90ecbfd0e"
+},
+{
+"path": "raw/wb_20250720235054.gz",
+"bytes": 2262815,
+"sha256": "9aeb63510916536fe78bad2188e6dcd3f76719800be5b99de0ca81ef36149e7b"
+},
+{
+"path": "raw/wb_20250804025139.gz",
+"bytes": 2199787,
+"sha256": "d24eef717ed513d21a2b2c11051dd7f6756f94e7d2ea2fb1a5fbfda6d2adccf7"
+},
+{
+"path": "raw/wb_20250830110830.gz",
+"bytes": 2349677,
+"sha256": "7499df93faa7aa9a21b9ef6ea3c3927ff55bde4330f1ae2c29ce0f52f420b307"
+},
+{
+"path": "raw/wb_20251110111744.gz",
+"bytes": 2770723,
+"sha256": "7157edde039fc0807adc3ae352cd8f584375cbcb241886bc726a7eca2effa701"
+},
+{
+"path": "raw/wb_20251112215736.gz",
+"bytes": 2425349,
+"sha256": "4d298e94225776deb706338a9eb1430a478fbb013cd5f034a25a81c7723a8fa7"
+},
+{
+"path": "raw/wb_20260126175041.gz",
+"bytes": 2638582,
+"sha256": "3f94656f277dddd71d431cddc2282f9d7e0f73b56cd5c8c8b430bde8ad24c086"
+},
+{
+"path": "raw/wb_20260130210457.gz",
+"bytes": 2827838,
+"sha256": "610c50597952da66f98be3ce9b6a2613e88336d19472427fcb037839d31ce09c"
+},
+{
+"path": "raw/wb_20260201175917.gz",
+"bytes": 2877707,
+"sha256": "596cfe6af79a11a769e7f9d58cbf9c49f8ad4b2be845c034b0890bec864d13da"
+},
+{
+"path": "raw/wb_20260206183705.gz",
+"bytes": 3026427,
+"sha256": "e6359b3ea8cd7ada038c96388f87cdae13f3cf94bba8324346f8a0b82cb37206"
+},
+{
+"path": "raw/wb_20260220230857.gz",
+"bytes": 2855449,
+"sha256": "9827e7759163f82b4de1cbd57e6ca7a10870fe15ff94c14a705c55b3c9bba1ea"
+},
+{
+"path": "raw/wb_20260311115629.gz",
+"bytes": 2937120,
+"sha256": "4a4ab369c313508dca4f36d8c78634773f487a2db0ddc0b9c6a7290a02d90479"
+},
+{
+"path": "raw/wb_20260325160123.gz",
+"bytes": 3113061,
+"sha256": "142865ded841bc16642044b9aff6e4675017f073b95616b6d098c2ea8053e2d1"
+},
+{
+"path": "raw/wb_20260403153852.gz",
+"bytes": 3080813,
+"sha256": "bea7bddbe25fc3e962c6369a88d23ac53e3362a4255ff060fe203d468c1cadc8"
+},
+{
+"path": "raw/wb_20260627082610.gz",
+"bytes": 3615483,
+"sha256": "d0e2746ac5e067f9ffa47201c7a4556810bfd8c1290be3b2c30944490b556704"
+},
+{
+"path": "raw/wb_20260702134311.gz",
+"bytes": 3750488,
+"sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb"
+},
+{
+"path": "raw/wb_20260702134635.gz",
+"bytes": 3750488,
+"sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb"
+},
+{
+"path": "raw/wb_20260702134636.gz",
+"bytes": 3750488,
+"sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb"
+},
+{
+"path": "raw/wb_20260703095529.gz",
+"bytes": 3788789,
+"sha256": "7e3f6ab37a008d0aa4cab87c772bb87667f02b3665a9c12f9e678192d3199248"
+},
+{
+"path": "raw/wb_20260914015043.gz",
+"bytes": 3978409,
+"sha256": "d6f27328154a61b3a20a6dbd407ce8facb114287a51eeb77df67bea5fe4e4f4b"
+},
+{
+"path": "raw/wb_20260914031920.gz",
+"bytes": 3990123,
+"sha256": "1dcd300096ea5d314cd7c7e8e77f07994f04e966e79a270bead2676c734b724b"
+},
+{
+"path": "windows.json",
+"bytes": 2606,
+"sha256": "352c780ad9bc95c65046cc0f6364b5612222e4c1dec90883da5d063353c35188"
+}
+],
+"cut": "2026-10-01T00:00:00Z",
+"rule": "bounded at request time: CDX to=20260930235959 lists no later capture; each capture served with Memento-Datetime equal to the requested timestamp (26/26) and its SHA-1 equal to the CDX digest (26/26); origin Date headers 0-53 minutes before the Wayback timestamps; info API endTime 1752007502000 (2025-07-08T20:45:02Z); no live leaderboard or current-only page requested",
+"windows": {
+"fixed_by": "REV2-DATA 2026-12-23, before any evaluation-window statistic; calendar and layout rules only (lab/revhl.py, scripts/rev_hl_fetch.py fixed_windows)",
+"cut": "2026-10-01T00:00:00Z",
+"rule": "nodes: captures < 24 h apart (chained) form one cluster, its last capture is the node; boundary = the node nearest the midpoint of [first node, last node]; formation starts at the first node whose capture carries only the day/week/month/allTime windows (the 2025-01-26 capture also carries perp* windows, its allTime includes spot, and it lists small accounts that later captures leave out), so earlier nodes form the pre snapshot; evaluation runs from the boundary to the last node; window pnl = change in cumulative perp pnl (pnl_cum) between the two end captures, missing unless the address is in both",
+"pre": {
+"start": "20250126034319",
+"end": "20250227084305",
+"start_utc": "2025-01-26T03:43:19+00:00",
+"end_utc": "2025-02-27T08:43:05+00:00",
+"days": 32.21,
+"nodes": [
+"20250126034319",
+"20250227084305"
+],
+"captures": [
+"20250126034319"
+]
+},
+"formation": {
+"start": "20250227084305",
+"end": "20251112215736",
+"start_utc": "2025-02-27T08:43:05+00:00",
+"end_utc": "2025-11-12T21:57:36+00:00",
+"days": 258.55,
+"nodes": [
+"20250227084305",
+"20250519213338",
+"20250704142206",
+"20250708212755",
+"20250720235054",
+"20250804025139",
+"20250830110830",
+"20251110111744",
+"20251112215736"
+],
+"captures": [
+"20250227084305",
+"20250519025102",
+"20250519213338",
+"20250704142206",
+"20250708212755",
+"20250720235054",
+"20250804025139",
+"20250830110830",
+"20251110111744",
+"20251112215736"
+]
+},
+"evaluation": {
+"start": "20251112215736",
+"end": "20260914031920",
+"start_utc": "2025-11-12T21:57:36+00:00",
+"end_utc": "2026-09-14T03:19:20+00:00",
+"days": 305.22,
+"nodes": [
+"20251112215736",
+"20260126175041",
+"20260130210457",
+"20260201175917",
+"20260206183705",
+"20260220230857",
+"20260311115629",
+"20260325160123",
+"20260403153852",
+"20260627082610",
+"20260703095529",
+"20260914031920"
+],
+"captures": [
+"20260126175041",
+"20260130210457",
+"20260201175917",
+"20260206183705",
+"20260220230857",
+"20260311115629",
+"20260325160123",
+"20260403153852",
+"20260627082610",
+"20260702134311",
+"20260702134635",
+"20260702134636",
+"20260703095529",
+"20260914015043",
+"20260914031920"
+]
+},
+"duplicates": [
+"20250519025102",
+"20260702134311",
+"20260702134635",
+"20260702134636",
+"20260914015043"
+]
+},
+"requests": {
+"total": 67,
+"by_kind": {
+"cdx": 1,
+"wb_": 26,
+"ledger_": 40
+},
+"status_200": 67,
+"first_utc": "2026-12-23T21:22:28Z",
+"last_utc": "2026-12-23T21:35:14Z",
+"unlogged": "6 connection errors with no HTTP response (wb_20260403153852 x4, wb_20260914015043 x2), retried; a first background run stopped after 5 captures when its shell ended and the rerun read those 5 from raw/; the manifest logs every HTTP response",
+"max_rate": "<= 2 per second per host (0.6 s slots, sequential)"
+},
+"captures": [
+{
+"ts": "20250126034319",
+"segment": "pre",
+"role": "node",
+"rows": "45397",
+"bytes": "66420402",
+"sha256": "e25b719f07b357185ec2928578ee6b88dc6163e8c639d9f10ff120e1e8b4f965",
+"gz_sha256": "a31d33e11894cc55bd534306b1b8b93bf0cb245065863143643c25f8dff97e6f",
+"cdx_digest": "TMNGF7T2PUXY5RWSSF4VFN4ZQVYZOQQ6",
+"orig_date": "Sun, 26 Jan 2025 03:43:20 GMT"
+},
+{
+"ts": "20250227084305",
+"segment": "formation",
+"role": "formation_start",
+"rows": "13392",
+"bytes": "11204208",
+"sha256": "f32b9c142724f0466cc0a5327faf9affcdffa8de119b86bbe20646bb6c2b105f",
+"gz_sha256": "58da78f02198184a73b2d64c8eeeca0e25204d37b025f51279504730991dbd3b",
+"cdx_digest": "WWC23QXIFZJ6ZIWUGWMKNH5RZBCVDWUT",
+"orig_date": "Thu, 27 Feb 2025 08:42:18 GMT"
+},
+{
+"ts": "20250519025102",
+"segment": "formation",
+"role": "duplicate",
+"rows": "16028",
+"bytes": "13559330",
+"sha256": "6f4fde31af876e222c53d3f541425bfc596f63f65fc8a62bba76999c49724bd1",
+"gz_sha256": "813bc4e8d383b9b14e8406c545724107fdc34c458c9ecfad160938f2d98a9f8a",
+"cdx_digest": "IMLI74OXS4FZFIJ7UQR4SXLXKPCKZFLH",
+"orig_date": "Mon, 19 May 2025 02:51:03 GMT"
+},
+{
+"ts": "20250519213338",
+"segment": "formation",
+"role": "node",
+"rows": "16069",
+"bytes": "13605209",
+"sha256": "60eef57a7462a0cda70b41fe6c4e276ef72935e8059a5b3bbfad6b00d11215e6",
+"gz_sha256": "9065dce370473b37bbe7c1d5ba6c2c66beee273ec592b86f11c38b56b12b89c2",
+"cdx_digest": "SC4V6MGDSKWNNL2VOCV2KLDB4IE6Z37U",
+"orig_date": "Mon, 19 May 2025 20:59:39 GMT"
+},
+{
+"ts": "20250704142206",
+"segment": "formation",
+"role": "node",
+"rows": "19156",
+"bytes": "16066229",
+"sha256": "6fcaa5290045860b1465a983fbc17b4d96b66fc16b8371f6cfc291329b1d85f1",
+"gz_sha256": "72f49519604d65c439f3091858988256ca30086f1535bd80506f2411fa6facc7",
+"cdx_digest": "X2VBXAO5D225IBRSTXB3NDD22YWG6ZKW",
+"orig_date": "Fri, 04 Jul 2025 13:53:02 GMT"
+},
+{
+"ts": "20250708212755",
+"segment": "formation",
+"role": "node",
+"rows": "19282",
+"bytes": "16270350",
+"sha256": "52e3b4288a0b4af0916df76d6d85599a3df8983393249791d95a8ad41a6ed4dd",
+"gz_sha256": "57f4568269dca2129bb5abf9e9eca334bfbfda6a7370e8d2cbe30ac90ecbfd0e",
+"cdx_digest": "ACM3GR7B2SZVYVEHBWEVRFRQUTZK24QD",
+"orig_date": "Tue, 08 Jul 2025 20:45:02 GMT"
+},
+{
+"ts": "20250720235054",
+"segment": "formation",
+"role": "node",
+"rows": "21021",
+"bytes": "17767846",
+"sha256": "dd79d47ebdfd93d72d9c15dba24be9826e1fb1fd3f8db76f6031baf6adb6cb21",
+"gz_sha256": "9aeb63510916536fe78bad2188e6dcd3f76719800be5b99de0ca81ef36149e7b",
+"cdx_digest": "ZC3353BYD2PTLIPGNFWBGGG3D3THCATQ",
+"orig_date": "Sun, 20 Jul 2025 23:48:31 GMT"
+},
+{
+"ts": "20250804025139",
+"segment": "formation",
+"role": "node",
+"rows": "21108",
+"bytes": "17768069",
+"sha256": "ceb4d853e2b7af6674216a89b2a3e49ae35e728c4660191ba23a8d8f05541b01",
+"gz_sha256": "d24eef717ed513d21a2b2c11051dd7f6756f94e7d2ea2fb1a5fbfda6d2adccf7",
+"cdx_digest": "7MP3LS3YXUOOBBZ7IOFQQJH5ZTPK6N6S",
+"orig_date": "Mon, 04 Aug 2025 02:28:04 GMT"
+},
+{
+"ts": "20250830110830",
+"segment": "formation",
+"role": "node",
+"rows": "23428",
+"bytes": "19618017",
+"sha256": "f92b8d91bc217f6c1e9ad3ea3ebbc6fad8a38dab7464953a3f2847bf23871952",
+"gz_sha256": "7499df93faa7aa9a21b9ef6ea3c3927ff55bde4330f1ae2c29ce0f52f420b307",
+"cdx_digest": "BZAZIIWGZYEBC4UEU2UVGGWIIAJOSSFT",
+"orig_date": "Sat, 30 Aug 2025 10:22:03 GMT"
+},
+{
+"ts": "20251110111744",
+"segment": "formation",
+"role": "node",
+"rows": "27244",
+"bytes": "22836358",
+"sha256": "5f6945e038544d3436cb3d94c1c9ccdd197de1a210b8520e0626fdee28282ffc",
+"gz_sha256": "7157edde039fc0807adc3ae352cd8f584375cbcb241886bc726a7eca2effa701",
+"cdx_digest": "BPMHPMDKQK4WE6D6ONRENXEFDEO3HMCE",
+"orig_date": "Mon, 10 Nov 2025 11:01:00 GMT"
+},
+{
+"ts": "20251112215736",
+"segment": "formation",
+"role": "boundary",
+"rows": "27028",
+"bytes": "22293145",
+"sha256": "55c686cb92c56023bbf0f169872d48f34fe80b70450082ab7c803f5bede892c3",
+"gz_sha256": "4d298e94225776deb706338a9eb1430a478fbb013cd5f034a25a81c7723a8fa7",
+"cdx_digest": "EHMMUVBE4ANZ4WJJPVR26BEEEX6YOLWT",
+"orig_date": "Wed, 12 Nov 2025 21:53:03 GMT"
+},
+{
+"ts": "20260126175041",
+"segment": "evaluation",
+"role": "node",
+"rows": "29111",
+"bytes": "24018611",
+"sha256": "3071a23e2c51290d3e01852f0040ff9457f2e50a427f383ecd3e9230980aa261",
+"gz_sha256": "3f94656f277dddd71d431cddc2282f9d7e0f73b56cd5c8c8b430bde8ad24c086",
+"cdx_digest": "7FSDGMFYCZC26FQD5B5NMHV7V3BT62AE",
+"orig_date": "Mon, 26 Jan 2026 17:47:54 GMT"
+},
+{
+"ts": "20260130210457",
+"segment": "evaluation",
+"role": "node",
+"rows": "29888",
+"bytes": "24802855",
+"sha256": "2812835b8583187cf19eb1ead68f095ad0450c831e87409fc2badebd7a5907ab",
+"gz_sha256": "610c50597952da66f98be3ce9b6a2613e88336d19472427fcb037839d31ce09c",
+"cdx_digest": "XYRSASINEFPGNZLXTAYOGMWPVXQK7I4R",
+"orig_date": "Fri, 30 Jan 2026 20:42:11 GMT"
+},
+{
+"ts": "20260201175917",
+"segment": "evaluation",
+"role": "node",
+"rows": "29838",
+"bytes": "24826797",
+"sha256": "032f27e434fb14422e657634dfd09cac609e6aefbafdb2acd1b5087e2bd0df34",
+"gz_sha256": "596cfe6af79a11a769e7f9d58cbf9c49f8ad4b2be845c034b0890bec864d13da",
+"cdx_digest": "EV5XTRM4EA2INQNBOCZMGCPZEX2DXFUM",
+"orig_date": "Sun, 01 Feb 2026 17:28:01 GMT"
+},
+{
+"ts": "20260206183705",
+"segment": "evaluation",
+"role": "node",
+"rows": "30609",
+"bytes": "25566135",
+"sha256": "bad304b27b2ff5e3b738a410ba6cddf6393f0b2e57e08056eaf963dbe173dfab",
+"gz_sha256": "e6359b3ea8cd7ada038c96388f87cdae13f3cf94bba8324346f8a0b82cb37206",
+"cdx_digest": "IBEBDWLB7J2EDLVNQ3USAEQFTKF7DTAP",
+"orig_date": "Fri, 06 Feb 2026 17:45:13 GMT"
+},
+{
+"ts": "20260220230857",
+"segment": "evaluation",
+"role": "node",
+"rows": "30860",
+"bytes": "25533405",
+"sha256": "def6e4c09821f6db6dbfe02b3c0c650adb0ecab7e28a8d4b4dbf9f3549931843",
+"gz_sha256": "9827e7759163f82b4de1cbd57e6ca7a10870fe15ff94c14a705c55b3c9bba1ea",
+"cdx_digest": "IFHHQ2KSXBS6PLVM7TZEOSYMXKNTWT2F",
+"orig_date": "Fri, 20 Feb 2026 22:51:56 GMT"
+},
+{
+"ts": "20260311115629",
+"segment": "evaluation",
+"role": "node",
+"rows": "32064",
+"bytes": "26497374",
+"sha256": "77241331e3770e1076c9002d141831efdb06c5278260aed3fd9168ac784570ea",
+"gz_sha256": "4a4ab369c313508dca4f36d8c78634773f487a2db0ddc0b9c6a7290a02d90479",
+"cdx_digest": "UZMSFLSELNGZYWBX5WF726R4HMD2UHI7",
+"orig_date": "Wed, 11 Mar 2026 11:17:12 GMT"
+},
+{
+"ts": "20260325160123",
+"segment": "evaluation",
+"role": "node",
+"rows": "33137",
+"bytes": "27470564",
+"sha256": "bc0603804e1ce31edbb88c4db618bc8c9af6e2cda884e15a3d2ff726ce82e532",
+"gz_sha256": "142865ded841bc16642044b9aff6e4675017f073b95616b6d098c2ea8053e2d1",
+"cdx_digest": "VRM5YSL6WTQVKDLNFIP5ZT4L4SPXNMWG",
+"orig_date": "Wed, 25 Mar 2026 15:13:38 GMT"
+},
+{
+"ts": "20260403153852",
+"segment": "evaluation",
+"role": "node",
+"rows": "33253",
+"bytes": "27513615",
+"sha256": "a77bf17f87f062f510736dd7e96be5c3ea2158ef87908d39936ffd52f962d153",
+"gz_sha256": "bea7bddbe25fc3e962c6369a88d23ac53e3362a4255ff060fe203d468c1cadc8",
+"cdx_digest": "WV47G2KZKHWRFHHX4I6D7FUFN23STDNV",
+"orig_date": "Fri, 03 Apr 2026 14:50:54 GMT"
+},
+{
+"ts": "20260627082610",
+"segment": "evaluation",
+"role": "node",
+"rows": "39512",
+"bytes": "32635411",
+"sha256": "deeb565d13284848abc9f50e4b2e8f4e1ad460fd2a37bc1585fd445b31f96a43",
+"gz_sha256": "d0e2746ac5e067f9ffa47201c7a4556810bfd8c1290be3b2c30944490b556704",
+"cdx_digest": "J73BUQTWVEOXIPRYBMHBOQXID5BH56PL",
+"orig_date": "Sat, 27 Jun 2026 08:16:59 GMT"
+},
+{
+"ts": "20260702134311",
+"segment": "evaluation",
+"role": "duplicate",
+"rows": "39823",
+"bytes": "33020487",
+"sha256": "b5000bb5d5b9b1f32c5fe3fb3d3b2e071c1949ee8e7ba5bcf15e97769badf76a",
+"gz_sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb",
+"cdx_digest": "XYBEPZFMRGJ2ARRNFPRJXFW37XOG5NSF",
+"orig_date": "Thu, 02 Jul 2026 13:24:02 GMT"
+},
+{
+"ts": "20260702134635",
+"segment": "evaluation",
+"role": "duplicate",
+"rows": "39823",
+"bytes": "33020487",
+"sha256": "b5000bb5d5b9b1f32c5fe3fb3d3b2e071c1949ee8e7ba5bcf15e97769badf76a",
+"gz_sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb",
+"cdx_digest": "XYBEPZFMRGJ2ARRNFPRJXFW37XOG5NSF",
+"orig_date": "Thu, 02 Jul 2026 13:23:53 GMT"
+},
+{
+"ts": "20260702134636",
+"segment": "evaluation",
+"role": "duplicate",
+"rows": "39823",
+"bytes": "33020487",
+"sha256": "b5000bb5d5b9b1f32c5fe3fb3d3b2e071c1949ee8e7ba5bcf15e97769badf76a",
+"gz_sha256": "9dab02a447005cda72abd0ab5bb522ebf49f77ac460763c09749c968194d11fb",
+"cdx_digest": "XYBEPZFMRGJ2ARRNFPRJXFW37XOG5NSF",
+"orig_date": "Thu, 02 Jul 2026 13:23:54 GMT"
+},
+{
+"ts": "20260703095529",
+"segment": "evaluation",
+"role": "node",
+"rows": "40036",
+"bytes": "33213330",
+"sha256": "b71a4fa258df0166237e3742c10c4664f8039e079980263c344cad13788a2a24",
+"gz_sha256": "7e3f6ab37a008d0aa4cab87c772bb87667f02b3665a9c12f9e678192d3199248",
+"cdx_digest": "GNYJ5OXJ3QNPJ35SXL4WYC27KQVQRO4D",
+"orig_date": "Fri, 03 Jul 2026 09:02:42 GMT"
+},
+{
+"ts": "20260914015043",
+"segment": "evaluation",
+"role": "duplicate",
+"rows": "44990",
+"bytes": "36981788",
+"sha256": "97d926b2bd9ee98dea89754b6f48a1db00d7cb5d5faeb415afae55a7ee3aae06",
+"gz_sha256": "d6f27328154a61b3a20a6dbd407ce8facb114287a51eeb77df67bea5fe4e4f4b",
+"cdx_digest": "OFBBLKD2OJJYMB77A4TFWPF2WAPJELCG",
+"orig_date": "Mon, 14 Sep 2026 01:40:00 GMT"
+},
+{
+"ts": "20260914031920",
+"segment": "evaluation",
+"role": "node",
+"rows": "45028",
+"bytes": "37020898",
+"sha256": "79adf578e26f7ccb0402022535d790e4d0824e337bff890586b312dc8698c424",
+"gz_sha256": "1dcd300096ea5d314cd7c7e8e77f07994f04e966e79a270bead2676c734b724b",
+"cdx_digest": "CQZRWMAKV4LJWNAJFJHGDQ2JB43HVZJP",
+"orig_date": "Mon, 14 Sep 2026 02:40:09 GMT"
+}
+],
+"second_source": {
+"pair": [
+"20250704142206",
+"20250708212755"
+],
+"window_ms": [
+1751637182000,
+1752007502000
+],
+"rule": "implied flow = d accountValue - d cumulative perp pnl; ledger flow = external USD from userNonFundingLedgerUpdates (deposit, withdraw + fee, internal transfers, spot token transfers at usdcValue, rewards claims; perp<->spot, sub-account, staking and vault moves internal); match if |implied - ledger| <= max(10 USD, 1%)",
+"seed": 20261223,
+"n": 40,
+"by_stratum": {
+"implied_flow<1": {
+"n": 10,
+"match": 10
+},
+"implied_flow>=100": {
+"n": 30,
+"match": 19
+}
+}
+},
+"evaluation_files": "evaluation/*.parquet are built from the evaluation captures and were not read: no value, rank or summary of them was computed or printed (only per-capture row counts)"
+}

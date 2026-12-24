@@ -1,0 +1,224 @@
+{
+ "lane": "x_revhl_v1",
+ "round": "R931",
+ "script": "scripts/x_revhl_power.py",
+ "reads": "data/rev_hl_20261223/panel/formation_long.parquet (ts in the pre start and formation nodes) and windows.json only; evaluation/ never opened",
+ "formation": {
+  "nodes": [
+   "20250227084305",
+   "20250519213338",
+   "20250704142206",
+   "20250708212755",
+   "20250720235054",
+   "20250804025139",
+   "20250830110830",
+   "20251110111744",
+   "20251112215736"
+  ],
+  "subperiod_days": [
+   81.5351,
+   45.7003,
+   4.2957,
+   12.0993,
+   14.1255,
+   26.345,
+   72.0064,
+   2.4444
+  ],
+  "days": 258.5517
+ },
+ "universe": {
+  "addresses_in_formation_nodes": 32340,
+  "present_all_formation_nodes": 10928,
+  "vlm_cum_boundary_ge_10M": 9512,
+  "active_sub_ge_4": 5396,
+  "eligible": 4899,
+  "control_pool": 4649,
+  "eligible_av_boundary_le_0": 77,
+  "eligible_negative_volume_subperiods": 58
+ },
+ "matching_balance_smd_top100": {
+  "log_volume": -0.0049,
+  "log_cap_scale": -0.0143,
+  "active_sub": -0.0066
+ },
+ "t1_power": {
+  "draws": 1000,
+  "subperiods": 8,
+  "se_in_sample_top100": {
+   "top": 1.0285,
+   "diff": 0.8839
+  },
+  "se_random_groups_median": {
+   "top": 0.5899,
+   "diff": 0.2526
+  },
+  "se_random_groups": [
+   [
+    0.6424,
+    0.2962
+   ],
+   [
+    0.6276,
+    0.2546
+   ],
+   [
+    0.4147,
+    0.2393
+   ],
+   [
+    0.4275,
+    0.2726
+   ],
+   [
+    0.632,
+    0.2935
+   ],
+   [
+    0.5521,
+    0.2881
+   ],
+   [
+    0.7175,
+    0.2506
+   ],
+   [
+    0.4971,
+    0.1717
+   ],
+   [
+    0.6544,
+    0.2419
+   ],
+   [
+    0.4324,
+    0.1927
+   ]
+  ],
+  "mde80_top": 2.9226,
+  "mde80_diff": 2.5116,
+  "mde80_diff_random_se": 0.7178,
+  "unit": "mean annualized Sharpe of node-to-node pnl (uneven sub-periods)"
+ },
+ "l2_power": {
+  "se_annual_return_random_groups_median": 0.4172,
+  "se_note": "median over the 10 random groups' top and difference series",
+  "mde80_annual_return": 1.1854,
+  "clip_share_eligible_subperiods": 0.1477
+ },
+ "labels": {
+  "l9_overlap_with_top100": 7,
+  "l9b_overlap_with_top100": 6,
+  "l9c_overlap_with_top100": 6,
+  "l9_l9b_overlap": 70,
+  "turnover_p90_per_day": 1470.3504,
+  "top100_turnover_ge_p90": 0
+ },
+ "t4": {
+  "primary_start": "20250126034319",
+  "pre_rows": 45397,
+  "small_start_le_1000usd": 13335,
+  "small_activity_strata": {
+   "0": 8530,
+   "1": 2403,
+   "2": 2402
+  },
+  "small_start_median_vlm_cum": 2455037.85,
+  "small_activity_median_positive_month_vlm": 982167.98,
+  "start_bands_all_pre_rows": {
+   "0": 13335,
+   "1": 4076,
+   "2": 20017,
+   "3": 6513,
+   "4": 1456
+  },
+  "replication_start": "20251112215736",
+  "replication_small_le_1000usd": 12445,
+  "wilson_95_pct_primary": {
+   "0": [
+    0.0,
+    0.0288
+   ],
+   "1": [
+    0.0013,
+    0.0425
+   ],
+   "5": [
+    0.016,
+    0.0878
+   ],
+   "10": [
+    0.0407,
+    0.138
+   ],
+   "20": [
+    0.0971,
+    0.2316
+   ],
+   "50": [
+    0.2845,
+    0.4939
+   ]
+  },
+  "wilson_95_pct_replication": {
+   "0": [
+    0.0,
+    0.0309
+   ],
+   "1": [
+    0.0014,
+    0.0455
+   ],
+   "5": [
+    0.0172,
+    0.094
+   ],
+   "10": [
+    0.0437,
+    0.1479
+   ],
+   "20": [
+    0.1041,
+    0.2481
+   ],
+   "50": [
+    0.3049,
+    0.5292
+   ]
+  }
+ },
+ "size_simulation": {
+  "runs": 150,
+  "draws": 300,
+  "accounts": 100,
+  "rule": "one-sided z >= 2.0 (nominal 2.3%)",
+  "evaluation_subperiod_days": [
+   74.8285,
+   4.1349,
+   1.8711,
+   5.0263,
+   14.1888,
+   18.533,
+   14.1701,
+   8.9844,
+   84.6995,
+   6.062,
+   72.7249
+  ],
+  "rejection_rate_by_factor_share": {
+   "0.0": {
+    "ratio": 0.0133,
+    "fixed_sigma": 0.0333
+   },
+   "0.3": {
+    "ratio": 0.0067,
+    "fixed_sigma": 0.04
+   },
+   "0.6": {
+    "ratio": 0.0133,
+    "fixed_sigma": 0.0533
+   }
+  }
+ },
+ "not_printed": "no formation mean or in-sample return of any selected group; no link of a formation feature or start-capture feature to any later pnl, presence or account value"
+}

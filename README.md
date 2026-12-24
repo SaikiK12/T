@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                864  reading guides, rules, method dossiers, reviews and provenance
+docs/                                866  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            12  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        141  one provenance record per data folder
-  reviews/                           550  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        142  one provenance record per data folder
+  reviews/                           551  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        4982  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 168  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        4993  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 170  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             849  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             852  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               630  unittest suite, one module per script or lab module
+tests/                               633  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -509,6 +509,7 @@ Read by task, not the whole list.
   - [Allocator v4: CARRY_KHL's level as a BMA of no decay and a 5.6-month half-life (weights 0.74/0.26 after R510), the netted tail refitted on its 122 priced days (175 zero-filled days removed), a 28-day transfer-freeze stress (+1 EUR at 1-in-100, liquidation of the other leg 0.6-0.9%), EU-EU information rows; 10k paper over the ladder +218 -> +114 EUR/yr (2026-12-23, French summary)](docs/reviews/allocator_v4_20261223.md)
   - [Kraken's long/short head count and the carry's side, R926: positioning predicts next week's Kraken-minus-HL funding a little (-0.98 bp/day per sd, t -2.05; z form t -6.1), but a side rule that skips disagreeing entries earns 0.31 bp/day less than R275 at 2x; forward read 2027-06-30](docs/reviews/positioning_side_20261223.md)
   - [Sizing the Kraken/Hyperliquid carry again with a price on every day, R928: R871's exact Kelly step still stops at the 3x cap on 297 priced days (half-Kelly 1.5x stays; 1.1x on the June-September days alone), the accounts' p99 daily excursion is 3.49% / 4.14% (R871 2.97 / 3.45), no near-liquidation day at 1-3x, 1.2 band transfers a year at 2x, and the netted tail for allocator v4 is about 40 times lighter on 297 days than on its 122 summer days](docs/reviews/sizing_v2_20261223.md)
+  - [Hyperliquid top traders from 26 archived leaderboard captures, the GMX cross-check (REVERSE-2 track, R931 NULL): the top 100 by formation Sharpe stay positive but unproven the next year (mean +0.71, z 1.44, 95% interval -0.26 to +1.68, against GMX's -0.08 with -0.25 to +0.08) and beat matched look-alikes (+0.80, z 3.18) who were flat, not losing as on GMX; the dollar leaderboard did not pick later losers (+0.38, z 0.86; GMX -0.32); an extra 4.5 bp fee erases the margin of 10 unidentified accounts with 99% of the volume, not of the other 90 (+21.4M -> +20.2M USD); copy not tested; small start to top 1% 3 of 12,445 (2026-12-23, French summary)](docs/reviews/rev_hl_traders_20261223.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

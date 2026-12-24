@@ -16,3 +16,8 @@ def test_shrunk_flags_truncation_only():
 def test_root_untracked_ignores_folders():
     lines = ["?? acquire_cde_bar_edges.py", "?? docs/reviews/new.md", " M README.md", "?? newdir/"]
     assert pg.root_untracked(lines) == ["acquire_cde_bar_edges.py", "newdir/"]
+
+
+def test_a_merge_answers_only_for_what_it_changes_itself():
+    changed = ["journal/status.json", "README.md", "a.md"]
+    assert pg.brought_by_merge(changed, differs_from_other=["README.md"], unstaged=["a.md"]) == {"journal/status.json"}

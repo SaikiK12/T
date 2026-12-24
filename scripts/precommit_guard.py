@@ -4,7 +4,8 @@ On 2026-11-30 an audit subagent's shell redirect wrote 568 two-byte files at the
 with "2". A routine `git add -u` would have committed the truncated README. This guard runs before every commit:
 
 - a tracked file that shrinks by more than 90% against HEAD (staged or in the working tree) fails, unless it is listed
-  with --allow;
+  with --allow, or a merge brings it exactly as the other branch has it (a robot's status file that got shorter is not
+  damage made here);
 - an untracked file at the repo root fails (the root holds only the ten tracked files; new work goes in folders).
 
 usage: python scripts/precommit_guard.py [--allow PATH ...]
@@ -39,6 +40,19 @@ def changed_tracked():
     return sorted(n for n in names if n)
 
 
+def brought_by_merge(changed, differs_from_other, unstaged):
+    """During a merge, the changed files that are byte for byte those of the branch being merged."""
+    return set(changed) - set(differs_from_other) - set(unstaged)
+
+
+def merged():
+    try:
+        git("rev-parse", "-q", "--verify", "MERGE_HEAD")
+    except subprocess.CalledProcessError:
+        return set()
+    return brought_by_merge(changed_tracked(), git("diff", "--name-only", "--cached", "MERGE_HEAD").split(), git("diff", "--name-only").split())
+
+
 def shrunk(paths, head, now_size):
     """Paths whose current size is below SHRINK of their HEAD size (HEAD at least 100 bytes)."""
     bad = []
@@ -67,7 +81,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--allow", nargs="*", default=[])
     a = ap.parse_args()
-    paths = [p for p in changed_tracked() if p not in set(a.allow)]
+    skip = set(a.allow) | merged()
+    paths = [p for p in changed_tracked() if p not in skip]
 
     def now_size(p):
         f = ROOT / p
