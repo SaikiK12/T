@@ -1,35 +1,18 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-24T01:19:30.162347+00:00",
+ "updated": "2026-12-24T03:15:42.128552+00:00",
  "waiting": true,
  "ready": {
   "binance": 1.0,
   "gate": 0.883,
-  "hyperliquid": 0.983,
+  "hyperliquid": 1.0,
   "mexc": 1.0,
   "kucoin": 0.998
  },
  "data": {
-  "hyperliquid": {
-   "files": 216,
-   "failed": 4,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "IMX",
-    "INIT",
-    "SPX",
-    "STG"
-   ]
-  },
-  "kucoin": {
-   "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "gate": {
-   "files": 860,
+  "mexc": {
+   "files": 520,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -44,8 +27,25 @@
     "SXPUSDT"
    ]
   },
-  "mexc": {
-   "files": 520,
+  "hyperliquid": {
+   "files": 216,
+   "failed": 4,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "HYPER",
+    "IOTA",
+    "SUPER",
+    "SYRUP"
+   ]
+  },
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "kucoin": {
+   "files": 633,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
