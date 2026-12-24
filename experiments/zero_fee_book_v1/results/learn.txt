@@ -1,0 +1,13 @@
+relearned   per unit traded: gain +1.14 bp, cost 0.35 | traded 33.85 x capital a day, coins held 8% of the time
+            net +26.58 bp a day (error 5.21, t +5.11; above cash t +4.87), before costs +38.47, at twice the cost +14.70, three times +2.82
+            by year 2021 +60.68 2022 +26.14 2023 +9.75 | days above zero 63%, skew +2.7, worst month -5.7%, best month +36.2%, without the 10 best days +17.74
+            by coin BTC +4.27 ETH +5.41 SOL +15.26 XRP +0.90 BNB +0.74
+fixed       per unit traded: gain +1.13 bp, cost 0.34 | traded 25.85 x capital a day, coins held 7% of the time
+            net +20.59 bp a day (error 4.80, t +4.29; above cash t +4.03), before costs +29.33, at twice the cost +11.85, three times +3.11
+            by year 2021 +37.61 2022 +22.77 2023 +9.78 | days above zero 62%, skew +0.4, worst month -9.6%, best month +29.6%, without the 10 best days +13.63
+            by coin BTC +4.55 ETH +1.37 SOL +13.15 XRP +0.67 BNB +0.85
+one signal  per unit traded: gain +1.36 bp, cost 0.50 | traded 4.75 x capital a day, coins held 1% of the time
+            net +4.11 bp a day (error 1.92, t +2.14; above cash t +1.51), before costs +6.47, at twice the cost +1.76, three times -0.60
+            by year 2021 +12.22 2022 +2.02 2023 +2.10 | days above zero 57%, skew +1.4, worst month -5.0%, best month +9.4%, without the 10 best days +1.32
+            by coin BTC +0.94 ETH +0.35 SOL +2.51 XRP +0.19 BNB +0.12
+slopes on the last learning day: past 1 -0.0046, past 5 -0.0023, past 15 +0.0141, past 60 -0.0083, past 240 -0.0004, flow 1 -0.0086, flow 5 -0.0057, flow 15 -0.0082, flow 60 -0.0009, past 1 beyond 2 +0.0032, past 5 beyond 2 -0.0174, past 15 beyond 2 -0.0780, flow 5 beyond 2 +0.0061, flow 15 beyond 2 +0.0102, bitcoin 1 -0.0037, bitcoin 5 -0.0014, bitcoin 15 -0.0047, all five 1 +0.0012, all five 5 +0.0025, all five 15 -0.0117, past 5 x volume +0.0057

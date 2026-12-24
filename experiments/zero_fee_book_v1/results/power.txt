@@ -1,0 +1,6 @@
+learning years: net +26.58 bp a day, deviation 150
+  nothing before costs                PAYS 0%, FADED 0%, UNDECIDED 25%, LOSES 75%
+  the learning years' gain            PAYS 99%, FADED 0%, UNDECIDED 1%, LOSES 0%
+  half of it                          PAYS 4%, FADED 0%, UNDECIDED 96%, LOSES 0%
+  half, then nothing from July 2025   PAYS 0%, FADED 0%, UNDECIDED 88%, LOSES 12%
+  a quarter                           PAYS 0%, FADED 0%, UNDECIDED 84%, LOSES 16%

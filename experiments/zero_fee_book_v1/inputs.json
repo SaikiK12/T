@@ -1,0 +1,8 @@
+{
+ "data/klines_1m/*.zip (345 files; sha256 of the lines 'name sha256')": "720e29592a203e5e4c10d07c9ae507b8df62a049d507f34cb7bf33a3b931a6ff",
+ "experiments/zero_fee_book_v1/costs.csv": "67defe355785d65edde26e53d38057831b7771ee203eb34c63c3d8b42f6629bb",
+ "scripts/run_zero_fee_book.py": "9cb3df542db6086ce8629ccea332c09153fc85edfacc1fabfd6be6d1a77249d3",
+ "tests/test_zero_fee_book.py": "fb4d6dce3a5ca39e52f0b027fbef036d3237e518412d44cffe61eaeaeb5d9fc9",
+ "experiments/zero_fee_book_v1/results/learn.txt": "5b1008fdde444728fcbe241248bf396e0a31ad82ea4a2d40cdc1f1f65743e129",
+ "experiments/zero_fee_book_v1/results/power.txt": "266b8e6f86729f00616bab13a80a54c28b6b2d8bedd05641c3461bc05283a7cf"
+}

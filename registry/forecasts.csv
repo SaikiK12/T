@@ -722,3 +722,10 @@ F696,resolve,R588-BELOW,2026-12-24,R588 read,,experiments/token_sales_v1/FINDING
 F697,resolve,R588-ABOVE,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,Resolve of F692; not above
 F698,resolve,R588-PLAIN,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F693; UNDECIDED, t 1.71"
 F699,resolve,R588-LOSES,2026-12-24,R588 read,,experiments/token_sales_v1/FINDINGS.md:47,0,"Resolve of F694; UNDECIDED, mean above cash"
+F700,forecast,R589-PAYS,2026-12-24T15:50Z,R589 answers PAYS,0.07,experiments/zero_fee_book_v1/PREREG.md:63,,
+F701,forecast,R589-FADED,2026-12-24T15:50Z,R589 answers FADED,0.13,experiments/zero_fee_book_v1/PREREG.md:63,,
+F702,forecast,R589-UNDECIDED,2026-12-24T15:50Z,R589 answers UNDECIDED,0.7,experiments/zero_fee_book_v1/PREREG.md:63,,
+F703,forecast,R589-LOSES,2026-12-24T15:50Z,R589 answers LOSES,0.1,experiments/zero_fee_book_v1/PREREG.md:63,,
+F704,forecast,R589-DYNAMIC,2026-12-24T15:50Z,R589: relearned earns more than fixed over 2024-01 to 2026-09,0.65,experiments/zero_fee_book_v1/PREREG.md:63,,
+F705,forecast,R589-COVERS,2026-12-24T15:50Z,R589: gain per unit traded above its cost over the whole window,0.75,experiments/zero_fee_book_v1/PREREG.md:63,,
+F706,forecast,R589-COVERS-LATE,2026-12-24T15:50Z,R589: gain per unit traded above its cost from 2025-07-01,0.45,experiments/zero_fee_book_v1/PREREG.md:63,,
