@@ -22,7 +22,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 FENCE = re.compile(r"```.*?```", re.S)
-CODE = re.compile(r"`[^`\n]*`")
+CODE = re.compile(r"``[^\n]*?``|`[^`\n]*`")
 SKIP_PARTS = {"journal", "reserved", "paper_ledger"}
 
 
