@@ -1,0 +1,14 @@
+After the read of R590, on the 50 names already read by R300 (nothing here was in the rule).
+picks ranked 1-10: 1356 positions, mean gain +64.9 bp a position (error 20.4), they make +20.3 of the +72.6 bp a day
+picks ranked 11-25: 2711 positions, mean gain +41.8 bp a position (error 16.9), they make +26.1 of the +72.6 bp a day
+picks ranked 26-40: 2780 positions, mean gain +42.2 bp a position (error 15.3), they make +27.1 of the +72.6 bp a day
+picks ranked 41-50: 1811 positions, mean gain -2.4 bp a position (error 18.6), they make -1.0 of the +72.6 bp a day
+positions that moved by half or more: 22 make +11.6 bp a day; without them +60.9
+largest names: TRBUSDT +5.0, DOGEUSDT +4.7, LUNAUSDT +4.6, CHZUSDT +4.0, AKEUSDT +3.8, AIAUSDT +3.3, DEXEUSDT +2.8, HUSDT +2.7, GIGGLEUSDT +2.5, OPUSDT +2.4, 1INCHUSDT -2.3, MYXUSDT +2.3 | names picked 461
+without the 5 best names: +50.4, without the 10 best +36.8; without the 5 worst +82.4
+1-25      1442 days: before costs +52.3 bp a day (t +3.67), cost +7.3, net +45.0 (t +3.16), at twice the cost +37.7 | deviation 539, middle day +17.1, days above zero 52%, skew +1.1, without the 10 best days +23.4, best +45%, worst -34%
+          long leg +36.9, short leg +15.5, all names -1.3 | before costs, by year 2021 +105.8 2022 +50.9 2023 +38.0 2024 +11.0 2025 +52.7 2026 +56.5 | net +98.8 +43.8 +30.0 +4.0 +45.8 +48.7
+26-50     1442 days: before costs +16.2 bp a day (t +0.82), cost +12.3, net +3.9 (t +0.20), at twice the cost -8.5 | deviation 739, middle day -8.5, days above zero 49%, skew -12.3, without the 10 best days -15.2, best +35%, worst -193%
+          long leg +16.2, short leg -0.0, all names +0.8 | before costs, by year 2021 -29.0 2022 +39.7 2023 +22.2 2024 +35.6 2025 -38.0 2026 +84.4 | net -42.0 +26.6 +9.1 +24.9 -48.9 +70.8
+on the headline's weights: 1432 days, B empty on 210, A empty on 0; positions +10.4, moved by half or more 36: +14.1, without them -3.7 bp a day
+net by month: 69 months, mean -2.5%, above zero 35%, worst -37% (2026-02), best +47% (2025-05)

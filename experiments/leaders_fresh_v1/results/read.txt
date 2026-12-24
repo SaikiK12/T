@@ -1,0 +1,23 @@
+51-150    1432 days: before costs +10.4 bp a day (t +0.91), cost +22.5, net -12.0 (t -1.05), at twice the cost -34.5 | deviation 432, middle day -39.2, days above zero 43%, skew +0.4, without the 10 best days -25.6, best +29%, worst -32%
+          long leg +14.2, short leg -3.8, all names +2.9 | before costs, by year 2021 -11.0 2022 +3.5 2023 -18.3 2024 +23.9 2025 +65.1 2026 -5.6 | net -32.5 -23.2 -43.7 +4.6 +46.4 -29.1
+ANSWER: ABSENT
+51-100    1432 days: before costs -0.6 bp a day (t -0.04), cost +18.8, net -19.4 (t -1.39), at twice the cost -38.1 | deviation 571, middle day -47.8, days above zero 44%, skew +0.1, without the 10 best days -36.1, best +30%, worst -50%
+          long leg -0.3, short leg -0.3, all names +2.0 | before costs, by year 2021 -12.2 2022 +16.0 2023 -21.6 2024 +6.0 2025 +43.7 2026 -48.4 | net -33.0 -5.0 -41.7 -9.7 +28.2 -68.1
+101-150   1222 days: before costs +28.8 bp a day (t +1.71), cost +27.0, net +1.9 (t +0.11), at twice the cost -25.1 | deviation 540, middle day -35.9, days above zero 45%, skew +1.6, without the 10 best days -20.5, best +56%, worst -26%
+          long leg +32.0, short leg -3.2, all names +1.5 | before costs, by year 2021 +56.7 2022 -8.7 2023 -15.0 2024 +41.9 2025 +86.5 2026 +37.2 | net +33.0 -41.1 -45.7 +18.8 +64.5 +9.9
+to 2023   742 days: before costs -8.6 bp a day (t -0.72), cost +24.5, net -33.1 (t -2.79), at twice the cost -57.7 | deviation 359, middle day -54.2, days above zero 39%, skew +0.3, without the 10 best days -52.7, best +29%, worst -32%
+          long leg -3.8, short leg -4.8, all names -1.8 | before costs, by year 2021 -11.0 2022 +3.5 2023 -18.3 | net -32.5 -23.2 -43.7
+from 2024 690 days: before costs +30.9 bp a day (t +1.56), cost +20.3, net +10.6 (t +0.54), at twice the cost -9.6 | deviation 499, middle day -14.6, days above zero 48%, skew +0.4, without the 10 best days -14.1, best +26%, worst -24%
+          long leg +33.5, short leg -2.6, all names +7.9 | before costs, by year 2024 +23.9 2025 +65.1 2026 -5.6 | net +4.6 +46.4 -29.1
+from 7/25 315 days: before costs +23.0 bp a day (t +0.70), cost +21.6, net +1.4 (t +0.04), at twice the cost -20.3 | deviation 595, middle day -47.0, days above zero 47%, skew +0.3, without the 10 best days -50.3, best +26%, worst -24%
+          long leg +19.3, short leg +3.7, all names +3.9 | before costs, by year 2025 +64.8 2026 -5.6 | net +45.9 -29.1
+small     325 days: before costs +13.8 bp a day (t +0.89), cost +25.3, net -11.6 (t -0.75), at twice the cost -36.9 | deviation 260, middle day -36.8, days above zero 40%, skew +0.7, without the 10 best days -35.4, best +13%, worst -10%
+          long leg +3.3, short leg +10.5, all names -5.0 | before costs, by year 2022 +4.4 2023 -33.0 2024 +61.1 2025 -202.3 2026 +121.5 | net -23.1 -60.1 +39.4 -221.2 +98.6
+middle    361 days: before costs -31.0 bp a day (t -1.53), cost +22.5, net -53.5 (t -2.64), at twice the cost -76.1 | deviation 392, middle day -57.7, days above zero 42%, skew -0.6, without the 10 best days -80.8, best +13%, worst -24%
+          long leg -35.2, short leg +4.2, all names -15.7 | before costs, by year 2022 +15.6 2023 -39.1 2024 -15.1 2025 -12.7 2026 -103.3 | net -10.2 -65.1 -34.4 -31.6 -126.9
+large     496 days: before costs +50.0 bp a day (t +1.93), cost +21.1, net +29.0 (t +1.11), at twice the cost +7.9 | deviation 494, middle day -32.4, days above zero 46%, skew +0.9, without the 10 best days -5.8, best +26%, worst -15%
+          long leg +67.8, short leg -17.8, all names +24.2 | before costs, by year 2022 -9.0 2023 +2.0 2024 +31.5 2025 +123.4 2026 +18.0 | net -34.4 -22.2 +13.7 +104.7 -5.7
+positions: 15924, of which 36 moved by half or more and make +14.4 bp a day; without them -1.5; the three largest names (by size): number 348 +3.5, number 386 +2.0, number 563 -1.9 bp a day (each group counted as half, every day)
+1 h late  1432 days: before costs +5.1 bp a day (t +0.49), cost +22.5, net -17.4 (t -1.68), at twice the cost -39.9 | deviation 381, middle day -36.3, days above zero 44%, skew +0.5, without the 10 best days -29.1, best +21%, worst -17%
+          long leg +8.0, short leg -2.9, all names +4.1 | before costs, by year 2021 -0.5 2022 +5.9 2023 -13.5 2024 +9.2 2025 +24.7 2026 +4.2 | net -22.0 -20.8 -38.9 -10.2 +5.9 -19.3
+beside the 1-50 book on the same days: correlation 0.12, slope 0.08, gain not explained by it +4.6 bp a day (t +0.41)
