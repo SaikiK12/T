@@ -1,0 +1,54 @@
+1. EVERY CALL ITS OWN PLACE, net, bp a day of a whole place out    +2.70 (error 2.36, t +1.15) | 25 quarters -> UNDECIDED
+   without the days when a right goes off                          +2.65 (error 2.30, t +1.15) -> UNDECIDED
+   by year, gain in bp of a place and whole places times days out: {'2020': (1561, 608), '2021': (10875, 1936), '2022': (8490, 1628), '2023': (26018, 3366), '2024': (17778, 2067), '2025': (9461, 2832), '2026': (-29992, 3906)}
+   without its best year, 2023                                     +1.40 (error 2.52, t +0.56)
+   without the moves above 1500 bp in one day                      -2.02 (error 1.59, t -1.27) | 172 days with one, +77219 bp of a place in all
+   before costs                                                    +5.35 (error 2.42, t +2.21)
+   the average rare class, always held, before costs               -0.38 (error 1.55, t -0.25)
+   the rule less that average on the same days, before costs       +5.83 (error 1.07, t +5.47)
+   trades: {'n': 335, 'mean': 404.43, 'median': 558.71, 'winners': 0.7, 'days': 110.48, 'part': 0.44, 'skew': 0.2, 'companies': 77, 'weighted': 299.08} | ends, with the sum of what they made in bp of a place: {'back': (298, 86554), 'still held': (37, -42363), 'no quotes': (0, 0)}
+   without its best company, 8469 (+6962 of +44191 bp)             +2.29 (error 2.22, t +1.03)
+      00720/00725 second class, 2025-03-28 to 2026-09-30, -865 bp from its habit, part 0.45: net -11568 bp of the part (still held)
+      78930/78935 second class, 2025-11-13 to 2026-09-30, -889 bp from its habit, part 1.00: net -4041 bp of the part (still held)
+      02020/02025 second class, 2025-02-20 to 2026-07-30, -1002 bp from its habit, part 0.94: net -3087 bp of the part (back)
+      01270/01275 second class, 2025-05-13 to 2026-06-02, -1029 bp from its habit, part 0.86: net -3116 bp of the part (back)
+      05380/05389 second class, 2025-12-10 to 2026-09-30, -863 bp from its habit, part 0.79: net -3126 bp of the part (still held)
+      08350/08355 second class, 2026-03-09 to 2026-09-30, -1041 bp from its habit, part 0.67: net -3506 bp of the part (still held)
+      84690/84695 second class, 2023-08-29 to 2023-12-08, -802 bp from its habit, part 0.49: net +11826 bp of the part (back)
+      04830/04835 second class, 2023-08-04 to 2023-12-01, -963 bp from its habit, part 0.32: net +12416 bp of the part (back)
+      05250/05257 second class, 2024-01-04 to 2025-06-09, -1020 bp from its habit, part 0.51: net +5860 bp of the part (back)
+      01750/01755 second class, 2024-03-29 to 2024-08-09, -817 bp from its habit, part 0.72: net +3902 bp of the part (back)
+      90350/90355 second class, 2023-04-20 to 2023-09-01, -1204 bp from its habit, part 0.52: net +4783 bp of the part (back)
+      05960/05965 second class, 2025-05-21 to 2025-12-19, -951 bp from its habit, part 0.58: net +3868 bp of the part (back)
+2. whole places, whatever the swing                                +5.71 (error 2.95, t +1.94)
+3. habit = mean of all the past, the rule that does not learn      +2.73 (error 1.74, t +1.57)
+in at 600 bp                                                       +2.36 (error 2.21, t +1.06)
+in at 1,000 bp                                                     +3.55 (error 2.56, t +1.39)
+two days late                                                      +2.26 (error 2.36, t +0.96)
+five days late                                                     +2.01 (error 2.38, t +0.85)
+costs of the quotes x2                                             +1.85 (error 2.46, t +0.75)
+costs of the quotes x3                                             -0.06 (error 2.24, t -0.03)
+What a holder lives: bp a day of all the money in the places, out or not
+4. 5 places of 2,000 euros, the part 300 / swing                   +2.46 (error 1.13, t +2.17) | out 33% | 8.6 trades a year | deepest fall against the ordinary shares -1295 bp
+4. 5 places of 2,000 euros, whole places                           +10.53 (error 4.82, t +2.18) | out 100% | 8.6 trades a year | deepest fall against the ordinary shares -3998 bp
+4. 1 place of 2,000 euros, the part 300 / swing                    +6.10 (error 4.00, t +1.53) | out 39% | 2.0 trades a year | deepest fall against the ordinary shares -2867 bp
+4. 1 place of 2,000 euros, whole places                            +26.26 (error 12.74, t +2.06) | out 100% | 2.0 trades a year | deepest fall against the ordinary shares -9786 bp
+To paper on the owner's pairs (PAYS, better than the average rare class before costs, five places above zero): no
+5. What the rare class does in the 20 days that follow, one day skipped, before costs, by its distance (its premium over the most traded class, bp a day)
+      at  -2802 bp: +12.87 a day, 11557 line-days, 77 lines
+      at  -1157 bp:  +3.07 a day, 14983 line-days, 85 lines
+      at   -586 bp:  -0.05 a day, 12094 line-days, 85 lines
+      at   -193 bp:  -0.71 a day, 17196 line-days, 85 lines
+      at   +194 bp:  -0.36 a day, 17677 line-days, 85 lines
+      at   +588 bp:  -1.80 a day, 13101 line-days, 85 lines
+      at  +1128 bp:  -5.18 a day, 13113 line-days, 83 lines
+      at  +3243 bp: -21.34 a day, 7988 line-days, 75 lines
+   3.3 bp a day taken off, what the dead lines cost if each was held on its last day -> UNDECIDED
+   section 10: the number less 1.1 is +1.60, the rule less the average rare share +5.83 -> Korea joins the paper lane
+6. a habit that never forgets (R583): +2.73 (error 1.74, t +1.57); before costs +4.53 (error 1.77, t +2.56); 256 calls
+   the rule less that one: -0.03 (error 1.14, t -0.03)
+7. orders that fill at the closing auction's price: tax and fee only: +4.32 (error 2.42, t +1.79); before costs +5.82 (error 2.47, t +2.36); 361 calls
+8. bought with cash and sold for cash, one order each way, gain above the ordinary share: +4.15 (error 2.41, t +1.72); before costs +5.83 (error 2.47, t +2.36); 361 calls
+9. decided the evening before, worst price written on the order: +2.84 (error 2.44, t +1.17); before costs +5.58 (error 2.51, t +2.23); 350 calls
+10. decided the evening before, traded at any price: +2.79 (error 2.37, t +1.18); before costs +5.43 (error 2.44, t +2.23); 334 calls
+11. the order as a part of what the rare share trades that day, place of 2,000 euros: middle 0.6%, above a tenth in 8% of the orders
