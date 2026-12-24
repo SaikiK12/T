@@ -1,0 +1,212 @@
+{
+ "folder": "data/redeem_ext_20261225",
+ "unit": "REDEEMEXT",
+ "created_utc": "2026-12-24T23:37:06Z",
+ "branch": "kiro/redeem-ext",
+ "script": "scripts/redeem_ext_fetch.py",
+ "module": "lab/redeem_ext.py",
+ "tests": "tests/test_redeem_ext.py",
+ "reads": "data/redeem_20261224 (blocks.csv, rates_all.csv, quotes_raw.jsonl, quotes.csv, coverage_liquidity.csv), read only",
+ "cut_rule": "every block read <= 26086587 (2026-09-30T00:03:35Z); day blocks are REDEEMDATA's (<= 26086570); log windows end <= 26086587",
+ "sources": {
+  "cf": "https://cloudflare-eth.com (primary: discovery, rank, quotes, retry)",
+  "drpc": "https://eth.drpc.org (second source, 2% of new quote token-days)",
+  "mev": "https://rpc.mevblocker.io (partial Initialize/PoolRegistered log scan only; cloudflare answered HTTP 429 to eth_getLogs)",
+  "static": {
+   "raw/docs/fluid_deployments.md": "https://raw.githubusercontent.com/Instadapp/fluid-contracts-public/main/deployments/deployments.md fetched 2026-12-24T22:49:22Z sha256 b787ebf5ecfa4989bcdc4f370f840dc556d550fc8f496f06e57fe464e1e6c91c",
+   "raw/docs/balancer_deployments_mainnet.json": "https://raw.githubusercontent.com/balancer/balancer-deployments/master/addresses/mainnet.json fetched 2026-12-24T23:15:00Z sha256 78f74e1f7ea79fd36fba02c965928a0b27b1fdc8883503fa39b5b9eda3a5d91e"
+  }
+ },
+ "contracts": {
+  "uniswap_v4": {
+   "PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+   "V4Quoter": "0x52F0E24D1c21C8A0cB1e5a5dD6198556BD9E1203",
+   "StateView": "0x7fFE42C4a5DEeA5b0feC41C94C136Cf115597227",
+   "functions": "quoteExactInputSingle(((address,address,uint24,int24,address),bool,uint128,bytes)); getSlot0, getLiquidity"
+  },
+  "balancer_v3": {
+   "Vault": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+   "Router": "0x5C6fb490BDFD3246EB0bB062c168DeCAF4bD9FDd (20241205-v3-router)",
+   "functions": "querySwapSingleTokenExactIn(address,address,address,uint256,address,bytes) from tx.origin 0; getPoolTokens, getPoolTokenInfo; factories' getPoolCount/getPoolsInRange"
+  },
+  "fluid": {
+   "DexFactory": "0x91716C4EDA1Fb55e84Bf8b4c7085f84285c19085",
+   "DexResolver": "0x11D80CfF056Cef4F9E6d23da8672fE9873e5cC07 (deployed block 23,881,747)",
+   "DexReservesResolver": "0x05Bd8269A20C472b148246De20E6852091BF16Ff (deployed block 23,881,741; getDexTokens at the anchor)",
+   "functions": "quotes call each DEX's swapIn(bool,uint256,uint256,address) with to = 0x...dEaD, which reverts FluidDexSwapResult(uint256) (selector 0xb3bfda99): the path DexResolver.estimateSwapIn wraps; the resolver did not exist before block 23,881,747, and both gave identical amounts at block 24,500,000",
+   "verified_source": "addresses and Etherscan verified-source links from fluid_deployments.md (static fact); source code itself not fetched"
+  }
+ },
+ "deploy_blocks_by_getCode": {
+  "fluid_factory": 21015648,
+  "fluid_dex1": 21016132,
+  "bal3_vault": 21332121,
+  "bal3_router": 21339371,
+  "v4_pm": 21688329,
+  "v4_quoter": 21689090,
+  "v4_stateview": 21689091
+ },
+ "discovery": {
+  "fluid_dexes": 50,
+  "fluid_deploy_logs": 50,
+  "bal3_factories": 26,
+  "bal3_pools_scanned": 2353,
+  "v4_keys_checked": 5762,
+  "v4_log_pools_seen": 20,
+  "pools": {
+   "balancer_v3": 37,
+   "uniswap_v4": 41,
+   "fluid": 5
+  },
+  "v4_log_scan": "INCOMPLETE: cf 200 windows of 800 blocks + mev 84 windows of 10,000 blocks; hook pools outside them unknown"
+ },
+ "requests_by_host_step": {
+  "https://cloudflare-eth.com|deploys": 112,
+  "https://cloudflare-eth.com|discover": 176,
+  "https://cloudflare-eth.com|fluid": 7,
+  "https://cloudflare-eth.com|logs": 26,
+  "https://cloudflare-eth.com|quotes_ext": 360,
+  "https://cloudflare-eth.com|rank": 8,
+  "https://cloudflare-eth.com|retry": 19,
+  "https://cloudflare-eth.com|wrappers": 1,
+  "https://eth.drpc.org|probe": 3,
+  "https://eth.drpc.org|xcheck_ext": 24,
+  "https://rpc.mevblocker.io|logs": 93
+ },
+ "status_by_host": {
+  "https://cloudflare-eth.com|200": 703,
+  "https://cloudflare-eth.com|429": 6,
+  "https://eth.drpc.org|200": 27,
+  "https://rpc.mevblocker.io|200": 84,
+  "https://rpc.mevblocker.io|504": 9
+ },
+ "quotes": {
+  "rows": 17320,
+  "ok": 14717,
+  "max_block": 26086570
+ },
+ "retry": {
+  "rows": 744,
+  "ok": 270
+ },
+ "xcheck": {
+  "seed": 20261225,
+  "token_days": 3598,
+  "sample": 72,
+  "calls": 376,
+  "mismatch": 0,
+  "venues": {
+   "balancer_v3": 0,
+   "uniswap_v4": 136,
+   "fluid": 240
+  }
+ },
+ "files": {
+  "checks_ext.json": {
+   "bytes": 3021,
+   "sha256": "b188e78c0525030b13f88489b1471fb9389edae95a7ab9baa561132c954c01ba"
+  },
+  "coverage_ext.csv": {
+   "bytes": 14889,
+   "sha256": "60ebbc07bbdd7673709ec4fb5e30a3756b940fbc3ec6b5a360c8f9dc72305bc4"
+  },
+  "logs_cf.jsonl": {
+   "bytes": 17691,
+   "sha256": "696aca02fa2055290c61873e963510adce136d2b0beb9e2f125195102f84af58"
+  },
+  "logs_mev.jsonl": {
+   "bytes": 24595,
+   "sha256": "74042f67765e56e767eef5d00d32e1fc5673be18339c90d0d561f9577442ed52"
+  },
+  "manifest.jsonl": {
+   "bytes": 1176489,
+   "sha256": "b5ae50594260ada95498c20bcf2c7b038ad03596a5827bb0c1dfb9a7b4bc5dd4"
+  },
+  "pool_rank_ext.csv": {
+   "bytes": 98593,
+   "sha256": "ec7e919c55e3f86d937fffee7838f4cdb92d526c48b6972623d6e452ab7a93bc"
+  },
+  "pools_ext.json": {
+   "bytes": 82839,
+   "sha256": "77ee5bd327482e67889ce94e33ac5e95cfae839c38b7d6f2ad2b6f30390fade0"
+  },
+  "quotes_ext.csv": {
+   "bytes": 2279258,
+   "sha256": "7ff1bb0e6ec8edd51ab31ba013b6ed3f7894345257d06edc170fcba073ffcb05"
+  },
+  "quotes_ext_raw.jsonl": {
+   "bytes": 7671506,
+   "sha256": "07c228796dbee4a3b5459c2d648d3dce6b4912e86a22d3b90006a3da51291864"
+  },
+  "quotes_retry.csv": {
+   "bytes": 107593,
+   "sha256": "6509ee612e6a6595245d2f79a5ba26629884338ed35df08782a3ee475c077a30"
+  },
+  "rates_retry.csv": {
+   "bytes": 1688,
+   "sha256": "e386a7ac59a46cd4124d20696cfacf3892ff60f030e6ddc92ff972159064e2b5"
+  },
+  "raw/deploys_cf.jsonl.gz": {
+   "bytes": 5479077,
+   "sha256": "8670462a0305a03a04afe128c1ca2af3fd73b6c03fdacb2e0a7dabce011d2db4"
+  },
+  "raw/discover_cf.jsonl.gz": {
+   "bytes": 1098786,
+   "sha256": "b351599588548480c15df4745d424e950b942805ff9f0d02f210ddf15d7bfec5"
+  },
+  "raw/docs/balancer_deployments_mainnet.json": {
+   "bytes": 53379,
+   "sha256": "78f74e1f7ea79fd36fba02c965928a0b27b1fdc8883503fa39b5b9eda3a5d91e"
+  },
+  "raw/docs/fluid_deployments.md": {
+   "bytes": 1838803,
+   "sha256": "b787ebf5ecfa4989bcdc4f370f840dc556d550fc8f496f06e57fe464e1e6c91c"
+  },
+  "raw/fluid_cf.jsonl.gz": {
+   "bytes": 13642,
+   "sha256": "677885b61080b88f601cf843efd7dbd81ea7495c38e5598357db21cc053235b7"
+  },
+  "raw/logs_cf.jsonl.gz": {
+   "bytes": 27992,
+   "sha256": "8516d1119a69d8cbbdc715d16c8217062373b9211260f937fc3cfc214b662299"
+  },
+  "raw/logs_mev.jsonl.gz": {
+   "bytes": 69689,
+   "sha256": "e79aecc0094a98d58931fe69df31bdb91a22e3da81a1a219f70004beac0cfc7e"
+  },
+  "raw/probe_drpc.jsonl.gz": {
+   "bytes": 1164,
+   "sha256": "78d5c2252839c7e2b8dddd5ddc361e6a0e5997b8ae01ab9fe66d8ff990cbf153"
+  },
+  "raw/quotes_ext_cf.jsonl.gz": {
+   "bytes": 540894,
+   "sha256": "4b5ddb9558a5daf56009792865e610939d371a8a35ecab35c89280c04192b657"
+  },
+  "raw/rank_cf.jsonl.gz": {
+   "bytes": 55203,
+   "sha256": "eca9922bad0e3fcbc56e369da99023bf1f00b4be9e64b9ba3dbbd40e5a6b59af"
+  },
+  "raw/retry_cf.jsonl.gz": {
+   "bytes": 26940,
+   "sha256": "debb39246fac22bdbf7d78e733d8dba348ee868c878a477140cd7066561b8e41"
+  },
+  "raw/wrappers_cf.jsonl.gz": {
+   "bytes": 2084,
+   "sha256": "993991ce10e7aa6335744d3d549d03830b55f4deb413ced4b12505423e77a737"
+  },
+  "raw/xcheck_ext_drpc.jsonl.gz": {
+   "bytes": 23801,
+   "sha256": "4abdfa0b56d3a7156949e5fcbae2c228c8f78e21e0ef7183c47f567dc870487f"
+  },
+  "selection_ext.json": {
+   "bytes": 8304,
+   "sha256": "f18c0eccffe0c17e916f25c0c1c3a5f4033fd93a9e2e05af9fbde46914535195"
+  },
+  "xcheck_ext.json": {
+   "bytes": 162,
+   "sha256": "a50fd90348ca4074b46edb3aed9ab1abf89f06c1c080ed8aa8fb963583add1fd"
+  }
+ },
+ "combined_sha256": "b5e364ce2a149a4bb613c6b23bfe953bbd73bb114143275b6ca1cb11bc6e4074",
+ "status": "PARTIAL (task 3 redemption-path verification not done; v4 log scan incomplete; Balancer V3 boosted pools not quoted)"
+}
