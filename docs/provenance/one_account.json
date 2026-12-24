@@ -1,0 +1,84 @@
+{
+"folder": "data/one_account",
+"source": "https://api.hyperliquid.xyz/info (public)",
+"script": "scripts/run_one_account.py fetch",
+"recorded_utc": "2026-12-24T21:53:53Z",
+"excluded": [],
+"files": 12,
+"bytes": 863947,
+"combined_sha256": "04874c4c105dc916ea89b04295325e73939895bdf12395b7ac53a325863231e2",
+"subfolders": {
+"candles_4h": {
+"files": 6,
+"bytes": 282922
+},
+"funding": {
+"files": 6,
+"bytes": 581025
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "candles_4h/PAXG.parquet",
+"bytes": 87079,
+"sha256": "b1ee0e39cb8044227194eb19e8bfbca5ffc3e62893008fc2c183cb7be92c1877"
+},
+{
+"path": "candles_4h/io_SNDK.parquet",
+"bytes": 14225,
+"sha256": "1914abae737562378087e024e672d64f83f6305422a9d3d929d0ff45ddaa6e55"
+},
+{
+"path": "candles_4h/para_UNITREE.parquet",
+"bytes": 19250,
+"sha256": "a5f4b04212b2a438a861f5a421d1d3561c4e965192c79f2dbf0961827a63a51c"
+},
+{
+"path": "candles_4h/xyz_GOLD.parquet",
+"bytes": 72319,
+"sha256": "20a588657f7c3570f48619ae640ae11b4ed270b216f3cfb19f25784dcb9d0fd3"
+},
+{
+"path": "candles_4h/xyz_SNDK.parquet",
+"bytes": 71043,
+"sha256": "3971c0823f2e7b9df1fe989e011598e2284eae27efeee3135eb248d0093b79cc"
+},
+{
+"path": "candles_4h/xyz_UNITREE.parquet",
+"bytes": 19006,
+"sha256": "0051d562baa537c6c6d66c9f83978106a465f1e2caa5f997bfb3c60647c262ef"
+},
+{
+"path": "funding/PAXG.parquet",
+"bytes": 181764,
+"sha256": "e5509cb9d3593defd12c30634854ee42a9a67551470013d1e0d77204a304cccf"
+},
+{
+"path": "funding/io_SNDK.parquet",
+"bytes": 25695,
+"sha256": "cb8bd95022ac5dcf3a54b7e5da53ef2afac6a2a92140be7c75be10bda29fd9cc"
+},
+{
+"path": "funding/para_UNITREE.parquet",
+"bytes": 39710,
+"sha256": "db7dea53dedbf0ae472db620e747696a6d1010da4676cbf49b2becaee19464f1"
+},
+{
+"path": "funding/xyz_GOLD.parquet",
+"bytes": 146457,
+"sha256": "80224ba690f418f3a8e604c3dabf1f153b58f708409d38a219a8cb896f4d7015"
+},
+{
+"path": "funding/xyz_SNDK.parquet",
+"bytes": 151278,
+"sha256": "d23ba2300e85c36236dc36fb7eecb1d7c322aa196d5239eb1cbbd0148b8d5801"
+},
+{
+"path": "funding/xyz_UNITREE.parquet",
+"bytes": 36121,
+"sha256": "eb5a83c7c5653354314d47b8afe85e59ffa32dd8089698422d5cb071fa27f0f8"
+}
+]
+}
