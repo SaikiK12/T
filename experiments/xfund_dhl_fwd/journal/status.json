@@ -1,19 +1,13 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-24T03:16:10.992311+00:00",
- "waiting": true,
+ "updated": "2026-12-24T07:13:19.999916+00:00",
+ "waiting": false,
  "ready": {
   "deribit": 0.744,
   "hyperliquid": 1.0
  },
  "data": {
-  "hyperliquid": {
-   "files": 89,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "deribit": {
    "files": 89,
    "failed": 1,
@@ -21,6 +15,152 @@
    "failed_some": [
     "PNUT"
    ]
+  },
+  "hyperliquid": {
+   "files": 89,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
- }
+ },
+ "A": {
+  "set": "deribit+hyperliquid",
+  "lookback": 14,
+  "threshold": 0.05,
+  "slots": 20,
+  "why": "R519's reported R275 book (+4.52%/yr, NW t 7.02)",
+  "held_now": [
+   {
+    "coin": "ZEC",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.0748
+   },
+   {
+    "coin": "RENDER",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1545
+   },
+   {
+    "coin": "LTC",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.0818
+   },
+   {
+    "coin": "ENA",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.0818
+   },
+   {
+    "coin": "UNI",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.0763
+   },
+   {
+    "coin": "ETHFI",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.2024
+   },
+   {
+    "coin": "VIRTUAL",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1937
+   },
+   {
+    "coin": "STRK",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1648
+   },
+   {
+    "coin": "TIA",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1597
+   },
+   {
+    "coin": "DYDX",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3269
+   },
+   {
+    "coin": "CASHCAT",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3643
+   },
+   {
+    "coin": "ICP",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1957
+   },
+   {
+    "coin": "W",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1568
+   },
+   {
+    "coin": "ATOM",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1405
+   },
+   {
+    "coin": "XPL",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1754
+   },
+   {
+    "coin": "APE",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.4018
+   },
+   {
+    "coin": "S",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.4112
+   },
+   {
+    "coin": "WLFI",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3757
+   },
+   {
+    "coin": "DASH",
+    "long": "hyperliquid",
+    "short": "deribit",
+    "spread_in": 0.3364
+   },
+   {
+    "coin": "PONS",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.3907
+   }
+  ],
+  "scored_days": 32,
+  "late_days": 3,
+  "total": 0.001446827500000001,
+  "total_2x": -0.0006531725000000002,
+  "total_3x": -0.0027531725000000005,
+  "total_close": 0.002115811300000001,
+  "nw_t": 0.27186781235711155,
+  "max_drawdown": -0.0043347953,
+  "replay_days": 31,
+  "replay_total": 0.0006646258000000004
+ },
+ "last_day": "2026-12-24"
 }
