@@ -412,3 +412,4 @@ R926,x_position_v1,OPEN,running/pending,behaviour segment,cex_perp dex_perp,beha
 R928,x_sizing_v2,FAIL,registry NULL,financing segment,dex_perp,financing|dex_perp segment|dex_perp,methods M1321 M1322
 R582,twin_brazil_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M610
 R583,twin_memory_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M611
+R931,x_revhl_v1,FAIL,FINDINGS headline,behaviour info liquidity none,dex_perp,behaviour|dex_perp info|dex_perp liquidity|dex_perp none|dex_perp,methods M065 M1334 M1335 M1336 M1337 M1338

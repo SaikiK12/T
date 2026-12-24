@@ -63,7 +63,7 @@ M061,forced,cex_perp,,family:E4,default:core venue,,BLOCKED,E4,R188 R189
 M062,forced,cex_spot,cex_perp,family:E4,keyword:spot,,BLOCKED,E4,R166
 M063,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,
 M064,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,R205
-M065,info,dex_perp,,family:F4,keyword:Hyperliquid,,BLOCKED,F4,
+M065,info,dex_perp,,family:F4,keyword:Hyperliquid,,PARTIAL,F4,R931
 M066,info,cex_perp,,family:F4,default:core venue,,BLOCKED,F4,
 M067,none,cex_perp,,family:M1,default:core venue,,BLOCKED,M1,R153 R155 R156 R213
 M068,behaviour,cex_perp,,family:B4,keyword:perp,,BLOCKED,B4,R157
@@ -668,3 +668,8 @@ M1321,segment,dex_perp,cex_perp,keyword:Kraken on its 1h mark (t,keyword:Hyperli
 M1322,financing,dex_perp,,keyword:basis,keyword:Hyperliquid,,TESTED,,R928
 M610,none,cex_perp,,fallback,default:core venue,,TESTED,,R582
 M611,none,cex_perp,,fallback,default:core venue,,TESTED,,R583
+M1334,none,dex_perp,cex_perp,fallback,keyword:Hyperliquid,,TESTED,,R931
+M1335,none,dex_perp,,fallback,keyword:Hyperliquid,,TESTED,,R931
+M1336,none,dex_perp,cex_perp,fallback,keyword:Hyperliquid,,TESTED,,R931
+M1337,liquidity,dex_perp,cex_perp,keyword:maker,keyword:Hyperliquid,,UNTESTED,,R931
+M1338,behaviour,dex_perp,cex_perp,keyword:Retail,keyword:Hyperliquid,,UNTESTED,,R931
