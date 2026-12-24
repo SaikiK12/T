@@ -413,3 +413,7 @@ R928,x_sizing_v2,FAIL,registry NULL,financing segment,dex_perp,financing|dex_per
 R582,twin_brazil_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M610
 R583,twin_memory_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M611
 R931,x_revhl_v1,FAIL,registry NULL,behaviour info liquidity none,dex_perp,behaviour|dex_perp info|dex_perp liquidity|dex_perp none|dex_perp,methods M065 M1334 M1335 M1336 M1337 M1338
+R585,twin_korea_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M613
+R933,x_revdyn_v1,OPEN,registered/pending,classic none,cex_perp dex_perp,classic|cex_perp none|cex_perp none|dex_perp,methods M1344 M1345 M1346 M1347 M1348
+R932,x_revclimb_v1,FAIL,registry NULL,behaviour forced none,cex_perp dex_perp,behaviour|cex_perp forced|cex_perp none|dex_perp,methods M1339 M1340 M1341 M1342 M1343
+R586,twin_twice_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M614

@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (329)
+## Run: one lane's frozen measurement (330)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -444,6 +444,7 @@ line is the first line of the script's own docstring.
 - [`run_twin_korea.py`](run_twin_korea.py): R585 `twin_korea_v1` (TWIN5, M613): R582's rule in Korea, a preference share against the ordinary share of the same company.
 - [`run_twin_memory.py`](run_twin_memory.py): R583 `twin_memory_v1` (TWIN3, M611): the rule of R582 with a habit that never forgets, read on years nobody here had opened, 2020 to September 2026.
 - [`run_twin_shares.py`](run_twin_shares.py): R581 `twin_shares_v1` (TWIN1, M609): two share classes of one company, one of them cheap against its usual gap.
+- [`run_twin_twice.py`](run_twin_twice.py): R586 `twin_twice_v1` (TWIN8, M614): a rare share bought with cash when it is cheap twice, far under its habit and under the ordinary share of the same company; five whole places.
 - [`run_unlocks.py`](run_unlocks.py): unlocks_v1 (R265): the old session's unlock short (E01, S1) on 2021-26 Binance perps, as set out in experiments/unlocks_v1/PREREG.md.
 - [`run_usdeflow.py`](run_usdeflow.py): usdeflow_v1 (R488, M535): does the weekly change in USDe circulating supply rank-correlate with the next week's change in Hyperliquid BTC and ETH funding, beyond a circular-shift null? Gate 0 on ...
 - [`run_usdtmint.py`](run_usdtmint.py): R460 usdtmint_v1 runner, frozen in experiments/usdtmint_v1/PREREG.md: does BTC (and, reported, ETH) rise after a Tether USDT mint by more than at random times and by more than a Hyperliquid taker ...
@@ -594,7 +595,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (291)
+## Tools and everything else (292)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -727,6 +728,7 @@ line is the first line of the script's own docstring.
 - [`measure_swap_drag.py`](measure_swap_drag.py): M586 (PROP2): what holding a position overnight at FTMO costs, in Sharpe, and what a slow trend book keeps after it.
 - [`measure_threshold_s1.py`](measure_threshold_s1.py): Register S1 (docs/reviews/open_questions.md, committed fc0d571f before this read): at 3x costs, does R275's book with entry 10%/yr (exit 5%) beat entry 5% (exit 2.5%) on R525's 12 pairs over ...
 - [`measure_trend_ticket.py`](measure_trend_ticket.py): PROP4: R573's trend book (Bitcoin and Ether, one to eight weeks) inside a prop firm's rules.
+- [`measure_twin_gap.py`](measure_twin_gap.py): The law of the gap between two shares of one company, on the three markets already read (Brazil 1995-2026, Korea 2020-2026, the owner's pairs 2010-2026).
 - [`measure_variance_ratio.py`](measure_variance_ratio.py): M589: on which horizon can following a move pay? Half of RV x (VR - 1) is what a book earns when it holds the move so far (docs/methods/same_day_trend.md).
 - [`measure_weekly_trend.py`](measure_weekly_trend.py): M590: does following a move of one to several weeks pay on the largest perps, dead coins included, funding and costs counted? Seen data only (Binance, 2020-01 to 2026-09).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...
