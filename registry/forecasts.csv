@@ -800,3 +800,7 @@ F761,resolve,R594-PAYS,2026-12-24,R594 read,,experiments/vol_slope_v1/FINDINGS.m
 F762,resolve,R594-TURN,2026-12-24,R594 read,,experiments/vol_slope_v1/FINDINGS.md:3,0,"Resolve of F758; -15.3, t -1.54"
 F763,resolve,R594-COEF,2026-12-24,R594 read,,experiments/vol_slope_v1/FINDINGS.md:3,0,"Resolve of F759; 1.63, error 0.32"
 F764,resolve,R594-ETH,2026-12-24,R594 read,,experiments/vol_slope_v1/FINDINGS.md:3,1,"Resolve of F760; +9.5, t 0.94"
+F765,forecast,R595-PAYS,2026-12-24T17:26Z,R595 answers PAYS,0.14,experiments/vol_week_v1/PREREG.md:41,,
+F766,forecast,R595-ABSENT,2026-12-24T17:26Z,R595 answers ABSENT,0.62,experiments/vol_week_v1/PREREG.md:41,,
+F767,forecast,R595-LEFT,2026-12-24T17:26Z,"R595 answers LEFT (gain before costs, t 2 or more)",0.50,experiments/vol_week_v1/PREREG.md:41,,
+F768,forecast,R595-INDEX,2026-12-24T17:26Z,"R595: Volmex's index itself, both contracts, more than 250 bp a week",0.70,experiments/vol_week_v1/PREREG.md:41,,

@@ -1,0 +1,11 @@
+{
+ "scripts/run_vol_week.py": "f3361b287a9fc7bf31c1e307ed7f2c81c8c97608c4c8b0a874536579ca11120c",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/fetch_bitfinex_vol_perps.py": "179a93801eeaab24764a64a4154a3c182e277b33de72de0163423e9330bce915",
+ "tests/test_run_vol_week.py": "292e79abef99dfe84b75c2d23523fd0de98f6e3d90931bb22f290a68fea1ef1e",
+ "experiments/vol_week_v1/results/design.txt": "afc33435be617f3189ab6d31618a353bceb00cee550f12d8c2e71ab2c7f696e6",
+ "data/vol_perps/BVIV_status.parquet": "b6ebacfef57712c6c7b8027cc2e9df00263d110b69c26a19320f07371f01f841",
+ "data/vol_perps/EVIV_status.parquet": "cb5acf9f2ab16fd1e79cdd6c22101aac3e58d7d10b560018227f4ad58ac82cc3",
+ "data/vol_index/BTC_1h.parquet": "e4816b72addf237ed1e94a608c3ff236e8f40aa93255829a842ee347932b7a89",
+ "data/vol_index/ETH_1h.parquet": "84bef5d43a1764528fdf3fb9312d8708169f366e92723481623eb4d8e3abe0a5"
+}

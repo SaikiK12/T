@@ -1,0 +1,16 @@
+BVIV: 1310892 rows, 2024-04-02 to 2026-09-30, middle time apart 1.0 minutes, longest hole 21 hours; weeks with the three quotes 129 of 130
+  hours whose middle price is the one of the hour before, by half-year: 2024-1 15%, 2024-2 2%, 2025-1 3%, 2025-2 1%, 2026-1 0%, 2026-2 1%
+  last trade of an hour against the middle at its end, bp, middle case: 2024-1 113, 2024-2 35, 2025-1 36, 2025-2 23, 2026-1 35, 2026-2 33
+  payments without a rate shown (counted as zero): 0 of 2722; the rate shown after a payment is the average distance of the eight hours that ended, less 5 bp, 25 at most: 100% of 2732; same sign as the contract's price less the mark: 99% of the rows
+  payment shown: largest 0.2500%, exactly zero 26% of the rows
+EVIV: 1310892 rows, 2024-04-02 to 2026-09-30, middle time apart 1.0 minutes, longest hole 21 hours; weeks with the three quotes 129 of 130
+  hours whose middle price is the one of the hour before, by half-year: 2024-1 25%, 2024-2 4%, 2025-1 2%, 2025-2 1%, 2026-1 0%, 2026-2 1%
+  last trade of an hour against the middle at its end, bp, middle case: 2024-1 86, 2024-2 57, 2025-1 63, 2025-2 24, 2026-1 24, 2026-2 25
+  payments without a rate shown (counted as zero): 0 of 2722; the rate shown after a payment is the average distance of the eight hours that ended, less 5 bp, 25 at most: 100% of 2732; same sign as the contract's price less the mark: 99% of the rows
+  payment shown: largest 0.2500%, exactly zero 22% of the rows
+Deribit's index, already read, same weeks: 130, +371 bp a week before costs, deviation 648; a side at 55 bp, four sides a week
+  a contract that leaves 0% of the index's week in its price: PAYS 0%, UNDECIDED 0%, ABSENT 100%; LEFT 3%
+  a contract that leaves 25% of the index's week in its price: PAYS 0%, UNDECIDED 1%, ABSENT 99%; LEFT 38%
+  a contract that leaves 50% of the index's week in its price: PAYS 1%, UNDECIDED 27%, ABSENT 73%; LEFT 91%
+  a contract that leaves 75% of the index's week in its price: PAYS 18%, UNDECIDED 67%, ABSENT 15%; LEFT 100%
+  a contract that leaves 100% of the index's week in its price: PAYS 74%, UNDECIDED 26%, ABSENT 0%; LEFT 100%
