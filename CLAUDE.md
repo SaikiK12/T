@@ -500,7 +500,7 @@ not to add process.
   - Does a file the lab holds already answer it, in under an hour of my own work?
   - What premise does it rest on, and has that premise been tested?
   - Who reads it before the owner does? Only numbers a critic has read go into a message; the rest is named as
-    pending, without its figures.
+    pending, without its figures. An idea is named to the owner as better than another only after its pilot (L149, L151).
 - **Say what was not checked.** Every result names its weakest link.
 - **Describe a book by what it holds and earns, measured,** not by the mechanism that found it: its daily positions
   (net share, legs, largest leg) for risk, and the quantity it harvests for return (L043, L047).
