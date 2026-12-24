@@ -687,10 +687,9 @@ M1342,behaviour,cex_perp,,keyword:positioning,default:core venue,,TESTED,,R932
 M1343,behaviour,cex_perp,,keyword:retail,keyword:Binance,,TESTED,,R932
 M612,none,cex_perp,,fallback,default:core venue,,PARTIAL,,
 M615,liquidity,cex_perp,,keyword:quote,default:core venue,,TESTED,,R587
-M616,none,cex_perp,,fallback,default:core venue,,PARTIAL,,R588
+M616,none,cex_perp,,fallback,default:core venue,,TESTED,,R588
 M1325,none,cex_perp,,keyword:execution,default:core venue,,REGISTERED,,
 M1326,none,cex_perp,,keyword:cost,default:core venue,,REGISTERED,,
 M1327,behaviour,cex_perp,,keyword:long/short,default:core venue,,REGISTERED,,
 M1328,none,dex_perp,,fallback,keyword:GMX,,REGISTERED,,
 M1329,classic,cex_perp,,keyword:Trend,default:core venue,,REGISTERED,,
-M616,none,cex_perp,,fallback,default:core venue,,TESTED,,R588
