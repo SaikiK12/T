@@ -281,3 +281,5 @@ Decided here, before any day after 2026-12-15 is recorded:
 5. **"A verdict is final" stays true.** R527's verdict is PASS, from look 1, and does not change. `R527-30` is not a
    second verdict of R527: it is this mapping's second period, which the 11-26b block requires before money. Only
    the money depends on it. A lane's kill switch still stops a stake (12-09, point 3).
+
+*(Added on 2026-12-24, before the 30-day read.)* The fingerprint of `scripts/read_gap3_fast_30d.py` is now `bceaf193652c…`: the move of pages of 2026-12-22 (commit `8bb7989da`) rewrote one path in its first comment. Every other line is the same and the code, compared without that comment, is identical; the rule has not changed.
