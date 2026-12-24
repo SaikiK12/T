@@ -1,5 +1,5 @@
 {
- "last_r200_hour": "2026-12-24T09:00:00+00:00",
+ "last_r200_hour": "2026-12-24T10:00:00+00:00",
  "complete_days": 42,
  "hl_coins": [
   "ADA",
@@ -60,6 +60,7 @@
   "SAMSUNGUSDT",
   "SKHYNIXUSDT",
   "SKHYUSDT",
+  "SKYAIUSDT",
   "SNDKUSDT",
   "SNXXUSDT",
   "SOXLUSDT",
