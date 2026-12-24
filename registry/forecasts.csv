@@ -704,3 +704,7 @@ F678,resolve,R586-SIGN,2026-12-24,R586 read,,experiments/twin_twice_v1/FINDINGS.
 F679,resolve,R586-TWICE,2026-12-24,R586 read,,experiments/twin_twice_v1/FINDINGS.md,1,Resolve of F674 (p 0.75): +3.83 against -0.07; +2.49 against -0.06 without the false gain
 F680,resolve,R586-TIMING,2026-12-24,R586 read,,experiments/twin_twice_v1/FINDINGS.md,1,Resolve of F675 (p 0.86): +8.97 (error 2.51) before costs; +6.79 (1.33) without the false gain
 F681,resolve,R586-BOUNCE,2026-12-24,R586 read,,experiments/twin_twice_v1/FINDINGS.md,1,Resolve of F676 (p 0.70): +4.12 against +3.83; +2.78 against +2.49 without the false gain
+F682,forecast,R587-EARLY,2026-12-24T10:59Z,R587: new shares of Warsaw bought at the first gap of 3% and sold after the conversion come out PAYS (t 2.24 or more above the market after costs),0.12,experiments/new_shares_v1/PREREG.md:73,,
+F683,forecast,R587-LATE,2026-12-24T10:59Z,"R587: the same bought on the last day, on a gap still open the day before, come out PAYS",0.22,experiments/new_shares_v1/PREREG.md:73,,
+F684,forecast,R587-LATE100,2026-12-24T10:59Z,R587: LATE's mean gain is +100 bp a call or more,0.42,experiments/new_shares_v1/PREREG.md:73,,
+F685,forecast,R587-OWN,2026-12-24T10:59Z,"R587, EARLY: the ordinary share closed the gap (its own move above the market is negative by half of the mean gap or more)",0.50,experiments/new_shares_v1/PREREG.md:73,,

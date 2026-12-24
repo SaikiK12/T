@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (330)
+## Run: one lane's frozen measurement (331)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -366,6 +366,7 @@ line is the first line of the script's own docstring.
 - [`run_msnr.py`](run_msnr.py): R306 msnr_v1: Malaysian support and resistance (M323) on 4-hour candles, as set out in experiments/msnr_v1/PREREG.md.
 - [`run_nagel.py`](run_nagel.py): nagel_v1 (R308): the 1-day cross-sectional reversal only after market stress (M325), as set out in experiments/nagel_v1/PREREG.md.
 - [`run_negfundprior.py`](run_negfundprior.py): negfundprior_v1 (R381): R273's negative-funding onsets split by the coin's prior 30-day direction (M458), as set out in experiments/negfundprior_v1/PREREG.md.
+- [`run_new_shares.py`](run_new_shares.py): R587 (RIGHTS2, M615): new shares quoted apart until they are registered, bought when they cost less than the share they become.
 - [`run_newest_free.py`](run_newest_free.py): R579 newest_free_model_v1: is the first to copy the newest free model paid by those who are slow to change?.
 - [`run_noise_area.py`](run_noise_area.py): PROP3: the published same-day trend rule on a US index (Zarattini, Aziz and Barbon 2024, "Beat the Market", final version of the rule, from the authors' own code), on free one-minute bid quotes ...
 - [`run_nq_absorb.py`](run_nq_absorb.py): R558 nq_absorb_v1 (experiments/nq_absorb_v1/PREREG.md): "key levels + absorption" (reel 26) on one week of NQ top-of-book trades (Databento GLBX.MDP3 tbbo, NQ.v.0 = NQZ6, 2026-11-30..12-04).

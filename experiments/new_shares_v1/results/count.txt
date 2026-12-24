@@ -1,0 +1,15 @@
+246 events with an ordinary share quoted beside them, 2002-02-13 to 2026-09-08, 179 companies
+by year: 2002 1, 2003 8, 2004 9, 2005 9, 2006 23, 2007 49, 2008 30, 2009 7, 2010 18, 2011 10, 2012 17, 2013 5, 2014 4, 2015 5, 2016 7, 2017 5, 2018 4, 2019 3, 2020 7, 2021 5, 2022 5, 2023 7, 2024 1, 2025 3, 2026 4
+sessions of an event (a tenth, a quarter, half, three quarters, nine tenths under): 12, 18, 29, 40, 60
+zlotys the new share trades on its middle day: 0, 101, 48,065, 280,149, 1,032,448
+events whose ordinary share never trades again: none
+calendar days from the last session of the new share to the sale: {1: 189, 2: 5, 3: 49, 4: 2, 7: 1}
+security numbers with more than 30 days between two sessions: none
+events with a row for each session of the exchange: 246 of 246; rows missing in the others: []
+sessions of the new shares without a trade: 24%
+splits and groupings between a first session and a sale (shares for one): none
+EARLY: 139 calls in 82 months (2003 5, 2004 5, 2005 3, 2006 17, 2007 38, 2008 22, 2009 4, 2010 9, 2011 6, 2012 5, 2013 2, 2014 3, 2015 1, 2016 1, 2017 1, 2018 1, 2019 1, 2020 5, 2021 2, 2022 3, 2023 3, 2025 1, 2026 1)
+   ordinary share against the market from a purchase to the sale, without its sign: middle 712 bp, root of the mean square 1,704 bp (246 events)
+LATE: 34 calls in 27 months (2004 1, 2005 3, 2006 5, 2007 8, 2008 8, 2009 2, 2010 2, 2011 1, 2012 1, 2020 2, 2023 1)
+   ordinary share against the market from a purchase to the sale, without its sign: middle 164 bp, root of the mean square 445 bp (245 events)
+days inside the events on which the exchange moved the ordinary share's reference price by more than 0.5%: 26

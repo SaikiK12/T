@@ -211,3 +211,5 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R582 twin_brazil_v1** (2026-12-23): first look UNDECIDED, final word PAYS (+2.76 bp a day of a whole place out, 0.76); UNDECIDED when traded at any price (`experiments/twin_brazil_v1/FINDINGS.md:1`).
 - **R583 twin_memory_v1** (2026-12-23): PAYS (+1.87, 0.64), no more than the average rare share (`experiments/twin_memory_v1/FINDINGS.md:1`).
 - **R585 twin_korea_v1** (2026-12-24): UNDECIDED (+2.70, 2.36); joins the paper lane (`experiments/twin_korea_v1/FINDINGS.md:1`).
+- **R586 twin_twice_v1** (2026-12-24): PAYS; as frozen +3.83 bp a day of all the money (1.58), a third of it one false gain (Embraer's grouping of June 1999); the number to use is +2.49 (0.85), word unchanged; for a buyer who comes with cash +2.39 (1.17) on 1995-2026, before custody: no stake (`experiments/twin_twice_v1/FINDINGS.md:1`).
+- **R584** (paper lane for Brazil and Korea): stopped before its freeze on 2026-12-24, so it has no row in `registry/rounds.csv` (`docs/methods/twin_prices.md`).
