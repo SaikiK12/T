@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-24T02:00:00+00:00",
+ "last_scored_hour": "2026-12-24T03:00:00+00:00",
  "days_ticketed": 84,
  "BIN": {
   "coverage": {
@@ -7,7 +7,7 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6072010521854575,
+  "market_mean_apr_now": -0.6036920150992947,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -85,7 +85,7 @@
     "apr": 0.21766166687787822
    }
   ],
-  "market_mean_apr_now": -1.3445965171493945,
+  "market_mean_apr_now": -1.3369738358534606,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -156,7 +156,7 @@
    "avg_open": 2.102564102564102,
    "ann": 0.07004821527364956,
    "sharpe": 4.420999181470492,
-   "t_nw": 1.8876909555456807,
+   "t_nw": 1.887690955545681,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 57,
