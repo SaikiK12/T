@@ -1,23 +1,25 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-23T01:19:47.656382+00:00",
- "waiting": false,
+ "updated": "2026-12-24T01:19:30.162347+00:00",
+ "waiting": true,
  "ready": {
   "binance": 1.0,
-  "gate": 1.094,
-  "hyperliquid": 0.988,
+  "gate": 0.883,
+  "hyperliquid": 0.983,
   "mexc": 1.0,
-  "kucoin": 1.0
+  "kucoin": 0.998
  },
  "data": {
   "hyperliquid": {
    "files": 216,
-   "failed": 2,
+   "failed": 4,
    "changed_on_overlap": 0,
    "failed_some": [
-    "SOPH",
-    "STABLE"
+    "IMX",
+    "INIT",
+    "SPX",
+    "STG"
    ]
   },
   "kucoin": {
@@ -32,12 +34,6 @@
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -47,146 +43,12 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
+  },
+  "mexc": {
+   "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
- },
- "A": {
-  "set": "binance+gate+hyperliquid+mexc+kucoin",
-  "lookback": 14,
-  "threshold": 0.1,
-  "slots": 20,
-  "why": "R439: R275's all-four rule over five venues, CONFIRMED on M468 (NW t 8.71)",
-  "held_now": [
-   {
-    "coin": "HANMIUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.6206
-   },
-   {
-    "coin": "TRADOORUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 0.5121
-   },
-   {
-    "coin": "BLURUSDT",
-    "long": "mexc",
-    "short": "kucoin",
-    "spread_in": 0.6189
-   },
-   {
-    "coin": "ESPORTSUSDT",
-    "long": "kucoin",
-    "short": "binance",
-    "spread_in": 0.6314
-   },
-   {
-    "coin": "INITUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 3.4108
-   },
-   {
-    "coin": "CCUSDT",
-    "long": "hyperliquid",
-    "short": "kucoin",
-    "spread_in": 0.7413
-   },
-   {
-    "coin": "SAGAUSDT",
-    "long": "kucoin",
-    "short": "hyperliquid",
-    "spread_in": 1.0261
-   },
-   {
-    "coin": "DODOUSDT",
-    "long": "kucoin",
-    "short": "mexc",
-    "spread_in": 0.7742
-   },
-   {
-    "coin": "CYBERUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 1.0772
-   },
-   {
-    "coin": "ARIAUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 1.0635
-   },
-   {
-    "coin": "1000LUNCUSDT",
-    "long": "hyperliquid",
-    "short": "binance",
-    "spread_in": 0.6547
-   },
-   {
-    "coin": "MEUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 0.8732
-   },
-   {
-    "coin": "EVAAUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 2.1808
-   },
-   {
-    "coin": "ZETAUSDT",
-    "long": "kucoin",
-    "short": "gate",
-    "spread_in": 5.2446
-   },
-   {
-    "coin": "BWETUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 1.1248
-   },
-   {
-    "coin": "EWYUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 2.8789
-   },
-   {
-    "coin": "BTWUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 1.8282
-   },
-   {
-    "coin": "EDENUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 1.7333
-   },
-   {
-    "coin": "HEIUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 1.5698
-   },
-   {
-    "coin": "COLLECTUSDT",
-    "long": "mexc",
-    "short": "kucoin",
-    "spread_in": 1.2354
-   }
-  ],
-  "scored_days": 42,
-  "late_days": 2,
-  "total": 0.0327522378,
-  "total_2x": 0.030302237800000006,
-  "total_3x": 0.027852237800000006,
-  "total_close": 0.0286355544,
-  "nw_t": 2.724581241999236,
-  "max_drawdown": -0.0051489981,
-  "replay_days": 81,
-  "replay_total": 0.0322341922
- },
- "last_day": "2026-12-23"
+ }
 }

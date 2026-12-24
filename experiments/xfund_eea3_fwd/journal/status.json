@@ -1,14 +1,20 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-23T01:21:31.707608+00:00",
+ "updated": "2026-12-24T01:21:16.619628+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.99,
-  "aster": 1.0
+  "hyperliquid": 0.98,
+  "aster": 0.961
  },
  "data": {
+  "kraken": {
+   "files": 132,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "aster": {
    "files": 132,
    "failed": 0,
@@ -17,17 +23,12 @@
   },
   "hyperliquid": {
    "files": 101,
-   "failed": 1,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "BCH"
+    "ORDI",
+    "PENDLE"
    ]
-  },
-  "kraken": {
-   "files": 132,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -122,12 +123,6 @@
     "spread_in": 0.9356
    },
    {
-    "coin": "SYRUP",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.8162
-   },
-   {
     "coin": "ENS",
     "long": "kraken",
     "short": "aster",
@@ -156,18 +151,24 @@
     "long": "kraken",
     "short": "aster",
     "spread_in": 2.0267
+   },
+   {
+    "coin": "NOT",
+    "long": "hyperliquid",
+    "short": "aster",
+    "spread_in": 0.6489
    }
   ],
-  "scored_days": 33,
+  "scored_days": 34,
   "late_days": 1,
-  "total": 0.022857768299999998,
-  "total_2x": 0.0213877683,
-  "total_3x": 0.0199177683,
-  "total_close": 0.0247426956,
-  "nw_t": 4.190578103763511,
+  "total": 0.020796215299999997,
+  "total_2x": 0.019326215299999998,
+  "total_3x": 0.0178562153,
+  "total_close": 0.0226811426,
+  "nw_t": 4.677784640094111,
   "max_drawdown": -0.004326070299999998,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-23"
+ "last_day": "2026-12-24"
 }
