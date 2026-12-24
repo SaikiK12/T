@@ -1,0 +1,12 @@
+BTC and ETH, 2021 to September 2026: 296 weeks, link -0.19, by rank -0.06; the trend is scaled 0.73 times to swing as much as the sale
+  sale           +21.7 bp a week (t +2.26, deviation 149, worst -574, skew -0.6), yearly gain over swings 1.05; months: worst -840, above zero 62%
+  trend          +14.5 bp a week (t +1.63, deviation 149, worst -315, skew +2.8), yearly gain over swings 0.70; months: worst -294, above zero 41%
+  half and half  +18.1 bp a week (t +3.09, deviation 94, worst -318, skew -0.2), yearly gain over swings 1.38; months: worst -436, above zero 65%
+  the sale's worst tenth (30 weeks, -268): the other makes +50 (error 47), +10 the rest of the time
+  the trend's worst tenth (30 weeks, -155): the other makes -30 (error 34), +28 the rest of the time
+four coins, December 2024 to September 2026: 94 weeks, link -0.21, by rank -0.28; the trend is scaled 0.71 times to swing as much as the sale
+  sale           +34.4 bp a week (t +2.47, deviation 145, worst -471, skew -0.3), yearly gain over swings 1.71; months: worst -399, above zero 64%
+  trend           +8.9 bp a week (t +0.64, deviation 145, worst -273, skew +3.2), yearly gain over swings 0.44; months: worst -284, above zero 36%
+  half and half  +21.7 bp a week (t +2.44, deviation 91, worst -372, skew -0.2), yearly gain over swings 1.71; months: worst -161, above zero 73%
+  the sale's worst tenth (10 weeks, -239): the other makes +5 (error 49), +9 the rest of the time
+  the trend's worst tenth (10 weeks, -152): the other makes +16 (error 78), +37 the rest of the time

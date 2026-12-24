@@ -62,6 +62,44 @@ def select(tests, mode):
             (test.id().startswith(SIMULATIONS)) == (mode == "simulation"))]
 
 
+def share(tests, k, n):
+    """The k-th of n shares: whole modules, the largest first, each to the share that holds the fewest tests."""
+    modules = {}
+    for test in tests:
+        modules.setdefault(type(test).__module__, []).append(test)
+    shares = [[] for _ in range(n)]
+    for name in sorted(modules, key=lambda m: (-len(modules[m]), m)):
+        min(shares, key=len).extend(modules[name])
+    return shares[k]
+
+
+def side_by_side(suite, jobs, require_pytest=False, command=(sys.executable, str(Path(__file__).resolve()))):
+    """Run the suite in several processes and add up their reports; a process without a report is a failure."""
+    started = time.perf_counter()
+    with tempfile.TemporaryDirectory() as tmp:
+        running = []
+        for k in range(jobs):
+            log = (Path(tmp) / f"{k}.log").open("w+")
+            running.append((log, subprocess.Popen([*command, "--suite", suite, "--share", f"{k}/{jobs}", "--report", f"{tmp}/{k}.json", *(["--require-pytest"] if require_pytest else [])],
+                                                  cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)))
+        codes = [child.wait() for _, child in running]
+        reports = []
+        for k, (log, _) in enumerate(running):
+            path = Path(tmp) / f"{k}.json"
+            reports.append(json.loads(path.read_text()) if path.exists() else None)
+            if codes[k] or reports[k] is None:
+                log.seek(0)
+                print(f"--- process {k + 1} of {jobs}, exit {codes[k]} ---\n{log.read()}")
+            log.close()
+    done = [r for r in reports if r]
+    bad = [x for r in done for x in r["failures"] + r["errors"]]
+    skipped = sum(r["pytest"]["status"] == "SKIPPED" for r in done)
+    print(f"{suite} in {jobs} processes, {time.perf_counter() - started:.0f} s: {sum(r['tests_run'] for r in done)} unittest and {sum(r['pytest']['tests'] for r in done)} pytest tests run, "
+          f"{len(bad)} failed" + (f", {jobs - len(done)} process(es) without a report" if len(done) < jobs else "") + ("; the pytest-style modules were NOT RUN" if skipped else ""))
+    print("\n".join(f"  {x}" for x in bad), end="\n" if bad else "")
+    return 0 if len(done) == jobs and not any(codes) else 1
+
+
 def imports_pytest(path):
     """True when importing the module imports pytest (statements outside function bodies)."""
     try:
@@ -228,9 +266,15 @@ def main(argv=None):
     parser.add_argument("--report", type=Path, help="new JSON report, outside the repository")
     parser.add_argument("--require-pytest", action="store_true",
                         help="fail when pytest-style modules cannot run because pytest is missing (CI)")
+    parser.add_argument("--jobs", type=int, default=1, help="run whole test modules in this many processes side by side (3 on a machine of 4 cores)")
+    parser.add_argument("--share", help=argparse.SUPPRESS)  # k/n, given by --jobs to each process
     args = parser.parse_args(argv)
+    if args.jobs > 1 and (args.list or args.report or args.share):
+        parser.error("--jobs goes with --suite and --require-pytest only")
     if args.report and (args.report.resolve().is_relative_to(ROOT) or args.report.exists()):
         parser.error("--report must be a new file outside the repository")
+    if args.jobs > 1:
+        return side_by_side(args.suite, args.jobs, args.require_pytest)
     discovery_started = time.perf_counter()
     loader = Loader()
     tests = list(flatten(loader.discover(str(ROOT / "tests"), top_level_dir=str(ROOT))))
@@ -238,6 +282,9 @@ def main(argv=None):
     chosen = select(tests, args.suite)
     # The pytest-style modules hold no simulation class: they run with fast and full, like any new test.
     pytest_files = loader.pytest_files if args.suite != "simulation" else []
+    if args.share:
+        k, n = map(int, args.share.split("/"))
+        chosen, pytest_files = share(chosen, k, n), pytest_files if k == 0 else []
     if args.list:
         print("\n".join([*(test.id() for test in chosen), *(f"pytest:{path}" for path in pytest_files)]))
         return 0

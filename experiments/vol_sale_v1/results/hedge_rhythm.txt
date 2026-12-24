@@ -56,3 +56,24 @@ a venue without fees, measured cost: bp of the coins a week after costs
   SOL          when off by 0.05 coin:  +18.1; t +0.83, deviation 222, worst week -838; coins traded 4.4
   SOL          when off by 0.10 coin:  +18.4; t +0.78, deviation 243, worst week -903; coins traded 3.3
   SOL          when off by 0.20 coin:  +11.3; t +0.44, deviation 275, worst week -953; coins traded 2.3
+the formula: volatility seen every h hours; gain over the hedge of every hour, before costs, by the formula and measured (error); link week by week
+  BTC  1 h: 44.3
+  BTC  2 h: 44.1; formula   +1.2, measured   -0.1 (2.7), measured less formula   -1.2 (2.1); link 0.69
+  BTC  4 h: 43.8; formula   +4.5, measured   +0.0 (5.0), measured less formula   -4.5 (4.1); link 0.65
+  BTC  8 h: 43.7; formula   +4.9, measured   +3.9 (7.1), measured less formula   -1.1 (5.9); link 0.69
+  BTC 24 h: 43.1; formula   +5.3, measured  +16.1 (11.5), measured less formula  +10.9 (11.0); link 0.73
+  ETH  1 h: 66.9
+  ETH  2 h: 67.3; formula   -6.3, measured   -8.2 (4.2), measured less formula   -1.9 (3.4); link 0.66
+  ETH  4 h: 67.6; formula   -8.7, measured  -12.9 (8.6), measured less formula   -4.2 (6.3); link 0.71
+  ETH  8 h: 68.5; formula  -22.2, measured  -19.8 (13.8), measured less formula   +2.4 (9.2); link 0.78
+  ETH 24 h: 68.6; formula  -30.8, measured  -17.7 (23.4), measured less formula  +13.1 (16.8); link 0.80
+  SOL  1 h: 77.8
+  SOL  2 h: 76.9; formula   +8.2, measured   -3.2 (5.8), measured less formula  -11.5 (5.4); link 0.82
+  SOL  4 h: 76.6; formula  +12.7, measured   -8.6 (9.4), measured less formula  -21.2 (7.3); link 0.76
+  SOL  8 h: 77.2; formula   +6.6, measured  -17.5 (13.8), measured less formula  -24.2 (9.2); link 0.82
+  SOL 24 h: 77.0; formula   +1.9, measured  -23.1 (19.3), measured less formula  -25.0 (15.1); link 0.75
+  XRP  1 h: 78.8
+  XRP  2 h: 78.2; formula   +3.3, measured   +2.6 (5.6), measured less formula   -0.7 (3.7); link 0.78
+  XRP  4 h: 77.2; formula  +12.2, measured  +10.7 (8.6), measured less formula   -1.6 (5.5); link 0.80
+  XRP  8 h: 76.7; formula  +10.8, measured   +9.1 (13.5), measured less formula   -1.7 (9.3); link 0.79
+  XRP 24 h: 75.6; formula  +12.0, measured  +12.1 (22.8), measured less formula   +0.2 (18.3); link 0.75

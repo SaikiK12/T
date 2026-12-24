@@ -70,7 +70,7 @@ docs/                                876  reading guides, rules, method dossiers
   provenance/                        147  one provenance record per data folder
   reviews/                           555  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5124  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5126  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 178  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -197,6 +197,7 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
+  - [Dossier: selling volatility, an option sold and its price hedged away (VOL1; started 2026-12-24)](docs/methods/volatility_sale.md)
   - [Dossier: twin prices, one company with two listed shares (TWIN1; started 2026-12-23)](docs/methods/twin_prices.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
   - [Dossier: passive (maker) execution at latency and cross-venue leads, Track C (M1000-M1002)](docs/methods/c_micro_maker.md)

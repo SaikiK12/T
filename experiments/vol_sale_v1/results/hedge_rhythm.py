@@ -69,3 +69,28 @@ for lab, side in (("one account, 5 bp a side", 5.), ("a venue without fees, meas
             g, q = play(band=b)
             x = book(g - OC - side * q, c)
             print(f"  {name:12s} when off by {b:.2f} coin: {x.mean():+6.1f}; t {M.nw(x):+.2f}, deviation {x.std():.0f}, worst week {x.min():.0f}; coins traded {book(q, c).mean():.1f}")
+
+# The formula: the hedge of a sold straddle buys after a rise and sells after a fall, a small trend rule. Remade every h hours, it pays the variance seen every h hours:
+#   gain(h) - gain(1) = 11.05 bp of the coin a point x (variance seen every hour - variance seen every h hours) / (2 x volatility sold), the volatilities in points a year, averaged over the h starting hours.
+R = np.log(X[:, 1:] / X[:, :-1])
+
+
+def seen(h):
+    """Each week's variance a year from its moves over h hours, all starting hours: the hourly products k hours apart, weighted 1 - k/h."""
+    out = np.zeros(len(W))
+    for i, r in enumerate(R):
+        r = r[np.isfinite(r)]
+        m = len(r)
+        g = [(r[:m - k] * r[k:]).sum() * m / (m - k) for k in range(h)]
+        out[i] = (g[0] + 2 * sum((1 - k / h) * g[k] for k in range(1, h))) * 8760 / m
+    return out
+
+
+print("the formula: volatility seen every h hours; gain over the hedge of every hour, before costs, by the formula and measured (error); link week by week")
+for c in OPT:
+    k = C == c
+    v1, g1 = seen(1)[k], play(1)[0][k]
+    for h in (1, 2, 4, 8, 24):
+        vh, d = seen(h)[k], np.mean([play(h, o)[0] for o in range(h)], 0)[k] - g1
+        f = 1105 * (v1 - vh) / (2 * IV[k])
+        print(f"  {c} {h:2d} h: {100 * vh.mean() ** .5:.1f}" + (f"; formula {f.mean():+6.1f}, measured {d.mean():+6.1f} ({d.std() / len(d) ** .5:.1f}), measured less formula {(d - f).mean():+6.1f} ({(d - f).std() / len(d) ** .5:.1f}); link {np.corrcoef(f, d)[0, 1]:.2f}" if h > 1 else ""))

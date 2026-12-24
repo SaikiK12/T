@@ -21,3 +21,9 @@ def test_root_untracked_ignores_folders():
 def test_a_merge_answers_only_for_what_it_changes_itself():
     changed = ["journal/status.json", "README.md", "a.md"]
     assert pg.brought_by_merge(changed, differs_from_other=["README.md"], unstaged=["a.md"]) == {"journal/status.json"}
+
+
+def test_a_lane_without_a_family_is_named():
+    rounds = ["id,lane\n", "R1,a_v1\n", "R2,b_v1\n", "R3,b_v1\n"]
+    assert pg.without_family(rounds, ["lane,family\n", "a_v1,carry\n"]) == ["b_v1"]
+    assert pg.without_family(rounds, ["lane,family\n", "a_v1,carry\n", "b_v1,flow\n"]) == []

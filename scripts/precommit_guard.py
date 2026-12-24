@@ -6,12 +6,15 @@ with "2". A routine `git add -u` would have committed the truncated README. This
 - a tracked file that shrinks by more than 90% against HEAD (staged or in the working tree) fails, unless it is listed
   with --allow, or a merge brings it exactly as the other branch has it (a robot's status file that got shorter is not
   damage made here);
-- an untracked file at the repo root fails (the root holds only the ten tracked files; new work goes in folders).
+- an untracked file at the repo root fails (the root holds only the ten tracked files; new work goes in folders);
+- a round whose lane has no family in registry/lane_families.csv fails (2026-12-24: five rounds waited for the slow suite
+  to say so).
 
 usage: python scripts/precommit_guard.py [--allow PATH ...]
 exit 0 when clean, 1 with the reasons printed.
 """
 import argparse
+import csv
 import subprocess
 import sys
 from pathlib import Path
@@ -77,6 +80,12 @@ def root_untracked(status_lines):
     return out
 
 
+def without_family(rounds, families):
+    """Lanes of registry/rounds.csv that registry/lane_families.csv does not know."""
+    known = {r["lane"] for r in csv.DictReader(families)}
+    return sorted({r["lane"] for r in csv.DictReader(rounds)} - known)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--allow", nargs="*", default=[])
@@ -93,6 +102,8 @@ def main():
         problems.append(f"shrunk: {p} {h} -> {s} bytes (more than 90%); restore it or pass --allow {p}")
     for n in root_untracked(git("status", "--short", "--untracked-files=normal").splitlines()):
         problems.append(f"untracked at the repo root: {n}")
+    with (ROOT / "registry/rounds.csv").open() as rounds, (ROOT / "registry/lane_families.csv").open() as families:
+        problems += [f"no family in registry/lane_families.csv: {x}" for x in without_family(rounds, families)]
     if problems:
         print("\n".join(problems[:40]) + (f"\n... {len(problems) - 40} more" if len(problems) > 40 else ""))
         sys.exit(1)

@@ -420,3 +420,8 @@ twin_twice_v1,xsec
 new_shares_v1,xsec
 token_sales_v1,events
 x_dyn2_v1,portfolio
+zero_fee_book_v1,micro
+leaders_fresh_v1,xsec
+leaders_early_v1,xsec
+vol_sale_v1,options
+vol_paper_v1,options

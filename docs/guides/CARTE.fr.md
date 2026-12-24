@@ -27,16 +27,16 @@
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
-| [Classements de cryptos et chasse aux signaux](#xsec) | 41 | 3 | 4 | 25 | 0 | 9 |
+| [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 24 | 0 | 4 | 10 | 7 | 3 |
-| [Options, volatilité et signaux de marché](#options) | 21 | 0 | 1 | 14 | 0 | 6 |
-| [Très court terme (secondes, minutes)](#micro) | 24 | 0 | 1 | 10 | 1 | 12 |
+| [Options, volatilité et signaux de marché](#options) | 23 | 0 | 1 | 14 | 0 | 8 |
+| [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 20 | 0 | 3 | 8 | 4 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **421** | **16** | **51** | **155** | **81** | **118** |
+| **Total** | **426** | **16** | **51** | **155** | **81** | **123** |
 
 <a id="carry"></a>
 
@@ -331,6 +331,8 @@ Classer les cryptos entre elles (momentum, retour à la moyenne, apprentissage a
 | R932 | [`x_revclimb_v1`](../../experiments/x_revclimb_v1) | How GMX v2 traders climbed, what came before their entries, how long a climb lasts (REVERSE-3): T1 decisive w… | nul |
 | R586 | [`twin_twice_v1`](../../experiments/twin_twice_v1) | Brazil, two classes of one company, on shares nobody here had looked at (1990-1993, and rare classes that tra… | enregistré |
 | R587 | [`new_shares_v1`](../../experiments/new_shares_v1) | Warsaw, 2002 to September 2026: the shares of a capital increase are quoted apart until they are registered,… | enregistré |
+| R590 | [`leaders_fresh_v1`](../../experiments/leaders_fresh_v1) | R300's rule unchanged (10:00 New York: long the 3 names that rose most since 00:00 UTC, short the 3 that fell… | enregistré |
+| R591 | [`leaders_early_v1`](../../experiments/leaders_early_v1) | R300's rule unchanged (10:00 New York: long the 3 names that rose most since 00:00 UTC, short the 3 that fell… | enregistré |
 
 <a id="charts"></a>
 
@@ -436,6 +438,8 @@ Prime de volatilité, VIX, gamma des teneurs de marché, flux d'options. Aucun g
 | R540 | [`gex_autocorr_v1`](../../experiments/gex_autocorr_v1) | Rung e of docs/methods/gex.md: Barbon-Buraschi on crypto. Daily lag-1 autocorrelation of 5-minute Binance per… | enregistré |
 | R751 | [`d_event_vol_v1`](../../experiments/d_event_vol_v1) | M1051 (event split of O3b): on UTC days D 2024-11-21..2026-11-29 whose option life (D 10:00, D+1 08:00] holds… | enregistré |
 | R755 | [`d_weekday_vol_v1`](../../experiments/d_weekday_vol_v1) | M1053 (rank 1 of the Track D campaign-1 summary): the Deribit BTC/ETH one-day ATM straddle on D 2024-11-21..2… | partiel |
+| R592 | [`vol_sale_v1`](../../experiments/vol_sale_v1) | Sell one at-the-money straddle a week on Deribit's dollar-settled SOL and XRP options, hedged every hour at t… | enregistré |
+| R593 | [`vol_paper_v1`](../../experiments/vol_paper_v1) | Paper: one at-the-money straddle a week sold on Deribit's dollar-settled BTC, ETH, SOL and XRP options, a qua… | enregistré |
 
 <a id="micro"></a>
 
@@ -469,6 +473,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R702 | [`c_zerofee_hedge_v1`](../../experiments/c_zerofee_hedge_v1) | Lighter Standard (0 fee, 300 ms cancel) and MEXC USDT-M (API 6 bp maker decided, 0 diagnostic) passive touch… | enregistré |
 | R880 | [`x_deepbid_v1`](../../experiments/x_deepbid_v1) | Gate-0 (seen data < 2026-10-01) of a daily-refreshed resting bid k% below the Kraken mark (k 5/10/15/20, 20%… | nul |
 | R865 | [`x_thinmm_v1`](../../experiments/x_thinmm_v1) | Thin-book passive quotes on Kraken Futures hedged on a deep venue (M1227-M1229; seen rows < 2026-10-01, no Kr… | nul |
+| R589 | [`zero_fee_book_v1`](../../experiments/zero_fee_book_v1) | Does the gain per unit traded of an adaptive book of 21 minute signals on BTC, ETH, SOL, XRP and BNB, relearn… | enregistré |
 
 <a id="vaults"></a>
 
