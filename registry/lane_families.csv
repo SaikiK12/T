@@ -417,3 +417,5 @@ twin_korea_v1,xsec
 x_revclimb_v1,xsec
 x_revdyn_v1,portfolio
 twin_twice_v1,xsec
+new_shares_v1,xsec
+token_sales_v1,events
