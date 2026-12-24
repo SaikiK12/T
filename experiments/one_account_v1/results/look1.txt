@@ -1,0 +1,9 @@
+PREREG 8ae47da300a473248f51793269b94c0357cbbbf19116ab96a1f04df3307e4df2
+
+Gold, 2026-01-05 to 2026-10-01: 269 days. bp of capital over the whole time
+         pair  days  size    got   gave  price  cost   worst   sd    net
+PAXG/xyz_GOLD 269.0   2.0 1000.4 1278.3   11.8  70.0 -4034.7 22.2 -336.1
+a day: -1.25 bp after costs = -0.25 EUR on 2,000 EUR; costs twice -1.51; above cash -2.46; error 0.94, t -1.33
+capital left above the maintenance margin at the worst instant: 59%
+payments received less paid, by month, bp of capital: {'2026-01': -206.9, '2026-02': -153.6, '2026-03': -29.4, '2026-04': 140.6, '2026-05': -30.6, '2026-06': -19.6, '2026-07': -38.1, '2026-08': 43.7, '2026-09': 15.9} 
+word: NOT
