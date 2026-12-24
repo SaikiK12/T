@@ -30,6 +30,7 @@ from lab import prereg, registry
 _ID = re.compile(r"R[0-9]+\Z")
 _SHA = re.compile(r"[0-9a-f]{8,64}\Z")
 _FULL_SHA = re.compile(r"[0-9a-f]{64}\Z")
+_SUM_LINE = re.compile(r"([0-9a-f]{64}) [ *](?:experiments/([\w-]+)/)?PREREG\.md(?:\n|\Z)")   # what `sha256sum` writes, the PREREG first
 _META = re.compile(
     r"^[ \t]*(?:[-*+][ \t]+)?(?:\*\*)?Registry[ \t]+id[ \t]*:"
     r"[ \t]*(?:\*\*)?[ \t]*(.*?)[ \t]*$",
@@ -300,7 +301,14 @@ def audit(root: Path) -> dict:
             if side_exists:
                 try:
                     frozen = side.read_text(encoding="utf-8").strip()
-                    if not _FULL_SHA.fullmatch(frozen):
+                    line = _SUM_LINE.match(frozen)
+                    if line and line[2] in (None, spec.parent.name):
+                        frozen, actual = line[1], prereg.sha256_file(spec)
+                        if actual == frozen:
+                            summary["verified_frozen"] += 1
+                        else:
+                            add("error", "HASH_MISMATCH", f"{spec} changed after freezing: {actual} != {frozen}", spec)
+                    elif not _FULL_SHA.fullmatch(frozen):
                         add("error", "SIDECAR_INVALID", "Sidecar must contain a full lowercase SHA256.",
                             side)
                         frozen = None

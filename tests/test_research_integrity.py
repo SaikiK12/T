@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -144,6 +145,27 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
             with self.subTest(text=text):     # control: the field cannot hide another round id
                 self.assertEqual(self.codes("Registry id: " + text), ["REGISTRY_ID_INVALID"])
         self.assertEqual(self.codes("Registry id: R234. **Family:** micro"), ["REGISTRY_ID_MISMATCH"])
+
+    def test_a_sha256sum_line_is_read_and_still_checked(self):
+        with tempfile.TemporaryDirectory() as directory:
+            lane = Path(directory) / "experiments" / "lane"
+            lane.mkdir(parents=True)
+            (Path(directory) / "registry").mkdir()
+            (Path(directory) / "registry" / "rounds.csv").write_text(
+                "id,date,lane,title,status,verdict,trials,prereg_sha,path,notes\n", encoding="utf-8")
+            (lane / "PREREG.md").write_text("# PREREG\n", encoding="utf-8")
+            digest = hashlib.sha256(b"# PREREG\n").hexdigest()
+
+            def errors(text):
+                (lane / "PREREG.sha256").write_text(text, encoding="utf-8")
+                return [i["code"] for i in audit(Path(directory))["issues"] if i["severity"] == "error"]
+
+            self.assertEqual(errors(digest + "\n"), [])
+            self.assertEqual(errors(f"{digest}  PREREG.md\n"), [])
+            self.assertEqual(errors(f"{digest}  experiments/lane/PREREG.md\n{'0' * 64}  scripts/run.py\n"), [])
+            self.assertEqual(errors(f"{'0' * 64}  PREREG.md\n"), ["HASH_MISMATCH"])
+            self.assertEqual(errors(f"{digest}  experiments/other/PREREG.md\n"), ["SIDECAR_INVALID"])
+            self.assertEqual(errors(f"{digest}  scripts/run.py\n"), ["SIDECAR_INVALID"])
 
     def test_declared_unregistered_draft_is_info_and_a_plain_missing_sidecar_is_not(self):
         with tempfile.TemporaryDirectory() as directory:

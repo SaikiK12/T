@@ -1,0 +1,12 @@
+The index before the contracts, April 2021 to March 2024, BTC and ETH, 45 bp a side
+  sold Thursday 09:00 to Saturday 09:00    156 weeks, before costs +247 (t +4.68), after +157 (t +2.98); above zero 67%, deviation 729, skew -1.0, worst -2577, best 2056, largest fall of the sum 3946; without the 5 best +105; 2021 +40, 2022 +273, 2023 +122, 2024 +178
+  bought Saturday 09:00 to Monday 09:00    156 weeks, before costs +281 (t +6.51), after +191 (t +4.43); above zero 63%, deviation 581, skew +2.0, worst -1240, best 3677, largest fall of the sum 1986; without the 5 best +127; 2021 +62, 2022 +183, 2023 +252, 2024 +386
+  bought Saturday 12:00 to Monday 20:00    156 weeks, before costs +389 (t +7.44), after +299 (t +5.72); above zero 69%, deviation 673, skew +1.8, worst -1214, best 4038, largest fall of the sum 3158; without the 5 best +225; 2021 +116, 2022 +325, 2023 +375, 2024 +450
+Bitfinex's contracts, April 2024 to September 2026, middle of the book, payments counted, 44 and 50 bp a side
+  BVIV, bought Saturday 12:00 to Monday 20:00 130 weeks, before costs +149 (t +3.15), after +61 (t +1.30); above zero 53%, deviation 572, skew +0.6, worst -1916, best 2752, largest fall of the sum 6020; without the 5 best -4; 2024 +191, 2025 +50, 2026 -53
+    lowest point inside the holding, from the entry: worst five -41% -19% -16% -14% -11%
+  EVIV, bought Saturday 12:00 to Monday 20:00 130 weeks, before costs +171 (t +3.98), after +71 (t +1.66); above zero 54%, deviation 492, skew +1.3, worst -1219, best 2299, largest fall of the sum 5259; without the 5 best +9; 2024 +196, 2025 +30, 2026 +3
+    lowest point inside the holding, from the entry: worst five -33% -30% -19% -12% -11%
+  both, sold Thursday 09:00 to Saturday 09:00 129 weeks, before costs +147 (t +3.40), after +53 (t +1.23); above zero 60%, deviation 502, skew -0.7, worst -1682, best 1305, largest fall of the sum 4639; without the 5 best +14; 2024 +134, 2025 +13, 2026 +28
+  both, bought Saturday 09:00 to Monday 09:00 130 weeks, before costs +201 (t +5.34), after +107 (t +2.84); above zero 62%, deviation 426, skew +2.2, worst -774, best 2813, largest fall of the sum 2561; without the 5 best +54; 2024 +188, 2025 +89, 2026 +49
+  both, bought Saturday 12:00 to Monday 20:00 130 weeks, before costs +160 (t +3.98), after +66 (t +1.65); above zero 54%, deviation 487, skew +1.0, worst -1095, best 2432, largest fall of the sum 5282; without the 5 best +10; 2024 +193, 2025 +40, 2026 -25
