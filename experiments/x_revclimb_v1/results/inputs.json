@@ -1,0 +1,27 @@
+{
+ "all_pins_match": true,
+ "data_files_checked": [
+  "data/rev3_gmx_20261224/cohorts/climb_events.parquet",
+  "data/rev3_gmx_20261224/cohorts/matched_controls.parquet",
+  "data/rev3_gmx_20261224/fetch_plan.csv",
+  "data/rev3_gmx_20261224/fills/evaluation.parquet",
+  "data/rev3_gmx_20261224/fills/formation.parquet",
+  "data/rev3_gmx_20261224/fills/pre.parquet",
+  "data/rev3_gmx_20261224/market/state_hourly.parquet",
+  "data/rev3_gmx_20261224/panel/weekly_accounts.parquet",
+  "data/rev3_gmx_20261224/positions/evaluation.parquet",
+  "data/rev3_gmx_20261224/positions/formation.parquet",
+  "data/rev3_gmx_20261224/positions/pre.parquet",
+  "data/rev_gmx_20261223/fills/evaluation.parquet",
+  "data/rev_gmx_20261223/fills/formation.parquet",
+  "data/rev_gmx_20261223/fills/pre.parquet",
+  "data/rev_gmx_20261223/positions/evaluation.parquet",
+  "data/rev_gmx_20261223/positions/formation.parquet",
+  "data/rev_gmx_20261223/positions/pre.parquet",
+  "data/rev_px_20261223/config/markets.ts",
+  "data/rev_px_20261223/config/tokens.ts",
+  "data/rev_px_20261223/symbol_map.json"
+ ],
+ "prereg_sha256": "f5b61bc146c6e46be1118a1dd5174c88e7406fdc5e3dbb5cb09d6459ce33a04e",
+ "prereg_table_rows": 15
+}

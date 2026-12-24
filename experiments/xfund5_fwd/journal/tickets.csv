@@ -177,3 +177,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T01:10:06Z,2026-12-18,A,enter,HEIUSDT,mexc,gate,1.569805,false,ontime,0.02058,0.02054,0.020025,0.01997
 2026-12-21T01:10:36Z,2026-12-21,A,exit,ALPINEUSDT,gate,kucoin,0.697802,false,ontime,0.199,0.1977,0.1984,0.1961
 2026-12-21T01:10:36Z,2026-12-21,A,enter,COLLECTUSDT,mexc,kucoin,1.235447,false,ontime,0.03268,0.03268,0.03243,0.03298
+2026-12-24T06:55:59Z,2026-12-24,A,exit,ZETAUSDT,kucoin,gate,5.244638,false,ontime,0.02302,0.02311,0.02272,0.022535
+2026-12-24T06:55:59Z,2026-12-24,A,enter,FIGHTUSDT,gate,kucoin,2.631744,false,ontime,0.023468,0.023543,0.024601,0.02451

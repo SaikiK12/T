@@ -1,0 +1,76 @@
+{
+ "accounts_pre_volume_ge_10k": 20277,
+ "curve_weeks_pre": 28,
+ "eligible_per_week": {
+  "max": 749,
+  "median": 659.0,
+  "min": 222
+ },
+ "lane": "x_revclimb_v1",
+ "placebo": {
+  "near_top": {
+   "h1": {
+    "mde80_at_se_max": 0.11131224521171948,
+    "mde80_one_sided_2.5pct": 0.0761140000159636,
+    "n_weeks": 53,
+    "nw_lag": 3,
+    "placebo_reject_share_p_lt_0.05": 0.0,
+    "se_max": 0.03898531709340795,
+    "se_median": 0.02665769988042236
+   },
+   "h4": {
+    "mde80_at_se_max": 0.17129563370049214,
+    "mde80_one_sided_2.5pct": 0.10393087407409612,
+    "n_weeks": 50,
+    "nw_lag": 6,
+    "placebo_reject_share_p_lt_0.05": 0.0,
+    "se_max": 0.05992304452203277,
+    "se_median": 0.03635734466673654
+   },
+   "placebo_t1_pass_share": 0.0
+  },
+  "random": {
+   "h1": {
+    "mde80_at_se_max": 0.09538091841399571,
+    "mde80_one_sided_2.5pct": 0.06801754814788655,
+    "n_weeks": 53,
+    "nw_lag": 3,
+    "placebo_reject_share_p_lt_0.05": 0.025,
+    "se_max": 0.03340562704451315,
+    "se_median": 0.023822048305807756
+   },
+   "h4": {
+    "mde80_at_se_max": 0.13024632568443487,
+    "mde80_one_sided_2.5pct": 0.07875304043258421,
+    "n_weeks": 50,
+    "nw_lag": 6,
+    "placebo_reject_share_p_lt_0.05": 0.025,
+    "se_max": 0.04556307831211898,
+    "se_median": 0.02754957523516627
+   },
+   "placebo_t1_pass_share": 0.0
+  }
+ },
+ "placebo_replicates": 40,
+ "pool_outside_top100": {
+  "median": 559.0,
+  "min": 122
+ },
+ "rid": "R932",
+ "seed": 20261224,
+ "selection_weeks": {
+  "1": 53,
+  "4": 50,
+  "13": 41,
+  "26": 28
+ },
+ "top_active_weeks_counts": {
+  "6": 2152,
+  "7": 1625,
+  "8": 1523
+ },
+ "top_slots_total": 5300,
+ "top_slots_unmatched": 0,
+ "top_slots_with_fewer_than_5_controls": 0,
+ "what": "T1 noise from placebo groups on pre rows only (no top group forward statistic): units are the trailing weekly sd of each account (y = forward pnl / (sd sqrt(h)), clipped +-10)"
+}

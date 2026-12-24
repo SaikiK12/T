@@ -1,8 +1,8 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-24T02:49:55.947072+00:00",
- "waiting": true,
+ "updated": "2026-12-24T06:46:47.804736+00:00",
+ "waiting": false,
  "ready": {
   "binance": 1.0,
   "gate": 0.883,
@@ -31,5 +31,284 @@
    "changed_on_overlap": 0,
    "failed_some": []
   }
- }
+ },
+ "A": {
+  "set": "gate+kucoin",
+  "lookback": 14,
+  "threshold": 0.05,
+  "slots": 20,
+  "why": "R277's replicating set with the higher NW t (11.41)",
+  "held_now": [
+   {
+    "coin": "TRADOORUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.4068
+   },
+   {
+    "coin": "SUNUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.3768
+   },
+   {
+    "coin": "TAKEUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.5256
+   },
+   {
+    "coin": "BRUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.4904
+   },
+   {
+    "coin": "ZESTUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.4815
+   },
+   {
+    "coin": "INITUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 3.118
+   },
+   {
+    "coin": "ARIAUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.6138
+   },
+   {
+    "coin": "ARCUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.6733
+   },
+   {
+    "coin": "MEUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 0.6604
+   },
+   {
+    "coin": "BWETUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 0.5308
+   },
+   {
+    "coin": "ANIMEUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.5261
+   },
+   {
+    "coin": "CVCUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.5163
+   },
+   {
+    "coin": "NMRUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.6254
+   },
+   {
+    "coin": "CTSIUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 0.5981
+   },
+   {
+    "coin": "1000CHEEMSUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 0.5141
+   },
+   {
+    "coin": "BTWUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 3.5903
+   },
+   {
+    "coin": "EWYUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 1.2691
+   },
+   {
+    "coin": "PIEVERSEUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.1571
+   },
+   {
+    "coin": "OUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.0728
+   },
+   {
+    "coin": "FIGHTUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 2.6317
+   }
+  ],
+  "scored_days": 63,
+  "late_days": 17,
+  "total": 0.0189444431,
+  "total_2x": 0.015164443100000001,
+  "total_3x": 0.011384443099999999,
+  "total_close": 0.017138150699999993,
+  "nw_t": 3.2364631467256277,
+  "max_drawdown": -0.006817218600000001,
+  "replay_days": 61,
+  "replay_total": 0.014157526699999999
+ },
+ "B": {
+  "set": "binance+kucoin",
+  "lookback": 14,
+  "threshold": 0.05,
+  "slots": 20,
+  "why": "R277's other replicating set (NW t 11.17)",
+  "held_now": [
+   {
+    "coin": "SUNUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.3957
+   },
+   {
+    "coin": "ESPORTSUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 0.3911
+   },
+   {
+    "coin": "BLURUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.3144
+   },
+   {
+    "coin": "USUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 0.3515
+   },
+   {
+    "coin": "ARKUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.4746
+   },
+   {
+    "coin": "CCUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.6135
+   },
+   {
+    "coin": "ARIAUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.9262
+   },
+   {
+    "coin": "CYBERUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.5813
+   },
+   {
+    "coin": "BARDUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.4058
+   },
+   {
+    "coin": "KOMAUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 0.7636
+   },
+   {
+    "coin": "NMRUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.5672
+   },
+   {
+    "coin": "EULUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.5449
+   },
+   {
+    "coin": "EWYUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 1.5631
+   },
+   {
+    "coin": "EDENUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 1.4179
+   },
+   {
+    "coin": "BWETUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.6406
+   },
+   {
+    "coin": "COLLECTUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 0.8961
+   },
+   {
+    "coin": "CAPUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 0.8498
+   },
+   {
+    "coin": "OUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 1.0173
+   },
+   {
+    "coin": "XPINUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 1.0704
+   },
+   {
+    "coin": "FIGHTUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 2.3023
+   }
+  ],
+  "scored_days": 63,
+  "late_days": 17,
+  "total": 0.0106239706,
+  "total_2x": 0.0071239706,
+  "total_3x": 0.0036239705999999987,
+  "total_close": 0.0030134024999999994,
+  "nw_t": 1.9920028957239593,
+  "max_drawdown": -0.004164942299999998,
+  "replay_days": 61,
+  "replay_total": 0.0146265184
+ },
+ "last_day": "2026-12-24"
 }

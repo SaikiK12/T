@@ -1,0 +1,3881 @@
+{
+ "best_static_forward": "TSMOM_30d",
+ "inputs": {
+  "cohort_accounts": 808,
+  "cohort_decision_weeks_with_last_week_return": 152,
+  "cost_linearity_max_abs": 4.440892098500626e-16,
+  "held_files_checked": [
+   "experts/weekly_expert_returns.parquet",
+   "market/state_hourly.parquet",
+   "panel/weekly_accounts.parquet",
+   "cohorts/top1pct_membership.parquet"
+  ],
+  "pins": 12
+ },
+ "key_contrast": {
+  "annual_diff": 0.510390198378327,
+  "best_sm": "SM13",
+  "best_tid": "TID13",
+  "mean_week_diff": 0.009815196122660136,
+  "n_weeks": 139,
+  "nw_t": 2.3523291844316963,
+  "sharpe_sm": -0.007642337476855056,
+  "sharpe_tid": 0.9970621575353588
+ },
+ "lane": "x_revdyn_v1",
+ "policy_label": {
+  "by_cost": {
+   "1x": {
+    "FS_M": {
+     "after_tax": -0.19600474078176594,
+     "after_tax_minus_livret_a": -0.21300474078176596,
+     "annual_simple": -0.19600474078176594,
+     "btc_beta": -0.1313765538670745,
+     "mean_policy_weight": 0.06271612034647549,
+     "mean_week": -0.0037693219381108836,
+     "minus_cash_annual": -0.23713674078176603,
+     "minus_stake_annual": -0.25133274078176593,
+     "n_weeks": 52,
+     "sharpe": -0.974222344627001,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.06698320660423515,
+       "mean_week": 0.0012881385885429837,
+       "nw_t": 0.10173170467279045
+      },
+      "CASH": {
+       "annual": -0.23713674078176603,
+       "mean_week": -0.004560321938110885,
+       "nw_t": -1.3975777283940567
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.012485611219265952,
+      "mean_week": 0.00024010790806280676,
+      "nw_t": 1.344871923438532
+     }
+    },
+    "FS_Q": {
+     "after_tax": -0.12658251722024566,
+     "after_tax_minus_livret_a": -0.14358251722024568,
+     "annual_simple": -0.12658251722024566,
+     "btc_beta": -0.17959413179227207,
+     "mean_policy_weight": 0.0528176313254695,
+     "mean_week": -0.0024342791773124166,
+     "minus_cash_annual": -0.1677145172202457,
+     "minus_stake_annual": -0.1819105172202457,
+     "n_weeks": 52,
+     "sharpe": -0.5663193840901165,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.13640543016575538,
+       "mean_week": 0.0026231813493414495,
+       "nw_t": 0.19563842160315842
+      },
+      "CASH": {
+       "annual": -0.1677145172202457,
+       "mean_week": -0.003225279177312417,
+       "nw_t": -0.7906221286095818
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.0011452040960646974,
+      "mean_week": 2.202315569355187e-05,
+      "nw_t": 0.1283011794527821
+     }
+    },
+    "POLICY_alone": {
+     "after_tax": -0.018252184457991514,
+     "after_tax_minus_livret_a": -0.03525218445799151,
+     "annual_simple": -0.018252184457991514,
+     "btc_beta": 0.07926617294029968,
+     "mean_week": -0.0003510035472690676,
+     "minus_cash_annual": -0.059384184457991505,
+     "minus_stake_annual": -0.07358018445799153,
+     "n_weeks": 52,
+     "sharpe": -0.3429846913483197,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.24473576292800955,
+       "mean_week": 0.004706456979384799,
+       "nw_t": 0.4658546019364605
+      },
+      "CASH": {
+       "annual": -0.059384184457991505,
+       "mean_week": -0.0011420035472690675,
+       "nw_t": -1.380186197002367
+      }
+     }
+    },
+    "SM13": {
+     "after_tax": 0.0901190551452768,
+     "after_tax_minus_livret_a": 0.07311905514527679,
+     "annual_simple": 0.1313688850514239,
+     "btc_beta": -0.1796048621548559,
+     "mean_policy_weight": 0.019230769230769232,
+     "mean_week": 0.002526324712527383,
+     "minus_cash_annual": 0.09023688505142388,
+     "minus_stake_annual": 0.07604088505142388,
+     "n_weeks": 52,
+     "sharpe": 0.4155156801101042,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.39435683243742514,
+       "mean_week": 0.007583785239181253,
+       "nw_t": 0.553348997283191
+      },
+      "CASH": {
+       "annual": 0.09023688505142388,
+       "mean_week": 0.0017353247125273823,
+       "nw_t": 0.3520260112087131
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.007816282658198226,
+      "mean_week": 0.00015031312804227357,
+      "nw_t": 0.9156918203493077
+     }
+    },
+    "SM4": {
+     "after_tax": 0.047994047426748274,
+     "after_tax_minus_livret_a": 0.030994047426748272,
+     "annual_simple": 0.069962168260566,
+     "btc_beta": -0.24115365762810526,
+     "mean_policy_weight": 0.02564102564102564,
+     "mean_week": 0.0013454263127031924,
+     "minus_cash_annual": 0.02883016826056594,
+     "minus_stake_annual": 0.014634168260565943,
+     "n_weeks": 52,
+     "sharpe": 0.1925824766262951,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.3329501156465671,
+       "mean_week": 0.00640288683935706,
+       "nw_t": 0.45700423687246416
+      },
+      "CASH": {
+       "annual": 0.02883016826056594,
+       "mean_week": 0.0005544263127031911,
+       "nw_t": 0.0948174392276069
+      }
+     },
+     "vs_without_policy": {
+      "annual": -0.0015914035288205606,
+      "mean_week": -3.060391401578001e-05,
+      "nw_t": -0.20654058782116816
+     }
+    },
+    "TID13": {
+     "after_tax": 0.2451835522950842,
+     "after_tax_minus_livret_a": 0.2281835522950842,
+     "annual_simple": 0.3574104260861286,
+     "btc_beta": -0.27400442203842373,
+     "mean_policy_weight": 6.708722571985949e-17,
+     "mean_week": 0.006873277424733242,
+     "minus_cash_annual": 0.31627842608612866,
+     "minus_stake_annual": 0.3020824260861285,
+     "n_weeks": 52,
+     "sharpe": 0.7196720359743649,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.6203983734721298,
+       "mean_week": 0.011930737951387112,
+       "nw_t": 0.7160840451608659
+      },
+      "CASH": {
+       "annual": 0.31627842608612866,
+       "mean_week": 0.006082277424733244,
+       "nw_t": 0.6827541836256935
+      }
+     },
+     "vs_without_policy": {
+      "annual": 6.085607062646537e-08,
+      "mean_week": 1.1703090505089495e-09,
+      "nw_t": 1.6097162056519352
+     }
+    },
+    "TID26": {
+     "after_tax": 0.034039334694612726,
+     "after_tax_minus_livret_a": 0.017039334694612725,
+     "annual_simple": 0.049620021420718266,
+     "btc_beta": -0.6686815152754396,
+     "mean_policy_weight": 7.370291966041569e-17,
+     "mean_week": 0.0009542311811676589,
+     "minus_cash_annual": 0.008488021420718386,
+     "minus_stake_annual": -0.005707978579281743,
+     "n_weeks": 52,
+     "sharpe": 0.09908792376773733,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.31260796880671937,
+       "mean_week": 0.006011691707821527,
+       "nw_t": 0.31906398356086785
+      },
+      "CASH": {
+       "annual": 0.008488021420718386,
+       "mean_week": 0.00016323118116766126,
+       "nw_t": 0.017716837634449836
+      }
+     },
+     "vs_without_policy": {
+      "annual": 3.461614590078658e-09,
+      "mean_week": 6.65695113476665e-11,
+      "nw_t": 0.39490914237308894
+     }
+    }
+   },
+   "2x": {
+    "FS_M": {
+     "after_tax": -0.3573723438582629,
+     "after_tax_minus_livret_a": -0.3743723438582629,
+     "annual_simple": -0.3573723438582629,
+     "btc_beta": -0.12757916295990332,
+     "mean_policy_weight": 0.06348547831245764,
+     "mean_week": -0.006872545074197363,
+     "minus_cash_annual": -0.3985043438582629,
+     "minus_stake_annual": -0.4127003438582628,
+     "n_weeks": 52,
+     "sharpe": -1.7504099268579998,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": -0.09438439647226166,
+       "mean_week": -0.0018150845475434934,
+       "nw_t": -0.14368949545156615
+      },
+      "CASH": {
+       "annual": -0.3985043438582629,
+       "mean_week": -0.0076635450741973634,
+       "nw_t": -2.3180563946075248
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.019594682238889473,
+      "mean_week": 0.000376820812286336,
+      "nw_t": 2.035866580502126
+     }
+    },
+    "FS_Q": {
+     "after_tax": -0.2374175784505061,
+     "after_tax_minus_livret_a": -0.2544175784505061,
+     "annual_simple": -0.2374175784505061,
+     "btc_beta": -0.17442100462575721,
+     "mean_policy_weight": 0.052994716775634006,
+     "mean_week": -0.004565722662509732,
+     "minus_cash_annual": -0.2785495784505061,
+     "minus_stake_annual": -0.29274557845050614,
+     "n_weeks": 52,
+     "sharpe": -1.044208445006631,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.025570368935495018,
+       "mean_week": 0.000491737864144135,
+       "nw_t": 0.03676087056666053
+      },
+      "CASH": {
+       "annual": -0.2785495784505061,
+       "mean_week": -0.005356722662509732,
+       "nw_t": -1.2929845983606436
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.003516650654881586,
+      "mean_week": 6.762789720926127e-05,
+      "nw_t": 0.38025486357091737
+     }
+    },
+    "POLICY_alone": {
+     "after_tax": -0.0957855929526382,
+     "after_tax_minus_livret_a": -0.1127855929526382,
+     "annual_simple": -0.0957855929526382,
+     "btc_beta": 0.07950603213120631,
+     "mean_week": -0.0018420306337045807,
+     "minus_cash_annual": -0.1369175929526382,
+     "minus_stake_annual": -0.15111359295263818,
+     "n_weeks": 52,
+     "sharpe": -1.8135426935287113,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.16720235443336298,
+       "mean_week": 0.003215429892949288,
+       "nw_t": 0.31862437000843874
+      },
+      "CASH": {
+       "annual": -0.1369175929526382,
+       "mean_week": -0.0026330306337045807,
+       "nw_t": -3.205661013235846
+      }
+     }
+    },
+    "SM13": {
+     "after_tax": 0.09233996201537464,
+     "after_tax_minus_livret_a": 0.07533996201537464,
+     "annual_simple": 0.1346063586229951,
+     "btc_beta": -0.18991423927363887,
+     "mean_policy_weight": 0.00641025641025641,
+     "mean_week": 0.002588583819672983,
+     "minus_cash_annual": 0.09347435862299511,
+     "minus_stake_annual": 0.07927835862299502,
+     "n_weeks": 52,
+     "sharpe": 0.4236174832060014,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.3975943060089961,
+       "mean_week": 0.007646044346326848,
+       "nw_t": 0.556340262300583
+      },
+      "CASH": {
+       "annual": 0.09347435862299511,
+       "mean_week": 0.0017975838196729829,
+       "nw_t": 0.36565918562116123
+      }
+     },
+     "vs_without_policy": {
+      "annual": -0.0038513309559678674,
+      "mean_week": -7.406405684553592e-05,
+      "nw_t": -1.0576030929888403
+     }
+    },
+    "SM4": {
+     "after_tax": 0.03326903390750723,
+     "after_tax_minus_livret_a": 0.01626903390750723,
+     "annual_simple": 0.04849713397595807,
+     "btc_beta": -0.2913266895458119,
+     "mean_policy_weight": 0.02564102564102564,
+     "mean_week": 0.0009326371918453475,
+     "minus_cash_annual": 0.007365133975958053,
+     "minus_stake_annual": -0.00683086602404202,
+     "n_weeks": 52,
+     "sharpe": 0.12475746917666791,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.3114850813619593,
+       "mean_week": 0.005990097718499217,
+       "nw_t": 0.4078719536460484
+      },
+      "CASH": {
+       "annual": 0.007365133975958053,
+       "mean_week": 0.00014163719184534718,
+       "nw_t": 0.022366904450859315
+      }
+     },
+     "vs_without_policy": {
+      "annual": -0.0033247664832516534,
+      "mean_week": -6.393781698560872e-05,
+      "nw_t": -0.6193770196121742
+     }
+    },
+    "TID13": {
+     "after_tax": 0.20589571860558972,
+     "after_tax_minus_livret_a": 0.18889571860558974,
+     "annual_simple": 0.30013953149502876,
+     "btc_beta": -0.27340953829458303,
+     "mean_policy_weight": 6.708722571985949e-17,
+     "mean_week": 0.005771914067212091,
+     "minus_cash_annual": 0.2590075314950289,
+     "minus_stake_annual": 0.2448115314950288,
+     "n_weeks": 52,
+     "sharpe": 0.6026533334767492,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.56312747888103,
+       "mean_week": 0.01082937459386596,
+       "nw_t": 0.6467484292548867
+      },
+      "CASH": {
+       "annual": 0.2590075314950289,
+       "mean_week": 0.004980914067212095,
+       "nw_t": 0.5546550362809868
+      }
+     },
+     "vs_without_policy": {
+      "annual": 8.405973910219572e-08,
+      "mean_week": 1.6165334442729946e-09,
+      "nw_t": 1.4264768756013915
+     }
+    },
+    "TID26": {
+     "after_tax": 0.013277782772427285,
+     "after_tax_minus_livret_a": -0.0037222172275727158,
+     "annual_simple": 0.019355368472926075,
+     "btc_beta": -0.664715505880044,
+     "mean_policy_weight": 7.370291966041569e-17,
+     "mean_week": 0.0003722186244793476,
+     "minus_cash_annual": -0.021776631527073802,
+     "minus_stake_annual": -0.03597263152707385,
+     "n_weeks": 52,
+     "sharpe": 0.038561867080207056,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.28234331585892714,
+       "mean_week": 0.005429679151133214,
+       "nw_t": 0.2878803611469359
+      },
+      "CASH": {
+       "annual": -0.021776631527073802,
+       "mean_week": -0.00041878137552065007,
+       "nw_t": -0.045180912933396135
+      }
+     },
+     "vs_without_policy": {
+      "annual": 5.166984640874502e-09,
+      "mean_week": 9.936508924758659e-11,
+      "nw_t": 0.5316805343794906
+     }
+    }
+   },
+   "3x": {
+    "FS_M": {
+     "after_tax": -0.5145570208525713,
+     "after_tax_minus_livret_a": -0.5315570208525713,
+     "annual_simple": -0.5145570208525713,
+     "btc_beta": -0.12407688851314227,
+     "mean_policy_weight": 0.06337601221580678,
+     "mean_week": -0.009895327324087908,
+     "minus_cash_annual": -0.5556890208525713,
+     "minus_stake_annual": -0.5698850208525713,
+     "n_weeks": 52,
+     "sharpe": -2.5012428861255414,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": -0.25156907346657037,
+       "mean_week": -0.004837866797434046,
+       "nw_t": -0.3836217312014032
+      },
+      "CASH": {
+       "annual": -0.5556890208525713,
+       "mean_week": -0.01068632732408791,
+       "nw_t": -3.1961454402495764
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.026778688996573322,
+      "mean_week": 0.0005149747883956408,
+      "nw_t": 2.7321015503545993
+     }
+    },
+    "FS_Q": {
+     "after_tax": -0.3330221110974477,
+     "after_tax_minus_livret_a": -0.35002211109744774,
+     "annual_simple": -0.3330221110974477,
+     "btc_beta": -0.168489676480824,
+     "mean_policy_weight": 0.052065076839059636,
+     "mean_week": -0.00640427136725861,
+     "minus_cash_annual": -0.37415411109744773,
+     "minus_stake_annual": -0.38835011109744777,
+     "n_weeks": 52,
+     "sharpe": -1.4400241404838532,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": -0.0700341637114466,
+       "mean_week": -0.0013468108406047424,
+       "nw_t": -0.10091382860965968
+      },
+      "CASH": {
+       "annual": -0.37415411109744773,
+       "mean_week": -0.00719527136725861,
+       "nw_t": -1.707112047466878
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.0057491136038820435,
+      "mean_week": 0.00011055987699773161,
+      "nw_t": 0.6214580995109444
+     }
+    },
+    "POLICY_alone": {
+     "after_tax": -0.17331900144728482,
+     "after_tax_minus_livret_a": -0.1903190014472848,
+     "annual_simple": -0.17331900144728482,
+     "btc_beta": 0.07974589132211311,
+     "mean_week": -0.003333057720140093,
+     "minus_cash_annual": -0.2144510014472848,
+     "minus_stake_annual": -0.22864700144728484,
+     "n_weeks": 52,
+     "sharpe": -3.3037076008046546,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.08966894593871638,
+       "mean_week": 0.0017244028065137766,
+       "nw_t": 0.1710635781185107
+      },
+      "CASH": {
+       "annual": -0.2144510014472848,
+       "mean_week": -0.004124057720140092,
+       "nw_t": -5.048172979114581
+      }
+     }
+    },
+    "SM13": {
+     "after_tax": 0.06636659534932583,
+     "after_tax_minus_livret_a": 0.04936659534932583,
+     "annual_simple": 0.09674430808939627,
+     "btc_beta": -0.1895587470149739,
+     "mean_policy_weight": 0.0,
+     "mean_week": 0.0018604674632576206,
+     "minus_cash_annual": 0.05561230808939624,
+     "minus_stake_annual": 0.041416308089396225,
+     "n_weeks": 52,
+     "sharpe": 0.30554358451789065,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.35973225547539756,
+       "mean_week": 0.006917927989911491,
+       "nw_t": 0.5030532142886087
+      },
+      "CASH": {
+       "annual": 0.05561230808939624,
+       "mean_week": 0.00106946746325762,
+       "nw_t": 0.21621555047506752
+      }
+     },
+     "vs_without_policy": {
+      "annual": 0.0,
+      "mean_week": 0.0,
+      "nw_t": 0.0
+     }
+    },
+    "SM4": {
+     "after_tax": -0.16740923145110426,
+     "after_tax_minus_livret_a": -0.18440923145110427,
+     "annual_simple": -0.16740923145110426,
+     "btc_beta": -0.31957993593661776,
+     "mean_policy_weight": 0.03205128205128205,
+     "mean_week": -0.0032194082971366204,
+     "minus_cash_annual": -0.20854123145110415,
+     "minus_stake_annual": -0.22273723145110427,
+     "n_weeks": 52,
+     "sharpe": -0.41706803212124055,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.09557871593489664,
+       "mean_week": 0.001838052229517243,
+       "nw_t": 0.12375100574502694
+      },
+      "CASH": {
+       "annual": -0.20854123145110415,
+       "mean_week": -0.004010408297136618,
+       "nw_t": -0.6425920101254996
+      }
+     },
+     "vs_without_policy": {
+      "annual": -0.009413009820707818,
+      "mean_week": -0.0001810194196289965,
+      "nw_t": -0.4700976434838112
+     }
+    },
+    "TID13": {
+     "after_tax": 0.16660788491609518,
+     "after_tax_minus_livret_a": 0.14960788491609517,
+     "annual_simple": 0.24286863690392885,
+     "btc_beta": -0.27281465455074233,
+     "mean_policy_weight": 6.708722571985949e-17,
+     "mean_week": 0.00467055070969094,
+     "minus_cash_annual": 0.2017366369039289,
+     "minus_stake_annual": 0.18754063690392891,
+     "n_weeks": 52,
+     "sharpe": 0.48587995096682446,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.5058565842899301,
+       "mean_week": 0.00972801123634481,
+       "nw_t": 0.5777769136010779
+      },
+      "CASH": {
+       "annual": 0.2017366369039289,
+       "mean_week": 0.0038795507096909404,
+       "nw_t": 0.4277543859541681
+      }
+     },
+     "vs_without_policy": {
+      "annual": 1.072634075507126e-07,
+      "mean_week": 2.062757837513704e-09,
+      "nw_t": 1.3262047077922428
+     }
+    },
+    "TID26": {
+     "after_tax": -0.010909284474866117,
+     "after_tax_minus_livret_a": -0.027909284474866118,
+     "annual_simple": -0.010909284474866117,
+     "btc_beta": -0.6607494964846486,
+     "mean_policy_weight": 7.370291966041569e-17,
+     "mean_week": -0.00020979393220896378,
+     "minus_cash_annual": -0.05204128447486613,
+     "minus_stake_annual": -0.06623728447486621,
+     "n_weeks": 52,
+     "sharpe": -0.021674023590252268,
+     "vs": {
+      "BEST_STATIC": {
+       "annual": 0.2520786629111348,
+       "mean_week": 0.0048476665944449,
+       "nw_t": 0.25672681851516005
+      },
+      "CASH": {
+       "annual": -0.05204128447486613,
+       "mean_week": -0.0010007939322089641,
+       "nw_t": -0.1072739113287813
+      }
+     },
+     "vs_without_policy": {
+      "annual": 6.872354820527774e-09,
+      "mean_week": 1.3216066962553412e-10,
+      "nw_t": 0.6306992416885366
+     }
+    }
+   }
+  },
+  "model_sha256": "f97affe4c088a81515d2812367a332fcbf58cd1f7dcb13fc2e162243da9e1651",
+  "rule": "13th expert = R932 T4 weekly net at the run's cost (gross 1x for TID), set to 0 before week 113: it enters only in evaluation, the window after its training data"
+ },
+ "pooled": {
+  "1x": {
+   "CASH": {
+    "annual_simple": 0.041174273381294965
+   },
+   "EW": {
+    "annual_simple": -0.3265267474750443,
+    "sharpe": -2.7597681708195103
+   },
+   "FS_M": {
+    "after_tax": -0.2566163084926987,
+    "annual_simple": -0.2566163084926987,
+    "sharpe": -1.1165205626755355
+   },
+   "FS_Q": {
+    "after_tax": -0.17275736487080073,
+    "annual_simple": -0.17275736487080073,
+    "sharpe": -0.625588832707417
+   },
+   "SM13": {
+    "after_tax": -0.004291681899588947,
+    "annual_simple": -0.004291681899588947,
+    "sharpe": -0.011702344628332981
+   },
+   "SM4": {
+    "after_tax": -0.034002197255055495,
+    "annual_simple": -0.034002197255055495,
+    "sharpe": -0.0851665924691482
+   },
+   "TID13": {
+    "after_tax": 0.3965847299961774,
+    "annual_simple": 0.5781118513063811,
+    "sharpe": 1.134688370832434
+   },
+   "TID26": {
+    "after_tax": 0.33940006278574103,
+    "annual_simple": 0.4947522781133252,
+    "sharpe": 0.9483493867746874
+   },
+   "expert:BASIS": {
+    "annual_simple": -2.6342538960234596,
+    "sharpe": -5.934593978146047
+   },
+   "expert:BETA_LONG": {
+    "annual_simple": 0.24536385936624713,
+    "sharpe": 0.42654107279439235
+   },
+   "expert:BETA_SHORT": {
+    "annual_simple": -0.24536385936624713,
+    "sharpe": -0.42654107279439235
+   },
+   "expert:BREAKOUT_20d": {
+    "annual_simple": 0.21119901530390575,
+    "sharpe": 0.4156592826089634
+   },
+   "expert:CARRY": {
+    "annual_simple": 0.03406388127759973,
+    "sharpe": 0.06073007357690815
+   },
+   "expert:CASCADE_FADE": {
+    "annual_simple": -0.23005101283889487,
+    "sharpe": -0.7442520963737608
+   },
+   "expert:CASH": {
+    "annual_simple": 0.041174273381294965,
+    "sharpe": 595.7351543267522
+   },
+   "expert:MR_1d": {
+    "annual_simple": -0.3218962012398999,
+    "sharpe": -0.941253397699167
+   },
+   "expert:MR_1h": {
+    "annual_simple": -0.3660950338892008,
+    "sharpe": -2.3117920713622806
+   },
+   "expert:TSMOM_1d": {
+    "annual_simple": -1.057438875308737,
+    "sharpe": -1.9505841819452572
+   },
+   "expert:TSMOM_30d": {
+    "annual_simple": 0.5178206766110636,
+    "sharpe": 0.9918521429108811
+   },
+   "expert:TSMOM_7d": {
+    "annual_simple": -0.11284379697420277,
+    "sharpe": -0.21606420958409545
+   }
+  },
+  "2x": {
+   "CASH": {
+    "annual_simple": 0.041174273381294965
+   },
+   "EW": {
+    "annual_simple": -0.6854039057484256,
+    "sharpe": -5.696523813301206
+   },
+   "FS_M": {
+    "after_tax": -0.41467706301191365,
+    "annual_simple": -0.41467706301191365,
+    "sharpe": -1.7510113338887696
+   },
+   "FS_Q": {
+    "after_tax": -0.25981765891207403,
+    "annual_simple": -0.25981765891207403,
+    "sharpe": -0.9096063317644829
+   },
+   "SM13": {
+    "after_tax": -0.0027271578129034876,
+    "annual_simple": -0.0027271578129034876,
+    "sharpe": -0.007642337476855056
+   },
+   "SM4": {
+    "after_tax": -0.07096604697390133,
+    "annual_simple": -0.07096604697390133,
+    "sharpe": -0.17349310353162645
+   },
+   "TID13": {
+    "after_tax": 0.3482568458278805,
+    "annual_simple": 0.5076630405654236,
+    "sharpe": 0.9970621575353588
+   },
+   "TID26": {
+    "after_tax": 0.3035929882594735,
+    "annual_simple": 0.44255537647153576,
+    "sharpe": 0.8481254709849545
+   },
+   "expert:BASIS": {
+    "annual_simple": -4.86886972336159,
+    "sharpe": -9.45519825902576
+   },
+   "expert:BETA_LONG": {
+    "annual_simple": 0.24536385936624713,
+    "sharpe": 0.42654107279439235
+   },
+   "expert:BETA_SHORT": {
+    "annual_simple": -0.24536385936624713,
+    "sharpe": -0.42654107279439235
+   },
+   "expert:BREAKOUT_20d": {
+    "annual_simple": 0.20261340379311435,
+    "sharpe": 0.39824579548929673
+   },
+   "expert:CARRY": {
+    "annual_simple": -0.046068492823119714,
+    "sharpe": -0.0825852471163803
+   },
+   "expert:CASCADE_FADE": {
+    "annual_simple": -0.3386337466518445,
+    "sharpe": -1.0989772140052227
+   },
+   "expert:CASH": {
+    "annual_simple": 0.041174273381294965,
+    "sharpe": 595.7351543267522
+   },
+   "expert:MR_1d": {
+    "annual_simple": -0.6490753379305472,
+    "sharpe": -1.9051314536676394
+   },
+   "expert:MR_1h": {
+    "annual_simple": -0.7502590626661791,
+    "sharpe": -4.439104417046568
+   },
+   "expert:TSMOM_1d": {
+    "annual_simple": -1.821053263797946,
+    "sharpe": -3.2868873147752145
+   },
+   "expert:TSMOM_30d": {
+    "annual_simple": 0.38853146797797017,
+    "sharpe": 0.7297930237076524
+   },
+   "expert:TSMOM_7d": {
+    "annual_simple": -0.38320638690226017,
+    "sharpe": -0.7173569726671286
+   }
+  },
+  "3x": {
+   "CASH": {
+    "annual_simple": 0.041174273381294965
+   },
+   "EW": {
+    "annual_simple": -1.044281064021807,
+    "sharpe": -8.419795783459314
+   },
+   "FS_M": {
+    "after_tax": -0.5584517637135592,
+    "annual_simple": -0.5584517637135592,
+    "sharpe": -2.308739577099272
+   },
+   "FS_Q": {
+    "after_tax": -0.33266744652966374,
+    "annual_simple": -0.33266744652966374,
+    "sharpe": -1.1444618743792818
+   },
+   "SM13": {
+    "after_tax": -0.04954517758481417,
+    "annual_simple": -0.04954517758481417,
+    "sharpe": -0.14328765812167982
+   },
+   "SM4": {
+    "after_tax": -0.12907281631996476,
+    "annual_simple": -0.12907281631996476,
+    "sharpe": -0.30989514017173136
+   },
+   "TID13": {
+    "after_tax": 0.2999289616595837,
+    "annual_simple": 0.4372142298244661,
+    "sharpe": 0.8585664560409643
+   },
+   "TID26": {
+    "after_tax": 0.26778591373320587,
+    "annual_simple": 0.39035847482974617,
+    "sharpe": 0.7474887053659945
+   },
+   "expert:BASIS": {
+    "annual_simple": -7.1034855506997205,
+    "sharpe": -11.486797519252159
+   },
+   "expert:BETA_LONG": {
+    "annual_simple": 0.24536385936624713,
+    "sharpe": 0.42654107279439235
+   },
+   "expert:BETA_SHORT": {
+    "annual_simple": -0.24536385936624713,
+    "sharpe": -0.42654107279439235
+   },
+   "expert:BREAKOUT_20d": {
+    "annual_simple": 0.19402779228232303,
+    "sharpe": 0.3808725633486185
+   },
+   "expert:CARRY": {
+    "annual_simple": -0.12620086692383897,
+    "sharpe": -0.2273487119735973
+   },
+   "expert:CASCADE_FADE": {
+    "annual_simple": -0.44721648046479423,
+    "sharpe": -1.453725121855002
+   },
+   "expert:CASH": {
+    "annual_simple": 0.041174273381294965,
+    "sharpe": 595.7351543267522
+   },
+   "expert:MR_1d": {
+    "annual_simple": -0.9762544746211949,
+    "sharpe": -2.8690699078398127
+   },
+   "expert:MR_1h": {
+    "annual_simple": -1.1344230914431574,
+    "sharpe": -6.111514624732267
+   },
+   "expert:TSMOM_1d": {
+    "annual_simple": -2.5846676522871546,
+    "sharpe": -4.5577163923403115
+   },
+   "expert:TSMOM_30d": {
+    "annual_simple": 0.25924225934487677,
+    "sharpe": 0.47677153160811114
+   },
+   "expert:TSMOM_7d": {
+    "annual_simple": -0.6535689768303179,
+    "sharpe": -1.1938968691217628
+   }
+  },
+  "gmx6": {
+   "CASH": {
+    "annual_simple": 0.041174273381294965
+   },
+   "EW": {
+    "annual_simple": -0.4461524668995046,
+    "sharpe": -3.755865641333025
+   },
+   "FS_M": {
+    "after_tax": -0.31191924632587803,
+    "annual_simple": -0.31191924632587803,
+    "sharpe": -1.3416848385033755
+   },
+   "FS_Q": {
+    "after_tax": -0.203977540386789,
+    "annual_simple": -0.203977540386789,
+    "sharpe": -0.7283729828334284
+   },
+   "SM13": {
+    "after_tax": 0.009544765613509767,
+    "annual_simple": 0.013913652497827651,
+    "sharpe": 0.038851684361195224
+   },
+   "SM4": {
+    "after_tax": -0.05940462204261318,
+    "annual_simple": -0.05940462204261318,
+    "sharpe": -0.14547224897974112
+   },
+   "TID13": {
+    "after_tax": 0.3804754352734118,
+    "annual_simple": 0.5546289143927287,
+    "sharpe": 1.0889299764523241
+   },
+   "TID26": {
+    "after_tax": 0.32746437127698513,
+    "annual_simple": 0.4773533108993953,
+    "sharpe": 0.9149986397981562
+   },
+   "expert:BASIS": {
+    "annual_simple": -3.3791258384695024,
+    "sharpe": -7.2997876407940865
+   },
+   "expert:BETA_LONG": {
+    "annual_simple": 0.24536385936624713,
+    "sharpe": 0.42654107279439235
+   },
+   "expert:BETA_SHORT": {
+    "annual_simple": -0.24536385936624713,
+    "sharpe": -0.42654107279439235
+   },
+   "expert:BREAKOUT_20d": {
+    "annual_simple": 0.20833714480030863,
+    "sharpe": 0.4098503461263187
+   },
+   "expert:CARRY": {
+    "annual_simple": 0.007353089910693313,
+    "sharpe": 0.013134207268309273
+   },
+   "expert:CASCADE_FADE": {
+    "annual_simple": -0.2662452574432114,
+    "sharpe": -0.8623911251101538
+   },
+   "expert:CASH": {
+    "annual_simple": 0.041174273381294965,
+    "sharpe": 595.7351543267522
+   },
+   "expert:MR_1d": {
+    "annual_simple": -0.43095591347011575,
+    "sharpe": -1.262088907632025
+   },
+   "expert:MR_1h": {
+    "annual_simple": -0.4941497101481935,
+    "sharpe": -3.0661697926624223
+   },
+   "expert:TSMOM_1d": {
+    "annual_simple": -1.3119770048051398,
+    "sharpe": -2.403079564430145
+   },
+   "expert:TSMOM_30d": {
+    "annual_simple": 0.47472427373336573,
+    "sharpe": 0.9035634289182259
+   },
+   "expert:TSMOM_7d": {
+    "annual_simple": -0.2029646602835552,
+    "sharpe": -0.3857965224597127
+   }
+  }
+ },
+ "prereg_sha256": "f0b8d8c87ea4579adb59fca26aadd0a95d4dfa1dba13517a8b35aea66a2568c4",
+ "rid": "R933",
+ "run_utc": "2026-12-24T05:16:22Z",
+ "selected": "TID13",
+ "selected_vs_eval_best_static_2x": {
+  "annual": 0.5631273948212908,
+  "best_static": "BETA_LONG",
+  "mean_week": 0.010829372977332516,
+  "nw_t": 0.6467483183838534
+ },
+ "selection_scores_sharpe_2x_pooled": {
+  "FS_M": -1.7510113338887696,
+  "FS_Q": -0.9096063317644829,
+  "SM13": -0.007642337476855056,
+  "SM4": -0.17349310353162645,
+  "TID13": 0.9970621575353588,
+  "TID26": 0.8481254709849545
+ },
+ "trials": {
+  "gate0_variants_windows_costs": 54,
+  "gmx6_label": 18,
+  "note": "the GMX-fee label (6 variants x 3 windows) was listed in the PREREG but not counted in its 90 planned trials; it is counted here",
+  "policy_label": 18
+ },
+ "windows": {
+  "1x": {
+   "evaluation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.26298794738600106,
+      "after_tax_minus_livret_a": -0.2799879473860011,
+      "annual_simple": -0.26298794738600106,
+      "btc_beta": 1.1293840885912931,
+      "mean_week": -0.005057460526653867,
+      "minus_cash_annual": -0.3041199473860012,
+      "minus_stake_annual": -0.31831594738600105,
+      "n_weeks": 52,
+      "sharpe": -0.48683678542494513,
+      "vs": {
+       "CASH": {
+        "annual": -0.3041199473860012,
+        "mean_week": -0.005848460526653869,
+        "nw_t": -0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.07642823334757595,
+        "mean_week": 0.0014697737182226144,
+        "nw_t": 0.11994853831024106
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 52,
+      "sharpe": 0.0,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3041199473860012,
+        "mean_week": 0.005848460526653869,
+        "nw_t": 0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.38054818073357716,
+        "mean_week": 0.0073182342448764835,
+        "nw_t": 2.8156665152239446
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.3394161807335772,
+      "after_tax_minus_livret_a": -0.3564161807335772,
+      "annual_simple": -0.3394161807335772,
+      "btc_beta": -0.09276750554210714,
+      "mean_week": -0.006527234244876485,
+      "minus_cash_annual": -0.38054818073357716,
+      "minus_stake_annual": -0.39474418073357725,
+      "n_weeks": 52,
+      "sharpe": -2.4299804664366866,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.07642823334757595,
+        "mean_week": -0.0014697737182226144,
+        "nw_t": -0.11994853831024106
+       },
+       "CASH": {
+        "annual": -0.38054818073357716,
+        "mean_week": -0.0073182342448764835,
+        "nw_t": -2.8156665152239446
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.2084903520010319,
+      "after_tax_minus_livret_a": -0.2254903520010319,
+      "annual_simple": -0.2084903520010319,
+      "btc_beta": -0.13899555524754517,
+      "mean_week": -0.00400942984617369,
+      "minus_cash_annual": -0.24962235200103194,
+      "minus_stake_annual": -0.2638183520010319,
+      "n_weeks": 52,
+      "sharpe": -0.999056278841882,
+      "switching_cost_annual": 0.008267196252394714,
+      "switching_turnover_per_year": 18.371547227543807,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.05449759538496918,
+        "mean_week": 0.0010480306804801765,
+        "nw_t": 0.08196904956611298
+       },
+       "CASH": {
+        "annual": -0.24962235200103194,
+        "mean_week": -0.004800429846173691,
+        "nw_t": -1.4003746633733556
+       },
+       "EW": {
+        "annual": 0.1309258287325452,
+        "mean_week": 0.0025178043987027924,
+        "nw_t": 1.9848615052085086
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.12772772131631036,
+      "after_tax_minus_livret_a": -0.14472772131631034,
+      "annual_simple": -0.12772772131631036,
+      "btc_beta": -0.18708559031088348,
+      "mean_week": -0.0024563023330059683,
+      "minus_cash_annual": -0.16885972131631038,
+      "minus_stake_annual": -0.1830557213163104,
+      "n_weeks": 52,
+      "sharpe": -0.5527822281983492,
+      "switching_cost_annual": 0.006425399515135828,
+      "switching_turnover_per_year": 14.278665589190727,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.13526022606969063,
+        "mean_week": 0.0026011581936478964,
+        "nw_t": 0.19215133233563186
+       },
+       "CASH": {
+        "annual": -0.16885972131631038,
+        "mean_week": -0.003247302333005969,
+        "nw_t": -0.7663389069785005
+       },
+       "EW": {
+        "annual": 0.21168845941726677,
+        "mean_week": 0.004070931911870515,
+        "nw_t": 2.0172326602663095
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": 0.08475708524175285,
+      "after_tax_minus_livret_a": 0.06775708524175285,
+      "annual_simple": 0.12355260239322574,
+      "btc_beta": -0.1832534678986994,
+      "mean_week": 0.0023760115844851104,
+      "minus_cash_annual": 0.08242060239322566,
+      "minus_stake_annual": 0.06822460239322568,
+      "n_weeks": 52,
+      "sharpe": 0.3900481767782131,
+      "switching_cost_annual": 0.007200000000000001,
+      "switching_turnover_per_year": 16.0,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3865405497792268,
+        "mean_week": 0.007433472111138977,
+        "nw_t": 0.5432598477974624
+       },
+       "CASH": {
+        "annual": 0.08242060239322566,
+        "mean_week": 0.0015850115844851089,
+        "nw_t": 0.32005488993318154
+       },
+       "EW": {
+        "annual": 0.4629687831268029,
+        "mean_week": 0.008903245829361594,
+        "nw_t": 2.59565494269385
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": 0.04908575024751912,
+      "after_tax_minus_livret_a": 0.03208575024751912,
+      "annual_simple": 0.07155357178938648,
+      "btc_beta": -0.24111403363478823,
+      "mean_week": 0.0013760302267189707,
+      "minus_cash_annual": 0.030421571789386554,
+      "minus_stake_annual": 0.016225571789386533,
+      "n_weeks": 52,
+      "sharpe": 0.19708947497403906,
+      "switching_cost_annual": 0.015750000000000004,
+      "switching_turnover_per_year": 35.00000000000001,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3345415191753875,
+        "mean_week": 0.006433490753372836,
+        "nw_t": 0.4605989803458792
+       },
+       "CASH": {
+        "annual": 0.030421571789386554,
+        "mean_week": 0.0005850302267189722,
+        "nw_t": 0.10090096700077733
+       },
+       "EW": {
+        "annual": 0.4109697525229637,
+        "mean_week": 0.007903264471595456,
+        "nw_t": 1.4214185006142837
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.24518351054781978,
+      "after_tax_minus_livret_a": 0.22818351054781977,
+      "annual_simple": 0.35741036523005804,
+      "btc_beta": -0.2740044453465183,
+      "mean_week": 0.006873276254424193,
+      "minus_cash_annual": 0.31627836523005814,
+      "minus_stake_annual": 0.302082365230058,
+      "n_weeks": 52,
+      "sharpe": 0.7196719201851065,
+      "switching_cost_annual": 0.0104214557514734,
+      "switching_turnover_per_year": 23.15879055882977,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.6203983126160593,
+        "mean_week": 0.011930736781078062,
+        "nw_t": 0.7160839643975128
+       },
+       "CASH": {
+        "annual": 0.31627836523005814,
+        "mean_week": 0.006082276254424195,
+        "nw_t": 0.6827540449285981
+       },
+       "EW": {
+        "annual": 0.6968265459636351,
+        "mean_week": 0.013400510499300676,
+        "nw_t": 1.6121261860155
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.034039332319945215,
+      "after_tax_minus_livret_a": 0.017039332319945213,
+      "annual_simple": 0.04962001795910381,
+      "btc_beta": -0.6686815217811312,
+      "mean_week": 0.0009542311145981502,
+      "minus_cash_annual": 0.008488017959103658,
+      "minus_stake_annual": -0.00570798204089629,
+      "n_weeks": 52,
+      "sharpe": 0.09908791652722315,
+      "switching_cost_annual": 0.007928073419528147,
+      "switching_turnover_per_year": 17.61794093228477,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.312607965345105,
+        "mean_week": 0.006011691641252019,
+        "nw_t": 0.31906397933616054
+       },
+       "CASH": {
+        "annual": 0.008488017959103658,
+        "mean_week": 0.00016323111459814728,
+        "nw_t": 0.017716830342492208
+       },
+       "EW": {
+        "annual": 0.38903619869268086,
+        "mean_week": 0.007481465359474632,
+        "nw_t": 0.8529445554491921
+       }
+      }
+     }
+    },
+    "weeks": [
+     113,
+     164
+    ]
+   },
+   "formation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.47101128580324114,
+      "after_tax_minus_livret_a": -0.48801128580324116,
+      "annual_simple": -0.47101128580324114,
+      "btc_beta": 0.21101730216410153,
+      "mean_week": -0.009057909342370022,
+      "minus_cash_annual": -0.5122562858032411,
+      "minus_stake_annual": -0.5264912858032412,
+      "n_weeks": 52,
+      "sharpe": -1.0051312464661182,
+      "vs": {
+       "CASH": {
+        "annual": -0.5122562858032411,
+        "mean_week": -0.009851082419293099,
+        "nw_t": -1.2653903136364533
+       },
+       "EW": {
+        "annual": -0.1233312858199734,
+        "mean_week": -0.0023717554965379498,
+        "nw_t": -0.36141850757568095
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028294069999999994,
+      "after_tax_minus_livret_a": 0.011294069999999993,
+      "annual_simple": 0.041245,
+      "btc_beta": -5.138459282102013e-07,
+      "mean_week": 0.0007931730769230768,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.01423500000000001,
+      "n_weeks": 52,
+      "sharpe": 364.99999999999983,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.5122562858032411,
+        "mean_week": 0.009851082419293099,
+        "nw_t": 1.2653903136364533
+       },
+       "EW": {
+        "annual": 0.3889249999832678,
+        "mean_week": 0.00747932692275515,
+        "nw_t": 3.7968058322014437
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.3476799999832678,
+      "after_tax_minus_livret_a": -0.36467999998326783,
+      "annual_simple": -0.3476799999832678,
+      "btc_beta": -0.046343499732648424,
+      "mean_week": -0.006686153845832073,
+      "minus_cash_annual": -0.3889249999832678,
+      "minus_stake_annual": -0.4031599999832677,
+      "n_weeks": 52,
+      "sharpe": -3.2040901752139814,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.1233312858199734,
+        "mean_week": 0.0023717554965379498,
+        "nw_t": 0.36141850757568095
+       },
+       "CASH": {
+        "annual": -0.3889249999832678,
+        "mean_week": -0.00747932692275515,
+        "nw_t": -3.7968058322014437
+       }
+      }
+     }
+    },
+    "best_static": "TSMOM_7d",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.2652849525493675,
+      "after_tax_minus_livret_a": -0.28228495254936753,
+      "annual_simple": -0.2652849525493675,
+      "btc_beta": -0.07264343790294436,
+      "mean_week": -0.0051016337028724525,
+      "minus_cash_annual": -0.30652995254936743,
+      "minus_stake_annual": -0.32076495254936754,
+      "n_weeks": 52,
+      "sharpe": -1.1872083026747253,
+      "switching_cost_annual": 0.00822157860942249,
+      "switching_turnover_per_year": 18.270174687605532,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.20572633325387363,
+        "mean_week": 0.00395627563949757,
+        "nw_t": 0.7160311549241627
+       },
+       "CASH": {
+        "annual": -0.30652995254936743,
+        "mean_week": -0.0058948067797955275,
+        "nw_t": -1.2860684317442508
+       },
+       "EW": {
+        "annual": 0.08239504743390023,
+        "mean_week": 0.00158452014295962,
+        "nw_t": 0.5065785223623864
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.24263268018599266,
+      "after_tax_minus_livret_a": -0.25963268018599267,
+      "annual_simple": -0.24263268018599266,
+      "btc_beta": -0.1626442858978005,
+      "mean_week": -0.004666013080499859,
+      "minus_cash_annual": -0.28387768018599263,
+      "minus_stake_annual": -0.29811268018599263,
+      "n_weeks": 52,
+      "sharpe": -0.878705270790241,
+      "switching_cost_annual": 0.006370183604084518,
+      "switching_turnover_per_year": 14.155963564632259,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.22837860561724857,
+        "mean_week": 0.004391896261870165,
+        "nw_t": 0.7101083740550935
+       },
+       "CASH": {
+        "annual": -0.28387768018599263,
+        "mean_week": -0.005459186157422935,
+        "nw_t": -0.9897739613654952
+       },
+       "EW": {
+        "annual": 0.10504731979727511,
+        "mean_week": 0.0020201407653322135,
+        "nw_t": 0.4741474554975596
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.11616548730578295,
+      "after_tax_minus_livret_a": -0.13316548730578295,
+      "annual_simple": -0.11616548730578295,
+      "btc_beta": -0.0951664569121212,
+      "mean_week": -0.0022339516789573644,
+      "minus_cash_annual": -0.15741048730578294,
+      "minus_stake_annual": -0.17164548730578288,
+      "n_weeks": 52,
+      "sharpe": -0.3270808191125199,
+      "switching_cost_annual": 0.006899999999999999,
+      "switching_turnover_per_year": 15.333333333333332,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3548457984974583,
+        "mean_week": 0.006823957663412659,
+        "nw_t": 1.1030646793841719
+       },
+       "CASH": {
+        "annual": -0.15741048730578294,
+        "mean_week": -0.003027124755880441,
+        "nw_t": -0.41954778146270894
+       },
+       "EW": {
+        "annual": 0.23151451267748482,
+        "mean_week": 0.004452202166874708,
+        "nw_t": 0.7846819632398839
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.0006209954962267533,
+      "after_tax_minus_livret_a": -0.017620995496226755,
+      "annual_simple": -0.0006209954962267533,
+      "btc_beta": 0.2799840470921293,
+      "mean_week": -1.1942221081283717e-05,
+      "minus_cash_annual": -0.04186599549622671,
+      "minus_stake_annual": -0.05610099549622678,
+      "n_weeks": 52,
+      "sharpe": -0.001409442642322765,
+      "switching_cost_annual": 0.016950000000000003,
+      "switching_turnover_per_year": 37.66666666666667,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.4703902903070144,
+        "mean_week": 0.009045967121288738,
+        "nw_t": 1.0281702895039222
+       },
+       "CASH": {
+        "annual": -0.04186599549622671,
+        "mean_week": -0.0008051152980043598,
+        "nw_t": -0.09972081810521091
+       },
+       "EW": {
+        "annual": 0.347059004487041,
+        "mean_week": 0.006674211624750789,
+        "nw_t": 0.9395133349118461
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.4427651593599311,
+      "after_tax_minus_livret_a": 0.4257651593599311,
+      "annual_simple": 0.6454302614576256,
+      "btc_beta": 0.3734379383552635,
+      "mean_week": 0.012412120412646646,
+      "minus_cash_annual": 0.6041852614576256,
+      "minus_stake_annual": 0.5899502614576257,
+      "n_weeks": 52,
+      "sharpe": 1.3018120555327053,
+      "switching_cost_annual": 0.007999734618863745,
+      "switching_turnover_per_year": 17.77718804191943,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 1.1164415472608669,
+        "mean_week": 0.02147002975501667,
+        "nw_t": 2.4141111479313015
+       },
+       "CASH": {
+        "annual": 0.6041852614576256,
+        "mean_week": 0.01161894733572357,
+        "nw_t": 1.2516638047686015
+       },
+       "EW": {
+        "annual": 0.9931102614408932,
+        "mean_week": 0.019098274258478716,
+        "nw_t": 2.256535987716005
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.4302018074242842,
+      "after_tax_minus_livret_a": 0.4132018074242842,
+      "annual_simple": 0.6271163373531841,
+      "btc_beta": 0.39672523043337654,
+      "mean_week": 0.012059929564484309,
+      "minus_cash_annual": 0.5858713373531841,
+      "minus_stake_annual": 0.5716363373531842,
+      "n_weeks": 52,
+      "sharpe": 1.2412593817352078,
+      "switching_cost_annual": 0.0057752632844387825,
+      "switching_turnover_per_year": 12.83391840986396,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 1.098127623156425,
+        "mean_week": 0.021117838906854328,
+        "nw_t": 2.230689432791428
+       },
+       "CASH": {
+        "annual": 0.5858713373531841,
+        "mean_week": 0.011266756487561232,
+        "nw_t": 1.1469870980563768
+       },
+       "EW": {
+        "annual": 0.9747963373364517,
+        "mean_week": 0.01874608341031638,
+        "nw_t": 2.066447794119067
+       }
+      }
+     }
+    },
+    "weeks": [
+     61,
+     112
+    ]
+   },
+   "pre": {
+    "benchmarks": {
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 35,
+      "sharpe": 0.0,
+      "vs": {
+       "EW": {
+        "annual": 0.3170810429072921,
+        "mean_week": 0.006097712363601771,
+        "nw_t": 2.9757843327011093
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.2759490429072921,
+      "after_tax_minus_livret_a": -0.2929490429072921,
+      "annual_simple": -0.2759490429072921,
+      "btc_beta": -0.05078980841107672,
+      "mean_week": -0.005306712363601771,
+      "minus_cash_annual": -0.3170810429072921,
+      "minus_stake_annual": -0.33127704290729215,
+      "n_weeks": 35,
+      "sharpe": -2.784246271920951,
+      "vs": {
+       "CASH": {
+        "annual": -0.3170810429072921,
+        "mean_week": -0.006097712363601771,
+        "nw_t": -2.9757843327011093
+       }
+      }
+     }
+    },
+    "best_static": null,
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.3152386012532671,
+      "after_tax_minus_livret_a": -0.3322386012532671,
+      "annual_simple": -0.3152386012532671,
+      "btc_beta": -0.0029812621473469594,
+      "mean_week": -0.0060622807933320595,
+      "minus_cash_annual": -0.356370601253267,
+      "minus_stake_annual": -0.37056660125326696,
+      "n_weeks": 35,
+      "sharpe": -1.1584917145431464,
+      "switching_cost_annual": 0.00927253362626165,
+      "switching_turnover_per_year": 20.605630280581444,
+      "vs": {
+       "CASH": {
+        "annual": -0.356370601253267,
+        "mean_week": -0.006853280793332059,
+        "nw_t": -1.0482609927343562
+       },
+       "EW": {
+        "annual": -0.03928955834597492,
+        "mean_week": -0.0007555684297302868,
+        "nw_t": -0.15171663596978804
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.1358437953977586,
+      "after_tax_minus_livret_a": -0.1528437953977586,
+      "annual_simple": -0.1358437953977586,
+      "btc_beta": 0.0507345178119048,
+      "mean_week": -0.0026123806807261266,
+      "minus_cash_annual": -0.17697579539775854,
+      "minus_stake_annual": -0.19117179539775864,
+      "n_weeks": 35,
+      "sharpe": -0.4008580404718602,
+      "switching_cost_annual": 0.007169888329627901,
+      "switching_turnover_per_year": 15.933085176950888,
+      "vs": {
+       "CASH": {
+        "annual": -0.17697579539775854,
+        "mean_week": -0.0034033806807261258,
+        "nw_t": -0.4200607729393328
+       },
+       "EW": {
+        "annual": 0.14010524750953346,
+        "mean_week": 0.0026943316828756435,
+        "nw_t": 0.3965350681446379
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.028019250531139732,
+      "after_tax_minus_livret_a": -0.04501925053113973,
+      "annual_simple": -0.028019250531139732,
+      "btc_beta": 0.23862155526442733,
+      "mean_week": -0.0005388317409834564,
+      "minus_cash_annual": -0.06915125053113957,
+      "minus_stake_annual": -0.08334725053113964,
+      "n_weeks": 35,
+      "sharpe": -0.06183568431470729,
+      "switching_cost_annual": 0.006685714285714286,
+      "switching_turnover_per_year": 14.857142857142858,
+      "vs": {
+       "CASH": {
+        "annual": -0.06915125053113957,
+        "mean_week": -0.0013298317409834535,
+        "nw_t": -0.11932486905593259
+       },
+       "EW": {
+        "annual": 0.24792979237615242,
+        "mean_week": 0.004767880622618316,
+        "nw_t": 0.4883243580631955
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.24042283959134364,
+      "after_tax_minus_livret_a": -0.25742283959134366,
+      "annual_simple": -0.24042283959134364,
+      "btc_beta": -0.04981536093951466,
+      "mean_week": -0.004623516145987378,
+      "minus_cash_annual": -0.2815548395913437,
+      "minus_stake_annual": -0.2957508395913438,
+      "n_weeks": 35,
+      "sharpe": -0.6070508024678345,
+      "switching_cost_annual": 0.01649142857142857,
+      "switching_turnover_per_year": 36.647619047619045,
+      "vs": {
+       "CASH": {
+        "annual": -0.2815548395913437,
+        "mean_week": -0.005414516145987379,
+        "nw_t": -0.6760615281432986
+       },
+       "EW": {
+        "annual": 0.03552620331594838,
+        "mean_week": 0.0006831962176143918,
+        "nw_t": 0.10226756407553833
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.5529127609790174,
+      "after_tax_minus_livret_a": 0.5359127609790174,
+      "annual_simple": 0.8059952783950692,
+      "btc_beta": 0.006085491761020727,
+      "mean_week": 0.015499909199905178,
+      "minus_cash_annual": 0.7648632783950695,
+      "minus_stake_annual": 0.7506672783950695,
+      "n_weeks": 35,
+      "sharpe": 1.4422346227006828,
+      "switching_cost_annual": 0.012913189744216676,
+      "switching_turnover_per_year": 28.695977209370387,
+      "vs": {
+       "CASH": {
+        "annual": 0.7648632783950695,
+        "mean_week": 0.014708909199905184,
+        "nw_t": 1.1332379331545406
+       },
+       "EW": {
+        "annual": 1.0819443213023616,
+        "mean_week": 0.020806621563506954,
+        "nw_t": 1.7351061843726374
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.6581734131576592,
+      "after_tax_minus_livret_a": 0.6411734131576592,
+      "annual_simple": 0.9594364623289493,
+      "btc_beta": -0.009506858626813908,
+      "mean_week": 0.01845070119863364,
+      "minus_cash_annual": 0.9183044623289495,
+      "minus_stake_annual": 0.9041084623289494,
+      "n_weeks": 35,
+      "sharpe": 1.65756279505104,
+      "switching_cost_annual": 0.011799582069276508,
+      "switching_turnover_per_year": 26.221293487281127,
+      "vs": {
+       "CASH": {
+        "annual": 0.9183044623289495,
+        "mean_week": 0.017659701198633644,
+        "nw_t": 1.3581597911921863
+       },
+       "EW": {
+        "annual": 1.2353855052362412,
+        "mean_week": 0.02375741356223541,
+        "nw_t": 1.953141804903694
+       }
+      }
+     }
+    },
+    "weeks": [
+     26,
+     60
+    ]
+   }
+  },
+  "2x": {
+   "evaluation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.26298794738600106,
+      "after_tax_minus_livret_a": -0.2799879473860011,
+      "annual_simple": -0.26298794738600106,
+      "btc_beta": 1.1293840885912931,
+      "mean_week": -0.005057460526653867,
+      "minus_cash_annual": -0.3041199473860012,
+      "minus_stake_annual": -0.31831594738600105,
+      "n_weeks": 52,
+      "sharpe": -0.48683678542494513,
+      "vs": {
+       "CASH": {
+        "annual": -0.3041199473860012,
+        "mean_week": -0.005848460526653869,
+        "nw_t": -0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.49937198334757604,
+        "mean_week": 0.00960330737206877,
+        "nw_t": 0.7872854934759297
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 52,
+      "sharpe": 0.0,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3041199473860012,
+        "mean_week": 0.005848460526653869,
+        "nw_t": 0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.8034919307335772,
+        "mean_week": 0.015451767898722638,
+        "nw_t": 5.961410135772894
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.7623599307335772,
+      "after_tax_minus_livret_a": -0.7793599307335772,
+      "annual_simple": -0.7623599307335772,
+      "btc_beta": -0.08831877142449363,
+      "mean_week": -0.01466076789872264,
+      "minus_cash_annual": -0.8034919307335772,
+      "minus_stake_annual": -0.8176879307335772,
+      "n_weeks": 52,
+      "sharpe": -5.460523343838488,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.49937198334757604,
+        "mean_week": -0.00960330737206877,
+        "nw_t": -0.7872854934759297
+       },
+       "CASH": {
+        "annual": -0.8034919307335772,
+        "mean_week": -0.015451767898722638,
+        "nw_t": -5.961410135772894
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.3769670260971524,
+      "after_tax_minus_livret_a": -0.3939670260971524,
+      "annual_simple": -0.3769670260971524,
+      "btc_beta": -0.1348565514168816,
+      "mean_week": -0.0072493658864837,
+      "minus_cash_annual": -0.41809902609715227,
+      "minus_stake_annual": -0.4322950260971524,
+      "n_weeks": 52,
+      "sharpe": -1.7781917251647568,
+      "switching_cost_annual": 0.016356834240043416,
+      "switching_turnover_per_year": 18.174260266714906,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.1139790787111512,
+        "mean_week": -0.002191905359829831,
+        "nw_t": -0.17185198429188758
+       },
+       "CASH": {
+        "annual": -0.41809902609715227,
+        "mean_week": -0.008040365886483698,
+        "nw_t": -2.3127063337145186
+       },
+       "EW": {
+        "annual": 0.3853929046364249,
+        "mean_week": 0.00741140201223894,
+        "nw_t": 5.668952295003926
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.24093422910538778,
+      "after_tax_minus_livret_a": -0.25793422910538777,
+      "annual_simple": -0.24093422910538778,
+      "btc_beta": -0.18166334522275437,
+      "mean_week": -0.004633350559718996,
+      "minus_cash_annual": -0.2820662291053878,
+      "minus_stake_annual": -0.29626222910538785,
+      "n_weeks": 52,
+      "sharpe": -1.024450084201652,
+      "switching_cost_annual": 0.012760229426680432,
+      "switching_turnover_per_year": 14.17803269631159,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.022053718280613276,
+        "mean_week": 0.0004241099669348707,
+        "nw_t": 0.03139988487197147
+       },
+       "CASH": {
+        "annual": -0.2820662291053878,
+        "mean_week": -0.0054243505597189965,
+        "nw_t": -1.2584750723292086
+       },
+       "EW": {
+        "annual": 0.5214257016281896,
+        "mean_week": 0.010027417339003645,
+        "nw_t": 4.686664529838797
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": 0.09498197505116858,
+      "after_tax_minus_livret_a": 0.07798197505116858,
+      "annual_simple": 0.13845768957896296,
+      "btc_beta": -0.19048075464867048,
+      "mean_week": 0.0026626478765185185,
+      "minus_cash_annual": 0.09732568957896298,
+      "minus_stake_annual": 0.08312968957896293,
+      "n_weeks": 52,
+      "sharpe": 0.43583641088869485,
+      "switching_cost_annual": 0.012,
+      "switching_turnover_per_year": 13.333333333333332,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.401445636964964,
+        "mean_week": 0.007720108403172384,
+        "nw_t": 0.561505803556539
+       },
+       "CASH": {
+        "annual": 0.09732568957896298,
+        "mean_week": 0.001871647876518519,
+        "nw_t": 0.3819650651834967
+       },
+       "EW": {
+        "annual": 0.90081762031254,
+        "mean_week": 0.017323415775241154,
+        "nw_t": 5.137536589244574
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": 0.035549823715017845,
+      "after_tax_minus_livret_a": 0.018549823715017844,
+      "annual_simple": 0.05182190045920969,
+      "btc_beta": -0.29165748659282476,
+      "mean_week": 0.0009965750088309555,
+      "minus_cash_annual": 0.010689900459209638,
+      "minus_stake_annual": -0.0035060995407903794,
+      "n_weeks": 52,
+      "sharpe": 0.13337526326709245,
+      "switching_cost_annual": 0.0303,
+      "switching_turnover_per_year": 33.66666666666667,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3148098478452108,
+        "mean_week": 0.006054035535484823,
+        "nw_t": 0.413218345098168
+       },
+       "CASH": {
+        "annual": 0.010689900459209638,
+        "mean_week": 0.00020557500883095457,
+        "nw_t": 0.032646249633100366
+       },
+       "EW": {
+        "annual": 0.8141818311927869,
+        "mean_week": 0.015657342907553592,
+        "nw_t": 2.632026321713634
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.20589566094060868,
+      "after_tax_minus_livret_a": 0.18889566094060867,
+      "annual_simple": 0.30013944743528964,
+      "btc_beta": -0.27340956497525754,
+      "mean_week": 0.005771912450678647,
+      "minus_cash_annual": 0.2590074474352898,
+      "minus_stake_annual": 0.24481144743528965,
+      "n_weeks": 52,
+      "sharpe": 0.6026531687559912,
+      "switching_cost_annual": 0.0208429115029468,
+      "switching_turnover_per_year": 23.15879055882977,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.5631273948212908,
+        "mean_week": 0.010829372977332516,
+        "nw_t": 0.6467483183838534
+       },
+       "CASH": {
+        "annual": 0.2590074474352898,
+        "mean_week": 0.00498091245067865,
+        "nw_t": 0.5546548427783734
+       },
+       "EW": {
+        "annual": 1.0624993781688667,
+        "mean_week": 0.020432680349401284,
+        "nw_t": 2.427501048161764
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.013277779227875878,
+      "after_tax_minus_livret_a": -0.0037222207721241234,
+      "annual_simple": 0.019355363305941516,
+      "btc_beta": -0.6647155126763612,
+      "mean_week": 0.0003722185251142599,
+      "minus_cash_annual": -0.021776636694058472,
+      "minus_stake_annual": -0.03597263669405858,
+      "n_weeks": 52,
+      "sharpe": 0.03856185663950761,
+      "switching_cost_annual": 0.015856146839056295,
+      "switching_turnover_per_year": 17.61794093228477,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.28234331069194263,
+        "mean_week": 0.005429679051768128,
+        "nw_t": 0.2878803550997809
+       },
+       "CASH": {
+        "annual": -0.021776636694058472,
+        "mean_week": -0.00041878147488573985,
+        "nw_t": -0.045180923432126784
+       },
+       "EW": {
+        "annual": 0.7817152940395187,
+        "mean_week": 0.015032986423836898,
+        "nw_t": 1.6910308485247307
+       }
+      }
+     }
+    },
+    "weeks": [
+     113,
+     164
+    ]
+   },
+   "formation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": 0.4354142668346122,
+      "after_tax_minus_livret_a": 0.4184142668346122,
+      "annual_simple": 0.6347146746860237,
+      "btc_beta": 1.1079940367816643,
+      "mean_week": 0.012206051436269686,
+      "minus_cash_annual": 0.5934696746860234,
+      "minus_stake_annual": 0.5792346746860237,
+      "n_weeks": 52,
+      "sharpe": 1.1308282400048886,
+      "vs": {
+       "CASH": {
+        "annual": 0.5934696746860234,
+        "mean_week": 0.011412878359346604,
+        "nw_t": 1.0276883639014864
+       },
+       "EW": {
+        "annual": 1.3339196746692914,
+        "mean_week": 0.025652301435947912,
+        "nw_t": 2.219462712232574
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028294069999999994,
+      "after_tax_minus_livret_a": 0.011294069999999993,
+      "annual_simple": 0.041245,
+      "btc_beta": -5.138459282102013e-07,
+      "mean_week": 0.0007931730769230768,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.01423500000000001,
+      "n_weeks": 52,
+      "sharpe": 364.99999999999983,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.5934696746860234,
+        "mean_week": -0.011412878359346604,
+        "nw_t": -1.0276883639014864
+       },
+       "EW": {
+        "annual": 0.7404499999832679,
+        "mean_week": 0.014239423076601306,
+        "nw_t": 7.13504782754191
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.6992049999832678,
+      "after_tax_minus_livret_a": -0.7162049999832678,
+      "annual_simple": -0.6992049999832678,
+      "btc_beta": -0.041678412652855684,
+      "mean_week": -0.013446249999678226,
+      "minus_cash_annual": -0.7404499999832679,
+      "minus_stake_annual": -0.7546849999832678,
+      "n_weeks": 52,
+      "sharpe": -6.388263065153295,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -1.3339196746692914,
+        "mean_week": -0.025652301435947912,
+        "nw_t": -2.219462712232574
+       },
+       "CASH": {
+        "annual": -0.7404499999832679,
+        "mean_week": -0.014239423076601306,
+        "nw_t": -7.13504782754191
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.41470163086291634,
+      "after_tax_minus_livret_a": -0.43170163086291635,
+      "annual_simple": -0.41470163086291634,
+      "btc_beta": -0.07927188260353606,
+      "mean_week": -0.00797503136274839,
+      "minus_cash_annual": -0.4559466308629162,
+      "minus_stake_annual": -0.47018163086291637,
+      "n_weeks": 52,
+      "sharpe": -1.7873920766115252,
+      "switching_cost_annual": 0.016160037261128177,
+      "switching_turnover_per_year": 17.955596956809085,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -1.04941630554894,
+        "mean_week": -0.020181082799018077,
+        "nw_t": -1.5826857388154016
+       },
+       "CASH": {
+        "annual": -0.4559466308629162,
+        "mean_week": -0.008768204439671466,
+        "nw_t": -1.8281954940308245
+       },
+       "EW": {
+        "annual": 0.2845033691203514,
+        "mean_week": 0.005471218636929834,
+        "nw_t": 1.5237514272664023
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.3148521716662655,
+      "after_tax_minus_livret_a": -0.3318521716662655,
+      "annual_simple": -0.3148521716662655,
+      "btc_beta": -0.1691332510584305,
+      "mean_week": -0.00605484945512049,
+      "minus_cash_annual": -0.3560971716662655,
+      "minus_stake_annual": -0.37033217166626536,
+      "n_weeks": 52,
+      "sharpe": -1.0893447948833528,
+      "switching_cost_annual": 0.012225207289744583,
+      "switching_turnover_per_year": 13.583563655271757,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.949566846352289,
+        "mean_week": -0.018260900891390174,
+        "nw_t": -1.2975085497571732
+       },
+       "CASH": {
+        "annual": -0.3560971716662655,
+        "mean_week": -0.006848022532043567,
+        "nw_t": -1.1974210943674402
+       },
+       "EW": {
+        "annual": 0.38435282831700235,
+        "mean_week": 0.007391400544557738,
+        "nw_t": 1.6011852319842175
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": 0.01173334462899557,
+      "after_tax_minus_livret_a": -0.005266655371004431,
+      "annual_simple": 0.017104000916903166,
+      "btc_beta": -0.07646934015777934,
+      "mean_week": 0.00032892309455583013,
+      "minus_cash_annual": -0.024140999083096762,
+      "minus_stake_annual": -0.03837599908309675,
+      "n_weeks": 52,
+      "sharpe": 0.04968530787891217,
+      "switching_cost_annual": 0.0111,
+      "switching_turnover_per_year": 12.333333333333332,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.6176106737691205,
+        "mean_week": -0.011877128341713856,
+        "nw_t": -0.8522317252531337
+       },
+       "CASH": {
+        "annual": -0.024140999083096762,
+        "mean_week": -0.0004642499823672454,
+        "nw_t": -0.06866844363019506
+       },
+       "EW": {
+        "annual": 0.7163090009001708,
+        "mean_week": 0.013775173094234055,
+        "nw_t": 2.60857289932812
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.08207919221848814,
+      "after_tax_minus_livret_a": -0.09907919221848814,
+      "annual_simple": -0.08207919221848814,
+      "btc_beta": 0.14970672246293198,
+      "mean_week": -0.001578446004201695,
+      "minus_cash_annual": -0.123324192218488,
+      "minus_stake_annual": -0.13755919221848806,
+      "n_weeks": 52,
+      "sharpe": -0.19754306707651767,
+      "switching_cost_annual": 0.0303,
+      "switching_turnover_per_year": 33.66666666666667,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.7167938669045117,
+        "mean_week": -0.01378449744047138,
+        "nw_t": -0.9905165910686926
+       },
+       "CASH": {
+        "annual": -0.123324192218488,
+        "mean_week": -0.0023716190811247694,
+        "nw_t": -0.3240249462523236
+       },
+       "EW": {
+        "annual": 0.6171258077647797,
+        "mean_week": 0.011867803995476532,
+        "nw_t": 1.9272602577944566
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.3917295587817306,
+      "after_tax_minus_livret_a": 0.3747295587817306,
+      "annual_simple": 0.5710343422474208,
+      "btc_beta": 0.3712729498231393,
+      "mean_week": 0.010981429658604245,
+      "minus_cash_annual": 0.5297893422474209,
+      "minus_stake_annual": 0.5155543422474209,
+      "n_weeks": 52,
+      "sharpe": 1.154308283024476,
+      "switching_cost_annual": 0.01599946923772749,
+      "switching_turnover_per_year": 17.77718804191943,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.06368033243860279,
+        "mean_week": -0.001224621777665438,
+        "nw_t": -0.08514331513329661
+       },
+       "CASH": {
+        "annual": 0.5297893422474209,
+        "mean_week": 0.010188256581681172,
+        "nw_t": 1.104375561612181
+       },
+       "EW": {
+        "annual": 1.2702393422306886,
+        "mean_week": 0.02442767965828247,
+        "nw_t": 2.9491713545512277
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.386970207895182,
+      "after_tax_minus_livret_a": 0.369970207895182,
+      "annual_simple": 0.5640965129667377,
+      "btc_beta": 0.3954376835930992,
+      "mean_week": 0.010848009864744955,
+      "minus_cash_annual": 0.5228515129667378,
+      "minus_stake_annual": 0.5086165129667378,
+      "n_weeks": 52,
+      "sharpe": 1.1189638078690802,
+      "switching_cost_annual": 0.011550526568877565,
+      "switching_turnover_per_year": 12.83391840986396,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.07061816171928594,
+        "mean_week": -0.0013580415715247296,
+        "nw_t": -0.09280174943333575
+       },
+       "CASH": {
+        "annual": 0.5228515129667378,
+        "mean_week": 0.010054836787821882,
+        "nw_t": 1.0254497131807354
+       },
+       "EW": {
+        "annual": 1.2633015129500056,
+        "mean_week": 0.024294259864423184,
+        "nw_t": 2.729540243102687
+       }
+      }
+     }
+    },
+    "weeks": [
+     61,
+     112
+    ]
+   },
+   "pre": {
+    "benchmarks": {
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 35,
+      "sharpe": 0.0,
+      "vs": {
+       "EW": {
+        "annual": 0.5916967571930064,
+        "mean_week": 0.0113787837921732,
+        "nw_t": 4.505210623309147
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.5505647571930065,
+      "after_tax_minus_livret_a": -0.5675647571930065,
+      "annual_simple": -0.5505647571930065,
+      "btc_beta": -0.04812959511477408,
+      "mean_week": -0.0105877837921732,
+      "minus_cash_annual": -0.5916967571930064,
+      "minus_stake_annual": -0.6058927571930064,
+      "n_weeks": 35,
+      "sharpe": -5.246558902022334,
+      "vs": {
+       "CASH": {
+        "annual": -0.5916967571930064,
+        "mean_week": -0.0113787837921732,
+        "nw_t": -4.505210623309147
+       }
+      }
+     }
+    },
+    "best_static": null,
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.4706669027637835,
+      "after_tax_minus_livret_a": -0.4876669027637835,
+      "annual_simple": -0.4706669027637835,
+      "btc_beta": -0.006141913029527521,
+      "mean_week": -0.00905128659161122,
+      "minus_cash_annual": -0.5117989027637835,
+      "minus_stake_annual": -0.5259949027637835,
+      "n_weeks": 35,
+      "sharpe": -1.670609224596874,
+      "switching_cost_annual": 0.018244117990993264,
+      "switching_turnover_per_year": 20.271242212214737,
+      "vs": {
+       "CASH": {
+        "annual": -0.5117989027637835,
+        "mean_week": -0.00984228659161122,
+        "nw_t": -1.4346174086068493
+       },
+       "EW": {
+        "annual": 0.07989785442922287,
+        "mean_week": 0.0015364972005619782,
+        "nw_t": 0.2983308154636768
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.20610747853292394,
+      "after_tax_minus_livret_a": -0.22310747853292395,
+      "annual_simple": -0.20610747853292394,
+      "btc_beta": 0.06020868607042578,
+      "mean_week": -0.0039636053564023836,
+      "minus_cash_annual": -0.247239478532924,
+      "minus_stake_annual": -0.261435478532924,
+      "n_weeks": 35,
+      "sharpe": -0.5883410810369135,
+      "switching_cost_annual": 0.014027327685555079,
+      "switching_turnover_per_year": 15.585919650616754,
+      "vs": {
+       "CASH": {
+        "annual": -0.247239478532924,
+        "mean_week": -0.0047546053564023845,
+        "nw_t": -0.55311440657471
+       },
+       "EW": {
+        "annual": 0.34445727866008247,
+        "mean_week": 0.006624178435770817,
+        "nw_t": 0.9110240041507125
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.241950938336532,
+      "after_tax_minus_livret_a": -0.258950938336532,
+      "annual_simple": -0.241950938336532,
+      "btc_beta": 0.22198803755371066,
+      "mean_week": -0.004652902660317923,
+      "minus_cash_annual": -0.28308293833653203,
+      "minus_stake_annual": -0.29727893833653196,
+      "n_weeks": 35,
+      "sharpe": -0.5610379806226066,
+      "switching_cost_annual": 0.01649142857142857,
+      "switching_turnover_per_year": 18.323809523809523,
+      "vs": {
+       "CASH": {
+        "annual": -0.28308293833653203,
+        "mean_week": -0.005443902660317923,
+        "nw_t": -0.5039268166860684
+       },
+       "EW": {
+        "annual": 0.3086138188564743,
+        "mean_week": 0.005934881131855275,
+        "nw_t": 0.641579197530592
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.23688289593970885,
+      "after_tax_minus_livret_a": -0.25388289593970886,
+      "annual_simple": -0.23688289593970885,
+      "btc_beta": -0.12637332973426527,
+      "mean_week": -0.0045554403065328625,
+      "minus_cash_annual": -0.2780148959397087,
+      "minus_stake_annual": -0.2922108959397087,
+      "n_weeks": 35,
+      "sharpe": -0.5396190536631671,
+      "switching_cost_annual": 0.03075428571428572,
+      "switching_turnover_per_year": 34.17142857142857,
+      "vs": {
+       "CASH": {
+        "annual": -0.2780148959397087,
+        "mean_week": -0.005346440306532859,
+        "nw_t": -0.6213586422235656
+       },
+       "EW": {
+        "annual": 0.3136818612532978,
+        "mean_week": 0.006032343485640342,
+        "nw_t": 0.873717150896638
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.4951768612718213,
+      "after_tax_minus_livret_a": 0.4781768612718213,
+      "annual_simple": 0.7218321592883693,
+      "btc_beta": 0.010006329458740618,
+      "mean_week": 0.013881387678622487,
+      "minus_cash_annual": 0.6807001592883696,
+      "minus_stake_annual": 0.6665041592883696,
+      "n_weeks": 35,
+      "sharpe": 1.2948059998900927,
+      "switching_cost_annual": 0.025826379488433353,
+      "switching_turnover_per_year": 28.695977209370387,
+      "vs": {
+       "CASH": {
+        "annual": 0.6807001592883696,
+        "mean_week": 0.013090387678622492,
+        "nw_t": 1.0071228895812485
+       },
+       "EW": {
+        "annual": 1.272396916481376,
+        "mean_week": 0.024469171470795692,
+        "nw_t": 2.031055616408577
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.6110437153619372,
+      "after_tax_minus_livret_a": 0.5940437153619372,
+      "annual_simple": 0.8907342789532614,
+      "btc_beta": -0.011975223081154516,
+      "mean_week": 0.017129505364485795,
+      "minus_cash_annual": 0.8496022789532613,
+      "minus_stake_annual": 0.8354062789532612,
+      "n_weeks": 35,
+      "sharpe": 1.535877322111442,
+      "switching_cost_annual": 0.023599164138553015,
+      "switching_turnover_per_year": 26.221293487281127,
+      "vs": {
+       "CASH": {
+        "annual": 0.8496022789532613,
+        "mean_week": 0.016338505364485795,
+        "nw_t": 1.2595535127428041
+       },
+       "EW": {
+        "annual": 1.4412990361462679,
+        "mean_week": 0.027717289156658997,
+        "nw_t": 2.272417566854805
+       }
+      }
+     }
+    },
+    "weeks": [
+     26,
+     60
+    ]
+   }
+  },
+  "3x": {
+   "evaluation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.26298794738600106,
+      "after_tax_minus_livret_a": -0.2799879473860011,
+      "annual_simple": -0.26298794738600106,
+      "btc_beta": 1.1293840885912931,
+      "mean_week": -0.005057460526653867,
+      "minus_cash_annual": -0.3041199473860012,
+      "minus_stake_annual": -0.31831594738600105,
+      "n_weeks": 52,
+      "sharpe": -0.48683678542494513,
+      "vs": {
+       "CASH": {
+        "annual": -0.3041199473860012,
+        "mean_week": -0.005848460526653869,
+        "nw_t": -0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.9223157333475762,
+        "mean_week": 0.017736841025914926,
+        "nw_t": 1.4606289798386434
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 52,
+      "sharpe": 0.0,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3041199473860012,
+        "mean_week": 0.005848460526653869,
+        "nw_t": 0.5450246295403917
+       },
+       "EW": {
+        "annual": 1.2264356807335772,
+        "mean_week": 0.023585301552568792,
+        "nw_t": 9.109497139966717
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -1.1853036807335773,
+      "after_tax_minus_livret_a": -1.2023036807335772,
+      "annual_simple": -1.1853036807335773,
+      "btc_beta": -0.08387003730687997,
+      "mean_week": -0.022794301552568792,
+      "minus_cash_annual": -1.2264356807335772,
+      "minus_stake_annual": -1.240631680733577,
+      "n_weeks": 52,
+      "sharpe": -8.477834772057829,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.9223157333475762,
+        "mean_week": -0.017736841025914926,
+        "nw_t": -1.4606289798386434
+       },
+       "CASH": {
+        "annual": -1.2264356807335772,
+        "mean_week": -0.023585301552568792,
+        "nw_t": -9.109497139966717
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.5413357098491447,
+      "after_tax_minus_livret_a": -0.5583357098491447,
+      "annual_simple": -0.5413357098491447,
+      "btc_beta": -0.131069513497926,
+      "mean_week": -0.010410302112483552,
+      "minus_cash_annual": -0.5824677098491446,
+      "minus_stake_annual": -0.5966637098491446,
+      "n_weeks": 52,
+      "sharpe": -2.533156775532226,
+      "switching_cost_annual": 0.024345583458765384,
+      "switching_turnover_per_year": 18.033765525011393,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.2783477624631435,
+        "mean_week": -0.005352841585829683,
+        "nw_t": -0.42040286485587675
+       },
+       "CASH": {
+        "annual": -0.5824677098491446,
+        "mean_week": -0.01120130211248355,
+        "nw_t": -3.1847232307527054
+       },
+       "EW": {
+        "annual": 0.6439679708844327,
+        "mean_week": 0.012383999440085244,
+        "nw_t": 9.237956280020878
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.3387712247013298,
+      "after_tax_minus_livret_a": -0.3557712247013298,
+      "annual_simple": -0.3387712247013298,
+      "btc_beta": -0.175160515688273,
+      "mean_week": -0.006514831244256342,
+      "minus_cash_annual": -0.37990322470132987,
+      "minus_stake_annual": -0.39409922470132974,
+      "n_weeks": 52,
+      "sharpe": -1.4169539266551126,
+      "switching_cost_annual": 0.019018686530260717,
+      "switching_turnover_per_year": 14.087915948341273,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.07578327731532883,
+        "mean_week": -0.0014573707176024774,
+        "nw_t": -0.10816882302508782
+       },
+       "CASH": {
+        "annual": -0.37990322470132987,
+        "mean_week": -0.007305831244256344,
+        "nw_t": -1.66640506478295
+       },
+       "EW": {
+        "annual": 0.8465324560322476,
+        "mean_week": 0.016279470308312453,
+        "nw_t": 7.136772494836227
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": 0.06636659534932583,
+      "after_tax_minus_livret_a": 0.04936659534932583,
+      "annual_simple": 0.09674430808939627,
+      "btc_beta": -0.1895587470149739,
+      "mean_week": 0.0018604674632576206,
+      "minus_cash_annual": 0.05561230808939624,
+      "minus_stake_annual": 0.041416308089396225,
+      "n_weeks": 52,
+      "sharpe": 0.30554358451789065,
+      "switching_cost_annual": 0.0198,
+      "switching_turnover_per_year": 14.666666666666668,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.35973225547539756,
+        "mean_week": 0.006917927989911491,
+        "nw_t": 0.5030532142886087
+       },
+       "CASH": {
+        "annual": 0.05561230808939624,
+        "mean_week": 0.00106946746325762,
+        "nw_t": 0.21621555047506752
+       },
+       "EW": {
+        "annual": 1.2820479888229734,
+        "mean_week": 0.024654769015826413,
+        "nw_t": 6.938092046466636
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.1579962216303965,
+      "after_tax_minus_livret_a": -0.17499622163039652,
+      "annual_simple": -0.1579962216303965,
+      "btc_beta": -0.33183531855675774,
+      "mean_week": -0.003038388877507625,
+      "minus_cash_annual": -0.19912822163039634,
+      "minus_stake_annual": -0.2133242216303964,
+      "n_weeks": 52,
+      "sharpe": -0.3925512080716043,
+      "switching_cost_annual": 0.046349999999999995,
+      "switching_turnover_per_year": 34.33333333333333,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.10499172575560457,
+        "mean_week": 0.002019071649146242,
+        "nw_t": 0.13554664520258633
+       },
+       "CASH": {
+        "annual": -0.19912822163039634,
+        "mean_week": -0.003829388877507622,
+        "nw_t": -0.6109455742407054
+       },
+       "EW": {
+        "annual": 1.0273074591031808,
+        "mean_week": 0.019755912675061167,
+        "nw_t": 3.3685877924541643
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.16660781133339767,
+      "after_tax_minus_livret_a": 0.14960781133339768,
+      "annual_simple": 0.24286852964052139,
+      "btc_beta": -0.2728146846039967,
+      "mean_week": 0.0046705486469331035,
+      "minus_cash_annual": 0.2017365296405214,
+      "minus_stake_annual": 0.1875405296405213,
+      "n_weeks": 52,
+      "sharpe": 0.48587973788769523,
+      "switching_cost_annual": 0.0312643672544202,
+      "switching_turnover_per_year": 23.15879055882978,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.5058564770265224,
+        "mean_week": 0.009728009173586969,
+        "nw_t": 0.5777767736282095
+       },
+       "CASH": {
+        "annual": 0.2017365296405214,
+        "mean_week": 0.003879548646933104,
+        "nw_t": 0.4277541413924109
+       },
+       "EW": {
+        "annual": 1.4281722103740984,
+        "mean_week": 0.027464850199501893,
+        "nw_t": 3.2153407416993076
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": -0.010909291347221017,
+      "after_tax_minus_livret_a": -0.02790929134722102,
+      "annual_simple": -0.010909291347221017,
+      "btc_beta": -0.6607495035715915,
+      "mean_week": -0.00020979406436963494,
+      "minus_cash_annual": -0.05204129134722098,
+      "minus_stake_annual": -0.06623729134722099,
+      "n_weeks": 52,
+      "sharpe": -0.021674037151602044,
+      "switching_cost_annual": 0.023784220258584444,
+      "switching_turnover_per_year": 17.61794093228477,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.2520786560387802,
+        "mean_week": 0.004847666462284235,
+        "nw_t": 0.25672681068344605
+       },
+       "CASH": {
+        "annual": -0.05204129134722098,
+        "mean_week": -0.0010007940643696341,
+        "nw_t": -0.10727392484900611
+       },
+       "EW": {
+        "annual": 1.1743943893863562,
+        "mean_week": 0.02258450748819916,
+        "nw_t": 2.5054971136448736
+       }
+      }
+     }
+    },
+    "weeks": [
+     113,
+     164
+    ]
+   },
+   "formation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": 0.4354142668346122,
+      "after_tax_minus_livret_a": 0.4184142668346122,
+      "annual_simple": 0.6347146746860237,
+      "btc_beta": 1.1079940367816643,
+      "mean_week": 0.012206051436269686,
+      "minus_cash_annual": 0.5934696746860234,
+      "minus_stake_annual": 0.5792346746860237,
+      "n_weeks": 52,
+      "sharpe": 1.1308282400048886,
+      "vs": {
+       "CASH": {
+        "annual": 0.5934696746860234,
+        "mean_week": 0.011412878359346604,
+        "nw_t": 1.0276883639014864
+       },
+       "EW": {
+        "annual": 1.6854446746692913,
+        "mean_week": 0.03241239758979406,
+        "nw_t": 2.833804130532322
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028294069999999994,
+      "after_tax_minus_livret_a": 0.011294069999999993,
+      "annual_simple": 0.041245,
+      "btc_beta": -5.138459282102013e-07,
+      "mean_week": 0.0007931730769230768,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.01423500000000001,
+      "n_weeks": 52,
+      "sharpe": 364.99999999999983,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.5934696746860234,
+        "mean_week": -0.011412878359346604,
+        "nw_t": -1.0276883639014864
+       },
+       "EW": {
+        "annual": 1.0919749999832677,
+        "mean_week": 0.020999519230447457,
+        "nw_t": 9.8834198077025
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -1.0507299999832678,
+      "after_tax_minus_livret_a": -1.0677299999832677,
+      "annual_simple": -1.0507299999832678,
+      "btc_beta": -0.037013325573062944,
+      "mean_week": -0.02020634615352438,
+      "minus_cash_annual": -1.0919749999832677,
+      "minus_stake_annual": -1.1062099999832675,
+      "n_weeks": 52,
+      "sharpe": -9.383232207560754,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -1.6854446746692913,
+        "mean_week": -0.03241239758979406,
+        "nw_t": -2.833804130532322
+       },
+       "CASH": {
+        "annual": -1.0919749999832677,
+        "mean_week": -0.020999519230447457,
+        "nw_t": -9.8834198077025
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.5442689702037865,
+      "after_tax_minus_livret_a": -0.5612689702037865,
+      "annual_simple": -0.5442689702037865,
+      "btc_beta": -0.07865431770614306,
+      "mean_week": -0.010466710965457433,
+      "minus_cash_annual": -0.5855139702037865,
+      "minus_stake_annual": -0.5997489702037865,
+      "n_weeks": 52,
+      "sharpe": -2.2800483365155872,
+      "switching_cost_annual": 0.02391886117229953,
+      "switching_turnover_per_year": 17.717674942444095,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -1.1789836448898101,
+        "mean_week": -0.022672762401727116,
+        "nw_t": -1.7967488687018107
+       },
+       "CASH": {
+        "annual": -0.5855139702037865,
+        "mean_week": -0.01125988404238051,
+        "nw_t": -2.2711353129861647
+       },
+       "EW": {
+        "annual": 0.5064610297794813,
+        "mean_week": 0.009739635188066947,
+        "nw_t": 2.4512038382620553
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.3683050685255874,
+      "after_tax_minus_livret_a": -0.38530506852558744,
+      "annual_simple": -0.3683050685255874,
+      "btc_beta": -0.15941568863041625,
+      "mean_week": -0.00708278977933822,
+      "minus_cash_annual": -0.4095500685255874,
+      "minus_stake_annual": -0.4237850685255875,
+      "n_weeks": 52,
+      "sharpe": -1.2515884849126022,
+      "switching_cost_annual": 0.017822801779474956,
+      "switching_turnover_per_year": 13.202075392203671,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -1.0030197432116112,
+        "mean_week": -0.019288841215607908,
+        "nw_t": -1.386964171592283
+       },
+       "CASH": {
+        "annual": -0.4095500685255874,
+        "mean_week": -0.007875962856261296,
+        "nw_t": -1.3622059853454374
+       },
+       "EW": {
+        "annual": 0.6824249314576802,
+        "mean_week": 0.01312355637418616,
+        "nw_t": 2.731313506193349
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.04227904190675173,
+      "after_tax_minus_livret_a": -0.059279041906751734,
+      "annual_simple": -0.04227904190675173,
+      "btc_beta": -0.04648705576662757,
+      "mean_week": -0.0008130584982067641,
+      "minus_cash_annual": -0.08352404190675167,
+      "minus_stake_annual": -0.0977590419067517,
+      "n_weeks": 52,
+      "sharpe": -0.12578175240050837,
+      "switching_cost_annual": 0.01575,
+      "switching_turnover_per_year": 11.666666666666666,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.6769937165927755,
+        "mean_week": -0.013019109934476452,
+        "nw_t": -0.98871474884072
+       },
+       "CASH": {
+        "annual": -0.08352404190675167,
+        "mean_week": -0.0016062315751298397,
+        "nw_t": -0.2623895348425871
+       },
+       "EW": {
+        "annual": 1.008450958076516,
+        "mean_week": 0.019393287655317615,
+        "nw_t": 4.040390904839618
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": 0.05181257429984177,
+      "after_tax_minus_livret_a": 0.03481257429984177,
+      "annual_simple": 0.07552853396478393,
+      "btc_beta": 0.16870254551609493,
+      "mean_week": 0.0014524718070150755,
+      "minus_cash_annual": 0.03428353396478397,
+      "minus_stake_annual": 0.02004853396478397,
+      "n_weeks": 52,
+      "sharpe": 0.18537892557272748,
+      "switching_cost_annual": 0.03285,
+      "switching_turnover_per_year": 24.33333333333333,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.5591861407212395,
+        "mean_week": -0.010753579629254606,
+        "nw_t": -0.7854430906791294
+       },
+       "CASH": {
+        "annual": 0.03428353396478397,
+        "mean_week": 0.0006592987300919994,
+        "nw_t": 0.09134768886662176
+       },
+       "EW": {
+        "annual": 1.1262585339480515,
+        "mean_week": 0.021658817960539454,
+        "nw_t": 3.646675332314489
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.3406939582035302,
+      "after_tax_minus_livret_a": 0.3236939582035302,
+      "annual_simple": 0.4966384230372161,
+      "btc_beta": 0.3691079612910149,
+      "mean_week": 0.009550738904561849,
+      "minus_cash_annual": 0.4553934230372164,
+      "minus_stake_annual": 0.4411584230372161,
+      "n_weeks": 52,
+      "sharpe": 1.0053527220009635,
+      "switching_cost_annual": 0.023999203856591236,
+      "switching_turnover_per_year": 17.777188041919434,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.1380762516488076,
+        "mean_week": -0.0026553125317078383,
+        "nw_t": -0.18504207247030607
+       },
+       "CASH": {
+        "annual": 0.4553934230372164,
+        "mean_week": 0.008757565827638777,
+        "nw_t": 0.9531776818345313
+       },
+       "EW": {
+        "annual": 1.547368423020484,
+        "mean_week": 0.029757085058086233,
+        "nw_t": 3.6658995728463446
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.34373860836607983,
+      "after_tax_minus_livret_a": 0.3267386083660798,
+      "annual_simple": 0.5010766885802913,
+      "btc_beta": 0.39415013675282196,
+      "mean_week": 0.009636090165005603,
+      "minus_cash_annual": 0.45983168858029116,
+      "minus_stake_annual": 0.4455966885802913,
+      "n_weeks": 52,
+      "sharpe": 0.9954452514724663,
+      "switching_cost_annual": 0.017325789853316346,
+      "switching_turnover_per_year": 12.833918409863958,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.13363798610573244,
+        "mean_week": -0.0025699612712640854,
+        "nw_t": -0.17572696634814503
+       },
+       "CASH": {
+        "annual": 0.45983168858029116,
+        "mean_week": 0.008842917088082523,
+        "nw_t": 0.9015693953065338
+       },
+       "EW": {
+        "annual": 1.551806688563559,
+        "mean_week": 0.029842436318529984,
+        "nw_t": 3.414026281751789
+       }
+      }
+     }
+    },
+    "weeks": [
+     61,
+     112
+    ]
+   },
+   "pre": {
+    "benchmarks": {
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 35,
+      "sharpe": 0.0,
+      "vs": {
+       "EW": {
+        "annual": 0.8663124714787209,
+        "mean_week": 0.016659855220744632,
+        "nw_t": 5.4045628148804505
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.8251804714787211,
+      "after_tax_minus_livret_a": -0.8421804714787211,
+      "annual_simple": -0.8251804714787211,
+      "btc_beta": -0.04546938181847145,
+      "mean_week": -0.015868855220744636,
+      "minus_cash_annual": -0.8663124714787209,
+      "minus_stake_annual": -0.8805084714787208,
+      "n_weeks": 35,
+      "sharpe": -7.3025348525703615,
+      "vs": {
+       "CASH": {
+        "annual": -0.8663124714787209,
+        "mean_week": -0.016659855220744632,
+        "nw_t": -5.4045628148804505
+       }
+      }
+     }
+    },
+    "best_static": null,
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.6049529083837801,
+      "after_tax_minus_livret_a": -0.6219529083837801,
+      "annual_simple": -0.6049529083837801,
+      "btc_beta": -0.00640719533844383,
+      "mean_week": -0.011633709776611156,
+      "minus_cash_annual": -0.64608490838378,
+      "minus_stake_annual": -0.6602809083837802,
+      "n_weeks": 35,
+      "sharpe": -2.0942174327004057,
+      "switching_cost_annual": 0.026975472367560552,
+      "switching_turnover_per_year": 19.98183138337819,
+      "vs": {
+       "CASH": {
+        "annual": -0.64608490838378,
+        "mean_week": -0.012424709776611153,
+        "nw_t": -1.7475022254334427
+       },
+       "EW": {
+        "annual": 0.22022756309494088,
+        "mean_week": 0.004235145444133478,
+        "nw_t": 0.809063357908845
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.2706516519949591,
+      "after_tax_minus_livret_a": -0.2876516519949591,
+      "annual_simple": -0.2706516519949591,
+      "btc_beta": 0.06935673211180644,
+      "mean_week": -0.0052048394614415214,
+      "minus_cash_annual": -0.3117836519949591,
+      "minus_stake_annual": -0.3259796519949592,
+      "n_weeks": 35,
+      "sharpe": -0.7588957662387203,
+      "switching_cost_annual": 0.020741357363641917,
+      "switching_turnover_per_year": 15.363968417512531,
+      "vs": {
+       "CASH": {
+        "annual": -0.3117836519949591,
+        "mean_week": -0.0059958394614415215,
+        "nw_t": -0.6717451829421668
+       },
+       "EW": {
+        "annual": 0.5545288194837616,
+        "mean_week": 0.010664015759303109,
+        "nw_t": 1.407409765128737
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.2776849578796196,
+      "after_tax_minus_livret_a": -0.2946849578796196,
+      "annual_simple": -0.2776849578796196,
+      "btc_beta": 0.17775458431949906,
+      "mean_week": -0.005340095343838839,
+      "minus_cash_annual": -0.31881695787961956,
+      "minus_stake_annual": -0.3330129578796196,
+      "n_weeks": 35,
+      "sharpe": -0.6862097824839242,
+      "switching_cost_annual": 0.020725714285714285,
+      "switching_turnover_per_year": 15.352380952380953,
+      "vs": {
+       "CASH": {
+        "annual": -0.31881695787961956,
+        "mean_week": -0.006131095343838837,
+        "nw_t": -0.6054377792141815
+       },
+       "EW": {
+        "annual": 0.5474955135991012,
+        "mean_week": 0.010528759876905791,
+        "nw_t": 1.247107032071697
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.3900800488532356,
+      "after_tax_minus_livret_a": -0.4070800488532356,
+      "annual_simple": -0.3900800488532356,
+      "btc_beta": -0.15327732687518753,
+      "mean_week": -0.007501539401023762,
+      "minus_cash_annual": -0.43121204885323555,
+      "minus_stake_annual": -0.4454080488532356,
+      "n_weeks": 35,
+      "sharpe": -0.8522053195477682,
+      "switching_cost_annual": 0.04345714285714287,
+      "switching_turnover_per_year": 32.19047619047619,
+      "vs": {
+       "CASH": {
+        "annual": -0.43121204885323555,
+        "mean_week": -0.008292539401023761,
+        "nw_t": -0.9234667997392072
+       },
+       "EW": {
+        "annual": 0.4351004226254851,
+        "mean_week": 0.008367315819720868,
+        "nw_t": 1.1675253764536806
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.43744096156462536,
+      "after_tax_minus_livret_a": 0.42044096156462535,
+      "annual_simple": 0.6376690401816697,
+      "btc_beta": 0.013927167156460397,
+      "mean_week": 0.012262866157339802,
+      "minus_cash_annual": 0.59653704018167,
+      "minus_stake_annual": 0.5823410401816697,
+      "n_weeks": 35,
+      "sharpe": 1.145823187848368,
+      "switching_cost_annual": 0.038739569232650026,
+      "switching_turnover_per_year": 28.69597720937039,
+      "vs": {
+       "CASH": {
+        "annual": 0.59653704018167,
+        "mean_week": 0.011471866157339807,
+        "nw_t": 0.8797055440776472
+       },
+       "EW": {
+        "annual": 1.4628495116603903,
+        "mean_week": 0.02813172137808443,
+        "nw_t": 2.318079556611715
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.5639140175662151,
+      "after_tax_minus_livret_a": 0.546914017566215,
+      "annual_simple": 0.8220320955775731,
+      "btc_beta": -0.014443587535495222,
+      "mean_week": 0.015808309530337943,
+      "minus_cash_annual": 0.780900095577573,
+      "minus_stake_annual": 0.766704095577573,
+      "n_weeks": 35,
+      "sharpe": 1.4138336319160376,
+      "switching_cost_annual": 0.035398746207829526,
+      "switching_turnover_per_year": 26.221293487281127,
+      "vs": {
+       "CASH": {
+        "annual": 0.780900095577573,
+        "mean_week": 0.015017309530337943,
+        "nw_t": 1.1590254977418313
+       },
+       "EW": {
+        "annual": 1.6472125670562934,
+        "mean_week": 0.031677164751082565,
+        "nw_t": 2.584108477157486
+       }
+      }
+     }
+    },
+    "weeks": [
+     26,
+     60
+    ]
+   }
+  },
+  "gmx6": {
+   "evaluation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.26298794738600106,
+      "after_tax_minus_livret_a": -0.2799879473860011,
+      "annual_simple": -0.26298794738600106,
+      "btc_beta": 1.1293840885912931,
+      "mean_week": -0.005057460526653867,
+      "minus_cash_annual": -0.3041199473860012,
+      "minus_stake_annual": -0.31831594738600105,
+      "n_weeks": 52,
+      "sharpe": -0.48683678542494513,
+      "vs": {
+       "CASH": {
+        "annual": -0.3041199473860012,
+        "mean_week": -0.005848460526653869,
+        "nw_t": -0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.21740948334757584,
+        "mean_week": 0.004180951602837997,
+        "nw_t": 0.3417250924103785
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 52,
+      "sharpe": 0.0,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3041199473860012,
+        "mean_week": 0.005848460526653869,
+        "nw_t": 0.5450246295403917
+       },
+       "EW": {
+        "annual": 0.5215294307335772,
+        "mean_week": 0.010029412129491868,
+        "nw_t": 3.8630270631196137
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.480397430733577,
+      "after_tax_minus_livret_a": -0.497397430733577,
+      "annual_simple": -0.480397430733577,
+      "btc_beta": -0.09128459416956926,
+      "mean_week": -0.009238412129491865,
+      "minus_cash_annual": -0.5215294307335772,
+      "minus_stake_annual": -0.535725430733577,
+      "n_weeks": 52,
+      "sharpe": -3.4405698785415497,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.21740948334757584,
+        "mean_week": -0.004180951602837997,
+        "nw_t": -0.3417250924103785
+       },
+       "CASH": {
+        "annual": -0.5215294307335772,
+        "mean_week": -0.010029412129491868,
+        "nw_t": -3.8630270631196137
+       }
+      }
+     }
+    },
+    "best_static": "BETA_LONG",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.26568802568470007,
+      "after_tax_minus_livret_a": -0.2826880256847001,
+      "annual_simple": -0.26568802568470007,
+      "btc_beta": -0.13765596302063285,
+      "mean_week": -0.005109385109321156,
+      "minus_cash_annual": -0.30682002568470007,
+      "minus_stake_annual": -0.3210160256847,
+      "n_weeks": 52,
+      "sharpe": -1.2651985392988538,
+      "switching_cost_annual": 0.010974387308893007,
+      "switching_turnover_per_year": 18.290645514821676,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": -0.002700078298698942,
+        "mean_week": -5.192458266728735e-05,
+        "nw_t": -0.004064337326077514
+       },
+       "CASH": {
+        "annual": -0.30682002568470007,
+        "mean_week": -0.005900385109321156,
+        "nw_t": -1.712640729796395
+       },
+       "EW": {
+        "annual": 0.21470940504887698,
+        "mean_week": 0.004129027020170711,
+        "nw_t": 3.2239258054141304
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.1673977615034159,
+      "after_tax_minus_livret_a": -0.1843977615034159,
+      "annual_simple": -0.1673977615034159,
+      "btc_beta": -0.18544902383408549,
+      "mean_week": -0.0032191877212195364,
+      "minus_cash_annual": -0.20852976150341584,
+      "minus_stake_annual": -0.22272576150341594,
+      "n_weeks": 52,
+      "sharpe": -0.7197950858455688,
+      "switching_cost_annual": 0.008541348903441166,
+      "switching_turnover_per_year": 14.235581505735276,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.09559018588258529,
+        "mean_week": 0.0018382728054343325,
+        "nw_t": 0.13587455714739308
+       },
+       "CASH": {
+        "annual": -0.20852976150341584,
+        "mean_week": -0.004010187721219536,
+        "nw_t": -0.9405218921743801
+       },
+       "EW": {
+        "annual": 0.31299966923016115,
+        "mean_week": 0.00601922440827233,
+        "nw_t": 2.925372662310503
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": 0.11276254122522683,
+      "after_tax_minus_livret_a": 0.09576254122522683,
+      "annual_simple": 0.16437688225251726,
+      "btc_beta": -0.18613128174666527,
+      "mean_week": 0.003161093889471486,
+      "minus_cash_annual": 0.12324488225251731,
+      "minus_stake_annual": 0.10904888225251727,
+      "n_weeks": 52,
+      "sharpe": 0.5258073600969723,
+      "switching_cost_annual": 0.0084,
+      "switching_turnover_per_year": 13.999999999999998,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.4273648296385184,
+        "mean_week": 0.008218554416125354,
+        "nw_t": 0.6010904948083698
+       },
+       "CASH": {
+        "annual": 0.12324488225251731,
+        "mean_week": 0.0023700938894714867,
+        "nw_t": 0.49545338811544176
+       },
+       "EW": {
+        "annual": 0.6447743129860942,
+        "mean_week": 0.012399506018963351,
+        "nw_t": 3.7359012063669788
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": 0.031765108172756934,
+      "after_tax_minus_livret_a": 0.014765108172756933,
+      "annual_simple": 0.04630482240926667,
+      "btc_beta": -0.24090209341296934,
+      "mean_week": 0.0008904773540243591,
+      "minus_cash_annual": 0.005172822409266763,
+      "minus_stake_annual": -0.009023177590733268,
+      "n_weeks": 52,
+      "sharpe": 0.12719174745826092,
+      "switching_cost_annual": 0.020600000000000004,
+      "switching_turnover_per_year": 34.333333333333336,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.3092927697952679,
+        "mean_week": 0.005947937880678229,
+        "nw_t": 0.4262181668891457
+       },
+       "CASH": {
+        "annual": 0.005172822409266763,
+        "mean_week": 9.947735402436084e-05,
+        "nw_t": 0.017058187723424666
+       },
+       "EW": {
+        "annual": 0.5267022531428437,
+        "mean_week": 0.010128889483516226,
+        "nw_t": 1.805067441738731
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.2320875606787494,
+      "after_tax_minus_livret_a": 0.2150875606787494,
+      "annual_simple": 0.33832005929846853,
+      "btc_beta": -0.2738061518894314,
+      "mean_week": 0.00650615498650901,
+      "minus_cash_annual": 0.2971880592984686,
+      "minus_stake_annual": 0.2829920592984686,
+      "n_weeks": 52,
+      "sharpe": 0.6806570085365155,
+      "switching_cost_annual": 0.013895274335297865,
+      "switching_turnover_per_year": 23.15879055882977,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.6013080066844698,
+        "mean_week": 0.011563615513162881,
+        "nw_t": 0.6929388530962253
+       },
+       "CASH": {
+        "annual": 0.2971880592984686,
+        "mean_week": 0.005715154986509012,
+        "nw_t": 0.639967895681632
+       },
+       "EW": {
+        "annual": 0.8187174900320457,
+        "mean_week": 0.01574456711600088,
+        "nw_t": 1.8867021312707233
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.027118814622588718,
+      "after_tax_minus_livret_a": 0.010118814622588717,
+      "annual_simple": 0.039531799741382975,
+      "btc_beta": -0.6673595187462079,
+      "mean_week": 0.0007602269181035188,
+      "minus_cash_annual": -0.0016002002586170164,
+      "minus_stake_annual": -0.01579620025861709,
+      "n_weeks": 52,
+      "sharpe": 0.07888560140981546,
+      "switching_cost_annual": 0.010570764559370864,
+      "switching_turnover_per_year": 17.61794093228477,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.30251974712738416,
+        "mean_week": 0.005817687444757387,
+        "nw_t": 0.30866685166554453
+       },
+       "CASH": {
+        "annual": -0.0016002002586170164,
+        "mean_week": -3.0773081896481084e-05,
+        "nw_t": -0.0033335370016136837
+       },
+       "EW": {
+        "annual": 0.5199292304749601,
+        "mean_week": 0.009998639047595386,
+        "nw_t": 1.1348941188659771
+       }
+      }
+     }
+    },
+    "weeks": [
+     113,
+     164
+    ]
+   },
+   "formation": {
+    "benchmarks": {
+     "BEST_STATIC": {
+      "after_tax": -0.578711285803241,
+      "after_tax_minus_livret_a": -0.5957112858032411,
+      "annual_simple": -0.578711285803241,
+      "btc_beta": 0.21285718721700436,
+      "mean_week": -0.011129063188523866,
+      "minus_cash_annual": -0.6199562858032411,
+      "minus_stake_annual": -0.6341912858032411,
+      "n_weeks": 52,
+      "sharpe": -1.2222046716826847,
+      "vs": {
+       "CASH": {
+        "annual": -0.6199562858032411,
+        "mean_week": -0.011922236265446945,
+        "nw_t": -1.518185783430592
+       },
+       "EW": {
+        "annual": -0.1138562858199734,
+        "mean_week": -0.0021895439580764116,
+        "nw_t": -0.3286487812633042
+       }
+      }
+     },
+     "CASH": {
+      "after_tax": 0.028294069999999994,
+      "after_tax_minus_livret_a": 0.011294069999999993,
+      "annual_simple": 0.041245,
+      "btc_beta": -5.138459282102013e-07,
+      "mean_week": 0.0007931730769230768,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.01423500000000001,
+      "n_weeks": 52,
+      "sharpe": 364.99999999999983,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.6199562858032411,
+        "mean_week": 0.011922236265446945,
+        "nw_t": 1.518185783430592
+       },
+       "EW": {
+        "annual": 0.5060999999832677,
+        "mean_week": 0.009732692307370533,
+        "nw_t": 4.949381341695891
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.46485499998326774,
+      "after_tax_minus_livret_a": -0.48185499998326775,
+      "annual_simple": -0.46485499998326774,
+      "btc_beta": -0.04478847070605087,
+      "mean_week": -0.008939519230447456,
+      "minus_cash_annual": -0.5060999999832677,
+      "minus_stake_annual": -0.5203349999832678,
+      "n_weeks": 52,
+      "sharpe": -4.278687403757936,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.1138562858199734,
+        "mean_week": 0.0021895439580764116,
+        "nw_t": 0.3286487812633042
+       },
+       "CASH": {
+        "annual": -0.5060999999832677,
+        "mean_week": -0.009732692307370533,
+        "nw_t": -4.949381341695891
+       }
+      }
+     }
+    },
+    "best_static": "TSMOM_7d",
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.318504554816378,
+      "after_tax_minus_livret_a": -0.33550455481637803,
+      "annual_simple": -0.318504554816378,
+      "btc_beta": -0.07559880694830876,
+      "mean_week": -0.0061250875926226545,
+      "minus_cash_annual": -0.359749554816378,
+      "minus_stake_annual": -0.3739845548163781,
+      "n_weeks": 52,
+      "sharpe": -1.4050530805087942,
+      "switching_cost_annual": 0.010887584254222255,
+      "switching_turnover_per_year": 18.14597375703709,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.26020673098686314,
+        "mean_week": 0.005003975595901215,
+        "nw_t": 0.8956088709193587
+       },
+       "CASH": {
+        "annual": -0.359749554816378,
+        "mean_week": -0.00691826066954573,
+        "nw_t": -1.481845702096792
+       },
+       "EW": {
+        "annual": 0.14635044516688966,
+        "mean_week": 0.0028144316378248013,
+        "nw_t": 0.8528896180817898
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.2698006732182293,
+      "after_tax_minus_livret_a": -0.28680067321822933,
+      "annual_simple": -0.2698006732182293,
+      "btc_beta": -0.16724561087533674,
+      "mean_week": -0.005188474484965949,
+      "minus_cash_annual": -0.3110456732182292,
+      "minus_stake_annual": -0.3252806732182293,
+      "n_weeks": 52,
+      "sharpe": -0.9579985253472904,
+      "switching_cost_annual": 0.00836323050806924,
+      "switching_turnover_per_year": 13.938717513448733,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.308910612585012,
+        "mean_week": 0.005940588703557923,
+        "nw_t": 0.9511490049894256
+       },
+       "CASH": {
+        "annual": -0.3110456732182292,
+        "mean_week": -0.005981647561889023,
+        "nw_t": -1.0664846732654414
+       },
+       "EW": {
+        "annual": 0.19505432676503856,
+        "mean_week": 0.003751044745481511,
+        "nw_t": 0.8508552589035636
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.059662054013485094,
+      "after_tax_minus_livret_a": -0.0766620540134851,
+      "annual_simple": -0.059662054013485094,
+      "btc_beta": -0.09994283353651263,
+      "mean_week": -0.001147347192567021,
+      "minus_cash_annual": -0.10090705401348504,
+      "minus_stake_annual": -0.11514205401348505,
+      "n_weeks": 52,
+      "sharpe": -0.1728761495957667,
+      "switching_cost_annual": 0.009399999999999999,
+      "switching_turnover_per_year": 15.66666666666666,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.5190492317897559,
+        "mean_week": 0.009981715995956845,
+        "nw_t": 1.6004745129711038
+       },
+       "CASH": {
+        "annual": -0.10090705401348504,
+        "mean_week": -0.001940520269490097,
+        "nw_t": -0.28209426063975346
+       },
+       "EW": {
+        "annual": 0.40519294596978267,
+        "mean_week": 0.007792172037880436,
+        "nw_t": 1.4707074525161448
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.0020034422679703,
+      "after_tax_minus_livret_a": -0.0190034422679703,
+      "annual_simple": -0.0020034422679703,
+      "btc_beta": 0.2556171402009677,
+      "mean_week": -3.852773592250577e-05,
+      "minus_cash_annual": -0.04324844226797027,
+      "minus_stake_annual": -0.05748344226797035,
+      "n_weeks": 52,
+      "sharpe": -0.004519732045822911,
+      "switching_cost_annual": 0.020599999999999997,
+      "switching_turnover_per_year": 34.33333333333332,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 0.5767078435352708,
+        "mean_week": 0.011090535452601361,
+        "nw_t": 1.2311462799680444
+       },
+       "CASH": {
+        "annual": -0.04324844226797027,
+        "mean_week": -0.0008317008128455821,
+        "nw_t": -0.10580497932149989
+       },
+       "EW": {
+        "annual": 0.46285155771529735,
+        "mean_week": 0.00890099149452495,
+        "nw_t": 1.2891015828554118
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.425753292500531,
+      "after_tax_minus_livret_a": 0.408753292500531,
+      "annual_simple": 0.6206316217208907,
+      "btc_beta": 0.372716275511222,
+      "mean_week": 0.011935223494632514,
+      "minus_cash_annual": 0.5793866217208907,
+      "minus_stake_annual": 0.5651516217208908,
+      "n_weeks": 52,
+      "sharpe": 1.2528262102723702,
+      "switching_cost_annual": 0.010666312825151658,
+      "switching_turnover_per_year": 17.777188041919427,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 1.199342907524132,
+        "mean_week": 0.023064286683156385,
+        "nw_t": 2.5912359743338156
+       },
+       "CASH": {
+        "annual": 0.5793866217208907,
+        "mean_week": 0.011142050417709437,
+        "nw_t": 1.203054510486125
+       },
+       "EW": {
+        "annual": 1.0854866217041585,
+        "mean_week": 0.020874742725079973,
+        "nw_t": 2.4845817171669484
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.4157912742479169,
+      "after_tax_minus_livret_a": 0.3987912742479169,
+      "annual_simple": 0.6061097292243687,
+      "btc_beta": 0.39629604815328406,
+      "mean_week": 0.011655956331237859,
+      "minus_cash_annual": 0.5648647292243687,
+      "minus_stake_annual": 0.5506297292243688,
+      "n_weeks": 52,
+      "sharpe": 1.200644967210629,
+      "switching_cost_annual": 0.007700351045918376,
+      "switching_turnover_per_year": 12.83391840986396,
+      "vs": {
+       "BEST_STATIC": {
+        "annual": 1.18482101502761,
+        "mean_week": 0.02278501951976173,
+        "nw_t": 2.406251214625146
+       },
+       "CASH": {
+        "annual": 0.5648647292243687,
+        "mean_week": 0.010862783254314782,
+        "nw_t": 1.1067817551863084
+       },
+       "EW": {
+        "annual": 1.0709647292076363,
+        "mean_week": 0.020595475561685315,
+        "nw_t": 2.2850025360403596
+       }
+      }
+     }
+    },
+    "weeks": [
+     61,
+     112
+    ]
+   },
+   "pre": {
+    "benchmarks": {
+     "CASH": {
+      "after_tax": 0.028216551999999995,
+      "after_tax_minus_livret_a": 0.011216551999999994,
+      "annual_simple": 0.041131999999999995,
+      "btc_beta": 0.0,
+      "mean_week": 0.0007909999999999999,
+      "minus_cash_annual": 0.0,
+      "minus_stake_annual": -0.014196000000000009,
+      "n_weeks": 35,
+      "sharpe": 0.0,
+      "vs": {
+       "EW": {
+        "annual": 0.4086196143358635,
+        "mean_week": 0.007858069506458914,
+        "nw_t": 3.5789310623324697
+       }
+      }
+     },
+     "EW": {
+      "after_tax": -0.3674876143358635,
+      "after_tax_minus_livret_a": -0.38448761433586354,
+      "annual_simple": -0.3674876143358635,
+      "btc_beta": -0.04990307064564251,
+      "mean_week": -0.0070670695064589135,
+      "minus_cash_annual": -0.4086196143358635,
+      "minus_stake_annual": -0.42281561433586345,
+      "n_weeks": 35,
+      "sharpe": -3.6464995187404816,
+      "vs": {
+       "CASH": {
+        "annual": -0.4086196143358635,
+        "mean_week": -0.007858069506458914,
+        "nw_t": -3.5789310623324697
+       }
+      }
+     }
+    },
+    "best_static": null,
+    "variants": {
+     "FS_M": {
+      "after_tax": -0.3708217443783137,
+      "after_tax_minus_livret_a": -0.38782174437831374,
+      "annual_simple": -0.3708217443783137,
+      "btc_beta": -0.0044221822188671425,
+      "mean_week": -0.007131187391890649,
+      "minus_cash_annual": -0.41195374437831367,
+      "minus_stake_annual": -0.42614974437831377,
+      "n_weeks": 35,
+      "sharpe": -1.3449969612780484,
+      "switching_cost_annual": 0.012294028603223319,
+      "switching_turnover_per_year": 20.49004767203886,
+      "vs": {
+       "CASH": {
+        "annual": -0.41195374437831367,
+        "mean_week": -0.007922187391890647,
+        "nw_t": -1.1897715974285974
+       },
+       "EW": {
+        "annual": -0.0033341300424502606,
+        "mean_week": -6.411788543173578e-05,
+        "nw_t": -0.012697786238569923
+       }
+      }
+     },
+     "FS_Q": {
+      "after_tax": -0.16053027166394657,
+      "after_tax_minus_livret_a": -0.17753027166394658,
+      "annual_simple": -0.16053027166394657,
+      "btc_beta": 0.05389826799584684,
+      "mean_week": -0.003087120608922049,
+      "minus_cash_annual": -0.2016622716639466,
+      "minus_stake_annual": -0.2158582716639466,
+      "n_weeks": 35,
+      "sharpe": -0.4673023663540864,
+      "switching_cost_annual": 0.009475736059882502,
+      "switching_turnover_per_year": 15.7928934331375,
+      "vs": {
+       "CASH": {
+        "annual": -0.2016622716639466,
+        "mean_week": -0.00387812060892205,
+        "nw_t": -0.4676017603312503
+       },
+       "EW": {
+        "annual": 0.2069573426719168,
+        "mean_week": 0.003979948897536861,
+        "nw_t": 0.5701561509231392
+       }
+      }
+     },
+     "SM13": {
+      "after_tax": -0.10031923917804668,
+      "after_tax_minus_livret_a": -0.11731923917804668,
+      "annual_simple": -0.10031923917804668,
+      "btc_beta": 0.2134804703707592,
+      "mean_week": -0.0019292161380393591,
+      "minus_cash_annual": -0.14145123917804656,
+      "minus_stake_annual": -0.1556472391780466,
+      "n_weeks": 35,
+      "sharpe": -0.2276364453249629,
+      "switching_cost_annual": 0.010400000000000001,
+      "switching_turnover_per_year": 17.333333333333332,
+      "vs": {
+       "CASH": {
+        "annual": -0.14145123917804656,
+        "mean_week": -0.002720216138039357,
+        "nw_t": -0.2585377802812571
+       },
+       "EW": {
+        "annual": 0.26716837515781683,
+        "mean_week": 0.005137853368419555,
+        "nw_t": 0.5650890119280096
+       }
+      }
+     },
+     "SM4": {
+      "after_tax": -0.30174040660773255,
+      "after_tax_minus_livret_a": -0.31874040660773256,
+      "annual_simple": -0.30174040660773255,
+      "btc_beta": -0.09626683279398228,
+      "mean_week": -0.00580270012707178,
+      "minus_cash_annual": -0.34287240660773255,
+      "minus_stake_annual": -0.35706840660773254,
+      "n_weeks": 35,
+      "sharpe": -0.7078508366570035,
+      "switching_cost_annual": 0.021394285714285713,
+      "switching_turnover_per_year": 35.65714285714285,
+      "vs": {
+       "CASH": {
+        "annual": -0.34287240660773255,
+        "mean_week": -0.00659370012707178,
+        "nw_t": -0.7550571304270087
+       },
+       "EW": {
+        "annual": 0.06574720772813078,
+        "mean_week": 0.0012643693793871304,
+        "nw_t": 0.17190543292134944
+       }
+      }
+     },
+     "TID13": {
+      "after_tax": 0.5336674610766189,
+      "after_tax_minus_livret_a": 0.5166674610766189,
+      "annual_simple": 0.7779409053595028,
+      "btc_beta": 0.007392437660260712,
+      "mean_week": 0.014960402026144284,
+      "minus_cash_annual": 0.7368089053595029,
+      "minus_stake_annual": 0.7226129053595027,
+      "n_weeks": 35,
+      "sharpe": 1.3932831174623894,
+      "switching_cost_annual": 0.017217586325622234,
+      "switching_turnover_per_year": 28.695977209370387,
+      "vs": {
+       "CASH": {
+        "annual": 0.7368089053595029,
+        "mean_week": 0.014169402026144287,
+        "nw_t": 1.0913897871265876
+       },
+       "EW": {
+        "annual": 1.1454285196953662,
+        "mean_week": 0.022027471532603198,
+        "nw_t": 1.8346159650711729
+       }
+      }
+     },
+     "TID26": {
+      "after_tax": 0.6424635138924185,
+      "after_tax_minus_livret_a": 0.6254635138924185,
+      "annual_simple": 0.9365357345370533,
+      "btc_beta": -0.010329646778260836,
+      "mean_week": 0.018010302587251024,
+      "minus_cash_annual": 0.8954037345370536,
+      "minus_stake_annual": 0.8812077345370534,
+      "n_weeks": 35,
+      "sharpe": 1.6170545884737195,
+      "switching_cost_annual": 0.01573277609236868,
+      "switching_turnover_per_year": 26.221293487281127,
+      "vs": {
+       "CASH": {
+        "annual": 0.8954037345370536,
+        "mean_week": 0.01721930258725103,
+        "nw_t": 1.325526146522388
+       },
+       "EW": {
+        "annual": 1.304023348872917,
+        "mean_week": 0.02507737209370994,
+        "nw_t": 2.0602847793576498
+       }
+      }
+     }
+    },
+    "weeks": [
+     26,
+     60
+    ]
+   }
+  }
+ }
+}

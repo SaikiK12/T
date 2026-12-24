@@ -1,0 +1,31 @@
+2026-12-24T04:52:03Z T1 pre: reading panel rows week <= 60 only
+2026-12-24T04:52:24Z R932 T1 NULL: pre h=1 mean D -0.0399 sd (t -0.64, Holm p 1.0000); h=4 mean D -0.0853 (t -1.02, Holm p 1.0000); half-life excess 0.00 w
+2026-12-24T04:52:24Z stage t1_pre done in 21 s
+2026-12-24T04:52:24Z T4 model: formation climbers' climb hours, rows before 2025-10-01 only
+2026-12-24T04:52:28Z T4 model written: results/policy_model.json sha256 f97affe4c088a81515d2812367a332fcbf58cd1f7dcb13fc2e162243da9e1651 (1520406 rows)
+2026-12-24T04:52:28Z stage t4_model done in 4 s
+2026-12-24T04:56:04Z resume: continuing the one read
+2026-12-24T04:56:04Z stage t1_pre: results/t1_pre.json exists, not recomputed
+2026-12-24T04:56:04Z stage t4_model: results/t4_model.json exists, not recomputed
+2026-12-24T04:56:04Z T1 replications: formation and evaluation (all panel rows week <= 164)
+2026-12-24T04:56:45Z T1 replications: formation h=1 D -0.053 (t -0.57); formation h=4 D -0.031 (t -0.22); evaluation h=1 D -0.029 (t -0.50); evaluation h=4 D -0.113 (t -1.13)
+2026-12-24T04:56:45Z stage t1_rep done in 40 s
+2026-12-24T04:56:45Z T2: attribution, behaviour, blow-up base rate (all windows)
+2026-12-24T04:57:40Z T2: 861 events; blow-up base rate 0.488
+2026-12-24T04:57:40Z stage t2 done in 55 s
+2026-12-24T05:07:21Z resume: continuing the one read
+2026-12-24T05:07:21Z stage t1_pre: results/t1_pre.json exists, not recomputed
+2026-12-24T05:07:21Z stage t4_model: results/t4_model.json exists, not recomputed
+2026-12-24T05:07:21Z stage t1_rep: results/t1_rep.json exists, not recomputed
+2026-12-24T05:07:21Z stage t2: results/t2.json exists, not recomputed
+2026-12-24T05:07:21Z T3: entry-state models and pre-jump positioning
+2026-12-24T05:08:55Z T3 CV fold 1/5 done
+2026-12-24T05:10:29Z T3 CV fold 2/5 done
+2026-12-24T05:12:04Z T3 CV fold 3/5 done
+2026-12-24T05:13:40Z T3 CV fold 4/5 done
+2026-12-24T05:14:52Z T3 CV fold 5/5 done
+2026-12-24T05:16:15Z T3: CV skill logistic 0.0165 boosting 0.0202; pre-jump p {'pre': 0.229, 'formation': 0.001, 'evaluation': 0.31}
+2026-12-24T05:16:15Z stage t3 done in 533 s
+2026-12-24T05:16:15Z T4: the decoded policy as a strategy (evaluation gate 0, formation in sample, pre backward)
+2026-12-24T05:16:15Z T4 LOSS: evaluation 1x -0.0183/yr (NW t -0.42), 2x -0.0958/yr, after tax -0.0183
+2026-12-24T05:16:15Z stage t4 done in 0 s
