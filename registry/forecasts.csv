@@ -763,3 +763,9 @@ F724,resolve,R590-ABSENT,2026-12-24,R590 read,,experiments/leaders_fresh_v1/FIND
 F725,resolve,R590-REVERSED,2026-12-24,R590 read,,experiments/leaders_fresh_v1/FINDINGS.md:3,0,Resolve of F718
 F726,resolve,R590-SINCE2024,2026-12-24,R590 read,,experiments/leaders_fresh_v1/FINDINGS.md:3,1,"Resolve of F719; +30.9 bp a day, t 1.56"
 F727,resolve,R590-DISTANCE,2026-12-24,R590 read,,experiments/leaders_fresh_v1/FINDINGS.md:3,1,Resolve of F720; +50.0 against +13.8
+F728,forecast,R591-HOLDS,2026-12-24T16:30Z,R591 answers HOLDS,0.20,experiments/leaders_early_v1/PREREG.md:44,,
+F729,forecast,R591-UNDECIDED,2026-12-24T16:30Z,R591 answers UNDECIDED,0.61,experiments/leaders_early_v1/PREREG.md:44,,
+F730,forecast,R591-ABSENT,2026-12-24T16:30Z,R591 answers ABSENT,0.15,experiments/leaders_early_v1/PREREG.md:44,,
+F731,forecast,R591-REVERSED,2026-12-24T16:30Z,R591 answers REVERSED,0.04,experiments/leaders_early_v1/PREREG.md:44,,
+F732,forecast,R591-ABOVE,2026-12-24T16:30Z,R591: mean gain before costs above zero,0.66,experiments/leaders_early_v1/PREREG.md:44,,
+F733,forecast,R591-ODDS,2026-12-24T16:30Z,R591: odds of a true gain against none above 1,0.42,experiments/leaders_early_v1/PREREG.md:44,,

@@ -1,0 +1,9 @@
+{
+ "prices": "89531c7edc814034f591911a515bcc4feb58c638de5520ac08adc29c22ec5e29",
+ "scripts/run_leaders.py": "1904b9f0695b380e0859adf93b386d816c91f7850bc03376e49cd59ecb927448",
+ "scripts/run_leaders_early.py": "fb87f536223fdecfb450c5325cca63cbe886159b4c34e29f6939f856e52cc550",
+ "tests/test_run_leaders_early.py": "4eb55ba5f0ab7ceb54de30396588980f69bc051b74ce254edfc0694d036ec64a",
+ "experiments/leaders_early_v1/results/counts.txt": "4c63062fff8dbe773c24c0ac5fb9c031ddfb818b5db3d8e4625e77e23ae3d384",
+ "experiments/leaders_early_v1/results/power.txt": "13691465478f7f5b0ad8b5dca20ab38325e02c3900a1e765785b6647c0f49b04",
+ "docs/provenance/spot_btc_1h.json": "2bb6bb90f2fba7906a6f3a4c26cf0533ac099fa3924919b44ba325449c7bb994"
+}

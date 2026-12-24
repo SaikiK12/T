@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (335)
+## Run: one lane's frozen measurement (336)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -320,6 +320,7 @@ line is the first line of the script's own docstring.
 - [`run_kraken_carry.py`](run_kraken_carry.py): R418: sole offline Kraken EEA funding/capital/cost screen, with public-source gaps explicit.
 - [`run_kraken_fast.py`](run_kraken_fast.py): R569 kraken_fast_v1: R565's computed carry rule, and 5 slots against 20, on Kraken's four pairs, days nobody has read.
 - [`run_leaders.py`](run_leaders.py): R590: the day's strongest and weakest coins after the New York open (R300's rule, M318), on names it never read, at a fee-free venue's cost.
+- [`run_leaders_early.py`](run_leaders_early.py): R591: R300's rule (the day's strongest and weakest coins after the New York open) on the coins of 2017 to 2019, which it never read.
 - [`run_levcarry.py`](run_levcarry.py): levcarry_v1 (R280): leverage and liquidation on the forward carry books, as set out in experiments/levcarry_v1/PREREG.md.
 - [`run_level_probability.py`](run_level_probability.py): R330 two-stage, offline close-level probability and net-cost diagnostic.
 - [`run_levels_lighter.py`](run_levels_lighter.py): R337 levels_lighter_v1: R333's level trades on Lighter's own hourly prices, at Lighter's measured book cost (gate 0).

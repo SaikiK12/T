@@ -1,0 +1,6 @@
+545 days, deviation 648, nothing              HOLDS 2%, UNDECIDED 69%, ABSENT 27%, REVERSED 3%; odds: middle 0.16
+545 days, deviation 648, half of the old gain HOLDS 23%, UNDECIDED 74%, ABSENT 3%, REVERSED 0%; odds: middle 1.64
+545 days, deviation 648, the old gain         HOLDS 71%, UNDECIDED 29%, ABSENT 0%, REVERSED 0%; odds: middle 20.97
+545 days, deviation 843, nothing              HOLDS 2%, UNDECIDED 78%, ABSENT 17%, REVERSED 3%; odds: middle 0.30
+545 days, deviation 843, half of the old gain HOLDS 14%, UNDECIDED 83%, ABSENT 3%, REVERSED 0%; odds: middle 1.30
+545 days, deviation 843, the old gain         HOLDS 49%, UNDECIDED 50%, ABSENT 0%, REVERSED 0%; odds: middle 6.05

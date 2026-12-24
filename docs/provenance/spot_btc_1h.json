@@ -1,0 +1,11 @@
+{
+ "folder": "data/spot_btc_1h",
+ "source": "https://data.binance.vision/data/spot/monthly/klines (public archive; each file checked against its .CHECKSUM)",
+ "script": "scripts/run_leaders_early.py fetch",
+ "recorded_utc": "2026-12-24T16:04:45Z",
+ "excluded": [],
+ "files": 3727,
+ "bytes": 102704887,
+ "combined_sha256": "f7089c6eeb5711758e487b73637ccd265ebe712f4b0b36c09e78bcb74a48e71a",
+ "note": "191 pairs quoted in bitcoin, 2017-07 to 2019-12. combined_sha256 is over name+sha256 in name order; the list of files is the archive's own."
+}

@@ -1,0 +1,4 @@
+188 pairs, 2617788 hourly bars; names alive at 10:00 New York, by quarter of the days: [0, 1, 27, 98, 124, 143, 145, 145, 153, 163]
+days with a book: 552 2017: 51, 2018: 249, 2019: 252; first 2017-10-18, last 2019-12-31; names ranked a day 50
+price step over price of the names picked: middle 0.03%; above 0.2% 29%, above 0.5% 19%, above 1% 14%
+without names whose step is above 0.2% of the price: 548 days with a book
