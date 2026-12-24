@@ -68,6 +68,8 @@ def messages(path):
             if d.get("sourceToolUseID") or "toolUseResult" in d:  # a skill's text or a tool's output, not the owner
                 continue
             if d.get("type") == "user":
+                if d.get("promptSource") == "sdk" and (d.get("origin") or {}).get("kind") != "human":
+                    continue  # what a program told a nested session (an Essaim member's brief), not the owner
                 c = d.get("message", {}).get("content")
             elif att.get("type") == "queued_command" and (att.get("origin") or {}).get("kind") == "human":
                 c = att.get("prompt")
