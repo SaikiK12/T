@@ -1,0 +1,47 @@
+1. FIVE WHOLE PLACES, net, bp a day of all the money                           +5.98 (error 0.98, t +6.09) | 127 quarters, alone PAYS -> PAYS
+   without the days on which a right goes off one of the two shares            +6.07 (error 1.00, t +6.05) -> PAYS
+   1995 to 2002                                                                +5.11 (error 1.71, t +2.98) | places out 72%, 75 opened, 37 companies
+   2003 to 2007                                                                +5.79 (error 1.77, t +3.28) | places out 85%, 43 opened, 32 companies
+   2008 to 2019                                                                +4.72 (error 1.18, t +4.00) | places out 80%, 109 opened, 47 companies
+   2020 to 2026                                                                +9.35 (error 3.31, t +2.82) | places out 76%, 63 opened, 30 companies
+   with the years as independent pieces                                        +5.98 (error 0.93, t +6.40)
+   a whole place out                                                           +7.69 (error 1.26, t +6.09)
+   before costs                                                                +7.49 (error 1.01, t +7.39)
+   without the moves of a gap above 1500 bp in one day                         +4.38 (error 0.90, t +4.87) | 126 days with one, +62629 bp of a place in all
+   by year, bp a day of all the money: {'1995': 3.9, '1996': 3.1, '1997': 0.6, '1998': -1.9, '1999': 17.2, '2000': 11.1, '2001': 6.3, '2002': 0.5, '2003': 1.3, '2004': 11.7, '2005': -0.3, '2006': 7.3, '2007': 9.1, '2008': 10.3, '2009': 6.4, '2010': 5.9, '2011': -0.7, '2012': 4.2, '2013': 0.4, '2014': 7.2, '2015': 2.5, '2016': 9.0, '2017': 5.7, '2018': 3.4, '2019': 2.3, '2020': 8.8, '2021': 8.3, '2022': 16.4, '2023': 9.6, '2024': 5.2, '2025': -1.1, '2026': 21.4}
+   without its best year, 1999                                                 +5.61 (error 0.99, t +5.69)
+   without its best company, RCSL (+31044 of +235028 bp of a place)            +5.34 (error 0.81, t +6.56)
+   the average rare share that may be chosen, before costs, a place held in it +1.08 (error 0.49, t +2.21)
+   the rule less that average on the same days, before costs, a place out      +8.42 (error 1.19, t +7.09)
+   the same, moves above 1500 bp left out of the rule and of the average       +6.97 (error 1.08, t +6.48)
+   trades: {'n': 290, 'mean': 810.44, 'median': 568.18, 'winners': 0.78, 'days': 70.5, 'skew': 1.37, 'best_ten': 0.26} | ends, with the sum of what they made: {'back': (264, 247573), 'looked at': (0, 0), 'still held': (19, -2953), 'no quotes': (6, -3725), 'one share alone': (1, -5866)}
+      RCSL3/RCSL4 second class, 2023-03-23 to 2023-05-05, -3958 bp from its habit, -16533 against the ordinary one: net +10187 (back)
+      BPAC3/BPAC5 second class, 2026-03-13 to 2026-04-07, -3449 bp from its habit, -13082 against the ordinary one: net +7544 (back)
+      RCSL3/RCSL4 second class, 2021-04-14 to 2021-06-30, -8338 bp from its habit, -18402 against the ordinary one: net +7124 (back)
+      HAGA3/HAGA4 second class, 2022-01-27 to 2022-04-28, -8850 bp from its habit, -14655 against the ordinary one: net +6869 (back)
+      RCSL3/RCSL4 second class, 2024-01-10 to 2024-02-27, -5461 bp from its habit, -12730 against the ordinary one: net +5868 (back)
+      BPAC3/BPAC5 second class, 2020-07-28 to 2021-01-22, -7355 bp from its habit, -12087 against the ordinary one: net +5729 (back)
+      VALE3/VALE4 first class, 1997-06-18 to 1998-09-08, -1987 bp from its habit, -141 against the ordinary one: net -5866 (one share alone)
+      CMIG3/CMIG4 first class, 1997-02-18 to 1999-07-28, -884 bp from its habit, -105 against the ordinary one: net -3967 (back)
+      PQUN3/PQUN4 second class, 2005-05-30 to 2006-11-14, -1305 bp from its habit, -1206 against the ordinary one: net -2543 (back)
+      RCSL3/RCSL4 second class, 2024-12-05 to 2025-03-17, -1146 bp from its habit, -12123 against the ordinary one: net -2457 (back)
+      SAPR3/SAPR4 first class, 2019-10-10 to 2019-12-30, -2329 bp from its habit, -12 against the ordinary one: net -2209 (still held)
+      BBAS3/BBAS4 first class, 1997-06-10 to 1998-09-10, -1049 bp from its habit, -1095 against the ordinary one: net -2203 (back)
+2. Beside it, all the money, same shares
+   every rare share 800 bp under its habit, under the ordinary one or not      +5.24 (error 1.19, t +4.41) | 299 opened
+   only those that stand above the ordinary one                                -0.23 (error 0.88, t -0.27) | 150 opened
+   a place leaves for a gap wider by 2.5 times the cost of the move            +5.76 (error 1.08, t +5.33) | 583 opened
+   places cut by the swing                                                     +1.97 (error 0.32, t +6.09) | 290 opened
+   three places                                                                +5.90 (error 1.37, t +4.31) | 187 opened
+   ten places                                                                  +3.50 (error 0.64, t +5.50) | 404 opened
+   in at 600 bp                                                                +5.05 (error 0.99, t +5.08) | 318 opened
+   in at 1,200 bp                                                              +5.38 (error 1.06, t +5.06) | 212 opened
+   two days late                                                               +5.15 (error 0.97, t +5.31) | 281 opened
+   five days late                                                              +4.68 (error 0.91, t +5.13) | 291 opened
+   costs of the quotes x2                                                      +4.47 (error 0.93, t +4.83) | 274 opened
+   costs of the quotes x3                                                      +4.11 (error 0.96, t +4.27) | 257 opened
+   shares without quotes for sixty days sold 5,000 bp under their last worth   +5.29 (error 1.00, t +5.28) | 290 opened
+   the same, 10,000 bp under                                                   +4.53 (error 1.11, t +4.09) | 290 opened
+   the ordinary share at its last trade, not at the middle of its quotes       +6.21 (error 0.99, t +6.28) | 290 opened
+   four orders: the ordinary share sold for each purchase, bought back after   +4.52 (error 0.95, t +4.75) | 290 opened
+   deepest fall against the ordinary shares: -2657 bp of all the money

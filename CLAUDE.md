@@ -258,7 +258,8 @@ not to add process.
     them send? Each answer is a guess with a prediction written before the next market is opened. The look uses data already read; the
     prediction is tested on data nobody has looked at, or it is a story. Before the look, write how the set was chosen: a list made today is hindsight, worst
     for a rule that buys strength (L127: +125 bp on 203 coins listed today, −34 on the rest). A cause named after a result is shown on every case at once, in one table, or
-    not at all (L138: I showed the two models of seven that fitted; third time after L124 and L127).
+    not at all (L138: I showed the two models of seven that fitted; third time after L124 and L127), and beside the same split of what the rule did not choose (L144: the jumps I
+    gave as the cause paid the average share as much).
 
 19. **Rules bend before the data, never after it** (owner 2026-12-22: "le truc moi dont j'ai peur… c'est que tu es des règles qui soit trop strictes ou
     des règles qui ne soit pas assez pliable… une solution mathématique qui pourrait nous donner une base flexible"). Measured the same day (RULE1,

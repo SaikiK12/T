@@ -1,0 +1,36 @@
+After R585's read, on years read once each. It decides nothing. bp a day of a whole place out unless said; errors by quarters.
+1. THE MOVE THAT ALL RARE SHARES SHARE
+   Korea 2020-2026        net +2.70 (error 2.36, t +1.15) | the average rare share, same days -0.47 (error 1.94, t -0.24) | net less it +3.18 (error 0.98, t +3.26) | less 1.11 of it +3.27 (error 0.98, t +3.33) | it explains 84%
+   Brazil 2020-2026       net +5.47 (error 1.03, t +5.32) | the average rare share, same days +2.46 (error 0.92, t +2.66) | net less it +3.01 (error 1.33, t +2.27) | less 0.09 of it +5.18 (error 1.06, t +4.90) | it explains 1%
+   Brazil to 2019         net +1.80 (error 0.95, t +1.89) | the average rare share, same days +0.26 (error 0.99, t +0.27) | net less it +1.53 (error 1.10, t +1.40) | less 0.35 of it +1.61 (error 0.94, t +1.72) | it explains 13%
+   Brazil, all years read net +2.76 (error 0.76, t +3.61) | the average rare share, same days +0.82 (error 0.78, t +1.05) | net less it +1.94 (error 0.87, t +2.23) | less 0.36 of it +2.39 (error 0.75, t +3.20) | it explains 13%
+   Korea by year, net / before costs / the average rare share / before costs less it: {'2020': [2.6, 8.4, -1.6, 9.9], '2021': [5.6, 8.5, 4.0, 4.5], '2022': [5.2, 8.8, 2.1, 6.7], '2023': [7.7, 10.1, 1.9, 8.1], '2024': [8.6, 11.2, 1.6, 9.5], '2025': [3.3, 5.6, 0.0, 5.6], '2026': [-7.7, -5.4, -7.1, 1.7]}
+   Korea, 2025-12-30 to 2026-09-30, 66 pairs, rare share over the common one: mean -2024 bp, tenth / middle / ninth tenth -5640 / -1479 / +708, above zero 24%; the average by month {'2026-01': -793, '2026-02': -764, '2026-03': 22, '2026-04': -274, '2026-05': 112, '2026-06': 108, '2026-07': 73, '2026-08': -378, '2026-09': 171}
+2. SPEED: share of its distance (cut at 2,000 bp) that the rare share gives back a day, over the next 20 days
+   Korea 2020-2026              0.64% (error 0.16) | less the average rare share of the day 0.67% (error 0.14)
+   Brazil 2020-2026             0.62% (error 0.19) | less the average rare share of the day 0.61% (error 0.20)
+   Brazil 1995-2002, 2008-2019  0.40% (error 0.10) | less the average rare share of the day 0.50% (error 0.10)
+   Brazil 2003-2007             0.30% (error 0.13) | less the average rare share of the day 0.39% (error 0.12)
+   Owner's pairs 2020-2026      0.59% (error 0.20) | less the average rare share of the day 0.59% (error 0.20)
+   Owner's pairs 2010-2019      0.56% (error 0.19) | less the average rare share of the day 0.68% (error 0.18)
+3. THE LARGEST UNITS
+   Korea 2020-2026: 77 companies, 65% above zero; without the best five of them +1.16 a day; 335 calls, without the best five +1.60, without the best and the worst five +2.66
+   Brazil 2020-2026: 48 companies, 79% above zero; without the best five of them +3.09 a day; 138 calls, without the best five +4.13, without the best and the worst five +4.88
+   Brazil, all years read: 106 companies, 65% above zero; without the best five of them +1.85 a day; 434 calls, without the best five +2.36, without the best and the worst five +2.70
+4. ONE BOOK OVER THREE MARKETS, 2020 to September 2026
+   25 quarters; links Korea-Brazil, Korea-owner's pairs, Brazil-owner's pairs [0.15, 0.01, -0.07]
+   Korea +2.70 (error 2.36, t +1.15) | Brazil +5.47 (error 1.03, t +5.32) | owner's pairs, seen before the rule was made +5.38 (error 1.96, t +2.75)
+   a third of the money in each: +5.51 (error 1.57, t +3.52) | every place alike: +3.47 (error 1.66, t +2.09)
+5. 2,000 EUROS IN KOREA, all the money counted every day, orders at 2.60 euros (4,000 won), four a call
+   5 places, cut by the swing +0.23 (error 1.15, t +0.20) | out 46% | 6.1 calls a year | days above zero 49% of the 100% with a move, months 45%; worst day -282 bp, best +427, skew of days +1.0, of months +0.7; worst month -620 (2026-02), best +858 (2021-04, 247% of the gain)
+   5 places, whole            +9.09 (error 4.67, t +1.95) | out 100% | 8.5 calls a year | days above zero 49% of the 100% with a move, months 60%; worst day -901 bp, best +1268, skew of days +1.2, of months +0.7; worst month -1767 (2026-02), best +3062 (2023-11, 22% of the gain)
+   2 places, cut by the swing +3.12 (error 2.29, t +1.36) | out 35% | 3.5 calls a year | days above zero 49% of the 100% with a move, months 51%; worst day -442 bp, best +784, skew of days +1.8, of months +1.7; worst month -837 (2026-01), best +1696 (2023-11, 36% of the gain)
+   2 places, whole            +18.77 (error 9.10, t +2.06) | out 100% | 3.8 calls a year | days above zero 50% of the 100% with a move, months 51%; worst day -1484 bp, best +2327, skew of days +1.7, of months +1.3; worst month -3281 (2026-02), best +6601 (2023-11, 23% of the gain)
+   1 place, cut by the swing +6.10 (error 4.00, t +1.53) | out 39% | 1.9 calls a year | days above zero 48% of the 99% with a move, months 45%; worst day -694 bp, best +1403, skew of days +3.1, of months +2.2; worst month -887 (2023-01), best +2959 (2023-11, 32% of the gain)
+   1 place, whole            +26.26 (error 12.74, t +2.06) | out 100% | 1.9 calls a year | days above zero 49% of the 100% with a move, months 49%; worst day -2052 bp, best +3890, skew of days +2.9, of months +2.7; worst month -2865 (2026-02), best +12376 (2023-11, 31% of the gain)
+6. JUMPS, Korea, before costs unless said
+   moves above 1,500 bp  the rule +4.72 (error 1.21, t +3.91) | the average rare share, same days +4.73 (error 1.19, t +3.98) | the rule less it -0.00 (error 0.73, t -0.01)
+   all the others        the rule +0.63 (error 1.66, t +0.38) | the average rare share, same days -5.20 (error 1.45, t -3.58) | the rule less it +5.83 (error 0.97, t +6.02)
+   closed 1 day at most after a close of the rare share at its upper limit: 15 calls of 335, +21667 bp of a place = 49% of the net; the others +1.38 a day of all the days out
+   closed 5 days at most after a close of the rare share at its upper limit: 52 calls of 335, +45835 bp of a place = 104% of the net; the others -0.10 a day of all the days out
+   84 calls lived such a close, 199 times in all

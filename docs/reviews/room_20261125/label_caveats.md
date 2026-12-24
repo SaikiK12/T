@@ -206,3 +206,8 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R576 rulebook_v1** (2026-12-23): `size` and `stop` STATIC STAYS, `hold` and `retire` NO RULE (`retire` could not win by construction), `share` and `trust` OPEN (`experiments/rulebook_v1/FINDINGS.md:1`).
 - **R577 market_rule_v1** (2026-12-23): OPEN; in the years that share nothing with the choice +0.015 of yearly Sharpe (`experiments/market_rule_v1/FINDINGS.md:1`).
 - **R579 newest_free_model_v1** (2026-12-23): OPEN; mean originality of the newest free models −0.0002 (error 0.0015) on 349 rounds never looked at; free paper reads on 2027-04-05 and 2027-07-05 (`experiments/newest_free_model_v1/FINDINGS.md:1`).
+- **R580 world_rules_v1** (2026-12-23): `trust` RULE WINS (+0.15 of yearly Sharpe, 0.03; abroad +0.13, 0.04), `share` STATIC STAYS (`experiments/world_rules_v1/FINDINGS.md:1`).
+- **R581 twin_shares_v1** (2026-12-23): PAYS against half of each class (+1.83 bp a day, 0.69), not proven against the class that is easier to trade (+0.67, 0.91) (`experiments/twin_shares_v1/FINDINGS.md:1`).
+- **R582 twin_brazil_v1** (2026-12-23): first look UNDECIDED, final word PAYS (+2.76 bp a day of a whole place out, 0.76); UNDECIDED when traded at any price (`experiments/twin_brazil_v1/FINDINGS.md:1`).
+- **R583 twin_memory_v1** (2026-12-23): PAYS (+1.87, 0.64), no more than the average rare share (`experiments/twin_memory_v1/FINDINGS.md:1`).
+- **R585 twin_korea_v1** (2026-12-24): UNDECIDED (+2.70, 2.36); joins the paper lane (`experiments/twin_korea_v1/FINDINGS.md:1`).

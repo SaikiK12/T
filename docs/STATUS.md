@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-23 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-24 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -17,12 +17,17 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **24-12-2026, la même règle en Corée (TWIN5, R585, [résultat](../experiments/twin_korea_v1/FINDINGS.md)) : indécis.** 85 paires action ordinaire / action de préférence, juillet 2020 à septembre 2026, frais estimés ; lu une fois, relu par un critique, refait par un second programme (335 opérations sur 335).
+  - **+2,70 bp par jour d'une place occupée après frais (erreur 2,36).** Six années gagnantes, puis 2026 à −7,7. Sur 2 000 € d'actions coréennes déjà détenues : +0,23 bp par jour (1,15), 0,6 % par an en plus. Pas de mise.
+  - **La règle choisit bien :** avant frais, +5,83 (1,07) de mieux que l'action de préférence moyenne, chaque année. **Mais ces actions bougent toutes ensemble :** un mouvement commun fait 84 % du bruit, et début 2026 elles ont toutes chuté.
+  - **La loi qui ressort des trois marchés :** un écart rend environ un demi pour cent de sa distance par jour (0,30 à 0,64 % sur six périodes, 0,00 sur des écarts tirés au hasard).
+  - Suite : la même règle avec cinq places entières, seulement quand l'action rare est deux fois moins chère, lue une fois sur des actions brésiliennes jamais regardées (TWIN8, R586) ; puis la règle sur papier sur plusieurs marchés à la fois (TWIN4). Chine contre Hong Kong (TWIN6) : aucune source de prix autorisée trouvée.
 - **23-12-2026 (soir), écarts de prix et stratégie dynamique : deux actions d'une même société.** Demande du propriétaire du 23-12. Trois tests lus une fois, relus par un critique (deux fois pour les deux derniers, qu'un second programme a aussi refaits) ; ses points bloquants sont corrigés dans leurs pages.
   - **TWIN1 (R581, [résultat](../experiments/twin_shares_v1/FINDINGS.md)), 56 sociétés que l'on peut acheter depuis la France : toujours tenir l'action bon marché ne prouve rien.** De 2020 à septembre 2026, contre l'action la plus facile à échanger : +0,67 bp par jour après frais (erreur 0,91). Contre « moitié de chaque » : +1,83 (0,69), mais personne ne détient ça.
   - **TWIN2 (R582, [résultat](../experiments/twin_brazil_v1/FINDINGS.md)), Brésil, aux vrais prix acheteur et vendeur : n'y aller que quand l'action rare est très en dessous de son habitude (800 bp) paie.** Par jour d'une place occupée : +2,76 (erreur 0,76) sur 27 années lues. Sur 2 000 € en cinq places, tous les jours comptés : +0,80 (0,35), 2,0 % par an en plus des actions.
   - **Ses trois faiblesses :** le gain est surtout dans des actions peu échangées ; il faut lire les deux prix juste avant de passer les ordres (à n'importe quel prix, plus rien de prouvé, et rien de visible avant 2020) ; un tiers vient de jours où l'écart saute de plus de 1 500 bp.
   - **TWIN3 (R583, [résultat](../experiments/twin_memory_v1/FINDINGS.md)), à quelle vitesse oublier ?** Sur des années neuves, l'habitude moyenne de trois fenêtres (125, 250, 500 clôtures) a fait +5,47 bp par jour, celle qui n'oublie jamais +1,87 : écart 3,60 (erreur 1,10). Sur les années brésiliennes plus anciennes, ne jamais oublier était devant, sans preuve. La ligne « mémoire » du [livre des règles](methods/decision_rules.md) change.
-  - **Pour 2 000 € : pas de mise.** Le Brésil est ouvert chez Interactive Brokers depuis décembre 2025, mais coûte 5 ou 20 dollars par mois selon la page. Suite : papier sur les 56 paires avec les deux habitudes côte à côte (TWIN4), puis la Corée (TWIN5).
+  - **Pour 2 000 € : pas de mise.** Le Brésil est ouvert chez Interactive Brokers depuis décembre 2025, mais coûte 5 ou 20 dollars par mois selon la page. Suite : papier avec les deux habitudes côte à côte (TWIN4) ; la Corée est lue, voir plus haut.
 - **23-12-2026 (midi), une première règle gagne sur des données jamais ouvertes.** Relu par trois critiques.
   - **Croire une stratégie à la force de sa preuve d'origine (R580, [résultat](../experiments/world_rules_v1/FINDINGS.md)) :** hors des États-Unis, 2013-2025, les stratégies d'actions publiées dont l'étude était la plus nette gagnent plus ensuite : +0,15 de Sharpe par an (erreur 0,03) ; une confirmation sur d'autres marchés : +0,13 (0,04).
     Le partage optimisé de l'argent perd 0,10 : risque égal. Avant frais, actions seulement ; pour nos stratégies crypto, c'est supposé.
