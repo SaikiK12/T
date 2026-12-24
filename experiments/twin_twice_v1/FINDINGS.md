@@ -16,6 +16,22 @@ The word does not hang on it: with nothing added, with the grouping taken off, o
 - **The last years lost:** 2023 to September 2026 −1.62 bp a day (1.74), about 4% a year.
 - It is added to what the ordinary shares do, in reais, up or down. It does not stand in the place of cash.
 
+## For a buyer who had cash (added the same day)
+The numbers above are counted against the ordinary share of the same company. A buyer who comes with cash is paid by what the share bought does by itself. Followed alone, above the market (the average ordinary share of the companies that may be chosen), after the two orders ([output](results/cash.txt), `scripts/measure_twin_gap.py cash`):
+
+| bp a day of all the money (error) | Above the market | Above the ordinary share of the same company |
+|---|---:|---:|
+| **R586's shares, 1995 to September 2026** | **+2.39 (1.17), t 2.0** | +1.92 (0.81) |
+| 1995-2002 / 2003-07 / 2008-19 | +2.12 (2.16) / +1.12 (2.80) / −0.11 (2.02) | +2.16 / +1.90 / +1.74 |
+| 2020-26 / of which 2023-26 | +8.04 (2.36) / +8.02 (2.72) | +1.96 (2.16) / −1.62 (1.74) |
+| The shares read before R586 (learning) | +3.04 (1.18) | +6.10 (1.00) |
+
+- **The number told to the owner holds for cash:** 0.48 € a trading day, 6.0% or 120 € a year on 2,000 € (error 59), before 53 or 211 € of custody: +67 or −91 € left, beside 88 € for cash. It comes on top of what the average Brazilian ordinary share does, in reais, up or down. Still no stake.
+- **Seven tenths of it came from 2020-26,** when the rare shares held rose by 8.0 a day against the market and the ordinary shares of the same companies by 6.1. Nothing to be seen from 2008 to 2019 (−0.11, error 2.02).
+- **A place is close to heads or tails:** middle +107 bp, 52% above zero (262 places).
+- 1990-1993 is left out: in August 1993 the currency lost three zeros, and the move of one share alone crosses it.
+- An agent that had only the words wrote it again: +2.387 on 1995-2026, +358 bp a place. My first two tries gave +1.0 and +2.1: they followed the class that was the rare one on the day, not the share bought.
+
 ## What it says
 | | bp a day of all the money |
 |---|---:|
@@ -64,7 +80,7 @@ The word does not hang on it: with nothing added, with the grouping taken off, o
 | The ordinary share at its last trade instead of the middle of its quotes | +2.78 (0.86) |
 
 ## What it changes
-- **The paper lane TWIN4 takes this rule as its main book.** Both conditions of section 10 hold, as frozen and without the false gain: above the average rare share before costs, and above zero with dead shares sold 5,000 bp under. "Under the ordinary share" stays.
+- **The paper lane TWIN4 was to take this rule as its main book.** Both conditions of section 10 hold, as frozen and without the false gain: above the average rare share before costs, and above zero with dead shares sold 5,000 bp under. It was stopped before its freeze the same day: paper could not prove the gain of a cash buyer in less than four to twenty-eight years ([dossier](../../docs/methods/twin_prices.md)).
 - **The number to expect is +1.9 or less, not +5.98:** the shares of 1995-2026 gave 32% of the learning number, and nothing since 2023.
 - **Forecasts:** F672 PAYS, 0.46 → yes. F673 above zero, 0.82 → yes. F674 under beats above, 0.75 → yes. F675 above the average rare share, 0.86 → yes. F676 the last trade would add 0.2 or more, 0.70 → yes, +0.29.
 
@@ -73,6 +89,6 @@ The word does not hang on it: with nothing added, with the grouping taken off, o
 - **The recent years.** Three of the last four are under zero: chance (one error in all) or the end of it.
 - **Most of the net comes from days when a gap jumps.** The 46 largest were opened one by one beside the raw file: one wrong print (RAPT3, February 2013, back the next day), no other grouping. The smaller ones were not opened.
 - Dividends are not counted (against the rule: 0.5 to 1 bp a day, assumed); lots of 100 shares and Brazilian tax are not either.
-- A second program, written from the protocol's words before the freeze, gives the same 315 places and +3.831 (1.581) on the real files. It carries the same false gain: it follows the same sentence.
+- A second program, written from the protocol's words before the freeze, gives the same 315 places and +3.831 (1.581) on the real files. It carries the same false gain: it follows the same sentence. Without the added term it gives the corrected numbers too: +2.488 (0.847), +2.699 (0.818) without right days, +1.916 (0.808) on 1995-2026.
 
-Sources: `results/run.txt`, `results/run_trades.csv` (the single read); `results/after.txt` (after it, `scripts/measure_twin_gap.py after`); `results/count.txt`, `results/worlds.txt`, `results/learn.txt`, `results/access.txt`.
+Sources: `results/run.txt`, `results/run_trades.csv` (the single read); `results/after.txt` (after it, `scripts/measure_twin_gap.py after`); `results/cash.txt` (the buyer with cash, after it, `cash`); `results/count.txt`, `results/worlds.txt`, `results/learn.txt`, `results/access.txt`.

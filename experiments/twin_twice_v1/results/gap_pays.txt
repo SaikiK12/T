@@ -1,0 +1,8 @@
+formula, k 0.5% a day, S 1200, c 150, A 1: 1.75 bp a day a line watched, 5.82 a day held, 180 days held, 0.42 calls a year
+simulated, 400 lines, 20,000 days: 1.73, 5.91, 199, 0.37
+half-life in days | S | c | net a day held at two S | days held | gain / risk a year of one place
+139 | 1200 | 150 | 7.9 | 286 | 1.04
+139 | 3000 | 150 | 20.5 | 286 | 1.08
+60 | 800 | 100 | 12.2 | 123 | 1.59
+30 | 600 | 100 | 17.8 | 62 | 2.19
+15 | 400 | 100 | 22.7 | 31 | 2.96

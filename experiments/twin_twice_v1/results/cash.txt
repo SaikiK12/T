@@ -1,0 +1,39 @@
+Brazil, the shares of R586, five whole places, after costs, bp a day of all the money: above the market +3.28 (error 1.57, t +2.10); above the ordinary share of the same company +2.49 (error 0.85, t +2.94); the second counts the fall of that share under the market, -0.79 (error 1.72, t -0.46)
+   moves of a held share above 4,000 bp in a day: 18, sum +44929 bp of a place, largest [('1993-08-06', ('LAM 3', 'LAM 4'), -69365), ('1993-08-02', ('LAM 3', 'LAM 4'), 57132), ('1993-08-02', ('ITA 3', 'ITA 4'), 57132), ('2013-02-14', ('RAPT3', 'RAPT4'), -15635)]; without them, above the market +2.01 (error 1.22, t +1.65)
+   1990 to 1993: above the market +10.47 (error 10.67, t +0.98); without the moves above 4,000 bp -0.34 (error 5.37, t -0.06); the fall of the ordinary share -3.39 (error 11.96, t -0.28)
+   1995 to 2026: above the market +2.39 (error 1.17, t +2.04); without the moves above 4,000 bp +2.30 (error 1.20, t +1.91); the fall of the ordinary share -0.47 (error 1.29, t -0.37)
+   1995 to 2002: above the market +2.12 (error 2.16, t +0.98); without the moves above 4,000 bp +2.84 (error 2.11, t +1.35); the fall of the ordinary share +0.04 (error 2.43, t +0.02)
+   2003 to 2007: above the market +1.12 (error 2.80, t +0.40); without the moves above 4,000 bp -0.17 (error 2.99, t -0.06); the fall of the ordinary share +0.78 (error 3.38, t +0.23)
+   2008 to 2019: above the market -0.11 (error 2.02, t -0.05); without the moves above 4,000 bp -0.31 (error 2.08, t -0.15); the fall of the ordinary share +1.85 (error 2.17, t +0.85)
+   2020 to 2026: above the market +8.04 (error 2.36, t +3.40); without the moves above 4,000 bp +8.09 (error 2.42, t +3.34); the fall of the ordinary share -6.08 (error 2.55, t -2.39)
+   2023 to 2026: above the market +8.02 (error 2.72, t +2.94); without the moves above 4,000 bp +7.50 (error 2.78, t +2.70); the fall of the ordinary share -9.64 (error 2.79, t -3.45)
+   place by place: 315 places, +461 bp above the market on average, middle +127, above zero 53%, worst -12021, best +57858
+   those bought since 1995: 262 places, +358 bp above the market on average, middle +107, above zero 52%, worst -12021, best +14299
+   check: the sum of the places over 8844 days and five places gives +3.28 bp a day of all the money
+Brazil, shares read before R586, five whole places, after costs, bp a day of all the money: above the market +3.04 (error 1.18, t +2.59); above the ordinary share of the same company +6.10 (error 1.00, t +6.12); the second counts the fall of that share under the market, +3.07 (error 1.25, t +2.46)
+   moves of a held share above 4,000 bp in a day: 5, sum +16100 bp of a place, largest [('1998-09-23', ('TELB3', 'TELB4'), 7862), ('1998-09-24', ('TELB3', 'TELB4'), 5203), ('2008-04-10', ('TELB3', 'TELB4'), -5049), ('2024-07-26', ('CTSA3', 'CTSA4'), 4071)]; without them, above the market +2.81 (error 1.12, t +2.51)
+   1995 to 2026: above the market +3.04 (error 1.18, t +2.59); without the moves above 4,000 bp +2.81 (error 1.12, t +2.51); the fall of the ordinary share +3.07 (error 1.25, t +2.46)
+   1995 to 2002: above the market +2.42 (error 2.78, t +0.87); without the moves above 4,000 bp +1.72 (error 2.35, t +0.73); the fall of the ordinary share +3.19 (error 2.07, t +1.54)
+   2003 to 2007: above the market +4.19 (error 2.19, t +1.91); without the moves above 4,000 bp +4.37 (error 2.19, t +2.00); the fall of the ordinary share +1.60 (error 2.60, t +0.62)
+   2008 to 2019: above the market +3.73 (error 1.59, t +2.34); without the moves above 4,000 bp +3.62 (error 1.54, t +2.35); the fall of the ordinary share +1.00 (error 1.68, t +0.59)
+   2020 to 2026: above the market +1.69 (error 3.11, t +0.54); without the moves above 4,000 bp +1.54 (error 3.22, t +0.48); the fall of the ordinary share +7.65 (error 3.92, t +1.95)
+   2023 to 2026: above the market -4.81 (error 4.46, t -1.08); without the moves above 4,000 bp -6.24 (error 4.33, t -1.44); the fall of the ordinary share +12.73 (error 5.57, t +2.28)
+   place by place: 290 places, +412 bp above the market on average, middle +426, above zero 61%, worst -8488, best +10522
+   those bought since 1995: 290 places, +412 bp above the market on average, middle +426, above zero 61%, worst -8488, best +10522
+   check: the sum of the places over 7864 days and five places gives +3.04 bp a day of all the money
+Korea, every call in a place of 400 euros: 210 calls, 106 days held on average, after costs above the market +578 bp a call, middle +69, above zero 53%, worst -9571, best +15229; without the best three +410, without the best ten +148
+   moves as they are: a share held by the rule +7.52 bp a day above the market (error 2.03), before costs of 2.14; by distance under its habit two closes before:
+       -inf to -1500 bp: -27.5 (7.4); under the ordinary share as well -12.6 (5.1)
+      -1500 to  -800 bp: -6.8 (3.1); under the ordinary share as well +1.7 (2.8)
+       -800 to   800 bp: +2.2 (1.6); under the ordinary share as well +3.1 (1.5)
+        800 to  1500 bp: +10.1 (2.8); under the ordinary share as well +10.4 (2.8)
+       1500 to   inf bp: +6.4 (4.1); under the ordinary share as well +11.7 (5.4)
+   each move counted for 300 bp at most: a share held by the rule -2.96 bp a day above the market (error 1.34), before costs of 2.14; by distance under its habit two closes before:
+       -inf to -1500 bp: -39.7 (2.8); under the ordinary share as well -19.7 (3.1)
+      -1500 to  -800 bp: -13.3 (1.9); under the ordinary share as well -5.6 (2.1)
+       -800 to   800 bp: -5.3 (1.3); under the ordinary share as well -0.8 (1.4)
+        800 to  1500 bp: -3.9 (1.7); under the ordinary share as well +0.7 (2.0)
+       1500 to   inf bp: -12.8 (2.0); under the ordinary share as well -7.3 (2.8)
+   the part of its distance that a rare share takes back by itself in a day (distance cut at 1,500 bp, move at 300, both less their average of the day, five lines at least): all lines +0.52% (error 0.08); those above their habit +1.91% (error 0.18); those under it -0.33% (error 0.16)
+   years of paper to tell a net gain as large as in these years (5.4 bp a day held) from zero, two errors, half of the time: 4; four times out of five: 7
+   years of paper to tell a net gain half of it (2.7 bp a day held) from zero, two errors, half of the time: 14; four times out of five: 28

@@ -1,6 +1,6 @@
 # Twin prices: one company, two listed shares (dossier, opened 2026-12-23)
 
-**In one line:** the gap between two shares of one company wanders and comes slowly back, about half a percent of its distance a day on every market read. Near its habit nothing pays; far under it (800 bp or more) the rare share paid after costs in Brazil, mostly in shares that trade little, for whoever writes a price on the order. Bought only when it is also under the ordinary share, with whole places and cash, it paid again on Brazilian shares nobody had looked at (+2.5 bp a day of all the money, error 0.85). In Korea the first rule is undecided: it chose well, and all the rare shares fell together in 2026.
+**In one line:** the gap between two shares of one company wanders and comes slowly back, about half a percent of its distance a day on every market read. Near its habit nothing pays; far under it (800 bp or more) the rare share paid after costs in Brazil, mostly in shares that trade little, for whoever writes a price on the order. Bought only when it is also under the ordinary share, with whole places and cash, it paid again on Brazilian shares nobody had looked at (+2.5 bp a day of all the money, error 0.85; above the market, what a buyer with cash gets, +2.4, error 1.2 since 1995). In Korea the first rule is undecided. **Closed for our size on 2026-12-24:** custody eats Brazil at 2,000 €, and in Korea the gain sits in a few jumps that paper cannot prove.
 
 Register rows TWIN1 to TWIN8, methods M609 to M614, lanes R581 ([findings](../../experiments/twin_shares_v1/FINDINGS.md)), R582 ([findings](../../experiments/twin_brazil_v1/FINDINGS.md)), R583 ([findings](../../experiments/twin_memory_v1/FINDINGS.md)), R585 ([findings](../../experiments/twin_korea_v1/FINDINGS.md)), R586 ([findings](../../experiments/twin_twice_v1/FINDINGS.md)). An adaptive policy in the sense of [adaptive_policy.md](adaptive_policy.md): what is understood (the gap comes back), what is believed and renewed each day (its habit), what a move costs.
 
@@ -29,6 +29,26 @@ Against holding half of each, one change earns 2zS / 2 − c, and the mean wait 
 
 So a place held at a distance D earns about 0.005 × D a day before costs, less as the gap closes: 7 bp a day at 1,400 bp. That is the size to write in the next protocol, for any gap that nothing closes by a date.
 
+**What a gap pays someone with cash** (GAPS1, 2026-12-24; derived from William Bertram's cycle, simulated by `scripts/measure_twin_gap.py law`). Buy A standard deviations under the habit, sell at the habit, c for the two orders:
+
+  **wait from one call to the next T = √(2π)·I(A) ÷ k; days held H = √(2π)·∫₀ᴬ e^(u²/2)·Φ(−u) du ÷ k; net a day held = (A·S − c) ÷ H.**
+
+- **Checked:** k 0.5% a day, S 1,200 bp, c 150, A 1: 5.82 bp a day held by the formula, 5.91 simulated; 180 days held against 199; 0.42 call a year against 0.37 (the simulation looks once a day, so it buys and sells a little further out).
+- **The width pays the costs, the speed makes the proof.** At two standard deviations:
+
+| half of the gap comes back in | usual gap S | two orders | net a day held | days held | gain ÷ risk a year, one place |
+|---:|---:|---:|---:|---:|---:|
+| 139 days (all our twins) | 1,200 bp | 150 bp | 7.9 bp | 286 | 1.0 |
+| 139 | 3,000 | 150 | 20.5 | 286 | 1.1 |
+| 60 | 800 | 100 | 12.2 | 123 | 1.6 |
+| 30 | 600 | 100 | 17.8 | 62 | 2.2 |
+| 15 | 400 | 100 | 22.7 | 31 | 3.0 |
+
+  A gap 2.5 times as wide gives 2.6 times the gain and the same ratio to risk: it needs as many years to be told from chance. The ratio grows with the root of the speed and of the number of gaps that move apart from each other. These are gaps of a perfect model: one level for good, nothing else moving.
+- **The speed looks like one constant, about a twelfth a month, for gaps that no date closes** (a pattern in most of what we read, not a law): our twins 0.30 to 0.64% a day; British voting shares 1955-1970, 8.2% a month (Braggion, Giannetti, table read); American closed-end funds, half in 7.7 to 8.2 months (Dilip Patro, Louis Piccotti, Yangru Wu, 2017, [summary](https://ideas.repec.org/a/bla/jfnres/v40y2017i2p223-248.html) only); Korean preference shares 2000-2007, about 0.6% a day (Lee Woo-baek, table read).
+  **One study disagrees:** Sujung Choi, 2024, 107 Korean shares, 2009-2023: 0.05% a day over five days, no more than chance; the same regression on our rows of 2020-2026 gives 0.30%.
+- **So two families of gaps.** Those of opinion come back at that slow speed: only wide ones and many of them are worth a small account's orders. Those of plumbing (a conversion, a date) come back fast and are narrower than a private client's costs, unless the date is known and the gap is wide: mergers of two classes, wind-ups, tenders.
+
 **The memory of a gap** (learning, on the three markets already read, 2026-12-24; `scripts/measure_twin_gap.py`, [output](../../experiments/twin_twice_v1/results/gap_law.txt)). The usual move of a gap over h days is
 
   **s × h^H, with H near 1/3 from one day to six months:** 0.33 in Brazil on 1995-2026 (0.31 to 0.35 in each of four windows), 0.35 to 0.43 in Korea, 0.18 then 0.27 on the owner's pairs since 2020 (quote noise flattens the first days).
@@ -52,6 +72,8 @@ So a place held at a distance D earns about 0.005 × D a day before costs, less 
 | Carl Westerberg, Fabian Zetterberg, 2024 ([thesis](https://www.diva-portal.org/smash/get/diva2:1868382/FULLTEXT01.pdf)) | 24 Swedish pairs A and B, 2003-2023, before costs | the six pairs a small investor can sell short: 9.46% in 21 years in all; the others 2,175% on average, stale prices in my reading | read |
 | Paul Schultz, Sophie Shive, 2010 ([abstract](https://ideas.repec.org/a/eee/jfinec/v98y2010i3p524-549.html)) | American pairs | "appears to create abnormal profits after transactions costs" | abstract |
 | Fabio Braggion, Mariassunta Giannetti, 2017 ([paper](https://www.ecgi.global/sites/default/files/2026-10/fin-375-2013_changing_corporate_governance_norms_evidence_from_dual_class.pdf), table 7) | British shares with and without votes, 1955-1970, 191 months | per point of premium, the voting class earns 0.082 less a month over the next quarter (error 0.020): the premium closes by about a twelfth a month | table read |
+| Lee Woo-baek (이우백), about 2009 ([paper](https://kasba.or.kr/uploads/papers/NODE06081478.pdf), table 6) | 90 Korean pairs, 2000-2007, daily, five lags | the preference share takes back 0.6% of the gap a day, the ordinary one 0.3% the other way; about 0.27 of the 0.9 is the known bias of such a regression (from memory) | table read |
+| Sujung Choi (최수정), 2024 ([paper](https://koreascience.kr/article/JAKO202426857763427.page), table 4) | 107 Korean preference shares, 2009-2023 | the five lags of the gap add up to 0.05% a day; "effective for one day" | read |
 | John Paul Broussard, Mika Vaihekoski, 2022 ([paper](https://njb.fi/wp-content/uploads/2022/05/2_Broussard_Vaihekoski_1-22.pdf)) | Finnish gaps 1982-2018 | from 1993 "clearly lower and more stable" | parts |
 | Hang Seng Indexes, live since 22 July 2013 ([factsheet](https://www.hsi.com.hk/static/uploads/contents/en/dl_centre/factsheets/hscahsie.pdf), [note of 2021](https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/blog/content/20210914T000000.pdf)) | 163 Chinese companies listed in Shanghai or Shenzhen (A) and Hong Kong (H); each month the index moves to the cheaper class when the price ratio leaves 0.97 to 1.03: **parity as the habit, nothing learned** | 22 December 2021 to 30 September 2026, dollars, no dividend, no cost: +28.3%; the same companies in both classes by size +13.7%, H alone +26.3%, A alone +15.5% (probably counted in yuan). Against both classes +1.1 bp a day (error 1.4) | read; levels from the chart of [its page](https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hscahsi) |
 
@@ -79,6 +101,22 @@ Who gains without ever selling short? Dittmann, on two companies (above), and th
 - **The two memories tie there** (−0.03, error 1.14). How the order is passed was not tested: the quotes are guessed.
 - Critic, second program, facts on the lines that died: [room page](../reviews/room_20261222/twin_critic_and_second_program.md), sections 3 to 5.
 
+## What a buyer with cash gets, and why there is no paper lane (R584 stopped before its freeze, 2026-12-24)
+- **The speed of a gap is not the buyer's gain.** The paper lane was to be judged on the part of its distance a rare share takes back a day by itself, 85 Korean pairs, July 2020 to September 2026: 0.52% (error 0.08), told in two years with two chances out of three (made-up worlds, program not kept). A critic split it: on the shares above their habit alone 1.91% (0.18), on those under it −0.33% (0.16) ([output](../../experiments/twin_twice_v1/results/cash.txt)). It comes from the dear shares, which fall, and nobody here can sell them short.
+
+| Korea, move of the rare share above the market, bp a day (error) | as it is | each day counted for 300 bp at most |
+|---|---:|---:|
+| 1,500 bp or more above its habit | −27.5 (7.4) | −39.7 (2.8) |
+| within 800 bp of it | +2.2 (1.6) | −5.3 (1.3) |
+| 800 to 1,500 bp under | +10.1 (2.8) | −3.9 (1.7) |
+| 1,500 bp or more under | +6.4 (4.1) | −12.8 (2.0) |
+| **held by the rule (cheap twice, until the habit)** | **+7.5 (2.0), costs 2.1** | −3.0 (1.3) |
+
+- **The whole gain of a buyer is in days above 300 bp.** 210 calls of 400 €, 106 days each: +578 bp a call above the market after costs, middle +69, 53% above zero, worst −9,571, best +15,229; without the ten best +148.
+- **Paper cannot prove it in time:** if the gain is as large as on these years, 4 years for an even chance to see it at two errors, 7 for four chances out of five; at half the size 14 and 28 (with the noise of 2020-2026, days independent, every call taken). The money gate would refuse it anyway: 55% winners asked, 40% of loss at most, and one call fell 9,571 bp behind the market.
+- So nothing was frozen, and no Korean price after 2026-09-30 was opened. It opens again with a lower custody fee in Brazil, a larger capital, or the owner's yes to the one-input money rule (RULE1).
+- What a holder should know all the same: a rare share far above its habit gives back 27 bp a day. Who owns one sells it then.
+
 ## Data and access
 - **Brazil:** the exchange's yearly files since 1986, free, bid and ask of the close, dead companies included (`scripts/run_twin_brazil.py fetch`). Interactive Brokers opened the market on 2025-12-11: 0.07% a trade, and a monthly fee that its pages do not agree on: 5 dollars on the Irish branch's [price list](https://www.interactivebrokers.ie/en/pricing/other-fees.php), 20 on a [help page](https://www.interactivebrokers.co.uk/support/faq/content/trade-stocks-b3-brasil-bolsa-1187290199).
   That is 53 or 211 € a year: too much for 2,000 €, 0.5 or 2.1% of 10,000 €.
@@ -100,10 +138,10 @@ Who gains without ever selling short? Dittmann, on two companies (above), and th
 | a. Always in one of the two, places given to the pairs furthest from their habit, no short sale | **done, R581:** PAYS against half of each class, not proven against the liquid share |
 | a2. The rare class only when it is far under its habit (800 bp), against the most traded share | **done, R582 in Brazil:** PAYS after costs with a price on the order, mostly in shares that trade little |
 | a3. The same with a habit that never forgets | **done, R583:** PAYS, but 3.60 bp a day (error 1.10) less than the habit that learns on the same new years |
-| a2b. The rare share only when it is under its habit **and** under the ordinary share, five whole places bought with cash, held until the distance is gone | **done, R586 (TWIN8), on Brazilian shares nobody had looked at** (1990-1993, and those that trade 15,000 to 100,000 reais a day since 1995): PAYS, +2.49 (0.85) of all the money; main book of the paper lane |
-| a2c. In and out by the move the memory law expects, instead of a fixed 800 bp | not started; on paper beside a2b |
-| a4. a2 and a3 side by side on paper: the owner's pairs at the bid and ask of the day, Brazil and Korea from their files | **next, TWIN4;** more pairs first: the site has both classes of a dozen companies outside the 56 |
-| a5. a2 in Korea, 85 pairs, July 2020 to September 2026 | **done, R585:** UNDECIDED, +2.70 (2.36); joins the paper lane by the bar written before the read |
+| a2b. The rare share only when it is under its habit **and** under the ordinary share, five whole places bought with cash, held until the distance is gone | **done, R586 (TWIN8), on Brazilian shares nobody had looked at** (1990-1993, and those that trade 15,000 to 100,000 reais a day since 1995): PAYS, +2.49 (0.85) of all the money; +2.39 (1.17) above the market for a buyer with cash, 1995-2026 |
+| a2c. In and out by the move the memory law expects, instead of a fixed 800 bp | not started |
+| a4. a2 and a3 side by side on paper: the owner's pairs at the bid and ask of the day, Brazil and Korea from their files | **stopped before the freeze, TWIN4, R584:** paper cannot prove a cash buyer's gain in time (section above) |
+| a5. a2 in Korea, 85 pairs, July 2020 to September 2026 | **done, R585:** UNDECIDED, +2.70 (2.36) |
 | a6. a2 between Shanghai or Shenzhen and Hong Kong, 163 companies | **blocked for data (TWIN6), 2026-12-24:** a fresh market of the same kind, both classes traded a lot, broker open, but no source found that lets a program collect the prices: Shanghai's and Shenzhen's come with doubtful rights, Hong Kong's from sites whose terms or robots.txt forbid it. Hong Kong's index shows the version that learns nothing |
 | b. The dear class sold short: twice the gain, the company's risk gone, a loan to pay | not started; needs the cost of borrowing by line |
 | c. Orders that wait inside the spread instead of paying it | not started; needs a venue with a book (Xetra, Stockholm) |

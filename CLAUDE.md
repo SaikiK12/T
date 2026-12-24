@@ -490,6 +490,7 @@ not to add process.
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
   A rule that chooses between two things is counted against the one its holder would own without it, named in the PREREG
   (L142: +1.83 bp a day against half of each share class, which nobody holds; +0.67, error 0.91, against the ordinary one).
+  The number that decides is computed only on what its holder holds, and the page names who is paid by it (L146: a speed with t 6.9 came from dear shares that fall, which nobody here can sell).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
   - Does a file the lab holds already answer it, in under an hour of my own work?
   - What premise does it rest on, and has that premise been tested?
