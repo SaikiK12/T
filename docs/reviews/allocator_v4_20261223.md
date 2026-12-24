@@ -333,3 +333,14 @@ picks 2x under both tails, by a different rule (growth under a loss limit, with 
 - R508's book holds MEW and CHILLGUY after Hyperliquid stopped trading them (SIZING2's note). That was not audited.
 - Both fits are in sample, and neither is validated out of time. The calendar's outcome probabilities are still v3's.
 - README's index line for this review still quotes v4's +114.
+
+## Note added by the orchestrator (2026-12-24): the summer stress row is not a precise number
+- On GitHub's runner, the 122-day "summer 2026 regime" fit gives a pooled GPD shape xi of 0.518. The lab host gives
+  0.404. Both use the same 242 points and 24 exceedances, and the same numpy 2.3.5 and scipy 1.17.0. The AR(1)-GARCH
+  step converges to a different point.
+- On 122 days the tail is that poorly identified. Read the stress row as an illustration of a heavier summer tail,
+  not as a precise probability.
+- The default fit (297 priced days, R928) agrees across the two machines to 0.1%: 0.000635 against 0.0006345 a year
+  at 2x on the Kraken account.
+- `tests/test_allocv4.py` now checks the summer row against ranges (#189).
+

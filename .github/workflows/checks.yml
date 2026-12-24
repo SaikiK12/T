@@ -43,6 +43,13 @@ jobs:
           rustup toolchain install 1.90.0 --profile minimal
           .venv/bin/python -m lab engine --execute --state-dir "$RUNNER_TEMP/quant-builds" --run-id "build_${GITHUB_RUN_ID}_${GITHUB_RUN_ATTEMPT}"
           cargo test --locked --release --manifest-path engine/Cargo.toml
+      - name: Static fixtures at data-pool paths
+        # data/ is git-ignored. R924's frozen tests (tests/test_x_eueu.py, scripts/eueu_fetch.py) read Kraken's static
+        # contract list (symbols and listing dates, no market rows) at its data-pool path. Copy the committed fixture
+        # there unless a real pool is mounted.
+        run: |
+          mkdir -p data/allvenue_funding/kraken
+          [ -e data/allvenue_funding/kraken/contracts.csv ] || cp tests/fixtures/kraken_contracts_20261221.csv data/allvenue_funding/kraken/contracts.csv
       - name: Full Python gate
         # --require-pytest: a missing pytest fails the gate instead of skipping the pytest-style modules
         run: .venv/bin/python -m lab check --suite full --require-pytest --report "$RUNNER_TEMP/quant-full.json"
