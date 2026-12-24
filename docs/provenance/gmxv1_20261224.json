@@ -1,0 +1,191 @@
+{
+ "folder": "data/gmxv1_20261224",
+ "unit": "DYN2V1",
+ "status": "COMPLETE for Arbitrum: weeks assigned by block number against the exact first block of every week boundary (boundaries.json); within-week timestamps interpolated (sample median error 1,281 s), used only for within-week fields such as holding time",
+ "source": "GMX v1 Vault 0x489ee077994B6658eAfA855C308275EAd8097C4A on Arbitrum One, eth_getLogs and eth_getBlockByNumber / eth_getTransactionReceipt on the keyless public RPC https://arb1.arbitrum.io/rpc; Vault.sol from github.com/gmx-io/gmx-contracts (commit 65e62b62aade, 2021-09-22, the deployed event set, and master); Binance USD-M 1h monthly zips (data.binance.vision, .CHECKSUM verified) for LINKUSDT and UNIUSDT; pool klines_1h for BTC/ETH",
+ "scripts": [
+  "scripts/gmxv1_fetch.py",
+  "scripts/gmxv1_build.py",
+  "lab/gmxv1.py"
+ ],
+ "bounds": {
+  "start_s": 1627776000,
+  "end_s": 1690848000,
+  "start_block": 191471,
+  "end_block": 116911531,
+  "last_block": 116911530,
+  "ts_end_block": 1690848000,
+  "ts_last_block": 1690847999,
+  "ts_start_block": 1627776017
+ },
+ "requests_in_manifest": 3967,
+ "requests_by_method": {
+  "eth_getBlockByNumber": 2587,
+  "eth_getLogs": 1260,
+  "GET": 99,
+  "eth_getTransactionReceipt": 20,
+  "eth_blockNumber": 1
+ },
+ "http_429": 6,
+ "range_errors_halved": 37,
+ "data_cut": "every block < 116911531 (first block at 2023-08-01T00:00:00Z); Binance rows read with t >= 2021-08-01 and t < 2023-08-01 at read time: no 2020 row (gate-1 holdout), no row at or after 2026-10-01",
+ "recorded_utc": "2026-12-24T14:58:19Z",
+ "files": 3898,
+ "bytes": 1264561970,
+ "combined_sha256": "d45b9812d52a31a2d919c21ab2365115d09456c21c24d058fa7e0a4c7035f863",
+ "combined_rule": "sha256 over lines '<relative path> <sha256 of file>\\n' in sorted path order",
+ "subfolders": {
+  ".": {
+   "files": 3,
+   "bytes": 1809208
+  },
+  "checks": {
+   "files": 3,
+   "bytes": 4354
+  },
+  "cohorts": {
+   "files": 4,
+   "bytes": 66413
+  },
+  "decoded": {
+   "files": 3,
+   "bytes": 763954195
+  },
+  "klines": {
+   "files": 48,
+   "bytes": 1562774
+  },
+  "panel": {
+   "files": 3,
+   "bytes": 35659463
+  },
+  "raw": {
+   "files": 3831,
+   "bytes": 461332776
+  },
+  "source": {
+   "files": 3,
+   "bytes": 172787
+  }
+ },
+ "decode": {
+  "pages": 1222,
+  "logs": 3585310,
+  "by_event": {
+   "IncreasePosition": 1031061,
+   "UpdatePosition": 1138196,
+   "DecreasePosition": 745522,
+   "ClosePosition": 638387,
+   "LiquidatePosition": 32144
+  },
+  "topics_seen": [
+   "0x25e8a331a7394a9f09862048843323b00bdbada258f524f5ce624a45bf00aabb",
+   "0x2e1f85a64a2f22cf2f0c42584e7c919ed4abe8d53675cff0f62bf1e95a1c676f",
+   "0x2fe68525253654c21998f35787a8d0f361905ef647c854092430ab65f2f15022",
+   "0x73af1d417d82c240fdb6d319b34ad884487c6bf2845d98980cc52ad9171cb455",
+   "0x93d75d64d1f84fc6f430a64fc578bdd4c1e090e90ea2d51773e626d19de56d30"
+  ],
+  "changes": 1808727,
+  "by_kind": {
+   "increase": 1031061,
+   "close": 638387,
+   "decrease": 107135,
+   "liquidation": 32144
+  },
+  "head_events": 1776583,
+  "state_events": 1776583,
+  "unpaired_heads": 0,
+  "accounts": 109008,
+  "keys": 171309,
+  "index_tokens": {
+   "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 1267086,
+   "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": 410188,
+   "0xf97f4df75117a78c1a5a0dbb814af92458539fb4": 72919,
+   "0xfa7f8980b0f1e64a2062791cc3b0871572f1f7f0": 58534
+  },
+  "collateral_tokens": {
+   "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 718666,
+   "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8": 692344,
+   "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": 222486,
+   "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": 48538,
+   "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1": 47040,
+   "0xf97f4df75117a78c1a5a0dbb814af92458539fb4": 39793,
+   "0xfa7f8980b0f1e64a2062791cc3b0871572f1f7f0": 33141,
+   "0x17fc002b466eec40dae837fc4be5c67993ddbd6f": 5249,
+   "0xaf88d065e77c8cc2239327c5edb3a432268e5831": 1035,
+   "0xfea7a6a0b346362bf88a9e4a88416b77a57d6c2a": 435
+  },
+  "first_ts": 1630368000,
+  "last_ts": 1690847814,
+  "week_assignment": "by block number against the exact first block of each week boundary",
+  "events_changed_week_vs_interpolated_ts": 5799,
+  "events_changed_week_share": 0.0032061223169665737,
+  "timestamps_clamped_into_exact_week": 5799,
+  "rows_exact_ts": 182
+ },
+ "panel": {
+  "rows": 485380,
+  "accounts": 109008,
+  "weeks": 100,
+  "first_week_from": 1630368000,
+  "last_week_to": 1690848000,
+  "boundary_marks": 307599,
+  "rows_without_change": 192495,
+  "symbols": {
+   "BTCUSDT": 410188,
+   "ETHUSDT": 1267086,
+   "LINKUSDT": 72919,
+   "UNIUSDT": 58534
+  }
+ },
+ "cohorts": {
+  "ranked_accounts": 25205,
+  "weeks_ranked": 88,
+  "first_ranked_week": 12,
+  "membership_rows": 4631,
+  "members_distinct": 672,
+  "decision_weeks": 88,
+  "cohort_return_rows": 2197,
+  "universe_size_median": 6080.0,
+  "top_size_median": 61.5
+ },
+ "checks": {
+  "a_realised_vs_recon": {
+   "decreases_and_closes": 745522,
+   "match_share": 0.9970074659097921,
+   "mismatch": 2231,
+   "mismatch_profit_zeroed_min_profit_rule": 2231,
+   "mismatch_other": 0,
+   "tolerance": "max(0.01 USD, 1e-6 x sizeDelta)"
+  },
+  "state_identities": {
+   "increase_collateral_share": 1.0,
+   "increase_size_share": 1.0,
+   "decrease_size_share": 1.0
+  },
+  "b_receipts": {
+   "sampled": 20,
+   "equal": 20
+  },
+  "timestamps": {
+   "method": "interpolated between exact grid blocks; exact where a block was fetched",
+   "grid_blocks": 709,
+   "sample": 120,
+   "abs_err_median_s": 1280.5,
+   "abs_err_p90_s": 4336.1,
+   "abs_err_max_s": 13105.0,
+   "share_within_600s": 0.4166666666666667,
+   "share_within_3600s": 0.8416666666666667,
+   "rows_exact": 182,
+   "rows": 1808727
+  },
+  "d_holding_label": {
+   "cohort_accounts": 672,
+   "with_closed_positions": 670,
+   "median_hold_under_1h": 36,
+   "share_under_1h": 0.05357142857142857,
+   "all_accounts_share_under_1h": 0.4795187060293247,
+   "filtered_on": false
+  }
+ }
+}
