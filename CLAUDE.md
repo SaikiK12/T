@@ -61,6 +61,8 @@ chain below.
 - "Prendre un pied en arrière… plutôt visé à savoir ce qu'on a pas fait, ce qui pourrait être le plus judicieux à faire en ce moment… Qu'est-ce que les personnes qui
   réussissent font justement ?… des frais qui sont hyper bas. Et au final, qu'est-ce qui marcherait ?" (2026-12-24 15:11; step 2 of the chain)
 
+- "Il y a pas mieux… mais qui ne serait pas régi [par] la chance… Je pense que tu te mets des limitations dans la tête." (2026-12-24 21:03; step 2, L152)
+
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
 
@@ -358,7 +360,7 @@ not to add process.
    kept so my choices can be scored against a naive pick later. A due read (a frozen date) is an obligation, not a
    choice. The table opens with what those who succeed do, what separates us from them (cost, speed, access, number of bets) and the cheapest thing that removes it; when a cost falls, with every
    idea that costs had killed, its gain before costs in the last year beside the new cost, **and beside the cost of trading it less often** (L149: a hedge once a day instead of every hour; a slow rhythm is read at all its starting hours) (L148: I tested a fading idea while R300, which never faded, was in the same table). Then (one sentence, written down):
-   - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea.
+   - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea. Beside it, one limit that is only mine (a size, a kind of order, a slow clock, one account per leg) and what it would take to measure it (L152: at the owner's 50 dollars a leg the carry book costs half of what the lab had charged).
    - Pick the work that moves it.
    - Pick a lens from the list below that I did not use last session.
    - No venue and no family three sessions in a row unless I write why it still binds.

@@ -31,3 +31,5 @@ A second program, written from the page alone, gives the same table to the secon
 
 ## Forecasts
 F781 (PAYS, 0.45): no. F782 (NOT, 0.25): yes. I leaned to the written rule; reasons 1 and 2 of "It failed because" were the right ones.
+
+Note: the stamp "22:10Z" of F781-F784 is a typing error; they were written and pushed at 21:54 UTC (2654fb7a0), before the read.
