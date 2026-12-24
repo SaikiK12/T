@@ -1,0 +1,5 @@
+cold   opening 0.6 of the price, spread 0.5, fall a month 0.3: mean gain  +0.34%, euros a year    -61 | {'CEILING BELOW': '80%', 'NO': '40%', 'PAYS': '0%', 'UNDECIDED': '0%'}
+flat   opening 0.8 of the price, spread 0.7, fall a month 0.25: mean gain  +6.68%, euros a year   +167 | {'CEILING ABOVE': '1%', 'CEILING BELOW': '33%', 'NO': '1%', 'PAYS': '33%', 'UNDECIDED': '0%'}
+mixed  opening 1.0 of the price, spread 0.8, fall a month 0.25: mean gain +15.97%, euros a year   +543 | {'CEILING ABOVE': '4%', 'CEILING BELOW': '13%', 'PAYS': '75%', 'UNDECIDED': '0%'}
+warm   opening 1.2 of the price, spread 0.9, fall a month 0.2: mean gain +32.13%, euros a year  +1232 | {'CEILING ABOVE': '10%', 'CEILING BELOW': '5%', 'PAYS': '91%', 'UNDECIDED': '0%'}
+hot    opening 1.6 of the price, spread 0.9, fall a month 0.15: mean gain +57.60%, euros a year  +2327 | {'CEILING ABOVE': '21%', 'CEILING BELOW': '1%', 'PAYS': '98%', 'UNDECIDED': '0%'}

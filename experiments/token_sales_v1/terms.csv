@@ -1,0 +1,169 @@
+part,platform,slug,ticker,sale_end,price,schedule,key,listed,asked,raised,source
+FLOOR,BSCStation,metavirus,MVT,2024-10-01,0.05,50 months vesting,coingecko:metavirus,,,,chainbroker.io/projects/metavirus
+FLOOR,Coin Terminal,pett-ai,AIP,2024-10-03,0.0005,"50% tge, 2 months vesting",base:0x02d4f76656c2b4f58430e91f8ac74896c9281cb9,,,,chainbroker.io/projects/pett-ai
+FLOOR,Coin Terminal,dogin-hood,DOGIN,2024-10-04,0.0028,100% unlocked,solana:DoGinuF39MGaxJDeJ3QDk4qd2vXwkYf5TDYpkdpYjip,2024-11-05,,,chainbroker.io/projects/dogin-hood
+FLOOR,ChainGPT Pad,storm-trade,STORM,2024-10-15,0.012,"15% tge, 6 months vesting",ton:EQBsosmcZrD6FHijA7qWGLw5wo_aH8UN435hi935jJ_STORM,2024-10-16,,,chainbroker.io/projects/storm-trade
+FLOOR,BSCStation,mey-network,MEY,2024-11-07,0.022,"35% tge, 1 month cliff, 2 months daily vesting",base:0x8bFAc1b375bf2894D6F12fb2Eb48B1C1a7916789,2024-11-09,,,chainbroker.io/projects/mey-network
+FLOOR,Seedify,agents-ai,AGENT,2024-11-12,0.001,100% unlocked,coingecko:agents-ai,,,,chainbroker.io/projects/agents-ai
+FLOOR,Coin Terminal,ai-agent-layer,AIFUN,2024-11-13,0.0066,"50% tge, 3 months daily vesting",base:0xbdf317f9c153246c429f23f4093087164b145390,2024-11-14,,,chainbroker.io/projects/ai-agent-layer
+FLOOR,Red Kite,unirouter,URO,2024-11-14,0.025,"50% tge, 6 months vesting",coingecko:unirouter,2024-11-15,,,chainbroker.io/projects/unirouter
+FLOOR,Coin Terminal,microgpt,MICRO,2024-11-18,0.0035,"20% tge, 4 months vesting",coingecko:micro,2024-11-20,,,chainbroker.io/projects/microgpt
+FLOOR,ChainGPT Pad,kima-network,KIMA,2024-11-22,0.214,"15% tge, 9 months vesting",arbitrum:0x94fcd9c18f99538c0f7c61c5500ca79f0d5c4dab,2024-11-26,,,chainbroker.io/projects/kima-network
+FLOOR,ChainGPT Pad,plena-finance,PLENA,2024-11-24,0.017,"20% tge, 4 months vesting",bsc:0xf54b110b84ab2033330ed64c645a136ef0dde683,2024-11-27,,,chainbroker.io/projects/plena-finance
+FLOOR,Coin Terminal,rwa-inc,RWA,2024-11-24,0.01,"25% tge, 3 months cliff, 6 months vesting",base:0xE2B1dc2D4A3b4E59FDF0c47B71A7A86391a8B35a,2024-11-25,,,chainbroker.io/projects/rwa-inc
+FLOOR,Coin Terminal,ready,READY,2024-11-25,0.018,"20% tge, 6 months vesting",solana:HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd,2024-11-26,,,chainbroker.io/projects/ready
+FLOOR,Coin Terminal,polar-fighters,PFT,2024-11-26,1,"15% tge, 5 months vesting",,2024-11-27,,,chainbroker.io/projects/polar-fighters
+FLOOR,Red Kite,zimabank,ZIMA,2024-11-26,0.3,"30% tge, 3 months daily vesting",,,,,chainbroker.io/projects/zimabank
+FLOOR,Coin Terminal,moongate,MGT,2024-11-27,0.04,"20% tge, 8 months vesting",bsc:0x3c6256f234ba638e5883c46b3fedb00ea2e66b8a,2024-11-28,,,chainbroker.io/projects/moongate
+FLOOR,ChainGPT Pad,shieldeum,SDM,2024-11-27,0.009,"10% tge, 2 months cliff, 6 months vesting",bsc:0x516f8a1fb458ebdcfd0f544ff85c69c1c0ebc31d,2024-11-28,,,chainbroker.io/projects/shieldeum
+FLOOR,Coin Terminal,ink-finance,QUILL,2024-11-30,0.6,"20% tge, 4 months cliff, 10% monthly",coingecko:ink-finance,2024-12-02,,,chainbroker.io/projects/ink-finance
+FLOOR,ChainGPT Pad,altcoinist,ALTT,2024-12-04,0.018,100% unlocked,base:0x1B5cE2a593a840E3ad3549a34D7b3dEc697c114D,2024-12-04,,,chainbroker.io/projects/altcoinist
+FLOOR,Coin Terminal,sui-agents,SUIAI,2024-12-05,0.04,"50% tge, 2 months vesting",ethereum:0xd19b72e027cd66bde41d8f60a13740a26c4be8f3,2024-12-06,,,chainbroker.io/projects/sui-agents
+FLOOR,Seedify,otto,OTTO,2024-12-06,0.0007,100% unlocked,base:0x62Ff28a01AbD2484aDb18C61f78f30Fb2E4A6fDb,2024-12-09,,,chainbroker.io/projects/otto
+FLOOR,Coin Terminal,stage,SRAGE,2024-12-10,0.00125,"15% tge, 6 months vesting",,2024-12-11,,,chainbroker.io/projects/stage
+FLOOR,Coin Terminal,earnm,EARNM,2024-12-11,0.015,"10% tge, 2 months cliff, 8 months vesting",polygon:0xaeb3dd897ade187b9f9e4c491bc7a81f69f7093e,2024-12-19,,,chainbroker.io/projects/earnm
+FLOOR,Coin Terminal,casper-ai,AIAGENT,2024-12-12,0.0028,"35% tge, 5 months vesting",bsc:0xadcdbcb0db9edf31509971f64f0a8e0fc53b384d,2024-12-13,,,chainbroker.io/projects/casper-ai
+FLOOR,Seedify,super-meme,SPR,2024-12-13,0.015,"50% tge, 50% in 2 months",base:0x77184100237e46b06cd7649abf37435f5d5e678b,2024-12-17,,,chainbroker.io/projects/super-meme
+FLOOR,Coin Terminal,sui-desci-agents,DESCI,2024-12-16,0.0049,"25% tge, 4 months vesting",ethereum:0xaec613188b1e178d42a05d352044d54854c3196a,2024-12-17,,,chainbroker.io/projects/sui-desci-agents
+FLOOR,Seedify,peacepal-ai,PEACE,2024-12-17,0.00099,"50% tge, 2 months cliff, rest 50%",base:0xc2eeca228ebac45c339cc5e522dd3a10638155f1,2024-12-19,,,chainbroker.io/projects/peacepal-ai
+FLOOR,Coin Terminal,welf,WELF,2024-12-17,0.36,"30% tge, 3 months daily vesting",ethereum:0x2a92525fda8d3ab481f8e2a913b64b64bd1c9fdd,2024-12-19,,,chainbroker.io/projects/welf
+FLOOR,Red Kite,eywa,EYWA,2024-12-18,0.07,"15% tge, 12 months vesting",ethereum:0x8cb8c4263eb26b2349d74ea2cb1b27bc40709e12,2024-12-20,,,chainbroker.io/projects/eywa
+FLOOR,ChainGPT Pad,fomo,FOMO,2024-12-18,0.00025,"20% tge, 4 months vesting",solana:ZxBon4vcf3DVcrt63fJU52ywYm9BKZC6YuXDhb3fomo,2024-12-20,,,chainbroker.io/projects/fomo
+FLOOR,ChainGPT Pad,ithaca-protocol,ITHACA,2024-12-18,0.035,"40% tge, 2 months cliff, 3 months vesting",coingecko:ithaca-protocol,2024-12-19,,,chainbroker.io/projects/ithaca-protocol
+FLOOR,Coin Terminal,ai-voice-agents,AIVA,2024-12-19,0.022,"25% tge, 1 month cliff, 4 months daily vesting",base:0xbdb0e1c40a76c5113a023d685b419b90b01e3d61,2024-12-20,,,chainbroker.io/projects/ai-voice-agents
+FLOOR,BSCStation,vameon,VON,2024-12-23,1.9e-05,"16.66% tge, then 16.66% monthly",bsc:0xa4c3497b57c8b6d510f3707a1e9694fd791f45fb,2024-12-24,,,chainbroker.io/projects/vameon
+FLOOR,Coin Terminal,sentient-ai,SETAI,2024-12-27,0.02,"40% tge, 3 months vesting",bsc:0x5f2ad0a281ea15515c8feff8421cb968cbfe9ae4,2024-12-30,,,chainbroker.io/projects/sentient-ai
+FLOOR,BSCStation,qorbi-world,QORBI,2024-12-29,0.02,"15% tge, 3 months cliff, 6 months vesting",,2024-12-30,,,chainbroker.io/projects/qorbi-world
+FLOOR,Coin Terminal,pump-ai,PUMPAI,2025-01-02,0.005,"15% tge, 6 months vesting",solana:7vsKatZ8BAKXXb16ZZMJyg9X3iLn8Zpq4yBPg8mWBLMd,2025-01-03,,,chainbroker.io/projects/pump-ai
+FLOOR,ChainGPT Pad,coti-ai-agents,COAI,2025-01-03,0.0013,"40% tge, 3 months vesting",base:0x9880dc78d805f71fc761ce2dafd384ddbd26cec3,,,,chainbroker.io/projects/coti-ai-agents
+FLOOR,Red Kite,arkefi,RKFI,2025-01-04,0.02,"15% tge, 6 months vesting",avax:0x65fda84473084ba2cca8452883e6ea3561092234,2025-01-08,,,chainbroker.io/projects/arkefi
+FLOOR,Coin Terminal,sui-depin,SUIDEPIN,2025-01-04,0.0026,"50% tge, 2 months vesting",solana:CmRWGQAdDgDb7dPyDqUZNagLg2s4hn9tUeEiyFfiQgjZ,2025-01-06,,,chainbroker.io/projects/sui-depin
+FLOOR,Coin Terminal,aipump,AIPUMP,2025-01-06,0.006,"20% tge, 6 months vesting",base:0xfbecd19292b1effeaa7b2e61f5101ddb6744a1fb,2025-01-07,,,chainbroker.io/projects/aipump
+FLOOR,Seedify,defai,DEFAI,2025-01-10,0.0005,100% unlocked,base:0xf857b2764095b9a5f57c3e71f82f297fe4e45334,2025-01-14,,,chainbroker.io/projects/defai
+FLOOR,Coin Terminal,synthr,SYNTH,2025-01-13,0.023,"20% tge, 4 months vesting",,2025-01-14,,,chainbroker.io/projects/synthr
+FLOOR,ChainGPT Pad,xyro,XYRO,2025-01-13,0.022,"15% tge, 6 months daily vesting",ethereum:0x4eddb15a0abfa2c349e8065af9214e942d9a6d36,2025-01-23,,,chainbroker.io/projects/xyro
+FLOOR,ChainGPT Pad,chain-aware,AWARE,2025-01-15,0.035,"40% tge, 4 months daily vesting",bsc:0xcf221109f45854ac52159420c543757fe84c113a,2025-01-21,,,chainbroker.io/projects/chain-aware
+FLOOR,Coin Terminal,sui-rwa,SUIRWA,2025-01-18,0.018,"35% tge, 3 months vesting",solana:55bfLJQeYwPdUui7W34G4Ka4BM6Pg3DxZNPZfeJJj3hz,2025-01-20,,,chainbroker.io/projects/sui-rwa
+FLOOR,Coin Terminal,ondo-defai,ONDOAI,2025-01-23,0.003,"25% tge, 1 month cliff, 3 months linear vesting",ethereum:0xfa1b1f13080857bf373de0de93970c96d2c29fd0,2025-01-24,,,chainbroker.io/projects/ondo-defai
+FLOOR,ChainGPT Pad,lympid,LYP,2025-01-24,0.12,"50% tge, 2 months vesting",base:0x4837b18a6d7af6159c8665505b90a2ed393255e0,2025-01-24,,,chainbroker.io/projects/lympid
+FLOOR,Coin Terminal,socialgrowai,GROWAI,2025-01-24,0.01,"25% tge, 6 months vesting",ethereum:0x1c9b158e71bc274ea5519ca57a73e337cac72b3a,2025-01-25,,,chainbroker.io/projects/socialgrowai
+FLOOR,Coin Terminal,aivalanche-defai-agent,AVAXAI,2025-01-26,0.0026,"35% tge, 3 months vesting",avax:0x8c8d2a7d8d9cf26f5ee1bbfc0ba56e93f4a4a7ac,2025-02-05,,,chainbroker.io/projects/aivalanche-defai-agent
+FLOOR,Coin Terminal,global-depin-chain,DEEPSEEK,2025-01-31,0.0026,"25% tge, 3 months vesting",base:0x81a382272Bd2BeC1f3F9FDAb5763a500Cbd8EBAD,2025-01-31,,,chainbroker.io/projects/global-depin-chain
+FLOOR,Seedify,pindora,LUCIA,2025-02-05,0.005,100% unlocked,coingecko:lucia,,,,chainbroker.io/projects/pindora
+FLOOR,Seedify,estatex,ESX,2025-02-07,0.00295,"10% tge, 4 months cliff, 9 months vesting",base:0x6a72d3a87f97a0fee2c2ee4233bdaebc32813d7a,2025-06-19,,,chainbroker.io/projects/estatex
+FLOOR,Coin Terminal,berafi,BERAFI,2025-02-12,0.00085,"20% tge, 3 months vesting",coingecko:berafi,2025-02-13,,,chainbroker.io/projects/berafi
+FLOOR,ChainGPT Pad,honeyfun-ai,AIBERA,2025-02-12,0.0375,"35% tge, 3 months vesting",coingecko:honeyfun-ai,2025-04-02,,,chainbroker.io/projects/honeyfun-ai
+FLOOR,Seedify,mind-ai,MAI,2025-02-18,0.01,"40% tge, 2 months vesting",coingecko:mai,2025-02-20,,,chainbroker.io/projects/mind-ai
+FLOOR,Red Kite,nitrodome,NTD,2025-03-02,0.09,"33% tge, 4 months vesting",,,,,chainbroker.io/projects/nitrodome
+FLOOR,Coin Terminal,agentwood,AWS,2025-03-03,0.028,"40% tge, 3 months vesting",base:0xcB6ab91007fE165c81B1e672007361Cce9995fd1,2025-03-05,,,chainbroker.io/projects/agentwood
+FLOOR,BSCStation,kayen-protocol,KAYEN,2025-03-06,0.1136,"25% tge, 2 months cliff, 4 months vesting",,2025-03-10,,,chainbroker.io/projects/kayen-protocol
+FLOOR,BSCStation,grindery,GX,2025-03-12,0.039,"20% tge, 6 months vesting",ethereum:0x8730762cad4a27816a467fac54e3dd1e2e9617a1,2025-03-12,,,chainbroker.io/projects/grindery
+FLOOR,Seedify,iagent,AGNT,2025-03-12,0.035,"40% tge, 2 months vesting",base:0x521eBB84EA82eE65154B68EcFE3a7292fb3779D6,2025-03-18,,,chainbroker.io/projects/iagent
+FLOOR,Red Kite,functionland,FULA,2025-03-17,0.0045,"15% tge, 4 months vesting",base:0x9e12735d77c72c5c3670636d428f2f3815d8a4cb,2025-03-18,,,chainbroker.io/projects/functionland
+FLOOR,Coin Terminal,slingshot,SLING,2025-03-17,0.01,"1/3 tge, 1/3 monthly",coingecko:slingshot-2,2025-03-18,,,chainbroker.io/projects/slingshot
+FLOOR,Seedify,stable-jack,JACK,2025-03-28,0.2,100% unlocked,avax:0x3fe4902b275caf603c46c81f3d921bb8515b5bc0,2025-04-03,,,chainbroker.io/projects/stable-jack
+FLOOR,BSCStation,kibble,KIB,2025-03-29,0.017,"25% tge, 25% monthly",,,,,chainbroker.io/projects/kibble
+FLOOR,Coin Terminal,wave,WAV,2025-03-29,0.02,"20% tge, 2 months cliff, 4 months vesting",coingecko:wave,2025-03-31,,,chainbroker.io/projects/wave
+FLOOR,Coin Terminal,pixel-ai,PIXAI,2025-05-09,5e-05,100% unlocked,,2025-05-12,,,chainbroker.io/projects/pixel-ai
+FLOOR,Coin Terminal,aisui,SUIAGENT,2025-05-13,0.0015,"50% tge, 2 months vesting",sui:0xd31630377c445d5e3e4812310452e8a09eef4c1f5616fb12d2912b9173c622ef::suiagent::SUIAGENT,2025-05-14,,,chainbroker.io/projects/aisui
+FLOOR,Coin Terminal,rwa-depin-protocol,SUIRWAPIN,2025-05-14,0.007,"30% tge, 6 months vesting",sui:0xa784ee99f7ed95f19a1a8dba8f3953cd2f92be2d721f379fa1dc4e1f488f2364::suirwapin::SUIRWAPIN,2025-05-15,,,chainbroker.io/projects/rwa-depin-protocol
+FLOOR,Coin Terminal,ai-dev-agent,AIDEV,2025-05-20,0.0037,"40% tge, 3 months vesting",base:0x62039061c366433e6d075b78905681c19795313c,2025-05-21,,,chainbroker.io/projects/ai-dev-agent
+FLOOR,Coin Terminal,rwalayer,VIRTUALAI,2025-05-25,0.003,"40% tge, 3 months vesting",,,,,chainbroker.io/projects/rwalayer
+FLOOR,Coin Terminal,pitch-lucy-ai,LUCYAI,2025-05-26,0.001,"50% tge, 1 months daily vesting",coingecko:pitch-lucy-ai,2025-05-28,,,chainbroker.io/projects/pitch-lucy-ai
+FLOOR,Red Kite,akarun,AKA,2025-05-28,0.009,"20% tge, 2 months vesting",,,,,chainbroker.io/projects/akarun
+FLOOR,Coin Terminal,zorobotics,ZORO,2025-06-10,0.09,"25% tge, 6 months vesting",bsc:0x0d4d3c739e2fdf82c7ce2a9e450e208e5330a237,2025-06-10,,,chainbroker.io/projects/zorobotics
+FLOOR,Coin Terminal,wagmi-hub,INFOFI,2025-06-21,0.003,"15% tge, 3 months daily vesting",coingecko:wagmi-hub,2025-06-30,,,chainbroker.io/projects/wagmi-hub
+FLOOR,Coin Terminal,favrr,FAVRR,2025-06-24,0.002,"50% tge, 3 months vesting",,,,,chainbroker.io/projects/favrr
+FLOOR,Red Kite,rank-trading,RAN,2025-06-24,0.002,"25% tge, 6 months vesting",bsc:0x978ab3d5a5c39bcbb2a15f2ad324187dd7cbf952,,,,chainbroker.io/projects/rank-trading
+FLOOR,BSCStation,timeworx,TIX,2025-06-25,0.0275,"40% tge, 10% monthly vesting",coingecko:timeworx,,,,chainbroker.io/projects/timeworx
+FLOOR,Red Kite,dkloud,DKT,2025-06-29,0.027,"30% tge, 6 months vesting",,2025-06-30,,,chainbroker.io/projects/dkloud
+FLOOR,BSCStation,t3rn,TRN,2025-07-16,0.5,100% unlocked,coingecko:t3rn,2025-07-17,,,chainbroker.io/projects/t3rn
+FLOOR,Coin Terminal,grand-gangsta-city,GGC,2025-07-18,0.006,"40% tge, 6 months vesting",coingecko:grand-gangsta-city,2025-07-23,,,chainbroker.io/projects/grand-gangsta-city
+FLOOR,Coin Terminal,soulbound-tv,SBX,2025-07-25,0.03,"20% tge, 6 months vesting",,2025-07-25,,,chainbroker.io/projects/soulbound-tv
+FLOOR,Coin Terminal,keetaai,KEETA,2025-07-31,0.0018,"50% tge, 3 months vesting",,,,,chainbroker.io/projects/keetaai
+FLOOR,BSCStation,punkvism,PVT,2025-08-04,0.00263,"8% tge, 30 months vesting",solana:8UKuetxWnpC9Po9Mpf3ptT2wEvkqg9GxZWnnx4VPhpeD,2025-08-05,,,chainbroker.io/projects/punkvism
+FLOOR,Coin Terminal,chips,CHIPS,2025-08-12,0.012,"50% tge, rest in 1 month",,2025-08-12,,,chainbroker.io/projects/chips
+FLOOR,Seedify,paradise-tycoon,MOANI,2025-08-22,0.0022,"40% tge, 3 months cliff, 8 months vesting",avax:0xeec951bfdeb358371a19512c6c33cdd840d47db0,,,,chainbroker.io/projects/paradise-tycoon
+FLOOR,Seedify,newera-finance,NERA,2025-09-02,0.005,"30% tge, 2 months cliff, 5 months vesting",bsc:0x2405bcc008021f792b80c65fb73f8c86525c3be3,2025-09-03,,,chainbroker.io/projects/newera-finance
+FLOOR,BSCStation,aiquant,AIQ,2025-09-16,0.05,100% unlocked,base:0x3131b29a1158792b29821166dff0bfa38efee335,2025-09-16,,,chainbroker.io/projects/aiquant
+FLOOR,Coin Terminal,project-merlin,MRLN,2025-09-16,0.05,100% unlocked,arbitrum:0x0b3547cd0e14e7d42f8921b0c370fdfd708bff6c,2025-09-16,,,chainbroker.io/projects/project-merlin
+FLOOR,Coin Terminal,ilayer,ILR,2025-09-23,0.014,"30% tge, 6 months vesting",,,,,chainbroker.io/projects/ilayer
+FLOOR,Seedify,kvants,KVAI,2025-09-23,0.015,"25% tge, 1 month cliff, 4 months daily vesting",,,,,chainbroker.io/projects/kvants
+FLOOR,Coin Terminal,bybarter,BYB,2025-09-24,0.028,"20% tge, 4 months vesting",,,,,chainbroker.io/projects/bybarter
+FLOOR,Coin Terminal,extsy,XTSY,2025-09-30,0.35,100% unlocked,,,,,chainbroker.io/projects/extsy
+FLOOR,Coin Terminal,cirrca,CIRRCA,2025-10-09,0.02,100% unlocked,,,,,chainbroker.io/projects/cirrca
+FLOOR,ChainGPT Pad,whitebridge,WBAI,2025-10-12,0.01,"20% tge, 6 months vesting",bsc:0x635d44f246156ed1080cb470877256c847673f19,2025-10-15,,,chainbroker.io/projects/whitebridge
+FLOOR,Coin Terminal,artery-chain,ARTERY,2025-10-30,0.003,"30% tge, 4 months vesting",,,,,chainbroker.io/projects/artery-chain
+FLOOR,Coin Terminal,adix,ADIX,2025-11-11,0.0003,"20% tge, 4 months vesting",bsc:0x020766ddfc022c26bd30ced6efd2ba8062dd7bac,2025-11-11,,,chainbroker.io/projects/adix
+FLOOR,Coin Terminal,zkstable,PRIVACY,2025-11-11,0.003,"33% tge, 3 months vesting",,,,,chainbroker.io/projects/zkstable
+FLOOR,ChainGPT Pad,planck-network,PLANCK,2025-11-12,0.2,"25% tge, 3 months vesting",bsc:0x004d50b3fc784b580531d8e8615aa96cf7fbb919,2025-11-11,,,chainbroker.io/projects/planck-network
+FLOOR,Coin Terminal,blink-galaxy,BG,2025-11-14,0.008,"20% tge, 3 months cliff, 12 months vesting",coingecko:blink-galaxy,2025-11-14,,,chainbroker.io/projects/blink-galaxy
+FLOOR,Coin Terminal,finsteco,FNST,2025-11-18,0.09,"10% tge, 9 months vesting",,2025-11-18,,,chainbroker.io/projects/finsteco
+FLOOR,ChainGPT Pad,bitdealer,BIT,2025-11-20,0.035,100% unlocked,solana:CyyhLNKtLrJ3ckVZkvytBW3TieAaAz7P6qsJLChDNfp,2025-11-27,,,chainbroker.io/projects/bitdealer
+FLOOR,Red Kite,mira-caml,CAML,2025-11-22,0.005,"50% tge, 2 months daily vesting",,,,,chainbroker.io/projects/mira-caml
+FLOOR,Coin Terminal,glint-analytics,GLNT,2025-11-27,0.018,"50% tge, 8 months vesting",,2025-11-27,,,chainbroker.io/projects/glint-analytics
+FLOOR,Seedify,alloca,ALLOCA,2025-11-28,0.15,100% unlocked,coingecko:alloca,,,,chainbroker.io/projects/alloca
+FLOOR,Coin Terminal,helios,HLS,2025-12-19,0.02,"10% tge, 4 months vesting",ethereum:0x970a341B4E311A5c7248Dc9c3d8d4f35fEdFA73e,2025-12-19,,,chainbroker.io/projects/helios
+FLOOR,Coin Terminal,plusmore,PLUS,2026-01-09,10,"10% tge, 3 months vesting",coingecko:plus,,,,chainbroker.io/projects/plusmore
+PLAIN,Jupiter LFG,debridge,DBR,2024-10-15,0.025,100% unlocked,solana:DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5,2024-10-17,,,chainbroker.io/projects/debridge
+PLAIN,Legion,fuel-network,FUEL,2024-12-18,0.02,100% unlocked,coingecko:fuel-network,2024-12-19,,,chainbroker.io/projects/fuel-network
+PLAIN,Legion,silencio,SLC,2025-01-11,0.0006,100% unlocked,peaq:0x5c3126bfb9a68a7021d461230127470b3824886b,2025-01-24,2.008,1.399,agent table 2026-12-24
+PLAIN,Buidlpad,solayer,LAYER,2025-01-17,0.35,100% unlocked,solana:LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc,2025-02-11,57,,agent table 2026-12-24
+PLAIN,Republic,analog,ANLOG,2025-01-19,0.0276,"15% tge, 6 months vesting",coingecko:analog,2025-02-10,,,chainbroker.io/projects/analog
+PLAIN,Legion,corn,CORN,2025-02-03,0.0714,"12 months cliff, 12 months vesting",ethereum:0x44f49ff0da2498bcb1d3dc7c0f999578f67fd8c6,2025-03-28,12.512,8.174,agent table 2026-12-24
+PLAIN,CoinList,walletconnect,WCT,2025-02-11,0.2,100% unlocked,coingecko:connect-token-wct,2025-04-15,15.5,4,agent table 2026-12-24
+PLAIN,CoinList,obol-labs,OBOL,2025-03-10,0.25,"50% tge, 12 months vesting",ethereum:0x0b010000b7624eb9b3dfbc279673c76e9d29d5f7,2025-05-07,4.2,,agent table 2026-12-24
+PLAIN,CoinList,redacted,RDAC,2025-03-20,0.07,"33% tge, 2 months vesting",coingecko:redacted-2,,,,chainbroker.io/projects/redacted
+PLAIN,CoinList,arcium,ARX,2025-04-01,0.2,100% unlocked,solana:ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs,2026-06-22,,,agent table 2026-12-24
+PLAIN,MetaDAO,mtncapital,MTN,2025-04-05,0.576,100% unlocked,,2025-04-09,,5.7,agent table 2026-12-24
+PLAIN,Republic,timeworx,TIX,2025-04-29,0.0275,"40% tge, 10% monthly vesting",coingecko:timeworx,,,,chainbroker.io/projects/timeworx
+PLAIN,CoinList,fleek,FLK,2025-05-08,0.75,100% unlocked,base:0xe0969ec84456b7e4d3dd2181fb5265edbb63f7bd,2025-10-17,7,,agent table 2026-12-24
+PLAIN,CoinList,acurast,ACU,2025-05-22,0.09,100% unlocked,ethereum:0x216b3643ff8b7bb30d8a48e9f1bd550126202add,2026-01-20,,,agent table 2026-12-24
+PLAIN,Buidlpad,sahara,SAHARA,2025-06-16,0.06,100% unlocked,coingecko:sahara-ai,2025-06-26,75,,agent table 2026-12-24
+PLAIN,CoinList,enso-finance,ENSO,2025-06-19,1.25,100% unlocked,coingecko:enso,2025-10-14,,,agent table 2026-12-24
+PLAIN,CoinList,pipe-network,PIPE,2025-07-03,0.25,100% unlocked,coingecko:pipe-network,2025-10-08,,,agent table 2026-12-24
+PLAIN,MetaDAO,omnipair,OMFG,2025-07-28,0.112,100% unlocked,coingecko:omnipair,2025-07-28,,1.12,agent table 2026-12-24
+PLAIN,Sonar,plasma,XPL,2025-07-28,0.05,100% unlocked,coingecko:plasma,2025-09-25,373,50,agent table 2026-12-24
+PLAIN,CoinList,onefootball,OFC,2025-07-31,0.05,"25% tge, 12 months vesting",ethereum:0x9cb7a4ef0cae65b07362bc679a0b874041e3da53,2026-04-09,,,agent table 2026-12-24
+PLAIN,Capital Launchpad,billions,BILL,2025-08-06,0.02,"75% tge, 25% after 12 months",bsc:0xdf24f8c21cb404b3031a450d8e049d6e39fc1fa5,2026-05-04,,,chainbroker.io/projects/billions
+PLAIN,CoinList,bitlayer,BTR,2025-08-07,0.2,100% unlocked,bsc:0xfed13d0c40790220fbde712987079eda1ed75c51,2025-08-27,,,agent table 2026-12-24
+PLAIN,CoinList,publicai,PUBLIC,2025-08-12,0.07,100% unlocked,coingecko:publicai,2025-08-15,,,agent table 2026-12-24
+PLAIN,Buidlpad,lombard,BARD,2025-08-29,0.45,100% unlocked,coingecko:lombard-protocol,2025-09-18,95,6.75,agent table 2026-12-24
+PLAIN,Capital Launchpad,everlyn,LYN,2025-09-04,0.25,100% unlocked,bsc:0x302dfaf2cdbe51a18d97186a7384e87cf599877d,2025-10-06,,,chainbroker.io/projects/everlyn
+PLAIN,CoinList,intuition,TRUST,2025-09-10,0.085,100% unlocked,base:0x6cd905df2ed214b22e0d48ff17cd4200c1c6d8a3,2025-11-05,,,agent table 2026-12-24
+PLAIN,Capital Launchpad,play-ai,PLAI,2025-09-15,0.05,100% unlocked,base:0x9215e6362f76fc781df00d51293cc7179c6c99a4,2025-11-04,,,chainbroker.io/projects/play-ai
+PLAIN,Buidlpad,falcon-finance,FF,2025-09-23,0.045,100% unlocked,coingecko:falcon-finance-ff,2025-09-29,112.8,4,agent table 2026-12-24
+PLAIN,CoinList,tea-protocol,TEA,2025-10-02,0.0005,100% unlocked,coingecko:tea-protocol,2026-06-04,,,agent table 2026-12-24
+PLAIN,Kraken Launch,yieldbasis,YB,2025-10-08,0.2,100% unlocked,coingecko:yield-basis,2025-10-15,183.419,7.195,agent table 2026-12-24
+PLAIN,MetaDAO,umbra,UMBRA,2025-10-09,0.3,100% unlocked,solana:PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta,2025-10-09,154.9,3,agent table 2026-12-24
+PLAIN,MetaDAO,avici,AVICI,2025-10-13,0.3,100% unlocked,solana:BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta,2025-10-14,,3.5,agent table 2026-12-24
+PLAIN,CoinList,375ai,EAT,2025-10-14,0.075,"50% tge, 12 months vesting",coingecko:375ai,2025-10-29,,,agent table 2026-12-24
+PLAIN,MetaDAO,loyal,LOYAL,2025-10-21,0.25,100% unlocked,solana:LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta,2025-10-22,75.9,2.5,agent table 2026-12-24
+PLAIN,Buidlpad,msafe,MMT,2025-10-28,0.35,100% unlocked,coingecko:momentum-3,2025-11-04,83,,agent table 2026-12-24
+PLAIN,Sonar,megaeth,MEGA,2025-10-30,0.0999,100% unlocked,coingecko:megaeth,2026-04-30,1390,49.95,agent table 2026-12-24
+PLAIN,Capital Launchpad,zkpass,ZKP,2025-11-03,0.1,"50% tge, 50% in 3 months",bsc:0xd89b7dd376e671c124352267516bef1c2cc231a3,2025-12-19,,,chainbroker.io/projects/zkpass
+PLAIN,Buidlpad,aria-protocol,ARIAIP,2025-11-04,0.06,100% unlocked,bsc:0x2a7e3392458307493c86388d5e544aad93286836,2025-11-07,,,chainbroker.io/projects/aria-protocol
+PLAIN,Capital Launchpad,bitdealer,BIT,2025-11-13,0.035,100% unlocked,solana:CyyhLNKtLrJ3ckVZkvytBW3TieAaAz7P6qsJLChDNfp,2025-11-27,,,chainbroker.io/projects/bitdealer
+PLAIN,CoinList,immunefi,IMU,2025-11-19,0.01337,100% unlocked,ethereum:0xb48c6b24f36307c7a1f2a9281e978a9ef2902ba5,2026-01-22,,,agent table 2026-12-24
+PLAIN,Coinbase,monad,MON,2025-11-22,0.025,100% unlocked,coingecko:monad,2025-11-24,269,187.5,agent table 2026-12-24
+PLAIN,CoinList,voltz-labs,REYA,2025-12-02,0.01875,"50% tge, 12 months vesting",,,,,agent table 2026-12-24
+PLAIN,Jupiter DTF,humidifi,WET,2025-12-04,0.069,100% unlocked,coingecko:humidifi,2025-12-09,,,chainbroker.io/projects/humidifi
+PLAIN,Legion,makina,MAK,2025-12-05,0.075,"25% tge, 9 months vesting",,,3.977,1.30,agent table 2026-12-24
+PLAIN,CoinList,rainbow,RNBW,2025-12-18,0.1,100% unlocked,base:0xa53887f7e7c1bf5010b8627f1c1ba94fe7a5d6e0,2026-02-05,,3,agent table 2026-12-24
+PLAIN,Sonar,gensyn,AI,2025-12-20,0.0473,100% unlocked,coingecko:gensyn,2026-04-29,,16.14,agent table 2026-12-24
+PLAIN,Kraken Launch,footballfun,FUN,2025-12-22,0.06,"50% tge, 6 months vesting",base:0x16ee7ecac70d1028e7712751e2ee6ba808a7dd92,2026-01-15,10.225,2.309,agent table 2026-12-24
+PLAIN,Sonar,octra,OCT,2025-12-25,0.2,100% unlocked,ethereum:0x4647e1fE715c9e23959022C2416C71867F5a6E80,2026-04-20,,,agent table 2026-12-24
+PLAIN,Legion,solstice,SLX,2025-12-25,0.13,"50% tge, 3 months vesting",coingecko:solstice,,,,chainbroker.io/projects/solstice
+PLAIN,Sonar,infinex,INX,2026-01-10,0.0099999,100% after 1 year,ethereum:0xdef1b2d939edc0e4d35806c59b3166f790175afe,2026-01-30,7.2,5,agent table 2026-12-24
+PLAIN,own auction + CoinList + KuCoin,zama,ZAMA,2026-01-24,0.05,100% unlocked,ethereum:0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3,2026-02-02,118.5,,agent table 2026-12-24
+PLAIN,CoinList,flying-tulip,FT,2026-02-06,0.1,100% unlocked,coingecko:flying-tulip,2026-02-23,,,agent table 2026-12-24
+PLAIN,CoinList,usd.ai,CHIP,2026-02-27,0.03,100% unlocked,arbitrum:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e,2026-04-21,,19.4,agent table 2026-12-24
+PLAIN,Sonar,fluent,BLEND,2026-04-13,0.1,100% unlocked,ethereum:0xd8a271974e8edae9d7b58e3370dc1669427503f4,2026-04-24,,1.18,agent table 2026-12-24
+PLAIN,Sonar,pharos,PROS,2026-04-25,1,100% unlocked,coingecko:pharos-network,2026-04-28,,,agent table 2026-12-24
+PLAIN,Sonar,printr,PRINT,2026-05-01,0.5,100% unlocked,,,,,agent table 2026-12-24
+PLAIN,Sonar,aligned-layer,ALIGN,2026-05-06,0.04,100% unlocked,ethereum:0x50614cc8e44f7814549c223aa31db9296e58057c,2026-08-20,,,agent table 2026-12-24
+PLAIN,Uniswap CCA,cap,CAP,2026-06-10,0.011,100% unlocked,ethereum:0x99991c6AAbba5a096f24f250b73580F5179b9999,2026-06-26,16.4,,agent table 2026-12-24
+PLAIN,Sonar,bitfi,BFI,2026-06-12,0.05,100% unlocked,ethereum:0x1CC657C9aC2AE8faBF95Ef4F4923aF13e883e19A,2026-11-20,,,agent table 2026-12-24
+PLAIN,MetaDAO,laso-finance,LASO,2026-07-03,0.1,100% unlocked,solana:LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta,2026-07-04,25.6,1,agent table 2026-12-24
+PLAIN,Kraken Launch,squid,SQUID,2026-07-03,0.045,100% unlocked,base:0x1a44233FAe8D50F1AeB3a5d58dd426ff4814Cb53,2026-08-03,26.781,1.122,agent table 2026-12-24
+PLAIN,Sonar,ethos-network,WHUF,2026-09-04,4.2,100% unlocked,,2026-10-08,,8.4,agent table 2026-12-24

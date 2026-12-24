@@ -1,0 +1,21 @@
+FLOOR all                sales  106 from 2025-04-01   43 {'opening': 68, 'history starts late': 12, 'no price': 26} free at the opening, middle 0.3
+FLOOR BSCStation         sales   11 from 2025-04-01    4 {'opening': 6, 'history starts late': 2, 'no price': 3} free at the opening, middle 0.4
+FLOOR ChainGPT Pad       sales   15 from 2025-04-01    3 {'opening': 13, 'history starts late': 2} free at the opening, middle 0.25
+FLOOR Coin Terminal      sales   56 from 2025-04-01   26 {'history starts late': 6, 'opening': 33, 'no price': 17} free at the opening, middle 0.25
+FLOOR Red Kite           sales   10 from 2025-04-01    4 {'opening': 5, 'no price': 5} free at the opening, middle 0.15
+FLOOR Seedify            sales   14 from 2025-04-01    6 {'opening': 11, 'history starts late': 2, 'no price': 1} free at the opening, middle 0.5
+PLAIN all                sales   62 from 2025-04-01   56 {'opening': 53, 'no price': 6, 'history starts late': 3} free at the opening, middle 1.0
+PLAIN Buidlpad           sales    6 from 2025-04-01    5 {'opening': 6} free at the opening, middle 1.0
+PLAIN Capital Launchpad  sales    5 from 2025-04-01    5 {'opening': 5} free at the opening, middle 1.0
+PLAIN CoinList           sales   19 from 2025-04-01   19 {'opening': 18, 'no price': 1} free at the opening, middle 1.0
+PLAIN Coinbase           sales    1 from 2025-04-01    1 {'opening': 1} free at the opening, middle 1.0
+PLAIN Jupiter DTF        sales    1 from 2025-04-01    1 {'opening': 1} free at the opening, middle 1.0
+PLAIN Jupiter LFG        sales    1 from 2025-04-01    0 {'opening': 1} free at the opening, middle 1.0
+PLAIN Kraken Launch      sales    3 from 2025-04-01    3 {'opening': 3} free at the opening, middle 1.0
+PLAIN Legion             sales    5 from 2025-04-01    2 {'opening': 4, 'no price': 1} free at the opening, middle 1.0
+PLAIN MetaDAO            sales    6 from 2025-04-01    6 {'no price': 1, 'history starts late': 3, 'opening': 2} free at the opening, middle 1.0
+PLAIN Republic           sales    2 from 2025-04-01    1 {'opening': 2} free at the opening, middle 0.4
+PLAIN Sonar              sales   11 from 2025-04-01   11 {'opening': 8, 'no price': 3} free at the opening, middle 1.0
+PLAIN Uniswap CCA        sales    1 from 2025-04-01    1 {'opening': 1} free at the opening, middle 1.0
+PLAIN own auction + CoinList + KuCoin sales    1 from 2025-04-01    1 {'opening': 1} free at the opening, middle 1.0
+days locked, tenths [2.0, 2.4, 2.9, 3.6, 5.3, 9.0, 16.7, 50.0, 106.8]

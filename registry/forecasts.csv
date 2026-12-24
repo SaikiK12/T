@@ -712,3 +712,8 @@ F686,resolve,R587-EARLY,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS
 F687,resolve,R587-LATE,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F683; critic a sub-agent, second program same calls"
 F688,resolve,R587-LATE100,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F684; critic a sub-agent, second program same calls"
 F689,resolve,R587-OWN,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F685; critic a sub-agent, second program same calls"
+F690,forecast,R588-FLOOR,2026-12-24T11:42Z,R588: the 106 sales with a refund right come out PAYS (mean gain above cash of two errors or more),0.30,experiments/token_sales_v1/PREREG.md:71,,
+F691,forecast,R588-BELOW,2026-12-24T11:42Z,R588: CoinTerminal's money figure comes out CEILING BELOW 50 euros a year,0.40,experiments/token_sales_v1/PREREG.md:71,,
+F692,forecast,R588-ABOVE,2026-12-24T11:42Z,R588: CoinTerminal's money figure comes out CEILING ABOVE,0.03,experiments/token_sales_v1/PREREG.md:71,,
+F693,forecast,R588-PLAIN,2026-12-24T11:42Z,"R588: the open sales without a refund, sold four hours after the first price, come out PAYS (t 2 or more above cash)",0.45,experiments/token_sales_v1/PREREG.md:71,,
+F694,forecast,R588-LOSES,2026-12-24T11:42Z,R588: the open sales without a refund come out LOSES,0.05,experiments/token_sales_v1/PREREG.md:71,,

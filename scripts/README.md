@@ -183,7 +183,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (331)
+## Run: one lane's frozen measurement (332)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -435,6 +435,7 @@ line is the first line of the script's own docstring.
 - [`run_tapelag_lighter_v2.py`](run_tapelag_lighter_v2.py): R348 tapelag_lighter_v2: R347's frozen rule, rerun after R347's runner crashed before any statistic.
 - [`run_tltcarry.py`](run_tltcarry.py): R474 tltcarry_fwd, frozen in experiments/tltcarry_fwd/PREREG.md: a hedged carry on trade.xyz's TLT perp.
 - [`run_tlteom.py`](run_tlteom.py): R473 tlteom_v1, frozen in experiments/tlteom_v1/PREREG.md: the end-of-month Treasury rally (Hartley and Schwarz, "Predictable End-of-Month Treasury Returns", 2019) as a long TLT position over the ...
+- [`run_token_sales.py`](run_token_sales.py): R588 / M616 / SALE1: what a place in a public token sale gives a person who has cash and no platform token.
 - [`run_tradesize.py`](run_tradesize.py): tradesize_v1 (R226): trade count and mean print size as 72 h spread books, tested for information beyond quote volume, as set out in experiments/tradesize_v1/PREREG.md.
 - [`run_tradlead.py`](run_tradlead.py): tradlead_v1 (R261): does the last hour of TradFi perps (commodities CMD, US equities EQ) lead crypto? A market-timing book (TS) and a beta cross-section (XS), holds 1/4/24 h, sign chosen in ...
 - [`run_trend_age.py`](run_trend_age.py): R575 `trend_age_v1`: does following a move pay less as a market gets older? State currencies since 1971 (FRED H.10), then coins since their first day on Binance futures.
