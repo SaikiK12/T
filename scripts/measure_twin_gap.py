@@ -10,6 +10,7 @@
     python scripts/measure_twin_gap.py after > experiments/twin_twice_v1/results/after.txt     # half a minute: R586 after its read, without its false gain
     python scripts/measure_twin_gap.py cash fresh; ... cash read; ... cash korea               # a minute and a half, 15 seconds for Korea: what a buyer who had cash is paid (results/cash.txt)
     python scripts/measure_twin_gap.py law > experiments/twin_twice_v1/results/gap_pays.txt     # what a gap that comes back pays: formula, simulation, table
+    python scripts/measure_twin_gap.py who > experiments/new_shares_v1/results/who.txt          # five seconds, after R587's read: which side closes the gap of Warsaw's new shares on the last day
 
 Gaps in basis points; moves cut at 6,000 bp; errors with the quarters of the year as independent pieces. The line-days are those on which the rule could choose the line.
 """
@@ -23,6 +24,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import run_new_shares as W                                     # noqa: E402
 import run_twin_brazil as B                                    # noqa: E402
 import run_twin_korea as Q                                     # noqa: E402
 import run_twin_shares as R                                    # noqa: E402
@@ -358,5 +360,54 @@ def law() -> None:
         print(f"{half} | {S} | {c} | {net:.1f} | {H / k:.0f} | {net / (S * math.sqrt(2 * k)) * math.sqrt(252):.2f}")
 
 
+def last_days(E: list[dict], wig: dict[str, float]) -> np.ndarray:
+    """R587's events, chosen by its rule or not: gap at the close of the last day but one, then the move of the ordinary share and of the new one to the sale, above the index (bp, logarithms). Both trade that day, the new one for 10,000 zlotys or more."""
+    out = []
+    for e in E:
+        o = {r["day"]: r for r in e["old"]}.get(e["new"][-2]["day"]) if len(e["new"]) > 2 else None
+        n, s = e["new"][-2] if o else None, W.way_out(e)
+        if o and s and n["volume"] > 0 and o["volume"] > 0 and W.value(n) >= W.SMALL:
+            end = math.log(W.average(s)) - math.log(wig[s["day"]] / wig[n["day"]])
+            out.append([1e4 * math.log(o["close"] / n["close"]), 1e4 * (end - math.log(o["close"])), 1e4 * (end - math.log(n["close"]))])
+    return np.array(out)
+
+
+def pulls(gap: np.ndarray, move: np.ndarray) -> tuple[float, float, float, float]:
+    """move = a + b x gap, with the errors that let each event have its own size: a, its error, b, its error."""
+    A = np.column_stack([np.ones(len(gap)), gap])
+    b = np.linalg.lstsq(A, move, rcond=None)[0]
+    v = np.linalg.inv(A.T @ A) @ (A.T * (move - A @ b) ** 2) @ A @ np.linalg.inv(A.T @ A)
+    return b[0], v[0, 0] ** 0.5, b[1], v[1, 1] ** 0.5
+
+
+def who() -> None:
+    E, wig = W.market()
+    X = last_days(E, wig)
+    g = X[:, 0]
+    print(f"{len(X)} of {len(E)} events: gap at the close of the last day but one, ordinary share over the new one: middle {np.median(g):+.0f} bp, mean {g.mean():+.0f}, a tenth under {np.quantile(g, 0.1):+.0f}, a tenth over {np.quantile(g, 0.9):+.0f}, above zero {np.mean(g > 0):.0%}")
+    print("from that close to the sale, above the index, before costs (error):")
+    for lo, hi in ((-1e9, 0), (0, 100), (100, 300), (300, 600), (600, 1e9)):
+        x = X[(g >= lo) & (g < hi)]
+        m, e = x.mean(0), x.std(0, ddof=1) / len(x) ** 0.5
+        print(f"   gap {'under 0' if lo < -1e8 else f'{lo:.0f} or more' if hi > 1e8 else f'{lo:.0f} to {hi:.0f}':>12}: {len(x):>3} events, mean gap {m[0]:+6.0f}; ordinary share {m[1]:+6.0f} ({e[1]:.0f}), new share {m[2]:+6.0f} ({e[2]:.0f})")
+    print("part of the gap taken by the new share, what a buyer with cash is paid; the rest is the fall of the ordinary share:")
+    for lo in (200, 300, 600):
+        k = g >= lo
+        print(f"   gap {lo} or more: {k.sum()} events; the middle one {np.median(X[k, 2] / g[k]):.0%}; all their moves over all their gaps {X[k, 2].sum() / g[k].sum():.0%}, without the widest gap ({g.max():.0f} bp) {X[k & (g < g.max()), 2].sum() / g[k & (g < g.max())].sum():.0%}")
+    for lab, k in (("all", g < 1e9), ("the two gaps of 3,000 bp or more left out", np.abs(g) < 3000)):
+        a, ea, b, eb = pulls(g[k], X[k, 2])
+        print(f"   as a line, {lab}: move of the new share = {a:+.0f} ({ea:.0f}) {b:+.2f} ({eb:.2f}) x gap ({k.sum()} events)")
+    print("gap by session before the end, both traded that day, events of 31 sessions or more (last session: 1):")
+    for back in (30, 20, 15, 10, 8, 6, 4, 2, 1):
+        v = []
+        for e in E:
+            n = e["new"][-back] if len(e["new"]) > 30 else None
+            o = {r["day"]: r for r in e["old"]}.get(n["day"]) if n else None
+            if o and n["volume"] > 0 and o["volume"] > 0:
+                v.append(1e4 * math.log(o["close"] / n["close"]))
+        v = np.array(v)
+        print(f"   {back:>2}: {len(v)} events, middle {np.median(v):+.0f}, mean (cut at 5,000) {np.clip(v, -5000, 5000).mean():+.0f}, 300 or more {np.mean(v >= 300):.0%}")
+
+
 if __name__ == "__main__":
-    {"after": after, "cash": lambda: cash(sys.argv[2]), "law": law}.get("".join(sys.argv[1:2]), main)()
+    {"after": after, "cash": lambda: cash(sys.argv[2]), "law": law, "who": who}.get("".join(sys.argv[1:2]), main)()

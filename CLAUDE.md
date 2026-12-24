@@ -438,7 +438,7 @@ not to add process.
    - Then freeze, run once, and read the by-year table before the headline, with the best year's share of the total:
      a count of years ahead cannot see one year carrying the result (L077). The same holds for any unit: every share or
      total gives its largest unit's share (account, coin, day) and the result without it (L119: two accounts made 29%
-     of a "class" result).
+     of a "class" result), and a figure read without its largest units is also given with them (L147: a fifth of a gap became four fifths).
    - Report costs at 1x/2x/3x, and compare with cash.
    - A null goes in with the same care as a hit.
 5. **Close: one lesson.** Add an entry to [docs/LESSONS.md](docs/LESSONS.md):
@@ -491,6 +491,7 @@ not to add process.
   A rule that chooses between two things is counted against the one its holder would own without it, named in the PREREG
   (L142: +1.83 bp a day against half of each share class, which nobody holds; +0.67, error 0.91, against the ordinary one).
   The number that decides is computed only on what its holder holds, and the page names who is paid by it (L146: a speed with t 6.9 came from dear shares that fall, which nobody here can sell).
+  A price gap pays a buyer with cash only the part its cheap side moves: the page starts with the anchor, the price that cannot come down (cash under a contract, a far deeper market); without one the gap goes to its holders (L142, L146, L147).
 - **Each action, the best way?** (owner 2026-12-07; L091). Before an action, three questions:
   - Does a file the lab holds already answer it, in under an hour of my own work?
   - What premise does it rest on, and has that premise been tested?

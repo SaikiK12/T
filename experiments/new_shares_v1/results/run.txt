@@ -1,0 +1,37 @@
+246 events
+EARLY
+   THE NUMBER, above the market after costs: 139 calls, +261 bp a call (error 164), t +1.6
+   without the three best +92; middle -136; above zero 45%; worst -4513; best +9761
+   WORD: UNDECIDED
+   the market not taken off: 139 calls, +336 bp a call (error 188), t +1.8
+   the gap on the day of purchase less two orders: what a holder of the ordinary share gains by swapping: 139 calls, +545 bp a call (error 112), t +4.9
+   the ordinary share's own move above the market, purchase to sale: 139 calls, -284 bp a call (error 172), t -1.7
+   costs twice as high: 139 calls, +91 bp a call (error 164), t +0.6
+   bought at the day's high, sold at the day's low: 139 calls, -373 bp a call (error 143), t -2.6
+   sold 3 sessions later: 139 calls, +138 bp a call (error 190), t +0.7
+   sold 5 sessions later: 139 calls, +215 bp a call (error 187), t +1.1
+   bought from 1% under: 188 calls, +216 bp a call (error 156), t +1.4
+   bought from 5% under: 87 calls, +379 bp a call (error 219), t +1.7
+   bought from 10% under: 45 calls, +585 bp a call (error 384), t +1.5
+   bought 1990-2006: 30 calls, +584 bp a call (error 381), t +1.5
+   bought 2007-2008: 60 calls, +412 bp a call (error 277), t +1.5
+   bought 2009-2010: 13 calls, +364 bp a call (error 637), t +0.6
+   bought 2011-2026: 36 calls, -297 bp a call (error 170), t -1.7
+LATE
+   THE NUMBER, above the market after costs: 34 calls, -27 bp a call (error 45), t -0.6
+   without the three best -91; middle -72; above zero 47%; worst -576; best +1024
+   WORD: UNDECIDED
+   the market not taken off: 34 calls, -48 bp a call (error 56), t -0.9
+   the gap on the day of purchase less two orders: what a holder of the ordinary share gains by swapping: 34 calls, +347 bp a call (error 80), t +4.3
+   the ordinary share's own move above the market, purchase to sale: 34 calls, -374 bp a call (error 88), t -4.2
+   costs twice as high: 34 calls, -197 bp a call (error 45), t -4.4
+   bought at the day's high, sold at the day's low: 34 calls, -541 bp a call (error 54), t -10.0
+   sold 3 sessions later: 34 calls, -219 bp a call (error 157), t -1.4
+   sold 5 sessions later: 34 calls, -281 bp a call (error 110), t -2.6
+   bought from 1% under: 67 calls, -27 bp a call (error 32), t -0.9
+   bought from 5% under: 19 calls, -29 bp a call (error 82), t -0.3
+   bought from 10% under: 6 calls, +149 bp a call (error 226), t +0.7
+   bought 1990-2006: 9 calls, +16 bp a call (error 70), t +0.2
+   bought 2007-2008: 16 calls, +12 bp a call (error 75), t +0.2
+   bought 2009-2010: 4 calls, -112 bp a call (error 79), t -1.4
+   bought 2011-2026: 5 calls, -160 bp a call (error 109), t -1.5

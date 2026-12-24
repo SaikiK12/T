@@ -708,3 +708,7 @@ F682,forecast,R587-EARLY,2026-12-24T10:59Z,R587: new shares of Warsaw bought at 
 F683,forecast,R587-LATE,2026-12-24T10:59Z,"R587: the same bought on the last day, on a gap still open the day before, come out PAYS",0.22,experiments/new_shares_v1/PREREG.md:73,,
 F684,forecast,R587-LATE100,2026-12-24T10:59Z,R587: LATE's mean gain is +100 bp a call or more,0.42,experiments/new_shares_v1/PREREG.md:73,,
 F685,forecast,R587-OWN,2026-12-24T10:59Z,"R587, EARLY: the ordinary share closed the gap (its own move above the market is negative by half of the mean gap or more)",0.50,experiments/new_shares_v1/PREREG.md:73,,
+F686,resolve,R587-EARLY,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F682; critic a sub-agent, second program same calls"
+F687,resolve,R587-LATE,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F683; critic a sub-agent, second program same calls"
+F688,resolve,R587-LATE100,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F684; critic a sub-agent, second program same calls"
+F689,resolve,R587-OWN,2026-12-24,R587 read,,experiments/new_shares_v1/FINDINGS.md:58,0,"Resolve of F685; critic a sub-agent, second program same calls"

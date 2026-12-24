@@ -1,0 +1,23 @@
+143 of 246 events: gap at the close of the last day but one, ordinary share over the new one: middle +79 bp, mean +304, a tenth under -61, a tenth over +651, above zero 71%
+from that close to the sale, above the index, before costs (error):
+   gap      under 0:  29 events, mean gap   -132; ordinary share   +122 (90), new share    -11 (108)
+   gap     0 to 100:  46 events, mean gap    +37; ordinary share    +48 (64), new share    +86 (63)
+   gap   100 to 300:  33 events, mean gap   +176; ordinary share    +86 (79), new share   +262 (78)
+   gap   300 to 600:  20 events, mean gap   +431; ordinary share   -277 (61), new share   +154 (57)
+   gap  600 or more:  15 events, mean gap  +2083; ordinary share  -1010 (279), new share  +1072 (826)
+part of the gap taken by the new share, what a buyer with cash is paid; the rest is the fall of the ordinary share:
+   gap 200 or more: 45 events; the middle one 28%; all their moves over all their gaps 52%, without the widest gap (12246 bp) 32%
+   gap 300 or more: 35 events; the middle one 12%; all their moves over all their gaps 48%, without the widest gap (12246 bp) 25%
+   gap 600 or more: 15 events; the middle one 3%; all their moves over all their gaps 51%, without the widest gap (12246 bp) 20%
+   as a line, all: move of the new share = -35 (49) +0.84 (0.16) x gap (143 events)
+   as a line, the two gaps of 3,000 bp or more left out: move of the new share = +85 (52) +0.21 (0.19) x gap (141 events)
+gap by session before the end, both traded that day, events of 31 sessions or more (last session: 1):
+   30: 89 events, middle +174, mean (cut at 5,000) +295, 300 or more 36%
+   20: 89 events, middle +214, mean (cut at 5,000) +544, 300 or more 37%
+   15: 79 events, middle +168, mean (cut at 5,000) +376, 300 or more 35%
+   10: 80 events, middle +182, mean (cut at 5,000) +426, 300 or more 34%
+    8: 90 events, middle +151, mean (cut at 5,000) +299, 300 or more 28%
+    6: 92 events, middle +103, mean (cut at 5,000) +309, 300 or more 27%
+    4: 84 events, middle +113, mean (cut at 5,000) +342, 300 or more 29%
+    2: 87 events, middle +101, mean (cut at 5,000) +338, 300 or more 24%
+    1: 82 events, middle +111, mean (cut at 5,000) +326, 300 or more 23%

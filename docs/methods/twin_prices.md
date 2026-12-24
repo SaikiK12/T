@@ -117,6 +117,12 @@ Who gains without ever selling short? Dittmann, on two companies (above), and th
 - So nothing was frozen, and no Korean price after 2026-09-30 was opened. It opens again with a lower custody fee in Brazil, a larger capital, or the owner's yes to the one-input money rule (RULE1).
 - What a holder should know all the same: a rare share far above its habit gives back 27 bp a day. Who owns one sells it then.
 
+## What R587 taught (Warsaw, new shares quoted apart, a gap closed by a date, read 2026-12-24)
+- **UNDECIDED twice** ([findings](../../experiments/new_shares_v1/FINDINGS.md)): +261 bp a call (164) from the first gap of 3%, −27 (45) on the last day. A known date did not make the gap a gain for a buyer with cash.
+- **A date closes the gap, it does not say which side moves.** Of a gap of 300 bp or more on the last day but one, the middle event gives the new share 12%, the rest is the ordinary share's fall. One company alone moves the average from 25% to 48%.
+- **The part paid to a buyer with cash, family by family** (all after the reads): Warsaw, 12 to 48% on the last day; Korea's rare shares far under their habit, nothing without their jumps; Brazil's, about half on the shares read first, all of it on those of R586. Nobody pays for the dear side's mistake to someone who holds only cash.
+- **So the next gap is chosen by its anchor:** the other price must be one that cannot come down to meet it, cash promised by a contract or a market far larger than the line itself.
+
 ## Data and access
 - **Brazil:** the exchange's yearly files since 1986, free, bid and ask of the close, dead companies included (`scripts/run_twin_brazil.py fetch`). Interactive Brokers opened the market on 2025-12-11: 0.07% a trade, and a monthly fee that its pages do not agree on: 5 dollars on the Irish branch's [price list](https://www.interactivebrokers.ie/en/pricing/other-fees.php), 20 on a [help page](https://www.interactivebrokers.co.uk/support/faq/content/trade-stocks-b3-brasil-bolsa-1187290199).
   That is 53 or 211 € a year: too much for 2,000 €, 0.5 or 2.1% of 10,000 €.
