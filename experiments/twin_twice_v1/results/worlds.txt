@@ -1,0 +1,7 @@
+nothing comes back: 300 worlds, 202 places opened, filled [3.99 4.24]; bp a day of all the money: net -0.91, spread 1.15, error given 1.23; newest set alone -0.90, spread 1.16; PAYS 0%, UNDECIDED 27%, DOES NOT PAY 73%; above zero 22%
+   moved to a net gain of zero: mark for 5% of false alarms 1.59, false alarms at 1.75: the first number alone 4.0%, the word 3.3%
+nothing comes back, one draw a line: 300 worlds, 204 places opened, filled [4.02 4.27]; bp a day of all the money: net -1.01, spread 1.16, error given 1.21; newest set alone -0.96, spread 1.17; PAYS 0%, UNDECIDED 24%, DOES NOT PAY 76%; above zero 18%
+   moved to a net gain of zero: mark for 5% of false alarms 1.70, false alarms at 1.75: the first number alone 4.3%, the word 3.3%
+0.25% of the distance comes back a day: 100 worlds, 234 places opened, filled [3.86 4.04]; bp a day of all the money: net +1.99, spread 1.00, error given 1.20; newest set alone +1.84, spread 1.02; PAYS 33%, UNDECIDED 67%, DOES NOT PAY 0%; above zero 98%
+0.50% of the distance comes back a day: 100 worlds, 261 places opened, filled [3.72 3.84]; bp a day of all the money: net +3.87, spread 0.97, error given 1.16; newest set alone +3.59, spread 1.00; PAYS 97%, UNDECIDED 3%, DOES NOT PAY 0%; above zero 100%
+0.75% of the distance comes back a day: 100 worlds, 285 places opened, filled [3.6  3.66]; bp a day of all the money: net +5.38, spread 0.91, error given 1.15; newest set alone +5.01, spread 0.92; PAYS 100%, UNDECIDED 0%, DOES NOT PAY 0%; above zero 100%

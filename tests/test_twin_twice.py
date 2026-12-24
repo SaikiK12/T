@@ -68,6 +68,7 @@ class Rule(unittest.TestCase):
             b = T.hold(M, D[0], D[-1], four=True)
             self.assertAlmostEqual(b["gain"].sum(), net[2], places=6)
             self.assertAlmostEqual(sum(b["trades"][0]["path"]), net[2], places=6)
+            self.assertAlmostEqual(T.hold(M, D[0], D[-1], four=True, mult=2.0)["trades"][0]["net"], ln(10, 8) - 40 - 2 * (BUY + SELL - 20) - 2 * spread, places=6)
 
     def test_quotes_too_far_apart_give_no_middle(self):
         """An ask of one and a half times the bid still gives a middle; a wider one is a filler: the last trade stays, and the four orders pay 500 bp for it."""
@@ -211,7 +212,7 @@ class Rule(unittest.TestCase):
     def test_what_a_share_left_alone_does_counts(self):
         """The ordinary share stops on day 220; the rare one falls from 8 to 6 on day 250: the loss shows the day it is sold, against the last worth of the ordinary one, in whichever class it is."""
         for rare, other in (("AAAA3", "AAAA4"), ("AAAA4", "AAAA3")):
-            M, D = shares({rare: [10.0] * 200 + [8.0] * 50 + [6.0] * 80, other: [20.0] * 330}, value={rare: 200_000, other: 900_000}, hide={(other, t) for t in range(220, 330)})
+            M, D = shares({rare: [10.0] * 200 + [8.0] * 18 + [7.9] + [8.0] * 31 + [6.0] * 80, other: [20.0] * 330}, value={rare: 200_000, other: 900_000}, hide={(other, t) for t in range(220, 330)})
             b = T.hold(M, D[0], D[-1])
             q = b["trades"]
             self.assertEqual([(x["since"], x["to"], x["end"]) for x in q], [(D[203], D[280], "one share alone")])
