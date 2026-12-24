@@ -672,3 +672,7 @@ F664,forecast,R585-WORD,2026-12-24T02:47Z,"R585: on Korea, July 2020 to Septembe
 F665,forecast,R585-SIGN,2026-12-24T02:47Z,R585: the net gain a day of a whole place out is above zero,0.80,experiments/twin_korea_v1/PREREG.md,,TWIN5; written before the freeze and before any direction of a gap was opened
 F666,forecast,R585-MEMORY,2026-12-24T02:47Z,"R585: the habit of 125, 250 and 500 closes nets more a day of a whole place out than the habit that never forgets",0.62,experiments/twin_korea_v1/PREREG.md,,TWIN5; written before the freeze and before any direction of a gap was opened
 F667,forecast,R585-TIMING,2026-12-24T02:47Z,"R585: before costs, the rule gains more than the average rare share always held on the same days",0.85,experiments/twin_korea_v1/PREREG.md,,TWIN5; written before the freeze and before any direction of a gap was opened
+F668,resolve,R585-WORD,2026-12-24,R585 read,,experiments/twin_korea_v1/FINDINGS.md,0,"Resolve of F664 (p 0.22): UNDECIDED, +2.70 bp a day of a whole place out (error 2.36), +1.60 once the dead shares are paid"
+F669,resolve,R585-SIGN,2026-12-24,R585 read,,experiments/twin_korea_v1/FINDINGS.md,1,Resolve of F665 (p 0.80): +2.70
+F670,resolve,R585-MEMORY,2026-12-24,R585 read,,experiments/twin_korea_v1/FINDINGS.md,0,"Resolve of F666 (p 0.62): +2.70 against +2.73, difference -0.03 (error 1.14)"
+F671,resolve,R585-TIMING,2026-12-24,R585 read,,experiments/twin_korea_v1/FINDINGS.md,1,Resolve of F667 (p 0.85): +5.83 (error 1.07) before costs

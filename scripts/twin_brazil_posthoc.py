@@ -6,6 +6,7 @@
     python scripts/twin_brazil_posthoc.py formula > experiments/twin_memory_v1/results/formula.txt   # a minute; the same
     python scripts/twin_brazil_posthoc.py fills > experiments/twin_brazil_v1/results/fills.txt       # a minute; asked by the readers of the results: four ways to pass the order
     python scripts/twin_brazil_posthoc.py spread > experiments/twin_korea_v1/results/spread.txt      # half a minute; which formula guesses a spread where the quotes are real, for R585 where there are none
+    python scripts/twin_brazil_posthoc.py markets > experiments/twin_korea_v1/results/after.txt      # a minute; after R585's read: the three markets side by side, the move all rare shares share, 2,000 euros at the real fee
 
 Net gain of a day out = what the gap gives back in a day, less the cost of a call spread over the days it lasts: net(N) = g(N) - C / H(N), N closes of memory. A habit that forgets
 walks towards the price and closes the call without a gain, so H grows with N; a habit that never forgets waits for a level that may be gone, so g can fall with N.
@@ -14,7 +15,9 @@ from __future__ import annotations
 
 import collections
 import copy
+import json
 import sys
+import types
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -454,5 +457,119 @@ def spread() -> None:
     print(sum(every), "shares and pieces in all")
 
 
+def shared(books: list[dict], F: np.ndarray) -> list[dict]:
+    """The same books, whose gain is what the average rare share did while they were out."""
+    return [dict(b, gain=b["out"] * F[:len(b["out"])]) for b in books]
+
+
+def noise(lab: str, M, books: list[dict]) -> None:
+    """Net, what the average rare share explains of it, and the net without it: b least squares on the quarters' sums, for each quarter from the others."""
+    n, c = B.quarters(books), B.quarters(shared(books, B.average(M)))
+    e, h = n[:, 0] - B.ratio(n)["mean"] * n[:, 1], c[:, 0] - B.ratio(c)["mean"] * c[:, 1]
+    b = ((e * h).sum() - e * h) / ((h * h).sum() - h * h)
+    less = lambda k: B.say(B.ratio(np.column_stack([n[:, 0] - k * c[:, 0], n[:, 1]])))
+    print(f"   {lab:22s} net {B.say(B.ratio(n))} | the average rare share, same days {B.say(B.ratio(c))} | net less it {less(1.0)} | less {b.mean():.2f} of it {less(b)} | it explains {1 - ((e - (e * h).sum() / (h * h).sum() * h) ** 2).sum() / (e * e).sum():.0%}")
+
+
+def returns(M, spans, cut: float = 2000, h: int = 20) -> str:
+    """Share of its distance from the habit that a rare share gives back a day over the next h days, one day skipped: as it is, and less the average rare share of the day. Error by quarters."""
+    F, T = B.filled(M.gap), len(M.days)
+    y = np.full(F.shape, np.nan)
+    y[:T - h - 1] = M.side[:T - h - 1] * (F[1 + h:] - F[1:T - h]) / h
+    x = np.clip(M.side * M.dist, -cut, cut)
+    ok = np.array([any(a <= d <= z for a, z in spans) for d in M.days])[:, None] & M.fit & ~np.isnan(M.gap) & ~np.isnan(x) & ~np.isnan(y)
+    x, y = np.where(ok, x, np.nan), np.where(ok, y, np.nan)
+    q, out = np.array([d[:4] + str((int(d[5:7]) - 1) // 3) for d in M.days]), []
+    for own in (False, True):
+        u, v = (z - np.nanmean(z, axis=1, keepdims=True) if own else z for z in (x, y))
+        s = B.ratio(np.array([(np.nansum((u * v)[q == k]), np.nansum((u * u)[q == k])) for k in sorted(set(q[ok.any(axis=1)]))]))
+        out.append(f"{-100 * s['mean']:.2f}% (error {100 * s['se']:.2f})")
+    return " | less the average rare share of the day ".join(out)
+
+
+def biggest(books: list[dict]) -> str:
+    T, D = [t for b in books for t in b["trades"]], sum(b["out"].sum() for b in books)
+    w, firm = np.array([t["net"] * t["part"] for t in T]), collections.Counter()
+    for t, x in zip(T, w):
+        firm[t["line"][0][:4]] += x
+    v, s, tot = np.sort(list(firm.values()))[::-1], np.sort(w)[::-1], w.sum()
+    return f"{len(v)} companies, {np.mean(v > 0):.0%} above zero; without the best five of them {(tot - v[:5].sum()) / D:+.2f} a day; {len(s)} calls, without the best five {(tot - s[:5].sum()) / D:+.2f}, without the best and the worst five {(tot - s[:5].sum() - s[-5:].sum()) / D:+.2f}"
+
+
+def jumps(Q, M, b: dict) -> None:
+    """Moves of a gap above JUMP from a day to the next, and the others: the rule and the average rare share, before costs. Then what Korea's upper limit (30% a day) did to the calls."""
+    step = np.nan_to_num(np.vstack([np.diff(B.filled(M.gap), axis=0), np.zeros((1, M.gap.shape[1]))]))
+    n, z, big = np.maximum(M.fit.sum(axis=1), 1), len(b["out"]), np.abs(step) > B.JUMP
+    line = lambda g: B.say(B.ratio(B.quarters([dict(b, gain=g)])))
+    for lab, some, mine in (("moves above 1,500 bp", big, b["leap"]), ("all the others", ~big, b["gross"] - b["leap"])):
+        f = b["out"] * (np.where(M.fit & some, M.side * step, 0.0).sum(axis=1) / n)[:z]
+        print(f"   {lab:21s} the rule {line(mine)} | the average rare share, same days {line(f)} | the rule less it {line(mine - f)}")
+    codes = {Q.root(c) + c[5]: c for c in json.loads((Q.DATA / "meta.json").read_text())}
+    at, up = {d: i for i, d in enumerate(M.days)}, {}
+    for t in b["trades"]:
+        rare = t["line"][0 if t["side"] > 0 else 1]
+        if rare not in up:
+            r = Q.read(Q.DATA, codes[rare])
+            up[rare] = {f"{d[:4]}-{d[4:6]}-{d[6:]}" for (_, p, _), (d, q, v) in zip(r, r[1:]) if v > 0 and q / p - 1 >= Q.LIMIT}
+    held = [(t["net"] * t["part"], at[t["to"]], [i for i in range(at[t["since"]] + 1, at[t["to"]] + 1) if M.days[i] in up[t["line"][0 if t["side"] > 0 else 1]]]) for t in b["trades"]]
+    total, days = sum(w for w, _, _ in held), b["out"].sum()
+    for k in (1, 5):
+        near = [w for w, e, i in held if i and e - i[-1] <= k]
+        print(f"   closed {k} day{'s' * (k > 1)} at most after a close of the rare share at its upper limit: {len(near)} calls of {len(held)}, {sum(near):+.0f} bp of a place = {sum(near) / total:.0%} of the net; the others {(total - sum(near)) / days:+.2f} a day of all the days out")
+    print(f"   {sum(bool(i) for *_, i in held)} calls lived such a close, {sum(len(i) for *_, i in held)} times in all")
+
+
+def markets() -> None:
+    import warnings
+    import run_twin_korea as Q
+    warnings.filterwarnings("ignore", category=RuntimeWarning)
+    print("After R585's read, on years read once each. It decides nothing. bp a day of a whole place out unless said; errors by quarters.\n1. THE MOVE THAT ALL RARE SHARES SHARE")
+    rows = list(Q.shares())
+    with Q.korean():
+        K = B.Market(rows)
+        kb = [B.play(K, *q) for q in Q.SPAN]                                                     # at Korea's fee
+    M = B.Market(r for r in B.rows(1994, 2026) if r["date"] <= Q.SPAN[0][1])
+    late = R583.SPAN
+    bb, ba = ([B.play(M, *q) for q in s] for s in (late, B.LAST_LOOK))
+    for lab, X, b in (("Korea 2020-2026", K, kb), ("Brazil 2020-2026", M, bb), ("Brazil to 2019", M, [B.play(M, *q) for q in B.FIRST_LOOK]), ("Brazil, all years read", M, ba)):
+        noise(lab, X, b)
+    F, y = B.average(K), collections.OrderedDict()
+    for b in kb:
+        for i in np.where(b["on"])[0]:
+            y.setdefault(b["days"][i][:4], []).append((b["gain"][i], b["gross"][i], b["out"][i] * F[i], b["out"][i]))
+    print("   Korea by year, net / before costs / the average rare share / before costs less it:", {k: [round(float(x), 1) for x in (s[0] / s[3], s[1] / s[3], s[2] / s[3], (s[1] - s[2]) / s[3])] for k, v in y.items() for s in [np.sum(v, axis=0)]})
+    G, a, z = B.filled(K.gap), np.searchsorted(K.days, "2025-12-31") - 1, len(K.days) - 1
+    d = ((G[z] - G[a]) * K.side[z])[K.fit[a] & K.fit[z]]
+    d = d[~np.isnan(d)]
+    print(f"   Korea, {K.days[a]} to {K.days[z]}, {len(d)} pairs, rare share over the common one: mean {d.mean():+.0f} bp, tenth / middle / ninth tenth {np.percentile(d, 10):+.0f} / {np.median(d):+.0f} / {np.percentile(d, 90):+.0f}, above zero {np.mean(d > 0):.0%}; the average by month", {str(m): round(float(F[[x[:7] == m for x in K.days]].sum())) for m in sorted({x[:7] for x in K.days if x >= "2026"})})
+    print("2. SPEED: share of its distance (cut at 2,000 bp) that the rare share gives back a day, over the next 20 days")
+    T = P.Thin()
+    E = types.SimpleNamespace(days=T.days, gap=one_unit(T), side=np.tile(np.where(R.spreads(P.ALL)[:, 0] >= R.spreads(P.ALL)[:, 1], 1, -1), (len(T.days), 1)),
+                              dist=np.column_stack([R.distance(T.V[:, j], windows=(125, 250, 500)) for j in range(T.V.shape[1])]), fit=np.ones(T.V.shape, bool))
+    for lab, X, s in (("Korea 2020-2026", K, Q.SPAN), ("Brazil 2020-2026", M, late), ("Brazil 1995-2002, 2008-2019", M, B.FIRST_LOOK), ("Brazil 2003-2007", M, B.LEARN),
+                      ("Owner's pairs 2020-2026", E, late), ("Owner's pairs 2010-2019", E, (("2010-01-01", "2019-12-31"),))):
+        print(f"   {lab:28s} {returns(X, s)}")
+    print("3. THE LARGEST UNITS")
+    for lab, b in (("Korea 2020-2026", kb), ("Brazil 2020-2026", bb), ("Brazil, all years read", ba)):
+        print(f"   {lab}: {biggest(b)}")
+    print("4. ONE BOOK OVER THREE MARKETS, 2020 to September 2026")
+    of = lambda books: {(b["days"][i][:4], (int(b["days"][i][5:7]) - 1) // 3): None for b in books for i in np.where(b["on"])[0]}
+    e = europe(P.ALL, *late[0], (125, 250, 500))
+    T = [dict(zip(of(b), B.quarters(b))) for b in (kb, bb, [e])]
+    keys = sorted(set(T[0]) & set(T[1]) & set(T[2]))
+    r = np.array([[t[k][0] / t[k][1] if t[k][1] else np.nan for t in T] for k in keys])
+    ok = ~np.isnan(r).any(axis=1)
+    print(f"   {len(keys)} quarters; links Korea-Brazil, Korea-owner's pairs, Brazil-owner's pairs {[round(float(np.corrcoef(r[ok].T)[i]), 2) for i in ((0, 1), (0, 2), (1, 2))]}")
+    print(f"   Korea {B.say(B.ratio(B.quarters(kb)))} | Brazil {B.say(B.ratio(B.quarters(bb)))} | owner's pairs, seen before the rule was made {B.say(B.ratio(B.quarters([e])))}")
+    print(f"   a third of the money in each: {B.say(B.ratio(np.column_stack([np.nanmean(r, axis=1), np.ones(len(r))])))} | every place alike: {B.say(B.ratio(np.array([[sum(t[k][0] for t in T), sum(t[k][1] for t in T)] for k in keys])))}")
+    print("5. 2,000 EUROS IN KOREA, all the money counted every day, orders at 2.60 euros (4,000 won), four a call")
+    for k in (5, 2, 1):
+        for sized in (True, False):
+            b = B.play(K, *Q.SPAN[0], places=k, sized=sized, fee=2 * 2.60 * k / 2000 * 1e4)
+            print(f"   {k} place{'s' * (k > 1)}, {'cut by the swing' if sized else 'whole':16s} {B.say(B.ratio(B.quarters([b], places=k)))} | out {b['out'][b['on']].mean() / k:.0%} | {len(b['trades']) / 6.25:.1f} calls a year | {shape([b], k)}")
+    print("6. JUMPS, Korea, before costs unless said")
+    jumps(Q, K, kb[0])
+
+
 if __name__ == "__main__":
-    {"seen": seen, "pieces": pieces, "after": after, "formula": formula, "fills": fills, "spread": spread}[sys.argv[1]]()
+    {"seen": seen, "pieces": pieces, "after": after, "formula": formula, "fills": fills, "spread": spread, "markets": markets}[sys.argv[1]]()
