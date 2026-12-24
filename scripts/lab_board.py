@@ -167,6 +167,10 @@ def main():
     print()
 
     print("## 4. Recorders and data branches")
+    book = root / "experiments/vol_cost_v1/journal/book.csv"
+    if book.exists() and today < "2027-04-06":
+        last = datetime.fromtimestamp(int(book.read_text().rstrip().split("\n")[-1].split(",")[0]) / 1000, timezone.utc)
+        print(f"- **every cycle, until 2027-04-05:** `python scripts/run_vol_cost.py record`, then commit experiments/vol_cost_v1/journal (R596; last line {last:%Y-%m-%d %H:%M} UTC)")
     for rec in sorted((ROOT / "data" / "recorders").glob("*")):
         files = [x for x in rec.rglob("*") if x.is_file()]
         last = max((x.stat().st_mtime for x in files), default=None)

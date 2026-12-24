@@ -1,0 +1,4 @@
+served when the makers' own price reaches the order (index moves 40 bp past the quote's middle): 3404 records, waiting costs +38 bp a side, served 74% and 77%; error of a look of 30 days 11, of 100 days 6
+served only when their price goes a full spread through (80 bp): 3404 records, waiting costs +67 bp a side, served 60% and 62%; error of a look of 30 days 13, of 100 days 7
+served by passing orders too, half of the time at once: 3404 records, waiting costs +15 bp a side, served 81% and 81%; error of a look of 30 days 9, of 100 days 5
+crossing: 40 of half spread and 9 of fee, 49 bp a side

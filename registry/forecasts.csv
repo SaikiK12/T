@@ -808,3 +808,7 @@ F769,resolve,R595-PAYS,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md
 F770,resolve,R595-ABSENT,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,0,Resolve of F766
 F771,resolve,R595-LEFT,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,1,"Resolve of F767; +343, t 5.56"
 F772,resolve,R595-INDEX,2026-12-24,R595 read,,experiments/vol_week_v1/FINDINGS.md:3,1,Resolve of F768; +385
+F773,forecast,R596-CHEAP,2026-12-24T17:38Z,R596 look 1 answers CHEAP,0.12,experiments/vol_cost_v1/PREREG.md:33,,
+F774,forecast,R596-DEAR,2026-12-24T17:38Z,R596 look 1 answers DEAR,0.40,experiments/vol_cost_v1/PREREG.md:33,,
+F775,forecast,R596-ABOVE,2026-12-24T17:38Z,R596 look 1: waiting costs more than crossing,0.45,experiments/vol_cost_v1/PREREG.md:33,,
+F776,forecast,R596-SERVED,2026-12-24T17:38Z,R596 look 1: at least half of the waiting orders served (sales and purchases together),0.70,experiments/vol_cost_v1/PREREG.md:33,,

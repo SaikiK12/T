@@ -35,8 +35,8 @@
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 20 | 0 | 3 | 8 | 4 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
-| [Mesures de coûts, de données et outils (sans pari)](#infra) | 39 | 0 | 16 | 1 | 3 | 19 |
-| **Total** | **428** | **16** | **51** | **155** | **81** | **125** |
+| [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
+| **Total** | **429** | **16** | **51** | **155** | **81** | **126** |
 
 <a id="carry"></a>
 
@@ -591,3 +591,4 @@ Coûts réels des carnets d'ordres, frais, fidélité des données, outils du co
 | R429 | [`paper_quote_scope_v1`](../../experiments/paper_quote_scope_v1) | Native DTB3 source scope and paper continuity | enregistré |
 | R497 | [`gatemaker_v1`](../../experiments/gatemaker_v1) | M546 measurement: what a resting order at the touch earns or loses on Gate's USDT perps (5-second markout) ag… | mesure faite |
 | R498 | [`gatefill_fwd`](../../experiments/gatefill_fwd) | M546 forward on paper: R390's C14 Gate leg as a resting order (inside the spread when there is room, else at… | en cours |
+| R596 | [`vol_cost_v1`](../../experiments/vol_cost_v1) | Hyperliquid's perpetual on bitcoin's 30-day implied volatility (mkts:BVIV): what does one side of 1,000 dolla… | enregistré |

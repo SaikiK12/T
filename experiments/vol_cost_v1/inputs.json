@@ -1,0 +1,5 @@
+{
+ "scripts/run_vol_cost.py": "01fdc7750fba977fae7f0d95da5895eca2e5cc5d881681fcdec1a2b255e4be8a",
+ "tests/test_run_vol_cost.py": "b68b41c748a35295c2f07b5af87b0673357107da85a7d91d78279f19c0296360",
+ "experiments/vol_cost_v1/results/design.txt": "94acc32f823a29e475ec0f5c1610b271ebaedb3c8f1765fe0e184c665a3cd55d"
+}
