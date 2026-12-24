@@ -3008,8 +3008,8 @@
       "sha256": "8787ffb565b794159a7ba49e356c6b6430e1d3b789200b29d045a6baedfbfa48"
     },
     "data/operations/quant_quote_scope_v1/dispatch.jsonl": {
-      "mtime_ns": 1798073425261452618,
-      "sha256": "770c9752726754681792376f392dc75b17e212e0d9275ae9ed26821c9f208495"
+      "mtime_ns": 1798098785208370946,
+      "sha256": "94b509c0e11c75c2dc2263dd40d94181ede8f534e35e84dc16b3eab746223935"
     },
     "data/operations/quant_quote_scope_v1/latest.json": {
       "mtime_ns": 1798073425261452618,
@@ -8831,6 +8831,10 @@
       "mtime_ns": 1798073418415495854,
       "sha256": "d6584413cb225aa5882e361863c3dc789247bb7c730d8d1ea1923530faee7be1"
     },
+    "data/operations/quant_quote_scope_v1/runs/20261224T07/reservation.json": {
+      "mtime_ns": 1798098785208370946,
+      "sha256": "3d2a170f9cc0aa4a86ed0fcca7bc3b4f321f3945d48d281c98b6d24ff3103448"
+    },
     "data/operations/quant_takeover_v1/dispatch.jsonl": {
       "mtime_ns": 1794059802320170768,
       "sha256": "e78f8b5e0ebb0f1fb3fcc7248bb344617cfc753191e5bafab77e2c35088e1b55"
@@ -13608,7 +13612,7 @@
       "sha256": "6b69b291234f2c13d3a7e528b1586ae150270fedc8cf058c8105f2cbbe0001f2"
     }
   },
-  "last_report": "data/operations/quant_quote_scope_v1/latest.json",
+  "last_report": "data/operations/quant_quote_scope_v1/runs/20261224T07/reservation.json",
   "meaning": "R429 selected; same native paper rules, scoped DTB3 data and all original limits",
   "owner": "github-actions",
   "participant_prereg_sha256": "634cc63e3fac021a2dc142304021789c127ab916718a0c6da70e78a3e36067b5",
@@ -13619,5 +13623,5 @@
   "schema": 1,
   "seed_commit": "8af66710ae3d7cb4a4a04aac32dfeb3b00b46456",
   "source_code_commit": "878fddbb65159616014f3b9bbd6ca5076259cd70",
-  "updated_utc": "2026-12-24T00:50:29.897086+00:00"
+  "updated_utc": "2026-12-24T07:53:06.858769+00:00"
 }
