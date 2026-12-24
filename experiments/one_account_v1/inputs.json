@@ -1,0 +1,6 @@
+{
+ "data/one_account/funding/PAXG.parquet": "e5509cb9d3593defd12c30634854ee42a9a67551470013d1e0d77204a304cccf",
+ "data/one_account/funding/xyz_GOLD.parquet": "80224ba690f418f3a8e604c3dabf1f153b58f708409d38a219a8cb896f4d7015",
+ "data/one_account/candles_4h/PAXG.parquet": "b1ee0e39cb8044227194eb19e8bfbca5ffc3e62893008fc2c183cb7be92c1877",
+ "data/one_account/candles_4h/xyz_GOLD.parquet": "20a588657f7c3570f48619ae640ae11b4ed270b216f3cfb19f25784dcb9d0fd3"
+}

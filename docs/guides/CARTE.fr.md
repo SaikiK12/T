@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 112 | 9 | 8 | 21 | 39 | 35 |
+| [Portage de financement crypto entre plateformes](#carry) | 113 | 9 | 8 | 21 | 39 | 36 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
 | [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 20 | 0 | 3 | 8 | 4 | 5 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **430** | **16** | **51** | **155** | **81** | **127** |
+| **Total** | **431** | **16** | **51** | **155** | **81** | **128** |
 
 <a id="carry"></a>
 
@@ -158,6 +158,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R927 | [`x_thinbook_v1`](../../experiments/x_thinbook_v1) | Thin-coin Kraken PF_ funding rebuilt from public order events (history/v3 market orders: resting book after a… | nul |
 | R926 | [`x_position_v1`](../../experiments/x_position_v1) | Positioning-signed CARRY_KHL side (H-POSITION, K35): T1 next-week Kraken-minus-HL funding D on Kraken's log(l… | en cours |
 | R928 | [`x_sizing_v2`](../../experiments/x_sizing_v2) | Gate-0 rerun of R871's sizing of the real two-direction Kraken/Hyperliquid carry book (R508's R275 book, 297… | nul |
+| R598 | [`one_account_v1`](../../experiments/one_account_v1) | Two perpetual contracts on the same thing held against each other in one Hyperliquid margin account: does the… | enregistré |
 
 <a id="carry-tradfi"></a>
 

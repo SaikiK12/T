@@ -1,0 +1,9 @@
+gold, sizes only: 269 days, 1615 candles; the two prices part by 22 bp (standard deviation of their ratio), largest step of 4 hours 60 bp;
+the daily payment difference moves by 4.0 bp; error of the net a day, on capital: 0.94 bp
+  269 days, true gap  0.00% a year -> net -0.26 bp a day, t expected -0.3, chance of PAYS 0%, of NOT 94%
+  269 days, true gap  2.00% a year -> net +0.84 bp a day, t expected +0.9, chance of PAYS 7%, of NOT 65%
+  269 days, true gap  3.65% a year -> net +1.74 bp a day, t expected +1.8, chance of PAYS 29%, of NOT 29%
+  269 days, true gap  5.47% a year -> net +2.74 bp a day, t expected +2.9, chance of PAYS 69%, of NOT 5%
+  269 days, true gap  8.00% a year -> net +4.12 bp a day, t expected +4.4, chance of PAYS 98%, of NOT 0%
+  111 days, true gap  5.47% a year -> net +2.37 bp a day, t expected +1.5, chance of PAYS 20%, of NOT 22%
+  380 days, true gap  5.47% a year -> net +2.82 bp a day, t expected +3.6, chance of PAYS 88%, of NOT 2%

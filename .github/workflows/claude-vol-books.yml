@@ -77,7 +77,7 @@ jobs:
         run: |
           python -m pip install uv==0.12.23
           uv venv --python 3.12.14 .venv
-          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock
+          uv pip sync --require-hashes --python .venv/bin/python requirements-test.lock requirements-net.lock
           .venv/bin/python scripts/run_vol_cost.py record
       - name: Commit R596's journal
         if: always() && steps.r596.outcome == 'success'
