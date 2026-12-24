@@ -63,10 +63,10 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                879  reading guides, rules, method dossiers, reviews and provenance
+docs/                                880  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
-  methods/                            13  one dossier per method: definition, variants, lab tests, rungs not climbed
+  methods/                            14  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        150  one provenance record per data folder
   reviews/                           555  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
@@ -197,6 +197,7 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
+  - [Dossier: redeemable tokens (LSTs, LRTs) sold under their redemption value, bought from sellers in a hurry and redeemed after the queue (started 2026-12-24)](docs/methods/redemption_discounts.md)
   - [Dossier: selling volatility, an option sold and its price hedged away (VOL1; started 2026-12-24)](docs/methods/volatility_sale.md)
   - [Dossier: twin prices, one company with two listed shares (TWIN1; started 2026-12-23)](docs/methods/twin_prices.md)
   - [Dossier: the pre-announcement premium on the S&P 500 future (FM1)](docs/methods/preannouncement.md)
