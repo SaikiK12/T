@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-23T23:00:00+00:00",
+ "last_scored_hour": "2026-12-24T00:00:00+00:00",
  "days_ticketed": 84,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.621142957216056,
+  "market_mean_apr_now": -0.6162641482909134,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.36949071517180226,
+    "apr": 0.3722184806550407,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.2109979808725863,
+    "apr": 0.21851333161976072,
+    "spot": false
+   },
+   {
+    "symbol": "EWYUSDT",
+    "apr": 0.21185329793074933,
     "spot": false
    },
    {
     "symbol": "SAMSUNGUSDT",
-    "apr": 0.20675181993889663,
+    "apr": 0.20259568673888378,
     "spot": false
    },
    {
     "symbol": "SKHYNIXUSDT",
-    "apr": 0.1789740986233331,
-    "spot": false
-   },
-   {
-    "symbol": "FIGHTUSDT",
-    "apr": 0.17028831494220262,
+    "apr": 0.17879403195214158,
     "spot": false
    }
   ],
@@ -78,23 +78,23 @@
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3682849976454842
+    "apr": 0.3709616643330568
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.21011833453182288
+    "apr": 0.21766166687787822
    }
   ],
-  "market_mean_apr_now": -1.3637087632464187,
+  "market_mean_apr_now": -1.3549064445579622,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.3682849976454842,
+    "apr": 0.3709616643330568,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.21011833453182288,
+    "apr": 0.21766166687787822,
     "spot": true
    },
    {
@@ -104,7 +104,7 @@
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.11838166469412197,
+    "apr": 0.10949999723379733,
     "spot": true
    },
    {
@@ -156,7 +156,7 @@
    "avg_open": 2.102564102564102,
    "ann": 0.07004821527364956,
    "sharpe": 4.420999181470492,
-   "t_nw": 1.887690955545681,
+   "t_nw": 1.8876909555456807,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 57,
