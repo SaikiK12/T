@@ -688,8 +688,18 @@ M1343,behaviour,cex_perp,,keyword:retail,keyword:Binance,,TESTED,,R932
 M612,none,cex_perp,,fallback,default:core venue,,PARTIAL,,
 M615,liquidity,cex_perp,,keyword:quote,default:core venue,,TESTED,,R587
 M616,none,cex_perp,,fallback,default:core venue,,TESTED,,R588
-M1325,none,cex_perp,,keyword:execution,default:core venue,,REGISTERED,,
-M1326,none,cex_perp,,keyword:cost,default:core venue,,REGISTERED,,
-M1327,behaviour,cex_perp,,keyword:long/short,default:core venue,,REGISTERED,,
-M1328,none,dex_perp,,fallback,keyword:GMX,,REGISTERED,,
-M1329,classic,cex_perp,,keyword:Trend,default:core venue,,REGISTERED,,
+M617,none,cex_perp,,keyword:cost,keyword:Binance,,TESTED,,R589
+M1325,none,cex_perp,,keyword:execution,default:core venue,,REGISTERED,,R941
+M1326,none,cex_perp,,keyword:cost,default:core venue,,REGISTERED,,R941
+M1327,behaviour,cex_perp,,keyword:long/short,default:core venue,,REGISTERED,,R941
+M1328,none,dex_perp,,fallback,keyword:GMX,,REGISTERED,,R941
+M1329,classic,cex_perp,,keyword:Trend,default:core venue,,REGISTERED,,R941
+M618,none,cex_perp,,keyword:cost,keyword:funding,,TESTED,,R590
+M619,none,cex_spot,cex_perp,fallback,keyword:spot,,TESTED,,R591
+M620,insurance,options,,keyword:straddle,keyword:straddle,,TESTED,,R592
+M621,insurance,options,cex_perp,keyword:straddle,keyword:straddle,,PARTIAL,,R593
+M622,financing,tradfi,,keyword:carry,keyword:VIX,,TESTED,,R594
+M623,behaviour,cex_perp,,keyword:Calendar,keyword:perp,,TESTED,,R595
+M624,none,cex_perp,,keyword:cost,keyword:perp,,PARTIAL,,R596
+M625,none,cex_perp,,keyword:cost,keyword:perp,,PARTIAL,,R597
+M626,none,dex_perp,,keyword:leverage,keyword:Hyperliquid,,PARTIAL,,R598

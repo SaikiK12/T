@@ -611,7 +611,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (296)
+## Tools and everything else (297)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -820,6 +820,7 @@ line is the first line of the script's own docstring.
 - [`rebalance_run.py`](rebalance_run.py): REBALANCE replay (docs/reviews/rebalance_20261223.md): margin transfers between the Kraken-long and Hyperliquid-short accounts of CARRY_KHL on seen paths.
 - [`rebalance_sim.py`](rebalance_sim.py): Two margin accounts, not one pool: how often a levered design-gap book must move collateral between its venues, how much, and how close an account comes to liquidation between daily checks.
 - [`recording_segments.py`](recording_segments.py): Segment, verify or restore one explicit RECORDED file; never uploads or deletes originals.
+- [`redeem_fetch.py`](redeem_fetch.py): Fetch daily executable quotes and redemption values of 12 LSTs/LRTs on Ethereum L1 (REDEEMDATA, 2026-12-24) into data/redeem_20261224.
 - [`registry_haircut.py`](registry_haircut.py): Haircut of the lab's live claims (plan step 5; playbook item 6): each claim's t against Harvey, Liu and Zhu's t > 3.0 bar and against a Bonferroni bar for the number of trials the lab has run in ...
 - [`repair_equation_funding.py`](repair_equation_funding.py): Recover only missing Lighter page seams into a new copy; never edit R310 inputs.
 - [`repo_completeness_audit.py`](repo_completeness_audit.py): Whole-Repository Completeness Auditor & Non-Destructive Master Catalog Generator.

@@ -1,0 +1,435 @@
+{
+ "folder": "data/redeem_20261224",
+ "unit": "REDEEMDATA",
+ "created_utc": "2026-12-24T22:29:12Z",
+ "branch": "kiro/redeem-data",
+ "script": "scripts/redeem_fetch.py",
+ "module": "lab/redeem.py",
+ "cut_rule": "every block read <= 26086587 (2026-09-30T00:03:35Z), all day blocks <= 26086570 (2026-09-30T00:00:11Z); no request at or after 2026-10-01 00:00 UTC",
+ "sources": {
+  "primary_rpc": "https://cloudflare-eth.com (batches of 10)",
+  "second_rpc": "https://eth.drpc.org (batches of 3, free-plan limit)",
+  "methods": [
+   "eth_getBlockByNumber",
+   "eth_call"
+  ],
+  "throttle": "<= 2 requests/s per host, backoff on 429/5xx",
+  "docs": "docs_index.csv (URL, UTC, status, sha256)"
+ },
+ "requests_by_host": {
+  "https://cloudflare-eth.com": 2141,
+  "https://eth.drpc.org": 329,
+  "https://docs.lido.fi/deployed-contracts/": 1,
+  "https://docs.lido.fi/contracts/withdrawal-queue-erc721/": 1,
+  "https://docs.lido.fi/contracts/wsteth/": 1,
+  "https://docs.rocketpool.net/overview/contracts-integrations": 1,
+  "https://docs.rocketpool.net/guides/staking/overview": 1,
+  "https://raw.githubusercontent.com/coinbase/cbeth/main/README.md": 1,
+  "https://help.coinbase.com/en/coinbase/trading-and-funding/staking-and-inflation/cbeth-faq": 1,
+  "https://www.staderlabs.com/docs-v1/Ethereum/smart-contracts": 1,
+  "https://docs.stakewise.io/for-developers/networks/mainnet": 1,
+  "https://etherfi.gitbook.io/etherfi/contracts-and-integrations/deployed-contracts": 1,
+  "https://docs.renzoprotocol.com/docs/contracts/ethereum-mainnet-addresses": 1,
+  "https://docs.renzoprotocol.com/docs/product/withdrawals": 1,
+  "https://kelp.gitbook.io/kelp/contract-addresses": 1,
+  "https://docs.puffer.fi/protocol/contracts": 1,
+  "https://docs.swellnetwork.io/developers/deployed-contracts": 1,
+  "https://docs.mantle.xyz/meth/introduction/contracts": 1,
+  "https://docs.uniswap.org/contracts/v3/reference/deployments/ethereum-deployments": 1,
+  "https://sourcify.dev/server/check-all-by-addresses?chainIds=1&addresses=0x1F98431c8aD98523631AE4a59f267346ea31F984,0x2A261e60FB14586B474C208b1B7AC6D0f5000306,0x349A73444b1a310BAe67ef67973022020d70020d,0x387dBc0fB00b26fb085aa658527D5BE98302c84C,0x61fFE014bA17989E743c5F6cB21bF9697530B21e,0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0,0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7,0xA35b1B31Ce002FBF2058D22F30f95D405200A15b,0xBA12222222228d8Ba445958a75a0704d566BF2C8,0xBe9895146f7AF43049ca1c1AE358B0541Ea49704,0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee,0xD9A442856C234a39a81a089C06451EBAa4306a72,0xF98B45FA17DE75FB1aD0e7aFD971b0ca00e379fC,0xFAe103DC9cf190eD75350761e95403b7b8aFa6c0,0xae78736Cd615f374D3085123A210448E74Fc6393,0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84,0xbf5495Efe5DB9ce00f80364C8B423567e58d2110,0xcA11bde05977b3631167028862bE2a173976CA11,0xcf5EA1b38380f6aF39068375516Daf40Ed70D299,0xd5F7838F5C461fEFF7FE49ea5ebaF7728bB0ADfa,0xe3cBd06D7dadB3F4e6557bAb7EdD924CD1489E8f,0xf1C9acDc66974dFB6dEcB12aA385b9cD01190E38": 1
+ },
+ "manifest": "manifest.jsonl (sha256 of every response; raw pages gzipped in raw/)",
+ "blocks": {
+  "days": 1614,
+  "first": {
+   "date": "2022-05-01",
+   "block": "14688630",
+   "ts": "1651363205",
+   "prev_ts": "1651363177",
+   "lag_s": "5"
+  },
+  "last": {
+   "date": "2026-09-30",
+   "block": "26086570",
+   "ts": "1790726411",
+   "prev_ts": "1790726399",
+   "lag_s": "11"
+  },
+  "rule": "first block with timestamp >= 00:00 UTC; ts(b-1) < 00:00 checked for every day (exact search, no interpolation)"
+ },
+ "quotes": {
+  "token_days_planned": 12178,
+  "token_days_with_response": 12157,
+  "rows": 91100,
+  "rows_ok_by_token": {
+   "ETHx": 4628,
+   "cbETH": 9484,
+   "ezETH": 5595,
+   "mETH": 3776,
+   "osETH": 3048,
+   "pufETH": 4131,
+   "rETH": 15720,
+   "rsETH": 3176,
+   "rswETH": 736,
+   "stETH": 16320,
+   "weETH": 8263,
+   "wstETH": 15797
+  },
+  "rows_failed_by_token": {
+   "ETHx": 0,
+   "cbETH": 0,
+   "ezETH": 245,
+   "mETH": 0,
+   "osETH": 0,
+   "pufETH": 129,
+   "rETH": 0,
+   "rsETH": 0,
+   "rswETH": 0,
+   "stETH": 0,
+   "weETH": 1,
+   "wstETH": 51
+  },
+  "no_response": [
+   [
+    "2024-10-06",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-10-19",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-10-20",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-10-21",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-11-07",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-11-13",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-11-15",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-11-16",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-11-17",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-09",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-10",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-11",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-13",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-14",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-15",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-26",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-27",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-28",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-29",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-30",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ],
+   [
+    "2024-12-31",
+    "weETH",
+    "{'code': -32000, 'message': 'out of gas'}"
+   ]
+  ]
+ },
+ "coverage_share_2026_07_01": {
+  "ETHx": "0.7955476184878935",
+  "cbETH": "0.7880436010424918",
+  "ezETH": "0.0",
+  "mETH": "0.999810056920227",
+  "osETH": "0.0",
+  "pufETH": "0.0",
+  "rETH": "0.0",
+  "rsETH": "0.0",
+  "rswETH": "0.0",
+  "stETH": "0.996449653980699",
+  "weETH": "0.9794630919949936",
+  "wstETH": "0.08096526356693466"
+ },
+ "periods_without_eligible_pool_at_start": {
+  "ETHx": 6,
+  "cbETH": 5,
+  "ezETH": 11,
+  "mETH": 8,
+  "osETH": 10,
+  "pufETH": 12,
+  "rsETH": 11,
+  "rswETH": 16,
+  "weETH": 7,
+  "rETH": 1
+ },
+ "xcheck": {
+  "seed": 20261224,
+  "token_days": 12157,
+  "aggregate_sample": 243,
+  "aggregate_mismatch": 0,
+  "direct_sample": 20,
+  "rate_days": 50,
+  "rate_mismatch": 0,
+  "rate_calls": 355,
+  "seconds": 583,
+  "direct_bytes_mismatch_note": "byte mismatches come from QuoterV2's gasEstimate word; compared on decoded amounts instead",
+  "direct_bytes_mismatch": 63,
+  "direct_compared": 164,
+  "direct_amount_mismatch": 0
+ },
+ "waitcheck": {
+  "same_block_sample": 40,
+  "same_block_exact": 40,
+  "same_block_mismatch": 0,
+  "overlap_pool_days": 2417,
+  "same_block_days_in_overlap": 66,
+  "within_1e-4_rel": 2405,
+  "within_1e-3_rel": 2417,
+  "note": "WAITPRICE blocks are interpolated (nearest 00:00 UTC); ours are the first block at or after 00:00 UTC, so different-block pairs differ by pool activity between the two blocks"
+ },
+ "files": {
+  "blocks.csv": {
+   "bytes": 72584,
+   "sha256": "7239b55905a1462dd4d8ca2384803f8ccdc130e694110da3a47a5e6d4bbe7b42"
+  },
+  "checks.json": {
+   "bytes": 6970,
+   "sha256": "508e5ab5376f6458a775b5e56b040403369dc5f48b66676d9e19a7ee1b156503"
+  },
+  "coverage_counts.csv": {
+   "bytes": 3785,
+   "sha256": "31605c5bb4a4a5acd2ff38eb1e167a2cfae240ccee87f5108b7e9913018bf6b8"
+  },
+  "coverage_liquidity.csv": {
+   "bytes": 36755,
+   "sha256": "829dfdd943a3f1b5b5a2f6b8caaaad214c271d76d29283a461c97e80a0d67752"
+  },
+  "docs_index.csv": {
+   "bytes": 5388,
+   "sha256": "38c95d10384cac9adc848edcebde4dd18a47a6cb8194d40ab86bf948a3bf89fc"
+  },
+  "headers.jsonl": {
+   "bytes": 815016,
+   "sha256": "6451b5d820912af1fd6008d0cfb798af700dc09de316b1cfde529e34ad4c7a58"
+  },
+  "manifest.jsonl": {
+   "bytes": 4205002,
+   "sha256": "b43b1d2c360ac7668a98076a5daa91910c3ba78f7d3f345bd6ae0000e1fe7899"
+  },
+  "pool_rank.csv": {
+   "bytes": 169334,
+   "sha256": "29dceb7d41a2193e8aed853bd3f173c13fcfcb0e2af111fa2d01e1832d81b30a"
+  },
+  "pools.json": {
+   "bytes": 18651,
+   "sha256": "cd28364fbe574dcf6f42945857aad7c0b8c3bc2deaa8bcccd90d20eaa98004e5"
+  },
+  "quotes.csv": {
+   "bytes": 13062969,
+   "sha256": "467b1579b3d02981cb7bce85303122558a701a997fed14c6d582e78ccd3cc6fc"
+  },
+  "quotes_raw.jsonl": {
+   "bytes": 46853674,
+   "sha256": "5437b01671f64008c5d69cd016de3cf43b43fdee47bbd606b9eee048fdfdde0d"
+  },
+  "rates.csv": {
+   "bytes": 1167392,
+   "sha256": "bb05d9a263a87a3652f15e22ebb0fb263d4bee611f8c3ab4e91516624ef1c13d"
+  },
+  "rates_all.csv": {
+   "bytes": 1700496,
+   "sha256": "11fba20e3de78d40c8d2aaf69f278e10721dc1374232cd93b3da0a381f857748"
+  },
+  "rates_all_raw.jsonl": {
+   "bytes": 6232766,
+   "sha256": "3256569fe4177690a514a6ddeb9feed278d6396e06ae65c40238773e5298e91e"
+  },
+  "raw/blocks_cf.jsonl.gz": {
+   "bytes": 64324854,
+   "sha256": "170741392112282be7bc021bed0e4c44d6dedcc668f9ca67b72c1119c747d760"
+  },
+  "raw/discover_drpc.jsonl.gz": {
+   "bytes": 27168,
+   "sha256": "5cb5c8da42a9f7e8fd74c85f1917eb8d9fd79815ea640962bc69d6d0ca66e8d2"
+  },
+  "raw/docs/coinbase_cbeth_faq.gz": {
+   "bytes": 2940,
+   "sha256": "e39016eced22c64a970797645822f9a3980559fd7433be95069e201c884a7c88"
+  },
+  "raw/docs/coinbase_cbeth_repo.gz": {
+   "bytes": 54,
+   "sha256": "358e1f6578dc6f9188d116b9b440f45aa54b0161ff4ee7f9e50cc76c3eadbbbf"
+  },
+  "raw/docs/etherfi_contracts.gz": {
+   "bytes": 142005,
+   "sha256": "e8418429449fb2bf8754b578ad33936bbcd22158bbe91b9b1f20bc4b0128a940"
+  },
+  "raw/docs/kelp_contracts.gz": {
+   "bytes": 58,
+   "sha256": "55ddb08daa2e713ef157871c72054a10e2f1ad1300df2e3fd4eb7a9e9eb06bb7"
+  },
+  "raw/docs/lido_deployed.gz": {
+   "bytes": 37519,
+   "sha256": "ef5c250ec4922bc74b045422102c328e5ff734e57fc9caabdfdb3b946bfae18a"
+  },
+  "raw/docs/lido_withdrawal_queue.gz": {
+   "bytes": 17812,
+   "sha256": "0880b5cb117ba315130e9a61ae2aa1c147e4e6f0af2336bd5782178957ca9bab"
+  },
+  "raw/docs/lido_wsteth.gz": {
+   "bytes": 7862,
+   "sha256": "2537fb26b0d8fa8f42b176011ebaf2f9190e2b48bcc2a8023bbca39bd48fb7d3"
+  },
+  "raw/docs/mantle_meth_contracts.gz": {
+   "bytes": 40382,
+   "sha256": "836f561f3c6e4c8e369f9c4a3bec9f9fe545a373ade31bbcf4aa674bcc41e211"
+  },
+  "raw/docs/puffer_contracts.gz": {
+   "bytes": 2767,
+   "sha256": "e02f36efc08d27dced58d0a488148706f704b2567ff02af027f982aa58c2038d"
+  },
+  "raw/docs/renzo_contracts.gz": {
+   "bytes": 41252,
+   "sha256": "ff447879ab73d232d8714982a9125139a230ca39139f0f6e9b2eef70b1d1cd32"
+  },
+  "raw/docs/renzo_withdrawals.gz": {
+   "bytes": 66987,
+   "sha256": "cd7d0e98e3e290145d0df73033aaa2fda31214a629b47f37071f79a3b0fe10a4"
+  },
+  "raw/docs/rocketpool_contracts.gz": {
+   "bytes": 5739,
+   "sha256": "f6f2f67af660ffa2aeddabe18a475b90b7c861f6034bd145809c5cc2924ab236"
+  },
+  "raw/docs/rocketpool_staking.gz": {
+   "bytes": 5737,
+   "sha256": "038261157558e644fe869fa4fc9970ca1f9172c420a02c57d5c6f56a6327c750"
+  },
+  "raw/docs/sourcify_check.gz": {
+   "bytes": 560,
+   "sha256": "e7f7e33f9e55f9078ace516a26992e0439b776cacf88f313c30cd1427ffca78e"
+  },
+  "raw/docs/stader_contracts.gz": {
+   "bytes": 11167,
+   "sha256": "5c7ec70e3758face40822910093f17e821d2deb94b8572ce2b2b8ac4481af026"
+  },
+  "raw/docs/stakewise_mainnet.gz": {
+   "bytes": 3557,
+   "sha256": "18ca127e5bdbdf089e250be72b699d70bbf6d930a37d3c9b37ff0cc086591a4e"
+  },
+  "raw/docs/swell_contracts.gz": {
+   "bytes": 10662,
+   "sha256": "f08278e1c711b76bbfa9573030b51913012018b45ec55eb2c225359d4f9952e8"
+  },
+  "raw/docs/uniswap_v3_deployments.gz": {
+   "bytes": 57623,
+   "sha256": "2d46c03c5ab03dd6e160d588929af36e9037bcfc82906b44ae8554de7db45810"
+  },
+  "raw/quotes_cf.jsonl.gz": {
+   "bytes": 3665470,
+   "sha256": "34633790e19a43ee87c3677b700a4122c7a677b6b61f208d05763b773293c00a"
+  },
+  "raw/rank_cf.jsonl.gz": {
+   "bytes": 241429,
+   "sha256": "eb46364da05524a0030f81ab68e26a1e7de4f649baf6ef421c539bda09df28d3"
+  },
+  "raw/rates_all_cf.jsonl.gz": {
+   "bytes": 407619,
+   "sha256": "2cc5ce55094ee3dc8efb317fa57dcce9d5fbee36e69a108b47eae8c1c3e02531"
+  },
+  "raw/waitcheck_cf.jsonl.gz": {
+   "bytes": 2158,
+   "sha256": "c41876d41c262d4bae0404cca0523038e344c83a8c0ad94d9e0420643faac97a"
+  },
+  "raw/xcheck_direct_drpc.jsonl.gz": {
+   "bytes": 31283,
+   "sha256": "4c1743e7c3e65802f9fc582a896f405f43e5207a4152ee652e6388748b394438"
+  },
+  "raw/xcheck_drpc.jsonl.gz": {
+   "bytes": 145764,
+   "sha256": "663a0a7b7a9291b7ed2e5a83ad863cfde09547b0bdd81767b220df1ab6ee133e"
+  },
+  "raw/xcheck_rates_drpc.jsonl.gz": {
+   "bytes": 60250,
+   "sha256": "3616cc7e2dac1e634910390064b001f4f06c18309773378e9c8ca6fa667fe6f7"
+  },
+  "redemption_paths.csv": {
+   "bytes": 6674,
+   "sha256": "ba63cddf700aadb98292ab579b7cb1859bf901d89c45ec2014f81065bfc57ac4"
+  },
+  "selection.json": {
+   "bytes": 31542,
+   "sha256": "5b1550fb32c15a9113567070b8dba22a734eeca7def9daebd18b15685b5ea337"
+  },
+  "waitcheck.json": {
+   "bytes": 383,
+   "sha256": "8d94d9745dfed2a6bc185c06e5373441c72b4feb589a564f4962ceca86c19100"
+  },
+  "xcheck.json": {
+   "bytes": 406,
+   "sha256": "bf505264b5d6b91028515f461788d2bed152e5bba5d89270304ea539887e8cfa"
+  }
+ },
+ "combined_sha256": "0eda1af1856b2d43793d49007626aa2496460d1b41749278a1f818bc6d999afe",
+ "status": "COMPLETE"
+}

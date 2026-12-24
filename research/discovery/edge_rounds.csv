@@ -419,4 +419,14 @@ R932,x_revclimb_v1,FAIL,registry NULL,behaviour forced none,cex_perp dex_perp,be
 R586,twin_twice_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M614
 R587,new_shares_v1,OPEN,registered/pending,liquidity,cex_perp,liquidity|cex_perp,methods M615
 R588,token_sales_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M616
-R941,x_dyn2_v1,OPEN,running/pending,classic,dex_perp,classic|dex_perp,own title
+R589,zero_fee_book_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M617
+R941,x_dyn2_v1,OPEN,running/pending,behaviour classic none,cex_perp dex_perp,behaviour|cex_perp classic|cex_perp none|cex_perp none|dex_perp,methods M1325 M1326 M1327 M1328 M1329
+R590,leaders_fresh_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M618
+R591,leaders_early_v1,OPEN,registered/pending,none,cex_spot,none|cex_spot,methods M619
+R592,vol_sale_v1,OPEN,registered/pending,insurance,options,insurance|options,methods M620
+R593,vol_paper_v1,OPEN,registered/pending,insurance,options,insurance|options,methods M621
+R594,vol_slope_v1,OPEN,registered/pending,financing,tradfi,financing|tradfi,methods M622
+R595,vol_week_v1,OPEN,registered/pending,behaviour,cex_perp,behaviour|cex_perp,methods M623
+R596,vol_cost_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M624
+R597,vol_weekend_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M625
+R598,one_account_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M626
