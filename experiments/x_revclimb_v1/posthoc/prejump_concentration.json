@@ -1,0 +1,1313 @@
+{
+ "bounds": {
+  "fills_ts_lt": 1759276800,
+  "panel_week_le": 112,
+  "state_bar_open_lt": 1759298400
+ },
+ "check_against_results_t3": {
+  "correct_sign_pairs": 482.0,
+  "numerator_usd": 9005626.01966313,
+  "pooled_Q": 0.1572239949841271,
+  "sum_abs_climb_mtm_usd": 57278954.27521934
+ },
+ "events_nonzero": [
+  {
+   "climb_mtm_usd": 2462390.7334353006,
+   "entry_week": 87,
+   "event_id": 519,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 1.3795059347394816,
+   "numerator_usd": 3396882.630421502
+  },
+  {
+   "climb_mtm_usd": 296961.2375393355,
+   "entry_week": 88,
+   "event_id": 525,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 8.463355808028112,
+   "numerator_usd": 2513288.614487751
+  },
+  {
+   "climb_mtm_usd": 1514452.1543157205,
+   "entry_week": 76,
+   "event_id": 439,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 1.1768540027072592,
+   "numerator_usd": 1782289.0797150875
+  },
+  {
+   "climb_mtm_usd": 121870.42178549978,
+   "entry_week": 96,
+   "event_id": 562,
+   "n_fills_before_jumps": 9,
+   "numerator_over_climb_mtm": 2.1420982193361224,
+   "numerator_usd": 261058.4134964613
+  },
+  {
+   "climb_mtm_usd": 162127.0144248178,
+   "entry_week": 77,
+   "event_id": 441,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 1.1691234778313457,
+   "numerator_usd": 189546.49895475575
+  },
+  {
+   "climb_mtm_usd": 69692.859470993,
+   "entry_week": 61,
+   "event_id": 275,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": 2.385563515401132,
+   "numerator_usd": 166256.74283797914
+  },
+  {
+   "climb_mtm_usd": 584889.3447197803,
+   "entry_week": 79,
+   "event_id": 478,
+   "n_fills_before_jumps": 35,
+   "numerator_over_climb_mtm": 0.23519837840734453,
+   "numerator_usd": 137565.02542582667
+  },
+  {
+   "climb_mtm_usd": 546647.4459985758,
+   "entry_week": 66,
+   "event_id": 320,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.21865354389333908,
+   "numerator_usd": 119526.40132783129
+  },
+  {
+   "climb_mtm_usd": 465820.1750209031,
+   "entry_week": 73,
+   "event_id": 418,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.24790333614311183,
+   "numerator_usd": 115478.37543045013
+  },
+  {
+   "climb_mtm_usd": 115689.2039564681,
+   "entry_week": 91,
+   "event_id": 528,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.8763083953510472,
+   "numerator_usd": 101379.42067853258
+  },
+  {
+   "climb_mtm_usd": 25149.405902582115,
+   "entry_week": 65,
+   "event_id": 294,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 3.7056881856255997,
+   "numerator_usd": 93195.85632870127
+  },
+  {
+   "climb_mtm_usd": 83066.44317990981,
+   "entry_week": 97,
+   "event_id": 573,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.8103656641566565,
+   "numerator_usd": 67314.19339661878
+  },
+  {
+   "climb_mtm_usd": 90588.42953002287,
+   "entry_week": 78,
+   "event_id": 456,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.7260358902366341,
+   "numerator_usd": 65770.45107896875
+  },
+  {
+   "climb_mtm_usd": 82864.00396618445,
+   "entry_week": 79,
+   "event_id": 461,
+   "n_fills_before_jumps": 5,
+   "numerator_over_climb_mtm": 0.7412528353269424,
+   "numerator_usd": 61423.17788647723
+  },
+  {
+   "climb_mtm_usd": 101028.98677975524,
+   "entry_week": 78,
+   "event_id": 458,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.5656226594209159,
+   "numerator_usd": 57144.28418096572
+  },
+  {
+   "climb_mtm_usd": 433798.81910819723,
+   "entry_week": 78,
+   "event_id": 448,
+   "n_fills_before_jumps": 8,
+   "numerator_over_climb_mtm": 0.12245294459204734,
+   "numerator_usd": 53119.94276035164
+  },
+  {
+   "climb_mtm_usd": 81145.0340100834,
+   "entry_week": 98,
+   "event_id": 576,
+   "n_fills_before_jumps": 8,
+   "numerator_over_climb_mtm": 0.6520889513733552,
+   "numerator_usd": 52913.78013679053
+  },
+  {
+   "climb_mtm_usd": 108731.48445806761,
+   "entry_week": 79,
+   "event_id": 466,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.4125504001380825,
+   "numerator_usd": 44857.21742078349
+  },
+  {
+   "climb_mtm_usd": 170888.74953294304,
+   "entry_week": 101,
+   "event_id": 586,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.2182112944387546,
+   "numerator_usd": 37289.85524060362
+  },
+  {
+   "climb_mtm_usd": 141989.50494387682,
+   "entry_week": 101,
+   "event_id": 588,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.2607757519954782,
+   "numerator_usd": 37027.41992720515
+  },
+  {
+   "climb_mtm_usd": 79903.9019900142,
+   "entry_week": 97,
+   "event_id": 572,
+   "n_fills_before_jumps": 20,
+   "numerator_over_climb_mtm": 0.44457552777321413,
+   "numerator_usd": 35523.31939834974
+  },
+  {
+   "climb_mtm_usd": 98724.6622000254,
+   "entry_week": 79,
+   "event_id": 475,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.34065386807276643,
+   "numerator_usd": 33630.938052615886
+  },
+  {
+   "climb_mtm_usd": 132066.10968667734,
+   "entry_week": 92,
+   "event_id": 538,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.22941342357572292,
+   "numerator_usd": 30297.738361547592
+  },
+  {
+   "climb_mtm_usd": 159630.42911713087,
+   "entry_week": 67,
+   "event_id": 362,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.18890092580910683,
+   "numerator_usd": 30154.335847531027
+  },
+  {
+   "climb_mtm_usd": 67176.80884185493,
+   "entry_week": 61,
+   "event_id": 273,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.4207022822471039,
+   "numerator_usd": 28261.436793845794
+  },
+  {
+   "climb_mtm_usd": 500043.9197072202,
+   "entry_week": 66,
+   "event_id": 338,
+   "n_fills_before_jumps": 11,
+   "numerator_over_climb_mtm": 0.056066237579716655,
+   "numerator_usd": 28035.58120259777
+  },
+  {
+   "climb_mtm_usd": 104897.79165075306,
+   "entry_week": 101,
+   "event_id": 584,
+   "n_fills_before_jumps": 12,
+   "numerator_over_climb_mtm": 0.263458379414406,
+   "numerator_usd": 27636.202192457407
+  },
+  {
+   "climb_mtm_usd": 106788.42421528227,
+   "entry_week": 68,
+   "event_id": 369,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.2499187655182714,
+   "numerator_usd": 26688.431151524826
+  },
+  {
+   "climb_mtm_usd": 466928.2187760571,
+   "entry_week": 66,
+   "event_id": 327,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.05488889763861442,
+   "numerator_usd": 25629.175204979558
+  },
+  {
+   "climb_mtm_usd": 67586.32000534204,
+   "entry_week": 111,
+   "event_id": 657,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.3360220943278097,
+   "numerator_usd": 22710.496796104577
+  },
+  {
+   "climb_mtm_usd": 86249.62250241157,
+   "entry_week": 78,
+   "event_id": 454,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.2619028824008781,
+   "numerator_usd": 22589.024739369226
+  },
+  {
+   "climb_mtm_usd": 312770.4385486024,
+   "entry_week": 82,
+   "event_id": 502,
+   "n_fills_before_jumps": 14,
+   "numerator_over_climb_mtm": 0.07140346431509771,
+   "numerator_usd": 22332.892847722593
+  },
+  {
+   "climb_mtm_usd": 139753.2290202972,
+   "entry_week": 68,
+   "event_id": 372,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.15766229577253513,
+   "numerator_usd": 22033.814928964937
+  },
+  {
+   "climb_mtm_usd": 146266.84705266482,
+   "entry_week": 67,
+   "event_id": 368,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.14475530616029814,
+   "numerator_usd": 21172.902226209997
+  },
+  {
+   "climb_mtm_usd": 90034.74474861375,
+   "entry_week": 66,
+   "event_id": 326,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.22975541599411037,
+   "numerator_usd": 20685.970233641296
+  },
+  {
+   "climb_mtm_usd": 92399.14927119095,
+   "entry_week": 99,
+   "event_id": 580,
+   "n_fills_before_jumps": 8,
+   "numerator_over_climb_mtm": 0.22220610836191873,
+   "numerator_usd": 20531.65537550336
+  },
+  {
+   "climb_mtm_usd": 77380.12197632514,
+   "entry_week": 105,
+   "event_id": 620,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.23901732800569278,
+   "numerator_usd": 18495.189995535824
+  },
+  {
+   "climb_mtm_usd": 66370.67904481955,
+   "entry_week": 98,
+   "event_id": 575,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.2707111775562873,
+   "numerator_usd": 17967.284679433506
+  },
+  {
+   "climb_mtm_usd": 224775.43781898037,
+   "entry_week": 104,
+   "event_id": 615,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.07838220279601944,
+   "numerator_usd": 17618.393950691378
+  },
+  {
+   "climb_mtm_usd": 85349.03789845406,
+   "entry_week": 66,
+   "event_id": 341,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.19576576860784567,
+   "numerator_usd": 16708.420004131007
+  },
+  {
+   "climb_mtm_usd": 178968.95961369277,
+   "entry_week": 94,
+   "event_id": 555,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": 0.09302777285498863,
+   "numerator_usd": 16649.083723036245
+  },
+  {
+   "climb_mtm_usd": 87484.77249404788,
+   "entry_week": 70,
+   "event_id": 386,
+   "n_fills_before_jumps": 13,
+   "numerator_over_climb_mtm": 0.18483798428519407,
+   "numerator_usd": 16170.509003448602
+  },
+  {
+   "climb_mtm_usd": 398681.6614577111,
+   "entry_week": 67,
+   "event_id": 363,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.03613086599255188,
+   "numerator_usd": 14404.713683816495
+  },
+  {
+   "climb_mtm_usd": 86909.14299799892,
+   "entry_week": 101,
+   "event_id": 583,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.15874409856631072,
+   "numerator_usd": 13796.313562387933
+  },
+  {
+   "climb_mtm_usd": 66924.82759000128,
+   "entry_week": 95,
+   "event_id": 559,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.20392342513572917,
+   "numerator_usd": 13647.540068771208
+  },
+  {
+   "climb_mtm_usd": 70053.75713990464,
+   "entry_week": 80,
+   "event_id": 487,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.19361907214404306,
+   "numerator_usd": 13563.743457632469
+  },
+  {
+   "climb_mtm_usd": 76382.31047720181,
+   "entry_week": 72,
+   "event_id": 406,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.1765013414391103,
+   "numerator_usd": 13481.58026144473
+  },
+  {
+   "climb_mtm_usd": 91401.39789552268,
+   "entry_week": 92,
+   "event_id": 542,
+   "n_fills_before_jumps": 19,
+   "numerator_over_climb_mtm": 0.14544508980935772,
+   "numerator_usd": 13293.884525615134
+  },
+  {
+   "climb_mtm_usd": 76671.25283957878,
+   "entry_week": 77,
+   "event_id": 443,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.1678331466052281,
+   "numerator_usd": 12867.977618231538
+  },
+  {
+   "climb_mtm_usd": 83749.61824654118,
+   "entry_week": 80,
+   "event_id": 483,
+   "n_fills_before_jumps": 11,
+   "numerator_over_climb_mtm": 0.14175227159679588,
+   "numerator_usd": 11871.698631811678
+  },
+  {
+   "climb_mtm_usd": 100552.11413882353,
+   "entry_week": 66,
+   "event_id": 339,
+   "n_fills_before_jumps": 13,
+   "numerator_over_climb_mtm": 0.1083922462641705,
+   "numerator_usd": 10899.06951811834
+  },
+  {
+   "climb_mtm_usd": 1008399.0420648197,
+   "entry_week": 75,
+   "event_id": 429,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.010779451189897529,
+   "numerator_usd": 10869.988253877149
+  },
+  {
+   "climb_mtm_usd": 115645.88456333437,
+   "entry_week": 71,
+   "event_id": 399,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.0891598550066364,
+   "numerator_usd": 10310.970299781104
+  },
+  {
+   "climb_mtm_usd": 126529.08588381675,
+   "entry_week": 76,
+   "event_id": 434,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.08099576106052458,
+   "numerator_usd": 10248.319607452215
+  },
+  {
+   "climb_mtm_usd": 1463364.3555819648,
+   "entry_week": 79,
+   "event_id": 480,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.005820507600370753,
+   "numerator_usd": 8517.523353776476
+  },
+  {
+   "climb_mtm_usd": 196635.79186657982,
+   "entry_week": 66,
+   "event_id": 337,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.03997559966808554,
+   "numerator_usd": 7860.633696075385
+  },
+  {
+   "climb_mtm_usd": 245998.97932585044,
+   "entry_week": 92,
+   "event_id": 532,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.030875236283917834,
+   "numerator_usd": 7595.27661228825
+  },
+  {
+   "climb_mtm_usd": 184405.03143833217,
+   "entry_week": 92,
+   "event_id": 539,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.040665691291411676,
+   "numerator_usd": 7498.958081054281
+  },
+  {
+   "climb_mtm_usd": 274135.41636746586,
+   "entry_week": 79,
+   "event_id": 471,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": 0.027337922487528147,
+   "numerator_usd": 7494.292763740037
+  },
+  {
+   "climb_mtm_usd": 97172.27162820817,
+   "entry_week": 101,
+   "event_id": 596,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.07585027702662005,
+   "numerator_usd": 7370.543722305561
+  },
+  {
+   "climb_mtm_usd": 86105.44621787089,
+   "entry_week": 102,
+   "event_id": 603,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.07763423479115934,
+   "numerator_usd": 6684.730428475732
+  },
+  {
+   "climb_mtm_usd": 2247197.4877052223,
+   "entry_week": 79,
+   "event_id": 465,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.002949833292057405,
+   "numerator_usd": 6628.8579630606255
+  },
+  {
+   "climb_mtm_usd": 70155.4807945299,
+   "entry_week": 111,
+   "event_id": 656,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.09314662973536694,
+   "numerator_usd": 6534.746593474722
+  },
+  {
+   "climb_mtm_usd": 91535.26108533258,
+   "entry_week": 66,
+   "event_id": 352,
+   "n_fills_before_jumps": 7,
+   "numerator_over_climb_mtm": 0.05513922104254166,
+   "numerator_usd": 5047.182994170915
+  },
+  {
+   "climb_mtm_usd": 92023.37099759025,
+   "entry_week": 96,
+   "event_id": 570,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.05431276666866074,
+   "numerator_usd": 4998.043877055721
+  },
+  {
+   "climb_mtm_usd": 55474.57458404185,
+   "entry_week": 73,
+   "event_id": 421,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": 0.07691723009968786,
+   "numerator_usd": 4266.950617963043
+  },
+  {
+   "climb_mtm_usd": 106465.78994078975,
+   "entry_week": 70,
+   "event_id": 389,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.03886347141896023,
+   "numerator_usd": 4137.630184460906
+  },
+  {
+   "climb_mtm_usd": 140124.14935056766,
+   "entry_week": 72,
+   "event_id": 407,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.028735863409591056,
+   "numerator_usd": 4026.5884161230497
+  },
+  {
+   "climb_mtm_usd": 95544.03679348719,
+   "entry_week": 67,
+   "event_id": 357,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.042033418506246034,
+   "numerator_usd": 4016.042484316816
+  },
+  {
+   "climb_mtm_usd": 71757.72676139095,
+   "entry_week": 76,
+   "event_id": 436,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.05509391791377792,
+   "numerator_usd": 3953.4143078713782
+  },
+  {
+   "climb_mtm_usd": 129182.95950255508,
+   "entry_week": 81,
+   "event_id": 492,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.02846628338465671,
+   "numerator_usd": 3677.3587336683645
+  },
+  {
+   "climb_mtm_usd": 34949.7729977285,
+   "entry_week": 65,
+   "event_id": 290,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.10447607605957558,
+   "numerator_usd": 3651.4151419755835
+  },
+  {
+   "climb_mtm_usd": 79141.97492667237,
+   "entry_week": 81,
+   "event_id": 490,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.04127863706110121,
+   "numerator_usd": 3266.8728592968805
+  },
+  {
+   "climb_mtm_usd": 94101.43008969833,
+   "entry_week": 70,
+   "event_id": 390,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.0309932624821045,
+   "numerator_usd": 2916.510322711427
+  },
+  {
+   "climb_mtm_usd": 58552.34401626036,
+   "entry_week": 96,
+   "event_id": 566,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.045067845745309976,
+   "numerator_usd": 2638.8280081511452
+  },
+  {
+   "climb_mtm_usd": 93191.94679547977,
+   "entry_week": 102,
+   "event_id": 605,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.028237127241779417,
+   "numerator_usd": 2631.4728595731
+  },
+  {
+   "climb_mtm_usd": 539442.5155687791,
+   "entry_week": 102,
+   "event_id": 607,
+   "n_fills_before_jumps": 11,
+   "numerator_over_climb_mtm": 0.004839466509487641,
+   "numerator_usd": 2610.6139878888716
+  },
+  {
+   "climb_mtm_usd": 163700.2805771918,
+   "entry_week": 84,
+   "event_id": 510,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.014231899152527963,
+   "numerator_usd": 2329.7658844151256
+  },
+  {
+   "climb_mtm_usd": 71731.17803070127,
+   "entry_week": 100,
+   "event_id": 582,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": 0.025697067184452197,
+   "numerator_usd": 1843.280901074832
+  },
+  {
+   "climb_mtm_usd": 89902.64736455912,
+   "entry_week": 66,
+   "event_id": 350,
+   "n_fills_before_jumps": 11,
+   "numerator_over_climb_mtm": 0.020138749247942074,
+   "numerator_usd": 1810.5268720010163
+  },
+  {
+   "climb_mtm_usd": 216701.2712916396,
+   "entry_week": 102,
+   "event_id": 609,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": 0.006786116001098144,
+   "numerator_usd": 1470.5599645705054
+  },
+  {
+   "climb_mtm_usd": 133062.32987642896,
+   "entry_week": 86,
+   "event_id": 515,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.010044844280750078,
+   "numerator_usd": 1336.5903832425279
+  },
+  {
+   "climb_mtm_usd": 124394.4340992326,
+   "entry_week": 83,
+   "event_id": 506,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.010648315706288613,
+   "numerator_usd": 1324.5912063937424
+  },
+  {
+   "climb_mtm_usd": 90632.22953356296,
+   "entry_week": 69,
+   "event_id": 382,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.013725092334518863,
+   "numerator_usd": 1243.935718831459
+  },
+  {
+   "climb_mtm_usd": 61667.508451859285,
+   "entry_week": 61,
+   "event_id": 272,
+   "n_fills_before_jumps": 5,
+   "numerator_over_climb_mtm": 0.017342446922442446,
+   "numerator_usd": 1069.4654921656406
+  },
+  {
+   "climb_mtm_usd": 65365.951146766856,
+   "entry_week": 105,
+   "event_id": 617,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.011420225752874508,
+   "numerator_usd": 746.4939186474438
+  },
+  {
+   "climb_mtm_usd": 58800.061425394786,
+   "entry_week": 105,
+   "event_id": 618,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.009028969311583515,
+   "numerator_usd": 530.9039501291152
+  },
+  {
+   "climb_mtm_usd": 235608.28724512522,
+   "entry_week": 75,
+   "event_id": 428,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.0020445117378429787,
+   "numerator_usd": 481.70390880573865
+  },
+  {
+   "climb_mtm_usd": 80122.33940234277,
+   "entry_week": 92,
+   "event_id": 543,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.004946222901544825,
+   "numerator_usd": 396.3029500772151
+  },
+  {
+   "climb_mtm_usd": 61742.6807319605,
+   "entry_week": 65,
+   "event_id": 312,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.005942463508478381,
+   "numerator_usd": 366.90362716530655
+  },
+  {
+   "climb_mtm_usd": 86194.76706542341,
+   "entry_week": 66,
+   "event_id": 346,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.003934886672791739,
+   "numerator_usd": 339.1666401901229
+  },
+  {
+   "climb_mtm_usd": 91017.40505496177,
+   "entry_week": 97,
+   "event_id": 574,
+   "n_fills_before_jumps": 5,
+   "numerator_over_climb_mtm": 0.0017206023727002267,
+   "numerator_usd": 156.60476309458483
+  },
+  {
+   "climb_mtm_usd": 63438.914369170314,
+   "entry_week": 110,
+   "event_id": 648,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 0.001178451488678099,
+   "numerator_usd": 74.7596830784712
+  },
+  {
+   "climb_mtm_usd": 120349.69432891672,
+   "entry_week": 81,
+   "event_id": 497,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 0.0005712733876023399,
+   "numerator_usd": 68.75257757618638
+  },
+  {
+   "climb_mtm_usd": 147744.30780436163,
+   "entry_week": 102,
+   "event_id": 598,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 0.00031994303145210426,
+   "numerator_usd": 47.26976171872025
+  },
+  {
+   "climb_mtm_usd": 62047.70730726029,
+   "entry_week": 79,
+   "event_id": 479,
+   "n_fills_before_jumps": 5,
+   "numerator_over_climb_mtm": -0.00037984265374883374,
+   "numerator_usd": -23.56836580262065
+  },
+  {
+   "climb_mtm_usd": 89031.24100681441,
+   "entry_week": 79,
+   "event_id": 469,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.0008579106876777011,
+   "numerator_usd": -76.38085319695529
+  },
+  {
+   "climb_mtm_usd": 71061.96150651417,
+   "entry_week": 107,
+   "event_id": 631,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.0021123778398988834,
+   "numerator_usd": -150.10971274610802
+  },
+  {
+   "climb_mtm_usd": 75007.94144452042,
+   "entry_week": 94,
+   "event_id": 553,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.0020649368238618107,
+   "numerator_usd": -154.88666037086065
+  },
+  {
+   "climb_mtm_usd": 77356.26514364044,
+   "entry_week": 78,
+   "event_id": 445,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": -0.002021243511166334,
+   "numerator_usd": -156.3558489696457
+  },
+  {
+   "climb_mtm_usd": 22823.283670751232,
+   "entry_week": 65,
+   "event_id": 300,
+   "n_fills_before_jumps": 15,
+   "numerator_over_climb_mtm": -0.012564787299924324,
+   "numerator_usd": -286.7697048088253
+  },
+  {
+   "climb_mtm_usd": 81873.5684477576,
+   "entry_week": 92,
+   "event_id": 537,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.0036050421132659085,
+   "numerator_usd": -295.15766221752506
+  },
+  {
+   "climb_mtm_usd": 60587.313108588205,
+   "entry_week": 110,
+   "event_id": 652,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.005546983753358667,
+   "numerator_usd": -336.0768414729934
+  },
+  {
+   "climb_mtm_usd": 69648.89243707339,
+   "entry_week": 67,
+   "event_id": 356,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.007225411631558419,
+   "numerator_usd": -503.2419175399912
+  },
+  {
+   "climb_mtm_usd": 114490.10387693558,
+   "entry_week": 78,
+   "event_id": 450,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.004657823901532842,
+   "numerator_usd": -533.2747423269684
+  },
+  {
+   "climb_mtm_usd": 56495.484982828195,
+   "entry_week": 109,
+   "event_id": 640,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.009691291385248485,
+   "numerator_usd": -547.5142069195181
+  },
+  {
+   "climb_mtm_usd": 64590.17636958116,
+   "entry_week": 103,
+   "event_id": 612,
+   "n_fills_before_jumps": 9,
+   "numerator_over_climb_mtm": -0.01330303831560802,
+   "numerator_usd": -859.2455910564179
+  },
+  {
+   "climb_mtm_usd": 59244.922735253436,
+   "entry_week": 75,
+   "event_id": 433,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.015341471506808107,
+   "numerator_usd": -908.9042940659384
+  },
+  {
+   "climb_mtm_usd": 72261.5342574544,
+   "entry_week": 101,
+   "event_id": 595,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.013152450782173449,
+   "numerator_usd": -950.4162727655097
+  },
+  {
+   "climb_mtm_usd": 62458.72127707422,
+   "entry_week": 101,
+   "event_id": 590,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.01851567948486032,
+   "numerator_usd": -1156.4656642005318
+  },
+  {
+   "climb_mtm_usd": 79455.28668597006,
+   "entry_week": 63,
+   "event_id": 280,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.015458243676682519,
+   "numerator_usd": -1228.2391829923934
+  },
+  {
+   "climb_mtm_usd": 82805.23217468905,
+   "entry_week": 94,
+   "event_id": 551,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.015443262624666774,
+   "numerator_usd": -1278.78294717023
+  },
+  {
+   "climb_mtm_usd": 55217.775961911466,
+   "entry_week": 108,
+   "event_id": 638,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.02460692835676237,
+   "numerator_usd": -1358.7398571145109
+  },
+  {
+   "climb_mtm_usd": 22406.960270051295,
+   "entry_week": 65,
+   "event_id": 314,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.06980233965907293,
+   "numerator_usd": -1564.0582514974728
+  },
+  {
+   "climb_mtm_usd": 63868.25829238736,
+   "entry_week": 109,
+   "event_id": 641,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.026192248235563754,
+   "numerator_usd": -1672.853275567313
+  },
+  {
+   "climb_mtm_usd": 34193.54036075571,
+   "entry_week": 65,
+   "event_id": 295,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.053046883219201695,
+   "numerator_usd": -1813.8607423680678
+  },
+  {
+   "climb_mtm_usd": 86160.49985053099,
+   "entry_week": 67,
+   "event_id": 367,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": -0.022290885456145503,
+   "numerator_usd": -1920.5938330124281
+  },
+  {
+   "climb_mtm_usd": 63770.06465999622,
+   "entry_week": 94,
+   "event_id": 550,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": -0.030169542858501628,
+   "numerator_usd": -1923.913698849176
+  },
+  {
+   "climb_mtm_usd": 131632.05325650173,
+   "entry_week": 78,
+   "event_id": 453,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.016268706248189487,
+   "numerator_usd": -2141.483207276061
+  },
+  {
+   "climb_mtm_usd": 96714.2284065097,
+   "entry_week": 92,
+   "event_id": 531,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.0257567382108852,
+   "numerator_usd": -2491.043062334227
+  },
+  {
+   "climb_mtm_usd": 63521.13574025425,
+   "entry_week": 94,
+   "event_id": 549,
+   "n_fills_before_jumps": 7,
+   "numerator_over_climb_mtm": -0.041691609153947914,
+   "numerator_usd": -2648.298364297552
+  },
+  {
+   "climb_mtm_usd": 72841.03481240361,
+   "entry_week": 79,
+   "event_id": 463,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.0468733714592051,
+   "numerator_usd": -3414.3048822346846
+  },
+  {
+   "climb_mtm_usd": 62176.62384264537,
+   "entry_week": 110,
+   "event_id": 651,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": -0.0602002787635494,
+   "numerator_usd": -3743.0500879036035
+  },
+  {
+   "climb_mtm_usd": 91667.74932840356,
+   "entry_week": 112,
+   "event_id": 662,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.041806541061097796,
+   "numerator_usd": -3832.311526276323
+  },
+  {
+   "climb_mtm_usd": 296792.9446099744,
+   "entry_week": 90,
+   "event_id": 527,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.013220931052374913,
+   "numerator_usd": -3923.879057519798
+  },
+  {
+   "climb_mtm_usd": 89367.70235456685,
+   "entry_week": 68,
+   "event_id": 371,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.048550860194976724,
+   "numerator_usd": -4338.878822962867
+  },
+  {
+   "climb_mtm_usd": 151859.36090592545,
+   "entry_week": 66,
+   "event_id": 340,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.02927104507280606,
+   "numerator_usd": -4445.082197804866
+  },
+  {
+   "climb_mtm_usd": 175619.3217738146,
+   "entry_week": 88,
+   "event_id": 524,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.029089991262260688,
+   "numerator_usd": -5108.764535884415
+  },
+  {
+   "climb_mtm_usd": 77628.62666362128,
+   "entry_week": 92,
+   "event_id": 541,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.0701107198748605,
+   "numerator_usd": -5442.598898283279
+  },
+  {
+   "climb_mtm_usd": 177382.1932636794,
+   "entry_week": 101,
+   "event_id": 592,
+   "n_fills_before_jumps": 4,
+   "numerator_over_climb_mtm": -0.03803223892431722,
+   "numerator_usd": -6746.241955123667
+  },
+  {
+   "climb_mtm_usd": 68327.21047230762,
+   "entry_week": 94,
+   "event_id": 552,
+   "n_fills_before_jumps": 11,
+   "numerator_over_climb_mtm": -0.11066833827828627,
+   "numerator_usd": -7561.658842161004
+  },
+  {
+   "climb_mtm_usd": 98508.51436120193,
+   "entry_week": 69,
+   "event_id": 383,
+   "n_fills_before_jumps": 7,
+   "numerator_over_climb_mtm": -0.08490082341480772,
+   "numerator_usd": -8363.453982635456
+  },
+  {
+   "climb_mtm_usd": 65148.09566506656,
+   "entry_week": 99,
+   "event_id": 579,
+   "n_fills_before_jumps": 6,
+   "numerator_over_climb_mtm": -0.1331421174559114,
+   "numerator_usd": -8673.955405067245
+  },
+  {
+   "climb_mtm_usd": 86123.73480010459,
+   "entry_week": 102,
+   "event_id": 604,
+   "n_fills_before_jumps": 94,
+   "numerator_over_climb_mtm": -0.10822731264732631,
+   "numerator_usd": -9320.940372566336
+  },
+  {
+   "climb_mtm_usd": 115360.60376778514,
+   "entry_week": 98,
+   "event_id": 577,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.09050717500980075,
+   "numerator_usd": -10440.96235444721
+  },
+  {
+   "climb_mtm_usd": 163672.3542605915,
+   "entry_week": 71,
+   "event_id": 392,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.06722633031409124,
+   "numerator_usd": -11003.091750807482
+  },
+  {
+   "climb_mtm_usd": 138521.92830829305,
+   "entry_week": 106,
+   "event_id": 623,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.08545754123796148,
+   "numerator_usd": -11837.743400767897
+  },
+  {
+   "climb_mtm_usd": 188395.38303586387,
+   "entry_week": 87,
+   "event_id": 520,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.06551293860906199,
+   "numerator_usd": -12342.335163059268
+  },
+  {
+   "climb_mtm_usd": 61307.87640757061,
+   "entry_week": 73,
+   "event_id": 424,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.21443614918173842,
+   "numerator_usd": -13146.624931349394
+  },
+  {
+   "climb_mtm_usd": 90406.25197439519,
+   "entry_week": 92,
+   "event_id": 540,
+   "n_fills_before_jumps": 13,
+   "numerator_over_climb_mtm": -0.15082881415112118,
+   "numerator_usd": -13635.867777145482
+  },
+  {
+   "climb_mtm_usd": 89733.59339123618,
+   "entry_week": 93,
+   "event_id": 546,
+   "n_fills_before_jumps": 14,
+   "numerator_over_climb_mtm": -0.21642708695466323,
+   "numerator_usd": -19420.780219639466
+  },
+  {
+   "climb_mtm_usd": 91993.94306588023,
+   "entry_week": 91,
+   "event_id": 530,
+   "n_fills_before_jumps": 9,
+   "numerator_over_climb_mtm": -0.22442345347716092,
+   "numerator_usd": -20645.598401826162
+  },
+  {
+   "climb_mtm_usd": 62863.76619110502,
+   "entry_week": 96,
+   "event_id": 564,
+   "n_fills_before_jumps": 22,
+   "numerator_over_climb_mtm": -0.33364421779038095,
+   "numerator_usd": -20974.13209818863
+  },
+  {
+   "climb_mtm_usd": 189799.97322439705,
+   "entry_week": 69,
+   "event_id": 380,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.11567775548058579,
+   "numerator_usd": -21955.63489287353
+  },
+  {
+   "climb_mtm_usd": 99625.53356922435,
+   "entry_week": 102,
+   "event_id": 600,
+   "n_fills_before_jumps": 9,
+   "numerator_over_climb_mtm": -0.2572828353978828,
+   "numerator_usd": -25631.939754717
+  },
+  {
+   "climb_mtm_usd": 164500.43736034475,
+   "entry_week": 85,
+   "event_id": 511,
+   "n_fills_before_jumps": 8,
+   "numerator_over_climb_mtm": -0.1595368240855011,
+   "numerator_usd": -26243.877337145314
+  },
+  {
+   "climb_mtm_usd": 81820.31199623134,
+   "entry_week": 108,
+   "event_id": 639,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.34510904591703384,
+   "numerator_usd": -28236.929809653433
+  },
+  {
+   "climb_mtm_usd": 117903.27561619808,
+   "entry_week": 106,
+   "event_id": 629,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.24414099982377097,
+   "numerator_usd": -28785.023591436235
+  },
+  {
+   "climb_mtm_usd": 86508.0122704401,
+   "entry_week": 70,
+   "event_id": 391,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.38278467627049595,
+   "numerator_usd": -33113.9414717445
+  },
+  {
+   "climb_mtm_usd": 85569.38755512814,
+   "entry_week": 109,
+   "event_id": 642,
+   "n_fills_before_jumps": 7,
+   "numerator_over_climb_mtm": -0.45114063267870785,
+   "numerator_usd": -38603.82763955006
+  },
+  {
+   "climb_mtm_usd": 810532.8533979643,
+   "entry_week": 79,
+   "event_id": 477,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": -0.07329848289247676,
+   "numerator_usd": -59410.82848858106
+  },
+  {
+   "climb_mtm_usd": 103139.37643668192,
+   "entry_week": 95,
+   "event_id": 560,
+   "n_fills_before_jumps": 14,
+   "numerator_over_climb_mtm": -0.7256671923956611,
+   "numerator_usd": -74844.86172424618
+  },
+  {
+   "climb_mtm_usd": 97342.55878727222,
+   "entry_week": 78,
+   "event_id": 447,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": -0.792604391025972,
+   "numerator_usd": -77154.13952849578
+  },
+  {
+   "climb_mtm_usd": 241835.09610477072,
+   "entry_week": 79,
+   "event_id": 467,
+   "n_fills_before_jumps": 18,
+   "numerator_over_climb_mtm": -0.9129276394462291,
+   "numerator_usd": -220777.9434221803
+  },
+  {
+   "climb_mtm_usd": 286204.3638028505,
+   "entry_week": 85,
+   "event_id": 513,
+   "n_fills_before_jumps": 40,
+   "numerator_over_climb_mtm": -0.9854517277396058,
+   "numerator_usd": -282040.5847961337
+  }
+ ],
+ "n_events": 393,
+ "n_events_numerator_negative": 60,
+ "n_events_numerator_positive": 95,
+ "n_events_with_fills": 324,
+ "note": "accounts are not listed: the object is the strategy and the information, not the trader",
+ "numerator_without_top5_usd": 862560.7825875729,
+ "pooled_Q_without_top5": 0.015058947802068089,
+ "top1_share_of_numerator": 0.3771956133870822,
+ "top5": [
+  {
+   "climb_mtm_usd": 2462390.7334353006,
+   "entry_week": 87,
+   "event_id": 519,
+   "n_fills_before_jumps": 3,
+   "numerator_over_climb_mtm": 1.3795059347394816,
+   "numerator_usd": 3396882.630421502,
+   "share_of_numerator": 0.3771956133870822
+  },
+  {
+   "climb_mtm_usd": 296961.2375393355,
+   "entry_week": 88,
+   "event_id": 525,
+   "n_fills_before_jumps": 1,
+   "numerator_over_climb_mtm": 8.463355808028112,
+   "numerator_usd": 2513288.614487751,
+   "share_of_numerator": 0.2790798339837972
+  },
+  {
+   "climb_mtm_usd": 1514452.1543157205,
+   "entry_week": 76,
+   "event_id": 439,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 1.1768540027072592,
+   "numerator_usd": 1782289.0797150875,
+   "share_of_numerator": 0.19790840479313584
+  },
+  {
+   "climb_mtm_usd": 121870.42178549978,
+   "entry_week": 96,
+   "event_id": 562,
+   "n_fills_before_jumps": 9,
+   "numerator_over_climb_mtm": 2.1420982193361224,
+   "numerator_usd": 261058.4134964613,
+   "share_of_numerator": 0.028988369373373842
+  },
+  {
+   "climb_mtm_usd": 162127.0144248178,
+   "entry_week": 77,
+   "event_id": 441,
+   "n_fills_before_jumps": 2,
+   "numerator_over_climb_mtm": 1.1691234778313457,
+   "numerator_usd": 189546.49895475575,
+   "share_of_numerator": 0.021047564993360232
+  }
+ ],
+ "top5_distinct_accounts": 5,
+ "top5_share_of_numerator": 0.9042197865307493,
+ "what": "R932 T3 formation pre-jump numerator by event (POST HOC, REV3-FIX, review finding 2; no shuffle, no p-value)"
+}

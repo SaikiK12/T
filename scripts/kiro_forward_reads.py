@@ -19,7 +19,8 @@ Preflight (why this wrapper exists). A frozen read writes its start marker befor
 launched on a missing or empty data root would burn the lane's only read. `run` therefore checks, before each read
 step, that the inputs exist and cover the window: R509's root (both venues, at least 75% of the table's symbols
 reaching 2027-06-30 00:00), the warm-up archive rows from 2026-08-15 (R877, R923), the Kraken contracts list (R924)
-and the fetched folders (at least 75% of the logged requests answered). A failed preflight exits 3 and writes nothing.
+and the fetched folders (at least 75% of the logged requests answered; for R933 also every forward GMX frame,
+scripts/rev3_fwd_check.py). A failed preflight exits 3 and writes nothing.
 
 Clock. Every date check here uses the real clock (`time.time()`); `plan` and `run` take a `now_ms` parameter for
 the tests only, never set from the command line. The dry run (tests/test_kiro_forward_reads.py) mocks the clock of
@@ -257,7 +258,21 @@ def preflight(lane, step, root=ROOT):
                 bad.append(f"{s.fetched}: {n} logged requests, {share:.0%} answered (< {MIN_SHARE:.0%})")
             if lane.rid == "R922" and not (root / s.fetched / "fetch_done.json").exists():
                 bad.append(f"{s.fetched}/fetch_done.json missing")
+            if lane.rid == "R933":
+                bad += r933_frames(root, s.fetched, lane.needs[0])
     return bad
+
+
+def r933_frames(root, fetched, held):
+    """R933 (REV3-FIX, review finding 5): its frozen read claims its marker before it parses the GMX frames, so
+    scripts/rev3_fwd_check.py parses and counts every forward frame first (each weekly window >= 0.5 x the held
+    evaluation weekly median of accounts, the end-state window non-empty)."""
+    p = str(Path(root) / "scripts")
+    if p not in sys.path:
+        sys.path.insert(0, p)
+    import rev3_fwd_check as chk
+    bad, _ = chk.problems(Path(root) / fetched, Path(root) / held)
+    return [f"{fetched} frames: {b}" for b in bad]
 
 
 # ---------------------------------------------------------------- run

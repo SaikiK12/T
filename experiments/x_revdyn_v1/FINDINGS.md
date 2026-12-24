@@ -1,7 +1,8 @@
 # FINDINGS: x_revdyn_v1 (R933), a weekly switch to the decoded strategy that is currently working
 
 - **Status: gate 0 done; T-FWD (decisive) PENDING**, read once on or after 2027-06-30T01:00Z by
-  `scripts/rev3_fwd.py fetch` then `read`. Gate 0 decides nothing alone.
+  `scripts/rev3_fwd.py fetch`, then the frame check `scripts/rev3_fwd_check.py`, then `scripts/rev3_fwd.py read`.
+  Gate 0 decides nothing alone.
 - PREREG `f0b8d8c87ea4579adb59fca26aadd0a95d4dfa1dba13517a8b35aea66a2568c4`, frozen in `7b3e503d7` with F990-F994.
   Gate 0 ran once: `scripts/run_x_revdyn.py gate0`, marker `results/.gate0_started` (2026-12-24T05:16Z), outputs
   `results/gate0.json` and `results/gate0_weekly.csv`. Every number below is from `results/gate0.json`.
@@ -85,9 +86,9 @@
 
 ## Trials
 - Gate 0 ran 6 variants x 3 windows x 3 costs = 54, +POLICY 6 x 3 = 18, and the GMX-fee label 6 x 3 = 18 (listed in
-  the PREREG, not in its count). With the 18 forward trials still to come, the lane's total is 108, against the
-  registered 90. The R933 row stays REGISTERED / PENDING until the forward read (append-only registry); its trial
-  count is updated then.
+  the PREREG, not in its count). With the 18 forward trials still to come, the lane's total is 108. REV3-FIX
+  corrected the R933 row from the registered 90 to 108 (REV3-REVIEW finding 6; the row is new on this unmerged
+  branch). The row stays REGISTERED / PENDING until the forward read.
 
 ## What the forward read must reproduce
 - `scripts/rev3_fwd.py read` recomputes the choice with `lab/revdyn.decide` on the held inputs and stops with
@@ -96,6 +97,22 @@
   same functions (`rd.run_variants`, `rd.sharpe`, `rd.select_variant`, `rd.best_static`).
 - Pass rule (frozen): over the 39 forward weeks at 2x, mean(TID13 - TSMOM_30d) > 0 with NW t >= 2 and mean(TID13 -
   CASH) > 0 with NW t >= 2. Power: MDE80 is an annual Sharpe of 3.3 for the difference.
+- **Forward-frame check before the read (REV3-FIX, REV3-REVIEW finding 5).**
+  - Why: the frozen `rev3_fwd.py read` claims its one-shot marker before it parses the GMX frames. Empty
+    `periodAccountStats` lists would raise `KeyError: 'from'` after the marker, and missing or thin weeks would leave
+    TID13 in CASH and give NULL or REVERSAL instead of DATA_GAP.
+  - The check: `scripts/rev3_fwd_check.py`, outside the frozen files. `scripts/kiro_forward_reads.py` runs it in its
+    preflight before R933's read step; by hand on the lab host, run it after `fetch` and before `read`. It parses
+    every forward frame and requires each of the 39 weekly windows to hold at least half the held evaluation weekly
+    median of accounts (0.5 x 2,996 = 1,498; `panel/weekly_accounts.parquet` weeks 113-164) and the end-state
+    window a non-empty list. It counts accounts only. It refuses to run before 2027-06-30T01:00Z.
+  - On failure the wrapper exits 3 (PREFLIGHT), no marker is written and the read stays available. If the gap
+    cannot be closed (the indexer is gone, and the raw Arbitrum-log fallback, which is not written, cannot reproduce
+    the evaluation frames within 1%), this lane records **DATA_GAP** here (PREREG Stop rules: never PASS).
+  - A real fall of GMX activity below half the evaluation median would also stop the read; the check prints each
+    failing window's count, so the 2027 operator can tell a thin market from a broken response.
+  - Known-answer tests: `tests/test_rev3_fwd_check.py` (empty, thin, missing, error and unreadable frames; the
+    wrapper's `run` stops before the read on empty frames; the held median 2,996).
 
 ## Disclosures
 - **Seen windows:** formation and evaluation were read by R930 as yearly aggregates of trader pnl; pre is fresh but
