@@ -12,3 +12,9 @@ without the 5 best names: +50.4, without the 10 best +36.8; without the 5 worst 
           long leg +16.2, short leg -0.0, all names +0.8 | before costs, by year 2021 -29.0 2022 +39.7 2023 +22.2 2024 +35.6 2025 -38.0 2026 +84.4 | net -42.0 +26.6 +9.1 +24.9 -48.9 +70.8
 on the headline's weights: 1432 days, B empty on 210, A empty on 0; positions +10.4, moved by half or more 36: +14.1, without them -3.7 bp a day
 net by month: 69 months, mean -2.5%, above zero 35%, worst -37% (2026-02), best +47% (2025-05)
+1-25 1440 days; gain hour by hour after 10:00 New York (h1..h48), without funding:
+  held: 1 h +2 (t +0.3), 2 h +18 (t +2.5), 4 h +33 (t +3.2), 6 h +37 (t +3.0), 9 h +46 (t +3.2), 12 h +58 (t +3.6), 18 h +61 (t +2.8), 24 h +50 (t +2.1), 36 h +72 (t +2.6), 48 h +79 (t +2.5)
+  first half of days held 9 h 59 second 33
+1-50 1441 days; gain hour by hour after 10:00 New York (h1..h48), without funding:
+  held: 1 h -0 (t -0.0), 2 h +15 (t +1.6), 4 h +37 (t +2.9), 6 h +46 (t +3.0), 9 h +66 (t +3.9), 12 h +91 (t +4.8), 18 h +78 (t +3.2), 24 h +75 (t +2.8), 36 h +100 (t +3.2), 48 h +111 (t +3.1)
+  first half of days held 9 h 56 second 75

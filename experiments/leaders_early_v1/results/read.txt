@@ -1,0 +1,7 @@
+the rule, fine price steps         548 days: -11.7 bp a day (t -0.57, error 20.6) | long +30.1 short -41.8 | by year 2017 +13.3 2018 -26.1 2019 -2.1 | middle day -28.5, above zero 47%, deviation 520, without the 10 best days -45.8, without the 10 worst +18.5, best +29%, worst -25%
+ANSWER: ABSENT; odds of a true gain of 36 to 72 bp against none: 0.02
+the same, filled one hour later    548 days: +34.2 bp a day (t +1.66, error 20.7) | long +48.1 short -13.9 | by year 2017 +136.1 2018 +18.9 2019 +30.3 | middle day +5.2, above zero 50%, deviation 506, without the 10 best days +0.1, without the 10 worst +62.4, best +26%, worst -22%
+one hour later: UNDECIDED, odds 2.44; chance of the rule after the read, from 0.45: 0.01, and 0.67 on the hour-later line
+every name, coarse steps too       552 days: -25.8 bp a day (t -1.08, error 23.9) | long +41.9 short -67.7 | by year 2017 -13.0 2018 +23.9 2019 -77.5 | middle day -52.3, above zero 45%, deviation 598, without the 10 best days -64.7, without the 10 worst +4.7, best +29%, worst -25%
+every name, one hour later         552 days: +56.0 bp a day (t +2.37, error 23.6) | long +74.4 short -18.4 | by year 2017 +169.8 2018 +77.2 2019 +11.9 | middle day +14.9, above zero 52%, deviation 572, without the 10 best days +15.7, without the 10 worst +83.7, best +34%, worst -22%
+largest names: ENJBTC +6.9, TNTBTC -5.9, BTGBTC +5.8, ONTBTC +5.7, FETBTC +5.3, SNGLSBTC -5.0 bp a day; 4 positions of 3288 moved by half or more and make +8.2

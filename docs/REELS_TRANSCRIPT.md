@@ -1,6 +1,6 @@
 # The owner's two reels: what the media actually says (2026-10-19)
 
-Latest additions: the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
+Latest additions: reels 32 and 33 of 2026-12-24 (a ranking of methods, the option Greeks), at the end; the [2026-10-29 IV Walls / TradeX ORB review](#the-owners-two-reels-of-2026-10-29-iv-walls-and-tradex-orb) distinguishes recovered captions/frames from unknown speech. Open community code is assessed in [the research review](archive/HYBRID_REVIEW_20261029.md#reels-and-tradingview-community-follow-up).
 
 How it was obtained:
 - **Download:** `yt-dlp` 2026.08.19, with no login. The public page itself is a login shell.
@@ -904,3 +904,30 @@ none of the free indices of these option hedges beat a plain mix of shares and c
   ICT levels (R246): NULL.
 - **Not tested:** the exact version of the video, a visible wall swept then taken back, judged as small losses against rare big gains (rule 17). It
   needs the full order book, which the lab does not hold (a paid file, the owner's decision). Row SWEEP1 of the register.
+
+### Reel 32: TikTok @absorrbb, "Daytrading Tier List", a picture (https://vm.tiktok.com/ZGdV2AyGr/), about 4,800 likes; sent 2026-12-24
+- **What it shows,** best to worst: 1 quantitative alpha and high-frequency models; 2 institutional options flow; 3 volatility and derivatives arbitrage; 4 market microstructure and liquidity; 5 order flow and
+  auction theory; 6 systematic momentum (its picture: the opening-range breakout); 7 retail technical strategies (its picture: the fair value gap). No figure, no rule, no cost.
+- **The picture chosen for the first rank is titled "Cumulative Returns Without Cost".** It is figure 4 of Hong-Gi Shin, Sukhyun Jeong, Eui-Yeon Kim, Sungho Hong, Young-Jin Cho, Yong-Hoon Choi, 2024, "Synergistic Formulaic Alpha Generation for Quantitative
+  Trading based on Reinforcement Learning" ([arXiv 2401.02710](https://arxiv.org/abs/2401.02710)), same axis, same legend, same curves: 50 Chinese shares held at least 20 days, 2020-2021, no cost counted. It is neither day trading nor high frequency.
+- **An interest to know:** another post of the account advertises an options-flow platform with a discount code; options flow is its second rank.
+- **What the lab measured at each rank:**
+
+| Rank | The lab's figure | Where |
+|---|---|---|
+| 1 | 21 minute signals relearned daily, five coins, cost of a venue without fees: +4.46 bp a day since 2024 (t 1.4 above cash), −0.65 since July 2025 | R589 |
+| 2 | dealer gamma and signed option flow: seven tests, no pass | R292, R295, R296, R416, R538-R540, `methods/gex.md` |
+| 3 | weekly straddle sold on BTC and hedged every hour: +44 bp a week before costs (t 4.7), −12 after; 69% of the cost is the hedge | R409 |
+| 4 | an order resting at the best price: −1.9 bp a fill before any fee | R700 |
+| 5 | auction levels: no better than random hours; absorption on the Nasdaq future: −0.69 bp a trade on 698 trades | R290, R559 |
+| 6 | the published same-day trend: −3.3 bp a day after its paper | R572 |
+| 7 | fair value gaps, order blocks and other price levels: no net gain in any test | R186, R187, R246, R249, R306 |
+
+- **What it changes:** the order of the ranks is about right for what large firms do, and says nothing about what is left for 2,000 €. Rank 3 is the only one with a large gain before costs that costs alone killed: VOL1 of the register.
+
+### Reel 33: TikTok @aleks_rosme, "Option Greeks Explained and Simplified", 2026-12-24, 45 s (https://vm.tiktok.com/ZGdV2gn6b/); English speech transcribed, frames looked at
+- **Says:** learn the Greeks before using gamma exposure. Theta is time, vega volatility, rho interest rates, delta the option's change for one dollar of the share; then gamma, vanna (delta when volatility moves), charm (delta when time passes). "In order to maximize
+  your performance, you should understand and utilize all of the option Greeks." It ends on his longer video (16:31).
+- **Right:** the definitions, and the table shown on screen (first, second and third order). **Not shown:** a rule, a figure, a trade. The longer video asks for a login here: not watched.
+- **What the Greeks do for a gain:** they are derivatives of one price formula. They say what a position earns or loses when the price, volatility or time moves, and what to hedge; they do not say where the price goes. The one place where they make a rule is
+  the seller's daily account: theta received against ½ × gamma × (move)², which is implied against realised volatility. That is rank 3 above.

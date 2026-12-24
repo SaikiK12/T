@@ -1,0 +1,7 @@
+After the read of R591 (nothing here was in the rule).
+fine steps: bought at the hour's average 548 days: +2.0 bp a day (t +0.10, error 20.1) | long +31.6 short -29.6 | by year 2017 +50.6 2018 -9.9 2019 +4.6 | middle day -27.2, above zero 47%, deviation 503, without the 10 best days -29.7, without the 10 worst +31.2, best +25%, worst -23%
+   odds 0.06
+   gain hour by hour after 10:00 New York: -45 -21 +1 +14 -1 +8 -1 +10 +19 | t of the first hour -4.15
+every name: bought at the hour's average 552 days: +36.4 bp a day (t +1.61, error 22.6) | long +65.7 short -29.4 | by year 2017 +76.0 2018 +54.2 2019 +10.7 | middle day -8.1, above zero 49%, deviation 571, without the 10 best days -3.1, without the 10 worst +65.0, best +32%, worst -23%
+   odds 2.58
+   gain hour by hour after 10:00 New York: -80 -15 -2 +20 +4 +7 -13 +31 +22 | t of the first hour -6.67
