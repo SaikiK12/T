@@ -357,7 +357,7 @@ not to add process.
    true, as an assumed range; the cost in hours. I take the best P × value ÷ cost or write why not, and the table is
    kept so my choices can be scored against a naive pick later. A due read (a frozen date) is an obligation, not a
    choice. The table opens with what those who succeed do, what separates us from them (cost, speed, access, number of bets) and the cheapest thing that removes it; when a cost falls, with every
-   idea that costs had killed, its gain before costs in the last year beside the new cost, **and beside the cost of trading it less often** (L149: a hedge once a day instead of every hour) (L148: I tested a fading idea while R300, which never faded, was in the same table). Then (one sentence, written down):
+   idea that costs had killed, its gain before costs in the last year beside the new cost, **and beside the cost of trading it less often** (L149: a hedge once a day instead of every hour; a slow rhythm is read at all its starting hours) (L148: I tested a fading idea while R300, which never faded, was in the same table). Then (one sentence, written down):
    - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea.
    - Pick the work that moves it.
    - Pick a lens from the list below that I did not use last session.

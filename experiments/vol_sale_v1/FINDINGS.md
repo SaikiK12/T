@@ -35,7 +35,8 @@ already knows more than it does. It does fall less (worst week −302, skew +2.5
 - **Fair prices give nothing:** on 40,000 made-up weeks that move exactly as sold, −0.03 bp (error 0.28).
 - **Prices real sellers got** between 08:00 and 12:00, not Deribit's mark, sold at 12:00: in the second program XRP makes +101.6 after costs on the 80 weeks that had such a sale (+84 by the mark on the same weeks) and SOL +14.5; the pair +62.2 (t 3.08), not like for like with +57.4, since XRP is missing on 13 good weeks.
 - **Slower hedges** keep it: before costs, XRP +126 hedged every hour, +133 on prices an hour old, +145 once a day; SOL +36, +30, +29.
-- **One account instead of two** (three hedge rhythms tried after the read, no critic yet): on Deribit's own perpetual at 5 bp a side, hedged once a day, XRP +114.6 (t 2.73), SOL −1.4, the pair +56.9 (t 1.83), its worst week −1,031. The venue without fees matters for SOL only.
+- **One account instead of two** (hedge on Deribit's own perpetual at 5 bp a side, funding left out, rhythms tried after the read, [output](results/hedge_rhythm.txt)): hedged once a day the pair makes +50.1 at the middle of the 24 possible hours, but from +8.8 to +68.3 by the hour, and my first figure (+56.9, at the hour of the sale) was one draw. Remade only when it is off by 0.10 coin: the pair +47.4 (t 2.18), XRP +91.8, SOL +3.0,
+  and the four coins +20.4 (t 1.24) against +35.7 at the cost of a venue without fees. XRP's gain does not need that venue; the four coins' does.
 - The critic before the freeze had found one real fault (the strike was judged on each trade's own price, not on the last one of the hour), repaired before the read.
 
 ## What weakens it

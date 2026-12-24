@@ -270,6 +270,26 @@ Petites pertes, rares gros gains : la première carte du livre de cette forme.
 - **État :** papier. Trois prévisions écrites avant la première campagne (F638 à F640) ; la page du fonds est relue une fois par mois. Les autres fonds et les noms : [fund_discounts.md](methods/fund_discounts.md).
 - **Ce qui dépend du propriétaire :** rien pour l'instant. Ce n'est pas un conseil d'achat, et l'achat minimum dépasse le capital prévu.
 
+## J. Vendre l'assurance d'une semaine sur les cryptos (R592 historique ; R593 papier)
+Petits gains fréquents, rares grosses pertes : l'inverse de la fiche E.
+
+| Champ | Valeur |
+|---|---|
+| Instruments | options d'une semaine de Deribit réglées en dollars (Bitcoin, Ether, Solana, XRP) ; couverture sur les perps de Lighter (sans frais) |
+| Entrée | chaque vendredi, à la première heure avec un échange à partir de 08:00 UTC : vendre l'option d'achat et l'option de vente au prix d'exercice le plus proche du cours, échéance du vendredi suivant |
+| Couverture et sortie | position en perps refaite chaque heure pour ne pas dépendre du sens du marché ; tout finit le vendredi suivant à 08:00 UTC |
+| Taille | au plus 1 € de monnaies pour 1 € de capital, toutes ensemble ; ordre minimum : 10 SOL (environ 1 180 $) ou 1 000 XRP (environ 1 490 $), donc trop gros pour quatre monnaies avec 2 000 € |
+| Coûts comptés | vente 6 pb sous le prix de référence, 3 pb de frais par option, 1,5 à la fin, couverture au coût mesuré : environ 24 pb des monnaies par semaine |
+| Preuve (R592 : SOL et XRP jamais lus avant, 94 semaines, 12/2024 à 09/2026) | **8,2 pb des monnaies par jour après coûts, 1,64 € pour 2 000 € de monnaies** (t 2,97) ; frais doublés 0,96 € ; cash 0,24 € |
+| Avec Bitcoin et Ether, déjà vus | 4,9 pb par jour, 0,98 € (t 2,47) : le chiffre à suivre |
+| Par an (SOL et XRP) | 2024 (4 semaines) +192 pb par semaine, 2025 +62, 2026 +37 ; **depuis avril 2026 : +0,8** |
+| Forme | 64 % de semaines gagnantes, 73 % des mois ; asymétrie des semaines −0,4 ; pire semaine −5,9 % des monnaies, pire mois −6,0 %, meilleur mois 15 % du total |
+| Pire cas calculé (volatilité vendue supposée) | −19 % sur Solana dans la semaine du 4 novembre 2022, −12 % sur XRP en août 2024 |
+| Maillon faible | XRP fait 88 % du gain ; peu d'échanges sur XRP ; garantie à déposer sur deux plateformes, non comptée |
+| Ce qui n'aide pas | ne vendre que lorsque la volatilité semble chère (−28 pb par semaine) ; acheter une protection lointaine (38 à 73 pb par semaine) |
+| État | papier figé le 24-12-2026 (R593) ; aucune mise |
+| Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

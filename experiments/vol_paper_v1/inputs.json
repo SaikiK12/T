@@ -1,0 +1,12 @@
+{
+ "scripts/run_vol_paper.py": "3cfbce961a6fbe93fcca4922fb1ea0fb8ccda15890d8fe1267950de3d07f17a0",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/run_vrpsell2.py": "e3f3fd9aa244be01311755fe971b8091bd36f8bd2ee3b88ffe33e3d730a1821d",
+ "scripts/fetch_deribit_usdc_options.py": "83ad4545cc4707f3bc956360e5a0762c74705f15429fdafd431f9b619df5fae2",
+ "tests/test_run_vol_paper.py": "893f9061602b51c6a667018db641edf14c810159422a059e185e68aa3928f2a5",
+ "experiments/vrpsell_v2/results/weeks.csv": "3e01043eda9e7cf3f2af5621ecd94e8170eb80beb15198100af71fa3939bd0af",
+ "experiments/vol_sale_v1/results/weeks.csv": "2d3ed53910a9ab6be7b14c9907b3d6cb930a449f73eb2e48e5fa389aacb0d007",
+ "experiments/vol_paper_v1/results/power.txt": "9f9f64135797e1548304b39d72a923022d41c5682f049a0edb624c795d54b736",
+ "experiments/vol_paper_v1/results/check.txt": "37b44bd34521f393c35f5591bd315345df769041d48dd806f4a7bc0af8af7e76",
+ "experiments/vol_paper_v1/results/design.txt": "f5c710b0ee93ec4ad317de5f1b3cd83cf344425aa2ac23386d0f11b8a109cbc6"
+}

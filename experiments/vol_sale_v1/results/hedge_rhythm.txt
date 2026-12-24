@@ -1,0 +1,58 @@
+one account, 5 bp a side: bp of the coins a week after costs
+  four coins   every  1 h: middle of the  1 starting hours   -0.7 (from -0.7 to -0.7); t of the middle one -0.05, deviation 143, worst week -507
+  four coins   every  4 h: middle of the  4 starting hours  +13.3 (from +11.1 to +17.9); t of the middle one +0.79, deviation 183, worst week -608
+  four coins   every  8 h: middle of the  8 starting hours  +15.5 (from -0.4 to +31.9); t of the middle one +0.72, deviation 233, worst week -678
+  four coins   every 24 h: middle of the 24 starting hours  +30.1 (from -13.0 to +44.5); t of the middle one +1.29, deviation 253, worst week -900
+  four coins   when off by 0.05 coin:  +15.9; t +1.09, deviation 150, worst week -420; coins traded 4.5
+  four coins   when off by 0.10 coin:  +20.4; t +1.24, deviation 168, worst week -455; coins traded 3.3
+  four coins   when off by 0.20 coin:  +23.5; t +1.18, deviation 207, worst week -553; coins traded 2.3
+  SOL and XRP  every  1 h: middle of the  1 starting hours  +25.3 (from +25.3 to +25.3); t of the middle one +1.32, deviation 197, worst week -624
+  SOL and XRP  every  4 h: middle of the  4 starting hours  +43.3 (from +37.9 to +48.0); t of the middle one +2.21, deviation 214, worst week -845
+  SOL and XRP  every  8 h: middle of the  8 starting hours  +43.9 (from +25.2 to +58.3); t of the middle one +1.46, deviation 297, worst week -928
+  SOL and XRP  every 24 h: middle of the 24 starting hours  +50.1 (from +8.8 to +68.3); t of the middle one +1.52, deviation 334, worst week -1149
+  SOL and XRP  when off by 0.05 coin:  +43.4; t +2.18, deviation 203, worst week -486; coins traded 4.3
+  SOL and XRP  when off by 0.10 coin:  +47.4; t +2.18, deviation 219, worst week -518; coins traded 3.2
+  SOL and XRP  when off by 0.20 coin:  +46.9; t +1.82, deviation 260, worst week -586; coins traded 2.2
+  XRP          every  1 h: middle of the  1 starting hours  +71.0 (from +71.0 to +71.0); t of the middle one +2.86, deviation 235, worst week -718
+  XRP          every  4 h: middle of the  4 starting hours  +95.8 (from +91.7 to +110.0); t of the middle one +3.40, deviation 269, worst week -892
+  XRP          every  8 h: middle of the  8 starting hours +102.7 (from +90.4 to +117.5); t of the middle one +3.15, deviation 300, worst week -979
+  XRP          every 24 h: middle of the 24 starting hours +113.4 (from +73.3 to +135.2); t of the middle one +2.78, deviation 394, worst week -1501
+  XRP          when off by 0.05 coin:  +89.6; t +3.44, deviation 246, worst week -613; coins traded 4.2
+  XRP          when off by 0.10 coin:  +91.8; t +3.28, deviation 267, worst week -575; coins traded 3.1
+  XRP          when off by 0.20 coin:  +92.6; t +2.79, deviation 324, worst week -825; coins traded 2.2
+  SOL          every  1 h: middle of the  1 starting hours  -20.0 (from -20.0 to -20.0); t of the middle one -0.90, deviation 225, worst week -923
+  SOL          every  4 h: middle of the  4 starting hours  -14.5 (from -20.2 to +2.8); t of the middle one -0.52, deviation 255, worst week -864
+  SOL          every  8 h: middle of the  8 starting hours  -15.1 (from -39.8 to +12.3); t of the middle one -0.49, deviation 306, worst week -969
+  SOL          every 24 h: middle of the 24 starting hours  -14.7 (from -56.6 to +14.5); t of the middle one -0.44, deviation 344, worst week -1119
+  SOL          when off by 0.05 coin:   -2.6; t -0.12, deviation 224, worst week -888; coins traded 4.4
+  SOL          when off by 0.10 coin:   +3.0; t +0.13, deviation 245, worst week -945; coins traded 3.3
+  SOL          when off by 0.20 coin:   +0.5; t +0.02, deviation 276, worst week -985; coins traded 2.3
+a venue without fees, measured cost: bp of the coins a week after costs
+  four coins   every  1 h: middle of the  1 starting hours  +36.5 (from +36.5 to +36.5); t of the middle one +2.63, deviation 143, worst week -472
+  four coins   every  4 h: middle of the  4 starting hours  +34.8 (from +32.6 to +39.0); t of the middle one +1.91, deviation 183, worst week -587
+  four coins   every  8 h: middle of the  8 starting hours  +32.4 (from +16.4 to +47.8); t of the middle one +1.48, deviation 232, worst week -661
+  four coins   every 24 h: middle of the 24 starting hours  +41.3 (from -1.3 to +55.4); t of the middle one +1.78, deviation 255, worst week -886
+  four coins   when off by 0.05 coin:  +36.5; t +2.50, deviation 150, worst week -401; coins traded 4.5
+  four coins   when off by 0.10 coin:  +35.7; t +2.17, deviation 168, worst week -440; coins traded 3.3
+  four coins   when off by 0.20 coin:  +34.2; t +1.71, deviation 207, worst week -547; coins traded 2.3
+  SOL and XRP  every  1 h: middle of the  1 starting hours  +60.5 (from +60.5 to +60.5); t of the middle one +3.16, deviation 197, worst week -593
+  SOL and XRP  every  4 h: middle of the  4 starting hours  +63.5 (from +58.4 to +68.0); t of the middle one +3.16, deviation 213, worst week -826
+  SOL and XRP  every  8 h: middle of the  8 starting hours  +60.0 (from +41.3 to +73.6); t of the middle one +1.99, deviation 296, worst week -911
+  SOL and XRP  every 24 h: middle of the 24 starting hours  +61.7 (from +20.0 to +78.8); t of the middle one +1.85, deviation 332, worst week -1139
+  SOL and XRP  when off by 0.05 coin:  +62.5; t +3.15, deviation 202, worst week -451; coins traded 4.3
+  SOL and XRP  when off by 0.10 coin:  +61.7; t +2.85, deviation 218, worst week -505; coins traded 3.2
+  SOL and XRP  when off by 0.20 coin:  +56.9; t +2.22, deviation 260, worst week -578; coins traded 2.2
+  XRP          every  1 h: middle of the  1 starting hours +103.8 (from +103.8 to +103.8); t of the middle one +4.16, deviation 236, worst week -656
+  XRP          every  4 h: middle of the  4 starting hours +114.6 (from +110.3 to +128.5); t of the middle one +4.06, deviation 269, worst week -868
+  XRP          every  8 h: middle of the  8 starting hours +117.2 (from +105.2 to +131.5); t of the middle one +3.59, deviation 299, worst week -965
+  XRP          every 24 h: middle of the 24 starting hours +122.8 (from +83.5 to +145.7); t of the middle one +3.00, deviation 393, worst week -1488
+  XRP          when off by 0.05 coin: +107.2; t +4.12, deviation 246, worst week -577; coins traded 4.2
+  XRP          when off by 0.10 coin: +104.9; t +3.75, deviation 267, worst week -563; coins traded 3.1
+  XRP          when off by 0.20 coin: +101.8; t +3.07, deviation 323, worst week -815; coins traded 2.2
+  SOL          every  1 h: middle of the  1 starting hours  +17.6 (from +17.6 to +17.6); t of the middle one +0.80, deviation 223, worst week -850
+  SOL          every  4 h: middle of the  4 starting hours   +7.3 (from +1.7 to +24.3); t of the middle one +0.34, deviation 254, worst week -831
+  SOL          every  8 h: middle of the  8 starting hours   +2.3 (from -22.3 to +28.8); t of the middle one +0.12, deviation 305, worst week -947
+  SOL          every 24 h: middle of the 24 starting hours   -3.2 (from -44.5 to +25.8); t of the middle one -0.08, deviation 328, worst week -1107
+  SOL          when off by 0.05 coin:  +18.1; t +0.83, deviation 222, worst week -838; coins traded 4.4
+  SOL          when off by 0.10 coin:  +18.4; t +0.78, deviation 243, worst week -903; coins traded 3.3
+  SOL          when off by 0.20 coin:  +11.3; t +0.44, deviation 275, worst week -953; coins traded 2.3

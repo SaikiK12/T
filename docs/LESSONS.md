@@ -21,6 +21,8 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **What I will do differently.** (1) For each idea that costs had killed, the first question is how many trades it needs, on a curve from every hour to once a week, before any cheaper venue. (2) A version is named to the owner after its pilot, not before. (3) A public server's history that matters is fetched when it is
   first used, with its limit written in the manifest.
 - **What it changes.** CLAUDE.md, step 2 of the chain, the sentence on costs that fall (second time after L148).
+- **Corrected the same evening, by the critic.** (1) above was too clean: one hedge a day was read at one hour of the day. Over the 24 hours it could be made, the four coins make −13 to +45 bp a week on one account. XRP keeps its gain at every hour (+73 to +135); the four coins need the venue without fees. A slow rhythm is one draw of its
+  starting hour: it is read at all of them, or replaced by a rule without an hour (a band) ([output](../experiments/vol_sale_v1/results/hedge_rhythm.txt)).
 
 ## L148 · 2026-12-24 · A lower fee does not bring back a gain that has gone: look first at what each killed idea still earns
 - **What happened.** R589 ([findings](../experiments/zero_fee_book_v1/FINDINGS.md)): the owner asked for a step back, towards what the successful do: programs that adapt, with tiny fees. I promised the test that could kill it fastest: 21 minute signals on five coins, relearned daily, at the cost of a venue without commission. +4.46 bp a day (error 2.28) from 2024 to September 2026, nothing since July 2025: UNDECIDED.

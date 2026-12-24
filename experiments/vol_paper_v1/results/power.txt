@@ -1,0 +1,4 @@
+the four coins, 94 weeks already read: +34.4 bp a week, deviation 145; looks after 38 and 77 Fridays
+  nothing                (+0): PAYS at 1 2%, STOP 17%, PAYS at 2 4%, UNDECIDED 43%, GONE 34%
+  half of the read gain  (+17): PAYS at 1 9%, STOP 4%, PAYS at 2 19%, UNDECIDED 55%, GONE 12%
+  the read gain          (+34): PAYS at 1 26%, STOP 1%, PAYS at 2 39%, UNDECIDED 33%, GONE 2%

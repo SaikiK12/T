@@ -23,19 +23,24 @@
 | R410 | resting orders and wider hedge bands | bands help (+15.6, t 1.30 on BTC); resting orders are picked off: NULL |
 | R411 | 30-day index against what followed | +8.2 points BTC, shrinking: +0.7 in 2026 |
 | R751, R755 | one-day options over announcements; Saturday sold, Sunday bought | NULL; PARTIAL, small, 2026 reversed |
-| **R592** | R409's rule on SOL and XRP, hedge at the cost of a venue without fees; and only when dear by Corsi's formula | see its [findings](../../experiments/vol_sale_v1/FINDINGS.md) |
+| **R592** | R409's rule on SOL and XRP, hedge at the cost of a venue without fees; and only when dear by Corsi's formula | PAYS: +57.4 bp of the coins a week after costs (t 2.97, 94 weeks), XRP +101.0, SOL +14.2, nothing since April 2026; only when dear: −28.1 a week ([findings](../../experiments/vol_sale_v1/FINDINGS.md)) |
+| **R593** | the same on BTC, ETH, SOL, XRP, paper, Fridays from October 2026 | frozen; looks from 2027-07-05 and 2028-04-05 ([protocol](../../experiments/vol_paper_v1/PREREG.md)) |
 
 ## 4. The ladder
 | Rung | State |
 |---|---|
 | a. straddle at the money, one week, hedged hourly | climbed on BTC, ETH (R409), SOL, XRP (R592) |
 | b. cheaper hedge: bands (R410), venue without fees (R592) | climbed |
-| c. choosing the weeks: by a forecast of volatility | tried on seen weeks: worse than selling always; second line of R592 |
+| c. choosing the weeks: by a forecast of volatility | climbed (R592): worse than selling always, on fresh weeks too |
 | d. the whole strip of strikes (a variance swap), which removes the strike's noise | open; needs the far options' real prices |
-| e. a bought far option that caps the loss | open; its cost was never measured here |
-| f. several coins, sizes by risk | after R592 |
-| g. real fills: a paper lane on Deribit's live book | open |
+| e. a bought far option that caps the loss | priced on R592's weeks ([figures](../../experiments/vol_paper_v1/results/design.txt)): a call and a put 25 to 40% away cost 38 bp a week on SOL, 73 on XRP, more than the four coins earn: size caps the loss instead |
+| f. several coins, sizes by risk | four coins, a quarter each, in R593; by risk: open |
+| g. real fills: a paper lane on Deribit's live book | R593 prices from public trades after the fact; a live book: open |
 
 ## 5. Kept
+- **How often to remake the hedge** ([every rhythm, every starting hour](../../experiments/vol_sale_v1/results/hedge_rhythm.txt), weeks already read, December 2024 to September 2026). Once a day costs a quarter of the trades of every hour, but the result then hangs on the hour chosen: the four coins make −13 to +45 bp a week by the hour, on one account. A band (remake it when off by 0.05 to 0.10 coin) trades a third to a half as much as every hour, for about the same swings, and has no hour to choose.
+  At the cost of a venue without fees every rhythm gives the same average, +32 to +41, and every hour swings the least.
+- **Do buyers' orders say when insurance is dear?** Nicolae Gârleanu, Lasse Pedersen and Allen Poteshman, 2009 ("Demand-Based Option Pricing", [their draft](https://users.ox.ac.uk/~ofrcinfo/file_links/seminar_papers/Nicholae%20Garleanu%20DBOP.pdf), Table 2, read 2026-12-24): on the S&P 500, 1997 to 2001, volatility is dearer when customers' net demand is higher (t 4.7), and demand explains about a quarter of the excess.
+  One look on R592's weeks, with takers' vega bought minus sold over 7 days: no help to a seller. On SOL and XRP (185 weeks) the gain before costs, as a share of the option's price, falls by 1.5% for +0.1 of net demand (t −2.11, all from XRP), while after costs the weeks of high demand make +64 bp against +45. Takers' orders of a week are not customers' positions: the paper's own variable was not tested.
 - The history server of Deribit keeps about two years (seen 2026-12-24): R409's option data can no longer be fetched again; its weekly rows are the record.
 - A sale is judged with its worst weeks: −628 (BTC) and −909 bp (ETH) of the coin in one week, that is −126 and −182 € for 2,000 € of coin.
