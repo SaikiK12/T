@@ -872,3 +872,9 @@ F811,resolve,R1406-LOOK1-PAYS,2026-12-25T06:32Z,,,experiments/two_clocks_fwd/FIN
 F812,forecast,R1407-A-PAYS,2026-12-25T06:45Z,R1407 part A says PAYS,0.4,experiments/fund_weekend_v1/PREREG.md,,
 F813,forecast,R1407-A-PAYS-OR-RETURNS,2026-12-25T06:45Z,R1407 part A says PAYS or RETURNS,0.68,experiments/fund_weekend_v1/PREREG.md,,
 F814,forecast,R1407-B-POSITIVE,2026-12-25T06:45Z,R1407 part B's mean after costs is above zero,0.66,experiments/fund_weekend_v1/PREREG.md,,
+F812,resolve,R1407-A-PAYS,2026-12-25T06:56Z,,,experiments/fund_weekend_v1/FINDINGS.md,1,
+F813,resolve,R1407-A-PAYS-OR-RETURNS,2026-12-25T06:56Z,,,experiments/fund_weekend_v1/FINDINGS.md,1,
+F814,resolve,R1407-B-POSITIVE,2026-12-25T06:56Z,,,experiments/fund_weekend_v1/FINDINGS.md,1,part B is not recomputed by the critic
+F815,forecast,R1408-PAYS,2026-12-25T06:56Z,R1408 says PAYS at its last look read,0.25,experiments/fund_weekend_fwd/PREREG.md,,
+F816,forecast,R1408-LOOK1-PAYS,2026-12-25T06:56Z,R1408 look 1 says PAYS,0.12,experiments/fund_weekend_fwd/PREREG.md,,
+F817,forecast,R1408-FADED,2026-12-25T06:56Z,R1408 says FADED at look 2 or 3,0.35,experiments/fund_weekend_fwd/PREREG.md,,

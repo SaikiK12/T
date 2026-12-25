@@ -1,0 +1,8 @@
+xyz     MUU/MU: of 7 closures, both books at the reference 7, the entry 7, the exit 7; cost there and back, middle 8.2 bp, dearest 11.0
+xyz     SNXX/SNDK: of 7 closures, both books at the reference 7, the entry 7, the exit 7; cost there and back, middle 4.6 bp, dearest 6.7
+xyz     KORU/EWY: of 7 closures, both books at the reference 7, the entry 7, the exit 7; cost there and back, middle 4.3 bp, dearest 5.5
+xyz     SOXS/SOXL: of 7 closures, both books at the reference 5, the entry 5, the exit 5; cost there and back, middle 4.8 bp, dearest 12.6
+xyz     TQQQ/XYZ100: of 7 closures, both books at the reference 5, the entry 5, the exit 5; cost there and back, middle 4.5 bp, dearest 6.5
+lighter KORU/EWY: of 7 closures, both books at the reference 7, the entry 7, the exit 7; cost there and back, middle 14.0 bp, dearest 47.0
+lighter SOXS/SOXL: of 7 closures, both books at the reference 3, the entry 3, the exit 3; cost there and back, middle 9.0 bp, dearest 10.2
+lighter TQQQ/QQQ: of 7 closures, both books at the reference 3, the entry 3, the exit 3; cost there and back, middle 2.5 bp, dearest 3.3

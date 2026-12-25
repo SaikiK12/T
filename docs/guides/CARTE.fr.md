@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 32 | 0 | 4 | 10 | 9 | 9 |
+| [Week-ends, sessions et calendrier](#calendar) | 33 | 0 | 4 | 10 | 9 | 10 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **443** | **16** | **51** | **155** | **86** | **135** |
+| **Total** | **444** | **16** | **51** | **155** | **86** | **136** |
 
 <a id="carry"></a>
 
@@ -422,6 +422,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1403 | [`twin_weekend_fwd`](../../experiments/twin_weekend_fwd) | TWINWK1 forward: the week-end gap between near-twin contracts (S&P/Nasdaq, WTI/Brent, platinum/palladium, eur… | en cours |
 | R1404 | [`twin_weekend_fwd2`](../../experiments/twin_weekend_fwd2) | TWINWK1 forward (supersedes R1403, withdrawn before any read: a failing test in its test file): the week-end… | en cours |
 | R1407 | [`fund_weekend_v1`](../../experiments/fund_weekend_v1) | FUNDWK1: a contract that drifted from its own recipe over the week-end, traded against on Sunday 16:00 New Yo… | enregistré |
+| R1408 | [`fund_weekend_fwd`](../../experiments/fund_weekend_fwd) | FUNDWK1 and HOLI1 at recorded books: a leveraged fund against its share when New York is shut, trade.xyz and… | enregistré |
 
 <a id="options"></a>
 

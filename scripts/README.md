@@ -188,7 +188,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (353)
+## Run: one lane's frozen measurement (354)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -291,6 +291,7 @@ line is the first line of the script's own docstring.
 - [`run_four_books.py`](run_four_books.py): R599: four books that do not look alike, held on the same money: carry (Kraken + Hyperliquid), the week-end purchase of volatility, a slow trend, the sale of a week's insurance.
 - [`run_fred_quote_scope.py`](run_fred_quote_scope.py): R429 sole frozen, offline DTB3 source-view identity measurement; default is an inactive plan.
 - [`run_fund_weekend.py`](run_fund_weekend.py): R1407 (M633), `experiments/fund_weekend_v1/PREREG.md`: a contract that drifted from its own recipe over the week-end, traded against on Sunday 16:00 New York and closed at midnight.
+- [`run_fund_weekend_fwd.py`](run_fund_weekend_fwd.py): R1408 (M633), `experiments/fund_weekend_fwd/PREREG.md`: a fund worth a fixed multiple of a contract listed beside it, when New York is shut, at the books a robot records every hour (branch ...
 - [`run_fundgate.py`](run_fundgate.py): fundgate_v1 (R297): does the market's funding response to up days time the crypto market? As set out in experiments/fundgate_v1/PREREG.md (M295, from a Bankless guest's remark, docs/COMMENT_DIG.md).
 - [`run_funding_prefix.py`](run_funding_prefix.py): R322 finite source-arithmetic/account fixtures; no market collection or policy.
 - [`run_fundvol.py`](run_fundvol.py): R382 fundvol_v1 (M455): does trailing volatility sizing improve a funding-carry book's net return at executable cost?.

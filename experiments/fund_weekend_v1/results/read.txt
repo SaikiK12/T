@@ -1,0 +1,35 @@
+A. funds against their multiple, MEXC, 12 June to 6 November: PAYS; 69 trades in 22 of 22 week-ends, 0 left without an exit; distance 24.2, cost 5.9 bp of all legs; share given back +0.67 (middle trade +0.70)
+  before costs, a week-end                                      22 nights:  +18.1 bp (t +4.71), middle +12.5, above zero 95%, best +81, worst -1, skew +2.3
+  after costs (decides)                                         22 nights:  +12.1 bp (t +3.13), middle +6.7, above zero 86%, best +75, worst -7, skew +2.3
+  after twice the costs                                         22 nights:   +6.2 bp (t +1.58), middle +1.6, above zero 55%, best +69, worst -14, skew +2.3
+  without the best week-end                                     21 nights:   +9.1 bp (t +3.54), middle +5.8, above zero 86%, best +39, worst -7, skew +1.4
+  one dollar of legs in every trade, a calendar day: +4.61 bp of the capital, +0.92 euro on 2,000 (cash 1.21 and 0.24); most legs at once 8 times the capital
+  every week-end, traded or not: slope of what follows on the distance +0.70 given back
+    GGLL   5 trades, before costs  +20.2, after  +11.7
+    INTW   7 trades, before costs  +14.2, after  +10.5
+    KORU   5 trades, before costs   +8.2, after   +2.2
+    MSTU   4 trades, before costs  +20.3, after  +12.0
+    MUU    1 trades, before costs   +7.3, after   +0.7
+    RAM    6 trades, before costs  +21.1, after  +12.6
+    SNXX   4 trades, before costs  +12.0, after   +7.7
+    SOXL  13 trades, before costs  +27.8, after  +22.1
+    SOXS   7 trades, before costs  +10.4, after   +3.7
+    SQQQ   8 trades, before costs  +10.4, after   +5.7
+    TQQQ   9 trades, before costs  +10.6, after   +6.0
+
+B. (description, no word that counts) cousins, trade.xyz, 2 October to 6 November: UNDECIDED; 28 trades in 6 of 6 week-ends, 0 left without an exit; distance 34.4, cost 5.7 bp of all legs; share given back +0.68 (middle trade +0.73)
+  before costs, a week-end                                       6 nights:  +15.1 bp (t +1.03), middle +16.7, above zero 67%, best +59, worst -32, skew -0.1
+  after costs (decides)                                          6 nights:   +9.5 bp (t +0.65), middle +11.5, above zero 67%, best +53, worst -38, skew -0.2
+  after twice the costs                                          6 nights:   +3.9 bp (t +0.27), middle +6.3, above zero 50%, best +47, worst -44, skew -0.2
+  without the best week-end                                      5 nights:   +0.8 bp (t +0.05), middle +1.8, above zero 60%, best +41, worst -38, skew +0.1
+  one dollar of legs in every trade, a calendar day: +11.81 bp of the capital, +2.36 euro on 2,000 (cash 1.21 and 0.24); most legs at once 6 times the capital
+  every week-end, traded or not: slope of what follows on the distance +0.22 given back
+    COIN   5 trades, before costs   +1.6, after   -2.6
+    DRAM   2 trades, before costs  +22.7, after  +19.9
+    KORU   1 trades, before costs  +12.1, after   +8.5
+    NVDA   5 trades, before costs  +14.7, after   +8.6
+    SKHY   4 trades, before costs  +27.4, after  +24.7
+    SMH    3 trades, before costs  +33.7, after  +25.0
+    SNDK   4 trades, before costs  +26.9, after  +22.1
+    SOXL   4 trades, before costs  +49.4, after  +38.9
+  B's next step: forward page on recorded books

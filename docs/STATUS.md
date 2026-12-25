@@ -17,6 +17,9 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026 (matin), le week-end d'un fonds à levier contre son action (R1407, [résultat](../experiments/fund_weekend_v1/FINDINGS.md), [fiche B6](STRATEGY_BOOK.md)) : gagnant sur des week-ends jamais regardés, mais petit, et sur une plateforme fermée aux Français. Pas de mise.**
+  - **Par jour, sur 2 000 € :** 0,35 € avec 2 000 € de positions en tout, 0,53 € avec 4 000 € ; environ moitié moins depuis août ; cash 0,24 €. 19 week-ends gagnés sur 22, pire −1,4 €.
+  - **La suite :** la même règle aux vrais prix relevés sur deux plateformes ouvertes aux Français, trade.xyz et Lighter (R1408) : lectures le 9 février, le 11 mai et le 10 août 2027. Chance écrite : 0,25.
 - **25-12-2026 (matin), deux horloges : parier la nuit que les actions coréennes rattrapent le fonds Corée coté à New York (R1405, [résultat](../experiments/two_clocks_v1/FINDINGS.md), [fiche B5](STRATEGY_BOOK.md)) : gagnant sur les nuits déjà vues, pas sur les nuits neuves. Pas de mise.**
   - **Par jour, sur 2 000 € :** 1,98 € de juin à septembre 2026 ; **−0,27 € sur les 13 nuits neuves d'octobre et novembre** (R1406, [résultat](../experiments/two_clocks_fwd/FINDINGS.md)) ; cash 0,24 €. Pire nuit −20 €.
   - **La suite :** même règle aux vrais prix relevés chaque heure depuis le 17 novembre ; lectures le 9 février et le 11 mai 2027.

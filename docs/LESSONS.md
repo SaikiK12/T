@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L158 · 2026-12-25 · The purest mistake is the smallest gain, and its euros must be written with all its legs counted
+- **What happened.** A fund worth two or three times a share cannot really part from it. On 22 week-ends nobody had looked at, trading against the distance paid 19 times ([R1407](../experiments/fund_weekend_v1/FINDINGS.md), +12.1 bp of all legs after costs, t 3.1). In euros: 0.35 a day on 2,000 with positions of 2,000 in all, beside 0.24 of cash.
+- **What surprised me.** (1) The share given back rises as the two things become the same (0.55 for Korea's fund, 0.67 for an exact multiple), but the distance left to earn falls with it (24 bp, a quarter of it cost). (2) My pilot had said 2.61 € a day: that counted up to seven dollars of positions for one of capital, and the page gave that number of legs without the figure at one dollar.
+- **What I will do differently.** The yield of a book with several legs or several trades at once is written, before the freeze, at one and at two dollars of positions per dollar of capital; a larger multiple comes after, with its worst week-end. If the first figure is under twice the cash, the page says why the test is still worth it.
+- **Line changed:** none yet in CLAUDE.md (its yield rule says "on the stake"); promoted if it comes back.
+
 ## L157 · 2026-12-25 · The new nights existed already: ask for them the same hour, and let the tools write the registers
 - **What happened.** Betting that a Seoul contract catches up with Korea's fund overnight made +26.4 bp a night on 103 seen nights (t 3.33, word PAYS, [R1405](../experiments/two_clocks_v1/FINDINGS.md)). Nine minutes later the same rule, frozen again, read 13 nights nobody had looked at: −4.3 bp ([R1406](../experiments/two_clocks_fwd/FINDINGS.md)). Had the summer lived on, that would come once in 20.
 - **What surprised me.** (1) By month the gain had already gone from +90 to about +20 before June: the slide was on the page beside the t of 3.3. (2) R468 had seen its own Korean trade go from +54.5 bp in the summer to −13.0 in the autumn, and I gave that result in the page without letting it lower my forecast (0.72 for a mean above zero).

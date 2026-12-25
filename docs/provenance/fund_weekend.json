@@ -1,0 +1,125 @@
+{
+"folder": "data/fund_weekend",
+"source": "public interfaces of MEXC (contract.mexc.com, five-minute candles) and Hyperliquid (api.hyperliquid.xyz, hourly candles), fetched 2026-12-25 06:46 to 06:49 UTC; hourly files asked again once after an empty answer",
+"script": "scripts/run_fund_weekend.py",
+"recorded_utc": "2026-12-25T06:56:53Z",
+"excluded": [],
+"files": 21,
+"bytes": 2972814,
+"combined_sha256": "d1d7b7b5ea14b91f53e48759014cb09c7108806121194e47da5952678120003b",
+"subfolders": {
+".": {
+"files": 21,
+"bytes": 2972814
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "mexc_5m.csv",
+"bytes": 2330539,
+"sha256": "989ae268480d2911d1f842cf9bf97f241b4b34d12329d8ab0d08fbeae44bea1a"
+},
+{
+"path": "xyz_AMAT.csv",
+"bytes": 31281,
+"sha256": "2b1e4fd77be449a56c0d1d06c22ce86ddf8a06587d14ef3020161d9e0503a1e9"
+},
+{
+"path": "xyz_AMD.csv",
+"bytes": 32445,
+"sha256": "fb400768db7f56cea94a5f7298c9974bfce1dfc74551079eeeb1dabcfc5d5be4"
+},
+{
+"path": "xyz_ASML.csv",
+"bytes": 31095,
+"sha256": "8a7b1e1403654fd92664bbc62e7ed3460179d9f3a291eedf052be55f862377ed"
+},
+{
+"path": "xyz_AVGO.csv",
+"bytes": 30897,
+"sha256": "0fe2fe289efddb2f509a7f36647c2940a5e6193b21ec4cca2e59ea3e4cea3d5a"
+},
+{
+"path": "xyz_COIN.csv",
+"bytes": 32384,
+"sha256": "e5be22e1d095a10e1a2c8287bb909ee67d0970fd9420bfdf7c84ef79e24091c8"
+},
+{
+"path": "xyz_DRAM.csv",
+"bytes": 32193,
+"sha256": "86aabed7bad3ee2891ebb74938f807578173f4b2bb9480d46fc536aed6cfe37a"
+},
+{
+"path": "xyz_EWY.csv",
+"bytes": 32962,
+"sha256": "4432d7d8bfe464e126c8c53a9d6c60fc2e0b74417f34e90dcdb56b81802fdc2b"
+},
+{
+"path": "xyz_HOOD.csv",
+"bytes": 32623,
+"sha256": "30360c4acc077c4317f1a453145bc289d5065a799b128bb7031e2ec758ef3499"
+},
+{
+"path": "xyz_INTC.csv",
+"bytes": 32628,
+"sha256": "4d0238cb43c05bfe9c7b41ee41d44dd487afeb300ff254cfa996dd55f3e3886e"
+},
+{
+"path": "xyz_KORU.csv",
+"bytes": 32208,
+"sha256": "080c8342dd35968f1580f1daea751cfdb5fb2463fdea91cb2cbad0c89c68828f"
+},
+{
+"path": "xyz_MRVL.csv",
+"bytes": 31720,
+"sha256": "2897ec25dbe9489ce674511e49d8ada19dbb24d860cd3b728775d4a9bc447d19"
+},
+{
+"path": "xyz_MU.csv",
+"bytes": 32951,
+"sha256": "d5c83599141273e1ea976c08f48c79dcbb405203ecbdccb75d84939c5ca69564"
+},
+{
+"path": "xyz_NVDA.csv",
+"bytes": 33451,
+"sha256": "d7e9b2436a828fe9f06640beb0469cc94aecfdb14578106d2f8f920bbb61513b"
+},
+{
+"path": "xyz_QCOM.csv",
+"bytes": 30702,
+"sha256": "18660fd2444f6b639404b4dc3a51675ca7f19ddc3a22c3425f5256baade2cf4e"
+},
+{
+"path": "xyz_SKHY.csv",
+"bytes": 32517,
+"sha256": "829ab14365310541c82c51e219319b1cd3bf3634569ecd25e5feb5ab8e6e4102"
+},
+{
+"path": "xyz_SMH.csv",
+"bytes": 31029,
+"sha256": "5d7eb383c64bb8e74545f8156249f76e3bc94204988e032147c66e99119dd3ad"
+},
+{
+"path": "xyz_SNDK.csv",
+"bytes": 33037,
+"sha256": "a0262cf89653aeba05ed1fb9443d95fa24fb18bdfecb03a8e90a09f94c661d75"
+},
+{
+"path": "xyz_SOXL.csv",
+"bytes": 32739,
+"sha256": "c542cbf7e5506cf12412dd2686928784cbbc7379058829a93285f04fe5954011"
+},
+{
+"path": "xyz_TSM.csv",
+"bytes": 31593,
+"sha256": "9f817efca009cbb8309f2cf14c75b7476e9c8c83276ed0975acc59dc4b65643e"
+},
+{
+"path": "xyz_WDC.csv",
+"bytes": 31820,
+"sha256": "111b33c9bd2a053b7c57b243a5f463618ecd83c3e6ad56275ee71be3d98f5528"
+}
+]
+}

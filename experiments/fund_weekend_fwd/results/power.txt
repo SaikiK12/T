@@ -1,0 +1,7 @@
+closures at each look [14, 27, 40]; MEXC since August: 15 week-ends, +12.8 bp before costs, spread 6.4
+cost 4, share of MEXC's gain 1: true gain +8.8: PAYS by look 1, 2, 3 93%, 100%, 100%; FADED 0%; UNDECIDED 0%
+cost 4, share of MEXC's gain 0.5: true gain +2.4: PAYS by look 1, 2, 3 8%, 30%, 50%; FADED 6%; UNDECIDED 44%
+cost 4, share of MEXC's gain 0: true gain -4.0: PAYS by look 1, 2, 3 0%, 0%, 0%; FADED 100%; UNDECIDED 0%
+cost 6, share of MEXC's gain 1: true gain +6.8: PAYS by look 1, 2, 3 70%, 99%, 100%; FADED 0%; UNDECIDED 0%
+cost 6, share of MEXC's gain 0.5: true gain +0.4: PAYS by look 1, 2, 3 2%, 4%, 6%; FADED 49%; UNDECIDED 45%
+cost 6, share of MEXC's gain 0: true gain -6.0: PAYS by look 1, 2, 3 0%, 0%, 0%; FADED 100%; UNDECIDED 0%

@@ -159,6 +159,14 @@
 - **Maillon faible :** le gain a fondu de mars (+90 pb par nuit) à l'été (+20), puis rien en automne ; aucun ordre réel ne prouve ces prix.
 - **Lectures à venir :** 9 février et 11 mai 2027 ([protocole](../experiments/two_clocks_fwd/PREREG.md)). Chance écrite avant la première lecture : 0,40 ; environ 0,15 maintenant.
 
+### B6. Week-end : un fonds à levier contre son action (R1407 historique ; R1408 papier)
+- **Par jour, sur 2 000 € :** 0,35 € avec des positions de 2 000 € en tout, 0,53 € avec 4 000 €, sur 22 week-ends jamais regardés (12 juin au 6 novembre 2026, MEXC) ; environ moitié moins depuis août ; cash 0,24 €. 86 % de week-ends gagnés, asymétrie +2,3, pire week-end −1,4 € et −2,8 €. **Pas de mise.**
+- **Règle :** le dimanche à 16 h de New York, si un fonds qui vaut deux ou trois fois une action s'est écarté de ce multiple depuis vendredi 20 h, d'au moins deux fois les frais : parier contre l'écart, fermer à minuit.
+- **Pourquoi cela paierait :** la juste valeur est une multiplication ; quand New York est fermé, personne ne peut créer le fonds, et un ordre pressé le bouge seul.
+- **Coût aller et retour, vu sans regarder les prix :** 2,5 à 9 pb sur les contrats ouverts aux Français (trade.xyz, Lighter), 14 pour le fonds Corée sur Lighter.
+- **Maillon faible :** les prix de MEXC étaient souvent de tout petits échanges, et MEXC refuse les résidents français.
+- **Lectures à venir :** 9 février, 11 mai et 10 août 2027 ([protocole](../experiments/fund_weekend_fwd/PREREG.md)). Chance écrite : 0,25.
+
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |
 |---|---|
