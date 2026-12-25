@@ -188,7 +188,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (351)
+## Run: one lane's frozen measurement (352)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -460,6 +460,7 @@ line is the first line of the script's own docstring.
 - [`run_twin_twice.py`](run_twin_twice.py): R586 `twin_twice_v1` (TWIN8, M614): a rare share bought with cash when it is cheap twice, far under its habit and under the ordinary share of the same company; five whole places.
 - [`run_twin_weekend.py`](run_twin_weekend.py): R1402 (M630), `experiments/twin_weekend_v1/PREREG.md`: two contracts on near-twin markets (S&P 500 and Nasdaq, the two oils, gold and silver...) that trade while their markets are shut.
 - [`run_two_clocks.py`](run_two_clocks.py): R1405 (M632), `experiments/two_clocks_v1/PREREG.md`: a Korean share and its New York line both trade day and night on trade.xyz, while Seoul sleeps through New York's day.
+- [`run_two_clocks_fwd.py`](run_two_clocks_fwd.py): R1406 (M632), `experiments/two_clocks_fwd/PREREG.md`: R1405's rule on Korea's fund against Samsung and SK hynix, on nights that had no part in its choice.
 - [`run_unlocks.py`](run_unlocks.py): unlocks_v1 (R265): the old session's unlock short (E01, S1) on 2021-26 Binance perps, as set out in experiments/unlocks_v1/PREREG.md.
 - [`run_usdeflow.py`](run_usdeflow.py): usdeflow_v1 (R488, M535): does the weekly change in USDe circulating supply rank-correlate with the next week's change in Hyperliquid BTC and ETH funding, beyond a circular-shift null? Gate 0 on ...
 - [`run_usdtmint.py`](run_usdtmint.py): R460 usdtmint_v1 runner, frozen in experiments/usdtmint_v1/PREREG.md: does BTC (and, reported, ETH) rise after a Tether USDT mint by more than at random times and by more than a Hyperliquid taker ...

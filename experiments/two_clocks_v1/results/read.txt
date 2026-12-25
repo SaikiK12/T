@@ -1,0 +1,141 @@
+word: PAYS
+after costs and payments (decides)                             103 nights:  +26.4 bp (t +3.33), middle +20.8, above zero 64%, best +200, worst -113, skew +0.3
+before costs and payments                                      103 nights:  +29.9 bp (t +3.78), middle +24.2, above zero 67%, best +202, worst -108, skew +0.3
+at twice the costs                                             103 nights:  +22.8 bp (t +2.89), middle +17.1, above zero 62%, best +197, worst -117, skew +0.3
+without the three best nights                                  100 nights:  +22.0 bp (t +3.46), middle +17.2, above zero 63%, best +157, worst -113, skew +0.1
+openings that could trade: 129; costs 3.5 bp, payments -0.0 bp a trade; share of the distance given back +0.45
+SKHY, after costs                                               28 nights:   -4.8 bp (t -0.45), middle -9.6, above zero 43%, best +163, worst -113, skew +0.7
+  of which its Seoul legs, before costs                         28 nights:  -18.1 bp (t -0.62), middle -35.2, above zero 46%, best +412, worst -354, skew +0.3
+EWY, after costs                                                92 nights:  +35.0 bp (t +4.43), middle +31.9, above zero 70%, best +200, worst -100, skew +0.3
+  of which its Seoul legs, before costs                         92 nights:  +48.4 bp (t +3.88), middle +27.3, above zero 60%, best +488, worst -238, skew +0.4
+  2026-03                                                        9 nights:  +90.3 bp (t +3.15), middle +79.8, above zero 100%, best +200, worst +10, skew +0.7
+  2026-04                                                       16 nights:  +55.0 bp (t +3.45), middle +44.7, above zero 94%, best +150, worst -1, skew +0.8
+  2026-05                                                       14 nights:  +23.5 bp (t +1.96), middle +22.6, above zero 64%, best +132, worst -89, skew -0.1
+  2026-06                                                       14 nights:  +17.1 bp (t +1.01), middle +20.4, above zero 64%, best +137, worst -100, skew -0.2
+  2026-07                                                       16 nights:  +17.8 bp (t +0.91), middle -9.5, above zero 38%, best +166, worst -73, skew +1.2
+  2026-08                                                       16 nights:  -12.3 bp (t -1.04), middle -28.6, above zero 31%, best +152, worst -113, skew +0.8
+  2026-09                                                       18 nights:  +20.5 bp (t +2.21), middle +17.0, above zero 72%, best +90, worst -40, skew +0.3
+openings of Tuesday to Friday                                   83 nights:  +26.3 bp (t +3.29), middle +21.3, above zero 65%, best +200, worst -113, skew +0.2
+openings of Monday                                              20 nights:  +26.6 bp (t +1.73), middle +18.1, above zero 60%, best +157, worst -100, skew +0.4
+entered at 00:00 UTC, when Seoul opens                         102 nights:   +8.4 bp (t +1.41), middle +4.9, above zero 54%, best +155, worst -133, skew +0.1
+distances of 30 bp and more                                     83 nights:  +34.2 bp (t +4.00), middle +25.1, above zero 69%, best +200, worst -113, skew +0.2
+  2026-03-18 EWY   distance   +23.0, before costs   +45.1, after   +41.0
+  2026-03-19 EWY   distance  -101.4, before costs   +66.6, after   +57.4
+  2026-03-20 EWY   distance   +94.5, before costs   +21.5, after    +9.9
+  2026-03-24 EWY   distance  +190.7, before costs   +97.4, after   +91.6
+  2026-03-25 EWY   distance   -67.4, before costs   +72.6, after   +79.8
+  2026-03-26 EWY   distance  -101.9, before costs  +125.0, after  +118.9
+  2026-03-27 EWY   distance  -154.0, before costs  +202.4, after  +200.4
+  2026-03-30 EWY   distance  -142.7, before costs  +153.0, after  +157.1
+  2026-03-31 EWY   distance   +36.1, before costs   +60.8, after   +56.8
+  2026-04-01 EWY   distance  +146.2, before costs  +109.6, after  +100.3
+  2026-04-03 EWY   distance   +36.8, before costs  +163.7, after  +150.3
+  2026-04-07 EWY   distance   +78.3, before costs   +58.7, after   +46.6
+  2026-04-08 EWY   distance   +43.1, before costs   +24.5, after   +13.3
+  2026-04-09 EWY   distance  +120.3, before costs   +20.7, after   +11.3
+  2026-04-13 EWY   distance   +51.3, before costs   +69.1, after   +73.8
+  2026-04-14 EWY   distance   -29.9, before costs    -5.3, after    -1.1
+  2026-04-15 EWY   distance   +35.0, before costs   +40.8, after   +33.8
+  2026-04-16 EWY   distance   +29.3, before costs   +22.9, after   +14.5
+  2026-04-17 EWY   distance   +49.2, before costs   +22.9, after   +15.7
+  2026-04-20 EWY   distance   +51.0, before costs   +27.4, after   +25.1
+  2026-04-21 EWY   distance   -28.7, before costs   +58.2, after   +57.7
+  2026-04-22 EWY   distance  -133.8, before costs  +124.6, after  +122.9
+  2026-04-27 EWY   distance   +67.4, before costs   +47.5, after   +42.7
+  2026-04-29 EWY   distance   -54.7, before costs   +46.5, after   +51.7
+  2026-04-30 EWY   distance  -129.7, before costs  +111.6, after  +121.5
+  2026-05-04 EWY   distance   +28.1, before costs   +19.3, after    +3.8
+  2026-05-07 EWY   distance  -106.3, before costs   +94.8, after   +96.2
+  2026-05-08 EWY   distance   +30.5, before costs   +26.1, after   +24.5
+  2026-05-11 EWY   distance  +119.8, before costs  +143.9, after  +131.8
+  2026-05-12 EWY   distance   -25.0, before costs   -59.0, after   -60.2
+  2026-05-14 EWY   distance   -71.1, before costs   +82.4, after   +84.9
+  2026-05-18 EWY   distance  -140.8, before costs   +20.5, after   +20.8
+  2026-05-20 EWY   distance   -60.9, before costs   -18.7, after   -21.3
+  2026-05-21 EWY   distance  +141.7, before costs   -48.7, after   -54.4
+  2026-05-22 EWY   distance   -90.1, before costs   +99.3, after  +101.6
+  2026-05-26 EWY   distance   -36.0, before costs   +64.7, after   +64.6
+  2026-05-27 EWY   distance   +20.3, before costs   +41.7, after   +34.3
+  2026-05-28 EWY   distance   -29.3, before costs   -91.0, after   -88.7
+  2026-05-29 EWY   distance  +111.4, before costs    -3.5, after    -9.1
+  2026-06-02 EWY   distance   -25.5, before costs   -93.7, after   -92.6
+  2026-06-04 EWY   distance   -37.2, before costs   -16.5, after   -13.8
+  2026-06-08 EWY   distance  -298.7, before costs   +83.6, after   +86.6
+  2026-06-10 EWY   distance   -67.6, before costs   +42.2, after   +37.4
+  2026-06-11 EWY   distance  -124.4, before costs   +58.5, after   +53.5
+  2026-06-12 EWY   distance  +131.2, before costs   +12.0, after    +2.5
+  2026-06-15 EWY   distance   +63.3, before costs   -89.8, after   -99.9
+  2026-06-17 EWY   distance   +61.2, before costs   +65.4, after   +60.3
+  2026-06-18 EWY   distance  -153.3, before costs    +4.1, after    +3.4
+  2026-06-19 EWY   distance   -68.5, before costs   +90.5, after   +94.5
+  2026-06-24 EWY   distance   -95.2, before costs   +41.6, after   +44.9
+  2026-06-26 EWY   distance   -19.8, before costs   -63.9, after   -68.2
+  2026-06-29 EWY   distance   -51.5, before costs  +133.8, after  +137.5
+  2026-06-30 EWY   distance   -48.7, before costs    -6.5, after    -6.4
+  2026-07-01 EWY   distance   +54.7, before costs    -3.8, after   -12.3
+  2026-07-02 EWY   distance   -68.6, before costs  +144.0, after  +144.0
+  2026-07-03 EWY   distance   +20.9, before costs  +168.7, after  +165.5
+  2026-07-07 EWY   distance   -53.0, before costs   +29.7, after   +29.9
+  2026-07-08 EWY   distance   -60.0, before costs   -19.0, after   -19.3
+  2026-07-10 EWY   distance   +86.6, before costs    +5.0, after    -6.6
+  2026-07-15 EWY   distance   +59.8, before costs   -10.8, after   -14.8
+  2026-07-20 EWY   distance   -76.7, before costs   -17.2, after   -17.9
+  2026-07-21 EWY   distance   -19.0, before costs    +1.3, after    -1.6
+  2026-07-22 EWY   distance   -22.7, before costs   +35.7, after   +34.0
+  2026-07-23 EWY   distance   +26.9, before costs   -53.5, after   -59.6
+  2026-07-24 EWY   distance   -19.9, before costs   +16.7, after   +14.3
+  2026-07-27 EWY   distance   -42.4, before costs   -24.4, after   -28.5
+  2026-07-28 EWY   distance   -36.0, before costs   -23.8, after   -26.8
+  2026-07-30 SKHY  distance  +125.6, before costs   -66.1, after   -72.7
+  2026-07-31 EWY   distance   +70.3, before costs  +158.7, after  +151.0
+  2026-07-31 SKHY  distance  +165.6, before costs  +172.4, after  +162.7
+  2026-08-03 SKHY  distance   -60.6, before costs   -28.9, after   -30.7
+  2026-08-04 EWY   distance   -72.3, before costs  +157.9, after  +155.2
+  2026-08-04 SKHY  distance   -88.9, before costs  +149.2, after  +149.6
+  2026-08-06 SKHY  distance   +17.6, before costs   -77.6, after   -78.1
+  2026-08-07 SKHY  distance   +63.9, before costs  -103.1, after  -113.5
+  2026-08-10 EWY   distance   +23.4, before costs   -14.0, after   -19.3
+  2026-08-10 SKHY  distance   -61.0, before costs   +10.9, after   +10.3
+  2026-08-12 SKHY  distance   +80.0, before costs  +107.5, after  +102.3
+  2026-08-13 EWY   distance   +36.9, before costs   +43.3, after   +39.9
+  2026-08-13 SKHY  distance   +68.7, before costs   +50.8, after   +46.5
+  2026-08-14 SKHY  distance   +72.1, before costs   -31.4, after   -40.3
+  2026-08-18 EWY   distance   +16.7, before costs   +49.1, after   +45.7
+  2026-08-19 EWY   distance   -39.1, before costs   +60.4, after   +54.6
+  2026-08-19 SKHY  distance   -54.8, before costs    +5.8, after    +2.2
+  2026-08-20 SKHY  distance  -100.4, before costs  -108.0, after  -109.7
+  2026-08-21 EWY   distance   -47.6, before costs   -47.9, after   -51.7
+  2026-08-21 SKHY  distance   -41.6, before costs   -89.3, after   -93.1
+  2026-08-24 SKHY  distance   -56.2, before costs   -21.8, after   -26.5
+  2026-08-26 SKHY  distance   -48.0, before costs   -32.1, after   -34.5
+  2026-08-28 EWY   distance   +33.6, before costs   -16.3, after   -20.5
+  2026-08-28 SKHY  distance   -16.2, before costs    -1.1, after    -3.4
+  2026-08-31 SKHY  distance   +70.8, before costs   -39.3, after   -46.7
+  2026-09-01 EWY   distance   -44.4, before costs    -2.5, after    -5.9
+  2026-09-01 SKHY  distance   +45.0, before costs   +24.7, after   +20.1
+  2026-09-02 EWY   distance   -75.6, before costs    -4.5, after    -9.0
+  2026-09-02 SKHY  distance   +20.3, before costs   +10.1, after    +6.9
+  2026-09-03 EWY   distance   +21.9, before costs   -40.6, after   -44.5
+  2026-09-03 SKHY  distance   +42.5, before costs    -4.4, after    -9.9
+  2026-09-04 EWY   distance   +53.6, before costs   +48.6, after   +45.4
+  2026-09-04 SKHY  distance   +17.2, before costs   +63.0, after   +60.2
+  2026-09-07 EWY   distance   +35.5, before costs    +4.1, after    +0.8
+  2026-09-07 SKHY  distance   +62.4, before costs   +31.8, after   +29.8
+  2026-09-09 SKHY  distance   +55.2, before costs   +24.2, after   +21.3
+  2026-09-10 EWY   distance   -44.6, before costs    +8.9, after    +4.5
+  2026-09-10 SKHY  distance  +130.0, before costs   -22.3, after   -29.8
+  2026-09-11 EWY   distance  -102.3, before costs   +84.1, after   +79.7
+  2026-09-14 EWY   distance   +62.9, before costs   +47.6, after   +41.5
+  2026-09-15 EWY   distance  -104.2, before costs   +26.7, after   +22.5
+  2026-09-16 EWY   distance   -20.2, before costs   -12.9, after   -16.5
+  2026-09-16 SKHY  distance   -18.6, before costs   -19.3, after   -20.2
+  2026-09-17 EWY   distance   -37.6, before costs   +51.4, after   +48.4
+  2026-09-17 SKHY  distance   -52.8, before costs   +40.5, after   +41.1
+  2026-09-18 EWY   distance   +37.0, before costs   +22.4, after   +18.8
+  2026-09-21 EWY   distance   -23.9, before costs   -35.3, after   -39.7
+  2026-09-22 EWY   distance   +63.8, before costs   +26.9, after   +24.2
+  2026-09-22 SKHY  distance   -76.5, before costs    -6.8, after    -9.4
+  2026-09-23 EWY   distance   +62.6, before costs   +86.3, after   +83.9
+  2026-09-23 SKHY  distance   +17.8, before costs   -63.6, after   -69.6
+  2026-09-28 EWY   distance   -41.1, before costs   +99.2, after   +90.4
+  2026-09-29 EWY   distance   +25.3, before costs   +62.2, after   +59.6

@@ -1,0 +1,8 @@
+{
+ "scripts/run_two_clocks_fwd.py": "1a1ea2ff1f5dbb3becebb041704084d67978c0aa5f381ad1ce98ed706a87c770",
+ "scripts/run_two_clocks.py": "b583a66a2fc9e6c5dee1bbdfeb92323aa153ab977a997053eb6cc297b8e1620b",
+ "scripts/run_twin_fwd.py": "72e51eef639e367c7624e122dc52c7869677e854eecbb5bddab8f0c1878f955f",
+ "scripts/run_xyzwknd_fwd.py": "d0caa3e1a6220301f7cd663157f105ee8bba816be61e30169c0262fd4c8b7d8e",
+ "experiments/two_clocks_fwd/results/power.txt": "fd6fb630273e6c01e35ab773df47bca8d423df31e56ee15a12af18fe263f54a1",
+ "tests/test_run_two_clocks_fwd.py": "7961731d37dab806a99547ea40249aae47de2b2b752d0f9066180d7d16dc42d8"
+}

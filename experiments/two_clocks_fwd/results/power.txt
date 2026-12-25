@@ -1,0 +1,7 @@
+openings added at each look [27, 54, 55], weeks [7, 12, 12]; noise of a night 60 bp, 53 nights in 18 weeks
+true gain +22.6 bp a night: PAYS by look 1, 2, 3: 20%, 71%, 93%; FADED 0%; UNDECIDED 7%
+true gain +15.0 bp a night: PAYS by look 1, 2, 3: 10%, 41%, 65%; FADED 3%; UNDECIDED 31%
+true gain +11.3 bp a night: PAYS by look 1, 2, 3: 5%, 27%, 46%; FADED 10%; UNDECIDED 44%
+true gain  +5.0 bp a night: PAYS by look 1, 2, 3: 2%, 9%, 17%; FADED 32%; UNDECIDED 51%
+true gain  +0.0 bp a night: PAYS by look 1, 2, 3: 1%, 3%, 4%; FADED 60%; UNDECIDED 36%
+true gain  -3.7 bp a night: PAYS by look 1, 2, 3: 0%, 1%, 1%; FADED 79%; UNDECIDED 20%
