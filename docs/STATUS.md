@@ -17,6 +17,9 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, la clôture de Séoul poussée par les fonds à levier (R1410, [résultat](../experiments/letf_close_v1/FINDINGS.md)) : disparu.** Pas de mise.
+  - **Par jour, sur 2 000 € :** 14,19 € en juin et juillet (déjà vus), **−2,51 €** du 4 août au 9 novembre (jamais regardés pour cette question ; cash 0,24 €).
+  - **Ce qu'on sait :** les gérants des fonds ont changé leur règle le 3 août ; la cause n'est pas prouvée (tout a changé en même temps). À guetter : le prochain pays qui ouvre ce genre de fonds (LETFWATCH1).
 - **25-12-2026, le portage à trente jours (R527-30, [résultat](../experiments/gap_combo3_fast/FINDINGS.md)) : réussi selon la règle écrite d'avance, et pas une mise de plus.**
   - **Par jour, sur 2 000 € :** les trois livres ensemble 0,26 €, comme le cash (0,24 €) ; Kraken + Hyperliquid seul 0,69 € en moyenne, 0,17 € sur les dix derniers jours.
   - **Fragile :** avec l'ouverture de Kraken comptée le premier jour, la règle ne passe plus. Les paiements ont fondu de 5,0 à 1,3 pb par jour de capital ; le plancher écrit dans les formules des deux plateformes est de 1,5.

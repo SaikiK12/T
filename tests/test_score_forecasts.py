@@ -27,6 +27,13 @@ def test_check_catches_bad_rows():
     assert "not in [0, 1]" in errs and "duplicate row_id" in errs and "no earlier forecast" in errs and "0 or 1" in errs
 
 
+def test_a_result_may_carry_its_forecasts_row_id_once():
+    pair = [row("1", "forecast", "a", "0.8"), row("1", "resolve", "a", outcome="1")]
+    assert sf.check(pair) == [] and len(sf.pairs(pair)) == 1
+    assert "duplicate row_id 1" in sf.check(pair + [row("1", "resolve", "a", outcome="1")])
+    assert "duplicate row_id 1" in sf.check([row("1", "forecast", "a", "0.8"), row("1", "forecast", "b", "0.2")])
+
+
 def test_erratum_and_void():
     rows = [row("1", "forecast", "a", "0.8"), row("2", "forecast", "b", "0.3"), row("3", "resolve", "a", outcome="0"),
             row("4", "erratum", "a"), row("5", "void", "b"), row("6", "resolve", "b", outcome="1")]

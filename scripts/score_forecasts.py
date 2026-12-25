@@ -39,12 +39,16 @@ def load(path=FILE):
 
 def check(rows):
     """Errors as strings: duplicate row ids, a resolve before its forecast, bad p or outcome, double resolves."""
-    errs, seen_rows, forecasts, resolved = [], set(), {}, set()
+    errs, seen_rows, paired, forecasts, resolved = [], {}, set(), {}, set()
     for r in rows:
-        if r["row_id"] in seen_rows:
-            errs.append(f"duplicate row_id {r['row_id']}")
-        seen_rows.add(r["row_id"])
         fid = r["forecast_id"]
+        # 11 results of 2026-12-25 carry the row_id of their own forecast: read as its pair, any other repeat is an error
+        key = (r["row_id"], r["kind"] == "resolve" and seen_rows.get(r["row_id"]) == ("forecast", fid))
+        if r["row_id"] in seen_rows and not key[1] or key in paired:
+            errs.append(f"duplicate row_id {r['row_id']}")
+        if key[1]:
+            paired.add(key)
+        seen_rows.setdefault(r["row_id"], (r["kind"], fid))
         if r["kind"] == "forecast":
             if fid in forecasts:
                 errs.append(f"forecast {fid} written twice")

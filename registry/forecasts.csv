@@ -887,3 +887,6 @@ F820,resolve,R1409-ABSENT,2026-12-25T09:39Z,,,experiments/kraken_samsung_v1/FIND
 F821,forecast,R1410-PAYS,2026-12-25T09:54Z,R1410 reads PAYS,0.09,experiments/letf_close_v1/PREREG.md,,
 F822,forecast,R1410-GONE,2026-12-25T09:54Z,R1410 reads GONE,0.42,experiments/letf_close_v1/PREREG.md,,
 F823,forecast,R1410-LINE,2026-12-25T09:54Z,R1410: next-day line on New York's night below zero,0.62,experiments/letf_close_v1/PREREG.md,,
+F824,resolve,R1410-PAYS,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,0,GONE
+F825,resolve,R1410-GONE,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,1,gross -29.9 bp a day
+F826,resolve,R1410-LINE,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,0,"+0.23, t 0.8"

@@ -11,6 +11,18 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L159 (2026-12-25): the date on which the payer's rule last changed comes before the replay
+- **What happened.** Three rents read in one day on fresh dates, each splendid on the seen ones. Samsung's payment gap (R1409): +12.8 bp a day in September, +1.9 over cash after, undecided. The push
+  at Seoul's close (R1410): +199 bp of the shares a day in June and July, t 2.9, then −35: GONE. The thirty-day carry (R527-30): PASS by its rule, 5.0 bp a day of payments, 1.3 in the last ten days, 1.5
+  being what the two formulas pay when nobody is in a hurry.
+- **What surprised me.** The answer was written before the test. Zhao's notes 4, 5 and 31 give the day the funds' managers changed their rule: 3 August. My replay stopped on 31 July. Samsung's gap closed as
+  its volume rose eight times. The date of the change says more than the t of the months before it.
+- **What I will do differently.** In step 2 of the page, beside the rule that makes the payer pay, the date it last changed and who announced the next change. Days before that date describe; they do not
+  promise. If the change is fresh and strong, the read is worth an hour (it closes the question), never a hope.
+- **Second point.** A test that judges payments alone can pass while the book earns cash: the message gives the full net first, and what the formula pays when the crowd is gone.
+- **Third.** The scorer of forecasts had been refusing to run since 06:21: eleven results carried their forecast's row number. A tool I write to every night is run every night.
+- **Changes:** CLAUDE.md, step 2 of the page (the date); the open step's tools include `scripts/score_forecasts.py`.
+
 ## L158 · 2026-12-25 · The purest mistake is the smallest gain, and its euros must be written with all its legs counted
 - **What happened.** A fund worth two or three times a share cannot really part from it. On 22 week-ends nobody had looked at, trading against the distance paid 19 times ([R1407](../experiments/fund_weekend_v1/FINDINGS.md), +12.1 bp of all legs after costs, t 3.1). In euros: 0.35 a day on 2,000 with positions of 2,000 in all, beside 0.24 of cash.
 - **What surprised me.** (1) The share given back rises as the two things become the same (0.55 for Korea's fund, 0.67 for an exact multiple), but the distance left to earn falls with it (24 bp, a quarter of it cost). (2) My pilot had said 2.61 € a day: that counted up to seven dollars of positions for one of capital, and the page gave that number of legs without the figure at one dollar.

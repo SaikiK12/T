@@ -1,0 +1,10 @@
+3 August to 10 November 2026, after the paper's last day: GONE; 65 days in 15 weeks, 0 without a price; mean bet 0.65
+  net -35.2 bp of the shares a day (t -1.30); shares alone -48.7, hedge +18.1, payments +0.6, costs -5.2; twice the costs -40.4
+  won 43%, spread of a day 232, skew -0.2, worst -728, best +570; without the three best -62.5, without the three worst -7.2
+  on 2,000 euros with 1,000 of shares: -2.51 euro a calendar day (cash 0.24), worst day -73, worst four weeks -230 euros
+  the paper's line: same day +1.01, next day +0.23 (t +0.8)
+    SMSN     net   -28.3 (t -1.31), next day's line +0.20 (t +0.7), spread of its day 393 bp
+    SKHX     net   -42.0 (t -1.20), next day's line +0.26 (t +0.7), spread of its day 456 bp
+    HYUNDAI  net    +3.0 (t +0.15), next day's line +0.12 (t +0.6), spread of its day 274 bp
+  by month: Aug +27 (19 d), Sep -54 (20 d), Oct -95 (20 d), Nov +31 (6 d)
+  after a fall in New York -34 after a rise -37 | moves of 1% or more -91 (26 d) smaller +2

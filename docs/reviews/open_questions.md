@@ -186,7 +186,8 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 | PREIPO1 (L2, M296) | contracts on companies not yet listed, at the hour they become ordinary contracts | about ten events a year: count, then a page | 0.12 |
 | TWIN7 | a holding company against the listed shares it owns | page, then data on Lang & Schwarz | 0.15 |
 | HALT1 (M294) | the premium of a coin whose deposits are shut on one platform | recorder since October: count the cases | 0.10 |
-| KETF1 (KRX1) | Korean funds at twice the daily move must trade near Seoul's close; follow, then fade | the paper in full, then the funds' size × 2 × the move against the last half hour | 0.15 |
+| KETF1 (KRX1) | Korean funds at twice the daily move must trade near Seoul's close; follow, then fade | the paper in full, then the funds' size × 2 × the move against the last half hour | 0.15 **Read 2026-12-25 as [R1410](../../experiments/letf_close_v1/FINDINGS.md): GONE.** June and July +199 bp of the shares a day, 4 August to 9 November −35 (t −1.3): the funds' rule changed on 3 August |
+| **LETFWATCH1** | the next country that opens single-share leveraged funds: the same bet from the first weeks | once a month, a search for new launches; act when the funds' assets × (L² − L) × 1% pass a tenth of the closing auction (0.39 for Hynix, 0.10 for Samsung in June 2026) and the shares have a contract we can sell | 0.10 |
 
 ### G. Rules that learn
 | Id | The question | First step, and what kills it | P |
@@ -215,10 +216,10 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 | LIQRUN1 (P1) | follow the price towards a large public liquidation level, short stop, out after the cascade (Carol Osler, 2005, on currencies) | size first, then first passage against s/(s+T) | 0.12 |
 | FUNDTREND1 | trend in the payment itself, on the young contracts | persistence by age is measured (EARLY1): the gain after fees is the question | 0.12 |
 | BOOKTREND1 | keep the books that earned over the last year (Sina Ehsani, Juhani Linnainmaa, 2022) | same run as BOOKWEIGHT1 | 0.10 |
-| USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 |
+| USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 **Left, 2026-12-25:** Zhao (arXiv 2608.03703, table A4) finds no return of the move in eight American shares with such funds (loading 0.02, t 0.3, on 5,168 days) nor in the indices; R528 and R532 found none here |
 | EARNVOL1 | options bought before company results (Chao Gao, Yuhang Xing, Xiaoyan Zhang, 2018) | paid quotes and an American broker: left unless both come free | 0.05 |
 
-**Order for the next cycles:** LETF1 (Korea's closing push, found 2026-12-25) → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
+**Order for the next cycles:** ALARM1 (being built) → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
 
 ## Results
 ### Q26 (2026-11-25; R525's seen daily nets at 1x, `experiments/gap_breadth_v1/results/pair_daily_net_1x.csv`)

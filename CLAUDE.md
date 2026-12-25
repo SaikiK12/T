@@ -82,7 +82,7 @@ not to add process.
      paper on the mechanism, read in full before designing anything (L038, L049);
   1. the economic question;
   2. the mechanism (who must trade, under which constraint, at a price set by which rule), **copied from its primary
-     record with path:line before any formula uses it.** The record is the venue's rule page, the contract's source,
+     record with path:line before any formula uses it, with the date that rule last changed: a gain made before it promises nothing after (L159).** The record is the venue's rule page, the contract's source,
      the raw trades, the cited page or the video. Until it is copied, the mechanism is labelled "assumed". Seven
      lessons in nine days came from writing it from my model of it (self-review 6: L077, L084, L088, L097-L099, L101);
   3. the barrier that keeps others out (none means someone faster is paid first). Read the incumbents' own quotes
@@ -339,7 +339,7 @@ not to add process.
 
 ## The chain: five steps, every session
 1. **Open (five minutes, not a corpus read).**
-   - Run `python scripts/lab_board.py` and act on any STOP line first; its queue is the lab, not only my subject (L068).
+   - Run `python scripts/lab_board.py` and `python scripts/score_forecasts.py` (L159) and act on any STOP or error line first; its queue is the lab, not only my subject (L068).
    - Look at the tree at the top of README.md (`scripts/repo_tree.py`; owner 2026-12-09: "you can't remember all of
      the files"). A moved file keeps its links only through `scripts/check_doc_links.py`, run after every move.
    - In a new container, run `git config core.hooksPath .githooks`, so every commit passes the append-only and
