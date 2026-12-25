@@ -1,5 +1,7 @@
 # xyzwknd_fwd (R463): R462's trade.xyz weekend fade, forward
 
+**Stopped on 2026-12-25, no word,** by the same clause as R530 (the platform changed hours on 11 December). Not registered again: [R1416](../xyzbal_fwd2/PREREG.md) is the better version of its question. Its journal is not read.
+
 R462's gate-0 PASS, tested forward on fresh weekends from Friday 2026-11-13: when a trade.xyz US-stock perp
 (Hyperliquid HIP-3, 76 markets, France-reachable) has moved 50 bp or more from Friday 20:00 to Sunday 19:00 New York,
 fade it until Sunday 22:00, after external prices (Blue Ocean's overnight session) return at 20:05.

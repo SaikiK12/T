@@ -1,0 +1,11 @@
+Seen: 30 week-ends, 23 traded; before costs +66.2 bp a trade (deviation 51), ahead 91%; net at 1x costs +58.2; net at 2x costs +50.2; net at 3x costs +42.2; worst -30, best +235; without the best +50.5 net
+  first half: 12 trades, +79.1 bp before costs
+  second half: 11 trades, +52.1 bp before costs
+  deviation x1, 100% of the net gain: HOLDS 98%, UNDECIDED 2%, FADED 0%
+  deviation x1, 50% of the net gain: HOLDS 58%, UNDECIDED 40%, FADED 2%
+  deviation x1, 25% of the net gain: HOLDS 21%, UNDECIDED 62%, FADED 18%
+  deviation x1, 0% of the net gain: HOLDS 3%, UNDECIDED 45%, FADED 52%
+  deviation x2, 100% of the net gain: HOLDS 58%, UNDECIDED 40%, FADED 2%
+  deviation x2, 50% of the net gain: HOLDS 20%, UNDECIDED 62%, FADED 18%
+  deviation x2, 25% of the net gain: HOLDS 8%, UNDECIDED 58%, FADED 34%
+  deviation x2, 0% of the net gain: HOLDS 3%, UNDECIDED 45%, FADED 51%

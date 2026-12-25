@@ -1,0 +1,5 @@
+{
+ "scripts/run_copper_weekend.py": "e966e656adaa9ab0cab4f43a81d01a65af1ca55b4e9bc326c43e856c2091f6ca",
+ "tests/test_run_copper_weekend.py": "3169c0168531088d04362e1a0b0267c5ca19b45b2c728b3f445879a8b677b81b",
+ "experiments/copper_weekend_v1/results/design.txt": "83a1be18056cdf44e7b6dfaf9ec904d5dd8c4bf89109176dcd5e89afcc20c857"
+}

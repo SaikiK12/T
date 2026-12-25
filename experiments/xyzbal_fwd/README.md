@@ -1,5 +1,7 @@
 # xyzbal_fwd (R530)
 
+**Stopped on 2026-12-25, no word.** On 11 December the platform changed the hours of seven of the 76 contracts, and this page's own stop clause asks for a new registration. The rule goes on, counted from the week-end of 11 December, as [R1416](../xyzbal_fwd2/PREREG.md), which reads the trades this robot goes on writing. `journal/status.json` is void: do not open it.
+
 The balanced (market-neutral) weekend fade of trade.xyz US-stock perps, tested forward from the weekend of Friday
 2026-12-04. Frozen spec: [PREREG.md](PREREG.md) (sha256 in `PREREG.sha256`).
 

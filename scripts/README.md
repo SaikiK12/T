@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (361)
+## Run: one lane's frozen measurement (362)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -250,6 +250,7 @@ line is the first line of the script's own docstring.
 - [`run_confidence.py`](run_confidence.py): R331 four committed stages: train, calibrate, select, evaluate.
 - [`run_context_atlas.py`](run_context_atlas.py): atlas_ctx (R192): context lifts of the atlas signals, as set out in experiments/atlas_ctx/PREREG.md.
 - [`run_continuation_control.py`](run_continuation_control.py): R323 fixed conditional continuation policies and common-account replay.
+- [`run_copper_weekend.py`](run_copper_weekend.py): R1417: does trade.xyz's copper contract give back its week-end move at the Sunday reopening? One read on 13 week-ends never opened.
 - [`run_cryptomon.py`](run_cryptomon.py): R471 cryptomon_v1, frozen in experiments/cryptomon_v1/PREREG.md: does a Bitcoin-linked US stock keep moving after Monday's open in the direction of Bitcoin's weekend move (or give it back)? Gate 0 ...
 - [`run_ctxslice.py`](run_ctxslice.py): ctxslice_v1 (R201): the replicated excess context edges of atlas_ctx (R192) and atlas_mtf (R195) as one slice book, as set out in experiments/ctxslice_v1/PREREG.md; ctxslice_v2 (R204): its 12-24 h ...
 - [`run_cvr_price.py`](run_cvr_price.py): R1413 (M638): is the right sold with a take-over (a CVR) bought too cheaply just before the deal closes?.

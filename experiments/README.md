@@ -103,8 +103,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (356)
+## Other registered rounds (done, registered or planned) (357)
 
+- **[copper_weekend_v1](copper_weekend_v1/)** R1417, REGISTERED PENDING, 1 trial. trade.xyz's copper contract: is a closed week-end's move of 20 bp or more given back at the Sunday reopening, after costs, on the 13 week-ends from 16 January to 10 April 2026 that no page had read? ([PREREG](copper_weekend_v1/PREREG.md))
 - **[xyzbal_fwd2](xyzbal_fwd2/)** R1416, REGISTERED PENDING, 1 trial. R530's balanced week-end rule on trade.xyz's American share contracts, counted again from the week-end of 11 December 2026 (hours changed on seven contracts), with amounts by size as a second question and a guard on the week-ends since the public can trade shares at week-ends ([PREREG](xyzbal_fwd2/PREREG.md))
 - **[weekend_size_fwd](weekend_size_fwd/)** R1415, REGISTERED PENDING, 1 trial. On R530's own week-ends (trade.xyz stock contracts, Sunday 19:00 to 22:00 New York), do amounts in proportion to the size of the relative move beat equal amounts? ([PREREG](weekend_size_fwd/PREREG.md))
 - **[cvr_price_v1](cvr_price_v1/)** R1413, REGISTERED PENDING, 1 trial. Buy a take-over target at its last close for the unsellable right (CVR) that comes with the cash: do the rights of 46 deals closed July 2013 to December 2023 pay more than they cost that day? ([PREREG](cvr_price_v1/PREREG.md), [FINDINGS](cvr_price_v1/FINDINGS.md))
