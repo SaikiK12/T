@@ -133,7 +133,7 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 ### A. This week
 | Id | The bet | Who pays, and why | First step, and what kills it | P |
 |---|---|---|---|---|
-| **TWOCLK1** | SK Hynix has two contracts on trade.xyz: the Seoul share (`SKHX`) and the New York one (`SKHY`, a tenth of a share). When Seoul is shut New York prices it, and the reverse. Buy the one that lags, sell the other, close when the shut market reopens | those who push the contract whose home market sleeps; five nights a week instead of one week-end | Cost of a side 0.5 and 0.7 bp at 5,000 dollars plus 0.9 of fee, about 3 bp there and back; 59 weekdays from 10 July to 30 September, unread. Page and freeze before any price. Kills it: the premium of the New York share moves for good, not back | 0.25 |
+| **TWOCLK1** (done) | SK Hynix's Seoul contract against its New York receipt; Korea's fund against Samsung and SK Hynix (R1405, R1406) | those who push the contract whose home market sleeps | **Read 2026-12-25.** Seen nights +26.4 bp (t 3.3), all from the fund; 13 unseen autumn nights −4.3. The receipt: nothing. Looks at recorded quotes on 9 February and 11 May 2027 | 0.15 now |
 | **FUNDWK1** | a fund's contract against its own recipe over the week-end (SOXL and SMH, KORU and EWY, DRAM and the memory makers, TQQQ and the Nasdaq, MUU and MU, SOXL and SOXS) | the week-end crowd in one contract, when the fund's fair value is arithmetic | Pilot on week-ends already read, 10 July to 25 September, critic applied: +17.9 bp of all legs before costs on 11 week-ends (t 4.8; +13.9, t 2.4, entered four hours later), twelve sets tried, five kept; most of it is the thin SMH moving. Cost there and back 3 to 10 bp at 1,000 dollars. Next: a forward page on the books recorded since 13 November, SMH capped by its size. Close cousin of R530, so half a new bet | 0.30 |
 | **KRKWK1** | the week-end return on Kraken's own stock contracts | the same crowd, on a platform open to French residents | the costs of Sunday 27 December, then the page. Kills it: more than 25 bp there and back | 0.20 |
 | **HOLI1** (M525) | the same return on the days New York is shut alone (25 December, 1 January, 18 January, 15 February) | the same | R530 leaves these days out, so they are free. Too few to prove: a rider fixed in advance on FUNDWK1's and R1404's pages | 0.30 |
@@ -142,7 +142,7 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 ### B. Closed markets and twin contracts (hedged, many chances a year)
 | Id | The bet | First step, and what kills it | P |
 |---|---|---|---|
-| EWYPARTS1 | Korea's fund (EWY) against Samsung and SK Hynix, which are most of it, across Seoul's night | rides on TWOCLK1's page | 0.20 |
+| EWYPARTS1 (done) | inside TWOCLK1 | read with it | — |
 | ASIAHOL1 | the return over the long Asian holidays (Lunar New Year, Golden Week, Chuseok) | count the past closures first, probably under ten; Lunar New Year is the next one | 0.20 |
 | WKND2 | a resting order instead of a crossing one at the week-end entries | after R530's and R479's reads | 0.20 |
 | REFIT1 | the hour the return sits in (18:00 to 20:00 New York): leave at 20:00 or at midnight | already printed by R1404's looks, nothing to add | — |

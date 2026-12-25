@@ -867,3 +867,5 @@ F808,resolve,R1405-ABSENT,2026-12-25,,,experiments/two_clocks_v1/FINDINGS.md,0,s
 F809,forecast,R1406-PAYS,2026-12-25T06:33Z,R1406 says PAYS at one of its three looks,0.4,experiments/two_clocks_fwd/PREREG.md,,
 F810,forecast,R1406-LOOK1-POSITIVE,2026-12-25T06:33Z,R1406's look 1 has a mean above zero after costs,0.72,experiments/two_clocks_fwd/PREREG.md,,
 F811,forecast,R1406-LOOK1-PAYS,2026-12-25T06:33Z,R1406's look 1 says PAYS,0.07,experiments/two_clocks_fwd/PREREG.md,,
+F810,resolve,R1406-LOOK1-POSITIVE,2026-12-25T06:32Z,,,experiments/two_clocks_fwd/FINDINGS.md,0,written and pushed (07609e3ec) before the read of 06:30 UTC; its hour 06:33Z was typed by hand and is wrong
+F811,resolve,R1406-LOOK1-PAYS,2026-12-25T06:32Z,,,experiments/two_clocks_fwd/FINDINGS.md,0,written and pushed (07609e3ec) before the read of 06:30 UTC; its hour 06:33Z was typed by hand and is wrong

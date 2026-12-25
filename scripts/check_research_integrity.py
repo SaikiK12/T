@@ -17,6 +17,7 @@ not a proposed repair. The audit never freezes, repairs or appends anything.
 import argparse
 import csv
 from datetime import date
+import hashlib
 import json
 from pathlib import Path, PureWindowsPath
 import re
@@ -30,7 +31,24 @@ from lab import prereg, registry
 _ID = re.compile(r"R[0-9]+\Z")
 _SHA = re.compile(r"[0-9a-f]{8,64}\Z")
 _FULL_SHA = re.compile(r"[0-9a-f]{64}\Z")
+# Rows written in error that an append-only register cannot lose: the hash of the exact row, and why. Reported as a warning, then left out of the audit.
+WITHDRAWN_ROWS = {"11b8ee3dc8a824ff4a03b98893508a661c9b92cd7127efc6035e9a1bacb58f1c": "R1405's closing row, written by hand beside `lab.registry.append` on 2026-12-25; its first row stands, the result is in experiments/two_clocks_v1/FINDINGS.md."}
 _SUM_LINE = re.compile(r"([0-9a-f]{64}) [ *](?:experiments/([\w-]+)/)?PREREG\.md(?:\n|\Z)")   # what `sha256sum` writes, the PREREG first
+
+
+def withdrawn(values):
+    """Why this exact row does not stand, or None."""
+    return WITHDRAWN_ROWS.get(hashlib.sha256(json.dumps(values).encode()).hexdigest())
+
+
+def standing_copy(path, directory):
+    """The register without its withdrawn rows, in `directory`, for `lab.registry.validate`."""
+    copy = Path(directory) / "rounds.csv"
+    with open(path, newline="", encoding="utf-8") as source, open(copy, "w", newline="", encoding="utf-8") as target:
+        csv.writer(target, lineterminator="\n").writerows(r for r in csv.reader(source) if not withdrawn(r))
+    return copy
+
+
 _META = re.compile(
     r"^[ \t]*(?:[-*+][ \t]+)?(?:\*\*)?Registry[ \t]+id[ \t]*:"
     r"[ \t]*(?:\*\*)?[ \t]*(.*?)[ \t]*$",
@@ -134,6 +152,10 @@ def audit(root: Path) -> dict:
                         register_path)
                 for values in reader:
                     if not values:
+                        continue
+                    why = withdrawn(values)
+                    if why:
+                        add("warning", "REGISTRY_ROW_WITHDRAWN", why, register_path, values[0])
                         continue
                     summary["registry_rows"] += 1
                     if len(values) != len(registry.FIELDS):

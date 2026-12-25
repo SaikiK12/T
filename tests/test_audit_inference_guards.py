@@ -1,5 +1,6 @@
 """Audit of the holdout/split guards (BUGINFER unit, sub-agent C). Small synthetic panels only; runs in seconds."""
 import csv
+import tempfile
 import unittest
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -9,6 +10,7 @@ import numpy as np
 
 from lab import engine, panel, registry, research, screen
 from lab.config import split_of
+from scripts.check_research_integrity import standing_copy
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -126,7 +128,8 @@ class TestSplitOf(unittest.TestCase):
 class TestProgramTrials(unittest.TestCase):
     def test_real_registry_matches_independent_count(self):
         path = ROOT / "registry" / "rounds.csv"
-        registry.validate(path)
+        with tempfile.TemporaryDirectory() as directory:
+            registry.validate(standing_copy(path, directory))
         with open(path, newline="") as f:
             body = list(csv.reader(f))
         head = body[0]

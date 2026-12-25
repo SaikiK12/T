@@ -1,3 +1,4 @@
+import csv
 import hashlib
 import json
 import tempfile
@@ -6,6 +7,8 @@ from pathlib import Path
 
 from lab import prereg, registry
 from scripts.check_research_integrity import audit
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class Fixture:
@@ -224,6 +227,22 @@ class DescriptiveRoundTests(unittest.TestCase):
         self.assertFalse(wrong & {c[1] for c in self.audit_row("experiments/f_probe_v1/PREREG.md")})
         self.assertTrue(wrong & {c[1] for c in self.audit_row("experiments/f_other_v1/PREREG.md")})
         self.assertTrue(wrong & {c[1] for c in self.audit_row("experiments/f_probe_v1/FINDINGS.md")})
+
+
+class WithdrawnRowTests(unittest.TestCase):
+    def test_only_the_exact_row_is_left_out_and_it_stays_visible(self):
+        with open(ROOT / "registry/rounds.csv", newline="", encoding="utf-8") as handle:
+            twice = [r for r in csv.reader(handle) if r[0] == "R1405"]
+        for change, wrong in ((None, False), ("another note", True)):
+            with tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                (root / "registry").mkdir()
+                second = twice[1] if change is None else twice[1][:-1] + [change]
+                with open(root / "registry/rounds.csv", "w", newline="", encoding="utf-8") as handle:
+                    csv.writer(handle).writerows([registry.FIELDS, twice[0], second])
+                codes = {(i["severity"], i["code"]) for i in audit(root)["issues"]}
+            self.assertEqual(("error", "REGISTRY_DUPLICATE_ID") in codes, wrong)
+            self.assertEqual(("warning", "REGISTRY_ROW_WITHDRAWN") in codes, not wrong)
 
 
 class ReassignmentTests(Fixture, unittest.TestCase):

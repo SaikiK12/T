@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from lab import config, gate, nulls, prereg, registry, stats
+from scripts.check_research_integrity import standing_copy
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -129,7 +130,8 @@ class PreregTests(unittest.TestCase):
 class RegistryTests(unittest.TestCase):
     def test_seed_file_is_valid(self):
         path = ROOT / "registry" / "rounds.csv"
-        registry.validate(path)
+        with tempfile.TemporaryDirectory() as directory:
+            registry.validate(standing_copy(path, directory))
         seed = [r for r in registry.rows(path) if int(r["id"][1:]) <= 183]   # rows imported from the original project
         self.assertEqual(sum(int(r["trials"]) for r in seed if r["trials"]), 139377)
         self.assertGreaterEqual(registry.program_trials(path), 139377)       # the journal only grows

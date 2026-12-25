@@ -151,6 +151,14 @@
 - **Coût aller et retour vu en novembre et décembre 2026, pour 5 000 dollars par jambe :** 2,1 à 3,0 pb pour les indices et le pétrole, 4,3 à 8,1 pour les monnaies, 7 à 12 pour le platine.
 - **Lectures sur des semaines neuves, aux vrais prix des carnets :** 9 février, 11 mai et 10 août 2027 ([protocole](../experiments/twin_weekend_fwd2/PREREG.md)). Chance écrite : 0,34. À vérifier avant toute mise : la garantie demandée et l'accès depuis la France.
 
+### B5. trade.xyz, la nuit de Séoul : le fonds Corée contre ses deux grandes actions (R1405 historique ; R1406 papier)
+- **Par jour, sur 2 000 € :** 3,27 € sur 92 nuits de mars à septembre 2026, 1,98 € depuis juin (fonds choisi après la lecture) ; **−0,27 € sur 13 nuits neuves d'octobre et novembre** ; cash 0,24 €. Pire nuit −20 €, 70 % de nuits gagnées (58 % depuis juin, 6 sur 13 cet automne), asymétrie +0,3. **Pas de mise.**
+- **Règle :** à 20 h UTC, si le fonds Corée (`EWY`) s'est écarté de 0,15 % ou plus de Samsung et SK hynix (`SMSN`, `SKHX`) depuis 8 h UTC : vendre celui qui a pris de l'avance, acheter l'autre ; tout fermer à 4 h UTC, une fois Séoul ouverte. Un dollar en tout par dollar de capital.
+- **Pourquoi cela paierait :** Séoul dort pendant la journée de New York ; ceux qui traitent les actions coréennes la nuit les poussent trop ou pas assez, et l'ouverture corrige.
+- **Coût aller et retour vu depuis le 17 novembre, pour 5 000 dollars par jambe :** 3,8 pb au milieu, 4,5 au plus.
+- **Maillon faible :** le gain a fondu de mars (+90 pb par nuit) à l'été (+20), puis rien en automne ; aucun ordre réel ne prouve ces prix.
+- **Lectures à venir :** 9 février et 11 mai 2027 ([protocole](../experiments/two_clocks_fwd/PREREG.md)). Chance écrite avant la première lecture : 0,40 ; environ 0,15 maintenant.
+
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |
 |---|---|

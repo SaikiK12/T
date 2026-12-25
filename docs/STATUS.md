@@ -17,6 +17,9 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026 (matin), deux horloges : parier la nuit que les actions coréennes rattrapent le fonds Corée coté à New York (R1405, [résultat](../experiments/two_clocks_v1/FINDINGS.md), [fiche B5](STRATEGY_BOOK.md)) : gagnant sur les nuits déjà vues, pas sur les nuits neuves. Pas de mise.**
+  - **Par jour, sur 2 000 € :** 1,98 € de juin à septembre 2026 ; **−0,27 € sur les 13 nuits neuves d'octobre et novembre** (R1406, [résultat](../experiments/two_clocks_fwd/FINDINGS.md)) ; cash 0,24 €. Pire nuit −20 €.
+  - **La suite :** même règle aux vrais prix relevés chaque heure depuis le 17 novembre ; lectures le 9 février et le 11 mai 2027.
 - **25-12-2026 (nuit), deux marchés presque jumeaux le week-end (R1402, [résultat](../experiments/twin_weekend_v1/FINDINGS.md), [fiche B4](STRATEGY_BOOK.md)) : indécis. Pas de mise.** Acheter celui qui a pris du retard, vendre celui qui a pris de l'avance, le dimanche soir, avant la réouverture.
   - **Par jour, sur 2 000 € :** 0,54 € (erreur 0,80) sur 26 week-ends jamais lus, avec des positions de 10 000 € ; cash 0,24 €. Pire week-end −95 €. Or contre argent a perdu, le pétrole a gagné, le reste est trop court.
   - **La suite :** quatre paires, aux vrais prix enregistrés chaque heure (R1404) : lectures le 9 février, le 11 mai et le 10 août 2027.

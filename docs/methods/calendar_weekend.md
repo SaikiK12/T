@@ -20,6 +20,8 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | R1401 | the euro's and the yen's contracts one by one, 24 unread week-ends | undecided: +1.1 bp after costs (error 5.6), under cash ([page](../../experiments/fx_weekend_v1/FINDINGS.md)) |
 | **R1402** | five near-twin pairs, the leader sold and the laggard bought two hours before the reopening | undecided: +3.8 (error 5.6) on 26 unread week-ends; gold and silver −7.0, the oils +23.1 ([page](../../experiments/twin_weekend_v1/FINDINGS.md)) |
 | R1404 | the four pairs whose markets still shut, at recorded quotes | sealed; looks on 9 February, 11 May and 10 August 2027 |
+| **R1405** | week nights: Korea's fund against Samsung and SK hynix, 20:00 to 04:00 UTC, March to September 2026 | PAYS on a replay: +35.0 bp a night (t 4.4), +22.6 from June; SK hynix's receipt −4.8 ([page](../../experiments/two_clocks_v1/FINDINGS.md)) |
+| **R1406** | the fund alone, 13 nights of October and November never seen, then recorded quotes | look 1: −4.3 bp, CONTINUE; looks on 9 February and 11 May 2027 ([page](../../experiments/two_clocks_fwd/FINDINGS.md)) |
 | R463, R467, R469, R530, R459 | paper, on new week-ends | sealed; R530 first answers about March (futility), April or July 2027 |
 
 ## 3. What is known about its shape
