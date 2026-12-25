@@ -80,6 +80,36 @@ funding, the Deribit + Hyperliquid pair earned 1.8% a year and the Bitfinex + Bi
      about when a stake starts: the 11-26b block and the reads above decide that.
    - The mapping still calls stake 1 a calibration stake for correlated reads (11-26b). Its size does not change.
 
+## The 30-day look, `R527-30` (read 2026-12-25, 09:42 UTC)
+**PASS, by the rule written on 2026-12-15 before day 21 existed: NW t 4.10 for a bar of 3.0, cumulative net +0.39%. It releases nothing new, and the
+three books together earned what cash pays.** `python scripts/read_gap3_fast_30d.py`, run once by hand (the robot is often hours late); 30 common days, 26
+November to 25 December. Description: [`results/look30.txt`](results/look30.txt).
+
+| bp of capital a day | Mean | NW t | Days above zero | Worst / best day | First, second, third ten days |
+|---|---|---|---|---|---|
+| **Combined, payments less costs (decides)** | **1.31** | **4.10** | 27 of 30 | −1.1 / +4.2 | 1.02, 2.39, 0.51 |
+| Combined, full net (guard) | 1.30 | 1.25 | 18 | −16.1 / +16.5 | 1.55, 2.51, −0.15 |
+| Combined, full net less cash (1.21) | 0.09 | 0.09 | 17 | | |
+| Kraken + Hyperliquid, full net | 3.45 | 2.29 | 18 | −23.7 / +28.1 | 2.76, 6.75, 0.84 |
+| Deribit + Hyperliquid, full net | 0.35 | 0.19 | 14 | −26.7 / +23.0 | |
+| Bitfinex + Binance, full net | 0.10 | 0.25 | 14 | −9.5 / +12.5 | |
+
+- **On 2,000 €:** 0.26 € a day for the three together, cash 0.24 €. Kraken + Hyperliquid alone 0.69 €, and 0.17 € in the last ten days. No full calendar
+  month, so no worst month; the lowest point of any lane is −0.24%.
+- **The payment itself is falling.** On Kraken + Hyperliquid, before costs: 3.03, then 6.93, then 1.30 bp a day. Prices brought nothing in any ten days. The fall is
+  more than noise on the payments (NW t −4.0, a split chosen after looking), not on the full net (−1.7).
+- **It leans on where its window starts,** like R523's. Kraken's opening (17.5 bp, 20 November) and Deribit's (21 bp, 23 November) are outside. With
+  Kraken's charged on the first day, t is 2.80 and the rule says NOT CONFIRMED; spread over the 30 days, 3.49 and PASS; with Deribit's added, it fails
+  either way (1.56, 2.76). Closing is not charged.
+- **What is left when the crowd leaves, a formula.** Hyperliquid's hourly rate is (P + clamp(0.01% − P, ±0.05%)) / 8 with P its premium per eight hours,
+  Kraken's is P' / 8. With both premiums at zero, the short on Hyperliquid receives 0.01% every eight hours, 3 bp a day of one leg, so **1.5 bp a day of
+  the capital of two legs**. The last ten days (1.30) stand at that floor. After trades (0.2 to 0.5 bp a day), the floor is no better than cash (1.21) at one
+  dollar of legs per dollar.
+- **Money:** the mapping's first PASS on this book was R510's, on 19 December; "the second adds nothing". Any stake still waits for the owner's access, and
+  the level is the one of the allocator, not of this window. At the pace of the last ten days, opening the book would not repay its costs (17.5 bp to
+  open, as much to close).
+- **Critic** (Sonnet, own program from the journals, same day): every figure above confirmed; the openings and the noise of the fall are its additions.
+
 ## What could invalidate this
 - **Twenty days.** The fund_book's t is large because funding minus amortized cost is smooth (19 positive days of 20);
   it says the spread is still paid, not at what level it will be paid.

@@ -17,6 +17,10 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, le portage à trente jours (R527-30, [résultat](../experiments/gap_combo3_fast/FINDINGS.md)) : réussi selon la règle écrite d'avance, et pas une mise de plus.**
+  - **Par jour, sur 2 000 € :** les trois livres ensemble 0,26 €, comme le cash (0,24 €) ; Kraken + Hyperliquid seul 0,69 € en moyenne, 0,17 € sur les dix derniers jours.
+  - **Fragile :** avec l'ouverture de Kraken comptée le premier jour, la règle ne passe plus. Les paiements ont fondu de 5,0 à 1,3 pb par jour de capital ; le plancher écrit dans les formules des deux plateformes est de 1,5.
+  - **La suite :** R509 à 90 jours, vers le 17 février 2027.
 - **25-12-2026 (matin), le contrat Samsung vendu sur Kraken et acheté sur trade.xyz, pour le paiement (R1409, [résultat](../experiments/kraken_samsung_v1/FINDINGS.md)) : indécis, et le gain fondait. Pas de mise.**
   - **Par jour, sur 2 000 € :** 0,62 € du 1er octobre au 10 novembre 2026, jours jamais regardés ; cash 0,24 €. Tout vient d'octobre ; début novembre, l'écart était retombé à zéro. Pire semaine −12 €.
   - **La suite :** la même règle sur toutes les actions cotées des deux côtés, d'un coup (KGAP1).

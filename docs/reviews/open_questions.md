@@ -171,9 +171,9 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 | Id | The bet | First step, and what kills it | P |
 |---|---|---|---|
 | KXSTOCK1 (M1242) | on one Kraken account: hold the tokenised share, sell its contract, keep the payment | are both legs open to a French resident, then the payments before October | 0.25 **Closed for a French resident on Kraken alone, 2026-12-25:** the order book of tokenised shares is shut to clients of the European Economic Area, who only have "Convert" at 1% ([page](https://support.kraken.com/articles/xstocks-availability)); a share held at a broker would leave about 0.43 € a day before the dollar's moves (rough). It led to Samsung's gap, [R1409](../../experiments/kraken_samsung_v1/FINDINGS.md): UNDECIDED |
-| **KGAP1** | R1409's rule (in when seven days of the seen payment gap repay the round trip, either side) on every share, fund or raw material with a contract on Kraken and on trade.xyz, as one sum | R547 read nine shares held without a rule and failed; names that differ were left out; new contracts open with a wide gap that closes in about a month | replay on days already read, then a page read once trade.xyz's days are free (R479, May 2027) | 0.20 |
+| **KGAP1** | R1409's rule (in when seven days of the seen payment gap repay the round trip, either side) on every share, fund or raw material with a contract on Kraken and on trade.xyz, as one sum | R547 read nine shares held without a rule and failed; names that differ were left out; new contracts open with a wide gap that closes in about a month | Replay of September on five contracts of the open files (2026-12-25, description): Samsung +12.8 bp a day of capital, SNDK −1.4, NBIS −1.0, two too young; so Samsung was the exception. Kraken's euro contract, 31% a year in R547's table, paid almost all of it from March to August; its open interest is 9,000 dollars and it opened to European clients on 16 December: left. The nine names never paired (SPYX, QQQX, US100, oils, SPCXX, MSTRX, ANTX, OPENAIX) sit in the reserved sample: not spent on this. Next: a forward page, read after R479 (May 2027) | 0.12 |
 | ONEACCT2 | two contracts on the same share, side set by what buyers paid last week | under a page; crossing costs kill it | 0.20 |
-| GASROLL1 (M533) | natural gas on trade.xyz against Lighter: same futures, different payments | months of payments against 10 bp of crossing | 0.20 |
+| GASROLL1 (M533) | natural gas on trade.xyz against Lighter: same futures, different payments | months of payments against 10 bp of crossing | 0.20 **Already running since November as R482; nothing to add, 2026-12-25** |
 | DYDX2 (M469) | the dYdX and Lighter pairs, seen at 8 to 10% a year, at the real cost of each book | half the trades are in coins under 50,000 dollars a day: costs first; dYdX closes markets by vote ([R876](dydx_winddown_20261223.md)) | 0.20 |
 | LOOP1 (AL1) | staked ether, borrowed against and hedged | daily replay; liquidation in a crash kills it | 0.15 |
 | CARRYEXIT1 (S2) | which open carry will still pay in two weeks (a model on the exit, not the entry) | labels first; on coins R565 never read | 0.15 |
@@ -218,7 +218,7 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 | USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 |
 | EARNVOL1 | options bought before company results (Chao Gao, Yuhang Xing, Xiaoyan Zhang, 2018) | paid quotes and an American broker: left unless both come free | 0.05 |
 
-**Order for the next cycles:** today's due read (R527-30) → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
+**Order for the next cycles:** LETF1 (Korea's closing push, found 2026-12-25) → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
 
 ## Results
 ### Q26 (2026-11-25; R525's seen daily nets at 1x, `experiments/gap_breadth_v1/results/pair_daily_net_1x.csv`)

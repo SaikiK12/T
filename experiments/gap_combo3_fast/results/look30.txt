@@ -1,0 +1,14 @@
+2026-11-26 to 2026-12-25, 30 days, PASS
+combined fund_book (decides)             mean  +1.31 t5  +4.10 cum +0.39% above zero 27 worst   -1.1 best   +4.2 skew +0.37 without best +1.21 low point +0.00%
+combined net_book (guard)                mean  +1.30 t5  +1.25 cum +0.39% above zero 18 worst  -16.1 best  +16.5 skew -0.37 without best +0.78 low point -0.17%
+combined net less cash                   mean  +0.09 t5  +0.09 cum +0.03% above zero 17 worst  -17.3 best  +15.3 skew -0.37 without best -0.43 low point -0.23%
+kraken, funding less cost                mean  +3.39 t5  +3.68 cum +1.02% above zero 28 worst   -1.7 best  +10.2 skew +0.42 without best +3.15 low point +0.00%
+kraken, full net                         mean  +3.45 t5  +2.29 cum +1.04% above zero 18 worst  -23.7 best  +28.1 skew -0.12 without best +2.60 low point -0.18%
+deribit, funding less cost               mean  +0.48 t5  +1.63 cum +0.15% above zero 22 worst   -3.4 best   +2.7 skew -0.92 without best +0.41 low point +0.00%
+deribit, full net                        mean  +0.35 t5  +0.19 cum +0.11% above zero 14 worst  -26.7 best  +23.0 skew -0.12 without best -0.43 low point -0.24%
+bitfinex, funding less cost              mean  +0.06 t5  +0.37 cum +0.02% above zero 23 worst   -4.4 best   +2.0 skew -2.36 without best -0.01 low point -0.05%
+bitfinex, full net                       mean  +0.10 t5  +0.25 cum +0.03% above zero 14 worst   -9.5 best  +12.5 skew +0.28 without best -0.32 low point -0.09%
+kraken, full net less cash               mean  +2.24 t5  +1.49 cum +0.67% above zero 18 worst  -24.9 best  +26.9 skew -0.12 without best +1.39 low point -0.24%
+by ten days, combined fund / net / kraken net: [(1.02, 1.55, 2.76), (2.39, 2.51, 6.75), (0.51, -0.15, 0.84)]
+links between lanes, full net: {'kraken': {'kraken': 1.0, 'deribit': 0.59, 'bitfinex': 0.36}, 'deribit': {'kraken': 0.59, 'deribit': 1.0, 'bitfinex': 0.28}, 'bitfinex': {'kraken': 0.36, 'deribit': 0.28, 'bitfinex': 1.0}}
+kraken's days before the common window: [('2026-11-20', -12.8), ('2026-11-21', 10.5), ('2026-11-22', 2.0), ('2026-11-23', 6.9), ('2026-11-24', 8.1), ('2026-11-25', 6.8)]
