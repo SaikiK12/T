@@ -1,0 +1,38 @@
+unread, four pairs still shut, after costs            12 week-ends:  +23.3 bp (t +3.60, deviation 22), above zero 92%, worst -4, best +66, without the best +19.5
+unread, the same, costs twice                         12 week-ends:  +19.5 bp (t +3.01, deviation 22), above zero 92%, worst -7, best +59, without the best +15.9
+  S&P / Nasdaq                                         6 week-ends:   +7.1 bp (t +1.61, deviation 11), above zero 83%, worst -3, best +28, without the best +2.9
+    share                                             10 week-ends, deviation   21 bp, share given back +0.43 (error 0.09)
+  WTI / Brent                                         12 week-ends:  +23.1 bp (t +2.58, deviation 31), above zero 75%, worst -8, best +99, without the best +16.2, without the best three +8.6
+    share                                             12 week-ends, deviation   43 bp, share given back +0.67 (error 0.17)
+  platinum / palladium                                 4 week-ends:  +48.6 bp (t +1.55, deviation 63), above zero 75%, worst -4, best +140, without the best +18.2
+    share                                             12 week-ends, deviation   22 bp, share given back +1.98 (error 0.63)
+  euro / yen                                         2 week-ends
+    share                                              6 week-ends, deviation    9 bp, share given back +0.46 (error 0.20)
+unread, without platinum too                          12 week-ends:  +16.2 bp (t +2.68, deviation 21), above zero 75%, worst -8, best +51, without the best +13.0
+summer, four pairs still shut, after costs            24 week-ends:   +7.1 bp (t +2.91, deviation 12), above zero 71%, worst -15, best +33, without the best +6.0
+summer, the same, costs twice                         24 week-ends:   +3.1 bp (t +1.27, deviation 12), above zero 54%, worst -22, best +31, without the best +1.9
+  S&P / Nasdaq                                        17 week-ends:   +3.3 bp (t +2.04, deviation 7), above zero 76%, worst -11, best +18, without the best +2.4, without the best three +1.2
+    share                                             24 week-ends, deviation   12 bp, share given back +0.48 (error 0.11)
+  WTI / Brent                                         19 week-ends:   +9.5 bp (t +2.23, deviation 19), above zero 63%, worst -21, best +43, without the best +7.7, without the best three +3.7
+    share                                             24 week-ends, deviation   23 bp, share given back +0.57 (error 0.16)
+  platinum / palladium                                11 week-ends:  +15.4 bp (t +1.33, deviation 39), above zero 64%, worst -32, best +98, without the best +7.2, without the best three -2.8
+    share                                             24 week-ends, deviation   38 bp, share given back +0.66 (error 0.12)
+  euro / yen                                           7 week-ends:   +4.5 bp (t +1.68, deviation 7), above zero 71%, worst -7, best +14, without the best +3.0, without the best three -0.0
+    share                                             24 week-ends, deviation    8 bp, share given back +0.71 (error 0.18)
+summer, without platinum too                          24 week-ends:   +6.4 bp (t +3.14, deviation 10), above zero 75%, worst -6, best +33, without the best +5.2
+both, four pairs still shut, after costs              36 week-ends:  +12.5 bp (t +4.25, deviation 18), above zero 78%, worst -15, best +66, without the best +11.0
+both, the same, costs twice                           36 week-ends:   +8.6 bp (t +2.90, deviation 18), above zero 67%, worst -22, best +59, without the best +7.1
+  S&P / Nasdaq                                        23 week-ends:   +4.3 bp (t +2.62, deviation 8), above zero 78%, worst -11, best +28, without the best +3.2, without the best three +2.1
+    share                                             34 week-ends, deviation   15 bp, share given back +0.46 (error 0.07)
+  WTI / Brent                                         31 week-ends:  +14.8 bp (t +3.34, deviation 25), above zero 68%, worst -21, best +99, without the best +12.0, without the best three +9.2
+    share                                             36 week-ends, deviation   31 bp, share given back +0.65 (error 0.11)
+  platinum / palladium                                15 week-ends:  +24.3 bp (t +2.03, deviation 46), above zero 67%, worst -32, best +140, without the best +16.0, without the best three +5.5
+    share                                             36 week-ends, deviation   33 bp, share given back +0.83 (error 0.18)
+  euro / yen                                           9 week-ends:   +3.6 bp (t +1.62, deviation 7), above zero 67%, worst -7, best +14, without the best +2.3, without the best three +0.0
+    share                                             30 week-ends, deviation    8 bp, share given back +0.66 (error 0.14)
+both, without platinum too                            36 week-ends:   +9.7 bp (t +3.86, deviation 15), above zero 75%, worst -8, best +51, without the best +8.5
+gold / silver, silver's swings against gold's over two weeks: median 2.6, from 1.2 to 3.5
+gold / silver, amounts that follow it, after costs    20 week-ends:  -12.3 bp (t -1.77, deviation 31), above zero 45%, worst -84, best +41, without the best -15.1
+    share                                             20 week-ends, deviation   27 bp, share given back -0.06 (error 0.29)
+four pairs still shut, 2026-03-01 to 2026-07-06, after costs  18 week-ends:  +20.9 bp (t +4.33, deviation 20), above zero 89%, worst -5, best +66, without the best +18.2
+four pairs still shut, 2026-07-06 to 2026-11-10, after costs  18 week-ends:   +4.2 bp (t +2.00, deviation 9), above zero 67%, worst -15, best +21, without the best +3.2

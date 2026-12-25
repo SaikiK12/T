@@ -853,3 +853,5 @@ F797,resolve,R1401-PAYS,2026-12-25,R1401 read,,experiments/fx_weekend_v1/FINDING
 F798,resolve,R1401-RETURNS,2026-12-25,R1401 read,,experiments/fx_weekend_v1/FINDINGS.md:1,0,"Resolve of F796; +4.9 bp before costs, t 0.89"
 F799,forecast,R1402-PAYS,2026-12-25T03:45Z,"R1402 says PAYS: the week-end gap of near-twin contracts, after costs, above zero on 26 unread week-ends (one-sided 5%)",0.37,experiments/twin_weekend_v1/PREREG.md,,"family calendar 14%; lifted by five pairs of one sign in the summer, a control without gain, three sister tests"
 F800,forecast,R1402-RETURNS,2026-12-25T03:45Z,R1402 says PAYS or RETURNS: the gap is given back before costs,0.55,experiments/twin_weekend_v1/PREREG.md,,same page
+F801,resolve,R1402-PAYS,2026-12-25,R1402 read,,experiments/twin_weekend_v1/FINDINGS.md:1,0,"Resolve of F799; +3.8 bp a week-end after costs, t 0.67: UNDECIDED"
+F802,resolve,R1402-RETURNS,2026-12-25,R1402 read,,experiments/twin_weekend_v1/FINDINGS.md:1,0,"Resolve of F800; +6.0 bp before costs, t 1.06"
