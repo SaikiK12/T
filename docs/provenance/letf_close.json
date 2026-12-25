@@ -1,0 +1,60 @@
+{
+"folder": "data/letf_close",
+"source": "api.hyperliquid.xyz/info candleSnapshot 1h and fundingHistory, public",
+"script": "scripts/run_letf_close.py",
+"recorded_utc": "2026-12-25T09:54:47Z",
+"excluded": [],
+"files": 8,
+"bytes": 334284,
+"combined_sha256": "0a0221472aa32bdd802e94fef33c55b672ab160b918264b751f247ab8ea9ef2e",
+"subfolders": {
+".": {
+"files": 8,
+"bytes": 334284
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "HYUNDAI.csv",
+"bytes": 41548,
+"sha256": "918bb9f6d92e95e643e1908b39adc2a664f5a944d51c71e8a46b845324484aa3"
+},
+{
+"path": "HYUNDAI_paid.csv",
+"bytes": 40441,
+"sha256": "4e70f4af75640504324df534ee3cf1f4bebc0fa08a0dba714033e0578bbd95ba"
+},
+{
+"path": "SKHX.csv",
+"bytes": 44047,
+"sha256": "e6b7a47f0f7012a58871eb931c31d538f47881264e0e895017c2eb13d394ce5d"
+},
+{
+"path": "SKHX_paid.csv",
+"bytes": 40283,
+"sha256": "cb8a7761c89f054f76210b338860e5fd40bdf107b7766e6d1cc14096c25f2b60"
+},
+{
+"path": "SMSN.csv",
+"bytes": 43902,
+"sha256": "f3935c330e6f339c33e1209138aa5bbff5b5b4a6ab6d7faa864186a6247c3bc5"
+},
+{
+"path": "SMSN_paid.csv",
+"bytes": 40371,
+"sha256": "94380681e1d15667d8a0c323ced278fcf7e0d62512607ab2cefcfeff7c057da1"
+},
+{
+"path": "XYZ100.csv",
+"bytes": 45276,
+"sha256": "a9854ba8ab7e0a093cf1fccad3f01a020847949eba76c24f5d9c7b33a552668d"
+},
+{
+"path": "XYZ100_paid.csv",
+"bytes": 38416,
+"sha256": "8c030ba803efefcd98fcc8acda34152b2bd55c6b1349a7904cd8431ab028feb8"
+}
+]
+}

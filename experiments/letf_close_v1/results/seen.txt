@@ -1,0 +1,10 @@
+June and July 2026, the paper's own months: PAYS; 40 days in 9 weeks, 1 without a price; mean bet 0.76
+  net +198.6 bp of the shares a day (t +2.93); shares alone +236.9, hedge -30.0, payments -2.2, costs -6.1; twice the costs +192.5
+  won 55%, spread of a day 517, skew +1.4, worst -851, best +2068; without the three best +99.8, without the three worst +261.0
+  on 2,000 euros with 1,000 of shares: +14.19 euro a calendar day (cash 0.24), worst day -85, worst four weeks +328 euros
+  the paper's line: same day +0.86, next day -1.66 (t -2.6)
+    SMSN     net  +186.3 (t +2.93), next day's line -1.56 (t -3.0), spread of its day 585 bp
+    SKHX     net  +211.0 (t +2.76), next day's line -1.77 (t -2.3), spread of its day 737 bp
+    HYUNDAI  net   -14.5 (t -0.44), next day's line -0.23 (t -0.7), spread of its day 392 bp
+  by month: Jun +137 (19 d), Jul +255 (21 d)
+  after a fall in New York +212 after a rise +205 | moves of 1% or more +330 (25 d) smaller -20

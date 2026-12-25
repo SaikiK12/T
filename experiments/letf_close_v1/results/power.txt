@@ -1,0 +1,8 @@
+spread x 1, share of the gain 1: PAYS 90%, UNDECIDED 10%, GONE 0%
+spread x 1, share of the gain 0.5: PAYS 41%, UNDECIDED 53%, GONE 6%
+spread x 1, share of the gain 0.25: PAYS 17%, UNDECIDED 61%, GONE 22%
+spread x 1, share of the gain 0: PAYS 4%, UNDECIDED 44%, GONE 51%
+spread x 0.5, share of the gain 1: PAYS 100%, UNDECIDED 0%, GONE 0%
+spread x 0.5, share of the gain 0.5: PAYS 89%, UNDECIDED 11%, GONE 0%
+spread x 0.5, share of the gain 0.25: PAYS 37%, UNDECIDED 57%, GONE 6%
+spread x 0.5, share of the gain 0: PAYS 3%, UNDECIDED 46%, GONE 51%

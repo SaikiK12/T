@@ -1,0 +1,40 @@
+{
+"folder": "data/kraken_samsung",
+"source": "futures.kraken.com and api.hyperliquid.xyz, public",
+"script": "scripts/run_kraken_samsung.py",
+"recorded_utc": "2026-12-25T09:54:58Z",
+"excluded": [],
+"files": 4,
+"bytes": 139952,
+"combined_sha256": "b38a05252e2d6e7200d98bfee0e47c738285e59531bb9bcfa344aafb9b7f78af",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 139952
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "kraken_1h.csv",
+"bytes": 32530,
+"sha256": "ce966a85a129aca912a5a9afc089b90443e502d5fb8d30a3fb50a9e6a69b27a4"
+},
+{
+"path": "kraken_paid.csv",
+"bytes": 39208,
+"sha256": "db35a55c56c1a5c335b252021c2ebf69d8d67850a3d72677bde10475644262c2"
+},
+{
+"path": "xyz_1h.csv",
+"bytes": 35865,
+"sha256": "38566b86e5c3c44ac02bad48abb80c8b89e7f4f1680645e8fdee7a2f3db9d37f"
+},
+{
+"path": "xyz_paid.csv",
+"bytes": 32349,
+"sha256": "9034e6f12214b63042ea105ccb598b9d1e5fcb3dc0ef50d42e6d2211a9588b1c"
+}
+]
+}

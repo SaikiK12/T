@@ -1,0 +1,7 @@
+{
+ "scripts/run_letf_close.py": "3b1ad4bc917888b2bb4970727b0fb91b704355e929c71ec7b703be67dd5bbe01",
+ "scripts/run_two_clocks.py": "b583a66a2fc9e6c5dee1bbdfeb92323aa153ab977a997053eb6cc297b8e1620b",
+ "tests/test_run_letf_close.py": "f7cd928414ac8a0ca17bcdf406056c9bae82c5308b4eed058031ee83ae3637ff",
+ "experiments/letf_close_v1/results/power.txt": "010289ce709410a5397dd097cbc6ed6aadad0d18323868f02d9f5978f53bd0ec",
+ "experiments/letf_close_v1/results/seen.txt": "b346c60375e9c11363b487b8b316cfc74b6626977193bdab568bbc3c81c5303f"
+}
