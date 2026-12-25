@@ -70,7 +70,7 @@ docs/                                900  reading guides, rules, method dossiers
   provenance/                        162  one provenance record per data folder
   reviews/                           560  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5335  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5337  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 182  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -197,6 +197,8 @@ Read by task, not the whole list.
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
   - [Dossier: The return of a price when its outside reference comes back (dossier, opened 2026-12-25)](docs/methods/calendar_weekend.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
+  - [Dossier: rights that come with a take-over (CVR)](docs/methods/takeover_rights.md)
+  - [Dossier: selling a coin before insiders receive their tokens (UNLOCK1, UNLOCK2)](docs/methods/token_unlocks.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: redeemable tokens (LSTs, LRTs) sold under their redemption value, bought from sellers in a hurry and redeemed after the queue (started 2026-12-24)](docs/methods/redemption_discounts.md)
   - [Dossier: selling volatility, an option sold and its price hedged away (VOL1; started 2026-12-24)](docs/methods/volatility_sale.md)
