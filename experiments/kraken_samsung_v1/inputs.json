@@ -1,0 +1,7 @@
+{
+ "scripts/run_kraken_samsung.py": "e329aad2c22a43dd196d05517bfe9fb1a27d9e7508bb5d10252f8599f0807de0",
+ "scripts/run_two_clocks.py": "b583a66a2fc9e6c5dee1bbdfeb92323aa153ab977a997053eb6cc297b8e1620b",
+ "experiments/kraken_samsung_v1/results/seen.txt": "297a4c6b8d3c63e52fb91748cd73b6b9112cab29a0bdcf10ed58cbcabad5edd3",
+ "experiments/kraken_samsung_v1/results/power.txt": "737dd36b16d225f5d1ff31c05dd83ec5fc6ccd74b848cc96a6e84a0439a107b3",
+ "tests/test_run_kraken_samsung.py": "09a85e2b0c64f9618554fd9b562faf8145fb2a8f560533525d3786d6e8ff2b93"
+}

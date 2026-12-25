@@ -1,0 +1,5 @@
+September: +34.1 bp of one leg a day, price gap's spread 34 bp an hour
+share of September's gap 1: PAYS 99%, UNDECIDED 1%, ABSENT 0%
+share of September's gap 0.5: PAYS 32%, UNDECIDED 63%, ABSENT 4%
+share of September's gap 0.25: PAYS 1%, UNDECIDED 55%, ABSENT 43%
+share of September's gap 0: PAYS 0%, UNDECIDED 34%, ABSENT 65%

@@ -1,0 +1,11 @@
+September, already opened: UNDECIDED; 25 days, held 77%; 1 trades
+  the gap itself, bp of one leg a day: mean +34.1, middle +33.5, above zero 88%, without its three best days +25.5
+  paid   +13.82 bp of the capital a day
+  price   +0.53 bp of the capital a day
+  cost    -0.91 bp of the capital a day
+  net    +13.45 bp of the capital a day
+  net above cash +12.24 (t +1.47, 3 weeks); on 2,000 euros +2.69 euro a day, one leg = 1,000 (cash 0.24); worst day -47 bp, worst week +2, days above zero 52%, skew +0.6
+  twice the costs: net +12.54
+  decided on payments a day old: net +11.23
+  by week, net: +2 +210 +81 +43
+  09 Sep 20h to 29 Sep 00h: Kraken sold, payments +691, prices +27, costs -45 bp of one leg (end)

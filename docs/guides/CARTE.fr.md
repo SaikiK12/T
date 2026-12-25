@@ -22,7 +22,7 @@
 
 | Famille | Expériences | confirmé (historique) | partiel | nul | en cours | autre |
 |---|---|---|---|---|---|---|
-| [Portage de financement crypto entre plateformes](#carry) | 115 | 9 | 8 | 21 | 41 | 36 |
+| [Portage de financement crypto entre plateformes](#carry) | 116 | 9 | 8 | 21 | 41 | 37 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 13 | 0 | 3 | 5 | 3 | 2 |
 | [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **444** | **16** | **51** | **155** | **86** | **136** |
+| **Total** | **445** | **16** | **51** | **155** | **86** | **137** |
 
 <a id="carry"></a>
 
@@ -161,6 +161,7 @@ Tenir un achat sur la plateforme où le financement est bas et une vente là où
 | R598 | [`one_account_v1`](../../experiments/one_account_v1) | Two perpetual contracts on the same thing held against each other in one Hyperliquid margin account: does the… | enregistré |
 | R942 | [`x_redeem_v1`](../../experiments/x_redeem_v1) | REDEEMLANE: the patient buyer of LSTs/LRTs sold under their redemption value: buy 10 ETH on the best executab… | en cours |
 | R943 | [`x_carrylife_v1`](../../experiments/x_carrylife_v1) | CARRYLIFE: birth-death model of CARRY_KHL's paying coins (R275 L14d th5% K20, R508's 111 coins, Kraken + HL):… | en cours |
+| R1409 | [`kraken_samsung_v1`](../../experiments/kraken_samsung_v1) | SAMSUNG1: Samsung's contract sold on Kraken, whose buyers pay, and bought on trade.xyz, in when seven days of… | enregistré |
 
 <a id="carry-tradfi"></a>
 
