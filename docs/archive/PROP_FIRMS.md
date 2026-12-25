@@ -110,6 +110,32 @@ September 2026, all seen, the full-size book keeps 2.7 bp a day there (1.4 since
 - **Two orders a day, every day, by hand or by robot** (allowed there). No ticket before the paper lane (R574) and the owner's word on the money gate.
 - A Haiku critic found the first version wrong (sizes rounded before being halved, which doubled a losing short in March 2020) and got these figures with its own code to within 5%.
 
+## Propr, a challenge on Hyperliquid's contracts (PROPR1, 2026-12-25; its [rules](https://www.propr.xyz/rules), [funded terms](https://www.propr.xyz/funded-terms), [markets](https://www.propr.xyz/universe) and [figures](https://www.propr.xyz/transparency) read that day)
+**The first firm whose rules fit a slow robot, and still no ticket: with half of the week-end book's seen gain, every ticket tried loses money on average.**
+
+- **What it sells:** simulated accounts of 5,000 to 200,000 dollars, 80% of the gains paid in USDC on demand from 20 dollars. One phase of 10% (Classic, fee 275 dollars for 25,000: 3% a day from the balance at 00:00 UTC,
+  6% in all, fixed; Max, 438 dollars without a daily limit: 5% in all). No clock, no least number of days, robots, nights and week-ends allowed, no charge for the night beyond the contract's funding. France is not on its list of excluded
+  countries. Every payment puts the balance back at its start.
+- **106 markets, 36 of them shares** of trade.xyz, 4x leverage, 10,000 to 1,000,000 dollars at most on one contract, 3.0 or 0.9 bp a side; Nasdaq, S&P 500, gold and oil at 0.1 bp a side on Max. No idea of the lab on those four
+  had a gain before costs that a lower fee would free: R464 (week-end moves) +2.7 bp with an error of 9.5, R572 (same-day trend) −3.3 bp a day since its paper.
+- **What stands against it:** no regulator, a company of the British Virgin Islands; payments "discretionary" by contract (clause 5.3); rule 12 bars "non-replicable or high-risk strategies"; opposite trades with an outside account are
+  barred, and so is buying tickets in series; the firm itself writes that it gains when a trader it does not copy loses. Its own figures: 7.80 million dollars of fees, 5.30 million paid out (68 for 100), 16% of paid challenges passed. Two outside
+  examinations traced its payments on the chain ([one](https://theindustryspread.com/propr-review-payouts-verify-onchain-positions-simulated/), [the other](https://roya-trading.com/prop-firms/propr/), which also reports a payment refused after an interview).
+- **The week-end book on a ticket of 25,000** (`experiments/xyzwinter_v1/results/ticket.py`; 36 week-ends already read, 22 contracts, the firm's fees and the measured books, a year, worst points inside the four hours counted as a bound):
+
+  | Ticket, size of the book | All of the seen gain is kept | Half of it | Half, or one reward in two refused and the account closed |
+  |---|---|---|---|
+  | Classic, 275 dollars, 2x | +404 | −245 | −266, −173 |
+  | Max without a daily limit, 438 dollars, 4x, one contract at most 0.3x | +1,430 | −273 | −395, −230 |
+  | The same, one contract at most 0.5x | +1,874 | −125 | −365, −228 |
+
+  Means in dollars after the fee. At half of the gain the middle ticket loses its whole fee. A Sonnet critic wrote the Max case again and found +1,419 and −275; asking for a reward at 5% rather than 0.5% turns the refused case into +153.
+- **R573's trend there** (the trend script with 5.5 bp a fill and 10% a year of funding, seen days since 2022, my own run, no critic): at half size and half of the gain, +50 to +220 dollars a one-phase ticket over four years if everything is paid, a loss if one
+  reward in two is refused and closes the account.
+- **The formula, for any book without a clock:** with S the Sharpe after costs, v the yearly volatility, k = 2S ÷ v, D the loss room, T the target: passed = (1 − e^(−kD)) ÷ (1 − e^(−k(D+T))), rewards of a whole life = 80% × (e^(kD) − 1) ÷ k. On Classic a
+  book of Sharpe 1 and 10% passes 73 times in 100 and returns 6.8% of the account over its life for a fee of 1.1%; the same book on 2,000 € of one's own makes 200 € a year.
+- **When it reopens:** R530 (week-end book) or R574 (trend) passes. Then the firm's free trial first (its fills against the lab's), one ticket at most, the owner's act and word.
+
 ## The page of 2026-10-20
 
 A subagent researched this on 2026-10-20. It did not touch the repository. It ran small stylized simulations in the

@@ -1,0 +1,44 @@
+
+book at most 2 x the account, one contract at most 0.3 x: held 1.14 x; net a week-end winter +21 bp (t +3.5), summer +45 bp (t +2.3); worst -198; week-ends whose bound passes -300 bp: 2 of 36
+  Classic 1-Step, 275 dollars for 25,000: gain kept 100% | passed 63% (four-hour closes only 91%), paid once 58% | net of the fee after a year +404 dollars (closes only +743), one reward in two refused -173
+  Classic 1-Step, 275 dollars for 25,000: gain kept 50% | passed 11% (four-hour closes only 14%), paid once 7% | net of the fee after a year -245 dollars (closes only -239), one reward in two refused -266
+  Classic 1-Step, 275 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 0%), paid once 0% | net of the fee after a year -275 dollars (closes only -275), one reward in two refused -275
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 100% | passed 91% (four-hour closes only 91%), paid once 87% | net of the fee after a year +576 dollars (closes only +580), one reward in two refused -283
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 50% | passed 14% (four-hour closes only 14%), paid once 9% | net of the fee after a year -402 dollars (closes only -402), one reward in two refused -427
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 0%), paid once 0% | net of the fee after a year -438 dollars (closes only -438), one reward in two refused -438
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 100% | passed 63% (four-hour closes only 94%), paid once 59% | net of the fee after a year +643 dollars (closes only +1,066), one reward in two refused -19
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 50% | passed 16% (four-hour closes only 22%), paid once 11% | net of the fee after a year -75 dollars (closes only -62), one reward in two refused -111
+  Turbo 1-Step, 125 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 0%), paid once 0% | net of the fee after a year -125 dollars (closes only -125), one reward in two refused -125
+
+book at most 4 x the account, one contract at most 0.3 x: held 1.45 x; net a week-end winter +21 bp (t +3.5), summer +67 bp (t +2.8); worst -198; week-ends whose bound passes -300 bp: 3 of 36
+  Classic 1-Step, 275 dollars for 25,000: gain kept 100% | passed 20% (four-hour closes only 98%), paid once 16% | net of the fee after a year -99 dollars (closes only +1,710), one reward in two refused -243
+  Classic 1-Step, 275 dollars for 25,000: gain kept 50% | passed 3% (four-hour closes only 36%), paid once 2% | net of the fee after a year -264 dollars (closes only -91), one reward in two refused -272
+  Classic 1-Step, 275 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 0%), paid once 0% | net of the fee after a year -275 dollars (closes only -275), one reward in two refused -275
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 100% | passed 96% (four-hour closes only 98%), paid once 94% | net of the fee after a year +1,430 dollars (closes only +1,546), one reward in two refused -230
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 50% | passed 34% (four-hour closes only 36%), paid once 24% | net of the fee after a year -273 dollars (closes only -255), one reward in two refused -395
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 0%), paid once 0% | net of the fee after a year -438 dollars (closes only -438), one reward in two refused -438
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 100% | passed 23% (four-hour closes only 98%), paid once 18% | net of the fee after a year +80 dollars (closes only +2,024), one reward in two refused -88
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 50% | passed 4% (four-hour closes only 43%), paid once 3% | net of the fee after a year -110 dollars (closes only +118), one reward in two refused -121
+  Turbo 1-Step, 125 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 1%), paid once 0% | net of the fee after a year -125 dollars (closes only -124), one reward in two refused -125
+
+book at most 4 x the account, one contract at most 0.5 x: held 2.06 x; net a week-end winter +36 bp (t +3.5), summer +83 bp (t +2.5); worst -330; week-ends whose bound passes -300 bp: 9 of 36
+  Classic 1-Step, 275 dollars for 25,000: gain kept 100% | passed 19% (four-hour closes only 66%), paid once 15% | net of the fee after a year -64 dollars (closes only +1,615), one reward in two refused -242
+  Classic 1-Step, 275 dollars for 25,000: gain kept 50% | passed 5% (four-hour closes only 40%), paid once 3% | net of the fee after a year -249 dollars (closes only +117), one reward in two refused -268
+  Classic 1-Step, 275 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 1%), paid once 0% | net of the fee after a year -275 dollars (closes only -274), one reward in two refused -275
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 100% | passed 90% (four-hour closes only 99%), paid once 85% | net of the fee after a year +1,874 dollars (closes only +2,917), one reward in two refused -228
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept 50% | passed 47% (four-hour closes only 58%), paid once 35% | net of the fee after a year -125 dollars (closes only +97), one reward in two refused -365
+  1-Step Max without a daily limit, 438 dollars for 25,000: gain kept  0% | passed 1% (four-hour closes only 1%), paid once 0% | net of the fee after a year -437 dollars (closes only -436), one reward in two refused -438
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 100% | passed 22% (four-hour closes only 68%), paid once 18% | net of the fee after a year +110 dollars (closes only +1,889), one reward in two refused -86
+  Turbo 1-Step, 125 dollars for 25,000: gain kept 50% | passed 6% (four-hour closes only 44%), paid once 4% | net of the fee after a year -101 dollars (closes only +341), one reward in two refused -117
+  Turbo 1-Step, 125 dollars for 25,000: gain kept  0% | passed 0% (four-hour closes only 1%), paid once 0% | net of the fee after a year -125 dollars (closes only -123), one reward in two refused -125
+
+any book, no clock: Sharpe after costs, yearly volatility | passed | years to pass or fail | rewards of one ticket over its whole life, share of the account, nothing refused (loss room 6%, target 10%, 80% paid)
+  0.5   5% | 73% | 2.3 | 6.8%
+  0.5  10% | 57% | 0.6 | 3.7%
+  0.5  15% | 50% | 0.3 | 3.0%
+  1.0   5% | 91% | 1.7 | 18.3%
+  1.0  10% | 73% | 0.6 | 6.8%
+  1.0  15% | 62% | 0.3 | 4.6%
+  2.0   5% | 99% | 1.0 | 119.5%
+  2.0  10% | 91% | 0.4 | 18.3%
+  2.0  15% | 81% | 0.2 | 9.6%
