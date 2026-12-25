@@ -425,7 +425,7 @@ not to add process.
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
      fix of R549 valued two normalised contracts at zero). Every harness that certifies a runner first returns an
      answer known in advance: a wrapper reproduces the runner's published numbers (L118), a mutation check passes the
-     unmutated copy, a power simulation matches one scenario computed by hand (L122: my mutation check counted import
+     unmutated copy and catches a planted break (L161), a power simulation matches one scenario computed by hand (L122: my mutation check counted import
      failures as kills, and my simulated 5-minute marks drifted after day 1). Before a run-once freeze, mutate each
      formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass
      gets a hand-computed test (L116: 9 of 11 passed R557's first suite). Then a reader who has only the protocol writes the rule again and runs it on the learning

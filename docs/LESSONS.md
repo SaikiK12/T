@@ -11,6 +11,18 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L161 (2026-12-25): a sum can open a window that one of its parts keeps shut, and a bench can pass everything
+- **What happened.** R1411 reads three frozen books together ([page](../experiments/weekend_pool_v1/PREREG.md)). My program let a book count as finished once it had said PAYS. That is true of the twins' page;
+  the funds' page reads on after a PAYS. The sum would have shown week-ends that page still keeps closed. A critic found it before the freeze, and my own test had written the fault down as correct.
+  The same hour, the bench that breaks the code on purpose passed all nineteen breaks: its shortcuts to the original folder made it test the original file. Only the count (nothing caught) gave it away.
+  And six leads I had closed "by arithmetic" in ten minutes held errors in five, found by a critic: one figure copied from the wrong row of a table, one count done on all the events when the lead was about the large ones.
+  That lead (selling a coin before a large unlock) is open again.
+- **What surprised me.** All three looked like success: a green test, a clean bench, a list getting shorter.
+- **What I will do differently.** For a reading over several lanes, each part's list of last words is copied from its own page, with the line. A bench of breaks is believed only after it has caught one planted
+  break, on real copies, beside the untouched copy that passes.
+  A closure is a result like another: its sum is done on the sample its own row names, and a critic reads it before the word "left" is written.
+- **Which line it changes.** CLAUDE.md, step 4: "a mutation check passes the unmutated copy" becomes "passes the unmutated copy and catches a planted break".
+
 ## L160 (2026-12-25): a claim about an old page is copied from its table, not from memory
 - **What happened.** A critic read R1401 again ([page](../experiments/fx_weekend_v1/FINDINGS.md)): the figures hold, eight sentences did not. The worst one is also in L158: "the lab knew since R465 that the
   common move is news". R465's plain fade paid +45.3 bp on the 18 week-ends that decided (p 0.005); only its eight week-ends of February to April gave −1.3, where the version against the median had +47.7
