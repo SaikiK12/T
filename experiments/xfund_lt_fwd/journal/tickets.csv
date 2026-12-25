@@ -203,3 +203,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-19T00:50:03Z,2026-12-19,A,enter,STABLEUSDT,lighter,mexc,1.026145,false,ontime,0.011806,0.01174,0.0117195,0.011705
 2026-12-23T00:50:13Z,2026-12-23,A,exit,WLFIUSDT,lighter,mexc,0.079570,false,ontime,0.00644,0.006454,0.006465,0.0064755
 2026-12-23T00:50:13Z,2026-12-23,A,enter,ICPUSDT,lighter,mexc,0.109344,false,ontime,1.4814,1.476,1.4536,1.4535
+2026-12-25T06:36:03Z,2026-12-25,A,exit,LINKUSDT,lighter,mexc,0.087339,false,ontime,7.92487,7.924,7.92161,7.9185
+2026-12-25T06:36:03Z,2026-12-25,A,enter,RIVERUSDT,mexc,lighter,0.144358,false,ontime,1.2838,1.289,1.26925,1.2695
