@@ -137,10 +137,11 @@ class PreregMetadataTests(Fixture, unittest.TestCase):
     def test_typed_family_field_on_the_id_line_is_context(self):
         for text in ("R233. **Family:** charts (discretionary prediction; base rate 0 of",
                      "R233. **Family:** micro (levels). **Owner's request (2026-12-16):**",
-                     "R233, to be registered at the freeze. **Family:** micro (base rate 1 of 9 decided, 11%,"):
+                     "R233, to be registered at the freeze. **Family:** micro (base rate 1 of 9 decided, 11%,",
+                     "R233. **Family:** calendar. **Method:** M628 (parents M563; rounds R462, R465)."):
             with self.subTest(text=text):
                 self.assertEqual(self.codes("- **Registry id:** " + text), [])
-        for text in ("R233. **Family:** micro, see R234", "R233. **Family:** (R234) micro",
+        for text in ("R233. **Family:** micro, see R234", "R233. **Family:** (R234) micro", "R233. **Family:** micro (parents M563) R234",
                      "R233. **Family:** micro. Registry id R234"):
             with self.subTest(text=text):     # control: the field cannot hide another round id
                 self.assertEqual(self.codes("Registry id: " + text), ["REGISTRY_ID_INVALID"])

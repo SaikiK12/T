@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path("docs/EDGE_MAP.md")
-RID = re.compile(r"R\d{3}")
+RID = re.compile(r"R\d{3,4}")
 OPEN = ("UNTESTED", "QUEUED", "BLOCKED")
 LIVE = ("RUNNING", "ARMED", "REGISTERED", "PLANNED")
 

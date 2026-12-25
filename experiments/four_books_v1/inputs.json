@@ -1,0 +1,10 @@
+{
+ "scripts/run_four_books.py": "91652895d3522391f71dbef5dd6a5735fe7c9c0b0692842674460ece1f31b498",
+ "tests/test_run_four_books.py": "b55631793e71867bf021c7ae7db4ac475b73797da9d04d89058ee5f69fa59595",
+ "scripts/run_vol_paper.py": "3cfbce961a6fbe93fcca4922fb1ea0fb8ccda15890d8fe1267950de3d07f17a0",
+ "scripts/run_vol_weekend.py": "9706ee55f0358d073d8a441cacaa551fe64728b0245b063d3ef0cce7b8474a83",
+ "scripts/run_vol_week.py": "f3361b287a9fc7bf31c1e307ed7f2c81c8c97608c4c8b0a874536579ca11120c",
+ "scripts/run_vol_sale.py": "20b784a766eaf17dd8ee3f8ebd84e6da47e3568a553a97768e8fb472a41f681f",
+ "scripts/run_kraken_fast.py": "0ce94c25bc98838620db9f1e09350ff5aa23dc01c1836f8c353282ac388eb61e",
+ "scripts/run_big_trend_fwd.py": "36ad71f7a533fe9fdbf0b54ea575eda3dbe2949b442bc16a3774613f7cb0bfa6"
+}

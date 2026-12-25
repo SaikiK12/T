@@ -344,7 +344,7 @@ not to add process.
    - Refresh and read the newest owner messages ([docs/OWNER_LEDGER.md](docs/OWNER_LEDGER.md), rule 15).
    - **Another agent may be writing here** (owner 2026-12-22: "I have currently kiro ai running too on the T repo so be
      careful"). Fetch first, then list the branches with new commits. Kiro works on `kiro/*`; on 2026-12-22 it had used
-     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599 and F500 up (F300-F301 are taken).
+     R600-R755, R800, M900-M1099, F230-F247, F320 and F340-F347. Mine are R565-R599, then R1400-R1439, and F500 up (F300-F301 are taken).
      Its blocks move, so before taking an id I search for it on every remote branch (`git grep` over
      `refs/remotes/origin`). I never write to its branches, and I merge its work only after reading it.
    - Read the newest ten lessons in [docs/LESSONS.md](docs/LESSONS.md).
@@ -384,7 +384,8 @@ not to add process.
    - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
      the rule to the edge or skip the trial.
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
-     look, change the rule or the horizon. The same holds for any money threshold a read will be compared with: write
+     look, change the rule or the horizon. Several weak books whose weeks are not linked are asked as one
+     sum, at shares fixed before: its error is smaller than any part's (L153). The same holds for any money threshold a read will be compared with: write
      the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
      simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6), and it starts
      where the read starts: the book opened on day 1, with every charge and default the code applies (L125: a promised
@@ -492,6 +493,7 @@ not to add process.
   best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
   per day at the same risk. A t-stat or a verdict word without that line is not an answer.
   The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).
+  Every live card opens with that line; one without it is forgotten when I compare (L154). A rule that trades against a last price is replayed with the choice made one bar earlier, and with the cap on one name a small account needs, before its yield is written.
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
   A rule that chooses between two things is counted against the one its holder would own without it, named in the PREREG

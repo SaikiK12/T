@@ -1,0 +1,10 @@
+{
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "tests/test_run_xyzwinter.py": "00e6318ad725de154fbf158b9385a0d9e7992988292a58340a90e3c76dab99f7",
+ "scripts/xyzwknd_rule.py": "b5e0700e75432eb3b651e6ab22295f2519ad8b16601fa824fa0f03f05ab1539a",
+ "scripts/check_wknd_power.py": "f52fe602de61feadcf9f455e3b0f17cbcc8e5a6304102744c0f7b5f6dc80388e",
+ "lab/sessions.py": "831fe1dfa2c794bc0467137bb10f9395895ecddecfffcbc860b2c6273faae18d",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "experiments/xyzwknd_v1/results/events.csv": "9958fb3aa04ea82a77603994ca63c59dbfee203246cf54c1f361aac370f706c6",
+ "experiments/xyzwinter_v1/results/design.txt": "aaa7b00c93835174c33f40737ec6aa2069c36de6510ddc95f402f50670c9b4b4"
+}

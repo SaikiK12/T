@@ -1,0 +1,63 @@
+days without a value: {'carry': 0, 'trend': 0} | sale weeks 94 from 2024-12-12
+correlation of weeks
+        carry   vol  trend  sale
+carry   1.00 -0.01   0.01 -0.00
+vol    -0.01  1.00   0.11 -0.22
+trend   0.01  0.11   1.00 -0.06
+sale   -0.00 -0.22  -0.06  1.00
+in the ten worst weeks of the carry, the others gave (bp):
+ carry    -94.5
+vol       -9.3
+trend    -43.5
+sale     115.1
+euros on 2,000, shares carry / week-end volatility / trend / sale of options, April 2024 to September 2026
+  100/0/0/0               4.88 bp a day = 0.98 (t 2.4); worst week   -75, month   -59, largest fall  126, months up 90%, best month 42% of the total, skew of weeks +8.9; 2024 0.40, 2025 1.72, 2026 0.55
+  0/100/0/0              13.91 bp a day = 2.78 (t 2.6); worst week  -157, month  -200, largest fall  547, months up 60%, best month 27% of the total, skew of weeks +2.2; 2024 5.14, 2025 2.26, 2026 1.14
+  0/0/100/0               1.37 bp a day = 0.27 (t 0.6); worst week   -92, month   -82, largest fall  215, months up 33%, best month 90% of the total, skew of weeks +3.4; 2024 -0.13, 2025 -0.13, 2026 1.23
+  0/0/0/100               3.57 bp a day = 0.71 (t 2.4); worst week   -94, month   -88, largest fall  109, months up 53%, best month 20% of the total, skew of weeks -0.2; 2024 0.14, 2025 0.94, 2026 0.99
+  50/50/0/0               9.40 bp a day = 1.88 (t 3.4); worst week   -99, month   -85, largest fall  274, months up 70%, best month 20% of the total, skew of weeks +2.0; 2024 2.77, 2025 1.99, 2026 0.84
+  50/0/50/0               3.12 bp a day = 0.62 (t 2.1); worst week   -44, month   -47, largest fall  118, months up 63%, best month 30% of the total, skew of weeks +3.8; 2024 0.13, 2025 0.79, 2026 0.89
+  33/33/33/0              6.72 bp a day = 1.34 (t 3.4); worst week   -65, month   -46, largest fall  182, months up 60%, best month 18% of the total, skew of weeks +2.0; 2024 1.80, 2025 1.28, 2026 0.97
+  25/25/25/25             5.93 bp a day = 1.19 (t 3.9); worst week   -41, month   -38, largest fall   80, months up 70%, best month 16% of the total, skew of weeks +1.9; 2024 1.39, 2025 1.20, 2026 0.97
+  70/30/0/0               7.59 bp a day = 1.52 (t 3.7); worst week   -89, month   -72, largest fall  169, months up 80%, best month 23% of the total, skew of weeks +3.2; 2024 1.82, 2025 1.88, 2026 0.72
+  50/23/52/69             8.62 bp a day = 1.72 (t 4.1); worst week   -89, month   -35, largest fall  120, months up 80%, best month 14% of the total, skew of weeks +1.8; 2024 1.37, 2025 1.92, 2026 1.81
+the same from January 2025 to September 2026, when the four coins' options exist
+  100/0/0/0               6.11 bp a day = 1.22 (t 2.1); worst week   -75, month   -59, largest fall  126, months up 86%, best month 48% of the total, skew of weeks +7.5; 2025 1.72, 2026 0.55
+  0/100/0/0               8.90 bp a day = 1.78 (t 1.5); worst week  -157, month  -200, largest fall  547, months up 52%, best month 47% of the total, skew of weeks +0.6; 2025 2.26, 2026 1.14
+  0/0/100/0               2.22 bp a day = 0.44 (t 0.8); worst week   -92, month   -82, largest fall  200, months up 38%, best month 79% of the total, skew of weeks +3.3; 2025 -0.13, 2026 1.23
+  0/0/0/100               4.80 bp a day = 0.96 (t 2.3); worst week   -94, month   -88, largest fall  109, months up 71%, best month 22% of the total, skew of weeks -0.3; 2025 0.94, 2026 0.99
+  50/50/0/0               7.50 bp a day = 1.50 (t 2.3); worst week   -99, month   -85, largest fall  274, months up 62%, best month 30% of the total, skew of weeks +0.9; 2025 1.99, 2026 0.84
+  50/0/50/0               4.16 bp a day = 0.83 (t 2.1); worst week   -44, month   -47, largest fall  118, months up 67%, best month 32% of the total, skew of weeks +3.6; 2025 0.79, 2026 0.89
+  33/33/33/0              5.74 bp a day = 1.15 (t 2.5); worst week   -65, month   -46, largest fall  182, months up 57%, best month 26% of the total, skew of weeks +1.4; 2025 1.28, 2026 0.97
+  25/25/25/25             5.51 bp a day = 1.10 (t 3.1); worst week   -41, month   -38, largest fall   80, months up 71%, best month 22% of the total, skew of weeks +1.3; 2025 1.20, 2026 0.97
+  70/30/0/0               6.95 bp a day = 1.39 (t 2.7); worst week   -89, month   -72, largest fall  169, months up 71%, best month 36% of the total, skew of weeks +3.3; 2025 1.88, 2026 0.72
+  50/23/52/69             9.37 bp a day = 1.87 (t 3.4); worst week   -89, month   -35, largest fall  120, months up 86%, best month 18% of the total, skew of weeks +1.7; 2025 1.92, 2026 1.81
+from December 2024, R599's shares
+  50/23/52/69             9.06 bp a day = 1.81 (t 3.5); worst week   -89, month   -35, largest fall  120, months up 86%, best month 18% of the total, skew of weeks +1.8; 2024 0.23, 2025 1.92, 2026 1.81
+without the best month of each book
+  100/0/0/0               2.83 bp a day = 0.57 (t 3.7); worst week   -75, month   -59, largest fall  126, months up 87%, best month 16% of the total, skew of weeks -2.6; 2024 0.40, 2025 0.71, 2026 0.55
+  0/100/0/0              10.24 bp a day = 2.05 (t 2.2); worst week  -157, month  -200, largest fall  547, months up 60%, best month 28% of the total, skew of weeks +0.5; 2024 2.68, 2025 2.26, 2026 1.14
+  0/0/100/0               0.14 bp a day = 0.03 (t 0.1); worst week   -92, month   -82, largest fall  215, months up 30%, best month 567% of the total, skew of weeks +2.4; 2024 -0.13, 2025 -0.13, 2026 0.40
+  0/0/0/100               2.84 bp a day = 0.57 (t 2.0); worst week   -94, month   -88, largest fall  109, months up 50%, best month 19% of the total, skew of weeks -0.1; 2024 0.14, 2025 0.58, 2026 0.99
+  50/50/0/0               6.54 bp a day = 1.31 (t 2.9); worst week   -99, month   -85, largest fall  274, months up 70%, best month 25% of the total, skew of weeks +0.4; 2024 1.54, 2025 1.48, 2026 0.84
+  50/0/50/0               1.48 bp a day = 0.30 (t 1.6); worst week   -44, month   -47, largest fall  118, months up 60%, best month 31% of the total, skew of weeks +2.0; 2024 0.13, 2025 0.29, 2026 0.48
+  33/33/33/0              4.40 bp a day = 0.88 (t 2.6); worst week   -65, month   -57, largest fall  219, months up 57%, best month 24% of the total, skew of weeks +1.2; 2024 0.98, 2025 0.94, 2026 0.70
+  25/25/25/25             4.01 bp a day = 0.80 (t 3.1); worst week   -41, month   -64, largest fall  117, months up 67%, best month 22% of the total, skew of weeks +0.9; 2024 0.77, 2025 0.85, 2026 0.77
+  70/30/0/0               5.06 bp a day = 1.01 (t 3.6); worst week   -89, month   -72, largest fall  169, months up 80%, best month 21% of the total, skew of weeks -0.0; 2024 1.08, 2025 1.17, 2026 0.72
+  50/23/52/69             5.61 bp a day = 1.12 (t 3.3); worst week   -89, month   -93, largest fall  122, months up 70%, best month 18% of the total, skew of weeks +0.5; 2024 0.80, 2025 1.16, 2026 1.38
+with the carry open to a French resident, Kraken + Hyperliquid (R508), at twice its written cost, 8 December 2025 to 26 September 2026
+       carry   vol  trend  sale
+carry   1.00  0.25   0.12  0.01
+vol     0.25  1.00   0.27 -0.16
+trend   0.12  0.27   1.00 -0.15
+sale    0.01 -0.16  -0.15  1.00
+  100/0/0/0               6.91 bp a day = 1.38 (t 7.1); worst week    -3, month    18, largest fall   12, months up 100%, best month 22% of the total, skew of weeks +0.9; 2025 1.45, 2026 1.38
+  0/100/0/0               4.90 bp a day = 0.98 (t 0.6); worst week  -157, month  -200, largest fall  547, months up 50%, best month 183% of the total, skew of weeks +0.5; 2025 -0.77, 2026 1.14
+  0/0/100/0               5.54 bp a day = 1.11 (t 1.1); worst week   -56, month   -81, largest fall  143, months up 40%, best month 68% of the total, skew of weeks +3.4; 2025 -0.22, 2026 1.23
+  0/0/0/100               5.34 bp a day = 1.07 (t 1.7); worst week   -51, month   -88, largest fall   97, months up 80%, best month 31% of the total, skew of weeks +0.2; 2025 1.98, 2026 0.99
+  50/50/0/0               5.91 bp a day = 1.18 (t 1.4); worst week   -79, month   -75, largest fall  202, months up 60%, best month 89% of the total, skew of weeks +0.5; 2025 0.34, 2026 1.26
+  50/0/50/0               6.23 bp a day = 1.25 (t 2.3); worst week   -18, month   -29, largest fall   42, months up 90%, best month 37% of the total, skew of weeks +3.4; 2025 0.61, 2026 1.30
+  33/33/33/0              5.78 bp a day = 1.16 (t 1.7); worst week   -51, month   -44, largest fall  117, months up 70%, best month 60% of the total, skew of weeks +1.9; 2025 0.15, 2026 1.25
+  25/25/25/25             5.67 bp a day = 1.13 (t 2.2); worst week   -41, month   -10, largest fall   80, months up 70%, best month 50% of the total, skew of weeks +1.4; 2025 0.61, 2026 1.18
+  70/30/0/0               6.31 bp a day = 1.26 (t 2.3); worst week   -47, month   -25, largest fall   77, months up 70%, best month 59% of the total, skew of weeks +0.5; 2025 0.79, 2026 1.30
+  50/23/52/69            10.95 bp a day = 2.19 (t 2.8); worst week   -54, month     5, largest fall  125, months up 100%, best month 31% of the total, skew of weeks +1.5; 2025 1.76, 2026 2.23

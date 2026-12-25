@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-24 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-25 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -17,6 +17,14 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, le retour du week-end sur les contrats d'actions (R1400, [résultat](../experiments/xyzwinter_v1/FINDINGS.md), [fiche B3](STRATEGY_BOOK.md)) : il existait déjà l'hiver dernier, mais fragile. Pas de mise.**
+  - **Par jour, sur 2 000 € :** 1,87 € de mai à septembre 2026 (les semaines qui ont servi à choisir la règle), 0,82 € l'hiver dernier (seize week-ends lus une fois), pire week-end −39 €. À attendre : environ la moitié du premier chiffre.
+  - **Pourquoi fragile :** l'hiver, le gain disparaît quand le choix est fait quatre heures plus tôt.
+  - **Lecture qui décide :** R530, sur papier depuis le 4 décembre, premiers mots vers fin mars, puis fin avril ou juillet 2027. Prévision écrite : 0,40.
+- **25-12-2026, quatre petits livres tenus ensemble sur le même argent (POOL4, R599, [protocole](../experiments/four_books_v1/PREREG.md), [fiche K](STRATEGY_BOOK.md)) : figé, pas de mise.** Portage, achat de la volatilité le week-end, tendance lente, vente d'assurance : leurs semaines n'ont presque pas de lien.
+  - **Sur des semaines déjà lues, donc trop belles :** 1,59 € par jour pour 2 000 € depuis avril 2024 aux coûts d'aujourd'hui, 0,72 € avec des coûts ordinaires ; cash 0,24 €. Pire mois −60 € et −90 €. La vente d'assurance n'y sert que couverte sur une plateforme sans frais.
+  - **Deux pistes laissées le même soir :** options d'un jour (la formule de durée dit qu'une semaine est presque la meilleure durée) et contrats oui/non de Hyperliquid (carnets trop larges).
+  - **Lectures sur des semaines neuves :** 5 juillet 2027 et 5 avril 2028. À vérifier avant toute mise : la garantie demandée par chaque plateforme.
 - **24-12-2026 (nuit), « il y a pas mieux que 3 € par jour, sans la chance ? » : rien de régulier n'arrive à 3 € sur 2 000 €. Pas de mise.**
   - **Deux contrats sur l'or dans un seul compte (ONEACCT1, R598, [résultat](../experiments/one_account_v1/FINDINGS.md)) : non.** −0,25 € par jour pour 2 000 €, de janvier à septembre 2026. La marge commune a tenu, mais le loyer écrit dans la formule n'est pas le loyer payé. Six actions seront lues à partir du 5 avril 2027, l'or une seconde fois à partir du 20 janvier.
   - **Le portage sur quatre plateformes, au vrai coût d'un petit compte ([dossier, barreau v](methods/carry.md)) :** 0,69 € par jour pour 2 000 € de 2021 à septembre 2026, 0,55 € en 2026, sur des données déjà vues. Trois de ces plateformes refusent les résidents français. Lecture sur des jours neufs (Binance + Gate, R390) : 2 février 2027.

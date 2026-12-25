@@ -249,7 +249,7 @@ def workflow_crons(name, ref=BOTREF):
 
 def workflow_rids(name, ref=BOTREF):
     """Distinct registry ids a workflow file names (for sharing its runner minutes between lanes)."""
-    return set(re.findall(r"\bR\d{3}\b", git("show", f"{ref}:.github/workflows/{name}")))
+    return set(re.findall(r"\bR\d{3,4}\b", git("show", f"{ref}:.github/workflows/{name}")))
 
 
 def gh_json(path):

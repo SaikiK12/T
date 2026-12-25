@@ -134,12 +134,15 @@
 ### B3. trade.xyz, version équilibrée (R530 papier)
 | Champ | Valeur |
 |---|---|
+| **Par jour, sur 2 000 €** (45 week-ends par an, une action au plus 15 % du capital, prix du premier échange après l'heure, coûts de 7,85 pb) | **1,87 €** de mai à septembre 2026, les semaines qui ont servi à choisir la règle ; **0,82 €** l'hiver dernier. À attendre : environ la moitié du premier chiffre. Retirer jusqu'à 0,24 € si l'argent dort sur la plateforme. Pire week-end −39 € |
+| L'hiver dernier ([R1400](../experiments/xyzwinter_v1/FINDINGS.md), lu une fois le 25-12) | **l'effet y est aussi (HOLDS)** : +51,0 pb par week-end après coûts, t 4,5, 15 week-ends sur 16 positifs ; +35,8 au premier échange suivant. **Fragile** : le choix fait quatre heures plus tôt ne laisse plus rien l'hiver (il laisse tout l'été) |
 | Signal | rel W = W − la médiane des W du week-end (au moins 5 marchés) |
 | Entrée | acheter tout marché avec rel W ≤ −50 bp, vendre tout marché avec rel W ≥ +50 bp, montants égaux de chaque côté, dimanche 19:00 → 22:00 |
 | Preuve (en échantillon) | **+52,0 bp par week-end, écart-type 27,7** (A) ; +22,2 bp (B) |
 | Décision | à partir du week-end du 04-12 ; futilité à 15 ; réussite à 20 (fin avril 2027) ou 30 (juillet) |
-| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts |
-| Taille pour toi | marge isolée par position sur xyz : avec 10 000 €, environ 1 000 $ par trade |
+| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 |
+| Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
+| Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |
@@ -288,6 +291,24 @@ Petits gains fréquents, rares grosses pertes : l'inverse de la fiche E.
 | Maillon faible | XRP fait 88 % du gain ; peu d'échanges sur XRP ; garantie à déposer sur deux plateformes, non comptée |
 | Ce qui n'aide pas | ne vendre que lorsque la volatilité semble chère (−28 pb par semaine) ; acheter une protection lointaine (38 à 73 pb par semaine) |
 | État | papier figé le 24-12-2026 (R593) ; aucune mise |
+| Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
+
+## K. Les quatre livres ensemble, sur le même argent (R599, papier)
+Quatre petits gains payés par des gens différents. Leurs semaines n'ont presque pas de lien, donc leurs hasards s'annulent en partie.
+
+| Champ | Valeur |
+|---|---|
+| Ce que l'on tient | le portage Kraken + Hyperliquid (fiche A1), l'achat du contrat de volatilité du samedi au lundi (R597), la tendance lente (fiche E), la vente d'assurance d'une semaine (fiche J) |
+| Parts du capital | 50 % / 23 % / 52 % / 69 %, soit 1,94 fois le capital ; les trois dernières bougent chacune d'environ 1 % du capital par semaine |
+| Après coûts, semaines déjà lues | **10,8 pb par jour, 2,17 € sur 2 000 €** (12/2025 à 09/2026, avec Kraken + Hyperliquid) ; 9,0 pb, 1,80 € (12/2024 à 09/2026, portage de quatre plateformes) ; cash 1,21 pb, 0,24 € |
+| Sans le meilleur mois de chaque livre (04/2024 à 09/2026) | 5,6 pb, 1,12 € ; pire mois −93 € |
+| Forme (12/2024 à 09/2026) | 86 % des mois positifs, pire mois −35 €, meilleur mois 18 % du total, pire semaine −89 €, asymétrie des semaines +1,8 |
+| Relu par un critique, les mêmes parts sur Bitcoin et Ether depuis 2021 ([sortie](../experiments/four_books_v1/results/long_past.txt)) | depuis avril 2024, quand les contrats de volatilité existent : 1,59 € par jour, pire mois −60 €, 77 % des mois positifs ; **avec la couverture de la vente à 5 pb par côté et le portage à coût double : 0,72 €** (t 1,1 au-delà du cash). Depuis avril 2021 avec les mêmes duretés : 0,52 € (t 1,0) |
+| Ce qui fait tenir le total | les trois autres livres. **La vente d'assurance ne vaut sa place que couverte sur une plateforme sans frais** (Lighter). À 5 pb par côté depuis 2021, avec les mêmes duretés : sans elle 0,77 € par jour et un pire mois de −57 € ; avec elle, couverte seulement quand l'écart dépasse 0,10 pièce (choisi après coup), 0,90 € et −131 € ; couverte chaque heure, 0,52 € et −136 € ([sortie](../experiments/four_books_v1/results/slow_hedge.txt), refaite par un critique) |
+| Ce que ce n'est pas | une preuve : chaque livre a été choisi sur une partie de ces semaines. Attendre la moitié ou moins |
+| Argent à déposer | environ 0,99 du capital sur cinq plateformes, en partie supposé ; à lire sur la page de chaque plateforme avant toute mise |
+| Taille minimum | environ 4 000 € pour vendre les options des quatre monnaies ; avec 2 000 €, Bitcoin et Ether seulement (0,01 et 0,1 pièce, soit 491 et 156 $ le 24-12-2026) |
+| État | papier figé le 24-12-2026 ; aucune mise |
 | Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
