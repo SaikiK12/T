@@ -1,0 +1,6 @@
+seen events 131 mean 6.19 deviation 12.3
+all of the seen gain (+6.19% an event): {'PAYS at 20': 48.1, 'PAYS by 45': 92.5, 'FADED': 1.1, 'UNDECIDED': 6.4}
+half (+3.10% an event): {'PAYS at 20': 17.1, 'PAYS by 45': 48.9, 'FADED': 12.5, 'UNDECIDED': 38.7}
+a third (+2.06% an event): {'PAYS at 20': 9.7, 'PAYS by 45': 29.3, 'FADED': 23.6, 'UNDECIDED': 47.1}
+a quarter (+1.55% an event): {'PAYS at 20': 6.8, 'PAYS by 45': 20.9, 'FADED': 31.8, 'UNDECIDED': 47.4}
+nothing (+0.00% an event): {'PAYS at 20': 1.5, 'PAYS by 45': 4.9, 'FADED': 61.8, 'UNDECIDED': 33.3}

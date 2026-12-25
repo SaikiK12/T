@@ -17,10 +17,14 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, vendre une monnaie avant un gros déblocage de jetons (R1412, [page](../experiments/unlock_large_v1/PREREG.md)) : figé, lu au 20e puis au 45e gros cas.** Pas de mise avant.
+  - **Ce que ça vaudrait, sur 2 000 € :** 0,58 € par jour si la moitié du gain déjà vu est vraie (cash 0,24 €). Un cas bouge de 49 € ; le pire des cas vus aurait perdu 147 €.
+  - **Pourquoi la rouvrir :** la vente sur tous les déblocages a échoué sur 57 cas réservés ; celle des gros, comparés au volume, n'avait jamais été jugée seule. Trois gros cas depuis le 3 novembre, environ 25 annoncés pour 2027. Chance écrite : 20 %.
+  - **Un nouveau relevé :** le calendrier des déblocages, une copie par jour, pour ne jamais utiliser une date écrite après coup.
 - **25-12-2026, les trois petits livres du week-end lus ensemble (R1411, [page](../experiments/weekend_pool_v1/PREREG.md)) : figé, à lire le 1er juin et le 31 août 2027.** Pas de mise avant.
   - **La question :** actions contre leur médiane, contrats presque jumeaux et fonds à levier contre leur action, un tiers chacun : la somme paie-t-elle ?
   - **Ce que ça vaudrait, sur 2 000 € :** 0,74 € par jour si la moitié des tailles récentes est vraie (cash 0,24 €). Chance écrite d'une réussite : 27 %.
-  - **Le même jour, laissées par le calcul, sans test :** la vente des monnaies mises sous surveillance par Binance, la règle horaire qui connaît ses frais, deux contrats sur la même action, la tendance lente (mesurée sur une source plus large que la nôtre) . La vente avant un gros déblocage de jetons, elle, est rouverte : [le registre](reviews/open_questions.md).
+  - **Le même jour, laissées par le calcul, sans test :** la vente des monnaies mises sous surveillance par Binance, la règle horaire qui connaît ses frais, deux contrats sur la même action, la tendance lente (mesurée sur une source plus large que la nôtre) . La vente avant un gros déblocage de jetons, elle, est rouverte (R1412, au-dessus).
 - **25-12-2026, la clôture de Séoul poussée par les fonds à levier (R1410, [résultat](../experiments/letf_close_v1/FINDINGS.md)) : disparu.** Pas de mise.
   - **Par jour, sur 2 000 € :** 14,19 € en juin et juillet (déjà vus), **−2,51 €** du 4 août au 9 novembre (jamais regardés pour cette question ; cash 0,24 €).
   - **Ce qu'on sait :** les gérants des fonds ont changé leur règle le 3 août ; la cause n'est pas prouvée (tout a changé en même temps). À guetter : le prochain pays qui ouvre ce genre de fonds (LETFWATCH1).

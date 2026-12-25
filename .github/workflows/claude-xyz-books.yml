@@ -15,6 +15,8 @@ name: xyz book-cost recorder (Claude)
 #   and holidays, xyz and Lighter do not (room 2026-11-25, docs/reviews/room_20261125/synthesis.md).
 # - kraken/: the cost of a $200, $1k and $5k market order on Kraken's share, fund and pre-listed contracts, from
 #   2026-12-25 (scripts/record_kraken_stock_books.py), for the register's KRKWK1.
+# - unlock/: once a day, the coming insider token unlocks as DefiLlama's calendar shows them that day, from 2026-12-25
+#   (scripts/record_unlock_calendar.py), the only list R1412 may use.
 # Neither venue keeps a history of a pool's positions. Public data only: no key, no order. The first run creates
 # the branch. GitHub drops or delays some scheduled runs, so scheduled runs also fire at :27 and :47; a scheduled
 # run records only if the data branch has no recording yet in the current UTC hour (one snapshot an hour, as before).
@@ -78,6 +80,7 @@ jobs:
           python3 scripts/record_lighter_costs.py --out .xyz-data || fail=1
           python3 scripts/record_variational.py --out .xyz-data || fail=1
           python3 scripts/record_kraken_stock_books.py --out .xyz-data || fail=1
+          python3 scripts/record_unlock_calendar.py --out .xyz-data || fail=1
           exit $fail
       - name: Commit recordings
         if: always() && steps.rec.outcome != 'skipped'

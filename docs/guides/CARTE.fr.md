@@ -25,7 +25,7 @@
 | [Portage de financement crypto entre plateformes](#carry) | 116 | 9 | 8 | 21 | 41 | 37 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
 | [Autour de l'heure de paiement du financement](#settle) | 13 | 0 | 3 | 5 | 3 | 2 |
-| [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
+| [Événements et annonces](#events) | 33 | 1 | 3 | 14 | 4 | 11 |
 | [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 22 | 0 | 3 | 8 | 4 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **447** | **16** | **51** | **155** | **86** | **139** |
+| **Total** | **448** | **16** | **51** | **155** | **86** | **140** |
 
 <a id="carry"></a>
 
@@ -250,6 +250,7 @@ Parier sur ce qui suit une annonce : déblocage de jetons, délistage, nouveau c
 | R876 | [`x_winddown_v1`](../../experiments/x_winddown_v1) | Gate-0 (seen data < 2026-10-01) dYdX v4 governance wind-downs: orderbook mid minus oracle into FINAL_SETTLEME… | nul |
 | R921 | [`x_points_v1`](../../experiments/x_points_v1) | Perp-DEX points-season base rate (M1244, seen data < 2026-10-01): point-in-time frame of 24 tokenless Derivat… | nul |
 | R588 | [`token_sales_v1`](../../experiments/token_sales_v1) | Public token sales, October 2024 to September 2026: does the right to be paid back after the opening make a p… | enregistré |
+| R1412 | [`unlock_large_v1`](../../experiments/unlock_large_v1) | Sell a coin at the close of D-7 against bitcoin and buy it back at the close of D when insiders receive more… | enregistré |
 
 <a id="flow"></a>
 

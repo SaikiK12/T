@@ -335,6 +335,16 @@ Quatre petits gains payés par des gens différents. Leurs semaines n'ont presqu
 | État | papier figé le 24-12-2026 ; aucune mise |
 | Prochain test | lectures du 5 juillet 2027 et du 5 avril 2028 |
 
+## L. Vendre une monnaie avant un gros déblocage (R265 historique ; R1412 papier)
+- **Par jour, sur 2 000 € :** 0,58 € si la moitié du gain déjà vu est vraie, 1,15 € s'il est vrai en entier, avec 17 cas par an ouverts depuis la France et 400 € vendus et 400 € achetés à chaque cas ; cash 0,24 €, gagné à côté.
+  Un cas bouge de 49 € en temps normal ; le pire des 131 cas vus aurait perdu 147 €. Gain par grands coups des deux côtés : ce n'est pas un livre régulier.
+- **La règle :** sept jours avant que l'équipe ou les premiers investisseurs reçoivent des jetons valant au moins 0,82 jour du volume du contrat, vendre la monnaie et acheter la même somme de bitcoin ; tout refermer le jour du déblocage.
+- **Preuve, en échantillon :** +6,19 % par cas sur 131 cas (2021 à septembre 2026), coûts comptés. **Contre :** seuil et durée choisis sur ces mêmes années ; la même vente sur tous les déblocages a échoué sur 57 cas réservés (−3,45 %, [R286](../experiments/reserved_batch1/FINDINGS.md)) ;
+  les monnaies ouvertes depuis la France donnaient 5,1 %, et une monnaie qui débloque pour la quatrième fois ou plus 3,3 %.
+- **Coûts :** 0,40 % les deux jambes. Relevés en décembre pour la monnaie seule, aller et retour, 1 000 dollars : 13 à 28 pb sur Hyperliquid, 45 et 70 sur les deux plus minces.
+- **Décision :** au 20e puis au 45e gros cas depuis le 3 novembre 2026 (3 au 23 décembre) : entre le printemps et l'automne 2027, puis entre fin 2027 et fin 2028. Chance écrite de réussite : 8 % puis 20 %. Pas de mise avant.
+- **Commandes :** `python scripts/run_unlock_large.py count` (tailles seulement), puis `look 1`, `look 2`. [Page](../experiments/unlock_large_v1/PREREG.md).
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

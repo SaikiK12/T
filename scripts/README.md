@@ -96,7 +96,7 @@ line is the first line of the script's own docstring.
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
-## Record: point-in-time collectors (cannot be backfilled) (43)
+## Record: point-in-time collectors (cannot be backfilled) (44)
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -134,6 +134,7 @@ line is the first line of the script's own docstring.
 - [`record_raw.py`](record_raw.py): Raw-event recorder (M430-M432 data): every Binance USDT/USDC perp top-of-book update and trade, Binance's RPI depth near the touch, and Bybit's depth-1 stream, one row per message as it reached ...
 - [`record_tape.py`](record_tape.py): Order-flow tape recorder (M264): Binance USD-M, MEXC and Lighter perps' best bid/ask and trades for `COINS`, bucketed to the second by lab/tape.py, into data/tape/. Paper only: it reads public ...
 - [`record_tradfi_calendar.py`](record_tradfi_calendar.py): TradFi event stamper: public schedules and halt feeds that move stock, index and rates perps, each key stamped with the time this recorder first saw it and every later revision.
+- [`record_unlock_calendar.py`](record_unlock_calendar.py): Once a day, the coming insider unlocks as the calendar shows them that day: unlock/<day>.csv on the data branch (R1412 reads it).
 - [`record_unlocks.py`](record_unlocks.py): Daily point-in-time snapshot of the DefiLlama unlock calendar: the emissions index (every token's documented past and upcoming unlock events, circulating and max supply, price, market cap) as ...
 - [`record_variational.py`](record_variational.py): Hourly snapshot of every Variational Omni listing (public read-only API), for the closed-market rule comparison (room 2026-11-25, docs/reviews/room_20261125/synthesis.md).
 - [`record_vol_books.py`](record_vol_books.py): What the books of the perpetuals on 30-day implied volatility cost, once an hour: Hyperliquid's mkts:BVIV, Bitfinex's BVIV and EVIV. Data for the forward pages that follow R595; no rule reads it ...
@@ -188,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (357)
+## Run: one lane's frozen measurement (358)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -465,6 +466,7 @@ line is the first line of the script's own docstring.
 - [`run_twin_weekend.py`](run_twin_weekend.py): R1402 (M630), `experiments/twin_weekend_v1/PREREG.md`: two contracts on near-twin markets (S&P 500 and Nasdaq, the two oils, gold and silver...) that trade while their markets are shut.
 - [`run_two_clocks.py`](run_two_clocks.py): R1405 (M632), `experiments/two_clocks_v1/PREREG.md`: a Korean share and its New York line both trade day and night on trade.xyz, while Seoul sleeps through New York's day.
 - [`run_two_clocks_fwd.py`](run_two_clocks_fwd.py): R1406 (M632), `experiments/two_clocks_fwd/PREREG.md`: R1405's rule on Korea's fund against Samsung and SK hynix, on nights that had no part in its choice.
+- [`run_unlock_large.py`](run_unlock_large.py): R1412 unlock_large_v1: sell a coin at the close of D-7 against bitcoin, buy it back at the close of the day D of a large insider unlock.
 - [`run_unlocks.py`](run_unlocks.py): unlocks_v1 (R265): the old session's unlock short (E01, S1) on 2021-26 Binance perps, as set out in experiments/unlocks_v1/PREREG.md.
 - [`run_usdeflow.py`](run_usdeflow.py): usdeflow_v1 (R488, M535): does the weekly change in USDe circulating supply rank-correlate with the next week's change in Hyperliquid BTC and ETH funding, beyond a circular-shift null? Gate 0 on ...
 - [`run_usdtmint.py`](run_usdtmint.py): R460 usdtmint_v1 runner, frozen in experiments/usdtmint_v1/PREREG.md: does BTC (and, reported, ETH) rise after a Tether USDT mint by more than at random times and by more than a Hyperliquid taker ...
