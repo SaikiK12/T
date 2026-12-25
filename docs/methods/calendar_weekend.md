@@ -23,6 +23,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 - **The hour:** the return happens in the hours when the outside price comes back. The other hours of the week-end give 7 to 19 bp before costs: the ordinary bounce of a thin book.
 - **Taking out the common move** (the median) cuts the noise of a week-end from 50 to 28 bp in R462's first sample and from 106 to 36 in its second (R530's page).
 - **Thin contracts** may have carried last winter; in the summer of 2026 the busy ones paid as much.
+- **What it costs now** (`scripts/measure_weekend_costs.py`, six Sundays from 15 November to 20 December, costs only): 1,000 dollars in and out cost 7.7 bp at the median on trade.xyz, fee included (mean 15.2). On the 49 names that Lighter also quotes, 5.0 there and 5.1 here: Lighter saves 1 to 2 bp on the large names and loses 5 to 60 on the thin ones. Sending each name to its cheaper platform gains half a bp. The cost is no longer the wall, and the platform is not the lever: the push and the share given back are.
 - **When the choice is made four hours before the entry** the summer keeps its gain (+41.7 bp before costs) and the winter loses it (+8.9): a control to run on every new sample.
 - **Size for 2,000 €:** at most 2.6 times the capital in 30 contracts, one at most 0.15 of the capital, at 5 times leverage and not 10 (margin is held apart for each position; worst leg 19% against in four hours).
 

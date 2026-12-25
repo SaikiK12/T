@@ -616,7 +616,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (301)
+## Tools and everything else (302)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -755,6 +755,7 @@ line is the first line of the script's own docstring.
 - [`measure_trend_ticket.py`](measure_trend_ticket.py): PROP4: R573's trend book (Bitcoin and Ether, one to eight weeks) inside a prop firm's rules.
 - [`measure_twin_gap.py`](measure_twin_gap.py): The law of the gap between two shares of one company, on the three markets already read (Brazil 1995-2026, Korea 2020-2026, the owner's pairs 2010-2026).
 - [`measure_variance_ratio.py`](measure_variance_ratio.py): M589: on which horizon can following a move pay? Half of RV x (VR - 1) is what a book earns when it holds the move so far (docs/methods/same_day_trend.md).
+- [`measure_weekend_costs.py`](measure_weekend_costs.py): What the week-end book on American shares costs on trade.xyz and on Lighter: a 1,000-dollar order in at Sunday 18:00 and out at 22:00 New York, from the hourly books of branch claude/xyz-books-data.
 - [`measure_weekly_trend.py`](measure_weekly_trend.py): M590: does following a move of one to several weeks pay on the largest perps, dead coins included, funding and costs counted? Seen data only (Binance, 2020-01 to 2026-09).
 - [`montag_events.py`](montag_events.py): Legs for the Monitoring Tag short (R269) from Binance's news and delisting catalogs (data/recorders/notices/binance_{news,delisting}.csv, scripts/record_notices.py; one tag notice was filed under ...
 - [`offer_monitor.py`](offer_monitor.py): Daily monitor of the locked cash-and-carry offer on Binance COIN-M quarterlies (R335 rule, R536 coins).
