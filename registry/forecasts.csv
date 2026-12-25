@@ -912,3 +912,8 @@ F845,forecast,R1416-STILL,2026-12-25T20:21Z,"R1416's guard says STILL at the dec
 F846,forecast,R1416-SIZE,2026-12-25T20:21Z,R1416's second question says SIZE,0.42,experiments/xyzbal_fwd2/PREREG.md,,R1415's 0.48 less the new market
 F847,forecast,R1417-HOLDS,2026-12-25T20:36Z,R1417 says HOLDS,0.35,experiments/copper_weekend_v1/PREREG.md,,"half of the seen gain 0.7, power 0.58 calm and 0.20 rough"
 F848,forecast,R1417-FADED,2026-12-25T20:36Z,R1417 says FADED,0.20,experiments/copper_weekend_v1/PREREG.md,,
+F849,resolve,R1417-HOLDS,2026-12-25T20:44Z,R1417 says HOLDS,,experiments/copper_weekend_v1/FINDINGS.md,0,read once 2026-12-25: UNDECIDED
+F850,resolve,R1417-FADED,2026-12-25T20:44Z,R1417 says FADED,,experiments/copper_weekend_v1/FINDINGS.md,0,read once 2026-12-25: UNDECIDED
+F851,forecast,R1418-PASS,2026-12-25T20:44Z,R1418 says PASS by its second look (24 trades),0.38,experiments/copper_weekend_fwd/PREREG.md,,
+F852,forecast,R1418-PASS1,2026-12-25T20:44Z,R1418 says PASS at its first look (12 trades),0.22,experiments/copper_weekend_fwd/PREREG.md,,
+F853,forecast,R1418-STOP,2026-12-25T20:44Z,R1418 says STOP at look 1 or 2,0.30,experiments/copper_weekend_fwd/PREREG.md,,

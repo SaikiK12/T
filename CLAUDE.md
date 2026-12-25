@@ -451,6 +451,9 @@ not to add process.
        true 0.14, 0.40 and 0.74 of the time (at n 7 nothing was established; L056, L057).
    - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
      Four of my five FAILs in R507-R525 were foreseeable this way.
+   - A page that leans on another lane, or on a venue's hours, first reads that lane's stop clauses against the venue's list of changes since it began (L165: R1415 was frozen two weeks after
+     its parent's clause had been set off); every live lane is checked this way once a month. A round's "nothing" is written with its table by unit (coin, contract, pair), each unit's t against
+     the number of units: R464's sum hid copper, 16 week-ends of 16, for six weeks (L165).
    - Then freeze with `scripts/freeze_lane.py`, which stops on a failing test (L156: R1403 was frozen on one), run once, and read the by-year table before the headline, with the best year's share of the total:
      a count of years ahead cannot see one year carrying the result (L077). The same holds for any unit: every share or
      total gives its largest unit's share (account, coin, day) and the result without it (L119: two accounts made 29%

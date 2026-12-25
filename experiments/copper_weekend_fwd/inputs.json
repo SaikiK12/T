@@ -1,0 +1,7 @@
+{
+ "scripts/run_copper_fwd.py": "f5b432d8c4b014f86cf2646a64c050635d1bbfb89d8d92104fee7593adf62a32",
+ "scripts/run_copper_weekend.py": "e966e656adaa9ab0cab4f43a81d01a65af1ca55b4e9bc326c43e856c2091f6ca",
+ "scripts/run_xyzwknd_fwd.py": "d0caa3e1a6220301f7cd663157f105ee8bba816be61e30169c0262fd4c8b7d8e",
+ "tests/test_run_copper_fwd.py": "a910194491d1efda3bcb342b2585cbff679f56a14fe0f8ccd626aadc74f2deb4",
+ "experiments/copper_weekend_fwd/results/design.txt": "cc981cca29491b6a77eb2d4dbe9e7adcf5d489ae7129655e186cefd0c3c6163a"
+}

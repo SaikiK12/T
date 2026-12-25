@@ -17,6 +17,11 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, le cuivre seul, le week-end (R1417 lu, [résultat](../experiments/copper_weekend_v1/FINDINGS.md) ; R1418 figé, [page](../experiments/copper_weekend_fwd/PREREG.md)) : indécis, test sur les vrais carnets en cours.** Pas de mise avant.
+  - **La règle :** le dimanche à 16:00 (New York), vendre le contrat s'il a monté de 0,2 % ou plus depuis vendredi, l'acheter s'il a baissé ; sortir à 20:00.
+  - **Semaines déjà vues :** 21 paris gagnés sur 23, 1,27 par jour sur 2 000 dollars (cash 0,24). C'était le meilleur de 14 contrats, donc un chiffre flatteur.
+  - **Semaines jamais lues :** 7 sur 11, 1,04 par jour avec une erreur aussi grande. Deux paris font tout le gain.
+  - **Réponse :** vers mars 2027 (12 paris, déjà 5 enregistrés), sinon fin juin. Chance écrite : 38 %.
 - **25-12-2026, le test principal du week-end repart du 11 décembre (R1416, [page](../experiments/xyzbal_fwd2/PREREG.md)) :** la plateforme a changé ce jour-là les heures de 7 des 76 contrats, et la règle écrite de R530 demandait dans ce cas de recommencer. Un seul week-end perdu, aucun résultat ouvert.
   - **Réponses possibles :** 23 avril (arrêt), 4 juin, 27 août 2027. Chance écrite de réussite : 33 %.
   - **Le danger nouveau :** depuis le 11 décembre une bourse privée (Bruce ATS) cote les actions américaines tout le week-end ; Robinhood veut l'ouvrir à ses clients en janvier. Une garde lit à part les week-ends d'après cette ouverture : sans gain sur ceux-là, pas de mise.

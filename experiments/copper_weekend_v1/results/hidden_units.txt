@@ -1,0 +1,17 @@
+p 1.7e-43 R880 NULL hedge_fills.csv:bn_ret PF_NEIROUSD n 24 mean +0.0846 t +367.3 of 22 units, all together t -1.9  experiments/x_deepbid_v1
+p 1.8e-10 R187 NULL A_selections.csv:bp_asia atrp[14]@24h/xs8 n 28 mean -64.8 t -12.6 of 206 units, all together t -1.1  experiments/merge_v2
+p 6.3e-09 R187 NULL D_selections.csv:pooled_bp atrp[14]@24h/xs8 n 24 mean -65.2 t -11.8 of 201 units, all together t -0.9  experiments/merge_v2
+p 9.8e-09 R204 NULL cells.csv:cond_bp 3 n 15 mean -45.7 t -14.0 of 8 units, all together t -2.1  experiments/ctxslice_v2
+p 2.3e-08 R187 NULL A_selections.csv:bp_us_afternoon atrp[14]@24h/xs8 n 28 mean -86.6 t -10.1 of 206 units, all together t -0.6  experiments/merge_v2
+p 3.0e-06 R187 NULL D_selections.csv:bp_us_evening fvg[0.5,bear,age]@24h/fix n 19 mean -123 t -9.7 of 201 units, all together t -1.1  experiments/merge_v2
+p 3.2e-06 R187 NULL D_selections.csv:bp_us_open fvg[0.5,bear,age]@24h/fix n 19 mean -119 t -9.6 of 201 units, all together t -2.4  experiments/merge_v2
+p 7.7e-06 R187 NULL A_selections.csv:pooled_bp volz[6]@4h/xs8 n 10 mean +14.1 t +17.0 of 206 units, all together t -2.5  experiments/merge_v2
+p 1.2e-05 R187 NULL D_selections.csv:bp_europe fvg[0.5,bear,age]@24h/fix n 19 mean -121 t -8.8 of 201 units, all together t -1.0  experiments/merge_v2
+p 1.3e-05 R464 NULL events.csv:g_x1 COPPER n 24 mean +50.1 t +6.6 of 13 units, all together t +2.4  experiments/xyzns_wknd_v1
+p 1.3e-03 R868 NULL t2_trades.csv.gz:price_pnl POLUSDT n 75 mean +0.000587 t +4.3 of 21 units, all together t -0.3  experiments/x_hedgemap_v1
+p 4.8e-03 R868 NULL t2_trades.csv.gz:funding_pnl DYMUSDT n 55 mean +0.00562 t +3.9 of 21 units, all together t -0.2  experiments/x_hedgemap_v1
+p 8.7e-03 R351 NULL coins.csv:long_net1_bp LTCUSDT n 10 mean -6.2 t -4.7 of 8 units, all together t -1.9  experiments/minflow_alts_v1
+p 1.3e-02 R484 NULL events.csv:llp_ret LIT n 80 mean +0.000478 t +2.9 of 3 units, all together t +0.9  experiments/llphouse_v1
+p 1.8e-02 R872 PARTIAL coin_month.csv:net SEIUSDT n 12 mean -1.58 t -4.3 of 13 units, all together t -2.5  experiments/x_stakealts_v1
+p 1.9e-02 R288 CONFIRMED trades.csv:price_pnl ETHUSDT n 33 mean +0.000496 t +4.1 of 80 units, all together t +0.1  experiments/xfund_lt_v1
+240 closed rounds

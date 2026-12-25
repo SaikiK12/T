@@ -171,6 +171,17 @@
 - **Maillon faible :** les prix de MEXC étaient souvent de tout petits échanges, et MEXC refuse les résidents français.
 - **Lectures à venir :** 9 février, 11 mai et 10 août 2027 ([protocole](../experiments/fund_weekend_fwd/PREREG.md)). Chance écrite : 0,25.
 
+### B7. trade.xyz, le cuivre seul (R1417 lu, R1418 papier)
+| Champ | Valeur |
+|---|---|
+| **Par jour, sur 2 000 dollars, une fois le capital** (cash 0,24) | 1,27 sur les 30 week-ends déjà vus, d'avril à novembre 2026 ; 1,04 (erreur 1,1) sur les 13 jamais lus, de janvier à avril ; moitié si la moitié du gain est vraie |
+| Signal | mouvement du contrat du vendredi 16:00 au dimanche 16:00 (New York), 20 pb ou plus |
+| Entrée, sortie | vendre après une hausse, acheter après une baisse, dimanche 16:00 → 20:00 |
+| Preuve | +58 pb par pari après coûts, 21 gagnés sur 23 (les semaines qui l'ont fait choisir parmi 14 contrats) ; +43 (erreur 47), 7 sur 11, sur les semaines jamais lues : **indécis**, deux paris font tout le gain |
+| Forme du gain | pire pari −1,4 % de la mise, meilleur +3,4 % ; environ trois week-ends sur quatre ont un pari |
+| Décision | [R1418](../experiments/copper_weekend_fwd/PREREG.md), sur les vrais carnets depuis le 13-11 : au 12e pari (vers mars 2027), puis au 24e (vers fin juin). Chance écrite 0,38. Pas de mise avant |
+| Ce qui peut le tuer | l'ouverture du cuivre le week-end à la bourse de Chicago (faite pour l'or et l'argent cet été) |
+
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |
 |---|---|

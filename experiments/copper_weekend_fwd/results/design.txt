@@ -1,0 +1,15 @@
+April to November (calm): 23 trades on 30 week-ends, net +58.2 bp, deviation 51
+  100% of the gain: PASS at 12 99%, PASS at 24 1%, STOP 0%, UNDECIDED 0%
+  50% of the gain: PASS at 12 49%, PASS at 24 41%, STOP 1%, UNDECIDED 9%
+  25% of the gain: PASS at 12 12%, PASS at 24 27%, STOP 18%, UNDECIDED 44%
+  0% of the gain: PASS at 12 1%, PASS at 24 2%, STOP 63%, UNDECIDED 34%
+all 43 week-ends: 34 trades on 43 week-ends, net +53.3 bp, deviation 95
+  100% of the gain: PASS at 12 43%, PASS at 24 42%, STOP 1%, UNDECIDED 13%
+  50% of the gain: PASS at 12 16%, PASS at 24 21%, STOP 18%, UNDECIDED 45%
+  25% of the gain: PASS at 12 4%, PASS at 24 8%, STOP 43%, UNDECIDED 45%
+  0% of the gain: PASS at 12 1%, PASS at 24 1%, STOP 61%, UNDECIDED 37%
+January to April (rough): 11 trades on 13 week-ends, net +43.0 bp, deviation 155
+  100% of the gain: PASS at 12 7%, PASS at 24 26%, STOP 19%, UNDECIDED 48%
+  50% of the gain: PASS at 12 2%, PASS at 24 9%, STOP 41%, UNDECIDED 49%
+  25% of the gain: PASS at 12 2%, PASS at 24 6%, STOP 48%, UNDECIDED 44%
+  0% of the gain: PASS at 12 0%, PASS at 24 2%, STOP 65%, UNDECIDED 33%

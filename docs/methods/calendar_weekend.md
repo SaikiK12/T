@@ -12,7 +12,9 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | Round | What | Answer |
 |---|---|---|
 | R462 | 76 American shares on trade.xyz, May to November 2026, plain fade, exit Sunday 22:00 | +42.4 bp a trade before costs (t about 4); held to Monday 10:00, same mean and three times the noise |
-| R464, R432 | the same on indices, metals, energy, currencies | nothing: others can hedge them |
+| R464, R432 | the same on indices, metals, energy, currencies | nothing for the sum of fourteen contracts; **copper alone gave it back 16 times of 16** (seen on 25 December in R464's own file) |
+| **R1417** | copper alone, 13 week-ends never read, January to April 2026 | **UNDECIDED:** +43 bp net a trade, error 47, 11 trades ([findings](../../experiments/copper_weekend_v1/FINDINGS.md)) |
+| **R1418** | copper alone on the recorded books, from 13 November 2026 | frozen; looks at 12 and 24 trades ([page](../../experiments/copper_weekend_fwd/PREREG.md)) |
 | R465 | Lighter's contracts | +45.3 and +35.6 bp; February to April −1.3 at that hour, +47.7 against the median |
 | R466 | gap between the two venues on Sunday | 7.6 bp: too small |
 | R468 | Asian shares, night closures | +87.8 bp, then +9.5: not kept |

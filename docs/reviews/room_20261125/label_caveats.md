@@ -232,3 +232,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R530 xyzbal_fwd** (2026-12-25): stopped after the week-end of 4 December by its own clause (trade.xyz changed the hours of seven contracts on 11 December); no word; goes on as R1416 (`experiments/xyzbal_fwd2/PREREG.md`). Its `status.json` is void and not opened.
 - **R1415 weekend_size_fwd** (2026-12-25): no word, nothing read; its question is in R1416 (`experiments/weekend_size_fwd/results/read.txt`).
 - **R463 xyzwknd_fwd** (2026-12-25): stopped by the same clause, no word, not registered again.
+- **R1417 copper_weekend_v1** (2026-12-25): UNDECIDED (`experiments/copper_weekend_v1/FINDINGS.md:1`); goes on as R1418 on the recorded books.
