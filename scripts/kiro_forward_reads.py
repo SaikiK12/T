@@ -149,10 +149,12 @@ LANES = {
         sources={"data/redeem_fwd_20270630": "Ethereum archive eth_call (cloudflare-eth.com, eth.drpc.org), "
                                              "validatorqueue history, growthepie txcosts (public)"},
         needs=("data/redeem_20261224", "data/redeem_ext_20261225")),
-    # R943 (CARRYLIFE): R275's book on R509's root spliced to seen rows from 2026-08-15, as R877 and R923 read it
+    # R943 (CARRYLIFE): R275's book on R509's root spliced to seen rows from 2026-08-15, as R877 and R923 read it;
+    # the frozen read also reads the seen funding panel and universe.csv (listing dates), so it runs on the lab host
     "R943": Lane("R943", "x_carrylife_v1", READ_0630, [
         Step("T-FWD read", ["scripts/run_x_carrylife.py", "forward", *ROOT_ARGS, "--layout", "carrylane"], "read",
-             "results/.forward_read_started", "results/forward.json")], root=True, warm=True),
+             "results/.forward_read_started", "results/forward.json")], root=True, warm=True,
+        needs=("data/kraken_analytics_20261222",)),
 }
 
 
