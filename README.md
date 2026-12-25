@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                885  reading guides, rules, method dossiers, reviews and provenance
+docs/                                887  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            15  one dossier per method: definition, variants, lab tests, rungs not climbed
-  provenance/                        152  one provenance record per data folder
-  reviews/                           557  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  provenance/                        153  one provenance record per data folder
+  reviews/                           558  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
 experiments/                        5195  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 179  the Python library (`python -m lab`): engines, gates, registry, statistics
+lab/                                 180  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             883  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             884  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               660  unittest suite, one module per script or lab module
+tests/                               661  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -517,6 +517,7 @@ Read by task, not the whole list.
   - [Back to basics, 2026-12-24: the five durable sources of a return, the small patient investor's advantage (capacity, patience, EU access), how long an edge lives (cause, decay base rate, live alarm), six assumptions questioned, and the card every new idea fills before a test](docs/reviews/back_to_basics_20261224.md)
   - [DYN2, a dynamic strategy against a well-executed fixed trend, and the climber detector out of time (R941; T1-T3 NULL, forward read on or after 2027-06-30T01:00Z): on unused 2021-2023 data TID13 fed by GMX v1 traders loses (-50.9%/yr at 2x in R933's accounting, -16.6%/yr executed) and trails strategy momentum (-34.5%/yr, t -0.95); netting, a 20% volatility target and a no-trade band raise the Sharpe by 0.1-0.2 (not significant) and cut drawdowns about 3x; DMA and TID13 trail the fixed trend ensemble; the frozen forward pick is the plain 30-day trend (+12.5%/yr at 2x, t 0.69 against cash) (2026-12-24, French summary)](docs/reviews/dyn2_20261224.md)
   - [Redeemable tokens data, 2026-12-24: daily executable quotes (1/10/100 ETH buy, 10 ETH sell) and protocol redemption values for 12 LSTs/LRTs on Ethereum L1, 2022-05-01..2026-09-30, second RPC 0 mismatches; no discount statistic](docs/reviews/redeem_data_20261224.md)
+  - [Redeemable tokens, extension venues, 2026-12-25: Fluid DEX and Uniswap v4 quotes on REDEEMDATA's daily blocks (3,598 token-days, 14,717 ok quotes, second RPC 0 mismatches), Balancer V3 has no quotable WETH pool, the Fluid rsETH pool reverted on 37 of 38 days of the 2026-04-19..05-25 exploit window, weETH out-of-gas days retried; redemption paths verified on the contracts' daily state (65 rows, 49 on-chain, 11 unverified; rsETH withdrawals shut 2026-04-18T18:21Z..05-14T17:18Z, EigenLayer escrow 7 to 14 days on 2025-04-17); no discount statistic (French summary)](docs/reviews/redeem_ext_20261225.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of
