@@ -710,3 +710,8 @@ M1351,financing,cex_perp,,keyword:funding,keyword:Perp,,REGISTERED,,R942
 M1352,forced,cex_perp,,keyword:redemption,keyword:funding,,REGISTERED,,R942
 M1353,forced,dated,cex_perp,keyword:redemption,keyword:quarterl,,REGISTERED,,R942
 M1354,forced,cex_perp,,keyword:redemption,keyword:funding,,REGISTERED,,R942
+M1360,forced,cex_perp,,keyword:listing,keyword:funding,,TESTED,,R943
+M1361,segment,dex_perp,cex_perp,keyword:Kraken open interest and,keyword:HL,,TESTED,,R943
+M1362,forced,cex_perp,,keyword:listing,keyword:funding,,TESTED,,R943
+M1363,forced,cex_perp,,keyword:listing,keyword:funding,,REGISTERED,,R943
+M1364,segment,dex_perp,cex_perp,keyword:Kraken's 2024-2025 rebui,keyword:HL,,TESTED,,R943
