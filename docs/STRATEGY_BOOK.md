@@ -144,6 +144,13 @@
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 
+### B4. trade.xyz, deux marchés presque jumeaux (R1402 historique ; R1404 papier)
+- **Par jour, sur 2 000 € :** 0,54 € (erreur 0,80) avec des paires pour 5 fois la somme, sur 26 week-ends jamais lus ; cash 0,24 €. Pire week-end −95 €, avril 2026 fait 62 % du total, asymétrie −1,7. **Indécis, pas de mise.** La fiche ne garde que les quatre paires dont les marchés ferment encore, un choix fait après la lecture.
+- **Règle :** S&P 500 contre Nasdaq, pétrole américain contre Brent, platine contre palladium, euro contre yen. Le dimanche à 16 h de New York, si l'écart depuis vendredi vaut deux fois les frais : acheter celui qui a pris du retard, vendre celui qui a pris de l'avance ; tout fermer à 20 h. La réouverture est à 18 h (17 h pour les monnaies).
+- **Pourquoi cela paierait :** une nouvelle bouge les deux ; un ordre pressé n'en bouge qu'un, et personne ne peut le couvrir avant dimanche soir.
+- **Coût aller et retour vu en novembre et décembre 2026, pour 5 000 dollars par jambe :** 2,1 à 3,0 pb pour les indices et le pétrole, 4,3 à 8,1 pour les monnaies, 7 à 12 pour le platine.
+- **Lectures sur des semaines neuves, aux vrais prix des carnets :** 9 février, 11 mai et 10 août 2027 ([protocole](../experiments/twin_weekend_fwd2/PREREG.md)). Chance écrite : 0,34. À vérifier avant toute mise : la garantie demandée et l'accès depuis la France.
+
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |
 |---|---|

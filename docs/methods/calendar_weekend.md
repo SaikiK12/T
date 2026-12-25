@@ -19,7 +19,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | **R1400** | the balanced form on last winter's week-ends | **HOLDS**: +51.0 bp after costs, t 4.5; +35.8 at the next trade; doubtful in size ([page](../../experiments/xyzwinter_v1/FINDINGS.md)) |
 | R1401 | the euro's and the yen's contracts one by one, 24 unread week-ends | undecided: +1.1 bp after costs (error 5.6), under cash ([page](../../experiments/fx_weekend_v1/FINDINGS.md)) |
 | **R1402** | five near-twin pairs, the leader sold and the laggard bought two hours before the reopening | undecided: +3.8 (error 5.6) on 26 unread week-ends; gold and silver −7.0, the oils +23.1 ([page](../../experiments/twin_weekend_v1/FINDINGS.md)) |
-| R1403 | the four pairs whose markets still shut, at recorded quotes | sealed; looks on 9 February, 11 May and 10 August 2027 |
+| R1404 | the four pairs whose markets still shut, at recorded quotes | sealed; looks on 9 February, 11 May and 10 August 2027 |
 | R463, R467, R469, R530, R459 | paper, on new week-ends | sealed; R530 first answers about March (futility), April or July 2027 |
 
 ## 3. What is known about its shape
@@ -31,7 +31,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 - **Size for 2,000 €:** at most 2.6 times the capital in 30 contracts, one at most 0.15 of the capital, at 5 times leverage and not 10 (margin is held apart for each position; worst leg 19% against in four hours).
 
 - **The common move is news, the relative one is mostly noise.** Shares against their median (R465, R1400), the euro against the yen (R1401), the two oils, the indices (R1402): the relative part came back by 0.4 to 0.8 and the common one not visibly. Exception: gold against silver on last winter's week-ends (0.09, error 0.31).
-- **The minute of the clock:** on trade.xyz's hourly candles of 17 summer week-ends, four near-twin pairs give nothing until 18:00 New York and all of it by 19:00 to 20:00 ([output](../../experiments/twin_weekend_fwd/results/hours.txt)). A rule must follow New York's clock, not UTC's.
+- **The minute of the clock:** on trade.xyz's hourly candles of 17 summer week-ends, four near-twin pairs give nothing until 18:00 New York and all of it by 19:00 to 20:00 ([output](../../experiments/twin_weekend_fwd2/results/hours.txt)). A rule must follow New York's clock, not UTC's.
 - **A market that opens at the week-end ends it:** the CME did so for gold (24 July 2026) and silver (11 September), and gave it up for oil in October.
 
 ## 4. Rungs

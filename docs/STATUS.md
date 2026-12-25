@@ -17,6 +17,10 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026 (nuit), deux marchés presque jumeaux le week-end (R1402, [résultat](../experiments/twin_weekend_v1/FINDINGS.md), [fiche B4](STRATEGY_BOOK.md)) : indécis. Pas de mise.** Acheter celui qui a pris du retard, vendre celui qui a pris de l'avance, le dimanche soir, avant la réouverture.
+  - **Par jour, sur 2 000 € :** 0,54 € (erreur 0,80) sur 26 week-ends jamais lus, avec des positions de 10 000 € ; cash 0,24 €. Pire week-end −95 €. Or contre argent a perdu, le pétrole a gagné, le reste est trop court.
+  - **La suite :** quatre paires, aux vrais prix enregistrés chaque heure (R1404) : lectures le 9 février, le 11 mai et le 10 août 2027.
+  - **Le même soir :** euro et yen un par un (R1401, [résultat](../experiments/fx_weekend_v1/FINDINGS.md)) : 0,10 € par jour, sous le cash. Tickets d'une entreprise de défis sur Hyperliquid (Propr) : laissés, ils ne valent leur prix que si tout le gain passé se répète ([fiche](archive/PROP_FIRMS.md)).
 - **25-12-2026, le retour du week-end sur les contrats d'actions (R1400, [résultat](../experiments/xyzwinter_v1/FINDINGS.md), [fiche B3](STRATEGY_BOOK.md)) : il existait déjà l'hiver dernier, mais fragile. Pas de mise.**
   - **Par jour, sur 2 000 € :** 1,87 € de mai à septembre 2026 (les semaines qui ont servi à choisir la règle), 0,82 € l'hiver dernier (seize week-ends lus une fois), pire week-end −39 €. À attendre : environ la moitié du premier chiffre.
   - **Pourquoi fragile :** l'hiver, le gain disparaît quand le choix est fait quatre heures plus tôt.

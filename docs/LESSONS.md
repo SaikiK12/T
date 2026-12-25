@@ -11,6 +11,13 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L156 · 2026-12-25 · The unread sample asked another question than the one I had learned
+- **What happened.** Five near-twin pairs gave back their week-end gap all summer (+7.1 bp after costs, t 3.9). On 26 unread week-ends the word was UNDECIDED (+3.8, error 5.6, [R1402](../experiments/twin_weekend_v1/FINDINGS.md)): 14 of them held one pair only, gold against silver, and that pair lost. The power table said 88% if the whole return was real, because it drew every pair from the same summer.
+- **What surprised me.** (1) The pair that decided was one of five in the learning weeks and most of the unread ones. (2) R1401 had asked the wrong form the same night: each contract alone, where the lab knew since R465 that the common move is news and the relative one is noise. (3) Hour by hour, the four other pairs give nothing until 18:00 New York and all of it within two hours.
+- **My own fault.** I froze R1403 on a failing test: the commands were chained whatever their result, and the line "the unmutated copy passes" was missing from the mutation output without my seeing it. The two readers had found three real faults in it minutes before. It was withdrawn unread and frozen again as R1404.
+- **What I will do differently.** (1) The page gives each unit's share of the unread periods, and what the word would be if the largest one behaved unlike the others. (2) A fade is asked first in its relative form, against a twin or the median. (3) A page is frozen only by `scripts/freeze_lane.py`, which runs the tests and stops on a failure.
+- **Line changed:** CLAUDE.md, step 4 (freeze).
+
 ## L155 · 2026-12-25 · An older history nobody had read decided in a day what a forward read would decide in six months
 - **What happened.** R933's weekly switch to the style of GMX's climbing accounts (TID13) made Sharpe 1.0 at 2x on
   seen weeks, and its decisive read was set for 2027-06-30. A probe of mine found the same kind of position events on

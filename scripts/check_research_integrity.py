@@ -53,7 +53,7 @@ _META_ID = re.compile(
 # Frozen PREREGs from 2026-12-15..17 put a typed Family field on the id line ("R563. **Family:** charts (...)").
 # Their text stays frozen, so the reader accepts the field, but only when it names no other round.
 _ANY_ID = re.compile(r"(?<![A-Za-z0-9])R[0-9]+(?![0-9])")
-_PARENTS = re.compile(r"\(parents [^()\r\n]*\)")   # "(parents M563; rounds R462, R465)": rounds named as parents are not another id
+_PARENTS = re.compile(r"\(parents? [^()\r\n]*\)")  # "(parents M563; rounds R462, R465)": rounds named as parents are not another id
 # A frozen PREREG's id can collide with a round claimed elsewhere first. Its text stays frozen; this file beside it
 # records the move as {"declared": "R253", "registered": "R255", "reason": "..."}.
 REASSIGNMENT = "REGISTRY_REASSIGNMENT.json"

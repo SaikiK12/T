@@ -856,3 +856,5 @@ F800,forecast,R1402-RETURNS,2026-12-25T03:45Z,R1402 says PAYS or RETURNS: the ga
 F801,resolve,R1402-PAYS,2026-12-25,R1402 read,,experiments/twin_weekend_v1/FINDINGS.md:1,0,"Resolve of F799; +3.8 bp a week-end after costs, t 0.67: UNDECIDED"
 F802,resolve,R1402-RETURNS,2026-12-25,R1402 read,,experiments/twin_weekend_v1/FINDINGS.md:1,0,"Resolve of F800; +6.0 bp before costs, t 1.06"
 F803,forecast,R1403-PAYS,2026-12-25T03:55Z,"R1403 says PAYS at one of its three looks (2027-02-09, 05-11, 08-10)",0.34,experiments/twin_weekend_fwd/PREREG.md,,"family calendar 14%; lifted by the return sitting in the hour of the reopening on pairs read separately; against: fades, a cut after a read"
+F804,void,R1403-PAYS,2026-12-25,,,experiments/twin_weekend_fwd/NOTES.md,,R1403 withdrawn before any read; the same forecast stands for R1404 as F805
+F805,forecast,R1404-PAYS,2026-12-25T04:05Z,"R1404 says PAYS at one of its three looks (2027-02-09, 05-11, 08-10)",0.34,experiments/twin_weekend_fwd2/PREREG.md,,as F803

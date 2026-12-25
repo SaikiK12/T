@@ -453,7 +453,7 @@ line is the first line of the script's own docstring.
 - [`run_tsbattery.py`](run_tsbattery.py): tsbattery_v1 (R242): week-open bias, pre-FOMC drift, ETH/BTC regime and vol-managed trend on the top-50 perps, as set out in experiments/tsbattery_v1/PREREG.md.
 - [`run_tsmom.py`](run_tsmom.py): tsmom_v1 (R237): cross-asset time-series momentum on equity ETFs, FX, metals and bond futures, as set out in experiments/tsmom_v1/PREREG.md.
 - [`run_twin_brazil.py`](run_twin_brazil.py): R582 `twin_brazil_v1` (TWIN2, M610): the rare share of a company bought in place of the ordinary one, only when it is far under its habit, at the exchange's own bid and ask.
-- [`run_twin_fwd.py`](run_twin_fwd.py): R1403 (M631), `experiments/twin_weekend_fwd/PREREG.md`: the week-end gap between near-twin contracts, at the prices one could really take.
+- [`run_twin_fwd.py`](run_twin_fwd.py): R1404 (M631), `experiments/twin_weekend_fwd2/PREREG.md`: the week-end gap between near-twin contracts, at the prices one could really take.
 - [`run_twin_korea.py`](run_twin_korea.py): R585 `twin_korea_v1` (TWIN5, M613): R582's rule in Korea, a preference share against the ordinary share of the same company.
 - [`run_twin_memory.py`](run_twin_memory.py): R583 `twin_memory_v1` (TWIN3, M611): the rule of R582 with a habit that never forgets, read on years nobody here had opened, 2020 to September 2026.
 - [`run_twin_shares.py`](run_twin_shares.py): R581 `twin_shares_v1` (TWIN1, M609): two share classes of one company, one of them cheap against its usual gap.
@@ -620,7 +620,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (302)
+## Tools and everything else (303)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -699,6 +699,7 @@ line is the first line of the script's own docstring.
 - [`eventlag_rule.py`](eventlag_rule.py): R369 eventlag_fwd rule, frozen in experiments/eventlag_fwd/PREREG.md: when a scheduled EIA release moves a lead venue by a lot, does a lagging venue still show the old price for long enough that a ...
 - [`feestake_fetch.py`](feestake_fetch.py): FEESTAKE (R867) data fetch -> data/fee_stake_20261223.
 - [`five_family_extension_lab.py`](five_family_extension_lab.py): Five-Family Quantitative Research Extension Lab & Unified Multi-Sleeve Allocator.
+- [`freeze_lane.py`](freeze_lane.py): Freeze a lane's page: run its tests, check its page's registry line, then write inputs.json and PREREG.sha256.
 - [`frontier_fetch_binance_airdrops.py`](frontier_fetch_binance_airdrops.py): Fetch Binance HODLer Airdrops / Launchpool / Megadrop announcements and listing prices (FRONTIER probe, wave 2).
 - [`frontier_fetch_stable_klines.py`](frontier_fetch_stable_klines.py): Fetch Binance spot daily klines of USD stablecoins against USDT, months before 2025-07-01 only (FRONTIER probe).
 - [`frontier_probe_prediction_sums.py`](frontier_probe_prediction_sums.py): Snapshot multi-outcome sums on Kalshi and Polymarket (FRONTIER probe, wave 2; descriptive, no trade).

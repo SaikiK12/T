@@ -120,6 +120,9 @@ class Words(unittest.TestCase):
     def test_a_look_needs_its_weeks_and_the_look_before(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(R, "LANE", Path(d)), mock.patch.object(R, "frozen", lambda: None):
             (Path(d) / "results").mkdir()
+            with mock.patch.object(R, "day", lambda _, d: None if d > "2027-02-07" else pd.DataFrame()), self.assertRaises(SystemExit) as e:
+                R.look(1, today="2028-01-01")                                 # Sunday is recorded, Monday is not
+            self.assertIn("fetch", str(e.exception))
             with mock.patch.object(R, "day", lambda *_: None):
                 for n, said, answer in ((1, None, "fetch"), (2, None, "did not say"), (2, "look 1, 13 week-ends to 2027-02-05: PAYS\nCONTINUE", "did not say"), (2, "look 1, 13 week-ends to 2027-02-05: CONTINUE", "fetch")):
                     if said:
@@ -127,9 +130,6 @@ class Words(unittest.TestCase):
                     with self.assertRaises(SystemExit) as e:
                         R.look(n, today="2028-01-01")
                     self.assertIn(answer, str(e.exception))
-            with mock.patch.object(R, "day", lambda _, d: None if d > "2027-02-07" else pd.DataFrame()), self.assertRaises(SystemExit) as e:
-                R.look(1, today="2028-01-01")                                 # Sunday is recorded, Monday is not
-            self.assertIn("fetch", str(e.exception))
             with venue({"CL": {A: 10_000.}, "BRENTOIL": {A: 10_000.}}), self.assertRaises(SystemExit) as e:
                 R.look(1, today="2028-01-01")
             self.assertIn("already read", str(e.exception))

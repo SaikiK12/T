@@ -1,4 +1,4 @@
-"""R1403 (M631), `experiments/twin_weekend_fwd/PREREG.md`: the week-end gap between near-twin contracts, at the prices one could really take.
+"""R1404 (M631), `experiments/twin_weekend_fwd2/PREREG.md`: the week-end gap between near-twin contracts, at the prices one could really take.
 Since November 2026 a robot records trade.xyz's books every hour (branch claude/xyz-books-data). Three moments, New York time: Friday 20:07, Sunday 16:07 (two hours before the markets reopen), Sunday 20:07.
 
 usage: python scripts/run_twin_fwd.py check | power | look 1|2|3"""
@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from run_xyzwknd_fwd import taker_fee_bp  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-LANE, BRANCH = ROOT / "experiments/twin_weekend_fwd", "origin/claude/xyz-books-data"
+LANE, BRANCH = ROOT / "experiments/twin_weekend_fwd2", "origin/claude/xyz-books-data"
 PAIRS = {                                                                     # contracts, amounts per dollar, sign of the second (-1: quoted the other way round); R1402's
     "S&P / Nasdaq": (("SP500", "XYZ100"), (.63, .37), 1),
     "WTI / Brent": (("CL", "BRENTOIL"), (.48, .52), 1),

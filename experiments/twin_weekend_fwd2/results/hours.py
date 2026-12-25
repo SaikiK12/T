@@ -1,5 +1,5 @@
 """Where the return of the four pairs sits, hour by hour in New York time, on the 17 week-ends from 5 June to 25 September 2026 (already read by R1402).
-usage: python experiments/twin_weekend_fwd/results/hours.py (fetches trade.xyz's public hourly candles into data/twin_perps_1h when absent; they go back 5,000 hours only)"""
+usage: python experiments/twin_weekend_fwd2/results/hours.py (fetches trade.xyz's public hourly candles into data/twin_perps_1h when absent; they go back 5,000 hours only)"""
 import sys
 import time
 from pathlib import Path

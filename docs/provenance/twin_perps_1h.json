@@ -1,8 +1,8 @@
 {
 "folder": "data/twin_perps_1h",
 "source": "https://api.hyperliquid.xyz/info (hourly candles; public)",
-"script": "experiments/twin_weekend_fwd/results/hours.py",
-"recorded_utc": "2026-12-25T03:46:33Z",
+"script": "experiments/twin_weekend_fwd2/results/hours.py",
+"recorded_utc": "2026-12-25T03:53:30Z",
 "excluded": [],
 "files": 8,
 "bytes": 759608,
