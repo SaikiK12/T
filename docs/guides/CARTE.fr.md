@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 27 | 0 | 4 | 10 | 7 | 6 |
+| [Week-ends, sessions et calendrier](#calendar) | 28 | 0 | 4 | 10 | 7 | 7 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **435** | **16** | **51** | **155** | **83** | **130** |
+| **Total** | **436** | **16** | **51** | **155** | **83** | **131** |
 
 <a id="carry"></a>
 
@@ -414,6 +414,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R595 | [`vol_week_v1`](../../experiments/vol_week_v1) | Bitfinex's perpetuals on 30-day implied volatility (BVIV, EVIV): short from Thursday 09:00 UTC to Saturday, l… | enregistré |
 | R597 | [`vol_weekend_v1`](../../experiments/vol_weekend_v1) | Bitfinex's perpetuals on 30-day implied volatility, bought Saturday 09:00 UTC and sold Monday 09:00, on weeks… | enregistré |
 | R1400 | [`xyzwinter_v1`](../../experiments/xyzwinter_v1) | Was the balanced week-end return of trade.xyz's stock contracts there before the weeks that showed it (Decemb… | enregistré |
+| R1401 | [`fx_weekend_v1`](../../experiments/fx_weekend_v1/PREREG.md) | FXWK1: do trade.xyz's and Lighter's euro and yen contracts give back their week-end drift (10 bp or more) whe… | enregistré |
 
 <a id="options"></a>
 

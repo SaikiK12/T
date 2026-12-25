@@ -1,0 +1,8 @@
+{
+ "scripts/run_fx_weekend.py": "573b4c8392ae188394ab9067a32b6ac8726efc42a0aa2a82f881b1277d9f7a79",
+ "scripts/fetch_fx_perps.py": "c474bb39f22b7e1924b6743ca4efcfa4f59465240dbe420b2bb720e9d0fc1eff",
+ "tests/test_run_fx_weekend.py": "35a54068032150f002577bdf133fb2668f4908f3cd118b185b291b8033ca5e35",
+ "experiments/fx_weekend_v1/results/design.txt": "8f15d6e9f66032a7eaf35e908ddce08e39e6ff64732419c3112c0ba3e836ad2d",
+ "experiments/fx_weekend_v1/results/costs.txt": "eae46cb7fa021e30b9bf60c46f6356194363e55847d06695ad585ff8f2633545",
+ "experiments/fx_weekend_v1/results/costs.py": "b34f3e9224d27fbc151a4cb281d9c6f7a82b9cfc98d227a65265a32c9d21ed84"
+}

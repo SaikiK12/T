@@ -1,0 +1,95 @@
+{
+"folder": "data/fx_perps",
+"source": "https://api-pub.bitfinex.com, https://futures.kraken.com, https://mainnet.zklighter.elliot.ai, https://api.hyperliquid.xyz/info (candles; public)",
+"script": "scripts/fetch_fx_perps.py",
+"recorded_utc": "2026-12-25T03:15:08Z",
+"excluded": [],
+"files": 15,
+"bytes": 3639830,
+"combined_sha256": "ff553c36aab07cfe312f3abcf20b7504a11b38f63598dc93b70bed471bc05def",
+"subfolders": {
+".": {
+"files": 15,
+"bytes": 3639830
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "bitfinex_EUR.parquet",
+"bytes": 714753,
+"sha256": "fdd2aa8144d0f98362993d546a62d4fc138c51f9949a1b329b96ca637e0220b0"
+},
+{
+"path": "bitfinex_GBP.parquet",
+"bytes": 724220,
+"sha256": "d286ca6c4d73af0413ecf878885f993cd6310345a59641eabd5397db0cad943d"
+},
+{
+"path": "kraken_CHF.parquet",
+"bytes": 117946,
+"sha256": "fe1f0182adb63a5f99f8c806c1a89f4e923f0729bc6f7056940fb1df3c1ad815"
+},
+{
+"path": "kraken_EUR.parquet",
+"bytes": 147365,
+"sha256": "4c6e1e3b211705707c9118e4811119328119dacc7ca03dd1a3c757e38682ae59"
+},
+{
+"path": "kraken_GBP.parquet",
+"bytes": 115711,
+"sha256": "b3d6609e8308e0f3c30c2d85a432d989469310d11f44b7c45a771196a2867442"
+},
+{
+"path": "lighter_AUDUSD.parquet",
+"bytes": 174795,
+"sha256": "d96f53a792bcf723e67d0405cd1825e7e394be0e1c034d36a8047be083c39400"
+},
+{
+"path": "lighter_EURUSD.parquet",
+"bytes": 283006,
+"sha256": "20bd0c85bea8fc874892ef456f05463c016790d1b2386d1d91b4b1e73efefea0"
+},
+{
+"path": "lighter_GBPUSD.parquet",
+"bytes": 249209,
+"sha256": "dc813faae24f5c3bea4c14e92d643b7c7f89d71e3a88e2d407102cd54b389450"
+},
+{
+"path": "lighter_NZDUSD.parquet",
+"bytes": 155655,
+"sha256": "d78ede17618ed1ed6c641911bfd1885b6ec1b0b4e10969aebe41b8edb49032a2"
+},
+{
+"path": "lighter_USDCAD.parquet",
+"bytes": 237257,
+"sha256": "6a07dd71a7c4a0a15d602a2881a559ae4cf56d5809baaffaa41bdf2e18312a4d"
+},
+{
+"path": "lighter_USDCHF.parquet",
+"bytes": 218649,
+"sha256": "279a88b637553a41182c0eb85eae328b601867d2be492c409ab6f76b5c6e82c5"
+},
+{
+"path": "lighter_USDJPY.parquet",
+"bytes": 225254,
+"sha256": "e34758e5c797d4239e67178cca43af5aa724a39a3e54fa15dd66b85a05f4de7c"
+},
+{
+"path": "lighter_USDKRW.parquet",
+"bytes": 176012,
+"sha256": "fb715ec707da211f174f993aa59cdf29324c2dca567f0215e0a30f187156e7d6"
+},
+{
+"path": "xyz_EUR.parquet",
+"bytes": 51666,
+"sha256": "80dca01a3a993688f5d279165653f3b2d988c819a1c654e13ef3ce5ea22c37c5"
+},
+{
+"path": "xyz_JPY.parquet",
+"bytes": 48332,
+"sha256": "9a7c1cfdfd14a7276db97634e8b72b45b904ee6903eeccf45817084fbc33e047"
+}
+]
+}

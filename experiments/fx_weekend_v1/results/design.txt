@@ -1,0 +1,9 @@
+trade.xyz, R464's week-ends, after costs, next trade        14 week-ends:   +7.7 bp (t +2.16, deviation 13), above zero 79%, worst -13, best +36, without the best +5.5 
+  before costs                                              14 week-ends:  +12.1 bp (t +3.36, deviation 13), above zero 86%, worst -9, best +40, without the best +9.9 
+  from the last trade, before costs                         14 week-ends:  +11.4 bp (t +3.21, deviation 13), above zero 86%, worst -12, best +36, without the best +9.5 
+  control, a day earlier, before costs                      10 week-ends:   +1.0 bp (t +0.23, deviation 14), above zero 60%, worst -29, best +23, without the best -1.4
+unread week-ends: 24; with a drift of 10 bp or more: 15; events xyz_JPY 8, lighter_EURUSD 8, lighter_USDJPY 7, xyz_EUR 6
+100% of the gain before costs is real: PAYS 72%, RETURNS 26%, UNDECIDED 2%, ABSENT 0%
+50% of the gain before costs is real: PAYS 9%, RETURNS 43%, UNDECIDED 45%, ABSENT 3%
+25% of the gain before costs is real: PAYS 1%, RETURNS 18%, UNDECIDED 67%, ABSENT 14%
+0% of the gain before costs is real: PAYS 0%, RETURNS 3%, UNDECIDED 60%, ABSENT 37%
