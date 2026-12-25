@@ -1,0 +1,7 @@
+{
+ "experiments/cvr_price_v1/list.csv": "49afa266834e933644586eacebf88eb80d4677e7abbd4c5e9e69e02d00a8e5a6",
+ "experiments/cvr_price_v1/power.py": "be876db4d07cae02b14239945b39299580a1127943d5f41e7713cde66cdbd68f",
+ "scripts/run_cvr_price.py": "f4303533557b4b22f14e6366b5dbfd0c7d823458c72614f043ff83d28f025680",
+ "tests/test_run_cvr_price.py": "8de9f8d5eafe7838d3a05a4077e1bf0351d6f2589ff4b98bb85f3f379164f474",
+ "experiments/cvr_price_v1/results/power.txt": "fbae080e091b83f94b5a55b41e6eb6e232d4452b92209f81d889bcd490f04a7c"
+}

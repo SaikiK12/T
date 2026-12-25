@@ -896,3 +896,5 @@ F829,forecast,R1411-FADED,2026-12-25T10:16Z,R1411 says FADED at look 1 or 2,0.44
 F830,forecast,R1412-PAYS1,2026-12-25T10:54Z,R1412 says PAYS at its first look (20 large events),0.08,experiments/unlock_large_v1/PREREG.md,,
 F831,forecast,R1412-PAYS,2026-12-25T10:54Z,R1412 says PAYS by its second look (45 large events),0.2,experiments/unlock_large_v1/PREREG.md,,
 F832,forecast,R1412-FADED,2026-12-25T10:54Z,R1412 says FADED at look 1 or 2,0.42,experiments/unlock_large_v1/PREREG.md,,
+F833,forecast,R1413-PAYS,2026-12-25T11:19Z,R1413 says PAYS,0.28,experiments/cvr_price_v1/PREREG.md,,
+F834,forecast,R1413-NOTHING,2026-12-25T11:19Z,R1413 says NOTHING,0.35,experiments/cvr_price_v1/PREREG.md,,

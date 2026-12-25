@@ -1,0 +1,7 @@
+paid cents (in the end)  price  PAYS  NOTHING  (44 deals, one right in five still open and unpaid, 4,000 draws)
+                     20     20  0.02     0.75
+                     20     15  0.14     0.42
+                     29     29  0.04     0.71
+                     29     15  0.59     0.07
+                     37     37  0.05     0.69
+                     37     15  0.91     0.01
