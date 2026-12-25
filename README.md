@@ -195,6 +195,7 @@ Read by task, not the whole list.
   - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
+  - [Dossier: The return of a price when its outside reference comes back (dossier, opened 2026-12-25)](docs/methods/calendar_weekend.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: redeemable tokens (LSTs, LRTs) sold under their redemption value, bought from sellers in a hurry and redeemed after the queue (started 2026-12-24)](docs/methods/redemption_discounts.md)
