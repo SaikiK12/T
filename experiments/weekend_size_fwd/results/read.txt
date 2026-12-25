@@ -1,0 +1,1 @@
+word: NONE. R530 was registered again as R1416 on 2026-12-25 (trade.xyz changed the hours of seven of its contracts on 11 December), so this page gives no word (its last line under 'When it is read'). Nothing was read. The question goes on in experiments/xyzbal_fwd2/PREREG.md.

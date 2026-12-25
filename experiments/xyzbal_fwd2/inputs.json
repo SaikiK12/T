@@ -1,0 +1,9 @@
+{
+ "scripts/run_xyzbal_fwd2.py": "22de388d262a9ad7d7b57e0c5e472265d99d980af7eac820118f02aa44c3ad81",
+ "scripts/run_weekend_size.py": "a27b5da515cb0bbaa48c024798239fd65dce51db483520883c57dd2104cd2cac",
+ "scripts/run_xyzbal_fwd.py": "a134009df32bbbd18602da27f63308d96642db350586870c291a7c2176d00e42",
+ "scripts/run_xyzwknd_fwd.py": "d0caa3e1a6220301f7cd663157f105ee8bba816be61e30169c0262fd4c8b7d8e",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "tests/test_run_xyzbal_fwd2.py": "169abcf41282ae51abffd2418bb1487c1f5304612480c11d956d0de079f573c0",
+ "experiments/xyzbal_fwd2/results/design.txt": "ad34de42465d3ce7a99af5c42f92d9025774ba0846d86a4208c73d93ce60ba80"
+}

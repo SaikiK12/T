@@ -1,0 +1,6 @@
+Fridays of the looks: 15th 2027-04-23, 20th 2027-06-04, 30th 2027-08-27 ; first ones ['2026-12-11', '2026-12-18', '2027-01-08']
+seen, 40 week-ends: mean +39.1 bp, deviation 36
+100% of the gain is left: PASS at 100%, stop at 15 0%; guard 8 week-ends STILL 95%, UNSURE 5%, GONE 0%; 12 week-ends STILL 99%, UNSURE 1%, GONE 0%; 17 week-ends STILL 100%, UNSURE 0%, GONE 0%
+50% of the gain is left: PASS at 90%, NULL 8%, stop at 15 2%; guard 8 week-ends STILL 58%, UNSURE 36%, GONE 6%; 12 week-ends STILL 70%, UNSURE 27%, GONE 3%; 17 week-ends STILL 82%, UNSURE 16%, GONE 1%
+25% of the gain is left: PASS at 43%, NULL 43%, stop at 15 14%; guard 8 week-ends STILL 28%, UNSURE 50%, GONE 22%; 12 week-ends STILL 36%, UNSURE 47%, GONE 17%; 17 week-ends STILL 42%, UNSURE 44%, GONE 13%
+0% of the gain is left: stop at 15 48%, NULL 47%, PASS at 6%; guard 8 week-ends STILL 11%, UNSURE 41%, GONE 49%; 12 week-ends STILL 11%, UNSURE 40%, GONE 49%; 17 week-ends STILL 11%, UNSURE 38%, GONE 51%

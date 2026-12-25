@@ -1,0 +1,10 @@
+6 Sundays of books, 134 contracts; 848 seen trades on 41 week-ends, 0 left out (contract no longer quoted: [])
+cost in and out by size of the order, contracts of the bet, bp without fee: 1,000 dollars 2.3 / 5.8 / 14.0 (quartiles), too thin on 0 of 76; 5,000 dollars 4.3 / 7.7 / 20.4 (quartiles), too thin on 0 of 76; 10,000 dollars 5.3 / 9.4 / 25.6 (quartiles), too thin on 2 of 76; 25,000 dollars 5.3 / 12.1 / 27.0 (quartiles), too thin on 21 of 76
+largest order worth sending (last dollar earns, 30% of the move expected back): quartiles [9938.0, 25000.0, 25000.0] dollars, none on 8% of the trades, the full 25,000 on 56%
+capital   2,000:    1.75 a day ( 8.7 bp of capital), worst week-end      -17, week-ends won 88%, in use 1.76 times the capital, 40 week-ends
+capital   5,000:    4.37 a day ( 8.7 bp of capital), worst week-end      -44, week-ends won 88%, in use 1.76 times the capital, 40 week-ends
+capital  10,000:    8.61 a day ( 8.6 bp of capital), worst week-end      -88, week-ends won 88%, in use 1.76 times the capital, 40 week-ends
+capital  20,000:   16.31 a day ( 8.2 bp of capital), worst week-end     -192, week-ends won 88%, in use 1.71 times the capital, 40 week-ends
+capital  50,000:   36.25 a day ( 7.2 bp of capital), worst week-end     -506, week-ends won 85%, in use 1.60 times the capital, 40 week-ends
+capital 100,000:   65.50 a day ( 6.5 bp of capital), worst week-end     -951, week-ends won 85%, in use 1.46 times the capital, 40 week-ends
+capital 200,000:   99.39 a day ( 5.0 bp of capital), worst week-end    -1667, week-ends won 82%, in use 1.17 times the capital, 40 week-ends

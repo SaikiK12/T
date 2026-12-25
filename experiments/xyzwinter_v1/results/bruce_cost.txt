@@ -1,0 +1,16 @@
+1,000 dollars, bp in and out, median name, by week (its Monday):
+  2026-11-09: week-end   5.3, week nights   5.4, ratio by name 1.03 (76 names)
+  2026-11-16: week-end   5.9, week nights   5.8, ratio by name 0.96 (76 names)
+  2026-11-23: week-end   5.2, week nights   5.8, ratio by name 0.87 (76 names)
+  2026-11-30: week-end   6.8, week nights   5.0, ratio by name 1.36 (76 names)
+  2026-12-07: week-end   4.4, week nights   5.3, ratio by name 0.96 (76 names)
+  2026-12-14: week-end   4.5, week nights   4.0, ratio by name 0.97 (76 names)
+  ratio since 11 December over before, by name: median 0.92, names narrower 68% of 76
+10,000 dollars, bp in and out, median name, by week (its Monday):
+  2026-11-09: week-end  12.2, week nights   8.9, ratio by name 1.39 (76 names)
+  2026-11-16: week-end  11.0, week nights  10.2, ratio by name 1.17 (76 names)
+  2026-11-23: week-end   8.5, week nights   9.4, ratio by name 1.01 (75 names)
+  2026-11-30: week-end  14.3, week nights   8.0, ratio by name 1.65 (76 names)
+  2026-12-07: week-end   9.2, week nights   8.5, ratio by name 1.11 (76 names)
+  2026-12-14: week-end   7.8, week nights   6.9, ratio by name 1.21 (76 names)
+  ratio since 11 December over before, by name: median 0.94, names narrower 67% of 76

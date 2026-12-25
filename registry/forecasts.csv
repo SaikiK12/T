@@ -902,3 +902,11 @@ F835,resolve,R1413-PAYS,2026-12-25T11:43Z,R1413 says PAYS,,experiments/cvr_price
 F836,resolve,R1413-NOTHING,2026-12-25T11:43Z,R1413 says NOTHING,,experiments/cvr_price_v1/FINDINGS.md,0,read once 2026-12-25 11:38Z
 F837,forecast,R1415-SIZE,2026-12-25T16:41Z,R1415 says SIZE at its single read,0.48,experiments/weekend_size_fwd/PREREG.md,,"all of the difference 0.40, half 0.35, none 0.25"
 F838,forecast,R1415-EQUAL,2026-12-25T16:41Z,R1415 says EQUAL at its single read,0.16,experiments/weekend_size_fwd/PREREG.md,,same priors
+F839,void,R1415-SIZE,2026-12-25T20:21Z,,,experiments/xyzbal_fwd2/PREREG.md,,R1415 gives no word: R530 registered again as R1416
+F840,void,R1415-EQUAL,2026-12-25T20:21Z,,,experiments/xyzbal_fwd2/PREREG.md,,R1415 gives no word: R530 registered again as R1416
+F841,void,R530-pass,2026-12-25T20:21Z,,,experiments/xyzbal_fwd2/PREREG.md,,R530 stopped after one week-end by its own clause; R1416 goes on
+F842,void,R530-pass-rev,2026-12-25T20:21Z,,,experiments/xyzbal_fwd2/PREREG.md,,R530 stopped after one week-end by its own clause; R1416 goes on
+F843,void,R530-pass-winter,2026-12-25T20:21Z,,,experiments/xyzbal_fwd2/PREREG.md,,R530 stopped after one week-end by its own clause; R1416 goes on
+F844,forecast,R1416-PASS,2026-12-25T20:21Z,R1416 passes at 20 or 30 week-ends,0.33,experiments/xyzbal_fwd2/PREREG.md,,"R530's 0.40 less the new week-end market; family calendar 14%, lifted by R462 and R1400"
+F845,forecast,R1416-STILL,2026-12-25T20:21Z,"R1416's guard says STILL at the deciding look, given a PASS and an opening to the public before June 2027",0.60,experiments/xyzbal_fwd2/PREREG.md,,void without a PASS or an opening
+F846,forecast,R1416-SIZE,2026-12-25T20:21Z,R1416's second question says SIZE,0.42,experiments/xyzbal_fwd2/PREREG.md,,R1415's 0.48 less the new market

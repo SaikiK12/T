@@ -229,3 +229,6 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1409 kraken_samsung_v1** (2026-12-25): UNDECIDED (`experiments/kraken_samsung_v1/FINDINGS.md:1`).
 - **R1410 letf_close_v1** (2026-12-25): GONE (`experiments/letf_close_v1/FINDINGS.md:1`).
 - **R1413 cvr_price_v1** (2026-12-25): PAYS on 23 deals of one manager's list, UNDECIDED once three weak payments are zero (`experiments/cvr_price_v1/FINDINGS.md:1`).
+- **R530 xyzbal_fwd** (2026-12-25): stopped after the week-end of 4 December by its own clause (trade.xyz changed the hours of seven contracts on 11 December); no word; goes on as R1416 (`experiments/xyzbal_fwd2/PREREG.md`). Its `status.json` is void and not opened.
+- **R1415 weekend_size_fwd** (2026-12-25): no word, nothing read; its question is in R1416 (`experiments/weekend_size_fwd/results/read.txt`).
+- **R463 xyzwknd_fwd** (2026-12-25): stopped by the same clause, no word, not registered again.
