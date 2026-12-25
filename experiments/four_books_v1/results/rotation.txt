@@ -1,0 +1,7 @@
+66 months, carry, weekend, trend, sale ; links between them, months: [-0.04  0.09 -0.11  0.17 -0.39 -0.19]
+sized by the last 12 months, best of the last 1 month(s): +22.4 euros a month at a swing of 55; equal shares +26.3 at 49; gain per unit of swing 0.41 against 0.53; 53 months
+sized by the last 12 months, best of the last 3 month(s): +16.1 euros a month at a swing of 45; equal shares +26.2 at 50; gain per unit of swing 0.36 against 0.52; 51 months
+sized by the last 12 months, best of the last 6 month(s): +27.9 euros a month at a swing of 56; equal shares +27.0 at 52; gain per unit of swing 0.50 against 0.52; 48 months
+sized by all the past, best of the last 1 month(s): +22.1 euros a month at a swing of 57; equal shares +20.2 at 28; gain per unit of swing 0.39 against 0.72; 53 months
+sized by all the past, best of the last 3 month(s): +15.1 euros a month at a swing of 43; equal shares +19.9 at 28; gain per unit of swing 0.35 against 0.70; 51 months
+sized by all the past, best of the last 6 month(s): +22.4 euros a month at a swing of 42; equal shares +20.6 at 29; gain per unit of swing 0.53 against 0.71; 48 months

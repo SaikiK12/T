@@ -17,6 +17,12 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, « aller sur celle qui a le meilleur mois, mais quand ? » (ta question ; [livre des règles](methods/decision_rules.md), ligne 8) : lentement entre paris qui se ressemblent, jamais entre paris différents.** Premiers calculs sur des mois déjà vus.
+  - **Entre douze paires payées par la même chose :** aller vers la meilleure des trois derniers mois, si son avance dépasse le coût du changement : 0,59 € par jour sur 2 000 €, contre 0,39 à parts égales (cash 0,24). Courir après la meilleure semaine : 0,21.
+  - **Entre quatre paris différents** (carry, week-end, tendance, volatilité) : garder les quatre fait mieux que tout mettre sur le dernier gagnant, à secousses égales.
+- **25-12-2026, le pari du week-end : miser plus là où l'écart est plus grand (R1415, [page](../experiments/weekend_size_fwd/PREREG.md)) : figé, lu le même jour que R530** (vers le 16 avril, le 21 mai ou le 20 août 2027). Pas de mise avant.
+  - **Ce qu'on a vu sur 40 week-ends :** les grands écarts (plus de 1,5 %) rendent trois fois plus que les petits. Sur un compte de 2 000 € : 2,42 € par jour contre 2,04 à parts égales, avant de retirer ce que la chance a ajouté. Chance écrite que ce soit confirmé : 48 %.
+  - **Kraken ne convient pas à ce pari pour l'instant ([mesure](../experiments/xyzwinter_v1/results/kraken_cost.txt)) :** 0,26 % aller et retour depuis août, 0,71 % avant. Ce qui resterait ne se distingue pas de zéro. Les prix de Kraken eux-mêmes n'ont pas été testés.
 - **25-12-2026, le droit que personne ne peut revendre, reçu avec un rachat d'entreprise (R1413, [résultat](../experiments/cvr_price_v1/FINDINGS.md)) : payant sur 23 rachats passés, fragile.** Pas de mise.
   - **La règle :** acheter l'action de la société rachetée le dernier jour, être remboursé quelques jours après, garder le droit à un supplément si le médicament réussit.
   - **Ce qu'on a vu :** le droit coûtait 21 centimes par dollar promis et en a rendu 33 ; +2,4 % de la mise par rachat, la moitié des rachats à moins de 0,7 %. Trois rachats font les deux tiers du gain.

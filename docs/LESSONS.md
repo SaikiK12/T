@@ -11,6 +11,16 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L164 (2026-12-25): the cost was already recorded by someone else, and it answered before any price was opened
+- **What happened.** I had planned to wait for Sunday night to measure what the week-end bet costs on Kraken, then for May to read it. Kraken keeps a picture of its book every five minutes since each contract began. In twenty minutes the cost of 33 past week-ends was
+  on the page ([output](../experiments/xyzwinter_v1/results/kraken_cost.txt)): 26 bp there and back since August, 71 before. Crossed with the gains already read on trade.xyz, the bet leaves nothing that can be told from zero. The lead stopped without spending a sealed price.
+  Crossing cost with size showed something else: a fixed cost against a gain that grows with the move. So amounts in proportion to the move ([R1415](../experiments/weekend_size_fwd/PREREG.md)), a question nobody had asked in five rounds on this book.
+  The owner's own question the same day (go to the one with the better month, but when?) had a clean answer once two kinds of bets were kept apart: the lead of one carry pair over the others lasts for months, the lead of one bet over a different bet does not.
+- **What surprised me.** The recorder I set up on 25 December copies, hour by hour, what the platform gives away for the whole past at five minutes. And "0.5 € a day at best" was wrong: a critic showed that it was the middle of a range from −0.3 to +1.3, with a threshold chosen on the same trades.
+- **What I will do differently.** Before a wait or a recorder, I ask the venue for its own history of the thing (book, spread, cost), not only of its prices. Before a new venue's prices are opened, its past costs are set against the gains already read elsewhere: if that says no, the prices stay unread.
+  In a book whose cost is fixed and whose gain grows with the signal, the size of the signal is the first thing tried, before a new market.
+- **Which line it changes.** CLAUDE.md, step 4, the sentence on the break-even.
+
 ## L163 (2026-12-25): a published average skips its blanks, and a blank is not a zero either
 - **What happened.** R1413 ([findings](../experiments/cvr_price_v1/FINDINGS.md)) asked whether a right nobody can resell is sold too cheaply. A manager's page said such rights paid 54 cents per dollar promised; the average left out every line without a figure.
   Checked on the filings, the blanks hid zeros and also real payments (Durata, Furiex, Media General): 43.8 cents on the finished ones, 28.7 on all. The word was PAYS, on 23 deals of 46: the other half had no fresh price in the source I had chosen, and they were the poorer half.

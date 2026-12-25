@@ -1,0 +1,25 @@
+May to September
+  18 week-ends: equal +47.5 bp (deviation 33), by size +62.0 (43); difference +14.5 (deviation 20, t +3.14), above zero 67%, without the best +12.6, without the best three +9.2
+  2,000 euros, one contract at most 0.15 of the capital, 2.9 times in all: equal +3.28 euros a day (worst week-end -5), by size +3.86 (-3)
+October, November
+  6 week-ends: equal +22.2 bp (deviation 36), by size +33.4 (39); difference +11.2 (deviation 15, t +1.79), above zero 83%, without the best +7.7, without the best three +0.9
+  2,000 euros, one contract at most 0.15 of the capital, 2.9 times in all: equal +1.59 euros a day (worst week-end -18), by size +2.08 (-17)
+last winter
+  16 week-ends: equal +35.8 bp (deviation 38), by size +44.9 (39); difference +9.0 (deviation 19, t +1.92), above zero 69%, without the best +6.1, without the best three +1.2
+  2,000 euros, one contract at most 0.15 of the capital, 2.9 times in all: equal +0.82 euros a day (worst week-end -2), by size +0.93 (-1)
+May to September again, four-hour candles, at the next trade after the hour (not in the sum below)
+  18 week-ends: equal +27.9 bp (deviation 34), by size +35.2 (47); difference +7.3 (deviation 21, t +1.47), above zero 67%, without the best +5.7, without the best three +2.0
+  2,000 euros, one contract at most 0.15 of the capital, 2.9 times in all: equal +1.87 euros a day (worst week-end -39), by size +2.25 (-38)
+together
+  40 week-ends: equal +39.1 bp (deviation 36), by size +50.9 (41); difference +11.8 (deviation 18, t +4.06), above zero 70%, without the best +10.7, without the best three +8.7
+  2,000 euros, one contract at most 0.15 of the capital, 2.9 times in all: equal +2.04 euros a day (worst week-end -18), by size +2.42 (-17)
+before costs by size of the relative move (trades, bp): {'(49.999, 75.0]': (276, 30), '(75.0, 100.0]': (142, 26), '(100.0, 150.0]': (196, 36), '(150.0, 250.0]': (150, 90), '(250.0, 9999.0]': (84, 103)}
+15 week-ends, 100% of the difference is real: SIZE 79%, UNDECIDED 20%, EQUAL 0%
+15 week-ends, 50% of the difference is real: SIZE 30%, UNDECIDED 60%, EQUAL 10%
+15 week-ends, 0% of the difference is real: SIZE 4%, UNDECIDED 45%, EQUAL 51%
+20 week-ends, 100% of the difference is real: SIZE 90%, UNDECIDED 9%, EQUAL 0%
+20 week-ends, 50% of the difference is real: SIZE 40%, UNDECIDED 53%, EQUAL 7%
+20 week-ends, 0% of the difference is real: SIZE 4%, UNDECIDED 46%, EQUAL 51%
+30 week-ends, 100% of the difference is real: SIZE 98%, UNDECIDED 2%, EQUAL 0%
+30 week-ends, 50% of the difference is real: SIZE 53%, UNDECIDED 43%, EQUAL 3%
+30 week-ends, 0% of the difference is real: SIZE 4%, UNDECIDED 45%, EQUAL 52%

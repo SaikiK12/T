@@ -900,3 +900,5 @@ F833,forecast,R1413-PAYS,2026-12-25T11:19Z,R1413 says PAYS,0.28,experiments/cvr_
 F834,forecast,R1413-NOTHING,2026-12-25T11:19Z,R1413 says NOTHING,0.35,experiments/cvr_price_v1/PREREG.md,,
 F835,resolve,R1413-PAYS,2026-12-25T11:43Z,R1413 says PAYS,,experiments/cvr_price_v1/FINDINGS.md,1,read once 2026-12-25 11:38Z
 F836,resolve,R1413-NOTHING,2026-12-25T11:43Z,R1413 says NOTHING,,experiments/cvr_price_v1/FINDINGS.md,0,read once 2026-12-25 11:38Z
+F837,forecast,R1415-SIZE,2026-12-25T16:41Z,R1415 says SIZE at its single read,0.48,experiments/weekend_size_fwd/PREREG.md,,"all of the difference 0.40, half 0.35, none 0.25"
+F838,forecast,R1415-EQUAL,2026-12-25T16:41Z,R1415 says EQUAL at its single read,0.16,experiments/weekend_size_fwd/PREREG.md,,same priors

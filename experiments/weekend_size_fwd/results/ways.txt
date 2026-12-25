@@ -1,0 +1,13 @@
+
+gain before costs by size of the relative move
+A May-Sep {Interval(0, 25, closed='right'): (240, 6), Interval(25, 50, closed='right'): (186, 15), Interval(50, 75, closed='right'): (143, 36), Interval(75, 100, closed='right'): (73, 28), Interval(100, 150, closed='right'): (119, 66), Interval(150, 250, closed='right'): (107, 88), Interval(250, 5000, closed='right'): (52, 90)}
+B Oct-Nov {Interval(0, 25, closed='right'): (124, -4), Interval(25, 50, closed='right'): (101, 20), Interval(50, 75, closed='right'): (87, 22), Interval(75, 100, closed='right'): (45, 45), Interval(100, 150, closed='right'): (47, -27), Interval(150, 250, closed='right'): (23, 147), Interval(250, 5000, closed='right'): (19, 145)}
+winter {Interval(0, 25, closed='right'): (146, 9), Interval(25, 50, closed='right'): (85, 13), Interval(50, 75, closed='right'): (46, 34), Interval(75, 100, closed='right'): (24, 1), Interval(100, 150, closed='right'): (30, 26), Interval(150, 250, closed='right'): (20, 67), Interval(250, 5000, closed='right'): (13, 91)}
+
+net a week-end, both sides, bp of the gross amount
+50 bp, equal (R530)            A May-Sep +47.0 dev  33 t 6.1 n 18 |  B Oct-Nov +21.4 dev  36 t 1.4 n 6 |  winter +51.0 dev  45 t 4.5 n 16 |   names a week-end 20
+100 bp, equal                  A May-Sep +78.3 dev  42 t 7.7 n 17 |  B Oct-Nov +36.4 dev  60 t 1.5 n 6 |  winter +77.4 dev  53 t 3.9 n 7 |   names a week-end 10
+150 bp, equal                  A May-Sep +91.9 dev  53 t 6.8 n 15 |  B Oct-Nov +95.2 dev  54 t 3.0 n 3 |  winter +143.9 dev  33 t 8.9 n 4 |   names a week-end 6
+50 bp, by size                 A May-Sep +61.3 dev  43 t 6.0 n 18 |  B Oct-Nov +32.6 dev  39 t 2.0 n 6 |  winter +64.5 dev  48 t 5.4 n 16 |   names a week-end 20
+50 bp, by size capped at 200   A May-Sep +58.9 dev  36 t 6.9 n 18 |  B Oct-Nov +28.1 dev  38 t 1.8 n 6 |  winter +60.2 dev  51 t 4.7 n 16 |   names a week-end 20
+top quarter each side          A May-Sep +63.3 dev  51 t 5.2 n 18 |  B Oct-Nov +24.6 dev  54 t 1.1 n 6 |  winter +57.4 dev  57 t 4.1 n 17 |   names a week-end 11

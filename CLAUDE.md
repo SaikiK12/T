@@ -390,7 +390,8 @@ not to add process.
      later. A signal is judged alone, but the field trades signals together, and their trades cancel: a mix trades
      about 1/√K as much (DeMiguel et al. 2020). The lab netted signals only twice, in R186 and R187 (L075).
    - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
-     the rule to the edge or skip the trial.
+     the rule to the edge or skip the trial. The cost comes from the venue's own past books, asked for before any wait or recorder; set against the gain already read elsewhere, it can stop a lead with
+     its prices still unread (L164: Kraken gives its book at five minutes since each contract began).
    - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
      look, change the rule or the horizon. Several weak books whose weeks are not linked are asked as one
      sum, at shares fixed before: its error is smaller than any part's (L153). The same holds for any money threshold a read will be compared with: write

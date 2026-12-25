@@ -1,0 +1,10 @@
+33 week-ends; 318 contract-week-ends with a price on trade.xyz and a book on Kraken
+part of a relative move of 50 bp or more given back in three hours: 0.31
+every move of 50 bp or more                    143 trades, 33 week-ends:   -14.3 bp a trade;   -61.9 a week-end (t -1.22, deviation 292, above zero 39%, worst -725, best +871)
+    before costs                               143 trades, 33 week-ends:   +35.8 bp a trade;  +155.2 a week-end (t +2.89, deviation 309, above zero 70%, worst -402, best +1114)
+the rule                                        39 trades, 15 week-ends:   +35.2 bp a trade;   +91.6 a week-end (t +1.64, deviation 216, above zero 60%, worst -268, best +692)
+    before costs                                39 trades, 15 week-ends:   +66.8 bp a trade;  +173.7 a week-end (t +2.79, deviation 241, above zero 87%, worst -39, best +900)
+  February to July                               5 trades,  5 week-ends:   +65.8 bp a trade;   +65.8 a week-end (t +2.51, deviation 59, above zero 80%, worst -26, best +137)
+    before costs                                 5 trades,  5 week-ends:  +111.4 bp a trade;  +111.4 a week-end (t +6.84, deviation 36, above zero 100%, worst +68, best +169)
+  August to November                            34 trades, 10 week-ends:   +30.8 bp a trade;  +104.6 a week-end (t +1.24, deviation 266, above zero 50%, worst -268, best +692)
+    before costs                                34 trades, 10 week-ends:   +60.2 bp a trade;  +204.8 a week-end (t +2.20, deviation 294, above zero 80%, worst -39, best +900)

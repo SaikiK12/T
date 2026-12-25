@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (359)
+## Run: one lane's frozen measurement (360)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -489,6 +489,7 @@ line is the first line of the script's own docstring.
 - [`run_vrpsell2.py`](run_vrpsell2.py): R409 vrpsell_v2 (M477; R408 with its stats call fixed): sell the crypto variance risk premium on Deribit, as set out in experiments/vrpsell_v2/PREREG.md.
 - [`run_weekend_pool.py`](run_weekend_pool.py): R1411 (M636), `experiments/weekend_pool_v1/PREREG.md`: three week-end books held together in equal amounts (shares against their median, R530; near-twins, R1404; funds against their share, R1408).
 - [`run_weekend_reopen.py`](run_weekend_reopen.py): R432 weekend_reopen_v1 (M321 + M188): do Binance's 24/7 TradFi perps continue or reverse their weekend move when the CME Globex week reopens on Sunday at 18:00 New York? Gate 0, files only, no orders.
+- [`run_weekend_size.py`](run_weekend_size.py): R1415: on R530's own week-ends, does an amount in proportion to the size of the relative move beat the same amount in every contract? Protocol: experiments/weekend_size_fwd/PREREG.md.
 - [`run_weekendlink.py`](run_weekendlink.py): weekendlink_v1 (R244): BTC's weekend move sets long/short on QQQ and SPY for the first session of the week, as set out in experiments/weekendlink_v1/PREREG.md.
 - [`run_weekly_rotation.py`](run_weekly_rotation.py): R230: finite, registered weekly spot rotation search; no network access.
 - [`run_world_rules.py`](run_world_rules.py): R580 world_rules_v1: which backtest to believe and how to share the money, read once outside America.

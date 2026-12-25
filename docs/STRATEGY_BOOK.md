@@ -141,6 +141,8 @@
 | Preuve (en échantillon) | **+52,0 bp par week-end, écart-type 27,7** (A) ; +22,2 bp (B) |
 | Décision | à partir du week-end du 04-12 ; futilité à 15 (16 avril 2027) ; réussite à 20 (21 mai) ou 30 (20 août) |
 | Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 |
+| Montants (R1415, figé le 25-12) | la même règle avec des montants en proportion de \|rel W\| : +11,8 pb par week-end de plus sur 40 week-ends déjà vus (écart-type 18). Lu le jour où R530 a son dernier mot ; à parts égales d'ici là |
+| Kraken | écarté pour l'instant : 26 pb aller et retour depuis août 2026, contre 5 à 8 mesurés sur trade.xyz et Lighter |
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 

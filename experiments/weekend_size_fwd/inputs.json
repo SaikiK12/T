@@ -1,0 +1,9 @@
+{
+ "scripts/run_weekend_size.py": "a27b5da515cb0bbaa48c024798239fd65dce51db483520883c57dd2104cd2cac",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "experiments/xyzwknd_v1/results/events.csv": "9958fb3aa04ea82a77603994ca63c59dbfee203246cf54c1f361aac370f706c6",
+ "experiments/weekend_size_fwd/results/design.txt": "6f88daededad7db267ac52be78e97559876b073a6f60b88f6acf18ad917d2c18",
+ "tests/test_run_weekend_size.py": "4754826c39b28849629687d16a040beb7fdd0cc317d29d38cd99ed55d8ddd463",
+ "experiments/weekend_size_fwd/results/ways.py": "17d02972ffc4afc484f7abffd8cacb5d717406e78eba54a56ea31f2b54e7a9e5",
+ "experiments/weekend_size_fwd/results/ways.txt": "5460f357812685df8fdd25b9bef8ddfac5a90b0ec2ead50f08fdb49661bd69cb"
+}

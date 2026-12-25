@@ -24,7 +24,8 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | **R1406** | the fund alone, 13 nights of October and November never seen, then recorded quotes | look 1: −4.3 bp, CONTINUE; looks on 9 February and 11 May 2027 ([page](../../experiments/two_clocks_fwd/FINDINGS.md)) |
 | **R1407** | week-ends: a fund worth two or three times a share against that share, eleven pairs of MEXC, 12 June to 6 November 2026, never seen | PAYS: +12.1 bp a week-end after costs (t 3.1), +6 to +7 from August; 0.67 of the drift given back; small prints, no fill proven ([page](../../experiments/fund_weekend_v1/FINDINGS.md)) |
 | **R1408** | the same at the recorded books of trade.xyz and Lighter, holidays included | frozen; looks on 9 February, 11 May and 10 August 2027 ([page](../../experiments/fund_weekend_fwd/PREREG.md)) |
-| R463, R467, R469, R530, R459 | paper, on new week-ends | sealed; R530 first answers about March (futility), April or July 2027 |
+| **R1415** | R530's trades with amounts in proportion to the relative move | frozen; read once, the day R530 has its last word ([page](../../experiments/weekend_size_fwd/PREREG.md)) |
+| R463, R467, R469, R530, R459 | paper, on new week-ends | sealed; R530 first answers about 16 April (stop), 21 May or 20 August 2027 |
 
 ## 3. What is known about its shape
 - **The hour:** the return happens in the hours when the outside price comes back. The other hours of the week-end give 7 to 19 bp before costs: the ordinary bounce of a thin book.
@@ -32,6 +33,8 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 - **Thin contracts** may have carried last winter; in the summer of 2026 the busy ones paid as much.
 - **What it costs now** (`scripts/measure_weekend_costs.py`, six Sundays from 15 November to 20 December, costs only): 1,000 dollars in and out cost 7.7 bp at the median on trade.xyz, fee included (mean 15.2). On the 49 names that Lighter also quotes, 5.0 there and 5.1 here: Lighter saves 1 to 2 bp on the large names and loses 5 to 60 on the thin ones. Sending each name to its cheaper platform gains half a bp. The cost is no longer the wall, and the platform is not the lever: the push and the share given back are.
 - **When the choice is made four hours before the entry** the summer keeps its gain (+41.7 bp before costs) and the winter loses it (+8.9): a control to run on every new sample.
+- **The larger the relative move, the more it gives back** (40 week-ends read, before costs): 26 to 36 bp under a move of 150 bp, 90 to 103 above. Amounts in proportion to the move gave +11.8 bp a week-end more than equal ones (deviation 18, t 4.1, the best of six ways looked at). R1415 asks it on R530's own week-ends ([page](../../experiments/weekend_size_fwd/PREREG.md)).
+- **Kraken costs too much for it** (its own book history, February to November 2026): 26 bp there and back since August, 71 before ([output](../../experiments/xyzwinter_v1/results/kraken_cost.txt)).
 - **Size for 2,000 €:** at most 2.6 times the capital in 30 contracts, one at most 0.15 of the capital, at 5 times leverage and not 10 (margin is held apart for each position; worst leg 19% against in four hours).
 
 - **The common move is news, the relative one is mostly noise.** Shares against their median (R465, R1400), the euro against the yen (R1401), the two oils, the indices (R1402): the relative part came back by 0.4 to 0.8 and the common one not visibly. Exception: gold against silver on last winter's week-ends (0.09, error 0.31).
