@@ -338,6 +338,7 @@ Quatre petits gains payés par des gens différents. Leurs semaines n'ont presqu
 ## L. Vendre une monnaie avant un gros déblocage (R265 historique ; R1412 papier)
 - **Par jour, sur 2 000 € :** 0,58 € si la moitié du gain déjà vu est vraie, 1,15 € s'il est vrai en entier, avec 17 cas par an ouverts depuis la France et 400 € vendus et 400 € achetés à chaque cas ; cash 0,24 €, gagné à côté.
   Un cas bouge de 49 € en temps normal ; le pire des 131 cas vus aurait perdu 147 €. Gain par grands coups des deux côtés : ce n'est pas un livre régulier.
+  **Chance d'être devant le zéro**, si la moitié du gain est vraie : 62 % après un mois, 85 % après un an ; s'il est vrai en entier : 73 % et 98 %.
 - **La règle :** sept jours avant que l'équipe ou les premiers investisseurs reçoivent des jetons valant au moins 0,82 jour du volume du contrat, vendre la monnaie et acheter la même somme de bitcoin ; tout refermer le jour du déblocage.
 - **Preuve, en échantillon :** +6,19 % par cas sur 131 cas (2021 à septembre 2026), coûts comptés. **Contre :** seuil et durée choisis sur ces mêmes années ; la même vente sur tous les déblocages a échoué sur 57 cas réservés (−3,45 %, [R286](../experiments/reserved_batch1/FINDINGS.md)) ;
   les monnaies ouvertes depuis la France donnaient 5,1 %, et une monnaie qui débloque pour la quatrième fois ou plus 3,3 %.

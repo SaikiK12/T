@@ -212,7 +212,7 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 | BASISMOM1 | commodities whose near contract has beaten the second one, against the reverse (Martijn Boons, Melissa Porras Prado, 2019) | free prices by maturity, years after the paper only | 0.15 |
 | MARGINUP1 | after an exchange raises the deposit it asks on a metal or an energy, those with borrowed money must cut | list the notices, then five days against ordinary days | 0.12 |
 | CHEAPVOL1 | buy the insurance of a small coin when it costs far less than its recent moves (Amit Goyal, Alessio Saretto, 2009, on shares) | count the expiries where the spread is smaller than the gap | 0.10 |
-| UNLOCKVOL1 | buy options before a dated unlock instead of selling the coin: small loss, large gain | few of these coins have options: count | 0.08 |
+| UNLOCKVOL1 | buy options before a dated unlock instead of selling the coin: small loss, large gain | few of these coins have options: count | 0.08 **Left 2026-12-25, by the count:** options trade on 7 coins at Deribit and 10 at Gate; none of the 191 unlock dates from here to the end of 2027 (R1412's list) is on one of them |
 | LIQRUN1 (P1) | follow the price towards a large public liquidation level, short stop, out after the cascade (Carol Osler, 2005, on currencies) | size first, then first passage against s/(s+T) | 0.12 |
 | FUNDTREND1 | trend in the payment itself, on the young contracts | persistence by age is measured (EARLY1): the gain after fees is the question | 0.12 |
 | BOOKTREND1 | keep the books that earned over the last year (Sina Ehsani, Juhani Linnainmaa, 2022) | same run as BOOKWEIGHT1 | 0.10 **Left with it** |
