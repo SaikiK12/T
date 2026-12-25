@@ -291,6 +291,8 @@
 | `docs/reviews/stake_dhl_20261123.md` | `docs/archive/stake_dhl_20261123.md` |
 | `docs/reviews/untested_26_empirical_proof_20261208.md` | `docs/archive/untested_26_empirical_proof_20261208.md` |
 | `docs/reviews/x100_20261125.md` | `docs/archive/x100_20261125.md` |
+| `experiments/twin_weekend_fwd/results/check.txt` | `experiments/twin_weekend_fwd2/results/check.txt` |
+| `experiments/twin_weekend_fwd/results/power.txt` | `experiments/twin_weekend_fwd2/results/power.txt` |
 
 ## Frozen files that still name an old path (50 files, 54 mentions)
 
