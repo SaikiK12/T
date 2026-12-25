@@ -219,7 +219,17 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 | USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 **Left, 2026-12-25:** Zhao (arXiv 2608.03703, table A4) finds no return of the move in eight American shares with such funds (loading 0.02, t 0.3, on 5,168 days) nor in the indices; R528 and R532 found none here |
 | EARNVOL1 | options bought before company results (Chao Gao, Yuhang Xing, Xiaoyan Zhang, 2018) | paid quotes and an American broker: left unless both come free | 0.05 |
 
-**Order for the next cycles:** KRKWK1 (Sunday evening: costs, then one page for the same trades on Kraken and Lighter, read the day R530 has read) → a sweep of four families never opened, since this list is nearly spent → LETFWATCH1 (monthly). One idea of large gains and one of learning in every four.
+### J. From the sweep of 25 December: four families never opened (German take-out law, leftovers of deals, covenants of listed debt, an index being cut)
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| CVR1 | the unsellable right that comes with a take-over (CVR), bought through the share on the last day; about 25 deals a year; small cost, rare large gain | **frozen 2026-12-25 as [R1413](../../experiments/cvr_price_v1/PREREG.md)**: 46 deals closed 2013-2023, one read | 0.28 |
+| SQZ1 | in Germany a court may raise the price paid to holders who were squeezed out, for all of them and never downwards ([Engert 2020](https://www.jura.fu-berlin.de/en/forschung/fuels/Output/Working-Papers/FUELS_WP-How-not-to-administer-a-liability-rule-2020.pdf): 80 % of the cases end with a raise, 14.1 % on average after the 2003 reform) | **Leaning no, 2026-12-25.** A listed fund lives from it: [Scherzer's reports](https://www.scherzer-ag.de/unternehmensberichte/) show 6.1 million euros received in 2020-2025 (5.7 of them in 2020) on rights of 113 to 133 million, 0.8 % a year, and 0.06 % without 2020. It also says the market pays more than the compensation before the end. Its two largest claims, Linde (refused by the first court in 2023, appealed) and HVB, had paid nothing by the end of 2025 | 0.05 |
+| DOMFLOOR1 | after a control contract the parent must buy at a set price while the court case lasts, and pays a fixed dividend: a floor and a free chance | the fixed dividend against 4.4 % of cash, on the shares listed today; killed if the price stands above the floor | 0.08 |
+| TOPIXCUT1 | 683 Japanese shares lose their place in the TOPIX in eight quarterly steps to July 2028 (assumed: the exchange's page refuses robots) | the sale against the daily volume, name by name; two years of notice speak against it | 0.08 |
+| BABYPUT1 | listed 25-dollar notes under par when the issuer is bought: a clause makes the buyer repay at 101 % | count the cases since 2015; European clients may be refused these notes | 0.06 |
+| SPINOFF1, TERMPREF1 | shares sold by index funds after a split of a company; fund preferred shares near their repayment | published gains gone since 1995; yield near cash | 0.04 |
+
+**Order for the next cycles:** CVR1 (running) → KRKWK1 (Sunday evening: costs, then one page for the same trades on Kraken and Lighter, read the day R530 has read) → LETFWATCH1 (monthly). One idea of large gains and one of learning in every four.
 
 ## Results
 ### Q26 (2026-11-25; R525's seen daily nets at 1x, `experiments/gap_breadth_v1/results/pair_daily_net_1x.csv`)
