@@ -139,7 +139,7 @@
 | Signal | rel W = W − la médiane des W du week-end (au moins 5 marchés) |
 | Entrée | acheter tout marché avec rel W ≤ −50 bp, vendre tout marché avec rel W ≥ +50 bp, montants égaux de chaque côté, dimanche 19:00 → 22:00 |
 | Preuve (en échantillon) | **+52,0 bp par week-end, écart-type 27,7** (A) ; +22,2 bp (B) |
-| Décision | à partir du week-end du 04-12 ; futilité à 15 ; réussite à 20 (fin avril 2027) ou 30 (juillet) |
+| Décision | à partir du week-end du 04-12 ; futilité à 15 (16 avril 2027) ; réussite à 20 (21 mai) ou 30 (20 août) |
 | Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 |
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |

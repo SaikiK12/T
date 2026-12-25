@@ -1,0 +1,9 @@
+{
+ "scripts/run_weekend_pool.py": "d6bd089e65ef558a930864a2dc7ff5a406bef9238d3756b2739d963caf582844",
+ "scripts/run_xyzbal_fwd.py": "a134009df32bbbd18602da27f63308d96642db350586870c291a7c2176d00e42",
+ "scripts/run_xyzwknd_fwd.py": "d0caa3e1a6220301f7cd663157f105ee8bba816be61e30169c0262fd4c8b7d8e",
+ "scripts/run_twin_fwd.py": "72e51eef639e367c7624e122dc52c7869677e854eecbb5bddab8f0c1878f955f",
+ "scripts/run_fund_weekend_fwd.py": "33c4872dd7d0f94178eefaa23808d51bdd39bc7b98a3e7c0566548d99b577fcd",
+ "tests/test_run_weekend_pool.py": "4012ba60f637afecfe10bfd9ba64c1b5a3afc0acefd8edd487219e3ac0e4e321",
+ "experiments/weekend_pool_v1/results/power.txt": "555500afa3b3ae90e10a31e2741f86a5cdcddec7f8c6fae7ccd59883a4423789"
+}

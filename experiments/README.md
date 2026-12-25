@@ -103,8 +103,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (351)
+## Other registered rounds (done, registered or planned) (352)
 
+- **[weekend_pool_v1](weekend_pool_v1/)** R1411, REGISTERED PENDING, 1 trial. Three frozen week-end books held together in equal amounts (shares against their median R530, near-twins R1404, leveraged funds against their share R1408): does the sum pay on week-ends from 4 December 2026 nobody has read? ([PREREG](weekend_pool_v1/PREREG.md))
 - **[letf_close_v1](letf_close_v1/)** R1410, REGISTERED PENDING, 1 trial. LETF1: Samsung and SK Hynix bet against last night's New York move from Seoul's close to the next one, 4 August to 9 November 2026, after the managers of the leveraged funds changed their rule (Zhao, arXiv 2608.03703) ([PREREG](letf_close_v1/PREREG.md), [FINDINGS](letf_close_v1/FINDINGS.md))
 - **[kraken_samsung_v1](kraken_samsung_v1/)** R1409, REGISTERED PENDING, 1 trial. SAMSUNG1: Samsung's contract sold on Kraken, whose buyers pay, and bought on trade.xyz, in when seven days of the seen gap pay the round trip; 1 October to 10 November 2026, never opened ([PREREG](kraken_samsung_v1/PREREG.md), [FINDINGS](kraken_samsung_v1/FINDINGS.md))
 - **[fund_weekend_fwd](fund_weekend_fwd/)** R1408, REGISTERED PENDING, 1 trial. FUNDWK1 and HOLI1 at recorded books: a leveraged fund against its share when New York is shut, trade.xyz and Lighter, eight pairs, closures from 13 November 2026 ([PREREG](fund_weekend_fwd/PREREG.md))

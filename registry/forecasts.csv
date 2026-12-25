@@ -890,3 +890,6 @@ F823,forecast,R1410-LINE,2026-12-25T09:54Z,R1410: next-day line on New York's ni
 F824,resolve,R1410-PAYS,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,0,GONE
 F825,resolve,R1410-GONE,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,1,gross -29.9 bp a day
 F826,resolve,R1410-LINE,2026-12-25T09:56Z,,,experiments/letf_close_v1/FINDINGS.md,0,"+0.23, t 0.8"
+F827,forecast,R1411-LOOK1-PAYS,2026-12-25T10:16Z,R1411 look 1 says PAYS,0.18,experiments/weekend_pool_v1/PREREG.md,,
+F828,forecast,R1411-PAYS,2026-12-25T10:16Z,R1411 says PAYS by its second look,0.27,experiments/weekend_pool_v1/PREREG.md,,
+F829,forecast,R1411-FADED,2026-12-25T10:16Z,R1411 says FADED at look 1 or 2,0.44,experiments/weekend_pool_v1/PREREG.md,,

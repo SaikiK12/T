@@ -1,0 +1,14 @@
+shares: 24 week-ends traded, +49.0 bp before costs (deviation 33.4)
+twins: 39 week-ends traded, +16.1 bp before costs (deviation 16.6)
+funds: 22 week-ends traded, +18.1 bp before costs (deviation 18.0)
+links on the 19 Fridays where all three traded: shares and twins -0.56, shares and funds +0.04, twins and funds -0.23
+latest sizes (shares and funds since August, twins' last 18): shares +52.3, twins +8.2, funds +12.3; Fridays at each look {1: 23, 2: 36}
+  as seen                    net +18.8 a week-end, +2.68 euros a day on 2,000: PAYS at look 1 100%, by look 2 100%; FADED 0%, 0%; UNDECIDED 0%
+  half                       net  +6.9 a week-end, +0.99 euros a day on 2,000: PAYS at look 1 62%, by look 2 92%; FADED 0%, 0%; UNDECIDED 7%
+  a quarter                  net  +1.0 a week-end, +0.14 euros a day on 2,000: PAYS at look 1 3%, by look 2 8%; FADED 34%, 41%; UNDECIDED 50%
+  costs just covered         net  +0.1 a week-end, +0.01 euros a day on 2,000: PAYS at look 1 1%, by look 2 5%; FADED 48%, 59%; UNDECIDED 36%
+  nothing                    net  -4.9 a week-end, -0.70 euros a day on 2,000: PAYS at look 1 0%, by look 2 0%; FADED 98%, 100%; UNDECIDED 0%
+  latest sizes               net +15.3 a week-end, +2.18 euros a day on 2,000: PAYS at look 1 99%, by look 2 100%; FADED 0%, 0%; UNDECIDED 0%
+  half the latest            net  +5.2 a week-end, +0.74 euros a day on 2,000: PAYS at look 1 30%, by look 2 56%; FADED 2%, 2%; UNDECIDED 43%
+  half, whole Fridays drawn  net  +5.9 a week-end, +0.85 euros a day on 2,000: PAYS at look 1 46%, by look 2 57%; FADED 0%, 0%; UNDECIDED 43%
+part of the sum's variance with no link: shares 65%, twins 16%, funds 19%

@@ -33,10 +33,10 @@
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 22 | 0 | 3 | 8 | 4 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **446** | **16** | **51** | **155** | **86** | **138** |
+| **Total** | **447** | **16** | **51** | **155** | **86** | **139** |
 
 <a id="carry"></a>
 
@@ -549,6 +549,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R933 | [`x_revdyn_v1`](../../experiments/x_revdyn_v1) | Weekly switch to the decoded strategy that is currently working (REVERSE-3): 6 frozen meta-policies (strategy… | enregistré |
 | R941 | [`x_dyn2_v1`](../../experiments/x_dyn2_v1) | DYN2: a dynamic strategy against a well-executed fixed trend, and TID13 out of time: 9 policies (CASH, BETA_L… | en cours |
 | R599 | [`four_books_v1`](../../experiments/four_books_v1) | Four frozen paper books held on the same money at fixed shares (carry Kraken + Hyperliquid 0.50, week-end vol… | enregistré |
+| R1411 | [`weekend_pool_v1`](../../experiments/weekend_pool_v1) | Three frozen week-end books held together in equal amounts (shares against their median R530, near-twins R140… | enregistré |
 
 <a id="reserved"></a>
 
