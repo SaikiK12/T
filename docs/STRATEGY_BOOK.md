@@ -151,6 +151,8 @@
 | Montants (R1416, seconde question) | la même règle avec des montants en proportion de \|rel W\| : +11,8 pb par week-end de plus sur 40 week-ends déjà vus (écart-type 18). Lu avec la réponse de R1416 ; à parts égales d'ici là |
 | Kraken | écarté pour l'instant : 26 pb aller et retour depuis août 2026, contre 5 à 8 mesurés sur trade.xyz et Lighter |
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
+| Des actions hors de la liste ([R1419](../experiments/late_hours_v1/FINDINGS.md), lu une fois le 25-12) | dix contrats jamais ouverts, mai à octobre 2026 : +56 pb par week-end avant coûts (t 2,7), +20 après (non établi), surtout sur les achats |
+| **S'essouffle-t-il ?** ([par mois](../experiments/late_hours_v1/results/by_month.txt)) | la règle de ce test, après coûts : +29 pb par week-end de mai au 11 septembre, +2 sur les huit suivants (écart −27, erreur 17 ; relu par un critique). Pas tranché : février était aussi pauvre, et la date de coupure a été choisie après avoir vu les chiffres |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 
 ### B4. trade.xyz, deux marchés presque jumeaux (R1402 historique ; R1404 papier)

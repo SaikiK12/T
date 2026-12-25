@@ -1,0 +1,28 @@
+word before costs (decides): THERE; word after costs, contracts that cost 40 bp or less: UNDECIDED
+169 contract-week-ends, 110 trades
+before costs                                                21 week-ends:  +56.2 bp (t +2.71, deviation 95), above zero 71%, worst -69, best +371, without the best +40.5
+after costs and hedge, the cheap contracts                  21 week-ends:  +20.0 bp (t +1.48, deviation 62), above zero 67%, worst -120, best +103, without the best +15.8
+slope of what follows on the relative move, all contracts: -0.46 (error 0.14); -1 gives everything back
+  before costs, without BIRD, the largest sum               21 week-ends:  +45.5 bp (t +3.78, deviation 55), above zero 76%, worst -59, best +128, without the best +41.3
+  by contract, trades and bp before costs: BB 14 +99, BIRD 15 +107, BOT 11 +29, BX 12 +8, DKNG 11 +74, EBAY 9 +25, NCLD 6 -18, SHAZ 7 +76, URNM 15 +43, ZM 10 +74
+  2026-05-01   +54.5: BIRD -179 gave +59, URNM -119 gave +50
+  2026-05-08  +128.2: URNM -75 gave +128
+  2026-05-15   -69.3: BIRD +50 gave -142, ZM -215 gave +4
+  2026-05-29  +370.8: BIRD -373 gave +1225, DKNG +270 gave +58, URNM -221 gave +53, ZM -90 gave +148
+  2026-06-05   +86.6: BB -71 gave +262, BIRD -299 gave +26, BX -157 gave -48, DKNG -189 gave +33, EBAY -190 gave +3, URNM -210 gave +56, ZM -453 gave +274
+  2026-06-12  +164.3: BB +166 gave +102, BIRD -465 gave +435, BX -103 gave -4, DKNG -205 gave +70, EBAY -182 gave +21, URNM -99 gave +362
+  2026-06-26  +117.6: BB +253 gave +106, BX -163 gave +130, EBAY +80 gave +175, URNM -187 gave +15, ZM -92 gave +162
+  2026-07-10   -44.1: BB +88 gave -26, BIRD +147 gave +16, BOT -137 gave +52, BX +54 gave -156, EBAY +61 gave -105
+  2026-07-17   +69.6: BB -262 gave +176, BIRD -322 gave -176, BOT -114 gave +150, BX -174 gave +35, DKNG -213 gave +193, URNM -154 gave +31, ZM +124 gave +78
+  2026-07-24   +85.4: BB -50 gave -75, BIRD -227 gave +85, BOT -187 gave +191, BX -225 gave +37, DKNG -222 gave +52, EBAY -218 gave +78, SHAZ -249 gave +337, URNM -297 gave +17, ZM -163 gave +47
+  2026-07-31   +11.6: BB -182 gave +122, BIRD -240 gave -14, BX -150 gave -80, DKNG -228 gave -49, URNM -206 gave -35, ZM -132 gave +125
+  2026-08-07   +27.1: BB +67 gave +71, BIRD -177 gave +3, BOT -50 gave +30, BX -94 gave +24, DKNG +108 gave -37, EBAY -118 gave -9, SHAZ -111 gave +49, URNM +127 gave +58, ZM +85 gave +54
+  2026-08-14    -6.1: BB -64 gave +69, BOT +83 gave -147, BX +59 gave +80, EBAY +70 gave -18, NCLD -176 gave -15
+  2026-08-21  +110.8: BB -212 gave +138, BIRD -241 gave +153, BX +112 gave -36, DKNG -103 gave +119, NCLD +173 gave +208, SHAZ +136 gave +263, URNM +163 gave -69
+  2026-08-28   +55.1: BB +98 gave +145, BX +61 gave +51, EBAY +97 gave +36, SHAZ -229 gave +70, URNM -101 gave -27
+  2026-09-11   +38.3: BB +139 gave +152, BOT +96 gave -26, BX +132 gave +62, DKNG -57 gave +204, SHAZ -182 gave -118, ZM +90 gave -43
+  2026-09-18   +28.4: BIRD -53 gave +25, BOT -124 gave +153, DKNG +63 gave +123, EBAY +52 gave +43, NCLD +235 gave -154, SHAZ -57 gave -21
+  2026-09-25    -0.6: BOT +74 gave -92, NCLD -54 gave +90
+  2026-10-02   -37.1: BIRD +125 gave -89, BOT -65 gave +59, DKNG -72 gave +45, NCLD +200 gave -286, URNM +53 gave +86
+  2026-10-09   +34.9: BB -139 gave +129, BIRD +117 gave +100, BOT +119 gave +14, SHAZ +63 gave -52, URNM +65 gave -17
+  2026-10-16   -45.9: BB -79 gave +15, BIRD -124 gave -97, BOT -73 gave -66, NCLD +173 gave +46, URNM -72 gave -65, ZM -86 gave -108

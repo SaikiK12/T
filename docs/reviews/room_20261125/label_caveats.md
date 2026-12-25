@@ -233,3 +233,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1415 weekend_size_fwd** (2026-12-25): no word, nothing read; its question is in R1416 (`experiments/weekend_size_fwd/results/read.txt`).
 - **R463 xyzwknd_fwd** (2026-12-25): stopped by the same clause, no word, not registered again.
 - **R1417 copper_weekend_v1** (2026-12-25): UNDECIDED (`experiments/copper_weekend_v1/FINDINGS.md:1`); goes on as R1418 on the recorded books.
+- **R1419 late_hours_v1** (2026-12-25): THERE before costs, UNDECIDED after (`experiments/late_hours_v1/FINDINGS.md:1`); mostly the bought side; same Sundays as R462.

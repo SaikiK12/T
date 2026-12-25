@@ -17,6 +17,10 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, dix actions que le test principal du week-end avait laissées de côté (R1419, [résultat](../experiments/late_hours_v1/FINDINGS.md)) : le retour y est aussi, mais les frais en mangent les deux tiers et il n'a rien donné sur les cinq derniers week-ends.** Pas de mise.
+  - **Jamais lues avant, mai à octobre 2026 :** +0,56 % par week-end avant frais, +0,20 % après (non établi). Presque tout vient des achats.
+  - **Attention pour le pari principal :** la règle testée a presque tout perdu de son gain depuis la mi-septembre : +0,02 % par week-end après frais sur huit week-ends, contre +0,29 % de mai à début septembre. Huit week-ends, c'est trop peu pour dire si c'est une pause ou la fin ([par mois](../experiments/late_hours_v1/results/by_month.txt)).
+- **25-12-2026, les quatre paris du dimanche sur un seul compte de 2 000 € ([fiche B](STRATEGY_BOOK.md)) :** environ 1,8 € par jour (erreur 0,7) sur les semaines passées de leurs lectures uniques, 1,3 en ne gardant pour les actions que les week-ends vraiment jamais lus. Rien n'est encore prouvé vers l'avant.
 - **25-12-2026, le cuivre seul, le week-end (R1417 lu, [résultat](../experiments/copper_weekend_v1/FINDINGS.md) ; R1418 figé, [page](../experiments/copper_weekend_fwd/PREREG.md)) : indécis, test sur les vrais carnets en cours.** Pas de mise avant.
   - **La règle :** le dimanche à 16:00 (New York), vendre le contrat s'il a monté de 0,2 % ou plus depuis vendredi, l'acheter s'il a baissé ; sortir à 20:00.
   - **Semaines déjà vues :** 21 paris gagnés sur 23, 1,27 par jour sur 2 000 dollars (cash 0,24). C'était le meilleur de 14 contrats, donc un chiffre flatteur.

@@ -1,0 +1,18 @@
+R462's 76, same rule, before costs, week-ends already read, by month:
+         weekends  mean  trades  abs_rel
+friday                                  
+2025-12         3  85.5       9     81.0
+2026-01         4  25.2      27     75.0
+2026-02         3  -8.4      15    119.0
+2026-03         4  35.7      46    109.0
+2026-04         3  32.3      36    103.0
+2026-05         4  26.1      72    106.0
+2026-06         3  53.0      94    119.0
+2026-07         4  26.1     132    121.0
+2026-08         4  61.1      91     90.0
+2026-09         3  17.0     102    107.0
+2026-10         5  -4.8     147     87.0
+2026-11         1  48.3      49     95.0
+May to 11 Sept 38.6 (16); from 18 Sept 8.7 (8), difference -30.0 error 18.1
+winter 33.6 17
+straight line per ten week-ends -6.2 error 6.6
