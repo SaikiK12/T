@@ -17,11 +17,15 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, le test principal du week-end repart du 11 décembre (R1416, [page](../experiments/xyzbal_fwd2/PREREG.md)) :** la plateforme a changé ce jour-là les heures de 7 des 76 contrats, et la règle écrite de R530 demandait dans ce cas de recommencer. Un seul week-end perdu, aucun résultat ouvert.
+  - **Réponses possibles :** 23 avril (arrêt), 4 juin, 27 août 2027. Chance écrite de réussite : 33 %.
+  - **Le danger nouveau :** depuis le 11 décembre une bourse privée (Bruce ATS) cote les actions américaines tout le week-end ; Robinhood veut l'ouvrir à ses clients en janvier. Une garde lit à part les week-ends d'après cette ouverture : sans gain sur ceux-là, pas de mise.
+  - **Le précédent ne dit pas que ça tue le pari :** l'or et l'argent ont un marché ouvert le week-end depuis cet été, et le retour n'y a pas disparu (16 paris seulement, donc rien de sûr).
 - **25-12-2026, « aller sur celle qui a le meilleur mois, mais quand ? » (ta question ; [livre des règles](methods/decision_rules.md), ligne 8) : lentement entre paris qui se ressemblent, jamais entre paris différents.** Premiers calculs sur des mois déjà vus.
   - **Entre douze paires payées par la même chose :** aller vers la meilleure des trois derniers mois, si son avance dépasse le coût du changement : 0,59 € par jour sur 2 000 €, contre 0,39 à parts égales (cash 0,24). Courir après la meilleure semaine : 0,21.
   - **Entre quatre paris différents** (carry, week-end, tendance, volatilité) : garder les quatre fait mieux que tout mettre sur le dernier gagnant, à secousses égales.
-- **25-12-2026, le pari du week-end : miser plus là où l'écart est plus grand (R1415, [page](../experiments/weekend_size_fwd/PREREG.md)) : figé, lu le même jour que R530** (vers le 16 avril, le 21 mai ou le 20 août 2027). Pas de mise avant.
-  - **Ce qu'on a vu sur 40 week-ends :** les grands écarts (plus de 1,5 %) rendent trois fois plus que les petits. Sur un compte de 2 000 € : 2,42 € par jour contre 2,04 à parts égales, avant de retirer ce que la chance a ajouté. Chance écrite que ce soit confirmé : 48 %.
+- **25-12-2026, le pari du week-end : miser plus là où l'écart est plus grand (R1415, [page](../experiments/weekend_size_fwd/PREREG.md)) : repris dans R1416, lu avec lui** (23 avril, 4 juin, 27 août 2027). Pas de mise avant.
+  - **Ce qu'on a vu sur 40 week-ends :** les grands écarts (plus de 1,5 %) rendent trois fois plus que les petits. Sur un compte de 2 000 € : 2,42 € par jour contre 2,04 à parts égales, avant de retirer ce que la chance a ajouté. Chance écrite que ce soit confirmé : 42 %.
   - **Kraken ne convient pas à ce pari pour l'instant ([mesure](../experiments/xyzwinter_v1/results/kraken_cost.txt)) :** 0,26 % aller et retour depuis août, 0,71 % avant. Ce qui resterait ne se distingue pas de zéro. Les prix de Kraken eux-mêmes n'ont pas été testés.
 - **25-12-2026, le droit que personne ne peut revendre, reçu avec un rachat d'entreprise (R1413, [résultat](../experiments/cvr_price_v1/FINDINGS.md)) : payant sur 23 rachats passés, fragile.** Pas de mise.
   - **La règle :** acheter l'action de la société rachetée le dernier jour, être remboursé quelques jours après, garder le droit à un supplément si le médicament réussit.
@@ -31,7 +35,7 @@
   - **Ce que ça vaudrait, sur 2 000 € :** 0,58 € par jour si la moitié du gain déjà vu est vraie (cash 0,24 €). Un cas bouge de 49 € ; le pire des cas vus aurait perdu 147 €.
   - **Pourquoi la rouvrir :** la vente sur tous les déblocages a échoué sur 57 cas réservés ; celle des gros, comparés au volume, n'avait jamais été jugée seule. Trois gros cas depuis le 3 novembre, environ 25 annoncés pour 2027. Chance écrite : 20 %.
   - **Un nouveau relevé :** le calendrier des déblocages, une copie par jour, pour ne jamais utiliser une date écrite après coup.
-- **25-12-2026, les trois petits livres du week-end lus ensemble (R1411, [page](../experiments/weekend_pool_v1/PREREG.md)) : figé, à lire le 1er juin et le 31 août 2027.** Pas de mise avant.
+- **25-12-2026, les trois petits livres du week-end lus ensemble (R1411, [page](../experiments/weekend_pool_v1/PREREG.md)) : figé, à lire après R1416, vers le 8 juin et le 31 août 2027.** Pas de mise avant.
   - **La question :** actions contre leur médiane, contrats presque jumeaux et fonds à levier contre leur action, un tiers chacun : la somme paie-t-elle ?
   - **Ce que ça vaudrait, sur 2 000 € :** 0,74 € par jour si la moitié des tailles récentes est vraie (cash 0,24 €). Chance écrite d'une réussite : 27 %.
   - **Le même jour, laissées par le calcul, sans test :** la vente des monnaies mises sous surveillance par Binance, la règle horaire qui connaît ses frais, deux contrats sur la même action, la tendance lente (mesurée sur une source plus large que la nôtre) . La vente avant un gros déblocage de jetons, elle, est rouverte (R1412, au-dessus).
@@ -58,7 +62,7 @@
 - **25-12-2026, le retour du week-end sur les contrats d'actions (R1400, [résultat](../experiments/xyzwinter_v1/FINDINGS.md), [fiche B3](STRATEGY_BOOK.md)) : il existait déjà l'hiver dernier, mais fragile. Pas de mise.**
   - **Par jour, sur 2 000 € :** 1,87 € de mai à septembre 2026 (les semaines qui ont servi à choisir la règle), 0,82 € l'hiver dernier (seize week-ends lus une fois), pire week-end −39 €. À attendre : environ la moitié du premier chiffre.
   - **Pourquoi fragile :** l'hiver, le gain disparaît quand le choix est fait quatre heures plus tôt.
-  - **Lecture qui décide :** R530, sur papier depuis le 4 décembre, premier mot après son 15e week-end (16 avril 2027), puis au 20e (21 mai) et au 30e (20 août) ; dates recomptées le 25 décembre sur son propre calendrier, qui saute les week-ends fériés. Prévision écrite : 0,40.
+  - **Lecture qui décide :** R1416 (la suite de R530), sur papier depuis le week-end du 11 décembre, premier mot après son 15e week-end (23 avril 2027), puis au 20e (4 juin) et au 30e (27 août). Prévision écrite : 0,33.
 - **25-12-2026, quatre petits livres tenus ensemble sur le même argent (POOL4, R599, [protocole](../experiments/four_books_v1/PREREG.md), [fiche K](STRATEGY_BOOK.md)) : figé, pas de mise.** Portage, achat de la volatilité le week-end, tendance lente, vente d'assurance : leurs semaines n'ont presque pas de lien.
   - **Sur des semaines déjà lues, donc trop belles :** 1,59 € par jour pour 2 000 € depuis avril 2024 aux coûts d'aujourd'hui, 0,72 € avec des coûts ordinaires ; cash 0,24 €. Pire mois −60 € et −90 €. La vente d'assurance n'y sert que couverte sur une plateforme sans frais.
   - **Deux pistes laissées le même soir :** options d'un jour (la formule de durée dit qu'une semaine est presque la meilleure durée) et contrats oui/non de Hyperliquid (carnets trop larges).

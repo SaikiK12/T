@@ -70,7 +70,7 @@ docs/                                901  reading guides, rules, method dossiers
   provenance/                        162  one provenance record per data folder
   reviews/                           561  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5346  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5348  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 182  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)

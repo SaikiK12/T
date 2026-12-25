@@ -18,7 +18,7 @@ arrivent, comment les lire, ce que tu dois faire (et ne pas faire), et comment r
 | `claude-carry-paper.yml` | Les lanes papier de carry, dont R509, R512, R514, R520 et R524, qui nourrissent les lectures de décembre | chaque heure de 00:29 à 07:29 UTC |
 | `claude-flow-paper.yml` | Les lanes papier de flux (R200, R214-R225, R448, R449, R451) | toutes les 15 minutes |
 | `claude-gatefill.yml`, `claude-usopen.yml`, `claude-usopen-dex.yml` | R498, R371 et R457 (papier) | plusieurs fois par jour |
-| `claude-xyzwknd*.yml`, `claude-ltwknd*.yml`, `claude-oilwknd.yml`, `claude-xyzbal.yml` | Les paris du week-end (R463, R467, R459, R530) : tickets le dimanche soir, score chaque matin | week-ends et matins |
+| `claude-xyzwknd*.yml`, `claude-ltwknd*.yml`, `claude-oilwknd.yml`, `claude-xyzbal.yml` | Les paris du week-end (R463, R467, R459, R530 dont R1416 lit les week-ends depuis le 11 décembre) : tickets le dimanche soir, score chaque matin | week-ends et matins |
 | `claude-pendle-recorder.yml` | Le relevé quotidien de tous les marchés Pendle (branche `claude/pendle-data`) | chaque jour à 00:41 UTC |
 | `claude-cboe-recorder.yml`, `claude-okx-recorder.yml`, `claude-xyz-books.yml`, `claude-cuho-recorder.yml`, `claude-futroll-recorder.yml`, `claude-hlvaults-recorder.yml` | Les enregistreurs de données (options Cboe, OKX, carnets xyz, contrats, coffres Hyperliquid) | de chaque 20 min à chaque semaine |
 | `claude-asiaclose-c.yml`, `claude-tltcarry.yml`, `claude-hip3carry.yml`, `claude-futroll.yml`, `claude-xvroll.yml` | Des lectures datées de 2027 (R469, R474, R479, R480, R482) | février, mai et novembre 2027 |

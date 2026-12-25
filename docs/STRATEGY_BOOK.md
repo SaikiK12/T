@@ -131,7 +131,7 @@
 | Décision | arrêt pour futilité à 15 week-ends tradés ; réussite possible à 20 ou 30 week-ends |
 | Maillon faible | prix de dernière transaction (rebond acheteur-vendeur) ; l'effet peut disparaître des mois entiers (C) |
 
-### B3. trade.xyz, version équilibrée (R530 papier)
+### B3. trade.xyz, version équilibrée (R1416 papier, suite de R530)
 | Champ | Valeur |
 |---|---|
 | **Par jour, sur 2 000 €** (45 week-ends par an, une action au plus 15 % du capital, prix du premier échange après l'heure, coûts de 7,85 pb) | **1,87 €** de mai à septembre 2026, les semaines qui ont servi à choisir la règle ; **0,82 €** l'hiver dernier. À attendre : environ la moitié du premier chiffre. Retirer jusqu'à 0,24 € si l'argent dort sur la plateforme. Pire week-end −39 € |
@@ -139,9 +139,11 @@
 | Signal | rel W = W − la médiane des W du week-end (au moins 5 marchés) |
 | Entrée | acheter tout marché avec rel W ≤ −50 bp, vendre tout marché avec rel W ≥ +50 bp, montants égaux de chaque côté, dimanche 19:00 → 22:00 |
 | Preuve (en échantillon) | **+52,0 bp par week-end, écart-type 27,7** (A) ; +22,2 bp (B) |
-| Décision | à partir du week-end du 04-12 ; futilité à 15 (16 avril 2027) ; réussite à 20 (21 mai) ou 30 (20 août) |
-| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 |
-| Montants (R1415, figé le 25-12) | la même règle avec des montants en proportion de \|rel W\| : +11,8 pb par week-end de plus sur 40 week-ends déjà vus (écart-type 18). Lu le jour où R530 a son dernier mot ; à parts égales d'ici là |
+| Décision | **R1416 ([page](../experiments/xyzbal_fwd2/PREREG.md))**, la même règle comptée depuis le week-end du 11-12, parce que la plateforme a changé les heures de sept contrats ce jour-là ; arrêt possible à 15 week-ends (23 avril 2027) ; réussite à 20 (4 juin) ou 30 (27 août) |
+| Ce qui peut le tuer | depuis le 11-12, une bourse privée (Bruce ATS) cote les actions américaines tout le week-end ; Robinhood veut l'ouvrir à ses clients en janvier. Une garde lit à part les week-ends d'après cette ouverture : sans gain sur ceux-là, pas de mise |
+| Combien d'argent il peut porter | les coûts relevés n'auraient pas arrêté une mise bien plus grosse que 2 000 (8,7 pb du capital par jour à 2 000 dollars, 6,5 à 100 000, sur 40 week-ends déjà lus ; la moitié si la moitié du gain est vraie), à condition que nos ordres n'aient pas bougé les prix, ce qu'aucun historique ne montre |
+| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 ; 0,33 depuis l'ouverture de Bruce ATS |
+| Montants (R1416, seconde question) | la même règle avec des montants en proportion de \|rel W\| : +11,8 pb par week-end de plus sur 40 week-ends déjà vus (écart-type 18). Lu avec la réponse de R1416 ; à parts égales d'ici là |
 | Kraken | écarté pour l'instant : 26 pb aller et retour depuis août 2026, contre 5 à 8 mesurés sur trade.xyz et Lighter |
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
