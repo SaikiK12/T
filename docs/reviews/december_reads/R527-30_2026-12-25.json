@@ -1,0 +1,12 @@
+{
+ "rid": "R527-30",
+ "utc": "2026-12-25T16:52:38Z",
+ "command": "scripts/read_gap3_fast_30d.py",
+ "scored_days": null,
+ "verdict": "PASS",
+ "report": {
+  "common_scored_days": 30,
+  "look": 30,
+  "verdict": "PASS"
+ }
+}
