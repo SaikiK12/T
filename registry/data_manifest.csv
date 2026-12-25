@@ -93,3 +93,4 @@ data/xyz_4h,REFETCH,python scripts/run_xyzwinter.py fetch; python experiments/xy
 data/fx_perps,REFETCH,python scripts/fetch_fx_perps.py,docs/provenance/fx_perps.json,"Candles of currency contracts that trade through the week-end on Bitfinex, Kraken, Lighter and trade.xyz, to 2026-09-30 (R1401)."
 data/twin_perps,REFETCH,python scripts/run_twin_weekend.py fetch,docs/provenance/twin_perps.json,"Candles of near-twin contracts on trade.xyz (four hours) and Lighter (one hour), listing to 2026-11-09 (R1402)."
 data/twin_perps_1h,REFETCH,python experiments/twin_weekend_fwd2/results/hours.py,docs/provenance/twin_perps_1h.json,"Hourly candles of eight trade.xyz contracts, 2026-05-30 to 2026-09-28 (R1404's look at weeks already read); the venue keeps 5,000 hours only."
+data/two_clocks,REFETCH,python scripts/run_two_clocks.py fetch,docs/provenance/two_clocks.json,"Four-hour candles and hourly payments of xyz:SKHX, SKHY, EWY, SMSN, listing to 2026-09-29 (R1405)."

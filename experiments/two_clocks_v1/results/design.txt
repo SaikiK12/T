@@ -1,0 +1,10 @@
+SKHY: 28 trades from 2026-07-30 to 2026-09-23; distance in size: mean 62, middle 58, largest 166 bp; what follows, in size: mean 50 bp; cost 3.05 bp; payments in size 2.4 bp; hours with a payment 8 to 8
+EWY: 92 trades from 2026-03-18 to 2026-09-29; distance in size: mean 66, middle 53, largest 299 bp; what follows, in size: mean 56 bp; cost 3.69 bp; payments in size 3.5 bp; hours with a payment 8 to 8
+nights with a trade 103, weeks 29; both pairs the same night 17
+0% of the distance given back:  -3.6 bp a night after costs (error 6.8); PAYS 2%, RETURNS 3%, UNDECIDED 83%, ABSENT 13%
+5% of the distance given back:  +0.2 bp a night after costs (error 6.9); PAYS 6%, RETURNS 7%, UNDECIDED 82%, ABSENT 5%
+10% of the distance given back:  +2.9 bp a night after costs (error 6.9); PAYS 12%, RETURNS 11%, UNDECIDED 75%, ABSENT 2%
+15% of the distance given back:  +7.0 bp a night after costs (error 6.7); PAYS 25%, RETURNS 18%, UNDECIDED 56%, ABSENT 1%
+20% of the distance given back: +10.0 bp a night after costs (error 6.9); PAYS 38%, RETURNS 21%, UNDECIDED 41%, ABSENT 0%
+30% of the distance given back: +17.1 bp a night after costs (error 6.9); PAYS 77%, RETURNS 14%, UNDECIDED 9%, ABSENT 0%
+50% of the distance given back: +30.5 bp a night after costs (error 7.3); PAYS 100%, RETURNS 0%, UNDECIDED 0%, ABSENT 0%

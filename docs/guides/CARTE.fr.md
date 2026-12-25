@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [Portage de financement crypto entre plateformes](#carry) | 115 | 9 | 8 | 21 | 41 | 36 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
-| [Autour de l'heure de paiement du financement](#settle) | 10 | 0 | 3 | 5 | 2 | 0 |
+| [Autour de l'heure de paiement du financement](#settle) | 11 | 0 | 3 | 5 | 2 | 1 |
 | [Événements et annonces](#events) | 32 | 1 | 3 | 14 | 4 | 10 |
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **439** | **16** | **51** | **155** | **85** | **132** |
+| **Total** | **440** | **16** | **51** | **155** | **85** | **133** |
 
 <a id="carry"></a>
 
@@ -205,6 +205,7 @@ Encaisser le financement juste avant et après l'heure où il est payé. Quelque
 | R364 | [`settlelit_fwd`](../../experiments/settlelit_fwd) | R363's Lighter settlement scalp forward on paper: Binance's live predicted rate at T-1h+20s vs Lighter's last… | en cours |
 | R387 | [`settlelit_1h_v1`](../../experiments/settlelit_1h_v1) | M460: R363's Lighter settlement scalp (enter before T, cover T+1 min, against the side that received Binance'… | nul |
 | R388 | [`forcedswitch_v1`](../../experiments/forcedswitch_v1) | Binance forced hourly switch as a natural experiment: post-rule switch prints vs pre-rule prints (M461) | nul |
+| R1405 | [`two_clocks_v1`](../../experiments/two_clocks_v1) | TWOCLK1: the distance that opens during New York's day between a Seoul contract and its New York line on trad… | enregistré |
 
 <a id="events"></a>
 

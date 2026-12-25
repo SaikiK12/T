@@ -858,3 +858,6 @@ F802,resolve,R1402-RETURNS,2026-12-25,R1402 read,,experiments/twin_weekend_v1/FI
 F803,forecast,R1403-PAYS,2026-12-25T03:55Z,"R1403 says PAYS at one of its three looks (2027-02-09, 05-11, 08-10)",0.34,experiments/twin_weekend_fwd/PREREG.md,,"family calendar 14%; lifted by the return sitting in the hour of the reopening on pairs read separately; against: fades, a cut after a read"
 F804,void,R1403-PAYS,2026-12-25,,,experiments/twin_weekend_fwd/NOTES.md,,R1403 withdrawn before any read; the same forecast stands for R1404 as F805
 F805,forecast,R1404-PAYS,2026-12-25T04:05Z,"R1404 says PAYS at one of its three looks (2027-02-09, 05-11, 08-10)",0.34,experiments/twin_weekend_fwd2/PREREG.md,,as F803
+F806,forecast,R1405-PAYS,2026-12-25T06:40Z,R1405 says PAYS,0.17,experiments/two_clocks_v1/PREREG.md,,
+F807,forecast,R1405-PAYS-OR-RETURNS,2026-12-25T06:40Z,R1405 says PAYS or RETURNS,0.24,experiments/two_clocks_v1/PREREG.md,,
+F808,forecast,R1405-ABSENT,2026-12-25T06:40Z,R1405 says ABSENT,0.08,experiments/two_clocks_v1/PREREG.md,,

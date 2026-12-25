@@ -1,0 +1,60 @@
+{
+"folder": "data/two_clocks",
+"source": "Hyperliquid public API, candleSnapshot 4h and fundingHistory, xyz:SKHX SKHY EWY SMSN, to 2026-09-29",
+"script": "scripts/run_two_clocks.py",
+"recorded_utc": "2026-12-25T06:20:16Z",
+"excluded": [],
+"files": 8,
+"bytes": 608532,
+"combined_sha256": "4c4a0b4646312e1991c7bfadb6a2d7484ebd46d43236fe755a62deb70efbb874",
+"subfolders": {
+".": {
+"files": 8,
+"bytes": 608532
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "EWY.csv",
+"bytes": 47171,
+"sha256": "a3c2559fda1a1aad669ab3cd9a4fc27c0b58b8e727c729277f054a1bd4087182"
+},
+{
+"path": "EWY_paid.csv",
+"bytes": 125937,
+"sha256": "7516010790e314b38c4f732670bf15dbb403406cb590b991e515bc5d28e11e87"
+},
+{
+"path": "SKHX.csv",
+"bytes": 48909,
+"sha256": "0f2cfae5bb911619297bdabccef4347d2cbe0600b6c97d0e8db3c48152c7758c"
+},
+{
+"path": "SKHX_paid.csv",
+"bytes": 134398,
+"sha256": "0fd296c9360f36de729235ed5bac05d859c7da47ae5d362cd736fd34efb3525d"
+},
+{
+"path": "SKHY.csv",
+"bytes": 18241,
+"sha256": "ee0f688bd294d0861c48f4b353e9452620a274df8618bb2668c35b149abd9087"
+},
+{
+"path": "SKHY_paid.csv",
+"bytes": 50415,
+"sha256": "6fd51bd526298fb333fe8892280beb6e7ed9608c71b7782bd077a713c9580ce1"
+},
+{
+"path": "SMSN.csv",
+"bytes": 48842,
+"sha256": "4d4ca635a0a34086083839fdf704db32287df4da0bb8f986f53e3f3dd4db2f36"
+},
+{
+"path": "SMSN_paid.csv",
+"bytes": 134619,
+"sha256": "3f23ae58ed8b6f86cae0649161855bd6047e2351541e10890c034d5e5d34c1a0"
+}
+]
+}
