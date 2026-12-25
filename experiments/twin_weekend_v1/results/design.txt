@@ -1,0 +1,36 @@
+THE SUMMER, 24 week-ends (the look that wrote the rule)
+after costs, from the next trade (decides)            24 week-ends:   +7.1 bp (t +3.85, deviation 9), above zero 75%, worst -7, best +30, without the best +6.1
+before costs, from the next trade (decides)           24 week-ends:  +10.3 bp (t +5.30, deviation 10), above zero 88%, worst -5, best +34, without the best +9.3
+before costs, from the last trade                     24 week-ends:  +10.9 bp (t +5.65, deviation 9), above zero 88%, worst -5, best +34, without the best +9.9
+costs twice                                           24 week-ends:   +3.8 bp (t +2.15, deviation 9), above zero 58%, worst -9, best +26, without the best +2.8
+skew of the week-ends after costs +0.63, best share of the total 18%
+  S&P / Nasdaq, after costs                           17 week-ends:   +3.3 bp (t +2.04, deviation 7), above zero 76%, worst -11, best +18, without the best +2.4
+    S&P / Nasdaq: the gap                             24 week-ends, deviation   12 bp, share given back +0.48 (error 0.11)
+    S&P / Nasdaq: the common move                     24 week-ends, deviation   48 bp, share given back +0.16 (error 0.18)
+  WTI / Brent, after costs                            19 week-ends:   +9.5 bp (t +2.23, deviation 19), above zero 63%, worst -21, best +43, without the best +7.7
+    WTI / Brent: the gap                              24 week-ends, deviation   23 bp, share given back +0.57 (error 0.16)
+    WTI / Brent: the common move                      24 week-ends, deviation  287 bp, share given back -0.02 (error 0.10)
+  gold / silver, after costs                          21 week-ends:   +7.2 bp (t +2.15, deviation 15), above zero 71%, worst -13, best +45, without the best +5.3
+    gold / silver: the gap                            24 week-ends, deviation   13 bp, share given back +0.97 (error 0.20)
+    gold / silver: the common move                    24 week-ends, deviation   42 bp, share given back -0.44 (error 0.38)
+  platinum / palladium, after costs                   11 week-ends:  +15.4 bp (t +1.33, deviation 39), above zero 64%, worst -32, best +98, without the best +7.2
+    platinum / palladium: the gap                     24 week-ends, deviation   38 bp, share given back +0.66 (error 0.12)
+    platinum / palladium: the common move             24 week-ends, deviation   65 bp, share given back -0.06 (error 0.28)
+  euro / yen, after costs                              7 week-ends:   +4.5 bp (t +1.68, deviation 7), above zero 71%, worst -7, best +14, without the best +3.0
+    euro / yen: the gap                               24 week-ends, deviation    8 bp, share given back +0.71 (error 0.18)
+    euro / yen: the common move                       24 week-ends, deviation   14 bp, share given back +0.36 (error 0.14)
+without one pair, the lowest mean after costs         24 week-ends:   +5.3 bp (t +2.53, deviation 10), above zero 67%, worst -11, best +32, without the best +4.2
+  to 3 July                                           12 week-ends:   +9.6 bp (t +3.55, deviation 9), above zero 83%, worst -3, best +30, without the best +7.8
+  from 10 July                                        12 week-ends:   +4.5 bp (t +1.92, deviation 8), above zero 67%, worst -7, best +17, without the best +3.3
+  S&P / Nasdaq: traded from Sunday 20:00 to Monday 00:00 UTC, median, million dollars: SP500 43.12, XYZ100 53.53
+  WTI / Brent: traded from Sunday 20:00 to Monday 00:00 UTC, median, million dollars: CL 63.03, BRENTOIL 30.82
+  gold / silver: traded from Sunday 20:00 to Monday 00:00 UTC, median, million dollars: GOLD 6.40, SILVER 25.48
+  platinum / palladium: traded from Sunday 20:00 to Monday 00:00 UTC, median, million dollars: PLATINUM 0.43, PALLADIUM 0.04
+  euro / yen: traded from Sunday 20:00 to Monday 00:00 UTC, median, million dollars: EUR 0.32, JPY 0.58
+control: the same a day earlier, before costs         23 week-ends:   +0.3 bp (t +0.27, deviation 6), above zero 52%, worst -10, best +16, without the best -0.4
+
+unread: 26 week-ends with prices, gold / silver 20, platinum / palladium 12, WTI / Brent 12, S&P / Nasdaq 10, euro / yen 6
+100% of the return is real: PAYS 88%, RETURNS 11%, UNDECIDED 1%, ABSENT 0%
+50% of the return is real: PAYS 17%, RETURNS 35%, UNDECIDED 48%, ABSENT 1%
+25% of the return is real: PAYS 2%, RETURNS 12%, UNDECIDED 77%, ABSENT 8%
+0% of the return is real: PAYS 0%, RETURNS 2%, UNDECIDED 70%, ABSENT 28%

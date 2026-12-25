@@ -1,0 +1,10 @@
+{
+ "scripts/run_twin_weekend.py": "3c43a8fc7409dea6c79caa60e820a6309b07e5839c89e03ae3e4f5db3db1de8c",
+ "scripts/fetch_fx_perps.py": "c474bb39f22b7e1924b6743ca4efcfa4f59465240dbe420b2bb720e9d0fc1eff",
+ "tests/test_run_twin_weekend.py": "032810442b5585a40c3d58b0adc3c5b0e3d9563201390ae3ee8c45f447338b13",
+ "experiments/twin_weekend_v1/results/design.txt": "6bc5c894d0abf47d2b4a0e7e7b1b3446785e79a2eed23e3af1b2180b6b22e09c",
+ "experiments/twin_weekend_v1/results/costs.py": "0e87e5109541e5dfbaa4aa78a9a4e01eb948f1fb61d5803a102d202ca80731bb",
+ "experiments/twin_weekend_v1/results/costs.txt": "4cef1439b52adbc575b6bfe3163a342aab862193c7897bcbf62e959e350ff9ea",
+ "experiments/twin_weekend_v1/results/looks.py": "ea8935bf3e4c64e50b34afb4f8d0fcdd11990aee466a25a378c1b0a1253dcd98",
+ "experiments/twin_weekend_v1/results/looks.txt": "cd2673fc24792be850c6af62b620ad73b9e8968b4e04b70aa3f0a4aadb902b55"
+}

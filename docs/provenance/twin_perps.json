@@ -1,0 +1,100 @@
+{
+"folder": "data/twin_perps",
+"source": "https://api.hyperliquid.xyz/info, https://mainnet.zklighter.elliot.ai (candles; public)",
+"script": "scripts/run_twin_weekend.py",
+"recorded_utc": "2026-12-25T03:37:58Z",
+"excluded": [],
+"files": 16,
+"bytes": 2263018,
+"combined_sha256": "374b707cd6f432362264d3c6f0add873849e26e0a1f65244c8ccc9cf8e235da5",
+"subfolders": {
+".": {
+"files": 16,
+"bytes": 2263018
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "lighter_BRENTOIL.parquet",
+"bytes": 181346,
+"sha256": "bc26e58a103249f7ca93f6d6ce18717013a284d8e1f25180b41bb58f831f88be"
+},
+{
+"path": "lighter_WTI.parquet",
+"bytes": 250893,
+"sha256": "ba936174b7745d4d0582444fb659d3d7fcb72d62f0126ce4e131308e3621c9ab"
+},
+{
+"path": "lighter_XAG.parquet",
+"bytes": 397694,
+"sha256": "25f5f994f8c6190d6dd8c57e3e67dd0d15c416daac8332819cf5635d708cbe54"
+},
+{
+"path": "lighter_XAU.parquet",
+"bytes": 366446,
+"sha256": "799c0e28c7d54f2eeac7ea0f1188af7f77264281f00c0a4ee3614fab4bb0392c"
+},
+{
+"path": "lighter_XPD.parquet",
+"bytes": 190215,
+"sha256": "e9bc72ec29017aefe0bde3615b3cccf26974e2c19429925e9d71704890049462"
+},
+{
+"path": "lighter_XPT.parquet",
+"bytes": 202887,
+"sha256": "e775402abde719da70cc4f6986d939f0a285de011bb951d6ce9e25079ec24a6e"
+},
+{
+"path": "xyz_BRENTOIL.parquet",
+"bytes": 61757,
+"sha256": "9ea3d0cd8013f646cca58cb2ccca3c5a2f64f4ac18785a8fad09251e16cac4ec"
+},
+{
+"path": "xyz_CL.parquet",
+"bytes": 77932,
+"sha256": "b073eefb80757a4928d7f6dec9c0be5d8ba2f8f340f46b68eabaa9e8e376c7e6"
+},
+{
+"path": "xyz_EUR.parquet",
+"bytes": 59557,
+"sha256": "1d48cb7a343898372568eebcc5926127d7197ee7361e100623ae099c8beb7ace"
+},
+{
+"path": "xyz_GOLD.parquet",
+"bytes": 75249,
+"sha256": "20e8c9b5700e5cfe838d21ce2497257d7ab494f33422aba3c2dd4cd8cc08bbc7"
+},
+{
+"path": "xyz_JPY.parquet",
+"bytes": 53118,
+"sha256": "44271b999fcae868e7a3a3db12991fa294549488910c5faf41d10021e9205d0a"
+},
+{
+"path": "xyz_PALLADIUM.parquet",
+"bytes": 55717,
+"sha256": "40aa3926a2a5ed8dc467bb90505f02a30fe2e7f2a52752d2c64bcfc51ad55f43"
+},
+{
+"path": "xyz_PLATINUM.parquet",
+"bytes": 65543,
+"sha256": "9d8cb0e16937d3176348752d739ccb22d3533ca9cf6166899b7b2428b518ca48"
+},
+{
+"path": "xyz_SILVER.parquet",
+"bytes": 79848,
+"sha256": "d2df223f03c1efbda5a15de89afcc174f141245e48a1b2ae02d12f14d35afb19"
+},
+{
+"path": "xyz_SP500.parquet",
+"bytes": 55731,
+"sha256": "70b47b7d654dcb6b293a6c8f2549024ddfcfa9a6b09d8904b1b0bc8bf4e44424"
+},
+{
+"path": "xyz_XYZ100.parquet",
+"bytes": 89085,
+"sha256": "39eb9d945f286ecdd216f445551b91082078cf5695eb19f439440c3e96b53838"
+}
+]
+}
