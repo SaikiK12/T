@@ -61,24 +61,53 @@
   "v4_log_scan": "INCOMPLETE: cf 200 windows of 800 blocks + mev 84 windows of 10,000 blocks; hook pools outside them unknown"
  },
  "requests_by_host_step": {
+  "cryptobriefing.com|docs_ext": 1,
+  "daotimes.com|docs_ext": 1,
+  "docs.eigencloud.xyz|docs_ext": 1,
+  "docs.mantle.xyz|docs_ext": 1,
+  "docs.puffer.fi|docs_ext": 1,
+  "docs.stakewise.io|docs_ext": 1,
+  "docs.swellnetwork.io|docs_ext": 1,
+  "help.coinbase.com|docs_ext": 1,
+  "help.lido.fi|docs_ext": 1,
   "https://cloudflare-eth.com|deploys": 112,
   "https://cloudflare-eth.com|discover": 176,
+  "https://cloudflare-eth.com|events": 48,
   "https://cloudflare-eth.com|fluid": 7,
   "https://cloudflare-eth.com|logs": 26,
+  "https://cloudflare-eth.com|paths_probe": 2,
   "https://cloudflare-eth.com|quotes_ext": 360,
   "https://cloudflare-eth.com|rank": 8,
   "https://cloudflare-eth.com|retry": 19,
+  "https://cloudflare-eth.com|rseth_drain": 1,
+  "https://cloudflare-eth.com|state": 324,
+  "https://cloudflare-eth.com|transitions": 96,
   "https://cloudflare-eth.com|wrappers": 1,
   "https://eth.drpc.org|probe": 3,
   "https://eth.drpc.org|xcheck_ext": 24,
-  "https://rpc.mevblocker.io|logs": 93
+  "https://rpc.mevblocker.io|logs": 93,
+  "kelp.gitbook.io|docs_ext": 1,
+  "web.archive.org|docs_ext": 5,
+  "www.staderlabs.com|docs_ext": 1
  },
  "status_by_host": {
-  "https://cloudflare-eth.com|200": 703,
+  "cryptobriefing.com|200": 1,
+  "daotimes.com|403": 1,
+  "docs.eigencloud.xyz|403": 1,
+  "docs.mantle.xyz|404": 1,
+  "docs.puffer.fi|404": 1,
+  "docs.stakewise.io|404": 1,
+  "docs.swellnetwork.io|404": 1,
+  "help.coinbase.com|403": 1,
+  "help.lido.fi|200": 1,
+  "https://cloudflare-eth.com|200": 1174,
   "https://cloudflare-eth.com|429": 6,
   "https://eth.drpc.org|200": 27,
   "https://rpc.mevblocker.io|200": 84,
-  "https://rpc.mevblocker.io|504": 9
+  "https://rpc.mevblocker.io|504": 9,
+  "kelp.gitbook.io|404": 1,
+  "web.archive.org|200": 5,
+  "www.staderlabs.com|404": 1
  },
  "quotes": {
   "rows": 17320,
@@ -110,6 +139,14 @@
    "bytes": 14889,
    "sha256": "60ebbc07bbdd7673709ec4fb5e30a3756b940fbc3ec6b5a360c8f9dc72305bc4"
   },
+  "docs_index_ext.csv": {
+   "bytes": 4760,
+   "sha256": "98dccef12f6cd63743f02165acba093a6bfa941451f5ed852b3b5f5db69d3b40"
+  },
+  "events.json": {
+   "bytes": 7353,
+   "sha256": "8165eb9ee109eb97edb984c7c351d6d53a5fae797ce5ce01416792f2b676c2f5"
+  },
   "logs_cf.jsonl": {
    "bytes": 17691,
    "sha256": "696aca02fa2055290c61873e963510adce136d2b0beb9e2f125195102f84af58"
@@ -119,8 +156,8 @@
    "sha256": "74042f67765e56e767eef5d00d32e1fc5673be18339c90d0d561f9577442ed52"
   },
   "manifest.jsonl": {
-   "bytes": 1176489,
-   "sha256": "b5ae50594260ada95498c20bcf2c7b038ad03596a5827bb0c1dfb9a7b4bc5dd4"
+   "bytes": 2215643,
+   "sha256": "424a4f088ae23083ae9d0f5bfef739b9bdc5ed5d08a70adef7764eb87581c8b8"
   },
   "pool_rank_ext.csv": {
    "bytes": 98593,
@@ -158,9 +195,89 @@
    "bytes": 53379,
    "sha256": "78f74e1f7ea79fd36fba02c965928a0b27b1fdc8883503fa39b5b9eda3a5d91e"
   },
+  "raw/docs/coinbase_cbeth_faq.gz": {
+   "bytes": 2934,
+   "sha256": "1b9ecb7a39c73bbc8c7f6bd2d8b4f7797ec1cd98320eacb2793c6406429e7d69"
+  },
+  "raw/docs/credshields_kelp_incident.gz": {
+   "bytes": 31167,
+   "sha256": "e70d3b70941b5152d9151f5ec8e446e68f38b8cde7c2e93375e09fa2e41723b7"
+  },
+  "raw/docs/cryptobriefing_rseth_recovery.gz": {
+   "bytes": 51977,
+   "sha256": "25d7d969d114129ca88c5608f8237a8fac29fb6ee53e11dead731bc80b81515a"
+  },
+  "raw/docs/daotimes_rseth_withdrawals.gz": {
+   "bytes": 3028,
+   "sha256": "af11f7c2113a2347eb5318c08ae3f50bd1e7149b745a3edd2b0db59c4351ab51"
+  },
+  "raw/docs/eigenlayer_withdrawal_delay.gz": {
+   "bytes": 2941,
+   "sha256": "4b21d5585771d7eeee003cbf94f499b973ecb5b08ced405add487ea8d7630dcb"
+  },
+  "raw/docs/etherfi_faq.gz": {
+   "bytes": 48129,
+   "sha256": "d5c07932e3abb74a04d2710fde9f0727555e944daf04f613e97a1e9b55553c4e"
+  },
+  "raw/docs/fluid_contracts_protocols_dex_errorTypes.sol": {
+   "bytes": 8882,
+   "sha256": "b98f8b1c821f59011e359e210c155027ec6f28f95e6dbbc4e22ac165a7d59f3f"
+  },
+  "raw/docs/fluid_contracts_protocols_dex_poolT1_errorTypes.sol": {
+   "bytes": 14,
+   "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+  },
   "raw/docs/fluid_deployments.md": {
    "bytes": 1838803,
    "sha256": "b787ebf5ecfa4989bcdc4f370f840dc556d550fc8f496f06e57fe464e1e6c91c"
+  },
+  "raw/docs/fluid_dex_poolT1_main.sol": {
+   "bytes": 51231,
+   "sha256": "ffa6c6af2b758e1ec31898aac6f9a5fc3f496e43ebd2b506f183eff0891774a7"
+  },
+  "raw/docs/kelp_docs_home.gz": {
+   "bytes": 922,
+   "sha256": "f6b08763cfe1b01acb0da1983bcc811a05c68657bca42e747070f0f0c3b6b6b4"
+  },
+  "raw/docs/kelp_withdrawals.gz": {
+   "bytes": 60,
+   "sha256": "6e94580ffdce876b66eab93e930b7a7c4f3190952fd90fd111ad5a2cca9a775c"
+  },
+  "raw/docs/lido_withdrawals_faq.gz": {
+   "bytes": 22109,
+   "sha256": "9cd6f630df607f9c516f6294878808d592ca2e80f77ff229ced75efaef47a918"
+  },
+  "raw/docs/mantle_meth_unstake.gz": {
+   "bytes": 40378,
+   "sha256": "8e8bcc4c93b82e2fc05466377724797796cb3607e7fac91e205d8c29eb3de45b"
+  },
+  "raw/docs/puffer_withdrawals.gz": {
+   "bytes": 2769,
+   "sha256": "b3f8646e0ea8c12c0f426a32f7680810d71c2c987dddc303d87e428c33cc8585"
+  },
+  "raw/docs/renzo_withdrawals.gz": {
+   "bytes": 27602,
+   "sha256": "7e301ca115102a0e2060808314fa3f8e709c18ac450ab8107033528d2059c904"
+  },
+  "raw/docs/rocketpool_staking.gz": {
+   "bytes": 5368,
+   "sha256": "4301b8931c8404c59ad628a4f85ae300a1afa84500a886ac9e30f93c9e607bfe"
+  },
+  "raw/docs/stader_withdrawal.gz": {
+   "bytes": 11168,
+   "sha256": "d7e98eed37afa0c4711dd0ba766eb5c6289f189e69c36ed6694c878c221843bf"
+  },
+  "raw/docs/stakewise_osETH.gz": {
+   "bytes": 3554,
+   "sha256": "8cd375fb8c3886a29930c2d86ad758f2731e9b23d70e6009bc9d7fc5d8503394"
+  },
+  "raw/docs/swell_rsweth_withdrawals.gz": {
+   "bytes": 10715,
+   "sha256": "f7ef846dd73a86459da90ee8b01c931ae02e7048659e86f933820ae57d961d23"
+  },
+  "raw/events_cf.jsonl.gz": {
+   "bytes": 236838,
+   "sha256": "0777659a900fa69f5d444ee229a04d3d24433d58e4601dc6f193f0926c569bcf"
   },
   "raw/fluid_cf.jsonl.gz": {
    "bytes": 13642,
@@ -173,6 +290,10 @@
   "raw/logs_mev.jsonl.gz": {
    "bytes": 69689,
    "sha256": "e79aecc0094a98d58931fe69df31bdb91a22e3da81a1a219f70004beac0cfc7e"
+  },
+  "raw/paths_probe_cf.jsonl.gz": {
+   "bytes": 2408,
+   "sha256": "ca6c30a3a738ba2c31e2a1cdc35bf2a3e8787183a78ba70a171ba58314628ec5"
   },
   "raw/probe_drpc.jsonl.gz": {
    "bytes": 1164,
@@ -190,6 +311,18 @@
    "bytes": 26940,
    "sha256": "debb39246fac22bdbf7d78e733d8dba348ee868c878a477140cd7066561b8e41"
   },
+  "raw/rseth_drain_cf.jsonl.gz": {
+   "bytes": 11594,
+   "sha256": "2cfb93f264ebdf6bdc09b5e794f9adec3de0dd5fefd0a7a1c14b3e74f1438f87"
+  },
+  "raw/state_cf.jsonl.gz": {
+   "bytes": 1078777,
+   "sha256": "858340a9d8e8fded0b0eb0f6feb0f8c2d32c43fc9a197a5f4468166927086a7f"
+  },
+  "raw/transitions_cf.jsonl.gz": {
+   "bytes": 523262,
+   "sha256": "267a3b0e8452528cc454e7bb8807bc56ee6ccabf89dd9b1ff7141caec58c5176"
+  },
   "raw/wrappers_cf.jsonl.gz": {
    "bytes": 2084,
    "sha256": "993991ce10e7aa6335744d3d549d03830b55f4deb413ced4b12505423e77a737"
@@ -198,15 +331,43 @@
    "bytes": 23801,
    "sha256": "4abdfa0b56d3a7156949e5fcbae2c228c8f78e21e0ef7183c47f567dc870487f"
   },
+  "redemption_paths_verified.csv": {
+   "bytes": 28540,
+   "sha256": "d6666d1ce0e01ecc2c642cf2fdac93ce04d9fbc3ab537512a7414416e269679b"
+  },
   "selection_ext.json": {
    "bytes": 8304,
    "sha256": "f18c0eccffe0c17e916f25c0c1c3a5f4033fd93a9e2e05af9fbde46914535195"
+  },
+  "state_daily.csv": {
+   "bytes": 194173,
+   "sha256": "e72cedefd4cbda9c86b3d190450f330a5458dcb4b419791c5c1e3df8b7eaccd3"
+  },
+  "state_raw.jsonl": {
+   "bytes": 14276478,
+   "sha256": "2923d80b4dc15b3791ccf9df3cc45e9b3f9d87d32bac53876eaa4a3558a3e1d4"
+  },
+  "state_raw_v1.jsonl": {
+   "bytes": 11859646,
+   "sha256": "8cf318200abc9b72560a336eb4959553b1f72b9d939f9cdc3c346303eb3ad6a8"
+  },
+  "state_transitions.csv": {
+   "bytes": 9574,
+   "sha256": "1e22db61e79432e90e2caeedef641f40f98b92b04086f4a91065989b539decd7"
   },
   "xcheck_ext.json": {
    "bytes": 162,
    "sha256": "a50fd90348ca4074b46edb3aed9ab1abf89f06c1c080ed8aa8fb963583add1fd"
   }
  },
- "combined_sha256": "b5e364ce2a149a4bb613c6b23bfe953bbd73bb114143275b6ca1cb11bc6e4074",
- "status": "PARTIAL (task 3 redemption-path verification not done; v4 log scan incomplete; Balancer V3 boosted pools not quoted)"
+ "combined_sha256": "4fe1db798dd9da53c90b43e28cba2d50d3e809662e36bd1eee7da075515cd472",
+ "status": "COMPLETE for tasks 1-5 with gaps: v4 Initialize log scan incomplete, Balancer V3 boosted pools not quoted, 11 redemption facts unverified",
+ "updated_utc": "2026-12-25T00:08:03Z",
+ "task3": {
+  "table": "redemption_paths_verified.csv (65 rows: 49 verified_onchain, 5 verified_doc, 11 unverified)",
+  "state": "state_daily.csv (29 series on 1,614 daily blocks, one aggregate3 per day, cf), state_transitions.csv (66 changes bisected to the first block, with block timestamps)",
+  "events": "events.json (rate-decrease blocks, rsETH OFT adapter balance 2026-04-10..06-10, 2026-05-25 adapter inflows, drain and pause blocks)",
+  "docs": "docs_index_ext.csv (16 pages: last Wayback capture before 2026-10-01 when it exists, else live; URL, UTC, sha256); raw/docs/fluid_contracts_protocols_dex_errorTypes.sol (51043 = DexT1__SwapAndArbitragePaused)",
+  "state_raw_v1.jsonl": "first state pass without the request counters (same blocks), kept for the record"
+ }
 }

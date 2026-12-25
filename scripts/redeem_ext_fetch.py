@@ -26,6 +26,7 @@ import random
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -783,8 +784,571 @@ def checks(budget: float):
     return True
 
 
+# ---------------- redemption paths: on-chain state on every daily block (task 3) ----------------
+# Withdrawal contracts, each resolved on-chain at ANCHOR_BLOCK from the token's own contracts (2026-12-24):
+# Lido WithdrawalQueueERC721 (docs.lido.fi deployed-contracts, REDEEMDATA docs_index), StaderStakePoolsManager
+# .staderConfig().getUserWithdrawManager(), weETH.liquidityPool() and LiquidityPool.withdrawRequestNFT(), Renzo
+# WithdrawQueue.restakeManager() == ezETH rate provider's restakeManager(), Kelp LRTOracle.lrtConfig().getContract(
+# keccak("LRT_WITHDRAW_MANAGER" / "LRT_DEPOSIT_POOL")), rswETH.AccessControlManager(), Mantle Staking.pauser() and
+# .unstakeRequestsManager(), EigenLayer DelegationManager / StrategyManager (M1).
+STATE_CALLS = [  # (series, contract, signature, decoder)
+    ("lido_wq_isPaused", "0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1", "isPaused()", "bool"),
+    ("steth_isStopped", "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84", "isStopped()", "bool"),
+    ("reth_totalCollateral", "0xae78736Cd615f374D3085123A210448E74Fc6393", "getTotalCollateral()", "uint"),
+    ("cbeth_paused", "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704", "paused()", "bool"),
+    ("stader_uwm_paused", "0x9F0491B32DBce587c50c4C43AB303b06478193A7", "paused()", "bool"),
+    ("stader_sspm_paused", "0xcf5EA1b38380f6aF39068375516Daf40Ed70D299", "paused()", "bool"),
+    ("etherfi_lp_paused", "0x308861A430be4cce5502d0A12724771Fc6DaF216", "paused()", "bool"),
+    ("etherfi_wrnft_paused", "0x7d5706f6ef3F89B3951E23e557CDFBC3239D4E2c", "paused()", "bool"),
+    ("renzo_wq_paused", "0x5efc9D10E42FB517456f4ac41EB5e2eBe42C8918", "paused()", "bool"),
+    ("renzo_wq_coolDownPeriod_s", "0x5efc9D10E42FB517456f4ac41EB5e2eBe42C8918", "coolDownPeriod()", "uint"),
+    ("renzo_rm_paused", "0x74a09653A083691711cF8215a6ab074bB4e99ef5", "paused()", "bool"),
+    ("kelp_wm_paused", "0x62De59c08eB5dAE4b7E6F7a8cAd3006d6965ec16", "paused()", "bool"),
+    ("kelp_wm_withdrawalDelayBlocks", "0x62De59c08eB5dAE4b7E6F7a8cAd3006d6965ec16", "withdrawalDelayBlocks()", "uint"),
+    ("kelp_dp_paused", "0x036676389e48133B63a802f8635AD39E752D375D", "paused()", "bool"),
+    ("rseth_paused", "0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7", "paused()", "bool"),
+    ("pufeth_exitFeeBps", "0xD9A442856C234a39a81a089C06451EBAa4306a72", "getExitFeeBasisPoints()", "uint"),
+    ("swell_acm_withdrawalsPaused", "0x796592b2092F7E150C48643dA19Dd2F28be3333F", "withdrawalsPaused()", "bool"),
+    ("swell_acm_coreMethodsPaused", "0x796592b2092F7E150C48643dA19Dd2F28be3333F", "coreMethodsPaused()", "bool"),
+    ("mantle_unstake_paused", "0x29Ab878aEd032e2e2c86FF4A9a9B05e3276cf1f8", "isUnstakeRequestsAndClaimsPaused()",
+     "bool"),
+    ("mantle_urm_blocksToFinalize", "0x38fDF7b489316e03eD8754ad339cb5c4483FDcf9", "numberOfBlocksToFinalize()",
+     "uint"),
+    ("eigen_dm_minWithdrawalDelayBlocks", "0x39053D51B77DC0d36036Fc1fCc8Cb819df8Ef37A", "minWithdrawalDelayBlocks()",
+     "uint"),
+    ("eigen_dm_paused_bitmap", "0x39053D51B77DC0d36036Fc1fCc8Cb819df8Ef37A", "paused()", "uint"),
+    ("eigen_sm_withdrawalDelayBlocks", "0x858646372CC42E1A627fcE94aa7A7033e7CF075A", "withdrawalDelayBlocks()", "uint"),
+    ("eigen_sm_paused_bitmap", "0x858646372CC42E1A627fcE94aa7A7033e7CF075A", "paused()", "uint"),
+    # request counters: the first day a holder had actually requested a withdrawal
+    ("lido_wq_lastRequestId", "0x889edC2eDab5f40e902b864aD4d7AdE8E412F9B1", "getLastRequestId()", "uint"),
+    ("stader_uwm_nextRequestId", "0x9F0491B32DBce587c50c4C43AB303b06478193A7", "nextRequestId()", "uint"),
+    ("etherfi_wrnft_nextRequestId", "0x7d5706f6ef3F89B3951E23e557CDFBC3239D4E2c", "nextRequestId()", "uint"),
+    ("kelp_wm_nextUnusedNonce_eth", "0x62De59c08eB5dAE4b7E6F7a8cAd3006d6965ec16",
+     "nextUnusedNonce(address)|" + RF.ETH, "uint"),
+    ("mantle_urm_nextRequestId", "0x38fDF7b489316e03eD8754ad339cb5c4483FDcf9", "nextRequestId()", "uint"),
+]
+COUNTERS = {"reth_totalCollateral", "lido_wq_lastRequestId", "stader_uwm_nextRequestId", "etherfi_wrnft_nextRequestId",
+            "kelp_wm_nextUnusedNonce_eth", "mantle_urm_nextRequestId"}
+
+
+def state_data(sig: str) -> str:
+    """'f(address)|0xabc' -> selector + one address word; plain signatures have no argument."""
+    if "|" in sig:
+        f, arg = sig.split("|")
+        return selector(f) + R.addr_word(arg)
+    return selector(sig)
+
+
+def dec_state(kind: str, ok: bool, ret: str):
+    """'' when the call fails or the contract/function does not exist yet (empty return)."""
+    if not ok or len(ret) < 66:
+        return ""
+    v = R.dec_uint(ret)
+    return int(bool(v)) if kind == "bool" else v
+
+
+def state(budget: float):
+    """Every series of STATE_CALLS on every REDEEMDATA daily block (one aggregate3 per day) -> state_daily.csv."""
+    bl = load_blocks()
+    cache = OUT / "state_raw.jsonl"
+    done = set()
+    if cache.exists():
+        done = {json.loads(ln)["date"] for ln in cache.read_text().splitlines()}
+    todo = [d for d in sorted(bl) if d not in done]
+    calls = [(a, state_data(s)) for _, a, s, _ in STATE_CALLS]
+    t0 = time.time()
+    for k in range(0, len(todo), 10):
+        part = todo[k:k + 10]
+        res = post("cf", [eth_call(R.MULTICALL3, R.enc_aggregate3(calls), bl[d], i) for i, d in enumerate(part)],
+                   "state")
+        with open(cache, "a") as f:
+            for d, r in zip(part, res):
+                f.write(json.dumps({"date": d, "block": bl[d], "result": r.get("result"), "error": r.get("error")})
+                        + "\n")
+        if time.time() - t0 > budget:
+            print("state: budget reached; rerun to resume")
+            return False
+    with open(OUT / "state_daily.csv", "w") as f:
+        w = csv.writer(f)
+        w.writerow(["date", "block"] + [n for n, *_ in STATE_CALLS])
+        for ln in sorted(cache.read_text().splitlines()):
+            r = json.loads(ln)
+            dec = R.dec_aggregate3(r["result"]) if r.get("result") else [(False, "0x")] * len(STATE_CALLS)
+            w.writerow([r["date"], r["block"]] + [dec_state(kind, ok, ret)
+                                                  for (_, _, _, kind), (ok, ret) in zip(STATE_CALLS, dec)])
+    print("state ok", len(bl), "days")
+    return True
+
+
+def transitions(budget: float):
+    """Each change of a STATE_CALLS series between consecutive daily blocks, located to its exact block by
+    eth_call bisection (first block showing the new value), with that block's timestamp -> state_transitions.csv."""
+    rows = list(csv.DictReader(open(OUT / "state_daily.csv")))
+    spec = {n: (a, s, kind) for n, a, s, kind in STATE_CALLS}
+    jobs = []
+    for n in spec:
+        if n in COUNTERS:
+            continue
+        for r0, r1 in zip(rows, rows[1:]):
+            if r0[n] != r1[n]:
+                jobs.append({"series": n, "d0": r0["date"], "d1": r1["date"], "lo": int(r0["block"]),
+                             "hi": int(r1["block"]), "v0": r0[n], "v1": r1[n]})
+    # bisection on the predicate value(block) == v0 (lo keeps v0, hi shows the new value)
+    while any(j["hi"] - j["lo"] > 1 for j in jobs):
+        act = [j for j in jobs if j["hi"] - j["lo"] > 1]
+        for s in range(0, len(act), 10):
+            part = act[s:s + 10]
+            res = post("cf", [eth_call(spec[j["series"]][0], state_data(spec[j["series"]][1]),
+                                       (j["lo"] + j["hi"]) // 2, i) for i, j in enumerate(part)], "transitions")
+            for j, r in zip(part, res):
+                m = (j["lo"] + j["hi"]) // 2
+                ret = r.get("result") or "0x"
+                v = dec_state(spec[j["series"]][2], "result" in r, ret)
+                if str(v) == j["v0"]:
+                    j["lo"] = m
+                else:
+                    j["hi"] = m
+    blocks = sorted({j["hi"] for j in jobs})
+    ts = {}
+    for s in range(0, len(blocks), 10):
+        part = blocks[s:s + 10]
+        res = post("cf", [{"jsonrpc": "2.0", "id": i, "method": "eth_getBlockByNumber", "params": [hex(b), False]}
+                          for i, b in enumerate(part)], "transitions")
+        for b, r in zip(part, res):
+            t = int(r["result"]["timestamp"], 16)
+            if t >= CUT_TS:
+                raise RuntimeError("block at or after the cut")
+            ts[b] = t
+    with open(OUT / "state_transitions.csv", "w") as f:
+        w = csv.writer(f)
+        w.writerow(["series", "contract", "function", "day_before", "day_after", "value_before", "value_after",
+                    "first_block_new_value", "utc"])
+        for j in jobs:
+            a, s, _ = spec[j["series"]]
+            w.writerow([j["series"], a, s, j["d0"], j["d1"], j["v0"], j["v1"], j["hi"],
+                        dt.datetime.fromtimestamp(ts[j["hi"]], dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")])
+    print("transitions", len(jobs))
+    return True
+
+
+RSETH_OFT_ADAPTER = "0x85d456b2dff1fd8245387c0bfb64dfb700e98ef3"   # sender of the 116,500 rsETH drain (block 24,908,285)
+DROPS = [("cbETH", "2022-06-22"), ("ezETH", "2024-12-11"), ("ETHx", "2024-08-22"), ("ETHx", "2024-08-01"),
+         ("ezETH", "2024-04-14"), ("ezETH", "2024-12-18")]
+
+
+def events(budget: float):
+    """(1) First block of each listed rate decrease (bisection between the two daily blocks on rate below the
+    midpoint of the two daily values);
+    (2) the rsETH OFT adapter's rsETH balance on every day 2026-04-10..2026-06-10; (3) rsETH Transfer logs into the
+    adapter on 2026-05-25 (800-block windows); (4) timestamps of the drain and pause blocks -> events.json."""
+    bl = load_blocks()
+    days = sorted(bl)
+    rates = {(r["date"], r["token"]): int(r["rate_raw"]) for r in csv.DictReader(open(SRC / "rates_all.csv"))
+             if r["ok"] == "1"}
+    out = {"drops": [], "adapter_balance": [], "adapter_inflows_2026_05_25": []}
+    jobs = []
+    for n, d in DROPS:
+        d0 = days[days.index(d) - 1]
+        jobs.append({"token": n, "d0": d0, "d1": d, "lo": bl[d0], "hi": bl[d], "v0": rates[(d0, n)], "v1": rates[(d, n)]})
+    while any(j["hi"] - j["lo"] > 1 for j in jobs):
+        act = [j for j in jobs if j["hi"] - j["lo"] > 1]
+        res = post("cf", [eth_call(TOKENS[j["token"]][1], TOKENS[j["token"]][2], (j["lo"] + j["hi"]) // 2, i)
+                          for i, j in enumerate(act)], "events")
+        for j, r in zip(act, res):
+            m = (j["lo"] + j["hi"]) // 2
+            v = R.dec_uint(r["result"]) if r.get("result") and len(r["result"]) >= 66 else None
+            # midpoint threshold: ezETH's rate moves every block, so equality with the day-before value is not usable
+            if v is not None and v > (j["v0"] + j["v1"]) // 2:
+                j["lo"] = m
+            else:
+                j["hi"] = m
+    probe = sorted({j["hi"] for j in jobs} | {j["hi"] - 1 for j in jobs} | {24_908_285, 24_908_516})
+    ts = {}
+    for s in range(0, len(probe), 10):
+        res = post("cf", [{"jsonrpc": "2.0", "id": i, "method": "eth_getBlockByNumber", "params": [hex(b), False]}
+                          for i, b in enumerate(probe[s:s + 10])], "events")
+        for b, r in zip(probe[s:s + 10], res):
+            ts[b] = int(r["result"]["timestamp"], 16)
+    res = post("cf", [eth_call(TOKENS[j["token"]][1], TOKENS[j["token"]][2], j["hi"], i) for i, j in enumerate(jobs)],
+               "events")
+    for j, r in zip(jobs, res):
+        v_new = R.dec_uint(r["result"])
+        out["drops"].append({"token": j["token"], "day": j["d1"], "first_block_new_rate": j["hi"],
+                             "utc": dt.datetime.fromtimestamp(ts[j["hi"]], dt.timezone.utc).isoformat(),
+                             "rate_before": j["v0"], "rate_at_block": v_new, "rate_next_day": j["v1"],
+                             "change_bp_at_block": round((v_new - j["v0"]) / j["v0"] * 1e4, 3)})
+    win = [d for d in days if "2026-04-10" <= d <= "2026-06-10"]
+    res = []
+    for s in range(0, len(win), 10):
+        res += post("cf", [eth_call(TOKENS["rsETH"][0], R.enc_balance_of(RSETH_OFT_ADAPTER), bl[d], i)
+                           for i, d in enumerate(win[s:s + 10])], "events")
+    out["adapter_balance"] = [{"date": d, "block": bl[d], "rseth": R.dec_uint(r["result"]) / 1e18}
+                              for d, r in zip(win, res)]
+    T = X.topic("Transfer(address,address,uint256)")
+    lo, hi = bl["2026-05-25"], bl["2026-05-26"] - 1
+    qs = [(a, min(a + 799, hi)) for a in range(lo, hi + 1, 800)]
+    for s in range(0, len(qs), 10):
+        res = post("cf", [{"jsonrpc": "2.0", "id": i, "method": "eth_getLogs",
+                           "params": [{"address": TOKENS["rsETH"][0], "fromBlock": hex(a), "toBlock": hex(b),
+                                       "topics": [T, None, X.topic_addr(RSETH_OFT_ADAPTER)]}]}
+                          for i, (a, b) in enumerate(qs[s:s + 10])], "events")
+        for r in res:
+            for lg in r.get("result", []):
+                out["adapter_inflows_2026_05_25"].append({"block": int(lg["blockNumber"], 16),
+                                                          "from": "0x" + lg["topics"][1][26:],
+                                                          "rseth": int(lg["data"], 16) / 1e18,
+                                                          "tx": lg["transactionHash"]})
+    out["drain_block"] = {"block": 24_908_285, "utc": dt.datetime.fromtimestamp(ts[24_908_285], dt.timezone.utc)
+                          .isoformat(), "rseth": 116500.0, "from": RSETH_OFT_ADAPTER,
+                          "tx": "0x1ae232da212c45f35c1525f851e4c41d529bf18af862d9ce9fd40bf709db4222"}
+    out["pause_block"] = {"block": 24_908_516, "utc": dt.datetime.fromtimestamp(ts[24_908_516], dt.timezone.utc)
+                          .isoformat()}
+    json.dump(out, open(OUT / "events.json", "w"), indent=1)
+    print("events", json.dumps({k: (v if not isinstance(v, list) else len(v)) for k, v in out.items()})[:600])
+    return True
+
+
+# static sources: last Wayback capture before 2026-10-01 when one exists, else the live page (only pre-cut facts
+# are taken from a live page)
+DOCS_EXT = {
+    "eigenlayer_withdrawal_delay": "https://docs.eigencloud.xyz/products/eigenlayer/restakers/restaking-guides/testnet/withdrawal-delay",
+    "renzo_withdrawals": "https://docs.renzoprotocol.com/docs/product/withdrawals",
+    "kelp_withdrawals": "https://kelp.gitbook.io/kelp/rseth-withdrawals",
+    "kelp_docs_home": "https://kelp.gitbook.io/kelp",
+    "lido_withdrawals_faq": "https://help.lido.fi/en/articles/7858315-how-do-i-unstake-my-steth",
+    "rocketpool_staking": "https://docs.rocketpool.net/guides/staking/overview",
+    "coinbase_cbeth_faq": "https://help.coinbase.com/en/coinbase/trading-and-funding/staking-and-inflation/cbeth-faq",
+    "stader_withdrawal": "https://www.staderlabs.com/docs-v1/Ethereum/withdrawal",
+    "stakewise_osETH": "https://docs.stakewise.io/osETH",
+    "etherfi_faq": "https://etherfi.gitbook.io/etherfi/getting-started/faq",
+    "puffer_withdrawals": "https://docs.puffer.fi/protocol/withdrawals",
+    "swell_rsweth_withdrawals": "https://docs.swellnetwork.io/swell-staking/rsweth-liquid-restaking/rsweth-withdrawals",
+    "mantle_meth_unstake": "https://docs.mantle.xyz/meth/components/unstaking",
+    "credshields_kelp_incident": "https://discover.credshields.com/incident-report-kelp-dao-rseth-bridge-exploit/",
+    "cryptobriefing_rseth_recovery": "https://cryptobriefing.com/rseth-recovery-plan-completed/",
+    "daotimes_rseth_withdrawals": "https://daotimes.com/kelp-dao-reopens-rseth-withdrawals-after-27-days-of-frozen-funds/",
+}
+
+
+def _get(url: str, timeout: int = 30) -> tuple[int, bytes]:
+    try:
+        req = urllib.request.Request(url, headers={"user-agent": UA["user-agent"]})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
+    except Exception as e:  # noqa: BLE001
+        return 0, str(e).encode()
+
+
+def docs_ext(budget: float):
+    (RAW / "docs").mkdir(parents=True, exist_ok=True)
+    rows = []
+    t0 = time.time()
+    for name, url in DOCS_EXT.items():
+        if time.time() - t0 > budget:
+            break
+        cdx = ("https://web.archive.org/cdx/search/cdx?url=" + urllib.parse.quote(url, safe="")
+               + "&to=20260930235959&filter=statuscode:200&output=json&limit=-1")
+        st, body = _get(cdx)
+        time.sleep(1.0)
+        cap = None
+        try:
+            js = json.loads(body)
+            if len(js) > 1:
+                cap = js[-1][1]
+        except ValueError:
+            pass
+        src = f"https://web.archive.org/web/{cap}id_/{url}" if cap else url
+        st, body = _get(src)
+        time.sleep(1.0)
+        f = RAW / "docs" / f"{name}.gz"
+        with gzip.open(f, "wb") as g:
+            g.write(body)
+        rows.append({"name": name, "url": url, "fetched_from": src, "wayback_capture": cap or "",
+                     "utc": now(), "status": st, "bytes": len(body), "sha256": sha(body),
+                     "raw": str(f.relative_to(OUT))})
+        with open(OUT / "manifest.jsonl", "a") as m:
+            m.write(json.dumps({"utc": rows[-1]["utc"], "host": src.split("/")[2], "step": "docs_ext", "status": st,
+                                "bytes": len(body), "sha256": rows[-1]["sha256"], "raw": rows[-1]["raw"]}) + "\n")
+        print(name, st, cap, len(body), flush=True)
+    with open(OUT / "docs_index_ext.csv", "w") as fo:
+        w = csv.DictWriter(fo, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    return True
+
+
+# ---------------- redemption_paths_verified.csv ----------------
+VERIFIED_COLS = ["token", "item", "start", "end", "value", "outcome", "permanent_haircut", "verification",
+                 "source_url", "source_utc", "source_sha256", "change", "note"]
+
+
+def paths_verified(budget: float):
+    """Rebuild REDEEMDATA's redemption_paths.csv from primary evidence: contract state on every daily block and
+    its exact transition blocks (state_daily.csv, state_transitions.csv), event blocks (events.json), Fluid's error
+    list and fetched docs (docs_index_ext.csv, Wayback captures before 2026-10-01 where they exist). A fact without
+    primary evidence is 'unverified'; the lane treats such token-days as not redeemable."""
+    tr = list(csv.DictReader(open(OUT / "state_transitions.csv")))
+    daily = list(csv.DictReader(open(OUT / "state_daily.csv")))
+    ev = json.load(open(OUT / "events.json"))
+    docs = {r["name"]: r for r in csv.DictReader(open(OUT / "docs_index_ext.csv"))}
+    docs0 = {r["name"]: r for r in csv.DictReader(open(SRC / "docs_index.csv"))}
+    h = {f: sha((OUT / f).read_bytes()) for f in ("state_transitions.csv", "state_daily.csv", "events.json")}
+    fluid_err = RAW / "docs/fluid_contracts_protocols_dex_errorTypes.sol"
+    rows = []
+
+    def t(series, after, k=0):
+        x = [r for r in tr if r["series"] == series and r["value_after"] == after][k]
+        return x["utc"], (f"eth_call {HOSTS['cf']['url']} {x['contract']}.{x['function']} first block "
+                          f"{x['first_block_new_value']} (state_transitions.csv)")
+
+    def first_above(series):
+        vals = [(r["date"], r[series]) for r in daily if r[series] != ""]
+        v0 = vals[0][1]
+        return next((d for d, v in vals if v != v0), None), v0
+
+    def add(token, item, start, end, value, verification, src, change, note="", outcome="", haircut=""):
+        url, utc, hs = src
+        rows.append(dict(zip(VERIFIED_COLS, [token, item, start, end, value, outcome, haircut, verification, url, utc,
+                                             hs, change, note])))
+
+    def onchain(series, after, k=0, file="state_transitions.csv"):
+        utc, url = t(series, after, k)
+        return url, utc, h[file]
+
+    def doc(name):
+        d = docs[name]
+        return d["fetched_from"], d["utc"] + (f" (capture {d['wayback_capture']})" if d["wayback_capture"] else
+                                               " (live page)"), d["sha256"]
+
+    def doc0(name):
+        d = docs0[name]
+        return d["url"], d["utc"] + " (REDEEMDATA fetch)", d["sha256"]
+
+    daily_src = lambda s: (f"eth_call {HOSTS['cf']['url']} on every daily block, series {s} (state_daily.csv)",  # noqa
+                           "daily blocks 2022-05-01..2026-09-30", h["state_daily.csv"])
+    none_src = ("", "", "")
+    # ---- Lido ----
+    u, s, x = onchain("lido_wq_isPaused", "0")
+    for tok in ("stETH", "wstETH"):
+        add(tok, "withdrawals_enabled", s[:19], "", "Lido WithdrawalQueueERC721 0x889e...F9B1 isPaused() = false "
+            "(request, then claim when finalized)" + ("; wstETH unwraps to stETH first" if tok == "wstETH" else ""),
+            "verified_onchain", (u, s, x), "changed: exact block; the 2023-05-15 00:00 block is before it, so the "
+            "first redeemable daily block is 2023-05-16", "first request ids on 2023-05-16: 53 (getLastRequestId)")
+        add(tok, "pause", "", "", "isPaused() false on every daily block 2023-05-16..2026-09-30; stETH isStopped() "
+            "false on every daily block", "verified_onchain", daily_src("lido_wq_isPaused"), "new",
+            "daily resolution: a pause shorter than a day between two 00:00 blocks would not show")
+    add("stETH", "wait", "2024-04-19", "", "stated 1-5 days under normal circumstances", "verified_doc",
+        doc("lido_withdrawals_faq"), "new: stated wait from Lido's help center (article dated 2024-04-19)",
+        "REDEEMDATA's measured exit_wait proxy (WAITPRICE) stays the measured series")
+    add("stETH", "fees_minimums", "2023-05-15", "", "min 100 wei and max 1000 stETH per request (doc wording: 1000 eth)", "verified_doc",
+        doc0("lido_withdrawal_queue"), "unchanged", "REDEEMDATA doc fetch, re-read here")
+    add("stETH", "impairment", "2022-06-01", "2023-05-15", "market discount before withdrawals existed", "unverified",
+        none_src, "unverified: no primary source fetched for the episode; on-chain: no withdrawal path before "
+        "2023-05-15T15:15:59Z and no share-rate decrease (REDEEMDATA rates_all.csv)", outcome="parity after "
+        "withdrawals (not verified)", haircut="no (rate series)")
+    add("stETH", "impairment", "2023-10-11", "2023-10-11", "20 validators of one node operator slashed",
+        "unverified", none_src, "unverified: no primary source fetched; the share rate shows no decrease that day",
+        haircut="no (rate series)")
+    # ---- Rocket Pool ----
+    zero = [r["date"] for r in daily if r["reth_totalCollateral"] == "0"]
+    add("rETH", "withdrawals_enabled", "2022-05-01", "", "rETH burn() against getTotalCollateral() (rETH contract "
+        "balance plus excess deposit pool); no queue", "verified_onchain", daily_src("reth_totalCollateral"),
+        "changed: the 2021-11-09 start is before this dataset; burn capacity is now a daily series",
+        f"getTotalCollateral() = 0 on {len(zero)} daily blocks ({zero[0]}..{zero[-1]}): not redeemable those days; "
+        "on other days only up to that amount")
+    add("rETH", "wait", "", "", "none when collateral is available; no queue otherwise", "verified_onchain",
+        daily_src("reth_totalCollateral"), "changed: source is the on-chain collateral series")
+    add("rETH", "fees_minimums", "", "", "no burn fee (0.05% deposit fee on mint only)", "unverified",
+        doc("rocketpool_staking"), "unverified: Wayback capture fetched (5,326 bytes, a shell page) but the fee is "
+        "not in it")
+    # ---- Coinbase ----
+    add("cbETH", "withdrawals_enabled", "", "", "custodial only (unwrap and unstake through a Coinbase account); no "
+        "on-chain redemption function", "unverified", doc("coinbase_cbeth_faq"), "unverified: Coinbase FAQ "
+        "returned HTTP 403", "the lane treats cbETH as not redeemable; paused() false on every daily block")
+    add("cbETH", "wait", "", "", "Ethereum exit queue plus Coinbase processing", "unverified",
+        doc("coinbase_cbeth_faq"), "unverified: HTTP 403")
+    # ---- Stader ----
+    u, s, x = onchain("stader_uwm_paused", "0")
+    d1, _ = first_above("stader_uwm_nextRequestId")
+    add("ETHx", "withdrawals_enabled", s[:19], "", "Stader UserWithdrawManager 0x9F04...93A7 (request, then "
+        "claim); address from StaderStakePoolsManager.staderConfig().getUserWithdrawManager()", "verified_onchain",
+        (u, s, x), f"changed: 2023-07-10 (memory) -> contract live and unpaused {s[:10]}; first request on the "
+        f"{d1} daily block (nextRequestId)")
+    add("ETHx", "pause", "", "", "paused() false on every daily block after deployment (UserWithdrawManager and "
+        "StaderStakePoolsManager)", "verified_onchain", daily_src("stader_uwm_paused"), "new")
+    add("ETHx", "wait", "", "", "stated 3-10 days", "unverified", doc("stader_withdrawal"),
+        "unverified: Stader docs page returned 404")
+    # ---- StakeWise ----
+    add("osETH", "withdrawals_enabled", "", "", "StakeWise V3: a minter burns osETH and exits its vault; no "
+        "redemption path for other holders checked", "unverified", doc("stakewise_osETH"),
+        "unverified: StakeWise docs page returned 404; no withdrawal contract state read",
+        "the lane treats osETH as not redeemable")
+    # ---- ether.fi ----
+    d1, _ = first_above("etherfi_wrnft_nextRequestId")
+    u, s, x = onchain("etherfi_lp_paused", "0")
+    add("weETH", "withdrawals_enabled", s[:19], "", "unwrap to eETH, then LiquidityPool 0x3088...F216 request "
+        "through WithdrawRequestNFT 0x7d57...4E2c (request, then claim)", "verified_onchain", (u, s, x),
+        f"changed: 2024-01-01 (memory) -> LiquidityPool unpaused {s[:19]}; first request on the {d1} daily block "
+        "(WithdrawRequestNFT.nextRequestId)", "LiquidityPool was deployed paused 2023-11-09T22:40:35Z")
+    add("weETH", "pause", "", "", "LiquidityPool paused() false on every daily block after 2023-11-10; "
+        "WithdrawRequestNFT paused() readable from 2025-03-26 and false on every daily block", "verified_onchain",
+        daily_src("etherfi_lp_paused"), "new")
+    add("weETH", "wait", "", "", "not stated in the FAQ capture", "unverified", doc("etherfi_faq"),
+        "unchanged: still unverified (Wayback capture 2026-08-15 fetched; no wait found)")
+    add("weETH", "instant_option", "", "", "instant redemption against the liquidity pool for a fee", "unverified",
+        doc("etherfi_faq"), "unverified: not checked in the capture")
+    # ---- Renzo ----
+    u, s, x = onchain("renzo_wq_paused", "0")
+    add("ezETH", "withdrawals_enabled", s[:19], "", "Renzo WithdrawQueue 0x5efc...8918 (restakeManager() equals the "
+        "rate provider's), request then claim after the cooldown", "verified_onchain", (u, s, x),
+        "changed: 2024-07-08 (memory) -> unpaused 2024-06-11T13:39:59Z", "deployed paused 2024-06-08T12:55:47Z")
+    for k, (after, lab) in enumerate((("86400", "1 day"), ("259200", "3 days"), ("604800", "7 days"),
+                                      ("1209600", "14 days"))):
+        u, s, x = onchain("renzo_wq_coolDownPeriod_s", after)
+        nxt = [r for r in tr if r["series"] == "renzo_wq_coolDownPeriod_s"]
+        end = nxt[k + 1]["utc"][:19] if k + 1 < len(nxt) else ""
+        add("ezETH", "wait", s[:19], end, f"WithdrawQueue coolDownPeriod() = {lab}; plus EigenLayer escrow when the "
+            "buffer cannot pay", "verified_onchain", (u, s, x),
+            "changed: 'stated 7-15 days' (memory) -> on-chain cooldown series" if k == 0 else "new")
+    add("ezETH", "wait_doc", "2025-04-26", "", "docs: cooldown currently 3 days, to rise to at least 7 days before "
+        "EigenLayer slashing; withdrawal buffer 10,000 ETH", "verified_doc", doc("renzo_withdrawals"),
+        "new: Wayback capture 2025-04-26 agrees with the on-chain 3-day cooldown")
+    add("ezETH", "impairment", "2024-04-24", "2024-04-25", "market crash before withdrawals existed",
+        "verified_onchain", onchain("renzo_wq_paused", "1"), "changed: 'no redemption path' now verified (the "
+        "WithdrawQueue did not exist before 2024-06-08); the crash itself stays sourced to WAITPRICE (repo)",
+        outcome="rate unchanged (REDEEMDATA rates_all.csv)", haircut="no")
+    add("ezETH", "pause", "", "", "WithdrawQueue paused() false on every daily block after 2024-06-11; "
+        "RestakeManager paused() false on every daily block", "verified_onchain", daily_src("renzo_wq_paused"), "new")
+    # ---- Kelp ----
+    u, s, x = onchain("kelp_wm_paused", "0", 0)
+    d1, _ = first_above("kelp_wm_nextUnusedNonce_eth")
+    add("rsETH", "withdrawals_enabled", s[:19], "", "Kelp LRTWithdrawalManager 0x62De...ec16 (from LRTOracle."
+        "lrtConfig().getContract(LRT_WITHDRAW_MANAGER)), request then claim", "verified_onchain", (u, s, x),
+        f"changed: 2024-07-01 (memory) -> unpaused {s[:19]}; first ETH request on the {d1} daily block "
+        "(nextUnusedNonce(ETH))", "deployed paused 2024-04-25T06:03:11Z")
+    kd = [r for r in tr if r["series"] == "kelp_wm_withdrawalDelayBlocks"]
+    for k, r in enumerate(kd):
+        end = kd[k + 1]["utc"][:19] if k + 1 < len(kd) else ""
+        b = int(r["value_after"])
+        add("rsETH", "wait", r["utc"][:19], end, f"LRTWithdrawalManager withdrawalDelayBlocks() = {b} blocks "
+            f"(about {b * 12 / 86400:.2f} days); plus Kelp's unlock of the queue and the EigenLayer escrow when "
+            "assets are unstaked", "verified_onchain", (f"eth_call {HOSTS['cf']['url']} {r['contract']}."
+            f"{r['function']} first block {r['first_block_new_value']} (state_transitions.csv)", r["utc"],
+                                                        h["state_transitions.csv"]),
+            "changed: 'stated 7-10 days' (memory) -> on-chain delay series" if k == 0 else "new",
+            "the operator unlock step is not measured")
+    add("rsETH", "pause", "2025-04-30T07:51:59", "2025-05-01T07:48:59", "LRTWithdrawalManager and LRTDepositPool "
+        "paused", "verified_onchain", onchain("kelp_wm_paused", "1", 1), "new: cause not documented here",
+        outcome="unpaused after 24 hours")
+    e = ev["drain_block"]
+    add("rsETH", "impairment", e["utc"][:19], "2026-05-25", "bridge exploit: 116,500 rsETH sent out of the LayerZero "
+        f"OFT adapter {RSETH_OFT_ADAPTER} at block {e['block']} (tx {e['tx'][:12]}...); about 18% of the "
+        "~630,000 supply (CredShields)", "verified_onchain",
+        (f"eth_getLogs {HOSTS['cf']['url']} rsETH Transfer from the adapter (events.json; manifest step rseth_drain)",
+         e["utc"], h["events.json"]), "changed: start time and amount verified on-chain; timeline matches the "
+        "CredShields report (17:35 UTC drain, 18:21 pauseAll)", outcome="backing restored by refills of the "
+        "adapter; final 20,373.72 rsETH on 2026-05-25", haircut="no visible L1 rate change (rsETHPrice); full "
+        "backing not computed here")
+    add("rsETH", "incident_report", "2026-04-18T17:35", "", "drain 17:35 UTC; pauseAll 18:21 UTC; two follow-up "
+        "drains (~40,000 rsETH each) reverted at 18:26 and 18:28", "verified_doc", doc("credshields_kelp_incident"),
+        "new: Wayback capture 2026-05-15 of the CredShields incident report")
+    u1, s1, x1 = onchain("rseth_paused", "1")
+    u2, s2, x2 = onchain("kelp_wm_paused", "0", 2)
+    add("rsETH", "pause", s1[:19], s2[:19], "rsETH token, LRTWithdrawalManager and LRTDepositPool paused at block "
+        "24,908,516 (46 minutes after the drain); rsETH token unpaused 2026-05-14T17:18:11Z, withdrawals "
+        "2026-05-14T17:18:47Z, deposits 2026-05-15T14:44:59Z", "verified_onchain", (u2, s2, x2), "new: "
+        "not redeemable on the 2026-04-19..2026-05-14 daily blocks (26 days)", outcome="withdrawals reopened "
+        "2026-05-14T17:18:47Z")
+    inflow = ev["adapter_inflows_2026_05_25"][0]
+    add("rsETH", "backing_restored", "2026-05-25", "", f"final {inflow['rseth']:.4f} rsETH sent to the OFT "
+        f"adapter at block {inflow['block']} (tx {inflow['tx'][:12]}...)", "verified_onchain",
+        (f"eth_getLogs {HOSTS['cf']['url']} rsETH Transfer to the adapter, 2026-05-25 (events.json)", "2026-05-25",
+         h["events.json"]), "changed: date verified on-chain; matches the 20,373.72 rsETH final tranche reported "
+        "by Kelp (cryptobriefing, live page)", "adapter balance: 116,718.74 (2026-04-18 00:00), 40,373.72 "
+        "(04-19), 0 (05-01), 105,212.96 (05-26); the '100% backing' claim is not computed here")
+    add("rsETH", "recovery_report", "2026-05-25", "", "Kelp: final 20,373.72 rsETH to the OFT adapter; mints, "
+        "redemptions and rewards normal since the unpause", "verified_doc", doc("cryptobriefing_rseth_recovery"),
+        "new: press report (live page; only pre-cut facts used)")
+    add("rsETH", "dex_pause", "2026-04-19", "2026-05-25", "Fluid rsETH/ETH DEX 0x2760...8452 reverts every quote "
+        "with FluidDexError(51043) = DexT1__SwapAndArbitragePaused", "verified_onchain",
+        ("Fluid errorTypes.sol, https://raw.githubusercontent.com/Instadapp/fluid-contracts-public/main/contracts/"
+         "protocols/dex/errorTypes.sol line 104; quotes in quotes_ext_raw.jsonl", "2026-12-24T23:49:20Z (fetch)",
+         sha(fluid_err.read_bytes())), "new: venue pause decoded", "Panic(0x4e487b71) on 6 days to early June "
+        "not decoded")
+    # ---- Puffer ----
+    u, s, x = onchain("pufeth_exitFeeBps", "100")
+    u0, s0, x0 = onchain("pufeth_exitFeeBps", "0", 1)
+    add("pufETH", "withdrawals_enabled", "", "", "PufferVault ERC-4626 withdraw/redeem with an exit fee and a daily "
+        "limit", "unverified", doc("puffer_withdrawals"), "unverified: Puffer docs page returned 404; the "
+        "on-chain enable date is not established (getExitFeeBasisPoints() exists from 2024-05-07)",
+        "the lane treats pufETH as not redeemable")
+    add("pufETH", "fees_minimums", s[:19], s0[:19], "exit fee 100 bp (getExitFeeBasisPoints())",
+        "verified_onchain", (u, s, x), "new", "0 bp before 2024-10-14 and from 2025-08-22T03:13:47Z")
+    # ---- Swell ----
+    u, s, x = onchain("swell_acm_withdrawalsPaused", "0")
+    add("rswETH", "withdrawals_enabled", s[:19], "", "Swell AccessControlManager 0x7965...333F (from "
+        "rswETH.AccessControlManager()) withdrawalsPaused() = false", "verified_onchain", (u, s, x),
+        "changed: 2024-04-01 (memory) -> withdrawals unpaused 2024-07-24T02:35:59Z",
+        "withdrawals paused from deployment (2024-01-26T03:40:59Z); request through the exit NFT not read")
+    add("rswETH", "wait", "", "", "not stated", "unverified", doc("swell_rsweth_withdrawals"),
+        "unverified: Swell docs page returned 404")
+    # ---- Mantle ----
+    u, s, x = onchain("mantle_unstake_paused", "0", 0)
+    d1, _ = first_above("mantle_urm_nextRequestId")
+    add("mETH", "withdrawals_enabled", s[:19], "", "Mantle Staking unstakeRequest then claim (Pauser "
+        "isUnstakeRequestsAndClaimsPaused() = false)", "verified_onchain", (u, s, x),
+        f"changed: 2023-12-04 (memory) -> live and unpaused {s[:19]}; first request on the {d1} daily block")
+    for k in range(3):
+        u1, s1, x1 = onchain("mantle_unstake_paused", "1", k)
+        u2, s2, x2 = onchain("mantle_unstake_paused", "0", k + 1)
+        add("mETH", "pause", s1[:19], s2[:19], "unstake requests and claims paused", "verified_onchain",
+            (u1, s1, x1), "new" + (": during the rsETH crisis" if k == 2 else ": cause not documented here"))
+    mb = [r for r in tr if r["series"] == "mantle_urm_blocksToFinalize"]
+    for k, r in enumerate(mb):
+        add("mETH", "wait", r["utc"][:19], mb[k + 1]["utc"][:19] if k + 1 < len(mb) else "",
+            f"numberOfBlocksToFinalize() = {r['value_after']} blocks after the request is funded; plus the "
+            "Ethereum exit queue", "verified_onchain", (f"eth_call {HOSTS['cf']['url']} {r['contract']}."
+            f"{r['function']} first block {r['first_block_new_value']} (state_transitions.csv)", r["utc"],
+                                                        h["state_transitions.csv"]),
+            "changed: 'stated 12 hours to 40+ days' (memory) -> on-chain finalization lag" if k == 0 else "new")
+    # ---- EigenLayer ----
+    u, s, x = onchain("eigen_sm_withdrawalDelayBlocks", "50400", 0)
+    add("EigenLayer", "escrow", s[:19], "2024-04-08T16:35:59", "M1 StrategyManager withdrawalDelayBlocks() = "
+        "50,400 blocks (7 days)", "verified_onchain", (u, s, x), "new", "10 blocks between 2023-06-13T19:56:23Z "
+        "and 2023-06-14T18:53:47Z")
+    u, s, x = onchain("eigen_dm_minWithdrawalDelayBlocks", "50400")
+    add("EigenLayer", "escrow", s[:19], "2025-04-17T22:30:11", "DelegationManager minWithdrawalDelayBlocks() = "
+        "50,400 blocks (7 days); DelegationManager unpaused at the same block (M2)", "verified_onchain", (u, s, x),
+        "changed: 2024-04-09 (memory) -> exact block 19,612,172")
+    u, s, x = onchain("eigen_dm_minWithdrawalDelayBlocks", "100800")
+    add("EigenLayer", "escrow", s[:19], "", "minWithdrawalDelayBlocks() = 100,800 blocks (14 days), the slashing "
+        "upgrade", "verified_onchain", (u, s, x), "changed: '14 days after the slashing upgrade' now dated")
+    add("EigenLayer", "pause", "", "", "StrategyManager paused() bitmap = 1 (only bit 0 set) 2023-08-22..12-18, "
+        "2024-01-03..02-05, 2024-02-09..04-16; no other bit set at a daily block", "verified_onchain",
+        daily_src("eigen_sm_paused_bitmap"), "new", "bit 0 is PAUSED_DEPOSITS in EigenLayer's StrategyManager "
+        "source (from memory; source not fetched), so these were deposit pauses")
+    # ---- rate decreases ----
+    for d in ev["drops"]:
+        add(d["token"], "rate_decrease", d["utc"][:19], "", f"rate function moved {d['change_bp_at_block']} bp at "
+            f"block {d['first_block_new_rate']} (day {d['day']})", "verified_onchain",
+            (f"eth_call {HOSTS['cf']['url']} rate function bisection (events.json)", d["utc"], h["events.json"]),
+            "new: no documented event found", "cbETH: oracle-set rate, before the first quoted cbETH day "
+            "(2022-09-01)" if d["token"] == "cbETH" else "")
+    with open(OUT / "redemption_paths_verified.csv", "w") as f:
+        w = csv.DictWriter(f, fieldnames=VERIFIED_COLS)
+        w.writeheader()
+        w.writerows(rows)
+    print("redemption_paths_verified.csv", len(rows), "rows;",
+          {v: sum(r["verification"] == v for r in rows) for v in ("verified_onchain", "verified_doc", "unverified")})
+    return True
+
+
 STEPS = {"logs": logs, "discover": discover, "fluid": fluid, "wrappers": bal3_wrappers, "rank": rank,
-         "quotes": quotes, "xcheck": xcheck, "retry": retry, "coverage": coverage, "checks": checks}
+         "quotes": quotes, "xcheck": xcheck, "retry": retry, "coverage": coverage, "checks": checks,
+         "state": state, "transitions": transitions, "events": events, "docs_ext": docs_ext,
+         "verified": paths_verified}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
