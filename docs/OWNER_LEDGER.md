@@ -601,3 +601,7 @@
 
 > A quoi sert tes recherches sérieusement ? Genre on a pas mieux a faire
 
+## 2026-12-25 12:11 UTC
+
+> Mais ducoup pk garder un truc qui perd autant par jour on a juste a rotate sur une qui a un meilleur mois mais quand le faire ? Jsp
+

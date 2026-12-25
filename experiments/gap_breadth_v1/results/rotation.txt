@@ -1,0 +1,32 @@
+{'kraken+binance': ('2025-12-01', '2026-09-30', np.float64(8.89)), 'kraken+gate': ('2025-12-01', '2026-09-30', np.float64(8.61)), 'kraken+hyperliquid': ('2025-12-01', '2026-09-30', np.float64(6.02)), 'kraken+kucoin': ('2025-12-01', '2026-09-30', np.float64(8.49)), 'bitfinex+binance': ('2021-01-22', '2026-09-30', np.float64(0.97)), 'bitfinex+gate': ('2021-01-22', '2026-09-30', np.float64(1.19)), 'bitfinex+hyperliquid': ('2023-05-25', '2026-09-30', np.float64(1.45)), 'bitfinex+kucoin': ('2021-01-22', '2026-09-30', np.float64(1.83)), 'deribit+binance': ('2022-03-30', '2026-09-30', np.float64(1.86)), 'deribit+gate': ('2022-03-30', '2026-09-30', np.float64(1.92)), 'deribit+hyperliquid': ('2023-05-25', '2026-09-30', np.float64(1.21)), 'deribit+kucoin': ('2022-03-30', '2026-09-30', np.float64(1.66))}
+['kraken+hyperliquid', 'bitfinex+hyperliquid', 'deribit+hyperliquid']
+
+ALL TWELVE 12 2021-01-22 2026-09-30
+look 30 days, check every 30, band 0 bp      0.58 €/day (equal 0.42; diff t +3.4)  worst month   -10  months>0  79%  deepest fall  -38 €  moves a year 7.7
+look 30 days, check every 30, band 35 bp     0.65 €/day (equal 0.42; diff t +5.2)  worst month   -10  months>0  90%  deepest fall  -38 €  moves a year 3.6
+look 90 days, check every 30, band 0 bp      0.58 €/day (equal 0.39; diff t +3.8)  worst month   -19  months>0  83%  deepest fall  -42 €  moves a year 4.4
+look 90 days, check every 30, band 35 bp     0.59 €/day (equal 0.39; diff t +4.4)  worst month   -19  months>0  91%  deepest fall  -57 €  moves a year 2.6
+look 90 days, check every 7, band 35 bp      0.66 €/day (equal 0.39; diff t +5.5)  worst month    -8  months>0  89%  deepest fall  -39 €  moves a year 3.3
+look 180 days, check every 30, band 35 bp    0.53 €/day (equal 0.39; diff t +3.5)  worst month   -12  months>0  94%  deepest fall  -42 €  moves a year 1.9
+look 30 days, check every 7, band 35 bp      0.68 €/day (equal 0.42; diff t +5.0)  worst month   -15  months>0  81%  deepest fall  -34 €  moves a year 5.7
+look 7 days, check every 7, band 0 bp        0.21 €/day (equal 0.43; diff t -3.8)  worst month   -41  months>0  46%  deepest fall -251 €  moves a year 35.1
+    2021 rotation 0.73, equal 0.58 €/day; 
+    2022 rotation 0.44, equal 0.22 €/day; 
+    2023 rotation 0.64, equal 0.52 €/day; 
+    2024 rotation 0.72, equal 0.47 €/day; 
+    2025 rotation 0.21, equal 0.12 €/day; 
+    2026 rotation 0.96, equal 0.52 €/day; 
+
+THE THREE WITH HYPERLIQUID 3 2023-05-25 2026-09-30
+look 30 days, check every 30, band 0 bp      0.46 €/day (equal 0.37; diff t +1.7)  worst month   -12  months>0  80%  deepest fall  -25 €  moves a year 6.4
+look 30 days, check every 30, band 35 bp     0.49 €/day (equal 0.37; diff t +2.2)  worst month   -12  months>0  82%  deepest fall  -24 €  moves a year 3.1
+look 90 days, check every 30, band 0 bp      0.51 €/day (equal 0.37; diff t +2.5)  worst month   -13  months>0  87%  deepest fall  -24 €  moves a year 3.2
+look 90 days, check every 30, band 35 bp     0.52 €/day (equal 0.37; diff t +2.8)  worst month   -13  months>0  87%  deepest fall  -24 €  moves a year 2.3
+look 90 days, check every 7, band 35 bp      0.53 €/day (equal 0.37; diff t +3.0)  worst month   -11  months>0  89%  deepest fall  -23 €  moves a year 2.6
+look 180 days, check every 30, band 35 bp    0.45 €/day (equal 0.38; diff t +1.4)  worst month    -5  months>0  89%  deepest fall  -17 €  moves a year 2.1
+look 30 days, check every 7, band 35 bp      0.56 €/day (equal 0.37; diff t +3.9)  worst month    -9  months>0  88%  deepest fall  -15 €  moves a year 3.7
+look 7 days, check every 7, band 0 bp        0.20 €/day (equal 0.37; diff t -2.7)  worst month   -27  months>0  52%  deepest fall -154 €  moves a year 27.3
+    2023 rotation 0.29, equal 0.49 €/day; kraken+hyperliquid nan, bitfinex+hyperliquid 0.53, deribit+hyperliquid 0.45
+    2024 rotation 0.75, equal 0.53 €/day; kraken+hyperliquid nan, bitfinex+hyperliquid 0.78, deribit+hyperliquid 0.28
+    2025 rotation 0.10, equal 0.15 €/day; kraken+hyperliquid 0.67, bitfinex+hyperliquid 0.13, deribit+hyperliquid 0.14
+    2026 rotation 0.87, equal 0.40 €/day; kraken+hyperliquid 1.26, bitfinex+hyperliquid -0.30, deribit+hyperliquid 0.22
