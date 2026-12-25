@@ -125,6 +125,86 @@
 | MB1 | After a calm week, the whole crypto market breaks its 7-day low: does it keep falling long enough to pay a 1-for-4 short? 36 cases from 2020 to 2024, +388 bp each, t 1.96, 57% of it in three cases, bitcoin alone shows nothing. Needs another market with a long history (shares since 1960, currencies since 1975), rule fixed as it is. Kill: hit rate at or below the driftless one there | chart lane, C2 | **no better than random days on shares, 2026-12-22** (M584, `scripts/measure_market_break.py`); crypto alone stays at 36 cases | F564 0.05 | 854 cases on 49 US industries, 1926 to 2026, no number changed: −14 bp net a trade (t −1.5) against −17 on random days. The target comes first more often than chance (24% against about 19%), but stops watched at the close overshoot; filled at their exact level the sign turns to +9 to +25 bp, a fill nobody is promised. So nothing to trade, not a proof of absence |
 | INS1 | Has the price of insurance on the S&P 500 gone since 2014? Cboe's free indices: sellers earned +2.4 to +4.4% a year above a same-risk mix from 1986 to 2007, and −0.4 to −4.6% from 2014; buyers earn nothing either | IPS account; M582 | **measured, 2026-12-22**; the weekly put seller's −4.6% (t −2.9) is one of about 48 cells | F558 0.93, yes | `docs/REELS_TRANSCRIPT.md`, account 30 |
 
+## Plan of 2026-12-25: every idea still open, in the order of work (owner: "fait toi un plan avec le plus d'idée possible a explorer")
+
+How it was made: the 74 methods never tested, 29 queued and 86 half done of `registry/methods.csv`, the open rows below, my own ideas after TWINWK1, and two scouts (closed markets, funds, options, events; then large gains and learning rules). Each idea was searched in the lab's pages first.
+**P** is a guess that the idea survives its costs, set near its family's record (`scripts/base_rates.py`: carry 45%, settlement 43%, calendar 14%, charts and micro 9%, events 7%, flow 6%, options 0 of 15); it is not a forecast of a frozen test. Order = chance × size × speed of the answer ÷ hours, and what is not linked to a book already held comes first ([odds](../../experiments/four_books_v1/results/odds.txt): more independent bets before a bigger stake).
+
+### A. This week
+| Id | The bet | Who pays, and why | First step, and what kills it | P |
+|---|---|---|---|---|
+| **TWOCLK1** | SK Hynix has two contracts on trade.xyz: the Seoul share (`SKHX`) and the New York one (`SKHY`, a tenth of a share). When Seoul is shut New York prices it, and the reverse. Buy the one that lags, sell the other, close when the shut market reopens | those who push the contract whose home market sleeps; five nights a week instead of one week-end | Cost of a side 0.5 and 0.7 bp at 5,000 dollars plus 0.9 of fee, about 3 bp there and back; 59 weekdays from 10 July to 30 September, unread. Page and freeze before any price. Kills it: the premium of the New York share moves for good, not back | 0.25 |
+| **FUNDWK1** | a fund's contract against its own recipe over the week-end (SOXL and SMH, KORU and EWY, DRAM and the memory makers, TQQQ and the Nasdaq, MUU and MU, SOXL and SOXS) | the week-end crowd in one contract, when the fund's fair value is arithmetic | Pilot on week-ends already read, 10 July to 25 September, critic applied: +17.9 bp of all legs before costs on 11 week-ends (t 4.8; +13.9, t 2.4, entered four hours later), twelve sets tried, five kept; most of it is the thin SMH moving. Cost there and back 3 to 10 bp at 1,000 dollars. Next: a forward page on the books recorded since 13 November, SMH capped by its size. Close cousin of R530, so half a new bet | 0.30 |
+| **KRKWK1** | the week-end return on Kraken's own stock contracts | the same crowd, on a platform open to French residents | the costs of Sunday 27 December, then the page. Kills it: more than 25 bp there and back | 0.20 |
+| **HOLI1** (M525) | the same return on the days New York is shut alone (25 December, 1 January, 18 January, 15 February) | the same | R530 leaves these days out, so they are free. Too few to prove: a rider fixed in advance on FUNDWK1's and R1404's pages | 0.30 |
+| **UNLOCK2** (M057, M156) | sell a coin seven days before a large unlock, buy it back on the day; only when the unlock is large against its daily volume | insiders who sell what they receive | Seen 2021-2026 on 422 events, the contract's own payments left out: +3.24% an event (t 3.19, 63% won), and the paper lane R266 stopped with its container on 6 November after 2 events of 120. Restart it on a GitHub robot, on contracts open to us (Hyperliquid, Kraken), hedged by bitcoin. A loss can be large: cap by name. Kills it: under a third of the seen gain after 40 events | 0.25 |
+
+### B. Closed markets and twin contracts (hedged, many chances a year)
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| EWYPARTS1 | Korea's fund (EWY) against Samsung and SK Hynix, which are most of it, across Seoul's night | rides on TWOCLK1's page | 0.20 |
+| ASIAHOL1 | the return over the long Asian holidays (Lunar New Year, Golden Week, Chuseok) | count the past closures first, probably under ten; Lunar New Year is the next one | 0.20 |
+| WKND2 | a resting order instead of a crossing one at the week-end entries | after R530's and R479's reads | 0.20 |
+| REFIT1 | the hour the return sits in (18:00 to 20:00 New York): leave at 20:00 or at midnight | already printed by R1404's looks, nothing to add | — |
+
+### C. Options and volatility
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| DAYNIGHT1 | sell bitcoin's insurance only while New York is shut, hedged (Dmitriy Muravyev, Xuechuan Ni, 2020: stock options lose value by night and gain by day; abstract only) | share of the real moves by block of hours against the share the price of a day allots it | 0.15 |
+| VOLPAIR1 | the dearer of ether's and bitcoin's volatility sold, the other bought | ratio of the two indices against the ratio of what came, by year; four legs of cost kill it | 0.15 |
+| STRIP1 | the volatility contract (BVIV) against the option strip its index is made of | the gap in points of volatility, dates and size of the books; kills it: gap under the cost of the strip | 0.12 |
+| TERM1, SKEW1 | near insurance against far, puts against calls (M284 is blocked for data) | cost of the legs first; the lab is at 0 of 15 on options | 0.10 |
+| SPUT1 (O8) | a put sold far under the price, 45 days, only when insurance is dear | the rung R409 and R410 never climbed; one large fall pays for years | 0.10 |
+| PIN1 (M289, M440) | does bitcoin stick to the crowded strike before the Friday 08:00 expiry | counts of open contracts are recorded; the crypto expiry tests so far are null | 0.08 |
+| HIP4B | Hyperliquid's yes-or-no contracts against Deribit's options; also the sum of a set that should make one | left on 24 December on three snapshots; reopens only with a week of both books and the rule for French residents read | 0.10 |
+
+### D. Small losses, rare large gains
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| CONVEX1 | slow trend on 23 markets outside crypto (rates, currencies, metals, energy, shares), the half of the history never read: 2013 to 2026 | R237's rules unchanged, one read. Kills it: net at or below zero, or no large-gain shape | 0.30 |
+| TREND100 | the same trend on trade.xyz's hundred contracts, at 1 bp a side | only after CONVEX1 answers; its history is a year, too short to judge alone | 0.20 |
+| SPREADTREND1 | trend on gaps instead of prices: Brent less WTI, gold less silver, ether less bitcoin | free futures history, one frozen rule for all | 0.12 |
+| PANIC1 (M322) | the fifty largest coins bought for five days after a day when nearly all fall | new days only; seen +132 to +254 bp an event, not proven (t 1.2 to 1.6) | 0.12 |
+| TAG1 (M260, M060) | sell a coin the day Binance puts it under watch or announces its removal | seen +4.4% in a day (t 3.8, one of six variants), fading in 2026; robot on the notices | 0.15 |
+
+### E. Rents (carry), where the lab wins most often
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| KXSTOCK1 (M1242) | on one Kraken account: hold the tokenised share, sell its contract, keep the payment | are both legs open to a French resident, then the payments before October | 0.25 |
+| ONEACCT2 | two contracts on the same share, side set by what buyers paid last week | under a page; crossing costs kill it | 0.20 |
+| GASROLL1 (M533) | natural gas on trade.xyz against Lighter: same futures, different payments | months of payments against 10 bp of crossing | 0.20 |
+| DYDX2 (M469) | the dYdX and Lighter pairs, seen at 8 to 10% a year, at the real cost of each book | half the trades are in coins under 50,000 dollars a day: costs first; dYdX closes markets by vote ([R876](dydx_winddown_20261223.md)) | 0.20 |
+| LOOP1 (AL1) | staked ether, borrowed against and hedged | daily replay; liquidation in a crash kills it | 0.15 |
+| CARRYEXIT1 (S2) | which open carry will still pay in two weeks (a model on the exit, not the entry) | labels first; on coins R565 never read | 0.15 |
+
+### F. Price gaps with a date
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| USDT8J | platforms licensed in Europe must stop serving stablecoins without a European licence by 8 January 2027 ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-10/ESMA75-113276571-1742_Opinion_on_the_provision_of_crypto_asset_services_in_relation_to_non-MiCA-compliant_asset-referenced_tokens_and_e-money_tokens.pdf)): does the forced sale leave a gap on European books? | which books still trade it, and its size, by 2 January. Expected small: anyone can carry it to a deep market | 0.08 |
+| NIKKDIV1 (RECIPE1) | the Japanese and Korean index contracts drop by a known dividend at the end of March | page before the end of March | 0.20 |
+| PREIPO1 (L2, M296) | contracts on companies not yet listed, at the hour they become ordinary contracts | about ten events a year: count, then a page | 0.12 |
+| TWIN7 | a holding company against the listed shares it owns | page, then data on Lang & Schwarz | 0.15 |
+| HALT1 (M294) | the premium of a coin whose deposits are shut on one platform | recorder since October: count the cases | 0.10 |
+| KETF1 (KRX1) | Korean funds at twice the daily move must trade near Seoul's close; follow, then fade | the paper in full, then the funds' size × 2 × the move against the last half hour | 0.15 |
+
+### G. Rules that learn
+| Id | The question | First step, and what kills it | P |
+|---|---|---|---|
+| FEEBAND1 (M1201) | hourly signals that made 24.7 bp a day before costs filled at the last trade, 7.7 at the next one, and lost 71.9 after costs (DYN1): teach the rule the fee, so that it trades only when the gain covers it (Nicolae Gârleanu, Lasse Pedersen, 2013) | at Lighter's and trade.xyz's costs, on coins never opened | 0.12 |
+| MIXLEARN1 (M1202, M1205) | many memories averaged instead of one chosen; equal weights as the rival | same run as FEEBAND1 | 0.10 |
+| BOOKWEIGHT1 (M026, M281) | the money moved between our own books by their past gains (Yoav Freund, Robert Schapire, 1997) against fixed shares | on POOL4's seen weeks; fixed shares have won here so far (R228, R253, R580) | 0.10 |
+| ALARM1 (M1204, M479) | when to stop a book: an alarm valid at every look | on made-up books of known life, then R569 | 0.30, as a tool |
+
+### H. The lab itself (faster answers)
+| Id | The question | First step |
+|---|---|---|
+| POOL5 | one common answer for all the small books, week-end ones included | freeze before the end of March 2027 |
+| OLDHIST1 | for each waiting forward lane, an older history of the same mechanism that nobody has read (Kiro's L155; it gave R1400, R1401 and R1402 in one night) | list the 85 rounds marked RUNNING in `registry/rounds.csv`, mark those with such a history |
+| ROBOTS1 | the seven paper lanes that stopped with the container on 6 November (R224, R266, R268, R270, R272, R355, R364): which deserve a GitHub robot? | one line each; R364 already left |
+| FILLS1 (N2, MK3) | do real orders fill like the paper says? | the owner's act; the protocol is written |
+
+**Order for the next cycles:** TWOCLK1 → today's due read (R527-30) → FUNDWK1 with HOLI1 → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
+
 ## Results
 ### Q26 (2026-11-25; R525's seen daily nets at 1x, `experiments/gap_breadth_v1/results/pair_daily_net_1x.csv`)
 - **Full period:** mean pairwise correlation 0.20, median 0.04, over 66 pairs.
