@@ -898,3 +898,5 @@ F831,forecast,R1412-PAYS,2026-12-25T10:54Z,R1412 says PAYS by its second look (4
 F832,forecast,R1412-FADED,2026-12-25T10:54Z,R1412 says FADED at look 1 or 2,0.42,experiments/unlock_large_v1/PREREG.md,,
 F833,forecast,R1413-PAYS,2026-12-25T11:19Z,R1413 says PAYS,0.28,experiments/cvr_price_v1/PREREG.md,,
 F834,forecast,R1413-NOTHING,2026-12-25T11:19Z,R1413 says NOTHING,0.35,experiments/cvr_price_v1/PREREG.md,,
+F835,resolve,R1413-PAYS,2026-12-25T11:43Z,R1413 says PAYS,,experiments/cvr_price_v1/FINDINGS.md,1,read once 2026-12-25 11:38Z
+F836,resolve,R1413-NOTHING,2026-12-25T11:43Z,R1413 says NOTHING,,experiments/cvr_price_v1/FINDINGS.md,0,read once 2026-12-25 11:38Z

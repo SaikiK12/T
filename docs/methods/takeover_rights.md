@@ -16,7 +16,11 @@ Price of the right = last close − cash − value of the buyer's shares, if any
 | Sidley Austin, [October 2026](https://corpgov.law.harvard.edu/?p=183828) | 28 of the 59 public life-science deals of 2025 carry a right; the most it can pay: median 24 % of the cash (2021 to June 2026, seven outliers out) | no payout, no price |
 | Sris Chatterjee and An Yan, *JFQA* 43 (2008), 1001-1035 | why buyers offer a right: a signal under unequal knowledge. Abstract only read | older rights, tied to the buyer's share price |
 
-No page gives the return of buying on the last day (four searches). That is the question of [R1413](../../experiments/cvr_price_v1/PREREG.md).
+No page gives the return of buying on the last day (four searches). That was the question of [R1413](../../experiments/cvr_price_v1/PREREG.md).
+
+## What the lab has measured
+**R1413, read 2026-12-25: PAYS, on 23 deals of one manager's list** ([findings](../../experiments/cvr_price_v1/FINDINGS.md)). Mean +2.42 % of a whole stake (t 2.42), median +0.72; the right cost 20.9 cents per dollar
+promised and has paid 33.3. Undecided once three weak payments are set to zero. The list may lack about 14 deals that paid nothing, and the 21 deals without a price were the poorer ones. A fresh list decides (R1414).
 
 ## Can a French resident hold one?
 Interactive Brokers: a symbol ending in ".CVR" "represents a non-tradable Escrow entitlement … for which there is no ETA on a payment (if any)"; it
@@ -24,7 +28,7 @@ Interactive Brokers: a symbol ending in ".CVR" "represents a non-tradable Escrow
 ([page](https://www.interactivebrokers.com/support/faq/content/escrow-position-86692584), 2026-12-25). Not checked: the tax on the payment, and other brokers.
 
 ## Rungs
-1. History at the last close, one manager's list (R1413, frozen 2026-12-25).
+1. History at the last close, one manager's list (R1413, read 2026-12-25: PAYS, fragile). 1b. The same rule on the deals that list does not hold, found by the SEC's own search (R1414, being prepared).
 2. Deals closed from January 2024: prices not read, payouts falling due to 2030. The reserve.
 3. The choice between rights: approval already near, sales figure, asset sale; only after rung 1, on the reserve.
 4. The price a day or a week earlier, and rights outside medicine.

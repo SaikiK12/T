@@ -228,3 +228,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1407 fund_weekend_v1** (2026-12-25): PAYS, small, MEXC only (`experiments/fund_weekend_v1/FINDINGS.md:1`).
 - **R1409 kraken_samsung_v1** (2026-12-25): UNDECIDED (`experiments/kraken_samsung_v1/FINDINGS.md:1`).
 - **R1410 letf_close_v1** (2026-12-25): GONE (`experiments/letf_close_v1/FINDINGS.md:1`).
+- **R1413 cvr_price_v1** (2026-12-25): PAYS on 23 deals of one manager's list, UNDECIDED once three weak payments are zero (`experiments/cvr_price_v1/FINDINGS.md:1`).

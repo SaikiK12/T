@@ -100,3 +100,4 @@ data/kraken_samsung,REFETCH,python scripts/run_kraken_samsung.py fetch,docs/prov
 data/letf_close,REFETCH,python scripts/run_letf_close.py fetch seen; then fetch,docs/provenance/letf_close.json,"Hourly candles and payments of trade.xyz's SMSN, SKHX, XYZ100 and HYUNDAI, 30 May to 10 November 2026 (R1410)."
 data/unlocks/2026-12-25,REFETCH,python scripts/fetch_unlocks.py,docs/provenance/unlocks_20261225.json,DefiLlama calendar as of 2026-12-25; its events to the end of 2027 are in experiments/unlock_large_v1/events.csv.
 data/unlock_large,REFETCH,python scripts/run_unlock_large.py count,,Binance daily bars and payments of R1412's contracts; a new folder at each run.
+data/sec_ftd,REFETCH,web-fetch of the 64 half-month files listed by python scripts/run_cvr_price.py files,docs/provenance/sec_ftd.json,SEC fails-to-deliver files (PRICE is the close of the day before the settlement date); public

@@ -1,0 +1,6 @@
+all, open rights at zero                   put in 28 € a deal, back 46 €, mean wait 1.9 years, return a year 32 %
+all, open rights at cost                   put in 28 € a deal, back 51 €, mean wait 2.1 years, return a year 37 %
+without Amryt                              put in 29 € a deal, back 42 €, mean wait 2.1 years, return a year 20 %
+without Amryt, Achillion, Media General    put in 32 € a deal, back 37 €, mean wait 2.0 years, return a year 7 %
+Leap at zero                               put in 28 € a deal, back 39 €, mean wait 1.7 years, return a year 21 %
+payments cut by a third                    put in 28 € a deal, back 31 €, mean wait 1.9 years, return a year 4 %

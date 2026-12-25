@@ -1,0 +1,101 @@
+WORD: PAYS
+
+ALL DEALS (a right still open is taken at what it cost, or at what it has paid if that is more)
+deals 23; mean gain +2.42 % of a whole stake, t 2.42, deviation 4.8, median +0.72, winners 13
+without the best (Amryt Pharma Plc +15.0 %): +1.85 %, t 2.15; without the best three: +0.96 %; worst Nupathe Inc -4.2 %
+cents per dollar promised, each deal one vote: price 20.9, paid 33.3; median price 11.9
+price of the right, share of the money: mean 6.17 %, median 4.44 %; at or below zero in 1 deals
+  2013:  1 deals, -3.32 %
+  2014:  4 deals, +0.86 %
+  2015:  1 deals, +1.65 %
+  2016:  2 deals, +3.30 %
+  2017:  3 deals, +2.31 %
+  2019:  1 deals, +4.82 %
+  2020:  2 deals, +8.57 %
+  2021:  2 deals, +1.22 %
+  2022:  1 deals, -0.09 %
+  2023:  6 deals, +2.67 %
+
+THE SAME DEALS, a right still open counts for what it has paid, often zero
+deals 23; mean gain +1.77 % of a whole stake, t 1.57, deviation 5.4, median +0.72, winners 13
+without the best (Amryt Pharma Plc +15.0 %): +1.17 %, t 1.17; without the best three: +0.21 %; worst Resolute Forest Products Inc. -6.7 %
+cents per dollar promised, each deal one vote: price 20.9, paid 33.3; median price 11.9
+price of the right, share of the money: mean 6.17 %, median 4.44 %; at or below zero in 1 deals
+  2013:  1 deals, -3.32 %
+  2014:  4 deals, +0.86 %
+  2015:  1 deals, +1.65 %
+  2016:  2 deals, +3.30 %
+  2017:  3 deals, +2.31 %
+  2019:  1 deals, +4.82 %
+  2020:  2 deals, +8.57 %
+  2021:  2 deals, +0.19 %
+  2022:  1 deals, -0.59 %
+  2023:  6 deals, +0.60 %
+  open 7; zeros without a written record 7
+
+ONLY CLOSED RIGHTS
+deals 16; mean gain +3.31 % of a whole stake, t 2.41, deviation 5.5, median +3.08, winners 11
+without the best (Amryt Pharma Plc +15.0 %): +2.53 %, t 2.09; without the best three: +1.27 %; worst Nupathe Inc -4.2 %
+cents per dollar promised, each deal one vote: price 18.8, paid 43.2; median price 12.2
+price of the right, share of the money: mean 5.30 %, median 4.30 %; at or below zero in 1 deals
+  2013:  1 deals, -3.32 %
+  2014:  4 deals, +0.86 %
+  2015:  1 deals, +1.65 %
+  2016:  1 deals, +6.52 %
+  2017:  3 deals, +2.31 %
+  2019:  1 deals, +4.82 %
+  2020:  2 deals, +8.57 %
+  2021:  1 deals, +2.51 %
+  2023:  2 deals, +6.60 %
+
+ONLY A PRICE OF THE LAST DAY OR THE ONE BEFORE
+deals 13; mean gain +2.45 % of a whole stake, t 1.69, deviation 5.2, median +0.72, winners 7
+without the best (Amryt Pharma Plc +15.0 %): +1.41 %, t 1.29; without the best three: +0.17 %; worst Nupathe Inc -4.2 %
+cents per dollar promised, each deal one vote: price 24.6, paid 34.4; median price 12.6
+price of the right, share of the money: mean 5.47 %, median 4.44 %; at or below zero in 0 deals
+  2013:  1 deals, -3.32 %
+  2014:  3 deals, -0.07 %
+  2015:  1 deals, +1.65 %
+  2016:  1 deals, +6.52 %
+  2017:  2 deals, +4.70 %
+  2023:  5 deals, +3.56 %
+
+WITH THE RIGHTS THAT TRADED ON AN EXCHANGE
+deals 24; mean gain +2.25 % of a whole stake, t 2.32, deviation 4.8, median +0.40, winners 13
+without the best (Amryt Pharma Plc +15.0 %): +1.70 %, t 2.03; without the best three: +0.84 %; worst Nupathe Inc -4.2 %
+cents per dollar promised, each deal one vote: price 20.7, paid 31.9; median price 12.2
+price of the right, share of the money: mean 5.97 %, median 4.30 %; at or below zero in 1 deals
+  2013:  1 deals, -3.32 %
+  2014:  4 deals, +0.86 %
+  2015:  1 deals, +1.65 %
+  2016:  2 deals, +3.30 %
+  2017:  3 deals, +2.31 %
+  2019:  2 deals, +1.58 %
+  2020:  2 deals, +8.57 %
+  2021:  2 deals, +1.22 %
+  2022:  1 deals, -0.09 %
+  2023:  6 deals, +2.67 %
+
+LEFT OUT
+  Miromatrix Medical Inc.: price: last row too old
+  Zynerba Pharmaceuticals, Inc.: price: last row too old
+  Decibel Therapeutics, Inc.: price: last row too old
+  Pardes Biosciences, Inc.: price: last row too old
+  Sigilon Therapeutics, Inc.: price: last row too old
+  Spectrum Pharmaceuticals, Inc.: buyer's price: no row
+  Satsuma Pharmaceuticals, Inc.: price: last row too old
+  Jounce Therapeutics, Inc.: price: last row too old
+  Concert Pharmaceuticals, Inc.: price: last row too old
+  Albireo: price: last row too old
+  Opiant Pharmaceuticals, Inc.: price: last row too old
+  Abiomed: price: last row too old
+  Akouos, Inc.: price: last row too old
+  Radius Health, Inc.: price: last row too old
+  Zogenix: price: last row too old
+  Great Bear Royalties Corp.: buyer's price: no row
+  Adamas Pharmaceuticals, Inc.: price: last row too old
+  Prevail Therapeutics Inc: price: last row too old
+  Pfenex Inc: price: last row too old
+  Dova Pharmaceuticals Inc: price: last row too old
+  Ambit Biosciences Corp: price: last row too old
+  Thallion Pharmaceuticals Inc: Excluded: Canadian listing only (TSX), paid in Canadian dollars (C$0.1889 cash; CVR later paid C$0.01609, 0.00041 and 0.00374).

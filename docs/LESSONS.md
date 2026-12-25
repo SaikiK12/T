@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L163 (2026-12-25): a published average skips its blanks, and a blank is not a zero either
+- **What happened.** R1413 ([findings](../experiments/cvr_price_v1/FINDINGS.md)) asked whether a right nobody can resell is sold too cheaply. A manager's page said such rights paid 54 cents per dollar promised; the average left out every line without a figure.
+  Checked on the filings, the blanks hid zeros and also real payments (Durata, Furiex, Media General): 43.8 cents on the finished ones, 28.7 on all. The word was PAYS, on 23 deals of 46: the other half had no fresh price in the source I had chosen, and they were the poorer half.
+  The same morning I had closed the German twin with a fund's yearly receipts; a critic showed that they measure when the money comes, not what the claim is worth.
+- **What surprised me.** The price source covered half of the deals, and I learned it after the freeze. Counting rows needs no price. And a bench of planted faults passed breaks it should have caught, because Python reused its compiled copy when two versions had the same length in the same second (`python -B` cures it).
+- **What I will do differently.** Before a freeze, the program's own `check` runs on the whole list and prints how many cases have a price, by state; the power is simulated on that count. A published average is read with its blanks counted, each one looked up.
+  When a source says who chose the cases, the next test takes its cases from a register nobody chose (here the SEC's full-text search).
+- **Which line it changes.** None yet; second case after L127 (a list made today is hindsight).
+
 ## L162 (2026-12-25): the bench breaks formulas; nobody had broken the year between the freeze and the read
 - **What happened.** R1412 ([page](../experiments/unlock_large_v1/PREREG.md)) will be read by count, months from now. Its program gave back 422 known gains to 0.001 point and its tests caught 30 planted faults of 30. A critic then found six
   faults that none of this could see: the second look could follow any word of the first; a recorder stopped in March would have been read as a calendar without events; an empty daily copy was kept for good; a run that had failed kept its files and spoiled

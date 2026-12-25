@@ -1,0 +1,25 @@
+name,year,price,seen,age,base,right,paid,top,state,evidence,stake,gain,fair
+"Paratek Pharmaceuticals, Inc.",2023,2.19,2023-09-20,1,2.15,0.04,0,0.85,open,none,0.64412,-0.01338,-0.00161
+"Chinook Therapeutics, Inc.",2023,40.39,2023-08-11,0,40.0,0.39,1.86938,4.0,open,record,1.0,0.03413,0.03413
+Amryt Pharma Plc,2023,14.69,2023-04-11,1,14.5,0.19,2.42569,2.5,closed,record,1.0,0.14969,0.14969
+Neovasc Inc.,2023,29.54,2023-04-10,1,27.25,2.29,0,12.0,open,none,0.61542,-0.04925,-0.00154
+Resolute Forest Products Inc.,2023,21.92,2023-03-01,0,20.5,1.42,0,1.3,open,none,1.0,-0.06728,-0.0025
+"Oyster Point Pharma, Inc.",2023,11.17,2022-12-28,3,11.0,0.17,0,2.0,closed,none,1.0,-0.01772,-0.01772
+Epizyme,2022,1.47,2022-08-09,3,1.45,0.02,0,1.0,open,none,0.3675,-0.00592,-0.00092
+"Flexion Therapeutics, Inc.",2021,9.16,2021-11-16,3,8.5,0.66,0,8.0,open,record,0.28625,-0.02134,-0.00072
+Strongbridge Biopharma PLC,2021,2.04,2021-10-01,2,1.9208,0.1192,0.22687,1.0,closed,record,0.51,0.02513,0.02513
+Stemline Therapeutics Inc,2020,11.91,2020-06-05,3,11.5,0.41,0.9594,1.0,closed,record,1.0,0.04363,0.04363
+Achillion Pharmaceuticals Inc,2020,6.11,2020-01-23,3,6.3,-0.19,0.84767,2.0,closed,record,0.76375,0.1278,0.1278
+Celgene Corp,2019,110.02,2019-11-18,2,108.59,1.43,0,9.0,listed,record,1.0,-0.0165,-0.0165
+Alder Biopharmaceuticals Inc,2019,18.87,2019-10-17,3,18.0,0.87,1.82612,2.0,closed,record,1.0,0.04817,0.04817
+Ocera Therapeutics Inc,2017,1.77,2017-12-06,3,1.52,0.25,0,2.58,closed,none,0.17151,-0.02465,-0.02465
+Interoil Corp,2017,48.39,2017-02-21,1,44.63278,3.75722,4.90227,33.94,closed,record,0.35644,0.00719,0.00719
+Media General Inc,2017,18.8,2017-01-17,0,18.48739,0.31261,2.012,3.0,closed,record,1.0,0.08689,0.08689
+Tobira Therapeutics Inc,2016,41.5,2016-10-28,2,28.35,13.15,13.39653,49.84,open,record,0.20817,0.00072,0.00072
+Dyax Corp,2016,38.31,2016-01-21,1,37.3,1.01,3.60549,4.0,closed,record,1.0,0.06525,0.06525
+Safeway Inc,2015,35.1,2015-01-30,0,34.92,0.18,0.84572,3.2,closed,record,1.0,0.01647,0.01647
+Durata Therapeutics Inc,2014,24.0,2014-11-12,3,23.0,1.0,1.9367,5.0,closed,record,1.0,0.03653,0.03653
+Furiex Pharmaceuticals,2014,104.77,2014-07-02,0,95.0,9.77,9.47624,30.0,closed,record,0.87308,-0.00463,-0.00463
+Leap Wireless Intl Inc,2014,17.45,2014-03-12,1,15.0,2.45,3.29379,4.47,closed,none,0.97595,0.04475,0.04475
+Nupathe Inc,2014,4.17,2014-02-20,1,3.65,0.52,0,3.15,closed,record,0.33095,-0.0421,-0.0421
+Omthera Pharmaceuticals Inc,2013,13.29,2013-07-17,1,12.7,0.59,0,4.7,closed,record,0.70691,-0.03315,-0.03315
