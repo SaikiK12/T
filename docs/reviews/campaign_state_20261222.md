@@ -356,7 +356,59 @@ failure); at 2k +23, at 50k +658 (all cash at 50k if size costs double). Real mo
 - Open for the other session: R508's MEW and CHILLGUY trades after Hyperliquid's candles stop (#7); R509's forward
   root durability (#7); the `test_rule_check` 151 != 149 failure and the twin_shares_v1 sidecar.
 
+## 1j. Top traders, a dynamic switch, redeemable discounts (2026-12-23 18:10 UTC to 2026-12-25 01:05 UTC)
+
+The owner asked three questions in this stretch. Can the strategies and information of top traders be decoded, and
+reproduced by a retail account (REVERSE, R930-R933)? Is there a better dynamic strategy, or a better-executed one
+(DYN2, R941)? And do the lab's past studies support a patient buyer of redeemable staking tokens sold under their
+redemption value (R942)?
+
+| Unit (PR) | Round | Verdict | The number |
+|---|---|---|---|
+| REVERSE (#184, #185) | R930 | NULL | GMX v2's top 100 of 2024-10..2025-09 (ranked by weekly regularity) made a mean Sharpe of -0.08 the next year. Look-alike accounts lost -47.7%/yr, so the top lost less (DIFF +0.26, z 3.75) without winning. The USD-pnl leaderboard picks losers (Sharpe -0.32, z -3.1). No clone beats the Livret A at retail costs |
+| REVERSE-2 (#186) | R931 | NULL | Hyperliquid's top 100 from 26 pre-cut leaderboard captures: Sharpe +0.71 the next year (z 1.44, 95% CI -0.26..+1.68); look-alikes about zero; the test sees only Sharpe 1.4 or more |
+| #187 | none | process | `denylist.csv` rows reserve the forward windows of Kiro's frozen lanes; a forward lane now reserves its window in its freeze commit (UNIT_RULES §3) |
+| REVERSE-3 (#188) | R932 | NULL | Weekly top-100 re-selection has no edge over look-alikes on unseen 2023-08..2024-09 weeks (-0.04 SD next week, t -0.64). 49% of the 861 climbs to the top 1% end, within 13 weeks, in a liquidation or a loss of over half the capital |
+| REVERSE-3 (#188) | R933 | gate 0, forward | TID13 (each week, hold the decoded style that GMX's climbing accounts use): Sharpe 1.0 at 2x costs, +50.8%/yr on 139 seen weeks of 2024-01..2026-09; read on or after 2027-06-30 |
+| #189 | none | CI | Committed Kraken contracts fixture for R924's tests; `allocv4` assertions as ranges (the summer fit differs between host and CI) |
+| #190 | none | method | [Back to basics](back_to_basics_20261224.md): five sources of return, the small investor's advantages, how long an edge lives, the five-question card now in every brief |
+| DYN2BUILD (#191), DYN2V1 (#192), DYN2LANE (#193) | R941 | NULL (T1-T3), forward | On GMX v1's 2021-11..2023-07 traders, a history no test had read, TID13 loses -50.9%/yr at 2x (87 weeks). Better execution (netting, 20% vol target, no-trade band) divides drawdowns by about 3 and adds +0.1 to +0.2 of Sharpe, not significant. Forward pick: TSMOM_30d EXEC against cash |
+| #194, #195 | none | dossier | [Redeemable tokens sold under their redemption value](../methods/redemption_discounts.md): literature, episodes, the lab's earlier tests, the ladder of venues |
+| REDEEMDATA (#196), REDEEMEXT (#197) | none | data | 1,614 daily blocks, 91,100 + 17,320 executable quotes on 12 LSTs/LRTs, 0 mismatches against a second RPC; 49 redemption paths verified on-chain; Fluid's rsETH pool was paused through the rsETH exploit window |
+| REDEEMLANE (#198) | R942 | NULL at the bar, forward | 107 trades in 10 episodes, +26.2 bp per trade over cash, 0.44%/yr after tax against a 0.5% bar; 70% of it from 2024-03..07 (the end of the LRT points seasons) |
+
+**What it means**
+- **Top traders.** On two venues, the accounts at the top of a year's ranking keep no measurable edge the next year,
+  and GMX's visible leaderboard picks losers. Most of them hold one direction. A climb to the top 1% ends in a blow-up
+  about half the time. There is nothing to reproduce. The useful outputs are the base rates (survival, blow-ups) and
+  the decoded rule library.
+- **Dynamic switching.** The one dynamic rule that looked strong on seen weeks (TID13) failed on an older venue
+  history in a day, months before its forward read. Better execution cut the drawdowns but did not create a return.
+  This is the fifth lab test in which a dynamic rule loses to a fixed rule net of costs (DYN1, R233, R600, R810,
+  R941).
+- **Redeemable discounts.** The cause is real: sellers who will not wait for a withdrawal queue, and few patient buyers
+  in thin restaking pools. Measured on executable quotes and verified redemption paths, it pays, but little, and
+  mostly in one season.
+- **The pattern of the stretch.** Price patterns died out of time (TID13, top-trader persistence). Named causes held
+  but were too small (redeem; KRAKENHIST's liquid half, R920). CARRY_KHL is still the only measured edge, and real
+  money stays at 100% cash. R509's look 1, about 2027-02-17, decides the carry's weight.
+- **Process.** No reviewer agent by default, one agent per dependent chain, at most two in parallel. Every test step
+  of a merge chain is gated on its own exit code since #195.
+
 ## 2. Ranked queue for the next session
+
+**After the redeem track (2026-12-25 01:05 UTC)**, in order:
+1. A kill rule for CARRY_KHL stated on its causes, frozen before R509's look 1: Kraken's leverage demand (open
+   interest, positioning, R926's z gauge), the arbitrage capital on its coins (new EU venues and listings) and
+   Kraken's funding formula ([back to basics](back_to_basics_20261224.md) §4.1), with the stress tail of a crash of
+   the levered side.
+2. Risky benchmark rows in the allocator report: a world-equity index fund, and BTC/ETH held at the same volatility
+   (information only; back to basics §4.5).
+3. The Monday radar of 2026-12-28: read "Nouvelles pistes de la semaine"; consider REDEEMEXT's Fluid and Uniswap v4
+   pools for ezETH and rsETH as alarm-only markets.
+4. Dated reads: R510 look 2 about 2027-01-03; R509 look 1 about 2027-02-17; Kiro's forward reads on or after
+   2027-06-30T01:00Z (R877, R922, R923, R924, R926, R933, R941, R942), R878 from 2027-07-01; EUEU's Kraken fetch
+   before about 2027-11-20.
 
 **After wave 12 (2026-12-23 16:15 UTC)**, in order:
 1. Merge the running units (ONETRADE, STEPDECAY, EUEU, THINHIST), then ALLOCATOR4: the paper allocation with R920's

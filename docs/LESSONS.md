@@ -11,6 +11,22 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L155 · 2026-12-25 · An older history nobody had read decided in a day what a forward read would decide in six months
+- **What happened.** R933's weekly switch to the style of GMX's climbing accounts (TID13) made Sharpe 1.0 at 2x on
+  seen weeks, and its decisive read was set for 2027-06-30. A probe of mine found the same kind of position events on
+  GMX v1 (Arbitrum, 2021-08..2023-07), weeks no test had read. DYN2V1 fetched them on exact block-boundary weeks, and
+  TID13 lost -50.9%/yr at 2x there (R941, [FINDINGS](../experiments/x_dyn2_v1/FINDINGS.md)). Separately, the
+  redeem dossier merged (#194) without its README docs-index line: my merge chain piped the doc-index test through
+  `tail`, so its failure did not stop the chain. #195 added the line.
+- **What surprised me.** (1) The out-of-time window had been in public data all along. It needed the venue's previous
+  version, not a new venue. (2) A pipe hid an exit code in a chain I wrote myself.
+- **What I will do differently.** (1) Before a seen-window winner is left to a forward read alone, I look for an older
+  unread history of the same mechanism (a predecessor contract, venue version or chain) and test it first. (2) In a
+  merge chain, each test step is followed by its own `rc=$?` check, and nothing is piped before that check. (3) An id
+  a unit returns unused stays named as "returned" in its PREREG (M1355-M1359 in R942), so a grep finds it: I read the
+  line before reusing such an id.
+- **Instruction changed.** `campaign/UNIT_RULES.md` §4 ("Older history first") and the orchestrator's merge chain.
+
 ## L154 · 2026-12-25 · A card without its gain per day is a card I forget
 - **What happened.** The owner asked if there was nothing better, less ruled by luck. I compared volatility books, carry and gold, and left out the week-end return on stock contracts, held on paper since 4 December, because its card gave points per week-end and not euros per day. Its past is the steadiest of all that fits 2,000 €. Eighteen older week-ends could be read with four-hour candles, although the lab had written that hourly ones do not go back that far: the word was HOLDS, +51.0 bp a week-end, t 4.5 ([R1400](../experiments/xyzwinter_v1/FINDINGS.md)).
 - **What surprised me.** (1) The past called unreachable was one coarser candle away. (2) A t of 4.5 on fresh weeks still broke under one question: the choice made four hours earlier leaves nothing last winter and everything in the summer. The second program asked it, not me.
