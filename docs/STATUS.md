@@ -17,6 +17,9 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026 (matin), le contrat Samsung vendu sur Kraken et acheté sur trade.xyz, pour le paiement (R1409, [résultat](../experiments/kraken_samsung_v1/FINDINGS.md)) : indécis, et le gain fondait. Pas de mise.**
+  - **Par jour, sur 2 000 € :** 0,62 € du 1er octobre au 10 novembre 2026, jours jamais regardés ; cash 0,24 €. Tout vient d'octobre ; début novembre, l'écart était retombé à zéro. Pire semaine −12 €.
+  - **La suite :** la même règle sur toutes les actions cotées des deux côtés, d'un coup (KGAP1).
 - **25-12-2026 (matin), le week-end d'un fonds à levier contre son action (R1407, [résultat](../experiments/fund_weekend_v1/FINDINGS.md), [fiche B6](STRATEGY_BOOK.md)) : gagnant sur des week-ends jamais regardés, mais petit, et sur une plateforme fermée aux Français. Pas de mise.**
   - **Par jour, sur 2 000 € :** 0,35 € avec 2 000 € de positions en tout, 0,53 € avec 4 000 € ; environ moitié moins depuis août ; cash 0,24 €. 19 week-ends gagnés sur 22, pire −1,4 €.
   - **La suite :** la même règle aux vrais prix relevés sur deux plateformes ouvertes aux Français, trade.xyz et Lighter (R1408) : lectures le 9 février, le 11 mai et le 10 août 2027. Chance écrite : 0,25.

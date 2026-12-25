@@ -1,0 +1,14 @@
+payments, bp of one leg a day, by week:
+   kraken  xyz   gap
+t                   
+0    21.3 -1.5  22.8
+1     7.9 -4.6  12.5
+2    25.2  3.0  22.1
+3    10.2  1.4   8.7
+4   -13.9 -0.6 -13.3
+5    -0.1  0.2  -0.3
+October {'kraken': 11.9, 'xyz': -0.5, 'gap': 12.5} November {'kraken': -1.5, 'xyz': 0.2, 'gap': -1.7}
+hours at 40 bp or more on Kraken: 0, +0 bp of +355
+Kraken's volume a day, middle: October 295 k$, November 309 k$
+Kraken sold for the 41 days with no rule: payments +333, prices +21, costs -45 bp of one leg; net +3.76 bp of the capital a day, +0.75 euro
+price gap, bp: spread 24.4 middle 1.0

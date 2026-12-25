@@ -1,0 +1,12 @@
+1 October to 10 November 2026, never opened: UNDECIDED; 41 days, held 88%; 2 trades
+  the gap itself, bp of one leg a day: mean +9.0, middle +8.8, above zero 78%, without its three best days +6.5
+  paid    +4.19 bp of the capital a day
+  price   +0.03 bp of the capital a day
+  cost    -1.10 bp of the capital a day
+  net     +3.12 bp of the capital a day
+  net above cash +1.91 (t +0.55, 6 weeks); on 2,000 euros +0.62 euro a day, one leg = 1,000 (cash 0.24); worst day -34 bp, worst week -61, days above zero 54%, skew +0.1
+  twice the costs: net +3.46
+  decided on payments a day old: net +2.60
+  by week, net: +49 +31 +105 +7 -36 -28
+  01 Oct 17h to 31 Oct 17h: Kraken sold, payments +363, prices +11, costs -45 bp of one leg (gap)
+  01 Nov 17h to 07 Nov 18h: Kraken bought, payments -19, prices -9, costs -45 bp of one leg (gap)
