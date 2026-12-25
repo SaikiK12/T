@@ -430,3 +430,5 @@ R595,vol_week_v1,OPEN,registered/pending,behaviour,cex_perp,behaviour|cex_perp,m
 R596,vol_cost_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M624
 R597,vol_weekend_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M625
 R598,one_account_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M626
+R599,four_books_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M627
+R1400,xyzwinter_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M628

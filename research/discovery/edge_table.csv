@@ -703,3 +703,5 @@ M623,behaviour,cex_perp,,keyword:Calendar,keyword:perp,,TESTED,,R595
 M624,none,cex_perp,,keyword:cost,keyword:perp,,PARTIAL,,R596
 M625,none,cex_perp,,keyword:cost,keyword:perp,,PARTIAL,,R597
 M626,none,dex_perp,,keyword:leverage,keyword:Hyperliquid,,PARTIAL,,R598
+M627,none,cex_perp,,fallback,keyword:Bitfinex,,PARTIAL,,R599
+M628,none,rwa,tradfi,fallback,keyword:trade.xyz,,TESTED,,R1400

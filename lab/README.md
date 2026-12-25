@@ -135,6 +135,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`rebalance`](rebalance.py): Margin transfers between the two accounts of the Kraken-long / Hyperliquid-short carry (CARRY_KHL): cash management with a fixed plus proportional cost per transfer and a latency (REBALANCE, ...
 - [`recording_segments`](recording_segments.py): Streaming, non-overwriting recovery bundles for explicit RECORDED files.
 - [`redeem`](redeem.py): Redeemable-token data helpers (REDEEMDATA, 2026-12-24).
+- [`redeem_ext`](redeem_ext.py): Redeemable-token data helpers, extension venues (REDEEMEXT, 2026-12-25).
 - [`registry`](registry.py): Append-only register of research rounds (the machine-readable ROADMAP).
 - [`research`](research.py): Glue between data and search: the point-in-time research universe, costs, and guarded rule evaluation.
 - [`rev3data`](rev3data.py): REVERSE-3 (REV3-DATA, 2026-12-24): fixed windows, weekly grid, point-in-time climbers and matched non-climbers.
