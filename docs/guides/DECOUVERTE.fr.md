@@ -120,6 +120,36 @@ qu'une plateforme change sa règle. Le radar du lundi guette ces naissances.
 Les pistes suivantes : les traders du haut des classements, étudiés sur leurs trades publics (chantier REVERSE, en
 cours), et les tests sur données neuves déjà enregistrés (lectures à partir du 30 juin 2027).
 
+## Ce que les traders du haut, la stratégie dynamique et les jetons remboursables ont appris (24-25 décembre)
+
+Trois chantiers ont répondu à tes questions ([état de la campagne, section 1j](../reviews/campaign_state_20261222.md)).
+Aucun ne bat le portage Kraken + Hyperliquid. Ils apprennent trois choses sur la méthode.
+
+1. **Un motif de prix meurt hors de sa période ; une cause tient, mais elle peut être petite.**
+   - Les 100 meilleurs traders d'une année ne restent pas meilleurs l'année suivante, ni sur GMX (R930) ni sur
+     Hyperliquid (R931). Le classement en dollars de GMX choisit même des perdants. La moitié des montées vers le
+     top 1 % finissent, dans les 13 semaines, par une liquidation ou la perte de plus de la moitié du capital (R932).
+   - La règle qui suivait chaque semaine le style des comptes en train de monter (TID13) brillait sur les années déjà
+     vues : Sharpe 1,0. Sur un historique plus ancien que personne n'avait lu (GMX v1, 2021-2023), elle perd 51 % par
+     an (R941).
+   - Racheter patiemment les jetons de staking vendus sous leur valeur de remboursement repose sur une vraie cause :
+     des vendeurs qui ne veulent pas attendre la file de retrait, et peu d'acheteurs patients sur les petits pools.
+     Ça paie, mais peu : 0,44 % par an après impôt, dont 70 % sur une seule saison, de mars à juillet 2024 (R942).
+2. **Chercher d'abord un passé plus ancien que personne n'a lu.** La version précédente du même mécanisme (l'ancienne
+   version d'une plateforme, un ancien contrat, une autre chaîne) donne souvent un test sur données neuves tout de
+   suite, au lieu d'attendre six mois. C'est GMX v1 qui a tranché TID13 en une journée.
+3. **Une stratégie « dynamique » utile, c'est une règle fixe posée sur une cause, plus une règle d'arrêt liée à cette
+   cause.** Changer de stratégie selon les prix récents a perdu contre une règle fixe dans cinq tests du labo, frais
+   compris. Mieux exécuter (compenser les ordres, viser une volatilité, ne pas trader les petits écarts) divise les
+   pertes maximales par trois environ, mais ne crée pas de gain (R941). Ce qui reste utile, c'est de savoir quand une
+   cause s'éteint ([retour aux bases](../reviews/back_to_basics_20261224.md), section 3).
+
+Ajoute donc une neuvième question : **existe-t-il une version plus ancienne du même mécanisme, que personne n'a
+lue ?**
+
+La piste suivante : une règle d'arrêt du portage Kraken + Hyperliquid écrite sur ses causes (la demande de levier chez
+Kraken, l'arrivée d'arbitragistes, la formule de Kraken), figée avant la lecture de R509 vers le 17 février 2027.
+
 ## Trois garde-fous
 
 - **Pas d'argent réel** tant que les vérifications du propriétaire et la porte du labo (`lab.gate.go_real`) ne sont pas
