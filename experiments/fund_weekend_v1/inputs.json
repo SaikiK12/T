@@ -1,0 +1,8 @@
+{
+ "scripts/run_fund_weekend.py": "824e7e4c3538ef594eadac243a0ac3946af32f846517480170bb1218220851ac",
+ "scripts/run_two_clocks.py": "b583a66a2fc9e6c5dee1bbdfeb92323aa153ab977a997053eb6cc297b8e1620b",
+ "experiments/fund_weekend_v1/costs.json": "536665ed409b01590079e4864f02d6180455e6b410607d31ccf341ccfc3463ed",
+ "experiments/fund_weekend_v1/results/power.txt": "b44c61b307712b79676baa4782d70fc9e5c76c9b1fdb90d8d7ed56a14a65327e",
+ "experiments/fund_weekend_v1/results/seen.txt": "afb67cdf18e5ccf1c0705504f33909462b6f37c49c28bbf05dd2b87c90100138",
+ "tests/test_run_fund_weekend.py": "fba258028c072635b05af879d81f83f00e58379be89047c270a5db882c41df80"
+}

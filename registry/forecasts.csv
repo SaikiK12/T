@@ -869,3 +869,6 @@ F810,forecast,R1406-LOOK1-POSITIVE,2026-12-25T06:33Z,R1406's look 1 has a mean a
 F811,forecast,R1406-LOOK1-PAYS,2026-12-25T06:33Z,R1406's look 1 says PAYS,0.07,experiments/two_clocks_fwd/PREREG.md,,
 F810,resolve,R1406-LOOK1-POSITIVE,2026-12-25T06:32Z,,,experiments/two_clocks_fwd/FINDINGS.md,0,written and pushed (07609e3ec) before the read of 06:30 UTC; its hour 06:33Z was typed by hand and is wrong
 F811,resolve,R1406-LOOK1-PAYS,2026-12-25T06:32Z,,,experiments/two_clocks_fwd/FINDINGS.md,0,written and pushed (07609e3ec) before the read of 06:30 UTC; its hour 06:33Z was typed by hand and is wrong
+F812,forecast,R1407-A-PAYS,2026-12-25T06:45Z,R1407 part A says PAYS,0.4,experiments/fund_weekend_v1/PREREG.md,,
+F813,forecast,R1407-A-PAYS-OR-RETURNS,2026-12-25T06:45Z,R1407 part A says PAYS or RETURNS,0.68,experiments/fund_weekend_v1/PREREG.md,,
+F814,forecast,R1407-B-POSITIVE,2026-12-25T06:45Z,R1407 part B's mean after costs is above zero,0.66,experiments/fund_weekend_v1/PREREG.md,,

@@ -1,0 +1,18 @@
+trade.xyz, pilot week-ends: PAYS; 81 trades in 21 of 22 week-ends, 0 left without an exit; distance 42.8, cost 5.2 bp of all legs; share given back +0.70 (middle trade +0.57)
+  before costs, a week-end                                      21 nights:  +29.4 bp (t +3.44), middle +26.4, above zero 86%, best +100, worst -71, skew -0.3
+  after costs (decides)                                         21 nights:  +24.4 bp (t +2.86), middle +20.4, above zero 86%, best +95, worst -76, skew -0.3
+  after twice the costs                                         21 nights:  +19.4 bp (t +2.27), middle +14.4, above zero 76%, best +90, worst -80, skew -0.3
+  without the best week-end                                     20 nights:  +20.9 bp (t +2.55), middle +17.7, above zero 85%, best +86, worst -76, skew -0.5
+  one dollar of legs in every trade, a calendar day: +13.05 bp of the capital, +2.61 euro on 2,000 (cash 1.21 and 0.24); most legs at once 7 times the capital
+  every week-end, traded or not: slope of what follows on the distance +0.70 given back
+    COIN  18 trades, before costs  +17.6, after  +13.4
+    DRAM   8 trades, before costs  +57.4, after  +54.5
+    KORU   3 trades, before costs   +5.1, after   +1.4
+    NVDA  10 trades, before costs  +31.6, after  +25.5
+    SKHY  11 trades, before costs  +25.6, after  +22.9
+    SMH    9 trades, before costs   +6.5, after   -2.2
+    SNDK  15 trades, before costs  +54.3, after  +49.4
+    SOXL   7 trades, before costs  +24.8, after  +14.4
+six new week-ends, 1.0 of the seen gain: expected t 1.53, chance to pass 32%
+six new week-ends, 0.5 of the seen gain: expected t 0.76, chance to pass 13%
+six new week-ends, 0.0 of the seen gain: expected t 0.00, chance to pass 5%

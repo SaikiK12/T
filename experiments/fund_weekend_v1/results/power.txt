@@ -1,0 +1,12 @@
+194 cases; 71 trades in 21 week-ends; distance mean 23.7 middle 17.8 cost 5.9
+{'GGLL': 5, 'INTW': 7, 'KORU': 5, 'MSTU': 4, 'MUU': 1, 'RAM': 6, 'SNXX': 4, 'SOXL': 13, 'SOXS': 8, 'SQQQ': 9, 'TQQQ': 9}
+noise 15 bp a trade, share given back 1: PAYS 100%, RETURNS 0%, UNDECIDED 0%, ABSENT 0%
+noise 15 bp a trade, share given back 0.7: PAYS 98%, RETURNS 2%, UNDECIDED 0%, ABSENT 0%
+noise 15 bp a trade, share given back 0.5: PAYS 58%, RETURNS 42%, UNDECIDED 0%, ABSENT 0%
+noise 15 bp a trade, share given back 0.3: PAYS 5%, RETURNS 83%, UNDECIDED 11%, ABSENT 1%
+noise 15 bp a trade, share given back 0: PAYS 0%, RETURNS 4%, UNDECIDED 22%, ABSENT 74%
+noise 30 bp a trade, share given back 1: PAYS 94%, RETURNS 6%, UNDECIDED 1%, ABSENT 0%
+noise 30 bp a trade, share given back 0.7: PAYS 67%, RETURNS 25%, UNDECIDED 8%, ABSENT 0%
+noise 30 bp a trade, share given back 0.5: PAYS 33%, RETURNS 38%, UNDECIDED 29%, ABSENT 0%
+noise 30 bp a trade, share given back 0.3: PAYS 8%, RETURNS 32%, UNDECIDED 57%, ABSENT 4%
+noise 30 bp a trade, share given back 0: PAYS 0%, RETURNS 6%, UNDECIDED 62%, ABSENT 32%
