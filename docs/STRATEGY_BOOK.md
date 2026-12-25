@@ -179,6 +179,7 @@
 | Entrée, sortie | vendre après une hausse, acheter après une baisse, dimanche 16:00 → 20:00 |
 | Preuve | +58 pb par pari après coûts, 21 gagnés sur 23 (les semaines qui l'ont fait choisir parmi 14 contrats) ; +43 (erreur 47), 7 sur 11, sur les semaines jamais lues : **indécis**, deux paris font tout le gain |
 | Forme du gain | pire pari −1,4 % de la mise, meilleur +3,4 % ; environ trois week-ends sur quatre ont un pari |
+| Chance d'être devant le cash ([tirages](../experiments/copper_weekend_fwd/results/odds.txt), pas encore relus) | si le gain vu est vrai : 80 % après un mois, presque 100 % après un an ; avec la moitié : 60 % et 85 % ; si rien n'est vrai : 33 % et 23 % |
 | Décision | [R1418](../experiments/copper_weekend_fwd/PREREG.md), sur les vrais carnets depuis le 13-11 : au 12e pari (vers mars 2027), puis au 24e (vers fin juin). Chance écrite 0,38. Pas de mise avant |
 | Ce qui peut le tuer | l'ouverture du cuivre le week-end à la bourse de Chicago (faite pour l'or et l'argent cet été) |
 
