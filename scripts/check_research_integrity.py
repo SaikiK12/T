@@ -188,6 +188,8 @@ def audit(root: Path) -> dict:
             add("warning", "EXPERIMENT_MISSING", "No experiment path is registered.",
                 round_id=round_id)
             continue
+        if row["path"].endswith(f"/{row['lane']}/PREREG.md"):                  # a row cannot be edited: the lane's own page names its directory (R1401)
+            row["path"] = row["path"].removesuffix("/PREREG.md")
         directory = registered_path(row["path"], round_id)
         if directory is None:
             continue

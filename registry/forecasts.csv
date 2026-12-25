@@ -849,3 +849,5 @@ F1017,resolve,R943-H2,2026-12-25,R943 gate-0 read,,experiments/x_carrylife_v1/FI
 F1018,resolve,R943-H3,2026-12-25,R943 gate-0 read,,experiments/x_carrylife_v1/FINDINGS.md,0,"Resolve of F1014 (p 0.10): MAE(AB) - MAE(persistence) +0.48 bp/day on 2026-06..09 (AB 6.62..5.93 vs realised 6.07, 4.10, 4.81, 2.01), p 0.85: NULL"
 F795,forecast,R1401-PAYS,2026-12-25T03:45Z,R1401 says PAYS: euro and yen week-end fade above zero after costs on 24 unread week-ends (one-sided 5%),0.21,experiments/fx_weekend_v1/PREREG.md,,family calendar 14%; lifted by R464's two samples and the venue's written rule
 F796,forecast,R1401-RETURNS,2026-12-25T03:45Z,R1401 says PAYS or RETURNS: the drift is given back before costs,0.46,experiments/fx_weekend_v1/PREREG.md,,same page
+F797,resolve,R1401-PAYS,2026-12-25,R1401 read,,experiments/fx_weekend_v1/FINDINGS.md:1,0,"Resolve of F795; +1.1 bp a week-end after costs, t 0.19: UNDECIDED"
+F798,resolve,R1401-RETURNS,2026-12-25,R1401 read,,experiments/fx_weekend_v1/FINDINGS.md:1,0,"Resolve of F796; +4.9 bp before costs, t 0.89"

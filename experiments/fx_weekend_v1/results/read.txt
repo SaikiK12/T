@@ -1,0 +1,52 @@
+word: UNDECIDED
+after costs, from the next trade (decides)                  15 week-ends:   +1.1 bp (t +0.19, deviation 21), above zero 67%, worst -54, best +41, without the best -1.8
+before costs, from the next trade (decides)                 15 week-ends:   +4.9 bp (t +0.89, deviation 21), above zero 73%, worst -49, best +46, without the best +2.0
+before costs, from the last trade                           15 week-ends:   +7.1 bp (t +1.22, deviation 23), above zero 73%, worst -50, best +44, without the best +4.5
+costs twice                                                 15 week-ends:   -2.8 bp (t -0.51, deviation 21), above zero 53%, worst -58, best +36, without the best -5.6
+  xyz_EUR alone, before costs                                6 week-ends:   -9.3 bp (t -0.73, deviation 31), above zero 67%, worst -61, best +17, without the best -14.6
+  xyz_JPY alone, before costs                                8 week-ends:  +13.8 bp (t +1.32, deviation 29), above zero 75%, worst -37, best +52, without the best +8.3
+  lighter_EURUSD alone, before costs                         8 week-ends:   -4.4 bp (t -0.68, deviation 18), above zero 38%, worst -33, best +21, without the best -8.1
+  lighter_USDJPY alone, before costs                         7 week-ends:  +11.8 bp (t +1.58, deviation 20), above zero 86%, worst -23, best +40, without the best +7.2
+  drift 10 to 20 bp, after costs                            11 week-ends:   -4.6 bp (t -0.65, deviation 24), above zero 64%, worst -54, best +20, without the best -7.1
+  drift 20 bp and more, after costs                          8 week-ends:  +13.1 bp (t +1.69, deviation 22), above zero 50%, worst -13, best +47, without the best +8.2
+control: the same a day earlier, market shut, before costs  11 week-ends:   -6.3 bp (t -2.64, deviation 8), above zero 18%, worst -19, best +4, without the best -7.3
+trades entered whose exit has no print, left out: 0
+Lighter's two on R464's week-ends (April to September)      12 week-ends:   +6.6 bp (t +1.85, deviation 12), above zero 75%, worst -12, best +33, without the best +4.2
+Lighter's six thin pairs, all weeks, before costs           12 week-ends:  -10.7 bp (t -0.52, deviation 71), above zero 42%, worst -214, best +72, without the best -18.2
+Bitfinex, euro and pound, since September 2020, before costs  52 week-ends:   +7.7 bp (t +1.91, deviation 29), above zero 65%, worst -80, best +102, without the best +5.9
+  2020                                                       7 week-ends:  +22.3 bp (t +1.48, deviation 40), above zero 71%, worst -10, best +102, without the best +9.0
+  2021                                                      20 week-ends:  +13.5 bp (t +2.30, deviation 26), above zero 75%, worst -51, best +61, without the best +11.0
+  2022                                                       9 week-ends:   -0.4 bp (t -0.05, deviation 28), above zero 67%, worst -67, best +27, without the best -3.9
+  2023                                                       7 week-ends:   +3.9 bp (t +0.52, deviation 20), above zero 43%, worst -17, best +46, without the best -3.0
+  2024                                                       3 week-ends:   +1.5 bp (t +1.31, deviation 2), above zero 67%, worst +0, best +4, without the best +0.4
+  2025                                                       5 week-ends:   +5.7 bp (t +0.66, deviation 19), above zero 60%, worst -24, best +23, without the best +1.3
+  2026                                                     1 week-ends
+  2025-12-05 lighter_USDJPY  drift  -24.4, before costs  +18.6, after  +13.6
+  2025-12-19 lighter_EURUSD  drift  +16.8, before costs  +15.3, after  +13.4
+  2025-12-19 lighter_USDJPY  drift  +21.9, before costs   +4.6, after   -0.4
+  2026-01-02 lighter_EURUSD  drift  -10.4, before costs  -16.6, after  -18.5
+  2026-01-02 xyz_EUR         drift  +11.1, before costs  +17.0, after  +13.1
+  2026-01-02 xyz_JPY         drift  -10.8, before costs  +12.1, after   +7.5
+  2026-01-16 lighter_EURUSD  drift  -15.6, before costs  +21.5, after  +19.6
+  2026-01-23 lighter_EURUSD  drift  +17.4, before costs  -32.7, after  -34.6
+  2026-01-23 xyz_JPY         drift  -84.5, before costs  +51.8, after  +47.2
+  2026-01-30 lighter_USDJPY  drift  -10.3, before costs  +25.3, after  +20.3
+  2026-01-30 xyz_JPY         drift  +38.1, before costs   +3.2, after   -1.4
+  2026-02-06 lighter_USDJPY  drift  +34.7, before costs  +39.8, after  +34.8
+  2026-02-06 xyz_JPY         drift  +24.7, before costs  +51.3, after  +46.7
+  2026-02-13 xyz_EUR         drift  +11.8, before costs   +5.9, after   +2.0
+  2026-02-20 lighter_USDJPY  drift  -57.1, before costs   +1.9, after   -3.1
+  2026-02-27 lighter_EURUSD  drift  -16.3, before costs   -4.4, after   -6.3
+  2026-02-27 xyz_EUR         drift  -10.2, before costs  -33.0, after  -36.9
+  2026-03-06 xyz_EUR         drift  -16.4, before costs  -61.2, after  -65.1
+  2026-03-06 xyz_JPY         drift  +13.3, before costs  -37.4, after  -42.0
+  2026-03-13 lighter_USDJPY  drift  -12.7, before costs  +15.3, after  +10.3
+  2026-03-13 xyz_JPY         drift  -38.3, before costs  +25.8, after  +21.2
+  2026-03-20 lighter_EURUSD  drift  -15.1, before costs   +8.1, after   +6.2
+  2026-03-20 xyz_EUR         drift  -13.8, before costs  +13.0, after   +9.1
+  2026-03-20 xyz_JPY         drift  +17.0, before costs   +3.1, after   -1.5
+  2026-03-27 lighter_EURUSD  drift  -10.1, before costs  -17.3, after  -19.2
+  2026-03-27 xyz_JPY         drift  +13.7, before costs   -0.0, after   -4.6
+  2026-04-10 lighter_EURUSD  drift  -41.4, before costs   -9.0, after  -10.9
+  2026-04-10 lighter_USDJPY  drift  +24.6, before costs  -22.7, after  -27.7
+  2026-04-10 xyz_EUR         drift  -52.2, before costs   +2.6, after   -1.3

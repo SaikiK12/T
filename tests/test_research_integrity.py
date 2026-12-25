@@ -219,6 +219,12 @@ class DescriptiveRoundTests(unittest.TestCase):
                 self.assertTrue(any(c[0] in ("error", "warning") and c[1].startswith(("LANE_PATH", "EXPERIMENT"))
                                     for c in codes), codes)
 
+    def test_a_path_to_the_lanes_own_page_names_its_directory(self):
+        wrong = {"LANE_PATH_MISMATCH", "EXPERIMENT_NOT_DIRECTORY"}
+        self.assertFalse(wrong & {c[1] for c in self.audit_row("experiments/f_probe_v1/PREREG.md")})
+        self.assertTrue(wrong & {c[1] for c in self.audit_row("experiments/f_other_v1/PREREG.md")})
+        self.assertTrue(wrong & {c[1] for c in self.audit_row("experiments/f_probe_v1/FINDINGS.md")})
+
 
 class ReassignmentTests(Fixture, unittest.TestCase):
     """The fixture's registry row is R233; these specs declare another id."""

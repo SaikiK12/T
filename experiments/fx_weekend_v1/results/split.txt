@@ -1,0 +1,14 @@
+unread, euro, after costs                                   10 week-ends:  -10.7 bp (t -1.33, deviation 25), above zero 40%, worst -65, best +20, without the best -14.0
+unread, yen, after costs                                    12 week-ends:   +4.6 bp (t +0.64, deviation 25), above zero 50%, worst -42, best +47, without the best +0.7
+unread, without the two largest week-ends in size           13 week-ends:   +2.2 bp (t +0.66, deviation 12), above zero 69%, worst -22, best +20, without the best +0.8
+read before, euro, after costs                               9 week-ends:   +1.5 bp (t +0.45, deviation 10), above zero 56%, worst -10, best +17, without the best -0.5
+read before, yen, after costs                               15 week-ends:  +10.1 bp (t +2.36, deviation 17), above zero 80%, worst -20, best +42, without the best +7.8
+read before, without the two largest week-ends in size      14 week-ends:   +3.7 bp (t +1.45, deviation 10), above zero 79%, worst -13, best +20, without the best +2.5
+unread       trade.xyz dollar            16 week-ends, drift deviation  16.0 bp, share given back +0.10 (error 0.38)
+unread       trade.xyz euro against yen  16 week-ends, drift deviation  15.4 bp, share given back +0.82 (error 0.13)
+unread       Lighter   dollar            14 week-ends, drift deviation  14.2 bp, share given back -0.30 (error 0.31)
+unread       Lighter   euro against yen  14 week-ends, drift deviation  12.4 bp, share given back +0.65 (error 0.19)
+read before  trade.xyz dollar            24 week-ends, drift deviation  15.5 bp, share given back +0.42 (error 0.14)
+read before  trade.xyz euro against yen  24 week-ends, drift deviation   9.4 bp, share given back +0.80 (error 0.14)
+read before  Lighter   dollar            13 week-ends, drift deviation  13.9 bp, share given back +0.47 (error 0.24)
+read before  Lighter   euro against yen  13 week-ends, drift deviation  10.9 bp, share given back +0.62 (error 0.14)
