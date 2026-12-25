@@ -11,6 +11,14 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L160 (2026-12-25): a claim about an old page is copied from its table, not from memory
+- **What happened.** A critic read R1401 again ([page](../experiments/fx_weekend_v1/FINDINGS.md)): the figures hold, eight sentences did not. The worst one is also in L158: "the lab knew since R465 that the
+  common move is news". R465's plain fade paid +45.3 bp on the 18 week-ends that decided (p 0.005); only its eight week-ends of February to April gave −1.3, where the version against the median had +47.7
+  (p 0.07, not deciding). L158 is corrected here: R465 leaned that way on eight week-ends, it did not know it.
+- **What surprised me.** The error pleased me: it made R1401's failure look foreseeable and the next idea look wise. Every wrong sentence leaned toward a cleaner story, once more (L051, L053, L127).
+- **What I will do differently.** When a new page explains itself by an old one, the old line is pasted with its count and its p beside the sentence, before the freeze.
+- **Which line it changes.** None: the rule exists (step 0 of the page, "each hit is checked on its page, never from memory"). It was not applied to a finding's reading, only to a page's premise; it holds for both.
+
 ## L159 (2026-12-25): the date on which the payer's rule last changed comes before the replay
 - **What happened.** Three rents read in one day on fresh dates, each splendid on the seen ones. Samsung's payment gap (R1409): +12.8 bp a day in September, +1.9 over cash after, undecided. The push
   at Seoul's close (R1410): +199 bp of the shares a day in June and July, t 2.9, then −35: GONE. The thirty-day carry (R527-30): PASS by its rule, 5.0 bp a day of payments, 1.3 in the last ten days, 1.5
