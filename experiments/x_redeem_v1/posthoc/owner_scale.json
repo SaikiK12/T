@@ -1,0 +1,54 @@
+{
+ "note": "post hoc label after the gate-0 read; decides nothing",
+ "eth_usd_2026_09_29": 2676.94,
+ "usd_per_eur_ecb_2026_09_29": 1.1355,
+ "eth_eur": 2357.4988991633645,
+ "years": 4.418891170431212,
+ "stakes": {
+  "2000": {
+   "ticket_eth": 0.8483567057909402,
+   "max_open": 1,
+   "stake_eth": 0.8483567057909402,
+   "trades": 10,
+   "mean_x_bp": 21.6007783038002,
+   "gain_eth_per_yr": 0.004147005304623539,
+   "gain_eur_per_yr_before_tax": 9.776560440474626,
+   "gain_eur_per_yr_after_tax": 6.706720462165593,
+   "pct_of_stake_per_yr_after_tax": 0.33533602310827965,
+   "worst_trade_bp": 6.7905048410792395
+  },
+  "10000": {
+   "ticket_eth": 1.0,
+   "max_open": 4,
+   "stake_eth": 4.241783528954701,
+   "trades": 24,
+   "mean_x_bp": 20.704510074975648,
+   "gain_eth_per_yr": 0.011245088929196808,
+   "gain_eur_per_yr_before_tax": 26.510284771575613,
+   "gain_eur_per_yr_after_tax": 18.18605535330087,
+   "pct_of_stake_per_yr_after_tax": 0.1818605535330087,
+   "worst_trade_bp": 5.621088886278272
+  },
+  "50000": {
+   "ticket_eth": 10.0,
+   "max_open": 2,
+   "stake_eth": 21.208917644773507,
+   "trades": 74,
+   "mean_x_bp": 25.804786510354635,
+   "gain_eth_per_yr": 0.4321342454740522,
+   "gain_eur_per_yr_before_tax": 1018.7560079958693,
+   "gain_eur_per_yr_after_tax": 698.8666214851662,
+   "pct_of_stake_per_yr_after_tax": 1.3977332429703326,
+   "worst_trade_bp": 5.04871549029399
+  }
+ },
+ "primary_concentration": {
+  "total_x_eth": 2.807917316807331,
+  "largest_episode": [
+   "2024-03-07",
+   "2024-07-13"
+  ],
+  "largest_share": 0.6994915187337745,
+  "V_pct_yr_without_largest": 0.19095355279196988
+ }
+}

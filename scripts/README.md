@@ -186,7 +186,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (345)
+## Run: one lane's frozen measurement (346)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -492,6 +492,7 @@ line is the first line of the script's own docstring.
 - [`run_x_onetrade_fwd.py`](run_x_onetrade_fwd.py): x_onetrade_fwd_v1 (R922): One Trading-long / Hyperliquid-short carry on rows nobody has seen (ONETRADE, 2026-12-23).
 - [`run_x_points.py`](run_x_points.py): x_points_v1 (R921, POINTS): did farming perp-DEX points programmes pay more than a hedged farm cost?.
 - [`run_x_position.py`](run_x_position.py): x_position_v1 (R926): does Kraken's long/short account count predict the Kraken-minus-Hyperliquid funding gap D, and does a side rule that uses it avoid CARRY_KHL's losing entries? (POSITION, ...
+- [`run_x_redeem.py`](run_x_redeem.py): R942 x_redeem_v1 gate-0 read (REDEEMLANE): the patient buy-and-redeem book, 2022-05-01..2026-09-30.
 - [`run_x_revclimb.py`](run_x_revclimb.py): R932 x_revclimb_v1 gate-0 read (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f5b61bc1).
 - [`run_x_revdyn.py`](run_x_revdyn.py): R933 x_revdyn_v1 gate 0 (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f0b8d8c8) and lab/revdyn.py.
 - [`run_x_revhl.py`](run_x_revhl.py): R931 x_revhl_v1 runner (REVERSE-2 track, REV2-READ 2026-12-23).
@@ -613,7 +614,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (298)
+## Tools and everything else (300)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -887,6 +888,8 @@ line is the first line of the script's own docstring.
 - [`x_krakenhist_read.py`](x_krakenhist_read.py): R920 x_krakenhist_v1 read (written after the freeze, before the read; PREREG section "Order" step 3).
 - [`x_position_posthoc.py`](x_position_posthoc.py): x_position_v1 (R926) post hoc labels, run after the gate-0 read (not in the frozen PREREG; counted as trials): - P1: T1d's z with D's recent path (c7, c1) as extra controls, and with week FE: is z ...
 - [`x_position_probe.py`](x_position_probe.py): x_position_v1 (R926) T3 feasibility probe: does Kraken's analytics endpoint keep long-short-info history, so that positioning for 2026-12-24..2027-06-29 can be fetched at the read (2027-06-30) ...
+- [`x_redeem_fwd.py`](x_redeem_fwd.py): R942 x_redeem_v1 T3 forward fetch and read (REDEEMLANE), window 2026-10-01..2027-06-29.
+- [`x_redeem_power.py`](x_redeem_power.py): R942 x_redeem_v1 power step, from dispersion only (REDEEMLANE, 2026-12-25).
 - [`x_revhl_power.py`](x_revhl_power.py): Formation-only power and design checks for R931 x_revhl_v1 (REV2-PREREG, 2026-12-23).
 - [`x_revtop_posthoc.py`](x_revtop_posthoc.py): R930 x_revtop_v1 post hoc label (after the read; not in the PREREG): the T3 MIRROR clone split by T2 type.
 - [`x_revtop_power.py`](x_revtop_power.py): R930 x_revtop_v1 power and design checks from formation rows only (REV-PREREG, before the freeze).
