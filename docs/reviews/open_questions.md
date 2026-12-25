@@ -203,6 +203,20 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 | ROBOTS1 | the seven paper lanes that stopped with the container on 6 November (R224, R266, R268, R270, R272, R355, R364): which deserve a GitHub robot? | one line each; R364 already left |
 | FILLS1 (N2, MK3) | do real orders fill like the paper says? | the owner's act; the protocol is written |
 
+### I. From the two scouts of 25 December, new here, lower in the queue
+Sources seen as search extracts or from memory only: each paper is read in full before a page.
+| Id | The bet | First step, and what kills it | P |
+|---|---|---|---|
+| BASISMOM1 | commodities whose near contract has beaten the second one, against the reverse (Martijn Boons, Melissa Porras Prado, 2019) | free prices by maturity, years after the paper only | 0.15 |
+| MARGINUP1 | after an exchange raises the deposit it asks on a metal or an energy, those with borrowed money must cut | list the notices, then five days against ordinary days | 0.12 |
+| CHEAPVOL1 | buy the insurance of a small coin when it costs far less than its recent moves (Amit Goyal, Alessio Saretto, 2009, on shares) | count the expiries where the spread is smaller than the gap | 0.10 |
+| UNLOCKVOL1 | buy options before a dated unlock instead of selling the coin: small loss, large gain | few of these coins have options: count | 0.08 |
+| LIQRUN1 (P1) | follow the price towards a large public liquidation level, short stop, out after the cascade (Carol Osler, 2005, on currencies) | size first, then first passage against s/(s+T) | 0.12 |
+| FUNDTREND1 | trend in the payment itself, on the young contracts | persistence by age is measured (EARLY1): the gain after fees is the question | 0.12 |
+| BOOKTREND1 | keep the books that earned over the last year (Sina Ehsani, Juhani Linnainmaa, 2022) | same run as BOOKWEIGHT1 | 0.10 |
+| USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 |
+| EARNVOL1 | options bought before company results (Chao Gao, Yuhang Xing, Xiaoyan Zhang, 2018) | paid quotes and an American broker: left unless both come free | 0.05 |
+
 **Order for the next cycles:** TWOCLK1 → today's due read (R527-30) → FUNDWK1 with HOLI1 → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
 
 ## Results
