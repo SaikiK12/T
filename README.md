@@ -63,15 +63,15 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                887  reading guides, rules, method dossiers, reviews and provenance
+docs/                                888  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             16  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            15  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        153  one provenance record per data folder
-  reviews/                           558  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           559  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5195  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
-lab/                                 180  the Python library (`python -m lab`): engines, gates, registry, statistics
+experiments/                        5207  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+lab/                                 181  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
 research/                            505  received sources, research designs and prototypes
@@ -81,9 +81,9 @@ research/                            505  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            407  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-scripts/                             884  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             888  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               661  unittest suite, one module per script or lab module
+tests/                               664  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room
@@ -195,6 +195,7 @@ Read by task, not the whole list.
   - [Rulebook: for each decision (size, hold, stop, share, execute), the best rule somebody measured, with the names, and the subjects never done here](docs/methods/decision_rules.md)
   - [Dossier: dealer gamma (GEX) and signed option flow](docs/methods/gex.md)
   - [Dossier: funding carry on perpetual futures (and its cousins)](docs/methods/carry.md)
+  - [Dossier: The return of a price when its outside reference comes back (dossier, opened 2026-12-25)](docs/methods/calendar_weekend.md)
   - [Dossier: fund shares sold under the value of what they own (UK trusts, German property funds, French SCPI; started 2026-12-23)](docs/methods/fund_discounts.md)
   - [Dossier: Pendle principal tokens held to maturity (GE2)](docs/methods/pendle_pt.md)
   - [Dossier: redeemable tokens (LSTs, LRTs) sold under their redemption value, bought from sellers in a hurry and redeemed after the queue (started 2026-12-24)](docs/methods/redemption_discounts.md)
@@ -518,6 +519,7 @@ Read by task, not the whole list.
   - [DYN2, a dynamic strategy against a well-executed fixed trend, and the climber detector out of time (R941; T1-T3 NULL, forward read on or after 2027-06-30T01:00Z): on unused 2021-2023 data TID13 fed by GMX v1 traders loses (-50.9%/yr at 2x in R933's accounting, -16.6%/yr executed) and trails strategy momentum (-34.5%/yr, t -0.95); netting, a 20% volatility target and a no-trade band raise the Sharpe by 0.1-0.2 (not significant) and cut drawdowns about 3x; DMA and TID13 trail the fixed trend ensemble; the frozen forward pick is the plain 30-day trend (+12.5%/yr at 2x, t 0.69 against cash) (2026-12-24, French summary)](docs/reviews/dyn2_20261224.md)
   - [Redeemable tokens data, 2026-12-24: daily executable quotes (1/10/100 ETH buy, 10 ETH sell) and protocol redemption values for 12 LSTs/LRTs on Ethereum L1, 2022-05-01..2026-09-30, second RPC 0 mismatches; no discount statistic](docs/reviews/redeem_data_20261224.md)
   - [Redeemable tokens, extension venues, 2026-12-25: Fluid DEX and Uniswap v4 quotes on REDEEMDATA's daily blocks (3,598 token-days, 14,717 ok quotes, second RPC 0 mismatches), Balancer V3 has no quotable WETH pool, the Fluid rsETH pool reverted on 37 of 38 days of the 2026-04-19..05-25 exploit window, weETH out-of-gas days retried; redemption paths verified on the contracts' daily state (65 rows, 49 on-chain, 11 unverified; rsETH withdrawals shut 2026-04-18T18:21Z..05-14T17:18Z, EigenLayer escrow 7 to 14 days on 2025-04-17); no discount statistic (French summary)](docs/reviews/redeem_ext_20261225.md)
+  - [The patient buyer of redeemable staking tokens (R942; T1 NULL at gate 0, forward read on or after 2027-06-30T01:00Z): buying LSTs/LRTs under their redemption value at 10 ETH and redeeming adds +26 bp per trade over cash (107 trades, 10 episodes) but only 0.44%/yr after tax on a 10-ticket stake, under the 0.5% bar; 70% comes from the 2024-03..07 LRT season; depth costs 7 bp from 1 to 100 ETH, gas kills tickets under 10 ETH; about 7, 18 and 700 EUR/yr after tax at 2k, 10k and 50k EUR (2026-12-25, French summary)](docs/reviews/redeem_20261224.md)
 
 ### 8. History: dated plans and handoffs
 Superseded by STATUS and the registry. They are kept as dated evidence: frozen lanes and source records cite most of

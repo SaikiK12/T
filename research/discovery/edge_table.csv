@@ -705,3 +705,8 @@ M625,none,cex_perp,,keyword:cost,keyword:perp,,PARTIAL,,R597
 M626,none,dex_perp,,keyword:leverage,keyword:Hyperliquid,,PARTIAL,,R598
 M627,none,cex_perp,,fallback,keyword:Bitfinex,,PARTIAL,,R599
 M628,none,rwa,tradfi,fallback,keyword:trade.xyz,,TESTED,,R1400
+M1350,protocol,lst,cex_perp,keyword:LSTs,keyword:LSTs,,REGISTERED,,R942
+M1351,financing,cex_perp,,keyword:funding,keyword:Perp,,REGISTERED,,R942
+M1352,forced,cex_perp,,keyword:redemption,keyword:funding,,REGISTERED,,R942
+M1353,forced,dated,cex_perp,keyword:redemption,keyword:quarterl,,REGISTERED,,R942
+M1354,forced,cex_perp,,keyword:redemption,keyword:funding,,REGISTERED,,R942

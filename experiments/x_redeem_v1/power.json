@@ -1,0 +1,28 @@
+{
+ "unit": "REDEEMLANE",
+ "lane": "x_redeem_v1",
+ "rid": "R942",
+ "inputs": {
+  "experiments/x_waitprice_v1/results/t2_trades.csv": "43413ca698dddb1881c8cd81ce7b968811ddf0673e6d0f075cbd1c7daf25a630",
+  "data/gas_costs/gas.csv": "ba1504efec1158f92a2b69826988a03a2241a2c3f0dd0fa587da734b9a5bac94"
+ },
+ "note": "dispersion only: WAITPRICE's seen stETH Curve trades (1 ETH, R886) and gas levels; no REDEEMDATA or REDEEMEXT quote read",
+ "seen_stETH_trades": 210,
+ "seen_episodes_gap14": 11,
+ "per_trade_sd_bp": 21.350042024191946,
+ "cluster_se_bp": 6.2212641294632345,
+ "mde80_mean_excess_per_trade_bp_by_episodes": {
+  "3": 33.37493926568792,
+  "5": 25.852116791338663,
+  "10": 18.28020709118218,
+  "20": 12.926058395669331
+ },
+ "gas_bp_10eth_10tx": {
+  "p10": 0.07499110723167,
+  "median": 4.630015036718,
+  "p90": 16.525023428883,
+  "n_days": 1614
+ },
+ "failure_allowance_bp_per_day": 0.29205479452054794,
+ "reading": "with 5 episodes the test detects a mean excess per trade of about the 5-episode MDE; a smaller true edge reads as NULL or INCONCLUSIVE"
+}

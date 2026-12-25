@@ -1,0 +1,673 @@
+{
+ "rid": "R942",
+ "lane": "x_redeem_v1",
+ "prereg_sha256": "0e8a6d580fb6970d6ab58d245bb193d64b100ed376a70359e19fa515144d6ade",
+ "read_started_utc": "2026-12-25T00:36:44Z",
+ "window": [
+  "2022-05-01",
+  "2026-09-30"
+ ],
+ "days": 1614,
+ "years": 4.418891170431212,
+ "code_sha256": {
+  "lab/redeemlane.py": "273d96b91211cb3f53e7d192402b329bcff9d70b300242f67736ec493561a320",
+  "scripts/run_x_redeem.py": "1f2fad54644346b36783ab3c74e209d116477cd2daa1a157d37034cc48b5a8ba",
+  "tests/test_redeemlane.py": "d7840a95712b20b31670820e88aec733e98a61c45b43d5dcfb9d449a61a6d94c"
+ },
+ "inputs_sha256": {
+  "data/redeem_20261224/quotes.csv": "467b1579b3d02981cb7bce85303122558a701a997fed14c6d582e78ccd3cc6fc",
+  "data/redeem_20261224/rates.csv": "bb05d9a263a87a3652f15e22ebb0fb263d4bee611f8c3ab4e91516624ef1c13d",
+  "data/redeem_20261224/rates_all.csv": "11fba20e3de78d40c8d2aaf69f278e10721dc1374232cd93b3da0a381f857748",
+  "data/redeem_20261224/blocks.csv": "7239b55905a1462dd4d8ca2384803f8ccdc130e694110da3a47a5e6d4bbe7b42",
+  "data/redeem_20261224/selection.json": "5b1550fb32c15a9113567070b8dba22a734eeca7def9daebd18b15685b5ea337",
+  "data/redeem_20261224/pool_rank.csv": "29dceb7d41a2193e8aed853bd3f173c13fcfcb0e2af111fa2d01e1832d81b30a",
+  "data/redeem_ext_20261225/quotes_ext.csv": "7ff1bb0e6ec8edd51ab31ba013b6ed3f7894345257d06edc170fcba073ffcb05",
+  "data/redeem_ext_20261225/quotes_retry.csv": "6509ee612e6a6595245d2f79a5ba26629884338ed35df08782a3ee475c077a30",
+  "data/redeem_ext_20261225/rates_retry.csv": "e386a7ac59a46cd4124d20696cfacf3892ff60f030e6ddc92ff972159064e2b5",
+  "data/redeem_ext_20261225/selection_ext.json": "f18c0eccffe0c17e916f25c0c1c3a5f4033fd93a9e2e05af9fbde46914535195",
+  "data/redeem_ext_20261225/coverage_ext.csv": "60ebbc07bbdd7673709ec4fb5e30a3756b940fbc3ec6b5a360c8f9dc72305bc4",
+  "data/redeem_ext_20261225/redemption_paths_verified.csv": "d6666d1ce0e01ecc2c642cf2fdac93ce04d9fbc3ab537512a7414416e269679b",
+  "data/redeem_ext_20261225/state_daily.csv": "e72cedefd4cbda9c86b3d190450f330a5458dcb4b419791c5c1e3df8b7eaccd3",
+  "data/wait_price_20261223/queue.csv": "de2d8e9a95c5d469637ce135bd30195034552d979d71411ef9e5182f5d8e221a",
+  "data/gas_costs/gas.csv": "ba1504efec1158f92a2b69826988a03a2241a2c3f0dd0fa587da734b9a5bac94",
+  "data/klines_1h/ETHUSDT.parquet": "3ce4835159f1892257d3862d2ba31dc5230388534a9e4cbcec9a988bdb5eeddd",
+  "docs/provenance/redeem_20261224.json": "5a04237e76259de67616727b2ecbe1f92a48c30793989c3a9a5fc2346610b653",
+  "docs/provenance/redeem_ext_20261225.json": "427d7496024a01443e3a0a76280016761ad489c4f4e1bce9812f9fd0d5d78c8f",
+  "docs/provenance/allvenue_funding.json": "8d9c23fc1c9485f7627dce7f62511581fb597b6c337a673c3910599a1fb773eb",
+  "experiments/x_redeem_v1/power.json": "96ee061b2b9e869de2ea0f929ef5eaa4d83b53ed9cbe0e3c624c1898f45aa369",
+  "scripts/x_redeem_power.py": "2d3f79b7fa4d17cdfe2587fa2834ff377081d4df58e63b2b6413200926693ac6",
+  "lab/waitprice.py": "77370d87d3d8ac449823d9dfbf03dabe6bff01e77add4a23b56d007b4e206c08",
+  "scripts/redeem_fetch.py": "35a7782205e010585078f781d351889dac6cc817bf74d3c3f4e80d7e643c9468",
+  "scripts/redeem_ext_fetch.py": "15230e522412cae64d6f5b307167d74bf411a0c17a986e2872003e11fb183a8e",
+  "lab/redeem.py": "495787dbebfd142a7cc20933f7e7b0ac94089613909637351c112a90ef94442c",
+  "lab/redeem_ext.py": "a6a0f1f84aef5a3f38e7923823185f31f78497ef743638039860f85bddb76773"
+ },
+ "panel_token_days": 13049,
+ "grid_B1": {
+  "s1_c1_decisive": {
+   "trades": 42,
+   "episodes": 7,
+   "episodes_with_trades": 7,
+   "mean_x_bp": 26.21933351319628,
+   "ci95": [
+    14.758547884171694,
+    31.404644349387357
+   ],
+   "V_pct_yr": 0.24920550542700584,
+   "V_after_tax_pct_yr": 0.170954976722926,
+   "book_total_after_tax_pct_yr": 3.000361976722926,
+   "days_locked": 390,
+   "verdict": "NULL"
+  },
+  "s1_c1_allcov": {
+   "trades": 61,
+   "episodes": 8,
+   "episodes_with_trades": 8,
+   "mean_x_bp": 25.64963194607048,
+   "ci95": [
+    17.6397825975443,
+    31.276168631268657
+   ],
+   "V_pct_yr": 0.35407695921092736,
+   "V_after_tax_pct_yr": 0.24289679401869615,
+   "book_total_after_tax_pct_yr": 3.0723037940186964,
+   "days_locked": 559,
+   "verdict": "NULL"
+  },
+  "s1_c2_decisive": {
+   "trades": 24,
+   "episodes": 8,
+   "episodes_with_trades": 8,
+   "mean_x_bp": 20.704510074975648,
+   "ci95": [
+    12.449557223030299,
+    27.038831973418493
+   ],
+   "V_pct_yr": 0.1124508892919681,
+   "V_after_tax_pct_yr": 0.0771413100542901,
+   "book_total_after_tax_pct_yr": 2.90654831005429,
+   "days_locked": 225,
+   "verdict": "NULL"
+  },
+  "s1_c2_allcov": {
+   "trades": 39,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 20.084236736855786,
+   "ci95": [
+    13.420184733329544,
+    27.625204559474422
+   ],
+   "V_pct_yr": 0.17725832172077227,
+   "V_after_tax_pct_yr": 0.12159920870044977,
+   "book_total_after_tax_pct_yr": 2.9510062087004494,
+   "days_locked": 375,
+   "verdict": "NULL"
+  },
+  "s1_c3_decisive": {
+   "trades": 16,
+   "episodes": 5,
+   "episodes_with_trades": 5,
+   "mean_x_bp": 23.378374871776693,
+   "ci95": [
+    9.28501599860662,
+    30.027357925841304
+   ],
+   "V_pct_yr": 0.08464883689632155,
+   "V_after_tax_pct_yr": 0.058069102110876576,
+   "book_total_after_tax_pct_yr": 2.8874761021108766,
+   "days_locked": 136,
+   "verdict": "NULL"
+  },
+  "s1_c3_allcov": {
+   "trades": 27,
+   "episodes": 8,
+   "episodes_with_trades": 8,
+   "mean_x_bp": 20.923110945000698,
+   "ci95": [
+    13.196061333915251,
+    26.993068901871197
+   ],
+   "V_pct_yr": 0.12784293021180956,
+   "V_after_tax_pct_yr": 0.08770025012530136,
+   "book_total_after_tax_pct_yr": 2.917107250125301,
+   "days_locked": 246,
+   "verdict": "NULL"
+  },
+  "s10_c1_decisive": {
+   "trades": 138,
+   "episodes": 11,
+   "episodes_with_trades": 11,
+   "mean_x_bp": 26.959128913439535,
+   "ci95": [
+    12.108353477617847,
+    36.50283458774032
+   ],
+   "V_pct_yr": 0.8419215695895063,
+   "V_after_tax_pct_yr": 0.5775581967384013,
+   "book_total_after_tax_pct_yr": 3.406965196738401,
+   "days_locked": 911,
+   "verdict": "PASS"
+  },
+  "s10_c1_allcov": {
+   "trades": 179,
+   "episodes": 9,
+   "episodes_with_trades": 9,
+   "mean_x_bp": 26.40915828134255,
+   "ci95": [
+    14.11385049555082,
+    35.84016549063477
+   ],
+   "V_pct_yr": 1.0697795329272648,
+   "V_after_tax_pct_yr": 0.7338687595881036,
+   "book_total_after_tax_pct_yr": 3.5632757595881035,
+   "days_locked": 1280,
+   "verdict": "PASS"
+  },
+  "s10_c2_decisive": {
+   "trades": 107,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 26.242217914087203,
+   "ci95": [
+    12.228422838317144,
+    32.0250717409846
+   ],
+   "V_pct_yr": 0.6354348202998003,
+   "V_after_tax_pct_yr": 0.43590828672566295,
+   "book_total_after_tax_pct_yr": 3.265315286725663,
+   "days_locked": 732,
+   "verdict": "NULL"
+  },
+  "s10_c2_allcov": {
+   "trades": 148,
+   "episodes": 9,
+   "episodes_with_trades": 9,
+   "mean_x_bp": 25.053806723227886,
+   "ci95": [
+    13.006161302091547,
+    32.11780386613373
+   ],
+   "V_pct_yr": 0.8391162515721994,
+   "V_after_tax_pct_yr": 0.5756337485785288,
+   "book_total_after_tax_pct_yr": 3.4050407485785286,
+   "days_locked": 1068,
+   "verdict": "PASS"
+  },
+  "s10_c3_decisive": {
+   "trades": 92,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 25.372361764706103,
+   "ci95": [
+    11.431964133486847,
+    30.7372173893285
+   ],
+   "V_pct_yr": 0.5282450262573849,
+   "V_after_tax_pct_yr": 0.362376088012566,
+   "book_total_after_tax_pct_yr": 3.1917830880125657,
+   "days_locked": 665,
+   "verdict": "NULL"
+  },
+  "s10_c3_allcov": {
+   "trades": 128,
+   "episodes": 11,
+   "episodes_with_trades": 11,
+   "mean_x_bp": 23.449255317673753,
+   "ci95": [
+    11.634741060091734,
+    28.922403252431163
+   ],
+   "V_pct_yr": 0.6792438566368546,
+   "V_after_tax_pct_yr": 0.4659612856528822,
+   "book_total_after_tax_pct_yr": 3.295368285652882,
+   "days_locked": 966,
+   "verdict": "NULL"
+  },
+  "s100_c1_decisive": {
+   "trades": 142,
+   "episodes": 11,
+   "episodes_with_trades": 11,
+   "mean_x_bp": 24.913710179479693,
+   "ci95": [
+    11.664538987542427,
+    31.44531330753859
+   ],
+   "V_pct_yr": 0.8005960565760867,
+   "V_after_tax_pct_yr": 0.5492088948111954,
+   "book_total_after_tax_pct_yr": 3.3786158948111953,
+   "days_locked": 849,
+   "verdict": "PASS"
+  },
+  "s100_c1_allcov": {
+   "trades": 170,
+   "episodes": 11,
+   "episodes_with_trades": 11,
+   "mean_x_bp": 24.236409553160115,
+   "ci95": [
+    12.972740926535845,
+    32.14163604251935
+   ],
+   "V_pct_yr": 0.9324035069266385,
+   "V_after_tax_pct_yr": 0.639628805751674,
+   "book_total_after_tax_pct_yr": 3.4690358057516737,
+   "days_locked": 1096,
+   "verdict": "PASS"
+  },
+  "s100_c2_decisive": {
+   "trades": 135,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 24.693463281204377,
+   "ci95": [
+    10.729071895238551,
+    31.119578193090856
+   ],
+   "V_pct_yr": 0.7544013677615157,
+   "V_after_tax_pct_yr": 0.5175193382843997,
+   "book_total_after_tax_pct_yr": 3.3469263382844,
+   "days_locked": 826,
+   "verdict": "PASS"
+  },
+  "s100_c2_allcov": {
+   "trades": 163,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 23.656758313467545,
+   "ci95": [
+    12.165153081802508,
+    31.34679891237164
+   ],
+   "V_pct_yr": 0.8726287786623453,
+   "V_after_tax_pct_yr": 0.5986233421623689,
+   "book_total_after_tax_pct_yr": 3.428030342162369,
+   "days_locked": 1064,
+   "verdict": "PASS"
+  },
+  "s100_c3_decisive": {
+   "trades": 129,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 24.390415790653833,
+   "ci95": [
+    10.00797686586479,
+    30.825489801298268
+   ],
+   "V_pct_yr": 0.7120256000075492,
+   "V_after_tax_pct_yr": 0.4884495616051787,
+   "book_total_after_tax_pct_yr": 3.3178565616051787,
+   "days_locked": 805,
+   "verdict": "NULL"
+  },
+  "s100_c3_allcov": {
+   "trades": 154,
+   "episodes": 10,
+   "episodes_with_trades": 10,
+   "mean_x_bp": 23.66122272106319,
+   "ci95": [
+    11.439834627383364,
+    31.400825682871588
+   ],
+   "V_pct_yr": 0.8246024078226287,
+   "V_after_tax_pct_yr": 0.5656772517663232,
+   "book_total_after_tax_pct_yr": 3.395084251766323,
+   "days_locked": 1011,
+   "verdict": "PASS"
+  }
+ },
+ "T1": {
+  "trades": 107,
+  "episodes": 10,
+  "episodes_with_trades": 10,
+  "mean_x_bp": 26.242217914087203,
+  "ci95": [
+   12.228422838317144,
+   32.0250717409846
+  ],
+  "V_pct_yr": 0.6354348202998003,
+  "V_after_tax_pct_yr": 0.43590828672566295,
+  "book_total_after_tax_pct_yr": 3.265315286725663,
+  "days_locked": 732,
+  "verdict": "NULL",
+  "episodes_allcov": 9
+ },
+ "B2": {
+  "mean_x2_bp": 33.71236454025543,
+  "mean_funding_bp": 29.33538027102804,
+  "mean_discount_part_bp": 26.242217914087203,
+  "perp_cost_bp": 18.0,
+  "V_pct_yr": 0.8163185891394841,
+  "note": "per trade: X2 = X + F - c 2 x 4.5 - 0.5 h D; funding F apart from the discount X (L2)"
+ },
+ "W_plus_5": {
+  "trades": 73,
+  "episodes": 10,
+  "episodes_with_trades": 10,
+  "mean_x_bp": 20.188729059577135,
+  "ci95": [
+   6.791641411244315,
+   27.527747486799107
+  ],
+  "V_pct_yr": 0.3335174288090272,
+  "V_after_tax_pct_yr": 0.22879295616299264,
+  "book_total_after_tax_pct_yr": 3.0581999561629925,
+  "days_locked": 897,
+  "verdict": "NULL"
+ },
+ "rsETH_stress_decisive": {
+  "trades": 107,
+  "episodes": 10,
+  "episodes_with_trades": 10,
+  "mean_x_bp": 26.242217914087203,
+  "ci95": [
+   12.228422838317144,
+   32.0250717409846
+  ],
+  "V_pct_yr": 0.6354348202998003,
+  "V_after_tax_pct_yr": 0.43590828672566295,
+  "book_total_after_tax_pct_yr": 3.265315286725663,
+  "days_locked": 732,
+  "verdict": "NULL",
+  "rsETH_open_at_exploit": 0
+ },
+ "rsETH_stress_allcov": {
+  "trades": 148,
+  "episodes": 9,
+  "episodes_with_trades": 9,
+  "mean_x_bp": 25.053806723227886,
+  "ci95": [
+   13.006161302091547,
+   32.11780386613373
+  ],
+  "V_pct_yr": 0.8391162515721994,
+  "V_after_tax_pct_yr": 0.5756337485785288,
+  "book_total_after_tax_pct_yr": 3.4050407485785286,
+  "days_locked": 1068,
+  "verdict": "PASS",
+  "rsETH_open_at_exploit": 0
+ },
+ "SELLBACK": {
+  "trades": 107,
+  "sold_early": 3,
+  "mean_x_bp": 26.576745771968614,
+  "V_pct_yr": 0.6435351512228217
+ },
+ "per_token": {
+  "ETHx": {
+   "trades": 7,
+   "sum_x_bp": 210.48599458675548,
+   "days": 70,
+   "mean_x_bp": 30.069427798107927
+  },
+  "stETH": {
+   "trades": 15,
+   "sum_x_bp": 263.2306272603205,
+   "days": 59,
+   "mean_x_bp": 17.548708484021365
+  },
+  "mETH": {
+   "trades": 58,
+   "sum_x_bp": 1183.3458671613923,
+   "days": 286,
+   "mean_x_bp": 20.40251495105849
+  },
+  "rsETH": {
+   "trades": 15,
+   "sum_x_bp": 577.7753773508053,
+   "days": 180,
+   "mean_x_bp": 38.51835849005369
+  },
+  "ezETH": {
+   "trades": 10,
+   "sum_x_bp": 467.6785408078196,
+   "days": 103,
+   "mean_x_bp": 46.76785408078196
+  },
+  "weETH": {
+   "trades": 2,
+   "sum_x_bp": 105.40090964023726,
+   "days": 34,
+   "mean_x_bp": 52.70045482011863
+  }
+ },
+ "per_episode": {
+  "0": {
+   "start": "2024-03-07",
+   "end": "2024-07-13",
+   "qualifying_days": 125,
+   "trades": 58,
+   "tokens": [
+    "ETHx",
+    "ezETH",
+    "mETH",
+    "rsETH",
+    "stETH"
+   ],
+   "mean_x_bp": 33.864040489869396,
+   "sum_x_eth": 1.9641143484124248
+  },
+  "1": {
+   "start": "2024-08-05",
+   "end": "2024-09-07",
+   "qualifying_days": 16,
+   "trades": 8,
+   "tokens": [
+    "ezETH",
+    "mETH",
+    "rsETH"
+   ],
+   "mean_x_bp": 19.366170385049358,
+   "sum_x_eth": 0.15492936308039484
+  },
+  "2": {
+   "start": "2024-09-29",
+   "end": "2024-10-30",
+   "qualifying_days": 11,
+   "trades": 9,
+   "tokens": [
+    "mETH"
+   ],
+   "mean_x_bp": 8.09112589157097,
+   "sum_x_eth": 0.07282013302413873
+  },
+  "3": {
+   "start": "2024-11-29",
+   "end": "2024-11-29",
+   "qualifying_days": 1,
+   "trades": 1,
+   "tokens": [
+    "mETH"
+   ],
+   "mean_x_bp": 8.786846775718917,
+   "sum_x_eth": 0.008786846775718917
+  },
+  "4": {
+   "start": "2025-02-05",
+   "end": "2025-03-03",
+   "qualifying_days": 10,
+   "trades": 8,
+   "tokens": [
+    "mETH",
+    "stETH"
+   ],
+   "mean_x_bp": 16.89949741085156,
+   "sum_x_eth": 0.13519597928681246
+  },
+  "5": {
+   "start": "2025-04-07",
+   "end": "2025-04-07",
+   "qualifying_days": 1,
+   "trades": 1,
+   "tokens": [
+    "stETH"
+   ],
+   "mean_x_bp": 11.36897398857393,
+   "sum_x_eth": 0.01136897398857393
+  },
+  "6": {
+   "start": "2025-07-11",
+   "end": "2025-09-10",
+   "qualifying_days": 22,
+   "trades": 13,
+   "tokens": [
+    "ezETH",
+    "mETH",
+    "stETH"
+   ],
+   "mean_x_bp": 13.261863884456405,
+   "sum_x_eth": 0.17240423049793327
+  },
+  "7": {
+   "start": "2026-02-08",
+   "end": "2026-02-08",
+   "qualifying_days": 1,
+   "trades": 1,
+   "tokens": [
+    "stETH"
+   ],
+   "mean_x_bp": 7.803136431499065,
+   "sum_x_eth": 0.007803136431499065
+  },
+  "8": {
+   "start": "2026-02-26",
+   "end": "2026-02-26",
+   "qualifying_days": 1,
+   "trades": 1,
+   "tokens": [
+    "stETH"
+   ],
+   "mean_x_bp": 6.12297307268335,
+   "sum_x_eth": 0.00612297307268335
+  },
+  "9": {
+   "start": "2026-04-19",
+   "end": "2026-04-29",
+   "qualifying_days": 11,
+   "trades": 7,
+   "tokens": [
+    "ETHx",
+    "stETH",
+    "weETH"
+   ],
+   "mean_x_bp": 39.19590460530731,
+   "sum_x_eth": 0.2743713322371512
+  }
+ },
+ "depth_curve_qualifying": {
+  "1eth": {
+   "n": 266,
+   "mean_bp": 50.46985916228022,
+   "median_bp": 45.128339027187266
+  },
+  "10eth": {
+   "n": 266,
+   "mean_bp": 49.59253231460905,
+   "median_bp": 44.22457449222872
+  },
+  "100eth": {
+   "n": 266,
+   "mean_bp": 43.049743774360216,
+   "median_bp": 37.84652901031027
+  }
+ },
+ "nagel_vol_terciles": {
+  "0": {
+   "trades": 22,
+   "mean_x_bp": 25.765083051457772
+  },
+  "1": {
+   "trades": 41,
+   "mean_x_bp": 28.67000684528727
+  },
+  "2": {
+   "trades": 44,
+   "mean_x_bp": 24.218527477692763
+  }
+ },
+ "K37": {
+  "decisive": {
+   "b": [
+    1.7486275642045332,
+    -0.24887641333116392,
+    0.45331977628739195
+   ],
+   "se": [
+    6.319798177915606,
+    0.40764340316453546,
+    0.22965928953277337
+   ],
+   "t": [
+    0.27669041241143955,
+    -0.6105248150690935,
+    1.9738795552735577
+   ],
+   "n": 3979,
+   "periods": 1329
+  },
+  "allcov": {
+   "b": [
+    -498.0255629315223,
+    49.14168093358811,
+    2.9476373979790376
+   ],
+   "se": [
+    370.0426148865642,
+    36.981966690534584,
+    1.8503691105823419
+   ],
+   "t": [
+    -1.3458600250249313,
+    1.3288011788233471,
+    1.592999678345996
+   ],
+   "n": 7855,
+   "periods": 1474
+  }
+ },
+ "ezETH_2024_hold": {
+  "trades": [
+   {
+    "entry": "2024-04-14",
+    "exit": "2024-04-16",
+    "how": "sold",
+    "x_bp": 73.06751875415652
+   },
+   {
+    "entry": "2024-04-24",
+    "exit": "2024-06-20",
+    "how": "redeemed from 2024-06-12",
+    "x_bp": -37.517267804000745
+   },
+   {
+    "entry": "2024-04-25",
+    "exit": "2024-06-20",
+    "how": "redeemed from 2024-06-12",
+    "x_bp": 240.3304769311811
+   }
+  ],
+  "mean_x_bp": 91.9602426271123
+ },
+ "wstETH_hold_pct_yr": 3.494072244174151,
+ "allowance_sum_bp_primary": 354.55062648401827,
+ "T3_token_set_at_gate0": {
+  "trades": 92,
+  "episodes": 7,
+  "episodes_with_trades": 7,
+  "mean_x_bp": 27.74551944341959,
+  "ci95": [
+   11.358578915149268,
+   34.21684085164434
+  ],
+  "V_pct_yr": 0.5776534633563992,
+  "V_after_tax_pct_yr": 0.3962702758624898,
+  "book_total_after_tax_pct_yr": 3.22567727586249,
+  "days_locked": 666,
+  "verdict": "NULL"
+ },
+ "coverage_counts": {
+  "token_days_quoted": 13049,
+  "covered": 6119,
+  "redeemable10": 7927,
+  "covered_and_redeemable10": 4019
+ }
+}
