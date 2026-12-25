@@ -1,14 +1,20 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-24T06:46:47.804736+00:00",
+ "updated": "2026-12-25T00:49:38.714906+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 0.883,
-  "kucoin": 0.998
+  "binance": 0.999,
+  "gate": 0.989,
+  "kucoin": 1.002
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "kucoin": {
    "files": 642,
    "failed": 0,
@@ -24,12 +30,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -68,12 +68,6 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 0.4815
-   },
-   {
-    "coin": "INITUSDT",
-    "long": "kucoin",
-    "short": "gate",
-    "spread_in": 3.118
    },
    {
     "coin": "ARIAUSDT",
@@ -124,12 +118,6 @@
     "spread_in": 0.5981
    },
    {
-    "coin": "1000CHEEMSUSDT",
-    "long": "kucoin",
-    "short": "gate",
-    "spread_in": 0.5141
-   },
-   {
     "coin": "BTWUSDT",
     "long": "kucoin",
     "short": "gate",
@@ -158,16 +146,28 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 2.6317
+   },
+   {
+    "coin": "SOPHUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 2.1108
+   },
+   {
+    "coin": "JELLYJELLYUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.8178
    }
   ],
-  "scored_days": 63,
+  "scored_days": 64,
   "late_days": 17,
-  "total": 0.0189444431,
-  "total_2x": 0.015164443100000001,
-  "total_3x": 0.011384443099999999,
-  "total_close": 0.017138150699999993,
-  "nw_t": 3.2364631467256277,
-  "max_drawdown": -0.006817218600000001,
+  "total": 0.018939934300000003,
+  "total_2x": 0.015089934300000002,
+  "total_3x": 0.0112399343,
+  "total_close": 0.016843033199999996,
+  "nw_t": 3.2461595472416307,
+  "max_drawdown": -0.0068217274000000015,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
  },
@@ -178,12 +178,6 @@
   "slots": 20,
   "why": "R277's other replicating set (NW t 11.17)",
   "held_now": [
-   {
-    "coin": "SUNUSDT",
-    "long": "binance",
-    "short": "kucoin",
-    "spread_in": 0.3957
-   },
    {
     "coin": "ESPORTSUSDT",
     "long": "kucoin",
@@ -297,18 +291,24 @@
     "long": "binance",
     "short": "kucoin",
     "spread_in": 2.3023
+   },
+   {
+    "coin": "TACUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 2.0415
    }
   ],
-  "scored_days": 63,
+  "scored_days": 64,
   "late_days": 17,
-  "total": 0.0106239706,
-  "total_2x": 0.0071239706,
-  "total_3x": 0.0036239705999999987,
-  "total_close": 0.0030134024999999994,
-  "nw_t": 1.9920028957239593,
+  "total": 0.0127201733,
+  "total_2x": 0.0091501733,
+  "total_3x": 0.0055801733,
+  "total_close": 0.004822070799999999,
+  "nw_t": 1.9910579610595047,
   "max_drawdown": -0.004164942299999998,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-24"
+ "last_day": "2026-12-25"
 }

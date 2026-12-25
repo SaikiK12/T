@@ -1,21 +1,21 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-24T01:21:16.619628+00:00",
+ "updated": "2026-12-25T01:20:11.891942+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.98,
-  "aster": 0.961
+  "hyperliquid": 0.99,
+  "aster": 1.024
  },
  "data": {
-  "kraken": {
+  "aster": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "aster": {
+  "kraken": {
    "files": 132,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -26,8 +26,8 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "ORDI",
-    "PENDLE"
+    "OP",
+    "ORDI"
    ]
   }
  },
@@ -99,12 +99,6 @@
     "spread_in": 1.131
    },
    {
-    "coin": "SAGA",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 1.2281
-   },
-   {
     "coin": "YFI",
     "long": "kraken",
     "short": "aster",
@@ -157,18 +151,24 @@
     "long": "hyperliquid",
     "short": "aster",
     "spread_in": 0.6489
+   },
+   {
+    "coin": "XMR",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.604
    }
   ],
-  "scored_days": 34,
+  "scored_days": 35,
   "late_days": 1,
-  "total": 0.020796215299999997,
-  "total_2x": 0.019326215299999998,
-  "total_3x": 0.0178562153,
-  "total_close": 0.0226811426,
-  "nw_t": 4.677784640094111,
+  "total": 0.019988484299999998,
+  "total_2x": 0.018448484299999998,
+  "total_3x": 0.0169084843,
+  "total_close": 0.0218671682,
+  "nw_t": 4.438181290840172,
   "max_drawdown": -0.004326070299999998,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-24"
+ "last_day": "2026-12-25"
 }

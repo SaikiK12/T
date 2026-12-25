@@ -42,3 +42,4 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-20T11:09:07Z,2026-12-20,A,enter,ADA,bitfinex,binance,0.053592,false,late,0.13368,0.1336,,
 2026-12-22T06:52:55Z,2026-12-22,A,exit,ADA,bitfinex,binance,0.053592,false,ontime,0.12605,0.126,0.123345,0.12335
 2026-12-24T07:13:20Z,2026-12-24,A,enter,SOL,bitfinex,binance,0.051001,false,late,59.242,59.19,,
+2026-12-25T01:21:14Z,2026-12-25,A,enter,XRP,bitfinex,binance,0.053406,false,ontime,0.81409,0.8108,0.813065,0.81255

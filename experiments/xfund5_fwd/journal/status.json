@@ -1,14 +1,14 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-24T07:12:49.514042+00:00",
+ "updated": "2026-12-25T01:18:30.647281+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 0.883,
-  "hyperliquid": 1.0,
-  "mexc": 1.0,
-  "kucoin": 0.998
+  "binance": 0.999,
+  "gate": 0.989,
+  "hyperliquid": 0.994,
+  "mexc": 0.998,
+  "kucoin": 1.002
  },
  "data": {
   "gate": {
@@ -27,16 +27,11 @@
     "SXPUSDT"
    ]
   },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 4,
+  "mexc": {
+   "files": 520,
+   "failed": 0,
    "changed_on_overlap": 0,
-   "failed_some": [
-    "INJ",
-    "IOTA",
-    "SUSHI",
-    "SYRUP"
-   ]
+   "failed_some": []
   },
   "kucoin": {
    "files": 633,
@@ -44,11 +39,13 @@
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "mexc": {
-   "files": 520,
-   "failed": 0,
+  "hyperliquid": {
+   "files": 216,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "STABLE"
+   ]
   }
  },
  "A": {
@@ -161,12 +158,6 @@
     "spread_in": 1.7333
    },
    {
-    "coin": "HEIUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 1.5698
-   },
-   {
     "coin": "COLLECTUSDT",
     "long": "mexc",
     "short": "kucoin",
@@ -177,18 +168,24 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 2.6317
+   },
+   {
+    "coin": "SOPHUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 2.1108
    }
   ],
-  "scored_days": 43,
+  "scored_days": 44,
   "late_days": 2,
-  "total": 0.0332916787,
-  "total_2x": 0.030841678700000007,
-  "total_3x": 0.028391678700000006,
-  "total_close": 0.0291749953,
-  "nw_t": 2.7861746449857154,
+  "total": 0.0385909916,
+  "total_2x": 0.036070991600000005,
+  "total_3x": 0.0335509916,
+  "total_close": 0.0343431306,
+  "nw_t": 2.830004554542205,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-24"
+ "last_day": "2026-12-25"
 }

@@ -100,3 +100,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-19T01:20:14Z,2026-12-19,A,enter,APE,kraken,aster,2.026654,false,ontime,0.0519,0.0516,0.05235,0.0519
 2026-12-24T01:20:10Z,2026-12-24,A,exit,SYRUP,kraken,hyperliquid,0.816219,false,ontime,0.06572,0.065684,0.065715,0.065786
 2026-12-24T01:20:10Z,2026-12-24,A,enter,NOT,hyperliquid,aster,0.648931,false,ontime,0.000271,0.0002691,0.000273,0.0002716
+2026-12-25T01:19:11Z,2026-12-25,A,exit,SAGA,kraken,hyperliquid,1.228127,false,ontime,0.01109,0.01111,0.010955,0.01097
+2026-12-25T01:19:11Z,2026-12-25,A,enter,XMR,kraken,hyperliquid,0.604034,false,ontime,384.46,384.05,383.61,383.59

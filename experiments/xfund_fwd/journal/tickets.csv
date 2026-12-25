@@ -598,3 +598,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-24T06:28:16Z,2026-12-24,A,enter,GALAUSDT,hyperliquid,gate,0.271672,false,ontime,0.000825,0.00082,0.000824,0.0008225
 2026-12-24T06:28:16Z,2026-12-24,B,exit,INJUSDT,binance,mexc,0.157583,false,ontime,5.001,5.001,5.0515,5.054
 2026-12-24T06:28:16Z,2026-12-24,B,enter,OUSDT,binance,mexc,0.116351,false,ontime,0.1888,0.1895,0.19315,0.19285
+2026-12-25T00:31:51Z,2026-12-25,C,exit,ZETAUSDT,mexc,gate,1.012317,false,ontime,0.02298,0.02299,0.022755,0.02276
+2026-12-25T00:31:51Z,2026-12-25,C,enter,CYSUSDT,gate,mexc,0.745356,false,ontime,0.0435,0.04347,0.04315,0.043125
