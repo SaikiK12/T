@@ -213,3 +213,18 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R585 twin_korea_v1** (2026-12-24): UNDECIDED (+2.70, 2.36); joins the paper lane (`experiments/twin_korea_v1/FINDINGS.md:1`).
 - **R586 twin_twice_v1** (2026-12-24): PAYS; as frozen +3.83 bp a day of all the money (1.58), a third of it one false gain (Embraer's grouping of June 1999); the number to use is +2.49 (0.85), word unchanged; for a buyer who comes with cash +2.39 (1.17) on 1995-2026, before custody: no stake (`experiments/twin_twice_v1/FINDINGS.md:1`).
 - **R584** (paper lane for Brazil and Korea): stopped before its freeze on 2026-12-24, so it has no row in `registry/rounds.csv` (`docs/methods/twin_prices.md`).
+- **R587 new_shares_v1** (2026-12-24): EARLY and LATE UNDECIDED (`experiments/new_shares_v1/FINDINGS.md:1`).
+- **R588 token_sales_v1** (2026-12-24): refund right PAYS (t 2.18), 62% of it from two sales closed to us (`experiments/token_sales_v1/FINDINGS.md:1`).
+- **R589 zero_fee_book_v1** (2026-12-24): UNDECIDED (`experiments/zero_fee_book_v1/FINDINGS.md:1`).
+- **R590 leaders_fresh_v1** (2026-12-24): ABSENT (`experiments/leaders_fresh_v1/FINDINGS.md:1`).
+- **R591 leaders_early_v1** (2026-12-24): ABSENT (`experiments/leaders_early_v1/FINDINGS.md:1`).
+- **R592 vol_sale_v1** (2026-12-24): PAYS, mostly XRP, nothing since April 2026 (`experiments/vol_sale_v1/FINDINGS.md:1`).
+- **R594 vol_slope_v1** (2026-12-24): UNDECIDED (`experiments/vol_slope_v1/FINDINGS.md:1`).
+- **R595 vol_week_v1** (2026-12-24): UNDECIDED after costs (t 1.99 for a bar of 2) (`experiments/vol_week_v1/FINDINGS.md:1`).
+- **R1400 xyzwinter_v1** (2026-12-25): HOLDS, fragile (`experiments/xyzwinter_v1/FINDINGS.md:1`).
+- **R1401 fx_weekend_v1** (2026-12-25): UNDECIDED (`experiments/fx_weekend_v1/FINDINGS.md:1`).
+- **R1402 twin_weekend_v1** (2026-12-25): UNDECIDED (`experiments/twin_weekend_v1/FINDINGS.md:1`).
+- **R1405 two_clocks_v1** (2026-12-25): PAYS on a replay; R1406's first look did not repeat it (`experiments/two_clocks_v1/FINDINGS.md:1`).
+- **R1407 fund_weekend_v1** (2026-12-25): PAYS, small, MEXC only (`experiments/fund_weekend_v1/FINDINGS.md:1`).
+- **R1409 kraken_samsung_v1** (2026-12-25): UNDECIDED (`experiments/kraken_samsung_v1/FINDINGS.md:1`).
+- **R1410 letf_close_v1** (2026-12-25): GONE (`experiments/letf_close_v1/FINDINGS.md:1`).

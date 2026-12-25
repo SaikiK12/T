@@ -6,6 +6,7 @@ usage: python scripts/rule_check.py gate     the money gate on books of known ed
        python scripts/rule_check.py worlds   gate, t >= 2 and evidence_stake on made-up books, nine worlds (about a minute)
        python scripts/rule_check.py turn     the proposed money rule when an edge turns, and on empty books read again and again
        python scripts/rule_check.py lean     evidence_stake on empty books outside its assumptions: linked results, a loss 3 times the one told
+       python scripts/rule_check.py stop     when to close a carry book: trailing means against an alarm, made-up lives and R525's seen pairs
 
 `registry/headline_t.csv`: the headline t of every FINDINGS that prints one, signed by its hypothesis, read on 2026-12-22 by two
 readers; every quote was checked against its page. 139 of 288 pages print none, so the table is not the whole lab.
@@ -224,5 +225,50 @@ def lean(books=400, paper=60, real=250, step=10):
         print(f"  {name:28s} {100 * g.mean():+5.2f}%  {m.mean():.3f}  {100 * g.min():+.0f}%")
 
 
+def alarm(x, floor, cap, patience, frac=.8):
+    """First day (1, 2, ...) an alarm rings on each row of daily gains, or 10**6: M = L(M + 1), L = 1 + frac (floor - min(x, cap)) / (cap - floor), rings at `patience`.
+    Shin, Ramdas, Rinaldo, "E-detectors", arXiv 2203.03532, eq. 13 and 15: a book whose expected gain is the floor or more, given its past, rings after `patience` days or more on average
+    (needed every day, and on the capped gain: with memory 0.7 in the payments the average falls to 151 days for 365 asked)."""
+    m, hit = np.zeros(len(x)), np.zeros(x.shape, bool)
+    for i in range(x.shape[1]):
+        m = (1 + frac * (floor - np.minimum(x[:, i], cap)) / (cap - floor)) * (m + 1)
+        hit[:, i] = m >= patience
+    return np.where(hit.any(1), hit.argmax(1) + 1, 10**6)
+
+
+def trailing(x, days, floor):
+    """First day the mean of the last `days` is under the floor."""
+    c = np.cumsum(np.pad(x, ((0, 0), (1, 0))), 1)
+    hit = (c[:, days:] - c[:, :-days]) / days < floor
+    return np.where(hit.any(1), hit.argmax(1) + days, 10**6)
+
+
+def stop(cash=1.21, days=750, books=3000):
+    rng, d = np.random.default_rng(7), np.arange(days)
+    rules = {"never": lambda x: np.full(len(x), 10**6)}
+    rules |= {f"mean of {w} days under {n}": lambda x, w=w, f=f: trailing(x, w, f) for n, f, ws in (("cash", cash, (30, 60, 90, 180)), ("zero", 0, (30, 60, 90))) for w in ws}
+    rules |= {f"alarm at {a}": lambda x, a=a: alarm(x, cash, 30, a) for a in (100, 365, 1500)} | {"alarm at 365, stake 0.5": lambda x: alarm(x, cash, 30, 365, .5)}
+    die = rng.integers(100, 600, books)[:, None]
+    lives = {"dies in a day": np.where(d < die, 4., 0.), "half gone every 170 d": np.tile(4 * .5 ** (d / 170), (books, 1)),
+             "asleep 60 days": np.where((d >= die) & (d < die + 60), 0., 4.), "lives": np.full((books, days), 4.), "pays cash": np.full((books, days), cash)}
+    for noise, memory, sd in (("payments, sd 5, memory 0.7", .7, 5), ("whole gain, sd 15, no memory", 0, 15)):
+        print(f"\n{noise}: bp over cash in {days} days, closed once and for all; last column, middle day of a closure when the book pays exactly cash")
+        e = rng.normal(size=(books, days + 100))
+        for i in range(1, days + 100):
+            e[:, i] = memory * e[:, i - 1] + (1 - memory ** 2) ** .5 * e[:, i]
+        for name, f in rules.items():
+            t = {k: f(mu + sd * e[:, 100:]) for k, mu in lives.items()}
+            print(f"  {name:30s}" + "".join(f"{k}: {((lives[k] - cash) * (d < t[k][:, None])).sum(1).mean():6.0f}  " for k in list(lives)[:4]) + f"{np.median(t['pays cash']):8.0f}")
+    with open(ROOT / "experiments/gap_breadth_v1/results/pair_daily_net_1x.csv") as f:
+        rows = list(csv.DictReader(f))
+    print("\nR525's twelve seen pairs, daily gains, costs once: bp over cash, closed once and for all")
+    for name, f in rules.items():
+        got = []
+        for pair in list(rows[0])[1:]:
+            x = np.array([1e4 * float(r[pair]) for r in rows if r[pair]])
+            got.append((x[:f(x[None])[0]] - cash).sum())
+        print(f"  {name:30s}" + " ".join(f"{g:6.0f}" for g in got) + f"  all {sum(got):7.0f}")
+
+
 if __name__ == "__main__":
-    {"gate": gate, "bayes": bayes, "pairs": pairs, "worlds": worlds, "turn": turn, "lean": lean}[sys.argv[1]]()
+    {"gate": gate, "bayes": bayes, "pairs": pairs, "worlds": worlds, "turn": turn, "lean": lean, "stop": stop}[sys.argv[1]]()

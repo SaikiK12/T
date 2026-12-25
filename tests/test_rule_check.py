@@ -43,6 +43,13 @@ class RuleCheck(unittest.TestCase):
     def test_fall(self):
         self.assertAlmostEqual(rc.fall(np.array([0.1, -0.3, 0.1, -0.2])), 0.4)
 
+    def test_alarm_and_trailing_mean(self):
+        """Floor 0, cap 1, half stakes: a loss of 1 a day multiplies by 1.5, a gain of 1 or more by 0.5."""
+        x = np.array([[-1., -1, -1, -1], [5, -1, -1, -1]])                      # 1.5, 3.75, 7.125 | 0.5, 2.25, 4.875, 8.8125
+        self.assertEqual(list(rc.alarm(x, 0, 1, 7, frac=.5)), [3, 4])
+        self.assertEqual(rc.alarm(x[1:], 0, 1, 9, frac=.5)[0], 10**6)
+        self.assertEqual(list(rc.trailing(np.array([[3., -1, -1, -1]]), 2, 0)), [3])   # closed from the day after the third
+
     def test_table_is_whole(self):
         t = list(csv.DictReader(open(rc.ROOT / "registry/headline_t.csv")))
         self.assertEqual(len(t), len({r["id"] for r in t}))

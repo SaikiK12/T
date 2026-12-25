@@ -195,7 +195,7 @@ How it was made: the 74 methods never tested, 29 queued and 86 half done of `reg
 | FEEBAND1 (M1201) | hourly signals that made 24.7 bp a day before costs filled at the last trade, 7.7 at the next one, and lost 71.9 after costs (DYN1): teach the rule the fee, so that it trades only when the gain covers it (Nicolae Gârleanu, Lasse Pedersen, 2013) | at Lighter's and trade.xyz's costs, on coins never opened | 0.12 |
 | MIXLEARN1 (M1202, M1205) | many memories averaged instead of one chosen; equal weights as the rival | same run as FEEBAND1 | 0.10 |
 | BOOKWEIGHT1 (M026, M281) | the money moved between our own books by their past gains (Yoav Freund, Robert Schapire, 1997) against fixed shares | on POOL4's seen weeks; fixed shares have won here so far (R228, R253, R580) | 0.10 |
-| ALARM1 (M1204, M479) | when to stop a book: an alarm valid at every look | on made-up books of known life, then R569 | 0.30, as a tool |
+| ALARM1 (M1204, M479) | when to stop a book: an alarm valid at every look | on made-up books of known life, then R569 | 0.30, as a tool **Tried 2026-12-25 on made-up lives and R525's seen pairs, not kept:** better than never closing only at one setting ([rulebook, line 10](../methods/decision_rules.md)). What would flip it: the paper's mix of several stakes, frozen, on pairs nobody has read. The one clear answer: a mean of 30 days closes a live book within months |
 
 ### H. The lab itself (faster answers)
 | Id | The question | First step |
@@ -219,7 +219,7 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 | USLETF1 | American single-share funds at twice the move, at 16:00 New York | same formula as KETF1: size × 2 × move ÷ last half hour of volume | 0.10 **Left, 2026-12-25:** Zhao (arXiv 2608.03703, table A4) finds no return of the move in eight American shares with such funds (loading 0.02, t 0.3, on 5,168 days) nor in the indices; R528 and R532 found none here |
 | EARNVOL1 | options bought before company results (Chao Gao, Yuhang Xing, Xiaoyan Zhang, 2018) | paid quotes and an American broker: left unless both come free | 0.05 |
 
-**Order for the next cycles:** ALARM1 (being built) → KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
+**Order for the next cycles:** KRKWK1 (Sunday evening) → UNLOCK2 → CONVEX1 → OLDHIST1 → FEEBAND1. One idea of large gains and one of learning in every four.
 
 ## Results
 ### Q26 (2026-11-25; R525's seen daily nets at 1x, `experiments/gap_breadth_v1/results/pair_daily_net_1x.csv`)
