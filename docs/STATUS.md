@@ -393,6 +393,13 @@
 | 2027-01-25 and 2027-04-05 | R596 `vol_cost_v1`, what a trade on Hyperliquid's volatility contract costs: `python scripts/run_vol_cost.py look 1\|2`; recorded by `claude-vol-books.yml` ([PREREG](../experiments/vol_cost_v1/PREREG.md)) |
 | **2027-07-05** and 2028-04-03 | R597 `vol_weekend_v1`, volatility bought for the week-end: `python scripts/run_vol_weekend.py look 1\|2` ([PREREG](../experiments/vol_weekend_v1/PREREG.md)) |
 | **2027-07-05** and 2028-04-05 | R593 `vol_paper_v1`, the sale of options on paper: `python scripts/run_vol_paper.py look 1\|2` ([PREREG](../experiments/vol_paper_v1/PREREG.md)) |
+| 2027-01-20 and 2027-04-05 | R598, two contracts on the same thing in one account: `python scripts/run_one_account.py look 2`, then `look 3` |
+| 2027-02-09, 05-11, 08-10 | Week-end books on recorded prices: R1404 near-twins `python scripts/run_twin_fwd.py look 1\|2\|3`; R1408 leveraged funds `python scripts/run_fund_weekend_fwd.py look 1\|2\|3`; R1406 two clocks `python scripts/run_two_clocks_fwd.py look 2` (02-09), `look 3` (05-11) |
+| **after the week-ends of 2027-04-23, 06-04, 08-27** | R1416, the main week-end bet: read trade.xyz's list of changes, write `opening.csv` if the public can trade shares at week-ends, then `python scripts/run_xyzbal_fwd2.py look` ([PREREG](../experiments/xyzbal_fwd2/PREREG.md)). After its last word: R1420 `python scripts/run_home_shut.py look` |
+| about 2027-03 and end of June (12, then 24 trades) | R1418, copper alone: `python scripts/run_copper_fwd.py count`, then `look 1\|2` |
+| from 2027-06-01 and 2027-08-31 | R1411, the week-end books added up, only after R1416, R1404 and R1408 have read: `python scripts/run_weekend_pool.py look 1\|2` |
+| at 20, then 45 large events | R1412, large token unlocks: `python scripts/run_unlock_large.py count`, once a month, then `look 1\|2` |
+| 2027-07-05 and 2028-04-05 | R599, four small books on the same money, after R569, R574, R593 and R597: `python scripts/run_four_books.py look 1\|2` |
 | 2027-10-01 | R406 and R413 latest read |
 | 2027-11-13 | R480 and R482 final |
 | count-based | R371/R457 (125, then 500 scored days), weekend lanes R459/R463/R467, R454/R455 (90, then 365 counted days): see each PREREG |

@@ -50,6 +50,7 @@ La table est fixée depuis le 25-11 (`docs/archive/december_decision_20261125.md
 | 21-12 / 06-01 | R521 (Deribit+HL) | Pas de mise sur ce seul résultat | Rien ne change |
 | février-juillet 2027 | Regards complets de R509, R520, R524 (90 et 180 jours), lus par le même robot ; R512 se décide seul jusqu'au jour 180 | Décisions d'échelle, jamais une mise à elles seules : au-delà de 2 000 €, il faut un gain mesuré d'au moins environ 5 % par an | Un échec de R509 arrête toute mise Kraken |
 
+- **Les lectures de 2027 faites à la main** (week-end, cuivre, volatilité, tendance, déblocages), avec la commande de chacune : [STATUS](../STATUS.md), partie 3. Tant que les robots GitHub tournent, les prix sont enregistrés seuls et une lecture peut attendre ; pas R569 ni R574 (Kraken ne garde qu'un an de financement), ni le calendrier de R1412 (une copie par jour).
 - **Ajout du 09-12** (`december_decision_20261125.md`, addendum 12-09, écrit avant toute lecture) :
   - un FAIL qui suit un PASS l'emporte (le coupe-circuit d'une jambe arrête la mise) ;
   - le PASS de R510 suppose d'abord que tu confirmes ton accès aux dérivés Kraken EEA.
