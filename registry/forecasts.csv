@@ -825,3 +825,5 @@ F786,resolve,R598-GOLD1-NOT,2026-12-24,R598 look 1 read,,experiments/one_account
 F787,forecast,R599-LOOK1,2026-12-24T23:33Z,R599 look 1 answers PAYS,0.15,experiments/four_books_v1/PREREG.md:76,,
 F788,forecast,R599-BY2,2026-12-24T23:33Z,R599 answers PAYS by look 2,0.34,experiments/four_books_v1/PREREG.md:76,,
 F789,forecast,R599-STOP,2026-12-24T23:33Z,R599 look 1 answers STOP,0.10,experiments/four_books_v1/PREREG.md:76,,
+F790,forecast,R1400-HOLDS,2026-12-25T00:06Z,R1400 answers HOLDS,0.45,experiments/xyzwinter_v1/PREREG.md:54,,
+F791,forecast,R1400-ABSENT,2026-12-25T00:06Z,R1400 answers ABSENT,0.25,experiments/xyzwinter_v1/PREREG.md:54,,

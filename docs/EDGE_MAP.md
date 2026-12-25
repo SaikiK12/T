@@ -72,13 +72,13 @@ The map is refined one family at a time, cheapest informative test first, each a
 | F1 | Taker order flow and book imbalance | Flow and positioning | 15 (7) | 2 | 1 | 4 | 9 |
 | F2 | Positioning and crowding | Flow and positioning | 16 (4) | 3 | 1 | 7 | 3 |
 | F3 | Options flow and dealer positioning | Flow and positioning | 12 (6) | 0 | 0 | 4 | 0 |
-| F4 | Skill transfer: leaders, vaults, wallets | Flow and positioning | 8 (8) | 0 | 0 | 1 | 0 |
+| F4 | Skill transfer: leaders, vaults, wallets | Flow and positioning | 8 (7) | 0 | 0 | 2 | 0 |
 | E1 | Funding settlement mechanics | Forced and scheduled events | 9 (4) | 2 | 4 | 7 | 3 |
-| E2 | Liquidations, cascades and squeezes | Forced and scheduled events | 9 (4) | 1 | 0 | 5 | 0 |
+| E2 | Liquidations, cascades and squeezes | Forced and scheduled events | 9 (3) | 1 | 0 | 6 | 1 |
 | E3 | Supply events (unlocks, airdrops) | Forced and scheduled events | 4 (2) | 1 | 3 | 0 | 2 |
 | E4 | Venue announcements and listings | Forced and scheduled events | 12 (8) | 0 | 0 | 5 | 3 |
-| E5 | Expiries, fixings, index rolls | Forced and scheduled events | 9 (8) | 0 | 0 | 2 | 0 |
-| E6 | Macro and scheduled releases | Forced and scheduled events | 8 (5) | 0 | 0 | 2 | 1 |
+| E5 | Expiries, fixings, index rolls | Forced and scheduled events | 9 (7) | 0 | 0 | 3 | 0 |
+| E6 | Macro and scheduled releases | Forced and scheduled events | 8 (4) | 0 | 0 | 2 | 2 |
 | L1 | Cross-venue and cross-asset lead-lag | Information and speed | 8 (4) | 0 | 0 | 3 | 0 |
 | L2 | Sub-second microstructure | Information and speed | 11 (7) | 0 | 0 | 6 | 1 |
 | L3 | Alternative data | Information and speed | 11 (9) | 0 | 1 | 1 | 0 |
@@ -256,8 +256,8 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `E[R_leader(t+1) | top rank at t] - E[R | median] > profit share + fees + mirror lag`
 - **Binding constraint:** Data: account histories are bulk downloads; survivorship of closed accounts.
 - **Fake-edge checks:** Survivorship (only live accounts visible); ranking on the same window that is scored; market makers mixed with directional traders.
-- **Methods (8):** BLOCKED 6, UNTESTED 2. M025, M063, M064, M065, M066, M429, M466, M467
-- **Rounds:** confirmed none; partial none; null R205; running none
+- **Methods (8):** BLOCKED 5, PARTIAL 1, UNTESTED 2. M025, M063, M064, M065, M066, M429, M466, M467
+- **Rounds:** confirmed none; partial none; null R205, R931; running none
 - **Reading:** Barely tested (R205 relation only). Blocked on Hyperliquid vaults (~300 MB), Lighter accounts (~1 GB) and leaderboard history.
 - **Gaps:** Whole family.
 - **Next:** Hyperliquid vault persistence (M466) once the vault download runs.
@@ -280,8 +280,8 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `overshoot dP ~ lambda x V_liq, then reversion kappa: fade earns kappa x lambda x V_liq - 2c`
 - **Binding constraint:** Timing: the overshoot is minutes; costs widen in cascades.
 - **Fake-edge checks:** Cascade proxies built from bars that close after the move.
-- **Methods (9):** BLOCKED 3, PARTIAL 1, TESTED 4, UNTESTED 1. M021, M069, M070, M140, M176, M177, M233, M286, M435
-- **Rounds:** confirmed R185; partial none; null R206, R207, R252, R255, R303; running none
+- **Methods (9):** BLOCKED 3, PARTIAL 1, TESTED 5. M021, M069, M070, M140, M176, M177, M233, M286, M435
+- **Rounds:** confirmed R185; partial none; null R206, R207, R252, R255, R303, R652; running R650
 - **Reading:** Liquidation fades and cascade timing are NULL (R206, R207, R252, R255, R303).
 - **Gaps:** Bybit public liquidation stream (M435).
 - **Next:** Low priority.
@@ -316,8 +316,8 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `around T: E[dP] from the defined flow, or the step the book has not priced yet; net - 2c`
 - **Binding constraint:** Few events a month.
 - **Fake-edge checks:** DST and window definitions (audit D1); settlement price vs traded price.
-- **Methods (9):** BLOCKED 3, QUEUED 4, TESTED 1, UNTESTED 1. M175, M221, M289, M303, M304, M440, M462, M463, M472
-- **Rounds:** confirmed none; partial none; null R289, R296; running none; pending R389
+- **Methods (9):** BLOCKED 3, QUEUED 3, TESTED 2, UNTESTED 1. M175, M221, M289, M303, M304, M440, M462, M463, M472
+- **Rounds:** confirmed none; partial none; null R289, R296, R651; running none; pending R389
 - **Reading:** Expiry and settlement windows NULL (R289, R296). R389 (Lighter Brent roll) forward from 2026-11-06; ex-dividend M463 blocked.
 - **Gaps:** ETF fixing hour (M304); month-end fix (M221).
 - **Next:** R389 forward; M472 DST successor before 2027-03-28.
@@ -328,8 +328,8 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `r(T, T+h) = beta x surprise + drift; net of spread widening at T`
 - **Binding constraint:** Speed: the move is over in seconds (R370).
 - **Fake-edge checks:** Surprise measured after the fact; release time precision.
-- **Methods (8):** BLOCKED 4, PARTIAL 2, TESTED 1, UNTESTED 1. M096, M191, M279, M290, M444, M445, M450, M453
-- **Rounds:** confirmed none; partial none; null R242, R368; running R369; pending R370
+- **Methods (8):** BLOCKED 4, PARTIAL 3, TESTED 1. M096, M191, M279, M290, M444, M445, M450, M453
+- **Rounds:** confirmed none; partial none; null R242, R368; running R369, R750; pending R370
 - **Reading:** EIA drift NULL (R368); CME->Binance lag INCONCLUSIVE (R370); FOMC drift NULL (R242); R369 forward.
 - **Gaps:** CPI/NFP on crypto (M290).
 - **Next:** Wait for R369.
@@ -480,7 +480,7 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 
 ## Not yet placed
 
-- **Methods:** M476, M477, M478, M479, M480, M481, M482, M483, M484, M485, M486, M487, M488, M489, M490, M491, M492, M493, M494, M495, M496, M497, M498, M499, M500, M501, M502, M503, M504, M505, M506, M507, M508, M509, M510, M511, M512, M513, M514, M515, M516, M517, M518, M519, M520, M521, M522, M523, M524, M525, M526, M527, M528, M529, M530, M531, M532, M533, M534, M535, M536, M537, M538, M546, M547, M548, M549, M550, M551, M552, M553, M554, M555, M556, M557, M558, M559, M560, M561, M562, M563, M564, M565, M566, M567
-- **Rounds:** R331, R392, R408, R409, R410, R411, R412, R413, R414, R415, R416, R417, R418, R419, R420, R421, R422, R423, R424, R425, R429, R430, R435, R436, R439, R440, R441, R442, R443, R444, R445, R446, R447, R449, R450, R451, R452, R453, R454, R455, R456, R460, R461, R462, R463, R464, R465, R466, R467, R468, R469, R470, R471, R472, R473, R474, R475, R476, R477, R478, R479, R480, R481, R482, R483, R484, R485, R486, R487, R488, R497, R498, R499, R500, R501, R502, R503, R504, R505, R506, R507, R508, R509, R510, R511, R512, R513, R514, R515, R516, R517, R518, R519, R520, R521, R522, R523, R524, R525, R526, R527, R528, R529, R530, R531, R532, R533, R535, R536, R537, R538, R539, R540, R541, R542, R543, R544, R545, R546, R547, R549, R550, R551, R553, R554, R555, R556
+- **Methods:** M476, M477, M478, M479, M480, M481, M482, M483, M484, M485, M486, M487, M488, M489, M490, M491, M492, M493, M494, M495, M496, M497, M498, M499, M500, M501, M502, M503, M504, M505, M506, M507, M508, M509, M510, M511, M512, M513, M514, M515, M516, M517, M518, M519, M520, M521, M522, M523, M524, M525, M526, M527, M528, M529, M530, M531, M532, M533, M534, M535, M536, M537, M538, M546, M547, M548, M549, M550, M551, M552, M553, M554, M555, M556, M557, M558, M559, M560, M561, M562, M563, M564, M565, M566, M567, M576, M577, M578, M579, M580, M581, M582, M583, M584, M585, M586, M587, M588, M589, M590, M591, M592, M593, M594, M595, M596, M597, M598, M599, M600, M601, M602, M603, M604, M605, M606, M607, M608, M609, M610, M611, M612, M613, M614, M615, M616, M617, M618, M619, M620, M621, M622, M623, M624, M625, M626, M627, M628, M900, M901, M902, M920, M930, M931, M932, M933, M934, M935, M936, M937, M938, M939, M950, M951, M952, M1000, M1001, M1002, M1050, M1051, M1052, M1053, M1100, M1101, M1102, M1103, M1104, M1105, M1106, M1107, M1109, M1110, M1111, M1112, M1113, M1114, M1115, M1116, M1117, M1118, M1119, M1181, M1182, M1183, M1184, M1185, M1186, M1187, M1188, M1189, M1190, M1191, M1192, M1193, M1194, M1195, M1196, M1197, M1198, M1199, M1200, M1201, M1202, M1203, M1204, M1205, M1206, M1207, M1208, M1209, M1210, M1211, M1212, M1213, M1214, M1215, M1216, M1217, M1218, M1219, M1220, M1221, M1222, M1223, M1224, M1225, M1226, M1227, M1228, M1229, M1230, M1231, M1232, M1233, M1234, M1235, M1236, M1237, M1238, M1239, M1240, M1241, M1242, M1243, M1244, M1245, M1246, M1247, M1248, M1249, M1250, M1251, M1252, M1253, M1254, M1255, M1256, M1257, M1258, M1259, M1260, M1261, M1262, M1263, M1264, M1265, M1266, M1267, M1268, M1269, M1270, M1271, M1272, M1273, M1274, M1275, M1276, M1277, M1278, M1300, M1301, M1302, M1303, M1304, M1305, M1307, M1308, M1309, M1310, M1311, M1312, M1313, M1314, M1315, M1316, M1317, M1318, M1319, M1320, M1321, M1322, M1325, M1326, M1327, M1328, M1329, M1330, M1331, M1332, M1333, M1334, M1335, M1336, M1337, M1338, M1339, M1340, M1341, M1342, M1343, M1344, M1345, M1346, M1347, M1348
+- **Rounds:** R331, R392, R408, R409, R410, R411, R412, R413, R414, R415, R416, R417, R418, R419, R420, R421, R422, R423, R424, R425, R429, R430, R435, R436, R439, R440, R441, R442, R443, R444, R445, R446, R447, R449, R450, R451, R452, R453, R454, R455, R456, R460, R461, R462, R463, R464, R465, R466, R467, R468, R469, R470, R471, R472, R473, R474, R475, R476, R477, R478, R479, R480, R481, R482, R483, R484, R485, R486, R487, R488, R497, R498, R499, R500, R501, R502, R503, R504, R505, R506, R507, R508, R509, R510, R511, R512, R513, R514, R515, R516, R517, R518, R519, R520, R521, R522, R523, R524, R525, R526, R527, R528, R529, R530, R531, R532, R533, R535, R536, R537, R538, R539, R540, R541, R542, R543, R544, R545, R546, R547, R549, R550, R551, R553, R554, R555, R556, R557, R558, R559, R560, R561, R562, R563, R565, R566, R567, R568, R569, R570, R571, R572, R573, R574, R575, R576, R577, R579, R580, R581, R582, R583, R585, R586, R587, R588, R589, R590, R591, R592, R593, R594, R595, R596, R597, R598, R599, R600, R601, R602, R620, R630, R700, R701, R702, R751, R752, R753, R754, R755, R800, R810, R860, R861, R862, R863, R865, R866, R867, R868, R870, R871, R872, R876, R877, R878, R880, R881, R882, R883, R884, R885, R890, R891, R892, R893, R894, R895, R920, R921, R922, R923, R924, R925, R926, R927, R928, R930, R932, R933, R941, R1400
 
 Place a new method by adding a row to `registry/edge_map_links.csv`, then regenerate.
