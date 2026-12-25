@@ -1,0 +1,6 @@
+2026-11-13: hours 14/01 15/21 16/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.4, WTI / Brent 3.0, platinum / palladium 11.3, euro / yen 8.1
+2026-11-20: hours 21/01 22/21 23/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.5, WTI / Brent 2.6, platinum / palladium 10.9, euro / yen 8.1
+2026-11-27: hours 28/01 29/21 30/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.4, WTI / Brent 2.7, platinum / palladium 11.4, euro / yen 5.7
+2026-12-04: hours 05/01 06/21 07/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.4, WTI / Brent 2.3, platinum / palladium 12.1, euro / yen 4.6
+2026-12-11: hours 12/01 13/21 14/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.4, WTI / Brent 2.1, platinum / palladium 10.1, euro / yen 4.5
+2026-12-18: hours 19/01 20/21 21/01 UTC, full books 12 of 12; cost in and out seen on Sunday: S&P / Nasdaq 2.6, WTI / Brent 2.5, platinum / palladium 7.0, euro / yen 4.3

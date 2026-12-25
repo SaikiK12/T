@@ -188,7 +188,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (349)
+## Run: one lane's frozen measurement (350)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -453,6 +453,7 @@ line is the first line of the script's own docstring.
 - [`run_tsbattery.py`](run_tsbattery.py): tsbattery_v1 (R242): week-open bias, pre-FOMC drift, ETH/BTC regime and vol-managed trend on the top-50 perps, as set out in experiments/tsbattery_v1/PREREG.md.
 - [`run_tsmom.py`](run_tsmom.py): tsmom_v1 (R237): cross-asset time-series momentum on equity ETFs, FX, metals and bond futures, as set out in experiments/tsmom_v1/PREREG.md.
 - [`run_twin_brazil.py`](run_twin_brazil.py): R582 `twin_brazil_v1` (TWIN2, M610): the rare share of a company bought in place of the ordinary one, only when it is far under its habit, at the exchange's own bid and ask.
+- [`run_twin_fwd.py`](run_twin_fwd.py): R1403 (M631), `experiments/twin_weekend_fwd/PREREG.md`: the week-end gap between near-twin contracts, at the prices one could really take.
 - [`run_twin_korea.py`](run_twin_korea.py): R585 `twin_korea_v1` (TWIN5, M613): R582's rule in Korea, a preference share against the ordinary share of the same company.
 - [`run_twin_memory.py`](run_twin_memory.py): R583 `twin_memory_v1` (TWIN3, M611): the rule of R582 with a habit that never forgets, read on years nobody here had opened, 2020 to September 2026.
 - [`run_twin_shares.py`](run_twin_shares.py): R581 `twin_shares_v1` (TWIN1, M609): two share classes of one company, one of them cheap against its usual gap.

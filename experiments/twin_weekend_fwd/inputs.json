@@ -1,0 +1,10 @@
+{
+ "scripts/run_twin_fwd.py": "9f5a57f24fc9ea951c2942c731abb3425f97d9430d1a740933ffda43aa552b45",
+ "scripts/run_xyzwknd_fwd.py": "d0caa3e1a6220301f7cd663157f105ee8bba816be61e30169c0262fd4c8b7d8e",
+ "scripts/run_twin_weekend.py": "3c43a8fc7409dea6c79caa60e820a6309b07e5839c89e03ae3e4f5db3db1de8c",
+ "tests/test_run_twin_fwd.py": "1ce9fc33d109967c9ad60d24a5af18f24a971585ed700cc765d18dbf4cf4d635",
+ "experiments/twin_weekend_fwd/results/power.txt": "f0082b219d24719bd08423143c49df11bbfec36cf1550d3facacf653038fa151",
+ "experiments/twin_weekend_fwd/results/check.txt": "97572a04c5f656bd1e198949bf72e92ec3a8f07d4f6d32e013697e1eecc9fdf3",
+ "experiments/twin_weekend_fwd/results/hours.py": "10bf977da432c82f26d195ec5d002685c8e9588250bcbb1dec32c70cd239c364",
+ "experiments/twin_weekend_fwd/results/hours.txt": "cc3851888826275b4ebbbdb679fdf64694693bf4cecbfbe22a3de8900455c57d"
+}

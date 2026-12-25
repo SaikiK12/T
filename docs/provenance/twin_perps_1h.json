@@ -1,0 +1,60 @@
+{
+"folder": "data/twin_perps_1h",
+"source": "https://api.hyperliquid.xyz/info (hourly candles; public)",
+"script": "experiments/twin_weekend_fwd/results/hours.py",
+"recorded_utc": "2026-12-25T03:46:33Z",
+"excluded": [],
+"files": 8,
+"bytes": 759608,
+"combined_sha256": "47e1332e33a5bf94f4ef615a844282ff6c796d7a6d5ed79948e14bc16a4735cd",
+"subfolders": {
+".": {
+"files": 8,
+"bytes": 759608
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "BRENTOIL.parquet",
+"bytes": 117002,
+"sha256": "0384314c950d0802e4d6039025cdb74686ba3821e6cc01a6f1f8c91a051501f9"
+},
+{
+"path": "CL.parquet",
+"bytes": 123992,
+"sha256": "0546d4217a8baff88e232ab109676dbbb9add15829a7cb25b1f481b7639e2cd9"
+},
+{
+"path": "EUR.parquet",
+"bytes": 70757,
+"sha256": "2ef81b43992fd41788edd7ccc06517f5a255cde4be46f2a903669365c6dc44da"
+},
+{
+"path": "JPY.parquet",
+"bytes": 73178,
+"sha256": "67f62c3f5c7c0eb129845cb7f7efc12eb40c3eb7551d45ed9b40f6484d36d3eb"
+},
+{
+"path": "PALLADIUM.parquet",
+"bytes": 86648,
+"sha256": "e29346c8e5832a5d570c34f7e2d6562fdc5fd1fcbee99b76eb50a50ed22e4e45"
+},
+{
+"path": "PLATINUM.parquet",
+"bytes": 96166,
+"sha256": "b63104f8d9c2b2f0da593734278f4420a4b75b59feb1838414351e839e87ef80"
+},
+{
+"path": "SP500.parquet",
+"bytes": 99043,
+"sha256": "9ae513a63a78e48d2e1b4c8ac6330d315336d7cba20b3a4cfa0bd9953197f1c0"
+},
+{
+"path": "XYZ100.parquet",
+"bytes": 92822,
+"sha256": "b8f953a5ea5b53ee4355eb5f5775b4cb5e45c4769e936147326a23d2ae279f98"
+}
+]
+}

@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 29 | 1 | 0 | 16 | 9 | 3 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 29 | 0 | 4 | 10 | 7 | 8 |
+| [Week-ends, sessions et calendrier](#calendar) | 30 | 0 | 4 | 10 | 8 | 8 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 21 | 0 | 3 | 8 | 4 | 6 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **437** | **16** | **51** | **155** | **83** | **132** |
+| **Total** | **438** | **16** | **51** | **155** | **84** | **132** |
 
 <a id="carry"></a>
 
@@ -416,6 +416,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1400 | [`xyzwinter_v1`](../../experiments/xyzwinter_v1) | Was the balanced week-end return of trade.xyz's stock contracts there before the weeks that showed it (Decemb… | enregistré |
 | R1401 | [`fx_weekend_v1`](../../experiments/fx_weekend_v1/PREREG.md) | FXWK1: do trade.xyz's and Lighter's euro and yen contracts give back their week-end drift (10 bp or more) whe… | enregistré |
 | R1402 | [`twin_weekend_v1`](../../experiments/twin_weekend_v1) | TWINWK1: two contracts on near-twin markets (S&P/Nasdaq, WTI/Brent, gold/silver, platinum/palladium, euro/yen… | enregistré |
+| R1403 | [`twin_weekend_fwd`](../../experiments/twin_weekend_fwd) | TWINWK1 forward: the week-end gap between near-twin contracts (S&P/Nasdaq, WTI/Brent, platinum/palladium, eur… | en cours |
 
 <a id="options"></a>
 
