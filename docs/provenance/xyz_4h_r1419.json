@@ -1,0 +1,40 @@
+{
+"folder": "data/xyz_4h",
+"source": "https://api.hyperliquid.xyz/info candleSnapshot, 4h, dex xyz",
+"script": "scripts/run_late_hours.py",
+"recorded_utc": "2026-12-25T23:12:05Z",
+"excluded": [],
+"files": 4,
+"bytes": 3565669,
+"combined_sha256": "ee5760dd56078e37704423113ea85e88b9c7cc22652736ec03d1d699f5ca28c8",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 3565669
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "autumn.parquet",
+"bytes": 852892,
+"sha256": "b70efaefb23c4929cebb0e4417d2f3f435eb0fe5574a0747607ef55b91cf8927"
+},
+{
+"path": "late.parquet",
+"bytes": 386982,
+"sha256": "9df0423bb008d41ad0124d2d1c2e71863bea48ce8459c6512d4ef64894551cbb"
+},
+{
+"path": "seen.parquet",
+"bytes": 1640780,
+"sha256": "1c41b4d93a814ab62e3e9c92d1f0915cfcccde7051f6fc34494353f3e64a2d20"
+},
+{
+"path": "winter.parquet",
+"bytes": 685015,
+"sha256": "3fa1cf9abd0442fce17f3b2a02685686e540f6ae73fdb3ec2316368e64b0c904"
+}
+]
+}

@@ -917,3 +917,6 @@ F850,resolve,R1417-FADED,2026-12-25T20:44Z,R1417 says FADED,,experiments/copper_
 F851,forecast,R1418-PASS,2026-12-25T20:44Z,R1418 says PASS by its second look (24 trades),0.38,experiments/copper_weekend_fwd/PREREG.md,,
 F852,forecast,R1418-PASS1,2026-12-25T20:44Z,R1418 says PASS at its first look (12 trades),0.22,experiments/copper_weekend_fwd/PREREG.md,,
 F853,forecast,R1418-STOP,2026-12-25T20:44Z,R1418 says STOP at look 1 or 2,0.30,experiments/copper_weekend_fwd/PREREG.md,,
+F854,forecast,R1419-THERE,2026-12-25T23:12Z,R1419 says THERE (before costs),0.38,experiments/late_hours_v1/PREREG.md,,
+F855,forecast,R1419-ABSENT,2026-12-25T23:12Z,R1419 says ABSENT,0.18,experiments/late_hours_v1/PREREG.md,,
+F856,forecast,R1419-PAYS,2026-12-25T23:12Z,R1419 says PAYS after costs on the cheap contracts,0.08,experiments/late_hours_v1/PREREG.md,,

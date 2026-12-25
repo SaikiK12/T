@@ -103,8 +103,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (358)
+## Other registered rounds (done, registered or planned) (359)
 
+- **[late_hours_v1](late_hours_v1/)** R1419, REGISTERED PENDING, 1 trial. LATE10: the week-end return on ten trade.xyz share contracts that R462's list left out (their hours were moved on 25 October 2026), 1 May to 16 October 2026, never read; each against the middle contract of the list ([PREREG](late_hours_v1/PREREG.md))
 - **[copper_weekend_fwd](copper_weekend_fwd/)** R1418, REGISTERED PENDING, 1 trial. Copper's week-end move of 20 bp or more faded on trade.xyz's recorded books, Sunday 16:00 to 20:00 New York, week-ends from 13 November 2026: does it pay after the recorded costs? ([PREREG](copper_weekend_fwd/PREREG.md))
 - **[copper_weekend_v1](copper_weekend_v1/)** R1417, REGISTERED PENDING, 1 trial. trade.xyz's copper contract: is a closed week-end's move of 20 bp or more given back at the Sunday reopening, after costs, on the 13 week-ends from 16 January to 10 April 2026 that no page had read? ([PREREG](copper_weekend_v1/PREREG.md), [FINDINGS](copper_weekend_v1/FINDINGS.md))
 - **[xyzbal_fwd2](xyzbal_fwd2/)** R1416, REGISTERED PENDING, 1 trial. R530's balanced week-end rule on trade.xyz's American share contracts, counted again from the week-end of 11 December 2026 (hours changed on seven contracts), with amounts by size as a second question and a guard on the week-ends since the public can trade shares at week-ends ([PREREG](xyzbal_fwd2/PREREG.md))

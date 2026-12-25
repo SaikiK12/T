@@ -1,0 +1,15 @@
+{
+ "scripts/run_late_hours.py": "3f8d44c894225fe3996a4144967d44343b8f498b391e179f7934b63d6fa96dc8",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "scripts/xyzwknd_rule.py": "b5e0700e75432eb3b651e6ab22295f2519ad8b16601fa824fa0f03f05ab1539a",
+ "data/xyz_4h/late.parquet": "9df0423bb008d41ad0124d2d1c2e71863bea48ce8459c6512d4ef64894551cbb",
+ "data/xyz_4h/autumn.parquet": "b70efaefb23c4929cebb0e4417d2f3f435eb0fe5574a0747607ef55b91cf8927",
+ "data/xyz_4h/seen.parquet": "1c41b4d93a814ab62e3e9c92d1f0915cfcccde7051f6fc34494353f3e64a2d20",
+ "experiments/late_hours_v1/costs.json": "4d20f7bd63ce7a067a91a6d87b15ccd32649926b5f20c5ed20b6cd9dbd6acd17",
+ "tests/test_run_late_hours.py": "5fa992b8e0141d6d08b6874697333894c53908fb6b05aa5141a35f1703ac49f9",
+ "experiments/late_hours_v1/results/clock.py": "9c459ec891b02e901e4dbdf3c4f10bb559fbcb90f6e2e4c17c6a40a7a49dbbdb",
+ "experiments/late_hours_v1/results/clock.txt": "348cfc9ec70f94d9ae52a5998fc9534fd2187f76bf7d52af26c9115ce5874675",
+ "experiments/late_hours_v1/results/design.txt": "b83c97bf2cf6c8ff166af63c6a118bcf4b3c2eb8f72af2723d20ac574e8a502a",
+ "experiments/late_hours_v1/results/hours.py": "6461ab263530a59c4fa93593b98aedac76b4abf5ff1f0e96e274511ea609d2ed",
+ "experiments/late_hours_v1/results/hours.txt": "31146d03693f2431f9076aa776180253b5e37e4f9a91c179fdf596d988a49d22"
+}

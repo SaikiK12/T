@@ -119,6 +119,11 @@
 
 ## B. Retour du week-end sur les perps d'actions 24 h/24
 
+**Les quatre paris du dimanche sur un seul compte de 2 000 €** (B3 actions, B4 jumeaux, B6 fonds, B7 cuivre ; relu par un critique le 25-12-2026 ; cash 0,24 € par jour) :
+- **Sur les semaines passées de leur lecture unique :** environ 1,8 € par jour (erreur 0,7) ; environ 1,3 (erreur 0,6) en ne comptant pour les actions que les week-ends jamais lus sur une autre plateforme ([calcul](../experiments/weekend_pool_v1/results/fresh_sum.txt)). Une partie n'est pas accessible de France (fonds lus sur MEXC), et ces paris ont été gardés après l'échec d'autres idées de week-end.
+- **Sur les semaines qui ont servi à écrire les règles** (juin à novembre 2026) : 2,32, pire week-end −39 €, 86 % de week-ends gagnants, asymétrie −0,9 ; depuis septembre 0,70 ([calcul](../experiments/weekend_pool_v1/results/one_account.txt)). Rejoué avec la moitié du gain avant coûts : 0,72 ; avec le quart, rien.
+- **Rien n'est encore prouvé vers l'avant :** R1416 (juin, août 2027), R1404, R1408, R1418, et leur somme R1411.
+
 ### B1. trade.xyz, directionnel (R463 papier) ; B2. Lighter (R467 papier)
 | Champ | Valeur |
 |---|---|
@@ -179,7 +184,7 @@
 | Entrée, sortie | vendre après une hausse, acheter après une baisse, dimanche 16:00 → 20:00 |
 | Preuve | +58 pb par pari après coûts, 21 gagnés sur 23 (les semaines qui l'ont fait choisir parmi 14 contrats) ; +43 (erreur 47), 7 sur 11, sur les semaines jamais lues : **indécis**, deux paris font tout le gain |
 | Forme du gain | pire pari −1,4 % de la mise, meilleur +3,4 % ; environ trois week-ends sur quatre ont un pari |
-| Chance d'être devant le cash ([tirages](../experiments/copper_weekend_fwd/results/odds.txt), pas encore relus) | si le gain vu est vrai : 80 % après un mois, presque 100 % après un an ; avec la moitié : 60 % et 85 % ; si rien n'est vrai : 33 % et 23 % |
+| Chance d'être devant le cash ([tirages](../experiments/copper_weekend_fwd/results/odds.txt), relus) | si le gain vu est vrai : 80 % après un mois, presque 100 % après un an ; avec la moitié du gain après coûts : 60 % et 85 % (56 % et 78 % si on coupe le gain avant coûts) ; si rien n'est vrai : 33 % et 23 % |
 | Décision | [R1418](../experiments/copper_weekend_fwd/PREREG.md), sur les vrais carnets depuis le 13-11 : au 12e pari (vers mars 2027), puis au 24e (vers fin juin). Chance écrite 0,38. Pas de mise avant |
 | Ce qui peut le tuer | l'ouverture du cuivre le week-end à la bourse de Chicago (faite pour l'or et l'argent cet été) |
 

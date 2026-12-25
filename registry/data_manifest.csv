@@ -101,3 +101,4 @@ data/letf_close,REFETCH,python scripts/run_letf_close.py fetch seen; then fetch,
 data/unlocks/2026-12-25,REFETCH,python scripts/fetch_unlocks.py,docs/provenance/unlocks_20261225.json,DefiLlama calendar as of 2026-12-25; its events to the end of 2027 are in experiments/unlock_large_v1/events.csv.
 data/unlock_large,REFETCH,python scripts/run_unlock_large.py count,,Binance daily bars and payments of R1412's contracts; a new folder at each run.
 data/sec_ftd,REFETCH,web-fetch of the 64 half-month files listed by python scripts/run_cvr_price.py files,docs/provenance/sec_ftd.json,SEC fails-to-deliver files (PRICE is the close of the day before the settlement date); public
+data/xyz_4h/late.parquet,REFETCH,python scripts/run_late_hours.py fetch,docs/provenance/xyz_4h_r1419.json,"Four-hour candles of ten trade.xyz share contracts to 2026-11-09, and autumn.parquet: R462's list from 2026-09-15 (R1419)."

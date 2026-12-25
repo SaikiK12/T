@@ -1,0 +1,12 @@
+R462's list, 21 week-ends; the rule on all of them, each against the middle one:
+word before costs (decides): THERE; word after costs, contracts that cost 40 bp or less: PAYS
+1151 contract-week-ends, 583 trades
+before costs                                                21 week-ends:  +35.6 bp (t +4.61, deviation 35), above zero 90%, worst -57, best +126, without the best +31.1
+after costs and hedge, the cheap contracts                  21 week-ends:  +23.7 bp (t +3.07, deviation 35), above zero 76%, worst -68, best +114, without the best +19.2
+slope of what follows on the relative move, all contracts: -0.23 (error 0.07); -1 gives everything back
+ten contracts drawn from that list, with the start dates of the ten unread ones (1,000 draws):
+  100% of the seen slope: THERE 58%, UNDECIDED 37%, ABSENT 5%; middle t +2.0, mean +37 bp
+  50% of the seen slope: THERE 34%, UNDECIDED 51%, ABSENT 15%; middle t +1.2, mean +21 bp
+  25% of the seen slope: THERE 21%, UNDECIDED 54%, ABSENT 24%; middle t +0.8, mean +13 bp
+  0% of the seen slope: THERE 10%, UNDECIDED 52%, ABSENT 38%; middle t +0.3, mean +5 bp
+  the sign of each week-end drawn at random (no effect): THERE 5%, UNDECIDED 47%, ABSENT 48%; middle t +0.1, mean +1 bp

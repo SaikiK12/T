@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (363)
+## Run: one lane's frozen measurement (364)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -333,6 +333,7 @@ line is the first line of the script's own docstring.
 - [`run_kraken_carry.py`](run_kraken_carry.py): R418: sole offline Kraken EEA funding/capital/cost screen, with public-source gaps explicit.
 - [`run_kraken_fast.py`](run_kraken_fast.py): R569 kraken_fast_v1: R565's computed carry rule, and 5 slots against 20, on Kraken's four pairs, days nobody has read.
 - [`run_kraken_samsung.py`](run_kraken_samsung.py): R1409 (M634), `experiments/kraken_samsung_v1/PREREG.md`: Samsung's contract sold on Kraken, whose buyers pay, and bought on trade.xyz (Hyperliquid).
+- [`run_late_hours.py`](run_late_hours.py): R1419 (M641), `experiments/late_hours_v1/PREREG.md`: the week-end return on the ten trade.xyz share contracts that R462's list left out, one read.
 - [`run_leaders.py`](run_leaders.py): R590: the day's strongest and weakest coins after the New York open (R300's rule, M318), on names it never read, at a fee-free venue's cost.
 - [`run_leaders_early.py`](run_leaders_early.py): R591: R300's rule (the day's strongest and weakest coins after the New York open) on the coins of 2017 to 2019, which it never read.
 - [`run_letf_close.py`](run_letf_close.py): R1410 (M635), `experiments/letf_close_v1/PREREG.md`: funds at twice the daily move of Samsung and SK Hynix push them too far at Seoul's close; bet against last night's New York move from that ...

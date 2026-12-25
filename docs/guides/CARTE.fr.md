@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 37 | 0 | 4 | 10 | 9 | 14 |
+| [Week-ends, sessions et calendrier](#calendar) | 38 | 0 | 4 | 10 | 9 | 15 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 22 | 0 | 3 | 8 | 4 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **453** | **16** | **51** | **155** | **86** | **145** |
+| **Total** | **454** | **16** | **51** | **155** | **86** | **146** |
 
 <a id="carry"></a>
 
@@ -431,6 +431,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1416 | [`xyzbal_fwd2`](../../experiments/xyzbal_fwd2) | R530's balanced week-end rule on trade.xyz's American share contracts, counted again from the week-end of 11… | enregistré |
 | R1417 | [`copper_weekend_v1`](../../experiments/copper_weekend_v1) | trade.xyz's copper contract: is a closed week-end's move of 20 bp or more given back at the Sunday reopening,… | enregistré |
 | R1418 | [`copper_weekend_fwd`](../../experiments/copper_weekend_fwd) | Copper's week-end move of 20 bp or more faded on trade.xyz's recorded books, Sunday 16:00 to 20:00 New York,… | enregistré |
+| R1419 | [`late_hours_v1`](../../experiments/late_hours_v1) | LATE10: the week-end return on ten trade.xyz share contracts that R462's list left out (their hours were move… | enregistré |
 
 <a id="options"></a>
 

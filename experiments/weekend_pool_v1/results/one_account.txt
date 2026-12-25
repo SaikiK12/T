@@ -1,0 +1,18 @@
+euros a week-end on 2,000, after costs; Fridays 28 traded {'shares': 24, 'twins': 28, 'funds': 22, 'copper': 21}
+  shares  +9.25 (+1.32 a day), deviation 21.10, worst -45.4, best +54.2, above zero 64%, skew -0.7
+  twins   +1.46 (+0.21 a day), deviation 2.32, worst -2.6, best +6.5, above zero 71%, skew +0.5
+  funds   +2.62 (+0.37 a day), deviation 3.60, worst -1.1, best +15.1, above zero 86%, skew +2.3
+  copper  +4.59 (+0.66 a day), deviation 5.00, worst -0.2, best +22.7, above zero 71%, skew +1.9
+links:
+        shares  twins  funds  copper
+shares    1.00  -0.27   0.15    0.04
+twins    -0.27   1.00  -0.33    0.26
+funds     0.15  -0.33   1.00    0.04
+copper    0.04   0.26   0.04    1.00
+the four together, 22 Fridays from 12 June: +16.26 a week-end, +2.32 a day (deviation 24.0), worst -39.1, best +54.4, above zero 86%, skew -0.9; without the best Friday +2.06
+since September +0.70 a day; without the shares +0.99; by month: {'2026-06': 98, '2026-07': 77, '2026-08': 134, '2026-09': 38, '2026-10': -12, '2026-11': 23}
+  replayed with 100% of the gain before costs: +2.32 a day; draws ahead of cash: 87% after 4 week-ends, 98% after 12, 100% after 24, 100% after 52
+  replayed with 50% of the gain before costs: +0.72 a day; draws ahead of cash: 59% after 4 week-ends, 67% after 12, 75% after 24, 84% after 52
+  replayed with 25% of the gain before costs: -0.08 a day; draws ahead of cash: 36% after 4 week-ends, 38% after 12, 33% after 24, 25% after 52
+  replayed with 0% of the gain before costs: -0.88 a day; draws ahead of cash: 37% after 4 week-ends, 14% after 12, 5% after 24, 1% after 52
+These 22 week-ends wrote the rules: a replay, not odds on the future. The rules on weeks they had never seen: fresh_sum.txt

@@ -1,0 +1,11 @@
+euros a day on 2,000 after costs, on the past weeks of each book's one frozen read (cash 0.24)
+  shares, December to April (R1400)                       18 Fridays: +0.84, error 0.32; worst week-end -2, without the best Friday +0.59
+  twins, October to April, October to November (R1402)    26 Fridays: +0.11, error 0.16; worst week-end -19, without the best Friday +0.05
+  funds, June to November (R1407)                         22 Fridays: +0.37, error 0.11; worst week-end -1, without the best Friday +0.29
+  copper, January to April (R1417), half the capital      13 Fridays: +0.52, error 0.56; worst week-end -14, without the best Friday +0.16
+  the four: +1.85, error 0.68 if they are not linked
+  currencies (R1401), dropped since                       24 Fridays: +0.02, error 0.10
+  the five: +1.87, error 0.68
+  shares, only the 10 Fridays nobody had read on another platform: +0.30, error 0.12; the four then: +1.30, error 0.61
+Not fresh or not in reach: the amounts were set after these weeks had been read; twins and copper were picked out of the 14 contracts of R464, which lost together (-4.4 bp a trade after costs);
+the funds are read on MEXC, which refuses French residents (their forward book, R1408, is on trade.xyz and Lighter). Nothing here is proven forward.
