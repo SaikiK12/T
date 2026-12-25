@@ -589,3 +589,7 @@
 
 > Bah vas-y du coup pour le repos g  vas-y rassemble« merge même travail dessus en soit parce que la personne que j'ai mis dessus comprends pas très bien soit comment du coup bah faire lessaim du coup de anti gravity ou justement on avait pris tous les bons côtés des autres outils qui avaient une sorte de forme à séparer quoi c'est similaire comme grok bot donc voilà si tu vois d'autres problèmes dessus, vas-y va fixe et du coup ben vois en soit s'il y a pas des choses on va pas dire plus poussées à travailler mais sur le trading et tout exetera là. Ton meilleur cas était de 3 € par jour si je me trompe pas mais du coup ouais voici il y a pas mieux, tu vois mais qui ne serait pas Régis sur sur la chance tu vois. Je pense que tu ne pense que tu te mets des limitations dans la tête
 
+## 2026-12-25 04:21 UTC
+
+> NN on peut dépendre de la chance mais la tordre de notre côté non?
+

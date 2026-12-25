@@ -1,0 +1,46 @@
+April 2021 to September 2026: 286 weeks, 0.52 euros a day on 2,000, a week swings by 33 euros, skew +0.9, worst -101, best 186
+  carry     weeks won 66%; mean gain 4 euros, mean loss -3; edge over swing +0.17 a week; best 5% of weeks give 67% of the total
+  weekend   weeks won 60%; mean gain 15 euros, mean loss -11; edge over swing +0.21 a week; best 5% of weeks give 67% of the total
+  trend     weeks won 36%; mean gain 18 euros, mean loss -8; edge over swing +0.08 a week; best 5% of weeks give 224% of the total
+  sale      weeks won 48%; mean gain 14 euros, mean loss -16; edge over swing -0.09 a week; best 5% of weeks give -97% of the total
+  together  weeks won 55%; mean gain 24 euros, mean loss -22; edge over swing +0.11 a week; best 5% of weeks give 123% of the total
+  edge x1.0: chance to be above zero (above cash) after a week 55% (52%), a month 57% (53%), 3 months 65% (58%), a year 79% (66%), 3 years 91% (76%)
+  edge x0.5: chance to be above zero (above cash) after a week 51% (49%), a month 52% (49%), 3 months 57% (50%), a year 65% (50%), 3 years 75% (51%)
+  edge x0.0: chance to be above zero (above cash) after a week 50% (47%), a month 49% (46%), 3 months 50% (42%), a year 50% (36%), 3 years 50% (27%)
+  growth-best stake m/s2 = 6.5 times these shares; with half the edge 3.3
+  edge x1.0, stake x1: a year ends at +183 euros in the middle case, -203 in the worst 5%, +659 in the best 5%; above cash 64%, falls by 30% or more at some point 0%; with platform failures 43% and 18%
+  edge x1.0, stake x2: a year ends at +353 euros in the middle case, -406 in the worst 5%, +1477 in the best 5%; above cash 69%, falls by 30% or more at some point 7%; with platform failures 52% and 30%
+  edge x1.0, stake x3: a year ends at +502 euros in the middle case, -604 in the worst 5%, +2478 in the best 5%; above cash 69%, falls by 30% or more at some point 29%; with platform failures 57% and 48%
+  edge x1.0, stake x5: a year ends at +723 euros in the middle case, -974 in the worst 5%, +5077 in the best 5%; above cash 67%, falls by 30% or more at some point 73%; with platform failures 59% and 80%
+  edge x0.5, stake x1: a year ends at +79 euros in the middle case, -287 in the worst 5%, +537 in the best 5%; above cash 49%, falls by 30% or more at some point 0%; with platform failures 32% and 21%
+  edge x0.5, stake x2: a year ends at +134 euros in the middle case, -550 in the worst 5%, +1168 in the best 5%; above cash 53%, falls by 30% or more at some point 14%; with platform failures 39% and 37%
+  edge x0.5, stake x3: a year ends at +160 euros in the middle case, -793 in the worst 5%, +1889 in the best 5%; above cash 54%, falls by 30% or more at some point 41%; with platform failures 42% and 58%
+  edge x0.5, stake x5: a year ends at +128 euros in the middle case, -1198 in the worst 5%, +3618 in the best 5%; above cash 51%, falls by 30% or more at some point 81%; with platform failures 44% and 86%
+  edge x0.0, stake x1: a year ends at -15 euros in the middle case, -375 in the worst 5%, +429 in the best 5%; above cash 34%, falls by 30% or more at some point 0%; with platform failures 22% and 25%
+  edge x0.0, stake x2: a year ends at -55 euros in the middle case, -697 in the worst 5%, +898 in the best 5%; above cash 38%, falls by 30% or more at some point 22%; with platform failures 27% and 44%
+  edge x0.0, stake x3: a year ends at -122 euros in the middle case, -968 in the worst 5%, +1408 in the best 5%; above cash 38%, falls by 30% or more at some point 54%; with platform failures 29% and 68%
+  edge x0.0, stake x5: a year ends at -313 euros in the middle case, -1381 in the worst 5%, +2499 in the best 5%; above cash 36%, falls by 30% or more at some point 88%; with platform failures 30% and 91%
+April 2024 to September 2026, when the contracts exist: 129 weeks, 0.73 euros a day on 2,000, a week swings by 36 euros, skew +1.8, worst -86, best 186
+  carry     weeks won 71%; mean gain 5 euros, mean loss -4; edge over swing +0.16 a week; best 5% of weeks give 74% of the total
+  weekend   weeks won 60%; mean gain 15 euros, mean loss -11; edge over swing +0.21 a week; best 5% of weeks give 67% of the total
+  trend     weeks won 36%; mean gain 16 euros, mean loss -7; edge over swing +0.05 a week; best 5% of weeks give 334% of the total
+  sale      weeks won 45%; mean gain 11 euros, mean loss -14; edge over swing -0.16 a week; best 5% of weeks give -55% of the total
+  together  weeks won 55%; mean gain 26 euros, mean loss -20; edge over swing +0.14 a week; best 5% of weeks give 107% of the total
+  edge x1.0: chance to be above zero (above cash) after a week 55% (52%), a month 58% (54%), 3 months 70% (63%), a year 87% (77%), 3 years 97% (91%)
+  edge x0.5: chance to be above zero (above cash) after a week 51% (48%), a month 53% (50%), 3 months 60% (52%), a year 71% (56%), 3 years 84% (62%)
+  edge x0.0: chance to be above zero (above cash) after a week 47% (44%), a month 49% (44%), 3 months 48% (40%), a year 49% (35%), 3 years 49% (25%)
+  growth-best stake m/s2 = 8.0 times these shares; with half the edge 4.0
+  edge x1.0, stake x1: a year ends at +260 euros in the middle case, -120 in the worst 5%, +749 in the best 5%; above cash 76%, falls by 30% or more at some point 0%; with platform failures 51% and 14%
+  edge x1.0, stake x2: a year ends at +515 euros in the middle case, -255 in the worst 5%, +1694 in the best 5%; above cash 80%, falls by 30% or more at some point 2%; with platform failures 62% and 24%
+  edge x1.0, stake x3: a year ends at +757 euros in the middle case, -401 in the worst 5%, +2867 in the best 5%; above cash 80%, falls by 30% or more at some point 16%; with platform failures 67% and 37%
+  edge x1.0, stake x5: a year ends at +1192 euros in the middle case, -707 in the worst 5%, +6023 in the best 5%; above cash 78%, falls by 30% or more at some point 58%; with platform failures 70% and 69%
+  edge x0.5, stake x1: a year ends at +113 euros in the middle case, -240 in the worst 5%, +574 in the best 5%; above cash 54%, falls by 30% or more at some point 0%; with platform failures 36% and 20%
+  edge x0.5, stake x2: a year ends at +200 euros in the middle case, -470 in the worst 5%, +1240 in the best 5%; above cash 59%, falls by 30% or more at some point 8%; with platform failures 43% and 32%
+  edge x0.5, stake x3: a year ends at +259 euros in the middle case, -687 in the worst 5%, +2004 in the best 5%; above cash 59%, falls by 30% or more at some point 32%; with platform failures 47% and 51%
+  edge x0.5, stake x5: a year ends at +288 euros in the middle case, -1069 in the worst 5%, +3788 in the best 5%; above cash 57%, falls by 30% or more at some point 75%; with platform failures 48% and 82%
+  edge x0.0, stake x1: a year ends at -18 euros in the middle case, -352 in the worst 5%, +415 in the best 5%; above cash 32%, falls by 30% or more at some point 0%; with platform failures 21% and 25%
+  edge x0.0, stake x2: a year ends at -66 euros in the middle case, -659 in the worst 5%, +855 in the best 5%; above cash 36%, falls by 30% or more at some point 19%; with platform failures 26% and 43%
+  edge x0.0, stake x3: a year ends at -137 euros in the middle case, -924 in the worst 5%, +1311 in the best 5%; above cash 36%, falls by 30% or more at some point 52%; with platform failures 28% and 66%
+  edge x0.0, stake x5: a year ends at -342 euros in the middle case, -1335 in the worst 5%, +2216 in the best 5%; above cash 33%, falls by 30% or more at some point 88%; with platform failures 28% and 91%
+known formula (Thorp; steady small steps): with a stake of c times the growth-best one, the chance ever to fall to a share x of the money is x**(2/c - 1)
+  chance ever to lose half: c 0.25 1%, c 0.5 12%, c 1 50%, c 1.5 79%

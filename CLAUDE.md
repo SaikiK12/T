@@ -254,6 +254,9 @@ not to add process.
     - Every breadth sweep and every choice table holds at least one positive-skew candidate (trend with trailing exits,
       a break through clustered stops or liquidations, long options before a predicted move). Its power is computed
       for rare large wins: fewer winners need more events.
+    - **Luck is allowed when its odds are ours** (owner 2026-12-25: "on peut dépendre de la chance mais la tordre de notre côté non?"). A live card gives the chance
+      to be ahead after a month and after a year, at the edge seen and at half of it. More independent bets come before a bigger stake: at half the edge, three times
+      the stake moved the chance to beat cash from 54 to 59% and a fall of 30% from 0 to 32% ([odds](experiments/four_books_v1/results/odds.txt)).
 
 18. **Look at the curve and ask it plain questions, before any statistic** (owner 2026-12-22: "tu vois la courbe, tu te poses pas de
     questions ?"). I went from an idea to a t-stat and never drew the thing. For every new series or result, draw it, look at it, and
