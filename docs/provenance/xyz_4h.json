@@ -1,0 +1,30 @@
+{
+"folder": "data/xyz_4h",
+"source": "https://api.hyperliquid.xyz/info candleSnapshot, 4h, public",
+"script": "scripts/run_xyzwinter.py fetch; experiments/xyzwinter_v1/results/controls.py",
+"recorded_utc": "2026-12-25T00:12:43Z",
+"excluded": [],
+"files": 2,
+"bytes": 2325795,
+"combined_sha256": "5d2be38d5fcbe0e8594fedda772ef5a183a379def57eb64777a472fbe1c6b14f",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 2325795
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "seen.parquet",
+"bytes": 1640780,
+"sha256": "1c41b4d93a814ab62e3e9c92d1f0915cfcccde7051f6fc34494353f3e64a2d20"
+},
+{
+"path": "winter.parquet",
+"bytes": 685015,
+"sha256": "3fa1cf9abd0442fce17f3b2a02685686e540f6ae73fdb3ec2316368e64b0c904"
+}
+]
+}

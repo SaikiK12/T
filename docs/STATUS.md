@@ -17,6 +17,10 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **25-12-2026, le retour du week-end sur les contrats d'actions (R1400, [résultat](../experiments/xyzwinter_v1/FINDINGS.md), [fiche B3](STRATEGY_BOOK.md)) : il existait déjà l'hiver dernier, mais fragile. Pas de mise.**
+  - **Par jour, sur 2 000 € :** 1,87 € de mai à septembre 2026 (les semaines qui ont servi à choisir la règle), 0,82 € l'hiver dernier (seize week-ends lus une fois), pire week-end −39 €. À attendre : environ la moitié du premier chiffre.
+  - **Pourquoi fragile :** l'hiver, le gain disparaît quand le choix est fait quatre heures plus tôt.
+  - **Lecture qui décide :** R530, sur papier depuis le 4 décembre, premiers mots vers fin mars, puis fin avril ou juillet 2027. Prévision écrite : 0,40.
 - **25-12-2026, quatre petits livres tenus ensemble sur le même argent (POOL4, R599, [protocole](../experiments/four_books_v1/PREREG.md), [fiche K](STRATEGY_BOOK.md)) : figé, pas de mise.** Portage, achat de la volatilité le week-end, tendance lente, vente d'assurance : leurs semaines n'ont presque pas de lien.
   - **Sur des semaines déjà lues, donc trop belles :** 1,59 € par jour pour 2 000 € depuis avril 2024 aux coûts d'aujourd'hui, 0,72 € avec des coûts ordinaires ; cash 0,24 €. Pire mois −60 € et −90 €. La vente d'assurance n'y sert que couverte sur une plateforme sans frais.
   - **Deux pistes laissées le même soir :** options d'un jour (la formule de durée dit qu'une semaine est presque la meilleure durée) et contrats oui/non de Hyperliquid (carnets trop larges).

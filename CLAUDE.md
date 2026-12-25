@@ -493,6 +493,7 @@ not to add process.
   best month's share (rule 17), and whether the window is in sample, recent or forward. "Better" means a higher net
   per day at the same risk. A t-stat or a verdict word without that line is not an answer.
   The net of a book still open is also given with its closing cost charged (L123: 3.97 bp a day became 3.38).
+  Every live card opens with that line; one without it is forgotten when I compare (L154). A rule that trades against a last price is replayed with the choice made one bar earlier, and with the cap on one name a small account needs, before its yield is written.
   An episodic trade is an overlay: its yield is what it adds per day over the idle capital, whose own return is named
   (cash, or the hedge it needs), never the trade against cash as if always invested (L098).
   A rule that chooses between two things is counted against the one its holder would own without it, named in the PREREG

@@ -1,0 +1,30 @@
+word: HOLDS
+after costs of 7.85 bp (decides)                     16 week-ends:  +51.0 bp (t +4.51, deviation 45), above zero 94%, worst -42, best +144, without the best +44.8; +18.2 bp of capital a day, +3.65 euros on 2,000
+from the next trade                                  16 week-ends:  +35.8 bp (t +3.73, deviation 38), above zero 88%, worst -38, best +112, without the best +30.8; +12.8 bp of capital a day, +2.56 euros on 2,000
+before costs                                         16 week-ends:  +58.9 bp (t +5.20, deviation 45), above zero 94%, worst -34, best +152, without the best +52.7; +21.0 bp of capital a day, +4.21 euros on 2,000
+costs twice                                          16 week-ends:  +43.2 bp (t +3.81, deviation 45), above zero 88%, worst -50, best +136, without the best +37.0; +15.4 bp of capital a day, +3.09 euros on 2,000
+with the old fee of 9 bp a side                      16 week-ends:  +34.8 bp (t +3.08, deviation 45), above zero 88%, worst -58, best +128, without the best +28.6; +12.5 bp of capital a day, +2.49 euros on 2,000
+entry at 19:00 New York (to 27 February)              9 week-ends:  +46.7 bp (t +2.51, deviation 56), above zero 89%, worst -42, best +144, without the best +34.6; +16.7 bp of capital a day, +3.34 euros on 2,000
+entry at 20:00 New York (from 6 March)                7 week-ends:  +56.5 bp (t +4.94, deviation 30), above zero 100%, worst +19, best +98, without the best +49.6; +20.2 bp of capital a day, +4.04 euros on 2,000
+week-ends nobody read on any venue (to 20 February)   8 week-ends:  +41.1 bp (t +2.05, deviation 57), above zero 88%, worst -42, best +144, without the best +26.4; +14.7 bp of capital a day, +2.94 euros on 2,000
+week-ends R465 read on Lighter (from 27 February)     8 week-ends:  +60.9 bp (t +5.62, deviation 31), above zero 100%, worst +19, best +98, without the best +55.6; +21.8 bp of capital a day, +4.36 euros on 2,000
+without the crypto companies                         13 week-ends:  +60.0 bp (t +6.63, deviation 33), above zero 100%, worst +19, best +117, without the best +55.3; +21.5 bp of capital a day, +4.29 euros on 2,000
+without one contract, the mean after costs becomes: SNDK +61.5, COIN +61.1, USAR +41.8, AMD +60.0, META +59.4
+all contracts, no median taken: the move after against the week-end's move, slope -0.006
+  2025-12-12 14 contracts, 3 trades, +54.3
+  2025-12-19 15 contracts, 3 trades, +19.3
+  2025-12-26 17 contracts, 3 trades, +144.0
+  2026-01-02 17 contracts, 10 trades, +4.9
+  2026-01-09 17 contracts, 2 trades, +37.8
+  2026-01-23 20 contracts, 7 trades, +18.1
+  2026-01-30 20 contracts, 8 trades, -41.8
+  2026-02-06 22 contracts, 5 trades, +92.4
+  2026-02-27 23 contracts, 7 trades, +91.4
+  2026-03-06 23 contracts, 16 trades, +84.6
+  2026-03-13 25 contracts, 9 trades, +19.5
+  2026-03-20 25 contracts, 13 trades, +37.7
+  2026-03-27 25 contracts, 8 trades, +80.3
+  2026-04-10 27 contracts, 15 trades, +37.1
+  2026-04-17 27 contracts, 12 trades, +98.0
+  2026-04-24 28 contracts, 9 trades, +38.6
+contracts left out for want of a trade in the last candle, a thing known only after the entry: 0

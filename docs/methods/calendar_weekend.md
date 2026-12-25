@@ -1,0 +1,33 @@
+# The return of a price when its outside reference comes back (dossier, opened 2026-12-25)
+
+Cards B1 to B3. One idea: a contract trades while the market it copies is shut; nobody can hedge it, so orders push it away; when the outside price returns, part of the push is given back.
+
+## 1. The rule of the venue, and who pays
+- **trade.xyz:** from Friday 20:00 to Sunday 20:05 New York (20:00 before 13 August 2026) the reference price follows the contract's own book, by an average of 30 minutes (one hour from 21 November 2025 to 30 April 2026, eight hours before). "When external inputs resume, the oracle reverts to the externally derived price on the next tick" ([page](https://docs.trade.xyz/perpetuals/mechanics/oracle-price), [changes](https://docs.trade.xyz/perpetuals/changelog/oracle-time-constant-updates)).
+- **Lighter:** the same idea; the outside price came back later before mid-2026 (Monday 04:00 to 06:00, R465).
+- **Who pays:** those in a hurry on a day when the other side cannot hedge a single share. It is the price of immediacy of Grossman and Miller (1988) and of Nagel (2012), at a place where it is dear ([reflection of 24 November](../archive/reflection_20261124_closed.md)).
+- **Formula.** With W the contract's move since Friday, M the median of all contracts and ρ the share given back, the gain before costs of a trade is ρ·|W − M|. Over the four hours after the return, ρ was 0.28 last winter and 0.23 from May to September 2026 (slope over all contracts, last trades). It pays when ρ·|W − M| is above the round trip, 7.85 bp, so above 28 to 34 bp of push; the push traded was 127 and 145 bp on average.
+
+## 2. What the lab measured
+| Round | What | Answer |
+|---|---|---|
+| R462 | 76 American shares on trade.xyz, May to November 2026, plain fade, exit Sunday 22:00 | +42.4 bp a trade before costs (t about 4); held to Monday 10:00, same mean and three times the noise |
+| R464, R432 | the same on indices, metals, energy, currencies | nothing: others can hedge them |
+| R465 | Lighter's contracts | +45.3 and +35.6 bp; February to April −1.3 at that hour, +47.7 against the median |
+| R466 | gap between the two venues on Sunday | 7.6 bp: too small |
+| R468 | Asian shares, night closures | +87.8 bp, then +9.5: not kept |
+| **R1400** | the balanced form on last winter's week-ends | **HOLDS**: +51.0 bp after costs, t 4.5; +35.8 at the next trade; doubtful in size ([page](../../experiments/xyzwinter_v1/FINDINGS.md)) |
+| R463, R467, R469, R530, R459 | paper, on new week-ends | sealed; R530 first answers about March (futility), April or July 2027 |
+
+## 3. What is known about its shape
+- **The hour:** the return happens in the hours when the outside price comes back. The other hours of the week-end give 7 to 19 bp before costs: the ordinary bounce of a thin book.
+- **Taking out the common move** (the median) cuts the noise of a week-end from 50 to 28 bp in R462's first sample and from 106 to 36 in its second (R530's page).
+- **Thin contracts** may have carried last winter; in the summer of 2026 the busy ones paid as much.
+- **When the choice is made four hours before the entry** the summer keeps its gain (+41.7 bp before costs) and the winter loses it (+8.9): a control to run on every new sample.
+- **Size for 2,000 €:** at most 2.6 times the capital in 30 contracts, one at most 0.15 of the capital, at 5 times leverage and not 10 (margin is held apart for each position; worst leg 19% against in four hours).
+
+## 4. Rungs
+a. plain fade at last trades: done. b. against the median: done, R530 on paper. c. **real books at the two instants, by contract** (recorded hourly since 11 November 2026 on `claude/xyz-books-data`, read by R530 itself): sealed with it. d. resting orders at the entry: not done; the hour before the return is quiet, and a filled order there is the one that the crowd pushes into. e. a share's push measured against its own sector or Bitcoin instead of the median: the companies tied to Bitcoin add noise, not gain (R1400). f. two venues at once (trade.xyz and Lighter): the same gain (0.92), so more room and less risk of one platform, no more edge.
+
+## 5. What would kill it
+More places that quote single shares during the week-end, or market makers willing to carry them. Read first: the push |W − M| itself. The gain after costs fell from +47.5 bp in the summer to +22.2 in October and November (6 week-ends).

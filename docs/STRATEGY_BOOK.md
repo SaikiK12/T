@@ -134,12 +134,15 @@
 ### B3. trade.xyz, version équilibrée (R530 papier)
 | Champ | Valeur |
 |---|---|
+| **Par jour, sur 2 000 €** (45 week-ends par an, une action au plus 15 % du capital, prix du premier échange après l'heure, coûts de 7,85 pb) | **1,87 €** de mai à septembre 2026, les semaines qui ont servi à choisir la règle ; **0,82 €** l'hiver dernier. À attendre : environ la moitié du premier chiffre. Retirer jusqu'à 0,24 € si l'argent dort sur la plateforme. Pire week-end −39 € |
+| L'hiver dernier ([R1400](../experiments/xyzwinter_v1/FINDINGS.md), lu une fois le 25-12) | **l'effet y est aussi (HOLDS)** : +51,0 pb par week-end après coûts, t 4,5, 15 week-ends sur 16 positifs ; +35,8 au premier échange suivant. **Fragile** : le choix fait quatre heures plus tôt ne laisse plus rien l'hiver (il laisse tout l'été) |
 | Signal | rel W = W − la médiane des W du week-end (au moins 5 marchés) |
 | Entrée | acheter tout marché avec rel W ≤ −50 bp, vendre tout marché avec rel W ≥ +50 bp, montants égaux de chaque côté, dimanche 19:00 → 22:00 |
 | Preuve (en échantillon) | **+52,0 bp par week-end, écart-type 27,7** (A) ; +22,2 bp (B) |
 | Décision | à partir du week-end du 04-12 ; futilité à 15 ; réussite à 20 (fin avril 2027) ou 30 (juillet) |
-| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts |
-| Taille pour toi | marge isolée par position sur xyz : avec 10 000 €, environ 1 000 $ par trade |
+| Prévision écrite | P(réussite) 0,36, revue à 0,23 après correction des coûts, puis à 0,40 après R1400 |
+| Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
+| Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 
 ## C. Surcouche ML (R531, historique)
 | Champ | Valeur |

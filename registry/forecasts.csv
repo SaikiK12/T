@@ -827,3 +827,6 @@ F788,forecast,R599-BY2,2026-12-24T23:33Z,R599 answers PAYS by look 2,0.34,experi
 F789,forecast,R599-STOP,2026-12-24T23:33Z,R599 look 1 answers STOP,0.10,experiments/four_books_v1/PREREG.md:76,,
 F790,forecast,R1400-HOLDS,2026-12-25T00:06Z,R1400 answers HOLDS,0.45,experiments/xyzwinter_v1/PREREG.md:54,,
 F791,forecast,R1400-ABSENT,2026-12-25T00:06Z,R1400 answers ABSENT,0.25,experiments/xyzwinter_v1/PREREG.md:54,,
+F792,resolve,R1400-HOLDS,2026-12-25,R1400 read,,experiments/xyzwinter_v1/FINDINGS.md:1,1,"Resolve of F790; +51.0 bp a week-end, t 4.51"
+F793,resolve,R1400-ABSENT,2026-12-25,R1400 read,,experiments/xyzwinter_v1/FINDINGS.md:1,0,Resolve of F791
+F794,forecast,R530-pass-winter,2026-12-25,R530 xyzbal_fwd passes (revised after R1400 found the return on last winter's week-ends),0.40,experiments/xyzwinter_v1/FINDINGS.md:55,,a revision is scored as its own forecast
