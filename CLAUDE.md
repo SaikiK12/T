@@ -63,6 +63,8 @@ chain below.
 
 - "Il y a pas mieux… mais qui ne serait pas régi [par] la chance… Je pense que tu te mets des limitations dans la tête." (2026-12-24 21:03; step 2, L152)
 
+- "A quoi sert tes recherches sérieusement ? Genre on a pas mieux a faire" (2026-12-25, while I was listing take-overs of 2008; rule 24)
+
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
 
@@ -311,6 +313,9 @@ not to add process.
     - **A question has a clock:** ninety minutes from its page to its freeze. When it runs over, the design is cut to the part that decides, or the question goes back to the register.
     - **One critic and one second program, launched together,** while I work on the next question. Each has five minutes and a word limit. After they have spoken nothing new enters the rule or the measure; a fault gets the smallest repair.
     - Independent commands run side by side in one call, and a script that runs over a minute is split.
+
+24. **What is it for, on the owner's money?** (owner 2026-12-25: "à quoi sert tes recherches sérieusement ?"; that day I was reading take-overs of 2008 whose money stays locked for two years.) Before a subject is opened, one line says: if it is all true,
+    how many euros a day on 2,000 €, from which date, through which account a French resident can open. Under 1 € a day, or no answer within six months, it is not opened. The leads nearest to a real stake come first; the rest waits.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

@@ -28,7 +28,11 @@ Interactive Brokers: a symbol ending in ".CVR" "represents a non-tradable Escrow
 ([page](https://www.interactivebrokers.com/support/faq/content/escrow-position-86692584), 2026-12-25). Not checked: the tax on the payment, and other brokers.
 
 ## Rungs
-1. History at the last close, one manager's list (R1413, read 2026-12-25: PAYS, fragile). 1b. The same rule on the deals that list does not hold, found by the SEC's own search (R1414, being prepared).
+1. History at the last close, one manager's list (R1413, read 2026-12-25: PAYS, fragile). 
+   **1b, paused 2026-12-25, nothing frozen, no price read:** the same rule on the deals that list does not hold. The SEC's full-text search gives them without anyone choosing: `efts.sec.gov/LATEST/search-index?q="contingent value rights"&forms=SC TO-T&startdt=…&enddt=…&from=900`
+   returns only the names (`entity_filter`); same with `DEFM14A` and "contingent value rights agreement", "contingent payment right(s)". To check one by one: Simtek, Targanta, Indevus, Neurogen, Metabasis, Voyager Learning, Clinical Data, Adolor, American Medical Alert, Allos, New Frontier Media,
+   NextWave, Westway, Trius, Chelsea, Prosensa, Synergetics, Campus Crest, Alexza, GenVec, Innocoll, Miramar Labs, NewStar, DS Healthcare, A. Schulman, SteadyMed, Corium, Birner, Aratana, TheStreet, Aevi, Tetraphase, Progenics, Neos, Applied Genetic Technologies, CinCor, Surface Oncology, Acer.
+   Judge the union with R1413's 23 deals: that list holds one part of the population and this one the rest. Why paused: the money is locked about two years, and no answer on new deals can come before 2028.
 2. Deals closed from January 2024: prices not read, payouts falling due to 2030. The reserve.
 3. The choice between rights: approval already near, sales figure, asset sale; only after rung 1, on the reserve.
 4. The price a day or a week earlier, and rights outside medicine.

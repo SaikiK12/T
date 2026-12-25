@@ -20,7 +20,7 @@
 - **25-12-2026, le droit que personne ne peut revendre, reçu avec un rachat d'entreprise (R1413, [résultat](../experiments/cvr_price_v1/FINDINGS.md)) : payant sur 23 rachats passés, fragile.** Pas de mise.
   - **La règle :** acheter l'action de la société rachetée le dernier jour, être remboursé quelques jours après, garder le droit à un supplément si le médicament réussit.
   - **Ce qu'on a vu :** le droit coûtait 21 centimes par dollar promis et en a rendu 33 ; +2,4 % de la mise par rachat, la moitié des rachats à moins de 0,7 %. Trois rachats font les deux tiers du gain.
-  - **Pourquoi ce n'est pas encore une réponse :** la liste vient d'un seul gérant et il y manque peut-être quatorze droits qui n'ont rien payé. La même règle sera lue sur une liste tirée du moteur de la SEC (R1414). Pas de chiffre par jour avant.
+  - **Pourquoi ce n'est pas encore une réponse :** la liste vient d'un seul gérant et il y manque peut-être quatorze droits qui n'ont rien payé. La suite (la même règle sur une liste tirée du moteur de la SEC) est en pause : l'argent resterait bloqué environ deux ans. Pas de chiffre par jour.
 - **25-12-2026, vendre une monnaie avant un gros déblocage de jetons (R1412, [page](../experiments/unlock_large_v1/PREREG.md)) : figé, lu au 20e puis au 45e gros cas.** Pas de mise avant.
   - **Ce que ça vaudrait, sur 2 000 € :** 0,58 € par jour si la moitié du gain déjà vu est vraie (cash 0,24 €). Un cas bouge de 49 € ; le pire des cas vus aurait perdu 147 €.
   - **Pourquoi la rouvrir :** la vente sur tous les déblocages a échoué sur 57 cas réservés ; celle des gros, comparés au volume, n'avait jamais été jugée seule. Trois gros cas depuis le 3 novembre, environ 25 annoncés pour 2027. Chance écrite : 20 %.
