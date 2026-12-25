@@ -433,3 +433,4 @@ R598,one_account_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods 
 R599,four_books_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M627
 R1400,xyzwinter_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M628
 R942,x_redeem_v1,OPEN,running/pending,financing forced protocol,cex_perp dated lst,financing|cex_perp forced|cex_perp forced|dated protocol|lst,methods M1350 M1351 M1352 M1353 M1354
+R943,x_carrylife_v1,PASS,FINDINGS headline,forced segment,cex_perp dex_perp,forced|cex_perp segment|dex_perp,methods M1360 M1361 M1362 M1363 M1364

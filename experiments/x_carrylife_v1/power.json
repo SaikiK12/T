@@ -1,0 +1,279 @@
+{
+ "made_utc": "2026-12-25T01:56:05Z",
+ "cut_ms": 1790812800000,
+ "note": "coverage, listing and exit counts, D's dispersion only: no statistic of D by age, no hazard, no projection, no book",
+ "table_coins": 111,
+ "table_coins_with_rows_before_cut": 106,
+ "weeks_all": 40,
+ "weeks_book": 38,
+ "first_week": "2025-12-22",
+ "last_week": "2026-09-21",
+ "coin_weeks_by_bucket": {
+  "0-3": 12,
+  "3-6": 48,
+  "6-12": 167,
+  "12-24": 1244,
+  "24+": 2554
+ },
+ "coins_by_bucket_first_book_week": {
+  "0-3": 1,
+  "3-6": 4,
+  "6-12": 9,
+  "12-24": 38,
+  "24+": 51
+ },
+ "listing_date_sources": {
+  "universe.csv": 106,
+  "none": 5
+ },
+ "kraken_symbols": {
+  "total": 186,
+  "present_at_start": 152,
+  "new": 34,
+  "new_eligible_r508_rule": 1,
+  "new_by_month": {
+   "2025-12": 1,
+   "2026-01": 2,
+   "2026-02": 8,
+   "2026-03": 1,
+   "2026-05": 1,
+   "2026-06": 2,
+   "2026-07": 2,
+   "2026-08": 8,
+   "2026-09": 9
+  },
+  "new_eligible_by_month": {
+   "2025-12": 1
+  },
+  "new_symbols": [
+   [
+    "PF_AAPLXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_AMZNXUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_BRENTOILUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_CFGUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_COINXUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_CRCLXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_CSPRUSD",
+    "2026-07",
+    false
+   ],
+   [
+    "PF_GOOGLXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_HOODXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_INTCUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_METAXUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_MONUSD",
+    "2025-12",
+    true
+   ],
+   [
+    "PF_MSTRXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_MUUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_NATGASUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_NBISUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_NVDAXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_OPENAIXUSD",
+    "2026-06",
+    false
+   ],
+   [
+    "PF_OPNUSD",
+    "2026-03",
+    false
+   ],
+   [
+    "PF_PONSUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_RIVERUSD",
+    "2026-01",
+    false
+   ],
+   [
+    "PF_SAMSUNGUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_SKHYUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_SNDKUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_SOXLUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_SOXSUSD",
+    "2026-09",
+    false
+   ],
+   [
+    "PF_SPCXXUSD",
+    "2026-06",
+    false
+   ],
+   [
+    "PF_TSLAXUSD",
+    "2026-02",
+    false
+   ],
+   [
+    "PF_US100USD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_WTIOILUSD",
+    "2026-05",
+    false
+   ],
+   [
+    "PF_XAGUSD",
+    "2026-07",
+    false
+   ],
+   [
+    "PF_XAUUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_XCUUSD",
+    "2026-08",
+    false
+   ],
+   [
+    "PF_ZIGUSD",
+    "2026-01",
+    false
+   ]
+  ],
+  "window_months": 9.462012320328542
+ },
+ "venue_exits_before_last_week": {
+  "kraken": 0,
+  "hyperliquid": 0
+ },
+ "venue_exits_table": 0,
+ "D_dispersion": {
+  "coin_weeks": 4023,
+  "coins": 106,
+  "sd_abs_D": 29.130854555941347,
+  "sd_abs_D_within_week": 28.99088928073836,
+  "sd_coin_mean_abs_D": 16.756397971373357,
+  "p99_abs_D": 119.64817619764605,
+  "sd_coin_log_age": 0.5126285305479727
+ },
+ "T1_mde80": {
+  "se_beta_coin_cluster_approx": 3.205244941663973,
+  "mde80_bp_per_log_week": 7.969760775274938,
+  "note": "coin means as the units (age varies between coins, |D| is persistent within a coin); the total sd of coin-mean |D| stands in for the residual sd (conservative)"
+ },
+ "T2_power": {
+  "published_entries_r926": 180,
+  "scoring_deaths_assumed": [
+   10,
+   20,
+   30,
+   40
+  ],
+  "by_events": {
+   "10": {
+    "se_auc_hanley_mcneil": 0.09607083876289445,
+    "mde80_d_auc_r0.5": 0.23887771959880022
+   },
+   "20": {
+    "se_auc_hanley_mcneil": 0.0678742462180119,
+    "mde80_d_auc_r0.5": 0.16876760279008188
+   },
+   "30": {
+    "se_auc_hanley_mcneil": 0.05540326939480532,
+    "mde80_d_auc_r0.5": 0.13775883318779467
+   },
+   "40": {
+    "se_auc_hanley_mcneil": 0.047973786771232874,
+    "mde80_d_auc_r0.5": 0.1192856118672439
+   }
+  },
+  "note": "AUC 0.65, 25 non-events per event, correlation 0.5 between the two models' AUCs"
+ },
+ "book_noise_r923": {
+  "nw_effective_sd_2x_bp_day": 14.51066484218455,
+  "se_month_30d": 2.6492728194872064,
+  "se_4_months_122d": 1.3137338670601226,
+  "se_13_weeks_91d": 1.5211309924815912,
+  "se_forward_272d": 0.8798382917979929,
+  "T3_mde80_forecast_gap_bp": 3.266566154351545,
+  "TFWD_mde80_forecast_gap_bp": 2.187695740630756,
+  "kill_false_alarm_one_month_if_true_2x_hurdle": 0.22878070864848132
+ }
+}
