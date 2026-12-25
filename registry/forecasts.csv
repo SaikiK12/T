@@ -923,3 +923,6 @@ F856,forecast,R1419-PAYS,2026-12-25T23:12Z,R1419 says PAYS after costs on the ch
 F857,resolve,R1419-THERE,2026-12-25T23:15Z,R1419 said THERE (before costs),,experiments/late_hours_v1/results/read.txt,1,
 F858,resolve,R1419-ABSENT,2026-12-25T23:15Z,"R1419 said THERE, not ABSENT",,experiments/late_hours_v1/results/read.txt,0,
 F859,resolve,R1419-PAYS,2026-12-25T23:15Z,R1419 said UNDECIDED after costs,,experiments/late_hours_v1/results/read.txt,0,
+F860,forecast,R1420-PASS,2026-12-25T23:22Z,R1420 says PASS,0.30,experiments/home_shut_fwd/PREREG.md,,
+F861,forecast,R1420-ONLY,2026-12-25T23:22Z,R1420 says PASS while R1416's last word is NULL,0.05,experiments/home_shut_fwd/PREREG.md,,
+F862,forecast,R1420-CALM,2026-12-25T23:22Z,on R1416's week-ends the small account of R1420 swings less (deviation) than the whole book's,0.85,experiments/home_shut_fwd/PREREG.md,,

@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (364)
+## Run: one lane's frozen measurement (365)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -321,6 +321,7 @@ line is the first line of the script's own docstring.
 - [`run_hlspot_carry.py`](run_hlspot_carry.py): hlspot_carry_v1 (R444, M503): Hyperliquid spot-against-perp carry on one venue.
 - [`run_hlspot_pm.py`](run_hlspot_pm.py): hlspot_pm_v1 (R445, M504): R444's Hyperliquid spot-against-perp carry on the two pairs whose spot token has a listed portfolio-margin LTV (HYPE and BTC), fully deployed: the book's capital is ...
 - [`run_hlvaultsel.py`](run_hlvaultsel.py): hlvaultsel_v1 (R450, M507): Hyperliquid user vaults picked by their past record.
+- [`run_home_shut.py`](run_home_shut.py): R1420: the main week-end bet (R1416) without the contracts whose home market trades while the bet is open, or whose outside price does not come back during it.
 - [`run_hvrev.py`](run_hvrev.py): hvrev_v1 (R380): weekly reversal at an 8-10 week lookback inside the high-volatility tercile, with and without the high-volatility / winner tilt removed.
 - [`run_ictlevels.py`](run_ictlevels.py): ictlevels_v1 (R246): round-number levels, SMT divergence against BTC and the 8 AM New York range on hourly bars of the top-50 perps, directional books, as set out in ...
 - [`run_identity_guard.py`](run_identity_guard.py): Run lab.identity_guard over Track A's all-venue panel (read-only) and write data/identity_guard_20261222/.

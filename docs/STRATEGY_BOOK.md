@@ -152,6 +152,7 @@
 | Kraken | écarté pour l'instant : 26 pb aller et retour depuis août 2026, contre 5 à 8 mesurés sur trade.xyz et Lighter |
 | Taille pour toi | avec 2 000 € : environ 30 positions de 90 à 300 €, 2,6 fois le capital en tout, tenues trois à quatre heures le dimanche soir. Marge séparée pour chaque position : levier 5 et non 10 (52 % de l'argent pendant ces heures), car une position sur 491 a perdu 19 % en quatre heures |
 | Des actions hors de la liste ([R1419](../experiments/late_hours_v1/FINDINGS.md), lu une fois le 25-12) | dix contrats jamais ouverts, mai à octobre 2026 : +56 pb par week-end avant coûts (t 2,7), +20 après (non établi), surtout sur les achats |
+| Sans l'Asie ([R1420](../experiments/home_shut_fwd/PREREG.md), papier) | dix contrats dont le marché ouvre pendant le pari, plus LYTE et TWST, laissés de côté : même gain sur 39 week-ends déjà vus, pire week-end −28 au lieu de −44 par 2 000 ; lu avec le dernier mot de R1416 |
 | **S'essouffle-t-il ?** ([par mois](../experiments/late_hours_v1/results/by_month.txt)) | la règle de ce test, après coûts : +29 pb par week-end de mai au 11 septembre, +2 sur les huit suivants (écart −27, erreur 17 ; relu par un critique). Pas tranché : février était aussi pauvre, et la date de coupure a été choisie après avoir vu les chiffres |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 

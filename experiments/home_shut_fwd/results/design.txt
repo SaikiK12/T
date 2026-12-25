@@ -1,0 +1,27 @@
+all weeks read
+  all contracts: 40 week-ends, +26.4 bp of the gross after costs (t +4.21, deviation 40); a small account +46 bp of the capital a week-end (deviation 93, worst -222, best +281)
+  home market shut: 39 week-ends, +27.9 bp of the gross after costs (t +5.28, deviation 33); a small account +47 bp of the capital a week-end (deviation 71, worst -139, best +239)
+  less the ten of Asia only: 39 week-ends, +27.9 bp of the gross after costs (t +5.31, deviation 33); a small account +47 bp of the capital a week-end (deviation 71, worst -139, best +239)
+  the ten of Asia alone: 16 week-ends, -1.4 bp of the gross after costs (t -0.04, deviation 130); a small account -3 bp of the capital a week-end (deviation 74, worst -220, best +83)
+winter
+  all contracts: 16 week-ends, +35.7 bp of the gross after costs (t +3.72, deviation 38); a small account +33 bp of the capital a week-end (deviation 49, worst -12, best +182)
+  home market shut: 15 week-ends, +40.4 bp of the gross after costs (t +4.45, deviation 35); a small account +35 bp of the capital a week-end (deviation 50, worst +3, best +178)
+  less the ten of Asia only: 15 week-ends, +40.4 bp of the gross after costs (t +4.45, deviation 35); a small account +35 bp of the capital a week-end (deviation 50, worst +3, best +178)
+  the ten of Asia alone: 2 week-ends, +28.5 bp of the gross after costs (t +1.48, deviation 27); a small account +9 bp of the capital a week-end (deviation 8, worst +3, best +14)
+1 May to 11 September
+  all contracts: 16 week-ends, +29.2 bp of the gross after costs (t +3.20, deviation 36); a small account +81 bp of the capital a week-end (deviation 105, worst -202, best +281)
+  home market shut: 16 week-ends, +27.6 bp of the gross after costs (t +3.96, deviation 28); a small account +75 bp of the capital a week-end (deviation 75, worst -38, best +239)
+  less the ten of Asia only: 16 week-ends, +27.4 bp of the gross after costs (t +4.01, deviation 27); a small account +75 bp of the capital a week-end (deviation 75, worst -38, best +239)
+  the ten of Asia alone: 10 week-ends, +13.3 bp of the gross after costs (t +0.29, deviation 144); a small account +6 bp of the capital a week-end (deviation 85, worst -220, best +83)
+since 18 September
+  all contracts: 8 week-ends, +2.0 bp of the gross after costs (t +0.13, deviation 43); a small account +2 bp of the capital a week-end (deviation 120, worst -222, best +113)
+  home market shut: 8 week-ends, +5.1 bp of the gross after costs (t +0.50, deviation 29); a small account +12 bp of the capital a week-end (deviation 82, worst -139, best +89)
+  less the ten of Asia only: 8 week-ends, +5.4 bp of the gross after costs (t +0.52, deviation 29); a small account +13 bp of the capital a week-end (deviation 82, worst -139, best +89)
+  the ten of Asia alone: 4 week-ends, -53.1 bp of the gross after costs (t -0.82, deviation 129); a small account -32 bp of the capital a week-end (deviation 67, worst -127, best +17)
+ten contracts taken out at random, 200 draws: t as high as without the ten of Asia 0.5%, deviation as low 0.0%
+link between the two books, week-end by week-end: 0.91
+power, 4,000 draws of 30 week-ends in pairs; R1416 as PASS at 20 (p .01) or 30 (p .04)
+  100% of the gain left: R1416 97.4%, this 99.4%, either 99.4%, this one only 2.1%
+  50% of the gain left: R1416 60.6%, this 59.1%, either 66.8%, this one only 6.3%
+  25% of the gain left: R1416 27.1%, this 17.3%, either 28.8%, this one only 1.7%
+  0% of the gain left: R1416 6.1%, this 1.8%, either 6.2%, this one only 0.1%

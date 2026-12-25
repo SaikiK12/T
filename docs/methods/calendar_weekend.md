@@ -16,6 +16,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | **R1417** | copper alone, 13 week-ends never read, January to April 2026 | **UNDECIDED:** +43 bp net a trade, error 47, 11 trades ([findings](../../experiments/copper_weekend_v1/FINDINGS.md)) |
 | **R1418** | copper alone on the recorded books, from 13 November 2026 | frozen; looks at 12 and 24 trades ([page](../../experiments/copper_weekend_fwd/PREREG.md)) |
 | **R1419** | ten share contracts R462's list left out, 21 week-ends May to October 2026, never read, each against the middle of the list | **THERE** before costs: +56 bp (t 2.71); +20 after costs, UNDECIDED; 90 % from the bought side; the last five week-ends −4 ([findings](../../experiments/late_hours_v1/FINDINGS.md)) |
+| **R1420** | R1416's bet without the twelve contracts whose home market trades while it is held (Asia), or whose outside price comes back only on Monday 04:00 | frozen, read with R1416's last word; seen weeks: same gain, deviation 33 against 40 ([page](../../experiments/home_shut_fwd/PREREG.md)) |
 | R465 | Lighter's contracts | +45.3 and +35.6 bp; February to April −1.3 at that hour, +47.7 against the median |
 | R466 | gap between the two venues on Sunday | 7.6 bp: too small |
 | R468 | Asian shares, night closures | +87.8 bp, then +9.5: not kept |
