@@ -428,7 +428,8 @@ not to add process.
      unmutated copy and catches a planted break (L161), a power simulation matches one scenario computed by hand (L122: my mutation check counted import
      failures as kills, and my simulated 5-minute marks drifted after day 1). Before a run-once freeze, mutate each
      formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass
-     gets a hand-computed test (L116: 9 of 11 passed R557's first suite). Then a reader who has only the protocol writes the rule again and runs it on the learning
+     gets a hand-computed test (L116: 9 of 11 passed R557's first suite). A program that will be read months later is also walked through its life:
+     the recorder stops, a file is missing, a run fails and is started again, the month ends, each word of the look before (L162). Then a reader who has only the protocol writes the rule again and runs it on the learning
      years: tests check the code against my reading, this checks the words (L143: the cost tested on the evening before or on the close decided R582's word).
      Any term of the measure prints, before the freeze, the size of what it adds on the real data, without its sign, largest first (L145: a grouping of 100 shares came out as a gain).
    - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,

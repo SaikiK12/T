@@ -11,6 +11,15 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L162 (2026-12-25): the bench breaks formulas; nobody had broken the year between the freeze and the read
+- **What happened.** R1412 ([page](../experiments/unlock_large_v1/PREREG.md)) will be read by count, months from now. Its program gave back 422 known gains to 0.001 point and its tests caught 30 planted faults of 30. A critic then found six
+  faults that none of this could see: the second look could follow any word of the first; a recorder stopped in March would have been read as a calendar without events; an empty daily copy was kept for good; a run that had failed kept its files and spoiled
+  the next one; a payment due at midnight on the last day sat in next month's file; events could vanish without a word. The critic also split the seen events in a way I had not: a coin's fourth large date and later pay less than half of its first three.
+- **What surprised me.** All six live in time, not in the arithmetic: what happens when something stops, is late, or is started again.
+- **What I will do differently.** Before the freeze of a program that will run months later, I walk through its life in writing: the recorder stops, a file is missing, a run fails and is started again, the month ends, each word of the first look.
+  And I split the seen gain by what its holder can really sell and by what the coming sample is made of, before I write a chance of success.
+- **Which line it changes.** CLAUDE.md, step 4, after the sentence on mutations.
+
 ## L161 (2026-12-25): a sum can open a window that one of its parts keeps shut, and a bench can pass everything
 - **What happened.** R1411 reads three frozen books together ([page](../experiments/weekend_pool_v1/PREREG.md)). My program let a book count as finished once it had said PAYS. That is true of the twins' page;
   the funds' page reads on after a PAYS. The sum would have shown week-ends that page still keeps closed. A critic found it before the freeze, and my own test had written the fault down as correct.
