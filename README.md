@@ -81,7 +81,7 @@ research/                            507  received sources, research designs and
   fixtures/                            6  test fixtures
   intake/                            408  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
-  portfolio/                           1  (undescribed)
+  portfolio/                           1  the living portfolio's board (board.csv), rendered to docs/guides/PORTEFEUILLE.fr.md
 scripts/                             914  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
 tests/                               686  unittest suite, one module per script or lab module
