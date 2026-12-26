@@ -926,3 +926,5 @@ F859,resolve,R1419-PAYS,2026-12-25T23:15Z,R1419 said UNDECIDED after costs,,expe
 F860,forecast,R1420-PASS,2026-12-25T23:22Z,R1420 says PASS,0.30,experiments/home_shut_fwd/PREREG.md,,
 F861,forecast,R1420-ONLY,2026-12-25T23:22Z,R1420 says PASS while R1416's last word is NULL,0.05,experiments/home_shut_fwd/PREREG.md,,
 F862,forecast,R1420-CALM,2026-12-25T23:22Z,on R1416's week-ends the small account of R1420 swings less (deviation) than the whole book's,0.85,experiments/home_shut_fwd/PREREG.md,,
+F1050,forecast,R944-H1,2026-12-26,"R944 x_carryrank_v1 H1: Hyperliquid top-30 funding-rank carry at 2x, net minus cash, NW t >= 2.0 over 2023-06-11..2026-09-30",0.25,experiments/x_carryrank_v1/PREREG.md,,
+F1051,forecast,R944-BN,2026-12-26,"R944 label: Binance top-30 funding-rank carry at 5 bp a side, 2024-2026, net Sharpe 1.0 or more",0.45,experiments/x_carryrank_v1/PREREG.md,,
