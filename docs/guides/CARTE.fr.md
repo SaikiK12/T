@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 39 | 0 | 4 | 10 | 9 | 16 |
+| [Week-ends, sessions et calendrier](#calendar) | 40 | 0 | 5 | 10 | 9 | 16 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **458** | **17** | **51** | **156** | **87** | **147** |
+| **Total** | **459** | **17** | **52** | **156** | **87** | **147** |
 
 <a id="carry"></a>
 
@@ -434,6 +434,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1418 | [`copper_weekend_fwd`](../../experiments/copper_weekend_fwd) | Copper's week-end move of 20 bp or more faded on trade.xyz's recorded books, Sunday 16:00 to 20:00 New York,… | enregistré |
 | R1419 | [`late_hours_v1`](../../experiments/late_hours_v1) | LATE10: the week-end return on ten trade.xyz share contracts that R462's list left out (their hours were move… | enregistré |
 | R1420 | [`home_shut_fwd`](../../experiments/home_shut_fwd) | HOMESHUT: R1416's week-end bet without the twelve contracts whose home market trades while the bet is held (S… | enregistré |
+| R947 | [`x_goldweekend_v1`](../../experiments/x_goldweekend_v1) | Week-end give-back on tokenized gold (PAXG) and the euro (EUR/USDT), Binance spot 2021-01..2026-09: an older… | partiel |
 
 <a id="options"></a>
 

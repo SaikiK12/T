@@ -33,8 +33,9 @@ Pour le carry et la nuit de Séoul, elle est recalculée chaque lundi à partir 
 """
 
 RULES = """## Les règles du portefeuille
-1. **Entrer :** un pari reçoit de l'argent seulement après une lecture en avant réussie, au montant que dit
-   l'allocateur.
+1. **Entrer :** un pari reçoit de l'argent seulement après une lecture en avant réussie et la
+   [règle d'argent](../../lab/money.py) (moyenne à 2 erreurs types au-dessus de zéro, pire perte imaginée
+   ajoutée), au montant que dit l'allocateur.
 2. **Cumuler** les familles différentes : leurs mauvais mois ne tombent pas ensemble.
 3. **Échanger** seulement dans la même famille, et lentement : passer à la meilleure des 3 derniers mois si son avance
    paie le changement. Sur les mois passés du carry : 0,59 € par jour contre 0,39 à parts égales ; courir après la

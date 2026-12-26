@@ -10,18 +10,18 @@ Non, pas toutes. Certaines étaient mesurées, d'autres étaient des habitudes, 
 | Coûts : 7 pb par jambe, puis fois 2 et fois 3 | convention | sur le carry, mesuré à 22 pb par jambe sur Kraken et 12 sur Hyperliquid, frais compris (84 jambes) | coûts lus dans le carnet quand on peut |
 | Regarder chaque jour, passer dès t ≥ 2 (R514, R882) | en service | laisse passer 8 à 19 idées vides sur 100 au lieu de 2 | un « PASS » de ces deux voies compte moins ; plus jamais pour une nouvelle |
 | Alarme « valable à tout moment » | en service | formule fausse : elle aurait dit STOP à une mise qui gagne très régulièrement (aucune mise réelle n'existe) | corrigée (`lab/anytime_v2.py`) |
-| Porte de l'argent : 55 % de trades gagnants | mesurée mauvaise le 22/12 | s'ouvre pour jusqu'à 68 idées vides sur 100 | **à toi de décider** (ci-dessous) |
+| Porte de l'argent : 55 % de trades gagnants | mesurée mauvaise le 22/12 | s'ouvre pour jusqu'à 68 idées vides sur 100 | remplacée le 26/12 (ci-dessous) |
 
 **La limite qui reste.** Aucune règle ne remplace les données. Si le carry ne garde que 0,18 de son passé, soit 1,23 pb
 par jour, il faut environ 2 000 jours d'un seul portefeuille pour le voir 8 fois sur 10. Deux portefeuilles à la fois
 ramènent à environ 1 400. Deux portefeuilles n'aident beaucoup que s'ils ne bougent pas ensemble. Ce qui raccourcit le plus, c'est
 une histoire ancienne jamais lue : elle donne des années d'un coup.
 
-**La décision qui t'attend depuis le 22/12.** La porte de l'argent proposée demande une seule chose : la pire perte que
-tu peux imaginer sur la stratégie. On l'ajoute aux résultats, et on ne mise que si la moyenne reste à 2 erreurs types
-au-dessus de zéro. Sur des idées vides, après 60 trades, elle s'ouvre 0 à 1 fois sur 100 (`scripts/rule_check.py gate`).
-C'est aussi la seule parade testée ici contre les pertes rares qui ne sont pas encore arrivées. Prix : une bonne idée
-modeste attend plus longtemps.
+**Décidé le 26/12 (tu as répondu « fais juste les bons choix ») : la règle proposée le 22 est adoptée.** On ajoute aux
+résultats la pire perte qu'on peut imaginer, et on ne mise que si la moyenne reste à 2 erreurs types au-dessus de zéro,
+sur au moins 20 résultats ([`lab/money.py`](../../lab/money.py)). Sur des idées vides, après 60 trades, elle s'ouvre 0 à
+1 fois sur 100. Une bonne idée modeste attend plus longtemps. Aujourd'hui elle ne change rien : aucune voie n'a 20
+semaines de résultats en avant.
 
 ## Ce qui reste une habitude, jamais testée à ma connaissance
 L'arrêt d'un livre à −3 %, la perte maximale de 25 % de la mise, 2 % du capital par livre, quatre lectures par

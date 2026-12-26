@@ -1,0 +1,26 @@
+PAXGUSDT, move of 20 bp or more, 50362 hourly bars 2021-01-01 to 2026-09-30: UNDECIDED
+  after 8.0 bp   168 trades  mean   +0.7 bp (t +0.16, sd   54)  above zero 53%  worst  -175  best  +262  without the best -0.9
+  before costs   168 trades  mean   +8.7 bp (t +2.08, sd   54)  above zero 64%  worst  -167  best  +270
+  costs twice    168 trades  mean   -7.3 bp (t -1.76, sd   54)  above zero 43%  worst  -183  best  +254
+  control, a day earlier (before costs)  153 trades  mean   +2.9 bp (t +1.09, sd   33)  above zero 47%  worst  -264  best  +142
+  2021            30 trades  mean  +11.4 bp (t +0.99, sd   63)  above zero 57%  worst  -112  best  +234
+  2022            24 trades  mean   +6.0 bp (t +0.78, sd   37)  above zero 62%  worst   -89  best   +76
+  2023            34 trades  mean   +0.6 bp (t +0.19, sd   20)  above zero 47%  worst   -40  best   +65
+  2024            31 trades  mean   +7.5 bp (t +1.25, sd   33)  above zero 58%  worst   -38  best  +145
+  2025            26 trades  mean  +15.9 bp (t +1.07, sd   75)  above zero 65%  worst  -175  best  +262
+  2026            23 trades  mean  -45.2 bp (t -3.40, sd   64)  above zero 26%  worst  -162  best   +65
+  winter clock    62 trades  mean   -2.2 bp (t -0.31, sd   57)  above zero 50%  worst  -157  best  +262
+  summer clock   106 trades  mean   +2.4 bp (t +0.47, sd   52)  above zero 55%  worst  -175  best  +234
+EURUSDT, move of 10 bp or more, 50362 hourly bars 2021-01-01 to 2026-09-30: HOLDS
+  after 3.9 bp   159 trades  mean   +4.4 bp (t +2.24, sd   25)  above zero 55%  worst   -87  best  +105  without the best +3.8
+  before costs   159 trades  mean   +8.3 bp (t +4.21, sd   25)  above zero 66%  worst   -83  best  +109
+  costs twice    159 trades  mean   +0.5 bp (t +0.27, sd   25)  above zero 50%  worst   -90  best  +101
+  control, a day earlier (before costs)  142 trades  mean   -2.2 bp (t -1.31, sd   20)  above zero 49%  worst  -124  best   +74
+  2021            39 trades  mean   +7.0 bp (t +2.11, sd   21)  above zero 59%  worst   -45  best   +63
+  2022            21 trades  mean   +0.4 bp (t +0.09, sd   19)  above zero 57%  worst   -40  best   +33
+  2023            29 trades  mean   +5.7 bp (t +1.32, sd   23)  above zero 48%  worst   -30  best   +83
+  2024            25 trades  mean   +9.9 bp (t +1.53, sd   33)  above zero 60%  worst   -87  best  +105
+  2025            31 trades  mean   +6.9 bp (t +1.62, sd   24)  above zero 58%  worst   -45  best   +80
+  2026            14 trades  mean  -14.5 bp (t -1.88, sd   29)  above zero 36%  worst   -82  best   +34
+  winter clock    56 trades  mean   +4.0 bp (t +1.39, sd   22)  above zero 55%  worst   -45  best   +83
+  summer clock   103 trades  mean   +4.7 bp (t +1.77, sd   27)  above zero 54%  worst   -87  best  +105

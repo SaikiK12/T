@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (368)
+## Run: one lane's frozen measurement (369)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -508,6 +508,7 @@ line is the first line of the script's own docstring.
 - [`run_x_eueu.py`](run_x_eueu.py): x_eueu_v1 (R924): a carry with both legs on EU-regulated venues (H-EUEU).
 - [`run_x_euperps.py`](run_x_euperps.py): x_euperps_v1 (R878): EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised).
 - [`run_x_feestake.py`](run_x_feestake.py): R867 x_feestake_v1: fee-yield staking hedged on Hyperliquid (T1, M1265/M1269/M1270) and fee-versus-issuance pass-through into HL funding (T2, M1264/M1271).
+- [`run_x_goldweekend.py`](run_x_goldweekend.py): R947 x_goldweekend_v1: the week-end give-back on tokenized gold and the euro, Binance spot, 2021 to 2026-09 (PREREG).
 - [`run_x_hedgemap.py`](run_x_hedgemap.py): R868 x_hedgemap_v1 (HEDGEMAP unit, 2026-12-23): out-of-time hedge-venue map and a fixed-direction carry on Kraken-staked coins.
 - [`run_x_hometoken.py`](run_x_hometoken.py): R866 x_hometoken_v1: home-venue token funding premium (HOMETOKEN, M1261, MENDELEEV2's K38).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).

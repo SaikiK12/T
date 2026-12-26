@@ -940,3 +940,9 @@ F1060,forecast,R945-R509,2026-12-26T15:37Z,"R509 passes at its first 90-day look
 F1061,forecast,R945-R1406,2026-12-26T15:37Z,R1406 says PAYS at one of its three looks (updated),0.05,scripts/update_conviction.py,,"look 1 read: 13 nights, mean -4.3 bp"
 F1058,resolve,R946-beats,2026-12-26T15:38Z,,,experiments/x_ruleseq_v1/FINDINGS.md,1,
 F1059,resolve,R946-pool,2026-12-26T15:38Z,,,experiments/x_ruleseq_v1/FINDINGS.md,1,
+F1062,forecast,R947-gold,2026-12-26T17:25Z,"R947: tokenized gold's week-end fade HOLDS (mean above costs, p <= 0.05, without the best)",0.30,experiments/x_goldweekend_v1/PREREG.md,,
+F1063,forecast,R947-euro,2026-12-26T17:25Z,R947: the euro token's week-end fade HOLDS,0.20,experiments/x_goldweekend_v1/PREREG.md,,
+F1064,forecast,R947-gold-gross,2026-12-26T17:25Z,R947: gold's mean before costs is above zero,0.70,experiments/x_goldweekend_v1/PREREG.md,,
+F1062,resolve,R947-gold,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,0,
+F1063,resolve,R947-euro,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,1,
+F1064,resolve,R947-gold-gross,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,1,

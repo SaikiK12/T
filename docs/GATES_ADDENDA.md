@@ -93,3 +93,16 @@ The owner asked whether the basic rules are the best ones. These apply to new la
   not "half".
 - **Costs from the book** where it can be walked: R509's legs cost 12 to 22 bp against the flat 7.
 - **The money rule of 2026-12-22 stays a proposal** until the owner answers.
+
+## 2026-12-26: the money rule is adopted
+The owner was asked whether to adopt the rule of 2026-12-22 and answered "Fais juste les bons choix" (just make the
+right choices). Kiro adopted it. He can reverse it by saying so.
+- **What decides a stake:** `lab.money.decide(results, worst_loss, week=None)`: mean two standard errors above zero with
+  one imagined worst loss added, at least 20 results (summed by week when they lean on each other, the loss counted
+  twice), stake 20% divided by that loss. The imagined loss is never smaller than the worst one seen.
+- **Why not both rules together:** `go_real()` opened for up to 68% of made-up books with no edge and never for books
+  whose gains are rare and large; requiring both would have kept the second fault.
+- **`go_real()`** stays in `lab/gate.py` for the lanes frozen with it, and reports beside; it no longer decides. The
+  allocator's page still prints it.
+- **Unchanged:** a frozen test passed on unseen data first, small stakes, placed by the owner, no order from the lab.
+- **Today it changes nothing:** no lane has 20 weeks of forward results.
