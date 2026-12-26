@@ -715,3 +715,18 @@ M1361,segment,dex_perp,cex_perp,keyword:Kraken open interest and,keyword:HL,,TES
 M1362,forced,cex_perp,,keyword:listing,keyword:funding,,TESTED,,R943
 M1363,forced,cex_perp,,keyword:listing,keyword:funding,,REGISTERED,,R943
 M1364,segment,dex_perp,cex_perp,keyword:Kraken's 2024-2025 rebui,keyword:HL,,TESTED,,R943
+M629,none,dex_perp,cex_perp,fallback,keyword:drift,,TESTED,,R1401
+M630,none,rwa,cex_perp,fallback,keyword:xyz,,TESTED,,R1402
+M631,liquidity,rwa,,keyword:quote,keyword:xyz,,REGISTERED,,R1404
+M632,none,cex_perp,,fallback,default:core venue,,PARTIAL,,R1405 R1406
+M633,none,rwa,dex_perp,fallback,keyword:trade.xyz,,PARTIAL,,R1407 R1408
+M634,none,rwa,cex_perp,fallback,keyword:trade.xyz,,PARTIAL,,R1409
+M635,none,cex_perp,,keyword:leverage,default:core venue,,PARTIAL,,R1410
+M636,none,rwa,,keyword:leverage,keyword:xyz,,PARTIAL,,R1411
+M637,none,rwa,cex_perp,fallback,keyword:xyz,,PARTIAL,,R1412
+M638,none,cex_perp,,fallback,default:core venue,,PARTIAL,,R1413
+M639,none,rwa,tradfi,fallback,keyword:trade.xyz,,PARTIAL,,R1415
+M640,none,rwa,dex_perp,fallback,keyword:trade.xyz,,PARTIAL,,R1417
+M641,none,dex_perp,,fallback,keyword:Hyperliquid,,TESTED,,R1419
+M642,none,rwa,tradfi,fallback,keyword:trade.xyz,,PARTIAL,,R1420
+M1370,financing,dex_perp,cex_perp,keyword:funding,keyword:Hyperliquid,,TESTED,,R944
