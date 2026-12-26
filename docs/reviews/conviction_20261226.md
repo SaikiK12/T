@@ -98,8 +98,8 @@ de ce que sa voie a publié. La radar le lance chaque lundi. La règle est la m�
 | Carry (R509), premier examen le 17/02/2027 | 25 % | 48 % | 37 jours, +3,4 pb par jour | 33 à 88 % |
 | Nuit de Séoul (R1406) | 40 % | 16 % | examen 1 : 13 nuits, −4,3 pb | 4 à 35 % |
 
-- **Le 25 % du carry était trop bas.** Le calcul le plus pessimiste du labo (départ à 1,8 pb par jour,
-  [truth_math](truth_math_20261222.md)) donne encore 24 % avec le bruit le plus fort.
+- **Le 25 % du carry, écrit à la main, correspondait au scénario le plus pessimiste du labo** (départ à 1,8 pb par jour,
+  [truth_math](truth_math_20261222.md), avec le bruit le plus fort : 24 %). La règle commune donne 48 %.
 - **Le 40 % de Séoul datait d'avant le premier examen,** qui est négatif. La page l'affichait encore le 26.
 - **Limite :** la règle a été écrite après que ces variantes ont été vues ; le départ à moitié est l'habitude du labo.
 - Les quatorze autres paris n'ont encore rien publié de lisible : leur confiance ne bouge que sur une nouvelle écrite.
