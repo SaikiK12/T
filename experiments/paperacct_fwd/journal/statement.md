@@ -1,6 +1,6 @@
 # Relevé du compte papier (R415)
 
-Mis à jour : 2026-12-26T02:45Z. Capital de départ : 10 000 $ fictifs, ouvert le 2026-11-07.
+Mis à jour : 2026-12-26T06:22Z. Capital de départ : 10 000 $ fictifs, ouvert le 2026-11-07.
 Aucun ordre réel. Chaque poche reprend le résultat papier net des lanes, à leurs coûts mesurés.
 
 ## Solde officiel (jours définitifs)
@@ -12,9 +12,9 @@ Aucun ordre réel. Chaque poche reprend le résultat papier net des lanes, à le
 
 ## Solde provisoire (jours récents, peut changer)
 
-- Au 2026-12-25 : **9,321.57 $** (-6.78 %), sur 49 jours.
-- Avec des frais doublés : 9,279.66 $ ; triplés : 9,238.24 $.
+- Au 2026-12-25 : **9,298.43 $** (-7.02 %), sur 49 jours.
+- Avec des frais doublés : 9,256.10 $ ; triplés : 9,214.26 $.
 - Pire baisse depuis un sommet : -9.80 %. Meilleur jour +152.88 $, pire jour -457.59 $.
-- Poches : carry 3,386.97 $, flow 2,601.26 $, events 3,333.33 $.
+- Poches : carry 3,386.97 $, flow 2,578.13 $, events 3,333.33 $.
 
 Prochaine lecture : à 180 jours officiels.
