@@ -730,3 +730,4 @@ M640,none,rwa,dex_perp,fallback,keyword:trade.xyz,,PARTIAL,,R1417
 M641,none,dex_perp,,fallback,keyword:Hyperliquid,,TESTED,,R1419
 M642,none,rwa,tradfi,fallback,keyword:trade.xyz,,PARTIAL,,R1420
 M1370,financing,dex_perp,cex_perp,keyword:funding,keyword:Hyperliquid,,TESTED,,R944
+M1371,none,cex_perp,,keyword:monitor,default:core venue,,REGISTERED,,R945

@@ -1,0 +1,17 @@
+bet,yes_word,forecast_row,deciding_read
+R509,PASS,F1054,first 90-day look (about 2027-02-17)
+R574,above zero,F578,look 1 (2027-04-02)
+R1416,PASS,F844,its deciding look (20 or 30 week-ends)
+R1418,PASS,F851,by its second look (24 trades)
+R593,PAYS,F754,look 1 (2027-07-05)
+R599,PAYS,F787,look 1 (2027-07-05)
+R1404,PAYS,F805,one of its three looks
+R1406,PAYS,F809,one of its three looks
+R1408,PAYS,F815,its last look read
+R1412,PAYS,F830,first look (20 large events)
+R878,CONFIRMED,F388,2027-07-01
+R922,PASS,F908,2027-06-30
+R924,PASS,F920,2027-06-30
+R933,PASS,F990,2027-06-30
+R941,PASS,F1024,2027-06-30
+R942,PASS,F1039,2027-06-30
