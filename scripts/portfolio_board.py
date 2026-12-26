@@ -5,6 +5,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts import run_x_conviction as conviction  # noqa: E402
+
 BOARD = ROOT / "research" / "portfolio" / "board.csv"
 PAGE = ROOT / "docs" / "guides" / "PORTEFEUILLE.fr.md"
 GROUPS = [("actif", "Les paris en lice"), ("sans-risque", "Gagner sans hasard"), ("detenir", "Détenir, sans trader"),
@@ -17,6 +20,8 @@ HEAD = """# Le portefeuille vivant : les paris, leurs gains, quand les changer
 Page générée par `python scripts/portfolio_board.py` depuis [board.csv](../../research/portfolio/board.csv). On la
 met à jour aux dates de lecture prévues, pas tous les jours : regarder chaque jour pousse à courir après la chance.
 Les gains sont par jour sur 2 000 €, sur papier. Le cash rapporte environ 0,24 € par jour (bons du Trésor américain).
+**Confiance :** la chance écrite que la prochaine lecture du pari dise oui. Les barres diffèrent : pour la tendance,
+« oui » veut seulement dire au-dessus de zéro.
 
 ## En bref
 - **Argent réel : rien sur les paris.** Aucun n'a assez de preuve en avant.
@@ -34,9 +39,13 @@ RULES = """## Les règles du portefeuille
    meilleure semaine, 0,21 ([règle mesurée](../methods/decision_rules.md), ligne 8).
 4. **Changer en quatre fois,** une tranche par semaine : le jour choisi peut à lui seul faire paraître un pari
    meilleur qu'un autre ([« timing luck »](https://www.thinknewfound.com/rebalance-timing-luck)).
-5. **Sortir sur la cause,** pas sur un mauvais mois : la règle qui paie a changé, le payeur est parti, ou la règle
+5. **Miser selon la confiance :** la mise est la part de la mise maximale de la fiche égale à la confiance écrite
+   (la chance que la prochaine lecture dise oui), mise à jour à chaque information ; jamais de x3 fixe, et zéro si les
+   coûts mangent l'espérance. Sur papier, comparé à des mises égales
+   ([R945](../../experiments/x_conviction_v1/PREREG.md)).
+6. **Sortir sur la cause,** pas sur un mauvais mois : la règle qui paie a changé, le payeur est parti, ou la règle
    d'arrêt écrite d'avance se déclenche.
-6. **Ne pas courir après ce qui vient de marcher.** En vrai, le gain de la technique « acheter les gagnants » est
+7. **Ne pas courir après ce qui vient de marcher.** En vrai, le gain de la technique « acheter les gagnants » est
    presque nul ([Arnott et al.](https://quantpedia.com/autumn-readings-about-factor-investing/)), et choisir les paris
    les moins suivis n'a pas fait mieux ([Lee 2025](https://arxiv.org/html/2512.11913v1)).
 """
@@ -55,7 +64,15 @@ def links(source: str) -> str:
     return " ".join(f"[{i}](../../{p})" for i, p in enumerate(source.split(";"), 1))
 
 
+def confidence() -> dict:
+    """{bet: latest written probability} for R945's bets (the frozen row, or its latest R945-<bet> update)."""
+    bets = conviction.read_csv(conviction.LANE / "bets.csv")
+    forecasts = conviction.read_csv(ROOT / "registry" / "forecasts.csv")
+    return {k: p1 for k, (_, p1) in conviction.probabilities(bets, forecasts, {}).items()}
+
+
 def render(data: list[dict]) -> str:
+    conf = confidence()
     out = [HEAD]
     unknown = {r["etat"] for r in data} - {g for g, _ in GROUPS}
     if unknown:
@@ -65,10 +82,11 @@ def render(data: list[dict]) -> str:
         if not part:
             continue
         out.append(f"## {title}\n")
-        out.append("| Pari | € par jour sur 2 000 € | Preuve | Tendance | Ce qui le tue | Prochaine lecture | Voir |")
-        out.append("|---|---|---|---|---|---|---|")
+        out.append("| Pari | € par jour sur 2 000 € | Confiance | Preuve | Tendance | Ce qui le tue | Prochaine lecture | Voir |")
+        out.append("|---|---|---|---|---|---|---|---|")
         for r in part:
             out.append("| " + " | ".join([f"**{cell(r['pari'])}** ({cell(r['famille'])})", cell(r["eur_jour_2000"]),
+                                          f"{100 * conf[r['pari_suivi']]:.0f} %" if r["pari_suivi"] in conf else "-",
                                           cell(r["preuve"]), cell(r["tendance"]), cell(r["ce_qui_le_tue"]),
                                           cell(r["prochaine_lecture"]), links(r["source"])]) + " |")
         out.append("")

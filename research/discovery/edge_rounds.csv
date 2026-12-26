@@ -455,3 +455,4 @@ R1418,copper_weekend_fwd,OPEN,registered/pending,behaviour,rwa,behaviour|rwa,own
 R1419,late_hours_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M641
 R1420,home_shut_fwd,OPEN,registered/pending,none,rwa,none|rwa,methods M642
 R944,x_carryrank_v1,FAIL,registry NULL,financing,dex_perp,financing|dex_perp,methods M1370
+R945,x_conviction_v1,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M1371
