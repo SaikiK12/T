@@ -22,6 +22,8 @@ met à jour aux dates de lecture prévues, pas tous les jours : regarder chaque 
 Les gains sont par jour sur 2 000 €, sur papier. Le cash rapporte environ 0,24 € par jour (bons du Trésor américain).
 **Confiance :** la chance écrite que la prochaine lecture du pari dise oui. Les barres diffèrent : pour la tendance,
 « oui » veut seulement dire au-dessus de zéro.
+Pour le carry et la nuit de Séoul, elle est recalculée chaque lundi à partir des données publiées
+([règle](../../scripts/update_conviction.py)) ; les autres paris attendent encore leurs premières données.
 
 ## En bref
 - **Argent réel : rien sur les paris.** Aucun n'a assez de preuve en avant.

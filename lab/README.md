@@ -132,6 +132,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`path_response`](path_response.py): R400: causal raw-tape features, bounded equation selection and quote replay.
 - [`policy`](policy.py): Judging the PROCESS of picking strategies, because strategies work for a time and not forever.
 - [`power`](power.py): Power, minimum detectable effect (MDE) and sample size for a day-clustered mean with autocorrelation.
+- [`predictive`](predictive.py): Predictive probability of passing: how a written probability moves as a lane's forward data arrives (R945).
 - [`prereg`](prereg.py): Pre-registration: the spec is hashed before any statistic runs, and every run re-checks the hash.
 - [`propfirm`](propfirm.py): Prop-firm economics: what a strategy's return stream is worth inside an evaluation and a funded account.
 - [`rebalance`](rebalance.py): Margin transfers between the two accounts of the Kraken-long / Hyperliquid-short carry (CARRY_KHL): cash management with a fixed plus proportional cost per transfer and a latency (REBALANCE, ...

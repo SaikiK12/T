@@ -6,7 +6,10 @@ name: Kiro radar (weekly venues, listings and funding-design monitor)
 # only: no key, no secret, no order. A monitor, not a lane: no round id, no decision. Single writer of
 # research/discovery/radar/, of experiments/a_orderly_clamp_fwd/results/ (R620's frozen reads, below) and of
 # research/allocator/ (scripts/allocate.py run: offline, published reads and committed series only), the only
-# paths it commits. Since 2026-12-23 it also runs scripts/lane_health.py (read-only GitHub REST on this repository's
+# paths it commits. Since 2026-12-26 a last step also appends R945's confidence updates to registry/forecasts.csv
+# (scripts/update_conviction.py: offline, published data only) and rebuilds docs/guides/PORTEFEUILLE.fr.md, in a
+# commit of its own so that a conflict there cannot lose the radar's.
+# Since 2026-12-23 it also runs scripts/lane_health.py (read-only GitHub REST on this repository's
 # workflow runs, hence actions: read) and writes a lane_health key into alarms.json when a forward lane goes stale or
 # its writer keeps failing (docs/reviews/lane_health_20261223.md). Since 2026-12-23 (RADAR2) it also rebuilds the
 # edge-table view (scripts/edge_table.py: research/discovery/edge_table.csv, edge_rounds.csv, edge_table.md, generated
@@ -134,3 +137,19 @@ jobs:
             sleep $((i * 10))
           done
           echo "push failed after 5 tries"; exit 1
+      - name: Confidence of the live bets (R945 updates; the portfolio page follows)
+        if: always()
+        continue-on-error: true
+        env:
+          BR: ${{ github.event.repository.default_branch }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git pull -q --rebase --autostash origin "$BR"
+          timeout 900 .venv/bin/python scripts/update_conviction.py --write
+          .venv/bin/python scripts/portfolio_board.py
+          git add -- registry/forecasts.csv docs/guides/PORTEFEUILLE.fr.md
+          if git diff --cached --quiet; then echo "no confidence change"; exit 0; fi
+          git commit -q -m "Kiro radar: confidence updates ${GITHUB_RUN_ID}"
+          git push -q origin "HEAD:$BR"
