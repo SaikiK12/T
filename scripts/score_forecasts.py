@@ -6,6 +6,7 @@ registry/forecasts.csv is an append-only journal: a `forecast` row is written wh
 Columns: row_id, kind (forecast|resolve), forecast_id, written_utc, event, p, source, outcome, note.
 - forecast: forecast_id names the forecast (e.g. O3b-sat), p in [0, 1], source = path:line of the written line (its git
   history dates it).
+  An id starting `R945-` may be written again: an update of the same event (R945's PREREG). The score keeps the first.
 - resolve: forecast_id of an earlier forecast, outcome 1 (the event happened) or 0, source = where the outcome is
   written.
 - erratum: a correction to an earlier row's source or event wording, in `note` (rows are never edited). With the event
@@ -26,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FILE = ROOT / "registry" / "forecasts.csv"
 COLS = ["row_id", "kind", "forecast_id", "written_utc", "event", "p", "source", "outcome", "note"]
 BINS = ((0.0, 0.3), (0.3, 0.6), (0.6, 1.0001))
+UPDATABLE = "R945-"
 
 
 def load(path=FILE):
@@ -50,7 +52,7 @@ def check(rows):
             paired.add(key)
         seen_rows.setdefault(r["row_id"], (r["kind"], fid))
         if r["kind"] == "forecast":
-            if fid in forecasts:
+            if fid in forecasts and not fid.startswith(UPDATABLE):
                 errs.append(f"forecast {fid} written twice")
             try:
                 p = float(r["p"])
@@ -77,7 +79,10 @@ def check(rows):
 
 def pairs(rows):
     """[(forecast_id, p, outcome)] for resolved forecasts, in forecast order."""
-    p = {r["forecast_id"]: float(r["p"]) for r in rows if r["kind"] == "forecast"}
+    p = {}
+    for r in rows:
+        if r["kind"] == "forecast":
+            p.setdefault(r["forecast_id"], float(r["p"]))  # an update never replaces what was first written
     o = {r["forecast_id"]: int(r["outcome"]) for r in rows if r["kind"] == "resolve"}
     void = {r["forecast_id"] for r in rows if r["kind"] == "void"}
     return [(f, p[f], o[f]) for f in p if f in o and f not in void]
@@ -110,7 +115,7 @@ def main():
     if errs:
         print("\n".join(errs))
         return 1
-    n_f = sum(r["kind"] == "forecast" for r in rows)
+    n_f = len({r["forecast_id"] for r in rows if r["kind"] == "forecast"})
     n_v = len({r["forecast_id"] for r in rows if r["kind"] == "void"})
     s = score(pairs(rows))
     print(f"forecasts {n_f}, resolved {s['n']}, void {n_v}, pending {n_f - s['n'] - n_v}")
