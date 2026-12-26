@@ -1,11 +1,11 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-25T01:09:31.441855+00:00",
+ "updated": "2026-12-26T01:09:03.730397+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.999,
-  "gate": 0.989
+  "binance": 1.001,
+  "gate": 0.964
  },
  "data": {
   "gate": {
@@ -32,12 +32,6 @@
   "slots": 20,
   "why": "R286 C14: R275's binance+gate book, gate-1 PASS on 2020 (NW t 4.03)",
   "held_now": [
-   {
-    "coin": "HANMIUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.7868
-   },
    {
     "coin": "AINUSDT",
     "long": "gate",
@@ -111,12 +105,6 @@
     "spread_in": 0.6746
    },
    {
-    "coin": "NAVERUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.5401
-   },
-   {
     "coin": "ZETAUSDT",
     "long": "binance",
     "short": "gate",
@@ -151,18 +139,30 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 1.6098
+   },
+   {
+    "coin": "TACUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.8035
+   },
+   {
+    "coin": "SKDDUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.7587
    }
   ],
-  "scored_days": 51,
+  "scored_days": 52,
   "late_days": 8,
-  "total": 0.0129101873,
-  "total_2x": 0.009970187299999999,
-  "total_3x": 0.007030187300000002,
-  "total_close": 0.013904830899999998,
-  "nw_t": 2.3368590043855115,
+  "total": 0.014432562000000001,
+  "total_2x": 0.011492562,
+  "total_3x": 0.008552562000000001,
+  "total_close": 0.015427205599999999,
+  "nw_t": 2.536862908202446,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-26"
 }

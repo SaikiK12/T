@@ -376,3 +376,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-25T00:40:47Z,2026-12-25,A,enter,JELLYJELLYUSDT,gate,kucoin,1.817752,false,ontime,0.0238,0.023877,0.023735,0.0237895
 2026-12-25T00:40:47Z,2026-12-25,B,exit,SUNUSDT,binance,kucoin,0.395729,false,ontime,0.0131,0.013044,0.0130875,0.012872
 2026-12-25T00:40:47Z,2026-12-25,B,enter,TACUSDT,kucoin,binance,2.041520,false,ontime,0.000575,0.0005715,0.000568,0.00056575
+2026-12-26T00:40:44Z,2026-12-26,A,exit,MEUSDT,kucoin,gate,0.660384,false,ontime,0.02907,0.0291,0.0298,0.0297
+2026-12-26T00:40:44Z,2026-12-26,A,enter,2ZUSDT,gate,kucoin,1.343729,false,ontime,0.01336,0.013597,0.013455,0.013551

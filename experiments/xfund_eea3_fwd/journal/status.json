@@ -1,20 +1,14 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-25T01:20:11.891942+00:00",
+ "updated": "2026-12-26T01:19:34.575777+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
-  "hyperliquid": 0.99,
-  "aster": 1.024
+  "hyperliquid": 1.0,
+  "aster": 1.008
  },
  "data": {
-  "aster": {
-   "files": 132,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "kraken": {
    "files": 132,
    "failed": 0,
@@ -23,12 +17,17 @@
   },
   "hyperliquid": {
    "files": 101,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "OP",
-    "ORDI"
+    "CHILLGUY"
    ]
+  },
+  "aster": {
+   "files": 132,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -61,18 +60,6 @@
     "long": "kraken",
     "short": "aster",
     "spread_in": 0.4476
-   },
-   {
-    "coin": "ROSE",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.3829
-   },
-   {
-    "coin": "IOTX",
-    "long": "aster",
-    "short": "kraken",
-    "spread_in": 1.2446
    },
    {
     "coin": "CFG",
@@ -157,18 +144,30 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.604
+   },
+   {
+    "coin": "GALA",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 0.8422
+   },
+   {
+    "coin": "OPN",
+    "long": "aster",
+    "short": "kraken",
+    "spread_in": 0.5886
    }
   ],
-  "scored_days": 35,
+  "scored_days": 36,
   "late_days": 1,
-  "total": 0.019988484299999998,
-  "total_2x": 0.018448484299999998,
-  "total_3x": 0.0169084843,
-  "total_close": 0.0218671682,
-  "nw_t": 4.438181290840172,
+  "total": 0.020845376899999997,
+  "total_2x": 0.019235376899999997,
+  "total_3x": 0.0176253769,
+  "total_close": 0.0226879426,
+  "nw_t": 4.671720743564975,
   "max_drawdown": -0.004326070299999998,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-26"
 }

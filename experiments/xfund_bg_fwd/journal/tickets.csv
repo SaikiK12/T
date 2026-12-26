@@ -195,3 +195,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-18T01:00:56Z,2026-12-18,A,enter,BTWUSDT,binance,gate,2.482831,false,ontime,3.4333,3.401836,3.41535,3.383314
 2026-12-19T01:00:52Z,2026-12-19,A,exit,PLAYUSDT,gate,binance,0.529904,true,ontime,0.00555,0.005544,0.00555,0.005555
 2026-12-19T01:00:52Z,2026-12-19,A,enter,EDENUSDT,gate,binance,1.609807,false,ontime,0.07641,0.07644,0.074845,0.074715
+2026-12-26T01:00:22Z,2026-12-26,A,exit,HANMIUSDT,binance,gate,0.786796,true,ontime,123.43,124.16,123.465,123.515
+2026-12-26T01:00:22Z,2026-12-26,A,exit,NAVERUSDT,binance,gate,0.540126,true,ontime,119.13,118.95,118.99,118.595
+2026-12-26T01:00:22Z,2026-12-26,A,enter,TACUSDT,gate,binance,0.803526,false,ontime,0.000608,0.0006029,0.0005945,0.00058965
+2026-12-26T01:00:22Z,2026-12-26,A,enter,SKDDUSDT,binance,gate,0.758677,false,ontime,7.386,7.379,7.385,7.3785

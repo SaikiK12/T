@@ -1,21 +1,23 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-25T01:18:30.647281+00:00",
+ "updated": "2026-12-26T01:17:51.948450+00:00",
  "waiting": false,
  "ready": {
-  "binance": 0.999,
-  "gate": 0.989,
+  "binance": 1.001,
+  "gate": 0.964,
   "hyperliquid": 0.994,
-  "mexc": 0.998,
-  "kucoin": 1.002
+  "mexc": 0.947,
+  "kucoin": 0.997
  },
  "data": {
-  "gate": {
-   "files": 860,
-   "failed": 0,
+  "hyperliquid": {
+   "files": 216,
+   "failed": 1,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "SEI"
+   ]
   },
   "binance": {
    "files": 867,
@@ -29,9 +31,20 @@
   },
   "mexc": {
    "files": 520,
-   "failed": 0,
+   "failed": 27,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "ATOM_USDT",
+    "BB_USDT",
+    "BCH_USDT",
+    "BEAT_USDT",
+    "BEL_USDT",
+    "BIO_USDT",
+    "BREV_USDT",
+    "BTW_USDT",
+    "CAKE_USDT",
+    "CHIP_USDT"
+   ]
   },
   "kucoin": {
    "files": 633,
@@ -39,13 +52,11 @@
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 1,
+  "gate": {
+   "files": 860,
+   "failed": 0,
    "changed_on_overlap": 0,
-   "failed_some": [
-    "STABLE"
-   ]
+   "failed_some": []
   }
  },
  "A": {
@@ -55,12 +66,6 @@
   "slots": 20,
   "why": "R439: R275's all-four rule over five venues, CONFIRMED on M468 (NW t 8.71)",
   "held_now": [
-   {
-    "coin": "HANMIUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 0.6206
-   },
    {
     "coin": "TRADOORUSDT",
     "long": "gate",
@@ -174,18 +179,24 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 2.1108
+   },
+   {
+    "coin": "TACUSDT",
+    "long": "kucoin",
+    "short": "binance",
+    "spread_in": 2.1457
    }
   ],
-  "scored_days": 44,
+  "scored_days": 45,
   "late_days": 2,
-  "total": 0.0385909916,
-  "total_2x": 0.036070991600000005,
-  "total_3x": 0.0335509916,
-  "total_close": 0.0343431306,
-  "nw_t": 2.830004554542205,
+  "total": 0.0406720238,
+  "total_2x": 0.0380820238,
+  "total_3x": 0.0354920238,
+  "total_close": 0.0355215322,
+  "nw_t": 2.868497043569553,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-26"
 }

@@ -181,3 +181,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-24T06:55:59Z,2026-12-24,A,enter,FIGHTUSDT,gate,kucoin,2.631744,false,ontime,0.023468,0.023543,0.024601,0.02451
 2026-12-25T01:09:31Z,2026-12-25,A,exit,HEIUSDT,mexc,gate,1.569805,true,ontime,0.00935,0.00916,,0.00946
 2026-12-25T01:09:31Z,2026-12-25,A,enter,SOPHUSDT,gate,kucoin,2.110821,false,ontime,0.000575,0.000575,0.0005745,0.000596
+2026-12-26T01:09:04Z,2026-12-26,A,exit,HANMIUSDT,binance,gate,0.620584,true,ontime,123.43,124.16,123.405,123.445
+2026-12-26T01:09:04Z,2026-12-26,A,enter,TACUSDT,kucoin,binance,2.145730,false,ontime,0.000606,0.0006029,0.000594,0.00059075

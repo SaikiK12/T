@@ -1,11 +1,11 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-25T01:21:13.837791+00:00",
+ "updated": "2026-12-26T01:21:13.992090+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.246,
-  "hyperliquid": 0.989
+  "deribit": 0.921,
+  "hyperliquid": 0.955
  },
  "data": {
   "deribit": {
@@ -18,10 +18,13 @@
   },
   "hyperliquid": {
    "files": 89,
-   "failed": 1,
+   "failed": 4,
    "changed_on_overlap": 0,
    "failed_some": [
-    "BNB"
+    "AAVE",
+    "ALGO",
+    "WLFI",
+    "kPEPE"
    ]
   }
  },
@@ -75,12 +78,6 @@
     "spread_in": 0.1937
    },
    {
-    "coin": "STRK",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1648
-   },
-   {
     "coin": "TIA",
     "long": "deribit",
     "short": "hyperliquid",
@@ -117,12 +114,6 @@
     "spread_in": 0.1405
    },
    {
-    "coin": "XPL",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1754
-   },
-   {
     "coin": "APE",
     "long": "deribit",
     "short": "hyperliquid",
@@ -151,18 +142,30 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.3907
+   },
+   {
+    "coin": "BERA",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.177
+   },
+   {
+    "coin": "FARTCOIN",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.1697
    }
   ],
-  "scored_days": 33,
+  "scored_days": 34,
   "late_days": 4,
-  "total": 0.001351437300000001,
-  "total_2x": -0.0007485627000000002,
-  "total_3x": -0.0028485627000000005,
-  "total_close": 0.002020421100000001,
-  "nw_t": 0.25272890102231726,
-  "max_drawdown": -0.0043347953,
+  "total": 0.000488143300000001,
+  "total_2x": -0.0016118567000000003,
+  "total_3x": -0.0037118567000000006,
+  "total_close": 0.0011571271000000009,
+  "nw_t": 0.08818271139037563,
+  "max_drawdown": -0.0043542517,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-26"
 }

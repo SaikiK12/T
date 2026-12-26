@@ -107,3 +107,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-22T01:21:21Z,2026-12-22,A,enter,DASH,hyperliquid,deribit,0.336363,false,ontime,27.749,27.75,27.599,27.61
 2026-12-23T01:21:33Z,2026-12-23,A,exit,WLD,deribit,hyperliquid,0.171329,false,ontime,0.2487,0.24877,0.245225,0.24539
 2026-12-23T01:21:33Z,2026-12-23,A,enter,PONS,deribit,hyperliquid,0.390733,false,ontime,0.1352,0.13482,0.13135,0.131525
+2026-12-26T01:19:37Z,2026-12-26,A,exit,STRK,deribit,hyperliquid,0.164826,false,ontime,0.06248,0.0625,0.063475,0.06353
+2026-12-26T01:19:37Z,2026-12-26,A,exit,XPL,deribit,hyperliquid,0.175439,true,ontime,0.02564,0.025571,0.025585,0.025594
+2026-12-26T01:19:37Z,2026-12-26,A,enter,BERA,deribit,hyperliquid,0.176966,false,ontime,0.06788,0.06784,0.06839,0.06844
+2026-12-26T01:19:37Z,2026-12-26,A,enter,FARTCOIN,deribit,hyperliquid,0.169708,false,ontime,0.06914,0.0689,0.069745,0.0697
