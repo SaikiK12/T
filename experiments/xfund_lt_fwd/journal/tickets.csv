@@ -205,3 +205,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-23T00:50:13Z,2026-12-23,A,enter,ICPUSDT,lighter,mexc,0.109344,false,ontime,1.4814,1.476,1.4536,1.4535
 2026-12-25T06:36:03Z,2026-12-25,A,exit,LINKUSDT,lighter,mexc,0.087339,false,ontime,7.92487,7.924,7.92161,7.9185
 2026-12-25T06:36:03Z,2026-12-25,A,enter,RIVERUSDT,mexc,lighter,0.144358,false,ontime,1.2838,1.289,1.26925,1.2695
+2026-12-26T02:31:33Z,2026-12-26,A,exit,CHIPUSDT,lighter,mexc,0.111951,false,ontime,0.01936,0.01932,0.019405,0.019395
+2026-12-26T02:31:33Z,2026-12-26,A,exit,POLUSDT,lighter,mexc,0.079961,false,ontime,0.057192,0.05718,0.0570665,0.057075
+2026-12-26T02:31:33Z,2026-12-26,A,enter,VVVUSDT,lighter,mexc,0.116174,false,ontime,32.4986,32.398,32.748,32.7135
+2026-12-26T02:31:33Z,2026-12-26,A,enter,ARBUSDT,lighter,mexc,0.091433,false,ontime,0.10818,0.10821,0.108365,0.108415
