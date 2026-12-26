@@ -7,6 +7,36 @@ Une page pour toi. Elle vient du tableau du 2026-12-23 : les 595 idées et les 3
 d'attente) réussissent environ 30 % du temps ; celles qui essaient de prédire le prix, environ 12 %. Aucun gain du
 labo ne vient d'une prédiction. Tous viennent de quelqu'un qui paie pour une raison qui ne disparaît pas.
 
+## La trame : ce que les résultats positifs ont en commun (26 décembre 2026)
+
+267 paris testés par le labo, codés à partir de leur question puis rapprochés de leur résultat
+(`python scripts/trame.py`, [codes](../../research/portfolio/trame_codes.csv)) :
+
+| Les paris... | Nombre | Positifs sur des données neuves |
+|---|---|---|
+| qui cochent les trois cases ci-dessous | 87 | **22 %** |
+| qui prédisent le sens du prix | 115 | 1 % |
+| tradés chaque jour ou plus souvent | 87 | 0 % |
+| sur de grands marchés | 139 | 1 % |
+
+**Les trois cases :**
+1. **On est payé, on ne devine pas :** un paiement écrit dans une formule (financement, prime d'assurance), ou un
+   écart que quelque chose refermera (réouverture d'une bourse, remboursement).
+2. **Un marché petit, neuf ou mal relié,** où les gros ne vont pas.
+3. **Au plus un aller-retour par semaine,** pour que les frais ne mangent pas le gain.
+
+Les 22 réussites sur du neuf ne viennent que de 8 idées : 7 encaissent un paiement ou un écart, une seule (la
+tendance) prédit. La recherche publiée dit la même chose : une anomalie boursière moyenne rapporte 0,04 % par mois
+après les frais et sa publication ([Chen et Velikov, 2022](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/945133D5A3ECEEAF466AEE91551FD225/S0022109022000874a.pdf)),
+et 97 % des day traders qui ont persévéré perdent ([Chague et al.](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3423101)).
+
+**Le revers :** ces 8 idées faiblissent ou restent fragiles. La règle : guetter les **naissances** (une plateforme
+ou un contrat nouveau, avec une clientèle captive), noter chacune avec les trois cases, et ne tester que celles qui les
+cochent, ou dire pourquoi.
+
+**Limites :** les codes viennent de moi et j'avais déjà vu une partie des résultats ; plusieurs tests du portage se
+répètent, d'où le compte par idée.
+
 ## Les six questions, dans l'ordre
 
 1. **Qui paie ?** Donne-lui un nom : un acheteur à levier, un trader liquidé, un vendeur pressé, un protocole, un
