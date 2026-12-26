@@ -936,3 +936,7 @@ F1056,forecast,R945-R509,2026-12-26T03:21Z,"R509 passes at its first 90-day look
 F1057,forecast,R945-R1406,2026-12-26T03:22Z,R1406 says PAYS at one of its three looks (updated),0.16,scripts/update_conviction.py,,"look 1 read: 13 nights, mean -4.3 bp"
 F1058,forecast,R946-beats,2026-12-26T15:27Z,R946: at least one of R1-R4 beats the t >= 2.5 two-look rule by its frozen criterion,0.35,experiments/x_ruleseq_v1/PREREG.md,,
 F1059,forecast,R946-pool,2026-12-26T15:27Z,R946: two pooled books (noise correlation 0.4) pass mu = 3.33 more often than every single-series rule,0.9,experiments/x_ruleseq_v1/PREREG.md,,
+F1060,forecast,R945-R509,2026-12-26T15:37Z,"R509 passes at its first 90-day look (about 2027-02-17): NW t >= 2.5, positive at doubled cost, drawdown above -3% (updated)",0.19,scripts/update_conviction.py,,"37 scored days to 2026-12-26, mean +3.4 bp a day"
+F1061,forecast,R945-R1406,2026-12-26T15:37Z,R1406 says PAYS at one of its three looks (updated),0.05,scripts/update_conviction.py,,"look 1 read: 13 nights, mean -4.3 bp"
+F1058,resolve,R946-beats,2026-12-26T15:38Z,,,experiments/x_ruleseq_v1/FINDINGS.md,1,
+F1059,resolve,R946-pool,2026-12-26T15:38Z,,,experiments/x_ruleseq_v1/FINDINGS.md,1,

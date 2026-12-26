@@ -33,10 +33,10 @@
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
-| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 23 | 0 | 3 | 8 | 5 | 7 |
+| [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **457** | **16** | **51** | **156** | **87** | **147** |
+| **Total** | **458** | **17** | **51** | **156** | **87** | **147** |
 
 <a id="carry"></a>
 
@@ -560,6 +560,7 @@ Combiner les stratégies, les dimensionner, simuler les règles des challenges d
 | R599 | [`four_books_v1`](../../experiments/four_books_v1) | Four frozen paper books held on the same money at fixed shares (carry Kraken + Hyperliquid 0.50, week-end vol… | enregistré |
 | R1411 | [`weekend_pool_v1`](../../experiments/weekend_pool_v1) | Three frozen week-end books held together in equal amounts (shares against their median R530, near-twins R140… | enregistré |
 | R945 | [`x_conviction_v1`](../../experiments/x_conviction_v1) | Forward monitor (owner 2026-12-26): do stakes proportional to the written, updated probability beat equal sta… | en cours |
+| R946 | [`x_ruleseq_v1`](../../experiments/x_ruleseq_v1) | Is the forward judging rule (NW t >= 2.5 at day 90 or 180) the best one? Five rules and pooling on made-up bo… | confirmé (historique) |
 
 <a id="reserved"></a>
 

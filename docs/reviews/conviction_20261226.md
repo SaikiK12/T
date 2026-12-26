@@ -87,7 +87,8 @@ en moyenne. Pour une idée à 10 % par an, Kelly dit 0,3 fois, pas 3.
 ## 5. La confiance qui bouge toute seule
 [`scripts/update_conviction.py`](../../scripts/update_conviction.py) recalcule la chance de réussite d'un pari à partir
 de ce que sa voie a publié. La radar le lance chaque lundi. La règle est la même pour tous :
-- **départ :** la moitié du gain sur lequel la voie a été construite, avec une incertitude aussi large ;
+- **départ :** la part d'un gain que le labo a mesurée sur du neuf (0,18 en carry, 0,15 toutes familles, avec son
+  incertitude, [truth_math](truth_math_20261222.md)) ;
 - **bruit :** celui du parent, comme dans le calcul de puissance de la voie ;
 - **usure :** la demi-vie mesurée quand il y en a une (carry : 5,6 mois, [R943](../../experiments/x_carrylife_v1/FINDINGS.md)) ;
 - **décision :** la règle figée de la voie, appliquée à chaque scénario simulé. La part des réussites est la probabilité
@@ -95,11 +96,11 @@ de ce que sa voie a publié. La radar le lance chaque lundi. La règle est la m�
 
 | Pari | Écrit à la main | Calculé le 26/12 | Données lues | Avec d'autres départs et bruits |
 |---|---|---|---|---|
-| Carry (R509), premier examen le 17/02/2027 | 25 % | 48 % | 37 jours, +3,4 pb par jour | 33 à 88 % |
-| Nuit de Séoul (R1406) | 40 % | 16 % | examen 1 : 13 nuits, −4,3 pb | 4 à 35 % |
+| Carry (R509), premier examen le 17/02/2027 | 25 % | 19 % | 37 jours, +3,4 pb par jour | 19 à 88 % |
+| Nuit de Séoul (R1406) | 40 % | 5 % | examen 1 : 13 nuits, −4,3 pb | 4 à 35 % |
 
-- **Le 25 % du carry, écrit à la main, correspondait au scénario le plus pessimiste du labo** (départ à 1,8 pb par jour,
-  [truth_math](truth_math_20261222.md), avec le bruit le plus fort : 24 %). La règle commune donne 48 %.
-- **Le 40 % de Séoul datait d'avant le premier examen,** qui est négatif. La page l'affichait encore le 26.
-- **Limite :** la règle a été écrite après que ces variantes ont été vues ; le départ à moitié est l'habitude du labo.
+- **Correction du 26/12.** La première version partait de « la moitié », une habitude, et donnait 48 % et 16 %
+  ([audit des règles](rules_audit_20261226.md)). Les deux lignes restent dans le journal.
+- **Le chiffre du carry dépend beaucoup du bruit retenu :** avec celui de ses 37 jours au lieu de celui du parent, il
+  dépasse 50 %.
 - Les quatorze autres paris n'ont encore rien publié de lisible : leur confiance ne bouge que sur une nouvelle écrite.
