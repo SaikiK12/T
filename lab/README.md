@@ -113,6 +113,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`mexc_margin`](mexc_margin.py): Pure MEXC USDT-M margin arithmetic for explicit, caller-supplied risk tiers.
 - [`mexc_spot_wire`](mexc_spot_wire.py): Bounded structural decoder of pinned public MEXC spot-depth protobuf fields.
 - [`microstructure`](microstructure.py): Offline features from caller-validated, consecutive best-quote observations.
+- [`money`](money.py): The money rule of 2026-12-22 (docs/GATES_ADDENDA.md), adopted on 2026-12-26 on the owner's delegation.
 - [`nulls`](nulls.py): Full-pipeline null: the whole search reruns on a forward panel shifted in time against the features.
 - [`okx_eea_public`](okx_eea_public.py): Bounded public EEA capability probe.
 - [`operations`](operations.py): Shared operational catalog for execution and read-only views.
