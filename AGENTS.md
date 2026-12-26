@@ -10,7 +10,9 @@ Carried over from the owner's rules in the original project (**S**, see `docs/gu
    Do not stash, reset or switch a worktree while another agent, recorder or research run is writing in it.
    Integrate and review in a separate persistent worktree; leave active writers' trees in place.
 5. **No real orders, no money movement, no credentials, no deleted data.** Those need the owner. Large downloads need the owner's explicit yes.
-6. **Real money only after paper proves a net gain**, through `lab.gate.go_real()`, in small stakes, placed by the owner.
+6. **Real money only after paper proves a net gain**, through `lab.money.decide()`, in small stakes, placed by the owner.
+   (Until 2026-12-26 this rule named `lab.gate.go_real()`, whose 55% of winners judged the shape of the gains, not
+   the gain: `docs/GATES_ADDENDA.md`.)
 7. **Never claim something works without running it.** Say plainly what was not checked.
 8. **A null is a result.** Record it with the same care as a hit.
 
