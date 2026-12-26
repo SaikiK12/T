@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (367)
+## Run: one lane's frozen measurement (368)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -520,6 +520,7 @@ line is the first line of the script's own docstring.
 - [`run_x_revdyn.py`](run_x_revdyn.py): R933 x_revdyn_v1 gate 0 (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f0b8d8c8) and lab/revdyn.py.
 - [`run_x_revhl.py`](run_x_revhl.py): R931 x_revhl_v1 runner (REVERSE-2 track, REV2-READ 2026-12-23).
 - [`run_x_revtop.py`](run_x_revtop.py): R930 x_revtop_v1 runner (REVERSE track, REV-READ 2026-12-23).
+- [`run_x_ruleseq.py`](run_x_ruleseq.py): R946 x_ruleseq_v1: forward judging rules compared on made-up books at one false-pass rate (PREREG).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_shortsel.py`](run_x_shortsel.py): x_shortsel_v1 (R877): does R275's carry book earn more on coins whose only EU-regulated short is Kraken's perp? (SHORTSEL, 2026-12-23; H-SCARCE, M1260 = MENDELEEV2's candidate K25).

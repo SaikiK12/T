@@ -1,0 +1,7 @@
+rule,bar,beats_R0
+false_pass_R0_calibration,0.0143,
+R0,2.5000,
+R1,2.2237,True
+R2,2.3361,False
+R3,3.8816,False
+R4,3.4979,False

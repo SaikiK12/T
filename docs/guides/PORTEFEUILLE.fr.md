@@ -20,7 +20,7 @@ Pour le carry et la nuit de Séoul, elle est recalculée chaque lundi à partir 
 
 | Pari | € par jour sur 2 000 € | Confiance | Preuve | Tendance | Ce qui le tue | Prochaine lecture | Voir |
 |---|---|---|---|---|---|---|---|
-| **Carry Kraken + Hyperliquid** (financement) | 0,79 sur 30 jours neufs ; 0,17 sur les 10 derniers ; 0,27 attendu | 48 % | confirmé sur 30 jours neufs | en baisse | les écarts fondent (alerte sous 2,26 pb/jour projetés, arrêt sous 1,13 deux mois de suite) ; changement de formule ; panne d'une plateforme | 17/02/2027 | [1](../../docs/STATUS.md) [2](../../experiments/x_carrylife_v1/FINDINGS.md) |
+| **Carry Kraken + Hyperliquid** (financement) | 0,79 sur 30 jours neufs ; 0,17 sur les 10 derniers ; 0,27 attendu | 19 % | confirmé sur 30 jours neufs | en baisse | les écarts fondent (alerte sous 2,26 pb/jour projetés, arrêt sous 1,13 deux mois de suite) ; changement de formule ; panne d'une plateforme | 17/02/2027 | [1](../../docs/STATUS.md) [2](../../experiments/x_carrylife_v1/FINDINGS.md) |
 | **Retour du week-end sur les contrats d'actions** (week-end) | 0,82 à 1,87 sur le passé, à compter pour moitié | 33 % | passé seulement | en baisse depuis mi-septembre | actions cotées le week-end par des bourses privées | 23/04/2027 | [1](../../docs/STRATEGY_BOOK.md) [2](../../docs/STATUS.md) |
 | **Cuivre seul le week-end** (week-end) | 1,04 sur 11 semaines jamais lues (erreur aussi grande) | 38 % | indécis sur du neuf | en test | deux paris font tout le gain | mars 2027 | [1](../../docs/STATUS.md) [2](../../experiments/copper_weekend_v1/FINDINGS.md) |
 | **Vendre une semaine d'assurance sur SOL et XRP** (assurance) | 1,64 sur des cryptos jamais lues ; presque 0 depuis avril 2026 | 24 % | positif sur des cryptos jamais lues | en baisse | la prime disparaît ; un krach | 05/07/2027 | [1](../../docs/STRATEGY_BOOK.md) [2](../../experiments/vol_sale_v1/FINDINGS.md) |
@@ -43,7 +43,7 @@ Pour le carry et la nuit de Séoul, elle est recalculée chaque lundi à partir 
 
 | Pari | € par jour sur 2 000 € | Confiance | Preuve | Tendance | Ce qui le tue | Prochaine lecture | Voir |
 |---|---|---|---|---|---|---|---|
-| **La nuit de Séoul (fonds Corée contre actions)** (week-end) | -0,27 sur 13 nuits neuves (1,98 avant) | 16 % | perdant sur du neuf | en perte | l'écart se ferme | 09/02/2027 | [1](../../docs/STRATEGY_BOOK.md) [2](../../experiments/two_clocks_fwd/FINDINGS.md) |
+| **La nuit de Séoul (fonds Corée contre actions)** (week-end) | -0,27 sur 13 nuits neuves (1,98 avant) | 5 % | perdant sur du neuf | en perte | l'écart se ferme | 09/02/2027 | [1](../../docs/STRATEGY_BOOK.md) [2](../../experiments/two_clocks_fwd/FINDINGS.md) |
 
 ## Sortis du portefeuille
 

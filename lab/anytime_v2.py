@@ -6,12 +6,34 @@ In floating point 64 ** (1/3) = 3.9999999999999996, so at every perfect cube n =
 the frozen bandwidth is one lag short of floor(n^(1/3)). Only those days' e-values change. On 20,000 simulated
 720-day null paths per process the first-crossing day changed on a handful of paths (see
 tests/test_audit_inference_selection.py). Lanes already registered on lab.anytime keep the frozen module.
+
+Second bug fixed (R946, 2026-12-26): the frozen module computes log Phi as log(max(Phi, 1e-300)). Far in the tail Phi
+underflows, the floor stops it at -690 while the quadratic term of the e-value keeps growing, and a series that goes
+steadily AGAINST the hypothesis gets an enormous e-value. A steady winner fed to `lab.allocator.stop_rule` (which tests
+the shortfall) was told to STOP. log_phi below uses the tail's asymptotic series.
 """
 import math
 
 import numpy as np
 
-from lab.anytime import DEFAULT, halfnormal_log_e, log_phi, tune_rho  # noqa: F401  (unchanged, re-exported)
+from lab.anytime import DEFAULT, tune_rho  # noqa: F401  (unchanged, re-exported)
+
+
+def log_phi(z):
+    """log of the standard normal cdf, elementwise, also far in the lower tail (no floor)."""
+    z = np.asarray(z, float)
+    far = z < -30.0
+    y = np.where(far, z, -30.0)  # the series is only used where far; this keeps it finite elsewhere
+    series = -y * y / 2 - np.log(-y * math.sqrt(2.0 * math.pi)) + np.log1p(-1 / y**2 + 3 / y**4 - 15 / y**6)
+    near = np.log(0.5 * np.vectorize(math.erfc)(-np.where(far, -30.0, z) / math.sqrt(2.0)))
+    return np.where(far, series, near)
+
+
+def halfnormal_log_e(s, n, rho):
+    """lab.anytime.halfnormal_log_e with the log Phi above."""
+    a = 1.0 + rho * rho * n
+    s = np.asarray(s, float)
+    return math.log(2.0) - 0.5 * np.log(a) + rho * rho * s**2 / (2 * a) + log_phi(rho * s / np.sqrt(a))
 
 
 def _icbrt(n):

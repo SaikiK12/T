@@ -1,7 +1,8 @@
 """R945's updates: move a bet's written probability with the data its lane has published (lab/predictive.py).
 
 One rule for every bet, chosen on 2026-12-26 and independent of the probabilities written by hand:
-  start   the gain is half of what the lane was built on, give or take half of it;
+  start   the share of a gain that the lab measured to survive on new data (truth_math 2026-12-22: 0.18 on ten carry
+          pairs, 0.15 on all nineteen), with its spread. Until R946's audit the same day it was "half", a habit;
   noise   the parent's, as the lane's PREREG computes its power;
   usure   a measured half-life when there is one (the carry: 5.6 months, R943);
   data    everything the lane has published; then the lane's own frozen rule.
@@ -31,9 +32,16 @@ FORECASTS = ROOT / "registry" / "forecasts.csv"
 IDS = range(1056, 1100)  # forecast row ids claimed for this on issue #7
 MOVE = 0.05
 HALF_LIFE = 170          # days; the carry's persistent gap halved in 5.6 months in 2026 (R943)
+FITS = ROOT / "docs" / "reviews" / "truth_math_20261222" / "shrink_fits.csv"
 
 
-def carry(start: float = 0.5, noise: str = "parent"):
+def measured(kind: str) -> tuple[float, float]:
+    """(share of the built-on gain that survives, its spread) for a kind of bet, from truth_math's fits."""
+    f = pd.read_csv(FITS).set_index("set").loc[kind]
+    return float(f.beta), float(np.hypot(f.tau, (f.beta_hi - f.beta_lo) / 3.92))
+
+
+def carry(start: float | None = None, noise: str = "parent"):
     """R509's look 1: the frozen reader on 90 scored days. None when the look is due."""
     import read_xfund_eea_fwd as q
     s = q.series()
@@ -46,6 +54,7 @@ def carry(start: float = 0.5, noise: str = "parent"):
     gain = 0.000665                                    # R508: 6.65 bp a day
     drag = float((s.net_book - s.net_book_2x).mean())  # what doubling the measured costs takes away each day
     later = 0.5 ** ((np.arange(n, need) - (n - 1) / 2) / HALF_LIFE)
+    share, spread = measured("registered, carry/structural") if start is None else (start, 0.5)
 
     def complete(theta, rng):
         y = theta * later + pp.resample(base, need - n, 10, rng)
@@ -54,7 +63,7 @@ def carry(start: float = 0.5, noise: str = "parent"):
                               "net_book_2x": np.concatenate([x2, y - drag])})
         return q.read(frame, 1)["verdict"].startswith("PASS")
 
-    p = pp.probability(start * gain, gain / 2, float(x.mean()), pp.mean_error(base, n, 10), complete)
+    p = pp.probability(share * gain, spread * gain, float(x.mean()), pp.mean_error(base, n, 10), complete)
     return p, f"{n} scored days to {s.day.iloc[-1]}, mean {x.mean() * 1e4:+.1f} bp a day"
 
 
@@ -73,7 +82,7 @@ def seoul_nights() -> tuple[pd.Series, int, str]:
     return pd.Series(nights, dtype=float).rename(index=pd.Timestamp).sort_index(), look, word
 
 
-def seoul(start: float = 0.5, noise: str = "parent"):
+def seoul(start: float | None = None, noise: str = "parent"):
     """R1406: PAYS at a look still to come (run_two_clocks_fwd.word), 60 bp a night as its PREREG states."""
     import run_two_clocks_fwd as f
     seen, done, said = seoul_nights()
@@ -96,12 +105,13 @@ def seoul(start: float = 0.5, noise: str = "parent"):
         return False
 
     mean, se = (float(seen.mean()), sigma / len(seen) ** 0.5) if len(seen) else (None, None)
-    p = pp.probability(start * gain, gain / 2, mean, se, complete)
+    share, spread = measured("registered, all") if start is None else (start, 0.5)
+    p = pp.probability(share * gain, spread * gain, mean, se, complete)
     return p, f"look {done} read: {len(seen)} nights, mean {seen.mean():+.1f} bp"
 
 
 ADAPTERS = {"R509": carry, "R1406": seoul}
-STARTS, NOISES = (0.0, 0.5, 1.0), ("parent", "forward")
+STARTS, NOISES = (None, 0.0, 0.5, 1.0), ("parent", "forward")
 
 
 def append(path: Path, bet: str, p: float, event: str, note: str, now: dt.datetime) -> str:
