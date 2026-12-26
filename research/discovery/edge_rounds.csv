@@ -434,3 +434,24 @@ R599,four_books_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M
 R1400,xyzwinter_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M628
 R942,x_redeem_v1,OPEN,running/pending,financing forced protocol,cex_perp dated lst,financing|cex_perp forced|cex_perp forced|dated protocol|lst,methods M1350 M1351 M1352 M1353 M1354
 R943,x_carrylife_v1,PASS,FINDINGS headline,forced segment,cex_perp dex_perp,forced|cex_perp segment|dex_perp,methods M1360 M1361 M1362 M1363 M1364
+R1401,fx_weekend_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M629
+R1402,twin_weekend_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M630
+R1403,twin_weekend_fwd,OPEN,running/pending,behaviour,rwa,behaviour|rwa,own title
+R1404,twin_weekend_fwd2,OPEN,running/pending,liquidity,rwa,liquidity|rwa,methods M631
+R1405,two_clocks_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M632
+R1406,two_clocks_fwd,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M632
+R1405,two_clocks_v1,OPEN,done/pass,none,cex_perp,none|cex_perp,methods M632
+R1407,fund_weekend_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M633
+R1408,fund_weekend_fwd,OPEN,registered/pending,none,rwa,none|rwa,methods M633
+R1409,kraken_samsung_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M634
+R1410,letf_close_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M635
+R1411,weekend_pool_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M636
+R1412,unlock_large_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M637
+R1413,cvr_price_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M638
+R1415,weekend_size_fwd,OPEN,registered/pending,none,rwa,none|rwa,methods M639
+R1416,xyzbal_fwd2,OPEN,registered/pending,behaviour,rwa,behaviour|rwa,own title
+R1417,copper_weekend_v1,OPEN,registered/pending,none,rwa,none|rwa,methods M640
+R1418,copper_weekend_fwd,OPEN,registered/pending,behaviour,rwa,behaviour|rwa,own title
+R1419,late_hours_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M641
+R1420,home_shut_fwd,OPEN,registered/pending,none,rwa,none|rwa,methods M642
+R944,x_carryrank_v1,FAIL,registry NULL,financing,dex_perp,financing|dex_perp,methods M1370
