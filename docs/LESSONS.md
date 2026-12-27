@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L172 (2026-12-27): a venue page can name a ticker the book does not list
+- **What happened.** The owner said the lab cannot answer that there is nothing to do. The cost of the volatility week was the open brake. Volmex's venue page names Orderly's contract `PERP_BVIV_USDC`. The public book refused that ticker. The market list held one live name, `PERP_BVIV_USDC_mythos` ([note](reviews/open_leads_20261227.md)). One look: 46.33 bp a side for 1,000 dollars, fee included. Under the full-week bar of 72.9, above the recent week-end bar of 33.8. Volume of the day: 0. Not a net.
+- **What surprised me.** The written ticker was the one on the venue page, and it was wrong. gTrade's pair list, read the same day, marks BVIV and EVIV inactive, while Volmex still lists them as live.
+- **What I will do differently.** Before a cost look, I take the ticker from the venue's own market list, not from the page that announced the listing. A cheaper book on a day with no trade stays a quote, not a fill.
+- **Which line it changes.** None. The mechanism still has to be copied from the primary record.
+
 ## L171 (2026-12-27): better basis points are a cost per side against the gross that remains
 - **What happened.** The owner asked how to find better basis points. The highest euro figure already written, R595, is a calendar whose cost takes most of the gain ([note](reviews/better_bp_20261227.md)). The break-even is c < (G − 8.5) / n. On the last 26 week-end weeks already read, G is 76 bp and n is 2, so a side must cost under about 34 bp to beat cash. At the 55 bp already counted, those weeks made −18 bp.
 - **What surprised me.** The frozen bar of 35 bp a side was written for a full week of about 300 bp. On the recent week-end gross, two sides at 35 bp leave 6 bp, under cash. A bar written for one gross does not travel to a smaller one.

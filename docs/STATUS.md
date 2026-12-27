@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on where better basis points can come from; the previous rewrite is the same day, on the leverage equation; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on the Orderly BVIV book; the previous rewrite is the same day, on where better basis points can come from; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -11,6 +11,9 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
+- **27-12-2026, le contrat BVIV d'Orderly coûte 46 pb par côté sur un regard ([note](reviews/open_leads_20261227.md)) : sous la barre de la semaine entière (73 pb), au-dessus de celle du week-end récent (34 pb). Pas de mise. Pas un net.**
+  - **Par jour, sur 2 000 € :** cash 0,24 €. R595 en 2026 : 1,29 € après 55 pb, sur Bitfinex. Si le même brut tenait sur Orderly, l'écart de coût ferait environ 2,28 € : transfert assumé, prix de ce contrat non lu. Volume des 24 h : 0.
+  - **gTrade :** BVIV et EVIV inactifs. **KR200, 29 décembre :** 0,05 à 0,07 € par jour sur l'année, sous 1 €. Journaux R596 et R597 fermés.
 - **27-12-2026, de meilleurs points de base viennent du coût et du nombre de passages ([note](reviews/better_bp_20261227.md)) : sur les 26 dernières semaines du week-end déjà lues, un côté doit coûter moins d'environ 34 pb pour battre le cash. Pas de mise.**
   - **Par jour, sur 2 000 € :** cash 0,24 €. La semaine de volatilité R595 a fait 3,51 € après 55 pb par côté, indécise. Les 26 dernières semaines du week-end seul : brut 76 pb, net −18 pb à 55 pb par côté.
   - **Fermé jusqu'aux dates écrites :** le coût R596 le 25 janvier 2027 ; le contrat Hyperliquid le 20 janvier 2027 ; le week-end R597 le 5 juillet 2027. Les journaux n'ont pas été ouverts.
