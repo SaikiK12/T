@@ -297,6 +297,8 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Where better basis points can come from, 2026-12-27](docs/reviews/better_bp_20261227.md):
+    net = G − n·c. On the last 26 week-end weeks already read, a side must cost under about 34 bp to beat cash. Stake stays cash.
   - [Leverage multiplies a net that is already small, 2026-12-27](docs/reviews/leverage_equation_20261227.md):
     at 2x the expected carry of 1.33 bp would be 0.53 € a day on 2,000 €. Stake stays cash, leverage 1.
   - [Live Kraken-Hyperliquid funding, leverage pages, and names left out of the carry table, 2026-12-27](docs/reviews/live_carry_cause_20261227.md):

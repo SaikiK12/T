@@ -47,7 +47,7 @@ Dans cette voie, 2x veut dire le coût, 14 pb par jambe et par côté, pas le le
 | Kraken + Hyperliquid, 5 cases, virement tous les 3 jours, 274 jours | 2,3 sur les deux comptes | [SLOT2](open_questions.md), ligne 109 |
 | Binance + Hyperliquid, 5 cases, même règle, 1 225 jours | 1,06 et 1,32 | même ligne |
 | Binance + Hyperliquid, 20 cases, virement tous les 3 jours | 0,90 et 0,93 | même ligne |
-| Mise 1, lecture stricte | levier 1 | [STATUS](../STATUS.md), lignes 210-212 ; [fiche A1](../STRATEGY_BOOK.md), ligne 80 |
+| Mise 1, lecture stricte | levier 1 | [STATUS](../STATUS.md), lignes 213-215 ; [fiche A1](../STRATEGY_BOOK.md), ligne 80 |
 
 Le critique de SLOT2 l'a écrit : Kraken + Hyperliquid passe la barre à 5 cases, sur 274 jours. Le levier 1
 vient de la règle qui exige les deux paires, pas d'un échec de Kraken + Hyperliquid
@@ -70,7 +70,7 @@ Ces lignes sont des lectures déjà faites. Aucune n'est une mise.
 
 | Livre | € par jour sur 2 000 € | Ce que la page dit | Page |
 |---|---|---|---|
-| Semaine de la volatilité, R595 | **3,51** après frais | indécis : t 1,99 pour une barre à 2 ; 2026 : 1,29 ; frais doublés : −2,77 ; pire semaine −416 € | [STATUS](../STATUS.md), ligne 97 ; [FINDINGS](../../experiments/vol_week_v1/FINDINGS.md), ligne 8 |
+| Semaine de la volatilité, R595 | **3,51** après frais | indécis : t 1,99 pour une barre à 2 ; 2026 : 1,29 ; frais doublés : −2,77 ; pire semaine −416 € | [STATUS](../STATUS.md), ligne 100 ; [FINDINGS](../../experiments/vol_week_v1/FINDINGS.md), ligne 8 |
 | Quatre livres ensemble, POOL4 | **2,17** sur des semaines déjà lues ; **0,72** avec couverture à 5 pb et portage à coût double | pas une preuve ; attendre la moitié ou moins | [STRATEGY_BOOK](../STRATEGY_BOOK.md), lignes 350 et 353 |
 | Quatre paris du dimanche | **1,85** (erreur 0,68) | semaines passées des lectures uniques ; rien de prouvé vers l'avant | [fresh_sum](../../experiments/weekend_pool_v1/results/fresh_sum.txt), ligne 6 |
 | Les mêmes, depuis septembre | **0,70** | semaines qui ont écrit les règles | [one_account](../../experiments/weekend_pool_v1/results/one_account.txt), ligne 13 |
@@ -78,7 +78,7 @@ Ces lignes sont des lectures déjà faites. Aucune n'est une mise.
 | Carry R510 | **0,79** | 30 jours, lecture non aveugle | [FINDINGS](../../experiments/xfund_eea_fast/FINDINGS.md), ligne 19 |
 
 Le frein de la semaine de volatilité est le coût du carnet, pas le levier
-([STATUS](../STATUS.md), ligne 98). La fiche B3 tient déjà environ 2,6 fois le capital, levier 5 en marge
+([STATUS](../STATUS.md), ligne 101). La fiche B3 tient déjà environ 2,6 fois le capital, levier 5 en marge
 séparée ([STRATEGY_BOOK](../STRATEGY_BOOK.md), ligne 153). La lecture qui décide les dimanches est R1416, en 2027.
 Le coût de R595 sur Hyperliquid est R596, rien de regardé avant le 25 janvier 2027.
 

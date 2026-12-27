@@ -113,7 +113,7 @@ Ni l'un ni l'autre n'est une naissance d'aujourd'hui.
 
 | Page | Ce qu'elle dit |
 |---|---|
-| [STATUS](../STATUS.md), lignes 210-212 | Levier de la mise 1 : 1, et non 1,5. SLOT2. |
+| [STATUS](../STATUS.md), lignes 213-215 | Levier de la mise 1 : 1, et non 1,5. SLOT2. |
 | [fiche A1](../STRATEGY_BOOK.md), ligne 80 | Mise 1, levier 1. |
 | [SLOT2](open_questions.md), ligne 109 | Lecture stricte : levier 1. Kraken + Hyperliquid seul aurait tenu à 1,5x, sur neuf mois. |
 | [sizing_v2](sizing_v2_20261223.md), lignes 12-24 | Demi-Kelly 1,5x ; « 2x reste un levier raisonnable » sur 297 jours. |

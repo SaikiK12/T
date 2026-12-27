@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L171 (2026-12-27): better basis points are a cost per side against the gross that remains
+- **What happened.** The owner asked how to find better basis points. The highest euro figure already written, R595, is a calendar whose cost takes most of the gain ([note](reviews/better_bp_20261227.md)). The break-even is c < (G − 8.5) / n. On the last 26 week-end weeks already read, G is 76 bp and n is 2, so a side must cost under about 34 bp to beat cash. At the 55 bp already counted, those weeks made −18 bp.
+- **What surprised me.** The frozen bar of 35 bp a side was written for a full week of about 300 bp. On the recent week-end gross, two sides at 35 bp leave 6 bp, under cash. A bar written for one gross does not travel to a smaller one.
+- **What I will do differently.** Before saying a cheaper fill would raise the yield, I write G, n and the cash week, and I use the latest gross already read, not the gross of the years that chose the rule. A sealed cost journal stays closed until its date.
+- **Which line it changes.** None. The break-even before the freeze already asks for edge against cost.
+
 ## L170 (2026-12-27): leverage multiplies a net, and a "2x" on a carry page can be a cost
 - **What happened.** The owner asked for leverage and for a better result than cash's few basis points. The pages already held the two formulas: euros a day scale with L, and SLOT2's ceiling is L = 1 / max(m N − results) ([note](reviews/leverage_equation_20261227.md)). On the allocator's expected 1.33 bp, 2x is 0.53 € a day on 2,000 €, against cash at 0.24 €. The highest euro figure already written is elsewhere: R595, 3.51 € a day after costs, undecided at t 1.99, and 1.29 € in 2026.
 - **What surprised me.** R943's "3.2 bp a day at 2x" is the 14 bp cost case, not leverage. And Kraken + Hyperliquid itself passed SLOT2's 1.5 bar on 274 days; the stake stays at 1x because the longer Binance pair did not.
