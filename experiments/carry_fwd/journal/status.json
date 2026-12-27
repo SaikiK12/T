@@ -1,13 +1,13 @@
 {
- "last_scored_hour": "2026-12-27T13:00:00+00:00",
+ "last_scored_hour": "2026-12-27T15:00:00+00:00",
  "days_ticketed": 87,
  "BIN": {
   "coverage": {
-   "symbols": 85,
-   "with_spot_pair": 37
+   "symbols": 86,
+   "with_spot_pair": 38
   },
   "held_now": [],
-  "market_mean_apr_now": -0.5797560217059033,
+  "market_mean_apr_now": -0.5474967626569157,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -25,13 +25,13 @@
     "spot": false
    },
    {
-    "symbol": "EVAAUSDT",
-    "apr": 0.26755351364651386,
-    "spot": false
+    "symbol": "HOMEUSDT",
+    "apr": 0.34782309693279484,
+    "spot": true
    },
    {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.19758544835212888,
+    "symbol": "EVAAUSDT",
+    "apr": 0.26755351364651386,
     "spot": false
    }
   ],
@@ -66,10 +66,10 @@
  },
  "MEXC": {
   "coverage": {
-   "symbols": 85,
-   "with_spot_pair": 53,
-   "mapped": 54,
-   "spot_taker_mean": 0.0006358490566037736
+   "symbols": 86,
+   "with_spot_pair": 54,
+   "mapped": 55,
+   "spot_taker_mean": 0.0006388888888888889
   },
   "held_now": [
    {
@@ -89,7 +89,7 @@
     "apr": 0.3750983346132368
    }
   ],
-  "market_mean_apr_now": -1.0850841621534175,
+  "market_mean_apr_now": -0.9916599342156578,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
