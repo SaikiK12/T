@@ -11,6 +11,12 @@ How this file works ([CLAUDE.md](../CLAUDE.md), step 5):
 - **Promotion.** A lesson seen twice moves into `CLAUDE.md`.
 - **What does not belong here:** lane facts. Those stay in each lane's FINDINGS and in the registry.
 
+## L170 (2026-12-27): leverage multiplies a net, and a "2x" on a carry page can be a cost
+- **What happened.** The owner asked for leverage and for a better result than cash's few basis points. The pages already held the two formulas: euros a day scale with L, and SLOT2's ceiling is L = 1 / max(m N − results) ([note](reviews/leverage_equation_20261227.md)). On the allocator's expected 1.33 bp, 2x is 0.53 € a day on 2,000 €, against cash at 0.24 €. The highest euro figure already written is elsewhere: R595, 3.51 € a day after costs, undecided at t 1.99, and 1.29 € in 2026.
+- **What surprised me.** R943's "3.2 bp a day at 2x" is the 14 bp cost case, not leverage. And Kraken + Hyperliquid itself passed SLOT2's 1.5 bar on 274 days; the stake stays at 1x because the longer Binance pair did not.
+- **What I will do differently.** Before multiplying a carry figure by a leverage, I read whether that page's 1x/2x/3x is a cost. A leverage sentence names the pair and the window that set the ceiling.
+- **Which line it changes.** None. L167 already asked a leverage sentence to name the page that binds the stake.
+
 ## L167 (2026-12-27): a live funding gap is not a yield, and a wide gap on a thin coin is the old carry, not a new one
 - **What happened.** The owner asked for the work to be done in the repo and for new ideas or flaws. A public 14-day read of Kraken and Hyperliquid funding ([review](reviews/live_carry_cause_20261227.md)) found the same split R508 had already written: the coins above $1M a day on Kraken have a median funding gap of 0.27 bp a day of two-leg capital, under cash; the wide gaps sit under $100k. MNT and PONS, absent from the frozen table, were already named in R877's PREREG. PONS sits in the frozen runner's `NOT_CRYPTO` set beside equities, while Kraken marks it `tradfi: false`.
 - **What surprised me.** The floor story is weak on these 14 days: only 31 of 106 coins have Hyperliquid funding between 8% and 14% a year, and 34 are negative. And the leverage pages still disagree after SLOT2: STATUS and the strategy card say 1x, `sizing_v2` and the carry guide still speak of 1.5x or 2x.
