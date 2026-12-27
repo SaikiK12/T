@@ -1,30 +1,32 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-26T00:40:44.394047+00:00",
+ "updated": "2026-12-27T00:40:52.769004+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.001,
-  "gate": 0.964,
-  "hyperliquid": 0.983,
-  "mexc": 0.917
+  "binance": 1.0,
+  "gate": 0.979,
+  "hyperliquid": 0.988,
+  "mexc": 0.998
  },
  "data": {
+  "mexc": {
+   "files": 520,
+   "failed": 1,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "BAN_USDT"
+   ]
+  },
   "hyperliquid": {
    "files": 216,
    "failed": 3,
    "changed_on_overlap": 0,
    "failed_some": [
-    "INIT",
-    "INJ",
-    "SKR"
+    "MOVE",
+    "MYRO",
+    "YGG"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   },
   "binance": {
    "files": 867,
@@ -36,22 +38,11 @@
     "SXPUSDT"
    ]
   },
-  "mexc": {
-   "files": 520,
-   "failed": 43,
+  "gate": {
+   "files": 860,
+   "failed": 0,
    "changed_on_overlap": 0,
-   "failed_some": [
-    "BAS_USDT",
-    "BAT_USDT",
-    "BB_USDT",
-    "BCH_USDT",
-    "BEAMX_USDT",
-    "BIRB_USDT",
-    "BLESS_USDT",
-    "BNT_USDT",
-    "BROCCOLIF3B_USDT",
-    "DOGS_USDT"
-   ]
+   "failed_some": []
   }
  },
  "A": {
@@ -182,13 +173,13 @@
     "spread_in": 0.21
    }
   ],
-  "scored_days": 65,
+  "scored_days": 66,
   "late_days": 17,
-  "total": 0.0192426401,
-  "total_2x": 0.0156026401,
-  "total_3x": 0.0119626401,
-  "total_close": 0.0229633249,
-  "nw_t": 1.698535208934868,
+  "total": 0.0205021621,
+  "total_2x": 0.0167921621,
+  "total_3x": 0.0130821621,
+  "total_close": 0.024195817999999997,
+  "nw_t": 1.7419917542152294,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -219,12 +210,6 @@
     "spread_in": 0.1435
    },
    {
-    "coin": "HOMEUSDT",
-    "long": "binance",
-    "short": "mexc",
-    "spread_in": 0.1393
-   },
-   {
     "coin": "1000LUNCUSDT",
     "long": "mexc",
     "short": "binance",
@@ -241,12 +226,6 @@
     "long": "binance",
     "short": "mexc",
     "spread_in": 0.1128
-   },
-   {
-    "coin": "BATUSDT",
-    "long": "mexc",
-    "short": "binance",
-    "spread_in": 0.1031
    },
    {
     "coin": "1000SHIBUSDT",
@@ -267,13 +246,13 @@
     "spread_in": 0.1164
    }
   ],
-  "scored_days": 65,
+  "scored_days": 66,
   "late_days": 17,
-  "total": 0.019800658499999995,
-  "total_2x": 0.0182606585,
-  "total_3x": 0.016720658500000003,
-  "total_close": 0.0289517441,
-  "nw_t": 1.6562984747652936,
+  "total": 0.019896178899999995,
+  "total_2x": 0.0183211789,
+  "total_3x": 0.016746178900000002,
+  "total_close": 0.0290303208,
+  "nw_t": 1.6591071802162543,
   "max_drawdown": -0.008930811,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -346,18 +325,6 @@
     "spread_in": 0.7654
    },
    {
-    "coin": "INITUSDT",
-    "long": "mexc",
-    "short": "gate",
-    "spread_in": 1.9504
-   },
-   {
-    "coin": "ZESTUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.8446
-   },
-   {
     "coin": "IDOLUSDT",
     "long": "gate",
     "short": "mexc",
@@ -404,18 +371,30 @@
     "long": "gate",
     "short": "mexc",
     "spread_in": 0.7454
+   },
+   {
+    "coin": "BLUAIUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 1.0357
+   },
+   {
+    "coin": "DYMUSDT",
+    "long": "mexc",
+    "short": "gate",
+    "spread_in": 0.9039
    }
   ],
-  "scored_days": 65,
+  "scored_days": 66,
   "late_days": 17,
-  "total": 0.022729065899999998,
-  "total_2x": 0.016779065899999997,
-  "total_3x": 0.0108290659,
-  "total_close": 0.027773515699999998,
-  "nw_t": 2.2503854488286885,
+  "total": 0.0223731002,
+  "total_2x": 0.0164231002,
+  "total_3x": 0.0104731002,
+  "total_close": 0.02741755,
+  "nw_t": 2.2207283684638495,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-26"
+ "last_day": "2026-12-27"
 }

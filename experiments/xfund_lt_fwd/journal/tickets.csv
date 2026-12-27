@@ -209,3 +209,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-26T02:31:33Z,2026-12-26,A,exit,POLUSDT,lighter,mexc,0.079961,false,ontime,0.057192,0.05718,0.0570665,0.057075
 2026-12-26T02:31:33Z,2026-12-26,A,enter,VVVUSDT,lighter,mexc,0.116174,false,ontime,32.4986,32.398,32.748,32.7135
 2026-12-26T02:31:33Z,2026-12-26,A,enter,ARBUSDT,lighter,mexc,0.091433,false,ontime,0.10818,0.10821,0.108365,0.108415
+2026-12-27T00:49:51Z,2026-12-27,A,exit,ZECUSDT,mexc,lighter,0.077875,false,ontime,803.92,804.74,800.345,800.7475
+2026-12-27T00:49:51Z,2026-12-27,A,enter,XLMUSDT,lighter,mexc,0.084706,false,ontime,0.11548,0.11554,0.11483,0.114855
