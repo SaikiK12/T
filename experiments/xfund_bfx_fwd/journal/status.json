@@ -1,20 +1,20 @@
 {
  "lane": "xfund_bfx_fwd",
  "rid": "R524",
- "updated": "2026-12-27T01:25:05.071305+00:00",
+ "updated": "2026-12-27T02:35:50.940579+00:00",
  "waiting": true,
  "ready": {
   "binance": 1.0,
   "bitfinex": 0.739
  },
  "data": {
-  "binance": {
+  "bitfinex": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "bitfinex": {
+  "binance": {
    "files": 69,
    "failed": 0,
    "changed_on_overlap": 0,
