@@ -297,6 +297,8 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [The owner's words turned into formulas, 2026-12-27](docs/reviews/owner_words_technical_20261227.md):
+    more information raises confidence only through independent observations; a new datum must beat the cost after the payer already held.
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](docs/reviews/track_a_carry_campaign_20261221.md):
     R600-R602 all fail on the sealed window 2026-09-01..11-30 (NULL, NULL, LEVER_NONE), so no forward lane; the EEA
     subset is below the T-bill everywhere; next is a forward paper lane on R600's never-tested L14 K10 book.

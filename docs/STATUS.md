@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-25 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on the owner's words turned into formulas; the previous rewrite is 2026-12-25 by Claude; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -11,6 +11,8 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
+- **27-12-2026, les mots du propriétaire traduits en formules ([note](reviews/owner_words_technical_20261227.md)) : plus d'information ne fait un meilleur trade que si l'avantage restant dépasse le coût, sur des jours qui n'ont pas choisi la règle. Pas de mise.**
+  - **Par jour, sur 2 000 € :** cash 0,24 €. Sur le bitcoin Kraken en 2026, l'écart type est 264 pb par jour. Pour battre 20 pb d'aller-retour, il faut une corrélation d'au moins 0,076 ; sur 360 jours, l'erreur d'une corrélation est d'environ 0,053. Trois formules sont écrites. Aucune n'est un test.
 - **Où on en est (23-12-2026).**
   - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v4_20261223.md)).
   - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,33 pb par jour (erreur 0,86), parce que ce gain fond peut-être avec les mois ; soit 23 € par an de plus que les livrets sur 2 000 €, après impôt, et 317 € de perte une année sur cent. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
