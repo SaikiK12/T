@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on the live funding cause read; the previous rewrite is 2026-12-25 by Claude; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on the $50 book cost against the funding gap; the previous rewrite the same day was the live funding cause read; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -11,6 +11,8 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
+- **27-12-2026, le carnet à 50 $ contre l'écart de financement ([mesure](reviews/gap_cost_latest_20261227.md)) : le dernier net mesuré reste R510, 0,79 € par jour ; le cash est 0,24 €. Les pièces liquides ne remboursent pas l'aller-retour. Pas de mise.**
+  - **Par jour, sur 2 000 € :** cash 0,24 €. Dernier net papier : R510, 0,79 € (0,68 € sortie comptée). Aller-retour médian à 50 $, capital des deux jambes : 19,8 pb. Pièces à plus de 1 M$ : financement 14 jours 0,26 pb par jour, sous le coût d'entrée. Un reste de 0,82 € sur les 5 plus larges n'est pas un net : il suppose que l'écart des 14 jours dure, et il ignore le prix. Cinq cases contre vingt est déjà SLOT1 ; la lecture non lue est R569, juillet 2027.
 - **27-12-2026, le financement Kraken contre Hyperliquid, 14 jours, sans ouvrir les journaux papier ([mesure](reviews/live_carry_cause_20261227.md)) : les grands écarts sont encore dans les petites pièces. Pas de mise.**
   - **Par jour, sur 2 000 €, financement seul, avant frais :** pièces à plus de 1 M$ de volume Kraken, 0,05 € (sous le cash, 0,24 €) ; pièces sous 100 k$, 0,37 €. Les 20 plus grands écarts de la table : 0,87 € avant frais, 19 sur 20 sous 100 k$.
   - **Ce n'est pas un net.** Le dernier net mesuré reste R510 (0,79 €). La lecture qui décide reste R509, vers le 17-02-2027. Levier de la mise : toujours 1.

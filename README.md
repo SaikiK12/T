@@ -297,6 +297,8 @@ Read by task, not the whole list.
 
 ### 7. Audits and reviews
 - **Dated reviews in `docs/reviews/`, newest first:**
+  - [Why the carry does not make more basis points: $50 books, five slots, price gaps, 2026-12-27](docs/reviews/gap_cost_latest_20261227.md):
+    a cause read, not a book net. Liquid coins do not repay the round trip; the five widest names are the old SLOT1 shape.
   - [Live Kraken-Hyperliquid funding, leverage pages, and names left out of the carry table, 2026-12-27](docs/reviews/live_carry_cause_20261227.md):
     a cause read, not a book net. Liquid coins sit under cash; the wide gaps are still the thin Kraken tail.
   - [Track A campaign summary: cross-venue funding, basis and carry, 2026-12-21](docs/reviews/track_a_carry_campaign_20261221.md):
