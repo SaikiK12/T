@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-27T07:00:00+00:00",
+ "last_scored_hour": "2026-12-27T08:00:00+00:00",
  "days_ticketed": 87,
  "BIN": {
   "coverage": {
@@ -7,31 +7,31 @@
    "with_spot_pair": 37
   },
   "held_now": [],
-  "market_mean_apr_now": -0.6075068016917384,
+  "market_mean_apr_now": -0.6092827457320368,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.48769839759794803,
+    "apr": 0.4765379153286631,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.41287705310120754,
+    "apr": 0.3911887547352914,
     "spot": false
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.3592682879207132,
+    "apr": 0.33260260408496833,
     "spot": false
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.2540631142316367,
+    "apr": 0.26755351364651386,
     "spot": false
    },
    {
     "symbol": "SKYAIUSDT",
-    "apr": 0.17072996497442244,
+    "apr": 0.18875001506406383,
     "spot": false
    }
   ],
@@ -74,46 +74,46 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.25708166561647283
+    "apr": 0.2705866662048114
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.3567266679237946
+    "apr": 0.33263666685040033
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4849633297574959
+    "apr": 0.47291832833555725
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.41269333229138283
+    "apr": 0.39164499979960965
    }
   ],
-  "market_mean_apr_now": -1.1783465281435308,
+  "market_mean_apr_now": -1.1872817280767094,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4849633297574959,
+    "apr": 0.47291832833555725,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.41269333229138283,
+    "apr": 0.39164499979960965,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.3567266679237946,
+    "apr": 0.33263666685040033,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.25708166561647283,
+    "apr": 0.2705866662048114,
     "spot": true
    },
    {
     "symbol": "SKYAIUSDT",
-    "apr": 0.1738616638901173,
+    "apr": 0.1888266640874766,
     "spot": true
    }
   ],
