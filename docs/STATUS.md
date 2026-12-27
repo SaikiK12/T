@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-25 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-27, one "En bref" bullet on the live funding cause read; the previous rewrite is 2026-12-25 by Claude; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -11,6 +11,9 @@
   [CARTE.fr.md](guides/CARTE.fr.md).
 
 ## En bref (pour le propriétaire)
+- **27-12-2026, le financement Kraken contre Hyperliquid, 14 jours, sans ouvrir les journaux papier ([mesure](reviews/live_carry_cause_20261227.md)) : les grands écarts sont encore dans les petites pièces. Pas de mise.**
+  - **Par jour, sur 2 000 €, financement seul, avant frais :** pièces à plus de 1 M$ de volume Kraken, 0,05 € (sous le cash, 0,24 €) ; pièces sous 100 k$, 0,37 €. Les 20 plus grands écarts de la table : 0,87 € avant frais, 19 sur 20 sous 100 k$.
+  - **Ce n'est pas un net.** Le dernier net mesuré reste R510 (0,79 €). La lecture qui décide reste R509, vers le 17-02-2027. Levier de la mise : toujours 1.
 - **Où on en est (23-12-2026).**
   - **Argent réel : 100 % cash,** jusqu'à ce que l'accès aux contrats Kraken soit vérifié ([allocateur](reviews/allocator_v4_20261223.md)).
   - **Le meilleur livre sur papier : le carry Kraken + Hyperliquid.** Trente jours réussis (R510 : 3,97 pb par jour, 3,38 avec le coût de sortie). Attendu maintenant : 1,33 pb par jour (erreur 0,86), parce que ce gain fond peut-être avec les mois ; soit 23 € par an de plus que les livrets sur 2 000 €, après impôt, et 317 € de perte une année sur cent. La lecture qui compte est R509 à 90 jours, vers le 17-02-2027.
