@@ -27,7 +27,7 @@
 | **R593** | the same on BTC, ETH, SOL, XRP, paper, Fridays from October 2026 | frozen; looks from 2027-07-05 and 2028-04-05 ([protocol](../../experiments/vol_paper_v1/PREREG.md)) |
 | **R594** | a contract on bitcoin's 30-day volatility paid the options' slope, held on the side that is paid | UNDECIDED: +6.7 bp a day of contract after costs (t 0.61), −3.1 since December 2024 ([findings](../../experiments/vol_slope_v1/FINDINGS.md)) |
 | **R595** | the index's week (sold Thursday to Saturday, held Saturday to Monday) on Bitfinex's two contracts | UNDECIDED after costs, +17.6 bp a day of contract (t 1.99), +6.5 in 2026; LEFT before costs, +49 (t 5.56) ([findings](../../experiments/vol_week_v1/FINDINGS.md)) |
-| **R596** | what a side costs on Hyperliquid's contract, crossing or waiting | recording; looks from 2027-01-25 and 2027-04-05 ([protocol](../../experiments/vol_cost_v1/PREREG.md)) |
+| **R596** | what a side costs on Hyperliquid's contract, crossing or waiting | recording paused 2026-12-28 after `mkts:BVIV` was delisted; looks from 2027-01-25 and 2027-04-05 ([protocol](../../experiments/vol_cost_v1/PREREG.md)) |
 
 ## 4. The ladder
 | Rung | State |

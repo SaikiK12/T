@@ -21,12 +21,6 @@ class Books(unittest.TestCase):
         self.assertAlmostEqual(r["sell_3000_bp"], 1e4 * (1 - 3000 / (20 + 1010 / 98) / 100), 2)
         self.assertEqual((r["buy_10000_bp"], r["bid_usd_1pct"], r["ask_usd_1pct"]), ("", 1990, 1005))
 
-    def test_a_closed_market_leaves_a_date_and_blanks(self):
-        r = B.row("v", "c", [], [], True)
-        self.assertEqual((r[1:3], r[3:], len(r)), (["v", "c"], [""] * (len(B.FIELDS) - 3), len(B.FIELDS)))
-        with self.assertRaises(IndexError):
-            B.row("v", "c", [(99, 1)], [], True)
-
     def test_bitfinex_keeps_no_price_and_sorts_the_sides(self):
         book = [[99, 1, 5], [99.5, 2, 20], [101, 1, -30], [100.5, 1, -20]]
         with mock.patch.object(B, "get", lambda *a: book):

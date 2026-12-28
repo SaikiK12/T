@@ -4,7 +4,7 @@ name: Clock for time-bound paper runs (Claude)
 # workflow_dispatch starts within seconds. R200 must compute each hour within 60 minutes of its close for R448, R451,
 # R453 and R458 to count a day, and R371's daemon must be up before 10:00 New York. This job keeps one runner awake
 # for about 5 h 45 min and dispatches, on the clock:
-#   claude-vol-books.yml   at the start of each hour (the volatility contracts' books, and R596's record when due)
+#   claude-vol-books.yml   at the start of each hour (Bitfinex's volatility books; R596's record paused 2026-12-28)
 #   claude-xyz-books.yml   at :07 and :35 each hour, with if_due (records only if the hour has no recording yet)
 #   claude-flow-paper.yml  at :14 and :40 each hour, with if_due (ticks only if R200 has an hour due; R200 computes
 #                          an hour 12 minutes after its close)

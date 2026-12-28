@@ -82,9 +82,9 @@ research/                            508  received sources, research designs and
   intake/                            408  every received source, card and reel transcript
   mexc_funding_forecasts/             36  MEXC funding forecast captures (hashed protocol)
   portfolio/                           2  the living portfolio's board (board.csv), rendered to docs/guides/PORTEFEUILLE.fr.md
-scripts/                             925  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
+scripts/                             926  runners, fetchers, recorders and checks, flat (frozen lanes hash them by path); index in scripts/README.md
 templates/                             4  scaffolds for a new lane (PREREG, FINDINGS) and a source card
-tests/                               699  unittest suite, one module per script or lab module
+tests/                               700  unittest suite, one module per script or lab module
 AGENTS.md                                 the rules (money, frozen files, journals); wins every conflict
 CLAUDE.md                                 how Claude works here: the improvement chain
 metadata.json                             app metadata of the Node control room

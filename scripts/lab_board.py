@@ -170,7 +170,7 @@ def main():
     book = ROOT / "experiments/vol_cost_v1/journal/book.csv"
     if book.exists() and today < "2027-04-06":
         last = datetime.fromtimestamp(int(book.read_text().rstrip().split("\n")[-1].split(",")[0]) / 1000, timezone.utc)
-        print(f"- R596, written by claude-vol-books.yml about every four hours until 2027-04-05: last record {last:%Y-%m-%d %H:%M} UTC" + (" **LATE: look at the workflow**" if (datetime.now(timezone.utc) - last).total_seconds() > 8 * 3600 else ""))
+        print(f"- R596 paused 2026-12-28: Hyperliquid delisted mkts:BVIV; last record {last:%Y-%m-%d %H:%M} UTC; claude-vol-books.yml no longer calls the frozen recorder")
     for rec in sorted((ROOT / "data" / "recorders").glob("*")):
         files = [x for x in rec.rglob("*") if x.is_file()]
         last = max((x.stat().st_mtime for x in files), default=None)
