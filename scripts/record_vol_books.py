@@ -39,6 +39,8 @@ def through(levels, usd):
 
 
 def row(venue, contract, bids, asks, keep):
+    if not bids and not asks:                                                    # the market is closed to orders: the date is kept, the rest blank
+        return [f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}", venue, contract] + [""] * (len(FIELDS) - 3)
     mid = (bids[0][0] + asks[0][0]) / 2
     cost = []
     for n in SIZES:
@@ -73,5 +75,6 @@ if __name__ == "__main__":
     with f.open("a", newline="") as h:
         w = csv.writer(h, lineterminator="\n")
         w.writerows(([FIELDS] if new else []) + rows)
-    print(f"{len(rows)} books kept" + (f"; missing: {', '.join(failed)}" if failed else ""))
+    shut = [r[2] for r in rows if r[3] == ""]
+    print(f"{len(rows) - len(shut)} books kept" + (f"; closed to orders: {', '.join(shut)}" if shut else "") + (f"; missing: {', '.join(failed)}" if failed else ""))
     raise SystemExit(bool(failed))
