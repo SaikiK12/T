@@ -1,13 +1,19 @@
 {
  "lane": "xfund_bg_fwd",
  "rid": "R390",
- "updated": "2026-12-27T01:09:58.480697+00:00",
+ "updated": "2026-12-28T01:10:03.985190+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.979
+  "gate": 1.162
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "binance": {
    "files": 867,
    "failed": 3,
@@ -17,12 +23,6 @@
     "BDXNUSDT",
     "SXPUSDT"
    ]
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -51,12 +51,6 @@
     "spread_in": 0.2989
    },
    {
-    "coin": "INITUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 5.4387
-   },
-   {
     "coin": "CYBERUSDT",
     "long": "binance",
     "short": "gate",
@@ -67,12 +61,6 @@
     "long": "gate",
     "short": "binance",
     "spread_in": 0.4772
-   },
-   {
-    "coin": "GMTUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 0.4655
    },
    {
     "coin": "MEUSDT",
@@ -151,18 +139,30 @@
     "long": "binance",
     "short": "gate",
     "spread_in": 0.7587
+   },
+   {
+    "coin": "RUNEUSDT",
+    "long": "gate",
+    "short": "binance",
+    "spread_in": 0.7495
+   },
+   {
+    "coin": "DYMUSDT",
+    "long": "binance",
+    "short": "gate",
+    "spread_in": 0.7122
    }
   ],
-  "scored_days": 53,
+  "scored_days": 54,
   "late_days": 8,
-  "total": 0.0141182074,
-  "total_2x": 0.0110382074,
-  "total_3x": 0.007958207400000002,
-  "total_close": 0.014923036499999999,
-  "nw_t": 2.5145875547744656,
+  "total": 0.0136300698,
+  "total_2x": 0.010550069799999999,
+  "total_3x": 0.007470069800000002,
+  "total_close": 0.014434898899999998,
+  "nw_t": 2.4141839982251754,
   "max_drawdown": -0.0027531094,
   "replay_days": 74,
   "replay_total": 0.012552786799999998
  },
- "last_day": "2026-12-27"
+ "last_day": "2026-12-28"
 }

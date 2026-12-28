@@ -1,31 +1,28 @@
 {
  "lane": "xfund_fwd",
  "rid": "R278",
- "updated": "2026-12-27T00:40:52.769004+00:00",
+ "updated": "2026-12-28T00:40:55.799659+00:00",
  "waiting": false,
  "ready": {
   "binance": 1.0,
-  "gate": 0.979,
-  "hyperliquid": 0.988,
-  "mexc": 0.998
+  "gate": 1.162,
+  "hyperliquid": 0.994,
+  "mexc": 0.996
  },
  "data": {
+  "gate": {
+   "files": 860,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "mexc": {
    "files": 520,
-   "failed": 1,
+   "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "BAN_USDT"
-   ]
-  },
-  "hyperliquid": {
-   "files": 216,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "MOVE",
-    "MYRO",
-    "YGG"
+    "XLM_USDT",
+    "ZEST_USDT"
    ]
   },
   "binance": {
@@ -38,11 +35,15 @@
     "SXPUSDT"
    ]
   },
-  "gate": {
-   "files": 860,
-   "failed": 0,
+  "hyperliquid": {
+   "files": 216,
+   "failed": 3,
    "changed_on_overlap": 0,
-   "failed_some": []
+   "failed_some": [
+    "OM",
+    "ORBS",
+    "XMR"
+   ]
   }
  },
  "A": {
@@ -59,12 +60,6 @@
     "spread_in": 0.1673
    },
    {
-    "coin": "STRKUSDT",
-    "long": "gate",
-    "short": "hyperliquid",
-    "spread_in": 0.1654
-   },
-   {
     "coin": "PONSUSDT",
     "long": "gate",
     "short": "hyperliquid",
@@ -75,12 +70,6 @@
     "long": "hyperliquid",
     "short": "gate",
     "spread_in": 0.1339
-   },
-   {
-    "coin": "SAGAUSDT",
-    "long": "gate",
-    "short": "hyperliquid",
-    "spread_in": 0.9985
    },
    {
     "coin": "RESOLVUSDT",
@@ -171,15 +160,27 @@
     "long": "hyperliquid",
     "short": "gate",
     "spread_in": 0.21
+   },
+   {
+    "coin": "MOVEUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.3448
+   },
+   {
+    "coin": "SKRUSDT",
+    "long": "gate",
+    "short": "hyperliquid",
+    "spread_in": 0.2669
    }
   ],
-  "scored_days": 66,
+  "scored_days": 67,
   "late_days": 17,
-  "total": 0.0205021621,
-  "total_2x": 0.0167921621,
-  "total_3x": 0.0130821621,
-  "total_close": 0.024195817999999997,
-  "nw_t": 1.7419917542152294,
+  "total": 0.0222381844,
+  "total_2x": 0.0185281844,
+  "total_3x": 0.0148181844,
+  "total_close": 0.025931840299999998,
+  "nw_t": 1.7862441906675979,
   "max_drawdown": -0.005410314100000001,
   "replay_days": 61,
   "replay_total": 0.0053871618999999996
@@ -228,12 +229,6 @@
     "spread_in": 0.1128
    },
    {
-    "coin": "1000SHIBUSDT",
-    "long": "binance",
-    "short": "mexc",
-    "spread_in": 0.1025
-   },
-   {
     "coin": "CCUSDT",
     "long": "mexc",
     "short": "binance",
@@ -246,13 +241,13 @@
     "spread_in": 0.1164
    }
   ],
-  "scored_days": 66,
+  "scored_days": 67,
   "late_days": 17,
-  "total": 0.019896178899999995,
-  "total_2x": 0.0183211789,
-  "total_3x": 0.016746178900000002,
-  "total_close": 0.0290303208,
-  "nw_t": 1.6591071802162543,
+  "total": 0.019970513399999994,
+  "total_2x": 0.0183255134,
+  "total_3x": 0.016680513400000003,
+  "total_close": 0.029102798399999998,
+  "nw_t": 1.658370568346281,
   "max_drawdown": -0.008930811,
   "replay_days": 61,
   "replay_total": 0.0087474903
@@ -319,12 +314,6 @@
     "spread_in": 2.4046
    },
    {
-    "coin": "ONGUSDT",
-    "long": "gate",
-    "short": "mexc",
-    "spread_in": 0.7654
-   },
-   {
     "coin": "IDOLUSDT",
     "long": "gate",
     "short": "mexc",
@@ -383,18 +372,24 @@
     "long": "mexc",
     "short": "gate",
     "spread_in": 0.9039
+   },
+   {
+    "coin": "INITUSDT",
+    "long": "gate",
+    "short": "mexc",
+    "spread_in": 2.3538
    }
   ],
-  "scored_days": 66,
+  "scored_days": 67,
   "late_days": 17,
-  "total": 0.0223731002,
-  "total_2x": 0.0164231002,
-  "total_3x": 0.0104731002,
-  "total_close": 0.02741755,
-  "nw_t": 2.2207283684638495,
+  "total": 0.023208670299999998,
+  "total_2x": 0.0171186703,
+  "total_3x": 0.0110286703,
+  "total_close": 0.0281836563,
+  "nw_t": 2.302031554808711,
   "max_drawdown": -0.0059386307,
   "replay_days": 61,
   "replay_total": 0.014154120300000003
  },
- "last_day": "2026-12-27"
+ "last_day": "2026-12-28"
 }

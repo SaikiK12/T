@@ -199,3 +199,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-26T01:00:22Z,2026-12-26,A,exit,NAVERUSDT,binance,gate,0.540126,true,ontime,119.13,118.95,118.99,118.595
 2026-12-26T01:00:22Z,2026-12-26,A,enter,TACUSDT,gate,binance,0.803526,false,ontime,0.000608,0.0006029,0.0005945,0.00058965
 2026-12-26T01:00:22Z,2026-12-26,A,enter,SKDDUSDT,binance,gate,0.758677,false,ontime,7.386,7.379,7.385,7.3785
+2026-12-28T01:01:07Z,2026-12-28,A,exit,INITUSDT,binance,gate,5.438684,false,ontime,0.17388,0.20396,0.181285,0.207455
+2026-12-28T01:01:07Z,2026-12-28,A,exit,GMTUSDT,gate,binance,0.465531,false,ontime,0.00421,0.004246,0.0043,0.004307
+2026-12-28T01:01:07Z,2026-12-28,A,enter,RUNEUSDT,gate,binance,0.749478,false,ontime,0.4883,0.4844,0.49005,0.48655
+2026-12-28T01:01:07Z,2026-12-28,A,enter,DYMUSDT,binance,gate,0.712198,false,ontime,0.00859,0.00857,0.0086685,0.008645

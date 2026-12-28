@@ -183,3 +183,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-25T01:09:31Z,2026-12-25,A,enter,SOPHUSDT,gate,kucoin,2.110821,false,ontime,0.000575,0.000575,0.0005745,0.000596
 2026-12-26T01:09:04Z,2026-12-26,A,exit,HANMIUSDT,binance,gate,0.620584,true,ontime,123.43,124.16,123.405,123.445
 2026-12-26T01:09:04Z,2026-12-26,A,enter,TACUSDT,kucoin,binance,2.145730,false,ontime,0.000606,0.0006029,0.000594,0.00059075
+2026-12-28T01:10:04Z,2026-12-28,A,exit,INITUSDT,mexc,gate,3.410795,false,ontime,0.17392,0.20396,0.179875,0.20731
+2026-12-28T01:10:04Z,2026-12-28,A,exit,SAGAUSDT,kucoin,hyperliquid,1.026145,false,ontime,0.01007,0.01013,0.01009,0.01013
+2026-12-28T01:10:04Z,2026-12-28,A,enter,INITUSDT,hyperliquid,kucoin,16.930157,false,ontime,0.22776,0.17484,0.236885,0.180325
+2026-12-28T01:10:04Z,2026-12-28,A,enter,2ZUSDT,binance,kucoin,1.872099,false,ontime,0.01259,0.012694,0.012645,0.0128295

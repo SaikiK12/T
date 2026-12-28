@@ -108,3 +108,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-26T01:18:34Z,2026-12-26,A,enter,OPN,aster,kraken,0.588556,false,ontime,0.02331,0.02341,0.023565,0.023505
 2026-12-27T01:20:10Z,2026-12-27,A,exit,CHZ,kraken,aster,0.800275,false,ontime,0.006535,0.00651,0.0064865,0.00648
 2026-12-27T01:20:10Z,2026-12-27,A,enter,MOODENG,kraken,aster,0.552910,false,ontime,0.0241,0.02408,0.023955,0.02394
+2026-12-28T01:20:11Z,2026-12-28,A,exit,XMR,kraken,hyperliquid,0.604034,false,ontime,398.26,397.51,399.11,398.48
+2026-12-28T01:20:11Z,2026-12-28,A,enter,SAGA,hyperliquid,kraken,0.500660,false,ontime,0.01013,0.01008,0.01012,0.010085

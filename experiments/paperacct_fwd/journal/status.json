@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-27T13:43Z",
+ "updated": "2026-12-28T01:25Z",
  "prereg_sha256": "55309b37fca3085fb905b8e78371d7158a2240be42522c1251bdde573a3813ad",
  "open": "2026-11-07",
  "capital": 10000.0,
  "official": {
-  "days": 42,
-  "last": "2026-12-18",
-  "balance": 9183.51,
-  "return_pct": -8.165,
-  "balance_2x": 9149.52,
-  "balance_3x": 9115.86,
+  "days": 43,
+  "last": "2026-12-19",
+  "balance": 9220.79,
+  "return_pct": -7.792,
+  "balance_2x": 9185.2,
+  "balance_3x": 9149.98,
   "max_dd_pct": -9.802,
   "best_day": 152.88,
   "worst_day": -457.59,
   "pots": {
-   "carry": 3369.97,
-   "flow": 2480.21,
+   "carry": 3367.54,
+   "flow": 2519.91,
    "events": 3333.33
   },
-  "hit_days_pct": 47.6
+  "hit_days_pct": 48.8
  },
  "provisional": {
-  "days": 50,
-  "last": "2026-12-26",
-  "balance": 9338.24,
-  "return_pct": -6.618,
-  "balance_2x": 9294.36,
-  "balance_3x": 9251.01,
+  "days": 51,
+  "last": "2026-12-27",
+  "balance": 9339.64,
+  "return_pct": -6.604,
+  "balance_2x": 9295.61,
+  "balance_3x": 9252.1,
   "max_dd_pct": -9.802,
   "best_day": 152.88,
   "worst_day": -457.59,
   "pots": {
-   "carry": 3386.72,
+   "carry": 3388.12,
    "flow": 2618.19,
    "events": 3333.33
   },
-  "hit_days_pct": 50.0
+  "hit_days_pct": 51.0
  },
  "closed": {
   "carry": null,

@@ -1,11 +1,11 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-27T06:09:06.968703+00:00",
+ "updated": "2026-12-28T01:22:11.839369+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 0.771,
-  "hyperliquid": 1.0
+  "deribit": 1.5,
+  "hyperliquid": 0.989
  },
  "data": {
   "deribit": {
@@ -18,11 +18,10 @@
   },
   "hyperliquid": {
    "files": 89,
-   "failed": 2,
+   "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "WLD",
-    "ZRO"
+    "DYDX"
    ]
   }
  },
@@ -38,12 +37,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.0748
-   },
-   {
-    "coin": "RENDER",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1545
    },
    {
     "coin": "LTC",
@@ -152,18 +145,24 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.1697
+   },
+   {
+    "coin": "TRUMP",
+    "long": "hyperliquid",
+    "short": "deribit",
+    "spread_in": 0.2424
    }
   ],
-  "scored_days": 35,
+  "scored_days": 36,
   "late_days": 4,
-  "total": 0.000971547900000001,
-  "total_2x": -0.0012684521000000002,
-  "total_3x": -0.0035084521000000005,
-  "total_close": 0.001627695900000001,
-  "nw_t": 0.17848017795998827,
-  "max_drawdown": -0.0043542517,
+  "total": -0.0008724481999999989,
+  "total_2x": -0.0031124482000000004,
+  "total_3x": -0.0053524482,
+  "total_close": -0.00021630019999999898,
+  "nw_t": -0.14700286014917704,
+  "max_drawdown": -0.0057148432,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-27"
+ "last_day": "2026-12-28"
 }
