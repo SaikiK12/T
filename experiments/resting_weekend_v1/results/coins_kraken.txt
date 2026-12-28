@@ -1,0 +1,21 @@
+145 coins 14.0 days each
+50 bp: 10195 fills, 728.3 a day, 144 coins (top5 16%) | minute's dollars, 25/50/75%: [346, 1851, 6627] | mark moved our way against us -60 | worth at the mark after 0,1,5,15,60 min: [-10, -7, -3, 1, 2] | exit waiting at the mark -29 (median -17, 35%>0, wait 5 min) | dollars-capped-300 net at 7 bp: -682.00 $ a day
+75 bp: 6074 fills, 433.9 a day, 143 coins (top5 22%) | minute's dollars, 25/50/75%: [406, 2306, 7972] | mark moved our way against us -76 | worth at the mark after 0,1,5,15,60 min: [-1, 2, 7, 12, 11] | exit waiting at the mark -24 (median -13, 40%>0, wait 4 min) | dollars-capped-300 net at 7 bp: -356.45 $ a day
+100 bp: 3934 fills, 281.0 a day, 143 coins (top5 28%) | minute's dollars, 25/50/75%: [403, 2384, 8434] | mark moved our way against us -90 | worth at the mark after 0,1,5,15,60 min: [10, 12, 17, 20, 20] | exit waiting at the mark -19 (median -9, 44%>0, wait 4 min) | dollars-capped-300 net at 7 bp: -200.59 $ a day
+150 bp: 1605 fills, 114.6 a day, 130 coins (top5 40%) | minute's dollars, 25/50/75%: [480, 2613, 8521] | mark moved our way against us -122 | worth at the mark after 0,1,5,15,60 min: [28, 30, 38, 36, 34] | exit waiting at the mark -7 (median +9, 54%>0, wait 3 min) | dollars-capped-300 net at 7 bp: -55.37 $ a day
+200 bp: 893 fills, 63.8 a day, 100 coins (top5 48%) | minute's dollars, 25/50/75%: [515, 2438, 8103] | mark moved our way against us -151 | worth at the mark after 0,1,5,15,60 min: [49, 52, 53, 57, 48] | exit waiting at the mark +6 (median +24, 59%>0, wait 3 min) | dollars-capped-300 net at 7 bp: -15.94 $ a day
+300 bp: 345 fills, 24.6 a day, 59 coins (top5 57%) | minute's dollars, 25/50/75%: [736, 3217, 10390] | mark moved our way against us -211 | worth at the mark after 0,1,5,15,60 min: [89, 93, 85, 92, 74] | exit waiting at the mark +22 (median +50, 62%>0, wait 2 min) | dollars-capped-300 net at 7 bp: +0.15 $ a day
+500 bp: 107 fills, 7.6 a day, 30 coins (top5 58%) | minute's dollars, 25/50/75%: [732, 3550, 14611] | mark moved our way against us -307 | worth at the mark after 0,1,5,15,60 min: [193, 159, 195, 233, 232] | exit waiting at the mark +130 (median +193, 71%>0, wait 2 min) | dollars-capped-300 net at 7 bp: +15.22 $ a day
+500 bp by coin: coin  PF_TLMUSD  PF_KAITOUSD  PF_BONKUSD  PF_ALICEUSD  PF_YFIUSD  PF_DEXEUSD  PF_MUBARAKUSD  PF_SYRUPUSD
+size       33.0          1.0         1.0          3.0        4.0        10.0            5.0          6.0
+sum     -2507.0      -1626.0      -432.0       1143.0     1314.0      1362.0         2418.0       2519.0
+by day: day   2026-07-01  2026-07-02  2026-07-03  2026-07-04  2026-07-05  2026-07-06  2026-07-07  2026-07-08  2026-07-09  2026-07-10  2026-07-11  2026-07-12  2026-07-13  2026-07-14
+size        22.0        13.0        10.0         9.0         8.0        13.0         4.0         3.0         4.0         4.0         5.0         4.0         3.0         5.0
+mean       145.0       142.0       -84.0       123.0       -53.0       257.0       -62.0      -209.0       121.0       400.0       220.0       142.0       291.0       381.0
+without the five best coins: 58 on 79 | worst fill -1633 | most fills in one minute 1
+200 bp, 2,000 $ x1 over 290 orders = 7 $ each: -0.10 $ a day, worst day -2, share of days won 43%, largest coin's share -116%
+200 bp, 2,000 $ x10 over 290 orders = 69 $ each: -2.22 $ a day, worst day -15, share of days won 43%, largest coin's share -36%
+300 bp, 2,000 $ x1 over 290 orders = 7 $ each: +0.19 $ a day, worst day -1, share of days won 71%, largest coin's share 67%
+300 bp, 2,000 $ x10 over 290 orders = 69 $ each: +0.83 $ a day, worst day -10, share of days won 64%, largest coin's share 155%
+500 bp, 2,000 $ x1 over 290 orders = 7 $ each: +0.63 $ a day, worst day -1, share of days won 71%, largest coin's share 19%
+500 bp, 2,000 $ x10 over 290 orders = 69 $ each: +4.64 $ a day, worst day -9, share of days won 71%, largest coin's share 26%
