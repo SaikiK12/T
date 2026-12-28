@@ -1,0 +1,30 @@
+{
+"folder": "data/xyz_asia_1h",
+"source": "Hyperliquid public info endpoint, candleSnapshot 1h, trade.xyz's eight Asian share contracts",
+"script": "scripts/run_resting_asia.py",
+"recorded_utc": "2026-12-28T17:04:10Z",
+"excluded": [],
+"files": 2,
+"bytes": 983196,
+"combined_sha256": "e798a355878cea16569fafd5f708a308807ec1b24592ad7b93fc46487f2197c5",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 983196
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "design.parquet",
+"bytes": 460875,
+"sha256": "b05159953e20dd3ac0dc57538feab32aae59a471cec3c0c610436f86e9401555"
+},
+{
+"path": "read.parquet",
+"bytes": 522321,
+"sha256": "e4ab4b7ce3e9878f056aaef3c5e314b713c971d588814ad5ea3922ad0b4916dd"
+}
+]
+}

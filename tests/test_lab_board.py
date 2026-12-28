@@ -28,6 +28,10 @@ class Board(unittest.TestCase):
                 {"row_id": "F3", "kind": "forecast", "forecast_id": "b"}]
         self.assertEqual(b.open_forecasts(rows), ["F3 b"])
 
+    def test_failing_robots(self):
+        runs = [("a", "success", "1"), ("a", "failure", "3"), ("a", "failure", "2"), ("a", "", "4"), ("b", "failure", "1"), ("b", "success", "2"), ("b", "cancelled", "3"), ("c", "timed_out", "5")]
+        self.assertEqual(b.failing(runs), [("a", 2, "3"), ("c", 1, "5")])
+
     def test_the_whole_board_prints(self):
         """The functions passed while a wrong name stopped main() at section 4 (2026-12-24)."""
         out = subprocess.run([sys.executable, "scripts/lab_board.py"], cwd=b.ROOT, capture_output=True, text=True)

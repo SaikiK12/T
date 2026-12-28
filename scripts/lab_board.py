@@ -9,6 +9,7 @@ recorders and registry to drift. This prints, in seconds:
    provenance records whose folder is absent in this checkout, and those whose folder is present but whose sampled
    files are missing or have another size than recorded (refetched or extended: a rerun may not reproduce; L084);
 4. recorders: the newest file under each `data/recorders/*`, and each `origin/claude/*-data` branch's last commit;
+   and every GitHub robot whose last finished run failed (one failed ten times in a row unseen on 2026-12-28);
 5. forecasts still open in `registry/forecasts.csv`;
 6. the refresh queue, `registry/refresh_queue.csv` rows not done.
 
@@ -91,6 +92,17 @@ def open_forecasts(rows):
     resolved = {r["forecast_id"] for r in rows if r["kind"] in ("resolve", "void")}
     return [r["row_id"] + " " + r["forecast_id"] for r in rows if r["kind"] == "forecast"
             and r["forecast_id"] not in resolved]
+
+
+def failing(runs):
+    """runs: (robot, conclusion, when), any order. The robots whose newest finished run did not succeed: name, failures since the last success, when it last ran."""
+    out = []
+    for name in sorted({x[0] for x in runs}):
+        mine = sorted((x for x in runs if x[0] == name and x[1] not in ("", "cancelled", "skipped")), key=lambda x: x[2], reverse=True)
+        bad = next((k for k, x in enumerate(mine) if x[1] == "success"), len(mine))
+        if bad:
+            out.append((name, bad, mine[0][2]))
+    return out
 
 
 def main():
@@ -179,6 +191,11 @@ def main():
                    "refs/remotes/origin").splitlines():
         if "data" in line:
             print(f"- branch {line}")
+    runs = [tuple(x.split("\t")) for p in (1, 2, 3) for x in sh("gh", "api", f"repos/SaikiK12/T/actions/runs?per_page=100&page={p}", "--jq", '.workflow_runs[]|[.name,.conclusion//"",.created_at]|@tsv').splitlines()]
+    bad = failing([x for x in runs if len(x) == 3])
+    print(f"- robots on GitHub: {len({x[0] for x in runs})} seen in the last {len(runs)} runs; last run failed: {len(bad)}" + ("" if runs else " **not read**"))
+    for name, n, when in bad:
+        print(f"  - **{name}: {n} failure(s) since its last success, last on {when}**")
     print()
 
     with open(ROOT / "registry" / "forecasts.csv", newline="") as f:
