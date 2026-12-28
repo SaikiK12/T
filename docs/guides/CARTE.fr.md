@@ -29,14 +29,14 @@
 | [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
-| [Week-ends, sessions et calendrier](#calendar) | 43 | 0 | 5 | 10 | 9 | 19 |
+| [Week-ends, sessions et calendrier](#calendar) | 44 | 0 | 5 | 10 | 9 | 20 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
 | [Très court terme (secondes, minutes)](#micro) | 25 | 0 | 1 | 10 | 1 | 13 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 40 | 0 | 16 | 1 | 3 | 20 |
-| **Total** | **462** | **17** | **52** | **156** | **87** | **150** |
+| **Total** | **463** | **17** | **52** | **156** | **87** | **151** |
 
 <a id="carry"></a>
 
@@ -438,6 +438,7 @@ Effets de week-end, d'ouverture de séance, de clôture asiatique, de fin de moi
 | R1421 | [`busy_weekend_v1`](../../experiments/busy_weekend_v1) | BUSYWK: does the number of trades of the week-end, over the usual number, tell the moves that stay (news) fro… | enregistré |
 | R1422 | [`resting_weekend_v1`](../../experiments/resting_weekend_v1) | RESTWK: orders left waiting 200 bp away from the fair price while New York is shut, trade.xyz's share contrac… | enregistré |
 | R1423 | [`resting_lighter_v1`](../../experiments/resting_lighter_v1) | RESTLT: R1422's waiting orders, rule unchanged, on Lighter's share contracts | enregistré |
+| R1424 | [`resting_holiday_v1`](../../experiments/resting_holiday_v1) | RESTHOL: R1422's waiting orders over the seven long week-ends of 2026 (three closed days), never read before | enregistré |
 
 <a id="options"></a>
 
