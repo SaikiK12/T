@@ -1,0 +1,6 @@
+R1422's 319 fills of its 26 week-ends (spent), each charged with its own contract's recorded cost: maker fee in, half the book of 1,000 dollars and the taker fee out; cost columns of claude/xyz-books-data, week-ends 13 November to 4 December 2026, no price read. Hourly costs by Cursor's scripts/measure_resting_cost.py (pull request 216); written 2026-12-28 after the read.
+by contract: quartiles [2.5, 4.1, 10.4, 19.0] mean 8.7 over the hours: median 4.25 mean 9.08
+fills with a recorded cost 319 of 319
+7.85 for all                                                26 week-ends: +168.8 bp (t +3.63, deviation 237), above zero 85%, worst -249, best +966, without the best +136.9; +4.16 euros a day on 2,000 | mean cost of a fill 7.85
+each contract's own median                                  26 week-ends: +168.0 bp (t +3.69, deviation 232), above zero 81%, worst -245, best +948, without the best +136.8; +4.14 euros a day on 2,000 | mean cost of a fill 7.8
+each contract's own third quartile                          26 week-ends: +165.2 bp (t +3.67, deviation 230), above zero 81%, worst -245, best +937, without the best +134.4; +4.07 euros a day on 2,000 | mean cost of a fill 9.7
