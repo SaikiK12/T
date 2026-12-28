@@ -1,0 +1,12 @@
+learning week-ends, no word
+794 contract-week-ends, 446 trades of today's rule
+corrected less today's rule, amounts by size                16 week-ends:   +7.6 bp (t +1.83, deviation 17), above zero 69%, worst -29, best +39, without the best +5.5
+  today's rule by size, before costs                        16 week-ends:  +45.0 bp (t +3.65, deviation 49), above zero 81%, worst -56, best +142, without the best +38.5
+  corrected                                                 16 week-ends:  +52.6 bp (t +3.78, deviation 56), above zero 81%, worst -54, best +181, without the best +44.0
+equal amounts, corrected less today's                       16 week-ends:   +5.3 bp (t +1.93, deviation 11), above zero 75%, worst -17, best +29, without the best +3.7
+interaction (move x busy): +0.139 (error 0.073); share given back by the middle contract 0.29
+today's trades by activity, bp before costs: quiet +60 (149), middle +37 (148), busy +20 (149)
+26 week-ends, 100% of the difference real: HELPS 75%, NO HELP 1%
+26 week-ends, 50% of the difference real: HELPS 33%, NO HELP 12%
+26 week-ends, 25% of the difference real: HELPS 16%, NO HELP 27%
+26 week-ends, 0% of the difference real: HELPS 6%, NO HELP 49%

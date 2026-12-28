@@ -946,3 +946,5 @@ F1064,forecast,R947-gold-gross,2026-12-26T17:25Z,R947: gold's mean before costs 
 F1062,resolve,R947-gold,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,0,
 F1063,resolve,R947-euro,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,1,
 F1064,resolve,R947-gold-gross,2026-12-26T17:34Z,,,experiments/x_goldweekend_v1/FINDINGS.md,1,
+F863,forecast,R1421-helps,2026-12-28T13:23Z,R1421: the corrected book beats today's rule at the one-sided 5% bar (HELPS),0.22,experiments/busy_weekend_v1/PREREG.md,,
+F864,forecast,R1421-nohelp,2026-12-28T13:23Z,R1421: the mean difference is zero or less (NO HELP),0.33,experiments/busy_weekend_v1/PREREG.md,,

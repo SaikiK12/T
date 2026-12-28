@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (369)
+## Run: one lane's frozen measurement (370)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -214,6 +214,7 @@ line is the first line of the script's own docstring.
 - [`run_boroslock.py`](run_boroslock.py): R412 boroslock_v1 (M480, item 97): does a Boros funding-rate lock deliver the APR it locked? A historical fidelity audit of matured BTC/ETH single-venue markets on Binance and Hyperliquid, as set ...
 - [`run_borrow_carry.py`](run_borrow_carry.py): R557 borrow_carry_v1 (experiments/borrow_carry_v1/PREREG.md): borrow-financed carry (AL2 a) and its reverse (AL2 b), measured by year on held funding and the Aave v3 / Bitfinex borrow series.
 - [`run_brute5k.py`](run_brute5k.py): brute5k_v1 (R263): 5,472 chart strategies (76 base rules x 4 timeframes x 3 directions x 3 filters x 2 stops) on the top-20 perps, a monthly walk-forward selection of what worked over the last L ...
+- [`run_busy_weekend.py`](run_busy_weekend.py): R1421 (M643), `experiments/busy_weekend_v1/PREREG.md`: does the number of trades of the week-end tell news from a push? One formula, one read.
 - [`run_capit.py`](run_capit.py): capit_v1 (R303): buying capitulation on Binance perps.
 - [`run_capital_mix.py`](run_capital_mix.py): R309: fixed initial-capital carry/spot comparison; archived inputs only, no trading.
 - [`run_carry.py`](run_carry.py): carry_v1 (R190): hedged funding carry, as set out in experiments/carry_v1/PREREG.md.

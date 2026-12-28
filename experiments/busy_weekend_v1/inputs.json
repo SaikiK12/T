@@ -1,0 +1,12 @@
+{
+ "scripts/run_busy_weekend.py": "01ce59cd13bbaca8d657170cb0e49b4b0e75ecbb2a1545bfec19056dd8fb583d",
+ "scripts/run_late_hours.py": "3f8d44c894225fe3996a4144967d44343b8f498b391e179f7934b63d6fa96dc8",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "scripts/xyzwknd_rule.py": "b5e0700e75432eb3b651e6ab22295f2519ad8b16601fa824fa0f03f05ab1539a",
+ "docs/provenance/xyz_4h.json": "cce7116930fcfa47b7b0366a43a856c916c537dbe9298a4e887736457295330a",
+ "docs/provenance/xyz_4h_r1419.json": "3cb977e29035c81d4b6da27413cecf9d6c223a82cecff692d4514a33f322f016",
+ "tests/test_run_busy_weekend.py": "175f2c5c075be8a6e65a2d0ec785294c41f0404107994ebf52167be43319ef83",
+ "experiments/busy_weekend_v1/results/design.txt": "56fb10231994cc57cb133122a0ade85417a58f267e72bcff62a7fc7a74dae7f8",
+ "experiments/busy_weekend_v1/results/tries.py": "17be23ad760ea2c83c5d24f0fbc7985991378074629483cce3691c5d753d2756",
+ "experiments/busy_weekend_v1/results/tries.txt": "b1a09462b958729a31f23acad3a375e32507d0a689b6c17bd35c5336d5a7d66d"
+}
