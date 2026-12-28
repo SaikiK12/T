@@ -1,0 +1,35 @@
+{
+"folder": "data/lighter_prize",
+"source": "https://mainnet.zklighter.elliot.ai/api/v1 (pnlLeaderboard, accountsByL1Address, pnl, candles; public), Lighter's public prize sheet",
+"script": "scripts/run_prize_quoters.py",
+"recorded_utc": "2026-12-28T22:12:09Z",
+"excluded": [],
+"files": 3,
+"bytes": 1633356,
+"combined_sha256": "f1f384ba05f10ed6b4ce73c340ba234bb356a4b246bd037e6b5e7c457c90c843",
+"subfolders": {
+".": {
+"files": 3,
+"bytes": 1633356
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "lit.json",
+"bytes": 26147,
+"sha256": "9b67e8eecbe6bcb8b81e6a3c881345365df6dad573c3b19e79bae2739fb45fd5"
+},
+{
+"path": "prize.json",
+"bytes": 39057,
+"sha256": "bfc1b358f04371d26e06df967a05f792e45451993d0122858010f07e6d8cb668"
+},
+{
+"path": "series.parquet",
+"bytes": 1568152,
+"sha256": "6e50040a1893abee7df326699c1cf129b628fb0206dac026d7abc82b8452e4c7"
+}
+]
+}

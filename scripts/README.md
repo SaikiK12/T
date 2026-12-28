@@ -194,7 +194,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (378)
+## Run: one lane's frozen measurement (379)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -424,6 +424,7 @@ line is the first line of the script's own docstring.
 - [`run_posimpulse.py`](run_posimpulse.py): posimpulse_v1 (R234): the 24 h and 72 h change in top-vs-crowd positioning as 72 h spread books, tested for information beyond the level book, as set out in experiments/posimpulse_v1/PREREG.md.
 - [`run_posimpulse_v2.py`](run_posimpulse_v2.py): posimpulse_v2 (R240): imp24/H and imp72/H from R234 tested on validation only, with K fixed on 2023, as set out in experiments/posimpulse_v2/PREREG.md.
 - [`run_presence.py`](run_presence.py): R383 presence_v1: does R282's oi_mcap book depend on whether a row has Binance metrics?.
+- [`run_prize_quoters.py`](run_prize_quoters.py): What a small account paid by Lighter's Liquidity Partner Program really earns (R1432): the weekly prize in LIT plus everything its trading made or lost, over the money it had on the platform.
 - [`run_propfirm.py`](run_propfirm.py): propfirm_v1 (R202): the lab's return streams under prop-firm rule sets, as set out in experiments/propfirm_v1/PREREG.md.
 - [`run_qbasis.py`](run_qbasis.py): qbasis_v1 (R301): the dated-futures basis as a cross-sectional signal on Binance perps (M170, from Chi, Hao, Hu and Ran, J. Futures Markets 2023).
 - [`run_rawlead.py`](run_rawlead.py): R431 rawlead_v1 (M430 + M431): the sub-second lead of Binance's USDT perp book over its USDC perp book on the raw event tape, and what is left of it after this machine's latency and the taker fee.

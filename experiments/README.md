@@ -104,8 +104,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (373)
+## Other registered rounds (done, registered or planned) (374)
 
+- **[prize_quoters_v1](prize_quoters_v1/)** R1432, REGISTERED PENDING, 1 trial. LITLP1: what small accounts paid by Lighter's weekly maker prize really keep, prize plus trading, twelve weeks from 28 September to 21 December 2026, one read ([PREREG](prize_quoters_v1/PREREG.md))
 - **[token_premium_v1](token_premium_v1/)** R1431, REGISTERED PENDING, 1 trial. TOKPREM: a hedged holder of Robinhood's share tokens sells into the week-end premium while nobody can make new ones; one read of the eight week-ends 19 September to 8 November 2026 ([PREREG](token_premium_v1/PREREG.md), [FINDINGS](token_premium_v1/FINDINGS.md))
 - **[resting_served](resting_served/)** R1430, REGISTERED PENDING, 1 trial. RESTSERVED: would R1425's waiting orders have been served in full by the real trades of trade.xyz, closures from 1 January 2027, read once after R1425's look ([PREREG](resting_served/PREREG.md))
 - **[resting_okx_fwd](resting_okx_fwd/)** R1429, REGISTERED PENDING, 1 trial. RESTOKX: R1425's single waiting purchase and sale on OKX Europe's 51 share contracts, 49 closures from 3 July 2026 to 5 June 2027, one look from 8 June 2027 ([PREREG](resting_okx_fwd/PREREG.md))
