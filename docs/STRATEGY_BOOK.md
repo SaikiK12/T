@@ -163,6 +163,7 @@
 - **Pourquoi cela paierait :** quelqu'un de pressé un samedi trouve peu de monde en face, parce que personne ne peut se couvrir. Il paie celui qui attend. Le même ordre perd quand New York est ouvert (non établi : t −1,7 au plus).
 - **Maillon faible :** la place dans la file, que des bougies ne montrent pas ; Bruce ATS qui cote les actions tout le week-end depuis le 11 décembre ; un gain par ordre qui baisse depuis l'hiver.
 - **Réponse :** une seule lecture le 8 juin 2027, sur 23 fermetures à venir. Chance écrite : 43 % (le critique dit 38 %).
+- **La file d'attente, vérifiée :** depuis le 31 décembre un robot garde chaque vraie transaction du week-end (`claude/xyz-trades-data`). Le même jour de juin, [R1430](../experiments/resting_served/PREREG.md) refait le compte en ne gardant que les ordres que ces transactions auraient vraiment servis. Sans ce deuxième oui, pas de mise.
 - **Dossier :** [le retour du week-end](methods/calendar_weekend.md).
 
 ### B4. trade.xyz, deux marchés presque jumeaux (R1402 historique ; R1404 papier)
