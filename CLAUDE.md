@@ -425,7 +425,7 @@ not to add process.
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
      A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
-     A closed or replaced contract keeps a last print nobody could sell at: a small-coin book also gives its yield without the
+     A closed or replaced contract keeps a last print, and a pool its last state, that nobody could sell at (L176: +140 bp became +7 once counted in dollars really exchanged): a small-coin book also gives its yield without the
      trades whose legs parted by more than half (L124).
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
