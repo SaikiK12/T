@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (370)
+## Run: one lane's frozen measurement (372)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -427,6 +427,8 @@ line is the first line of the script's own docstring.
 - [`run_regime.py`](run_regime.py): regime_v1 (R233): flow books A, B and X2 traded only in some trend x volatility regimes, and a regime-wise choice among them (MacroHFT's sub-agents and hyper-agent), against constant size, as set ...
 - [`run_reserved_batch.py`](run_reserved_batch.py): Reserved batch 1 (docs/GATES.md): every candidate the earlier lanes pre-committed, read once on the reserved samples and decided together.
 - [`run_reserved_batch3.py`](run_reserved_batch3.py): R392 reserved batch 3 (docs/GATES.md): three pre-committed candidates, read once, as set out in experiments/reserved_batch3/PREREG.md.
+- [`run_resting_lighter.py`](run_resting_lighter.py): R1423 (M645), `experiments/resting_lighter_v1/PREREG.md`: R1422's waiting orders, rule unchanged, in another platform's book (Lighter's share contracts, no fee), one read.
+- [`run_resting_weekend.py`](run_resting_weekend.py): R1422 (M644), `experiments/resting_weekend_v1/PREREG.md`: orders left waiting far from the price while New York is shut, on trade.xyz's share contracts, one read.
 - [`run_risk_limits.py`](run_risk_limits.py): R526 risk_limits_v1: what the live risk limits cost R525's design-gap books, and whether they remove the tail, as set out in experiments/risk_limits_v1/PREREG.md.
 - [`run_rnfade.py`](run_rnfade.py): rnfade_v1 (R249): fade the day's first close through a round-number level (two- or one-significant-figure grid), held 4 h or 24 h, against the same book on a half-step-shifted grid, on the crypto ...
 - [`run_roll_frontrun.py`](run_roll_frontrun.py): R529 roll_frontrun_v1: front-running the commodity index roll in CME energy calendar spreads, as set out in experiments/roll_frontrun_v1/PREREG.md.

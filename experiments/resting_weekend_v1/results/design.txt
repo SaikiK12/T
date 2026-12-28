@@ -1,0 +1,36 @@
+learning week-ends, no word
+16 week-ends, 28 to 68 contracts, 331 fills
+account, no hedge, after costs, bp of capital               16 week-ends: +160.2 bp (t +1.90, deviation 338), above zero 69%, worst -506, best +1026, without the best +102.5; +3.95 euros a day on 2,000
+  with an ideal hedge (the middle contract)                 16 week-ends: +146.5 bp (t +2.54, deviation 231), above zero 81%, worst -409, best +481, without the best +124.2; +3.61 euros a day on 2,000
+  costs twice                                               16 week-ends: +141.6 bp (t +1.68, deviation 337), above zero 69%, worst -529, best +1003, without the best +84.2; +3.49 euros a day on 2,000
+  filled only when traded 20 bp beyond                      16 week-ends: +158.2 bp (t +1.75, deviation 362), above zero 69%, worst -447, best +1220, without the best +87.5; +3.90 euros a day on 2,000
+  filled only when traded 50 bp beyond                      16 week-ends: +103.8 bp (t +1.10, deviation 377), above zero 69%, worst -500, best +1264, without the best +26.5; +2.56 euros a day on 2,000
+  orders at 300 bp                                          16 week-ends: +208.9 bp (t +2.44, deviation 343), above zero 81%, worst -190, best +1339, without the best +133.6; +5.15 euros a day on 2,000
+today's Sunday rule, by size, same account                  16 week-ends:  +93.3 bp (t +3.14, deviation 119), above zero 81%, worst -180, best +311, without the best +78.8; +2.30 euros a day on 2,000
+waiting orders less today's rule                            16 week-ends:  +66.9 bp (t +0.84, deviation 317), above zero 62%, worst -468, best +819, without the best +16.8
+before costs, hedged, bp a fill, mean of the week-end       16 week-ends:  +75.7 bp (t +3.50, deviation 86), above zero 81%, worst -94, best +175, without the best +69.1
+fills: 66% above zero, middle +84, worst -1764, best +1023; bought +92 (152), sold +67 (179)
+  account without its five best contracts (RKLB, HIMS, MSTR, CBRS, EWZ)  16 week-ends: +118.8 bp (t +1.44, deviation 330), above zero 75%, worst -509, best +990, without the best +60.7; +2.93 euros a day on 2,000
+  account without its three best week-ends                  13 week-ends:  +53.9 bp (t +0.82, deviation 238), above zero 62%, worst -506, best +307, without the best +32.8; +1.33 euros a day on 2,000
+  2026-05-01 28 contracts,  8 fills,  +175 a fill, account  +180, today's rule   -14
+  2026-05-08 29 contracts, 16 fills,  +113 a fill, account  +278, today's rule   +73
+  2026-05-15 36 contracts, 17 fills,   +98 a fill, account  +254, today's rule   +68
+  2026-05-29 40 contracts, 18 fills,   -73 a fill, account  -199, today's rule   +16
+  2026-06-05 42 contracts, 52 fills,  +160 a fill, account +1026, today's rule  +207
+  2026-06-12 46 contracts, 30 fills,   +93 a fill, account  +452, today's rule   +64
+  2026-06-26 50 contracts, 16 fills,  +174 a fill, account  +385, today's rule  +220
+  2026-07-10 54 contracts, 15 fills,   +60 a fill, account   +65, today's rule  -180
+  2026-07-17 55 contracts, 18 fills,  +122 a fill, account  +307, today's rule  +143
+  2026-07-24 55 contracts, 22 fills,   +59 a fill, account   +66, today's rule  +187
+  2026-07-31 55 contracts, 31 fills,   +33 a fill, account   -36, today's rule  +156
+  2026-08-07 55 contracts, 10 fills,  +149 a fill, account  +223, today's rule  +111
+  2026-08-14 59 contracts,  4 fills,   -94 a fill, account   -97, today's rule   +19
+  2026-08-21 59 contracts, 24 fills,  +111 a fill, account  -104, today's rule  +311
+  2026-08-28 66 contracts, 17 fills,  +101 a fill, account  +270, today's rule  +151
+  2026-09-11 68 contracts, 33 fills,   -69 a fill, account  -506, today's rule   -38
+control, New York open, Monday to Wednesday                 15 week-ends: -266.9 bp (t -0.88, deviation 1178), above zero 47%, worst -2516, best +1303, without the best -379.0; -6.58 euros a day on 2,000
+control, New York open, Tuesday to Thursday                 15 week-ends: -217.3 bp (t -0.74, deviation 1136), above zero 53%, worst -2679, best +1354, without the best -329.6; -5.36 euros a day on 2,000
+26 week-ends, 100% of the gain real: PAYS 80%, LOSES 0%
+26 week-ends, 50% of the gain real: PAYS 32%, LOSES 10%
+26 week-ends, 25% of the gain real: PAYS 13%, LOSES 27%
+26 week-ends, 0% of the gain real: PAYS 4%, LOSES 51%

@@ -1,0 +1,25 @@
+{
+"folder": "data/xyz_1h_learn",
+"source": "Hyperliquid public info API, candleSnapshot 1h, xyz share contracts, 27 May to 14 September 2026 (learning weeks of R1422)",
+"script": "experiments/resting_weekend_v1/results/tries.py.txt",
+"recorded_utc": "2026-12-28T13:36:17Z",
+"excluded": [],
+"files": 1,
+"bytes": 3937020,
+"combined_sha256": "68771e04fef87df68b243e97d6527506652fa408f7fc23d69b9e1959a44ac1e2",
+"subfolders": {
+".": {
+"files": 1,
+"bytes": 3937020
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "candles.parquet",
+"bytes": 3937020,
+"sha256": "cebe170a6d8f5890d342e28a7ed4aedff35d474c53676b09968a8a43959e6cc3"
+}
+]
+}

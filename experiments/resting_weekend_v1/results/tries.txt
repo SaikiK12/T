@@ -1,0 +1,65 @@
+# hourly candles, orders placed again every hour, 29 May to 11 September 2026
+11 week-ends [42, 49, 54, 55, 54, 52, 54, 58, 59, 66, 62]
+X  50:  810 fills, 74 a week-end; hedged +22 (median +24; week-end mean +22 t +3.2); unhedged +23; marked at the end of the hour of the fill -2; above zero 59%; worst -800; dollars traded in that hour, median 55773, tenth 2088
+X 100:  477 fills, 43 a week-end; hedged +36 (median +43; week-end mean +40 t +3.1); unhedged +24; marked at the end of the hour of the fill +3; above zero 62%; worst -737; dollars traded in that hour, median 92094, tenth 4393
+X 150:  282 fills, 26 a week-end; hedged +52 (median +58; week-end mean +62 t +3.1); unhedged +29; marked at the end of the hour of the fill +8; above zero 61%; worst -693; dollars traded in that hour, median 140153, tenth 6154
+X 200:  181 fills, 16 a week-end; hedged +83 (median +76; week-end mean +90 t +3.0); unhedged +61; marked at the end of the hour of the fill +13; above zero 67%; worst -655; dollars traded in that hour, median 258187, tenth 10066
+X 300:   92 fills, 8 a week-end; hedged +146 (median +119; week-end mean +134 t +2.4); unhedged +125; marked at the end of the hour of the fill +47; above zero 76%; worst -541; dollars traded in that hour, median 481977, tenth 32887
+X 500:   13 fills, 1 a week-end; hedged +90 (median +143; week-end mean +91 t +1.3); unhedged +59; marked at the end of the hour of the fill +54; above zero 69%; worst -402; dollars traded in that hour, median 577761, tenth 141000
+/tmp/claude-0/s/502728273239/scratchpad/conf/rest1h.py:29: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  q=fills(150); print(q.groupby(pd.cut(q.k,[0,6,12,24,36,47])).hedged.agg(["mean","count"]).round(0).T.to_string()); print(q.groupby("sg").hedged.agg(["mean","count"]).round(0).T.to_string()); print(q.groupby("coin").hedged.agg(["sum","count","mean"]).sort_values("sum").round(0).iloc[[0,1,2,3,4,-6,-5,-4,-3,-2,-1]].to_string()); print(q.groupby("f").hedged.agg(["mean","count"]).round(0).T.to_string())
+k      (0, 6]  (6, 12]  (12, 24]  (24, 36]  (36, 47]
+mean     65.0    104.0      77.0      -0.0      57.0
+count    62.0     29.0      55.0      74.0      62.0
+sg        -1      1
+mean    73.0   27.0
+count  153.0  129.0
+            sum  count   mean
+coin                         
+SOXL     -675.0      2 -338.0
+LLY      -364.0      3 -121.0
+XLE      -340.0      7  -49.0
+CRWD     -319.0      1 -319.0
+KORU     -285.0      5  -57.0
+HIMS      851.0      6  142.0
+EWT       970.0      5  194.0
+PURRDAT  1004.0     14   72.0
+QNT      1062.0      9  118.0
+SNDK     1129.0      9  125.0
+MSTR     1231.0     11  112.0
+f      2026-06-12  2026-06-26  2026-07-10  2026-07-17  2026-07-24  2026-07-31  2026-08-07  2026-08-14  2026-08-21  2026-08-28  2026-09-11
+mean         78.0       117.0        89.0       109.0        29.0        12.0       105.0        36.0        59.0       146.0       -94.0
+count        36.0        23.0        21.0        27.0        29.0        36.0        16.0         9.0        41.0        12.0        32.0
+through 5 282 52.3
+through 20 246 44.7
+through 50 191 35.2
+
+# four-hour candles, 1 May to 11 September 2026
+4 h, X 100: 739 fills, 46 a w-e; hedged +32, w-e mean +32 dev 37 t +3.5; raw w-e +25 dev 44; mark +4; >0 61%; worst fill -1864, worst w-e -51
+4 h, X 150: 482 fills, 30 a w-e; hedged +50, w-e mean +50 dev 55 t +3.6; raw w-e +40 dev 66; mark +11; >0 63%; worst fill -1814, worst w-e -64
+4 h, X 200: 331 fills, 21 a w-e; hedged +79, w-e mean +76 dev 86 t +3.5; raw w-e +68 dev 103; mark +24; >0 66%; worst fill -1764, worst w-e -94
+4 h, X 300: 177 fills, 11 a w-e; hedged +143, w-e mean +133 dev 172 t +3.1; raw w-e +134 dev 190; mark +52; >0 78%; worst fill -1664, worst w-e -340
+same 11 w-e from hourly, X 200: 220 fills, 20 a w-e; hedged +65, w-e mean +67 dev 84 t +2.7; raw w-e +48 dev 99; mark +9; >0 62%; worst fill -676, worst w-e -94
+f      2026-05-01  2026-05-08  2026-05-15  2026-05-29  2026-06-05  2026-06-12  2026-06-26  2026-07-10  2026-07-17  2026-07-24  2026-07-31  2026-08-07  2026-08-14  2026-08-21  2026-08-28  2026-09-11
+mean        175.0       113.0        98.0       -73.0       160.0        93.0       174.0        60.0       122.0        59.0        33.0       149.0       -94.0       111.0       101.0       -69.0
+count         8.0        16.0        17.0        18.0        52.0        30.0        16.0        15.0        18.0        22.0        31.0        10.0         4.0        24.0        17.0        33.0
+coin     ARM   SOXL   CRWD   AAOI     QNT    RKLB    HIMS    MSTR    CBRS
+sum   -587.0 -577.0 -248.0 -167.0  1380.0  1381.0  1483.0  1487.0  1633.0
+count    7.0    3.0    1.0    2.0    10.0     6.0    10.0    13.0    14.0
+short, long {-1: {'mean': 67.0, 'count': 179}, 1: {'mean': 92.0, 'count': 152}}
+
+# controls
+week-end, X 200: 331 fills, 21 a w-e; hedged +79, w-e mean +76 dev 86 t +3.5; raw w-e +68 dev 103; mark +24; >0 66%; worst fill -1764, worst w-e -94
+  through 20: 298 fills, 19 a w-e; hedged +72, w-e mean +72 dev 89 t +3.2; raw w-e +67 dev 107; mark +11; >0 65%; worst fill -1764, worst w-e -91
+  through 50: 243 fills, 15 a w-e; hedged +55, w-e mean +57 dev 115 t +2.0; raw w-e +51 dev 132; mark -16; >0 61%; worst fill -1764, worst w-e -166
+  without the five best contracts CBRS,MSTR,HIMS,RKLB,QNT: 278 fills, 17 a w-e; hedged +67, w-e mean +69 dev 98 t +2.8; raw w-e +61 dev 109; mark +25; >0 64%; worst fill -1764, worst w-e -150
+  capped at 400: 331 fills, 21 a w-e; hedged +77, w-e mean +76 dev 75 t +4.1; raw w-e +68 dev 103; mark +24; >0 66%; worst fill -400, worst w-e -84
+open market, Mon 20:00 to Wed 20:00, X 200: 1000 fills, 67 a w-e; hedged -28, w-e mean -30 dev 130 t -0.9; raw w-e -31 dev 149; mark -11; >0 46%; worst fill -2965, worst w-e -246
+open market, Mon 20:00 to Wed 20:00, X 300: 784 fills, 52 a w-e; hedged -26, w-e mean -22 dev 145 t -0.6; raw w-e -25 dev 166; mark -15; >0 47%; worst fill -2852, worst w-e -306
+open market, Tue 20:00 to Thu 20:00, X 200: 1015 fills, 68 a w-e; hedged -26, w-e mean -35 dev 149 t -0.9; raw w-e -33 dev 149; mark -9; >0 49%; worst fill -3329, worst w-e -404
+open market, Tue 20:00 to Thu 20:00, X 300: 785 fills, 52 a w-e; hedged -42, w-e mean -44 dev 168 t -1.0; raw w-e -48 dev 164; mark -17; >0 48%; worst fill -3229, worst w-e -425
+|R| 0-50: n 5272, next 4 h gives back +1.1 (+1.5), until Sunday +5.0 (+1.3)
+|R| 50-100: n 1869, next 4 h gives back +5.3 (+3.0), until Sunday +17.2 (+2.1)
+|R| 100-200: n 1138, next 4 h gives back +7.0 (+2.1), until Sunday +22.7 (+2.2)
+|R| 200-400: n 408, next 4 h gives back +17.6 (+3.2), until Sunday +61.7 (+2.8)
+|R| 400-3000: n 80, next 4 h gives back +46.6 (+3.8), until Sunday +117.4 (+2.1)

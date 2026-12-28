@@ -1,0 +1,104 @@
+# --- rest4h.py (run from the repository's root; data/xyz_4h/seen.parquet and data/xyz_1h_learn/candles.parquet)
+"""LEARNING WEEKS ONLY, four-hour bars: orders placed again every four hours at X from the contract's Friday price moved by the middle contract; hedged at the end of the bar of the fill."""
+import sys; sys.path[:0]=["scripts","."]
+import numpy as np,pandas as pd,run_busy_weekend as b,run_late_hours as r
+B=b.BAR
+def weekbars(p,days):
+    px={c:g.set_index("t") for c,g in p.groupby("coin")}; W={}
+    for f in days:
+        s=int(pd.Timestamp(f).value//10**6)+24*b.HOUR; idx=[s-B+k*B for k in range(14)]     # 0 ends Sat 00 UTC; 12 ends Mon 00; 13 ends Mon 04
+        nm=[c for c,g in px.items() if g.index.min()<=s-7*24*b.HOUR and g.n.get(s-B,0)>0]
+        if len(nm)<5: continue
+        g=lambda k:np.stack([px[c][k].reindex(idx).to_numpy(float) for c in nm]); C,H,L,O,V=map(g,"chlov"); C=pd.DataFrame(C).ffill(axis=1).to_numpy(); H=np.where(np.isnan(H),C,H); L=np.where(np.isnan(L),C,L); O=np.where(np.isnan(O),np.c_[C[:,:1],C[:,:-1]],O)
+        l=lambda a:1e4*np.log(a/C[:,:1]); c=l(C); W[pd.Timestamp(f)]=(nm,c,l(H),l(L),l(O),np.nan_to_num(V)*C,np.median(c,0))
+    return W
+def fills(W,X,through=5.,last=12):
+    out=[]
+    for f,(nm,c,h,lo,o,usd,M) in W.items():
+        for i,n in enumerate(nm):
+            for sg in (1,-1):
+                for k in range(1,last+1):
+                    L=M[k-1]-sg*X
+                    if sg*(c[i,k-1]-L)<=0: L=c[i,k-1]                      # already beyond: the order is placed at the last price
+                    if (lo[i,k]<L-through) if sg>0 else (h[i,k]>L+through):
+                        out.append((f,n,sg,k,sg*(c[i,13]-L)-sg*(M[13]-M[k]),sg*(c[i,13]-L),sg*(c[i,k]-L)-sg*(0),usd[i,k])); break
+    return pd.DataFrame(out,columns="f coin sg k hedged raw mark usd".split())
+def show(q,name):
+    w=q.groupby("f").hedged.mean(); u=q.groupby("f").raw.mean(); print(f"{name}: {len(q)} fills, {len(q)/q.f.nunique():.0f} a w-e; hedged {q.hedged.mean():+.0f}, w-e mean {w.mean():+.0f} dev {w.std():.0f} t {r.tstat(w):+.1f}; raw w-e {u.mean():+.0f} dev {u.std():.0f}; mark {q.mark.mean():+.0f}; >0 {(q.hedged>0).mean():.0%}; worst fill {q.hedged.min():+.0f}, worst w-e {w.min():+.0f}")
+if __name__=="__main__":
+    p,days=b.panel("learn"); W=weekbars(p,days)
+    for X in (100,150,200,300): show(fills(W,X),f"4 h, X {X}")
+    h=pd.read_parquet("data/xyz_1h_learn/candles.parquet"); h["b"]=h.t//B*B
+    z=h.sort_values("t").groupby(["coin","b"]).agg(o=("o","first"),h=("h","max"),l=("l","min"),c=("c","last"),v=("v","sum"),n=("n","sum")).reset_index().rename(columns={"b":"t"})
+    W2=weekbars(z,b.weekends("2026-06-12","2026-09-11")); show(fills(W2,200),"same 11 w-e from hourly, X 200")
+    q=fills(W,200); print(q.groupby("f").hedged.agg(["mean","count"]).round(0).T.to_string()); print(q.groupby("coin").hedged.agg(["sum","count"]).sort_values("sum").round(0).iloc[[0,1,2,3,-5,-4,-3,-2,-1]].T.to_string()); print("short, long",q.groupby("sg").hedged.agg(["mean","count"]).round(0).to_dict("index"))
+
+# --- rest1h.py (run from the repository's root; data/xyz_4h/seen.parquet and data/xyz_1h_learn/candles.parquet)
+"""LEARNING WEEKS ONLY (29 May to 11 September 2026), hourly candles. Resting orders over the closed week-end, requoted every hour at X from the contract's own Friday price moved by the middle contract; hedged at the END of the hour of the fill."""
+import sys; sys.path[:0]=["scripts","."]
+import numpy as np,pandas as pd,run_busy_weekend as b,run_late_hours as r
+H=3600*1000
+p=pd.read_parquet("data/xyz_1h_learn/candles.parquet"); px={c:g.set_index("t") for c,g in p.groupby("coin")}
+days=[f for f in b.weekends("2026-05-29","2026-09-11")]
+def week(f,exit_h=52):
+    s=int(pd.Timestamp(f).value//10**6)+24*H; idx=[s-H+k*H for k in range(0,exit_h+1)]   # bar 0 ends Fri 20:00 NY; bar 48 ends Sun 20:00
+    names=[c for c,g in px.items() if g.index.min()<=s-7*24*H and s-H in g.index and g.n.get(s-H,0)>0 and idx[-1] in g.index]
+    if len(names)<10: return None
+    f_=lambda k:np.stack([px[c][k].reindex(idx).to_numpy(float) for c in names])
+    C,Hi,Lo,V,N=map(f_,("c","h","l","v","n")); C=pd.DataFrame(C).ffill(axis=1).to_numpy(); Hi=np.where(np.isnan(Hi),C,Hi); Lo=np.where(np.isnan(Lo),C,Lo)
+    l=lambda a:1e4*np.log(a/C[:,:1]); c,h,lo=l(C),l(Hi),l(Lo); return names,c,h,lo,np.nan_to_num(V)*C,np.nan_to_num(N),np.median(c,0)
+W={f:week(f) for f in days}; W={f:w for f,w in W.items() if w}
+def fills(X,through=5,first=1,last=47,exit_k=52):
+    out=[]
+    for f,(names,c,h,lo,usd,n,M) in W.items():
+        for i,nm in enumerate(names):
+            for sg in (1,-1):                                  # +1 buy, -1 sell
+                for k in range(first,last+1):                  # bar k is hour k; quote from M[k-1]
+                    L=M[k-1]-sg*X
+                    if (lo[i,k]<L-through) if sg>0 else (h[i,k]>L+through):
+                        out.append((f,nm,sg,k,sg*(c[i,exit_k]-L)-sg*(M[exit_k]-M[k]),sg*(c[i,exit_k]-L),sg*(c[i,k]-L)-sg*0,usd[i,k],sg*(M[k]-M[k-1]),c[i,48]-M[48])); break
+    return pd.DataFrame(out,columns="f coin sg k hedged raw mark usd stale rel48".split())
+if __name__=="__main__":
+    print(len(W),"week-ends",[len(w[0]) for w in W.values()])
+    for X in (50,100,150,200,300,500):
+        q=fills(X); w=q.groupby("f").hedged.mean(); print(f"X {X:3d}: {len(q):4d} fills, {len(q)/len(W):.0f} a week-end; hedged {q.hedged.mean():+.0f} (median {q.hedged.median():+.0f}; week-end mean {w.mean():+.0f} t {r.tstat(w):+.1f}); unhedged {q.raw.mean():+.0f}; marked at the end of the hour of the fill {q.mark.mean():+.0f}; above zero {(q.hedged>0).mean():.0%}; worst {q.hedged.min():+.0f}; dollars traded in that hour, median {q.usd.median():.0f}, tenth {q.usd.quantile(.1):.0f}")
+    q=fills(150); print(q.groupby(pd.cut(q.k,[0,6,12,24,36,47])).hedged.agg(["mean","count"]).round(0).T.to_string()); print(q.groupby("sg").hedged.agg(["mean","count"]).round(0).T.to_string()); print(q.groupby("coin").hedged.agg(["sum","count","mean"]).sort_values("sum").round(0).iloc[[0,1,2,3,4,-6,-5,-4,-3,-2,-1]].to_string()); print(q.groupby("f").hedged.agg(["mean","count"]).round(0).T.to_string())
+    for th in (5,20,50): z=fills(150,through=th); print("through",th,len(z),round(z.hedged.mean(),1))
+
+# --- ctrl.py (run from the repository's root; data/xyz_4h/seen.parquet and data/xyz_1h_learn/candles.parquet)
+"""LEARNING PERIOD ONLY (1 May to 11 September 2026). Controls of the resting rule."""
+import sys; sys.path[:0]=["scripts",".","/tmp/claude-0/s/502728273239/scratchpad/conf"]
+import numpy as np,pandas as pd,run_busy_weekend as b,run_late_hours as r
+from rest4h import *
+p,days=b.panel("learn"); p=p[p.t<int(pd.Timestamp("2026-09-15").value//10**6)]; W=weekbars(p,days)
+show(fills(W,200),"week-end, X 200"); 
+for th in (20.,50.): show(fills(W,200,through=th),f"  through {th:.0f}")
+q=fills(W,200); top=q.groupby("coin").hedged.sum().nlargest(5).index; show(q[~q.coin.isin(top)],"  without the five best contracts "+",".join(top)); show(q.assign(hedged=q.hedged.clip(-400,400)),"  capped at 400")
+# weekdays: same 48 hours, starting Monday, Tuesday 20:00 New York
+for off,n in ((3,"Mon 20:00 to Wed 20:00"),(4,"Tue 20:00 to Thu 20:00")):
+    dd=[pd.Timestamp(f)+pd.Timedelta(days=off) for f in days if pd.Timestamp(f)<pd.Timestamp("2026-09-07")]
+    w=weekbars(p,dd)
+    for X in (200,300): show(fills(w,X),f"open market, {n}, X {X}")
+# inside the week-end: does the level at bar k come back before Sunday 20:00?
+rows=[]
+for f,(nm,c,h,lo,o,usd,M) in W.items():
+    R=c-M
+    for k in range(1,12): rows+= [(f,k,x,y-x,z-x) for x,y,z in zip(R[:,k],R[:,k+1],R[:,12])]
+z=pd.DataFrame(rows,columns="f k R nxt end".split()); 
+for lo_,hi_ in ((0,50),(50,100),(100,200),(200,400),(400,3000)):
+    g=z[(z.R.abs()>=lo_)&(z.R.abs()<hi_)]; s=-np.sign(g.R); print(f"|R| {lo_}-{hi_}: n {len(g)}, next 4 h gives back {(s*g.nxt).mean():+.1f} ({r.tstat((s*g.nxt).groupby(g.f).mean()):+.1f}), until Sunday {(s*g.end).mean():+.1f} ({r.tstat((s*g.end).groupby(g.f).mean()):+.1f})")
+
+# --- get1h.py, how the hourly candles were fetched: get1h.py data/xyz_1h_learn/candles.parquet 2026-05-27 2026-09-14
+import json,time,urllib.request,sys
+import pandas as pd
+out,a,b=sys.argv[1],sys.argv[2],sys.argv[3]
+at=lambda s:int(pd.Timestamp(s).value//10**6)
+names=list(pd.read_csv("experiments/xyzwknd_v1/universe.csv").coin); rows=[]
+for c in names:
+    q={"type":"candleSnapshot","req":{"coin":"xyz:"+c,"interval":"1h","startTime":at(a),"endTime":at(b)-1}}
+    for k in range(6):
+        try:
+            r=json.load(urllib.request.urlopen(urllib.request.Request("https://api.hyperliquid.xyz/info",json.dumps(q).encode(),{"Content-Type":"application/json"}),timeout=25)); break
+        except OSError: time.sleep(4*(k+1))
+    rows+=[(c,x["t"],float(x["o"]),float(x["h"]),float(x["l"]),float(x["c"]),float(x["v"]),int(x["n"])) for x in r]; time.sleep(.35)
+d=pd.DataFrame(rows,columns="coin t o h l c v n".split()); d.to_parquet(out,index=False); print(len(d),d.coin.nunique(),pd.to_datetime(d.t.min(),unit="ms"),pd.to_datetime(d.t.max(),unit="ms"))

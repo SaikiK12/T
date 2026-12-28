@@ -1,0 +1,12 @@
+{
+ "scripts/run_resting_lighter.py": "11723282eb0e676c3fa96c8d3efd997a93060d1afd50a07c0bd346f3eb1ae3fd",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_busy_weekend.py": "01ce59cd13bbaca8d657170cb0e49b4b0e75ecbb2a1545bfec19056dd8fb583d",
+ "scripts/run_late_hours.py": "3f8d44c894225fe3996a4144967d44343b8f498b391e179f7934b63d6fa96dc8",
+ "lab/carrylane.py": "12efdca302dfdbc1312dc7499a53de23af9276406e1934c547b9e8642622e895",
+ "experiments/ltwknd_v1/universe.csv": "a4d7d0f4dcca6a857c69ca620ce374f118fa70423f236de5b6fedff9bb42bc28",
+ "tests/test_run_resting_weekend.py": "a53f8e1b4748f541ed7f0f3a0152c0b8471ec05248615fb4c8e357077d7794a0",
+ "tests/test_run_resting_lighter.py": "81fbfb70604ea18e22b21e6052f195faea8aa0941dc73f82134560eb75aed674",
+ "experiments/resting_lighter_v1/results/cost.py": "6942fd0f592851e64d79e006c44d76bf1447f859874fdad7a3b1c5cea8b21b21",
+ "experiments/resting_lighter_v1/results/cost.txt": "64b36524be3fe81bd2f84253359ff5a3315c6811518691f8c3572c259b47d087"
+}
