@@ -2,7 +2,7 @@
 
 > **Si les sessions de Claude s'arrêtent :** ce qui continue seul, le calendrier et comment lire : [PASSATION.fr.md](guides/PASSATION.fr.md). Les verdicts de décembre en français : [LISEZMOI](reviews/december_reads/LISEZMOI.md).
 
-**Rewritten in place, never appended. Last rewrite: 2026-12-25 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
+**Rewritten in place, never appended. Last rewrite: 2026-12-28 by Claude, for "En bref" and the dates; sections 1, 2, 4 and 5 are of 2026-11-18 to 11-23.**
 - If this date is more than two weeks old, trust `registry/rounds.csv` and `python scripts/lane_census.py` over this
   page.
 - Why this page exists: [reviews/stepback_20261116.md](reviews/stepback_20261116.md). The plan it follows:
@@ -17,6 +17,12 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **28-12-2026, laisser des ordres attendre pendant que New York est fermé (R1422, R1423, R1424 lus ; [fiche B8](STRATEGY_BOOK.md)) : le plus fort gain mesuré ici sur des dates que la règle n'avait pas vues. Pas de mise.**
+  - **La règle :** tout le week-end, un achat 2 % sous le prix juste, une vente 2 % au-dessus ; tout fermé lundi avant 4 h (heure universelle).
+  - **Trois lectures uniques, trois fois oui :** trade.xyz sur 26 week-ends jamais vus par la règle (+1,7 % du capital par week-end après frais), Lighter sur les mêmes (+1,2 %), sept week-ends de jours fériés jamais lus (+1,8 %).
+  - **Ce qui n'est pas prouvé :** que nos ordres seraient servis à leur place dans la file, et que le gain survive à Bruce ATS (actions cotées le week-end depuis le 11 décembre).
+  - **La suite ([R1425](../experiments/resting_fwd/PREREG.md)) :** la même idée avec un seul achat et une seule vente à la fois, lue une fois le 8 juin 2027 sur 23 fermetures à venir. Chance écrite : 43 % (le critique dit 38 %).
+- **28-12-2026, notre formule « moins d'argent sur les contrats très échangés » (R1421, [résultat](../experiments/busy_weekend_v1/FINDINGS.md)) : n'aide pas.** Le nombre d'échanges ne dit pas si un écart est une nouvelle ou une poussée.
 - **25-12-2026, dix actions que le test principal du week-end avait laissées de côté (R1419, [résultat](../experiments/late_hours_v1/FINDINGS.md)) : le retour y est aussi, mais les frais en mangent les deux tiers et il n'a rien donné sur les cinq derniers week-ends.** Pas de mise.
   - **Jamais lues avant, mai à octobre 2026 :** +0,56 % par week-end avant frais, +0,20 % après (non établi). Presque tout vient des achats.
   - **Attention pour le pari principal :** la règle testée a presque tout perdu de son gain depuis la mi-septembre : +0,02 % par week-end après frais sur huit week-ends, contre +0,29 % de mai à début septembre. Huit week-ends, c'est trop peu pour dire si c'est une pause ou la fin ([par mois](../experiments/late_hours_v1/results/by_month.txt)).
@@ -397,6 +403,7 @@
 | 2027-02-09, 05-11, 08-10 | Week-end books on recorded prices: R1404 near-twins `python scripts/run_twin_fwd.py look 1\|2\|3`; R1408 leveraged funds `python scripts/run_fund_weekend_fwd.py look 1\|2\|3`; R1406 two clocks `python scripts/run_two_clocks_fwd.py look 2` (02-09), `look 3` (05-11) |
 | **after the week-ends of 2027-04-23, 06-04, 08-27** | R1416, the main week-end bet: read trade.xyz's list of changes, write `opening.csv` if the public can trade shares at week-ends, then `python scripts/run_xyzbal_fwd2.py look` ([PREREG](../experiments/xyzbal_fwd2/PREREG.md)). After its last word: R1420 `python scripts/run_home_shut.py look` |
 | about 2027-03 and end of June (12, then 24 trades) | R1418, copper alone: `python scripts/run_copper_fwd.py count`, then `look 1\|2` |
+| from 2027-06-08, once | R1425, one waiting purchase and one waiting sale at week-ends, after R1416's look of 4 June: `python scripts/run_resting_fwd.py look` |
 | from 2027-06-01 and 2027-08-31 | R1411, the week-end books added up, only after R1416, R1404 and R1408 have read: `python scripts/run_weekend_pool.py look 1\|2` |
 | at 20, then 45 large events | R1412, large token unlocks: `python scripts/run_unlock_large.py count`, once a month, then `look 1\|2` |
 | 2027-07-05 and 2028-04-05 | R599, four small books on the same money, after R569, R574, R593 and R597: `python scripts/run_four_books.py look 1\|2` |

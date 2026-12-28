@@ -25,14 +25,14 @@
 Skew of the 42 together +0.9, best month 27% of the total, every month from December to November above zero. Forecasts: PAYS 0.28, yes; LOSES 0.23, no; more than the main bet 0.50, yes.
 
 ## What the critic tried ([programs](results/critic/))
-- **Made-up prices without any return** (one-minute random walks, fat tails, real numbers of trades): the program gives −29 to +5 bp and PAYS 0 to 7% of the time while half the spread is under 30 bp. A half-spread of 100 bp would fake the whole result. In the data the last trade before the exit and the next one differ by 10 bp on average: at most 8 of the 169 bp can come from there.
+- **Made-up prices without any return** (one-minute random walks, fat tails, real numbers of trades): the program gives −29 to +5 bp and PAYS 0 to 7% of the time while half the spread is 30 bp or less. At 60 bp: +78 and PAYS 70% of the time; a half-spread of 100 bp would fake the whole result. In the data the last trade before the exit and the next one differ by 10 bp on average: at most 8 of the 169 bp can come from there.
 - **Real candles with the direction of each four-hour bar drawn at random:** +69 bp on average and PAYS 46% of the time, at or above +169 in 0.7%. So **the word alone proves little; the size does.** Part of the gain is made inside the bar of the fill: a price runs past the order and comes back within four hours.
 - **The exit:** next trade after 04:00 +170; the worse of the two +163; at 25 bp of cost +135; Monday 00:00 +149; 08:00 +188.
 - **Money at the fill** ([output](results/fine.txt)): on hourly candles 188 of 192 autumn fills had more than 300 dollars traded in the hour that passed the order, 180 more than 3,000. None is missing on the finer candles.
 
 ## What is weak, largest first
 1. **Margin of waiting orders: not known.** Hyperliquid writes that margin is checked "on the opening of a new order, and again for the resting side at the matching" ([page](https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/order-book.md)) and that an order can be "canceled because insufficient margin to fill" ([page](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint.md)). Whether waiting orders add up is written nowhere we found. If they do: +141 with 66 orders at 10 times leverage, +83 with 33 at 5 times.
-2. **Leverage per contract.** At 10 times, isolated, a contract is liquidated about 5% away: 35 of 319 fills went that far, and the account falls to about +82. Use 5 times.
+2. **Leverage per contract.** At 10 times, isolated, a contract is liquidated about 5% away: 35 of 319 fills went that far, and the account falls to about +82 (the most this can cost, since the platform uses its own reference price). Use 5 times.
 3. **Three week-ends make 45%.** 16 October alone 22%: 34 purchases in one bar, one bet.
 4. **All one way.** Nothing in the rule stops nineteen purchases in a falling market. A limit on the difference between purchases and sales is the first repair to test.
 5. **Sunday 20:00 to 24:00 UTC loses** (95 fills, −24 bp each). Seen after the read: not a reason to change the rule.
@@ -42,5 +42,5 @@ Skew of the 42 together +0.9, best month 27% of the total, every month from Dece
 
 ## What it changes
 - The dossier's rung d is climbed: **the push is given back during the week-end, not only on Sunday evening.** That may be why the Sunday order has earned so little since September while this one has not (a reading, not a test).
-- The critic's chances for January 2027 on: above cash 78%, above half of what was read 42%.
-- Next: seven long week-ends never read (R1424), then the forward page.
+- The critic's chances for January 2027 on: above cash 78%, above half of what was read 42%, if every order can stand; otherwise about 70% and 20%.
+- Then: seven long week-ends never read ([R1424](../resting_holiday_v1/FINDINGS.md): PAYS), and the forward page with one order a side ([R1425](../resting_fwd/PREREG.md)), which needs no answer on margin.

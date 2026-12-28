@@ -156,6 +156,15 @@
 | **S'essouffle-t-il ?** ([par mois](../experiments/late_hours_v1/results/by_month.txt)) | la règle de ce test, après coûts : +29 pb par week-end de mai au 11 septembre, +2 sur les huit suivants (écart −27, erreur 17 ; relu par un critique). Pas tranché : février était aussi pauvre, et la date de coupure a été choisie après avoir vu les chiffres |
 | Dossier | [le retour du week-end](methods/calendar_weekend.md) |
 
+### B8. trade.xyz, ordres en attente pendant que New York est fermé (R1422, R1423, R1424 historiques ; R1425 papier)
+- **Par jour, sur 2 000 €, prix passés, après frais :** 4,2 € sur 26 week-ends que la règle n'avait jamais vus (cash 0,24 €) ; 2,4 € l'hiver dernier, 8,1 € depuis la mi-septembre ; 4,5 € sur sept week-ends de jours fériés jamais lus ; 2,9 € avec la même règle sur Lighter. Pire week-end −50 €, 85 % au-dessus de zéro, asymétrie +0,9, meilleur mois 27 % du total. **Pas de mise :** aucun ordre à nous n'a jamais attendu dans cette file.
+- **Règle lue :** du samedi 0 h au lundi 0 h (heure universelle), un achat 2 % sous le prix juste et une vente 2 % au-dessus sur chaque contrat ; prix juste = le prix de vendredi déplacé comme le contrat du milieu ; ordres replacés toutes les quatre heures ; tout fermé avant lundi 4 h.
+- **Règle gardée pour la suite ([R1425](../experiments/resting_fwd/PREREG.md)) :** un seul achat et une seule vente en attente à la fois, sur les deux contrats les plus proches d'être servis, comptés en pas habituels de quatre heures et non en pour cent. 30 % du capital par ligne, levier 5, donc 6 % perdus au plus par ligne. Jamais plus d'une ligne d'un même côté.
+- **Pourquoi cela paierait :** quelqu'un de pressé un samedi trouve peu de monde en face, parce que personne ne peut se couvrir. Il paie celui qui attend. Le même ordre perd quand New York est ouvert (non établi : t −1,7 au plus).
+- **Maillon faible :** la place dans la file, que des bougies ne montrent pas ; Bruce ATS qui cote les actions tout le week-end depuis le 11 décembre ; un gain par ordre qui baisse depuis l'hiver.
+- **Réponse :** une seule lecture le 8 juin 2027, sur 23 fermetures à venir. Chance écrite : 43 % (le critique dit 38 %).
+- **Dossier :** [le retour du week-end](methods/calendar_weekend.md).
+
 ### B4. trade.xyz, deux marchés presque jumeaux (R1402 historique ; R1404 papier)
 - **Par jour, sur 2 000 € :** 0,54 € (erreur 0,80) avec des paires pour 5 fois la somme, sur 26 week-ends jamais lus ; cash 0,24 €. Pire week-end −95 €, avril 2026 fait 62 % du total, asymétrie −1,7. **Indécis, pas de mise.** La fiche ne garde que les quatre paires dont les marchés ferment encore, un choix fait après la lecture.
 - **Règle :** S&P 500 contre Nasdaq, pétrole américain contre Brent, platine contre palladium, euro contre yen. Le dimanche à 16 h de New York, si l'écart depuis vendredi vaut deux fois les frais : acheter celui qui a pris du retard, vendre celui qui a pris de l'avance ; tout fermer à 20 h. La réouverture est à 18 h (17 h pour les monnaies).

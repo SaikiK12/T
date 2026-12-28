@@ -1,0 +1,147 @@
+# ===== cap.py
+"""DESIGN of the forward page, on the 42 week-ends already read: limits on one-sidedness, and the worst scenario each leaves."""
+import sys; sys.path[:0]=["scripts","."]
+import numpy as np,pandas as pd,run_busy_weekend as busy,run_resting_weekend as r
+from lab import money
+Q=[];W=[]
+for part in ("learn","ask"):
+    p,days=busy.panel(part); w=r.panel(p,days); Q.append(r.fills(w)); W+=sorted(w)
+q=pd.concat(Q).sort_values(["friday","bar","coin","side"]); W=sorted(W)
+def acc(q,share,most,net):
+    out={}
+    for f,g in q.groupby("friday"):
+        n=s=0; v=0.
+        for x in g.itertuples():
+            if n>=most or abs(s+x.side)>net: continue
+            n+=1; s+=x.side; v+=share*(x.bare-7.85)
+        out[f]=v
+    return pd.Series(out).reindex(W,fill_value=0.)
+for share,most,net in ((.15,19,99),(.15,19,10),(.15,19,6),(.10,28,99),(.10,28,10),(.10,28,7),(.10,28,5),(.05,57,99),(.05,57,14),(.05,57,10)):
+    a=acc(q,share,most,net); crash=min(net,most)*share*.10; d=money.decide(a.to_numpy()/1e4,max(crash,.02)); print(r.line(f"{share} each, {most} at most, {net} net",a)[:175],"| all one way and 10% against:",f"-{crash:.0%}","money rule t",round(d["t"],2))
+# ===== lines.py
+"""DESIGN on the 49 closures already read: if waiting orders do tie up margin, how much of the gain do the N orders nearest to being filled keep? Nearest = distance from the last price to the order, over the contract's usual four-hour move against the middle one (28 days before)."""
+import sys; sys.path[:0]=["scripts","."]
+import numpy as np,pandas as pd,run_busy_weekend as busy,run_resting_weekend as r,run_resting_holiday as H,run_late_hours as late
+from lab import money
+P,days=busy.panel("ask"); L=busy.panel("learn")[1]
+wide=P.pivot_table(index="t",columns="coin",values="c"); lr=np.log(wide).diff()*1e4; rel=lr.sub(lr.median(axis=1),axis=0).abs()
+clos=[(pd.Timestamp(f)+pd.Timedelta(days=1),12) for f in list(L)+list(days)]+[(pd.Timestamp(d),18) for d in H.SHUT.values()]; clos.sort()
+W={s:H.panel(P,s,b) for s,b in clos}
+def usual(s,names):
+    t=int(s.value//10**6); x=rel.loc[t-28*6*r.BAR:t-r.BAR]; return x[names].mean().to_numpy()
+U={s:usual(s,w[0]) for s,w in W.items()}
+def run(lines=None,share=.15,most=19,net=99,rank="near",liq=None,cost=7.85,away=200.,seed=0):
+    out={}; nf=0; rng=np.random.default_rng(seed)
+    for s,(names,c,h,lo,m) in W.items():
+        n,end=len(names),c.shape[1]-1; open_={}; done=set(); pos=[]; v=0.; k_=S=0
+        for k in range(1,end):
+            L=[]                                                                    # the orders of this bar
+            for i in range(n):
+                for sd in (1,-1):
+                    if (i,sd) in done: continue
+                    at=m[k-1]-sd*away
+                    if sd*(c[i,k-1]-at)<=0: at=c[i,k-1]
+                    d=sd*(c[i,k-1]-at); L.append(((d/U[s][i] if U[s][i]>0 else 9e9) if rank=="near" else rng.random(),i,sd,at))
+            L.sort(key=lambda x:x[0]); room=lines-len(pos) if lines else len(L)     # a filled order keeps its margin
+            for _,i,sd,at in sorted(L[:max(room,0)],key=lambda x:(names[x[1]],x[2])):
+                if sd*((lo if sd>0 else h)[i,k]-at)<-5:
+                    if len(pos)>=most or abs(S+sd)>net: continue
+                    done.add((i,sd)); S+=sd; bare=sd*(c[i,end]-at)
+                    if liq:
+                        adv=max((at-lo[i,k:end+1]).max() if sd>0 else (h[i,k:end+1]-at).max(),0); bare=-liq*4/3 if adv>=liq else bare
+                    pos.append(bare); v+=share*(bare-cost)
+        out[s]=v; nf+=len(pos)
+    return pd.Series(out),nf
+if __name__=="__main__":
+    print("check, rule of R1422 on the 49:",r.line("",run()[0])[60:]); 
+    for net in (99,6):
+        for lines in (None,66,33,20):
+            a,nf=run(lines,net=net,liq=1500 if lines!=66 else None); print(r.line(f"net {net}, {lines or 'all'} orders, 5x ({nf} fills)",a)[:170],"| money rule at 15%:",round(money.decide(a.to_numpy()/1e4,.15)["t"],2))
+    a,nf=run(33,net=6,liq=1500,rank="random"); print(r.line(f"net 6, 33 orders at random ({nf} fills)",a)[:170])
+# ===== side.py
+"""DESIGN on the 49 closures already read: at most K waiting orders a side LESS what is already filled that way, so that even if every order is filled at once the book is never more than K one way. No fast program, no margin question."""
+import sys; sys.path[:0]=["/tmp/claude-0/s/502728273239/scratchpad/fwd","scripts","."]
+import numpy as np,pandas as pd
+import lines as L, run_resting_weekend as r
+from lab import money
+V={}
+def vol(s,names,end):
+    t0=int(s.value//10**6)-r.BAR; g=L.P[(L.P.t>=t0)&(L.P.t<=t0+end*r.BAR)]; x=(g.assign(d=g.v*g.c).pivot_table(index="coin",columns="t",values="d")).reindex(index=names,columns=[t0+k*r.BAR for k in range(end+1)]); return x.fillna(0).to_numpy()
+for s,(names,c,*_ ) in L.W.items(): V[s]=vol(s,names,c.shape[1]-1)
+def run(K,share=.15,most=99,cost=7.85,away=200.,liq=1500,minv=3000,rank="near",seed=0,through=5):
+    out={};nf=0;big=0;rng=np.random.default_rng(seed);used=[]
+    for s,(names,c,h,lo,m) in L.W.items():
+        n,end=len(names),c.shape[1]-1;done=set();S=0;N=0;v=0.
+        for k in range(1,end):
+            fl=[]
+            for sd in (1,-1):
+                o=[]
+                for i in range(n):
+                    if (i,sd) in done: continue
+                    at=m[k-1]-sd*away
+                    if sd*(c[i,k-1]-at)<=0: at=c[i,k-1]
+                    d=sd*(c[i,k-1]-at); u=L.U[s][i]; o.append((d/u if u>0 else 9e9,names[i],i,at) if rank=="near" else (rng.random(),names[i],i,at))
+                o.sort(); room=max(K-sd*S,0)
+                for _,nm,i,at in o[:room]:
+                    if sd*((lo if sd>0 else h)[i,k]-at)<-through and V[s][i,k]>=minv: fl.append((nm,sd,i,at))
+            for nm,sd,i,at in sorted(fl):
+                if N>=most: break
+                done.add((i,sd));N+=1;S+=sd;bare=sd*(c[i,end]-at)
+                adv=max((at-lo[i,k:end+1]).max() if sd>0 else (h[i,k:end+1]-at).max(),0)
+                if liq and adv>=liq: bare=-liq*4/3
+                v+=share*(bare-cost)
+        out[s]=v;nf+=N;used.append(N)
+    return pd.Series(out),nf,max(used)
+if __name__=="__main__":
+    for K,share in ((4,.15),(6,.15),(8,.15),(10,.15),(6,.25),(8,.20),(10,.10),(15,.10)):
+        a,nf,mx=run(K,share); crash=K*share*.10
+        print(r.line(f"{K} a side, {share} each ({nf} fills, most {mx})",a)[:168],f"| -{crash:.0%} if all one way and 10% against; money t",round(money.decide(a.to_numpy()/1e4,max(crash,.05))["t"],2))
+    for k in (dict(cost=15.7),dict(through=20),dict(rank="random"),dict(away=300.),dict(minv=30000)):
+        a,nf,mx=run(6,**k); print(r.line(f"6 a side, {k} ({nf})",a)[:168])
+    a,_,_=run(6); fresh=a[(a.index<"2026-05-01")|(a.index>"2026-09-12")]; print(r.line("6 a side, 26+4 week-ends outside the learning ones",fresh)[:168]); print(a.groupby(a.index.strftime("%Y-%m")).mean().round().to_dict()); print("skew",round(a.skew(),2))
+# ===== both.py
+"""DESIGN, 49 closures already read, two books (half of the money on each): choice of K, and the power of the money rule on 23 closures."""
+import sys; sys.path[:0]=["/tmp/claude-0/s/502728273239/scratchpad/fwd","scripts","."]
+import numpy as np,pandas as pd
+import lines as L, side, run_resting_weekend as r, run_resting_holiday as H
+from lab import money
+X=L.W; PX=L.P; VX=side.V; UX=L.U
+# Lighter, same closures
+PL=pd.read_parquet("data/lighter_4h/bars.parquet"); print(PL.columns.tolist(),len(PL))
+import run_resting_lighter as RL
+def switch(P,W,V,U): L.P,L.W,side.V,L.U=P,W,V,U
+p=PL[PL.v>0] if "v" in PL else PL
+wide=p.pivot_table(index="t",columns="coin",values="c").sort_index(); lr=np.log(wide).diff()*1e4; L.rel=lr.sub(lr.median(axis=1),axis=0).abs()
+if "n" not in p: p=p.assign(n=1)
+WL={}
+for s,b in L.clos:
+    try: w=H.panel(p,s,b)
+    except ValueError: continue
+    if len(w[0])>=5: WL[s]=w
+UL={s:L.usual(s,w[0]) for s,w in WL.items()}; L.P=p; VL={s:side.vol(s,w[0],w[1].shape[1]-1) for s,w in WL.items()}
+print("Lighter closures with 5 contracts or more:",len(WL),"of",len(L.clos))
+rng=np.random.default_rng(1425); idx=pd.DatetimeIndex([s for s,_ in L.clos])
+for K in (1,2,3,4,6):
+    switch(PX,X,VX,UX); a=side.run(K,most=33)[0].reindex(idx,fill_value=0.)
+    switch(p,WL,VL,UL); b,nf,mx=side.run(K,most=33); b=b.reindex(idx,fill_value=0.)
+    h=(a+b)/2; crash=K*.15*.20; x=h.to_numpy()/1e4; pw={}
+    for s in (1,.5,.25,0):
+        y=rng.choice(x-x.mean()*(1-s),(1500,23)); pw[s]=np.mean([money.decide(v,crash)["pass"] for v in y]).round(2)
+    fresh=h[(h.index<"2026-05-01")|(h.index>"2026-09-12")]
+    print(f"K={K} worst -{crash:.0%} xyz {a.mean():+.0f} lighter {b.mean():+.0f} ({nf} fills, most {mx}) corr {a.corr(b):.2f} | half each {r.line('',h)[60:210]} | fresh 33: {fresh.mean():+.0f} | money t on 49: {money.decide(x,crash)['t']:.2f} | money rule on 23 closures, gain kept 100/50/25/0%: {pw}")
+# ===== k1.py
+import sys; sys.path[:0]=["/tmp/claude-0/s/502728273239/scratchpad/fwd","scripts","."]
+import io,contextlib,numpy as np,pandas as pd
+with contextlib.redirect_stdout(io.StringIO()): import both as B
+import side,run_resting_weekend as r; from lab import money
+rng=np.random.default_rng(7)
+def pw(h,crash,n):
+    x=h.to_numpy()/1e4; return {s:float(np.mean([money.decide(v,crash)["pass"] for v in rng.choice(x-x.mean()*(1-s),(1500,n))]).round(2)) for s in (1,.5,.25,0)}
+B.switch(B.PX,B.X,B.VX,B.UX)
+for K,sh in ((1,.15),(1,.30),(2,.15),(2,.30),(3,.15)):
+    a,nf,mx=side.run(K,share=sh,most=int(5/sh)); f=a[(a.index<"2026-05-01")|(a.index>"2026-09-12")]; c=K*sh*.2
+    print(f"xyz K={K} share {sh} ({nf} fills, most {mx}) worst -{c:.0%}:",r.line("",a)[60:215],"| fresh 33:",r.line("",f)[75:120],"| money t",round(money.decide(a.to_numpy()/1e4,c)["t"],2),"23:",pw(a,c,23),"36:",pw(a,c,36))
+for lab,kw in (("cost twice",dict(cost=15.7)),("20 bp beyond",dict(through=20)),("30,000 $",dict(minv=30000)),("300 bp away",dict(away=300.)),("150 bp",dict(away=150.)),("random choice",dict(rank="random"))):
+    a,nf,_=side.run(1,share=.15,**kw); print(f"K=1 {lab} ({nf})",r.line("",a)[60:180])
+q=[side.run(1,share=.15,rank="random",seed=i)[0].mean() for i in range(20)]; print("random orders, 20 draws: mean",np.mean(q).round(),"max",np.max(q).round())
+a=side.run(1)[0]; print("by month",a.groupby(a.index.strftime("%Y-%m")).mean().round().to_dict()); print("last 8 plain",a.iloc[-8:].round().tolist())

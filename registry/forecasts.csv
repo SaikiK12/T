@@ -964,3 +964,6 @@ F877,resolve,R1423-pays,2026-12-28T14:03Z,,,experiments/resting_lighter_v1/resul
 F878,resolve,R1423-loses,2026-12-28T14:03Z,,,experiments/resting_lighter_v1/results/read.txt,0,
 F879,resolve,R1424-pays,2026-12-28T14:03Z,,,experiments/resting_holiday_v1/results/read.txt,1,
 F880,resolve,R1424-loses,2026-12-28T14:03Z,,,experiments/resting_holiday_v1/results/read.txt,0,
+F881,forecast,R1425-pays,2026-12-28T14:12Z,"R1425: 23 closures from 1 January to 4 June 2027, the account's mean after costs is above zero at the one-sided 5% bar (PAYS)",0.43,experiments/resting_fwd/PREREG.md,,the critic says 0.38
+F882,forecast,R1425-loses,2026-12-28T14:12Z,R1425: its mean is zero or less (LOSES),0.16,experiments/resting_fwd/PREREG.md,,
+F883,forecast,R1425-money,2026-12-28T14:12Z,R1425: lab.money.decide passes with an imagined worst closure of 12% on the day of the look,0.04,experiments/resting_fwd/PREREG.md,,

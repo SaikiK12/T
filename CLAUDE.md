@@ -430,7 +430,7 @@ not to add process.
      A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
      decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
      fix of R549 valued two normalised contracts at zero). Every harness that certifies a runner first returns an
-     answer known in advance: a wrapper reproduces the runner's published numbers (L118), a mutation check passes the
+     answer known in advance: a wrapper reproduces the runner's published numbers (L118), a rule filled on highs and lows says no on made-up prices without any return (L173: real bars with their direction drawn at random said yes 46% of the time), a mutation check passes the
      unmutated copy and catches a planted break (L161), a power simulation matches one scenario computed by hand (L122: my mutation check counted import
      failures as kills, and my simulated 5-minute marks drifted after day 1). Before a run-once freeze, mutate each
      formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass

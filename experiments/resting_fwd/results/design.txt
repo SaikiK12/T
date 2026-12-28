@@ -1,0 +1,77 @@
+The 49 closures already read, 5 December 2025 to 8 November 2026, with the frozen program:
+word (decides): PAYS
+money rule with an imagined worst closure of 12%: PASS (t 3.42, stake 1.00, worst 12.0%)
+49 closures, 265 fills, 72% above zero, skew +1.0
+one order a side, trade.xyz                                 49 week-ends: +195.6 bp (t +4.76, deviation 287), above zero 80%, worst -557, best +1097, without the best +176.8; +4.82 euros a day on 2,000
+  costs twice                                               49 week-ends: +182.8 bp (t +4.54, deviation 282), above zero 78%, worst -571, best +1075, without the best +164.3; +4.51 euros a day on 2,000
+  filled only 20 bp beyond                                  49 week-ends: +151.1 bp (t +4.29, deviation 246), above zero 78%, worst -536, best +1109, without the best +131.2; +3.73 euros a day on 2,000
+  three orders a side                                       49 week-ends: +244.5 bp (t +4.88, deviation 350), above zero 84%, worst -491, best +1326, without the best +221.9; +6.03 euros a day on 2,000
+  without its five best contracts (EWZ, HIMS, QNT, CBRS, USAR)  49 week-ends: +133.5 bp (t +4.07, deviation 230), above zero 76%, worst -620, best +843, without the best +118.7; +3.29 euros a day on 2,000
+  first half of the closures                                24 week-ends: +104.2 bp (t +3.88, deviation 132), above zero 79%, worst -143, best +473, without the best +88.2; +2.57 euros a day on 2,000
+  second half                                               25 week-ends: +283.3 bp (t +3.89, deviation 364), above zero 80%, worst -557, best +1097, without the best +249.4; +6.99 euros a day on 2,000
+one order a side, Lighter                                   49 week-ends:  +72.3 bp (t +2.80, deviation 181), above zero 55%, worst -602, best +634, without the best +60.6; +1.78 euros a day on 2,000
+  its best line, EWZ on 2026-10-24: +2549 bp; the mean without it +180
+  2025-12-06  1 fills, account   +96
+  2025-12-13  0 fills, account    +0
+  2025-12-20  2 fills, account   +98
+  2025-12-27  1 fills, account    +9
+  2026-01-03  5 fills, account  +252
+  2026-01-10  1 fills, account   +70
+  2026-01-17  1 fills, account   +99
+  2026-01-24  0 fills, account    +0
+  2026-01-31  1 fills, account  -143
+  2026-02-07  7 fills, account  +473
+  2026-02-14  5 fills, account  +198
+  2026-02-21  1 fills, account    -7
+  2026-02-28  7 fills, account  +179
+  2026-03-07  5 fills, account   +64
+  2026-03-14  3 fills, account   +73
+  2026-03-21  1 fills, account   -34
+  2026-03-28  1 fills, account   +44
+  2026-04-03  1 fills, account  +135
+  2026-04-11  2 fills, account  +137
+  2026-04-18  7 fills, account  +335
+  2026-04-25  1 fills, account   +13
+  2026-05-02  2 fills, account    +2
+  2026-05-09  6 fills, account  +228
+  2026-05-16 10 fills, account  +183
+  2026-05-23 14 fills, account   +91
+  2026-05-30  6 fills, account  -557
+  2026-06-06 14 fills, account  +908
+  2026-06-13 11 fills, account  +918
+  2026-06-19 12 fills, account  +582
+  2026-06-27  6 fills, account  +419
+  2026-07-03 14 fills, account  +469
+  2026-07-11  9 fills, account   +89
+  2026-07-18  9 fills, account  +425
+  2026-07-25 11 fills, account  +245
+  2026-08-01 13 fills, account  +157
+  2026-08-08  4 fills, account  +202
+  2026-08-15  1 fills, account    -0
+  2026-08-22 10 fills, account  +466
+  2026-08-29  5 fills, account  +288
+  2026-09-05  9 fills, account  +353
+  2026-09-12  9 fills, account  -122
+  2026-09-19  7 fills, account  +178
+  2026-09-26  4 fills, account  +205
+  2026-10-03  3 fills, account   -74
+  2026-10-10  2 fills, account  +137
+  2026-10-17  5 fills, account  +612
+  2026-10-24  9 fills, account +1097
+  2026-10-31  3 fills, account  -127
+  2026-11-07  4 fills, account  +119
+outside the 16 that chose the 200 bp                        33 week-ends: +173.7 bp (t +4.02, deviation 248), above zero 79%, worst -143, best +1097, without the best +144.9; +4.28 euros a day on 2,000
+by month {'2025-12': 50.0, '2026-01': 56.0, '2026-02': 211.0, '2026-03': 37.0, '2026-04': 155.0, '2026-05': -11.0, '2026-06': 707.0, '2026-07': 307.0, '2026-08': 222.0, '2026-09': 154.0, '2026-10': 329.0, '2026-11': 119.0} best month's share 0.3
+fills by bar {1: {'size': 9.0, 'mean': 81.0}, 2: {'size': 22.0, 'mean': 105.0}, 3: {'size': 28.0, 'mean': 222.0}, 4: {'size': 27.0, 'mean': 200.0}, 5: {'size': 20.0, 'mean': 124.0}, 6: {'size': 27.0, 'mean': 112.0}, 7: {'size': 19.0, 'mean': 119.0}, 8: {'size': 15.0, 'mean': 174.0}, 9: {'size': 17.0, 'mean': 18.0}, 10: {'size': 24.0, 'mean': 132.0}, 11: {'size': 18.0, 'mean': 151.0}, 12: {'size': 28.0, 'mean': 82.0}, 13: {'size': 2.0, 'mean': 74.0}, 14: {'size': 2.0, 'mean': 37.0}, 15: {'size': 3.0, 'mean': -136.0}, 16: {'size': 3.0, 'mean': 190.0}, 17: {'size': 1.0, 'mean': 95.0}}
+lines lost whole 1 largest contract {'PURRDAT': 16, 'CBRS': 14, 'MSTR': 11}
+23 closures, gain kept 1 PAYS 0.96 LOSES 0.0 money rule at 12% 0.31
+23 closures, gain kept 0.7 PAYS 0.77 LOSES 0.01 money rule at 12% 0.05
+23 closures, gain kept 0.5 PAYS 0.48 LOSES 0.04 money rule at 12% 0.01
+23 closures, gain kept 0.25 PAYS 0.17 LOSES 0.22 money rule at 12% 0.0
+23 closures, gain kept 0 PAYS 0.02 LOSES 0.51 money rule at 12% 0.0
+36 closures, gain kept 1 PAYS 1.0 LOSES 0.0 money rule at 12% 0.82
+36 closures, gain kept 0.7 PAYS 0.91 LOSES 0.0 money rule at 12% 0.35
+36 closures, gain kept 0.5 PAYS 0.68 LOSES 0.02 money rule at 12% 0.11
+36 closures, gain kept 0.25 PAYS 0.24 LOSES 0.14 money rule at 12% 0.01
+36 closures, gain kept 0 PAYS 0.04 LOSES 0.51 money rule at 12% 0.0
+correlation with the unchanged rule of R1422: 0.72

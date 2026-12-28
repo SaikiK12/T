@@ -1,0 +1,6 @@
+0: 60 worlds, fills 445, mean account -58 (sd of the 49-mean 32) | PAYS on 23: any 0.00, last 23 0.00, mean of last 23 -69 | P(49-mean>=202) 0.000
+10: 60 worlds, fills 463, mean account -45 (sd of the 49-mean 34) | PAYS on 23: any 0.01, last 23 0.00, mean of last 23 -53 | P(49-mean>=202) 0.000
+20: 60 worlds, fills 481, mean account -34 (sd of the 49-mean 35) | PAYS on 23: any 0.01, last 23 0.02, mean of last 23 -41 | P(49-mean>=202) 0.000
+30: 60 worlds, fills 501, mean account -17 (sd of the 49-mean 36) | PAYS on 23: any 0.04, last 23 0.02, mean of last 23 -16 | P(49-mean>=202) 0.000
+60: 60 worlds, fills 582, mean account +81 (sd of the 49-mean 40) | PAYS on 23: any 0.44, last 23 0.45, mean of last 23 +100 | P(49-mean>=202) 0.000
+flip: 400 worlds, fills 329, mean account -17 (sd of the 49-mean 35) | PAYS on 23: any 0.03, last 23 0.01, mean of last 23 -42 | P(49-mean>=202) 0.000

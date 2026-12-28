@@ -1,0 +1,15 @@
+{
+ "scripts/run_resting_fwd.py": "2bb1ebaf2c08f7b5c32b2ada3560b725596a74f35e4dbb8eac299c365793a558",
+ "scripts/run_resting_holiday.py": "5575f402117f8d7284496e22742a440b9d8e56e96c397f8d98f88432dae4fa98",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_resting_lighter.py": "11723282eb0e676c3fa96c8d3efd997a93060d1afd50a07c0bd346f3eb1ae3fd",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "lab/sessions.py": "831fe1dfa2c794bc0467137bb10f9395895ecddecfffcbc860b2c6273faae18d",
+ "lab/money.py": "3acc737ed2a0018db082d37deb16b41df56c9658d4da7a92e31561526d544c28",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "experiments/ltwknd_v1/universe.csv": "a4d7d0f4dcca6a857c69ca620ce374f118fa70423f236de5b6fedff9bb42bc28",
+ "tests/test_run_resting_fwd.py": "3631aa4c07b68a22caa3ebfc4c9c6c9ce77e4b0866cb6912ee1e4f1d301d7211",
+ "experiments/resting_fwd/results/design.txt": "85b53e479832a4361192a950034f75e1d047707213b0b77ea6e5571421afde35",
+ "experiments/resting_fwd/results/tries.py.txt": "0876361adac3060fa9cbee14bdfd9f84f23cd7a57d8de50f5db830d6505496fe",
+ "experiments/resting_fwd/results/tries.txt": "b704ceba32eb9390eb73e68be74f4d91bbd2271fff0ab5507259370c9bdddebf"
+}
