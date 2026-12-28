@@ -1,0 +1,61 @@
+name: Lighter quoters recorder (Claude)
+# Who rests orders on Lighter's rewarded markets, how near the best price, and what their fills were worth afterwards,
+# hour by hour, on the data branch claude/lighter-quoters-data (scripts/record_lighter_quoters.py). Lighter publishes
+# every Monday who received its weekly prize; the two together say what a small account really earns. A run listens
+# five hours and a half and a new one starts every three hours, so that a late one leaves no hole; an hour is written
+# once. Public data only: no key, no order. The script stops by itself after 2027-01-19.
+on:
+  schedule:
+    - cron: '41 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: 'How long to listen'
+        type: string
+        default: '335'
+permissions:
+  contents: write
+jobs:
+  listen:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Listen
+        env:
+          MINUTES: ${{ inputs.minutes || '335' }}
+        run: |
+          set -eu
+          python3 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
+          "$RUNNER_TEMP/v/bin/python" scripts/record_lighter_quoters.py --out "$RUNNER_TEMP/heard" --minutes "$MINUTES"
+      - name: Keep the hours no earlier run wrote
+        run: |
+          set -eu
+          [ -d "$RUNNER_TEMP/heard" ] || { echo "no whole hour"; exit 0; }
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3 4; do
+            rm -rf .quoters-data; git worktree prune
+            rc=0; git ls-remote --exit-code --heads origin claude/lighter-quoters-data > /dev/null || rc=$?
+            if [ "$rc" -eq 0 ]; then
+              git fetch -q --depth 1 origin claude/lighter-quoters-data
+              git worktree add -q -B claude/lighter-quoters-data .quoters-data FETCH_HEAD
+            elif [ "$rc" -eq 2 ]; then
+              git worktree add -q --orphan -b claude/lighter-quoters-data .quoters-data
+            else
+              echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+            fi
+            cp -r --update=none "$RUNNER_TEMP/heard/." .quoters-data/
+            cd .quoters-data
+            git add -A
+            if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+            git commit -q -m "Lighter quoters ${GITHUB_RUN_ID}"
+            if git push -q origin HEAD:claude/lighter-quoters-data; then echo "pushed"; exit 0; fi
+            cd ..
+            sleep $((i * 15))
+          done
+          echo "push failed"; exit 1
