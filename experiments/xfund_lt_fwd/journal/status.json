@@ -1,21 +1,21 @@
 {
  "lane": "xfund_lt_fwd",
  "rid": "R294",
- "updated": "2026-12-25T06:47:14.429623+00:00",
+ "updated": "2026-12-28T01:01:07.146658+00:00",
  "waiting": false,
  "ready": {
   "mexc": 1.0,
-  "lighter": 0.845
+  "lighter": 1.191
  },
  "data": {
-  "lighter": {
-   "files": 195,
+  "mexc": {
+   "files": 117,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "mexc": {
-   "files": 117,
+  "lighter": {
+   "files": 195,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -95,28 +95,10 @@
     "spread_in": 0.1309
    },
    {
-    "coin": "CHIPUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.112
-   },
-   {
     "coin": "AAVEUSDT",
     "long": "lighter",
     "short": "mexc",
     "spread_in": 0.0901
-   },
-   {
-    "coin": "POLUSDT",
-    "long": "lighter",
-    "short": "mexc",
-    "spread_in": 0.08
-   },
-   {
-    "coin": "ZECUSDT",
-    "long": "mexc",
-    "short": "lighter",
-    "spread_in": 0.0779
    },
    {
     "coin": "AEROUSDT",
@@ -147,18 +129,36 @@
     "long": "mexc",
     "short": "lighter",
     "spread_in": 0.1444
+   },
+   {
+    "coin": "VVVUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.1162
+   },
+   {
+    "coin": "ARBUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.0914
+   },
+   {
+    "coin": "XLMUSDT",
+    "long": "lighter",
+    "short": "mexc",
+    "spread_in": 0.0847
    }
   ],
-  "scored_days": 63,
+  "scored_days": 66,
   "late_days": 19,
-  "total": 0.0012701261,
-  "total_2x": -0.0021398739000000003,
-  "total_3x": -0.0055498739,
-  "total_close": 0.0021533581,
-  "nw_t": 0.46245215542002693,
+  "total": 0.0010795199999999996,
+  "total_2x": -0.0025504800000000004,
+  "total_3x": -0.00618048,
+  "total_close": 0.0020404217000000004,
+  "nw_t": 0.40840646041995476,
   "max_drawdown": -0.0045535545,
   "replay_days": 62,
   "replay_total": 0.0068659169
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-28"
 }

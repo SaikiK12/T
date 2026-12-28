@@ -1,20 +1,14 @@
 {
  "lane": "xfund_eea3_fwd",
  "rid": "R512",
- "updated": "2026-12-25T01:20:11.891942+00:00",
+ "updated": "2026-12-28T01:21:13.622231+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
   "hyperliquid": 0.99,
-  "aster": 1.024
+  "aster": 0.985
  },
  "data": {
-  "aster": {
-   "files": 132,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
   "kraken": {
    "files": 132,
    "failed": 0,
@@ -26,9 +20,15 @@
    "failed": 2,
    "changed_on_overlap": 0,
    "failed_some": [
-    "OP",
-    "ORDI"
+    "NEAR",
+    "OP"
    ]
+  },
+  "aster": {
+   "files": 132,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
   }
  },
  "A": {
@@ -63,18 +63,6 @@
     "spread_in": 0.4476
    },
    {
-    "coin": "ROSE",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.3829
-   },
-   {
-    "coin": "IOTX",
-    "long": "aster",
-    "short": "kraken",
-    "spread_in": 1.2446
-   },
-   {
     "coin": "CFG",
     "long": "kraken",
     "short": "aster",
@@ -85,12 +73,6 @@
     "long": "aster",
     "short": "kraken",
     "spread_in": 1.1723
-   },
-   {
-    "coin": "CHZ",
-    "long": "kraken",
-    "short": "aster",
-    "spread_in": 0.8003
    },
    {
     "coin": "MELANIA",
@@ -153,22 +135,40 @@
     "spread_in": 0.6489
    },
    {
-    "coin": "XMR",
+    "coin": "GALA",
     "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.604
+    "short": "aster",
+    "spread_in": 0.8422
+   },
+   {
+    "coin": "OPN",
+    "long": "aster",
+    "short": "kraken",
+    "spread_in": 0.5886
+   },
+   {
+    "coin": "MOODENG",
+    "long": "kraken",
+    "short": "aster",
+    "spread_in": 0.5529
+   },
+   {
+    "coin": "SAGA",
+    "long": "hyperliquid",
+    "short": "kraken",
+    "spread_in": 0.5007
    }
   ],
-  "scored_days": 35,
+  "scored_days": 38,
   "late_days": 1,
-  "total": 0.019988484299999998,
-  "total_2x": 0.018448484299999998,
-  "total_3x": 0.0169084843,
-  "total_close": 0.0218671682,
-  "nw_t": 4.438181290840172,
-  "max_drawdown": -0.004326070299999998,
+  "total": 0.0177203658,
+  "total_2x": 0.015900365799999996,
+  "total_3x": 0.0140803658,
+  "total_close": 0.0209288765,
+  "nw_t": 2.7078720509661194,
+  "max_drawdown": -0.005137402499999999,
   "replay_days": 29,
   "replay_total": 0.007991831399999998
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-28"
 }

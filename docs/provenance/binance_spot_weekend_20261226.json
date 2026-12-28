@@ -1,0 +1,701 @@
+{
+ "folder": "data/binance_spot_weekend_20261226",
+ "source": "https://data.binance.vision/data/spot/monthly/klines",
+ "script": "scripts/run_x_goldweekend.py",
+ "recorded_utc": "2026-12-26T17:27:15Z",
+ "cut_utc": "2026-10-01T00:00:00Z",
+ "files": 138,
+ "bytes": 4399929,
+ "file_hashes": [
+  {
+   "path": "PAXGUSDT-1h-2021-01.zip",
+   "bytes": 37963,
+   "sha256": "9d9462fc31d39c3c37bfee5f2ab75ebca2c8df8b5fb606de41907e6e1a9ed6c9"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-02.zip",
+   "bytes": 34824,
+   "sha256": "224ee3cc6e41918ed4dec3620f7b1ba6f09019f35fa5c35771493cffd5226aee"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-03.zip",
+   "bytes": 38205,
+   "sha256": "f43b03b27efa870787a602c199ddd96f0acf79b8d95a22dfcd279a4beb593068"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-04.zip",
+   "bytes": 36907,
+   "sha256": "edc247ee04c71a8fc882933f2e8fe893d1779ee13a4a942c4ffbde7df99fb74e"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-05.zip",
+   "bytes": 39406,
+   "sha256": "4936aac26f2eef65362ff6869572e45eb68da5f473538f489bc8e639cf1b9d28"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-06.zip",
+   "bytes": 37459,
+   "sha256": "89da355972c3e924c2b10d05fba974d526d2fdfcd3351f79847a64eb07ac5184"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-07.zip",
+   "bytes": 37875,
+   "sha256": "ddfb07d32e78b23550c0937dcdc3f10555ef8aec75645d24f593d49fe2e74489"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-08.zip",
+   "bytes": 36262,
+   "sha256": "6049f6e8020479b2f1937b60e6300ff60d0bb2f0faa9df32bf2fffb6d977b81e"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-09.zip",
+   "bytes": 28515,
+   "sha256": "5da61a93e0714e4a459a0cd5c638a974ecb0c611f90cca27245820bb5ff6731a"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-10.zip",
+   "bytes": 28597,
+   "sha256": "7fa3da87cf22e5d3d1d147a7a7707776c86a62d917cee054c9034f6d46495764"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-11.zip",
+   "bytes": 28269,
+   "sha256": "709e004a831d36f67a624b11b99a9e2b63de9c31bb6797fa93fbaf08e05e011f"
+  },
+  {
+   "path": "PAXGUSDT-1h-2021-12.zip",
+   "bytes": 28805,
+   "sha256": "ef793b66b2ec4b1571295d10842783db186714f3366b4d9b42595930bd288106"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-01.zip",
+   "bytes": 28981,
+   "sha256": "79d97b4af26b2c538c6a2b908d81d38bca4c140189ef0f0392849ecd87156a93"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-02.zip",
+   "bytes": 27696,
+   "sha256": "3e4af35f9a4b947bdba3e12ae32740c44aea8771adddff1b223a5c496fe2b56e"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-03.zip",
+   "bytes": 30659,
+   "sha256": "cbcb5774c47c090251834eed8ec2e300f5dea48113af0582ef768d9f5a2318f7"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-04.zip",
+   "bytes": 28452,
+   "sha256": "2fd9d70838bae29d446c7b0a86aaebb86204a14fe2f6257c5056d2e93861203e"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-05.zip",
+   "bytes": 29610,
+   "sha256": "4b7a7d0b66c6515feae7363cf971080e8284393b0d428ca936961ec7e25507f3"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-06.zip",
+   "bytes": 28431,
+   "sha256": "bbaa786e33065d4811568e2c9796436520d95f7f3b05679bdf3348c1c216c7f9"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-07.zip",
+   "bytes": 28957,
+   "sha256": "4f10b8c16d86e107e40cfd8d9c321859e4af6b8a76696dc4cfb614159624c513"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-08.zip",
+   "bytes": 28399,
+   "sha256": "824045971ff234b06e055d93c0c35e7e31b96873ce82fb45dfe4b0013e7dcf39"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-09.zip",
+   "bytes": 27603,
+   "sha256": "75463c5737194a931e4b71f351b2c248f822fc79553e735ef7a4f0cbe1c8aef4"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-10.zip",
+   "bytes": 27662,
+   "sha256": "a2403c8cdec823a6fd383f88dd0a6f8b38f3f6e7955e6d8ae0b8902c4f570fa0"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-11.zip",
+   "bytes": 28260,
+   "sha256": "8b09d6b6aa5229087c092865c12238dfef9fae8c2bb5a074339c261aeb9d2283"
+  },
+  {
+   "path": "PAXGUSDT-1h-2022-12.zip",
+   "bytes": 27686,
+   "sha256": "7c2882362eb0179ae79a552827eb792959b33089a348f91dcc4bcb6e3b2cdbbf"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-01.zip",
+   "bytes": 28188,
+   "sha256": "1cb7476e8838499cd7811e7dd2a3961675adab1113b55617c434b67fbc02eed3"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-02.zip",
+   "bytes": 25591,
+   "sha256": "30902f6558b4e6ea91db519db29cb9bf0021f4aa8042a9ae3a3d5b050874d61c"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-03.zip",
+   "bytes": 29610,
+   "sha256": "c48633d458350f204b94d2728d37009460d1cec499d5d7793389ce8be1e3fb5d"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-04.zip",
+   "bytes": 27548,
+   "sha256": "08d24291cb6b2e5552e16465a3d96f0ecb7bf07965883f879d0781d5086fc709"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-05.zip",
+   "bytes": 28374,
+   "sha256": "9f464166bf3d669d4d49ba56725eadd0a909d1f87779fab42b5df74fa0d48fa7"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-06.zip",
+   "bytes": 27545,
+   "sha256": "7fadc870d78a91c43686e23edba9e4c0fc073e186d172069c91dedf11b506730"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-07.zip",
+   "bytes": 27844,
+   "sha256": "c1260f2cc54cebdd3bbb455db0379dfa3fa4fc41e2edd7e6a40db15763cc5f3c"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-08.zip",
+   "bytes": 27612,
+   "sha256": "d39148ff77675fd49fd1bd2f6109e32e82477b4ed23d18f5162cc13194b1c469"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-09.zip",
+   "bytes": 25983,
+   "sha256": "68858111f5484acdba93486b1a5afdbeaa1e0d5e37a949a6315d9263cbef81df"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-10.zip",
+   "bytes": 28511,
+   "sha256": "be091ccdc8d61028bc7f4761f433ed4739867e9e77b782e1f621338df3400fa1"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-11.zip",
+   "bytes": 27416,
+   "sha256": "4a3a9903b025c4dfb2f3c075deeac2ac71262a3bb5382055ca9feb092df18b89"
+  },
+  {
+   "path": "PAXGUSDT-1h-2023-12.zip",
+   "bytes": 28662,
+   "sha256": "41bec9dc8e5f5522b7e8258c7e0e6df8ff657381a00a8d3328961fa808999d04"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-01.zip",
+   "bytes": 28148,
+   "sha256": "0e347a087474a1c9cafa1687b3d398ca6c2abacda154fdf9ca53aa5ebd48098a"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-02.zip",
+   "bytes": 26310,
+   "sha256": "2fefbb8f855846281ff3ae4f0db9ff7a7c24965e21d7be2e5e67e4191a6909df"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-03.zip",
+   "bytes": 29694,
+   "sha256": "070b4d4f8b60e929d60f9d0459cfade75230966de20c8ca36e3b4bbe8030a25a"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-04.zip",
+   "bytes": 29428,
+   "sha256": "2cfc2bc64e89a82869e68854fe00283615f8dc47314a0d27cee96b6eea7ad117"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-05.zip",
+   "bytes": 29150,
+   "sha256": "711820808fe945c47ffbd84a4fb00aedd5e8013dd82889c33c1f479e153587aa"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-06.zip",
+   "bytes": 27332,
+   "sha256": "d02a17e15ef653edc78f0dc5b61197ce73c5d8d67f7e83ec1b7af70282ddf5b5"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-07.zip",
+   "bytes": 29027,
+   "sha256": "c2eb195bc66b4f86006b7bfac65b08d026b5800401516e792f4d70fb70cb7cc5"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-08.zip",
+   "bytes": 29371,
+   "sha256": "e1612f889de0b269e70b7ee9cdc7d81a1af84ae2ab6312059914c582e75c1fb1"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-09.zip",
+   "bytes": 28197,
+   "sha256": "bb78038e8b03e420ced00be1154a103d018dbf8d0ab7112d123a999bcfc033f3"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-10.zip",
+   "bytes": 29578,
+   "sha256": "b62206748e0fed0105aecd6f848268b70eb795ae319dbcc7558d441e14e2e7d3"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-11.zip",
+   "bytes": 29349,
+   "sha256": "7efabb7b6ba9c4dc71e62282295247be319be83296667894f7585381b2d7fc73"
+  },
+  {
+   "path": "PAXGUSDT-1h-2024-12.zip",
+   "bytes": 29620,
+   "sha256": "c5a26b2413fba0996d912f78d12b06f9c44e6dcd6d0ae00095296b23914980ad"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-01.zip",
+   "bytes": 29488,
+   "sha256": "2ab62b4c3628d19995d966b1ed4b85222638b6a11c107a5721c16292364d7e90"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-02.zip",
+   "bytes": 27737,
+   "sha256": "2dfd24fbcb3bed22cf1aad523b595ded24d998698611e55306062edff50a2511"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-03.zip",
+   "bytes": 30435,
+   "sha256": "377fe5b4e2eff483876e7d82cbad8be3bb89e069bed6dde5eb84936fc3a0bf7f"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-04.zip",
+   "bytes": 31046,
+   "sha256": "7047a3fa449a9a439c5e366bd2a5e4cda4d416570448fa842dc364c5c5ab60ef"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-05.zip",
+   "bytes": 34610,
+   "sha256": "dc9b12026a922c0a183af4bdea07b9e0649b075ef0d3f577869591bd839f5330"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-06.zip",
+   "bytes": 35830,
+   "sha256": "47378f5d4d4b94f4bdb2cd07c4e9ef0bbb041102f482ec0da217e8752d43abef"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-07.zip",
+   "bytes": 36110,
+   "sha256": "b74bd454019b1c27c40823280610578a0b42380589d7642c5986991501a8f45c"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-08.zip",
+   "bytes": 35952,
+   "sha256": "1dcbb85a23f0e572c49540cea63fd9dca16c1649504fc698f3a8167addb8626f"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-09.zip",
+   "bytes": 36144,
+   "sha256": "fb7259b36701dc6db9e02a0f1dcf605a5059a5ccd2b2d6a3e292f0fad9363978"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-10.zip",
+   "bytes": 38648,
+   "sha256": "b2ca2461caf6ee1adca3122f5f8f766232da73c1d6edb01e73ab95b28b0274b3"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-11.zip",
+   "bytes": 36857,
+   "sha256": "eb4cb391a0819132367244488c61e73211b0f769ed48636863e70dbd2f836113"
+  },
+  {
+   "path": "PAXGUSDT-1h-2025-12.zip",
+   "bytes": 37470,
+   "sha256": "14ba6724ef0e0720c89f8b858fc9a521c94f0bbd5a7a9b60ff3277305d18b388"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-01.zip",
+   "bytes": 38518,
+   "sha256": "56805a0a600fb2121a26d0c78410c79b11831b9b8cdeb17b55010893b1c8afc2"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-02.zip",
+   "bytes": 35417,
+   "sha256": "868085869c1cbe4fdc8bff1798b1311bcb2c648984b89fe9747bae64072d235a"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-03.zip",
+   "bytes": 38908,
+   "sha256": "65f1b2ecd610ec9ed9a6a77c669b64b71ea05e3b882443be5f94dea5f830aa5e"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-04.zip",
+   "bytes": 36375,
+   "sha256": "748642b1dc2f84300b2e3597a833769dab15b00d05b51b993e9dfafc060c3ca5"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-05.zip",
+   "bytes": 37037,
+   "sha256": "e85e4c0c16fe1364d6bca87c999198f4dc87fbc445febd325696eb871fe14f8b"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-06.zip",
+   "bytes": 36232,
+   "sha256": "cd7046495532a4ee30be3df4638aa6cf494c60cbd73350433c54fb0c8af67edf"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-07.zip",
+   "bytes": 36533,
+   "sha256": "57ac05af497f4a7940fd9e84f53ff9ac917d076e9ea9e37755d9d5fd98c3ef21"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-08.zip",
+   "bytes": 36823,
+   "sha256": "f427e0da7975c48dda6f460deb4415b8cb460b67db90b1c43373f3b0861c725d"
+  },
+  {
+   "path": "PAXGUSDT-1h-2026-09.zip",
+   "bytes": 35715,
+   "sha256": "c1e4d680a88ffe6f9a1b8e37f2176cd6f9c09fc1e6cf4517e020967fbd0e5dc1"
+  },
+  {
+   "path": "EURUSDT-1h-2021-01.zip",
+   "bytes": 36492,
+   "sha256": "f814ea24a0398bec19fe090a102742b31298df2dffc098f77ad991fc0caec74d"
+  },
+  {
+   "path": "EURUSDT-1h-2021-02.zip",
+   "bytes": 33230,
+   "sha256": "577bdf545fc92a7382bb27bfd3448f6ee45b366e68b7dfb8fa72b19e23bfa1eb"
+  },
+  {
+   "path": "EURUSDT-1h-2021-03.zip",
+   "bytes": 36939,
+   "sha256": "85836ea9e37ad5e95afad4fc67cd143e272a684627118817de3ddac07042a328"
+  },
+  {
+   "path": "EURUSDT-1h-2021-04.zip",
+   "bytes": 35800,
+   "sha256": "01f3b7381824089b5b3f9bf7b628c1ba1e93352bb3ffd37ee91f9a0e78b1615e"
+  },
+  {
+   "path": "EURUSDT-1h-2021-05.zip",
+   "bytes": 37250,
+   "sha256": "da2ed0769bc8b10f9f76faefc99a744138c5d759b39e2ae11454728c64a906bb"
+  },
+  {
+   "path": "EURUSDT-1h-2021-06.zip",
+   "bytes": 34765,
+   "sha256": "adfdbf14612d90a8769140b2cf4d26169a01f1140faeaa7e529ca94e5157574a"
+  },
+  {
+   "path": "EURUSDT-1h-2021-07.zip",
+   "bytes": 35743,
+   "sha256": "7b325eeb9da6a4b6bf3427eb828e337e8d1861b638813d6863c3fd122c7df78d"
+  },
+  {
+   "path": "EURUSDT-1h-2021-08.zip",
+   "bytes": 34929,
+   "sha256": "1126a154512ef859e321b79dfcc1e81349d0ee3f0ea7e0aadefad5587ab2bea7"
+  },
+  {
+   "path": "EURUSDT-1h-2021-09.zip",
+   "bytes": 28395,
+   "sha256": "17b7b3d7e8941d51457c27de2c878a775cd8f7a6c7cd9151e2f05a8dc70685c1"
+  },
+  {
+   "path": "EURUSDT-1h-2021-10.zip",
+   "bytes": 29626,
+   "sha256": "46a2acfe75357796d80d8cb147b69f0cd0926b599bffdf9f72dbc38c984b7ee0"
+  },
+  {
+   "path": "EURUSDT-1h-2021-11.zip",
+   "bytes": 28891,
+   "sha256": "eed5f11f2bddbdc178258f0c45e3ab7abafae34276582ffffe9385a2e1aee6ea"
+  },
+  {
+   "path": "EURUSDT-1h-2021-12.zip",
+   "bytes": 29282,
+   "sha256": "c2a0d71ba08a2e57a032a24ece4bc3e4cecf3cda0967099f30d1701eaa032f08"
+  },
+  {
+   "path": "EURUSDT-1h-2022-01.zip",
+   "bytes": 29305,
+   "sha256": "8442e83996a3b28cc01d74b8c917fa065dd14213bb35a7f217187e8da5cc14e4"
+  },
+  {
+   "path": "EURUSDT-1h-2022-02.zip",
+   "bytes": 26329,
+   "sha256": "62c33e2096970147f12abc8e2c91fdf19d5aa31bc98b5b0aabd3911df8dc7988"
+  },
+  {
+   "path": "EURUSDT-1h-2022-03.zip",
+   "bytes": 29985,
+   "sha256": "2ad1875c1c2fed2f1a548efa68d5179e58b0dfbe5a5891f734d9665d9b4e1588"
+  },
+  {
+   "path": "EURUSDT-1h-2022-04.zip",
+   "bytes": 28869,
+   "sha256": "4782479236dc63bd278cfb016039470ecc54d34a60fb58db1dd907675d92d80f"
+  },
+  {
+   "path": "EURUSDT-1h-2022-05.zip",
+   "bytes": 30169,
+   "sha256": "c00e24dfdd5d9911cc202cf43afdb27517edb093eb2d4457b23d89a388c94c8c"
+  },
+  {
+   "path": "EURUSDT-1h-2022-06.zip",
+   "bytes": 31278,
+   "sha256": "a070f450e49fd8704b3cf72349e84331834a9be4d442219f7f35572af1109c0f"
+  },
+  {
+   "path": "EURUSDT-1h-2022-07.zip",
+   "bytes": 33516,
+   "sha256": "66db9ad264bf27292a593c3d13bcb47415bc097d0e9c6e466ce292cc5ad08b7a"
+  },
+  {
+   "path": "EURUSDT-1h-2022-08.zip",
+   "bytes": 33269,
+   "sha256": "cb65bdc900a7c2e3ed8b98b31ee418fb8b9d96459e883090aeaa623671aa0f01"
+  },
+  {
+   "path": "EURUSDT-1h-2022-09.zip",
+   "bytes": 32567,
+   "sha256": "99a1176ce55524beee6c4acc183058eb5efe346e8b84d600cc0e7c2cf4b7f149"
+  },
+  {
+   "path": "EURUSDT-1h-2022-10.zip",
+   "bytes": 33075,
+   "sha256": "a809f30a7dffc8d0e93558d1d8715704bcfeb4f041c6774626f93c8bc757354a"
+  },
+  {
+   "path": "EURUSDT-1h-2022-11.zip",
+   "bytes": 32775,
+   "sha256": "6d6eae4af362a8280591350348947e3c3c686cbc6cafd575301878a82c93a126"
+  },
+  {
+   "path": "EURUSDT-1h-2022-12.zip",
+   "bytes": 32752,
+   "sha256": "91b2b7f2df5aa1fb18336a47b29c5d30bec0e27bf6701eadb8fd79478164d6f2"
+  },
+  {
+   "path": "EURUSDT-1h-2023-01.zip",
+   "bytes": 32841,
+   "sha256": "d57b93c5dfa33f85079c11f54b6ee8d671f1591d10c79bfc6649ece9429af6b8"
+  },
+  {
+   "path": "EURUSDT-1h-2023-02.zip",
+   "bytes": 29900,
+   "sha256": "7e60a43644db55bac43e159e342c66a6405268098c8ece6ade54daf552ba2668"
+  },
+  {
+   "path": "EURUSDT-1h-2023-03.zip",
+   "bytes": 33756,
+   "sha256": "5df126c2674097b20257a82ae59cca7738b2420b67b7e75941c8b93ef2ee5bbf"
+  },
+  {
+   "path": "EURUSDT-1h-2023-04.zip",
+   "bytes": 32132,
+   "sha256": "219890ecaf84cfded4c8cf7118d5a77eee1470eccc62e681bc33e9f2a8814dee"
+  },
+  {
+   "path": "EURUSDT-1h-2023-05.zip",
+   "bytes": 32984,
+   "sha256": "8b3286d96614d68002cd3afec87e2552edf3d75d8eac0772ca49d6be8ec9081f"
+  },
+  {
+   "path": "EURUSDT-1h-2023-06.zip",
+   "bytes": 31652,
+   "sha256": "f07b3c93a5d32ac86264698b1463ba554e88ef957533ad448de85292bf7a0047"
+  },
+  {
+   "path": "EURUSDT-1h-2023-07.zip",
+   "bytes": 32433,
+   "sha256": "c7a6c2304e8abdf7a3178b3c5f771eb7a6406f9144f5a2be0835633da8929841"
+  },
+  {
+   "path": "EURUSDT-1h-2023-08.zip",
+   "bytes": 33056,
+   "sha256": "3cb4a8ad59a709c334ad360efab8fa4317e90fbb1786236e0f76a44af842a4b0"
+  },
+  {
+   "path": "EURUSDT-1h-2023-09.zip",
+   "bytes": 30893,
+   "sha256": "d29245940e51e84850de174c8dbad12df364fe431ebdbf5ff36ff6fb2ede4a1e"
+  },
+  {
+   "path": "EURUSDT-1h-2023-10.zip",
+   "bytes": 31940,
+   "sha256": "7b3b015a5ada5edbddeb8a1bba07c49a6d96f15a43468821433848d47a285f3e"
+  },
+  {
+   "path": "EURUSDT-1h-2023-11.zip",
+   "bytes": 31168,
+   "sha256": "30ec216ac2217821a6509d3985bb63d18b2e90435290d4d42ca09b6103366acf"
+  },
+  {
+   "path": "EURUSDT-1h-2023-12.zip",
+   "bytes": 32909,
+   "sha256": "7eabf41d134b7b430ea008cda7db10ece79eba385099b45768fa4446b955f90b"
+  },
+  {
+   "path": "EURUSDT-1h-2024-01.zip",
+   "bytes": 32489,
+   "sha256": "5c3ccac053db220295341244629d4532971143f214dff00ec1a30058a68dc91b"
+  },
+  {
+   "path": "EURUSDT-1h-2024-02.zip",
+   "bytes": 30558,
+   "sha256": "de2e3cfd6e5add4858017c4edacf07d40fce07376eb39157d4c7972dbd12fe0d"
+  },
+  {
+   "path": "EURUSDT-1h-2024-03.zip",
+   "bytes": 33362,
+   "sha256": "d955b2d3245c9433c6299e48298602b075096d133efaea9a18493e3b5884996c"
+  },
+  {
+   "path": "EURUSDT-1h-2024-04.zip",
+   "bytes": 31776,
+   "sha256": "a3fa62a4973737d7c65ab203df6e0a955497bb5951c3e0773919c81545587168"
+  },
+  {
+   "path": "EURUSDT-1h-2024-05.zip",
+   "bytes": 32023,
+   "sha256": "7279f594e0149c7d8d369f3298d0784b9dcd4b439e7dac491d842bc29a99a7af"
+  },
+  {
+   "path": "EURUSDT-1h-2024-06.zip",
+   "bytes": 30844,
+   "sha256": "7bc21a638ec526b5a7e68feb8eb7b2a9bc0e3c02eef061448d3597aa1b892923"
+  },
+  {
+   "path": "EURUSDT-1h-2024-07.zip",
+   "bytes": 32335,
+   "sha256": "02136307fb9a701841cb50ead3d2acb886afcc508d4db03d898905ba62cec31e"
+  },
+  {
+   "path": "EURUSDT-1h-2024-08.zip",
+   "bytes": 32777,
+   "sha256": "e61696edc72c0c31bd3187aa0350a274c39ed19a642b089251454cf7757a5491"
+  },
+  {
+   "path": "EURUSDT-1h-2024-09.zip",
+   "bytes": 31282,
+   "sha256": "51e141eff6e09862318bba729442ba0ab7b414c86209207b04ee4cc037cf5e93"
+  },
+  {
+   "path": "EURUSDT-1h-2024-10.zip",
+   "bytes": 32657,
+   "sha256": "3e232516eb16954b5a8543a4ff6a00ebf25ca01282372c1e19440c6cc719fbf9"
+  },
+  {
+   "path": "EURUSDT-1h-2024-11.zip",
+   "bytes": 33105,
+   "sha256": "bf9c76965b2055d073884a5acf664ffe6a0e6e2edacac6e8ce4dca6c497f589e"
+  },
+  {
+   "path": "EURUSDT-1h-2024-12.zip",
+   "bytes": 33792,
+   "sha256": "5a25add35663277162ade9e75990be5cfc3f39d318378ee158c3a8d5427319bc"
+  },
+  {
+   "path": "EURUSDT-1h-2025-01.zip",
+   "bytes": 33840,
+   "sha256": "648fad4b86ce30a2644e7f483db9348c5a3b0f41f695a767fb457db8d720c083"
+  },
+  {
+   "path": "EURUSDT-1h-2025-02.zip",
+   "bytes": 30089,
+   "sha256": "42006101f1989f49e1ed5bbd50970c90f678564521e08165069e2ad237e8aa20"
+  },
+  {
+   "path": "EURUSDT-1h-2025-03.zip",
+   "bytes": 33255,
+   "sha256": "d0e082e9f16f1d6033e8fbbfd106c1ca61d570c5c73d71c90834950c15b4a505"
+  },
+  {
+   "path": "EURUSDT-1h-2025-04.zip",
+   "bytes": 32331,
+   "sha256": "0ee251d64b51384559603162d7c6fed1d544a133a6eef378f5af03b5c545857a"
+  },
+  {
+   "path": "EURUSDT-1h-2025-05.zip",
+   "bytes": 33365,
+   "sha256": "343b3e46764174b7a2ad6f6b21af87af305c03db7e9c6c239f08b88cffa6f77f"
+  },
+  {
+   "path": "EURUSDT-1h-2025-06.zip",
+   "bytes": 31902,
+   "sha256": "5decd0bff283a2862a72f869d19d4fd52d9f684e5b285776b2673e6d35fb8220"
+  },
+  {
+   "path": "EURUSDT-1h-2025-07.zip",
+   "bytes": 33298,
+   "sha256": "dc9dcf557d868745fc73c08e79f9e533979e5467f1972e2c1e0fa5624310da45"
+  },
+  {
+   "path": "EURUSDT-1h-2025-08.zip",
+   "bytes": 33063,
+   "sha256": "fe213095a5dfae883f9a49d7410c4f4b600bd52682c70537505793b90cd156f5"
+  },
+  {
+   "path": "EURUSDT-1h-2025-09.zip",
+   "bytes": 31512,
+   "sha256": "ae324d5f69b4c4fb4b970b1c1e22c28f88caff8c394fd36d6abd072a88676f11"
+  },
+  {
+   "path": "EURUSDT-1h-2025-10.zip",
+   "bytes": 33549,
+   "sha256": "ac940a89588a51f147d60f7ed8367508cd1b8df875858b3c109b235ec56f6dd8"
+  },
+  {
+   "path": "EURUSDT-1h-2025-11.zip",
+   "bytes": 31659,
+   "sha256": "8d24ee00e99c378cd95fe9daaf144922f9559d19d578090817c562e294160c24"
+  },
+  {
+   "path": "EURUSDT-1h-2025-12.zip",
+   "bytes": 32334,
+   "sha256": "de816af71c955fc9fe45da8d036bce4e342dc79bf155248e2c7ec52eeaef315f"
+  },
+  {
+   "path": "EURUSDT-1h-2026-01.zip",
+   "bytes": 32648,
+   "sha256": "7ad70e8342cc70cc5ff1d56fa03310188c24f6f838b92760d4df920cf83ee70d"
+  },
+  {
+   "path": "EURUSDT-1h-2026-02.zip",
+   "bytes": 29795,
+   "sha256": "6e3ecb1b0a5d6e7fc0069a831c890af53a9a54fd2d12b48a4a1eef0a184f9450"
+  },
+  {
+   "path": "EURUSDT-1h-2026-03.zip",
+   "bytes": 33180,
+   "sha256": "0f92a5b2e813a678134bb86ba72ff9b7cd10e38cd40a57f61c91123a1b06e58f"
+  },
+  {
+   "path": "EURUSDT-1h-2026-04.zip",
+   "bytes": 31804,
+   "sha256": "cba985cf84f65c2e0c4221e79ba6a2d6c495f184f1be2768e72e15ac6a394543"
+  },
+  {
+   "path": "EURUSDT-1h-2026-05.zip",
+   "bytes": 32181,
+   "sha256": "36362dc09c70c02a9122bcfd461a85d5a464e742fd2d6410fd0b0158b634342b"
+  },
+  {
+   "path": "EURUSDT-1h-2026-06.zip",
+   "bytes": 31766,
+   "sha256": "9131592e48fb098bfefc0c90cbcf1cf206182b93c1e837934d72b726c5190367"
+  },
+  {
+   "path": "EURUSDT-1h-2026-07.zip",
+   "bytes": 32084,
+   "sha256": "a67e39630a44e81518d5d0770c0d78ccad0a970886d2ab4092e379cf9aa04fa6"
+  },
+  {
+   "path": "EURUSDT-1h-2026-08.zip",
+   "bytes": 31690,
+   "sha256": "6ea50aa94120a41d63d6a8baec1041f5ebdf963fc513c482b7f6f6bf7a41da83"
+  },
+  {
+   "path": "EURUSDT-1h-2026-09.zip",
+   "bytes": 31233,
+   "sha256": "7339de3866eafce7e0c0b96d0e8a1507867a1bfb61492361465c82e3acc83107"
+  }
+ ]
+}

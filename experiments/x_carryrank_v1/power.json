@@ -1,0 +1,8 @@
+{
+ "days": 1208,
+ "daily_sd_pct": 0.9580597396839089,
+ "se_annual_pct": 10.061251093710986,
+ "mde80_annual_pct_t2": 28.5739531061392,
+ "mde80_sharpe_t2": 1.5611020899029433,
+ "note": "random scores only: turnover of random ranks overstates the costs, not the spread"
+}

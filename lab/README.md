@@ -31,6 +31,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`carry_snapshot_cost`](carry_snapshot_cost.py): Conditional, lot-matched book costs from explicitly supplied linear contracts.
 - [`carrylane`](carrylane.py): Forward paper lanes for cross-venue funding carry books (R275's rule, run with lab.xfund), on any set of venues.
 - [`carrylife`](carrylife.py): x_carrylife_v1 (R943): pure functions of the carry's birth-death model (CARRY_KHL's paying coins).
+- [`carryrank`](carryrank.py): Cross-sectional funding carry and momentum on daily perps (R944 x_carryrank_v1, after Dong 2026, Algorithm 1).
 - [`cde_carry_screen`](cde_carry_screen.py): Fixed-quantity segregated CDE/Kraken proxy accounting, never certified cash or fills.
 - [`cde_rate_contract`](cde_rate_contract.py): Exact sampled API-field identity, with no fitted scale/time shift or return.
 - [`confidence_models`](confidence_models.py): Small finite multiclass family with disjoint-data calibration.
@@ -112,6 +113,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`mexc_margin`](mexc_margin.py): Pure MEXC USDT-M margin arithmetic for explicit, caller-supplied risk tiers.
 - [`mexc_spot_wire`](mexc_spot_wire.py): Bounded structural decoder of pinned public MEXC spot-depth protobuf fields.
 - [`microstructure`](microstructure.py): Offline features from caller-validated, consecutive best-quote observations.
+- [`money`](money.py): The money rule of 2026-12-22 (docs/GATES_ADDENDA.md), adopted on 2026-12-26 on the owner's delegation.
 - [`nulls`](nulls.py): Full-pipeline null: the whole search reruns on a forward panel shifted in time against the features.
 - [`okx_eea_public`](okx_eea_public.py): Bounded public EEA capability probe.
 - [`operations`](operations.py): Shared operational catalog for execution and read-only views.
@@ -131,6 +133,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`path_response`](path_response.py): R400: causal raw-tape features, bounded equation selection and quote replay.
 - [`policy`](policy.py): Judging the PROCESS of picking strategies, because strategies work for a time and not forever.
 - [`power`](power.py): Power, minimum detectable effect (MDE) and sample size for a day-clustered mean with autocorrelation.
+- [`predictive`](predictive.py): Predictive probability of passing: how a written probability moves as a lane's forward data arrives (R945).
 - [`prereg`](prereg.py): Pre-registration: the spec is hashed before any statistic runs, and every run re-checks the hash.
 - [`propfirm`](propfirm.py): Prop-firm economics: what a strategy's return stream is worth inside an evaluation and a funded account.
 - [`rebalance`](rebalance.py): Margin transfers between the two accounts of the Kraken-long / Hyperliquid-short carry (CARRY_KHL): cash management with a fixed plus proportional cost per transfer and a latency (REBALANCE, ...

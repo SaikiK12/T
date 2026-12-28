@@ -189,7 +189,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (365)
+## Run: one lane's frozen measurement (369)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -500,12 +500,15 @@ line is the first line of the script's own docstring.
 - [`run_wti_residual.py`](run_wti_residual.py): R434 wti_residual_v1 (M443): cross-venue residual on the 24/7 commodity perps, CME open versus closed.
 - [`run_x_attention.py`](run_x_attention.py): Lane x_attention_v1 (R863): Wikipedia-pageview attention as a predictor of crypto returns (M937).
 - [`run_x_carrylife.py`](run_x_carrylife.py): x_carrylife_v1 (R943): a birth-death model of CARRY_KHL's paying coins on Kraken + Hyperliquid.
+- [`run_x_carryrank.py`](run_x_carryrank.py): R944 x_carryrank_v1.
 - [`run_x_convex.py`](run_x_convex.py): Run lane x_convex_v1 (R881): Turtle pyramiding on R800's signals (M931, M939) and the price of trend (M935, M1101).
+- [`run_x_conviction.py`](run_x_conviction.py): R945 x_conviction_v1: success rates of equal, frozen-confidence and updated-confidence stakes (PREREG).
 - [`run_x_dyn2.py`](run_x_dyn2.py): R941 x_dyn2_v1 (DYN2LANE, 2026-12-24): a dynamic strategy against a well-executed fixed trend, TID13 out of time.
 - [`run_x_dynscreen.py`](run_x_dynscreen.py): R630 x_dynscreen_v1: a gate-0 screen of four adaptive carry rules against R275's static rule (seen data).
 - [`run_x_eueu.py`](run_x_eueu.py): x_eueu_v1 (R924): a carry with both legs on EU-regulated venues (H-EUEU).
 - [`run_x_euperps.py`](run_x_euperps.py): x_euperps_v1 (R878): EU-regulated perp books as the next instance of CARRY_KHL (M1263 generalised).
 - [`run_x_feestake.py`](run_x_feestake.py): R867 x_feestake_v1: fee-yield staking hedged on Hyperliquid (T1, M1265/M1269/M1270) and fee-versus-issuance pass-through into HL funding (T2, M1264/M1271).
+- [`run_x_goldweekend.py`](run_x_goldweekend.py): R947 x_goldweekend_v1: the week-end give-back on tokenized gold and the euro, Binance spot, 2021 to 2026-09 (PREREG).
 - [`run_x_hedgemap.py`](run_x_hedgemap.py): R868 x_hedgemap_v1 (HEDGEMAP unit, 2026-12-23): out-of-time hedge-venue map and a fixed-direction carry on Kraken-staked coins.
 - [`run_x_hometoken.py`](run_x_hometoken.py): R866 x_hometoken_v1: home-venue token funding premium (HOMETOKEN, M1261, MENDELEEV2's K38).
 - [`run_x_indexgap.py`](run_x_indexgap.py): INDEXGAP lane experiments/x_indexgap_v1 (R894 T1, R895 T2, R896 T4; T3 only if T1's index share >= 0.5).
@@ -518,6 +521,7 @@ line is the first line of the script's own docstring.
 - [`run_x_revdyn.py`](run_x_revdyn.py): R933 x_revdyn_v1 gate 0 (REV3-READ, 2026-12-24), per the frozen PREREG (sha256 f0b8d8c8) and lab/revdyn.py.
 - [`run_x_revhl.py`](run_x_revhl.py): R931 x_revhl_v1 runner (REVERSE-2 track, REV2-READ 2026-12-23).
 - [`run_x_revtop.py`](run_x_revtop.py): R930 x_revtop_v1 runner (REVERSE track, REV-READ 2026-12-23).
+- [`run_x_ruleseq.py`](run_x_ruleseq.py): R946 x_ruleseq_v1: forward judging rules compared on made-up books at one false-pass rate (PREREG).
 - [`run_x_segment.py`](run_x_segment.py): x_segment_v1 (R883): is CARRY_KHL's Kraken-minus-Hyperliquid funding level set by a segmented EU population?.
 - [`run_x_shortcon.py`](run_x_shortcon.py): x_shortcon_v1 (R895): is Kraken's discount paid by EU-regulated shorts with nowhere else to go? (SHORTCON, 2026-12-23).
 - [`run_x_shortsel.py`](run_x_shortsel.py): x_shortsel_v1 (R877): does R275's carry book earn more on coins whose only EU-regulated short is Kraken's perp? (SHORTSEL, 2026-12-23; H-SCARCE, M1260 = MENDELEEV2's candidate K25).
@@ -636,7 +640,7 @@ line is the first line of the script's own docstring.
 - [`dig_videos.py`](dig_videos.py): Dig YouTube for deep, little-watched practitioner videos and keep their captions as searchable text.
 - [`transcribe_audio.py`](transcribe_audio.py): One audio file to plain text with faster-whisper on CPU (used by scripts/dig_podcasts.py).
 
-## Tools and everything else (303)
+## Tools and everything else (306)
 
 - [`a_carrypool_power.py`](a_carrypool_power.py): a_carrypool_fwd (R603) step 1: correlation and power of a pooled structural-carry book, on history only.
 - [`acquire_cde_bar_edges.py`](acquire_cde_bar_edges.py): Four leading candle-page fragments omitted by the actual300-row response cap; counts only.
@@ -799,6 +803,7 @@ line is the first line of the script's own docstring.
 - [`pilot_lst_discount.py`](pilot_lst_discount.py): GE1 pilot (unregistered, seen data to 2026-11-18): the LST discount on Binance (WBETH/ETH, BNSOL/SOL).
 - [`pitfac_factors.py`](pitfac_factors.py): Factors for qx factors (R282 pitfac_v1) from the daily point-in-time panel (lab/daily.py): what the panel's new sources say about a Binance perp at 00:00 UTC.
 - [`points_fetch.py`](points_fetch.py): POINTS (R921) data acquisition: static facts and bounded series for the perp-DEX points-season base rate.
+- [`portfolio_board.py`](portfolio_board.py): Write docs/guides/PORTEFEUILLE.fr.md from research/portfolio/board.csv.
 - [`post_stress.py`](post_stress.py): Limits to arbitrage after dated stress days (POSTSTRESS, R861; experiments/ps_poststress_v1/PREREG.md).
 - [`posthoc_adlstress_v1.py`](posthoc_adlstress_v1.py): Post hoc for adlstress_v1 (R487): the 21:00-24:00 UTC window check, the empty 1h series, the S1 pairs left unstressed by the close-versus-open rule, and the 1x-to-3x cost spread.
 - [`posthoc_usdeflow_v1.py`](posthoc_usdeflow_v1.py): Post hoc for usdeflow_v1 (R488): rank correlations of the USDe weekly supply change with this week's and next week's Hyperliquid funding, and the partial rank correlation of w(t) with f(t+1) given ...
@@ -887,6 +892,7 @@ line is the first line of the script's own docstring.
 - [`thinbook_fetch.py`](thinbook_fetch.py): Fetch Kraken Futures public order events and 1m index candles for THINBOOK (R927, experiments/x_thinbook_v1).
 - [`thinhist_fetch.py`](thinhist_fetch.py): Fetch Kraken Futures charts v1 1h candles for THINHIST (experiments/x_thinhist_v1, R925): the ``trade`` candles of CARRY_KHL's Kraken contracts (experiments/xfund_eea_v1/symbols.csv) for the ...
 - [`thinmm.py`](thinmm.py): Thin-book passive quotes on Kraken Futures hedged on a deep venue (x_thinmm_v1, R865; M1227-M1229).
+- [`trame.py`](trame.py): What the lab's positive results have in common: rates by the codes of research/portfolio/trame_codes.csv.
 - [`truth_math.py`](truth_math.py): Truth math (2026-12-22): effective number of trials, empirical in-sample -> new-data shrinkage, forecast calibration.
 - [`twin_brazil_posthoc.py`](twin_brazil_posthoc.py): How long should a habit remember, and what is left of the gain for 2,000 euros? Looked at after the reads of R582 and R583, on years already read.
 - [`twin_shares_posthoc.py`](twin_shares_posthoc.py): After R581's single read: what could make it false, and what it opens.
@@ -895,6 +901,7 @@ line is the first line of the script's own docstring.
 - [`unlocks_daily_check.py`](unlocks_daily_check.py): R258: bounded Binance daily-bar cross-check of the fixed R265 unlock events.
 - [`unlocks_funding_bounds.py`](unlocks_funding_bounds.py): R259: fixed-cohort funding bounds and necessary isolated collateral; no fills.
 - [`untested_26_empirical_lab.py`](untested_26_empirical_lab.py): Empirical Proof Engine for ALL 26 UNTESTED Methods (M001-M014, M025, M029-M031, M039-M046) from docs/archive/METHODS_QUEUE.md.
+- [`update_conviction.py`](update_conviction.py): R945's updates: move a bet's written probability with the data its lane has published (lab/predictive.py).
 - [`usdtmint_rule.py`](usdtmint_rule.py): R460 usdtmint_v1 rule, frozen in experiments/usdtmint_v1/PREREG.md: after Tether mints USDT on Tron or Ethereum (an Issue event of the token contract), does BTC rise over the next 4 or 24 hours by ...
 - [`usopen_rule.py`](usopen_rule.py): usopen_fwd (R371): R300's pick, forward.
 - [`vault_hazard.py`](vault_hazard.py): Drain hazard of perp-DEX house vaults and LP pools, measured on a pool-year denominator (VAULTHAZARD unit, 2026-12-22).

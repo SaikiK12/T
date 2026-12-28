@@ -7,7 +7,14 @@ import subprocess
 import tempfile
 import unittest
 
-from scripts.repository_index import build_index, main, render
+from scripts.repository_index import build_index, main, render, tracked_files
+
+
+class RealRepositoryTests(unittest.TestCase):
+    def test_every_catalog_in_the_repository_loads(self):
+        """`python -m lab find` died on 2026-12-22..25 because two intake catalogs lacked a column."""
+        root = Path(__file__).resolve().parents[1]
+        self.assertTrue(build_index(root, tracked_files(root)))
 
 
 class RepositoryIndexTests(unittest.TestCase):

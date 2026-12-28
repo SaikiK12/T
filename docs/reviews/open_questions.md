@@ -371,3 +371,13 @@ Sources seen as search extracts or from memory only: each paper is read in full 
 
 **The choice of this night, before the work** (P from the family's record or assumed; € a year on 2,000 € over cash, assumed ranges): world shares with the best measured rule, P 0.7, 60 to 100 €, 1.5 h: done (R577, EURO1); the rulebook contest the owner asked for, no
 direct euros, 3 h: done (R576); one small-account event a month, P 0.15 to 0.25, 50 to 300 €, 4 h: next; machine learning on crypto, P 0.05 (0 of 15 passed): left; SKILL1, P 0.3, 0 to 200 €: done; CONTEST1, P 0.4, 0 to 1,400 $: done, waits for the owner.
+
+### J. Older histories for the waiting lanes (OLDHIST1): Haiku scouts of 2026-12-26
+Scout reports, not checked except where said. Order: cheapest decisive first.
+| Lead | For | What is checked | First step, and what limits it |
+|---|---|---|---|
+| Binance's copper contract, week-ends from March 2026 (also platinum/palladium from January, US shares until 15 May) | R1418, R1404, R1416 | Kiro: `COPPERUSDT` 1h archives exist from 2026-03, not before | R1417's rule unchanged. Same week-ends as trade.xyz: tests another venue's book, not other news |
+| Deribit's coin-settled BTC and ETH options, 2016-11 to 2019 | R593 | Kiro: `DATA_SOURCES.md` lists the lab's trades from 2016-11 | weekly straddles rebuilt from trades; paid in coins, not dollars |
+| dYdX v3 alt perps 2020-2024, and Bitfinex status rows before 2021 | R509, R922 | nothing | one availability request each |
+| Paris squeeze-out spread (buy under the price the buy-out will pay) | new, a French PEA can hold it | nothing | needs small-cap prices; London Strategic Edge lists only 400 European shares |
+| Gold week-ends and the euro | R1418 | **done**: [R947](../../experiments/x_goldweekend_v1/FINDINGS.md) | |

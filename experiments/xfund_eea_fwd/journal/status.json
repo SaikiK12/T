@@ -1,20 +1,20 @@
 {
  "lane": "xfund_eea_fwd",
  "rid": "R509",
- "updated": "2026-12-25T01:19:10.797523+00:00",
+ "updated": "2026-12-28T01:20:10.134639+00:00",
  "waiting": false,
  "ready": {
   "kraken": 1.0,
   "hyperliquid": 1.0
  },
  "data": {
-  "hyperliquid": {
+  "kraken": {
    "files": 111,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
   },
-  "kraken": {
+  "hyperliquid": {
    "files": 111,
    "failed": 0,
    "changed_on_overlap": 0,
@@ -119,18 +119,6 @@
     "spread_in": 0.5111
    },
    {
-    "coin": "CFX",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.3873
-   },
-   {
-    "coin": "XMR",
-    "long": "kraken",
-    "short": "hyperliquid",
-    "spread_in": 0.6563
-   },
-   {
     "coin": "NOT",
     "long": "hyperliquid",
     "short": "kraken",
@@ -147,18 +135,30 @@
     "long": "kraken",
     "short": "hyperliquid",
     "spread_in": 0.3951
+   },
+   {
+    "coin": "SAGA",
+    "long": "hyperliquid",
+    "short": "kraken",
+    "spread_in": 0.5007
+   },
+   {
+    "coin": "GALA",
+    "long": "kraken",
+    "short": "hyperliquid",
+    "spread_in": 0.4617
    }
   ],
-  "scored_days": 36,
+  "scored_days": 39,
   "late_days": 1,
-  "total": 0.014648077899999999,
-  "total_2x": 0.0131780779,
-  "total_3x": 0.011708077899999999,
-  "total_close": 0.016893730899999997,
-  "nw_t": 3.290501874765497,
+  "total": 0.015098478799999999,
+  "total_2x": 0.0135584788,
+  "total_3x": 0.0120184788,
+  "total_close": 0.017256499199999997,
+  "nw_t": 3.1700593631387752,
   "max_drawdown": -0.0029268430999999998,
   "replay_days": 28,
   "replay_total": 0.0007422842
  },
- "last_day": "2026-12-25"
+ "last_day": "2026-12-28"
 }

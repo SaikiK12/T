@@ -1,6 +1,6 @@
 {
- "utc": "2026-12-25T16:52:38Z",
- "today": "2026-12-25",
+ "utc": "2026-12-27T16:39:20Z",
+ "today": "2026-12-27",
  "reads": {
   "R523": {
    "state": "run",
@@ -19,21 +19,21 @@
   },
   "R510": {
    "state": "run",
-   "scored_days": 36,
+   "scored_days": 38,
    "verdict": "PASS"
   },
   "R512": {
    "state": "run",
-   "scored_days": 35,
+   "scored_days": 37,
    "verdict": "RUNNING"
   },
   "R514": {
    "state": "gated",
-   "scored_days": 12
+   "scored_days": 14
   },
   "R521": {
    "state": "run",
-   "scored_days": 33,
+   "scored_days": 35,
    "verdict": "FAIL"
   },
   "R509": {
@@ -49,7 +49,5 @@
    "scored_days": null
   }
  },
- "written": [
-  "R527-30_2026-12-25.json"
- ]
+ "written": []
 }

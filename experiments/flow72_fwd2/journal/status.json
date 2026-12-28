@@ -1,41 +1,41 @@
 {
- "last_hour": "2026-12-25T19:00:00+00:00",
- "days_scored": 85,
+ "last_hour": "2026-12-28T11:00:00+00:00",
+ "days_scored": 88,
  "short_now": {
   "tvc": [
-   "1000PEPEUSDT",
-   "BTWUSDT",
+   "BNBUSDT",
    "KORUUSDT",
    "SAMSUNGUSDT",
+   "SNXXUSDT",
    "SOXLUSDT",
    "TQQQUSDT"
   ],
   "t24": [
+   "1000PEPEUSDT",
    "BTWUSDT",
    "EDENUSDT",
-   "INITUSDT",
-   "MSTRUSDT",
-   "RIVERUSDT",
-   "SKYAIUSDT"
+   "ENAUSDT",
+   "EVAAUSDT",
+   "NVDAUSDT"
   ],
   "t4": [
-   "BTWUSDT",
-   "EDENUSDT",
+   "1000PEPEUSDT",
+   "BZUSDT",
    "EVAAUSDT",
-   "INITUSDT",
-   "RIVERUSDT",
-   "SKYAIUSDT"
+   "NEARUSDT",
+   "SOXSUSDT",
+   "SUIUSDT"
   ]
  },
  "A": {
-  "days": 85,
-  "total": -0.9478514965366028,
-  "total_2x": -1.0012934842757557,
-  "total_3x": -1.0547354720149094,
+  "days": 88,
+  "total": -0.9011762915762395,
+  "total_2x": -0.9565086948612116,
+  "total_3x": -1.0118410981461836,
   "go_real": {
-   "n": 85,
-   "mean": -0.011151194076901209,
-   "hit": 0.5176470588235295,
+   "n": 88,
+   "mean": -0.01024063967700272,
+   "hit": 0.5227272727272727,
    "worst": -0.9831884646654894,
    "invalid_n": 0,
    "n_clusters": null,
@@ -48,9 +48,9 @@
    },
    "pass": false
   },
-  "ann": -4.070185838068942,
-  "sharpe": -1.8628665574667704,
-  "t_nw": -0.8449428532839478,
+  "ann": -3.737833482105993,
+  "sharpe": -1.7388586170814149,
+  "t_nw": -0.7992117696554483,
   "max_dd": 1.3626505498681154,
   "prereg": {
    "pass_now": false,
@@ -60,14 +60,14 @@
   }
  },
  "B": {
-  "days": 85,
-  "total": -0.6569313301640243,
-  "total_2x": -0.6664663595815173,
-  "total_3x": -0.6760013889990096,
+  "days": 88,
+  "total": -0.6532078070239759,
+  "total_2x": -0.663236312433086,
+  "total_3x": -0.6732648178421958,
   "go_real": {
-   "n": 85,
-   "mean": -0.007728603884282638,
-   "hit": 0.5529411764705883,
+   "n": 88,
+   "mean": -0.007422815988908816,
+   "hit": 0.5454545454545454,
    "worst": -0.7113375968618669,
    "invalid_n": 0,
    "n_clusters": null,
@@ -75,14 +75,14 @@
     "finite_returns": true,
     "enough_scored": true,
     "mean_positive": false,
-    "hit_rate": true,
+    "hit_rate": false,
     "no_tail_event": false
    },
    "pass": false
   },
-  "ann": -2.820940417763163,
-  "sharpe": -1.8580470985336939,
-  "t_nw": -0.8816497551414267,
+  "ann": -2.7093278359517177,
+  "sharpe": -1.8156808095389276,
+  "t_nw": -0.8749140809450116,
   "max_dd": 0.8646517775786027,
   "prereg": {
    "pass_now": false,

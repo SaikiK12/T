@@ -59,6 +59,7 @@ WHAT = {
     "research/intake": "every received source, card and reel transcript",
     "research/allocator": "the Bayesian allocator's population, weekly report and allocation (scripts/allocate.py)",
     "research/discovery": "discovery notes",
+    "research/portfolio": "the living portfolio's board (board.csv), rendered to docs/guides/PORTEFEUILLE.fr.md",
     "research/datasets": "small tracked datasets",
     "research/fixtures": "test fixtures",
     "research/mexc_funding_forecasts": "MEXC funding forecast captures (hashed protocol)",

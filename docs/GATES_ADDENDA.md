@@ -80,3 +80,29 @@ of this section: eight of its "fresh" pairs were not fresh, and it said "real" w
   The fuller formula is fooled in the same way by results that lean on each other (`lean`).
 - **What the field says.** Chen and Dim, "High-Throughput Asset Pricing" ([arXiv 2311.10685v3](https://arxiv.org/pdf/2311.10685v3), read in full), on 136,000 stock strategies: "Multiple testing methods popular in finance fail to identify most
   out-of-sample performers" (abstract). A correction by family predicts better, except after "a structural break in predictability around 2004" (its figure note).
+
+## 2026-12-26: measured rules for lanes frozen from today (R946 and `docs/reviews/rules_audit_20261226.md`)
+The owner asked whether the basic rules are the best ones. These apply to new lanes only; nothing frozen changes.
+- **One pass look, at the planned end.** Keep the futility stop and the kill switch; calibrate the bar on the lane's own
+  noise. On made-up books at the same false-pass rate, one look at day 180 passed 79% of real edges of 3.33 bp a day,
+  two looks (90, 180) 71% (R946).
+- **No pass on repeated daily looks at t >= 2** (8.5% of empty books pass R514's form, 54% with a hidden loss).
+- **No pass on an e-value with an estimated variance when the series may have no loss yet** (R946, hidden-loss book).
+  Use `lab/anytime_v2.py`; `lab/anytime.py` floors the tail and stays only for R512.
+- **Plan with the measured survival** of a gain (carry 0.18, all claims 0.15, `truth_math_20261222/shrink_fits.csv`),
+  not "half".
+- **Costs from the book** where it can be walked: R509's legs cost 12 to 22 bp against the flat 7.
+- **The money rule of 2026-12-22 stays a proposal** until the owner answers.
+
+## 2026-12-26: the money rule is adopted
+The owner was asked whether to adopt the rule of 2026-12-22 and answered "Fais juste les bons choix" (just make the
+right choices). Kiro adopted it. He can reverse it by saying so.
+- **What decides a stake:** `lab.money.decide(results, worst_loss, week=None)`: mean two standard errors above zero with
+  one imagined worst loss added, at least 20 results (summed by week when they lean on each other, the loss counted
+  twice), stake 20% divided by that loss. The imagined loss is never smaller than the worst one seen.
+- **Why not both rules together:** `go_real()` opened for up to 68% of made-up books with no edge and never for books
+  whose gains are rare and large; requiring both would have kept the second fault.
+- **`go_real()`** stays in `lab/gate.py` for the lanes frozen with it, and reports beside; it no longer decides. The
+  allocator's page still prints it.
+- **Unchanged:** a frozen test passed on unseen data first, small stakes, placed by the owner, no order from the lab.
+- **Today it changes nothing:** no lane has 20 weeks of forward results.
