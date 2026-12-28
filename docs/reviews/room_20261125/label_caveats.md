@@ -242,3 +242,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R512 xfund_eea3_fwd** (2026-12-26): `lab/anytime.py` gives a huge e-value to a steadily losing stretch (R946). The error needs a mean daily loss 3 to 8 times the daily spread (day 180 to day 30); a carry book losing like that trips its -3% kill switch first. Its word is not expected to change.
 - **R1426 resting_asia_v1** (2026-12-28): LOSES on 41 weekday nights (`experiments/resting_asia_v1/FINDINGS.md:1`).
 - **R1427 resting_kraken_v1** (2026-12-28): UNDECIDED on 33 week-ends at real trades and books, one week-end is 59% of the total (`experiments/resting_kraken_v1/FINDINGS.md:1`).
+- **R1431 token_premium_v1** (2026-12-28): GONE, no sale in eight unseen week-ends (`experiments/token_premium_v1/FINDINGS.md:1`).
