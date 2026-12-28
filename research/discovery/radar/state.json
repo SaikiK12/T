@@ -44,7 +44,7 @@
 "0.004875": 4,
 "0.005": 16,
 "0.0075": 4,
-"0.02": 537
+"0.02": 531
 },
 "floor": {
 "-0.003": 5,
@@ -52,40 +52,40 @@
 "-0.004875": 4,
 "-0.005": 16,
 "-0.0075": 4,
-"-0.02": 537
+"-0.02": 531
 },
 "interest": {
-"0": 144,
-"0.00005000": 6,
-"0.00010000": 434
+"0": 140,
+"0.00005000": 5,
+"0.00010000": 433
 },
 "interval_h": {
-"1.0": 26,
+"1.0": 30,
 "4.0": 359,
-"8.0": 199
+"8.0": 189
 }
 },
 "bitget": {
 "cap": {
-"0.01": 450,
+"0.01": 455,
 "0.0132": 35,
 "0.015": 14,
 "0.018": 17,
-"0.01875": 77,
-"0.02": 294
+"0.01875": 76,
+"0.02": 295
 },
 "floor": {
-"-0.01": 450,
+"-0.01": 455,
 "-0.0132": 35,
 "-0.015": 14,
 "-0.018": 17,
-"-0.01875": 77,
-"-0.02": 294
+"-0.01875": 76,
+"-0.02": 295
 },
 "interval_h": {
-"1.0": 6,
-"4.0": 370,
-"8.0": 546
+"1.0": 5,
+"4.0": 371,
+"8.0": 551
 }
 },
 "deribit": {
@@ -137,37 +137,37 @@
 },
 "gate": {
 "funding_cap_ratio": {
-"0.75": 689,
+"0.75": 685,
 "1": 34,
 "1.3333": 12,
 "1.5": 19,
-"2": 227,
+"2": 223,
 "4": 32
 },
 "funding_interval": {
-"14400": 355,
-"28800": 676,
-"3600": 5
+"14400": 350,
+"28800": 666,
+"3600": 12
 },
 "interest_rate": {
 "0": 513,
-"0.0003": 523
+"0.0003": 515
 },
 "taker_fee_rate": {
-"0.00075": 1036
+"0.00075": 1028
 }
 },
 "hyperliquid": {
 "growthMode": {
-"enabled": 261
+"enabled": 275
 },
 "maxLeverage": {
-"10": 226,
+"10": 227,
 "15": 20,
 "20": 70,
 "25": 28,
-"3": 142,
-"5": 78
+"3": 143,
+"5": 90
 }
 },
 "kraken": {
@@ -185,17 +185,17 @@
 "0.00525": 20,
 "0.0075": 5,
 "0.01": 10,
-"0.02": 663,
+"0.02": 655,
 "0.0375": 7
 },
 "fundingRateGranularity": {
-"14400000": 421,
+"14400000": 417,
 "28800000": 307,
-"3600000": 6,
-"None": 2
+"3600000": 2,
+"None": 1
 },
 "takerFeeRate": {
-"0.0006": 736
+"0.0006": 727
 }
 },
 "lighter": {
@@ -205,19 +205,19 @@
 },
 "mexc": {
 "maxLeverage": {
-"100": 118,
-"125": 52,
-"20": 649,
+"100": 117,
+"125": 51,
+"20": 651,
 "200": 55,
 "25": 34,
-"50": 214
+"50": 212
 },
 "takerFeeRate": {
-"0": 152,
-"0.0001": 15,
-"0.0002": 894,
-"0.0004": 84,
-"0.001": 10
+"0": 137,
+"0.0001": 9,
+"0.0002": 377,
+"0.0004": 617,
+"0.001": 13
 }
 },
 "okx": {
@@ -239,10 +239,10 @@
 "0.0001000000000000": 287
 },
 "interval_h": {
-"1.0": 2,
-"2.0": 2,
-"4.0": 212,
-"8.0": 342
+"1.0": 11,
+"2.0": 1,
+"4.0": 213,
+"8.0": 333
 }
 },
 "okx_xperp": {},
@@ -308,100 +308,100 @@
 },
 "discovery": {
 "coingecko_derivatives_volume": {
-"Aevo": 81,
-"AlphaX (Futures)": 25,
-"Antarctic ": 55,
-"ApeX Omni": 54,
-"Arcus (Futures)": 58,
-"Aster (Futures)": 35,
-"BBX": 48,
-"BTSE (Futures)": 40,
-"BULK": 77,
-"BYDFi (Futures)": 8,
-"Backpack (Futures)": 66,
-"Biconomy (Futures)": 20,
-"BigONE Futures": 38,
+"Aevo": 78,
+"AlphaX (Futures)": 26,
+"Antarctic ": 58,
+"ApeX Omni": 48,
+"Arcus (Futures)": 60,
+"Aster (Futures)": 34,
+"BBX": 46,
+"BTSE (Futures)": 43,
+"BULK": 74,
+"BYDFi (Futures)": 20,
+"Backpack (Futures)": 63,
+"Biconomy (Futures)": 18,
+"BigONE Futures": 40,
 "Binance (Futures)": 1,
-"BingX (Futures)": 27,
-"BitKan (Futures)": 37,
-"Bitfinex (Futures)": 74,
-"Bitget Futures": 18,
-"Bitrue (Futures)": 29,
-"Bitstamp by Robinhood (Futures)": 59,
+"BingX (Futures)": 25,
+"BitKan (Futures)": 39,
+"Bitfinex (Futures)": 71,
+"Bitget Futures": 19,
+"Bitrue (Futures)": 27,
+"Bitstamp by Robinhood (Futures)": 55,
 "Bitunix Futures": 23,
-"BloFin (Futures)": 43,
+"BloFin (Futures)": 45,
 "Bullish (Futures)": 69,
-"Bybit (Futures)": 10,
-"CoinUp.io (Futures)": 9,
+"Bybit (Futures)": 11,
+"CoinUp.io (Futures)": 8,
 "CoinW (Futures)": 2,
 "Coincall": 75,
-"Crypto.com Exchange (Futures)": 53,
-"Decibel": 71,
-"Deepcoin (Derivatives)": 15,
-"Delta Exchange (Futures)": 87,
-"DeriW": 68,
-"Deribit": 21,
-"Derive (Futures)": 79,
-"DipTrade (Futures)": 13,
-"EVEDEX": 36,
-"Extended": 60,
-"Flipster": 72,
-"GMX Perpetuals V2 (Arbitrum)": 67,
-"GMX Perpetuals V2 (Avalanche)": 90,
-"GMX Perpetuals V2 (Solana)": 63,
+"Crypto.com Exchange (Futures)": 52,
+"Decibel": 79,
+"Deepcoin (Derivatives)": 14,
+"Delta Exchange (Futures)": 89,
+"DeriW": 66,
+"Deribit": 16,
+"Derive (Futures)": 76,
+"DipTrade (Futures)": 12,
+"EVEDEX": 38,
+"Extended": 67,
+"Flipster": 77,
+"GMX Perpetuals V2 (Arbitrum)": 73,
+"GMX Perpetuals V2 (Avalanche)": 93,
+"GMX Perpetuals V2 (Solana)": 68,
 "GRVT": 51,
-"Gate (Futures)": 12,
-"Gate DEX": 62,
+"Gate (Futures)": 10,
+"Gate DEX": 50,
 "Gemini Derivatives": 95,
-"Globe (Derivatives)": 78,
-"HTX Futures": 39,
-"Helix (Futures)": 73,
+"Globe (Derivatives)": 82,
+"HTX Futures": 36,
+"Helix (Futures)": 70,
 "Hotcoin (Futures)": 22,
 "Hyperliquid (Futures)": 17,
-"IO Trader": 52,
+"IO Trader": 53,
 "KCEX (Futures)": 6,
-"Kalshi": 30,
-"Katana Perps": 89,
+"Kalshi": 35,
+"Katana Perps": 88,
 "Kraken (Futures)": 41,
-"KuCoin Futures": 31,
-"LBank (Futures)": 33,
+"KuCoin Futures": 33,
+"LBank (Futures)": 32,
 "LeveX (Futures)": 61,
-"Lighter": 32,
-"MEXC (Futures)": 16,
-"Nado": 57,
-"Niza.fun (Futures)": 83,
+"Lighter": 30,
+"MEXC (Futures)": 13,
+"Nado": 59,
+"Niza.fun (Futures)": 84,
 "OKX (Futures)": 3,
-"Ondo Perps": 44,
-"OrangeX Futures": 11,
-"Orderly (Derivatives)": 82,
-"Ourbit (Futures)": 14,
-"Pacifica": 45,
+"Ondo Perps": 37,
+"OrangeX Futures": 9,
+"Orderly (Derivatives)": 83,
+"Ourbit (Futures)": 15,
+"Pacifica": 49,
 "Paradex": 86,
-"Phemex (Futures)": 42,
-"Phoenix": 76,
-"Polymarket Perps": 70,
-"PrimeXBT": 34,
-"QFEX": 46,
-"RISEx": 65,
+"Phemex (Futures)": 44,
+"Phoenix": 65,
+"Polymarket Perps": 72,
+"PrimeXBT": 31,
+"QFEX": 57,
+"RISEx": 62,
 "Robinhood Chain Lighter (Futures)": 56,
-"SoDEX (Futures)": 50,
+"SoDEX (Futures)": 54,
 "SparkDEX Perps": 97,
 "Storm Trade": 94,
-"Strike Finance": 84,
-"Synthetix": 93,
+"Strike Finance": 81,
+"Synthetix": 92,
 "Tapbit (Futures)": 5,
 "Toobit Futures": 7,
 "TurboFlow": 64,
-"VALR Futures": 92,
-"Variational Omni": 26,
+"VALR Futures": 90,
+"Variational Omni": 28,
 "WEEX (Futures)": 4,
-"WOO X (Futures)": 88,
-"WhiteBIT Futures": 28,
-"XOX": 49,
-"XT.COM (Derivatives)": 19,
+"WOO X (Futures)": 87,
+"WhiteBIT Futures": 29,
+"XOX": 47,
+"XT.COM (Derivatives)": 21,
 "Zoomex (Futures)": 24,
 "dYdX Chain": 85,
-"edgeX": 47,
+"edgeX": 42,
 "gTrade (Arbitrum)": 80,
 "gTrade (Base)": 91,
 "gTrade (Polygon)": 96
@@ -412,183 +412,172 @@
 "Aftermath Perps": 51,
 "Antarctic": 7,
 "Apex Omni": 23,
-"Arcus Perps": 19,
+"Arcus Perps": 24,
 "Aster Perps": 3,
 "BULK": 35,
-"Bounce.Tech": 62,
+"Bounce.Tech": 61,
 "Bullbit PERP DEX": 34,
 "Bullet Perps": 46,
 "Canborsa": 67,
-"Carbon.inc": 47,
-"Challenge4Trading Perp": 90,
+"Carbon.inc": 59,
+"Challenge4Trading Perp": 91,
 "Contango V2": 17,
-"DeBox Perps": 78,
+"DeBox Perps": 81,
 "Decibel": 43,
-"Denaria GMX": 73,
-"Derive V3 Perps": 15,
-"DipTrade Perps": 64,
-"Everstrike": 85,
-"Extended Perps": 29,
-"GMX EVM": 26,
-"GMX Solana": 14,
+"Denaria GMX": 75,
+"Derive V3 Perps": 14,
+"DipTrade Perps": 63,
+"Everstrike": 86,
+"Extended Perps": 25,
+"GMX EVM": 27,
+"GMX Solana": 15,
 "GUM Perps": 45,
 "Gains Network": 44,
-"GrowStreams Perps": 71,
+"GrowStreams Perps": 73,
 "Grvt Perps": 6,
 "HertzFlow": 74,
-"Hibachi": 58,
-"HoldStation DeFutures": 77,
+"Hibachi": 57,
+"HoldStation DeFutures": 76,
 "Hyperliquid Perps": 1,
 "Injective Perps": 49,
-"JetBit": 59,
-"Jupiter Perpetual Exchange": 22,
-"Katana Perps": 56,
-"KiloEx": 55,
-"Kinetiq Markets": 68,
+"JetBit": 56,
+"Jupiter Perpetual Exchange": 19,
+"Katana Perps": 52,
+"KiloEx": 53,
+"Kinetiq Markets": 71,
 "LayerZero ATLAS": 41,
-"LeverUp": 79,
+"LeverUp": 77,
 "Lighter Perps": 5,
 "Lighter Robinhood Perps": 13,
 "MUX Perps": 72,
-"MYX Finance": 89,
-"Meridian Perps": 50,
-"Moonlander": 86,
-"N1 Exchange Perps": 66,
+"MYX Finance": 90,
+"Meridian Perps": 48,
+"Moonlander": 87,
+"N1 Exchange Perps": 62,
 "Nado Perps": 31,
-"Ondo Perps": 12,
+"Ondo Perps": 11,
 "Orderly Perps": 33,
 "Ostium": 38,
+"PERPTools ATLAS": 68,
 "Pacifica Perps": 28,
 "Paradex Perps": 36,
 "Paragon": 40,
-"Phoenix Perp": 10,
-"Pika V4": 76,
-"Plether": 82,
-"Polymarket Perps": 27,
-"PopDEX Perps": 11,
-"Primit Perps": 87,
-"QFEX": 8,
+"Phoenix Perp": 8,
+"Pika V4": 79,
+"Plether": 78,
+"Polymarket Perps": 29,
+"PopDEX Perps": 12,
+"Primit Perps": 89,
+"QFEX": 10,
 "RISEx": 30,
-"RWA Perp": 84,
+"RWA Perp": 85,
 "Reya Perps": 42,
-"Rubin Trade": 81,
-"SYMMIO": 54,
+"Rubin Trade": 80,
+"SYMMIO": 65,
 "Sai": 69,
 "SoDEX Perps": 20,
-"SomniaX Perps": 61,
+"SomniaX Perps": 58,
 "SparkDEX Perps": 70,
-"StandX Perps": 65,
-"Storm Trade": 57,
-"Stratos Perps": 75,
-"Strike Finance Perpetuals": 52,
+"StandX Perps": 66,
+"Storm Trade": 54,
+"Stratos Perps": 83,
+"Strike Finance Perpetuals": 50,
 "SunX": 39,
-"SynFutures V3": 53,
+"SynFutures V3": 55,
 "Synthetix V4": 60,
-"Tristero Margin": 80,
+"Tristero Margin": 82,
 "TxFlow Perps": 32,
-"UXUY Wallet Perps V2": 48,
+"UXUY Wallet Perps V2": 47,
 "Variational": 4,
-"Velocity": 83,
+"Velocity": 84,
 "Veranta": 16,
-"XOX Perps": 24,
+"XOX Perps": 22,
 "ZEUS": 88,
-"ZO Perps": 63,
+"ZO Perps": 64,
 "dYdX V4": 21,
 "edgeX V2": 9,
-"entropy.io": 25,
+"entropy.io": 26,
 "trade[XYZ]": 2
 }
 },
 "gems": [
-"H100:bitget>okx",
-"H100:aevo>okx",
 "BTW:aster>okx",
 "BTW:bitget>okx",
-"EVAA:aster>bitget",
-"XMR:aevo>bitget",
 "BTW:aster>bitget",
-"INIT:bitget>aster",
+"BARD:aster>okx",
+"BARD:bitget>okx",
+"IDOL:bitget>aster",
+"MOODENG:okx>apex",
+"MOODENG:bitget>apex",
+"XMR:aevo>bitget",
 "ALGO:okx>dydx",
+"STRN:okx>aster",
 "ALGO:bitget>dydx",
 "SKYAI:bitget>aster",
-"S:orderly>bitget",
-"TAG:bitget>aster",
-"SOMI:apex>bitget",
+"EVAA:aster>bitget",
+"SPCX:aster>apex",
 "SPCX:aster>pacifica",
 "SPCX:aster>aevo",
-"BIGTIME:okx>bitget",
-"B2:bitget>aster",
-"RATS:bitget>aster",
-"MANTRA:aster>bitget",
-"XMR:paradex>bitget",
-"SOMI:apex>aster",
-"S:orderly>aster",
+"O:aster>bitget",
+"UP:aster>okx",
 "SPCX:aster>paradex",
-"IDOL:bitget>aster",
-"SPACE:bitget>aster",
-"AXIS:bitget>aster",
-"XTEN:aster>extended",
-"VANA:aster>bitget",
-"SPACE:okx>aster",
-"AXL:aster>bitget",
-"BAN:bitget>aster",
-"STRK:okx>pacifica",
-"TRUMP:orderly>pacifica",
-"ZEST:bitget>aster",
-"NMR:okx>bitget",
-"S:okx>bitget",
-"ATH:aster>okx",
-"USO:okx>apex",
-"APR:bitget>aster",
-"PEPE:orderly>pacifica",
-"SKY:apex>bitget",
-"ATH:aster>bitget",
-"PROS:okx>aster",
-"CLANKER:bitget>aster",
-"TRUMP:okx>aevo",
-"VELVET:bitget>aster",
-"PI:okx>bitget",
-"S:orderly>okx",
-"NG:okx>paradex",
-"STEEM:aster>bitget",
-"POL:orderly>aevo",
-"AZTEC:okx>bitget",
-"APE:okx>bitget",
-"TRUMP:okx>pacifica",
-"TRUMP:orderly>aevo",
-"POLYMARKET:bitget>aster",
-"PROS:bitget>aster",
-"BONK:orderly>pacifica",
-"AXIS:okx>aster",
-"SLP:aster>bitget",
 "TRIA:bitget>okx",
-"STRK:bitget>pacifica",
-"TRUMP:bitget>aevo",
-"B:bitget>aster",
-"ORDER:orderly>okx",
+"TAG:bitget>aster",
+"B2:bitget>aster",
+"TRUST:bitget>aster",
+"SOMI:apex>bitget",
+"UB:bitget>aster",
+"HOME:okx>aster",
+"SPACE:bitget>aster",
+"TRIA:bitget>aster",
+"SPACE:okx>aster",
+"APR:bitget>okx",
+"SKDD:okx>bitget",
+"UB:okx>aster",
+"S:okx>bitget",
 "DNA:okx>aster",
+"NAORIS:bitget>aster",
+"VELVET:bitget>aster",
+"WLFI:pacifica>apex",
+"HOME:bitget>aster",
+"TRUMP:bitget>aevo",
 "GWEI:bitget>aster",
-"CC:paradex>bitget",
-"API3:okx>bitget",
+"ALCH:aster>bitget",
+"TRUTH:aster>okx",
+"BR:bitget>aster",
 "RECALL:okx>aster",
-"DATA:okx>bitget",
-"MELANIA:bitget>aevo",
-"RAY:orderly>bitget",
-"TRUMP:bitget>pacifica",
-"CYS:bitget>aster",
+"MANTRA:aster>bitget",
+"TRUST:bitget>okx",
+"TRUMP:okx>aevo",
+"LAYER:aster>apex",
+"B:bitget>aster",
+"PI:okx>bitget",
+"JP225:bitget>okx",
+"STEEM:aster>bitget",
+"BAN:bitget>aster",
+"\u725b\u6765:aster>bitget",
+"AT:aster>okx",
 "TRUMP:paradex>aevo",
-"CYBER:aster>bitget",
-"SPX:orderly>bitget",
-"WOO:okx>bitget",
-"POL:orderly>bitget",
-"AVNT:bitget>okx",
-"ZRX:okx>bitget",
-"WLFI:okx>pacifica",
-"KSM:okx>bitget",
-"XAU:extended>orderly",
+"AIO:bitget>aster",
+"AT:aster>bitget",
+"VANA:aster>bitget",
+"SOON:bitget>okx",
+"KITE:okx>aster",
+"TRUMP:bitget>pacifica",
+"KITE:bitget>aster",
+"CASHCAT:aster>apex",
+"METIS:okx>bitget",
+"LAYER:okx>apex",
+"BERA:okx>apex",
+"ENS:apex>bitget",
+"TRUMP:okx>pacifica",
+"DATA:okx>bitget",
+"RECALL:bitget>aster",
+"INX:bitget>aster",
+"CRO:okx>bitget",
 "PIEVERSE:okx>aster"
 ],
-"last_run_utc": "2026-12-22T19:50:12Z",
+"last_run_utc": "2026-12-28T16:55:29Z",
 "listings": {
 "aevo": [
 "1000BONK-PERP",
@@ -826,7 +815,6 @@
 "AAPLUSDT",
 "AAVEUSDT",
 "ACEUSDT",
-"ACNUSD1",
 "ACUUSDT",
 "ADAUSDT",
 "ADBEUSDT",
@@ -913,7 +901,6 @@
 "BMNRUSDT",
 "BMTUSDT",
 "BNBUSDT",
-"BNCUSD1",
 "BOMEUSDT",
 "BREVUSDT",
 "BRKBUSDT",
@@ -1028,7 +1015,6 @@
 "FRAXUSDT",
 "FUNUSDT",
 "FUSDT",
-"FUTUUSDT",
 "GALAUSDT",
 "GENIUSUSDT",
 "GIGGLEUSDT",
@@ -1036,7 +1022,6 @@
 "GMEUSDT",
 "GMTUSDT",
 "GOOGLUSDT",
-"GPROUSD1",
 "GPSUSDT",
 "GRAMUSDT",
 "GRASSUSDT",
@@ -1178,7 +1163,6 @@
 "ORCAUSDT",
 "ORCLUSDT",
 "ORDIUSDT",
-"OURAUSD1",
 "OUSDT",
 "PARTIUSDT",
 "PAXGUSDT",
@@ -1305,7 +1289,6 @@
 "THEUSDT",
 "TIAUSDT",
 "TLMUSDT",
-"TMXUSDT",
 "TNSRUSDT",
 "TOSHIUSDT",
 "TOWNSUSDT",
@@ -1811,6 +1794,7 @@
 "ISRGUSDT",
 "ITCUSDT",
 "ITUBUSDT",
+"IVVUSDT",
 "IWMUSDT",
 "JASMYUSDT",
 "JCTUSDT",
@@ -1974,6 +1958,7 @@
 "NVOUSDT",
 "NVSUSDT",
 "NXPCUSDT",
+"NXPIUSDT",
 "OGNUSDT",
 "OGUSDT",
 "OKLOUSDT",
@@ -1983,6 +1968,7 @@
 "ONEUSDT",
 "ONGUSDT",
 "ONTUSDT",
+"ONUSDT",
 "OPENAIUSDT",
 "OPENUSDT",
 "OPGUSDT",
@@ -2052,6 +2038,7 @@
 "RAREUSDT",
 "RAVEUSDT",
 "RAYUSDT",
+"RBLXSTOCKUSDT",
 "RDDTUSDT",
 "RDWUSDT",
 "RECALLUSDT",
@@ -2147,6 +2134,7 @@
 "SQQQUSDT",
 "SSBIOLOGICSUSDT",
 "SSPCUSDT",
+"SSTOCKUSDT",
 "SSVUSDT",
 "STABLEUSDT",
 "STEEMUSDT",
@@ -3019,7 +3007,6 @@
 "CAKE_USDT",
 "CAMBRICON_USDT",
 "CAP_USDT",
-"CARDS_USDT",
 "CARR_USDT",
 "CARV_USDT",
 "CASHCAT_USDT",
@@ -3067,7 +3054,6 @@
 "CONL_USDT",
 "COOKIE_USDT",
 "COP_USDT",
-"CORE_USDT",
 "CORZ_USDT",
 "COST_USDT",
 "COTI_USDT",
@@ -3086,7 +3072,6 @@
 "CSOPSAMSUNG2L_USDT",
 "CSOPSKHYNIX2L_USDT",
 "CSX_USDT",
-"CTK_USDT",
 "CTR_USDT",
 "CTSI_USDT",
 "CT_USDT",
@@ -3104,6 +3089,7 @@
 "DASH_USDT",
 "DATA_USDT",
 "DDOG_USDT",
+"DEEPSEEK_USDT",
 "DEEPTECH_USDT",
 "DEEP_USDT",
 "DELL_USDT",
@@ -3174,7 +3160,6 @@
 "FIL_USDT",
 "FISV_USDT",
 "FIX_USDT",
-"FLEX_USDT",
 "FLNC_USDT",
 "FLOCK_USDT",
 "FLOKI_USDT",
@@ -3240,7 +3225,6 @@
 "HANMI_USDT",
 "HBAR_USDT",
 "HD_USDT",
-"HEI_USDT",
 "HEMI_USDT",
 "HENGRUI_USDT",
 "HHGRACE_USDT",
@@ -3249,7 +3233,6 @@
 "HK50_USDT",
 "HLT_USDT",
 "HMSTR_USDT",
-"HNT_USDT",
 "HOLO_USDT",
 "HOME_USDT",
 "HOOD_USDT",
@@ -3370,7 +3353,6 @@
 "LQD_USDT",
 "LQTY_USDT",
 "LRCX_USDT",
-"LRC_USDT",
 "LSK_USDT",
 "LTC_USDT",
 "LULU_USDT",
@@ -3413,7 +3395,6 @@
 "MINIMAXHKD_USDT",
 "MINIMAX_USDT",
 "MIRA_USDT",
-"MITO_USDT",
 "MMT_USDT",
 "MNT_USDT",
 "MOCA_USDT",
@@ -3855,7 +3836,6 @@
 "YONGDING_USDT",
 "YPF_USDT",
 "ZAMA_USDT",
-"ZBCN_USDT",
 "ZBT_USDT",
 "ZCSH_USDT",
 "ZEC_USDT",
@@ -4169,7 +4149,9 @@
 "hyna:ZEC",
 "io:AAPL",
 "io:AMD",
+"io:ANDURIL",
 "io:ANTH",
+"io:BA",
 "io:CRCL",
 "io:DRAM",
 "io:EWY",
@@ -4179,6 +4161,8 @@
 "io:H100",
 "io:INTC",
 "io:IONQ",
+"io:KLSH",
+"io:KRAK",
 "io:LMT",
 "io:META",
 "io:MOONSHOT",
@@ -4188,6 +4172,7 @@
 "io:NVDA",
 "io:NVDL",
 "io:OAI",
+"io:POLY",
 "io:PRL",
 "io:RBLX",
 "io:SBE",
@@ -4198,6 +4183,7 @@
 "io:TCNT",
 "io:TSLA",
 "io:U",
+"io:UVXY",
 "io:XIAOMI",
 "kBONK",
 "kDOGS",
@@ -4318,6 +4304,7 @@
 "xyz:AMD",
 "xyz:AMEC",
 "xyz:AMZN",
+"xyz:ANDURIL",
 "xyz:ANT",
 "xyz:APP",
 "xyz:ARM",
@@ -4335,12 +4322,14 @@
 "xyz:CATL",
 "xyz:CBRS",
 "xyz:CL",
+"xyz:COGNITION",
 "xyz:COHR",
 "xyz:COIN",
 "xyz:COPPER",
 "xyz:CORN",
 "xyz:COST",
 "xyz:CRCL",
+"xyz:CRUSOE",
 "xyz:CRWD",
 "xyz:CRWV",
 "xyz:CVX",
@@ -4378,9 +4367,11 @@
 "xyz:JIO",
 "xyz:JP225",
 "xyz:JPY",
+"xyz:KALSHI",
 "xyz:KIOXIA",
 "xyz:KORU",
 "xyz:KR200",
+"xyz:KRAKEN",
 "xyz:KRE",
 "xyz:KRW",
 "xyz:KSTR",
@@ -4413,14 +4404,18 @@
 "xyz:OURA",
 "xyz:PALLADIUM",
 "xyz:PANW",
+"xyz:PERP",
 "xyz:PLATINUM",
 "xyz:PLTR",
+"xyz:POLY",
 "xyz:PURRDAT",
 "xyz:QCOM",
 "xyz:QNT",
+"xyz:RAMP",
 "xyz:RBLX",
 "xyz:RDDT",
 "xyz:RELIANCE",
+"xyz:REVOLUT",
 "xyz:RIVN",
 "xyz:RKLB",
 "xyz:SHAZ",
@@ -4440,9 +4435,12 @@
 "xyz:SOXS",
 "xyz:SP500",
 "xyz:SPCX",
+"xyz:SSI",
 "xyz:STRC",
+"xyz:STRIPE",
 "xyz:STX",
 "xyz:TENCENT",
+"xyz:THINK",
 "xyz:TLT",
 "xyz:TQQQ",
 "xyz:TSLA",
@@ -4470,21 +4468,23 @@
 "xyz:ZM"
 ],
 "kraken": [
-"FF_ETHUSD_261223",
-"FF_ETHUSD_261224",
-"FF_ETHUSD_261225",
+"FF_ETHUSD_261229",
+"FF_ETHUSD_261230",
+"FF_ETHUSD_261231",
+"FF_ETHUSD_270101",
 "FF_ETHUSD_270129",
 "FF_ETHUSD_270326",
 "FF_ETHUSD_270625",
-"FF_HYPEUSD_261225",
+"FF_HYPEUSD_270101",
 "FF_HYPEUSD_270129",
 "FF_HYPEUSD_270326",
-"FF_SOLUSD_261225",
+"FF_SOLUSD_270101",
 "FF_SOLUSD_270129",
 "FF_SOLUSD_270326",
-"FF_XBTUSD_261223",
-"FF_XBTUSD_261224",
-"FF_XBTUSD_261225",
+"FF_XBTUSD_261229",
+"FF_XBTUSD_261230",
+"FF_XBTUSD_261231",
+"FF_XBTUSD_270101",
 "FF_XBTUSD_270129",
 "FF_XBTUSD_270326",
 "FF_XBTUSD_270625",
@@ -4695,7 +4695,6 @@
 "1000RATSUSDTM",
 "1INCHUSDTM",
 "1MBABYDOGEUSDTM",
-"2U2USDTM",
 "2ZUSDTM",
 "4USDTM",
 "AAOIUSDTM",
@@ -4708,7 +4707,6 @@
 "ACUUSDTM",
 "ADAUSDTM",
 "ADBEUSDTM",
-"AEONUSDTM",
 "AEROUSDTM",
 "AEVOUSDTM",
 "AGLDUSDTM",
@@ -4768,7 +4766,6 @@
 "AVGOUSDTM",
 "AVNTUSDTM",
 "AWEUSDTM",
-"AXISUSDTM",
 "AXLUSDTM",
 "AXSUSDTM",
 "AXTIUSDTM",
@@ -4789,7 +4786,6 @@
 "BBUSDTM",
 "BBXUSDTM",
 "BCHUSDTM",
-"BDXUSDTM",
 "BEATUSDTM",
 "BELUSDTM",
 "BERAUSDTM",
@@ -4914,7 +4910,6 @@
 "ENSUSDTM",
 "ERAUSDTM",
 "ESEUSDTM",
-"ESIMUSDTM",
 "ESPORTSUSDTM",
 "ESPUSDTM",
 "ETCUSDTM",
@@ -5055,7 +5050,6 @@
 "LONGXIAUSDTM",
 "LPTUSDTM",
 "LQTYUSDTM",
-"LRCUSDTM",
 "LRCXUSDTM",
 "LTCUSDTM",
 "LUNAUSDTM",
@@ -5116,7 +5110,6 @@
 "NESUSDTM",
 "NETUSDTM",
 "NEWTUSDTM",
-"NEXUSDTM",
 "NFLXUSDTM",
 "NIGHTUSDTM",
 "NILUSDTM",
@@ -5377,12 +5370,10 @@
 "XAUTUSDTM",
 "XBIUSDTM",
 "XBTMH27",
-"XBTMZ26",
 "XBTUSDCM",
 "XBTUSDM",
 "XBTUSDTM",
 "XDCUSDTM",
-"XDPUSDTM",
 "XECUSDTM",
 "XIAOMIHKDUSDTM",
 "XLEUSDTM",
@@ -5739,6 +5730,7 @@
 "AMTSTOCK_USDT",
 "AMZNSTOCK_USDT",
 "ANDD_USDT",
+"ANDURILSTOCK_USDT",
 "ANETSTOCK_USDT",
 "ANFSTOCK_USDT",
 "ANIME_USDT",
@@ -6059,7 +6051,6 @@
 "FIGHT_USDT",
 "FILECOIN_USDT",
 "FIXSTOCK_USDT",
-"FLEXSTOCK_USDT",
 "FLNCSTOCK_USDT",
 "FLOCK_USDT",
 "FLOKI_USDT",
@@ -6125,7 +6116,6 @@
 "HBAR_USDT",
 "HCASTOCK_USDT",
 "HDSTOCK_USDT",
-"HEI_USDT",
 "HEMI_USDT",
 "HIMSSTOCK_USDT",
 "HITACHISTOCK_USDT",
@@ -6149,7 +6139,6 @@
 "HUTSTOCK_USDT",
 "HWMSTOCK_USDT",
 "HYPER_USDT",
-"HYPE_USD1",
 "HYPE_USDC",
 "HYPE_USDT",
 "HYUNDAISTOCK_USDT",
@@ -6194,7 +6183,6 @@
 "JCT_USDT",
 "JDSTOCK_USDT",
 "JELLYJELLY_USDT",
-"JEMSTOCK_USDT",
 "JEPQ_USDT",
 "JNJSTOCK_USDT",
 "JOE_USDT",
@@ -6245,6 +6233,7 @@
 "LDO_USDT",
 "LEAD_USDT",
 "LGELECTRONICS_USDT",
+"LIANGZIMAO_USDT",
 "LIGHT_USDT",
 "LINEA_USDT",
 "LINK_USD",
@@ -6314,7 +6303,6 @@
 "MOCA_USDT",
 "MODSTOCK_USDT",
 "MONAD_USDT",
-"MONTRA_USDT",
 "MOODENG_USDT",
 "MORPHO_USDT",
 "MOSTOCK_USDT",
@@ -6467,6 +6455,7 @@
 "PUNCH_USDT",
 "PUNDIX_USDT",
 "PWRSTOCK_USDT",
+"PYBOBO_USDT",
 "PYPLSTOCK_USDT",
 "PYTH_USDT",
 "QBTSSTOCK_USDT",
@@ -6550,6 +6539,7 @@
 "SKSQUARESTOCK_USDT",
 "SKUU_USDT",
 "SKYAI_USDT",
+"SKYNET_USDT",
 "SKY_USDT",
 "SLBSTOCK_USDT",
 "SLP_USDT",
@@ -6568,6 +6558,7 @@
 "SNX_USDT",
 "SOFISTOCK_USDT",
 "SOFTBANKSTOCK_USDT",
+"SOLC_USDT",
 "SOLV_USDT",
 "SOL_USD",
 "SOL_USD1",
@@ -6791,7 +6782,6 @@
 "XPL_USDT",
 "XPT_USDT",
 "XRP_USD",
-"XRP_USD1",
 "XRP_USDC",
 "XRP_USDT",
 "XTZ_USDT",
@@ -6805,7 +6795,6 @@
 "YMTCSTOCK_USDT",
 "ZAMA_USDT",
 "ZBT_USDT",
-"ZEC_USD1",
 "ZEC_USDC",
 "ZEC_USDT",
 "ZEN_USDT",
@@ -8823,10 +8812,6 @@ null
 4.0,
 0.02
 ],
-"ACNUSD1": [
-8.0,
-0.02
-],
 "ACUUSDT": [
 4.0,
 0.02
@@ -9084,7 +9069,7 @@ null
 0.02
 ],
 "BARDUSDT": [
-1.0,
+4.0,
 0.02
 ],
 "BASECATUSDT": [
@@ -9170,10 +9155,6 @@ null
 "BNBUSDT": [
 8.0,
 0.00375
-],
-"BNCUSD1": [
-8.0,
-0.02
 ],
 "BOMEUSDT": [
 4.0,
@@ -9460,7 +9441,7 @@ null
 0.02
 ],
 "DYMUSDT": [
-4.0,
+1.0,
 0.02
 ],
 "EBAYUSDT": [
@@ -9631,10 +9612,6 @@ null
 4.0,
 0.02
 ],
-"FUTUUSDT": [
-8.0,
-0.02
-],
 "GALAUSDT": [
 8.0,
 0.02
@@ -9660,10 +9637,6 @@ null
 0.02
 ],
 "GOOGLUSDT": [
-8.0,
-0.02
-],
-"GPROUSD1": [
 8.0,
 0.02
 ],
@@ -9860,7 +9833,7 @@ null
 0.02
 ],
 "KATUSDT": [
-1.0,
+4.0,
 0.02
 ],
 "KGENUSDT": [
@@ -9880,11 +9853,11 @@ null
 0.02
 ],
 "KORUUSD1": [
-8.0,
+1.0,
 0.02
 ],
 "KORUUSDT": [
-8.0,
+1.0,
 0.02
 ],
 "KSTRUSDT": [
@@ -10048,7 +10021,7 @@ null
 0.02
 ],
 "MOVEUSDT": [
-4.0,
+1.0,
 0.02
 ],
 "MRNAUSDT": [
@@ -10229,10 +10202,6 @@ null
 ],
 "ORDIUSDT": [
 4.0,
-0.02
-],
-"OURAUSD1": [
-8.0,
 0.02
 ],
 "OUSDT": [
@@ -10576,15 +10545,15 @@ null
 0.02
 ],
 "SOXLUSD1": [
-8.0,
+1.0,
 0.02
 ],
 "SOXLUSDT": [
-8.0,
+1.0,
 0.02
 ],
 "SOXSUSDT": [
-8.0,
+1.0,
 0.02
 ],
 "SPACEUSDT": [
@@ -10737,10 +10706,6 @@ null
 ],
 "TLMUSDT": [
 4.0,
-0.02
-],
-"TMXUSDT": [
-1.0,
 0.02
 ],
 "TNSRUSDT": [
@@ -11622,7 +11587,7 @@ null
 "0.01"
 ],
 "BIGTIMEUSDT": [
-4.0,
+1.0,
 "0.02"
 ],
 "BILIHKDUSDT": [
@@ -12102,8 +12067,8 @@ null
 "0.01"
 ],
 "DIAUSDT": [
-4.0,
-"0.01875"
+1.0,
+"0.02"
 ],
 "DISKUSDT": [
 8.0,
@@ -12694,7 +12659,7 @@ null
 "0.01"
 ],
 "INITUSDT": [
-1.0,
+4.0,
 "0.02"
 ],
 "INJUSDT": [
@@ -12754,6 +12719,10 @@ null
 "0.01"
 ],
 "ITUBUSDT": [
+8.0,
+"0.01"
+],
+"IVVUSDT": [
 8.0,
 "0.01"
 ],
@@ -12842,7 +12811,7 @@ null
 "0.02"
 ],
 "KATUSDT": [
-1.0,
+4.0,
 "0.02"
 ],
 "KAVAUSDT": [
@@ -13170,7 +13139,7 @@ null
 "0.01"
 ],
 "MIRAUSDT": [
-1.0,
+4.0,
 "0.02"
 ],
 "MMTUSDT": [
@@ -13409,6 +13378,10 @@ null
 4.0,
 "0.02"
 ],
+"NXPIUSDT": [
+8.0,
+"0.01"
+],
 "OGNUSDT": [
 4.0,
 "0.02"
@@ -13444,6 +13417,10 @@ null
 "ONTUSDT": [
 4.0,
 "0.02"
+],
+"ONUSDT": [
+8.0,
+"0.01"
 ],
 "OPENAIUSDT": [
 8.0,
@@ -13720,6 +13697,10 @@ null
 "RAYUSDT": [
 4.0,
 "0.02"
+],
+"RBLXSTOCKUSDT": [
+8.0,
+"0.01"
 ],
 "RDDTUSDT": [
 8.0,
@@ -14098,6 +14079,10 @@ null
 "0.01"
 ],
 "SSPCUSDT": [
+8.0,
+"0.01"
+],
+"SSTOCKUSDT": [
 8.0,
 "0.01"
 ],
@@ -17298,7 +17283,7 @@ null
 "2"
 ],
 "BARD_USDT": [
-3600,
+14400,
 "4"
 ],
 "BASED_USDT": [
@@ -17358,7 +17343,7 @@ null
 "0.75"
 ],
 "BIGTIME_USDT": [
-14400,
+3600,
 "2"
 ],
 "BIIB_USDT": [
@@ -17565,10 +17550,6 @@ null
 14400,
 "0.75"
 ],
-"CARDS_USDT": [
-14400,
-"0.75"
-],
 "CARR_USDT": [
 28800,
 "0.75"
@@ -17757,10 +17738,6 @@ null
 28800,
 "0.75"
 ],
-"CORE_USDT": [
-28800,
-"0.75"
-],
 "CORZ_USDT": [
 28800,
 "0.75"
@@ -17833,10 +17810,6 @@ null
 28800,
 "0.75"
 ],
-"CTK_USDT": [
-14400,
-"0.75"
-],
 "CTR_USDT": [
 14400,
 "0.75"
@@ -17905,6 +17878,10 @@ null
 28800,
 "0.75"
 ],
+"DEEPSEEK_USDT": [
+28800,
+"0.75"
+],
 "DEEPTECH_USDT": [
 28800,
 "0.75"
@@ -17938,7 +17915,7 @@ null
 "0.75"
 ],
 "DIA_USDT": [
-14400,
+3600,
 "2"
 ],
 "DIS_USDT": [
@@ -18182,10 +18159,6 @@ null
 "0.75"
 ],
 "FIX_USDT": [
-28800,
-"0.75"
-],
-"FLEX_USDT": [
 28800,
 "0.75"
 ],
@@ -18449,10 +18422,6 @@ null
 28800,
 "0.75"
 ],
-"HEI_USDT": [
-14400,
-"2"
-],
 "HEMI_USDT": [
 14400,
 "0.75"
@@ -18484,10 +18453,6 @@ null
 "HMSTR_USDT": [
 14400,
 "3"
-],
-"HNT_USDT": [
-28800,
-"0.75"
 ],
 "HOLO_USDT": [
 14400,
@@ -18778,7 +18743,7 @@ null
 "0.75"
 ],
 "KAT_USDT": [
-3600,
+14400,
 "0.75"
 ],
 "KAVA_USDT": [
@@ -18838,7 +18803,7 @@ null
 "2"
 ],
 "KORU_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "KO_USDT": [
@@ -18968,10 +18933,6 @@ null
 "LRCX_USDT": [
 28800,
 "0.75"
-],
-"LRC_USDT": [
-14400,
-"2"
 ],
 "LSK_USDT": [
 14400,
@@ -19138,12 +19099,8 @@ null
 "0.75"
 ],
 "MIRA_USDT": [
-3600,
-"4"
-],
-"MITO_USDT": [
 14400,
-"2"
+"4"
 ],
 "MMT_USDT": [
 28800,
@@ -19186,7 +19143,7 @@ null
 "0.75"
 ],
 "MOVE_USDT": [
-14400,
+3600,
 "3"
 ],
 "MOVR_USDT": [
@@ -19390,11 +19347,11 @@ null
 "0.75"
 ],
 "NVDL_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "NVD_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "NVO_USDT": [
@@ -19506,7 +19463,7 @@ null
 "0.75"
 ],
 "O_USDT": [
-3600,
+14400,
 "0.75"
 ],
 "PANW_USDT": [
@@ -19850,7 +19807,7 @@ null
 "2"
 ],
 "SAHARA_USDT": [
-28800,
+3600,
 "5"
 ],
 "SAMSUNGEM_USDT": [
@@ -19954,7 +19911,7 @@ null
 "1"
 ],
 "SKDD_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "SKHYNIX_USDT": [
@@ -19978,7 +19935,7 @@ null
 "0.75"
 ],
 "SKUU_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "SKYAI_USDT": [
@@ -20082,11 +20039,11 @@ null
 "2"
 ],
 "SOXL_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "SOXS_USDT": [
-28800,
+3600,
 "0.75"
 ],
 "SOXX_USDT": [
@@ -20908,10 +20865,6 @@ null
 "ZAMA_USDT": [
 14400,
 "0.75"
-],
-"ZBCN_USDT": [
-14400,
-"2"
 ],
 "ZBT_USDT": [
 28800,
@@ -22159,7 +22112,15 @@ null
 null,
 null
 ],
+"io:ANDURIL": [
+null,
+null
+],
 "io:ANTH": [
+null,
+null
+],
+"io:BA": [
 null,
 null
 ],
@@ -22199,6 +22160,14 @@ null
 null,
 null
 ],
+"io:KLSH": [
+null,
+null
+],
+"io:KRAK": [
+null,
+null
+],
 "io:LMT": [
 null,
 null
@@ -22232,6 +22201,10 @@ null,
 null
 ],
 "io:OAI": [
+null,
+null
+],
+"io:POLY": [
 null,
 null
 ],
@@ -22272,6 +22245,10 @@ null,
 null
 ],
 "io:U": [
+null,
+null
+],
+"io:UVXY": [
 null,
 null
 ],
@@ -22755,6 +22732,10 @@ null
 null,
 null
 ],
+"xyz:ANDURIL": [
+null,
+null
+],
 "xyz:ANT": [
 null,
 null
@@ -22823,6 +22804,10 @@ null
 null,
 null
 ],
+"xyz:COGNITION": [
+null,
+null
+],
 "xyz:COHR": [
 null,
 null
@@ -22844,6 +22829,10 @@ null,
 null
 ],
 "xyz:CRCL": [
+null,
+null
+],
+"xyz:CRUSOE": [
 null,
 null
 ],
@@ -22995,6 +22984,10 @@ null
 null,
 null
 ],
+"xyz:KALSHI": [
+null,
+null
+],
 "xyz:KIOXIA": [
 null,
 null
@@ -23004,6 +22997,10 @@ null,
 null
 ],
 "xyz:KR200": [
+null,
+null
+],
+"xyz:KRAKEN": [
 null,
 null
 ],
@@ -23135,11 +23132,19 @@ null
 null,
 null
 ],
+"xyz:PERP": [
+null,
+null
+],
 "xyz:PLATINUM": [
 null,
 null
 ],
 "xyz:PLTR": [
+null,
+null
+],
+"xyz:POLY": [
 null,
 null
 ],
@@ -23155,6 +23160,10 @@ null
 null,
 null
 ],
+"xyz:RAMP": [
+null,
+null
+],
 "xyz:RBLX": [
 null,
 null
@@ -23164,6 +23173,10 @@ null,
 null
 ],
 "xyz:RELIANCE": [
+null,
+null
+],
+"xyz:REVOLUT": [
 null,
 null
 ],
@@ -23243,7 +23256,15 @@ null
 null,
 null
 ],
+"xyz:SSI": [
+null,
+null
+],
 "xyz:STRC": [
+null,
+null
+],
+"xyz:STRIPE": [
 null,
 null
 ],
@@ -23252,6 +23273,10 @@ null,
 null
 ],
 "xyz:TENCENT": [
+null,
+null
+],
+"xyz:THINK": [
 null,
 null
 ],
@@ -23357,15 +23382,19 @@ null
 ]
 },
 "kraken": {
-"FF_ETHUSD_261223": [
+"FF_ETHUSD_261229": [
 null,
 null
 ],
-"FF_ETHUSD_261224": [
+"FF_ETHUSD_261230": [
 null,
 null
 ],
-"FF_ETHUSD_261225": [
+"FF_ETHUSD_261231": [
+null,
+null
+],
+"FF_ETHUSD_270101": [
 null,
 null
 ],
@@ -23381,7 +23410,7 @@ null
 null,
 null
 ],
-"FF_HYPEUSD_261225": [
+"FF_HYPEUSD_270101": [
 null,
 null
 ],
@@ -23393,7 +23422,7 @@ null
 null,
 null
 ],
-"FF_SOLUSD_261225": [
+"FF_SOLUSD_270101": [
 null,
 null
 ],
@@ -23405,15 +23434,19 @@ null
 null,
 null
 ],
-"FF_XBTUSD_261223": [
+"FF_XBTUSD_261229": [
 null,
 null
 ],
-"FF_XBTUSD_261224": [
+"FF_XBTUSD_261230": [
 null,
 null
 ],
-"FF_XBTUSD_261225": [
+"FF_XBTUSD_261231": [
+null,
+null
+],
+"FF_XBTUSD_270101": [
 null,
 null
 ],
@@ -24251,10 +24284,6 @@ null,
 14400000,
 0.02
 ],
-"2U2USDTM": [
-14400000,
-0.02
-],
 "2ZUSDTM": [
 14400000,
 0.02
@@ -24301,10 +24330,6 @@ null,
 ],
 "ADBEUSDTM": [
 28800000,
-0.02
-],
-"AEONUSDTM": [
-14400000,
 0.02
 ],
 "AEROUSDTM": [
@@ -24543,10 +24568,6 @@ null,
 14400000,
 0.02
 ],
-"AXISUSDTM": [
-14400000,
-0.02
-],
 "AXLUSDTM": [
 14400000,
 0.02
@@ -24600,7 +24621,7 @@ null,
 0.02
 ],
 "BARDUSDTM": [
-3600000,
+14400000,
 0.02
 ],
 "BASEDUSDTM": [
@@ -24627,10 +24648,6 @@ null,
 28800000,
 0.00525
 ],
-"BDXUSDTM": [
-14400000,
-0.02
-],
 "BEATUSDTM": [
 14400000,
 0.02
@@ -24652,7 +24669,7 @@ null,
 0.02
 ],
 "BIGTIMEUSDTM": [
-14400000,
+3600000,
 0.02
 ],
 "BILLUSDTM": [
@@ -25127,10 +25144,6 @@ null,
 14400000,
 0.02
 ],
-"ESIMUSDTM": [
-14400000,
-0.02
-],
 "ESPORTSUSDTM": [
 14400000,
 0.02
@@ -25200,7 +25213,7 @@ null,
 0.02
 ],
 "FIGHTUSDTM": [
-3600000,
+14400000,
 0.02
 ],
 "FILUSDTM": [
@@ -25580,7 +25593,7 @@ null,
 0.02
 ],
 "KATUSDTM": [
-3600000,
+14400000,
 0.02
 ],
 "KAVAUSDTM": [
@@ -25689,10 +25702,6 @@ null,
 ],
 "LQTYUSDTM": [
 28800000,
-0.02
-],
-"LRCUSDTM": [
-14400000,
 0.02
 ],
 "LRCXUSDTM": [
@@ -25812,7 +25821,7 @@ null,
 0.01
 ],
 "MIRAUSDTM": [
-3600000,
+14400000,
 0.02
 ],
 "MMTUSDTM": [
@@ -25932,10 +25941,6 @@ null,
 0.02
 ],
 "NEWTUSDTM": [
-14400000,
-0.02
-],
-"NEXUSDTM": [
 14400000,
 0.02
 ],
@@ -26084,7 +26089,7 @@ null,
 0.02
 ],
 "OUSDTM": [
-3600000,
+14400000,
 0.02
 ],
 "PANWUSDTM": [
@@ -26979,10 +26984,6 @@ null,
 null,
 null
 ],
-"XBTMZ26": [
-null,
-null
-],
 "XBTUSDCM": [
 28800000,
 0.00525
@@ -26996,10 +26997,6 @@ null
 0.003
 ],
 "XDCUSDTM": [
-14400000,
-0.02
-],
-"XDPUSDTM": [
 14400000,
 0.02
 ],
@@ -28415,6 +28412,10 @@ null
 null,
 null
 ],
+"ANDURILSTOCK_USDT": [
+null,
+null
+],
 "ANETSTOCK_USDT": [
 null,
 null
@@ -29695,10 +29696,6 @@ null
 null,
 null
 ],
-"FLEXSTOCK_USDT": [
-null,
-null
-],
 "FLNCSTOCK_USDT": [
 null,
 null
@@ -29959,10 +29956,6 @@ null
 null,
 null
 ],
-"HEI_USDT": [
-null,
-null
-],
 "HEMI_USDT": [
 null,
 null
@@ -30052,10 +30045,6 @@ null,
 null
 ],
 "HYPER_USDT": [
-null,
-null
-],
-"HYPE_USD1": [
 null,
 null
 ],
@@ -30232,10 +30221,6 @@ null,
 null
 ],
 "JELLYJELLY_USDT": [
-null,
-null
-],
-"JEMSTOCK_USDT": [
 null,
 null
 ],
@@ -30436,6 +30421,10 @@ null,
 null
 ],
 "LGELECTRONICS_USDT": [
+null,
+null
+],
+"LIANGZIMAO_USDT": [
 null,
 null
 ],
@@ -30712,10 +30701,6 @@ null,
 null
 ],
 "MONAD_USDT": [
-null,
-null
-],
-"MONTRA_USDT": [
 null,
 null
 ],
@@ -31327,6 +31312,10 @@ null
 null,
 null
 ],
+"PYBOBO_USDT": [
+null,
+null
+],
 "PYPLSTOCK_USDT": [
 null,
 null
@@ -31659,6 +31648,10 @@ null
 null,
 null
 ],
+"SKYNET_USDT": [
+null,
+null
+],
 "SKY_USDT": [
 null,
 null
@@ -31728,6 +31721,10 @@ null,
 null
 ],
 "SOFTBANKSTOCK_USDT": [
+null,
+null
+],
+"SOLC_USDT": [
 null,
 null
 ],
@@ -32623,10 +32620,6 @@ null
 null,
 null
 ],
-"XRP_USD1": [
-null,
-null
-],
 "XRP_USDC": [
 null,
 null
@@ -32676,10 +32669,6 @@ null,
 null
 ],
 "ZBT_USDT": [
-null,
-null
-],
-"ZEC_USD1": [
 null,
 null
 ],
@@ -33746,7 +33735,7 @@ null
 "0.01"
 ],
 "KAT-USDT-SWAP": [
-2.0,
+4.0,
 "0.01"
 ],
 "KBLAMINATES-USDT-SWAP": [
@@ -33782,7 +33771,7 @@ null
 "0.01"
 ],
 "KORU-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "KR200-USDT-SWAP": [
@@ -33926,7 +33915,7 @@ null
 "0.01"
 ],
 "MEME-USDT-SWAP": [
-2.0,
+4.0,
 "0.01"
 ],
 "MERL-USDT-SWAP": [
@@ -34098,7 +34087,7 @@ null
 "0.01"
 ],
 "NVD-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "NVDA-USDT-SWAP": [
@@ -34106,7 +34095,7 @@ null
 "0.01"
 ],
 "NVDL-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "NVO-USDT-SWAP": [
@@ -34402,11 +34391,11 @@ null
 "0.01"
 ],
 "SAHARA-USDT-SWAP": [
-4.0,
+2.0,
 "0.01"
 ],
 "SAMSUNG-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SAND-USDT-SWAP": [
@@ -34466,7 +34455,7 @@ null
 "0.01"
 ],
 "SKDD-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SKHY-USDT-SWAP": [
@@ -34478,7 +34467,7 @@ null
 "0.01"
 ],
 "SKUU-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SKY-USDT-SWAP": [
@@ -34542,11 +34531,11 @@ null
 "0.01"
 ],
 "SOXL-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SOXS-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SOXX-USDT-SWAP": [
@@ -34582,7 +34571,7 @@ null
 "0.01"
 ],
 "SSPC-USDT-SWAP": [
-8.0,
+1.0,
 "0.01"
 ],
 "SSV-USDT-SWAP": [
