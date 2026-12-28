@@ -1,0 +1,40 @@
+{
+"folder": "data/lighter_prize",
+"source": "https://mainnet.zklighter.elliot.ai/api/v1 (accountsByL1Address, pnl; public): control.parquet, 400 addresses never paid, drawn at random among the 26,600 that traded most, seed 1432; the other files are those of lighter_prize.json",
+"script": "experiments/prize_quoters_v1/results/control.py",
+"recorded_utc": "2026-12-28T22:27:15Z",
+"excluded": [],
+"files": 4,
+"bytes": 2189254,
+"combined_sha256": "8f288ae51c21993405ed05f46f386a23caf229143df6913ae7256c41ce051244",
+"subfolders": {
+".": {
+"files": 4,
+"bytes": 2189254
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "control.parquet",
+"bytes": 555898,
+"sha256": "55f9ba13adb9df3de6abb3a945cef9bb1c01b2cf976ba7e15197e39c23eae98f"
+},
+{
+"path": "lit.json",
+"bytes": 26147,
+"sha256": "9b67e8eecbe6bcb8b81e6a3c881345365df6dad573c3b19e79bae2739fb45fd5"
+},
+{
+"path": "prize.json",
+"bytes": 39057,
+"sha256": "bfc1b358f04371d26e06df967a05f792e45451993d0122858010f07e6d8cb668"
+},
+{
+"path": "series.parquet",
+"bytes": 1568152,
+"sha256": "6e50040a1893abee7df326699c1cf129b628fb0206dac026d7abc82b8452e4c7"
+}
+]
+}

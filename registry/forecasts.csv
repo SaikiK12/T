@@ -986,3 +986,5 @@ F1103,resolve,R1431-pays,2026-12-28T21:32Z,,,experiments/token_premium_v1/FINDIN
 F1104,resolve,R1431-gone,2026-12-28T21:32Z,,,experiments/token_premium_v1/FINDINGS.md,1,no sale in eight week-ends
 F1105,forecast,R1432-pays,2026-12-28T22:12Z,R1432 reads PAYS,0.08,experiments/prize_quoters_v1/PREREG.md,,
 F1106,forecast,R1432-loses,2026-12-28T22:12Z,R1432 reads LOSES,0.17,experiments/prize_quoters_v1/PREREG.md,,
+F1107,resolve,R1432-pays,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,1,PAYS as written; judged UNDECIDED after the read (a few addresses make it)
+F1108,resolve,R1432-loses,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,0,

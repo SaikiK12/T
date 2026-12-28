@@ -459,7 +459,7 @@ not to add process.
    - Then freeze with `scripts/freeze_lane.py`, which stops on a failing test (L156: R1403 was frozen on one), run once, and read the by-year table before the headline, with the best year's share of the total:
      a count of years ahead cannot see one year carrying the result (L077). The same holds for any unit: every share or
      total gives its largest unit's share (account, coin, day) and the result without it (L119: two accounts made 29%
-     of a "class" result), and a figure read without its largest units is also given with them (L147: a fifth of a gap became four fifths).
+     of a "class" result), and a figure read without its largest units is also given with them (L147: a fifth of a gap became four fifths). When the class is a crowd, the word itself must hold without its five largest, and each word for a size names the columns it leaves out (L177: a "small" account had 2.7 million in another drawer).
    - Report costs at 1x/2x/3x, and compare with cash.
    - A null goes in with the same care as a hit.
 5. **Close: one lesson.** Add an entry to [docs/LESSONS.md](docs/LESSONS.md):

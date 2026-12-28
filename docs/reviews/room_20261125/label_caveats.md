@@ -243,3 +243,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1426 resting_asia_v1** (2026-12-28): LOSES on 41 weekday nights (`experiments/resting_asia_v1/FINDINGS.md:1`).
 - **R1427 resting_kraken_v1** (2026-12-28): UNDECIDED on 33 week-ends at real trades and books, one week-end is 59% of the total (`experiments/resting_kraken_v1/FINDINGS.md:1`).
 - **R1431 token_premium_v1** (2026-12-28): GONE, no sale in eight unseen week-ends (`experiments/token_premium_v1/FINDINGS.md:1`).
+- **R1432 prize_quoters_v1** (2026-12-28): PAYS as written; read it as UNDECIDED, a judgment made after the read: the page left out the money held outside the contracts accounts, one repair of it keeps PAYS and the other does not, and without its five best addresses the gain is about zero in both (`experiments/prize_quoters_v1/FINDINGS.md:1`).
