@@ -1,6 +1,6 @@
 {
- "last_scored_hour": "2026-12-27T22:00:00+00:00",
- "days_ticketed": 87,
+ "last_scored_hour": "2026-12-27T23:00:00+00:00",
+ "days_ticketed": 88,
  "BIN": {
   "coverage": {
    "symbols": 86,
@@ -12,7 +12,7 @@
     "apr": 0.3200015815855295
    }
   ],
-  "market_mean_apr_now": -0.37354372683759807,
+  "market_mean_apr_now": -0.34469427225187715,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -55,18 +55,37 @@
    "go_real_invested": null
   },
   "ontime": {
-   "days": 68,
-   "days_invested": 0,
-   "total": 0.0,
-   "total_2x": 0.0,
-   "total_3x": 0.0,
-   "total_spot5": 0.0,
-   "total_r191_timing": 0.0,
-   "funding": 0.0,
-   "basis": 0.0,
-   "cost": 0.0,
-   "avg_open": 0.0,
-   "go_real_invested": null
+   "days": 69,
+   "days_invested": 1,
+   "total": -0.0003027979979175,
+   "total_2x": -0.0004827979958965,
+   "total_3x": -0.0006627979938755,
+   "total_spot5": -0.0002527979979175,
+   "total_r191_timing": -0.0001934419964323,
+   "funding": 4.5606000639963895e-05,
+   "basis": -0.0001684040005784,
+   "cost": 0.000179999997979,
+   "avg_open": 0.004830917874396135,
+   "ann": -0.001601757525215761,
+   "sharpe": -2.299968493798071,
+   "t_nw": -1.0116475584209934,
+   "max_dd": 0.0003027979979175,
+   "go_real_invested": {
+    "n": 1,
+    "mean": -0.0003027979979175,
+    "hit": 0.0,
+    "worst": -0.0003027979979175,
+    "invalid_n": 0,
+    "n_clusters": null,
+    "checks": {
+     "finite_returns": true,
+     "enough_scored": false,
+     "mean_positive": false,
+     "hit_rate": false,
+     "no_tail_event": true
+    },
+    "pass": false
+   }
   }
  },
  "MEXC": {
@@ -98,7 +117,7 @@
     "apr": 0.20841499708088426
    }
   ],
-  "market_mean_apr_now": -0.6827302426299263,
+  "market_mean_apr_now": -0.6295123415594337,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -156,25 +175,25 @@
    }
   },
   "ontime": {
-   "days": 68,
-   "days_invested": 60,
-   "total": 0.013128291020157163,
-   "total_2x": 0.005648291085555085,
-   "total_3x": -0.0018317088490469218,
-   "total_spot5": 0.015228291020157112,
-   "total_r191_timing": 0.012348090684363329,
-   "funding": 0.013655599876571618,
-   "basis": 0.006952691078185223,
-   "cost": 0.007479999934601399,
-   "avg_open": 2.1636029411764706,
-   "ann": 0.07046803268172594,
-   "sharpe": 4.542495455989807,
-   "t_nw": 1.987016656026429,
+   "days": 69,
+   "days_invested": 61,
+   "total": 0.013462489743244462,
+   "total_2x": 0.005802489810663286,
+   "total_3x": -0.0018575101219176619,
+   "total_spot5": 0.015612489743244412,
+   "total_r191_timing": 0.01315348796625793,
+   "funding": 0.014010099872891217,
+   "basis": 0.0071123898029319226,
+   "cost": 0.007659999932580399,
+   "avg_open": 2.194444444444444,
+   "ann": 0.07121461965629317,
+   "sharpe": 4.623726040197405,
+   "t_nw": 2.037760970591374,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
-    "n": 60,
-    "mean": 0.00021880485033595268,
-    "hit": 0.65,
+    "n": 61,
+    "mean": 0.00022069655316794197,
+    "hit": 0.6557377049180327,
     "worst": -0.001551788276204,
     "invalid_n": 0,
     "n_clusters": null,
@@ -188,5 +207,6 @@
     "pass": true
    }
   }
- }
+ },
+ "corr_BIN_MEXC_daily": -0.02734746330555947
 }

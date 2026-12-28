@@ -1,6 +1,6 @@
 {
- "last_r200_hour": "2026-12-27T23:00:00+00:00",
- "complete_days": 45,
+ "last_r200_hour": "2026-12-28T00:00:00+00:00",
+ "complete_days": 46,
  "xyz_coins": [
   "xyz:AMD",
   "xyz:BRENTOIL",
@@ -48,15 +48,15 @@
   "decision": "pending (36 strict on-time days of 90)",
   "stop_rule_hit": true,
   "all_days": {
-   "days": 45,
-   "total": -0.8365934712792042,
-   "mean_bp_day": -185.9096602842676,
-   "ann_pct": -678.5702600375769,
-   "t_nw10": -1.0173493336617123,
-   "hit": 0.4888888888888889,
+   "days": 46,
+   "total": -0.8360380538188253,
+   "mean_bp_day": -181.7474030040925,
+   "ann_pct": -663.3780209649376,
+   "t_nw10": -1.013567917157977,
+   "hit": 0.5,
    "worst_day": -0.9049488061709478,
    "max_dd": 1.0017856196988393,
-   "trimmed_mean_bp_day": -8.099250317156198
+   "trimmed_mean_bp_day": -7.574118589427537
   }
  },
  "B": {
@@ -74,15 +74,15 @@
   "decision": "pending (36 strict on-time days of 90)",
   "stop_rule_hit": true,
   "all_days": {
-   "days": 45,
-   "total": -0.7223452787640794,
-   "mean_bp_day": -160.52117305868433,
-   "ann_pct": -585.9022816641977,
-   "t_nw10": -1.2209075494700874,
-   "hit": 0.4444444444444444,
+   "days": 46,
+   "total": -0.721783412403687,
+   "mean_bp_day": -156.9094374790624,
+   "ann_pct": -572.7194467985777,
+   "t_nw10": -1.2146830149903294,
+   "hit": 0.45652173913043476,
    "worst_day": -0.6867443162927845,
    "max_dd": 0.7758170817946206,
-   "trimmed_mean_bp_day": -9.382216323753399
+   "trimmed_mean_bp_day": -8.805259403458116
   }
  }
 }

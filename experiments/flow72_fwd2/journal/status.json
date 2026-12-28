@@ -1,12 +1,12 @@
 {
- "last_hour": "2026-12-27T23:00:00+00:00",
- "days_scored": 87,
+ "last_hour": "2026-12-28T00:00:00+00:00",
+ "days_scored": 88,
  "short_now": {
   "tvc": [
-   "1000PEPEUSDT",
    "BNBUSDT",
    "KORUUSDT",
    "SAMSUNGUSDT",
+   "SNXXUSDT",
    "SOXLUSDT",
    "TQQQUSDT"
   ],
@@ -23,19 +23,19 @@
    "EDENUSDT",
    "ENAUSDT",
    "EWYUSDT",
-   "WLDUSDT",
-   "XAUUSDT"
+   "MSTRUSDT",
+   "SOXLUSDT"
   ]
  },
  "A": {
-  "days": 87,
-  "total": -0.9332185798798871,
-  "total_2x": -0.9879430088269077,
-  "total_3x": -1.0426674377739287,
+  "days": 88,
+  "total": -0.9011762915762395,
+  "total_2x": -0.9565086948612116,
+  "total_3x": -1.0118410981461836,
   "go_real": {
-   "n": 87,
-   "mean": -0.010726650343446978,
-   "hit": 0.5172413793103449,
+   "n": 88,
+   "mean": -0.01024063967700272,
+   "hit": 0.5227272727272727,
    "worst": -0.9831884646654894,
    "invalid_n": 0,
    "n_clusters": null,
@@ -48,9 +48,9 @@
    },
    "pass": false
   },
-  "ann": -3.915227375358147,
-  "sharpe": -1.8123736709191687,
-  "t_nw": -0.8302943777738021,
+  "ann": -3.737833482105993,
+  "sharpe": -1.7388586170814149,
+  "t_nw": -0.7992117696554483,
   "max_dd": 1.3626505498681154,
   "prereg": {
    "pass_now": false,
@@ -60,14 +60,14 @@
   }
  },
  "B": {
-  "days": 87,
-  "total": -0.6527748197598889,
-  "total_2x": -0.6626652711599018,
-  "total_3x": -0.6725557225599138,
+  "days": 88,
+  "total": -0.6532078070239759,
+  "total_2x": -0.663236312433086,
+  "total_3x": -0.6732648178421958,
   "go_real": {
-   "n": 87,
-   "mean": -0.007503158847814815,
-   "hit": 0.5517241379310345,
+   "n": 88,
+   "mean": -0.007422815988908816,
+   "hit": 0.5454545454545454,
    "worst": -0.7113375968618669,
    "invalid_n": 0,
    "n_clusters": null,
@@ -75,14 +75,14 @@
     "finite_returns": true,
     "enough_scored": true,
     "mean_positive": false,
-    "hit_rate": true,
+    "hit_rate": false,
     "no_tail_event": false
    },
    "pass": false
   },
-  "ann": -2.7386529794524077,
-  "sharpe": -1.8248399075064925,
-  "t_nw": -0.8748356755062642,
+  "ann": -2.7093278359517177,
+  "sharpe": -1.8156808095389276,
+  "t_nw": -0.8749140809450118,
   "max_dd": 0.8646517775786027,
   "prereg": {
    "pass_now": false,
