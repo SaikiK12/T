@@ -104,8 +104,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (369)
+## Other registered rounds (done, registered or planned) (370)
 
+- **[resting_kraken_v1](resting_kraken_v1/)** R1427, REGISTERED PENDING, 1 trial. RESTKRK: R1422's waiting orders on Kraken's own share contracts at week-ends, served by real trades and closed at the real book, one read of 33 week-ends of 2026 ([PREREG](resting_kraken_v1/PREREG.md))
 - **[resting_asia_v1](resting_asia_v1/)** R1426, REGISTERED PENDING, 1 trial. RESTASIA: orders left waiting 200 bp away on eight Asian share contracts, weekday nights, one read of 41 nights from 31 August to 9 November 2026 ([PREREG](resting_asia_v1/PREREG.md), [FINDINGS](resting_asia_v1/FINDINGS.md))
 - **[resting_fwd](resting_fwd/)** R1425, REGISTERED PENDING, 1 trial. RESTFWD: one waiting purchase and one waiting sale at a time while New York is shut, trade.xyz, 23 closures from 1 January to 4 June 2027 ([PREREG](resting_fwd/PREREG.md))
 - **[resting_holiday_v1](resting_holiday_v1/)** R1424, REGISTERED PENDING, 1 trial. RESTHOL: R1422's waiting orders over the seven long week-ends of 2026 (three closed days), never read before ([PREREG](resting_holiday_v1/PREREG.md), [FINDINGS](resting_holiday_v1/FINDINGS.md))

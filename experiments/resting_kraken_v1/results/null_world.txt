@@ -1,0 +1,3 @@
+R1427's rule on made-up markets without any return: 33 week-ends, 22 contracts by their opening dates, a common move (4 bp every five minutes) and own moves with fat tails (9 bp), a trade every ten minutes on average, 1,500 dollars each, bought or sold at random.
+half a spread of 4 bp, 12 markets: account -28.4 bp a week-end (deviation inside one 61), 5.3 fills, PAYS 0%
+half a spread of 30 bp, 12 markets: account -31.7 bp a week-end (deviation inside one 64), 6.5 fills, PAYS 0%

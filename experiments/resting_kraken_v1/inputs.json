@@ -1,0 +1,11 @@
+{
+ "scripts/run_resting_kraken.py": "c3701ac73ecd3a6faeb0313da5b5ae01e062216c6c4f47e8fd68b3f536a5fe36",
+ "experiments/xyzwinter_v1/results/kraken_cost.py": "7959bc82481157ffca15597ec93af896f3c8a79ad879a1758d23f6c5e5836d3a",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_late_hours.py": "3f8d44c894225fe3996a4144967d44343b8f498b391e179f7934b63d6fa96dc8",
+ "scripts/run_xyzwinter.py": "4674b4a928de8b0c2be2feb366f88b875788afeb138248bf8edb6bb64a8c4ab9",
+ "tests/test_run_resting_kraken.py": "b6f647a8ece66e5ee6d73b9dfea7fe0fd8e98d3831f8acab8d899438d1363c8f",
+ "experiments/resting_kraken_v1/results/control.txt": "7743984531f216fe4e3d034503fbafc9a4f3c811db8bd08945029db02ea19be5",
+ "experiments/resting_kraken_v1/results/null_world.txt": "42ec03df2857a1dc337d1557e5f311067d411b1a1dcafd4336f497eca48806ab",
+ "experiments/resting_kraken_v1/results/power.txt": "0a6f11815f43b0b001881646872c5e653a2e4b627f170ba2ae3e75932dd1fffb"
+}

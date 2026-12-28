@@ -1,0 +1,18 @@
+open market, no word
+6 week-ends of 15 to 17 contracts, 102 fills, 43% above zero; middle fill: 9,455 dollars traded past the order, the orders they met were 3 seconds old
+orders a four-hour candle would call filled: 111; dollars that could reach them in that window: 1,000 or more for 77%, 100 or more for 90%; fills left out because no book came back on Monday: 0
+account at Kraken's own quotes, after fees, bp of capital    6 week-ends: -197.0 bp (t -1.19, deviation 405), above zero 17%, worst -833, best +374, without the best -311.3; -4.86 euros a day on 2,000
+  fees twice                                                 6 week-ends: -214.1 bp (t -1.29, deviation 406), above zero 17%, worst -853, best +354, without the best -327.8; -5.28 euros a day on 2,000
+  with the funding paid or received                          6 week-ends: -197.1 bp (t -1.18, deviation 410), above zero 17%, worst -845, best +380, without the best -312.6; -4.86 euros a day on 2,000
+  every trade past the order counts, whoever crossed         6 week-ends: -168.1 bp (t -1.02, deviation 404), above zero 33%, worst -750, best +439, without the best -289.5; -4.14 euros a day on 2,000
+  only where 5,000 dollars went past                         6 week-ends: -185.6 bp (t -1.14, deviation 400), above zero 17%, worst -797, best +328, without the best -288.3; -4.58 euros a day on 2,000
+  without its three best contracts (HOOD, MSTR, CRCL)        6 week-ends: -281.2 bp (t -1.92, deviation 358), above zero 17%, worst -867, best +204, without the best -378.2; -6.93 euros a day on 2,000
+  since August                                               6 week-ends: -197.0 bp (t -1.19, deviation 405), above zero 17%, worst -833, best +374, without the best -311.3; -4.86 euros a day on 2,000
+before fees, bp a fill, mean of the week-end                 6 week-ends:  -67.8 bp (t -1.16, deviation 143), above zero 17%, worst -294, best +138, without the best -109.0
+by contract, fills and mean: AAPL 5 +43, AMZN 4 -39, COIN 7 -27, CRCL 8 +74, GOOGL 5 -30, HOOD 7 +137, INTC 4 -113, META 5 +15, MSTR 9 +70, MU 5 -60, NBIS 6 -529, NVDA 2 +17, SKHY 7 -46, SNDK 7 -270, SOXL 7 -700, SPCX 8 +15, TSLA 6 +65
+  2026-09-15 15 contracts,  9 fills, account   -39
+  2026-09-22 15 contracts, 14 fills, account   -48
+  2026-09-29 15 contracts, 19 fills, account  +374
+  2026-10-06 17 contracts, 18 fills, account  -242
+  2026-10-13 17 contracts, 23 fills, account  -833
+  2026-10-20 17 contracts, 19 fills, account  -395

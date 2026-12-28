@@ -1,0 +1,7 @@
+trade.xyz's prices, Kraken's names from the week after their opening, Kraken's measured costs (37 bp before August, 15 since):
+account                                                     33 week-ends:  +23.1 bp (t +1.57, deviation 85), above zero 55%, worst -203, best +279, without the best +15.1; +0.57 euros a day on 2,000
+121 fills; since August 44.0 on 13
+33 week-ends, 100% of it real: PAYS 48%, LOSES 5%
+33 week-ends, 50% of it real: PAYS 18%, LOSES 21%
+33 week-ends, 0% of it real: PAYS 4%, LOSES 50%
+60 bp a week-end real: PAYS 99%, LOSES 0%

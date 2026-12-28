@@ -971,3 +971,6 @@ F884,forecast,R1426-pays,2026-12-28T16:54Z,R1426: over 41 weekday nights from 31
 F885,forecast,R1426-loses,2026-12-28T16:54Z,R1426: its mean is zero or less (LOSES),0.32,experiments/resting_asia_v1/PREREG.md,,
 F886,resolve,R1426-pays,2026-12-28T17:04Z,,,experiments/resting_asia_v1/FINDINGS.md,0,"LOSES, -6.5 bp a night"
 F887,resolve,R1426-loses,2026-12-28T17:04Z,,,experiments/resting_asia_v1/FINDINGS.md,1,
+F888,forecast,R1427-pays,2026-12-28T17:19Z,R1427: over 33 week-ends of 2026 the account's mean after costs on Kraken is above zero at the one-sided 5% bar (PAYS),0.3,experiments/resting_kraken_v1/PREREG.md,,the critic says 0.28
+F889,forecast,R1427-loses,2026-12-28T17:19Z,R1427: its mean is zero or less (LOSES),0.24,experiments/resting_kraken_v1/PREREG.md,,the critic says 0.25
+F890,forecast,R1427-served,2026-12-28T17:19Z,"R1427: 1,000 dollars could have reached at least half of the orders that a four-hour candle calls filled",0.5,experiments/resting_kraken_v1/PREREG.md,,
