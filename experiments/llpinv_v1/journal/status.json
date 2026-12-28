@@ -1,10 +1,10 @@
 {
- "data_commit": "f281c502e02e52a6d1a2933d96bbf1ba0e22963e",
- "last_snapshot": "2026-12-21T11:08:41.335000+00:00",
- "runs": 947,
- "rows": 946,
+ "data_commit": "627ee4c820eb4ec656858f232966a3d755636673",
+ "last_snapshot": "2026-12-28T13:09:03.534000+00:00",
+ "runs": 1116,
+ "rows": 1116,
  "rows_opened": 579,
- "complete_days": 39,
+ "complete_days": 46,
  "coins_ever_eligible": 38,
  "F": {
   "days": 17,
@@ -22,15 +22,15 @@
   "decision": "pending (17 counted days of 90)",
   "stop_rule_hit": false,
   "all_days": {
-   "days": 39,
-   "total": -0.1038102105625061,
-   "mean_bp_day": -26.618002708334895,
-   "ann_pct": -97.15570988542237,
-   "t_nw10": -1.5857719359385996,
-   "hit": 0.4358974358974359,
+   "days": 46,
+   "total": -0.10697465007876729,
+   "mean_bp_day": -23.255358712775497,
+   "ann_pct": -84.88205930163056,
+   "t_nw10": -1.5530346206487315,
+   "hit": 0.3695652173913043,
    "worst_day": -0.0594198040681681,
    "max_dd": 0.122356552756405,
-   "trimmed_mean_bp_day": -5.3061838564265775
+   "trimmed_mean_bp_day": -5.094688016719885
   }
  },
  "R": {
@@ -49,15 +49,15 @@
   "decision": "pending (17 counted days of 90)",
   "stop_rule_hit": false,
   "all_days": {
-   "days": 39,
-   "total": -0.04957873187590871,
-   "mean_bp_day": -12.712495352797104,
-   "ann_pct": -46.40060803770943,
-   "t_nw10": -1.0292155440812132,
-   "hit": 0.48717948717948717,
+   "days": 46,
+   "total": -0.0520839403280938,
+   "mean_bp_day": -11.322595723498653,
+   "ann_pct": -41.32747439077008,
+   "t_nw10": -1.0697420648421112,
+   "hit": 0.41304347826086957,
    "worst_day": -0.0358797310160629,
    "max_dd": 0.07701925079942822,
-   "trimmed_mean_bp_day": -6.058401503037474
+   "trimmed_mean_bp_day": -5.39083511844473
   }
  }
 }

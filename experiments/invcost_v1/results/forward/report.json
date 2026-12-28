@@ -1,33 +1,33 @@
 {
- "data_commit": "f281c502e02e52a6d1a2933d96bbf1ba0e22963e",
+ "data_commit": "627ee4c820eb4ec656858f232966a3d755636673",
  "R454": {
   "F": {
-   "counted_days": 7,
-   "measured_1x_bp_day": -90.29351871434032,
-   "assumed_1x_bp_day": -91.60634886742908,
-   "gap_bp_day": 1.3128301530887696,
-   "meas_1000_1x_bp_day": -90.29351871434032,
-   "meas_1000_2x_bp_day": -94.1562837993468,
-   "meas_1000_3x_bp_day": -98.01904888435331,
-   "meas_10000_1x_bp_day": -91.92771810250935,
-   "meas_10000_2x_bp_day": -97.42468257568483,
-   "meas_10000_3x_bp_day": -102.9216470488603,
-   "decision": "pending (7 counted days of 90)",
+   "counted_days": 8,
+   "measured_1x_bp_day": -79.60309649895268,
+   "assumed_1x_bp_day": -80.97949854993752,
+   "gap_bp_day": 1.3764020509848363,
+   "meas_1000_1x_bp_day": -79.60309649895268,
+   "meas_1000_2x_bp_day": -83.4428402813012,
+   "meas_1000_3x_bp_day": -87.28258406364974,
+   "meas_10000_1x_bp_day": -81.24329043076168,
+   "meas_10000_2x_bp_day": -86.72322814491916,
+   "meas_10000_3x_bp_day": -92.20316585907663,
+   "decision": "pending (8 counted days of 90)",
    "traded_share_measured": 1.0
   },
   "R": {
-   "counted_days": 7,
-   "measured_1x_bp_day": -64.8582020327165,
-   "assumed_1x_bp_day": -66.33997703232922,
-   "gap_bp_day": 1.4817749996127287,
-   "meas_1000_1x_bp_day": -64.8582020327165,
-   "meas_1000_2x_bp_day": -68.82285560453236,
-   "meas_1000_3x_bp_day": -72.78750917634821,
-   "meas_10000_1x_bp_day": -66.41700114186561,
-   "meas_10000_2x_bp_day": -71.94045382283053,
-   "meas_10000_3x_bp_day": -77.46390650379547,
-   "decision": "pending (7 counted days of 90)",
-   "traded_share_measured": 1.0
+   "counted_days": 8,
+   "measured_1x_bp_day": -61.31551926956611,
+   "assumed_1x_bp_day": -62.85317008093533,
+   "gap_bp_day": 1.5376508113692264,
+   "meas_1000_1x_bp_day": -61.31551926956611,
+   "meas_1000_2x_bp_day": -65.23099345819692,
+   "meas_1000_3x_bp_day": -69.14646764682767,
+   "meas_10000_1x_bp_day": -62.83427441556603,
+   "meas_10000_2x_bp_day": -68.26850375019667,
+   "meas_10000_3x_bp_day": -73.70273308482734,
+   "decision": "pending (8 counted days of 90)",
+   "traded_share_measured": 0.999532273152479
   }
  },
  "R455": {
@@ -43,7 +43,7 @@
    "meas_10000_2x_bp_day": -34.4625799573252,
    "meas_10000_3x_bp_day": -35.0154074489889,
    "decision": "pending (17 counted days of 90)",
-   "traded_share_measured": 0.9983967935871744
+   "traded_share_measured": 0.9984295249312917
   },
   "R": {
    "counted_days": 17,
