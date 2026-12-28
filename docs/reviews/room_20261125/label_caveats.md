@@ -234,5 +234,6 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R463 xyzwknd_fwd** (2026-12-25): stopped by the same clause, no word, not registered again.
 - **R1417 copper_weekend_v1** (2026-12-25): UNDECIDED (`experiments/copper_weekend_v1/FINDINGS.md:1`); goes on as R1418 on the recorded books.
 - **R1419 late_hours_v1** (2026-12-25): THERE before costs, UNDECIDED after (`experiments/late_hours_v1/FINDINGS.md:1`); mostly the bought side; same Sundays as R462.
+- **R1421 busy_weekend_v1** (2026-12-28): NO HELP (`experiments/busy_weekend_v1/FINDINGS.md:1`); same Sundays as R1400 and R1419, another question.
 - **R514 passive_kraken_fwd and R882 passive_hl_fwd** (2026-12-26): their rule (t >= 2.0 on any day from 30 to 60) passes a zero saving far more often than its 2.3%: 13.8-18.6% on R882's series (`docs/reviews/passive_hl_touch_fwd_20261223.md`), 8.5% on generic noise (R946). Read a PASS as weak.
 - **R512 xfund_eea3_fwd** (2026-12-26): `lab/anytime.py` gives a huge e-value to a steadily losing stretch (R946). The error needs a mean daily loss 3 to 8 times the daily spread (day 180 to day 30); a carry book losing like that trips its -3% kill switch first. Its word is not expected to change.
