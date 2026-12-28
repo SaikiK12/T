@@ -1,0 +1,7 @@
+R1425's past: 121 bp a fill
+coins, one-minute candles, 35 dollars past: 107 fills, 29 not met (27%); +130 bp = met +54, not met +334; difference +280, error 77 by coin; flattery +76
+    the same on R1425's past: +45 bp a fill on 73% of the fills, 1.30 euros a day instead of 4.82
+  only minutes of 3,000 dollars or more: 61 fills, 5 not met (8%); -10 bp = met -35, not met +271; difference +306, error 119 by coin; flattery +25
+    the same on R1425's past: +95 bp a fill on 92% of the fills, 3.50 euros a day instead of 4.82
+shares at week-ends, four-hour candles, 1,000 dollars past: 103 fills, 36 not met (35%); +61 bp = met +41, not met +98; difference +57, error 62 by coin; flattery +20
+    the same on R1425's past: +101 bp a fill on 65% of the fills, 2.62 euros a day instead of 4.82

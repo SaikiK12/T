@@ -423,7 +423,7 @@ not to add process.
      loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
-     during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade.
+     during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade. A candle's fills that real trades did not meet may be its best ones (L178, two weeks of July: +334 bp against +54; on shares +98 against +41, not established): a waiting order judged on candles is also given with that stress.
      A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
      A closed or replaced contract keeps a last print, and a pool its last state, that nobody could sell at (L176: +140 bp became +7 once counted in dollars really exchanged): a small-coin book also gives its yield without the
      trades whose legs parted by more than half (L124).
@@ -536,7 +536,8 @@ not to add process.
 - **Before naming why a rent opened or closed, measure both sides by year:** the incumbents' quoted value and the
   world's realized value. Twice a closure story was half wrong until both series were on the page (L054, L055).
 - **Data I need, named before the search.** For every idea, write the columns and dates it needs, and check the
-  `data/` folders and provenance before fetching anything.
+  `data/` folders and provenance before fetching anything. The list of names and dates, a descriptive look included, first loses what is
+  reserved or sealed (L178: four reserved coins read, and long week-ends nearly).
 - **Tools are not goals.** A venue, a library or an engine is a means. When one has taken three sessions, step back.
 - **The Haiku room every cycle** (rule 3). A subagent's claim is a lead, not a fact: I verify it on the source before it
   moves a rule, a lane or money, and I keep their reports in the repo with what I verified.

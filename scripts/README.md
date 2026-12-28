@@ -194,7 +194,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (379)
+## Run: one lane's frozen measurement (380)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -350,6 +350,7 @@ line is the first line of the script's own docstring.
 - [`run_levels_mexc0.py`](run_levels_mexc0.py): R336 levels_mexc0_v1: R333's level model on MEXC's zero-fee perps, at the measured MEXC spread (gate 0).
 - [`run_levels_v2.py`](run_levels_v2.py): R333 level_probability_v2: the owner's break-or-rebound probability model (M412) on the top 100 Binance perps.
 - [`run_lighter_flow.py`](run_lighter_flow.py): R433 lighter_flow_v1 (M441): does Lighter's public, account-level taker flow carry information that persists out of sample, and can a slow follower (or fader) of the accounts that were informed on ...
+- [`run_lighter_served.py`](run_lighter_served.py): R1433 (M655), `experiments/lighter_quoters_v1/PREREG.md`: what is a served waiting order worth a few minutes later on Lighter's rewarded markets, for everybody who leaves small orders there? Reads ...
 - [`run_lighter_trade_contract.py`](run_lighter_trade_contract.py): R427 one-run recorded trade-role qualification, without prices, markouts or returns.
 - [`run_linstart.py`](run_linstart.py): linstart_v1 (R485, M538): short an OKX USDT swap from the 1Dutc close of D-7 to the 1Dutc close of D+14 around an insiders/privateSale linear-vesting start D, as set out in ...
 - [`run_listing_young.py`](run_listing_young.py): R570 listing_young_v1: does carry pay more in a contract's first weeks? R516's rule, unchanged, on Binance + Gate + KuCoin.

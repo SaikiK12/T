@@ -19,3 +19,12 @@ without the five best coins: 58 on 79 | worst fill -1633 | most fills in one min
 300 bp, 2,000 $ x10 over 290 orders = 69 $ each: +0.83 $ a day, worst day -10, share of days won 64%, largest coin's share 155%
 500 bp, 2,000 $ x1 over 290 orders = 7 $ each: +0.63 $ a day, worst day -1, share of days won 71%, largest coin's share 19%
 500 bp, 2,000 $ x10 over 290 orders = 69 $ each: +4.64 $ a day, worst day -9, share of days won 71%, largest coin's share 26%
+
+== coins_kraken_trades.py check: the same two weeks, 500 bp, fills taken from Kraken's real trades (35 dollars past the order) ==
+145 coins, 1386 hours to look at
+UNDECIDED: +5.97 bp a day of 2,000 dollars (+1.19 dollars a day), t 1.65 on 3 weeks; without its five best coins -1.88
+  73 fills on 22 coins, 5.2 a day; +65 bp a fill (middle +87, 63% above zero, worst -972); 10% closed by crossing
+  days above zero 71%, under 29%; worst day -3.2 dollars, best +8.0; worst week +1.2, best +12.2
+  by month, dollars a day: {'2026-07': 1.19}
+  fees twice +5.58; purchases +123 bp (32), sales +21 (41); dollars past the order, middle 1,231
+  without the withdrawal at three positions: +5.97 bp a day, worst day -3.2 dollars, most positions opened in one minute 1
