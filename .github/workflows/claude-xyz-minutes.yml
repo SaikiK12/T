@@ -1,0 +1,52 @@
+name: trade.xyz week-end minutes recorder (Claude)
+# Once a week: the one-minute candles of every trade.xyz contract from Friday 23:00 to Monday 06:00 UTC, on the data
+# branch claude/xyz-minutes-data (scripts/record_xyz_minutes.py), for the forward page of R1422. The source keeps them
+# three days and a half. Three tries a week; the first that works writes the file, the others do nothing.
+# Public data only: no key, no order. Nobody opens a week before the date of the page that uses it.
+on:
+  schedule:
+    - cron: '23 6,14,22 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: claude-xyz-minutes-single-writer
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'SaikiK12/T'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check out the data branch, or start it
+        run: |
+          set -eu
+          rc=0; git ls-remote --exit-code --heads origin claude/xyz-minutes-data > /dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git fetch -q --depth 1 origin claude/xyz-minutes-data
+            git worktree add -q -B claude/xyz-minutes-data .minutes-data FETCH_HEAD
+          elif [ "$rc" -eq 2 ]; then
+            git worktree add -q --orphan -b claude/xyz-minutes-data .minutes-data
+          else
+            echo "::error::cannot read origin's branches (exit $rc)"; exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Record the minutes
+        run: python3 scripts/record_xyz_minutes.py --out .minutes-data
+      - name: Keep them
+        run: |
+          set -eu
+          cd .minutes-data
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Week-end minutes ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:claude/xyz-minutes-data; then echo "pushed"; exit 0; fi
+            git pull -q --rebase origin claude/xyz-minutes-data || true
+            sleep $((i * 10))
+          done
+          echo "push failed"; exit 1

@@ -96,7 +96,7 @@ line is the first line of the script's own docstring.
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
-## Record: point-in-time collectors (cannot be backfilled) (44)
+## Record: point-in-time collectors (cannot be backfilled) (45)
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -140,6 +140,7 @@ line is the first line of the script's own docstring.
 - [`record_vol_books.py`](record_vol_books.py): What the books of the perpetuals on 30-day implied volatility cost, once an hour: Hyperliquid's mkts:BVIV, Bitfinex's BVIV and EVIV. Data for the forward pages that follow R595; no rule reads it ...
 - [`record_wallets.py`](record_wallets.py): Hourly record of which coins can be deposited and withdrawn on Bithumb, Gate, KuCoin, HTX and Bitget (M294).
 - [`record_xyz_books.py`](record_xyz_books.py): Hourly recorder of order-book costs on Hyperliquid's HIP-3 markets (trade.xyz's `xyz` dex by default): what a market order of a given size would pay against the book, by side.
+- [`record_xyz_minutes.py`](record_xyz_minutes.py): One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC), once a week.
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 
