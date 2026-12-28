@@ -1,0 +1,9 @@
+{
+ "scripts/run_resting_asia.py": "72ac9e10dcea0477542a457b66028d8a50137b3a28de9f6c47c6466dc7249a2d",
+ "scripts/asiaclose_rule.py": "f45911db2ea7cedbdf9b751de5177cdaa8f4f6395e2eca43fc253c6049727672",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_late_hours.py": "3f8d44c894225fe3996a4144967d44343b8f498b391e179f7934b63d6fa96dc8",
+ "tests/test_run_resting_asia.py": "dab14d8020613d5ffda64c1744b34d4fa9c1dae7c427a702fb78dd1e5ec664df",
+ "experiments/resting_asia_v1/results/design.txt": "adac8d9c9e57c17c409b95f049b23f3d97c559bd6a6a3e978c23136fec5c781b",
+ "experiments/resting_asia_v1/results/null_world.txt": "23b2ac830c25543f58a1455f55bdc057100b2ecacc9e3b6f6e3ac5b01f0bb397"
+}
