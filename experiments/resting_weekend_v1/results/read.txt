@@ -1,0 +1,70 @@
+word (decides): PAYS
+26 week-ends, 10 to 76 contracts, 319 fills
+account, no hedge, after costs, bp of capital               26 week-ends: +168.8 bp (t +3.63, deviation 237), above zero 85%, worst -249, best +966, without the best +136.9; +4.16 euros a day on 2,000
+  with an ideal hedge (the middle contract)                 26 week-ends: +167.9 bp (t +6.26, deviation 137), above zero 100%, worst +5, best +502, without the best +154.5; +4.14 euros a day on 2,000
+  costs twice                                               26 week-ends: +158.2 bp (t +3.47, deviation 233), above zero 85%, worst -257, best +943, without the best +126.8; +3.90 euros a day on 2,000
+  filled only when traded 20 bp beyond                      26 week-ends: +141.7 bp (t +3.06, deviation 236), above zero 77%, worst -237, best +965, without the best +108.8; +3.49 euros a day on 2,000
+  filled only when traded 50 bp beyond                      26 week-ends: +113.7 bp (t +2.38, deviation 243), above zero 69%, worst -198, best +1138, without the best +72.7; +2.80 euros a day on 2,000
+  orders at 300 bp                                          26 week-ends: +172.2 bp (t +2.46, deviation 357), above zero 85%, worst -96, best +1807, without the best +106.8; +4.25 euros a day on 2,000
+today's Sunday rule, by size, same account                  26 week-ends:  +27.7 bp (t +1.61, deviation 88), above zero 73%, worst -231, best +186, without the best +21.4; +0.68 euros a day on 2,000
+waiting orders less today's rule                            26 week-ends: +141.1 bp (t +2.89, deviation 249), above zero 73%, worst -261, best +874, without the best +111.7
+before costs, hedged, bp a fill, mean of the week-end       26 week-ends: +129.3 bp (t +10.17, deviation 65), above zero 100%, worst +20, best +299, without the best +122.6
+fills: 75% above zero, middle +127, worst -2007, best +2382; bought +119 (184), sold +101 (135)
+  account without its five best contracts (SNDK, CRWV, USAR, INTC, SNXX)  26 week-ends: +131.2 bp (t +2.96, deviation 226), above zero 77%, worst -199, best +975, without the best +97.4; +3.23 euros a day on 2,000
+  account without its three best week-ends                  23 week-ends: +105.2 bp (t +3.53, deviation 143), above zero 83%, worst -249, best +334, without the best +94.8; +2.59 euros a day on 2,000
+  2025-12-05 10 contracts,  1 fills,  +299 a fill, account   +48, today's rule    +0
+  2025-12-12 14 contracts,  5 fills,  +190 a fill, account  +162, today's rule   +35
+  2025-12-19 15 contracts,  4 fills,  +164 a fill, account   +76, today's rule   +10
+  2025-12-26 17 contracts,  3 fills,  +145 a fill, account   +61, today's rule   +60
+  2026-01-02 17 contracts, 11 fills,  +138 a fill, account  +199, today's rule    +3
+  2026-01-09 17 contracts,  5 fills,  +188 a fill, account  +143, today's rule   +12
+  2026-01-23 20 contracts,  1 fills,  +149 a fill, account    +8, today's rule   +29
+  2026-01-30 20 contracts,  7 fills,   +21 a fill, account  -249, today's rule   +12
+  2026-02-06 22 contracts, 11 fills,  +186 a fill, account  +311, today's rule   +23
+  2026-02-20 23 contracts,  4 fills,   +20 a fill, account   -26, today's rule    +0
+  2026-02-27 23 contracts, 15 fills,  +138 a fill, account  +283, today's rule   +76
+  2026-03-06 23 contracts, 15 fills,  +125 a fill, account   -28, today's rule  +186
+  2026-03-13 25 contracts,  8 fills,  +129 a fill, account  +133, today's rule   -11
+  2026-03-20 25 contracts,  8 fills,   +63 a fill, account   -94, today's rule   +15
+  2026-03-27 25 contracts,  3 fills,  +224 a fill, account  +128, today's rule   +42
+  2026-04-10 27 contracts, 11 fills,  +181 a fill, account  +334, today's rule   +80
+  2026-04-17 28 contracts, 11 fills,  +126 a fill, account  +211, today's rule  +115
+  2026-04-24 28 contracts,  4 fills,  +134 a fill, account   +50, today's rule   -33
+  2026-09-18 68 contracts, 15 fills,  +121 a fill, account  +307, today's rule   -11
+  2026-09-25 71 contracts, 10 fills,  +178 a fill, account  +255, today's rule   +97
+  2026-10-02 72 contracts, 11 fills,   +52 a fill, account   +54, today's rule   +77
+  2026-10-09 71 contracts,  7 fills,   +50 a fill, account   +43, today's rule   +77
+  2026-10-16 76 contracts, 69 fills,  +116 a fill, account  +966, today's rule   +91
+  2026-10-23 76 contracts, 28 fills,   +96 a fill, account  +552, today's rule  -231
+  2026-10-30 76 contracts,  8 fills,   +76 a fill, account   +10, today's rule  -190
+  2026-11-06 75 contracts, 44 fills,   +55 a fill, account  +452, today's rule  +157
+
+last winter:
+18 week-ends, 10 to 28 contracts, 127 fills
+account, no hedge, after costs, bp of capital               18 week-ends:  +97.2 bp (t +2.80, deviation 147), above zero 78%, worst -249, best +334, without the best +83.3; +2.40 euros a day on 2,000
+  with an ideal hedge (the middle contract)                 18 week-ends: +131.6 bp (t +5.73, deviation 97), above zero 100%, worst +5, best +287, without the best +122.4; +3.24 euros a day on 2,000
+  costs twice                                               18 week-ends:  +88.9 bp (t +2.59, deviation 145), above zero 78%, worst -257, best +321, without the best +75.3; +2.19 euros a day on 2,000
+  filled only when traded 20 bp beyond                      18 week-ends:  +70.8 bp (t +2.33, deviation 129), above zero 78%, worst -237, best +307, without the best +56.9; +1.75 euros a day on 2,000
+  filled only when traded 50 bp beyond                      18 week-ends:  +47.1 bp (t +2.12, deviation 94), above zero 72%, worst -198, best +188, without the best +38.8; +1.16 euros a day on 2,000
+  orders at 300 bp                                          18 week-ends:  +84.3 bp (t +3.70, deviation 97), above zero 83%, worst -96, best +315, without the best +70.7; +2.08 euros a day on 2,000
+today's Sunday rule, by size, same account                  18 week-ends:  +36.3 bp (t +2.96, deviation 52), above zero 78%, worst -33, best +186, without the best +27.5; +0.90 euros a day on 2,000
+waiting orders less today's rule                            18 week-ends:  +60.9 bp (t +1.75, deviation 148), above zero 72%, worst -261, best +288, without the best +47.6
+before costs, hedged, bp a fill, mean of the week-end       18 week-ends: +145.6 bp (t +9.24, deviation 67), above zero 100%, worst +20, best +299, without the best +136.5
+fills: 80% above zero, middle +140, worst -395, best +469; bought +139 (76), sold +132 (51)
+  account without its five best contracts (USAR, CRWV, RIVN, INTC, AMD)  18 week-ends:  +51.4 bp (t +1.83, deviation 119), above zero 72%, worst -249, best +214, without the best +41.8; +1.27 euros a day on 2,000
+  account without its three best week-ends                  15 week-ends:  +54.9 bp (t +1.75, deviation 121), above zero 73%, worst -249, best +211, without the best +43.7; +1.35 euros a day on 2,000
+
+since 18 September:
+8 week-ends, 68 to 76 contracts, 192 fills
+account, no hedge, after costs, bp of capital                8 week-ends: +329.8 bp (t +2.88, deviation 324), above zero 100%, worst +10, best +966, without the best +239.0; +8.13 euros a day on 2,000
+  with an ideal hedge (the middle contract)                  8 week-ends: +249.5 bp (t +3.91, deviation 181), above zero 100%, worst +40, best +502, without the best +213.4; +6.15 euros a day on 2,000
+  costs twice                                                8 week-ends: +313.9 bp (t +2.78, deviation 319), above zero 100%, worst +0, best +943, without the best +224.0; +7.74 euros a day on 2,000
+  filled only when traded 20 bp beyond                       8 week-ends: +301.2 bp (t +2.49, deviation 342), above zero 75%, worst -5, best +965, without the best +206.3; +7.43 euros a day on 2,000
+  filled only when traded 50 bp beyond                       8 week-ends: +263.7 bp (t +1.91, deviation 391), above zero 62%, worst -96, best +1138, without the best +138.7; +6.50 euros a day on 2,000
+  orders at 300 bp                                           8 week-ends: +369.9 bp (t +1.73, deviation 606), above zero 88%, worst -28, best +1807, without the best +164.7; +9.12 euros a day on 2,000
+today's Sunday rule, by size, same account                   8 week-ends:   +8.5 bp (t +0.17, deviation 143), above zero 62%, worst -231, best +157, without the best -12.8; +0.21 euros a day on 2,000
+waiting orders less today's rule                             8 week-ends: +321.3 bp (t +2.68, deviation 339), above zero 75%, worst -35, best +874, without the best +242.4
+before costs, hedged, bp a fill, mean of the week-end        8 week-ends:  +92.8 bp (t +5.92, deviation 44), above zero 100%, worst +50, best +178, without the best +80.7
+fills: 72% above zero, middle +100, worst -2007, best +2382; bought +105 (108), sold +82 (84)
+  account without its five best contracts (SNXX, SOXL, SNDK, CVX, MRNA)   8 week-ends: +234.9 bp (t +1.93, deviation 345), above zero 75%, worst -37, best +1017, without the best +123.1; +5.79 euros a day on 2,000
+  account without its three best week-ends                   5 week-ends: +133.7 bp (t +2.19, deviation 137), above zero 100%, worst +10, best +307, without the best +90.4; +3.30 euros a day on 2,000

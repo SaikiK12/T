@@ -1,0 +1,25 @@
+{
+"folder": "data/xyz_15m_nov",
+"source": "Hyperliquid public info API, candleSnapshot 15m, the same contracts, 6 to 9 November 2026",
+"script": "experiments/resting_weekend_v1/results/fine.py",
+"recorded_utc": "2026-12-28T13:41:43Z",
+"excluded": [],
+"files": 1,
+"bytes": 477143,
+"combined_sha256": "b56b87cfbb43c6be0c6b2257fe9a3012a56305c3ccc53ed4f2baaf39e2279eb4",
+"subfolders": {
+".": {
+"files": 1,
+"bytes": 477143
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "candles.parquet",
+"bytes": 477143,
+"sha256": "c742d39e70c986a03ffd38dc41ccff018a8e139bc5ba2ecc288a874293a1238f"
+}
+]
+}

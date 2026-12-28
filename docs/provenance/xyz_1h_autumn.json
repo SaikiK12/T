@@ -1,0 +1,25 @@
+{
+"folder": "data/xyz_1h_autumn",
+"source": "Hyperliquid public info API, candleSnapshot 1h, R462's 76 xyz share contracts, 14 September to 9 November 2026",
+"script": "experiments/resting_weekend_v1/results/fine.py",
+"recorded_utc": "2026-12-28T13:41:43Z",
+"excluded": [],
+"files": 1,
+"bytes": 2856093,
+"combined_sha256": "5a418fdc61a080fc8b91bf18626228bb6f3490ed92c13ff5b23a53e100930129",
+"subfolders": {
+".": {
+"files": 1,
+"bytes": 2856093
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "candles.parquet",
+"bytes": 2856093,
+"sha256": "c4ffe3876913b9494b310a1a4c3a111b61095ccbe2d25fb4a2e84d7445a17cae"
+}
+]
+}

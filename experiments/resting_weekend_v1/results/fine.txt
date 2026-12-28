@@ -1,0 +1,16 @@
+
+1 h: 192 fills, 0 not seen on the finer candles
+dollars in the first candle that goes beyond the order: 5%, 10%, 25%, 50% [2449.0, 10079.0, 70872.0, 339793.0]
+candles touched, median 2.0 ; fills with at least one candle wholly beyond the order: 38 ; dollars there, median of those 270169.0
+  first candle 300+ dollars: 188 fills, mean +139 bp
+  first candle 3000+ dollars: 180 fills, mean +144 bp
+  first candle 30000+ dollars: 158 fills, mean +152 bp
+  over 300 dollars in candles wholly beyond: 38 fills, mean +250; the others +111
+
+15 min: 44 fills, 0 not seen on the finer candles
+dollars in the first candle that goes beyond the order: 5%, 10%, 25%, 50% [1187.0, 4820.0, 66068.0, 219319.0]
+candles touched, median 6.5 ; fills with at least one candle wholly beyond the order: 25 ; dollars there, median of those 279575.0
+  first candle 300+ dollars: 44 fills, mean +138 bp
+  first candle 3000+ dollars: 40 fills, mean +143 bp
+  first candle 30000+ dollars: 35 fills, mean +128 bp
+  over 300 dollars in candles wholly beyond: 24 fills, mean +115; the others +165

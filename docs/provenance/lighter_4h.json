@@ -1,0 +1,25 @@
+{
+"folder": "data/lighter_4h",
+"source": "Lighter public API candles 4h, 49 share contracts, listing or 20 November 2025 to 9 November 2026 04:00 UTC (R1423)",
+"script": "scripts/run_resting_lighter.py",
+"recorded_utc": "2026-12-28T13:41:43Z",
+"excluded": [],
+"files": 1,
+"bytes": 1653526,
+"combined_sha256": "1897af8eaf187dcc9a87f0adfc3601cb8210b96a5ffa530ce3878060d9c8f3af",
+"subfolders": {
+".": {
+"files": 1,
+"bytes": 1653526
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "bars.parquet",
+"bytes": 1653526,
+"sha256": "20d5546ab6194ed9cb6c7ea1a425db91f383427e29de0fcbc7de307e9d516ff9"
+}
+]
+}
