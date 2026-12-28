@@ -1,6 +1,6 @@
 name: Volatility contracts' books (Claude)
 # Owner 2026-12-24: "hésite pas à lancer sur GitHub workflow". Two recordings, public endpoints, no key, no order:
-#   1. every run, one row a contract of what the books of the volatility perpetuals cost (scripts/record_vol_books.py: Hyperliquid's
+#   1. every run, one row a contract of what the books of the volatility perpetuals cost (scripts/record_vol_books_live.py over the frozen scripts/record_vol_books.py: Hyperliquid's
 #      mkts:BVIV, Bitfinex's BVIV and EVIV), appended to vol_books.csv on the data branch claude/vol-books-data;
 #   2. when R596's last record is 3.4 hours old or more, `python scripts/run_vol_cost.py record`, unchanged, committed to
 #      experiments/vol_cost_v1/journal on the default branch. This is R596's only writer (experiments/vol_cost_v1/DEVIATIONS.md).
@@ -43,7 +43,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
       - name: Record the books
         id: books
-        run: python3 scripts/record_vol_books.py --out .vol-books-data
+        run: python3 scripts/record_vol_books_live.py --out .vol-books-data
       - name: Keep the books
         if: always() && steps.books.outcome != 'skipped'
         run: |

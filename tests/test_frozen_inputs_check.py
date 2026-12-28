@@ -30,6 +30,12 @@ class FrozenInputs(unittest.TestCase):
         self.assertEqual(f.violations([("docs/GATES.md", "e" * 64, "d" * 64)], m), [])   # never frozen
         self.assertEqual(f.violations([("lab/new.py", None, "d" * 64)], m), [])
 
+    def test_the_pins_of_inputs_json_count_like_a_page(self):
+        m = f.frozen_map([f.pins({"scripts/run_x.py": H1, "data/x.parquet": H2, "note": 3}), f.pins(["other"])], TRACKED)
+        self.assertEqual({p: dict(h) for p, h in m.items()}, {"scripts/run_x.py": {H1: 1}})
+        real = f.load_map()["scripts/record_vol_books.py"]
+        self.assertIn("c2f82ed1b5a8efd06f6a225e844eeabb78a5ca2822001181987838a1ab19c1b4", real)
+
     def test_allow_and_deletion(self):
         m = f.frozen_map([PREREG_A], TRACKED)
         self.assertEqual(f.violations([("scripts/run_x.py", H1, None)], m), [("scripts/run_x.py", 1)])

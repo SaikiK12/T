@@ -1,6 +1,7 @@
 """Refuse a change that moves a file off a version that a frozen PREREG hashes (repo audit plan, critic CR-01, CR-24..29).
 
-A frozen experiments/*/PREREG.md lists the sha256 of its inputs: scripts, lab modules, engine sources, docs/GATES.md.
+A frozen experiments/*/PREREG.md lists the sha256 of its inputs: scripts, lab modules, engine sources, docs/GATES.md;
+the lanes frozen by scripts/freeze_lane.py list them in experiments/*/inputs.json beside it.
 Editing one of those files breaks the re-run check of every lane that froze it. On 2026-12-07 two edits did that
 unseen: the Gemini agent's engine commit (8d539fca8, six sources hashed by 11 lanes) and my own GATES.md addendum
 (2b1b1a340, a file hashed by 69 lanes). This check reads every tracked PREREG, builds {path: frozen hashes}, and
@@ -17,6 +18,7 @@ exit 0 when no frozen version was left, 1 with the files and lane counts.
 """
 import argparse
 import hashlib
+import json
 import os
 import re
 import subprocess
@@ -53,10 +55,15 @@ def frozen_map(prereg_texts, tracked):
     return out
 
 
+def pins(inputs):
+    """The lines of one lane's inputs.json, {path: sha256}: scripts/freeze_lane.py writes the pins there, not in the page. Unread until 2026-12-28, when a repair moved R597's recorder unseen."""
+    return "\n".join(f"{p} {h}" for p, h in inputs.items() if isinstance(h, str)) if isinstance(inputs, dict) else ""
+
+
 def load_map():
     tracked = set(git("ls-files").split("\n"))
     texts = [(ROOT / p).read_text(errors="replace") for p in git("ls-files", "experiments/*/PREREG.md").split()]
-    return frozen_map(texts, tracked)
+    return frozen_map(texts + [pins(json.loads((ROOT / p).read_text())) for p in git("ls-files", "experiments/*/inputs.json").split()], tracked)
 
 
 def sha_of_rev(rev, path):
