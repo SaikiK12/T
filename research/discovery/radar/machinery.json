@@ -1,0 +1,748 @@
+{
+ "run_utc": "2026-12-28T17:07:31Z",
+ "steps": [
+  "machinery",
+  "redeemable",
+  "winddown"
+ ],
+ "row_rates": {
+  "none": [
+   4,
+   52,
+   0.07692307692307693
+  ],
+  "forced": [
+   5,
+   40,
+   0.125
+  ],
+  "behaviour": [
+   7,
+   56,
+   0.125
+  ],
+  "design": [
+   5,
+   26,
+   0.19230769230769232
+  ],
+  "financing": [
+   15,
+   57,
+   0.2631578947368421
+  ],
+  "info": [
+   3,
+   29,
+   0.10344827586206896
+  ],
+  "insurance": [
+   1,
+   16,
+   0.0625
+  ],
+  "liquidity": [
+   1,
+   10,
+   0.1
+  ],
+  "classic": [
+   3,
+   21,
+   0.14285714285714285
+  ],
+  "segment": [
+   7,
+   25,
+   0.28
+  ],
+  "protocol": [
+   2,
+   6,
+   0.3333333333333333
+  ],
+  "time": [
+   1,
+   2,
+   0.5
+  ],
+  "credit": [
+   0,
+   1,
+   0.0
+  ],
+  "incentive": [
+   0,
+   3,
+   0.0
+  ]
+ },
+ "machinery": {
+  "run_utc": "2026-12-28T17:07:31Z",
+  "pages": {
+   "fetched": 43,
+   "baseline": 42,
+   "same": 0,
+   "changed": 0,
+   "error": 1
+  },
+  "changed": [],
+  "new": [
+   {
+    "id": "usdd-smart-allocator",
+    "title": "USDD Smart Allocator (Onchain Capital Allocator; Ethereum, Plasma)",
+    "url": "https://defillama.com/protocol/usdd-smart-allocator",
+    "date_dt": "2026-12-26T20:33:20Z",
+    "keys": [
+     "USDD Smart Allocator",
+     "usdd-smart-allocator"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avalon-sui-lending",
+    "title": "Avalon Sui Lending (Lending; Sui)",
+    "url": "https://defillama.com/protocol/avalon-sui-lending",
+    "date_dt": "2026-12-24T17:13:59Z",
+    "keys": [
+     "Avalon Sui Lending",
+     "avalon-sui-lending"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:Lending; keyword:Lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avant-avkbtc",
+    "title": "Avant avkBTC (Onchain Capital Allocator; Ink)",
+    "url": "https://defillama.com/protocol/avant-avkbtc",
+    "date_dt": "2026-12-22T02:42:20Z",
+    "keys": [
+     "Avant avkBTC",
+     "avant-avkbtc"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:staked; keyword:staked",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "current-vaults",
+    "title": "Current Vaults (Onchain Capital Allocator; Sui)",
+    "url": "https://defillama.com/protocol/current-vaults",
+    "date_dt": "2026-12-24T17:33:10Z",
+    "keys": [
+     "Current Vaults",
+     "current-vaults"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "aave:26859",
+    "title": "aave forum: Risk Stewards: Supply Cap Changes on Aave V3 / 2026.12.28",
+    "url": "https://governance.aave.com/t/risk-stewards-supply-cap-changes-on-aave-v3-2026-12-28/26859",
+    "date_dt": "2026-12-28T09:42:28Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "none",
+    "location": "lending",
+    "cell_rule": "fallback; keyword:Aave",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%",
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "aave:26841",
+    "title": "aave forum: Risk Stewards: Horizon NAV Bounds December 2026 Update",
+    "url": "https://governance.aave.com/t/risk-stewards-horizon-nav-bounds-december-2026-update/26841",
+    "date_dt": "2026-12-24T15:12:53Z",
+    "keys": [
+     "NAV"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "none",
+    "location": "lending",
+    "cell_rule": "fallback; keyword:Aave",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [
+     "M304",
+     "M491",
+     "M565",
+     "M1233",
+     "M930"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%",
+     "covered by M304 M491 M565 M1233"
+    ]
+   },
+   {
+    "id": "aave:26838",
+    "title": "aave forum: Risk Stewards: Cap Increases on Aave V4 / 2026.12.24",
+    "url": "https://governance.aave.com/t/risk-stewards-cap-increases-on-aave-v4-2026-12-24/26838",
+    "date_dt": "2026-12-24T12:42:21Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "none",
+    "location": "lending",
+    "cell_rule": "fallback; keyword:Aave",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%",
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "aave:26834",
+    "title": "aave forum: Kraken Wrapped Bitcoin (kBTC) on Aave Ethereum Assessments",
+    "url": "https://governance.aave.com/t/kraken-wrapped-bitcoin-kbtc-on-aave-ethereum-assessments/26834",
+    "date_dt": "2026-12-23T16:56:07Z",
+    "keys": [
+     "kBTC"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "none",
+    "location": "lending",
+    "cell_rule": "fallback; keyword:Aave",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%"
+    ]
+   },
+   {
+    "id": "aave:26825",
+    "title": "aave forum: Independent Authorization Keys for Protecting Assets After Wallet Compromise",
+    "url": "https://governance.aave.com/t/independent-authorization-keys-for-protecting-assets-after-wallet-compromise/26825",
+    "date_dt": "2026-12-22T18:57:44Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "info",
+    "location": "lending",
+    "cell_rule": "keyword:Wallet; keyword:Aave",
+    "row_pass": "3/29",
+    "row_rate": 0.103,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row info 3/29 below 20%",
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "aave:26827",
+    "title": "aave forum: Quantum readiness of Aave - 5 questions from an independent researcher",
+    "url": "https://governance.aave.com/t/quantum-readiness-of-aave-5-questions-from-an-independent-researcher/26827",
+    "date_dt": "2026-12-22T18:58:24Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "none",
+    "location": "lending",
+    "cell_rule": "fallback; keyword:Aave",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%",
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "aave:26824",
+    "title": "aave forum: Risk Stewards: Supply and Borrow Cap Changes on Aave V3 / 2026.12.22",
+    "url": "https://governance.aave.com/t/risk-stewards-supply-and-borrow-cap-changes-on-aave-v3-2026-12-22/26824",
+    "date_dt": "2026-12-22T12:02:33Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:Borrow; keyword:Aave",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "aave:26823",
+    "title": "aave forum: [ARFC] Legacy Aave Versions and Fork Support Policy",
+    "url": "https://governance.aave.com/t/arfc-legacy-aave-versions-and-fork-support-policy/26823",
+    "date_dt": "2026-12-22T11:02:52Z",
+    "keys": [
+     "Aave"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (aave): non-custodial",
+    "source": "forum_aave",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "mechanism": "behaviour",
+    "location": "lending",
+    "cell_rule": "keyword:Support; keyword:Aave",
+    "row_pass": "7/56",
+    "row_rate": 0.125,
+    "covered_by": [
+     "M478",
+     "M1052",
+     "M1237",
+     "M1265",
+     "M1270"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row behaviour 7/56 below 20%",
+     "covered by M478 M1052 M1237 M1265"
+    ]
+   },
+   {
+    "id": "lido:12348",
+    "title": "lido forum: Lido Core Staking PQAI plan",
+    "url": "https://research.lido.fi/t/lido-core-staking-pqai-plan/12348",
+    "date_dt": "2026-12-28T15:45:20Z",
+    "keys": [
+     "PQAI"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (lido): non-custodial",
+    "source": "forum_lido",
+    "sha256": "cafe9c2cbe607ef4904057e32f59a067c3ca83e1692bd85ff4818635aa3f49dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:Staking; keyword:Staking",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "lido:12340",
+    "title": "lido forum: [Security Disclosure] Launchnodes Precautionary Exits",
+    "url": "https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+    "date_dt": "2026-12-25T14:47:54Z",
+    "keys": [
+     "Lido"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (lido): non-custodial",
+    "source": "forum_lido",
+    "sha256": "cafe9c2cbe607ef4904057e32f59a067c3ca83e1692bd85ff4818635aa3f49dd",
+    "mechanism": "none",
+    "location": "lst",
+    "cell_rule": "fallback; keyword:stETH",
+    "row_pass": "4/52",
+    "row_rate": 0.077,
+    "covered_by": [
+     "M1241"
+    ],
+    "new_instance": false,
+    "why_not": [
+     "payer row none 4/52 below 20%",
+     "covered by M1241"
+    ]
+   }
+  ],
+  "errors": [
+   {
+    "source": "https://airdrops.io/lighter/",
+    "error": "HTTP 403"
+   }
+  ],
+  "lists": {
+   "defillama_protocols": {
+    "url": "https://api.llama.fi/protocols",
+    "status": "200",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "items": 607,
+    "new": 4,
+    "baseline": true
+   },
+   "defillama_pools": {
+    "url": "https://yields.llama.fi/pools",
+    "status": "200",
+    "sha256": "b73d03282197b19c1c781e0eccecc6c013fb5818560f6d1cc10035b8ac54c2ee",
+    "items": 796,
+    "new": 0,
+    "baseline": true
+   },
+   "coingecko_derivatives": {
+    "url": "https://api.coingecko.com/api/v3/derivatives/exchanges/list",
+    "status": "200",
+    "sha256": "4c14a9ae5d546d54f7ca4685c11d7dea541db89bc80d31197a3c90be289b02e8",
+    "items": 224,
+    "new": 0,
+    "baseline": true
+   },
+   "kraken_instruments": {
+    "url": "https://futures.kraken.com/derivatives/api/v3/instruments",
+    "status": "200",
+    "sha256": "ce0ccea77b640a2834f64aa9c46935873c5a73c73b8e1524ee8510e31a35ec19",
+    "items": 195,
+    "new": 0,
+    "baseline": true
+   },
+   "forum_aave": {
+    "url": "https://governance.aave.com/latest.json",
+    "status": "200",
+    "sha256": "894447eb075ca3e322f1b8a8fdddcd99d303c77c1804a66f97d36215d8b32fea",
+    "items": 30,
+    "new": 8,
+    "baseline": true
+   },
+   "forum_lido": {
+    "url": "https://research.lido.fi/latest.json",
+    "status": "200",
+    "sha256": "cafe9c2cbe607ef4904057e32f59a067c3ca83e1692bd85ff4818635aa3f49dd",
+    "items": 30,
+    "new": 2,
+    "baseline": true
+   },
+   "forum_dydx": {
+    "url": "https://dydx.forum/latest.json",
+    "status": "200",
+    "sha256": "668bd3f61021d90e845d8cb36a0148b57540ea6794ed722151245870b4fcfcbb",
+    "items": 30,
+    "new": 0,
+    "baseline": true
+   }
+  },
+  "new_instances": [
+   {
+    "id": "usdd-smart-allocator",
+    "title": "USDD Smart Allocator (Onchain Capital Allocator; Ethereum, Plasma)",
+    "url": "https://defillama.com/protocol/usdd-smart-allocator",
+    "date_dt": "2026-12-26T20:33:20Z",
+    "keys": [
+     "USDD Smart Allocator",
+     "usdd-smart-allocator"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avalon-sui-lending",
+    "title": "Avalon Sui Lending (Lending; Sui)",
+    "url": "https://defillama.com/protocol/avalon-sui-lending",
+    "date_dt": "2026-12-24T17:13:59Z",
+    "keys": [
+     "Avalon Sui Lending",
+     "avalon-sui-lending"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:Lending; keyword:Lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avant-avkbtc",
+    "title": "Avant avkBTC (Onchain Capital Allocator; Ink)",
+    "url": "https://defillama.com/protocol/avant-avkbtc",
+    "date_dt": "2026-12-22T02:42:20Z",
+    "keys": [
+     "Avant avkBTC",
+     "avant-avkbtc"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:staked; keyword:staked",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "current-vaults",
+    "title": "Current Vaults (Onchain Capital Allocator; Sui)",
+    "url": "https://defillama.com/protocol/current-vaults",
+    "date_dt": "2026-12-24T17:33:10Z",
+    "keys": [
+     "Current Vaults",
+     "current-vaults"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "lido:12348",
+    "title": "lido forum: Lido Core Staking PQAI plan",
+    "url": "https://research.lido.fi/t/lido-core-staking-pqai-plan/12348",
+    "date_dt": "2026-12-28T15:45:20Z",
+    "keys": [
+     "PQAI"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (lido): non-custodial",
+    "source": "forum_lido",
+    "sha256": "cafe9c2cbe607ef4904057e32f59a067c3ca83e1692bd85ff4818635aa3f49dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:Staking; keyword:Staking",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   }
+  ]
+ },
+ "redeemable": {
+  "source": "scripts/radar.py machinery (redeemable, M1218)",
+  "generated_utc": "2026-12-28T17:08:03Z",
+  "rule": "lab.waitprice.entry_signal(d, W, 0.679, cost, f=0, 0.593, 1.5); cost = 12 bp + 10 x median L1 tx over 10,000 USD",
+  "funding_bp_day": 0.0,
+  "funding_note": "f = 0: the PREREG's Hyperliquid ETH funding is reserved (denylist.csv); the alarm fires only when the discount alone pays the hurdle",
+  "inputs": {
+   "block": {
+    "number": 26730212,
+    "rpc": "https://ethereum-rpc.publicnode.com"
+   },
+   "eth_usd": {
+    "value": 1545.85,
+    "source": "Chainlink ETH/USD 0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+    "updated_utc": "2026-12-28T17:00:35Z"
+   },
+   "gas": {
+    "median_tx_usd": 0.0106,
+    "day": "2026-12-27",
+    "gas_bp": 0.106,
+    "url": "https://api.growthepie.com/v1/metrics/chains/ethereum/txcosts.json",
+    "sha256": "5a3d1e9054febe7f55e134133ff286ab0bf5a7fba9fcb4bf9609e96982ee27ae"
+   },
+   "cost_bp": 12.106,
+   "lido_wait": {
+    "W_days": 13.81,
+    "url": "https://wq-api.lido.fi/v2/request-time/calculate?amount=6",
+    "sha256": "df49947059b23bf792f4851f569d755f1833f6fad91e6b9d5a3c0a76583abb23"
+   },
+   "queue_model": {
+    "last_row": "2026-10-25",
+    "W_days": 7.33,
+    "age_days": 64,
+    "url": "https://raw.githubusercontent.com/etheralpha/validatorqueue-com/main/historical_data.json",
+    "sha256": "7899bece9d37e1a39086ac68622b54a9bd6a39e9beef2d1f7980280e12faeda9"
+   }
+  },
+  "markets": [
+   {
+    "asset": "stETH",
+    "market": "Curve ETH/stETH",
+    "pool": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+    "rate": 1.0,
+    "W_days": 13.81,
+    "q_tokens_per_eth": 1.00071,
+    "q_ticket_per_eth": 1.000709,
+    "d_ticket_bp": 7.09,
+    "d_bp": 7.1,
+    "d_over_W": 0.514,
+    "threshold_bp_day": 2.488,
+    "level": "OK"
+   },
+   {
+    "asset": "stETH",
+    "market": "Curve stETH-ng",
+    "pool": "0x21E27a5E5513D6e65C4f830167390997aA84843a",
+    "rate": 1.0,
+    "W_days": 13.81,
+    "q_tokens_per_eth": 1.000749,
+    "q_ticket_per_eth": 1.000746,
+    "d_ticket_bp": 7.46,
+    "d_bp": 7.49,
+    "d_over_W": 0.543,
+    "threshold_bp_day": 2.488,
+    "level": "OK"
+   },
+   {
+    "asset": "weETH",
+    "market": "Curve weETH/WETH-ng",
+    "pool": "0xDB74dfDD3BB46bE8Ce6C33dC9D82777BCFc3dEd5",
+    "rate": 1.111619010705268,
+    "W_days": 7.0,
+    "q_tokens_per_eth": 0.90036,
+    "q_ticket_per_eth": 0.900352,
+    "d_ticket_bp": 8.48,
+    "d_bp": 8.57,
+    "d_over_W": 1.225,
+    "threshold_bp_day": 3.341,
+    "level": "OK",
+    "d_over_W_at_14d": 0.612,
+    "threshold_at_14d": 2.476
+   },
+   {
+    "asset": "ezETH",
+    "market": "Balancer V2 ezETH/WETH",
+    "pool": "0x596192bb6e41802428ac943d2f1476c1af25cc0e000000000000000000000659",
+    "rate": 1.0927001093315678,
+    "W_days": 7.0,
+    "level": "NO_MARKET",
+    "note": "pool holds under 10 of WETH, ezETH"
+   },
+   {
+    "asset": "rsETH",
+    "market": "Balancer V2 rsETH/WETH",
+    "pool": "0x58aadfb1afac0ad7fca1148f3cde6aedf5236b6d00000000000000000000067f",
+    "rate": 1.0878091947538118,
+    "W_days": 7.0,
+    "level": "NO_MARKET",
+    "note": "pool holds under 10 of WETH, rsETH"
+   }
+  ],
+  "level": "OK"
+ },
+ "dydx_winddown": {
+  "url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals?proposal_status=PROPOSAL_STATUS_VOTING_PERIOD&pagination.limit=100",
+  "status": "200",
+  "generated_utc": "2026-12-28T17:08:06Z",
+  "records_books": false,
+  "sha256": "baa6441551dd941a379c2504db1c6ef452f5a9b0b1d75454bbe2815510246862",
+  "in_voting": 0,
+  "proposals": [],
+  "level": "OK"
+ }
+}

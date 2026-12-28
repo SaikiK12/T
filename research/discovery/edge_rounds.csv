@@ -458,3 +458,9 @@ R944,x_carryrank_v1,FAIL,registry NULL,financing,dex_perp,financing|dex_perp,met
 R945,x_conviction_v1,OPEN,running/pending,none,cex_perp,none|cex_perp,methods M1371
 R946,x_ruleseq_v1,PASS,registry CONFIRMED,none,cex_perp,none|cex_perp,methods M1372
 R947,x_goldweekend_v1,PARTIAL,registry PARTIAL,none,rwa,none|rwa,methods M1373
+R1421,busy_weekend_v1,OPEN,registered/pending,info,cex_perp,info|cex_perp,methods M643
+R1422,resting_weekend_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M644
+R1423,resting_lighter_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M645
+R1424,resting_holiday_v1,OPEN,registered/pending,none,cex_perp,none|cex_perp,methods M646
+R1425,resting_fwd,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M647
+R1426,resting_asia_v1,OPEN,registered/pending,none,dex_perp,none|dex_perp,methods M648

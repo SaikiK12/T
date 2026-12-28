@@ -1,10 +1,13 @@
 """scripts/record_vol_books_live.py on books worked out by hand."""
+import hashlib
+import json
 import sys
 import unittest
 from pathlib import Path
 from unittest import mock
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
 import record_vol_books_live as B  # noqa: E402
 
 
@@ -41,6 +44,10 @@ class Books(unittest.TestCase):
     def test_live_recorder_asks_bitfinex_only(self):
         self.assertEqual(B.CONTRACTS, ("BVIV", "EVIV"))
         self.assertFalse(hasattr(B, "hyperliquid"))
+
+    def test_the_frozen_recorder_is_the_one_r597_pins(self):
+        pin = json.loads((ROOT / "experiments/vol_weekend_v1/inputs.json").read_text())["scripts/record_vol_books.py"]
+        self.assertEqual(hashlib.sha256((ROOT / "scripts/record_vol_books.py").read_bytes()).hexdigest(), pin)
 
 
 if __name__ == "__main__":

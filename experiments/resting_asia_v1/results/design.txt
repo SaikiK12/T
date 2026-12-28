@@ -1,0 +1,18 @@
+learning nights, no word
+48 nights, 284 fills, 57% above zero, at most 7 one way
+account, no hedge, after costs, bp of capital               48 nights:  +76.9 bp (t +3.49, deviation 153), above zero 71%, worst -437, best +555, without the best +66.8; +8.22 euros a day on 2,000
+  costs twice                                               48 nights:  +68.5 bp (t +3.14, deviation 151), above zero 71%, worst -453, best +541, without the best +58.4; +7.32 euros a day on 2,000
+  with an ideal hedge (the middle contract, 4 bp)           48 nights:  +56.4 bp (t +2.92, deviation 134), above zero 65%, worst -260, best +504, without the best +46.8; +6.02 euros a day on 2,000
+  filled only when traded 20 bp beyond                      48 nights:  +67.4 bp (t +2.98, deviation 157), above zero 67%, worst -488, best +530, without the best +57.6; +7.20 euros a day on 2,000
+  filled only when traded 50 bp beyond                      48 nights:  +36.5 bp (t +1.42, deviation 178), above zero 54%, worst -628, best +587, without the best +24.7; +3.90 euros a day on 2,000
+  orders at 300 bp                                          48 nights:  +75.5 bp (t +2.93, deviation 179), above zero 62%, worst -409, best +658, without the best +63.2; +8.07 euros a day on 2,000
+  the price at the close as fair price, no middle contract  48 nights:   +0.4 bp (t +0.01, deviation 298), above zero 54%, worst -1323, best +627, without the best -12.9; +0.05 euros a day on 2,000
+  without its two best contracts (ZHIPU, MINIMAX)           48 nights:  +26.6 bp (t +1.94, deviation 95), above zero 67%, worst -288, best +197, without the best +23.0; +2.84 euros a day on 2,000
+  Korea alone                                               48 nights:  +12.6 bp (t +0.86, deviation 101), above zero 54%, worst -442, best +197, without the best +8.7; +1.34 euros a day on 2,000
+  first half of the nights                                  24 nights:  +90.5 bp (t +3.32, deviation 134), above zero 75%, worst -198, best +421, without the best +76.1; +9.67 euros a day on 2,000
+  second half                                               24 nights:  +63.4 bp (t +1.81, deviation 171), above zero 67%, worst -437, best +555, without the best +42.0; +6.77 euros a day on 2,000
+by contract, fills and mean bp before costs: GIGADEV 17 +186, HYUNDAI 40 +144, KIOXIA 23 -11, MINIMAX 47 +133, SKHX 53 -41, SMSN 48 +25, SOFTBANK 17 +160, ZHIPU 39 +273
+drawn from the 29 nights with six contracts or more, 41 nights, 100% of the gain real: PAYS 90%, LOSES 0%
+drawn from the 29 nights with six contracts or more, 41 nights, 50% of the gain real: PAYS 46%, LOSES 7%
+drawn from the 29 nights with six contracts or more, 41 nights, 25% of the gain real: PAYS 20%, LOSES 22%
+drawn from the 29 nights with six contracts or more, 41 nights, 0% of the gain real: PAYS 5%, LOSES 50%

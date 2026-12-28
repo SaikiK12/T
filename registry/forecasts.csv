@@ -967,3 +967,7 @@ F880,resolve,R1424-loses,2026-12-28T14:03Z,,,experiments/resting_holiday_v1/resu
 F881,forecast,R1425-pays,2026-12-28T14:12Z,"R1425: 23 closures from 1 January to 4 June 2027, the account's mean after costs is above zero at the one-sided 5% bar (PAYS)",0.43,experiments/resting_fwd/PREREG.md,,the critic says 0.38
 F882,forecast,R1425-loses,2026-12-28T14:12Z,R1425: its mean is zero or less (LOSES),0.16,experiments/resting_fwd/PREREG.md,,
 F883,forecast,R1425-money,2026-12-28T14:12Z,R1425: lab.money.decide passes with an imagined worst closure of 12% on the day of the look,0.04,experiments/resting_fwd/PREREG.md,,
+F884,forecast,R1426-pays,2026-12-28T16:54Z,R1426: over 41 weekday nights from 31 August to 9 November 2026 the account's mean after costs is above zero at the one-sided 5% bar (PAYS),0.23,experiments/resting_asia_v1/PREREG.md,,the critic says 0.22
+F885,forecast,R1426-loses,2026-12-28T16:54Z,R1426: its mean is zero or less (LOSES),0.32,experiments/resting_asia_v1/PREREG.md,,
+F886,resolve,R1426-pays,2026-12-28T17:04Z,,,experiments/resting_asia_v1/FINDINGS.md,0,"LOSES, -6.5 bp a night"
+F887,resolve,R1426-loses,2026-12-28T17:04Z,,,experiments/resting_asia_v1/FINDINGS.md,1,
