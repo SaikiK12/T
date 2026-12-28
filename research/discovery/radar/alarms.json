@@ -1,6 +1,6 @@
 {
  "schema": "radar-alarms/1",
- "generated_utc": "2026-12-23T00:14:29Z",
+ "generated_utc": "2026-12-28T17:06:46Z",
  "source": "scripts/radar_announce.py",
  "levels": {
   "KILL": "a frozen kill rule is met: stop the book",
@@ -46,58 +46,414 @@
    "mechanism": "clamp gap",
    "gap_now_bp_day": 6.0,
    "premium_8h": -0.0002,
-   "level": "OK",
-   "reasons": [],
-   "touching": [],
-   "kill_rule": {
-    "rule": "cap_ir >= 0.025% on most basket coins still listed on Orderly (experiments/a_orderly_clamp_fwd/PREREG.md:167)",
-    "threshold": 0.00025,
-    "basket": 25,
-    "listed": 25,
-    "basket_symbols": [
-     "PERP_AAVE_USDC",
-     "PERP_ASTER_USDC",
-     "PERP_AVAX_USDC",
-     "PERP_CRV_USDC",
-     "PERP_DOGE_USDC",
-     "PERP_ENA_USDC",
-     "PERP_HYPE_USDC",
-     "PERP_JUP_USDC",
-     "PERP_LINK_USDC",
-     "PERP_LIT_USDC",
-     "PERP_LTC_USDC",
-     "PERP_NEAR_USDC",
-     "PERP_ONDO_USDC",
-     "PERP_PUMP_USDC",
-     "PERP_SOL_USDC",
-     "PERP_SUI_USDC",
-     "PERP_TAO_USDC",
-     "PERP_TIA_USDC",
-     "PERP_UNI_USDC",
-     "PERP_WLD_USDC",
-     "PERP_XMR_USDC",
-     "PERP_XPL_USDC",
-     "PERP_XRP_USDC",
-     "PERP_ZEC_USDC",
-     "PERP_ZRO_USDC"
-    ],
-    "widened": [],
-    "unknown": [],
-    "met": false,
-    "cap_ir_counts": {
-     "0.0001": 24,
-     "0.0002": 1
-    },
-    "docs_check": {
-     "compared": 25,
-     "agree": 25,
-     "disagree": []
-    },
-    "read_utc": "2026-12-23T00:14:55Z",
-    "basket_last_spec_update": "2026-12-11",
-    "spec_status": "baseline"
-   }
+   "level": "REVIEW",
+   "reasons": [
+    "1 new item(s) or changed page(s) on its legs"
+   ],
+   "touching": [
+    {
+     "venue": "extended",
+     "page": "https://docs.extended.exchange/trading/unified-margin-and-balances.md",
+     "category": "margin",
+     "status": "changed",
+     "asserts_failed": []
+    }
+   ],
+   "kill_rule": null
   }
  ],
- "opportunities": []
+ "opportunities": [],
+ "lane_health": {
+  "source": "scripts/lane_health.py --check",
+  "generated_utc": "2026-12-28T17:07:00Z",
+  "level": "ALARM",
+  "lanes": [
+   {
+    "lane": "book_costs_v1",
+    "rounds": "R404",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "1",
+    "next_read": "",
+    "writers": "claude-book-costs-recorder.yml"
+   },
+   {
+    "lane": "gatefill_fwd",
+    "rounds": "R498",
+    "flags": "STALE SILENT",
+    "age_h": "9.7",
+    "cadence_h": "2",
+    "next_read": "",
+    "writers": "claude-gatefill.yml"
+   },
+   {
+    "lane": "passive_hl_touch_fwd",
+    "rounds": "R892",
+    "flags": "STALE SILENT",
+    "age_h": "4.7",
+    "cadence_h": "1",
+    "next_read": "",
+    "writers": "kiro-hl-touch.yml"
+   },
+   {
+    "lane": "x_carrylife_v1",
+    "rounds": "R943",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_dyn2_v1",
+    "rounds": "R941",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_eueu_v1",
+    "rounds": "R924",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_euperps_v1",
+    "rounds": "R878",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_position_v1",
+    "rounds": "R926",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_redeem_v1",
+    "rounds": "R942",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_revdyn_v1",
+    "rounds": "R933",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_shortsel_v1",
+    "rounds": "R877",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   },
+   {
+    "lane": "x_stepdecay_v1",
+    "rounds": "R923",
+    "flags": "STALE SILENT",
+    "age_h": "77.6",
+    "cadence_h": "24",
+    "next_read": "2027-06-30",
+    "writers": "kiro-forward-reads.yml"
+   }
+  ],
+  "stale_writer_green": [
+   "d_macro_release_fwd_v2",
+   "jlphedge_v1",
+   "ltwknd_fwd",
+   "mexc_seq",
+   "oilwknd_fwd",
+   "vol_cost_v1",
+   "vt_fwd",
+   "xyzwknd_fwd"
+  ],
+  "orphans": [
+   "announce_fwd",
+   "boroslock_fwd",
+   "copper_weekend_fwd",
+   "d_macro_release_fwd",
+   "delist_fwd",
+   "eventlag_fwd",
+   "flow72_fwd",
+   "fund_weekend_fwd",
+   "home_shut_fwd",
+   "lockcarry_fwd2",
+   "mexc_costs",
+   "montag_fwd",
+   "resting_fwd",
+   "settlehop_fwd",
+   "settlelit_fwd",
+   "twin_weekend_fwd",
+   "twin_weekend_fwd2",
+   "two_clocks_fwd",
+   "unlocks_fwd",
+   "weekend_size_fwd",
+   "xyzbal_fwd2"
+  ]
+ },
+ "machinery": {
+  "source": "scripts/radar.py machinery",
+  "generated_utc": "2026-12-28T17:08:06Z",
+  "rule": "new instance: payer row pass rate >= 20% (edge_rounds.csv), no registry method names it, owner reaches both sides",
+  "level": "REVIEW",
+  "pages": {
+   "fetched": 43,
+   "baseline": 42,
+   "same": 0,
+   "changed": 0,
+   "error": 1
+  },
+  "new_instances": [
+   {
+    "id": "usdd-smart-allocator",
+    "title": "USDD Smart Allocator (Onchain Capital Allocator; Ethereum, Plasma)",
+    "url": "https://defillama.com/protocol/usdd-smart-allocator",
+    "date_dt": "2026-12-26T20:33:20Z",
+    "keys": [
+     "USDD Smart Allocator",
+     "usdd-smart-allocator"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avalon-sui-lending",
+    "title": "Avalon Sui Lending (Lending; Sui)",
+    "url": "https://defillama.com/protocol/avalon-sui-lending",
+    "date_dt": "2026-12-24T17:13:59Z",
+    "keys": [
+     "Avalon Sui Lending",
+     "avalon-sui-lending"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:Lending; keyword:Lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "avant-avkbtc",
+    "title": "Avant avkBTC (Onchain Capital Allocator; Ink)",
+    "url": "https://defillama.com/protocol/avant-avkbtc",
+    "date_dt": "2026-12-22T02:42:20Z",
+    "keys": [
+     "Avant avkBTC",
+     "avant-avkbtc"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:staked; keyword:staked",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "current-vaults",
+    "title": "Current Vaults (Onchain Capital Allocator; Sui)",
+    "url": "https://defillama.com/protocol/current-vaults",
+    "date_dt": "2026-12-24T17:33:10Z",
+    "keys": [
+     "Current Vaults",
+     "current-vaults"
+    ],
+    "reach": "both",
+    "reach_basis": "assumed: non-custodial DeFi, hedge on Hyperliquid or Kraken",
+    "source": "defillama_protocols",
+    "sha256": "aa46b8da3b6332afd2f2b3742d0f92189232ca39feb442273223f7043e33d7dd",
+    "mechanism": "financing",
+    "location": "lending",
+    "cell_rule": "keyword:lending; keyword:lending",
+    "row_pass": "15/57",
+    "row_rate": 0.263,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   },
+   {
+    "id": "lido:12348",
+    "title": "lido forum: Lido Core Staking PQAI plan",
+    "url": "https://research.lido.fi/t/lido-core-staking-pqai-plan/12348",
+    "date_dt": "2026-12-28T15:45:20Z",
+    "keys": [
+     "PQAI"
+    ],
+    "reach": "both",
+    "reach_basis": "DeFi governance (lido): non-custodial",
+    "source": "forum_lido",
+    "sha256": "cafe9c2cbe607ef4904057e32f59a067c3ca83e1692bd85ff4818635aa3f49dd",
+    "mechanism": "protocol",
+    "location": "lst",
+    "cell_rule": "keyword:Staking; keyword:Staking",
+    "row_pass": "2/6",
+    "row_rate": 0.333,
+    "covered_by": [],
+    "new_instance": true,
+    "why_not": []
+   }
+  ],
+  "changed": [],
+  "new_items": 14,
+  "errors": [
+   {
+    "source": "https://airdrops.io/lighter/",
+    "error": "HTTP 403"
+   }
+  ],
+  "dydx_winddown": {
+   "url": "https://dydx-rest.publicnode.com/cosmos/gov/v1/proposals?proposal_status=PROPOSAL_STATUS_VOTING_PERIOD&pagination.limit=100",
+   "status": "200",
+   "generated_utc": "2026-12-28T17:08:06Z",
+   "records_books": false,
+   "sha256": "baa6441551dd941a379c2504db1c6ef452f5a9b0b1d75454bbe2815510246862",
+   "in_voting": 0,
+   "proposals": [],
+   "level": "OK"
+  }
+ },
+ "redeemable": {
+  "source": "scripts/radar.py machinery (redeemable, M1218)",
+  "generated_utc": "2026-12-28T17:08:03Z",
+  "rule": "lab.waitprice.entry_signal(d, W, 0.679, cost, f=0, 0.593, 1.5); cost = 12 bp + 10 x median L1 tx over 10,000 USD",
+  "funding_bp_day": 0.0,
+  "funding_note": "f = 0: the PREREG's Hyperliquid ETH funding is reserved (denylist.csv); the alarm fires only when the discount alone pays the hurdle",
+  "inputs": {
+   "block": {
+    "number": 26730212,
+    "rpc": "https://ethereum-rpc.publicnode.com"
+   },
+   "eth_usd": {
+    "value": 1545.85,
+    "source": "Chainlink ETH/USD 0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+    "updated_utc": "2026-12-28T17:00:35Z"
+   },
+   "gas": {
+    "median_tx_usd": 0.0106,
+    "day": "2026-12-27",
+    "gas_bp": 0.106,
+    "url": "https://api.growthepie.com/v1/metrics/chains/ethereum/txcosts.json",
+    "sha256": "5a3d1e9054febe7f55e134133ff286ab0bf5a7fba9fcb4bf9609e96982ee27ae"
+   },
+   "cost_bp": 12.106,
+   "lido_wait": {
+    "W_days": 13.81,
+    "url": "https://wq-api.lido.fi/v2/request-time/calculate?amount=6",
+    "sha256": "df49947059b23bf792f4851f569d755f1833f6fad91e6b9d5a3c0a76583abb23"
+   },
+   "queue_model": {
+    "last_row": "2026-10-25",
+    "W_days": 7.33,
+    "age_days": 64,
+    "url": "https://raw.githubusercontent.com/etheralpha/validatorqueue-com/main/historical_data.json",
+    "sha256": "7899bece9d37e1a39086ac68622b54a9bd6a39e9beef2d1f7980280e12faeda9"
+   }
+  },
+  "markets": [
+   {
+    "asset": "stETH",
+    "market": "Curve ETH/stETH",
+    "pool": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+    "rate": 1.0,
+    "W_days": 13.81,
+    "q_tokens_per_eth": 1.00071,
+    "q_ticket_per_eth": 1.000709,
+    "d_ticket_bp": 7.09,
+    "d_bp": 7.1,
+    "d_over_W": 0.514,
+    "threshold_bp_day": 2.488,
+    "level": "OK"
+   },
+   {
+    "asset": "stETH",
+    "market": "Curve stETH-ng",
+    "pool": "0x21E27a5E5513D6e65C4f830167390997aA84843a",
+    "rate": 1.0,
+    "W_days": 13.81,
+    "q_tokens_per_eth": 1.000749,
+    "q_ticket_per_eth": 1.000746,
+    "d_ticket_bp": 7.46,
+    "d_bp": 7.49,
+    "d_over_W": 0.543,
+    "threshold_bp_day": 2.488,
+    "level": "OK"
+   },
+   {
+    "asset": "weETH",
+    "market": "Curve weETH/WETH-ng",
+    "pool": "0xDB74dfDD3BB46bE8Ce6C33dC9D82777BCFc3dEd5",
+    "rate": 1.111619010705268,
+    "W_days": 7.0,
+    "q_tokens_per_eth": 0.90036,
+    "q_ticket_per_eth": 0.900352,
+    "d_ticket_bp": 8.48,
+    "d_bp": 8.57,
+    "d_over_W": 1.225,
+    "threshold_bp_day": 3.341,
+    "level": "OK",
+    "d_over_W_at_14d": 0.612,
+    "threshold_at_14d": 2.476
+   },
+   {
+    "asset": "ezETH",
+    "market": "Balancer V2 ezETH/WETH",
+    "pool": "0x596192bb6e41802428ac943d2f1476c1af25cc0e000000000000000000000659",
+    "rate": 1.0927001093315678,
+    "W_days": 7.0,
+    "level": "NO_MARKET",
+    "note": "pool holds under 10 of WETH, ezETH"
+   },
+   {
+    "asset": "rsETH",
+    "market": "Balancer V2 rsETH/WETH",
+    "pool": "0x58aadfb1afac0ad7fca1148f3cde6aedf5236b6d00000000000000000000067f",
+    "rate": 1.0878091947538118,
+    "W_days": 7.0,
+    "level": "NO_MARKET",
+    "note": "pool holds under 10 of WETH, rsETH"
+   }
+  ],
+  "level": "OK"
+ }
 }

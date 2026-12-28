@@ -733,3 +733,9 @@ M1370,financing,dex_perp,cex_perp,keyword:funding,keyword:Hyperliquid,,TESTED,,R
 M1371,none,cex_perp,,keyword:monitor,default:core venue,,REGISTERED,,R945
 M1372,none,cex_perp,,fallback,default:core venue,,TESTED,,R946
 M1373,none,rwa,cex_spot,fallback,keyword:tokenized,,TESTED,,R947
+M643,info,cex_perp,,keyword:news,default:core venue,,REGISTERED,,R1421
+M644,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R1422
+M645,none,dex_perp,,fallback,keyword:Lighter,,REGISTERED,,R1423
+M646,none,cex_perp,,fallback,default:core venue,,REGISTERED,,R1424
+M647,none,dex_perp,,fallback,keyword:Hyperliquid,,REGISTERED,,R1425
+M648,none,dex_perp,,fallback,keyword:Hyperliquid,,REGISTERED,,R1426

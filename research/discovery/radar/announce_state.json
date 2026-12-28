@@ -42,18 +42,18 @@
   },
   "https://docs.extended.exchange/trading/unified-margin-and-balances.md": {
    "category": "margin",
-   "chars": 18704,
+   "chars": 19149,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "df19b0a28e09d30954988a913cad62d400e995fdd455bd5cad7924e204c3fef8",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "51670c5b236267430abe0382e5dbb0929ba9362df0ce1a0efaee740697d50838",
    "venue": "extended"
   },
   "https://docs.lighter.xyz/evm/changelog.md": {
    "category": "changelog",
-   "chars": 11863,
+   "chars": 15935,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "546d7f8e7020b87cb740b6a343d497354a8647665d0d490dd3f48fe986b6112b",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "2f11afe0271a98142787ceb9f133db4d8918b0d24e98d1f1ebcb3db8b5a145ce",
    "venue": "lighter"
   },
   "https://docs.lighter.xyz/trading/contract-specifications.md": {
@@ -66,18 +66,18 @@
   },
   "https://docs.lighter.xyz/trading/funding.md": {
    "category": "funding",
-   "chars": 6930,
+   "chars": 6035,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "dd47f0e58cdd0f8ed4b6004979ee7936e40a74a62a617db09dc440919afb513a",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "e3bc4184c30523386ed3ed3b7aea110257ec7338fe5080be9ffb070b70b37e66",
    "venue": "lighter"
   },
   "https://docs.lighter.xyz/trading/multi-asset-margin.md": {
    "category": "margin",
    "chars": 11262,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "6677c354eb6980abf9695c7694293be8e10717a4565a4e59233cdeba0ba9117d",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "61899b8e02fa18b89171cb910fd3da2f625a93cdb7dcb153b1491305a92130e1",
    "venue": "lighter"
   },
   "https://docs.lighter.xyz/trading/trading-fees.md": {
@@ -130,10 +130,10 @@
   },
   "https://docs.paradex.trade/releases/changelog.md": {
    "category": "changelog",
-   "chars": 12374,
+   "chars": 11573,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "6f96621c6b82eb1179eae83d711977c85697728aac28995a902d02cb1df51e86",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "9a711ad15a0c0488b7d41db303d2cfbc9ca2ac18ce8af74f169099b83fbca73d",
    "venue": "paradex"
   },
   "https://docs.paradex.trade/risk/funding-mechanism.md": {
@@ -292,37 +292,58 @@
    "category": "funding",
    "chars": 13776,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "deb72c3d3353961f23edcf2848abd3b54c1c7b28fc4e294cddace8db9365febe",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "f71891702955b3d15a080f0b4f52ce6743aae050f8fc571c27981331dc287d28",
    "venue": "bitget"
+  },
+  "https://www.gate.com/announcements": {
+   "category": "listing",
+   "chars": 7297,
+   "first_seen": "2026-12-28T17:06:46Z",
+   "last_changed": null,
+   "sha256": "989a1761e20a09ad75cc07189fa59ea3169b4948146b25ef13cff8d40b8c15b3",
+   "venue": "gate"
+  },
+  "https://www.gate.com/help/futures/futures-logic/27569": {
+   "category": "funding",
+   "chars": 317,
+   "first_seen": "2026-12-28T17:06:46Z",
+   "last_changed": null,
+   "sha256": "61e72e1470c0c5f1b88e2d7afdb5101695a1d8b17c7dc5f58081428ec37d600a",
+   "venue": "gate"
   },
   "https://www.mexc.com/support/article/mexc-futures-funding-rate-305432020820705280": {
    "category": "funding",
-   "chars": 14325,
+   "chars": 14365,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "fe366b7c380e964e214ca8038c43d9f093cb80f10392f2e2153337ecef974a01",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "3ef91f8953ac53792967d8bb173a52b6fa5e7b154c76e22baaa1cfc10bc243f6",
    "venue": "mexc"
   },
   "https://www.mexc.com/support/sections/360000547811": {
    "category": "listing",
-   "chars": 83095,
+   "chars": 91023,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "d408480af49e6d6b4e5aadd44f76a89daef7feac4ee2961f19aa7e216bc39863",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "25fd69d18c5850313da030eca904c2ff959d2959b6158cfe4cabb0ab59904f8c",
    "venue": "mexc"
   },
   "https://www.okx.com/help/iv-introduction-to-perpetual-swap-funding-fee": {
    "category": "funding",
-   "chars": 14356,
+   "chars": 14425,
    "first_seen": "2026-12-23T00:14:29Z",
-   "last_changed": null,
-   "sha256": "c920a81892089f8767a1118cd7a99570cea35945582d03d1afb4a3bfc47b7720",
+   "last_changed": "2026-12-28T17:06:46Z",
+   "sha256": "6f69b4d813577c00e3318c2fe0f045d58f48cc6fd058eaf477e961306cb44faf",
    "venue": "okx"
   }
  },
  "seen": {
   "binance|cms157": [
+   "f40fde1be2874c28a08fa4a3ed74869e",
+   "6660048b6a3347f8a4713785d878e040",
+   "f8b8fc8e06ee40c0ae5ba4575ac11202",
+   "c5f4c69b1aaa4274a2d3bafd89feff40",
+   "41356c29028545c2ae9d14d1a806e608",
    "9a33ab6d2acf42a9b914b1192ff5487f",
    "0294c38be8574541af0b9a31e44e84ed",
    "8314c69ebd904607b170b5493d8757c1",
@@ -375,6 +396,7 @@
    "a6c007c2fc1442f49b4e89e208dcba06"
   ],
   "binance|cms161": [
+   "3cfd3dbd6ace44f9885947067f3a7c61",
    "90398ab833ac40a19203b2f75474c107",
    "a543ea55453b49dc814182362a390471",
    "e0102fa4cb604541bfe9451c9c4c9e83",
@@ -479,6 +501,16 @@
    "ea19450f515843098a5d5e55fc6e3589"
   ],
   "binance|cms49": [
+   "e36f94f130a248e68b833a4065172876",
+   "5c9953b2665c48bfbc2b21982b03a3ed",
+   "f7484a1a6d9e4e119643720f7fef79d0",
+   "2582135a0d584e3782ac7e17734ed957",
+   "fef6bd2449a542c8978de7a490b84d7d",
+   "6c961615798340aa8106fecddc910861",
+   "ef952ccde722471196cea042e987c0e3",
+   "c4ee8833abe84e1dafa783a758da9f3d",
+   "6495b0b445664034839ad779ad9b4cd6",
+   "03a3b32c92b34f0f9b83c8ae9b3acc80",
    "77bc8d6c415c413a812d2d9583eae858",
    "a51df68922034bd39a4dc1fe1bfca4f2",
    "764620b5ce504ed8af5bee496cc12ff0",
@@ -888,9 +920,11 @@
   ],
   "kraken|status": [
    "lf25ym54n9f4",
+   "qmdct0t5mf73",
+   "zcxkzt3q3bmw",
+   "rkvwrqq2pydp",
    "7d83x81zh06n",
    "7szt804285n6",
-   "rkvwrqq2pydp",
    "v8c3lzhfd02t",
    "lc7kdw0hpj8v",
    "qxl7tmg91gkb",
@@ -935,8 +969,14 @@
    "h41d3g6hpgj9",
    "2tnr83h5qhh1",
    "5n2tb26w7ylf",
-   "kj3jwd9rqrcf",
-   "2m5vqpqxzcqt",
+   "3nk8qtxnp833",
+   "4z1jmkk2mxnx",
+   "r57wf4gqrmv9",
+   "x5x6kxhs5252",
+   "j8ntdpz9bl5s",
+   "n3ts0mj2sdll",
+   "qzjhm995z7vd",
+   "2417frs2tys7",
    "4f19cdh10xzp",
    "zn68hn8ytn43",
    "z9c4jh4shyd7",
@@ -946,7 +986,6 @@
    "fkjkkrz49fnl",
    "9byr7jk00wp5",
    "k16r5rfykk3v",
-   "qzjhm995z7vd",
    "wdx4cwtklfzf",
    "rkt7dk4vhhhb",
    "46ywnp4164hk",
@@ -980,6 +1019,8 @@
    "91v7w0wckz6g",
    "yshfxnffsgl2",
    "zwvwwl4ykp8f",
+   "kj3jwd9rqrcf",
+   "2m5vqpqxzcqt",
    "q7dyg438dmc6",
    "n6qwq0c2ht7d",
    "k4nsdzmry0q7",
@@ -989,6 +1030,7 @@
    "0cr915nj4ss1"
   ],
   "kucoin|kucoin": [
+   "370439",
    "369838",
    "369497",
    "368316",
@@ -1006,6 +1048,9 @@
    "360576"
   ],
   "lighter|lighter": [
+   "30a6d452bd78edb5",
+   "a2c98a9e4ebc9d28",
+   "8c2a877834bab431",
    "480f697ff4fd7450",
    "d27ce056269df592",
    "1c933e776dec700f",
@@ -1242,6 +1287,7 @@
    "3149bc983d58bbdd"
   ],
   "okx|okx": [
+   "https://www.okx.com/en-us/help/okx-to-delist-zent-degen-and-scr-spot-trading-pairs",
    "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration",
    "https://www.okx.com/en-us/help/nova-listagem-eurc-usdc",
    "https://www.okx.com/en-us/help/okx-announces-ace-user-protection-and-repurchase-plan",
@@ -1291,6 +1337,6 @@
    "sha256": "8fe09e247b02474196ac3184e7a0747148b724d8b926940324d60c7b504445dd"
   }
  },
- "updated_utc": "2026-12-23T00:14:29Z",
+ "updated_utc": "2026-12-28T17:06:46Z",
  "version": 1
 }
