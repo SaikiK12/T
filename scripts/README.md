@@ -574,7 +574,7 @@ line is the first line of the script's own docstring.
 - [`run_xyzwknd_fwd.py`](run_xyzwknd_fwd.py): xyzwknd_fwd (R463): R462's weekend fade of trade.xyz US-stock perps, tested forward on fresh weekends from 2026-11-13, as set out in experiments/xyzwknd_fwd/PREREG.md.
 - [`run_zero_fee_book.py`](run_zero_fee_book.py): R589: many small signals, minute by minute, in one book that relearns every day and knows what each trade costs, at the prices of a venue without fees (Lighter).
 
-## Check: parity, audits and integrity (53)
+## Check: parity, audits and integrity (54)
 
 - [`audit_fee_routes.py`](audit_fee_routes.py): R317 fixed fee-route decomposition on already-seen sealed R316 books.
 - [`audit_funding_notional.py`](audit_funding_notional.py): Run an invented funding-notional sign-flip demo; never reads market files.
@@ -620,6 +620,7 @@ line is the first line of the script's own docstring.
 - [`check_paper_solvency.py`](check_paper_solvency.py): Read a paper snapshot and report capital capacity; never starts a runner.
 - [`check_quote_deployment.py`](check_quote_deployment.py): Read-only R429 canonical-state receipt/hash audit; never invokes a native writer or scores PnL.
 - [`check_research_integrity.py`](check_research_integrity.py): Audit the research register and local preregistrations without changing files.
+- [`check_resting_served.py`](check_resting_served.py): R1430: were the orders of R1425 really served? Page: experiments/resting_served/PREREG.md.
 - [`check_spot_costs.py`](check_spot_costs.py): Independent exact-rational audit of R325 raw quote cash and capital costs.
 - [`check_spot_costs_v2.py`](check_spot_costs_v2.py): R326 scope over the frozen raw rational oracle; no input acquisition.
 - [`check_spot_perp_account.py`](check_spot_perp_account.py): Independent literal cash-flow oracle for R324's fixed constructed accounts.
