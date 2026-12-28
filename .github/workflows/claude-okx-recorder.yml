@@ -4,7 +4,8 @@ name: OKX X-Perp recorder (Claude)
 # of the coins that match an OKX crypto X-Perp (scripts/record_hl_daily.py), and, under hl_spot/, Hyperliquid's HYPE and
 # Unit spot pairs with their perps (scripts/record_hl_spot.py), and, under vaults/, the public liquidity vaults HLP
 # (Hyperliquid) and LLP (Lighter) (scripts/record_dex_vaults.py), and, under lit/, Lighter's LIT perp funding and LIT
-# candles (scripts/record_lit_hedge.py). Public data only: no key, no order, no deposit.
+# candles (scripts/record_lit_hedge.py), and, under share_4h/, the four-hour candles of R1429's 51 share contracts
+# (scripts/record_okx_share_4h.py). Public data only: no key, no order, no deposit.
 on:
   schedule:
     - cron: '37 2,14 * * *'
@@ -48,6 +49,10 @@ jobs:
         id: lit
         if: always() && steps.rec.outcome != 'skipped'
         run: python3 scripts/record_lit_hedge.py --out .okx-data/lit
+      - name: Keep the four-hour candles of R1429's share contracts (nobody opens them before June 2027)
+        id: share
+        if: always() && steps.rec.outcome != 'skipped'
+        run: python3 scripts/record_okx_share_4h.py --out .okx-data/share_4h
       - name: Commit recordings
         if: always() && steps.rec.outcome != 'skipped'
         run: |

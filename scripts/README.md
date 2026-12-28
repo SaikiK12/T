@@ -96,7 +96,7 @@ line is the first line of the script's own docstring.
 - [`fetch_xyz_wknd.py`](fetch_xyz_wknd.py): Inputs for R462 xyzwknd_v1 (trade.xyz US-equity perps over the weekend).
 - [`fetch_xyztwin.py`](fetch_xyztwin.py): Inputs for R477 xyztwin_v1: xyz index, ETF and metal perps against a USD UCITS ETF or ETC twin on the LSE. Keyless.
 
-## Record: point-in-time collectors (cannot be backfilled) (46)
+## Record: point-in-time collectors (cannot be backfilled) (47)
 
 - [`record_book_costs.py`](record_book_costs.py): book_costs_v1 (R404): what a taker order costs on dYdX v4, KuCoin futures and MEXC futures for every listed perp, measured from the public order books, as set out in ...
 - [`record_cboe_chain.py`](record_cboe_chain.py): Twice-daily snapshot of the Cboe delayed option chains for QQQ, SPY and SPX: open interest, volume, implied volatility, delta, gamma, bid and ask of every listed option, from Cboe's free public ...
@@ -127,6 +127,7 @@ line is the first line of the script's own docstring.
 - [`record_mexc_ticker.py`](record_mexc_ticker.py): Hourly snapshot of every MEXC perpetual: the displayed funding rate with its next settlement time, cycle and caps (funding_rate), and the ticker (last, bid/ask, index and fair price, 24 h volume, ...
 - [`record_news.py`](record_news.py): Point-in-time headline recorder: every FEEDS source polled every POLL_S seconds, each new item kept once with the time we first saw it.
 - [`record_notices.py`](record_notices.py): Binance announcement catalogs (Delisting, New Cryptocurrency Listing, Latest Binance News) as an append-only journal: one row per article with its id, title, release time (ms, as published) and ...
+- [`record_okx_share_4h.py`](record_okx_share_4h.py): Keeps the four-hour candles of the 51 share contracts of R1429 (experiments/resting_okx_fwd/universe.csv), because OKX stops serving a contract it has closed.
 - [`record_okx_xperp.py`](record_okx_xperp.py): Daily recorder of OKX Europe X-Perps (MiFID, 5-year expiry, funding-like payments; M484/M490): public data, no key.
 - [`record_option_expiry.py`](record_option_expiry.py): Minute snapshots of the Deribit BTC option chain around the 08:00 UTC expiry (M440).
 - [`record_participant_windows.py`](record_participant_windows.py): R428 counts-only native participant windows; no local recorder or PnL reader.
@@ -191,7 +192,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (376)
+## Run: one lane's frozen measurement (377)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -434,6 +435,7 @@ line is the first line of the script's own docstring.
 - [`run_resting_holiday.py`](run_resting_holiday.py): R1424 (M646), `experiments/resting_holiday_v1/PREREG.md`: R1422's waiting orders over the seven long week-ends of 2026 (three closed days instead of two), never read before.
 - [`run_resting_kraken.py`](run_resting_kraken.py): R1427 (M649), `experiments/resting_kraken_v1/PREREG.md`: R1422's waiting orders on Kraken's own share contracts at week-ends, judged on Kraken's real books and raw trades.
 - [`run_resting_lighter.py`](run_resting_lighter.py): R1423 (M645), `experiments/resting_lighter_v1/PREREG.md`: R1422's waiting orders, rule unchanged, in another platform's book (Lighter's share contracts, no fee), one read.
+- [`run_resting_okx.py`](run_resting_okx.py): R1429 (M651), `experiments/resting_okx_fwd/PREREG.md`: R1425's rule, one waiting purchase and one waiting sale at a time while New York is shut, on OKX Europe's own share contracts, at the cost ...
 - [`run_resting_weekend.py`](run_resting_weekend.py): R1422 (M644), `experiments/resting_weekend_v1/PREREG.md`: orders left waiting far from the price while New York is shut, on trade.xyz's share contracts, one read.
 - [`run_risk_limits.py`](run_risk_limits.py): R526 risk_limits_v1: what the live risk limits cost R525's design-gap books, and whether they remove the tail, as set out in experiments/risk_limits_v1/PREREG.md.
 - [`run_rnfade.py`](run_rnfade.py): rnfade_v1 (R249): fade the day's first close through a round-number level (two- or one-significant-figure grid), held 4 h or 24 h, against the same book on a half-step-shifted grid, on the crypto ...

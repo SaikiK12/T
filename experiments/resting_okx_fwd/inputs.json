@@ -1,0 +1,12 @@
+{
+ "experiments/resting_okx_fwd/universe.csv": "47f518e8beb4b2852e5791df274d549dc42ccb9ede0ebe543ad29ed0b256cf83",
+ "scripts/run_resting_okx.py": "f5ab29b57cff97cb7d7ec3994d1cae5bb66c181901e41a01edc8e15f3d34ef01",
+ "scripts/record_okx_share_4h.py": "9c509b0e166027936fb2439b556d041ac5c723421f26f3c8139d9cb0e3ad741f",
+ "scripts/record_okx_xperp.py": "a9b59625ba64010368e436a0259d8239674f5e361d671337dc499e7239e59fad",
+ "scripts/run_resting_fwd.py": "2bb1ebaf2c08f7b5c32b2ada3560b725596a74f35e4dbb8eac299c365793a558",
+ "scripts/run_resting_holiday.py": "5575f402117f8d7284496e22742a440b9d8e56e96c397f8d98f88432dae4fa98",
+ "scripts/run_resting_weekend.py": "1a0b2c1dbad9c27899c9f243c3971623f02d9829a27fb7cd785e3c453b3d4b14",
+ "scripts/run_busy_weekend.py": "01ce59cd13bbaca8d657170cb0e49b4b0e75ecbb2a1545bfec19056dd8fb583d",
+ "tests/test_run_resting_okx.py": "347152b1c86ad38e0e1833dc78a80d34611b6f0e65630c00555ef4044d253420",
+ "experiments/resting_okx_fwd/results/design.txt": "cdc26f252e2f923a75b225b3505743938f342e9eb4ed9e60d848a3ecbcd44847"
+}

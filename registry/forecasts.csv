@@ -974,3 +974,8 @@ F887,resolve,R1426-loses,2026-12-28T17:04Z,,,experiments/resting_asia_v1/FINDING
 F888,forecast,R1427-pays,2026-12-28T17:19Z,R1427: over 33 week-ends of 2026 the account's mean after costs on Kraken is above zero at the one-sided 5% bar (PAYS),0.3,experiments/resting_kraken_v1/PREREG.md,,the critic says 0.28
 F889,forecast,R1427-loses,2026-12-28T17:19Z,R1427: its mean is zero or less (LOSES),0.24,experiments/resting_kraken_v1/PREREG.md,,the critic says 0.25
 F890,forecast,R1427-served,2026-12-28T17:19Z,"R1427: 1,000 dollars could have reached at least half of the orders that a four-hour candle calls filled",0.5,experiments/resting_kraken_v1/PREREG.md,,
+F895,resolve,R1427-pays,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,0,"UNDECIDED, +11.7 bp a week-end, t 1.05"
+F896,resolve,R1427-loses,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,0,
+F897,resolve,R1427-served,2026-12-28T17:27Z,,,experiments/resting_kraken_v1/FINDINGS.md,1,65%
+F898,forecast,R1429-pays,2026-12-28T17:38Z,R1429: over 49 closures the account's mean on OKX Europe is above zero at the one-sided 5% bar and the closures of 2027 alone have a t of 1 or more (PAYS),0.27,experiments/resting_okx_fwd/PREREG.md,,the critic says 0.27
+F899,forecast,R1429-loses,2026-12-28T17:38Z,R1429: its mean is zero or less (LOSES),0.2,experiments/resting_okx_fwd/PREREG.md,,the critic says 0.28

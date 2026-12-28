@@ -444,6 +444,8 @@ not to add process.
        prior there is low.
      - A published rule reproduced on its own years is not evidence for the next ones: only its years after the paper, or
        markets it does not show, are (R572: t 3.4 on 14 years, then −3.3 bp a day; L128).
+     - A rule moved to another market is piloted unchanged: each setting chosen there is a try and stays out of the forecast (L174: t 3.5 with
+       my settings, 1.5 with the parent's, −0.4 on fresh nights).
      - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
      - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
        scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90

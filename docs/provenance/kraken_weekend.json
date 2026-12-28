@@ -1,0 +1,30 @@
+{
+"folder": "data/kraken_weekend",
+"source": "https://futures.kraken.com (public executions, order-book history, funding)",
+"script": "scripts/run_resting_kraken.py",
+"recorded_utc": "2026-12-28T17:29:29Z",
+"excluded": [],
+"files": 2,
+"bytes": 24556,
+"combined_sha256": "66039d051e0cf784b3a758e9afcac78b4dec09ed7968009c649e4260db62530c",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 24556
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "control.csv",
+"bytes": 13873,
+"sha256": "93daf9c4d5929f095b856126f4fd27099353ed7731b68b5e6a6f9ed077f43322"
+},
+{
+"path": "read.csv",
+"bytes": 10683,
+"sha256": "a6aa5be03501b96ed4ed536e9086e45edd3a478694ae578285afcb9994103c70"
+}
+]
+}
