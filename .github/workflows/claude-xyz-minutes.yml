@@ -1,11 +1,13 @@
 name: trade.xyz week-end minutes recorder (Claude)
 # Once a week: the one-minute candles of every trade.xyz contract from Friday 23:00 to Monday 06:00 UTC, on the data
 # branch claude/xyz-minutes-data (scripts/record_xyz_minutes.py), for the forward page of R1422. The source keeps them
-# three days and a half. Three tries a week; the first that works writes the file, the others do nothing.
+# three days and a half. Several tries, on Tuesday too for a Monday holiday; the first that works writes the file, the
+# others do nothing.
 # Public data only: no key, no order. Nobody opens a week before the date of the page that uses it.
 on:
   schedule:
-    - cron: '23 6,14,22 * * 1'
+    - cron: '11 6,7,8,14,22 * * 1'
+    - cron: '11 6,7,8 * * 2'
   workflow_dispatch:
 permissions:
   contents: write

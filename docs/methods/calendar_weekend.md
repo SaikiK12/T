@@ -17,6 +17,11 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | **R1418** | copper alone on the recorded books, from 13 November 2026 | frozen; looks at 12 and 24 trades ([page](../../experiments/copper_weekend_fwd/PREREG.md)) |
 | **R1419** | ten share contracts R462's list left out, 21 week-ends May to October 2026, never read, each against the middle of the list | **THERE** before costs: +56 bp (t 2.71); +20 after costs, UNDECIDED; 90 % from the bought side; the last five week-ends −4 ([findings](../../experiments/late_hours_v1/FINDINGS.md)) |
 | **R1420** | R1416's bet without the twelve contracts whose home market trades while it is held (Asia), or whose outside price comes back only on Monday 04:00 | frozen, read with R1416's last word; seen weeks: same gain, deviation 33 against 40 ([page](../../experiments/home_shut_fwd/PREREG.md)) |
+| **R1421** | the same Sunday bet with less money on a contract that traded a lot that week-end | **NO HELP:** −0.4 bp a week-end on 26: the number of trades does not tell news from pushes ([findings](../../experiments/busy_weekend_v1/FINDINGS.md)) |
+| **R1422** | orders left waiting 2% from the fair price from Saturday to Monday 00:00 UTC, trade.xyz, 26 week-ends the rule had not seen | **PAYS:** +169 bp of capital a week-end after costs (t 3.6); the Sunday bet on the same ones +28 ([findings](../../experiments/resting_weekend_v1/FINDINGS.md)) |
+| **R1423** | the same on Lighter, the same week-ends | **PAYS:** +119 (t 2.3), 41% from one week-end ([findings](../../experiments/resting_lighter_v1/FINDINGS.md)) |
+| **R1424** | the same on trade.xyz over seven long week-ends never read | **PAYS:** +98 bp a hedged fill (t 4.1), account +182 ([findings](../../experiments/resting_holiday_v1/FINDINGS.md)) |
+| **R1425** | one waiting purchase and one waiting sale at a time, closures from 1 January 2027 | frozen; one look from 8 June 2027 ([page](../../experiments/resting_fwd/PREREG.md)) |
 | R465 | Lighter's contracts | +45.3 and +35.6 bp; February to April −1.3 at that hour, +47.7 against the median |
 | R466 | gap between the two venues on Sunday | 7.6 bp: too small |
 | R468 | Asian shares, night closures | +87.8 bp, then +9.5: not kept |
@@ -34,7 +39,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | R530 | paper, one week-end | stopped by its own clause after the week-end of 4 December, no word |
 
 ## 3. What is known about its shape
-- **The hour:** the return happens in the hours when the outside price comes back. The other hours of the week-end give 7 to 19 bp before costs: the ordinary bounce of a thin book.
+- **The hour:** the return happens in the hours when the outside price comes back. For small moves, the other hours of the week-end give 7 to 19 bp before costs: the ordinary bounce of a thin book. **Not so for large ones (28 December):** a move of 200 bp away from the others already comes back inside the closed week-end, by about 130 bp a fill (R1422). The two may be one thing: what waiting orders take on Saturday is no longer there on Sunday evening.
 - **Taking out the common move** (the median) cuts the noise of a week-end from 50 to 28 bp in R462's first sample and from 106 to 36 in its second (R530's page).
 - **Thin contracts** may have carried last winter; in the summer of 2026 the busy ones paid as much.
 - **What it costs now** (`scripts/measure_weekend_costs.py`, six Sundays from 15 November to 20 December, costs only): 1,000 dollars in and out cost 7.7 bp at the median on trade.xyz, fee included (mean 15.2). On the 49 names that Lighter also quotes, 5.0 there and 5.1 here: Lighter saves 1 to 2 bp on the large names and loses 5 to 60 on the thin ones. Sending each name to its cheaper platform gains half a bp. The cost is no longer the wall, and the platform is not the lever: the push and the share given back are.
@@ -49,7 +54,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 - **A market that opens at the week-end was assumed to end it;** the CME opened gold on 24 July 2026 and silver on 11 September, and gave it up for oil in October. Looked at on 25 December: no sign of it on trade.xyz's two contracts, on 16 trades (section 5).
 
 ## 4. Rungs
-a. plain fade at last trades: done. b. against the median: done, R530 on paper. c. **real books at the two instants, by contract** (recorded hourly since 11 November 2026 on `claude/xyz-books-data`, read by R530 itself): sealed with it. d. resting orders at the entry: not done; the hour before the return is quiet, and a filled order there is the one that the crowd pushes into. e. a share's push measured against its own sector or Bitcoin instead of the median: the companies tied to Bitcoin add noise, not gain (R1400). f. two venues at once (trade.xyz and Lighter): the same gain (0.92), so more room and less risk of one platform, no more edge.
+a. plain fade at last trades: done. b. against the median: done, R530 on paper. c. **real books at the two instants, by contract** (recorded hourly since 11 November 2026 on `claude/xyz-books-data`, read by R530 itself): sealed with it. d. **resting orders all week-end: done on candles (R1422 to R1424), forward in R1425;** no order of ours has ever waited in that queue. (This rung was left aside on 25 December with a sentence of mine, that a filled order is the one the crowd pushes into. The data say the opposite when the push is large.) e. a share's push measured against its own sector or Bitcoin instead of the median: the companies tied to Bitcoin add noise, not gain (R1400). f. two venues at once (trade.xyz and Lighter): the same gain (0.92), so more room and less risk of one platform, no more edge.
 
 ## 5. What would kill it
 **It has begun.** Watch, once a month and before every look:

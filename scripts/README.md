@@ -140,7 +140,7 @@ line is the first line of the script's own docstring.
 - [`record_vol_books.py`](record_vol_books.py): What the books of the perpetuals on 30-day implied volatility cost, once an hour: Hyperliquid's mkts:BVIV, Bitfinex's BVIV and EVIV. Data for the forward pages that follow R595; no rule reads it ...
 - [`record_wallets.py`](record_wallets.py): Hourly record of which coins can be deposited and withdrawn on Bithumb, Gate, KuCoin, HTX and Bitget (M294).
 - [`record_xyz_books.py`](record_xyz_books.py): Hourly recorder of order-book costs on Hyperliquid's HIP-3 markets (trade.xyz's `xyz` dex by default): what a market order of a given size would pay against the book, by side.
-- [`record_xyz_minutes.py`](record_xyz_minutes.py): One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC), once a week.
+- [`record_xyz_minutes.py`](record_xyz_minutes.py): One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC; from Thursday 23:00 or to Tuesday 06:00 when New York keeps the Friday or the Monday as a ...
 - [`scrape_hyperliquid.py`](scrape_hyperliquid.py): Forward collector of on-chain trader data from Hyperliquid, for docs/archive/CLAIMS.md C04 (do top on-chain traders keep winning; does mirroring their positions pay).
 - [`scrape_leaderboards.py`](scrape_leaderboards.py): Daily snapshots of public copy-trading leaderboards (Binance, OKX) for a forward persistence test (docs/archive/CLAIMS.md C02, C21, C22).
 

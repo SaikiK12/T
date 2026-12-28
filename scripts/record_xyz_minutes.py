@@ -1,4 +1,4 @@
-"""One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC), once a week. Hyperliquid keeps 5,000 bars, three days and a half, so nobody can ask for them later.
+"""One-minute candles of every trade.xyz contract over the closed week-end (Friday 23:00 to Monday 06:00 UTC; from Thursday 23:00 or to Tuesday 06:00 when New York keeps the Friday or the Monday as a holiday), once a week. Hyperliquid keeps 5,000 bars, three days and a half, so nobody can ask for them later.
 They tell the forward page of R1422 how much money really traded beyond an order left waiting. No rule reads them before that page's date. Public data, no key, no order. Prints counts, never a price.
 
 usage: python3 scripts/record_xyz_minutes.py --out DIR      (writes DIR/minutes/<Saturday>.csv.gz, once)"""
@@ -13,7 +13,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-FIELDS = ["coin", "minute", "o", "h", "l", "c", "v", "n"]                       # minute: since Friday 23:00 UTC; v in contracts; minutes without a trade are left out
+HOLIDAYS = {"2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-12-24"}      # NYSE, Fridays and Mondays only
+FIELDS = ["coin", "minute", "o", "h", "l", "c", "v", "n"]                       # minute: since 23:00 UTC on the eve of the first closed day; v in contracts; minutes without a trade are left out
 PAUSE = 4.5                                                                     # seconds: 3,300 candles weigh about 75 of the 1,200 a minute allows
 
 
@@ -33,12 +34,13 @@ def ask(body):
 
 
 def window(now):
-    """(Saturday, start, end) of the last week-end that is over: from Monday 06:00 UTC on, and as long as its first minute is still kept."""
+    """(Saturday, start, end) of the last closed week-end, from the morning after it and as long as its first minute is still kept."""
     monday = (now - timedelta(days=now.weekday())).replace(hour=6, minute=0, second=0, microsecond=0)
-    start = monday - timedelta(hours=55)
-    if now < monday + timedelta(minutes=5) or now > start + timedelta(minutes=4950):
+    start = monday - timedelta(hours=55 + 24 * (f"{monday - timedelta(days=3):%Y-%m-%d}" in HOLIDAYS))
+    end = monday + timedelta(days=f"{monday:%Y-%m-%d}" in HOLIDAYS)
+    if now < end + timedelta(minutes=5) or now > start + timedelta(minutes=4950):
         return None
-    return (monday - timedelta(days=2)).date(), start, monday
+    return (monday - timedelta(days=2)).date(), start, end
 
 
 def rows(coin, candles, start, end):

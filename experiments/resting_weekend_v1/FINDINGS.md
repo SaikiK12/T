@@ -38,7 +38,7 @@ Skew of the 42 together +0.9, best month 27% of the total, every month from Dece
 5. **Sunday 20:00 to 24:00 UTC loses** (95 fills, −24 bp each). Seen after the read: not a reason to change the rule.
 6. **Winter rests on what four-hour candles hide,** and has no finer record.
 7. **It may be fading:** the hedged gain a fill was 146 bp last winter, 93 this autumn, 74 over the last six week-ends. And since 11 December a private market quotes American shares all week-end.
-8. The list of contracts was made in November 2026; funding is left out.
+8. The list of contracts was made in November 2026. Funding is left out; on the 273 fills of the smaller book of R1425 it was received, 0.9 bp a fill on average.
 
 ## What it changes
 - The dossier's rung d is climbed: **the push is given back during the week-end, not only on Sunday evening.** That may be why the Sunday order has earned so little since September while this one has not (a reading, not a test).

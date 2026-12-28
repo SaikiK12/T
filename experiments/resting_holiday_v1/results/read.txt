@@ -1,0 +1,14 @@
+word (decides): PAYS
+7 long week-ends, 157 fills
+after costs, ideal hedge, bp a fill, mean of the week-end    7 week-ends:  +97.9 bp (t +4.10, deviation 63), above zero 86%, worst -10, best +155, without the best +88.3
+  without its five best contracts                            7 week-ends:  +92.8 bp (t +2.92, deviation 84), above zero 86%, worst -53, best +184, without the best +77.6
+account, no hedge, bp of capital                             7 week-ends: +181.8 bp (t +3.35, deviation 144), above zero 86%, worst -94, best +385, without the best +147.9; +4.48 euros a day on 2,000
+account, ideal hedge                                         7 week-ends: +194.3 bp (t +4.15, deviation 124), above zero 86%, worst -32, best +384, without the best +162.6; +4.79 euros a day on 2,000
+fills: 75% above zero, middle +115, worst -671, best +769
+  Martin Luther King   17 contracts, 10 fills,  +155 a fill, account  +190
+  Presidents           23 contracts, 10 fills,  +138 a fill, account  +181
+  Good Friday          27 contracts, 10 fills,  +154 a fill, account  +160
+  Memorial Day         37 contracts, 33 fills,   +62 a fill, account  +256
+  Juneteenth           48 contracts, 36 fills,  +132 a fill, account  +385
+  Independence Day     53 contracts, 34 fills,   +54 a fill, account  +194
+  Labor Day            67 contracts, 24 fills,   -10 a fill, account   -94

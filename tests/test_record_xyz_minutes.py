@@ -25,6 +25,12 @@ class Minutes(unittest.TestCase):
             self.assertIsNone(r.window(late))
         self.assertGreater(at(2027, 1, 8, 23) + timedelta(minutes=5000), at(2027, 1, 12, 9))
 
+    def test_long_week_ends(self):
+        self.assertEqual(r.window(at(2027, 1, 4, 6, 11)), (at(2027, 1, 2).date(), at(2026, 12, 31, 23), at(2027, 1, 4, 6)))      # New Year's Day is a Friday
+        self.assertIsNone(r.window(at(2027, 1, 18, 8, 11)))                     # Martin Luther King, a Monday: not over
+        self.assertEqual(r.window(at(2027, 1, 19, 6, 11)), (at(2027, 1, 16).date(), at(2027, 1, 15, 23), at(2027, 1, 19, 6)))
+        self.assertGreater(at(2026, 12, 31, 23) + timedelta(minutes=4950), at(2027, 1, 4, 8, 11))
+
     def run_(self, d, broken=()):
         now, t0 = at(2027, 1, 11, 6, 23), int(at(2027, 1, 8, 23).timestamp() * 1000)
 
