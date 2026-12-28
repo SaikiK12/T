@@ -23,6 +23,7 @@ Cards B1 to B3. One idea: a contract trades while the market it copies is shut; 
 | **R1424** | the same on trade.xyz over seven long week-ends never read | **PAYS:** +98 bp a hedged fill (t 4.1), account +182 ([findings](../../experiments/resting_holiday_v1/FINDINGS.md)) |
 | **R1425** | one waiting purchase and one waiting sale at a time, closures from 1 January 2027 | frozen; one look from 8 June 2027 ([page](../../experiments/resting_fwd/PREREG.md)) |
 | **R1426** | the same waiting orders on eight Asian contracts, 41 weekday nights | **LOSES:** −6.5 bp a night, after +76.9 on the summer that chose it ([findings](../../experiments/resting_asia_v1/FINDINGS.md)) |
+| non-stock week-end read | the same waiting orders on the 14 index, commodity and FX contracts, 24 week-ends R464 had opened | **UNDECIDED:** +12.5 bp a week-end (t 0.76); FX and the two indices never filled at 200 bp ([findings](../../experiments/resting_ns_v1/FINDINGS.md)). The page was frozen as R1426 before that id was taken by the Asian nights; the register keeps R1426 for Asia. |
 | R465 | Lighter's contracts | +45.3 and +35.6 bp; February to April −1.3 at that hour, +47.7 against the median |
 | R466 | gap between the two venues on Sunday | 7.6 bp: too small |
 | R468 | Asian shares, night closures | +87.8 bp, then +9.5: not kept |

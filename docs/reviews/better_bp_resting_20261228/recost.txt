@@ -1,0 +1,7 @@
+R1422 replayed on its 26 week-ends, fetched again from public 4-hour candles to 9 November 2026
+fills 319, week-ends 26
+charged 7.85 bp a fill, as frozen                           26 week-ends: +168.8 bp (t +3.63, deviation 237), above zero 85%, worst -249, best +966, without the best +136.9; +4.16 euros a day on 2,000
+measured maker-in taker-out 4.25 bp a fill                  26 week-ends: +173.7 bp (t +3.70, deviation 239), above zero 85%, worst -245, best +976, without the best +141.6; +4.28 euros a day on 2,000
+measured cost twice                                         26 week-ends: +167.9 bp (t +3.62, deviation 237), above zero 85%, worst -249, best +964, without the best +136.1; +4.14 euros a day on 2,000
+gain from the cheaper cost: +4.9 bp of capital a week-end
+word at the charged cost: PAYS; at the measured cost: PAYS

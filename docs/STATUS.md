@@ -17,6 +17,9 @@
   - **Sans plateforme de trading :** primes de bienvenue, fonds d'actions du monde dans un PEA, concours de prévision pour robots ([fiches F, G et H](STRATEGY_BOOK.md)).
   - **Pour chaque décision, la meilleure règle mesurée :** [le livre des règles](methods/decision_rules.md). Les questions ouvertes : [le registre](reviews/open_questions.md).
   - **Les entrées d'avant le 22-12** sont dans [l'archive](archive/status_entries_202612.md).
+- **28-12-2026, le coût d'un ordre qui attend, et la même règle hors des actions ([note](reviews/better_bp_resting_20261228.md), [R1428](../experiments/resting_ns_v1/FINDINGS.md)) : le coût n'est pas le mur ; hors des actions, rien d'établi. Pas de mise.**
+  - **Par jour, sur 2 000 € :** R1422 refait à l'identique, 4,16 € ; au coût mesuré d'un ordre qui attend (4,25 pb au lieu de 7,85), 4,28 €. Cash 0,24 €. Depuis le 11 décembre le coût médian est encore plus bas (3,38 pb), prix non lus.
+  - **Les 14 autres contrats :** 0,31 € (t 0,76), indécis. L'euro, la livre, le yen, le S&P et le Nasdaq n'ont jamais été servis à 2 %.
 - **28-12-2026, laisser des ordres attendre pendant que New York est fermé (R1422, R1423, R1424 lus ; [fiche B8](STRATEGY_BOOK.md)) : le plus fort gain mesuré ici sur des dates que la règle n'avait pas vues. Pas de mise.**
   - **La règle :** tout le week-end, un achat 2 % sous le prix juste, une vente 2 % au-dessus ; tout fermé lundi avant 4 h (heure universelle).
   - **Trois lectures uniques, trois fois oui :** trade.xyz sur 26 week-ends jamais vus par la règle (+1,7 % du capital par week-end après frais), Lighter sur les mêmes (+1,2 %), sept week-ends de jours fériés jamais lus (+1,8 %).
