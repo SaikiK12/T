@@ -1,0 +1,9 @@
+{
+ "scripts/run_token_premium.py": "a5195a23fd1bd9141ca79e255cc2808a656894e209a075d39ac82975175f94c1",
+ "docs/provenance/rh_tokens.json": "74039cd182d4438db6da55a804acf1b17ab4429ae1f46c3f5e5a93d231fa35f5",
+ "docs/provenance/xyz_1h_learn.json": "af2b9dbd19ae609c42f7ca5a94e1fb2641966ba2ef31544dcc84aaa304655267",
+ "docs/provenance/xyz_1h_autumn.json": "b2b5322b085738d481761774959f4a80652654958e4c77d398da41559c1de6a5",
+ "experiments/xyzwknd_v1/universe.csv": "746d69923e55a68a5fefad555afba4647eac8b41d355b460edaaa73c1f611373",
+ "tests/test_run_token_premium.py": "56711d3347c01b335f463ae1d330edcc79c4fbf163e5def3a34201d84c35707f",
+ "experiments/token_premium_v1/results/design.txt": "8827a91a8271a382d15d148552a6cfd45772cd71fdc385e92746f5c31b3aca88"
+}

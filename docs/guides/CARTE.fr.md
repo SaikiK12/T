@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|---|
 | [Portage de financement crypto entre plateformes](#carry) | 117 | 9 | 8 | 22 | 41 | 37 |
 | [Portage sur actions, obligations et matières premières](#carry-tradfi) | 16 | 0 | 4 | 4 | 5 | 3 |
-| [Autour de l'heure de paiement du financement](#settle) | 13 | 0 | 3 | 5 | 3 | 2 |
+| [Autour de l'heure de paiement du financement](#settle) | 14 | 0 | 3 | 5 | 3 | 3 |
 | [Événements et annonces](#events) | 34 | 1 | 3 | 14 | 4 | 12 |
 | [Flux d'ordres et positionnement des traders](#flow) | 30 | 1 | 0 | 16 | 9 | 4 |
 | [Classements de cryptos et chasse aux signaux](#xsec) | 43 | 3 | 4 | 25 | 0 | 11 |
@@ -36,7 +36,7 @@
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 41 | 0 | 16 | 1 | 3 | 21 |
-| **Total** | **468** | **17** | **52** | **156** | **87** | **156** |
+| **Total** | **469** | **17** | **52** | **156** | **87** | **157** |
 
 <a id="carry"></a>
 
@@ -210,6 +210,7 @@ Encaisser le financement juste avant et après l'heure où il est payé. Quelque
 | R1405 | [`two_clocks_v1`](../../experiments/two_clocks_v1) | TWOCLK1: the distance that opens during New York's day between a Seoul contract and its New York line on trad… | enregistré |
 | R1406 | [`two_clocks_fwd`](../../experiments/two_clocks_fwd) | TWOCLK1 forward: R1405's rule on Korea's fund against Samsung and SK hynix, the fund alone; look 1 on candles… | en cours |
 | R1405 | [`two_clocks_v1`](../../experiments/two_clocks_v1) | TWOCLK1: the distance that opens during New York's day between a Seoul contract and its New York line on trad… | done / pass |
+| R1431 | [`token_premium_v1`](../../experiments/token_premium_v1) | TOKPREM: a hedged holder of Robinhood's share tokens sells into the week-end premium while nobody can make ne… | enregistré |
 
 <a id="events"></a>
 
