@@ -613,3 +613,11 @@
 
 > https://www.instagram.com/reel/Dhfb7CAh6vh/?evlk=M3V6eTQwaTR4YjIz
 
+## 2026-12-29 00:51 UTC
+
+> Mec trouve un moyen et va voir et ducoup sur quoi se base tes trades genre ta pas juste des preuves de bon truc que tu vas empiler ou autre pour affiner tes positions ou autre genre tu t'es jamais posé la question de comment un Quant marche un chartiste etc?
+
+## 2026-12-29 01:07 UTC
+
+> Bah ducoup vasy genre il nous faut du nouveau qui peut faire la différence
+
