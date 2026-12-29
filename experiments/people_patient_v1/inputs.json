@@ -1,0 +1,11 @@
+{
+ "scripts/run_people_patient.py": "ed6ae0c66cf08c98d0605bc5e0d1f7fcc6cccbd329fa0c2ddac4212fd2970573",
+ "scripts/run_people_norun.py": "de1566a00d0a01f5c82dd18fb5cf71649e1b2623becc515f84ac98f96993c7e9",
+ "scripts/run_people_only.py": "fda75f42949033d4c1298e4ce54714153f32c116182ef3db89e78a4a02c12190",
+ "scripts/run_people_far.py": "a0c0becd1842892e233dbfe4b16c9860582882e731e4d1ab3d5e5fa4ff557b2e",
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "tests/test_run_people_patient.py": "9c3edc80941c2f547e8c988d7c833b6fddb28219e2307f7d0a5a4538e5302153",
+ "experiments/people_patient_v1/results/power.txt": "f6cdb4b86431d72ff70d5445957c4719f74e34092fa2867fef0c160c2201df4a",
+ "experiments/people_patient_v1/results/seen.txt": "3cf21165c61dbb6e7e4ecaf7dcae58b9a935769315693446f58c9f164f560d49",
+ "experiments/people_patient_v1/results/tries.md": "1b747045e319567bc9be28f51e35cc8340d520a5b82b8aa5ed8fc3c6c9788362"
+}

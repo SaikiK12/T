@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 29 | 0 | 1 | 10 | 1 | 17 |
+| [Très court terme (secondes, minutes)](#micro) | 30 | 0 | 1 | 10 | 1 | 18 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 43 | 0 | 16 | 1 | 3 | 23 |
-| **Total** | **475** | **17** | **52** | **156** | **87** | **163** |
+| **Total** | **476** | **17** | **52** | **156** | **87** | **164** |
 
 <a id="carry"></a>
 
@@ -515,6 +515,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1436 | [`people_only_v1`](../../experiments/people_only_v1) | PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows… | enregistré |
 | R1437 | [`people_far_v1`](../../experiments/people_far_v1) | PEOPLE1, second try: the order only people can take, alone at 50 bp from the fair price, Bitcoin on Paradex,… | enregistré |
 | R1438 | [`people_norun_v1`](../../experiments/people_norun_v1) | One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, ev… | enregistré |
+| R1439 | [`people_patient_v1`](../../experiments/people_patient_v1) | The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair pric… | enregistré |
 
 <a id="vaults"></a>
 

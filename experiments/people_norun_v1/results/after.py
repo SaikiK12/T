@@ -47,6 +47,7 @@ def age_day(j):
 
 def age():
     with ProcessPoolExecutor(3) as p: q=pd.DataFrame([z for o in p.map(age_day,[(c,d,True) for d in n.DAYS for c in n.COINS]+[("BTC",d,False) for d in AUT]) for z in o],columns="coin day old age k s side usd net".split())
+    q["gain"] = q.usd*q.net/1e4
     for old,days,name in ((True,n.DAYS,"OLD, BTC and ETH, 61 days"),(False,AUT,"AUTUMN, BTC, 118 days")):
         print(name)
         for k in KA:

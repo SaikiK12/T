@@ -194,7 +194,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (386)
+## Run: one lane's frozen measurement (387)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -425,6 +425,7 @@ line is the first line of the script's own docstring.
 - [`run_people_far.py`](run_people_far.py): R1437: R1436's order, alone at 50 bp from Bitcoin's fair price on Paradex, on the five months before September 2026.
 - [`run_people_norun.py`](run_people_norun.py): R1438: the order only people can take on Paradex (R1436), with one repair: no order on the side the market is running to.
 - [`run_people_only.py`](run_people_only.py): R1436: on Paradex an order marked RPI can only be taken by people.
+- [`run_people_patient.py`](run_people_patient.py): R1439, people_patient_v1: the order only people can take, hedged elsewhere at once, then closed by waiting, not by selling in a hurry.
 - [`run_pick_costs.py`](run_pick_costs.py): R542 pick_costs_v1: what a taker pays today, per leg-side, on the Gate and Hyperliquid coins that R541's picks and R275's best book traded in 2024-2026, against the cost per leg-side that would ...
 - [`run_pivotfade.py`](run_pivotfade.py): pivotfade_v1 (R248): fade a close beyond the prior day's floor pivot R1/S1 (the mirror of R243/R247's PIVOT_BREAK) on daily world indices and forex (validation 2013-19, then the 2020-26 holdout ...
 - [`run_posfam.py`](run_posfam.py): posfam_v1 (R211): the two halves of top_vs_crowd and the top-account ratio as 72 h slice books; posfam_v2 (R212): the top-account ratio as a contrarian book.

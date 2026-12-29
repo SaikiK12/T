@@ -1035,3 +1035,9 @@ F1152,resolve,R1438-loses,2026-12-29T12:00Z,,,experiments/people_norun_v1/result
 F1153,resolve,R1438-toofew,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
 F1154,resolve,R1438-undecided,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,1,
 F1155,resolve,R1438-helps,2026-12-29T12:00Z,,,experiments/people_norun_v1/results/read.txt,0,
+F1156,forecast,R1439-pays,2026-12-29T12:30Z,R1439 reads PAYS,0.15,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1157,forecast,R1439-toosmall,2026-12-29T12:30Z,R1439 reads TOO SMALL,0.04,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1158,forecast,R1439-undecided,2026-12-29T12:30Z,R1439 reads UNDECIDED,0.71,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1159,forecast,R1439-loses,2026-12-29T12:30Z,R1439 reads LOSES,0.08,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1160,forecast,R1439-toofew,2026-12-29T12:30Z,R1439 reads TOO FEW,0.02,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
+F1161,forecast,R1439-cut,2026-12-29T12:30Z,R1439's second word is CUT,0.72,experiments/people_patient_v1/PREREG.md,,"as seen 0.2, half 0.4, nothing 0.4; power 0.75, 0.11, 0.00"
