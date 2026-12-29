@@ -508,7 +508,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (5)
+## Unregistered folders (6)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
@@ -518,3 +518,4 @@ state before use; their presence does not establish a registered or completed st
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
 - **[lighter_quoters_v1](lighter_quoters_v1/)** No registry row; scope unclassified.
 - **[maker_shield_v1](maker_shield_v1/)** No registry row; scope unclassified.
+- **[people_coins_v1](people_coins_v1/)** No registry row; scope unclassified.

@@ -1,0 +1,27 @@
+Timed on 29 December 2026, about 15:32 (container) and 15:38 to 15:44 UTC (two GitHub machines, Azure region centralus, 300 seconds each; workflow claude-loop-latency.yml).
+
+== this container, 45 s
+round trip to Binance's time page: middle 155 ms, 95 in 100 under 161, 99 in 100 under 172, fastest 154 (59 measures)
+round trip to Paradex's time page: middle 143 ms, 95 in 100 under 152, 99 in 100 under 193, fastest 141 (59 measures)
+(1) Binance's trade to its arrival here: middle 83 ms, 95 in 100 under 110, 99 in 100 under 151, fastest 77 (4159 measures)
+(2) half a round trip to Paradex: middle 71 ms, 95 in 100 under 76, 99 in 100 under 97, fastest 71 (59 measures)
+beside: Paradex's trade to its arrival here: middle 128 ms (2 measures)
+(1) + (2): middle 154 ms, both at their slowest of 20: 185 ms
+
+== GitHub, run 52554378593
+round trip to Binance's time page: middle 136 ms, 95 in 100 under 138, 99 in 100 under 138, fastest 136 (59 measures)
+round trip to Paradex's time page: middle 144 ms, 95 in 100 under 147, 99 in 100 under 154, fastest 143 (59 measures)
+clocks ahead of ours: Binance -0 ms, Paradex 4 ms
+(1) Binance's trade to its arrival here: middle 70 ms, 95 in 100 under 76, 99 in 100 under 81, fastest 68 (15221 measures)
+(2) half a round trip to Paradex: middle 72 ms, 95 in 100 under 73, 99 in 100 under 77, fastest 71 (59 measures)
+beside: Paradex's trade to its arrival here: middle 137 ms, 95 in 100 under 173, 99 in 100 under 173, fastest 116 (13 measures)
+(1) + (2): middle 142 ms, both at their slowest of 20: 150 ms
+
+== GitHub, run 52554368090
+round trip to Binance's time page: middle 135 ms, 95 in 100 under 136, 99 in 100 under 139, fastest 135 (59 measures)
+round trip to Paradex's time page: middle 144 ms, 95 in 100 under 152, 99 in 100 under 154, fastest 142 (59 measures)
+clocks ahead of ours: Binance -0 ms, Paradex 5 ms
+(1) Binance's trade to its arrival here: middle 71 ms, 95 in 100 under 79, 99 in 100 under 91, fastest 68 (14724 measures)
+(2) half a round trip to Paradex: middle 72 ms, 95 in 100 under 76, 99 in 100 under 77, fastest 71 (59 measures)
+beside: Paradex's trade to its arrival here: middle 144 ms, 95 in 100 under 175, 99 in 100 under 175, fastest 118 (11 measures)
+(1) + (2): middle 143 ms, both at their slowest of 20: 155 ms

@@ -195,7 +195,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (388)
+## Run: one lane's frozen measurement (389)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -423,6 +423,7 @@ line is the first line of the script's own docstring.
 - [`run_pendle_hazard.py`](run_pendle_hazard.py): R556 pendle_hazard_v1: the durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in.
 - [`run_pendle_pt.py`](run_pendle_pt.py): R549 pendle_pt_v1: Ethereum stablecoin Pendle PTs held to maturity, failures included (experiments/pendle_pt_v1).
 - [`run_pendle_pt_fix.py`](run_pendle_pt_fix.py): R551 pendle_pt_fix_v1: R549's frozen rule (scripts/run_pendle_pt.py, PREREG sha 09bbd60d) with one change, the units.
+- [`run_people_coins.py`](run_people_coins.py): R1441, people_coins_v1: R1440's order, unchanged, on six other coins of Paradex, 1 October to 27 December 2026, days never opened for them.
 - [`run_people_far.py`](run_people_far.py): R1437: R1436's order, alone at 50 bp from Bitcoin's fair price on Paradex, on the five months before September 2026.
 - [`run_people_fwd.py`](run_people_fwd.py): R1440, people_patient_fwd: R1439's order repeated on days that do not exist yet, at a constant age of our price and with the hedge at Lighter's own recorded best prices.
 - [`run_people_norun.py`](run_people_norun.py): R1438: the order only people can take on Paradex (R1436), with one repair: no order on the side the market is running to.
