@@ -1,0 +1,30 @@
+{
+"folder": "data/xyz_index_4h",
+"source": "Hyperliquid candleSnapshot 4h, xyz:XYZ100 and xyz:SP500, 17 April to 8 November 2026",
+"script": "experiments/resting_weekend_v1/results/index_hedge.py",
+"recorded_utc": "2026-12-29T13:48:08Z",
+"excluded": [],
+"files": 2,
+"bytes": 111941,
+"combined_sha256": "ba7bc0cca731bbaf8b0af1b6300b92697c6ff2bd234347c7a47e8537eb782a2b",
+"subfolders": {
+".": {
+"files": 2,
+"bytes": 111941
+}
+},
+"hourly_coverage": {},
+"coverage": {},
+"file_hashes": [
+{
+"path": "SP500.parquet",
+"bytes": 55845,
+"sha256": "3385c79287dcdc119e2e558802266b61f7e4d0f65a65e6d110f88e3280f8041b"
+},
+{
+"path": "XYZ100.parquet",
+"bytes": 56096,
+"sha256": "f50ae06d0dc0306071806b72b6196d39ad7a3749e691a4b3384094aa19223d3c"
+}
+]
+}

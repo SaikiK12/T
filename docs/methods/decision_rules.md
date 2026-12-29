@@ -45,6 +45,21 @@ R576: 201 published stock strategies, only the months after their papers; the ru
 
 R580 ([findings](../../experiments/world_rules_v1/FINDINGS.md)): 121 of the 153 strategies of Theis Jensen, Bryan Kelly and Lasse Pedersen, 2023 ([file](https://jkpfactors.com/)), in Europe, Japan, Asia-Pacific, Canada, emerging Asia and other emerging countries, 2013-2025; frozen before the read, recomputed by a critic without the code.
 
+## When each of our own rules loses, and the repair tried (29 December 2026, asked by the owner)
+Method: cut each trade in two, **what it is worth at the fair price** and **what leaving it costs**. The loss sits in one of the two, and the repair goes there. For a waiting order: gain = d·(1 − share of news) − cost of leaving − speed × age of the price we use.
+
+| Our rule | When it loses | Where the loss sits | Repair tried | What it gave |
+|---|---|---|---|---|
+| Order only people can take, Paradex (R1436) | rushes, crash days | leaving in a hurry gives 11 bp of 20 back; a price two seconds old | stay away on the side of the rush (R1438) | not seen on fresh days, −6.55 dollars a day |
+| Same order | same | same | hedge at once elsewhere, leave by a second waiting order (R1439) | +1.91 dollars a day on 121 fresh days, above its bar; **holds while our price is under half a second old, gone at one second** ([read](../../experiments/people_patient_v1/FINDINGS.md)) |
+| Volunteer for forced sales, Kraken (R1434) | days when the reference price lags | the wait before the resale | the same hedge | leaves a third to 0.4 of the gain (+13 bp a dollar becomes +4 to +6) and doubles the worst day: what pays there **is** the way back of the price after the forced sale ([pilot](../../experiments/assignee_fwd/results/exit_pilot.txt)) |
+| Same | same | same | take the way back on a free venue instead of the lot | the way back is there in autumn 2026 only; not in the 80 worst hours nor in September |
+| Orders of the week-end, trade.xyz (R1425) | the whole market jumps at the reopening | contracts all on one side | hedge what is left with an index contract | nothing: buys and sales already balance ([table](../../experiments/resting_weekend_v1/results/index_hedge.txt)) |
+| Same | same | same | ten clues known before the fill | none separates good fills from bad (SWEEP1, stacking) |
+
+- **Name what pays before protecting it.** A hedge removes the risk and the gain when both are the same move.
+- **The age of the price is a term of the rule**, written on the page with its cost, like a fee.
+
 ## The formula: what a switch must know, or avoid
 A rule that is out a share q of the time has, before its trades, the yearly Sharpe **k·(√N·ρ·√q + S·√(1 − q))**, with k = √(1 − q + q·x²). S: yearly Sharpe held; ρ: correlation between being in (1 or 0) and the gain of the same period; x: volatility of the periods out ÷ volatility of the periods in; N: periods a year.
 - **In one line, for any rule of size on something that gains:** it wins when the share of the gain it keeps is above the square root of the share of the squared moves it bears. Keep 90% of the gain, and the rule must avoid at least 19% of the squared moves.

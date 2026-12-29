@@ -1,0 +1,38 @@
+READ, winter, both coins 121 days
+  price    0 ms old: +3.18 a day, t +4.58, worst -2, five worst -0.5, without the five best +1.84, without the ten best +1.05, without October 2025 +2.53, days won 33%, days with nothing 65%, services 334, 3 without a copy
+  price  100 ms old: +3.02 a day, t +4.46, worst -1, five worst -0.4, without the five best +1.66, without the ten best +0.99, without October 2025 +2.46, days won 31%, days with nothing 68%, services 290, 1 without a copy
+  price  200 ms old: +2.61 a day, t +4.03, worst -5, five worst -1.1, without the five best +1.33, without the ten best +0.82, without October 2025 +2.06, days won 31%, days with nothing 68%, services 290, 0 without a copy
+  price  300 ms old: +2.65 a day, t +4.20, worst -10, five worst -2.0, without the five best +1.49, without the ten best +0.91, without October 2025 +2.01, days won 31%, days with nothing 68%, services 312, 0 without a copy
+  price  400 ms old: +2.78 a day, t +4.12, worst -7, five worst -1.9, without the five best +1.53, without the ten best +0.85, without October 2025 +2.16, days won 32%, days with nothing 65%, services 326, 0 without a copy
+  price  500 ms old: +2.66 a day, t +3.80, worst -15, five worst -5.2, without the five best +1.38, without the ten best +0.70, without October 2025 +1.95, days won 34%, days with nothing 62%, services 368, 0 without a copy
+  price  700 ms old: +1.58 a day, t +2.43, worst -22, five worst -12.5, without the five best +0.43, without the ten best -0.03, without October 2025 +0.89, days won 34%, days with nothing 50%, services 568, 0 without a copy
+  price 1000 ms old: -0.03 a day, t -0.04, worst -39, five worst -22.5, without the five best -1.04, without the ten best -1.39, without October 2025 -0.97, days won 34%, days with nothing 33%, services 974, 0 without a copy
+
+READ, Ether 2026 241 days
+  price    0 ms old: +1.95 a day, t +5.32, worst -8, five worst -5.5, without the five best +1.34, without the ten best +0.96, without October 2025 +1.95, days won 32%, days with nothing 60%, services 769, 0 without a copy
+  price  100 ms old: +1.80 a day, t +5.07, worst -10, five worst -6.9, without the five best +1.20, without the ten best +0.83, without October 2025 +1.80, days won 31%, days with nothing 61%, services 752, 0 without a copy
+  price  200 ms old: +1.77 a day, t +5.16, worst -9, five worst -5.7, without the five best +1.20, without the ten best +0.83, without October 2025 +1.77, days won 31%, days with nothing 61%, services 766, 0 without a copy
+  price  300 ms old: +1.67 a day, t +4.66, worst -25, five worst -10.1, without the five best +1.12, without the ten best +0.76, without October 2025 +1.67, days won 31%, days with nothing 61%, services 789, 0 without a copy
+  price  400 ms old: +1.47 a day, t +4.12, worst -25, five worst -15.0, without the five best +0.96, without the ten best +0.61, without October 2025 +1.47, days won 30%, days with nothing 60%, services 797, 0 without a copy
+  price  500 ms old: +1.41 a day, t +4.01, worst -24, five worst -13.4, without the five best +0.89, without the ten best +0.56, without October 2025 +1.41, days won 31%, days with nothing 57%, services 820, 0 without a copy
+  price  700 ms old: +1.15 a day, t +2.93, worst -37, five worst -18.6, without the five best +0.62, without the ten best +0.28, without October 2025 +1.15, days won 32%, days with nothing 51%, services 946, 0 without a copy
+  price 1000 ms old: +0.81 a day, t +1.94, worst -42, five worst -21.1, without the five best +0.30, without the ten best -0.05, without October 2025 +0.81, days won 31%, days with nothing 41%, services 1147, 0 without a copy
+ordinary prints while Binance moves over 5 bp in 1.4 s: 43379; median distance to Binance, bp, by how much earlier Binance is read (ms):
+  -600:7.99 -550:7.77 -500:7.57 -450:7.37 -400:7.12 -350:6.84 -300:6.59 -250:6.29 -200:5.96 -150:5.53 -100:5.17 -50:4.77 0:4.32 50:3.61 100:3.22 150:3.17 200:3.30 250:3.52 300:3.77 350:4.06 400:4.35 450:4.66 500:4.98 550:5.31 600:5.65 650:6.06 700:6.39 750:6.78 800:7.12
+prints only people can take while Binance moves over 5 bp in 1.4 s: 11033; median distance to Binance, bp, by how much earlier Binance is read (ms):
+  -600:7.09 -550:6.80 -500:6.56 -450:6.37 -400:6.00 -350:5.69 -300:5.43 -250:5.05 -200:4.72 -150:4.44 -100:4.16 -50:3.86 0:3.59 50:3.26 100:3.07 150:3.02 200:3.01 250:3.04 300:3.15 350:3.29 400:3.48 450:3.75 500:4.00 550:4.27 600:4.59 650:4.84 700:5.22 750:5.61 800:5.97
+
+winter at a constant 300 ms, 121 days
+  rule         +2.65 a day, t +4.20, worst -10
+  half         +2.24 a day, t +3.83, worst -13
+  beyond 2 bp  +2.33 a day, t +4.38, worst +0
+  hedge 5 bp   +1.46 a day, t +3.24, worst -15
+  openings 392 closes -18 dollars served a day 2963 by coin {'BTC': 0.7, 'ETH': 1.95} by month {'2025-10': 117.0, '2025-11': 18.0, '2025-12': 49.0, '2026-01': 69.0, '2026-02': 38.0, '2026-03': 30.0}
+  seconds holding something 0.41%, over 2,000 dollars gross (both coins) 0.007%, largest gross 4003
+ether at a constant 300 ms, 241 days
+  rule         +1.67 a day, t +4.66, worst -25
+  half         +1.34 a day, t +4.62, worst -17
+  beyond 2 bp  +1.28 a day, t +4.37, worst -25
+  hedge 5 bp   +0.56 a day, t +2.23, worst -27
+  openings 675 closes -143 dollars served a day 2714 by coin {'ETH': 1.67} by month {'2026-04': 49.0, '2026-05': 0.0, '2026-06': 10.0, '2026-07': 2.0, '2026-08': 109.0, '2026-10': 112.0, '2026-11': 77.0, '2026-12': 42.0}
+  seconds holding something 3.45%, over 2,000 dollars gross (both coins) 0.000%, largest gross 2034

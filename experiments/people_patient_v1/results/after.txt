@@ -1,0 +1,21 @@
+READ, winter, both coins: 121 days; minutes without a trade on Lighter 532 of 348480; farthest Lighter went from its usual gap to Binance, middle day 8.2 bp, worst 108 (2025-10-11)
+  the page's hedge, 2 to 3 s after         +1.91 a day, t +3.02, worst -12.9 (2026-03-01), five worst -9.5
+  Binance, 60 to 120 s after               +2.11 a day, t +2.32, worst -33.6 (2026-03-23), five worst -17.0
+  Lighter's own price, 60 to 120 s after   +2.13 a day, t +2.32, worst -33.4 (2026-03-23), five worst -17.1
+READ, Ether 2026: 241 days; minutes without a trade on Lighter 59 of 347040; farthest Lighter went from its usual gap to Binance, middle day 6.0 bp, worst 68 (2026-08-22)
+  the page's hedge, 2 to 3 s after         +1.24 a day, t +3.38, worst -27.5 (2026-12-19), five worst -15.1
+  Binance, 60 to 120 s after               +1.28 a day, t +2.35, worst -57.9 (2026-12-04), five worst -28.5
+  Lighter's own price, 60 to 120 s after   +1.26 a day, t +2.30, worst -57.7 (2026-12-04), five worst -28.8
+autumn, Bitcoin: 118 days; minutes without a trade on Lighter 35 of 169920; farthest Lighter went from its usual gap to Binance, middle day 4.6 bp, worst 36 (2026-12-03)
+  the page's hedge, 2 to 3 s after         +4.40 a day, t +4.17, worst -7.8 (2026-11-04), five worst -2.3
+  Binance, 60 to 120 s after               +4.94 a day, t +3.94, worst -25.3 (2026-12-05), five worst -7.3
+  Lighter's own price, 60 to 120 s after   +5.00 a day, t +3.92, worst -25.4 (2026-12-05), five worst -7.2
+winter, one day in three: 61 days; minutes without a trade on Lighter 105 of 175680; farthest Lighter went from its usual gap to Binance, middle day 7.4 bp, worst 295 (2025-10-10)
+  the page's hedge, 2 to 3 s after         +1.98 a day, t +1.73, worst -11.5 (2026-02-04), five worst -6.6
+  Binance, 60 to 120 s after               +3.31 a day, t +1.22, worst -29.0 (2026-01-20), five worst -11.8
+  Lighter's own price, 60 to 120 s after   +1.90 a day, t +1.40, worst -28.9 (2026-01-20), five worst -11.8
+
+READ, winter, both coins 121 days | 0.00 to 1.00 s old +1.91 t +3.0 worst -13 | 0.10 to 1.10 s old +1.11 t +1.9 worst -15 | 0.25 to 1.25 s old +0.63 t +1.0 worst -23 | 0.50 to 1.50 s old -0.91 t -1.3 worst -38 | 0.75 to 1.75 s old -2.06 t -2.4 worst -59 | 1.00 to 2.00 s old -4.35 t -4.0 worst -69
+READ, Ether 2026 241 days | 0.00 to 1.00 s old +1.24 t +3.4 worst -27 | 0.10 to 1.10 s old +1.17 t +3.1 worst -27 | 0.25 to 1.25 s old +1.05 t +2.6 worst -27 | 0.50 to 1.50 s old +0.78 t +1.9 worst -36 | 0.75 to 1.75 s old +0.39 t +0.9 worst -45 | 1.00 to 2.00 s old +0.03 t +0.1 worst -49
+autumn, Bitcoin 118 days | 0.00 to 1.00 s old +4.40 t +4.2 worst -8 | 0.10 to 1.10 s old +4.32 t +4.1 worst -8 | 0.25 to 1.25 s old +4.22 t +4.1 worst -8 | 0.50 to 1.50 s old +4.00 t +3.8 worst -8 | 0.75 to 1.75 s old +3.70 t +3.6 worst -9 | 1.00 to 2.00 s old +3.34 t +3.2 worst -13
+winter, one day in three 61 days | 0.00 to 1.00 s old +1.98 t +1.7 worst -12 | 0.10 to 1.10 s old +1.71 t +1.4 worst -11 | 0.25 to 1.25 s old -0.45 t -0.8 worst -16 | 0.50 to 1.50 s old -1.53 t -2.6 worst -19 | 0.75 to 1.75 s old -2.95 t -2.6 worst -58 | 1.00 to 2.00 s old -4.66 t -3.0 worst -79

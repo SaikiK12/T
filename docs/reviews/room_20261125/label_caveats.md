@@ -248,3 +248,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1434 assignee_v1, correction** (2026-12-29): the stress on the 80 worst hours was run again with each lot's true size: −1.6 bp a dollar when present, −12 when absent, one day deciding (`experiments/assignee_v1/results/crash.txt:1`).
 - **R1436 people_only_v1** (2026-12-29): UNDECIDED at −0.93 dollar a day by the frozen program, −0.24 by the page's own words (weights by bitcoins, not dollars); UNDECIDED both ways (`experiments/people_only_v1/FINDINGS.md:1`).
 - **R1437 people_far_v1** (2026-12-29): TOO FEW; t 2.08 on ten lots is not a pass, the page asked for twenty (`experiments/people_far_v1/FINDINGS.md:1`).
+- **R1439 people_patient_v1** (2026-12-29): PAYS as written, t 3.02; the price is 0 to 1 second old and the gain fades with its age; without October 2025 +1.19 (t 1.88); second word NOT CUT (`experiments/people_patient_v1/FINDINGS.md:1`).
