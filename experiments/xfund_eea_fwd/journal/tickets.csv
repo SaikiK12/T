@@ -114,3 +114,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-28T01:19:16Z,2026-12-28,A,exit,XMR,kraken,hyperliquid,0.656277,false,ontime,398.26,397.51,398.7,397.825
 2026-12-28T01:19:16Z,2026-12-28,A,enter,SAGA,hyperliquid,kraken,0.500660,false,ontime,0.01013,0.01008,0.01011,0.01008
 2026-12-28T01:19:16Z,2026-12-28,A,enter,GALA,kraken,hyperliquid,0.461723,false,ontime,0.00083,0.000826,0.000835,0.000833
+2026-12-29T01:29:14Z,2026-12-29,A,exit,KAS,kraken,hyperliquid,0.693607,false,ontime,0.02292,0.022879,0.022755,0.022729
+2026-12-29T01:29:14Z,2026-12-29,A,enter,AXS,kraken,hyperliquid,0.301949,false,ontime,0.5318,0.52923,0.52635,0.52524

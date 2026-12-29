@@ -380,3 +380,5 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-26T00:40:44Z,2026-12-26,A,enter,2ZUSDT,gate,kucoin,1.343729,false,ontime,0.01336,0.013597,0.013455,0.013551
 2026-12-27T00:40:53Z,2026-12-27,A,exit,CTSIUSDT,gate,kucoin,0.598099,false,ontime,0.01659,0.01659,0.01652,0.016525
 2026-12-27T00:40:53Z,2026-12-27,A,enter,INITUSDT,gate,kucoin,1.431050,false,ontime,0.20696,0.17904,0.207405,0.179675
+2026-12-29T00:50:14Z,2026-12-29,A,exit,EWYUSDT,kucoin,gate,1.269108,false,ontime,125.67,125.62,125.67,125.64
+2026-12-29T00:50:14Z,2026-12-29,A,enter,1000RATSUSDT,gate,kucoin,1.395033,false,ontime,9.79e-06,0.00975,9.665e-06,0.009985

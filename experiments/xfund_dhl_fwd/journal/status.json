@@ -1,10 +1,10 @@
 {
  "lane": "xfund_dhl_fwd",
  "rid": "R520",
- "updated": "2026-12-28T01:22:11.839369+00:00",
+ "updated": "2026-12-29T01:32:13.734474+00:00",
  "waiting": false,
  "ready": {
-  "deribit": 1.5,
+  "deribit": 1.025,
   "hyperliquid": 0.989
  },
  "data": {
@@ -21,7 +21,7 @@
    "failed": 1,
    "changed_on_overlap": 0,
    "failed_some": [
-    "DYDX"
+    "DOT"
    ]
   }
  },
@@ -61,12 +61,6 @@
     "long": "deribit",
     "short": "hyperliquid",
     "spread_in": 0.2024
-   },
-   {
-    "coin": "VIRTUAL",
-    "long": "deribit",
-    "short": "hyperliquid",
-    "spread_in": 0.1937
    },
    {
     "coin": "TIA",
@@ -151,18 +145,24 @@
     "long": "hyperliquid",
     "short": "deribit",
     "spread_in": 0.2424
+   },
+   {
+    "coin": "MON",
+    "long": "deribit",
+    "short": "hyperliquid",
+    "spread_in": 0.2082
    }
   ],
-  "scored_days": 36,
+  "scored_days": 37,
   "late_days": 4,
-  "total": -0.0008724481999999989,
-  "total_2x": -0.0031124482000000004,
-  "total_3x": -0.0053524482,
-  "total_close": -0.00021630019999999898,
-  "nw_t": -0.14700286014917704,
+  "total": 0.00017575410000000098,
+  "total_2x": -0.0021342459000000006,
+  "total_3x": -0.0044442459,
+  "total_close": 0.000564801600000001,
+  "nw_t": 0.03128314147927626,
   "max_drawdown": -0.0057148432,
   "replay_days": 31,
   "replay_total": 0.0006646258000000004
  },
- "last_day": "2026-12-28"
+ "last_day": "2026-12-29"
 }
