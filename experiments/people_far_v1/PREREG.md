@@ -1,6 +1,6 @@
 # PREREG: `people_far_v1`. R1436's order, alone at 50 bp from the fair price: did it pay before it was seen?
 
-- **Registry id:** R1437. **Family:** micro. **Method:** M657 (rounds R1436).
+- **Registry id:** R1437. **Family:** micro. **Method:** M657 (parents M432, M475; rounds R1436).
 
 **What it is for (rule 24).** All true, 1 to 3 euros a day on 2,000 euros on Paradex from the spring of 2027, a net with rare large gains and small losses. The mechanism, the fees, the access and the venue's rules are those of [R1436](../people_only_v1/PREREG.md), read on the same day.
 

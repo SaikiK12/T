@@ -1,0 +1,8 @@
+{
+ "scripts/run_people_far.py": "a0c0becd1842892e233dbfe4b16c9860582882e731e4d1ab3d5e5fa4ff557b2e",
+ "scripts/run_people_only.py": "fda75f42949033d4c1298e4ce54714153f32c116182ef3db89e78a4a02c12190",
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "tests/test_run_people_far.py": "90f1052f06b55940205240722bfe5b9977da6cf576bb7b4ca9ce3281b4a128ed",
+ "tests/test_run_people_only.py": "abf5c82a02bd043e3f1153a5b792b2cbd604146551a2eaaee119451a7b5659f2",
+ "experiments/people_far_v1/results/power.txt": "fcc43fdad0a5b07e9170b929b0b6a0a767c7cd04251afc4c7a7c1830cb0d4dc9"
+}

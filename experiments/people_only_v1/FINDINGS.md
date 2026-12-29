@@ -20,11 +20,14 @@
 - **A trap in the rows beside.** "Every sale 5 bp worse" shows +3.04 a day (t 2.45), better than the rule. A dearer sale cannot pay more: it only pushed Monday's choice towards 50 bp on 16, 23 and 30 November, on a different set of lots. Always 50 bp gained 370 dollars from October to December (4.2 a day, t 2.8) in the description made after the read, 223 of them in December and 112 on the 4th alone. It is one distance of six, seen after the fact: worth nothing before fresh days.
 
 ## What could make this wrong
+- **The page and the program differ on one word.** The page says that the resale's average is weighted by bitcoins; the frozen program weights it by dollars. By the page: **−0.24 dollar a day, t −0.14, UNDECIDED too** ([check](results/check.txt)). The two averages are a hair apart, but on 23 November 10 and 20 bp were tied to 0.002 dollar and the choice flipped. A second program written from the page found it. The rehearsal had not shown it: that program had made the same choice of weights.
 - The queue is not seen, so even a gain would have been an upper bound.
 - The power promised (0.48 to 1.00) held only if September lasted. It did not.
 - 198 minutes of Paradex's mark are missing on 4 November; no trade happened in them.
 - One contract, one venue in decline: 2.0 to 2.5 million dollars a day in such orders.
 
 ## What follows
-- **Not staked, not pursued as written.** Paradex's Bitcoin before September and from 28 December 2026 on is unread.
+- **The far order alone,** at 50 bp, is read once on five months never opened: [R1437](../people_far_v1/PREREG.md).
+- **Forced sales on Paradex** (spent days only): 2.5 million dollars in September on 36 coins, but 224 thousand at 2,000 a trade, and all of it together would have left about 90 dollars in the month. Under rule 24.
+- **Not staked, not pursued as written.** Paradex's Bitcoin from 28 December 2026 on is unread.
 - Open, not started: the same orders near the price, fed by the venue's own stream in tens of milliseconds. It needs a recorder of the book, a robot day and night, and a way to see the queue: no page before that.

@@ -104,8 +104,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (377)
+## Other registered rounds (done, registered or planned) (378)
 
+- **[people_far_v1](people_far_v1/)** R1437, REGISTERED PENDING, 2 trials. PEOPLE1, second try: the order only people can take, alone at 50 bp from the fair price, Bitcoin on Paradex, 1 April to 31 August 2026, one read ([PREREG](people_far_v1/PREREG.md))
 - **[people_only_v1](people_only_v1/)** R1436, REGISTERED PENDING, 1 trial. PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows the four weeks before, 1 October to 27 December 2026, one read ([PREREG](people_only_v1/PREREG.md), [FINDINGS](people_only_v1/FINDINGS.md))
 - **[assignee_fwd](assignee_fwd/)** R1435, REGISTERED PENDING, 1 trial. ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before, 30 December 2026 to 31 March 2027, one read from 2 April 2027 ([PREREG](assignee_fwd/PREREG.md))
 - **[assignee_v1](assignee_v1/)** R1434, REGISTERED PENDING, 2 trials. ASSIGN1: one small volunteer in Kraken's Assignment Program, present only while the mark is honest, 1 October to 27 December 2026, one read ([PREREG](assignee_v1/PREREG.md), [FINDINGS](assignee_v1/FINDINGS.md))
@@ -504,7 +505,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (6)
+## Unregistered folders (5)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
@@ -514,4 +515,3 @@ state before use; their presence does not establish a registered or completed st
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
 - **[lighter_quoters_v1](lighter_quoters_v1/)** No registry row; scope unclassified.
 - **[maker_shield_v1](maker_shield_v1/)** No registry row; scope unclassified.
-- **[people_far_v1](people_far_v1/)** No registry row; scope unclassified.

@@ -1,7 +1,7 @@
 # FINDINGS: `maker_shield_v1` (SHIELD1). Kraken delays the takers by 20 milliseconds. Does the one who waits keep more?
 
 **Closed on its pilot, 29 December 2026: no page, no round, nothing to stake.** After the switch, the average resting order on the covered contracts keeps about 0.3 bp and Kraken takes 2 from it; a robot whose cash is all counted earns nothing that can be told from luck.
-**But the average is not every group:** on some contracts known beforehand the one who waits keeps 5 to 13 bp. That is left open.
+**But the average is not every group:** on some contracts known beforehand the one who waits keeps 5 to 13 bp. A slow robot does not get it ([SHIELD2](results/group_robot.txt)).
 
 | 10 to 30 September 2026, 24 September left out | Dollars a day | Seems to earn (half) | Kept after 1 minute | Kept after 5 minutes |
 |---|---|---|---|---|
@@ -41,6 +41,6 @@ Averages weighted by dollars, 500 at most a trade, before the maker's fee of 2 b
 - Not looked at: the four later waves (1 October to 27 December stay unread), shares and metals, the rule since 29 October that lets resting orders in at once.
 
 ## What it leaves
-- **An open question (SHIELD2):** resting orders both ways on the contracts that kept more than 4 bp in the month before. Fresh from 1 October. Our place in the queue is not seen.
+- **SHIELD2, tried the same night on spent days, closed** ([pilot](results/group_robot.txt)): the two-sided robot on the contracts that had kept more than 4 bp in the seven days before (about 57, 500 dollars each) loses 300 to 2,400 dollars a day at 40 to 10 bp, and gains +144 at 120 bp with t 1.2 on 29,000 dollars. What the average order keeps there goes to orders faster or better placed than ours.
 - **Taking on covered contracts seems to cost 2 to 5 bp less than it did** (weights by dollars). R510 charged 23 bp a side on Kraken, fees included, when most waves had already come. Nothing to change now.
 - The lock on reserved contracts knows only full names (`PF_CROUSD`): with short names it lets everything through. `waves()` checks that it refuses one before it reads anything.
