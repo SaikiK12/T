@@ -194,7 +194,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (385)
+## Run: one lane's frozen measurement (386)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -423,6 +423,7 @@ line is the first line of the script's own docstring.
 - [`run_pendle_pt.py`](run_pendle_pt.py): R549 pendle_pt_v1: Ethereum stablecoin Pendle PTs held to maturity, failures included (experiments/pendle_pt_v1).
 - [`run_pendle_pt_fix.py`](run_pendle_pt_fix.py): R551 pendle_pt_fix_v1: R549's frozen rule (scripts/run_pendle_pt.py, PREREG sha 09bbd60d) with one change, the units.
 - [`run_people_far.py`](run_people_far.py): R1437: R1436's order, alone at 50 bp from Bitcoin's fair price on Paradex, on the five months before September 2026.
+- [`run_people_norun.py`](run_people_norun.py): R1438: the order only people can take on Paradex (R1436), with one repair: no order on the side the market is running to.
 - [`run_people_only.py`](run_people_only.py): R1436: on Paradex an order marked RPI can only be taken by people.
 - [`run_pick_costs.py`](run_pick_costs.py): R542 pick_costs_v1: what a taker pays today, per leg-side, on the Gate and Hyperliquid coins that R541's picks and R275's best book traded in 2024-2026, against the cost per leg-side that would ...
 - [`run_pivotfade.py`](run_pivotfade.py): pivotfade_v1 (R248): fade a close beyond the prior day's floor pivot R1/S1 (the mirror of R243/R247's PIVOT_BREAK) on daily world indices and forex (validation 2013-19, then the 2020-26 holdout ...

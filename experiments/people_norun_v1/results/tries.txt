@@ -1,0 +1,97 @@
+BITCOIN ON PARADEX, 1 September to 27 December 2026
+== 10 bp
+as it is                            -6.01 $/d t -2.19 lots  1488 worst  -236.3 best  +43.2 skew  -5.1
+   losing lots 674: by dollars, the fair price moved -27.2 bp, exit under fair 14.9; winners: +13.8 and 3.4; hold median 71s
+hedged elsewhere, 6 bp both ways    -5.94 $/d t -2.66 lots  1488 worst  -154.0 best  +21.6 skew  -4.3
+no order against a 1-min move > 10  -1.63 $/d t -1.01 lots   966 worst  -120.9 best  +38.5 skew  -4.1
+no order against a 1-min move > 20  -2.43 $/d t -1.31 lots  1197 worst  -126.2 best  +44.3 skew  -3.9
+no order against a 5-min move > 15  -0.91 $/d t -0.46 lots   845 worst  -129.0 best +115.2 skew  -1.9
+no order against a 5-min move > 30  -2.75 $/d t -1.25 lots  1057 worst  -129.9 best +106.0 skew  -2.3
+no order against a 5-min move > 50  -3.30 $/d t -1.48 lots  1238 worst  -130.0 best +105.8 skew  -2.1
+no order against a 15-min move > 30  -0.66 $/d t -0.40 lots   934 worst  -130.2 best  +85.5 skew  -2.5
+no order against a 15-min move > 50  -2.11 $/d t -1.13 lots  1092 worst  -132.8 best  +50.1 skew  -3.5
+== 20 bp
+as it is                            +1.54 $/d t +0.90 lots   675 worst  -137.2 best  +94.9 skew  -2.4
+   losing lots 205: by dollars, the fair price moved -41.1 bp, exit under fair 24.8; winners: +11.1 and 3.7; hold median 53s
+hedged elsewhere, 6 bp both ways    +1.35 $/d t +0.94 lots   675 worst  -101.0 best  +63.3 skew  -2.4
+no order against a 1-min move > 10  +3.05 $/d t +3.10 lots   443 worst   -14.5 best  +78.4 skew  +4.3
+no order against a 1-min move > 20  +3.33 $/d t +2.70 lots   540 worst   -41.6 best  +88.7 skew  +2.5
+no order against a 5-min move > 15  +3.55 $/d t +2.76 lots   381 worst   -17.4 best +119.4 skew  +5.9
+no order against a 5-min move > 30  +3.60 $/d t +2.58 lots   482 worst   -41.6 best +110.4 skew  +4.3
+no order against a 5-min move > 50  +3.70 $/d t +2.56 lots   546 worst   -41.6 best +111.1 skew  +4.2
+no order against a 15-min move > 30  +3.49 $/d t +2.89 lots   428 worst   -41.6 best  +82.3 skew  +3.6
+no order against a 15-min move > 50  +3.69 $/d t +2.77 lots   492 worst   -41.6 best  +94.0 skew  +3.5
+== 30 bp
+as it is                            +1.38 $/d t +1.61 lots   330 worst   -58.3 best  +45.1 skew  -0.6
+   losing lots 113: by dollars, the fair price moved -45.1 bp, exit under fair 33.4; winners: +14.1 and 5.0; hold median 66s
+hedged elsewhere, 6 bp both ways    +1.85 $/d t +2.81 lots   330 worst   -42.9 best  +35.8 skew  -0.8
+no order against a 1-min move > 10  +1.67 $/d t +2.36 lots   197 worst   -22.0 best  +63.3 skew  +4.9
+no order against a 1-min move > 20  +2.38 $/d t +3.12 lots   238 worst   -10.0 best  +65.6 skew  +4.8
+no order against a 5-min move > 15  +2.38 $/d t +1.90 lots   156 worst   -27.8 best +137.1 skew  +8.4
+no order against a 5-min move > 30  +2.78 $/d t +2.30 lots   200 worst   -16.5 best +128.5 skew  +7.8
+no order against a 5-min move > 50  +2.95 $/d t +2.33 lots   234 worst   -15.9 best +130.3 skew  +7.3
+no order against a 15-min move > 30  +2.61 $/d t +2.66 lots   174 worst    -5.6 best +100.8 skew  +7.3
+no order against a 15-min move > 50  +2.75 $/d t +2.75 lots   205 worst   -12.4 best +100.8 skew  +6.8
+== 50 bp
+as it is                            +3.59 $/d t +3.14 lots   233 worst   -11.1 best +112.1 skew  +6.3
+   losing lots 70: by dollars, the fair price moved -52.3 bp, exit under fair 43.7; winners: +18.6 and 7.2; hold median 90s
+hedged elsewhere, 6 bp both ways    +3.69 $/d t +4.14 lots   233 worst    -3.6 best  +60.1 skew  +3.7
+no order against a 1-min move > 10  +2.82 $/d t +2.55 lots   138 worst    -2.4 best +104.3 skew  +6.6
+no order against a 1-min move > 20  +3.65 $/d t +3.03 lots   166 worst   -11.1 best +110.6 skew  +5.9
+no order against a 5-min move > 15  +3.04 $/d t +1.94 lots   106 worst   -10.4 best +174.6 skew  +9.1
+no order against a 5-min move > 30  +3.58 $/d t +2.32 lots   137 worst   -11.1 best +167.0 skew  +8.3
+no order against a 5-min move > 50  +4.31 $/d t +2.59 lots   161 worst   -11.1 best +170.7 skew  +7.5
+no order against a 15-min move > 30  +3.41 $/d t +2.52 lots   115 worst    -3.5 best +138.9 skew  +7.5
+no order against a 15-min move > 50  +3.94 $/d t +2.80 lots   137 worst   -11.1 best +138.9 skew  +6.9
+
+OTHER COINS, September 2026
+== 20 as it is: BTC +8.74 (280), ETH +2.60 (184), SOL -29.38 (104), BNB +0.05 (5), ZEC -68.37 (88), DOGE -0.51 (1), PAXG +0.02 (1)
+   without BTC, together           -95.59 $/d t -3.76 lots   383 worst  -598.7 best +135.9 skew  -1.7
+== 20 repaired: BTC +7.67 (230), ETH +5.86 (110), SOL -17.25 (65), BNB +0.08 (4), ZEC -28.68 (47), DOGE -0.51 (1), PAXG +0.02 (1)
+   without BTC, together           -40.49 $/d t -2.31 lots   228 worst  -427.2 best +113.5 skew  -2.3
+== 30 as it is: BTC +1.85 (55), ETH +2.43 (78), SOL -6.37 (32), BNB +0.08 (5), ZEC -58.42 (82), DOGE -0.51 (1), PAXG +0.03 (1)
+   without BTC, together           -62.77 $/d t -3.20 lots   199 worst  -476.7 best  +95.7 skew  -2.1
+== 30 repaired: BTC +1.57 (48), ETH +4.04 (51), SOL -3.14 (14), BNB +0.11 (4), ZEC -26.92 (48), DOGE -0.51 (1), PAXG +0.03 (1)
+   without BTC, together           -26.40 $/d t -1.89 lots   119 worst  -308.9 best  +78.0 skew  -2.2
+== 50 as it is: BTC +1.78 (29), ETH -0.05 (44), SOL -3.24 (5), BNB +0.16 (4), ZEC -54.48 (74), DOGE -0.51 (1), PAXG +0.05 (1)
+   without BTC, together           -58.07 $/d t -3.51 lots   129 worst  -367.6 best  +22.3 skew  -1.8
+== 50 repaired: BTC +1.58 (28), ETH +1.55 (38), SOL -3.24 (5), BNB +0.19 (3), ZEC -33.85 (50), DOGE -0.51 (1), PAXG +0.05 (1)
+   without BTC, together           -35.82 $/d t -2.58 lots    98 worst  -307.5 best  +76.9 skew  -1.9
+
+KRAKEN'S LOTS (R1434), by the minutes before
+90 lots BTC and ETH, gain 247.0 missing 0
+                         lots      usd   gain  worst   net
+m5                                                        
+(-1000000000.0, -100.0]    30  60000.0  122.0  -13.5   8.1
+(-100.0, -60.0]            18  32834.1   42.6   -8.8  16.1
+(-60.0, -30.0]             21  39108.3   72.3   -3.1  16.1
+(-30.0, -15.0]              4   8000.0   10.2   -2.1  16.3
+(-15.0, 1000000000.0]      17  30677.3    0.2  -13.3  11.0
+                         lots      usd   gain  worst   net
+m15                                                       
+(-1000000000.0, -150.0]    31  61387.1  155.2  -13.5  16.1
+(-150.0, -100.0]           24  44127.3   37.9  -11.0  13.2
+(-100.0, -50.0]            16  30428.0   41.8   -2.1  12.7
+(-50.0, -20.0]              6  11468.7   11.9   -1.7   8.9
+(-20.0, 1000000000.0]      13  23208.6    0.5  -13.3  14.5
+
+WEEK-END ORDERS (R1422-R1424)
+650
+run4
+                        size         mean        median       <lambda_0>         
+part                     ask learn    ask  learn    ask learn        ask    learn
+run4                                                                             
+(-1000000000.0, -100.0]   16    34  149.0  101.0  181.0  97.0     2390.0   3443.0
+(-100.0, -50.0]           35    69  118.0   44.0  122.0  29.0     4124.0   3045.0
+(-50.0, -20.0]            47    59   66.0   29.0   44.0  25.0     3086.0   1709.0
+(-20.0, 20.0]            137   124  122.0   94.0  117.0  67.0    16758.0  11707.0
+(20.0, 1000000000.0]      84    45  123.0   70.0  145.0  75.0    10348.0   3129.0
+dist
+                        size         mean        median        <lambda_0>         
+part                     ask learn    ask  learn    ask  learn        ask    learn
+dist                                                                              
+(-1000000000.0, -150.0]   13    42  175.0   83.0   62.0   71.0     2279.0   3490.0
+(-150.0, -100.0]          38    59   75.0   46.0  107.0   30.0     2843.0   2704.0
+(-100.0, -50.0]           61    80   58.0   32.0   57.0   17.0     3517.0   2563.0
+(-50.0, 0.0]             102    92  159.0  122.0  133.0  133.0    16250.0  11230.0
+(0.0, 1000000000.0]      105    58  113.0   53.0  127.0   31.0    11817.0   3046.0
