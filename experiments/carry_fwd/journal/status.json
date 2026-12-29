@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-29T12:00:00+00:00",
+ "last_scored_hour": "2026-12-29T13:00:00+00:00",
  "days_ticketed": 89,
  "BIN": {
   "coverage": {
@@ -12,7 +12,7 @@
     "apr": 0.2084977308671417
    }
   ],
-  "market_mean_apr_now": -0.43819118743841734,
+  "market_mean_apr_now": -0.4395817400988677,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
@@ -105,19 +105,19 @@
     "apr": 0.33178500078065554
    },
    {
+    "symbol": "MAGMAUSDT",
+    "apr": 0.8118816759451875
+   },
+   {
     "symbol": "POWERUSDT",
     "apr": 0.3662166627267046
    },
    {
     "symbol": "RIVERUSDT",
     "apr": 0.3302033304801929
-   },
-   {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.08346333503141068
    }
   ],
-  "market_mean_apr_now": -0.422034626164004,
+  "market_mean_apr_now": -0.42422462710211767,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
@@ -188,7 +188,7 @@
    "avg_open": 2.2345238095238096,
    "ann": 0.0665770899153626,
    "sharpe": 4.316385000811629,
-   "t_nw": 1.920392108412002,
+   "t_nw": 1.9203921084120021,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 62,
