@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-29T06:00:00+00:00",
+ "last_scored_hour": "2026-12-29T07:00:00+00:00",
  "days_ticketed": 89,
  "BIN": {
   "coverage": {
@@ -12,7 +12,7 @@
     "apr": 0.21734411392875094
    }
   ],
-  "market_mean_apr_now": -0.3670739072520519,
+  "market_mean_apr_now": -0.3744423329432418,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
@@ -117,7 +117,7 @@
     "apr": 0.15025833241452347
    }
   ],
-  "market_mean_apr_now": -0.2929057384459047,
+  "market_mean_apr_now": -0.30635215881667827,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
