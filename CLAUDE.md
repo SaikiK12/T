@@ -424,6 +424,7 @@ not to add process.
      or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
      candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
      during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade. A candle's fills that real trades did not meet may be its best ones (L178, two weeks of July: +334 bp against +54; on shares +98 against +41, not established): a waiting order judged on candles is also given with that stress.
+     Two equal rows can both be real: before a double is dropped the page says why it cannot be, and the dollars are counted with and without (L179: equal shares of one lot, 324,000 dollars became 38,000).
      A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
      A closed or replaced contract keeps a last print, and a pool its last state, that nobody could sell at (L176: +140 bp became +7 once counted in dollars really exchanged): a small-coin book also gives its yield without the
      trades whose legs parted by more than half (L124).

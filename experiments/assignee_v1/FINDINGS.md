@@ -1,0 +1,52 @@
+# R1434: one small volunteer in Kraken's Assignment Program. PAYS, narrowly
+
+[Page](PREREG.md) frozen on 2026-12-29 (commit `50ef0657b`), read once the same day ([output](results/read.txt)): 1 October to 27 December 2026, 88 days, 177 lots on 40 days.
+
+## Résumé pour le propriétaire
+- **L'idée.** Quand un compte à levier de Kraken est vidé, sa position doit partir tout de suite. Si le carnet ne suffit pas, Kraken la donne à des volontaires, moins cher que le prix de référence. On la revend dans les secondes qui suivent.
+- **Notre règle à nous.** Le prix de référence ment pendant les krachs. On n'est présent que si les dernières ventes sont à moins de 0,25 % de lui.
+- **Résultat, refait sur les échanges publics de l'automne :** environ 3 dollars par jour sur 2,000, juste au-dessus de la barre. L'estimation prudente du critique est de 0 à 3 par jour, au milieu 1. Le livret donne 0,24.
+- **Presque tout vient du Bitcoin et de l'Ether.** Toujours présent, sans notre règle, on perdait 10 par jour.
+- **Pas vérifié :** qu'un compte français voit ce programme dans ses réglages ; qu'un robot réagit assez vite ; qu'un rival ne passe pas devant nous. **Pas de mise.**
+
+## Numbers (dollars a day on 2,000; 1 dollar = 5 bp of capital; cash 1.21 bp)
+| | lots | a day | t by day | worst day | without the best day |
+|---|---|---|---|---|---|
+| **autumn, the frozen rule** | 177 | **+3.27** | **2.09** | −37 | +2.36 |
+| rehearsal, 27 August to 30 September | 141 | +7.09 | 1.95 | −35 | +4.79 |
+| autumn, BTC and ETH alone ([after the read](results/after.txt)) | 90 | +2.81 | 2.19 | −14 | |
+| autumn, the other coins alone | 98 | +0.24 | 0.18 | −46 | |
+| autumn, always present | 306 | −10.43 | −1.22 | −648 | −11.90 |
+| autumn, fees twice | 177 | −0.45 | | | |
+
+By month: +33, +172, +83 dollars. 64% of lots won. 48 days of 88 have no lot. Without the five best lots +1.40; without the five best days +0.65 (critic). In the shares by class each class has its own 4,000-dollar limit, so the two lines do not add up to the first.
+
+## What the critic changed ([its program](results/critic.py))
+- **Honest range: about 0 to 3 a day, about 1 in the middle, a loss possible.** Bootstrap by day: 0.3 to 6.5. By week, t is 1.56.
+- The asks of 23 and 30 bp are the best of the eight pairs it tried on this window; the others gave 0.74 to 3.07, none at t 2. We chose them on the same window's queue (sizes only).
+- Five seconds is near the best delay: 0 s gives 0.0, 1 s 1.0, 3 s 2.1, 10 s 2.5, 15 s 2.2.
+- If ten times our size must trade before we are out, instead of three: +1.04. The middle lot sends 71,000 dollars to others, who sell in the same seconds.
+- 13 bp of costs instead of 10: +2.15, t 1.46. 15 bp: +1.41.
+- Paid more than we count: when the closed account can give more than our ask, the guide pays it; we count the ask.
+
+## The formula behind it (own)
+Income a day = Σ over lots of min(our limit, dollars left by cheaper members) × (ask − fees − gap after). On BTC and ETH the gap after is close to zero, because the book is deep: +12.3 bp a dollar in September, +14.5 in autumn. On small coins the gap eats the discount (+8.5, then +1.2), and it grows with our size (cap of 10,000 dollars: −19 bp a dollar in autumn). **On BTC and ETH the limit on our size is the account, not the market;** on small coins it is the market. Seen after the read: a new rule, to be tested on new days only.
+
+## The worst hours of the year before
+[Stress](results/crash.txt), descriptive, not yet read by a critic. The 80 coin-hours with the most liquidated on BTC and ETH from October 2025 to 26 August 2026, 172 lots. Members got 75 bp then; I ask only what the resale would have left to someone paid 23 bp.
+- **Nothing: −0.2 bp a dollar,** present or not. The gap after is +13 bp on average (middle lot +3; one in ten above 62). I had written 8 or less before the run: wrong.
+- No day loses 400 dollars; the worst is 19 August 2026, −170, one day that carries the whole result.
+- Waiting 30 seconds is worse there (−16 bp a dollar), when it was better in September.
+- The presence rule, born on small coins, does not help BTC and ETH in those hours.
+- **Reading:** 23 bp pays in ordinary rushes and pays nothing in the great ones. The ask should rise with the rush: a price that moves, not a number.
+
+## What could make this wrong
+- **Access.** The European terms describe the program; nobody has seen the switch in a French account.
+- **The race.** Members can ask less than us at any minute. The rule earns only from what they leave.
+- **The switch.** Presence has to be turned off by contract in under two seconds. If it fails on a crash day, that day costs hundreds of dollars.
+- The window holds no crash like October 2025, and on last year's worst hours the same resale left nothing.
+- One bar at t 2, passed by 0.09, after a rehearsal just under it.
+
+## What follows
+- No stake. The ask becomes a function: fees + the gap expected from the size of the rush + a margin. Learned on the days already read, 27 August to 27 December and last year's worst hours.
+- A forward page on days that do not exist yet, frozen before 1 January 2027, read in April 2027 from Kraken's public record.

@@ -1,0 +1,12 @@
+page e9e35cde9fe1
+PRIMARY, present while the gap is 25 bp or less; sold 5 s after: 177 lots on 40 days, 327,046 $ taken; gap after, by lot +14.0 bp, by dollar +7.7; won 64%; +3.27 $ a day (t +2.09); worst lot -37.35, worst day -37.35, best day +79.51; without the five best lots +1.40 a day, without the best day +2.36
+WORD: PAYS
+by month: 2026-10 +32.9 2026-11 +171.6 2026-12 +82.9
+by contract, dollars, 34 contracts; worst: {'PF_MOVRUSD': -40.6, 'PF_DOGEUSD': -19.8, 'PF_FARTCOINUSD': -19.2}; best: {'PF_ZECUSD': 48.8, 'PF_ETHUSD': 98.2, 'PF_XBTUSD': 142.8}
+fees twice: -0.45 $ a day; every sale 20 bp worse: -4.17
+the same; sold 1 s after: 192 lots on 40 days, 349,099 $ taken; gap after, by lot +18.0 bp, by dollar +14.0; won 58%; +1.04 $ a day (t +0.65); worst lot -37.35, worst day -42.33, best day +63.91; without the five best lots -0.46 a day, without the best day +0.31
+the same; sold 30 s after: 155 lots on 40 days, 288,112 $ taken; gap after, by lot +9.2 bp, by dollar +6.1; won 62%; +3.43 $ a day (t +1.39); worst lot -65.35, worst day -99.12, best day +119.34; without the five best lots +0.67 a day, without the best day +2.07
+the same; sold 120 s after: 147 lots on 40 days, 271,477 $ taken; gap after, by lot +5.0 bp, by dollar +4.2; won 62%; +3.82 $ a day (t +1.37); worst lot -68.91, worst day -88.92, best day +150.34; without the five best lots +0.24 a day, without the best day +2.11
+present up to 50 bp; sold 5 s after: 244 lots on 48 days, 438,739 $ taken; gap after, by lot +16.7 bp, by dollar +11.5; won 59%; +2.63 $ a day (t +1.23); worst lot -72.38, worst day -69.97, best day +129.75; without the five best lots +0.67 a day, without the best day +1.16
+always present; sold 5 s after: 306 lots on 59 days, 542,575 $ taken; gap after, by lot +35.5 bp, by dollar +34.4; won 56%; -10.43 $ a day (t -1.22); worst lot -354.74, worst day -647.56, best day +129.75; without the five best lots -15.42 a day, without the best day -11.90
+PRIMARY without the pieces nobody took; sold 5 s after: 177 lots on 40 days, 327,046 $ taken; gap after, by lot +14.0 bp, by dollar +7.7; won 64%; +3.27 $ a day (t +2.09); worst lot -37.35, worst day -37.35, best day +79.51; without the five best lots +1.40 a day, without the best day +2.36

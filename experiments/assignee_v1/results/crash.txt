@@ -1,0 +1,7 @@
+present, gap 25 bp or less, sold 5 s after: 118 lots of 127 on 18 days; gap after +13.2 bp, median +2.9, one in ten above +61.9, worst +166; -0.2 bp a dollar; total -4 $, worst day -170 (2026-08-19), worst lot -31
+present, gap 25 bp or less, sold 30 s after: 93 lots of 127 on 18 days; gap after +29.1 bp, median +6.6, one in ten above +112.8, worst +382; -16.1 bp a dollar; total -299 $, worst day -237 (2026-08-19), worst lot -74
+absent, sold 5 s after: 42 lots of 45 on 7 days; gap after +20.9 bp, median +12.8, one in ten above +107.8, worst +206; -7.9 bp a dollar; total -66 $, worst day -76 (2025-11-21), worst lot -39
+absent, sold 30 s after: 33 lots of 45 on 7 days; gap after +35.7 bp, median +11.5, one in ten above +193.7, worst +319; -22.7 bp a dollar; total -150 $, worst day -155 (2026-08-19), worst lot -61
+always present, sold 5 s after: 150 lots of 172 on 18 days; gap after +13.5 bp, median +2.9, one in ten above +74.4, worst +194; -0.5 bp a dollar; total -14 $, worst day -167 (2026-08-19), worst lot -36
+always present, sold 30 s after: 109 lots of 172 on 18 days; gap after +30.8 bp, median +7.1, one in ten above +115.4, worst +382; -17.8 bp a dollar; total -388 $, worst day -333 (2026-08-19), worst lot -74
+10 October 2025: 19 lots, 9 while present; gap after of those [ 6.1 12.4 38.4]

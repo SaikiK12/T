@@ -381,6 +381,15 @@ Quatre petits gains payés par des gens différents. Leurs semaines n'ont presqu
 - **Décision :** au 20e puis au 45e gros cas depuis le 3 novembre 2026 (3 au 23 décembre) : entre le printemps et l'automne 2027, puis entre fin 2027 et fin 2028. Chance écrite de réussite : 8 % puis 20 %. Pas de mise avant.
 - **Commandes :** `python scripts/run_unlock_large.py count` (tailles seulement), puis `look 1`, `look 2`. [Page](../experiments/unlock_large_v1/PREREG.md).
 
+## M. Volontaire chez Kraken : recevoir les positions fermées de force (R1434, lu ; suite sur papier à figer)
+- **Par jour, sur 2 000 € :** environ 3 € (16 pb, t 2,1) refaits sur les 88 jours du 1er octobre au 27 décembre 2026, après frais ; 7 € en septembre, à la répétition (t 1,95). **Fourchette prudente du critique : 0 à 3 €, au milieu 1 €** ; cash 0,24 €. 24 jours gagnants, 16 perdants, 48 sans rien ; pire jour −37, asymétrie +1,9 ; novembre fait 60 % du total. **Pas de mise.**
+- **Règle :** s'inscrire comme volontaire en demandant au moins 0,23 % de rabais sur Bitcoin et Ether, 0,30 % ailleurs, 2 000 dollars au plus par lot. Présent seulement quand les cinq dernières ventes sont à moins de 0,25 % du prix de référence. Revendre tout cinq secondes après.
+- **Qui paie, et pourquoi il y est obligé :** le compte vidé, puis la réserve de Kraken (25 millions de dollars). Le carnet n'a pas pu tout prendre.
+- **Pourquoi un petit compte :** on est servi du moins cher au plus cher, à parts égales entre ceux qui demandent pareil. Les gros robots demandent 0,13 à 0,24 % et débordent pendant les ruées ; nous prenons ce qui reste.
+- **Maillon faible :** aucun compte français n'a été vu avec ce programme ; il faut un robot jour et nuit ; un rival peut demander moins que nous à tout moment ; toujours présent, on aurait perdu 648 dollars en un jour. Avec des frais doublés, plus rien.
+- **D'où vient le gain :** presque tout de Bitcoin et d'Ether. Vu après la lecture : à vérifier sur des jours neufs. Sur les 80 pires heures de l'année d'avant, la même revente n'aurait rien laissé : le rabais demandé doit monter avec la ruée.
+- **Dossier :** [résultat](../experiments/assignee_v1/FINDINGS.md).
+
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)
 | Id | Stratégie précise | État | Pourquoi pas encore |
 |---|---|---|---|

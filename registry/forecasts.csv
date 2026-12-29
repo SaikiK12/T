@@ -993,3 +993,6 @@ F1110,resolve,R1422-stack,2026-12-29T00:55Z,,,experiments/resting_weekend_v1/res
 F1111,forecast,R1434-pays,2026-12-29T02:21Z,R1434 reads PAYS on 1 October to 27 December 2026,0.33,experiments/assignee_v1/PREREG.md,,"infra 2 of 3, micro 1 of 11; rehearsal t 1.95"
 F1112,forecast,R1434-undecided,2026-12-29T02:21Z,R1434 reads UNDECIDED,0.61,experiments/assignee_v1/PREREG.md,,
 F1113,forecast,R1434-loses,2026-12-29T02:21Z,R1434 reads LOSES,0.05,experiments/assignee_v1/PREREG.md,,
+F1114,resolve,R1434-pays,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,1,"PAYS, t 2.09, bar passed by 0.09"
+F1115,resolve,R1434-undecided,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
+F1116,resolve,R1434-loses,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
