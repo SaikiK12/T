@@ -988,3 +988,5 @@ F1105,forecast,R1432-pays,2026-12-28T22:12Z,R1432 reads PAYS,0.08,experiments/pr
 F1106,forecast,R1432-loses,2026-12-28T22:12Z,R1432 reads LOSES,0.17,experiments/prize_quoters_v1/PREREG.md,,
 F1107,resolve,R1432-pays,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,1,PAYS as written; judged UNDECIDED after the read (a few addresses make it)
 F1108,resolve,R1432-loses,2026-12-28T22:15Z,,,experiments/prize_quoters_v1/FINDINGS.md,0,
+F1109,forecast,R1422-stack,2026-12-29T00:55Z,"Stacking ten clues to size R1422's fills adds a gain at t 2 or more over equal stakes, on the last 28 week-ends (descriptive, already read)",0.1,experiments/resting_weekend_v1/results/stack.py,,written in the program before its run
+F1110,resolve,R1422-stack,2026-12-29T00:55Z,,,experiments/resting_weekend_v1/results/stack.txt,0,t 0.2 and 0.9; only an improvement near 50% could be seen

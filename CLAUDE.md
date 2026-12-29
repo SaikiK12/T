@@ -537,7 +537,7 @@ not to add process.
   world's realized value. Twice a closure story was half wrong until both series were on the page (L054, L055).
 - **Data I need, named before the search.** For every idea, write the columns and dates it needs, and check the
   `data/` folders and provenance before fetching anything. The list of names and dates, a descriptive look included, first loses what is
-  reserved or sealed (L178: four reserved coins read, and long week-ends nearly).
+  reserved or sealed (L178: four reserved coins read, and long week-ends nearly): `lab/sealed.py` refuses the reserved names, the dates are read on the lane's page.
 - **Tools are not goals.** A venue, a library or an engine is a means. When one has taken three sessions, step back.
 - **The Haiku room every cycle** (rule 3). A subagent's claim is a lead, not a fact: I verify it on the source before it
   moves a rule, a lane or money, and I keep their reports in the repo with what I verified.

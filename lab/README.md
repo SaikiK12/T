@@ -156,6 +156,7 @@ Imported as `from lab import <module>`. Tests are in `tests/test_<module>.py`; r
 - [`runtime_takeover`](runtime_takeover.py): Durable operational state and honest task health for the Codex paper-lab takeover.
 - [`runtime_transport`](runtime_transport.py): Fail-closed public HTTP limits for the owner's operational takeover, without changing source bodies.
 - [`screen`](screen.py): The standard screen for a cross-sectional feature, so a queued method needs a frozen PREREG and a feature, not a new runner.
+- [`sealed`](sealed.py): A ban held by a program, not by memory: refuses contracts that the lab keeps for a frozen batch (docs/GATES.md, "Reserved samples").
 - [`search`](search.py): Staged beam search over conditions on feature bins, with a placebo to calibrate what counts as a find.
 - [`sessions`](sessions.py): Market clocks: where each decision time sits against the hours of other markets and scheduled events.
 - [`sizecarry`](sizecarry.py): Confidence-sized cross-venue carry (method M266): R275's books with the same pairs, entered and exited by the same rule (lab.xfund), but each open pair sized by a score instead of one equal slot.
