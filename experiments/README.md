@@ -104,8 +104,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (381)
+## Other registered rounds (done, registered or planned) (382)
 
+- **[people_coins_v1](people_coins_v1/)** R1441, REGISTERED PENDING, 1 trial. R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair price for people only, hedged at Binance 2 to 3 seconds after at 2 bp, closed by a second waiting order; read once on 1 October to 27 December 2026, days never opened for them ([PREREG](people_coins_v1/PREREG.md))
 - **[people_patient_fwd](people_patient_fwd/)** R1440, REGISTERED PENDING, 1 trial. Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ether), our price a steady 300 ms old, hedged at Lighter's recorded best prices, closed by a second waiting order; 1 January to 31 March 2027, looks from 16 February and 2 April ([PREREG](people_patient_fwd/PREREG.md))
 - **[people_patient_v1](people_patient_v1/)** R1439, REGISTERED PENDING, 1 trial. The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair price, one lot of 2,000 dollars), hedged elsewhere 2 to 3 seconds after and closed by a second waiting order at 2 bp; read once on 121 never opened days of October 2025 to March 2026, Ether alone in 2026 beside ([PREREG](people_patient_v1/PREREG.md), [FINDINGS](people_patient_v1/FINDINGS.md))
 - **[people_norun_v1](people_norun_v1/)** R1438, REGISTERED PENDING, 3 trials. One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, every third day from 1 October 2025 to 30 March 2026, one read ([PREREG](people_norun_v1/PREREG.md), [FINDINGS](people_norun_v1/FINDINGS.md))
@@ -508,7 +509,7 @@ it is neither a null result nor permission to recreate the round. Paths below ar
 - **[propsim_v1](propsim_v1/)** Edge map used by the prop-firm simulation (R202 propfirm_v1)
 - **[recorders](recorders/)** Point-in-time recorders: MEXC tickers, Binance notices, unlock calendar; digests of what was recorded
 
-## Unregistered folders (6)
+## Unregistered folders (5)
 
 These have no registry row and are not classified as collection folders. Inspect their scope and freeze
 state before use; their presence does not establish a registered or completed study.
@@ -518,4 +519,3 @@ state before use; their presence does not establish a registered or completed st
 - **[idx_residual_v1](idx_residual_v1/)** No registry row; scope unclassified.
 - **[lighter_quoters_v1](lighter_quoters_v1/)** No registry row; scope unclassified.
 - **[maker_shield_v1](maker_shield_v1/)** No registry row; scope unclassified.
-- **[people_coins_v1](people_coins_v1/)** No registry row; scope unclassified.

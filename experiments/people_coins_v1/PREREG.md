@@ -1,12 +1,12 @@
 # PREREG: `people_coins_v1`. The protected waiting order on six other coins, October to December 2026
 
-- **Registry id:** R1441, to be registered at the freeze. **Family:** micro. **Method:** M661 (parents M657, M659, M660; rounds R1436, R1439, R1440).
+- **Registry id:** R1441. **Family:** micro. **Method:** M661 (parents M657, M659, M660; rounds R1436, R1439, R1440).
 - **Owner's words:** "voit si ya pas une autre règle qui réglerait les downfall de ta propre méthode genre forge là" (29 December 2026); standing rule 2, widen a lead as soon as it appears.
 - **Status:** page written on 29 December 2026. For these six coins, only numbers of trades and dollars traded by month have been seen after 30 September.
 
 ## What is already known
 - [R1439](../people_patient_v1/FINDINGS.md): Bitcoin and Ether, 121 winter days never opened, +1.91 dollars a day, t 3.02. Its follow-up, [R1440](../people_patient_fwd/PREREG.md), waits for January 2027.
-- September 2026, all coins, was opened as the pilot of R1436. The rule of R1440 replayed there on the six coins, unchanged: +4.52 dollars a day, t 2.7, worst day −19.8; SOL gives half of it (+2.34, t 3.9); HYPE a third, on the seven days that follow its listing on Binance spot; ZEC nothing ([output](results/pilot.txt)). Without HYPE, 3.1. A price one second old does as well there as a price 300 ms old: these markets are slow. The hedge's cost is what matters: at 5 bp each way 1.58 is left.
+- September 2026, all coins, was opened as the pilot of R1436. The rule of R1440 replayed there on the six coins, unchanged: +4.52 dollars a day, t 2.7, worst day −19.8; SOL gives half of it (+2.34, t 3.9); HYPE a third, on the seven days that follow its listing on Binance spot; ZEC nothing ([output](results/pilot.txt)). Without HYPE, 3.1. A second program written from the page alone gives the same figures. A price one second old does as well there as a price 300 ms old: these markets are slow. The hedge's cost is what matters: at 5 bp each way 1.58 is left.
 - Dollars traded a day on Paradex, all trades, thousands: SOL 115 in September, then 107, 93 and 35; HYPE 155, then 81, 39, 25; ZEC 71, then 85, 66, 16; XRP 34, then 74, 4, 4; BNB 185, then 853, 5, 4; PAXG 1,971, then 745, 14, 3. The venue is emptying.
 - The lab's search (`seen_rounds.py --pages Paradex SOL`) finds no other test of these coins there.
 
@@ -20,11 +20,11 @@
 
 ## The rule
 The rule of [R1440](../people_patient_fwd/PREREG.md), its program imported unchanged, on SOL, HYPE, ZEC, BNB, XRP and PAXG: the crypto contracts of Paradex, Bitcoin and Ether apart, that people traded for at least 9,000 dollars a day in September, have a Binance spot pair and cost less than 3 bp to hedge on Lighter. Each coin and UTC day alone, 00:10 to 23:20.
-- **Fair price** at a person's trade: Binance spot's last trade 300 ms or more before it (its last closed second where no trade was copied), times the ten-minute mean of Paradex's mark over Binance.
-- **Empty,** an order to buy 20 bp under and one to sell 20 bp above, 2,000 dollars each. **Holding,** an order 2 bp from the fair price on the closing side for all the coins held, the other side at 20 bp for what is missing to 2,000 dollars. A remainder under 50 dollars counts as empty.
-- **Served** when a person's trade (`RPI`) prints strictly beyond our price, for the people's dollars printed beyond it within one second, up to our size; then nothing for one second.
+- **Fair price** at a person's trade: Binance spot's last trade 300 ms or more before it (the close of its last whole second where no copied trade falls after it), times the ten-minute mean of Paradex's mark over Binance (a missing mark: the last known).
+- **Empty,** an order to buy 20 bp under and one to sell 20 bp above, 2,000 dollars each. **Holding,** an order 2 bp from the fair price on the closing side for all the coins held, the other side at 20 bp for what is missing to 2,000 dollars. A remainder under 50 dollars counts as empty, and no order under 50 dollars is sent.
+- **Served** when a person's trade (`RPI`) prints strictly beyond our price, for the people's dollars printed beyond it within one second, up to our size; then nothing until that second is over.
 - **Hedge** at Binance spot's close of the second that starts two seconds after the one of the service, **2 bp worse** each way. Lighter's half cost for 2,000 dollars, four looks on 29 December: SOL 0.3 to 0.9 bp, HYPE 0.7 to 1.8, ZEC 0.9 to 1.3, BNB 0.6 to 1.6, XRP 0.8 to 1.1, PAXG 0.8 to 2.8.
-- **Costs** on Paradex: 0.5 bp of the dollars traded; what is left at 23:20 leaves at the mark, 15 bp worse, and its hedge at Binance.
+- **Costs** on Paradex: 0.5 bp of the dollars traded; what is left at 23:20 leaves at the mark, 15 bp worse, and its hedge at Binance's second 23:20:00.
 
 ## The single read
 1 October to 27 December 2026, 88 days, the gains of the six coins added by day. `python scripts/run_people_coins.py fetch` (counts only), then `read`, once.

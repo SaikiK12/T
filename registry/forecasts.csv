@@ -1053,3 +1053,8 @@ F1170,forecast,R1440_loses,2026-12-29T15:05Z,R1440 says LOSES,0.1,experiments/pe
 F1171,forecast,R1440_toofew,2026-12-29T15:05Z,R1440 ends TOO FEW,0.07,experiments/people_patient_fwd/PREREG.md,,
 F1172,forecast,R1440_toosmall,2026-12-29T15:05Z,R1440 ends TOO SMALL,0.04,experiments/people_patient_fwd/PREREG.md,,
 F1173,forecast,R1440_look1,2026-12-29T15:05Z,R1440 says PAYS already at look 1,0.12,experiments/people_patient_fwd/PREREG.md,,
+F1174,forecast,R1441_pays,2026-12-29T15:51Z,R1441 says PAYS,0.28,experiments/people_coins_v1/PREREG.md,,
+F1175,forecast,R1441_undecided,2026-12-29T15:51Z,R1441 ends UNDECIDED,0.52,experiments/people_coins_v1/PREREG.md,,
+F1176,forecast,R1441_loses,2026-12-29T15:51Z,R1441 says LOSES,0.08,experiments/people_coins_v1/PREREG.md,,
+F1177,forecast,R1441_toofew,2026-12-29T15:51Z,R1441 ends TOO FEW,0.06,experiments/people_coins_v1/PREREG.md,,
+F1178,forecast,R1441_toosmall,2026-12-29T15:51Z,R1441 ends TOO SMALL,0.06,experiments/people_coins_v1/PREREG.md,,

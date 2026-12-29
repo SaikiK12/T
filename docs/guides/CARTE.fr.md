@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 31 | 0 | 1 | 10 | 1 | 19 |
+| [Très court terme (secondes, minutes)](#micro) | 32 | 0 | 1 | 10 | 1 | 20 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 43 | 0 | 16 | 1 | 3 | 23 |
-| **Total** | **477** | **17** | **52** | **156** | **87** | **165** |
+| **Total** | **478** | **17** | **52** | **156** | **87** | **166** |
 
 <a id="carry"></a>
 
@@ -517,6 +517,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R1438 | [`people_norun_v1`](../../experiments/people_norun_v1) | One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, ev… | enregistré |
 | R1439 | [`people_patient_v1`](../../experiments/people_patient_v1) | The repair at the exit: an order only people can take on Paradex (Bitcoin and Ether, 20 bp from the fair pric… | enregistré |
 | R1440 | [`people_patient_fwd`](../../experiments/people_patient_fwd) | Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ethe… | enregistré |
+| R1441 | [`people_coins_v1`](../../experiments/people_coins_v1) | R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair p… | enregistré |
 
 <a id="vaults"></a>
 
