@@ -1,0 +1,14 @@
+panel 88364 76 days 42 2025-12-05 00:00:00 2026-11-06 00:00:00
+42 closures in all, mean 182.3 t 3.94 | 26 with an index price
+bars used [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12)]
+bars in a panel 14
+as frozen, no protection                        +244.1 bp a closure, t +3.51, spread  354, worst -557 (2026-05-30), 5 worst -176, above zero 81%, skew +0.6, on 2,000: +6.97 $/day
+XYZ100 missing 4
+XYZ100 x0.5, 2 bp a protected fill              +240.6 bp a closure, t +3.49, spread  351, worst -560 (2026-05-30), 5 worst -177, above zero 85%, skew +0.6, on 2,000: +6.87 $/day
+XYZ100 x1.0, 2 bp a protected fill              +237.0 bp a closure, t +3.47, spread  348, worst -563 (2026-05-30), 5 worst -178, above zero 85%, skew +0.5, on 2,000: +6.77 $/day
+XYZ100 x1.5, 2 bp a protected fill              +233.5 bp a closure, t +3.44, spread  346, worst -565 (2026-05-30), 5 worst -179, above zero 85%, skew +0.5, on 2,000: +6.67 $/day
+SP500 missing 4
+SP500 x0.5, 2 bp a protected fill               +240.8 bp a closure, t +3.48, spread  353, worst -559 (2026-05-30), 5 worst -177, above zero 85%, skew +0.6, on 2,000: +6.88 $/day
+SP500 x1.0, 2 bp a protected fill               +237.5 bp a closure, t +3.44, spread  352, worst -561 (2026-05-30), 5 worst -179, above zero 85%, skew +0.6, on 2,000: +6.78 $/day
+SP500 x1.5, 2 bp a protected fill               +234.1 bp a closure, t +3.41, spread  350, worst -562 (2026-05-30), 5 worst -180, above zero 85%, skew +0.6, on 2,000: +6.69 $/day
+index move from the fill to the exit, sd 72.2 bp; a fill's own gain, sd 360.7 ; corr of side x index move with the gain 0.33 ; fills 171 ; net fills a side at the end, mean 0.58
