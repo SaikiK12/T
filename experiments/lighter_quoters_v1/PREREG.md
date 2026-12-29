@@ -1,6 +1,6 @@
 # PREREG: `lighter_quoters_v1` (R1433). What is a served waiting order worth five minutes later on Lighter, for everybody who leaves small orders there?
 
-- **Registry id:** R1433. **Family:** micro. **Method:** M655 (parent M654; rounds R1432, R700, R702).
+- **Registry id:** R1433, to be registered at the freeze. **Family:** micro. **Method:** M655 (parent M654; rounds R1432, R700, R702).
 - **State: DRAFT of 2026-12-29, not frozen.** To be frozen after the one design day (29 December) and before any other file of `claude/lighter-quoters-data` is opened.
 
 **What it is for.** [R1432](../prize_quoters_v1/FINDINGS.md) followed the small accounts that Lighter's prize had paid: two in three gain, and five make nearly all the gain. Their profit mixes orders, bets and money kept elsewhere. Here the question loses all of that: **an order was served; what is it worth a little later?** The answer does not depend on who owns the order or on his wealth, so nobody is chosen, neither by prize nor by profit. If it is all true, a robot with 2,000 dollars of orders on a platform that does not exclude France earns at least a euro a day; answer on 20 January 2027.
