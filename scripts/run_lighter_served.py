@@ -4,7 +4,10 @@ Reads the files of `claude/lighter-quoters-data` (scripts/record_lighter_quoters
 usage: python scripts/run_lighter_served.py design DIR     29 December 2026, one day: checks the units and the power, no word
        python scripts/run_lighter_served.py read DIR       30 December 2026 to 18 January 2027, once
        (DIR: git archive origin/claude/lighter-quoters-data | tar -x -C DIR)"""
+import hashlib
 import sys
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
 
 import numpy as np
@@ -15,6 +18,7 @@ LANE = ROOT / "experiments/lighter_quoters_v1"
 SMALL, OURS, EURO = 10_000., 2_000., 1.                                          # dollars resting on average, for "small"; dollars we would leave resting; euros a day under which it is not worth it
 DAYS = {"design": ("2026-12-29", "2026-12-29"), "read": ("2026-12-30", "2027-01-18")}
 MAIN = "m300"                                                                    # the middle price five minutes later decides
+LEAST = 240                                                                      # whole hours heard, of 480: fewer gives no word
 TIMES = ("e0", "m10", "m60", "m300", "m1800")
 
 
@@ -70,6 +74,7 @@ def report(folder, what):
     print(f"{hours} hours heard, {fills.day.nunique()} days, {fills.market.nunique()} markets; {w.account.nunique()} accounts were served while waiting, {x.account.nunique()} of them small; the small ones are {x.usd.sum() / w.usd.sum():.1%} of the {w.usd.sum():,.0f} dollars served")
     j = judge(x, rest, hours)
     if what == "read":
+        j["word"] = j["word"] if hours >= LEAST else f"none, {hours} hours heard of the {LEAST} needed"
         print(f"{j['word']}: {j['net']:+.2f} bp a served dollar (bounds {j['low']:+.2f} to {j['up']:+.2f}); without the five accounts that made most {j['without']:+.2f}")
         print(f"  {j['speed']:.1f} dollars served a day for each dollar resting: {j['euros']:+.2f} a day on {OURS:,.0f}")
         for c in TIMES:
@@ -84,9 +89,22 @@ def report(folder, what):
         print(f"no word; error of one day by account {draws(x, 'account').std():.2f} bp a served dollar; {j['speed']:.1f} dollars served a day for each dollar resting; share of the dollars served to the five largest small accounts {x.groupby('account').usd.sum().nlargest(5).sum() / x.usd.sum():.0%}")
 
 
+def read(folder, lane=LANE, now=None):
+    out = Path(lane) / "results/read.txt"
+    if out.exists():
+        sys.exit("already read once")
+    if (now or pd.Timestamp.now("UTC")).strftime("%Y-%m-%d") <= DAYS["read"][1]:
+        sys.exit("not before 19 January 2027")
+    if hashlib.sha256((Path(lane) / "PREREG.md").read_bytes()).hexdigest() != (Path(lane) / "PREREG.sha256").read_text().split()[0]:
+        sys.exit("the page changed after its freeze")
+    with redirect_stdout(StringIO()) as text:
+        report(folder, "read")
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(text.getvalue())
+    print(text.getvalue(), end="")
+
+
 if __name__ == "__main__":
     if len(sys.argv) != 3 or sys.argv[1] not in DAYS:
         sys.exit(__doc__)
-    if sys.argv[1] == "read" and (LANE / "results/read.txt").exists():
-        sys.exit("already read once")
-    report(sys.argv[2], sys.argv[1])
+    read(sys.argv[2]) if sys.argv[1] == "read" else report(sys.argv[2], "design")

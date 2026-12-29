@@ -1,0 +1,22 @@
+Lighter, all plain week-ends: 373 fills on 42 week-ends, +79 bp each; dollars in the bar, 5/25/50%: [1031, 23537, 115996]
+        0 to 700: 18 fills (5%), +143 bp, middle +101
+      700 to 3,000: 15 fills (4%), +182 bp, middle +186
+    3,000 to 20,000: 50 fills (13%), +106 bp, middle +98
+   20,000 to 1,000,000,000: 290 fills (78%), +66 bp, middle +36
+   account with at least 0 dollars in the bar: +113.1 bp a week-end (t 2.82), +2.79 a day on 2,000
+   account with at least 3,000 dollars in the bar: +96.6 bp a week-end (t 2.50), +2.38 a day on 2,000
+Lighter, the unseen ones: 189 fills on 26 week-ends, +91 bp each; dollars in the bar, 5/25/50%: [561, 16003, 123771]
+        0 to 700: 11 fills (6%), +147 bp, middle +99
+      700 to 3,000: 7 fills (4%), +181 bp, middle +30
+    3,000 to 20,000: 31 fills (16%), +114 bp, middle +103
+   20,000 to 1,000,000,000: 140 fills (74%), +77 bp, middle +76
+   account with at least 0 dollars in the bar: +119.2 bp a week-end (t 2.34), +2.94 a day on 2,000
+   account with at least 3,000 dollars in the bar: +106.2 bp a week-end (t 2.13), +2.62 a day on 2,000
+xyz bars 88364 2025-11-12 20:00:00 2026-11-09 00:00:00
+trade.xyz, all plain week-ends: 650 fills on 42 week-ends, +100 bp each; dollars in the bar, 5/25/50%: [9794, 120859, 601647]
+        0 to 700: 6 fills (1%), +96 bp, middle +65
+      700 to 3,000: 6 fills (1%), +172 bp, middle +223
+    3,000 to 20,000: 40 fills (6%), +107 bp, middle +83
+   20,000 to 1,000,000,000: 598 fills (92%), +99 bp, middle +95
+   account with at least 0 dollars in the bar: +165.5 bp a week-end (t 3.89), +4.08 a day on 2,000
+   account with at least 3,000 dollars in the bar: +165.3 bp a week-end (t 3.71), +4.08 a day on 2,000

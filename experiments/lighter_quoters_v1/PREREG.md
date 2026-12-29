@@ -15,7 +15,7 @@
 
 ## The answer, one read of 30 December 2026 to 18 January 2027
 Bounds: 5% and 95%, accounts drawn again, then days drawn again; the wider of the two on each side.
-- **PAYS:** e is above zero at the lower bound, still above zero without the five accounts that made most, and the gain is one dollar a day or more. **TOO SMALL:** the same with less than a dollar. **LOSES:** e is under zero at the upper bound. **UNDECIDED:** anything else.
+- **PAYS:** e is above zero at the lower bound, still above zero without the five accounts that made most, and the gain is one dollar a day or more. **TOO SMALL:** the same with less than a dollar. **LOSES:** e is under zero at the upper bound. **UNDECIDED:** anything else. Fewer than 240 whole hours heard of the 480: no word, and the record goes on under a new page.
 - Printed beside, no word: the other horizons, the same accounts when they cross, the large accounts, the two kinds of markets, the middle account.
 - **PAYS opens one page, a paper robot with its own orders; it is not a stake.** LOSES closes quoting on Lighter for this lab.
 
