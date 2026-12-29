@@ -41,6 +41,9 @@ The page's "price of the second before" is between 0 and 1 second old. Replayed 
 - **The clocks.** While Binance moves, Paradex's prints (43,379) sit closest to Binance's price 150 ms earlier, those of people's orders 100 to 250 ms. That is the makers' reaction plus any gap between the two clocks; a reaction cannot be negative, so Paradex's stamps are late by at most about 150 ms. In the worst case the 300 ms of the table asks a loop of 150 ms; the other way is not bounded.
 - **Where the servers are.** From one machine on 29 December, Paradex answered in 139 ms, Binance's servers in Tokyo in 153, Hyperliquid in 140: consistent with Paradex near Tokyo, not a proof. A loop from another continent would lose the race.
 
+## Why only people? (after the read, spent autumn)
+Open to everyone, the same order looks better on the public trades (+7.52 dollars a day against +5.07). Make a robot hit it at each jump of Binance larger than our distance within a second, and it loses 7.42 ([pilot](results/everyone.txt)). The trades of the past cannot show that robot: our order was not there.
+
 ## Would the hedge have been there?
 Lighter still gives its old minutes. With its own closes 60 to 120 seconds after each order, the winter gives +2.13 a day (t 2.32, worst −33.4) and Ether 2026 +1.26 (t 2.30); Binance at the same delay +2.11 and +1.28 ([output](results/after.txt)). Lighter had 532 minutes without a trade in 348,480, and on 10 October 2025, a seen day, none.
 
