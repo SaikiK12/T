@@ -931,3 +931,6 @@ none of the free indices of these option hedges beat a plain mix of shares and c
 - **Right:** the definitions, and the table shown on screen (first, second and third order). **Not shown:** a rule, a figure, a trade. The longer video asks for a login here: not watched.
 - **What the Greeks do for a gain:** they are derivatives of one price formula. They say what a position earns or loses when the price, volatility or time moves, and what to hedge; they do not say where the price goes. The one place where they make a rule is
   the seller's daily account: theta received against ½ × gamma × (move)², which is implied against realised volatility. That is rank 3 above.
+
+### Reel 34: https://www.instagram.com/reel/Dhfb7CAh6vh/, sent 2026-12-29 about 00:45 UTC: NOT WATCHED YET
+Instagram sent both `scripts/watch_reel.py` and one plain browser visit to its login page (its limit on visits without an account). No caption, sound or frame was seen, so nothing is said about its content. To do: one new try with `scripts/watch_reel.py` at a later wake; no login, no other way round. The owner was told and asked for the file or its subject.
