@@ -67,3 +67,4 @@ run,day,book,kind,exits,entries,held,ready
 2026-12-26T01:17:52Z,2026-12-26,A,ontime,0,0,20,"{""hyperliquid"": 1.0, ""kraken"": 1.0}"
 2026-12-27T01:19:06Z,2026-12-27,A,ontime,0,0,20,"{""hyperliquid"": 0.981, ""kraken"": 1.0}"
 2026-12-28T01:19:16Z,2026-12-28,A,ontime,2,2,20,"{""hyperliquid"": 1.0, ""kraken"": 1.0}"
+2026-12-29T01:29:14Z,2026-12-29,A,ontime,1,1,20,"{""hyperliquid"": 1.0, ""kraken"": 1.0}"
