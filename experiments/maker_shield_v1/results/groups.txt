@@ -1,0 +1,32 @@
+sealed: 28 reserved contracts of kraken left out, 179 kept
+a fifth of the contracts, those with most Market orders the day before
+  before the 24th, covered: 23 contracts, 98 capped k$ a day, kept +4.0 (error by day 4.2, by contract 4.6), without its three largest +13.0, half +20.2
+  before the 24th, others: 85 contracts, 3,537 capped k$ a day, kept +3.9 (error by day 1.4, by contract 1.3), without its three largest +5.0, half +18.8
+  before the 24th, all: 108 contracts, 3,635 capped k$ a day, kept +3.9 (error by day 1.4, by contract 1.3), without its three largest +5.0, half +18.9
+  after, covered: 19 contracts, 160 capped k$ a day, kept +6.2 (error by day 4.5, by contract 4.6), without its three largest +50.1, half +17.1
+  after, others: 64 contracts, 3,386 capped k$ a day, kept +20.1 (error by day 3.1, by contract 5.5), without its three largest +9.8, half +30.1
+  after, all: 83 contracts, 3,546 capped k$ a day, kept +19.5 (error by day 2.8, by contract 5.5), without its three largest +9.3, half +29.5
+the contracts that kept more than 4 bp in the first part, with 1,000 capped dollars a day or more
+chosen before the 24th, read after
+  where chosen: 54 contracts, 2,959 capped k$ a day, kept +9.9 (error by day 1.4, by contract 0.9), without its three largest +10.3, half +25.9
+  where read: 54 contracts, 6,072 capped k$ a day, kept +13.4 (error by day 2.2, by contract 5.7), without its three largest +6.0, half +27.2
+  where read, covered: 13 contracts, 121 capped k$ a day, kept +11.5 (error by day 3.7, by contract 7.4), without its three largest +43.4, half +47.4
+  where read, others: 41 contracts, 5,952 capped k$ a day, kept +13.4 (error by day 2.3, by contract 5.8), without its three largest +5.7, half +26.8
+chosen 10-16, read 17-23
+  where chosen: 43 contracts, 2,152 capped k$ a day, kept +10.0 (error by day 1.6, by contract 1.0), without its three largest +11.7, half +26.9
+  where read: 43 contracts, 2,713 capped k$ a day, kept +8.2 (error by day 2.4, by contract 1.3), without its three largest +9.3, half +24.2
+  where read, covered: 12 contracts, 42 capped k$ a day, kept +13.3 (error by day 5.3, by contract 8.6), without its three largest +21.1, half +32.5
+  where read, others: 31 contracts, 2,670 capped k$ a day, kept +8.1 (error by day 2.4, by contract 1.3), without its three largest +9.2, half +24.0
+chosen 17-23, read 10-16
+  where chosen: 59 contracts, 4,650 capped k$ a day, kept +9.8 (error by day 1.5, by contract 1.5), without its three largest +9.9, half +24.4
+  where read: 59 contracts, 3,013 capped k$ a day, kept +4.9 (error by day 1.3, by contract 1.4), without its three largest +4.1, half +22.6
+  where read, covered: 8 contracts, 58 capped k$ a day, kept +26.3 (error by day 13.0, by contract 9.7), without its three largest +9.7, half +46.9
+  where read, others: 51 contracts, 2,955 capped k$ a day, kept +4.4 (error by day 1.3, by contract 1.4), without its three largest +3.4, half +22.1
+by order type of the taker, kept after five minutes, whole pilot
+  CoveredLiquidation: 0% of the capped dollars, +282.0
+  FillOrKill: 1% of the capped dollars, +13.5
+  IoC: 67% of the capped dollars, -3.5
+  Limit: 10% of the capped dollars, -0.8
+  Liquidation: 0% of the capped dollars, +55.1
+  Market: 21% of the capped dollars, +16.0
+  PartialLiquidation: 1% of the capped dollars, +29.1

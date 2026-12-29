@@ -42,6 +42,7 @@ Income a day = Î£ over lots of min(our limit, dollars left by cheaper members) Ã
 
 ## What could make this wrong
 - **Access.** The European terms describe the program; nobody has seen the switch in a French account.
+- **Speed is not the obstacle** (measured 29 December 2026, 02:58 UTC, from a cloud machine, no price printed): Kraken's public trades arrive 55 ms after they are made (median of 241; 143 ms for the slowest twentieth), a public request takes 156 to 291 ms. The rule leaves 2 seconds to switch off and 5 to sell. An order's own delay was not measured.
 - **The race.** Members can ask less than us at any minute. The rule earns only from what they leave.
 - **The switch.** Presence has to be turned off by contract in under two seconds. If it fails on a crash day, that day costs hundreds of dollars.
 - The window holds no crash like October 2025, and on last year's worst hours the same resale left nothing.

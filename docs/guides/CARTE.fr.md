@@ -31,12 +31,12 @@
 | [Graphiques, niveaux et tendances](#charts) | 33 | 2 | 2 | 22 | 0 | 7 |
 | [Week-ends, sessions et calendrier](#calendar) | 48 | 0 | 5 | 10 | 9 | 24 |
 | [Options, volatilité et signaux de marché](#options) | 24 | 0 | 1 | 14 | 0 | 9 |
-| [Très court terme (secondes, minutes)](#micro) | 26 | 0 | 1 | 10 | 1 | 14 |
+| [Très court terme (secondes, minutes)](#micro) | 27 | 0 | 1 | 10 | 1 | 15 |
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
 | [Mesures de coûts, de données et outils (sans pari)](#infra) | 43 | 0 | 16 | 1 | 3 | 23 |
-| **Total** | **472** | **17** | **52** | **156** | **87** | **160** |
+| **Total** | **473** | **17** | **52** | **156** | **87** | **161** |
 
 <a id="carry"></a>
 
@@ -512,6 +512,7 @@ Aller plus vite que le carnet d'ordres. Presque tout est nul : le délai de cett
 | R865 | [`x_thinmm_v1`](../../experiments/x_thinmm_v1) | Thin-book passive quotes on Kraken Futures hedged on a deep venue (M1227-M1229; seen rows < 2026-10-01, no Kr… | nul |
 | R589 | [`zero_fee_book_v1`](../../experiments/zero_fee_book_v1) | Does the gain per unit traded of an adaptive book of 21 minute signals on BTC, ETH, SOL, XRP and BNB, relearn… | enregistré |
 | R1432 | [`prize_quoters_v1`](../../experiments/prize_quoters_v1) | LITLP1: what small accounts paid by Lighter's weekly maker prize really keep, prize plus trading, twelve week… | enregistré |
+| R1436 | [`people_only_v1`](../../experiments/people_only_v1) | PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows… | enregistré |
 
 <a id="vaults"></a>
 

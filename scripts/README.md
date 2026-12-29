@@ -194,7 +194,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (382)
+## Run: one lane's frozen measurement (384)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -379,6 +379,7 @@ line is the first line of the script's own docstring.
 - [`run_maker_latency.py`](run_maker_latency.py): R543 maker_latency_v1: does R513's resting-order saving on Kraken's thin perps rest on fills in the first minutes after the decision, where a stale decision price or latency would act? And is the ...
 - [`run_maker_pilot.py`](run_maker_pilot.py): R426 sole registered partial-fill/inventory diagnostic on fixed archived Lighter fragments.
 - [`run_maker_seconds.py`](run_maker_seconds.py): R544 maker_seconds_v1: R543 found that R513's resting-order saving on Kraken's thin perps rests on fills in the first five-minute candle.
+- [`run_maker_shield.py`](run_maker_shield.py): What does the average resting order keep on Kraken's contracts, before and after a rule that delays the takers by 20 milliseconds? Kraken calls it Maker Protection and switched it on by waves (24 ...
 - [`run_market_rule.py`](run_market_rule.py): R577 market_rule_v1: how to hold the stock market: always, or by one of eight rules made from published ones?.
 - [`run_mechanism_placebo.py`](run_mechanism_placebo.py): R533 mechanism_placebo_v1: is the funding floor what makes cross-venue carry pay? (plan step 1, L068).
 - [`run_merge.py`](run_merge.py): merge_v1 (R186): walk-forward merge of many signals into one forecast, traded only where it clears costs, as set out in experiments/merge_v1/PREREG.md.
@@ -421,6 +422,7 @@ line is the first line of the script's own docstring.
 - [`run_pendle_hazard.py`](run_pendle_hazard.py): R556 pendle_hazard_v1: the durable-failure rate per coin-year of the tokens Pendle's Ethereum stablecoin PTs pay in.
 - [`run_pendle_pt.py`](run_pendle_pt.py): R549 pendle_pt_v1: Ethereum stablecoin Pendle PTs held to maturity, failures included (experiments/pendle_pt_v1).
 - [`run_pendle_pt_fix.py`](run_pendle_pt_fix.py): R551 pendle_pt_fix_v1: R549's frozen rule (scripts/run_pendle_pt.py, PREREG sha 09bbd60d) with one change, the units.
+- [`run_people_only.py`](run_people_only.py): R1436: on Paradex an order marked RPI can only be taken by people.
 - [`run_pick_costs.py`](run_pick_costs.py): R542 pick_costs_v1: what a taker pays today, per leg-side, on the Gate and Hyperliquid coins that R541's picks and R275's best book traded in 2024-2026, against the cost per leg-side that would ...
 - [`run_pivotfade.py`](run_pivotfade.py): pivotfade_v1 (R248): fade a close beyond the prior day's floor pivot R1/S1 (the mirror of R243/R247's PIVOT_BREAK) on daily world indices and forex (validation 2013-19, then the 2020-26 holdout ...
 - [`run_posfam.py`](run_posfam.py): posfam_v1 (R211): the two halves of top_vs_crowd and the top-account ratio as 72 h slice books; posfam_v2 (R212): the top-account ratio as a contrarian book.

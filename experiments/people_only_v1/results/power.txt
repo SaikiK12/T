@@ -1,0 +1,11 @@
+September's days as they were: mean +9.29 $ a day, t +4.18, lots 993: PAYS 1.00, STOPPED 0.00
+without 21 September: mean +5.60 $ a day, t +4.55, lots 564: PAYS 0.99, STOPPED 0.01
+only 7 to 20 September, before the makers left: mean +1.67 $ a day, t +4.47, lots 69: PAYS 0.72, STOPPED 0.18, TOO SMALL 0.10
+without the 21st, half the gain a dollar: mean +2.82 $ a day, t +3.42, lots 566: PAYS 0.83, STOPPED 0.12, UNDECIDED 0.05, TOO SMALL 0.00
+without the 21st, a quarter of the lots: mean +1.41 $ a day, t +3.40, lots 142: PAYS 0.48, TOO SMALL 0.28, STOPPED 0.20, UNDECIDED 0.04
+no gain a dollar, all days: mean +0.01 $ a day, t +0.13, lots 1005: UNDECIDED 0.94, TOO SMALL 0.04, LOSES 0.01, PAYS 0.01, STOPPED 0.01
+no gain a dollar, without the 21st: mean +0.01 $ a day, t +0.11, lots 565: UNDECIDED 0.94, TOO SMALL 0.03, LOSES 0.01, PAYS 0.01, STOPPED 0.00
+22 to 30 September for 14 days, then nothing: mean +1.88 $ a day, t +2.24, lots 214: STOPPED 0.70, UNDECIDED 0.28, TOO SMALL 0.01
+22 to 30 September for 21 days, then nothing: mean +2.81 $ a day, t +2.79, lots 320: STOPPED 0.93, UNDECIDED 0.07, TOO SMALL 0.00
+22 to 30 September for 45 days, then nothing: mean +6.00 $ a day, t +4.33, lots 684: STOPPED 1.00, UNDECIDED 0.00
+only 26 to 30 September, the last five days: mean -0.68 $ a day, t -1.21, lots 650: UNDECIDED 0.78, LOSES 0.21, TOO SMALL 0.00, PAYS 0.00
