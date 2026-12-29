@@ -42,6 +42,17 @@ The page's "price of the second before" is between 0 and 1 second old. Replayed 
 - **Where the servers are.** From one machine on 29 December, Paradex answered in 139 ms, Binance's servers in Tokyo in 153, Hyperliquid in 140: consistent with Paradex near Tokyo; its page says so ([server location](https://docs.paradex.trade/ws/general-information/server-location.md): AWS Tokyo).
 - **The road, timed without an account the same evening** ([program](results/loop.py), [output](results/loop.txt)). From Binance's stamp on a trade to its arrival here, plus half a round trip to Paradex: 142 and 143 ms in the middle from two GitHub machines in the central United States (150 and 155 with both parts at their slowest of twenty), 154 (185) from our container. The clocks of the two venues agree within 5 ms. **Not in it:** our computing (Paradex's page: 0.2 to 0.4 ms to sign in Rust or C++, more in Python) and the time an order spends inside Paradex, which only a real order shows. So the road alone leaves about half of the 300 ms; a server in Tokyo would leave nearly all of it. A sign that the inside is not long: the makers already there follow Binance with a whole loop of 100 to 250 ms (the clocks, above), road included.
 
+## The months when it earns nothing (after the read)
+Bitcoin from April to August 2026 had been opened for another question (R1437, orders far from the price); this rule was replayed on it only now, at a steady 300 ms ([program](results/spring.py), [output](results/spring.txt)). I had written about +1 dollar a day beforehand.
+| 1 April to 31 August, 153 days | Bitcoin | Ether (known before) | Both |
+|---|---|---|---|
+| Dollars a day | +0.25 (t 2.5) | +1.12 (t 3.5) | **+1.37 (t 3.8)** |
+| Services | 100 | 227 | 327 |
+| Worst day, best day | −7.5, +6.1 | −4.6, +25.1 | −9.2, +29.3 |
+| By month, dollars | +27, +9, −3, 0, +6 | +49, 0, +10, +2, +109 | **+76, +9, +7, +2, +115** |
+
+So May, June and July 2026 gave 18 dollars in all, less than cash. People traded more then (8.1 million dollars a day) than in the autumn that gave 5.8 a day: the gain follows the prints far from the price, that is how thin the book is, and not the crowd. In those months nothing is lost either: few services, no bad day.
+
 ## Why only people? (after the read, spent autumn)
 Open to everyone, the same order looks better on the public trades (+7.52 dollars a day against +5.07). Make a robot hit it at each jump of Binance larger than our distance within a second, and it loses 7.42 ([pilot](results/everyone.txt)). The trades of the past cannot show that robot: our order was not there.
 
@@ -51,7 +62,7 @@ Lighter still gives its old minutes. With its own closes 60 to 120 seconds after
 ## What could make this wrong
 1. **The weakest link: the loop.** Our order moved in time, day and night. The road takes 0.14 to 0.16 second from the United States (timed on 29 December); the time inside Paradex is unknown, and nobody here has run the robot.
 2. The queue: counted only beyond our price; as frozen, with half of what printed, +1.68; only 2 bp beyond, +1.39.
-3. **The payers are leaving.** People's trades on Paradex, Bitcoin: 285 million dollars a day in November 2025, 39 in March 2026, 2.5 in December; Ether: 76, 13, 1.1. The gain did not fall with them until autumn (fewer rivals near the price), but Ether's months at a steady 300 ms go +112, +77, +42 from October to December 2026. If the venue empties, nothing is left to earn.
+3. **The payers are leaving.** People's trades on Paradex, Bitcoin: 285 million dollars a day in November 2025, 39 in March 2026, 2.5 in December; Ether: 76, 13, 1.1. The gain did not fall with them (it follows the thinness of the book, and May to July 2026 gave almost nothing), but Ether's months at a steady 300 ms go +112, +77, +42 from October to December 2026. If the venue empties, nothing is left to earn.
 4. Ether's 15 December 2026 has no mark in the venue's file: its gain could not be computed and counts as nothing (not in the winter).
 5. Paradex and Lighter do not name France among the excluded countries ([Paradex's list](https://www.paradex.trade/restricted-persons)); no French regulator covers either.
 

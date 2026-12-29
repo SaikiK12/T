@@ -63,14 +63,14 @@ states. This page does not copy changing returns, observation counts or process-
 dashboard/                            10  the Control Room page served by server.ts
   lib/                                 4  TypeScript helpers of the control room
   vendor/                              3  vendored front-end libraries
-docs/                                931  reading guides, rules, method dossiers, reviews and provenance
+docs/                                932  reading guides, rules, method dossiers, reviews and provenance
   archive/                           131  one flat folder of pages no longer maintained, with the old-path table (2026-12-14)
   guides/                             17  reading guides (French and English), the handover, the operator guide, scheduled checks, repo hygiene
   methods/                            17  one dossier per method: definition, variants, lab tests, rungs not climbed
   provenance/                        189  one provenance record per data folder
-  reviews/                           563  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
+  reviews/                           564  dated reviews, reflections and the Haiku room's reports (room_YYYYMMDD/)
 engine/                               12  the Rust qx execution engine
-experiments/                        5626  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
+experiments/                        5628  one folder per lane: PREREG (frozen), FINDINGS, results; index in experiments/README.md
 lab/                                 186  the Python library (`python -m lab`): engines, gates, registry, statistics
 paper_ledger/                         10  live paper bots' runtime state (not evidence before 2026-12-22)
 registry/                             18  rounds, methods, forecasts, lane families, data manifest (append-only journals)
@@ -368,6 +368,7 @@ Read by task, not the whole list.
   - [How to become a hundred times better: my own answer, written before reading the room's (2026-11-25)](docs/archive/x100_20261125.md)
   - [Empirical Proof Ledger: All 26 Previously UNTESTED Methods (M001–M046)](docs/archive/untested_26_empirical_proof_20261208.md)
   - [Self-review 5, 2026-11-30 night: thirteen cycles, three NULLs, and a lab that does not read its own pages](docs/reviews/self_review_20261130.md)
+  - [Self-review 7, 2026-12-29: two of the four leads near a real stake came from a venue's guide, and first gains shrink to a tenth](docs/reviews/self_review_20261229.md)
   - [Self-review 6, 2026-12-09: fifteen decided rounds, no money pass, and most of the yield was in finding my own artefacts](docs/reviews/self_review_20261209.md)
   - [Self-review 4, 2026-11-26: nine cycles, 102 accepted errors, and which way they leaned](docs/reviews/self_review_20261126.md)
   - [Self-review 3, 2026-11-25: the first ten cycles under rule 11 ("reflect more than I produce")](docs/reviews/self_review_20261125.md)

@@ -1,16 +1,16 @@
 {
 "folder": "data/binance_ms3",
-"source": "Binance spot public aggregated trades (data-api.binance.vision/api/v3/aggTrades), BTCUSDT and ETHUSDT, around the seconds R1439 and R1440's past days can use",
-"script": "experiments/people_patient_v1/results/clock.py",
-"recorded_utc": "2026-12-29T15:11:13Z",
+"source": "Binance spot public aggregated trades (data-api.binance.vision/api/v3/aggTrades), BTCUSDT and ETHUSDT, around the seconds R1439, R1440's past days and Bitcoin's April to August replay can use",
+"script": "experiments/people_patient_v1/results/clock.py and spring.py",
+"recorded_utc": "2026-12-29T16:11:26Z",
 "excluded": [],
-"files": 1197,
-"bytes": 81101937,
-"combined_sha256": "d52630e32e15b9d3375da967f4d474e20089aaafcbc3ea63782cbc76501d5d9c",
+"files": 1427,
+"bytes": 89680984,
+"combined_sha256": "80ea2d00d9f4f5ade8426d728870de93979a2c408275beda539adfc75d119ebd",
 "subfolders": {
 ".": {
-"files": 958,
-"bytes": 67134888
+"files": 1188,
+"bytes": 75713935
 },
 "first": {
 "files": 239,
@@ -959,6 +959,1156 @@
 "path": "BTC_2026-03-31.sec",
 "bytes": 604,
 "sha256": "1ae75ab173fb916024499a953ffb693e4193c93e24423e2a425369d350c54dda"
+},
+{
+"path": "BTC_2026-04-01.parquet",
+"bytes": 45450,
+"sha256": "8cbea21511e777e707609acbbcf942c1874619fd673b50743ea9c50a8edc14a0"
+},
+{
+"path": "BTC_2026-04-01.sec",
+"bytes": 24,
+"sha256": "ee22aa7c67b78a92fe2d06c778fda8ae7a4f0dc0ecfae714cdf36937fc0b249b"
+},
+{
+"path": "BTC_2026-04-02.parquet",
+"bytes": 223534,
+"sha256": "7b73f5ecc9dc4f22d11de3e53d8dcfa8025d7b1d8f9745c0ee30151f97ba5dc5"
+},
+{
+"path": "BTC_2026-04-02.sec",
+"bytes": 356,
+"sha256": "28c01ed5f9026a48dceb432e53079dfb3d1017c89fe7734d4f718313e5ad08fd"
+},
+{
+"path": "BTC_2026-04-03.parquet",
+"bytes": 32808,
+"sha256": "04d92fb61ba1bfb6b64d907172cef572f45bbac03c287acc870ba3ea2295d61a"
+},
+{
+"path": "BTC_2026-04-03.sec",
+"bytes": 20,
+"sha256": "caaa008c7b116331795f13c35eaebbaf891b7172e22541c9bf19f49ad8965018"
+},
+{
+"path": "BTC_2026-04-05.parquet",
+"bytes": 48881,
+"sha256": "3a8623de7b5cb378f6897271f0b5102c89fba9a1bb88396f3df18169f3661b21"
+},
+{
+"path": "BTC_2026-04-05.sec",
+"bytes": 28,
+"sha256": "ee33686cf6d973c3408740b5b161093faf4d682845d6e42912b62c3966b78c95"
+},
+{
+"path": "BTC_2026-04-06.parquet",
+"bytes": 54113,
+"sha256": "24be87e6cd49808da454ab0a459e124928a729bee857749378c3eb70e6a6cd6b"
+},
+{
+"path": "BTC_2026-04-06.sec",
+"bytes": 20,
+"sha256": "adaf7e376531764c8dafabe2824d1adca46693ffc1a537dba43b3519a45872bb"
+},
+{
+"path": "BTC_2026-04-07.parquet",
+"bytes": 151468,
+"sha256": "0e5cbf0932a3c05537ff5ec1d536e8d6013f068c12b073ad2dd3a7224e383858"
+},
+{
+"path": "BTC_2026-04-07.sec",
+"bytes": 112,
+"sha256": "49e1154c9b566a6fd3d0d77a9e7ea549c3033648aee3f57b6de8cdfe867163d4"
+},
+{
+"path": "BTC_2026-04-09.parquet",
+"bytes": 81534,
+"sha256": "6d14ff32783e20f3d785f7793dc2f5838b1ed66a2c8f145218d2adc4a22cb743"
+},
+{
+"path": "BTC_2026-04-09.sec",
+"bytes": 20,
+"sha256": "f6ee3cfa0c7491daaa0399ec14c87398ef66b6d0e7db4ade6826c77456f167c8"
+},
+{
+"path": "BTC_2026-04-10.parquet",
+"bytes": 277020,
+"sha256": "67ec2b76de66a5a5ffea3598dcb6b2f7ffb302e9d05397b4cb163ee0c2c9596e"
+},
+{
+"path": "BTC_2026-04-10.sec",
+"bytes": 800,
+"sha256": "38106b333910bcfd2451e9d8eb2df12e433203c1c7308105a33982ae07de49f6"
+},
+{
+"path": "BTC_2026-04-11.parquet",
+"bytes": 39359,
+"sha256": "f86db5bdfc67455ecb84557461f1917b4b2eac13e7dd1640e3651ca016c20f8c"
+},
+{
+"path": "BTC_2026-04-11.sec",
+"bytes": 12,
+"sha256": "e40505db52a6994b2fb32841e7d42d1cdf073443de61fd0986ae23115da6af62"
+},
+{
+"path": "BTC_2026-04-12.parquet",
+"bytes": 528813,
+"sha256": "379ec4c618b9dbd0518a7b056d87e57be62563a0b37347499a674635f4c50cd0"
+},
+{
+"path": "BTC_2026-04-12.sec",
+"bytes": 1496,
+"sha256": "adaf8c58f99408f3496e04577489df0afb6c620ffa55ddb9751839f1a078ffdb"
+},
+{
+"path": "BTC_2026-04-13.parquet",
+"bytes": 183818,
+"sha256": "9c4e06ed122f6fb438a9f7bcd55413226f4e36facbdf2b0605ccd8d25f597214"
+},
+{
+"path": "BTC_2026-04-13.sec",
+"bytes": 228,
+"sha256": "c12affe2ef4a8f38df07986ee19c37ceaaab0b0f17222a2c09f545e8829154c2"
+},
+{
+"path": "BTC_2026-04-14.parquet",
+"bytes": 73202,
+"sha256": "cb1d25d2e47138cc47540b8560995519fa933cc6bad142a154fe6f79472813d9"
+},
+{
+"path": "BTC_2026-04-14.sec",
+"bytes": 32,
+"sha256": "9ecb1a70ae3c62f9ead4999cdc59be1799c1dceceb5992d5183e72b633a933ae"
+},
+{
+"path": "BTC_2026-04-15.parquet",
+"bytes": 47059,
+"sha256": "9a3b63de27642948b24da60f3cc2b4e8f8f621c9d4c83697645151841d3690b1"
+},
+{
+"path": "BTC_2026-04-15.sec",
+"bytes": 20,
+"sha256": "fbdbe9c77d7f1a95f66eac8a3ba415d2400cce0d385d7e19d017cd43e4ccdadc"
+},
+{
+"path": "BTC_2026-04-16.parquet",
+"bytes": 10710,
+"sha256": "bb33831022b40cb32c57e1561900d2bfa15ffbf741fbbab668bade3d279f94ac"
+},
+{
+"path": "BTC_2026-04-16.sec",
+"bytes": 4,
+"sha256": "3650c9eab26379627e32ee455a903cc90c6aa6ae18d531eb0c3be1c0765a0edb"
+},
+{
+"path": "BTC_2026-04-17.parquet",
+"bytes": 221544,
+"sha256": "7f91bd8f89f248eab35fc6c80d934365b40725f51d41401b64683dd582eec925"
+},
+{
+"path": "BTC_2026-04-17.sec",
+"bytes": 228,
+"sha256": "4cd1b569e4f9ecaf76010e00d513805325ad90c0968042c8753f98799435651c"
+},
+{
+"path": "BTC_2026-04-19.parquet",
+"bytes": 24121,
+"sha256": "1716ff1d1a99bd105b531a01effae7b30b9ac8c8fae03ccfffdc16abb89654f0"
+},
+{
+"path": "BTC_2026-04-19.sec",
+"bytes": 8,
+"sha256": "2b4caf1d7469a4fbc9c9969f84be5c96c2293c4fe2fa82dc7163d46558bb4fca"
+},
+{
+"path": "BTC_2026-04-20.parquet",
+"bytes": 74269,
+"sha256": "bb9ee93a0fbabaff5ce55d3d5bf879a71585e40fc47b0a5672c64bfd441c5ef8"
+},
+{
+"path": "BTC_2026-04-20.sec",
+"bytes": 28,
+"sha256": "3a6254268e2f38e007e18ca11ff9f1fdc6bb4215c150136c3787a09fcc039859"
+},
+{
+"path": "BTC_2026-04-21.parquet",
+"bytes": 45914,
+"sha256": "70e924707ed651d8529420b068b9c4890fde0e5e28e4373abf1ed024cbd72da8"
+},
+{
+"path": "BTC_2026-04-21.sec",
+"bytes": 12,
+"sha256": "2c110bf197a4d60b03a7216ecc853c440c18d14fa30f22fd4453daf69e42bda1"
+},
+{
+"path": "BTC_2026-04-22.parquet",
+"bytes": 49323,
+"sha256": "08fae73ff76eb9cc0e2f36a25cea7b8628f292d55c8af06bc2ab73c3f9b8d93c"
+},
+{
+"path": "BTC_2026-04-22.sec",
+"bytes": 12,
+"sha256": "b4fb3e9f3fd8a07ef1857e4df964360ecad40ab475f2c129626a78985254824b"
+},
+{
+"path": "BTC_2026-04-23.parquet",
+"bytes": 102255,
+"sha256": "6ccf014d0b59ed3f06cec2e56e695272888638f6c8cadc263a74be436b6d6220"
+},
+{
+"path": "BTC_2026-04-23.sec",
+"bytes": 100,
+"sha256": "352a5e2a79d00cbaddfefca1e551aed9366f3ab362e7b9083dd1f1dfd2685e7f"
+},
+{
+"path": "BTC_2026-04-24.parquet",
+"bytes": 9450,
+"sha256": "488b2fb0d2d89295853e7fa419f28bee985b8a75473b8290fe33a44cb468269d"
+},
+{
+"path": "BTC_2026-04-24.sec",
+"bytes": 56,
+"sha256": "3983cb19c34d5785d84cf7837ced9bfdf8eb18f425904127cb8a87cd246148e6"
+},
+{
+"path": "BTC_2026-04-25.parquet",
+"bytes": 19365,
+"sha256": "536d56d6fb78e4d74400b4afe39c6cc6f2f6283a114e24bb44236d3fac221cb5"
+},
+{
+"path": "BTC_2026-04-25.sec",
+"bytes": 8,
+"sha256": "c4df76be23de6547e8d5905853cc9c4e2147e84202fe2e5197277c42ff293b37"
+},
+{
+"path": "BTC_2026-04-26.parquet",
+"bytes": 255233,
+"sha256": "edbb0d599e79d46a593f670474f68bb8a0781b7d94cb7bed0dcd7adf95239912"
+},
+{
+"path": "BTC_2026-04-26.sec",
+"bytes": 300,
+"sha256": "1671075e064e3bacabe877f389f19c559ee111fe5de1fbb0f9a6308be020b439"
+},
+{
+"path": "BTC_2026-04-27.parquet",
+"bytes": 80952,
+"sha256": "26dbdbabd6418bf139d3b5401e2d0c298c5f8d1259b27a174c492834a462d1c9"
+},
+{
+"path": "BTC_2026-04-27.sec",
+"bytes": 48,
+"sha256": "adaebefc8659376336cf8f1615f9fa071bef04f6cdc45b4dd5fbd1535c6eab5e"
+},
+{
+"path": "BTC_2026-04-29.parquet",
+"bytes": 98723,
+"sha256": "d50b521f251647b2fd628edc6a63c540c81fb52bc014700c3e5f01c72ef1ae70"
+},
+{
+"path": "BTC_2026-04-29.sec",
+"bytes": 60,
+"sha256": "c2e15eb5eead09c5646f185dc320bfe016459240e82bbba95f6d20448d85dee4"
+},
+{
+"path": "BTC_2026-05-01.parquet",
+"bytes": 546032,
+"sha256": "56e74af60586831ad730ffa8bded090cfd483a51052a4968b0e0405d044ed1ac"
+},
+{
+"path": "BTC_2026-05-01.sec",
+"bytes": 2040,
+"sha256": "5fbea239a5d7820ab6a442e2cd9c94a7e443a4785b65aec4500f578cdd67a79b"
+},
+{
+"path": "BTC_2026-05-02.parquet",
+"bytes": 76824,
+"sha256": "7b973f703abbe75e6f2533a231ca0c02782c5f88ebc2c71ac59aa290f1906a4e"
+},
+{
+"path": "BTC_2026-05-02.sec",
+"bytes": 16,
+"sha256": "2f456125036d9b329c0e08fed2fdea964ec59d141a228f9460181d6057e552d5"
+},
+{
+"path": "BTC_2026-05-03.parquet",
+"bytes": 135593,
+"sha256": "f3d0a68da01836831a977fd6db0b14bdc06e29db4d6477d867d4d72b296e1ab6"
+},
+{
+"path": "BTC_2026-05-03.sec",
+"bytes": 564,
+"sha256": "2bc899acd1dafcfa07d289ae5e135bb001737f5a48ef7a17f462ba8c43587f38"
+},
+{
+"path": "BTC_2026-05-04.parquet",
+"bytes": 369053,
+"sha256": "02b2b4479aefa69df748ab434a4e70e2804271e1e67899573be346994989e2f4"
+},
+{
+"path": "BTC_2026-05-04.sec",
+"bytes": 140,
+"sha256": "8d1e0bc28fc65218420983947a108f72bf969ca380e8f2d2f4c1567e5ab478c7"
+},
+{
+"path": "BTC_2026-05-05.parquet",
+"bytes": 34292,
+"sha256": "4c7c3427e84cf2c37e9d2cb1b7daad3082eba2720b848604735b864db0ed88a2"
+},
+{
+"path": "BTC_2026-05-05.sec",
+"bytes": 16,
+"sha256": "887b78da8843222bf4e21cf45e1cfb056f668ef4cc85ec9ee49270dd6d730196"
+},
+{
+"path": "BTC_2026-05-06.parquet",
+"bytes": 43083,
+"sha256": "9743e840e49e0c8b1a75dcf6af6790104f7913ef03ecf3f7c6395064fcc64f87"
+},
+{
+"path": "BTC_2026-05-06.sec",
+"bytes": 20,
+"sha256": "32b6449c6221839547ad530f4c52a311a1a09e798b1a1a679009f4d98dc37a26"
+},
+{
+"path": "BTC_2026-05-08.parquet",
+"bytes": 15094,
+"sha256": "89a57a760ca864b7bba0b9b7744611f6eb456d6c2f53d1c01cc84c79eabbfca5"
+},
+{
+"path": "BTC_2026-05-08.sec",
+"bytes": 88,
+"sha256": "8e373cac8402a1789bd1c93aa36a02e97aee36f3feda7020844ee1cc71974b59"
+},
+{
+"path": "BTC_2026-05-11.parquet",
+"bytes": 9760,
+"sha256": "f064eabe337a52e0e54cf7eb60b1e5c748d4ee06fdd50d02c9f40b8d2fbbb0eb"
+},
+{
+"path": "BTC_2026-05-11.sec",
+"bytes": 4,
+"sha256": "cadea44816a831c86ca83a6ed252735a81222e823dc3cd24e93e35e3466b8b46"
+},
+{
+"path": "BTC_2026-05-14.parquet",
+"bytes": 22846,
+"sha256": "ffe516470a20644f2217c40d25f82fdf2160dfa24b94ae05074d7f0ad3881909"
+},
+{
+"path": "BTC_2026-05-14.sec",
+"bytes": 4,
+"sha256": "f2c53faf85bc43587cabf49ea38291d517ccea52d95bde7fcd2dea2457c49820"
+},
+{
+"path": "BTC_2026-05-15.parquet",
+"bytes": 13191,
+"sha256": "d9f132683b28294b816a300b269a9ead97404f65063e63fb57e988f78a5e0f54"
+},
+{
+"path": "BTC_2026-05-15.sec",
+"bytes": 8,
+"sha256": "454545f249b28ee54489f9633bf865487c78de2eadfc20c77f36194b193f2d7a"
+},
+{
+"path": "BTC_2026-05-18.parquet",
+"bytes": 30890,
+"sha256": "26e57622477786c5259490dbc9c0235487a17ae6ab5a85b2e1a27aa85b3dec51"
+},
+{
+"path": "BTC_2026-05-18.sec",
+"bytes": 8,
+"sha256": "545caa9fc6a704ac776c506637931d75cab81da1b3320c9f96b2fd11b6be80e0"
+},
+{
+"path": "BTC_2026-05-19.parquet",
+"bytes": 8385,
+"sha256": "f0b37ae9cb91a1ff97be570c903244f620368fc338982e35561f315e42838028"
+},
+{
+"path": "BTC_2026-05-19.sec",
+"bytes": 4,
+"sha256": "5660c08a64eba9d762aace442b11138423767993033faf080f2c2f1236bab3b1"
+},
+{
+"path": "BTC_2026-05-22.parquet",
+"bytes": 60175,
+"sha256": "9889156b754a6e4b715042d282bda7d36b9bf0c2b790fa7cff2eca68767d6869"
+},
+{
+"path": "BTC_2026-05-22.sec",
+"bytes": 12,
+"sha256": "c657ea7bfdd7f929d37f52d87ac92ef1fc683883f2b80ec9521ec8db9b0b1bf5"
+},
+{
+"path": "BTC_2026-05-23.parquet",
+"bytes": 84471,
+"sha256": "057a4f9b8b1ae362ecd72adac3a75992a5b33baee4387693f937b7e46a941ba9"
+},
+{
+"path": "BTC_2026-05-23.sec",
+"bytes": 80,
+"sha256": "1482080eb441efae4237599a12ceb42732b8b985344bc9d10f69199129b29a81"
+},
+{
+"path": "BTC_2026-05-24.parquet",
+"bytes": 93825,
+"sha256": "b2d21c273d57ad99c8b46d56cc5d9bbc30069b34e9effbaf1fa919b5e7c278ea"
+},
+{
+"path": "BTC_2026-05-24.sec",
+"bytes": 80,
+"sha256": "c72fd491e448c3b10a26104168d7672d214abbef4e83086c7455037c1edbb2cf"
+},
+{
+"path": "BTC_2026-05-27.parquet",
+"bytes": 22440,
+"sha256": "361f9a3bfa72e73424e093c6fc619f74b54b85affdc2f334c620f9e82f140f43"
+},
+{
+"path": "BTC_2026-05-27.sec",
+"bytes": 4,
+"sha256": "9da7503b8563e4872e704e09bff60cb71dc3a87d987f06997c6dd844c82f9be1"
+},
+{
+"path": "BTC_2026-05-28.parquet",
+"bytes": 26045,
+"sha256": "d66ce10154224a01d1fc15f271b8dac386e58395dc3bb01c0ef18cf77e50d16d"
+},
+{
+"path": "BTC_2026-05-28.sec",
+"bytes": 8,
+"sha256": "698b37755fbd86f012cc0cc5ed4c82fb8cd37983cf0f1e1bfa31d383ce41e7f1"
+},
+{
+"path": "BTC_2026-05-31.parquet",
+"bytes": 15576,
+"sha256": "8e6c1dcc0ff7eed37221c48d58f6068375961ce019e102e6de10c81f64b36c31"
+},
+{
+"path": "BTC_2026-05-31.sec",
+"bytes": 4,
+"sha256": "be64e920814e244fe8c748313a974f57e72fb77bbd99a075b222b5886a19905a"
+},
+{
+"path": "BTC_2026-06-01.parquet",
+"bytes": 55757,
+"sha256": "0ae711f8ba22e3f15d304c32694097420e837e86c2412ec6baff5969e4ed405c"
+},
+{
+"path": "BTC_2026-06-01.sec",
+"bytes": 12,
+"sha256": "1a0fd54709bd783df4adf336beec2ba2cf6b43982dc4001817e930b11b602acf"
+},
+{
+"path": "BTC_2026-06-02.parquet",
+"bytes": 13428,
+"sha256": "a4f085b4747f9156f6e332960e175ed4c9b37723c0a18efa04a85a3ad815a940"
+},
+{
+"path": "BTC_2026-06-02.sec",
+"bytes": 4,
+"sha256": "f471903ef28eed60b30edac90ca2ca6e86a3807f65ab71f290795ac927ae9149"
+},
+{
+"path": "BTC_2026-06-03.parquet",
+"bytes": 78174,
+"sha256": "4d5fdb599ebc3ef34a682b6c105c4bc4bf06b3d1388a159c51af34420fc9ebed"
+},
+{
+"path": "BTC_2026-06-03.sec",
+"bytes": 48,
+"sha256": "ced7a9a070622664079517812be435225e7c6944cee95aaea5ac19fbe9997053"
+},
+{
+"path": "BTC_2026-06-04.parquet",
+"bytes": 68892,
+"sha256": "465a7f757f79c6ad8178aa0395989b5ae1fce75f7635354c6a36935e50be11b4"
+},
+{
+"path": "BTC_2026-06-04.sec",
+"bytes": 72,
+"sha256": "eb18576e82b492f293d3300902a4e088e78b8ba2c22a4c9cfb56279ca57b25a9"
+},
+{
+"path": "BTC_2026-06-05.parquet",
+"bytes": 51226,
+"sha256": "9a27114215a52dacaa943eba7e139cfe4ddd5af2f854b4881c4d8da3cfbe6401"
+},
+{
+"path": "BTC_2026-06-05.sec",
+"bytes": 24,
+"sha256": "cc160e897ffa27f52c4d7a11d19cc7b3a145230227701bf560c481e738d2484c"
+},
+{
+"path": "BTC_2026-06-06.parquet",
+"bytes": 68149,
+"sha256": "7ae715a7294b9859424c6ba254770fea2d951d4136fd194fe7eab74103a9dfc6"
+},
+{
+"path": "BTC_2026-06-06.sec",
+"bytes": 184,
+"sha256": "42fde3832e52af8a6bd1018a907c705303179062ceaaee412153f90994d0bd4e"
+},
+{
+"path": "BTC_2026-06-07.parquet",
+"bytes": 134907,
+"sha256": "aba47132375d5ff14352540f60656191cefd8bdfcb9929d50b06ae1ebeea0ebc"
+},
+{
+"path": "BTC_2026-06-07.sec",
+"bytes": 60,
+"sha256": "609f4ce52031b42b84f8de69e8275280094a782d74106f94e15ea841b7cb4709"
+},
+{
+"path": "BTC_2026-06-08.parquet",
+"bytes": 29504,
+"sha256": "48a9f29cfb3d1c920cb53f0afac483465a50c38fc0e0689e0384e432955e6042"
+},
+{
+"path": "BTC_2026-06-08.sec",
+"bytes": 8,
+"sha256": "71382d890f947bfffefec59c422d4025a1d0956f55780d6c7d0bea6410775454"
+},
+{
+"path": "BTC_2026-06-09.parquet",
+"bytes": 9418,
+"sha256": "88e549ab63e4d0a920e74aff40e98e40883230ee2058fb96f48592dd0054b068"
+},
+{
+"path": "BTC_2026-06-09.sec",
+"bytes": 4,
+"sha256": "01042756cb05a17c8fb05fa3ecd72a23545d10936eebc22181724bb237511add"
+},
+{
+"path": "BTC_2026-06-10.parquet",
+"bytes": 42061,
+"sha256": "a481652f6488335cfd87d9c34960e266a6b0aeb8e146647c38f3542cb524b844"
+},
+{
+"path": "BTC_2026-06-10.sec",
+"bytes": 12,
+"sha256": "1a0e183355d9f5b0a96fa1f49fed1cd125f18477e4ce38a663033dbf83393b57"
+},
+{
+"path": "BTC_2026-06-11.parquet",
+"bytes": 132024,
+"sha256": "b5dc8d8bb9a8404ccb8cc3aafdd6624cbd6656d539d72ec1a5f128834e9d5a96"
+},
+{
+"path": "BTC_2026-06-11.sec",
+"bytes": 804,
+"sha256": "cb34bb61652d32e2e88bf5d1383f13827df1e0e2df5a074c58d51ee6f2accbe3"
+},
+{
+"path": "BTC_2026-06-12.parquet",
+"bytes": 9583,
+"sha256": "d2ff03f9f87df9308b0c1328a2fb3c840d9e31152b7837cb27dab497978494d2"
+},
+{
+"path": "BTC_2026-06-12.sec",
+"bytes": 4,
+"sha256": "bd8e490fe887d43d8d0a2c84f17f418aff89dccf11f7517dbc6bbc3ef4e7f426"
+},
+{
+"path": "BTC_2026-06-13.parquet",
+"bytes": 35302,
+"sha256": "c58d8c8e56989d70b190f2f8f0f77f0048dc5ace1831f13b42e3b21cf83678c2"
+},
+{
+"path": "BTC_2026-06-13.sec",
+"bytes": 8,
+"sha256": "f671a815e898bf3e9da805a5cdcc4b72e09c19d705e2d51fda1fa1eb66cf41fa"
+},
+{
+"path": "BTC_2026-06-14.parquet",
+"bytes": 54797,
+"sha256": "6769c7c84819d4cb1ab882e5ea37fdba7a6c4ced50c4ca07e69c235f730b5416"
+},
+{
+"path": "BTC_2026-06-14.sec",
+"bytes": 24,
+"sha256": "c03b39ddd6d5765b3311634cd124972a9f565efc671414babe0a7e437036e308"
+},
+{
+"path": "BTC_2026-06-16.parquet",
+"bytes": 15356,
+"sha256": "29491e246c9f052d8dc8cac00400418598bca909218bee2eaf1f81342404c153"
+},
+{
+"path": "BTC_2026-06-16.sec",
+"bytes": 4,
+"sha256": "b0b2cfe7898f0c6f6f10911d35d1656f333c12017f9f8b21bb500bb4a214a9c5"
+},
+{
+"path": "BTC_2026-06-17.parquet",
+"bytes": 134863,
+"sha256": "0753dbb436aad9db2638f6331d7e208b4c9bb4acc6215c3125a29a032e54efc5"
+},
+{
+"path": "BTC_2026-06-17.sec",
+"bytes": 52,
+"sha256": "0f39bd9abef5fb92ebd9516d0b64b6fb7c87a50654665fddad8f9bd976ef2237"
+},
+{
+"path": "BTC_2026-06-18.parquet",
+"bytes": 41650,
+"sha256": "79030f168ee5fda6caedd3a622a0b5d6e8f28bf8858c06098860453ca6ab5ce6"
+},
+{
+"path": "BTC_2026-06-18.sec",
+"bytes": 56,
+"sha256": "fca0a1650b32a7e2fefe2eb81cacf1fc3758307a7319ee955a35cbe6c11ebb47"
+},
+{
+"path": "BTC_2026-06-19.parquet",
+"bytes": 74325,
+"sha256": "4b8c669bc46f212e9fa58690868db051ab26fce3cd9c0a7ddd5b370ad272353e"
+},
+{
+"path": "BTC_2026-06-19.sec",
+"bytes": 532,
+"sha256": "3376fb99db0a5fd5c4534da74259d91c7dbc6c8404eee22583186bc63cf9adf9"
+},
+{
+"path": "BTC_2026-06-20.parquet",
+"bytes": 45892,
+"sha256": "2f2b853b5689dff4be34bb559ab682b01342cccee0513734a15a0c5bd44c7ee7"
+},
+{
+"path": "BTC_2026-06-20.sec",
+"bytes": 100,
+"sha256": "feeb0caab4a206bd712124bc08763f763ca8eb3367934bda699270d5b271878c"
+},
+{
+"path": "BTC_2026-06-21.parquet",
+"bytes": 15890,
+"sha256": "14117a471e4f74df21cf434e97bae2742a2ea36fbd314890263bc602fe0389e7"
+},
+{
+"path": "BTC_2026-06-21.sec",
+"bytes": 4,
+"sha256": "b35c6a0476bb822ac53f9ee557ab41ea4ab9720737e6aa977b8cd1ed7098514b"
+},
+{
+"path": "BTC_2026-06-22.parquet",
+"bytes": 40979,
+"sha256": "e3443dccc707179239b646849949ebe7b730c129905c13bd1a163f4730a9c2d3"
+},
+{
+"path": "BTC_2026-06-22.sec",
+"bytes": 8,
+"sha256": "b7b1546d85dafa7fdade168f09116607a23e8624faa154b01f5805c9b2fa9d04"
+},
+{
+"path": "BTC_2026-06-23.parquet",
+"bytes": 44775,
+"sha256": "cdbdb88fd1b74c935ab7063872c20df4d876be805e2107412b5bf186a9f29e50"
+},
+{
+"path": "BTC_2026-06-23.sec",
+"bytes": 20,
+"sha256": "68060cfa8307f6900e9fe718b41fbe620261f6921c3500e01c6476aad7554fce"
+},
+{
+"path": "BTC_2026-06-24.parquet",
+"bytes": 117661,
+"sha256": "5fb7b84c0c87838e7dcc0a11b0e250741f3e4536764f8cf4a732752988cf624c"
+},
+{
+"path": "BTC_2026-06-24.sec",
+"bytes": 72,
+"sha256": "dcca98e28cbae3221bf80a86408bbc1283c631f3c5614d17fc975a0006dd9aff"
+},
+{
+"path": "BTC_2026-06-25.parquet",
+"bytes": 159064,
+"sha256": "7b9121aeef160499a81e9998d3e02f1cef0e3f243477a729177c871b02f3d6cd"
+},
+{
+"path": "BTC_2026-06-25.sec",
+"bytes": 252,
+"sha256": "6cfb57789f28d600a1e66892d98e12b80daf9bd9820a58b0b65382fcbdc686f5"
+},
+{
+"path": "BTC_2026-06-26.parquet",
+"bytes": 170841,
+"sha256": "a9f10cae726bce72bc607599ad12a2510413f56e6895914905869090a0fc571e"
+},
+{
+"path": "BTC_2026-06-26.sec",
+"bytes": 140,
+"sha256": "ca6d9fa19614bc9cbe821e4aa73ffab4019c5151c8da617620c174fde54a223a"
+},
+{
+"path": "BTC_2026-06-27.parquet",
+"bytes": 21142,
+"sha256": "c5edf7a6c0b5549fdd910d23c761bcf8aad7011bb46188166fda10a1a9ba2fb8"
+},
+{
+"path": "BTC_2026-06-27.sec",
+"bytes": 4,
+"sha256": "0d762103f6dae133c2f7f062a6e15f46a43f1c23d9f2616ca028fde2eeb6e7a3"
+},
+{
+"path": "BTC_2026-06-28.parquet",
+"bytes": 7113,
+"sha256": "e8a3aa8bcef1887615c3c2b4eb6b9d6b0d071099f3b734242bcbd2d7162aa4b7"
+},
+{
+"path": "BTC_2026-06-28.sec",
+"bytes": 4,
+"sha256": "d6edb44dc0d98e0b1fe2b8540415cb3e8f0e2850009cf96d3d4ec73c75f7c57e"
+},
+{
+"path": "BTC_2026-06-29.parquet",
+"bytes": 54305,
+"sha256": "cd3b7f8b5d131e0a7735fb372f8da76c0ee9ecdd301c0858da394875f17c45c4"
+},
+{
+"path": "BTC_2026-06-29.sec",
+"bytes": 36,
+"sha256": "d88ec9db6d64d5ed788f08cc862d640c706f8fb8660f53d909e4261d3fb12b31"
+},
+{
+"path": "BTC_2026-06-30.parquet",
+"bytes": 34505,
+"sha256": "5af2a057ba3a7ae85a68f2baa34e72487cb81dac64eae877a2eb11986d5d8408"
+},
+{
+"path": "BTC_2026-06-30.sec",
+"bytes": 340,
+"sha256": "315c8a5d7470b426303ec603ee7032526cd947a3a0179aa64bbd9905f135306f"
+},
+{
+"path": "BTC_2026-07-01.parquet",
+"bytes": 89738,
+"sha256": "7ac3fdfdc5a46d2ba1175853004d6c267ca4d5c6e6017a3e8293e654cf173475"
+},
+{
+"path": "BTC_2026-07-01.sec",
+"bytes": 36,
+"sha256": "7110143184052ccc9585067dcb11f45b31f67f366fbcdf67b89b579a0ea838b5"
+},
+{
+"path": "BTC_2026-07-02.parquet",
+"bytes": 27726,
+"sha256": "a4adf9811035e97ac1fb3a74490379fbaa428dd5f30e09e1cc3657bf3b0d61f5"
+},
+{
+"path": "BTC_2026-07-02.sec",
+"bytes": 8,
+"sha256": "f9271af92c2dda3bfded0d462eefa88e3fa56800691333a1175c7fd0b5a7556c"
+},
+{
+"path": "BTC_2026-07-03.parquet",
+"bytes": 38108,
+"sha256": "09d56d00f769751c612bba2ff8d44cefb8c6e92fa5977e694267a4260db679b4"
+},
+{
+"path": "BTC_2026-07-03.sec",
+"bytes": 48,
+"sha256": "c72bab007bad8ba4ad144feef072f97e574524cc713cb4ca686a97eb370cea0c"
+},
+{
+"path": "BTC_2026-07-05.parquet",
+"bytes": 65082,
+"sha256": "f09612289fafda9d730cb55019bd50272f565febb80e66e4405dc6fb1e608592"
+},
+{
+"path": "BTC_2026-07-05.sec",
+"bytes": 48,
+"sha256": "cf897e45ef8e46886f5ea36135389a698884b929832bc22bec992640465c8c10"
+},
+{
+"path": "BTC_2026-07-06.parquet",
+"bytes": 90059,
+"sha256": "b9e126d2a1a58834427c61d5d8befe1f83352afe49a0cb0ec6cf217a9852bbe9"
+},
+{
+"path": "BTC_2026-07-06.sec",
+"bytes": 148,
+"sha256": "62f91f25674bf8576fe12dd0deb2b8a860a453287fd37b3b534ccdfee7c092bb"
+},
+{
+"path": "BTC_2026-07-09.parquet",
+"bytes": 79308,
+"sha256": "9ff45c29f5a1f3b1c67f54116fcd9683629d33472dfb4b0f3321ba66591e0f03"
+},
+{
+"path": "BTC_2026-07-09.sec",
+"bytes": 80,
+"sha256": "f384f4e15b30f009fe3de474a1cf92245ca0d40d14e9a9cd9de6f0af961e29bd"
+},
+{
+"path": "BTC_2026-07-10.parquet",
+"bytes": 117606,
+"sha256": "ed308994d639d3005d379d99e9fe98772d497fafa229f4219f9c3ae7f1ccd193"
+},
+{
+"path": "BTC_2026-07-10.sec",
+"bytes": 92,
+"sha256": "2ad3cfc0ab827a1609a0a6b0a7049651722774fa7d8e069a7ad81cfba531dc79"
+},
+{
+"path": "BTC_2026-07-11.parquet",
+"bytes": 19101,
+"sha256": "a39ba266c4164f7dcc1ae57147149cdee9b9ad12b51f7aec93961ffc74376cfe"
+},
+{
+"path": "BTC_2026-07-11.sec",
+"bytes": 8,
+"sha256": "000ab8d5bd1dc9269d10d88ca86bab9d26dbc1c045f456cb1a96c3487089ee41"
+},
+{
+"path": "BTC_2026-07-13.parquet",
+"bytes": 46957,
+"sha256": "7508122ad89739b8e628d741b8235651dcf9c983b8366c86827c30675f81dd4e"
+},
+{
+"path": "BTC_2026-07-13.sec",
+"bytes": 32,
+"sha256": "674cb052294c4dd4dd217672969d2b6aa7ae556b5b699895acc0fd44ee24f158"
+},
+{
+"path": "BTC_2026-07-14.parquet",
+"bytes": 27602,
+"sha256": "9bc4e437c78016560fdff1366f542eb019fab37532fc183cebb8546e32856802"
+},
+{
+"path": "BTC_2026-07-14.sec",
+"bytes": 4,
+"sha256": "606aecc5f541ab44ceb02db4f2ca89495ebbbefceaa692c089d67ac6425d7f34"
+},
+{
+"path": "BTC_2026-07-15.parquet",
+"bytes": 17206,
+"sha256": "7fee049418286f7d9450022bcd3e810cca5d72485b98cccaf37f711d0471a183"
+},
+{
+"path": "BTC_2026-07-15.sec",
+"bytes": 4,
+"sha256": "42824d724bf9a4c736232b252114293d76f6206f211a1167e4420ba47774bd50"
+},
+{
+"path": "BTC_2026-07-16.parquet",
+"bytes": 31208,
+"sha256": "c4e912813fbb41833be8b4fe4d9e3fd177608df31c6af7372ab89e3e5725136c"
+},
+{
+"path": "BTC_2026-07-16.sec",
+"bytes": 12,
+"sha256": "d8a7690383392369de5bcb39b694d382ec507ebfc12c2a126b4ce3b294bd7561"
+},
+{
+"path": "BTC_2026-07-18.parquet",
+"bytes": 19067,
+"sha256": "35106a4f1199d31fbdb173512885fef543d382cbb317a862d6e98ca14ca772bb"
+},
+{
+"path": "BTC_2026-07-18.sec",
+"bytes": 16,
+"sha256": "b1831f7b89d97fb65379a106d492b0ccaff60df65b483bbc71b1d48173c831d9"
+},
+{
+"path": "BTC_2026-07-21.parquet",
+"bytes": 62308,
+"sha256": "a0fb2469da9624f88eacd8e352a7823f3ec463d41c677c61cad19569a659beca"
+},
+{
+"path": "BTC_2026-07-21.sec",
+"bytes": 8,
+"sha256": "ceae939760ff416f5e43ffda85d73f61ea1efd109d88549e23b60d12c75e0525"
+},
+{
+"path": "BTC_2026-07-23.parquet",
+"bytes": 29438,
+"sha256": "252c13e126172a20f7a4590b823dc65329a8bb9bdd745bc815d049664a04544b"
+},
+{
+"path": "BTC_2026-07-23.sec",
+"bytes": 4,
+"sha256": "da8bef73f235c64d5d9e6cc3bdb94be52e22925de994dc089547d14e5ebec1ea"
+},
+{
+"path": "BTC_2026-07-26.parquet",
+"bytes": 20132,
+"sha256": "79e983e319b02b63de41806ddca66df435d3c1e45d834cee03bd7b6fe534800c"
+},
+{
+"path": "BTC_2026-07-26.sec",
+"bytes": 4,
+"sha256": "74ef79146d8d492d1c9b866028a3dddd8b32a9f7866291359834d930b6867dae"
+},
+{
+"path": "BTC_2026-07-27.parquet",
+"bytes": 27369,
+"sha256": "94860382daf664aa2b6544d518a708536a7d6aa4c647d6adbea8c6a41e0d29e4"
+},
+{
+"path": "BTC_2026-07-27.sec",
+"bytes": 4,
+"sha256": "dd7a92cae2daf3337f02c4bf94f7755cae3db8a566ff842e16880f3a7bd8639d"
+},
+{
+"path": "BTC_2026-07-28.parquet",
+"bytes": 29039,
+"sha256": "c391aaba0ca0fd4f1f2efc7fb411cce31c33625f682dc1b56bcaa51cbabae5a8"
+},
+{
+"path": "BTC_2026-07-28.sec",
+"bytes": 8,
+"sha256": "9ad47f981607bc87ed77fa21ba3da33bc4bdfff9acbde369e614ed3c73008599"
+},
+{
+"path": "BTC_2026-07-29.parquet",
+"bytes": 38459,
+"sha256": "0cba48238679c813823de1bbf873bfd1c6fa137a0e75813ec516ed1ec9d00595"
+},
+{
+"path": "BTC_2026-07-29.sec",
+"bytes": 8,
+"sha256": "63df7fd6ec28e73fddf7505eaa6823f6a72bccbd62846d024ab4a662c1f07524"
+},
+{
+"path": "BTC_2026-07-30.parquet",
+"bytes": 33178,
+"sha256": "341dec236fabe31d248b978b8d09a9eec3dc7078e5f513617f0b9076de657b47"
+},
+{
+"path": "BTC_2026-07-30.sec",
+"bytes": 8,
+"sha256": "6993b9efd5bf901730491d8fcd2078de4579bb2294e86ac0cc655e5c10bf4230"
+},
+{
+"path": "BTC_2026-07-31.parquet",
+"bytes": 38279,
+"sha256": "9435299b3f5144f37b49bebe221443e2551f60ad34297806e737482b3a812805"
+},
+{
+"path": "BTC_2026-07-31.sec",
+"bytes": 48,
+"sha256": "cff91afddf2dd53decf1df0af264d608ae945af96f1c1b475285fe46cb3122eb"
+},
+{
+"path": "BTC_2026-08-01.parquet",
+"bytes": 27146,
+"sha256": "f86c5b40da727dac42e32b142e43e82dd6944aa7e84463d1e6e6a079ada5a37b"
+},
+{
+"path": "BTC_2026-08-01.sec",
+"bytes": 4,
+"sha256": "e8ac449a612fdbcfc7771024d1104db279ee18c8395d4cf10b7b6e93c4104c86"
+},
+{
+"path": "BTC_2026-08-03.parquet",
+"bytes": 15518,
+"sha256": "73ddee151b166def7d895d4179c3d4ef608a1153d21b0796e26a811f1edf68d0"
+},
+{
+"path": "BTC_2026-08-03.sec",
+"bytes": 4,
+"sha256": "bfdb15cb26b9c942a2e3c5db68cfb2a4f5768b8fe5957af9142a57171b6c0518"
+},
+{
+"path": "BTC_2026-08-05.parquet",
+"bytes": 12080,
+"sha256": "452182a9825dfa08b36384e80a819dac880ae9085c3dca7703c3bae33aff60c6"
+},
+{
+"path": "BTC_2026-08-05.sec",
+"bytes": 4,
+"sha256": "accb44cfa84e4f8f79f21197b52ee3e595136fa2ac77273c6bc739febb603b00"
+},
+{
+"path": "BTC_2026-08-07.parquet",
+"bytes": 8430,
+"sha256": "8df0bab46eddab66a61a80190ce051b8637846cda3380f48bcec92f794d754ed"
+},
+{
+"path": "BTC_2026-08-07.sec",
+"bytes": 4,
+"sha256": "9b527f9bf80414ea3086a7a72416d87cd13a82767b770cb4f403bf7e8e92e2d4"
+},
+{
+"path": "BTC_2026-08-09.parquet",
+"bytes": 39674,
+"sha256": "dd035b92766e013892eb7a937f702c645a84aaa4b16b06541428ef0a717c3dcb"
+},
+{
+"path": "BTC_2026-08-09.sec",
+"bytes": 20,
+"sha256": "6fb51d804e452d44ac4a11971073451bc234be27ae1460d323c0c9b58faad299"
+},
+{
+"path": "BTC_2026-08-11.parquet",
+"bytes": 52503,
+"sha256": "fbf543b7e89e7150f4af4175cf446be8ed3fbf2f96ed8d56ad97fe522b9425fa"
+},
+{
+"path": "BTC_2026-08-11.sec",
+"bytes": 40,
+"sha256": "c1152de818f2c693e5276bb495d57ff92ed8d7134acc87a2f4ad86ad359adb40"
+},
+{
+"path": "BTC_2026-08-13.parquet",
+"bytes": 29322,
+"sha256": "bbe27db77a7ee7a5bb4b32bbb38a4be8ff8f5138911e8922b4caa4589eb071df"
+},
+{
+"path": "BTC_2026-08-13.sec",
+"bytes": 4,
+"sha256": "517a8462a7981f9c32f1778fd21d4df86bad46338e8d123135ff075e68823f85"
+},
+{
+"path": "BTC_2026-08-14.parquet",
+"bytes": 14505,
+"sha256": "a822349bd4594c92a33730957b083da177914aceda509876b993e8bc647d8803"
+},
+{
+"path": "BTC_2026-08-14.sec",
+"bytes": 4,
+"sha256": "c9de64e3fda373a64e1f180d320091a1554ba1ef8ef2683de27caf0ecd3e2c70"
+},
+{
+"path": "BTC_2026-08-16.parquet",
+"bytes": 14854,
+"sha256": "de007c176047300b82814acba18e054880b83508b2d36dc254b81c1711a36a07"
+},
+{
+"path": "BTC_2026-08-16.sec",
+"bytes": 4,
+"sha256": "49089dc4e0095d480442a08048402fc5875908576d1cfc04364a3f1ea4f6dcab"
+},
+{
+"path": "BTC_2026-08-17.parquet",
+"bytes": 26106,
+"sha256": "28c5251230e953721762d6bbb66248aa1e2ac0a85e1804adae48b879914bd334"
+},
+{
+"path": "BTC_2026-08-17.sec",
+"bytes": 4,
+"sha256": "ec2b7b6df9b16751cb9a1ebd5cb7a2b05dd1cf6ee61ba76c5c3c32c4c6e70ec9"
+},
+{
+"path": "BTC_2026-08-18.parquet",
+"bytes": 37887,
+"sha256": "79ec5199eb59256fd6895dfc1cce69b6e47c7fd2a93815dba345e9d30a4bb747"
+},
+{
+"path": "BTC_2026-08-18.sec",
+"bytes": 148,
+"sha256": "54400a541730135ddd301bf23be3ca0cc15e229373dddfd967ab6d837d968292"
+},
+{
+"path": "BTC_2026-08-19.parquet",
+"bytes": 398556,
+"sha256": "7ebaa2f4e719963dd62f516d557b07357ac13c88eef31c05ed7cba3c4f1e9ef8"
+},
+{
+"path": "BTC_2026-08-19.sec",
+"bytes": 92,
+"sha256": "034dc7850ed8fa6873adc47e99e9841c5ed5bc6e39dda3e744e8fac9f5d624cb"
+},
+{
+"path": "BTC_2026-08-20.parquet",
+"bytes": 38926,
+"sha256": "f3af620929456e644587ffaea822107dfc85eacfd7c6a24c6f4e99210d13534b"
+},
+{
+"path": "BTC_2026-08-20.sec",
+"bytes": 80,
+"sha256": "acaa076ad65200ad219f05b8ff7af79c1e2cc28c58c94704a09f4d3313da4a2a"
+},
+{
+"path": "BTC_2026-08-21.parquet",
+"bytes": 152611,
+"sha256": "950fd03eb6e43b39dcfdc15721860df22a2d1e56170faf62d0b17f2d51f8439b"
+},
+{
+"path": "BTC_2026-08-21.sec",
+"bytes": 144,
+"sha256": "229eb57489e8e7635f01dbcc2bda24d1cb7ff0cadf77c911568165390f334376"
+},
+{
+"path": "BTC_2026-08-22.parquet",
+"bytes": 14408,
+"sha256": "b15e1ef2ba25b2555306e7e2380c5afb9bf92df8216381f863985179c3c01c9d"
+},
+{
+"path": "BTC_2026-08-22.sec",
+"bytes": 4,
+"sha256": "e4e9561eeef8f5a66d95dbf5ca7e891f8fc0764f1ad136a362169d76bcb52008"
+},
+{
+"path": "BTC_2026-08-23.parquet",
+"bytes": 99813,
+"sha256": "c3d560f203d3fcb1ab4f6c37f407a16254c66f7764c2e267e0b7817b40e92606"
+},
+{
+"path": "BTC_2026-08-23.sec",
+"bytes": 64,
+"sha256": "aba96c266b58efd78df994e793116623ef9b57871c83b33ec63ad2b7bcfc223f"
+},
+{
+"path": "BTC_2026-08-24.parquet",
+"bytes": 66971,
+"sha256": "bc4535fea556ab50862e8dc95c7675007fa38fe18edc7ad103101ac8e12e4046"
+},
+{
+"path": "BTC_2026-08-24.sec",
+"bytes": 28,
+"sha256": "8a2ba6f203896d03fcc085497d43d6ca46ed963bcc81318014b6f1c5691a8d0e"
+},
+{
+"path": "BTC_2026-08-25.parquet",
+"bytes": 286440,
+"sha256": "3b559bf9f4b54c5f80e2bb05c4df4640d85f0017736c795449de829b0f649d5c"
+},
+{
+"path": "BTC_2026-08-25.sec",
+"bytes": 324,
+"sha256": "2f9d6bf539cf2a76e42d47ad253d7d932d1cd4e9e001bd1cad3ab783d776c4cd"
+},
+{
+"path": "BTC_2026-08-27.parquet",
+"bytes": 48233,
+"sha256": "bfe729701ce1ae873622a46ed4e69e04af6da205808e09c6530996fe5c49d54a"
+},
+{
+"path": "BTC_2026-08-27.sec",
+"bytes": 8,
+"sha256": "f1f4512cb1332abda805fa18b4c597daa1254c4607d79928256d60396cfc3443"
+},
+{
+"path": "BTC_2026-08-28.parquet",
+"bytes": 62098,
+"sha256": "8c40cafa683f9b902a2374e2ae91b434bcc35150b108fd856d2b9e464eeee485"
+},
+{
+"path": "BTC_2026-08-28.sec",
+"bytes": 12,
+"sha256": "c207cbc8a7087c6faa60baf635e1b6196360fb12f0b6a8ef46292b1b700abe57"
+},
+{
+"path": "BTC_2026-08-29.parquet",
+"bytes": 7162,
+"sha256": "ad0de73c539a09d4eafb1877ddfda1989c1149bd72a321615ea0586bbd597e1f"
+},
+{
+"path": "BTC_2026-08-29.sec",
+"bytes": 24,
+"sha256": "d90d68bdaa61e49629aec2c9b4182b697183b808287a0ac659fdcb388dc3e7a2"
+},
+{
+"path": "BTC_2026-08-30.parquet",
+"bytes": 19082,
+"sha256": "a3defc2201fa4d73b5970842c86456767359556fbeb87b356d1beed858376e0b"
+},
+{
+"path": "BTC_2026-08-30.sec",
+"bytes": 4,
+"sha256": "417c7504eeaac6c5c998e320426efbf47383a8bf015476775aac111685530d4e"
 },
 {
 "path": "BTC_2026-10-02.parquet",

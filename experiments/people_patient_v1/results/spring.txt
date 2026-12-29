@@ -1,0 +1,18 @@
+== Bitcoin, 1 April to 31 August 2026, 153 days, copy of Binance whole, 100 services at 300 ms, people 3.9 million dollars a day, days without a mark for over an hour 1
+price 0 to 1 s old: +0.17 dollars a day, t +1.74, days won 17%, worst -5.7, best +6.1, without the five best +0.03 | by month +23 +4 -1 -4 +4
+300 ms: +0.25 dollars a day, t +2.45, days won 15%, worst -7.5, best +6.1, without the five best +0.10 | by month +27 +9 -3 -0 +6
+500 ms: +0.13 dollars a day, t +1.02, days won 15%, worst -8.7, best +6.1, without the five best -0.03 | by month +29 -4 -9 -3 +6
+1000 ms: -0.11 dollars a day, t -0.64, days won 17%, worst -15.4, best +6.5, without the five best -0.27 | by month +29 -12 -13 -18 -2
+300 ms, hedge at 5 bp: +0.05 dollars a day, t +0.54, days won 13%, worst -9.0, best +4.5, without the five best -0.05 | by month +14 +4 -9 -0 -1
+== Ether (already in the table by age, April to December together), 1 April to 31 August 2026, 153 days, copy of Binance whole, 227 services at 300 ms, people 4.2 million dollars a day, days without a mark for over an hour 1
+price 0 to 1 s old: +0.73 dollars a day, t +2.45, days won 22%, worst -5.6, best +22.1, without the five best +0.16 | by month +44 -2 -8 -5 +82
+300 ms: +1.12 dollars a day, t +3.53, days won 21%, worst -4.6, best +25.1, without the five best +0.49 | by month +49 +0 +10 +2 +109
+500 ms: +0.93 dollars a day, t +3.02, days won 21%, worst -6.0, best +23.2, without the five best +0.33 | by month +52 +1 +2 -5 +93
+1000 ms: +0.32 dollars a day, t +1.01, days won 23%, worst -9.2, best +20.8, without the five best -0.22 | by month +30 -7 -19 -18 +62
+300 ms, hedge at 5 bp: +0.48 dollars a day, t +2.54, days won 16%, worst -6.2, best +13.8, without the five best +0.14 | by month +30 +0 +1 -4 +47
+== Both, 1 April to 31 August 2026, 153 days, copy of Binance whole, 327 services at 300 ms, people 8.1 million dollars a day, days without a mark for over an hour 2
+price 0 to 1 s old: +0.90 dollars a day, t +2.61, days won 31%, worst -8.8, best +27.6, without the five best +0.27 | by month +68 +2 -9 -9 +86
+300 ms: +1.37 dollars a day, t +3.81, days won 28%, worst -9.2, best +29.3, without the five best +0.69 | by month +76 +9 +7 +2 +115
+500 ms: +1.07 dollars a day, t +2.83, days won 29%, worst -10.7, best +29.4, without the five best +0.39 | by month +81 -2 -7 -8 +99
+1000 ms: +0.21 dollars a day, t +0.53, days won 31%, worst -15.5, best +22.5, without the five best -0.38 | by month +59 -20 -31 -36 +60
+300 ms, hedge at 5 bp: +0.53 dollars a day, t +2.23, days won 23%, worst -13.5, best +16.2, without the five best +0.15 | by month +44 +4 -8 -4 +46

@@ -368,6 +368,7 @@ not to add process.
    kept so my choices can be scored against a naive pick later. A due read (a frozen date) is an obligation, not a
    choice. The table opens with what those who succeed do, what separates us from them (cost, speed, access, number of bets) and the cheapest thing that removes it; when a cost falls, with every
    idea that costs had killed, its gain before costs in the last year beside the new cost, **and beside the cost of trading it less often** (L149: a hedge once a day instead of every hour; a slow rhythm is read at all its starting hours) (L148: I tested a fading idea while R300, which never faded, was in the same table). Then (one sentence, written down):
+   - **Before any price idea, one rule of service nobody here has read:** who may trade with whom, who waits, who is served first, who takes over whom. Two of the four leads near a stake came from there, in two days ([self-review 7](docs/reviews/self_review_20261229.md)).
    - Name the binding constraint: data, cost, supply of chances, access, time to evidence, or an idea. Beside it, one limit that is only mine (a size, a kind of order, a slow clock, one account per leg) and what it would take to measure it (L152: at the owner's 50 dollars a leg the carry book costs half of what the lab had charged).
    - Pick the work that moves it.
    - Pick a lens from the list below that I did not use last session.
@@ -384,85 +385,35 @@ not to add process.
      fade; the full regression predicts a continuation).
    - One mini-card per claim ([reading protocol](research/intake/reading_protocol.md)).
    - When a book is the answer, read the whole chapter, from a legal copy only.
-4. **Make.** Turn the reading into a test, a tool or a measurement in the same session.
-   - Before the freeze, count the supply of chances per year, not only in total.
-   - Save each book's daily position by coin, not only its summary, so its trades can be netted with other signals
-     later. A signal is judged alone, but the field trades signals together, and their trades cancel: a mix trades
-     about 1/√K as much (DeMiguel et al. 2020). The lab netted signals only twice, in R186 and R187 (L075).
-   - Before the freeze, write the break-even: expected edge per trade against cost per trade. If it is thin, fit
-     the rule to the edge or skip the trial. The cost comes from the venue's own past books, asked for before any wait or recorder; set against the gain already read elsewhere, it can stop a lead with
-     its prices still unread (L164: Kraken gives its book at five minutes since each contract began).
-   - Before the freeze, write the power: the expected t (or crossing day) at each look. Under about 50% by the last
-     look, change the rule or the horizon. Several weak books whose weeks are not linked are asked as one
-     sum, at shares fixed before: its error is smaller than any part's (L153). The same holds for any money threshold a read will be compared with: write
-     the read's standard error beside it (L086: a 5.55% bar against a 30-day read whose SE is 9.5 points). The power
-     simulation calls the runner's own decision code, so it sizes the decision as written (self-review 6), and it starts
-     where the read starts: the book opened on day 1, with every charge and default the code applies (L125: a promised
-     power of 0.67 was 0.03). For a test across markets, its error is read on the real gains with signs drawn at random by month and by market, before the answer is seen: markets differ for good, made-up ones do not (L132: 68% and 93% were 25% and 29%). For a
-     payoff with rare large losses, a resampling test cannot see losses its sample lacks (L101: a bootstrap passed
-     41% at the bar). Every guard and every threshold states its blind zone before the freeze: the errors it cannot
-     see, the false alarms it can raise, and the results it can never return (L104: a unit gate blind below 10⁷, and
-     a null whose q95 sat on the promise, so PROMISING was out of reach). A guard's false-alarm rate is simulated with
-     dependence one level above the level it blocks on (trades in days in weeks), and the forecast takes its α from
-     that simulation (L118: a day-blocked flip written at 1.25% ran at 8% under a weekly shock; third time, after L101
-     and L104).
-   - A rule with a barrier (a daily loss limit, a liquidation, a stop) is played on the path inside the day, on hourly or finer highs and lows, never on closes: a prop-firm ticket that
-     passed 6 times in 10 on closes gave one reward in 7 on hours. A trend's result also gives its figure one day late and once a week (L129).
-   - When the mechanism fixes its own size (a Fermi from measured inputs), one trial tests that size, not zero: it has
-     more power and can reject a story that a sign test cannot (L079).
-   - A judgment test (mine or a model's) is scored against the plain rule it approximates, with the contrast frozen in
-     a form valid under the null. A test dropped for a technical flaw is rebuilt, not removed (L121: R563 dropped its
-     momentum contrast, and my calls could not be told from 7-day momentum). The same for a fitted rule or a formula, before its
-     cause is named: R565's calculation and CEQ3's option added nothing over a plain threshold and a straight line. The cause read
-     after a verdict is a hypothesis: it goes to fresh data the same day where there is any (L124).
-   - For a design gap, the sign comes from the design (long the floorless venue), never from a short window, but only
-     once the term the design leaves out (each venue's premium) is measured on open data over the same calendar as the
-     test. On stock perps, Kraken's premium changed sign in July 2026 (L093, L094). Check where each venue's day starts before trusting a loader. A file's
-     clock can change midway: read the opening burst year by year in the weeks when Europe and New York disagree (L128).
-   - **A data field means what the venue's raw records say, checked once before a rule reads it** (L088, the second
-     loader convention after the day start). Kraken's and MEXC's candles open at the previous close, so a fill, touch
-     or stop rule on high and low credited trades from before the order in R513, R543 and R514. Compare one window of
-     candles with the venue's raw trades before a rule uses them. A thin pair's close is its last trade, at the bid
-     during a discount: half of an LST rule's gross was that spread (L098). Fill at the next opposite-side trade. A candle's fills that real trades did not meet may be its best ones (L178, two weeks of July: +334 bp against +54; on shares +98 against +41, not established): a waiting order judged on candles is also given with that stress. The tape has the opposite blind spot too: it never shows the robot my own stale order would have drawn (L183: +7.52 dollars a day became −7.42 once each jump beyond our distance hit us).
-     Two equal rows can both be real: before a double is dropped the page says why it cannot be, and the dollars are counted with and without (L179: equal shares of one lot, 324,000 dollars became 38,000).
-     A bar is not a trade: a halted contract prints flat bars with zero volume, so "alive" reads traded volume (L121).
-     A closed or replaced contract keeps a last print, and a pool its last state, that nobody could sell at (L176: +140 bp became +7 once counted in dollars really exchanged): a small-coin book also gives its yield without the
-     trades whose legs parted by more than half (L124).
-     A unit is such a field too: measure it per instrument against an anchor (a price at entry), never from a
-     decimals field alone, and run the frozen command once on one instrument of every type first (L103: my decimals
-     fix of R549 valued two normalised contracts at zero). Every harness that certifies a runner first returns an
-     answer known in advance: a wrapper reproduces the runner's published numbers (L118), a rule filled on highs and lows says no on made-up prices without any return (L173: real bars with their direction drawn at random said yes 46% of the time), a mutation check passes the
-     unmutated copy and catches a planted break (L161), a power simulation matches one scenario computed by hand (L122: my mutation check counted import
-     failures as kills, and my simulated 5-minute marks drifted after day 1). Before a run-once freeze, mutate each
-     formula line of the runner once on a scratch copy (a sign, a cost term, a boundary); a mutation the tests pass
-     gets a hand-computed test (L116: 9 of 11 passed R557's first suite). A program that will be read months later is also walked through its life:
-     the recorder stops, a file is missing, a run fails and is started again, the month ends, each word of the look before (L162). Then a reader who has only the protocol writes the rule again and runs it on the learning
-     years: tests check the code against my reading, this checks the words (L143: the cost tested on the evening before or on the close decided R582's word).
-     Any term of the measure prints, before the freeze, the size of what it adds on the real data, without its sign, largest first (L145: a grouping of 100 shares came out as a gain).
-   - **Forecast before the freeze (Ioannidis).** Write the family's pass share (`scripts/base_rates.py`), the prior,
-     the power and P(PASS) = π·power + (1 − π)·α in the PREREG.
-     - Outside carry, past passes rarely survived confirmation (0% in charts, options, micro and portfolio), so the
-       prior there is low.
-     - A published rule reproduced on its own years is not evidence for the next ones: only its years after the paper, or
-       markets it does not show, are (R572: t 3.4 on 14 years, then −3.3 bp a day; L128).
-     - A rule moved to another market is piloted unchanged: each setting chosen there is a try and stays out of the forecast (L174: t 3.5 with
-       my settings, 1.5 with the parent's, −0.4 on fresh nights).
-     - Under about 10%, write why the test is still worth a cycle. R528 would have read about 5-10%.
-     - Every written probability goes into `registry/forecasts.csv` the same hour, and `scripts/score_forecasts.py`
-       scores it. A P(PASS) above the family's base rate names the one piece of evidence that lifts it. At n 90
-       (2026-12-22) the ledger is calibrated: Brier 0.169 against 0.237 leave-one-out; bins 0.12, 0.45 and 0.72 came
-       true 0.14, 0.40 and 0.74 of the time (at n 7 nothing was established; L056, L057).
-   - **Pre-mortem before the freeze.** Write five lines: "it failed because…". If a reason is likely, fix the design.
-     Four of my five FAILs in R507-R525 were foreseeable this way.
-   - A page that leans on another lane, or on a venue's hours, first reads that lane's stop clauses against the venue's list of changes since it began (L165: R1415 was frozen two weeks after
-     its parent's clause had been set off); every live lane is checked this way once a month. A round's "nothing" is written with its table by unit (coin, contract, pair), each unit's t against
-     the number of units: R464's sum hid copper, 16 week-ends of 16, for six weeks (L165); an average order under its fee hid 54 contracts over it (L181).
-   - Then freeze with `scripts/freeze_lane.py`, which stops on a failing test (L156: R1403 was frozen on one), run once, and read the by-year table before the headline, with the best year's share of the total:
-     a count of years ahead cannot see one year carrying the result (L077). The same holds for any unit: every share or
-     total gives its largest unit's share (account, coin, day) and the result without it (L119: two accounts made 29%
-     of a "class" result), and a figure read without its largest units is also given with them (L147: a fifth of a gap became four fifths). When the class is a crowd, the word itself must hold without its five largest, and each word for a size names the columns it leaves out (L177: a "small" account had 2.7 million in another drawer).
-   - Report costs at 1x/2x/3x, and compare with cash.
-   - A null goes in with the same care as a hit.
+4. **Make.** Turn the reading into a test, a tool or a measurement in the same session. The list below is read before each freeze; the lesson beside a line tells its story.
+   - **Is it worth it?**
+     - Count the chances a year, not only in total. Write the expected gain and the cost of one trade; if it is thin, fit the rule to the gain or skip. The cost comes from the venue's own past books, asked for first (L164: Kraken gives its book at five minutes since each contract began).
+     - A page that leans on another lane, or on a venue's hours, first reads that lane's stop clauses against the venue's list of changes; every live lane once a month (L165).
+     - When the mechanism fixes its own size, one trial tests that size, not zero (L079).
+     - Save each book's daily position by coin: signals traded together cancel part of their trades, about 1/√K (DeMiguel et al. 2020; L075).
+   - **What does each number mean?** A field means what the venue's raw records say, checked once before a rule reads it; one window of candles is compared with the raw trades.
+     - Prices: Kraken's, MEXC's and Lighter's candles open at the previous close (L088). A thin pair's close is its last trade, at the bid during a discount: fill at the next opposite trade (L098). A closed contract or a pool shows a last price nobody could sell at: also give the result in dollars really exchanged, and without the trades whose legs parted by more than half (L124, L176). A bar is not a trade: "alive" reads volume (L121).
+     - Waiting orders: the fills a candle invents may be its best ones (L178: +334 bp against +54). The tape hides the opposite, the robot my own stale order would have drawn (L183: +7.52 dollars a day became −7.42). Both stresses are given.
+     - Units: per instrument, against an anchor, never from a decimals field alone; the frozen command is run once on one instrument of each type (L103). Two equal rows can both be real (L179).
+     - Clocks: where each venue's day starts; a file's clock can change midway (L128). A price has an age, written in ms (L182).
+     - A gap due to a design takes its sign from the design, never from a short window, once the term it leaves out (each venue's premium) is measured on the test's own calendar (L093, L094).
+   - **Can it answer?** Write the expected t at each look; under about 50% of power by the last one, change the rule or the horizon.
+     - The simulation calls the runner's own decision code, starts on day 1 with every charge (L125), and matches one case computed by hand (L122). A threshold in money is written with the read's error beside it (L086).
+     - Several weak books with unlinked weeks are asked as one sum, at shares fixed before (L153). Across markets, the error is read on the real gains with signs drawn by month and by market (L132). A resampling cannot show a loss its sample lacks (L101).
+     - Every guard and threshold states its blind zone before the freeze: what it cannot see, its false alarms, the words it can never return (L104). A guard's false alarms are simulated with dependence one level above the level it blocks on, and the forecast takes its α from that simulation (L118).
+     - A rule with a barrier is played on the path inside the day, never on closes; a trend also gives its result one day late and once a week (L129).
+     - A judgment, a fitted rule or a formula is scored against the plain rule it approximates, in a contrast valid under the null; a test dropped for a technical flaw is rebuilt, not removed (L121, L124). A cause named after a verdict is a hypothesis: fresh data the same day where there is any.
+   - **Does the program say what the page says?**
+     - Plant one error in each formula line; a test must catch each, and the unbroken copy must pass (L116, L161; zero caught means a broken bench, L183). A harness first returns an answer known in advance: a parent's published figures (L118), or "no" on made-up prices without any gain (L173).
+     - Someone who has only the page writes the rule again and runs it on the learning days (L143). Any term of the measure prints, before the freeze, the size of what it adds, without its sign, largest first (L145).
+     - A program read months later is walked through its life: a recorder stops, a file is missing or empty, a run fails and restarts, a month ends (L162).
+   - **Forecast before the freeze (Ioannidis).** The family's pass share (`scripts/base_rates.py`), the prior, the power, P(PASS) = π·power + (1 − π)·α, all in the PREREG and the same hour in `registry/forecasts.csv` (scored by `scripts/score_forecasts.py`).
+     - Outside carry, past passes rarely survived, so the prior is low; a P above the family's rate names the one piece of evidence that lifts it. Under about 10%, write why the test is worth a cycle.
+     - A published rule reproduced on its own years proves nothing for the next ones: only the years after the paper, or unseen markets (R572, L128). A rule moved to another market is piloted unchanged: each setting chosen there is a try and stays out of the forecast (L174).
+     - Write five lines "it failed because…"; if one is likely, fix the design.
+   - **Freeze** with `scripts/freeze_lane.py`, which stops on a failing test (L156), and run once.
+   - **Read** the table by year and by unit before the headline: the best year's share (L077), each unit's t against their number (L165: copper, 16 week-ends of 16, hidden six weeks in a sum), the largest account, coin and day, with and without it (L119, L147), a crowd without its five largest, each word for a size naming the columns it leaves out (L177), the groups known beforehand under an average (L181).
+     - Costs at 1x, 2x, 3x, and beside cash. A null goes in with the same care as a hit.
 5. **Close: one lesson.** Add an entry to [docs/LESSONS.md](docs/LESSONS.md):
    - what surprised me;
    - what I will do differently;
