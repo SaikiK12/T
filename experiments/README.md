@@ -106,7 +106,7 @@ batch or a measurement; this heading does not turn them into forward paper evide
 
 ## Other registered rounds (done, registered or planned) (379)
 
-- **[people_norun_v1](people_norun_v1/)** R1438, REGISTERED PENDING, 3 trials. One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, every third day from 1 October 2025 to 30 March 2026, one read ([PREREG](people_norun_v1/PREREG.md))
+- **[people_norun_v1](people_norun_v1/)** R1438, REGISTERED PENDING, 3 trials. One repair for a waiting order: absent on the side the market is running to; Bitcoin and Ether on Paradex, every third day from 1 October 2025 to 30 March 2026, one read ([PREREG](people_norun_v1/PREREG.md), [FINDINGS](people_norun_v1/FINDINGS.md))
 - **[people_far_v1](people_far_v1/)** R1437, REGISTERED PENDING, 2 trials. PEOPLE1, second try: the order only people can take, alone at 50 bp from the fair price, Bitcoin on Paradex, 1 April to 31 August 2026, one read ([PREREG](people_far_v1/PREREG.md), [FINDINGS](people_far_v1/FINDINGS.md))
 - **[people_only_v1](people_only_v1/)** R1436, REGISTERED PENDING, 1 trial. PEOPLE1: orders that only people can take on Paradex, Bitcoin, one small order a side whose distance follows the four weeks before, 1 October to 27 December 2026, one read ([PREREG](people_only_v1/PREREG.md), [FINDINGS](people_only_v1/FINDINGS.md))
 - **[assignee_fwd](assignee_fwd/)** R1435, REGISTERED PENDING, 1 trial. ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before, 30 December 2026 to 31 March 2027, one read from 2 April 2027 ([PREREG](assignee_fwd/PREREG.md))
