@@ -1018,3 +1018,8 @@ F1135,forecast,R1437-toosmall,2026-12-29T03:52Z,R1437 reads TOO SMALL,0.12,exper
 F1136,forecast,R1437-loses,2026-12-29T03:52Z,R1437 reads LOSES,0.02,experiments/people_far_v1/PREREG.md,,
 F1137,forecast,R1437-toofew,2026-12-29T03:52Z,R1437 reads TOO FEW,0.1,experiments/people_far_v1/PREREG.md,,
 F1138,forecast,R1437-undecided,2026-12-29T03:52Z,R1437 reads UNDECIDED,0.51,experiments/people_far_v1/PREREG.md,,
+F1139,resolve,R1437-pays,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1140,resolve,R1437-toosmall,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1141,resolve,R1437-loses,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,
+F1142,resolve,R1437-toofew,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,1,
+F1143,resolve,R1437-undecided,2026-12-29T03:56Z,,,experiments/people_far_v1/results/read.txt,0,

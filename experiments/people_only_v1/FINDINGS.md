@@ -27,7 +27,7 @@
 - One contract, one venue in decline: 2.0 to 2.5 million dollars a day in such orders.
 
 ## What follows
-- **The far order alone,** at 50 bp, is read once on five months never opened: [R1437](../people_far_v1/PREREG.md).
+- **The far order alone,** at 50 bp, was read once on five months never opened: ten lots, TOO FEW ([R1437](../people_far_v1/FINDINGS.md)).
 - **Forced sales on Paradex** (spent days only): 2.5 million dollars in September on 36 coins, but 224 thousand at 2,000 a trade, and all of it together would have left about 90 dollars in the month. Under rule 24.
 - **Not staked, not pursued as written.** Paradex's Bitcoin from 28 December 2026 on is unread.
 - Open, not started: the same orders near the price, fed by the venue's own stream in tens of milliseconds. It needs a recorder of the book, a robot day and night, and a way to see the queue: no page before that.
