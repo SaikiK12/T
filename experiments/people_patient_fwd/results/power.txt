@@ -1,0 +1,5 @@
+as seen, +5.84 a day: PAYS at look 1 0.574, PAYS 0.421, UNDECIDED 0.005
+half, +2.92 a day: UNDECIDED 0.490, PAYS 0.451, PAYS at look 1 0.051, LOSES at look 1 0.007, LOSES 0.001
+a quarter, +1.46 a day: UNDECIDED 0.790, PAYS 0.141, LOSES at look 1 0.054, LOSES 0.008, PAYS at look 1 0.008
+nothing, +0.00 a day: UNDECIDED 0.788, LOSES at look 1 0.137, LOSES 0.050, PAYS 0.023, PAYS at look 1 0.002
+as seen, then nothing from mid-February, +2.92 a day: PAYS at look 1 0.571, UNDECIDED 0.323, PAYS 0.105, LOSES 0.001

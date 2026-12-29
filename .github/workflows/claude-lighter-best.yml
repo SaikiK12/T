@@ -1,7 +1,7 @@
 name: Lighter best prices recorder (Claude)
 # The best bid and ask of Bitcoin and Ether on Lighter, second by second, from January to 31 March 2027: at which price
 # a small lot could have been hedged (scripts/record_lighter_best.py; rehearsal of R1439). A run listens five hours and a
-# half, a new one starts every three hours; whole hours only, on the data branch claude/lighter-best-data. Public data
+# half and starts the next one an hour before its end; whole hours only, on the data branch claude/lighter-best-data. Public data
 # only: no key, no order. The script stops by itself after 2027-03-31.
 on:
   schedule:
@@ -14,6 +14,7 @@ on:
         default: '335'
 permissions:
   contents: write
+  actions: write      # only to start the next run of this same workflow
 jobs:
   listen:
     if: github.repository == 'SaikiK12/T'
@@ -26,8 +27,18 @@ jobs:
       - name: Listen
         env:
           MINUTES: ${{ inputs.minutes || '335' }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REF: ${{ github.event.repository.default_branch }}
         run: |
           set -eu
+          # GitHub drops most scheduled runs: after 4 h 30 this run starts the next one, unless a later one is already up; one hour in common, so no hour is lost.
+          if [ "$MINUTES" = 335 ]; then
+            ( sleep 16200
+              if [ "$(date -u +%Y%m%d)" -gt 20270331 ]; then exit 0; fi
+              later=$(gh api "repos/$GH_REPO/actions/workflows/claude-lighter-best.yml/runs?per_page=20" --jq "[.workflow_runs[] | select(.id > $GITHUB_RUN_ID and .status != \"completed\")] | length") || later=0
+              if [ "$later" = 0 ]; then gh workflow run claude-lighter-best.yml --ref "$REF" && echo "next run started"; fi ) &
+          fi
           python3 -m venv "$RUNNER_TEMP/v"
           "$RUNNER_TEMP/v/bin/pip" install -q websockets==16.0
           "$RUNNER_TEMP/v/bin/python" scripts/record_lighter_best.py --out "$RUNNER_TEMP/heard" --minutes "$MINUTES"

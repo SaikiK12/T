@@ -1,5 +1,5 @@
 """After the read, on days now spent: the same frozen rule at a CONSTANT age of the price, in milliseconds, and whether the two venues' clocks agree. No price is printed.
-usage: python experiments/people_patient_v1/results/clock.py copy winter|ether [SECONDS] | age winter|ether | clock
+usage: python experiments/people_patient_v1/results/clock.py copy winter|ether|autumn [SECONDS] | age winter|ether|autumn | clock
 copy: Binance's trades around every second the rule can use (public data API), private, in rounds until nothing is missing; age: Binance's last trade exactly L ms before each print, or the last second closed before that where nothing was copied; clock: which shift of Binance best explains Paradex's prints."""
 import json, sys, threading, time, types, urllib.error, urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
@@ -10,7 +10,7 @@ import numpy as np, pandas as pd
 R = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(R), str(R / "scripts")]
 import run_people_patient as g                                                       # noqa: E402
 r, n, M, LS = g.r, g.n, R / "data/binance_ms3", (0, 100, 200, 300, 400, 500, 700, 1000)
-JOBS = {"winter": g.FRESH, "ether": g.ETHER}; U = "https://data-api.binance.vision/api/v3/aggTrades?"; lock, used = threading.Lock(), [0]
+JOBS = {"winter": g.FRESH, "ether": g.ETHER, "autumn": [j for j in g.SEEN["autumn, Bitcoin"] if j[1] >= "2026-10-01"]}; U = "https://data-api.binance.vision/api/v3/aggTrades?"; lock, used = threading.Lock(), [0]
 
 
 def have(c, d):
@@ -89,7 +89,7 @@ def aged(j):
 
 def age(w):
     with ProcessPoolExecutor(3) as p: q = pd.DataFrame([z for o in p.map(aged, JOBS[w], chunksize=8) for z in o], columns="d L g n miss".split())
-    y = q.pivot_table(index="d", columns="L", values="g", aggfunc="sum"); print({"winter": "READ, winter, both coins", "ether": "READ, Ether 2026"}[w], len(y), "days")
+    y = q.pivot_table(index="d", columns="L", values="g", aggfunc="sum"); print({"winter": "READ, winter, both coins", "ether": "READ, Ether 2026", "autumn": "SEEN, Bitcoin, October to December 2026"}[w], len(y), "days")
     for L in LS: v = y[L]; o = v[~v.index.str.startswith("2025-10")]; print(f"  price {L:4} ms old: {v.mean():+.2f} a day, t {v.mean() / v.std() * len(v) ** .5:+.2f}, worst {v.min():+.0f}, five worst {v.nsmallest(5).mean():+.1f}, without the five best {(v.sum() - v.nlargest(5).sum()) / len(v):+.2f}, without the ten best {(v.sum() - v.nlargest(10).sum()) / len(v):+.2f}, without October 2025 {o.mean():+.2f}, days won {(v > 0).mean():.0%}, days with nothing {(v == 0).mean():.0%}, services {q[q.L == L].n.sum()}, {q[q.L == L].miss.sum()} without a copy")
 
 
