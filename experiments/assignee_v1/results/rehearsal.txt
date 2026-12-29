@@ -1,0 +1,11 @@
+PRIMARY, present while the gap is 25 bp or less; sold 5 s after: 141 lots on 30 days, 247,423 $ taken; gap after, by lot +8.8 bp, by dollar +7.0; won 71%; +7.09 $ a day (t +1.95); worst lot -31.62, worst day -35.21, best day +80.63; without the five best lots +3.55 a day, without the best day +4.79
+WORD: UNDECIDED
+by month: 2026-08 +58.4 2026-09 +189.9
+by contract, dollars, 26 contracts; worst: {'PF_QNTUSD': -33.0, 'PF_UNIUSD': -18.8, 'PF_XRPUSD': -17.4}; best: {'PF_TRUMPUSD': 51.8, 'PF_ETHUSD': 63.1, 'PF_XBTUSD': 75.9}
+fees twice: +0.02 $ a day; every sale 20 bp worse: -7.04
+the same; sold 1 s after: 144 lots on 30 days, 253,446 $ taken; gap after, by lot +14.1 bp, by dollar +14.4; won 70%; +1.88 $ a day (t +0.99); worst lot -31.62, worst day -31.85, best day +27.65; without the five best lots -0.42 a day, without the best day +1.09
+the same; sold 30 s after: 135 lots on 30 days, 233,526 $ taken; gap after, by lot +7.7 bp, by dollar +1.2; won 73%; +10.55 $ a day (t +2.41); worst lot -26.68, worst day -31.68, best day +82.03; without the five best lots +4.55 a day, without the best day +8.21
+the same; sold 120 s after: 130 lots on 30 days, 223,526 $ taken; gap after, by lot -7.9 bp, by dollar -5.7; won 68%; +14.57 $ a day (t +1.78); worst lot -53.26, worst day -71.06, best day +239.50; without the five best lots +3.67 a day, without the best day +7.73
+present up to 50 bp; sold 5 s after: 176 lots on 31 days, 304,031 $ taken; gap after, by lot +9.5 bp, by dollar +7.1; won 68%; +8.95 $ a day (t +2.38); worst lot -31.62, worst day -34.44, best day +74.79; without the five best lots +5.21 a day, without the best day +6.81
+always present; sold 5 s after: 221 lots on 32 days, 375,265 $ taken; gap after, by lot +26.8 bp, by dollar +21.5; won 61%; -3.92 $ a day (t -0.38); worst lot -174.54, worst day -229.75, best day +109.99; without the five best lots -10.64 a day, without the best day -7.06
+PRIMARY without the pieces nobody took; sold 5 s after: 140 lots on 30 days, 245,423 $ taken; gap after, by lot +7.5 bp, by dollar +5.6; won 71%; +8.00 $ a day (t +2.32); worst lot -22.57, worst day -35.21, best day +80.63; without the five best lots +4.46 a day, without the best day +5.69

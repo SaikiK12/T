@@ -1,0 +1,11 @@
+{
+ "scripts/run_assignee.py": "627f94ee171f26d78fbd19244ae22eb070951f5bf9d9ac5f5a23e9795ba4018d",
+ "lab/sealed.py": "65090ebe7a86aaebcca2efe6569926c428bac883fb3bc11ec34c71c9dc657175",
+ "docs/provenance/kraken_assign.json": "5cb9043e54638e7e5edad1566d1696cc73207eb9de5e5afe7c164130caa7f2a4",
+ "docs/provenance/kraken_assign_sept.json": "32f16c9d45e86e8cb3be415dfb2b0d56928e818f6fb31a33dc3ace2efe8c2298",
+ "tests/test_run_assignee.py": "fdbe8aec01da67c11e391f4ffa7c6ebcbf1894a42dec9c008a278ea7556951f2",
+ "experiments/assignee_v1/results/design.txt": "c7feaea347c1f7f67f172cb2336ff19dab01f6754aed9b1138206b95cc080ea7",
+ "experiments/assignee_v1/results/power.txt": "8cc1e661c6cf70a1472217d3be2f78726b57128d0ce7a991cfe97c907f73e4e3",
+ "experiments/assignee_v1/results/rehearsal.py": "1de59eec50790b8ad826982903c933cce0a3775241b67ccc0c95dd8af6a847d1",
+ "experiments/assignee_v1/results/rehearsal.txt": "09de9bc222755e7067d5fc1ff833bb229d8eca71ce2d3d4855e137eda7339690"
+}

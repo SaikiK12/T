@@ -1,0 +1,10 @@
+2607 coin-hours of 20,000 $ liquidated or more, 98 contracts, 2388 lots
+BTC, ETH, ask 20: 134 lots with dollars left; 102 with a gap of 25 bp or less just before, on 28 days; our part 196,254 $, margin 196 $; by month, lots and margin [(34, 63), (28, 53), (40, 80)]
+BTC, ETH, ask 23: 122 lots with dollars left; 92 with a gap of 25 bp or less just before, on 26 days; our part 176,688 $, margin 230 $; by month, lots and margin [(27, 65), (28, 69), (37, 96)]
+BTC, ETH, ask 30: 41 lots with dollars left; 34 with a gap of 25 bp or less just before, on 13 days; our part 63,541 $, margin 127 $; by month, lots and margin [(12, 42), (16, 61), (6, 24)]
+other coins, ask 20: 431 lots with dollars left; 200 with a gap of 25 bp or less just before, on 35 days; our part 338,288 $, margin 338 $; by month, lots and margin [(106, 179), (78, 132), (16, 27)]
+other coins, ask 30: 292 lots with dollars left; 111 with a gap of 25 bp or less just before, on 28 days; our part 191,689 $, margin 383 $; by month, lots and margin [(64, 226), (38, 131), (9, 26)]
+other coins, ask 40: 202 lots with dollars left; 63 with a gap of 25 bp or less just before, on 26 days; our part 110,002 $, margin 330 $; by month, lots and margin [(40, 218), (15, 78), (8, 34)]
+other coins, ask 50: 142 lots with dollars left; 38 with a gap of 25 bp or less just before, on 16 days; our part 68,779 $, margin 275 $; by month, lots and margin [(25, 191), (6, 40), (7, 44)]
+other coins, ask 60: 91 lots with dollars left; 19 with a gap of 25 bp or less just before, on 11 days; our part 32,979 $, margin 165 $; by month, lots and margin [(10, 100), (2, 11), (7, 54)]
+other coins, ask 70: 70 lots with dollars left; 15 with a gap of 25 bp or less just before, on 8 days; our part 26,739 $, margin 160 $; by month, lots and margin [(8, 96), (1, 1), (6, 64)]
