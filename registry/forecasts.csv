@@ -1058,3 +1058,8 @@ F1175,forecast,R1441_undecided,2026-12-29T15:51Z,R1441 ends UNDECIDED,0.52,exper
 F1176,forecast,R1441_loses,2026-12-29T15:51Z,R1441 says LOSES,0.08,experiments/people_coins_v1/PREREG.md,,
 F1177,forecast,R1441_toofew,2026-12-29T15:51Z,R1441 ends TOO FEW,0.06,experiments/people_coins_v1/PREREG.md,,
 F1178,forecast,R1441_toosmall,2026-12-29T15:51Z,R1441 ends TOO SMALL,0.06,experiments/people_coins_v1/PREREG.md,,
+F1179,resolve,R1441_pays,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,1,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1180,resolve,R1441_undecided,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1181,resolve,R1441_loses,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1182,resolve,R1441_toofew,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"
+F1183,resolve,R1441_toosmall,2026-12-29T16:27Z,,,experiments/people_coins_v1/results/read.txt,0,"read once 29 December 2026: PAYS (+3.28 dollars a day, t 4.63); by month +195, +85, +8"

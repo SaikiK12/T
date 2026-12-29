@@ -249,3 +249,4 @@ The registry rows stay as written (append-only). These lines record each verdict
 - **R1436 people_only_v1** (2026-12-29): UNDECIDED at −0.93 dollar a day by the frozen program, −0.24 by the page's own words (weights by bitcoins, not dollars); UNDECIDED both ways (`experiments/people_only_v1/FINDINGS.md:1`).
 - **R1437 people_far_v1** (2026-12-29): TOO FEW; t 2.08 on ten lots is not a pass, the page asked for twenty (`experiments/people_far_v1/FINDINGS.md:1`).
 - **R1439 people_patient_v1** (2026-12-29): PAYS as written, t 3.02; the price is 0 to 1 second old and the gain fades with its age; without October 2025 +1.19 (t 1.88); second word NOT CUT (`experiments/people_patient_v1/FINDINGS.md:1`).
+- **R1441 people_coins_v1** (2026-12-29): PAYS as written, t 4.63; the gain fades by month (+195, +85, +8 dollars) with the people's dollars; the hedge is charged at Binance's price 2 bp worse, not at a recorded Lighter price (`experiments/people_coins_v1/FINDINGS.md:1`).

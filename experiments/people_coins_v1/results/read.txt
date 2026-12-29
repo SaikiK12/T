@@ -1,0 +1,21 @@
+== 1 October to 27 December 2026, six coins never opened on these days
+THE RULE, all coins: +3.28 $ a day, t +4.63, worst day -8.9, five worst -3.5 on average, best +37.6, days won 69%, days with nothing 16%, skew +2.7, without the five best days +1.89
+  88 days, 1115 services, 5,632 $ served a day; 14 coin-days without a mark for more than an hour
+BNB alone (46 services, people 10 thousand $ a day): -0.01 $ a day, t -0.13, worst day -9.2, five worst -1.9 on average, best +2.7, days won 10%, days with nothing 85%, skew -7.3, without the five best days -0.09
+HYPE alone (266 services, people 33 thousand $ a day): +0.64 $ a day, t +3.06, worst day -3.4, five worst -1.9 on average, best +9.1, days won 34%, days with nothing 49%, skew +2.6, without the five best days +0.22
+PAXG alone (5 services, people 9 thousand $ a day): +0.01 $ a day, t +1.00, worst day +0.0, five worst +0.0 on average, best +0.8, days won 1%, days with nothing 99%, skew +9.4, without the five best days +0.00
+SOL alone (414 services, people 63 thousand $ a day): +1.32 $ a day, t +4.48, worst day -0.2, five worst -0.1 on average, best +14.1, days won 53%, days with nothing 35%, skew +2.9, without the five best days +0.72
+XRP alone (83 services, people 7 thousand $ a day): +0.32 $ a day, t +1.42, worst day -2.6, five worst -1.3 on average, best +18.0, days won 11%, days with nothing 75%, skew +7.0, without the five best days -0.06
+ZEC alone (301 services, people 43 thousand $ a day): +1.00 $ a day, t +2.96, worst day -8.9, five worst -2.5 on average, best +15.4, days won 36%, days with nothing 50%, skew +2.5, without the five best days +0.34
+without SOL, the best coin: +1.96 $ a day, t +3.76, worst day -8.9, five worst -4.6 on average, best +26.4, days won 55%, days with nothing 23%, skew +2.4, without the five best days +0.96
+by month: 2026-10 +195, 2026-11 +85, 2026-12 +8
+largest sum held at once: 6,567 $
+beside, price 0 ms old: +3.33 $ a day, t +4.70, worst day -3.1, five worst -2.5 on average, best +40.0, days won 67%, days with nothing 16%, skew +2.9, without the five best days +1.95
+beside, price 500 ms old: +3.17 $ a day, t +4.60, worst day -8.9, five worst -3.9 on average, best +33.7, days won 68%, days with nothing 16%, skew +2.4, without the five best days +1.82
+beside, price 1000 ms old: +3.06 $ a day, t +4.71, worst day -7.2, five worst -3.8 on average, best +29.6, days won 64%, days with nothing 17%, skew +2.3, without the five best days +1.76
+beside, hedge at 5 bp each way: +1.29 $ a day, t +2.77, worst day -10.2, five worst -5.4 on average, best +21.0, days won 50%, days with nothing 16%, skew +2.3, without the five best days +0.44
+beside, hedge 10 s after: +3.62 $ a day, t +5.22, worst day -6.4, five worst -3.4 on average, best +25.3, days won 68%, days with nothing 16%, skew +1.8, without the five best days +2.35
+beside, half of the printed size: +2.22 $ a day, t +4.45, worst day -4.5, five worst -2.3 on average, best +23.2, days won 65%, days with nothing 16%, skew +2.5, without the five best days +1.23
+beside, served 2 bp beyond: +2.38 $ a day, t +4.08, worst day -9.0, five worst -3.9 on average, best +32.8, days won 66%, days with nothing 16%, skew +2.9, without the five best days +1.24
+beside, hedge at the close of Lighter's minute: +2.14 $ a day, t +1.49, worst day -94.9, five worst -28.3 on average, best +31.8, days won 62%, days with nothing 16%, skew -3.9, without the five best days +0.56
+WORD: PAYS
