@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-28T23:00:00+00:00",
+ "last_scored_hour": "2026-12-29T00:00:00+00:00",
  "days_ticketed": 89,
  "BIN": {
   "coverage": {
@@ -9,34 +9,34 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.20477473128873197
+    "apr": 0.20325511420499728
    }
   ],
-  "market_mean_apr_now": -0.31585031782906303,
+  "market_mean_apr_now": -0.3291232266880495,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.41469353592522873,
+    "apr": 0.3876190519865001,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.364402618300422,
+    "apr": 0.35413395090169314,
     "spot": false
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.3058663514517927,
+    "apr": 0.29061300065222895,
     "spot": false
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.20477473128873197,
+    "apr": 0.20325511420499728,
     "spot": true
    },
    {
-    "symbol": "EVAAUSDT",
-    "apr": 0.1494249147132602,
+    "symbol": "SKYAIUSDT",
+    "apr": 0.14117226490270696,
     "spot": false
    }
   ],
@@ -98,50 +98,50 @@
   "held_now": [
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.15062333165284753
+    "apr": 0.13249499793649497
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.30781666730035795
+    "apr": 0.2927300003951435
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4115983297075824
+    "apr": 0.384101662584726
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3606199968210907
+    "apr": 0.3502783306369869
    },
    {
     "symbol": "SKYAIUSDT",
-    "apr": 0.13857833244401263
+    "apr": 0.13967333281470928
    }
   ],
-  "market_mean_apr_now": -0.25280981349313314,
+  "market_mean_apr_now": -0.2512777148955029,
   "top_apr_now": [
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4115983297075824,
+    "apr": 0.384101662584726,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3606199968210907,
+    "apr": 0.3502783306369869,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.30781666730035795,
+    "apr": 0.2927300003951435,
+    "spot": true
+   },
+   {
+    "symbol": "SKYAIUSDT",
+    "apr": 0.13967333281470928,
     "spot": true
    },
    {
     "symbol": "EVAAUSDT",
-    "apr": 0.15062333165284753,
-    "spot": true
-   },
-   {
-    "symbol": "SKYAIUSDT",
-    "apr": 0.13857833244401263,
+    "apr": 0.13249499793649497,
     "spot": true
    }
   ],
@@ -188,7 +188,7 @@
    "avg_open": 2.2345238095238096,
    "ann": 0.0665770899153626,
    "sharpe": 4.316385000811629,
-   "t_nw": 1.920392108412002,
+   "t_nw": 1.9203921084120021,
    "max_dd": 0.0027393937607531,
    "go_real_invested": {
     "n": 62,
