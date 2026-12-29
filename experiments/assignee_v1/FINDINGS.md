@@ -33,12 +33,12 @@ By month: +33, +172, +83 dollars. 64% of lots won. 48 days of 88 have no lot. Wi
 Income a day = Σ over lots of min(our limit, dollars left by cheaper members) × (ask − fees − gap after). On BTC and ETH the gap after is close to zero, because the book is deep: +12.3 bp a dollar in September, +14.5 in autumn. On small coins the gap eats the discount (+8.5, then +1.2), and it grows with our size (cap of 10,000 dollars: −19 bp a dollar in autumn). **On BTC and ETH the limit on our size is the account, not the market;** on small coins it is the market. Seen after the read: a new rule, to be tested on new days only.
 
 ## The worst hours of the year before
-[Stress](results/crash.txt), descriptive, not yet read by a critic. The 80 coin-hours with the most liquidated on BTC and ETH from October 2025 to 26 August 2026, 172 lots. Members got 75 bp then; I ask only what the resale would have left to someone paid 23 bp.
-- **Nothing: −0.2 bp a dollar,** present or not. The gap after is +13 bp on average (middle lot +3; one in ten above 62). I had written 8 or less before the run: wrong.
-- No day loses 400 dollars; the worst is 19 August 2026, −170, one day that carries the whole result.
-- Waiting 30 seconds is worse there (−16 bp a dollar), when it was better in September.
-- The presence rule, born on small coins, does not help BTC and ETH in those hours.
-- **Reading:** 23 bp pays in ordinary rushes and pays nothing in the great ones. The ask should rise with the rush: a price that moves, not a number.
+[Stress](results/crash.txt), descriptive, recomputed by a critic. The 80 coin-hours with the most liquidated on BTC and ETH from October 2025 to 26 August 2026 (drawn by volume, not by price), 172 lots. Members got 75 bp then; I ask only what the resale would have left to someone paid 23 bp and served first, up to 2,000 dollars.
+- **Nothing measurable: −1.6 bp a dollar when present** (critic's range by days: −16 to +12), −12 when absent. The gap after is +15 bp on average (middle lot +3; one in ten above 71). I had written 8 or less before the run: wrong.
+- **One day decides:** 19 August 2026 costs 142 dollars; without it, +9 bp a dollar. This is not the most a crash can cost: only 18 days are in it.
+- Waiting 30 seconds is worse there (−19 bp a dollar), when it was better in September.
+- **Corrected the same night:** my first version counted every lot as 2,000 dollars; 62 of the 172 are smaller. It said −0.2 bp, and that the presence rule changed nothing; with the right sizes being present is better than being absent, too few lots to say so.
+- **Reading:** 23 bp paid in ordinary rushes; in the great ones no gain can be seen. I first wrote that the ask should rise with the rush. Tried the same night on spent days: nothing known two seconds before a lot ranks the coming gap the same way in the three samples ([table](../assignee_fwd/results/state.txt)). Dropped.
 
 ## What could make this wrong
 - **Access.** The European terms describe the program; nobody has seen the switch in a French account.
@@ -48,5 +48,4 @@ Income a day = Σ over lots of min(our limit, dollars left by cheaper members) �
 - One bar at t 2, passed by 0.09, after a rehearsal just under it.
 
 ## What follows
-- No stake. The ask becomes a function: fees + the gap expected from the size of the rush + a margin. Learned on the days already read, 27 August to 27 December and last year's worst hours.
-- A forward page on days that do not exist yet, frozen before 1 January 2027, read in April 2027 from Kraken's public record.
+- No stake. The ask follows the competition, week by week, on BTC and ETH alone: [R1435](../assignee_fwd/PREREG.md), a forward page on days that do not exist yet, frozen before 1 January 2027, read in April 2027 from Kraken's public record.

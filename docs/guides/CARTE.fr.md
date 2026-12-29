@@ -35,8 +35,8 @@
 | [Coffres et pools des plateformes décentralisées](#vaults) | 18 | 0 | 1 | 5 | 6 | 6 |
 | [Portefeuilles, comptes papier et règles de gestion](#portfolio) | 24 | 1 | 3 | 8 | 5 | 7 |
 | [Lectures à l'aveugle d'échantillons mis de côté](#reserved) | 2 | 0 | 1 | 0 | 1 | 0 |
-| [Mesures de coûts, de données et outils (sans pari)](#infra) | 42 | 0 | 16 | 1 | 3 | 22 |
-| **Total** | **471** | **17** | **52** | **156** | **87** | **159** |
+| [Mesures de coûts, de données et outils (sans pari)](#infra) | 43 | 0 | 16 | 1 | 3 | 23 |
+| **Total** | **472** | **17** | **52** | **156** | **87** | **160** |
 
 <a id="carry"></a>
 
@@ -634,3 +634,4 @@ Coûts réels des carnets d'ordres, frais, fidélité des données, outils du co
 | R596 | [`vol_cost_v1`](../../experiments/vol_cost_v1) | Hyperliquid's perpetual on bitcoin's 30-day implied volatility (mkts:BVIV): what does one side of 1,000 dolla… | enregistré |
 | R1430 | [`resting_served`](../../experiments/resting_served) | RESTSERVED: would R1425's waiting orders have been served in full by the real trades of trade.xyz, closures f… | enregistré |
 | R1434 | [`assignee_v1`](../../experiments/assignee_v1) | ASSIGN1: one small volunteer in Kraken's Assignment Program, present only while the mark is honest, 1 October… | enregistré |
+| R1435 | [`assignee_fwd`](../../experiments/assignee_fwd) | ASSIGN2: the volunteer on Bitcoin and Ether alone, with an ask chosen every Monday from the four weeks before… | enregistré |

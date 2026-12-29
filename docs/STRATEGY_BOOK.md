@@ -387,7 +387,8 @@ Quatre petits gains payés par des gens différents. Leurs semaines n'ont presqu
 - **Qui paie, et pourquoi il y est obligé :** le compte vidé, puis la réserve de Kraken (25 millions de dollars). Le carnet n'a pas pu tout prendre.
 - **Pourquoi un petit compte :** on est servi du moins cher au plus cher, à parts égales entre ceux qui demandent pareil. Les gros robots demandent 0,13 à 0,24 % et débordent pendant les ruées ; nous prenons ce qui reste.
 - **Maillon faible :** aucun compte français n'a été vu avec ce programme ; il faut un robot jour et nuit ; un rival peut demander moins que nous à tout moment ; toujours présent, on aurait perdu 648 dollars en un jour. Avec des frais doublés, plus rien.
-- **D'où vient le gain :** presque tout de Bitcoin et d'Ether. Vu après la lecture : à vérifier sur des jours neufs. Sur les 80 pires heures de l'année d'avant, la même revente n'aurait rien laissé : le rabais demandé doit monter avec la ruée.
+- **D'où vient le gain :** presque tout de Bitcoin et d'Ether. Vu après la lecture : à vérifier sur des jours neufs. Sur les 80 pires heures de l'année d'avant, la même revente n'aurait rien laissé de mesurable (un seul jour, le 19 août, décide), et rien de connu avant un lot n'annonce ces mauvaises heures.
+- **Suite ([R1435](../experiments/assignee_fwd/PREREG.md)) :** Bitcoin et Ether seuls, avec un rabais choisi chaque lundi d'après les quatre semaines d'avant, pour suivre les rivaux. Une lecture en avril 2027 sur 92 jours qui n'existent pas encore.
 - **Dossier :** [résultat](../experiments/assignee_v1/FINDINGS.md).
 
 ## D. Candidates (pas encore des pistes ; les questions sont dans `docs/reviews/open_questions.md`)

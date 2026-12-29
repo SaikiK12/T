@@ -996,3 +996,8 @@ F1113,forecast,R1434-loses,2026-12-29T02:21Z,R1434 reads LOSES,0.05,experiments/
 F1114,resolve,R1434-pays,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,1,"PAYS, t 2.09, bar passed by 0.09"
 F1115,resolve,R1434-undecided,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
 F1116,resolve,R1434-loses,2026-12-29T02:37Z,,,experiments/assignee_v1/FINDINGS.md,0,
+F1117,forecast,R1435-pays,2026-12-29T02:56Z,R1435 reads PAYS on 30 December 2026 to 31 March 2027,0.24,experiments/assignee_fwd/PREREG.md,,
+F1118,forecast,R1435-undecided,2026-12-29T02:56Z,R1435 reads UNDECIDED,0.56,experiments/assignee_fwd/PREREG.md,,
+F1119,forecast,R1435-toofew,2026-12-29T02:56Z,R1435 reads TOO FEW,0.12,experiments/assignee_fwd/PREREG.md,,
+F1120,forecast,R1435-toosmall,2026-12-29T02:56Z,R1435 reads TOO SMALL,0.05,experiments/assignee_fwd/PREREG.md,,
+F1121,forecast,R1435-loses,2026-12-29T02:56Z,R1435 reads LOSES,0.03,experiments/assignee_fwd/PREREG.md,,
