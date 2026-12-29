@@ -2,7 +2,7 @@
 
 **PAYS as written; the losses: NOT CUT.** 121 winter days that nobody had opened (October 2025 to March 2026), Bitcoin and Ether on Paradex, read once: **+1.91 dollars a day on 2,000 (9.6 bp), t 3.02**, 32% of days above zero, skew +3.2, worst day −12.9, five worst −9.5 on average, best +44.3; cash gives 0.28. **No stake:** the gain rests on a price less than one second old, and our own loop has never been measured.
 
-*Résumé pour le propriétaire :* une réparation tient enfin sur des jours jamais ouverts : se protéger tout de suite sur une plateforme sans frais, puis sortir par un second ordre qui attend, au lieu de revendre en vitesse. Environ 1,70 € par jour sur 2 000 € dans la lecture ; le critique attend plutôt entre 0,40 et 1,70 €. Tout dépend de la vitesse du robot : le gain tient tant que notre prix a moins d'une demi-seconde, il n'y a plus rien à une seconde. Aucune mise ; la suite est une répétition de janvier à mars 2027.
+*Résumé pour le propriétaire :* une réparation tient enfin sur des jours jamais ouverts : se protéger tout de suite sur une plateforme sans frais, puis sortir par un second ordre qui attend, au lieu de revendre en vitesse. Environ 1,90 € par jour sur 2 000 € dans la lecture ; le critique attend plutôt entre 0,50 et 2 €. Tout dépend de la vitesse du robot : le gain tient tant que notre prix a moins d'une demi-seconde, il n'y a plus rien à une seconde. Aucune mise ; la suite est une répétition de janvier à mars 2027.
 
 | 2,000 dollars, dollars a day | Winter, 121 fresh days (the read) | Ether alone, April to December 2026 (beside, no word) |
 |---|---:|---:|
