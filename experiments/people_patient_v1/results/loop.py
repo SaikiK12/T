@@ -12,6 +12,7 @@ import time
 
 import websockets
 
+AT = []                 # when each trade of Binance reached us, in seconds
 LONG = float(sys.argv[1]) if len(sys.argv) > 1 else 60.0
 q = lambda v, k: sorted(v)[min(len(v) - 1, int(len(v) * k))] if v else float("nan")
 show = lambda name, v: print(f"{name}: middle {q(v, .5):.0f} ms, 95 in 100 under {q(v, .95):.0f}, 99 in 100 under {q(v, .99):.0f}, fastest {min(v):.0f} ({len(v)} measures)" if v else f"{name}: nothing heard", flush=True)
@@ -49,7 +50,9 @@ async def hear(url, ask, stamp, ahead):
                 try: m = await asyncio.wait_for(w.recv(), end - time.time())
                 except (asyncio.TimeoutError, TimeoutError): break
                 t = stamp(m)
-                if t: o.append(time.time() * 1e3 + ahead - t)
+                if t:
+                    now = time.time(); o.append(now * 1e3 + ahead - t)
+                    if "binance" in url: AT.append(now)
     except Exception as e: print(url.split("/")[2], type(e).__name__, str(e)[:120])
     return o
 
@@ -59,7 +62,12 @@ async def main():
     show("round trip to Binance's time page", b); show("round trip to Paradex's time page", p); print(f"clocks ahead of ours: Binance {ab:.0f} ms, Paradex {ap:.0f} ms")
     x, y = await asyncio.gather(hear("wss://data-stream.binance.vision/ws/btcusdt@trade", None, lambda m: json.loads(m).get("T"), ab),
                                 hear("wss://ws.api.prod.paradex.trade/v1?sbeSchemaId=1&sbeSchemaVersion=1", {"jsonrpc": "2.0", "method": "subscribe", "params": {"channel": "trades.ALL"}, "id": 1}, trade_time, ap))
-    show("(1) Binance's trade to its arrival here", x); show("(2) half a round trip to Paradex", [v / 2 for v in p]); show("beside: Paradex's trade to its arrival here", y)
+    show("(1) Binance's trade to its arrival here", x)
+    for part in (100, 1000):                                    # the seconds when Binance trades most are those when our order must move
+        k = {}
+        for t, v in zip(AT, x): k.setdefault(int(t), []).append(v)
+        busy = sorted(k.values(), key=len, reverse=True)[:max(1, len(k) // part)]; show(f"    in its busiest second of {part} (at least {len(busy[-1])} trades a second)", [v for z in busy for v in z])
+    show("(2) half a round trip to Paradex", [v / 2 for v in p]); show("beside: Paradex's trade to its arrival here", y)
     if x: print(f"(1) + (2): middle {q(x, .5) + q(p, .5) / 2:.0f} ms, both at their slowest of 20: {q(x, .95) + q(p, .95) / 2:.0f} ms; the rule of R1439 kept its gain up to 500 ms and lost it at 1,000")
 
 asyncio.run(main())
