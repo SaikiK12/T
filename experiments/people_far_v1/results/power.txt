@@ -1,0 +1,6 @@
+spent days, 1 September to 27 December (they suggested it): +3.59 $ a day, t +3.14, 233 lots on 36 days, 188,310 $, +22.5 bp a dollar, 70% won, worst day -11.1, best +112.1, days won 25%, skew +6.3, without the best five lots or the best day +267 $
+as they were: PAYS 1.00, TOO SMALL 0.00, UNDECIDED 0.00
+half the lots: PAYS 0.75, UNDECIDED 0.13, TOO SMALL 0.11
+a fifth of the lots: UNDECIDED 0.57, TOO SMALL 0.31, PAYS 0.11, TOO FEW 0.01
+half the gain a dollar: PAYS 0.78, UNDECIDED 0.14, TOO SMALL 0.07
+no gain a dollar: UNDECIDED 0.93, TOO SMALL 0.05, PAYS 0.02, LOSES 0.01
