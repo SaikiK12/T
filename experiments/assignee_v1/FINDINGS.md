@@ -40,6 +40,12 @@ Income a day = Σ over lots of min(our limit, dollars left by cheaper members) �
 - **Corrected the same night:** my first version counted every lot as 2,000 dollars; 62 of the 172 are smaller. It said −0.2 bp, and that the presence rule changed nothing; with the right sizes being present is better than being absent, too few lots to say so.
 - **Reading:** 23 bp paid in ordinary rushes; in the great ones no gain can be seen. I first wrote that the ask should rise with the rush. Tried the same night on spent days: nothing known two seconds before a lot ranks the coming gap the same way in the three samples ([table](../assignee_fwd/results/state.txt)). Dropped.
 
+## How many lots there are, month by month (30 December 2026)
+[Count](results/supply.txt) of fifteen months, sizes only, checked by a critic: 77 lots of 100,000 dollars or more on BTC and ETH from October 2025 to July 2026, **172 in the five months since**, 81 of them in December.
+- At the autumn's average net and on a harsh count: 0.30 dollars a day or less last winter, 0.43 in October, 1.24 in November, 2.79 in December. **Two months of fifteen reach a dollar a day**, four if the real count of the autumn (2.81 a day, twice the harsh one) is taken. It is an estimate from volumes, not a gain: played lot by lot, October lost.
+- So the lead is worth what the crowd breaks. A calm first quarter would read TOO FEW or UNDECIDED, whatever the rule is worth.
+- **A test dropped before its freeze.** The resale on the eleven months before the queue existed would have been read tonight. Only 56 lots of it were unread: with the autumn's whole edge the answer was still UNDECIDED in 94 draws of 100. Their prices stay unopened (`data/kraken_assign_year/around`).
+
 ## What could make this wrong
 - **Access.** The European terms describe the program; nobody has seen the switch in a French account.
 - **Speed is not the obstacle** (measured 29 December 2026, 02:58 UTC, from a cloud machine, no price printed): Kraken's public trades arrive 55 ms after they are made (median of 241; 143 ms for the slowest twentieth), a public request takes 156 to 291 ms. The rule leaves 2 seconds to switch off and 5 to sell. An order's own delay was not measured.

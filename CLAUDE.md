@@ -404,7 +404,7 @@ not to add process.
    - When a book is the answer, read the whole chapter, from a legal copy only.
 4. **Make.** Turn the reading into a test, a tool or a measurement in the same session. The list below is read before each freeze; the lesson beside a line tells its story.
    - **Is it worth it?**
-     - Count the chances a year, not only in total. Write the expected gain and the cost of one trade; if it is thin, fit the rule to the gain or skip. The cost comes from the venue's own past books, asked for first (L164: Kraken gives its book at five minutes since each contract began).
+     - Count the chances a year, not only in total, over every month the venue's record holds, not the rule's own window (L187: forced lots at Kraken, 77 in ten months, then 172 in five). Write the expected gain and the cost of one trade; if it is thin, fit the rule to the gain or skip. The cost comes from the venue's own past books, asked for first (L164: Kraken gives its book at five minutes since each contract began).
      - A page that leans on another lane, or on a venue's hours, first reads that lane's stop clauses against the venue's list of changes; every live lane once a month (L165).
      - When the mechanism fixes its own size, one trial tests that size, not zero (L079).
      - Save each book's daily position by coin: signals traded together cancel part of their trades, about 1/√K (DeMiguel et al. 2020; L075).

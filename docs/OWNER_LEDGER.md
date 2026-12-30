@@ -637,3 +637,7 @@
 
 > Moi mon problème en soit c'est que tu adhères à toutes mes idées. Toutes mes idées que je lance les propales que je lance. Tu adhères à tout c'est ça le truc qui m'énerve en fait et qui fait que ça montre que tu as pas« de droit ou de choix. En fait genre bizarrement l'entièreté de mes idées sont bonnes sont bien. Oui je vais les bla bla non il faut des fois que tu me dises c'est un meilleur truc que moi parce que toi tu abandonnes trop rapidement. Tu as pas la volonté et genre ce que je viens de penser là où tu me dis? Oui ça gagne mieux pourquoi tu as pas pensé avant moi je suis pas un expert en trading je ne sais quoi mais qu'est-ce toi tu peux l'être? Moi ce n'est pas mon domaine toi tu peux donc c'est les bons choix mets-toi dans la peau d'un trader mais toujours
 
+## 2026-12-30 20:59 UTC
+
+> Nn JPP ducoup bah continue ou JSP
+
