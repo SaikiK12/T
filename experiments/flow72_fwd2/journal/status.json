@@ -1,14 +1,14 @@
 {
- "last_hour": "2026-12-30T13:00:00+00:00",
+ "last_hour": "2026-12-30T14:00:00+00:00",
  "days_scored": 90,
  "short_now": {
   "tvc": [
    "BNBUSDT",
+   "EVAAUSDT",
    "KORUUSDT",
    "SKHYNIXUSDT",
    "SOXLUSDT",
-   "TQQQUSDT",
-   "XAGUSDT"
+   "TQQQUSDT"
   ],
   "t24": [
    "EDENUSDT",
@@ -19,10 +19,10 @@
    "STRKUSDT"
   ],
   "t4": [
+   "BTWUSDT",
    "EDENUSDT",
-   "ETHUSDT",
+   "INITUSDT",
    "KORUUSDT",
-   "RIVERUSDT",
    "SKYAIUSDT",
    "WLDUSDT"
   ]
