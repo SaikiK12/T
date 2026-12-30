@@ -1,10 +1,10 @@
 {
- "last_hour": "2026-12-29T23:00:00+00:00",
- "days_scored": 89,
+ "last_hour": "2026-12-30T00:00:00+00:00",
+ "days_scored": 90,
  "short_now": {
   "tvc": [
-   "BNBUSDT",
    "KORUUSDT",
+   "SKHYNIXUSDT",
    "SOXLUSDT",
    "SOXSUSDT",
    "TQQQUSDT",
@@ -12,30 +12,30 @@
   ],
   "t24": [
    "BTWUSDT",
-   "DOGEUSDT",
    "EDENUSDT",
    "MAGMAUSDT",
+   "RIVERUSDT",
    "SKYAIUSDT",
    "STRKUSDT"
   ],
   "t4": [
    "DOGEUSDT",
-   "INTCUSDT",
    "LINKUSDT",
    "MAGMAUSDT",
+   "RIVERUSDT",
    "SKYAIUSDT",
    "STRKUSDT"
   ]
  },
  "A": {
-  "days": 89,
-  "total": -0.8458156164930535,
-  "total_2x": -0.9018159268443585,
-  "total_3x": -0.9578162371956634,
+  "days": 90,
+  "total": -0.7756688743428036,
+  "total_2x": -0.8322944530538983,
+  "total_3x": -0.8889200317649928,
   "go_real": {
-   "n": 89,
-   "mean": -0.009503546252730938,
-   "hit": 0.5280898876404494,
+   "n": 90,
+   "mean": -0.008618543048253373,
+   "hit": 0.5333333333333333,
    "worst": -0.9831884646654894,
    "invalid_n": 0,
    "n_clusters": null,
@@ -48,26 +48,26 @@
    },
    "pass": false
   },
-  "ann": -3.4687943822467924,
-  "sharpe": -1.6198218716022257,
-  "t_nw": -0.7448880071875503,
+  "ann": -3.1457682126124813,
+  "sharpe": -1.4731277803466525,
+  "t_nw": -0.6753470300342871,
   "max_dd": 1.3626505498681154,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,
-   "verdict": "PENDING",
+   "verdict": "FAIL",
    "stop_rule_hit_day": "2026-10-26"
   }
  },
  "B": {
-  "days": 89,
-  "total": -0.6605708454421848,
-  "total_2x": -0.6708122462307257,
-  "total_3x": -0.6810536470192663,
+  "days": 90,
+  "total": -0.6472460492908044,
+  "total_2x": -0.6576618811670779,
+  "total_3x": -0.6680777130433511,
   "go_real": {
-   "n": 89,
-   "mean": -0.0074221443308110655,
-   "hit": 0.5393258426966292,
+   "n": 90,
+   "mean": -0.007191622769897827,
+   "hit": 0.5444444444444444,
    "worst": -0.7113375968618669,
    "invalid_n": 0,
    "n_clusters": null,
@@ -80,14 +80,14 @@
    },
    "pass": false
   },
-  "ann": -2.709082680746039,
-  "sharpe": -1.8259207017477244,
-  "t_nw": -0.8847721902860608,
+  "ann": -2.6249423110127066,
+  "sharpe": -1.778520996369903,
+  "t_nw": -0.8654542388030186,
   "max_dd": 0.8646517775786027,
   "prereg": {
    "pass_now": false,
    "decision_at_days": 90,
-   "verdict": "PENDING",
+   "verdict": "FAIL",
    "stop_rule_hit_day": null
   }
  }
