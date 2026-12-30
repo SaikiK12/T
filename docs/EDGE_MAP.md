@@ -87,7 +87,7 @@ The map is refined one family at a time, cheapest informative test first, each a
 | R3 | Statistical arbitrage | 11 (2) | 2 | 0.5 €, error 0.8 (R1402) | One of them has really changed | B2 between the two: hold the stronger |
 | M1 | Execution and cost reduction | 22 (6) | 3 | Half of the carry's cost at 50 dollars a leg | Waiting to pay less, price leaves | - |
 | M2 | Sizing, leverage, stops and risk | 43 (8) | 13 | No gain of its own | The edge is luck: a bigger stake only loses faster | - |
-| M3 | Model combination, ML and regime switching | 53 (24) | 16 | Four books 0.7 € at ordinary costs, 1.6 € seen (R599) | They meet in one venue | - |
+| M3 | Model combination, ML and regime switching | 54 (24) | 16 | Four books 0.7 € at ordinary costs, 1.6 € seen (R599) | They meet in one venue | - |
 | M4 | Account wrappers (prop firms) | 7 (2) | 0 | Negative without an edge | The fee is lost | - |
 | V1 | Venue incentives and collateral yield | 34 (3) | 3 | Lighter's prize: the middle account gets 0.06 € (R1432) | The prize is shared among more people, or paid in a coin that falls | Its own hedge: sell the coin of the prize |
 | X0 | Infrastructure, validation and claims | 31 (5) | 3 | - | - | - |
@@ -582,9 +582,9 @@ Rounds are counted in every family whose methods link them (the R185 atlas, for 
 - **Equation:** `forecast = sum_k w_k s_k; adds value iff combined net IC after turnover > best single`
 - **Binding constraint:** Overfitting.
 - **Fake-edge checks:** Selection on the test period; leakage in features (R299 audit).
-- **Methods (53):** BLOCKED 13, PARTIAL 6, QUEUED 2, REGISTERED 6, TESTED 17, UNTESTED 9. M003, M026, M027, M032, M040, M041, M042, M043, M044, M053, M054, M080, M101, M102, M103, M104, M105, M106, M107, M108, M109, M120, M121, M124, M125, M151, M158, M234, M281, M287, M299, M312, M314, M456, M482, M550, M564, M600, M603, M617, M627, M636, M934, M1202, M1205, M1206, M1208, M1327, M1344, M1345, M1346, M1347, M662
+- **Methods (54):** BLOCKED 13, PARTIAL 6, QUEUED 2, REGISTERED 7, TESTED 17, UNTESTED 9. M003, M026, M027, M032, M040, M041, M042, M043, M044, M053, M054, M080, M101, M102, M103, M104, M105, M106, M107, M108, M109, M120, M121, M124, M125, M151, M158, M234, M281, M287, M299, M312, M314, M456, M482, M550, M564, M600, M603, M617, M627, M636, M934, M1202, M1205, M1206, M1208, M1327, M1344, M1345, M1346, M1347, M662, M663
 - **In the book of 151 strategies:** Multifactor portfolio (3.6), Machine learning: KNN per stock (3.17), Alpha combination (3.20), Bullets (5.2), Barbells (5.3), Ladders (5.4)
-- **Rounds:** confirmed R185, R192; partial R299, R304; null R186, R187, R201, R204, R228, R233, R253, R257, R260, R293, R305, R332, R385, R414, R630, R871; running R184, R285, R331, R415, R599, R933, R941, R1411; fail R531; other R589; pass R1442
+- **Rounds:** confirmed R185, R192; partial R299, R304; null R186, R187, R201, R204, R228, R233, R253, R257, R260, R293, R305, R332, R385, R414, R630, R871; running R184, R285, R331, R415, R599, R933, R941, R1411; fail R531; other R589; pass R1442; undecided R1443
 - **Reading:** Merged signals did not beat their inputs (R186, R187, R299); books with different payers on the same money smooth the gain on days already seen (R599, not read yet). Which second book to take: R1442.
 - **Gaps:** None.
 - **Next:** R599 on 5 July 2027.

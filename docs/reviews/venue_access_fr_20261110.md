@@ -42,7 +42,7 @@ The forward lanes still measure whether the edge exists. They do not measure a b
   [trade press](https://forextraders.com/forex-news/frances-amf-brings-crypto-perpetual-futures-under-retail-cfd-rules/); the AMF's own text not reached): perpetual contracts on crypto-assets offered to French retail clients follow the CFD rules.
   Leverage up to 10 on a trading venue of the EU, through an authorised investment firm; up to 2 elsewhere, still through an authorised firm; with no authorised firm the **offer** is unlawful. According to that firm a decentralised venue cannot
   qualify. **What it changes here:** the duty is on the platform, not on the client, but Lighter, Paradex, Hyperliquid and trade.xyz can be blocked or close to French residents at any time (one decentralised perpetual exchange was put on the AMF's
-  blacklist on 27 February 2026), and trade.xyz's clause 2.2 (e) now points at France more than before. The decision names crypto-assets; share contracts already fell under the 2019 rules on CFDs. **OKX Europe Markets** (Malta, investment firm) and Kraken's European firm are the
+  blacklist on 27 February 2026), and trade.xyz's clause 2.2 (e) seems to point at France more than before (my reading). The decision names crypto-assets; share contracts already fell under the 2019 rules on CFDs. **OKX Europe Markets** (Malta, investment firm) and Kraken's European firm are the
   two places where our leads can be held under a licence. Leads on the other four carry this risk on their card.
 - **France:** the MiCA transition ended on 1-2 July 2026 (AMF notices of 5 Feb and 6 Jul 2026). Unauthorised crypto
   providers must stop serving French clients. The AMF's crypto blacklist (latest 8 Oct 2026) names none of the six

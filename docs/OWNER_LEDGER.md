@@ -633,3 +633,7 @@
 
 > Oui, mais justement en fait c'est pas parce qu'on connaît des règles qui gagne que forcément ils vont gagner. Par la suite c'est des prédictions que tu vois. C'est pour ça il faut de la confiance ou autre mais la confiance se construit sur plusieurs bases qui sont puissantes. En fait au cours de ton développement mais le truc que je veux te faire comprendre c'est qu'on a énormément de data dans ce ripo des data de partout qui sont nuls qui sont vraies qui sont bref. Tu vois donc en soi bah?
 
+## 2026-12-30 19:08 UTC
+
+> Moi mon problème en soit c'est que tu adhères à toutes mes idées. Toutes mes idées que je lance les propales que je lance. Tu adhères à tout c'est ça le truc qui m'énerve en fait et qui fait que ça montre que tu as pas« de droit ou de choix. En fait genre bizarrement l'entièreté de mes idées sont bonnes sont bien. Oui je vais les bla bla non il faut des fois que tu me dises c'est un meilleur truc que moi parce que toi tu abandonnes trop rapidement. Tu as pas la volonté et genre ce que je viens de penser là où tu me dis? Oui ça gagne mieux pourquoi tu as pas pensé avant moi je suis pas un expert en trading je ne sais quoi mais qu'est-ce toi tu peux l'être? Moi ce n'est pas mon domaine toi tu peux donc c'est les bons choix mets-toi dans la peau d'un trader mais toujours
+

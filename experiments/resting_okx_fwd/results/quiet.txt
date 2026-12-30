@@ -1,0 +1,10 @@
+OKX's bars inside the closures: 40% have 3,000 dollars or more; middle bar 1,200 dollars
+trade.xyz's, same names: 98%; middle bar 258,586 dollars
+ 78 fills, 1 closures of 19 with none | filled where trade.xyz has 3,000 dollars in the bar         19 week-ends: +139.7 bp (t +2.34, deviation 261), above zero 74%, worst -167, best +944, without the best +95.0; +3.45 euros a day on 2,000
+     by month: {7: 272, 8: 621, 9: 70, 10: 1509, 11: 183}
+ 60 fills, 1 closures of 19 with none | filled where OKX has 3,000                                  19 week-ends: +119.6 bp (t +2.29, deviation 227), above zero 74%, worst -165, best +872, without the best +77.8; +2.95 euros a day on 2,000
+     by month: {7: 197, 8: 625, 9: 63, 10: 1188, 11: 200}
+ 70 fills, 1 closures of 19 with none | filled where OKX has 1,000                                  19 week-ends: +132.1 bp (t +2.41, deviation 239), above zero 79%, worst -165, best +939, without the best +87.2; +3.26 euros a day on 2,000
+     by month: {7: 344, 8: 625, 9: 90, 10: 1267, 11: 183}
+ 70 fills, 1 closures of 19 with none | filled where OKX has 300 (an order of 50 dollars)           19 week-ends: +132.2 bp (t +2.40, deviation 241), above zero 79%, worst -165, best +946, without the best +87.0; +3.26 euros a day on 2,000
+     by month: {7: 344, 8: 621, 9: 90, 10: 1274, 11: 183}
