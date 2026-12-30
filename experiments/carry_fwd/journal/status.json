@@ -1,5 +1,5 @@
 {
- "last_scored_hour": "2026-12-30T11:00:00+00:00",
+ "last_scored_hour": "2026-12-30T12:00:00+00:00",
  "days_ticketed": 90,
  "BIN": {
   "coverage": {
@@ -9,34 +9,34 @@
   "held_now": [
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.25062724672049325
+    "apr": 0.24574963018191437
    }
   ],
-  "market_mean_apr_now": -0.42719638957574557,
+  "market_mean_apr_now": -0.4204244227632367,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.3941471671945087,
+    "apr": 3.548068881712728,
     "spot": false
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.44062678421444923,
+    "apr": 0.44730993623791926,
     "spot": false
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.38921531593587133,
+    "apr": 0.3862782829006998,
     "spot": false
    },
    {
     "symbol": "HOMEUSDT",
-    "apr": 0.25062724672049325,
+    "apr": 0.24574963018191437,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.2444368457933403,
+    "apr": 0.22533152944864318,
     "spot": false
    }
   ],
@@ -102,41 +102,41 @@
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.24515833267287235
+    "apr": 0.2256916660553543
    },
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.383428385914158
+    "apr": 3.5379450677100976
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4377566639292733
+    "apr": 0.44481333121439093
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3856833315573264
+    "apr": 0.3826416647461883
    }
   ],
-  "market_mean_apr_now": -0.41619913304163486,
+  "market_mean_apr_now": -0.4048165397533988,
   "top_apr_now": [
    {
     "symbol": "MAGMAUSDT",
-    "apr": 3.383428385914158,
+    "apr": 3.5379450677100976,
     "spot": true
    },
    {
     "symbol": "POWERUSDT",
-    "apr": 0.4377566639292733,
+    "apr": 0.44481333121439093,
     "spot": true
    },
    {
     "symbol": "RIVERUSDT",
-    "apr": 0.3856833315573264,
+    "apr": 0.3826416647461883,
     "spot": true
    },
    {
     "symbol": "FIGHTUSDT",
-    "apr": 0.24515833267287235,
+    "apr": 0.2256916660553543,
     "spot": true
    },
    {
