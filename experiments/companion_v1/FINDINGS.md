@@ -43,7 +43,7 @@
 | One-day straddle | t −3.4 | −0.02 | −11 | +0.20 | +5 | **+52** |
 
 - **W has contraries: the slow trend and the volatility contract.** Neither has a gain of its own that can be seen on those week-ends. With 400 dollars of volatility the account makes 4.70 instead of 4.59 a day, worst week −57 instead of −66, but its deepest fall is 90 instead of 67.
-- **P has none here.** What gains on its worst days gains five times more on its best ones: P is paid by agitation. Its worst days are small (−1.5 dollar on average).
+- **P has none here.** The break and the straddle gain a little on its worst days (+9, +5) and far more on its best ones (+46, +52): P is paid by agitation. Its worst days are small (−1.5 dollar on average).
 
 ## What could be wrong
 - Factors known because they worked; no cost; same years as America; ten starts that share long trends.
