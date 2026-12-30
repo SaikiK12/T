@@ -641,3 +641,19 @@
 
 > Nn JPP ducoup bah continue ou JSP
 
+## 2026-12-30 23:36 UTC
+
+> OK on va essayer de réfléchir ensemble là il y aura plus de mouvement il y aura plus de voilà on fait des mouvements ou autre on mesure là c'est que la conversation on va essayer de parler toi et moi et de deviner« comment faire de quel pied? On va prendre tout ça en fait. Quelle façon? On va? Employer pour« avoir la stratégie, la méthode, le truc qui serait sustainable sur le long terme passera en fait encore une fois il y a un autre problème c'est que je doute que dans ta méthode par exemple tu prennes en compte le fait que dans un mois tu puisses être négatif. Tu as mis un peu et que dans l'autre tu sois positif mais de malade tu vois ou d'autres trucs comme ça en fait mais ce qu'il faut ce qu'il nous faut à nous. C'est le fait de pouvoir mesurer avec de la confiance en fait que au final on fera plus de PNL que peu importe les trucs. Par rapport à une autre stratégie, tu vois genre cueille des mois qui soit négatif ou autre. Peut-être même. On pourra essayer de changer de stratégie autre mais j'arrive pas à recevoir le fait que ça peut-être. On l'ai pas fait au cours des déjà fait ou que tu l'ai oublié. Tu vois donc on va essayer ensemble de rassembler des choses comme ça et d'avancer parce que là j'ai pas l'impression qu'on avance en fait peut-être qu'on avance mais je de séries en fait. Là c'est toi qui sait tout tu vois mais j'ai peur que tu ne saches pas assez justement
+
+## 2026-12-30 23:42 UTC
+
+> En fait, moi, le truc, c'est que, bah, du moment que je mets de l'argent, du coup, comme par exemple dans le trading, tu vois, c'est de l'argent que je suis prêt à perdre ou autre. Et du coup, bah, c'est pour ça que je fais cette sorte de stratégie. Tu vois, donc, oui, je serais capable, du coup, de faire des mois moins de 100 pour ensuite me retrouver dans un excellent. Mais en soi, s'il y aurait peut-être même une autre manière de ne pas perdre 200 € en restant sur une stratégie qui reste qui est basée sur, euh, sur plusieurs autres stratégies, mais qui ne seraient pas dynamiques, bah écoute, ça serait. Je sais pas, en fait, vas-y.
+
+## 2026-12-30 23:45 UTC
+
+> Pour qu'au final, en fait, euh, ben, là, ce qu'on fasse, en fait, ça n'est pas trop de nom et tout, etc. Mais pourquoi tu n'y as pas pensé avant au lieu qu'on, tu vois, genre qu'on en parle autant, alors que tu aurais très bien pu y penser toi-même de ton côté, au meilleur truc empirique, le meilleur, pour avoir une stratégie qui marche, là maintenant, qui soit la meilleure ou autre. Ou bien même le fait entre gros guillemets de stacker des stratégies. Tu vois. Genre, bref, tout ce que je voulais moi, c'était que ça soit toi et toi-même qui trouve en fait le meilleur truc, etc. Et pas que ça soit moi qui te donne, entre guillemets, le biberon et qui te donne la cuillère. C'est pas du tout ça.
+
+## 2026-12-30 23:46 UTC
+
+> Mais l'autre truc que toi tu ne comprends pas aussi, c'est que pour faire ça, t'es obligé de faire plusieurs choses en même temps. En fait, c'est que tu ne fais pas plusieurs choses en même temps que les humains font en même temps. Si tu penses que j'ai tort, n'adhère pas à ma conclusion de maintenant. Je m'explique. Tu ne lis pas de livres, tu ne regardes pas trop de sites qui parlent de ça, tu vois, tu penses tout connaître, tu es focus sur toi, tes stratégies et la façon dont toi tu imagines des choses, tu lances certes des sub-agents, mais des sub-agents qui juste te parlent de tes problèmes dans ton code, et ben dans ton raisonnement, qui pourrait régler entre guillemets la source principale du fait que nos stratégies ont peut-être des meilleures choses à donner, et autres en fait.
+

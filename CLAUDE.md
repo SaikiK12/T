@@ -69,6 +69,8 @@ chain below.
 - "C'est pas parce qu'on connaît des règles qui gagne[nt] que forcément ils vont gagner… la confiance se construit sur plusieurs bases qui sont puissantes… on a énormément de data dans ce ripo" (2026-12-30 19:05), then:
   "Mon problème en soit c'est que tu adhères à toutes mes idées… il faut des fois que tu me dises c'est un meilleur truc que moi… tu abandonnes trop rapidement… pourquoi tu as pas pensé avant moi… mets-toi dans la peau d'un
   trader mais toujours" (19:15; rule 26)
+- "Je doute que dans ta méthode tu prennes en compte le fait que dans un mois tu puisses être négatif… et que dans l'autre tu sois positif mais de malade" (2026-12-30 21:45), then "ça soit toi et toi-même qui trouve en fait le meilleur
+  truc… pas que ça soit moi qui te donne le biberon" and "tu ne lis pas de livres… tu penses tout connaître… tu lances des sub-agents qui juste te parlent de tes problèmes dans ton code" (23:45; rule 27)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -333,6 +335,12 @@ not to add process.
     - Every message carries one proposal of mine that nobody asked for, with its cost, what would stop it, and why now. If the owner has to think of it before me, the lesson says why I had not.
     - Before a lead is left to wait for its date, I answer as if the 2,000 € were mine: would I hold it on Monday, at which size, what would make me leave, and **what is the chance that this plan ever reaches real money** (R1425's had 4%, written on its page, never told).
     - Confidence counts bases that do not come from the same history: several scores of one past are one base.
+
+27. **One whole account, decided by me, with readers outside while I work** (owner 2026-12-30, night; counted the same hour: 48 agents since 28 December, 35 on my own pages, 11 outside, one of them for books).
+    - The [strategy book](docs/STRATEGY_BOOK.md) opens with **the account I would run**: its pieces, shares, exits and chance to reach real money. Each cycle says what moved it; a new lane says what it adds to it. A red month closes nothing: a piece leaves when its
+      reason to be paid is gone, when its loss limit is reached, or when its own page says so ([whole ways compared](experiments/companion_v1/results/manage.txt)).
+    - For each critic, one reader outside: people with records that others can check, whole texts, asked how they do it, **before** the design.
+    - A gain that lives on a few big days is not refused for that: the page gives the gain without them beside it, and the money rule decides.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

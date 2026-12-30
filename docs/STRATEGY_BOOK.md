@@ -10,6 +10,19 @@
 - **Les journaux scellés des pistes en papier ne sont jamais ouverts avant leur date** : « en cours » veut dire qu'aucun
   résultat n'est lu.
 
+## Le compte que je ferais tourner (décidé le 30-12-2026, la nuit ; `CLAUDE.md` règle 27)
+**Aujourd'hui : 2 000 € en cash, 0,24 € par jour.** Rien n'a encore passé la règle d'argent. Voici le compte entier que je prépare, jugé comme un seul bloc.
+
+| Pièce | Part | Ce qu'elle a donné sur des jours déjà vus | Quand elle sort |
+|---|---|---|---|
+| **Ordres du week-end** (fiche B8, trade.xyz) | lignes de 600 $, levier 8, sur 2 000 $ | 4,38 $ par jour, pire semaine −66 ; 1,6 de moins si l'on retranche la file d'attente | R1425 dit LOSES ; la plateforme suit les prix du dehors ; accès français non réglé |
+| **Ordres réservés aux gens** (fiche N, Paradex) | lots de 1 000 $ | 1,07 $ par jour, pire semaine −4 | R1440 ne dit pas PAYS ; règle ou frais changés |
+| **Le reste** | cash | 0,24 € | – |
+
+- **Chance de passer la règle d'argent** ([calcul](../experiments/companion_v1/results/whole.txt), poids des scénarios choisis par moi) : 1 à 2 sur 100 en juin 2027, **14 sur 100 d'ici octobre** ; le week-end seul, 10. La page commune se fige avant le 1er janvier 2027.
+- **Pourquoi un mélange, et pas la meilleure** ([comparaison](../experiments/companion_v1/results/manage.txt), stratégies publiées, avant frais, jours déjà vus) : quatre tenues ensemble finissent devant la meilleure du passé 63 fois sur 100 après cinq ans, à risque comparable ; 68 si elles ne bougeaient pas ensemble. Mois rouges : 39 sur 100, et 87 à 90 cas sur 100 en gain après cinq ans. Changer chaque mois pour la meilleure des trois derniers fait un peu moins bien ; sortir après un mois rouge, à peu près pareil que ne rien faire.
+- **Repère du dehors :** Robert Carver, qui publie ses [vrais comptes](https://qoppac.blogspot.com/2026/04/annual-performance-update-year-12.html) : 13,8 % par an en moyenne sur douze ans, trois années perdantes, la pire autour de −15 %. Sur 2 000 € : 0,76 € par jour. Viser 3 € par jour, c'est viser quatre fois mieux que lui.
+
 ## 0. Le cadre : comment les stratégies se combinent
 - **Trois moteurs indépendants :**
   - **A. le portage « design gap »** : une plateforme sans plancher de financement contre une plateforme à plancher ;
