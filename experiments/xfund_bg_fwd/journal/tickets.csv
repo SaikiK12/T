@@ -203,3 +203,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-28T01:01:07Z,2026-12-28,A,exit,GMTUSDT,gate,binance,0.465531,false,ontime,0.00421,0.004246,0.0043,0.004307
 2026-12-28T01:01:07Z,2026-12-28,A,enter,RUNEUSDT,gate,binance,0.749478,false,ontime,0.4883,0.4844,0.49005,0.48655
 2026-12-28T01:01:07Z,2026-12-28,A,enter,DYMUSDT,binance,gate,0.712198,false,ontime,0.00859,0.00857,0.0086685,0.008645
+2026-12-30T01:01:46Z,2026-12-30,A,exit,EWYUSDT,binance,gate,2.890616,false,ontime,125.55,125.57,125.565,125.575
+2026-12-30T01:01:46Z,2026-12-30,A,exit,EDENUSDT,gate,binance,1.609807,false,ontime,0.05109,0.05105,0.052365,0.05238
+2026-12-30T01:01:46Z,2026-12-30,A,enter,SAMSUNGUSDT,binance,gate,0.934206,false,ontime,133.19,133.21,132.285,132.255
+2026-12-30T01:01:46Z,2026-12-30,A,enter,BLUAIUSDT,gate,binance,0.748053,false,ontime,0.006685,0.006671,0.006669,0.0066565

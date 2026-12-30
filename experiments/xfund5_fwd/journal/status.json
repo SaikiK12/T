@@ -1,18 +1,30 @@
 {
  "lane": "xfund5_fwd",
  "rid": "R440",
- "updated": "2026-12-29T01:29:14.624285+00:00",
+ "updated": "2026-12-30T01:20:16.199924+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 0.995,
-  "hyperliquid": 0.977,
+  "binance": 0.997,
+  "gate": 0.938,
+  "hyperliquid": 0.983,
   "mexc": 1.0,
-  "kucoin": 1.01
+  "kucoin": 1.0
  },
  "data": {
+  "kucoin": {
+   "files": 633,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
   "mexc": {
    "files": 520,
+   "failed": 0,
+   "changed_on_overlap": 0,
+   "failed_some": []
+  },
+  "gate": {
+   "files": 860,
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
@@ -32,23 +44,11 @@
    "failed": 4,
    "changed_on_overlap": 0,
    "failed_some": [
-    "IO",
-    "IOTA",
-    "STX",
-    "SUI"
+    "LIT",
+    "LOOM",
+    "TRX",
+    "UMA"
    ]
-  },
-  "kucoin": {
-   "files": 633,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
-  },
-  "gate": {
-   "files": 860,
-   "failed": 0,
-   "changed_on_overlap": 0,
-   "failed_some": []
   }
  },
  "A": {
@@ -125,22 +125,10 @@
     "spread_in": 1.1248
    },
    {
-    "coin": "EWYUSDT",
-    "long": "binance",
-    "short": "gate",
-    "spread_in": 2.8789
-   },
-   {
     "coin": "BTWUSDT",
     "long": "binance",
     "short": "gate",
     "spread_in": 1.8282
-   },
-   {
-    "coin": "EDENUSDT",
-    "long": "gate",
-    "short": "binance",
-    "spread_in": 1.7333
    },
    {
     "coin": "COLLECTUSDT",
@@ -177,18 +165,30 @@
     "long": "binance",
     "short": "kucoin",
     "spread_in": 1.8721
+   },
+   {
+    "coin": "XVGUSDT",
+    "long": "mexc",
+    "short": "kucoin",
+    "spread_in": 1.9306
+   },
+   {
+    "coin": "JELLYJELLYUSDT",
+    "long": "gate",
+    "short": "kucoin",
+    "spread_in": 1.8123
    }
   ],
-  "scored_days": 48,
+  "scored_days": 49,
   "late_days": 2,
-  "total": 0.0415684184,
-  "total_2x": 0.038768418400000004,
-  "total_3x": 0.0359684184,
-  "total_close": 0.0358404058,
-  "nw_t": 3.0837755664212763,
+  "total": 0.0435555815,
+  "total_2x": 0.040755581500000006,
+  "total_3x": 0.0379555815,
+  "total_close": 0.037827568900000004,
+  "nw_t": 3.201496808168535,
   "max_drawdown": -0.0051489981,
   "replay_days": 81,
   "replay_total": 0.0322341922
  },
- "last_day": "2026-12-29"
+ "last_day": "2026-12-30"
 }

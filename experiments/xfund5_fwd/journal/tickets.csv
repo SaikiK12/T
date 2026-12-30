@@ -187,3 +187,7 @@ run,day,book,action,coin,long,short,spread_ann,forced,kind,close_long,close_shor
 2026-12-28T01:10:04Z,2026-12-28,A,exit,SAGAUSDT,kucoin,hyperliquid,1.026145,false,ontime,0.01007,0.01013,0.01009,0.01013
 2026-12-28T01:10:04Z,2026-12-28,A,enter,INITUSDT,hyperliquid,kucoin,16.930157,false,ontime,0.22776,0.17484,0.236885,0.180325
 2026-12-28T01:10:04Z,2026-12-28,A,enter,2ZUSDT,binance,kucoin,1.872099,false,ontime,0.01259,0.012694,0.012645,0.0128295
+2026-12-30T01:10:56Z,2026-12-30,A,exit,EWYUSDT,binance,gate,2.878868,false,ontime,125.55,125.57,125.305,125.315
+2026-12-30T01:10:56Z,2026-12-30,A,exit,EDENUSDT,gate,binance,1.733297,false,ontime,0.05109,0.05105,0.05237,0.052405
+2026-12-30T01:10:56Z,2026-12-30,A,enter,XVGUSDT,mexc,kucoin,1.930589,false,ontime,0.001452,0.001517,0.001458,0.0014995
+2026-12-30T01:10:56Z,2026-12-30,A,enter,JELLYJELLYUSDT,gate,kucoin,1.812277,false,ontime,0.02716,0.02729,0.027185,0.027364

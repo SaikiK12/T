@@ -1,24 +1,14 @@
 {
  "lane": "xfund_kc_fwd",
  "rid": "R279",
- "updated": "2026-12-29T00:59:24.742045+00:00",
+ "updated": "2026-12-30T00:50:05.041555+00:00",
  "waiting": false,
  "ready": {
-  "binance": 1.0,
-  "gate": 0.995,
-  "kucoin": 1.01
+  "binance": 0.997,
+  "gate": 0.938,
+  "kucoin": 1.0
  },
  "data": {
-  "binance": {
-   "files": 873,
-   "failed": 3,
-   "changed_on_overlap": 0,
-   "failed_some": [
-    "AERGOUSDT",
-    "BDXNUSDT",
-    "SXPUSDT"
-   ]
-  },
   "gate": {
    "files": 860,
    "failed": 0,
@@ -30,6 +20,16 @@
    "failed": 0,
    "changed_on_overlap": 0,
    "failed_some": []
+  },
+  "binance": {
+   "files": 873,
+   "failed": 3,
+   "changed_on_overlap": 0,
+   "failed_some": [
+    "AERGOUSDT",
+    "BDXNUSDT",
+    "SXPUSDT"
+   ]
   }
  },
  "A": {
@@ -44,12 +44,6 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 0.4068
-   },
-   {
-    "coin": "SUNUSDT",
-    "long": "gate",
-    "short": "kucoin",
-    "spread_in": 0.3768
    },
    {
     "coin": "TAKEUSDT",
@@ -158,15 +152,21 @@
     "long": "gate",
     "short": "kucoin",
     "spread_in": 1.395
+   },
+   {
+    "coin": "CLANKERUSDT",
+    "long": "kucoin",
+    "short": "gate",
+    "spread_in": 1.2997
    }
   ],
-  "scored_days": 68,
+  "scored_days": 69,
   "late_days": 17,
-  "total": 0.021358919300000005,
-  "total_2x": 0.017228919300000003,
-  "total_3x": 0.0130989193,
-  "total_close": 0.018086973299999996,
-  "nw_t": 3.6031389759344004,
+  "total": 0.023434499400000003,
+  "total_2x": 0.019234499400000004,
+  "total_3x": 0.0150344994,
+  "total_close": 0.019254819499999996,
+  "nw_t": 3.730935084831353,
   "max_drawdown": -0.0068217274000000015,
   "replay_days": 61,
   "replay_total": 0.014157526699999999
@@ -251,12 +251,6 @@
     "spread_in": 1.5631
    },
    {
-    "coin": "EDENUSDT",
-    "long": "kucoin",
-    "short": "binance",
-    "spread_in": 1.4179
-   },
-   {
     "coin": "BWETUSDT",
     "long": "binance",
     "short": "kucoin",
@@ -297,18 +291,24 @@
     "long": "kucoin",
     "short": "binance",
     "spread_in": 2.0415
+   },
+   {
+    "coin": "SOPHUSDT",
+    "long": "binance",
+    "short": "kucoin",
+    "spread_in": 2.2833
    }
   ],
-  "scored_days": 68,
+  "scored_days": 69,
   "late_days": 17,
-  "total": 0.015412093,
-  "total_2x": 0.011772092999999999,
-  "total_3x": 0.008132093,
-  "total_close": 0.007154180799999998,
-  "nw_t": 2.0444926293559447,
+  "total": 0.017269989,
+  "total_2x": 0.013629988999999999,
+  "total_3x": 0.009989989,
+  "total_close": 0.009012076799999998,
+  "nw_t": 2.075147224670751,
   "max_drawdown": -0.004164942299999998,
   "replay_days": 61,
   "replay_total": 0.0146265184
  },
- "last_day": "2026-12-29"
+ "last_day": "2026-12-30"
 }
