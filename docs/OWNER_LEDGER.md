@@ -629,3 +629,7 @@
 
 > Paraded tu peux tkt et mm tout les autres genre tu stock pas la et du coup ben maintenant essaie d'avoir du coup un meilleur gain net par jour et que en fait ouais genre que tu es toujours une stratégie qui aille dans le sens contraire qui soit bien quoi? Genre c'est pour ça que moi je voulais que tu empile des stratégies pas dans le sens de les empiler et tout et cetera mais dans le sens de toutes les connaître de toutes les voir et de comprendre en fait ce qui pourrait en fait faire des meilleurs gains. En fait genre juste que tu les ai toutes en tête parce que je serai moins que si je t'en demande une sur les milliers possible mais tu pourras pas me la sortir comme ça et même je pense pas que l'effet combiné avec d'autres trucs tu les empilés ou tu es fait une stratégie que tu es lu des livres par rapport à ça donc tout ça là tu dois le faire maintenant?
 
+## 2026-12-30 19:05 UTC
+
+> Oui, mais justement en fait c'est pas parce qu'on connaît des règles qui gagne que forcément ils vont gagner. Par la suite c'est des prédictions que tu vois. C'est pour ça il faut de la confiance ou autre mais la confiance se construit sur plusieurs bases qui sont puissantes. En fait au cours de ton développement mais le truc que je veux te faire comprendre c'est qu'on a énormément de data dans ce ripo des data de partout qui sont nuls qui sont vraies qui sont bref. Tu vois donc en soi bah?
+

@@ -1,0 +1,4 @@
+77 77 answers; 134 pages; 99 with a t, 35 live; 39 groups; missing week or family: 0
+shared pages 20 agreement {'payer': 1.0, 'record': 0.95, 'seen': 1.0, 'elsewhere': 0.95, 'thick': 0.95, 'plain': 0.95, 'lately': 0.9} all 0.96
+share of yes {'payer': 0.46, 'record': 0.25, 'seen': 0.54, 'elsewhere': 0.24, 'thick': 0.48, 'plain': 0.45, 'lately': 0.46}
+pages by count {0.0: 20, 1.0: 18, 2.0: 16, 3.0: 24, 4.0: 31, 5.0: 15, 6.0: 8, 7.0: 2}

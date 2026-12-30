@@ -66,6 +66,9 @@ chain below.
 - "A quoi sert tes recherches sérieusement ? Genre on a pas mieux a faire" (2026-12-25, while I was listing take-overs of 2008; rule 24)
 - "Paraded tu peux… genre tu stock pas… essaie d'avoir du coup un meilleur gain net par jour… toujours une stratégie qui aille dans le sens contraire… empile[r] des stratégies… dans le sens de toutes les
   connaître de toutes les voir… si je t'en demande une sur les milliers possible mais tu pourras pas me la sortir comme ça" (2026-12-30 18:05; rule 25)
+- "C'est pas parce qu'on connaît des règles qui gagne[nt] que forcément ils vont gagner… la confiance se construit sur plusieurs bases qui sont puissantes… on a énormément de data dans ce ripo" (2026-12-30 19:05), then:
+  "Mon problème en soit c'est que tu adhères à toutes mes idées… il faut des fois que tu me dises c'est un meilleur truc que moi… tu abandonnes trop rapidement… pourquoi tu as pas pensé avant moi… mets-toi dans la peau d'un
+  trader mais toujours" (19:15; rule 26)
 
 What they want: a net gain that real money can match, found fast and honestly. They want me to grow as a researcher,
 not to add process.
@@ -324,6 +327,12 @@ not to add process.
     - Before a stake or a freeze, the page names the family that gains when this one loses, and its measured link. A contrary must earn by itself: nearly half of a past link fades, and a partner that pays is worth more than one that
       only opposes; all the payers together are worth most (R1442). So the next euro of work goes to one more payer before a better hedge.
     - A venue's public data may be read by a program **without keeping a copy** after the computation (the owner's word); where the venue's terms forbid even that, it is not read.
+
+26. **Judge as the trader, not as the owner's echo** (owner 2026-12-30; that day I had written "ton idée est donc la bonne" of an idea my own test scored 0.62 against 0.57 for a partner drawn at random).
+    - An idea of the owner's is answered with its number first: what the measure says **against** it, then for it, then what I would do instead. "Good idea" is never written without the figure that earns it, and disagreement is never made up either.
+    - Every message carries one proposal of mine that nobody asked for, with its cost, what would stop it, and why now. If the owner has to think of it before me, the lesson says why I had not.
+    - Before a lead is left to wait for its date, I answer as if the 2,000 € were mine: would I hold it on Monday, at which size, what would make me leave, and **what is the chance that this plan ever reaches real money** (R1425's had 4%, written on its page, never told).
+    - Confidence counts bases that do not come from the same history: several scores of one past are one base.
 
 ## Principles from the masters (passages in [docs/METHOD_LIBRARY.md](docs/METHOD_LIBRARY.md))
 - **Feynman: "You must not fool yourself, and you are the easiest person to fool."**

@@ -104,8 +104,9 @@ batch or a measurement; this heading does not turn them into forward paper evide
 - **[mexc_fwd](mexc_fwd/)** R215, RUNNING PENDING, 2 trials. R200 forward signals traded on MEXC prices and funding, one bar late (owner venue) ([PREREG](mexc_fwd/PREREG.md), [journal](mexc_fwd/journal/))
 - **[flow72_fwd3](flow72_fwd3/)** R214, RUNNING PENDING, 3 trials. R200 forward books entered one bar after the signal bar (Codex timing finding) ([PREREG](flow72_fwd3/PREREG.md), [journal](flow72_fwd3/journal/))
 
-## Other registered rounds (done, registered or planned) (384)
+## Other registered rounds (done, registered or planned) (385)
 
+- **[bases_v1](bases_v1/)** R1443, REGISTERED PENDING, 3 trials. Does a rule that rests on several bases go on winning more often: 153 published strategies outside America, and the lab's own 99 fresh reads coded blind on seven questions ([PREREG](bases_v1/PREREG.md))
 - **[companion_v1](companion_v1/)** R1442, REGISTERED PENDING, 1 trial. Once a strategy pays, which second one is held with it: the most opposite, the best in its bad months, the best Sharpe of the two, the best alone or all; stock factors outside America, 60 months known, 36 after, starts 1988 to 2015 ([PREREG](companion_v1/PREREG.md), [FINDINGS](companion_v1/FINDINGS.md))
 - **[people_coins_v1](people_coins_v1/)** R1441, REGISTERED PENDING, 1 trial. R1440's order unchanged on six other coins of Paradex (SOL, HYPE, ZEC, BNB, XRP, PAXG): 20 bp from the fair price for people only, hedged at Binance 2 to 3 seconds after at 2 bp, closed by a second waiting order; read once on 1 October to 27 December 2026, days never opened for them ([PREREG](people_coins_v1/PREREG.md), [FINDINGS](people_coins_v1/FINDINGS.md))
 - **[people_patient_fwd](people_patient_fwd/)** R1440, REGISTERED PENDING, 1 trial. Rehearsal of R1439 on days that do not exist yet: the order only people can take on Paradex (Bitcoin and Ether), our price a steady 300 ms old, hedged at Lighter's recorded best prices, closed by a second waiting order; 1 January to 31 March 2027, looks from 16 February and 2 April ([PREREG](people_patient_fwd/PREREG.md))

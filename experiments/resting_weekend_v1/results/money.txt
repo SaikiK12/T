@@ -1,0 +1,8 @@
+trade.xyz R1422 26 mean +168.8 t +3.63 worst -249
+   imagined worst 0.03 {'pass': True, 'stake': 1.0, 'n': 26.0, 't': 3.156, 'worst': 0.03}
+   imagined worst 0.06 {'pass': True, 'stake': 1.0, 'n': 26.0, 't': 2.647, 'worst': 0.06}
+   imagined worst 0.12 {'pass': False, 'stake': 0.0, 'n': 26.0, 't': 1.747, 'worst': 0.12}
+Lighter R1423 26 mean +119.2 t +2.34 worst -182
+   imagined worst 0.03 {'pass': True, 'stake': 1.0, 'n': 26.0, 't': 2.014, 'worst': 0.03}
+   imagined worst 0.06 {'pass': False, 'stake': 0.0, 'n': 26.0, 't': 1.658, 'worst': 0.06}
+   imagined worst 0.12 {'pass': False, 'stake': 0.0, 'n': 26.0, 't': 1.016, 'worst': 0.12}

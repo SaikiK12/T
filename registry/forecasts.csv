@@ -1075,3 +1075,6 @@ F1192,forecast,R1433 PAYS,2026-12-30T18:35Z,PAYS,0.15,experiments/lighter_quoter
 F1193,forecast,R1433 TOO SMALL,2026-12-30T18:35Z,TOO SMALL,0.01,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
 F1194,forecast,R1433 LOSES,2026-12-30T18:35Z,LOSES,0.4,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
 F1195,forecast,R1433 UNDECIDED,2026-12-30T18:35Z,UNDECIDED,0.44,experiments/lighter_quoters_v1/PREREG.md,,0 for every word if fewer than 240 hours are heard
+F1196,forecast,R1443 SEVERAL BEAT ONE,2026-12-30T19:27Z,SEVERAL BEAT ONE,0.4,experiments/bases_v1/PREREG.md,,
+F1197,forecast,R1443 THE COUNT TELLS,2026-12-30T19:27Z,THE COUNT TELLS,0.52,experiments/bases_v1/PREREG.md,,
+F1198,forecast,R1443 OUTSIDE BASES ADD,2026-12-30T19:27Z,OUTSIDE BASES ADD,0.35,experiments/bases_v1/PREREG.md,,

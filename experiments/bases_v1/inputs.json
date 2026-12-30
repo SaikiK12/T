@@ -1,0 +1,14 @@
+{
+ "scripts/run_bases.py": "a7b6669d23e7cb62c860c2052ae03a77527fec82497ee666490d913248bdd69d",
+ "scripts/run_world_rules.py": "b7120d3b9628a822171693c74cf723514be1917191279ba8822e8234beeb4535",
+ "docs/provenance/jkp_202612.json": "749eb3077e148303870f34d2706fe067c8bb584a4a044e2dfeaed1ca3d4c896a",
+ "experiments/bases_v1/questions.md": "a788600b4b657c3c5af26248aa6455fb23ea9ea4cb8b39a6c7792c409a7eb029",
+ "experiments/bases_v1/answers.csv": "afeb4b74dc272c174a033c801d0d589fdba6a095b68470a3b97290c885eaf7d9",
+ "experiments/bases_v1/outcomes.csv": "e17e92e1074e87e2edadb1d4b0499476a940364e391dce10a71f0b7c9ed41779",
+ "tests/test_run_bases.py": "97ff642194d13fe8a4b079abf00c800d9dd4678e316819edfae8dfc58cf6a1b3",
+ "experiments/bases_v1/results/learn.txt": "1dc7272cb748911f6447e021f07182c898df160c2c35d3660bdac8167327030a",
+ "experiments/bases_v1/results/power.py": "2fe23b806c6da872dd0449bde1f8cd4e439c9ecdceb48a8856e02a1021cddcc5",
+ "experiments/bases_v1/results/power.txt": "f234dab6e71faca03ddc16609e14fa77f4051c53bc09ee3128c7fd978a5ac382",
+ "experiments/bases_v1/results/tables.py": "f642a9809477a7a8948842431bd08c900a365b98cfb7404171b38b7498c864e1",
+ "experiments/bases_v1/results/tables.txt": "c7a4c442053d0fd2125962d54112aace4d673a8064283f18f227f32a39d309c9"
+}

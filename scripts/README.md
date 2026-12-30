@@ -195,7 +195,7 @@ line is the first line of the script's own docstring.
 - [`notice_loop.sh`](notice_loop.sh): Every 5 minutes: record Binance's notice catalogs, then ticket R272 announce_fwd, so an event ticket is written minutes after a notice and enters at the next full hour.
 - [`restart_all.sh`](restart_all.sh): Bring the forward loop, the notice loop and every recorder/forward daemon back after a container or machine restart.
 
-## Run: one lane's frozen measurement (390)
+## Run: one lane's frozen measurement (391)
 
 - [`qx_run.py`](qx_run.py): Run a family lane on the qx engine, end to end: verify, check inputs, run, summarise, register.
 - [`qx_run_verified.py`](qx_run_verified.py): Run a qx lane only with a source-matched build, then retain an immutable run receipt.
@@ -216,6 +216,7 @@ line is the first line of the script's own docstring.
 - [`run_b_etffix.py`](run_b_etffix.py): R651 b_etffix_v1: the US spot-ETF fixing hour (15:00-16:00 New York) on Binance USDT-M BTC and ETH perps.
 - [`run_b_liqflow.py`](run_b_liqflow.py): R650 b_liqflow_v1: fade a burst of forced-liquidation prints with a passive limit order posted 1-10 s after it.
 - [`run_b_liqlag.py`](run_b_liqlag.py): R652 b_liqlag_v1: follow a forced-liquidation burst on venue A with a taker order on the same coin on venue B.
+- [`run_bases.py`](run_bases.py): R1443: is a rule that rests on several bases more likely to go on winning? On published strategies outside America (A), and on the lab's own tests, those that failed included (B, C).
 - [`run_battery.py`](run_battery.py): Run the battery_v1 lane for one walk-forward fold, as set out in experiments/battery_v1/PREREG.md.
 - [`run_big_trend.py`](run_big_trend.py): R573: the move of one to eight weeks, followed on Bitcoin and Ether, on the years nobody here has opened (Bitcoin at Bitstamp from September 2011, Ether at Bitfinex from March 2016, both to ...
 - [`run_big_trend_fwd.py`](run_big_trend_fwd.py): R574 big_trend_fwd_v1: R573's book on Kraken's Bitcoin and Ether perps, from 2026-12-24, read on its dates only.
